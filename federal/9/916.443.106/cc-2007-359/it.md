@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131002-it-pdf-a.pdf"
+version: "2013-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 2 ottobre 2013)
+del 16 maggio 2007 (Stato 13 novembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -148,7 +148,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° 
 GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
 2012/31/UE, GU L 21 del 24.1.2012, pag. 1.
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Art. 5a14
 
@@ -263,13 +263,13 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
-2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487),
-del 14 ago. 2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783), del 19 set. 2013
-(RU 2013 3249) e del 30 set. 2013, in vigore dal 2 ott. 2013 (RU 2013 3265).
+2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
+2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013
+3265) e dell’11 nov. 2013, in vigore dal 13 nov. 2013 (RU 2013 4089).
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -382,21 +382,21 @@ Decisione 2008/636/CE della Commissione, del 22 luglio
 membri autorizzano l’importazione di ovuli ed embrioni della
 specie suina, versione della GU L 206 del 2.08.2008, pag. 32.
 
-10. volatili diversi dal
-pollame
+10. volatili diversi
+dal pollame
 
 Regolamento (UE) n. 139/2013 della Commissione, del
 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria
 per le importazioni nell’Unione di determinati volatili e le
-relative condizioni di quarantena, versione della GU L 47 del
-20.2.2013, pag. 1.
+relative condizioni di quarantena, versione della GU L 47
+del 20.2.2013, pag. 1.
 Decisione 2007/25/CE della Commissione, del
 22 dicembre 2006, relativa a talune misure di protezione
 contro l’influenza aviaria ad alta patogenicità e ai movimenti
 di volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
 
 11. carni dei conigli
 d’allevamento, carni di
@@ -423,7 +423,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -562,7 +562,7 @@ animali domestici della specie bovina, GU L 302 del
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -712,7 +712,7 @@ pag. 1;
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -851,7 +851,7 @@ GU L 64 del 3.3.2012, pag. 29.
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -880,8 +880,8 @@ pag. 54;
 modificata in ultimo dalla decisione di esecuzione
 2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
 
-13. volatili diversi dal
-pollame
+13. volatili diversi
+dal pollame
 
 Regolamento (UE) n. 139/2013 della Commissione, del
 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria
@@ -893,8 +893,8 @@ Decisione 2007/25/CE della Commissione, del
 l’influenza aviaria ad alta patogenicità e ai movimenti di
 volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
 
 14. cani, gatti e furetti
 
@@ -1004,7 +1004,7 @@ del 30.4.2004, pag. 65.
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -1150,7 +1150,7 @@ n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 4. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
 ufficiali
@@ -1212,18 +1212,6 @@ Decisione 2005/692/CE della Commissione, del
 6 ottobre 2005, recante alcune misure di protezione contro
 l’influenza aviaria in diversi paesi terzi, GU L 263
 dell’8.10.2005, pag. 20;
-modificata in ultimo dalla decisione di esecuzione
-2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
-
-17
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
 
 3. molluschi bivalvi vivi
 
@@ -1232,14 +1220,30 @@ Decisione 2008/866/CE della Commissione, del
 sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
-modificata in ultimo dalla decisione di esecuzione
-2012/729/UE, GU L 327 del 27.11.2012, pag. 56.
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
-importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1.
 
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
+
+17
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
+modificata in ultimo dalla decisione di esecuzione
+2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
+sulle importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 4. prodotti della pesca e
 dell’acquacoltura
+
+18
 
 Decisione 2002/249/CE della Commissione, del
 27 marzo 2002, recante misure di protezione nei confronti
@@ -1272,27 +1276,26 @@ sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
-2012/729/UE, GU L 327 del 27.11.2012, pag. 56.
+2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo
 umano, GU L 174 del 9.7.2010, pag. 51;
 modificata in ultimo dalla decisione di esecuzione
 2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
-
-18
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
+importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
 Testo normativo dell’UE
 
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
-importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1.
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1377,7 +1380,7 @@ Abrogato dal n. II dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 2
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Allegato 320
 (art. 5a)
@@ -1471,7 +1474,7 @@ valido fino al
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Allegato 422
 (art. 5b)
@@ -1725,7 +1728,7 @@ dall’Islanda;
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131002-fr-pdf-a.pdf"
+version: "2013-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 2 octobre 2013)
+du 16 mai 2007 (Etat le 13 novembre 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -151,7 +151,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depu
 JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 2012/31/UE,
 JO L 21 du 24.1.2012, p. 1.
 
-Ordonnance sur les contrôles OITE
+O sur les contrôles OITE
 
 Art. 5a14
 
@@ -267,14 +267,14 @@ du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
-(RO 2013 2783), du 19 sept. 2013 (RO 2013 3249) et du 30 sept. 2013, en vigueur depuis
-le 2 oct. 2013 (RO 2013 3265).
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
+(RO 2013 2783), du 19 sept. 2013 (RO 2013 3249), du 30 sept. 2013 (RO 2013 3265) et
+du 11 nov. 2013, en vigueur depuis le 13 nov. 2013 (RO 2013 4089).
 
 916.443.106
+
+O sur les contrôles OITE
+
+Catégorie
 
 Texte législatif de l’UE
 
@@ -392,16 +392,17 @@ d’embryons de l’espèce porcine, version du JO L 206 du
 des volailles
 
 Règlement d’exécution (UE) no 139/2013 de la Commission du
-7 janvier 2013 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans l’Union et les
-conditions de quarantaine qui leur sont applicables, version du
-JO L 47 du 20.2.2013, p. 1.
+7 janvier 2013 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans l’Union
+et les conditions de quarantaine qui leur sont applicables,
+version du JO L 47 du 20.2.2013, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/635/UE, JO L 293 du 5.11.2013, p. 40.
 
 11. viandes de lapins
 d’élevage, de léporidés
@@ -426,9 +427,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 6
 
-Ordonnance sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -558,9 +559,9 @@ version du JO L 343 du 23.12.2011, p. 65.
 
 8
 
-Ordonnance sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -686,9 +687,9 @@ p. 94.
 
 10
 
-Ordonnance sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 3. Liste de la législation de l’UE concernant les certificats vétérinaires
 officiels
@@ -845,11 +846,11 @@ JO L 158 du 10.6.2013, p. 74.
 
 12
 
-Ordonnance sur les contrôles OITE
+916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
-
-916.443.106
 
 Texte législatif de l’UE
 
@@ -902,8 +903,8 @@ relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/635/UE, JO L 293 du 5.11.2013, p. 40.
 
 14. chiens, chats et furets
 
@@ -994,9 +995,9 @@ no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
 14
 
-Ordonnance sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1137,9 +1138,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 16
 
-Ordonnance sur les contrôles OITE
-
 916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1257,11 +1258,12 @@ Décision 2008/866/CE de la Commission du
 la consommation humaine en provenance du Pérou, JO L 307
 du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
-2012/729/UE, JO L 327 du 27.11.2012, p. 56.
+2013/636/UE, JO L 293 du 5.11.2013, p. 42.
 Règlement d’exécution (UE) no 743/2013 de la Commission
 du 31 juillet 2013 concernant des mesures de protection sur
 les importations de mollusques bivalves de Turquie destinés
-à la consommation humaine, JO L 205 du 1.8.2013, p. 1.
+à la consommation humaine, version du JO L 205 du 1.8.2013,
+p. 1.
 
 4. produits de la pêche et
 de l’aquaculture
@@ -1280,11 +1282,11 @@ version du JO L 28 du 3.2.2007, p. 25.
 
 18
 
-Ordonnance sur les contrôles OITE
+916.443.106
+
+O sur les contrôles OITE
 
 Catégorie
-
-916.443.106
 
 Texte législatif de l’UE
 
@@ -1303,15 +1305,18 @@ Décision 2008/866/CE de la Commission du
 la consommation humaine en provenance du Pérou, JO L 307
 du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
-2012/729/UE, JO L 327 du 27.11.2012, p. 56.
+2013/636/UE, JO L 293 du 5.11.2013, p. 42.
 Décision 2010/381/UE de la Commission du 8 juillet 2010
-relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
+relative à des mesures d’urgence applicables aux lots de
+produits de l’aquaculture importés d’Inde et destinés à la
+consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
 Règlement d’exécution (UE) no 743/2013 de la Commission
 du 31 juillet 2013 concernant des mesures de protection sur
 les importations de mollusques bivalves de Turquie destinés
-à la consommation humaine, JO L 205 du 1.8.2013, p. 1.
+à la consommation humaine, version du JO L 205 du 1.8.2013,
+p. 1.
 5. poissons vivants et
 produits d’aquaculture
 
@@ -1386,7 +1391,7 @@ d’Australie, version du JO L 55 du 25.2.2006, p. 44.
 
 20
 
-Ordonnance sur les contrôles OITE
+O sur les contrôles OITE
 
 916.443.106
 Annexe 219
@@ -1475,7 +1480,7 @@ lieu par le règlement (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
 
 916.443.106
 
-Ordonnance sur les contrôles OITE
+O sur les contrôles OITE
 
 Source
 
@@ -1630,7 +1635,7 @@ depuis le 1er juil. 2013 (RO 2013 2129).
 
 916.443.106
 
-Ordonnance sur les contrôles OITE
+O sur les contrôles OITE
 
 Numéro de tarif
 des douanes
@@ -1839,7 +1844,7 @@ personne
 
 916.443.106
 
-Ordonnance sur les contrôles OITE
+O sur les contrôles OITE
 
 Produits
 
