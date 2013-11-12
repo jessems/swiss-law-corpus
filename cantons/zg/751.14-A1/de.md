@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/1042/show_as_json"
+version: "2013-11-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/1309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gem
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 1. Januar 2012)
+Vom 30. Mai 1996 (Stand 13. November 2013)
 
 ###### § 1
 
@@ -37,8 +37,8 @@ Vom 30. Mai 1996 (Stand 1. Januar 2012)
 | D | Matten (Strasse 25) – Bützen – Grenze ZG/ZH (bei Maschwanden) |
 | E | Halten (Strasse 25) – Hagendorn – Rumentikon |
 | F | Grindel (Strasse G) – Hinterberg – Alpenblick (Strasse 4) |
-| G | Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel – St. Martin (Strasse H) |
-| H | Rank (Strasse 4) – Autobahnbrücke – Sennweid – Letten – Bibersee – Grenze ZG/ZH (bei Knonau) |
+| G | Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel (Strasse H/F) \* |
+| H | Rank (Strasse 4) – Steinhauserbrücke – Sennweid – Unterfeld – Grindel – Bibersee – Grenze ZG/ZH (bei Knonau) \* |
 | J | Nordstrasse (Strasse 4) – Schochenmühle – Steinhauserstrasse (Strasse H) |
 | K | Weststrasse (Strasse 4) – Blickensdorf – Gulmatt – Grenze ZG/ZH (bei Kappel bzw. bei Uerzlikon) |
 | L | Baar (Strasse 4) – Geissbühl – Moos – Talacher (Strasse 381) |
@@ -71,9 +71,13 @@ GS 25, 319
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.05.1996 | 05.02.2010 | Erlass | Erstfassung | GS 25, 319 |
+| 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | geändert | GS 2014/014 |
+| 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | geändert | GS 2014/014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.1996 | 05.02.2010 | Erstfassung | GS 25, 319 |
+| § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
+| § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
