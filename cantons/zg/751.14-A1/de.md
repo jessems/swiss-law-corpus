@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/117291/de"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/117297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über Strassen und Wege (Anhang 1: Verzeichnis der
 Kantonsstrassen gemäss § 5 GSW)
 (GSW)
-Vom 30. Mai 1996 (Stand 1. Januar 2012)
+Vom 30. Mai 1996 (Stand 13. November 2013)
 
 § 1
 1
@@ -34,11 +34,14 @@ Weststrasse – Nordstrasse – Abachstrasse (Gubelstrasse) und Chamerstrasse (L
 
 4b
 
-Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz, Strasse 25)
+Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz,
+Strasse 25)
 
 25
 
-Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse (Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz – Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St.
+Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse
+(Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz –
+Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St.
 Adrian) und Erlenplatz – Vorstadt – Postplatz
 
 338
@@ -95,13 +98,11 @@ Grindel (Strasse G) – Hinterberg – Alpenblick (Strasse 4)
 
 G
 
-Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel – St. Martin
-(Strasse H)
+Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel (Strasse H/F) *
 
 H
 
-Rank (Strasse 4) – Autobahnbrücke – Sennweid – Letten – Bibersee –
-Grenze ZG/ZH (bei Knonau)
+Rank (Strasse 4) – Steinhauserbrücke – Sennweid – Unterfeld – Grindel – Bibersee – Grenze ZG/ZH (bei Knonau) *
 
 J
 
@@ -166,7 +167,8 @@ a) Holzbrücke Sins
 b) Mühlauerbrücke
 c) Steinbogenbrücke Lorzentobel
 2
-Folgende Brücke steht im Eigentum des Kantons und wird von der Gemeinde unterhalten:
+Folgende Brücke steht im Eigentum des Kantons und wird von der
+Gemeinde unterhalten:
 a) Holzbrücke Lorzentobel
 
 3
@@ -174,39 +176,42 @@ a) Holzbrücke Lorzentobel
 751.14-A1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-30.05.1996
+Beschluss Inkrafttreten Element
+30.05.1996 05.02.2010
+Erlass
+14.07.2009 13.11.2013
+§ 1 Abs. 1, Tabelle, "G" / "Beschrieb"
+14.07.2009 13.11.2013
+§ 1 Abs. 1, Tabelle, "H" / "Beschrieb"
 
 4
 
-Inkrafttreten
-05.02.2010
+Änderung GS Fundstelle
+Erstfassung GS 25, 319
+geändert
+GS 2014/014
+geändert
 
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 25, 319
+GS 2014/014
 
 751.14-A1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1, Tabelle, "G" / "Beschrieb"
+§ 1 Abs. 1, Tabelle, "H" / "Beschrieb"
 
-Beschluss
-30.05.1996
+Beschluss Inkrafttreten Änderung GS Fundstelle
+30.05.1996 05.02.2010
+Erstfassung GS 25, 319
+14.07.2009 13.11.2013
+geändert
+GS 2014/014
+14.07.2009 13.11.2013
 
-Inkrafttreten
-05.02.2010
+geändert
 
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 25, 319
+GS 2014/014
 
 5
