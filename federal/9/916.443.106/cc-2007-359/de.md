@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131002-de-pdf-a.pdf"
+version: "2013-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 2. Oktober 2013)
+vom 16. Mai 2007 (Stand am 13. November 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -258,8 +258,8 @@ vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
 2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19.
-Sept. 2013 (AS 2013 3249) und vom 30. Sept. 2013, in Kraft seit 2. Okt. 2013 (AS 2013
-3265).
+Sept. 2013 (AS 2013 3249), vom 30. Sept. 2013 (AS 2013 3265) und vom 11. Nov. 2013,
+in Kraft seit 13. Nov. 2013 (AS 2013 4089).
 
 916.443.106
 
@@ -381,16 +381,16 @@ Geflügel
 Durchführungsverordnung (EU) Nr. 139/2013 der Kommission
 vom 7. Januar 2013 zur Festlegung der Veterinärbedingungen
 für die Einfuhr bestimmter Vogelarten in die Union sowie der
-dafür geltenden Quarantänebedingungen, Fassung gemäss ABl.
-L 47 vom 20.2.2013, S. 1.
+dafür geltenden Quarantänebedingungen, Fassung gemäss
+ABl. L 47 vom 20.2.2013, S. 1.
 Entscheidung 2007/25/EG der Kommission vom
 22. Dezember 2006 hinsichtlich bestimmter Massnahmen zum
 Schutz gegen die hoch pathogene Aviäre Influenza und zur
 Regelung der Verbringung von Heimvögeln, die von ihren
 Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom
 13.1.2007, S. 29;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/635/EU,
+ABl. L 293 vom 5.11.2013, S. 40.
 
 11. Fleisch von Nutzkaninchen, wildlebenden
 Kaninchen und Hasen und
@@ -876,16 +876,16 @@ Geflügel
 Durchführungsverordnung (EU) Nr. 139/2013 der Kommission
 vom 7. Januar 2013 zur Festlegung der Veterinärbedingungen
 für die Einfuhr bestimmter Vogelarten in die Union sowie der
-dafür geltenden Quarantänebedingungen, Fassung gemäss ABl.
-L 47 vom 20.2.2013, S. 1.
+dafür geltenden Quarantänebedingungen, Fassung gemäss
+ABl. L 47 vom 20.2.2013, S. 1.
 Entscheidung 2007/25/EG der Kommission vom
 22. Dezember 2006 hinsichtlich bestimmter Massnahmen zum
 Schutz gegen die hoch pathogene Aviäre Influenza und zur
 Regelung der Verbringung von Heimvögeln, die von ihren
 Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom
 13.1.2007, S. 29;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/635/EU,
+ABl. L 293 vom 5.11.2013, S. 40.
 
 14. Hunde, Katzen und
 Frettchen
@@ -1199,9 +1199,10 @@ ABl. L 123 vom 9.5.2012, S. 42.
 
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
-der Einfuhr bestimmter Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2012/729/EU,
-ABl. L 327 vom 27.11.2012, S. 56.
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss 2013/636/EU,
+ABl. L 293 vom 5.11.2013, S. 42.
 
 17
 
@@ -1213,12 +1214,14 @@ Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 EU-Erlass
 
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
-vom 31. Juli 2013 mit Schutzmaßnahmen in Bezug auf die
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmaßnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
-aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1.
+aus der Türkei, Fassung gemäss ABl. L 205 vom 1.8.2013,
+S. 1.
 4. Fischerei- und
 Aquakulturerzeugnisse
+
+18
 
 Entscheidung 2002/249/EG der Kommission vom
 27. März 2002 über Schutzmassnahmen betreffend bestimmte
@@ -1247,28 +1250,19 @@ zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
 ABl. L 297 vom 16.11.2011, S. 68.
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
-der Einfuhr bestimmter Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2012/729/EU,
-ABl. L 327 vom 27.11.2012, S. 56.
-Beschluss 2010/381/EU der Kommission vom 8. Juli 2010 über
-Sofortmassnahmen für aus Indien eingeführte Sendungen mit
-zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss 2013/636/EU,
+ABl. L 293 vom 5.11.2013, S. 42.
+Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
+über Sofortmassnahmen für aus Indien eingeführte Sendungen
+mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
 zuletzt geändert durch Durchführungsbeschluss 2012/690/EU,
 ABl. L 308 vom 8.11.2012, S. 21.
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
-vom 31. Juli 2013 mit Schutzmaßnahmen in Bezug auf die
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
-aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1.
-
-5. lebende Fische und
-Aquakulturerzeugnisse
-
-Verordnung (EG) Nr. 1252/2008 der Kommission vom
-12. Dezember 2008 zur Abweichung von der Verordnung (EG)
-Nr. 1251/2008 und zur Aussetzung der Einfuhr von Sendungen
-bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 76.
-
-18
+aus der Türkei, Fassung gemäss ABl. L 205 vom 1.8.2013,
+S. 1.
 
 916.443.106
 
@@ -1278,13 +1272,22 @@ Kategorie
 
 EU-Erlass
 
+5. lebende Fische und
+Aquakulturerzeugnisse
+
+Verordnung (EG) Nr. 1252/2008 der Kommission vom
+12. Dezember 2008 zur Abweichung von der Verordnung (EG)
+Nr. 1251/2008 und zur Aussetzung der Einfuhr von Sendungen
+bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 76.
+
 6. Lebensmittel oder Futtermittel, die Milch oder
 Milcherzeugnisse enthalten
 
 Verordnung (EG) Nr. 1135/2009 der Kommission vom
 25. November 2009 mit Sondervorschriften für die Einfuhr von
-bestimmten Erzeugnissen, deren Ursprung oder Herkunft China
-ist, und zur Aufhebung der Entscheidung 2008/798/EG, Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
+bestimmten Erzeugnissen, deren Ursprung oder Herkunft
+China ist, und zur Aufhebung der Entscheidung 2008/798/EG,
+Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
 ABl. L 161 vom 29.6.2010, S. 12.
 
 7. Erzeugnisse tierischen
@@ -1327,8 +1330,9 @@ Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
 Katzen
 
 Entscheidung 2006/146/EG der Kommission vom
-21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia (Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom 25.2.2006,
-S. 44.
+21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
+(Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
+25.2.2006, S. 44.
 
 19
 
