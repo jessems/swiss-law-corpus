@@ -1,495 +1,368 @@
 ---
 jurisdiction: "NE"
 number: "152.100.04"
-title: "Règlement d'organisation du Département de l'économie publique"
+title: "Règlement d'organisation du Département des finances et de la santé"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/54816/fr"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/54817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
 
 152.100.04
-10
-décembre
-2007
+13
+novembre
+2013
 
 Règlement
-d'organisation du Département de l'économie
+d'organisation du Département des finances et de la santé
+(RO-DFS)
 
-Etat au
-1er janvier 2013
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19831);
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
+(LCE), du 22 mars 19831);
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie, du 25 mai 20052);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+chancellerie d'Etat, du 26 juillet 20132);
+sur la proposition du conseiller d'Etat, chef du Département des finances et de
+la santé;
 arrête:
 
-CHAPITRE I
-Généralités
+Section 1: Dispositions générales
 Tâches
 
-Article premier3) 1Le Département de l'économie (ci-après: le département)
-assume les tâches dévolues à l'Etat dans le domaine du développement et de
-la promotion de l'économie et du tourisme, de la politique régionale, de la
-statistique, de l'emploi et de la lutte contre le chômage, de l'intégration
-professionnelle, des migrations, de l'intégration des étrangers et de la
-prévention du racisme, de la police du commerce et des établissements
-publics, de la protection des travailleurs, des assurances sociales fédérales
-AVS, AI, et APG, des allocations familiales, ainsi que dans ceux relatifs à
-l'agriculture, à la viticulture, à l'approvisionnement économique, à la
-consommation, aux affaires vétérinaires, aux poursuites et faillites et au
-registre du commerce.
+Article premier 1Le Département des finances et de la santé (ci-après: le
+département) assume les tâches dévolues à l'Etat dans les domaines des
+finances, des contributions publiques, de la santé publique, des communes,
+des relations entre les Eglises et l'Etat, ainsi qu'en matière de bâtiments et de
+logement, d'organisation et d'informatique.
 2
 
-Le département exerce la surveillance des caisses de compensation pour
-allocations familiales et du registre du commerce.
-3
-
-Le département est autorité cantonale inférieure de surveillance des offices
-des poursuites et des faillites.
+Il assume également les tâches dévolues à l'Etat en matière d'aide
+humanitaire et de coopération au développement, ainsi que de responsabilité
+de l'Etat.
 Organisation
 
-Art. 24) Le département est composé d'un secrétariat général et de services
-et autres entités administratives regroupés par secteurs:
-a) secrétariat général;
-b) secteur économie:
-–
-–
-–
-–
+Art. 2
 
-service de l'économie;
-service de statistique;
-service des poursuites et faillites;
-Evologia;
+1
 
-FO 2007 No 96
+Le département dispose d’un secrétariat général.
+
+2
+
+Il comprend les services suivants:
+
+a) le service financier;
+b) le service des contributions;
+c) le service de la santé publique;
+d) le service des bâtiments;
+e) le service informatique de l'Entité neuchâteloise;
+f) le service des communes.
+3
+
+Il est chargé des relations avec les entités suivantes:
+
+a) Banque cantonale neuchâteloise (BCN);
+b) Caisse cantonale d'assurance populaire (CCAP);
+c) Etablissement hospitalier multisite cantonal (EHM);
+d) Centre neuchâtelois de psychiatrie (CNP);
+e) NOMAD – Neuchâtel organise le maintien à domicile (NOMAD).
+4
+
+Il est chargé des relations avec le Contrôle cantonal des finances.
+
+o
+
+FO 2013 N 46
 1)
 RSN 152.100
 2)
 RSN 152.100.0
-3)
-er
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-4)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
-N° 13)
 
 1
 
 152.100.04
-– Réseau urbain neuchâtelois – RUN;
-c) secteur emploi:
-–
-–
-–
-–
-–
+Rencontre des
+services
 
-service de l'emploi;
-Centre neuchâtelois d'intégration professionnelle (CNIP);
-Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC);
-Caisse cantonale neuchâteloise de compensation (CCNC);
-Office de l'assurance-invalidité (OAI);
+Art. 3 1Le chef du département rencontre régulièrement les chefs des
+services et des autres entités, sous forme de réunion générale ou individuelle.
+2
 
-d) secteur agriculture et consommation:
-– service de l'agriculture;
-– service de la consommation et des affaires vétérinaires;
-e) secteur migrations:
-– service des migrations;
-– service de la cohésion multiculturelle.
-Rapports de
-service
+Le secrétaire général participe à ces réunions et assure la liaison entre le chef
+du département et les services.
+3
 
-Art. 3 Les chefs de services, les directeurs des entités relevant du
-département et les personnes désignées par le chef du département se
-réunissent régulièrement sous la présidence de ce dernier.
+Le secrétariat des rencontres est assuré par le secrétariat général.
 
 Structures et
 compétences
 
-Art. 45) 1Les compétences des services et des autres entités administratives
-sont fixées par le présent règlement.
+Art. 4 1Les structures et les compétences des services, des offices et des
+autres entités administratives sont fixées par le présent règlement.
+2L'attribution de tâches ou de mandats spéciaux est réservée.
+
+Section 2: Secrétariat général
+Tâches
+
+Art. 5 1Le secrétariat général du département est chargé des tâches de
+coordination, de planification, de conseil et d'information.
 2
 
-L'attribution de tâches ou de mandats spéciaux est réservée.
+Il a notamment pour tâches:
 
-CHAPITRE II
-Secrétariat général
-Secrétariat général Art. 56)
-
-1
-
-Le secrétariat général du département est chargé des tâches de
-coordination, de planification, de conseil et d'information, conformément à
-l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 25 mai 2005.
-2
-
-Le secrétariat général a notamment pour tâches:
-
-a) de conseiller et assister la cheffe ou le chef du département;
-b) de gérer et administrer le secrétariat de la cheffe ou du chef du
-département;
+a) de conseiller et assister le chef du département;
+b) de gérer et administrer le secrétariat du chef du département;
 c) d'assurer la coordination des activités internes au département;
 d) d'assurer la coordination interdépartementale;
-e) de coordonner et de contrôler les procédures financières;
-f) d'assumer les tâches lui incombant pour le département, en matière de
-ressources humaines;
-g) de veiller à la communication et à l'information interne et externe.
+e) de coordonner et contrôler les procédures financières;
+f) d'assumer les tâches incombant au département en matière de ressources
+humaines;
+g) de veiller à la communication et à l'information interne et externe en
+collaboration avec la chancellerie d'Etat.
 3
 
-Par ailleurs, il gère la cellule transport.
+L'office d'organisation est rattaché administrativement au secrétariat général.
 
-5)
+Office
+d'organisation
 
-6)
-
+Art. 6 1L'office d'organisation travaille en étroite collaboration avec le Conseil
+d'Etat, les départements et les services de l'administration cantonale.
 2
 
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
-N° 13)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
-N° 13)
-
-152.100.04
-CHAPITRE III
-Secteur économie
-Service de
-l'économie
-
-Art. 67)
-
-1
-
-Le service de l'économie a pour missions de:
-
-a) favoriser le développement du canton en participant à l’élaboration, la mise
-en œuvre et l’évaluation de ses politiques économique, touristique et
-régionale;
-b) abrogé;
-c) favoriser un développement économique durable du canton;
-d) abrogé;
-e) abrogé.
-2
-
-Le registre du commerce relève administrativement du service de l'économie.
-
-Service de
-statistique
-
-Art. 6a8)
-
-1
-
-Le service de statistique est chargé des missions suivantes:
-
-a) fournir aux autorités cantonales et communales, ainsi qu'à la collectivité
-dans son ensemble, des informations statistiques pertinentes, significatives,
-fiables et cohérentes;
-b) collecter, produire, traiter, analyser et stocker des données à but statistique
-sur la base de principes scientifiques choisis en toute indépendance, dans
-le respect de la charte de la statistique publique suisse;
-c) contribuer au développement du système suisse d'information statistique en
-collaborant avec la Confédération, les autres cantons, les communes et
-divers partenaires.
-Service des
-poursuites et
-faillites
-
-Art. 7 1Le service des poursuites et faillites est chargé notamment de fournir
-aux offices le composant toutes prestations facilitant leurs missions en matière
-d'exécution forcée.
-2
-
-Il informe et sensibilise le public sur les prestations offertes par les offices et
-les conséquences administratives, civiles ou pénales en découlant.
+Il soutient le Conseil d'Etat et le Grand Conseil dans la conduite de l'Etat en
+tant que centre de compétences dans les domaines de l'organisation, de la
+gestion des projets et des mandats de prestations.
 3
 
-Il exerce pour le compte de l'autorité compétente la surveillance pratique de
-l'office des poursuites et de l'office des faillites.
-4
-
-Le Conseil d'Etat arrête les principales tâches et compétences du service.
-
-Evologia
-
-Art. 89) Evologia est un pôle de développement du secteur primaire voué à la
-formation et à la sensibilisation à la terre et à la nature.
-
-Développement
-économique du
-canton de
-Neuchâtel
-
-Art. 910)
-
-7)
-
-Teneur selon A du 28 mars 2011 (FO 2011 N 13) et A du 28 mars 2011 (FO 2011 N° 13) et
-A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
-8)
-Introduit par A du 28 mars 2011 (FO 2011 N°13)
-9)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-10)
-Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
-
-3
-
-152.100.04
-Tourisme
-neuchâtelois
-
-Art. 1011)
-
-Réseau urbain
-neuchâtelois
-
-Art. 1112)
-
-CHAPITRE IV
-Secteur emploi
-Service de l'emploi Art. 1213)
-
-Le service de l'emploi est chargé des missions suivantes:
-
-a) appliquer la législation en matière d'assurance-chômage et de protection de
-la santé des travailleurs;
-b) appliquer la législation de lutte contre le travail au noir et le jeu illicite;
-c) surveiller l'application des législations en matière d'allocations familiales et
-d'agences de placement et de location de services;
-d) exécuter les prescriptions de contrôle à l'égard des bénéficiaires de
-prestations de l'assurance-chômage;
-e) favoriser le développement du canton en participant à l'élaboration, la mise
-en œuvre et l'évaluation de sa politique de l'emploi;
-f) alimenter, avec le service de l'économie, une réflexion intégrée de
-l'économie et de l'emploi;
-g) observer le marché du travail;
-h) informer sur les questions juridiques liées à l'emploi, l'assurance-chômage
-et le droit du travail;
-i) enregistrer les licenciements collectifs et importants;
-j) gérer le secrétariat de l'office de conciliation en matière de conflits du travail
-et le secrétariat de la commission tripartite chargée de l'observation du
-marché du travail;
-k) conseiller et gérer
-indépendants;
-
-l'octroi des prestations en faveur des futurs
-
-l) assurer une prestation de conseil, de placement public et de réinsertion
-professionnelle en matière de marché du travail, d'assurance-chômage et
-de programmes d'emplois temporaires;
-m) déterminer le droit aux emplois temporaires organisés dans le cadre des
-mesures cantonales d'intégration professionnelle.
-Service de
-l'inspection et de
-la santé au travail
-Centre
-neuchâtelois
-d'intégration
-professionnelle
-
-Art. 1314)
-Art. 1415) 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
-établissement de droit public doté de la personnalité juridique qui a pour but la
-mise en place d'un outil d'aide à la réinsertion professionnelle destiné à des
-adultes peu pas qualifiés.
-11)
-
-Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
-Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
-13)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 21 décembre 2011 (FO 2011
-er
-N° 51) avec effet au 1 janvier 2012
-14)
-Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
-15)
-Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
-12)
+Il aide les unités administratives à améliorer leur efficience et leur efficacité.
 
 4
 
-152.100.04
+Il agit en tant que cellule d'innovation et a pour tâche de développer, de tester
+et d'implémenter des solutions dans le domaine de la gestion des services, de
+l'organisation et du fonctionnement de l'administration et de l'e-government.
+
+Section 3: Services
+Service financier
+
+Art. 7 1Le service financier prépare, propose et exécute la politique financière
+définie par le Grand Conseil et le Conseil d'Etat. Il est chargé de la préparation
+et du suivi de la planification financière, du budget et des comptes et établit les
+états consolidés. Il préavise tout dossier ayant des incidences financières et
+prépare les bases de décisions financières pour les autorités politiques.
+2Il est chargé de la gestion de la trésorerie et des assurances de l’Etat.
+
 2
-
-Son organisation fait l'objet d'un règlement spécial.
-
-Caisse cantonale
-neuchâteloise
-d'assurancechômage
-
-Art. 15 1La Caisse cantonale d’assurance-chômage est un établissement
-autonome de droit public sans personnalité juridique chargé de l’application de
-la législation sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité.
-2
-
-Son organisation fait l'objet d'un règlement spécial.
-
-3
-
-Elle peut être chargée de tâches cantonales d'exécution dans le domaine de
-l'emploi.
-Caisse cantonale
-de compensation
-
-Art. 16 1La Caisse cantonale de compensation est un établissement
-autonome de droit public doté de la personnalité juridique et chargé d'appliquer
-notamment la législation en matière d'assurance-vieillesse, survivants et
-invalidité et en matière de prestations complémentaires.
-2
-
-Elle gère et administre la Caisse cantonale neuchâteloise de compensation
-pour allocations familiales.
-3
-
-Son organisation fait l'objet d'un règlement spécial.
-
-Office de
-l'assuranceinvalidité
-
-Art. 17 1L’office de l’assurance-invalidité est un établissement autonome de
-droit public doté de la personnalité juridique et chargé de l'application de la
-législation en matière d'assurance-invalidité.
-2
-
-Son organisation fait l'objet d'un règlement spécial.
-
-CHAPITRE V
-Secteur agriculture et consommation
-Service de
-l'agriculture
-
-Art. 1816)
-
-1
-
-Le service de l'agriculture est chargé des missions suivantes:
-
-a) appliquer la législation en matière d'améliorations foncières et de droit
-foncier rural et gérer les domaines et terres agricoles de l'Etat;
-b) préparer, exécuter et coordonner les mesures fédérales et cantonales en
-matière d'approvisionnement économique;
-c) octroyer des conseils et le subventionnement en matière de construction et
-d'équipement de fermes et gérer le crédit agricole et l'aide aux exploitations
-paysannes;
-d) exécuter la législation fédérale sur les paiements directs et écologiques;
-e) exécuter la législation fédérale en matière de protection des végétaux;
-ebis)exécuter la législation en matière de bail à ferme agricole;
-f) gérer le cadastre viticole et les droits de production en collaboration avec le
-service de l'aménagement du territoire;
-g) assurer la promotion des dénominations de qualité, notamment des
-appellations d'origine contrôlées (AOC) et les indications géographiques
-protégées (IGP).
-2
-
-Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
-consultation en économie fromagère (Casei).
-16)
-
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-
-5
 
 152.100.04
-3
+3Il veille à l'application des principes de la gestion financière contenus dans la
 
-Il gère et administre la Station viticole et l'Encavage de l'Etat qui a pour tâches
-l'aménagement et la reconstitution du vignoble, la vulgarisation et les essais
-dans le domaine de la viti-viniculture, la gestion des vignes de l'Etat et la vente
-des vins de l'Etat.
-4
+législation cantonale sur les finances et dans le modèle comptable harmonisé
+des collectivités publiques.
+4Il supervise le contrôle de gestion dans le domaine financier et coordonne la
 
-L'office des vins et produits du terroir est rattaché administrativement au
-service de l'agriculture.
-Service de la
-consommation et
-des affaires
-vétérinaires
+mise en œuvre de la comptabilité analytique.
+5Il gère les procédures de recouvrement de l’Etat. Il supervise la gestion des
 
-Art. 1917) 1Le service de la consommation et des affaires vétérinaires est
-chargé de l'application des législations fédérale et cantonale en matière de:
-a) protection des consommateurs dans les domaines de la sécurité
-alimentaire, des eaux de baignade, du contrôle de la vendange, de la
-vérification des poids et mesures et de la lutte contre les zoonoses;
-b) protection des animaux dans les domaines de la santé animale et du bienêtre animal;
-c) sécurité publique dans le domaine des chiens dangereux.
-d) conditions d'exploitation des établissements et de l'exercice du commerce
-dans le canton.
-2
-
-Il est l'organe cantonal de coordination des inspections dans les exploitations
-agricoles.
-3
-
-Abrogé
-
-CHAPITRE VI
-Secteur migrations
-Service des
-migrations
-
-Art. 20 Le service des migrations est chargé des missions suivantes:
-a) appliquer la législation fédérale et cantonale sur le séjour et l'établissement
-des étrangers;
-b) appliquer la législation fédérale et cantonale en matière de main-d'œuvre
-étrangère;
-c) appliquer la législation fédérale et cantonale en matière d'asile, y compris
-assurer la prise en charge sociale des requérants d'asile, des personnes
-admises provisoirement et des réfugiés bénéficiaires d'une autorisation de
-séjour ou d'une admission.
-
-Service de la
-cohésion
-multiculturelle
-
-Art. 2118) Le service de la cohésion multiculturelle est chargé de l'application
-des législations fédérale et cantonale concernant l'intégration des étrangers,
-de la lutte contre le racisme, la xénophobie et les discriminations ainsi que de
-toute action favorisant la cohésion multiculturelle.
-
-17)
-
-Teneur selon A du 28 mars 2011 (FO 2011 N° 13), A du 4 juillet 2012 (FO 2012 N° 27) avec
-er
-er
-effet rétroactif au 1 juillet 2012 et A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1
-janvier 2013
-18)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-
+débiteurs et la facturation.
 6
 
-152.100.04
-CHAPITRE VII
-Dispositions finales
-Abrogation
+Ses attributions et son organisation font l'objet d'un règlement spécial.
 
-Art. 22 Le règlement d'organisation du Département de l'économie publique,
-du 13 février 200219), est abrogé.
+Service des
+contributions
+
+Art. 8 1Le service des contributions est chargé de la taxation et de la
+perception pour:
+a) les impôts directs fédéral, cantonal et communal sur le revenu et la fortune
+des personnes physiques et sur le bénéfice et le capital des personnes
+morales;
+b) l'impôt sur les gains immobiliers, les droits de mutation sur les transferts
+immobiliers et l'impôt foncier cantonal;
+c) l'impôt sur les successions et les donations entre vifs.
+2
+
+Il comprend les secteurs suivants:
+
+a) taxation et perception;
+b) accueil;
+c) back office;
+d) informatique et logistique.
+3
+
+Il est responsable du contrôle des demandes de restitution de l'impôt anticipé
+fédéral des personnes physiques et de l'application des traités internationaux
+pour éviter les doubles impositions.
+4
+
+Il procède également à l'évaluation des titres non cotés en bourse pour l'impôt
+sur la fortune et à l'estimation cadastrale des immeubles.
+5
+
+Dans le cadre de ses attributions, il est chargé de procéder aux investigations
+et enquêtes fiscales permettant d'assurer des taxations conformes à la loi,
+d'établir les rappels d'impôts, d'infliger les amendes pour soustractions fiscales
+et de dénoncer les actes délictueux au Ministère public.
+6
+
+Il collabore, en matière fiscale, avec les partenaires fédéraux, cantonaux et
+communaux.
+7
+
+Il collabore, en matière informatique, avec les partenaires fédéraux,
+cantonaux et communaux.
+Service de la
+santé publique
+1. Généralités
+
+Art. 9 1Le service de la santé publique est l'organe d'exécution du
+département en matière de santé publique. Il veille au maintien de la santé et
+de l'hygiène publiques ainsi qu'à un accès équitable aux soins.
+2
+
+Il assume dans ce cadre les tâches qui lui sont confiées par les législations
+fédérales et cantonales de la santé publique.
+2. Médecin
+cantonal et
+pharmacien
+cantonal
+
+Art.10 1Le médecin cantonal et le pharmacien cantonal assument les tâches
+qui leur sont confiées par les législations fédérale et cantonale dans le
+domaine de la santé publique.
+2
+
+Le médecin cantonal est en particulier chargé de toutes les questions
+médicales concernant la santé publique.
+3
+
+152.100.04
+3
+
+Le pharmacien cantonal est en particulier chargé du domaine des produits
+thérapeutiques à usage humain.
+4
+
+Ils sont rattachés administrativement au service de la santé publique.
+
+Service des
+bâtiments
+
+Art. 11 1Le service des bâtiments est responsable de la gestion globale du
+patrimoine immobilier de l'Etat, de la réalisation des nouvelles constructions,
+de l'assainissement, de la rénovation, de l'entretien et de l'exploitation des
+bâtiments existants. En outre il propose et met en œuvre la politique cantonale
+du logement, par le biais de l'office cantonal du logement.
+2
+
+Il comprend les domaines suivants:
+
+a) finances et administration;
+b) stratégie et projets;
+c) entretien;
+d) exploitation;
+e) immobilier.
+3
+
+Le service des bâtiments a notamment pour tâches d'assurer:
+
+a) les besoins en surfaces bâties des départements, des services cantonaux
+et des entités qui leur sont subordonnées en conseillant et appuyant les
+utilisateurs concernés;
+b) la planification et la réalisation des bâtiments nécessaires à l'exécution des
+tâches cantonales, en tenant compte des aspects culturels, économiques et
+écologiques;
+c) l'entretien régulier du parc immobilier de l'Etat ainsi que la gestion des
+contrats de maintenance et des abonnements de service nécessaires à leur
+exploitation;
+d) le fonctionnement du service de conciergerie pour les bâtiments occupés
+par l'Etat;
+e) l'optimisation de la valeur du patrimoine mobilier et immobilier de l'Etat, ainsi
+que d'assurer la gestion des contrats immobiliers;
+f) la mise en œuvre de la politique cantonale du logement par l'octroi d'aides
+au logement (aide à la pierre et aide à la personne).
+Service
+informatique de
+l'Entité
+neuchâteloise
+
+Art. 12 1Le service informatique de l'Entité neuchâteloise a la responsabilité
+de l'informatique de l'Etat.
+2
+
+Il a principalement pour tâches:
+
+a) de proposer et de mettre en œuvre, au travers du schéma directeur, la
+politique informatique de l'Etat et des partenaires sous convention;
+b) d'étudier les besoins de l'administration et de proposer les concepts
+informatiques globaux;
+c) de soutenir les utilisateurs dans le cadre de l'utilisation des outils
+bureautiques;
+d) d'installer et de gérer le parc informatique de l'administration cantonale et
+des écoles enfantines, primaires et secondaires 1;
+e) de développer, de maintenir et d'exploiter les applications informatiques;
+f) de gérer le réseau informatique cantonal et le réseau pédagogique
+neuchâtelois;
+4
+
+152.100.04
+g) d'exploiter les infrastructures du Guichet sécurisé unique des collectivités
+publiques neuchâteloises;
+h) de gérer les bases de données relatives aux personnes et entreprises utiles
+à l'ensemble de l'administration;
+i) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
+des bâtiments, le câblage des bâtiments;
+j) de conseiller le service de la santé publique, de participer avec voix
+consultative au conseil d'administration du CIGES SA, et de représenter le
+département dans les organes d'informatique de santé.
+3
+
+Il collabore, en matière informatique, avec les partenaires fédéraux,
+cantonaux et communaux.
+Service des
+communes
+
+Art. 13
+
+1
+
+Le service des communes contrôle:
+
+a) la gestion financière des communes et des syndicats intercommunaux;
+b) la légalité des règlements de ces collectivités.
+2
+
+Il gère la péréquation financière intercommunale et propose les aides
+financières octroyées par le fonds d'aide aux communes.
+3
+
+Il apporte un soutien technique aux collaborations intercommunales et aux
+fusions de communes.
+4
+
+Il exerce en outre des tâches d'information, de conseil et de soutien aux
+communes, en matière juridique, financière et comptable.
+
+Section 4: Dispositions finales
+Dispositions
+particulières
+
+Art. 14 Le département peut arrêter des dispositions particulières concernant
+les tâches et l'organisation interne des services.
 
 Entrée en vigueur
 et publication
 
-Art. 23
+Art. 15
 
-1
+1Le présent règlement entre en vigueur immédiatement.
 
-Le présent règlement entre en vigueur le 1 er janvier 2008.
+2Il sera publié
 
-2
+dans la Feuille officielle et inséré au Recueil de la législation
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
-
-FO 2002 N° 14
-
-7
+5
