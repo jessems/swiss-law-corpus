@@ -4,14 +4,14 @@ sr: "0.672.944.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/447_471_471"
 title: "Abkommen vom 8. November 1966 zwischen der Schweizerischen Eidgenossenschaft und Irland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Briefwechsel und Prot.)"
 lang: "de"
-version: "1984-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/19840425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-19840425-de-pdf-a.pdf"
+version: "2013-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/20131114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-20131114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.944.11
 
-Übersetzung1
+Übersetzung
 
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und Irland
@@ -19,11 +19,11 @@ zur Vermeidung der Doppelbesteuerung
 auf dem Gebiete der Steuern vom Einkommen
 und vom Vermögen
 Abgeschlossen am 8. November 1966
-Von der Bundesversammlung genehmigt am 5. Juni 19672
+Von der Bundesversammlung genehmigt am 5. Juni 19671
 Ratifikationsurkunden ausgetauscht am 16. Februar 1968
 In Kraft getreten am 16. Februar 1968
 
-(Stand am 25. April 1984)
+(Stand am 14. November 2013)
 
 Der Schweizerische Bundesrat
 und
@@ -48,40 +48,37 @@ Art. 2
 Unter das Abkommen fallende Steuern
 
 1. Die Steuern, für die dieses Abkommen gilt, sind
-a.3 in Irland:
+a.2 in Irland:
 die Einkommenssteuer, die Körperschaftssteuer und die Kapitalgewinnsteuer
 (im folgenden mit «irische Steuer» bezeichnet);
+b.
+
+in der Schweiz:
+die von Bund, Kantonen und Gemeinden erhobenen Steuern
 
 AS 1968 447; BBl 1966 II 745
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1968 445
-3
+2
 Fassung gemäss Art. 1 Ziff. 1 des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 
 1
 
 0.672.944.11
-b.
 
-Steuern
+Doppelbesteuerung
 
-in der Schweiz:
-die von Bund, Kantonen und Gemeinden erhobenen Steuern
 (1) vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte) und
 (2) vom Vermögen (Gesamtvermögen, bewegliches und unbewegliches
 Vermögen, Geschäftsvermögen, Kapital und Reserven und andere
 Vermögensteile)
 (im folgenden als «schweizerische Steuer» bezeichnet);
-
 und, bezüglich des Artikels 24, irische und schweizerische Steuern jeder Art, und
 Bezeichnung.
 2. Das Abkommen gilt auch für alle Steuern gleicher oder ähnlicher Art, die künftig
 neben den zur Zeit bestehenden Steuern oder an deren Stelle erhoben werden.
-3.4 Das Abkommen gilt nicht für die an der Quelle erhobene eidgenössische Verrechnungssteuer von Lotteriegewinnen.
+3.3 Das Abkommen gilt nicht für die an der Quelle erhobene eidgenössische Verrechnungssteuer von Lotteriegewinnen.
 4. Sollte Irland künftig eine Steuer vom Vermögen einführen, so wird das Abkommen auch für diese Steuer gelten.
 5. Die zuständigen Behörden der Vertragsstaaten teilen einander am Ende eines
 jeden Jahres die in ihren Steuergesetzen eingetretenen Änderungen mit.
@@ -112,24 +109,25 @@ d.
 
 bedeutet der Ausdruck «Gesellschaft» juristische Personen oder Rechtsträger, die für die Besteuerung wie juristische Personen behandelt werden;
 
-e.5 schliesst der Ausdruck «Irland» alle ausserhalb der Hoheitsgewässer von Irland liegenden Gebiete ein, die nach dem Recht Irlands über den Festlandsockel und in Übereinstimmung mit dem Völkerrecht schon jetzt oder später
-als Gebiete bezeichnet werden, in denen Irland Rechte hinsichtlich des Mee4
-5
+e.4 schliesst der Ausdruck «Irland» alle ausserhalb der Hoheitsgewässer von Irland liegenden Gebiete ein, die nach dem Recht Irlands über den Festlandsockel und in Übereinstimmung mit dem Völkerrecht schon jetzt oder später
+als Gebiete bezeichnet werden, in denen Irland Rechte hinsichtlich des Meeresgrundes und des Meeresuntergrundes sowie ihrer Bodenschätze ausüben
+darf;
+3
+4
 
 2
 
 Fassung gemäss Art. I Ziff. 2 des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 Fassung gemäss Art. II des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
 
-resgrundes und des Meeresuntergrundes sowie ihrer Bodenschätze ausüben
-darf;
-f.6
+f.5
 
 bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft;
 
@@ -171,22 +169,21 @@ Quellen gelten.
 4. Hat nach den Bestimmungen des Abkommens eine in einem Vertragsstaat ansässige Person Anspruch auf Befreiung von der Steuer des anderen Vertragsstaates oder
 auf Ermässigung dieser Steuer, so gilt diese Steuerbefreiung oder -ermässigung in
 gleicher Weise für Erbengemeinschaften, soweit einer oder mehrere der Berechtigten im erstgenannten Staat ansässige Personen sind.
-
-6
+5. Bei Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang nichts anderes erfordert, jeder nicht anders definierte Ausdruck die
+5
 
 Fassung gemäss Art. 11 des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 
 3
 
 0.672.944.11
 
-Steuern
+Doppelbesteuerung
 
-5. Bei Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang nichts anderes erfordert, jeder nicht anders definierte Ausdruck die
 Bedeutung, die ihm nach dem Recht dieses Staates über die Steuern zukommt,
 welche Gegenstand des Abkommens sind.
-Art. 3A7
+Art. 3A6
 
 Wohnsitz
 
@@ -203,7 +200,8 @@ ansässig, so gilt folgendes:
 a)
 
 Die Person gilt als in dem Staat ansässig, in dem sie über eine ständige
-Wohnstätte verfügt; verfügt sie in beiden Staaten über eine ständige Wohnstätte, so gilt sie als in dem Staat ansässig, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat (Mittelpunkt der Lebensinteressen);
+Wohnstätte verfügt; verfügt sie in beiden Staaten über eine ständige
+Wohnstätte, so gilt sie als in dem Staat ansässig, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat (Mittelpunkt der Lebensinteressen);
 
 b)
 
@@ -231,19 +229,17 @@ Betriebsstätte
 1. Im Sinne dieses Abkommens bedeutet der Ausdruck «Betriebsstätte» eine feste
 Geschäftseinrichtung, in der die Tätigkeit des Unternehmens ganz oder teilweise
 ausgeübt wird.
-
-7
+2. Der Ausdruck «Betriebsstätte» umfasst insbesondere:
+6
 
 4
 
 Eingefügt durch Art. III des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
-0.672.944.11
-
-2. Der Ausdruck «Betriebsstätte» umfasst insbesondere:
 a.
 
 einen Ort der Leitung,
@@ -259,6 +255,8 @@ eine Geschäftsstelle,
 d.
 
 eine Fabrikationsstätte,
+
+0.672.944.11
 
 e.
 
@@ -311,15 +309,13 @@ Vertreter ausübt, sofern diese Person im Rahmen ihrer ordentlichen Geschäftst�
 6. Allein dadurch, dass eine in einem Vertragsstaat ansässige Gesellschaft eine
 Gesellschaft beherrscht oder von einer Gesellschaft beherrscht wird, die in dem
 anderen Vertragsstaat ansässig ist oder dort (entweder durch eine Betriebsstätte oder
-
+in anderer Weise) ihre Tätigkeit ausübt, wird eine der beiden Gesellschaften nicht
+zur Betriebsstätte der anderen.
 5
 
 0.672.944.11
 
-Steuern
-
-in anderer Weise) ihre Tätigkeit ausübt, wird eine der beiden Gesellschaften nicht
-zur Betriebsstätte der anderen.
+Doppelbesteuerung
 
 Abschnitt III
 Besteuerung des Einkommens
@@ -356,18 +352,20 @@ als selbständiges Unternehmen ausgeübt hätte und im Verkehr mit dem Unternehm
 3. Bei der Ermittlung der Gewinne einer Betriebsstätte werden die für diese Betriebsstätte entstandenen Aufwendungen, einschliesslich der Geschäftsführungs- und
 allgemeinen Verwaltungskosten, zum Abzug zugelassen, gleichgültig, ob sie in dem
 Staat, in dem die Betriebsstätte liegt, oder anderswo entstanden sind.
+
 4. a.
 
 6
 
 Absatz 2 schliesst nicht aus, dass ein Vertragsstaat die einer Betriebsstätte
-zuzurechnenden Gewinne durch Aufteilung der Gesamtgewinne des Unter-
+zuzurechnenden Gewinne durch Aufteilung der Gesamtgewinne des Unternehmens auf seine einzelnen Teile unter Anrechnung eines Voraus zugunsten des Sitzes des Unternehmens von höchstens 10 vom Hundert der Ge-
 
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
 
-nehmens auf seine einzelnen Teile unter Anrechnung eines Voraus zugunsten des Sitzes des Unternehmens von höchstens 10 vom Hundert der Gesamtgewinne ermittelt; die Art der angewendeten Gewinnaufteilung muss
+samtgewinne ermittelt; die Art der angewendeten Gewinnaufteilung muss
 jedoch so sein, dass das Ergebnis mit den Grundsätzen dieses Artikels übereinstimmt.
 b.
 
@@ -384,9 +382,9 @@ wird einer Betriebsstätte kein Gewinn zugerechnet.
 behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
 Art. 7
 
-Seeschiffahrt und Luftfahrt
+Schiffahrt7 und Luftfahrt
 
-Gewinne eines Unternehmens aus dem Betrieb von Seeschiffen oder Luftfahrzeugen
+Gewinne eines Unternehmens aus dem Betrieb von Schiffen8 oder Luftfahrzeugen
 im internationalen Verkehr (einschliesslich der im Luftverkehr aus der Beteiligung
 an einem Pool, an einer gemeinsamen Betriebsorganisation oder an einer internationalen Betriebskörperschaft erzielten Gewinne) können nur in dem Vertragsstaat
 besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
@@ -394,7 +392,7 @@ Art. 8
 
 Verbundene Unternehmen
 
-Wenn
+1. Wenn
 a.
 
 ein Unternehmen eines Vertragsstaates unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder am Kapital eines Unternehmens des anderen Vertragsstaates beteiligt ist, oder
@@ -404,98 +402,92 @@ b.
 dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der
 Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und eines Unternehmens des anderen Vertragsstaates beteiligt sind,
 
-und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese
-Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den
-Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
+und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander verein7
+8
+
+Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) formlos berichtigt.
+Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass
+vorgenommen.
 
 7
 
 0.672.944.11
-Art. 98
 
-Steuern
+Doppelbesteuerung
+
+baren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen
+dieses Unternehmens zugerechnet und entsprechend besteuert werden.
+2.9 Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen
+des anderen Vertragsstaats in diesem anderen Staat besteuert worden ist, und handelt
+es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen
+miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende
+Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung
+sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit
+erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.
+Art. 910
 
 Dividenden
 
-1. a.
+1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
+anderen Vertragsstaat ansässige Person zahlt, können im anderen Staat besteuert
+werden.
+2. Diese Dividenden können jedoch auch im Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert
+werden; die Steuer darf aber, wenn die zur Nutzung der Dividenden berechtigte
+Person im anderen Vertragsstaat ansässig ist, 15 Prozent des Bruttobetrags der
+Dividenden nicht übersteigen.
+3. Ungeachtet von Absatz 2 nimmt der Vertragsstaat, in dem die die Dividenden
+zahlende Gesellschaft ansässig ist, die bezahlten Dividenden von der Besteuerung
+aus, wenn die zur Nutzung der Dividenden berechtigte Person:
+a)
 
-Dividenden, die eine in Irland ansässige Gesellschaft an eine in der Schweiz
-ansässige Person zahlt, können in der Schweiz besteuert werden.
+eine im anderen Vertragsstaat ansässige Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über mindestens 10 Prozent des Kapitals
+der die Dividenden zahlenden Gesellschaft verfügt;
 
-b.
+b)
 
-Hat eine in der Schweiz ansässige Person nach Absatz 2 dieses Artikels für
-diese Dividende Anspruch auf eine Steuergutschrift, so kann auch in Irland
-nach dem irischen Recht eine Steuer auf dem um den Betrag der Steuergutschrift erhöhten Betrag oder Wert dieser Dividende zu einem 15 vom Hundert nicht übersteigenden Satz erhoben werden.
+eine Vorsorgeeinrichtung ist; oder
 
-c.
+c)
 
-Vorbehaltlich der vorstehenden Bestimmungen sind Dividenden, die eine in
-Irland ansässige Gesellschaft an eine in der Schweiz ansässige nutzungsberechtigte Person zahlt, von jeglicher Steuer befreit, die in Irland auf Dividenden erhoben werden kann.
+die Nationalbank des anderen Vertragsstaats ist.
 
-2. Eine in der Schweiz ansässige Person, die Dividenden aus einer in Irland ansässigen Gesellschaft bezieht, hat vorbehaltlich des Absatzes 3 dieses Artikels und vorausgesetzt, dass sie der nutzungsberechtigte Empfänger dieser Dividenden ist, Anspruch auf diejenige damit verbundene Steuergutschrift, die einer in Irland
-ansässigen natürlichen Person zustehen würde, wenn sie diese Dividenden bezogen
-hätte, und auf die Zahlung desjenigen Betrages der Steuergutschrift, der die von ihr
-geschuldete irische Steuer übersteigt.
-3. Absatz 2 dieses Artikels ist nicht anzuwenden, wenn der nutzungsberechtigte
-Empfänger der Dividenden eine Gesellschaft ist, die entweder allein oder zusammen
-mit einer oder mehreren verbundenen Gesellschaften unmittelbar oder mittelbar über
-mindestens 25 vom Hundert der Stimmrechte der die Dividenden zahlenden Gesellschaft verfügt. Bei Anwendung dieses Absatzes gelten zwei Gesellschaften als
-verbunden, wenn eine Gesellschaft unmittelbar oder mittelbar von der anderen
-Gesellschaft beherrscht wird oder beide Gesellschaften unmittelbar oder mittelbar
-von einer dritten Gesellschaft beherrscht werden.
-4. Dividenden, die eine in der Schweiz ansässige Gesellschaft an eine in Irland
-ansässige Person zahlt, können in Irland besteuert werden. Diese Dividenden können
-auch in der Schweiz nach schweizerischem Recht besteuert werden; aber wenn der
-nutzungsberechtigte Empfänger der Dividenden in Irland ansässig ist, darf die Steuer
-nicht übersteigen;
-
-8
+4. Die Absätze 2 und 3 berühren nicht die Besteuerung der Gesellschaft in Bezug
+auf die Gewinne, aus denen die Dividenden gezahlt werden.
+Die zuständigen Behörden der Vertragsstaaten regeln die Anwendbarkeit dieser
+Absätze in gegenseitigem Einvernehmen.
+5. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
+aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten, ausgenommen Forderungen, mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des
+9
+10
 
 8
 
-a.
+Eingefügt durch Art. I des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
+Fassung gemäss Art. II des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
 
-5 vom Hundert des Bruttobetrags der Dividenden, wenn der nutzungsberechtigte Empfänger eine Gesellschaft ist, die unmittelbar oder mittelbar über
-mindestens 25 vom Hundert der Stimmrechte der die Dividenden zahlenden
-Gesellschaft verfügt;
-
-b.
-
-15 vom Hundert des Bruttobetrags der Dividenden in allen anderen Fällen.
-Solange jedoch Absatz 3 dieses Artikels anwendbar ist, tritt anstelle des in
-Buchstabe a. dieses Absatzes vorgesehenen Satzes von 5 vom Hundert ein
-Satz von 10 vom Hundert.
-
-Fassung gemäss Art. IV des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981) und in Kraft seit 25. April 1984 (SR 0.672.944.111).
-
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
 
-5. Die vorstehenden Absätze dieses Artikels berühren nicht die Besteuerung der
-Gesellschaft in bezug auf Gewinne, aus denen die Dividenden gezahlt werden.
-6. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
-aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus
-sonstigen Gesellschaftsanteilen stammende Einkünfte oder Ausschüttungen, die
-nach dem Steuerrecht des Staates, in dem die ausschüttende Gesellschaft ansässig
-ist, den Einkünften aus Aktien gleichgestellt sind.
-7. Die Absätze 1, 2 und 4 dieses Artikels sind nicht anzuwenden, wenn der in einem
-Vertragsstaat ansässige nutzungsberechtigte Empfänger im anderen Vertragsstaat, in
+Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus
+Aktien gleichgestellt sind.
+6. Die Absätze 1–3 sind nicht anwendbar, wenn die in einem Vertragsstaat ansässige, zur Nutzung der Dividenden berechtigte Person im anderen Vertragsstaat, in
 dem die die Dividenden zahlende Gesellschaft ansässig ist, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine
-dort gelegene feste Einrichtung ausübt und die Beteiligung, für die die Dividenden
-gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört.
-In diesem Fall ist Artikel 6 beziehungsweise Artikel 13 anzuwenden.
-8. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
+dort gelegene feste Einrichtung ausübt und wenn die Beteiligung, für die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung
+gehört. In einem solchen Fall ist, je nachdem, Artikel 6 oder Artikel 13 anwendbar.
+7. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
 Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
 eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
 die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
 Betriebsstätte oder festen Einrichtung gehört, noch Gewinne der Gesellschaft einer
-Steuer für nichtausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
-Dividenden oder die nichtausgeschütteten Gewinne ganz oder teilweise aus im
+Steuer für nicht ausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
+Dividenden oder die nicht ausgeschütteten Gewinne ganz oder teilweise aus im
 anderen Staat erzielten Gewinnen oder Einkünften bestehen.
-9. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen wie dieser Artikel anzuwenden ist.
 Art. 10
 
 Zinsen
@@ -513,17 +505,17 @@ zu dieser Betriebsstätte gehört. In diesem Fall ist Artikel 6 anzuwenden.
 einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Zinsen,
 gemessen an der zugrunde liegenden Forderung, den Betrag, den Schuldner und
 Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dieser Artikel nur auf
-9
-
-0.672.944.11
-
-Steuern
-
 diesen letzten Betrag angewendet. In diesem Fall kann der übersteigende Betrag
 nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen
 Bestimmungen dieses Abkommens besteuert werden.
 5. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie dieser Artikel anzuwenden ist.
+
+9
+
+0.672.944.11
 Art. 11
+
+Doppelbesteuerung
 
 Lizenzgebühren
 
@@ -542,7 +534,7 @@ Schuldner und Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dies
 Artikel nur auf diesen letzten Betrag angewendet. In diesem Fall kann der übersteigende Betrag nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der
 anderen Bestimmungen dieses Abkommens besteuert werden.
 5. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie dieser Artikel anzuwenden ist.
-Art. 129
+Art. 1211
 
 Gewinne aus der Veräusserung von Vermögen
 
@@ -550,22 +542,24 @@ Gewinne aus der Veräusserung von Vermögen
 2. Gewinne aus der Veräusserung von beweglichem Vermögen, das Betriebsvermögen einer Betriebsstätte darstellt, die ein Unternehmen eines Vertragsstaates in dem
 anderen Vertragsstaat hat, oder das zu einer festen Einrichtung gehört, über die eine
 in einem Vertragsstaat ansässige Person für die Ausübung eines freien Berufes in
-9
-
-10
-
-Fassung gemäss Art. V des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
-
-0.672.944.11
-
 dem anderen Vertragsstaat verfügt, einschliesslich derartiger Gewinne, die bei der
 Veräusserung einer solchen Betriebsstätte (allein oder zusammen mit dem übrigen
 Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können in dem
 anderen Staat besteuert werden. Jedoch können Gewinne aus der Veräusserung des
 in Artikel 21 Absatz 3 genannten beweglichen Vermögens nur in dem Vertragsstaat
+
+11
+
+10
+
+Fassung gemäss Art. V des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
+Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
+
+0.672.944.11
+
 besteuert werden, in dem dieses bewegliche Vermögen nach dem erwähnten Artikel
 besteuert werden kann.
 3. Gewinne aus der Veräusserung von Aktien einer Gesellschaft, deren Vermögen
@@ -610,20 +604,20 @@ b.
 die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt
 werden, der nicht in dem anderen Staat ansässig ist, und
 
-11
-
-0.672.944.11
 c.
-
-Steuern
 
 die Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung
 getragen werden, die der Arbeitgeber in dem anderen Staat hat.
 
 3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen
-für unselbständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges im
-internationalen Verkehr ausgeübt wird, in dem Vertragsstaat besteuert werden, in
-dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
+für unselbständige Arbeit, die an Bord eines Schiffes oder Luftfahrzeuges im inter11
+
+0.672.944.11
+
+Doppelbesteuerung
+
+nationalen Verkehr ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem
+sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 Art. 15
 
 Aufsichtsrats- und Verwaltungsratsvergütungen
@@ -668,14 +662,16 @@ ihm diese Zahlungen aus Quellen ausserhalb des anderen Staates zufliessen.
 einem Vertragsstaat oder ein Lehrling eines Unternehmens in diesem Vertragsstaat,
 der in dem anderen Vertragsstaat insgesamt nicht länger als 100 Tage im Laufe eines
 Steuerjahres beschäftigt ist und dessen Anstellung unmittelbar mit seinem Studium
+oder seiner Ausbildung zusammenhängt, wird für die Vergütungen aus dieser Tätigkeit in dem anderen Staat nicht besteuert.
+
 12
 
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
-0.672.944.11
-
-oder seiner Ausbildung zusammenhängt, wird für die Vergütungen aus dieser Tätigkeit in dem anderen Staat nicht besteuert.
 Art. 20
+
+0.672.944.11
 
 Nicht ausdrücklich erwähnte Einkünfte
 
@@ -689,15 +685,14 @@ Art. 21
 2. Bewegliches Vermögen, das Betriebsvermögen einer Betriebsstätte eines Unternehmens darstellt oder das zu einer der Ausübung eines freien Berufes dienenden
 festen Einrichtung gehört, kann in dem Vertragsstaat besteuert werden, in dem sich
 die Betriebsstätte oder die feste Einrichtung befindet.
-3. Seeschiffe und Luftfahrzeuge im internationalen Verkehr sowie bewegliches
-Vermögen, das dem Betrieb dieser Schiffe und Luftfahrzeuge dient, können nur in
-dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
+3. Schiffe und Luftfahrzeuge im internationalen Verkehr sowie bewegliches Vermögen, das dem Betrieb dieser Schiffe und Luftfahrzeuge dient, können nur in dem
+Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 4. Alle anderen Vermögensteile einer in einem Vertragsstaat ansässigen Person
 können nur in diesem Staat besteuert werden.
 
 Abschnitt V
 Methoden zur Vermeidung der Doppelbesteuerung
-Art. 2210
+Art. 2212
 
 Vermeidung der Doppelbesteuerung
 
@@ -705,25 +700,24 @@ Vermeidung der Doppelbesteuerung
 Land ausserhalb Irlands zu zahlenden Steuer auf die irische Steuer (die die nachstehenden allgemeinen Grundsätze nicht beeinträchtigen soll)
 a.
 
-10
+12
 
 wird die nach dem schweizerischen Recht und nach diesem Abkommen auf
 Einkünften, Gewinnen oder steuerbaren Veräusserungsgewinnen aus
 schweizerischen Quellen unmittelbar oder im Abzugsweg zu zahlende
 schweizerische Steuer (unter Ausschluss, im Falle einer Dividende, der
 Steuer auf dem Gewinn, aus dem die Dividende gezahlt wird) auf jene irische Steuer angerechnet, die auf den gleichen Gewinnen, Einkünften oder
+steuerbaren Veräusserungsgewinnen erhoben wird, auf denen die schweizerische Steuer berechnet worden ist;
 
 Fassung gemäss Art. Vl des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
 
 13
 
 0.672.944.11
-
-Steuern
-
-steuerbaren Veräusserungsgewinnen erhoben wird, auf denen die schweizerische Steuer berechnet worden ist;
 b.
+
+Doppelbesteuerung
 
 wird im Falle einer Dividende, die von einer in der Schweiz ansässigen Gesellschaft an eine Gesellschaft gezahlt wird, die in Irland ansässig ist und in
 der die Dividenden zahlende Gesellschaft unmittelbar oder mittelbar über
@@ -739,13 +733,14 @@ diese Einkünfte oder dieses Vermögen von der Steuer aus; diese Befreiung gilt
 jedoch für Gewinne, mit denen sich Artikel 12 Absatz 3 befasst, nur dann, wenn die
 tatsächliche Besteuerung dieser Gewinne in Irland nachgewiesen wird.
 3. Bezieht eine in der Schweiz ansässige Person Dividenden, die nach Artikel 9
-Absatz 1 Buchstabe b. in Irland besteuert werden können, so gewährt die Schweiz
-dieser Person auf Antrag eine Entlastung. Diese Entlastung besteht
+Absatz 213. in Irland besteuert werden können, so gewährt die Schweiz dieser Person
+auf Antrag eine Entlastung. Diese Entlastung besteht
 a.
 
-in der Anrechnung der nach Artikel 9 Absatz 1 Buchstabe b. in Irland erhobenen Steuer auf die vom Einkommen dieser Person geschuldete schweizerische Steuer, wobei der anzurechnende Betrag jedoch den Teil der von der
-Anrechnung ermittelten schweizerischen Steuer nicht übersteigen darf, der
-auf die Dividenden entfällt, oder
+in der Anrechnung der nach Artikel 9 Absatz 2. in Irland erhobenen Steuer
+auf die vom Einkommen dieser Person geschuldete schweizerische Steuer,
+wobei der anzurechnende Betrag jedoch den Teil der von der Anrechnung
+ermittelten schweizerischen Steuer nicht übersteigen darf, der auf die Dividenden entfällt, oder
 
 b.
 
@@ -767,9 +762,15 @@ Schweiz ansässig wäre.
 Einkünfte und Gewinne aus der Veräusserung von Vermögen, die eine in einem
 Vertragsstaat ansässige Person bezieht und die nach dem Abkommen im anderen
 Vertragsstaat besteuert werden können, als aus diesem anderen Staat stammend.
+13
 
 14
 
+Ausdruck gemäss Art. III des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
+Die Änd. wurde im ganzen Text berücksichtigt.
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
@@ -813,22 +814,25 @@ dem in der Schweiz geltenden Recht errichtet worden sind.
 in dem anderen Vertragsstaat hat, darf in dem anderen Staat nicht ungünstiger sein
 als die Besteuerung von Unternehmen des anderen Staates, die die gleiche Tätigkeit
 ausüben.
-3. A.11 Sofern nicht Artikel 8, Artikel 9 Absatz 6, Artikel 10 Absatz 4 anzuwenden
+3.A.14 Sofern nicht Artikel 8, Artikel 9 Absatz 515, Artikel 10 Absatz 4 anzuwenden
 ist, sind Zinsen, Lizenzgebühren und andere Entgelte, die ein Unternehmen eines
 Vertragsstaats an eine im anderen Vertragsstaat ansässige Person zahlt, bei der
-Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens unter den gleichen
-Bedingungen wie Zahlungen an eine im erstgenannten Staat ansässige Person zum
-11
+14
+15
 
 Eingefügt durch Art. VII des Prot. vom 24. Okt. 1980, von der BVers genehmigt am
-16. Dez. 1981 und in Kraft seit 25. April 1984 (SR 0.672.944.111).
+16. Dez. 1981 und in Kraft seit 25. April 1984 (AS 1984 522 521; BBl 1981 II 645).
+Ausdruck gemäss Art. IV Abs. 1 des Prot. vom 26. Jan. 2012, von der BVers genehmigt
+am 21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
 
 15
 
 0.672.944.11
 
-Steuern
+Doppelbesteuerung
 
+Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens unter den gleichen
+Bedingungen wie Zahlungen an eine im erstgenannten Staat ansässige Person zum
 Abzug zuzulassen. Dementsprechend sind Schulden, die ein Unternehmen eines
 Vertragsstaats gegenüber einer im anderen Vertragsstaat ansässigen Person hat, bei
 der Ermittlung des steuerpflichtigen Vermögens dieses Unternehmens unter den
@@ -839,13 +843,9 @@ erstgenannten Vertragsstaat weder einer Besteuerung noch einer damit zusammenhä
 die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen andere
 ähnliche Unternehmen des erstgenannten Staates unterworfen sind oder unterworfen
 werden können.
-5. Dieser Artikel ist nicht so auszulegen, als verpflichte er einen Vertragsstaat, den
-in dem anderen Vertragsstaat ansässigen Personen Steuerfreibeträge, -vergünstigungen und -ermässigungen auf Grund des Personenstandes oder der Familienlasten
-zu gewähren, die er den in seinem Gebiet ansässigen Personen gewährt, noch als
-verpflichte er Irland dazu, schweizerischen Staatsangehörigen Vergünstigungen oder
-Befreiungen zuzugestehen, die nach der Finance (Profits of Certain Mines) (Temporary Relief from Taxation) Act, 1956 (No. 8 of 1956), oder nach Teil II der Finance
-(Miscellaneous Provisions) Act, 1956 (No. 47 of 1956) in der jeweils geltenden
-Fassung gewährt werden.
+5.16 Die Bestimmungen dieses Artikels sind nicht so auszulegen, als verpflichteten
+sie einen Vertragsstaat, den im anderen Vertragsstaat ansässigen Personen Steuerfreibeträge, -vergünstigungen und -ermässigungen aufgrund des Personenstandes
+oder der Familienlasten zu gewähren, die er seinen ansässigen Personen gewährt.
 6. In diesem Artikel bedeutet der Ausdruck «Besteuerung» Steuern jeder Art und
 Bezeichnung.
 Art. 25
@@ -865,6 +865,12 @@ behandelt sind, vermieden werden kann.
 Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 16
 
+16
+
+Fassung gemäss Art. IV Abs. 2 des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
@@ -872,7 +878,61 @@ Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
-Art. 26
+Art. 2617
+
+Informationsaustausch
+
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts über die unter das Abkommen fallenden Steuern voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung nicht
+dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1 nicht
+eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen; sie dürfen nur den Personen oder Behörden, einschliesslich
+der Gerichte und der Verwaltungsbehörden, zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung
+oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten
+Steuern oder mit der Aufsicht über die vorgenannten Personen oder Behörden befasst sind. Diese Personen oder Behörden dürfen die Informationen nur für diese
+Zwecke verwenden. Sie können die Informationen in einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen für andere
+Zwecke verwenden, wenn solche Informationen nach dem Recht beider Staaten für
+solche andere Zwecke verwendet werden können und die zuständige Behörde des
+übermittelnden Staates dieser anderen Verwendung zustimmt.
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat um Informationen nach diesem Artikel, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung dieser Informationen, selbst wenn dieser andere Staat sie für seine eigenen
+steuerlichen Zwecke nicht benötigt. Die im vorhergehenden Satz enthaltene Ver17
+
+Eingefügt durch Art. V Abs. 1 des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
+
+17
+
+0.672.944.11
+
+Doppelbesteuerung
+
+pflichtung unterliegt den Beschränkungen nach Absatz 3, die jedoch in keinem Fall
+so auszulegen sind, dass ein Vertragsstaat die Erteilung von Informationen nur
+deshalb ablehnen kann, weil er kein innerstaatliches Interesse an solchen Informationen hat.
+5. Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
+Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
+Treuhänder befinden oder weil sie sich auf Eigentumsrechte an einer Person beziehen. Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats über
+die Befugnis, die Offenlegung der in diesem Absatz genannten Informationen
+durchzusetzen, sofern dies für die Erfüllung der Verpflichtungen nach diesem Absatz erforderlich ist.
+Art. 2718
 
 Diplomatische und konsularische Beamte
 
@@ -891,9 +951,20 @@ oder Beamte sowie nicht für Angehörige diplomatischer oder konsularischer Vert
 keinem der beiden Vertragsstaaten für Zwecke der Steuern vom Einkommen und
 vom Vermögen als dort ansässig behandelt werden.
 
+18
+
+18
+
+Ursprünglich: Art. 26.
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
+Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
+
+0.672.944.11
+
 Abschnitt VII
 Schlussbestimmungen
-Art. 27
+Art. 2819
 
 Inkrafttreten
 
@@ -912,16 +983,11 @@ b.
 
 in der Schweiz:
 für die Steuerjahre, die am oder nach dem 1. Januar 1965 beginnen.
-17
-
-0.672.944.11
-
-Steuern
 
 3. Die Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung
-Irlands vom 18. Juni 195812 betreffend die Besteuerung von Unternehmungen der
+Irlands vom 18. Juni 195820 betreffend die Besteuerung von Unternehmungen der
 Schiff- und Luftfahrt wird mit dem Inkrafttreten dieses Abkommens aufgehoben.
-Art. 28
+Art. 2921
 
 Ausserkrafttreten
 
@@ -929,6 +995,11 @@ Dieses Abkommen bleibt auf unbestimmte Zeit in Kraft; jeder Vertragsstaat kann e
 aber nach dem Jahre 1971 auf diplomatischem Wege unter Einhaltung einer Frist
 von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. In diesem
 Fall findet das Abkommen nicht mehr Anwendung
+
+19
+20
+21
+
 a.
 
 in Irland:
@@ -941,6 +1012,16 @@ b.
 in der Schweiz:
 für die Steuerjahre, die am oder nach dem 1. Januar des auf die Kündigung
 folgenden Kalenderjahres beginnen.
+
+Ursprünglich: Art. 27.
+[AS 1960 341]
+Ursprünglich: Art. 28.
+
+19
+
+0.672.944.11
+
+Doppelbesteuerung
 
 Zu Urkund dessen haben die Bevollmächtigten dieses Abkommen unterzeichnet und
 mit ihren Siegeln versehen.
@@ -956,18 +1037,15 @@ Julien Rossat
 
 Proinsias Mac Aogáin
 
-12
+20
 
-18
-
-[AS 1960 341]
-
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
 
 0.672.944.11
 
 Briefwechsel vom 8. November 1966
-Übersetzung13
+Übersetzung22
 Schweizerische Botschaft
 
 Dublin, den 8. November 1966
@@ -980,19 +1058,18 @@ Namen des Schweizerischen Bundesrates zu bestätigen, dass im gegenseitigen
 Einvernehmen sowohl die ordentlichen als auch die ausserordentlichen Steuern vom
 Einkommen und vom Vermögen unter Artikel 2 des genannten Abkommens fallen.
 Ich versichere Sie, Herr Minister, meiner ausgezeichneten Hochachtung.
-
 Julien Rossat
 
-13
+22
 
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 
-19
+21
 
 0.672.944.11
 
-Steuern
+Doppelbesteuerung
 
 Übersetzung aus dem englischen Originaltext
 Ministerium
@@ -1006,7 +1083,189 @@ Schweizerischen Eidgenossenschaft zur Vermeidung der Doppelbesteuerung auf
 dem Gebiete der Steuern vom Einkommen und vom Vermögen beehre ich mich, im
 Namen der Regierung von Irland zu bestätigen, dass im gegenseitigen Einvernehmen sowohl die ordentlichen als auch die ausserordentlichen Steuern vom Einkommen und vom Vermögen unter Artikel 2 des genannten Abkommens fallen.
 Ich benütze auch diesen Anlass, um Sie, Exzellenz, meiner ausgezeichneten Hochachtung zu versichern.
-
 Proinsias Mac Aogáin
 
-20
+22
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
+Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
+
+0.672.944.11
+
+Protokoll23
+
+Die Schweizerische Eidgenossenschaft
+und
+Irland
+haben sich bei der Unterzeichnung des Protokolls zwischen der Schweizerischen
+Eidgenossenschaft und Irland zur Änderung des am 8. November 1966 in Dublin
+unterzeichneten Abkommens zur Vermeidung der Doppelbesteuerung auf dem
+Gebiet der Steuern vom Einkommen und vom Vermögen in der Fassung des am
+24. Oktober 1980 in Dublin unterzeichneten Änderungsprotokolls auf die folgenden
+Bestimmungen geeinigt, die einen integrierenden Bestandteil des Abkommens
+bilden.
+1. Zu Art. 3A Abs. 1
+a)
+
+Es besteht Einvernehmen darüber, dass der Ausdruck «eine in einem Vertragsstaat ansässige Person» Folgendes einschliesst:
+(i) diesen Staat oder eine politische Unterabteilung oder lokale Körperschaft dieses Staates, einschliesslich jeder in vollständigem Besitz dieses Staates, dieser Unterabteilung oder dieser Körperschaft stehenden
+Einrichtung, Fonds oder Vertretung;
+(ii) in diesem Staat errichtete Vorsorgeeinrichtungen; und
+(iii) Organisationen, die ausschliesslich zu religiösen, wohltätigen, wissenschaftlichen, kulturellen, sportlichen oder Ausbildungszwecken (oder
+zu mehreren dieser Zwecke) gegründet und geführt werden und die in
+einem Vertragsstaat gemäss seinem Recht ansässig sind, ungeachtet der
+Tatsache, dass ein Teil oder die Gesamtheit ihrer Einkünfte oder ihrer
+Gewinne gemäss dem innerstaatlichen Recht dieses Staates steuerbefreit sein kann.
+
+b)
+
+Es besteht ebenfalls Einvernehmen darüber, dass ein in Irland errichteter,
+kollektiver vertraglicher Anlagefonds («Common Contractual Fund») nicht
+als eine in Irland ansässige Person gilt und für Zwecke der Gewährung von
+Abkommensvorteilen als steuerlich transparent betrachtet wird.
+
+2. Zu Art. 9 Abs. 3 Bst. b
+Es besteht Einvernehmen darüber, dass der Ausdruck «Vorsorgeeinrichtung» folgende Einrichtungen sowie alle gleichen oder im Wesentlichen vergleichbaren
+Einrichtungen umfasst, die aufgrund von nach der Unterzeichnung des Protokolls
+erlassenen Gesetzen errichtet werden:
+a)
+23
+
+in Irland:
+
+Eingefügt durch Art. VI des Prot. vom 26. Jan. 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 14. Nov. 2013 (AS 2013 4349 4347; BBl 2012 5743).
+
+23
+
+0.672.944.11
+
+Doppelbesteuerung
+
+(i) «the National Pension Reserve Fund»,
+(ii) sämtliche Pläne und Modelle nach «Part 30 of the Taxes Consolidation
+Act 1997»;
+b)
+
+in der Schweiz sämtliche Pläne und Modelle nach:
+(i) dem Bundesgesetz vom 20. Dezember 194624 über die Alters- und Hinterlassenenversicherung,
+(ii) dem Bundesgesetz vom 19. Juni 195925 über die Invalidenversicherung,
+(iii) dem Bundesgesetz vom 6. Oktober 200626 über Ergänzungsleistungen
+zur Alters-, Hinterlassenen- und Invalidenversicherung,
+(iv) dem Bundesgesetz vom 25. Juni 198227 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge, einschliesslich der nicht registrierten Vorsorgeeinrichtungen, die berufliche Vorsorgepläne anbieten, und
+(v) den mit der beruflichen Vorsorge vergleichbaren anerkannten Formen
+der gebundenen Selbstvorsorge gemäss Artikel 82 des Bundesgesetzes
+vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+
+3. Zu Art. 12 Abs. 4
+Wenn:
+a)
+
+eine in Irland beheimatete («domiciled») natürliche Person ihre Ansässigkeit
+in Irland aufgibt;
+
+b)
+
+sie Vermögen veräussert, das sie vor dem ersten Tag des Jahres erworben
+hat, in dem sie ihre Ansässigkeit in Irland, wie in Buchstabe a erwähnt, aufgegeben hat; und
+
+c)
+
+sie innerhalb von 5 Jahren, nachdem sie ihre Ansässigkeit in Irland aufgegeben hat, wieder in Irland ansässig wird;
+
+schränken die Bestimmungen von Absatz 4 das Recht von Irland nicht ein, die
+natürliche Person nach seinem Recht in Bezug auf diese Veräusserung zu besteuern,
+wobei der Steuerbetrag den Steuerbetrag nicht übersteigen darf, der auf dem Gewinn
+aus einer angenommenen Veräusserung durch die natürliche Person dieses Vermögens zum Verkehrswert am Tag unmittelbar vor dem ersten Tag des Jahres erhoben
+werden würde, in dem die Person ihre Ansässigkeit in Irland, wie in Buchstabe a
+erwähnt, aufgegeben hat.
+4. Zu Art. 25
+Es besteht Einvernehmen darüber, dass die Regierung von Irland, sollte Irland zu
+irgendeinem Zeitpunkt nach dem Datum der Unterzeichnung dieses Protokolls in
+einem seiner Doppelbesteuerungsabkommen eine Schiedsklausel vereinbaren, umgehend den Schweizerischen Bundesrat informiert und dass die zuständigen Behör24
+25
+26
+27
+
+24
+
+SR 831.10
+SR 831.20
+SR 831.30
+SR 831.40
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der
+Steuern vom Einkommen und vom Vermögen. Abk. mit Irland
+
+0.672.944.11
+
+den beider Staaten unverzüglich in Verhandlungen treten zur Aufnahme einer
+Schiedsklausel unter Berücksichtigung von Artikel 25 Absatz 5 des OECD-Musterabkommens in das vorliegende Abkommen.
+5. Zu Art. 26
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass der Zweck der Verweisung auf Informationen, die voraussichtlich erheblich sind, darin besteht, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, «fishing expeditions» zu
+betreiben oder um Informationen zu ersuchen, deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist.
+
+c)
+
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Begehrens um Informationsaustausch nach Artikel 26 den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+(i) die Identität der in eine Überprüfung oder Untersuchung einbezogenen
+Person;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) soweit bekannt, den Namen und die Adresse der mutmasslichen Inhaberin oder des mutmasslichen Inhabers der verlangten Informationen.
+Während dieser Buchstabe wichtige verfahrenstechnische Anforderungen
+enthält, die «fishing expeditions» vermeiden sollen, sind die Unterabsätze
+i–v so auszulegen, dass sie einen wirksamen Informationsaustausch nicht
+behindern.
+
+d)
+
+Es besteht Einvernehmen darüber, dass Artikel 26 die Vertragsstaaten nicht
+dazu verpflichtet, Informationen auf automatischer oder spontaner Basis
+auszutauschen.
+
+e)
+
+Es besteht Einvernehmen darüber, dass im Fall des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten
+bleiben, bevor die Informationen an den ersuchenden Staat übermittelt werden. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmungen dazu dienen, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezwecken, den wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.
+25
+
+0.672.944.11
+
+Doppelbesteuerung
+
+Artikel VII Absatz 2 des Änderungsprotokolls vom 26. Januar 201228
+2. Dieses Protokoll tritt mit dem Austausch der Ratifikationsurkunden in Kraft.
+Seine Bestimmungen finden Anwendung:
+
+28
+
+26
+
+a)
+
+hinsichtlich der an der Quelle erhobenen Steuer auf Beträge, die am oder
+nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Kalenderjahres gezahlt oder gutgeschrieben werden;
+
+b)
+
+hinsichtlich Artikel 26 dieses Abkommens auf Informationen, die sich auf
+Steuer- oder Geschäftsjahre beziehen, die am oder nach dem 1. Januar des
+auf das Inkrafttreten dieses Protokolls folgenden Kalenderjahres beginnen;
+
+c)
+
+hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem
+1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Jahres beginnen.
+
+AS 2013 4349 4347; BBl 2012 5743

@@ -4,8 +4,8 @@ sr: "0.672.944.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/447_471_471"
 title: "Convenzione dell'8 novembre 1966 tra la Confederazione Svizzera e l'Irlanda, intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Scambio di lettere e Prot.)"
 lang: "it"
-version: "1984-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/19840425/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-19840425-it-pdf-a.pdf"
+version: "2013-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/20131114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-20131114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 5 giugno 19672
 Istrumenti di ratificazione scambiati il 16 febbraio 1968
 Entrata in vigore il 16 febbraio 1968
 
-(Stato 25 aprile 1984)
+(Stato 14 novembre 2013)
 
 Il Consiglio federale svizzero
 e
@@ -56,15 +56,15 @@ presente Raccolta.
 2
 RU 1968 469
 3
-Nuovo testo giusta l’art. I n. 1 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981
-e in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+Nuovo testo giusta l’art. I n. 1 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic.
+1981, in vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
 
 1
 
 0.672.944.11
 b.
 
-Imposte
+Doppia imposizione
 
 Per quanto riguarda la Svizzera:
 le imposte federali, cantonali e comunali
@@ -93,6 +93,11 @@ Definizioni di carattere generale
 
 1. Ai fini della presente convenzione, a meno che il contesto non richieda una
 diversa interpretazione:
+
+4
+
+2
+
 a.
 
 le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano
@@ -112,24 +117,15 @@ d.
 il termine «società» designa le persone giuridiche o gli enti assimilati alle
 persone giuridiche ai fini del trattamento fiscale;
 
-e.5 il termine «Irlanda» include qualsiasi zona fuori dalle acque territoriali
-dell’Irlanda che, in accordo con il diritto internazionale, è o potrà essere ulteriormente designata dalla legislazione irlandese concernente lo zoccolo con-
-
-4
-5
-
-2
-
-Nuovo testo giusta l’art. I n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981
-e in vigore dal 25 apr. 1984 (RS 0.672.944.111).
-Nuovo testo giusta l’art. II n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il
-16 dic. 1981 e in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+Nuovo testo giusta l’art. I n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic.
+1981, in vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
 
 Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
 
 0.672.944.11
 
-tinentale come un territorio sul quale l’Irlanda può esercitare diritti sovrani
+e.5 il termine «Irlanda» include qualsiasi zona fuori dalle acque territoriali
+dell’Irlanda che, in accordo con il diritto internazionale, è o potrà essere ulteriormente designata dalla legislazione irlandese concernente lo zoccolo continentale come un territorio sul quale l’Irlanda può esercitare diritti sovrani
 sul fondo e sottosuolo marini nonché sulle loro risorse naturali;
 f.6
 
@@ -167,22 +163,26 @@ reddito della società; tuttavia, per l’applicazione dell’articolo 22 tale r
 Stato contraente è esentato da imposta o ha diritto a uno sgravio d’imposta nell’altro
 Stato contraente, l’esenzione o lo sgravio si applica alle successioni indivise per
 quanto uno o più beneficiari siano residenti del primo Stato.
-5. Per quanto concerne l’applicazione della convenzione da parte di uno Stato
-contraente, ogni altra espressione non altrimenti definita ha, a meno che il contesto
-non richieda un’interpretazione diversa, il significato che ad essa viene attribuito
-dalla legislazione di detto Stato relativa alle imposte oggetto della convenzione.
 
+5
 6
 
-Nuovo testo giusta l’art. II n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il
-16 dic. 1981 e in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+Nuovo testo giusta l’art. II n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic.
+1981, in vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
+Nuovo testo giusta l’art. II n. 2 del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic.
+1981, in vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
 
 3
 
 0.672.944.11
-Art. 3A7
 
-Imposte
+Doppia imposizione
+
+5. Per quanto concerne l’applicazione della convenzione da parte di uno Stato
+contraente, ogni altra espressione non altrimenti definita ha, a meno che il contesto
+non richieda un’interpretazione diversa, il significato che ad essa viene attribuito
+dalla legislazione di detto Stato relativa alle imposte oggetto della convenzione.
+Art. 3A7
 
 Residenza
 
@@ -223,12 +223,19 @@ Art. 4
 Stabile organizzazione
 
 1. Ai fini della presente convenzione, l’espressione «stabile organizzazione» designa una sede fissa di affari dove l’impresa esplica, in tutto o in parte, la sua attività.
-2. L’espressione «stabile organizzazione» comprende in particolare:
 
 7
 
 4
 
+Introdotto dall’art. III del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981, in
+vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
+
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+
+0.672.944.11
+
+2. L’espressione «stabile organizzazione» comprende in particolare:
 a.
 
 una sede di direzione;
@@ -248,13 +255,6 @@ un’officina;
 e.
 
 un laboratorio;
-
-Introdotto dall’art. III del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981
-e in vigore dal 25 apr. 1984 (RS 0.672.944.111).
-
-Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
-
-0.672.944.11
 
 f.
 
@@ -304,6 +304,12 @@ da una società residente dell’altro Stato contraente, ovvero vi svolge la sua
 (sia per mezzo di una stabile organizzazione o no), non costituisce, di per sé, motivo
 sufficiente per far considerare una qualsiasi delle dette società una stabile organizzazione dell’altra.
 
+5
+
+0.672.944.11
+
+Doppia imposizione
+
 Capitolo III
 Imposizione dei redditi
 Art. 5
@@ -315,12 +321,6 @@ detti beni sono situati.
 2. L’espressione «beni immobili» è definita in conformità del diritto dello Stato
 contraente dove i beni stessi sono situati. Detta espressione comprende, in ogni caso,
 gli accessori, le scorte vive o morte delle imprese agricole e forestali, i diritti ai quali
-5
-
-0.672.944.11
-
-Imposte
-
 si applicano le disposizioni del diritto privato riguardante la proprietà fondiaria,
 l’usufrutto di beni immobili e i diritti a canoni variabili o fissi per lo sfruttamento o
 la concessione dello sfruttamento di giacimenti minerari, sorgenti ed altre ricchezze
@@ -351,12 +351,18 @@ comprese le spese di direzione e quelle generali di amministrazione, sia nello S
 in cui è situata la stabile organizzazione sia altrove.
 4. a.
 
+6
+
 La disposizione del paragrafo 2 non impedisce a uno Stato contraente di
 determinare gli utili attribuibili a una stabile organizzazione in base a un riparto degli utili complessivi dell’impresa fra i suoi diversi componenti, dedotta che sia un’antiparte del 10 per cento degli utili complessivi a favore
 della sede centrale; tuttavia, il metodo di riparto adottato deve essere tale che
 il risultato ottenuto sia conforme ai principi contenuti nel presente articolo.
 
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+
 b.
+
+0.672.944.11
 
 Quando una compagnia d’assicurazioni di uno Stato contraente svolge la sua
 attività nell’altro Stato contraente per mezzo di una stabile organizzazione
@@ -367,13 +373,6 @@ premi lordi incassati dalla compagnia d’assicurazioni.
 
 5. Nessun utile può essere attribuito alla stabile organizzazione per il semplice fatto
 di aver essa acquistato merci per l’impresa.
-
-6
-
-Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
-
-0.672.944.11
-
 6. Ai fini dei paragrafi precedenti, gli utili da attribuire alla stabile organizzazione
 sono determinati ogni anno con lo stesso metodo, a meno che non esistano motivi
 validi e sufficienti per procedere diversamente.
@@ -390,7 +389,7 @@ Art. 8
 
 Imprese associate
 
-Quando
+1. Quando
 a.
 
 un’impresa di uno Stato contraente partecipa, direttamente o indirettamente,
@@ -405,97 +404,81 @@ e che, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni comm
 finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che
 sarebbero state convenute tra imprese indipendenti, gli utili che, senza tali condizioni, sarebbero stati conseguiti da una delle imprese ma che, a causa di dette condizioni, non sono stati conseguiti, possono essere inclusi negli utili di detta impresa e
 imposti di conseguenza.
-Art. 9 8
-
-Dividendi
-
-1. a.
-
-I dividendi pagati da una società residente dell’Irlanda a un residente della
-Svizzera sono imponibili in Svizzera.
-
-b.
-
-Se un residente della Svizzera ha diritto a un credito d’imposta a motivo di
-un tale dividendo conformemente al paragrafo 2 del presente articolo,
-l’imposta può anche essere prelevata in Irlanda, e secondo la legislazione irlandese, sulla somma dell’ammontare o del valore del dividendo e dell’ammontare del credito d’imposta, secondo un’aliquota che non ecceda il 15 per
-cento.
-
+2.8 Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e
+impone di conseguenza – utili sui quali un’impresa dell’altro Stato è stata imposta in
+questo altro Stato contraente e gli utili così inclusi sono utili che sarebbero stati
+conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese
 8
 
-Nuovo testo giusta l’art. IV del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981 e
-in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+Introdotto dall’art. I del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu. 2013, in
+vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
 
 7
 
 0.672.944.11
-c.
 
-Imposte
+Doppia imposizione
 
-Salve le precedenti disposizioni, i dividendi pagati da una società residente
-dell’Irlanda a un residente della Svizzera che ne è il beneficiario effettivo
-sono esenti da qualsiasi imposta prelevabile in Irlanda sui dividendi.
+fossero state quelle che sarebbero state fissate tra imprese indipendenti, così l’altro
+Stato può procedere ad un adeguato aggiustamento dell’ammontare d’imposta prelevato su questi utili. Per determinare questo aggiustamento occorre tener conto delle
+altre disposizioni della presente Convenzione; se necessario, le autorità competenti
+degli Stati contraenti potranno consultarsi.
+Art. 9 9
 
-2. Un residente della Svizzera che riceve dividendi da una società residente
-dell’Irlanda ha diritto, salve le disposizioni del paragrafo 3 del presente articolo e
-purché sia il beneficiario effettivo dei dividendi, al credito d’imposta che vi è connesso, cui una persona fisica residente dell’Irlanda avrebbe avuto diritto ove avesse
-riscosso tali dividendi, e al pagamento dell’avanzo di questo credito d’imposta
-sull’imposta irlandese di cui è debitore.
-3. Le disposizioni del paragrafo 2 del presente articolo non si applicano nel caso in
-cui il beneficiario effettivo dei dividendi sia una società che, sola o in comune con
-una o più società associate, controlli direttamente o indirettamente almeno il 25 per
-cento dei voti nella società distributrice dei dividendi. Ai fini del presente paragrafo,
-due società sono considerate associate se una è controllata direttamente o indirettamente dall’altra oppure se entrambe sono controllate direttamente o indirettamente
-da una terza società.
-4. I dividendi pagati da una società residente della Svizzera a un residente
-dell’Irlanda sono imponibili in Irlanda. Tali dividendi sono anche imponibili in
-Svizzera, e in conformità della legislazione svizzera, ma se il beneficiario effettivo
-dei dividendi è un residente dell’Irlanda, l’imposta così applicata non può eccedere:
-a.
+Dividendi
 
-il 5 per cento dell’ammontare lordo dei dividendi, se il beneficiario effettivo
-è una società che controlla direttamente o indirettamente almeno il 25 per
-cento dei voti nella società distributrice dei dividendi;
+1. I dividendi pagati da una società residente di uno Stato contraente a un residente
+dell’altro Stato contraente sono imponibili in detto altro Stato.
+2. Tuttavia, tali dividendi possono essere anche imposti nello Stato contraente di cui
+la società che li paga è residente e in conformità del diritto di detto Stato, ma, se il
+beneficiario effettivo dei dividendi è residente dell’altro Stato contraente, l’imposta
+così applicata non può eccedere il 15 per cento dell’ammontare lordo dei dividendi.
+3. Nonostante il paragrafo 2, lo Stato contraente, in cui la società che paga i dividenti è residente, esclude dall’imposizione i dividendi pagati se il beneficiario effettivo dei dividendi è:
+a)
 
-b.
+una società (diversa da una società di persone) residente dell’altro Stato contraente che detiene direttamente almeno il 10 per cento del capitale della
+società che paga i dividendi;
 
-il 15 per cento dell’ammontare lordo dei dividendi in tutti gli altri casi.
+b)
 
-Tuttavia, qualora il paragrafo 3 del presente articolo sia applicabile, l’aliquota del 5
-per cento menzionata alla lettera a) del presente paragrafo è portata al 10 per cento.
-5. Le disposizioni dei paragrafi precedenti del presente articolo non modificano
-l’imposizione della società per gli utili con i quali sono pagati i dividendi.
-6. Il termine «dividendi», di cui al presente articolo, designa i redditi provenienti da
-azioni, da azioni o diritti di godimento, da quote minerarie, da quote di fondatore o
-da altre quote di partecipazione agli utili, ad eccezione dei crediti, nonché i redditi o
-distribuzioni assimilate ai redditi delle azioni secondo la legislazione fiscale dello
-Stato di cui la società distributrice è residente.
-7. Le disposizioni dei paragrafi 1, 2 e 4 del presente articolo non si applicano nel
-caso in cui il beneficiario effettivo dei dividendi, residente di uno Stato contraente,
-eserciti nell’altro Stato contraente di cui è residente la società che paga i dividendi,
-sia un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi
-situata, sia una professione indipendente mediante una base fissa ivi situata, cui si
-ricollega effettivamente la partecipazione generatrice dei dividendi. In tale ipotesi
-trovano applicazione le disposizioni dell’articolo 6 o dell’articolo 13, a seconda dei
-casi.
-8. Quando una società residente di uno Stato contraente trae utili o redditi dall’altro
-Stato contraente, questo altro Stato non può applicare alcuna imposta sui dividendi
+un’istituzione di previdenza; o
+
+c)
+
+la banca nazionale dell’altro Stato contraente.
+
+4. Le disposizioni dei paragrafi 2 e 3 non riguardano l’imposizione della società per
+gli utili con i quali i dividendi sono stati pagati.
+Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità
+di applicazione di detti paragrafi.
+5. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
+azioni, azioni o buoni di godimento, azioni minerarie, quote di fondatore o altre
+quote di partecipazione agli utili, ad eccezione dei crediti, come anche i redditi di
+altre quote sociali assimilati ai redditi di azioni dalla legislazione fiscale dello Stato
+di cui la società distributrice è residente.
+6. Le disposizioni dei paragrafi 1–3 non si applicano nel caso in cui il beneficiario
+effettivo dei dividendi, residente di uno Stato contraente, eserciti, nell’altro Stato
+contraente di cui la società che paga i dividendi è residente, sia un’attività commerciale o industriale per mezzo di una stabile organizzazione ivi situata, sia una professione indipendente mediante una base fissa ivi situata, e la partecipazione generatrice dei dividendi si ricolleghi effettivamente a detta stabile organizzazione o base
+fissa. In tale ipotesi, si applicano le disposizioni dell’articolo 6 o dell’articolo 13, a
+seconda dei casi.
+7. Qualora una società residente di uno Stato contraente ritragga utili o redditi
+dall’altro Stato contraente, detto altro Stato non può applicare alcuna imposta sui
+9
 
 8
+
+Nuovo testo giusta l’art. II del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu. 2013,
+in vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
 
 Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
 
 0.672.944.11
 
-pagati dalla società, salvo che tali dividendi siano pagati ad un residente di questo
-altro Stato o salvo che la partecipazione generatrice dei dividendi sia effettivamente
-collegata a una stabile organizzazione o a una base fissa situate in questo altro Stato,
-né prelevare alcuna imposta, a titolo di imposizione degli utili non distribuiti, sugli
-utili non distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti
-costituiscano in tutto o in parte utili o redditi provenienti da questo altro Stato.
-9. Le autorità competenti degli Stati contraenti regolano di comune accordo le
-modalità d’applicazione del presente articolo.
+dividendi pagati dalla società, a meno che tali dividendi siano pagati a un residente
+di detto altro Stato o che la partecipazione generatrice dei dividendi si ricolleghi
+effettivamente a una stabile organizzazione situata in detto altro Stato, né prelevare
+alcuna imposta, a titolo di imposizione degli utili non distribuiti, sugli utili non
+distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti costituiscano in tutto o in parte utili o redditi realizzati in detto altro Stato.
 Art. 10
 
 Interessi
@@ -531,15 +514,15 @@ opere letterarie, artistiche o scientifiche, comprese le pellicole cinematografi
 pellicole o le registrazioni videomagnetiche per la televisione, di brevetti, marchi di
 fabbrica o di commercio, disegni o modelli, progetti, formule o processi segreti,
 come pure per l’uso o per la concessione dell’uso di attrezzature industriali, commerciali o scientifiche e per informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.
+3. Le disposizioni del paragrafo 1 non si applicano quando il beneficiario dei diritti
+di licenza, residente di uno Stato contraente, ha nell’altro Stato contraente, da dove
 
 9
 
 0.672.944.11
 
-Imposte
+Doppia imposizione
 
-3. Le disposizioni del paragrafo 1 non si applicano quando il beneficiario dei diritti
-di licenza, residente di uno Stato contraente, ha nell’altro Stato contraente, da dove
 provengono i diritti di licenza, una stabile organizzazione alla quale è effettivamente
 connesso il diritto o il bene generatore dei diritti di licenza. In tal caso trovano
 applicazione le disposizioni dell’articolo 6.
@@ -552,7 +535,7 @@ parte eccedente dei pagamenti resta imponibile in conformità della legislazione
 ciascuno Stato contraente, tenuto conto delle altre disposizioni della presente convenzione.
 5. Le autorità competenti degli Stati contraenti regolano di comune accordo le
 modalità di applicazione del presente articolo.
-Art. 129
+Art. 1210
 
 Guadagni da capitale
 
@@ -578,19 +561,19 @@ Professioni indipendenti
 
 1. I redditi che un residente di uno Stato contraente ritrae dell’esercizio di una libera
 professione o da altre attività indipendenti di carattere analogo sono imponibili
-9
+soltanto in detto Stato, a meno che egli non disponga abitualmente nell’altro Stato
+contraente di una sede fissa per l’esercizio della sua attività. Ove disponga di una
+10
 
 10
 
-Nuovo testo giusta l’art. V del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981 e
-in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+Nuovo testo giusta l’art. V del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981, in
+vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
 
 Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
 
 0.672.944.11
 
-soltanto in detto Stato, a meno che egli non disponga abitualmente nell’altro Stato
-contraente di una sede fissa per l’esercizio della sua attività. Ove disponga di una
 tale sede fissa, i redditi sono imponibili nell’altro Stato, ma soltanto nella misura in
 cui sono attribuibili a detta sede fissa.
 2. L’espressione «libera professione» comprende, in particolare le attività indipendenti di carattere scientifico, letterario, artistico, educativo o pedagogico, come
@@ -643,7 +626,7 @@ spettacolo, quali artisti di teatro, del cinema, della radio o della televisione
 0.672.944.11
 Art. 17
 
-Imposte
+Doppia imposizione
 
 Pensioni
 
@@ -705,7 +688,7 @@ imponibile soltanto in questo Stato.
 
 Capitolo V
 Disposizioni per evitare le doppie imposizioni
-Art. 2210
+Art. 2211
 
 Eliminazione delle doppie imposizioni
 
@@ -735,26 +718,27 @@ paragrafi 3, 4 e 6 del presente articolo, detti redditi o detta sostanza dall’
 tuttavia, questa esenzione si applica ai guadagni considerati al paragrafo 3
 dell’articolo 12 soltanto previa giustificazione dell’imposizione di questi guadagni
 nell’Irlanda.
-3. Se un residente della Svizzera riceve dividendi che, conformemente alle disposizioni della lettera b) del paragrafo 1 dell’articolo 9, sono imponibili in Irlanda, la
-Svizzera concede, a richiesta, uno sgravio a tale residente. Esso consiste:
+3. Se un residente della Svizzera riceve dividendi che, conformemente alle disposizioni del paragrafo 2 dell’articolo 912, sono imponibili in Irlanda, la Svizzera concede, a richiesta, uno sgravio a tale residente. Esso consiste:
 a.
 
-10
+11
+12
 
 nel computo dell’imposta pagata in Irlanda conformemente alle disposizioni
-della lettera b) del paragrafo 1 dell’articolo 9, nell’imposta svizzera inerente
-ai redditi di tale residente; la somma così computata non può, tuttavia, ecce-
-
-Nuovo testo giusta l’art. VI del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981 e
-in vigore dal 25 apr. 1984 (RS 0.672.944.111).
+del paragrafo 2 dell’articolo 9, nell’imposta svizzera inerente ai redditi di taNuovo testo giusta l’art. VI del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981,
+in vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
+Nuova espr. giusta l’art. II del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu. 2013,
+in vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 13
 
 0.672.944.11
 
-Imposte
+Doppia imposizione
 
-dere la frazione dell’imposta svizzera, calcolata prima del computo, corrispondente a tali dividendi, o
+le residente; la somma così computata non può, tuttavia, eccedere la frazione
+dell’imposta svizzera, calcolata prima del computo, corrispondente a tali dividendi, o
 b.
 
 in una riduzione globale dell’imposta svizzera, calcolata secondo norme prestabilite, che tenga conto dei principi generali di sgravio di cui alla lettera a)
@@ -819,25 +803,22 @@ della legislazione vigente in Svizzera.
 
 3. L’imposizione di una stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato contraente non può essere in questo altro Stato contraente
 meno favorevole dell’imposizione a carico delle imprese di detto altro Stato contraente che svolgono la medesima attività.
-3A.11 Fatta salva l’applicazione delle disposizioni dell’articolo 8, del paragrafo 6
-dell’articolo 9, del paragrafo 4 dell’articolo 10 o del paragrafo 4 dell’articolo 11, gli
-interessi, i diritti di licenza ed altre spese pagati da un’impresa di uno Stato contraente a un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione degli utili imponibili di tale impresa, alle stesse condizioni in cui sarebbero
-deducibili se fossero pagati a un residente del primo Stato. Parimenti, i debiti di
-un’impresa di uno Stato contraente nei confronti di un residente dell’altro Stato
-contraente sono deducibili, ai fini della determinazione della sostanza imponibile di
-tale impresa, alle stesse condizioni in cui sarebbero deducibili se fossero contratti nei
-confronti di un residente del primo Stato.
+3A.13 Fatta salva l’applicazione delle disposizioni dell’articolo 8, del paragrafo 5
+dell’articolo 914, del paragrafo 4 dell’articolo 10 o del paragrafo 4 dell’articolo 11,
+gli interessi, i diritti di licenza ed altre spese pagati da un’impresa di uno Stato
+contraente a un residente dell’altro Stato contraente sono deducibili, ai fini della
+determinazione degli utili imponibili di tale impresa, alle stesse condizioni in cui
+sarebbero deducibili se fossero pagati a un residente del primo Stato. Parimenti, i
+debiti di un’impresa di uno Stato contraente nei confronti di un residente dell’altro
+Stato contraente sono deducibili, ai fini della determinazione della sostanza imponibile di tale impresa, alle stesse condizioni in cui sarebbero deducibili se fossero
+contratti nei confronti di un residente del primo Stato.
 4. Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dell’altro
 Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposizione od obbligo ad essa inerente, diversi o più onerosi di quelli cui sono o potranno
 essere assoggettate le altre imprese dello stesso genere del primo Stato.
-5. Le disposizioni del presente articolo non possono essere interpretate nel senso
-che facciano obbligo ad uno Stato contraente di concedere ai residenti dell’altro
-Stato contraente le deduzioni personali, gli abbattimenti e le riduzioni d’imposta che
-concede ai propri residenti in relazione alla loro situazione o ai loro oneri di famiglia, né che facciano obbligo all’Irlanda di concedere ai cittadini svizzeri gli sgravi o
-le esenzioni accordati in conformità delle disposizioni del «Finance (Profits of
-Certain Mines) (Temporary Relief from Taxation) Act, 1956 (N. 8 of 1956)» e dei
-suoi emendamenti o della 2a parte del «Finance (Miscellaneous Provisions) Act,
-1956 (N. 47 of 1956)» e dei suoi emendamenti.
+5.15 Le disposizioni del presente articolo non possono essere interpretate nel senso
+che facciano obbligo a uno Stato contraente di accordare ai residenti dell’altro Stato
+contraente le deduzioni personali, le esenzioni e le deduzioni d’imposta che esso
+accorda ai propri residenti in relazione alla loro situazione o ai loro oneri di famiglia.
 6. Ai fini del presente articolo il termine «imposizione» designa le imposte di ogni
 genere e denominazione.
 Art. 25
@@ -845,18 +826,25 @@ Art. 25
 Procedura di amichevole composizione
 
 1. Quando un residente di uno Stato contraente ritiene che i provvedimenti adottati
-da uno o da entrambi gli Stati contraenti implicano o implicheranno per lui un’im11
+da uno o da entrambi gli Stati contraenti implicano o implicheranno per lui un’imposizione non conforme alle disposizioni della presente convenzione, egli può,
 
-Introdotto dall’art. VII del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981 e in
-vigore dal 25 apr. 1984 (RS 0.672.944.111).
+13
+14
+15
+
+Introdotto dall’art. VII del Prot. del 24 ott. 1980, approvato dall’AF il 16 dic. 1981, in
+vigore dal 25 apr. 1984 (RU 1984 522 521; FF 1981 II 625).
+Nuova espr. giusta l’art. IV cpv. 1 del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu.
+2013, in vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
+Nuovo testo giusta l’art. IV cpv. 2 del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu.
+2013, in vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
 
 15
 
 0.672.944.11
 
-Imposte
+Doppia imposizione
 
-posizione non conforme alle disposizioni della presente convenzione, egli può,
 indipendentemente dai gravami previsti dalla legislazione nazionale di detti Stati,
 sottoporre il caso all’autorità competente dello Stato contraente dei quale è residente.
 2. Detta autorità competente, se il gravame le appare fondato ed essa stessa non è in
@@ -872,7 +860,65 @@ convenzione.
 di loro al fine di pervenire ad un accordo nel senso dei paragrafi precedenti. Se per
 giungere a detto accordo appare consigliabile uno scambio orale dei rispettivi punti
 di vista, esso può avere luogo in seno ad una commissione composta di rappresentanti delle autorità competenti degli Stati contraenti.
-Art. 26
+Art. 2616
+
+Scambio di informazioni
+
+1. Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per
+l’applicazione o l’esecuzione del diritto interno relativo alle imposte considerate
+dalla Convenzione nella misura in cui l’imposizione prevista non sia contraria alla
+Convenzione. Lo scambio di informazioni non è limitato dall’articolo 1.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione
+di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale, della decisione di ricorrere a rimedi giuridici inerenti a queste imposte o dal
+controllo di ciò che precede. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura
+giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può utilizzare ad altri fini le informazioni ricevute, se tali
+informazioni possono essere impiegate per tali altri fini secondo la legislazione di
+entrambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato contraente di:
+a)
+
+16
+
+16
+
+eseguire misure amministrative in deroga alla sua legislazione e alla sua
+prassi amministrativa o a quelle dell’altro Stato contraente;
+
+Introdotto dall’art. V par. 1 del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu. 2013,
+in vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
+
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+
+0.672.944.11
+
+b)
+
+fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+quelle dell’altro Stato contraente;
+
+c)
+
+fornire informazioni che potrebbero rivelare segreti commerciali o d’affari,
+industriali o professionali oppure metodi commerciali o informazioni la cui
+comunicazione sarebbe contraria all’ordine pubblico.
+
+4. Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni,
+l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni
+previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di
+comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto
+che queste ultime non presentano per lui alcun interesse per la sua legislazione
+fiscale nazionale.
+5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
+senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni
+unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
+un mandatario o una persona operante come agente o fiduciario oppure perché dette
+informazioni si rifanno ai diritti di proprietà di una persona. Nonostante il paragrafo 3 o le disposizioni contrarie del diritto nazionale, le autorità fiscali dello Stato
+richiesto sono autorizzate a divulgare le informazioni menzionate in questo paragrafo, sempre che sia indispensabile per soddisfare gli obblighi da esso previsti.
+Art. 2717
 
 Funzionari diplomatici e consolari
 
@@ -893,16 +939,19 @@ ai loro funzionari, né ai membri di una rappresentanza diplomatica o consolare 
 uno Stato terzo, che si trovano bensì sul territorio di uno Stato contraente, ma non
 sono trattati come residenti nell’uno o nell’altro Stato contraente quanto alle imposte
 sul reddito e sulla sostanza.
+17
 
-16
+Originario art. 26.
 
-Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+17
 
 0.672.944.11
 
+Doppia imposizione
+
 Capitolo VII
 Disposizioni finali
-Art. 27
+Art. 2818
 
 Entrata in vigore
 
@@ -923,9 +972,9 @@ b.
 In Svizzera:
 per gli anni fiscali che hanno inizio il 1° gennaio 1965 o dopo questa data.
 
-3. L’accordo stipulato il 18 giugno 195812 fra il Consiglio federale svizzero e il
+3. L’accordo stipulato il 18 giugno 195819 fra il Consiglio federale svizzero e il
 Governo dell’Irlanda concernente l’imposizione delle imprese di navigazione marittima o aerea viene abrogato con l’entrata in vigore della presente convenzione.
-Art. 28
+Art. 2920
 
 Denunzia
 
@@ -934,7 +983,11 @@ contraente può denunciarla, per via diplomatica, con un preavviso minimo di sei
 mesi prima della fine di ogni anno civile e trascorso che sia l’anno 1971. In tal caso
 la convenzione cesserà di essere applicabile:
 
-12
+18
+19
+20
+
+18
 
 a.
 
@@ -952,13 +1005,13 @@ In Svizzera:
 agli anni fiscali che hanno inizio il 1° gennaio dell’anno civile successivo a
 quello della denunzia, o dopo questa data.
 
+Originario art. 27.
 [RU 1960 355]
+Originario art. 28.
 
-17
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
 
 0.672.944.11
-
-Imposte
 
 In fede di che, i plenipotenziari dei due Stati contraenti, debitamente autorizzati,
 hanno firmato la presente convenzione e vi hanno apposto i loro sigilli.
@@ -975,14 +1028,14 @@ Julien Rossat
 
 Proinsias Mac Aogáin
 
-18
+19
 
 0.672.944.11
 
-Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+Doppia imposizione
 
 Scambio di lettere dell’8 novembre 1966
-Traduzione13
+Traduzione21
 Ambasciata di Svizzera
 
 Dublino, 8 novembre 1966
@@ -996,16 +1049,16 @@ Gradisca, signor Ministro, l’espressione della mia considerazione.
 
 Julien Rossat
 
-13
+21
+
+20
 
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 
-19
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
 
 0.672.944.11
-
-Imposte
 
 Traduzione dal testo originale inglese
 Ministero degli affari esteri
@@ -1023,4 +1076,197 @@ considerazione.
 
 Proinsias Mac Aogáin
 
-20
+21
+
+0.672.944.11
+
+Doppia imposizione
+
+Protocollo22
+
+La Confederazione Svizzera
+e
+l’Irlanda
+alla firma del Protocollo che modifica la Convenzione dell’8 novembre 1966 tra la
+Confederazione Svizzera e l’Irlanda intesa ad evitare la doppia imposizione nel
+campo delle imposte sul reddito e sulla sostanza, nella versione modificata dal
+Protocollo firmato a Dublino il 24 ottobre 1980 hanno convenuto le disposizioni
+seguenti, parte integrante della presente Convenzione.
+1. Ad art. 3A par. 1
+a)
+
+Resta inteso che l’espressione «residente di uno Stato contraente» comprende:
+(i) questo Stato o una sua suddivisione politica o un suo ente locale, inclusa qualsiasi istituzione, fondo o ufficio che questo Stato, questa suddivisione politica o questo ente locale possiede nella sua integralità;
+(ii) le istituzioni di previdenza in questo Stato; e
+(iii) le istituzioni costituite e gestite a fini esclusivamente religiosi, caritativi, scientifici, sportivi, culturali o educativi (o per vari di detti scopi) e
+che sono un residenti di uno Stato contraente secondo la sua legislazione, nonostante il fatto che i redditi o gli utili sono interamente o in
+parte esentati da imposta in questo Stato secondo il suo diritto interno.
+
+b)
+
+Resta parimenti inteso che un fondo di investimento collettivo contrattuale
+costituito in Irlanda («Common Contractual Fund») non è considerato residente dell’Irlanda e, allo scopo di beneficiare dei vantaggi di una convenzione contro le doppie imposizioni, è considerato trasparente dal profilo
+fiscale.
+
+2. Ad art. 9 par. 3 lett. b
+Resta inteso che l’espressione «istituzione di previdenza» comprende le seguenti
+istituzioni nonché tutte le istituzioni identiche o simili, costituite sulla base delle
+leggi interne emanate dopo la firma del presente Protocollo:
+
+22
+
+22
+
+a)
+
+in Irlanda:
+(i) «the National Pension Reserve Fund»,
+(ii) i piani e le istituzioni che rientrano nel campo d’applicazione del
+«Part 30 of the Taxes Consolidation Act 1997»;
+
+b)
+
+in Svizzera, i piani e le istituzioni che rientrano nel campo d’applicazione:
+
+Introdotto dall’art. VI del Prot. del 26 gen. 2012, approvato dall’AF il 21 giu. 2013, in
+vigore dal 14 nov. 2013 (RU 2013 4349 4347; FF 2012 5065).
+
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+
+0.672.944.11
+
+della legge federale del 20 dicembre 194623 su l’assicurazione per la
+vecchiaia e per i superstiti,
+(ii) la legge federale del 19 giugno 195924 su l’assicurazione per
+l’invalidità,
+(iii) la legge federale del 6 ottobre 200625 sulle prestazioni complementari
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità,
+(iv) legge federale del 25 giugno 198226 sulla previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, comprese le istituzioni di previdenza non registrate che offrono piani di previdenza professionali, e
+(v) le forme previdenziali riconosciute della previdenza individuale vincolata secondo l’articolo 82 della legge federale del 25 giugno 1982 sulla
+previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+
+(i)
+
+3. Ad art. 12 par. 4
+Se:
+a)
+
+una persona fisica domiciliata in Irlanda rinuncia alla residenza in Irlanda;
+
+b)
+
+aliena un bene acquistato prima del primo giorno dell’anno in cui ha rinunciato alla residenza in Irlanda giusta la lettera a); e
+
+c)
+
+risiede nuovamente in Irlanda entro cinque anni dopo avervi rinunciato;
+
+le disposizioni del paragrafo 4 non limitano il diritto dell’Irlanda a prelevare secondo
+la sua legislazione un’imposta su tale alienazione presso questa persona fisica;
+l’ammontare dell’imposta non deve tuttavia eccedere l’ammontare dell’imposta che
+sarebbe stata riscossa sull’utile ipoteticamente realizzato da questa persona grazie
+all’alienazione di questo elemento della sostanza al valore venale del giorno direttamente precedente il primo giorno dell’anno in cui la persona ha rinunciato alla
+residenza in Irlanda giusta la lettera a).
+4. Ad art. 25
+Resta inteso che se l’Irlanda, in ogni momento successivo alla firma del presente
+Protocollo, include una clausola arbitrale in una delle sue convenzioni per evitare le
+doppie imposizioni, essa informa immediatamente il Consiglio federale svizzero e le
+autorità competenti dei due Stati avvieranno immediatamente negoziati al fine di
+includere nella presente Convenzione una clausola arbitrale che tiene conto del
+paragrafo 5 dell’articolo 25 del Modello di convenzione fiscale dell’OCSE.
+5. Ad art. 26
+a)
+
+23
+24
+25
+26
+
+Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dal sua procedura fiscale interna prima di richiedere informazioni.
+
+RS 831.10
+RS 831.20
+RS 831.30
+RS 831.40
+
+23
+
+0.672.944.11
+
+Doppia imposizione
+
+b)
+
+Resta inteso che il riferimento alle informazioni «verosimilmente rilevanti»
+ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più
+ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing
+expedition») o di domandare informazioni la cui rilevanza in merito affari
+fiscali di un determinato contribuente non è verosimile.
+
+c)
+
+Resta inteso che le autorità competenti dello Stato richiedente forniscono le
+seguenti informazioni alle autorità fiscali dello Stato competenti quando presentano una richiesta di informazioni secondo l’articolo 26:
+(i) l’identità della persona oggetto del controllo o dell’inchiesta;
+(ii) il periodo oggetto della domanda;
+(iii) la descrizione delle informazioni ricercate nonché la forma in cui lo
+Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
+(iv) lo scopo fiscale per cui le informazioni sono state richieste,
+(v) per quanto noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.
+Sebbene questo paragrafo contenga importanti requisiti procedurali volti a
+impedire la «fishing expedition», i numeri da (i) a (v) devono essere interpretati in modo da non ostacolare lo scambio effettivo di informazioni.
+
+24
+
+d)
+
+Resta inoltre inteso che, sulla base dell’articolo 26 della Convenzione, gli
+Stati contraenti non sono tenuti a procedere a uno scambio di informazioni
+spontaneo o automatico.
+
+e)
+
+Resta inteso che, prima della trasmissione delle informazioni allo Stato
+richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che queste disposizioni servono a garantire al
+contribuente una procedura regolare e non mirano a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.»
+
+Imposte sul reddito e sulla sostanza. Conv. con l’Irlanda
+
+0.672.944.11
+
+Art. VII par. 2 del Protocollo del 26 gennaio 201227
+2. Il presente Protocollo entra in vigore allo scambio degli strumenti di ratifica. Le
+sue disposizioni sono applicabili:
+
+27
+
+a)
+
+con riferimento alle imposte ritenute alla fonte, ai redditi pagati o accreditati
+il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente
+Protocollo, o dopo tale data;
+
+b)
+
+con riferimento all’articolo 26 della Convenzione, alle informazioni relative
+agli anni fiscali o agli esercizi commerciali che iniziano il 1° gennaio
+dell’anno civile successivo all’entrata in vigore del presente Protocollo, o
+dopo tale data;
+
+c)
+
+con riferimento alle altre imposte, agli anni fiscali che iniziano il 1° gennaio
+dell’anno successivo all’entrata in vigore del presente Protocollo, o dopo tale
+data.
+
+RU 2013 4349 4347; FF 2012 5065
+
+25
+
+0.672.944.11
+
+26
+
+Doppia imposizione
