@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.100"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/2719/show_as_json"
+version: "2013-11-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/3425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4847"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung
 
 (Organisationsreglement, OgR)
 
-Vom 17. Dezember 2002 (Stand 1. April 2003)
+Vom 17. Dezember 2002 (Stand 14. November 2013)
 
 Der Gemeinderat Riehen,
 
@@ -27,23 +27,31 @@ erlässt:
 
 ## 1.1 Allgemeines
 
-###### § 1 Zusammensetzung
+###### § 1 \* Gremium
 
-<sup>1</sup> Der Gemeinderat besteht aus der Gemeindepräsidentin oder dem Gemeindepräsidenten und sechs weiteren Mitgliedern.
+<sup>1</sup> Der Gemeinderat handelt als Kollegialbehörde.
 
-<sup>2</sup> Er wählt eine Vizepräsidentin oder einen Vizepräsidenten und regelt die Stellvertretungen.
+<sup>2</sup> Er besteht aus der Gemeindepräsidentin oder dem Gemeindepräsidenten und sechs weiteren Mitgliedern.
+
+<sup>3</sup> Er wählt eine Vizepräsidentin oder einen Vizepräsidenten und regelt die Stellvertretungen.
 
 ###### § 2 Geschäftskreise
 
 <sup>1</sup> Der Gemeinderat weist seinen Mitgliedern je einen bestimmten Geschäftskreis zu.
 
-<sup>2</sup> Ein Geschäftskreis umfasst die politische Verantwortung für ein Produkt oder mehrere Produkte sowie für besondere Projekte oder andere Geschäfte, die der Gemeinderat einem Mitglied zuweist; im Fall der Gemeindepräsidentin oder des Gemeindepräsidenten umfasst er zusätzlich die politische Verantwortung für das Personal und für den Einsatz der Sachmittel.
+<sup>2</sup> Ein Geschäftskreis umfasst die politische Verantwortung für ein Produkt oder mehrere Produkte sowie für besondere Projekte oder andere Geschäfte, die der Gemeinderat einem Mitglied zuweist. \*
 
-<sup>3</sup> Der Gemeinderat achtet darauf, dass den einzelnen Mitgliedern nach Möglichkeit ganze Politikbereiche (Produktgruppen) zugewiesen werden.
+<sup>2<sup>bis</sup></sup> Der Geschäftskreis der Gemeindepräsidentin oder des Gemeindepräsidenten umfasst zusätzlich die politische Verantwortung für die Bereiche Ressourcen, namentlich für das Personal, den Einsatz der Sachmittel und die internen Querleitstungen. \*
 
-###### § 3 Schweigepflicht
+<sup>3</sup> Der Gemeinderat achtet darauf, dass den einzelnen Mitgliedern in der Regel ganze Politikbereiche (Produktgruppen) zugewiesen werden. \*
 
-<sup>1</sup> Die Mitglieder des Gemeinderats und das an den Ratssitzungen teilnehmende Personal bewahren Stillschweigen über den Verlauf der Sitzungen und die abgegebenen Voten.
+###### § 3 \* Schweigepflicht und Information
+
+<sup>1</sup> Die Sitzungen des Gemeinderats sind nicht öffentlich.
+
+<sup>2</sup> Die Mitglieder des Gemeinderats sowie die an den Ratssitzungen teilnehmenden Mitglieder der Geschäftsleitung und weiteren Fachpersonen der Gemeindeverwaltung bewahren Stillschweigen über den Verlauf der Sitzungen und die abgegebenen Voten.
+
+<sup>3</sup> Die Information der Bevölkerung richtet sich nach den §§ 30 und 30a.
 
 ###### § 4 Rücktritt
 
@@ -55,7 +63,7 @@ erlässt:
 
 ###### § 5 Gemeinderat
 
-<sup>1</sup> Der Gemeinderat ist die oberste leitende und vollziehende Gemeindebehörde. Er lenkt die Politik der Gemeinde durch eine mittel- und langfristige Planung sowie durch die Steuerung des Vollzugs der vom Einwohnerrat beschlossenen Leistungsaufträge und Globalkredite.
+<sup>1</sup> Der Gemeinderat ist die oberste leitende und vollziehende Gemeindebehörde. Er lenkt die Politik der Gemeinde durch übergeordnete Strategien, eine lang- und mittelfristige Planung sowie durch die Steuerung des Vollzugs der vom Einwohnerrat beschlossenen Leistungsaufträge und Globalkredite. \*
 
 <sup>2</sup> Insbesondere
 
@@ -63,23 +71,25 @@ erlässt:
 - b) bereitet er die Leistungsaufträge und Globalkredite zu Handen des Einwohnerrats vor,
 - c) unterbreitet er dem Einwohnerrat weitere Vorlagen und Berichte sowie Antworten auf politische Vorstösse,
 - d) steuert er in Konkretisierung der Leistungsaufträge die Tätigkeit der Gemeindeverwaltung durch jährliche Leistungsvereinbarungen (§ 34),
-- e) legt er auf Antrag der Gemeindeverwalterin oder des Gemeindeverwalters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsfunktionen fest,
+- e) \* legt er auf Antrag der Gemeindeverwalterin oder des Gemeindeverwalters die Gliederung der Gemeindeverwaltung in Abteilungen und Stabsfunktionen fest und bestimmt die Stellvertretung der Gemeindeverwalterin oder des Gemeindeverwalters,
 - f) entscheidet er über die Schaffung, Änderung und Aufhebung der Stellen der Gemeindeverwalterin oder des Gemeindeverwalters, der Abteilungsleitenden und der Stabsfunktionen,
 - g) weist er den Abteilungsleitenden die Verantwortung für eine oder mehrere Produktgruppen zu,
-- h) wertet er die an ihn gerichteten Controllingberichte aus und fasst er die erforderlichen Beschlüsse,
+- h) \* sorgt er für ein Risikomanagement und ein internes Kontrollsystem (IKS) in der Gemeindeverwaltung, wertet die an ihn gerichteten Controllingberichte aus und erlässt die erforderlichen Richtlinien und Beschlüsse,
 - i) bestimmt er die Informationspolitik der Gemeinde.
 
 <sup>3</sup> Er nimmt weitere Zuständigkeiten wahr, die ihm Ordnungen oder Reglemente der Gemeinde Riehen oder das übergeordnete Recht zuweisen.
 
+<sup>4</sup> Er kann einzelne Aufgaben an ein Gemeinderatsmitglied delegieren. \*
+
 ###### § 6 Handeln im Zuständigkeitsbereich der Gemeindeverwaltung
 
-<sup>1</sup> Der Gemeinderat kann in ausserordentlichen Fällen auf Antrag eines seiner Mitglieder oder der Gemeindeverwalterin oder des Gemeindeverwalters in Angelegenheiten handeln, für die nach diesem Reglement die Gemeindeverwaltung zuständig ist.
+<sup>1</sup> Der Gemeinderat kann in Ausnahmesituationen oder im Rahmen seiner Aufsicht über die Gemeindeverwaltung auf Antrag eines seiner Mitglieder oder der Gemeindeverwalterin oder des Gemeindeverwalters in Angelegenheiten handeln, für die nach diesem Reglement die Gemeindeverwaltung zuständig ist. \*
 
 <sup>2</sup> Sofern es sich nicht um eine besonders dringliche Angelegenheit handelt, holt er vorgängig die Stellungnahme der betroffenen Verwaltungsstellen ein.
 
 <sup>3</sup> Er berücksichtigt bei seinem Entscheid Rechte und Pflichten der Gemeinde, welche durch die Gemeindeverwaltung gegenüber Dritten bereits begründet worden sind.
 
-###### § 7 Gemeindepräsidium
+###### § 7 Gemeindepräsidium und Stellvertretung \*
 
 <sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident
 
@@ -88,14 +98,27 @@ erlässt:
 - c) begleitet im Rahmen seines Geschäftskreises namentlich die Gemeindeverwaltung in der Vorbereitung von Entscheiden über den Einsatz von Personal oder Sachmitteln,
 - d) bereitet die Entscheide des Gemeinderats vor, die sich keinem Geschäftskreis zuordnen lassen.
 
+<sup>2</sup> Bei Abwesenheit der Gemeindepräsidentin oder des Gemeindepräsidenten führt die Vizepräsidentin oder der Vizepräsident die Geschäfte gemäss Abs. 1. \*
+
 ###### § 8 Mitglieder des Gemeinderats
 
-<sup>1</sup> Die Mitglieder des Gemeinderats
+<sup>1</sup> Die Mitglieder des Gemeinderats nehmen ihre politische Verantwortung in Abstimmung mit den für die betreffende Produktgruppe fachverantwortlichen Abteilungsleitenden für das Produkt und die entsprechenden Kosten wahr. \*
 
-- a) bereiten die Entscheide des Gemeinderats in ihrem Geschäftskreis vor, indem sie die Gemeindeverwaltung namentlich in der Vorbereitung der Planungen, Leistungsaufträge, Leistungsberichte und weiterer Vorlagen an den Einwohnerrat sowie in der Erarbeitung der Leistungsvereinbarungen und der Controllingberichte an den Gemeinderat begleiten und dem Gemeinderat entsprechende Anträge stellen,
-- b) vertreten im Auftrag des Gemeinderats ihren Geschäftskreis im Einwohnerrat sowie nach aussen,
-- c) begleiten die Gemeindeverwaltung im Vollzug der Leistungsvereinbarungen aus politischer Sicht und vertreten in diesem Zusammenhang die Gesamtsicht des Gemeinderats,
-- d) nehmen die Zuständigkeiten wahr, die ihnen durch Leistungsvereinbarungen zugewiesen werden.
+- a) …
+- b) …
+- c) …
+- d) …
+
+<sup>2</sup> Insbesondere erfüllen sie folgende Aufgaben: \*
+
+- a) Sie bereiten die Entscheide des Gemeinderats in ihrem Geschäftskreis vor, indem sie bei der Erarbeitung der Planungen, Leistungsaufträge, Leistungsberichte und weiterer Vorlagen an den Einwohnerrat sowie der Leistungsvereinbarungen, der Controllingberichte und weiterer Geschäfte ihre politische Sicht einbringen und im Gemeinderat die entsprechenden Anträge vertreten.
+- b) Sie vertreten im Auftrag des Gemeinderats ihren Geschäftskreis im Einwohnerrat sowie nach aussen.
+- c) Sie begleiten die Gemeindeverwaltung im Vollzug der Leistungsvereinbarungen aus politischer Sicht, vertreten in diesem Zusammenhang die Gesamtsicht des Gemeinderats und erläutern bei Bedarf der fachverantwortlichen Abteilungsleitung die sie betreffenden Beschlüsse.
+- d) Sie nehmen die Zuständigkeiten wahr, die ihnen durch Leistungsvereinbarungen oder Gemeinderatsbeschluss zugewiesen werden.
+
+<sup>3</sup> Bei Abwesenheit vertreten sie sich gegenseitig. \*
+
+<sup>4</sup> Können sich das zuständige Mitglied des Gemeinderats und die fachverantwortliche Abteilungsleitung in der Vorbereitung eines Geschäfts für den Gemeinderat oder bei einer Vollzugsaufgabe nicht einigen, werden dem Gemeinderat beide Auffassungen zur Beschlussfassung unterbreitet. \*
 
 ## 1.3 Einberufung der Sitzungen, Verfahren
 
@@ -105,7 +128,7 @@ erlässt:
 
 <sup>2</sup> Drei Mitglieder des Gemeinderats können die Einberufung einer Sitzung verlangen.
 
-<sup>3</sup> Die Einladung, die Traktandenliste und die Unterlagen zu den einzelnen Geschäften sollen in der Regel vier Tage vor der Sitzung im Besitz der Mitglieder des Gemeinderats sein.
+<sup>3</sup> Die Einladung, die Traktandenliste und die Unterlagen zu den einzelnen Geschäften sollen in der Regel am vierten Tage vor der Sitzung im Besitz der Mitglieder des Gemeinderats sein. \*
 
 ###### § 10 Teilnahme weiterer Personen
 
@@ -114,7 +137,9 @@ erlässt:
 - a) die Gemeindeverwalterin oder der Gemeindeverwalter,
 - b) die Sekretärin oder der Sekretär für die Protokollführung.
 
-<sup>2</sup> Der Gemeinderat kann weitere Personen zur Teilnahme an den Sitzungen einladen. Diese Personen sollen jedoch in der Regel der Beratung und Beschlussfassung nicht beiwohnen.
+<sup>2</sup> Der Gemeinderat kann Mitglieder der Geschäftsleitung und weitere Fachpersonen der Gemeindeverwaltung zur Teilnahme an den Sitzungen einladen. Der Gemeinderat entscheidet situativ, ob sie den Beratungen des Gemeinderats beiwohnen. Der Beschlussfassung wohnen sie nur im Ausnahmefall bei. \*
+
+<sup>3</sup> Bei Bedarf können externe Personen für Informationen und Auskünfte beigezogen werden. An der internen Beratung und Beschlussfassung des Gemeinderats wohnen sie in der Regel nicht bei. \*
 
 ###### § 11 Traktandenliste
 
@@ -143,7 +168,7 @@ erlässt:
 
 ###### § 14 Sitzungsleitung, Beschlussfassung
 
-<sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident, gegebenenfalls die Vizepräsidentin oder der Vizepräsident oder ein durch den Gemeinderat bezeichnetes Mitglied, leitet die Sitzungen.
+<sup>1</sup> Die Gemeindepräsidentin oder der Gemeindepräsident, bei Abwesenheit die Vizepräsidentin oder der Vizepräsident oder ein durch den Gemeinderat bezeichnetes Mitglied, leitet die Sitzungen. \*
 
 <sup>2</sup> Der Gemeinderat kann gültig beschliessen, wenn mindestens vier Mitglieder anwesend sind.
 
@@ -172,7 +197,7 @@ erlässt:
 - c) die Anträge und Gegenanträge zu den einzelnen Geschäften,
 - d) das Ergebnis der Abstimmungen und Wahlen,
 - e) die gefassten Beschlüsse,
-- f) bei Bedarf Beschlusseserläuterungen zu einzelnen Geschäften.
+- f) \* bei Bedarf Erwägungen zur Beschlussfassung.
 
 <sup>3</sup> Jedes Mitglied des Gemeinderats hat das Recht, seine von einem Beschluss der Mehrheit abweichende Meinung begründet zu Protokoll zu geben.
 
@@ -181,6 +206,8 @@ erlässt:
 ###### § 18 Ausserordentliche Beschlussfassung
 
 <sup>1</sup> Der Gemeinderat kann ausnahmsweise ohne Sitzung im Rahmen einer Telefonkonferenz, per E-Mail oder in ähnlicher Weise beschliessen, wenn kein Mitglied des Gemeinderats dagegen Einspruch erhebt.
+
+<sup>2</sup> Die ausserordentliche Beschlussfassung wird in der nachfolgenden Sitzung validiert. \*
 
 # 2. Kommissionen
 
@@ -199,24 +226,28 @@ erlässt:
 
 <sup>4</sup> Kommissionen mit befristetem Auftrag werden aufgelöst, wenn sie ihren Auftrag erfüllt haben oder wenn auf ihre Tätigkeit verzichtet werden kann.
 
+<sup>4<sup>bis</sup></sup> Die Kommissionssitzungen sind nicht öffentlich. Ihre Protokolle sind unter Vorbehalt der Bestimmungen des Informations- und Datenschutzgesetzes nicht öffentlich zugänglich. \*
+
 <sup>5</sup> Im Übrigen gelten für die Kommissionen sinngemäss die Bestimmungen über den Gemeinderat, soweit dieses Reglement oder andere Vorschriften nichts anderes vorsehen.
 
-###### § 20 Information
+###### § 20 Information des Gemeinderats und der Gemeindeverwaltung \*
 
-<sup>1</sup> Die Kommissionen informieren den Gemeinderat über ihre Tätigkeit. Sie stellen ihm die Protokolle ihrer Sitzungen zur Kenntnisnahme zu.
+<sup>1</sup> Die Sekretariate der Kommissionen bringen dem Gemeinderat und den zuständigen Mitgliedern der Geschäftsleitung sowie Fachpersonen der Gemeindeverwaltung die Sitzungsprotokolle zur Kenntnis. \*
 
-<sup>2</sup> Sie können Dritte und die Öffentlichkeit über behandelte Angelegenheiten informieren
+<sup>2</sup> Vorbehalten bleiben abweichende Regelungen im Einsetzungsbeschluss oder gemäss anderweitigen Vorschriften. \*
 
-- a) gemäss Einsetzungsbeschluss oder besonderen Vorschriften oder
-- b) mit ausdrücklicher Zustimmung des Gemeinderats.
+- a) …
+- b) …
 
-<sup>3</sup> Soweit Kommissionen nach Abs. 2 zur Information befugt sind, befolgen sie die Grundsätze der Informationspolitik des Gemeinderats.
+<sup>3</sup> … \*
 
-###### § 21 Entschädigung
+###### § 21 \* Entschädigung
 
 <sup>1</sup> Die Mitglieder von Kommissionen, die nicht Angestellte der Gemeinde sind, haben Anspruch auf ein Sitzungsgeld für die Teilnahme an den Kommissionssitzungen.
 
-<sup>2</sup> Der Gemeinderat regelt die Einzelheiten.
+<sup>2</sup> Die Entschädigung richtet sich nach den für die einwohnerrätlichen Kommissionen geltenden Bestimmungen.
+
+<sup>3</sup> Vorbehalten bleiben für die Lehrpersonen die Bestimmungen des Schulrechts.
 
 # 3. Verwaltungsorganisation
 
@@ -228,11 +259,11 @@ erlässt:
 
 <sup>2</sup> Die Verantwortungen für Produkte und Kostenstellen werden klar zugewiesen.
 
-###### § 23 Produktverantwortung
+###### § 23 \* Produktgruppen- und Produktverantwortung
 
-<sup>1</sup> Die für eine Produktgruppe oder ein Produkt Verantwortlichen sorgen dafür, dass die Gemeindeleistungen gemäss den Vorgaben der Leistungsaufträge und Leistungsvereinbarungen erbracht werden.
+<sup>1</sup> Die für eine Produktgruppe oder ein Produkt Verantwortlichen sorgen dafür, dass die Gemeindeleistungen im Rahmen der gesetzlichen Regelungen, gemäss den Zielen und Vorgaben der Leistungsaufträge und internen Leistungsvereinbarungen sowie in Absprache mit dem zuständigen Mitglied des Gemeinderats erbracht werden.
 
-<sup>2</sup> Sie bestellen die zu erbringenden Leistungen in den definierten Mengen und Qualitäten und überprüfen regelmässig das Ergebnis.
+<sup>2</sup> Sie planen die Aufgabenerfüllung gemäss Abs. 1, bestellen die Ausführung der Arbeiten bei den internen und externen Leistungserbringern und überprüfen regelmässig das Ergebnis, insbesondere hinsichtlich Qualität und Kosten.
 
 ###### § 24 Kostenstellenverantwortung
 
@@ -250,27 +281,40 @@ erlässt:
 - b) führt die Abteilungsleitenden und die Stabsfunktionen und steht der Geschäftsleitung vor,
 - c) vertritt den Gemeinderat gegenüber der Gemeindeverwaltung und sorgt dafür, dass die Entscheide des Gemeinderats ausgeführt werden,
 - d) vertritt die Gemeindeverwaltung gegenüber dem Gemeinderat und nimmt mit beratender Stimme und Antragsrecht an dessen Sitzungen teil,
-- e) koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung und das Berichtswesen,
-- f) organisiert das Interne Kontrollsystem,
+- e) \* koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung, die Berichterstattung und die Kommunikation,
+- f) \* stellt ein Internes Kontrollsystem sicher,
 - g) stellt sicher, dass die Abteilungsleitenden die Organisation ihrer Abteilung zweckmässig festlegen und die Zuständigkeiten eindeutig und umfassend zuweisen.
 
 <sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter bezieht die Geschäftsleitung in die Entscheidfindung mit ein.
 
-<sup>3</sup> Soweit erforderlich kann sie oder er den Abteilungsleitenden im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen.
+<sup>3</sup> Soweit erforderlich kann sie oder er den Abteilungsleitenden und den Stabsmitarbeitenden im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. \*
 
 ###### § 26 Abteilungsleitende
 
-<sup>1</sup> Die Abteilungsleitenden
+<sup>1</sup> Die Abteilungsleitenden sorgen in ihrer Funktion als Produktgruppenverantwortliche zusammen mit ihren Mitarbeitenden für die Planung und den Vollzug der Gemeindeleistungen in dem ihnen zugewiesenen Politikbereich. Die Aufgabenerfüllung richtet sich nach den Vorgaben aus Gesetz, Leistungsauftrag und internen Leistungsvereinbarungen. \*
 
-- a) sorgen in ihrer Funktion als Produktgruppenverantwortliche zusammen mit den Produktverantwortlichen für den Vollzug der Leistungsvereinbarungen im Bereich der ihnen zugewiesenen Produktgruppen,
-- b) erbringen in ihrer Funktion als Kostenstellenverantwortliche zusammen mit ihren Mitarbeitenden die bestellten Leistungen,
-- c) legen nach Rücksprache mit der Gemeindeverwalterin oder dem Gemeindeverwalter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die Produkt- und die Kostenstellenverantwortung.
+- a) …
+- b) …
+- c) …
+
+<sup>2</sup> In ihrer Funktion als Kostenstellenverantwortliche erbringen sie zusammen mit den ihrer Abteilung zugeordneten Mitarbeitenden die bestellten Leistungen im Rahmen der verfügbaren Ressourcen. \*
+
+<sup>3</sup> Sie legen nach Rücksprache mit der Gemeindeverwalterin oder dem Gemeindeverwalter die Organisation ihrer Abteilung fest und bestimmen eindeutig und umfassend die Zuständigkeiten, namentlich die Produkt- und die Kostenstellenverantwortung. \*
+
+<sup>4</sup> Sie führen ihre Abteilungen nach den Führungsgrundsätzen des Gemeinderats. \*
 
 ###### § 27 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus der Gemeindeverwalterin oder dem Gemeindeverwalter und den Abteilungsleitenden. Das Statut (Abs. 4) kann vorsehen, dass der Geschäftsleitung weitere Personen angehören.
+<sup>1</sup> Die Geschäftsleitung besteht aus der Gemeindeverwalterin oder dem Gemeindeverwalter und den Abteilungsleitenden. Das Statut kann vorsehen, dass der Geschäftsleitung weitere Personen angehören. \*
 
-<sup>2</sup> Die Geschäftsleitung unterstützt die Gemeindeverwalterin oder den Gemeindeverwalter in der Koordination und Entscheidfindung in allen Geschäften, die nicht ausschliesslich eine einzelne Abteilung betreffen.
+<sup>2</sup> Der Geschäftsleitung kommen insbesondere folgende Aufgaben zu: \*
+
+- a) Sie unterstützt den Gemeindeverwalter oder die Gemeindeverwalterin in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften, die nicht ausschliesslich einzelne Abteilungen betreffen.
+- b) Sie übernimmt Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für übergeordnete Themen, namentlich aus den Bereichen Personal, Informatik, Kommunikation und Internes Kontrollsystem.
+- c) Sie definiert allgemein gültige Vorgaben und Standards für die Aufgabenerfüllung der Verwaltung.
+- d) Sie berät generelle Weisungen der Gemeindeverwalterin oder des Gemeindeverwalters sowie der Leitung des Fachbereichs Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
+- e) Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
+- f) Sie definiert gemeinsam mit der oder dem Kommunikationsverantwortlichen die Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
 
 <sup>3</sup> Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht einigen, entscheidet die Gemeindeverwalterin oder der Gemeindeverwalter.
 
@@ -285,6 +329,8 @@ erlässt:
 - a) der Gemeinderat für die Stellen der Gemeindeverwalterin oder des Gemeindeverwalters, der Abteilungsleitenden und der Stabsfunktionen,
 - b) die Gemeindeverwalterin oder der Gemeindeverwalter auf Antrag der Abteilungsleitenden für die übrigen Stellen.
 
+<sup>3</sup> Die Zuständigkeiten für die Schaffung, Änderung und Aufhebung von Stellen im Schulbereich richten sich nach dem kommunalen Schulrecht. \*
+
 ###### § 29 Besondere Zuständigkeiten
 
 <sup>1</sup> Der Gemeinderat kann von der Zuständigkeitsordnung gemäss diesem Reglement und den gestützt darauf ergangenen Beschlüssen abweichen, indem er
@@ -296,66 +342,64 @@ erlässt:
 
 <sup>3</sup> Vorbehalten bleibt die Zuständigkeit zum Erlass von Verfügungen gemäss § 39.
 
-# 4. Information und Öffentlichkeit
+# 4. Information und Zugang zu Informationen \*
 
 ###### § 30 Information der Bevölkerung
 
-<sup>1</sup> Der Gemeinderat und die Gemeindeverwaltung informieren die Bevölkerung in geeigneter Form über ihre Tätigkeit, soweit diese von allgemeinem Interesse ist und nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+<sup>1</sup> Der Gemeinderat und die Gemeindeverwaltung informieren die Bevölkerung in geeigneter Form über ihre Tätigkeit, soweit dies von allgemeinem Interesse oder für die Meinungsbildung und zur Wahrung der demokratischen Rechte erforderlich ist und nicht überwiegende öffentliche oder private Interessen entgegenstehen. \*
 
 <sup>2</sup> Die Information erfolgt den Umständen entsprechend rasch, umfassend, sachgerecht und klar.
 
-<sup>3</sup> Der Gemeinderat veröffentlicht Reglemente und andere allgemeinverbindliche Beschlüsse im Kantonsblatt und in der Riehener-Zeitung.
+<sup>3</sup> Vorbehalten bleiben die Regelungen des kantonalen Informations- und Datenschutzrechts. \*
 
-###### § 31 Auskunft, Einsicht in amtliche Akten
+###### § 30a \* Veröffentlichungen des Gemeinderats
 
-<sup>1</sup> Soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen, erhält jede Person bei der zuständigen Stelle
+<sup>1</sup> Der Gemeinderat informiert regelmässig aus seinen Sitzungen.
 
-- a) Auskunft über die Tätigkeit des Gemeinderats und der Gemeindeverwaltung,
-- b) Einsicht in amtliche Akten einschliesslich Berichte, Studien und Gutachten.
+<sup>2</sup> Er publiziert seine beschlossenen Reglemente und weitere zur Publikation bestimmte Beschlüsse im Kantonsblatt, in der Riehener Zeitung und im Internet.
 
-<sup>2</sup> Die Bekanntgabe besonders schützenswerter Personendaten erfordert die ausdrückliche Zustimmung der Betroffenen.
+<sup>3</sup> Im Internet veröffentlicht werden zudem die an den Einwohnerrat verabschiedeten Vorlagen und Berichte.
 
-<sup>3</sup> Der weiter gehende Schutz von Personendaten gemäss besonderer Gesetzgebung bleibt vorbehalten.
+###### § 31 Zugang zu Informationen \*
 
-###### § 32 Sitzungen und Protokolle
+<sup>1</sup> Jede Person hat Anspruch auf Zugang zu Informationen im Rahmen des kantonalen Informations- und Datenschutzrechts, soweit keine besondere gesetzliche Geheimhaltungspflicht oder kein überwiegendes öffentliches oder privates Interesse entgegenstehen. \*
 
-<sup>1</sup> Die Sitzungen des Gemeinderats und der Kommissionen sowie die darüber geführten Protokolle sind nicht öffentlich.
+- a) …
+- b) …
 
-<sup>2</sup> Beschlüsse des Gemeinderats und von Kommissionen werden öffentlich bekannt gemacht oder auf Anfrage hin bekannt gegeben, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+<sup>2</sup> Kein Anspruch auf Zugang besteht insbesondere zu \*
 
-<sup>3</sup> Vorbehalten bleiben Einsichtsrechte von Mitgliedern der Geschäftsprüfungskommission des Einwohnerrats gemäss den besonderen dafür geltenden Bestimmungen.
+- a) Erwägungen zu Beschlüssen des Gemeinderats,
+- b) Beschlussentwürfen sowie zu Berichten, welche die Gemeindeverwaltung zuhanden des Gemeinderats erstellt,
+- c) Aufzeichnungen, die nicht fertig gestellt sind,
+- d) Zwischenentscheiden,
+- e) verfahrensleitenden Beschlüssen.
 
-###### § 33 Überwiegende Interessen
+<sup>3</sup> Zu den vom Gemeinderat als geheim oder vertraulich qualifizierten Beschlüssen wird nur Zugang gewährt, wenn keine Verweigerungsgründe gemäss § 29 des Informations- und Datenschutzgesetzes bestehen. \*
 
-<sup>1</sup> Überwiegende öffentliche Interessen im Sinn der §§ 30–32 liegen namentlich vor, wenn
+<sup>4</sup> Vorbehalten bleiben die Einsichtsrechte von Mitgliedern der Geschäftsprüfungskommission des Einwohnerrats gemäss den besonderen dafür geltenden Bestimmungen. \*
 
-- a) die Entscheidfindung in einer Behörde durch die vorzeitige Bekanntgabe von Informationen beeinträchtigt würde,
-- b) wichtige Interessen der Gemeinde und ihrer Bevölkerung gefährdet würden,
-- c) der Behörde ein unverhältnismässiger Aufwand erwachsen würde.
+###### § 32 \* …
 
-<sup>2</sup> Als überwiegende private Interessen im Sinn der §§ 30–32 gelten namentlich
-
-- a) der Schutz des persönlichen Geheimbereichs,
-- b) der Persönlichkeitsschutz in nicht rechtskräftig abgeschlossenen Verfahren, ausser die Akteneinsicht rechtfertige sich nach den auf das Verfahren anwendbaren Bestimmungen,
-- c) das Geschäftsgeheimnis oder das Berufsgeheimnis.
+###### § 33 \* …
 
 # 5. Führungsinstrumente
 
 ## 5.1 Leistungsvereinbarungen
 
-###### § 34 Allgemeines
+###### § 34 \* Interne Leistungsvereinbarungen
 
-<sup>1</sup> Zur Konkretisierung und Umsetzung der Leistungsaufträge des Einwohnerrats schliesst der Gemeinderat mit den Abteilungsleitenden in ihrer Funktion als Produktgruppenverantwortliche oder mit Dritten Leistungsvereinbarungen ab.
+<sup>1</sup> Zur Konkretisierung und Umsetzung der Leistungsaufträge des Einwohnerrats und des Politikplans schliesst der Gemeinderat mit der Gemeindeverwaltung jährlich Leistungsvereinbarungen ab.
 
-<sup>2</sup> Der Gemeinderat bestimmt den Detaillierungsgrad der Leistungsvereinbarungen. Er umschreibt die Leistungs- und Wirkungsziele so, dass die Erfüllung der Ziele beurteilt werden kann.
+<sup>2</sup> Die Leistungsvereinbarungen enthalten ergänzende Jahresvorgaben zu den Leistungsaufträgen und die Ermächtigung, im Rahmen der darin umschriebenen Vorgaben die verlangten Gemeindeleistungen zu erbringen und die dafür zur Verfügung gestellten Mittel wie Personal, Finanzen, Infrastruktur und dergleichen einzusetzen.
 
-<sup>3</sup> Die Leistungsvereinbarungen enthalten den Auftrag und die Ermächtigung, im Rahmen der darin umschriebenen Vorgaben die verlangten Gemeindeleistungen zu erbringen und die dafür zur Verfügung stehenden Mittel (Personal, Finanzen, Infrastruktur und dergleichen) einzusetzen.
+<sup>3</sup> Für den Aufgabenbereich der zentralen Dienste und internen Querleistungen schliesst der Gemeinderat mit der Gemeindeverwaltung ebenfalls jährlich eine Leistungsvereinbarung ab.
 
 <sup>4</sup> Der Gemeinderat kann im Rahmen einer Leistungsvereinbarung unter Vorbehalt von § 39 besondere Vorgaben und Zuständigkeiten festlegen.
 
-###### § 35 Leistungsvereinbarung mit Dritten
+###### § 35 \* Leistungsvereinbarung mit Dritten
 
-<sup>1</sup> Der Gemeinderat regelt das Verhältnis zu Dritten in Form einer Leistungsvereinbarung, wenn diese Dritten Produkte ganz oder zum überwiegenden Teil erstellen und die volle Verantwortung für die Leistungserbringung übernehmen.
+<sup>1</sup> Wird die Erfüllung von Gemeindeaufgaben ganz oder teilweise Dritten übertragen, regelt der Gemeinderat das Verhältnis auf eine bestimmte Dauer in einer Leistungsvereinbarung mit Zielvorgaben, Kostenrahmen und Rechenschaftspflicht.
 
 <sup>2</sup> Die für die betreffende Produktgruppe verantwortlichen Abteilungsleitenden bereiten die Leistungsvereinbarungen mit Dritten vor und überwachen deren Vollzug.
 
@@ -363,18 +407,24 @@ erlässt:
 
 ###### § 36 Berichterstattung
 
-<sup>1</sup> Die Abteilungsleitenden und die Produktverantwortlichen sorgen dafür, dass die Mitglieder des Gemeinderats so informiert sind, dass sie die politische Verantwortung in ihrem Geschäftskreis wahrnehmen können.
+<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter orientiert den Gemeinderat nach dem ersten Trimester über allfällige Abweichungen von den Jahresvorgaben, berichtet nach dem zweiten Trimester über die weitere Entwicklung und das erwartete Rechnungsergebnis und informiert in angemessener Weise über Entwicklungen im Personellen, namentlich über wichtige Veränderungen des Personalbestands. \*
 
-<sup>2</sup> Sie berichten dem zuständigen Mitglied des Gemeinderats und der Gemeindeverwalterin oder dem Gemeindeverwalter regelmässig
+<sup>2</sup> Sie oder er ist verantwortlich für die Erstellung des jährlichen Politikplans sowie des Geschäftsberichts. \*
+
+- a) …
+- b) …
+- c) …
+
+<sup>3</sup> Die Abteilungsleitenden und die Produktverantwortlichen sorgen dafür, dass die Mitglieder des Gemeinderats so informiert sind, dass sie die politische Verantwortung in ihrem Geschäftskreis wahrnehmen können. \*
+
+- a) …
+- b) …
+
+<sup>4</sup> Sie orientieren das zuständige Mitglied des Gemeinderats und die Gemeindeverwalterin oder dem Gemeindeverwalter regelmässig \*
 
 - a) über den Stand der Geschäfte und den Vollzug der Leistungsvereinbarungen im Allgemeinen,
 - b) inwiefern die vereinbarten Ziele erreicht oder nicht erreicht worden sind sowie
-- c) über das Ergebnis der Kreditkontrolle (§ 43).
-
-<sup>3</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter
-
-- a) fasst die Berichte nach Abs. 2 zusammen und orientiert den Gemeinderat alle vier Monate in Form eines Controllingberichts über die wichtigsten Punkte,
-- b) informiert die Gemeindepräsidentin oder den Gemeindepräsidenten sowie den Gemeinderat in angemessener Weise über Entwicklungen im Personalwesen, namentlich über wichtige Veränderungen des Personalbestands.
+- c) über das Ergebnis der Kreditkontrolle.
 
 ###### § 37 Ausserordentliche Ereignisse
 
@@ -384,25 +434,25 @@ erlässt:
 
 ## 6.1 Vertretung nach aussen, Erlass von Verfügungen
 
-###### § 38 Vertretung der Gemeinde, Unterschrift
+###### § 38 \* Vertretung der Gemeinde, Unterschrift
 
-<sup>1</sup> Wer in der Sache zuständig ist, kann im Namen der Gemeinde nach aussen auftreten und im Rahmen der festgelegten Kompetenzen (§ 42) für die Gemeinde Verpflichtungen eingehen. Die Unterzeichnung wichtiger Verträge und anderer Rechtsgeschäfte sowie schriftlicher Erklärungen von politischer Bedeutung bleibt dem Gemeinderat vorbehalten.
+<sup>1</sup> Wer in der Sache zuständig ist, kann im Namen der Gemeinde nach aussen auftreten und im Rahmen der festgelegten Kompetenzen für die Gemeinde Verpflichtungen eingehen. Dieser Grundsatz gilt auch für den elektronischen Schriftverkehr. Der Gemeinderat regelt das Weitere in einer Richtlinie.
 
-<sup>2</sup> Die Leistungsvereinbarungen können ergänzende Bestimmungen enthalten oder Abweichungen vorsehen.
+<sup>2</sup> Die Unterzeichnung wichtiger Verträge und anderer Rechtsgeschäfte sowie Korrespondenz von politischer Bedeutung bleibt dem Gemeinderat vorbehalten.
 
-<sup>3</sup> Für den Gemeinderat unterschreiben die Gemeindepräsidentin oder der Gemeindepräsident und die Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine andere Regelung beschliessen.
+<sup>3</sup> Für den Gemeinderat zeichnen die Gemeindepräsidentin oder der Gemeindepräsident und die Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam. Der Gemeinderat kann für gewisse Geschäfte eine andere Regelung beschliessen.
 
 ###### § 39 Erlass von Verfügungen
 
-<sup>1</sup> Der Gemeinderat, die Gemeindepräsidentin oder der Gemeindepräsident sowie die dazu ermächtigten Mitarbeitenden der Gemeindeverwaltung können im Rahmen ihrer Zuständigkeiten im Namen der Gemeinde hoheitlich handeln und namentlich Verfügungen erlassen.
+<sup>1</sup> Der Gemeinderat, die Gemeindepräsidentin oder der Gemeindepräsident sowie die in der Sache zuständigen Mitarbeitenden der Gemeindeverwaltung können gemäss den gesetzlichen Vorgaben im Namen der Gemeinde hoheitlich handeln und namentlich Verfügungen erlassen. \*
 
-<sup>2</sup> Die Verfügungszuständigkeit richtet sich nach dem Anhang. Dieser bildet Bestandteil dieses Reglements.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für die Form, den Inhalt und die Vollstreckbarkeit der Verfügungen gelten sinngemäss die Bestimmungen des kantonalen Rechts.
 
 <sup>4</sup> Vorbehalten bleiben Verfügungsbefugnisse von Gemeindebehörden aufgrund besonderer Bestimmungen.
 
-###### § 40 Rechtsschutz
+###### § 40 Rechtsmittel \*
 
 <sup>1</sup> Verfügungen der Gemeindepräsidentin oder des Gemeindpräsidenten oder der Gemeindeverwaltung können mit Rekurs an den Gemeinderat angefochten werden.
 
@@ -414,13 +464,13 @@ erlässt:
 
 <sup>1</sup> Wer, namentlich bei Investitionen und bei Stellenschaffungen, Kreditbeschlüsse oder andere Entscheide mit wesentlichen finanziellen Folgen beantragt, orientiert das beschlussfassende Organ über die Folgekosten und die Auswirkungen auf den Finanzhaushalt.
 
-###### § 42 Verwendung beschlossender Kredite
+###### § 42 Verwendung beschlossener Kredite
 
 <sup>1</sup> Über ausgabenwirksame Anschaffungen und Auftragsvergaben im Rahmen beschlossener Kredite entscheidet im Sinn des geschäftsauslösenden Entscheids
 
 - a) bei Beträgen über 50'000 Franken im Einzelfall der Gemeinderat,
 - b) bei Beträgen über 25'000 bis 50'000 Franken im Einzelfall die Gemeindepräsidentin oder der Gemeindepräsident, mit Zustimmung des für den betreffenden Geschäftskreis zuständigen Mitglieds des Gemeinderats,
-- c) bei Beträgen bis 25'000 Franken im Einzelfall die Gemeindeverwalterin oder der Gemeindeverwalter oder die Abteilungsleitenden, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
+- c) \* bei Beträgen bis 25‘000 Franken im Einzelfall die Gemeindeverwalterin oder der Gemeindeverwalter, die Abteilungsleitenden oder die Leitung der Gemeindeschulen, jeweils begrenzt auf ihren Aufgaben- und Verantwortungsbereich.
 
 <sup>2</sup> Besteht im Fall von Abs. 1 lit. b Uneinigkeit, entscheidet der Gemeinderat.
 
@@ -429,7 +479,7 @@ erlässt:
 - a) im Fall gebundener Ausgaben aufgrund gesetzlicher Verpflichtungen,
 - b) aufgrund vertraglicher Verpflichtungen,
 - c) bezüglich Löhnen und Lohnnebenkosten,
-- d) aufgrund besonderer Bestimmungen in Leistungsvereinbarungen (§ 34 Abs. 4).
+- d) \* aufgrund besonderer Bestimmungen in einem Gemeinderatsbeschluss oder in einer Leistungsvereinbarung.
 
 <sup>4</sup> Der Gemeinderat regelt die Einzelheiten. Er bestimmt, wer zum Vollzug des geschäftsauslösenden Entscheids mit der eigenen Unterschrift die entsprechenden Verpflichtungen gegenüber Dritten eingeht.
 
@@ -484,7 +534,7 @@ erlässt:
 
 <sup>2</sup> Solange die Ordnung über die Besoldungen der Beamten und Angestellten der Gemeinde Riehen (Besoldungsordnung) vom 29. September 1971 wirksam ist, bleiben deren Bestimmungen, namentlich betreffend Zuständigkeit zur Festsetzung der Besoldung, vorbehalten. Der Gemeinderat entspricht Anträgen der Gemeindeverwaltung im Bereich der Besoldung, sofern diese sachlich gerechtfertigt sind.
 
-<sup>3</sup> Der Gemeinderat beschliesst bis zum 31. Mai 2003 den Anhang zu diesem Reglement.[^3]
+<sup>3</sup> … \*
 
 KB 04.01.2003
 
@@ -493,13 +543,138 @@ KB 04.01.2003
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 17.12.2002 | 01.01.2003 | Erlass | Erstfassung | KB 04.01.2003 |
+| 05.11.2013 | 14.11.2013 | § 1 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 2 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 2 Abs. 2<sup>bis</sup> | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 2 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 3 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 5 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 5 Abs. 2, lit. e) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 5 Abs. 2, lit. h) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 5 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 6 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 7 | Titel geändert | - |
+| 05.11.2013 | 14.11.2013 | § 7 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 8 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 8 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 8 Abs. 3 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 8 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 9 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 10 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 10 Abs. 3 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 14 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 17 Abs. 2, lit. f) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 18 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 19 Abs. 4<sup>bis</sup> | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 20 | Titel geändert | - |
+| 05.11.2013 | 14.11.2013 | § 20 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 20 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 20 Abs. 3 | aufgehoben | - |
+| 05.11.2013 | 14.11.2013 | § 21 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 23 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 25 Abs. 1, lit. e) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 25 Abs. 1, lit. f) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 25 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 26 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 26 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 26 Abs. 3 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 26 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 27 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 27 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 28 Abs. 3 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | Titel 4. | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 30 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 30 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 30a | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 31 | Titel geändert | - |
+| 05.11.2013 | 14.11.2013 | § 31 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 31 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 31 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 31 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 32 | aufgehoben | - |
+| 05.11.2013 | 14.11.2013 | § 33 | aufgehoben | - |
+| 05.11.2013 | 14.11.2013 | § 34 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 35 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 36 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 36 Abs. 2 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 36 Abs. 3 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 36 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 14.11.2013 | § 38 | totalrevidiert | - |
+| 05.11.2013 | 14.11.2013 | § 39 Abs. 1 | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 39 Abs. 2 | aufgehoben | - |
+| 05.11.2013 | 14.11.2013 | § 40 | Titel geändert | - |
+| 05.11.2013 | 14.11.2013 | § 42 Abs. 1, lit. c) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 42 Abs. 3, lit. d) | geändert | - |
+| 05.11.2013 | 14.11.2013 | § 49 Abs. 3 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.12.2002 | 01.01.2003 | Erstfassung | KB 04.01.2003 |
+| § 1 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 2 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 2 Abs. 2<sup>bis</sup> | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 2 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 3 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 5 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 5 Abs. 2, lit. e) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 5 Abs. 2, lit. h) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 5 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 6 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 7 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
+| § 7 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 8 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 8 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 8 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 8 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 9 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 10 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 10 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 14 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 17 Abs. 2, lit. f) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 18 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 19 Abs. 4<sup>bis</sup> | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 20 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
+| § 20 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 20 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 20 Abs. 3 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
+| § 21 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 23 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 25 Abs. 1, lit. e) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 25 Abs. 1, lit. f) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 25 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 26 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 26 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 26 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 26 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 27 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 27 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 28 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| Titel 4. | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 30 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 30 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 30a | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 31 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
+| § 31 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 31 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 31 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 31 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 32 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
+| § 33 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
+| § 34 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 35 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 36 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 36 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 36 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 36 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
+| § 38 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
+| § 39 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 39 Abs. 2 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
+| § 40 | 05.11.2013 | 14.11.2013 | Titel geändert | - |
+| § 42 Abs. 1, lit. c) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 42 Abs. 3, lit. d) | 05.11.2013 | 14.11.2013 | geändert | - |
+| § 49 Abs. 3 | 05.11.2013 | 14.11.2013 | aufgehoben | - |
 
 [^1]: RiE 111.100.
 [^2]: Publiziert am 4. 1. 2003.
-[^3]: § 49 Abs. 3 in der Fassung des GB vom 1. 4. 2003 (wirksam seit 1. 4. 2003, publiziert am 5. 4. 2003).
