@@ -4,8 +4,8 @@ sr: "0.672.944.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/447_471_471"
 title: "Convention du 8 novembre 1966 entre la Confédération suisse et l'Irlande en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec échange de lettres et prot.)"
 lang: "fr"
-version: "1984-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/19840425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-19840425-fr-pdf-a.pdf"
+version: "2013-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/447_471_471/20131114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-447_471_471-20131114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,14 @@ Approuvée par l’Assemblée fédérale le 5 juin 19671
 Instruments de ratification échangés le 16 février 1968
 Entrée en vigueur le 16 février 1968
 
-(Etat le 25 avril 1984)
+(Etat le 14 novembre 2013)
 
 Le Conseil fédéral suisse
 et
 le Gouvernement de l’Irlande,
-Désireux de conclure une convention en vue d’éviter les doubles impositions en
+désireux de conclure une convention en vue d’éviter les doubles impositions en
 matière d’impôts sur le revenu et sur la fortune,
-Ont désigné à cet effet comme plénipotentiaires,
+ont désigné à cet effet comme plénipotentiaires,
 (Suivent les noms des plénipotentiaires)
 lesquels, après sêtre communiqué leurs pleins pouvoirs et les avoir trouvés en bonne
 et due forme, sont convenus des dispositions suivantes:
@@ -48,7 +48,7 @@ Impôts visés
 
 1. Les impôts auxquels s’applique la présente convention sont:
 a.2 En ce qui concerne l’Irlande: l’impôt sur le revenu, l’impôt sur les sociétés et
-l’impôt sur les gains en capital (ci-après désignés «impôt irlandais»);
+l’impôt sur les gains en capital (ci-après désignés «impôt irlandais»).
 b.
 
 En ce qui concerne la Suisse: les impôts fédéraux, cantonaux et communaux
@@ -59,14 +59,14 @@ RO 1968 471; FF 1966 II 761
 1
 RO 1968 469
 2
-Nouvelle teneur selon l’art. I ch. 1 du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
+Nouvelle teneur selon l’art. I ch. 1 du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le
+16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
 
 1
 
 0.672.944.11
 
-Impôts
+Double imposition
 
 (2) sur la fortune (fortune totale, fortune mobilière et immobilière, fortune
 industrielle et commerciale, capital et réserves et autres éléments de la
@@ -91,25 +91,25 @@ Définitions générales
 1. Au sens de la présente convention, à moins que le contexte n’exige une interprétation différente:
 a.
 
-Les expressions «un Etat contractant» et «l’autre Etat contractant» désignent,
+les expressions «un Etat contractant» et «l’autre Etat contractant» désignent,
 suivant le contexte, l’Irlande ou la Suisse;
 
 b.
 
-Le terme «impôt» désigne, suivant le contexte, l’impôt irlandais ou l’impôt
+le terme «impôt» désigne, suivant le contexte, l’impôt irlandais ou l’impôt
 suisse;
 
 c.
 
-Le terme «personne» comprend les personnes physiques, les sociétés et tous
+le terme «personne» comprend les personnes physiques, les sociétés et tous
 autres groupements de personnes;
 
 d.
 
-Le terme «société» désigne toute personne morale ou toute entité qui est
+le terme «société» désigne toute personne morale ou toute entité qui est
 considérée comme une personne morale aux fins d’imposition;
 
-e.4 Le terme «Irlande» comprend toute zone située hors des eaux territoriales de
+e.4 le terme «Irlande» comprend toute zone située hors des eaux territoriales de
 l’Irlande qui, en accord avec le droit des gens, a été ou pourra ultérieurement
 être désignée par la législation irlandaise concernant le plateau continental
 comme un territoire sur lequel peuvent être exercés les droits de l’Irlande relatifs au lit de la mer et au sous-sol ainsi qu’à leurs ressources naturelles;
@@ -120,35 +120,36 @@ f.5
 
 2
 
-Le terme «Suisse» désigne la Confédération suisse;
+le terme «Suisse» désigne la Confédération suisse;
 
-Nouvelle teneur selon l’art. I ch. 2 du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-Nouvelle teneur selon l’art. II du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-Nouvelle teneur selon l’art. II du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
+Nouvelle teneur selon l’art. I ch. 2 du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le
+16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
+Nouvelle teneur selon l’art. II du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le
+16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
+Nouvelle teneur selon l’art. II du Prot. du 24 oct. 1980, approuvé par l’Ass. féd.
+le 16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
 
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
 
 0.672.944.11
 
 g.
 
-Les expressions «résident d’un Etat contractant» et «résident de l’autre Etat
+les expressions «résident d’un Etat contractant» et «résident de l’autre Etat
 contractant» désignent, suivant le contexte, une personne qui est un résident
 d’Irlande ou une personne qui est un résident de Suisse;
 
 h.
 
-Les expressions «entreprise d’un Etat contractant» et «entreprise de l’autre
+les expressions «entreprise d’un Etat contractant» et «entreprise de l’autre
 Etat contractant» désignent respectivement une entreprise exploitée par un
 résident d’un Etat contractant et une entreprise exploitée par un résident de
 l’autre Etat contractant;
 
 i.
 
-L’expression «autorité compétente» désigne:
+l’expression «autorité compétente» désigne:
 (1) en Irlande: les «Revenue Commissioners» ou leurs représentants autorisés,
 (2) en Suisse: le directeur de l’administration fédérale des contributions ou
 son représentant autorisé.
@@ -175,24 +176,19 @@ mesure où un ou plusieurs des bénéficiaires sont des résidents du premier Et
 n’est pas autrement définie a le sens qui lui est attribué par la législation dudit Etat
 régissant les impôts faisant l’objet de la convention, à moins que le contexte n’exige
 une interprétation différente.
+
+3
+
+0.672.944.11
 Art. 3A6
+
+Double imposition
 
 Résidence
 
 1. Au sens de la présente convention, l’expression «résident d’un Etat contractant»
 désigne toute personne qui, en vertu de la législation de cet Etat, est assujettie à
 l’impôt dans cet Etat, en raison de son domicile, de sa résidence, de son siège de
-6
-
-Introduit par l’art. III du prot. du 24 oct. 1980, approuvé par l’Ass. féd. le 16 déc. 1981
-et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-
-3
-
-0.672.944.11
-
-Impôts
-
 direction ou de tout autre critère de nature analogue. Toutefois, cette expression ne
 comprend pas les personnes qui ne sont assujetties à l’impôt dans cet Etat que pour
 les revenus de sources situées dans cet Etat ou pour la fortune qui y est située.
@@ -235,64 +231,70 @@ Etablissement stable
 une installation fixe d’affaires où l’entreprise exerce tout ou partie de son activité.
 2. L’expression «établissement stable» comprend notamment:
 
+6
+
 4
 
 a.
 
-Un siège de direction;
+un siège de direction;
 
 b.
 
-Une succursale;
+une succursale;
 
 c.
 
-Un bureau;
+un bureau;
 
 d.
 
-Une usine;
+une usine;
+
+Introduit par l’art. III du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le 16 déc. 1981,
+en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
 
 e.
 
-Un atelier;
+un atelier;
 
 f.
 
-Une mine, une carrière ou tout autre lieu d’extraction de ressources naturelles;
+une mine, une carrière ou tout autre lieu d’extraction de ressources naturelles;
 
 g.
 
-Un chantier de construction ou de montage dont la durée dépasse
+un chantier de construction ou de montage dont la durée dépasse
 vingt-quatre mois.
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
 
 3. On ne considère pas qu’il y a établissement stable si:
 a.
 
-Il est fait usage d’installations aux seules fins de stockage, d’exposition ou
+il est fait usage d’installations aux seules fins de stockage, d’exposition ou
 de livraison de marchandises appartenant à l’entreprise;
 
 b.
 
-Des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+des marchandises appartenant à l’entreprise sont entreposées aux seules fins
 de stockage, d’exposition ou de livraison;
 
 c.
 
-Des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+des marchandises appartenant à l’entreprise sont entreposées aux seules fins
 de transformation par une autre entreprise;
 
 d.
 
-Une installation fixe d’affaires est utilisée aux seules fins d’acheter des marchandises ou de réunir des informations pour l’entreprise;
+une installation fixe d’affaires est utilisée aux seules fins d’acheter des marchandises ou de réunir des informations pour l’entreprise;
 
 e.
 
-Une installation fixe d’affaires est utilisée, pour l’entreprise, aux seules fins
+une installation fixe d’affaires est utilisée, pour l’entreprise, aux seules fins
 de publicité, de fourniture d’informations, de recherches scientifiques ou
 d’activités analogues qui ont un caractère préparatoire ou auxiliaire.
 
@@ -311,6 +313,12 @@ contrôlée par une société qui est un résident de l’autre Etat contractant
 exerce son activité (que ce soit par l’intermédiaire d’un établissement stable ou non)
 ne suffit pas, en lui-même, à faire de l’une quelconque de ces sociétés un établissement stable de l’autre.
 
+5
+
+0.672.944.11
+
+Double imposition
+
 Chapitre III
 Imposition des revenus
 Art. 5
@@ -323,12 +331,6 @@ contractant où les biens considérés sont situés. L’expression englobe en t
 accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits
 auxquels s’appliquent les dispositions du droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et les droits à des redevances variables ou fixes
 pour l’exploitation ou la concession de l’exploitation de gisements minéraux, sources et autres richesses du sol.
-5
-
-0.672.944.11
-
-Impôts
-
 3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
 directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation de biens immobiliers.
 4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
@@ -354,12 +356,19 @@ les dépenses de direction et les frais généraux d’administration ainsi expo
 dans l’Etat où est situé cet établissement stable, soit ailleurs.
 4. a.
 
+6
+
 Aucune disposition du par. 2 n’empêche un Etat contractant de déterminer
 les bénéfices imputables à un établissement stable sur la base d’une répartition des bénéfices totaux de l’entreprise entre ses diverses parties, avec un
 préciput de 10 % de ces bénéfices totaux en faveur du siège central; la méthode de répartition adoptée doit cependant être telle que le résultat obtenu
 soit conforme aux principes énoncés dans le présent article.
 
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
 b.
+
+0.672.944.11
 
 Lorsqu’une entreprise d’assurances d’un Etat contractant exerce son activité
 dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui
@@ -370,13 +379,6 @@ existant entre les primes brutes encaissées par l’établissement stable et le
 6. Aux fins des paragraphes précédents, les bénéfices à imputer à l’établissement
 stable sont calculés chaque année selon la même méthode, à moins qu’il n’existe des
 motifs valables et suffisants de procéder autrement.
-
-6
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
-
 7. Lorsque les bénéfices comprennent des éléments de revenu traités séparément
 dans d’autres articles de la présente convention, les dispositions de ces articles ne
 sont pas affectées par les dispositions du présent article.
@@ -393,107 +395,104 @@ Art. 8
 
 Entreprises associées
 
-Lorsque
+1. Lorsque:
 a.
 
-Une entreprise d’un Etat contractant participe directement ou indirectement à
+une entreprise d’un Etat contractant participe directement ou indirectement à
 la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
-contractant, ou que
+contractant; ou que
 
 b.
 
-Les mêmes personnes participent directement ou indirectement à la direction, au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+les mêmes personnes participent directement ou indirectement à la direction,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant;
 
 et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions acceptées ou imposées, qui diffèrent de celles qui seraient conclues entre des entreprises indépendantes, les bénéfices
 qui, sans ces conditions, auraient été obtenus par l’une des entreprises mais n’ont pu
 l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de cette
 entreprise et imposés en conséquence.
-Art. 97
+
+7
+
+0.672.944.11
+
+Double imposition
+
+2.7 Lorsqu’un Etat contractant inclut dans les bénéfices d’une entreprise de cet Etat
+– et impose en conséquence – des bénéfices sur lesquels une entreprise de l’autre
+Etat contractant a été imposée dans cet autre Etat, et que les bénéfices ainsi inclus
+sont des bénéfices qui auraient été réalisés par l’entreprise du premier Etat si les
+conditions convenues entre les deux entreprises avaient été celles qui auraient été
+convenues entre deux entreprises indépendantes, l’autre Etat procède à un ajustement approprié du montant de l’impôt qui y a été perçu sur ces bénéfices. Pour
+déterminer cet ajustement, il est tenu compte des autres dispositions de la présente
+Convention et, si c’est nécessaire, les autorités compétentes des Etats contractants se
+consultent.
+Art. 98
 
 Dividendes
 
-1. a.
+1. Les dividendes versés par une société qui est un résident d’un Etat contractant à
+un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
+2. Toutefois, ces dividendes sont aussi imposables dans l’Etat contractant dont la
+société qui paie les dividendes est un résident, et selon la législation de cet Etat; mais
+si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant,
+l’impôt ainsi établi ne peut excéder 15 % du montant brut des dividendes.
+3. Nonobstant le par. 2, l’Etat contractant dont la société qui paie les dividendes est
+un résident exempte de l’impôt les dividendes payés, si le bénéficiaire effectif des
+dividendes est:
+a)
 
-Les dividendes payés par une société qui est un résident d’Irlande à un
-résident de Suisse sont imposables en Suisse.
+une société (autre qu’une société de personnes) qui est un résident de l’autre
+Etat contractant qui dispose directement au moins de 10 % du capital de la
+société qui verse les dividendes;
 
-b.
+b)
 
-Lorsqu’un résident de Suisse a droit à un crédit d’impôt à raison d’un tel dividende conformément au par. 2 du présent article, l’impôt peut également
-être perçu en Irlande, et selon la législation irlandaise, sur la somme du montant ou de la valeur de ce dividende et du montant de ce crédit d’impôt à un
-taux n’excédant pas 15 %.
+une institution de prévoyance; ou
 
-c.
+c)
 
-Sous réserve de ce qui vient d’être dit, les dividendes payés par une société
-qui est un résident d’Irlande à un résident de Suisse qui en est le bénéficiaire
-effectif sont exonérés de tout impôt qui peut être perçu en Irlande sur les dividendes.
+la banque nationale de l’autre Etat contractant.
 
-2. Un résident de Suisse qui reçoit des dividendes d’une société qui est un résident
-d’Irlande a droit, sous réserve des dispositions du par. 3 du présent article et pourvu
+4. Les par. 2 et 3 ne concernent pas l’imposition des sociétés au titre des bénéfices
+qui servent au paiement des dividendes.
+Les autorités compétentes des Etats contractants règlent d’un commun accord les
+modalités d’application de ces paragraphes.
+5. Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
+autres parts bénéficiaires à l’exception des créances, ainsi que les revenus d’autres
+parts sociales assimilés aux revenus d’actions par la législation fiscale de l’Etat dont
+la société distributrice est un résident.
+6. Les dispositions des par. 1 à 3 ne s’appliquent pas lorsque le bénéficiaire effectif
+des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat contractant
+dont la société qui paie les dividendes est un résident, soit une activité d’entreprise
+par l’intermédiaire d’un établissement stable qui y est situé, soit une profession
 7
-
-Nouvelle teneur selon l’art. IV du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-
-7
-
-0.672.944.11
-
-Impôts
-
-qu’il soit le bénéficiaire effectif des dividendes, au crédit d’impôt qui y est attaché
-auquel une personne physique résidant en Irlande aurait eu droit si elle avait perçu
-ces dividendes, et au paiement de l’excédent de ce crédit d’impôt sur l’impôt irlandais dont il est redevable.
-3. Les dispositions du par. 2 du présent article ne s’appliquent pas lorsque le bénéficiaire effectif du dividende est une société qui, seule ou en commun avec une ou
-plusieurs sociétés associées, contrôle directement ou indirectement au moins 25 %
-des voix dans la société qui paie le dividende. Au sens du présent paragraphe, deux
-sociétés sont réputées être associées si l’une est contrôlée directement ou indirectement par l’autre ou si les deux sont contrôlées directement ou indirectement par une
-troisième société.
-4. Les dividendes payés par une société qui est un résident de Suisse à un résident
-d’Irlande sont imposables en Irlande. Ces dividendes sont aussi imposables en
-Suisse, et selon la législation suisse, mais si le bénéficiaire effectif des dividendes
-est un résident d’Irlande, l’impôt ainsi établi ne peut excéder:
-a.
-
-5 % du montant brut des dividendes si le bénéficiaire effectif est une société
-qui contrôle directement ou indirectement au moins 25 % des voix dans la
-société qui paie les dividendes;
-
-b.
-
-15 % du montant brut des dividendes, dans tous les autres cas.
-
-Toutefois, tant que le par. 3 du présent article est applicable, le taux de 5 % mentionné à l’alinéa a du présent paragraphe est porté à 10 %.
-5. Les dispositions des paragraphes précédents du présent article ne concernent pas
-l’imposition de la société pour les bénéfices qui servent au paiement des dividendes.
-6. Le terme «dividende» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
-autres parts bénéficiaires à l’exception des créances, ainsi que tout revenu ou distribution assimilé aux revenus d’actions par la législation fiscale de l’Etat dont la
-société distributrice est un résident.
-7. Les dispositions des par. 1, 2 et 4 du présent article ne s’appliquent pas lorsque le
-bénéficiaire effectif des dividendes, résident d’un Etat contractant, exerce dans
-l’autre Etat contractant dont la société qui paie les dividendes est un résident, soit
-une activité industrielle ou commerciale par l’intermédiaire d’un établissement
-stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui
-y est située, et que la participation génératrice des dividendes s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 6 ou de l’art. 13, suivant les cas, sont
-applicables.
-8. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
-des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
-sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
-payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice
-des dividendes se rattache effectivement à un établissement stable ou à une base fixe
-situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’imposition des bénéfices non distribués, sur les bénéfices non distribués de la société, même si les divi-
+8
 
 8
 
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
+Introduit par l’art. I du Prot. du 26 janv. 2012, approuvé par l’Ass. féd. le 21 juin 2013, en
+vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317).
+Nouvelle teneur selon l’art. II du Prot. du 26 janv. 2012, approuvé par l’Ass. féd. le
+21 juin 2013, en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317).
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
 
 0.672.944.11
 
-dendes payés ou les bénéfices non distribués consistent en tout ou en partie en bénéfices ou revenus provenant de cet autre Etat.
-9. Les autorités compétentes des Etats contractants règlent d’un commun accord les
-modalités d’application du présent article.
+indépendante au moyen d’une base fixe qui y est située, et que la participation
+génératrice des dividendes s’y rattache effectivement. Dans ce cas, les dispositions
+de l’art. 6 ou de l’art. 13, suivant les cas, sont applicables.
+7. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
+des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
+sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
+payés à un résident de l’autre Etat contractant ou dans la mesure où la participation
+génératrice des dividendes se rattache effectivement à un établissement stable ou à
+une installation fixe dans l’autre Etat contractant, ni prélever aucun impôt, au titre de
+l’imposition des bénéfices non distribués, sur les bénéfices non distribués de la
+société, même si les dividendes payés ou les bénéfices non distribués consistent en
+tout ou en partie en bénéfices ou revenus provenant de l’autre Etat.
 Art. 10
 
 Intérêts
@@ -525,18 +524,18 @@ Redevances
 Etat contractant ne sont imposables que dans cet autre Etat.
 2. Le terme «redevances» employé dans le présent article désigne les rémunérations
 de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur
-sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques ou les films ou les enregistrements videomagnétiques conçus pour la télévision, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un
+sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques ou les films ou les enregistrements videomagnétiques conçus pour la télé9
+
+0.672.944.11
+
+Double imposition
+
+vision, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un
 modèle, d’un plan, d’une formule ou d’un procédé secrets, ainsi que pour l’usage ou
 la concession de l’usage d’un équipement industriel, commercial ou scientifique et
 pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.
 3. Les dispositions du par. 1 ne s’appliquent pas lorsque le bénéficiaire des redevances, résident d’un Etat contractant, a, dans l’autre Etat contractant d’où proviennent
 les redevances, un établissement stable et que le droit ou le bien générateur des
-9
-
-0.672.944.11
-
-Impôts
-
 redevances se rattache effectivement à cet établissement stable. Dans ce cas, les
 dispositions de l’article 6 sont applicables.
 4. Si, par suite de relations spéciales existant entre le débiteur et le créancier ou que
@@ -549,7 +548,7 @@ de chaque Etat contractant et compte tenu des autres dispositions de la présent
 convention.
 5. Les autorités compétentes des Etats contractants règlent d’un commun accord les
 modalités d’application du présent article.
-Art. 128
+Art. 129
 
 Gains en capital
 
@@ -567,6 +566,19 @@ constitués principalement de biens immobiliers situés dans un Etat contractant
 imposables dans cet Etat.
 4. Les gains provenant de l’aliénation de tous biens autres que ceux qui sont mentionnés aux par. 1, 2 et 3 du présent article ne sont imposables que dans l’Etat
 contractant dont le cédant est un résident.
+
+9
+
+10
+
+Nouvelle teneur selon l’art. V du Prot. du 24 oct. 1980, approuvé par l’Ass. féd.
+le 16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
 5. Au sens du présent article, l’expression «biens immobiliers» désigne les biens
 immobiliers tels qu’ils sont définis au par. 2 de l’art. 5.
 Art. 13
@@ -577,17 +589,6 @@ Professions indépendantes
 d’autres activités indépendantes de caractère analogue ne sont imposables que dans
 cet Etat, à moins que ce résident ne dispose de façon habituelle dans l’autre Etat
 contractant d’une base fixe pour l’exercice de ses activités. S’il dispose d’une telle
-8
-
-10
-
-Nouvelle teneur selon l’art. V du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
-
 base, les revenus sont imposables dans l’autre Etat mais uniquement dans la mesure
 où ils sont imputables à ladite base fixe.
 2. L’expression «professions libérales» comprend en particulier les activités indépendantes d’ordre scientifique, littéraire, artistique, éducatif ou pédagogique, ainsi
@@ -606,16 +607,16 @@ contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat 
 sont imposables que dans le premier Etat si:
 a.
 
-Le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée;
+le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée;
 
 b.
 
-Les rémunérations sont payées par un employeur ou au nom d’un employeur
+les rémunérations sont payées par un employeur ou au nom d’un employeur
 qui n’est pas un résident de l’autre Etat; et
 
 c.
 
-La charge des rémunérations n’est pas supportée par un établissement stable
+la charge des rémunérations n’est pas supportée par un établissement stable
 ou une base fixe que l’employeur a dans l’autre Etat.
 
 3. Nonobstant les dispositions précédentes du présent article les rémunérations au
@@ -628,7 +629,13 @@ Tantièmes
 Les tantièmes, jetons de présence et autres rétributions similaires qu’un résident d’un
 Etat contractant reçoit en sa qualité de membre du conseil d’administration ou de
 surveillance d’une société qui est un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
+
+11
+
+0.672.944.11
 Art. 16
+
+Double imposition
 
 Artistes et sportifs
 
@@ -636,13 +643,7 @@ Nonobstant les dispositions des art. 13 et 14, les revenus que les professionnel
 spectacle, tels les artistes de théâtre, de cinéma, de la radio ou de la télévision et les
 musiciens, ainsi que les sportifs retirent de leurs activités personnelles en cette
 qualité sont imposables dans l’Etat contractant où ces activités sont exercées.
-
-11
-
-0.672.944.11
 Art. 17
-
-Impôts
 
 Pensions
 
@@ -679,6 +680,13 @@ Revenus non expressément mentionnés
 Les éléments du revenu d’un résident d’un Etat contractant qui ne sont pas expressément mentionnés dans les articles précédents de la présente convention ne sont
 imposables que dans cet Etat.
 
+12
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
 Chapitre IV
 Imposition de la fortune
 Art. 21
@@ -687,13 +695,6 @@ de l’art. 5, est imposable dans l’Etat contractant où ces biens sont situé
 2. La fortune constituée par des biens mobiliers faisant partie de l’actif d’un établissement stable d’une entreprise ou par des biens mobiliers constitutifs d’une base fixe
 servant à l’exercice d’une profession libérale est imposable dans l’Etat contractant
 où est situé l’établissement stable ou la base fixe.
-
-12
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
-
 3. Les navires et les aéronefs exploités en trafic international et les biens mobiliers
 affectés à leur exploitation ne sont imposables que dans l’Etat contractant où le siège
 de la direction effective de l’entreprise est situé.
@@ -702,13 +703,16 @@ imposables que dans cet Etat.
 
 Chapitre V
 Dispositions pour éliminer les doubles impositions
-Art. 229
+Art. 2210
 
 Elimination des doubles impositions
 
 1. Conformément aux dispositions de la législation irlandaise qui concernent
 l’imputation sur l’impôt irlandais des impôts perçus dans les territoires situés hors
 d’Irlande (et qui ne peuvent porter atteinte aux principes généraux suivants):
+
+10
+
 a.
 
 l’impôt suisse payable en vertu de la législation suisse et conformément aux
@@ -726,29 +730,27 @@ dans le cas d’un dividende versé par une société qui est un résident de Su
 dividende, l’imputation tiendra compte (à côté de tout impôt suisse imputable selon l’alinéa a du présent paragraphe) de l’impôt suisse que la société
 doit payer sur les bénéfices servant au paiement du dividende en question.
 
-2. Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui, en
-vertu de la législation irlandaise et conformément aux dispositions de la convention,
-sont imposables en Irlande, la Suisse exempte, sous réserve des dispositions des
-par. 3, 4 et 6 du présent article, ces revenus ou cette fortune de l’impôt; toutefois,
-cette exemption ne s’applique aux gains visés au par. 3 de l’art. 12 qu’après justification de l’imposition de ces gains en Irlande.
-3. Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux dispositions de l’al. b du par. 1 de l’art. 9, sont imposables en Irlande, la Suisse accorde
-un dégrèvement à ce résident, à sa demande. Ce dégrèvement consiste:
-a.
-
-9
-
-en l’imputation de l’impôt payé en Irlande conformément aux dispositions
-de l’alinéa b du par. 1 de l’art. 9, sur l’impôt suisse qui frappe les revenus de
-ce résident, pour autant que la somme ainsi imputée n’excède pas la fraction
-de l’impôt suisse, calculé avant l’imputation, correspondant à ces dividendes; ou
-Nouvelle teneur selon Part. Vl du prot. du 24 oct. 1980, approuvé par l’Ass. féd.
-le 16 déc. 1981 et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
+Nouvelle teneur selon Part. Vl du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le
+16 déc. 1981, en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
 
 13
 
 0.672.944.11
 
-Impôts
+Double imposition
+
+2. Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui, en
+vertu de la législation irlandaise et conformément aux dispositions de la convention,
+sont imposables en Irlande, la Suisse exempte, sous réserve des dispositions des
+par. 3, 4 et 6 du présent article, ces revenus ou cette fortune de l’impôt; toutefois,
+cette exemption ne s’applique aux gains visés au par. 3 de l’art. 12 qu’après justification de l’imposition de ces gains en Irlande.
+3. Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux dispositions du par. 2 de l’art. 911, sont imposables en Irlande, la Suisse accorde un dégrèvement à ce résident, à sa demande. Ce dégrèvement consiste:
+a.
+
+en l’imputation de l’impôt payé en Irlande conformément aux dispositions
+du par. 2 de l’art. 9, sur l’impôt suisse qui frappe les revenus de ce résident,
+pour autant que la somme ainsi imputée n’excède pas la fraction de l’impôt
+suisse, calculé avant l’imputation, correspondant à ces dividendes; ou
 
 b.
 
@@ -777,6 +779,19 @@ quelconque de la convention, ils peuvent néanmoins être pris en considération
 calculer l’impôt sur d’autres revenus ou éléments de fortune ou pour fixer le taux de
 cet impôt.
 
+11
+
+14
+
+Nouvelle expression selon l’art. III du Prot. du 26 janv. 2012, approuvé par l’Ass. féd. le
+21 juin 2013, en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
 Chapitre VI
 Dispositions spéciales
 Art. 23
@@ -797,22 +812,15 @@ Non-discrimination
 aucune imposition ou obligation y relative, qui est autre ou plus lourde que celle à
 laquelle sont ou pourront être assujettis les nationaux de cet autre Etat se trouvant
 dans la même situation.
-
-14
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
-
 2. Le terme «nationaux» désigne:
 a.
 
-En ce qui concerne lIrlande, tous les citoyens irlandais et toutes les personnes morales, sociétés de personnes et associations constituées conformément
+en ce qui concerne l’Irlande, tous les citoyens irlandais et toutes les personnes morales, sociétés de personnes et associations constituées conformément
 à la législation en vigueur en Irlande;
 
 b.
 
-En ce qui concerne la Suisse, tous les citoyens suisses et toutes les personnes
+en ce qui concerne la Suisse, tous les citoyens suisses et toutes les personnes
 morales, sociétés de personnes et associations constituées conformément à la
 législation en vigueur en Suisse.
 
@@ -820,7 +828,7 @@ législation en vigueur en Suisse.
 dans l’autre Etat contractant n’est pas établie dans cet autre Etat d’une façon moins
 favorable que l’imposition des entreprises de cet autre Etat qui exercent la même
 activité.
-3A.10 A moins que les dispositions de l’art. 8, du par. 6 de l’art. 9, du par. 4 de
+3A.12 A moins que les dispositions de l’art. 8, du par. 5 de l’art. 913, du par. 4 de
 l’art. 10 ou du par. 4 de l’art. 11 ne soient applicables, les intérêts, redevances et
 autres dépenses payés par une entreprise d’un Etat contractant à un résident de
 l’autre Etat contractant sont déductibles, pour la détermination des bénéfices imposables de cette entreprise, dans les mêmes conditions que s’ils avaient été payés à un
@@ -828,21 +836,32 @@ résident du premier Etat. De même, les dettes d’une entreprise d’un Etat c
 envers un résident de l’autre Etat contractant sont déductibles, pour la détermination
 de la fortune imposable de cette entreprise, dans les mêmes conditions que si elles
 avaient été contractées envers un résident du premier Etat.
+
+12
+13
+
+Introduit par l’art. VII du Prot. du 24 oct. 1980, approuvé par l’Ass. féd. le 16 déc. 1981,
+en vigueur depuis le 25 avril 1984 (RO 1984 522 521; FF 1981 II 625).
+Nouvelle expression selon l’art. IV par. 1 du Prot. du 26 janv. 2012, approuvé par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347;
+FF 2012 5317).
+
+15
+
+0.672.944.11
+
+Double imposition
+
 4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
 directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
-l’autre Etat contractant, *ne sont soumises dans le premier Etat contractant à aucune
+l’autre Etat contractant, ne sont soumises dans le premier Etat contractant à aucune
 imposition ou obligation y relative, qui est autre ou plus lourde que celle à laquelle
 sont ou pourront être assujetties les autres entreprises de même nature de ce premier
 Etat.
-5. Les dispositions du présent article ne peuvent être interprétées comme obligeant
+5.14 Les dispositions du présent article ne peuvent être interprétées comme obligeant
 un Etat contractant à accorder aux résidents de l’autre Etat contractant les déductions
 personnelles, abattements et réductions d’impôt en fonction de la situation ou des
-charges de famille qu’il accorde à ses propres résidents, ni comme obligeant
-l’Irlande à accorder aux ressortissants suisses les dégrèvements ou exonérations qui
-sont alloués conformément aux dispositions du «Finance (Profits of Certain Mines)
-(Temporary Relief from Taxation) Act, 1956 (No 8 of 1956)» et de ses amendements
-ou de la 2e partie du «Finance (Miscellaneous Provisions) Act, 1956 (No 47 of
-1956)» et de ses amendements.
+charges familiales qu’il accorde à ses propres résidents.
 6. Le terme «imposition» désigne dans le présent article les impôts de toute nature
 ou dénomination.
 Art. 25
@@ -851,17 +870,6 @@ Procédure amiable
 
 1. Lorsqu’un résident d’un Etat contractant estime que les mesures prises par un
 Etat contractant ou par chacun des deux Etats entraînent ou entraîneront pour lui une
-10
-
-Introduit par l’art. VII du prot. du 24 oct. 1980, approuvé par l’Ass. féd. le 16 déc. 1981
-et en vigueur depuis le 25 avril 1984 (RS 0.672.944.111).
-
-15
-
-0.672.944.11
-
-Impôts
-
 imposition non conforme à la présente convention, il peut, indépendamment des
 recours prévus par la législation nationale de ces Etats, soumettre son cas à l’autorité
 compétente de l’Etat contractant dont il est résident.
@@ -875,7 +883,76 @@ concerter en vue d’éviter la double imposition dans les cas non prévus par l
 4. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet accord,
 ces échanges de vues peuvent avoir lieu au sein d’une Commission composée de
 représentants des autorités compétentes des Etats contractants.
-Art. 26
+Art. 2615
+
+Echange de renseignements
+
+1. Les autorités compétentes des Etats contractants échangent les renseignements
+vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
+impôts tombant sous le coup de la Convention, dans la mesure où l’imposition
+14
+15
+
+16
+
+Nouvelle teneur selon l’art. IV par. 2 du Prot. du 26 janv. 2012, approuvé par l’Ass. féd.
+le 21 juin 2013, en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317).
+Introduit par l’art. V par. 1 du Prot. du 26 janv. 2012, approuvé par l’Ass. féd. le
+21 juin 2013, en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317).
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
+qu’elle prévoit n’est pas contraire à la Convention. L’échange de renseignements
+n’est pas restreint par l’art. 1.
+2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
+secrets de la même manière que les renseignements obtenus en application de la
+législation interne de cet Etat; ils ne sont communiqués qu’aux personnes ou autorités, y compris les tribunaux et organes administratifs, concernées par l’établissement
+ou le recouvrement des impôts mentionnés au par. 1, par les procédures ou poursuites concernant ces impôts, par les décisions sur les recours relatifs à ces impôts, ou
+par le contrôle de ce qui précède. Ces personnes ou autorités ne peuvent utiliser ces
+renseignements qu’à ces fins. Elles peuvent révéler ces renseignements au cours
+d’audiences publiques de tribunaux ou dans des jugements. Nonobstant les dispositions qui précèdent, un Etat contractant peut utiliser ces renseignements à d’autres
+fins si cette possibilité est prévue par les lois des deux Etats contractants et si
+l’autorité compétente de l’Etat qui fournit les renseignements donne son consentement.
+3. Les dispositions des par. 1 et 2 ne peuvent pas être interprétées comme imposant
+à un Etat contractant l’obligation:
+a)
+
+de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de l’autre Etat contractant;
+
+b)
+
+de fournir des renseignements qui ne pourraient être obtenus sur la base de
+sa législation ou dans le cadre de sa pratique administrative normale ou de
+celles de l’autre Etat contractant;
+
+c)
+
+de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
+communication serait contraire à l’ordre public.
+
+4. Si des renseignements sont demandés par un Etat contractant conformément au
+présent article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour
+obtenir les renseignements demandés, même s’il n’en a pas besoin à ses propres fins
+fiscales. L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3, lesquelles ne peuvent être interprétées comme permettant à
+un Etat contractant de refuser de communiquer ces renseignements uniquement
+parce que ceux-ci ne présentent pas d’intérêt pour lui dans le cadre national.
+5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme permettant à un Etat contractant de refuser de communiquer des renseignements uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
+financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
+parce que ces renseignements se rattachent aux droits de propriété d’une personne.
+Nonobstant les dispositions du par. 3 ou toute autre disposition contraire de leur
+législation nationale, les autorités fiscales de l’Etat requis ont le pouvoir de se faire
+remettre les renseignements visés par le présent paragraphe, pour autant que cela soit
+indispensable pour remplir les obligations du présent paragraphe.
+
+17
+
+0.672.944.11
+Art. 2716
+
+Double imposition
 
 Fonctionnaires diplomatiques et consulaires
 
@@ -895,15 +972,9 @@ diplomatique ou consulaire d’un Etat tiers, lorsqu’ils se trouvent sur le te
 Etat contractant et ne sont pas traités comme des résidents dans l’un ou lautre Etat
 contractant en matière d’impôts sur le revenu et sur la fortune.
 
-16
-
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
-
-0.672.944.11
-
 Chapitre VII
 Dispositions finales
-Art. 27
+Art. 2817
 
 Entrée en vigueur
 
@@ -918,17 +989,30 @@ En Irlande:
 commençant le 6 avril 1965 ou après cette date;
 (2) à l’impôt sur les bénéfices des sociétés, pour les exercices commençant
 le 1er avril 1965 ou après cette date et pour la partie d’exercice restant à
-courir à cette date;
+courir à cette date.
 
 b.
 
 En Suisse:
 pour les années fiscales commençant le 1er janvier 1965 ou après cette date.
 
-3. L’accord du 18 juin 195811 entre le Conseil fédéral suisse et le Gouvernement de
+3. L’accord du 18 juin 195818 entre le Conseil fédéral suisse et le Gouvernement de
 l’Irlande concernant l’imposition des entreprises de navigation maritime ou aérienne
 sera abrogé à la date de l’entrée en vigueur de la présente convention.
-Art. 28
+16
+17
+
+18
+
+Anciennement art. 26
+Anciennement art. 27
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+Art. 2919
+
+0.672.944.11
 
 Dénonciation
 
@@ -936,9 +1020,6 @@ La présente convention demeure en vigueur pour une durée illimitée, mais chac
 des Etats contractants peut dénoncer la convention par voie diplomatique avec un
 préavis minimum de six mois avant la fin de chaque année civile et après
 l’expiration de l’année 1971. Dans ce cas la convention cessera d’être applicable:
-
-11
-
 a.
 
 En Irlande:
@@ -954,14 +1035,6 @@ b.
 En Suisse:
 pour les années fiscales commençant le 1er janvier de l’année civile suivant
 celle de la dénonciation, ou après cette date.
-
-[RO 1960 369]
-
-17
-
-0.672.944.11
-
-Impôts
 
 En foi de quoi, les plénipotentiaires des deux Etats contractants dûment autorisés ont
 signé la présente convention et y ont apposé leurs sceaux.
@@ -979,10 +1052,16 @@ Julien Rossat
 Proinsias Mac Aogáin
 
 18
+19
 
-Impôts sur le revenu et sur la fortune – Conv. avec l’Irlande
+[RO 1960 369]
+Anciennement art. 28
+
+19
 
 0.672.944.11
+
+Double imposition
 
 Echange de lettres du 8 novembre 1966
 Texte original
@@ -1001,11 +1080,12 @@ Veuillez agréer, Monsieur le Ministre, les assurances de ma haute considératio
 
 Julien Rossat
 
-19
+20
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
 
 0.672.944.11
-
-Impôts
 
 Traduction du texte original anglais
 Ministère des Affaires Etrangères
@@ -1023,4 +1103,201 @@ considération.
 
 Proinsias Mac Aogáin
 
+21
+
+0.672.944.11
+
+Double imposition
+
+Protocole20
+
+La Confédération suisse
+et
+l’Irlande
+sont convenues à la signature du protocole entre la Confédération suisse et l’Irlande
+modifiant la Convention signée à Dublin le 8 novembre 1966 en vue d’éviter les
+doubles impositions en matière d’impôts sur le revenu et sur la fortune, dans sa
+version conforme au protocole signé à Dublin le 24 octobre 1980, des dispositions
+suivantes, qui font partie intégrante de cette Convention.
+1. Ad art. 3A, par. 1
+a)
+
+Il est entendu que l’expression «résident d’un Etat contractant» comprend:
+(i) cet Etat ou une subdivision politique ou une collectivité locale de cet
+Etat, y compris chaque institution, fonds ou office que cet Etat, cette
+subdivision politique ou cette collectivité possède dans sa totalité;
+(ii) les institutions de prévoyance constituées dans cet Etat; et
+(iii) les institutions constituées et gérées à des fins exclusivement religieuses, charitables, scientifiques, culturelles, sportives ou éducatives (ou
+pour plusieurs de ces buts) et qui sont des résidents d’un Etat contractant conformément à sa législation, nonobstant le fait que tout ou partie
+des revenus ou gains puissent être exonérés d’impôt selon le droit
+interne de cet Etat.
+
+b)
+
+Il est aussi entendu qu’un fonds de placement collectif contractuel constitué
+en Irlande («Common Contractual Fund») n’est pas tenu pour un résident
+d’Irlande et est considéré comme fiscalement transparent aux fins d’accorder
+les avantages d’une convention contre les doubles impositions.
+
+2. Ad art. 9, par. 3, al. b
+Il est entendu que l’expression «institution de prévoyance» comprend les institutions
+suivantes, ainsi que les institutions identiques ou similaires qui sont créées conformément à la législation interne introduite après la date de signature du présent protocole:
+
 20
+
+22
+
+a)
+
+en Irlande:
+(i) «the National Pension Reserve Fund»,
+(ii) les plans et institutions qui entrent dans le champ d’application de
+«Part 30 of the Taxes Consolidation Act 1997»;
+
+b)
+
+en Suisse, les plans et institutions qui entrent dans le champ d’application
+de:
+
+Introduit par l’art. VI du Prot. du 26 janv. 2012, approuvé par l’Ass. féd. le 21 juin 2013,
+en vigueur depuis le 14 nov. 2013 (RO 2013 4349 4347; FF 2012 5317).
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
+(i)
+
+la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants21,
+(ii) la loi fédérale du 19 juin 1959 sur l’assurance-invalidité22,
+(iii) la loi du 6 octobre 2006 sur les prestations complémentaires23,
+(iv) la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité24, y compris les institutions de prévoyance
+non enregistrées qui offrent des plans de prévoyance professionnelle, et
+(v) les formes de prévoyance individuelle reconnues comparables aux plans
+de prévoyance professionnelle, conformément à l’art. 82 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité.
+
+3. Ad art. 12, par. 4
+Si:
+a)
+
+une personne physique domiciliée en Irlande renonce à résider en Irlande;
+
+b)
+
+qu’elle cède un bien qu’elle a acquis avant le premier jour de l’année durant
+laquelle elle renonce à résider en Irlande, comme évoqué à l’al. a; et
+
+c)
+
+qu’elle réside de nouveau en Irlande dans les cinq ans après avoir renoncé à
+y résider;
+
+les dispositions du par. 4 ne limitent pas le droit de l’Irlande de prélever selon sa
+législation un impôt auprès de cette personne physique sur cette cession; le montant
+de l’impôt ne doit toutefois pas excéder le montant de l’impôt qui aurait été perçu
+sur le bénéfice réalisé par cette personne sur une cession présumée de cet élément de
+fortune à la valeur vénale du jour précédant directement le premier jour de l’année
+durant laquelle la personne a renoncé à résider en Irlande, tel qu’évoqué à l’al. a.
+4. Ad art. 25
+Il est entendu que si, à tout moment après la signature du présent protocole, l’Irlande
+devait inclure une clause d’arbitrage dans l’une de ses conventions de double imposition, alors le gouvernement d’Irlande informera aussitôt le Conseil fédéral suisse et
+les autorités compétentes des deux Etats entameront immédiatement des négociations en vue d’inclure dans la présente Convention une clause d’arbitrage en tenant
+compte de l’art. 25, par. 5, du Modèle de convention fiscale de l’OCDE.
+5. Ad art. 26
+a)
+
+21
+22
+23
+24
+
+Il est entendu que l’Etat requérant aura épuisé au préalable les sources habituelles de renseignements prévues par sa procédure fiscale interne avant de
+présenter la demande de renseignements.
+
+RS 831.10
+RS 831.20
+RS 831.30
+RS 831.40
+
+23
+
+0.672.944.11
+
+Double imposition
+
+b)
+
+Il est entendu que la référence aux renseignements «vraisemblablement
+pertinents» a pour but d’assurer un échange de renseignements en matière
+fiscale qui soit le plus large possible, sans pour autant autoriser les Etats
+contractants à aller à la «pêche aux renseignements» ou à demander des renseignements dont il est peu probable qu’ils soient pertinents pour élucider les
+affaires fiscales d’un contribuable déterminé.
+
+c)
+
+Il est entendu que les autorités compétentes de l’Etat requérant fournissent
+les informations suivantes aux autorités compétentes de l’Etat requis lorsqu’elles présentent une demande de renseignements selon l’art. 26:
+(i) l’identité de la personne faisant l’objet du contrôle ou de l’enquête;
+(ii) la période visée par la demande;
+(iii) une description des renseignements demandés et la forme selon laquelle
+l’Etat requérant désire recevoir les renseignements de l’Etat requis;
+(iv) l’objectif fiscal qui fonde la demande;
+(v) dans la mesure où elles en ont connaissance, le nom et l’adresse de
+toute personne présumée être en possession des renseignements requis.
+Alors que cet alinéa contient des conditions d’ordre procédural importantes
+pour éviter la «pêche aux renseignements», les points (i) à (v) ne doivent pas
+être interprétés de manière à faire obstacle à un échange efficace de renseignements.
+
+24
+
+d)
+
+Il est entendu que l’art. 26 de la Convention n’oblige aucun des Etats
+contractants à procéder à un échange de renseignements automatique ou
+spontané.
+
+e)
+
+Il est entendu qu’en cas d’échange de renseignements, les règles de procédure administrative relatives aux droits du contribuable prévues dans l’Etat
+contractant requis demeurent applicables avant que l’information ne soit
+transmise à l’Etat contractant requérant. Il est en outre entendu que ces dispositions visent à garantir une procédure équitable au contribuable et non
+pas à éviter ou retarder sans motif le processus d’échange de renseignements.
+
+Doubles impositions en matière d’impôts sur le revenu
+et sur la fortune. Conv. avec l’Irlande
+
+0.672.944.11
+
+Art. VII par. 2 du Prot. du 26 janvier 201325
+2. Le présent protocole entre en vigueur dès l’échange des instruments de ratification. Ses dispositions sont applicables:
+
+25
+
+a)
+
+s’agissant des impôts perçus à la source, aux revenus payés ou bonifiés le
+1er janvier de l’année civile suivant l’entrée en vigueur du présent protocole
+ou après cette date;
+
+b)
+
+s’agissant de l’art. 26 de la Convention, aux renseignements relatifs aux années fiscales ou aux exercices commerciaux qui débutent le 1er janvier de
+l’année civile suivant l’entrée en vigueur du présent protocole ou après cette
+date;
+
+c)
+
+s’agissant des autres impôts, aux années fiscales qui débutent le 1er janvier
+de l’année suivant l’entrée en vigueur du présent protocole ou après cette
+date.
+
+RO 2013 4349 4347; FF 2012 5317
+
+25
+
+0.672.944.11
+
+26
+
+Double imposition
