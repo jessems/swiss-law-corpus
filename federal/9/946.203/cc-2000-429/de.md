@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20131010/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20131010-de-pdf-a.pdf"
+version: "2013-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20131115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20131115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 10. Oktober 2013)
+vom 2. Oktober 2000 (Stand am 15. November 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -129,7 +129,7 @@ Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
 (AS 2004 2579).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban. V
 
 Art. 4a16
 
@@ -255,7 +255,7 @@ Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3955).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban. V
 
 Art. 1127
 
@@ -286,7 +286,7 @@ Aufgehoben durch Ziff. III Abs. 1 der V vom 1. Mai 2002, mit Wirkung seit 2. Mai
 (AS 2002 1646).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban. V
 
 946.203
 
@@ -303,7 +303,8 @@ Lieferung von Rüstungsgütern richten
 29
 
 In der AS nicht veröffentlicht (siehe AS 2013 255 465 691 819 1217 1365 2069 2445
-2705 3201 3281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos eingesehen werden.
+2705 3201 3281 4097). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos eingesehen werden.
 
 7
 
