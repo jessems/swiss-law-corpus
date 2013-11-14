@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-fr-pdf-a.pdf"
+version: "2013-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 13 novembre 2013)
+du 16 mai 2007 (Etat le 15 novembre 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -226,7 +226,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 854/2013, JO L 237 du 5.9.2013, p. 1.
+no 1044/2013, JO L 284 du 26.10.2013, p. 12.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -267,8 +267,8 @@ du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
-(RO 2013 2783), du 19 sept. 2013 (RO 2013 3249), du 30 sept. 2013 (RO 2013 3265) et
-du 11 nov. 2013, en vigueur depuis le 13 nov. 2013 (RO 2013 4089).
+(RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 11 nov. 2013 (RO 2013 4089) et
+du 13 nov. 2013, en vigueur depuis le 15 nov. 2013 (RO 2013 4093).
 
 916.443.106
 
@@ -720,7 +720,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 854/2013, JO L 237 du 5.9.2013, p. 1.
+no 1044/2013, JO L 284 du 26.10.2013, p. 12.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
