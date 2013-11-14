@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-it-pdf-a.pdf"
+version: "2013-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 13 novembre 2013)
+del 16 maggio 2007 (Stato 15 novembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -222,7 +222,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 854/2013, GU L 237 del 5.9.2013, pag. 1.
+n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -265,7 +265,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
 2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
 2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013
-3265) e dell’11 nov. 2013, in vigore dal 13 nov. 2013 (RU 2013 4089).
+3265), dell’11 nov. 2013 (RU 2013 4089) e del 13 nov. 2013, in vigore dal 15 nov. 2013
+(RU 2013 4093).
 
 916.443.106
 
@@ -719,11 +720,12 @@ Categoria
 Testo normativo dell’UE
 
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 854/2013, GU L 237 del 5.9.2013, pag. 1.
+n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
-porcina provenienti dal Canada e recante modifica della decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
+porcina provenienti dal Canada e recante modifica della
+decisione 2004/639/CE, GU L 93 del 12.4.2005, pag. 34;
 modificata in ultimo dalla decisione di esecuzione
 2011/630/UE, GU L 247 del 24.9.2011, pag. 32.
 2. equidi

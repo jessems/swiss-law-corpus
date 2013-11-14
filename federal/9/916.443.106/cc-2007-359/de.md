@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131113-de-pdf-a.pdf"
+version: "2013-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 13. November 2013)
+vom 16. Mai 2007 (Stand am 15. November 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -75,7 +75,7 @@ Eingefügt durch Ziff. I der V des EDI vom 8. April 2009, in Kraft seit 1. Mai 2
 916.443.106
 Art. 38
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Ein- und Durchfuhrbedingungen
 
@@ -194,7 +194,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 31. Okt. 2008, mit Wirkung seit
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Anhang 118
 (Art. 3 Abs. 1)
@@ -206,7 +206,8 @@ Kategorie
 EU-Erlass
 
 1. lebende Paarhufer,
-Unpaarhufer (ohne Equiden) und Rüsseltiere;
+Unpaarhufer (ohne
+Equiden) und Rüsseltiere;
 frisches Fleisch von Paarhufern, Unpaarhufern,
 Equiden und Rüsseltieren;
 Bienen und Hummeln
@@ -217,7 +218,7 @@ Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmte
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 854/2013, ABl. L 237 vom 5.9.2013, S. 1.
+Nr. 1044/2013, ABl. L 284 vom 26.10.2013, S. 12.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -257,9 +258,9 @@ Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801
 vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
-2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19.
-Sept. 2013 (AS 2013 3249), vom 30. Sept. 2013 (AS 2013 3265) und vom 11. Nov. 2013,
-in Kraft seit 13. Nov. 2013 (AS 2013 4089).
+2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 30.
+Sept. 2013 (AS 2013 3265), vom 11. Nov. 2013 (AS 2013 4089) und vom 13. Nov. 2013,
+in Kraft seit 15. Nov. 2013 (AS 2013 4093).
 
 916.443.106
 
@@ -335,7 +336,7 @@ ABl. L 172 vom 25.6.2013, S. 32.
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Kategorie
 
@@ -481,9 +482,9 @@ zur Genehmigung der von Drittländern gemäss Artikel 29 der
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
@@ -619,9 +620,9 @@ S. 74;
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
@@ -706,7 +707,7 @@ bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 854/2013, ABl. L 237 vom 5.9.2013, S. 1.
+Nr. 1044/2013, ABl. L 284 vom 26.10.2013, S. 12.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -768,7 +769,7 @@ ABl. L 158 vom 10.6.2013, S. 74.
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Kategorie
 
@@ -920,7 +921,7 @@ Nr. 191/2013, ABl. L 62 vom 6.3.2013, S. 22.
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Kategorie
 
@@ -1069,9 +1070,9 @@ Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
@@ -1210,7 +1211,7 @@ ABl. L 293 vom 5.11.2013, S. 42.
 
 Kategorie
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
@@ -1338,7 +1339,7 @@ Entscheidung 2006/146/EG der Kommission vom
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Anhang 219
 
@@ -1419,7 +1420,7 @@ Verordnung (EU) Nr. 294/2013, ABl. L 98 vom 6.4.2013, S. 1.
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Fundstelle
 
@@ -1571,7 +1572,7 @@ Molkereiprodukte enthalBackwaren
 
 916.443.106
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Zolltarifnummer
 
@@ -1765,4 +1766,4 @@ höchstens 10 kg pro Person
 
 26
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
