@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2013-09-09"
-source: "https://www.lexfind.ch/tolv/174045/fr"
+version: "2013-11-16"
+source: "https://www.lexfind.ch/tolv/174046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -173,15 +173,7 @@ dernier mois, le délai expire le dernier jour dudit mois.
 4 Les écrits doivent parvenir à l’autorité ou être remis à son adresse à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse au plus tard le dernier jour
 du délai avant minuit.
 5 Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
-Art. 17A(22) Suspension des délais
-
-1 Les délais en jours ou en mois fixés par la loi ou par l’autorité ne courent pas :
-a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
-b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 2 janvier inclusivement.
-2 Cette règle ne s’applique pas dans :
-a) les procédures en matière de votations et d’élections;
-b) les procédures en matière de marchés publics.
+Art. 17A(25)
 
 Chapitre III Etablissement des faits
 Section 1 Principes
@@ -264,6 +256,7 @@ a) le Conseil d’Etat, les chefs de départements et le chancelier;
 b) les autorités administratives qui sont chargées d’instruire des procédures disciplinaires;
 c) les juridictions administratives.
 2 L’autorité cite les témoins par écrit. (6)
+
 3 La citation mentionne le droit du témoin à être indemnisé et les conséquences du défaut.
 Art. 29 Défaut des témoins
 1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 F.
@@ -339,7 +332,6 @@ Art. 42 Participation des parties à l’administration des preuves
 2 Lors de l’audition des témoins, les parties présentes ne peuvent ni interrompre les témoins, ni les interroger elles-mêmes. Elles peuvent proposer des questions sur l’admission
 desquelles statue l’autorité chargée de l’audition.
 3 Chaque partie peut exiger l’inscription au procès-verbal du refus de poser une question.
-
 4 Les parties ont également la possibilité de s’exprimer sur le libellé des questions à poser et de proposer des modifications de la mission en cas d’expertise destinée à établir des faits
 contestés. De même, elles ont le droit, sous réserve des dispositions de l’article 45, de prendre connaissance des renseignements écrits ou des pièces que l’autorité recueille auprès de
 tiers ou d’autres autorités lorsque ceux-ci sont destinés à établir des faits contestés et servant de fondement à la décision administrative.
@@ -347,6 +339,7 @@ tiers ou d’autres autorités lorsque ceux-ci sont destinés à établir des fa
 Lorsque la nature de l’affaire l’exige, la comparution des personnes et l’examen auquel procède l’autorité ainsi que l’expertise peuvent être conduits en l’absence des parties.
 6 Toutefois, dans les circonstances évoquées à l’alinéa 5, le contenu essentiel de l’administration des preuves doit être porté à la connaissance des parties pour qu’elles puissent
 s’exprimer et proposer les contre-preuves avant que la décision ne soit prise. Dans le cas contraire, l’article 45, alinéas 3 et 4, s’applique.
+
 Art. 43 Exceptions
 L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 a) une décision par laquelle elle fait entièrement droit à leurs conclusions concordantes;
@@ -404,7 +397,7 @@ Art. 51 Procédure
 1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels.
 2 La réclamation a effet suspensif. Les dispositions de l’article 66, alinéa 2, sont réservées.
 3 A qualité pour former réclamation celui qui a qualité pour recourir.
-4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions de l’article 62, alinéas 2 à 5, sont applicables par analogie. (22)
+4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions des articles 62, alinéas 2 à 5, et 63 sont applicables par analogie. (25)
 Art. 52 Délais pour statuer
 1 La nouvelle décision doit être prise dans les 60 jours dès la réception de la réclamation.
 2 Si les circonstances l’exigent, l’autorité peut statuer dans un délai plus long; l’administré doit être informé par écrit de cet ajournement et de ses raisons avant l’expiration du premier
@@ -420,13 +413,13 @@ c) l’effet suspensif a été retiré.
 Art. 54 Exécution des décisions de nature non pécuniaire
 1 Les autorités administratives exécutent ou font exécuter leurs propres décisions.
 2 Les décisions prises par les juridictions administratives sont exécutées par l’autorité administrative compétente en première instance.
-
 3 En dehors des cas où l’exécution forcée a lieu en conformité de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les autorités d’exécution peuvent au besoin
 requérir les agents de la force publique.
 Art. 55 Exécution des décisions de nature pécuniaire
 1 Les décisions portant l’obligation à payer une somme d’argent ou à fournir des sûretés sont exécutées par la voie de la poursuite pour dettes et la faillite. Elles sont assimilées aux
 jugements exécutoires au sens de l’article 80 de la loi citée à l’article 54, alinéa 3, dès qu’elles sont passées en force conformément à l’article 53 de la présente loi.
 2 Les dispositions du concordat intercantonal sur l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977, sont réservées.
+
 Art. 56 Autres moyens
 1 Pour l’exécution des autres décisions, l’autorité peut recourir :
 a) à l’exécution aux frais de l’obligé par l’autorité ou par un tiers mandaté; ces frais sont fixés par une décision spéciale;
@@ -478,7 +471,18 @@ distribution.(15)
 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa
 4.(10)
-Art. 63(22)
+Art. 63(25) Suspension des délais
+1 Les délais en jours fixés par la loi ou par l’autorité ne courent pas :
+a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
+b) du 15 juillet au 15 août inclusivement;
+c) du 18 décembre au 2 janvier inclusivement.
+2 Cette règle ne s’applique pas dans :
+a) les procédures en matière de votations et d’élections;
+b) les procédures en matière de marchés publics;
+c) les procédures de mises en détention, d’assignations territoriales, d’interdictions territoriales et de mises en rétention prévues par la loi d’application de la loi fédérale sur les
+étrangers, du 16 juin 1988;
+d) les procédures en matière de violences domestiques;
+e) les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001.
 Art. 64 Acte de recours
 1 Le recours est formé par écrit et adressé à la juridiction administrative appelée à en connaître.
 2 Le recours adressé à une autorité incompétente est transmis d’office à la juridiction administrative compétente et le recourant en est averti. L’acte est réputé déposé à la date à
@@ -499,9 +503,9 @@ Art. 65B(22) Conciliation en matière d’égalité
 tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables.
 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de
 l’instruction du recours qu’il soit procédé à une telle tentative.
+
 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet.
 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En
-
 dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les conciliateurs-assesseurs institués
 par l’article 7 de la loi sur le Tribunal des prud’hommes, du 11 février 2010.
 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La
@@ -579,9 +583,9 @@ d) sa mise sous curatelle de portée générale; (24)
 e) la cessation des fonctions en vertu desquelles l’une des parties agissait;
 f) le décès, la démission, la suspension ou la destitution de l’avocat ou du mandataire qualifié constitué.
 Art. 79 Reprise
+
 1 L’instruction du recours est reprise, par déclaration écrite de la partie la plus diligente.
 2 Toutefois, l’autorité reprend d’office l’instruction du recours en l’absence de déclarations des parties, à l’échéance d’une année à compter du jour où la décision prononçant la
-
 suspension est communiquée aux parties.
 
 Chapitre IV Révision, interprétation, rectification
@@ -658,8 +662,8 @@ La chambre des assurances sociales de la Cour de justice (19) peut ordonner le h
 Art. 89E (9) Pouvoir de décision
 La chambre des assurances sociales de la Cour de justice (19) peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Elle doit
 préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
-Art. 89F(9) Délai pour statuer
 
+Art. 89F(9) Délai pour statuer
 La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
 Art. 89G(9) Communication des arrêts
 1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice (19) sont communiqués à l'Office fédéral des assurances sociales dans les causes relevant de la loi
@@ -770,9 +774,11 @@ vigueur
 
 11.10.2012
 09.09.2013
+20.09.2013
 
 01.01.2013
 09.09.2013
+16.11.2013
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -810,3 +816,4 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
 a. : 21A, 63, 89H/5
 23. n.t. : 78/c
 24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d)
+25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A
