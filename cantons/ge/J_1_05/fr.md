@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/175301/fr"
+version: "2013-11-16"
+source: "https://www.lexfind.ch/tolv/175302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -28,14 +28,16 @@ mars 2001;
 vu le titre sixième de la loi fédérale sur l'assurance-accidents, du 20 mars 1981;
 vu l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983;
 vu la loi fédérale sur le travail à domicile, du 20 mars 1981;
-vu la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 19 mars 1976;
+vu la loi fédérale sur la sécurité des produits, du 12 juin 2009; (12)
 vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956;
 vu les articles 359 et suivants du code des obligations;
-vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : la loi sur les travailleurs détachés) et son ordonnance d'application, du 21 mai 2003 (ci-après : l’ordonnance sur les travailleurs détachés);(4)
+vu la loi fédérale sur les mesures d’accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail, du 8 octobre
+1999 (ci-après : la loi sur les travailleurs détachés), et son ordonnance d'application, du 21 mai 2003; (12)
 vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi sur les étrangers) et l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24
 octobre 2007;(4)
 vu la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : la loi fédérale sur le travail au noir) et son ordonnance d'application, du
-6 septembre 2006 (ci-après : l’ordonnance sur le travail au noir),(4)
+6 septembre 2006 (ci-après : l’ordonnance sur le travail au noir);(4)
+vu la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008, (12)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -72,8 +74,7 @@ l'entreprise.
 Art. 4 Décisions
 1 L'office statue sur l'applicabilité de la loi sur le travail à une entreprise non industrielle ou à certains travailleurs occupés dans une entreprise industrielle ou non industrielle, au sens de
 l'article 41, alinéa 3, de la loi sur le travail.
-2 L'office propose à l'autorité fédérale l'assujettissement d'entreprises ou de parties d'entreprises industrielles, au sens de l'article 32 de l'ordonnance 4 relative à la loi sur le travail, du
-18 août 1993.
+2 L'office rend les décisions en matière d’assujettissement concernant les entreprises ou les parties d'entreprises industrielles, conformément à la loi sur le travail. (12)
 3 Les décisions et les mesures administratives prévues aux articles 50 à 53 de la loi sur le travail sont du ressort de l'office.
 4 L'office prend également les mesures de contrainte administrative prévues par l'article 86, alinéa 2, de la loi fédérale sur l'assurance-accidents, du 20 mars 1981.
 Art. 5 Autorités fédérales
@@ -85,18 +86,38 @@ Loi sur l'assurance-accidents
 
 2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, et 52 et suivants de l'ordonnance sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
 
-Section 2 Approbation des plans et autorisation d'exploiter
-Art. 6 Approbation des plans
-1 Tout projet de construction, transformation ou aménagement concernant une entreprise soumise à la loi sur le travail ou à la loi fédérale sur l'assurance-accidents, du 20 mars 1981,
-doit recevoir l'approbation de l'office, qu'il soit ou non assujetti au régime de l'autorisation de construire.
-2 L'office peut demander que des mesures spéciales nécessaires en vertu de l'article 7, alinéa 1, de la loi sur le travail soient imposées par l'autorisation de construire, le cas échéant.
-3 La procédure est réglée par le règlement d'application, notamment les mesures particulières applicables aux entreprises industrielles, ainsi que la coordination des procédures entre
-les différentes autorités compétentes.
+Section 2(12) Examen des plans et autorisation d’exploiter
+Art. 6 (12) Examen des plans
+1 L’office est l’autorité cantonale compétente en matière d’examen des plans en ce qui concerne la protection des travailleurs.
+2 Tout projet de construction, transformation ou aménagement de locaux destinés à être utilisés par une entreprise doit être soumis à l’office pour examen préalable, qu'il soit ou non
+assujetti au régime de l'autorisation de construire.
+3 L’examen préalable concerne également les locaux n’ayant pas encore été attribués, mais destinés à être utilisés par une entreprise.
+4 Une éventuelle autorisation de construire ne peut être délivrée que si les plans ont fait l’objet d’une approbation ou d’un préavis de la part de l’office.
+5 Le règlement d’application de la présente loi précise la coordination entre les différentes autorités compétentes ainsi que les règles applicables aux procédures d’approbation et de
+préavis.
+Art. 6A (12) Approbation
+
+Entreprises industrielles
+
+1 L’examen préalable concernant les entreprises industrielles est effectué dans le cadre de la procédure d’approbation visée à l’article 7 de la loi sur le travail.
+2 L’approbation de l'office peut être subordonnée à la condition que soient prises les mesures de protection spéciales nécessaires au respect des normes en matière de santé et de
+sécurité des travailleurs.
+3 Lorsque la réalisation du projet est soumise à une autorisation de construire, l'office peut demander que ces mesures soient imposées par l’autorisation de construire.
+Entreprises assimilées
+
+4 La procédure d’approbation est également applicable aux projets concernant les entreprises non industrielles exposées à des risques importants au sens de l’article 8 de la loi sur le
+travail.
+Art. 6B (12) Préavis
+Entreprises non industrielles
+
+1 L’examen préalable concernant les entreprises non industrielles est effectué dans le cadre d’une procédure obligatoire de préavis. Le Conseil d’Etat peut exonérer certaines branches
+économiques de cette obligation.
+2 Le préavis de l’office peut contenir des recommandations concernant les mesures de protection spéciales nécessaires au respect des normes en matière de santé et de sécurité des
+travailleurs.
 Art. 7 Autorisation d'exploiter
 1 L'office délivre l'autorisation d'exploiter une entreprise industrielle ou assimilée, après consultation de l'autorité fédérale compétente, conformément à l'article 7, alinéa 3, de la loi sur le
 travail.
 2 Cette exigence vaut aussi bien pour les installations nouvelles, que pour les transformations ou agrandissements.
-
 3 La demande d'autorisation doit être présentée avant le début de l'exploitation.
 4 L'office peut délivrer des autorisations provisoires d'exploiter lorsque des circonstances particulières le justifient.
 5 Sont réservées les dispositions applicables en vertu d'autres lois.
@@ -122,8 +143,8 @@ Art. 11 Protection de la maternité et de la famille
 renseignements en la matière.
 Art. 12 Protection des jeunes travailleurs
 1 Les jeunes travailleurs font l'objet d'une protection accrue.
-2 L'occupation des jeunes gens de moins de 15 ans est en principe interdite. L'office est compétent pour délivrer une autorisation si une des exceptions prévues par le droit fédéral est
-réalisée.
+2 L'occupation des jeunes gens de moins de 15 ans est interdite, sous réserve des exceptions prévues par le droit fédéral. Lorsqu’une autorisation est requise, l'office est compétent
+pour la délivrer.(12)
 Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire
 1 L’office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l’article 11, alinéas 2 et 3, de la loi sur l’instruction publique, du 6
 novembre 1940.
@@ -153,19 +174,21 @@ congé équivalent sans retenue de salaire, ni compensation des heures manquées
 Section 5 Autres compétences de l'office
 Art. 13 Travail à domicile
 L'office est chargé de l'application de la loi fédérale sur le travail à domicile.
-Art. 14 Sécurité des installations
-L'office veille à ce que les entreprises utilisent des installations et appareils techniques qui répondent aux normes de sécurité.
+Art. 14(12) Sécurité des produits
+L'office veille à ce que les entreprises utilisent des produits qui répondent aux normes de la loi fédérale sur la sécurité des produits, du 12 juin 2009.
 Art. 15 Règlements d'entreprise
 1 Les entreprises industrielles sont tenues de requérir de l'office l'approbation de leur règlement d'entreprise ou de ses modifications, sous peine des sanctions prévues par la loi sur le
 travail et par l'article 46 de la présente loi.
 2 L'office contrôle la compatibilité du règlement avec la loi sur le travail et les présentes dispositions.
-3 S'il constate une incompatibilité, il rend une décision invitant l'entreprise à le modifier.
+3 S'il constate une incompatibilité, il procède conformément aux articles 50 et suivants de la loi sur le travail. (12)
+
 Art. 16 Logement des travailleurs
 1 Tout employeur, soumis ou non à la loi sur le travail, qui loge ses travailleurs, avec ou sans pension, est tenu de leur procurer des locaux convenables et salubres, ainsi qu'une
 nourriture suffisante, le cas échéant.
 2 Sur demande de l'office, l'employeur doit être en mesure d'apporter la preuve que ces conditions sont satisfaites, sous peine des sanctions prévues par l'article 46 de la présente loi.
 3 L'office est tenu d'assurer une coordination avec les contrôles qui relèvent d'autres services de l'administration.
-Art. 17(6)
+Art. 17(12) Tabagisme passif
+L’office est l’autorité compétente pour l’exécution de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008, en ce qui concerne la protection des travailleurs.
 
 Chapitre III(6) Main-d'œuvre étrangère
 Art. 17A(4) Compétences de l'office
@@ -180,9 +203,12 @@ de services, du 18 septembre 1992, sont réservées.
 
 Chapitre IV Relations du travail
 Section 1 Observation du marché du travail
-Art. 18 Autorité compétente
-Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci‑après : conseil de surveillance) est
+Art. 18 Autorités compétentes (12)
+1 Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci‑après : conseil de surveillance) est
 l'autorité compétente en matière de politique générale du marché du travail.
+2 Le règlement d’application de la présente loi précise les compétences du conseil de surveillance. (12)
+3 La commission des mesures d’accompagnement dépend du conseil de surveillance; elle est chargée d’instruire pour lui les plaintes ou questions qui lui sont transmises. (12)
+4 L'autorité compétente au sens de l'article 360b, alinéa 5, du code des obligations est la chambre des relations collectives de travail. (12)
 Art. 19 Observatoire du marché du travail
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
 a) d'une personne représentant l'office;
@@ -216,6 +242,10 @@ Art. 22 Protection des données
 ou des résultats qui permettent l'identification ou la déduction d'informations sur la situation individuelle des personnes physiques ou morales concernées.
 2 Les membres de l'observatoire et les personnes qui les assistent au sens de l'article 19, alinéas 2 et 3, sont en droit d'échanger entre eux les informations nécessaires à
 l'accomplissement de leurs tâches légales. Ils sont soumis pour le surplus au secret statistique.
+Art. 22A(12) Obligations des entreprises
+1 Conformément à l’article 360b du code des obligations, les entreprises sont tenues de collaborer avec les autorités compétentes, sous peine de l’amende prévue à l’article 46 de la
+présente loi.
+2 Il en va de même des entreprises convoquées pour être auditionnées.
 
 Section 2 Conditions de travail et prestations sociales en usage
 Art. 23 Constatation des usages
@@ -229,14 +259,19 @@ secteur concerné.
 Art. 24 Devoir de renseigner
 Les entreprises d'une branche économique ou d'une profession dans lesquelles une enquête visant à constater les usages est menée sont tenues de fournir à l'office toutes les
 données utiles, sous peine des sanctions prévues par l'article 46 de la présente loi. Il en va de même des partenaires sociaux signataires d'une convention collective.
-Art. 25 Entreprises soumises au respect des usages
-1 Toute entreprise soumise au respect des usages, en vertu d'une disposition légale ou réglementaire, doit en principe signer auprès de l'office un engagement de respecter les
-usages. L'office délivre à l'entreprise l'attestation correspondante, d'une durée limitée.
-2 L'engagement prend effet au jour de sa signature. Il vaut pour l'ensemble du personnel concerné.
+Art. 25(12) Entreprises soumises au respect des usages
+1 Toute entreprise soumise au respect des usages, en vertu d'une disposition légale, réglementaire ou conventionnelle, doit en principe signer auprès de l'office un engagement de
+respecter les usages. L'office délivre à l'entreprise l'attestation correspondante, d'une durée limitée.
+2 L'engagement vaut pour l'ensemble du personnel concerné. Il prend effet au jour de sa signature, sous réserve de l’alinéa 3.
+3 L’entreprise est réputée liée par un engagement dès l’instant où son personnel est appelé à travailler sur un marché public.
+
 Art. 26 Contrôle du respect des usages
 1 Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette compétence est exercée par l'office, sous réserve de l'alinéa suivant.
 2 Dans les secteurs couverts par une convention collective de travail étendue, le département peut déléguer aux associations contractantes le contrôle du respect des usages, par le
 biais d'un contrat de prestations.
+Art. 26A(12) Non-respect et contestation des usages
+1 Les entreprises en infraction aux usages font l’objet des sanctions prévues à l’article 45.
+2 L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui appliquer.
 
 Section 3 Conventions collectives de travail
 Art. 27 Maintien de la paix sociale
@@ -252,15 +287,14 @@ Art. 29 Extension facilitée des conventions collectives
 de travail, du 28 septembre 1956.
 2 A ce titre, il propose notamment au Conseil d'Etat, avec l'accord des parties signataires, l'extension des dispositions d'une convention collective sur la rémunération minimale, la
 durée du travail correspondante, ainsi que sur les contrôles paritaires.
-Art. 30 Organe de contrôle spécial
-1 La chambre des relations collectives de travail est compétente pour la désignation d'un organe de contrôle spécial, indépendant des parties, conformément à l'article 6 de la loi
-fédérale permettant d'étendre le champ d'application de la convention collective de travail.
-2 La chambre des relations collectives de travail statue également sur l'étendue de la mission de l'organe de contrôle spécial, ainsi que sur la répartition des coûts de contrôle.
-3 L'office peut être désigné en qualité d'organe de contrôle spécial.
+Art. 30(12) Organe spécial de contrôle
+1 La chambre des relations collectives de travail est compétente pour la désignation d'un organe spécial de contrôle, indépendant des parties, conformément à l'article 6 de la loi
+fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.
+2 La chambre des relations collectives de travail statue également sur l'étendue de la mission de l'organe spécial de contrôle, ainsi que sur la répartition des coûts de contrôle.
+3 L'office peut être désigné en qualité d'organe spécial de contrôle.
 Art. 31 Obligation d'informer
 1 Les associations contractantes ou les commissions paritaires sont tenues d'adresser à l'office, dans les quinze jours qui suivent leur signature, toutes les conventions collectives de
 travail applicables à Genève, sous peine des sanctions prévues à l'article 46 de la présente loi.
-
 2 Il en va de même des accords complémentaires ou des modifications de ces conventions collectives.
 Art. 32 Information et documentation
 L'office tient à jour un état des conventions collectives de travail en vigueur à Genève, ainsi que de la documentation relative à la situation sociale dans le canton. Il met ces informations
@@ -277,12 +311,19 @@ Art. 34 Commission tripartite
 les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la chambre des relations collectives de travail d'édicter un contrat-type de
 travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations.
 4 La chambre des relations collectives de travail transmet au secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
+Art. 34A(12) Contrôle des contrats-types de travail
+1 Le contrôle des salaires minimaux prescrits par un contrat-type de travail au sens de l'article 360a du code des obligations relève de la compétence du conseil de surveillance,
+conformément à la loi sur les travailleurs détachés. L'office procède aux investigations directes auprès des entreprises.
+2 Demeurent réservées les compétences de contrôle de l’office en matière de contrats-types de travail fondées sur d’autres dispositions fédérales ou cantonales.
+Art. 34B(12) Mesures et sanctions administratives
+1 L’office est l’autorité compétente pour prononcer les mesures et sanctions administratives prévues à l'article 9 de la loi sur les travailleurs détachés.
+2 Demeurent réservées les compétences décisionnelles de l’office fondées sur d’autres dispositions fédérales ou cantonales.
 
 Section 5 Travailleurs détachés
 Art. 35 Autorité compétente
 1 L'office est l'autorité compétente au sens de l'article 7, alinéa 1, lettre d, de la loi sur les travailleurs détachés.
-2 L'office veille à la coordination des activités de contrôle menées par les différents organes compétents, notamment les commissions paritaires et leur donne les instructions prévues
-par l'article 14 de la loi sur les travailleurs détachés.
+2 L'office veille à la coordination des activités de contrôle menées par les différents organes compétents, notamment les commissions paritaires. Il leur communique copie des
+décisions rendues sur la base de leur rapport d’infractions et leur donne les instructions prévues par l'article 14 de la loi sur les travailleurs détachés. (12)
 3 Le prononcé des sanctions et mesures administratives prévues par l'article 9 de la loi sur les travailleurs détachés est du ressort de l'office.
 Art. 36 Obligation d'annonce
 1 L'annonce des travailleurs détachés doit être effectuée auprès de l'office.
@@ -290,9 +331,7 @@ Art. 36 Obligation d'annonce
 3 Quel que soit le secteur, les annonces des travailleurs détachés sont tenues à disposition du conseil de surveillance.
 Art. 37 Contrôle
 1 Les différentes compétences de contrôle sont déterminées par l'article 7 de la loi sur les travailleurs détachés.
-2 Le contrôle des salaires minimaux établis par un contrat-type de travail, au sens de l'article 360a du code des obligations, est de la compétence du conseil de surveillance. Il peut
-déléguer ce contrôle à l'office.
-3 Les autres compétences dévolues à l'autorité cantonale sont exercées par l'office.
+2 Les compétences dévolues à l'autorité cantonale sont exercées par l'office. (12)
 Art. 38 Devoir de renseigner
 1 L'employeur est tenu de fournir à l'office tous les renseignements et documents demandés, sous peine des sanctions prévues par la loi sur les travailleurs détachés ainsi que par la
 présente loi.
@@ -304,8 +343,14 @@ Art. 38A(4) Obligation d'annonce
 Conformément à l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin
 1999, et à l'accord amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du 21 juin 2001, les prestataires de services indépendants qui
 souhaitent fournir une prestation de service en Suisse d'une durée inférieure à 90 jours de travail effectif par année civile doivent s'annoncer auprès de l'office.
-Art. 38B(4) Contrôle
-Sur requête de l'office ou des commissions paritaires, les prestataires de services indépendants doivent, par pièces, fournir la preuve de leur statut d'indépendant.
+
+Art. 38B(12) Contrôle, mesures et sanctions
+1 Sur requête des autorités de contrôle compétentes, les prestataires de services indépendants doivent apporter la preuve de leur statut d'indépendant.
+2 Les documents à présenter ainsi que la procédure sont réglés par la loi sur les travailleurs détachés.
+3 La personne contrôlée ainsi que son mandant ou maître d’ouvrage sont tenus de collaborer avec les autorités de contrôle, sous peine des sanctions prévues à l’article 46 de la
+présente loi et par la loi sur les travailleurs détachés.
+4 L’office peut prononcer la suspension des travaux pour contraindre la personne à quitter son lieu de travail, aux conditions prévues par la loi sur les travailleurs détachés. La décision
+est immédiatement exécutoire.
 
 Section 6(9) Secrétariat de la chambre des relations collectives de travail
 Art. 39(9) Compétences de l’office
@@ -336,14 +381,12 @@ Art. 39E (4) Délégation
 
 Section 2(4) Contrôle
 Art. 39F(4) Objet
-1 Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
-
+Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
 a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
 b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance ou de l'aide sociale;
 c) l'exécution de travaux dans le cadre d'un contrat de travail non désigné comme tel, avec pour effet de contourner toutes les dispositions légales (indépendance fictive);
 d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
 e) la non-déclaration de travailleurs aux autorités fiscales en infraction à l'obligation légale de déclaration.
-2 Sauf dispositions contraires du droit fédéral, le sous-traitant engage sa responsabilité au même titre que s'il était employeur principal.
 Art. 39G(4) Exécution
 1 Les employeurs, travailleurs et indépendants qui font l'objet d'un contrôle sont tenus de fournir aux autorités compétentes tous les documents et renseignements nécessaires, sous
 peine des sanctions prévues par la loi fédérale sur le travail au noir.
@@ -363,7 +406,7 @@ Art. 41 Devoir de renseigner
 Les entreprises sont tenues de communiquer gratuitement à l'office les renseignements nécessaires à l'établissement et à la mise à jour du répertoire, sous peine des sanctions prévues
 à l'article 46 de la présente loi.
 
-Chapitre VI Contrôles, mesures et sanctions
+Chapitre VI(12) Indemnités, mesures et sanctions
 Section 1 Emoluments et indemnisations
 Art. 42 Emoluments
 1 L'office est habilité à percevoir des émoluments pour l'accomplissement de ses tâches légales, notamment pour la délivrance d'autorisations, dérogations, attestations, ainsi que pour
@@ -378,6 +421,7 @@ Art. 44 Exécution
 Recours à des tiers
 
 1 En cas de nécessité, l'office peut mandater des tiers, aux frais de l'entreprise concernée, pour la constitution de dossiers, l'élaboration de propositions, ou d'expertises lorsque la loi le
+
 prévoit.
 2 La nécessité est notamment établie dans les cas suivants :
 a) risque imminent;
@@ -388,15 +432,17 @@ Exécution forcée
 n'applique pas ces mesures, celles-ci sont appliquées d'office et à ses frais. Sont réservés les cas dans lesquels l'exécution forcée est impossible ou disproportionnée.
 4 Toutefois, en cas de danger imminent, l'office peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
 5 L'office est habilité à requérir l'intervention de la gendarmerie pour la mise en œuvre d'un moyen de contrainte ou dans les cas de force majeure.
-Art. 45 Non-respect des usages
-1 Lorsqu'une entreprise visée par l'article 25 de la présente loi ne respecte pas les usages, l'office rend une décision de refus de délivrance de l'attestation prévue par ledit article. Il en
-va de même lorsque l'entreprise conteste les usages que l'office entend lui appliquer.
-2 De plus, selon la fréquence et la gravité de la violation des usages, l'office peut refuser la délivrance de toute nouvelle attestation pour une durée de trois mois à cinq ans.
-3 L'office peut également porter ces mesures à la connaissance du maître de l'ouvrage, des collectivités publiques intéressées et du conseil de surveillance.
-Art. 46(2) Contraventions à la présente loi
-1 A moins de tomber sous le coup des dispositions visées à l'article 48, les contrevenants à la présente loi sont passibles d'une amende de 100 à 5 000 F.
+Art. 45(12) Mesures et sanctions pour non-respect des usages
+1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
+a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
+b) une amende administrative de 60 000 F au plus;
+c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
+2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été
+commise. Elles peuvent être cumulées.
+3 L'office établit et met à jour une liste des entreprises faisant l’objet d’une décision exécutoire. Cette liste est accessible au public.
+Art. 46(2) Amendes d’ordre(12)
+1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 F à 5 000 F. (12)
 2 L'office prononce l'amende.
-3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 Art. 47 Recours
 1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
@@ -405,11 +451,12 @@ Section 3 Sanctions pénales
 Art. 48(2) Contraventions au droit fédéral
 1 Le département prononce les amendes prévues par :
 a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
-b) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques; (6)
+b) l’article 17 de la loi fédérale sur la sécurité des produits, du 12 juin 2009; (12)
 c) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés; (6)
 d) l'article 120 de la loi fédérale sur les étrangers, dans son domaine de compétences; (6)
 e) l'article 18 de la loi fédérale sur le travail au noir; (6)
-f) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article. (6)
+f) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article; (6)
+g) l’article 5 de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008. (12)
 2 Le département peut déléguer ces compétences à l’office.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
@@ -420,7 +467,6 @@ Art. 50 Clause abrogatoire
 Sont abrogées :
 a) la loi instituant un service des relations du travail, du 6 octobre 1943;
 b) la loi d'application de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 24 mai 1957;
-
 c) la loi d'application de la loi fédérale sur le travail, du 8 janvier 1966.
 Art. 51 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle, à l'exception des dispositions suivantes dont l'entrée en vigueur est fixée au 1 er juin
@@ -467,6 +513,9 @@ n.t. : 12°cons.
 9. n. : section 6 du chap. IV, 39
 10. n.t. : rectification selon 7C/1, B 2 05 (4°cons.)
 11. n.t. : rectification selon 7C/1, B 2 05 (12A/2)
+12. n. : 14°cons., 6A, 6B, 17, 18/2, 18/3, 18/4, 22A, 26A, 34A, 34B, 48/1g;
+n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (note), 25, 30, 35/2, 37/2, 38B, chap. VI, 45, 46 (note), 46/1, 48/1b;
+a. : 37/3, 39F/2, 46/3
 
 30.05.2006
 17.11.2006
@@ -485,6 +534,7 @@ n.t. : 12°cons.
 27.05.2011
 04.03.2013
 03.06.2013
+20.09.2013
 
 01.01.2011
 16.12.2010
@@ -493,3 +543,4 @@ n.t. : 12°cons.
 27.09.2011
 04.03.2013
 03.06.2013
+16.11.2013
