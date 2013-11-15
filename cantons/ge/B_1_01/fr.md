@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2013-10-06"
-source: "https://www.lexfind.ch/tolv/174684/fr"
+version: "2013-11-16"
+source: "https://www.lexfind.ch/tolv/174685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ i) recevoir et arrêter les comptes de l’Etat;
 j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
 k) créer ou dissoudre des fondations de droit public;
 l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions
-officielles et le préposé cantonal à la protection des données et à la transparence ainsi que son suppléant; (84)
+officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;(108)
 m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes; (58)
 n) approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci; (97)
 o) se prononcer sur les pétitions;
@@ -770,8 +770,9 @@ son dossier.(98)
 4 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (98)
 Art. 107A(19) Cas particuliers
 1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98)
-2 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
-suffrages de l’assemblée.
+2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence et du préposé adjoint. (108)
+3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
+suffrages de l’assemblée.(108)
 Art. 108 (19) Renvoi d’une élection
 1 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au mercredi à midi de la semaine précédant cette séance.
 2 La décision du renvoi et la nouvelle échéance du délai sont publiées dans la Feuille d’avis officielle.
@@ -804,6 +805,10 @@ Art. 115 Elus
 Election tacite
 
 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
+Art. 115A(108) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint
+1 Les fonctions de préposé cantonal à la protection des données et à la transparence et de préposé adjoint font l’objet de deux élections distinctes.
+2 Est élu le candidat proposé par le Conseil d’Etat qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
+3 Si le candidat n’obtient pas la majorité prévue à l’alinéa précédent, le Conseil d’Etat présente une nouvelle candidature.
 Art. 116 Egalité entre candidats
 Lorsqu’il y a égalité de suffrages entre deux candidats, le plus âgé est élu.
 Art. 117 Proclamation des résultats
@@ -827,13 +832,13 @@ Art. 120A(104) Renvoi en commission
 considération de l’initiative.
 2 Ce rapport est renvoyé à une commission d’au moins 15 membres pour l’examen de sa prise en considération. Le débat a lieu conformément à l’article 72C de la présente loi.
 Art. 121 (17) Décision sur la prise en considération
+
 1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 12
 mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(104)
 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le Grand Conseil décide immédiatement de préparer ou non un contreprojet qui peut, le cas
 échéant, être approuvé lors de la même séance.
 3 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet.
 4 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement.
-
 Art. 122 (17) Acceptation
 Initiative non formulée
 
@@ -912,7 +917,6 @@ Ratification
 b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
 
 Section 2(101) Budget
-
 Art. 137 (101) Débat sur le budget
 Premier débat
 
@@ -996,12 +1000,12 @@ encommission.
 Art. 148 Conseil d’Etat
 1 Si, après avoir été adoptée, la motion est renvoyée au Conseil d’Etat, ce dernier doit présenter au Grand Conseil un rapport écrit, dans un délai de 6 mois à compter de la date de la
 décision de celui-ci, en motivant son refus s’il n’adhère pas à la proposition.
+
 2 Le Grand Conseil prend acte de ce rapport.
 3 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
 Art. 149 (19)
 
 Chapitre IX Résolution
-
 Art. 150 Définition
 La résolution est une déclaration qui n’entraîne aucun effet législatif.
 Art. 151 (19) Forme de la proposition
@@ -1076,7 +1080,6 @@ La pétition est un écrit par lequel une ou plusieurs personnes formulent libre
 Art. 168 Forme de la pétition
 1 Toute pétition doit :
 a) être qualifiée comme telle;
-
 b) être signée par son ou ses auteurs;
 c) mentionner le domicile du ou des responsables.
 2 Dès réception, elle est enregistrée et numérotée.
@@ -1151,12 +1154,12 @@ Art. 177C(33) Réponse sur préavis d’une commission
 2 Dans la règle, elle charge le département concerné de rédiger un projet de réponse, à moins qu’elle ne préfère désigner un mandataire de son choix. Le département concerné peut
 également désigner un mandataire.
 3 Le projet de réponse est soumis à la commission pour préavis.
+
 4 En cas d’impossibilité pour la commission d’assumer les tâches prévues aux alinéas précédents, le bureau y supplée selon l’article 177B.
 Art. 177D(33) Signature et envoi
 Le bureau ou le mandataire qu’il a désigné ou agréé sont seuls habilités à signer toutes les écritures adressées à la juridiction concernée.
 Art. 177E(33) Frais
 L’autorité qui a désigné un mandataire en assume les frais.
-
 Art. 177F (33) Décisions ultérieures
 Les décisions prises ultérieurement par les autorités judiciaires au sujet de ce recours sont communiquées comme indiqué à l’article 177A.
 Art. 177G(93) Publication des décisions
@@ -1228,6 +1231,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 Art. 188 (47) Rapporteur
 1 La commission nomme parmi les députés titulaires un rapporteur qui, en principe, ne peut être :
 a) l’auteur du projet ou de la proposition;
+
 b) le président.(105)
 2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité.
 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la
@@ -1235,7 +1239,6 @@ commission.
 4 La commission détermine l’ordre des rapports de minorité.
 5 Les votes d’abstention ne peuvent donner lieu à un rapport.
 Art. 189 (46) Procès-verbaux
-
 1 Les séances des commissions font l'objet de procès-verbaux tenus par des personnes mises à disposition par le secrétariat général du Grand Conseil. (76)
 2 Le procès-verbal de chaque séance est communiqué à l’état de projet présenté comme tel, pour vérification, en principe avant la séance suivante :
 a) à tous les membres de la commission;
@@ -1317,7 +1320,6 @@ Art. 198 (21) Composition et attributions
 2 Cette commission examine :
 a) les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire, du
 4 juin 1987;
-
 b) les motions demandant une modification des limites de zones en vertu de l’article 15A de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
 c) les oppositions formées par les communes au sens des articles 6 de la loi générale sur les zones de développement, du 29 juin 1957, 5 de la loi sur l’extension des voies de
 communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 40 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
@@ -1394,6 +1396,7 @@ approbation.(45)
 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45)
 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui
 les a mises en œuvre.(45)
+
 Art. 201B(31) Mandats externes
 1 La commission de contrôle de gestion peut s’entourer de l’avis d’experts si elle juge nécessaire leur intervention pour l’exécution de son mandat.
 2 A ce sujet, elle établit une ligne budgétaire dans le cadre de l’article 40, alinéa 2, de la présente loi.
@@ -1401,7 +1404,6 @@ Art. 201B(31) Mandats externes
 protégés par la législation fédérale.
 Art. 201C(31) Rapport annuel
 1 La commission de contrôle de gestion établit chaque année son rapport qu’elle adresse au Grand Conseil.
-
 2 Le rapport approuvé par le Grand Conseil est mis à la disposition du public.
 
 Section 4B (72)
@@ -1475,6 +1477,7 @@ Droit des tiers
 Art. 210 Significations des décisions
 1 Dans un délai de 48 heures à compter de la date des décisions, celles-ci, revêtues du sceau du Grand Conseil, sont signifiées au condamné et, le cas échéant, à l’auteur du recours.
 2 Une expédition en est simultanément transmise au Ministère public, qui en assure l’exécution dans le plus bref délai. (91)
+
 Art. 211 Tableau
 Un tableau indiquant le nombre, la nature des recours en grâce et les décisions prises est publié chaque année dans le rapport de gestion du Conseil d’Etat, sous la rubrique Grand
 Conseil.
@@ -1483,7 +1486,6 @@ Section 7 Commission judiciaire et de la police (64)
 Art. 212 (64) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission judiciaire et de la police, comprenant 15 membres.
 2 Cette commission est chargée d’examiner les objets que le Grand Conseil décide de lui renvoyer à propos de tout ce qui concerne l’administration de la justice. Elle est également
-
 compétente dans les domaines touchant la police et la sécurité des personnes et des biens.
 
 Section 8(19)
@@ -1554,6 +1556,7 @@ Art. 224 (15) Composition et attributions
 Art. 224A(105) Incompatibilités
 1 Pour les députés nouvellement élus et les députés suppléants, la commission se détermine d’office, pour autant qu’ils aient accepté leur mandat. Dans tous les autres cas, la
 commission est saisie par le bureau du Grand Conseil. Le député concerné est entendu.
+
 2 La commission soumet ses propositions au bureau provisoire pour les députés nouvellement élus et au bureau du Grand Conseil pour les députés suppléants et les cas
 d’incompatibilité survenant en cours de législature.
 3 Le député ou le député suppléant concerné est informé par le président du Grand Conseil des conclusions de la commission et invité, s’il y a lieu, à choisir, dans un délai de 8 jours à
@@ -1640,6 +1643,7 @@ Art. 230A(28) Composition et attributions
 2 La commission est compétente pour étudier et approfondir les objets que le Grand Conseil décide de lui envoyer touchant notamment :
 a) les objets cités à l’article 173, alinéa 2, lettre b, de la loi;
 b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international;
+
 c) les objets relatifs à la collaboration intercantonale et transfrontalière. (69)
 3 Cette commission exerce les tâches confiées dans chaque canton à la commission des affaires extérieures au sens de la convention relative à la participation des parlements
 cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger, du
@@ -1649,7 +1653,6 @@ cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécuti
 a) la commission est consultée par le Conseil d'Etat sur les lignes directrices du mandat de négociation avant qu'il ne les arrête ou les modifie;
 b) la commission peut prendre position ou y renoncer dans un délai suffisant fixé par le Conseil d'Etat sur le résultat des négociations, avant la signature de la convention
 intercantonale ou du traité;
-
 c) la commission est informée par le Conseil d'Etat de la suite donnée à ses observations au plus tard lors de la signature de la convention. La commission peut toutefois
 demander au Conseil d'Etat que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions;
 d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
@@ -1724,6 +1727,7 @@ où elles seraient mises en cause, aux autres autorités et aux personnes concer
 2 Après avoir pris connaissance de la détermination du Conseil d’Etat et, le cas échéant, des autres autorités et personnes concernées, la commission d’enquête parlementaire
 amende s’il y a lieu son projet de rapport, et adopte un rapport final à l’intention du Grand Conseil.
 3 La commission d’enquête parlementaire y rend compte des actes accomplis pour réaliser sa mission, de la position du Conseil d’Etat ainsi que, le cas échéant, des autres autorités et
+
 personnes concernées, ainsi que des faits qu’elle a établis, et elle y formule les propositions qu’elle estime devoir faire au regard de la situation.
 Art. 230J(37) Détermination du Grand Conseil
 1 Le Grand Conseil délibère sur le rapport de la commission d’enquête parlementaire et prend position sur les propositions formulées.
@@ -1731,7 +1735,6 @@ Art. 230J(37) Détermination du Grand Conseil
 3 A défaut de décision contraire, la commission d’enquête parlementaire est réputée dissoute dès le vote du Grand Conseil sur son rapport.
 
 Titre V Dispositions finales et transitoires
-
 Art. 231 Difficultés d’application
 Les difficultés auxquelles peut donner lieu l’application du présent règlement sont tranchées par le bureau qui, s’il le juge opportun, consulte la commission législative.
 Art. 232 Mode de révision
@@ -1973,6 +1976,8 @@ n.t. : 3, 5/1, 19/1e, 20, 21, 25/1, 95/1a ch. 9 lettre g, 95/1b ch. 7, chap. X d
 a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
 106. n. : (d. : 97/3-6 >> 97/4-7) 97/3
 107. n.t. : rectification selon 216A/3a, B 1 01 (123A)
+108. n. : (d. : 107A/2 >> 107A/3) 107A/2, 115A;
+n.t. : 2/l
 
 14.06.2007 28.08.2007
 
@@ -1996,7 +2001,7 @@ a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
 14.11.2008 13.01.2009
 22.01.2009 31.10.2009
 27.08.2009 01.01.2011
-17.12.2009 16.02.2010
+17.09.2009 16.02.2010
 19.03.2010 18.05.2010
 31.08.2010 31.08.2010
 26.09.2010 01.01.2011
@@ -2018,3 +2023,4 @@ a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
 
 28.06.2013 05.10.2013
 20.09.2013 20.09.2013
+20.09.2013 16.11.2013
