@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/179501/fr"
+version: "2013-11-16"
+source: "https://www.lexfind.ch/tolv/179502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -83,6 +83,7 @@ les prescriptions de police relevant de la sécurité, de la propreté et de la 
 au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs.
 4 Les rapports et constats établis sont transmis au département.
+5 La compétence de l’office cantonal de l’inspection et des relations du travail est réservée, en ce qui concerne la protection des travailleurs. (2)
 Art. 8 Sanctions pénales
 1 Est passible d'une amende de 100 à 1 000 F :
 a) celui qui contrevient à l'interdiction de fumer;
@@ -99,8 +100,8 @@ Art. 9 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 10 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
-Art. 11 Disposition transitoire
 
+Art. 11 Disposition transitoire
 L'exploitant ou le responsable de lieux à caractère privatif visés à l'article 4, alinéa 1, de la présente loi dispose d'un délai de 12 mois dès son entrée en vigueur pour soumettre à
 l'approbation du département les modalités d'application des exceptions prévues.
 
@@ -121,8 +122,11 @@ Entrée en vigueur
 31.10.2009
 
 01.05.2012
+20.09.2013
 
 01.05.2012
+16.11.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+2. n. : 7/5
