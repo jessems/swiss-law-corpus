@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/2181/show_as_json"
+version: "2013-11-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/2753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bürgerrechtsgesetz
 
 (BüRV)
 
-Vom 1. Dezember 2009 (Stand 1. Juli 2012)
+Vom 1. Dezember 2009 (Stand 17. November 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -183,7 +183,7 @@ c) Sie händigt den Bürgerbrief aus.
 <sup>3</sup> Von der Sprachstandanalyse befreit sind Personen, die
 
 - a) zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind oder eine Bescheinigung beibringen, welche bestätigt, dass die Gesuchstellerin oder der Gesuchsteller während mindestens dreier Jahre ohne Unterbruch die staatliche oder staatlich bewilligte Volksschule oder einen staatlichen oder staatlich bewilligten Ausbildungsgang der Sekundarstufe II in deutscher Sprache und im deutschsprachigen Raum absolviert hat,
-- b) ein Telc- oder Goethe-Sprachdiplom beibringen, welches bescheinigt, dass die Gesuchstellerin oder der Gesuchsteller eine Prüfung mindestens auf den in Abs. 1 genannten Kompetenzstufen erfolgreich bestanden hat.
+- b) \* ein Telc-, Goethe- oder ÖSD-Sprachdiplom beibringen, welches bescheinigt, dass die Gesuchstellerin oder der Gesuchsteller eine Prüfung mindestens auf den in Abs. 1 genannten Kompetenzstufen erfolgreich bestanden hat.
 
 <sup>4</sup> Körperliche oder geistige Beeinträchtigungen, die sich erheblich und andauernd auf die Lern- und Leistungsfähigkeit auswirken, werden im Einzelfall bei der Sprachstandanalyse auf begründetes Gesuch hin berücksichtigt, indem ein Nachteilsausgleich gewährt wird, durch Herabsetzung der sprachlichen Anforderungen auf eine tiefere Kompetenzstufe oder durch die teilweise oder vollständige Befreiung vom Nachweis der mündlichen und schriftlichen Kenntnisse.
 
@@ -233,6 +233,7 @@ KB 12.12.2009
 | 05.06.2012 | 01.07.2012 | § 14 Abs. 2, lit. b) | geändert | - |
 | 05.06.2012 | 01.07.2012 | § 14 Abs. 3 | geändert | - |
 | 05.06.2012 | 01.07.2012 | § 14a | eingefügt | - |
+| 12.11.2013 | 17.11.2013 | § 14a Abs. 3, lit. b) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -244,5 +245,6 @@ KB 12.12.2009
 | § 14 Abs. 2, lit. b) | 05.06.2012 | 01.07.2012 | geändert | - |
 | § 14 Abs. 3 | 05.06.2012 | 01.07.2012 | geändert | - |
 | § 14a | 05.06.2012 | 01.07.2012 | eingefügt | - |
+| § 14a Abs. 3, lit. b) | 12.11.2013 | 17.11.2013 | geändert | - |
 
 [^1]: SG 121.100.
