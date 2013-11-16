@@ -1,98 +1,103 @@
 ---
 jurisdiction: "BS"
 number: "RiE 727.200"
-title: "Reglement über die Strassenreinigung in der Gemeinde Riehen."
+title: "Reglement über die Strassenreinigung in der Gemeinde Riehen"
 lang: "de"
-version: "1981-06-03"
-source: "https://www.lexfind.ch/tolv/21402/de"
+version: "2013-11-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20727.200/versions/4873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4887"
-format: "pdf"
+format: "lexwork"
 ---
 
-Strassenreinigung: Reglement
-
 RiE 727.200
 
-Reglement über die Strassenreinigung in der Gemeinde
-Riehen.
-Vom 22. November 1967 (Stand 3. Juni 1981)
-§ 1.
-1
+Reglement über die Strassenreinigung in der Gemeinde Riehen
 
-Die öffentliche Verwaltung besorgt:
-a)
-die Reinigung und den Unterhalt der Gemeindestrassen,
--plätze und -trottoirs;
-b)
-das Sprengen und Schwemmen der Gemeindestrassen und
--plätze je nach Bedarf und nach Massgabe der zur Verfügung
-stehenden Wasserquantitäten und Einrichtungen;
-c)
-das Abführen von Schnee und Eis von den öffentlichen Verkehrswegen.
+Vom 22. November 1967 (Stand 17. November 2013)
 
-§ 2.
-Die Reinigung erstreckt sich auf die Fahrbahn, Trottoirs, Fusswege
-und Wasserabläufe aller Gemeindestrassen und Gemeindeplätze. Zugleich mit der Reinigung hat die Abfuhr des sich dabei ergebenden
-Kehrichtes zu erfolgen. Bei allen Arbeiten ist auf das Bedürfnis des
-Verkehrs Rücksicht zu nehmen.
-1
+###### § 1
 
-§ 3.
-Bei Schneefall sind die Anwänder verpflichtet, sobald die Schneedecke eine Höhe von 5 cm erreicht hat, das Trottoir vor ihrer Liegenschaft vom Schnee zu räumen. Bei Trottoirs bis zu 2 m Breite ist ein
-Streifen von mindestens 1 m, bei Trottoirs von über 2 m Breite ein
-solcher von mindestens 1,50 m vom Schnee frei zu halten. Sind keine
-Trottoirs vorhanden, muss ein Fussweg von mindestens 1 m Breite gepfadet werden.
-1
+<sup>1</sup> Die öffentliche Verwaltung besorgt:
 
-§ 4.
-Bei Glatteis sind die Anwänder verpflichtet, vor ihren Liegenschaften einen Weg von mindestens 1 m Breite mit Sand, Splitter, Salz
-oder anderem geeigneten Material zu bestreuen.
-1
+- a) die Reinigung und den Unterhalt der Gemeindestrassen, -plätze und -trottoirs;
+- b) das Sprengen und Schwemmen der Gemeindestrassen und -plätze je nach Bedarf und nach Massgabe der zur Verfügung stehenden Wasserquantitäten und Einrichtungen;
+- c) das Abführen von Schnee und Eis von den öffentlichen Verkehrswegen.
 
-§ 5.
-Treten Schneefall und Glatteis während der Nacht ein, so sind obige
-Verrichtungen im Verlaufe des Vormittags auszuführen.
-1
+###### § 2
 
-1
+<sup>1</sup> Die Reinigung erstreckt sich auf die Fahrbahn, Trottoirs, Fusswege und Wasserabläufe aller Gemeindestrassen und Gemeindeplätze. Zugleich mit der Reinigung hat die Abfuhr des sich dabei ergebenden Kehrichtes zu erfolgen. Bei allen Arbeiten ist auf das Bedürfnis des Verkehrs Rücksicht zu nehmen.
 
-RiE 727.200
+###### § 3
 
-Riehen: Einwohnergemeinde
+<sup>1</sup> Bei Schnee und Eis müssen Trottoirs, für die Grundstückserschliessung nötige Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke oder ihren Beauftragten begehbar gehalten werden. \*
 
-§ 6.
-Bei Tauwetter sind die Anwänder von gepflasterten oder asphaltierten Trottoirs verpflichtet, dieselben vor ihren Liegenschaften bis auf
-eine Breite von 1,50 m vom Eis zu befreien. Dabei ist es nicht gestattet, die an der Oberfläche von Zement- und Teertrottoirs angefrorene
-Schneedecke mit scharfen Instrumenten, durch die die Zement- und
-Teerfläche beschädigt werden könnte, aufzuhacken.
-1
+<sup>2</sup> Bei Trottoirs bis zu 2 m Breite ist ein Streifen von mindestens 1 m, bei Trottoirs von über 2 m Breite ein solcher von mindestens 1,50 m begehbar zu halten. Sind keine Trottoirs vorhanden, muss ein Fussweg von mindestens 1 m Breite gepfadet werden. \*
 
-§ 7.
-Schnee und Eis sind nach deren Entfernung bei Trottoirs von mehr
-als 2 m Breite auf diesen zunächst dem Randstein, bei Trottoirs von 2
-m Breite und weniger auf der Fahrbahn ausserhalb der frei zu haltenden Wasserschalen in Schorren zu lagern.
-1
+<sup>3</sup> Der Abfluss von Schmelzwasser in die Strassenschale und in die Einlaufschächte darf nicht erschwert werden. \*
 
-§ 8.
-Über Strassen, Plätzen und anderer Allmend, die dem Verkehr dienen, sind Baumäste zu beseitigen, die in einer Höhe von weniger als
-3,5 m über die Allmendgrenze vorragen. Über Trottoirs beträgt diese
-Höhe wenigstens 2,2 m. Sträucher und Hecken sind auf die Allmendgrenze zurückzuschneiden.
-1
+<sup>4</sup> Der weggeräumte Schnee darf nicht in den Rabatten und Baumscheiben deponiert werden, sondern ist auf dem Trottoir längs des Randsteins zu deponieren, bei fehlendem Trottoir auf der Fahrbahn ausserhalb der frei zu haltenden Strassenschalen und Einlaufschächte. \*
 
-§ 9.
+###### § 4
 
-1)
+<sup>1</sup> Glatteis und festgetretener Schnee sind mit feinkörnigem Splitt, Sand, Asche oder anderen geeigneten Streumitteln abzustreuen. \*
 
-Wer den Vorschriften der §§ 3–8 dieses Reglementes zuwiderhandelt, wird gemäss § 24 des Kantonalen Übertretungsstrafgesetzes vom
-15. Juni 1978 mit Haft oder Busse bestraft.
-1
+<sup>2</sup> Auftaumittel, insbesondere Streusalze, sind nach Möglichkeit zu vermeiden und dürfen nur dann verwendet werden, wenn \*
 
-§ 10.
-Die Kosten für die Strassenreinigung werden von der Gemeinde getragen.
-1
+- a) der Schnee vorgängig geräumt worden ist und
+- b) das Schmelzwasser nicht in den Wurzelbereich von Bäumen gelangen kann.
 
-1)
+###### § 5 \*
 
-2
+<sup>1</sup> Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr muss die Begehbarkeit am folgenden Morgen um 7.30 Uhr gewährleistet sein.
 
-§ 9 in der Fassung des WGB vom 22. 4. 1981.
+###### § 6 \* …
+
+###### § 7 \* …
+
+###### § 8 \*
+
+<sup>1</sup> Über Strassen, Plätzen und anderer Allmend, die dem Verkehr dienen, sind Baumäste zu beseitigen, die in einer Höhe von weniger als 4,5 m über die Allmendgrenze vorragen. Über Trottoirs beträgt diese Höhe wenigstens 2,5 m. Sträucher und Hecken sind auf die Allmendgrenze zurückzuschneiden.
+
+###### § 9 \*
+
+<sup>1</sup> Wer den Vorschriften der §§ 3–8 dieses Reglementes zuwiderhandelt, wird gemäss § 24 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 mit Haft oder Busse bestraft.
+
+###### § 10 \* …
+
+22.11.1967
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.11.1967 | 22.11.1967 | Erlass | Erstfassung | 22.11.1967 |
+| 22.04.1981 | *keine Angabe* | § 9 | Titel geändert | - |
+| 05.11.2013 | 17.11.2013 | § 3 Abs. 1 | geändert | - |
+| 05.11.2013 | 17.11.2013 | § 3 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 17.11.2013 | § 3 Abs. 3 | eingefügt | - |
+| 05.11.2013 | 17.11.2013 | § 3 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 17.11.2013 | § 4 Abs. 1 | geändert | - |
+| 05.11.2013 | 17.11.2013 | § 4 Abs. 2 | eingefügt | - |
+| 05.11.2013 | 17.11.2013 | § 5 | totalrevidiert | - |
+| 05.11.2013 | 17.11.2013 | § 6 | aufgehoben | - |
+| 05.11.2013 | 17.11.2013 | § 7 | aufgehoben | - |
+| 05.11.2013 | 17.11.2013 | § 8 | totalrevidiert | - |
+| 05.11.2013 | 17.11.2013 | § 10 | aufgehoben | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.11.1967 | 22.11.1967 | Erstfassung | 22.11.1967 |
+| § 3 Abs. 1 | 05.11.2013 | 17.11.2013 | geändert | - |
+| § 3 Abs. 2 | 05.11.2013 | 17.11.2013 | eingefügt | - |
+| § 3 Abs. 3 | 05.11.2013 | 17.11.2013 | eingefügt | - |
+| § 3 Abs. 4 | 05.11.2013 | 17.11.2013 | eingefügt | - |
+| § 4 Abs. 1 | 05.11.2013 | 17.11.2013 | geändert | - |
+| § 4 Abs. 2 | 05.11.2013 | 17.11.2013 | eingefügt | - |
+| § 5 | 05.11.2013 | 17.11.2013 | totalrevidiert | - |
+| § 6 | 05.11.2013 | 17.11.2013 | aufgehoben | - |
+| § 7 | 05.11.2013 | 17.11.2013 | aufgehoben | - |
+| § 8 | 05.11.2013 | 17.11.2013 | totalrevidiert | - |
+| § 9 | 22.04.1981 | *keine Angabe* | Titel geändert | - |
+| § 10 | 05.11.2013 | 17.11.2013 | aufgehoben | - |
