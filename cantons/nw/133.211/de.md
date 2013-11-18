@@ -1,22 +1,22 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2013"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2014"
 lang: "de"
-version: "2012-12-18"
-source: "https://www.lexfind.ch/tolv/181315/de"
+version: "2013-11-19"
+source: "https://www.lexfind.ch/tolv/181317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
 
-133.211 Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2013
-vom 18. Dezember 2012 1
+133.211 Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2014
+vom 19. November 2013 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung und in Ausführung von Art. 21 des Gesetzes vom
-28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 2 ,
+28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 2 ,
 stellt fest:
 1.
-In den Gemeinden sind im Jahre 2013 für das Begehren um Einberufung einer ausserordentlichen
+In den Gemeinden sind im Jahre 2014 für das Begehren um Einberufung einer ausserordentlichen
 Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die
 nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 Politische Gemeinden und Schulgemeinden
@@ -26,141 +26,140 @@ Quorum 1/20
 
 Stans
 
-5‘830
+5'891
 
-292
+295
 
 Ennetmoos
 
-1‘533
+1'501
 
-77
+76
 
 Dallenwil
 
-1‘281
+1'290
 
 65
 
 Stansstad
 
-3‘323
+3'285
 
-167
+165
 
 Oberdorf
 
-2‘303
+2'332
 
-116
+117
 
 Buochs
 
-3‘821
+3'781
 
-192
+190
 
 Ennetbürgen
 
-3‘367
+3'368
 
 169
 
 Wolfenschiessen
 
-1'453
+1'456
 
 73
 
 Beckenried
 
-2‘437
+2'465
 
-122
+124
 
 Hergiswil
 
-3‘822
+3'856
 
-192
+193
 
 Emmetten
 
-927
+959
 
-47
+48
 
 Stans-Oberdorf
 
-5‘675
+5'694
 
-284
+285
 
 Dallenwil
 
-1’054
+1'064
 
-53
+54
 
 Buochs
 
-2‘879
+2'838
 
-144
+142
 
 Ennetbürgen
 
-2‘417
+2'404
 
 121
 
 Wolfenschiessen
 
-1‘108
+1'106
 
 56
 
 Beckenried
 
-1‘889
+1'905
 
-95
+96
 
 Hergiswil
 
-2‘543
+2'529
 
-128
+127
 
 Emmetten
 
-656
+660
 
 33
 
 Stansstad
 
-1‘679
+1'678
 
 84
 
 Obbürgen
 
-368
+357
 
-19
+18
 
 Ennetmoos
 
-1‘149
+1'137
 
-58
+57
 
 Kirchgemeinden
 a)
 
-römisch-katholische Kirch- und
-Kapellgemeinden
+römisch-katholische Kirch- und Kapellgemeinden
 
 Kehrsiten
 
@@ -170,21 +169,21 @@ Kehrsiten
 
 Büren / Niederrickenbach
 
-619
+628
 
-31
+32
 
 Oberrickenbach
 
-150
+148
 
 8
 
 b)
 
-3‘475
+3'353
 
-174
+168
 
 evangelisch-reformierte Kirchgemeinden
 
@@ -195,7 +194,7 @@ Dieser Beschluss tritt sofort in Kraft.
 Endnoten
 1
 
-A 2013, 23
+A 2013, 1932
 
 2
 
