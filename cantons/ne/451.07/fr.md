@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.07"
 title: "Règlement de la sous-commission d'évaluation et de suivi des partenariats culturels"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/63773/fr"
+version: "2013-11-20"
+source: "https://www.lexfind.ch/tolv/226112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12177"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mai
 Règlement
 de la sous-commission d'évaluation et de suivi
 des partenariats culturels
+
+Etat au
+20 novembre 2013
 
 Le Département de l’éducation, de la culture et des sports,
 vu la loi sur l'encouragement des activités culturelles, du 25 juin 19911),
@@ -53,7 +56,7 @@ e) procéder périodiquement à l’évaluation de ce type de subvention.
 Composition et
 fonctionnement
 
-Art. 3 1La SCES se compose d’au moins 6 membres, désignés par la CCC
+Art. 32) 1La SCES se compose d’au moins 6 membres, désignés par la CCC
 parmi ses membres, pour un mandat d’une durée de quatre ans, renouvelable
 deux fois.
 2
@@ -62,28 +65,28 @@ La SCES statue à la majorité des membres présents.
 
 3
 
-Elle est présidée par le-la chef-fe du service des affaires culturelles.
+Elle est présidée par le-la chef-fe du service de la culture.
 
 4
 
-Le secrétariat de la SCES est assuré par le service des affaires culturelles.
+Le secrétariat de la SCES est assuré par le service de la culture.
 
-5
-
-La SCES peut inviter toute personne qu’elle juge utile à participer à ses
-travaux, avec voix consultative.
 FO 2008 No 51
-1)
-RSN 451.01
+1) RSN 451.01
+2) Teneur selon A du 20 novembre 2013 (FO 2013 N° 48) avec effet immédiat
 
 1
 
 451.07
+La SCES peut inviter toute personne qu’elle juge utile à participer à ses
+travaux, avec voix consultative.
+5
+
 Récusation
 
 Art. 4 Les membres de la SCES doivent se récuser d'office lors de
 délibérations ou de décisions dans les cas prévus à l'article 11 de la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19792).
+procédure et la juridiction administratives (LPJA), du 27 juin 19793).
 
 Secret de fonction
 
@@ -95,21 +98,25 @@ Indemnisation
 Art. 6 Les membres de la SCES sont indemnisés conformément à l'arrêté
 concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
-décembre 19723).
+décembre 19724).
 
 CHAPITRE 2
 Evaluation des projets culturels
 Dépôt des projets
 
-Art. 7 Les requérants doivent déposer leur projet, accompagné d’un dossier
-complet, auprès du service des affaires culturelles, dans les délais fixés par ce
-dernier.
+Art. 75) Les requérants doivent déposer leur projet, accompagné d’un dossier
+complet, auprès du service de la culture, dans les délais fixés par ce dernier.
 
 Préparation des
 dossiers
 
-Art. 8 1Le service des affaires culturelles prépare les dossiers et les transmet
-à la SCES.
+Art. 86)
+SCES.
+
+1
+
+Le service de la culture prépare les dossiers et les transmet à la
+
 2
 
 Il peut demander des informations complémentaires aux requérants avant la
@@ -123,7 +130,6 @@ aux articles 10 et 11 du présent règlement.
 
 Elle fait des propositions à la CCC, dans les limites budgétaires qui lui sont
 fixées.
-
 Conditions de
 base
 
@@ -141,18 +147,23 @@ Art. 11 1En plus des conditions de base, chaque requête est évaluée selon
 les critères suivants:
 a) originalité et prise de risques;
 b) niveau de professionnalisme des requérants ou des bénéficiaires;
-c) rayonnement du projet à l‘intérieur et à l’extérieur du canton, au niveau du
-public et des médias;
-d) capacité à attirer un public et des médias extra-neuchâtelois;
-2)
+
 3)
+4)
+5)
+6)
 
 2
 
 RSN 152.130
 RSN 152.72
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 48) avec effet immédiat
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 48) avec effet immédiat
 
 451.07
+c) rayonnement du projet à l‘intérieur et à l’extérieur du canton, au niveau du
+public et des médias;
+d) capacité à attirer un public et des médias extra-neuchâtelois;
 e) solidité et réalisme des aspects financiers du projet;
 f) capacité à trouver des financements extérieurs et nécessité d’un soutien de
 l’Etat;
@@ -163,9 +174,9 @@ i) possibilités de diffusion (tournées, participation à un festival, etc.);
 j) déclinaison du projet sur la période du partenariat (3 ans en principe);
 k) perspectives de développement à moyen et à long terme;
 l) rôle éducatif et social du projet, notamment auprès des jeunes.
-2
-
 La SCES peut également tenir compte d’autres critères.
+
+2
 
 Devoir
 d’information
@@ -178,18 +189,18 @@ conditionnel
 
 Art. 13 1Un partenariat avec l’Etat peut être soumis à des conditions
 particulières.
-2
-
 En cas de non-respect de ces conditions, le soutien de l’Etat peut être en tout
 ou partie retiré.
-3
+2
 
 L’Etat peut également demander la rétrocession des montants déjà versés.
 
-4
+3
 
 Il en va de même lorsqu’une des conditions fixées à l’article 11 vient à faire
 défaut.
+4
+
 Entrée en vigueur
 
 Art. 14
