@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2012-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20120314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20120314-fr-pdf-a.pdf"
+version: "2013-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Acceptée le 19 octobre 19532 et amendée le 20 mai 1987
 Amendements approuvés par l’Assemblée fédérale le 29 septembre 19883
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 14 mars 2012)
+(Etat le 21 novembre 2013)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -46,7 +46,7 @@ tant qu’être humain,
 RO 1989 2488; FF 1988 I 1425
 1
 Anciennement «Constitution du Comité intergouvernemental pour les migrations
-européenes».
+européennes».
 2
 RO 1972 171
 3
@@ -56,7 +56,7 @@ RO 1989 2487
 
 0.142.01
 
-Industrie
+Migration
 
 que le mouvement des migrants devrait, dans la mesure du possible, être effectué par
 les services de transport réguliers, étant entendu qu’il est nécessaire en certaines
@@ -132,38 +132,50 @@ Les Etats qui, étant membres de l’Organisation, ont accepté la présente
 Constitution suivant l’art. 34 ou auxquels s’appliquent les dispositions de
 l’art. 35;
 
-b)
-
-les autres Etats qui ont fourni la preuve de l’intérêt qu’ils portent au principe
+b)4 les autres Etats qui ont fourni la preuve de l’intérêt qu’ils portent au principe
 de la libre circulation des personnes et qui s’engagent au moins à apporter
 aux dépenses d’administration de l’Organisation une contribution financière
 dont le taux sera convenu entre le Conseil et l’Etat intéressé, sous réserve
-d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution.
-
+d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution, conformément à leurs règles constitutionnelles respectives.
 Art. 3
 Tout Etat membre peut notifier son retrait de l’Organisation avec effet à la fin de
 l’exercice annuel. Cette notification doit être donnée par écrit et parvenir au Directeur général de l’Organisation quatre mois au moins avant la fin de l’exercice. Les
 obligations financières vis-à-vis de l’Organisation d’un Etat membre qui aurait
 notifié son retrait s’appliqueront à la totalité de l’exercice au cours duquel la notification aura été donnée.
 Art. 4
-1. Si un Etat membre ne remplit pas es obligations financières à l’égard de
-l’Organisation pendant deux exercices financiers consécutifs, le Conseil peut, par
-une décision prise à la majorité des deux tiers, suspendre le droit de vote et tout ou
-partie des services dont cet Etat membre bénéficie. Le Conseil a l’autorité de rétablir
-ce droit de vote et ces services par une décision prise à la majorité simple.
-2. Tout Etat membre peut être suspendu de la qualité de membre par une décision
-du Conseil prise à la majorité des deux tiers s’il contrevient de manière persistante
-aux principes de la présente Constitution. Le Conseil a l’autorité de restaurer cette
-qualité de membre par une décision prise à la majorité simple.
+1.5 Un Etat membre en retard dans le paiement de ses obligations financières à
+l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est
+égal ou supérieur à la somme des contributions dues par lui pour les deux années
+4
+
+5
+
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
 3
 
 0.142.01
 
-Industrie
+Migration
+
+écoulées. Toutefois, la perte du droit de vote devient effective une année après que
+le Conseil a été informé du non-respect, par l’Etat membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant
+qu’à ce moment-là l’Etat membre en question soit encore redevable d’arriérés dans
+la mesure visée. Néanmoins, le Conseil peut, par un vote à la majorité simple, maintenir ou rétablir le droit de vote de cet Etat membre s’il apparaît que le manquement
+est dû à des circonstances indépendantes de sa volonté.
+2. Tout Etat membre peut être suspendu de la qualité de membre par une décision
+du Conseil prise à la majorité des deux tiers s’il contrevient de manière persistante
+aux principes de la présente Constitution. Le Conseil a l’autorité de restaurer cette
+qualité de membre par une décision prise à la majorité simple.
 
 Chapitre III
 Organes
-Art. 5
+Art. 56
 Les organes de l’Organisation sont:
 a)
 
@@ -171,28 +183,41 @@ le Conseil;
 
 b)
 
-le Comité exécutif;
-
-c)
-
 l’Administration.
 
-Chapitre IV:
+Chapitre IV
 Conseil
 Art. 6
 Les fonctions du Conseil, outre celles indiquées dans d’autres dispositions de la
 présente Constitution, consistent à:
-a)
-
-arrêter la politique de l’Organisation;
-
-b)
-
-étudier les rapports, approuver et diriger la gestion du Comité exécutif;
-
+a)7 arrêter, examiner et revoir la politique, les programmes et les activités de
+l’Organisation;
+b)8 étudier les rapports, approuver et diriger la gestion de tout organe subsidiaire;
 c)
 
+6
+
+7
+
+8
+
+4
+
 étudier les rapports, approuver et diriger la gestion du Directeur général;
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+Constitution de l’Organisation internationale pour les migrations
+
+0.142.01
 
 d)
 
@@ -212,138 +237,61 @@ Le Conseil peut, à leur demande, admettre des Etats non membres et des organisa
 migration, de réfugiés ou de ressources humaines en qualité d’observateurs à ses
 réunions, dans les conditions qui peuvent être prescrites par son règlement. De tels
 observateurs n’auront pas le droit de vote.
-
-4
-
-Constitution de l’Organisation internationale pour les migrations
-
-0.142.01
-
 Art. 9
 1. Le Conseil se réunit en session ordinaire une fois par an.
-2. Le Conseil se réunit en session extraordinaire sur la demande:
+2.9 Le Conseil se réunit en session extraordinaire sur la demande:
 a)
 
 du tiers de ses membres;
 
 b)
 
-du Comité exécutif;
-
-c)
-
 du Directeur général ou du Président du Conseil, en cas d’urgence.
 
 3. Au début de chaque session ordinaire, le Conseil élit un Président et les autres
 membres du bureau dont le mandat est d’une année.
-Art. 10
-Le Conseil peut créer tout sous-comité nécessaire à l’accomplissement de ses fonctions.
+Art. 1010
+Le Conseil peut créer tout organe subsidiaire nécessaire à l’accomplissement de ses
+fonctions.
 Art. 11
 Le Conseil adopte son propre règlement.
 
-Chapitre V
-Comité exécutif
-Art. 12
-Les fonctions du Comité exécutif consistent à:
-a)
+9
 
-examiner et revoir la politique, les programmes et les activités de l’Organisation, les rapports annuels du Directeur général et tous rapports spéciaux;
+10
 
-b)
-
-examiner toutes les questions financières ou budgétaires qui relèvent de la
-compétence du Conseil;
-
-c)
-
-considérer toute affaire qui lui est soumise spécialement par le Conseil, y
-compris la révision du budget, et prendre à ce sujet les mesures qui paraîtraient nécessaires;
-
-d)
-
-conseiller le Directeur général sur toute affaire que celui-ci pourrait lui soumettre;
-
-e)
-
-prendre, entre les sessions du Conseil, toute décision urgente sur des questions relevant de la compétence du Conseil, décisions qui seront soumises à
-l’approbation de ce dernier lors de sa session suivante;
-
-f)
-
-présenter au Conseil ou au Directeur général, de sa propre initiative, des avis
-ou des propositions;
-
-g)
-
-transmettre au Conseil des rapports et, le cas échéant, des recommandations
-sur les affaires traitées.
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
 
 5
 
 0.142.01
 
-Industrie
+Migration
 
-Art. 13
-1. Le Comité exécutif est composé des représentants de neuf Etats membres. Ce
-nombre peut être augmenté par une décision du Conseil prise à la majorité des deux
-tiers, étant entendu qu’il ne sera pas supérieur au tiers du nombre total des membres
-de l’Organisation.
-2. Ces Etats membres sont élus par le Conseil pour deux ans et sont rééligibles.
-3. Chaque membre du Comité exécutif désigne un représentant ainsi que les suppléants et conseillers qu’il juge nécessaires.
-4. Chaque membre du Comité exécutif dispose d’une voix.
-Art. 14
-1. Le Comité exécutif se réunit au moins une fois par an. Il se réunira, selon les
-besoins, afin d’exercer ses fonctions, sur la demande:
-a)
-
-de son président;
-
-b)
-
-du Conseil;
-
-c)
-
-du Directeur général après consultation du président du Conseil;
-
-d)
-
-de la majorité de ses membres.
-
-2. Le Comité exécutif élit parmi ses membres un président et un vice-président dont
-le mandat est d’une année.
-Art. 15
-Le Comité exécutif peut, sous réserve d’un éventuel réexamen par le Conseil, créer
-tout sous-comité nécessaire à l’accomplissement de ses fonctions.
-Art. 16
-Le Comité exécutif adopte son propre règlement.
-
-Chapitre VI
+Chapitre V11
 Administration
-Art. 17
+Art. 12
 L’Administration comprend un Directeur général, un Directeur général adjoint ainsi
 que le personnel fixé par le Conseil.
-Art. 18
+Art. 13
 1. Le Directeur général et le Directeur général adjoint sont élus par le Conseil à la
-majorité des deux tiers et pourront être réélus. La durée de leur mandat sera normalement de cinq ans mais, dans des cas exceptionnels, pourra être inférieure si le
-Conseil en décide ainsi à la majorité des deux tiers. Ils remplissent leurs fonctions
-6
-
-Constitution de l’Organisation internationale pour les migrations
-
-0.142.01
-
-aux termes de contrats approuvés par le Conseil et signés, au nom de l’Organisation,
-par le Président du Conseil.
-2. Le Directeur général est responsable devant le Conseil et le Comité exécutif. Il
-administre et dirige les services de l’Organisation conformément à la présente Constitution, à la politique générale et aux décisions du Conseil et du Comité exécutif
-ainsi qu’aux règlements adoptés par eux. Il formule des propositions en vue des
-mesures à prendre par le Conseil.
-Art. 19
+majorité des deux tiers et pourront être réélus pour un second mandat. La durée de
+leur mandat sera normalement de cinq ans mais, dans des cas exceptionnels, pourra
+être inférieure si le Conseil en décide ainsi à la majorité des deux tiers. Ils remplissent leurs fonctions aux termes de contrats approuvés par le Conseil et signés, au
+nom de l’Organisation, par le Président du Conseil.
+2. Le Directeur général est responsable devant le Conseil. Il administre et dirige les
+services de l’Organisation conformément à la présente Constitution, à la politique
+générale et aux décisions du Conseil ainsi qu’aux règlements adoptés par eux. Il
+formule des propositions en vue des mesures à prendre par le Conseil.
+Art. 14
 Le Directeur général nomme le personnel de l’Administration conformément au
 statut du personnel adopté par le Conseil.
-Art. 20
+Art. 15
 1. Dans l’accomplissement de leurs devoirs, le Directeur général, le Directeur
 général adjoint et le personnel ne doivent ni solliciter ni accepter d’instructions
 d’aucun Etat ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir
@@ -355,46 +303,64 @@ qualités d’intégrité doivent être considérées comme des conditions primo
 sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants
 des Etats membres de l’Organisation, en tenant compte du principe d’une répartition
 géographique équitable.
-Art. 21
-Le Directeur général assiste, ou se fait représenter par le Directeur général adjoint ou
-un autre fonctionnaire désigné, à toutes les sessions du Conseil, du Comité exécutif
-et des sous-comités. Le Directeur général, ou son représentant désigné, peut prendre
-part aux débats, sans droit de vote.
-Art. 22
-Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice financier, le
-Directeur général présente au Conseil, par l’entremise du Comité exécutif, un rapport sur les travaux de l’Organisation, donnant un compte rendu complet de ses
-activités au cours de l’année écoulée.
 
-7
+11
+
+6
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+Constitution de l’Organisation internationale pour les migrations
 
 0.142.01
 
-Industrie
+Art. 16
+Le Directeur général assiste, ou se fait représenter par le Directeur général adjoint ou
+un autre fonctionnaire désigné, à toutes les sessions du Conseil, des organes subsidiaires. Le Directeur général, ou son représentant désigné, peut prendre part aux
+débats, sans droit de vote.
+Art. 17
+Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice financier, le
+Directeur général présente au Conseil un rapport sur les travaux de l’Organisation,
+donnant un compte rendu complet de ses activités au cours de l’année écoulée.
 
-Chapitre VII
+Chapitre VI12
 Siège
-Art. 23
+Art. 18
 1. L’Organisation a son siège à Genève. Le Conseil peut décider, par un vote à la
 majorité des deux tiers, de transférer le siège dans un autre lieu.
-2. Les réunions du Conseil et du Comité exécutif ont lieu à Genève, à moins que les
-deux tiers des membres du Conseil ou, respectivement, du Comité exécutif n’aient
-décidé de se réunir ailleurs.
+2. Les réunions du Conseil ont lieu à Genève, à moins que les deux tiers des membres du Conseil n’aient décidé de se réunir ailleurs.
 
-Chapitre VIII
+Chapitre VII13
 Finances
-Art. 24
-Le Directeur général soumet au Conseil, par l’entremise du Comité exécutif, un
-budget annuel comprenant les dépenses d’administration et d’opérations et les
-recettes prévues, des prévisions supplémentaires en cas de besoin et les comptes
-annuels ou spéciaux de l’organisation.
-Art. 25
+Art. 19
+Le Directeur général soumet au Conseil un budget annuel comprenant les dépenses
+d’administration et d’opérations et les recettes prévues, des prévisions supplémentaires en cas de besoin et les comptes annuels ou spéciaux de l’organisation.
+Art. 20
 1. Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
 a)
+
+12
+
+13
 
 en ce qui concerne la partie administrative du budget, par des contributions
 en espèces des Etats membres, qui seront dues au début de l’exercice financier auquel elles se rapportent et acquittées sans retard;
 
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+7
+
+0.142.01
 b)
+
+Migration
 
 en ce qui concerne la partie du budget relative aux opérations, par des
 contributions en espèces, en nature ou sous forme de services de Etats membres, d’autres Etats, d’organisations internationales, gouvernementales ou
@@ -410,16 +376,10 @@ l’Organisation des termes et conditions d’emploi de ses contributions en con
 avec les objectifs et les fonctions de l’Organisation.
 4. a)
 
-8
-
 Les dépenses d’administration au siège et toutes les autres dépenses administratives, sauf celles effectuées en vue des fonctions mentionnées à l’al.
 1c) et d) de l’art. 1, seront imputées sur la partie administrative du budget;
 
-Constitution de l’Organisation internationale pour les migrations
-
 b)
-
-0.142.01
 
 Les dépenses d’opérations ainsi que les dépenses administratives effectuées
 en vue des fonctions mentionnées à l’al. 1c) et d) de l’art. 1 seront imputées
@@ -427,83 +387,88 @@ sur la partie du budget relative aux opérations.
 
 5. Le Conseil veillera à ce que la gestion administrative soit assurée d’une manière
 efficace et économique.
-Art. 26
+Art. 21
 Un règlement financier est établi par le Conseil.
 
-Chapitre IX
+Chapitre VIII14
 Statut juridique
-Art. 27
+Art. 22
 L’Organisation possède la personnalité juridique. Elle jouit de la capacité juridique
 nécessaire pour exercer ses fonctions et atteindre ses objectifs, et en particulier de la
 capacité, selon les lois de l’Etat: a) de contracter; b) d’acquérir des biens meubles et
 immeubles et d’en disposer; c) de recevoir et de dépenser des fonds publics et privés; d) d’ester en justice.
-Art. 28
+Art. 23
 1. L’Organisation jouira des privilèges et immunités qui sont nécessaires pour
 exercer ses fonctions et atteindre ses objectifs.
+14
+
+8
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+Constitution de l’Organisation internationale pour les migrations
+
+0.142.01
+
 2. Les représentants des Etats membres, le Directeur général, le Directeur général
 adjoint et le personnel de l’Administration jouiront également des privilèges et
 immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.
 3. Ces privilèges et immunités seront définis dans des accords entre l’Organisation
 et les Etats concernés ou par d’autres mesures prises par ces Etats.
 
-Chapitre X
+Chapitre IX15
 Dispositions diverses
-Art. 29
+Art. 24
 1. A moins qu’il n’en soit disposé autrement dans la présente Constitution ou dans
-les règlements établis par le Conseil ou le Comité exécutif, toutes les décisions du
-Conseil du Comité exécutif et de tous les sous-comités sont prises à la majorité
-simple.
+les règlements établis par le Conseil, toutes les décisions de tous les organes
+subsidiaires sont prises à la majorité simple.
+2. Les majorités prévues par les dispositions de la présente Constitution ou des
+règlements établis par le Conseil s’entendent des membres présents et votants.
+3. Un note n’est valable que si la majorité des membres du Conseil ou de l’organe
+subsidiaire intéressé est présente.
+Art. 25
+1. Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des Etats membres trois mois au
+moins avant qu’ils soient examinés par le Conseil.
+2. Les amendements entraînant des changements fondamentaux dans la Constitution
+de l’Organisation ou de nouvelles obligations pour les Etats membres entreront en
+vigueur lorsqu’ils auront été adoptés par les deux tiers des membres du Conseil et
+acceptés par les deux tiers des Etats membres, conformément à leurs règles constitutionnelles respectives. Le Conseil décidera, par un vote à la majorité des deux tiers,
+si un amendement entraîne un changement fondamental dans la Constitution. Les
+autres amendements entreront en vigueur lorsqu’ils auront été adoptés par une
+décision du Conseil prise à la majorité des deux tiers.
+Art. 26
+Tout différend concernant l’interprétation ou l’application de la présente Constitution qui n’aura pas été réglé par voie de négociation ou par une décision du Conseil
+prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice
+conformément au Statut de ladite Cour, à moins que les Etats membres intéressés ne
+conviennent d’un autre mode de règlement dans un délai raisonnable.
+15
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013 et en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
 
 9
 
 0.142.01
 
-Industrie
+Migration
 
-2. Les majorités prévues par les dispositions de la présente Constitution ou des
-règlements établis par le Conseil ou le Comité exécutif s’entendent des membres
-présents et votants.
-3. Un note n’est valable que si la majorité des membres du Conseil, du Comité
-exécutif ou du sous-comité intéressé est présente.
-Art. 30
-1. Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des Etats membres trois mois au
-moins avant qu’ils soient examinés par le Conseil.
-2. Les amendements entreront en vigueur lorsqu’ils auront été adoptés par les deux
-tiers des membres du Conseil et acceptés par les deux tiers des Etats membres,
-conformément à leurs règles constitutionnelles respectives, étant entendu, toutefois,
-que les amendements entraînant de nouvelles obligations pour les membres
-n’entreront en vigueur pour un membre déterminé que lorsque ce membre aura
-accepté de tels amendements.
-Art. 31
-Tout différend concernant l’interprétation ou l’application de la présente Constitution qui n’aura pas été réglé par voie de négociation ou par une décision du Conseil
-prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice
-conformément au Statut de ladite Cour, à moins que les Etats membres intéressés ne
-conviennent d’un autre mode de règlement dans un délai raisonnable.
-Art. 32
+Art. 27
 Sous réserve de l’approbation des deux tiers des membres du Conseil, l’Organisation
 peut reprendre de toute autre organisation ou institution internationale dont les
 objectifs ressortissent au domaine de l’Organisation, les activités, ressources et
 obligations qui pourraient être fixées par un accord international ou un arrangement
 convenu entre les autorités compétentes des organisations respectives.
-Art. 33
+Art. 28
 Le Conseil peut, par une décision prise à la majorité des trois quarts de ses membres,
 prononcer la dissolution de l’Organisation.
-Art. 344
+Art. 2916
 Le présent Acte constitutif entrera en vigueur, pour les gouvernements membres du
 Comité intergouvernemental pour les migrations européennes qui l’auront accepté,
 conformément à leurs règles constitutionnelles respectives, le jour de la première
 réunion dudit Comité après que:
-4
-
-10
-
-Les art. 34 et 35 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
-30 novembre 1954.
-
-Constitution de l’Organisation internationale pour les migrations
-
-0.142.01
-
 a)
 
 les deux tiers au moins des membres du Comité et
@@ -514,29 +479,32 @@ un nombre de membres versant au moins 75 % des contributions à la partie
 administrative du budget,
 
 auront notifié au Directeur leur acceptation dudit Acte.
-Art. 355
+Art. 3017
 Les gouvernements membres du Comité intergouvernemental pour les migrations
 européennes qui, à la date d’entrée en vigueur du présent Acte constitutif, n’auront
 pas notifié au Directeur leur acceptation dudit Acte, peuvent rester membres du
 Comité pendant une année à partir de cette date, s’ils apportent une contribution aux
 dépenses d’administration du Comité conformément aux termes de l’al. 2 de
 l’art. 25; ils conservent pendant cette période le droit d’accepter l’Acte constitutif.
-Art. 36
+Art. 31
 Les textes français, anglais et espagnol de la présente Constitution sont considérés
 comme également authentiques.
 
-5
+16
+17
 
-Les art. 34 et 35 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
+10
+
+Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
 30 novembre 1954.
-
-11
+Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
+30 novembre 1954.
 
 0.142.01
 
-Industrie
+Constitution de l’Organisation internationale pour les migrations
 
-Champ d’application de la constitution le 14 mars 20126
+Champ d’application de la constitution le 14 mars 201218
 Etats parties
 
 Acceptation
@@ -623,9 +591,7 @@ Danemark
 23 novembre
 26 février
 
-6
-
-12
+18
 
 Entrée en vigueur
 
@@ -756,7 +722,11 @@ RO 1991 722 et 2012 1653.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Constitution de l’Organisation internationale pour les migrations
+11
+
+0.142.01
+
+Migration
 
 Etats parties
 
@@ -856,7 +826,7 @@ Maurice
 23 novembre
 8 juin
 
-0.142.01
+12
 
 Entrée en vigueur
 
@@ -1000,11 +970,8 @@ Entrée en vigueur
 2003
 1998
 2006
-13
 
-0.142.01
-
-Industrie
+Constitution de l’Organisation internationale pour les migrations
 
 Etats parties
 
@@ -1104,7 +1071,7 @@ Thaïlande
 5 décembre
 28 mai
 
-14
+0.142.01
 
 Entrée en vigueur
 
@@ -1248,8 +1215,11 @@ Entrée en vigueur
 1998
 2011
 1986
+13
 
-Constitution de l’Organisation internationale pour les migrations
+0.142.01
+
+Migration
 
 Etats parties
 
@@ -1283,7 +1253,7 @@ Zimbabwe
 27 mai
 2 décembre
 
-0.142.01
+14
 
 Entrée en vigueur
 
@@ -1328,11 +1298,3 @@ Entrée en vigueur
 1999
 1992
 2002
-
-15
-
-0.142.01
-
-16
-
-Industrie
