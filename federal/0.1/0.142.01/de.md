@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2012-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20120314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20120314-de-pdf-a.pdf"
+version: "2013-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Angenommen am 19. Oktober 19533 und geändert am 20. Mai 1987
 angenommen von der Schweiz am 2. Dezember 1988 und
 in Kraft getreten am 14. November 1989
 
-(Stand am 14. März 2012)
+(Stand am 21. November 2013)
 
 Präambel
 Die hohen Vertragsparteien,
@@ -59,7 +59,7 @@ AS 1989 2487
 
 0.142.01
 
-Industrie und Gewerbe
+Migration
 
 dass bei der Zusammenarbeit und anderen internationalen Aktivitäten zugunsten der
 Migration die Bedürfnisse der Entwicklungsländer berücksichtigt werden sollten,
@@ -101,7 +101,7 @@ Beratungsdienste für Auswanderungsfragen zur Verfügung zu stellen sowie
 sonstige Hilfe zu leisten, die mit den Zielen der Organisation in Einklang
 steht;
 
-Internationale Organisation für Migrationen
+Internationale Organisation für Migrationen. Satzung
 
 0.142.01
 
@@ -134,13 +134,23 @@ a)
 
 die Staaten, die Mitglieder der Organisation sind und diese Satzung nach Artikel 34 angenommen haben oder auf die Artikel 35 Anwendung findet;
 
-b)
-
-andere Staaten, die ihr Interesse am Grundsatz der Freizügigkeit bewiesen
+b)5 andere Staaten, die ihr Interesse am Grundsatz der Freizügigkeit bewiesen
 haben und sich zumindest verpflichten, zu den Verwaltungsausgaben der
 Organisation einen finanziellen Beitrag zu leisten, dessen Satz zwischen
 dem Rat und dem betreffenden Staat vereinbart wird; hierzu ist ein mit
-Zweidrittelmehrheit gefasster Beschluss des Rates und die vorherige Annahme dieser Satzung durch den betreffenden Staat erforderlich.
+Zweidrittelmehrheit gefasster Beschluss des Rates und die vorherige Annahme dieser Satzung durch den betreffenden Staat gemäss seinen verfassungsrechtlichen Verfahren erforderlich.
+
+5
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+3
+
+0.142.01
+
+Migration
 
 Art. 3
 Jeder Mitgliedstaat kann seinen Austritt aus der Organisation mit Wirkung auf das
@@ -148,55 +158,58 @@ Ende eines Haushaltsjahrs notifizieren. Die Notifikation muss schriftlich erfolg
 und dem Generaldirektor der Organisation spätestens vier Monate vor Ende des
 Haushaltsjahrs zugehen. Ein Mitgliedstaat, der seinen Austritt notifiziert hat, muss
 seine finanziellen Verpflichtungen gegenüber der Organisation für das volle Haushaltsjahr erfüllen, in dem die Notifikation erfolgt.
-
-3
-
-0.142.01
-
-Industrie und Gewerbe
-
 Art. 4
-1. Kommt ein Mitgliedstaat während zwei aufeinanderfolgenden Rechnungsjahren
-seinen finanziellen Verpflichtungen gegenüber der Organisation nicht nach, so kann
-der Rat durch einen mit Zweidrittelmehrheit gefassten Beschluss die Stimmrechte
-und – ganz oder teilweise – die Dienste, auf die dieser Mitgliedstaat Anspruch hat,
-aussetzen. Der Rat ist befugt, solche Stimmrechte und Dienste durch einen mit
-einfacher Mehrheit gefassten Beschluss wiederherzustellen.
+1.6 Ein Mitgliedstaat, der mit der Zahlung seiner finanziellen Verpflichtungen
+gegenüber der Organisation im Rückstand ist, hat kein Stimmrecht, wenn der Rückstand die Höhe seiner für die beiden vorangegangenen Jahre geschuldeten Beiträge
+erreicht oder überschreitet. Der Verlust des Stimmrechts wird jedoch ein Jahr nach
+der Information des Rates über die Nichteinhaltung der finanziellen Verpflichtungen
+des betreffenden Mitgliedstaats in einer Höhe, die den Verlust des Stimmrechts zur
+Folge hat, wirksam, sofern der entsprechende Mitgliedstaat zu diesem Zeitpunkt
+immer noch einen Rückstand in der entsprechenden Höhe aufweist. Der Rat kann
+das Stimmrecht dieses Mitgliedstaats jedoch durch einen mit einfacher Mehrheit
+gefassten Beschluss aufrechterhalten oder wiederherstellen, wenn er davon überzeugt ist, dass der Zahlungsverzug auf Umstände zurückzuführen ist, auf die das
+Mitglied keinen Einfluss hat.
 2. Ein Mitgliedstaat, der den Grundsätzen dieser Satzung dauernd zuwiderhandelt,
 kann durch einen mit Zweidrittelmehrheit gefassten Beschluss des Rates vorübergehend von der Mitgliedschaft ausgeschlossen werden. Der Rat ist befugt, die Mitgliedschaft durch einen mit einfacher Mehrheit gefassten Beschluss wiederherzustellen.
 
 Kapitel III
 Organe
-Art. 5
+Art. 57
 Die Organe der Organisation sind:
+
+6
+
+7
+
+4
+
 a)
 
 der Rat;
 
 b)
 
-der Exekutivausschuss;
-
-c)
-
 die Verwaltung.
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+Internationale Organisation für Migrationen. Satzung
+
+0.142.01
 
 Kapitel IV
 Rat
 Art. 6
 Neben den in anderen Bestimmungen dieser Satzung bezeichneten Aufgaben hat der
 Rat die Aufgabe:
-
-4
-
-a)
-
-die Politik der Organisation festzulegen;
-
-b)
-
-die Berichte des Exekutivausschusses zu prüfen und seine Tätigkeit zu genehmigen und zu leiten;
-
+a)8 die Politik, die Programme und die Tätigkeiten der Organisation festzulegen,
+zu prüfen und zu überprüfen;
+b)9 die Berichte aller Nebenorgane zu prüfen und deren Tätigkeit zu genehmigen und zu leiten;
 c)
 
 die Berichte des Generaldirektors zu prüfen und seine Geschäftsführung zu
@@ -211,10 +224,6 @@ e)
 
 alle sonstigen geeigneten Massnahmen zur Verwirklichung der Ziele der Organisation zu treffen.
 
-Internationale Organisation für Migrationen
-
-0.142.01
-
 Art. 7
 1. Der Rat setzt sich aus Vertretern der Mitgliedstaaten zusammen.
 2. Jeder Mitgliedstaat bezeichnet einen Vertreter und die von ihm für notwendig
@@ -225,8 +234,31 @@ Der Rat kann Nichtmitgliedstaaten und staatliche oder nichtstaatliche internatio
 Organisationen, die sich mit Auswanderungs- oder Flüchtlingsfragen oder mit
 Fragen des Arbeitskräftepotentials befassen, auf ihren Antrag als Beobachter zu
 seinen Sitzungen unter Bedingungen zulassen, die er in seinem Reglement vorschreibt. Diese Beobachter haben kein Stimmrecht.
-Art. 9
+Art. 910
 1. Der Rat tritt einmal jährlich zu einer ordentlichen Tagung zusammen.
+
+8
+
+9
+
+10
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+5
+
+0.142.01
+
+Migration
+
 2. Der Rat tritt zu einer ausserordentlichen Tagung zusammen, wenn dies:
 a)
 
@@ -234,176 +266,95 @@ von einem Drittel seiner Mitglieder,
 
 b)
 
-vom Exekutivausschuss;
-
-c)
-
 in dringenden Fällen vom Generaldirektor oder vom Ratspräsidenten beantragt wird.
 
 3. Der Rat wählt zu Beginn jeder ordentlichen Tagung einen Präsidenten und die
 sonstigen Vorstandsmitglieder für jeweils ein Jahr.
-Art. 10
-Der Rat kann jeden zur Erfüllung seiner Aufgaben erforderlichen Unterausschuss
-schaffen.
+Art. 1011
+Der Rat kann jedes zur Erfüllung seiner Aufgaben erforderliche Nebenorgan schaffen.
 Art. 11
 Der Rat erlässt sein eigenes Reglement.
 
-Kapitel V
-Exekutivausschuss
+Kapitel V12
+Verwaltung
 Art. 12
-Der Exekutivausschuss hat die Aufgabe:
-a)
-
-die Politik, die Programme und Tätigkeiten der Organisation, die Jahresberichte des Generaldirektors und alle Sonderberichte zu prüfen und zu
-überprüfen;
-
-5
-
-0.142.01
-
-Industrie und Gewerbe
-
-b)
-
-sämtliche in die Zuständigkeit des Rates fallenden Finanz- und Budgetfragen
-zu prüfen;
-
-c)
-
-über alle Angelegenheiten einschliesslich der Revision des Budgets zu beraten, die ihm der Rat ausdrücklich vorlegt, und alle für erforderlich erachteten
-diesbezüglichen Massnahmen zu treffen;
-
-d)
-
-den Generaldirektor in allen Angelegenheiten zu beraten, die dieser ihm vorlegt;
-
-e)
-
-zwischen den Tagungen des Rates alle dringenden Beschlüsse über in die
-Zuständigkeit des Rates fallende Fragen zu fassen; diese Beschlüsse werden
-dem Rat auf seiner nächsten Tagung zur Genehmigung vorgelegt;
-
-f)
-
-dem Rat oder dem Generaldirektor von sich aus Gutachten oder Vorschläge
-vorzulegen;
-
-g)
-
-dem Rat Berichte und/oder Empfehlungen zu den behandelten Fragen zu
-übermitteln.
-
+Die Verwaltung besteht aus einem Generaldirektor, einem stellvertretenden Generaldirektor sowie aus dem vom Rat bestellten Personal.
 Art. 13
-1. Der Exekutivausschuss besteht aus den Vertretern von neun Mitgliedstaaten.
-Diese Zahl kann durch einen mit Zweidrittelmehrheit gefassten Beschluss des Rates
-erhöht werden, darf jedoch ein Drittel der Gesamtzahl der Mitglieder der Organisation nicht übersteigen.
-2. Diese Mitgliedstaaten werden vom Rat für jeweils zwei Jahre gewählt und sind
-wiederwählbar.
-3. Jedes Mitglied des Exekutivausschusses bezeichnet einen Vertreter und die von
-ihm erforderlich erachteten Stellvertreter und Berater.
-4. Jedes Mitglied des Exekutivausschusses verfügt über eine Stimme.
-Art. 14
-1. Der Exekutivausschuss tritt mindestens einmal jährlich zusammen. Nach Bedarf
-tritt er zur Wahrnehmung seiner Aufgaben zusammen, wenn dies:
-a)
+1. Der Generaldirektor und der stellvertretende Generaldirektor werden vom Rat
+mit Zweidrittelmehrheit gewählt; sie können für eine zweite Amtszeit wiedergewählt
+werden. Ihre Amtszeit beträgt in der Regel fünf Jahre, kann jedoch in Ausnahmefällen kürzer sein, wenn der Rat dies mit Zweidrittelmehrheit beschliesst. Sie sind
+aufgrund von Verträgen tätig, die vom Rat genehmigt und im Namen der Organisation vom Ratspräsidenten unterzeichnet werden.
+2. Der Generaldirektor ist dem Rat verantwortlich. Dem Generaldirektor obliegen
+die Verwaltungsarbeiten und die Geschäftsführung der Organisation gemäss dieser
+Satzung, der allgemeinen Politik und aufgrund der Beschlüsse des Rates sowie der
+von ihnen erlassenen Reglementen. Der Generaldirektor stellt Anträge im Hinblick
+auf die vom Rat zu ergreifenden Massnahmen.
 
-von seinem Präsidenten;
+11
 
-b)
-
-vom Rat;
-
-c)
-
-vom Generaldirektor nach Konsultierung des Rastpräsidenten;
-
-d)
-
-von der Mehrheit seiner Mitglieder
-
-beantragt wird.
-2. Der Exekutivausschuss wählt aus seiner Mitte einen Präsidenten und einen Vizepräsidenten für jeweils ein Jahr.
+12
 
 6
 
-Internationale Organisation für Migrationen
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+Internationale Organisation für Migrationen. Satzung
 
 0.142.01
 
-Art. 15
-Der Exekutivausschuss kann vorbehaltlich einer Überprüfung durch den Rat alle zur
-ordnungsgemässen Wahrnehmung seiner Aufgaben erforderlichen Unterausschüsse
-einsetzen.
-Art. 16
-Der Exekutivausschuss erlässt sein eigenes Reglement.
-
-Kapitel VI
-Verwaltung
-Art. 17
-Die Verwaltung besteht aus einem Generaldirektor, einem stellvertretenden Generaldirektor sowie aus dem vom Rat bestellten Personal.
-Art. 18
-1. Der Generaldirektor und der stellvertretende Generaldirektor werden vom Rat
-mit Zweidrittelmehrheit gewählt; sie können wiedergewählt werden. Ihre Amtszeit
-beträgt in der Regel fünf Jahre, kann jedoch in Ausnahmefällen kürzer sein, wenn
-der Rat dies mit Zweidrittelmehrheit beschliesst. Sie sind aufgrund von Verträgen
-tätig, die vom Rat genehmigt und im Namen der Organisation vom Ratspräsidenten
-unterzeichnet werden.
-2. Der Generaldirektor ist dem Rat und dem Exekutivausschuss verantwortlich.
-Dem Generaldirektor obliegen die Verwaltungsarbeiten und die Geschäftsführung
-der Organisation gemäss dieser Satzung, der allgemeinen Politik und aufgrund der
-Beschlüsse des Rates und des Exekutivausschusses sowie der von ihnen erlassenen
-Reglementen. Der Generaldirektor stellt Anträge im Hinblick auf die vom Rat zu
-ergreifenden Massnahmen.
-Art. 19
+Art. 14
 Der Generaldirektor ernennt das Verwaltungspersonal gemäss dem vom Rat genehmigten Personalstatut.
-Art. 20
+Art. 15
 1. Bei der Erfüllung ihrer Aufgaben dürfen der Generaldirektor, der stellvertretende
 Generaldirektor und das Personal weder von einem Staat noch von einer sonstigen
 Stelle ausserhalb der Organisation Weisungen einholen oder annehmen. Sie müssen
 sich jeder Handlung enthalten, die mit ihrer Stellung als internationale Funktionäre
 unvereinbar ist.
+2. Jeder Mitgliedstaat verpflichtet sich, den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors, des stellvertretenden Generaldirektors sowie des Personals zu würdigen und jede Beeinflussung in der Ausübung
+ihrer Aufgabe zu unterlassen.
+3. Fähigkeiten, Kompetenz und Rechtschaffenheit gelten als wesentliche Voraussetzungen für die Anstellung und Beschäftigung des Personals; von besonderen Umständen abgesehen, muss dieses aus den Angehörigen der Mitgliedstaaten der Organisation rekrutiert werden, wobei der Grundsatz der gerechten geographischen
+Verteilung zu berücksichtigen ist.
+Art. 16
+Der Generaldirektor wohnt allen Tagungen des Rates und der Nebenorgane bei oder
+lässt sich durch den stellvertretenden Generaldirektor oder einen anderen durch ihn
+bezeichneten Funktionär vertreten. Der Generaldirektor oder sein Vertreter kann
+sich an der Aussprache beteiligen, hat jedoch kein Stimmrecht.
+Art. 17
+Auf der ersten ordentlichen Tagung des Rates nach Ablauf jedes Haushaltsjahres
+legt der Generaldirektor dem Rat einen Bericht über die gesamte Tätigkeit der
+Organisation im verflossenen Jahr vor.
+
+Kapitel VI13
+Sitz
+Art. 18
+1. Sitz der Organisation ist Genf. Der Rat kann mit Zweidrittelmehrheit beschliessen, den Sitz nach einem anderen Ort zu verlegen.
+
+13
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
 
 7
 
 0.142.01
 
-Industrie und Gewerbe
+Migration
 
-2. Jeder Mitgliedstaat verpflichtet sich, den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors, des stellvertretenden Generaldirektors sowie des Personals zu würdigen und jede Beeinflussung in der Ausübung
-ihrer Aufgabe zu unterlassen.
-3. Fähigkeiten, Kompetenz und Rechtschaffenheit gelten als wesentliche Voraussetzungen für die Anstellung und Beschäftigung des Personals; von besonderen Umständen abgesehen, muss dieses aus den Angehörigen der Mitgliedstaaten der Organisation rekrutiert werden, wobei der Grundsatz der gerechten geographischen
-Verteilung zu berücksichtigen ist.
-Art. 21
-Der Generaldirektor wohnt allen Tagungen des Rates, des Exekutivausschusses und
-der Unterausschüsse bei oder lässt sich durch den stellvertretenden Generaldirektor
-oder einen anderen durch ihn bezeichneten Funktionär vertreten. Der Generaldirektor oder sein Vertreter kann sich an der Aussprache beteiligen, hat jedoch kein
-Stimmrecht.
-Art. 22
-Auf der ersten ordentlichen Tagung des Rates nach Ablauf jedes Haushaltsjahres
-legt der Generaldirektor dem Rat durch den Exekutivausschuss einen Bericht über
-die gesamte Tätigkeit der Organisation im verflossenen Jahr vor.
+2. Die Sitzungen des Rates finden in Genf statt, sofern nicht zwei Drittel der
+Mitglieder des Rates beschliessen, an einem anderen Ort zusammenzutreten.
 
-Kapitel VII
-Sitz
-Art. 23
-1. Sitz der Organisation ist Genf. Der Rat kann mit Zweidrittelmehrheit beschliessen, den Sitz nach einem anderen Ort zu verlegen.
-2. Die Sitzungen des Rates und des Exekutivausschusses finden in Genf statt, sofern
-nicht zwei Drittel der Mitglieder des Rates bzw. des Exekutivausschusses beschliessen, an einem anderen Ort zusammenzutreten.
-
-Kapitel VIII
+Kapitel VII14
 Finanzen
-Art. 24
-Der Generaldirektor unterbreitet dem Rat durch den Exekutivausschuss ein Jahresbudget, in dem die Verwaltungs- und Betriebsausgaben und die voraussichtlichen
-Einnahmen der Organisation, zusätzliche Voranschläge für den Notfall sowie die
-Jahres- oder Sonderabrechnungen der Organisation aufgeführt sind.
-
-8
-
-Internationale Organisation für Migrationen
-
-0.142.01
-
-Art. 25
+Art. 19
+Der Generaldirektor unterbreitet dem Rat ein Jahresbudget, in dem die Verwaltungsund Betriebsausgaben und die voraussichtlichen Einnahmen der Organisation,
+zusätzliche Voranschläge für den Notfall sowie die Jahres- oder Sonderabrechnungen der Organisation aufgeführt sind.
+Art. 20
 1. Die zur Deckung der Ausgaben der Organisation erforderlichen Mittel werden
 aufgebracht:
 a)
@@ -437,63 +388,93 @@ alle Betriebsausgaben sowie die Verwaltungsausgaben, die der Wahrnehmung der in 
 dienen, gehen zu Lasten des Betriebsbudgets.
 
 5. Der Rat wacht über eine wirksame und sparsame Geschäftsführung.
-Art. 26
+14
+
+8
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+Internationale Organisation für Migrationen. Satzung
+
+0.142.01
+
+Art. 21
 Der Rat stellt ein Finanzreglement auf.
 
-Kapitel IX
+Kapitel VIII15
 Rechtsstellung
-Art. 27
+Art. 22
 Die Organisation besitzt Rechtspersönlichkeit. Sie verfügt über die zur Wahrnehmung ihrer Aufgaben und zur Verwirklichung ihrer Ziele erforderliche Rechtsfähigkeit; sie hat insbesondere die Fähigkeit, entsprechend dem Recht des betreffenden
 Staates a) Verträge zu schliessen, b) bewegliches und unbewegliches Vermögen zu
 erwerben und darüber zu verfügen, c) private und öffentliche Mittel einzunehmen
 und auszugeben, d) vor Gericht aufzutreten.
-
-9
-
-0.142.01
-
-Industrie und Gewerbe
-
-Art. 28
+Art. 23
 1. Die Organisation geniesst die zur Wahrnehmung ihrer Aufgaben und zur Verwirklichung ihrer Ziele erforderlichen Vorrechte und Immunitäten.
 2. Die Vertreter der Mitgliedstaaten, der Generaldirektor, der stellvertretende Generaldirektor und das Personal der Verwaltung geniessen ebenfalls die zur ungehinderten Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Organisation erforderlichen Vorrechte und Immunitäten.
 3. Diese Vorrechte und Immunitäten werden in Abkommen zwischen der Organisation und den beteiligten Staaten oder durch andere von diesen Staaten getroffene
 Massnahmen festgelegt.
 
-Kapitel X
+Kapitel IX16
 Verschiedene Bestimmungen
-Art. 29
-1. Soweit es in dieser Satzung oder in den Reglementen des Rates oder des Exekutivausschusses nicht anders bestimmt ist, werden alle Beschlüsse des Rates, des
-Exekutivausschusses und aller Unterausschüsse mit einfacher Mehrheit gefasst.
-2. Die Mehrheiten, die in dieser Satzung oder in den vom Rat oder vom Exekutivausschuss erlassenen Reglementen vorgesehen sind, beziehen sich auf die anwesenden und stimmenden Mitglieder.
-3. Eine Abstimmung ist nur gültig, wenn die Mehrheit der Mitglieder des Rates, des
-Exekutivausschusses oder des betreffenden Unterausschusses anwendend ist.
-Art. 30
+Art. 24
+1. Soweit es in dieser Satzung oder in den Reglementen des Rates nicht anders
+bestimmt ist, werden alle Beschlüsse des Rates und aller Nebenorgane mit einfacher
+Mehrheit gefasst.
+
+15
+
+16
+
+Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers
+genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737;
+BBl 2012 9161).
+
+9
+
+0.142.01
+
+Migration
+
+2. Die Mehrheiten, die in dieser Satzung oder in den vom Rat erlassenen
+Reglementen vorgesehen sind, beziehen sich auf die anwesenden und stimmenden
+Mitglieder.
+3. Eine Abstimmung ist nur gültig, wenn die Mehrheit der Mitglieder des Rates
+oder des betreffenden Nebenorgans anwendend ist.
+Art. 25
 1. Den Wortlaut von Änderungsvorschlägen zu dieser Satzung teilt der Generaldirektor den Regierungen der Mitgliedstaaten spätestens drei Monate vor ihrer
 Prüfung durch den Rat mit.
-2. Die Änderungen treten in Kraft, wenn sie von zwei Dritteln der Mitglieder des
-Rates beschlossen und von zwei Dritteln der Mitgliedstaaten gemäss ihren verfassungsrechtlichen Verfahren angenommen worden sind; jedoch treten Änderungen,
-die neue Verpflichtungen für Mitglieder mit sich bringen, für das betreffende Mitglied erst in Kraft, wenn sie von diesem Mitglied angenommen werden.
-Art. 31
+2. Änderungen, die zu einer wesentlichen Änderung der Satzung der Organisation
+führen oder neue Verpflichtungen für die Mitgliedstaaten mit sich bringen, treten in
+Kraft, wenn sie von zwei Dritteln der Mitglieder des Rates beschlossen und von
+zwei Dritteln der Mitgliedstaaten gemäss ihren verfassungsrechtlichen Verfahren
+angenommen worden sind. Der Rat entscheidet mit Zweidrittelmehrheit, ob eine
+Änderung zu einer wesentlichen Änderung der Satzung führt. Die übrigen Änderungen treten in Kraft, nachdem sie vom Rat mit Zweidrittelmehrheit angenommen
+worden sind.
+Art. 26
 Jede Meinungsverschiedenheit über die Auslegung oder Anwendung dieser Satzung,
 die nicht durch Verhandlungen oder durch einen mit Zweidrittelmehrheit gefassten
 Beschluss des Rates beigelegt wird, ist dem Internationalen Gerichtshof gemäss
 seinem Statut zu unterbreiten, sofern nicht die beteiligten Mitgliedstaaten innerhalb
 einer angemessenen Frist eine andere Art der Beilegung vereinbaren.
-
-10
-
-Internationale Organisation für Migrationen
-
-0.142.01
-
-Art. 32
+Art. 27
 Die Organisation kann, unter Vorbehalt der Genehmigung durch zwei Drittel der
 Mitglieder des Rates, von jeder andern Organisation oder internationalen Institution,
 deren Ziele und Tätigkeiten in ihren Zuständigkeitsbereich fallen, diejenigen Tätigkeiten, Einkünfte und Verpflichtungen übernehmen, die durch internationale Übereinkünfte oder durch beiderseitig annehmbare Vereinbarungen zwischen den zuständigen Stellen der betreffenden Organisationen bestimmt werden.
-Art. 33
+Art. 28
 Der Rat kann mit Dreiviertelmehrheit seiner Mitglieder die Auflösung der Organisationen beschliessen.
-Art. 345
+
+10
+
+Internationale Organisation für Migrationen. Satzung
+
+0.142.01
+
+Art. 2917
 Diese Satzung tritt für diejenigen Mitgliedsregierungen des Zwischenstaatlichen
 Komitees für Europäische Auswanderung, die sie gemäss ihren verfassungsrechtlichen Verfahren angenommen haben, am Tage der ersten Sitzung des obenerwähnten Komitees in Kraft, nachdem:
 a)
@@ -506,29 +487,29 @@ eine Mitgliederanzahl, die mindestens 75 Prozent an den administrativen
 Teil des Budgets leisten,
 
 dem Direktor die Genehmigung der Satzung notifiziert haben.
-Art. 356
+Art. 3018
 Die Mitgliedsregierungen des Zwischenstaatlichen Komitees für Europäische Auswanderung, die am Tage des Inkrafttretens dieser Satzung dem Direktor nicht deren
 Genehmigung notifiziert haben, können ein Jahr lang nach diesem Zeitpunkt Mitglieder des Komitees bleiben, sofern sie einen Beitrag an die Verwaltungskosten des
 Komitees im Sinne von Artikel 25 Absatz 2 leisten; während dieser Zeit behalten sie
 das Recht, die Satzung zu genehmigen.
-Art. 36
+Art. 31
 Der französische, englische und spanische Wortlaut dieser Satzung ist gleichermassen verbindlich.
 
-5
-6
+17
+18
 
-Die Artikel 34 und 35 wurden bei Inkrafttreten der Satzung am 30. November 1954
+Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954
 durchgeführt.
-Die Artikel 34 und 35 wurden bei Inkrafttreten der Satzung am 30. November 1954
+Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954
 durchgeführt.
 
 11
 
 0.142.01
 
-Industrie und Gewerbe
+Migration
 
-Geltungsbereich am 14. März 20127
+Geltungsbereich am 14. März 201219
 Vertragsstaaten
 
 Annahme
@@ -572,7 +553,6 @@ Frankreich
 Gabun
 Gambia
 Georgien
-Ghana
 
 4. Juni
 26. November
@@ -613,9 +593,8 @@ Ghana
 9. Juni
 7. Juni
 7. Juni
-29. November
 
-7
+19
 
 12
 
@@ -660,7 +639,6 @@ Inkrafttreten
 2005
 2001
 2001
-2005
 
 4. Juni
 26. November
@@ -701,7 +679,6 @@ Inkrafttreten
 9. Juni
 7. Juni
 7. Juni
-29. November
 
 2004
 1991
@@ -742,19 +719,19 @@ Inkrafttreten
 2005
 2001
 2001
-2005
 
 AS 1991 722 und 2012 1653. Eine aktualisierte Fassung des Geltungsbereiches findet
 sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.142.01
 
-Internationale Organisation für Migrationen
+Internationale Organisation für Migrationen. Satzung
 
 Vertragsstaaten
 
 Annahme
 
+Ghana
 Griechenland
 Guatemala
 Guinea
@@ -799,8 +776,8 @@ Mauretanien
 Mauritius
 Mexiko
 Mikronesien
-Moldau
 
+29. November
 8. Juli
 25. November
 7. Juni
@@ -845,10 +822,10 @@ Moldau
 8. Juni
 5. Juni
 5. Dezember
-13. Juni
 
 Inkrafttreten
 
+2005
 1954
 1986
 2000
@@ -893,8 +870,8 @@ Inkrafttreten
 2006
 2002
 2011
-2003
 
+29. November
 30. November
 25. November
 7. Juni
@@ -939,8 +916,8 @@ Inkrafttreten
 8. Juni
 5. Juni
 5. Dezember
-13. Juni
 
+2005
 1954
 1986
 2000
@@ -985,17 +962,17 @@ Inkrafttreten
 2006
 2002
 2011
-2003
 13
 
 0.142.01
 
-Industrie und Gewerbe
+Migration
 
 Vertragsstaaten
 
 Annahme
 
+Moldau
 Mongolei
 Montenegro
 Mosambik
@@ -1040,8 +1017,8 @@ Tansania
 Thailand
 Timor-Leste
 Togo
-Trinidad und Tobago
 
+13. Juni
 18. Juni
 28. November
 5. Dezember
@@ -1086,12 +1063,12 @@ Trinidad und Tobago
 28. Mai
 29. November
 29. November
-29. Juni
 
 14
 
 Inkrafttreten
 
+2003
 2008
 2006
 2011
@@ -1136,8 +1113,8 @@ Inkrafttreten
 1986
 2010
 2005
-2009
 
+13. Juni
 18. Juni
 28. November
 5. Dezember
@@ -1182,8 +1159,8 @@ Inkrafttreten
 28. Mai
 29. November
 29. November
-29. Juni
 
+2003
 2008
 2006
 2011
@@ -1228,16 +1205,16 @@ Inkrafttreten
 1986
 2010
 2005
-2009
 
 0.142.01
 
-Internationale Organisation für Migrationen
+Internationale Organisation für Migrationen. Satzung
 
 Vertragsstaaten
 
 Annahme
 
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1254,6 +1231,7 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+29. Juni
 5. Dezember
 28. November
 3. Juni
@@ -1272,6 +1250,7 @@ Zypern
 
 Inkrafttreten
 
+2009
 2011
 1995
 1999
@@ -1288,6 +1267,7 @@ Inkrafttreten
 2010
 1974
 
+29. Juni
 5. Dezember
 28. November
 3. Juni
@@ -1304,6 +1284,7 @@ Inkrafttreten
 29. November
 28. Mai
 
+2009
 2011
 1995
 1999
@@ -1326,4 +1307,4 @@ Inkrafttreten
 
 16
 
-Industrie und Gewerbe
+Migration

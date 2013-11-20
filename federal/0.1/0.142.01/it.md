@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2012-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20120314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20120314-it-pdf-a.pdf"
+version: "2013-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20131121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20131121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Accettata il 19 ottobre 19533 ed emendata il 20 maggio 1987
 Emendamenti approvati dall’Assemblea federale il 29 settembre 19884,
 accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
 
-(Stato 14 marzo 2012)
+(Stato 21 novembre 2013)
 
 Preambolo
 Le alte Parti contraenti,
@@ -42,6 +42,7 @@ che la migrazione può stimolare la creazione di nuove attività economiche nei 
 di accoglimento, e che esiste un rapporto tra la migrazione e le condizioni economiche, sociali e culturali dei Paesi in via di sviluppo,
 che occorrerebbe tener conto dei fabbisogni dei Paesi in via di sviluppo in materia di
 cooperazione e di altre attività internazionali inerenti alla migrazione,
+che occorre promuovere la cooperazione degli Stati e delle Organizzazione internazionali, governative e non governative, in materia di ricerca e di consultazione
 
 RU 1989 2488; FF 1988 I 1237
 1
@@ -50,17 +51,16 @@ Raccolta.
 2
 In origine «Costituzione del Comitato intergovernativo per le migrazioni europee».
 3
-RU 1972 172
+RU 1972 172.
 4
-RU 1989 2487
+RU 1989 2487.
 
 1
 
 0.142.01
 
-Industria
+Migrazione
 
-che occorre promuovere la cooperazione degli Stati e delle Organizzazione internazionali, governative e non governative, in materia di ricerca e di consultazione
 sulle questioni migratorie, non solo per quanto riguarda il processo migratorio, ma
 anche la situazione e le specifiche esigenze del migrante in quanto essere umano,
 che i movimenti dei migranti dovrebbero, per quanto possibile, essere effettuati con
@@ -104,13 +104,12 @@ Organizzazioni internazionali interessate, per le migrazioni di rientro volontar
 e)
 
 di offrire agli stati, nonché alle Organizzazioni internazionali, ed altre Organizzazioni, una istanza per scambi di vedute e di esperienze, nonché per la
-promozione della cooperazione e del coordinamento degli sforzi internazio-
+promozione della cooperazione e del coordinamento degli sforzi internazionali su questioni relative a migrazioni internazionali, compresi studi imperniati su tali questioni al fine di ricavare soluzioni a livello pratico.
 
-Organizzazione internazionale per le migrazioni
+Organizzazione internazionale per le migrazioni. Costituzione
 
 0.142.01
 
-nali su questioni relative a migrazioni internazionali, compresi studi imperniati su tali questioni al fine di ricavare soluzioni a livello pratico.
 2. L’Organizzazione, nell’adempimento delle sue funzioni, collabora strettamente
 con le Organizzazioni internazionali governative e non-governative interessate alle
 questioni di migrazione, di profughi e di risorse umane, per facilitare, tra l’altro, il
@@ -129,12 +128,10 @@ a)
 
 gli Stati che, in quanto membri dell’Organizzazione, hanno accettato la presente Costituzione, in base all’articolo 34, o cui si applica il disposto dell’articolo 35;
 
-b)
-
-gli altri Stati che hanno dato prova del loro interesse nei confronti del principio della libera circolazione delle persone e che si impegnano almeno a contribuire alle spese amministrative dell’Organizzazione con una partecipazione, il cui tasso sarà concordato tra il Consiglio e lo Stato interessato,
-subordinatamente ad una decisione del Consiglio adotta a maggioranza dei
-due terzi ed alle loro accettazione della presente Costituzione.
-
+b)5 gli altri Stati che hanno dato prova del loro interesse nei confronti del principio della libera circolazione delle persone e che si impegnano almeno a contribuire alle spese amministrative dell’Organizzazione con una partecipazione, la cui entità sarà concordata tra il Consiglio e lo Stato interessato,
+subordinatamente a una decisione del Consiglio adottata a maggioranza dei
+due terzi e alla loro accettazione della presente Costituzione, in conformità
+con le loro rispettive norme costituzionali.
 Art. 3
 Ogni Stato membro può notificare il proprio ritiro dall’Organizzazione con effetto a
 decorrere dalla fine dell’esercizio in corso. Detta notifica deve essere comunicata
@@ -143,19 +140,30 @@ mesi prima della fine dell’esercizio in corso. Gli obblighi finanziari nei con
 dell’Organizzazione, di uno Stato membro che abbia notificato il proprio ritiro, si
 applicheranno alla totalità dell’esercizio durante il quale la notifica è stata comunicata.
 Art. 4
-1. Se uno Stato membro non adempie ai suoi obblighi finanziari nei confronti
-dell’Organizzazione per due esercizi finanziari consecutivi, il Consiglio può, con
-decisione adotta a maggioranza dei due terzi, sospendere il diritto di voto, nonché i
-servizi di cui detto Stato membro beneficia, interamente o in parte. Il Consiglio ha
+1.6 Uno Stato membro in arretrato con il pagamento dei contributi finanziari a
+favore dell’Organizzazione perde il diritto di voto se l’ammontare degli arretrati è
+5
+6
+
+Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 
 3
 
 0.142.01
 
-Industria
+Migrazione
 
-facoltà di ripristinare tale diritto di voto e tali servizi con una decisione adotta a
-maggioranza semplice.
+uguale o superiore alla somma dei contributi dovuti nei due anni interi precedenti.
+La perdita del diritto di voto diventa tuttavia effettiva un anno dopo che il Consiglio
+è stato informato del mancato rispetto, da parte dello Stato membro interessato, dei
+suoi obblighi finanziari in misura tale da giustificare la perdita del diritto di voto,
+sempre che in quel momento lo Stato membro in questione sia ancora debitore dei
+contributi arretrati nella misura indicata. Nondimeno, il Consiglio può, con voto a
+maggioranza semplice, mantenere o ripristinare il diritto di voto dello Stato membro
+se emerge che la mancanza è dovuta a circostanze indipendenti dalla sua volontà.
 2. Ogni Stato membro può essere sospeso dalla sua qualità di membro per decisione
 del Consiglio, adotta a maggioranza die due terzi se detto Stato trasgredisce in
 maniera continua i principi della presente Costituzione. Il Consiglio ha facoltà di
@@ -163,7 +171,7 @@ ripristinare tale qualità di membro con decisione presa a maggioranza semplice.
 
 Capitolo III
 Organi
-Art. 5
+Art. 57
 Gli organi dell’Organizzazione sono:
 a)
 
@@ -171,23 +179,21 @@ il Consiglio;
 
 b)
 
-il Comitato esecutivo;
-
-c)
-
 l’Amministrazione.
 
 Capitolo IV
 Consiglio
 Art. 6
 Le funzioni del Consiglio, oltre a quelle indicate in altre norme della presente Costituzione, sono le seguenti:
-a)
+a)8 determinare, esaminare e rivedere la politica, i programmi e le attività
+dell’Organizzazione;
+b)9 esaminare i rapporti, approvare e dirigere la gestione di ciascun organo ausiliario;
 
-determinare la politica dell’Organizzazione;
+7
+8
+9
 
-b)
-
-esaminare i rapporti, approvare e dirigere la gestione del Comitato esecutivo;
+4
 
 c)
 
@@ -198,7 +204,18 @@ d)
 esaminare ed approvare il programma, il bilancio preventivo, le spese ed i
 conti dell’Organizzazione;
 
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+
+Organizzazione internazionale per le migrazioni. Costituzione
+
 e)
+
+0.142.01
 
 adottare ogni altro provvedimento per conseguire le finalità dell’Organizzazione.
 
@@ -207,13 +224,6 @@ Art. 7
 2. Ciascuno Stato membro un rappresentante nonché i supplenti ed i consiglieri che
 ritiene necessari.
 3. Ciascuno Stato membro dispone di un voto nel Consiglio.
-
-4
-
-Organizzazione internazionale per le migrazioni
-
-0.142.01
-
 Art. 8
 Il Consiglio può ammettere Stati non membri ed Organizzazioni internazionali
 governative o non-governative, che si occupano di migrazione, di profughi o di
@@ -221,131 +231,56 @@ risorse umane, come osservati alle proprie riunioni, a richiesta degli stessi, a
 avranno diritto di voto.
 Art. 9
 1. Il Consiglio si riunisce in sessione ordinaria una volta l’anno.
-2. Il Consiglio si riunisce in sessione straordinaria a richiesta:
+2.10 Il Consiglio si riunisce in sessione straordinaria a richiesta:
 a)
 
 del terzo dei suoi membri;
 
 b)
 
-del Comitato esecutivo;
-
-c)
-
 del Direttore generale o del Presidente del Consiglio, in casi urgenti.
 
 3. All’inizio di ogni sessione ordinaria, il Consiglio elegge un Presidente e gli altri
 membri dell’ufficio, il cui mandato è di un anno.
-Art. 10
-Il Consiglio può istituire ogni sotto-comitato necessario all’adempimento delle sue
-funzioni.
+Art. 1011
+Il Consiglio può istituire qualsiasi organo ausiliario necessario all’adempimento
+delle sue funzioni.
 Art. 11
 Il Consiglio adotta il proprio regolamento.
 
-Capitolo V
-Comitato esecutivo
-Art. 12
-Le funzioni del Comitato esecutivo sono le seguenti:
-a)
+10
+11
 
-esaminare e rivedere la politica, i programmi e le attività dell’Organizzazione, i rapporti annui del Direttore generale e d ogni altro rapporto speciale;
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 
-b)
-
-esaminare tutte le questioni finanziarie o di bilancio che sono di competenza
-del Consiglio;
-
-c)
-
-prendere in considerazione ogni questione specificamente presentata dal
-Consiglio, compresa la revisione del bilancio preventivo, ed adottare a tale
-proposito i provvedimenti che si rivelassero necessari;
-
-d)
-
-consigliare il Direttore generale su ogni questione da questi eventualmente
-sottoposta;
-
-e)
-
-prendere, negli intervalli tra le sessioni del Consiglio, ogni decisione urgente
-relativa a questioni che appartengono alla sfera di competenza del Consiglio,
 5
 
 0.142.01
 
-Industria
+Migrazione
 
-decisioni che saranno sottoposte all’approvazione di quest’ultimo nella sessione successiva;
-f)
-
-presentare al Consiglio o al Direttore generale, di sua iniziativa, pareri proposte;
-
-g)
-
-trasmettere al Consiglio dei rapporti e, se del caso, delle raccomandazioni
-riguardo alle questioni trattate.
-
-Art. 13
-1. Il Comitato esecutivo è composto dai rappresentanti di nove Stati membri. Detto
-numero può essere accresciuto per decisione del Consiglio adottata a maggioranza
-dei due terzi, a condizione che non superi il terzo del numero totale dei membri
-dell’Organizzazione.
-2. I predetti Stati membri sono eletti dal Consiglio per due anni e sono rieleggibili.
-3. Ciascun membro del Comitato esecutivo nomina un rappresentante nonché i
-supplenti ed i consiglieri che reputa necessari.
-4. Ciascun membro del Comitato esecutivo dispone di un voto.
-Art. 14
-1. Il Comitato esecutivo si riunisce almeno una volta l’anno. Esso si riunirà, a
-secondo delle necessità, per svolgere le sue funzioni, a richiesta:
-a)
-
-del suo presidente;
-
-b)
-
-del Consiglio;
-
-c)
-
-del Direttore generale dopo consultazione del presidente del Consiglio;
-
-d)
-
-della maggioranza dei suoi membri.
-
-2. Il Comitato esecutivo elegge tra i suoi membri un presidente e un vicepresidente
-il cui mandato è di un anno.
-Art. 15
-Il Comitato esecutivo può con riserva di un eventuale riesame da parte del Consiglio, istituire ogni sotto-comitato necessario all’adempimento delle sue funzioni.
-Art. 16
-Il Comitato esecutivo adotta il proprio regolamento.
-
-6
-
-Organizzazione internazionale per le migrazioni
-
-0.142.01
-
-Capitolo VI
+Capitolo V12
 Amministrazione
-Art. 17
+Art. 12
 L’Amministrazione comprende un Direttore generale, un Vicedirettore generale,
 nonché il personale stabilito dal Consiglio.
-Art. 18
-1. Il Direttore generale ed il Vicedirettore generale sono eletti dal Consiglio a maggioranza dei due terzi e potranno essere rieletti. La durata del loro mandato sarà di
-regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il consiglio così decida a maggioranza dei due terzi. Essi adempiono alle loro funzioni
-conformemente ai termini di contratti approvati dal Consiglio e firmati, a nome
-dell’Organizzazione, dal Presidente del Consiglio.
-2. Il Direttore generale è responsabile davanti al Consiglio ed al Comitato esecutivo.
-Egli amministra e gestisce i servizi dell’Organizzazione in osservanza della presente
-Costituzione, della politica generale e delle decisioni del Consiglio e del Comitato
-esecutivo, nonché dei regolamenti da essi adottati, e formula proposte in vista dei
-provvedimenti che il Consiglio deve adottare.
-Art. 19
+Art. 13
+1. Il direttore generale e il vicedirettore generale sono eletti dal Consiglio a maggioranza dei due terzi e potranno essere rieletti per un secondo mandato. La durata del
+loro mandato sarà di regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il Consiglio decida in tal senso a maggioranza dei due terzi. Essi
+adempiono alle loro funzioni ai termini di contratti approvati dal Consiglio e firmati,
+a nome dell’Organizzazione, dal Presidente del Consiglio.
+2. Il Direttore generale è responsabile davanti al Consiglio. Egli amministra e
+gestisce i servizi dell’Organizzazione in osservanza della presente Costituzione,
+della politica generale e delle decisioni del Consiglio, nonché dei regolamenti da essi
+adottati, e formula proposte in vista dei provvedimenti che il Consiglio deve
+adottare.
+Art. 14
 Il Direttore generale nomina il personale dell’Amministrazione in conformità con lo
 statuto del personale adotta dal Consiglio.
-Art. 20
+Art. 15
 1. Nell’adempimento dei loro doveri, il Direttore generale, il Vicedirettore generale
 ed il personale non debbono né sollecitare, né accettare istruzioni da alcuno Stato o
 autorità esterna all’Organizzazione. Essi debbono astenersi da ogni atto incompatibile con la loro posizione di funzionari internazionali.
@@ -356,59 +291,73 @@ come requisiti di base la capacità, la competenza e le doti di integrità; tran
 circostanze particolari, il personale deve essere reclutato tra i cittadini degli Stati
 membri dell’Organizzazione, tenendo conto del principio di una equa ripartizione
 geografica.
-Art. 21
+
+12
+
+6
+
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+
+Organizzazione internazionale per le migrazioni. Costituzione
+
+0.142.01
+
+Art. 16
 Il Direttore generale assiste, o si fa rappresentare dal Vicedirettore generale o altro
-funzionario incaricato a tutte le sessioni del Consiglio, del Comitato esecutivo e dei
+funzionario incaricato a tutte le sessioni del Consiglio e degli organi ausiliari. Il
+Direttore generale, o suo rappresentante incaricato, può partecipare ai dibattiti, senza
+diritto di voto.
+Art. 17
+Durante la sessione ordinaria del Consiglio successiva al termine di ogni esercizio
+finanziario, il Direttore generale presenta al Consiglio un rapporto sui lavori
+dell’Organizzazione, fornendo un resoconto completo delle sue attività durante
+l’anno trascorso.
+
+Capitolo VI13
+Sede
+Art. 18
+1. La sede dell’Organizzazione è a Ginevra. Il Consiglio può decidere, con una
+votazione a maggioranza dei due terzi, di trasferite la propria sede in altro luogo.
+2. Le riunioni del Consiglio si svolgono a Ginevra, a meno che due terzi dei membri
+del Consiglio, o rispettivamente del Consiglio esecutivo, non abbiano deciso di
+riunirsi altrove.
+
+Capitolo VII14
+Finanze
+Art. 19
+Il Direttore generale sottopone al Consiglio un bilancio preventivo annuo che
+comprende le spese amministrative e quelle relative alle sue attività, i prodotti
+previsti, le previsioni supplementari in caso di necessità, ed i conti annui o speciali
+dell’Organizzazione.
+Art. 20
+1. Le risorse necessarie per le spese dell’Organizzazione sono rappresentate:
+a)
+
+13
+14
+
+per quanto riguarda la parte amministrativa del bilancio preventivo, da contributi in numerario degli Stati membri, che saranno dovuti all’inizio del-
+
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 
 7
 
 0.142.01
 
-Industria
+Migrazione
 
-sotto-comitati. Il Direttore generale, o suo rappresentante incaricato, può partecipare
-ai dibattiti, senza diritto di voto.
-Art. 22
-Durante la sessione ordinaria del Consiglio successiva al termine di ogni esercizio
-finanziario, il Direttore generale presenta al Consiglio, per il tramite del Comitato
-esecutivo, un rapporto sui lavori dell’Organizzazione, fornendo un resoconto completo delle sue attività durante l’anno trascorso.
-
-Capitolo VII
-Sede
-Art. 23
-1. La sede dell’Organizzazione è a Ginevra. Il Consiglio può decidere, con una
-votazione a maggioranza dei due terzi, di trasferite la propria sede in altro luogo.
-2. Le riunioni del Consiglio e del Comitato esecutivo si svolgono a Ginevra, a meno
-che due terzi dei membri del Consiglio, o rispettivamente del Consiglio esecutivo,
-non abbiano deciso di riunirsi altrove.
-
-Capitolo VIII
-Finanze
-Art. 24
-Il Direttore generale sottopone al Consiglio, per il tramite del Comitato esecutivo, un
-bilancio preventivo annuo che comprende le spese amministrative e quelle relative
-alle sue attività, i prodotti previsti, le previsioni supplementari in caso di necessità,
-ed i conti annui o speciali dell’Organizzazione.
-Art. 25
-1. Le risorse necessarie per le spese dell’Organizzazione sono rappresentate:
-
-8
-
-a)
-
-per quanto riguarda la parte amministrativa del bilancio preventivo, da contributi in numerario degli Stati membri, che saranno dovuti all’inizio dell’esercizio finanziario cui si riferiscono e che dovranno essere versati senza
+l’esercizio finanziario cui si riferiscono e che dovranno essere versati senza
 ritardo;
-
 b)
 
 per quanto riguarda la parte del bilancio preventivo concernente le attività
 dell’Organizzazione, da contributi in numerario, in natura o sotto forma di
 servizi degli Stati membri, di altri Stati, di organizzazioni internazionali, governative o non-governative, di altri enti giuridici o persone private, i quali
 contributi saranno soldati non appena possibile e per intero anteriormente alla scadenza dell’esercizio finanziario cui si riferiscono.
-
-Organizzazione internazionale per le migrazioni
-
-0.142.01
 
 2. Ogni Stato membro deve versare, alla parte amministrativa del bilancio preventivo dell’Organizzazione, una quota il cui tasso sarà concordato tra il Consiglio e lo
 Stato membro interessato.
@@ -428,17 +377,29 @@ funzioni di cui al comma 1 c) e d) dell’articolo 1 saranno imputate sulla part
 
 5. Il Consiglio vigilerà affinché la gestione amministrativa sia assicurata in maniera
 efficace ed economica.
-Art. 26
+Art. 21
 Il Consiglio fissa un regolamento finanziario.
 
-Capitolo IX
+Capitolo VIII15
 Statuto giuridico
-Art. 27
+Art. 22
 L’Organizzazione ha personalità giuridica. Essa gode della capacità giuridica necessaria per esercitare le proprie funzioni e conseguire i suoi scopi, e segnatamente
 della capacità, secondo la legislazione dello Stato:
 a) di stipulare contratti; b) di acquistare beni mobili e d immobili e di disporne; c) di
 ricevere e di spendere fondi pubblici e privati; d) di adire in giudizio.
-Art. 28
+
+15
+
+8
+
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+
+Organizzazione internazionale per le migrazioni. Costituzione
+
+0.142.01
+
+Art. 23
 1. L’Organizzazione godrà dei privilegi ed immunità che sono necessari per svolgere le proprie funzioni e conseguire i suoi scopi.
 2. I rappresentanti degli Stati membri, il Direttore generale, il Vicedirettore generale
 ed il personale dell’Amministrazione godranno altresì dei privilegi e delle immunità
@@ -446,52 +407,52 @@ necessarie al libero esercizio delle loro funzioni inerenti all’Organizzazione
 3. Detti privilegi ed immunità saranno definiti in accordi tra l’Organizzazione e gli
 Stati interessati, o attraverso altri provvedimenti adottati da detti Stati.
 
-9
-
-0.142.01
-
-Industria
-
-Capitolo X
+Capitolo IX16
 Disposizioni varie
-Art. 29
+Art. 24
 1. A meno che ciò non sia diversamente disposto nella presente Costituzione o nei
-regolamenti stabiliti dal Consiglio o dal Comitato esecutivo, tutto le decisioni del
-Consiglio, del comitato esecutivo e di tutti sotto-comitati sono prese a maggioranza
-semplice.
+regolamenti stabiliti dal Consiglio, tutte le decisioni del Consiglio e di tutti gli
+organi ausiliari sono prese a maggioranza semplice.
 2. Le maggioranze previste dalle disposizioni della presente Costituzione o dai
-regolamenti stabiliti dal Consiglio o dal Comitato esecutivo si intendono dei membri
-presenti e votanti.
-3. Un voto è valido solamente se è presente la maggioranza dei membri del Consiglio, del Comitato esecutivo o del sotto-comitato interessato.
-Art. 30
+regolamenti stabiliti dal Consiglio si intendono dei membri presenti e votanti.
+3. Un voto è valido solamente se è presente la maggioranza dei membri del Consiglio o dell’organo ausiliario interessato.
+Art. 25
 1. I testi degli emendamenti proposti alla presente Costituzione saranno comunicati
 dal Direttore generale ai governi degli Stati membri almeno tre mesi prima di essere
 esaminati dal Consiglio.
-2. Gli emendamenti entreranno in vigore quando saranno stati approvati da due terzi
-dei membri del Consiglio ed accettati dai due terzi degli Stati membri, in conformità
-con le loro rispettive norme costituzionali, rimanendo peraltro inteso che gli emendamenti i quali comportano nuovi obblighi per i membri entreranno in vigore per un
-determinato membro solo se tale membro abbia accettato i predetti emendamenti.
-Art. 31
+2. Gli emendamenti che comportano cambiamenti fondamentali nella Costituzione
+dell’Organizzazione o nuovi obblighi per gli Stati membri entreranno in vigore
+quando saranno stati adottati dai due terzi dei membri del Consiglio e accettati dai
+due terzi degli Stati membri, in conformità con le loro rispettive norme costituzionali. Il Consiglio deciderà, con un voto a maggioranza dei due terzi, se un determinato
+emendamento comporta un cambiamento fondamentale nella Costituzione. Gli altri
+emendamenti entreranno in vigore quando saranno stati adottati con decisione del
+Consiglio a maggioranza dei due terzi
+Art. 26
 Ogni controversia la quale riguardi l’interpretazione o l’applicazione della presente
 Costituzione, la quale non sia stata regolata per via negoziale o da una decisione del
 Consiglio, presa a maggioranza dei due terzi, sarà deferita alla Corte Internazionale
 di Giustizia in conformità con lo Statuto di detta Corte, a meno che gli stati membri
+16
+
+Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il
+21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+
+9
+
+0.142.01
+
+Migrazione
+
 interessati non convengono altra modalità di composizione entro un termine ragionevole.
-Art. 32
+Art. 27
 Subordinatamente alla approvazione di due terzi dei membri del Consiglio, l’Organizzazione può rilevare da ogni altra organizzazione o ente internazionale le cui
 finalità appartengono alla competenza dell’Organizzazione, le attività, risorse ed
 obblighi che potrebbero essere stabiliti da un accordo internazionale o da un’intesa
 concordata tra le Autorità competenti delle rispettive Organizzazioni.
-Art. 33
+Art. 28
 Il consiglio può, con decisione adottata a maggioranza dei due terzi quarti dei suoi
 membri, decretare lo scioglimento dell’Organizzazione.
-10
-
-Organizzazione internazionale per le migrazioni
-
-0.142.01
-
-Art. 345
+Art. 2917
 Il presente Atto istitutivo entrerà in vigore, per i governi membri del Comitato
 intergovernativo per le migrazioni europee che lo avranno accettato, conformemente
 alle loro rispettive norme costituzionali, il giorno della prima riunione di detto
@@ -506,31 +467,31 @@ una parte dei membri che versano almeno il 75 per cento dei contributi alla
 parte amministrativa del bilancio preventivo,
 
 abbiano notificato al Direttore la loro accettazione del predetto Atto.
-Art. 356
+Art. 3018
 I Governi membri del comitato intergovernativo per le migrazioni europee i quali,
 alla data di entrata in vigore del presente Atto istitutivo, non abbiano notificato al
 Direttore la loro accettazione di tale Atto, possono rimanere membri del Comitato
 per un anno a decorrere da tale data, se contribuiscono alle spese amministrative del
 Comitato ai sensi del comma 2 dell’articolo 25; per tutto questo periodo essi conservano il diritto di accettare l’Atto costitutivo.
-Art. 36
+Art. 31
 I testi francese, inglese e spagnolo della presente Costituzione sono considerati come
 ugualmente autentici.
 
-5
-6
+17
+18
 
-Gli art. 34 e 35 sono stati applicati al momento dell’entrata in vigore della
-Cost., il 30 nov. 1954.
-Gli art. 34 e 35 sono stati applicati al momento dell’entrata in vigore della
-Cost., il 30 nov. 1954.
+10
 
-11
+Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della
+Cost., il 30 nov. 1954.
+Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della
+Cost., il 30 nov. 1954.
 
 0.142.01
 
-Industria
+Organizzazione internazionale per le migrazioni. Costituzione
 
-Campo d’applicazione d il 14 marzo 20127
+Campo d’applicazione il 14 marzo 201219
 Stati partecipanti
 
 Accettazione
@@ -617,9 +578,7 @@ Croazia
 29 marzo
 23 novembre
 
-7
-
-12
+19
 
 Entrata in vigore
 
@@ -705,10 +664,6 @@ Entrata in vigore
 29 marzo
 23 novembre
 
-Completa quello in RU 1991 722 e 2012 1653.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
 2004
 1993
 2000
@@ -750,9 +705,15 @@ DFAE (www.dfae.admin.ch/trattati).
 1955
 1993
 
+Completa quello in RU 1991 722 e 2012 1653.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+11
+
 0.142.01
 
-Organizzazione internazionale per le migrazioni
+Migrazione
 
 Stati partecipanti
 
@@ -850,6 +811,8 @@ Marocco
 18 novembre
 23 novembre
 
+12
+
 Entrata in vigore
 
 1954
@@ -989,11 +952,10 @@ Entrata in vigore
 1998
 2003
 1998
-13
 
 0.142.01
 
-Industria
+Organizzazione internazionale per le migrazioni. Costituzione
 
 Stati partecipanti
 
@@ -1090,8 +1052,6 @@ Thailandia
 29 novembre
 23 novembre
 28 maggio
-
-14
 
 Entrata in vigore
 
@@ -1232,10 +1192,11 @@ Entrata in vigore
 1994
 1998
 1986
+13
 
 0.142.01
 
-Organizzazione internazionale per le migrazioni
+Migrazione
 
 Stati partecipanti
 
@@ -1272,6 +1233,8 @@ Zimbabwe
 3 giugno
 27 maggio
 2 dicembre
+
+14
 
 Entrata in vigore
 
@@ -1322,11 +1285,3 @@ Entrata in vigore
 1999
 1992
 2002
-
-15
-
-0.142.01
-
-16
-
-Industria
