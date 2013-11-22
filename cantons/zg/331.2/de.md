@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.2"
 title: "Verordnung über den strafrechtlichen Justizvollzug gegenüber Erwachsenen"
 lang: "de"
-version: "2012-05-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.2/versions/1086/show_as_json"
+version: "2013-11-23"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.2/versions/1276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20469"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den strafrechtlichen Justizvollzug gegenüber Erwachsenen
 
-Vom 7. Dezember 2010 (Stand 5. Mai 2012)
+Vom 7. Dezember 2010 (Stand 23. November 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,7 +31,13 @@ beschliesst:
 
 <sup>1</sup> Die Sicherheitsdirektion ist für den Straf- und Massnahmenvollzug gegenüber Erwachsenen zuständig.
 
-<sup>2</sup> Der Vollzugs- und Bewährungsdienst plant, führt und steuert den Straf- und Massnahmenvollzug, führt die Bewährungshilfe durch, erteilt und kontrolliert die Weisungen und stellt die freiwillige soziale Betreuung sicher.
+<sup>2</sup> Der Vollzugs- und Bewährungsdienst \*
+
+- a) \* plant, führt und steuert den Straf- und Massnahmenvollzug;
+- b) \* führt die Bewährungshilfe durch;
+- c) \* erteilt und kontrolliert die Weisungen;
+- d) \* stellt die freiwillige soziale Betreuung sicher;
+- e) \* führt den Fonds für Schutzaufsicht und Entlassenenfürsorge.
 
 <sup>3</sup> Die Leitung des Vollzugs- und Bewährungsdienstes meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat)[^6]. \*
 
@@ -121,12 +127,24 @@ GS 30, 795
 | 07.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 795 |
 | 01.05.2012 | 05.05.2012 | § 2 Abs. 3 | geändert | GS 31, 483 |
 | 01.05.2012 | 05.05.2012 | § 6a | eingefügt | GS 31, 483 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2 | geändert | GS 2013/074 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2, a) | eingefügt | GS 2013/074 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2, b) | eingefügt | GS 2013/074 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2, c) | eingefügt | GS 2013/074 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2, d) | eingefügt | GS 2013/074 |
+| 19.11.2013 | 23.11.2013 | § 2 Abs. 2, e) | eingefügt | GS 2013/074 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2010 | 01.01.2011 | Erstfassung | GS 30, 795 |
+| § 2 Abs. 2 | 19.11.2013 | 23.11.2013 | geändert | GS 2013/074 |
+| § 2 Abs. 2, a) | 19.11.2013 | 23.11.2013 | eingefügt | GS 2013/074 |
+| § 2 Abs. 2, b) | 19.11.2013 | 23.11.2013 | eingefügt | GS 2013/074 |
+| § 2 Abs. 2, c) | 19.11.2013 | 23.11.2013 | eingefügt | GS 2013/074 |
+| § 2 Abs. 2, d) | 19.11.2013 | 23.11.2013 | eingefügt | GS 2013/074 |
+| § 2 Abs. 2, e) | 19.11.2013 | 23.11.2013 | eingefügt | GS 2013/074 |
 | § 2 Abs. 3 | 01.05.2012 | 05.05.2012 | geändert | GS 31, 483 |
 | § 6a | 01.05.2012 | 05.05.2012 | eingefügt | GS 31, 483 |
 
