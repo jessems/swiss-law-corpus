@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-it-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 5 dicembre 2011)
+del 20 giugno 2003 (Stato 25 novembre 2013)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -147,7 +147,7 @@ c.
 
 di uno scrutatore supplente;
 
-Regolamento del Consiglio degli Stati
+R del Consiglio degli Stati
 
 d.
 
@@ -246,7 +246,7 @@ Commissioni permanenti
 9. Commissione dell’economia e dei tributi (CET);
 10. Commissione delle istituzioni politiche (CIP);
 11. Commissione degli affari giuridici (CAG);
-12. ...3
+123. ...
 2 Le commissioni permanenti constano di 13 membri.4
 
 Art. 8
@@ -274,11 +274,12 @@ legislatura.
 
 4
 
-Abrogato dal n. I del D del CS del 20 mar. 2008 (RU 2008 1215; FF 2008 1585 1587).
-Nuovo testo giusta il n. I del D del CS del 20 mar. 2008 (RU 2008 1215; FF 2008 1585
-1587).
+Abrogato dal n. I del D del CS del 20 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 1215; FF 2008 1585 1587).
+Nuovo testo giusta il n. I del D del CS del 20 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 1215; FF 2008 1585 1587).
 
-Regolamento del Consiglio degli Stati
+R del Consiglio degli Stati
 
 Art. 11
 
@@ -426,15 +427,16 @@ gli altri oggetti in deliberazione designati dalla legge o dal presente regolame
 
 2 Le commissioni sentono i Cantoni, a loro richiesta, in merito all’applicabilità degli
 atti legislativi dell’Assemblea federale.
-3 Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la com-
 
-missione di merito o la Camera lo decide.
 6
 
-Regolamento del Consiglio degli Stati
+R del Consiglio degli Stati
 
 171.14
 
+3 Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la com-
+
+missione di merito o la Camera lo decide.
 4 ...5
 
 Art. 18
@@ -484,7 +486,6 @@ Presentazione
 
 Un deputato può presentare per scritto un’iniziativa o un intervento durante una
 seduta della Camera.
-
 5
 
 Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
@@ -503,9 +504,9 @@ Motivazione
 1 Il testo stesso dell’iniziativa, della mozione o del postulato non deve contenere una
 
 motivazione.
-2 Per le iniziative, la motivazione dev’essere allegata. Per le mozioni e i postulati, la
+2 Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare
 
-motivazione è facoltativa.
+una motivazione.6
 Art. 23
 
 Risposta agli interventi
@@ -541,18 +542,31 @@ Trattazione urgente
 
 1 Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
 2 La dichiarazione d’urgenza compete all’Ufficio.
-3 Le interpellanze urgenti devono essere presentate il più tardi all’inizio della terza
+3 Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più
 
-seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso
-della stessa sessione.
-4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
+tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.7
+4 L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in
 
-della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
-della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
+un’interrogazione urgente.8
+6
+
+7
 
 8
 
-Regolamento del Consiglio degli Stati
+8
+
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3695; FF 2011 6049 6085).
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3695; FF 2011 6049 6085).
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3695; FF 2011 6049 6085).
+
+R del Consiglio degli Stati
 
 171.14
 
@@ -582,7 +596,7 @@ o problemi concernenti la politica estera o la politica interna.
 
 tale dichiarazione.
 
-c.6 Soppressione dell’immunità
+c.9 Soppressione dell’immunità
 Art. 28a
 La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
 
@@ -609,7 +623,7 @@ la seduta, il presidente può eccezionalmente completare l’ordine del
 giorno, in particolare per trattare divergenze ovvero oggetti la cui deliberazione è
 stata differita.
 
-6
+9
 
 Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
 la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
@@ -662,7 +676,7 @@ Il presidente accerta se la Camera è in numero legale:
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale7;
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale10;
 
 b.
 
@@ -697,13 +711,13 @@ con il loro comportamento turbano i dibattiti parlamentari.
 secondo l’articolo 13 capoverso 1 LParl.
 3 Se l’interessato fa opposizione, la Camera decide senza discussione.
 
-7
+10
 
 10
 
 RS 101
 
-Regolamento del Consiglio degli Stati
+R del Consiglio degli Stati
 
 171.14
 
@@ -810,21 +824,21 @@ Astensione dal voto e motivazione del voto
 2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
 
 disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale8, ogni deputato può motivare brevemente il suo voto o la
-sua astensione.
+della Costituzione federale11, ogni deputato può motivare brevemente il suo voto o
+la sua astensione.
 Art. 44
 
 Espressione del voto
 
 La votazione avviene per alzata di mano.
 
-8
+11
 
 12
 
 RS 101
 
-Regolamento del Consiglio degli Stati
+R del Consiglio degli Stati
 
 Art. 45
 
@@ -848,7 +862,7 @@ nelle votazioni finali;
 c.
 
 nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale9.
+conformemente all’articolo 159 capoverso 3 della Costituzione federale12.
 
 Art. 46
 
@@ -902,7 +916,7 @@ dai Servizi del Parlamento.
 
 accreditati e le persone provviste di una tessera di libero accesso ai sensi dell’articolo 69 capoverso 2 LParl.
 
-9
+12
 
 RS 101
 
@@ -947,7 +961,7 @@ Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 198610 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198613 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -955,7 +969,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-10
+13
 
 14
 

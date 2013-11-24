@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-de-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Ständerates
 171.14
 
 (GRS)
-vom 20. Juni 2003 (Stand am 5. Dezember 2011)
+vom 20. Juni 2003 (Stand am 25. November 2013)
 
 Der Ständerat,
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -266,10 +266,10 @@ anderes bestimmt.
 
 4
 
-Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008 (AS 2008 1215;
-BBl 2008 1861 1863).
-Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008 (AS 2008 1215;
-BBl 2008 1861 1863).
+Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
+Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1215; BBl 2008 1861 1863).
 
 Geschäftsreglement des Ständerates
 
@@ -504,9 +504,9 @@ Begründung
 1 Das Begehren einer parlamentarischen Initiative, einer Motion oder eines Postulats
 
 darf keine Begründung enthalten.
-2 Eine Begründung muss einer parlamentarischen Initiative angefügt werden. Eine
+2 Das Ratsmitglied muss einer parlamentarischen Initiative, einer Motion oder einem
 
-Motion oder ein Postulat kann begründet werden.
+Postulat eine Begründung beifügen.6
 Art. 23
 
 Beantwortung von Vorstössen
@@ -542,23 +542,26 @@ Art. 26
 Dringliche Behandlung
 
 1 Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
-2 Zuständig für die Dringlicherklärung ist das Büro.
+
+6
 
 8
+
+Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
+BBl 2011 6793 6829).
 
 Geschäftsreglement des Ständerates
 
 171.14
 
-3 Eine dringliche Interpellation muss spätestens bis zu Beginn der dritten Sitzung
+2 Zuständig für die Dringlicherklärung ist das Büro.
+3 Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu
 
-einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der
-gleichen Session beantwortet.
-4 Eine
+Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird
+vom Bundesrat in der gleichen Session beantwortet.7
+4 Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urhebe-
 
-dringliche Anfrage muss spätestens eine Woche vor Sessionsschluss, in
-einwöchigen Sessionen am ersten Tag eingereicht werden. Sie wird vom Bundesrat
-innert drei Wochen schriftlich beantwortet.
+rin oder Urheber in eine dringliche Anfrage umwandeln.8
 b. Erklärungen
 Art. 27
 
@@ -584,20 +587,21 @@ lemen der Aussen- oder Innenpolitik abgeben.
 
 beschliessen.
 c. Aufhebung der Immunität
-Art. 28a6
+Art. 28a9
 Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen
 um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und
 von ähnlichen Gesuchen.
 
-3. Abschnitt: Organisation der Ratssitzungen
-Art. 29
+7
 
-Tagesordnung
+8
 
-1 Die Tagesordnung wird bekannt gegeben:
+9
 
-6
-
+Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
+BBl 2011 6793 6829).
+Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
+BBl 2011 6793 6829).
 Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
 Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit
 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
@@ -607,6 +611,13 @@ Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit
 171.14
 
 Bundesversammlung
+
+3. Abschnitt: Organisation der Ratssitzungen
+Art. 29
+
+Tagesordnung
+
+1 Die Tagesordnung wird bekannt gegeben:
 
 a.
 
@@ -662,7 +673,7 @@ a.
 
 vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei
 denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159
-Absatz 3 der Bundesverfassung7 erforderlich ist;
+Absatz 3 der Bundesverfassung10 erforderlich ist;
 
 b.
 
@@ -678,13 +689,8 @@ Namensaufruf statt.
 2 Die Ratsmitglieder teilen der Ratssekretärin oder dem Ratssekretär möglichst vor
 
 der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
-Art. 33
 
-Schickliche Kleidung
-
-Die im Rat anwesenden Personen tragen eine schickliche Kleidung.
-
-7
+10
 
 10
 
@@ -692,9 +698,14 @@ SR 101
 
 Geschäftsreglement des Ständerates
 
-Art. 34
+Art. 33
 
 171.14
+
+Schickliche Kleidung
+
+Die im Rat anwesenden Personen tragen eine schickliche Kleidung.
+Art. 34
 
 Ordnungsruf
 
@@ -760,16 +771,16 @@ Eintreten und Detailberatung
 1 Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nicht-
 
 eintreten gestellt sind.
-2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
-
-in seiner Gesamtheit zu beraten.
-
 11
 
 171.14
-Art. 38
 
 Bundesversammlung
+
+2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
+
+in seiner Gesamtheit zu beraten.
+Art. 38
 
 Anträge
 
@@ -819,22 +830,19 @@ Art. 43
 Stimmenthaltung und Begründung der Stimmabgabe
 
 1 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
-2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
-
-einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
-Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung8
-erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
-8
 
 12
 
-SR 101
-
 Geschäftsreglement des Ständerates
 
-Art. 44
-
 171.14
+
+2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
+
+einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
+Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung11
+erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
+Art. 44
 
 Stimmabgabe
 
@@ -859,7 +867,7 @@ Schlussabstimmungen;
 c.
 
 Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung9 erforderlich ist.
+gemäss Artikel 159 Absatz 3 der Bundesverfassung12 erforderlich ist.
 
 Art. 46
 
@@ -886,7 +894,8 @@ Zutritt zum Ratssaal und zu seinen Vorzimmern
 
 1 Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
-9
+11
+12
 
 a.
 
@@ -900,6 +909,15 @@ c.
 
 das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
 
+SR 101
+SR 101
+
+13
+
+171.14
+
+Bundesversammlung
+
 d.
 
 die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste, soweit es ihre
@@ -910,14 +928,7 @@ e.
 die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die
 Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
 
-SR 101
-
-13
-
-171.14
 f.
-
-Bundesversammlung
 
 die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der
 Parlamentsdienste tragen.
@@ -959,12 +970,18 @@ Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
 
 Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
 
+14
+
+Geschäftsreglement des Ständerates
+
+171.14
+
 5. Kapitel: Schlussbestimmungen
 Art. 49
 
 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 198610 wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 198613 wird aufgehoben.
 Art. 50
 
 Inkrafttreten
@@ -972,9 +989,15 @@ Inkrafttreten
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
 2003 in Kraft.
 
-10
-
-14
+13
 
 [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 und 241]
+
+15
+
+171.14
+
+16
+
+Bundesversammlung
