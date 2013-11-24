@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.623"
 title: "Reglement der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6138/de"
+version: "2013-11-25"
+source: "https://www.lexfind.ch/tolv/6140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1619"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 der Justizleitung über die Archivierung der Akten der
 Gerichte und der Schlichtungsbehörden des Kantons
 Aargau
-Vom 21. Dezember 2012 (Stand 1. Januar 2013)
+Vom 21. Dezember 2012 (Stand 25. November 2013)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 29 Abs. 2 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -26,9 +26,8 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Dieses Reglement regelt die Archivierung von Akten der Gerichte – mit Ausnahme
-der Akten der Kindes- und Erwachsenenschutzverfahren – und der Schlichtungsbehörden sowie die Aufbewahrungsdauer, die Ablieferung an das Staatsarchiv und
-deren Vernichtung.
+Dieses Reglement regelt die Archivierung von Akten der Gerichte und der Schlichtungsbehörden sowie die Aufbewahrungsdauer, die Ablieferung an das Staatsarchiv
+und deren Vernichtung. *
 § 2
 Aktenbegriff
 1
@@ -37,7 +36,9 @@ Gerichte.
 2
 Gerichtsakten sind Verfahrensakten, die unter der Verfügungsmacht der Gerichte
 stehen und Informationen enthalten, die sich auf einem beliebigen Informationsträger befinden, sowie in einem Gerichtsverfahren von den Gerichten entgegengenommen, beigezogen oder erstellt worden sind.
-
+3
+Verwaltungsakten sind amtliche Dokumente, die unter der Verfügungsmacht der
+Gerichte stehen und Informationen enthalten, die sich auf einem beliebigen Informationsträger befinden, sowie im Bereich der Verwaltungstätigkeit entgegengenommen, beigezogen oder erstellt worden sind.
 1)
 
 SAR 155.200
@@ -48,24 +49,21 @@ AGS 2013/1-18
 1
 
 155.623
-3
-
-Verwaltungsakten sind amtliche Dokumente, die unter der Verfügungsmacht der
-Gerichte stehen und Informationen enthalten, die sich auf einem beliebigen Informationsträger befinden, sowie im Bereich der Verwaltungstätigkeit entgegengenommen, beigezogen oder erstellt worden sind.
 § 3
 Zweck der Archivierung
-1
 Das Archiv ist dazu bestimmt, nach Abschluss eines Geschäfts die weitere Benützung der Akten durch Beteiligte und Amtsstellen sowie Dritte zu gewährleisten und
 eine dauerhafte dokumentarische Überlieferung an das Staatsarchiv sicherzustellen.
+1
+
 § 4
 Verantwortung; Unterstützung des Staatsarchivs
+1
 Verantwortliches Organ für das jeweilige Archiv ist die Behörde, bei der sich die
 Akten nach rechtskräftiger Erledigung des Verfahrens befinden.
 2
 Die Gerichte regeln die Verantwortlichkeiten und bringen sie dem Generalsekretariat zur Kenntnis.
 3
 Das Staatsarchiv unterstützt die Gerichte bei der Organisation der Archivierung.
-1
 
 2. Grundsätze der Archivierung
 § 5
@@ -78,27 +76,33 @@ Die verantwortliche Behörde erstellt einen Archivplan für jede Archivlokalitä
 periodisch nachgeführt wird.
 § 6
 Reihenfolge der Archivierung
-Die Archivakten sind für jedes Gericht einzeln nach Verfahrensart und Erledigungsdatum zu ordnen. Die Verbindung von Archiv- und Verfahrensnummer ist
+1
+Die Archivakten sind für jedes Gericht einzeln nach Verfahrensart und Archivierungsdatum zu ordnen. Die Verbindung von Archiv- und Verfahrensnummer ist
 durch die elektronische Geschäftskontrolle sicherzustellen. Die Ablage erfolgt für
-Akten mit unterschiedlicher Aufbewahrungsdauer je gesondert.
+Akten mit unterschiedlicher Aufbewahrungsdauer je gesondert. *
+1bis
+Die Kindes- und Erwachsenenschutzbehörde ordnet die Akten nach Lebensdossier, beinhaltend alle einzelnen, diese Person betreffenden Verfahren. Sie legt die
+Rechnungsbelege nach Archivierungsdatum des betroffenen Rechenschaftsberichts
+und die Akten der Beistände separat ab. *
 2
 Die Akten von besonderer historischer Bedeutung sind im Zeitpunkt der Archivierung zu bezeichnen und gesondert aufzubewahren. Ebenso sind Akten gemäss § 22
 Abs. 5 (unverjährbare Verbrechen gemäss Art. 101 StGB) zu bezeichnen und gesondert aufzubewahren.
-1
-
 § 7
 System der Archivierung
+1
 Für die Archivierung sind Archivschachteln zu verwenden. Die Schachteln sind
 aussen gut lesbar zu beschriften und mit der im System geführten Archivnummer zu
 kennzeichnen.
-1
+2
+Die Akten sind gebunden in der entsprechenden Verfahrensmappe in den Archivschachteln aufzubewahren.
 
 2
 
 155.623
-2
-
-Die Akten sind gebunden in der entsprechenden Verfahrensmappe in den Archivschachteln aufzubewahren.
+§ 7a * Aufbewahrung von Datenträgern
+Die Datenträger, auf denen Tonaufzeichnungen im Zusammenhang mit der Protokollierung gespeichert werden und die sich in den Verfahrensakten befinden, können
+nach 10 Jahren vernichtet werden.
+1
 
 3. Archivierstandort der Gerichtsakten und der Akten der
 Schlichtungsbehörden
@@ -112,6 +116,7 @@ b)
 die Entscheide des Justizgerichts.
 § 9
 Obergericht
+1
 Im Archiv des Obergerichts werden aufbewahrt:
 a)
 die Prozessakten des Obergerichts,
@@ -119,9 +124,6 @@ b)
 die Protokollbände mit Register,
 c)
 die schiedsgerichtlichen Prozessakten.
-
-1
-
 § 10
 Spezialverwaltungsgericht
 Im Archiv des Spezialverwaltungsgerichts werden seine Akten aufbewahrt.
@@ -131,21 +133,18 @@ Im Archiv des Spezialverwaltungsgerichts werden seine Akten aufbewahrt.
 § 11
 Zwangsmassnahmengericht
 Das Zwangsmassnahmengericht bewahrt die Akten der Zwangsmassnahmeverfahren auf. Sie werden beim jeweiligen Bezirksgericht archiviert.
-
 1
 
 § 12
 Bezirksgerichte
+1
 In den Archiven der Bezirksgerichte werden aufbewahrt:
-a)
-die Prozessakten des Bezirksgerichts und der Gerichtspräsidien in streitigen
-und nichtstreitigen Zivilsachen, in Strafsachen sowie in Schuldbetreibungsund Konkursangelegenheiten,
+a) * die Prozessakten des Bezirksgerichts in streitigen und nichtstreitigen Zivilsachen, in Strafsachen sowie in Schuldbetreibungs- und Konkursangelegenheiten,
+abis) * die Akten des Kindes- und Erwachsenenschutzrechts soweit diese nicht infolge Zuständigkeitswechsel an eine andere Behörde weitergegeben worden sind,
 b)
 die Strafurteile, die personenstandsrelevanten Urteile, die Urteile in Forderungsstreitigkeiten sowie im Sachenrecht (als Protokollbände mit Register),
 c)
 die Testaments- und Erbvertragskontrollen sowie die Sammlung der eröffneten Verfügungen von Todes wegen.
-
-1
 
 3
 
@@ -154,11 +153,12 @@ die Testaments- und Erbvertragskontrollen sowie die Sammlung der eröffneten Ver
 
 Schlichtungsbehörden für Miete und Pacht; Friedensrichterinnen und Friedensrichter; Schlichtungsstelle für Gleichstellungsfragen
 1
-Die Schlichtungsbehörden für Miete und Pacht bewahren die Akten der Schlichtungsverfahren auf. Die Akten der Schlichtungsbehörden für Miete und Pacht werden dem Gerichtsarchiv des Bezirks zur Aufbewahrung übergeben, das für die spätere Vernichtung verantwortlich ist.
+Die Schlichtungsbehörden für Miete und Pacht bewahren die Akten der Schlichtungsverfahren auf. Die Akten der Schlichtungsbehörden für Miete und Pacht werden dem Archiv des Bezirksgerichts zur Aufbewahrung übergeben, das für die spätere Vernichtung verantwortlich ist. *
 2
 Die Friedensrichterinnen beziehungsweise Friedenrichter bewahren die Akten der
-Schlichtungsverfahren auf. Sie können die Akten dem Gerichtsarchiv des Bezirks
-zur Aufbewahrung übergeben. Diesfalls ist das Bezirksgericht für die spätere Vernichtung zuständig. Die Akten der Friedensrichterinnen beziehungsweise Friedenrichter sind spätestens bei Amtsaufgabe dem zuständigen Gerichtsarchiv abzugeben.
+Schlichtungsverfahren auf. Sie können die Akten dem Archiv des Bezirkgerichts zur
+Aufbewahrung übergeben. Diesfalls ist das Bezirksgericht für die spätere Vernichtung zuständig. Die Akten der Friedensrichterinnen beziehungsweise Friedenrichter
+sind spätestens bei Amtsaufgabe dem zuständigen Gerichtsarchiv abzugeben. *
 3
 Die Schlichtungsstelle für Gleichstellungsfragen bewahrt die Akten der Schlichtungsverfahren auf. Sie kann diese dem Gerichtsarchiv des Spezialverwaltungsgerichts zur Aufbewahrung übergeben. Diesfalls ist das Spezialverwaltungsgericht für
 die spätere Vernichtung zuständig.
@@ -169,7 +169,8 @@ Schlichtungsbehörden
 Grundsatz
 1
 Es sind grundsätzlich alle Verwaltungsakten der Gerichte, ob in elektronischer
-Form oder in Papierform, aufzubewahren. Nicht aufbewahrt werden müssen Entwürfe und Notizen.
+Form oder in Papierform, aufzubewahren. Nicht aufbewahrt werden müssen Entwürfe und Notizen, sowie für die Entscheide nicht massgebende elektronische Notizen
+und E-Mails. *
 § 15
 Generalsekretariat
 1
@@ -193,37 +194,34 @@ g)
 die nach Einführung der elektronischen Datenverarbeitung (EDV) vorhandenen geschäfts- und verwaltungsrelevanten Belege,
 h)
 die Geschäftsberichte der Gerichte,
-i)
-die Personalakten.
-
+i) * die Personalakten (separat verschlossen).
 4
 
 155.623
 § 16
 Obergericht
-1
 Im Archiv des Obergerichts werden aufbewahrt:
 a)
 die vor Einführung der Informatik geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 b)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege.
+
+1
+
 § 17
 Spezialverwaltungsgericht
 Im Archiv des Spezialverwaltungsgerichts werden aufbewahrt:
 a)
 die geschäfts- und verwaltungsrelevanten Belege,
-b)
-die Personalakten.
+b) * die Personalakten (separat verschlossen).
 
 1
 
 § 18
 Zwangsmassnahmengericht
+1
 Die Kassen- und Verwaltungsakten werden bei demjenigen Gericht archiviert, das
 die Geschäftsführung besorgt.
-
-1
-
 § 19
 Bezirksgerichte
 In den Archiven der Bezirksgerichte werden aufbewahrt:
@@ -231,16 +229,14 @@ a)
 die vor Einführung der Informatik geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 b)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege,
-c)
-die Personalakten.
-
+c) * die Personalakten (separat verschlossen),
+d) * das Familiengericht kann die Aufbewahrung von Akten nach Mandatsbeendigung durch Berufsbeistandschaften erlauben, wenn ein Verzeichnis dieser Akten mit Standort beim Gericht geführt wird (§ 15 Abs. 2 V KESR). Akten privater Mandatsträger sind immer beim Bezirksgericht aufzubewahren.
 1
 
 § 20
 Schlichtungsbehörden
-Die Schlichtungsbehörden bewahren ihre amtlichen Dokumente auf.
-
 1
+Die Schlichtungsbehörden bewahren ihre amtlichen Dokumente auf.
 
 5. Auskunft, Berichtigung und Sperrung
 § 21
@@ -253,11 +249,16 @@ Allfällige Ansprüche ergeben sich aus den einschlägigen Bestimmungen der jewe
 155.623
 2
 
-Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Präsidentin beziehungsweise der Präsident des Gerichts, beim Spezialverwaltungsgericht
-die Abteilungspräsidentin beziehungsweise der Abteilungspräsident, beim Obergericht die Präsidentin beziehungsweise der Präsident des Spruchkörpers, bei dem das
-Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr beziehungsweise sein Archiv. Für die Behandlung von Einsichtsgesuchen gilt das Reglement der Justizleitung über die Einsicht und die Herausgabe
-von Akten der Gerichte des Kantons Aargau sowie die Auflage von Entscheiden für
-die Öffentlichkeit (bisher: LKS.2005.2).
+Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Abteilungspräsidentin beziehungsweise der Abteilungspräsident des Bezirksgerichts beziehungsweise des Spezialverwaltungsgerichts, beim Obergericht die Präsidentin
+beziehungsweise der Präsident des Spruchkörpers, bei dem das Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der
+Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr
+beziehungsweise sein Archiv. Für die Behandlung von Einsichtsgesuchen gilt das
+Reglement der Justizleitung über die Einsicht und die Herausgabe von Akten der
+Gerichte des Kantons Aargau sowie die Auflage von Entscheiden für die Öffentlichkeit (bisher: LKS.2005.2). *
+3
+Im Kindes- und Erwachsenenschutzrecht werden Gesuche um Akteneinsicht ausschliesslich durch die zuständige Familiengerichtspräsidentin beziehungsweise den
+zuständigen Familiengerichtspräsidenten bewilligt, auch für die Einsicht in Akten,
+die bei den früheren Vormundschaftsbehörden (den Gemeinden) lagern. *
 
 6. Archivbereinigung, Ablieferung an das Staatsarchiv und
 Vernichtung
@@ -266,14 +267,13 @@ Aufbewahrungsdauer
 1
 Nach Bedarf ist eine Archivbereinigung durchzuführen. Die Akten müssen anlässlich der Archivbereinigung unter Einhaltung der nachstehenden Fristen, berechnet
 ab Erledigung des Geschäfts beziehungsweise ab dem Zeitpunkt, ab dem sie nicht
-mehr dauerhaft benötigt werden (bei Gerichtsakten ab Eintritt der Rechtskraft), ausgeschieden werden und, soweit keine Ablieferungspflicht besteht, vernichtet werden.
-Vorbehalten bleiben abweichende Fristen gemäss übergeordnetem Recht.
+mehr dauerhaft benötigt werden (bei Gerichtsakten ab Eintritt der Rechtskraft), ausgeschieden und, soweit keine Ablieferungspflicht besteht, vernichtet werden. Vorbehalten bleiben abweichende Fristen gemäss übergeordnetem Recht. *
 2
 Ausgeschieden werden frühestens nach 10 Jahren:
 a)
 die Verwaltungsakten der Gerichte im Allgemeinen,
-b)
-die Prozessakten der summarischen Verfahren,
+b) * die Prozessakten der summarischen Verfahren, ausgenommen im Kindes- und
+Erwachsenenschutzrecht,
 c)
 die Rechtsöffnungs- und Konkurseröffnungsakten,
 d)
@@ -293,17 +293,19 @@ k)
 die Akten der Justizleitung,
 l)
 die Präsidialakten der Beschwerdekammer in Strafsachen des Obergerichts,
-m) die vor der Einführung der elektronischen Datenverarbeitung (EDV) geführten
+
+6
+
+155.623
+m)
+
+die vor der Einführung der elektronischen Datenverarbeitung (EDV) geführten
 Geschäftskontrollen, mit Ausnahme der Testaments- und Erbvertragskontrollen,
 n)
 die vor Einführung der Informatik geführten Kassabücher, Gebührenkontrollen und Rechnungen,
 o)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege,
-6
-
-155.623
 p)
-
 die Anwaltsprüfungsarbeiten sowie die übrigen Akten der Anwaltskommission; nach Ablauf der Aufbewahrungsdauer werden die Prüfungsarbeiten vernichtet (es erfolgt keine Aushändigung an die Absolventinnen und Absolventen),
 q)
 die Akten der Schlichtungsbehörden,
@@ -311,12 +313,12 @@ r)
 die Akten der Abteilung Steuern des Spezialverwaltungsgerichts,
 s)
 die Akten der Abteilung Kausalabgaben und Enteignung des Spezialverwaltungsgerichts,
-t)
-die Akten sowie die Kassen- und Verwaltungsakten des Zwangsmassnahmengerichts.
+t) * die Akten sowie die Kassen- und Verwaltungsakten des Zwangsmassnahmengerichts,
+u) * die Datenträger, die Tonaufzeichnungen im Zusammenhang mit der Protokollierung enthalten,
+v) * Rechnungsbelege im Kindes- und Erwachsenenschutzrecht nach Genehmigung der Rechnung und des Berichts.
 3
 Ausgeschieden werden frühestens nach 25 Jahren:
-a)
-die Prozessakten der ordentlichen oder vereinfachten Zivilverfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen sowie entsprechende Kindes- und Erwachsenenschutzverfahren,
+a) * die Prozessakten der ordentlichen oder vereinfachten Zivilverfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
 b)
 die Prozessakten von Strafverfahren, sofern eine Geldstrafe, eine Freiheitsstrafe oder eine sichernde Massnahme (seit 1. Januar 2007: eine Massnahmen
 gemäss den Art. 59–61 StGB) ausgefällt worden ist mit Ausnahme der Verfahren, bei denen eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007:
@@ -325,8 +327,14 @@ c)
 die Prozessakten der verwaltungsgerichtlichen Verfahren einschliesslich der
 versicherungsgerichtlichen Verfahren,
 d)
-die Akten der Disziplinarverfahren, mit Ausnahme der Verfahren der Anwaltskommission, in dem ein dauerndes Berufsausübungsverbot ausgesprochen wurde.
+die Akten der Disziplinarverfahren, mit Ausnahme der Verfahren der Anwaltskommission, in dem ein dauerndes Berufsausübungsverbot ausgesprochen wurde,
+e) * die Akten im Kindes- und Erwachsenenschutzrecht nach Abschluss der Massnahme.
+
+7
+
+155.623
 4
+
 Ausgeschieden werden frühestens nach 50 Jahren:
 a)
 die Prozessakten von Strafverfahren, sofern eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007: Freiheitsstrafe) oder eine Sicherungsverwahrung
@@ -340,15 +348,10 @@ Protokollbände und Akten von Verfahren, in denen eine Freiheitsstrafe wegen
 unverjährbarer Verbrechen gemäss Art. 101 StGB ausgesprochen worden ist, werden nie vernichtet.
 § 23
 Ablieferung an das Staatsarchiv
+1
 Nach Ablauf der Aufbewahrungsfrist sind die Akten dem Staatsarchiv zur weiteren
 Aufbewahrung anzubieten. Das Staatsarchiv legt in Absprache mit der anbietepflichtigen Stelle fest, welche Akten ihm abzuliefern sind.
-1
-
-7
-
-155.623
 2
-
 Die Unterlagen sind von der anbietepflichtigen Stelle für die weitere Archivierung
 erst dann aufzubereiten, wenn die Übernahme durch das Staatsarchiv feststeht.
 3
@@ -369,6 +372,10 @@ Akten dem Staatsarchiv mit.
 entscheidet die Generalsekretärin beziehungsweise der Generalsekretär. Die Generalsekretärin beziehungsweise der Generalsekretär teilt die Ausscheidung von Akten
 dem Staatsarchiv mit.
 
+8
+
+155.623
+
 7. Inkrafttreten
 § 25
 Inkrafttreten
@@ -382,4 +389,254 @@ GUIDO MARBET
 Generalsekretär Justiz
 URS HODEL
 
-8
+9
+
+155.623
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+
+10
+
+Inkrafttreten
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+
+Element
+§ 1 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 7a
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. abis)
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 1
+§ 15 Abs. 1, lit. i)
+§ 17 Abs. 1, lit. b)
+§ 19 Abs. 1, lit. c)
+§ 19 Abs. 1, lit. d)
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 22 Abs. 1
+§ 22 Abs. 2, lit. b)
+§ 22 Abs. 2, lit. t)
+§ 22 Abs. 2, lit. u)
+§ 22 Abs. 2, lit. v)
+§ 22 Abs. 3, lit. a)
+§ 22 Abs. 3, lit. e)
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+
+155.623
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 7a
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. abis)
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 1
+§ 15 Abs. 1, lit. i)
+§ 17 Abs. 1, lit. b)
+§ 19 Abs. 1, lit. c)
+§ 19 Abs. 1, lit. d)
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 22 Abs. 1
+§ 22 Abs. 2, lit. b)
+§ 22 Abs. 2, lit. t)
+§ 22 Abs. 2, lit. u)
+§ 22 Abs. 2, lit. v)
+§ 22 Abs. 3, lit. a)
+§ 22 Abs. 3, lit. e)
+
+Beschluss
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+
+Inkrafttreten
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+25.11.2013
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+AGS 2013/7-34
+
+11
