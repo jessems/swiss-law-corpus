@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-fr-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Règlement du Conseil des Etats
-
 171.14
-
+Règlement du Conseil des Etats
 (RCE)
-du 20 juin 2003 (Etat le 5
+du 20 juin 2003 (Etat le 25
 
-décembre 2011)
+novembre 2013)
 
 Le Conseil des Etats,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -51,7 +49,7 @@ nes se lèvent.
 promesse solennelle.
 4 Le député qui prête serment prononce, en levant trois doigts de la main droite, les
 
-mots: «Je le jure», celui qui fait la promesse solennelle, les mots: «Je le promets»
+mots: «Je le jure», celui qui fait la promesse solennelle, les mots: «Je le promets».
 
 RO 2003 3645
 1
@@ -140,7 +138,7 @@ membres au moins.
 
 2
 
-Règlement du Conseil des Etats
+R du Conseil des Etats
 
 Section 3
 
@@ -287,11 +285,12 @@ dispositions de la loi sur le Parlement et du présent règlement s’appliquent
 
 4
 
-Abrogé par le ch. I de la D du CE du 20 mars 2008 (RO 2008 1215; FF 2008 1681 1679).
-Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2008 (RO 2008 1215;
-FF 2008 1681 1679).
+Abrogé par le ch. I de la D du CE du 20 mars 2008, avec effet au 1er avril 2008
+(RO 2008 1215; FF 2008 1681 1679).
+Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
 
-Règlement du Conseil des Etats
+R du Conseil des Etats
 
 Art. 10
 
@@ -433,7 +432,7 @@ c.
 
 des motions d’ordre;
 
-Règlement du Conseil des Etats
+R du Conseil des Etats
 
 d.
 
@@ -521,9 +520,9 @@ Développement
 1 Le texte d’une initiative parlementaire, d’une motion ou d’un postulat ne comporte
 
 pas de développement.
-2 Un développement séparé doit être adjoint à toute initiative parlementaire. Il est
+2 Tout député qui dépose une initiative parlementaire, une motion ou un postulat doit
 
-facultatif pour les motions et les postulats.
+y adjoindre un développement séparé.6
 Art. 23
 
 Réponse aux interventions
@@ -559,22 +558,26 @@ Procédure d’urgence
 
 1 Une interpellation ou une question peuvent être déclarées urgentes.
 2 La déclaration d’urgence est prononcée par le bureau.
-3 Une interpellation urgente doit avoir été déposée au plus tard au début de la troi-
 
-sième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours
-de la même session.
+6
 
 8
 
-Règlement du Conseil des Etats
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+
+R du Conseil des Etats
 
 171.14
 
-4 Une question urgente doit avoir été déposée au moins une semaine avant la fin
+3 Une interpellation urgente ou une question urgente doit avoir été déposée au plus
 
-d’une session de trois semaines, et au plus tard le premier jour d’une session d’une
-semaine. Le Conseil fédéral y répond par écrit dans les trois semaines suivant son
-dépôt.
+tard au début de la troisième séance d’une session de trois semaines. Le Conseil
+fédéral y répond au cours de la même session.7
+4 Avec l’accord de son auteur, le bureau peut transformer une interpellation urgente
+
+en une question urgente.8
 
 b. Déclarations
 Art. 27
@@ -598,7 +601,7 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-c. 6 Immunité
+c. 9 Immunité
 Art. 28a
 La Commission des affaires juridiques a compétence pour examiner les requêtes
 visant à lever l’immunité d’un député ou d’un magistrat et les requêtes de nature
@@ -613,6 +616,27 @@ Art. 29
 Ordre du jour
 
 1 L’ordre du jour est communiqué:
+7
+
+8
+
+9
+
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
+5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+
+9
+
+171.14
+
+Assemblée fédérale
 
 a.
 
@@ -624,19 +648,6 @@ b.
 pour chacune des autres séances: à la fin de la séance précédente.
 
 2 L’ordre du jour indique l’ensemble des objets soumis à délibération.
-
-6
-
-Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
-matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc.
-2011 (RO 2011 4635; FF 2010 6719 6759).
-
-9
-
-171.14
-
-Assemblée fédérale
-
 3 Le président peut allonger l’ordre du jour en cours de séance, à titre exceptionnel et
 
 notamment pour permettre l’élimination de divergences ou l’examen d’objets ajournés.
@@ -682,7 +693,7 @@ a.
 
 avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une
 disposition dont l’adoption requiert l’approbation de la majorité des députés,
-conformément à l’art. 159, al. 3, de la Constitution7;
+conformément à l’art. 159, al. 3, de la Constitution10;
 
 b.
 
@@ -702,15 +713,22 @@ Tenue
 
 Toutes les personnes pénétrant dans la salle du conseil se présentent dans une tenue
 convenable.
+
+10
+
+10
+
+RS 101
+
+R du Conseil des Etats
+
 Art. 34
+
+171.14
 
 Rappel à l’ordre
 
 1 Le président rappelle à l’ordre les personnes:
-
-7
-
-10
 
 a.
 
@@ -719,12 +737,6 @@ qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contre
 b.
 
 qui troublent par leur comportement les délibérations du conseil.
-
-RS 101
-
-Règlement du Conseil des Etats
-
-171.14
 
 2 Si le rappel à l’ordre demeure sans effet, le président peut prendre une mesure dis-
 
@@ -777,7 +789,13 @@ Entrée en matière et discussion par article
 2 Il peut décider de procéder à l’examen d’un objet article par article, chapitre par
 
 chapitre ou en bloc.
+
+11
+
+171.14
 Art. 38
+
+Assemblée fédérale
 
 Propositions
 
@@ -789,13 +807,7 @@ concerné.
 3 Une proposition est soumise à l’examen préalable de la commission si le conseil en
 
 décide ainsi.
-
-11
-
-171.14
 Art. 39
-
-Assemblée fédérale
 
 Motion d’ordre
 
@@ -804,10 +816,10 @@ Motion d’ordre
 champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.8
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.11
 3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
 
-le chapitre concerné. 9
+le chapitre concerné. 12
 Art. 40
 
 Clôture de la discussion
@@ -839,29 +851,26 @@ Abstention et motivation du vote
 2 Chaque député peut motiver brièvement son vote ou son abstention aussi bien
 
 avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
-vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution10.
-Art. 44
-
-Mode de scrutin
-
-Le vote a lieu à main levée.
-
-8
-9
-10
+11
+12
 
 12
 
 RO 2009 6919
 RO 2009 6919
-RS 101
 
-Règlement du Conseil des Etats
-
-Art. 45
+R du Conseil des Etats
 
 171.14
+
+vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
+députés, conformément à l’art. 159, al. 3, de la Constitution13.
+Art. 44
+
+Mode de scrutin
+
+Le vote a lieu à main levée.
+Art. 45
 
 Détermination du résultat
 
@@ -882,7 +891,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution11.
+la Constitution14.
 
 Art. 46
 
@@ -906,6 +915,10 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes est
 
 réservé:
+
+13
+14
+
 a.
 
 aux membres des conseils;
@@ -921,6 +934,15 @@ au membre du Tribunal fédéral qui représente les tribunaux de la Confédérat
 d.
 
 aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
+
+RS 101
+RS 101
+
+13
+
+171.14
+
+Assemblée fédérale
 
 e.
 
@@ -939,16 +961,6 @@ crédités et les porteurs d’une carte d’accès au sens de l’art. 69, al. 
 3 Le public et les journalistes accrédités peuvent assister aux débats depuis les tribu-
 
 nes qui leur sont réservées.
-11
-
-RS 101
-
-13
-
-171.14
-
-Assemblée fédérale
-
 4 Lorsque les délibérations ont lieu à huis clos (art. 4, al. 2 et 3, LParl), l’accès à la
 
 salle du conseil et aux salles adjacentes est réservé aux personnes visées à al. 1, let. a
@@ -983,7 +995,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 198612 est abrogé.
+Le règlement du Conseil des Etats du 24 septembre 198615 est abrogé.
 Art. 50
 
 Entrée en vigueur
@@ -991,7 +1003,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-12
+15
 
 14
 
