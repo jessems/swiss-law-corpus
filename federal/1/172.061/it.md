@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Legge federale del 18 marzo 2005 sulla procedura di consultazione (Legge sulla consultazione, LCo)"
 short: "LCo"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20050901-it-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20131125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20131125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla procedura di consultazione
 172.061
 
 (Legge sulla consultazione, LCo1)
-del 18 marzo 2005 (Stato 23 agosto 2005)
+del 18 marzo 2005 (Stato 25 novembre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 147 della Costituzione federale2;
@@ -61,10 +61,9 @@ c.
 trattati internazionali che sottostanno a referendum conformemente agli articoli 140 capoverso 1 lettera b e 141 capoverso 1 lettera d numero 3 della
 Costituzione federale o che riguardano interessi essenziali dei Cantoni.
 
-2 Una procedura di consultazione è indetta anche su altri progetti di ampia portata
-
-politica, finanziaria, economica, ecologica, sociale o culturale o la cui esecuzione
-sarà affidata in gran parte a organi esterni all’Amministrazione federale.
+1bis È possibile rinunciare a una consultazione se il progetto concerne principalmente
+l’organizzazione o le procedure di autorità federali oppure la ripartizione delle
+competenze fra autorità federali.4
 
 RU 2005 4099
 1
@@ -79,8 +78,12 @@ FF 2004 453
 
 172.061
 
-Legislazione
+Consiglio federale e Amministrazione federale
 
+2 Una procedura di consultazione è indetta anche su altri progetti di ampia portata
+
+politica, finanziaria, economica, ecologica, sociale o culturale o la cui esecuzione
+sarà affidata in gran parte a organi esterni all’Amministrazione federale.
 3 Per i progetti di ordinanza una procedura di consultazione è indetta presso i Canto-
 
 ni se essi ne sono considerevolmente toccati.
@@ -142,7 +145,20 @@ assicura lo svolgimento e ne raccoglie e valuta i risultati.
 2 La commissione parlamentare competente assicura lo svolgimento della procedura
 
 di consultazione che ha indetto (art. 5 cpv. 2). Può far capo ai servizi dell’Amministrazione federale per preparare la consultazione e raccoglierne i risultati.
+
+4
+
+2
+
+Introdotto dal n. III della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e delle
+procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011 6049
+6085).
+
+L sulla consultazione
+
 Art. 7
+
+172.061
 
 Forma e termine
 
@@ -153,13 +169,6 @@ elettronica.
 
 interferenze con vacanze e giorni festivi nonché in considerazione del contenuto e
 della portata del progetto.
-
-2
-
-Legge sulla consultazione
-
-172.061
-
 3 In caso d’urgenza, si può eccezionalmente:
 
 a.
@@ -202,7 +211,7 @@ ne ha preso atto.
 2 I pareri sono resi accessibili al pubblico mediante consultazione in loco, consegna
 
 di copie o pubblicazione in forma elettronica, e possono essere elaborati tecnicamente a tal fine.
-3 La legge del 17 dicembre 20044 sulla trasparenza non è applicabile.
+3 La legge del 17 dicembre 20045 sulla trasparenza non è applicabile.
 
 Art. 10
 
@@ -219,7 +228,15 @@ Disposizioni di esecuzione
 
 Il Consiglio federale disciplina i particolari mediante ordinanza, segnatamente:
 
-4
+5
+
+RS 152.3
+
+3
+
+172.061
+
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -237,27 +254,11 @@ d.
 
 la trattazione dei pareri pervenuti, segnatamente la loro valutazione, preparazione tecnica, pubblicazione e archiviazione.
 
-RS 152.3; FF 2004 6435
-
-3
-
-172.061
 Art. 12
-
-Legislazione
 
 Modifica del diritto vigente
 
-Le leggi federali qui appresso sono modificate come segue:
-1. Legge del 13 dicembre 20025 sul Parlamento
-Art. 112 cpv. 2
-...
-2. Legge del 7 ottobre 19836 sulla protezione dell’ambiente
-Art. 39 cpv. 3
-Abrogato
-3. Legge federale del 24 gennaio 19917 sulla protezione delle acque
-Art. 47 cpv. 2
-Abrogato
+...6
 Art. 13
 
 Referendum ed entrata in vigore
@@ -265,16 +266,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 20058
+Data dell’entrata in vigore: 1° settembre 20057
 
-5
 6
 7
-8
 
 4
 
-RS 171.10. La modificazione qui appresso é stata inserita nella legge menzionata.
-RS 814.01
-RS 814.20
-DCF del 17 ago. 2005 (RU 2005 4102)
+Le mod. possono essere consultate alla RU 2005 4099.
+DCF del 17 ago. 2005

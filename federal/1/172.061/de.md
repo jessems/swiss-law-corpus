@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Bundesgesetz vom 18. März 2005 über das Vernehmlassungsverfahren (Vernehmlassungsgesetz, VlG)"
 short: "VlG"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20050901-de-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20131125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20131125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.061
 
 (Vernehmlassungsgesetz, VlG)
-vom 18. März 2005 (Stand am 23. August 2005)
+vom 18. März 2005 (Stand am 25. November 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 147 der Bundesverfassung1,
@@ -57,26 +57,32 @@ der Bundesverfassung;
 
 c.
 
-völkerrechtlichen Verträgen, die nach den Artikeln 140 Absatz 1 Buchstabe b und 141 Absatz 1 Buchstabe d Ziffer 3 der Bundesverfassung dem
-Referendum unterliegen oder wesentliche Interessen der Kantone betreffen.
+völkerrechtlichen Verträgen, die nach den Artikeln 140 Absatz 1 Buchstabe b und 141 Absatz 1 Buchstabe d Ziffer 3 der Bundesverfassung dem Referendum unterliegen oder wesentliche Interessen der Kantone betreffen.
 
-2 Zu anderen Vorhaben wird ein Vernehmlassungsverfahren durchgeführt, wenn sie
-
-von grosser politischer, finanzieller, wirtschaftlicher, ökologischer, sozialer oder
-kultureller Tragweite sind oder wenn sie in erheblichem Mass ausserhalb der Bundesverwaltung vollzogen werden.
+1bis Auf ein Vernehmlassungsverfahren kann verzichtet werden, wenn das Vorhaben
+vorwiegend die Organisation oder das Verfahren von Bundesbehörden oder die
+Verteilung der Zuständigkeiten zwischen Bundesbehörden betrifft.3
 
 AS 2005 4099
 1
 SR 101
 2
 BBl 2004 533
+3
+Eingefügt durch Ziff. III des BG vom 21. Juni 2013 (Verbesserungen der Organisation
+und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687;
+BBl 2011 6793 6829).
 
 1
 
 172.061
 
-Gesetzgebung
+Bundesrat und Bundesverwaltung
 
+2 Zu anderen Vorhaben wird ein Vernehmlassungsverfahren durchgeführt, wenn sie
+
+von grosser politischer, finanzieller, wirtschaftlicher, ökologischer, sozialer oder
+kultureller Tragweite sind oder wenn sie in erheblichem Mass ausserhalb der Bundesverwaltung vollzogen werden.
 3 Ein Vernehmlassungsverfahren zu Verordnungserlassen wird bei den Kantonen
 
 durchgeführt, wenn sie in erheblichem Mass betroffen sind.
@@ -144,7 +150,6 @@ Form und Frist
 1 Das Vernehmlassungsverfahren wird schriftlich, in Papierform und in elektroni-
 
 scher Form, durchgeführt.
-
 2
 
 Vernehmlassungsgesetz
@@ -195,7 +200,7 @@ Vernehmlassungsergebnisse.
 
 Kopien oder Veröffentlichung in elektronischer Form zugänglich gemacht und
 können zu diesem Zweck technisch aufbereitet werden.
-3 Das Öffentlichkeitsgesetz vom 17. Dezember 20043 findet keine Anwendung.
+3 Das Öffentlichkeitsgesetz vom 17. Dezember 20044 findet keine Anwendung.
 
 Art. 10
 
@@ -212,7 +217,7 @@ Ausführungsbestimmungen
 
 Der Bundesrat regelt in einer Verordnung die Einzelheiten, namentlich:
 
-3
+4
 
 a.
 
@@ -230,27 +235,19 @@ d.
 
 die Behandlung der eingereichten Stellungnahmen, namentlich deren Auswertung, technische Aufbereitung, Veröffentlichung und Archivierung.
 
-SR 152.3; BBl 2004 7269
+SR 152.3
 
 3
 
 172.061
 Art. 12
 
-Gesetzgebung
+Bundesrat und Bundesverwaltung
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Parlamentsgesetz vom 13. Dezember 20024
-Art. 112 Abs. 2
-...
-2. Umweltschutzgesetz vom 7. Oktober 19835
-Art. 39 Abs. 3
-Aufgehoben
-3. Gewässerschutzgesetz vom 24. Januar 19916
-Art. 47 Abs. 2
-Aufgehoben
+…5
 Art. 13
 
 Referendum und Inkrafttreten
@@ -258,16 +255,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 20057
+Datum des Inkrafttretens: 1. September 20056
 
-4
 5
 6
-7
 
 4
 
-SR 171.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 814.01
-SR 814.20
-BRB vom 17. August 2005 (AS 2005 4102).
+Die Änderungen können unter AS 2005 4099 konsultiert werden.
+BRB vom 17. August 2005
