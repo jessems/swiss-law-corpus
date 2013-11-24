@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.623"
 title: "Reglement der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/1735/show_as_json"
+version: "2013-11-25"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/1932/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1619"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau
 
-Vom 21.12.2012 (Stand 01.01.2013)
+Vom 21.12.2012 (Stand 25.11.2013)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement regelt die Archivierung von Akten der Gerichte – mit Ausnahme der Akten der Kindes- und Erwachsenenschutzverfahren – und der Schlichtungsbehörden sowie die Aufbewahrungsdauer, die Ablieferung an das Staatsarchiv und deren Vernichtung.
+<sup>1</sup> Dieses Reglement regelt die Archivierung von Akten der Gerichte und der Schlichtungsbehörden sowie die Aufbewahrungsdauer, die Ablieferung an das Staatsarchiv und deren Vernichtung. \*
 
 ###### § 2 Aktenbegriff
 
@@ -57,7 +57,9 @@ beschliesst:
 
 ###### § 6 Reihenfolge der Archivierung
 
-<sup>1</sup> Die Archivakten sind für jedes Gericht einzeln nach Verfahrensart und Erledigungsdatum zu ordnen. Die Verbindung von Archiv- und Verfahrensnummer ist durch die elektronische Geschäftskontrolle sicherzustellen. Die Ablage erfolgt für Akten mit unterschiedlicher Aufbewahrungsdauer je gesondert.
+<sup>1</sup> Die Archivakten sind für jedes Gericht einzeln nach Verfahrensart und Archivierungsdatum zu ordnen. Die Verbindung von Archiv- und Verfahrensnummer ist durch die elektronische Geschäftskontrolle sicherzustellen. Die Ablage erfolgt für Akten mit unterschiedlicher Aufbewahrungsdauer je gesondert. \*
+
+<sup>1<sup>bis</sup></sup> Die Kindes- und Erwachsenenschutzbehörde ordnet die Akten nach Lebensdossier, beinhaltend alle einzelnen, diese Person betreffenden Verfahren. Sie legt die Rechnungsbelege nach Archivierungsdatum des betroffenen Rechenschaftsberichts und die Akten der Beistände separat ab. \*
 
 <sup>2</sup> Die Akten von besonderer historischer Bedeutung sind im Zeitpunkt der Archivierung zu bezeichnen und gesondert aufzubewahren. Ebenso sind Akten gemäss § 22 Abs. 5 (unverjährbare Verbrechen gemäss Art. 101 StGB) zu bezeichnen und gesondert aufzubewahren.
 
@@ -66,6 +68,10 @@ beschliesst:
 <sup>1</sup> Für die Archivierung sind Archivschachteln zu verwenden. Die Schachteln sind aussen gut lesbar zu beschriften und mit der im System geführten Archivnummer zu kennzeichnen.
 
 <sup>2</sup> Die Akten sind gebunden in der entsprechenden Verfahrensmappe in den Archivschachteln aufzubewahren.
+
+###### § 7a \* Aufbewahrung von Datenträgern
+
+<sup>1</sup> Die Datenträger, auf denen Tonaufzeichnungen im Zusammenhang mit der Protokollierung gespeichert werden und die sich in den Verfahrensakten befinden, können nach 10 Jahren vernichtet werden.
 
 # 3. Archivierstandort der Gerichtsakten und der Akten der Schlichtungsbehörden
 
@@ -96,15 +102,16 @@ beschliesst:
 
 <sup>1</sup> In den Archiven der Bezirksgerichte werden aufbewahrt:
 
-- a) die Prozessakten des Bezirksgerichts und der Gerichtspräsidien in streitigen und nichtstreitigen Zivilsachen, in Strafsachen sowie in Schuldbetreibungs- und Konkursangelegenheiten,
+- a) \* die Prozessakten des Bezirksgerichts in streitigen und nichtstreitigen Zivilsachen, in Strafsachen sowie in Schuldbetreibungs- und Konkursangelegenheiten,
+- a<sup>bis</sup>) \* die Akten des Kindes- und Erwachsenenschutzrechts soweit diese nicht infolge Zuständigkeitswechsel an eine andere Behörde weitergegeben worden sind,
 - b) die Strafurteile, die personenstandsrelevanten Urteile, die Urteile in Forderungsstreitigkeiten sowie im Sachenrecht (als Protokollbände mit Register),
 - c) die Testaments- und Erbvertragskontrollen sowie die Sammlung der eröffneten Verfügungen von Todes wegen.
 
 ###### § 13 Schlichtungsbehörden für Miete und Pacht; Friedensrichterinnen und Friedensrichter; Schlichtungsstelle für Gleichstellungsfragen
 
-<sup>1</sup> Die Schlichtungsbehörden für Miete und Pacht bewahren die Akten der Schlichtungsverfahren auf. Die Akten der Schlichtungsbehörden für Miete und Pacht werden dem Gerichtsarchiv des Bezirks zur Aufbewahrung übergeben, das für die spätere Vernichtung verantwortlich ist.
+<sup>1</sup> Die Schlichtungsbehörden für Miete und Pacht bewahren die Akten der Schlichtungsverfahren auf. Die Akten der Schlichtungsbehörden für Miete und Pacht werden dem Archiv des Bezirksgerichts zur Aufbewahrung übergeben, das für die spätere Vernichtung verantwortlich ist. \*
 
-<sup>2</sup> Die Friedensrichterinnen beziehungsweise Friedenrichter bewahren die Akten der Schlichtungsverfahren auf. Sie können die Akten dem Gerichtsarchiv des Bezirks zur Aufbewahrung übergeben. Diesfalls ist das Bezirksgericht für die spätere Vernichtung zuständig. Die Akten der Friedensrichterinnen beziehungsweise Friedenrichter sind spätestens bei Amtsaufgabe dem zuständigen Gerichtsarchiv abzugeben.
+<sup>2</sup> Die Friedensrichterinnen beziehungsweise Friedenrichter bewahren die Akten der Schlichtungsverfahren auf. Sie können die Akten dem Archiv des Bezirkgerichts zur Aufbewahrung übergeben. Diesfalls ist das Bezirksgericht für die spätere Vernichtung zuständig. Die Akten der Friedensrichterinnen beziehungsweise Friedenrichter sind spätestens bei Amtsaufgabe dem zuständigen Gerichtsarchiv abzugeben. \*
 
 <sup>3</sup> Die Schlichtungsstelle für Gleichstellungsfragen bewahrt die Akten der Schlichtungsverfahren auf. Sie kann diese dem Gerichtsarchiv des Spezialverwaltungsgerichts zur Aufbewahrung übergeben. Diesfalls ist das Spezialverwaltungsgericht für die spätere Vernichtung zuständig.
 
@@ -112,7 +119,7 @@ beschliesst:
 
 ###### § 14 Grundsatz
 
-<sup>1</sup> Es sind grundsätzlich alle Verwaltungsakten der Gerichte, ob in elektronischer Form oder in Papierform, aufzubewahren. Nicht aufbewahrt werden müssen Entwürfe und Notizen.
+<sup>1</sup> Es sind grundsätzlich alle Verwaltungsakten der Gerichte, ob in elektronischer Form oder in Papierform, aufzubewahren. Nicht aufbewahrt werden müssen Entwürfe und Notizen, sowie für die Entscheide nicht massgebende elektronische Notizen und E-Mails. \*
 
 ###### § 15 Generalsekretariat
 
@@ -126,7 +133,7 @@ beschliesst:
 - f) die vor Einführung der elektronischen Datenverarbeitung (EDV) geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 - g) die nach Einführung der elektronischen Datenverarbeitung (EDV) vorhandenen geschäfts- und verwaltungsrelevanten Belege,
 - h) die Geschäftsberichte der Gerichte,
-- i) die Personalakten.
+- i) \* die Personalakten (separat verschlossen).
 
 ###### § 16 Obergericht
 
@@ -140,7 +147,7 @@ beschliesst:
 <sup>1</sup> Im Archiv des Spezialverwaltungsgerichts werden aufbewahrt:
 
 - a) die geschäfts- und verwaltungsrelevanten Belege,
-- b) die Personalakten.
+- b) \* die Personalakten (separat verschlossen).
 
 ###### § 18 Zwangsmassnahmengericht
 
@@ -152,7 +159,8 @@ beschliesst:
 
 - a) die vor Einführung der Informatik geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 - b) die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege,
-- c) die Personalakten.
+- c) \* die Personalakten (separat verschlossen),
+- d) \* das Familiengericht kann die Aufbewahrung von Akten nach Mandatsbeendigung durch Berufsbeistandschaften erlauben, wenn ein Verzeichnis dieser Akten mit Standort beim Gericht geführt wird (§ 15 Abs. 2 V KESR). Akten privater Mandatsträger sind immer beim Bezirksgericht aufzubewahren.
 
 ###### § 20 Schlichtungsbehörden
 
@@ -164,18 +172,20 @@ beschliesst:
 
 <sup>1</sup> Allfällige Ansprüche ergeben sich aus den einschlägigen Bestimmungen der jeweiligen Rechtsgrundlagen.
 
-<sup>2</sup> Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Präsidentin beziehungsweise der Präsident des Gerichts, beim Spezialverwaltungsgericht die Abteilungspräsidentin beziehungsweise der Abteilungspräsident, beim Obergericht die Präsidentin beziehungsweise der Präsident des Spruchkörpers, bei dem das Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr beziehungsweise sein Archiv. Für die Behandlung von Einsichtsgesuchen gilt das Reglement der Justizleitung über die Einsicht und die Herausgabe von Akten der Gerichte des Kantons Aargau sowie die Auflage von Entscheiden für die Öffentlichkeit (bisher: LKS.2005.2).
+<sup>2</sup> Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Abteilungspräsidentin beziehungsweise der Abteilungspräsident des Bezirksgerichts beziehungsweise des Spezialverwaltungsgerichts, beim Obergericht die Präsidentin beziehungsweise der Präsident des Spruchkörpers, bei dem das Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr beziehungsweise sein Archiv. Für die Behandlung von Einsichtsgesuchen gilt das Reglement der Justizleitung über die Einsicht und die Herausgabe von Akten der Gerichte des Kantons Aargau sowie die Auflage von Entscheiden für die Öffentlichkeit (bisher: LKS.2005.2). \*
+
+<sup>3</sup> Im Kindes- und Erwachsenenschutzrecht werden Gesuche um Akteneinsicht ausschliesslich durch die zuständige Familiengerichtspräsidentin beziehungsweise den zuständigen Familiengerichtspräsidenten bewilligt, auch für die Einsicht in Akten, die bei den früheren Vormundschaftsbehörden (den Gemeinden) lagern. \*
 
 # 6. Archivbereinigung, Ablieferung an das Staatsarchiv und Vernichtung
 
 ###### § 22 Aufbewahrungsdauer
 
-<sup>1</sup> Nach Bedarf ist eine Archivbereinigung durchzuführen. Die Akten müssen anlässlich der Archivbereinigung unter Einhaltung der nachstehenden Fristen, berechnet ab Erledigung des Geschäfts beziehungsweise ab dem Zeitpunkt, ab dem sie nicht mehr dauerhaft benötigt werden (bei Gerichtsakten ab Eintritt der Rechtskraft), ausgeschieden werden und, soweit keine Ablieferungspflicht besteht, vernichtet werden. Vorbehalten bleiben abweichende Fristen gemäss übergeordnetem Recht.
+<sup>1</sup> Nach Bedarf ist eine Archivbereinigung durchzuführen. Die Akten müssen anlässlich der Archivbereinigung unter Einhaltung der nachstehenden Fristen, berechnet ab Erledigung des Geschäfts beziehungsweise ab dem Zeitpunkt, ab dem sie nicht mehr dauerhaft benötigt werden (bei Gerichtsakten ab Eintritt der Rechtskraft), ausgeschieden und, soweit keine Ablieferungspflicht besteht, vernichtet werden. Vorbehalten bleiben abweichende Fristen gemäss übergeordnetem Recht. \*
 
 <sup>2</sup> Ausgeschieden werden frühestens nach 10 Jahren:
 
 - a) die Verwaltungsakten der Gerichte im Allgemeinen,
-- b) die Prozessakten der summarischen Verfahren,
+- b) \* die Prozessakten der summarischen Verfahren, ausgenommen im Kindes- und Erwachsenenschutzrecht,
 - c) die Rechtsöffnungs- und Konkurseröffnungsakten,
 - d) die Akten aus dem Betreibungswesen,
 - e) die Prozessakten der ordentlichen oder der vereinfachten Zivilverfahren, mit Ausnahme der Verfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
@@ -192,14 +202,17 @@ beschliesst:
 - q) die Akten der Schlichtungsbehörden,
 - r) die Akten der Abteilung Steuern des Spezialverwaltungsgerichts,
 - s) die Akten der Abteilung Kausalabgaben und Enteignung des Spezialverwaltungsgerichts,
-- t) die Akten sowie die Kassen- und Verwaltungsakten des Zwangsmassnahmengerichts.
+- t) \* die Akten sowie die Kassen- und Verwaltungsakten des Zwangsmassnahmengerichts,
+- u) \* die Datenträger, die Tonaufzeichnungen im Zusammenhang mit der Protokollierung enthalten,
+- v) \* Rechnungsbelege im Kindes- und Erwachsenenschutzrecht nach Genehmigung der Rechnung und des Berichts.
 
 <sup>3</sup> Ausgeschieden werden frühestens nach 25 Jahren:
 
-- a) die Prozessakten der ordentlichen oder vereinfachten Zivilverfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen sowie entsprechende Kindes- und Erwachsenenschutzverfahren,
+- a) \* die Prozessakten der ordentlichen oder vereinfachten Zivilverfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
 - b) die Prozessakten von Strafverfahren, sofern eine Geldstrafe, eine Freiheitsstrafe oder eine sichernde Massnahme (seit 1. Januar 2007: eine Massnahmen gemäss den Art. 59–61 StGB) ausgefällt worden ist mit Ausnahme der Verfahren, bei denen eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007: Freiheitsstrafe) oder eine Sicherungsverwahrung (seit 1. Januar 2007: Verwahrung) ausgesprochen worden ist,
 - c) die Prozessakten der verwaltungsgerichtlichen Verfahren einschliesslich der versicherungsgerichtlichen Verfahren,
-- d) die Akten der Disziplinarverfahren, mit Ausnahme der Verfahren der Anwaltskommission, in dem ein dauerndes Berufsausübungsverbot ausgesprochen wurde.
+- d) die Akten der Disziplinarverfahren, mit Ausnahme der Verfahren der Anwaltskommission, in dem ein dauerndes Berufsausübungsverbot ausgesprochen wurde,
+- e) \* die Akten im Kindes- und Erwachsenenschutzrecht nach Abschluss der Massnahme.
 
 <sup>4</sup> Ausgeschieden werden frühestens nach 50 Jahren:
 
@@ -250,11 +263,55 @@ Urs Hodel
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.12.2012 | 01.01.2013 | Erlass | Erstfassung | 2013/1-18 |
+| 25.11.2013 | 25.11.2013 | § 1 Abs. 1 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 6 Abs. 1 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 7a | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 12 Abs. 1, lit. a) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 12 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 13 Abs. 1 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 13 Abs. 2 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 14 Abs. 1 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 15 Abs. 1, lit. i) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 17 Abs. 1, lit. b) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 19 Abs. 1, lit. c) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 19 Abs. 1, lit. d) | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 21 Abs. 2 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 21 Abs. 3 | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 1 | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 2, lit. b) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 2, lit. t) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 2, lit. u) | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 2, lit. v) | eingefügt | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. a) | geändert | 2013/7-34 |
+| 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. e) | eingefügt | 2013/7-34 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2012 | 01.01.2013 | Erstfassung | 2013/1-18 |
+| § 1 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 6 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 6 Abs. 1<sup>bis</sup> | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 7a | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 12 Abs. 1, lit. a) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 12 Abs. 1, lit. a<sup>bis</sup>) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 13 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 13 Abs. 2 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 14 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 15 Abs. 1, lit. i) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 17 Abs. 1, lit. b) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 19 Abs. 1, lit. c) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 19 Abs. 1, lit. d) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 21 Abs. 2 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 21 Abs. 3 | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 22 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 22 Abs. 2, lit. b) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 22 Abs. 2, lit. t) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 22 Abs. 2, lit. u) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 22 Abs. 2, lit. v) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 22 Abs. 3, lit. a) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 22 Abs. 3, lit. e) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
 
 [^1]: SAR 155.200
