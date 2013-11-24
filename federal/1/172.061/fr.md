@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Loi fédérale du 18 mars 2005 sur la procédure de consultation (Loi sur la consultation, LCo)"
 short: "LCo"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20050901-fr-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20131125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20131125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi fédérale
-sur la procédure de consultation∗
-
 172.061
-
+Loi fédérale
+sur la procédure de consultation
 (Loi sur la consultation, LCo)
-du 18 mars 2005 (Etat le 23 août 2005)
+du 18 mars 2005 (Etat le 25 novembre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 147 de la Constitution1,
@@ -62,15 +60,8 @@ al. 1, let. b, de la Constitution ou sujets au référendum prévu par l’art. 
 al. 1, let. d, ch. 3, de la Constitution, ou encore qui touchent des intérêts
 essentiels des cantons.
 
-2 Une consultation est organisée sur les autres projets qui ont une grande portée politi-
-
-que, financière, économique, écologique, sociale ou culturelle ou dont l’exécution sera
-confiée en grande partie à des organes extérieurs à l’administration fédérale.
-3 Lorsque les cantons sont particulièrement concernés par un projet d’ordonnance,
-
-ils sont consultés.
 RO 2005 4099
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -80,9 +71,19 @@ FF 2004 485
 1
 
 172.061
-Art. 4
 
-Législation
+Conseil fédéral et administration fédérale
+
+1bis Il est possible de renoncer à une consultation lorsque le projet porte principalement sur l’organisation ou les procédures des autorités fédérales, ou sur la répartition
+des compétences entre les autorités fédérales.3
+2 Une consultation est organisée sur les autres projets qui ont une grande portée politi-
+
+que, financière, économique, écologique, sociale ou culturelle ou dont l’exécution sera
+confiée en grande partie à des organes extérieurs à l’administration fédérale.
+3 Lorsque les cantons sont particulièrement concernés par un projet d’ordonnance,
+
+ils sont consultés.
+Art. 4
 
 Participation
 
@@ -141,7 +142,19 @@ de consultation, d’en assurer le déroulement, d’en rassembler les résultat
 
 consultation qu’elle a ouverte (art. 5, al. 2). Elle peut faire appel aux services de
 l’administration fédérale pour préparer la consultation et en rassembler les résultats.
+3
+
+2
+
+Introduit par le ch. III de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+
+Loi sur la consultation
+
 Art. 7
+
+172.061
 
 Forme et délai
 
@@ -152,8 +165,6 @@ ou des jours fériés, il est prolongé de manière appropriée; il peut égalem
 prolongé en fonction de la teneur ou de l’ampleur du projet.
 3 A titre exceptionnel, lorsqu’il y a urgence:
 
-2
-
 a.
 
 le délai peut être raccourci;
@@ -162,10 +173,6 @@ b.
 
 la consultation peut être menée en tout ou en partie sous la forme d’une
 conférence.
-
-Loi sur la consultation
-
-172.061
 
 4 Si une consultation est menée sous la forme d’une conférence, un procès-verbal est
 
@@ -198,7 +205,7 @@ Conseil fédéral en a pris connaissance.
 
 sur place, en en fournissant des copies ou en les publiant sous forme électronique;
 les avis peuvent être préparés à cet effet.
-3 La loi du 17 décembre 2004 sur la transparence3 n’est pas applicable.
+3 La loi du 17 décembre 2004 sur la transparence4 n’est pas applicable.
 
 Art. 10
 
@@ -215,7 +222,7 @@ Dispositions d’exécution
 
 Le Conseil fédéral règle les modalités par voie d’ordonnance, notamment:
 
-3
+4
 
 a.
 
@@ -225,6 +232,14 @@ b.
 
 le contenu du dossier soumis à consultation ainsi que la façon de le constituer et de le remettre;
 
+RS 152.3
+
+3
+
+172.061
+
+Conseil fédéral et administration fédérale
+
 c.
 
 le déroulement de la procédure de consultation par voie électronique;
@@ -233,27 +248,12 @@ d.
 
 la manière de traiter les avis reçus, notamment leur évaluation, leur préparation, leur publication et leur archivage.
 
-RS 152.3; FF 2003 1488
-
-3
-
-172.061
 Art. 12
-
-Législation
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi du 13 décembre 2002 sur le Parlement4
-Art. 112, al. 2
-...
-2. Loi du 7 octobre 1983 sur la protection de l’environnement5
-Art. 39, al. 3
-Abrogé
-3. Loi fédérale du 24 janvier 1991 sur la protection des eaux6
-Art. 47, al. 2
-Abrogé
+...5
 Art. 13
 
 Référendum et entrée en vigueur
@@ -261,16 +261,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 20057
+Date de l’entrée en vigueur: 1er septembre 20056
 
-4
 5
 6
-7
 
 4
 
-RS 171.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 814.01
-RS 814.20
-ACF du 17 août 2005 (RO 2005 4102)
+Les mod. peuvent être consultées au RO 2005 4099.
+ACF du 17 août 2005
