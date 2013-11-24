@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20111205-it-pdf-a.pdf"
+version: "2013-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20131125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20131125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio nazionale
 171.13
 
 (RCN)
-del 3 ottobre 2003 (Stato 5 dicembre 2011)
+del 3 ottobre 2003 (Stato 25 novembre 2013)
 
 Il Consiglio nazionale,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -435,8 +435,8 @@ commissioni di cui all’articolo 10.10
 
 6
 
-Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità),
-in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore
+dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 RS 161.1
 Nuovo testo giusta il n. I del D del CN del 1° ott. 2010, in vigore dal 5 dic. 2011
 (RU 2010 4543; FF 2010 5241 5247).
@@ -653,8 +653,8 @@ appellarsi all’Ufficio. La decisione dell’Ufficio è definitiva.
 
 12
 
-Abrogato dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità),
-con effetto dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+Abrogato dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), con effetto
+dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 
 9
 
@@ -741,11 +741,8 @@ Trattazione delle mozioni e dei postulati nella Camera
 1 Le mozioni accolte dall’altra Camera e le mozioni e i postulati di commissione
 
 sono trattati definitivamente al più tardi nella seconda sessione ordinaria rispettivamente dopo il loro accoglimento e il parere del Consiglio federale.
-2 Se la proposta del Consiglio federale circa una mozione o un postulato è condivisa
+2 ...17
 
-dall’autore ma è controversa in seno alla Camera, l’intervento in questione è posto in
-votazione, senza il diritto di chiedere la parola, nella sessione ordinaria successiva.
-L’articolo 46 capoversi 3 e 4 non è applicabile.17
 Art. 28b18
 
 Esame preliminare delle iniziative parlamentari nella Camera
@@ -761,10 +758,8 @@ della proposta della Commissione.
 
 esamina al più tardi nella seconda sessione ordinaria dopo la decisione del Consiglio
 degli Stati.
-4 Se la Commissione propone di non dare seguito a un’iniziativa parlamentare e se
+4 ...19
 
-l’iniziativa non è stata trattata definitivamente entro due anni dalla presentazione, la
-Camera la esamina in procedura scritta. L’articolo 46 capoverso 4 non è applicabile.
 Art. 29
 
 Cofirmatari
@@ -779,23 +774,32 @@ matari.
 16
 
 17
+
 18
+
+19
 
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans.
 di detta mod. alla fine del presente testo.
-Introdotto dal n. I del D del CN del 17 dic. 2010, in vigore dal 28 feb. 2011
-(RU 2011 637; FF 2010 7133 7141).
+Introdotto dal n. I del D del CN del 17 dic. 2010 (RU 2011 637; FF 2010 7133 7141).
+Abrogato dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e
+delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011
+6049 6085).
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans.
 di detta mod. alla fine del presente testo.
+Abrogato dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e
+delle procedure del Parlamento), con effetto dal 25 nov. 2013 (RU 2013 3693; FF 2011
+6049 6085).
 
 11
 
 171.13
-Art. 30
 
 Assemblea federale
+
+Art. 30
 
 Trattazione urgente
 
@@ -809,16 +813,23 @@ all’Ufficio per le interpellanze, salvo decisione contraria della Camera;
 b.
 
 al presidente della Camera per le interrogazioni; se il presidente nega
-l’urgenza, l’Ufficio decide definitivamente.19
+l’urgenza, l’Ufficio decide definitivamente.20
 
-3 Le interpellanze urgenti devono essere presentate il più tardi all’inizio della terza
+3 Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più
 
-seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso
-della stessa sessione.
-4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
+tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.21
+4 L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in
 
-della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
-della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
+un’interrogazione urgente.22
+
+abis.23 Dibattito d’attualità
+Art. 30a
+1 In una sessione di tre settimane, si procede a un dibattito d’attualità se 75 deputati
+ne fanno domanda il più tardi all’inizio della terza seduta della sessione.
+2 La proposta di procedere a un dibattito d’attualità indica le interpellanze urgenti
+
+che devono essere trattate.
+
 b. Ora delle domande
 Art. 31
 1 La seconda e la terza settimana della sessione iniziano con un’ora delle domande,
@@ -827,10 +838,39 @@ dedicata a questioni d’attualità; essa può protrarsi fino a 90 minuti al mas
 2 Le domande devono essere presentate per scritto, in termini succinti e senza moti-
 
 vazione, entro il mezzogiorno del mercoledì antecedente, prima della fine della
-seduta della Camera.20
+seduta della Camera.24
 3 Il testo delle domande è distribuito ai deputati prima dell’inizio della seduta; non
 
 ne è data lettura.
+20
+21
+
+22
+
+23
+
+24
+
+12
+
+Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
+modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3693; FF 2011 6049 6085).
+Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3693; FF 2011 6049 6085).
+Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione e
+delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011
+6049 6085).
+Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
+modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+
+R del Consiglio nazionale
+
+171.13
+
 4 Se l’interrogante è presente in aula, il rappresentante del Consiglio federale rispon-
 
 de brevemente. L’interrogante può porre una pertinente domanda supplementare.
@@ -839,20 +879,6 @@ de brevemente. L’interrogante può porre una pertinente domanda supplementare.
 
 mande o domande supplementari che richiedessero un esame più approfondito il
 Consiglio federale risponde per scritto, secondo la norma applicabile alle interrogazioni urgenti.
-
-19
-20
-
-12
-
-Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
-modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
-modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-
-R del Consiglio nazionale
-
-171.13
 
 c. Dichiarazioni
 Art. 32
@@ -878,7 +904,8 @@ o problemi concernenti la politica estera o la politica interna.
 2 Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una
 
 tale dichiarazione.
-d.21 Programma di legislatura
+
+d.25 Programma di legislatura
 Art. 33a
 
 Parere dei gruppi parlamentari
@@ -896,14 +923,7 @@ preliminare.
 2 Le altre proposte devono essere presentate alla commissione il più tardi 24 ore
 
 prima che questa inizi la deliberazione di dettaglio sul decreto federale.
-3 Il termine per la presentazione delle proposte è comunicato ai gruppi parlamentari
-
-e ai deputati il più tardi tre settimane prima della scadenza.
-4 Ogni membro della commissione e il Consiglio federale possono proporre alla
-
-commissione di respingere o modificare le proposte presentate.
-
-21
+25
 
 Introdotto dal n. I del D del CN del 22 giu. 2007 (Programma di legislatura), in vigore dal
 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
@@ -914,6 +934,12 @@ Introdotto dal n. I del D del CN del 22 giu. 2007 (Programma di legislatura), in
 
 Assemblea federale
 
+3 Il termine per la presentazione delle proposte è comunicato ai gruppi parlamentari
+
+e ai deputati il più tardi tre settimane prima della scadenza.
+4 Ogni membro della commissione e il Consiglio federale possono proporre alla
+
+commissione di respingere o modificare le proposte presentate.
 Art. 33c
 
 Dibattito organizzato
@@ -926,22 +952,28 @@ deliberazione di dettaglio) si procede a un dibattito organizzato secondo l’ar
 missione incaricata dell’esame preliminare inizi a deliberare sul decreto federale.
 3 Per ogni gruppo parlamentare il tempo di parola è di almeno 10 minuti.
 
-e.22 Rapporto di gestione del Consiglio federale
+e.26 Rapporto di gestione del Consiglio federale
 Art. 33cbis
 Di norma, i consiglieri federali e il cancelliere della Confederazione difendono
 dinanzi alla Camera le parti del rapporto di gestione del Consiglio federale concernenti rispettivamente il loro dipartimento e la Cancelleria federale.
 
-f.23 Immunità relativa
+f.27 Immunità relativa
 Art. 33cter
 La Commissione dell’immunità è competente per trattare le richieste di soppressione
 dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
 
 Sezione 3: Organizzazione delle sedute della Camera
-Art. 33d24
+Art. 33d28
 
 Sessioni
 
 1 Di norma, la Camera si riunisce:
+
+26
+27
+28
+
+14
 
 a.
 
@@ -952,26 +984,20 @@ b.
 
 almeno una volta all’anno in una sessione speciale di al massimo una settimana, per quanto vi siano sufficienti oggetti pronti per essere trattati.
 
-2 È fatta salva la convocazione di sessioni straordinarie (art. 2 LParl).
-
-22
-23
-24
-
-14
-
 Introdotto dal n. I del D del CN del 19 dic. 2008 (Rapporto di gestione del Consiglio
 federale), in vigore dal 1° mar. 2009 (RU 2009 699; FF 2008 939 949).
-Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità),
-in vigore dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
+Introdotto dal n. I del D del CN del 30 set. 2011 (Commissione dell’immunità), in vigore
+dal 5 dic. 2011 (RU 2011 4633; FF 2010 6497 6537).
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
 R del Consiglio nazionale
 
-Art. 34
-
 171.13
+
+2 È fatta salva la convocazione di sessioni straordinarie (art. 2 LParl).
+
+Art. 34
 
 Orari
 
@@ -1057,14 +1083,13 @@ LParl, se ne indica anche questa ragione;
 f.
 
 le comunicazioni del presidente.
-
-2 Il verbale va sottoposto per approvazione al presidente.
-
 15
 
 171.13
 
 Assemblea federale
+
+2 Il verbale va sottoposto per approvazione al presidente.
 
 Art. 37
 
@@ -1083,7 +1108,7 @@ Il presidente accerta se la Camera è in numero legale:
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale25;
+conformemente all’articolo 159 capoverso 3 della Costituzione federale29;
 
 b.
 
@@ -1129,9 +1154,7 @@ Domanda e concessione della parola
 
 raggruppare gli oratori per temi o provvedere a un adeguato avvicendamento delle
 lingue e delle opinioni.
-4 I portavoce dei gruppi parlamentari e i proponenti parlano prima degli altri deputati.
-
-25
+29
 
 16
 
@@ -1141,6 +1164,7 @@ R del Consiglio nazionale
 
 171.13
 
+4 I portavoce dei gruppi parlamentari e i proponenti parlano prima degli altri deputati.
 5 Sullo stesso oggetto nessuno può prendere la parola più di due volte.
 6 I relatori delle commissioni e il rappresentante del Consiglio federale ricevono la
 
@@ -1230,8 +1254,8 @@ II:
 
 dibattito organizzato
 
-IIIa:26 dibattito dei gruppi
-IIIb:27 dibattito dei gruppi breve
+IIIa:30 dibattito dei gruppi
+IIIb:31 dibattito dei gruppi breve
 IV: dibattito breve
 V: procedura scritta.
 2 Contemporaneamente al programma della sessione l’Ufficio decide in quale forma
@@ -1242,9 +1266,14 @@ saranno discussi gli oggetti in deliberazione.
 rappresentante del Consiglio federale possono chiedere la parola su ogni oggetto in
 deliberazione.
 4 Indipendentemente dalla forma della discussione, le iniziative parlamentari, le
-mozioni e i postulati possono essere motivati oralmente dai rispettivi autori. Gli
-interpellanti ricevono la parola se viene decisa la discussione.
+mozioni e i postulati possono essere motivati oralmente dai rispettivi autori. Ha
+inoltre diritto di parola chi per primo ha proposto la reiezione dell’intervento. Gli
+interpellanti ricevono la parola se viene decisa la discussione.32
+5 Indipendentemente dalla forma della discussione, in occasione dell’esame prelimi-
 
+nare di un’iniziativa cantonale un deputato del Cantone che ha depositato l’iniziativa
+può motivarla oralmente a condizione che sia stato designato dalla maggioranza dei
+deputati del Cantone interessato.33
 Art. 47
 
 Dibattito organizzato
@@ -1252,10 +1281,30 @@ Dibattito organizzato
 1 Si può procedere a un dibattito organizzato in particolare:
 
 a.
+30
+31
+32
+
+33
+
+18
 
 per il dibattito d’entrata in materia;
+Originario n. III. Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Introdotta n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in
+vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Nuovo testo giusta il n. I del D del CN del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3693; FF 2011 6049 6085).
+Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione
+e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011
+6049 6085).
+
+R del Consiglio nazionale
 
 b.
+
+171.13
 
 per deliberare su un’interpellanza o su un rapporto.
 
@@ -1269,33 +1318,21 @@ tempo di parola che loro spetta.
 5 Ai deputati che non fanno parte di nessun gruppo è messa a disposizione una con-
 
 grua parte del tempo di parola complessivo.
-26
-27
-
-18
-
-Originario n. III. Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-Introdotta n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in
-vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-
-R del Consiglio nazionale
-
 Art. 48
 
-171.13
-
-Dibattito dei gruppi e dibattito breve28
+Dibattito dei gruppi e dibattito breve34
 
 1 Nel dibattito dei gruppi hanno diritto di parola soltanto i portavoce dei gruppi
+
 parlamentari e i proponenti. Nel dibattito dei gruppi ridotto il tempo di parola previsto per il dibattito di entrata in materia dall’articolo 44 è dimezzato, eccezion fatta
 per il tempo di parola assegnato agli altri oratori di cui all’articolo 44 capoverso 1
-lettera d.29
+lettera d.35
 2 Nel dibattito breve, hanno diritto di parola soltanto i relatori delle minoranze delle
 
 commissioni.
 2bis Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha
 
-diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.30
+diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.36
 3 Rimane salvo in ogni caso l’articolo 46 capoversi 3 e 4.
 
 Art. 49
@@ -1319,18 +1356,10 @@ termine per l’inoltro delle proposte.
 4 Le proposte sono sottoposte all’esame preliminare della commissione di merito a
 
 richiesta della commissione medesima o se la Camera lo decide.
-5 Le proposte concernenti oggetti in deliberazione discussi nelle forme I–III possono
 
-essere motivate oralmente. Quelle concernenti oggetti discussi nelle forme IV e V
-possono essere motivate soltanto per scritto.
-6 Se sono presentate più proposte di ugual tenore in merito ad oggetti in deliberazio-
-
-ne discussi nelle forme I–III, è data la parola a chi ha presentato la prima proposta.
-Gli altri proponenti possono fare una breve dichiarazione supplementare.
-
-28
-29
-30
+34
+35
+36
 
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
@@ -1342,9 +1371,19 @@ in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 19
 
 171.13
-Art. 51
 
 Assemblea federale
+
+5 Le proposte concernenti oggetti in deliberazione discussi nelle forme I–III possono
+
+essere motivate oralmente. Quelle concernenti oggetti discussi nelle forme IV e V
+possono essere motivate soltanto per scritto. Rimane salvo l’articolo 46 capoversi 3
+e 4.37
+6 Se sono presentate più proposte di ugual tenore in merito ad oggetti in deliberazio-
+
+ne discussi nelle forme I–III, è data la parola a chi ha presentato la prima proposta.
+Gli altri proponenti possono fare una breve dichiarazione supplementare.
+Art. 51
 
 Mozioni d’ordine
 
@@ -1389,6 +1428,18 @@ redazionale.
 2 Il testo messo a punto è nuovamente sottoposto alla Camera per approvazione in
 blocco.
 
+37
+
+20
+
+Introdotto dal n. I del D del CN del 21 giu. 2013 (Miglioramento dell’organizzazione
+e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3693; FF 2011
+6049 6085).
+
+R del Consiglio nazionale
+
+171.13
+
 Sezione 5: Votazioni
 Art. 55
 
@@ -1402,13 +1453,6 @@ Espressione del voto
 
 1 Le votazioni si svolgono di norma mediante procedimento elettronico.
 2 Nessun deputato è obbligato a votare.
-
-20
-
-R del Consiglio nazionale
-
-171.13
-
 3 Il voto per rappresentanza è escluso.
 4 I relatori votano dal loro scanno; gli altri deputati dal loro banco.
 
@@ -1420,7 +1464,7 @@ Pubblicazione dei dati relativi alle votazioni
 
 voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 2 Il presidente comunica il risultato della votazione.
-3 Il risultato è pubblicato sotto forma di elenco nominativo.31
+3 Il risultato è pubblicato sotto forma di elenco nominativo.38
 4 Sull’elenco nominativo si menziona per ogni deputato se:
 
 a.
@@ -1443,9 +1487,9 @@ e.
 
 è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio
 della seduta, ha annunciato la sua assenza per l’intera durata della stessa a
-causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl o a causa di maternità, infortunio o malattia.32
+causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl o a causa di maternità, infortunio o malattia.39
 
-5 ...33
+5 ...40
 
 Art. 58
 
@@ -1454,6 +1498,23 @@ elettronico
 
 In caso di deliberazione segreta o di difetto dei dispositivi elettronici di voto, la
 votazione avviene per alzata e seduta o per appello nominale.
+
+38
+39
+40
+
+Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
+modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; 2010 5261 5271).
+Abrogato dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
+con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
+
+21
+
+171.13
+
+Assemblea federale
+
 Art. 59
 
 Votazione per alzata e seduta
@@ -1462,11 +1523,6 @@ Votazione per alzata e seduta
 
 risultato della votazione sia manifesto.
 2 I voti sono conteggiati in ogni caso:
-
-31
-32
-33
-34
 
 a.
 
@@ -1480,19 +1536,7 @@ c.
 
 nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
 della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale34.
-Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
-modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; 2010 5261 5271).
-Abrogato dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-con effetto dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
-RS 101
-
-21
-
-171.13
-
-Assemblea federale
+della Costituzione federale41.
 
 Art. 60
 
@@ -1521,6 +1565,11 @@ Accesso all’aula della Camera e alle sale laterali
 1 Durante la sessione hanno accesso all’aula della Camera e alle sale laterali (sala dei
 
 passi perduti e anticamera):
+
+41
+
+22
+
 a.
 
 i membri delle Camere federali;
@@ -1543,8 +1592,13 @@ e.
 i collaboratori che accompagnano il consigliere federale, il cancelliere della
 Confederazione o il membro del Tribunale federale, per quanto lo richieda la
 loro funzione;
+RS 101
+
+R del Consiglio nazionale
 
 f.
+
+171.13
 
 i fotografi e i cameraman provvisti di una tessera di legittimazione rilasciata
 dai Servizi del Parlamento.
@@ -1563,12 +1617,6 @@ vengono fatte sgombrare.
 
 sale laterali e alle tribune; in particolare, può limitare temporaneamente il diritto di
 accedere alle tribune in caso di forte affollamento.
-22
-
-R del Consiglio nazionale
-
-171.13
-
 6 Il presidente può altresì disciplinare l’uso dei locali nei giorni fuori sessione.
 
 Art. 62
@@ -1593,15 +1641,27 @@ Art. 63
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio nazionale del 22 giugno 199035 è abrogato.
+Il regolamento del Consiglio nazionale del 22 giugno 199042 è abrogato.
 Art. 64
 
 Disposizioni transitorie per la verifica dei poteri
 
 1 Fino all’entrata in vigore dell’articolo 189 capoverso 1 lettera f della Costituzione
 
-federale nel tenore del 12 marzo 200036, la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
+federale nel tenore del 12 marzo 200043, la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
 2 La Camera decide inoltre sui ricorsi:
+42
+43
+
+[RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782,
+1999 161 2612]
+RS 101. Questo art. è entrato in vigore il 1° gen. 2007.
+
+23
+
+171.13
+
+Assemblea federale
 
 a.
 
@@ -1622,20 +1682,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-35
-36
-
-[RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-RS 101. Questo art. è entrato in vigore il 1° gen. 2007.
-
-23
-
-171.13
-
-Assemblea federale
-
-Disposizioni transitorie della modifica del 3 ottobre 200837
+Disposizioni transitorie della modifica del 3 ottobre 200844
 1. Disposizione transitoria dell’articolo 15
 Un gruppo parlamentare che, secondo l’articolo 15 capoverso 1 lettera a, ha diritto a
 seggi supplementari nelle commissioni, li ottiene all’entrata in vigore della presente
@@ -1645,7 +1692,7 @@ Gli articoli 28a e 28b si applicano alle iniziative parlamentari, alle mozioni e
 postulati non ancora presentati al momento dell’entrata in vigore della modifica del
 3 ottobre 2008.
 
-37
+44
 
 24
 
