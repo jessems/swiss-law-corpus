@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accord révisé du 15 avril 1994 sur les marchés publics"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20130101-fr-pdf-a.pdf"
+version: "2013-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20131126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20131126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19941
 Instrument de ratification déposé par la Suisse le 19 décembre 1995
 Entré en vigueur pour la Suisse le 1er janvier 1996
 
-(Etat le 1er janvier 2013)
+(Etat le 26 novembre 2013)
 
 Les Parties au présent accord (ci-après dénommées les «Parties»),
 reconnaissant qu’un cadre multilatéral efficace de droits et d’obligations concernant
@@ -50,7 +50,7 @@ conviennent de ce qui suit:
 1
 2
 
-Art. 1er al. 1 ch. 1 de l’AF du 8 déc. 1994 (RO 1995 2116).
+Art. 1 al. 1 ch. 1 de l’AF du 8 déc. 1994 (RO 1995 2116).
 RS 0.632.231.421
 
 1
@@ -1749,81 +1749,139 @@ Parties.
 
 Tarifs douaniers
 
-Champ d’application de l’accord le 1er janvier 1996
+Champ d’application de l’accord le 26 novembre 201317
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
+Arménie
 Belgique
 Canada
+Chine
+Hong Kong
+Taïwan (Taipei chinois)
 Corée (Sud)
 Espagne
 Etats-Unis
 Finlande
 France
+Islande
 Israël
 Japon
+Liechtenstein
 Norvège
+Pays-Bas
+Aruba
+Singapour
 Suède
 Suisse
-Communauté européenne
+Union européennea
 
+15 septembre
 30 décembre
 22 décembre
+
+2011 A
+1994
+1995
+
+15 septembre
+1er janvier
+1er janvier
+
+2011
+1996
+1996
+
+19 juin
+15 juillet
 22 décembre
 30 décembre
 1er décembre
 30 décembre
 30 décembre
+28 avril
 31 décembre
 5 décembre
+18 septembre
 7 décembre
+
+1997 A
+2009
+1995
+1994
+1995
+1994
+1994
+2001 A
+1995
+1995
+1997 A
+1994
+
+19 juin
+15 juillet
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+28 avril
+1er janvier
+1er janvier
+18 septembre
+1er janvier
+
+1997
+2009
+1996
+1996
+1996
+1996
+1996
+2001
+1996
+1996
+1997
+1996
+
+25 octobre
+20 octobre
 22 décembre
 19 décembre
 30 décembre
 
+1996
+1997 A
+1994
+1995
+1994
+
+25 octobre
+20 octobre
+1er janvier
+1er janvier
+1er janvier
+
+1996
+1997
+1996
+1996
+1996
+
+a
+
+Union européenne en ce qui concerne ses 28 Etats parties (avec date d’entrée en vigueur):
+Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Grèce, Irlande,
+Italie, Luxembourg, Pays-Bas, Portugal, Suède, Royaume-Uni, 1er janvier 1996; Chypre,
+Estonie, Hongrie, Lettonie, Lituanie, Malte, Pologne, République tcheque, Slovaquie,
+Slovénie, 1er mai 2004; Bulgarie et Roumanie, 1er janvier 2007; Croatie, 1er juillet 2013.
+
+17
+
+RO 1996 609, 2014 97. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
+
 32
-
-Entrée en vigueur
-
-1994
-1995
-1995
-1994
-1995
-1994
-1994
-1995
-1995
-1994
-1994
-1995
-1994
-
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996

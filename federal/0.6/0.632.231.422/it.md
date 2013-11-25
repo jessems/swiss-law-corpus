@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accordo riveduto del 15 aprile 1994 sugli appalti pubblici"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20130101-it-pdf-a.pdf"
+version: "2013-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20131126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20131126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’8 dicembre 19942
 Ratificato con strumento depositato dalla Svizzera il 19 dicembre 1995
 Entrato in vigore per la Svizzera il 1° gennaio 1996
 
-(Stato 1° gennaio 2013)
+(Stato 26 novembre 2013)
 
 Le Parti contraenti del presente Accordo (qui di seguito denominate le «Parti»);
 riconosciuta la necessità di creare un quadro multilaterale efficace di diritti e obblighi concernenti le leggi, i regolamenti, le procedure e le pratiche in materia di appalti pubblici, al fine di realizzare l’espansione e una più avanzata liberalizzazione del
@@ -43,14 +43,13 @@ accettarlo e ad aderirvi;
 avendo avviato nuovi negoziati conformemente a questi obiettivi;
 hanno convenuto quanto segue:
 RU 1996 609; FF 1994 IV 1
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 Art. 1 cpv. 1 n. del DF dell’8 dic. 1994 (RU 1995 2116).
 3
 RS 0.632.231.421
-
-1
 
 1
 
@@ -1662,63 +1661,114 @@ talune Parti.
 
 Appalti pubblici. Acc. del 1994
 
-Campo d’applicazione il 1° gennaio 1996
+Campo d’applicazione il 26 novembre 201318
 Stati partecipanti
 
 Ratificazione
 
+Entrata in vigore
+
+Armenia
 Belgio
 Canada
+Cina
+Hong Kong
+Taiwan (Taipei cinese)
 Corea (Sud)
 Finlandia
 Francia
 Giappone
+Islanda
 Israele
+Liechtenstein
 Norvegia
+Paesi-Bassi
+Aruba
+Singapore
 Spagna
 Stati Uniti
 Svezia
 Svizzera
-CE
+Unione europeaa
 
+15 settembre
 30 dicembre
 22 dicembre
+
+2011 A
+1994
+1995
+
+15 settembre
+1° gennaio
+1° gennaio
+
+2011
+1996
+1996
+
+19 giugno
+15 luglio
 22 dicembre
 30 dicembre
 30 dicembre
 5 dicembre
+28 aprile
 31 dicembre
+18 settembre
 7 dicembre
+
+1997 A
+2009
+1995
+1994
+1994
+1995
+2001 A
+1995
+1997 A
+1994
+
+19 giugno
+15 luglio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+28 aprile
+1° gennaio
+18 settembre
+1° gennaio
+
+1997
+2009
+1996
+1996
+1996
+1996
+2001
+1996
+1997
+1996
+
+25 ottobre
+20 ottobre
 30 dicembre
 1° dicembre
 22 dicembre
 19 dicembre
 30 dicembre
 
-Entrata in vigore
-
-1994
-1995
-1995
-1994
-1994
-1995
-1995
-1994
+1996
+1997 A
 1994
 1995
 1994
 1995
 1994
 
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
+25 ottobre
+20 ottobre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1726,18 +1776,25 @@ Entrata in vigore
 1° gennaio
 
 1996
+1997
 1996
 1996
 1996
 1996
 1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
+
+a
+
+Unione europea concernente i suoi ventotto stati membri (con la data d’entrata in vigore):
+Austria, Belgio, Danimarca, Germania, Grecia, Finlandia, Francia, Irlanda, Italia,
+Lussemburgo, Paesi Bassi, Portogallo, Spagna, Svezia, Regno Unito, 1° gen. 1996; Cipro,
+Repubblica ceca, Estonia, Ungheria, Lettonia, Lituania, Malta, Polonia, Slovacchia, Slovenia, 1° mag. 2004; Bulgaria e Romania, 1° gen. 2007; Croazia, 1° lug. 2013.
+
+18
+
+RU 1996 609 e 2014 97.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 31
 
