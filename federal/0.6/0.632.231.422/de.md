@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Revidiertes Übereinkommen vom 15. April 1994 über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20130101-de-pdf-a.pdf"
+version: "2013-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20131126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20131126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Dezember 1995
 In Kraft getreten für die Schweiz am 1. Januar 1996
 
-(Stand am 1. Januar 2013)
+(Stand am 26. November 2013)
 
 Die Parteien dieses Übereinkommens (im folgenden «die Vertragsparteien»
 genannt),
@@ -1579,82 +1579,124 @@ Hilfe aufzuheben, findet dieses Übereinkommen keine Anwendung auf Beschaffungen
 
 Öffentliches Beschaffungswesen. Übereink. von 1994
 
-Geltungsbereich des Übereinkommens am 1. Januar 1996
+Geltungsbereich am 26. November 201313
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Armenien
 Belgien
+China
+Hongkong
+Taiwan (Chinesisches Taipei)
+Europäische Uniona
 Finnland
 Frankreich
+Island
 Israel
 Japan
 Kanada
 Korea (Süd-)
+Liechtenstein
+Niederlande
+Aruba
 Norwegen
 Schweden
 Schweiz
 Spanien
+Singapur
 Vereinigte Staaten von Amerika
-Europäische Gemeinschaft
 
-30. Dezember
-30. Dezember
-30. Dezember
-31. Dezember
-5. Dezember
-22. Dezember
-22. Dezember
+15. September 2011 B
+30. Dezember 1994
+
+15. September 2011
+1. Januar
+1996
+
+19. Juni
+1997 B
+15. Juli
+2009
+30. Dezember 1994
+30. Dezember 1994
+30. Dezember 1994
+28. April
+2001 B
+31. Dezember 1995
+5. Dezember 1995
+22. Dezember 1995
+22. Dezember 1995
+18. September 1997 B
+
+19. Juni
+1997
+15. Juli
+2009
+1. Januar
+1996
+1. Januar
+1996
+1. Januar
+1996
+28. April
+2001
+1. Januar
+1996
+1. Januar
+1996
+1. Januar
+1996
+1. Januar
+1996
+18. September 1997
+
+25. Oktober
 7. Dezember
 22. Dezember
 19. Dezember
 30. Dezember
+20. Oktober
 1. Dezember
-30. Dezember
 
-Inkrafttreten
+25. Oktober
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+20. Oktober
+1. Januar
 
-1994
-1994
-1994
-1995
-1995
-1995
-1995
+1996
 1994
 1994
 1995
 1994
+1997 B
 1995
-1994
-
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
 
 1996
 1996
 1996
 1996
 1996
+1997
 1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
+
+a
+
+Europäische Union in Bezug auf ihre 28 Mitgliedstaaten (mit Datum des Inkrafttretens):
+Belgien, Dänemark, Deutschland, Finnland, Frankreich, Griechenland, Irland, Italien,
+Luxemburg, Niederlande, Österreich, Portugal, Spanien, Schweden, Vereinigtes Königreich, 1. Januar 1996; Estland, Lettland, Litauen, Malta, Polen, Slowakei und Slowenien,
+Tschechische Republik, Ungarn, Zypern, 1. Mai 2004; Bulgarien und
+Rumänien, 1. Januar 2007; Kroatien, 1. Juli 2013
+
+13
+
+AS 1996 609 und 2014 97. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 33
 
