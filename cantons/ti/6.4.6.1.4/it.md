@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2013-03-12"
-source: "https://www.lexfind.ch/tolv/123887/it"
+version: "2013-11-26"
+source: "https://www.lexfind.ch/tolv/123891/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 6.4.6.1.4
 Decreti esecutivi
 in materia tariffale non inseriti nella
-Raccolta leggi
+Raccolta delle leggi
 DE conc. la determinazione della tariffa di osteodensitometria mediante assorziometria a doppia
 energia ai raggi X (DEXA) per istituti di cura - 26 novembre 1997 (BU 1997, 526).
 DE conc. la determinazione della tariffa di osteodensitometria mediante assorziometria a doppia
@@ -50,8 +50,6 @@ DE conc. l’accordo sottoscritto tra l’Istituto Radiologico Collegiata, Belli
 ticinese degli assicuratori malattia (FTAM), Bellinzona - 18 dicembre 2001 (BU 2002, 53).
 DE conc. la convenzione sottoscritta tra il NL Neolab SA, Novazzano e la Federazione ticinese
 degli assicuratori malattia (FTAM), Bellinzona - 22 gennaio 2002 (BU 2002, 72).
-
-1
 
 DE conc. l’accordo tariffale sottoscritto tra la Fondazione San Donato, Intragna e santésuisse
 Ticino, Bellinzona - 23 aprile 2002 (BU 2002, 138).
@@ -96,8 +94,6 @@ a domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 20
 DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso il Cardiocentro
 Ticino (CCT) - 26 maggio 2004 (BU 2004, 237).
 
-2
-
 DE conc. la convenzione sottoscritta tra il LAS Laboratorio di analisi speciali chimico-cliniche SA,
 Breganzona e santésuisse Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 265).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone anziane
@@ -141,8 +137,6 @@ Arzo e santésuisse, per il reparto denominato ad alto contenuto sanitario - 30 
 2006, 253).
 DE conc. l’accordo sul valore del punto TarMed tra gli istituti dell’Ente ospedaliero cantonale
 (EOC), Bellinzona, l’Organizzazione sociopsichiatrica cantonale (OSC), Mendrisio e santésuisse 22 agosto 2006 (BU 2006, 408).
-
-3
 
 DE conc. la modifica dell’Allegato 2 alla convenzione stipulata tra l’Ente ospedaliero cantonale
 (EOC) e santésuisse, per il sistema di fatturazione secondo APDRG e per le tariffe di riabilitazione
@@ -189,8 +183,6 @@ domicilio (ABAD), Bellinzona e santésuisse per la retribuzione delle prestazion
 cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 331).
 DE conc. la convenzione sottoscritta tra l’Associazione per l’assistenza e la cura a domicilio del
 comprensorio Malcantone Vedeggio MAGGIO, Agno e santésuisse per la retribuzione delle
-
-4
 
 prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU
 2007, 343).
@@ -240,8 +232,6 @@ TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di San
 Rocco, Lugano e santésuisse - 24 aprile 2007 (BU 2007, 442).
 
-5
-
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Fondazione Varini, Orselina e
 santésuisse - 24 aprile 2007 (BU 2007, 458).
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ospedale Malcantonese, Castelrotto e
@@ -286,13 +276,8 @@ santésuisse - 21 maggio 2008 (BU 2008, 450).
 DE conc. la modifica dell’accordo tariffale per la retribuzione delle prestazioni ambulatoriali
 eseguite presso la Fondazione Cardiocentro Ticino, Lugano ad eccezione di quanto previsto
 
-6
-
 nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 21 maggio 2008 (BU
 2008, 452).
-DE conc. la convenzione e i relativi allegati stipulati tra l’ente ospedaliero cantonale (EOC) e
-santésuisse, per il sistema di fatturazione secondo APDRG e per le tariffe di riabilitazione - 21
-maggio 2008 (BU 2008, 455).
 DE conc. la tariffa applicabile per trattamenti ambulatoriali di riabilitazione cardiocircolatoria presso
 l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 21 maggio 2008 (BU 2008, 464).
 DE conc. la modifica dell’accordo tariffale stipulato tra la Fondazione Cardiocentro Ticino, Lugano
@@ -330,12 +315,10 @@ DE conc. la modifica della convenzione sottoscritta tra le Case per anziani rapp
 ticinese per case per anziani (ATCA) e santésuisse - 26 agosto 2009 (BU 2009, 434).
 DE conc. la modifica della convenzione sottoscritta tra il Centro sociosanitario Casa anziani di
 Vallemaggia, Cevio e santésuisse - 26 agosto 2009 (BU 2009, 436).
-
-7
-
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa per appartamenti protetti,
 Capriasca e santésuisse, per quanto attiene alla retribuzione delle prestazioni eseguite - su
 prescrizione medica - da personale infermieristico diplomato - 26 agosto 2009 (BU 2009, 438).
+
 DE conc. l’accordo tariffale sottoscritto tra le Case per anziani contraenti e santésuisse - 26 agosto
 2009 (BU 2009, 441).
 DE conc. la modifica dell’Allegato 2 alla convenzione sottoscritta tra l’Ente Ospedaliero Cantonale
@@ -376,12 +359,10 @@ santésuisse - 20 gennaio 2010 (BU 2010, 61).
 DE conc. la modifica dell’Allegato 4 alla convenzione con l’Istituto E.A.H.A. di riabilitazione
 cardiocircolatoriale ambulatoriale (EAHA IRCAm) Vezia, per quanto attiene alle prestazioni di
 riabilitazione cardiocircolatoria ambulatoriale - 20 gennaio 2010 (BU 2010, 74).
-
-8
-
 DE conc. la modifica dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
 ambulatoriali eseguite presso la Fondazione Cardiocentro Ticino, Lugano ad eccezione di quanto
 previsto nell’accordo TarMed - 20 gennaio 2010 (BU 2010, 76).
+
 DE conc. la modifica dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
 ambulatoriali eseguite presso la Clinica Santa Chiara SA, Locarno ad eccezione di quanto previsto
 nell’accordo TarMed - 20 gennaio 2010 (BU 2010, 77).
@@ -423,14 +404,12 @@ santésuisse - 22 febbraio 2011 (BU 2011, 189).
 DE conc. l’accordo di modifica del valore del punto per l’Elenco delle Analisi sottoscritto tra il
 Servizio trasfusionale della Svizzera italiana, Fondazione Croce Rossa Svizzera, Lugano e
 santésuisse - 22 febbraio 2011 (BU 2011, 198).
-
-9
-
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Centro sociosanitario Casa Anziani,
 Cevio e santésuisse, per quanto attiene alle cure acute e transitorie in ambito stazionario - 31
 maggio 2011 (BU 2011, 375).
 DE conc. la convenzione e i relativi allegati sottoscritti tra le Case per anziani e santésuisse per
 quanto attiene alle cure in ambito stazionario - 31 maggio 2011 (BU 2011, 383).
+
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa Anziani Malcantonese,
 Fondazione G. e G. Rossi, Castelrotto e santésuisse, per quanto attiene alle cure acute e
 transitorie in ambito stazionario - 31 maggio 2011 (BU 2011, 393).
@@ -467,13 +446,11 @@ DE conc. la convenzione sottoscritta tra l’Istituto per anziani San Carlo, Loc
 pagamento delle spese di trasporto degli ospiti - 13 aprile 2012 (BU 2012, 193).
 DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione Provvida Madre,
 Balerna e tarifsuisse - 17 aprile 2012 (BU 2012, 225).
-
-10
-
 DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione OTAF, Sorengo e
 tarifsuisse - 17 aprile 2012 (BU 2012, 228).
 DE conc. le convenzioni sottoscritte tra la Clinica Fondazione Giorgio Varini, Orselina e gli
 assicuratori malattie - 29 maggio 2012 (BU 2012, 360).
+
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie 10 luglio 2012 (BU 2012, 418).
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie, per quanto concerne le cure somatiche acute - 10 luglio 2012 (BU 2012, 419).
@@ -486,9 +463,43 @@ DE conc. le convenzioni sottoscritte tra la Clinica Viarnetto, Pregassona e gli 
 DE conc. l’accordo di proroga della convenzione sottoscritta con la Fondazione Provvida Madre,
 Balerna - 12 marzo 2013 (BU 2013, 206).
 DE conc. l’accordo di proroga della convenzione sottoscritta con la Fondazione OTAF, Sorengo 12 marzo 2013 (BU 2013, 207).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra le Case di cura rappresentate
+dall’Associazione dei Comuni in ambito socio-sanitario (ACAS) e gli assicuratori malattie - 14
+maggio 2013 (BU 2013, 292).
+DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsana, Progrés,
+Sansan, Avanex, Maxi.ch, Indivo) e il Centro dialisi Dialogo SA, per la remunerazione di prestazioni
+di dialisi - 14 maggio 2013 (BU 2013, 292).
+DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 14 maggio 2013 (BU 2013, 293).
+DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
+malattie, per quanto concerne le cure somatico acute - 28 maggio 2013 (BU 2013, 345).
+DE conc. le convenzioni sottoscritte tra l’Organizzazione sociopsichiatrica cantonale, Mendrisio e
+gli assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 25 giugno 2013 (BU
+2013, 363).
+DE conc. le convenzioni sottoscritte tra la Clinica Fondazione Varini, Orselina e gli assicuratori
+malattie - 25 giugno 2013 (BU 2013, 364).
+DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e
+Ingrado, Lugano, per la remunerazione di contributi per la cura ambulatoriale di pazienti
+tossicodipendenti mediante terapie controllate dal medico con prescrizione di medicamenti
+sostitutivi - 25 giugno 2013 (BU 2013, 365).
+DE conc. la convenzione trariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e
+Comunità familiare (Antenna Icaro), Lugano, per la remunerazione di contributi per la cura
+ambulatoriale di pazienti tossicodipendenti mediante terapie controllate dal medico con
+prescrizione di medicamenti sostitutivi - 25 giugno 2013 (BU 2013, 366).
+DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsana, Progrés,
+Sansan, Avanex, Maxi.ch, Indivo) e l’Ente Ospedaliero Cantonale, per la remunerazione di
+prestazioni di dialisi - 25 giugno 2013 (BU 2013, 367).
+DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsana, Progrés,
+Sansan, Avanex, Maxi.ch, Indivo) e l’Ente Ospedaliero Cantonale, per il trattamento di casi e la
+
+remunerazione di prestazioni non disciplinate da SwissDRG in relazione al trapianto di cellule
+staminali ematopoietiche - 25 giugno 2013 (BU 2013, 367).
+DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie 10 settembre 2013 (BU 2013, 425).
+DE conc. le convenzioni sottoscritte tra la Clinica Sant’Anna, Sorengo e gli assicuratori malattie 26 novembre 2013 (BU 2014, 25).
+DE conc. le convenzioni sottoscritte tra la Clinica Ars Medica, Gravesano e gli assicuratori malattie
+- 26 novembre 2013 (BU 2014, 26).
+DE conc. le convenzioni sottoscritte tra l’Ente ospedaliero cantonale (EOC) e gli assicuratori
+malattie - 26 novembre 2013 (BU 2014, 27).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
-091/814.30.10
-
-11
+091/814.30.10.
