@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.002"
 title: "Arrêté sur l'organisation de la réforme de l'Etat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62894/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/226003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11949"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 sur l'organisation de la réforme de l'Etat
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -61,23 +60,14 @@ b) les départements et leurs services;
 c) les services centraux de l'Etat;
 d) la Conférence des secrétaires généraux.
 
-o
-
-FO 2006 N 19
-1)
-RSN 601
-2)
-RSN 152.510
-3)
-RSN 152.100
-4)
-RSN 152.100.001
-5)
-RSN 152.107.10
-6)
-RSN 152.109.10
-7)
-RSN 152.100.09
+FO 2006 No 19
+1) RSN 601
+2) RSN 152.510
+3) RSN 152.100
+4) RSN 152.100.001
+5) RSN 152.107.10
+6) RSN 152.109.10
+7) RSN 152.100.09
 
 1
 
@@ -119,7 +109,9 @@ d'Etat pour mener la réforme de l'Etat sont:
 a) le service financier;
 b) le service des ressources humaines;
 c) le service juridique;
-d) le service informatique de l'Entité neuchâteloise.
+d) le service informatique de l'Entité neuchâteloise;
+e) le service des bâtiments;
+f) le service de statistique.
 2
 
 Afin d'assurer la cohérence de l'ensemble des projets, tous les rapports
@@ -137,10 +129,10 @@ offices concernés
 Art. 7 1Le service des communes est associé par les départements aux
 projets qui ont une incidence financière sur les relations entre l'Etat et les
 communes et les préavise à l'attention du Conseil d'Etat.
-2
-
 L’office d’organisation ainsi que l’office de la politique familiale et de l’égalité
 peuvent être appelés à intervenir, selon les dispositions qui les régissent.
+2
+
 Conférence des
 secrétaires
 généraux
@@ -154,15 +146,16 @@ Elle a notamment pour tâches d'assurer:
 a) la traduction des décisions politiques du Conseil d'Etat en objectifs
 opérationnels à l'attention des départements et de leurs services. A cette
 fin, elle collabore étroitement avec la chancellerie et les services centraux;
-b) la coordination et la planification d'ensemble des projets menés par les
-départements;
 8)
 
 2
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 27 novembre 2013 (FO 2013
+N° 48) avec effet immédiat
 
 152.100.002
+b) la coordination et la planification d'ensemble des projets menés par les
+départements;
 c) la circulation de l'information entre les départements et l'échange de leurs
 expériences;
 d) la coordination de la communication interne et externe.
