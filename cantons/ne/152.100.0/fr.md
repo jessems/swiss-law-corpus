@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60450/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/60452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -275,7 +274,7 @@ neuchâteloise.
 FO 2007 N° 14
 
 152.100.0
-ANNEXE
+ANNEXE18)
 NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
 DÈS LE 1ER AOÛT 2013
 Composition des départements et de la chancellerie d'Etat
@@ -318,22 +317,25 @@ Office des poursuites
 Office des faillites
 Police neuchâteloise
 Service de la sécurité civile et militaire
-Service des affaires culturelles
+Service de la culture
 Office du patrimoine et de l'archéologie
-Office des archives de l'Etat
-Service des sports
+18)
+
+Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat
 
 5
 
 152.100.0
+Office des archives de l'Etat
+Service des sports
 Service des ressources humaines
 Service juridique
 
 Département de l'éducation et de la famille (DEF)
 Secrétariat général
 Caisse de remplacement
-Centre d'accompagnement et de prévention pour les professionnels des établissements
-scolaires (CAPPES)
+Centre d'accompagnement et de prévention pour les professionnels
+établissements scolaires (CAPPES)
 Office de la politique familiale et de l'égalité
 Service de l'enseignement obligatoire
 Office de la pédagogie et de la scolarité
@@ -351,6 +353,8 @@ Office de protection de l'enfant de La Chaux-de-Fonds
 Office de protection de l'adulte de Neuchâtel
 Office de protection de l'adulte de La Chaux-de-Fonds
 Office de l'accueil extrafamilial
+
+des
 
 Département du développement territorial et de l'environnement (DDTE)
 Secrétariat général
