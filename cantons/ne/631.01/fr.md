@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54398/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/54403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -1096,8 +1095,7 @@ Art. 4133) Les études, analyses de problèmes fiscaux et recherches hors
 procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
 de travail sont soumises à un émolument calculé d’après le temps nécessaire
 au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
-a) Classes de traitement 1 à 5 ............................................................
-80 francs/heure
+
 32)
 33)
 
@@ -1107,14 +1105,14 @@ Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 13
 
 631.01
+a) Classes de traitement 1 à 5 ............................................................
+80 francs/heure
 b) Classes de traitement 6 à 9 ............................................................
 120 francs/heure
 c) Classes de traitement 10 à 16 ........................................................
 180 francs/heure
-Hypothèque légale Art. 41a34)
+Hypothèque légale Art. 41a34) La consignation selon l’article 247, al. 2, LCdir nécessitant
 et consignation
-
-La consignation selon l’article 247, al. 2, LCdir nécessitant
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
 CHAPITRE 12
@@ -1133,9 +1131,8 @@ Autorités
 subordonnées
 
 Art. 4335) Le service des contributions est chargé des procédures de taxation
-et de perception des impôts; il comprend les offices mentionnés dans le
-règlement d'organisation du Département des finances et des affaires sociales,
-du 5 juillet 199336).
+et de perception des impôts; il comprend les entités mentionnées dans le
+règlement d'organisation du département.
 
 Communes
 
@@ -1177,21 +1174,18 @@ ordinaire complémentaire 2000.
 S'agissant des contribuables assujettis à l'impôt à la source qui n'ont pas été
 soumis pour la période fiscale 2000 à une taxation ordinaire complémentaire,
 le taux minimum frappant les revenus extraordinaires au sens de l'article 281,
-
+alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
+l'impôt à la source 2000.
 34)
-
-Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-36)
-FO 1993 N° 97; actuellement règlement d'organisation du Département de la justice, de la
-sécurité et des finances, du 20 février 2006 (RSN 152.100.01)
 35)
 
 14
 
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 novembre 2013 (FO 2013
+N° 48) avec effet immédiat
+
 631.01
-alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
-l'impôt à la source 2000.
 3
 
 La prise en considération des charges extraordinaires au sens de l'article 281,
@@ -1201,9 +1195,9 @@ Abrogations
 
 Art. 48 Sont abrogés:
 a) le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196537);
+novembre 196536);
 b) l'arrêté concernant le réinvestissement en matière d'impôt sur les gains
-immobiliers, du 4 février 196438).
+immobiliers, du 4 février 196437).
 
 Entrée en vigueur
 et exécution
@@ -1220,8 +1214,8 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+36)
 37)
-38)
 
 RLN III 612
 RLN III 398
