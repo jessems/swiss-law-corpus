@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.2"
 title: "Arrêté concernant les impressions par les unités de l’administration cantonale"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64065/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/64066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12246"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les impressions par les unités de
 l’administration cantonale
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -177,7 +176,7 @@ Secrétariat général
 Bureau de l'informatique scolaire
 Service des formations postobligatoires et de l'orientation
 Service des sports
-Service des affaires culturelles
+Service de la culture
 Office et musée d'archéologie
 Office de la protection des monuments et des sites
 Conservatoire de musique neuchâtelois
@@ -195,8 +194,9 @@ Service du Grand Conseil
 
 er
 
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011 et A
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011, A
 er
-du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et A du 27
+novembre 2013 (FO 2013 N° 48) avec effet immédiat
 
 3
