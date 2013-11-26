@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56165/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/56167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ du fonds pour l'encouragement des activités culturelles et
 artistiques
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
@@ -49,9 +48,8 @@ Art. 23) Les demandes de subvention, de subside ou de garantie de déficit
 présentées pour des créations, des actions et des manifestations culturelles
 ponctuelles ou pour l'organisation de manifestations ayant un caractère unique
 ou dont l'inscription budgétaire n'a pu être prévue, doivent être déposées au
-service des affaires culturelles du Département de la justice, de la sécurité et
-de la culture (ci-après: le département) avant la date à laquelle l'événement a
-lieu.
+service de la culture du Département de la justice, de la sécurité et de la
+culture (ci-après: le département) avant la date à laquelle l'événement a lieu.
 
 Requête
 
@@ -78,7 +76,8 @@ RSN 451.01
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013. Teneur selon A du 27 novembre
+2013 (FO 2013 N° 48) avec effet immédiat
 
 1
 
@@ -112,8 +111,8 @@ demandes
 
 Art. 64) 1Les demandes d'aides financières présentées par les musées et
 institutions reconnus du canton en vue de l'acquisition de pièces de collection
-doivent être déposées au service des affaires culturelles du département avant
-l'achat de l'objet.
+doivent être déposées au service de la culture du département avant l'achat de
+l'objet.
 2
 
 Chaque demande est accompagnée d'un dossier comprenant:
@@ -154,16 +153,18 @@ de séance et de déplacement conformément aux dispositions en vigueur pour
 les commissions cantonales.
 
 4)
+
 5)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 novembre 2013 (FO 2013
+N° 48) avec effet immédiat
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 451.03
 CHAPITRE 4
-Acquisition d'oeuvres créées par des artistes contemporains et
+Acquisition d'œuvres créées par des artistes contemporains et
 promotion des arts plastiques
 Art. 9 Par l'intermédiaire du fonds pour l'encouragement des activités
 culturelles et artistiques, l'Etat de Neuchâtel:
