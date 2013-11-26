@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.411"
 title: "Règlement concernant l'octroi de subventions en faveur des bibliothèques communales"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53557/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/53558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10079"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'octroi de subventions en faveur des
 bibliothèques communales
 
 Etat au
-er
-1 août 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'aide à la lecture publique et aux bibliothèques, du 15
@@ -100,11 +99,11 @@ demande de
 subside
 
 Art. 42) La demande de subside doit être présentée au Département de la
-justice, de la sécurité et de la culture (ci-après: le département), service des
-affaires culturelles, jusqu'au 30 juin de chaque année, au plus tard, pour
-l'exercice suivant. La requête doit être accompagnée d'un budget et de
-renseignements permettant de déterminer si les critères d'octroi du subside
-cantonal sont remplis.
+justice, de la sécurité et de la culture (ci-après: le département), service de la
+culture, jusqu'au 30 juin de chaque année, au plus tard, pour l'exercice suivant.
+La requête doit être accompagnée d'un budget et de renseignements
+permettant de déterminer si les critères d'octroi du subside cantonal sont
+remplis.
 
 Paiement du
 subside cantonal
@@ -134,4 +133,5 @@ inséré au Recueil de la législation neuchâteloise.
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013. Teneur selon A du 27 novembre
+2013 (FO 2013 N° 48) avec effet immédiat
