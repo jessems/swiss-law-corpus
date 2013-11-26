@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/54143/fr"
+version: "2013-11-27"
+source: "https://www.lexfind.ch/tolv/54145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ décembre
 1996
 
 Règlement
-relatif aux obligations attachées à certaines fonctions
-de l'administration cantonale
+relatif aux obligations attachées à certaines fonctions de
+l'administration cantonale
 
 Etat au
-18 septembre 2013
+27 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -291,9 +291,11 @@ Pharmacien cantonal
 
 4
 
-Teneur selon A du 22 février 2010 (FO 2010 N° 8), A du 22 juin 2011 (FO 2011 N° 27) avec
 er
-effet au 1 juillet 2011 et A du 18 septembre 2013 (FO 2013 N° 39) avec effet immédiat
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011, A du 18
+septembre 2013 (FO 2013 N° 39) avec effet immédiat et A du 27 novembre 2013 (FO 2013
+N° 48) avec effet immédiat
 
 152.511.4
 Exigence
@@ -654,8 +656,7 @@ Chef du service
 Service de la jeunesse
 Chef du service
 
-Service des affaires
-culturelles
+Service de la culture
 Chef du service
 
 Service de la protection des
