@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (mit Anlagen)"
 lang: "de"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20111005-de-pdf-a.pdf"
+version: "2013-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20131128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20131128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009
 In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 5. Oktober 2011)
+(Stand am 28. November 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 von dem Bestreben geleitet, alle das Seerecht betreffenden Fragen im Geiste gegenseitiger Verständigung und Zusammenarbeit zu regeln, und eingedenk der historischen Bedeutung dieses Übereinkommens als eines wichtigen Beitrags zur Erhaltung von Frieden, Gerechtigkeit und Fortschritt für alle Völker der Welt;
@@ -102,7 +102,7 @@ i) die Beseitigung von Abfällen oder sonstigen Stoffen, die mit dem normalen Be
 
 SR 0.120
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 ii)
 
@@ -195,7 +195,7 @@ eindeutig erwiesen sind, berücksichtigt werden.
 6. Ein Staat darf das System der geraden Basislinien nicht so anwenden, dass dadurch das Küstenmeer eines anderen Staates von der Hohen See oder einer ausschliesslichen Wirtschaftszone abgeschnitten wird.
 4
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 8
 
@@ -298,7 +298,7 @@ sowie die in Übereinstimmung mit den Artikeln 12 und 15 gezogenen Abgrenzungsli
 Feststellung ihres Verlaufs ausreichen. Stattdessen kann auch ein Verzeichnis der
 6
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -452,7 +452,7 @@ h)
 Verhütung von Verstössen gegen die Zoll- und sonstigen Steuergesetze, Einreise- oder Gesundheitsgesetze und diesbezüglichen sonstigen Vorschriften
 des Küstenstaats.
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -556,7 +556,7 @@ Gebühren sind ohne Diskriminierung zu erheben.
 
 10
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -669,7 +669,7 @@ Ausnahmen berührt dieses Übereinkommen nicht die Immunitäten der Kriegsschiff
 und der sonstigen Staatsschiffe, die anderen als Handelszwecken dienen.
 12
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -764,7 +764,14 @@ Meerenge zu dem Zweck nicht aus, einen Meerengenanliegerstaat unter Beachtung
 seiner Einreisebedingungen aufzusuchen, zu verlassen oder von ihm zurückzukehren.
 3. Jede Tätigkeit, die keine Ausübung des Rechts der Transitdurchfahrt durch eine
 Meerenge ist, unterliegt den anderen anwendbaren Bestimmungen dieses Übereinkommens.
+
+14
+
+Seerechtsübereinkommen der Vereinten Nationen
+
 Art. 39
+
+0.747.305.15
 
 Pflichten der Schiffe und Luftfahrzeuge
 während der Transitdurchfahrt
@@ -772,13 +779,8 @@ während der Transitdurchfahrt
 1. Schiffe und Luftfahrzeuge müssen, wenn sie das Recht der Transitdurchfahrt
 ausüben:
 a)
-14
 
 die Meerenge unverzüglich durchfahren oder überfliegen;
-
-Seerechtsübereinkommen der Vereinten Nationen.
-
-0.747.305.15
 
 b)
 
@@ -823,7 +825,13 @@ Forschungs- und Vermessungsarbeiten
 
 Während der Transitdurchfahrt dürfen fremde Schiffe, einschliesslich solcher für
 wissenschaftliche Meeresforschung oder hydrographische Vermessung, ohne vorherige Genehmigung der Meerengenanliegerstaaten keine Forschungs- oder Vermessungsarbeiten durchführen.
+
+15
+
+0.747.305.15
 Art. 41
+
+Schifffahrt
 
 Schifffahrtswege und Verkehrstrennungsgebiete in Meerengen,
 die der internationalen Schifffahrt dienen
@@ -833,13 +841,6 @@ Schifffahrt in Meerengen Schifffahrtswege festlegen und Verkehrstrennungsgebiete
 vorschreiben, wo es die sichere Durchfahrt der Schiffe erfordert.
 2. Wenn es die Umstände erfordern, können diese Staaten nach ordnungsgemässer
 Bekanntmachung vorher von ihnen festgelegte Schifffahrtswege oder vorgeschriebene Verkehrstrennungsgebiete durch andere Schifffahrtswege oder Verkehrstrennungsgebiete ersetzen.
-
-15
-
-0.747.305.15
-
-Schifffahrt
-
 3. Diese Schifffahrtswege und Verkehrstrennungsgebiete haben den allgemein
 anerkannten internationalen Vorschriften zu entsprechen.
 4. Bevor die Meerengenanliegerstaaten Schifffahrtswege festlegen oder ersetzen
@@ -863,6 +864,9 @@ zur Transitdurchfahrt
 1. Vorbehaltlich dieses Abschnitts können die Meerengenanliegerstaaten Gesetze
 und sonstige Vorschriften zur Transitdurchfahrt durch Meerengen für folgende
 Bereiche erlassen:
+
+16
+
 a)
 
 Sicherheit der Schifffahrt und Regelung des Seeverkehrs nach Artikel 41;
@@ -879,8 +883,13 @@ von Fischfanggerät;
 
 d)
 
-das Laden oder Entladen von Waren, Zahlungsmitteln oder Personen entgegen den Zoll- und sonstigen Steuergesetzen, Einreise- oder Gesundheitsgesetzen und diesbezüglichen sonstigen Vorschriften der Meerengenanliegerstaaten.
+das Laden oder Entladen von Waren, Zahlungsmitteln oder Personen entgegen den Zoll- und sonstigen Steuergesetzen, Einreise- oder Gesundheits-
 
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
+gesetzen und diesbezüglichen sonstigen Vorschriften der Meerengenanliegerstaaten.
 2. Diese Gesetze und sonstigen Vorschriften dürfen fremde Schiffe untereinander
 weder rechtlich noch tatsächlich diskriminieren, und ihre Anwendung darf im Ergebnis nicht eine Verweigerung, Behinderung oder Beeinträchtigung des Rechts der
 Transitdurchfahrt nach diesem Abschnitt bewirken.
@@ -888,12 +897,6 @@ Transitdurchfahrt nach diesem Abschnitt bewirken.
 Vorschriften ordnungsgemäss.
 4. Fremde Schiffe, die das Recht der Transitdurchfahrt ausüben, müssen diese
 Gesetze und sonstigen Vorschriften einhalten.
-16
-
-Seerechtsübereinkommen der Vereinten Nationen.
-
-0.747.305.15
-
 5. Verletzt ein Staatenimmunität geniessendes Schiff oder Luftfahrzeug diese Gesetze und sonstigen Vorschriften oder andere Bestimmungen dieses Teiles, so trägt
 der Flaggenstaat des Schiffes beziehungsweise der Eintragungsstaat des Luftfahrzeugs die völkerrechtliche Verantwortlichkeit für jeden den Meerengenanliegerstaaten zugefügten Verlust oder Schaden.
 Art. 43
@@ -931,19 +934,18 @@ a)
 
 die nach Artikel 38 Absatz 1 von der Anwendung der Ordnung der Transitdurchfahrt ausgeschlossen sind; oder
 
+17
+
+0.747.305.15
 b)
+
+Schifffahrt
 
 die das Küstenmeer eines Staates mit einem Teil der Hohen See oder mit der
 ausschliesslichen Wirtschaftszone eines anderen Staates verbinden.
 
 2. Die Ausübung des Rechts der friedlichen Durchfahrt durch solche Meerengen
 darf nicht ausgesetzt werden.
-
-17
-
-0.747.305.15
-
-Schifffahrt
 
 Teil IV
 Archipelstaaten
@@ -983,18 +985,17 @@ von der nächstgelegenen Insel entfernt ist.
 dadurch das Küstenmeer eines anderen Staates von der Hohen See oder einer ausschliesslichen Wirtschaftszone abgeschnitten wird.
 6. Liegt ein Teil der Archipelgewässer eines Archipelstaats zwischen zwei Teilen
 eines unmittelbar angrenzenden Nachbarstaats, so gelten die bestehenden Rechte
+18
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 und alle sonstigen berechtigten Interessen, die der letztgenannte Staat herkömmlicherweise in diesen Gewässern ausgeübt hat, sowie alle vertraglich zwischen
 beiden Staaten vereinbarten Rechte fort und sind zu beachten.
 7. Zum Zweck der Berechnung des Verhältnisses der Wasser- zur Landfläche nach
 Absatz 1 können zu Landflächen auch Gewässer gezählt werden, die innerhalb der
 Saumriffe von Inseln und Atollen liegen, einschliesslich desjenigen Teiles eines steil
-
-18
-
-Seerechtsübereinkommen der Vereinten Nationen.
-
-0.747.305.15
-
 abfallenden Ozeanplateaus, der von einer Kette am Rand des Plateaus liegender
 Kalksteininseln und trockenfallender Riffe ganz oder fast ganz umschlossen ist.
 8. Die nach diesem Artikel gezogenen Basislinien werden in Seekarten eingetragen,
@@ -1032,18 +1033,17 @@ Abgrenzung der inneren Gewässer
 Innerhalb seiner Archipelgewässer kann der Archipelstaat in Übereinstimmung mit
 den Artikeln 9, 10 und 11 Abschlusslinien zur Abgrenzung der inneren Gewässer
 ziehen.
+19
+
+0.747.305.15
 Art. 51
+
+Schifffahrt
 
 Bestehende Übereinkünfte, herkömmliche Fischereirechte
 und vorhandene unterseeische Kabel
 
 1. Unbeschadet des Artikels 49 beachtet ein Archipelstaat bestehende Übereinkünfte mit anderen Staaten und erkennt herkömmliche Fischereirechte sowie andere
-19
-
-0.747.305.15
-
-Schifffahrt
-
 rechtmässige Tätigkeiten der unmittelbar angrenzenden Nachbarstaaten in bestimmten Gebieten innerhalb der Archipelgewässer an. Die Bedingungen der Ausübung
 solcher Rechte und Tätigkeiten, einschliesslich ihrer Natur, ihres Ausmasses und
 ihres Anwendungsbereichs, werden auf Ersuchen eines der betroffenen Staaten
@@ -1080,17 +1080,16 @@ und unbehinderten Transits zwischen einem Teil der Hohen See oder einer ausschli
 ausschliesslichen Wirtschaftszone.
 4. Diese Schifffahrtswege und Flugstrecken müssen durch die Archipelgewässer
 und das angrenzende Küstenmeer führen und alle üblichen Durchfahrtswege einschliessen, die der internationalen Schifffahrt oder dem internationalen Überflug
+20
+
+Seerechtsübereinkommen der Vereinten Nationen
+
+0.747.305.15
+
 durch beziehungsweise über die Archipelgewässer dienen; diese Schifffahrtswege
 müssen den Fahrwassern folgen, die von der Schifffahrt üblicherweise genutzt
 werden, wobei jedoch die Einrichtung mehrerer gleichermassen geeigneter Wege
 zwischen denselben Eingangs- und Ausgangspunkten nicht erforderlich ist.
-
-20
-
-Seerechtsübereinkommen der Vereinten Nationen.
-
-0.747.305.15
-
 5. Diese Schifffahrtswege und Flugstrecken werden durch eine Reihe fortlaufender
 Mittellinien bestimmt, die von den Eingangspunkten zu den Ausgangspunkten der
 Durchfahrtswege führen. Bei der Durchfahrt auf Archipelschifffahrtswegen dürfen
@@ -1182,7 +1181,7 @@ Wirtschaftszone
 1. Alle Staaten, ob Küsten- oder Binnenstaaten, geniessen in der ausschliesslichen
 Wirtschaftszone vorbehaltlich der diesbezüglichen Bestimmungen dieses Überein22
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1278,7 +1277,7 @@ internationalen Organisationen, gleichviel ob subregionaler, regionaler oder wel
 
 24
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1388,7 +1387,7 @@ und Bewirtschaftung ordnungsgemäss bekannt.
 
 26
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 63
 
@@ -1498,7 +1497,7 @@ Grenzen der ausschliesslichen Wirtschaftszonen ausgeübt werden. Wird die Fische
 
 28
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1598,7 +1597,7 @@ b)
 der Umfang, in dem der geographisch benachteiligte Staat in Übereinstimmung mit diesem Artikel auf Grund geltender zweiseitiger, subregionaler
 oder regionaler Übereinkünfte an der Ausbeutung der lebenden Ressourcen
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1689,7 +1688,7 @@ dieser Übergangszeit die Erzielung der endgültigen Übereinkunft nicht zu gef�
 
 SR 0.193.501
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1781,7 +1780,7 @@ ohne ausdrückliche Zustimmung des Küstenstaats den Festlandsockel erforschen
 
 34
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1879,7 +1878,7 @@ dieser Übergangszeit die Erzielung der endgültigen Übereinkunft nicht zu gef�
 
 SR 0.193.501
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -1994,7 +1993,7 @@ oder eines Wechsels des Registers.
 nach Belieben Gebrauch macht, kann keine dieser Staatszugehörigkeiten gegenüber
 38
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2104,7 +2103,7 @@ mit der Führung eines Schiffes zusammenhängende Ereignisse
 disziplinarische Verantwortlichkeit des Kapitäns oder einer sonstigen im Dienst des
 40
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2220,7 +2219,7 @@ Jeder Staat kann auf Hoher See oder an jedem anderen Ort, der keiner staatlichen
 Hoheitsgewalt untersteht, ein Seeräuberschiff oder -luftfahrzeug oder ein durch
 42
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2343,7 +2342,7 @@ zuständigen Behörden des Küstenstaats guten Grund zu der Annahme haben, dass
 das Schiff gegen die Gesetze und sonstigen Vorschriften dieses Staates verstossen
 44
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2437,7 +2436,7 @@ verursachen, die dadurch entstandenen Reparaturkosten tragen.
 
 46
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 115
 
@@ -2546,7 +2545,7 @@ und bei Flut über den Wasserspiegel hinausragt.
 Übereinkommens.
 48
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2660,7 +2659,7 @@ diesem Verkehr erhoben werden.
 
 50
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2764,7 +2763,7 @@ oder eine natürliche oder juristische Person einen Teil des Gebiets oder seiner
 
 52
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2861,7 +2860,7 @@ Behörde fördert und ermutigt die Durchführung wissenschaftlicher Meeresforsch
 im Gebiet; sie koordiniert und verbreitet die verfügbaren Ergebnisse dieser Forschungen und Analysen.
 54
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -2971,7 +2970,7 @@ Um die Anlagen werden Sicherheitszonen mit entsprechenden Markierungen
 eingerichtet, um die Sicherheit sowohl der Schifffahrt als auch der Anlagen
 zu gewährleisten. Form und Lage dieser Sicherheitszonen dürfen nicht so
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3098,7 +3097,7 @@ Recht, Vertragspartei der auf diesen Konferenzen geschlossenen Verein-
 
 58
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3195,7 +3194,7 @@ die in seiner Produktionsgenehmigung festgelegte Jahresproduktion von Mineralien
 Jede Überschreitung über 8 Prozent hinaus bis zu 20 Prozent innerhalb eines
 Jahres oder jede Überschreitung im ersten und in daran anschliessenden Jahren nach zwei aufeinander folgenden Jahren, in denen Überschreitungen
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3282,7 +3281,7 @@ ausgesetzt oder beendet werden.
 
 62
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 154
 
@@ -3387,7 +3386,7 @@ insbesondere im Hinblick auf die Verwaltung der Ressourcen des Gebiets.
 
 64
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3490,7 +3489,7 @@ d)
 sie bildet die Nebenorgane, die sie zur Wahrnehmung ihrer Aufgaben in
 Übereinstimmung mit diesem Teil für notwendig hält. Bei der Zusammensetzung dieser Nebenorgane ist dem Grundsatz der gerechten geographischen Verteilung der Sitze, den besonderen Interessen und der Notwendig-
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3610,7 +3609,7 @@ e)
 achtzehn Mitglieder, die nach dem Grundsatz der gerechten geographischen
 Verteilung der Gesamtheit der Sitze im Rat gewählt werden; aus jeder geo-
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3715,7 +3714,7 @@ oder Angelegenheiten aufzustellen, die in die Zuständigkeit der Behörde fallen
 
 70
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3832,7 +3831,7 @@ Regeln, Vorschriften und Verfahren für die Erforschung und Ausbeutung anderer R
 von drei Jahren nach dem Tag verabschiedet, an dem die Behörde von
 einem ihrer Mitglieder ersucht wurde, Regeln, Vorschriften und Verfahren für diese Ressourcen zu verabschieden. Alle Regeln, Vorschriften und Verfahren bleiben vorläufig in Kraft, bis sie von der Versamm-
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -3944,7 +3943,7 @@ zusammen, wie es für die wirksame Wahrnehmung ihrer Aufgaben erforderlich ist.
 eine andere Kommission, ein zuständiges Organ der Vereinten Nationen oder ihrer
 74
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4073,7 +4072,7 @@ richtet an den Rat Empfehlungen, bestimmte Felder von der Ausbeutung
 durch Vertragsnehmer oder das Unternehmen auszuschliessen, wenn ernsthafte Gründe für die Annahme bestehen, dass daraus schwere Schäden für
 die Meeresumwelt entstehen könnten;
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4162,7 +4161,7 @@ die Ansichten dieser Organisationen einzuholen.
 3. Der Generalsekretär kann an die Vertragsstaaten schriftliche Berichte weiterleiten, welche die in Absatz 1 bezeichneten nichtstaatlichen Organisationen zu Themen
 78
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4270,7 +4269,7 @@ Die Unterlagen, Bücher und Konten der Behörde, einschliesslich ihrer Jahresabs
 
 80
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4364,7 +4363,7 @@ Personal der Behörde sowie an Aufträge der Behörde ausführende Fachleute bez
 
 82
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4479,7 +4478,7 @@ Streitigkeit auch eine Frage über die Auslegung des Teiles XI und der sich
 
 84
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4578,7 +4577,7 @@ zu beschränken:
 
 86
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4679,7 +4678,7 @@ und Gefahren sowie von Möglichkeiten der Abhilfe zu gewinnen.
 
 88
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 201
 
@@ -4780,7 +4779,7 @@ einschliesslich der von Flüssen, Flussmündungen, Rohrleitungen und Ausflussanl
 
 90
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4864,7 +4863,7 @@ Schädigung damit zusammenhängender Interessen der Küstenstaaten durch Verschm
 Regeln und Normen werden in derselben Weise nach Bedarf von Zeit zu Zeit überprüft.
 92
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -4956,7 +4955,7 @@ eingetragen sind; dabei berücksichtigen sie international vereinbarte Regeln, N
 
 94
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5061,7 +5060,7 @@ diesen Verstoss verursachte Verschmutzung eintrat oder festgestellt wurde.
 5. Die Flaggenstaaten können für die Untersuchung des Verstosses jeden anderen Staat, dessen Mitarbeit bei der Klärung der Umstände des Falles nützlich sein
 96
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5146,7 +5145,7 @@ sachdienliche Angaben zu machen, die erforderlich sind, um festzustellen, ob ein
 Verstoss erfolgt ist.
 98
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5232,7 +5231,7 @@ unsicheren Hafen oder Ankerplatz bringen oder die Meeresumwelt einer unverhältn
 
 100
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 226
 
@@ -5336,7 +5335,7 @@ anerkannten Rechte des Angeklagten zu wahren.
 
 102
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 231
 
@@ -5431,7 +5430,7 @@ früher geschlossener besonderer Übereinkommen und Abkommen über den Schutz
 und die Bewahrung der Meeresumwelt übernommen haben, noch Übereinkünfte, die
 104
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5531,7 +5530,7 @@ zur angemessenen Ausbildung und Schulung ihres technischen und wissenschaftliche
 
 106
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5627,7 +5626,7 @@ Die Staaten und die zuständigen internationalen Organisationen, die wissenschaf
 mindestens sechs Monate vor dem vorgesehenen Beginn des Vorhabens der wissenschaftlichen Meeresforschung vollständige Angaben über:
 108
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5765,7 +5764,7 @@ Vorhaben der wissenschaftlichen Meeresforschung noch nicht erfüllt sind.
 
 110
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 253
 
@@ -5853,7 +5852,7 @@ ausschliesslichen Wirtschaftszone zu betreiben.
 
 112
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -5948,7 +5947,7 @@ auf die Erforschung, Ausbeutung, Erhaltung und Bewirtschaftung der Meeresressour
 Meeresforschung und sonstige Tätigkeiten in der Meeresumwelt, die mit diesem
 114
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6065,7 +6064,7 @@ Angehörigen und an das Unternehmen zu fördern und zu erleichtern.
 
 116
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 274
 
@@ -6183,7 +6182,7 @@ technische Zusammenarbeit mit anderen Staaten der Region.
 
 118
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6281,7 +6280,7 @@ solchen Streitigkeit, so findet der vorliegende Abschnitt sinngemäss Anwendung.
 
 120
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6379,7 +6378,7 @@ haben, angeordnet, geändert oder widerrufen werden.
 
 122
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6480,7 +6479,7 @@ Streitigkeit bindend.
 
 124
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6595,7 +6594,7 @@ Zeitpunkt schriftlich erklären, dass er einem oder mehreren der in Abschnitt 2 
 
 126
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -6694,7 +6693,7 @@ Unbeschadet des Rechts eines Vertragsstaats, die in diesem Übereinkommen vorges
 seinen wesentlichen Sicherheitsinteressen entgegensteht.
 128
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 303
 
@@ -6802,7 +6801,7 @@ Resolution gefassten Beschlüssen.
 
 130
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 309
 
@@ -6900,7 +6899,7 @@ genehmigt worden, so bedarf sie der Genehmigung durch die Versammlung. Die
 Vertreter der Vertragsstaaten in diesen Organen sind bevollmächtigt, die vorgeschlagene Änderung zu prüfen und zu genehmigen. Die vorgeschlagene Änderung
 132
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7009,7 +7008,7 @@ Er beruft die notwendigen Tagungen der Vertragsstaaten in Übereinstimmung mit d
 
 134
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7099,7 +7098,7 @@ Delphinidae
 
 136
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 Anlage II
@@ -7173,7 +7172,7 @@ erfolgt mit Zweidrittelmehrheit der anwesenden und abstimmenden Kommissionsmitgl
 unterbreitet hat, und dem Generalsekretär der Vereinten Nationen schriftlich übermittelt.
 138
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7245,7 +7244,7 @@ a)
 
 muss mit diesem Übereinkommen und den Regeln, Vorschriften und Verfahren der Behörde im Einklang stehen;
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7352,7 +7351,7 @@ bei der Durchführung der Tätigkeiten im Gebiet nicht angewendet werden.
 
 142
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7445,7 +7444,7 @@ ob der Antragsteller die erforderlichen Voraussetzungen nach Artikel 4 dieser An
 
 144
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7547,7 +7546,7 @@ Mit Ausnahme der Anträge des Unternehmens oder anderer Rechtsträger auf reserv
 einziges zusammenhängendes Feld zu sein braucht, jedoch so gross und seinem
 146
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7647,7 +7646,7 @@ der Behörde und der Entwicklungsstaaten auszubilden;
 
 148
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7779,7 +7778,7 @@ Die erste Periode der kommerziellen Produktion nach den Buchstaben a
 und c beginnt im ersten Rechnungsjahr dieser Produktion und endet in
 dem Rechnungsjahr, in dem die Entwicklungskosten des Vertragsneh-
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 ii)
 
@@ -7875,7 +7874,7 @@ ist, Ausgaben für Löhne, Gehälter und damit zusammenhängende Leistungen, Mat
 
 152
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -7970,7 +7969,7 @@ Grundsätzen des freien Marktes oder des unabhängigen Unternehmens
 fehlen, von der Behörde nach Rücksprache mit dem Vertragsnehmer so festgesetzt, als ergäben sie sich aus Geschäften, die den Grundsätzen des freien
 Marktes oder des unabhängigen Unternehmens (arm’s length transactions)
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8065,7 +8064,7 @@ a)
 
 Verwaltungsverfahren hinsichtlich der Prospektion, Erforschung und Ausbeutung im Gebiet;
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8161,7 +8160,7 @@ während der gesamten Geltungsdauer des Arbeitsplans aufrechtzuerhalten.
 
 158
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 d)
 
@@ -8263,7 +8262,7 @@ unvereinbar.
 
 160
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 22
 
@@ -8339,7 +8338,7 @@ Rechnung, Kandidaten mit einem Höchstmass an fachlicher Eignung und mit Fähigk
 Erfolg des Unternehmens zu gewährleisten.
 162
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8464,7 +8463,7 @@ teil und kann ohne Stimmrecht an den Sitzungen der Versammlung und des Rates
 
 164
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8575,7 +8574,7 @@ der anderen Hälfte der finanziellen Mittel eingeht, garantieren alle Vertragsst
 
 166
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8684,7 +8683,7 @@ Arbeiten unerheblich sind; und
 
 168
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 ii)
 
@@ -8794,7 +8793,7 @@ dem Umfang und zu den Bedingungen verzichten, die es festlegt.
 
 170
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 Anlage V
@@ -8905,7 +8904,7 @@ Bericht
 Bericht. Ihr Bericht enthält alle erzielten Übereinkünfte und, falls keine Einigung
 172
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -8974,7 +8973,7 @@ Abschnitt 1 Artikel 2–10 dieser Anlage wird vorbehaltlich des vorliegenden Abs
 
 174
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 Anlage VI
@@ -9069,7 +9068,7 @@ Vorgängers aus.
 
 176
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 7
 
@@ -9164,7 +9163,7 @@ teilnehmen können.
 5. Jedes Urteil einer der in diesem Artikel und in Artikel 14 dieser Anlage vorgesehenen Kammern gilt als Urteil des Gerichtshofs.
 178
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 16
 
@@ -9263,7 +9262,7 @@ Vertrags oder der sonstigen Übereinkunft in Übereinstimmung mit einer solchen
 
 180
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 23
 
@@ -9365,7 +9364,7 @@ Anwendung einer internationalen Übereinkunft, so unterrichtet der Kanzler alle
 Vertragsparteien der Übereinkunft.
 182
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -9466,7 +9465,7 @@ dem Gerichtshof leiten, soweit sie deren Anwendbarkeit anerkennt.
 
 184
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -9539,7 +9538,7 @@ der Frist beantragen, dass die Bestellung in Übereinstimmung mit Buchstabe e vo
 
 186
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -9652,7 +9651,7 @@ beifügen.
 
 188
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 11
 
@@ -9724,7 +9723,7 @@ ist, bis das Verfahren vor diesem Gericht beendet ist.
 
 190
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Art. 3
 
@@ -9819,7 +9818,7 @@ anderes vereinbaren.
 
 192
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 Anlage IX
@@ -9907,7 +9906,7 @@ erteilen.
 
 194
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -9984,11 +9983,11 @@ Eine internationale Organisation muss dieses Übereinkommen kündigen, wenn kein
 die in Artikel 1 dieser Anlage genannten Voraussetzungen nicht mehr
 erfüllt. Die Kündigung wird sofort wirksam.
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
-Geltungsbereich am 5. Oktober 20117
+Geltungsbereich am 28. November 20137
 Vertragsstaaten
 
 Ratifikation
@@ -10011,7 +10010,7 @@ Bahrain
 Bangladesch*
 Barbados
 Belarus* **
-Belgien*
+Belgien* **
 Belize**
 Benin
 Bolivien*
@@ -10027,10 +10026,11 @@ Cook-Inseln
 Costa Rica*
 Côte d’Ivoire
 Dänemark*
-Deutschland*
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
+Ecuador*
 Estland*
 Europäische Union*
 
@@ -10094,6 +10094,7 @@ Europäische Union*
 2009
 8. Oktober
 1991
+24. September 2012 B
 26. August
 2005 B
 1. April
@@ -10144,14 +10145,15 @@ Europäische Union*
 10. August
 2009
 16. November 1994
+24. Oktober
+2012
 25. September 2005
 1. Mai
 1998
 
 7
 
-AS 2009 3405 und 2011 4625. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 3209, 2011 4625 und 2014 129. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 197
 
@@ -10167,8 +10169,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Fidschi
-Finnland*
+Fidschi*
+Finnland* **
 Frankreich*
 Gabun*
 Gambia
@@ -10185,7 +10187,7 @@ Honduras*
 Indien*
 Indonesien
 Irak
-Irland*
+Irland* **
 Island*
 Italien* **
 Jamaika
@@ -10207,7 +10209,7 @@ Kuba*
 Kuwait
 Laos
 Lesotho
-Lettland*
+Lettland* **
 Libanon
 Liberia
 
@@ -10355,7 +10357,7 @@ Liberia
 
 198
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 0.747.305.15
 
@@ -10369,7 +10371,7 @@ Inkrafttreten
 
 Litauen*
 Luxemburg*
-Madagaskar
+Madagaskar*
 Malawi
 Malaysia*
 Malediven
@@ -10398,6 +10400,7 @@ Curaçao*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)*
 Sint Maarten*
+Niger
 Nigeria
 Niue
 Norwegen*
@@ -10509,6 +10512,8 @@ Philippinen*
 2009
 13. Februar
 2009
+7. August
+2013
 14. August
 1986
 11. Oktober
@@ -10534,6 +10539,7 @@ Philippinen*
 2009
 13. Februar
 2009
+6. September 2013
 16. November 1994
 10. November 2006
 24. Juli
@@ -10575,7 +10581,7 @@ Sambia
 Samoa
 São Tomé und Príncipe*
 Saudi-Arabien*
-Schweden*
+Schweden* **
 Schweiz*
 Senegal
 Serbien*
@@ -10594,8 +10600,10 @@ St. Vincent und die Grenadinen*
 Südafrika*
 Sudan*
 Suriname
+Swasiland
 Tansania*
 Thailand*
+Timor-Leste*
 Togo
 Tonga
 Trinidad und Tobago*
@@ -10607,7 +10615,6 @@ Uganda
 Ukraine* **
 Ungarn*
 Uruguay*
-Vanuatu
 
 13. November 1998
 3. November 1997
@@ -10657,9 +10664,12 @@ Vanuatu
 1985
 9. Juli
 1998
+24. September 2012
 30. September 1985
 15. Mai
 2011
+8. Januar
+2013 B
 16. April
 1985
 2. August
@@ -10679,8 +10689,6 @@ Vanuatu
 5. Februar
 2002
 10. Dezember 1992
-10. August
-1999
 
 13. Dezember 1998
 3. Dezember 1997
@@ -10722,9 +10730,13 @@ Vanuatu
 16. November 1994
 8. August
 1998
+24. Oktober
+2012
 16. November 1994
 14. Juni
 2011
+7. Februar
+2013
 16. November 1994
 1. September 1995
 16. November 1994
@@ -10740,13 +10752,12 @@ Vanuatu
 7. März
 2002
 16. November 1994
-9. September 1999
 
 200
 
 0.747.305.15
 
-Seerechtsübereinkommen der Vereinten Nationen.
+Seerechtsübereinkommen der Vereinten Nationen
 
 Vertragsstaaten
 
@@ -10754,6 +10765,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vanuatu
 Vereinigtes Königreich*
 Anguilla
 Bermudas
@@ -10773,34 +10785,36 @@ Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
+(Ascension und
+Tristan da Cunha)
 Turks- und Caicosinseln
 Vietnam*
 Zypern
 
+10. August
 25. Juli
 25. Juli
 25. Juli
 25. Juli
 25. Juli
 
+1999
 1997 B
 1997
 1997
 1997
 1997
 
+9. September 1999
 24. August
-24. August
-24. August
-24. August
-24. August
-
 1997
+24. August
 1997
+24. August
 1997
+24. August
 1997
+24. August
 1997
 
 25. Juli
@@ -10852,6 +10866,7 @@ Zypern
 1997
 
 *
+**
 
 a
 
@@ -10873,10 +10888,10 @@ Inkrafttreten
 16. November 1994
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://treaties.un.org/
+eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen

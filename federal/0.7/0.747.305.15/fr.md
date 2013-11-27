@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer (avec annexes)"
 lang: "fr"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20111005-fr-pdf-a.pdf"
+version: "2013-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20131128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20131128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 20081
 Instrument de ratification déposé par la Suisse le 1er mai 2009
 Entrée en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 5 octobre 2011)
+(Etat le 28 novembre 2013)
 
 Les Etats Parties à la Convention,
 animés du désir de régler, dans un esprit de compréhension et de coopération
@@ -91,7 +91,7 @@ et dégradation des valeurs d’agrément;
 
 on entend par «immersion»:
 (i) tout déversement délibéré de déchets ou autres matières, à partir de
-navires, aéronefs, plates-formes ou autres ouvrages placés en mer
+navires, aéronefs, plates-formes ou autres ouvrages placés en mer,
 (ii) tout sabordage en mer de navires, aéronefs, plates-formes ou autres
 ouvrages,
 
@@ -103,7 +103,7 @@ indirectement lors de l’exploitation normale de navires, aéronefs, plates-for
 transbordés sur des navires, aéronefs, plates-formes ou autres ouvrages
 placés en mer qui sont utilisés pour l’élimination de ces matières, ou
 provenant du traitement de tels déchets ou autres matières à bord de ces
-navires, aéronefs, plates-formes ou ouvrages
+navires, aéronefs, plates-formes ou ouvrages,
 
 2
 
@@ -111,7 +111,7 @@ navires, aéronefs, plates-formes ou ouvrages
 
 RS 0.120
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -216,7 +216,7 @@ Convention s’étend à ces eaux.
 
 4
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 9
 
@@ -316,7 +316,7 @@ géographiques et en dépose un exemplaire auprès du Secrétaire général de l
 
 6
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -476,7 +476,7 @@ normes internationales généralement acceptées.
 
 8
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 22
 
@@ -603,7 +603,7 @@ d)
 
 si ces mesures sont nécessaires pour la répression du trafic illicite des stupéfiants ou des substances psychotropes.
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -708,7 +708,7 @@ territoire ou dans sa mer territoriale.
 
 12
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -833,7 +833,7 @@ b)
 
 aux règlements, procédures et pratiques internationaux généralement acceptés visant à prévenir, réduire et maîtriser la pollution par les navires.
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -955,7 +955,7 @@ le survol du détroit dont ils ont connaissance. L’exercice du droit de passag
 transit ne peut être suspendu.
 16
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Section 3
 
@@ -1067,7 +1067,7 @@ sur les ressources qui s’y trouvent.
 
 18
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 50
 
@@ -1170,7 +1170,7 @@ Les art. 39, 40, 42 et 44 s’appliquent mutatis mutandis au passage archipélag
 
 20
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1294,7 +1294,7 @@ généralement acceptées établies en la matière par l’organisation internat
 compétente. Il est procédé à leur enlèvement en tenant dûment compte aussi de la
 22
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1391,7 +1391,7 @@ indication des espèces dont la pêche est autorisée et fixation de quotas, soi
 pour des stocks ou groupes de stocks particuliers ou pour les captures par
 navire pendant un laps de temps donné, soit pour les captures par les ressortissants d’un Etat pendant une période donnée;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1521,7 +1521,7 @@ ainsi que de tous les secteurs où ceux-ci sont exploités.
 
 26
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1632,7 +1632,7 @@ formule équitable, à l’exploitation d’une part appropriée du reliquat des
 biologiques des zones économiques exclusives des Etats côtiers de la même sousrégion ou région, compte tenu des caractéristiques économiques et géographiques
 28
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1732,7 +1732,7 @@ ainsi que les sanctions qui seraient prononcées par la suite.
 
 30
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 74
 
@@ -1833,7 +1833,7 @@ cartes et renseignements pertinents, y compris les données géodésiques, qui i
 
 32
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -1938,7 +1938,7 @@ d’aboutir à une solution équitable.
 
 RS 0.193.501
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -2063,7 +2063,7 @@ de la propriété ou de changement d’immatriculation.
 
 36
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -2184,7 +2184,7 @@ Etat.
 
 38
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -2306,7 +2306,7 @@ fait.
 
 40
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 107
 
@@ -2432,7 +2432,7 @@ commises dans les zones mentionnées.
 
 42
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -2548,7 +2548,7 @@ Tous les Etats ont l’obligation de prendre les mesures, applicables à leurs r
 
 44
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 118
 
@@ -2659,7 +2659,7 @@ d)
 inviter, le cas échéant, d’autres Etats ou organisations internationales
 concernés à coopérer avec eux à l’application du présent article.
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -2772,7 +2772,7 @@ d’un traitement égal à celui qui est accordé aux autres navires étrangers.
 
 48
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 132
 
@@ -2886,7 +2886,7 @@ ces organisations.
 
 50
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 140
 
@@ -3003,7 +3003,7 @@ techniques autochtones des Etats en développement, et particulièrement à
 permettre au personnel de l’Entreprise et de ces Etats de recevoir une formation aux sciences et techniques marines, ainsi que de participer pleinement
 aux activités menées dans la Zone.
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 145
 
@@ -3132,7 +3132,7 @@ c)
 d’accroître les possibilités de participation à ces activités, en particulier
 d’une manière compatible avec les art. 144 et 148;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3269,7 +3269,7 @@ par. 1, la date la plus proche étant retenue. Si ces arrangements ou accords de
 
 56
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3358,7 +3358,7 @@ en vue de réduire à un minimum leurs difficultés et de les aider à opérer l
 
 58
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 152
 
@@ -3478,7 +3478,7 @@ recherche scientifique marine, le transfert des techniques, la protection du mil
 marin et la protection de la vie humaine, les droits des Etats côtiers, le régime juridique des eaux surjacentes à la Zone et celui de l’espace aérien situé au-dessus de ces
 60
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3577,7 +3577,7 @@ ordinaire suivante.
 session extraordinaire de l’Assemblée, sont prises à la majorité des membres présents et votants.
 62
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3696,7 +3696,7 @@ sur recommandation du Conseil, fondée sur l’avis de la Commission de planific
 d’autres mesures d’assistance propres à faciliter l’ajustement économique
 comme le prévoit l’art. 151, par. 10;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3821,7 +3821,7 @@ proposition au Conseil, le Président examine s’il y aurait une objection à s
 
 66
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -3951,7 +3951,7 @@ les mesures nécessaires et appropriées pour protéger les Etats en développem
 
 68
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4082,7 +4082,7 @@ courir, un membre de la même région géographique ou représentant la même ca
 
 70
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4205,7 +4205,7 @@ g)
 
 réexamine de temps à autre ces règles, règlements et procédures et recommande au Conseil les amendements qu’elle juge nécessaires ou souhaitables;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4318,7 +4318,7 @@ selon les règles, règlements et procédures de l’Autorité. La partie lésé
 
 74
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4448,7 +4448,7 @@ en application de l’art. 160, par. 2, let. f).
 
 76
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4558,7 +4558,7 @@ qui accomplissent des missions pour l’Autorité, à moins qu’ils ne soient l
 
 78
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4682,7 +4682,7 @@ des différends relatifs aux fonds marins.
 
 80
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4788,7 +4788,7 @@ a)
 l’évacuation de substances toxiques, nuisibles ou nocives, en particulier de
 substances non dégradables, à partir de sources telluriques, depuis ou à travers l’atmosphère ou par immersion;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -4896,7 +4896,7 @@ marin.
 
 84
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -5017,7 +5017,7 @@ selon qu’il est nécessaire.
 
 86
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -5109,7 +5109,7 @@ au large, donnent la publicité voulue à ces conditions et les communiquent à 
 en la matière, deux ou plusieurs Etats côtiers imposent de telles conditions sous une
 forme identique, il est indiqué dans la communication quels sont les Etats qui par88
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -5206,7 +5206,7 @@ d’origine tellurique.
 
 90
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 214
 
@@ -5314,7 +5314,7 @@ diplomatique générale.
 
 92
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -5403,7 +5403,7 @@ adoptés en vertu de l’art. 211, par. 6.
 
 94
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 221
 
@@ -5514,7 +5514,7 @@ matérielle superflue de navires en mer.
 
 96
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 227
 
@@ -5624,7 +5624,7 @@ marin par les navires dans les zones recouvertes par les glaces et comprises dan
 limites de la zone économique exclusive, lorsque des conditions climatiques particulièrement rigoureuses et le fait que ces zones sont recouvertes par les glaces pendant
 98
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -5735,7 +5735,7 @@ mer compatibles avec la Convention et elle est dûment prise en considération l
 
 100
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 d)
 
@@ -5845,7 +5845,7 @@ si le projet prévoit la construction, l’exploitation ou l’utilisation des �
 
 102
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 d)
 
@@ -5967,7 +5967,7 @@ recherches terminées, à moins qu’il n’en soit convenu autrement.
 
 104
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -6071,7 +6071,7 @@ en conformité de la Convention.
 
 106
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -6174,7 +6174,7 @@ sections 2 et 3 de la partie XV.
 
 108
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 265
 
@@ -6301,7 +6301,7 @@ nouveaux domaines, et le financement international approprié de la recherche oc
 
 110
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 271
 
@@ -6406,7 +6406,7 @@ divers domaines de la recherche scientifique et technique marine, en particulier
 des ressources biologiques, l’océanographie, l’hydrographie, l’ingénierie,
 l’exploration géologique des fonds marins, l’extraction minière et les techniques de dessalement de l’eau;
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -6531,7 +6531,7 @@ selon une autre procédure de conciliation.
 conciliation qui sera appliquée, toute partie peut soumettre le différend à la conciliation selon cette procédure.
 114
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -6640,7 +6640,7 @@ sans droit de vote.
 
 116
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 290
 
@@ -6737,7 +6737,7 @@ soulever des exceptions préliminaires conformément aux règles de procédure a
 
 118
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 295
 
@@ -6854,7 +6854,7 @@ Le rapport de la commission de conciliation doit être communiqué aux organisat
 
 120
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 e)
 
@@ -6961,7 +6961,7 @@ dans la Charte des Nations Unies.
 
 122
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 302
 
@@ -7080,7 +7080,7 @@ l’Autorité conformément à la partie XI.
 
 124
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7187,7 +7187,7 @@ l’amendement proposé. La proposition d’amendement, telle qu’elle a été 
 par le Conseil et l’Assemblée, est considérée comme adoptée.
 126
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7300,7 +7300,7 @@ Convention.
 
 128
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7386,7 +7386,7 @@ Eschrichtiidae; Monodontidae; Ziphiidae; Delphinidae
 
 130
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 Annexe II
@@ -7472,7 +7472,7 @@ Les Etats côtiers fixent la limite extérieure de leur plateau continental conf
 
 132
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7538,7 +7538,7 @@ l’Autorité.
 
 134
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7656,7 +7656,7 @@ mesure que le contractant, et selon des modalités et à des conditions commerci
 
 136
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7750,7 +7750,7 @@ travail proposés sont conformes à ces dispositions, l’Autorité les approuve
 
 138
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7858,7 +7858,7 @@ sera réservée exclusivement à des activités qu’elle mènera par l’interm
 l’Entreprise ou en association avec des Etats en développement. Cette désignation
 peut être différée de 45 jours supplémentaires si l’Autorité charge un expert indé140
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -7975,7 +7975,7 @@ d’approbation de plans de travail revêtant la forme de contrats, un droit don
 montant est fixé à 500 000 dollars des Etats-Unis par demande. Le montant de ce
 142
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8113,7 +8113,7 @@ comptable s’entend de ses recettes brutes diminuées de ses charges
 
 144
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 ii)
 
@@ -8227,7 +8227,7 @@ aux règles de gestion financière ainsi qu’aux règles, règlements et procé
 
 146
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8333,7 +8333,7 @@ conformément à ces règles, règlements et procédures.
 règlements et procédures financiers de l’Autorité, les données financières nécessaires pour permettre d’établir si le présent article a été respecté.
 148
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8434,7 +8434,7 @@ protection du milieu marin;
 
 150
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8537,7 +8537,7 @@ la mesure dans laquelle de tels effets nocifs peuvent résulter directement
 
 152
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8632,7 +8632,7 @@ Dans tous les cas, la réparation doit correspondre au dommage effectif.
 
 154
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 Annexe IV
@@ -8741,7 +8741,7 @@ d’établir et de présenter au Conseil des demandes d’autorisations de produ
 
 156
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -8856,7 +8856,7 @@ par. 1 et laisse la totalité du revenu net de l’entreprise dans les réserves
 
 158
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 11
 
@@ -8986,7 +8986,7 @@ l’Entreprise de détenir, d’utiliser ou d’échanger ces sommes.
 
 160
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 h)
 
@@ -9107,7 +9107,7 @@ moratoire de caractère discriminatoire, de quelque nature que ce soit.
 
 162
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -9195,7 +9195,7 @@ l’expiration de ce délai, soit mettre fin à la procédure par notification a
 
 164
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -9314,7 +9314,7 @@ procédure ne constitue pas un obstacle à la procédure.
 
 166
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 13
 
@@ -9387,7 +9387,7 @@ général ou le Greffier dresse une liste alphabétique des candidats ainsi dés
 
 168
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -9489,7 +9489,7 @@ fonctionnaires qui seraient nécessaires.
 
 170
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 13
 
@@ -9593,7 +9593,7 @@ conditions et de la manière arrêtées lors de réunions des Etats Parties.
 Tribunal est saisi, celui-ci fixe la contribution de cette partie aux frais du Tribunal.
 172
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Section 2
 
@@ -9705,7 +9705,7 @@ Jugement
 
 174
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 31
 
@@ -9813,7 +9813,7 @@ les clauses de tout contrat relatif à des activités menées dans la Zone, à p
 
 176
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 39
 
@@ -9913,7 +9913,7 @@ Président du tribunal arbitral parmi ces trois membres. Si, dans un délai de
 
 178
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -10031,7 +10031,7 @@ doivent s’y conformer.
 
 180
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 12
 
@@ -10097,7 +10097,7 @@ tribunal soit achevée.
 
 182
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Art. 3
 
@@ -10197,7 +10197,7 @@ annexe, à moins que les parties n’en conviennent autrement.
 
 184
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 Annexe IX
@@ -10289,7 +10289,7 @@ responsables de tous manquements aux obligations découlant de la Convention et 
 toutes autres violations de celle-ci.
 186
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
@@ -10367,9 +10367,9 @@ dénonciation prend effet immédiatement.
 
 0.747.305.15
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
-Champ d’application le 5 octobre 20116
+Champ d’application le 28 novembre 20136
 Etats parties
 
 Ratification
@@ -10380,7 +10380,7 @@ succession (S)
 Afrique du Sud*
 Albanie
 Algérie*
-Allemagne*
+Allemagne* **
 Angola*
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -10393,7 +10393,7 @@ Bahreïn
 Bangladesh*
 Barbade
 Bélarus* **
-Belgique*
+Belgique* **
 Belize**
 Bénin
 Bolivie*
@@ -10576,7 +10576,7 @@ Entrée en vigueur
 1994
 1994
 
-RO 2009 3397, 2011 4625.
+RO 2009 3397, 2011 4625 et 2014 129.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (/www.dfae.admin.ch/traites).
 
@@ -10599,10 +10599,11 @@ Danemark*
 Djibouti
 Dominique
 Egypte*
+Equateur*
 Espagne*
 Estonie*
-Fidji
-Finlande*
+Fidji*
+Finlande* **
 France*
 Gabon*
 Gambie
@@ -10624,7 +10625,7 @@ Iles Salomon
 Inde*
 Indonésie
 Iraq
-Irlande*
+Irlande* **
 Islande*
 Italie* **
 Jamaïque
@@ -10635,7 +10636,6 @@ Kiribati*
 Koweït
 Laos
 Lesotho
-Lettonie*
 
 5 avril
 15 août
@@ -10643,6 +10643,7 @@ Lettonie*
 8 octobre
 24 octobre
 26 août
+24 septembre
 15 janvier
 26 août
 10 décembre
@@ -10679,7 +10680,6 @@ Lettonie*
 2 mai
 5 juin
 31 mai
-23 décembre
 
 190
 
@@ -10691,6 +10691,7 @@ Entrée en vigueur
 1991
 1991
 1983
+2012 A
 1997
 2005 A
 1982
@@ -10727,7 +10728,6 @@ Entrée en vigueur
 1986
 1998
 2007
-2004 A
 
 16 novembre
 16 novembre
@@ -10735,6 +10735,7 @@ Entrée en vigueur
 16 novembre
 16 novembre
 16 novembre
+24 octobre
 14 février
 25 septembre
 16 novembre
@@ -10771,7 +10772,6 @@ Entrée en vigueur
 16 novembre
 5 juillet
 30 juin
-22 janvier
 
 1994
 1994
@@ -10779,6 +10779,7 @@ Entrée en vigueur
 1994
 1994
 1994
+2012
 1997
 2005
 1994
@@ -10815,11 +10816,10 @@ Entrée en vigueur
 1994
 1998
 2007
-2005
 
 0.747.305.15
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Etats parties
 
@@ -10830,12 +10830,13 @@ succession (S)
 
 Entrée en vigueur
 
+Lettonie* **
 Liban
 Libéria
 Lituanie*
 Luxembourg*
 Macédoine
-Madagascar
+Madagascar*
 Malaisie*
 Malawi
 Maldives
@@ -10856,6 +10857,7 @@ Namibie
 Nauru
 Népal
 Nicaragua*
+Niger
 Nigéria
 Nioué
 Norvège*
@@ -10870,10 +10872,9 @@ Paraguay
 Pays-Bas* ** a
 Curaçao*
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)*
-Sint Maarten*
-Philippines*
+Sint Eustatius et Saba) *
 
+23 décembre
 5 janvier
 25 septembre
 12 novembre
@@ -10900,6 +10901,7 @@ Philippines*
 23 janvier
 2 novembre
 3 mai
+7 août
 14 août
 11 octobre
 24 juin
@@ -10914,6 +10916,7 @@ Philippines*
 28 juin
 13 février
 
+2004 A
 1995
 2008
 2003 A
@@ -10940,6 +10943,7 @@ Philippines*
 1996
 1998
 2000
+2013
 1986
 2006
 1996
@@ -10954,6 +10958,7 @@ Philippines*
 1996
 2009
 
+22 janvier
 4 février
 25 octobre
 12 décembre
@@ -10980,6 +10985,7 @@ Philippines*
 22 février
 2 décembre
 2 juin
+6 septembre
 16 novembre
 10 novembre
 24 juillet
@@ -10994,6 +11000,7 @@ Philippines*
 28 juillet
 13 février
 
+2005
 1995
 2008
 2003
@@ -11020,6 +11027,7 @@ Philippines*
 1996
 1998
 2000
+2013
 1994
 2006
 1996
@@ -11035,20 +11043,12 @@ Philippines*
 2009
 
 13 février
-13 février
-8 mai
 
 2009
-2009
-1984
 
 13 février
-13 février
-16 novembre
 
 2009
-2009
-1994
 
 191
 
@@ -11063,6 +11063,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sint Maarten*
+13 février
+Philippines*
+8 mai
 Pologne
 13 novembre
 Portugal*
@@ -11118,7 +11122,8 @@ Sainte-Lucie
 27 mars
 Saint-Kitts-et-Nevis
 7 janvier
-Saint-Vincent-et-les Grenadines* 1er octobre
+Saint-Vincent-et-les Grenadines*
+1er octobre
 Samoa
 14 août
 Sao Tomé-et-Principe*
@@ -11137,15 +11142,13 @@ Slovaquie
 8 mai
 Slovénie*
 16 juin
-Somalie
-24 juillet
-Soudan*
-23 janvier
 
 192
 
 Entrée en vigueur
 
+2009
+1984
 1998
 1997
 2002
@@ -11160,6 +11163,8 @@ Entrée en vigueur
 1997
 1997
 
+13 février
+16 novembre
 13 décembre
 3 décembre
 8 janvier
@@ -11174,6 +11179,8 @@ Entrée en vigueur
 24 août
 24 août
 
+2009
+1994
 1998
 1997
 2003
@@ -11235,8 +11242,6 @@ Entrée en vigueur
 1994
 1996
 1995 S
-1989
-1985
 
 24 août
 11 avril
@@ -11251,8 +11256,6 @@ Entrée en vigueur
 11 janvier
 17 décembre
 7 juin
-16 novembre
-16 novembre
 16 novembre
 
 1997
@@ -11269,12 +11272,10 @@ Entrée en vigueur
 1994
 1996
 1994
-1994
-1994
 
 0.747.305.15
 
-Convention des Nations Unies sur le droit de la mer
+Droit de la mer. Conv. des Nations Unies
 
 Etats parties
 
@@ -11283,13 +11284,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Somalie
+Soudan*
 Sri Lanka*
-Suède*
+Suède* **
 Suisse*
 Suriname
+Swaziland
 Tanzanie*
 Tchad
 Thaïlande*
+Timor-Leste*
 Togo
 Tonga
 Trinité-et-Tobago*
@@ -11304,13 +11309,17 @@ Yémen*
 Zambie
 Zimbabwe
 
+24 juillet
+23 janvier
 19 juillet
 25 juin
 1er mai
 9 juillet
+24 septembre
 30 septembre
 14 août
 15 mai
+8 janvier
 16 avril
 2 août
 25 avril
@@ -11332,13 +11341,17 @@ a
 
 Entrée en vigueur
 
+1989
+1985
 1994
 1996
 2009
 1998
+2012
 1985
 2009
 2011
+2013 A
 1985
 1995 A
 1986
@@ -11354,12 +11367,16 @@ Entrée en vigueur
 1993
 
 16 novembre
+16 novembre
+16 novembre
 25 juillet
 31 mai
 8 août
+24 octobre
 16 novembre
 13 septembre
 14 juin
+7 février
 16 novembre
 1er septembre
 16 novembre
@@ -11375,12 +11392,16 @@ Entrée en vigueur
 16 novembre
 
 1994
+1994
+1994
 1996
 2009
 1998
+2012
 1994
 2009
 2011
+2013
 1994
 1995
 1994
@@ -11398,10 +11419,16 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
 site Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+193
+
+0.747.305.15
+
+Navigation
 
 Réserves et déclarations
 Suisse
@@ -11409,10 +11436,4 @@ Déclaration selon l’art. 287 de la Convention
 Le Tribunal international du droit de la mer est choisi comme seul organe compétent
 pour les litiges en matière de droit de la mer.
 
-193
-
-0.747.305.15
-
 194
-
-Navigation
