@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2013-11-02"
-source: "https://www.lexfind.ch/tolv/171585/fr"
+version: "2013-11-30"
+source: "https://www.lexfind.ch/tolv/171586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -183,12 +183,12 @@ Art. 14 Décharges
 Lorsque l’ampleur de leur formation continue l’exige, les magistrats peuvent obtenir les décharges nécessaires.
 
 Chapitre III Surveillance
-Art. 15 Conseil supérieur de la magistrature
-Sans préjudice des règles du droit commun et des règles relatives à l’organisation intérieure et au fonctionnement des juridictions, les magistrats du pouvoir judiciaire sont soumis
-pendant la durée de leur fonction à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
+Art. 15(17) Conseil supérieur de la magistrature
+Les magistrats sont soumis à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
 Art. 16 Fonction du conseil
 1 Le conseil veille au bon fonctionnement des juridictions.
 2 Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.
+3 Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis. (17)
 
 Art. 17 Composition du conseil
 1 Le conseil est composé :
@@ -210,18 +210,21 @@ membres au moins sont présents.
 4 Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.
 5 Le conseil délibère à huis clos.
 6 Le conseil adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise.
-Art. 19 Procédure devant le conseil
+Art. 18A(17) Convocation
 1 Le conseil se réunit sur convocation de son président ou lorsque 3 de ses membres le demandent.
-2 Le président doit convoquer le conseil lorsqu’il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard d’un magistrat l’une des sanctions disciplinaires ou
-mesures prévues aux articles 20 et 21.
-3 Le président peut classer les plaintes qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le plaignant persiste
+2 Le président convoque le conseil notamment lorsque :
+a) il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21;
+b) le conseil est saisi d’une demande de préavis selon l’article 22.
+Art. 19 Procédure devant le conseil
+1 Le président peut classer les plaintes qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le plaignant persiste
 dans sa plainte. Si le conseil estime que la plainte est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au plaignant une amende de 1000 F au plus. L’article
-357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(11)
-4 Le conseil est libre d’ordonner dans chaque cas toutes les mesures préparatoires qui lui paraissent utiles. Il peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
-5 Le conseil entend le plaignant et le magistrat mis en cause. Ces derniers peuvent se faire assister d’un avocat.
-6 Les décisions sont communiquées au plaignant.
-7 La loi sur la procédure administrative, du 12 septembre 1985, s’applique pour le surplus.
-8 S’il l’estime opportun, le conseil peut ordonner la publication de ses décisions.
+357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(17)
+2 Le conseil est libre d’ordonner dans chaque cas toutes les mesures préparatoires qui lui paraissent utiles. Il peut déléguer l’instruction d’un dossier à un ou plusieurs de ses
+membres.(17)
+3 Le conseil entend le plaignant et le magistrat mis en cause. Ces derniers peuvent se faire assister d’un avocat. (17)
+4 Les décisions sont communiquées au plaignant. (17)
+5 La loi sur la procédure administrative, du 12 septembre 1985, s’applique pour le surplus. (17)
+6 S’il l’estime opportun, le conseil peut ordonner la publication de ses décisions. (17)
 Art. 20 Sanctions disciplinaires
 1 Le magistrat qui, intentionnellement ou par négligence, viole les devoirs de sa charge, adopte un comportement portant atteinte à la dignité de la magistrature ou ne respecte pas les
 décisions du conseil est passible des sanctions disciplinaires suivantes :
@@ -238,10 +241,15 @@ a) ne remplit pas ou ne remplit plus les conditions d’éligibilité;
 b) est frappé par un motif d’incompatibilité;
 c) est incapable de l’exercer, notamment en raison de son état de santé.
 2 Le conseil peut enjoindre un magistrat de compléter sa formation professionnelle.
-Art. 22 Information préalable à une élection judiciaire
-1 Chaque parti siégeant au Grand Conseil désigne un représentant que le président du conseil informe des sanctions rendues à l’encontre d’un magistrat appelé à changer de fonction
-au cours de sa carrière ou à être réélu à l’occasion de l’élection générale.
-2 Si une procédure disciplinaire est en cours, le président du conseil en rend compte.
+Art. 22(17) Préavis
+1 Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur ou de juge
+prud’homme.
+2 Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il
+est sommairement motivé et mentionne la position du candidat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui et
+les procédures disciplinaires en cours.
+3 Le conseil peut confier aux services centraux du pouvoir judiciaire la mission de réunir des informations sur le candidat et celle de l’assister dans sa tâche. En cas de préavis négatif,
+le conseil doit avoir préalablement entendu lui-même le candidat.
+4 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.
 Art. 23 Rapport annuel
 Le conseil présente au Grand Conseil un rapport annuel sur ses activités.
 Art. 24 Règlement électoral
@@ -263,6 +271,7 @@ a) magistrat du Ministère public;
 b) président et vice-président des tribunaux.
 2 A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demi-charge.
 3 Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président du tribunal concerné et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la
+
 magistrature peut autoriser les juges titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère
 nécessaire pour assurer le bon fonctionnement du tribunal.
 4 En cas de vacance au sein d’un tribunal, les juges titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.
@@ -271,7 +280,6 @@ Art. 29 Présidence et vice-présidence des tribunaux
 2 La Cour de justice et le Tribunal civil élisent toutefois un vice-président par cour, respectivement par section. (11)
 3 Le président et le vice-président sont élus pour une période de 3 ans. Ils ne sont immédiatement rééligibles à la même fonction qu’une seule fois.
 4 Le président :
-
 a) attribue les procédures et modifie s’il y a lieu les dispositions prises à cet égard;
 b) veille à ce que les magistrats du tribunal remplissent leur charge avec dignité, rigueur, assiduité, diligence et humanité;
 c) veille au bon fonctionnement de la juridiction et à l’avancement des procédures;
@@ -343,6 +351,7 @@ commission de gestion.
 4 Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques. Peuvent participer à
 l’élection les membres du personnel qui, au 31 décembre de l’année précédente, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
 Art. 40 Présidence
+
 1 Le procureur général préside la commission de gestion.
 2 S’il est empêché ou récusé, la présidence est assurée par l’un des magistrats. Le rang est déterminant.
 Art. 41 Compétences
@@ -352,7 +361,6 @@ b) coordonne de manière rationnelle et efficace l’usage des moyens administra
 c) détermine la dotation des juridictions en greffiers, greffiers-adjoints, collaborateurs scientifiques et personnel administratif;
 d) détermine les qualifications du personnel du pouvoir judiciaire et le recrute dans le cadre de son budget de fonctionnement tel qu’approuvé par le Grand Conseil;
 e) surveille le fonctionnement des greffes et des services centraux;
-
 f) organise le contrôle de gestion et l’audit interne;
 g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
@@ -427,6 +435,7 @@ b) la loi concernant le traitement et les diverses prestations alloués aux memb
 1973.
 Art. 53 Gestion administrative
 D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer tout ou partie de la gestion administrative du personnel du pouvoir judiciaire à l’office du personnel de l’Etat.
+
 Art. 54 Serment
 Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire font le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
@@ -510,6 +519,7 @@ c) disposent d’une bonne expérience professionnelle;
 d) disposent d’une expérience ou de connaissances suffisantes dans le domaine d’exercice de la médiation;
 e) disposent de qualifications et d’aptitudes particulières en matière de médiation;
 f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
+
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 a) d’un représentant du département de la sécurité (13), désigné par le Conseil d’Etat;
@@ -518,7 +528,6 @@ c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
 a) les inscriptions, mises à jour et radiations à effectuer au tableau des médiateurs;
 b) les règles de déontologie figurant dans le règlement visé à l’article 75;
-
 c) la conformité de l’activité des médiateurs à leur serment et aux règles de déontologie;
 d) une éventuelle sanction disciplinaire.(4)
 3 Lors d’une demande d’inscription, la commission examine si le candidat remplit les conditions énumérées à l’article 67. Si nécessaire, elle entend l’intéressé. (4)
@@ -596,6 +605,7 @@ g) désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d
 h) convoque la séance plénière du Ministère public;
 i) exerce les autres attributions que la loi lui confère.
 3 Il exerce les compétences prévues à l’alinéa 2, lettres e, f et g, après avoir consulté la séance plénière du Ministère public.
+
 Art. 80 Election des premiers procureurs
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 a) du procureur général;
@@ -603,7 +613,6 @@ b) du vice-président de la Cour de justice en charge de la section pénale;
 c) du président du Tribunal pénal;
 d) de 2 procureurs élus par la séance plénière du Ministère public.
 2 Les premiers procureurs sont élus pour 3 ans. Ils sont immédiatement rééligibles. L’article 30 s’applique par analogie.
-
 Art. 81 Compétences des premiers procureurs
 1 Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux premiers procureurs. Les compétences visées de l’article 79, alinéa 2,
 lettres a, e, f et g, ne peuvent pas être déléguées.
@@ -676,6 +685,7 @@ Section 1 Tribunal des mesures de contrainte
 Art. 93 Composition
 Le Tribunal des mesures de contrainte siège dans la composition d’un juge unique.
 Art. 94 Compétence
+
 1 Le Tribunal des mesures de contrainte est la juridiction prévue par :
 a) l’article 18, alinéa 1, CPP;
 b) l’article 7, alinéa 1, lettre a, PPMin.
@@ -754,6 +764,7 @@ Art. 109 Conciliation volontaire
 tient lieu de conciliation obligatoire lorsque celle-ci est prévue par le CPC.
 
 Titre V Tribunal des prud’hommes
+
 Art. 110 Dotation, composition et compétence
 La dotation, la composition et la compétence du Tribunal des prud’hommes sont régies par la loi sur le Tribunal des prud’hommes, du 11 février 2010.
 
@@ -761,7 +772,6 @@ Titre VI Tribunal des mineurs
 Art. 111 Dotation
 1 Le Tribunal des mineurs est doté de 6 postes de juge titulaire.
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal des mineurs.
-
 3 12 juges assesseurs, soit 6 médecins et 6 spécialistes de l’éducation, sont rattachés au Tribunal des mineurs.
 Art. 112 Composition
 Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside, d’un juge assesseur médecin et d’un juge assesseur spécialiste de l’éducation (art. 7, al. 2, PPMin).
@@ -832,6 +842,7 @@ a) des appels et des recours dirigés contre les jugements du Tribunal des baux 
 b) des recours dirigés contre les décisions au fond de la commission de conciliation en matière de baux et loyers.
 
 Section 3 Chambre des prud’hommes
+
 Art. 123 Composition
 1 La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge prud’homme employeur et d’un juge prud’homme salarié.
 2 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, la chambre des prud’hommes comprend au moins une personne de
@@ -839,7 +850,6 @@ chaque sexe.(3)
 3 Lorsqu’elle connaît d’un appel ou d’un recours contre une décision du Tribunal des prud’hommes dans sa composition prévue à l’article 12, alinéa 5, LTPH, la chambre des
 prud’hommes siège dans la composition d’un juge, qui la préside, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés.(11)
 Art. 124 Compétence
-
 La chambre des prud’hommes connaît :
 a) des appels et des recours dirigés contre les jugements du Tribunal des prud’hommes;
 b) des recours dirigés contre les décisions au fond du conciliateur prud’homme.
@@ -916,6 +926,7 @@ prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le
 
 Section 2 Chambre des assurances sociales
 Art. 133 (11) Composition
+
 1 La chambre des assurances sociales siège dans la composition d’un juge et 2 juges assesseurs, représentant chacun l’un des partenaires sociaux.
 2 Lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence, la chambre des assurances sociales siège dans la composition de 5 juges et de 2 juges
 assesseurs, représentant chacun l’un des partenaires sociaux.
@@ -923,7 +934,6 @@ Art. 134 Compétence
 1 La chambre des assurances sociales connaît en instance cantonale unique :
 a) des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à :
 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
-
 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959,
 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994,
@@ -1003,6 +1013,7 @@ sociales de la Cour de justice.
 épuisé.
 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
+
 Modification du 29 juin 2012
 
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de
@@ -1011,7 +1022,6 @@ Art. 144 Dispositions transitoires relatives aux magistrats
 1 A l’entrée en vigueur de la présente loi, les magistrats titulaires et les juges suppléants des juridictions suivantes y sont maintenus de plein droit :
 a) Ministère public;
 b) Tribunal tutélaire et Justice de paix;
-
 c) Cour de justice;
 d) Tribunal des conflits.
 2 A l’entrée en vigueur de la présente loi :
@@ -1112,9 +1122,13 @@ n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2 e partie, chap. 
 14. n.t. : 4/a, 41/1k
 15. n.t. : 76/b
 16. n.t. : 83/3
+17. n. : 16/3, 18A;
+n.t. : 15, 22;
+a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
 11.10.2012 01.01.2013
 21.03.2013 18.05.2013
 22.09.2013 02.11.2013
+04.10.2013 30.11.2013
