@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/176076/fr"
+version: "2013-11-30"
+source: "https://www.lexfind.ch/tolv/176077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
@@ -41,11 +41,13 @@ b) 3% de la classe 32, position 10, à l’exclusion du 13 e salaire, pour les p
 c) 5% de la classe 32, position 10, à l’exclusion du 13 e salaire, pour les juges de la Cour de justice. (41)
 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
 3 L’indemnité prévue à l’alinéa 1, lettre c, est cumulée, le cas échéant, avec celles des lettres a et b. (41)
-Art. 5 (39) Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants et aux juges assesseurs
-Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
-a) les juges de la Cour d’appel du pouvoir judiciaire;
+Art. 5 (43) Autres indemnités
+Un règlement du Conseil d'Etat fixe le montant des indemnités que reçoivent :
+a) les juges de la Cour d'appel du pouvoir judiciaire;
 b) les juges suppléants;
-c) les juges assesseurs.
+c) les juges assesseurs;
+d) les membres du Tribunal arbitral;
+e) les membres du conseil supérieur de la magistrature.
 
 Chapitre II(26) Caisse de prévoyance
 Art. 6 (26) Statut
@@ -87,9 +89,9 @@ santé satisfaisant. Les conditions de la transformation sont fixées par la com
 du 17 décembre 1976, est réélu, sa pension de retraite est supprimée. Pour le calcul de la future pension de retraite, les années et fractions d’années afférentes à la précédente
 magistrature sont prises en considération.
 5 Le magistrat qui ne peut obtenir un taux de rente de 64% à l’âge de 65 ans peut présenter une demande de rachat d’années d’assurance jusqu’à l’âge de 55 ans ou dans un délai de
+
 6 mois à dater de son élection. En cas de rachat, l’âge de retraite est fixé à 65 ans sauf lorsque le rachat résulte du transfert de la prestation de libre passage d’une autre institution de
 prévoyance enregistrée. Le taux par mois de rachat est fixé de façon uniforme à 1,4% du traitement déterminant enregistré au moment de la date du calcul. (30)
-
 6 Lorsque le bénéficiaire occupe un emploi public fédéral, cantonal ou municipal (y compris les fonctions électives) ou lorsqu'il perçoit une prestation de retraite versée par une autre
 caisse de prévoyance publique suite à un tel emploi, et que le cumul de la pension due en vertu de la présente loi et du traitement (ou de la prestation) dépasse 100% du traitement
 assuré du magistrat, la pension est diminuée de l'excédent.(40)
@@ -167,9 +169,9 @@ réservataires éventuels sont sauvegardés ou que ceux-ci renoncent à les fair
 reste acquis à la caisse de prévoyance.(28)
 8 Lorsqu’un magistrat pensionné décède, un capital est dû dans les mêmes conditions que pour le magistrat actif; toutefois, les aréages de pensions versés jusqu’au moment du décès
 sont déduits du capital. Le solde éventuel est soumis aux dispositions des alinéas 3 à 7.(28)
+
 Art. 17(26) Dispositions communes
 1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année
-
 entamée étant comptée pour une année entière.
 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de
 vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation.
@@ -308,6 +310,7 @@ Entrée en vigueur
 10.06.2011
 23.06.2011
 14.10.2011
+20.09.2013
 
 31.08.2010
 01.01.2011
@@ -316,6 +319,7 @@ Entrée en vigueur
 30.08.2011
 01.07.2011
 01.01.2012
+30.11.2013
 
 Modifications :
 1. n.t. : 1/7°
@@ -366,3 +370,4 @@ n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
 40. n.t. : 10/6
 41. n. : 4/3, 13A, 18/8; n.t. : 2, 4/1; a. : 1/3
 42. n.t. : 6/4
+43. n.t. : 5
