@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/173910/fr"
+version: "2013-11-30"
+source: "https://www.lexfind.ch/tolv/173911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -108,6 +108,9 @@ Section 4(21) Autres dispositions
 Art. 8 Signalisation particulière
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un établissement industriel ou commercial ou un site d’intérêt touristique, est à la
 charge du bénéficiaire.
+Art. 8A (24) Transport professionnel de personnes handicapées
+Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont
+autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (17) Compétence
@@ -177,7 +180,6 @@ en application de la loi fédérale sur la circulation routière, du 19 décembr
 Chapitre VII Disposition pénale
 Art. 20 Disposition pénale
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
-
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -256,9 +258,11 @@ Entrée en vigueur
 
 03.09.2012
 04.03.2013
+04.10.2013
 
 03.09.2012
 04.03.2013
+30.11.2013
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -286,3 +290,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 (d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
 23. n.t. : rectification selon 7C/1, B 2 05 (17)
+24. n. : 8A
