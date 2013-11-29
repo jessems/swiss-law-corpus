@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-09-28"
-source: "https://www.lexfind.ch/tolv/169873/fr"
+version: "2013-11-30"
+source: "https://www.lexfind.ch/tolv/169874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -762,6 +762,10 @@ première fois à une fonction de magistrat au pouvoir judiciaire, à l’except
 prud’hommes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
 siège vacant.
+Art. 116A(57) Préavis
+1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre
+2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
+2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
 Art. 117 Bulletin
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés
 par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
@@ -819,11 +823,11 @@ Art. 124 (17) Bulletins
 Par bulletins, il faut comprendre :
 a) les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de candidats à élire;
 b) les bulletins des organisations professionnelles reproduisant les listes des candidats déposés au service des votations et élections (34) conformément à l’article 123.
+
 Art. 125 (17) Composition
 Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à élire; s’il y en a davantage, les derniers noms ne sont pas pris en considération.
 Art. 126 (17) Impression
 1 Les bulletins officiels sont imprimés par le service des votations et élections (34).
-
 2 Les bulletins imprimés par les organisations professionnelles doivent être du même format que les bulletins officiels.
 3 Ils peuvent porter un signe distinctif.
 4 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.
@@ -901,7 +905,6 @@ b) lorsque le titulaire employeur devient salarié ou inversement.
 Art. 141 (53) Mode et date
 1 L’élection des membres de la Cour des comptes a lieu, conformément aux articles 55 et 129 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours
 de la période allant du 1er septembre au 15 novembre.
-
 2 La Cour des comptes entre en fonction le 1 er janvier.
 Art. 142 (31) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur la Cour des comptes.
@@ -975,11 +978,11 @@ Election complémentaire
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
 Art. 166 (46) Liste épuisée en cours de législature
+
 Si la liste est épuisée, avant les 6 mois qui précèdent la date de l’élection générale, la procédure prévue à l’article 164 s’applique.
 
 Section 2 Types d’élections proportionnelles
 § 1 Conseil national
-
 Art. 167 Mode
 1 L’élection du Conseil national a lieu conformément aux dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 2 Le canton forme un seul collège électoral.
@@ -1050,13 +1053,13 @@ c) concernant le bulletin :
 4° distribue des bulletins de vote dans les locaux de vote,
 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 d) concernant diverses opérations :
+
 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique, (38)
 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote, (38)
 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative,
 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords,
 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une
 initiative.(9)
-
 Art. 184 Jurés électoraux
 1 Les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s’éloignent sans autorisation de la présidence sont passibles
 d’une amende de 100 à 1 000 F.(33)
@@ -1098,6 +1101,11 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 192 (38) Vote électronique lors de votations fédérales
 Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations fédérales doivent
 respecter les conditions posées par la législation fédérale sur les droits politiques.
+Art. 193 (57) Dispositions transitoires
+Modification du 4 octobre 2013
+
+1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014.
+2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature.
 
 RSG
 
@@ -1256,3 +1264,5 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 21.03.2013 01.06.2013
 56. n.t. : 66/3
 28.06.2013 28.09.2013
+57. n. : 116A, 193
+04.10.2013 30.11.2013
