@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/174636/fr"
+version: "2013-11-30"
+source: "https://www.lexfind.ch/tolv/174637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -70,7 +70,10 @@ b) le transport de personnes en trafic de ligne exercé par l’octroi d’une c
 c) le transport des travailleurs et auxiliaires d’une entreprise lorsque tant les personnes transportées que le chauffeur sont employés par l’entreprise ou le même groupe
 d’entreprises;
 d) le transport occasionnel de personnes lorsque l’activité du chauffeur ne consiste pas en sa profession principale ou accessoire et qu’aucune rémunération n’est perçue par le
-chauffeur ou le détenteur du véhicule.
+chauffeur ou le détenteur du véhicule;
+e) le transport professionnel de personnes handicapées au sens de l’article 8A de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987,
+réalisé au moyen de véhicules sérigraphiés, spécialement équipés, et au bénéfice d’une concession y relative délivrée par le département compétent en matière de gestion de la
+circulation. (8)
 2 L’emploi d’un véhicule équipé pour le transport professionnel afin d’effectuer des courses privées n’est pas soumis à la loi, sous réserve des obligations découlant des articles 4,
 alinéa 3, 15, 16 et 23 de l’ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures
 de tourisme lourdes (OTR 2).
@@ -95,11 +98,11 @@ a été délivrée et si le chauffeur est autorisé à conduire des minibus.
 Art. 7 Carte professionnelle de chauffeur de limousine
 1 La carte professionnelle de chauffeur de limousine confère au chauffeur le droit d’exercer son activité comme chauffeur indépendant d’une limousine ou comme employé d’un
 exploitant indépendant ou d’une entreprise de limousines.
+
 2 L’autorisation est strictement personnelle et intransmissible; elle est délivrée par le département lorsque le requérant :
 a) a l’exercice des droits civils;
 b) est Suisse ou est au bénéfice d’une autorisation lui permettant de travailler en Suisse comme indépendant ou comme employé;
 c) offre des garanties de moralité et de comportement suffisantes;
-
 d) a réussi les examens prévus à l’article 27;
 e) est détenteur du permis de conduire et de transporter professionnellement des personnes et, pour la conduite des minibus, des autorisations et certificat fédéral de capacité
 prévus par le droit fédéral.
@@ -192,11 +195,11 @@ les jours fériés;
 i) dans la limite de ses places disponibles et de ses capacités de diffusion des ordres de courses, la centrale offre la faculté aux exploitants d’un service de taxis de service public
 de s’affilier sans autres contreparties financières, telles que des indemnités d’entrée, que celles liées aux prestations mises à disposition;
 j) la centrale dispose d’un service d’appel général permettant aux clients d’obtenir après la course des prestations de recherches d’objets perdus ou d’émettre des réclamations;
+
 k) la centrale dispose des places de stationnement nécessaires à permettre aux chauffeurs qui lui sont affiliées de se présenter à la centrale.
 2 L’autorisation confère la faculté d’exploiter une centrale d’ordres de courses de taxis de service privé ou de service public.
 3 La même centrale ne peut avoir pour affiliés des exploitants de taxis de service privé et des exploitants de taxis de service public.
 4 Le Conseil d’Etat peut imposer aux centrales ayant pour affiliés des taxis de service public d’autres obligations liées à la gestion du trafic dans les voies réservées aux transports en
-
 commun.
 Art. 14 Autorisation d'exploiter une limousine en qualité d'indépendant
 1 L’autorisation d’exploiter une limousine en qualité d’indépendant est strictement personnelle et intransmissible; elle est délivrée par le département à une personne physique
@@ -285,11 +288,11 @@ de même des taxis d’autres cantons et des taxis étrangers.
 permettant de s’arrêter aux stations de taxis dans l’attente de clients et d’utiliser les voies réservées aux transports en commun ainsi que d’emprunter les zones ou les rues dans
 lesquelles la circulation est restreinte.
 3 La délivrance des autorisations d’exploiter en vertu des articles 11 et 12 est subordonnée à la délivrance pour l’immatriculation du véhicule de l’indépendant ou de chacun des
+
 véhicules de l’entreprise, d’un permis de service public.
 4 Le permis de service public est délivré au titulaire de l’autorisation d’exploiter et lui est lié, notamment en cas de suspension ou de retrait. Il est strictement personnel et
 intransmissible sous réserve des dérogations de la loi.
 5 Le Conseil d’Etat détermine dans quelle mesure les titulaires des autorisations d’exploiter un taxi de service privé au sens de l’article 10 ou une limousine ou une entreprise de
-
 limousines au sens des articles 14 et 15 peuvent disposer de l’accès à des zones ou des rues dans lesquelles la circulation est restreinte ou d’emplacements pour déposer leurs clients
 et prendre en charge des clients préalablement commandés, en des lieux d’accès fréquents.
 Art. 20 Limitation des permis de service public
@@ -373,10 +376,10 @@ Art. 29 Organisation des examens et équivalences
 2 Le département peut dispenser les titulaires d’un certificat jugé équivalent délivré par d’autres cantons ou par l’autorité fédérale de passer tout ou partie des examens.
 
 Section 5 Dispositions générales
+
 Art. 30 Obligation d'informer
 1 Les titulaires d’une autorisation prévue par la loi sont tenus d’informer sans délai le département de tous les faits qui peuvent affecter les conditions de l’autorisation.
 2 Les titulaires d’une autorisation d’exploiter au sens des articles 12 et 15 tiennent à jour un registre :
-
 a) des véhicules dont l’entreprise fait usage;
 b) des locaux et places de stationnement servant à garer les véhicules;
 c) de ses employés s’il en est;
@@ -459,11 +462,11 @@ département. Les autres véhicules servant au transport professionnel de person
 4 Les taxis de service privé sont équipés en permanence d’un compteur horokilométrique et d’une désignation comprenant le terme « taxi » de manière à éviter toute confusion du
 public avec les taxis de service public et les limousines. Ils comportent également des témoins lumineux offrant les mêmes fonctions que les enseignes lumineuses des taxis de service
 public, visibles de l’extérieur du véhicule. Les équipements sont agréés par le département.
+
 5 Les limousines agréées sont caractérisées par un numéro d’immatriculation qui leur est spécialement attribué et par l’apposition d’un autre signe distinctif; elles ne comportent
 aucune désignation pouvant créer une confusion avec les taxis.
 6 Les exploitants de taxis et les exploitants indépendants d’une limousine peuvent, si un de leur véhicule est hors service, faire usage, pour une durée maximale de 20 jours, d’un
 véhicule de remplacement, de la même catégorie, d’un autre exploitant dûment autorisé. Ils en informent le département qui leur délivre une attestation sujette au contrôle de la police
-
 en tout temps. Des véhicules de remplacement peuvent également être immatriculés temporairement en respect du droit fédéral.
 7 Les entreprises de limousines peuvent faire temporairement usage de véhicules d’autres entreprises de limousines autorisées à exercer dans le canton de Genève.
 8 Le Conseil d’Etat fixe les conditions et exigences techniques pour :
@@ -549,10 +552,10 @@ dispositions de la loi ou de ses dispositions d’application.
 Art. 45 Amende administrative
 1 Indépendamment du prononcé des sanctions ou mesures prévues aux articles 46 et 47, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne
 ayant enfreint les prescriptions de la loi ou de ses dispositions d’exécution.
+
 2 L’amende peut être portée à 100 000 F en cas d’organisation dans un dessein de lucre, sans autorisation, d’un service de transport de personnes au sens de la présente loi.
 3 L’amende peut être infligée par un officier de police lorsqu’elle n’excède pas 200 F.
 4 Lorsqu’une infraction a été commise dans la gestion d’une personne morale ou d’une entreprise en raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou
-
 auraient dû agir en son nom. La personne morale ou le propriétaire de l’entreprise individuelle répond solidairement des amendes. Les sanctions sont applicables directement aux
 sociétés et entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables de l’infraction.
 Art. 46 Suspension et retrait de la carte professionnelle de chauffeur
@@ -634,10 +637,10 @@ concernés.
 4 L’exploitant qui dirige effectivement, depuis plus de 3 ans, une entreprise de limousines comprenant au moins trois véhicules, bénéficie des dérogations prévues à l’article 8, alinéas 3
 et 4.
 5 La personne morale qui exploite une entreprise de limousines dispose d’un délai de 3 ans pour satisfaire aux conditions de l’article 16, alinéas 2 et 5.
+
 Art. 57 Cumul d'autorisations d'exploiter
 Le titulaire de plusieurs autorisations d’exploiter dispose d’un délai de trois mois dès l’entrée en vigueur de la loi pour indiquer au département quelle autorisation il entend conserver
 pour se mettre en conformité de l’article 9, alinéa 2. A défaut d’indication, le département révoque la ou les autorisations les plus récentes.
-
 Art. 58 Permis de service public
 1 Les permis de stationnement délivrés au sens des articles 8 et suivants de la loi du 26 mars 1999 sont d’office considérés comme des permis de service public au sens de la loi. Ils
 sont renouvelés, pour autant que les titulaires remplissent les conditions de leur maintien, en même temps que les autorisations d’exploiter en vertu des articles 53 ou 54.
@@ -705,6 +708,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 04.03.2013
+04.10.2013
 
 30.05.2006
 27.01.2007
@@ -712,6 +716,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 04.03.2013
+30.11.2013
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
@@ -722,3 +727,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 5. n.t. : rectification selon 7C/1, B 2 05 (48/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (48/1)
+8. n. : 4/1e
