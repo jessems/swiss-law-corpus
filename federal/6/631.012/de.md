@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131101-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2013)
+vom 4. April 2007 (Stand am 1. Dezember 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -729,8 +729,8 @@ V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012 (A
 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251),
 vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2013 (AS 2013 2471), vom 27. Aug. 2013 (AS 2013 2801), der V des EFD vom 11. Sept.
-2013 (AS 2013 3169), der V der OZD vom 27. Sept. 2013 (AS 2013 3259) und vom 28.
-Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3547).
+2013 (AS 2013 3169), der V der OZD vom 27. Sept. 2013 (AS 2013 3259), vom 28. Okt.
+2013 (AS 2013 3547) und vom 21. Nov. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4127).
 SR 632.10 Anhang
 
 631.012
@@ -1214,7 +1214,7 @@ frei
 1.50
 frei
 1.50
-4.50
+3.––
 
 631.012
 
@@ -1317,9 +1317,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+3.––
 4.50
-4.50
-4.50
+3.––
 20.—
 20.—
 20.—
@@ -1438,7 +1438,7 @@ Futtermittelanfall
 10.—
 10.—
 
-7.60
+8.80
 
 631.012
 
@@ -1539,7 +1539,7 @@ Zwecken
 40.—
 10.—
 ––.35
-10.20
+9.––
 10.—
 10.—
 10.—
