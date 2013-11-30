@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123764/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/123766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ der Bevölkerung
 § 5. Die Gemeinde bildet eine Zivilschutzorganisation und regelt Gemeinde
 deren Einsatz.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 1
 
@@ -112,13 +112,13 @@ Wiederholungskursen.
 a. bei Katastrophen und in Notlagen,
 b. für Instandstellungsarbeiten,
 c. für Einsätze zugunsten der Gemeinschaft.
-§ 11. Die für den Zivilschutz zuständige Stelle des Kantons ermit- Zuteilung der
+§ 11.6 Die für den Zivilschutz zuständige Stelle des Kantons ermit- Einteilung der
 telt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutie- Schutzdienstrungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutz- pflichtigen
-dienstpflichtigen den Zivilschutzorganisationen zu.
-§ 12. 1 Schutzdienstpflichtige ohne Einteilung in eine Zivilschutz- Personalreserve
-organisation werden der Personalreserve zugeteilt.
+dienstpflichtigen in die Zivilschutzorganisationen ein.
+§ 12.6 1 Schutzdienstpflichtige ohne Einteilung in eine Zivilschutz- Personalreserve
+organisation werden in die Personalreserve eingeteilt.
 2 Die für den Zivilschutz zuständige Stelle des Kantons entscheidet
-über diese Zuteilung.
+über diese Einteilung.
 § 13. 1 Auf Antrag der Zivilschutzorganisation oder der Partner- Vorzeitige
 organisation des Bevölkerungsschutzes entscheidet die für den Zivil- Entlassung
 schutz zuständige Stelle des Kantons über
@@ -126,16 +126,15 @@ a. die vorzeitige Entlassung aus dem Zivilschutz in eine Partnerorganisation des
 b. eine Wiedereinteilung.
 2 Sie hört die Zivilschutzkommandantin oder den Zivilschutzkommandanten und den Schutzdienstpflichtigen an.
 3 Die Partnerorganisationen melden der für den Zivilschutz zuständigen Stelle des Kantons den Wegfall des Entlassungsgrundes.
-§ 14. 1 Die Gemeinden stellen der für den Zivilschutz zustän- Kontrollführung
-digen Stelle des Kantons die zur Erfüllung der Vollzugsaufgaben
-erforderlichen Daten kostenlos zur Verfügung.
+§ 14. 1 Die Gemeinden stellen der für den Zivilschutz zuständi- Kontrollführung
+gen Stelle des Kantons die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
 2 Der Kanton darf die zur Auftragserfüllung erforderlichen Daten
 elektronisch bearbeiten und speichern.
 3 Die Gemeinden bezeichnen die Stelle, die für die Besorgung der
 administrativen Belange der kommunalen Zivilschutzorganisationen
 verantwortlich ist.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 3
 
@@ -227,13 +226,18 @@ bzw. dem Nutzniesser ganz oder teilweise auferlegen.
 § 22. Der Kanton kann für Dienstleistungen und Kontrollen im Gebühren
 Bereich des baulichen Zivilschutzes Gebühren erheben.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 5
 
 522
+Schutzraumfonds
 
 Zivilschutzgesetz (ZSG)
+
+§ 22 a.5 1 Die Ersatzbeiträge für nicht erstellte Schutzräume im
+Sinne von Art. 46 BZG3 fliessen in einen kantonalen Schutzraumfonds.
+2 Die Mittel des Fonds werden gemäss Art. 47 Abs. 2 BZG3 verwendet.
 
 G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung4
 Schadenersatz
@@ -262,6 +266,10 @@ ABl 2006, 652.
 3 SR 520.1.
 4 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+5 Eingefügt durch G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft
+seit 1. Dezember 2013.
+6 Fassung gemäss G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft
+seit 1. Dezember 2013.
 2
 
 6
