@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF)"
 short: "OPAPIF"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20130701-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di impianti ferroviari
 742.142.1
 
 (OPAPIF)
-del 2 febbraio 2000 (Stato 1° luglio 2013)
+del 2 febbraio 2000 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti l’articolo 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr)
@@ -31,17 +31,16 @@ Oggetto
 
 costruzioni e gli impianti, compresi quelli a corrente forte e a corrente debole, che
 servono esclusivamente o prevalentemente all’esercizio di una ferrovia (impianti
-ferroviari). Alle linee ad alta tensione con una tensione nominale di 132 kV e superiore (16,7 Hz) si applica inoltre l’articolo 1a dell’ordinanza del 2 febbraio 20003
-sulla procedura d’approvazione dei piani di impianti elettrici.4
+ferroviari).3
 2 I requisiti concernenti i progetti dei veicoli e la procedura per la loro approvazione
 
-sono disciplinati dall’ordinanza del 23 novembre 19835 sulle ferrovie (Oferr), dalle
+sono disciplinati dall’ordinanza del 23 novembre 19834 sulle ferrovie (Oferr), dalle
 disposizioni d’esecuzione dell’Oferr del 15 dicembre 1983 (DE-Oferr) e, a titolo
 sussidiario, dalla presente ordinanza.
 3 La procedura d’approvazione dei piani di impianti ferroviari si applica per analogia
 
 alla determinazione delle zone riservate e degli allineamenti.
-Art. 1a6
+Art. 1a5
 
 Realizzazione o modifica di costruzioni e impianti non soggetta
 ad approvazione
@@ -59,19 +58,19 @@ b.
 non necessitano di autorizzazioni o approvazioni secondo le disposizioni del
 rimanente diritto federale.
 
+2 In casi dubbi è svolta la procedura semplificata.
+
 RU 2000 741
 1
 RS 742.101
 2
 RS 734.0
 3
-RS 734.25
+Nuovo testo giusta il n. 5 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
 4
-Nuovo testo giusta il n. II 3 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
-(RU 2009 3507).
-5
 RS 742.141.1
-6
+5
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 2012 4057).
 
 1
@@ -80,7 +79,6 @@ Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 20
 
 Ferrovie
 
-2 In casi dubbi è svolta la procedura semplificata.
 3 Le
 
 imprese ferroviarie devono presentare annualmente all’Ufficio federale dei
@@ -94,8 +92,8 @@ e di concessione d’infrastruttura
 Le procedure d’approvazione dei piani e di concessione d’infrastruttura possono
 essere riunite. In tal caso, i progetti devono soddisfare le esigenze della presente
 ordinanza, mentre la domanda di concessione deve soddisfare quelle dell’ordinanza
-del 25 novembre 19987 sul rilascio di concessioni per l’infrastruttura ferroviaria.
-Art. 38
+del 25 novembre 19986 sul rilascio di concessioni per l’infrastruttura ferroviaria.
+Art. 37
 
 Domanda d’approvazione dei piani
 
@@ -142,8 +140,8 @@ le convenzioni di utilizzazione e le basi di progetto delle strutture portanti;
 
 j.
 
-le domande di deroghe alle prescrizioni Oferr9 e De-Oferr10 (art. 5 Oferr) e
-le richieste di approvazione in singoli casi di deroghe possibili a determinate
+le domande di deroghe alle prescrizioni Oferr8 e De-Oferr9 (art. 5 Oferr) e le
+richieste di approvazione in singoli casi di deroghe possibili a determinate
 condizioni previste nelle prescrizioni;
 
 k.
@@ -156,13 +154,18 @@ i rapporti di valutazione della sicurezza;
 
 m. i rapporti di perizia con il parere del richiedente sull’attuazione dei risultati
 della perizia;
+n.
 
+6
 7
 8
 9
-10
 
 2
+
+il rapporto sull’impatto ambientale (per progetti sottoposti all’obbligo di
+EIA) oppure il rapporto ambientale (per progetti non sottoposti all’obbligo
+di EIA);
 
 [RU 1999 689. RU 2009 5981 art. 26]. Vedi ora l’O del 4 nov. 2009 sulle concessioni e
 sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
@@ -171,15 +174,9 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 RS 742.141.1
 RS 742.141.11
 
-Procedura d'approvazione dei piani
+Procedura d’approvazione dei piani di impianti ferroviari. O
 
 742.142.1
-
-n.
-
-il rapporto sull’impatto ambientale (per progetti sottoposti all’obbligo di
-EIA) oppure il rapporto ambientale (per progetti non sottoposti all’obbligo
-di EIA);
 
 o.
 
@@ -245,15 +242,17 @@ Procedura in caso di modifiche sostanziali del progetto
 
 nel corso della procedura d’approvazione, i progetti subiscono modifiche
 sostanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente sottoposto agli interessati o, se del caso, pubblicato.
+
+2 Se i piani sono modificati dopo essere stati approvati, le parti interessate devono
+
+essere sottoposte a una nuova procedura.
+
 3
 
 742.142.1
 
 Ferrovie
 
-2 Se i piani sono modificati dopo essere stati approvati, le parti interessate devono
-
-essere sottoposte a una nuova procedura.
 3 Se l’impianto è già in costruzione, i lavori concernenti le parti rimaste invariate
 
 possono proseguire, salvo ordine contrario dell’autorità competente.
@@ -283,13 +282,13 @@ non vi siano obiezioni da parte dei Cantoni interessati e dei servizi specializz
 
 c.
 
-l’inizio della costruzione non comporti modifiche irreversibili.11
+l’inizio della costruzione non comporti modifiche irreversibili.10
 
-Art. 6a12
+Art. 6a11
 
 Emolumenti
 
-Gli emolumenti si conformano all’ordinanza del 25 novembre 199813 sugli emolumenti dell’UFT.
+Gli emolumenti si conformano all’ordinanza del 25 novembre 199812 sugli emolumenti dell’UFT.
 Art. 7
 
 Costi delle pubblicazioni
@@ -318,9 +317,9 @@ c.
 
 i documenti da allegare alla domanda.
 
+10
 11
 12
-13
 
 4
 
@@ -329,7 +328,7 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 Introdotto dal n. II dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
 RS 742.102
 
-Procedura d'approvazione dei piani
+Procedura d’approvazione dei piani di impianti ferroviari. O
 
 Art. 9
 
@@ -337,12 +336,12 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 dicembre 193214 sui progetti di costruzioni ferroviarie è abrogata.
+L’ordinanza del 23 dicembre 193213 sui progetti di costruzioni ferroviarie è abrogata.
 Art. 10
 
 Modifica del diritto vigente
 
-…15
+…14
 Art. 11
 
 Disposizione transitoria
@@ -354,8 +353,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
+13
 14
-15
 
 [CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
 Le mod. possono essere consultate alla RU 2000 741.
@@ -366,13 +365,13 @@ Le mod. possono essere consultate alla RU 2000 741.
 
 Ferrovie
 
-Allegato16
+Allegato15
 (art. 1a cpv. 1)
 
-Costruzioni e impianti di cui all’articolo 1a17
+Costruzioni e impianti di cui all’articolo 1a16
 
+15
 16
-17
 
 6
 
@@ -440,7 +439,7 @@ Introdotto dal n. II dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 2
 Termini di cui alla SN 588 469 «Conservazione delle costruzioni», edizione 1997;
 www.sia.ch
 
-Procedura d'approvazione dei piani
+Procedura d’approvazione dei piani di impianti ferroviari. O
 
 742.142.1
 
@@ -455,7 +454,7 @@ di sicurezza;
 m. rinnovo di posti di sezionamento, con impiego di componenti muniti di
 un’omologazione di tipo o già approvati, nel rispetto delle distanze di sicurezza;
 
-18
+17
 
 n.
 
@@ -471,7 +470,7 @@ poco rilevanti ai fini della sicurezza;
 
 p.
 
-installazioni elettriche che sottostanno all’ordinanza del 7 novembre 200118
+installazioni elettriche che sottostanno all’ordinanza del 7 novembre 200117
 sugli impianti a bassa tensione, senza modifiche della concezione di messa a
 terra;
 

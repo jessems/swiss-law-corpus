@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans pour les installations ferroviaires (OPAPIF)"
 short: "OPAPIF"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20130701-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+742.142.1
 Ordonnance
 sur la procédure d’approbation des plans
 des installations ferroviaires
-
-742.142.1
-
 (OPAPIF)
-du 2 février 2000 (Etat le 1er juillet 2013)
+du 2 février 2000 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 97 de la loi du 20 décembre 1957 sur les chemins de fer (LCdF)1,
@@ -31,18 +29,16 @@ Objet
 
 tions et des installations, installations à courant fort et à courant faible y comprises,
 qui servent de manière exclusive ou prépondérante à l’exploitation du chemin de fer
-(installations ferroviaires). Pour les lignes à haute tension dont la tension nominale
-est de 132 kV (16,7 Hz) et plus, l’art. 1a de l’ordonnance du 2 février 2000 sur la
-procédure d’approbation des plans d’installations électriques3 est également applicable.4
+(installations ferroviaires).3
 2 Les exigences applicables aux plans des véhicules et la procédure d’approbation de
 
 ces plans sont régis par l’ordonnance du 23 novembre 1983 sur les chemins de fer
-(OCF)5, par les dispositions d’exécution de l’OCF du 15 décembre 1983 (DE OCF)
+(OCF)4, par les dispositions d’exécution de l’OCF du 15 décembre 1983 (DE OCF)
 et, subsidiairement, par la présente ordonnance.
 3 La procédure d’approbation des plans des installations ferroviaires s’applique par
 
 analogie à la détermination des zones réservées et des alignements.
-Art. 1a6
+Art. 1a5
 
 Etablissement et modification de constructions ou d’installations
 non soumis à approbation
@@ -62,13 +58,11 @@ RS 742.101
 2
 RS 734.0
 3
-RS 734.25
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
 4
-Nouvelle teneur selon le ch. II 3 de l’O du 24 juin 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3507).
-5
 RS 742.141.1
-6
+5
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012
 (RO 2012 4057).
 
@@ -95,8 +89,8 @@ de la procédure d’octroi d’une concession d’infrastructure
 La procédure d’approbation des plans et la procédure d’octroi d’une concession
 d’infrastructure peuvent être réunies en une seule. En pareil cas, les plans doivent
 satisfaire aux exigences de la présente ordonnance et à celles de l’ordonnance du
-25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires7.
-Art. 38
+25 novembre 1998 sur l’octroi de concessions pour les infrastructures ferroviaires6.
+Art. 37
 
 Demande d’approbation des plans
 
@@ -105,10 +99,10 @@ Demande d’approbation des plans
 à l’évaluation du projet.
 2 Pour tout projet, il y a lieu de fournir les documents suivants:
 
+6
 7
 8
 9
-10
 
 2
 
@@ -150,9 +144,9 @@ conventions d’utilisation et bases de projet des structures porteuses;
 
 j.
 
-demandes de dérogation aux prescriptions de l’OCF9 et des DE-OCF10 (art.
-5 OCF) et d’approbation, dans des cas particuliers, de dérogations prévues
-par ces prescriptions et possibles à certaines conditions;
+demandes de dérogation aux prescriptions de l’OCF8 et des DE-OCF9 (art. 5
+OCF) et d’approbation, dans des cas particuliers, de dérogations prévues par
+ces prescriptions et possibles à certaines conditions;
 
 k.
 
@@ -169,7 +163,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 RS 742.141.1
 RS 742.141.11
 
-Procédure d’approbation des plans pour les installations ferroviaires
+Procédure d’approbation des plans pour les installations ferroviaires. O
 
 742.142.1
 
@@ -280,13 +274,13 @@ si les cantons concernés et les services spécialisés fédéraux n’ont pas f
 
 c.
 
-si le début des travaux n’est pas lié à des modifications irréversibles.11
+si le début des travaux n’est pas lié à des modifications irréversibles.10
 
-Art. 6a12
+Art. 6a11
 
 Emoluments
 
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT13.
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT12.
 Art. 7
 
 Coûts des publications
@@ -315,9 +309,9 @@ c.
 
 les documents à présenter à l’appui de la demande.
 
+10
 11
 12
-13
 
 4
 
@@ -327,7 +321,7 @@ Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril
 (RO 2001 1081).
 RS 742.102
 
-Procédure d’approbation des plans pour les installations ferroviaires
+Procédure d’approbation des plans pour les installations ferroviaires. O
 
 Art. 9
 
@@ -336,12 +330,12 @@ Art. 9
 Abrogation du droit en vigueur
 
 L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de
-fer14 est abrogée.
+fer13 est abrogée.
 Art. 10
 
 Modification du droit en vigueur
 
-…15
+…14
 Art. 11
 
 Disposition transitoire
@@ -354,8 +348,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
+13
 14
-15
 
 [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
 Les mod. peuvent être consultées au RO 2000 741.
@@ -366,13 +360,13 @@ Les mod. peuvent être consultées au RO 2000 741.
 
 Chemins de fer
 
-Annexe16
+Annexe15
 (art. 1a, al. 1)
 
-Constructions et installations au sens de l’art. 1a17
+Constructions et installations au sens de l’art. 1a16
 
+15
 16
-17
 
 6
 
@@ -440,7 +434,7 @@ Introduite par le ch. II de l’O du 4 juil. 2012, en vigueur depuis le 1er aoû
 4057).
 Terminologie selon SN 588 469 «Conservation des ouvrages», édition 1997, www.sia.ch.
 
-Procédure d’approbation des plans pour les installations ferroviaires
+Procédure d’approbation des plans pour les installations ferroviaires. O
 
 742.142.1
 
@@ -453,7 +447,7 @@ de sécurité;
 
 m. rénovation de postes de couplage, avec utilisation de composants homologués ou déjà approuvés et sans descendre au-dessous des distances de sécurité;
 
-18
+17
 
 n.
 
@@ -470,7 +464,7 @@ ou peu d’incidence sur la sécurité sont concernées;
 p.
 
 installations électriques régies par l’ordonnance du 7 novembre 2001 sur
-les installations à basse tension18, sans modification du concept de mise à la
+les installations à basse tension17, sans modification du concept de mise à la
 terre;
 
 q.
