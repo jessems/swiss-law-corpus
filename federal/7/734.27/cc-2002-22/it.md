@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130901-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente gli impianti elettrici a bassa tensione
 734.27
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
-del 7 novembre 2001 (Stato 1° settembre 2013)
+del 7 novembre 2001 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021
@@ -65,7 +65,7 @@ RS 611.010
 
 734.27
 
-Energia
+Impianti elettrici
 
 5 La presente ordinanza non si applica:
 
@@ -149,7 +149,7 @@ RS 743.011
 Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
 1° lug. 2012 (RU 2011 6233).
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
@@ -219,7 +219,7 @@ RS 814.710
 734.27
 Art. 5
 
-Energia
+Impianti elettrici
 
 Doveri del proprietario di un impianto elettrico
 
@@ -272,7 +272,7 @@ elettrotecnica in una Scuola universitaria professionale (SUP) o ha ottenuto
 un diploma equivalente in un altro istituto d’insegnamento (Scuola tecnica
 superiore [STS]) e ha superato un esame pratico;
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
@@ -335,7 +335,7 @@ sulla verifica delle qualifiche professionali dei prestatori di servizi in profe
 
 734.27
 
-Energia
+Impianti elettrici
 
 Art. 9
 
@@ -407,7 +407,7 @@ controllati.
 Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
 sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 Art. 11
 
@@ -483,7 +483,7 @@ all’interno dell’impresa:
 
 734.27
 
-Energia
+Impianti elettrici
 
 a.
 
@@ -554,7 +554,7 @@ secondo l’articolo 8, i controllori di impianti elettrici / capo montatori e i
 elettricisti titolari dell’attestato federale di capacità, i quali eseguono lavori d’installazione nei locali da loro abitati e nei locali annessi di loro proprietà.
 8
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
@@ -632,7 +632,7 @@ impresa.
 
 734.27
 
-Energia
+Impianti elettrici
 
 Art. 19
 
@@ -711,7 +711,7 @@ conoscenze in materia.
 due persone. Una di esse è designata quale responsabile.
 10
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 Art. 23
 
@@ -785,7 +785,7 @@ i gestori di rete;
 734.27
 d.
 
-Energia
+Impianti elettrici
 
 l’Ispettorato.
 
@@ -864,7 +864,7 @@ apparecchi di misurazione e di controllo adeguati e calibrati sono a disposizion
 
 RS 946.512
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 Art. 28
 
@@ -939,7 +939,7 @@ gli impianti elettrici i cui proprietari sono titolari di un’autorizzazione li
 
 734.27
 
-Energia
+Impianti elettrici
 
 3 I proprietari di impianti ai sensi del capoverso 2 annunciano all’Ispettorato i mandati che hanno conferito. Possono anche affidare all’Ispettorato il controllo di questi
 impianti.
@@ -1010,7 +1010,7 @@ della presente ordinanza.
 
 14
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
@@ -1082,7 +1082,7 @@ nome e indirizzo dell’installatore;
 
 734.27
 
-Energia
+Impianti elettrici
 
 e.
 
@@ -1144,7 +1144,7 @@ cantonali, sui difetti degli impianti e sul rifiuto del proprietario dell’impi
 
 16
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
@@ -1209,7 +1209,7 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 734.27
 
-Energia
+Impianti elettrici
 
 a.
 
@@ -1236,15 +1236,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 18
 
-Impianti a bassa tensione
-
 734.27
-Allegato
+
+O sugli impianti a bassa tensione
+
+Allegato22
 
 (art. 32 cpv. 4)
 
 Periodicità dei controlli
 1.
+
+22
 
 Impianti elettrici che sottostanno al controllo da parte di un servizio d’ispezione accreditato o dell’Ispettorato (impianti speciali, art. 32 cpv. 2)
 a. Sottostanno a un controllo annuale:
@@ -1277,16 +1280,17 @@ gallerie, officine e impianti di lavaggio;
 un’autorizzazione per lavori d’installazione su impianti speciali
 (art. 14) o per il raccordo di materiali elettrici (art. 15).
 c. Sottostanno al controllo ogni dieci anni:
-1. gli impianti elettrici nelle costruzioni della protezione civile con
-impianti di produzione in proprio o protette contro le influenze del
-NEMP (Nuclear ElectroMagnetical Pulse);
+
+Aggiornato dal n. 3 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
 
 19
 
 734.27
 
-Energia
+Impianti elettrici
 
+1.
 2.
 3.
 4.
@@ -1295,6 +1299,9 @@ Energia
 
 20
 
+gli impianti elettrici nelle costruzioni della protezione civile con
+impianti di produzione in proprio o protette contro le influenze del
+NEMP (Nuclear ElectroMagnetical Pulse);
 gli impianti elettrici dei battelli adibiti al trasporto commerciale di
 persone o merci;
 gli impianti ad alta tensione alimentati da impianti elettrici, come i
@@ -1334,33 +1341,44 @@ c. Sottostanno a un controllo ogni dieci anni:
 categoria 1;
 3. gli impianti elettrici nei locali con pericolo d’incendio, adibiti ad
 attività artigianali;
-4. gli impianti elettrici nelle officine artigianali;
-5. gli impianti elettrici negli edifici adibiti a uffici;
-6. gli impianti elettrici nelle chiese;
 
-Impianti a bassa tensione
+O sugli impianti a bassa tensione
 
 734.27
 
+4.
+5.
+6.
 7.
 8.
 9.
 
 d.
-3.
 
+gli impianti elettrici nelle officine artigianali;
+gli impianti elettrici negli edifici adibiti a uffici;
+gli impianti elettrici nelle chiese;
 gli impianti elettrici negli arsenali;
 gli impianti elettrici nelle aziende agricole;
 gli impianti elettrici nelle costruzioni della protezione civile che
 non sottostanno al controllo secondo il numero 1 lettera c;
 10. gli impianti elettrici sulle imbarcazioni sportive e da diporto;
 11. gli impianti elettrici alimentati da impianti per la produzione in
-proprio secondo l’articolo 2 capoverso 1 lettera c.
+proprio secondo l’articolo 2 capoverso 1 lettera c, senza raccordo
+alla rete di distribuzione a bassa tensione.
 Tutti gli altri impianti elettrici sottostanno al controllo ogni 20 anni.
+
+3.
 
 Gli impianti elettrici con un periodo di controllo di dieci o 20 anni devono
 inoltre essere controllati ad ogni trasferimento di proprietà dopo cinque anni
 dall’ultimo controllo.
+
+4.
+
+Gli impianti di produzione in proprio con o senza un collegamento ad una
+rete di distribuzione a bassa tensione sottostanno agli stessi controlli periodici delle installazioni degli impianti elettrici degli oggetti ai quali l’impianto è
+collegato.
 
 21
 
@@ -1368,4 +1386,4 @@ dall’ultimo controllo.
 
 22
 
-Energia
+Impianti elettrici
