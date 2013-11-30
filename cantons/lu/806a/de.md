@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "806a"
 title: "Psychotherapeutenverordnung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/62031/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/62033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11723"
 format: "pdf"
 ---
 
 Nr. 806a
 Psychotherapeutenverordnung
-vom 16. April 2013* (Stand 1. April 2013)
+vom 16. April 2013* (Stand 1. Dezember 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 des Gesundheitsgesetzes vom 13. September 2005 1,
@@ -65,7 +65,6 @@ Grundsatz
 
 Die fachlich selbständige und gewerbsmässige Ausübung der psychologischen Psychotherapie ist bewilligungspflichtig.
 2
-
 Keine Bewilligung benötigt, wer die psychologische Psychotherapie unter der fachlichen Kontrolle eines Arztes oder einer Ärztin oder eines Psychotherapeuten oder einer
 Psychotherapeutin mit Berufsausübungsbewilligung ausübt.
 
@@ -98,7 +97,7 @@ SR 935.81. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 806a
 
-§6
+§ 65
 
 3
 Dienstleistungserbringerinnen und -erbringer
@@ -106,37 +105,36 @@ Dienstleistungserbringerinnen und -erbringer
 1
 
 Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton
-Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des
-anderen Kantons und eine Unbedenklichkeitsbescheinigung der diese ausstellenden
-Behörde einzureichen.
+Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen,
+welche diese Bewilligung erteilt hat.
 
 2
 
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
 während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der
-Schweiz ohne Bewilligung selbständig ausüben dürfen, haben sich bei der Dienststelle
-Gesundheit schriftlich zu melden. Die Bescheinigungen gemäss der Verordnung über
-die Psychologieberufe (Psychologieberufeverordnung, PsyV) vom 15. März 2013 5 sind
-beizulegen.
+Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der
+Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 6 festgelegt ist.
 3
 
 Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren
 Beruf erst ausüben, wenn die Dienststelle Gesundheit die Erfüllung der entsprechenden
-Voraussetzungen bestätigt hat.
+Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der
+Psychologieberufe ein.
 
 III. Vorschriften über die Berufsausübung
 §7
 
 Tätigkeitsbereich
-
-1
-
 Die Bewilligung berechtigt ausschliesslich zur Behandlung von Leidenszuständen, die
 sich nach anerkannter wissenschaftlicher Lehre mit psychologischen Methoden behandeln lassen.
+1
+
 2
+
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist verpflichtet, einen Arzt
 oder eine Ärztin beizuziehen, wenn der Zustand des Patienten oder der Patientin ärztliche Abklärung oder Behandlung erfordert.
 3
+
 Er oder sie darf keine Tätigkeiten ausüben, die einem Arzt oder einer Ärztin vorbehalten sind, wie die Verschreibung, Anwendung oder Abgabe von Arzneimitteln sowie die
 Einweisung von Patientinnen und Patienten in eine psychiatrische Klinik.
 
@@ -147,8 +145,10 @@ Meldepflicht
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat die Eröffnung, die Verlegung oder die Aufgabe der Praxis der Dienststelle Gesundheit rechtzeitig zu melden.
 
 5
+6
 
-SR 935.811. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
+SR 935.01
 
 4
 
@@ -205,12 +205,12 @@ Verordnung.
 
 Änderung eines Erlasses
 
-Die Besoldungsverordnung für das Staatspersonal vom 24. September 2002 6 wird wie
+Die Besoldungsverordnung für das Staatspersonal vom 24. September 2002 7 wird wie
 folgt geändert:
 Anhang 3 Abschnitt 2, Gesundheits- und Sozialdepartement, 5. Strich
 wird aufgehoben.
 
-6
+7
 
 SRL Nr. 73a
 
@@ -221,7 +221,7 @@ Nr. 806a
 5
 Aufhebung eines Erlasses
 
-Die Psychotherapeutenverordnung vom 9. Dezember 2008 7 wird aufgehoben.
+Die Psychotherapeutenverordnung vom 9. Dezember 2008 8 wird aufgehoben.
 
 § 15
 
@@ -234,6 +234,6 @@ Im Namen des Regierungsrates
 Der Präsident: Guido Graf
 Der Staatsschreiber: Lukas Gresch-Brunner
 
-7
+8
 
 G 2008 458 (SRL Nr. 806a)
