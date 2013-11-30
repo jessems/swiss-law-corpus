@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/3"
 title: "Verordnung über die Entschädigung von Spesen und Inkonvenienzen"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/36284/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/36287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7245"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II C/1/3
 Verordnung über die Entschädigung von Spesen und
 Inkonvenienzen
-Vom 19. März 2013 (Stand 1. April 2013)
+Vom 19. März 2013 (Stand 1. Dezember 2013)
 
 (Vom Regierungsrat erlassen am 19. März 2013)
 
@@ -116,7 +116,8 @@ II C/1/3
 
 Mitarbeitenden, welche ihr privates Motorfahrzeug regelmässig (d.h. praktisch täglich) für Dienstfahrten benutzen müssen und dessen Beanspruchung ausserordentlich hoch ist, können Pauschalen ausgerichtet werden.
 Der Regierungsrat legt im Anhang fest, welchen Mitarbeiterkategorien eine
-monatliche Pauschale für die dienstliche Benützung des privaten Motorfahrzeugs vergütet wird.
+monatliche Pauschale für die dienstliche Benützung des privaten
+Motorfahrzeugs vergütet wird.
 8
 Mitarbeitenden, die ihr Motorfahrzeug regelmässig und vorwiegend unter
 besonders schwierigen Verhältnissen auf Dienstfahrten benutzen, kann ein
@@ -211,7 +212,8 @@ Art. 13
 
 Bezugsberechtigung
 
-Mitarbeitende sind zum Bezug von Inkonvenienzentschädigungen berechtigt, wenn sie regelmässig und auf Dauer Arbeit ausserhalb der üblichen Arbeitszeit, unter erschwerten Bedingungen oder Pikettdienst leisten.
+Mitarbeitende sind zum Bezug von Inkonvenienzentschädigungen berechtigt, wenn sie regelmässig und auf Dauer Arbeit ausserhalb der üblichen
+Arbeitszeit, unter erschwerten Bedingungen oder Pikettdienst leisten.
 2
 Der Regierungsrat legt fest, welche Mitarbeiterkategorien Anspruch auf Inkonvenienzentschädigungen haben.
 
@@ -322,7 +324,7 @@ Vergütung für die Haltung eines Diensthundes (Polizei, Wildhüter):
 Art. A1-2 Inkonvenienzen
 1
 
-Pauschale Pikettentschädigung gemäss Artikel 13:
+Pauschale Pikett- und Inkonvenienzentschädigung gemäss Artikel 13: *
 a.
 Sozialdienst: 160 Fr./Woche
 b.
@@ -335,6 +337,8 @@ e.
 Winterpikett Strassenunterhalt: 21 Fr./Tag
 f.
 Gefängnisaufsicht: 21 Fr./Tag
+g. * unvorhersehbare Arbeitseinsätze (Naturereignisse, Unfälle) ausserhalb
+der üblichen Arbeitszeit Strassenunterhalt: 21 Fr./Einsatz
 2
 Lohnzuschläge gemäss Artikel 14:
 a.
@@ -343,6 +347,79 @@ angeordnete Abend- und Nachtarbeit (zwischen 20 und 6 Uhr):
 b.
 angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 7 Fr./Stunde
 
+6
+
+II C/1/3
 Inkrafttreten: 1. April 2013
 
-6
+7
+
+II C/1/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+03.12.2013
+
+01.12.2013
+
+Art. A1-2 Abs. 1
+
+geändert
+
+SBE 2013 46
+
+03.12.2013
+
+01.12.2013
+
+Art. A1-2 Abs. 1, g.
+
+eingefügt
+
+SBE 2013 46
+
+8
+
+II C/1/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. A1-2 Abs. 1
+
+03.12.2013
+
+01.12.2013
+
+geändert
+
+SBE 2013 46
+
+Art. A1-2 Abs. 1, g.
+
+03.12.2013
+
+01.12.2013
+
+eingefügt
+
+SBE 2013 46
+
+9
