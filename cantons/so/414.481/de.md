@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.481"
 title: "Absenzen- und Disziplinarordnung der kantonalen Mittelschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.481/versions/4160/show_as_json"
+version: "2013-12-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.481/versions/4225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16390"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Absenzen- und Disziplinarordnung der kantonalen Mittelschulen
 
-Vom 07.09.2012 (Stand 01.08.2012)
+Vom 07.09.2012 (Stand 01.12.2013)
 
 Die Mittelschulkonferenz der kantonalen Mittelschulen des Kantons Solothurn
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Absenzen sind grundsätzlich entschuldigungspflichtig.
 
-<sup>3</sup> Absenzen, für welche weder eine Dispensation noch eine rechtzeitig vorgewiesene und als begründet anerkannte Entschuldigung vorliegt, gelten als unentschuldigt.
+<sup>3</sup> Absenzen, für welche weder eine Dispensation noch eine rechtzeitig vorgewiesene und als begründet anerkannte Entschuldigung vorliegt, gelten als unentschuldigt. Der Bezug von Jokertagen gilt als ausreichender Absenzgrund.\*
 
 <sup>4</sup> Die Schule legt fest, wer für die Kontrolle des Absenzenwesens einer Klasse zuständig ist.
 
@@ -64,6 +64,16 @@ beschliesst:
 <sup>3</sup> Dispensationen für Anlässe von abteilungsübergreifenden Schülervereinigungen regelt die Schulleitung.
 
 <sup>4</sup> Für Erwerbstätigkeit, Fahrunterricht, praktische und theoretische Führerprüfungen, Schularbeiten und Ausdehnung der Ferien wird grundsätzlich keine Dispensation erteilt.
+
+###### § 5<sup>bis</sup>\* Jokertage der Sekundarschule P
+
+<sup>1</sup> Schüler und Schülerinnen der Sekundarschule P können dem Unterricht während zweier Tage pro Schuljahr ohne Angabe von Gründen fernbleiben (Jokertage).
+
+<sup>2</sup> Die Eltern teilen den Bezug von Jokertagen vorgängig mit.
+
+<sup>3</sup> Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der Unterricht nur während eines halben Tages stattfindet. Nicht bezogene Jokertage verfallen.
+
+<sup>4</sup> Die Schulleitung kann bestimmen, ob bei besonderen Schulanlässen wie Besuchs- oder Sporttagen keine Jokertage bezogen werden können.
 
 ###### § 6 Entschuldigungen
 
@@ -175,12 +185,16 @@ GS 2012, 63
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.09.2012 | 01.08.2012 | Erlass | Erstfassung | GS 2012, 63 |
+| 11.11.2013 | 01.12.2013 | § 4 Abs. 3 | geändert | GS 2013, 52 |
+| 11.11.2013 | 01.12.2013 | § 5<sup>bis</sup> | eingefügt | GS 2013, 52 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.09.2012 | 01.08.2012 | Erstfassung | GS 2012, 63 |
+| § 4 Abs. 3 | 11.11.2013 | 01.12.2013 | geändert | GS 2013, 52 |
+| § 5<sup>bis</sup> | 11.11.2013 | 01.12.2013 | eingefügt | GS 2013, 52 |
 
 [^1]: BGS 414.11.
 [^2]: BGS 414.113.
