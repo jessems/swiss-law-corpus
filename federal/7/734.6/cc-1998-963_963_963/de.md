@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB)"
 short: "VGSEB"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in explosionsgefährdeten Bereichen
 734.6
 
 (VGSEB)
-vom 2. März 1998 (Stand am 1. Juli 2010)
+vom 2. März 1998 (Stand am 1. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -61,14 +61,13 @@ Fassung gemäss Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. M
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
 5
 ABl. Nr. L 100 vom 19.4.1994, S. 1, berichtigt durch ABl. Nr. L 257 vom 10.10.1996,
-S. 44. Der Text der Richtlinie kann bezogen werden beim Schweiz. Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon
-052 224 54 54; www.snv.ch
+S. 44. Der Text der Richtlinie kann eingesehen oder bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 1
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 beitung von Werkstoffen bestimmt sind und eigene potentielle Zündquellen
 aufweisen und dadurch eine Explosion verursachen können;
@@ -136,7 +135,7 @@ Aufgehoben durch Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriel
 Verordnungsrechts im Bereich Produktesicherheit, mit Wirkung seit 1. Juli 2010
 (AS 2010 2749).
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 
@@ -196,14 +195,15 @@ d.
 
 gegebenenfalls Namen und Adresse der Prüf- und Konformitätsbewertungsstelle nach Artikel 11;
 
-Die Listen der Titel der bezeichneten Normen und deren Texte können beim switec
-bezogen werden.
+Die Listen der Titel der bezeichneten Normen und deren Texte können eingesehen oder
+bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
+Winterthur; www.snv.ch.
 
 3
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 e.
 
@@ -265,7 +265,7 @@ Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars 
 laufen.
 4
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 Art. 10
 
@@ -335,7 +335,7 @@ SR 946.512
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 2 Wer sich auf die Unterlagen einer anderen als der in Absatz 1 erwähnten Stellen
 
@@ -386,7 +386,7 @@ nicht entspricht.
 
 Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 a.
 
@@ -445,9 +445,10 @@ Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriell
 7
 
 734.6
-Art. 16
 
-Energie
+Elektrische Anlagen
+
+Art. 16
 
 Massnahmen
 
@@ -456,11 +457,18 @@ Massnahmen
 verletzt sind, so verfügen die Vollzugsorgane Massnahmen nach Artikel 10
 Absätze 2–5 PrSG.13
 2 …14
-3 Für
+3 Die
 
-solche Verfügungen erheben die Vollzugsorgane eine Gebühr nach den
-Bestimmungen der für sie anwendbaren Gebührenordnung und auferlegen den
-Betroffenen die erwachsenen Kosten.
+Vollzugsorgane erheben eine Gebühr und auferlegen den Betroffenen die
+erwachsenen Kosten nach den Bestimmungen der für sie anwendbaren Gebührenordnung für:
+a.
+
+Kontrollen, wenn sich herausstellt, dass das Produkt nicht den Vorschriften
+entspricht;
+
+b.
+
+Verfügungen im Zusammenhang mit der Kontrolle von Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen.15
 
 4 Die Vollzugsorgane sind zuständig für die Gewährung der internationalen Amts-
 
@@ -469,27 +477,19 @@ Art. 17
 
 Koordination
 
-1 …15
+1 …16
 2 Die Vollzugsorgane informieren sich gegenseitig sowie die Kommission über die
 
 Ergebnisse ihrer Kontrolltätigkeit und melden insbesondere festgestellte Mängel an
 Geräten, Schutzsystemen und Hilfseinrichtungen.
 
 6. Abschnitt: Rechtsmittel
-Art. 1816
+Art. 1817
 Der Rechtsschutz gegen Verfügungen der Vollzugsorgane nach Artikel 14 Absatz 2
 richtet sich in den Fällen von Buchstabe a nach Artikel 23 EleG und in den Fällen
 von Buchstabe b nach Artikel 15 PrSG.
 
-7. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Übergangsbestimmung
-
-1 ...17
-2 Wurden elektrische Geräte, Schutzsysteme und Hilfseinrichtungen nach techni-
-
-schen Normen der A- oder B-Generation geprüft, so müssen sie vor dem Inverkehr13
+13
 14
 
 15
@@ -502,18 +502,26 @@ Fassung gemäss Ziff. I 2 der V vom 11. Juni 2010 zur Bereinigung des sektoriell
 Aufgehoben durch Ziff. I der V vom 11. Juni 2010 zur Bereinigung des sektoriellen
 Verordnungsrechts im Bereich Produktesicherheit, mit Wirkung seit 1. Juli 2010
 (AS 2010 2749).
+Fassung gemäss Anhang Ziff. 4 der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3509).
 Aufgehoben durch Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai
 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2583).
 Fassung gemäss Anhang 4 Ziff. II 2 der V über die Produktesicherheit vom 19. Mai 2010,
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
-Aufgehoben durch Ziff. IV 26 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 
-bringen vom Eidgenössischen Starkstrominspektorat zugelassen werden. Die Zulassung wird erteilt, wenn aufgrund von Prüfprotokollen einer Stelle nach Artikel 11
+7. Abschnitt: Schlussbestimmungen
+Art. 19
+
+Übergangsbestimmung
+
+1 ...18
+2 Wurden elektrische Geräte, Schutzsysteme und Hilfseinrichtungen nach techni-
+
+schen Normen der A- oder B-Generation geprüft, so müssen sie vor dem Inverkehrbringen vom Eidgenössischen Starkstrominspektorat zugelassen werden. Die Zulassung wird erteilt, wenn aufgrund von Prüfprotokollen einer Stelle nach Artikel 11
 nachgewiesen wird, dass die Geräte, Schutzsysteme oder Hilfseinrichtungen den
 grundlegenden Anforderungen entsprechen.
 3 Werden elektrische Geräte, Schutzsysteme und Hilfseinrichtungen nach techni-
@@ -527,11 +535,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
+18
+
+Aufgehoben durch Ziff. IV 26 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
 9
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 Anhang 1
 (Art. 2)
@@ -581,7 +594,7 @@ schweren Betriebsbedingungen und insbesondere bei rauher Behandlung und wechseln
 
 10
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 
@@ -636,7 +649,7 @@ Anhangs II Ziffer 2.2 der Ex-Geräte-Richtlinie erfüllen.
 
 2.3
 
-Energie
+Elektrische Anlagen
 
 Kategorie 3
 
@@ -653,7 +666,7 @@ Anhangs II Ziffer 2.3 der Ex-Geräte-Richtlinie erfüllen.
 
 12
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 Anhang 2
@@ -700,7 +713,7 @@ Normen nicht angewandt worden sind;
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 4
 
@@ -766,7 +779,7 @@ Verfügung gehalten.
 
 14
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 9
 
@@ -782,7 +795,7 @@ zu, die für das Inverkehrbringen des Produkts verantwortlich ist.
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 Anhang 3
 (Art. 9)
@@ -834,7 +847,7 @@ Mitarbeiter usw.;
 
 16
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 –
 
@@ -892,7 +905,7 @@ unangemeldete Besuche abstatten. Bei diesen Besuchen kann die Konformitätsbewer
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 mässen Funktionierens des Qualitätssicherungssystems vornehmen oder
 vornehmen lassen. Sie stellt dem Hersteller einen Bericht über den Besuch
@@ -912,7 +925,7 @@ zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
 
 18
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 Anhang 4
@@ -966,7 +979,7 @@ Der Hersteller oder sein Vertreter muss auf Verlangen die Konformitätsbescheini
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 Anhang 5
 (Art. 9)
@@ -998,7 +1011,7 @@ Der Hersteller bringt unter der Verantwortlichkeit der Konformitätsbewertungsst
 
 20
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 Anhang 6
@@ -1052,7 +1065,7 @@ die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 3.3
 
@@ -1108,7 +1121,7 @@ unangemeldete Besuche abstatten. Bei diesen Besuchen kann die Konformitätsbewer
 
 22
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 
@@ -1130,7 +1143,7 @@ Jede Konformitätsbewertungsstelle teilt den anderen Konformitätsbewertungsstel
 
 734.6
 
-Energie
+Elektrische Anlagen
 
 Anhang 7
 (Art. 9)
@@ -1180,7 +1193,7 @@ Ex-Geräte-Richtlinie gewährleistet.
 
 24
 
-Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen. V
 
 734.6
 Anhang 8
@@ -1227,4 +1240,4 @@ Normen nicht angewandt worden sind;
 
 26
 
-Energie
+Elektrische Anlagen
