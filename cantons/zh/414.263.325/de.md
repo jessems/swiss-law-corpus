@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "414.263.325"
 title: "Besondere Studienordnung für den Master of Arts in Transdisziplinarität in den Künsten der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/133001/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/133004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23695"
 format: "pdf"
 ---
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
 414.263.325
 
@@ -43,13 +43,13 @@ B. Zulassung zum Studium
 Vorausa. die Zulassungsvoraussetzungen gemäss den Bestimmungen der setzungen
 Fachhochschulgesetzgebung erfüllt,
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 1
 
 414.263.325
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
 b. einen positiven Entscheid der fachlichen Eignungsabklärung vorweist,
 c. nachweist, dass sie oder er über genügend Deutschkenntnisse und,
@@ -59,6 +59,8 @@ dem Unterricht folgen zu können.
 3 Die Zahl der Studienplätze ist beschränkt.
 4 Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 5 Bewerbungen von Teams sind möglich und erwünscht. Jede Kandidatin und jeder Kandidat muss die Aufnahmebedingungen erfüllen.
+6 Die Zulassung zum Studium gilt unter der Bedingung, dass der
+Masterstudiengang durchgeführt wird.4
 
 C. Verfahren
 Aufnahmeverfahren
@@ -94,10 +96,9 @@ Eignungsabklärung
 2 Der erste Teil besteht aus der Begutachtung der eingereichten
 Unterlagen. Die positive Beurteilung dieser Unterlagen ist die Voraussetzung für die Einladung zum zweiten Teil der Eignungsabklärung.
 3 Wer zum zweiten Teil zugelassen wird, hat Arbeitsproben einzureichen.
-
 2
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
 414.263.325
 
@@ -132,13 +133,13 @@ einer Vertretung der Studiengangsleitung sowie mindestens einer Fachperson, und 
 4 Die Zulassung zum Studium gilt für das Studienjahr, für das die
 fachliche Eignungsabklärung vorgesehen war.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 3
 
 414.263.325
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
 D. Struktur des Studiums
 Studienaufbau
@@ -157,9 +158,9 @@ besteht kein Anspruch auf Ersatz.
 Studiendauer
 und Studienumfang
 
-§ 10. 1 Der Studiengang umfasst Studienleistungen im Umfang
-von 90 ECTS-Punkten.
-2 Das Studium ist in mindestens drei und höchstens sechs Semestern zu absolvieren.
+§ 10.5 1 Der Studiengang umfasst Studienleistungen im Umfang
+von 120 ECTS-Punkten.
+2 Das Studium ist in mindestens vier und höchstens sechs Semestern zu absolvieren.
 
 E. Studienleistungen und Bewertungen
 Studienleistungen
@@ -178,6 +179,7 @@ c.
 d.
 e.
 f.
+g.
 
 4
 
@@ -188,12 +190,12 @@ Projektarbeiten,
 Referate,
 Absolvierung von Kursen oder Modulen,
 Praktika,
+Standortgespräche,
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
 414.263.325
 
-g. Standortgespräche,
 h. Kolloquien,
 i. Diplomprüfung.
 2 Zuständig für die Leistungskontrolle von Abs. 1 lit. a–h sind die
@@ -210,8 +212,8 @@ allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen
 werden soweit als möglich getrennt beurteilt.
 § 14. 1 Folgende Leistungsnachweise sind für das Diplom mass- Diplomprüfung
 gebend:
-a. Diplomarbeit: künstlerische bzw. gestalterische Umsetzung mit
-sprachlich verfasster Reflexion;
+a.5 Diplomarbeit: künstlerische bzw. gestalterische Umsetzung mit
+schriftlichem Anteil;
 b. Diplompräsentation: Vermittlung der Diplomarbeit an eine interessierte Öffentlichkeit;
 c. Diplomkolloquium: Vorstellung und Verteidigung der Diplomarbeit vor einer Prüfungskommission.
 2 Alle für das Diplom massgeblichen Leistungsnachweise werden
@@ -220,28 +222,25 @@ gesamthaft als «bestanden» oder «nicht bestanden» oder mit den Buchstaben A�
 vergeben werden kann.
 4 Als «nicht bestanden» bewertete Leistungsnachweise müssen innerhalb von zwei Semestern wiederholt werden.
 5 Die Diplomnote errechnet sich aus dem Durchschnitt der Bewertungen der Diplomarbeit, der Diplompräsentation und des Diplomkolloquiums im Verhältnis von 3 : 1 : 1.
-
-1. 10. 12 - 78
+§ 15. Für die Bewertung sind insbesondere die folgenden Krite- Bewertung der
+Diplomprüfung
+rien massgebend:
+a. im Bereich aller Diplom-Leistungsnachweise: reflexives Niveau und
+Qualität in der Umsetzung von Konzepten und Praxen der Transdisziplinarität,
+1. 1. 14 - 83
 
 5
 
 414.263.325
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
-Bewertung der
-Diplomprüfung
-
-§ 15. Für die Bewertung sind insbesondere die folgenden Kriterien massgebend:
-a. im Bereich aller Diplom-Leistungsnachweise: reflexives Niveau und
-Qualität in der Umsetzung von Konzepten und Praxen der Transdisziplinarität,
 b. im Bereich der Diplomarbeit: inhaltliche und argumentative Plausibilität, Angemessenheit von Methoden, Anspruch und Umfang
 sowie klare Strukturierung und Darstellung,
 c. im Bereich der Diplompräsentation: Verständlichkeit, Attraktivität,
 klare Strukturierung sowie inhaltliche, formale und mediale Angemessenheit,
 d. im Bereich des Diplomkolloquiums: Rhetorik und Präsentation
 sowie inhaltliche Verständlichkeit und argumentative Stringenz.
-
 Prüfungskommission der
 Diplomprüfung
 
@@ -267,22 +266,24 @@ gar nicht vergeben.
 4 Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss
 § 20 nachgewiesen werden.
 
-6
-
-MAS in Transdisziplinarität in den Künsten – ZHdK
-
-414.263.325
-
-§ 18. 1 Studienleistungen aus anderen Modulen oder Campus- Anrechnung
-Punkte können anstelle eines oder mehrerer Pflicht- oder Wahlpflicht- andernorts
-Module angerechnet werden, wenn sie in Inhalt und Lernzielen ver- erworbener
+Anrechnung
+andernorts
+erworbener
 ECTS-Punkte
-gleichbar und von der Studiengangsleitung vorgängig anerkannt worden
+
+§ 18. 1 Studienleistungen aus anderen Modulen oder CampusPunkte können anstelle eines oder mehrerer Pflicht- oder WahlpflichtModule angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden
 sind.
 2 Beim Nachweis gleichwertiger Studienleistungen, die innerhalb
 vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann
 der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für
 den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
+
+6
+
+Master of Arts in Transdisziplinarität – ZHdK
+
+414.263.325
+
 § 19. 1 Ein unbegründet versäumter Leistungsnachweis gilt als Unbegründet
 versäumte Leisnicht bestanden.
 tungsnachweise
@@ -308,23 +309,22 @@ diese gleichwertig sind.
 4 Die Modulverantwortlichen legen in Absprache mit der Studiengangsleitung fest, ob und unter welchen Bedingungen nicht erfüllte
 Leistungsnachweise innerhalb einer festgelegten Frist einmalig nachgebessert werden können.
 
-1. 10. 12 - 78
+F. Organisation
+§ 22. 1 Für Verfahren und Entscheid gelten die Bestimmungen Studiengangwechsel und
+von §§ 6–8 sinngemäss.
+Wechsel an die
+2 Allfällige Wechsel erfolgen zu Semesterbeginn. Die StudiengangsZHdK
+leitung bestimmt den Termin zur fachlichen Eignungsabklärung. In der
+Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
+
+1. 1. 14 - 83
 
 7
 
 414.263.325
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
+Master of Arts in Transdisziplinarität – ZHdK
 
-F. Organisation
-Studiengangwechsel und
-Wechsel an die
-ZHdK
-
-§ 22. 1 Für Verfahren und Entscheid gelten die Bestimmungen
-von §§ 6–8 sinngemäss.
-2 Allfällige Wechsel erfolgen zu Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur fachlichen Eignungsabklärung. In der
-Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 3 Für die Zulassung zur fachlichen Eignungsabklärung sind folgende
 Unterlagen einzureichen:
 a. Lebenslauf,
@@ -361,21 +361,22 @@ die für den Studienbetrieb notwendigen Informationen und stellen die
 für die Kommunikation geeigneten Mittel bereit.
 2 Die Studierenden bemühen sich aktiv um Informationen.
 
-8
+Infrastruktur
 
-MAS in Transdisziplinarität in den Künsten – ZHdK
-
-414.263.325
-
-§ 26. 1 Die Studierenden kommen für ihre persönlichen Materia- Infrastruktur
-lien und Arbeitsinstrumente wie Computer, Kamera usw. grundsätzlich selber auf.
+§ 26. 1 Die Studierenden kommen für ihre persönlichen Materialien und Arbeitsinstrumente wie Computer, Kamera usw. grundsätzlich selber auf.
 2 Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK wie Bibliothek, Präsentations- und Mehrzweckräume,
 Netzwerkintegration und Peripherie, soweit sie mit dem Studium in
 Zusammenhang steht.
 
+8
+
+Master of Arts in Transdisziplinarität – ZHdK
+
+414.263.325
+
 G. Diplom
-§ 27. 1 Das Diplom wird verliehen, wenn 90 ECTS-Punkte erreicht Diplom
-wurden sowie alle Leistungsnachweise bestanden sind.
+§ 27. 1 Das Diplom wird verliehen, wenn 120 ECTS-Punkte Diplom
+erreicht wurden sowie alle Leistungsnachweise bestanden sind.5
 2 Zum Diplom werden der Diplomzusatz und ein Notenblatt mit
 den Bewertungen der erbrachten Studienleistungen ausgestellt.
 3 Die Diplomurkunde und die Zusätze werden am Ende des Abschlusssemesters ausgehändigt.
@@ -388,12 +389,20 @@ schule der Künste vom 26. August 2009.
 § 29. 1 Diese Studienordnung gilt ab dem Zeitpunkt ihres Inkraft- Übergangstretens für alle Studierenden des Masterstudiengangs Transdisziplina- bestimmung
 rität in den Künsten.
 2 Bisherige Studienleistungen werden angerechnet.
+3 Studierende, die ihr Studium vor dem Herbstsemester 2013/14
+begonnen haben, schliessen es in mindestens drei Semestern und mit
+einer Studienleistung von 90 ECTS-Punkten nach § 10 und § 27 Abs. 1
+in der Fassung vom 14. März 2012 ab.4
 
 1
 
 OS 67, 254; Begründung siehe ABl 2012, 1203. Vom Fachhochschulrat genehmigt am 22. Mai 2012.
 2 Inkrafttreten: 1. September 2012.
 3 LS 414.262.
-1. 10. 12 - 78
+4 Eingefügt durch gemäss B vom 28. August 2013 (OS 68, 417; ABl 2013-10-11).
+In Kraft seit 1. Dezember 2013.
+5 Fassung gemäss B vom 28. August 2013 (OS 68, 417; ABl 2013-10-11). In Kraft
+seit 1. Dezember 2013.
+1. 1. 14 - 83
 
 9
