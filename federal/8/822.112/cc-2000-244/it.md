@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20130801-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 1° agosto 2013)
+del 10 maggio 2000 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -130,7 +130,7 @@ settimane; e
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6549).
 
-Ordinanza 2 concernente la legge sul lavoro
+O 2 concernente la L sul lavoro
 
 c.
 
@@ -261,7 +261,7 @@ Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 201
 (RU 2009 6549).
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2119).
 
-Ordinanza 2 concernente la legge sul lavoro
+O 2 concernente la L sul lavoro
 
 Art. 13
 
@@ -396,7 +396,7 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
 
-Ordinanza 2 concernente la legge sul lavoro
+O 2 concernente la L sul lavoro
 
 822.112
 
@@ -463,27 +463,31 @@ Art. 26
 
 Tutela dei lavoratori
 
-Chioschi e aziende al servizio dei viaggiatori
+Chioschi, aziende al servizio dei viaggiatori e negozi delle
+stazioni di servizio18
 
 1 Ai chioschi situati lungo le strade e nelle piazze pubbliche si applicano gli artico-
 
-li 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 1 e 14 capoverso 1.18
+li 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 1 e 14 capoverso 1.19
 2 Ai chioschi e alle aziende al servizio dei viaggiatori e alle persone in essi occupate
 
 per il servizio dei viaggiatori si applicano l’articolo 4 capoverso 1 per la notte fino
 alle 01.00 e il capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1,
-12 capoverso 2 e 14 capoverso 1.19
+12 capoverso 2 e 14 capoverso 1.20
+2bis Ai negozi delle stazioni di servizio situati nelle aree di servizio autostradali e
+lungo le strade principali con traffico intenso di viaggiatori, la cui offerta di merci e
+servizi risponde principalmente ai bisogni dei viaggiatori, e ai lavoratori in essi
+occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli
+articoli 8 capoverso 1, 12 capoverso 2 e 14 capoverso 1.21
 3 Sono considerati chioschi i piccoli punti vendita e gli spacci la cui offerta consiste
 
 soprattutto in pubblicazioni della stampa scritta, dolciumi, tabacchi, souvenir e cibi
 da consumare sul posto o in viaggio.
 4 Sono considerate aziende al servizio dei viaggiatori i punti vendita e le aziende che
 
-offrono servizi nelle stazioni, negli aeroporti, nelle stazioni dei trasporti pubblici e
-nelle località di confine nonché le stazioni di servizio situate nelle aree di sosta
-lungo le autostrade e le strade principali con traffico intenso, i cui prodotti o servizi
-offerti rispondono principalmente ai bisogni specifici dei viaggiatori.
-Art. 26a20
+offrono servizi nelle stazioni, negli aeroporti, in altre grandi stazioni dei trasporti
+pubblici e nelle località di confine, i cui prodotti o servizi offerti rispondono principalmente ai bisogni dei viaggiatori.22
+Art. 26a23
 
 Aziende nelle stazioni e negli aeroporti
 
@@ -492,10 +496,39 @@ Aziende nelle stazioni e negli aeroporti
 della legge e alle persone in esse occupate per il servizio alla clientela si applicano
 l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1,
 12 capoverso 2 e 14 capoverso 1.
-2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)21
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)24
 
 stabilisce le stazioni e gli aeroporti secondo il capoverso 1. A tal riguardo si applica
 quanto segue:
+
+18
+19
+20
+21
+22
+23
+24
+
+8
+
+Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4083).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 4083).
+Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4083).
+Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 963).
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+O 2 concernente la L sul lavoro
+
+822.112
+
 a.
 
 le stazioni devono realizzare con il traffico viaggiatori una cifra d’affari
@@ -506,13 +539,6 @@ b.
 gli aeroporti devono avere un traffico di linea.
 
 3 Prima di stabilire le stazioni e gli aeroporti, il DEFR consulta:
-
-18
-19
-20
-21
-
-8
 
 a.
 
@@ -527,20 +553,8 @@ ferroviaria e il Cantone interessato;
 c.
 
 per gli aeroporti: il gestore dell’aeroporto.
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 963).
-La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-
-Ordinanza 2 concernente la legge sul lavoro
 
 Art. 27
-
-822.112
 
 Panetterie, pasticcerie e confetterie
 
@@ -548,7 +562,7 @@ Panetterie, pasticcerie e confetterie
 
 produzione di articoli di panetteria, pasticceria e confetteria si applicano l’articolo 4
 per tutta la notte durante due giorni alla settimana, per gli altri giorni a partire dalle
-01.00 e per tutta la domenica, nonché gli articoli 10 capoversi 4 e 5, 11, 12 capoverso 2 e 13.22
+01.00 e per tutta la domenica, nonché gli articoli 10 capoversi 4 e 5, 11, 12 capoverso 2 e 13.25
 2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita
 
 in essi
@@ -557,7 +571,7 @@ occupato si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché 
 3 Sono considerate panetterie, pasticcerie e confetterie le aziende che producono
 
 articoli di panetteria, pasticceria e confetteria nonché i relativi negozi, purché vendano prevalentemente gli articoli di propria produzione.
-Art. 27a23
+Art. 27a26
 
 Aziende di trasformazione della carne
 
@@ -578,6 +592,20 @@ Aziende di trasformazione del latte
 1 Alle aziende di trasformazione del latte e ai lavoratori in esse occupati per la presa
 
 in consegna e il trattamento del latte si applica l’articolo 4 per la notte a partire dalle
+
+25
+26
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
+
+9
+
+822.112
+
+Tutela dei lavoratori
+
 02.00 e per tutta la domenica, sempreché il lavoro notturno e il lavoro domenicale
 siano necessari per evitare il deperimento del latte.
 2 Sono considerate aziende di trasformazione del latte le aziende che prendono in
@@ -597,21 +625,8 @@ e agenzie fotografiche
 1 Alle redazioni di giornali e di riviste nonché alle agenzie d’informazioni e agenzie
 
 fotografiche e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte
-22
-23
-
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-
-9
-
-822.112
-
-Tutela dei lavoratori
-
 e tutta la domenica, nonché gli articoli 8 capoverso 1, 11, 12 capoverso 1 e 13,
-sempreché il lavoro notturno e domenicale siano necessari per garantire l’attualità.24
+sempreché il lavoro notturno e domenicale siano necessari per garantire l’attualità.27
 2 Ai lavoratori occupati nell’ambito della redazione sportiva, è applicabile l’arti-
 
 colo 12 capoverso 2 invece dell’articolo 12 capoverso 1.
@@ -626,10 +641,10 @@ Aziende di radiodiffusione e di televisione
 1 Alle aziende di radiodiffusione e di televisione e alle persone in esse occupate per
 
 preparare, produrre, registrare e diffondere le trasmissioni si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7 capoverso 1, 8 capoverso 1, 9, 10 capoverso 3, 11, 12 capoverso 1 e 13.25
+per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7 capoverso 1, 8 capoverso 1, 9, 10 capoverso 3, 11, 12 capoverso 1 e 13.28
 2 Gli articoli 6, 7 capoverso 1 e 8 capoverso 1 sono applicabili soltanto ai lavoratori
 
-occupati in produzioni di lunga durata senza interruzione.26
+occupati in produzioni di lunga durata senza interruzione.29
 3 Ai lavoratori impiegati per la preparazione, la produzione, la registrazione e la
 
 diffusione di manifestazioni sportive è applicabile l’articolo 12 capoverso 2 invece
@@ -637,7 +652,25 @@ dell’articolo 12 capoverso 1.
 4 Sono considerate aziende di radiodiffusione e di televisione le aziende che prepa-
 
 rano, producono, registrano e diffondono trasmissioni radiofoniche o televisive.
+
+27
+28
+29
+
+10
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6549).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6549).
+
+O 2 concernente la L sul lavoro
+
 Art. 32
+
+822.112
 
 Aziende di telecomunicazione
 
@@ -662,24 +695,6 @@ tutta la notte e tutta la domenica nonché per il lavoro continuo.
 2 Il capoverso 1 non è applicabile ai lavoratori che, al di fuori della prestazione di
 
 servizi esclusivamente telefonici, forniscono servizi commerciali come il telemarketing e la vendita di merci e prestazioni.
-
-24
-25
-26
-
-10
-
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6549).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6549).
-
-Ordinanza 2 concernente la legge sul lavoro
-
-822.112
-
 3 Sono considerate centrali telefoniche le aziende che forniscono telefonicamente
 
 informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
@@ -693,7 +708,7 @@ nelle loro società fondate in comune si applica l’articolo 4 per tutta la not
 giorni festivi legali che cadono in un giorno lavorativo, sempreché il lavoro notturno
 e festivo siano necessari per garantire senza interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio di valori mobiliari e degli svolgimenti
 delle transazioni internazionali.
-Art. 3527
+Art. 3530
 
 Teatri permanenti
 
@@ -713,6 +728,17 @@ l’articolo 4 per la notte fino alle 01.00 e per tutta la domenica, nonché gli
 9, 12 capoversi 1 o 2, 13, 14 capoverso 2 e, per la preparazione delle prime,
 l’articolo 7 capoverso 1. Il riposo giornaliero non può essere ridotto prima o dopo un
 prolungamento del lavoro diurno e serale di cui all’articolo 5.
+30
+
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6549).
+
+11
+
+822.112
+
+Tutela dei lavoratori
+
 4 Alle persone di cui ai capoversi 1, 2 e 3 impiegate in tournée o in rappresentazioni
 
 fuori sede si applica l’articolo 4 capoverso 1 per la notte fino alle 03.00.
@@ -732,24 +758,13 @@ Sale da cinema
 Alle sale da cinema che proiettano pellicole cinematografiche a titolo professionale e
 ai lavoratori in esse occupati si applicano l’articolo 4, per la notte fino alle 02.00 e
 per tutta la domenica, nonché l’articolo 12 capoverso 2.
-
-27
-
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6549).
-
-11
-
-822.112
 Art. 38
-
-Tutela dei lavoratori
 
 Circhi
 
 1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e
 
-tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.28
+tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.31
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
@@ -774,7 +789,19 @@ Impianti sportivi e per il tempo libero
 1 Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero
 
 e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.29
+
+31
+
+12
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+O 2 concernente la L sul lavoro
+
+822.112
+
+per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.32
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per la manutenzione degli impianti.
@@ -784,31 +811,14 @@ Impianti di risalita
 
 1 Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manuten-
 
-zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.30
+zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.33
 2 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per la manutenzione degli impianti.
 3 Sono considerate impianti di risalita le aziende che non sono titolari di una conces-
 
 sione federale e che gestiscono impianti per il trasporto di persone.
-28
-29
-30
-
-12
-
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-
-Ordinanza 2 concernente la legge sul lavoro
-
-Art. 4231
-
-822.112
+Art. 4234
 
 Campeggi
 
@@ -827,7 +837,7 @@ la notte e tutta la domenica, nonché gli articoli 12 capoverso 1 e 13.
 
 taggio, per il servizio agli stand e alle casse nonché per la manutenzione si applicano
 l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 7 capoverso 1,
-12 capoverso 1 e 13.32
+12 capoverso 1 e 13.35
 3 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per il montaggio e lo smontaggio delle installazioni e degli stand nonché per la
@@ -838,7 +848,26 @@ manifestazioni d’informazione politica, culturale o scientifica.
 5 Sono considerate aziende per fiere le aziende che organizzano manifestazioni per
 
 espositori che presentano e vendono i loro prodotti.
+32
+33
+34
+35
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6549).
+
+13
+
+822.112
 Art. 44
+
+Tutela dei lavoratori
 
 Musei e aziende d’esposizione
 
@@ -849,29 +878,12 @@ e la manutenzione tecnica si applicano l’articolo 4 capoverso 2 per tutta la d
 2 Sono considerati musei e aziende d’esposizione le aziende che organizzano esposi-
 
 zioni culturali.
-Art. 4533
+Art. 4536
 
 Personale di sorveglianza e di guardia
 
 Ai lavoratori incaricati di compiti di sorveglianza e di guardia si applicano l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 6, 8 capoverso 1, 9, 10 capoversi 4 e 5, 12 capoverso 2 e 13.
-
-31
-32
-33
-
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6549).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-
-13
-
-822.112
 Art. 46
-
-Tutela dei lavoratori
 
 Aziende del settore automobilistico
 
@@ -884,14 +896,14 @@ Personale a terra della navigazione aerea
 
 1 Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la
 
-notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1bis e 13.34
+notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1bis e 13.37
 2 Gli articoli 5 e 10 capoverso 3 si applicano soltanto per evitare o eliminare pertur-
 
 bazioni nei servizi di volo.
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
 
 scono prestazioni volte a garantire il buon funzionamento dei servizi di volo.
-Art. 4835
+Art. 4838
 
 Aziende di costruzione e di manutenzione di impianti ferroviari
 
@@ -900,7 +912,24 @@ esse occupati nei lavori di manutenzione e di rinnovamento di impianti ferroviar
 applica l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, sempreché il lavoro notturno e domenicale, segnatamente agli impianti delle
 linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi
 per il comando e la sicurezza della circolazione ferroviaria, sia necessario per garantire il buon funzionamento dei servizi ferroviari.
+36
+37
+38
+
+14
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013
+(RU 2013 2119).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6009).
+
+O 2 concernente la L sul lavoro
+
 Art. 49
+
+822.112
 
 Aziende d’approvvigionamento in energia e acqua
 
@@ -913,22 +942,7 @@ rifiuti domestici
 
 Alle aziende di depurazione delle acque di scarico e di smaltimento dei rifiuti domestici e ai lavoratori in esse occupati per l’esercizio e la manutenzione degli impianti
 si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
-
-34
-35
-
-14
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013
-(RU 2013 2119).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6009).
-
-Ordinanza 2 concernente la legge sul lavoro
-
 Art. 51
-
-822.112
 
 Aziende di pulizia
 
@@ -956,44 +970,47 @@ Aziende per la trasformazione di prodotti agricoli
 1 Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occu-
 
 pati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2,
-purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.36
+purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.39
 2 Gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1 e 11 sono applicabili soltanto
-durante i periodi della raccolta per evitare un deperimento dei prodotti.37
+durante i periodi della raccolta per evitare un deperimento dei prodotti.40
 3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
 
 preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
 prodotti vegetali come frutta, verdura, patate, funghi commestibili o fiori recisi.
+
+39
+40
+
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+15
+
+822.112
+
+Tutela dei lavoratori
 
 Sezione 4: Disposizioni finali
 Art. 53
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 196638 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
+L’ordinanza 2 del 14 gennaio 196641 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
 categorie di aziende o di lavoratori) è abrogata.
-Art. 5439
+Art. 5442
 Art. 55
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
-36
-37
-38
-39
 
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3045).
-[RU 1966 119]
-Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-15
-
-822.112
+41
+42
 
 16
 
-Tutela dei lavoratori
+[RU 1966 119]
+Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
