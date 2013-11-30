@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/522-069.html"
+version: "2013-12-01"
+source: "https://zh.odat.ch/cc/522-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -107,15 +107,15 @@ Die Gemeinde bildet eine Zivilschutzorganisation und regelt deren Einsatz.
 - b. für Instandstellungsarbeiten,
 - c. für Einsätze zugunsten der Gemeinschaft.
 
-###### § 11 Zuteilung der Schutzdienstpflichtigen
+###### § 11[^4] Einteilung der Schutzdienstpflichtigen
 
-Die für den Zivilschutz zuständige Stelle des Kantons ermittelt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutierungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutzdienstpflichtigen den Zivilschutzorganisationen zu.
+Die für den Zivilschutz zuständige Stelle des Kantons ermittelt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutierungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutzdienstpflichtigen in die Zivilschutzorganisationen ein.
 
-###### § 12 Personalreserve
+###### § 12[^4] Personalreserve
 
-<sup>1</sup> Schutzdienstpflichtige ohne Einteilung in eine Zivilschutzorganisation werden der Personalreserve zugeteilt.
+<sup>1</sup> Schutzdienstpflichtige ohne Einteilung in eine Zivilschutzorganisation werden in die Personalreserve eingeteilt.
 
-<sup>2</sup> Die für den Zivilschutz zuständige Stelle des Kantons entscheidet über diese Zuteilung.
+<sup>2</sup> Die für den Zivilschutz zuständige Stelle des Kantons entscheidet über diese Einteilung.
 
 ###### § 13 Vorzeitige Entlassung
 
@@ -213,9 +213,15 @@ Der Kanton legt Art und Umfang der Mindestausrüstung der Zivilschutzorganisatio
 
 Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben.
 
-# G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung[^4]
+###### § 22a[^5] Schutzraumfonds
 
-###### § 23[^4] Schadenersatz und Rückgriff
+<sup>1</sup> Die Ersatzbeiträge für nicht erstellte Schutzräume im Sinne von Art. 46 BZG[^3] fliessen in einen kantonalen Schutzraumfonds.
+
+<sup>2</sup> Die Mittel des Fonds werden gemäss Art. 47 Abs. 2 BZG[^3] verwendet.
+
+# G. Schadenersatz- und Rückgriffsansprüche; Strafverfolgung[^6]
+
+###### § 23[^6] Schadenersatz und Rückgriff
 
 Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen im Sinne von Art. 67 Abs. 1 BZG[^3].
 
@@ -236,4 +242,6 @@ Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
 [^1]: OS 62, 219. Inkrafttreten: 1. August 2007.
 [^2]: ABl 2006, 652.
 [^3]: SR 520.1.
-[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^4]: Fassung gemäss G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
+[^5]: Eingefügt durch G vom 15. April 2013 (OS 68, 365; ABl 2012-12-07). In Kraft seit 1. Dezember 2013.
+[^6]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
