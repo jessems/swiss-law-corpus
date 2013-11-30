@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DEFR
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 1° maggio 2013)
+del 21 aprile 2011 (Stato 1° dicembre 2013)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20072 sulla protezione
@@ -168,7 +168,7 @@ Introdotta dal n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2
 (RU 2013 1057).
 
 Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
+durante la formazione professionale di base. O del DEFR
 
 Art. 4
 
@@ -339,7 +339,7 @@ Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2
 (RU 2013 1057).
 
 Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
+durante la formazione professionale di base. O del DEFR
 
 Art. 8
 
@@ -453,7 +453,63 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
 
+Art. 11a10
+
+Elettricità di rete
+
+1 Per l’occupazione di persone che seguono la formazione professionale di base di
+
+elettricista per reti di distribuzione AFC nell’orientamento energia e nell’orientamento telecomunicazioni si applicano le seguenti disposizioni:
+a.
+
+le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
+lavorare al massimo quattro notti alla settimana, al massimo sei notti in due
+mesi e al massimo 18 notti all’anno;
+
+b.
+
+le persone in formazione a partire dai 17 anni compiuti sono autorizzate a
+lavorare al massimo quattro notti alla settimana, al massimo otto notti in due
+mesi e al massimo 24 notti all’anno;
+
+c.
+
+una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
+
+2 Per l’occupazione di persone che seguono la formazione professionale di base di
+
+elettricista per reti di distribuzione AFC nell’orientamento catenarie si applicano le
+seguenti disposizioni:
+
+10
+
+6
+
+a.
+
+le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
+lavorare al massimo quattro notti alla settimana, al massimo 15 notti in due
+mesi e al massimo 40 notti all’anno;
+
+b.
+
+le persone in formazione a partire dai 17 anni compiuti sono autorizzate a
+lavorare al massimo quattro notti alla settimana, al massimo 15 notti in due
+mesi e al massimo 52 notti all’anno;
+
+c.
+
+una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
+
+Introdotto dal n. I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3859).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base. O del DEFR
+
 Art. 12
+
+822.115.4
 
 Tecnica di palcoscenico
 
@@ -494,25 +550,17 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 200810 sulle deroghe al divieto del lavoro
+L’ordinanza del DEFR del 29 maggio 200811 sulle deroghe al divieto del lavoro
 notturno e domenicale durante la formazione professionale di base è abrogata.
-
-10
-
-6
-
-[RU 2008 2473, 2009 1613, 2010 533 1507]
-
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base
-
 Art. 14
-
-822.115.4
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
+
+11
+
+[RU 2008 2473, 2009 1613, 2010 533 1507]
 
 7
 
