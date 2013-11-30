@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43284/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/43296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Kraft gesetzt
 SR 642.11
 9) Bundesgesetz über die Verrechnungssteuer (VStG) vom 13. Oktober 1965, SR
 642.21
-01.01.2013
+01.12.2013
 
 1
 
@@ -124,7 +124,7 @@ gesetzt
 
 2
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 a)
@@ -191,7 +191,7 @@ Kraft gesetzt
 7) Fassung gemäss GRB vom 19. Oktober 2010; B vom 29. Juni 2010, 355; GRP
 2010/2011, 297; mit RB vom 1. März 2011 rückwirkend auf den 1. Januar 2011
 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 3
 
@@ -254,7 +254,7 @@ Kraft gesetzt
 
 4
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -303,7 +303,7 @@ Kraft gesetzt
 3) Fassung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 5
 
@@ -361,7 +361,7 @@ in Kraft gesetzt
 
 6
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -419,7 +419,7 @@ GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 6) Art. 2 ABzStG; BR 720.015
 7) Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 7
 
@@ -476,7 +476,7 @@ und der Willensvollstrecker bis zum Betrage des reinen Nachlasses,
 
 8
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -529,7 +529,7 @@ Kraft gesetzt
 4) Aufgehoben gemäss GRB vom 19. Oktober 2010; B vom 29. Juni 2010, 355;
 GRP 2010/2011, 297; mit RB vom 1. März 2011 rückwirkend auf den 1. Januar
 2011 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 9
 
@@ -588,7 +588,7 @@ gesetzt
 
 10
 
-01.01.2013
+01.12.2013
 
 720.000
 
@@ -641,7 +641,7 @@ gesetzt
 3) Einfügung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 11
 
@@ -696,7 +696,7 @@ GRP 2008/2009, 273; mit RB vom 3. Februar 2009 rückwirkend auf den 1. Januar 20
 
 12
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -743,7 +743,7 @@ GRP 2005/2006, 543; Mit RB vom 13. Februar 2006 rückwirkend auf den 1. Januar 2
 6) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 13
 
@@ -791,7 +791,7 @@ Kraft gesetzt
 
 14
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -832,7 +832,7 @@ GRP 2008/2009, 273; mit RB vom 3. Februar 2009 rückwirkend auf den 1. Januar 20
 5) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt; neue Artikelnummer durch Einfügung von Art. 21a
-01.01.2013
+01.12.2013
 
 15
 
@@ -880,7 +880,7 @@ Absatz 2)
 
 16
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -915,7 +915,7 @@ mit der Einfügung der Abs. 2 und 4 auf den 1. Januar 2008 neue
 Absatznumerierung (bisher Absatz 3)
 5) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 6) Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 17
 
@@ -973,7 +973,7 @@ Tätigkeit sowie für die Nichtausübung eines Rechts,
 
 18
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1022,7 +1022,7 @@ gesetzt
 9) Einfügung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 19
 
@@ -1071,7 +1071,7 @@ Kraft gesetzt
 
 20
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1120,7 +1120,7 @@ gesetzt
 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
 9) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 21
 
@@ -1176,7 +1176,7 @@ Kraft gesetzt
 
 22
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1237,7 +1237,7 @@ Kraft gesetzt
 6) Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP
 2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 23
 
@@ -1294,7 +1294,7 @@ in Kraft gesetzt
 
 24
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1347,7 +1347,7 @@ Kraft gesetzt
 4) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 25
 
@@ -1412,7 +1412,7 @@ Kraft gesetzt
 
 26
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1513,7 +1513,7 @@ Kraft gesetzt
 6) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 27
 
@@ -1569,7 +1569,7 @@ SR 642.11
 
 28
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1615,7 +1615,7 @@ Kraft gesetzt
 6) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 GRP 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011
 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 29
 
@@ -1669,7 +1669,7 @@ dafür ein Entgelt entrichtet wird.
 
 30
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -1714,7 +1714,7 @@ Kraft gesetzt
 8) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 31
 
@@ -1785,7 +1785,7 @@ in Kraft gesetzt
 
 32
 
-01.01.2013
+01.12.2013
 
 720.000
 
@@ -1846,7 +1846,7 @@ Kraft gesetzt
 2) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 33
 
@@ -1944,7 +1944,7 @@ Kraft gesetzt
 
 34
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2007,7 +2007,7 @@ Kraft gesetzt
 GRP 2006/2007, 410; mit RB vom 6. Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 4) Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 5) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 35
 
@@ -2068,7 +2068,7 @@ in Kraft gesetzt
 
 36
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2129,7 +2129,7 @@ gesetzt
 2) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 37
 
@@ -2212,7 +2212,7 @@ GRP 2010/2011, 297; mit RB vom 1. März 2011 rückwirkend auf den 1. Januar
 
 38
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2263,7 +2263,7 @@ selbständige Erwerbstätigkeit aufgegeben wird. Bei Aufnahme der selbständigen
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 4) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 39
 
@@ -2327,7 +2327,7 @@ gesetzt
 
 40
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2382,7 +2382,7 @@ Kraft gesetzt
 6) Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP
 2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 41
 
@@ -2438,7 +2438,7 @@ gesetzt
 
 42
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2489,7 +2489,7 @@ Kraft gesetzt
 7) Einfügung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 43
 
@@ -2544,7 +2544,7 @@ Kraft gesetzt
 
 44
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2592,7 +2592,7 @@ gesetzt
 4) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 45
 
@@ -2642,7 +2642,7 @@ in Kraft gesetzt
 
 46
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2693,7 +2693,7 @@ Regierung kann die entsprechenden Ausführungsbestimmungen erlassen. 4)
 4) Die Regierung hat mit RB vom 19. August 1997 Art. 79 Abs. 3 rückwirkend auf
 
 den 1. Januar 1997 in Kraft gesetzt; mit dem Inkrafttreten wird Art. 191 aufgehoben
-01.01.2013
+01.12.2013
 
 47
 
@@ -2754,7 +2754,7 @@ Kraft gesetzt
 
 48
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2795,7 +2795,7 @@ gesetzt
 2) Fassung und Einfügung der Absätze 5 und 6 gemäss GRB vom 18. Oktober
 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
 Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 49
 
@@ -2842,7 +2842,7 @@ Kraft gesetzt
 
 50
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2892,7 +2892,7 @@ GRP 2006/2007, 410; mit RB vom 6. Februar 2007 rückwirkend auf den 1. Januar 20
 7) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 6. Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 8) Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-01.01.2013
+01.12.2013
 
 51
 
@@ -2951,7 +2951,7 @@ Kraft gesetzt
 
 52
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -2993,7 +2993,7 @@ Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens einer Million Fra
 
 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 53
 
@@ -3051,7 +3051,7 @@ gesetzt
 
 54
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3099,7 +3099,7 @@ gesetzt
 3) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 55
 
@@ -3172,7 +3172,7 @@ Kraft gesetzt
 
 56
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3230,7 +3230,7 @@ Kraft gesetzt
 6) Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 7) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 8) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 57
 
@@ -3269,7 +3269,7 @@ gesetzt
 
 58
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3332,7 +3332,7 @@ Kraft gesetzt
 8) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 59
 
@@ -3398,7 +3398,7 @@ Kraft gesetzt
 
 60
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3445,7 +3445,7 @@ Kraft gesetzt
 2009, 1609, GRP 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1.
 Januar 2010 in Kraft gesetzt
 6) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 61
 
@@ -3505,7 +3505,7 @@ gesetzt
 
 62
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3553,7 +3553,7 @@ hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle 
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
 5) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 63
 
@@ -3624,7 +3624,7 @@ gesetzt
 
 64
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3670,7 +3670,7 @@ gesetzt
 2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
 4) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-01.01.2013
+01.12.2013
 
 65
 
@@ -3714,7 +3714,7 @@ Quellensteuern. 3)
 
 66
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3763,7 +3763,7 @@ Kraft gesetzt
 6) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 67
 
@@ -3817,7 +3817,7 @@ Kraft gesetzt
 
 68
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3879,7 +3879,7 @@ Kraft gesetzt
 7) Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 69
 
@@ -3941,7 +3941,7 @@ Kraft gesetzt
 
 70
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -3998,7 +3998,7 @@ Kraft gesetzt
 3) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 71
 
@@ -4058,7 +4058,7 @@ Kraft gesetzt
 
 72
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4121,7 +4121,7 @@ GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 5) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 6) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 73
 
@@ -4180,7 +4180,7 @@ gesetzt
 
 74
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4225,7 +4225,7 @@ Zivilgesetzbuch; Beschluss des Grossen Rates vom 20. Oktober 2004; B vom
 den 1. Januar 2005 in Kraft gesetzt
 4) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 5) Art. 47 ABzStG; BR 720.015
-01.01.2013
+01.12.2013
 
 75
 
@@ -4295,7 +4295,7 @@ AGS 2006, KA 3319, am 1. Januar 2007 in Kraft getreten
 
 76
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4313,7 +4313,7 @@ Steuerpflichtigen oder Mithaftenden,
 c) der Einreichung der Steuererklärung oder eines Erlassgesuches,
 d) der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen eines Steuervergehens.
 4 2)
-Das Recht, eine Steuer zu veranlagen, ist 10 Jahre nach Ablauf der
+Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der
 Steuerperiode auf jeden Fall verjährt.
 Art. 126
 1
@@ -4333,30 +4333,35 @@ d) der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung od
 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein,
 in dem die Steuern rechtskräftig festgesetzt worden sind.
 
-2.
-
-VERANLAGUNGSVERFAHREN
-
-Art. 126a 6)
-1
-Der Steuerpflichtige kann die Akten, die er eingereicht oder unterzeich- I. Verfahrensdes Steunet hat, einsehen. Die übrigen Akten stehen ihm nach Ermittlung des rechte
-erpflichtigen
 1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-2) Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+2) Fassung gemäss GRB vom 11. Juni 2013, B vom 11. Februar 2013, 949; GRP
+2012/2013, 982; mit RB vom 15. Oktober 2013 auf den 1. Dezember 2013 in
+Kraft gesetzt
 3) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 4) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 5) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-6) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 77
 
 720.000
 
 Steuergesetz für den Kanton Graubünden
+
+2.
+I. Verfahrensrechte des Steuerpflichtigen
+
+II. Verfahrenspflichten
+1. Steuererklärung
+
+VERANLAGUNGSVERFAHREN
+
+Art. 126a 1)
+1
+Der Steuerpflichtige kann die Akten, die er eingereicht oder unterzeichnet hat, einsehen. Die übrigen Akten stehen ihm nach Ermittlung des
 Sachverhaltes offen, soweit nicht öffentliche oder private Interessen entgegenstehen.
 2
 Wird einem Steuerpflichtigen die Einsichtnahme in ein Aktenstück verweigert, darf darauf zum Nachteil des Steuerpflichtigen nur abgestellt
@@ -4366,24 +4371,17 @@ hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
 3
 Die vom Steuerpflichtigen angebotenen Beweise müssen abgenommen
 werden, soweit sie geeignet sind, die für die Veranlagung erheblichen Tatsachen festzustellen.
-
-II. Verfahrenspflichten
-1. Steuererklärung
-
-2. Auskunftserteilung,
-Beweismittel
-
 Art. 127
-1)Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des Formulars zur Abgabe der Steuererklärung aufgefordert. 2)
+2)Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des Formulars zur Abgabe der Steuererklärung aufgefordert. 3)
 Steuerpflichtige, die kein Formular erhalten, haben bei der Gemeindesteuerbehörde ein solches zu verlangen. Eine Steuererklärung ist auch bei
 Beendigung der Steuerpflicht einzureichen.
-2 3)
+2 4)
 Die Steuererklärung ist vom Steuerpflichtigen wahrheitsgemäss und
 vollständig auszufüllen, rechtsgültig zu unterzeichnen und mit den
 verlangten Unterlagen fristgerecht einzureichen. Die digitale Signatur ist
 der eigenhändigen Unterschrift gleichgestellt. Die Regierung kann die
 elektronische Einreichung der Steuererklärung zulassen.
-3 4)
+3 5)
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanz, Erfolgsrechnung und Anhang) der Bemessungsperiode oder, wenn sie nach dem Obligationenrecht nicht zur
 Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und
 -einlagen beilegen.
@@ -4391,27 +4389,29 @@ Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven u
 Mangelhaft ausgefüllte Formulare werden unter Ansetzung einer angemessenen Frist zur Ergänzung zurückgesandt.
 1
 
-Art. 128
-Die Veranlagungsbehörde bezeichnet die Art und Weise der Auskunftserteilung und die ihr zur Prüfung einzureichenden Unterlagen unter Ansetzung einer angemessenen Frist.
-
-1
-
-1) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-2) Art. 48 ABzStG; BR 720.015
-3) Fassung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
+1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+2) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+3) Art. 48 ABzStG; BR 720.015
+4) Fassung gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-4) Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+5) Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 78
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
 720.000
 
+Art. 128
+1
+Die Veranlagungsbehörde bezeichnet die Art und Weise der Auskunftser- 2. Auskunftsteilung und die ihr zur Prüfung einzureichenden Unterlagen unter Anset- erteilung,
+Beweismittel
+zung einer angemessenen Frist.
+2
 Sie kann insbesondere eine Untersuchung der Geschäftsbücher anordnen, Augenscheine vornehmen und Gutachten von Sachverständigen einholen und die Bekanntgabe aller für eine richtige Veranlagung erforderlichen Angaben verlangen.
 3 1)
 Die Kosten der Handlungen gemäss Absatz 2 können ganz oder teilweise dem Steuerpflichtigen oder jeder anderen zur Auskunft verpflichteten Person auferlegt werden, die diese durch eine schuldhafte Verletzung
@@ -4423,8 +4423,6 @@ Zusammenhang stehen, während 10 Jahren aufbewahren. Die Art und
 Weise der Führung, der Aufbewahrung und der Edition richtet sich nach
 den Bestimmungen des Obligationenrechts vom 30. März 1911 3) (Art.
 957 und Art. 963 Abs. 2).
-2
-
 Art. 129
 Gegenüber dem Steuerpflichtigen sind zur Ausstellung schriftlicher Be- 3. Bescheinigungspflicht Dritter
 scheinigungen verpflichtet
@@ -4446,7 +4444,7 @@ Bescheinigungen, die der Steuerpflichtige trotz Aufforderung nicht vorlegt, kann
 2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
 3) SR 220
-01.01.2013
+01.12.2013
 
 79
 
@@ -4504,7 +4502,7 @@ gesetzt
 
 80
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4556,7 +4554,7 @@ kann mit anderen Kantonen Gegenrechtsvereinbarungen über die Erhebung der Quell
 gesetzt
 4) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 5) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 81
 
@@ -4616,7 +4614,7 @@ Kraft gesetzt
 
 82
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4663,7 +4661,7 @@ GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3319, am 1. Januar 2007 in Kraft getreten
-01.01.2013
+01.12.2013
 
 83
 
@@ -4726,7 +4724,7 @@ AGS 2006, KA 3320, am 1. Januar 2007 in Kraft getreten
 
 84
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4778,7 +4776,7 @@ AGS 2006, KA 3320, am 1. Januar 2007 in Kraft getreten
 4) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
 AGS 2006, KA 3320, am 1. Januar 2007 in Kraft getreten
 5) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 85
 
@@ -4836,7 +4834,7 @@ durchgeführt.
 
 86
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -4888,7 +4886,7 @@ neue Absatznummer als Folge der Einfügung von Absatz 3
 5) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 GRP 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010
 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 87
 
@@ -4947,7 +4945,7 @@ Zivilgesetzbuch, BR 210.100; am 1. Januar 2013 in Kraft getreten.
 
 88
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5003,7 +5001,7 @@ gesetzt
 3) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 89
 
@@ -5064,7 +5062,7 @@ Kraft gesetzt
 
 90
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5126,7 +5124,7 @@ AGS 2006, KA 3321, am 1. Januar 2007 in Kraft getreten
 7) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 91
 
@@ -5194,7 +5192,7 @@ AGS 2006, KA 3321, am 1. Januar 2007 in Kraft getreten
 
 92
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5247,7 +5245,7 @@ gesetzt
 5) Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP
 2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
-01.01.2013
+01.12.2013
 
 93
 
@@ -5312,7 +5310,7 @@ AGS 2006, KA 3321, am 1. Januar 2007 in Kraft getreten
 
 94
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5373,7 +5371,7 @@ in Kraft gesetzt
 7) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 95
 
@@ -5441,7 +5439,7 @@ Oktober 1965, SR 642.21
 
 96
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5492,7 +5490,7 @@ Kraft gesetzt
 9) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 97
 
@@ -5548,7 +5546,7 @@ Kraft gesetzt
 
 98
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5596,7 +5594,7 @@ Kraft gesetzt
 GRP 2010/2011, 297; mit RB vom 1. März 2011 rückwirkend auf den 1. Januar
 2011 in Kraft gesetzt
 3) Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+01.12.2013
 
 99
 
@@ -5658,7 +5656,7 @@ in Kraft gesetzt
 
 100
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5707,7 +5705,7 @@ Kraft gesetzt
 6) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 GRP 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010
 in Kraft gesetzt
-01.01.2013
+01.12.2013
 
 101
 
@@ -5763,7 +5761,7 @@ vom 3. Oktober 2003 (Fusionsgesetz, FusG; SR 221.301).
 
 102
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5820,7 +5818,7 @@ Kraft gesetzt
 6) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010 in
 Kraft gesetzt
-01.01.2013
+01.12.2013
 
 103
 
@@ -5877,7 +5875,7 @@ Absatznummer als Folge der Einfügung von Absatz 3
 
 104
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -5930,7 +5928,7 @@ schäftsbücher, Bilanzen, Erfolgsrechnungen, Lohnausweise oder andere
 7) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 8) Fassung gemäss Art. 230, Abs. 2, Ziff. 1 StPO, BR 350.000
 
-01.01.2013
+01.12.2013
 
 105
 
@@ -5990,7 +5988,7 @@ in Kraft gesetzt
 
 106
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -6044,7 +6042,7 @@ Fällen kann der Kanton auf die Ausschöpfung des Maximums verzichten.
 3) Aufgehoben gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
 4) Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
-01.01.2013
+01.12.2013
 
 107
 
@@ -6093,7 +6091,7 @@ gesetzt
 
 108
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -6148,7 +6146,7 @@ Kraft gesetzt
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 8) Art. 66 ff. ABzStG; BR 720.015
-01.01.2013
+01.12.2013
 
 109
 
@@ -6208,7 +6206,7 @@ Vermögensübertragung (Fusionsgesetz, FusG), SR 221.301
 
 110
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
@@ -6218,16 +6216,22 @@ Art.
 
 187c 1)
 
+Art. 187d 2)
+Die neue Bestimmung über die Verjährung findet für alle noch nicht 4. Absolute
+Verjährung
+verjährten Sachverhalte Anwendung.
 Art. 188
-Bemessungsgrundlage für die Veranlagung des Einkommens für die 4. Sonderbestimfür natürSteuerperiode 1987/1988 sind die Verhältnisse in den Kalenderjahren mungen
-liche Personen
-1985 und 1986.
-a. Im allgemeinen
-2
-Artikel 73 dieses Gesetzes ist auch dann anzuwenden, wenn seine Wirkung in die Kalenderjahre 1985 und 1986 hineinreicht.
 1
-
-Art. 188a 2)
+Bemessungsgrundlage für die Veranlagung des Einkommens für die 5. Sonderbestimfür
+Steuerperiode 1987/1988 sind die Verhältnisse in den Kalenderjahren mungen
+natürliche
+1985 und 1986.
+Personen
+Im Allgemei2
+Artikel 73 dieses Gesetzes ist auch dann anzuwenden, wenn seine Wir- a.
+nen 3)
+kung in die Kalenderjahre 1985 und 1986 hineinreicht.
+Art. 188a 4)
 1
 Werden Liegenschaften, die insgesamt oder teilweise dem Geschäftsver- b. Wechsel zur
 mögen zugehören, durch den Wechsel zur Präponderanzmethode dem Pri- Präponderanzmethode
@@ -6237,38 +6241,49 @@ und Artikel 53 Absatz 3 analoge Anwendung.
 2
 Werden Liegenschaften, die insgesamt oder teilweise dem Privatvermögen zugehören, durch den Wechsel zur Präponderanzmethode dem Geschäftsvermögen zugeordnet, gilt als Erlös im Sinne von Artikel 47 der
 Wert, zu dem das Vermögensobjekt in der Unternehmung aktiviert wird.
-Art. 188b 3)
+Art. 188b 5)
 1
 Artikel 73 findet auf die in den Jahren 1995 und 1996 realisierten ausser- c. Jahressteuer
 ordentlichen Kapitalgewinne aus der Veräusserung oder Verwertung von
 beweglichem Privatvermögen keine Anwendung. Gleiches gilt für den Erlös aus Bezugsrechten, die dem Privatvermögen zugehören und für Genugtuungsabfindungen.
-2
-Kapitalabfindungen aus Vorsorge werden nach altem Recht mit einer
-Jahressteuer erfasst, wenn sie vor dem 1. Januar 1996 fällig werden. Werden die Kapitalabfindungen am 1. Januar 1996 oder später fällig, erfolgt
-die Besteuerung nach den Bestimmungen dieser Teilrevision.
-Art. 188c 4)
-1
-Renten und Kapitalabfindungen aus beruflicher Vorsorge, die bis Ende d. Leistungen aus
-2001 zu laufen beginnen oder fällig werden und auf einem Vorsorgever- BVG
-hältnis beruhen, das am 1. Januar 1987 bereits bestand, sind wie folgt
-steuerbar:
+
 1) Aufgehoben gemäss GRB vom 31. August 2012; B vom 22. Mai 2012, 83; GRP
 
 2012/2013, 49; mit RB vom 18. Dezember 2012 auf den 1. Januar 2013 in Kraft
 gesetzt
-2) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-3) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-4) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-01.01.2013
+2) Einfügung gemäss GRB vom 11. Juni 2013, B vom 11. Februar 2013, 949; GRP
+2012/2013, 982; mit RB vom 15. Oktober 2013 auf den 1. Dezember 2013 in
+Kraft gesetzt
+3) Fassung gemäss GRB vom 11. Juni 2013, B vom 11. Februar 2013, 949; GRP
+2012/2013, 982; mit RB vom 15. Oktober 2013 auf den 1. Dezember 2013 in
+Kraft gesetzt
+4) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+5) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+01.12.2013
 
 111
 
 720.000
 
 Steuergesetz für den Kanton Graubünden
-a)
+Kapitalabfindungen aus Vorsorge werden nach altem Recht mit einer
+Jahressteuer erfasst, wenn sie vor dem 1. Januar 1996 fällig werden. Werden die Kapitalabfindungen am 1. Januar 1996 oder später fällig, erfolgt
+die Besteuerung nach den Bestimmungen dieser Teilrevision.
 
-zu drei Fünfteln, wenn die Leistungen (wie Einlagen, Beiträge, Prämienzahlungen), auf denen der Anspruch des Steuerpflichtigen beruht, ausschliesslich vom Steuerpflichtigen erbracht worden sind;
+2
+
+d. Leistungen aus
+BVG
+
+e. Wechsel der
+zeitlichen Bemessung
+
+Art. 188c 1)
+1
+Renten und Kapitalabfindungen aus beruflicher Vorsorge, die bis Ende
+2001 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 1. Januar 1987 bereits bestand, sind wie folgt
+steuerbar:
+a) zu drei Fünfteln, wenn die Leistungen (wie Einlagen, Beiträge, Prämienzahlungen), auf denen der Anspruch des Steuerpflichtigen beruht, ausschliesslich vom Steuerpflichtigen erbracht worden sind;
 b) zu vier Fünfteln, wenn die Leistungen, auf denen der Anspruch des
 Steuerpflichtigen beruht, nur zum Teil, mindestens aber zu 20 Prozent
 vom Steuerpflichtigen erbracht worden sind;
@@ -6278,11 +6293,7 @@ Den Leistungen des Steuerpflichtigen im Sinne von Absatz 1 Litera a
 und b sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt
 für die Leistungen von Dritten, wenn der Steuerpflichtige den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben
 hat.
-
-e. Wechsel der
-zeitlichen Bemessung
-
-Art. 188d 1)
+Art. 188d 2)
 Die Einkommens- und Vermögenssteuern für die Steuerperiode 2001
 werden nach neuem Recht erhoben.
 2
@@ -6297,31 +6308,28 @@ Als ausserordentliche Einkünfte gelten insbesondere Kapitalabfindungen
 für wiederkehrende Leistungen oder bei Beendigung des Arbeitsverhältnisses, aussergewöhnliche Lohnbestandteile, aperiodische Vermögenszugänge wie Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung und Substanzdividenden,
 Lotteriegewinne, Kapital- und Aufwertungsgewinne, die Auflösung von
 Rückstellungen und stillen Reserven, die Unterlassung der im btreffenden
+1
+
+1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+2) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+112
+
+01.12.2013
+
+Steuergesetz für den Kanton Graubünden
+
+720.000
+
 Geschäftsbetrieb üblichen Abschreibungen und Rückstellungen sowie andere ausserordentliche Erträge aus selbständiger Erwerbstätigkeit.
 4
 Die bei Steuerpflicht im Kanton in den Kalenderjahren 1999 und 2000
 angefallenen ausserordentlichen Aufwendungen sind von den für die
 Steuerperiode 2001 und 2002 zugrunde gelegten steuerbaren Einkommen
 zusätzlich abzuziehen, solange die Steuerpflicht im Kanton besteht.
-4bis 2)
+4bis 1)
 Verlegt eine natürliche Person ihren steuerrechtlichen Wohnsitz im
-Jahre 2001 innerhalb der Schweiz, werden die ausserordentlichen Aufwendungen der Jahre 1999/2000 vom steuerbaren Einkommen der Steuer1
-
-1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-2) Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP
-
-2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-
-112
-
-01.01.2013
-
-Steuergesetz für den Kanton Graubünden
-
-720.000
-
-periode 1999/2000 in Abzug gebracht; bereits rechtskräftige Veranlagungen werden in Wiedererwägung gezogen.
+Jahre 2001 innerhalb der Schweiz, werden die ausserordentlichen Aufwendungen der Jahre 1999/2000 vom steuerbaren Einkommen der Steuerperiode 1999/2000 in Abzug gebracht; bereits rechtskräftige Veranlagungen werden in Wiedererwägung gezogen.
 5
 Als ausserordentliche Aufwendungen gelten nur:
 a) Unterhaltskosten für Liegenschaften, soweit diese jährlich den Pauschalabzug übersteigen und der Pflichtige die tatsächlichen Kosten
@@ -6338,90 +6346,90 @@ separat zu bezeichnen.
 7
 Für die Bemessungsjahre 1999 und 2000 ermittelt die Veranlagungsbehörde das Eigenkapital der Selbständigerwerbenden sowie das Vermögen
 von Nichterwerbstätigen für die Ausgleichskassen.
-Art. 188e 1)
+Art. 188e 2)
 Beim Wechsel der Steuerpflicht kraft persönlicher Zugehörigkeit inner- f. Wechsel der
 halb der Schweiz wird die Steuerpflicht hinsichtlich der Einkommens- Steuerpflicht
 und Vermögenssteuer für die laufende Steuerperiode zwischen dem Kanton Graubünden und dem andern Kanton aufgeteilt, falls der andere Kanton die zeitliche Bemessung gemäss der zweijährigen Vergangenheitsbemessung vornimmt oder keine Artikel 70 entsprechende Bestimmung
 kennt.
-Art.
 
-188f 2)
-g. Nachlasssteuer:
+1) Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP
 
-Vor dem 1. Januar 2001 vollzogene Erbvorbezüge unter Ehegatten wer- Erbvorbezug
-den per 31. Dezember 2000 besteuert. Für die Bewertung des Vorempfanges sind die Verhältnisse zur Zeit der Ausrichtung massgebend.
-1
-
-1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+2004/2005, 157; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
+gesetzt
 2) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-01.01.2013
+01.12.2013
 
 113
 
 720.000
 
 Steuergesetz für den Kanton Graubünden
-2 1)
+
+Art.
+g. Nachlasssteuer:
+Erbvorbezug
+
+h. Erbenhaftung
+
+188f 1)
+
+Vor dem 1. Januar 2001 vollzogene Erbvorbezüge unter Ehegatten werden per 31. Dezember 2000 besteuert. Für die Bewertung des Vorempfanges sind die Verhältnisse zur Zeit der Ausrichtung massgebend.
+2 2)
 Die noch nicht besteuerten Erbvorbezüge an die Nachkommen und an
 diesen gleichgestellte Personen werden mit dem Inkrafttreten dieser Teilrevision besteuert. Die Besteuerung erfolgt nach den vor dem Inkrafttreten
 der Teilrevision geltenden Steuersätzen zum Wert im Zeitpunkt der Ausrichtung des Vorempfangs.
-3 2)
+3 3)
 Um Härten zu vermeiden, gewährt die Steuerverwaltung grosszügige
 Zahlungsfristen. Sie kann dabei auf die Erhebung eines Verzugszinses
 verzichten.
-4 3)
+4 4)
 Andere Vorempfänge auf Rechnung künftiger Erbschaft, die vor dem
 1. Januar 2001 ausgerichtet und noch nicht besteuert wurden, werden im
 Zeitpunkt des Erbgangs zusammen mit dem übrigen Nachlass besteuert.
 Die Besteuerung erfolgt nach den vor dem Inkrafttreten der Teilrevision
 geltenden Steuersätzen zum Wert im Zeitpunkt der Ausrichtung des Vorempfangs.
-
-h. Erbenhaftung
-
-i. Nachbesteuerung in Erbfällen
-
-Art. 188g 4)
 1
+
+Art. 188g 5)
 Bussen nach Artikel 178 sind nicht mehr vollstreckbar und können von
 den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
 2
 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag
 der betroffenen Person gelöscht.
-Art. 188h 5)
-Auf Erbgänge, welche vor Inkrafttreten der Änderung gemäss Bundesgesetz über die Vereinfachung der Nachbesteuerung in Erbfällen und die
-Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht
-anwendbar.
+1
 
-1) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
+1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+2) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 
-GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
-Kraft gesetzt
-2) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
 3) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-4) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
+4) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
+GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
+Kraft gesetzt
+5) Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 6. Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
-5) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
-GRP 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010
-in Kraft gesetzt
 
 114
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
 720.000
 
-Art. 188i 1)
+Art. 188h 1)
+Auf Erbgänge, welche vor Inkrafttreten der Änderung gemäss Bundesge- i. Nachbesteuerung in Erbfällen
+setz über die Vereinfachung der Nachbesteuerung in Erbfällen und die
+Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht
+anwendbar.
+Art. 188i 2)
 Die Rückzahlung von Gratisaktien und Gratisnennwerterhöhungen, die j. Gratisaktien,
 vor dem 1. Januar 2011 erworben wurden, unterliegt der Einkommensbe- Gratisnennwerterhöhung
 steuerung.
-Art. 188j 2)
+Art. 188j 3)
 1
 Rechtskräftig veranlagte, altrechtliche Erbvorbezüge gemäss Absatz 2 k. Revision Erbwerden in Revision gezogen und die erhobenen Nachlasssteuern werden vorbezüge
 samt Zinsen erstattet.
@@ -6433,45 +6441,48 @@ Diese Bestimmung findet sinngemäss auch Anwendung für die
 Gemeindesteuern.
 Art. 189
 1
-Auf aussergewöhnlichen Gewinnen der in den Kalenderjahren 1985 und 5. Sonderbestimfür juri1986 abgeschlossenen Geschäftsjahre, höchstens jedoch im Umfang des mungen
-stische Personen
-Betriebsergebnisses, entrichten juristische Personen eine Sondersteuer, die a. Sondersteuer
-auf aussergenach Artikel 55 und 56 des bisherigen Steuergesetzes berechnet wird.
-wöhnlichen Ge2
-Für die Besteuerung nach Absatz 1 werden steuerbare Gewinne beider winnen
-Jahre zusammengerechnet; ein Betriebsverlust des einen Jahres kann mit
+Auf aussergewöhnlichen Gewinnen der in den Kalenderjahren 1985 und 6. Sonderbestimfür
+1986 abgeschlossenen Geschäftsjahre, höchstens jedoch im Umfang des mungen
+juristische
+Betriebsergebnisses, entrichten juristische Personen eine Sondersteuer, die Personen
+a. Sondersteuer
+nach Artikel 55 und 56 des bisherigen Steuergesetzes berechnet wird.
+auf ausser2
+Für die Besteuerung nach Absatz 1 werden steuerbare Gewinne beider gewöhnlichen
+4)
+Jahre zusammengerechnet; ein Betriebsverlust des einen Jahres kann mit Gewinnen
 einem steuerbaren Gewinn des anderen Jahres verrechnet werden.
-3
-Als aussergewöhnliche Gewinne gelten insbesondere Kapitalgewinne,
-buchmässige Aufwertungen von Vermögensgegenständen, die Auflösung
-von Rückstellungen und stillen Reserven sowie die Unterlassung der im
-betreffenden Geschäftsbetrieb üblichen Abschreibungen.
-4
-Die Jahressteuer wird auf Grund einer besonderen Steuererklärung veranlagt. Die verfahrens- und strafrechtlichen Bestimmungen dieses Gesetzes sind sinngemäss anwendbar.
-Art. 189a 3)
-1
-Die für die Geschäftsjahre bis und mit 1996 geschuldeten oder bezahlten b. Steuern als
-Aufwand
-Steuern stellen keinen geschäftsmässig begründeten Aufwand dar.
 
 1) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 
+GRP 2008/2009, 1188; mit RB vom 10. November 2009 auf den 1. Januar 2010
+in Kraft gesetzt
+2) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 GRP 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011
 in Kraft gesetzt
-2) Einfügung gemäss GRB vom 19. Oktober 2010; B vom 29. Juni 2010, 355;
+3) Einfügung gemäss GRB vom 19. Oktober 2010; B vom 29. Juni 2010, 355;
 GRP 2010/2011, 297; mit RB vom 1. März 2011 rückwirkend auf den 1. Januar
 2011 in Kraft gesetzt
-3) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-01.01.2013
+4) Fassung gemäss GRB vom 11. Juni 2013, B vom 11. Februar 2013, 949; GRP
+2012/2013, 982; mit RB vom 15. Oktober 2013 auf den 1. Dezember 2013 in
+Kraft gesetzt
+01.12.2013
 
 115
 
 720.000
 
 Steuergesetz für den Kanton Graubünden
-Entfällt die vertragliche Regelung für die Kraftwerkgesellschaften, stellen nur die für die nachfolgenden Geschäftsjahre geschuldeten Steuern geschäftsmässig begründeten Aufwand dar.
+Als aussergewöhnliche Gewinne gelten insbesondere Kapitalgewinne,
+buchmässige Aufwertungen von Vermögensgegenständen, die Auflösung
+von Rückstellungen und stillen Reserven sowie die Unterlassung der im
+betreffenden Geschäftsbetrieb üblichen Abschreibungen.
+4
+Die Jahressteuer wird auf Grund einer besonderen Steuererklärung veranlagt. Die verfahrens- und strafrechtlichen Bestimmungen dieses Gesetzes sind sinngemäss anwendbar.
+3
 
-2
+b. Steuern als
+Aufwand
 
 c. Stockwerkeigentümergemeinschaften
 
@@ -6479,12 +6490,19 @@ d. Immobiliengesellschaft: Wirtschaftliche Handänderung
 
 e. Anrechnung
 von Steuern
-früherer Jahre 3)
+früherer Jahre 4)
 
-Art. 189b 1)
+Art. 189a 1)
+Die für die Geschäftsjahre bis und mit 1996 geschuldeten oder bezahlten
+Steuern stellen keinen geschäftsmässig begründeten Aufwand dar.
+2
+Entfällt die vertragliche Regelung für die Kraftwerkgesellschaften, stellen nur die für die nachfolgenden Geschäftsjahre geschuldeten Steuern geschäftsmässig begründeten Aufwand dar.
+1
+
+Art. 189b 2)
 Die Stockwerkeigentümergemeinschaften sind bis Ende 2000 steuerpflichtig und haben auf dieses Datum hin einen Abschluss zu erstellen und
 eine Steuererklärung einzureichen.
-Art. 189c 2)
+Art. 189c 3)
 Wurde nach dem 31. Dezember 1996 der Verkauf der Aktien an einer Immobiliengesellschaft mit der Grundstückgewinnsteuer erfasst, können die
 noch gehaltenen Liegenschaften in der Steuerbilanz endend im Kalenderjahr 2011 oder 2012 ohne Gewinnsteuerfolgen um die besteuerten Gewinne aufgewertet werden. Die Aufwertung muss als Erhöhung der allgemeinen Reserven verbucht werden.
 Art. 190
@@ -6493,37 +6511,34 @@ Soweit das im Kalenderjahr 1987 zu Ende gehende Geschäftsjahr in frühere Kalen
 Steuer nach bisherigem Recht auf die auf den gleichen Zeitraum entfallende, gemäss diesem Gesetz erhobene Steuer angerechnet.
 2
 Ein Überschuss wird nicht zurückerstattet.
-Art.
 
-6. Ergänzende
-Bestimmungen
-
-191 4)
-
-Art. 192
-Die Regierung kann durch Verordnung weitere Übergangsbestimmungen
-erlassen, wenn sie aus rechtlichen oder administrativen Gründen zwingend geboten sind oder wenn die sofortige uneingeschränkte Anwendung
-des neuen Rechts zu übermässigen Härten führen würde.
-
-1) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-2) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
+1) Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+2) Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+3) Einfügung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609,
 
 GRP 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011
 in Kraft gesetzt
-3) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
+4) Fassung gemäss GRB vom 18. Juni 2009; B vom 24. Februar 2009, 1609, GRP
 2008/2009, 1188; mit RB vom 9. November 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
-4) Mit dem Inkrafttreten von Art. 79 Abs. 3 aufgehoben; siehe FN 3 zu diesem
-Artikel
 
 116
 
-01.01.2013
+01.12.2013
 
 Steuergesetz für den Kanton Graubünden
 
+Art.
+
 720.000
 
+191 1)
+
+Art. 192
+Die Regierung kann durch Verordnung weitere Übergangsbestimmungen 7. Ergänzende 2)
+erlassen, wenn sie aus rechtlichen oder administrativen Gründen zwin- Bestimmungen
+gend geboten sind oder wenn die sofortige uneingeschränkte Anwendung
+des neuen Rechts zu übermässigen Härten führen würde.
 Art. 193
 1
 V. Inkrafttreten
@@ -6533,20 +6548,26 @@ und Aufhebung
 Mit dem Inkrafttreten dieses Gesetzes sind die damit in Widerspruch ste- bisherigen Rechts
 henden Bestimmungen anderer Erlasse aufgehoben.
 3
-Insbesondere ist das Steuergesetz vom 21. Juni 1964 1) mit den seitherigen Änderungen aufgehoben, soweit dieses Gesetz nichts anderes bestimmt.
+Insbesondere ist das Steuergesetz vom 21. Juni 1964 3) mit den seitherigen Änderungen aufgehoben, soweit dieses Gesetz nichts anderes bestimmt.
 4
 Ist in Bestimmungen des kantonalen Rechtes auf Vorschriften verwiesen,
 die durch das vorliegende Gesetz aufgehoben wurden, sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
-5 2)
+5 4)
 Das Gesetz über die Erhebung einer Kultussteuer von den juristischen
-Personen vom 26. Oktober 1958 wird aufgehoben 3)
+Personen vom 26. Oktober 1958 wird aufgehoben 5)
 
-1) AGS 1964, 441 und Änderungen gemäss Register BR
-2) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
+1) Mit dem Inkrafttreten von Art. 79 Abs. 3 aufgehoben; siehe FN 3 zu diesem
 
+Artikel
+2) Fassung gemäss GRB vom 11. Juni 2013, B vom 11. Februar 2013, 949; GRP
+
+2012/2013, 982; mit RB vom 15. Oktober 2013 auf den 1. Dezember 2013 in
+Kraft gesetzt
+3) AGS 1964, 441 und Änderungen gemäss Register BR
+4) Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155;
 GRP 2006/2007, 410; mit RB vom 16. Oktober 2007 auf den 1. Januar 2008 in
 Kraft gesetzt
-3) AGS 1958, 159 und AGS 2004, KA 773
-01.01.2013
+5) AGS 1958, 159 und AGS 2004, KA 773
+01.12.2013
 
 117
