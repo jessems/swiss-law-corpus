@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/3"
 title: "Verordnung über die Entschädigung von Spesen und Inkonvenienzen"
 lang: "de"
-version: "2013-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/3/versions/1328/show_as_json"
+version: "2013-12-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/3/versions/1330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7245"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ II C/1/3
 
 Verordnung über die Entschädigung von Spesen und Inkonvenienzen
 
-Vom 19.03.2013 (Stand 01.04.2013)
+Vom 19.03.2013 (Stand 01.12.2013)
 
 (Vom Regierungsrat erlassen am 19. März 2013)
 
@@ -183,7 +183,7 @@ Sie entfällt beim Bezug von Kompensationstagen im Rahmen des Bandbreitenmodells
 
 ###### Art. A1-2 Inkonvenienzen
 
-<sup>1</sup> Pauschale Pikettentschädigung gemäss Artikel 13:
+<sup>1</sup> Pauschale Pikett- und Inkonvenienzentschädigung gemäss Artikel 13: \*
 
 - a. Sozialdienst: 160 Fr./Woche
 - b. Staatsanwaltschaft: 250 Fr./Monat
@@ -191,6 +191,7 @@ Sie entfällt beim Bezug von Kompensationstagen im Rahmen des Bandbreitenmodells
 - d. Wildhüter: 200 Fr./Monat
 - e. Winterpikett Strassenunterhalt: 21 Fr./Tag
 - f. Gefängnisaufsicht: 21 Fr./Tag
+- g. \* unvorhersehbare Arbeitseinsätze (Naturereignisse, Unfälle) ausserhalb der üblichen Arbeitszeit Strassenunterhalt: 21 Fr./Einsatz
 
 <sup>2</sup> Lohnzuschläge gemäss Artikel 14:
 
@@ -206,11 +207,15 @@ SBE 2013 10
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 19.03.2013 | 01.04.2013 | Erlass | Erstfassung | SBE 2013 10 |
+| 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1 | geändert | SBE 2013 46 |
+| 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1, g. | eingefügt | SBE 2013 46 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.03.2013 | 01.04.2013 | Erstfassung | SBE 2013 10 |
+| Art. A1-2 Abs. 1 | 03.12.2013 | 01.12.2013 | geändert | SBE 2013 46 |
+| Art. A1-2 Abs. 1, g. | 03.12.2013 | 01.12.2013 | eingefügt | SBE 2013 46 |
 
 [^1]: GS V A/11/4
