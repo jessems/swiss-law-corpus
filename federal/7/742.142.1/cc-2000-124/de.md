@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen (VPVE)"
 short: "VPVE"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20130701-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Eisenbahnanlagen
 742.142.1
 
 (VPVE)
-vom 2. Februar 2000 (Stand am 1. Juli 2013)
+vom 2. Februar 2000 (Stand am 1. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19571 (EBG)
@@ -29,17 +29,16 @@ Gegenstand
 
 1 Diese Verordnung regelt das Plangenehmigungsverfahren für Bauten und Anlagen,
 
-einschliesslich der Stark- und Schwachstromanlagen, die ganz oder überwiegend
-dem Betrieb einer Eisenbahn dienen (Eisenbahnanlagen). Für Hochspannungsleitungen mit einer Nennspannung von 132 kV und höher (16,7 Hz) gilt zusätzlich Artikel 1a der Verordnung vom 2. Februar 20003 über das Plangenehmigungsverfahren
-für elektrische Anlagen.4
+einschliesslich der Stark- oder Schwachstromanlagen, die ganz oder überwiegend
+dem Betrieb einer Eisenbahn dienen (Eisenbahnanlagen).3
 2 Die Anforderungen an die Planvorlagen für Fahrzeuge und das Verfahren zu ihrer
 
-Genehmigung richten sich nach der Eisenbahnverordnung vom 23. November 19835
+Genehmigung richten sich nach der Eisenbahnverordnung vom 23. November 19834
 (EBV), den Ausführungsbestimmungen vom 15. Dezember 1983 zur EBV (ABEBV) und subsidiär nach vorliegender Verordnung.
 3 Das Plangenehmigungsverfahren für Eisenbahnanlagen ist für die Festlegung von
 
 Projektierungszonen und Baulinien sinngemäss anwendbar.
-Art. 1a6
+Art. 1a5
 
 Genehmigungsfreie Erstellung und Änderung von Bauten und Anlagen
 
@@ -56,19 +55,19 @@ b.
 keine Bewilligungen oder Genehmigungen nach den Bestimmungen des
 übrigen Bundesrechts erfordern.
 
+2 Im Zweifelsfall wird das vereinfachte Verfahren durchgeführt.
+
 AS 2000 741
 1
 SR 742.101
 2
 SR 734.0
 3
-SR 734.25
+Fassung gemäss Anhang Ziff. 5 der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3509).
 4
-Fassung gemäss Ziff. II 3 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3507).
-5
 SR 742.141.1
-6
+5
 Eingefügt gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 4057).
 
@@ -78,7 +77,6 @@ Eingefügt gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Aug. 2012
 
 Eisenbahnen
 
-2 Im Zweifelsfall wird das vereinfachte Verfahren durchgeführt.
 3 Die Eisenbahnunternehmen müssen dem Bundesamt für Verkehr (BAV) jährlich
 
 eine Liste der genehmigungsfrei erstellten und geänderten Bauten und Anlagen
@@ -91,8 +89,8 @@ Infrastrukturkonzessionsverfahren
 Das Plangenehmigungsverfahren kann mit dem Infrastrukturkonzessionsverfahren
 zusammengelegt werden. Diesfalls muss die Planvorlage den Anforderungen dieser
 Verordnung entsprechen, das Konzessionsgesuch denen der Verordnung vom
-25. November 19987 über die Konzessionierung von Eisenbahninfrastrukturen.
-Art. 38
+25. November 19986 über die Konzessionierung von Eisenbahninfrastrukturen.
+Art. 37
 
 Plangenehmigungsgesuch
 
@@ -139,8 +137,8 @@ Nutzungsvereinbarungen und Projektbasen der Tragwerke;
 
 j.
 
-Gesuche um Bewilligungen für Abweichungen von Vorschriften der EBV9
-und der AB-EBV10 (Art. 5 EBV) und um Genehmigungen im Einzelfall von
+Gesuche um Bewilligungen für Abweichungen von Vorschriften der EBV8
+und der AB-EBV9 (Art. 5 EBV) und um Genehmigungen im Einzelfall von
 in diesen Vorschriften vorgesehenen, unter gewissen Bedingungen möglichen Abweichungen;
 
 k.
@@ -154,10 +152,10 @@ Sicherheitsbewertungsberichte;
 m. Prüfberichte Sachverständiger mit Stellungnahme der Gesuchstellerin zur
 Umsetzung der Prüfergebnisse;
 
+6
 7
 8
 9
-10
 
 2
 
@@ -168,7 +166,7 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 SR 742.141.1
 SR 742.141.11
 
-Plangenehmigungsverfahren für Eisenbahnanlagen
+Plangenehmigungsverfahren für Eisenbahnanlagen. V
 
 742.142.1
 
@@ -281,14 +279,14 @@ und
 
 c.
 
-mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.11
+mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.10
 
-Art. 6a12
+Art. 6a11
 
 Gebühren
 
 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
-199813.
+199812.
 Art. 7
 
 Kosten von Publikationen
@@ -316,9 +314,9 @@ c.
 2 Die Behandlungsfrist beginnt, sobald die Genehmigungsbehörde die vollständigen
 
 Gesuchsunterlagen erhalten hat.
+10
 11
 12
-13
 
 4
 
@@ -328,7 +326,7 @@ Eingefügt durch Ziff. II der V vom 16. März 2001, in Kraft seit 1. April 2001
 (AS 2001 1081).
 SR 742.102
 
-Plangenehmigungsverfahren für Eisenbahnanlagen
+Plangenehmigungsverfahren für Eisenbahnanlagen. V
 
 Art. 9
 
@@ -336,12 +334,12 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. Dezember 193214 über die Planvorlagen für Eisenbahnbauten wird aufgehoben.
+Die Verordnung vom 23. Dezember 193213 über die Planvorlagen für Eisenbahnbauten wird aufgehoben.
 Art. 10
 
 Änderung bisherigen Rechts
 
-…15
+…14
 Art. 11
 
 Übergangsbestimmung
@@ -354,8 +352,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2000 in Kraft.
 
+13
 14
-15
 
 [BS 7 31; AS 1984 1436, 1991 1476 Art. 34 Ziff. 2, 1999 689 Art. 11 Abs. 2
 704 Ziff. II 24]
@@ -367,13 +365,13 @@ Die Änderungen können unter AS 2000 741 konsultiert werden.
 
 Eisenbahnen
 
-Anhang16
+Anhang15
 (Art. 1a Abs. 1)
 
-Bauten und Anlagen nach Artikel 1a17
+Bauten und Anlagen nach Artikel 1a16
 
+15
 16
-17
 
 6
 
@@ -437,7 +435,7 @@ Eingefügt durch Ziff. II der V vom 4. Juli 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 4057).
 Begriffe gemäss SN 588 469 «Erhaltung von Bauwerken», Ausgabe 1997; www.sia.ch
 
-Plangenehmigungsverfahren für Eisenbahnanlagen
+Plangenehmigungsverfahren für Eisenbahnanlagen. V
 
 l.
 
@@ -448,7 +446,7 @@ bereits genehmigten Komponenten, ohne Unterschreitung der Sicherheitsabstände;
 
 m. Erneuerung von Schaltposten, mit typenzugelassenen oder bereits genehmigten Komponenten, ohne Unterschreitung der Sicherheitsabstände;
 
-18
+17
 
 n.
 
@@ -462,7 +460,7 @@ Eigenschaften ohne oder mit geringer Sicherheitsrelevanz betroffen sind;
 p.
 
 Elektrische Installationen, die der Niederspannungs-Installationsverordnung
-vom 7. November 200118 unterstehen, ohne Veränderung des Erdungskonzeptes;
+vom 7. November 200117 unterstehen, ohne Veränderung des Erdungskonzeptes;
 
 q.
 
