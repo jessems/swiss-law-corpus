@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX)"
 short: "OSPEX"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+734.6
 Ordonnance
 sur les appareils et les systèmes de protection destinés
 à être utilisés en atmosphères explosibles
-
-734.6
-
 (OSPEX)
-du 2 mars 1998 (Etat le 1er juillet 2010)
+du 2 mars 1998 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 55, ch. 3, de la loi du 24 juin 1902 sur les installations
@@ -41,8 +39,8 @@ Champ d’application
 ainsi qu’aux dispositifs accessoires destinés à être utilisés en atmosphères explosibles.
 2 Elle ne s’applique pas aux articles indiqués à l’art. 1, ch. 4 de la directive CE 94/9
 
-du 23 mars 19945 concernant le rapprochement des législations des Etats membres
-pour les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (directive) 6.
+du 23 mars 1994 concernant le rapprochement des législations des Etats membres
+pour les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (directive) 5.
 Art. 2
 
 Définitions
@@ -61,22 +59,18 @@ RS 930.11
 3
 RS 946.51
 4
-Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 5
 JOCE no L 100 du 19.4.1994, p. 1, corrigé par JOCE no L 257 du 10.10.96, p. 44. Le texte
-de la directive s’obtient auprès du Centre suisse d’information pour les règles techniques
-(switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54, Internet: www.snv.ch),
-6
-JOCE no L 100 du 19.4.1994, p. 1, corrigé par JOCE no L 257 du 10.10.96, p. 44. Le texte
-de la directive s’obtient auprès du Centre suisse d’information pour les règles techniques
-(switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54, Internet: www.snv.ch),
+de la directive s’obtient auprès de l’Association suisse de normalisation, Bürglistr. 29,
+8400 Winterthour (www.snv.ch).
 
 1
 
 734.6
 
-Energie
+Installations électriques
 
 prévention qui, seuls ou combinés, sont destinés à la production, au transport, au stockage, à la mesure, à la régulation ou à la conversion d’énergie et
 à la transformation de matériaux et qui, par les sources potentielles d’inflammation qui leur sont propres, risquent de provoquer le déclenchement d’une
@@ -122,7 +116,7 @@ non, d’appareils, de systèmes de protection et de dispositifs accessoires des
 2 La mise en service d’appareils, de systèmes de protection et de dispositifs accessoi-
 
 res à des fins professionnelles dans l’entreprise est assimilée à une mise sur le marché, si celle-ci n’a pas déjà eu lieu conformément à l’al. 1.
-3 ... 7
+3 ... 6
 
 Art. 4
 
@@ -132,14 +126,14 @@ Les appareils, systèmes de protection et dispositifs accessoires installés et 
 de façon appropriée ne doivent mettre en danger ni les personnes ni les choses en cas
 d’utilisation conforme.
 
-7
+6
 
 2
 
-Abrogé par le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
-dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
+Abrogé par le ch. I 2 de l’O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juil. 2010 (RO 2010 2749).
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 
@@ -165,7 +159,7 @@ affaires économiques extérieures, les normes techniques appropriées pour conc
 préparer des normes techniques.
 4 Les normes techniques désignées sont publiées dans la Feuille fédérale avec titres
 
-et références8.
+et références7.
 Art. 7
 
 Déclaration de conformité
@@ -183,7 +177,7 @@ suffit.
 
 de conformité comprend notamment les indications suivantes:
 
-8
+7
 
 a.
 
@@ -206,14 +200,14 @@ e.
 
 les nom et adresse de la personne qui signe la déclaration de conformité pour
 le fabricant ou pour son représentant fixé en Suisse.
-
-Les listes des titres des normes désignées ainsi que leurs textes s’obtiennent chez switec.
+Les listes des titres des normes désignées ainsi que leurs textes s’obtiennent auprès de
+l’Association suisse de normalisation, Bürglistr. 29, 8400 Winterthour (www.snv.ch).
 
 3
 
 734.6
 
-Energie
+Installations électriques
 
 4 Pour les composants selon l’art. 2, let. d, il suffit d’une attestation écrite du fabri-
 
@@ -271,7 +265,7 @@ production en série, le délai court à partir de la production du dernier exem
 
 4
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 Art. 10
 
@@ -314,7 +308,7 @@ Organes d’essai et d’attestation de conformité
 attestations selon l’art. 10 doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et sur la désignation9;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et sur la désignation8;
 
 b.
 
@@ -328,7 +322,7 @@ c.
 
 doit montrer de façon crédible que les méthodes et compétences dudit organe respectent les exigences suisses (art. 18, al. 2, LETC).
 
-9
+8
 
 RS 946.512
 
@@ -336,7 +330,7 @@ RS 946.512
 
 734.6
 
-Energie
+Installations électriques
 
 Section 3
 
@@ -371,7 +365,7 @@ prises.
 
 Section 5
 
-Surveillance du marché10
+Surveillance du marché9
 
 Art. 14
 
@@ -386,7 +380,7 @@ selon lesquels un produit ne correspondrait pas aux prescriptions.
 
 a.
 
-10
+9
 
 6
 
@@ -394,16 +388,16 @@ l’organe d’exécution selon l’art. 21 LIE pour les appareils, les système
 protection et les dispositifs accessoires à allumage électrique ainsi que pour
 les installations électriques placées dans des zones à l’atmosphère explosible;
 
-Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 2 de l’O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 
-b.11 les organes d’exécution au sens de l’art. 20 de l’ordonnance du 19 mai 2010
-sur la sécurité des produits (OSPro)12 pour les autres appareils, systèmes de
+b.10 les organes d’exécution au sens de l’art. 20 de l’ordonnance du 19 mai 2010
+sur la sécurité des produits (OSPro)11 pour les autres appareils, systèmes de
 protection et dispositifs accessoires.
 3 Les organes d’exécution peuvent demander à l’Administration des douanes de leur
 
@@ -418,7 +412,7 @@ Compétences des organes d’exécution
 exiger les documents et informations nécessaires pour prouver la conformité des
 appareils, des systèmes de protection et des dispositifs accessoires, à prélever des
 échantillons et à faire procéder à des vérifications; il peut pénétrer dans les locaux de
-l’entreprise pendant les heures de travail habituelles. 13
+l’entreprise pendant les heures de travail habituelles. 12
 2 Si la personne responsable de la mise sur le marché néglige de fournir tout ou par-
 
 tie des pièces demandées dans le délai fixé par l’organe d’exécution, ce dernier peut
@@ -451,33 +445,43 @@ Mesures
 1 Si le contrôle ou la vérification révèle que des dispositions de la présente ordon-
 
 nance ont été violées, l’organe d’exécution ordonne des mesures conformément à
-l’art. 10, al. 2 à 5, LSPro. 14
+l’art. 10, al. 2 à 5, LSPro. 13
+10
 11
 12
+
 13
 
-14
-
-Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 RS 930.111
-Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-Nouvelle teneur selon le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 2 de l’O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+Nouvelle teneur selon le ch. I 2 de l’O du 11 juin 2010 portant adaptation d’ordonnances
+sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
 
 7
 
 734.6
 
-Energie
+Installations électriques
 
-2 ... 15
-3 Pour de telles décisions, l’organe d’exécution prélève un émolument conformé-
+2 ... 14
+3 Conformément
 
-ment aux dispositions applicables et impute les frais aux intéressés.
+aux dispositions du règlement des émoluments applicable, les
+organes d’exécution perçoivent un émolument et mettent les frais à la charge des
+personnes concernées pour:
+a.
+
+les contrôles quant il s’avère que le produit ne satisfait pas aux prescriptions;
+
+b.
+
+les décisions prises au titre du contrôle des appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles.15
+
 4 L’organe d’exécution est compétent pour accorder l’entraide administrative inter-
 
 nationale au titre de l’art. 22 LETC.
@@ -514,8 +518,7 @@ Dispositions transitoires
 vérifiés selon les normes techniques de la génération A ou B, leur mise sur le marché
 requiert l’approbation préalable de l’Inspection fédérale des installations à courant
 fort. L’approbation est donnée si les procès-verbaux d’essai d’un organe selon
-l’article 11 établissent la conformité des appareils, systèmes de protection ou dispositifs accessoires aux exigences fondamentales.
-
+14
 15
 16
 17
@@ -523,19 +526,22 @@ l’article 11 établissent la conformité des appareils, systèmes de protectio
 
 8
 
-Abrogé par le ch. I 2 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
-dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
-Abrogé par le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, avec
-effet au 1er juillet 2010 (RO 2010 2583).
-Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Abrogé par le ch. I 2 de l’O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juil. 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
+Abrogé par le ch. II 2 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des produits,
+avec effet au 1er juil. 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 Abrogé par le ch. IV 26 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 
+l’article 11 établissent la conformité des appareils, systèmes de protection ou dispositifs accessoires aux exigences fondamentales.
 3 Si des appareils, des systèmes de protection ou des dispositifs accessoires sont
 
 vérifiés selon les normes techniques d’une génération récente (génération C ou
@@ -553,7 +559,7 @@ La présente ordonnance entre en vigueur le 1er avril 1998.
 
 734.6
 
-Energie
+Installations électriques
 
 Annexe 1
 (art. 2)
@@ -605,7 +611,7 @@ ch. 2.0.2.
 
 10
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 2
 2.1
@@ -659,7 +665,7 @@ paramètres opérationnels établis par le fabricant et assurer un niveau normal
 
 734.6
 
-Energie
+Installations électriques
 
 Les appareils de cette catégorie sont destinés à un environnement où il ne faut pas
 s’attendre à une atmosphère explosive due à des gaz, des vapeurs, des brouillards ou
@@ -671,7 +677,7 @@ ch. 2.3.
 
 12
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 Annexe 2
@@ -727,7 +733,7 @@ s’appuie pas sur ces dispositions;
 
 734.6
 
-Energie
+Installations électriques
 
 4.2
 
@@ -791,7 +797,7 @@ responsable de la mise du produit sur le marché.
 
 14
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 Annexe 3
@@ -844,11 +850,12 @@ fabrication, avec indication de la fréquence à laquelle ils auront lieu;
 – des dossiers de qualité tels que les rapports d’inspection et les données
 d’essais et d’étalonnage, les rapports sur la qualification du personnel
 concerné, etc.;
+
 15
 
 734.6
 
-Energie
+Installations électriques
 
 –
 
@@ -914,7 +921,7 @@ d’au moins dix ans à compter de la dernière date de fabrication de l’appar
 
 16
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 –
 –
@@ -931,7 +938,7 @@ Chaque organe d’attestation communique aux autres les informations pertinentes
 
 734.6
 
-Energie
+Installations électriques
 
 Annexe 4
 (art. 9)
@@ -981,7 +988,7 @@ attestations de conformité de l’organe d’attestation.
 
 18
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 Annexe 5
@@ -1016,7 +1023,7 @@ Le fabricant appose, sous la responsabilité de l’organisme désigné, le num�
 
 734.6
 
-Energie
+Installations électriques
 
 Annexe 6
 (art. 9)
@@ -1067,7 +1074,7 @@ personnel concerné, etc.
 
 20
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 
@@ -1132,7 +1139,7 @@ d’au moins dix ans à compter de la dernière date de fabrication de l’appar
 
 734.6
 
-Energie
+Installations électriques
 
 –
 6
@@ -1146,7 +1153,7 @@ Chaque organisme désigné communique aux autres organismes désignés les
 informations pertinentes concernant les approbations de système de qualité
 délivrées et retirées.
 
-Appareils et systèmes de protection utilisés en atmosphères explosibles
+Appareils et systèmes de protection utilisés en atmosphères explosibles. O
 
 734.6
 Annexe 7
@@ -1200,7 +1207,7 @@ sont applicables.
 
 734.6
 
-Energie
+Installations électriques
 
 Annexe 8
 (art. 9)
