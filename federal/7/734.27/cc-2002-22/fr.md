@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT)"
 short: "OIBT"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130901-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations électriques à basse tension
 734.27
 
 (Ordonnance sur les installations à basse tension, OIBT)
-du 7 novembre 2001 (Etat le 1er septembre 2013)
+du 7 novembre 2001 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 55, ch. 3, de la loi du 24 juin 1902 sur les installations électriques
@@ -68,7 +68,7 @@ RS 611.010
 
 734.27
 
-Energie
+Installations électriques
 
 4 Si des dispositions de la présente ordonnance s’avèrent extraordinairement diffici-
 
@@ -140,7 +140,7 @@ RS 743.011
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
 1er juil. 2012 (RO 2011 6233).
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -209,7 +209,7 @@ de normalisation, Bürglistr. 29, 8400 Winterthour (www.snv.ch).
 
 734.27
 
-Energie
+Installations électriques
 
 3 Pour la compatibilité électromagnétique de matériels incorporés ou raccordés aux
 
@@ -269,7 +269,7 @@ Nouvelle teneur selon le ch. II 5 de l’annexe 3 à l’O du 18 nov. 2009 sur l
 électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 RS 814.710
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 Section 2
 
@@ -333,7 +333,7 @@ examen pratique;
 
 734.27
 
-Energie
+Installations électriques
 
 f.12 a réussi un examen comparable à l’examen professionnel supérieur d’installateur électricien dans un pays affilié au CENELEC acceptant la réciprocité
 et peut justifier d’au moins trois ans d’activité pratique en Suisse dans les
@@ -404,7 +404,7 @@ prestataires de services de déclarer leurs qualifications professionnelles dans
 professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
 1er sept. 2013 (RO 2013 2421).
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 Art. 10
 
@@ -467,7 +467,7 @@ professions réglementées et sur la vérification de ces qualifications, en vig
 
 734.27
 
-Energie
+Installations électriques
 
 Section 3
 
@@ -553,7 +553,7 @@ a.
 remplissent les mêmes conditions que les électriciens d’exploitation (art. 13,
 al. 1) et peuvent justifier d’une activité pratique de trois ans sur de telles ins-
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -615,7 +615,7 @@ propriétaire de l’installation.
 
 734.27
 
-Energie
+Installations électriques
 
 Section 5
 
@@ -702,7 +702,7 @@ cées du registre.
 
 10
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 Art. 21
 
@@ -780,7 +780,7 @@ exécuté par une personne du métier selon l’art. 8 ou par un contrôleur/che
 
 734.27
 
-Energie
+Installations électriques
 
 3 Si plusieurs entreprises ayant chacune son responsable technique, ont travaillé sur
 
@@ -850,7 +850,7 @@ s’ils accomplissent des contrôles techniques d’installations électriques c
 leurs réseaux à basse tension. Dans ce cas, une comptabilité séparée doit être
 tenue pour le contrôle technique.
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -934,7 +934,7 @@ RS 946.512
 
 734.27
 
-Energie
+Installations électriques
 
 4 L’Inspection peut rendre publique la révocation d’une autorisation de contrôler.
 
@@ -997,7 +997,7 @@ tallations électriques alimentées par leurs réseaux à basse tension et lorsq
 
 14
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -1068,7 +1068,7 @@ conformément aux versions allemande et italienne, qui ont la teneur suivante:
 
 734.27
 
-Energie
+Installations électriques
 
 Section 3
 
@@ -1137,7 +1137,7 @@ d.
 
 le nom et l’adresse de l’installateur;
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -1210,7 +1210,7 @@ de les éliminer.
 
 734.27
 
-Energie
+Installations électriques
 
 Chapitre 5
 
@@ -1278,7 +1278,7 @@ RS 734.24
 Abrogés par le ch. IV 24 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-Installations électriques à basse tension
+O sur les installations à basse tension
 
 734.27
 
@@ -1314,9 +1314,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 734.27
 
-Energie
+Installations électriques
 
-Annexe
+Annexe23
 (art. 32, al. 4)
 
 Périodicité des contrôles
@@ -1351,7 +1351,7 @@ Sont soumises au contrôle tous les cinq ans:
 2.
 3.
 
-4.
+23
 
 20
 
@@ -1365,17 +1365,23 @@ de fer ou de l’entreprise de transport, même si elles ne sont pas
 alimentées par le chemin de fer ou l’entreprise en question. Il
 s’agit d’installations avec séparation des réseaux de terre, d’installations extérieures et de voies ferrées, d’ateliers et d’installations
 de lavage,
-les installations électriques construites, modifiées ou remises en
-état par le titulaire d’une autorisation de travailler sur des installations spéciales (art. 14) ou d’une autorisation de raccordement
-(art. 15);
 
-Installations électriques à basse tension
+Mise à jour selon le ch. 3 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
 
-c.
+O sur les installations à basse tension
 
 734.27
 
+4.
+
+c.
+
+les installations électriques construites, modifiées ou remises en
+état par le titulaire d’une autorisation de travailler sur des installations spéciales (art. 14) ou d’une autorisation de raccordement
+(art. 15);
 Sont soumises au contrôle tous les dix ans:
+
 1.
 
 les installations électriques des constructions de la protection civile
@@ -1387,7 +1393,7 @@ commercial de personnes ou de marchandises,
 électriques, telles que les filtres, les sites d’essai et les générateurs
 d’ozone, à l’exception des éclairages au néon et des installations à
 rayons X à usage non médical,
-4.23 les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
+4.24 les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
 concessionnaires reliées au système de mise à la terre du chemin
 de fer ou de l’entreprise de transport, même si elles ne sont pas
 alimentées par le chemin de fer ou l’entreprise en question et pour
@@ -1395,8 +1401,8 @@ autant qu’elles ne soient pas soumises au contrôle selon la let. b,
 ch. 3.
 2.
 
-23
 24
+25
 
 Installations électriques soumises au contrôle d’un organe indépendant du
 constructeur de l’installation:
@@ -1410,13 +1416,11 @@ d’habitation,
 3. les installations électriques exposées à des substances corrosives,
 4. les installations électriques des stations-service et des ateliers de
 réparation de véhicules,
-5.24 les installations électriques des locaux à affectation médicale de la
+5.25 les installations électriques des locaux à affectation médicale de la
 catégorie 2,
 6. les installations électriques des ouvrages souterrains, tels que les
 tunnels et les cavernes,
 7. les installations électriques des locaux industriel et commerciaux,
-8. les installations électriques des laboratoires ou des locaux d’essai
-industriels, commerciaux, scolaires etc.,
 
 RO 2004 2145
 RO 2004 2145
@@ -1425,18 +1429,19 @@ RO 2004 2145
 
 734.27
 
-Energie
+Installations électriques
 
-9.
+8.
 
 c.
 
 d.
-3.
 
 22
 
-les installations électriques des bâtiments et des locaux destinés à
+les installations électriques des laboratoires ou des locaux d’essai
+industriels, commerciaux, scolaires etc.,
+9. les installations électriques des bâtiments et des locaux destinés à
 accueillir un grand nombre de personnes, tels que les grands
 magasins, les théâtres, les cinémas, les dancings, les hôtels et les
 auberges, les asiles, les garderies, les hôpitaux, les casernes,
@@ -1455,8 +1460,16 @@ catégorie 1,
 9. les installations électriques des constructions de la protection civile
 qui ne sont pas soumises au contrôle selon le ch. 1, let. c,
 10. les installations électriques des bateaux de sport et de plaisance,
-11. les installations électriques alimentées par des installations autoproductrices selon l’art. 2, al. 1, let. c.
+11. les installations électriques alimentées par des installations autoproductrices selon l’art. 2, al. 1, let. c, non reliées à un réseau de
+distribution à basse tension.
 Toutes les autres installations électriques sont soumises au contrôle tous
 les 20 ans.
 
+3.
+
 Les installations électriques soumises au contrôle tous les 10 ou 20 ans doivent en outre être contrôlées après tout changement de propriétaire, si le dernier contrôle effectué date de cinq ans.
+
+4.
+
+Les installations autoproductrices reliées ou non à un réseau de distribution à
+basse tension sont soumises à la même périodicité de contrôle que les installations électriques de l’objet auxquelles l’installation est raccordée.
