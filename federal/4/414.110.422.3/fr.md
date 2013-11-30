@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordonnance du 8 mai 1995 concernant l'admission à l'École polytechnique fédérale de Lausanne"
 lang: "fr"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20120801-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant l’admission
 
 414.110.422.3
 
-du 8 mai 1995 (Etat le 1er août 2012)
+du 8 mai 1995 (Etat le 1er décembre 2013)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b de l’ordonnance du 13 novembre 2003 sur l’EPFZ et
@@ -25,22 +25,26 @@ arrête:
 Chapitre 1 Admissions
 Section 1
 Admission sans examen dans la formation menant au bachelor3
-Art. 1
+Art. 14
 
-Certificats de maturité
+Certificats suisses
 
-Sont admis sans examen au premier semestre, dans toutes les sections de l’EPFL, les
-personnes titulaires des certificats de maturité et diplômes suivants:4
-a.5 certificats de maturité (A, B, C, D, E et sans type) selon l’ordonnance du
-22 mai 1968 sur la reconnaissance de certificats de maturité6 (ordonnance
-sur la reconnaissance de 1968) et selon l’ordonnance du 15 février 1995 sur
-la reconnaissance des certificats de maturité gymnasiale7 (ordonnance sur la
-reconnaissance de 1995, ORM), délivrés par la Commission fédérale de
-maturité;
-b.8 certificats de maturité d’écoles secondaires publiques ou privées reconnues
-au plan cantonal (A, B, C, D, E et sans type) selon l’ordonnance sur la
-reconnaissance de 1968 et selon l’ordonnance sur la reconnaissance de 1995,
-délivrés par une autorité cantonale et reconnus par la Confédération;
+Sont admises sans examen au premier semestre dans une section de l’EPFL les
+personnes titulaires de l’un des certificats suivants:
+a.
+
+certificat de maturité reconnu par la Confédération conformément à
+l’ordonnance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale5, à savoir:
+1. certificat de maturité gymnasiale,
+2. certificat de maturité reconnu par le canton,
+3. certificat de maturité gymnasiale conféré par la réussite de l’examen
+suisse de maturité conformément à l’ordonnance du 7 décembre 1998
+sur l’examen suisse de maturité6,
+4. certificat fédéral de maturité professionnelle assorti d’un certificat
+attestant la réussite aux examens complémentaires conformément à
+l’ordonnance du 2 février 2011 relative à l’examen complémentaire
+permettant aux titulaires d’un certificat fédéral de maturité professionnelle d’être admis aux hautes écoles universitaires7;
+
 RO 1999 2859
 1
 RS 414.110.37
@@ -49,22 +53,16 @@ Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 20
 vigueur depuis le 23 oct. 2006 (RO 2006 5335).
 3
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 4
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
-vigueur depuis le 1er mars 2002 (RO 2002 1763).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 juil. 2013, en
+vigueur depuis le 1er déc. 2013 (RO 2013 3255).
 5
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
-vigueur depuis le 1er mars 2002 (RO 2002 1763).
-6
-[RO 1968 717, 1972 2899, 1973 92, 1974 196 art. 24 al. 2, 1982 2273, 1986 944 1964.
-RO 1995 1001 art. 24]
-7
 RS 413.11
-8
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
-vigueur depuis le 1er mars 2002
-(RO 2002 1763).
+6
+RS 413.12
+7
+RS 413.14
 
 1
 
@@ -72,87 +70,84 @@ vigueur depuis le 1er mars 2002
 
 Haute école
 
+b.
+
+certificat de maturité délivré par le Liechtenstein si la Commission suisse de
+maturité le juge équivalent aux certificats de maturité visés à la let. a;
+
 c.
 
-certificats de maturité non reconnus par la Confédération délivrés par des
-écoles secondaires suisses, si la procédure de reconnaissance selon l’ordonnance sur la reconnaissance de 1995 était en cours au moment de l’examen
-et si un professeur de l’EPFL, après avoir apprécié cet examen, recommande
-l’admission sans examen du candidat;
+bachelor délivré par une haute école spécialisée (HES) suisse.
 
-d.
+Art. 28
 
-certificats d’écoles secondaires du Liechtenstein, lorsque la Commission
-fédérale de maturité estime que la formation et l’examen final satisfont aux
-exigences posées dans l’ordonnance sur la reconnaissance de 1995;
+Certificat de fin d’études délivré par une école secondaire supérieure
+étrangère
 
-e.
+1 Sont admises sans examen au premier semestre dans une section de l’EPFL les
 
-diplômes d’une école technique supérieure (ETS) reconnue par la Confédération;
-
-f.9
-
-diplômes d’une Haute école spécialisée (HES) reconnue par la Confédération;
-
-g.10 diplômes équivalents délivrés par une école secondaire supérieure étrangère,
-lorsque le candidat a réussi l’examen prévu par l’ordonnance du 18 décembre 1972 sur la reconnaissance de certificats de maturité obtenus à l’étranger
-par des Suisses11;
-h.12 diplômes équivalents délivrés par une école secondaire supérieure étrangère
-s’ils correspondent à une maturité fédérale et si les conditions de l’art. 2 sont
-remplies.
-Art. 2
-
-Dispositions particulières pour les certificats de maturité délivrés
-dans les pays membres de l’UE et de l’AELE
-
-Les certificats de maturité délivrés dans les pays membres de l’Union européenne
-(UE) ou de l’Association européenne de libre échange (AELE) sont reconnus comme donnant droit, sous réserve de l’art. 16, al. 3, à l’admission sans examen si:13
-
-9
-10
-11
-
-12
-13
-
-2
-
+personnes titulaires d’un certificat de fin d’études délivré par une école secondaire
+supérieure étrangère, lorsque les conditions suivantes sont remplies:
 a.
 
-les mathématiques et la physique ou la chimie, ainsi que la langue maternelle
-et une autre langue moderne ont été enseignées sans interruption pendant les
-deux années scolaires précédant la fin de l’école secondaire supérieure et ont
-fait partie des matières d’examen;
+le certificat doit:
+1. être délivré par un pays de la région européenne ayant ratifié la
+Convention du 11 avril 1997 sur la reconnaissance des qualifications
+relatives à l’enseignement supérieur dans la région européenne9,
+2. constituer le certificat d’études secondaires supérieures le plus élevé du
+pays en question,
+3. sanctionner une formation de caractère général correspondant à une
+maturité reconnue par la Confédération conformément à l’ordonnance
+du 15 février 1995 sur la reconnaissance des certificats de maturité
+gymnasiale10, notamment en ce qui concerne les objectifs, la durée et
+les disciplines d’enseignement,
+4. être à orientation scientifique, et
+5. donner, dans le pays qui l’a délivré, un accès général aux universités
+(attestation officielle requise);
 
 b.
 
-la moyenne générale d’examen pour ces quatre branches est supérieure ou
-égale à 70 %;
+le titulaire doit:
+1. avoir obtenu une moyenne générale supérieure ou égale à 80 % de la
+note maximale aux examens du certificat,
+2. prouver qu’il a obtenu, le cas échéant, une place, dans le pays ayant
+délivré le certificat, pour le domaine d’études visé, et
+3. prouver qu’il dispose, le cas échéant, de connaissances suffisantes du
+français et de l’anglais.
 
-c.
+2 Pour les personnes au bénéfice d’un droit de séjour en tant que travailleur salarié
 
-trois autres branches ont fait l’objet d’un enseignement au niveau secondaire
-supérieur parmi les disciplines suivantes: sciences physiques et naturelles,
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000,
-en vigueur depuis le 1er oct. 2000 (RO 2000 2855).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000,
-en vigueur depuis le 1er oct. 2000 (RO 2000 2855).
-[RO 1972 2852, 1995 3488, 1998 3015, 2010 5787 art. 11, al. 2, ch. 2. RO 2012
-699 art. 1]. Voir actuellement: l’O du 25 janv. 2012 sur l’abrogation de l’O sur la reconnaissance de certificats de maturité obtenus à l’étranger par des Suisses (RS 413.13).
-Introduite par le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000, en vigueur depuis
-le 1er oct. 2000 (RO 2000 2855).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+ou indépendant ou en tant que membre de la famille d’un tel travailleur, au sens de
+l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des
+personnes11 ou de l’Annexe K de la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange (AELE)12, et par extension pour les
+Suisses et autres personnes résidentes en Suisse au moment de l’obtention, en Suis8
+9
+10
+11
+12
+
+2
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 juil. 2013, en
+vigueur depuis le 1er déc. 2013 (RO 2013 3255).
+RS 0.414.8
+RS 413.11
+RS 0.142.112.681
+RS 0.632.31
 
 Admission à l’école polytechnique fédérale de Lausanne
 
 414.110.422.3
 
-géométrie descriptive ou mathématiques appliquées, langues modernes, géographie, histoire;
-d.
+se, de leur certificat de fins d’études secondaires supérieures, le taux prévu à l’al. 1,
+let. b, ch. 1, est de 70 %, et l’al. 1, let. b, ch. 2, n’est pas applicable.
+3 La direction de l’EPFL fixe et publie sur le site de la Conférence des recteurs des
 
-une attestation officielle confirme que le certificat de maturité donne, dans le
-pays qui l’a délivré, l’accès général aux universités.
-
+universités suisses13 les critères d’équivalence pour les différents pays, notamment
+pour ceux qui n’offrent pas de certificat à orientation scientifique au sens de l’al. 1,
+let. a, ch. 4, ou dont les certificats ne comportent pas de moyenne générale au sens
+de l’al. 1, let. b, ch. 1.
 Art. 314
 
 Diplômes universitaires
@@ -183,19 +178,21 @@ a.16 est titulaire d’un certificat cantonal ou liechtensteinois de maturité o
 diplôme d’instituteur, lorsque ceux-ci ne répondent pas aux critères de
 l’art. 1;
 b.17 est titulaire d’un diplôme de culture générale;
-c.18 est titulaire d’un certificat de maturité étranger qui ne permet pas une admission sans examen en vertu de l’art. 1, mais qui donne accès, de manière générale, aux études universitaires dans le pays qui l’a délivré. Une attestation
-officielle confirmant cet accès peut être exigée.
+c.18 est titulaire d’un certificat de maturité étranger qui ne permet pas une admission sans examen en vertu de l’art. 1, mais qui donne accès, de manière gé-
 
+13
 14
 15
 16
 17
 18
 
+www.crus.ch > Informations + Programmes > Reconnaissance / Swiss ENIC >
+Admission > Admission en Suisse > Pays
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
@@ -206,9 +203,12 @@ depuis le 1er mars 2002 (RO 2002 1763).
 3
 
 414.110.422.3
-Art. 6
 
 Haute école
+
+nérale, aux études universitaires dans le pays qui l’a délivré. Une attestation
+officielle confirmant cet accès peut être exigée.
+Art. 6
 
 Branches de l’examen d’admission réduit
 
@@ -303,24 +303,24 @@ coefficients
 
 ces correspondant au niveau d’une maturité fédérale, le délégué à la formation peut
 le dispenser des examens correspondants.24
-3 La matière des examens doit remplir les objectifs de l’étude mentionnés dans
+3 La matière des examens doit remplir les objectifs des disciplines conformément à
 
-l’appendice de l’ordonnance du 17 décembre 1973 sur les examens fédéraux de
-maturité25.
+l’art. 9 de l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité25.26
 4 L’option technique est à choisir dans le programme des cours édicté chaque année
-par l’EPFL.26
+
+par l’EPFL.27
 
 Section 4
 Admission dans un semestre supérieur de la formation menant
-au bachelor ou de la formation menant au master27
+au bachelor ou de la formation menant au master28
 Art. 9
 
 Changement de section ou d’EPF
 
 1 Le passage d’une section de l’EPFL à un semestre supérieur d’une autre section
 
-n’est possible qu’au début d’un semestre. Le vice-président pour les affaires académiques28 est compétent pour prendre cette décision après avoir entendu au préalable
-les deux directeurs de section concernés.29
+n’est possible qu’au début d’un semestre. Le vice-président pour les affaires académiques29 est compétent pour prendre cette décision après avoir entendu au préalable
+les deux directeurs de section concernés.30
 2 Les personnes qui remplissent les conditions pour passer à un semestre supérieur à
 
 l’EPFZ peuvent passer au semestre supérieur correspondant à l’EPFL.
@@ -334,18 +334,21 @@ principe exclues des EPF. L’autorisation de changer de section peut être exce
 26
 27
 28
-
 29
 
+30
+
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en
 vigueur depuis le 1er août 2012 (RO 2012 3777).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 16 avril 2012, en
 vigueur depuis le 1er août 2012 (RO 2012 3777).
-[RO 1974 196, 1982 2274, 1986 949, 1990 691. RO 1999 1414 art. 30]. Voir actuellement l’O du 7 déc. 1998 sur l’examen suisse de maturité (RS 413.12).
+RS 413.12
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 15 juil. 2013, en
+vigueur depuis le 1er déc. 2013 (RO 2013 3255).
 Introduit par le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en vigueur depuis
 le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle expression selon le ch. 1 de l’annexe II à l’O de la direction de l’EPFL
 du 14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
 (RO 2004 4335). Il a été tenu compte de cette mod. dans tout le texte.
@@ -359,12 +362,12 @@ vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Haute école
 
 ches d’examen de la section fréquentée jusque-là sont en majorité différentes de
-celles de la nouvelle section.30
+celles de la nouvelle section.31
 4 Le changement de section après un abandon ou un premier échec aux examens
 
 n’est admis qu’une seule fois. Le vice-président pour les affaires académiques décide, après avoir entendu les deux directeurs de section concernés, dans quel semestre
-l’étudiant est autorisé à reprendre sa formation.31
-Art. 1032
+l’étudiant est autorisé à reprendre sa formation.32
+Art. 1033
 
 Admission d’étudiants venant d’autres hautes écoles
 
@@ -388,7 +391,7 @@ qu’ils sont autorisés à poursuivre leurs études dans l’école dont ils vi
 
 teur de section, exiger de ces étudiants qu’ils passent un examen d’équivalence ou
 qu’ils acquièrent des crédits supplémentaires dans le délai imparti.
-Art. 1133
+Art. 1134
 
 Admission dans la formation menant au master
 
@@ -408,21 +411,21 @@ qu’il passe un examen d’équivalence ou qu’il acquière des crédits suppl
 conformément aux règlements d’études avant le début ou, au plus tard, à la fin de la
 première année de la formation menant au master.
 
-30
 31
 32
 33
+34
 
 6
 
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Introduit par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis
-le 1er juillet 2003 (RO 2003 3233).
+le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003,
-en vigueur depuis le 1er juillet 2004 (RO 2003 3233).
+en vigueur depuis le 1er juil. 2004 (RO 2003 3233).
 
 Admission à l’école polytechnique fédérale de Lausanne
 
@@ -431,46 +434,46 @@ Admission à l’école polytechnique fédérale de Lausanne
 5 L’admission des titulaires d’un bachelor délivré par une haute école avec laquelle
 
 l’EPFL a conclu un accord est réglée par cet accord.
-Art. 1234
+Art. 1235
 
 Section 5
 Admission d’auditeurs, admissions à la formation continue,
-à la formation approfondie et au doctorat35
+à la formation approfondie et au doctorat36
 Art. 13
 
 Admission d’auditeurs
 
 1 Le délégué à la formation peut admettre comme auditeurs des personnes qui dési-
 
-rent suivre des enseignements sans viser l’obtention d’un titre académique.36
+rent suivre des enseignements sans viser l’obtention d’un titre académique.37
 2 Le délégué à la formation peut exclure les auditeurs de certains enseignements ou
 
 ne les admettre que dans la mesure où ils prouvent qu’ils ont des connaissances
 suffisantes et où les locaux et l’équipement à disposition ainsi que les conditions
 d’encadrement le permettent. Il doit indiquer les limitations d’admission dans les
-publications officielles.37
+publications officielles.38
 3 S’il n’y a pas de limitation d’admission, les auditeurs sont considérés comme
 
 admis lorsqu’ils ont payé la taxe d’auditeur.
-Art. 1438
-L’ordonnance du 27 juin 2005 sur la formation continue à l’EPFL39 et l’ordonnance
-du 26 janvier 1998 sur le doctorat de l’EPFL40 fixent les conditions d’admission à la
+Art. 1439
+L’ordonnance du 27 juin 2005 sur la formation continue à l’EPFL40 et l’ordonnance
+du 26 janvier 1998 sur le doctorat de l’EPFL41 fixent les conditions d’admission à la
 formation continue, à la formation approfondie et au doctorat.
 
-34
 35
 36
 37
 38
 39
 40
+41
 
-Abrogé par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, avec effet au 1er
-juillet 2003 (RO 2003 3233).
+Abrogé par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, avec effet
+au 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur
 la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RO 2005 4229).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon l’art. 19 ch. 3 de l’O de la direction de l’EPFL du 27 juin 2005 sur
@@ -490,14 +493,14 @@ Section 1
 Procédure d’admission et compétences
 Dispositions générales
 
-Art. 1541
+Art. 1542
 
 Période d’admission
 
 Les études menant au bachelor ou au master ne peuvent être commencées qu’au
 début d’un semestre. L’admission dans le premier semestre n’est possible qu’en
 automne.
-Art. 1642
+Art. 1643
 
 Décision d’admission
 
@@ -542,18 +545,18 @@ Moment de l’examen d’admission réduit
 1 Le délégué à la formation peut exiger que le candidat passe l’examen d’admission
 
 réduit avant le début des études, après avoir suivi un cours préparatoire organisé par
-l’EPFL ou au plus tard à la fin de la première année d’études.43
+l’EPFL ou au plus tard à la fin de la première année d’études.44
 2 Les candidats qui doivent passer l’examen au cours de la première année d’études
 
 ont, avant cet examen, les mêmes droits et obligations que les étudiants.
-41
 42
 43
+44
 
 8
 
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
@@ -571,16 +574,16 @@ Inscription et retrait d’inscription
 
 examens d’admission en collaboration avec le directeur du cours de mathématiques
 spéciales et la Commission d’admission. Les examens d’admission ont lieu une fois
-par an.44 45
+par an.45 46
 2 L’inscription peut être retirée dans des délais fixés par le délégué à la formation.
 
-Les taxes d’examen acquittées sont dans ce cas remboursées.46
+Les taxes d’examen acquittées sont dans ce cas remboursées.47
 3 Un retrait d’inscription tardif ne donne pas droit au remboursement de la taxe
 d’examen; le retrait d’inscription tardif équivaut à un échec lorsque le candidat ne
 peut prouver qu’il a été empêché de respecter les délais pour cause de maladie
 attestée par un certificat médical ou de motifs impérieux.
 
-Art. 1947
+Art. 1948
 
 Modalités des examens
 
@@ -602,7 +605,7 @@ que textes, tableaux, machines à calculer, etc., sont indiqués par écrit aux 
 2 Le candidat qui utilise des instruments de travail non autorisés peut être exclu de
 
 l’examen par le délégué à la formation; en pareil cas, il est considéré comme ayant
-échoué à l’examen.48
+échoué à l’examen.49
 Art. 21
 
 Absence, abandon et interruption de l’examen
@@ -610,14 +613,14 @@ Absence, abandon et interruption de l’examen
 En cas d’absence ou d’abandon sans excuse valable, le candidat est considéré comme ayant échoué à l’examen. Seuls la maladie et des motifs impérieux constituent
 une excuse et permettent d’autoriser une éventuelle interruption de l’examen.
 
-44
 45
 46
 47
 48
+49
 
 Nouvelle teneur de la phrase selon le ch. I de l’O de la Direction de l’EPFL du
-5 juillet 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
+5 juil. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
@@ -641,15 +644,15 @@ de répétition
 
 entiers et les demi-points sont admis. Le zéro est réservé au cas où l’étudiant ne se
 présenterait pas, sans motif valable à l’épreuve à laquelle il est inscrit, de même
-qu’au cas où il se présenterait à l’épreuve, mais rendrait feuille blanche.49
+qu’au cas où il se présenterait à l’épreuve, mais rendrait feuille blanche.50
 2 L’examen d’admission est réussi lorsque les notes de l’ensemble des branches
 
 énumérées à l’art. 8, al. 1, let. a et b, d’une part, et les notes de l’ensemble des branches du groupe 1 énumérées à l’art. 8, al. 1, let. a, d’autre part, atteignent une
-moyenne pondérée de 4,0.50
+moyenne pondérée de 4,0.51
 3 Le groupe de branches 2 mentionné à l’art. 8, al. 1, ne peut être présenté que si
 
 l’ensemble des notes obtenues dans le groupe de branches 1 atteint la moyenne
-exigée. Le résultat demeure acquis lors d’une nouvelle tentative.51
+exigée. Le résultat demeure acquis lors d’une nouvelle tentative.52
 Art. 23
 
 Répétition de l’examen
@@ -670,7 +673,7 @@ Décision relative au résultat de l’examen, notification
 mission d’admission en accord avec les experts.
 2 Sur la base du rapport de la Commission d’admission, le délégué à la formation
 
-communique par décision aux candidats s’ils ont réussi ou non.52
+communique par décision aux candidats s’ils ont réussi ou non.53
 Art. 25
 
 Relation entre le cours de mathématiques spéciales (CMS)
@@ -678,14 +681,14 @@ et les examens d’admission
 
 1 Les candidats astreints à un examen d’admission dans le premier semestre de la
 
-formation menant au bachelor peuvent être admis au CMS.53 Le délégué à la formation se réserve le droit d’opérer une sélection en fonction du nombre de places
+formation menant au bachelor peuvent être admis au CMS.54 Le délégué à la formation se réserve le droit d’opérer une sélection en fonction du nombre de places
 
-49
 50
-
 51
+
 52
 53
+54
 
 10
 
@@ -698,20 +701,20 @@ vigueur depuis le 1er août 2012 (RO 2012 3777).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 
 Admission à l’école polytechnique fédérale de Lausanne
 
 414.110.422.3
 
 disponibles, sur la base des titres présentés ou de tests préalables à l’entrée au
-CMS.54
+CMS.55
 2 Les candidats qui ont réussi l’examen annuel du CMS sont dispensés de l’examen
 
-d’admission dans les branches de type mathématiques-sciences naturelles.55
-3 Un abandon ou un échec au CMS équivaut à un échec à l’examen d’admission. 56
+d’admission dans les branches de type mathématiques-sciences naturelles.56
+3 Un abandon ou un échec au CMS équivaut à un échec à l’examen d’admission. 57
 
-Art. 2657
+Art. 2658
 
 Commission d’admission
 
@@ -734,14 +737,14 @@ Taxe d’examen
 1 Toute personne qui s’inscrit à un examen d’admission doit acquitter une taxe
 
 d’examen conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine
-des EPF58.
+des EPF59.
 2 Les taxes pour les examens d’admission à un semestre supérieur sont fixées en
 
 application de l’art. 2, al. 1, let c de l’ordonnance sur les taxes du domaine des EPF.
 3 Le candidat qui se représente à un examen paie de nouveau la taxe correspondante.
 4 Le délégué à la formation peut, sur demande motivée, dispenser les candidats
 
-nécessiteux et les candidats boursiers de cette taxe.59
+nécessiteux et les candidats boursiers de cette taxe.60
 Art. 28
 
 Emolument d’admission
@@ -749,24 +752,24 @@ Emolument d’admission
 1 Toute personne admise comme étudiant à l’EPFL est tenue de payer un émolument
 
 d’admission conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine
-des EPF60. Le passage d’une EPF à l’autre ne donne pas lieu au paiement de cet
+des EPF61. Le passage d’une EPF à l’autre ne donne pas lieu au paiement de cet
 émolument.
-54
 55
 56
 57
 58
 59
 60
+61
 
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 5 juillet 2010,
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 5 juil. 2010,
 en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 5 juillet 2010,
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 5 juil. 2010,
 en vigueur depuis le 1er oct. 2010 (RO 2010 4013).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en
-vigueur depuis le 1er juillet 2003 (RO 2003 3233).
+vigueur depuis le 1er juil. 2003 (RO 2003 3233).
 RS 414.131.7
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er mars 2002, en
 vigueur depuis le 1er mars 2002 (RO 2002 1763).
@@ -780,7 +783,7 @@ Haute école
 
 2 Aucune dispense du paiement de cet émolument n’est accordée.
 
-Art. 28a61
+Art. 28a62
 
 Dispositions transitoires
 
@@ -800,14 +803,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-Disposition transitoire de la modification du 22 mai 200662
+Disposition transitoire de la modification du 22 mai 200663
 Il n’y aura pas de session d’examen d’admission en hiver 2007.
 
-61
 62
+63
 
 12
 
 Introduit par le ch. I de l’O de la Direction de l’EPFL du 23 juin 2003, en vigueur depuis
-le 1er juillet 2003 (RO 2003 3233).
+le 1er juil. 2003 (RO 2003 3233).
 RO 2006 5335
