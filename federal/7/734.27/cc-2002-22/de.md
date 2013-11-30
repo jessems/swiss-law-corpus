@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130901-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.27
 
 (Niederspannungs-Installationsverordnung, NIV)
-vom 7. November 2001 (Stand am 1. September 2013)
+vom 7. November 2001 (Stand am 1. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -68,7 +68,7 @@ SR 611.010
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 5 Die Verordnung gilt nicht für:
 
@@ -210,7 +210,7 @@ SR 814.710
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 5 Treten trotz Beachtung der anerkannten Regeln der Technik unzumutbare Beein-
 
@@ -328,7 +328,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur oder
 
@@ -475,7 +475,7 @@ die Betriebselektrikerprüfung bestanden haben.
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 2 Über
 
@@ -613,7 +613,7 @@ akkreditierte Inspektionsstelle festgelegt, welche die fachliche Betreuung nach 
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 Art. 18
 
@@ -759,7 +759,7 @@ Arbeiten.
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 4. Kapitel: Installationskontrolle
 1. Abschnitt: Bewilligungspflicht
@@ -916,7 +916,7 @@ beauftragt werden.
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 2. Abschnitt: Zuständigkeiten und Aufgaben der Kontrollorgane
 Art. 32
@@ -1052,7 +1052,7 @@ sowie die Eigentümer von Eigenversorgungsanlagen nach Artikel 35 Absatz 2,
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis einzureichen.
 3 Diese Frist kann bis längstens ein Jahr nach Ablauf der festgelegten Kontroll-
@@ -1187,7 +1187,7 @@ SR 734.24
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 6. Kapitel: Schlussbestimmungen
 Art. 43
@@ -1250,11 +1250,13 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Niederspannungs-Installationsverordnung
 
 734.27
-Anhang
+Anhang23
 (Art. 32 Abs. 4)
 
 Kontrollperioden für die periodische Kontrolle
 1.
+
+23
 
 Elektrische Installationen, die der Kontrolle durch eine akkreditierte Inspektionsstelle oder das Inspektorat unterliegen (Spezialinstallationen, Art. 32
 Abs. 2)
@@ -1286,11 +1288,14 @@ Werkstätten und Waschanlagen.
 für Installationsarbeiten an besonderen Anlagen (Art. 14) oder für
 den Anschluss von elektrischen Erzeugnissen (Art. 15) erstellt, geändert oder in Stand gestellt werden.
 
+Bereinigt gemäss Anhang Ziff. 3 der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3509).
+
 19
 
 734.27
 
-Energie
+Elektrische Anlagen
 
 c.
 
@@ -1342,7 +1347,6 @@ Niederspannungs-Installationsverordnung
 2.
 
 d.
-3.
 
 die elektrischen Installationen in medizinisch genutzten Räumen
 der Kategorie 1,
@@ -1356,12 +1360,19 @@ der Kategorie 1,
 der Kontrolle nach Ziffer 1 Buchstabe c unterliegen,
 10. die elektrischen Installationen auf Sportbooten und Vergnügungsschiffen,
 11. die elektrischen Installationen, die von Eigenversorgungsanlagen
-nach Artikel 2 Absatz 1 Buchstabe c versorgt werden.
+nach Artikel 2 Absatz 1 Buchstabe c ohne Verbindung zu einem
+Niederspannungsverteilnetz versorgt werden.
 Der Kontrolle alle 20 Jahre unterliegen alle übrigen elektrischen Installationen.
+
+3.
 
 Elektrische Installationen mit zehn- oder zwanzigjähriger Kontrollperiode
 müssen ausserdem bei jeder Handänderung nach Ablauf von fünf Jahren seit
 der letzten Kontrolle kontrolliert werden.
+
+4.
+
+Eigenversorgungsanlagen mit oder ohne Verbindung zu einem Niederspannungsverteilnetz unterliegen der gleichen Kontrollperiode wie die elektrischen Installationen des Objekts, an denen die Anlage angeschlossen ist.
 
 21
 
@@ -1369,4 +1380,4 @@ der letzten Kontrolle kontrolliert werden.
 
 22
 
-Energie
+Elektrische Anlagen
