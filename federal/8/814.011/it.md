@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20120601-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° giugno 2012)
+del 19 ottobre 1988 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -137,7 +137,7 @@ Per. introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla LF sul coordi
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
 (RU 2000 703).
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 814.011
 
@@ -278,7 +278,7 @@ Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 200
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 814.011
 
@@ -358,7 +358,8 @@ proprio parere in merito al rapporto.
 2 L’UFAM valuta entro cinque mesi i rapporti concernenti i progetti esaminati da
 
 un’autorità federale. Dopo che i Cantoni hanno dato il loro parere, occorre accordare
-all’UFAM almeno due mesi per esprimere a sua volta il proprio parere.
+all’UFAM almeno due mesi per esprimere a sua volta il proprio parere e un mese per
+i progetti di cui al n. 22.2 dell’allegato.20
 3 Per i progetti per i quali, secondo l’allegato, va sentito l’UFAM, quest’ultimo
 
 valuta entro due mesi se l’impianto progettato è conforme alle prescrizioni sulla
@@ -376,13 +377,13 @@ supplementari al richiedente o di ricorrere a periti.
 3 Il servizio della protezione dell’ambiente valuta se l’impianto progettato è confor-
 
 me alle prescrizioni concernenti la protezione dell’ambiente (art. 3). Per i progetti
-per i quali, secondo l’allegato, va sentito l’UFAM, quest’ultimo effettua una valutazione sommaria.20
+per i quali, secondo l’allegato, va sentito l’UFAM, quest’ultimo effettua una valutazione sommaria.21
 4 Il
 
 servizio della protezione dell’ambiente comunica all’autorità competente le
-conclusioni della sua valutazione; se necessario, propone oneri e condizioni.21
+conclusioni della sua valutazione; se necessario, propone oneri e condizioni.22
 
-Art. 13a22
+Art. 13a23
 
 Capitolo 4: Compiti dell’autorità decisionale
 Sezione 1: Preparazione dell’esame
@@ -393,37 +394,40 @@ Coordinazione
 1 L’autorità decisionale provvede alla coordinazione dei lavori preliminari, in parti-
 
 colare dei compiti del richiedente e del servizio della protezione dell’ambiente.
-2 Provvede affinché il servizio della protezione dell’ambiente disponga del rapporto
-
-del richiedente e degli altri atti della procedura decisiva che servono per valutare
-l’impatto del progetto sull’ambiente. Se il progetto viene esaminato da un’autorità
 
 19
 20
 21
 22
+23
 
 6
 
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Nuovo testo giusta il n. 6 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261). Abrogato dal n. I dell’O del
 19 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4621).
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 814.011
 
-federale, fanno parte di tali atti anche i pareri che i Cantoni formulano nella procedura decisiva.23
+2 Provvede affinché il servizio della protezione dell’ambiente disponga del rapporto
+
+del richiedente e degli altri atti della procedura decisiva che servono per valutare
+l’impatto del progetto sull’ambiente. Se il progetto viene esaminato da un’autorità
+federale, fanno parte di tali atti anche i pareri che i Cantoni formulano nella procedura decisiva.24
 3 I Cantoni possono affidare ad un’altra autorità i compiti dell’autorità decisionale ai
 
 sensi dei capoversi 1 e 2.
 4 Per i progetti per i quali, secondo l’allegato, va sentito l’UFAM, l’autorità compe-
 
 tente provvede affinché l’UFAM disponga dell’indagine preliminare, del capitolato
-d’oneri e del rapporto, nonché della valutazione del servizio cantonale della protezione dell’ambiente.24
+d’oneri e del rapporto, nonché della valutazione del servizio cantonale della protezione dell’ambiente.25
 Art. 15
 
 Accessibilità del rapporto
@@ -464,8 +468,8 @@ sulla domanda del richiedente di tenere segrete parti del suo rapporto.
 
 prima che il rapporto sia reso accessibile al pubblico.
 
-23
 24
+25
 
 Per. introdotto dal n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995 (RU 1995 4261).
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
@@ -482,8 +486,8 @@ Art. 17
 Basi per l’esame
 
 L’autorità decisionale svolge l’esame fondandosi sui seguenti atti:
-a.25 il rapporto;
-b.26 i pareri delle autorità competenti a rilasciare un’autorizzazione ai sensi
+a.26 il rapporto;
+b.27 i pareri delle autorità competenti a rilasciare un’autorizzazione ai sensi
 dell’articolo 21 o ad assegnare un sussidio ai sensi dell’articolo 22;
 c.
 
@@ -501,13 +505,13 @@ f.
 
 eventuali pareri di altre persone, commissioni, organizzazioni o autorità, nella misura in cui servano all’esame.
 
-Art. 17a27
+Art. 17a28
 
 Appianamento delle divergenze nella procedura federale
 
 Se l’autorità federale competente è in disaccordo con la valutazione dell’UFAM
 nell’ambito della procedura decisiva, per appianare le divergenze si applica l’articolo
-62b della legge del 21 marzo 199728 sull’organizzazione del Governo e dell’Amministrazione.
+62b della legge del 21 marzo 199729 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 18
 
 Oggetto dell’esame
@@ -533,10 +537,10 @@ Accessibilità della decisione
 valutazione del servizio della protezione dell’ambiente, i risultati di un’eventuale
 consultazione dell’UFAM, nonché la decisione, nella misura in cui quest’ultima
 concerna i risultati dell’esame. Restano salvi gli obblighi legali di tutela del segreto,
-25
 26
 27
 28
+29
 
 8
 
@@ -547,12 +551,12 @@ Nuovo testo giusta il n. I dell’O del 5 set. 1995, in vigore dal 1° ott. 1995
 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 RS 172.010
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 814.011
 
 come pure il diritto di consultare gli atti spettante alle organizzazioni legittimate a
-ricorrere ai sensi degli articoli 55 e 55f LPAmb.29
+ricorrere ai sensi degli articoli 55 e 55f LPAmb.30
 2 I documenti di cui al capoverso 1 possono essere consultati durante 30 giorni;
 
 restano salvi i termini derogatori previsti dalla procedura decisiva.
@@ -569,19 +573,19 @@ Coordinazione con altre autorizzazioni
 zioni, l’autorità decisionale fa pervenire all’autorità che rilascia l’autorizzazione tutti
 i documenti necessari, la invita ad esprimere il suo parere e trasmette quest’ultimo al
 servizio della protezione dell’ambiente:
-a.30 autorizzazione per il dissodamento secondo la legge forestale del 4 ottobre
-199131;
+a.31 autorizzazione per il dissodamento secondo la legge forestale del 4 ottobre
+199132;
 b.
 
 autorizzazione per la rimozione della vegetazione ripuale secondo la legge
-federale del 1° luglio 196632 sulla protezione della natura e del paesaggio;
+federale del 1° luglio 196633 sulla protezione della natura e del paesaggio;
 
-c.33 autorizzazione per interventi tecnici sui corsi d’acqua secondo la legge federale del 21 giugno 199134 sulla pesca;
-d.35 autorizzazioni secondo la legge del 24 gennaio 199136 sulla protezione delle
+c.34 autorizzazione per interventi tecnici sui corsi d’acqua secondo la legge federale del 21 giugno 199135 sulla pesca;
+d.36 autorizzazioni secondo la legge del 24 gennaio 199137 sulla protezione delle
 acque;
 e.
 
-autorizzazione per una discarica secondo la legge del 7 ottobre 198337 sulla
+autorizzazione per una discarica secondo la legge del 7 ottobre 198338 sulla
 protezione dell’ambiente.
 
 2 Se il progetto dev’essere sottoposto all’esame dell’impatto sull’ambiente e la sua
@@ -590,7 +594,6 @@ realizzazione implica un’autorizzazione di cui al capoverso 1, l’autorizzazi
 3 L’autorità che rilascia l’autorizzazione è vincolata al parere che ha espresso all’au-
 
 torità decisionale a meno che, nel frattempo, siano mutate le premesse per la valutazione.
-29
 30
 31
 32
@@ -599,6 +602,7 @@ torità decisionale a meno che, nel frattempo, siano mutate le premesse per la v
 35
 36
 37
+38
 
 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
@@ -617,7 +621,7 @@ RS 814.01
 9
 
 814.011
-Art. 2238
+Art. 2239
 
 Protezione dell’equilibrio ecologico
 
@@ -648,8 +652,8 @@ Art. 23
 
 Modificazione del diritto vigente
 
-..39
-Art. 2440
+..40
+Art. 2441
 
 Disposizione transitoria relativa alla modifica del 19 settembre 2008
 
@@ -660,10 +664,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1989.
 
-38
-
 39
+
 40
+41
 
 10
 
@@ -676,9 +680,9 @@ Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 200
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
-Allegato41
+Allegato42
 (art. 1, 2, 5, 6, 10, 12, 12a, 12b, 13, 14)
 
 Impianti sottoposti all’esame e procedura decisiva
@@ -705,7 +709,7 @@ all’Assemblea federale
 l’approvazione del tracciato
 generale e la specie di strada
 nazionale (art. 11 LF dell’8 mar.
-196042 sulle strade nazionali)
+196043 sulle strade nazionali)
 2a fase:
 il Consiglio federale approva il
 progetto generale (art. 20 LF
@@ -719,9 +723,9 @@ approva i piani (art. 26 cpv. 1 LF
 dell’8 mar. 1960 sulle strade
 nazionali)
 
-41
-
 42
+
+43
 
 Aggiornato dall’art. 47 n. 3 dell’O tecnica del 10 dic. 1990 sui rifiuti (RU 1991 169),
 dall’art. 74 dell’O del 23 nov. 1994 sull’infrastruttura aeronautica (RU 1994 3050), dal n.
@@ -732,7 +736,7 @@ sull’impiego confinato (RU 1999 2783), dal n. II 7 dell’O del 2 feb. 2000 re
 piani (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
 (RU 2005 601), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RU 2007
 39), dal n. II dell’O del 19 set. 2008 (RU 2008 4621), dal n. III 1 dell’O del 13 mag. 2009
-(RU 2009 2525) e dal n. 6 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in
+(RU 2009 2525) e dal n. 6 all’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
 vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 725.11
 
@@ -752,7 +756,7 @@ Procedura
 
 *) Strada principale, costruita con
 il contributo della Confederazione
-(art. 12 LF del 22 mar. 198543
+(art. 12 LF del 22 mar. 198544
 concernente i dazi sui carburanti)
 
 Determinata dal diritto cantonale
@@ -789,9 +793,9 @@ Procedura
 12.1
 
 Nuova linea ferroviaria (art. 4 LF
-del 20 mar. 199844 sulle Ferrovie
+del 20 mar. 199845 sulle Ferrovie
 federali svizzere e art. 5 e 6 LF del
-20 dic. 195745 sulle ferrovie)
+20 dic. 195746 sulle ferrovie)
 
 Esame plurifase:
 1a fase:
@@ -806,14 +810,14 @@ il Consiglio federale delibera in
 merito al rilascio della concessione (art. 6 LF del 20 dic. 1957
 sulle ferrovie)
 2a fase:
-l’autorità competente46 approva i
+l’autorità competente47 approva i
 piani (art. 18 cpv. 1 LF del 20 dic.
 1957 sulle ferrovie)
 
-43
 44
 45
 46
+47
 
 12
 
@@ -825,7 +829,7 @@ sul transito alpino (RS 742.104) sono rette dalle disposizioni di questo decreto
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 N.
 
@@ -872,7 +876,7 @@ imprese pubbliche di navigazione
 
 L’Ufficio federale dei trasporti
 approva i piani (art. 8 cpv. 1 LF del
-3 ott. 197547 sulla navigazione
+3 ott. 197548 sulla navigazione
 interna)
 
 13.2
@@ -903,7 +907,7 @@ Consiglio federale
 2a fase:
 progetto di dettaglio
 
-47
+48
 
 RS 747.201
 
@@ -929,7 +933,7 @@ Aeroporto
 
 Procedura d’approvazione dei piani
 (art. 37 cpv. 1 della legge del
-21 dic. 194848 sulla navigazione
+21 dic. 194849 sulla navigazione
 aerea, LNA) e approvazione del
 regolamento d’esercizio (art. 36c
 cpv. 1 e 36d cpv. 1 LNAa))
@@ -985,7 +989,7 @@ Esame plurifase
 1a fase:
 procedura per il rilascio
 dell’autorizzazione di massima
-(art. 12 segg. LF del 21 mar. 200349
+(art. 12 segg. LF del 21 mar. 200350
 sull’energia nucleare)
 2a fase:
 Procedura per il rilascio della
@@ -993,8 +997,8 @@ licenza di costruzione (art. 15 segg.
 LF del 21 mar. 2003 sull’energia
 nucleare)
 
-48
 49
+50
 
 14
 
@@ -1003,7 +1007,7 @@ RS 732.1
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 N.
 
@@ -1043,11 +1047,11 @@ Determinata dal diritto cantonale
 Esame plurifase
 1a fase:
 procedura per il rilascio della
-concessione50 (art. 38 della legge
-del 22 dic. 191651 sull’utilizzazione
+concessione51 (art. 38 della legge
+del 22 dic. 191652 sull’utilizzazione
 delle forze idriche, LUFI)
 2a fase:
-determinata dal diritto cantonale52
+determinata dal diritto cantonale53
 
 21.4
 
@@ -1081,9 +1085,9 @@ dell’energia eolica con una potenza installata superiore a 5 MW
 
 Determinata dal diritto cantonale
 
-50
 51
 52
+53
 
 In caso di impianti nei pressi di acque internazionali: procedura federale in una sola fase
 (art. 62 cpv. 1 LUFI).
@@ -1129,7 +1133,7 @@ Procedura
 22.1
 
 Condotta ai sensi dell’articolo 1
-della legge del 4 ottobre 196353
+della legge del 4 ottobre 196354
 sugli impianti di trasporto in
 condotta (LITC), per la quale è
 necessaria un’approvazione dei
@@ -1146,7 +1150,7 @@ e più
 
 L’autorità competente approva i
 piani (art. 16 cpv. 1 della LF del
-24 giu. 190254 sugli impianti
+24 giu. 190255 sugli impianti
 elettrici)
 
 22.3
@@ -1182,8 +1186,8 @@ superiore a 3 km2 e relative prescrizioni d’esercizio
 
 Determinata dal diritto cantonale
 
-53
 54
+55
 
 16
 
@@ -1192,7 +1196,7 @@ RS 734.0
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 N.
 
@@ -1352,7 +1356,7 @@ d’esercitazione dell’esercito
 Il Dipartimento federale della
 difesa, della protezione della popolazione e dello sport approva i piani
 (art. 126 cpv. 1 della legge militare
-del 3 feb. 199555)
+del 3 feb. 199556)
 
 50.2
 
@@ -1372,7 +1376,7 @@ difesa, della protezione della popolazione e dello sport approva i piani
 (art. 126 cpv. 1 della legge militare
 del 3 feb. 1995)
 
-55
+56
 
 18
 
@@ -1380,7 +1384,7 @@ RS 510.10
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 N.
 
@@ -1419,7 +1423,7 @@ Impianto a fune soggetto a concessione federale
 
 Approvazione dei piani (art. 3
 cpv. 1 della legge del 23 giu.
-200656 sugli impianti a fune)
+200657 sugli impianti a fune)
 
 60.2
 
@@ -1473,7 +1477,7 @@ a manifestazioni sportive
 
 Determinata dal diritto cantonale
 
-56
+57
 
 RS 743.01
 
@@ -1598,7 +1602,7 @@ Determinata dal diritto cantonale
 
 814.011
 
-Esame dell’impatto sull’ambiente
+Esame dell’impatto sull’ambiente. O
 
 N.
 
@@ -1703,7 +1707,7 @@ che consumano foraggio grezzo
 sono calcolati in base a mezzo
 coefficiente UBG conformemente
 all’ordinanza del 7 dicembre
-199857 sulla terminologia agricola
+199858 sulla terminologia agricola
 
 Determinata dal diritto cantonale
 
@@ -1727,7 +1731,7 @@ Determinata dal diritto cantonale
 80.7
 
 Impianti di radiocomunicazioni
-fissi58 (soltanto impianti di trasmissione) con una potenza irradiata pari o superiore a 500 kW
+fissi59 (soltanto impianti di trasmissione) con una potenza irradiata pari o superiore a 500 kW
 
 Determinata dal diritto cantonale
 
@@ -1737,13 +1741,13 @@ Aziende in cui, mediante organismi geneticamente modificati,
 patogeni o alloctoni viene eseguita
 un’attività della classe 3 o 4
 secondo l’ordinanza del 9 maggio
-201259 sull’impiego confinato.
+201260 sull’impiego confinato.
 
 Secondo il diritto cantonale
 
-57
 58
 59
+60
 
 22
 

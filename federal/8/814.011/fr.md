@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20120601-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er juin 2012)
+du 19 octobre 1988 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 10a, al. 3, 10c, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -138,11 +138,11 @@ une EIE exhaustive.
 
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
-Phrase introduite par le ch. II 7 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars
-2000 (RO 2000 703).
+Phrase introduite par le ch. II 7 de l’O du 2 fév. 2000 relative à la LF sur la coordination et
+la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 Art. 6
 
@@ -273,7 +273,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 Art. 10
 
@@ -371,10 +371,11 @@ Délais de traitement pour le rapport d’impact
 
 dispose le service spécialisé de la protection de l’environnement pour évaluer le rapport
 d’impact.
-2 Si l’EIE est effectuée par une autorité fédérale, l’OFEV évalue le rapport d’impact
+2 Si l’EIE est effectuée par une autorité fédérale, l’OFEV évalue les rapports dans un
 
-dans un délai de cinq mois. Il dispose de deux mois au minimum pour se prononcer
-après réception de l’avis cantonal.
+délai de cinq mois. Il dispose de deux mois au minimum pour se prononcer après
+réception de l’avis cantonal et d’un mois dans le cas des projets visés au ch. 22.2 de
+l’annexe.20
 3 S’il s’agit d’un projet pour lequel l’annexe prévoit que l’OFEV doit être consulté,
 
 celui-ci dispose de deux mois pour évaluer si l’installation prévue est conforme aux
@@ -394,11 +395,12 @@ des experts.
 3 Il évalue si l’installation projetée est conforme aux prescriptions sur la protection
 
 de l’environnement (art. 3). S’il s’agit d’un projet pour lequel l’annexe prévoit que
-l’OFEV doit être consulté, celui-ci procède à une évaluation sommaire.20
+l’OFEV doit être consulté, celui-ci procède à une évaluation sommaire.21
 
 18
 19
 20
+21
 
 6
 
@@ -406,10 +408,12 @@ Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc.
 (RO 2008 4621).
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
+Nouvelle teneur selon le ch. 6 de l'annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 814.011
 
@@ -417,9 +421,9 @@ Etude de l’impact sur l’environnement
 
 communique ses conclusions à l’autorité compétente; si nécessaire, il lui
 demande d’imposer des charges au requérant ou de soumettre la réalisation du projet
-à certaines conditions.21
+à certaines conditions.22
 
-Art. 13a22
+Art. 13a23
 
 Chapitre 4
 Section 1
@@ -442,7 +446,7 @@ obtienne le rapport d’impact ainsi que toutes les autres pièces nécessaires 
 à bien la procédure décisive dont il a besoin pour évaluer l’impact que l’installation
 prévue aurait sur l’environnement si elle était réalisée. Si l’EIE est effectuée par une
 autorité fédérale, ces pièces comprennent les avis émis par les cantons dans le cadre
-de la procédure décisive.23
+de la procédure décisive.24
 
 3 Les cantons ont la possibilité de confier les tâches mentionnées aux al. 1 et 2 du
 
@@ -450,7 +454,7 @@ présent article à une autorité autre que l’autorité compétente.
 4 Dans le cas d’un projet pour lequel l’annexe prévoit que l’OFEV doit être consulté,
 
 l’autorité compétente veille à ce que l’enquête préliminaire, le cahier des charges, le
-rapport d’impact et l’évaluation du service spécialisé de la protection de l’environnement du canton soient communiqués à l’OFEV.24
+rapport d’impact et l’évaluation du service spécialisé de la protection de l’environnement du canton soient communiqués à l’OFEV.25
 Art. 15
 
 Consultation du rapport d’impact
@@ -465,10 +469,10 @@ l’enquête, l’avis d’enquête doit préciser que le rapport d’impact peu
 
 selon leur législation propre. L’autorité compétente de la Confédération fait savoir
 
-21
 22
 23
 24
+25
 
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
@@ -528,12 +532,12 @@ Eléments nécessaires à l’appréciation du projet
 
 L’autorité compétente apprécie la compatibilité du projet avec l’environnement en se
 fondant sur les éléments suivants:
-a.25 rapport d’impact;
-b.26 avis des autorités compétentes pour délivrer une autorisation au sens de
+a.26 rapport d’impact;
+b.27 avis des autorités compétentes pour délivrer une autorisation au sens de
 l’art. 21 ou pour accorder une subvention au sens de l’art. 22;
 
-25
 26
+27
 
 8
 
@@ -559,9 +563,9 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
 (RO 1995 4261).
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
-Art. 17a27
+Art. 17a28
 
 814.011
 
@@ -569,7 +573,7 @@ Elimination des divergences au cours de la procédure fédérale
 
 Si l’autorité fédérale compétente est en désaccord avec l’évaluation de l’OFEV dans le
 cadre de la procédure décisive, l’art. 62b de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration28 est applicable à l’élimination des divergences.
+du gouvernement et de l’administration29 est applicable à l’élimination des divergences.
 Art. 18
 
 Critères d’appréciation
@@ -599,15 +603,15 @@ d’une éventuelle consultation de l’OFEV ainsi que le texte de la décision 
 autant que cette dernière soit fondée sur les conclusions de l’EIE. Sont réservées les
 dispositions légales concernant l’obligation de garder le secret ainsi que le droit de
 consulter les pièces du dossier dont bénéficient ceux qui ont qualité pour recourir au
-sens des art. 55 et 55f LPE.29
+sens des art. 55 et 55f LPE.30
 
 2 Les pièces mentionnées à l’al. 1 peuvent être consultées pendant 30 jours, sauf dis-
 
 positions spéciales prévues dans la loi régissant la procédure décisive.
 
-27
 28
 29
+30
 
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4621).
@@ -633,33 +637,32 @@ pour la réalisation d’un projet
 
 rité compétente communique à l’autorité concernée toutes les pièces utiles, lui
 demande de se prononcer et transmet son avis au service spécialisé de la protection
-de l’environnement:30
-a.31 autorisation de défricher (base légale: loi du 4 oct. 1991 sur les forêts32);
+de l’environnement:31
+a.32 autorisation de défricher (base légale: loi du 4 oct. 1991 sur les forêts33);
 b.
 
 autorisation relative au débroussaillement des rives (base légale: LF du
-1er juillet 1966 sur la protection de la nature et du paysage33);
+1er juillet 1966 sur la protection de la nature et du paysage34);
 
-c.34 autorisation relative aux interventions techniques dans les cours d’eau (base
-légale: LF du 21 juin 1991 sur la pêche35);
-d.36 autorisations diverses relevant de la protection des eaux (base légale: LF du
-24 janv. 1991 sur la protection des eaux37);
+c.35 autorisation relative aux interventions techniques dans les cours d’eau (base
+légale: LF du 21 juin 1991 sur la pêche36);
+d.37 autorisations diverses relevant de la protection des eaux (base légale: LF du
+24 janv. 1991 sur la protection des eaux38);
 e.
 
 autorisations relatives à l’aménagement et à l’exploitation des décharges
-(base légale: LF du 7 oct. 1983 sur la protection de l’environnement38).
+(base légale: LF du 7 oct. 1983 sur la protection de l’environnement39).
 
 2 En ce qui concerne les projets soumis à l’EIE, les autorités compétentes pour déli-
 
 vrer une autorisation au sens de l’al. 1 ne prennent leur décision qu’une fois l’EIE
-achevée (art. 18).39
+achevée (art. 18).40
 3 Dès l’instant où l’autorité compétente pour délivrer une autorisation mentionnée à
 
 l’al. 1 a communiqué son avis à l’autorité cantonale compétente, elle doit s’y tenir,
 sauf si des éléments nouveaux viennent modifier les données sur lesquelles elle s’est
-fondée pour rendre son avis.40
+fondée pour rendre son avis.41
 
-30
 31
 32
 33
@@ -670,6 +673,7 @@ fondée pour rendre son avis.40
 38
 39
 40
+41
 
 10
 
@@ -691,9 +695,9 @@ Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995
 (RO 1995 4261).
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
-Art. 2241
+Art. 2242
 
 814.011
 
@@ -727,8 +731,8 @@ Art. 23
 
 Modification du droit en vigueur
 
-…42
-Art. 2443
+…43
+Art. 2444
 
 Disposition transitoire concernant la modification
 du 19 septembre 2008
@@ -740,10 +744,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1989.
 
-41
-
 42
+
 43
+44
 
 Nouvelle teneur selon le ch. I 12 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -758,7 +762,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 
 Protection de l’équilibre écologique
 
-Annexe44
+Annexe45
 (art. 1, 2, 5, 6, 10, 12, 12a, 12b, 13 et 14)
 
 Installations soumises à l’EIE et procédures décisives
@@ -785,7 +789,7 @@ Chambres d’approuver le tracé
 général et le type de route nationale
 à construire (art. 11 LF du
 8 mars 1960 sur les routes
-nationales45)
+nationales46)
 2e étape:
 le Conseil fédéral approuve le
 projet général (art. 20 LF du 8 mars
@@ -797,9 +801,9 @@ communication (art. 26, al. 1, LF
 du 8 mars 1960 sur les routes
 nationales)
 
-44
-
 45
+
+46
 
 12
 
@@ -818,7 +822,7 @@ RS 725.11
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 No
 
@@ -833,7 +837,7 @@ construites avec l’aide de la
 Confédération (art. 12 LF du
 22 mars 1985 concernant
 l’utilisation du produit des droits
-d’entrée sur les carburants46)
+d’entrée sur les carburants47)
 
 A déterminer par le droit cantonal
 
@@ -872,15 +876,15 @@ Procédure décisive
 
 Nouvelles lignes de chemin de fer
 (art. 4 LF du 20 mars 1998 sur les
-Chemins de fer fédéraux47 et art. 5
+Chemins de fer fédéraux48 et art. 5
 et 6 LF du 20 déc. 1957 sur les
-chemins de fer48)
+chemins de fer49)
 
 EIE par étapes
 
-46
 47
 48
+49
 
 1re étape:
 a. CFF
@@ -915,7 +919,7 @@ Procédure décisive
 
 2e étape:
 approbation des plans par l’autorité
-d’approbation49 (art. 18, al. 1, LF
+d’approbation50 (art. 18, al. 1, LF
 du 20 déc. 1957 sur les chemins de
 fer)
 12.2
@@ -960,7 +964,7 @@ de navigation
 Procédure d’approbation des plans
 par l’Office fédéral des transports
 (art. 8, al. 1, LF du 3 oct. 1975 sur
-la navigation intérieure50)
+la navigation intérieure51)
 
 13.2
 
@@ -978,9 +982,9 @@ d’amarrage dans les cours d’eau
 
 A déterminer par le droit cantonal
 
-49
-
 50
+
+51
 
 14
 
@@ -991,7 +995,7 @@ RS 747.201
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 No
 
@@ -1026,7 +1030,7 @@ Aéroports
 
 Procédure d’approbation des plans
 (art. 37, al. 1, LF du 21 déc. 1948
-sur l’aviation, LA51) et approbation
+sur l’aviation, LA52) et approbation
 du règlement d’exploitation
 (art. 36c, al. 1, et 36d, al. 1, LA)a
 
@@ -1055,7 +1059,7 @@ a
 
 b
 
-51
+52
 
 Lorsque la procédure d’approbation des plans est menée conjointement avec la procédure
 d’approbation du règlement d’exploitation ou lorsqu’une seule procédure est menée, il en
@@ -1095,7 +1099,7 @@ EIE par étapes
 1re étape:
 procédure d’autorisation générale
 (art. 12 ss loi du 21 mars 2003 sur
-l’énergie nucléaire52)
+l’énergie nucléaire53)
 2e étape:
 procédure d’autorisation de construire (art. 15 ss loi du 21 mars
 2003 sur l’énergie nucléaire)
@@ -1133,16 +1137,16 @@ supérieure à 3 MW
 
 EIE par étapes:
 1re étape:
-procédure d’octroi de la concession53 (art. 38 LF du 22 déc. 1916
+procédure d’octroi de la concession54 (art. 38 LF du 22 déc. 1916
 sur l’utilisation des forces
-hydrauliques, LFH54)
+hydrauliques, LFH55)
 2e étape:
-à déterminer par le droit cantonal55
+à déterminer par le droit cantonal56
 
-52
 53
 54
 55
+56
 
 16
 
@@ -1155,7 +1159,7 @@ Pour les installations sur les cours d’eau internationaux: procédure fédéra
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 No
 
@@ -1229,7 +1233,7 @@ LF du 4 oct. 1963 sur les
 installations de transport par
 conduites de combustibles ou
 carburants liquides ou gazeux
-(LITC)56 pour lesquelles une
+(LITC)57 pour lesquelles une
 approbation des plans est
 nécessaire
 
@@ -1245,10 +1249,10 @@ dimensionnés pour 220 kV ou plus
 Approbation des plans par l’autorité
 d’approbation (art. 16, al. 1, loi du
 24 juin 1902 sur les installations
-électriques57)
+électriques58)
 
-56
 57
+58
 
 RS 746.1
 RS 734.0
@@ -1336,7 +1340,7 @@ A déterminer par le droit cantonal
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 4
 
@@ -1453,7 +1457,7 @@ fédéral de la défense, de la
 protection de la population et des
 sports (art. 126, al. 1, LF du
 3 fév. 1995 sur l’armée et
-l’administration militaire58)
+l’administration militaire59)
 
 50.2
 
@@ -1511,7 +1515,7 @@ concession fédérale
 
 Approbation des plans
 (art. 3, al. 1, loi du 23 juin 2006 sur
-les installations à câbles59)
+les installations à câbles60)
 
 60.2
 
@@ -1522,8 +1526,8 @@ d’hiver
 
 A déterminer par le droit cantonal
 
-58
 59
+60
 
 20
 
@@ -1532,7 +1536,7 @@ RS 743.01
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 No
 
@@ -1748,7 +1752,7 @@ Lorsque le projet concerne un type d’installation marqué d’un astérisque *
 
 814.011
 
-Etude de l’impact sur l’environnement
+Etude de l’impact sur l’environnement. O
 
 8
 
@@ -1803,7 +1807,7 @@ Selon l’ordonnance sur la terminologie agricole, le coefficient de
 conversion en UGB des animaux
 consommant des fourrages
 grossiers est de 0,5 (O du 7 déc.
-1998 sur la terminologie agricole60).
+1998 sur la terminologie agricole61).
 
 A déterminer par le droit cantonal
 
@@ -1815,7 +1819,7 @@ supérieure à 7500 m2
 
 A déterminer par le droit cantonal
 
-60
+61
 
 RS 910.91
 
@@ -1844,7 +1848,7 @@ A déterminer par le droit cantonal
 
 80.7
 
-Installations fixes de radiocommunication61 (uniquement les
+Installations fixes de radiocommunication62 (uniquement les
 équipements de transmission)
 d’une puissance de 500 kW ou
 plus
@@ -1857,12 +1861,12 @@ Entreprises dans lesquelles doit
 être réalisée une activité impliquant des organismes génétiquement modifiés, pathogènes ou
 exotiques des classes 3 ou 4 au
 sens de l’ordonnance du 9 mai
-2012 sur l’utilisation confinée62
+2012 sur l’utilisation confinée63
 
 A déterminer par le droit cantonal
 
-61
 62
+63
 
 24
 
