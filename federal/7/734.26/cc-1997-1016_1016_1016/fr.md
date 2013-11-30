@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Ordonnance du 9 avril 1997 sur les matériels électriques à basse tension (OMBT)"
 short: "OMBT"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100701-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les matériels électriques à basse tension
 734.26
 
 (OMBT)
-du 9 avril 1997 (Etat le 1er juillet 2010)
+du 9 avril 1997 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 55, ch. 3, de la loi fédérale du 24 juin 1902 concernant les
@@ -61,19 +61,19 @@ RS 930.11
 3
 RS 946.51
 4
-Nouvelle teneur selon le ch. II 1 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
+produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 5
 RS 734.5
 6
-Nouvelle teneur selon le ch. II 4 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité
+Nouvelle teneur selon le ch. II 4 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité
 électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 
 1
 
 734.26
 
-Energie
+Installations électriques
 
 2 La mise en service de matériels à basse tension à des fins professionnelles dans
 
@@ -129,15 +129,15 @@ protection de la population et des sports11, les normes techniques propres à co
 
 2
 
-Abrogé par le ch. I 1 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
-dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
+Abrogé par le ch. I 1 de l’O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juil. 2010 (RO 2010 2749).
 JO no L 374 du 27.12.2006, p. 10, disponible sous http://eur-lex-europa.eu.
-Nouvelle teneur selon le ch. II 4 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité
+Nouvelle teneur selon le ch. II 4 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité
 électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
-Matériels électriques à basse tension
+Matériels électriques à basse tension. O
 
 734.26
 
@@ -199,18 +199,16 @@ exigences essentielles sont respectées.
 
 12
 
-Les normes sont disponibles auprès du Centre suisse d’information pour les règles
-techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54, Internet:
-www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de
-l’Association suisse des électriciens (ASE), Diffusion des normes et imprimés,
-Luppmenstrasse 1, 8320 Fehraltorf
-(tél.: 01 956 11 65/66, Internet: www.electrosuisse.ch).
+Les normes sont disponibles auprès de l’Association suisse de normalisation,
+Bürglistr. 29, 8400 Winterthour (www.snv.ch), sauf les normes électrotechniques, qui
+sont disponibles auprès de l’Association suisse des électriciens (ASE), Diffusion des
+normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf (www.electrosuisse.ch).
 
 3
 
 734.26
 
-Energie
+Installations électriques
 
 Art. 8
 
@@ -281,9 +279,9 @@ par analogie ou de directives techniques.
 
 International Electronical Commission.
 Comité de Normalisation ELECtrotechnique.
-Voir la note à l'art. 5 al. 4.
+Voir la note à l’art. 5 al. 4.
 
-Matériels électriques à basse tension
+Matériels électriques à basse tension. O
 
 Art. 10
 
@@ -327,6 +325,7 @@ satisfait aux exigences citées à l’art. 4 ou 9.
 2 La demande d’autorisation doit comporter:
 
 16
+
 17
 
 18
@@ -345,18 +344,19 @@ la preuve de sa compatibilité électromagnétique au sens des dispositions de
 l’ordonnance du 9 avril 199718 sur la compatibilité électromagnétique;
 
 Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
-d’approbation des plans des installations électriques (RO 2000 734).
+d’approbation des plans des installations électriques, en vigueur depuis le 1er mars 2000
+(RO 2000 734).
 Nouvelle expression selon l’art. 19 ch. 2 de l’O du 2 fév. 2000 sur la procédure
-d’approbation des plans des installations électriques (RO 2000 734). Il a été tenu compte
-de cette modification dans tout le présent texte.
+d’approbation des plans des installations électriques, en vigueur depuis le 1er mars 2000
+(RO 2000 734). Il a été tenu compte de cette mod. dans tout le texte.
 [RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
-Voir actuellement l'O du 18 nov. 2009 (RS 734.5).
+Voir actuellement l’O du 18 nov. 2009 (RS 734.5).
 
 5
 
 734.26
 
-Energie
+Installations électriques
 
 d.
 
@@ -424,7 +424,7 @@ l’organe de contrôle peut autoriser une autre forme d’apposition.
 
 RS 946.512
 
-Matériels électriques à basse tension
+Matériels électriques à basse tension. O
 
 Chapitre 3
 
@@ -477,16 +477,16 @@ déterminé, des renseignements sur les importations de matériels à basse tens
 
 20
 
-Nouvelle teneur selon le ch. I 1 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+Nouvelle teneur selon le ch. I 1 de l’O du 11 juin 2010 portant adaptation d’ordonnances
 sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
+1er juil. 2010 (RO 2010 2749).
 
 7
 
 734.26
 Art. 20
 
-Energie
+Installations électriques
 
 Compétences de l’organe de contrôle
 
@@ -536,32 +536,46 @@ nationale dans les limites de l’art. 22 LETC.
 
 8
 
-Nouvelle teneur selon le ch. I 1 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+Nouvelle teneur selon le ch. I 1 de l’O du 11 juin 2010 portant adaptation d’ordonnances
 sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-Nouvelle teneur selon le ch. I 1 de l'O du 11 juin 2010 portant adaptation d’ordonnances
+1er juil. 2010 (RO 2010 2749).
+Nouvelle teneur selon le ch. I 1 de l’O du 11 juin 2010 portant adaptation d’ordonnances
 sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-Abrogé par le ch. I 1 de l'O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
-dans le domaine de la sécurité des produits, avec effet au 1er juillet 2010 (RO 2010 2749).
+1er juil. 2010 (RO 2010 2749).
+Abrogé par le ch. I 1 de l’O du 11 juin 2010 portant adaptation d’ordonnances sectorielles
+dans le domaine de la sécurité des produits, avec effet au 1er juil. 2010 (RO 2010 2749).
 
-Matériels électriques à basse tension
+Matériels électriques à basse tension. O
 
 Chapitre 6
 
 Emoluments et dispositions pénales24
 
-Art. 22
+Art. 2225
 
 Emoluments
 
 734.26
 
-Pour les décisions prises au titre du contrôle des matériels à basse tension, l’organe
-de contrôle perçoit un émolument conformément aux dispositions du règlement
-applicable. Le présent article s’applique également à l’apposition facultative du
+1 Conformément
+
+aux dispositions du règlement des émoluments applicable, les
+organes de contrôle perçoivent un émolument et mettent les frais à la charge des
+personnes concernées pour:
+a.
+
+les contrôles quant il s’avère que le produit ne satisfait pas aux prescriptions;
+
+b.
+
+les décisions prises au titre du contrôle des matériels à basse tension.
+
+2 La
+
+présente réglementation s’applique également à l’apposition facultative du
 signe de sécurité.
-Art. 2325
+Art. 2326
+
 Art. 24
 
 Disposition pénale
@@ -573,7 +587,7 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 2526
+Art. 2527
 Art. 26
 
 Entrée en vigueur
@@ -583,9 +597,13 @@ La présente ordonnance entre en vigueur le 1er mai 1997.
 24
 25
 26
+27
 
-Nouvelle teneur selon le ch. I 3 de l’O du 2 fév. 2000 (RO 2000 762).
-Abrogé par le ch. I 3 de l’O du 2 fév. 2000 (RO 2000 762).
+Nouvelle teneur selon le ch. I 3 de l’O du 2 fév. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 762).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
+Abrogé par le ch. I 3 de l’O du 2 fév. 2000, avec effet au 1er mars 2000 (RO 2000 762).
 Abrogé par le ch. IV 23 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
@@ -593,20 +611,20 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 734.26
 
-Energie
+Installations électriques
 
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance du 7 décembre 199227 sur les matériels électriques
+1. L’ordonnance du 7 décembre 199228 sur les matériels électriques
 à basse tension est abrogée.
 2. à 5
-...28
+...29
 
-27
 28
+29
 
 10
 
 [RO 1992 2504]
-Les modifications peuvent être consultées au RO 1997 1016.
+Les mod. peuvent être consultées au RO 1997 1016.

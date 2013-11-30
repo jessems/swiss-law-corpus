@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Verordnung vom 9. April 1997 über elektrische Niederspannungserzeugnisse (NEV)"
 short: "NEV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100701-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+734.26
 Verordnung
 über elektrische Niederspannungserzeugnisse
-
-734.26
-
 (NEV)
-vom 9. April 1997 (Stand am 1. Juli 2010)
+vom 9. April 1997 (Stand am 1. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -50,7 +48,6 @@ Inverkehrbringen
 
 Überlassung von Niederspannungserzeugnissen zum Vertrieb oder Gebrauch in der
 Schweiz.
-
 AS 1997 1016
 1
 SR 734.0
@@ -70,7 +67,7 @@ Fassung gemäss Anhang 3 Ziff. II 4 der V vom 18. Nov. 2009 über die elektromag
 
 734.26
 
-Energie
+Elektrische Anlagen
 
 2 Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Niederspannungs-
 
@@ -109,8 +106,6 @@ Technische Normen
 Staatssekretariat für Wirtschaft (SECO)11 und, soweit Niederspannungserzeugnisse
 für den militärischen Einsatzbereich betroffen sind, mit den zuständigen Stellen des
 Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport12
-die technischen Normen, welche geeignet sind, die grundlegenden Anforderungen
-zu konkretisieren.
 
 7
 
@@ -132,10 +127,12 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
-Elektrische Niederspannungserzeugnisse
+Elektrische Niederspannungserzeugnisse. V
 
 734.26
 
+die technischen Normen, welche geeignet sind, die grundlegenden Anforderungen
+zu konkretisieren.
 2 Soweit möglich bezeichnet es international harmonisierte Normen.
 3 Das Bundesamt kann unabhängige schweizerische Normenorganisationen beauf-
 
@@ -188,21 +185,23 @@ hergestellt, so wird vermutet, dass die grundlegenden Anforderungen erfüllt sin
 
 kehrbringer nachweisen können, dass die grundlegenden Anforderungen auf andere
 Weise eingehalten werden.
-3 Der Inverkehrbringer muss technische Unterlagen zur Verfügung halten, welche es
-
-der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden Anforderungen zu überprüfen.
 
 13
 
-Die Listen der Titel der bezeichneten Normen und deren Texte können bei switec bezogen
-werden, http://www.snv.ch/.
+Die Listen der Titel der bezeichneten Normen und deren Texte können eingesehen oder
+bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
+Winterthur; www.snv.ch.
 
 3
 
 734.26
-Art. 8
 
-Energie
+Elektrische Anlagen
+
+3 Der Inverkehrbringer muss technische Unterlagen zur Verfügung halten, welche es
+
+der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden Anforderungen zu überprüfen.
+Art. 8
 
 Technische Unterlagen
 
@@ -256,9 +255,6 @@ der Technik entsprechen.
 
 sierten Normen von IEC14 und CENELEC15, und wo solche fehlen, schweizerische
 Normen16.
-3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
-
-Normen oder allfällige technische Weisungen zu berücksichtigen.
 
 14
 15
@@ -268,14 +264,17 @@ Normen oder allfällige technische Weisungen zu berücksichtigen.
 
 International Electrotechnical Commission.
 Comité Européen de Normalisation ELECtrotechnique.
-Die Normen können beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
+Die Normen können können eingesehen oder bezogen werden bei der Schweizerischen
+Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-Elektrische Niederspannungserzeugnisse
-
-Art. 10
+Elektrische Niederspannungserzeugnisse. V
 
 734.26
+
+3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
+
+Normen oder allfällige technische Weisungen zu berücksichtigen.
+Art. 10
 
 Einhaltung der anerkannten Regeln der Technik
 
@@ -308,7 +307,9 @@ Anforderungen von Artikel 4 beziehungsweise von Artikel 9 entspricht.
 2 Der Antrag auf Bewilligung muss enthalten:
 
 17
+
 18
+
 19
 
 a.
@@ -325,6 +326,21 @@ c.
 den Nachweis der elektromagnetischen Verträglichkeit nach den Bestimmungen der Verordnung vom 9. April 199719 über die elektromagnetische
 Verträglichkeit;
 
+Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
+Plangenehmigungsverfahren für elektrische Anlagen, in Kraft seit 1. März 2000
+(AS 2000 734).
+Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
+Plangenehmigungsverfahren für elektrische Anlagen, in Kraft seit 1. März 2000
+(AS 2000 734).
+[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 2. AS 2009 6243 Anhang 3
+Ziff. I]. Siehe heute: die V vom 18. Nov. 2009 (SR 734.5).
+
+5
+
+734.26
+
+Elektrische Anlagen
+
 d.
 
 den Prüfbericht oder die Konformitätsbescheinigung einer Stelle nach Artikel 13;
@@ -332,19 +348,6 @@ den Prüfbericht oder die Konformitätsbescheinigung einer Stelle nach Artikel 1
 e.
 
 auf Verlangen die technischen Unterlagen und ein Muster des Erzeugnisses.
-
-Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
-Plangenehmigungsverfahren für elektrische Anlagen (AS 2000 734).
-Fassung des Ausdrucks gemäss Art. 19 Ziff. 2 der V vom 2. Febr. 2000 über das
-Plangenehmigungsverfahren für elektrische Anlagen (AS 2000 734).
-[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 2. AS 2009 6243 Anhang 3
-Ziff. I]
-
-5
-
-734.26
-
-Energie
 
 Art. 13
 
@@ -405,7 +408,7 @@ Kontrollstelle eine andere Kennzeichnung bewilligen.
 
 SR 946.512
 
-Elektrische Niederspannungserzeugnisse
+Elektrische Niederspannungserzeugnisse. V
 
 734.26
 
@@ -459,7 +462,7 @@ Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010
 734.26
 Art. 20
 
-Energie
+Elektrische Anlagen
 
 Befugnisse der Kontrollstelle
 
@@ -521,19 +524,34 @@ Aufgehoben durch Ziff. I 1 der V vom 11. Juni 2010 zur Bereinigung des sektoriel
 Verordnungsrechts im Bereich Produktesicherheit, mit Wirkung seit 1. Juli 2010
 (AS 2010 2749).
 
-Elektrische Niederspannungserzeugnisse
+Elektrische Niederspannungserzeugnisse. V
 
 734.26
 
 6. Kapitel: Gebühren und Strafbestimmungen25
-Art. 22
+Art. 2226
 
 Gebühren
 
-Für Verfügungen im Zusammenhang mit der Kontrolle von Niederspannungserzeugnissen erhebt die Kontrollstelle eine Gebühr nach den Bestimmungen der für
-sie anwendbaren Gebührenordnung. Diese Regelung findet sinngemäss auch auf das
-freiwillige Sicherheitszeichen Anwendung.
-Art. 2326
+1 Die
+
+Kontrollstellen erheben eine Gebühr und auferlegen den Betroffenen die
+Kosten nach den Bestimmungen der für sie anwendbaren Gebührenordnung für:
+a.
+
+Kontrollen, wenn sich herausstellt, dass das Produkt nicht den Vorschriften
+entspricht;
+
+b.
+
+Verfügungen im Zusammenhang mit der Kontrolle von Niederspannungserzeugnissen.
+
+2 Diese
+
+Regelung findet sinngemäss auch auf das freiwillige Sicherheitszeichen
+Anwendung.
+Art. 2327
+
 Art. 24
 
 Strafbestimmung
@@ -542,7 +560,7 @@ Wer vorsätzlich oder fahrlässig das freiwillige Sicherheitszeichen ohne Bewill
 verwendet, wird nach Artikel 55 EleG bestraft.
 
 7. Kapitel: Schlussbestimmungen
-Art. 2527
+Art. 2528
 Art. 26
 
 Inkrafttreten
@@ -552,9 +570,14 @@ Die Verordnung tritt am 1. Mai 1997 in Kraft.
 25
 26
 27
+28
 
-Fassung gemäss Ziff. I 3 der V vom 2. Febr. 2000 (AS 2000 762).
-Aufgehoben durch Ziff. I 3 der V vom 2. Febr. 2000 (AS 2000 762).
+Fassung gemäss Ziff. I 3 der V vom 2. Febr. 2000, in Kraft seit 1. März 2000
+(AS 2000 762).
+Fassung gemäss Anhang Ziff. 2 der V vom 9. Okt. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3509).
+Aufgehoben durch Ziff. I 3 der V vom 2. Febr. 2000, mit Wirkung seit 1. März 2000
+(AS 2000 762).
 Aufgehoben durch Ziff. IV 23 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
@@ -562,18 +585,18 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 734.26
 
-Energie
+Elektrische Anlagen
 
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Verordnung vom 7. Dezember 199228 über elektrische
+1. Die Verordnung vom 7. Dezember 199229 über elektrische
 Niederspannungserzeugnisse wird aufgehoben.
 2.–5.
-…29
+…30
 
-28
 29
+30
 
 10
 
