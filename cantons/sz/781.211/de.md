@@ -3,41 +3,35 @@ jurisdiction: "SZ"
 number: "781.211"
 title: "Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/84323/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/84324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17071"
 format: "pdf"
 ---
 
 781.211
-Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession
-
-1
-
+Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession 1
 (Vom 22. April 1997)
 
 Der Regierungsrat,
-gestützt auf § 29 der Verordnung über die Organisation des Regierungsrates und
-2
-der kantonalen Verwaltung vom 27. November 1986 sowie in Ausführung von
-Art. 36 und Art. 53 Abs. 6 der Verordnung über die Personenbeförderungskon3
-4
-zession vom 25. November 1998,
+in Ausführung von Art. 36 der Verordnung über die Personenbeförderung vom
+4. November 2009 (VPB), 2
 
 beschliesst:
-§1
-
-5
+§13
 
 Zuständigkeit
 
-Das Baudepartement entscheidet über Bewilligungen gemäss Art. 6 Abs. 2 sowie Art. 32 bis 35 der Verordnung über die Personenbeförderungskonzession
-(VPK).
-§2
+1
+Das Baudepartement entscheidet über Bewilligungen gemäss Art. 7 und
+Art. 30 - 35 VPB.
+2
+Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder Schiffe obliegt der nach
+der Gesetzgebung zuständigen kantonalen Behörde.
+
+§24
 
 Gesuche
-
-1
 
 Bewilligungsgesuche sind dem Baudepartement spätestens drei Monate vor
 dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
@@ -54,34 +48,36 @@ während der die Fahrten ausgeführt werden;
 7. Zeitpunkt der vorgesehenen Betriebsaufnahme;
 8. gewünschte Bewilligungsdauer;
 9. Fahrplan und Tarif;
-10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge;
+10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge oder
+Schiffe;
 11. Angaben zur Art der Bewilligung;
 12. bei Änderungen zusätzlich deren Umschreibung;
 13. bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss Ziffer 1-10
 über den künftigen Inhaber oder die Inhaberin der Bewilligung.
 3
 Das Baudepartement kann weitere zweckdienliche Angaben verlangen.
+1
+
 §3
 
 Fahrbetrieb
 
 Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
-SRSR 31.1.2000
+SRSZ 1.2.2014
 
 1
 
 781.211
-§4
+§45
 
 Unterhalts- und Meldepflicht
 
-1
-
-Die verwendeten Fahrzeuge sind ständig in gutem Zustand zu halten.
-Fahrzeugwechsel und andere wesentliche Änderungen, die Angaben gemäss
-§ 2 betreffen, sind dem Baudepartement umgehend zu melden.
-
+Die verwendeten Fahrzeuge und Schiffe sind ständig in gutem Zustand zu
+halten.
 2
+Der Wechsel des Fahrzeuges oder Schiffes sowie andere wesentliche Änderungen, die Angaben gemäss § 2 betreffen, sind dem Baudepartement umgehend zu
+melden.
+1
 
 §5
 
@@ -94,69 +90,53 @@ Bewilligung schriftlich dem Baudepartement.
 Gebühren
 
 Es ist die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-6
-Schwyz anwendbar.
-§7
+Schwyz 6 anwendbar.
+§77
 
-7
+Übergangsbestimmungen zur Änderung vom 5. November 2013
 
-Übergangsbestimmungen
+Bestehende Bewilligungen bleiben in Kraft.
+Gesuche, die vor dem Inkrafttreten dieser Änderung eingereicht wurden, werden nach den Übergangsbestimmungen gemäss Art. 84 VPB behandelt.
 
 1
-
-Bestehende Bewilligungen bleiben in Kraft. Änderungen gemäss § 5 sind dem
-Baudepartement zu melden.
 2
-Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden,
-werden nach den Übergangsbestimmungen gemäss Art. 53 Abs. 6 VPK behandelt.
-3
-Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine
-kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach
-Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen
-weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
+
 §8
 
 Beschwerde
 
 Gegen Verfügungen des Baudepartementes kann nach der Bestimmungen der
-8
-Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 beim Regierungsrat Beschwerde geführt werden.
+Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 8 beim Regierungsrat Beschwerde geführt werden.
 §9
 
 Inkrafttreten
 
-1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-9
-Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft.
+Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft. 9
 1
 
-Abl 1997 645 und Änderung vom 14. Dezember 1999 (Abl 1999 1895)
-SRSZ 143.110.
+1
+
+Abl 1997 645 mit Änderungen vom 14. Dezember 1999 (Abl 1999 1895) und vom 5. Dezember 2013 (GS 23-86).
+2
+SR 745.11.
 3
-SR 744.11.
-4
-Ingress in der Fassung vom 14. Dezember 1999.
+
+Fassung vom 5. November 2013.
+Abs. 2 Ziff. 10 in der Fassung vom 5. November 2013.
 5
-Fassung vom 14. Dezember 1999.
+Fassung vom 5. November 2013.
 6
 SRSZ 173.111.
 7
-Abs. 2 in der Fassung vom 14. Dezember 1999.
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 5. November 2013.
 8
 SRSZ 234.110.
-2
-
-2
-
-781.211
 9
+2. Mai 1997; Änderungen vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895) und
+vom 5. November 2013 am 1. Dezember 2013 (Abl 2013 2600) in Kraft getreten.
+4
 
-2. Mai 1997; Änderung vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895).
-
-SRSR 31.1.2000
-
-3
+2
