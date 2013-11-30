@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20130701-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° luglio 2013)
+del 24 ottobre 2007 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -128,7 +128,7 @@ l’obbligo di collaborare ai sensi dell’articolo 90 LStr.
 Nuovo testo giusta il n. I 3 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -251,7 +251,7 @@ degli stranieri (art. 88 cpv. 1), al più tardi 14 giorni prima della scadenza d
 
 4
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -385,7 +385,7 @@ dalla guida responsabile del gruppo.
 
 RS 943.1
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -534,7 +534,7 @@ RS 142.203
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5855).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 Art. 21
 
@@ -670,7 +670,7 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 Nuovo testo giusta il n. I dell’O del 4 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6413).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -829,7 +829,7 @@ e.
 la durata della presenza in Svizzera;
 Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° feb. 2013 (RU 2012 7267).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 f.
 
@@ -980,7 +980,7 @@ RS 823.11
 Nuovo testo giusta il n. 2 dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale
 dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1135,7 +1135,7 @@ Introdotto dal n. 2 dell’all. all’O del 7 nov. 2012 sulla protezione extrapr
 testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 RS 312.2
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 Art. 38
 
@@ -1307,7 +1307,7 @@ f.
 i corrispondenti di giornali, di periodici, di agenzie di stampa e d’informazione, di radio e di televisione, con sede all’estero, se esercitano esclusivamente tale attività e sono accreditati presso il DFAE o presso l’Ufficio delle
 Nazioni Unite a Ginevra;
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1461,7 +1461,7 @@ ottenere un permesso di soggiorno di breve durata o un permesso di dimora se:
 Abrogato dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5959).
 RS 823.11
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1619,7 +1619,7 @@ caso di cambiamento di tale scopo è richiesto un nuovo permesso.
 Nuovo testo giusta il n. I dell’O del 4 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6413).
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1746,7 +1746,7 @@ b.
 ha raggiunto, nella lingua nazionale parlata nel luogo di residenza, almeno il
 livello di riferimento A2 del Quadro di Riferimento Europeo Comune per le
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1885,7 +1885,7 @@ Introdotto dal n. 2 dell’all. all’O del 7 nov. 2012 sulla protezione extrapr
 testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 RS 311.0
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
@@ -1980,18 +1980,24 @@ Carta di soggiorno non biometrica
 giorno non biometrica alle seguenti persone:
 a.
 
-ai cittadini degli Stati membri dell’Unione europea (UE) e dell’Associazione
-europea di libero scambio (AELS), nonché ai loro famigliari cittadini di uno
-Stato non membro dell’UE o dell’AELS che esercitano il loro diritto alla
-libera circolazione delle persone;
+ai cittadini degli Stati membri dell’AELS e ai cittadini degli Stati parte
+dell’Accordo del 21 giugno 199949 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone (ALC);
 
 b.
 
-le persone di cui all’articolo 71a capoverso 1.
+ai lavoratori distaccati da un’impresa con sede in uno Stato membro
+dell’AELS o in uno Stato parte dell’ALC che soggiornano in Svizzera per
+oltre 90 giorni lavorativi nell’arco di un anno civile;
+
+c.
+
+alle persone di cui all’articolo 71a capoverso 1.50
 
 2 La carta di legittimazione rilasciata dal DFAE alle persone che beneficiano di
 
-privilegi, immunità e facilitazioni secondo l’articolo 17 capoverso 1 OSOsp49 è una
+privilegi, immunità e facilitazioni secondo l’articolo 17 capoverso 1 OSOsp51 è una
 carta di soggiorno non biometrica.
 3 La carta di soggiorno non biometrica può essere rilasciata:
 
@@ -2007,40 +2013,67 @@ Art. 71c
 
 Carta di soggiorno biometrica
 
-Conformemente alle esigenze del Regolamento (CE) n. 1030/200250, la carta di
+Conformemente alle esigenze del Regolamento (CE) n. 1030/200252, la carta di
 soggiorno biometrica è dotata di un microchip in cui sono registrati l’immagine del
 volto, due impronte digitali e i dati del titolare iscritti nella zona a lettura ottica.
-Art. 71d
 
-Destinatari della carta di soggiorno biometrica
-
-1 Il cittadino di uno Stato non membro dell’UE o dell’AELS ottiene una carta di
-
-soggiorno biometrica purché non eserciti o non abbia esercitato in precedenza un
-diritto alla libera circolazione delle persone.
-2 Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino svizzero
-
-ottiene una carta di soggiorno biometrica recante la menzione «membro della famiglia».
 48
 49
 50
+51
+52
 
 28
 
 RS 192.121
+RS 0.142.112.681
+Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
 RS 192.121
 R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme
 per i permessi di soggiorno rilasciati a cittadini di paesi terzi, GU L 157 del 15.6.2002,
 pag. 1; da ultimo modificato dal R (CE) n. 380/2008, GU L 115 del 29.4.2008, pag. 1.
 
-Ammissione, soggiorno ed attività lucrativa
+Ammissione, soggiorno ed attività lucrativa. O
+
+Art. 71d 53
 
 142.201
 
-3 I cittadini di cui al capoverso 1 titolari di una carta non biometrica rilasciata dopo il
+Destinatari della carta di soggiorno biometrica
 
-12 dicembre 2008 secondo le disposizioni del Regolamento (CE) n. 1030/200251
-possono conservarla fino alla scadenza della sua durata di validità.
+1 Il cittadino di uno Stato non membro dell’UE o dell’AELS ottiene una carta di
+
+soggiorno biometrica purché non sia un lavoratore distaccato da un’impresa con
+sede in uno Stato membro dell’AELS o in uno Stato parte dell’ALC54 che soggiorna
+in Svizzera per oltre 90 giorni lavorativi nell’arco di un anno civile o una persona di
+cui all’articolo 71a capoverso 1.
+2 Il cittadino di uno Stato membro dell’UE che non è parte dell’ALC ottiene una
+
+carta di soggiorno biometrica recante la menzione «Stato membro UE (ALC non
+applicabile)».
+3 Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino svizzero
+
+ottiene una carta di soggiorno biometrica recante la menzione «membro della
+famiglia».
+4 Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino di uno Stato
+
+membro dell’UE o dell’AELS e che esercita il diritto alla libera circolazione ottiene
+una carta di soggiorno biometrica recante la menzione «membro di famiglia di un
+cittadino UE/AELS».
+5 Il
+
+cittadino di cui al capoverso 4 che ottiene un diritto di rimanere in virtù
+dell’allegato I articolo 4 ALC o dell’allegato K appendice 1 articolo 4 della Convenzione del 4 gennaio 196055 istitutiva dell’Associazione europea di libero scambio
+(AELS) riceve una carta di soggiorno biometrica recante la menzione «diritto personale di rimanere» oltre alla menzione «membro di famiglia di un cittadino
+UE/AELS». In caso di decesso del cittadino di uno Stato membro dell’UE o
+dell’AELS, riceve una carta di soggiorno biometrica recante la sola menzione
+«diritto personale di rimanere».
+6 Il cittadino di cui ai capoversi 1 e 4 titolare di una carta non biometrica rilasciata
+dopo il 12 dicembre 2008 secondo le disposizioni del Regolamento (CE)
+n. 1030/200256 o di un documento cartaceo può conservarlo fino alla scadenza della
+sua durata di validità.
+
 Art. 71e
 
 Registrazione della fotografia, delle impronte digitali e della firma
@@ -2052,6 +2085,26 @@ soggiorno.
 2 L’autorità competente per il rilascio della carta di soggiorno o le autorità designate
 
 dal Cantone scattano una fotografia digitale del richiedente.
+
+53
+54
+55
+56
+
+Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+RS 0.142.112.681
+RS 0.632.31
+R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme
+per i permessi di soggiorno rilasciati a cittadini di paesi terzi, nella versione conforme alla
+GU L 157 del 15.6.2002, pag. 1.
+
+29
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
+
 3 I Cantoni decidono se autorizzare il richiedente a fornire una fotografia digitale.
 
 L’autorità di rilascio verifica che la fotografia soddisfi i criteri di qualità richiesti.
@@ -2083,19 +2136,7 @@ stabilita inequivocabilmente in altro modo e se i dati necessari possono essere 
 3 L’autorità di rilascio può esigere che il richiedente si presenti personalmente in
 
 occasione del rinnovo della carta di soggiorno.
-
-51
-
-R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme
-per i permessi di soggiorno rilasciati a cittadini di paesi terzi, nella versione conforme alla
-GU L 157 del 15.6.2002, pag. 1.
-
-29
-
-142.201
 Art. 71g
-
-Cittadinanza. Domicilio. Dimora
 
 Attualizzazione della carta di soggiorno biometrica
 
@@ -2108,7 +2149,14 @@ Obbligo dei Cantoni
 
 I Cantoni riprendono la carta di soggiorno e la pertinente procedura di allestimento
 alle condizioni che la Confederazione ha convenuto con i terzi incaricati di confezionare la carta di soggiorno.
+
+30
+
+Ammissione, soggiorno ed attività lucrativa. O
+
 Art. 72
+
+142.201
 
 Presentazione e ritiro della carta di soggiorno
 
@@ -2151,9 +2199,6 @@ richiedono una lettura delle impronte digitali.
 3 L’UFM è autorizzato a comunicare i diritti di lettura per i dati del microchip ogget-
 
 to di particolare protezione (impronte digitali):
-
-30
-
 a.
 
 agli Stati con cui il Consiglio federale ha concluso un accordo ai sensi
@@ -2167,11 +2212,7 @@ c.
 
 alle imprese e agli esercenti di cui al capoverso 1.
 
-Ammissione, soggiorno ed attività lucrativa
-
-142.201
-
-Capitolo 5a:52
+Capitolo 5a:57
 Centro incaricato di confezionare la carta di soggiorno biometrica
 Art. 72b
 
@@ -2182,8 +2223,16 @@ Prova della buona reputazione
 di soggiorno biometrica, l’UFM può esigere, oltre al controllo di sicurezza delle
 persone, che le persone fisiche o giuridiche o i loro organi forniscano, conformemente all’articolo 41b LStr, segnatamente i documenti seguenti:
 a.
+57
 
 l’estratto del casellario giudiziale centrale;
+Introdotto dal n. I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+
+31
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
 
 b.
 
@@ -2228,9 +2277,6 @@ Obbligo di produzione e di controllo
 1 L’UFM può chiedere al centro di cui all’articolo 41b LStr e, se necessario, ai
 
 membri del gruppo d’imprese, di fornirgli segnatamente i documenti seguenti:
-
-52
-
 a.
 
 i conti annuali controllati;
@@ -2249,14 +2295,6 @@ d.
 il sistema di gestione della qualità certificato e adeguato per confezionare
 carte di soggiorno;
 
-Introdotto dal n. I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-
-31
-
-142.201
-
-Cittadinanza. Domicilio. Dimora
-
 e.
 
 il piano delle misure di sicurezza che illustra in particolare quelle volte a
@@ -2270,8 +2308,19 @@ conoscenze specifiche e le capacità nel settore delle carte di soggiorno.
 2 I conti annuali devono essere controllati ogni anno nell’ambito di una revisione
 
 ordinaria da un organo di revisione economicamente e giuridicamente indipendente.
-Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 200753
+Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 200758
 sull’abilitazione e la sorveglianza dei revisori possono esercitare la funzione di
+
+58
+
+32
+
+RS 221.302.3
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
+
 organo di revisione. Alle imprese con sede all’estero sono applicabili le esigenze
 estere corrispondenti.
 3 Il centro incaricato di confezionare la carta di soggiorno biometrica di cui all’arti-
@@ -2313,16 +2362,6 @@ competente autorità cantonale degli stranieri (art. 88 cpv. 1).
 cantonale degli stranieri trasmette la domanda, con il suo parere,
 all’UFM. Nel parere è indicato se le condizioni legali per il ricongiungimento familiare sono date.
 
-53
-
-32
-
-RS 221.302.3
-
-Ammissione, soggiorno ed attività lucrativa
-
-142.201
-
 3 Se le condizioni temporali per il ricongiungimento familiare di cui all’articolo 85
 
 capoverso 7 LStr sono adempite, la domanda d’inclusione nell’ammissione provvisoria va presentata entro cinque anni. La domanda per il ricongiungimento dei figli
@@ -2332,8 +2371,15 @@ decorre da detto momento.
 
 fatti valere gravi motivi familiari. Se necessario, i figli con più di 14 anni sono
 sentiti in merito al ricongiungimento. Di regola, l’audizione avviene presso la rappresentanza svizzera nel luogo di residenza.
+
+33
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
+
 5 Nel decidere se accordare il ricongiungimento familiare occorre considerare la
-situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 199954 relativa a questioni procedurali.
+situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 199959 relativa a questioni procedurali.
 6 Le disposizioni dei capoversi 1–5 sono applicabili per analogia all’unione dome-
 
 stica registrata di coppie omosessuali.
@@ -2372,23 +2418,18 @@ gravi motivi personali rendono necessario un ulteriore soggiorno in Svizzera.
 2 Sussistono gravi motivi personali secondo il capoverso 1 lettera b segnatamente se
 
 il coniuge è stato vittima di violenza nel matrimonio, se il matrimonio contratto non
-
-54
-
-RS 142.311
-
-33
-
-142.201
-
-Cittadinanza. Domicilio. Dimora
-
 è espressione della libera volontà di uno degli sposi o se il reinserimento sociale nel
-Paese d’origine appare fortemente compromesso.55
+Paese d’origine appare fortemente compromesso.60
 3 Il termine per il rilascio del permesso di domicilio è retto dall’articolo 34 LStr.
 4 L’integrazione è avvenuta con successo ai sensi del capoverso 1 lettera a nonché
 
 dell’articolo 50 capoverso 1 lettera a LStr segnatamente se lo straniero:
+
+59
+60
+
+34
+
 a.
 
 rispetta i principi dello Stato di diritto e i valori della Costituzione federale;
@@ -2396,6 +2437,14 @@ rispetta i principi dello Stato di diritto e i valori della Costituzione federal
 b.
 
 manifesta la volontà di partecipare alla vita economica e di imparare la lingua nazionale parlata nel luogo di residenza.
+
+RS 142.311
+Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1041).
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
 
 5 Se è fatta valere l’esistenza di violenza nel matrimonio secondo il capoverso 1
 
@@ -2417,7 +2466,7 @@ le denunce penali;
 
 d.
 
-i provvedimenti ai sensi dell’articolo 28b del Codice civile56; o
+i provvedimenti ai sensi dell’articolo 28b del Codice civile61; o
 
 e.
 
@@ -2426,10 +2475,10 @@ le corrispondenti condanne penali.
 6bis Nell’esame dei gravi motivi personali secondo il capoverso 1 lettera b e secondo
 
 l’articolo 50 capoverso 1 lettera b LStr è tenuto conto delle indicazioni e delle
-informazioni di servizi specializzati.57
+informazioni di servizi specializzati.62
 7 Le disposizioni dei capoversi 1–6bis sono applicabili per analogia all’unione dome-
 
-stica registrata di coppie omosessuali.58
+stica registrata di coppie omosessuali.63
 
 Capitolo 7: Fine del soggiorno
 Art. 78
@@ -2441,30 +2490,10 @@ Aiuto al ritorno e alla reintegrazione
 
 volontarie e obbligatorie verso il Paese d’origine o di provenienza o verso uno Stato
 terzo.
-2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199959 sono applicabili
+2 Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 199964 sono applicabili
 per analogia.
 
-55
-56
-57
-58
-59
-
-34
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1041).
-RS 210
-Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5855).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5855).
-RS 142.312
-
-Ammissione, soggiorno ed attività lucrativa
-
 Art. 79
-
-142.201
 
 Decadenza dei permessi
 (art. 61 LStr)
@@ -2481,6 +2510,22 @@ Violazione della sicurezza e dell’ordine pubblici
 (art. 62 lett. c e 63 lett. b LStr)
 
 1 Vi è violazione della sicurezza e dell’ordine pubblici:
+61
+62
+63
+64
+
+RS 210
+Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5855).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5855).
+RS 142.312
+
+35
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
 
 a.
 
@@ -2516,6 +2561,7 @@ Obbligo di comunicare
 (art. 97 cpv. 3 LStr)
 
 1 Le autorità di polizia, quelle giudiziarie e quelle preposte alle indagini penali
+
 comunicano spontaneamente alle autorità cantonali degli stranieri (art. 88 cpv. 1)
 l’avvio e la sospensione di inchieste penali, la carcerazione o la liberazione e le
 sentenze di diritto civile e penale, sempreché riguardino uno straniero. Comunicano
@@ -2527,12 +2573,6 @@ matrimoni, i dinieghi a contrarre matrimonio, le dichiarazioni di nullità, le s
 3 In concomitanza con una comunicazione secondo il capoverso 2, le autorità coin-
 
 volte rendono noti alle autorità cantonali competenti in materia di migrazione fatti
-35
-
-142.201
-
-Cittadinanza. Domicilio. Dimora
-
 che possono indicare un matrimonio abusivo allo scopo di eludere le prescrizioni
 d’ammissione secondo l’articolo 51 LStr. Tale obbligo di comunicare si applica
 anche alle rappresentanze svizzere all’estero.
@@ -2543,7 +2583,14 @@ stica registrata di coppie omosessuali.
 
 cano spontaneamente alle autorità cantonali competenti in materia di migrazione il
 ritiro di tali prestazioni da parte di stranieri. Una tale comunicazione non ha luogo se
-lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).60
+
+36
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
+
+lo straniero in questione è titolare del permesso di domicilio e se soggiorna in Svizzera da oltre 15 anni (art. 63 cpv. 2 LStr).65
 
 Capitolo 9:
 Decisione preliminare delle autorità cantonali preposte al mercato
@@ -2583,30 +2630,38 @@ la durata di un’attività lucrativa temporanea in Svizzera.
 4 D’intesa con l’UFM, invece di decisioni nel singolo caso secondo il capoverso 1
 
 lettera c e il capoverso 2 può essere concessa un’approvazione generale per determinate categorie di stranieri e di domande.
-
-60
-
-36
-
-Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6273).
-
-Ammissione, soggiorno ed attività lucrativa
-
-Art. 83a61
-
-142.201
+Art. 83a66
 
 Riconoscimento delle decisioni di allontanamento estere
 
 1 Le autorità cantonali degli stranieri impongono senza formalità, in base alla diretti-
 
-va 2001/40/CE62, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
-stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen63 perché non adempievano le condizioni
-d’entrata secondo l’articolo 5 paragrafo 1 del Codice frontiere Schengen64.
+va 2001/40/CE67, la partenza dalla Svizzera, e se necessario il rinvio coatto, agli
+stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di asso-
+
+65
+66
+67
+
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6273).
+Introdotto dal n. I 3 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Direttiva 2001/40/CE del Consiglio, del 28 mag. 2001, relativa al riconoscimento
+reciproco delle Dec. di allontanamento dei cittadini di paesi terzi (GU L 149 del 2.6.2001,
+pag. 34).
+
+37
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
+
+ciazione alla normativa di Schengen68 perché non adempievano le condizioni
+d’entrata secondo l’articolo 5 paragrafo 1 del Codice frontiere Schengen69.
 2 La compensazione delle spese d’esecuzione risultanti da detta procedura è retta
 
-dall’articolo 7 della direttiva 2001/40/CE e dalla decisione 2004/191/CE65. L’UFM è
+dall’articolo 7 della direttiva 2001/40/CE e dalla decisione 2004/191/CE70. L’UFM è
 l’organo di contatto ai sensi di detta decisione
 Art. 84
 
@@ -2647,34 +2702,6 @@ permesso di dimora (art. 33 LStr) con attività lucrativa, la decisione prelimin
 delle autorità cantonali preposte al mercato del lavoro (art. 83) va sottoposta
 all’UFM per approvazione. Fanno eccezione le decisioni preliminari sui permessi
 secondo l’articolo 19 capoverso 4 nonché su quelli per gli artisti di cabaret (art. 34).
-61
-62
-
-63
-64
-
-65
-
-Introdotto dal n. I 3 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Direttiva 2001/40/CE del Consiglio, del 28 mag. 2001, relativa al riconoscimento
-reciproco delle Dec. di allontanamento dei cittadini di paesi terzi (GU L 149 del 2.6.2001,
-pag. 34).
-Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
-R (CE) n. 562/2006 del Parlamento europeo e del Consiglio, del 15 mar. 2006,
-che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere
-da parte delle persone (Codice frontiere Schengen) (GU L 105 del 13.04.2006, pag. 1).
-Dec. 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità
-pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della
-direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle Dec. di
-allontanamento dei cittadini di paesi terzi (GU L 60 del 27.2.2004, pag. 55).
-
-37
-
-142.201
-
-Cittadinanza. Domicilio. Dimora
-
 3 L’autorità cantonale degli stranieri (art. 88 cpv. 1) può inoltre sottoporre all’UFM
 
 per approvazione una decisione cantonale sull’esame delle condizioni secondo il
@@ -2685,6 +2712,26 @@ Procedura d’approvazione
 
 1 L’UFM può negare l’approvazione o vincolarla a condizioni.
 2 Nega l’approvazione:
+
+68
+69
+
+70
+
+38
+
+Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
+R (CE) n. 562/2006 del Parlamento europeo e del Consiglio, del 15 mar. 2006,
+che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere
+da parte delle persone (Codice frontiere Schengen) (GU L 105 del 13.04.2006, pag. 1).
+Dec. 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità
+pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della
+direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle Dec. di
+allontanamento dei cittadini di paesi terzi (GU L 60 del 27.2.2004, pag. 55).
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
 
 a.
 
@@ -2726,11 +2773,6 @@ Rilevamento di dati per stabilire l’identità
 tenti possono, nel contesto dell’esame delle condizioni d’entrata in Svizzera o di una
 procedura nell’ambito del diritto in materia di stranieri, rilevare i seguenti dati
 biometrici:
-
-66
-
-38
-
 a.
 
 impronte digitali;
@@ -2742,26 +2784,34 @@ fotografie;
 c.
 
 profili del DNA secondo l’articolo 33 della legge federale dell’8 ottobre
-200466 sugli esami genetici sull’essere umano.
-RS 810.12
-
-Ammissione, soggiorno ed attività lucrativa
-
-142.201
+200471 sugli esami genetici sull’essere umano.
 
 2 La trasmissione e la registrazione delle impronte digitali, nonché il trattamento dei
 
 dati personali corrispondenti sono effettuati secondo gli articoli 4 lettere b, e ed f,
 8 lettera e, 12, 13 capoverso 1 e 17 capoverso 2 dell’ordinanza del 21 novembre
-200167 sul trattamento dei dati segnaletici.
+200172 sul trattamento dei dati segnaletici.
+
+71
+72
+
+RS 810.12
+RS 361.3. Ora: O sul trattamento dei dati segnaletici di natura biometrica.
+
+39
+
+142.201
+
+Cittadinanza. Domicilio. Dimora
+
 3 Il trattamento, la comunicazione e la registrazione dei dati nonché la loro sicurezza
 
-sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 200668 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
+sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 200673 concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in
 particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
 4 Le due impronte digitali e l’immagine del volto sono utilizzate per rilasciare una
 
-carta di soggiorno conformemente al Regolamento (CE) n. 103/200269. L’accesso a
-tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).70
+carta di soggiorno conformemente al Regolamento (CE) n. 103/200274. L’accesso a
+tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).75
 
 Capitolo 11: Competenze, comunicazioni e termini
 Art. 88
@@ -2780,18 +2830,19 @@ Art. 89
 Istruzioni dell’UFM
 
 L’UFM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
-Art. 89a71
+Art. 89a76
 
 Comunicazione di dati personali a uno Stato non vincolato da
 nessuno degli Accordi di associazione alla normativa di Schengen
 
 È data una protezione adeguata dello straniero in questione ai sensi dell’articolo 102c capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
 
-67
-68
-69
-70
-71
+73
+74
+75
+76
+
+40
 
 a.
 
@@ -2810,18 +2861,6 @@ d.
 
 le autorità autorizzate a trattare i dati sono chiaramente designate;
 
-RS 361.3. Ora: O sul trattamento dei dati segnaletici di natura biometrica.
-RS 142.513
-Cfr. la nota a piè di pagina relativa all’art. 71c.
-Introdotto dal n. I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
-
-39
-
-142.201
-
-Cittadinanza. Domicilio. Dimora
-
 e.
 
 la trasmissione dei dati ad altri Stati che non garantiscono un adeguato livello di protezione è vietata;
@@ -2829,6 +2868,15 @@ la trasmissione dei dati ad altri Stati che non garantiscono un adeguato livello
 f.
 
 la conservazione e la cancellazione dei dati sono chiaramente disciplinate;
+
+RS 142.513
+Cfr. la nota a piè di pagina relativa all’art. 71c.
+Introdotto dal n. I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
 
 g.
 
@@ -2858,7 +2906,7 @@ Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
 
-Capitolo 11a:72 Disposizioni penali
+Capitolo 11a:77 Disposizioni penali
 (art. 120 cpv. 2 LStr)
 
 Art. 90a
@@ -2872,25 +2920,23 @@ Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
 
-72
-73
-74
-75
-
-40
+77
+78
+79
+80
 
 1.
 
-l’ordinanza d’esecuzione del 1° marzo 194973 della legge federale concernente la dimora e il domicilio degli stranieri;
+l’ordinanza d’esecuzione del 1° marzo 194978 della legge federale concernente la dimora e il domicilio degli stranieri;
 
 2.
 
-l’ordinanza del 20 aprile 198374 concernente la procedura di approvazione
+l’ordinanza del 20 aprile 198379 concernente la procedura di approvazione
 nel diritto in materia di stranieri;
 
 3.
 
-l’ordinanza del 20 gennaio 197175 concernente la notificazione degli stranieri partenti;
+l’ordinanza del 20 gennaio 197180 concernente la notificazione degli stranieri partenti;
 
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
 [RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
@@ -2899,29 +2945,33 @@ n. 2, 1989 2234 art. 57 cpv. 2, 1996 2243 n. I 31, 2006 965 all. n. 2 4705 n. II
 all. 3 n.1]
 [RU 1971 69, 1996 2243 n. I 33]
 
-Ammissione, soggiorno ed attività lucrativa
+41
 
 142.201
 
+Cittadinanza. Domicilio. Dimora
+
 4.
 
-l’ordinanza del 19 gennaio 196576 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+l’ordinanza del 19 gennaio 196581 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
 
 5.
 
-l’ordinanza del 6 ottobre 198677 che limita l’effettivo degli stranieri.
+l’ordinanza del 6 ottobre 198682 che limita l’effettivo degli stranieri.
 
-Art. 91a78
+Art. 91a83
 Art. 92
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-76
-77
+81
+82
 
-78
+83
+
+42
 
 [RU 1965 62, 1996 2243 n. I 34, 2002 1741 art. 35 n. 1]
 [RU 1986 1791, 1987 518 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
@@ -2931,13 +2981,11 @@ n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
 Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dal n. I dell’O del
 4 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6413).
 
-41
-
 142.201
 
-Cittadinanza. Domicilio. Dimora
+Ammissione, soggiorno ed attività lucrativa. O
 
-Allegato 179
+Allegato 184
 (art. 19 e 19a)
 
 Contingenti dei permessi di soggiorno di breve durata
@@ -3007,7 +3055,7 @@ Giura
 Contingente a disposizione della Confederazione: 2500
 
 2. I contingenti sono validi dal 1° gennaio 2013 al 31 dicembre 2013.
-3. I contingenti liberati in virtù della modifica del 23 novembre 201180 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 23 novembre 201185 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
 all’articolo 19a sono stabiliti complessivamente a 3000:
@@ -3033,20 +3081,20 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-79
-80
-
-42
+84
+85
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6943).
 RU 2011 5855
 
+43
+
 142.201
 
-Ammissione, soggiorno ed attività lucrativa
+Cittadinanza. Domicilio. Dimora
 
-Allegato 281
+Allegato 286
 (art. 20 e 20a)
 
 Contingenti dei permessi di dimora
@@ -3116,7 +3164,7 @@ Giura
 Contingente a disposizione della Confederazione: 1750
 
 2. I contingenti sono validi dal 1° gennaio 2013 al 31 dicembre 2013.
-3. I contingenti liberati in virtù della modifica del 23 novembre 201182 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 23 novembre 201187 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20a sono
 stabiliti complessivamente a 500:
@@ -3142,62 +3190,59 @@ trimestralmente.
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
-81
-82
+86
+87
+
+44
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6943).
 RU 2011 5855
 
-43
+Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
-
-Cittadinanza. Domicilio. Dimora
-
-Allegato 383
+Allegato 388
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Schengen
 Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
 seguenti:
 
-83
-84
-85
-86
-87
 88
-
-44
+89
+90
+91
+92
+93
 
 a.
 
-Accordo del 26 ottobre 200484 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200489 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200485 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200490 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200486 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200491 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200587 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200592 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200888 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
+Protocollo del 28 febbraio 200893 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
 sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
 l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
 e allo sviluppo dell’acquis di Schengen.
@@ -3208,3 +3253,11 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
+
+45
+
+142.201
+
+46
+
+Cittadinanza. Domicilio. Dimora
