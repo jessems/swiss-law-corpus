@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/89532/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/89534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,16 +13,17 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. April 2012)
+(vom 8. Juli 2003 1 ; Stand am 1. Dezember 2013)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
 Ausrichtung von Ausbildungsbeiträgen (Stipendienverordnung) 2 ,
 beschliesst:
-1. Kapitel:
+1. Kapitel 3 :
 
-BEITRAGSBERECHTIGTE AUSBILDUNGEN
+BEITRAGSVORAUSSETZUNGEN
 
+1. Abschnitt 4 : Beitragsberechtigte Ausbildungen
 Artikel 1
 
 Mindestdauer
@@ -37,26 +38,32 @@ Die Ausbildungen auf der Sekundarstufe II schliessen an die obligatorische
 Volksschule an. Zur Sekundarstufe II zählen insbesondere folgende Ausbildungen:
 a) Berufsvorbereitungsschulen wie das 10. Schuljahr oder das Berufseinführungsjahr;
 b) Berufslehren, Berufsfachschulen, berufspraktische Bildungen und eidgenössische Berufsmaturitätsschulen nach dem Bundesgesetz über die
-Berufsbildung 3 ;
+Berufsbildung 5 ;
 c) Handelsmittelschulen, Fachmittelschulen und Gymnasien.
+___________
+1
+
+AB vom 8. August 2003
+RB 10.2201
+Fassung gemäss RRB vom 19. November 2013, in Kraft gesetzt auf den 1. Dezember
+2013 (AB vom 6. Dezember 2013).
+4
+Eingefügt durch RRB vom 19. November 2013, in Kraft gesetzt auf den 1. Dezember
+2013 (AB vom 6. Dezember 2013).
+5
+SR 412.10
+2
+3
+
+1
+
+10.2205
 Artikel 3
 
 Ausbildungen auf der Tertiärstufe
 
 Die Ausbildungen auf der Tertiärstufe schliessen an die Ausbildungsgänge
 der Sekundarstufe II an und führen in der Regel zu einem anerkannten Abschluss (Diplom). Zur Tertiärstufe zählen insbesondere:
-___________
-1
-2
-3
-
-AB vom 8. August 2003
-RB 10.2201
-SR 412.10
-
-1
-
-10.2205
 a) eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen;
 b) höhere Fachschulen;
 c) Fachhochschulen;
@@ -90,6 +97,18 @@ Schulgeldbeiträge
 
 Unabhängig vom finanziellen Bedarf kann die Stipendienkommission Beiträge in Form von Stipendien an Schulgelder ausrichten, wenn der Kanton
 Uri im fraglichen Bereich keine Schulgeldvereinbarung abgeschlossen hat.
+
+2
+
+10.2205
+2. Abschnitt 6 : Stipendienrechtlicher Wohnsitz
+Artikel 6a
+
+Stipendienrechtlicher Wohnsitz im Sonderfall
+
+Die Stipendienkommission kann ausnahmsweise einer Person einen stipendienrechtlichen Wohnsitz anerkennen, wenn die gesuchstellende Person:
+a) einen abgeleiteten stipendienrechtlichen Wohnsitz im Kanton Uri verloren hat, ohne gleichzeitig in der Schweiz einen neuen stipendienrechtlichen Wohnsitz zu begründen; und
+b) seit mindestens zehn Jahren im Kanton Uri wohnt.
 2. Kapitel:
 
 BERECHNUNG DES FINANZIELLEN BEDARFS
@@ -101,10 +120,6 @@ Datengrundlage
 Datengrundlage für die Berechnung des finanziellen Bedarfs bildet in der
 Regel die letzte rechtskräftige Steuereinschätzung. Ist diese älter als zwei
 Jahre, kann auch auf provisorische Steuerdaten abgestellt werden.
-
-2
-
-10.2205
 Artikel 8
 
 Grundsatz
@@ -117,7 +132,7 @@ Fremdleistung.
 Familie wird zusammengerechnet. Vorbehalten bleibt Artikel 14.
 3 Die Höhe des Ausbildungsbeitrages entspricht dem finanziellen Bedarf. Er
 wird auf 100 Franken auf- oder abgerundet. Vorbehalten bleibt Artikel 15.
-Artikel 9 4
+Artikel 9 7
 
 Anerkannte Ausbildungskosten
 
@@ -130,6 +145,18 @@ a) Schulgeld und Prüfungsgebühren: tatsächliche Kosten, höchstens aber
 b) Schulmaterial, Laborgebühren und Exkursionen: 1 000 Franken;
 c) Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der 2. Klasse.
 2 Für die übrigen Ausbildungen gelten folgende Beträge als anerkannt:
+___________
+6
+
+Eingefügt durch RRB vom 19. November 2013, in Kraft gesetzt auf den 1. Dezember
+2013 (AB vom 6. Dezember 2013).
+7
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+
+3
+
+10.2205
 a) Schulgeld und Prüfungsgebühren: tatsächliche Kosten, höchstens aber
 10 000 Franken;
 b) Schulmaterial, Laborgebühren und Exkursionen: 2 000 Franken;
@@ -137,7 +164,7 @@ c) Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchsten
 die Bildungsinstitution nicht oder nur erschwert mit öffentlichen Verkehrsmitteln erreicht werden, wird ein Zuschlag von 65 Prozent, höchstens aber ein Betrag von 3 500 Franken anerkannt.
 3 Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr. Für Teilzeitausbildungen und für Ausbildungen, die weniger als ein Jahr dauern, sind
 sie entsprechend zu kürzen.
-Artikel 9a 5
+Artikel 9a 8
 
 Anerkannte Lebenshaltungskosten
 a) ausbildungsbedingte Lebenshaltungskosten
@@ -146,26 +173,14 @@ a) ausbildungsbedingte Lebenshaltungskosten
 
 Ausbildung Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses an, gelten folgende Beträge als anerkannt:
 a) nur Mittagessen auswärts: 3 000 Franken;
-___________
-4
-
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-5
-Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-
-3
-
-10.2205
 b) Kost und Logis auswärts: für Ausbildungen auf der Sekundarstufe II 8
 500 Franken, für die übrigen Ausbildungen oder im Jahr, nachdem die
-gesuchstellende Person das 19. Altersjahr erfüllt hat, 11 000 Franken; 6
+gesuchstellende Person das 19. Altersjahr erfüllt hat, 11 000 Franken; 9
 c) Aufenthalt in einem Internat: tatsächliche Kosten, höchstens aber die
 Beträge nach Buchstabe b.
 2 Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr. Für Teilzeitausbildungen und für Ausbildungen, die weniger als ein Jahr dauern, sind
 sie entsprechend zu kürzen.
-Artikel 9b 7
+Artikel 9b 10
 
 b) allgemeine Lebenshaltungskosten
 
@@ -173,56 +188,52 @@ b) allgemeine Lebenshaltungskosten
 
 als anerkannt:
 a) Krankenkassenprämie: Richtprämie für die Krankenpflege Grundversicherung nach Artikel 9 des Reglements über die Prämienverbilligung für
-die Krankenpflege-Grundversicherung 8 , abzüglich der an den Familienhaushalt ausbezahlten Prämienverbilligung;
+die Krankenpflege-Grundversicherung 11 , abzüglich der an den Familienhaushalt ausbezahlten Prämienverbilligung;
 b) übrige Kosten wie Kleider, Wäsche und Taschengeld: bis 18 Jahre
 0 Franken, ab 18 Jahren 2 500 Franken;
-c) bei gesuchstellenden Personen, die bereits eine Erstausbildung abgeschlossen haben und berufsbegleitend eine zweite Ausbildung absolvieren: zusätzlich 7 000 Franken. 9
+___________
+8
+
+Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+9
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+10
+Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+11
+RB 20.2213
+
+4
+
+10.2205
+c) bei gesuchstellenden Personen, die bereits eine Erstausbildung abgeschlossen haben und berufsbegleitend eine zweite Ausbildung absolvieren: zusätzlich 7 000 Franken. 12
 2 Ist der gesuchstellenden Person das Wohnen bei den Eltern aus Gründen
 wie Alter oder persönliche Verhältnisse nicht zumutbar, werden die allgemeinen Lebenshaltungskosten mit folgenden Beträgen berücksichtigt:
 a) alleinstehende Personen: 25 000 Franken, abzüglich der Betrag der
 ausbezahlten Prämienverbilligung;
 b) verheiratete Personen oder Personen in eingetragener Partnerschaft:
-36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 10
+36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 13
 c) für jedes minderjährige oder in Ausbildung stehende Kind, für dessen
 Unterhalt die gesuchstellende Person zu sorgen hat: 6 000 Franken.
-
-___________
-6
-
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
-7
-Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-8
-RB 20.2213
-9
-Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2011).
-10
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-4
-
-10.2205
 Artikel 10
 
 Zumutbare Eigenleistung
 
-1 Die zumutbare Eigenleistung setzt sich zusammen aus: 11
+1 Die zumutbare Eigenleistung setzt sich zusammen aus: 14
 
 a) dem Betrag nach Artikel 12 Absatz 1 Buchstabe a;
 b) dem Reinvermögen nach Artikel 53 des Gesetzes über die direkten
 Steuern im Kanton Uri abzüglich 20 000 Franken und abzüglich 10 000
 Franken für jedes minderjährige oder in Ausbildung stehende Kind, für
 dessen Unterhalt die gesuchstellende Person zu sorgen hat, geteilt
-durch die mutmassliche Ausbildungsdauer in Jahren. 12
+durch die mutmassliche Ausbildungsdauer in Jahren. 15
 2 Das minimale anrechenbare Einkommen (obligatorischer Ferienverdienst)
 beträgt für Vollzeitausbildungen auf der Sekundarstufe II 1 000 Franken und
 für Vollzeitausbildungen auf der Tertiärstufe 3 000 Franken.
 3 Bei Lernenden wird beim Lohn ein Freibetrag von 3 000 Franken in Abzug
-gebracht. 13
+gebracht. 16
 Artikel 11
 
 Zumutbare Fremdleistung
@@ -233,7 +244,28 @@ beitrages.
 2 Der mögliche Elternbeitrag errechnet sich aus der Differenz zwischen dem
 
 anrechenbaren Einkommen und den stipendienrechtlichen Abzügen.
-Artikel 12 14
+___________
+12
+
+Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2011).
+13
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+14
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+15
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+16
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+
+5
+
+10.2205
+Artikel 12 17
 
 Anrechenbares Einkommen und
 anrechenbares Vermögen
@@ -248,45 +280,48 @@ b) zuzüglich 6 Prozent des anrechenbaren Vermögens.
 2 Als anrechenbares Vermögen gilt das Reinvermögen nach Artikel 53 des
 Gesetzes über die direkten Steuern im Kanton Uri abzüglich eines Betrages
 von 50 000 Franken.
-
-___________
-11
-
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-12
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
-13
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
-14
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
-
-5
-
-10.2205
-Artikel 13 15
+Artikel 13 18
 
 Stipendienrechtliche Abzüge
 
 1 Die stipendienrechtlichen Abzüge betragen:
 
-a) 60 000 Franken 16 für in rechtlich und tatsächlich ungetrennter Ehe oder
+a) 60 000 Franken 19 für in rechtlich und tatsächlich ungetrennter Ehe oder
 eingetragener Partnerschaft Lebende;
 b) 50 000 Franken für Alleinerziehende;
 c) 7 000 Franken für jedes minderjährige oder in Ausbildung stehende
 Kind, für dessen Unterhalt die Eltern oder der allein erziehende Elternteil
 sorgt;
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden Steuerveranlagung.
-2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 17
-Artikel 13a 18 Besondere Fälle
+2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 20
+Artikel 13a 21 Besondere Fälle
 1 Ist ein Elternteil der gesuchstellenden Person mit einer neuen Partnerin
 
 oder einem neuen Partner verheiratet, werden die stipendienrechtlichen
 Abzüge gemäss Artikel 13 anteilmässig nach folgendem Faktor angerechnet: anrechenbares Einkommen gemäss Artikel 12 des Elternteils der gesuchstellenden Person dividiert durch das gesamte anrechenbare Einkommen gemäss Artikel 12 der neuen Ehe.
-2 Für den Abzug gemäss Artikel 13 Absatz 1 Buchstabe c gilt die anteilmässige Berechnung gemäss Absatz 1 nur für jene Kinder, die aus der neuen
+___________
+17
+
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+18
+Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
+(AB vom 25. August 2006).
+19
+Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
+20
+Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2011).
+21
+Eingefügt durch RRB vom 6. März 2012, in Kraft gesetzt auf den 1. April 2012
+(AB vom 16. März 2012).
+
+6
+
+10.2205
+2 Für den Abzug gemäss Artikel 13 Absatz 1 Buchstabe c gilt die anteilmäs-
+
+sige Berechnung gemäss Absatz 1 nur für jene Kinder, die aus der neuen
 Ehe stammen.
 3 Der Regelung nach Absatz 1 sind auch eheähnliche Gemeinschaften unterstellt.
 Artikel 14
@@ -295,24 +330,6 @@ Teilweise Eltern unabhängige Berechnung
 
 Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der Stipendienverordnung wird als Fremdleistung nur jener Teil des
 Elternbeitrages angerechnet, der nach Abzug allfälliger Beiträge an die weiteren sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
-
-___________
-15
-
-Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 25. August 2006).
-16
-Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
-17
-Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2011).
-18
-Eingefügt durch RRB vom 6. März 2012, in Kraft gesetzt auf den 1. April 2012
-(AB vom 16. März 2012).
-
-6
-
-10.2205
 3. Kapitel:
 
 AUSBILDUNGSBEITRÄGE
@@ -321,7 +338,7 @@ Artikel 15
 
 Höchst- und Mindestansätze
 
-1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 19
+1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 22
 
 a) 11 000 Franken bei unmündigen gesuchstellenden Personen;
 b) 14 000 Franken bei mündigen ledigen gesuchstellenden Personen;
@@ -345,6 +362,15 @@ sich aus dem Splitting ein Darlehensbetrag von weniger als
 
 2 Ergibt
 
+___________
+22
+
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+
+7
+
+10.2205
 4. Kapitel:
 
 VERZINSUNG UND RÜCKZAHLUNG DER DARLEHEN
@@ -362,16 +388,6 @@ Artikel 18
 Zinssatz
 
 Der Zinssatz entspricht dem Satz für variable 1. Hypotheken der Urner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Januar.
-
-___________
-19
-
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
-
-7
-
-10.2205
 Artikel 19
 
 Beginn der Rückzahlungspflicht
@@ -406,6 +422,9 @@ ben und Unterlagen enthalten.
 3 Es besteht kein Anspruch auf Ausbildungsbeiträge, wenn das Gesuch un-
 
 vollständig oder nicht rechtzeitig eingereicht worden ist, oder wenn die gesuchstellende Person die für die Ermittlung des stipendienrechtlich massgeblichen Einkommens und Vermögens erforderlichen Unterlagen trotz Aufforderung nicht fristgerecht einreicht.
+8
+
+10.2205
 Artikel 22
 
 Mitteilung des Entscheides
@@ -419,21 +438,9 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 20
-___________
-20
-
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-
-8
-
-10.2205
-2 Bei
-
-unmündigen Personen ist der Darlehensvertrag zusätzlich von der
+Darlehensnehmer zur Unterzeichnung. 23
+2 Bei unmündigen Personen ist der Darlehensvertrag zusätzlich von der
 gesetzlichen Vertretung zu unterzeichnen.
-
 Artikel 24
 
 Auszahlung
@@ -448,7 +455,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 21 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 24 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -460,8 +467,11 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-21
+23
 
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+24
 RB 10.2205
 
 9
