@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131101-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2013)
+du 4 avril 2007 (Etat le 1er décembre 2013)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -779,7 +779,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941), du 24 avril 2013
 (RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063), du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
-(RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259) et du 28 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3547).
+(RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
+(RO 2013 3547) et du 21 nov. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4127).
 RS 632.10 annexe
 
 11
@@ -1425,13 +1426,13 @@ exempt
 
 1.50
 
-4.50
+3. —
+
+3. —
 
 4.50
 
-4.50
-
-4.50
+3. —
 
 20.—
 20.—
@@ -1660,13 +1661,13 @@ pour l’affouragement
 
 —.35
 
-7.60
+8.80
 
 10.—
 —.20
 
 10.—
-10.20
+9.—
 
 10.—
 

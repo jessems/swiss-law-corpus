@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131101-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2013)
+del 4 aprile 2007 (Stato 1° dicembre 2013)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -708,7 +708,6 @@ Muscoli di manzo preparati, disossati,
 0202.
 Muscoli di manzo preparati, disossati,
 30 99 congelati
-
 14
 
 15
@@ -762,8 +761,9 @@ DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013
 25), del 25 gen. 2013 (RU 2013 393), del 25 mar. 2013 (RU 2013 941), del 24 apr. 2013
 (RU 2013 1251), del 24 mag. 2013 (RU 2013 1539), del 24 giu. 2013 (RU 2013 2063),
 del 30 lug. 2013 (RU 2013 2471), del 27 ago. 2013 (RU 2013 2801), dell’O del DFF
-dell’11 set. 2013 (RU 2013 3169), della DGD del 27 set. 2013 (RU 2013 3259) e del
-28 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3547).
+dell’11 set. 2013 (RU 2013 3169), della DGD del 27 set. 2013 (RU 2013 3259), del
+28 ott. 2013 (RU 2013 3547) e del del 21 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4127).
 RS 632.10 all.
 
 11
@@ -1390,13 +1390,13 @@ esente
 
 1.50
 
-4.50
+3.––
+
+3.––
 
 4.50
 
-4.50
-
-4.50
+3.––
 
 20.—
 20.—
@@ -1585,7 +1585,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-7.60
+8.80
 
 —.60
 
@@ -1633,7 +1633,7 @@ sgrassatura parziale
 ––.35
 
 10.—
-10.20
+9.––
 
 10.00
 10.—
