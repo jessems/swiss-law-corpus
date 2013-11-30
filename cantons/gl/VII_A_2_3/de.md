@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/38754/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/38756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7600"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII A/2/3
 Verordnung zum Einführungsgesetz zum
 Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-Vom 21. August 2012 (Stand 1. Juni 2013)
+Vom 21. August 2012 (Stand 1. Dezember 2013)
 
 Der Regierungsrat,
 gestützt auf die Artikel 4, 8 Absatz 2, 11, 12, 14 Absatz 6, 19 Absatz 5, 20, 22
@@ -424,14 +424,12 @@ Weitergabe an Dritte
 
 1
 
-Werden Geodaten weitergegeben, so gelten die Pflichten der Nutzenden
-auch für die empfangenden Dritten.
+Werden Geodaten weitergegeben, so gelten die Rechte und Pflichten der
+Nutzenden auch für die empfangenden Dritten. *
 2
-Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Beilage der Nutzungsbedingungen weitergegeben werden.
+Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Einhaltung und Überbindung der allgemeinen Nutzungsbedingungen weitergegeben werden. *
 3
-Werden Geodaten durch Dritte veröffentlicht, so ist dafür bei der Fachstelle
-Geoinformation eine Bewilligung einzuholen. Die Reproduktionsbewilligung
-ist zeitlich beschränkt und gilt im Fall von Drucksachen für eine vorab bestimmte Auflage.
+…… *
 Art. 29
 
 Vertragliche Regelungen
@@ -646,6 +644,66 @@ eingefügt
 
 SBE 2013 26
 
+14.05.2013
+
+01.06.2013
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2013 26
+
+14.05.2013
+
+01.06.2013
+
+Anhang 2
+
+Inhalt geändert
+
+SBE 2013 26
+
+14.05.2013
+
+01.06.2013
+
+Anhang 3
+
+Inhalt geändert
+
+SBE 2013 26
+
+12.11.2013
+
+01.12.2013
+
+Art. 28 Abs. 1
+
+geändert
+
+SBE 2013 41
+
+12.11.2013
+
+01.12.2013
+
+Art. 28 Abs. 2
+
+geändert
+
+SBE 2013 41
+
+12.11.2013
+
+01.12.2013
+
+Art. 28 Abs. 3
+
+aufgehoben
+
+SBE 2013 41
+
 11
 
 VII A/2/3
@@ -661,6 +719,36 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 28 Abs. 1
+
+12.11.2013
+
+01.12.2013
+
+geändert
+
+SBE 2013 41
+
+Art. 28 Abs. 2
+
+12.11.2013
+
+01.12.2013
+
+geändert
+
+SBE 2013 41
+
+Art. 28 Abs. 3
+
+12.11.2013
+
+01.12.2013
+
+aufgehoben
+
+SBE 2013 41
+
 Art. 33 Abs. 1a
 
 14.05.2013
@@ -668,6 +756,36 @@ Art. 33 Abs. 1a
 01.06.2013
 
 eingefügt
+
+SBE 2013 26
+
+Anhang 1
+
+14.05.2013
+
+01.06.2013
+
+Inhalt geändert
+
+SBE 2013 26
+
+Anhang 2
+
+14.05.2013
+
+01.06.2013
+
+Inhalt geändert
+
+SBE 2013 26
+
+Anhang 3
+
+14.05.2013
+
+01.06.2013
+
+Inhalt geändert
 
 SBE 2013 26
 
