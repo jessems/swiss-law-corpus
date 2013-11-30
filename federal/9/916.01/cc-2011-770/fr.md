@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131101-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er novembre 2013)
+du 26 octobre 2011 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -134,7 +134,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 été tenu compte de cette mod. dans tout le texte.
 RS 531
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Art. 6
 
@@ -270,7 +270,7 @@ détenir un PGI.
 
 RS 916.341
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -418,7 +418,7 @@ les finances de la Confédération11.
 
 RS 632.421.0
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -526,7 +526,7 @@ a.
 la mère du poulain a été exportée portante sous le régime douanier de
 l’admission temporaire;
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 b.
 
@@ -666,7 +666,7 @@ de 100 kg brut de marchandise en moyenne d’une année civile. Si la quantité 
 
 10
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -810,7 +810,7 @@ compte de la situation du marché; il peut échelonner les importations.
 
 12
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -946,7 +946,7 @@ dans les quantités visées à l’annexe 5.
 
 14
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -1065,7 +1065,7 @@ ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Annexe 118
 (art. 1, 4, 5, 7, 10, 27, 32, 34, 37)
@@ -1125,7 +1125,7 @@ l’élevage (OE; RS 916.310).
 18
 
 Mise à jour selon le ch. I de l’O du DEFR du 17 sept. 2012 (RO 2012 5059), de l’O du
-31 oct. 2012 (RO 2012 6229), de l’O du DEFR du 18 mars 2013, (RO 2013 901) et du
+31 oct. 2012 (RO 2012 6229), des O du DEFR du 18 mars 2013 (RO 2013 901) et du
 17 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3185).
 
 17
@@ -1239,7 +1239,7 @@ produits ne sont pas soumis au régime du PGI et leur importation n’est pas im
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 au contingent tarifaire. Les mentions [3-3] et [3-4] figurant dans la colonne 5 indique les numéros tarifaires sous lesquels ils peuvent être classés.
 [1]
@@ -1543,7 +1543,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -1889,7 +1889,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2260,7 +2260,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2572,7 +2572,7 @@ non soumis au régime du PGI
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire Droit de douane
 par 100 kg brut
@@ -2804,7 +2804,7 @@ tranches échelonnées (art. 18a OIELFP) et est attribué dans l’ordre de réc
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -3109,7 +3109,7 @@ de marchandises».
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 [1]
 
@@ -3414,7 +3414,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -3815,7 +3815,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -4178,7 +4178,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -4489,7 +4489,7 @@ en période d’auto-approvisionnement
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -4767,7 +4767,7 @@ Les droits de douane figurent dans l’annexe 2.
 
 40
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -5060,7 +5060,9 @@ non soumis au régime du PGI
 38.00
 38.00
 
-Ordonnance sur les importations agricoles
+916.01
+
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -5214,8 +5216,6 @@ Valeur indicative d’importation
 184.00
 36.00
 78.00
-
-916.01
 
 Informations complémentaires
 
@@ -5492,9 +5492,9 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 [14-6] [14-7]
 
-Ordonnance sur les importations agricoles
-
 916.01
+
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -5932,7 +5932,7 @@ non soumis au régime du PGI
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -6353,9 +6353,9 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 [14-7]
 
-Ordonnance sur les importations agricoles
-
 916.01
+
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -6845,7 +6845,7 @@ Groupe 9
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -7220,7 +7220,7 @@ complémentaires
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -7494,7 +7494,7 @@ Informations complémentaires
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -7733,7 +7733,7 @@ non soumis au régime du PGI
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro tarifaire
 
@@ -7936,7 +7936,7 @@ pas soumises au régime du PGI
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Annexe 219
 (art. 4 et 28)
@@ -7998,45 +7998,45 @@ douane par tarifaire
 
 4.70
 3.70
-3.00
+0.00 *
 4.85
-3.00
+0.00 *
 0.35
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 1.25
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
-0.30
+0.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-9.00 *
-12.00
+6.00 *
+10.00 *
 28.35
 51.50
-2.05 *
-1.35 *
+1.60 *
+1.05 *
 45.90
 43.00
-12.00
-12.00
+10.00 *
+10.00 *
 0.00
 3.35
-12.00
-12.00
-12.00
-12.00
-12.00
-12.00
+10.00 *
+10.00 *
+10.00 *
+10.00 *
+10.00 *
+10.00 *
 28.35
 
 0508.0091
@@ -8089,21 +8089,21 @@ douane par tarifaire
 [1]
 
 4.70
-2.00
-0.30
-3.00
+0.00 *
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 1.25
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 1.25
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-3.00
+0.00 *
 0.35
 0.00
 0.00
@@ -8111,25 +8111,25 @@ douane par tarifaire
 0.00
 3.70
 11.90
-0.90 *
-9.00 *
-12.00
+0.60 *
+6.00 *
+10.00 *
 0.95
 51.00
 42.00
-12.00
+10.00 *
 0.85
-12.00
+10.00 *
 0.00
 3.35
-12.00
+10.00 *
 7.00
 3.00
 0.00
 3.00
-9.00 *
-9.00 *
-12.00
+6.00 *
+6.00 *
+10.00 *
 
 0511.9110
 0709.9991
@@ -8181,22 +8181,22 @@ douane par tarifaire
 [1]
 
 0.00
-12.00
+10.00 *
 1.25
-0.30
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 1.25
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
-0.20
-3.00
+0.00 *
+0.00 *
 4.85
-3.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8204,24 +8204,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-0.90 *
+0.60 *
+9.00 *
+3.50 *
 10.00 *
-4.50 *
-12.00
 0.95
 0.00
-3.00
-1.20
+2.50 *
+1.00 *
 0.95
-12.00
+10.00 *
 0.00
 0.20
 0.10
 0.00
 0.10
-0.25 *
-0.25 *
-9.00 *
+0.20 *
+0.20 *
+9.00
 
 0511.9911
 0712.9070
@@ -8273,38 +8273,38 @@ douane par
 [1]
 
 3.70
-12.00
-3.00
+10.00 *
+0.00 *
 0.35
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 1.25
-0.20
-2.00
+0.00 *
+0.00 *
 4.85
-2.00
+0.00 *
 0.35
-0.30
-3.00
+0.00 *
+0.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00
+10.00 *
 28.35
 55.00
-1.00 *
-0.25 *
-9.00 *
+0.90 *
+0.20 *
+7.00 *
 0.00
 0.00
 45.90
 0.95
-12.00
+10.00 *
 0.00
 0.95
 0.95
@@ -8313,10 +8313,10 @@ douane par
 0.95
 0.95
 57.00
-0.90 *
+0.90
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 oct. 2013, en vigueur depuis le
-1er nov. 2013 (RO 2013 3521).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 nov. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 4085).
 
 59
 
@@ -8391,8 +8391,8 @@ douane par tarifaire
 [1]
 
 0.95
+11.00 *
 14.00 *
-15.00 *
 4.85
 4.85
 10.35
@@ -8506,19 +8506,19 @@ douane par tarifaire
 (CHF)
 [1]
 
-12.00
+10.00 *
+8.00 *
+12.00 *
 11.00 *
+15.00 *
+11.70 *
 13.00 *
-14.00 *
-17.00
-9.70 *
-16.00 *
-16.00 *
-12.70 *
-17.00 *
-12.70 *
-13.00 *
-17.00 *
+15.00 *
+14.70 *
+15.00 *
+14.70 *
+10.00 *
+15.00 *
 2.70
 10.70
 0.00
@@ -8622,8 +8622,8 @@ douane par tarifaire
 (CHF)
 [1]
 
-9.00 *
-14.00
+6.00 *
+12.00 *
 1.70
 38.00
 38.00
@@ -8636,7 +8636,7 @@ douane par tarifaire
 10.35
 10.35
 10.35
-5.70
+2.70 *
 1.70
 3.70
 0.00
@@ -8738,19 +8738,19 @@ douane par
 (CHF)
 [1]
 
-0.25 *
-12.00 *
-14.00 *
-14.00 *
-16.00 *
+0.20 *
+12.00
+11.00 *
+11.00 *
+15.00 *
 0.00
-14.00 *
-16.00 *
-14.00 *
-20.00 *
-9.70
+11.00 *
+13.00 *
+11.00 *
+17.00 *
+0.00 *
 0.70
-19.00 *
+16.00 *
 0.00
 0.00
 0.00
@@ -8795,7 +8795,7 @@ douane par
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro
 tarifaire
@@ -8865,14 +8865,14 @@ douane par tarifaire
 1.70
 0.00
 0.00
-1.00 *
+1.00
 5.00
 0.00
 0.00
 0.00
 0.00
-5.85 *
-5.85 *
+4.20 *
+4.20 *
 0.00
 
 1209.9991
@@ -9018,8 +9018,8 @@ douane par tarifaire
 0.00
 0.00
 0.00
-2.00 *
-161.05 *
+0.00 *
+160.85 *
 11.70
 0.00
 
@@ -9092,7 +9092,7 @@ douane par
 0.00
 2.70
 0.00
-5.85 *
+4.20 *
 17.70
 
 Les droits de douane peuvent s’écarter du tarif général. Les droits de douane
@@ -9182,11 +9182,12 @@ Semences de taureaux (doses ou unités d’utilisation)
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I des O de
 l’OFAG du 12 avril 2013 (RO 2013 1099), du 10 juin 2013 (RO 2013 1735), du
-15 juil. 2013 (RO 2013 2341), du 17 sept. 2013 (RO 2013 3193) et du 14 oct. 2013,
-en vigueur depuis le 1er nov. 2013 (RO 2013 3491).
+15 juil. 2013 (RO 2013 2341), du 17 sept. 2013 (RO 2013 3193), du 14 oct. 2013
+(RO 2013 3491) et le ch. II al. 3 de l’O du 23 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3931).
 Applicable à partir du 1er juil. 2012.
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -9399,7 +9400,7 @@ Caséine
 697
 [5]
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Numéro du contingent tarifaire
 [1]
@@ -9429,10 +9430,13 @@ Désignation de la marchandise
 
 09
 09.1
+09.1.1
 09.2
 
 Œufs d’oiseaux, en coquille, dont:
 Œufs de consommation
+Augmentation temporaire
+du contingent tarifaire pour 2013
 Œufs de fabrication destinés à l’industrie alimentaire
 
 10
@@ -9457,6 +9461,7 @@ Contingent tarifaire
 
 33 735
 16 428
+1 000
 17 307
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9576,7 +9581,7 @@ Contingent tarifaire
 
 4500
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 916.01
 
@@ -9725,7 +9730,7 @@ L’importation à partir de zones franches conformément au règlement du
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Annexe 4
 (art. 31)
@@ -9849,7 +9854,7 @@ en tout
 
 916.01
 
-Ordonnance sur les importations agricoles
+O sur les importations agricoles
 
 Annexe 6
 (art. 50)
@@ -9906,7 +9911,6 @@ Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …22
 
 22
