@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20110501-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.51
 
 (VGVL)
-vom 23. November 2005 (Stand am 1. Mai 2011)
+vom 23. November 2005 (Stand am 1. Dezember 2013)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 22 Absatz 4, 23 Absatz 2, 24 Absatz 5, 25 Absatz 2,
@@ -77,7 +77,8 @@ AS 2005 6353
 1
 SR 817.02
 2
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
 
 1
 
@@ -105,10 +106,9 @@ c.
 die Angaben nach Artikel 14 Absätze 1 und 3 der Freisetzungsverordnung
 vom 25. August 19995.
 
-3 Das
+3 Das BAG kann weitere Unterlagen einfordern oder, nach Absprache mit der Ge-
 
-BAG kann weitere Unterlagen einfordern oder, nach Absprache mit der
-Gesuchstellerin, auf deren Kosten beschaffen.
+suchstellerin, auf deren Kosten beschaffen.
 Art. 46
 
 Prüfung der Unterlagen
@@ -140,9 +140,6 @@ werden. Sie erlischt, wenn vor Ablauf der Bewilligungsfrist kein Gesuch auf Erne
 4 Die Bewilligung wird erneuert, wenn nicht neue wissenschaftliche Erkenntnisse
 
 eine Neubeurteilung erfordern.
-5 Die Bewilligung wird widerrufen, wenn die Voraussetzungen, unter denen sie
-
-erteilt wurde, nicht mehr gegeben sind, insbesondere, wenn:
 
 3
 4
@@ -153,20 +150,26 @@ erteilt wurde, nicht mehr gegeben sind, insbesondere, wenn:
 
 2
 
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
 [1999 2748, 2001 522 Anhang Ziff. 4 1191 Art 51 Ziff. 2 3294 Ziff. II 9, 2003 4793
 Ziff. I 2, 2004 4801 Art. 14, 2005 973 Ziff. II 2603 Art. 8 Ziff. 1 2695 Ziff. II 14 3035
 Art. 69 Ziff. 2, 2006 4705 Ziff. II 81. AS 2008 4377 Art. 60]. Siehe heute: die V vom
 10. Sept. 2008 (SR 814.911).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4987).
 
-Gentechnisch veränderte Lebensmittel
+Gentechnisch veränderte Lebensmittel. V des EDI
 
 817.022.51
 
+5 Die Bewilligung wird widerrufen, wenn die Voraussetzungen, unter denen sie
+
+erteilt wurde, nicht mehr gegeben sind, insbesondere, wenn:
 a.
 
 die Inhaberin der Bewilligung in grober Weise gegen die mit der Bewilligung verbundenen Auflagen verstösst;
@@ -195,14 +198,12 @@ fen oder Verarbeitungshilfsstoffen, die gentechnisch veränderte Pflanzen sind,
 enthalten oder daraus gewonnen wurden, wenn:
 a.
 
-sie von einer ausländischen Behörde in einem Verfahren, das mit demjenigen nach VGVL vergleichbar ist, als geeignet für die Verwendung in
-Lebensmitteln beurteilt worden sind; und
+sie von einer ausländischen Behörde in einem Verfahren, das mit demjenigen nach VGVL vergleichbar ist, als geeignet für die Verwendung in Lebensmitteln beurteilt worden sind; und
 
 b.
 
 die folgenden Voraussetzungen erfüllt sind:
-1. Die Anteile überschreiten nicht den Wert von 0,5 Massenprozent,
-bezogen auf die Zutat.
+1. Die Anteile überschreiten nicht den Wert von 0,5 Massenprozent, bezogen auf die Zutat.
 2. Eine Gesundheitsgefährdung kann aufgrund einer Beurteilung durch
 das BAG nach dem Stand der Wissenschaft ausgeschlossen werden.
 3. Geeignete Nachweisverfahren und Referenzmaterialien sind öffentlich
@@ -214,10 +215,20 @@ arbeitungshilfsstoffen, die gentechnisch veränderte Pflanzen sind oder enthalte
 setzt die Tolerierung zudem voraus, dass eine Umweltgefährdung aufgrund einer
 Beurteilung durch das BAFU nach dem Stand der Wissenschaft ausgeschlossen
 werden kann.
-3 Das BAG unterbreitet den Bericht seiner Beurteilung zur Stellungnahme innerhalb
-von 30 Tagen:
 
 8
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
+
+3
+
+817.022.51
+
+Lebensmittel und Gebrauchsgegenstände
+
+3 Das BAG unterbreitet den Bericht seiner Beurteilung zur Stellungnahme innerhalb
+von 30 Tagen:
 
 a.
 
@@ -230,13 +241,6 @@ dem BVET;
 c.
 
 dem BLW.
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
-
-3
-
-817.022.51
-
-Lebensmittel und Gebrauchsgegenstände
 
 4 Es kann das Inverkehrbringen von Erzeugnissen nach Absatz 1 einschränken oder
 
@@ -275,15 +279,22 @@ nung bereits als «aus X hergestellt» aufgeführt, so kann der Hinweis zu «gen
 nisch verändert» oder «genetisch verändert» in einer Fussnote zum Verzeichnis der
 Zutaten angebracht werden. Die Angaben in der Fussnote müssen in mindestens
 gleicher Schriftgrösse angebracht werden wie das Verzeichnis der Zutaten.
-7 Auf den Hinweis kann beim Vorhandensein von Material, das aus GVO besteht,
-
-solche enthält oder daraus gewonnen ist, verzichtet werden, wenn:
 
 9
 10
 
 4
 
+X = Name des gentechnisch veränderten Organismus.
+Y = Namen der gentechnisch veränderten Mikroorganismen.
+
+Gentechnisch veränderte Lebensmittel. V des EDI
+
+817.022.51
+
+7 Auf den Hinweis kann beim Vorhandensein von Material, das aus GVO besteht,
+
+solche enthält oder daraus gewonnen ist, verzichtet werden, wenn:
 a.
 
 keine Zutat solches Material im Umfang von mehr als 0,9 Massenprozent
@@ -293,13 +304,6 @@ b.
 
 belegt werden kann, dass die geeigneten Massnahmen ergriffen wurden, um
 das Vorhandensein solchen Materials in der Zutat zu vermeiden.
-
-X = Name des gentechnisch veränderten Organismus.
-Y = Namen der gentechnisch veränderten Mikroorganismen.
-
-Gentechnisch veränderte Lebensmittel
-
-817.022.51
 
 7bis Auf den Hinweis kann bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen verzichtet werden, wenn:
 
@@ -324,8 +328,7 @@ a.
 
 anhand einer lückenlosen Dokumentation belegt werden kann, dass:
 1. das Lebensmittel und die für das Lebensmittel verwendeten Zutaten,
-Stoffe, Verarbeitungshilfsstoffe oder Mikroorganismen nach den
-Absätzen 1–3 nicht aus gentechnisch veränderten Organismen stammen,
+Stoffe, Verarbeitungshilfsstoffe oder Mikroorganismen nach den Absätzen 1–3 nicht aus gentechnisch veränderten Organismen stammen,
 2. bei der Produktion des Lebensmittels keine GVO verwendet wurden;
 davon ausgenommen sind Tierarzneimittel, und
 3. die geeigneten Massnahmen ergriffen wurden, um das Vorhandensein
@@ -345,24 +348,26 @@ Ausgangsprodukten produziert werden dürfen, die gentechnisch veränderte Organi
 
 9 Andere Hinweise als die Hinweise nach diesem Artikel sind nicht zulässig. Davon
 
-ausgenommen ist der Hinweis nach Artikel 13 Absatz 1 Buchstabe b der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
-22. September 200313 über genetisch veränderte Lebensmittel und Futtermittel.
+ausgenommen ist der Hinweis nach Artikel 13 Absatz 1 Buchstabe b der Verord-
 
 11
-12
-13
 
-SR 814.912
-Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2007 (AS 2007 2935).
-ABl. Nr. L 268 vom 18.10.2003, S. 1. Der Verordnungstext kann beim Bundesamt für
-Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen werden.
+12
+
+[AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35,
+2008 4377 Anhang 5 Ziff. 6. AS 2012 2777 Art. 33 Ziff. 1]. Siehe heute: die V vom 9.
+Mai 2012 (SR 814.912).
+Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2935).
 
 5
 
 817.022.51
 
 Lebensmittel und Gebrauchsgegenstände
+
+nung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
+22. September 200313 über genetisch veränderte Lebensmittel und Futtermittel.
 
 4. Abschnitt: Dokumentation
 Art. 8
@@ -408,6 +413,25 @@ Aufbewahrungsdauer
 Wer eine Dokumentation abgibt oder entgegennimmt, hat diese während fünf Jahren
 nach der Übergabe aufzubewahren.
 
+13
+
+14
+15
+
+6
+
+ABl. Nr. L 268 vom 18.10.2003, S. 1. Der Verordnungstext kann beim Bundesamt für
+Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen werden.
+SR 817.022.21
+ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
+Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen werden.
+
+Gentechnisch veränderte Lebensmittel. V des EDI
+
+817.022.51
+
 5. Abschnitt: Trennung des Warenflusses
 Art. 10
 Wer mit Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen umgeht, die
@@ -416,24 +440,10 @@ nach Artikel 25 LGV über ein geeignetes System zur Qualitätssicherung verfüge
 welches namentlich Folgendes umfassen muss:
 a.
 
-14
-15
-
-6
-
 die Identifikation von Punkten entlang des Warenflusses beim Umgang mit
-Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen
-unerwünschte Vermischungen auftreten können;
-SR 817.022.21
-ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
-Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen werden.
-
-Gentechnisch veränderte Lebensmittel
+Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen unerwünschte Vermischungen auftreten können;
 
 b.
-
-817.022.51
 
 die Festlegung von Vorgaben und Massnahmen an den Punkten nach Buchstabe a, um unerwünschte Vermischungen zu vermeiden;
 
@@ -473,10 +483,26 @@ Art. 12
 In Abweichung von Artikel 80 Absatz 7 LGV:
 a.
 
+16
+17
+18
+19
+
 gilt für die Änderung vom 26. Januar 200519 der Lebensmittelverordnung
 vom 1. März 1995 eine Übergangsfrist bis zum 28. Februar 2006;
 
+Ursprünglich vor Art. 11.
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1057).
+[AS 1996 2983]
+[AS 2005 1057]
+
+7
+
+817.022.51
 b.
+
+Lebensmittel und Gebrauchsgegenstände
 
 kann bis zum 30. Juni 2007 auf den Hinweis nach Artikel 7 Absätze 1 und 2
 verzichtet werden bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die aus gentechnisch veränderten Mikroorganismen gewonnen wurden, wenn die Herstellung im geschlossenen System nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 25. August 199920 erfolgte und
@@ -488,23 +514,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-16
-17
-18
-19
 20
 
-Ursprünglich vor Art. 11.
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
-[AS 1996 2983]
-[AS 2005 1057]
-SR 814.912
+8
 
-7
+SR 814.912
 
 817.022.51
 
-Lebensmittel und Gebrauchsgegenstände
+Gentechnisch veränderte Lebensmittel. V des EDI
 
 Anhang 121
 (Art. 3 Abs. 2 Bst. a)
@@ -597,17 +615,16 @@ diese beeinflussen können, insbesondere:
 
 21
 
-8
-
 Ursprünglich Anhang.
 
-Gentechnisch veränderte Lebensmittel
+9
 
+817.022.51
 2.8.3
 
 2.8.4
 
-817.022.51
+Lebensmittel und Gebrauchsgegenstände
 
 Angaben zur Pathogenität, Infektiosität und Toxizität sowie über
 bekannte Virulenzfaktoren (plasmid- oder genomkodiert), bekannte
@@ -679,11 +696,11 @@ Merkmale und Eigenschaften, die exprimiert oder nicht mehr exprimiert werden kö
 Anteil und Höhe der Expression des neuen genetischen Materials (auf Stufe
 Nukleinsäure, Protein oder anderer entstandener Moleküle);
 
-9
+10
+
+Gentechnisch veränderte Lebensmittel. V des EDI
 
 817.022.51
-
-Lebensmittel und Gebrauchsgegenstände
 
 4.4
 
@@ -728,11 +745,11 @@ Dauer und Häufigkeit der Überwachung;
 Pläne zum Schutz der menschlichen Gesundheit im Fall des Auftretens
 unerwünschter Wirkungen.
 
-10
+11
 
 817.022.51
 
-Gentechnisch veränderte Lebensmittel
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 222
 (Art. 6a Abs. 5)
@@ -749,22 +766,19 @@ Mais GA21
 MON-ØØØ21-9
 Mais 1507
 DAS-Ø15Ø7-1
+Mais 59122
+DAS-59122-7
 
 keine
 
 22
 
+12
+
+keine
 keine
 keine
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1057).
-Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1409).
-
-11
-
-817.022.51
-
-12
-
-Lebensmittel und Gebrauchsgegenstände
+Fassung gemäss Ziff. I der V des BAG vom 6. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3845).

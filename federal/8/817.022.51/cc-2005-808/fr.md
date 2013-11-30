@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20110501-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 1er mai 2011)
+du 23 novembre 2005 (Etat le 1er décembre 2013)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -77,7 +77,8 @@ RO 2005 6353
 1
 RS 817.02
 2
-Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1057).
 
 1
 
@@ -148,8 +149,6 @@ n’exigent pas un réexamen.
 5 Elle est retirée lorsque les conditions auxquelles elle a été octroyée ne sont plus
 
 remplies, notamment:
-a.
-
 3
 4
 
@@ -158,21 +157,26 @@ a.
 
 2
 
-lorsque le titulaire de l’autorisation contrevient gravement aux charges attachées à cette dernière;
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1057).
 [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
 2006 4705 ch. II 81. RO 2008 4377 art. 60]. Voir actuellement l’O du 10 sept. 2008
 (RS 814.911).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 1057).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4987).
 
-Denrées alimentaires génétiquement modifiées
-
-b.
+Denrées alimentaires génétiquement modifiées. O du DFI
 
 817.022.51
+
+a.
+
+lorsque le titulaire de l’autorisation contrevient gravement aux charges attachées à cette dernière;
+
+b.
 
 lorsqu’on a des raisons fondées de soupçonner que le produit OGM autorisé
 présente un danger pour la santé ou pour l’environnement.
@@ -212,6 +216,8 @@ liaires technologiques qui sont des plantes génétiquement modifiées ou en con
 actuel de la science, d’exclure tout danger pour l’environnement.
 3 Dans un délai de 30 jours, l’OFSP soumet son rapport d’évaluation pour avis:
 
+7
+
 a.
 
 à l’OFEV;
@@ -224,13 +230,8 @@ c.
 
 à l’OFAG.
 
-4 Il peut limiter ou assortir de conditions la mise en circulation de produits selon
-
-l’al. 1.
-
-7
-
-Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1057).
 
 3
 
@@ -238,6 +239,9 @@ Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
 
 Denrées alimentaires et objets usuels
 
+4 Il peut limiter ou assortir de conditions la mise en circulation de produits selon
+
+l’al. 1.
 5 Les matériels génétiquement modifiés qui sont tolérés selon l’al. 1 dans les denrées
 
 alimentaires, les additifs ou les auxiliaires technologiques sont énumérés à l’annexe 2.
@@ -307,7 +311,7 @@ s’ils sont séparés de l’organisme, épurés et chimiquement définissables
 X = nom de l’organisme génétiquement modifié
 Y = nom des microorganismes génétiquement modifiés.
 
-Denrées alimentaires génétiquement modifiées
+Denrées alimentaires génétiquement modifiées. O du DFI
 
 c.
 
@@ -356,6 +360,7 @@ Contenu
 1 La documentation visée à l’art. 24 ODAlOUs doit:
 
 10
+
 11
 12
 
@@ -368,7 +373,9 @@ b.
 désigner la désignation des OGM contenus dans la denrée alimentaire,
 l’additif ou l’auxiliaire technologique;
 
-RS 814.912
+[RO 1999 2783, 2003 4793 ch. I 3, 2006 4705 ch. II 82, 2007 4477 ch. IV 35, 2008 4377
+annexe 5 ch. 6. RO 2012 2777 art. 33 ch. 1]. Voir actuellement l’O du 9 mai 2012
+(RS 814.912).
 Introduit par le ch. I de l’O du DFI du 20 juin 2007 (RO 2007 2935).
 JOCE L 268 du 18.10.2003, p. 1. Ce règlement peut être consulté auprès de
 l’Office fédéral de la santé publique, ou obtenu auprès de l’OFCL,
@@ -451,7 +458,7 @@ JOCE L 10 du 16.1.2004, p. 5. Ce règlement peut être consulté auprès de
 l’Office fédéral de la santé publique, ou obtenu auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne.
 
-Denrées alimentaires génétiquement modifiées
+Denrées alimentaires génétiquement modifiées. O du DFI
 
 Section 6
 
@@ -502,7 +509,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 19
 
 Anciennement avant l’art. 11.
-Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1057).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1057).
 [RO 1996 2983]
 [RO 2005 1057]
 RS 814.912
@@ -606,7 +614,7 @@ cette stabilité, notamment:
 
 Anciennement annexe.
 
-Denrées alimentaires génétiquement modifiées
+Denrées alimentaires génétiquement modifiées. O du DFI
 
 2.8.1
 2.8.2
@@ -742,10 +750,9 @@ Plans de protection de la santé humaine en cas d’apparition d’effets indés
 
 10
 
+Denrées alimentaires génétiquement modifiées. O du DFI
+
 817.022.51
-
-Denrées alimentaires génétiquement modifiées
-
 Annexe 221
 (art. 6a, al. 5)
 
@@ -759,8 +766,10 @@ Maïs NK603
 MON-ØØ6Ø3-6
 Maïs GA21
 MON-ØØØ21-9
-Maïs 1507
+Maïs GA21
 DAS-Ø15Ø7-1
+Maïs 59122
+DAS-59122-7
 
 aucune
 
@@ -768,10 +777,11 @@ aucune
 
 aucune
 aucune
+aucune
 
-Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1057).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis
-le 1er mai 2011 (RO 2011 1409).
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1057). Nouvelle
+teneur selon le ch. I de l’O de l’OFSP du 6 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 3845).
 
 11
 
