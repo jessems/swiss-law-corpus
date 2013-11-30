@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.325"
 title: "Besondere Studienordnung für den Master of Arts in Transdisziplinarität in den Künsten der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-09-01"
-source: "https://zh.odat.ch/cc/414.263.325-078.html"
+version: "2013-12-01"
+source: "https://zh.odat.ch/cc/414.263.325-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23695"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -53,6 +53,8 @@ beschliesst:
 <sup>4</sup> Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 
 <sup>5</sup> Bewerbungen von Teams sind möglich und erwünscht. Jede Kandidatin und jeder Kandidat muss die Aufnahmebedingungen erfüllen.
+
+<sup>6</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang durchgeführt wird.[^4]
 
 # C. Verfahren
 
@@ -123,11 +125,11 @@ Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die un
 
 <sup>5</sup> Bei ungenügender Teilnehmerzahl, höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 10 Studiendauer und Studienumfang
+###### § 10[^5] Studiendauer und Studienumfang
 
-<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 ECTS-Punkten.
+<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten.
 
-<sup>2</sup> Das Studium ist in mindestens drei und höchstens sechs Semestern zu absolvieren.
+<sup>2</sup> Das Studium ist in mindestens vier und höchstens sechs Semestern zu absolvieren.
 
 # E. Studienleistungen und Bewertungen
 
@@ -169,7 +171,7 @@ Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die un
 
 <sup>1</sup> Folgende Leistungsnachweise sind für das Diplom massgebend:
 
-- a. Diplomarbeit: künstlerische bzw. gestalterische Umsetzung mit sprachlich verfasster Reflexion;
+- a. [^5] Diplomarbeit: künstlerische bzw. gestalterische Umsetzung mit schriftlichem Anteil;
 - b. Diplompräsentation: Vermittlung der Diplomarbeit an eine interessierte Öffentlichkeit;
 - c. Diplomkolloquium: Vorstellung und Verteidigung der Diplomarbeit vor einer Prüfungskommission.
 
@@ -288,7 +290,7 @@ Für die Bewertung sind insbesondere die folgenden Kriterien massgebend:
 
 ###### § 27 Diplom
 
-<sup>1</sup> Das Diplom wird verliehen, wenn 90 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden sind.
+<sup>1</sup> Das Diplom wird verliehen, wenn 120 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden sind.[^5]
 
 <sup>2</sup> Zum Diplom werden der Diplomzusatz und ein Notenblatt mit den Bewertungen der erbrachten Studienleistungen ausgestellt.
 
@@ -306,6 +308,10 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für den Master of Art
 
 <sup>2</sup> Bisherige Studienleistungen werden angerechnet.
 
+<sup>3</sup> Studierende, die ihr Studium vor dem Herbstsemester 2013/14 begonnen haben, schliessen es in mindestens drei Semestern und mit einer Studienleistung von 90 ECTS-Punkten nach § 10 und § 27 Abs. 1 in der Fassung vom 14. März 2012 ab.[^4]
+
 [^1]: OS 67, 254; Begründung siehe ABl 2012, 1203. Vom Fachhochschulrat genehmigt am 22. Mai 2012.
 [^2]: Inkrafttreten: 1. September 2012.
 [^3]: LS 414.262.
+[^4]: Eingefügt durch gemäss B vom 28. August 2013 (OS 68, 417; ABl 2013-10-11). In Kraft seit 1. Dezember 2013.
+[^5]: Fassung gemäss B vom 28. August 2013 (OS 68, 417; ABl 2013-10-11). In Kraft seit 1. Dezember 2013.
