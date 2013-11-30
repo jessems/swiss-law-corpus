@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131115-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 15 novembre 2013)
+del 16 maggio 2007 (Stato 1° dicembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -260,13 +260,12 @@ Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5
 Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
-giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
-6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
-2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
-2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
-2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013
-3265), dell’11 nov. 2013 (RU 2013 4089) e del 13 nov. 2013, in vigore dal 15 nov. 2013
-(RU 2013 4093).
+giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013
+801), del 26 mar. 2013 (RU 2013 1061), del 5 giu. 2013 (RU 2013 1755), del 26 giu.
+2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
+2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), dell’11 nov.
+2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013 4093) e del 6 nov. 2013, in vigore dal
+1° dic. 2013 (RU 2013 4005).
 
 916.443.106
 
@@ -465,8 +464,8 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 294/2013,
-GU L 98 del 6.4.2013, pag. 1.
+modificato in ultimo dal regolamento (UE) n. 717/2013,
+GU L 201 del 26.7.2013, pag. 31.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -670,8 +669,8 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 294/2013,
-GU L 98 del 6.4.2013, pag. 1.
+modificato in ultimo dal regolamento (UE) n. 717/2013,
+GU L 201 del 26.7.2013, pag. 31.
 
 9. animali d’acquacoltura
 
@@ -706,8 +705,6 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori
 o loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
-condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
-pag. 1;
 
 10
 
@@ -719,6 +716,8 @@ Categoria
 
 Testo normativo dell’UE
 
+condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
+pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
@@ -1037,8 +1036,8 @@ origine animale e ai prodotti derivati non destinati al consumo
 umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 294/2013,
-GU L 98 del 6.4.2013, pag. 1.
+modificato in ultimo dal regolamento (UE) n. 717/2013,
+GU L 201 del 26.7.2013, pag. 31.
 
 22. pesci, molluschi, crostacei d’acquacoltura e prodotti
 di questi animali e animali
@@ -1214,6 +1213,18 @@ Decisione 2005/692/CE della Commissione, del
 6 ottobre 2005, recante alcune misure di protezione contro
 l’influenza aviaria in diversi paesi terzi, GU L 263
 dell’8.10.2005, pag. 20;
+modificata in ultimo dalla decisione di esecuzione
+2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
+
+17
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
 
 3. molluschi bivalvi vivi
 
@@ -1222,30 +1233,15 @@ Decisione 2008/866/CE della Commissione, del
 sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
-
-modificata in ultimo dalla decisione di esecuzione
-2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
-
-17
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
 sulle importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, versione della GU L 205
 dell’1.8.2013, pag. 1.
+
 4. prodotti della pesca e
 dell’acquacoltura
-
-18
 
 Decisione 2002/249/CE della Commissione, del
 27 marzo 2002, recante misure di protezione nei confronti
@@ -1285,10 +1281,8 @@ dell’acquicoltura importati dall’India e destinati al consumo
 umano, GU L 174 del 9.7.2010, pag. 51;
 modificata in ultimo dalla decisione di esecuzione
 2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
-importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
+
+18
 
 916.443.106
 
@@ -1298,6 +1292,10 @@ Categoria
 
 Testo normativo dell’UE
 
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
+importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
 5. pesci vivi e prodotti
 dell’acquacoltura
 
