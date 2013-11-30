@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-11-16"
-source: "https://www.lexfind.ch/tolv/175049/fr"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/175050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -76,7 +76,9 @@ modification, la communication, l'archivage ou la destruction de données;
 f) communication, le fait de rendre accessibles des données personnelles ou un document, par exemple en autorisant leur consultation, en les transmettant ou en les diffusant;
 g) personne concernée, la personne physique ou morale au sujet de laquelle des données sont traitées;
 h) organe, tout membre ou tout mandataire d'une institutionvisée à l’article 3 et assumant, pour le compte de celle-ci, la diffusion active des informations prévue à l’article 18, le
-traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles.
+traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles;
+i) numéro d’identification personnel commun, le numéro commun à deux ou plusieurs institutions constitué d’une suite de chiffres, comprenant cas échéant des lettres et signes,
+qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(8)
 
 Titre II(2) Information du public et accès aux documents
 Chapitre I(2) Publicité des séances
@@ -94,6 +96,7 @@ Art. 7 (2) Huis clos
 1 Lorsque les séances d’une institution ont lieu à huis clos, les délibérations et votes doivent rester secrets, sauf disposition légale contraire.
 2 Une institution peut décider de cas en cas d’admettre la présence de tierces personnes à des séances à huis clos lorsqu’une loi le lui permet et qu’un intérêt prépondérant le justifie.
 Elle assortit cette décision des charges nécessaires à la sauvegarde des intérêts justifiant le huis clos.
+
 3 Dans la mesure où un intérêt public ou privé prépondérant le justifie, les décisions prises à huis clos font l’objet d’une information adéquate respectueuse des intérêts justifiant le huis
 clos.
 
@@ -172,9 +175,9 @@ légitimes des parties.
 4 Les arrêts et décisions définitifs et exécutoires des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires doivent être accessibles au
 public auprès d’un service central dépendant du pouvoir judiciaire ou du greffe des institutions dont ils émanent, dans une version ne permettant pas de connaître les données
 personnelles des parties et des tiers qui y sont mentionnés. Le caviardage de ces données n’est pas nécessaire s’il ne répond, dans l’immédiat ou à terme, à aucun intérêt digne de
+
 protection.
 5 Les arrêts et décisions des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires sont publiés sous une forme appropriée respectueuse
-
 des intérêts légitimes des parties, si et dans la mesure où la discussion et le développement de la jurisprudence le requièrent.
 6 La commission de gestion du pouvoir judiciaire édicte les directives nécessaires à la mise en œuvre des mesures de publication et de protection des intérêts légitimes prévues aux
 alinéas 4 et 5. Elle est habilitée, après consultation du préposé cantonal, à apporter à ces mesures les dérogations qui s’imposeraient pour garantir une bonne administration de la
@@ -258,8 +261,8 @@ régi par la loi sur les archives publiques, du 1 er décembre 2000.(2)
 3 L’alinéa 2 s’applique également aux documents archivés avant l’entrée en vigueur de la présente loi.
 
 Chapitre IV(2) Médiation
-Art. 30(2) Procédure de médiation ou de préavis
 
+Art. 30(2) Procédure de médiation ou de préavis
 1 Le préposé cantonal est saisi par une requête écrite de médiation sommairement motivée, à l’initiative :
 a) d’un requérant dont la demande d’accès à un document n’est pas satisfaite;
 b) d’une institution ou d’un tiers opposé à une communication de documents susceptible de compromettre des intérêts protégés. (2)
@@ -339,9 +342,9 @@ A une autre institution publique soumise à la loi
 1 Sans préjudice, le cas échéant, de son devoir de renseigner les instances hiérarchiques supérieures dont elle dépend, une institution publique ne peut communiquer des données
 personnelles en son sein ou à une autre institution publique que si, cumulativement :
 a) l’institution requérante démontre que le traitement qu’elle entend faire des données sollicitées satisfait aux exigences prévues aux articles 35 à 38;
+
 b) la communication des données considérées n’est pas contraire à une loi ou un règlement.
 2 L'organe requis est tenu de s’assurer du respect des conditions posées à l’alinéa 1 et, une fois la communication effectuée, d’en informer le responsable sous la surveillance duquel il
-
 est placé, à moins que le droit de procéder à cette communication ne résulte déjà explicitement d’une loi ou d’un règlement.
 3 Les institutions publiques communiquent aux autorités judiciaires les données personnelles que celles-ci sollicitent aux fins de trancher les causes dont elles sont saisies ou de remplir
 les tâches de surveillance dont elles sont investies, sauf si le secret de fonction ou un autre secret protégé par la loi s’y oppose.
@@ -432,9 +435,9 @@ b) sur demande, les informations relatives au fichier considéré contenues dans
 Art. 45(2) Modalités
 La communication de ces données et informations doit être faite sous une forme intelligible et, en règle générale, par écrit et gratuitement.
 Art. 46(2) Restrictions
+
 1 L’accès aux données personnelles ne peut être refusé que si un intérêt public ou privé prépondérant le justifie, en particulier lorsque :
 a) il rendrait inopérantes les restrictions au droit d’accès à des dossiers qu’apportent les lois régissant les procédures judiciaires et administratives;
-
 b) la protection de données personnelles sensibles de tiers l’exige impérativement;
 c) le droit fédéral ou une loi cantonale le prévoit expressément.
 2 Un accès partiel ou différé doit être préféré à un refus d’accès dans la mesure où l’intérêt public ou privé opposé reste sauvegardé.
@@ -521,9 +524,9 @@ Art. 52(2) Coordination
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données
 personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 Art. 53(7) Désignation
+
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont
 immédiatement rééligibles.
-
 2 L’article 115A de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable.
 3 Pour le surplus, le Conseil d’Etat règle les modalités de l’élection.
 Art. 53A(7) Incompatibilité
@@ -620,10 +623,10 @@ b) les autres membres sont nommés par le Conseil d’Etat pour leurs compétenc
 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
 Art. 59(2) Attributions
 La commission consultative a pour attributions :
+
 a) sur requête des instances visées à l’article 50, alinéa 2, d’étudier et donner son avis sur tout objet touchant aux domaines de la protection des données, de la transparence et
 de l’archivage;
 b) d’encourager une politique dynamique et coordonnée en matière de protection des données, de transparence et d’archives;
-
 c) de donner son préavis avant toute destruction d’archives historiques;
 d) de prendre position sur le rapport annuel du Conseil d’Etat sur l’application de la législation relative aux archives publiques;
 e) de prendre position sur le rapport annuel du préposé cantonal.
@@ -707,10 +710,10 @@ d) l’exigence d’un « lien matériel étroit » entre différentes tâches p
 alinéa 4, 2e phrase;
 e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
 f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
+
 lettre a, et sa vérification par l’autorité requise, en application de l’article 39, alinéa 2 ab initio;
 g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
 h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
-
 3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la
 présente loi qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
 a) à se prévaloir de l’article 2A, alinéa 1, de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, même lorsque les informations ou les
@@ -787,3 +790,5 @@ a. : chap. I (d. : chap. II-VI >> chap. I-V du titre II), 30-31 ( d. : 32-36 >> 
 04.03.2013 04.03.2013
 7. n. : 53A, 68/6; n.t. : 53, 54/3
 20.09.2013 16.11.2013
+8. n. : 4/i
+20.09.2013 01.12.2013
