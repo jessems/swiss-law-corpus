@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.1"
 title: "Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123895/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/123898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22278"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Vereinbarung über das öffentliche Beschaffungswesen vom 15. März
 2 Die Vereinbarung hat folgenden Wortlaut:
 
 Interkantonale Vereinbarung
-über das öffentliche Beschaffungswesen7
+über das öffentliche Beschaffungswesen8
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
 
@@ -43,7 +43,7 @@ Government Procurement Agreement (GPA) und dem Abkommen
 zwischen der Europäischen Gemeinschaft und der Schweizerischen
 Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens ins kantonale Recht umsetzen.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 1
 
@@ -130,7 +130,7 @@ Staatsverträgen nicht erfassten Bereich unterschieden.
 internationalen Verträgen ins kantonale Recht umgesetzt.
 3 Im von Staatsverträgen nicht erfassten Bereich werden innerstaatliche Bestimmungen der Kantone harmonisiert.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 3
 
@@ -213,7 +213,7 @@ Art. 10 Ausnahmen
 a. Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen
 und Strafanstalten,
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 5
 
@@ -290,7 +290,7 @@ gemäss den internationalen Verträgen können sie im freihändigen Verfahren ve
 2 Aufträge im von Staatsverträgen nicht erfassten Bereich können
 gemäss den Schwellenwerten im Anhang 2 überdies im Einladungsoder im freihändigen Verfahren vergeben werden.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 7
 
@@ -366,7 +366,7 @@ Art. 17 Aufschiebende Wirkung
 
 Die Beschwerde hat keine aufschiebende Wirkung.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 9
 
@@ -432,7 +432,7 @@ wurden.
 Aufträgen, die vor dem Ende des Kalenderjahres, auf das der Austritt
 wirksam wird, ausgeschrieben werden.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 11
 
@@ -442,7 +442,7 @@ Vereinbarung über das öffentliche Beschaffungswesen
 
 Anhang 1
 Schwellenwerte im Staatsvertragsbereich
-a.8 Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
+a.9 Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
 Auftraggeberin
 Auftraggeber
 
@@ -479,7 +479,7 @@ Dienstleistungen
 700 000
 (400 000)
 
-b.8 Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft sind auch
+b.9 Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft sind auch
 folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 Auftraggeberin
 Auftraggeber
@@ -614,8 +614,8 @@ ab
 
 § 2. 1 Über Beschwerden gemäss Art. 15 der Interkantonalen
 Vereinbarung entscheidet das Verwaltungsgericht.
-2 Die Bestimmungen des Verwaltungsrechtspflegegesetzes5 über
-das Verwaltungsgericht als Beschwerdeinstanz finden ergänzend Anwendung.
+2 Die Bestimmungen des Verwaltungsrechtspflegegesetzes vom
+24. Mai 19595 über die Beschwerde vor Verwaltungsgericht finden ergänzend Anwendung.11
 § 3. 1 Die Auftraggeberinnen und Auftraggeber haften für Schaden, den sie durch einen Entscheid verursacht haben, dessen Rechtswidrigkeit vom Verwaltungsgericht festgestellt worden ist.
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen,
 die der Anbieterin oder dem Anbieter in Zusammenhang mit dem
@@ -624,12 +624,10 @@ Vergabe- und dem Rechtsmittelverfahren erwachsen sind.
 anwendbare Haftpflichtrecht.
 § 4. 1 Der Regierungsrat regelt in einer Verordnung6 die Einzelheiten des Beschaffungswesens, auch soweit es nicht von der Interkantonalen Vereinbarung erfasst ist.
 2 Die Verordnung bedarf der Genehmigung des Kantonsrates.
-3 Der Regierungsrat ordnet die Überwachung im Sinne von Abschnitt 6 der Interkantonalen Vereinbarung. Er kann insbesondere die
-Voraussetzungen für den Ausschluss von Anbieterinnen und Anbietern regeln. Zur Kontrolle, ob die Arbeitsschutzbestimmungen, die
-Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann
-eingehalten werden, kann er den Beizug Dritter vorsehen.
+3 Der Regierungsrat ordnet die Überwachung im Sinne von Abschnitt 6 der Interkantonalen Vereinbarung. Zur Kontrolle, ob die
+Arbeitsschutzbestimmungen, die Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann eingehalten werden, kann er den Beizug Dritter vorsehen.11
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 13
 
@@ -637,12 +635,61 @@ eingehalten werden, kann er den Beizug Dritter vorsehen.
 
 Vereinbarung über das öffentliche Beschaffungswesen
 
+§ 4 a.10 1 Die Vergabestelle schliesst Anbieterinnen und Anbieter
+aus einem laufenden Vergabeverfahren aus, wenn sie die Voraussetzungen für die Teilnahme am Verfahren nicht oder nicht mehr erfüllen
+oder wenn sie den rechtskonformen Ablauf des Vergabeverfahrens
+durch ihr Verhalten beeinträchtigen. Dies ist insbesondere dann der
+Fall, wenn die Anbieterin oder der Anbieter:
+a. die von der Vergabestelle festgelegten Kriterien zur Beurteilung
+ihrer oder seiner Eignung nicht oder nicht mehr erfüllt,
+b. wesentliche Formerfordernisse missachtet hat, insbesondere durch
+Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des Angebots oder des Antrags auf Teilnahme im selektiven Verfahren oder Änderung der Ausschreibungsunterlagen,
+c. die Anforderungen der Vergabestelle an die Angaben und Nachweise nicht erfüllt,
+d. ein ungewöhnlich niedriges Angebot einreicht, ohne nachzuweisen, dass die Teilnahmebedingungen eingehalten werden und die
+Auftragsbedingungen erfüllt werden können,
+e. sich in einem Konkursverfahren befindet,
+f. Steuern oder Sozialabgaben nicht bezahlt hat,
+g. die Grundsätze über die Beachtung der Arbeitsschutzbestimmungen und Arbeitsbedingungen für Arbeitnehmerinnen und Arbeitnehmer, über die Gleichbehandlung von Frau und Mann sowie die
+Vertraulichkeit von Informationen missachtet,
+h. gegen die Bestimmungen des Bundesgesetzes vom 17. Juni 2005
+über Massnahmen zur Bekämpfung der Schwarzarbeit7 verstossen
+hat,
+i. der Vergabestelle falsche Auskünfte erteilt hat,
+j. Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen
+oder erheblich beeinträchtigen,
+k. im Zusammenhang mit der Vergabe oder bei der Erfüllung öffentlicher Aufträge eine Straftat zum Nachteil der Auftraggeberin oder
+des Auftraggebers begangen oder gegen die anerkannten Berufsregeln verstossen hat,
+l. von der Vergabestelle angeordnete Kontrollen nicht zulässt.
+2 Die Vergabestelle kann den Zuschlag gegenüber der Anbieterin
+oder dem Anbieter unter den Voraussetzungen von Abs. 1 widerrufen.
+3 Unter den gleichen Voraussetzungen kann die Vergabestelle die
+Anbieterin oder den Anbieter aus einer ständigen Liste nach Art. 13
+lit. e der Interkantonalen Vereinbarung ausschliessen. Der Rechtsschutz richtet sich nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung.
+
+14
+
+Vereinbarung über das öffentliche Beschaffungswesen
+
+720.1
+
+§ 4 b.10 1 Unter den Voraussetzungen von § 4 a Abs. 1 lit. f, g, h, i,
+j, k oder l kann die Auftraggeberin oder der Auftraggeber eine Anbieterin oder einen Anbieter verwarnen oder in schweren Fällen für bis
+zu fünf Jahren von künftigen Vergaben der betreffenden Körperschaft
+ausschliessen.
+2 Über Beschwerden gegen Verfügungen nach Abs. 1 entscheidet
+das Verwaltungsgericht. Mit der Beschwerde können neben Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des Ermessens, die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts sowie die Unangemessenheit geltend gemacht
+werden. Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung. Die Bestimmungen des Verwaltungsrechtspflegegesetzes5 über die Beschwerde
+vor Verwaltungsgericht finden ergänzend Anwendung.
+3 Bei Ausschlüssen nach Abs. 1 auf Grundlage von § 4 a lit. j und k
+stellt die Auftraggeberin oder der Auftraggeber dem Kanton eine Kopie des rechtskräftigen Entscheids zu. Der Regierungsrat bezeichnet
+die zuständige Stelle.
+4 Der Kanton führt eine Liste über die in Kraft stehenden Ausschlüsse. Er kann Vergabestellen nach diesem Gesetz darüber Auskunft erteilen,
+a. ob eine Anbieterin oder ein Anbieter auf der Liste verzeichnet ist,
+b. auf welcher Grundlage und für welche Dauer ein Ausschluss verfügt wurde.
 § 5. Der Regierungsrat ist ermächtigt, spätere Anpassungen der
 Interkantonalen Vereinbarung, soweit sie nicht grundlegender Art
 sind, zu ratifizieren.
-§ 6. Der Regierungsrat kann das Gesetz über den Beitritt vom
-22. September 1996 zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 sowie die Submissionsverordnung vom 18. Januar 1997 aufheben, wenn sämtliche
-Kantone der IVöB vom 15. März 2001 beigetreten sind.
+§ 6.12
 
 1
 
@@ -652,9 +699,28 @@ In Kraft seit 1. Januar 2004 (OS 58, 364).
 4 ABl 2003, 767.
 5 LS 175.2.
 6 LS 720.11.
-7 Fassung gemäss Beschluss des InöB vom 15. März 2001 (SR 172.056.5).
-8 Fassung gemäss Beschluss des InöB vom 31. Mai 2010 (OS 65, 441). In Kraft
-seit 1. Juli 2010.
+7 SR 822.41.
 2
 
-14
+1. 1. 14 - 83
+
+15
+
+720.1
+
+8
+
+Vereinbarung über das öffentliche Beschaffungswesen
+
+Fassung gemäss Beschluss des InöB vom 15. März 2001 (SR 172.056.5).
+Fassung gemäss Beschluss des InöB vom 31. Mai 2010 (OS 65, 441). In Kraft
+seit 1. Juli 2010.
+10 Eingefügt durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft
+seit 1. Dezember 2013.
+11 Fassung gemäss G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft
+seit 1. Dezember 2013.
+12 Aufgehoben durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft
+seit 1. Dezember 2013.
+9
+
+16
