@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016"
 title: "Ordinanza del 9 aprile 1997 sui prodotti elettrici a bassa tensione (OPBT)"
 short: "OPBT"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20100701-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1016_1016_1016/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1016_1016_1016-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui prodotti elettrici a bassa tensione
 734.26
 
 (OPBT)
-del 9 aprile 1997 (Stato 1° luglio 2010)
+del 9 aprile 1997 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti
@@ -61,19 +61,19 @@ RS 930.11
 3
 RS 946.51
 4
-Nuovo testo giusta il n. II 1 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+Nuovo testo giusta il n. II 1 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
 5
 RS 734.5
 6
-Nuovo testo giusta il n. II 4 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
+Nuovo testo giusta il n. II 4 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità
 elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 
 1
 
 734.26
 
-Energia
+Impianti elettrici
 
 3 ...7
 
@@ -126,17 +126,16 @@ renza12.
 
 2
 
-Abrogato dal n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in materia di
-sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
+Abrogato dal n. I 1 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
+di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
 GU n. L 374 del 27.12.2006, pag. 10; consultabile all’indirizzo http://eur-lex-europa.eu
-Nuovo testo giusta il n. II 4 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
+Nuovo testo giusta il n. II 4 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità
 elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Le norme possono essere richieste presso il Centro svizzero d’informazioni sulle norme
-tecniche (switec), Bürglistrasse 29, 8400 Winterthur; tel. 052 224 54 54; www.snv.ch
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
-Prodotti elettrici a bassa tensione
+Prodotti elettrici a bassa tensione. O
 
 Art. 6
 
@@ -219,7 +218,7 @@ quanto le norme designate non siano state applicate;
 
 734.26
 
-Energia
+Impianti elettrici
 
 e.
 
@@ -277,10 +276,9 @@ nei relativi documenti.
 
 International Electrotechnical Commission.
 Comité Européen de Normalisation ELECtrotechnique.
-Le norme possono essere richieste presso il Centro svizzero d’informazioni sulle norme
-tecniche (switec), Bürglistrasse 29, 8400 Winterthur; tel. 052 224 54 54; www.snv.ch
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
-Prodotti elettrici a bassa tensione
+Prodotti elettrici a bassa tensione. O
 
 734.26
 
@@ -347,16 +345,17 @@ essere autorizzati in altro modo dal diritto svizzero.
 nel capoverso 1, deve dimostrare con verosimiglianza che le procedure applicate e le
 qualifiche di tale organismo sono conformi ai requisiti svizzeri (art. 18 cpv. 2
 LOTC).
-
 16
 17
+
 18
 19
 
 Nuova espr. giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
-piani (RU 2000 734).
+piani, in vigore il 1° marzo 2000 (RU 2000 734).
 Nuova espr. giusta l’art. 19 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
-piani (RU 2000 734). Di detta modifica è stato tenuto conto in tutto il presente testo.
+piani, in vigore il 1° marzo 2000 (RU 2000 734). Di detta mod. è tenuto conto in tutto il
+presente testo.
 [RU 1997 1008 , 2000 762 I n. 6 3012 art. 34 cpv. 3. RU 2009 6243]. Ora: O del 18 nov.
 2009 (RS 734.5).
 RS 946.512
@@ -366,7 +365,7 @@ RS 946.512
 734.26
 Art. 14
 
-Energia
+Impianti elettrici
 
 Validità dell’autorizzazione
 
@@ -386,7 +385,8 @@ Contrassegno di sicurezza
 
 1 Il contrassegno di sicurezza facoltativo ha la forma seguente:
 
-. c  1,3
+c
+ 1,3
 d
 
 2 Se tecnicamente non è possibile apporre il contrassegno di cui al capoverso 1, l’or-
@@ -419,7 +419,7 @@ b.
 
 sono stati adottati i provvedimenti necessari per proteggere persone e cose.
 
-Prodotti elettrici a bassa tensione
+Prodotti elettrici a bassa tensione. O
 
 734.26
 
@@ -473,17 +473,18 @@ alla persona che immette in commercio. Un prodotto a bassa tensione scelto dall�
 20
 21
 
-Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+Nuovo testo giusta il n. I 1 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
-Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+Nuovo testo giusta il n. I 1 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
 7
 
 734.26
-Art. 21
 
-Energia
+Impianti elettrici
+
+Art. 21
 
 Provvedimenti
 
@@ -497,27 +498,31 @@ capoversi 2–5 LSPro.22
 internazionale conformemente all’articolo 22 LOTC.
 
 Capitolo 6: Emolumenti e disposizioni penali24
-Art. 22
+Art. 2225
 
 Emolumenti
 
-Per le sue decisioni relative al controllo dei prodotti a bassa tensione, l’organo di
-controllo riscuote un emolumento secondo le disposizioni del regolamento applicabile. Quest’ultimo è applicabile per analogia ai contrassegni di sicurezza facoltativi.
-Art. 2325
+1 Conformemente alle disposizioni del regolamento applicabile, gli organi di control-
+
+lo riscuotono un emolumento e addebitano i costi alle persone interessate per:
+a.
+
+i controlli se risulta che il prodotto non è conforme alle prescrizioni;
+
+b.
+
+le decisioni prese nell’ambito del controllo di prodotti a bassa tensione.
+
+2 La presente regolamentazione si applica per analogia anche ai contrassegni di
+
+sicurezza facoltativi.
+Art. 2326
 Art. 24
 
 Disposizioni penali
 
 Chiunque, intenzionalmente o per negligenza, utilizzi il contrassegno di sicurezza
 facoltativo senza autorizzazione, è punito secondo l’articolo 55 LIE.
-
-Capitolo 7: Disposizioni finali
-Art. 2526
-Art. 26
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° maggio 1997.
 
 22
 23
@@ -527,36 +532,51 @@ La presente ordinanza entra in vigore il 1° maggio 1997.
 
 8
 
-Nuovo testo giusta il n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in
+Nuovo testo giusta il n. I 1 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
-Abrogato dal n. I 1 dell'O dell'11 giu. 2010 che adegua le ordinanze settoriali in materia di
-sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
-Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2000 (RU 2000 762).
-Abrogato dal n. I 3 dell’O del 2 feb. 2000 (RU 2000 762).
-Abrogato dal n. IV 23 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Abrogato dal n. I 1 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
+di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2000, in vigore dal 1° mar. 2000
+(RU 2000 762).
+Nuovo testo giusta il n. 2 dell’all. dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
+Abrogato dal n. I 3 dell’O del 2 feb. 2000, con effetto dal 1° mar. 2000 (RU 2000 762).
 
-Prodotti elettrici a bassa tensione
+Prodotti elettrici a bassa tensione. O
 
 734.26
-Allegato
 
-Abrogazione e modifica del diritto vigente
-1. L’ordinanza del 7 dicembre 199227 sui prodotti elettrici a bassa tensione è
-abrogata.
-2. a 5.
-...28
+Capitolo 7: Disposizioni finali
+Art. 2527
+Art. 26
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 1997.
 
 27
-28
 
-[RU 1992 2504]
-Le modifiche possono essere consultate alla RU 1997 1016.
+Abrogato dal n. IV 23 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 9
 
 734.26
 
+Impianti elettrici
+
+Allegato
+
+Abrogazione e modifica del diritto vigente
+1. L’ordinanza del 7 dicembre 199228 sui prodotti elettrici a bassa tensione è
+abrogata.
+2. a 5.
+...29
+
+28
+29
+
 10
 
-Energia
+[RU 1992 2504]
+Le mod. possono essere consultate alla RU 1997 1016.
