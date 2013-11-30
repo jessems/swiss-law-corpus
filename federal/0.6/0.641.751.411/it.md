@@ -4,8 +4,8 @@ sr: "0.641.751.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/83"
 title: "Accordo del 29 gennaio 2010 relativo al Trattato tra la Confederazione Svizzera e il Principato del Liechtenstein concernente le tasse ecologiche nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-83-20120701-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-83-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso il 29 gennaio 2010
 Applicato a titolo provvisorio dal 1° febbraio 2010
 In vigore dal 14 aprile 20112
 
-(Stato 1° luglio 2012)
+(Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero
 e
@@ -39,11 +39,10 @@ Diritto applicabile
 
 1) Il Principato del Liechtenstein recepisce nel proprio diritto interno conformemente alle seguenti disposizioni le prescrizioni della legislazione federale svizzera
 sulle tasse ecologiche.
-2) La legislazione federale svizzera sulle tasse ecologiche determinante all’entrata
-in vigore del presente Accordo è menzionata nell’Allegato I del presente Accordo.
-L’Allegato II elenca gli atti normativi della legislazione federale svizzera direttamente applicabili nel Liechtenstein in relazione con le tasse ecologiche. La Svizzera
-comunica al Liechtenstein per via diplomatica le modifiche degli atti normativi della
-legislazione federale svizzera menzionati negli allegati.
+2)4 La pertinente legislazione federale svizzera in materia di tasse ecologiche è
+menzionata nell’Allegato I del presente Accordo. L’Allegato II elenca la legislazione federale svizzera direttamente applicabile nel Liechtenstein in relazione alle
+tasse ecologiche. La Svizzera comunica al Liechtenstein per via diplomatica le
+modifiche della legislazione federale svizzera menzionata negli allegati.
 3) Le competenti autorità federali svizzere informano tempestivamente le competenti autorità del Liechtenstein in merito all’introduzione di nuove tasse ecologiche
 in Svizzera e ai corrispondenti atti normativi della legislazione federale che vanno
 comunque inseriti negli Allegati I e II al presente Accordo.
@@ -56,6 +55,9 @@ Raccolta.
 RU 2011 1597
 3
 RS 0.641.751.41
+4
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
 
 1
 
@@ -76,7 +78,10 @@ Liechtenstein nel nome e su mandato di quest’ultimo. È fatto salvo il capover
 Le succitate autorità applicano la pertinente legislazione materiale del Liechtenstein,
 ma il pertinente diritto di procedura svizzero. I rimedi giuridici sono disciplinati dal
 diritto svizzero.
-2) Le autorità competenti del Liechtenstein eseguono la legislazione con competenze analoghe a quelle delle corrispondenti autorità dei Cantoni svizzeri ed eseguono le disposizioni sulla ripartizione e sull’impiego dei proventi della tassa sul CO2.
+2)5 Le autorità competenti del Liechtenstein eseguono la legislazione in analogia alle
+competenze delle corrispondenti autorità dei Cantoni svizzeri, nonché le disposizioni
+sulla ripartizione e sull’utilizzo dei proventi sia nel campo della tassa sul CO2 sia in
+quello delle sanzioni per la riduzione delle emissioni di CO2 delle automobili.
 3) I reati contro la legislazione del Liechtenstein emanata sulla base del presente
 Accordo sono perseguiti e giudicati dalle competenti autorità federali svizzere e
 dalle competenti autorità del Principato in base alla pertinente legislazione del
@@ -84,39 +89,43 @@ Liechtenstein. In tale ambito, le autorità competenti applicano il pertinente d
 procedura, svizzero o del Liechtenstein. I rimedi giuridici sono retti dal diritto applicabile.
 
 Capitolo II:
-Tasse ecologiche senza le tasse destinate a ridurre le emissioni di CO24
+Tasse ecologiche senza le tasse destinate a ridurre le emissioni di CO26
 Art. 3
 
 Indennizzo per gli oneri di esecuzione
 
 Le autorità del Liechtenstein sono indennizzate come i Cantoni svizzeri per gli oneri
 derivanti dall’esecuzione della legislazione sulle tasse ecologiche.
-Art. 4
 
-Ripartizione dei proventi delle tasse per il finanziamento di provvedimenti ambientali
-
-1) I proventi delle tasse per il finanziamento di provvedimenti ambientali incassate
-sui territori dei due Stati e e alla frontiera sono versati in una cassa comune da
-istituirsi presso il Dipartimento federale delle finanze.
-2) La cassa comune compensa a ciascuno Stato contraente le prestazioni che secondo le rispettive legislazioni danno diritto a compensazione.
-4
+5
+6
 
 2
 
-Nuovo testo giusto l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
 (RU 2012 4101).
 
-Tasse ecologiche nel Principato del Liechtenstein.
-Acc. con il Liechtenstein
+Tasse ecologiche. Acc. con il Liechtenstein
 
-Art. 5
+Art. 4
 
 0.641.751.411
 
+Ripartizione dei proventi delle tasse per il finanziamento di provvedimenti ambientali
+
+1)7 I proventi delle tasse per il finanziamento di provvedimenti ambientali incassate
+sui territori dei due Stati contraenti e alla frontiera doganale sono versati in una
+cassa comune istituita dalla Confederazione svizzera.
+2) La cassa comune compensa a ciascuno Stato contraente le prestazioni che secondo le rispettive legislazioni danno diritto a compensazione.
+Art. 5
+
 Ripartizione dei proventi delle tasse ecologiche d’incentivazione
 
-1) I proventi delle tasse ecologiche d’incentivazione incassate sui territori dei due
-Stati e alla frontiera sono versati in una cassa comune da istituirsi presso il Dipartimento federale delle finanze.
+1)8 I proventi delle tasse ecologiche d’incentivazione incassati sui territori dei due
+Stati contraenti e alla frontiera doganale sono versati in una cassa comune istituita
+dalla Confederazione svizzera.
 2) Ciascuno Stato contraente riceve ogni anno dalla cassa comune la quota del
 provento netto delle tasse ecologiche di incentivazione che corrisponde al rapporto
 tra il suo numero di abitanti e il numero totale di abitanti dei due Stati secondo gli
@@ -126,8 +135,8 @@ costi di esecuzione dell’Amministrazione delle dogane e delle altre autorità 
 
 Capitolo III:
 Disposizioni particolari relative alle tasse destinate a ridurre
-le emissioni di CO25
-Art. 5a6
+le emissioni di CO29
+Art. 5a10
 
 Ripartizione dei proventi della sanzione destinata a ridurre le
 emissioni di CO2 delle automobili
@@ -138,22 +147,17 @@ istituirsi presso la Confederazione Svizzera.
 2) Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo
 la formula che figura nell’Allegato IV al presente Accordo. Eventuali differenze in
 base ai conteggi finali disponibili solo dopo la chiusura dei conti dell’anno di riscossione sono compensate con la quota dell’anno successivo.
-Art. 5b7
 
-Campo d’applicazione delle disposizioni destinate a ridurre
-le emissioni di CO2 delle automobili
-
-Ai fini dell’applicazione delle disposizioni svizzere destinate a ridurre le emissioni
-di CO2 delle automobili, le importazioni in Liechtenstein sono equiparate alle importazioni in Svizzera e le immatricolazioni in Liechtenstein alle immatricolazioni in
-Svizzera.
-
-5
-6
 7
+8
+9
+10
 
-Nuovo testo giusto l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
-(RU 2012 4101).
-Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
 (RU 2012 4101).
 Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
 (RU 2012 4101).
@@ -161,49 +165,138 @@ Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 20
 3
 
 0.641.751.411
-Art. 6
+Art. 5b11
 
 Imposte indirette
 
+Campo d’applicazione delle disposizioni destinate a ridurre
+le emissioni di CO2 delle automobili
+
+Ai fini dell’applicazione delle disposizioni svizzere destinate a ridurre le emissioni
+di CO2 delle automobili, le importazioni in Liechtenstein sono equiparate alle importazioni in Svizzera e le immatricolazioni in Liechtenstein alle immatricolazioni in
+Svizzera.
+Art. 6
+
 Ripartizione dei proventi della tassa sul CO2
 
-1) I proventi della tassa sul CO2 incassata nei territori dei due Stati contraenti e alla
-frontiera sono versati in una cassa comune da istituirsi presso il Dipartimento federale delle finanze.
-2) Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo
-la formula che figura nell’Allegato III al presente Accordo.
+1)12 I proventi della tassa sul CO2 incassati nei territori dei due Stati contraenti e alla
+frontiera doganale sono versati in una cassa comune istituita dalla Confederazione
+svizzera.
+
+2)13 Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo
+la formula che figura nell’Allegato III al presente Accordo. Eventuali differenze in
+base ai conteggi finali disponibili solo dopo la chiusura dei conti relativi all’anno di
+riscossione sono compensate con la quota dell’anno successivo.
 3) Per la ridistribuzione della tassa sul CO2 alle imprese situate nel Liechtenstein
 valgono i principi applicati a tal fine in Svizzera.
-Art. 7
+Art. 714
 
-Attribuzione dei diritti di emissione
+Trasferimento a titolo compensativo di diritti statali di emissione
+per il periodo 2008–2012
 
 1) Le autorità federali svizzere competenti attribuiscono diritti di emissione svizzeri
-alle imprese del Liechtenstein esentate dalla tassa sul CO2. I relativi emolumenti e
-condizioni sono retti dall’ordinanza del Dipartimento federale dell’ambiente, dei
-trasporti, dell’energia e della comunicazione (DATEC) sul Registro nazionale dello
-scambio di quote di emissioni.
+alle imprese del Liechtenstein esentate dalla tassa sul CO2 nel periodo 2008–2012. I
+relativi emolumenti e condizioni sono retti dalla pertinente legislazione federale
+svizzera.
 2) Le autorità federali svizzere competenti registrano tutte le operazioni connesse
-con l’attribuzione di diritti di emissione svizzeri a imprese del Liechtenstein e la loro
-restituzione alle autorità federali. Se, alla fine del periodo 2008–2012, risulta che in
-questo arco di tempo le emissioni totali delle imprese del Liechtenstein esentate
-dalla tassa sul CO2 differiscono dal totale dei diritti di emissione che la Svizzera ha
-attribuito a queste imprese, le competenti autorità svizzere e del Liechtenstein compiono un corrispondente trasferimento a titolo compensativo di diritti di emissione
-statali (Assigned Amount Units, AAU).
-Art. 8
+con l’attribuzione di diritti di emissione svizzeri a imprese del Liechtenstein nonché
+la restituzione alle autorità federali dei diritti di emissione e dei certificati esteri. Tra
+le competenti autorità del Liechtenstein e le competenti autorità federali svizzere si
+procede ad un trasferimento a titolo compensativo dei diritti statali di emissione
+(Assigned Amount Units, AAU), qualora alla fine del periodo 2008–2012 risulti che
+le emissioni totali delle imprese del Liechtenstein esentate dalla tassa sul CO2 per
+questo periodo differiscano dal totale dei diritti di emissione che la Svizzera ha
+attribuito loro.
 
-Esercenti di impianti secondo la legge sullo scambio di quote
-di emissioni
+11
+12
+13
+14
 
-Le imprese del Liechtenstein le cui attività rientrano nel campo d’applicazione
-dell’allegato alla legge del Liechtenstein del 23 novembre 2007 sullo scambio di
-quote di emissioni (Emissionshandelgesetz) non possono assumere nei confronti
-delle competenti autorità federali svizzere impegni volti a limitare le loro emissioni
-di CO2, non ricevono diritti di emissione e sono escluse dalla ridistribuzione della
-tassa sul CO2. Se queste imprese forniscono le prove necessarie e presentano un
-attestato delle competenti autorità del Liechtenstein a conferma del fatto che le loro
-attività devono essere approvate secondo la succitata legge del Principato,
+4
+
+Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
+(RU 2012 4101).
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+
+Tasse ecologiche. Acc. con il Liechtenstein
+
+Art. 7a15
+
+0.641.751.411
+
+Certificati di riduzione delle emissioni e pagamento di sanzioni
+nel periodo 2013–2020
+
+1) Nei casi in cui è prevista la consegna di certificati di riduzione delle emissioni
+per ottemperare parzialmente all’obbligo assunto nei confronti delle competenti
+autorità federali svizzere di riduzione delle emissioni di gas a effetto serra o per
+compensare una sanzione in caso di mancata osservanza di tale obbligo, le imprese
+del Liechtenstein consegnano alle competenti autorità svizzere il numero necessario
+di certificati di riduzione delle emissioni.
+2) Al termine del periodo 2013–2020 le competenti autorità federali svizzere
+trasferiscono alle competenti autorità del Liechtenstein tutti i certificati di riduzione
+delle emissioni che sono stati loro consegnati dalle imprese del Liechtenstein nel
+periodo 2013–2020 in parziale adempimento dell’obbligo di riduzione delle emissioni di gas a effetto serra o per compensare una sanzione in caso di mancata ottemperanza a simile obbligo.
+3) I certificati di riduzione delle emissioni corrispondono ad accrediti di emissioni
+secondo il diritto del Liechtenstein.
+4) In caso di sanzione le imprese del Liechtenstein trasferiscono il relativo importo
+alle competenti autorità federali svizzere.
+5) Al temine del periodo 2013–2020 le competenti autorità federali svizzere trasferiscono alle competenti autorità del Liechtenstein eventuali sanzioni che sono state
+corrisposte da imprese del Liechtenstein nell’ambito della tassa sul CO2.
+Art. 7b16
+
+Conferme di riduzione delle emissioni nel Liechtenstein
+per il periodo 2013–2020
+
+Le imprese del Liechtenstein che si sono impegnate a ridurre le emissioni a effetto
+serra nel periodo 2013–2020 possono, analogamente alla corrispondente procedura
+per le imprese in Svizzera, richiedere alle competenti autorità federali svizzere
+conferme di ulteriori riduzioni delle emissioni.
+Art. 817
+
+Esercenti di impianti secondo la legge del Liechtenstein sullo
+scambio di quote di emissioni
+
+Le imprese del Liechtenstein le cui attività rientrano nel campo d’applicazione della
+legge del Liechtenstein sullo scambio di quote di emissioni (Emissionshandelsgesetz) non possono assumere nei confronti delle competenti autorità federali svizzere impegni volti a limitare le loro emissioni di CO2. Se queste imprese forniscono
+le prove necessarie e presentano un attestato delle competenti autorità del Liechtenstein a conferma del fatto che le loro attività sono soggette all’obbligo di autorizzazione secondo la legge del Liechtenstein sullo scambio di quote di emissioni,
+15
+16
+17
+
+Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+
+5
+
+0.641.751.411
+
+Imposte indirette
+
 l’Amministrazione federale delle dogane rimborsa loro le tasse che hanno già
-pagato.
+versato.
+Art. 8a18
+
+Obbligo di compensazione per carburanti
+
+1) Il Liechtenstein garantisce alla Svizzera l’adozione di misure i cui effetti corrispondano alle disposizioni in Svizzera per la compensazione di emissioni a effetto
+serra prodotte dall’utilizzazione a scopo energetico di carburanti fossili.
+2) Quale base per il calcolo della quantità di emissioni di gas a effetto serra da
+compensare nel Liechtenstein sono prese in considerazione le emissioni di gas a
+effetto serra generate dalle quantità di carburanti fossili vendute nel Liechtenstein.
+3) Nel calcolo delle quantità di emissioni di gas a effetto serra da compensare in
+Svizzera le competenti autorità federali svizzere tengono conto delle quantità di
+carburanti determinate secondo il capoverso 2.
 
 Capitolo IV: Disposizioni finali
 Art. 9
@@ -212,13 +305,6 @@ Collaborazione tra autorità
 
 1) Le autorità competenti dei due Stati contraenti si prestano reciproca assistenza
 nell’espletamento dei loro compiti.
-4
-
-Tasse ecologiche nel Principato del Liechtenstein.
-Acc. con il Liechtenstein
-
-0.641.751.411
-
 2) Scambiano comunicazioni sui dati inesatti, incompleti o che danno adito a dubbi
 relativi alle persone e alle imprese assoggettate alle tasse ecologiche. Le competenti
 autorità federali svizzere informano le competenti autorità del Liechtentstein in
@@ -239,7 +325,18 @@ Art. 11
 Tribunale arbitrale
 
 1) Il Tribunale arbitrale (art. 3 del Trattato) è composto di caso in caso, a richiesta
-di uno Stato contraente; a tale riguardo ciascuno Stato contraente nomina un membro e i due membri così nominati designano di comune intesa il cittadino di uno
+di uno Stato contraente; a tale riguardo ciascuno Stato contraente nomina un mem18
+
+6
+
+Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+
+0.641.751.411
+
+Tasse ecologiche. Acc. con il Liechtenstein
+
+bro e i due membri così nominati designano di comune intesa il cittadino di uno
 Stato terzo come presidente; quest’ultimo sarà nominato dai governi dei due Stati
 contraenti. I membri sono nominati entro tre mesi dal momento in cui uno Stato
 contraente ha comunicato all’altro l’intenzione di sottoporre la controversia a un
@@ -259,13 +356,6 @@ Art. 12
 Entrata in vigore e validità
 
 1) Come il Trattato, il presente Accordo è applicato a titolo provvisorio dal 1° febbraio 2010.
-
-5
-
-0.641.751.411
-
-Imposte indirette
-
 2) Entra in vigore simultaneamente al Trattato.
 3) Vige fintanto che ha vigore il Trattato.
 In fede di che, i plenipotenziari hanno firmato il presente Accordo.
@@ -281,51 +371,53 @@ Paul Seger
 
 Hubert Büchel
 
-6
-
-Tasse ecologiche nel Principato del Liechtenstein.
-Acc. con il Liechtenstein
-
-0.641.751.411
-
-Allegato I8
-(Legislazione federale svizzera)
-Legge federale del 7 ottobre 1983 sulla protezione dell’ambiente (legge sulla protezione dell’ambiente, LPAmb; RS 814.01), articolo 32e capoversi 1 e 2, articolo 35a
-capoversi 1‒8, articolo 35b capoversi 1‒4, articolo 35bbis capoversi 1‒5, articolo 35c, articolo 54, articolo 61 capoverso 1 lettera i e capoversi 2‒3, articolo 61a
-e articolo 62 capoverso 2.
-Legge federale dell’8 ottobre 1999 sulla riduzione delle emissioni di CO2 (legge sul
-CO2; RS 641.71), articolo 1, articolo 2 capoversi 1, 2 e 7, articolo 7 capoversi 1–3,
-articoli 8 e 9, articolo 10 capoversi 1, 2, 4 e 5, articolo 11, articolo 11d capoverso 1,
-articoli 11e–11g, articoli 12–14.
-Ordinanza del 26 settembre 2008 sulla tassa per il risanamento dei siti contaminati
-(OTarSi; RS 814.681), articolo 1 lettera a, articolo 2, articolo 3 capoverso 1 lettere b
-e c, capoversi 2 e 3, articoli 4‒8 e articolo 17 capoverso 1.
-Ordinanza del 12 novembre 1997 relativa alla tassa d’incentivazione sui composti
-organici volatili (OCOV; RS 814.018), articoli 1−3, articolo 4 capoversi 1 e 1bis,
-articoli 6−22b e allegati 1 e 2.
-Ordinanza del 12 novembre 1997 relativa alla tassa d’incentivazione sull’olio da
-riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento
-(OHEL; RS 814.019), articoli 1, 2 capoverso 1, articoli 3 e 3a.
-Ordinanza del 15 ottobre 2003 concernente la tassa d’incentivazione sulla benzina e
-sull’olio diesel con un tenore di zolfo superiore allo 0,001 per cento (OBDZ;
-RS 814.020), articolo 1, 2 capoverso 1, articoli 3 e 4.
-Ordinanza dell’8 giugno 2007 relativa alla tassa sul CO2 (Ordinanza sul CO2;
-RS 641.712), articoli 1−24, 26−29, 31, 32 e allegato.
-Ordinanza del 22 giugno 2005 sul computo delle riduzioni delle emissioni conseguite all’estero (Ordinanza sul computo delle riduzioni di CO2; RS 641.711.1), articoli 2, 4, 5 capoverso 2, articolo 6.
-Ordinanza del 16 dicembre 2011 sulla riduzione delle emissioni di CO2 delle automobili (RS 641.714), articoli 1 e 2, articolo 3 capoversi 1, 3 e 4, articoli 4–25, articolo 28, articolo 30 capoverso 2 lettera b e allegato 2.
-
-8
-
-Aggiornato dall’art. 2 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
-(RU 2012 4101).
-
 7
 
 0.641.751.411
 
 Imposte indirette
 
-Allegato II9
+Allegato I19
+(Pertinente legislazione federale svizzera)
+Legge federale del 7 ottobre 1983 sulla protezione dell’ambiente (legge sulla protezione dell’ambiente, LPAmb; RS 814.01), articolo 32e capoversi 1 e 2, articolo 35a
+capoversi 1‒8, articolo 35b capoversi 1‒4, articolo 35bbis capoversi 1‒5, articolo 35c, articolo 54, articolo 61 capoverso 1 lettera i e capoversi 2 e 3, articolo 61a
+e articolo 62 capoverso 2.
+Legge federale del 23 dicembre 2011 sulla riduzione delle emissioni di CO2 (legge
+sul CO2; RS 641.71), articolo 1, articolo 2 capoversi 1 e 2, articolo 3 capoverso 1,
+articolo 7 capoverso 1, articolo 10 capoverso 1, articoli 11‒13, articoli 29 e 30,
+articolo 31 capoversi 1–3, 5 e 6, articolo 32 capoverso 1, articolo 33, articolo 36
+capoverso 3, articolo 38, articoli 42–45, articolo 49.
+Ordinanza del 26 settembre 2008 sulla tassa per il risanamento dei siti contaminati
+(OTarSi; RS 814.681), articolo 1 lettera a, articolo 2, articolo 3 capoverso 1 lettere
+b–c, capoversi 2 e 3, articoli 4‒8 e articolo 17 capoverso 1.
+Ordinanza del 12 novembre 1997 relativa alla tassa d’incentivazione sui composti
+organici volatili (OCOV; RS 814.018), articoli 1−3, articolo 4 capoversi 1, 2
+lettera b e 4, articoli 6−9b, articolo 9c capoverso 1, articoli 9d–9h, articoli 10–22b e
+allegati 1–3.
+Ordinanza del 12 novembre 1997 relativa alla tassa d’incentivazione sull’olio da
+riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento
+(OHEL; RS 814.019), articolo 1, articolo 2 capoverso 1 e articoli 3 e 3a.
+Ordinanza del 15 ottobre 2003 concernente la tassa d’incentivazione sulla benzina e
+sull’olio diesel con un tenore di zolfo superiore allo 0,001 per cento (OBDZ;
+RS 814.020), articolo 1, articolo 2 capoverso 1 e articoli 3 e 4.
+Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO2 (ordinanza
+sul CO2; RS 641.711), articolo 1, articolo 2 lettere a–b, articolo 4, articoli 12 e 13,
+articoli 17–36, articoli 66–70, articoli 72–78, articolo 79 lettere a–c ed e–g, articoli 86–95, articolo 96 capoversi 1 e 2 lettera c, articoli 97–103, articoli 124–127,
+articolo 130 capoversi 1–3 e 6, articolo 133, articolo 134 capoverso 1 lettere a–b
+numero 2, lettere c–d, capoverso 2, articolo 135 lettere b–e, articolo 139, articolo 141, articolo 144 nonché allegati 1, 2, 4, 7, 10 e 11.
+
+19
+
+8
+
+Nuovo testo giusta l’art. 2 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+
+Tasse ecologiche. Acc. con il Liechtenstein
+
+0.641.751.411
+
+Allegato II20
 (Legislazione federale svizzera direttamente applicabile)
 Legge federale del 20 dicembre 1968 sulla procedura amministrativa (PA;
 RS 172.021).
@@ -336,28 +428,27 @@ Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA;
 RS 313.0).
 Ordinanza del 16 dicembre 1985 contro l’inquinamento atmosferico (OIAt;
 RS 814.318.142.1), articolo 2 capoverso 1, articoli 3, 4, 6 e allegato 1 numero 32.
-Ordinanza del DATEC del 27 settembre 2007 relativa al Registro nazionale dello
-scambio di quote di emissioni (RS 641.712.2).
 Ordinanza del 3 giugno 2005 sugli emolumenti dell’Ufficio federale dell’ambiente
 (OE-UFAM; RS 814.014), articoli 1−9.
 Ordinanza del 19 giugno 1995 concernente l’approvazione del tipo di veicoli stradali
 (OATV; RS 741.511).
 Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa
 (RS 172.041.0), articolo 13.
+Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO2 (Ordinanza
+sul CO2), allegato 5.
+
+20
+
+Nuovo testo giusta l’art. 2 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
 
 9
 
-8
-
-Aggiornato dall’art. 2 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
-(RU 2012 4101).
-
-Tasse ecologiche nel Principato del Liechtenstein.
-Acc. con il Liechtenstein
-
 0.641.751.411
 
-Allegato III
+Imposte indirette
+
+Allegato III21
 (Formule di calcolo concernenti la tassa sul CO2)
 La quota spettante al Liechtenstein della cassa comune istituita conformemente
 all’articolo 6 capoverso 1 del presente Accordo è calcolata applicando la formula:
@@ -384,8 +475,7 @@ anno
 
 XFL i
 
-quota in franchi svizzeri della cassa comune di cui all’articolo 6
-capoverso 1 spettante al Liechtenstein per l’anno i
+quota in franchi svizzeri della cassa comune di cui all’articolo 6 capoverso 1 spettante al Liechtenstein per l’anno i
 
 ECHi
 
@@ -416,19 +506,24 @@ aliquota della tassa nell’anno i in franchi svizzeri/tonnellata di emissioni d
 VAi
 
 indennizzo dell’onere assunto dalle autorità esecutive svizzere
-nell’anno i secondo l’articolo 30 dell’ordinanza svizzera sul CO2,
-stato 1° luglio 2007 (RU 2007 2915).
+nell’anno i secondo l’articolo 30 dell’ordinanza svizzera sul CO2 nella
+versione dell’8 giugno 2007, (RU 2007 2915).
 
-L’UFAM e l’AFU si comunicano i valori effettivi rilevati ogni anno entro il
-15 aprile dell’anno successivo.
+L’Ufficio federale dell’ambiente (UFAM) e l’Amt für Umwelt (AU) si comunicano
+reciprocamente i valori concreti per ogni anno entro il 15 aprile dell’anno successivo.
 
-9
+21
+
+10
+
+Nuovo testo giusta l’art. 2 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013
+(RU 2013 4031).
+
+Tasse ecologiche. Acc. con il Liechtenstein
 
 0.641.751.411
 
-Imposte indirette
-
-Allegato IV10
+Allegato IV22
 (Formula di calcolo concernente i proventi della sanzione destinata a ridurre le
 emissioni di CO2 delle automobili)
 La quota spettante al Liechtenstein della cassa comune istituita conformemente
@@ -440,12 +535,12 @@ XGFL + XDFL
 XGFL e XDFL sono calcolati applicando le formule:
 Grandi importatori:
 
-XGFL 
-
 IGTFL * SGFL / CH VKGI  GI FL
 
 IGTFL / CH
 GI FL / CH
+
+XGFL 
 
 Piccoli importatori:
 XDFL 
@@ -495,17 +590,16 @@ GIFL
 = numero di grandi importatori in Liechtenstein nell’anno civile di
 computo
 
-10
-
-10
+22
 
 Introdotto dall’art. 2 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012
 (RU 2012 4101).
 
-Tasse ecologiche nel Principato del Liechtenstein.
-Acc. con il Liechtenstein
+11
 
 0.641.751.411
+
+Imposte indirette
 
 GIFL/CH
 
@@ -533,10 +627,4 @@ delle strade (USTRA) per il computo delle automobili immatricolate
 in Liechtenstein e in Svizzera da piccoli importatori nell’anno civile
 di computo
 
-11
-
-0.641.751.411
-
 12
-
-Imposte indirette
