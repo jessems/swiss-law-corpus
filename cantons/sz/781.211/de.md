@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "781.211"
 title: "Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/84323/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/84324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17071"
 format: "pdf-layout"
 ---
@@ -15,15 +15,17 @@ format: "pdf-layout"
 
 Der Regierungsrat,
 
-gestützt auf § 29 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^2] vom 27. November 1986 sowie in Ausführung von Art. 36 und Art. 53 Abs. 6 der Verordnung über die Personenbeförderungskonzession[^3] vom 25. November 1998,[^4]
+in Ausführung von Art. 36 der Verordnung über die Personenbeförderung vom 4. November 2009 (VPB),[^2]
 
 beschliesst:
 
-###### § 1[^5] Zuständigkeit
+###### § 1[^3] Zuständigkeit
 
-Das Baudepartement entscheidet über Bewilligungen gemäss Art. 6 Abs. 2 so- wie Art. 32 bis 35 der Verordnung über die Personenbeförderungskonzession (VPK).
+<sup>1</sup> Das Baudepartement entscheidet über Bewilligungen gemäss Art. 7 und Art. 30 - 35 VPB.
 
-###### § 2 Gesuche
+<sup>2</sup> Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder Schiffe obliegt der nach der Gesetzgebung zuständigen kantonalen Behörde.
+
+###### § 2[^4] Gesuche
 
 <sup>1</sup> Bewilligungsgesuche sind dem Baudepartement spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
 
@@ -38,7 +40,7 @@ Das Baudepartement entscheidet über Bewilligungen gemäss Art. 6 Abs. 2 so- wie
 - 7. Zeitpunkt der vorgesehenen Betriebsaufnahme;
 - 8. gewünschte Bewilligungsdauer;
 - 9. Fahrplan und Tarif;
-- 10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge;
+- 10. Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge oder Schiffe;
 - 11. Angaben zur Art der Bewilligung;
 - 12. bei Änderungen zusätzlich deren Umschreibung;
 - 13. bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss Ziffer 1-10 über den künftigen Inhaber oder die Inhaberin der Bewilligung.
@@ -49,13 +51,11 @@ Das Baudepartement entscheidet über Bewilligungen gemäss Art. 6 Abs. 2 so- wie
 
 Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 
-SRSR 31.1.2000 1
+###### § 4[^5] Unterhalts- und Meldepflicht
 
-###### § 4 Unterhalts- und Meldepflicht
+<sup>1</sup> Die verwendeten Fahrzeuge und Schiffe sind ständig in gutem Zustand zu halten.
 
-<sup>1</sup> Die verwendeten Fahrzeuge sind ständig in gutem Zustand zu halten.
-
-<sup>2</sup> Fahrzeugwechsel und andere wesentliche Änderungen, die Angaben gemäss § 2 betreffen, sind dem Baudepartement umgehend zu melden.
+<sup>2</sup> Der Wechsel des Fahrzeuges oder Schiffes sowie andere wesentliche Änderungen, die Angaben gemäss § 2 betreffen, sind dem Baudepartement umgehend zu melden.
 
 ###### § 5 Verzicht
 
@@ -65,13 +65,11 @@ Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht auf die Bewil
 
 Es ist die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^6] anwendbar.
 
-###### § 7[^7] Übergangsbestimmungen
+###### § 7[^7] Übergangsbestimmungen zur Änderung vom 5. November 2013
 
-<sup>1</sup> Bestehende Bewilligungen bleiben in Kraft. Änderungen gemäss § 5 sind dem Baudepartement zu melden.
+<sup>1</sup> Bestehende Bewilligungen bleiben in Kraft.
 
-<sup>2</sup> Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden, werden nach den Übergangsbestimmungen gemäss Art. 53 Abs. 6 VPK behandelt.
-
-<sup>3</sup> Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
+<sup>2</sup> Gesuche, die vor dem Inkrafttreten dieser Änderung eingereicht wurden, werden nach den Übergangsbestimmungen gemäss Art. 84 VPB behandelt.
 
 ###### § 8 Beschwerde
 
@@ -83,12 +81,12 @@ Gegen Verfügungen des Baudepartementes kann nach der Bestimmungen der Verordnun
 
 <sup>2</sup> Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft.[^9]
 
-[^1]: Abl 1997 645 und Änderung vom 14. Dezember 1999 (Abl 1999 1895)
-[^2]: SRSZ 143.110.
-[^3]: SR 744.11.
-[^4]: Ingress in der Fassung vom 14. Dezember 1999.
-[^5]: Fassung vom 14. Dezember 1999.
+[^1]: Abl 1997 645 mit Änderungen vom 14. Dezember 1999 (Abl 1999 1895) und vom 5. Dezember 2013 (GS 23-86).
+[^2]: SR 745.11.
+[^3]: Fassung vom 5. November 2013.
+[^4]: Abs. 2 Ziff. 10 in der Fassung vom 5. November 2013.
+[^5]: Fassung vom 5. November 2013.
 [^6]: SRSZ 173.111.
-[^7]: Abs. 2 in der Fassung vom 14. Dezember 1999.
+[^7]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 5. November 2013.
 [^8]: SRSZ 234.110.
-[^9]: 2. Mai 1997; Änderung vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895). SRSR 31.1.2000 3
+[^9]: 2. Mai 1997; Änderungen vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895) und vom 5. November 2013 am 1. Dezember 2013 (Abl 2013 2600) in Kraft getreten.
