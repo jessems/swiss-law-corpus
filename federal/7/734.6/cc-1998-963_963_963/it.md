@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/963_963_963"
 title: "Ordinanza del 2 marzo 1998 sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi (OASAE)"
 short: "OASAE"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20100701-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/963_963_963/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-963_963_963-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ utilizzati in ambienti esplosivi
 734.6
 
 (OASAE)
-del 2 marzo 1998 (Stato 1° luglio 2010)
+del 2 marzo 1998 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti
@@ -64,14 +64,13 @@ Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicur
 in vigore dal 1° lug. 2010 (RU 2010 2583).
 5
 GUCE n. L 100 del 19.4.1994, pag. 1, rettificato da GUCE n. L 257 del 10.10.1996, pag.
-44. Il testo della direttiva può essere richiesto al Centro informativo svizzero per norme
-tecniche (switec), Bürglistrasse 29, 8400 Winterthur; 052 224 54 54; www.snv.ch
+44. Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 1
 
 734.6
 
-Energia
+Impianti elettrici
 
 potenziali sorgenti di ignizione proprie mediante le quali possono provocare
 un’esplosione;
@@ -136,7 +135,7 @@ pericolo persone o cose.
 Abrogato dal n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
 di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 
@@ -204,13 +203,14 @@ d.
 se del caso, nome e indirizzo dell’organismo di controllo e di valutazione
 della conformità di cui all’articolo 11;
 
-Le liste dei titoli delle norme designate e i relativi testi possono essere richiesti a switec.
+Le liste dei titoli delle norme designate e i relativi testi possono essere richiesti
+all’indirizzo www.snv.ch.
 
 3
 
 734.6
 
-Energia
+Impianti elettrici
 
 e.
 
@@ -277,7 +277,7 @@ supporto. In caso di produzione in serie, il termine decorre dal momento della f
 
 4
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 Art. 10
 
@@ -347,7 +347,7 @@ RS 946.512
 
 734.6
 
-Energia
+Impianti elettrici
 
 2 Chi si riferisce alla documentazione di organismi non menzionati dal capoverso 1
 
@@ -396,7 +396,7 @@ o installazioni di supporto.
 Nuovo testo giusta il n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 a.
 
@@ -459,9 +459,10 @@ materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 7
 
 734.6
-Art. 16
 
-Energia
+Impianti elettrici
+
+Art. 16
 
 Provvedimenti
 
@@ -470,10 +471,17 @@ Provvedimenti
 della presente ordinanza, gli organi esecutivi decidono provvedimenti secondo
 l’articolo 10 capoversi 2–5 LSPro.13
 2 ... 14
-3 Per decisioni di questo genere gli organi esecutivi riscuotono emolumenti confor-
+3 Conformemente alle disposizioni del regolamento applicabile, gli organi esecutivi
 
-memente alle disposizioni applicabili e mettono a carico degli interessati i costi che
-ne derivano.
+riscuotono un emolumento e addebitano i costi agli interessati per:
+a.
+
+i controlli se risulta che il prodotto non è conforme alle prescrizioni;
+
+b.
+
+le decisioni prese nell’ambito del controllo di apparecchi e sistemi di protezione destinati ad essere utilizzati in ambienti esplosivi.15
+
 4 L’assistenza amministrativa internazionale ai sensi dell’articolo 22 LOTC è di
 
 competenza degli organi esecutivi.
@@ -481,28 +489,18 @@ Art. 17
 
 Coordinamento
 
-1 ...15
+1 ...16
 2 Gli organi esecutivi si informano vicendevolmente e informano la Commissione
 
 sui risultati della loro attività di controllo e indicano in particolare i difetti appurati
 di apparecchi, sistemi di protezione e installazioni di supporto.
 
 Sezione 6: Rimedi giuridici
-Art. 1816
+Art. 1817
 La protezione giuridica contro le decisioni degli organi esecutivi secondo l’articolo
 14 capoverso 2 è retta, nei casi di cui alla lettera a, dall’articolo 23 LIE e, nei casi di
 cui alla lettera b, dall’articolo 15 LSPro.
 
-Sezione 7: Disposizioni finali
-Art. 19
-
-Disposizione transitoria
-
-1 ...17
-2 Se gli apparecchi, i sistemi di protezione o le installazioni di supporto elettrici sono
-
-esaminati sulla base delle norme tecniche delle generazioni A o B, prima di essere
-messi in commercio devono essere omologati dall’Ispettorato federale per gli impianti
 13
 14
 15
@@ -515,17 +513,27 @@ Nuovo testo giusta il n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanz
 materia di sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2749).
 Abrogato dal n. I 2 dell’O dell’11 giu. 2010 che adegua le ordinanze settoriali in materia
 di sicurezza dei prodotti, con effetto dal 1° lug. 2010 (RU 2010 2749).
+Nuovo testo giusta il n. 4 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
 Abrogato dal n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, con
 effetto dal 1° lug. 2010 (RU 2010 2583).
 Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
-Abrogato dal n. IV 26 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 
+Sezione 7: Disposizioni finali
+Art. 19
+
+Disposizione transitoria
+
+1 ...18
+2 Se gli apparecchi, i sistemi di protezione o le installazioni di supporto elettrici sono
+
+esaminati sulla base delle norme tecniche delle generazioni A o B, prima di essere
+messi in commercio devono essere omologati dall’Ispettorato federale per gli impianti
 a corrente forte. L’omologazione è accordata se, sulla base di certificati di collaudo
 rilasciati da un organismo ai sensi dell’articolo 11, è provato che gli apparecchi, i
 sistemi di protezione o le installazioni di supporto soddisfano i requisiti essenziali.
@@ -542,11 +550,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1998.
 
+18
+
+Abrogato dal n. IV 26 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
 9
 
 734.6
 
-Energia
+Impianti elettrici
 
 Allegato 1
 (art. 2)
@@ -591,7 +604,7 @@ I dispositivi automatizzati antiesplosione compresi nella presente categoria gar
 
 10
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 
@@ -648,7 +661,7 @@ destinati ad essere utilizzati in atmosfera esplosiva.
 
 2.3
 
-Energia
+Impianti elettrici
 
 Categoria 3
 
@@ -666,7 +679,7 @@ destinati ad essere utilizzati in atmosfera esplosiva.
 
 12
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 Allegato 2
@@ -722,7 +735,7 @@ quali componenti sono stati progettati secondo le pertinenti norme menzionate ne
 
 734.6
 
-Energia
+Impianti elettrici
 
 4.2
 
@@ -788,7 +801,7 @@ dell’immissione in commercio del prodotto.
 
 14
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 Allegato 3
@@ -845,7 +858,7 @@ dati di collaudo e di calibrazione, rapporti sulle qualifiche del collaboratore 
 
 734.6
 
-Energia
+Impianti elettrici
 
 –
 
@@ -908,7 +921,7 @@ effettuare o fare effettuare verifiche al fine di controllare l’effettivo funz
 
 16
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 
@@ -931,7 +944,7 @@ ritirate per i sistemi di garanzia della sicurezza.
 
 734.6
 
-Energia
+Impianti elettrici
 
 Allegato 4
 (art. 9)
@@ -987,7 +1000,7 @@ della conformità.
 
 18
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 Allegato 5
@@ -1024,7 +1037,7 @@ identificazione di quest’ultimo.
 
 734.6
 
-Energia
+Impianti elettrici
 
 Allegato 6
 (art. 9)
@@ -1076,7 +1089,7 @@ del sistema di garanzia della qualità;
 
 20
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 
@@ -1138,7 +1151,7 @@ effettuare o fare effettuare verifiche al fine di controllare l’effettivo funz
 
 734.6
 
-Energia
+Impianti elettrici
 
 5
 
@@ -1156,7 +1169,7 @@ ritirate per i sistemi di garanzia della sicurezza.
 
 22
 
-Apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi . O
+Apparecchi e sistemi di protezione utilizzati in ambienti esplosivi. O
 
 734.6
 Allegato 7
@@ -1211,7 +1224,7 @@ direttiva sugli apparecchi e i sistemi di protezione destinati ad essere utilizz
 
 734.6
 
-Energia
+Impianti elettrici
 
 Allegato 8
 (art. 9)
