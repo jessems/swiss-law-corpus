@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2011-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20110124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20110124-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 142.209
 
 (Gebührenverordnung AuG, GebV-AuG)
-vom 24. Oktober 2007 (Stand am 24. Januar 2011)
+vom 24. Oktober 2007 (Stand am 1. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 123 Absatz 2 des Bundesgesetzes vom 16. Dezember 20051
@@ -32,15 +32,16 @@ Geltungsbereich
 1 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen auf
 
 dem Gebiete des AuG, des Abkommens vom 21. Juni 19993 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen), des
-Übereinkommens vom 4. Januar 19604 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) und der Schengen-Assoziierungsabkommen.
+Mitgliedstaaten andererseits über die Freizügigkeit (FZA), des Übereinkommens
+vom 4. Januar 19604 zur Errichtung der Europäischen Freihandelsassoziation
+(EFTA-Übereinkommen) und der Schengen-Assoziierungsabkommen.5
 2 Die Schengen-Assoziierungsabkommen sind im Anhang aufgeführt.
 
 Art. 2
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20045.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
 Art. 3
 
 Gebührenpflicht
@@ -63,6 +64,9 @@ SR 0.142.112.681
 4
 SR 0.632.31
 5
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+6
 SR 172.041.1
 
 1
@@ -107,7 +111,7 @@ Kantonale Gebühren
 Das Verfahren bei kantonalen Gebühren richtet sich nach kantonalem Recht.
 
 2. Abschnitt: Kantonale Gebühren
-Art. 86
+Art. 87
 
 Kantonale Höchstgebühren
 
@@ -121,7 +125,7 @@ a.
 b.
 c.
 d.
-6
+7
 
 2
 
@@ -226,23 +230,24 @@ eines nicht biometrischen Ausländerausweises
 3 Die kantonalen Höchstgebühren im Zusammenhang mit der Abnahme und der
 
 Erfassung biometrischer Daten betragen 20 Franken.
-4 Für Ausländerinnen und Ausländer, die sich auf das Freizügigkeitsabkommen vom
+4 Für Staatsangehörige eines Vertragsstaates des FZA8 oder eines Mitgliedstaates
 
-21. Juni 19997 oder das EFTA-Übereinkommen vom 4. Januar 19608 berufen können, beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Buchstaben a, b, c oder e sowie für die Ausstellung und Herstellung des Ausländerausweises nach Absatz 2 Buchstabe b gesamthaft 65 Franken.
-5 Legen Ausländerinnen und Ausländer, die sich auf das Freizügigkeitsabkommen
+der EFTA sowie für Arbeitnehmerinnen und Arbeitnehmer, die von einem Unternehmen mit Sitz in einem Mitgliedstaat der EFTA oder einem Vertragsstaat des
+FZA für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz
+entsandt wurden, beträgt die Höchstgebühr für das Bewilligungsverfahren nach
+Absatz 1 Buchstabe a, b, c oder e sowie für die Ausstellung und Herstellung des
+Ausländerausweises nach Absatz 2 Buchstabe b gesamthaft 65 Franken.9
+5 Legen Staatsangehörige eines Vertragsstaates des FZA oder eines Mitgliedstaates
 
-oder das EFTA-Übereinkommen berufen können, eine Zusicherung der Bewilligung
-(Abs. 1 Bst. a) vor, so erhebt die zuständige kantonale Behörde keine zusätzliche
-Gebühr.
-6 Für ledige Personen unter 18 Jahren, die sich auf das Freizügigkeitsabkommen
+der EFTA sowie Arbeitnehmerinnen und Arbeitnehmer, die von einem Unternehmen mit Sitz in einem Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA für
+mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt
 
-oder das EFTA-Übereinkommen berufen können, beträgt die Höchstgebühr für die
-Bewilligungsverfahren nach Absatz 1 Buchstaben a–h, l und m sowie für die Ausstellung und Herstellung des Ausländerausweises nach Absatz 2 Buchstabe b
-7
 8
+9
 
 SR 0.142.112.681
-SR 0.632.31
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
 
 3
 
@@ -250,25 +255,71 @@ SR 0.632.31
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-gesamthaft 30 Franken. Die Höchstgebühr nach Absatz 1 Buchstaben i und j beträgt
-12.50 Franken.
-7 Für Familienangehörige von Schweizerinnen und Schweizern, die sich auf Arti-
+wurden, eine Zusicherung der Bewilligung (Abs. 1 Bst. a) vor, so erhebt die zuständige kantonale Behörde keine zusätzliche Gebühr.10
+6 Für ledige Personen unter 18 Jahren, welche Staatsangehörige eines Vertragsstaa-
 
-kel 42 Absatz 2 AuG berufen können, gelten die Absätze 4–6 sinngemäss.
-8 Für Verfügungen und Dienstleistungen, die mehr als zwölf Personen gemeinsam
+tes des FZA oder eines Mitgliedstaates der EFTA sind oder als Arbeitnehmerinnen
+und Arbeitnehmer von einem Unternehmen mit Sitz in einem Mitgliedstaat der
+EFTA oder einem Vertragsstaat des FZA für mehr als 90 Arbeitstage innerhalb eines
+Kalenderjahres in die Schweiz entsandt wurden, beträgt die Höchstgebühr für die
+Bewilligungsverfahren nach Absatz 1 Buchstaben a–h, l und m sowie für die Ausstellung und Herstellung des Ausländerausweises nach Absatz 2 Buchstabe b
+gesamthaft 30 Franken. Die Höchstgebühr nach Absatz 1 Buchstaben i und j beträgt
+12.50 Franken.11
+7 Für Staatsangehörige von Staaten, die weder Vertragsstaat des FZA noch Mitglied-
+
+staat der EFTA sind, welche Familienangehörige von Staatsangehörigen eines
+Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sind und ein Verbleiberecht nach Anhang I Artikel 4 FZA oder nach Anhang K Anlage 1 Artikel 4 des
+EFTA-Übereinkommens12 erworben haben, beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Buchstabe b oder e sowie für die Ausstellung und
+Herstellung des Ausländerausweises nach Absatz 2 Buchstabe a und Absatz 3
+gesamthaft 65 Franken.13
+8 Für ledige Personen unter 18 Jahren, welche Staatsangehörige von Staaten, die
+
+weder Vertragsstaat des FZA noch Mitgliedstaat der EFTA sind, und Familienangehörige von Staatsangehörigen eines Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sind und ein Verbleiberecht nach Anhang I Artikel 4 FZA oder
+nach Anhang K Anlage 1 Artikel 4 des EFTA-Übereinkommens erworben haben,
+beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Buchstabe b
+oder e sowie für die Ausstellung und Herstellung des Ausländerausweises nach
+Absatz 2 Buchstabe a und Absatz 3 gesamthaft 30 Franken.14
+9 Für Verfügungen und Dienstleistungen, die mehr als zwölf Personen gemeinsam
 
 veranlassen, wird eine Gruppengebühr erhoben. Sie beträgt höchstens die Summe
-von zwölf Gebühren nach den Absätzen 1, 4, 6 und 7.
-9 Für
+von zwölf Gebühren nach den Absätzen 1, 4 und 6–8.15
+10 Für ablehnende Entscheide können Gebühren erhoben werden. Deren Höhe
+bemisst sich nach dem effektiven Aufwand.16
 
-ablehnende Entscheide können Gebühren erhoben werden. Deren Höhe
-bemisst sich nach dem effektiven Aufwand.
+10
+11
+12
+13
+14
+15
+16
+
+4
+
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+SR 0.632.31
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+Fassung gemäss Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+Eingefügt durch Anhang der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+
+Gebührenverordnung AuG
+
 Art. 9
+
+142.209
 
 Gebührenfestlegung durch die Kantone
 
 Die Kantone können für andere nicht in Artikel 8 vorgesehene ausländerrechtliche
-Verfügungen und Dienstleistungen sowie für die in der Verordnung vom 24. Oktober 20079 über Zulassung, Aufenthalt und Erwerbstätigkeit vorgesehenen arbeitsmarktlichen Verfügungen die Gebühren festlegen.
+Verfügungen und Dienstleistungen sowie für die in der Verordnung vom 24. Oktober 200717 über Zulassung, Aufenthalt und Erwerbstätigkeit vorgesehenen arbeitsmarktlichen Verfügungen die Gebühren festlegen.
 
 3. Abschnitt: Eidgenössische Gebühren
 Art. 10
@@ -294,7 +345,7 @@ vorzeitige Aufhebung eines Einreiseverbotes
 
 2 Die Gebühr für Datenbearbeitungen im ZEMIS ist in den Gebührenansätzen nach
 
-Artikel 8 enthalten und wird vom BFM direkt bei den Kantonen erhoben.10 Sie
+Artikel 8 enthalten und wird vom BFM direkt bei den Kantonen erhoben.18 Sie
 beträgt jährlich höchstens 10 Franken pro Ausländerin oder Ausländer. Für die
 Berechnung der Gebühr durch das BFM sind massgebend:
 a.
@@ -313,27 +364,29 @@ Gebühren für Arbeitgeber
 1 Die Bemessung der Gebühren für arbeitsmarktliche Verfügungen des BFM richtet
 
 sich nach den Artikeln 2 und 4.
-9
-10
+2 Gebühren
 
-4
+für arbeitsmarktliche Verfügungen, die gestützt auf die Verordnung
+vom 24. Oktober 200719 über Zulassung, Aufenthalt und Erwerbstätigkeit ergehen
+und die sich an den Arbeitgeber richten, sind von diesem zu tragen.
+
+17
+18
+19
 
 SR 142.201
 Fassung gemäss Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
+SR 142.201
 
-Gebührenverordnung AuG
+5
 
 142.209
 
-2 Gebühren
-
-für arbeitsmarktliche Verfügungen, die gestützt auf die Verordnung
-vom 24. Oktober 200711 über Zulassung, Aufenthalt und Erwerbstätigkeit ergehen
-und die sich an den Arbeitgeber richten, sind von diesem zu tragen.
+Bürgerrecht. Niederlassung. Aufenthalt
 
 4. Abschnitt: Visumgebühren
-Art. 1212
+Art. 1220
 
 Gebühren
 
@@ -346,9 +399,9 @@ a.
 
 für ein von einer diplomatischen oder konsularischen Vertretung
 bearbeitetes Visumgesuch für ein Visum der Kategorie A, C oder D
-(Art. 13 Abs. 1 der V vom 22. Okt. 200813 über die Einreise und die
-Visumerteilung), unabhängig von der Gültigkeitsdauer
+(Art. 13 Abs. 1 der V vom 22. Okt. 200821 über die Einreise und die
 60
+Visumerteilung), unabhängig von der Gültigkeitsdauer
 
 b.
 
@@ -365,7 +418,7 @@ d.
 
 für ein Visum für Kinder im Alter zwischen 6 und 12 Jahren
 
-35.14
+35.22
 
 2 Das BFM oder das EDA, im Rahmen seiner Zuständigkeiten im Bereich Visa,
 
@@ -378,24 +431,33 @@ Schweiz dient; oder
 
 b.
 
-humanitäre Gründe hat.15
+humanitäre Gründe hat.23
 
-3 …16
+3 …24
 4 Vorbehalten bleiben Visumgebühren, die in internationalen Abkommen festgelegt
 
 sind.
 5 Erteilt eine kantonale Behörde ein Visum, so überweist sie die Hälfte der Gebühr
 
 dem BFM.
+Art. 13
 
-11
-12
-13
-14
-15
-16
+Gebührenfreie Visumerteilung
 
-SR 142.201
+1 Folgenden Ausländerinnen und Ausländern wird das Visum gebührenfrei erteilt:
+
+a.
+
+20
+21
+22
+23
+24
+
+6
+
+Kindern unter 6 Jahren;
+
 Fassung gemäss Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft
 seit 12. Dez. 2008 (AS 2008 5421).
 SR 142.204
@@ -406,25 +468,14 @@ Fassung gemäss Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010
 Aufgehoben durch Ziff. II der V vom 12. März 2010, mit Wirkung seit 5. April 2010
 (AS 2010 1205).
 
-5
+Gebührenverordnung AuG
 
 142.209
-Art. 13
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Gebührenfreie Visumerteilung
-
-1 Folgenden Ausländerinnen und Ausländern wird das Visum gebührenfrei erteilt:
-
-a.
-
-Kindern unter 6 Jahren;
 
 b.
 
 Personen, die sich in offizieller Mission in die Schweiz begeben, einschliesslich der Personen, die Vorrechte, Immunitäten und Erleichterungen nach
-Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 200717 geniessen;
+Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 200725 geniessen;
 
 c.
 
@@ -439,17 +490,9 @@ zu Studien- oder Ausbildungszwecken;
 e.
 
 Forscherinnen und Forschern aus Drittstaaten, für welche die Empfehlung
-2005/761/EG18 gilt;
+2005/761/EG26 gilt;
 
-ebis.19 Vertreterinnen und Vertretern gemeinnütziger Organisationen bis zum Alter von 25 Jahren, die an Veranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden;
-
-17
-18
-
-19
-
-6
-
+ebis.27 Vertreterinnen und Vertretern gemeinnütziger Organisationen bis zum Alter von 25 Jahren, die an Veranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden;
 f.
 
 Stipendiatinnen und Stipendiaten der Eidgenössischen Technischen Hochschulen, der Eidgenössischen Stipendienkommission und des Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung;
@@ -482,24 +525,35 @@ Mitgliedern des Olympischen Komitees;
 l.
 
 ausländischen Personen, die mit einer Schweizerin oder einem Schweizer
-verheiratet sind oder die mit einer Schweizerin oder einem Schweizer in
-einer eingetragenen Partnerschaft leben;
-SR 192.12
-Empfehlung des Europäischen Parlaments und des Rates vom 28. Sept. 2005 zur
-Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen (ABl. L 289 vom 3.11.2005, S. 23).
-Eingefügt durch Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
-
-Gebührenverordnung AuG
-
-142.209
+verheiratet sind oder die mit einer Schweizerin oder einem Schweizer in einer eingetragenen Partnerschaft leben;
 
 m. folgenden Familienmitgliedern EU/EFTA-Angehöriger:
 1. dem Ehegatten und dessen Verwandten in absteigender Linie, die noch
 nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
-2. den Verwandten in aufsteigender Linie und den Verwandten des Ehegatten in aufsteigender Linie, denen Unterhalt gewährt wird,
-3. bei Studentinnen/Studenten dem Ehegatten und den Kindern, denen
-Unterhalt gewährt wird.20
+25
+26
+
+27
+
+SR 192.12
+Empfehlung des Europäischen Parlaments und des Rates vom 28. Sept. 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen
+Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der
+Gemeinschaft bewegen (ABl. L 289 vom 3.11.2005, S. 23).
+Eingefügt durch Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+
+7
+
+142.209
+2.
+3.
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+den Verwandten in aufsteigender Linie und den Verwandten des Ehegatten in aufsteigender Linie, denen Unterhalt gewährt wird,
+bei Studentinnen/Studenten dem Ehegatten und den Kindern, denen
+Unterhalt gewährt wird.28
+
 2 Das BFM kann im Einvernehmen mit dem EDA Inhaberinnen und Inhaber eines
 
 offiziellen Reisepasses für gebührenpflichtig erklären, wenn:
@@ -515,14 +569,14 @@ der Reisepass zu Zwecken abgegeben wird, die nach schweizerischer Auffassung ode
 3 Vorbehalten
 
 bleiben Befreiungen von Visumgebühren, die in internationalen
-Abkommen festgelegt sind.21
+Abkommen festgelegt sind.29
 
 5. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Mai 198722 über die Gebühren zum Bundesgesetz über
+Die Verordnung vom 20. Mai 198730 über die Gebühren zum Bundesgesetz über
 Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
 Art. 15
 
@@ -530,9 +584,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-20
-21
-22
+28
+29
+30
+
+8
 
 Fassung gemäss Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
@@ -541,54 +597,49 @@ Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 [AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 1380 Art. 18 Ziff. 2
 4331, 2004 1569 Ziff. II 4, 2006 1945 Anhang Ziff. 3 3363 4869]
 
-7
+Gebührenverordnung AuG
 
 142.209
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Anhang23
+Anhang31
 (Art. 1 Abs. 2)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-23
-24
-25
-26
-27
-28
-
-8
+31
+32
+33
+34
+35
+36
 
 a.
 
-Abkommen vom 26. Oktober 200424 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200432 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200425 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200433 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200426 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200434 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200527 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200535 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
 Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
 Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200828 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 200836 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
@@ -599,4 +650,12 @@ SR 0.362.31
 SR 0.362.1
 SR 0.362.32
 SR 0.362.33
-SR 0.362.311; noch nicht publiziert.
+SR 0.362.311
+
+9
+
+142.209
+
+10
+
+Bürgerrecht. Niederlassung. Aufenthalt

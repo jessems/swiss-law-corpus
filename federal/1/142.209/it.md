@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2011-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20110124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20110124-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sugli stranieri
 142.209
 
 (Ordinanza sugli emolumenti LStr, OEmol-LStr)
-del 24 ottobre 2007 (Stato 24 gennaio 2011)
+del 24 ottobre 2007 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 123 capoverso 2 della legge federale del 16 dicembre 20051
@@ -32,8 +32,8 @@ Campo di applicazione
 1 La presente ordinanza disciplina gli emolumenti per le decisioni e le prestazioni
 
 fornite in applicazione della LStr e dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
-dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione
-delle persone) nonché della Convenzione del 4 gennaio 19604 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS) e degli Accordi di associazione alla normativa di Schengen.
+dall’altra, sulla libera circolazione delle persone (ALC) nonché della Convenzione
+del 4 gennaio 19604 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS) e degli Accordi di associazione alla normativa di Schengen.5
 2 Gli
 
 Accordi di associazione alla normativa di Schengen sono menzionati
@@ -42,7 +42,7 @@ Art. 2
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 20045.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 20046.
 Art. 3
 
 Assoggettamento
@@ -50,9 +50,7 @@ Assoggettamento
 1 È tenuto a pagare un emolumento chi sollecita una decisione o una prestazione ai
 
 sensi dell’articolo 1.
-2 Le persone che hanno presentato una domanda a favore di uno straniero rispon-
 
-dono solidalmente con quest’ultimo.
 RU 2007 5561
 1
 RS 142.20
@@ -64,14 +62,21 @@ RS 0.142.112.681
 4
 RS 0.632.31
 5
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+6
 RS 172.041.1
 
 1
 
 142.209
-Art. 4
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
+
+2 Le persone che hanno presentato una domanda a favore di uno straniero rispon-
+
+dono solidalmente con quest’ultimo.
+Art. 4
 
 Determinazione degli emolumenti
 
@@ -110,7 +115,7 @@ Emolumenti cantonali
 Per gli emolumenti cantonali, la procedura è retta dal diritto cantonale.
 
 Sezione 2: Emolumenti cantonali
-Art. 86
+Art. 87
 
 Emolumenti massimi
 
@@ -119,40 +124,44 @@ Emolumenti massimi
 degli stranieri ammontano a:
 Fr.
 
-a.
-b.
-c.
-d.
-6
+7
 
 2
+
+a.
 
 per l’autorizzazione relativa al rilascio del visto o per l’assicurazione
 del rilascio di un permesso
 
 95
 
+b.
+
 per il rilascio o il rinnovo di permessi di soggiorno di breve durata,
 di dimora o per frontalieri
 
 95
 
-per l’autorizzazione di assumere un impiego, di cambiare Cantone,
-posto o professione (decisioni interne)
-
-95
-
-per il rilascio del permesso di domicilio
-
-95
-
-Nuovo testo giusta il n. 1 dell'all. all'O del 17 dic. 2010, in vigore dal 24 gen. 2011
+Nuovo testo giusta il n. 1 dell’all. all’O del 17 dic. 2010, in vigore dal 24 gen. 2011
 (RU 2011 99).
 
 O sugli emolumenti LStr
 
 142.209
 Fr.
+
+c.
+
+per l’autorizzazione di assumere un impiego, di cambiare Cantone,
+posto o professione (decisioni interne)
+
+95
+
+d.
+
+per il rilascio del permesso di domicilio
+
+95
 
 e.
 
@@ -161,20 +170,14 @@ per frontalieri
 
 75
 
-f.
-
 per la proroga del termine di controllo della carta di soggiorno certificante il domicilio
 
 65
-
-g.
 
 per la proroga del termine durante il quale resta in vigore il permesso
 di domicilio di uno straniero che si trova all’estero
 
 65
-
-h.
 
 per la proroga della carta di soggiorno di persone ammesse provvisoriamente
 
@@ -205,6 +208,10 @@ per tutte le restanti modifiche alla carta di soggiorno
 
 40
 
+f.
+g.
+h.
+
 m. per il rilascio di un duplicato
 
 40
@@ -212,17 +219,15 @@ m. per il rilascio di un duplicato
 2 Gli emolumenti cantonali massimi relativi all’allestimento e alla produzione delle
 
 carte di soggiorno ammontano a:
+a.
+b.
 
 Fr.
-
-a.
 
 per il rilascio, la sostituzione e tutte le altre modifiche della carta di
 soggiorno biometrica
 
 22
-
-b.
 
 per il rilascio, la sostituzione e tutte le altre modifiche della carta di
 soggiorno non biometrica
@@ -232,52 +237,95 @@ soggiorno non biometrica
 3 Gli emolumenti cantonali massimi relativi al rilevamento e alla registrazione dei
 
 dati biometrici ammontano a 20 franchi.
-4 Per gli stranieri che possono appellarsi all’Accordo del 21 giugno 19997 di libera
+4 Per i cittadini di uno Stato parte dell’ALC8 o di uno Stato membro dell’AELS e per
 
-circolazione delle persone o alla Convenzione del 4 gennaio 19608 istitutiva
-dell’Associazione europea di libero scambio (AELS) l’emolumento per la procedura
-di cui al capoverso 1 lettere a, b, c o e, nonché per il rilascio e l’allestimento della
-carta di soggiorno conformemente al capoverso 2 lettera b, ammonta a 65 franchi al
-massimo.
-5 Agli stranieri che possono appellarsi all’Accordo di libera circolazione delle per-
+i lavoratori distaccati da un’impresa con sede in uno Stato membro dell’AELS o in
+uno Stato parte dell’ALC per un soggiorno in Svizzera di oltre 90 giorni lavorativi
+nell’arco di un anno civile, l’emolumento per la procedura di cui al capoverso 1
+lettera a, b, c o e, nonché per l’allestimento e la produzione della carta di soggiorno
+conformemente al capoverso 2 lettera b, ammonta a 65 franchi al massimo.9
+5 La competente autorità cantonale rinuncia a prelevare un emolumento supplemen-
 
-sone o alla Convenzione AELS, e che presentano un’assicurazione del rilascio di un
-permesso (cpv. 1 lett. a), la competente autorità cantonale rinuncia a prelevare un
-emolumento supplementare.
-6 Per le persone non coniugate minori di 18 anni che possono appellarsi all’Accordo
-
-di libera circolazione delle persone o alla Convenzione AELS l’emolumento per le
-procedure di autorizzazione di cui al capoverso 1 lettere a–h, l ed m, nonché per il
-7
+tare ai cittadini di uno Stato parte dell’ALC o di uno Stato membro dell’AELS e ai
+lavoratori distaccati da un’impresa con sede in uno Stato membro dell’AELS o in
 8
+9
 
 RS 0.142.112.681
-RS 0.632.31
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
 
 3
 
 142.209
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
-rilascio e la produzione della carta di soggiorno secondo il capoverso 2 lettera b,
-ammonta complessivamente a 30 franchi al massimo. L’emolumento per le prestazioni di cui al capoverso 1 lettere i e j ammonta a 12.50 franchi al massimo.
-7 I capoversi 4–6 si applicano per analogia ai membri stranieri della famiglia di un
+uno Stato parte dell’ALC per un soggiorno in Svizzera di oltre 90 giorni lavorativi
+nell’arco di un anno civile e che presentano un’assicurazione del rilascio di un
+permesso (cpv. 1 lett. a).10
+6 Per i cittadini di uno Stato parte dell’ALC o di uno Stato membro dell’AELS e i
 
-cittadino svizzero che possono appellarsi all’articolo 42 capoverso 2 LStr.
-8 Per le decisioni e le prestazioni comuni concernenti più di 12 persone si preleva un
+lavoratori distaccati da un’impresa con sede in uno Stato membro dell’AELS o in
+uno Stato parte dell’ALC per un soggiorno in Svizzera di oltre 90 giorni lavorativi
+nell’arco di un anno civile, non coniugati e minori di 18 anni, l’emolumento per le
+procedure di autorizzazione di cui al capoverso 1 lettere a–h, l ed m, nonché per
+l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b, ammonta complessivamente a 30 franchi al massimo. L’emolumento per le
+prestazioni di cui al capoverso 1 lettere i ed j ammonta a 12.50 franchi al massimo.11
+7 Per i cittadini di uno Stato non parte dell’ALC e non membro dell’AELS, membri
 
-emolumento di gruppo. Esso ammonta al massimo a 12 emolumenti di cui ai capoversi 1, 4, 6 e 7.
-9 Possono essere prelevati emolumenti per decisioni di rifiuto. Il loro ammontare è
+della famiglia di un cittadino di uno Stato parte dell’ALC o di uno Stato membro
+dell’AELS che ha ottenuto un diritto di rimanere ai sensi dell’allegato I articolo 4
+ALC o dell’allegato K appendice 1 articolo 4 della Convenzione AELS12, l’emolumento per la procedura di cui al capoverso 1 lettera b o e, nonché per l’allestimento
+e la produzione della carta di soggiorno conformemente ai capoversi 2 lettera a e 3,
+ammonta a 65 franchi al massimo.13
+8 Per i cittadini di uno Stato non parte dell’ALC o di uno Stato membro dell’AELS,
+non coniugati e minori di 18 anni, membri della famiglia di un cittadino di uno Stato
+dell’UE o dell’AELS che hanno ottenuto un diritto di rimanere ai sensi
+dell’allegato I articolo 4 ALC o dell’allegato K appendice 1 articolo 4 della Convenzione AELS, l’emolumento per la procedura di cui capoverso 1 lettera b o e, nonché
+per l’allestimento e la produzione della carta di soggiorno conformemente ai capoversi 2 lettera a e 3, ammonta a 30 franchi al massimo.14
+9 Per le decisioni e le prestazioni comuni concernenti più di 12 persone si preleva un
 
-determinato in base al tempo effettivamente impiegato.
+emolumento di gruppo. Esso ammonta al massimo a 12 emolumenti di cui ai capoversi 1, 4 e 6–8.15
+10 Possono essere prelevati emolumenti per decisioni di rifiuto. Il loro ammontare è
+
+determinato in base al tempo effettivamente impiegato.16
+
+10
+11
+12
+13
+14
+15
+16
+
+4
+
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+RS 0.632.31
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+Nuovo testo giusta l’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+Introdotto dall’all. all’O del 13 nov. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3683).
+
+O sugli emolumenti LStr
+
 Art. 9
+
+142.209
 
 Determinazione degli emolumenti da parte dei Cantoni
 
 I Cantoni possono fissare loro stessi gli emolumenti per altre decisioni o prestazioni
 di diritto degli stranieri non previsti dall’articolo 8 nonché per le decisioni prese in
-materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 20079
+materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 200717
 sull’ammissione, il soggiorno e l’attività lucrativa.
 
 Sezione 3: Emolumenti federali
@@ -305,14 +353,8 @@ per l’abrogazione anticipata di un divieto d’entrata
 2 L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontare
 
 dell’emolumento secondo l’articolo 8 ed è prelevato dall’UFM direttamente presso i
-Cantoni.10 Esso ammonta al massimo a 10 franchi per straniero. Per il calcolo
+Cantoni.18 Esso ammonta al massimo a 10 franchi per straniero. Per il calcolo
 dell’emolumento da parte dell’UFM sono determinanti:
-
-9
-10
-
-4
-
 a.
 
 la media degli effettivi della popolazione residente straniera al 31 dicembre
@@ -324,15 +366,7 @@ le spese annue dell’UFM per la costituzione, l’esercizio e l’ammortamento
 del SIMIC nonché per l’esecuzione della LStr nella misura in cui non sia già
 previsto un emolumento speciale secondo la presente ordinanza.
 
-RS 142.201
-Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-
-O sugli emolumenti LStr
-
 Art. 11
-
-142.209
 
 Emolumenti per i datori di lavoro
 
@@ -343,11 +377,26 @@ dell’UFM è retto dagli articoli 2 e 4.
 
 2 Gli emolumenti prelevati per le decisioni prese in materia di mercato del lavoro in
 
-applicazione dell’ordinanza del 24 ottobre 200711 sull’ammissione, il soggiorno e
+applicazione dell’ordinanza del 24 ottobre 200719 sull’ammissione, il soggiorno e
 l’attività lucrativa, e che sono diretti al datore di lavoro, sono a carico di quest’ultimo.
 
+17
+18
+19
+
+RS 142.201
+Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+RS 142.201
+
+5
+
+142.209
+
+Migrazione
+
 Sezione 4: Emolumenti per i visti
-Art. 1212
+Art. 1220
 
 Emolumenti
 
@@ -363,14 +412,13 @@ c.
 d.
 
 per una domanda di visto di tipo A, C o D (art. 13 cpv. 1 dell’O del
-22 ott. 200813 concernente l’entrata e il rilascio del visto) trattata da
+22 ott. 200821 concernente l’entrata e il rilascio del visto) trattata da
 una rappresentanza diplomatica o consolare svizzera, a prescindere
 dalla durata di validità
 
 60
 
-per un visto di tipo A o C rilasciato alla frontiera esterna da un
-posto di confine svizzero
+per un visto di tipo A o C rilasciato alla frontiera esterna da un posto di confine svizzero
 
 60
 
@@ -381,11 +429,11 @@ autorità cantonali degli stranieri
 
 per un visto per bambini di età tra i sei e i dodici anni
 
-35 14
+35 22
 
 2 Nell’ambito della sua competenza in materia di visti l’UFM o il DFAE può, in
-singoli casi, ridurre o condonare l’emolumento:
 
+singoli casi, ridurre o condonare l’emolumento:
 a.
 
 al fine di promuovere interessi culturali o sportivi oppure interessi in materia
@@ -394,34 +442,10 @@ della Svizzera; o
 
 b.
 
-per motivi umanitari.15
+per motivi umanitari.23
 
-3 ...16
+3 …24
 4 Sono fatti salvi gli emolumenti previsti da accordi internazionali.
-
-11
-12
-13
-14
-15
-16
-
-RS 142.201
-Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-RS 142.204
-Nuovo testo giusta il n. II dell'O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
-Nuovo testo giusta il n. II dell'O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
-Abrogato dal n. II dell'O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
-
-5
-
-142.209
-
-Cittadinanza. Domicilio. Dimora
-
 5 L’autorità cantonale che rilascia un visto rimette la metà dell’emolumento
 all’UFM.
 
@@ -431,6 +455,15 @@ Visti esenti da emolumento
 
 1 I visti sono esenti da emolumento per i seguenti stranieri :
 
+20
+21
+22
+23
+24
+25
+
+6
+
 a.
 
 i minori di sei anni;
@@ -438,7 +471,21 @@ i minori di sei anni;
 b.
 
 le persone che vengono in Svizzera in missione ufficiale, comprese le persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2
-capoverso 2 della legge del 22 giugno 200717 sullo Stato ospite;
+capoverso 2 della legge del 22 giugno 200725 sullo Stato ospite;
+
+Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+RS 142.204
+Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+(RU 2010 1205).
+Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+(RU 2010 1205).
+Abrogato dal n. II dell’O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
+RS 192.12
+
+O sugli emolumenti LStr
+
+142.209
 
 c.
 
@@ -452,19 +499,11 @@ gli scolari, gli studenti, gli studenti postgrado e gli insegnanti-accompagnator
 e.
 
 i ricercatori cittadini di Paesi terzi, ai quali è applicabile la raccomandazione
-2005/761/CE18;
+2005/761/CE26;
 
-ebis.19 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
+ebis.27 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
 che partecipano a manifestazioni organizzate da organizzazioni di utilità
 pubblica;
-
-17
-18
-
-19
-
-6
-
 f.
 
 i borsisti dei Politecnici federali, della Commissione federale delle borse e
@@ -499,25 +538,19 @@ l.
 gli stranieri che sono sposati con un cittadino svizzero o che vivono in
 un’unione domestica registrata con un cittadino svizzero;
 
-RS 192.12
-Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a
-facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve
-durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca
-scientifica (GU L 289 del 3.11.2005, pag. 23).
-Introdotta dal n. II dell'O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
-
-O sugli emolumenti LStr
-
-142.209
-
 m. i seguenti familiari di un cittadino di uno Stato dell’UE o dell’AELS:
-1. il coniuge e i parenti in linea discendente, se minori di 21 anni o a
-carico,
+1. il coniuge e i parenti in linea discendente, se minori di 21 anni o a carico,
 2. i parenti e gli affini in linea ascendente, se a carico,
-3. nel caso di studenti, il coniuge e i figli a carico.20
+3. nel caso di studenti, il coniuge e i figli a carico.28
 2 D’intesa con il DFAE, l’UFM può assoggettare all’emolumento i titolari di passa-
 
 porti ufficiali rilasciati:
+
+26
+
+27
+28
+
 a.
 
 da uno Stato che non accorda la reciprocità;
@@ -526,14 +559,28 @@ b.
 
 per scopi che, secondo la prassi costante della Svizzera o il diritto internazionale pubblico, non giustificano questo rilascio.
 
-3 È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.21
+Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a
+facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve
+durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca
+scientifica (GU L 289 del 3.11.2005, pag. 23).
+Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
+Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+
+7
+
+142.209
+
+Migrazione
+
+3 È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.29
 
 Sezione 5: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 maggio 198722 sulle tasse da riscuotere in applicazione della
+L’ordinanza del 20 maggio 198730 sulle tasse da riscuotere in applicazione della
 legge federale concernente la dimora e il domicilio degli stranieri è abrogata.
 Art. 15
 
@@ -541,66 +588,59 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-20
-21
-22
+29
+30
 
-Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
+8
+
 Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
 [RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331,
 2004 1569 n. II 4, 2006 1945 all. 3 n. 3 3363 4869 n. I 1]
 
-7
-
 142.209
 
-Cittadinanza. Domicilio. Dimora
+O sugli emolumenti LStr
 
-Allegato23
+Allegato31
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Schengen
 Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
 seguenti:
 
-23
-24
-25
-26
-27
-28
-
-8
+31
+32
+33
+34
+35
+36
 
 a.
 
-Accordo del 26 ottobre 200424 tra la Confederazione Svizzera, l’Unione
-europea e la Comunità europea, riguardante l’associazione della Svizzera
+Accordo del 26 ottobre 200432 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200425 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200433 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200426 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+Accordo del 17 dicembre 200434 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200527 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200535 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200828 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione
+Protocollo del 28 febbraio 200836 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante l’associazione della
 Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
 dell’acquis di Schengen.
@@ -611,4 +651,12 @@ RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311. Non ancora pubblicato.
+RS 0.362.311
+
+9
+
+142.209
+
+10
+
+Migrazione
