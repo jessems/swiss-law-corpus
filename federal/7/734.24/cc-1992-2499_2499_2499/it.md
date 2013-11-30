@@ -4,8 +4,8 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Ordinanza del 7 dicembre 1992 sull'Ispettorato federale degli impianti a corrente forte (Ordinanza ESTI)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20100101-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ a corrente forte
 
 734.24
 
-del 7 dicembre 1992 (Stato 1° gennaio 2010)
+del 7 dicembre 1992 (Stato 1° dicembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 21 numero 2 della legge sugli impianti elettrici
@@ -61,21 +61,23 @@ RS 734.0
 2
 RS 611.010
 3
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
 4
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
 5
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 6
 Per. 2 introdotto dal n. 14 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
-in vigore dal 1° gen. 1994 [RU 1993 901].
+in vigore dal 1° gen. 1994 (RU 1993 901).
 
 1
 
 734.24
 
-Energia
+Impianti elettrici
 
 c.
 
@@ -108,10 +110,7 @@ i.
 
 compilazione di statistiche tecniche sugli impianti elettrici;
 
-k.
-
-…8. 9
-
+k.8 … . 9
 2 L’Ispettorato appoggia il Dipartimento nell’adempimento di altri compiti in rela-
 
 zione con gli impianti elettrici.10
@@ -139,7 +138,6 @@ Gli organi ed i funzionari dell’ASE sono tenuti al segreto d’ufficio in meri
 affari di servizio di cui vengono a conoscenza in relazione con l’attività svolta
 dall’Ispettorato.
 Art. 511
-
 7
 8
 9
@@ -149,15 +147,17 @@ Art. 511
 2
 
 RS 734.1
-Abrogato dal n. II 3 dell'all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
-con effetto dal 1° gen. 2010 (RS 734.5).
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
-Abrogato dal n. I 2 dell’O del 2 feb. 2000 (RU 2000 762).
+Abrogata dal n. II 3 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
+con effetto dal 1° gen. 2010 (RU 2009 6243).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+Abrogato dal n. I 2 dell’O del 2 feb. 2000, con effetto dal 1° mar. 2000 (RU 2000 762).
 
 734.24
 
-Ispettorato federale degli impianti a corrente forte
+Ispettorato federale degli impianti a corrente forte. O
 
 Sezione 2: Tasse
 Art. 6
@@ -210,65 +210,65 @@ Art. 8
 
 Progetti
 
-1 Le tasse per l’approvazione di progetti sono fissate come segue, secondo il valore
+1 Le tasse per l’approvazione di progetti sono fissate come segue, secondo i costi di
 
-presunto dell’impianto:
+costruzione presunti dell’impianto:
 a.
 
 fino a
 
 b.
 
-fino a 1 000 000 di fr.
+fino a 1 000 000 di franchi 1585 franchi + 3,0 ‰ dei costi di costruzione;
 
 100 000 franchi
 
-385 franchi + 15 ‰ del valore dell’impianto;
-1585 franchi + 3,0 ‰ del valore dell’impianto;
+385 franchi + 15 ‰ dei costi di costruzione;
 
 c.
 
-fino a 2 000 000 di fr.
-
-3785 franchi + 0,8 ‰ del valore dell’impianto;
+fino a 2 000 000 di franchi 3785 franchi + 0,8 ‰ dei costi di costruzione;
 
 d.
 
-fino a 3 000 000 di fr.
-
-4185 franchi + 0,6 ‰ del valore dell’impianto;
+fino a 3 000 000 di franchi 4185 franchi + 0,6 ‰ dei costi di costruzione;
 
 e.
 
 oltre
 
-3 000 000 di fr.
+3 000 000 di franchi
 
-2,0 ‰ del valore dell’impianto.
+2,0 ‰ dei costi di
+costruzione.14
 
 2 Questa tassa è comprensiva del collaudo.
-
 12
 13
+14
 
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
-Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997 (RU 1998 54).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+Nuovo testo giusta il n. 2 dell’all. all’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+Nuovo testo giusta il n. 1 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
 
 3
 
 734.24
 
-Energia
+Impianti elettrici
 
 2bis L’Ispettorato riduce le tasse di cui al capoverso 1, se risulta che le entrate derivanti dalle tasse riscosse sono superiori al dispendio causato dal trattamento delle
-domande di approvazione dei progetti.14
+domande di approvazione dei progetti.15
 3 Per l’eventuale verifica dei calcoli di resistenza meccanica e per il calcolo e la
 misura dei campi elettromagnetici viene percepita una tassa speciale in funzione del
 tempo impiegato.
-4 Il richiedente allega al progetto una stima del valore dell’impianto. L’Ispettorato
+4 Il richiedente allega al progetto una stima dei costi di costruzione. L’Ispettorato non
 
-non è vincolato a detta valutazione. Esso emana delle istruzioni per la stima del
-valore dell’impianto.
+è vincolato a detta valutazione. Esso emana delle istruzioni per la stima dei costi di
+costruzione.16
 5 Se un progetto provoca un aumento considerevole delle spese, sia a causa di proce-
 
 dure particolarmente complicate di ricorso, sia per il gran numero di ricorsi o per
@@ -279,9 +279,9 @@ viene calcolato in base al tempo effettivo impiegato.
 
 anno, l’Ispettorato può esigere il pagamento di acconti annuali – commisurati al
 dispendio provocato – sulle tasse di cui al capoverso 1.
-7 Per i progetti rifiutati, ritirati o sospesi, l’Ispettorato può fatturare una quota parte
+7 Per le domande d’approvazione dei piani respinte o stralciate, la tassa è calcolata in
 
-delle tasse di cui al capoverso 1, commisurata al dispendio da essi causato.
+funzione del dispendio.17
 Art. 9
 
 Altre disposizioni e decisioni
@@ -289,11 +289,11 @@ Altre disposizioni e decisioni
 1 Per il rilascio, la modifica o la revoca di omologazioni ed autorizzazioni, l’emana-
 
 zione di divieti e per altre disposizioni e decisioni, l’Ispettorato preleva una tassa non
-superiore a 1500 franchi. L’ammontare della tassa è fissato secondo il dispendio
-effettivo che l’atto impone all’Ispettorato.15
+superiore a 3000 franchi. L’ammontare della tassa è fissato secondo il dispendio
+effettivo che l’atto impone all’Ispettorato.18
 2 Se l’Ispettorato funge da istanza di ricorso, i costi della procedura di ricorso sono
 
-stabiliti conformemente all’ordinanza del 10 settembre 196916 sulle tasse e spese
+stabiliti conformemente all’ordinanza del 10 settembre 196919 sulle tasse e spese
 nella procedura amministrativa.
 Art. 10
 
@@ -305,34 +305,42 @@ a cui si aggiunge un supplemento sino al 20 per cento al massimo.
 2 I calcoli si effettuano sulla base delle tariffe applicate normalmente nell’economia
 
 privata.
+
+15
+16
+17
+18
+19
+
+4
+
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5801).
+Nuovo testo giusta il n. 1 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
+Nuovo testo giusta il n. 1 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
+Nuovo testo giusta il n. 1 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3509).
+RS 172.041.0
+
+Ispettorato federale degli impianti a corrente forte. O
+
 Art. 11
+
+734.24
 
 Scadenze
 
 L’ammontare delle tasse e delle spese deve essere versato entro 30 giorni dalla data
 in cui la decisione è passata in giudicato, a meno che non sia stato deciso altrimenti.
 In caso di ritardo nel pagamento, è riscosso un interesse moratorio pari al 5 per cento.
-14
-15
-16
-
-4
-
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5801).
-Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 17).
-RS 172.041.0
-
-Ispettorato federale degli impianti a corrente forte
-
 Art. 12
-
-734.24
 
 Esazione
 
 1 Le decisioni, passate in giudicato, attinenti le tasse e le spese valgono come sen-
 
-tenza esecutiva giusta l’articolo 80 della legge federale dell’11 aprile 188917 sulla
+tenza esecutiva giusta l’articolo 80 della legge federale dell’11 aprile 188920 sulla
 esecuzione e sul fallimento.
 2 L’Ispettorato si occupa dell’incasso delle tasse e delle spese ed è parte in una even-
 
@@ -351,37 +359,27 @@ Art. 14
 
 Abrogazione del diritto in vigore
 
-L’ordinanza del 24 ottobre 196718 sull’Ispettorato federale per gli impianti a corrente
+L’ordinanza del 24 ottobre 196721 sull’Ispettorato federale per gli impianti a corrente
 forte è abrogata.
 Art. 15
 
 Modificazione del diritto in vigore
 
-1. L’ordinanza del 6 settembre 198919 sugli impianti elettrici a bassa tensione
-è modificata come segue:
-Art. 38
-...
-2. L’ordinanza del 26 giugno 199120 concernente la procedura di approvazione dei
-progetti per gli impianti a corrente forte è modificata come segue:
-Art. 32 lett. b
-...
+...22
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1993.
-17
-18
-19
+
 20
+21
+22
 
 RS 281.1
 [RU 1967 1585, 1977 1945, 1986 1062, 1989 2126, 1476 art. 34 n. 1,
 1989 1834 art. 42 n. 1]
-[RU 1989 1834, 1990 924, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000
-762 n. I 4. RU 2002 128 art. 43]
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]
+Le mod. possono essere consultate alla RU 1992 2499.
 
 5
 
@@ -389,4 +387,4 @@ RS 281.1
 
 6
 
-Energia
+Impianti elettrici
