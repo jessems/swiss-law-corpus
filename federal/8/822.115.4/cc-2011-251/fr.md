@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 1er mai 2013)
+du 21 avril 2011 (Etat le 1er décembre 2013)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
@@ -170,7 +170,7 @@ Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1
 (RO 2013 1057).
 
 Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
+la formation professionnelle initiale. O du DEFR
 
 Art. 4
 
@@ -353,7 +353,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depu
 le 1er mai 2013 (RO 2013 1057).
 
 Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
+la formation professionnelle initiale. O du DEFR
 
 822.115.4
 
@@ -457,6 +457,52 @@ c.
 une semaine de travail de nuit doit être suivie d’au moins une semaine de
 travail de jour.
 
+Art. 11a10
+
+Electricité de réseau
+
+1 Les dispositions suivantes s’appliquent aux personnes en formation dans la forma-
+
+tion professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC
+dans le domaine spécifique de l’énergie et dans celui des télécommunications:
+a.
+
+les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
+travailler au maximum quatre nuits par semaine, au maximum six nuits en
+l’espace de deux mois et au maximum 18 nuits par an;
+
+b.
+
+les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
+travailler au maximum quatre nuits par semaine, au maximum huit nuits en
+l’espace de deux mois et au maximum 24 nuits par an;
+
+c.
+
+une semaine comportant du travail de nuit doit être suivie d’au moins une
+semaine sans travail de nuit.
+
+2 Les dispositions suivantes s’appliquent aux personnes en formation dans la forma-
+
+tion professionnelle initiale d’électricienne de réseau CFC/électricien de réseau CFC
+dans le domaine spécifique des lignes de contact:
+a.
+
+les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
+travailler au maximum quatre nuits par semaine, au maximum quinze nuits
+en l’espace de deux mois et au maximum 40 nuits par an;
+
+b.
+
+les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
+travailler au maximum quatre nuits par semaine, au maximum quinze nuits
+en l’espace de deux mois et au maximum 52 nuits par an;
+
+c.
+
+une semaine comportant du travail de nuit doit être suivie d’au moins une
+semaine sans travail de nuit.
+
 Art. 12
 
 Technique de la scène
@@ -466,9 +512,20 @@ Technique de la scène
 formation dans la formation professionnelle initiale de techniscéniste CFC:
 a.
 
+10
+
+6
+
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum dix nuits par
 an;
+Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 3859).
+
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale. O du DEFR
+
+822.115.4
 
 b.
 
@@ -500,7 +557,7 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la formation professionnelle initiale10 est
+du travail de nuit et du dimanche pendant la formation professionnelle initiale11 est
 abrogée.
 Art. 14
 
@@ -508,8 +565,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-10
-
-6
+11
 
 [RO 2008 2473, 2009 1613, 2010 533 1507]
+
+7
+
+822.115.4
+
+8
+
+Protection des travailleurs
