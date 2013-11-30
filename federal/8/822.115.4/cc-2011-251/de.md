@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130501-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des WBF
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 21. April 2011 (Stand am 1. Mai 2013)
+vom 21. April 2011 (Stand am 1. Dezember 2013)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -182,7 +182,7 @@ b.
 ab dem vollendeten 17. Altersjahr: höchstens 2 Sonntage pro Monat.
 
 Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
+während der beruflichen Grundbildung. V des WBF
 
 Art. 5
 
@@ -374,7 +374,7 @@ Aufgehoben durch Ziff. I der V des WBF vom 26. März 2013, mit Wirkung seit
 1. Mai 2013 (AS 2013 1057).
 
 Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
-während der beruflichen Grundbildung
+während der beruflichen Grundbildung. V des WBF
 
 822.115.4
 
@@ -419,6 +419,62 @@ c.
 
 Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 
+Art. 11a11
+
+Netzelektrik
+
+1 Für den Einsatz von Lernenden in der beruflichen Grundbildung Netzelektrikerin
+
+EFZ/Netzelektriker EFZ mit Schwerpunkt Energie sowie mit Schwerpunkt Telekommunikation gelten folgende Bestimmungen:
+a.
+
+Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 4 Nächte pro
+Woche, höchstens 6 Nächte innert zwei Monaten und höchstens 18 Nächte
+pro Jahr arbeiten.
+
+b.
+
+Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 4 Nächte pro
+Woche, höchstens 8 Nächte innert zwei Monaten und höchstens 24 Nächte
+pro Jahr arbeiten.
+
+c.
+
+Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
+
+2 Für den Einsatz von Lernenden in der beruflichen Grundbildung Netzelektrikerin
+
+EFZ/Netzelektriker EFZ mit Schwerpunkt Fahrleitungen gelten folgende Bestimmungen:
+10
+11
+
+Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 927).
+Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3859).
+
+5
+
+822.115.4
+
+Arbeitnehmerschutz
+
+a.
+
+Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 4 Nächte pro
+Woche, höchstens 15 Nächte innert zwei Monaten und höchstens 40 Nächte
+pro Jahr arbeiten.
+
+b.
+
+Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 4 Nächte pro
+Woche, höchstens 15 Nächte innert zwei Monaten und höchstens 52 Nächte
+pro Jahr arbeiten.
+
+c.
+
+Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
+
 Art. 12
 
 Veranstaltungsbereich
@@ -445,29 +501,20 @@ Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
 Feiertagen gelten folgende Bestimmungen:
 a.
 
-10
-
 Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens einen Sonnoder Feiertag pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen;
 
-Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012
-(AS 2012 927).
-
-5
-
-822.115.4
 b.
-
-Art. 13
-
-Arbeitnehmerschutz
 
 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder
 Feiertage pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen.
+
+Art. 13
+
 Aufhebung bisherigen Rechts
 
-Die Verordnung des WBF vom 29. Mai 200811 über die Ausnahmen vom Verbot
+Die Verordnung des WBF vom 29. Mai 200812 über die Ausnahmen vom Verbot
 von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 14
 
@@ -475,7 +522,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-11
+12
 
 6
 
