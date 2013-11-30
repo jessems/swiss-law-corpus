@@ -4,18 +4,16 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20100101-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+734.24
 Ordonnance
 sur l’Inspection fédérale des installations
 à courant fort
-
-734.24
-
-du 7 décembre 1992 (Etat le 1er janvier 2010)
+du 7 décembre 1992 (Etat le 1er décembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 21, ch. 3, de la loi du 24 juin 1902 sur les installations
@@ -48,6 +46,30 @@ Tâches
 
 1 Les tâches de l’Inspection sont les suivantes:
 
+RO 1992 2499
+1
+RS 734.0
+2
+RS 611.010
+3
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+4
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+5
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+6
+2e phrase introduite par le ch. 14 de l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au TF ou au TFA, en vigueur depuis le 1er janv. 1994
+(RO 1993 901).
+
+1
+
+734.24
+
+Installations électriques
+
 a.
 
 surveillance et contrôle de la construction, de l’exploitation et de l’entretien
@@ -56,28 +78,6 @@ des installations électriques;
 b.
 
 approbation des installations à courant fort;
-
-RO 1992 2499
-1
-RS 734.0
-2
-RS 611.010
-3
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-4
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-5
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-6
-2e phrase introduite par le ch. 14 de l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 [RO 1993 901].
-
-1
-
-734.24
-
-Energie
 
 c.
 
@@ -111,19 +111,19 @@ i.
 
 établissement de statistiques techniques sur les installations électriques;
 
-k.
+k.8
 
-...8 9
+... .9
 
 2 L’Inspection soutient le département dans l’accomplissement d’autres tâches liées
 
 aux installations électriques.10
 3 L’Inspection se tient au courant des développements touchant l’électrotechnique
-
 dans le monde. Avec l’accord du Département, elle peut participer à des programmes
 internationaux et représenter la Suisse dans des organismes internationaux de l’électrotechnique. Elle peut contribuer, par un montant atteignant jusqu’à 6 % du produit
 de son activité, à des activités nationales et internationales de normalisation dans le
 domaine de la sécurité des installations et des produits électrotechniques.
+
 Art. 3
 
 Financement
@@ -149,11 +149,13 @@ affaires dont ils ont connaissance dans le cadre de l’Inspection.
 2
 
 RS 734.1
-Abrogée par le ch. II 3 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité électromagnétique, avec effet au 1er janv. 2010 (RS 734.5).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+Abrogée par le ch. II 3 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité électromagnétique, avec effet au 1er janv. 2010 (RO 2009 6243).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
 
-Inspection fédérale des installations à courant fort
+Inspection fédérale des installations à courant fort. O
 
 734.24
 
@@ -209,71 +211,56 @@ matériels électriques doit verser un émolument.13
 priation est fixé dans la décision d’expropriation.
 4 Les dépenses sont à la charge de la personne qui doit l’émolument.
 
-Art. 8
-
-Plans
-
-1 Les émoluments ci-après sont perçus pour l’approbation des plans, selon la valeur
-
-estimée de l’installation; si celle-ci atteint:
-
 11
 12
 13
 
-Abrogé par le ch. I 2 de l’O du 2 fév. 2000 (RO 2000 762).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+Abrogé par le ch. I 2 de l’O du 2 fév. 2000, avec effet au 1er mars 2000 (RO 2000 762).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
 
 3
 
 734.24
 
-Energie
+Art. 8
 
-a.
+Installations électriques
 
-jusqu’à
+Plans
 
-100 000 fr.
+1 Les émoluments ci-après sont perçus pour l’approbation des plans si les coûts
 
-385 francs + 15 ‰ de la valeur de l’installation;
+estimés de construction atteignent:
+a. jusqu’à
 
-b.
+100 000 francs 385 francs + 15 ‰ des coûts de construction;
 
-jusqu’à 1 000 000 fr.
+b. jusqu’à 1 000 000 francs 1585 francs + 3,0 ‰ des coûts de construction;
+c. jusqu’à 2 000 000 francs 3785 francs + 0,8 ‰ des coûts de construction;
+d. jusqu’à 3 000 000 francs 4185 francs + 0,6 ‰ des coûts de construction;
+e. plus de
 
-1585 francs + 3,0 ‰ de la valeur de l’installation;
+3 000 000 francs
 
-c.
-
-jusqu’à 2 000 000 fr.
-
-3785 francs + 0,8 ‰ de la valeur de l’installation;
-
-d.
-
-jusqu’à 3 000 000 fr.
-
-4185 francs + 0,6 ‰ de la valeur de l’installation;
-
-e.
-
-plus de 3 000 000 fr.
-
-2,0 ‰ de la valeur de l’installation.
+2,0 ‰ des coûts de construction. 14
 
 2 L’émolument couvre le contrôle de reprise.
 2bis L’Inspection réduit les émoluments visés à l’al. 1, s’il apparaît que les recettes
 provenant de ces émoluments sont supérieures aux frais de traitement des demandes
-d’approbation des plans.14
+d’approbation des plans.15
 3 La vérification éventuelle de calculs de résistance ainsi que le calcul et le mesurage
 
 de champs électromagnétiques seront facturés spécialement, selon le temps qui y a
 été consacré.
-4 Le requérant joint à son projet une estimation du coût de l’installation. L’Inspection
-n’est pas liée par ce chiffre. Elle édicte des instructions pour l’estimation du coût des
-installations.
+4 Le
+
+requérant joint à son projet une estimation des coûts de construction de
+l’installation. L’inspection n’est pas liée par ce chiffre. Elle édicte des instructions
+pour l’estimation des coûts de construction.16
+
 5 Si un projet entraîne un important surcroît de coûts, soit par suite d’une procédure
 
 d’opposition particulièrement onéreuse, soit à cause du nombre élevé d’oppositions
@@ -283,39 +270,44 @@ calculé en fonction du temps effectivement consacré à l’affaire.
 6 Si la procédure d’approbation s’étend sur plus d’une année, l’Inspection peut factu-
 
 rer un acompte annuel sur l’émolument prévu à l’al. 1, selon ses débours.
-7 Pour les projets refusés, retirés ou suspendus, l’Inspection peut facturer une partie
+7 Pour les demandes d’approbation des plans refusées ou abandonnées, les émolu-
 
-des émoluments fixés à l’al. 1, selon ses débours.
+ments sont facturés en fonction des débours.17
 Art. 9
 
 Autres décisions
 
-1 L’Inspection perçoit un émolument allant jusqu’à 1500 francs pour l’octroi, la
+1 L’Inspection perçoit un émolument allant jusqu’à 3000 francs pour l’octroi, la
 
 modification ou la suppression d’autorisations, pour l’édiction d’interdictions et pour
-d’autres décisions de sa part. Le montant de l’émolument est fixé d’après la charge
-effective que l’acte impose à l’Inspection.15
-2 Lorsque l’Inspection intervient en qualité d’autorité de recours, les frais de la pro-
-
-cédure de recours sont fixés sur la base de l’ordonnance du 10 septembre 1969 sur
-les frais et indemnités en procédure administrative16.
 
 14
 15
 16
+17
 
 4
 
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5801).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 17).
-RS 172.041.0
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
 
-Inspection fédérale des installations à courant fort
-
-Art. 10
+Inspection fédérale des installations à courant fort. O
 
 734.24
+
+d’autres décisions de sa part. Le montant de l’émolument est fixé d’après la charge
+effective que l’acte impose à l’inspection.18
+2 Lorsque l’Inspection intervient en qualité d’autorité de recours, les frais de la pro-
+
+cédure de recours sont fixés sur la base de l’ordonnance du 10 septembre 1969 sur
+les frais et indemnités en procédure administrative19.
+Art. 10
 
 Autres activités
 
@@ -339,7 +331,7 @@ Recouvrement
 1 Les décisions relatives aux émoluments et aux frais qui ont acquis force de chose
 
 jugée valent jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril
-1889 sur la poursuite pour dettes et la faillite17.
+1889 sur la poursuite pour dettes et la faillite20.
 2 L’Inspection assume le recouvrement des émoluments et débours; elle a qualité de
 
 partie en cas de procédure de poursuite.
@@ -360,42 +352,37 @@ Art. 14
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 octobre 1967 sur l’Inspection fédérale des installations à courant
-fort18 est abrogée.
-Art. 15
-
-Modification du droit en vigueur
-
-1. L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension19 est modifiée comme il suit:
-Art. 38
-...
-17
+fort21 est abrogée.
 18
 19
+20
+21
 
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
+1er déc. 2013 (RO 2013 3509).
+RS 172.041.0
 RS 281.1
 [RO 1967 1591, 1977 1945 2154, 1986 1062, 1989 1834 art. 42 ch. 1 2126,
 1991 1476 art. 34 ch. 1]
-[RO 1989 1834, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4, 1999 704 ch. II 20, 2000
-762 ch. I 4. RO 2002 128 art. 43]
 
 5
 
 734.24
+Art. 15
 
-Energie
+Installations électriques
 
-2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort20 est modifiée comme il suit:
-Art. 32, let. b
-...
+Modification du droit en vigueur
+
+…22
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1993.
 
-20
+22
 
 6
 
-[RO 1991 1476, 1992 638, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II
-19 754 annexe ch. 2. RO 2000 734 art. 18].
+Les mod. peuvent être consultées au RO 1992 2499.
