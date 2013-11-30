@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-fr-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20131201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er décembre 2012)
+du 30 mai 2011 (Etat le 1er décembre 2013)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -148,11 +148,11 @@ pays cible ainsi que les pays cibles pour lesquels l’exportation requiert une 
 
 2
 
-RS 916.151.6
+[RO 1999 429, 2000 626, 2004 2711, 2012 2835. RO 2013 1947 art. 2]. Voir actuellement l’O du 12 juin 2013 sur les variétés (RS 916.151.6).
 Catalogue commun des variétés des espèces agricoles, 29e édition intégrale, dans la
 version selon JO C 337 A du 14.12.2010, p. 1
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Art. 7
 
@@ -324,7 +324,7 @@ b
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -666,7 +666,7 @@ b
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -937,7 +937,7 @@ b
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -1215,7 +1215,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -1544,7 +1544,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -1911,7 +1911,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -2272,7 +2272,7 @@ Tableau
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -2588,7 +2588,7 @@ c
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -2947,7 +2947,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -3160,7 +3160,7 @@ a
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -3524,7 +3524,7 @@ a
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -3891,7 +3891,7 @@ a
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -4242,7 +4242,7 @@ b
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -4567,7 +4567,7 @@ b
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Annexe 4
 (art. 2, al. 1)
@@ -4672,7 +4672,7 @@ c
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Annexe 5
 (art. 2, al. 1)
@@ -4954,7 +4954,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -5268,7 +5268,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -5584,7 +5584,7 @@ d
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Désignation
 
@@ -5830,7 +5830,7 @@ d
 
 40
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 812.121.11
 Annexe 67
@@ -5881,8 +5881,8 @@ substitués ou non dans le cycle phényl par un ou plusieurs autres substituants
 8
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
-jour selon le ch. I de l’O du DFI du 20 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6803).
+jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803) et du 8 nov. 2013, en
+vigueur depuis le 1er déc. 2013 (RO 2013 4515).
 RS 812.121.1
 
 41
@@ -5946,7 +5946,7 @@ indène par l’alkyl, alkényl, cycloalkylméthyl, cycloalkyléthyl ou 2-(4-
 
 42
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Numéro
 
@@ -6085,7 +6085,7 @@ Buphédrone
 
 44
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Numéro
 
@@ -6262,7 +6262,7 @@ MDAI
 
 46
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 812.121.11
 
@@ -6435,7 +6435,7 @@ URB-754
 
 48
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
 
 Numéro
 
@@ -6607,7 +6607,9 @@ APICA
 
 50
 
-Ordonnance sur les tableaux des stupéfiants
+O sur les tableaux des stupéfiants
+
+812.121.11
 
 Numéro
 
@@ -6619,7 +6621,74 @@ Indanylaminopropane
 IAP
 1-(2,3-Dihydro-1H-indèn-5-yl)propan-2-amine
 
-812.121.11
+106
+
+PB22
+Quinoline-8-yl-[1-pentyl-1H-indol-3-yl]-carboxylate
+Quinoline-8-yl-[1-pentyl-1H-indole]-3-carboxylate
+
+107
+
+BB22
+Quinoline-8-yl-[1-(cyclohexylméthyl)-1H-indol-3-yl]-carboxylate
+Quinoline-8-yl-[1-(cyclohexylméthyl)-1H-indole]-3-carboxylate
+
+108
+
+5F-PB22
+Quinoline-8-yl-[1-(5-fluoropentyl)-1H-indol-3-yl]-carboxylate
+Quinoline-8-yl-[1-(5-fluoropentyl)-1H-indole]-3-carboxylate
+
+109
+
+5F-AKB48
+N-(1-Adamantyl)-[1-(5-fluoropentyl)-1H-indazol-3-yl]-carboxamide
+N-(1-Adamantyl)-[1-(5-fluoropentyl)-1H-indazole]-3-carboxamide
+
+110
+
+25B-NBOMe
+2-(4-Bromo-2,5-diméthoxyphényl)-N-(2-méthoxybenzyl)éthylamine
+4-Bromo-2,5-diméthoxy-N-(2-méthoxybenzyl)phenéthylamine
+
+111
+
+25D-NBOMe
+2-(4-Méthyl-2,5-diméthoxyphényl)-N-(2-méthoxybenzyl)éthylamine
+4-Méthyl-2,5-diméthoxy-N-(2-méthoxybenzyl)phenéthylamine
+
+112
+
+4-Bromamphétamine
+para-Bromamphétamine
+1-(4-Bromphényl)propyl-2-amine
+
+113
+
+3-Bromamphétamine
+méta-Bromamphétamine
+1-(3-Bromphényl)propyl-2-amine
+
+114
+
+2-Bromamphétamine
+ortho-Bromamphétamine
+1-(2-Bromphényl)propyl-2-amine
+
+115
+
+W-15
+4-Chloro-N-(1-phénéthylpipéridine-2-ylidène)phénylsulfonamide
+
+116
+
+HU-210
+1,1-Diméthylheptyl-11-hydroxytétrahydrocannabinole
+
+117
+
+WIN-55,212-2
+[2,3-Dihydro-5-méthyl-3-(4-morpholinylméthyl)pyrrolyl[1,2,3-de]-1,4benzoxazine-6-yl]-1-naphtalénylméthanone
 
 51
 
@@ -6627,6 +6696,82 @@ IAP
 
 Substances thérapeutiques
 
+Numéro
+
+Désignation
+
+118
+
+AB-FUBINACA
+N-[1-(Aminocarbonyl)-2-méthylpropyl]-1-[(4-fluorophényl)méthyl]-1Hindazolyl-3-carboxamide
+N-[1-(Aminocarbonyl)-2-méthylpropyl]-1-[(4-fluorophényl)méthyl]-1Hindazole-3-carboxamide
+
+119
+
+AB-PINACA
+N-[1-(Aminocarbonyl)-2-méthylpropyl]-1-pentyl-1H-indazolyl-3carboxamide
+
+120
+
+AH-7921
+3,4-Dichloro-N-[(1-diméthylamino)cyclohexylméthyl]benzamide
+
+121
+
+5-MAPB
+5-(N-Méthyl-2-aminopropyl)benzofurane
+1-(Benzofurane-5-yl)-N-méthylpropane-2-amine
+
+122
+
+6-MAPB
+6-(N-Méthyl-2-aminopropyl)benzofurane
+1-(Benzofurane-6-yl)-N-méthylpropane-2-amine
+
+123
+
+5-EAPB
+5-(N-Éthyl-2-aminopropyl)benzofurane
+1-(Benzofurane-5-yl)-N-éthylpropane-2-amine
+
+124
+
+6-EAPB
+6-(N-Éthyl-2-aminopropyl)benzofurane
+
+125
+
+4-HO-DET
+3-(2-Diéthylaminoéthyl)-1H-indole-4-ole
+4-Hydroxy-N,N-diéthyltryptamine
+
+126
+
+RH-34
+3-[2-(2-Méthoxybenzylamino)éthyl]-1H-quinazoline-2,4-dione
+
+127
+
+N-Éthyl-norKétamine
+NEK
+2-(2-Chlorophényl)- 2-(éthylamino)cyclohexane-1-one
+
+128
+
+3,4-Dichlorométhylphénidate
+3,4-CTMP
+Méthyl-2-(3,4-dichlorophényl)-2-(pipéridine-2-yl)acétate
+
+129
+
+5-IT
+5-(2-Aminopropyl)indole
+
+52
+
+O sur les tableaux des stupéfiants
+
+812.121.11
 Annexe 7
 (art. 2, al. 3)
 
@@ -6649,11 +6794,11 @@ pseudoéphédrine
 safrole
 sassafras, sous forme d’huile
 
-52
+53
 
 812.121.11
 
-Ordonnance sur les tableaux des stupéfiants
+Substances thérapeutiques
 
 Annexe 8
 (art. 2, al. 4)
@@ -6701,6 +6846,8 @@ Ethiopie
 
 9
 
+54
+
 Guatemala
 Haïti
 Honduras
@@ -6732,11 +6879,3 @@ Venezuela
 
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
-
-53
-
-812.121.11
-
-54
-
-Substances thérapeutiques
