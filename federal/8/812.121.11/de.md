@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Dezember 2012)
+vom 30. Mai 2011 (Stand am 1. Dezember 2013)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -138,24 +138,26 @@ Hilfschemikalien
 1 Die Hilfschemikalien im Verzeichnis g im Anhang 8 unterstehen der Kontrolle je
 
 nach Zielland und Gesamtausfuhrmenge.
-2 Bei jedem Stoff werden die Gesamtausfuhrmenge pro Kalenderjahr und Zielland,
 
-sowie die Zielländer aufgeführt, für welche die Ausfuhr vom Institut bewilligt
-werden muss. Die Kontrolle der Jahresmenge obliegt der oder dem Ausführenden.
 3
 4
 
 2
 
-SR 916.151.6
+[AS 1999 429, 2000 626, 2004 2711, 2012 2835. AS 2013 1947 Art. 2]. Siehe heute: die
+Sortenverordnung vom 12. Juni 2013 (SR 916.151.6).
 Gemeinsamer Sortenkatatlog für landwirtschaftliche Pflanzenarten, 29. Gesamtausgabe,
 in der Fassung gemäss ABl. C 337 A vom 14.12.2010, S. 1.
 
 Betäubungsmittelverzeichnisverordnung
 
-Art. 7
-
 812.121.11
+
+2 Bei jedem Stoff werden die Gesamtausfuhrmenge pro Kalenderjahr und Zielland,
+
+sowie die Zielländer aufgeführt, für welche die Ausfuhr vom Institut bewilligt
+werden muss. Die Kontrolle der Jahresmenge obliegt der oder dem Ausführenden.
+Art. 7
 
 Nachführen der Verzeichnisse
 
@@ -5929,14 +5931,14 @@ Substituenten weiter substituiert werden;
 
 7
 
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
+gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803) und vom 8. Nov. 2013,
+in Kraft seit 1. Dez. 2013 (AS 2013 4515).
+SR 812.121.1
+
 8
 
 42
-
-Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
-gemäss Ziff. I der V des EDI vom 20. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6803).
-SR 812.121.1
 
 Betäubungsmittelverzeichnisverordnung
 
@@ -6642,6 +6644,160 @@ IAP
 
 Heilmittel
 
+Nummer Bezeichnung
+
+106
+
+PB22
+Chinolin-8-yl-[1-pentyl-1H-indol-3-yl]-carboxylat
+Chinolin-8-yl-[1-pentyl-1H-indol]-3-carboxylat
+
+107
+
+BB22
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol-3-yl]-carboxylat
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
+
+108
+
+5F-PB22
+Chinolin-8-yl-[1-(5-fluorpentyl)-1H-indol-3-yl]-carboxylat
+Chinolin-8-yl-[1-(5-fluorpentyl)-1H-indol]-3-carboxylat
+
+109
+
+5F-AKB48
+N-(1-Adamantyl)-[1-(5-fluorpentyl)-1H-indazol-3-yl]-carboxamid
+N-(1-Adamantyl)-[1-(5-fluorpentyl)-1H-indazol]-3-carboxamid
+
+110
+
+25B-NBOMe
+2-(4-Brom-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethylamin
+4-Brom-2,5-dimethoxy-N-(2-methoxybenzyl)phenethylamin
+
+111
+
+25D-NBOMe
+2-(4-Methyl-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethylamin
+4-Methyl-2,5-dimethoxy)-N-(2-methoxybenzyl)phenethylamin
+
+112
+
+4-Bromamphetamin
+para-Bromamphetamin
+1-(4-Bromphenyl)propyl-2-amin
+
+113
+
+3-Bromamphetamin
+meta-Bromamphetamin
+1-(3-Bromphenyl)propyl-2-amin
+
+114
+
+2-Bromamphetamin
+ortho-Bromamphetamin
+1-(2-Bromphenyl)propyl-2-amin
+
+115
+
+W-15
+4-Chlor-N-(1-phenethylpiperidin-2-yliden)phenylsulfonamid
+
+116
+
+HU-210
+1,1-Dimethylheptyl-11-hydroxytetrahydrocannabinol
+
+117
+
+WIN-55,212-2
+[2,3-Dihydro-5-methyl-3-(4-morpholinylmethyl)pyrrolyl[1,2,3-de]-1,4benzoxazin-6-yl]-1-napthalinylmethanon
+
+118
+
+AB-FUBINACA
+N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorophenyl)methyl]-1Hindazolyl-3-carboxamid
+
+52
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
+N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorphenyl)methyl]-1Hindazol-3-carboxamid
+119
+
+AB-PINACA
+N-[1-(Aminocarbonyl)-2-methylpropyl]-1-pentyl-1H-indazolyl-3carboxamid
+
+120
+
+AH-7921
+3,4-Dichlor-N-[(1-dimethylamino)cyclohexylmethyl]benzamid
+
+121
+
+5-MAPB
+5-(N-Methyl-2-aminopropyl)benzofuran
+1-(Benzofuran-5-yl)-N-methylpropan-2-amin
+
+122
+
+6-MAPB
+6-(N-Methyl-2-aminopropyl)benzofuran
+1-(Benzofuran-6-yl)-N-methylpropan-2-amin
+
+123
+
+5-EAPB
+5-(N-Ethyl-2-aminopropyl)benzofuran
+1-(Benzofuran-5-yl)-N-ethylpropan-2-amin
+
+124
+
+6-EAPB
+6-(N-Ethyl-2-aminopropyl)benzofuran
+
+125
+
+4-HO-DET
+3-(2-Diethylaminoethyl)-1H-indol-4-ol
+4-Hydroxy-N,N-diethyltryptamin
+
+126
+
+RH-34
+3-[2-(2-Methoxybenzylamino)ethyl]-1H-chinazolin-2,4-dion
+
+127
+
+N-Ethyl-norKetamin
+NEK
+2-(2-Chlorphenyl)- 2-(ethylamino)cyclohexan-1-on
+
+128
+
+3,4-Dichlormethylphenidat
+3,4-CTMP
+Methyl-2-(3,4-dichlorphenyl)-2-(piperidin-2-yl)acetat
+
+129
+
+5-IT
+5-(2-Aminopropyl)indol
+
+v
+
+53
+
+812.121.11
+
+Heilmittel
+
 Anhang 7
 (Art. 2 Abs. 3)
 
@@ -6664,7 +6820,7 @@ Pseudoephedrin
 Safrol
 Sassafrasöl
 
-52
+54
 
 812.121.11
 
@@ -6749,10 +6905,10 @@ Länder, die vom Internationalen Kontrollorgan (International Narcotics Control 
 der Organisation der Vereinten Nationen für Betäubungsmittel oder von der Europäischen
 Union als solche bezeichnet werden.
 
-53
+55
 
 812.121.11
 
-54
+56
 
 Heilmittel
