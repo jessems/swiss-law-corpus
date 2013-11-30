@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.1"
 title: "Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/720.1-069.html"
+version: "2013-12-01"
+source: "https://zh.odat.ch/cc/720.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22278"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -367,7 +367,7 @@ Inkrafttreten
 
 <sup>1</sup> Über Beschwerden gemäss Art. 15 der Interkantonalen Vereinbarung entscheidet das Verwaltungsgericht.
 
-<sup>2</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^7] über das Verwaltungsgericht als Beschwerdeinstanz finden ergänzend Anwendung.
+<sup>2</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7] über die Beschwerde vor Verwaltungsgericht finden ergänzend Anwendung.[^8]
 
 ###### § 3
 
@@ -379,19 +379,51 @@ Inkrafttreten
 
 ###### § 4
 
-<sup>1</sup> Der Regierungsrat regelt in einer Verordnung[^8] die Einzelheiten des Beschaffungswesens, auch soweit es nicht von der Interkantonalen Vereinbarung erfasst ist.
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung[^9] die Einzelheiten des Beschaffungswesens, auch soweit es nicht von der Interkantonalen Vereinbarung erfasst ist.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung des Kantonsrates.
 
-<sup>3</sup> Der Regierungsrat ordnet die Überwachung im Sinne von Abschnitt 6 der Interkantonalen Vereinbarung. Er kann insbesondere die Voraussetzungen für den Ausschluss von Anbieterinnen und Anbietern regeln. Zur Kontrolle, ob die Arbeitsschutzbestimmungen, die Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann eingehalten werden, kann er den Beizug Dritter vorsehen.
+<sup>3</sup> Der Regierungsrat ordnet die Überwachung im Sinne von Abschnitt 6 der Interkantonalen Vereinbarung. Zur Kontrolle, ob die Arbeitsschutzbestimmungen, die Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann eingehalten werden, kann er den Beizug Dritter vorsehen.[^8]
+
+###### § 4a[^10]
+
+<sup>1</sup> Die Vergabestelle schliesst Anbieterinnen und Anbieter aus einem laufenden Vergabeverfahren aus, wenn sie die Voraussetzungen für die Teilnahme am Verfahren nicht oder nicht mehr erfüllen oder wenn sie den rechtskonformen Ablauf des Vergabeverfahrens durch ihr Verhalten beeinträchtigen. Dies ist insbesondere dann der Fall, wenn die Anbieterin oder der Anbieter:
+
+- a. die von der Vergabestelle festgelegten Kriterien zur Beurteilung ihrer oder seiner Eignung nicht oder nicht mehr erfüllt,
+- b. wesentliche Formerfordernisse missachtet hat, insbesondere durch Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des Angebots oder des Antrags auf Teilnahme im selektiven Verfahren oder Änderung der Ausschreibungsunterlagen,
+- c. die Anforderungen der Vergabestelle an die Angaben und Nachweise nicht erfüllt,
+- d. ein ungewöhnlich niedriges Angebot einreicht, ohne nachzuweisen, dass die Teilnahmebedingungen eingehalten werden und die Auftragsbedingungen erfüllt werden können,
+- e. sich in einem Konkursverfahren befindet,
+- f. Steuern oder Sozialabgaben nicht bezahlt hat,
+- g. die Grundsätze über die Beachtung der Arbeitsschutzbestimmungen und Arbeitsbedingungen für Arbeitnehmerinnen und Arbeitnehmer, über die Gleichbehandlung von Frau und Mann sowie die Vertraulichkeit von Informationen missachtet,
+- h. gegen die Bestimmungen des Bundesgesetzes vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit[^11] verstossen hat,
+- i. der Vergabestelle falsche Auskünfte erteilt hat,
+- j. Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen,
+- k. im Zusammenhang mit der Vergabe oder bei der Erfüllung öffentlicher Aufträge eine Straftat zum Nachteil der Auftraggeberin oder des Auftraggebers begangen oder gegen die anerkannten Berufsregeln verstossen hat,
+- l. von der Vergabestelle angeordnete Kontrollen nicht zulässt.
+
+<sup>2</sup> Die Vergabestelle kann den Zuschlag gegenüber der Anbieterin oder dem Anbieter unter den Voraussetzungen von Abs. 1 widerrufen.
+
+<sup>3</sup> Unter den gleichen Voraussetzungen kann die Vergabestelle die Anbieterin oder den Anbieter aus einer ständigen Liste nach Art. 13 lit. e der Interkantonalen Vereinbarung ausschliessen. Der Rechtsschutz richtet sich nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung.
+
+###### § 4b[^10]
+
+<sup>1</sup> Unter den Voraussetzungen von § 4 a Abs. 1 lit. f, g, h, i, j, k oder l kann die Auftraggeberin oder der Auftraggeber eine Anbieterin oder einen Anbieter verwarnen oder in schweren Fällen für bis zu fünf Jahren von künftigen Vergaben der betreffenden Körperschaft ausschliessen.
+
+<sup>2</sup> Über Beschwerden gegen Verfügungen nach Abs. 1 entscheidet das Verwaltungsgericht. Mit der Beschwerde können neben Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch des Ermessens, die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts sowie die Unangemessenheit geltend gemacht werden. Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung. Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^7] über die Beschwerde vor Verwaltungsgericht finden ergänzend Anwendung.
+
+<sup>3</sup> Bei Ausschlüssen nach Abs. 1 auf Grundlage von § 4 a lit. j und k stellt die Auftraggeberin oder der Auftraggeber dem Kanton eine Kopie des rechtskräftigen Entscheids zu. Der Regierungsrat bezeichnet die zuständige Stelle.
+
+<sup>4</sup> Der Kanton führt eine Liste über die in Kraft stehenden Ausschlüsse. Er kann Vergabestellen nach diesem Gesetz darüber Auskunft erteilen,
+
+- a. ob eine Anbieterin oder ein Anbieter auf der Liste verzeichnet ist,
+- b. auf welcher Grundlage und für welche Dauer ein Ausschluss verfügt wurde.
 
 ###### § 5
 
 Der Regierungsrat ist ermächtigt, spätere Anpassungen der Interkantonalen Vereinbarung, soweit sie nicht grundlegender Art sind, zu ratifizieren.
 
-###### § 6
-
-Der Regierungsrat kann das Gesetz über den Beitritt vom 22. September 1996 zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 sowie die Submissionsverordnung vom 18. Januar 1997 aufheben, wenn sämtliche Kantone der IVöB vom 15. März 2001 beigetreten sind.
+###### § 6[^12]
 
 [^1]: OS 58, 337.
 [^2]: In Kraft seit 1. Januar 2004 (OS 58, 364).
@@ -400,4 +432,8 @@ Der Regierungsrat kann das Gesetz über den Beitritt vom 22. September 1996 zur 
 [^5]: Fassung gemäss Beschluss des InöB vom 15. März 2001 (SR 172.056.5).
 [^6]: Fassung gemäss Beschluss des InöB vom 31. Mai 2010 (OS 65, 441). In Kraft seit 1. Juli 2010.
 [^7]: LS 175.2.
-[^8]: LS 720.11.
+[^8]: Fassung gemäss G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
+[^9]: LS 720.11.
+[^10]: Eingefügt durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
+[^11]: SR 822.41.
+[^12]: Aufgehoben durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
