@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.481"
 title: "Absenzen- und Disziplinarordnung der kantonalen Mittelschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/80946/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/80948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.481
 Absenzen- und Disziplinarordnung der
 kantonalen Mittelschulen
-Vom 7. September 2012 (Stand 1. August 2012)
+Vom 7. September 2012 (Stand 1. Dezember 2013)
 
 Die Mittelschulkonferenz der kantonalen Mittelschulen des Kantons Solothurn
 gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005 1) und
@@ -46,7 +46,7 @@ Schule gilt als Absenz.
 Absenzen sind grundsätzlich entschuldigungspflichtig.
 3
 Absenzen, für welche weder eine Dispensation noch eine rechtzeitig vorgewiesene und als begründet anerkannte Entschuldigung vorliegt, gelten
-als unentschuldigt.
+als unentschuldigt. Der Bezug von Jokertagen gilt als ausreichender Absenzgrund.*
 4
 Die Schule legt fest, wer für die Kontrolle des Absenzenwesens einer Klasse zuständig ist.
 1)
@@ -87,6 +87,18 @@ Dispensationen für Anlässe von abteilungsübergreifenden Schülervereinigungen
 4
 Für Erwerbstätigkeit, Fahrunterricht, praktische und theoretische Führerprüfungen, Schularbeiten und Ausdehnung der Ferien wird grundsätzlich
 keine Dispensation erteilt.
+§ 5bis* Jokertage der Sekundarschule P
+1
+Schüler und Schülerinnen der Sekundarschule P können dem Unterricht
+während zweier Tage pro Schuljahr ohne Angabe von Gründen fernbleiben (Jokertage).
+2
+Die Eltern teilen den Bezug von Jokertagen vorgängig mit.
+3
+Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag
+der Unterricht nur während eines halben Tages stattfindet. Nicht bezogene Jokertage verfallen.
+4
+Die Schulleitung kann bestimmen, ob bei besonderen Schulanlässen wie
+Besuchs- oder Sporttagen keine Jokertage bezogen werden können.
 § 6
 Entschuldigungen
 1
@@ -99,18 +111,18 @@ der Rückkehr zur Schule, spätestens aber innert zwei Wochen nach der
 Rückkehr zur Schule, der zuständigen Lehrperson bzw. den zuständigen
 Lehrpersonen vor. Diese bestätigt die Kenntnisnahme mit ihrem Zeichen.
 Die Zuständigkeit richtet sich nach dem ergänzenden Absenzen- und Disziplinarreglement der Schule.
-3
-Dauert eine Krankheit länger als 3 Tage, hat der Schüler bzw. die Schülerin spätestens am vierten Tag die Klassenlehrperson zu benachrichtigen.
+2
+
+414.481
+Dauert eine Krankheit länger als 3 Tage, hat der Schüler bzw. die Schüle rin spätestens am vierten Tag die Klassenlehrperson zu benachrichtigen.
 4
 Für jede krankheitsbedingte Absenz kann die Fachlehrperson nach Absprache mit der Klassenlehrperson ein Arztzeugnis verlangen. Kann der
 Schüler bzw. die Schülerin das verlangte Arztzeugnis nicht beibringen, so
 gilt die Absenz als unentschuldigt.
 5
 Absenzen wegen Verschlafens oder aus Nachlässigkeit gelten pro Semester einmal als entschuldigt, jedes weitere Mal als unentschuldigt.
+3
 
-2
-
-414.481
 § 7
 Verspätetes Antreten des Unterrichts
 1
@@ -155,13 +167,14 @@ Gewaltanwendung ist untersagt.
 Sachbeschädigungen
 1
 Jede mutwillige Art von Sachbeschädigung ist verboten.
-2
-Bei Sachbeschädigungen wird der Verursacher bzw. die Verursacherin
-haftbar gemacht.
 
 3
 
 414.481
+Bei Sachbeschädigungen wird der Verursacher bzw. die Verursacherin
+haftbar gemacht.
+2
+
 4. Massnahmen
 § 13
 Art der Massnahmen und Zuständigkeit
@@ -221,18 +234,18 @@ Wegweisung von der Schule gestellt hat;
 4.
 Einreichung von Strafanzeige bei Verdacht des Vorliegens
 strafrechtlicher Tatbestände und Geltendmachung von zivilrechtlichen Forderungen.
+
+4
+
+414.481
 e)
+
 durch das Departement für Bildung und Kultur:
 1.
 Wegweisung von der Schule auf Antrag der Klassenkonferenz
 oder der Schulleitung aufgrund einer zuvor ausgesprochenen
 Androhung;
-
-4
-
-414.481
 2.
-
 Wegweisung von der Schule auf Antrag der Klassenkonferenz
 oder der Schulleitung ohne vorangegangene Androhung in
 Fällen, in denen das Verbleiben des Schülers bzw. der Schülerin im Unterricht aufgrund der Umstände der Schule nicht
@@ -266,3 +279,51 @@ Inkrafttreten am 1. August 2012.
 Publiziert im Amtsblatt vom 14. September 2012.
 
 5
+
+414.481
+* Änderungstabelle - Nach Beschluss
+Beschluss
+11.11.2013
+11.11.2013
+
+6
+
+Inkrafttreten
+01.12.2013
+01.12.2013
+
+Element
+§ 4 Abs. 3
+§ 5bis
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013, 52
+GS 2013, 52
+
+414.481
+* Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 3
+§ 5bis
+
+Beschluss
+11.11.2013
+11.11.2013
+
+Inkrafttreten
+01.12.2013
+01.12.2013
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013, 52
+GS 2013, 52
+
+7
