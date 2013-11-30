@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20121201-it-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20131201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° dicembre 2012)
+del 30 maggio 2011 (Stato 1° dicembre 2013)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -140,13 +140,13 @@ trollo a dipendenza del Paese bersaglio e del quantitativo totale delle esportaz
 2 Per ogni sostanza sono indicati il quantitativo totale delle esportazioni per anno
 
 civile e Paese bersaglio, nonché i Paesi bersaglio per i quali l’esportazione dev’essere autorizzata dall’Istituto. Il controllo del quantitativo annuale spetta all’esportatore.
-
 3
 4
 
 2
 
-RS 916.151.6
+[RU 1999 429, 2000 626, 2004 2711, 2012 2835. RU 2013 1947 art. 2]. Vedi ora l’O del
+12 juin 2013 sulle varietà (RS 916.151.6).
 Catalogo comune delle varietà delle specie di piante agricole, ventinovesima edizione
 integrale, nella versione GU C 337 A del 14.12.2010, pag. 1.
 
@@ -5887,12 +5887,14 @@ più sostituenti univalenti di altro tipo;
 2-amino in una struttura ciclica.
 
 7
+
 8
 
 40
 
 Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Aggiornato
-dal n. I dell’O del DFI del 20 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6803).
+dal n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803) e dell’8 nov. 2013, in vigore
+dal 1° dic. 2013 (RU 2013 4515).
 RS 812.121.1
 
 O del DFI sugli elenchi degli stupefacenti
@@ -6596,9 +6598,165 @@ Indanilaminopropano
 IAP
 1-(2,3-Diidro-1H-inden-5-il)propan-2-amina
 
+106
+
+PB22
+Chinolin-8-il-[1-pentil-1H-indol-3-il]-carbossilato
+Chinolin-8-il-[1-pentil-1H-indol]-3-carbossilato
+
+107
+
+BB22
+Chinolin-8-il-[1-(cicloesilmetil)-1H-indol-3-il]-carbossilato
+Chinolin-8-il-[1-(cicloesilmetil)-1H-indol]-3-carbossilato
+
+108
+
+5F-PB22
+Chinolin-8-il-[1-(5-fluoropentil)-1H-indol-3-il]-carbossilato
+Chinolin-8-il-[1-(5-fluoropentil)-1H-indol]-3-carbossilato
+
 812.121.11
 
 49
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
+109
+
+5F-AKB48
+N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol-3-il]-carbossamide
+N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol]-3-carbossamide
+
+110
+
+25B-NBOMe
+2-(4-Bromo-2,5-dimetossifenil)-N-(2-metossibenzil)etilamina
+4-Bromo-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
+
+111
+
+25D-NBOMe
+2-(4-Metil-2,5-dimetossifenil)-N-(2-metossibenzil)etilamina
+4-Metil-2,5-dimetossi)-N-(2-metossibenzil)fenetilamina
+
+112
+
+4-Bromanfetamina
+para-Bromanfetamina
+1-(4-Bromofenil)propil-2-amina
+
+113
+
+3-Bromanfetamina
+meta-Bromanfetamina
+1-(3-Bromofenil)propil-2-amina
+
+114
+
+2-Bromanfetamina
+orto-Bromanfetamina
+1-(2-Bromofenil)propil-2-amina
+
+115
+
+W-15
+4-Cloro-N-(1-fenetilpiperidin-2-iliden)fenilsulfonamide
+
+116
+
+HU-210
+1,1-Dimetileptil-11-idrossitetraidrocannabinolo
+
+117
+
+WIN-55,212-2
+[2,3-Diidro-5-metil-3-(4-morfolinilmetil)pirrolil[1,2,3-de]-1,4-benzossazin6-il]-1-naftalinilmetanone
+
+118
+
+AB-FUBINACA
+N-[1-(Aminocarbonil)-2-metilpropil]-1-[(4-fluorofenil)metil]-1H-indazolil3-carbossamide
+N-[1-(Aminocarbonil)-2-metilpropil]-1-[(4-fluorofenil)metil]-1H-indazol-3carbossamide
+
+119
+
+AB-PINACA
+N-[1-(Aminocarbonil)-2-metilpropil]-1-pentil-1H-indazolil-3-carbossamide
+
+120
+
+AH-7921
+3,4-Dicloro-N-[(1-dimetilamino)cicloesilmetil]benzamide
+
+121
+
+5-MAPB
+5-(N-Metil-2-aminopropil)benzofurano
+1-(Benzofuran-5-il)-N-metilpropan-2-amina
+
+50
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+Designazione
+
+122
+
+6-MAPB
+6-(N-Metil-2-aminopropil)benzofurano
+1-(Benzofuran-6-il)-N-metilpropan-2-amina
+
+123
+
+5-EAPB
+5-(N-Etil-2-aminopropil)benzofurano
+1-(Benzofuran-5-il)-N-etilpropan-2-amina
+
+124
+
+6-EAPB
+6-(N-Etil-2-aminopropil)benzofurano
+
+125
+
+4-HO-DET
+3-(2-Dietilaminoetil)-1H-indol-4-olo
+4-Idrossi-N,N-dietiltriptamina
+
+126
+
+RH-34
+3-[2-(2-Metossibenzilamino)etil]-1H-chinazolin-2,4-dione
+
+127
+
+N-Etil-norKetamina
+NEK
+2-(2-Clorofenil)- 2-(etilamino)cicloesan-1-one
+
+128
+
+3,4-Diclorometilfenidato
+3,4-CTMP
+Metil-2-(3,4-diclorofenil)-2-(piperidin-2-il)acetato
+
+129
+
+5-IT
+5-(2-Aminopropil)indolo
+
+812.121.11
+
+51
 
 812.121.11
 
@@ -6626,7 +6784,7 @@ piperonale
 pseudoefedrina
 safrolo
 
-50
+52
 
 812.121.11
 
@@ -6710,10 +6868,10 @@ Venezuela
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
 
-51
+53
 
 812.121.11
 
-52
+54
 
 Sostanze terapeutiche
