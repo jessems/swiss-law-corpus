@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131115-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 15. November 2013)
+vom 16. Mai 2007 (Stand am 1. Dezember 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -254,13 +254,13 @@ Bereinigt gemäss Ziff. I der V des BVET vom 29. Dez. 2011 (AS 2012 375), vom 16
 Jan. 2012 (AS 2012 461), Ziff. II der V des EDI vom 13. Febr. 2012 (AS 2012 807), Ziff.
 I der V des BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012
 2857), vom 11. Juni 2012 (AS 2012 3469), vom 16. Nov. 2012 (AS 2012 6439), vom 29.
-Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801),
-vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
-(AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
-2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
-2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 30.
-Sept. 2013 (AS 2013 3265), vom 11. Nov. 2013 (AS 2013 4089) und vom 13. Nov. 2013,
-in Kraft seit 15. Nov. 2013 (AS 2013 4093).
+Nov. 2012 (AS 2012 6883), vom 28. Febr. 2013 (AS 2013 801), vom 26. März 2013 (AS
+2013 1061), vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni 2013 (AS 2013 2129), vom
+15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013
+(AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013
+3249), vom 30. Sept. 2013 (AS 2013 3265), vom 11. Nov. 2013 (AS 2013 4089), vom 13.
+Nov. 2013 (AS 2013 4093) und vom 6. Nov. 2013, in Kraft seit 1. Dez. 2013 (AS 2013
+4005).
 
 916.443.106
 
@@ -453,14 +453,15 @@ zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276 vom
 20.10.2010, S. 33.
 Verordnung (EU) Nr. 142/2011 der Kommission vom
 25. Februar 2011 zur Durchführung der Verordnung (EG)
-Nr. 1069/ 2009 des Europäischen Parlaments und des Rates mit
+Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
-der Richtlinie 97/78/EG des Rates hinsichtlich
-bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren,
-ABl. L 54 vom 26.2.2011, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
-ABl. L 98 vom 6.4.2013, S. 1.
+der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
+gemäss der genannten Richtlinie von Veterinärkontrollen an der
+Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
+S. 1;
+zuletzt geändert durch Verordnung (EU) Nr. 717/2013,
+ABl. L 201 vom 26.7.2013, S. 31.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -475,8 +476,6 @@ Veterinärbescheinigungen für das Verbringen von Milcherzeugnissen und Rohmilch
 die Europäische Union, ABl. L 175 vom 10.7.2010, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
 ABl. L 158 vom 10.6.2013, S. 74.
-Beschluss 2011/163/EU der Kommission vom 16. März 2011
-zur Genehmigung der von Drittländern gemäss Artikel 29 der
 
 7
 
@@ -488,6 +487,8 @@ Landwirtschaftliche Produktion
 
 EU-Erlass
 
+Beschluss 2011/163/EU der Kommission vom 16. März 2011
+zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
@@ -653,11 +654,12 @@ Verordnung (EU) Nr. 142/2011 der Kommission vom
 Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
-der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der
+der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
+gemäss der genannten Richtlinie von Veterinärkontrollen an der
 Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
 S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
-ABl. L 98 vom 6.4.2013, S. 1.
+zuletzt geändert durch Verordnung (EU) Nr. 717/2013,
+ABl. L 201 vom 26.7.2013, S. 31.
 
 9. Tiere der Aquakultur
 
@@ -1026,8 +1028,8 @@ der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an
 der Grenze befreiter Proben und Waren, ABl. L 54 vom
 26.2.2011, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
-ABl. L 98 vom 6.4.2013, S. 1.
+zuletzt geändert durch Verordnung (EU) Nr. 717/2013,
+ABl. L 201 vom 26.7.2013, S. 31.
 
 22. Fische, Weichtiere und
 Krebstiere der Aquakultur
@@ -1286,9 +1288,8 @@ Milcherzeugnisse enthalten
 
 Verordnung (EG) Nr. 1135/2009 der Kommission vom
 25. November 2009 mit Sondervorschriften für die Einfuhr von
-bestimmten Erzeugnissen, deren Ursprung oder Herkunft
-China ist, und zur Aufhebung der Entscheidung 2008/798/EG,
-Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
+bestimmten Erzeugnissen, deren Ursprung oder Herkunft China
+ist, und zur Aufhebung der Entscheidung 2008/798/EG, Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
 ABl. L 161 vom 29.6.2010, S. 12.
 
 7. Erzeugnisse tierischen
@@ -1331,9 +1332,8 @@ Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
 Katzen
 
 Entscheidung 2006/146/EG der Kommission vom
-21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
-(Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
-25.2.2006, S. 44.
+21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia (Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom 25.2.2006,
+S. 44.
 
 19
 
