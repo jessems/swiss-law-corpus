@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.414"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Olten-Gösgen"
 lang: "de"
-version: "2011-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.414/versions/3814/show_as_json"
+version: "2013-12-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.414/versions/4220/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16361"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Geschäftsführung und Organisation des Richteramtes Olten-Gösgen
 
-Vom 29.08.2006 (Stand 01.07.2011)
+Vom 29.08.2006 (Stand 01.12.2013)
 
 Die Geschäftsleitung des Richteramts Olten-Gösgen
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 Geschäftsleitung 1. Allgemeines
 
-<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den Amtsgerichtspräsidentinnen und den Amtsgerichtsschreibern oder den Amtsgerichtsschreiberinnen. Im Verhinderungsfall werden die Amtsgerichtsschreiber oder die Amtsgerichtsschreiberinnen von ihren Stellvertretern oder Stellvertreterinnen vertreten.
+<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen und dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin und dem Stellvertreter oder der Stellvertreterin der jeweils anderen Abteilung. Bei längerer Abwesenheit eines Mitglieds der Geschäftsleitung können die übrigen Mitglieder einen Ersatz bestimmen.\*
 
 <sup>2</sup> Sie wird vom geschäftsleitenden Amtsgerichtspräsidenten oder von der geschäftsleitenden Amtsgerichtspräsidentin zu regelmässigen Sitzungen oder ausserordentlicherweise auf Antrag eines Geschäftsleitungsmitgliedes einberufen.
 
@@ -132,12 +132,14 @@ GS 101, 139
 | 26.04.2011 | 01.07.2011 | § 8 Abs. 2 | geändert | GS 2011,15 |
 | 26.04.2011 | 01.07.2011 | § 8 Abs. 3 | eingefügt | GS 2011,15 |
 | 26.04.2011 | 01.07.2011 | § 8 Abs. 4 | eingefügt | GS 2011,15 |
+| 26.08.2013 | 01.12.2013 | § 3 Abs. 1 | geändert | GS 2013, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.08.2006 | 01.10.2006 | Erstfassung | GS 101, 139 |
+| § 3 Abs. 1 | 26.08.2013 | 01.12.2013 | geändert | GS 2013, 35 |
 | § 8 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
 | § 8 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
 | § 8 Abs. 3 | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
