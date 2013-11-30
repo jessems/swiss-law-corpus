@@ -3,233 +3,141 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "de"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/20301/de"
+version: "2013-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.16/versions/4975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.22.16
-Verordnung
-vom 10. Dezember 2007
 
-über die Gebühren im Bereich der Fremdenpolizei
+Verordnung über die Gebühren im Bereich der Fremdenpolizei
+
+vom 10.12.2007 (Fassung in Kraft getreten am 01.12.2013)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom
-16. Dezember 2005 (AuG);
-gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die
-Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer
-(Gebührenverordnung AuG, GebV-AuG);
-gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die
-Ausstellung von Reisedokumenten für ausländische Personen;
+
+gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG);
+
+gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG);
+
+gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Ausstellung von Reisedokumenten für ausländische Personen;
+
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung legt die Gebühren und Auslagen fest, die das Amt für
+<sup>1</sup> Diese Verordnung legt die Gebühren und Auslagen fest, die das Amt für Bevölkerung und Migration (das Amt) für Verfügungen und andere Leistungen im Bereich der Fremdenpolizei erhebt.
 
-Bevölkerung und Migration (das Amt) für Verfügungen und andere
-Leistungen im Bereich der Fremdenpolizei erhebt.
-2 Die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer
-bleiben vorbehalten.
-Art. 2
+<sup>2</sup> Die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer bleiben vorbehalten.
 
-Gebühren
-a) Gestützt auf Bundesrecht
-1 Die vom Amt gestützt auf Artikel 8 GebV-AuG erhobenen Gebühren
-betragen:
-Fr.
+###### Art. 2 Gebühren – Gestützt auf Bundesrecht
 
-a) Ermächtigung zur Visumerteilung
-oder Zusicherung einer Bewilligung
-b) Kurzaufenthalts-, Aufenthalts- und
-Grenzgängerbewilligung sowie deren Erneuerung
-c) Bewilligung des Stellenantritts und
-des Kantons-, Stellen- und Berufswechsels
+<sup>1</sup> Die vom Amt gestützt auf Artikel 8 GebV-AuG erhobenen Gebühren betragen:
 
-95.–
-95.–
-95.–
-1
+- a) Ermächtigung zur Visumerteilung oder Zusicherung einer Bewilligung: Fr. 95
+- b) Kurzaufenthalts-, Aufenthalts- und Grenzgängerbewilligung sowie deren Erneuerung: Fr. 95
+- c) Bewilligung des Stellenantritts und des Kantons-, Stellen- und Berufswechsels: Fr. 95
+- d) Erteilung einer Niederlassungsbewilligung: Fr. 95
+- e) Verlängerung der Kurzaufenthalts-, Aufenthalts- oder Grenzgängerbewilligung: Fr. 75
+- f) Verlängerung der Kontrollfrist des Ausländerausweises über die Niederlassungsbewilligung: Fr. 65
+- g) Verlängerung der Frist, während der die Niederlassungsbewilligung bei Auslandaufenthalt bestehen bleibt: Fr. 65
+- h) Verlängerung des Ausländerausweises für vorläufig aufgenommene Personen: Fr. 40
+- i) Ausstellung eines Duplikatausweises: Fr. 40
+- j) Adressänderung im Zentralen Migrationsinformationssystems (ZEMIS): Fr. 25
+- k) Prüfung aller übrigen Änderungen eines Ausländerausweises: Fr. 40
+- l) Einholen eines Strafregisterauszugs: Fr. 25
 
-Fremdenpolizei, Gebühren – V
+<sup>2</sup> Die Gebühren im Zusammenhang mit der Ausstellung und der Herstellung von Ausländerausweisen betragen:
 
-114.22.16
+- a) für die Ausstellung, für den Ersatz und für alle übrigen Änderungen eines biometrischen Ausländerausweises: Fr. 22
+- b) für die Ausstellung, für den Ersatz und für alle übrigen Änderungen eines nicht biometrischen Ausländerausweises: Fr. 10
 
-d) Erteilung einer Niederlassungsbewilligung
-95.–
-e) Verlängerung der Kurzaufenthalts-, Aufenthaltsoder Grenzgängerbewilligung
-75.–
-f) Verlängerung der Kontrollfrist
-des Ausländerausweises
-über die Niederlassungsbewilligung
-65.–
-g) Verlängerung der Frist, während der
-die Niederlassungsbewilligung
-bei Auslandaufenthalt bestehen bleibt
-65.–
-h) Verlängerung des Ausländerausweises
-für vorläufig aufgenommene Personen
-40.–
-i) Ausstellung eines Duplikatausweises
-40.–
-j) Adressänderung im Zentralen
-Migrationsinformationssystems (ZEMIS)
-25.–
-k) Prüfung aller übrigen Änderungen
-eines Ausländerausweises
-40.–
-l) Einholen eines Strafregisterauszugs
-25.–
-2 Die Gebühren im Zusammenhang mit der Ausstellung und der
-Herstellung von Ausländerausweisen betragen:
-Fr.
+<sup>3</sup> Die Gebühren im Zusammenhang mit der Abnahme und der Erfassung biometrischer Daten betragen 20 Franken.
 
-a) für die Ausstellung, für den Ersatz
-und für alle übrigen Änderungen
-eines biometrischen Ausländerausweises
-22.–
-b) für die Ausstellung, für den Ersatz
-und für alle übrigen Änderungen
-eines nicht biometrischen Ausländerausweises
-10.–
-3 Die Gebühren im Zusammenhang mit der Abnahme und der Erfassung
-biometrischer Daten betragen 20 Franken.
-4
-Für Ausländerinnen und Ausländer, die sich auf das
-Freizügigkeitsabkommen oder das EFTA-Übereinkommen berufen können,
-beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Bst.
-a, b, c oder e sowie für die Ausstellung und Herstellung des
-Ausländerausweises nach Absatz 2 Bst. b gesamthaft 65 Franken.
-5 Ledige Personen unter 18 Jahren entrichten für die Leistungen nach
-Absatz 1 Bst. j und l eine Gebühr von 12.50 Franken. Für die übrigen
-Verfügungen und Leistungen beträgt die Gebühr 30 Franken. Für Personen,
-die sich auf das Freizügigkeitsabkommen oder das EFTA-Übereinkommen
-2
+<sup>4</sup> Für Staatsangehörige eines Vertragsstaates des Freizügigkeitsabkommens (FZA) oder eines Mitgliedstaates der EFTA sowie für Arbeitnehmerinnen und Arbeitnehmer, die von einem Unternehmen mit Sitz in einem Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Bst. a, b, c oder e sowie für die Ausstellung und Herstellung des Ausländerausweises nach Absatz 2 Bst. b gesamthaft 65 Franken.
 
-Fremdenpolizei, Gebühren – V
+<sup>5</sup> Ledige Personen unter 18 Jahren entrichten für die Leistungen nach Absatz 1 Bst. j und l eine Gebühr von Fr. 12.50. Für die übrigen Verfügungen und Leistungen beträgt die Gebühr 30 Franken. Für Staatsangehörige eines Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sowie für Arbeitnehmerinnen und Arbeitnehmer, die von einem Unternehmen mit Sitz in einem Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, sind in diesen Gebühren auch die Leistungen im Zusammenhang mit der Ausstellung und der Herstellung des Ausländerausweises nach Absatz 2 Bst. b inbegriffen.
 
-114.22.16
+<sup>6</sup> Legen Staatsangehörige eines Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sowie Arbeitnehmerinnen und Arbeitnehmer, die von einem Unternehmen mit Sitz in einem Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, eine Zusicherung der Bewilligung (Abs. 1 Bst. a) vor, so wird ihnen die Kurzaufenthalts-, Aufenthalts- oder Niederlassungsbewilligung kostenlos ausgestellt.
 
-berufen können, sind in diesen Gebühren auch die Leistungen im
-Zusammenhang mit der Ausstellung und der Herstellung des
-Ausländerausweises nach Absatz 2 Bst. b inbegriffen.
-6
-Legen Ausländerinnen und Ausländer, die sich auf das
-Freizügigkeitsabkommen oder das EFTA-Übereinkommen berufen können,
-eine Zusicherung der Bewilligung (Abs. 1 Bst. a) vor, so wird ihnen die
-Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligung kostenlos
-ausgestellt.
-7 Für Familienangehörige von Schweizerinnen und Schweizern, die sich auf
-Artikel 42 Abs. 2 AuG berufen können, gelten die Absätze 4–6 sinngemäss.
-8 Für Verfügungen und Dienstleistungen, die mehr als zwölf Personen
-gemeinsam veranlassen, wird eine Gruppengebühr erhoben. Sie beträgt
-höchstens die Summe von zwölf Gebühren nach den Absätzen 1, 4, 5 und
-7.
-Art. 3
+<sup>7</sup> Für Staatsangehörige von Drittstaaten, die Familienangehörige von Staatsangehörigen eines Vertragsstaates des FZA oder eines Mitgliedstaates der EFTA sind und ein Verbleiberecht nach Anhang I Art. 4 FZA oder nach Anhang K Anlage 1 Art. 4 des EFTA-Übereinkommens erworben haben, beträgt die Höchstgebühr für das Bewilligungsverfahren nach Absatz 1 Bst. b oder e sowie für die Ausstellung und Herstellung des Ausländerausweises nach Absatz 2 Bst. a und Absatz 3 gesamthaft 65 Franken. Ledige Personen unter 18 Jahren entrichten für diese Leistungen eine Höchstgebühr von gesamthaft 30 Franken.
 
-b) Andere Gebühren
+<sup>8</sup> Für Verfügungen und Dienstleistungen, die mehr als zwölf Personen gemeinsam veranlassen, wird eine Gruppengebühr erhoben. Sie beträgt höchstens die Summe von zwölf Gebühren nach den Absätzen 1, 4, 5 und 7.
 
-1 Für die übrigen Verfügungen, Erklärungen und Leistungen des Amtes
+###### Art. 3 Gebühren – Andere Gebühren
 
-werden folgende Gebühren erhoben:
+<sup>1</sup> Für die übrigen Verfügungen, Erklärungen und Leistungen des Amtes werden folgende Gebühren erhoben:
 
-Fr.
+- a) für die Verweigerung einer Bewilligung: Gebühr für die Erteilung, unter Vorbehalt besonderer Kosten
+- b) für die Verwarnung sowie für die Androhung der Verweigerung der Bewilligungserneuerung, des Widerrufs der Bewilligung und der Wegweisung: Fr. 60 bis 120
+- c) für die Verweigerung der Bewilligungserneuerung, den Widerruf der Bewilligung und für die Wegweisung: Fr. 60 bis 350
+- d) für die kurzfristige Festhaltung, die Durchsetzungshaft, die Vorbereitungshaft und die Ausschaffungshaft: Fr. 110
+- e) für das Verbot, ein zugewiesenes Gebiet zu verlassen oder ein bestimmtes Gebiet zu betreten: Fr. 55
+- f) für die vorübergehende Einstellung der Wegweisungsverfügung: Fr. 60
+- g) für die Aufhebung der Wegweisungsverfügung: Fr. 90
+- h) für die vorgängige Bewilligung über Ausnahmen von den Zulassungsbedingungen: Fr. 60 bis 120
+- i) …
+- j) für die Verlängerung der Gültigkeitsdauer eines Visums: Fr. 45
+- k) für die Eintragung der An- und Abmeldung: Fr. 30
+- l) für die Ausstellung einer Wohnsitzbestätigung: Fr. 30
+- m) für die Ausstellung eines anderen Schriftstücks oder für die Erteilung einer schriftlichen Auskunft (Erklärungen, Bestätigungen, Garantieerklärungen): Fr. 15 bis 40
+- n) für jedes besondere kantonale Verfahren, das der Zustimmung der Bundesbehörde bedarf: Fr. 30
+- o) für jedes Verfahren um Erteilung oder Verlängerung eines Reisedokuments: Fr. 25
+- p) für den Versand eines Telefax oder eines E-Mails: Fr. 15 bis 40
+- q) für die auf Verlangen ausserhalb der ordentlichen Büro-Öffnungszeiten erbrachten Leistungen: Fr. 60
 
-a) Für die Verweigerung einer Bewilligung
+<sup>2</sup> Die Auslagen werden wie folgt verrechnet:
 
-Gebühr für die Erteilung,
-unter Vorbehalt
-besonderer Kosten
+- a) für Fotokopien, je Kopie: Fr. 1
+- b) für Porto-, Telefon-, Fax- und Inkassokosten: tatsächliche Auslagen
 
-b) für die Verwarnung sowie für die Androhung
-der Verweigerung der Bewilligungserneuerung,
-des Widerrufs der Bewilligung und der Wegweisung
-60.– bis 120.–
-c) für die Verweigerung der Bewilligungserneuerung,
-den Widerruf der Bewilligung und für die Wegweisung 60.– bis 350.–
-d) für die kurzfristige Festhaltung, die Durchsetzungshaft,
-die Vorbereitungshaft und die Ausschaffungshaft
-110.–
-e) für das Verbot, ein zugewiesenes Gebiet zu verlassen
-oder ein bestimmtes Gebiet zu betreten
-55.–
-f) für die vorübergehende Einstellung
-der Wegweisungsverfügung
-60.–
-g) für die Aufhebung der Wegweisungsverfügung
-90.–
-h) für die vorgängige Bewilligung über Ausnahmen
-von den Zulassungsbedingungen
-60.– bis 120.–
-i) …
-j) für die Verlängerung der Gültigkeitsdauer eines Visums
-45.–
-3
+###### Art. 3a Gebühren – Inkasso
 
-Fremdenpolizei, Gebühren – V
+<sup>1</sup> Die Gebühren, die gestützt auf diese Verordnung erhoben werden, können bei der Einreichung des Gesuchs einkassiert werden.
 
-114.22.16
+###### Art. 4 Anfechtung, Ermässigung und Erlass
 
-k) für die Eintragung der An- und Abmeldung
-30.–
-l) für die Ausstellung einer Wohnsitzbestätigung
-30.–
-m) für die Ausstellung eines anderen Schriftstücks
-oder für die Erteilung einer schriftlichen Auskunft
-(Erklärungen, Bestätigungen, Garantieerklärungen)
-15.– bis 40.–
-n) für jedes besondere kantonale Verfahren,
-das der Zustimmung der Bundesbehörde bedarf
-30.–
-o) für jedes Verfahren um Erteilung
-oder Verlängerung eines Reisedokuments
-25.–
-p) für den Versand eines Telefax oder eines E-Mails
-15.– bis 40.–
-q) für die auf Verlangen ausserhalb der ordentlichen
-Büro-Öffnungszeiten erbrachten Leistungen
-60.–
-2 Die Auslagen werden wie folgt verrechnet:
-a) für Fotokopien, je Kopie
-1.–
-b) für Porto-, Telefon-, Faxund Inkassokosten
-tatsächliche Auslagen
-Art. 3a
-c) Inkasso
-Die Gebühren, die gestützt auf diese Verordnung erhoben werden, können
-bei der Einreichung des Gesuchs einkassiert werden.
-Art. 4
-Anfechtung, Ermässigung und Erlass
-Die in dieser Verordnung vorgesehenen Gebühren können gemäss den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
-angefochten, ermässigt oder erlassen werden.
-Art. 5
+<sup>1</sup> Die in dieser Verordnung vorgesehenen Gebühren können gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege angefochten, ermässigt oder erlassen werden.
 
-Solidarische Haftung
+###### Art. 5 Solidarische Haftung
 
-Der Arbeitgeber und gegebenenfalls die Eltern sind für die Bezahlung der
-Gebühren solidarisch haftbar.
-Art. 6
+<sup>1</sup> Der Arbeitgeber und gegebenenfalls die Eltern sind für die Bezahlung der Gebühren solidarisch haftbar.
 
-Aufhebung bisherigen Rechts
+###### Art. 6 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Dezember 2002 über die Gebühren im Bereich
-der Fremdenpolizei (SGF 114.22.16) wird aufgehoben.
-Art. 7
+<sup>1</sup> Die Verordnung vom 17. Dezember 2002 über die Gebühren im Bereich der Fremdenpolizei (SGF 114.22.16) wird aufgehoben.
 
-Inkrafttreten
+###### Art. 7 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-4
+2007_120
 
-Fremdenpolizei, Gebühren – V
+# Änderungstabelle – Nach Beschlussdatum
 
-114.22.16
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 10.12.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_120 |
+| 04.05.2009 | Art. 2 | geändert | 01.06.2009 | 2009_046 |
+| 04.05.2009 | Art. 3 | geändert | 01.06.2009 | 2009_046 |
+| 18.08.2009 | Art. 3 | geändert | 01.09.2009 | 2009_088 |
+| 18.08.2009 | Art. 3a | eingefügt | 01.09.2009 | 2009_088 |
+| 23.03.2010 | Art. 3 | geändert | 01.03.2010 | 2010_042 |
+| 15.03.2011 | Art. 2 | geändert | 24.01.2011 | 2011_023 |
+| 11.02.2014 | Art. 2 | geändert | 01.12.2013 | 2014_014 |
 
-5
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 10.12.2007 | 01.01.2008 | 2007_120 |
+| Art. 2 | geändert | 04.05.2009 | 01.06.2009 | 2009_046 |
+| Art. 2 | geändert | 15.03.2011 | 24.01.2011 | 2011_023 |
+| Art. 2 | geändert | 11.02.2014 | 01.12.2013 | 2014_014 |
+| Art. 3 | geändert | 04.05.2009 | 01.06.2009 | 2009_046 |
+| Art. 3 | geändert | 18.08.2009 | 01.09.2009 | 2009_088 |
+| Art. 3 | geändert | 23.03.2010 | 01.03.2010 | 2010_042 |
+| Art. 3a | eingefügt | 18.08.2009 | 01.09.2009 | 2009_088 |
