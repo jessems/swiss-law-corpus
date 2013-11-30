@@ -4,8 +4,8 @@ sr: "747.224.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2"
 title: "Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20111201-de-pdf-a.pdf"
+version: "2013-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20131201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,17 +13,19 @@ Rheinschifffahrtspolizeiverordnung1
 
 747.224.111
 
-vom 1. Dezember 1993 (Stand am 1. Dezember 2011)
+vom 1. Dezember 1993 (Stand am 1. Dezember 2013)
 
 In Kraft getreten am 1. Januar 1995
 
 1
 
 Dieser Erlass und seine Änd. werden in der AS nicht veröffentlicht und sind daher in
-der vorliegenden Sammlung nicht enthalten. Separatdrucke sind beim BBL, Verkauf
-Bundespublikationen, 3003 Bern erhältlich (siehe AS 1994 1776 Art. 1, 1998 1236,
-2002 3071, 2003 468, 2005 4731, 2006 3037, 2007 281 913 3453, 2008 699 701 703
-4079 4081, 2009 1269 3559, 2010 587 873 1603 3401, 2011 1111 1253 3651).
+der vorliegenden Sammlung nicht enthalten. Er kann beim Bundesamt für Verkehr,
+Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter www.bav.admin.ch
+abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
+3003 Bern, erhältlich. (siehe AS 1994 1776 Art. 1, 1998 1236, 2002 3071, 2003 468,
+2005 4731, 2006 3037, 2007 281 913 3453, 2008 699 701 703 4079 4081, 2009 1269
+3559, 2010 587 873 1603 3401, 2011 1111 1253 3651, 2013 1021 1023 2249).
 
 1
 
