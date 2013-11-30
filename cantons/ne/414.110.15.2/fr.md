@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.2"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64237/fr"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/64238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12297"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ commerce modèle 3 + 1 en école à plein temps
 
 Etat au
 er
-1 août 2013
+1 décembre 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -253,18 +253,13 @@ Le contrat doit être sanctionné par l'autorité cantonale.
 Fréquentation des
 cours
 
-Art. 12
-cadre.
-
-1
-
-L'élève a l'obligation de suivre tous les cours prévus au plan d'études
-
+Art. 1211) 1L'élève a l'obligation de suivre tous les cours prévus au plan
+d'études cadre.
 2
 
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
 mesures disciplinaires peuvent être prises (avertissement, suspension,
-exclusion).
+exclusion et rupture du contrat de formation).
 3
 
 Les modalités de gestion des absences sont fixées dans des directives
@@ -306,13 +301,19 @@ l'entier.
 
 L'échelle s'étend de 1 à 6 (résultat excellent). La note 4 indique un résultat
 satisfaisant aux exigences minimales.
+11)
+
+4
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+414.110.15.2
 3
 
 Toutes les matières font l'objet de notes, sauf l'éducation physique et sportive
 qui peut être appréciée par une mention (insuffisant, suffisant, bien, très bien).
-4
-
-414.110.15.2
 Bulletin semestriel
 
 Art. 16
@@ -370,7 +371,7 @@ Art. 21 La promotion en filière MPC présuppose la promotion en CFC.
 Branches
 considérées
 
-Art. 2211) Les branches suivantes interviennent dans la promotion:
+Art. 2212) Les branches suivantes interviennent dans la promotion:
 a) branches CFC:
 –
 –
@@ -378,9 +379,7 @@ a) branches CFC:
 –
 –
 –
-–
 
-UF: unité de formation;
 ICA: information, communication, administration;
 E&S: économie et société;
 français;
@@ -391,52 +390,61 @@ UE: unité d'enseignement.
 b) branches MPC:
 – fondamentales:
 – français;
-– allemand ou italien;
-– anglais;
-11)
+12)
 
-Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat et A du 20 novembre
+er
+2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 
 5
 
 414.110.15.2
-– économie politique / économie d'entreprise / droit (EED);
-– histoire et institutions politiques;
-– mathématiques.
+–
+–
+–
+–
+–
+
+allemand ou italien;
+anglais;
+économie politique / économie d'entreprise / droit (EED);
+histoire et institutions politiques;
+mathématiques.
+
 – spécifiques:
 – gestion financière;
 – géographie socio-économique.
 – complémentaires:
 – sciences expérimentales;
-– technique de travail et travail interdisciplinaire (TIP).
+– techniques de travail.
 Branche E&S du
 CFC
 
-Art. 2312) La branche E&S correspond à la moyenne arithmétique simple des
+Art. 2313) La branche E&S correspond à la moyenne arithmétique simple des
 notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
 
-Art. 24 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 2414) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
-a) UF: pas de note inférieure à 3.0.
-b) branches CFC:
+a) branches CFC:
 – moyenne générale de 4.0 au moins;
 – la somme des écarts entre les notes de branches insuffisantes et la note
 4.0 doit être inférieure ou égale à 2.0;
 – pas plus de deux moyennes de branche insuffisantes;
 – la branche E&S est pondérée trois fois.
-c) branches MPC:
+b) branches MPC:
 – moyenne générale de 4.0 au moins;
 – pas plus de deux moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les moyennes de branche insuffisantes et
 4.0 doit être inférieure ou égale à 2.0.
 2
 
-En dérogation à l'alinéa 1, lettre c, une insuffisance supplémentaire dans les
+En dérogation à l'alinéa 1, lettre b, une insuffisance supplémentaire dans les
 branches géographie socio-économique ou sciences expérimentales, mais
-supérieure ou égale à 3.0 est admise.
+supérieure ou égale à 3.0 est admise. La somme des écarts entre les
+moyennes de branche insuffisantes et 4.0 doit être inférieure ou égale à 2.0.
 Décision
 
 Art. 25 Sur la base du bulletin semestriel et du préavis du conseil de classe,
@@ -460,21 +468,26 @@ le cursus de formation à la maturité.
 Répétition d'une
 année
 
-Art. 27 1La répétition d'une année ne peut intervenir qu'une seule fois durant
-le cursus de formation, à l'exception de l'année terminale qui peut être répétée
-une fois.
+Art. 2715) 1La répétition d'une année ne peut intervenir qu'une seule fois
+durant le cursus de formation, à l'exception de l'année terminale qui peut être
+répétée une fois.
+13)
+
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+15)
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+14)
+
+6
+
+414.110.15.2
 2
 
 La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et/ou injustifiées ou à des résultats très nettement
-
-12)
-
-6
-
-Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
-
-414.110.15.2
 insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
 chaque cas.
 3
@@ -482,16 +495,21 @@ chaque cas.
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
 comme un échec. Au cours du cursus, une seule interruption des études avant
 le 31 décembre est possible.
+4
+
+La répétition porte sur deux semestres au minimum et il n'est tenu compte
+d'aucun acquis.
 Exclusion de la
 filière
 
-Art. 28 1Est exclue de l'enseignement menant à la maturité professionnelle la
-personne qui est non promue et qui ne peut bénéficier d'une promotion
+Art. 2816) 1Est exclue de l'enseignement menant à la maturité professionnelle
+la personne qui est non promue et qui ne peut bénéficier d'une promotion
 conditionnelle ou répéter l'année.
 2
 
-Elle peut poursuivre sa formation en voie CFC, à plein temps, en fonction de
-la capacité d'accueil de l'école et de l'acceptation de son dossier.
+Elle ne peut être admise en voie CFC au-delà du début de 2e année, à plein
+temps, et uniquement en fonction de la capacité d'accueil de l'école et de
+l'acceptation de son dossier.
 Exceptions
 
 Art. 29 La direction peut accorder une promotion conditionnelle
@@ -542,23 +560,27 @@ titres
 
 Art. 35 Les titres CFC et/ou MPC ne sont délivrés qu'au terme du stage de
 longue durée.
+16)
 
-Directive
+er
 
-Art. 36 Le service fixe par une directive les modalités d'organisation du stage.
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 
 7
 
 414.110.15.2
+Directive
+
+Art. 36 Le service fixe par une directive les modalités d'organisation du stage.
 CHAPITRE 6
 Conditions d'obtention du CFC de commerce et du certificat de maturité
 commerciale
+
 Disciplines prises
 en considération
 
-Art. 37 Pour l'obtention du CFC/MPC de commerce sont pris en compte les
+Art. 3717) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
-
 a) partie pratique intégrée/CFC:
 - branche 1
 
@@ -568,7 +590,7 @@ STA
 
 - branche 2
 
-UF
+CC-PPI/UF
 
 évaluations obtenues en 2e ou 3e
 année de formation et durant le stage
@@ -637,7 +659,7 @@ autonome
 
 c) branches MPC:
 
-Note d'école
+17)
 
 8
 
@@ -681,10 +703,15 @@ note d'école
 
 examen écrit et oral
 
-Art. 38 1La note d'école CFC correspond à la moyenne des moyennes
-annuelles des deux dernières années enseignées dans chaque branche.
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 
 414.110.15.2
+Note d'école
+
+Art. 38 1La note d'école CFC correspond à la moyenne des moyennes
+annuelles des deux dernières années enseignées dans chaque branche.
 2
 
 Elle est arrondie au dixième.
@@ -750,9 +777,12 @@ d'examen en cours.
 Note de CFC et
 MPC
 
-Art. 42 Dans chaque branche, la note finale du certificat est établie comme
+Art. 4218) Dans chaque branche, la note finale du certificat est établie comme
 suit:
 a) partie pratique intégrée/CFC:
+
+18)
+
 - branche 1
 
 STA
@@ -762,7 +792,7 @@ moyenne arrondie au dixième des deux
 
 - branche 2
 
-UF
+CC-PPI/UF
 
 moyenne arrondie au dixième de
 l'évaluation de 2e ou de 3e année de
@@ -780,17 +810,21 @@ professionnelles
 
 note d'examen
 
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+9
+
+414.110.15.2
 b) partie scolaire/CFC:
 - branche 1
 
 ICA
 
 moyenne arrondie au dixième de la note
-
-9
-
-414.110.15.2
 d'examen et d'école
+
 - branche 2
 
 E&S1
@@ -905,17 +939,16 @@ Art. 44 Pour obtenir le CFC de commerce, les candidats doivent remplir les
 conditions cumulatives suivantes:
 a) pour la partie pratique intégrée:
 – avoir une moyenne générale de 4.0 au moins;
-– avoir une seule insuffisance, mais pas inférieure à 3.0.
-b) pour la partie scolaire:
 
 10
 
 414.110.15.2
+– avoir une seule insuffisance, mais pas inférieure à 3.0.
+b) pour la partie scolaire:
 – avoir une moyenne générale de 4.0 au moins;
 – la somme des écarts entre les notes de branche insuffisantes et la note
 4.0 est inférieure ou égale à 2.0;
 – ne pas avoir plus de deux moyennes de branche insuffisantes.
-
 Moyenne générale Art. 45
 du certificat de
 maturité
@@ -926,7 +959,7 @@ maturité
 
 La moyenne est calculée sur toutes les branches de maturité.
 
-Art. 46 1Pour obtenir la MPC, les candidats doivent remplir les conditions
+Art. 4619) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
 cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) et obtenir dans les branches de MPC:
@@ -938,7 +971,8 @@ note 4.0 doit être inférieure ou égale à 2.0.
 
 En dérogation à l'alinéa 1, lettre b, une insuffisance supplémentaire dans les
 branches géographie socio-économique ou sciences expérimentales, mais
-supérieure ou égale à 3.0 est admise.
+supérieure ou égale à 3.0 est admise. La somme des écarts entre les
+moyennes de branche insuffisantes et 4.0 doit être inférieure ou égale à 2.0.
 Mention
 
 Art. 47 La mention "Très bien" est décernée aux candidats obtenant la
@@ -955,7 +989,7 @@ maturité n'est remis qu'au moment où le CFC est acquis.
 Répétition de
 l'examen CFC
 
-Art. 49
+Art. 4920)
 
 1
 
@@ -972,30 +1006,39 @@ moins, seules les nouvelles notes d'école sont prises en compte. En cas de
 non-fréquentation scolaire, les notes acquises sont maintenues.
 4
 
-Si la note de branche "Travail autonome" est insuffisante, elle doit être
-répétée à l'école.
+Si la note de branche "UE et Travail autonome" est insuffisante, la position
+insuffisante doit être répétée à l'école.
 5
 
-Si la partie pratique intégrée n'est pas suffisante, un examen de
+Si la partie pratique intégrée (PPI) n'est pas suffisante, un examen de
 remplacement a lieu conformément aux directives de la commission des
 examens pour toute la Suisse échelle nationale.
 Répétition de
 l'examen MPC
 
-Art. 50
+Art. 5021)
+19)
 
 1
 
 L'examen final MPC ne peut être répété qu'une seule fois.
+er
 
-2
-
-Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
-la note est suffisante.
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+21)
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+20)
 
 11
 
 414.110.15.2
+2
+
+Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
+la note est suffisante.
 3
 
 Si une personne suit l'enseignement pendant au moins deux semestres en
@@ -1009,7 +1052,16 @@ n'est pas prise en compte.
 5
 
 Lorsque l'examen doit être répété dans les branches du domaine
-complémentaire, un examen doit être passé. Seule la note d'examen compte.
+complémentaire seule la note d'examen compte. Lorsque la note d'examen
+TIP est insuffisante, le TIP doit être refait.
+Examen anticipé
+
+Art. 50a22) 1En cas de répétition de l'année, les résultats des examens
+anticipés restent acquis.
+2
+
+Cependant, en cas de résultat insuffisant, l'élève peut répéter l'examen, mais
+cela compte comme seconde présentation.
 Diplôme
 international de
 langue
@@ -1024,11 +1076,11 @@ Recours
 
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197913).
+et la juridiction administratives (LPJA), du 27 juin 197923).
 
 Entrée en vigueur
 
-Art. 5314) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
+Art. 5324) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
@@ -1043,11 +1095,15 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, allemand et mathématiques.
 
-13)
-14)
+22)
 
-12
+er
 
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 RSN 152.130
+24)
 er
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+23)
+
+12
