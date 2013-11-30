@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59721/fr"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/59723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en école à plein temps
 
 Etat au
 er
-1 août 2013
+1 décembre 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -170,9 +170,9 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du Département de l'éducation et de la famille
-(ci-après: le département) et du service des formations postobligatoires et de
-l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de l'éducation et de la
+famille8) (ci-après: le département) et du service des formations
+postobligatoires et de l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à
@@ -181,7 +181,7 @@ personne en formation.
 4
 
 Un passage dans le cadre de la formation professionnelle nécessite l'accord
-du service.
+du service. Une admission au-delà du début de 2e année n'est pas possible.
 
 CHAPITRE 2
 Droits et obligations des élèves
@@ -232,15 +232,16 @@ aux épreuves d'évaluation.
 
 Le service, sur préavis de l'école, peut accorder une dispense d'enseignement
 et d'examen aux élèves ayant un titre reconnu ou un cursus scolaire attesté.
-4
 
-Les modalités d'obtention d'une dispense sont fixées dans des directives
-arrêtées par la direction de l'école.
 7)
+
+8)
 
 er
 
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et
+er
+A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
@@ -249,6 +250,10 @@ er
 3
 
 414.110.15
+4
+
+Les modalités d'obtention d'une dispense sont fixées dans des directives
+arrêtées par la direction de l'école.
 Règlements
 d'école
 
@@ -355,7 +360,7 @@ b) branches certificat cantonal d'études commerciales:
 Conditions de
 promotion
 
-Art. 218) 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 219) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) partie pratique intégrée:
 – moyenne générale de 4.0 au moins;
@@ -390,7 +395,7 @@ décision
 
 Art. 23 Sur préavis du conseil de classe, la direction décide de la promotion
 ou de la non-promotion en se référant au présent règlement.
-8)
+9)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 
@@ -674,7 +679,7 @@ au dixième de toutes les évaluations
 UE effectuées et de la note de travail
 autonome arrondie au demi
 
-Art. 31 Dans chaque branche la note finale du certificat est établie comme
+Art. 3110) Dans chaque branche la note finale du certificat est établie comme
 suit:
 -
 
@@ -685,11 +690,11 @@ d'examen et d'école
 
 -
 
-histoire et institutions:
+histoire et institutions
+politiques:
 
 moyenne arrondie au dixième de la note
-d'examen et de la moyenne annuelle de la
-dernière année enseignée;
+d'examen et d'école;
 
 -
 
@@ -719,14 +724,23 @@ b) pour la partie scolaire:
 4.0 doit être inférieure ou égale à 2.0;
 – ne pas avoir plus de deux moyennes de branche insuffisantes.
 
+10)
+
 8
 
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
 414.110.15
-Moyenne générale Art. 34 La moyenne est calculée sur les trois branches du certificat cantonal
+Moyenne générale Art. 3411) La moyenne générale est calculée
 du certificat
-d'études commerciales.
+certificat cantonal d'études commerciales.
 d'études
 commerciales
+
+sur les trois branches du
+
 Conditions de
 réussite du
 certificat cantonal
@@ -790,7 +804,7 @@ Recours
 
 Art. 39 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19799).
+et la juridiction administratives (LPJA), du 27 juin 197912).
 
 Abrogation
 
@@ -798,24 +812,27 @@ Art. 40 Le présent règlement abroge:
 – le règlement des études, admission, promotion, examens, option diplôme
 de commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloises, du 16 janvier
-200610);
-– le règlement de la filière du diplôme de commerce, de la maturité
-professionnelle commerciale et de la classe de raccordement de l'Ecole
-supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201011).
-9)
+200613);
 
-RSN 152.130
-FO 2006 N° 6
 11)
-FO 2010 N° 27
-10)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+RSN 152.130
+13)
+FO 2006 N° 6
+12)
 
 9
 
 414.110.15
+– le règlement de la filière du diplôme de commerce, de la maturité
+professionnelle commerciale et de la classe de raccordement de l'Ecole
+supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201014).
 Entrée en vigueur
 
-Art. 4112) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
+Art. 4115) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
@@ -830,10 +847,11 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, mathématiques et allemand.
 
-12)
+14)
+15)
 
 10
 
+FO 2010 N° 27
 er
-
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
