@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.483"
 title: "Absenzen- und Disziplinarreglement der Kantonsschule Olten"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.483/versions/4001/show_as_json"
+version: "2013-12-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.483/versions/4226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16278"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Absenzen- und Disziplinarreglement der Kantonsschule Olten
 
-Vom 30.04.2007 (Stand 01.08.2012)
+Vom 30.04.2007 (Stand 01.12.2013)
 
 Die Schulleitung der Kantonsschule Olten
 
-gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005[^1] und § 2 der Absenzen- und Disziplinarordnung der kantonalen Mittelschulen vom 26. April 2007[^2]
+gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005[^1] und § 2 der Absenzen- und Disziplinarordnung der kantonalen Mittelschulen vom 7. September 2012[^2]\*
 
 beschliesst:
 
@@ -42,7 +42,7 @@ beschliesst:
 
 <sup>3</sup> Für den Gebrauch der Kontingente gelten die folgenden Bedingungen:
 
-- a) Schulpflichtigen Schülern und Schülerinnen stehen 2 Kontingente (frei verfügbare Halbtage), nicht schulpflichtigen Schülern und Schülerinnen stehen 3 Kontingente pro Semester zur Verfügung.
+- a)\* Den Schülerinnen und Schülern der Sekundarstufe II stehen 3 Kontingente (frei verfügbare Halbtage) pro Semester zur Verfügung.
 - b) Pro Woche können höchstens 2 Kontingente (Halbtage) bezogen werden.
 - c) Nicht bezogene Halbtage können nicht auf die folgende Periode übertragen werden.
 - d) Am Tag vor Ferienbeginn sowie am Tag des Schulbeginns kann das Kontingent nicht beansprucht werden.
@@ -92,15 +92,19 @@ GS 102, 110
 | 06.07.2012 | 01.08.2012 | § 2 Abs. 2 | geändert | GS 2012, 45 |
 | 06.07.2012 | 01.08.2012 | § 3 Abs. 3 | geändert | GS 2012, 45 |
 | 06.07.2012 | 01.08.2012 | § 4 Abs. 2 | geändert | GS 2012, 45 |
+| 11.11.2013 | 01.12.2013 | Ingress | geändert | GS 2013, 53 |
+| 11.11.2013 | 01.12.2013 | § 2 Abs. 3, a) | geändert | GS 2013, 53 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.04.2007 | 01.08.2007 | Erstfassung | GS 102, 110 |
+| Ingress | 11.11.2013 | 01.12.2013 | geändert | GS 2013, 53 |
 | § 2 Abs. 1, c) | 06.07.2012 | 01.08.2012 | geändert | GS 2012, 45 |
 | § 2 Abs. 1, d) | 06.07.2012 | 01.08.2012 | geändert | GS 2012, 45 |
 | § 2 Abs. 2 | 06.07.2012 | 01.08.2012 | geändert | GS 2012, 45 |
+| § 2 Abs. 3, a) | 11.11.2013 | 01.12.2013 | geändert | GS 2013, 53 |
 | § 3 Abs. 3 | 06.07.2012 | 01.08.2012 | geändert | GS 2012, 45 |
 | § 4 Abs. 2 | 06.07.2012 | 01.08.2012 | geändert | GS 2012, 45 |
 
