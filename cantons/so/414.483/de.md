@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.483"
 title: "Absenzen- und Disziplinarreglement der Kantonsschule Olten"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/80467/de"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/80469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16278"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 414.483
 Absenzen- und Disziplinarreglement der
 Kantonsschule Olten
-Vom 30. April 2007 (Stand 1. August 2012)
+Vom 30. April 2007 (Stand 1. Dezember 2013)
 
 Die Schulleitung der Kantonsschule Olten
 gestützt auf § 11 Absatz 2 des Mittelschulgesetzes vom 29. Juni 2005 1) und
 § 2 der Absenzen- und Disziplinarordnung der kantonalen Mittelschulen
-vom 26. April 20072)
+vom 7. September 20122)*
 beschliesst:
 § 1
 Absenzen
@@ -69,9 +69,8 @@ nicht eingehalten werden, entscheidet das zuständige Konrektorat über
 Bewilligung und ggf. über zusätzliche Auflagen.*
 3
 Für den Gebrauch der Kontingente gelten die folgenden Bedingungen:
-a)
-Schulpflichtigen Schülern und Schülerinnen stehen 2 Kontingente
-(frei verfügbare Halbtage), nicht schulpflichtigen Schülern und Schülerinnen stehen 3 Kontingente pro Semester zur Verfügung.
+a)*
+Den Schülerinnen und Schülern der Sekundarstufe II stehen 3 Kontingente (frei verfügbare Halbtage) pro Semester zur Verfügung.
 b)
 Pro Woche können höchstens 2 Kontingente (Halbtage) bezogen
 werden.
@@ -110,14 +109,12 @@ Trifft eine Entschuldigung zwar rechtzeitig, aber nicht durch alle Fachlehrperso
 Kann ein Schüler bzw. eine Schülerin eine angekündigte Prüfung oder ein
 Referat nicht absolvieren, muss er bzw. sie die entsprechende Lehrperson
 im Voraus darüber informieren.
-
+7
+Kann ein Schüler bzw. eine Schülerin im Verlaufe eines Tages den Unterricht nicht mehr weiter besuchen, muss er bzw. sie die unterrichtende oder
+die nachfolgende Lehrperson persönlich darüber informieren.
 2
 
 414.483
-Kann ein Schüler bzw. eine Schülerin im Verlaufe eines Tages den Unterricht nicht mehr weiter besuchen, muss er bzw. sie die unterrichtende oder
-die nachfolgende Lehrperson persönlich darüber informieren.
-7
-
 § 4
 Verspätetes Antreten des Unterrichts
 1
@@ -145,6 +142,8 @@ Beschluss
 06.07.2012
 06.07.2012
 06.07.2012
+11.11.2013
+11.11.2013
 
 4
 
@@ -154,6 +153,8 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.12.2013
+01.12.2013
 
 Element
 § 2 Abs. 1, c)
@@ -161,8 +162,12 @@ Element
 § 2 Abs. 2
 § 3 Abs. 3
 § 4 Abs. 2
+Ingress
+§ 2 Abs. 3, a)
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -175,27 +180,35 @@ GS 2012, 45
 GS 2012, 45
 GS 2012, 45
 GS 2012, 45
+GS 2013, 53
+GS 2013, 53
 
 414.483
 * Änderungstabelle - Nach Artikel
 Element
+Ingress
 § 2 Abs. 1, c)
 § 2 Abs. 1, d)
 § 2 Abs. 2
+§ 2 Abs. 3, a)
 § 3 Abs. 3
 § 4 Abs. 2
 
 Beschluss
+11.11.2013
 06.07.2012
 06.07.2012
 06.07.2012
+11.11.2013
 06.07.2012
 06.07.2012
 
 Inkrafttreten
+01.12.2013
 01.08.2012
 01.08.2012
 01.08.2012
+01.12.2013
 01.08.2012
 01.08.2012
 
@@ -205,11 +218,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 2013, 53
 GS 2012, 45
 GS 2012, 45
 GS 2012, 45
+GS 2013, 53
 GS 2012, 45
 GS 2012, 45
 
