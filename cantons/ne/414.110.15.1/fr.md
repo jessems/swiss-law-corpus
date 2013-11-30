@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.1"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64268/fr"
+version: "2013-12-01"
+source: "https://www.lexfind.ch/tolv/64270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12304"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ commerce modèle i (intégré) en école à plein temps
 
 Etat au
 er
-1 août 2013
+1 décembre 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -137,22 +137,25 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du Département de l'éducation et de la famille
-(ci-après: le département) et du service des formations postobligatoires et de
-l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de l'éducation et de la
+famille8) (ci-après: le département) et du service des formations
+postobligatoires et de l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à
 niveau que le transfert implique est placée sous la responsabilité de la
 personne en formation.
-
 7)
+
+8)
 
 2
 
 er
 
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et
+er
+A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013.
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
@@ -162,7 +165,7 @@ er
 4
 
 Un passage dans le cadre de la formation professionnelle nécessite l'accord
-du service.
+du service. Une admission au-delà du début de 2e année n'est pas possible.
 
 CHAPITRE 2
 Droits et obligations des élèves
@@ -182,18 +185,13 @@ Le contrat doit être sanctionné par l'autorité cantonale.
 Fréquentation des
 cours
 
-Art. 10
-cadre.
-
-1
-
-L'élève a l'obligation de suivre tous les cours prévus au plan d'études
-
+Art. 109) 1L'élève a l'obligation de suivre tous les cours prévus au plan
+d'études cadre.
 2
 
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
 mesures disciplinaires peuvent être prises (avertissement, suspension,
-exclusion).
+exclusion et rupture du contrat de formation).
 3
 
 Les modalités de gestion des absences sont fixées dans des directives
@@ -239,6 +237,16 @@ satisfaisant aux exigences minimales.
 
 Toutes les matières font l'objet de notes, sauf l'éducation physique et sportive
 qui peut être appréciée par une mention (insuffisant, suffisant, bien, très bien).
+
+9)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+3
+
+414.110.15.1
 Bulletin semestriel
 
 Art. 14
@@ -246,9 +254,7 @@ Art. 14
 1
 
 Un bulletin semestriel est délivré au terme de chaque semestre.
-3
 
-414.110.15.1
 2
 
 Il contient:
@@ -299,7 +305,7 @@ Art. 19 La promotion en filière MPC présuppose la promotion en CFC.
 Branches
 considérées
 
-Art. 20 Les branches suivantes interviennent dans la promotion:
+Art. 2010) Les branches suivantes interviennent dans la promotion:
 a) branches CFC:
 – partie pratique intégrée:
 – STA: situation de travail d'apprentissage;
@@ -314,31 +320,43 @@ a) branches CFC:
 b) branches MPC:
 – fondamentales:
 – français;
-– allemand ou italien;
-– anglais;
-– économie politique / économie d'entreprise / droit (EED);
-– histoire et institutions politiques;
+10)
 
 4
 
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
 414.110.15.1
-– mathématiques.
+–
+–
+–
+–
+–
+
+allemand ou italien;
+anglais;
+économie politique / économie d'entreprise / droit (EED);
+histoire et institutions politiques;
+mathématiques.
+
 – spécifiques:
 – gestion financière;
 – géographie socio-économique.
 – complémentaires:
 – sciences expérimentales;
-– techniques de travail et travail interdisciplinaire (TIP).
+– techniques de travail.
 Branche E&S du
 CFC
 
-Art. 218) La branche E&S correspond à la moyenne arithmétique simple des
+Art. 2111) La branche E&S correspond à la moyenne arithmétique simple des
 notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
 
-Art. 22 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 2212) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) partie pratique intégrée:
 – moyenne générale de 4.0 au moins;
@@ -358,7 +376,8 @@ c) branches MPC:
 
 En dérogation à l'alinéa 1, lettre c, une insuffisance supplémentaire dans les
 branches géographie socio-économique ou sciences expérimentales, mais
-supérieure ou égale à 3.0 est admise.
+supérieure ou égale à 3.0 est admise. La somme des écarts entre les
+moyennes de branche insuffisantes et 4.0 doit être inférieure ou égale à 2.0.
 Décision
 
 Art. 23 1Sur la base du bulletin semestriel et du préavis du conseil de classe,
@@ -382,21 +401,22 @@ conditionnelle
 
 Art. 24 1La promotion conditionnelle ne peut intervenir qu'une seule fois dans
 le cursus de formation à la maturité.
-
-Répétition d'une
-année
-
-Art. 25 1La répétition d'une année ne peut intervenir qu'une seule fois durant
-le cursus de formation, à l'exception de l'année terminale qui peut être répétée
-une fois.
-
-8)
+11)
+12)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 
 5
 
 414.110.15.1
+Répétition d'une
+année
+
+Art. 2513) 1La répétition d'une année ne peut intervenir qu'une seule fois
+durant le cursus de formation, à l'exception de l'année terminale qui peut être
+répétée une fois.
 2
 
 La répétition d'une classe peut être refusée lorsque l'échec est dû à des
@@ -408,6 +428,10 @@ chaque cas.
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
 comme un échec. Au cours du cursus, une seule interruption des études avant
 le 31 décembre est possible.
+4
+
+La répétition porte sur deux semestres au minimum et il n'est tenu compte
+d'aucun acquis.
 Exclusion de la
 filière
 
@@ -461,22 +485,29 @@ Directive
 
 Art. 32 Le service fixe par directive les modalités d'organisation du stage.
 
+13)
+
+6
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+414.110.15.1
 CHAPITRE 6
 Conditions d'obtention du CFC de commerce et du certificat de
 maturité commerciale
 Disciplines prises
 en considération
 
-6
-
-Art. 33 Pour l'obtention du CFC/MPC de commerce sont pris en compte les
+Art. 3314) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
-
-414.110.15.1
 a) partie pratique intégrée/CFC:
 - branche 1
 STA
 
+évaluations obtenues en 2e et 3e
+année de formation
 évaluations obtenues en 2e et 3e
 année de formation
 
@@ -560,7 +591,7 @@ c) branches MPC:
 - allemand
 italien
 
-Note d'école
+14)
 
 examen écrit et oral et note
 d'école
@@ -585,6 +616,15 @@ examen oral et note d'école
 - mathématiques
 
 examen écrit et note d'école
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+7
+
+414.110.15.1
+
+Note d'école
 
 - gestion financière
 
@@ -605,9 +645,6 @@ examen écrit et oral
 
 Art. 34 1La note d'école CFC correspond à la moyenne des moyennes
 annuelles des deux dernières années enseignées dans chaque branche.
-7
-
-414.110.15.1
 2
 
 Elle est arrondie au dixième.
@@ -673,24 +710,32 @@ d'examen en cours.
 Note de CFC et
 MPC
 
-Art. 38 Dans chaque branche, la note finale du certificat est établie comme
+Art. 3815) Dans chaque branche, la note finale du certificat est établie comme
 suit:
 a) partie pratique intégrée/CFC:
 - branche 1
 STA
 
+15)
+
+8
+
 moyenne arrondie au
 dixième de l'évaluation
 de 2e et 3e année de
-formation
+er
 
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+414.110.15.1
+formation
 - branche 2
 
 UF
 
 moyenne arrondie au
 dixième de l'évaluation
-de 2e ou de 3e année de
+de 2e et 3e année de
 formation
 
 - branche 3
@@ -711,19 +756,13 @@ cas note d'examen
 
 b) partie scolaire/CFC:
 - branche 1
-8
 
 ICA
 
-moyenne
-
-arrondie
-
-au
-
-414.110.15.1
+moyenne arrondie au
 dixième de la note
 d'examen et d'école
+
 - branche 2
 
 E&S1
@@ -811,8 +850,10 @@ politiques
 institutions moyenne arrondie au
 dixième de la note
 d'examen et de la note
-d'école
+9
 
+414.110.15.1
+d'école
 mathématiques
 
 moyenne arrondie au
@@ -830,14 +871,10 @@ d'école
 géographie
 économique
 
-socio- note d'école
-
-9
-
-414.110.15.1
-
 Moyenne générale Art. 39
 du CFC
+
+socio- note d'école
 
 sciences
 expérimentales
@@ -877,7 +914,7 @@ maturité
 
 La moyenne est calculée sur toutes les branches de maturité.
 
-Art. 42 1Pour obtenir la MPC, les candidats doivent remplir les conditions
+Art. 4216) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
 cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) et obtenir dans les branches de MPC:
@@ -889,7 +926,18 @@ note 4.0 doit être inférieure ou égale à 2.0.
 
 En dérogation à l'alinéa 1, lettre b, une insuffisance supplémentaire dans les
 branches géographie socio-économique ou sciences expérimentales, mais
-supérieure ou égale à 3.0 est admise.
+supérieure ou égale à 3.0, est admise. La somme des écarts entre les
+moyennes de branche insuffisantes et la note 4.0 doit être inférieure ou égale
+à 2.0.
+16)
+
+10
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+414.110.15.1
 Mention
 
 Art. 43 La mention "Très bien" est décernée aux candidats obtenant la
@@ -907,17 +955,15 @@ Répétition de
 l'examen CFC
 
 Art. 45
-2
 
 1
 
 L'examen final ne peut être répété que deux fois.
 
+2
+
 Seules les branches du CFC insuffisantes doivent être répétées.
 
-10
-
-414.110.15.1
 3
 
 Pour les élèves répétants qui fréquentent l'école durant deux semestres au
@@ -959,6 +1005,12 @@ n'est pas prise en compte.
 
 Lorsque l'examen doit être répété dans les branches du domaine
 complémentaire, un examen doit être passé. Seule la note d'examen compte.
+Art. 46a17) 1En cas de répétition de l'année, les résultats des examens
+anticipés restent acquis.
+2
+
+En cas de résultat insuffisant, l'élève peut répéter l'examen, mais cela compte
+comme seconde présentation.
 Diplôme
 international de
 langue
@@ -967,13 +1019,22 @@ Art. 47 Les élèves qui sont titulaires d'un diplôme international de langue
 reconnu et obtenu avant ou durant la formation peuvent être dispensés de
 cours et/ou d'examen final s'ils respectent les directives du département.
 
+17)
+
+er
+
+Introduit par A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+11
+
+414.110.15.1
 CHAPITRE 7
 Dispositions finales
 Recours
 
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19799).
+et la juridiction administratives (LPJA), du 27 juin 197918).
 
 Entrée en vigueur
 
@@ -987,8 +1048,8 @@ Recueil systématique de la législation neuchâteloise.
 Les élèves ayant débuté leur formation en août 2010 restent soumis à l'ancien
 règlement.
 
-9)
+18)
+
+12
 
 RSN 152.130
-
-11
