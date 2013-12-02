@@ -4,14 +4,14 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Accord du 27 février 1995 instituant l'Institut international pour la démocratie et l'assistance électorale (International IDEA)"
 lang: "fr"
-version: "2006-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20060426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20060426-fr-pdf-a.pdf"
+version: "2013-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
-
 0.103.29
+
+Traduction1
 
 Accord
 instituant l’Institut international pour la démocratie et
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 18 mars 20052
 Instrument d’adhésion suisse déposé le 27 mars 2006
 Entré en vigueur pour la Suisse le 26 avril 2006
 
-(Etat le 25 avril 2006)
+(Etat le 3
+
+décembre 2013)
 
 Les Parties signataires,
 constatant que les notions de démocratie, de pluralisme et d’élections libres et équitables s’enracinent dans le monde;
@@ -55,7 +57,7 @@ RO 2006 1361
 0.103.29
 Art. I
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Création, Siège et Statut
 
@@ -109,8 +111,7 @@ monde;
 
 c)
 
-de mieux faire connaître les normes, règles et principes directeurs d’une
-démocratie pluraliste et des processus démocratiques, et d’en promouvoir
+de mieux faire connaître les normes, règles et principes directeurs d’une démocratie pluraliste et des processus démocratiques, et d’en promouvoir
 l’application et la diffusion;
 
 d)
@@ -129,11 +130,10 @@ en matière de processus électoraux démocratiques;
 
 g)
 
-de promouvoir la transparence et l’obligation de rendre des comptes, le
-professionnalisme et l’efficacité au niveau des processus électoraux dans le
+de promouvoir la transparence et l’obligation de rendre des comptes, le professionnalisme et l’efficacité au niveau des processus électoraux dans le
 contexte du développement démocratique.
 
-Institut international pour la démocratie et l'assistance électorale
+International IDEA. Ac.
 
 0.103.29
 
@@ -141,8 +141,7 @@ Institut international pour la démocratie et l'assistance électorale
 types d’activités suivants:
 a)
 
-mettre en place à l’échelle mondiale des réseaux dans le domaine des
-processus électoraux;
+mettre en place à l’échelle mondiale des réseaux dans le domaine des processus électoraux;
 
 b)
 
@@ -204,7 +203,7 @@ au Secrétaire général sa demande d’adhésion à l’Institut en qualité de
 0.103.29
 Art. V
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Financement
 
@@ -242,8 +241,7 @@ droit de vote. Les membres associés seront invités aux séances du Conseil. Il
 droit de participer ’aux séances du Conseil et d’y prendre la parole, mais n’ont ni le
 droit de vote ni celui de participer de quelque autre manière aux prises de décisions
 du Conseil.
-4. Le Conseil adopte son règlement intérieur et élit un président pour chaque
-séance.
+4. Le Conseil adopte son règlement intérieur et élit un président pour chaque séance.
 5. Le Conseil:
 
 4
@@ -274,7 +272,7 @@ f)
 
 nomme le Comité des candidatures;
 
-Institut international pour la démocratie et l'assistance électorale
+International IDEA. Ac.
 
 g)
 
@@ -287,10 +285,9 @@ ratifie le rapport annuel vérifié.
 0.103.29
 
 6. Les décisions du Conseil sont adoptées par consensus. Lorsque tous les efforts
-ont été faits sans qu’il soit possible de parvenir à un consensus, le président peut décider de procéder à un vote formel. Un vote formel doit également avoir lieu
-lorsqu’un membre titulaire du droit de vote le demande. Sous réserve des dispositions contraires prévues par le présent Accord, un vote formel du Conseil a lieu à la
-majorité simple des votants. Chaque membre du Conseil dispose d’une voix et, en
-cas d’égalité des votes, le président de séance a voix prépondérante.
+ont été faits sans qu’il soit possible de parvenir à un consensus, le président peut décider de procéder à un vote formel. Un vote formel doit également avoir lieu lorsqu’un membre titulaire du droit de vote le demande. Sous réserve des dispositions
+contraires prévues par le présent Accord, un vote formel du Conseil a lieu à la majorité simple des votants. Chaque membre du Conseil dispose d’une voix et, en cas
+d’égalité des votes, le président de séance a voix prépondérante.
 Art. VIII
 
 Le Comité des candidatures
@@ -339,7 +336,7 @@ définies par le Conseil;
 
 0.103.29
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 c)
 
@@ -406,7 +403,7 @@ membres et membres associés juge que l’Institut n’est plus nécessaire ou n
 en mesure de fonctionner efficacement.
 6
 
-Institut international pour la démocratie et l'assistance électorale
+International IDEA. Ac.
 
 0.103.29
 
@@ -455,7 +452,7 @@ d’adhésion.
 
 0.103.29
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Accord, établi en un seul original en langue anglaise déposé auprès du Secrétaire général, qui en transmettra des exemplaires à tous les membres de l’Institut.
 Fait à Stockholm, le 27 février 1995.
@@ -463,11 +460,11 @@ Fait à Stockholm, le 27 février 1995.
 
 8
 
-Institut international pour la démocratie et l'assistance électorale
-
 0.103.29
 
-Champ d’application le 26 avril 2006
+International IDEA. Ac.
+
+Champ d’application le 3 décembre 20133
 Etats parties
 
 Afrique du Sud
@@ -482,19 +479,29 @@ Chili
 Costa Rica
 Danemark
 Espagne
-
 Finlande
 Inde
+
+3
+
+Ghana
 Maurice
 Mexique
+Mongolie
 Namibie
 Norvège
 Pays-Bas
 Pérou
+Philippines
 Portugal
+République dominicaine
 Suède
 Suisse
 Uruguay
+
+RO 2006 1363, 2014 91
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -502,4 +509,4 @@ Uruguay
 
 10
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
