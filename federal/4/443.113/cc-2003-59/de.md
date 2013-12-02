@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20130901-de-pdf-a.pdf"
+version: "2013-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20131203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20131203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 443.113
 
 (FiFV)
-vom 20. Dezember 2002 (Stand am 1. September 2013)
+vom 20. Dezember 2002 (Stand am 3. Dezember 2013)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8, 11 Absatz 1 und 12 Absatz 3 des Filmgesetzes
@@ -182,14 +182,10 @@ Art. 67
 
 Archivierung
 
-1 Wer einen Beitrag der Filmförderung für die Herstellung eines Schweizer Films
-
-oder einer Gemeinschaftsproduktion erhalten hat, muss eine neue Kopie oder einen
+Wer einen Beitrag der Filmförderung für die Herstellung eines Schweizer Films oder
+einer Gemeinschaftsproduktion erhalten hat, muss eine neue Kopie oder einen
 gleichwertigen, für die Archivierung geeigneten Datenträger bei der Stiftung
-Schweizerisches Filmarchiv hinterlegen.
-2 Wird ein langer Film mit einer Finanzhilfe des Bundes von mehr als 100 000
-
-Franken hergestellt, so muss eine analoge Kopie hinterlegt werden.8
+Schweizerisches Filmarchiv hinterlegen.8
 Art. 7
 
 Verteilplan und Höchstbeiträge
@@ -206,11 +202,17 @@ und -instrumenten gesprochen werden können.
 Finanzhilfe der selektiven Filmförderung beträgt in der Regel höchstens
 fünfzig Prozent der anrechenbaren Aufwendungen.
 
+4 Die Pauschalbeiträge für die Förderung des Treatmentschreibens nach Artikel 12
+
+und die Förderung der Teilnahme an Festivals und vergleichbaren internationalen
+Veranstaltungen nach Artikel 16b dürfen höchstens 10 000 Franken betragen.10
+
 5
 6
 7
 8
 9
+10
 
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
@@ -218,10 +220,11 @@ Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 
 (AS 2011 6431).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
-Eingefügt durch Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept. 2013
-(AS 2013 3543).
+Berichtigung vom 3. Dez. 2013 (AS 2013 4357).
 Ausdruck gemäss Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept. 2013
 (AS 2013 3543). Diese Anpassung wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
 
 3
 
@@ -229,10 +232,6 @@ Ausdruck gemäss Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept.
 
 Filmwesen
 
-4 Die Pauschalbeiträge für die Förderung des Treatmentschreibens nach Artikel 12
-
-und die Förderung der Teilnahme an Festivals und vergleichbaren internationalen
-Veranstaltungen nach Artikel 16b dürfen höchstens 10 000 Franken betragen.10
 5 Werden
 
 für ein Filmprojekt Gutschriften der erfolgsabhängigen Filmförderung
@@ -273,7 +272,11 @@ Schweizer Filme
 arbeiter und Mitarbeiterinnen schweizerischer Nationalität oder mit Wohnsitz in der
 Schweiz und der Anteil der filmtechnischen Betriebe aus der Schweiz nach Artikel 2
 Absatz 2 Buchstabe c FiG mindestens 50 Prozent betragen.
-10
+2 In begründeten Einzelfällen kann das BAK Ausnahmen zulassen, insbesondere für
+
+Dokumentarfilme, die aufgrund ihrer Thematik zu einem überwiegenden Teil im
+Ausland hergestellt werden müssen, oder wenn in der Schweiz keine geeigneten
+Personen oder Betriebe gefunden werden konnten.
 11
 
 12
@@ -284,8 +287,6 @@ Absatz 2 Buchstabe c FiG mindestens 50 Prozent betragen.
 
 4
 
-Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011 (AS 2011 6431). Fassung
 gemäss Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept. 2013
 (AS 2013 3543).
@@ -304,11 +305,6 @@ Filmförderung. V des EDI
 
 443.113
 
-2 In begründeten Einzelfällen kann das BAK Ausnahmen zulassen, insbesondere für
-
-Dokumentarfilme, die aufgrund ihrer Thematik zu einem überwiegenden Teil im
-Ausland hergestellt werden müssen, oder wenn in der Schweiz keine geeigneten
-Personen oder Betriebe gefunden werden konnten.
 3 Für die Bestimmung des Schweizer Anteils sind insbesondere massgeblich:
 
 a.
@@ -342,11 +338,6 @@ im Kino besteht.
 3 Werden Kinofilme mit Fernsehanstalten oder anderen Medienunternehmen kopro-
 
 duziert, so ist sicherzustellen, dass:
-
-17
-18
-19
-
 a.
 
 der Film künstlerisch und wirtschaftlich unabhängig hergestellt werden
@@ -356,9 +347,24 @@ b.
 
 die Rechte und Beteiligungen, die den gesuchstellenden Personen verbleiben, eine aktive Auswertung ausserhalb der Nutzung durch die koproduzierenden Medienunternehmen ermöglichen.
 
+Art. 1020
+
+Förderung anderer Filme
+
+1 Andere Filme als Kinofilme können gefördert werden, wenn sie für die Erstaus-
+
+wertung im Fernsehen oder in einem anderen Massenmedium konzipiert sind und
+
+17
+18
+19
+20
+
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
@@ -366,15 +372,9 @@ Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2
 5
 
 443.113
-Art. 1020
 
 Filmwesen
 
-Förderung anderer Filme
-
-1 Andere Filme als Kinofilme können gefördert werden, wenn sie für die Erstaus-
-
-wertung im Fernsehen oder in einem anderen Massenmedium konzipiert sind und
 wenn sie von einem unabhängigen Produktionsunternehmen und unter dessen Verantwortung produziert werden.
 2 Filme unter 60 Minuten Länge gelten als Kurzfilme.
 3 Wird ein Film mit Fernsehanstalten oder anderen Medienunternehmen koprodu-
@@ -413,8 +413,11 @@ Förderung der Projektentwicklung und der Drehvorbereitung
 1 Zur Förderung der Projektentwicklung kann ein Beitrag an die für das entspre-
 
 chende Genre bis zur Herstellungsreife notwendigen Kosten der Vorbereitungsarbeiten geleistet werden.
+2 Liegt für ein Filmprojekt eine Absichtserklärung des BAK für einen selektiven
 
-20
+Herstellungsbeitrag vor (Art. 26), so kann für die Kosten der Drehvorbereitung ein
+Vorschuss in der Höhe von höchstens 15 Prozent des in Aussicht gestellten Herstellungsbeitrages ausbezahlt werden.
+
 21
 22
 23
@@ -422,8 +425,6 @@ chende Genre bis zur Herstellungsreife notwendigen Kosten der Vorbereitungsarbei
 
 6
 
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
@@ -437,10 +438,6 @@ Filmförderung. V des EDI
 
 443.113
 
-2 Liegt für ein Filmprojekt eine Absichtserklärung des BAK für einen selektiven
-
-Herstellungsbeitrag vor (Art. 26), so kann für die Kosten der Drehvorbereitung ein
-Vorschuss in der Höhe von höchstens 15 Prozent des in Aussicht gestellten Herstellungsbeitrages ausbezahlt werden.
 3 Auf die Rückforderung eines Vorschusses nach Absatz 2 kann verzichtet werden,
 
 falls sich die Durchführung des Projektes aus Gründen, die nicht vom Produktionsunternehmen zu verantworten sind, als unmöglich erweist.
@@ -608,7 +605,6 @@ die gesuchstellende Person die formellen Voraussetzungen für eine Förderung er
 
 c.33 die gesuchstellende Person ihren Verpflichtungen aus früheren Verfahren
 nach den Artikeln 33–35 nachgekommen ist.
-3 Das BAK kann zusätzliche Auskünfte oder Belege verlangen.
 
 32
 33
@@ -624,6 +620,7 @@ Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 
 
 Filmwesen
 
+3 Das BAK kann zusätzliche Auskünfte oder Belege verlangen.
 4 Stellt das BAK grössere Mängel fest oder sind die Voraussetzungen nach Absatz 2
 
 nicht erfüllt, so kann es das Gesuch ohne Eintreten auf die Sache an die gesuchstellende Person zurückweisen. Die gesuchstellende Person kann eine formelle NichtEintretensverfügung verlangen.
@@ -676,9 +673,7 @@ Zusammensetzung der Ausschüsse
 Ausschüsse «Spielfilm» und «Dokumentarfilm» werden aus jeweils fünf
 Personen zusammengesetzt, der Ausschuss «Animationsfilm» wird aus drei Personen zusammengesetzt.
 
-2 Bei der Zusammenstellung der Ausschüsse «Spielfilm», «Dokumentarfilm» und
-
-«Animationsfilm» achtet das BAK insbesondere darauf, dass die personelle Zusam34
+34
 35
 
 10
@@ -692,7 +687,9 @@ Filmförderung. V des EDI
 
 443.113
 
-mensetzung wechselt und dass Fachkompetenzen und Erfahrung in den folgenden
+2 Bei der Zusammenstellung der Ausschüsse «Spielfilm», «Dokumentarfilm» und
+
+«Animationsfilm» achtet das BAK insbesondere darauf, dass die personelle Zusammensetzung wechselt und dass Fachkompetenzen und Erfahrung in den folgenden
 Bereichen vertreten sind:
 a.
 
@@ -745,18 +742,14 @@ einholen.
 BAK. Neben der Zustimmung oder Ablehnung können die Ausschüsse vorschlagen,
 dass ein Gesuch zurückgestellt wird, damit das Projekt überarbeitet werden kann.
 Die Ausschüsse können für die Überarbeitung Finanzhilfen beantragen.
-5 Die Sitzungen werden protokolliert.38
 
 36
 37
-38
 
 Ausdruck gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2643).
 
 11
 
@@ -764,6 +757,7 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2
 
 Filmwesen
 
+5 Die Sitzungen werden protokolliert.38
 6 Die Ausschussmitglieder bewahren über den Gang der Beratungen Stillschwei-
 
 gen.39
@@ -815,29 +809,29 @@ Absichtserklärung
 
 gibt das BAK eine Absichtserklärung ab, welche die Bedingungen nennt und deren
 Gültigkeit befristet ist.
-2 Das BAK teilt den gesuchstellenden Personen gleichzeitig den Antrag der Aus-
 
-schüsse mit. …42
-
+38
 39
 40
 41
-42
 
 12
 
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2643).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
 SR 172.021
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
 (AS 2006 2643).
-Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006, mit Wirkung seit
-1. Juli 2006 (AS 2006 2643).
 
 Filmförderung. V des EDI
 
 443.113
 
+2 Das BAK teilt den gesuchstellenden Personen gleichzeitig den Antrag der Aus-
+
+schüsse mit. …42
 3 Das BAK legt die Höhe des Förderungsbeitrages definitiv fest, wenn die gesuch-
 
 stellende Person den Nachweis erbringt, dass die Bedingungen erfüllt sind.
@@ -876,17 +870,13 @@ der als Experte oder Expertin beauftragten Person mit.44
 wenn das Projekt, namentlich in den beanstandeten Punkten, grundlegend überarbeitet worden ist. Das Gesuch ist innerhalb von 12 Monaten nach der Mitteilung
 einzureichen.45
 
-4. Abschnitt: Leistungsvereinbarungen
-Art. 29
-1 Die Leistungsvereinbarungen nach Artikel 10 des FiG enthalten die Zielsetzungen
-
-der geförderten Organisationen, ihre Tätigkeiten, ihre Zusammenarbeit mit andern
-Organisationen, die Mittel, den Förderungsbeitrag unter Vorbehalt der Budgetkom-
-
+42
 43
 44
 45
 
+Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006, mit Wirkung seit
+1. Juli 2006 (AS 2006 2643).
 SR 172.021
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 , in Kraft seit 1. Juli 2006
 (AS 2006 2643).
@@ -899,7 +889,12 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2
 
 Filmwesen
 
-petenz der eidgenössischen Räte, die Pflicht der Berichterstattung, die Evaluationskriterien und die Pflicht zur Rechnungsablage.
+4. Abschnitt: Leistungsvereinbarungen
+Art. 29
+1 Die Leistungsvereinbarungen nach Artikel 10 des FiG enthalten die Zielsetzungen
+
+der geförderten Organisationen, ihre Tätigkeiten, ihre Zusammenarbeit mit andern
+Organisationen, die Mittel, den Förderungsbeitrag unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte, die Pflicht der Berichterstattung, die Evaluationskriterien und die Pflicht zur Rechnungsablage.
 2 Sie werden in der Regel für drei Jahre abgeschlossen.
 
 4. Kapitel: Leistung des Förderungsbeitrags
@@ -931,17 +926,6 @@ Darlehen
 
 Wird die Finanzhilfe in Form eines Darlehens gewährt, so werden die Darlehensbedingungen, insbesondere die Voraussetzungen für die Rückzahlbarkeit, in der Verfügung festgelegt.
 
-2. Abschnitt: Auflagen und Kontrolle
-Art. 33
-
-Berichterstattung
-
-1 Der Finanzhilfeempfänger oder die Finanzhilfeempfängerin hat das BAK unver-
-
-züglich zu benachrichtigen, wenn sich die dem Gesuch oder dem Entscheid zugrunde liegenden Tatsachen mehr als geringfügig geändert haben.
-2 Die Verfügung legt fest, welche inhaltliche Berichterstattung von dem Finanzhilfe-
-
-empfänger oder der Finanzhilfeempfängerin nach Abschluss des geförderten Projekts, der geförderten Veranstaltung oder des Geschäftsjahres verlangt wird.
 46
 
 14
@@ -953,6 +937,17 @@ Filmförderung. V des EDI
 
 443.113
 
+2. Abschnitt: Auflagen und Kontrolle
+Art. 33
+
+Berichterstattung
+
+1 Der Finanzhilfeempfänger oder die Finanzhilfeempfängerin hat das BAK unver-
+
+züglich zu benachrichtigen, wenn sich die dem Gesuch oder dem Entscheid zugrunde liegenden Tatsachen mehr als geringfügig geändert haben.
+2 Die Verfügung legt fest, welche inhaltliche Berichterstattung von dem Finanzhilfe-
+
+empfänger oder der Finanzhilfeempfängerin nach Abschluss des geförderten Projekts, der geförderten Veranstaltung oder des Geschäftsjahres verlangt wird.
 3 Unterbleibt die Berichterstattung trotz schriftlicher Mahnung, so kann die Verfü-
 
 gung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
@@ -981,17 +976,11 @@ abgerechnet wurden.49
 
 fest, so kann es die vollständige Revision der Abrechnung veranlassen. Erweist sich
 die Abrechnung als falsch, so hat der Finanzhilfeempfänger oder die Finanzhilfeempfängerin die Kosten für die Revision zu übernehmen.
-2bis Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen Treuhandfirma geprüfte Abrechnung einzureichen.50
-3 Wird die Abrechnung trotz Mahnung nicht oder nur unvollständig geliefert, so
-
-kann die Verfügung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
-4 Für Auszeichnungen und Ähnliches entfällt die Abrechnungspflicht.
 
 47
 48
 
 49
-50
 
 Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
 (AS 2006 2643).
@@ -1000,14 +989,18 @@ gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
 Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6431).
-Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2643).
 
 15
 
 443.113
 
 Filmwesen
+
+2bis Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen Treuhandfirma geprüfte Abrechnung einzureichen.50
+3 Wird die Abrechnung trotz Mahnung nicht oder nur unvollständig geliefert, so
+
+kann die Verfügung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
+4 Für Auszeichnungen und Ähnliches entfällt die Abrechnungspflicht.
 
 3. Abschnitt:51 Einigungsverfahren
 Art. 35a
@@ -1039,7 +1032,25 @@ Filme hergestellt oder als Gemeinschaftsproduktion anerkannt wurden.
 zugelassen sind kofinanzierte Filme, die als Gemeinschaftsproduktionen
 anerkannt wurden, aber keine dem finanziellen Beitrag des Schweizer Produktionsunternehmens entsprechenden künstlerischen oder technischen Beiträge aus der
 Schweiz aufweisen.
+
+50
+51
+52
+
+16
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+
+Filmförderung. V des EDI
+
 Art. 37
+
+443.113
 
 Referenzeintritte
 
@@ -1052,21 +1063,6 @@ Verleih brutto abgerechneten Wocheneintritte pro Leinwand. Werden pro Eintritt
 durchschnittlich weniger als zehn Franken abgerechnet, so werden zur Berechnung
 der Referenzeintritte die für die Eintritte abgerechneten Einnahmen durch zehn
 geteilt.
-
-51
-52
-
-16
-
-Eingefügt durch Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-Filmförderung. V des EDI
-
-443.113
-
 3 Eintritte, die anlässlich von Festivals erzielt wurden, sind nicht anrechenbar.
 4 Eintritte, die von Vorführunternehmen der öffentlichen Hand (Art. 41 Abs. 2)
 
@@ -1122,6 +1118,13 @@ der Film die meisten gewichteten Eintritte erzielt hat.
 
 (Art. 43a) zu den Referenzeintritten hinzugezählt, sofern der Film in der Schweiz
 während mindestens einer Woche in zwei Kinoregionen 14-mal öffentlich vorgeführt wurde.
+
+17
+
+443.113
+
+Filmwesen
+
 4 Für die Einteilung eines Films als Dokumentarfilm oder als Spielfilm im Rahmen
 
 der erfolgsabhängigen Filmförderung sind folgende Angaben massgeblich:
@@ -1139,12 +1142,7 @@ c.
 
 die Angaben des Produktionsunternehmens in der Filmanmeldung bei Kinostart (Art. 44 Abs. 1 und 2).
 
-17
-
-443.113
 Art. 41
-
-Filmwesen
 
 Berechtigte Personen
 
@@ -1203,15 +1201,19 @@ für Dokumentarfilme die ersten 5000 Referenzeintritte und Festivalpunkte.
 
 a.
 
+18
+
 Die sprachregionale Gewichtung der Referenzeintritte nach Artikel 39 entfällt, sobald ein Film die Mindestschwelle nach Artikel 40 erreicht hat.
 
+Filmförderung. V des EDI
+
 b.
+
+443.113
 
 Ist die Mindestschwelle erreicht, so werden die gewichteten Referenzeintritte eines Dokumentarfilms mit 1,5 multipliziert. Ab 15 000 Eintritten entfällt diese Gewichtung.
 
 3 Für die Vorführung gilt:
-
-18
 
 a.
 
@@ -1226,10 +1228,6 @@ Ab 15 000 Eintritten pro Sprachregion entfällt diese Gewichtung.
 c.
 
 Das Erreichen der Mindestschwelle (Art. 40 Abs. 1–3) wird nicht vorausgesetzt.
-
-Filmförderung. V des EDI
-
-443.113
 
 2. Abschnitt:53
 Berechnung der Gutschriften für Festivalteilnahmen und Preise
@@ -1269,10 +1267,22 @@ nalen Bedeutung der Veranstaltung und dem mit der Teilnahme verbundenen Publizit
 3 Für den Gewinn eines Preises wird der für die Teilnahme vorgesehene Punktewert
 
 verdoppelt.
-4 Die Festivalpunkte sind wie folgt abgestuft:
 
 53
 54
+
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+
+19
+
+443.113
+
+Filmwesen
+
+4 Die Festivalpunkte sind wie folgt abgestuft:
 
 a.
 
@@ -1292,17 +1302,7 @@ d.
 2500 Punkte für Teilnahmen in Nebensektionen wichtiger internationaler
 Festivals oder für Teilnahmen an weiteren bedeutenden Festivals.
 
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-19
-
-443.113
 Art. 43b
-
-Filmwesen
 
 Berechtigte Personen
 
@@ -1326,6 +1326,11 @@ tionsunternehmen beim BAK angemeldet werden.
 2 Das BAK bestätigt den Eingang der Anmeldung. Die Anmeldung muss mindestens
 
 folgende Angaben enthalten:
+
+55
+
+20
+
 a.
 
 Filmtitel, Genre und Abspieldauer;
@@ -1345,8 +1350,14 @@ d.
 
 Angaben zum Verleih und allfällige Teilnahme an Festivals.
 
-3 Ist ein Film vom BAK nach Artikel 14 oder 15a durch einen Herstellungsbeitrag
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
 
+Filmförderung. V des EDI
+
+443.113
+
+3 Ist ein Film vom BAK nach Artikel 14 oder 15a durch einen Herstellungsbeitrag
 gefördert worden, so gilt er als für die erfolgsabhängige Filmförderung angemeldet.
 Fehlen dem BAK einzelne Angaben nach Absatz 2, so fordert es das Produktionsunternehmen zur Ergänzung auf. Treffen die Ergänzungen trotz Mahnung nicht beim
 BAK ein, so wird die Produktion für diesen Film von der erfolgsabhängigen Filmförderung ausgeschlossen.
@@ -1361,18 +1372,7 @@ Person.
 6 Wird eine Anmeldung nach dem Kinostart eingereicht, so sind die vor der Anmel-
 
 dung erzielten Kinoeintritte nicht anrechenbar.
-55
-
-20
-
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-Filmförderung. V des EDI
-
 Art. 44a
-
-443.113
 
 Anmeldung von Verleih- und Vorführunternehmen
 
@@ -1427,6 +1427,11 @@ für Spielfilme: 150 000 Referenzeintritte und Festivalpunkte;
 b.
 
 für Dokumentarfilme: 55 000 Referenzeintritte und Festivalpunkte.
+21
+
+443.113
+
+Filmwesen
 
 5 Vom 1. Januar 2012 bis 31. Dezember 2016 wird der Betrag des Referenzeintrittes
 
@@ -1451,12 +1456,6 @@ beträgt die Höchstgutschrift pro Film für diese Person 150 000 Franken.
 2 Sind innerhalb einer Kategorie mehrere Personen berechtigt, so wird die Gutschrift
 
 aufgrund des von ihnen vereinbarten Schlüssels aufgeteilt. Vorführunternehmen, die
-21
-
-443.113
-
-Filmwesen
-
 miteinander wirtschaftlich verbunden sind, werden bezüglich der Höchstbeiträge
 nach Artikel 44b als ein Unternehmen behandelt.
 3 Übersteigen die Referenzeintritte eines Films die Höchstschwellen nach Artikel 39
@@ -1488,6 +1487,12 @@ erfasst.
 
 nicht anwendbar.
 
+22
+
+Filmförderung. V des EDI
+
+443.113
+
 4. Abschnitt:56 Verwendung der Gutschriften
 Art. 45
 
@@ -1508,18 +1513,6 @@ reinvestiert werden.
 nehmen ausbezahlt werden. Die berechtigte Person muss der Auszahlung zustimmen
 und das Produktionsunternehmen muss die zweckbestimmte Verwendung verantworten. Die Verträge sind dem Gesuch beizulegen. Die Gutschriften für Regie und
 Drehbuch sind für die Bezahlung der entsprechenden Tätigkeit zu verwenden. Der
-
-56
-
-22
-
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-Filmförderung. V des EDI
-
-443.113
-
 das Honorar übersteigende Betrag darf in Form von Beteiligungen reinvestiert
 werden.
 4 Das
@@ -1552,6 +1545,17 @@ Projektentwicklung, Herstellung und Postproduktion
 wicklung, die Herstellung und die Postproduktion von Schweizer Filmen sowie von
 Gemeinschaftsproduktionen mit verantwortlicher Schweizer Produktion verwendet
 werden.
+56
+
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+
+23
+
+443.113
+
+Filmwesen
+
 2 Gutschriften, die aus Gemeinschaftsproduktionen ohne Schweizer Regie stammen,
 
 können nur in Schweizer Filme und in Gemeinschaftsproduktionen mit Schweizer
@@ -1572,17 +1576,6 @@ Verleih und Promotion
 
 die Promotion von Schweizer Filmen sowie von Gemeinschaftsproduktionen mit
 Schweizer Regie verwendet werden. Anrechenbar sind die Kosten für Werbung,
-57
-
-Eingefügt durch Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept. 2013
-(AS 2013 3543).
-
-23
-
-443.113
-
-Filmwesen
-
 Marketing und Filmkopien. Für Minimumgarantien können Gutschriften bis zu
 75 Prozent der bezahlten Garantiesumme verwendet werden.
 2 In begründeten Fällen können Gutschriften für den Verleih von Filmen verwendet
@@ -1605,9 +1598,24 @@ Auszahlungsgesuch
 
 verwenden will, hat beim BAK ein Gesuch zu stellen. Die Bestimmungen des 3. und
 4. Kapitels sind sinngemäss anwendbar.
+
+57
+58
+
+24
+
+Eingefügt durch Ziff. I der V des EDI vom 12. Aug. 2013, in Kraft seit 1. Sept. 2013
+(AS 2013 3543).
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+
+Filmförderung. V des EDI
+
+443.113
+
 2 Im Auszahlungsgesuch sind der Verwendungszweck, das Reinvestitionsobjekt und
 
-die Finanzierung des Vorhabens genau zu bezeichnen. Neben Budget und Finanzierungsplan sind die wesentlichen Verträge dem Gesuch beizulegen
+die Finanzierung des Vorhabens genau zu bezeichnen. Neben Budget und Finanzierungsplan sind die wesentlichen Verträge dem Gesuch beizulegen.
 3 Ist die gesuchstellende Person ihren Informations- oder Abrechnungspflichten aus
 
 früheren Verfahren nach den Artikeln 33–35 nicht nachgekommen, so können die
@@ -1625,17 +1633,8 @@ Eine berechtigte Person kann schon vor der Mitteilung nach Artikel 44d um Auszah
 Gutschriften für bereits abgerechnete, ungewichtete Kinoeintritte oder für eine
 bereits erfolgte Festivalauswertung ersuchen, wenn:
 a.
-58
-
-24
 
 sie nachweist, dass die Mindestschwelle nach Artikel 40 erreicht ist;
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-Filmförderung. V des EDI
-
-443.113
 
 b.
 
@@ -1668,6 +1667,17 @@ Förderung des Verleihs
 
 und der Auswertung von ausländischen Arthouse-Filmen geleistet werden. Einen
 Beitrag beantragen können registrierte Verleihunternehmen:
+59
+
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
+
+25
+
+443.113
+
+Filmwesen
+
 a.
 
 die kontinuierlich wertvolle Arthouse-Filme mit anerkannt hochwertigen
@@ -1707,17 +1717,6 @@ Förderung der Vorführung
 1 Zur Förderung der Angebotsvielfalt kann ein jährlicher Beitrag an die Kosten der
 
 Programmation und der Vorführung geleistet werden. Gefördert werden können
-59
-
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-25
-
-443.113
-
-Filmwesen
-
 registrierte Vorführunternehmen, die ein vielfältiges und kontinuierlich erneuertes
 Filmangebot programmieren.
 2 Die Finanzhilfe ist nach Massgabe des Beitrages zur Angebotsvielfalt zu bemes-
@@ -1741,7 +1740,14 @@ Art. 52
 Vollzug
 
 Das BAK vollzieht diese Verordnung.
+
+26
+
+Filmförderung. V des EDI
+
 Art. 53
+
+443.113
 
 Aufhebung bisherigen Rechts
 
@@ -1766,21 +1772,6 @@ ab 1. Januar 2012).
 Herstellungsbeitrag des Bundes gefördert wurden, für die erfolgsabhängige Filmförderung nach Artikel 44 Absatz 3 gelten rückwirkend für Filme, deren Kinostart in
 den Kalenderjahren 2007–2011 erfolgte. Die Berechnung der Gutschriften richtet
 sich nach Absatz 1.
-60
-61
-62
-
-26
-
-[AS 1997 1598]
-[AS 1997 1598, 1999 1628, 2002 2766]
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6431).
-
-Filmförderung. V des EDI
-
-443.113
-
 3 Gesuche für Fernsehfilme werden bis zum 31. Dezember 2012 nach altem Recht
 
 beurteilt (Art. 1363 und Ziff. 2.4.2 Bst. b des Anhangs64 in der bis zum 31. Dez.
@@ -1793,11 +1784,18 @@ Inkrafttreten
 2 Der Anhang gilt bis 31. Dezember 2015.65
 3 …66
 
+60
+61
+62
 63
 64
 65
 66
 
+[AS 1997 1598]
+[AS 1997 1598, 1999 1628, 2002 2766]
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6431).
 AS 2003 305, 2009 4719
 AS 2006 2643
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2011, in Kraft seit 1. Jan. 2012
