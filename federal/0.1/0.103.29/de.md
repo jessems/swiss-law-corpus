@@ -4,8 +4,8 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Übereinkommen vom 27. Februar 1995 zur Gründung des Internationalen Instituts für Demokratie und Wahlhilfe (International IDEA)"
 lang: "de"
-version: "2006-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20060426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20060426-de-pdf-a.pdf"
+version: "2013-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Schweizerische Beitrittsurkunde hinterlegt am 27. März 2006
 Für die Schweiz in Kraft getreten am 26. April 2006
 
-(Stand am 25. April 2006)
+(Stand am 3. Dezember 2013)
 
 Die Unterzeichnerparteien,
 in Anbetracht der Tatsache, dass sich der Gedanke der Demokratie, des Pluralismus
@@ -128,8 +128,7 @@ dem Gebiet der demokratischen Wahlverfahren;
 
 g)
 
-die Förderung der Transparenz, Verantwortlichkeit, Professionalität und
-Effizienz beim Wahlverfahren im Rahmen der demokratischen Entwicklung.
+die Förderung der Transparenz, Verantwortlichkeit, Professionalität und Effizienz beim Wahlverfahren im Rahmen der demokratischen Entwicklung.
 
 2. Um die genannten Ziele zu erreichen, kann das Institut:
 3
@@ -138,8 +137,7 @@ Effizienz beim Wahlverfahren im Rahmen der demokratischen Entwicklung.
 
 Im Englischen International Institute for Democracy and Electoral Assistance
 
-Gründung des Internationalen Instituts für Demokratie und Wahlhilfe
-(International IDEA)
+Gründung des International IDEA. Übereink.
 
 0.103.29
 
@@ -272,8 +270,7 @@ f)
 
 ernennt den Nominierungsausschuss;
 
-Gründung des Internationalen Instituts für Demokratie und Wahlhilfe
-(International IDEA)
+Gründung des International IDEA. Übereink.
 
 g)
 
@@ -329,15 +326,14 @@ a)
 Es erlässt im Einklang mit diesem Übereinkommen Bestimmungen für die
 Leitung des Instituts;
 
+b)
+
+es entwickelt auf der Grundlage der vom Rat gegebenen allgemeinen Weisungen die Leitlinien des Instituts;
 5
 
 0.103.29
 
 Menschenrechte und Grundfreiheiten
-
-b)
-
-es entwickelt auf der Grundlage der vom Rat gegebenen allgemeinen Weisungen die Leitlinien des Instituts;
 
 c)
 
@@ -397,8 +393,7 @@ Depositar
 
 6
 
-Gründung des Internationalen Instituts für Demokratie und Wahlhilfe
-(International IDEA)
+Gründung des International IDEA. Übereink.
 
 Art. XIV
 
@@ -442,18 +437,18 @@ innerstaatlichen Rechtsvorschriften notwendigen Voraussetzungen erfüllt sind.
 3. Für Staaten, die am Tag des Inkrafttretens des Übereinkommens keine entsprechende Notifikation übermitteln können, tritt das Übereinkommen 30 Tage nach
 dem Zeitpunkt in Kraft, zu dem beim Depositar eine Notifikation eingegangen ist,
 derzufolge die aufgrund innerstaatlicher Rechtsvorschriften notwendigen Voraussetzungen erfüllt sind.
-
-7
-
-0.103.29
 Art. XVIII
-
-Menschenrechte und Grundfreiheiten
 
 Beitritt
 
 Jeder Staat oder jede zwischenstaatliche Organisation kann dem Generalsekretär
 jederzeit einen Antrag auf Beitritt zu diesem Übereinkommen notifizieren. Wird der
+7
+
+0.103.29
+
+Menschenrechte und Grundfreiheiten
+
 Antrag vom Rat genehmigt, so tritt das Übereinkommen für diesen Staat oder für
 diese zwischenstaatliche Organisation 30 Tage nach dem Tag der Hinterlegung der
 entsprechenden Beitrittsurkunde in Kraft.
@@ -462,7 +457,7 @@ Generalsekretär hinterlegt, der Abschriften an alle Mitglieder des Instituts ü
 Geschehen zu Stockholm am 27. Februar 1995 in englischer Sprache.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. April 2006
+Geltungsbereich am 3. Dezember 20134
 Vertragsstaaten
 
 Australien
@@ -473,22 +468,31 @@ Chile
 Costa Rica
 Dänemark
 Deutschland
+Dominikanische Republik
 Finnland
+Ghana
 Indien
 Kanada
 Kap Verde
+
+4
 
 8
 
 Mauritius
 Mexiko
+Mongolei
 Namibia
 Niederlande
 Norwegen
 Peru
+Philippinen
 Portugal
 Schweden
 Schweiz
 Spanien
 Südafrika
 Uruguay
+
+AS 2006 1363 und 2014 91. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
