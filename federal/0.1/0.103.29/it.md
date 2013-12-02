@@ -4,8 +4,8 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Accordo del 27 febbraio 1995 istitutivo dell'Istituto internazionale per la democrazia e l'assistenza elettorale (International IDEA)"
 lang: "it"
-version: "2006-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20060426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20060426-it-pdf-a.pdf"
+version: "2013-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 20052
 Strumenti d’adesione svizzeri depositati il 27 marzo 2006
 Entrato in vigore per la Svizzera il 26 aprile 2006
 
-(Stato 25 aprile 2006)
+(Stato 3 dicembre 2013)
 
 Le Parti firmatarie,
 considerando che le nozioni di democrazia, di pluralismo e di elezioni libere ed eque
@@ -150,7 +150,7 @@ c)
 fornire consulenza, assistenza e sostegno per quanto riguarda il ruolo del
 governo e dell’opposizione, dei partiti politici, delle commissioni elettorali, di
 
-International IDEA
+International IDEA. Acc.
 
 0.103.29
 
@@ -290,7 +290,7 @@ voto preponderante.
 
 4
 
-International IDEA
+International IDEA. Acc.
 
 Art. VIII
 
@@ -425,7 +425,7 @@ firmatarie hanno notificato al Depositario l’esecuzione delle formalità richi
 
 6
 
-International IDEA
+International IDEA. Acc.
 
 0.103.29
 
@@ -473,7 +473,7 @@ Fatto a Stoccolma, il 27 febbraio 1995.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 26 aprile 2006
+Campo d’applicazione il 3 dicembre 20133
 Stati partecipanti
 
 Australia
@@ -484,15 +484,21 @@ Canada
 Capo Verde
 Cile
 Costa Rica
+Dominicana, Repubblica
 Danimarca
+Filippine
 Finlandia
 Germania
-India
+Ghana
+
+3
 
 8
 
+India
 Maurizio
 Messico
+Mongolia
 Namibia
 Norvegia
 Paesi Bassi
@@ -503,3 +509,7 @@ Sudafrica
 Svezia
 Svizzera
 Uruguay
+
+RU 2006 1363 e 2014 91.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
