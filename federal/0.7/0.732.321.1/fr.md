@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20111005-fr-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20131204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20131204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 5
+(Etat le 4
 
-octobre 2011)
+décembre 2013)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -47,19 +47,19 @@ l’importance du point de vue de la sûreté radiologique pour un autre Etat.
 2. Les installations et les activités visées au paragraphe 1 sont les suivantes:
 a)
 
-Tout réacteur nucléaire où qu’il soit situé;
+tout réacteur nucléaire où qu’il soit situé;
 
 b)
 
-Toute installation du cycle du combustible nucléaire;
+toute installation du cycle du combustible nucléaire;
 
 c)
 
-Toute installation de gestion des déchets radioactifs;
+toute installation de gestion des déchets radioactifs;
 
 d)
 
-Le transport et le stockage de combustibles nucléaires ou de déchets radioactifs,
+le transport et le stockage de combustibles nucléaires ou de déchets radioactifs,
 
 RO 1988 1360
 1
@@ -69,17 +69,17 @@ RO 1988 1359
 
 0.732.321.1
 
-Energie
+Energie nucléaire
 
 e)
 
-La fabrication, l’utilisation, le stockage provisoire, le stockage définitif et le
+la fabrication, l’utilisation, le stockage provisoire, le stockage définitif et le
 transport de radioisotopes à des fins agricoles, industrielles et médicales, à
 des fins scientifiques connexes et pour la recherche;
 
 f)
 
-L’utilisation de radioisotopes pour la production d’électricité dans des objets
+l’utilisation de radioisotopes pour la production d’électricité dans des objets
 spatiaux.
 
 Art. 2
@@ -89,7 +89,7 @@ Notification et information
 En cas d’accident spécifié à l’article premier (ci-après dénommé «accident nucléaire»), l’Etat Partie visé dans cet article:
 a)
 
-Notifie sans délai, directement ou par l’entremise de l’Agence internationale
+notifie sans délai, directement ou par l’entremise de l’Agence internationale
 de l’énergie atomique (ci-après dénommée l’«Agence»), aux Etats qui sont
 ou peuvent être physiquement touchés comme indiqué dans l’article premier,
 ainsi qu’à l’Agence, l’accident nucléaire, sa nature, le moment où il s’est
@@ -97,7 +97,7 @@ produit et sa localisation exacte quand cela est approprié;
 
 b)
 
-Fournit rapidement aux Etats visés à l’alinéa a), directement ou par
+fournit rapidement aux Etats visés à l’alinéa a), directement ou par
 l’entremise de l’Agence, ainsi qu’à l’Agence, les informations disponibles
 pertinentes pour limiter le plus possible les conséquences radiologiques dans
 ces Etats, conformément aux dispositions de l’article 5.
@@ -116,7 +116,7 @@ Fonctions de l’Agence
 L’Agence:
 a)
 
-Informe immédiatement les Etats Parties, les Etats Membres, les autres Etats
+informe immédiatement les Etats Parties, les Etats Membres, les autres Etats
 qui sont ou peuvent être physiquement touchés comme indiqué dans l’article
 premier et les organisations internationales intergouvernementales (ci-après
 dénommées «organisations internationales») pertinentes d’une notification
@@ -124,8 +124,8 @@ reçue conformément à l’alinéa a) de l’article 2;
 
 b)
 
-Fournit rapidement à tout Etat Partie, à tout Etat Membre ou à toute organisation internationale pertinente qui en fait la demande les informations
-qu’elle a reçues conformément à l’alinéa b) de l’article 2.
+fournit rapidement à tout Etat Partie, à tout Etat Membre ou à toute organisation internationale pertinente qui en fait la demande les informations qu’elle
+a reçues conformément à l’alinéa b) de l’article 2.
 
 Art. 5
 
@@ -138,45 +138,46 @@ données suivantes, dans la mesure où l’Etat Partie notificateur les possède
 
 a)
 
-Le moment, la localisation exacte quand cela est approprié, et la nature de
+le moment, la localisation exacte quand cela est approprié, et la nature de
 l’accident nucléaire;
 
 b)
 
-L’installation ou l’activité en cause;
+l’installation ou l’activité en cause;
 
-Notification rapide d’un accident nucléaire
+Notification rapide d’un accident nucléaire. Conv.
 
 0.732.321.1
 
 c)
 
-La cause supposée ou connue et l’évolution prévisible de l’accident nucléaire en ce qui concerne le rejet transfrontière de matières radioactives;
+la cause supposée ou connue et l’évolution prévisible de l’accident nucléaire
+en ce qui concerne le rejet transfrontière de matières radioactives;
 
 d)
 
-Les caractéristiques générales du rejet de matières radioactives, y compris,
+les caractéristiques générales du rejet de matières radioactives, y compris,
 dans la mesure où cela est possible et approprié, la nature, la forme physique
 et chimique probable et la quantité, la composition et la hauteur effective du
 rejet de matières radioactives;
 
 e)
 
-Les informations sur les conditions météorologiques et hydrologiques du
-moment et prévues, qui sont nécessaires pour prévoir le rejet transfrontière
-des matières radioactives;
+les informations sur les conditions météorologiques et hydrologiques du moment et prévues, qui sont nécessaires pour prévoir le rejet transfrontière des
+matières radioactives;
 
 f)
 
-Les résultats de la surveillance de l’environnement en ce qui concerne le rejet transfrontière des matières radioactives;
+les résultats de la surveillance de l’environnement en ce qui concerne le rejet
+transfrontière des matières radioactives;
 
 g)
 
-Les mesures de protection prises ou projetées hors du site;
+les mesures de protection prises ou projetées hors du site;
 
 h)
 
-Le comportement prévu dans le temps du rejet de matières radioactives.
+le comportement prévu dans le temps du rejet de matières radioactives.
 
 2. Ces informations sont complétées à intervalles appropriés par d’autres informations pertinentes concernant l’évolution de la situation d’urgence, y compris sa fin
 prévisible ou effective.
@@ -209,7 +210,7 @@ fournit aux Etats Parties et aux Etats Membres ainsi qu’aux organisations inte
 0.732.321.1
 Art. 8
 
-Energie
+Energie nucléaire
 
 Assistance aux Etats Parties
 
@@ -261,7 +262,7 @@ est en vigueur.
 
 RS 0.732.011
 
-Notification rapide d’un accident nucléaire
+Notification rapide d’un accident nucléaire. Conv.
 
 Art. 12
 
@@ -315,7 +316,7 @@ L’amendement proposé est soumis au dépositaire, qui le communique immédiate
 
 0.732.321.1
 
-Energie
+Energie nucléaire
 
 2. Si la majorité des Etats Parties demande au dépositaire de réunir une conférence
 pour étudier les amendements proposés, le dépositaire invite tous les Etats Parties à
@@ -343,31 +344,31 @@ Dépositaire
 les autres Etats:
 a)
 
-Chaque signature de la présente Convention ou de tout protocole d’amendement;
+chaque signature de la présente Convention ou de tout protocole d’amendement;
 
 b)
 
-Chaque dépôt d’instrument de ratification, d’acceptation, d’approbation ou
+chaque dépôt d’instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion relatif à la présente Convention ou à tout protocole d’amendement;
 
 c)
 
-Toute déclaration ou tout retrait de déclaration faits conformément à l’article
+toute déclaration ou tout retrait de déclaration faits conformément à l’article
 11;
 
 d)
 
-Toute déclaration d’application provisoire de la présente Convention faite
+toute déclaration d’application provisoire de la présente Convention faite
 conformément à l’article 13;
 
 e)
 
-L’entrée en vigueur de la présente Convention et de tout amendement qui lui
+l’entrée en vigueur de la présente Convention et de tout amendement qui lui
 est apporté;
 
 f)
 
-Toute dénonciation faite conformément à l’article 15.
+toute dénonciation faite conformément à l’article 15.
 
 Art. 17
 
@@ -378,7 +379,7 @@ certifiées aux Etats Parties et à tous les autres Etats.
 
 6
 
-Notification rapide d’un accident nucléaire
+Notification rapide d’un accident nucléaire. Conv.
 
 0.732.321.1
 
@@ -392,9 +393,9 @@ quatre-vingt-six.
 
 0.732.321.1
 
-Energie
+Energie nucléaire
 
-Champ d’application le 5 octobre 20113
+Champ d’application le 4 décembre 20133
 Etats parties
 
 Ratification
@@ -421,8 +422,10 @@ Bélarus*
 Belgique
 Bolivie*
 Bosnie et Herzégovine
+Botswana
 Brésil*
 Bulgarie
+Cambodge
 Cameroun
 Canada
 Chili
@@ -439,8 +442,6 @@ Cuba*
 Danemark
 Egypte*
 El Salvador*
-Emirats arabes unis*
-Espagne*
 
 10 août
 30 septembre
@@ -458,8 +459,10 @@ Espagne*
 4 janvier
 22 août
 30 juin
+11 novembre
 4 décembre
 24 février
+5 avril
 17 janvier
 18 janvier
 15 novembre
@@ -483,8 +486,10 @@ Espagne*
 1999
 2003 A
 1998 S
+2011 A
 1990
 1988
+2012 A
 2006
 1990
 2005
@@ -508,8 +513,10 @@ Espagne*
 4 février
 21 septembre
 1er mars
+11 décembre
 4 janvier
 26 mars
+5 mai
 16 février
 18 février
 15 décembre
@@ -533,8 +540,10 @@ Espagne*
 1999
 2003
 1992
+2011
 1991
 1988
+2012
 2006
 1990
 2005
@@ -550,8 +559,6 @@ Espagne*
 26 septembre
 6 juillet
 26 janvier
-2 octobre
-13 septembre
 
 2006 A
 1990 A
@@ -561,8 +568,6 @@ Espagne*
 1986 Si
 1988
 2005 A
-1987 A
-1989
 
 14 décembre
 9 juillet
@@ -572,8 +577,6 @@ Espagne*
 27 octobre
 6 août
 26 février
-2 novembre
-14 octobre
 
 2006
 1990
@@ -583,8 +586,6 @@ Espagne*
 1986
 1988
 2005
-1987
-1989
 
 3
 
@@ -592,11 +593,11 @@ Espagne*
 
 Entrée en vigueur
 
-RO 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629 et
-2012 383. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+RO 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
+2012 383 et 2014 127. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
-Notification rapide d’un accident nucléaire
+Notification rapide d’un accident nucléaire. Conv.
 
 0.732.321.1
 
@@ -612,6 +613,8 @@ réserve de ratification
 
 Entrée en vigueur
 
+Emirats arabes unis*
+Espagne*
 Estonie
 Etats-Unis*
 Finlande
@@ -644,6 +647,7 @@ Malaisie*
 Mali
 Maroc
 Maurice*
+Mauritanie
 Mexique
 Moldova
 Monaco*
@@ -651,10 +655,10 @@ Mongolie
 Monténégro
 Mozambique
 Myanmar*
-Nicaragua*
-Nigéria
-Norvège
 
+2 octobre
+1987 A
+13 septembre 1989
 9 mai
 1994 A
 19 septembre 1988
@@ -708,6 +712,7 @@ Norvège
 1993
 17 août
 1992 A
+19 septembre 2011 A
 10 mai
 1988
 7 mai
@@ -721,11 +726,9 @@ Norvège
 30 octobre
 2009 A
 18 décembre 1997 A
-11 novembre 1993 A
-10 août
-1990
-26 septembre 1986 Si
 
+2 novembre
+14 octobre
 9 juin
 20 octobre
 11 janvier
@@ -758,6 +761,7 @@ Norvège
 30 octobre
 7 novembre
 17 septembre
+19 octobre
 10 juin
 7 juin
 19 août
@@ -765,10 +769,9 @@ Norvège
 3 juin
 29 novembre
 18 janvier
-12 décembre
-10 septembre
-27 octobre
 
+1987
+1989
 1994
 1988
 1987
@@ -801,6 +804,7 @@ Norvège
 2007
 1993
 1992
+2011
 1988
 1998
 1989
@@ -808,14 +812,11 @@ Norvège
 2006
 2009
 1998
-1993
-1990
-1986
 9
 
 0.732.321.1
 
-Energie
+Energie nucléaire
 
 Etats parties
 
@@ -827,6 +828,9 @@ Signature sans
 réserve de ratification
 (Si)
 
+Nicaragua*
+Nigéria
+Norvège
 Nouvelle-Zélande
 Oman
 Organisation des Nations Unies
@@ -838,6 +842,7 @@ Organisation mondiale de la santé
 (OMS)*
 Pakistan*
 Panama
+Paraguay
 Pays-Bas
 Pérou*
 Philippines
@@ -864,16 +869,29 @@ Thaïlande*
 Tunisie
 Turquie*
 Ukraine*
+Uruguay
 
+11 novembre
+10 août
+26 septembre
 11 mars
 9 juillet
 
+1993 A
+1990
+1986 Si
 1987 A
 2009 A
 
+12 décembre
+10 septembre
+27 octobre
 11 avril
 8 août
 
+1993
+1990
+1986
 1987
 2009
 
@@ -896,6 +914,7 @@ Ukraine*
 10 septembre
 12 octobre
 2 mai
+8 mars
 24 octobre
 17 août
 5 juin
@@ -922,10 +941,12 @@ Ukraine*
 27 mars
 3 février
 26 février
+21 janvier
 
 1988
 1989
 1999
+2013
 1991
 1995
 1997
@@ -952,6 +973,7 @@ Ukraine*
 1989
 1991
 1987
+1990
 
 10
 
@@ -962,6 +984,8 @@ Entrée en vigueur
 11 septembre 1989 A
 1er avril
 1999
+6 février
+2013
 23 septembre 1991
 17 juillet
 1995 A
@@ -1007,10 +1031,11 @@ Entrée en vigueur
 1991
 26 janvier
 1987
+21 décembre 1989 A
 
 0.732.321.1
 
-Notification rapide d’un accident nucléaire
+Notification rapide d’un accident nucléaire. Conv.
 
 Etats parties
 
@@ -1022,28 +1047,23 @@ Signature sans
 réserve de ratification
 (Si)
 
-Uruguay
 Vietnam*
 
-21 décembre
 29 septembre
 
 *
 
 Entrée en vigueur
 
-1989 A
 1987 A
 
-21 janvier
 30 octobre
 
-1990
 1987
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
 (AIEA): http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
@@ -1053,4 +1073,4 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 12
 
-Energie
+Energie nucléaire
