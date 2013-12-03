@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-de-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000
 In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 5. Oktober 2010)
+(Stand am 4. Dezember 2013)
 
 Präambel
 Die Vertragsparteien,
@@ -61,7 +61,7 @@ AS 2005 31
 
 0.732.11
 
-Energie
+Kernenergie
 
 ix) in Bekräftigung der Bedeutung internationaler Zusammenarbeit zur Verbesserung der Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle durch zweiseitige und mehrseitige Mechanismen und
 durch dieses wegbereitende Übereinkommen;
@@ -109,7 +109,8 @@ Englischer Titel: International Basic Safety Standards for Protection against Io
 Radiation and for the Safety of Radiation Sources.
 Englischer Titel: The Principles of Radioactive Waste Management.
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
 
@@ -162,7 +163,7 @@ SR 0.814.05
 
 4
 
-Energie
+Kernenergie
 
 b)
 
@@ -217,7 +218,8 @@ l)
 
 «grenzüberschreitende Verbringung» jede Beförderung abgebrannter Brennelemente oder radioaktiver Abfälle aus einem Ursprungsstaat in einen Bestimmungsstaat;
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
 
@@ -281,7 +283,7 @@ erklärt.
 
 0.732.11
 
-Energie
+Kernenergie
 
 (2) Dieses Übereinkommen findet ferner auf die Sicherheit der Behandlung radioaktiver Abfälle Anwendung, soweit diese aus zivilen Anwendungen stammen. Dieses
 Übereinkommen findet jedoch keine Anwendung auf Abfälle, die nur natürlich
@@ -322,7 +324,8 @@ anerkannten Kriterien und Normen gebührend Rechnung tragen;
 
 6
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 v)
 
@@ -372,7 +375,7 @@ für andere Vertragsparteien haben.
 0.732.11
 Art. 7
 
-Energie
+Kernenergie
 
 Auslegung und Bau von Anlagen
 
@@ -426,7 +429,8 @@ festgelegten Verfahren erfolgen;
 
 8
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
 
@@ -475,7 +479,7 @@ iii) um die wechselseitigen Abhängigkeiten zwischen den verschiedenen Schritten
 
 0.732.11
 
-Energie
+Kernenergie
 
 iv) um durch die Anwendung geeigneter Schutzmethoden, die von der staatlichen Stelle genehmigt worden sind, auf nationaler Ebene für einen wirksamen Schutz des Einzelnen, der Gesellschaft und der Umwelt zu sorgen,
 und zwar im Rahmen innerstaatlicher Rechtsvorschriften, die international
@@ -526,7 +530,8 @@ iii) um der Öffentlichkeit Informationen über die Sicherheit einer solchen Anl
 
 10
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
 
@@ -577,13 +582,12 @@ der von der staatlichen Stelle festgelegten Kriterien bewertet werden;
 iii) dass vor Inbetriebnahme einer Anlage zur Behandlung radioaktiver Abfälle
 auf den neuesten Stand gebrachte detaillierte Fassungen der Sicherheitsbewertung und der Bewertung der Auswirkungen auf die Umwelt erstellt
 werden, sofern dies zur Vervollständigung der unter Ziffer i genannten Bewertungen für notwendig erachtet wird.
-
 11
 
 0.732.11
 Art. 16
 
-Energie
+Kernenergie
 
 Betrieb von Anlagen
 
@@ -631,7 +635,8 @@ i)
 
 die von der staatlichen Stelle benötigten Unterlagen über die örtlichen Gegebenheiten, die Auslegung und Bestände der betreffenden Anlage aufbewahrt werden;
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 ii)
 
@@ -687,7 +692,7 @@ Zielen dieses Übereinkommens gebührend Rechnung.
 0.732.11
 Art. 20
 
-Energie
+Kernenergie
 
 Staatliche Stelle
 
@@ -737,7 +742,8 @@ durchgeführt werden.
 
 14
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 Art. 24
 
@@ -784,18 +790,18 @@ Abständen erprobt werden.
 (2) Jede Vertragspartei trifft in dem Masse, wie sie von einem strahlungsbedingten
 Notfall in einer Anlage zur Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle in der Nähe ihres Hoheitsgebiets betroffen sein könnte, die geeigneten
 Massnahmen zur Vorbereitung und Erprobung von Notfallplänen für ihr Hoheitsgebiet.
+
+15
+
+0.732.11
 Art. 26
+
+Kernenergie
 
 Stilllegung
 
 Jede Vertragspartei trifft die geeigneten Massnahmen, um die Sicherheit der Stilllegung einer kerntechnischen Anlage zu gewährleisten. Diese Massnahmen haben
 sicherzustellen,
-15
-
-0.732.11
-
-Energie
-
 i)
 
 dass qualifiziertes Personal und ausreichende Finanzmittel zur Verfügung
@@ -836,18 +842,19 @@ Struktur zur Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle in
 iv) genehmigt eine Vertragspartei, die Ursprungsstaat ist, eine grenzüberschreitende Verbringung nur dann, wenn sie sich im Einklang mit der Zustimmung
 des Bestimmungsstaats die Gewissheit verschaffen kann, dass die Anforderungen der Ziffer iii) vor der grenzüberschreitenden Verbringung erfüllt
 sind;
+16
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
 v)
 
-16
+0.732.11
 
 trifft eine Vertragspartei, die Ursprungsstaat ist, für den Fall, dass eine
 grenzüberschreitende Verbringung nicht in Übereinstimmung mit diesem
 Artikel zu Ende geführt wird oder werden kann, die geeigneten Massnahmen, um die Wiedereinfuhr in ihr Hoheitsgebiet zu gestatten, sofern nicht
 eine andere sichere Regelung getroffen werden kann.
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
-
-0.732.11
 
 (2) Eine Vertragspartei darf keine Genehmigung für die Beförderung ihrer abgebrannten Brennelemente oder radioaktiven Abfälle an einen südlich von 60 Grad
 südlicher Breite gelegenen Bestimmungsort zur Lagerung oder Endlagerung erteilen.
@@ -885,6 +892,13 @@ Vorbereitungstagung
 
 (1) Eine Vorbereitungstagung der Vertragsparteien findet spätestens sechs Monate
 nach Inkrafttreten dieses Übereinkommens statt.
+
+17
+
+0.732.11
+
+Kernenergie
+
 (2) Auf dieser Tagung wird von den Vertragsparteien
 i)
 
@@ -895,12 +909,6 @@ ii)
 
 eine Geschäftsordnung und Finanzregeln ausgearbeitet und durch Konsens
 angenommen;
-
-17
-
-0.732.11
-
-Energie
 
 iii) insbesondere und in Übereinstimmung mit der Geschäftsordnung Folgendes
 festgelegt:
@@ -948,13 +956,14 @@ ii)
 
 findet auf schriftliches Ersuchen einer Vertragspartei innerhalb von sechs
 Monaten nach dem Zeitpunkt statt, zu dem dieses Ersuchen den Vertragsparteien übermittelt wurde und bei dem in Artikel 37 bezeichneten Sekretariat
-die Notifikation eingelangt ist, dass das Ersuchen von der Mehrheit der Vertragsparteien unterstützt wird.
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
-
-Art. 32
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
+
+die Notifikation eingelangt ist, dass das Ersuchen von der Mehrheit der Vertragsparteien unterstützt wird.
+Art. 32
 
 Berichterstattung
 
@@ -1001,20 +1010,20 @@ c) aus früheren Tätigkeiten stammen.
 Dieses Bestandsverzeichnis enthält eine Beschreibung des Materials und andere verfügbare einschlägige Angaben wie etwa Volumen oder Masse, Aktivität und bestimmte Radionuklide;
 v)
 
-Art. 33
-
 eine Liste der kerntechnischen Anlagen, die sich in der Stilllegung befinden,
 und Angaben über den Stand der Stilllegungsarbeiten in diesen Anlagen.
+
+19
+
+0.732.11
+Art. 33
+
+Kernenergie
+
 Teilnahme
 
 (1) Jede Vertragspartei nimmt an den Tagungen der Vertragsparteien teil und ist
 durch einen Delegierten und so viele Vertreter, Sachverständige und Berater vertreten, wie sie für erforderlich hält.
-19
-
-0.732.11
-
-Energie
-
 (2) Die Vertragsparteien können durch Konsens jede zwischenstaatliche Organisation, die für die durch dieses Übereinkommen erfassten Angelegenheiten zuständig
 ist, zur Teilnahme als Beobachter an jeder Tagung oder an einzelnen Sitzungen einer
 Tagung einladen. Von den Beobachtern wird verlangt, zuvor die Bestimmungen des
@@ -1054,19 +1063,20 @@ die sie zur Verfügung gestellt wurden; die Vertraulichkeit dieser Informationen
 zu wahren.
 (3) Dieses Übereinkommen berührt hinsichtlich der Informationen über abgebrannte
 Brennelemente oder radioaktive Abfälle, die nach Artikel 3 Absatz 3 von diesem
+20
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
 Übereinkommen erfasst werden, nicht das alleinige Ermessen der betreffenden
 Vertragspartei, zu entscheiden,
 i)
 
-20
-
 ob diese Informationen geheimhaltungsbedürftig sind oder anderweitig kontrolliert werden, um eine Verbreitung auszuschliessen;
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
-
 ii)
-
-0.732.11
 
 ob die unter Ziffer i) bezeichneten Informationen im Zusammenhang mit
 diesem Übereinkommen zur Verfügung gestellt werden sollen;
@@ -1108,16 +1118,16 @@ Beilegung von Meinungsverschiedenheiten
 Im Fall einer Meinungsverschiedenheit zwischen zwei oder mehr Vertragsparteien
 über die Auslegung oder Anwendung dieses Übereinkommens konsultieren die
 Vertragsparteien einander im Rahmen einer Tagung der Vertragsparteien zur Beilegung dieser Meinungsverschiedenheit. Für den Fall, dass die Konsultationen sich
-als unergiebig erweisen, kann auf die im Völkerrecht vorgesehenen Vermittlungs-,
-Vergleichs- und Schiedsverfahren zurückgegriffen werden, einschliesslich der
-Regeln und Praktiken, die in der Organisation gelten.
-
 21
 
 0.732.11
-Art. 39
 
-Energie
+Kernenergie
+
+als unergiebig erweisen, kann auf die im Völkerrecht vorgesehenen Vermittlungs-,
+Vergleichs- und Schiedsverfahren zurückgegriffen werden, einschliesslich der
+Regeln und Praktiken, die in der Organisation gelten.
+Art. 39
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
@@ -1152,18 +1162,20 @@ Charakter, die dieses Übereinkommen nach Hinterlegung der letzten zur Erfüllun
 der in Absatz 1 genannten Bedingungen notwendigen Urkunde ratifizieren, annehmen, genehmigen, ihm beitreten oder es bestätigen, tritt dieses Übereinkommen am
 neunzigsten Tag nach Hinterlegung der entsprechenden Urkunde beim Depositar
 durch diesen Staat oder diese Organisation in Kraft.
+
+22
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
 Art. 41
+
+0.732.11
 
 Änderungen des Übereinkommens
 
 (1) Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen.
 Änderungsvorschläge werden auf einer Überprüfungstagung oder einer ausserordentlichen Tagung geprüft.
-22
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
-
-0.732.11
-
 (2) Der Wortlaut jedes Änderungsvorschlags und die Begründung dafür werden
 dem Depositar vorgelegt, der den Vertragsparteien den Vorschlag spätestens neunzig Tage vor der Tagung, auf der er geprüft werden soll, übermittelt. Alle zu einem
 solchen Vorschlag eingelangten Stellungnahmen werden den Vertragsparteien vom
@@ -1197,6 +1209,13 @@ Depositar
 
 (1) Der Generaldirektor der Organisation ist Depositar dieses Übereinkommens.
 (2) Der Depositar unterrichtet die Vertragsparteien
+
+23
+
+0.732.11
+
+Kernenergie
+
 i)
 
 von der Unterzeichnung dieses Übereinkommens und der Hinterlegung der
@@ -1208,12 +1227,6 @@ von dem Inkrafttreten dieses Übereinkommens nach Artikel 40;
 
 iii) von den nach Artikel 42 erfolgten Notifikationen der Kündigung dieses
 Übereinkommens und dem Zeitpunkt der Kündigung;
-23
-
-0.732.11
-
-Energie
-
 iv) von den von Vertragsparteien vorgelegten Änderungsvorschlägen zu diesem
 Übereinkommen und den auf der entsprechenden diplomatischen Konferenz
 oder der Tagung der Vertragsparteien angenommenen Änderungen sowie
@@ -1233,11 +1246,12 @@ Geschehen zu Wien, am 5. September 1997.
 
 24
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
 
 0.732.11
 
-Geltungsbereich am 5. Oktober 201111
+Geltungsbereich am 4. Dezember 201311
 Vertragsstaaten
 
 Ratifikation
@@ -1247,11 +1261,14 @@ Inkrafttreten
 
 Albanien
 Argentinien
+Armenien
 Australien
 Belarus
 Belgien
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Chile
 China* a
 Dänemarkb
 Deutschland
@@ -1277,23 +1294,26 @@ Kroatien
 Lettland
 Litauen
 Luxemburg
+Malta
 Marokko
 Mauretanien
-Mazedonien
-Moldau*
-Montenegro
 
 29. Juni
 2011 B
 14. November 2000
+22. Mai
+2013 B
 5. Oktober
 2003
 26. November 2002
 5. November 2002
+2. August
+2012 B
 17. Februar
 2006
 21. Juni
 2000
+26. September 2011 B
 13. September 2006 B
 3. September 1999
 13. Oktober
@@ -1304,14 +1324,19 @@ Montenegro
 27. September 2011
 18. Juni
 2001
+20. August
+2013
 3. November 2003
 24. Februar
 2003
 4. Dezember 2002
+31. Oktober
+2012
 18. Mai
 2006
 18. Juni
 2001
+25. Dezember 2011
 12. Dezember 2006
 18. Juni
 2001
@@ -1358,14 +1383,10 @@ Montenegro
 2004
 21. August
 2001
+16. September 2013 B
 23. Juli
 1999
 19. September 2011 B
-31. Dezember 2009 B
-23. Februar
-2010 B
-9. August
-2010 B
 
 2. Januar
 2006
@@ -1404,26 +1425,22 @@ Montenegro
 14. Juni
 2004
 19. November 2001
+15. Dezember 2013
 18. Juni
 2001
 18. Dezember 2011
-31. März
-2010
-24. Mai
-2010
-7. November 2010
 
 11
 
-AS 2005 57, 2007 3935, 2010 1627 und 2011 4905. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2005 33, 2007 3935, 2010 1627, 2011 4905 und 2014 125.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA www.eda.admin.ch/vertraege).
 
 25
 
 0.732.11
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1432,9 +1449,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Moldau*
+Montenegro
 Niederlandec
 Nigeria
 Norwegen
+Oman
 Österreich
 Polen
 Portugal
@@ -1457,14 +1479,24 @@ Usbekistan
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
+Vietnam
 Zypern
 
+15. April
+2013 B
+31. Dezember 2009 B
+23. Februar
+2010 B
+9. August
+2010 B
 26. April
 2000
 4. April
 2007 B
 12. Januar
 1998
+28. Mai
+2013 B
 13. Juni
 2001
 5. Mai
@@ -1503,15 +1535,26 @@ Zypern
 2003
 12. März
 2001
+9. Oktober
+2013 B
 21. Oktober
 2009 B
 
+14. Juli
+2013
+31. März
+2010
+24. Mai
+2010
+7. November 2010
 18. Juni
 2001
 3. Juli
 2007
 18. Juni
 2001
+26. August
+2013
 11. September 2001
 18. Juni
 2001
@@ -1554,6 +1597,8 @@ Zypern
 2003
 18. Juni
 2001
+7. Januar
+2014
 19. Januar
 2010
 

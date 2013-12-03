@@ -4,14 +4,13 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-it-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.732.11
+Traduzione1
 
 Convenzione comune
 sulla sicurezza dello smaltimento di combustibile esaurito
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19992
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 5 ottobre 2011)
+(Stato 4 dicembre 2013)
 
 Preambolo
 Le Parti contraenti,
@@ -56,8 +55,6 @@ viii) riconoscendo che il combustibile esaurito e i rifiuti radioattivi non prev
 dalla presente Convenzione in quanto essendo parte di programmi militari o di
 difesa, dovrebbero essere gestiti in conformità degli obiettivi enunciati nella
 presente Convenzione;
-ix) dichiarando l’importanza della cooperazione internazionale per rafforzare la
-sicurezza della gestione del combustibile esaurito e dei rifiuti radioattivi,
 
 RU 2005 33; FF 1999 3788
 1
@@ -70,8 +67,10 @@ RU 2005 31
 
 0.732.11
 
-Energia
+Energia nucleare
 
+ix) dichiarando l’importanza della cooperazione internazionale per rafforzare la
+sicurezza della gestione del combustibile esaurito e dei rifiuti radioattivi,
 mediante meccanismi bilaterali e multilaterali, nonché la presente Convenzione incentivante;
 x)
 
@@ -108,7 +107,6 @@ xvi) riconoscendo l’opportunità di rafforzare il sistema di controllo interna
 che si applica specificamente alle materie radioattive di cui all’articolo 1.3)
 della Convenzione di Basilea sul controllo dei movimenti transfrontalieri di
 rifiuti pericolosi e della loro eliminazione (1989)8;
-hanno convenuto quanto segue:
 3
 4
 5
@@ -125,10 +123,12 @@ RS 0.732.031
 RS 0.814.287
 RS 0.814.05
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 0.732.11
+
+hanno convenuto quanto segue:
 
 Capitolo 1
 Obiettivi, definizioni e portata di applicazione
@@ -189,14 +189,13 @@ e)
 per «durata di vita utile» s’intende il periodo durante il quale un impianto per
 lo smaltimento del combustibile esaurito o dei rifiuti radioattivi è utilizzato ai
 fini previsti. Nel caso di un impianto di stoccaggio definitivo, questo periodo
-ha inizio nel momento in cui il combustibile esaurito o i rifiuti radioattivi sono
-
 3
 
 0.732.11
 
-Energia
+Energia nucleare
 
+ha inizio nel momento in cui il combustibile esaurito o i rifiuti radioattivi sono
 per la prima volta collocati nell’impianto e termina con la chiusura dello
 stesso;
 f)
@@ -267,18 +266,18 @@ per «movimento transfrontaliero» s’intende ogni spedizione di combustibile
 esaurito o di rifiuti radioattivi da uno Stato di origine verso uno Stato di
 destinazione;
 
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
+
+0.732.11
+
 q)
 
 per «organismo di regolamentazione» s’intendono uno o più organismi a cui
 la Parte contraente ha conferito il potere giuridico di regolamentare ogni
-
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
-
-0.732.11
-
 aspetto di sicurezza della gestione del combustibile esaurito o dei rifiuti
 radioattivi, ed in particolare di rilasciare autorizzazioni;
+
 r)
 
 per «scarichi di effluenti» s’intendono le emissioni nell’ambiente di materie
@@ -330,7 +329,7 @@ delle norme degli articoli 4, 7, 11, 14, 24 e 26.
 
 0.732.11
 
-Energia
+Energia nucleare
 
 Capitolo 2
 Sicurezza dello smaltimento del combustibile esaurito
@@ -387,8 +386,8 @@ i)
 valutare tutti i fattori pertinenti connessi al sito che sono suscettibili di influire
 sulla sicurezza dell’impianto nel corso di tutta la durata della sua vita utile;
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 ii)
 
@@ -455,7 +454,7 @@ esaurito sia basata sulle valutazioni appropriate di cui all’articolo 8 e subo
 
 0.732.11
 
-Energia
+Energia nucleare
 
 dinata all’esecuzione di un programma di entrata in servizio comprovante che
 l’impianto, nella sua costruzione, è conforme ai requisiti di progettazione e di
@@ -513,8 +512,8 @@ ii)
 la produzione di rifiuti radioattivi sia mantenuta al livello più basso che è
 possibile ottenere;
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -575,7 +574,7 @@ iii) mettere a disposizione del pubblico informazioni sulla sicurezza dell’imp
 
 0.732.11
 
-Energia
+Energia nucleare
 
 iv) consultare le Parti contraenti limitrofe a tale impianto, qualora vi sia il rischio
 che ne derivino conseguenze per esse e comunicare loro, se lo richiedono, i
@@ -631,8 +630,8 @@ capoverso i).
 
 10
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 Art. 16
 
@@ -695,7 +694,7 @@ riguardo alla localizzazione, alla progettazione e al contenuto di tale impianto
 0.732.11
 ii)
 
-Energia
+Energia nucleare
 
 si provveda, ove necessario, a controlli istituzionali attivi o passivi, come la
 sorveglianza o le limitazioni d’accesso;
@@ -751,8 +750,8 @@ incaricato di attuare il quadro legislativo e regolamentare di cui all’articol
 
 12
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -813,7 +812,7 @@ radioattivi:
 
 0.732.11
 
-Energia
+Energia nucleare
 
 i)
 
@@ -878,8 +877,8 @@ ii)
 siano applicate le disposizioni dell’articolo 24 relative alla radio-protezione
 durante il funzionamento, agli scarichi di effluenti e alle emissioni non programmate e incontrollate;
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -937,7 +936,7 @@ internazionale;
 0.732.11
 ii)
 
-Energia
+Energia nucleare
 
 il diritto di una Parte contraente, nella quale rifiuti radioattivi sono esportati ai
 fini di un trattamento, di rispedire allo Stato d’origine i rifiuti radioattivi e gli
@@ -990,8 +989,8 @@ aderisce e per il quale o per la quale la presente Convenzione non è ancora in 
 può assistere alla riunione preparatoria come se fosse Parte alla presente Convenzione.
 16
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 Art. 30
 
@@ -1064,7 +1063,7 @@ del loro scopo principale e delle loro caratteristiche essenziali;
 0.732.11
 ii)
 
-Energia
+Energia nucleare
 
 un inventario del combustibile esaurito al quale la presente Convenzione si
 applica, e che è in deposito o in stoccaggio definitivo. Questo inventario
@@ -1117,8 +1116,8 @@ rapporto sia presentato in una lingua nazionale diversa dalla lingua designata, 
 traduzione del rapporto in quest’ultima lingua è fornita dalla Parte contraente.
 18
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -1182,7 +1181,7 @@ la possibilità di farlo nell’ambito del suo programma e del suo bilancio prev
 
 0.732.11
 
-Energia
+Energia nucleare
 
 ordinario. Qualora ciò non fosse possibile, l’Agenzia fornisce questi servizi se sono
 finanziati volontariamente da altra fonte.
@@ -1235,8 +1234,8 @@ conferma sono depositati presso il depositario.
 
 20
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
 Art. 40
 
@@ -1291,7 +1290,7 @@ contraente.
 0.732.11
 Art. 42
 
-Energia
+Energia nucleare
 
 Denuncia
 
@@ -1337,10 +1336,10 @@ Fatto a Vienna il 5 settembre 1997.
 
 0.732.11
 
-Sicurezza dello smaltimento
-di combustibile esaurito e dei rifiuti radioattivi
+Sicurezza dello smaltimento di combustibile esaurito e dei
+rifiuti radioattivi. Conv. comune
 
-Campo di applicazione il 5 ottobre 20119
+Campo d’applicazione il 4 dicembre 20139
 Stati partecipanti
 
 Ratifica
@@ -1349,14 +1348,17 @@ Adesione (A)
 Albania
 Arabia Saudita
 Argentina
+Armenia
 Australia
 Austria
 Belarus
 Belgio
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Canada
 Ceca, Repubblica
+Cile
 Cina* a
 Cipro
 Comunità Europea dell'Energia
@@ -1381,21 +1383,21 @@ Italia
 Kazakistan
 Kirghizistan
 Lettonia
-Lituania
-Lussemburgo
-Macedonia
 
 29 giugno
 19 settembre
 14 novembre
+22 maggio
 5 ottobre
 13 giugno
 26 novembre
 5 novembre
+2 agosto
 17 febbraio
 21 giugno
 7 maggio
 25 marzo
+26 settembre
 13 settembre
 21 ottobre
 4 ottobre
@@ -1403,14 +1405,17 @@ Macedonia
 2011 A
 2011 A
 2000
+2013 A
 2003
 2001
 2002
 2002
+2012 A
 2006
 2000
 1998
 1999
+2011 A
 2006 A
 2009 A
 2005 A
@@ -1418,14 +1423,17 @@ Macedonia
 27 settembre
 18 dicembre
 18 giugno
+20 agosto
 3 novembre
 11 settembre
 24 febbraio
 4 dicembre
+31 ottobre
 18 maggio
 18 giugno
 18 giugno
 18 giugno
+25 dicembre
 12 dicembre
 19 gennaio
 2 gennaio
@@ -1433,14 +1441,17 @@ Macedonia
 2011
 2011
 2001
+2013
 2003
 2001
 2003
 2002
+2012
 2006
 2001
 2001
 2001
+2011
 2006
 2010
 2006
@@ -1465,9 +1476,6 @@ Macedonia
 10 marzo
 18 dicembre
 27 marzo
-16 marzo
-21 agosto
-31 dicembre
 
 2002
 1999
@@ -1489,9 +1497,6 @@ Macedonia
 2010
 2006 A
 2000
-2004
-2001
-2009 A
 
 15 dicembre
 18 giugno
@@ -1513,9 +1518,6 @@ Macedonia
 8 giugno
 18 marzo
 18 giugno
-14 giugno
-19 novembre
-31 marzo
 
 2002
 2001
@@ -1537,15 +1539,12 @@ Macedonia
 2010
 2007
 2001
-2004
-2001
-2010
 
 9
 
 Entrata in vigore
 
-RU 2005 56, 2007 3935, 2010 1627 e 2011 4905.
+RU 2005 33, 2007 3935, 2010 1627, 2011 4905 e 2014 125.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -1553,19 +1552,25 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 
 0.732.11
 
-Energia
+Energia nucleare
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Lituania
+Lussemburgo
+Macedonia
+Malta
 Marocco
 Mauritania
+Maurizio
 Moldova*
 Montenegro
 Nigeria
 Norvegia
+Oman
 Paesi Bassic
 Polonia
 Portogallo
@@ -1585,13 +1590,20 @@ Ucraina
 Ungheria
 Uruguay
 Uzbekistan
+Vietnam
 
+16 marzo
+21 agosto
+31 dicembre
+16 settembre
 23 luglio
 19 settembre
+15 aprile
 23 febbraio
 9 agosto
 4 aprile
 12 gennaio
+28 maggio
 26 aprile
 5 maggio
 15 maggio
@@ -1611,15 +1623,22 @@ Uzbekistan
 2 giugno
 28 dicembre
 19 luglio
+9 ottobre
 
 Entrata in vigore
 
+2004
+2001
+2009 A
+2013 A
 1999
 2011 A
+2013 A
 2010 A
 2010 A
 2007 A
 1998
+2013 A
 2000
 2000
 2009 A
@@ -1639,13 +1658,20 @@ Entrata in vigore
 1998
 2005 A
 2009 A
+2013 A
 
+14 giugno
+19 novembre
+31 marzo
+15 dicembre
 18 giugno
 18 dicembre
+14 luglio
 24 maggio
 7 novembre
 3 luglio
 18 giugno
+26 agosto
 18 giugno
 18 giugno
 13 agosto
@@ -1665,13 +1691,20 @@ Entrata in vigore
 18 giugno
 28 marzo
 19 aprile
+7 gennaio
 
+2004
+2001
+2010
+2013
 2001
 2011
+2013
 2010
 2010
 2007
 2001
+2013
 2001
 2001
 2009
@@ -1691,15 +1724,16 @@ Entrata in vigore
 2001
 2006
 2009
+2014
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
 consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
 http://ola.iaea.org/OLA/treaties/multi.asp oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Per il Regno in Europa.
-b Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare
+a Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare
 Cinese.
-c Non vale per le Isole Färöer e Groenland.
+b Non vale per le Isole Färöer e la Groenlandia.
+c Per il Regno in Europa.
 
 24
