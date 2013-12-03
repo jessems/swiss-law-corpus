@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/179758/fr"
+version: "2013-12-04"
+source: "https://www.lexfind.ch/tolv/179759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -147,7 +147,8 @@ v) la commission consultative de la diversité biologique; (3)
 w) la commission de suivi des projets d'assainissement du bruit des routes; (11)
 x) la commission cantonale de protection contre le bruit; (11)
 y) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers; (11)
-z) la commission de gestion globale des déchets. (11)
+z) la commission de gestion globale des déchets; (11)
+za) la commission des pistes cyclables. (20)
 Art. 7 Département de la solidarité et de l’emploi
 Dépendent du département de la solidarité et de l’emploi :
 a) le conseil de surveillance du marché de l'emploi;
@@ -195,8 +196,8 @@ Art. 9 Procédure en général
 d’apprécier les compétences du candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A défaut, la candidature est radiée.
 4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes issues des milieux professionnels ou associatifs, l’entité concernée
-propose son ou ses représentants au sein de la commission.
 
+propose son ou ses représentants au sein de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes, l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10 Procédure lors du choix de membres par le Grand Conseil
 1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
@@ -208,7 +209,7 @@ Art. 11 Compétences du Conseil d’Etat
 
 Chapitre III Organisation et fonctionnement
 Art. 12 Rattachement
-1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie d'Etat.
+1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie d’Etat.
 2 Le rattachement de la commission doit apparaître dans la correspondance.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
@@ -275,8 +276,8 @@ b) un forfait de 20 F par dossier lecteur. (16)
 est rattachée.(16)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
-ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
 
+ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
@@ -379,6 +380,7 @@ Entrée en vigueur
 20.03.2013
 26.06.2013
 24.07.2013
+27.11.2013
 
 29.08.2012
 01.01.2013
@@ -387,6 +389,7 @@ Entrée en vigueur
 27.03.2013
 03.07.2013
 01.01.2013
+04.12.2013
 
 Modifications :
 1. n. : 7/k
@@ -412,3 +415,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 17. n. : 3/aa, 3/bb
 18. n. : 4/kk
 19. n. : 8/w
+20. n. : 6/za
