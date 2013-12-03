@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-fr-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19991
 Instrument de ratification déposé par la Suisse le 5 avril 2000
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 5
+(Etat le 4
 
-octobre 2011)
+décembre 2013)
 
 Préambule
 Les Parties contractantes –
@@ -69,7 +69,7 @@ RO 2005 31
 0.732.11
 x)
 
-Energie
+Energie nucléaire
 
 ayant à l’esprit les besoins des pays en développement, en particulier des
 pays les moins avancés, et des Etats à économie en transition ainsi que la
@@ -118,7 +118,8 @@ RS 0.732.031
 RS 0.814.287
 RS 0.814.05
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
@@ -177,14 +178,15 @@ e)
 
 «Durée de vie utile» s’entend de la période au cours de laquelle une installation de gestion de combustible usé ou de déchets radioactifs est utilisée aux
 fins prévues. Dans le cas d’une installation de stockage définitif, cette période commence au moment où du combustible usé ou des déchets radioactifs
-sont mis en place pour la première fois dans l’installation et se termine avec
-la fermeture de celle-ci;
+
 3
 
 0.732.11
 
-Energie
+Energie nucléaire
 
+sont mis en place pour la première fois dans l’installation et se termine avec
+la fermeture de celle-ci;
 f)
 
 «Entreposage» s’entend de la détention de combustible usé ou de déchets
@@ -252,12 +254,13 @@ q)
 
 «Organisme de réglementation» s’entend d’un ou de plusieurs organismes
 investis par la Partie contractante du pouvoir juridique de réglementer tout
-aspect de la sûreté de la gestion du combustible usé ou des déchets radioactifs, et notamment de délivrer des autorisations;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
+aspect de la sûreté de la gestion du combustible usé ou des déchets radioactifs, et notamment de délivrer des autorisations;
 r)
 
 «Rejets d’effluents» s’entend d’émissions dans l’environnement de matières
@@ -311,7 +314,7 @@ et gérées dans le cadre de ces programmes.
 
 0.732.11
 
-Energie
+Energie nucléaire
 
 Chapitre 2
 Sûreté de la gestion du combustible usé
@@ -365,7 +368,8 @@ Choix du site des installations en projet
 
 6
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
@@ -431,7 +435,7 @@ compléter les évaluations visées à l’al. i).
 0.732.11
 Art. 9
 
-Energie
+Energie nucléaire
 
 Exploitation des installations
 
@@ -481,7 +485,8 @@ soient protégés de manière adéquate contre les risques radiologiques et autr
 
 8
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
@@ -538,13 +543,12 @@ i)
 D’évaluer tous les facteurs pertinents liés au site qui sont susceptibles
 d’influer sur la sûreté de cette installation pendant la durée de sa vie utile et
 sur celle d’une installation de stockage définitif après sa fermeture;
-
 9
 
 0.732.11
 ii)
 
-Energie
+Energie nucléaire
 
 D’évaluer l’impact que cette installation est susceptible d’avoir, du point de
 vue de la sûreté, sur les individus, la société et l’environnement, compte tenu
@@ -598,7 +602,8 @@ soit procédé à une évaluation systématique de la sûreté et à une évalua
 environnementale qui soient appropriées au risque présenté par l’installation
 et qui couvrent sa durée de vie utile;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 ii)
 
@@ -650,7 +655,7 @@ jour, selon les besoins, à l’aide des informations obtenues au cours de la du
 
 0.732.11
 
-Energie
+Energie nucléaire
 
 ix) Des plans pour la fermeture d’une installation de stockage définitif soient
 élaborés et mis à jour, selon les besoins, à l’aide des informations obtenues
@@ -710,7 +715,8 @@ v)
 Des mesures destinées à faire respecter les règlements applicables et les
 conditions des autorisations;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
@@ -767,7 +773,7 @@ de stockage définitif.
 0.732.11
 Art. 23
 
-Energie
+Energie nucléaire
 
 Assurance de la qualité
 
@@ -826,7 +832,8 @@ touchée en cas de situation d’urgence radiologique dans une installation de g
 de combustible usé ou de déchets radioactifs voisine de son territoire.
 14
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 Art. 26
 
@@ -881,13 +888,11 @@ l’Etat de destination, que les exigences énoncées à l’al. iii) sont rempl
 préalablement au mouvement transfrontière;
 v)
 
-Une Partie contractante qui est un Etat d’origine prend les mesures appropriées pour autoriser le retour sur son territoire, si un mouvement transfron-
-
-15
+Une Partie contractante qui est un Etat d’origine prend les mesures appropriées pour autoriser le retour sur son territoire, si un mouvement transfron15
 
 0.732.11
 
-Energie
+Energie nucléaire
 
 tière n’est pas ou ne peut pas être effectué conformément au présent article,
 à moins qu’un autre arrangement sûr puisse être conclu.
@@ -946,7 +951,8 @@ ii)
 Elaborent et adoptent par consensus des Règles de procédure et des Règles
 financières;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 0.732.11
 
@@ -1007,15 +1013,14 @@ Convention. Pour chaque Partie contractante, le rapport porte aussi sur:
 i)
 
 Sa politique en matière de gestion du combustible usé;
-
-ii)
-
-Ses pratiques en matière de gestion du combustible usé;
 17
 
 0.732.11
+ii)
 
-Energie
+Energie nucléaire
+
+Ses pratiques en matière de gestion du combustible usé;
 
 iii) Sa politique en matière de gestion des déchets radioactifs;
 iv) Ses pratiques en matière de gestion des déchets radioactifs;
@@ -1060,20 +1065,22 @@ suppléants, des experts et des conseillers.
 intergouvernementale qui est compétente pour des questions régies par la présente
 Convention à assister, en qualité d’observateur, à toute réunion ou à certaines séances d’une réunion. Les observateurs sont tenus d’accepter par écrit et à l’avance les
 dispositions de l’art. 36.
+
+18
+
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
+
 Art. 34
+
+0.732.11
 
 Rapports de synthèse
 
 Les Parties contractantes adoptent, par consensus, et mettent à la disposition du
 public un document consacré aux questions qui ont été examinées et aux conclusions
 qui ont été tirées au cours des réunions des Parties contractantes.
-18
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs
-
 Art. 35
-
-0.732.11
 
 Langues
 
@@ -1115,6 +1122,13 @@ cadre de la Convention;
 
 iii) Des conditions de confidentialité dont ces informations sont assorties si elles
 sont communiquées dans le cadre de la présente Convention.
+
+19
+
+0.732.11
+
+Energie nucléaire
+
 (4) La teneur des débats qui ont lieu au cours de l’examen des rapports nationaux
 lors de chaque réunion d’examen tenue conformément à l’art. 30 est confidentielle.
 Art. 37
@@ -1123,13 +1137,6 @@ Secrétariat
 
 (1) L’Agence internationale de l’énergie atomique (ci-après dénommée l’«Agence»)
 assure le secrétariat des réunions des Parties contractantes.
-
-19
-
-0.732.11
-
-Energie
-
 (2) Le secrétariat:
 i)
 
@@ -1172,19 +1179,20 @@ par les Etats signataires.
 (3) Après son entrée en vigueur, la présente Convention est ouverte à l’adhésion de
 tous les Etats.
 (4) i) La présente Convention est ouverte à la signature, sous réserve de confirmation, ou à l’adhésion d’organisations régionales à caractère d’intégration ou
-d’une autre nature, à condition que chacune de ces organisations soit constituée par des Etats souverains et ait compétence pour négocier, conclure et
+d’une autre nature, à condition que chacune de ces organisations soit consti20
+
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
+
+0.732.11
+
+tuée par des Etats souverains et ait compétence pour négocier, conclure et
 appliquer des accords internationaux portant sur des domaines couverts par
 la présente Convention.
 ii)
 
-20
-
 Dans leurs domaines de compétence, ces organisations, en leur nom propre,
 exercent les droits et assument les responsabilités que la présente Convention attribue aux Etats parties.
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs
-
-0.732.11
 
 iii) En devenant Partie à la présente Convention, une telle organisation communique au dépositaire visé à l’art. 43 une déclaration indiquant quels sont ses
 Etats membres, quels articles de la présente Convention lui sont applicables
@@ -1220,6 +1228,13 @@ communiquées aux Parties contractantes par le dépositaire.
 (3) Les Parties contractantes décident, après avoir examiné l’amendement proposé,
 s’il y a lieu de l’adopter par consensus ou, en l’absence de consensus, de le soumettre à une conférence diplomatique. Toute décision de soumettre un amendement
 proposé à une conférence diplomatique doit être prise à la majorité des deux tiers
+
+21
+
+0.732.11
+
+Energie nucléaire
+
 des Parties contractantes présentes et votantes à la réunion, sous réserve qu’au moins
 la moitié des Parties contractantes soient présentes au moment du vote.
 (4) La conférence diplomatique chargée d’examiner et d’adopter des amendements
@@ -1227,13 +1242,6 @@ la moitié des Parties contractantes soient présentes au moment du vote.
 d’un an après que la décision appropriée a été prise conformément au par. 3 du
 présent article. La Conférence diplomatique déploie tous les efforts possibles pour
 que les amendements soient adoptés par consensus. Si cela n’est pas possible, les
-
-21
-
-0.732.11
-
-Energie
-
 amendements sont adoptés à la majorité des deux tiers de l’ensemble des Parties
 contractantes.
 (5) Les amendements à la présente Convention qui ont été adoptés conformément
@@ -1275,7 +1283,8 @@ vigueur desdits amendements, conformément à l’art. 41.
 
 22
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 Art. 44
 
@@ -1294,7 +1303,7 @@ Fait à Vienne, le 5 septembre 1997.
 
 0.732.11
 
-Energie
+Energie nucléaire
 
 Champ d’application le 5 octobre 20118
 Etats parties
@@ -1307,17 +1316,20 @@ Albanie
 Allemagne
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Bélarus
 Belgique
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Canada
+Chili
 Chine* a
 Chypre
 Communauté européenne
-de l'énergie atomique
+de l’énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Croatie
@@ -1337,22 +1349,22 @@ Indonésie
 Irlande
 Islande
 Italie
-Japon*
-Kazakhstan
-Kirghizistan
 
 15 novembre
 29 juin
 13 octobre
 19 septembre
 14 novembre
+22 mai
 5 octobre
 13 juin
 26 novembre
 5 novembre
+2 août
 17 février
 21 juin
 7 mai
+26 septembre
 13 septembre
 21 octobre
 
@@ -1361,13 +1373,16 @@ Kirghizistan
 1998
 2011 A
 2000
+2013 A
 2003
 2001
 2002
 2002
+2012 A
 2006
 2000
 1998
+2011 A
 2006 A
 2009 A
 
@@ -1376,13 +1391,16 @@ Kirghizistan
 18 juin
 18 décembre
 18 juin
+20 août
 3 novembre
 11 septembre
 24 février
 4 décembre
+31 octobre
 18 mai
 18 juin
 18 juin
+25 décembre
 12 décembre
 19 janvier
 
@@ -1391,13 +1409,16 @@ Kirghizistan
 2001
 2011
 2001
+2013
 2003
 2001
 2003
 2002
+2012
 2006
 2001
 2001
+2011
 2006
 2010
 
@@ -1420,9 +1441,6 @@ Kirghizistan
 20 mars
 27 janvier
 8 février
-26 août
-10 mars
-18 décembre
 
 2005 A
 2002
@@ -1443,9 +1461,6 @@ Kirghizistan
 2001
 2006 A
 2006
-2003 A
-2010
-2006 A
 
 2 janvier
 15 décembre
@@ -1466,9 +1481,6 @@ Kirghizistan
 18 juin
 27 avril
 9 mai
-24 novembre
-8 juin
-18 mars
 
 2006
 2002
@@ -1489,9 +1501,6 @@ Kirghizistan
 2001
 2006
 2006
-2003
-2010
-2007
 
 8
 
@@ -1500,27 +1509,34 @@ Kirghizistan
 Entrée en vigueur
 
 La présente publication complète celles qui figurent au RO 2005 56, 2007 3935,
-2010 1627 et 2011 4905.
+2010 1627, 2011 4905 et 2014 125.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs
+Sûreté de la gestion du combustible usé et des déchets radioactifs.
+Conv. commune
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Japon*
+Kazakhstan
+Kirghizistan
 Lettonie
 Lituanie
 Luxembourg
 Macédoine
+Malte
 Maroc
+Maurice
 Mauritanie
 Moldova*
 Monténégro
 Nigéria
 Norvège
+Oman
 Ouzbékistan
 Pays-Bas c
 Pologne
@@ -1537,17 +1553,24 @@ Suisse
 Tadjikistan
 Ukraine
 Uruguay
+Vietnam
 
+26 août
+10 mars
+18 décembre
 27 mars
 16 mars
 21 août
 31 décembre
+16 septembre
 23 juillet
+15 avril
 19 septembre
 23 février
 9 août
 4 avril
 12 janvier
+28 mai
 19 juillet
 26 avril
 5 mai
@@ -1564,6 +1587,7 @@ Uruguay
 12 décembre
 24 juillet
 28 décembre
+9 octobre
 
 *
 
@@ -1575,16 +1599,22 @@ c
 
 Entrée en vigueur
 
+2003 A
+2010
+2006 A
 2000
 2004
 2001
 2009 A
+2013 A
 1999
+2013 A
 2011 A
 2010 A
 2010 A
 2007 A
 1998
+2013 A
 2009 A
 2000
 2000
@@ -1601,17 +1631,24 @@ Entrée en vigueur
 2007 A
 2000
 2005 A
+2013 A
 
+24 novembre
+8 juin
+18 mars
 18 juin
 14 juin
 19 novembre
 31 mars
+15 décembre
 18 juin
+14 juillet
 18 décembre
 24 mai
 7 novembre
 3 juillet
 18 juin
+26 août
 19 avril
 18 juin
 18 juin
@@ -1628,17 +1665,24 @@ Entrée en vigueur
 11 mars
 18 juin
 28 mars
+7 janvier
 
+2003
+2010
+2007
 2001
 2004
 2001
 2010
+2013
 2001
+2013
 2011
 2010
 2010
 2007
 2001
+2013
 2009
 2001
 2001
@@ -1655,6 +1699,7 @@ Entrée en vigueur
 2008
 2001
 2006
+2014
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
@@ -1663,7 +1708,7 @@ consulté à l’adresse du site Internet de l’Agence internationale de l’é
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la
 République populaire de Chine.
-La Convention ne s'applique pas aux îles Féroé et au Groenland.
+La Convention ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 
 25
@@ -1672,4 +1717,4 @@ Pour le Royaume en Europe.
 
 26
 
-Energie
+Energie nucléaire
