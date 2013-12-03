@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20111005-fr-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20131204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20131204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 5 octobre 2011)
+(Etat le 4 décembre 2013)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -47,6 +47,7 @@ a)
 
 Par «matières nucléaires», il faut entendre le plutonium à l’exception du plutonium dont la concentration isotopique en plutonium 238 dépasse 80 pour
 cent, l’uranium 233, l’uranium enrichi en uranium 235 ou 233, l’uranium
+contenant le mélange d’isotopes qui se trouve dans la nature autrement que
 
 RO 1987 505; FF 1985 II 353
 RO 1987 504
@@ -57,9 +58,8 @@ RO 1987 504
 
 0.732.031
 
-Energie
+Energie nucléaire
 
-contenant le mélange d’isotopes qui se trouve dans la nature autrement que
 sous forme de minerai ou de résidus de minerai, et toute matière contenant
 un ou plusieurs des éléments ou isotopes ci-dessus;
 b)
@@ -97,16 +97,15 @@ mesure où ledit navire ou aéronef participe au transport à destination ou en 
 Art. 4
 1. Chaque Etat partie n’exporte des matières nucléaires ou n’en autorise l’exportation que s’il a reçu l’assurance que lesdites matières seront protégées pendant le
 transport nucléaire international conformément aux niveaux énoncés à l’annexe I.
-
+2. Chaque Etat partie n’importe des matières nucléaires ou n’en autorise l’importation en provenance d’un Etat qui n’est pas partie à la présente Convention que s’il a
+reçu l’assurance que lesdites matières seront protégées pendant le transport nucléaire
+international conformément aux niveaux énoncés à l’annexe I.
 2
 
 Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
-2. Chaque Etat partie n’importe des matières nucléaires ou n’en autorise l’importation en provenance d’un Etat qui n’est pas partie à la présente Convention que s’il a
-reçu l’assurance que lesdites matières seront protégées pendant le transport nucléaire
-international conformément aux niveaux énoncés à l’annexe I.
 3. Un Etat partie n’autorise sur son territoire le transit de matières nucléaires entre
 des Etats non parties à la présente Convention par les voies terrestres ou par les
 voies navigables ou dans ses aéroports ou ports maritimes que s’il a, dans toute la
@@ -140,25 +139,28 @@ a)
 
 Un Etat partie prend les dispositions nécessaires pour informer aussitôt que
 possible les autres Etats qui lui semblent intéressés de tout vol, vol qualifié
-ou autre obtention illicite de matières nucléaires, ou de menace vraisemblable d’un tel acte, et pour informer, le cas échéant, les organisations internationales,
+ou autre obtention illicite de matières nucléaires, ou de menace vraisemblable d’un tel acte, et pour informer, le cas échéant, les organisations internationales;
 
-3
-
-0.732.031
 b)
-
-Energie
 
 En tant que de besoin, les Etats parties intéressés échangent des renseignements entre eux ou avec des organisations internationales afin de protéger
 les matières nucléaires menacées, de vérifier l’intégrité des conteneurs
 d’expédition ou de récupérer les matières nucléaires illicitement enlevées;
 ils:
-i) coordonnent leurs efforts par la voie diplomatique et par d’autres
-moyens prévus d’un commun accord;
+
+3
+
+0.732.031
+
+Energie nucléaire
+
+i)
+
+coordonnent leurs efforts par la voie diplomatique et par d’autres
+moyens prévus d’un commun accord,
 ii) se prêtent assistance si la demande en est faite,
 iii) assurent la restitution des matières nucléaires volées ou manquantes, à
 la suite des événements ci-dessus mentionnés.
-
 Les modalités concrètes de cette coopération sont arrêtées par les Etats parties intéressés.
 3. Les Etats parties coopèrent et se consultent, en tant que de besoin, directement ou
 par l’intermédiaire d’organisations internationales, en vue d’obtenir des avis sur la
@@ -188,7 +190,7 @@ considérables pour les biens;
 
 b)
 
-Le vol simple ou le vol qualifié de matières nucléaires,
+Le vol simple ou le vol qualifié de matières nucléaires;
 
 c)
 
@@ -202,23 +204,19 @@ ou par toute autre forme d’intimidation;
 e)
 
 La menace:
+i) d’utiliser des matières nucléaires pour tuer ou blesser grièvement autrui
+ou causer des dommages considérables aux biens,
+ii) de commettre une des infractions décrites à l’alinéa b) afin de contraindre une personne physique ou morale, une organisation internationale
+ou un Etat à faire ou à s’abstenir de faire un acte;
 
 Protection physique des matières nucléaires. Conv.
 
-i)
-ii)
-
 0.732.031
-
-d’utiliser des matières nucléaires pour tuer ou blesser grièvement autrui
-ou causer des dommages considérables aux biens;
-de commettre une des infractions décrites à l’alinéa b) afin de contraindre une personne physique ou morale, une organisation internationale
-ou un Etat à faire ou à s’abstenir de faire un acte;
 
 f)
 
 La tentative de commettre l’une des infractions décrites aux alinéas a), b)
-ou c),
+ou c);
 
 g)
 
@@ -234,7 +232,7 @@ ci-après:
 a)
 
 Lorsque l’infraction est commise sur le territoire dudit Etat ou à bord d’un
-navire ou d’un aéronef immatriculé dans ledit Etat,
+navire ou d’un aéronef immatriculé dans ledit Etat;
 
 b)
 
@@ -255,18 +253,18 @@ dudit auteur présumé aux fins de poursuites judiciaires ou d’extradition. Le
 prises aux termes du présent article sont notifiées sans délai aux Etats tenus d’établir
 leur compétence conformément aux dispositions de l’article 8 et, si besoin est, à tous
 le autres Etats concernés.
-
-5
-
-0.732.031
-
-Energie
-
 Art. 10
 L’Etat partie sur le territoire duquel se trouve l’auteur présumé de l’infraction, s’il
 n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et sans retard
 injustifié, à ses autorités compétentes pour l’exercice de l’action pénale, selon une
 procédure conforme à la législation dudit Etat.
+
+5
+
+0.732.031
+
+Energie nucléaire
+
 Art. 11
 1. Les infractions visées à l’article 7 sont de plein droit comprises comme cas
 d’extradition dans tout traité d’extradition en vigueur entre clés Etats parties. Les
@@ -296,6 +294,12 @@ d’une demandé d’entraide est celle de l’Etat requis.
 2. Les dispositions du paragraphe 1 n’affectent pas les obligations découlant de tout
 autre traité, bilatéral ou multilatéral, qui régit ou régira tout ou partie de l’entraide
 judiciaire en matière pénale.
+Art. 14
+1. Chaque Etat partie informe le dépositaire des lois et règlements qui donnent effet
+à la présente Convention. Le dépositaire communique périodiquement ces renseignements à tous les Etats parties.
+2. L’Etat partie sur le territoire duquel l’auteur présumé d’une infraction est poursuivi communique, dans la mesure du possible, en premier lieu le résultat de la
+procédure aux Etats directement intéressés. L’Etat partie communique par ailleurs le
+résultat de la procédure au dépositaire qui en informe tous les Etats.
 
 6
 
@@ -303,12 +307,6 @@ Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
-Art. 14
-1. Chaque Etat partie informe le dépositaire des lois et règlements qui donnent effet
-à la présente Convention. Le dépositaire communique périodiquement ces renseignements à tous les Etats parties.
-2. L’Etat partie sur le territoire duquel l’auteur présumé d’une infraction est poursuivi communique, dans la mesure du possible, en premier lieu le résultat de la
-procédure aux Etats directement intéressés. L’Etat partie communique par ailleurs le
-résultat de la procédure au dépositaire qui en informe tous les Etats.
 3. Lorsqu’une infraction concerne les matières nucléaires utilisées à des fins pacifiques en cours d’utilisation, de stockage ou de transport sur le territoire national et
 que, tant l’auteur présumé de l’infraction que les matières nucléaires demeurent sur
 le territoire de l’Etat partie où l’infraction a été commise, rien dans la présente
@@ -336,13 +334,6 @@ suivent la date de la demande d’arbitrage, les parties au différend ne parvie
 Président de la Cour internationale de Justice ou au Secrétaire général de
 l’Organisation des Nations Unies de désigner un ou plusieurs arbitres. En cas de
 conflit entre les demandes des parties au différend, la demande adressée au Secrétaire général de l’Organisation des Nations Unies prévaut.
-
-7
-
-0.732.031
-
-Energie
-
 3. Tout Etat partie, au moment où il signe la présente Convention, la ratifie,
 l’accepte ou l’approuve, ou y adhère, peut déclarer qu’il ne se considère pas lié par
 l’une ou l’autre ou les deux procédures de règlement des différends énoncées au
@@ -352,6 +343,13 @@ partie qui a formulé une réserve au sujet de cette procédure.
 4. Tout Etat partie qui a formulé une réserve, conformément aux dispositions du
 paragraphe 3 du présent article, peut à tout moment lever cette réserve par voie de
 notification adressée au dépositaire.
+
+7
+
+0.732.031
+
+Energie nucléaire
+
 Art. 18
 1. La présente Convention est ouverte à la signature de tous les Etats au Siège de
 l’Agence internationale de l’énergie atomique, à Vienne, et au Siège de l’Organisation des Nations Unies, à New York, à partir du 3 mars 1980 jusqu’a son entrée en
@@ -386,13 +384,6 @@ Art. 19
 1. La présente Convention entre en vigueur le trentième jour qui suit la date du
 dépôt, auprès du dépositaire, du vingt et unième instrument de Ratification,
 d’acceptation ou d’approbation.
-
-8
-
-Protection physique des matières nucléaires. Conv.
-
-0.732.031
-
 2. Pour chacun des Etats qui ratifient la Convention, l’acceptent, l’approuvent ou y
 adhèrent après le dépôt du vingt et unième instrument de ratification, d’acceptation
 ou dl approbation, la Convention entre en vigueur le trentième jour après le dépôt
@@ -403,6 +394,12 @@ Art. 20
 présente Convention. L’amendement proposé est soumis au dépositaire qui le communique immédiatement à tous les Etats parties. Si la majorité des Etats parties
 demande au dépositaire de réunir une conférence pour étudier les amendements
 proposés, le dépositaire invite tous les Etats parties à assister à une telle conférence,
+8
+
+Protection physique des matières nucléaires. Conv.
+
+0.732.031
+
 qui s’ouvrira 30 jours au moins après l’envoi des invitations. Tout amendement
 adopté à la conférence par une majorité des deux tiers de tous les Etats parties est
 communique sans retard par le dépositaire à tous les Etats parties.
@@ -447,12 +444,6 @@ g)
 
 Toute dénonciation faite en vertu de l’article 21.
 
-9
-
-0.732.031
-
-Energie
-
 Art. 23
 L’original clé la présente Convention dont les versions arabe, chinoise, anglaise,
 espagnole, française et russe font également foi sera déposé auprès du Directeur
@@ -462,11 +453,12 @@ En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Con
 ouverte à la signature à Vienne et à New York le 3 mars 1980.
 (Suivent les signatures)
 
-10
-
-Protection physique des matières nucléaires. Conv.
+9
 
 0.732.031
+
+Energie nucléaire
+
 Annexe I
 
 Niveaux de protection physique applicables aux transports
@@ -497,6 +489,9 @@ contexte ont pour objet de détecter et de prévenir toute attaque, tout accès
 non autorisé ou tout retrait de matières non autorisé.
 
 2. Les niveaux ci-après s’appliquent aux transports nucléaires internationaux:
+
+10
+
 a)
 
 Pour les matières des catégories II et III, le transport s’effectue avec des précautions particulières comportant notamment la conclusion d’arrangements
@@ -517,11 +512,9 @@ ou de résidus de minerais, la protection pour le transport de quantités dépas
 spécifiant le mode de transport, l’heure d’arrivée prévue et la confirmation
 que les matières ont bien été reçues.
 
-11
-
 0.732.031
 
-Energie
+Protection physique des matières nucléaires. Conv.
 
 Annexe II
 
@@ -552,14 +545,6 @@ en 235 U
 
 4. Combustible
 irradié
-
-a)
-b)
-c)
-d)
-e)
-
-12
 
 Non irradiéb)
 
@@ -621,24 +606,29 @@ faiblement enrichi
 teneur en matières
 fissiles)d) e)
 
+a)
+
 Tout le plutonium sauf s’il a une concentration isotopique dépassant 80% en plutonium
 238.
 Matières non irradiées dans un réacteur ou matières irradiées dans un réacteur donnant un
 niveau de rayonnement égal ou inférieur à 100 rads/h à 1 mètre de distance sans écran.
-Les quantités qui n’entrent pas dans la catégorie III ainsi que l’uranium naturel devraient
+c) Les quantités qui n’entrent pas dans la catégorie III ainsi que l’uranium naturel devraient
 être protégés conformément à des pratiques de gestion prudente.
-Ce niveau de protection est recommandé, mais il est loisible aux Etats d’attribuer une
+d) Ce niveau de protection est recommandé, mais il est loisible aux Etats d’attribuer une
 catégorie de protection physique différente après évaluation des circonstances particulières.
-Les autres combustibles qui en vertu de leur teneur originelle en matières fissiles sont
+e) Les autres combustibles qui en vertu de leur teneur originelle en matières fissiles sont
 classés dans la catégorie I ou dans la catégorie II avant irradiation peuvent entrer dans la
 catégorie directement inférieure si le niveau de rayonnement du combustible dépasse 100
 rads/h à 1 mètre de distance sans écran.
+b)
+
+11
 
 0.732.031
 
-Protection physique des matières nucléaires. Conv.
+Energie nucléaire
 
-Champ d’application le 5 octobre 20112
+Champ d’application le 4 décembre 20132
 Etats parties
 
 Ratification
@@ -839,17 +829,17 @@ Corée (Sud)*
 
 2
 
+12
+
 Entrée en vigueur
 
-RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709 et 2011 4903.
+RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903 et 2014 123.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-13
-
 0.732.031
 
-Energie
+Protection physique des matières nucléaires. Conv.
 
 Etats parties
 
@@ -859,6 +849,7 @@ Déclaration de
 succession (S)
 
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark*
@@ -901,9 +892,9 @@ Koweït*
 Laos
 Lesotho
 Lettonie
-Liban
 
 2 mai
+17 octobre
 29 septembre
 26 septembre
 6 septembre
@@ -946,13 +937,11 @@ Liban
 29 septembre
 29 septembre
 6 novembre
-16 décembre
-
-14
 
 Entrée en vigueur
 
 2003 A
+2012 A
 1992 S
 1997 A
 1991
@@ -995,9 +984,9 @@ Entrée en vigueur
 2010 A
 2010 A
 2002 A
-1997 A
 
 1er juin
+16 novembre
 8 octobre
 26 octobre
 6 octobre
@@ -1040,9 +1029,9 @@ Entrée en vigueur
 29 septembre
 29 octobre
 6 décembre
-15 janvier
 
 2003
+2012
 1991
 1997
 1991
@@ -1085,11 +1074,11 @@ Entrée en vigueur
 2010
 2010
 2002
-1998
+13
 
 0.732.031
 
-Protection physique des matières nucléaires. Conv.
+Energie nucléaire
 
 Etats parties
 
@@ -1098,6 +1087,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Liban
 Libye
 Liechtenstein
 Lituanie
@@ -1141,8 +1131,8 @@ République tchèque
 Roumanie*
 Royaume-Uni* **
 Guernesey
-Ile de Man
 
+16 décembre
 18 octobre
 25 novembre
 7 décembre
@@ -1186,10 +1176,12 @@ Ile de Man
 23 novembre
 6 septembre
 11 décembre
-11 décembre
+
+14
 
 Entrée en vigueur
 
+1997 A
 2000 A
 1986
 1993 A
@@ -1233,8 +1225,9 @@ Entrée en vigueur
 1993
 1991
 1991
-1991
 
+15 janvier
+1998
 17 novembre 2000
 8 février
 1987
@@ -1311,13 +1304,10 @@ Entrée en vigueur
 1991
 6 octobre
 1991
-6 octobre
-1991
-15
 
 0.732.031
 
-Energie
+Protection physique des matières nucléaires. Conv.
 
 Etats parties
 
@@ -1326,9 +1316,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ile de Man
 Jersey
 Russie*
 Saint-Kitts-et-Nevis
+Sainte-Lucie
 Sénégal
 Serbie
 Seychelles
@@ -1348,11 +1340,14 @@ Turkménistan
 Turquie*
 Ukraine
 Uruguay
+Vietnam
 Yémen
 
 11 décembre
+11 décembre
 25 mai
 29 août
+14 septembre
 3 novembre
 5 février
 13 août
@@ -1372,6 +1367,7 @@ Yémen
 27 février
 9 août
 24 octobre
+4 octobre
 31 mai
 
 *
@@ -1380,8 +1376,10 @@ Yémen
 Entrée en vigueur
 
 1991
+1991
 1983
 2008 A
+2012 A
 2003 A
 2002 S
 2003 A
@@ -1401,11 +1399,14 @@ Entrée en vigueur
 1985
 1996 A
 2003 A
+2012 A
 2007 A
 
 6 octobre
+6 octobre
 8 février
 28 septembre
+14 octobre
 3 décembre
 27 avril
 12 septembre
@@ -1425,11 +1426,14 @@ Entrée en vigueur
 8 février
 8 septembre
 23 novembre
+3 novembre
 30 juin
 
 1991
+1991
 1987
 2008
+2012
 2003
 1992
 2003
@@ -1449,6 +1453,7 @@ Entrée en vigueur
 1987
 1996
 2003
+2012
 2007
 
 Réserves et déclarations.
@@ -1459,6 +1464,12 @@ de l’Agence internationale de l’énergie atomique (AIEA)
 http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 
+15
+
+0.732.031
+
+Energie nucléaire
+
 Objection de la Suisse
 Le Gouvernement suisse a examiné attentivement la déclaration faite par le Gouvernement de la République islamique du Pakistan lors de son adhésion à la Convention
 sur la protection physique des matières nucléaires en ce qui concerne l’art. 2, par. 2
@@ -1468,12 +1479,6 @@ certaines dispositions d’un traité n’est pas ce qui détermine s’il s’a
 réserve au traité.
 Le Gouvernement suisse estime que la déclaration faite par le Gouvernement de la
 République islamique du Pakistan constitue en substance une réserve.
-16
-
-Protection physique des matières nucléaires. Conv.
-
-0.732.031
-
 En vertu du droit international, une réserve incompatible avec l’objet et le but du
 traité n’est pas autorisée. Le Gouvernement suisse est d’avis que la réserve susmentionnée fait naître des doutes quant à l’attachement de la République islamique du
 Pakistan à l’objet et au but de la Convention.
@@ -1482,10 +1487,4 @@ Cette objection n’empêche pas l’entrée en vigueur de la Convention entre l
 et la République islamique du Pakistan. Celle-ci entrera donc en vigueur intégralement entre les deux Etats, sans que la République islamique du Pakistan puisse se
 prévaloir de sa réserve.
 
-17
-
-0.732.031
-
-18
-
-Energie
+16

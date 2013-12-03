@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20111005-it-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20131204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20131204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 5 ottobre 2011)
+(Stato 4 dicembre 2013)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
@@ -57,7 +57,7 @@ RU 1987 504
 
 0.732.031
 
-Energia
+Energia nucleare
 
 forme diverse da quelle di minerale o residui di minerale, nonché ogni materia contenente uno o più dei detti elementi o isotopi;
 b)
@@ -101,7 +101,7 @@ livelli definiti nell’allegato I.
 trasportate, tra Stati impartecipi, per terra o per acqua (oppure sul territorio dei porti
 2
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 0.732.031
 
@@ -148,7 +148,7 @@ interessati.
 
 0.732.031
 
-Energia
+Energia nucleare
 
 3. I Partecipanti si coadiuvano e consultano, ove occorra, direttamente o tramite le
 organizzazioni internazionali, onde ottenere pareri sulla concezione, la manutenzione e il perfezionamento dei sistemi di protezione fisica delle materie nucleari nella
@@ -206,7 +206,7 @@ nazionale.
 
 4
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 0.732.031
 
@@ -255,7 +255,7 @@ sottoposta alle altre condizioni previste dalla legislazione dello Stato richies
 
 0.732.031
 
-Energia
+Energia nucleare
 
 3. I Partecipanti che non subordineranno l’estradizione all’esistenza d’un pertinente
 trattato riconosceranno i suddetti reati come motivi d’estradizione tra loro, alle
@@ -291,7 +291,7 @@ convocherà una conferenza dei Partecipanti onde esaminarne l’applicazione e v
 
 6
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 0.732.031
 
@@ -337,7 +337,7 @@ assegna ai Partecipanti.
 
 0.732.031
 
-Energia
+Energia nucleare
 
 c)
 
@@ -379,7 +379,7 @@ notifica.
 
 8
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 0.732.031
 
@@ -425,7 +425,7 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presen
 
 0.732.031
 
-Energia
+Energia nucleare
 
 Allegato I
 
@@ -474,7 +474,7 @@ ora d’arrivo, nonché la conferma che le materie sono state recapitate in ordi
 
 0.732.031
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 Allegato II
 
@@ -587,9 +587,9 @@ di distanza e senza schermo.
 
 0.732.031
 
-Energia
+Energia nucleare
 
-Campo d’applicazione il 5 ottobre 20113
+Campo d’applicazione il 4 dicembre 20133
 Stati partecipanti
 
 Ratifica
@@ -631,11 +631,11 @@ Colombia
 Comore
 Comunità Europea
 dell’Energia Atomica
-(CEEA/EURATOM)* **
+(CEEA/EURATOM)***
 Congo (Kinshasa)
 Corea (Sud)*
+Costa d’Avorio
 Costa Rica
-Croazia
 
 12 settembre
 5 marzo
@@ -772,26 +772,26 @@ Croazia
 6 settembre
 21 settembre
 7 aprile
+17 ottobre
 2 maggio
-29 settembre
 
 1991
 2004 A
 1982
+2012 A
 2003 A
-1992 S
 
 6 ottobre
 21 ottobre
 8 febbraio
+16 novembre
 1° giugno
-8 ottobre
 
 1991
 2004
 1987
+2012
 2003
-1991
 
 3
 
@@ -799,13 +799,13 @@ Croazia
 
 Entrata in vigore
 
-RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709 e 2011 4903.
+RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903 e 2014 123.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.732.031
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 Stati partecipanti
 
@@ -814,6 +814,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
 Cuba*
 Danimarca*
 Dominica
@@ -857,8 +858,8 @@ Lesotho
 Lettonia
 Libano
 Libia
-Liechtenstein
 
+29 settembre
 26 settembre
 6 settembre
 8 novembre
@@ -902,10 +903,10 @@ Liechtenstein
 6 novembre
 16 dicembre
 18 ottobre
-25 novembre
 
 Entrata in vigore
 
+1992 S
 1997 A
 1991
 2004 A
@@ -949,8 +950,8 @@ Entrata in vigore
 2002 A
 1997 A
 2000 A
-1986
 
+8 ottobre
 26 ottobre
 6 ottobre
 8 dicembre
@@ -994,8 +995,8 @@ Entrata in vigore
 6 dicembre
 15 gennaio
 17 novembre
-8 febbraio
 
+1991
 1997
 1991
 2004
@@ -1039,12 +1040,11 @@ Entrata in vigore
 2002
 1998
 2000
-1987
 13
 
 0.732.031
 
-Energia
+Energia nucleare
 
 Stati partecipanti
 
@@ -1053,6 +1053,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Liechtenstein
 Lituania
 Lussemburgo**
 Macedonia
@@ -1093,11 +1094,11 @@ Repubblica Centrafricana
 Romania*
 Russia*
 Saint Kitts e Nevis
+Santa Lucia
 Senegal
 Serbia
-Seychelles
-Slovacchia
 
+25 novembre
 7 dicembre
 6 settembre
 20 settembre
@@ -1138,15 +1139,15 @@ Slovacchia
 23 novembre
 25 maggio
 29 agosto
+14 settembre
 3 novembre
 5 febbraio
-13 agosto
-10 febbraio
 
 14
 
 Entrata in vigore
 
+1986
 1993 A
 1991
 1996 S
@@ -1187,11 +1188,11 @@ Entrata in vigore
 1993
 1983
 2008 A
+2012 A
 2003 A
 2002 S
-2003 A
-1993 S
 
+8 febbraio
 6 gennaio
 6 ottobre
 17 novembre
@@ -1232,11 +1233,11 @@ Entrata in vigore
 23 dicembre
 8 febbraio
 28 settembre
+14 ottobre
 3 dicembre
 27 aprile
-12 settembre
-1° gennaio
 
+1987
 1994
 1991
 1991
@@ -1277,14 +1278,13 @@ Entrata in vigore
 1993
 1987
 2008
+2012
 2003
 1992
-2003
-1993
 
 0.732.031
 
-Protezione fiscia delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari. Conv.
 
 Stati partecipanti
 
@@ -1293,6 +1293,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Seychelles
+Slovacchia
 Slovenia
 Spagna* **
 Stati Uniti
@@ -1314,8 +1316,11 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vietnam
 Yemen
 
+13 agosto
+10 febbraio
 7 luglio
 6 settembre
 13 dicembre
@@ -1337,10 +1342,13 @@ Yemen
 4 maggio
 24 ottobre
 9 febbraio
+4 ottobre
 31 maggio
 
 Entrata in vigore
 
+2003 A
+1993 S
 1992 S
 1991
 1982
@@ -1362,8 +1370,11 @@ Entrata in vigore
 1984
 2003 A
 1998 A
+2012 A
 2007 A
 
+12 settembre
+1° gennaio
 25 giugno
 6 ottobre
 8 febbraio
@@ -1385,8 +1396,11 @@ Entrata in vigore
 8 febbraio
 23 novembre
 11 marzo
+3 novembre
 30 giugno
 
+2003
+1993
 1991
 1991
 1987
@@ -1408,6 +1422,7 @@ Entrata in vigore
 1987
 2003
 1998
+2012
 2007
 
 * Riserve e dichiarazioni.
@@ -1416,22 +1431,21 @@ Le riserve, dichiarazioni ed obiezioni, ad eccezione di quella della Svizzera, n
 pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet
 dell’International Atomic Energy Agency (IAEA)
 http://ola.iaea.org/OLA/treaties/multi.asp
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 
 Obiezione della Svizzera
 Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
 sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
 La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di
-alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifica di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
-Repubblica islamica del Pakistan come una riserva di fatto.
-
-15
+alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifi15
 
 0.732.031
 
-Energia
+Energia nucleare
 
+ca di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
+Repubblica islamica del Pakistan come una riserva di fatto.
 Secondo il diritto internazionale non sono ammesse riserve incompatibili con
 l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta
 riserva dia adito a dubbi circa l’impegno della Repubblica islamica del Pakistan
