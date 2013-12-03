@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20111005-de-pdf-a.pdf"
+version: "2013-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20131204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 5. Oktober 2011)
+(Stand am 4. Dezember 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -53,7 +53,7 @@ AS 1987 504
 
 0.732.031
 
-Energie
+Kernenergie
 
 a)
 
@@ -101,7 +101,7 @@ Material während des internationalen Nukleartransports in dem in Anhang I besch
 
 2
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
@@ -145,7 +145,7 @@ der glaubhaften Androhung einer solchen Tat zu unterrichten und gegebenenfalls i
 0.732.031
 b)
 
-Energie
+Kernenergie
 
 tauschen die betroffenen Vertragsstaaten gegebenenfalls untereinander oder
 mit internationalen Organisationen Informationen aus, um bedrohtes Kernmaterial zu schützen, die Unversehrtheit von Versandbehältern zu prüfen
@@ -193,7 +193,7 @@ d)
 einer Handlung, die in einem Fordern von Kernmaterial durch Androhung
 oder Anwendung von Gewalt oder durch eine andere Form der Einschüchterung besteht,
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
@@ -242,7 +242,7 @@ Die nach diesem Artikel getroffenen Massnahmen werden den Staaten, die verpflich
 
 0.732.031
 
-Energie
+Kernenergie
 
 Art. 10
 Der Vertragsstaat, in dessen Hoheitsgebiet sich der Verdächtige befindet, hat, wenn
@@ -277,7 +277,7 @@ oder regeln wird.
 
 6
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
@@ -318,7 +318,7 @@ Nationen ersuchen, einen oder mehrere Schiedsrichter zu bestellen. Stellen die
 
 0.732.031
 
-Energie
+Kernenergie
 
 Streitparteien Anträge an beide, so hat der an den Generalsekretär der Vereinten
 Nationen gerichtete Antrag Vorrang.
@@ -364,7 +364,7 @@ beim Depositar hinterlegt.
 
 8
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
@@ -425,7 +425,7 @@ g)
 
 jede nach Artikel 21 vorgenommene Kündigung.
 
-Energie
+Kernenergie
 
 Art. 23
 Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englischer,
@@ -439,7 +439,7 @@ wurde, unterschrieben.
 
 10
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 Anhang I
@@ -491,7 +491,7 @@ Bei Natururan, sofern es sich nicht um Erz oder Erzrückstände handelt, umfasst
 
 0.732.031
 
-Energie
+Kernenergie
 
 Anhang II
 
@@ -613,9 +613,9 @@ als 100 rad/h beträgt.
 
 0.732.031
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
-Geltungsbereich am 5. Oktober 20113
+Geltungsbereich am 4. Dezember 20133
 Vertragsstaaten
 
 Ratifikation
@@ -648,6 +648,7 @@ Burkina Faso
 Chile
 China*
 Costa Rica
+Côte d’Ivoire
 Dänemark*
 Deutschland**
 Dominica
@@ -704,6 +705,8 @@ Frankreich* **
 1989 B
 2. Mai
 2003 B
+17. Oktober
+2012 B
 6. September 1991
 6. September 1991
 8. November 2004 B
@@ -762,6 +765,7 @@ Frankreich* **
 1989
 1. Juni
 2003
+16. November 2012
 6. Oktober
 1991
 6. Oktober
@@ -796,7 +800,7 @@ Frankreich* **
 1989
 1991
 
-AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709 und 2011 4903.
+AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903 und 2014 123.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -804,7 +808,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.732.031
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1012,7 +1016,7 @@ Mali
 
 0.732.031
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 Vertragsstaaten
 
@@ -1064,6 +1068,7 @@ Seychellen
 Slowakei
 Slowenien
 Spanien* **
+St. Lucia
 Südafrika*
 
 16. Oktober
@@ -1139,6 +1144,7 @@ Südafrika*
 7. Juli
 1992 N
 6. September 1991
+14. September 2012 B
 17. September 2007
 
 15. November 2003
@@ -1214,14 +1220,15 @@ Südafrika*
 1991
 6. Oktober
 1991
+14. Oktober
+2012
 17. Oktober
 2007
-
 15
 
 0.732.031
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1253,6 +1260,7 @@ Vereinigtes Königreich* **
 Guernsey
 Insel Man
 Jersey
+Vietnam
 Zentralafrikanische Republik
 Zypern*
 
@@ -1294,6 +1302,8 @@ Zypern*
 11. Dezember 1991
 11. Dezember 1991
 11. Dezember 1991
+4. Oktober
+2012 B
 20. Februar
 2008 B
 23. Juli
@@ -1340,6 +1350,7 @@ Zypern*
 1991
 6. Oktober
 1991
+3. November 2012
 21. März
 2008
 22. August
@@ -1360,14 +1371,16 @@ Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die
 Islamische Republik Pakistan bei ihrem Beitritt zum Übereinkommen über den
 physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
 Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als
-Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffassung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
-Inhalt nach einen Vorbehalt darstellt.
+Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffas-
+
 16
 
-Physischer Schutz von Kernmaterial
+Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
+sung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
+Inhalt nach einen Vorbehalt darstellt.
 Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
 vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
 Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug
@@ -1383,4 +1396,4 @@ Islamische Republik Pakistan aus ihrem Vorbehalt Nutzen ziehen kann.
 
 18
 
-Energie
+Kernenergie
