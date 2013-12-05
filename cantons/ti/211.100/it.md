@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/103674/it"
+version: "2013-12-06"
+source: "https://www.lexfind.ch/tolv/103680/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -66,11 +66,11 @@ Libro V del CCS (CO).
 Il suo intervento dovrà chiedersi colla procedura dei giudizi provvisionali.
 Art. 10
 
+1
+
 9
 
 …
-
-1
 
 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1925,
 19; BU 1937, 205; BU 1942, 215; BU 1966, 365; BU 1971, 267; BU 1973,201; BU 1988, 125; BU 1989,
@@ -91,8 +91,6 @@ Cpv. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Marginale modificata dalla L 15.6.1937; in vigore dal 1.7.1937 - BU 1937, 205.
 8
 Art. modificato dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
-
-1
 
 Autorità competente per le controversie in materia
 10
@@ -194,8 +192,6 @@ Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 24
 Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 
-2
-
 4. promovimento della dichiarazione di scomparsa (550).
 La municipalità del luogo di domicilio può pure compiere questi atti quando ad essa possa
 incombere l’obbligo dell’assistenza o quando agisca nell’interesse di una successione o di una
@@ -250,12 +246,11 @@ risulti a vantaggio di più comuni, di uno o più distretti o del Cantone (art. 
 2...37
 b) ...
 Art. 16a
+25
 
 38
 
 ...
-
-25
 
 Cifra modificata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1978,
@@ -293,8 +288,6 @@ provvisorio - BU 1999, 358).
 Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1997,
 47; BU 1982, 111.
 26
-
-3
 
 c) in materia di mediazione matrimoniale
 39
@@ -379,8 +372,6 @@ Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 45
 Art. modificato dalla L 26.1.2004; in vigore dal 5.4.2004 - BU 2004, 169.
 
-4
-
 La legalizzazione va menzionata al protocollo delle risoluzioni municipali o in un apposito registro
 delle autenticazioni, a pena di nullità. L’autenticazione dichiara che il tal giorno mese ed anno sono
 comparse le tali persone, domiciliate nel rispettivo comune e personalmente conosciute, le quali in
@@ -460,8 +451,6 @@ Art. modificato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; preced
 51
 Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 47
-
-5
 
 2. ufficiali dello Stato civile e supplenti
 52
@@ -548,8 +537,6 @@ Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; preceden
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1954,
 171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
 53
-
-6
 
 Art. 37
 I consorzi e le associazioni di utilità pubblica di carattere facoltativo, che ricevono dallo
@@ -646,8 +633,6 @@ Art. modificato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precede
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 61
 
-7
-
 II. Misure provvisionali e spese
 73
 Art. 39b 1L'autorità di vigilanza sulle tutele e curatele può adottare d'ufficio o a istanza di parte le
@@ -706,11 +691,10 @@ Art. 48
 ...
 86
 ...
-E. Tutela dei condannati, volontaria e inabilitazione
-
-Art. 49
-
 87
+
+E. Tutela dei condannati, volontaria e inabilitazione
+Art. 49
 
 88
 
@@ -718,10 +702,9 @@ Art. 49
 
 F. Dell’organizzazione della tutela
 (Art. 361 CCS)
+73
 
 89
-
-73
 
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
@@ -764,8 +747,6 @@ Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedent
 89
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 74
-
-8
 
 90
 
@@ -896,8 +877,6 @@ Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; preceden
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
 
-9
-
 Art. 74a
 
 112
@@ -987,8 +966,6 @@ Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 120
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 
-10
-
 aggiornamento e specializzazione dei consulenti matrimoniali è assicurato da tutte le entrate
 d’esercizio nonché dal contributo globale dello Stato.
 2Il sussidio corrisponde ad un contributo globale annuo, calcolato dal Consiglio di Stato sulla base
@@ -1061,8 +1038,6 @@ Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 124
 Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
 122
-
-11
 
 Art. 83
 Di tutti i testamenti pubblicati il notaio rilascia una copia all’archivio ed una copia od un
@@ -1141,8 +1116,6 @@ Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 126
 
-12
-
 2Il pretore decide se lasciare agli eredi o ai membri della comunione domestica del defunto l’uso o
 
 la proprietà di qualche mobile reclamato facendone menzione nel verbale ed esige, se lo ritiene
@@ -1219,8 +1192,6 @@ Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 136
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 131
-
-13
 
 i)
 
@@ -1306,8 +1277,6 @@ Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; preced
 1971, 267.
 138
 
-14
-
 b)
 
 la diffida a tutti i creditori e debitori del defunto, compresi i creditori per fidejussione, di
@@ -1381,8 +1350,6 @@ Frase modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
 Art. modificato dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143. Cfr. art. 99b.
 146
 
-15
-
 b) nuova determinazione confini
 148
 Art. 99a La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi
@@ -1444,8 +1411,6 @@ Corrisponde al vecchio art. 99, modificato dalla L 14.3.1994 - BU 1994, 143; pre
 Codice civile del Cantone Ticino del 15.11.1882 - BU 1882, 249.
 149
 
-16
-
 eccettoché il muro non apparisca fatto in tutta la sua altezza nella primitiva costruzione, salvo
 quanto è disposto nel paragrafo dell’art. 116 (304 CCT).
 3. manutenzione
@@ -1505,8 +1470,6 @@ vicino è obbligo del proprietario di ricostruire i muri, togliere ilmateriale e
 151
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
-
-17
 
 rimettere per quanto è possibile nel primiero stato, riservata l’azione di danno a norma del diritto
 delle obbligazioni.
@@ -1570,8 +1533,6 @@ Art. 128
 
 Le finestre a semplice luce devono essere munite di ferriate o grate di ferro, infisse.
 
-18
-
 Le aperture delle ferriate non saranno maggiori di dodici centimetri e mezzo; le grate saranno a
 maglia minuta non più larga di due centimetri e mezzo (334 CCT).
 VII. Riduzione delle distanze
@@ -1626,8 +1587,6 @@ Gli alberi situati nella siepe comune appartengono per indiviso ai due proprieta
 può chiedere che siano abbattuti (317 CCT).
 3. siepi vive
 a) distanza
-
-19
 
 Art. 139 Nessuno può nè piantare nè mantenere siepe viva se non alla distanza di centimetri
 cinquanta dal fondo vicino.
@@ -1688,8 +1647,6 @@ per lo spurgo e le riparazioni.
 Tale diritto dovrà essere inscritto nel registro fondiario (731 CCS).
 2. presunzione di proprietà
 
-20
-
 Art. 149 Le rogge, gli acquedotti ecc., quando non consti direttamente da altro titolo, si
 presumono appartenere a chi servono.
 Quando pure non consti diversamente, si presumono avere la ragione di un’arginatura della
@@ -1745,8 +1702,6 @@ per quanto riguarda le pergole in confine.
 Art. 159 Se il fondo vicino è allo stato di bosco o selva, si può piantare ogni sorta di piante fino a
 mezzo metro dal confine, ritenuta la reciprocità in favore del vicino.
 II. Tolleranza decennale
-
-21
 
 Art. 160 Qualora siano state piantate o lasciate crescere senza diritto delle piante ad una
 distanza minore di quella prevista dai precedenti articoli, ma il vicino danneggiato non vi abbia fatto
@@ -1805,8 +1760,6 @@ I. Norme di esercizio Usi locali
 152
 
 Art. abrogato dalla L 15.1.1940; in vigore dal 1.1.1941 - BU 1940, 241.
-
-22
 
 Art. 171 Chi ha il semplice diritto di passo non può passare con bestiame, nè con carro o
 carretto.
@@ -1874,8 +1827,6 @@ Art. modificato dalla L 25.2.1992; in vigore dal 3.4.1992 - BU 1992, 129; preced
 155
 Art. modificato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
 154
-
-23
 
 La notificazione dovrà inoltre contenere l’offerta, in nome del compratore o concessionario, di
 pagare il prezzo od il valore dichiarato ai creditori aventi grado utile, e la dichiarazione di
@@ -1945,8 +1896,6 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467; preced
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 157
 
-24
-
 legali ottengono il grado a dipendenza della loro costituzione; esse avanzano di grado a
 dipendenza dell’estinzione di un diritto reale anteriore.
 3. Effetti
@@ -1980,18 +1929,9 @@ radiazione di ipoteche legali divenute prive di oggetto.
 2Chi fa valere un interesse legittimo, può esigere di cancellare l’ipoteca legale. In caso di rifiuto,
 l’autorità competente deve emanare una decisione suscettibile di ricorso entro il termine di 30
 giorni.
-7. Registro dei crediti di diritto pubblico
 163
-1È istituito un registro cantonale dei crediti di diritto pubblico assistiti da ipoteca
-Art. 183f
-legale di diritto pubblico.
-2Su legittima richiesta, è rilasciata, relativamente a uno specifico fondo, un’attestazione vincolante
-dei crediti assistiti da ipoteca legale di diritto pubblico.
-3La mancata indicazione di un credito nell’attestazione vincolante estingue l’ipoteca legale, ma non
-il credito.
-4Il Consiglio di Stato designa l’autorità competente per la tenuta del registro e disciplina le modalità
-di tenuta del registro, la procedura di notifica dei crediti e le persone legittimate a chiedere
-l’attestazione vincolante.
+
+Art. 183f …
 IV.
 a)
 Art. 184
@@ -2012,25 +1952,6 @@ specialmente autorizzate dal Consiglio di Stato
 La concessione conferisce la privativa dell’esercizio nel territorio per il quale essa è fatta.
 I consorzi di allevamento e le società di assicurazione del bestiame saranno prese in ispeciale
 considerazione.
-
-159
-
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-161
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-162
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-163
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-164
-Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-165
-Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
-160
-
-25
-
 II. Istituti di prestito a pegno
 166
 1. autorizzazione
@@ -2040,6 +1961,24 @@ Tali istituti sono obbligati a tenere una contabilità da cui risulti il princip
 loro operazione di pegno.
 Il Consiglio di Stato fissa mediante regolamento i requisiti per il rilascio dell'autorizzazione e le
 condizioni per la revoca della stessa, le disposizioni circa l'esercizio del prestito a pegno, le
+159
+
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+161
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+162
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+163
+Art. abrogato dalla L 14.10.2013; in vigore dal 6.12.2013 - BU 2013, 499.
+164
+Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+165
+Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+166
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+160
+
 esigenze della contabilità e le relative modalità di controllo, la vigilanza da parte del Dipartimento
 competente, le misure disciplinari, la tassa di autorizzazione, per un massimo di fr. 1000.- e la
 167
@@ -2102,11 +2041,16 @@ I. Responsabilità dei funzionari
 172
 Art. 195 La responsabilità degli enti pubblici e degli agenti pubblici è regolata da una legge
 speciale.
-166
+II. Incanti pubblici
+1. norma
+Art. 196 Riservate le disposizioni di legge sull’esecuzione e il fallimento, gli incanti pubblici
+prescritti dalla legge devono essere preceduti da sufficienti pubblicazioni, secondo la natura
+dell’affare ed avvengono a mezzo di usciere.
+Quando la vendita esiga l’atto pubblico, l’avviso degli incanti deve aver luogo a mezzo del Foglio
+ufficiale e mediante affissione all’albo del comune dove si trovano i beni e dei due viciniori.
+167
 
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 Cpv. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-168
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 169
 Art. abrogato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
@@ -2116,17 +2060,8 @@ Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 172
 Art. modificato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-167
+168
 
-26
-
-II. Incanti pubblici
-1. norma
-Art. 196 Riservate le disposizioni di legge sull’esecuzione e il fallimento, gli incanti pubblici
-prescritti dalla legge devono essere preceduti da sufficienti pubblicazioni, secondo la natura
-dell’affare ed avvengono a mezzo di usciere.
-Quando la vendita esiga l’atto pubblico, l’avviso degli incanti deve aver luogo a mezzo del Foglio
-ufficiale e mediante affissione all’albo del comune dove si trovano i beni e dei due viciniori.
 2. ...
 Art. 197
 
@@ -2183,6 +2118,14 @@ quali spieghino i loro effetti anche dopo l’entrata in vigore del CCS, il coni
 computare nella sua porzione ereditaria ciò che acquista in forza delle convenzioni matrimoniali e
 dei lucri dotali.
 IV. curatele sostituite dalla podestà dei genitori
+Art. 204 Coll’entrata in vigore del CCS (1° gennaio 1912), le municipalità provvederanno a
+togliere le tutele non più ammissibili secondo il Codice stesso segnatamente quelle sui minori che
+hanno ancora la madre (274).
+La soppressione delle singole tutele deve essere preceduta dal rendimento definitivo dei conti alla
+municipalità da parte del curatore.
+In tutti i casi previsti dall’art. 290 CCS, la delegazione tutoria si fa consegnare un inventario della
+sostanza dei figli.
+Il Consiglio di Stato provvederà per l’esecuzione di questo articolo.
 173
 
 Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
@@ -2193,16 +2136,6 @@ Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 Art. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 174
 
-27
-
-Art. 204 Coll’entrata in vigore del CCS (1° gennaio 1912), le municipalità provvederanno a
-togliere le tutele non più ammissibili secondo il Codice stesso segnatamente quelle sui minori che
-hanno ancora la madre (274).
-La soppressione delle singole tutele deve essere preceduta dal rendimento definitivo dei conti alla
-municipalità da parte del curatore.
-In tutti i casi previsti dall’art. 290 CCS, la delegazione tutoria si fa consegnare un inventario della
-sostanza dei figli.
-Il Consiglio di Stato provvederà per l’esecuzione di questo articolo.
 B. Diritti reali ed ipoteche preesistenti
 Art. 205
 
@@ -2256,16 +2189,6 @@ esistono delle opere visibili e permanenti.
 Art. 211 Gli oppi, i peschi e i salici innestati piantati alla distanza dell’art. 326 CCT, anteriormente
 all’entrata in vigore della presente legge, potranno essere conservati ma non sostituiti.
 III. Ipoteche preesistenti
-177
-
-Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-Art. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-179
-Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-178
-
-28
-
 1. in genere
 Art. 212 Le iscrizioni ipotecarie valevoli esistenti al 31 dicembre 1911 conserveranno la loro
 efficacia e renderanno imprescrittibile il credito che garantiscono senza bisogno di rinnovazione
@@ -2275,6 +2198,16 @@ obbligazioni ipotecarie rappresentanti delle quote determinate in un prestito ip
 parificate in genere ai titoli di prestito con garanzia immobiliare disciplinati dagli art. 875 CCS e
 180
 seguenti con le conseguenze previste dall’art. 33 del titolo finale del Codice stesso
+177
+
+Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+Art. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+179
+Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+180
+Cpv. introdotto dal DL 6.7.1916; in vigore dal 10.10.1916 - BU 1916, 109.
+178
+
 2. posti di pegno
 181
 Art. 213 I creditori garantiti da ipoteche costituite prima dell’entrata in vigore del CCS,
@@ -2310,12 +2243,8 @@ entrano in vigore col 1° luglio 1911.
 
 Pubblicata nel BU 1911, 69.
 
-180
-
-Cpv. introdotto dal DL 6.7.1916; in vigore dal 10.10.1916 - BU 1916, 109.
-Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
-182
-Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
 181
+182
 
-29
+Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
+Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
