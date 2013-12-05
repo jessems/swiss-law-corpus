@@ -5,14 +5,13 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2010-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20100114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20100114-fr-pdf-a.pdf"
+version: "2013-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20131206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20131206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.725.11
+Texte original
 
 Accord européen
 sur les grandes routes de trafic international
@@ -22,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 1er mars 19881
 Instrument de ratification déposé par la Suisse le 5 août 1988
 Entré en vigueur pour la Suisse le 3 novembre 1988
 
-(Etat le 14 janvier 2010)
+(Etat le 6 décembre 2013)
 
 Les Parties contractantes,
 conscientes de la nécessité de faciliter et de développer en Europe le trafic routier
@@ -38,25 +37,22 @@ proposent d’entreprendre dans le cadre de leurs programmes nationaux.
 Art. 2
 Le réseau international «E» est constitué d’un système quadrillé de routes repères
 d’orientation générale nord-sud et ouest-est; il comprend également des routes intermédiaires situées entre les routes repères et des routes d’embranchement, de rocade ou de liaison.
-
 RO 1988 1834; FF 1987 III 173
 1
 RO 1988 1833
 2
-Les annexes ainsi que les amendements des annexes ne sont pas publiés au Recueil
-officiel du droit fédéral.
-Les textes en français et en anglais des annexes ainsi que des amendements des annexes
-pourront être consultés à l’adresse du site Internet de la Commission économique pour
-l’Europe des Nations Unies:
-www.unece.org/trans/main/sc1/sc1rep.html,
-ou obtenus à l’Office fédéral des routes, 3003 Berne. Il n’existe pas de traduction
-allemande et italienne (voir RO 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591).
+Les annexes ainsi que les am. des annexes ne sont pas publiés au RO. Les textes en
+français et en anglais des annexes ainsi que des am. des annexes peuvent être consultés à
+l’adresse du site Internet de la Commission économique pour l’Europe des Nations Unies:
+www.unece.org/trans/main/sc1/sc1rep.html, ou obtenus à l’Office fédéral des routes,
+3003 Berne. Il n’existe pas de traduction allemande et italienne (voir RO 1992 811,
+1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607).
 
 1
 
 0.725.11
 
-Travaux publics
+Routes et autres voies de transport et de communication
 
 Construction et aménagement des routes du réseau international «E»
 Art. 3
@@ -70,8 +66,7 @@ Art. 4
 signal décrit à l’annexe III au présent Accord.
 2. Tous les signaux utilisés pour désigner les routes E, qui ne sont pas conformes
 aux dispositions du présent Accord et ses annexes, seront enlevés dans les trois ans
-qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat
-concerné, en application de l’article 6.
+qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
 3. De nouveaux signaux conformes à celui qui est décrit dans l’annexe III au présent
 Accord seront mis en place sur toutes les routes du réseau international «E» dans les
 quatre ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour
@@ -102,10 +97,9 @@ adhésion.
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectueront par le
 dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de
 l’Organisation des Nations Unies.
-
 2
 
-Grandes routes de trafic international – Ac. européen
+Grandes routes de trafic international. Ac. européen
 
 0.725.11
 
@@ -153,7 +147,7 @@ l’accepter.
 
 0.725.11
 
-Travaux publics
+Routes et autres voies de transport et de communication
 
 3. Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à
 laquelle seront invités les Etats visés à l’article 5, sera convoquée par le Secrétaire
@@ -170,12 +164,11 @@ transports routiers de la Commission économique pour l’Europe (CEE).
 3. S’il est adopté par la majorité des membres présents et votants, et si cette majorité
 comprend la majorité des Parties contractantes présentes et votantes, l’amendement
 sera communiqué par le Secrétaire général aux administrations compétentes des
-Parties contractantes directement intéressées. Sont considérées comme Parties
-contractantes directement intéressées:
+Parties contractantes directement intéressées. Sont considérées comme Parties contractantes directement intéressées:
 a)
 
 dans le cas de l’insertion d’une nouvelle route internationale A, ou de la modification d’une route internationale A existante, toute Partie contractante
-dont le territoire est emprunté par la route en question,
+dont le territoire est emprunté par la route en question;
 
 b)
 
@@ -201,7 +194,7 @@ délai de dix-huit mois suivant la date à laquelle la proposition d’amendemen
 
 4
 
-Grandes routes de trafic international – Ac. européen
+Grandes routes de trafic international. Ac. européen
 
 0.725.11
 
@@ -223,8 +216,7 @@ des transports routiers de la Commission économique pour l’Europe (CEE).
 comprend la majorité des Parties contractantes présentes et votantes, cet amendement sera communiqué pour acceptation aux administrations compétentes de toutes
 les Parties contractantes par le Secrétaire général.
 4. Cet amendement sera accepté si, dans le délai de six mois suivant la date de cette
-communication, moins d’un tiers des administrations compétentes des Parties
-contractantes notifient au Secrétaire général leur objection à l’amendement.
+communication, moins d’un tiers des administrations compétentes des Parties contractantes notifient au Secrétaire général leur objection à l’amendement.
 5. Tout amendement accepté sera communiqué par le Secrétaire général à toutes les
 Parties contractantes et entrera en vigueur trois mois après la date de cette communication pour toutes les Parties contractantes à l’exception de celles qui, dans le délai
 de six mois mentionné à l’art. 9.4, auront déclaré qu’elles n’acceptent pas tout ou
@@ -240,13 +232,13 @@ des articles 8 et 9 du présent Accord, les propositions d’amendement aux anne
 cet Accord.
 3
 
-Nouvelle teneur selon l’Amendement entré en vigueur le 15 janv. 2008 (RO 2008 3969).
+Nouvelle teneur selon l’Am. entré en vigueur le 15 janv. 2008 (RO 2008 3969).
 
 5
 
 0.725.11
 
-Travaux publics
+Routes et autres voies de transport et de communication
 
 Dénonciation de l’Accord et cessation de sa validité
 Art. 11
@@ -281,7 +273,7 @@ nécessaires pour sa sécurité extérieure ou intérieure.
 
 RS 0.120
 
-Grandes routes de trafic international – Ac. européen
+Grandes routes de trafic international. Ac. européen
 
 0.725.11
 
@@ -330,7 +322,7 @@ Fait à Genève, le quinze novembre mil neuf cent soixante-quinze en un seul exe
 
 0.725.11
 
-Travaux publics
+Routes et autres voies de transport et de communication
 
 Champ d’application le 27 mai 20095
 Etats parties
@@ -377,6 +369,8 @@ Slovaquie*
 Slovénie
 Suède
 Suisse
+Turquie
+Ukraine*
 
 2 août
 2006 A
@@ -435,6 +429,9 @@ Suisse
 1992 A
 5 août
 1988
+16 octobre
+1992 A
+29 décembre 1982 A
 
 1er octobre
 15 mars
@@ -471,6 +468,10 @@ Suisse
 25 juin
 25 janvier
 3 novembre
+14 janvier
+29 mars
+
+*
 
 5
 
@@ -511,55 +512,36 @@ Suisse
 1991
 1993
 1988
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.725.11
-
-Grandes routes de trafic international – Ac. européen
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Turquie
-Ukraine*
-
-16 octobre
-29 décembre
-
-*
-
-Entrée en vigueur
-
-1992 A
-1982 A
-
-14 janvier
-29 mars
-
 1993
 1983
 
 Réserves et déclarations, voir ci-après.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Grandes routes de trafic international. Ac. européen
+
+0.725.11
 
 Réserves et déclarations
 Bélarus
 Le Bélarus ne se considère pas comme lié par l’article 13 de l’accord.
+
 Hongrie
 Même réserve que le Bélarus.
+
 Pays-Bas
 L’accord est applicable au Royaume en Europe.
+
 République tchèque
 Même réserve que le Bélarus.
+
 Roumanie
 Même réserve que le Bélarus.
+
 Slovaquie
 Même réserve que le Bélarus.
+
 Ukraine
 Même réserve que le Bélarus.
 
@@ -569,4 +551,4 @@ Même réserve que le Bélarus.
 
 10
 
-Travaux publics
+Routes et autres voies de transport et de communication
