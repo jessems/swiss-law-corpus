@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Europäisches Übereinkommen vom 15. November 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (mit Anlagen)"
 short: "AGR"
 lang: "de"
-version: "2010-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20100114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20100114-de-pdf-a.pdf"
+version: "2013-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20131206/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20131206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 1. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 3. November 1988
 
-(Stand am 14. Januar 2010)
+(Stand am 6. Dezember 2013)
 
 Die Vertragsparteien,
 in dem Bewusstsein der Notwendigkeit, den internationalen Strassenverkehr in
@@ -43,18 +43,16 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 2
 AS 1988 1833
 3
-Die Anlagen sowie die Änderungen der Anlagen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte der Anlagen sowie die Änderungen der Anlagen
-findet man auf der Internetseite der United Nations Economic Commission for Europe:
-http://www.unece.org/trans/welcome.html Sie können auch beim Bundesamt für Strassen,
-3003 Bern bezogen werden. Es existiert keine deutsche und italienische Übersetzung.
-Siehe AS 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591.
+Die Anlagen sowie die Änderungen der Anlagen werden in der AS nicht veröffentlicht
+(siehe AS 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607). Die französischen und englischen Fassungen dieser Texte findet man auf der Internetseite der
+United Nations Economic Commission for Europe:
+www.unece.org/trans/main/sc1/sc1rep.html. Sie können auch beim Bundesamt für Strassen, 3003 Bern bezogen werden. Es existiert keine deutsche und italienische Übersetzung.
 
 1
 
 0.725.11
 
-Öffentliche Werke
+Verkehrswege
 
 Art. 2
 Das internationale E-Strassen-Netz besteht aus einem Rastersystem, das durch
@@ -138,7 +136,7 @@ des Hauptwortlautes dieses Übereinkommens von der Arbeitsgruppe Strassenverkehr
 
 0.725.11
 
-Öffentliche Werke
+Verkehrswege
 
 b)
 
@@ -222,7 +220,7 @@ Fassung gemäss der am 15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 3969).
 
 0.725.11
 
-Öffentliche Werke
+Verkehrswege
 
 Notifikation der Anschrift der Verwaltung, der die Vorschläge
 zur Änderung der Anlagen mitzuteilen sind
@@ -303,7 +301,7 @@ das Ausserkrafttreten dieses Übereinkommens nach Artikel 12.
 
 0.725.11
 
-Öffentliche Werke
+Verkehrswege
 
 Hinterlegung des Wortlautes dieses Übereinkommens
 beim Generalsekretär
@@ -363,8 +361,6 @@ Slowakei*
 Slowenien
 Tschechische Republik*
 Türkei
-Ukraine*
-Ungarn*
 
 2. August
 9. Juni
@@ -401,10 +397,6 @@ Ungarn*
 6. Juli
 2. Juni
 16. Oktober
-29. Dezember
-1. September
-
-*
 
 5
 
@@ -445,8 +437,6 @@ Inkrafttreten
 1992 N
 1993 N
 1992 B
-1982 B
-1978 B
 
 1. Oktober
 7. September
@@ -483,8 +473,6 @@ Inkrafttreten
 25. Juni
 1. Januar
 14. Januar
-29. März
-15. März
 
 2006
 2006
@@ -521,32 +509,63 @@ Inkrafttreten
 1991
 1993
 1993
-1983
-1983
 
-Vorbehalte und Erklärungen siehe hiernach.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1991 2216, 1992 813, 1996 882, 2004 3983, 2009 3205. Eine aktualisierte Fassung
+des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 9
 
 0.725.11
 
-Öffentliche Werke
+Verkehrswege
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Ukraine*
+Ungarn*
+
+29. Dezember
+1. September
+
+*
+
+Inkrafttreten
+
+1982 B
+1978 B
+
+29. März
+15. März
+
+1983
+1983
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Belarus
 Belarus betrachtet sich durch Artikel 13 des Übereinkommens nicht als gebunden.
+
 Niederlande
 Das Übereinkommen gilt für das Königreich in Europa.
+
 Rumänien
 Gleicher Vorbehalt wie Belarus.
+
 Slowakei
 Gleicher Vorbehalt wie Belarus.
+
 Tschechische Republik
 Gleicher Vorbehalt wie Belarus.
+
 Ukraine
 Gleicher Vorbehalt wie Belarus.
+
 Ungarn
 Gleicher Vorbehalt wie Belarus.
 
