@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "131.11"
-title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2010)"
+title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen2014)"
 lang: "de"
-version: "2010-02-06"
-source: "https://www.lexfind.ch/tolv/106985/de"
+version: "2013-12-07"
+source: "https://www.lexfind.ch/tolv/106989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20293"
 format: "pdf"
 ---
@@ -14,19 +14,20 @@ Kanton Zug
 131.11
 
 Kantonsratsbeschluss betreffend Anzahl
-Kantonsratsmandate für die einzelnen Gemeinden (Wahlen
-2010)
-Vom 28. Januar 2010 (Stand 6. Februar 2010)
+Kantonsratsmandate für die einzelnen Gemeinden
+(Wahlen 2014)
+Vom 28. November 2013 (Stand 7. Dezember 2013)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 38 der Kantonsverfassung1),
+gestützt auf § 38 Abs. 3 der Kantonsverfassung1),
 beschliesst:
 § 1
 1
-Für die im Jahr 2010 vorzunehmende Erneuerungswahl des Kantonsrates
-wählen die Einwohnergemeinden mit Ausnahme von Neuheim aufgrund der
-per 31. Dezember 2009 nachgeführten kantonalen Bevölkerungsstatistik auf
-je 1439.1 und den Bruchteil von 719.55 und mehr Einwohnerinnen und Einwohner ein Mitglied in den Kantonsrat.
+Für die im Jahr 2014 vorzunehmende Erneuerungswahl des Kantonsrates
+wählen die Einwohnergemeinden aufgrund der am 28. August 2013 vom
+Bundesamt für Statistik per 31. Dezember 2012 nachgeführten Bevölkerungsstatistik (ständige Wohnbevölkerung) auf je 1469 und für Restmandate
+auf je 734 und mehr Einwohnerinnen und Einwohner ein Mitglied in den
+Kantonsrat.
 2
 Jede Gemeinde erhält mindestens zwei Vertreterinnen bzw. Vertreter. Die
 Gemeinde Neuheim, die mit der Mandatszuteilung gemäss Abs. 1 nur ein
@@ -45,15 +46,15 @@ Mitglieder
 
 Zug
 
-26 624
+27'537
 
 19
 
-18
+19
 
 Oberägeri
 
-5 611
+5653
 
 4
 
@@ -61,7 +62,7 @@ Oberägeri
 
 Unterägeri
 
-8 183
+8280
 
 6
 
@@ -71,11 +72,14 @@ Unterägeri
 
 BGS 111.1
 
-GS 30, 421
+GS 2013/076
 
 1
 
 131.11
+
+2
+
 Gemeinde
 
 Einwohnerinnen / Einwohner
@@ -86,15 +90,15 @@ Mitglieder
 
 Menzingen
 
-4 606
+4335
 
 3
 
-4
+3
 
 Baar
 
-22 305
+22'355
 
 15
 
@@ -102,7 +106,7 @@ Baar
 
 Cham
 
-14 997
+15'020
 
 10
 
@@ -110,7 +114,7 @@ Cham
 
 Hünenberg
 
-8 624
+8804
 
 6
 
@@ -118,31 +122,31 @@ Hünenberg
 
 Steinhausen
 
-9 125
+9213
 
 6
 
-7
+6
 
 Risch
 
-8 998
+9779
 
-6
+7
 
 6
 
 Walchwil
 
-3 608
-
-3
+3593
 
 2
 
+3
+
 Neuheim
 
-2 030
+2006
 
 2
 
@@ -150,33 +154,20 @@ Neuheim
 
 Total
 
-114 711
+116'575
 
 80
 
 80
-
-§ 3
-1
-Dieser Beschluss ersetzt den Beschluss vom 24. November 2005 1) und tritt
-am Tage nach der Veröffentlichung im Amtsblatt in Kraft2).
-
-1)
-2)
-
-2
-
-GS 28, 545
-In-Kraft-Treten am 6. Februar 2010
 
 131.11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-28.01.2010
+28.11.2013
 
 Inkrafttreten
-06.02.2010
+07.12.2013
 
 Element
 Erlass
@@ -185,7 +176,7 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 30, 421
+GS 2013/076
 
 3
 
@@ -198,13 +189,13 @@ Erlass
 4
 
 Beschluss
-28.01.2010
+28.11.2013
 
 Inkrafttreten
-06.02.2010
+07.12.2013
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 30, 421
+GS 2013/076
