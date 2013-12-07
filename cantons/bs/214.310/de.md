@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2013-02-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/2629/show_as_json"
+version: "2013-12-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "lexwork"
 ---
 
 214.310
 
-Verordnung über das Grundbuch (VOGB) \*
+Verordnung über das Grundbuch \*
 
-Vom 16. Dezember 2003 (Stand 23. Februar 2013)
+(VOGB)
+
+Vom 16. Dezember 2003 (Stand 8. Dezember 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -108,6 +110,12 @@ beschliesst:
 - c) Die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum veräussern, und derjenigen, die es erwerben.
 
 <sup>3</sup> Auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten kann verzichtet werden.
+
+###### § 7a \* Eigentumsangaben im Basler Adressbuch
+
+<sup>1</sup>
+
+Das Grundbuch- und Vermessungsamt stellt die notwendigen Eigentumsangaben für das gedruckte Basler Adressbuch zur Verfügung.
 
 ###### § 8 \* Ausstellen von Schuldbriefen
 
@@ -283,6 +291,7 @@ KB 20.12.2003
 | 18.12.2012 | 23.02.2013 | § 10 Abs. 3 | aufgehoben | - |
 | 18.12.2012 | 23.02.2013 | § 10 Abs. 4 | eingefügt | - |
 | 18.12.2012 | 23.02.2013 | § 18 | totalrevidiert | - |
+| 03.12.2013 | 08.12.2013 | § 7a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -303,6 +312,7 @@ KB 20.12.2003
 | § 6b | 18.12.2012 | 23.02.2013 | eingefügt | - |
 | § 6c | 18.12.2012 | 23.02.2013 | eingefügt | - |
 | § 7 | 08.08.2006 | 21.10.2006 | totalrevidiert | - |
+| § 7a | 03.12.2013 | 08.12.2013 | eingefügt | - |
 | § 8 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9a | 18.12.2012 | 23.02.2013 | eingefügt | - |
