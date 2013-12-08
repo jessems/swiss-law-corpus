@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2013/14"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2014/15"
 lang: "de"
-version: "2012-11-27"
-source: "https://www.lexfind.ch/tolv/30317/de"
+version: "2013-12-09"
+source: "https://www.lexfind.ch/tolv/30319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Verordnung
-vom 27. November 2012
+vom 9. Dezember 2013
 
 über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2013/14
+Freiburg im akademischen Jahr 2014/15
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
@@ -35,8 +35,8 @@ Universitätskantonen empfohlen, die Zulassungsbeschränkung für
 ausländische Kandidatinnen und Kandidaten zum Medizinstudium in der
 Kantonsgesetzgebung zu verankern. Vorbehalten bleiben die allgemeinen
 Zulassungsbedingungen der Universität Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 6.
-November 2012 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 12.
+November 2013 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -46,17 +46,17 @@ Geltungsbereich und Zweck
 
 1 Diese Verordnung gilt für das Studium der Human- und Zahnmedizin an
 
-der Universität Freiburg im akademischen Jahr 2013/14.
+der Universität Freiburg im akademischen Jahr 2014/15.
 
 1
 
-Universität, Zulassung ausländischer Kandidaten zum Medizinstudium – V
+Universität, Zulassung ausländischer Kandidaten zum Medizinstudium –
+V
 
 431.63
 
-Sie regelt die Zulassungsbeschränkung zum Studium der Human- und
+2 Sie regelt die Zulassungsbeschränkung zum Studium der Human- und
 Zahnmedizin für ausländische Kandidatinnen und Kandidaten.
-2
 
 Art. 2
 Zulassung zum Medizinstudium
@@ -109,7 +109,8 @@ e) in der Schweiz anerkannte Flüchtlinge.
 
 2
 
-Universität, Zulassung ausländischer Kandidaten zum Medizinstudium – V
+Universität, Zulassung ausländischer Kandidaten zum Medizinstudium –
+V
 
 431.63
 
@@ -122,15 +123,15 @@ vorgelegt werden.
 b) Flüchtlinge gemäss Absatz 1 Bst. e müssen spätestens am Tag der
 Anmeldefrist für das Medizinstudium, die die SUK festlegt, in der
 Schweiz ein Asylgesuch eingereicht und spätestens am Tag des
-Vorlesungsbeginns des Herbstsemesters 2013 Asyl erhalten haben.
+Vorlesungsbeginns des Herbstsemesters 2014 Asyl erhalten haben.
 3 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 eine allfällige Beschränkung aufgrund eines Eignungstests bleiben
 vorbehalten.
 Art. 3
 Aufhebung bisherigen Rechts
-Die Verordnung vom 8. November 2011 über die Zulassung ausländischer
+Die Verordnung vom 27. November 2012 über die Zulassung ausländischer
 Kandidatinnen und Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2012/13 (SGF 431.63) wird aufgehoben.
+Freiburg im akademischen Jahr 2013/14 (SGF 431.63) wird aufgehoben.
 Art. 4
 
 Inkrafttreten
