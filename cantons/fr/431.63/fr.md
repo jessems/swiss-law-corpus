@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2013/14"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2014/15"
 lang: "fr"
-version: "2012-11-27"
-source: "https://www.lexfind.ch/tolv/30317/fr"
+version: "2013-12-09"
+source: "https://www.lexfind.ch/tolv/30319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Ordonnance
-du 27 novembre 2012
+du 9 décembre 2013
 
 concernant l’admission des candidats et candidates
 étrangers aux études de médecine à l’Université de
-Fribourg pour l’année académique 2013/14
+Fribourg pour l’année académique 2014/15
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
@@ -23,7 +23,7 @@ Le nombre de places disponibles dans les facultés de médecine suisses pour
 les études de médecine humaine et dentaire est limité depuis des années, en
 particulier en raison des exigences inhérentes à la formation clinique.
 Comme il s’agit d’une profession réglementée sur le plan fédéral et
-essentielle pour le fonctionnement du système de santé national, il est
+essentielle pour le fonctionnement du système national de santé, il est
 prioritaire que la formation couvre les besoins propres du pays. Pour cette
 raison, la Conférence universitaire suisse (CUS) avait émis en 1976, puis en
 1998, une directive visant à restreindre l’accès des candidats et candidates
@@ -34,7 +34,7 @@ l’admission des candidats et candidates étrangers aux études de médecine.
 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l’Université de Fribourg, en sa séance du 6 novembre 2012.
+l’Université de Fribourg, en sa séance du 12 novembre 2013.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
@@ -42,7 +42,7 @@ Arrête :
 Art. 1
 Champ d’application et but
 1 La présente ordonnance s’applique aux études de médecine humaine et
-dentaire à l’Université de Fribourg pour l’année académique 2013/14.
+dentaire à l’Université de Fribourg pour l’année académique 2014/15.
 
 1
 
@@ -100,21 +100,21 @@ Université, admission des étrangers aux études de médecine – O
 
 431.63
 
-études de médecine fixé par la Conférence universitaire suisse (CUS).
-Le diplôme de fin d’études peut être déposé ultérieurement ;
+études de médecine fixé par la Conférence universitaire suisse (CUS) ;
+le diplôme de fin d’études peut être déposé ultérieurement ;
 b) les réfugié-e-s mentionnés à l’alinéa 1 let. e doivent avoir déposé une
 demande d’asile en Suisse au plus tard le jour de l’échéance du délai
 d’inscription aux études de médecine fixé par la CUS et avoir obtenu
 l’asile au plus tard le jour du début des cours du semestre d’automne
-2013.
+2014.
 3 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi qu’une éventuelle limitation fondée sur un test
 d’aptitudes.
 Art. 3
 Abrogation
-L’ordonnance du 8 novembre 2011 concernant l’admission des candidats et
-candidates étrangers aux études de médecine à l’Université de Fribourg
-pour l’année académique 2012/13 (RSF 431.63) est abrogée.
+L’ordonnance du 27 novembre 2012 concernant l’admission des candidats
+et candidates étrangers aux études de médecine à l’Université de Fribourg
+pour l’année académique 2013/14 (RSF 431.63) est abrogée.
 Art. 4
 
 Entrée en vigueur
