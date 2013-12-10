@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/175050/fr"
+version: "2013-12-11"
+source: "https://www.lexfind.ch/tolv/175051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -550,10 +550,10 @@ g) s’il fait l’objet d’une procédure en cours de nature civile, à l’ex
 4 Au cas où la chancellerie d’Etat constate qu’une des indications exigées à l’alinéa 3 fait défaut, elle accorde au candidat un bref délai pour pouvoir fournir l’indication manquante. A
 défaut, sa candidature n’est pas prise en considération.
 Art. 54(2) Statut
-Indépendance
+Indépendance et autonomie
 
-1 Le préposé cantonal s'acquitte de ses tâches en toute indépendance et de manière autonome. Il est toutefois rattaché administrativement à la chancellerie d’Etat, aux fins de
-l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de ses tâches légales.
+1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département
+présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(7)
 Récusation
 
 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.
@@ -570,7 +570,7 @@ contrôle instaurés par la loi sur la surveillance de la gestion administrative
 comptes, du 10 juin 2005.
 Secrétariat permanent
 
-3 Il dispose d’un secrétariat permanent rattaché administrativement à la chancellerie d’Etat, doté du personnel nécessaire.
+3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (7)
 Imputation à des tiers
 
 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil
@@ -788,7 +788,9 @@ a. : chap. I (d. : chap. II-VI >> chap. I-V du titre II), 30-31 ( d. : 32-36 >> 
 27.05.2011 27.09.2011
 6. n.t. : rectification selon 7C/1, B 2 05 (29/2)
 04.03.2013 04.03.2013
-7. n. : 53A, 68/6; n.t. : 53, 54/3
+7. n. : 53A, 68/6; n.t. : 53, 54/3;
 20.09.2013 16.11.2013
+n.t. : 54/1, 55/3
+11.12.2013
 8. n. : 4/i
 20.09.2013 01.12.2013
