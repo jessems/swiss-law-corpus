@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protokoll vom 26. Juni 1999 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anhängen)"
 lang: "de"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-de-pdf-a.pdf"
+version: "2013-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20131212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20131212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Vom Bundesrat genehmigt am 7. Juni 2004
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2004
 In Kraft getreten für die Schweiz am 3. Februar 2006
 
-(Stand am 30. Dezember 2011)
+(Stand am 12. Dezember 2013)
 
 Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und
 Harmonisierung der Zollverfahren (geschehen am 18. Mai 19732 in Kyoto und in
@@ -5388,7 +5388,8 @@ mehrere Kopien erstellt werden.
 
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
-Geltungsbereich am 30. Dezember 201110
+Geltungsbereich des revidierten Übereinkommens von Kyoto,
+am 12. Dezember 201310
 Vertragsstaaten
 
 Ratifikation
@@ -5399,52 +5400,58 @@ Ratifikationsvorbehalt (U)
 Inkrafttreten
 
 Ägypten
+Albanien
 Algerien
+Armenien
 Aserbaidschan
 Australien
+Bahrain
+Bangladesch
 Belarus
 Belgien
 Botsuana
 Bulgarien
 China
+Côte d’Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 Estland
 Europäische Union
 Fidschi
 Finnland
 Frankreich
+Gabun
 Griechenland
 Indien
+Iran
 Irland
 Italien
 Japan
+Jemen
 Jordanien
 Kanada
+Kap Verde
 Kasachstan
 Katar
 Kenia
 Korea (Süd-)
-Kroatien
-Kuba
-Lesotho
-Lettland
-Litauen
-Luxemburg
-Madagaskar
-Malaysia
-Mali
-Malta
-Marokko
 
 8. Januar
 2008 B
+4. Juni
+2013 B
 26. Juni
 1999 U
+19. Juli
+2013 B
 3. Februar
 2006 B
 10. Oktober
 2000
+31. Mai
+2012 B
+27. September 2012 B
 10. Januar
 2011 B
 30. April
@@ -5455,10 +5462,14 @@ Marokko
 2004 B
 15. Juni
 2000 U
+27. Juni
+2013 B
 30. April
 2004 U
 30. April
 2004 U
+28. Juni
+2012 B
 28. Juli
 2006 B
 30. April
@@ -5469,17 +5480,24 @@ Marokko
 2004 U
 22. Juli
 2004 B
+15. November 2012 B
 30. April
 2004 U
 3. November 2005 B
+20. Juli
+2011 B
 30. April
 2004 U
 30. April
 2004 U
 26. Juni
 2001 U
+27. Juni
+2013 B
 8. Dezember 2006 B
 9. November 2000 U
+27. Juni
+2013 B
 19. Juni
 2009 B
 13. Juli
@@ -5488,35 +5506,21 @@ Marokko
 2010 B
 19. Februar
 2003 U
-2. November 2005 B
-26. Juni
-2009 B
-15. Juni
-2000 U
-20. September 2001
-27. April
-2004 B
-26. Januar
-2006 B
-29. Juni
-2007 B
-30. Juni
-2008 B
-4. Mai
-2010 B
-11. Mai
-2010 B
-16. Juni
-2000 U
 
 8. April
 2008
+4. September 2013
+3. Februar
+2006
+19. Oktober
+2013
 3. Februar
 2006
 3. Februar
 2006
-3. Februar
-2006
+31. August
+2012
+27. Dezember 2012
 10. April
 2011
 3. Februar
@@ -5526,10 +5530,12 @@ Marokko
 2006
 3. Februar
 2006
+27. September 2013
 3. Februar
 2006
 3. Februar
 2006
+28. September 2012
 28. Oktober
 2006
 3. Februar
@@ -5540,50 +5546,36 @@ Marokko
 2006
 3. Februar
 2006
+15. Februar
+2013
+3. Februar
+2006
+3. Februar
+2006
+20. Oktober
+2011
 3. Februar
 2006
 3. Februar
 2006
 3. Februar
 2006
-3. Februar
-2006
-3. Februar
-2006
+27. September 2013
 8. März
 2007
 3. Februar
 2006
+27. September 2013
 19. September 2009
 13. Oktober
 2009
 25. September 2010
 3. Februar
 2006
-3. Februar
-2006
-26. September 2009
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-29. September 2007
-30. September 2008
-4. August
-2010
-11. August
-2010
-3. Februar
-2006
 
 10
 
-AS 2007 2468, 2011 3551 und 2012 411. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2007 2431, 2011 3551, 2012 411 und 2014 93. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 99
 
@@ -5600,10 +5592,23 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Kroatien
+Kuba
+Lesotho
+Lettland
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Mali
+Malta
+Marokko
 Mauritius
 Mazedonien
 Mongolei
 Montenegro
+Mosambik
 Namibia
 Neuseeland
 Niederlande
@@ -5613,6 +5618,7 @@ Pakistan
 Philippinen*
 Polen
 Portugal
+Ruanda
 Rumänien
 Russland
 Sambia
@@ -5628,17 +5634,29 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
-Tschechische Republik
-Türkei
-Uganda
-Ukraine
-Ungarn
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zypern
+Swasiland
 
+2. November 2005 B
+26. Juni
+2009 B
+15. Juni
+2000 U
+20. September 2001
+27. April
+2004 B
+26. Januar
+2006 B
+29. Juni
+2007 B
+6. September 2013 B
+30. Juni
+2008 B
+4. Mai
+2010 B
+11. Mai
+2010 B
+16. Juni
+2000 U
 24. September 2008 B
 28. Juli
 2009 B
@@ -5646,6 +5664,8 @@ Zypern
 2006 B
 23. Juni
 2008 B
+11. Juli
+2012 B
 3. Februar
 2006 B
 7. Juli
@@ -5664,6 +5684,7 @@ Zypern
 2004
 15. April
 2005 B
+21. November 2011 B
 22. Februar
 2011 B
 4. April
@@ -5692,31 +5713,37 @@ Zypern
 2004 B
 16. August
 2009 B
-17. September 2001
-3. Mai
-2006 B
-27. Juni
-2002 U
-15. Juni
-2011 B
-29. April
-2004 B
-31. Mai
-2010 B
-6. Dezember 2005 B
-30. April
-2004 U
-8. Januar
-2008 B
-25. Oktober
-2004
+31. Oktober
+2012 B
 
+3. Februar
+2006
+26. September 2009
+3. Februar
+2006
+3. Februar
+2006
+3. Februar
+2006
+3. Februar
+2006
+29. September 2007
+6. Dezember 2013
+30. September 2008
+4. August
+2010
+11. August
+2010
+3. Februar
+2006
 24. Dezember 2008
 28. Oktober
 2009
 1. Oktober
 2006
 23. September 2008
+11. Oktober
+2012
 3. Februar
 2006
 3. Februar
@@ -5734,6 +5761,8 @@ Zypern
 2006
 3. Februar
 2006
+21. Februar
+2012
 22. Mai
 2011
 4. Juli
@@ -5761,6 +5790,54 @@ Zypern
 3. Februar
 2006
 16. November 2009
+31. Januar
+2013
+
+100
+
+0.631.21
+
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Tschechische Republik
+Türkei
+Uganda
+Ukraine
+Ungarn
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+17. September 2001
+3. Mai
+2006 B
+27. Juni
+2002 U
+15. Juni
+2011 B
+29. April
+2004 B
+31. Mai
+2010 B
+6. Dezember 2005 B
+30. April
+2004 U
+8. Januar
+2008 B
+25. Oktober
+2004
+
 3. Februar
 2006
 3. August
@@ -5783,9 +5860,15 @@ Zypern
 
 *
 
-100
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
 3003 Bern, bezogen werden.
+
+101
+
+0.631.21
+
+102
+
+Zollordnung im Allgemeinen
