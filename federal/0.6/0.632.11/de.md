@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2011-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20111121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20111121-de-pdf-a.pdf"
+version: "2013-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20131212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20131212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. Juni 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987
 In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 21. November 2011)
+(Stand am 12. Dezember 2013)
 
 Präambel
 Die Vertragsparteien dieses unter den Auspizien des Rates für die Zusammenarbeit
@@ -109,7 +109,8 @@ d)
 «kombinierte Tarif- und Statistiknomenklatur»: eine kombinierte, die Tarifnomenklatur und die Statistiknomenklaturen vereinende Nomenklatur, die
 durch die Vertragspartei zum Zweck der Deklaration von Waren bei der Einfuhr rechtlich vorgeschrieben ist;
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 0.632.11
 
@@ -204,7 +205,8 @@ dieses Artikels für eine teilweise Anwendung des Harmonisierten Systems entsche
 
 4
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 0.632.11
 
@@ -313,7 +315,8 @@ Teil der betreffenden Vorschläge zur erneuten Prüfung an den Ausschuss zurück
 
 6
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 0.632.11
 
@@ -427,7 +430,8 @@ der Generalsekretär sie erhält, sofern nicht ein früheres Datum darin bezeich
 Fassung gemäss Art. 1 des Änderungsprot. vom 24. Juni 1986, in Kraft für die Schweiz
 seit 1. Jan. 1988 (AS 1987 2699).
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 0.632.11
 
@@ -563,7 +567,8 @@ Nationen registriert.
 
 SR 0.120
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 0.632.11
 
@@ -596,9 +601,10 @@ Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden.
 
 0.632.11
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
-Geltungsbereich am 21. November 20118
+Geltungsbereich am 12. Dezember 20138
 Vertragsstaaten
 
 Ratifikation
@@ -617,6 +623,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Belarus
@@ -624,12 +631,14 @@ Belgien
 Benin
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
 Chile
 China
+Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
@@ -640,11 +649,6 @@ Estland
 Europäische Union
 Fidschi
 Finnland
-Frankreich
-Französisch Polynesien
-Neukaledonien
-St. Pierre und Miquelon
-Wallis und Futuna
 
 27. Mai
 1999 B
@@ -663,6 +667,7 @@ Wallis und Futuna
 1. März
 1995 B
 22. September 1987
+13. September 2011 B
 14. Dezember 2001 B
 22. September 1987 B
 21. Oktober
@@ -674,6 +679,8 @@ Wallis und Futuna
 2006 B
 27. April
 2004 B
+14. August
+2012 B
 13. Februar
 1987
 8. November 1988
@@ -684,6 +691,8 @@ Wallis und Futuna
 2005 B
 23. Juni
 1992 B
+3. Juli
+2012 B
 25. Januar
 1990 B
 22. September 1987
@@ -698,15 +707,6 @@ Wallis und Futuna
 22. September 1987
 23. Dezember 1997 B
 22. September 1987
-22. September 1987
-20. April
-1988
-20. April
-1988
-20. April
-1988
-24. Mai
-1989
 
 1. Januar
 1. Januar
@@ -717,6 +717,7 @@ Wallis und Futuna
 7. Juli
 1. März
 1. Januar
+3. Oktober
 1. Januar
 1. Juli
 1. Januar
@@ -735,16 +736,13 @@ Wallis und Futuna
 1. Januar
 1. Januar
 1. Januar
+1. Januar
+1. Januar
 17. Januar
 1. Januar
 1. Januar
 1. Januar
 1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. April
 
 8
 
@@ -757,6 +755,7 @@ Wallis und Futuna
 2000
 1995
 1988
+2011
 2002
 1988
 2000
@@ -764,12 +763,14 @@ Wallis und Futuna
 2008
 2007
 2006
+2014
 1988
 1989
 1992
 1992
 2007
 1993
+2014
 1991
 1988
 1988
@@ -780,15 +781,10 @@ Wallis und Futuna
 1988
 1998
 1988
-1988
-1989
-1988
-1988
-1989
 
-AS 1987 2697, 1989 387, 1990 1606, 2002 4080, 2005 767 und 2012 379.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379 und
+2014 95. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -805,11 +801,17 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Frankreich
+Französisch Polynesien
+Neukaledonien
+St. Pierre und Miquelon
+Wallis und Futuna
 Gabun
 Georgien
 Ghana
 Griechenland
 Guinea
+Guinea-Bissau
 Haiti
 Indien
 Indonesien
@@ -830,6 +832,7 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -840,15 +843,16 @@ Lesotho
 Lettland
 Libanon
 Liberia
-Libyen
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
 
+22. September 1987
+20. April
+1988
+20. April
+1988
+20. April
+1988
+24. Mai
+1989
 7. Juli
 2000
 27. März
@@ -858,6 +862,8 @@ Mali
 15. Juli
 1988
 23. September 1997
+23. Mai
+2013 B
 17. Januar
 2000 B
 23. Juni
@@ -894,6 +900,8 @@ Mali
 2007 B
 21. Oktober
 2002 B
+7. Januar
+2013 B
 27. März
 2007 B
 10. November 1987
@@ -908,21 +916,17 @@ Mali
 1996 B
 26. Juni
 2010
-17. Mai
-1993 B
-20. Juni
-1994 B
-11. Juli
-1988
-22. Dezember 1987
-25. Oktober
-1988 B
-15. Dezember 1987 B
-7. Juli
-2000
-15. Juni
-1994 B
 
+1. Januar
+1988
+1. Januar
+1989
+1. Januar
+1988
+1. Januar
+1988
+1. April
+1989
 1. Januar
 2002
 1. Januar
@@ -933,6 +937,8 @@ Mali
 1990
 1. Januar
 1998
+1. Januar
+2015
 17. Januar
 2000
 1. Januar
@@ -974,6 +980,8 @@ Mali
 21. Oktober
 2002
 1. Januar
+2015
+1. Januar
 2009
 1. Januar
 1988
@@ -991,29 +999,14 @@ Mali
 3. Mai
 1996
 1. Januar
-2011
-1. Januar
-1995
-1. Januar
-1995
-11. Juli
-1988
-1. Januar
-1988
-1. April
-1989
-1. Januar
-1988
-1. Januar
-2002
-1. Januar
-1995
+2012
 
 14
 
 0.632.11
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren
+Harmonisiertes System zur Bezeichnung und Codierung der Waren.
+Internationales Übereink.
 
 Vertragsstaaten
 
@@ -1024,6 +1017,14 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Libyen
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
 Malta
 Marokko
 Mauretanien
@@ -1033,6 +1034,7 @@ Mexiko
 Moldau
 Mongolei
 Montenegro
+Mosambik
 Myanmar
 Namibia
 Nepal
@@ -1053,21 +1055,25 @@ Ruanda
 Rumänien
 Russland
 Sambia
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
-Senegal
-Serbien
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Sudan
-Südafrika
-Swasiland
 
+17. Mai
+1993 B
+20. Juni
+1994 B
+11. Juli
+1988
+22. Dezember 1987
+25. Oktober
+1988 B
+15. Dezember 1987 B
+7. Juli
+2000
+15. Juni
+1994 B
 20. Dezember 1989 B
 27. Februar
 1992
@@ -1083,6 +1089,8 @@ Swasiland
 30. September 1991 B
 23. März
 2007 B
+11. Oktober
+2012 B
 5. Dezember 1994 B
 5. Mai
 2004 B
@@ -1114,108 +1122,97 @@ Swasiland
 18. Juni
 1996
 22. Dezember 1986 U
+2. Juli
+2013 B
 10. März
 1988
 22. September 1987
 22. September 1987
-21. September 1989 B
-9. Januar
-2002 B
-5. November 1986 U
-30. November 2005 B
-7. Juni
-1993 B
-23. November 1992 B
-28. September 1987
-3. Mai
-1988
-10. Dezember 1993 B
-25. November 1987
-26. November 1985 U
 
 1. Januar
-1990
+1. Januar
+11. Juli
+1. Januar
+1. April
+1. Januar
+1. Januar
+1. Januar
+1. Januar
 1. Juli
-1992
 1. Januar
-2003
 1. Januar
-1988
 31. März
-1995
 14. Februar
-1992
 1. Januar
-2006
 1. Januar
-1993
 23. März
-2007
 1. Januar
-1995
 1. Januar
-2006
+1. Januar
 28. Juli
-2006
 1. Januar
-1988
 1. Januar
-1988
 1. Juli
-1991
 15. März
-1988
 1. Januar
-1988
 1. Januar
-1988
 1. Juli
-1988
 1. Januar
-2000
 1. Januar
-2009
 1. Januar
-2000
 28. Juni
-2001
 1. Januar
-1996
 1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+
+1995
+1995
 1988
-1. Januar
-1993
-1. Januar
-1997
-1. Januar
-1997
-1. Januar
 1988
-1. Januar
-1990
-1. Januar
-1988
-1. Januar
-1988
-1. Januar
-1991
-1. Juli
-2002
-1. Januar
-1988
-1. Januar
-2006
-7. Juni
-1993
-23. November 1992
-1. Januar
-1988
-1. Januar
 1989
-10. Dezember 1993
-1. Januar
 1988
-1. Januar
+2002
+1995
+1990
+1992
+2003
+1988
+1995
+1992
+2006
+1993
+2007
+2014
+1995
+2006
+2006
+1988
+1988
+1991
+1988
+1988
+1988
+1988
+2000
+2009
+2000
+2001
+1996
+1988
+1993
+1997
+1997
+1988
+2015
+1990
+1988
 1988
 15
 
@@ -1232,6 +1229,17 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Senegal
+Serbien
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Sudan
+Südafrika
+Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -1256,6 +1264,20 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+21. September 1989 B
+9. Januar
+2002 B
+5. November 1986 U
+30. November 2005 B
+7. Juni
+1993 B
+23. November 1992 B
+28. September 1987
+3. Mai
+1988
+10. Dezember 1993 B
+25. November 1987
+26. November 1985 U
 12. November 2007 B
 6. Juli
 2005 B
@@ -1293,6 +1315,26 @@ Zypern
 21. März
 1994 B
 
+1. Januar
+1991
+1. Juli
+2002
+1. Januar
+1988
+1. Januar
+2006
+7. Juni
+1993
+23. November 1992
+1. Januar
+1988
+1. Januar
+1989
+10. Dezember 1993
+1. Januar
+1988
+1. Januar
+1988
 1. Januar
 2009
 1. Januar
