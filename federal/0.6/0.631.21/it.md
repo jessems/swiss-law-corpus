@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-it-pdf-a.pdf"
+version: "2013-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20131212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20131212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dal Consiglio federale il 7 giugno 2004
 Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 30 dicembre 2011)
+(Stato 12 dicembre 2013)
 
 Le Parti contraenti della Convenzione internazionale per la semplificazione e
 l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19732 ed
@@ -71,7 +71,7 @@ RS 0.631.20
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 –
 
@@ -110,7 +110,7 @@ presente protocollo, accettare uno o più allegati specifici o capitoli degli al
 La Svizzera non ha ratificato gli all. specifici.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -145,7 +145,7 @@ RS 0.120
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Appendice I
 
@@ -203,7 +203,7 @@ attuazione di norme internazionali pertinenti,
 messa a disposizione delle parti interessate di procedure di revisione amministrativa e giudiziaria facilmente accessibili,
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -241,7 +241,7 @@ facilitazioni;
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 (ij) per «Consiglio»: l’organizzazione istituita dalla Convenzione che crea un
 Consiglio di cooperazione doganale5, conclusa a Bruxelles il 15 dicembre
@@ -278,7 +278,7 @@ comprendono:
 RS 0.631.121.2
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -321,7 +321,7 @@ pratiche raccomandate negli allegati specifici o nei loro capitoli conformemente
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 (c) prende in considerazione l’attuazione delle disposizioni della presente Convenzione conformemente all’articolo 13, paragrafo 4;
 (d) rivede e aggiorna gli orientamenti;
@@ -362,7 +362,7 @@ hanno accettato tale allegato specifico o capitolo hanno la facoltà di votare.
 8
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -397,7 +397,7 @@ membri dell’unione non hanno la facoltà di esercitare individualmente i sudde
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Art. 9
 1. La Parte contraente che ratifica la presente Convenzione o vi aderisce è vincolata
@@ -433,7 +433,7 @@ o più capitoli di un allegato specifico è vincolata da tutte le norme che vi f
 10
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -475,7 +475,7 @@ disposizioni per le quali la proroga è stata concessa.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Risoluzione delle controversie
 Art. 14
@@ -513,7 +513,7 @@ presente articolo.
 12
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -553,7 +553,7 @@ o nuove pratiche raccomandate, salvo se essa formula una riserva secondo la proc
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Durata dell’adesione
 Art. 17
@@ -587,7 +587,7 @@ sia entrata in vigore per tale Parte contraente.
 14
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -624,7 +624,7 @@ di gestione o al Consiglio.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Registrazione e testi autentici
 Art. 20
@@ -646,7 +646,7 @@ RS 0.120
 0.631.21
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 Appendice II
 
@@ -703,7 +703,7 @@ C. Esame del ricorso
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Capitolo 1
 Principi generali
@@ -756,11 +756,10 @@ perché le merci possano essere immesse in consumo, esportate o vincolate ad un 
 
 18
 
-Numerazione dell’espressione secondo l'ordine alfabetico del testo originale inglese e
-francese.
+Numerazione dell’espr. secondo l’ordine alfabetico del testo originale inglese e francese.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -845,7 +844,7 @@ dell’applicazione di tale regime;
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 E20./F14.
 
@@ -907,7 +906,7 @@ per un regime o una pratica doganale fuori dell’orario di lavoro fissato o in 
 20
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -949,7 +948,7 @@ vengano menzionati nella dichiarazione della partita di merci da cui provengono.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Dichiarazione di merci
 (a) Formulario e contenuto della dichiarazione di merci
@@ -985,7 +984,7 @@ Se all’atto della presentazione della dichiarazione di merci taluni documenti 
 22
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1024,7 +1023,7 @@ controllare la dichiarazione o ad esaminare le merci.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 3.28. Norma transitoria
 Qualora riceva la suddetta richiesta dopo che il controllo della dichiarazione di
@@ -1075,7 +1074,7 @@ documenti della persona autorizzata da convalidare successivamente con una
 dichiarazione di merci supplementare.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1116,7 +1115,7 @@ tal fine.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Svincolo delle merci
 3.40. Norma
@@ -1169,7 +1168,7 @@ quando, su sua richiesta, tali merci sono abbandonate all’Erario o distrutte o
 rese prive di valore commerciale sotto controllo doganale, secondo la decisione della dogana. I relativi costi sono a carico della persona interessata;
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1217,7 +1216,7 @@ le tasse.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 4.7. Norma
 La legislazione nazionale specifica la o le persone responsabili del pagamento dei
@@ -1258,7 +1257,7 @@ essa specifica le condizioni alle quali tale agevolazione è consentita.
 28
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1305,7 +1304,7 @@ effettua quanto prima possibile dopo la verifica delle domande.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 4.22. Norma
 Qualora la dogana constati che l’addebito eccessivo è stato causato da un errore
@@ -1344,7 +1343,7 @@ potenzialmente addebitabile.
 30
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1383,7 +1382,7 @@ La dogana utilizza per quanto possibile la tecnologia dell’informazione e il c
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 6.10. Norma
 La dogana valuta i sistemi commerciali degli operatori ove tali sistemi incidano sulle
@@ -1430,7 +1429,7 @@ responsabilità dei terzi nei confronti della dogana in materia di dazi, tasse e
 32
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1471,7 +1470,7 @@ tale persona riguardo alla normativa doganale.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 9.5. Norma
 La dogana fornisce non solo le informazioni specificamente richieste, ma anche ogni
@@ -1512,7 +1511,7 @@ o meno alla presentazione di un ricorso.
 34
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1552,7 +1551,7 @@ propone essa stessa ricorso avverso la decisione.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Appendice III8
 
@@ -1635,10 +1634,10 @@ Controllo delle prove documentarie dell’origine
 
 36
 
-In vigore per la Svizzera dall'8 dic. 2008 (RU 2009 1195).
+In vigore per la Svizzera dall’8 dic. 2008 (RU 2009 1195).
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1698,7 +1697,7 @@ particolare delle esigenze del commercio.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Questa norma non si applica alle merci trasportate per via marittima o aerea che
 entrano nel territorio doganale senza fare scalo in un porto o in un aeroporto del
@@ -1758,7 +1757,7 @@ internazionali in materia di trasporti.
 38
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 1.10
 
@@ -1825,7 +1824,7 @@ trasporto nel luogo di scarico.
 0.631.21
 1.18
 
-Dogane
+Ordinamento generale delle dogane
 
 Pratica raccomandata
 
@@ -1893,7 +1892,7 @@ pericoli, che possono alterare altre merci o che richiedono impianti particolari
 40
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -1955,7 +1954,7 @@ quest’ultima deve prorogare il termine fissato inizialmente.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Merci deteriorate o danneggiate
 2.11
@@ -1984,7 +1983,7 @@ non sono ritirate dal deposito temporaneo entro il termine prescritto.
 42
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2044,7 +2043,7 @@ facilitare la loro reimportazione allo stato originario;
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 F3./E1.
 
@@ -2107,7 +2106,7 @@ valore non sia aumentato rispetto al valore che avevano al momento dell’esport
 44
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 2.6
 
@@ -2173,7 +2172,7 @@ Le merci esportate con riserva di reintroduzione devono beneficiare della sospen
 0.631.21
 2.14
 
-Dogane
+Ordinamento generale delle dogane
 
 Norma
 
@@ -2228,7 +2227,7 @@ tasse all’importazione è accordata.
 46
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 3.3
 
@@ -2305,7 +2304,7 @@ base del prezzo al dettaglio;
 
 48
 
-Dogane
+Ordinamento generale delle dogane
 
 f)
 
@@ -2341,7 +2340,7 @@ non consumati siano riesportati o trattati sotto il controllo doganale in modo
 tale da privarli di qualsiasi valore commerciale.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2385,7 +2384,7 @@ estero.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Allegato specifico D
 
@@ -2441,7 +2440,7 @@ divieti diversi da quelli:
 50
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2517,7 +2516,7 @@ loro presentazione o qualità commerciale o a prepararle per il trasporto,
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 come la suddivisione o il raggruppamento di pacchi, l’assortimento e la classificazione delle merci e il cambiamento d’imballaggio.
 Durata della giacenza
@@ -2569,7 +2568,7 @@ ed espletate le formalità previste in tal caso.
 52
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2633,10 +2632,9 @@ veterinario o fitosanitario, oppure
 53
 
 0.631.21
-
 –
 
-Dogane
+Ordinamento generale delle dogane
 
 relativi alla protezione dei brevetti, dei marchi di fabbrica, dei diritti d’autore
 o di riproduzione,
@@ -2694,7 +2692,7 @@ operazioni.
 54
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2760,7 +2758,7 @@ di dazi e tasse all’importazione o di dazi e tasse interni applicabili alle me
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 se in consumo dopo essere state sottoposte a diversi trattamenti o operazioni di
 perfezionamento all’interno della zona franca.
@@ -2777,7 +2775,7 @@ espletate le formalità previste in tal caso.
 56
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -2848,7 +2846,7 @@ applicabili, dalle disposizioni dell’allegato generale.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Campo d’applicazione
 1.2
@@ -2911,18 +2909,18 @@ sul documento.
 b) Sigilli e identificazione degli invii
 1.8
 
-58
-
 Norma
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
-
-0.631.21
 
 La dogana dell’ufficio di partenza adotta tutte le misure necessarie per permettere
 all’ufficio di destinazione d’identificare l’invio e di rilevare, all’occorrenza, qualsiasi manipolazione non autorizzata.
+58
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 1.9
+
+0.631.21
 
 Pratica raccomandata
 
@@ -2994,11 +2992,6 @@ apposizione dei sigilli doganali ad ogni pacco;
 
 descrizione esatta delle merci con riferimento a campioni di merce, planimetrie, disegni, fotografie o a altri mezzi simili che sono allegati al documento
 di transito;
-59
-
-0.631.21
-
-Dogane
 
 –
 
@@ -3007,6 +3000,12 @@ definizione di un itinerario e di termini rigidi; oppure
 –
 
 trasporto sotto scorta doganale.
+
+59
+
+0.631.21
+
+Ordinamento generale delle dogane
 
 La decisione di rinunciare a sigillare l’unità di trasporto compete esclusivamente alla
 dogana.
@@ -3073,21 +3072,20 @@ Norma
 
 Il cambiamento di ufficio di destinazione è accettato senza notifica preliminare,
 purché la dogana non abbia specificato che è necessario un accordo preliminare.
-
-60
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
-
 1.20
-
-0.631.21
 
 Norma
 
 Le merci possono essere trasferite da un mezzo di trasporto all’altro senza autorizzazione della dogana, a condizione che i sigilli doganali eventualmente presenti non
 siano né rotti né manipolati.
+60
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
 1.21
+
+0.631.21
 
 Pratica raccomandata
 
@@ -3136,7 +3134,7 @@ bilaterali o multilaterali diretti a istituire un regime di transito doganale in
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Appendice
 
@@ -3185,7 +3183,7 @@ c) il materiale utilizzato deve essere scelto in conformità del sistema di
 suggellamento impiegato.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 4.
 
@@ -3209,7 +3207,7 @@ numeri riportati sul documento di transito.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Allegato specifico F
 
@@ -3262,7 +3260,7 @@ necessaria un’autorizzazione e designa le autorità abilitate a rilasciare det
 64
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 2.5
 
@@ -3327,10 +3325,9 @@ temporanea delle merci per perfezionamento passivo.
 65
 
 0.631.21
-
 2.13
 
-Dogane
+Ordinamento generale delle dogane
 
 Norma
 
@@ -3387,20 +3384,20 @@ per «merci equivalenti», le merci nazionali o importate identiche nella
 loro specie, qualità e caratteristiche tecniche a quelle poste in regime di
 drawback che sostituiscono;
 
+F3./E2.
+
+per «regime del drawback», il regime doganale che, all’esportazione di
+
 66
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
-
-F3./E2.
+Prot. di emendamento
 
 0.631.21
 
-per «regime del drawback», il regime doganale che, all’esportazione di
 merci, permette di ottenere il rimborso (totale o parziale) dei dazi e
 delle tasse all’importazione riscossi sulle merci esportate, sui prodotti in
 esse contenuti, o su quelle consumate durante la loro produzione.
-
 Principio
 3.1
 
@@ -3444,13 +3441,6 @@ Pratica raccomandata
 Se le domande di drawback non sono più accettate alla scadenza di un termine
 prefissato, questo deve poter essere prorogato per motivi, segnatamente di ordine
 commerciale, ritenuti validi dalla dogana.
-
-67
-
-0.631.21
-
-Dogane
-
 Pagamento del drawback
 3.7
 
@@ -3458,7 +3448,13 @@ Norma
 
 Il drawback è pagato il più presto possibile previa verifica degli elementi della
 richiesta.
+
+67
+
+0.631.21
 3.8
+
+Ordinamento generale delle dogane
 
 Pratica raccomandata
 
@@ -3480,7 +3476,7 @@ Su richiesta, la dogana deve versare periodicamente il drawback per le merci esp
 68
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -3543,7 +3539,7 @@ loro conservazione durante il loro soggiorno nel territorio doganale.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Formalità necessarie per l’ammissione temporanea
 1.7
@@ -3610,7 +3606,7 @@ sequestro.
 70
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -3679,7 +3675,7 @@ RS 0.631.24
 0.631.21
 1)
 
-Dogane
+Ordinamento generale delle dogane
 
 «Merci destinate a essere presentate o utilizzate in occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga», allegato B.1;
 
@@ -3728,7 +3724,7 @@ in sospensione parziale dei dazi e tasse all’importazione.
 72
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -3786,7 +3782,7 @@ normale («residente che lascia il proprio Paese») o che vi ritorna
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Principi
 1.1
@@ -3849,7 +3845,7 @@ delle merci trasportate.
 74
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 1.9
 
@@ -3920,7 +3916,7 @@ possibile, come mezzo di pagamento dei servizi resi dalla dogana anche per il pa
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Entrata
 1.16
@@ -3997,7 +3993,7 @@ apparecchi fotografici e cineprese con una quantità ragionevole di pellicole,
 cassette e accessori;
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -4094,7 +4090,7 @@ il suo arrivo.
 0.631.21
 1.26
 
-Dogane
+Ordinamento generale delle dogane
 
 Pratica raccomandata
 
@@ -4157,7 +4153,7 @@ I viaggiatori sono autorizzati ad esportare merci a fini commerciali, purché si
 78
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 1.35
 
@@ -4223,7 +4219,7 @@ postale;
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 F4./E5.
 
@@ -4289,7 +4285,7 @@ salvo se:
 80
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -4371,7 +4367,7 @@ delle tasse applicabili alle merci contenute negli invii postali.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Capitolo 5
 Invii di soccorso
@@ -4431,7 +4427,7 @@ tributi normalmente dovuti in tale contesto; e
 la verifica delle merci o il prelevamento di campioni, o le due cose alla volta, unicamente in circostanze eccezionali.
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 5.4
 
@@ -4461,7 +4457,7 @@ all’importazione.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Allegato specifico K
 
@@ -4537,7 +4533,7 @@ i prodotti della pesca marittima e gli altri prodotti estratti dal mare da navi 
 tale Paese;
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -4615,7 +4611,7 @@ semplici operazioni di montaggio;
 0.631.21
 d)
 
-Dogane
+Ordinamento generale delle dogane
 
 miscugli di merci di origine diversa, purché le caratteristiche del prodotto
 ottenuto non siano essenzialmente differenti dalle caratteristiche delle merci
@@ -4675,7 +4671,7 @@ doganali).
 86
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -4735,7 +4731,7 @@ Capitolo e, se sono applicabili, dalle disposizioni dell’allegato generale.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Caso di esigibilità di prove documentarie dell’origine
 2.2
@@ -4803,7 +4799,7 @@ Pratica raccomandata
 Quando le Parti contraenti riprendono in esame i moduli attualmente in uso o elaborano nuovi modelli di certificato d’origine, possono utilizzare il modello di formula88
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -4868,7 +4864,7 @@ dei viaggiatori, purché si tratti di importazioni di carattere non commerciale
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 e il valore globale dell’importazione non sia superiore a un importo di almeno 500 dollari USA;
 b)
@@ -4927,7 +4923,7 @@ generale.
 90
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -5001,7 +4997,7 @@ inchieste sia ad altre unità amministrative sia a un organo abilitato a quest�
 0.631.21
 3.7
 
-Dogane
+Ordinamento generale delle dogane
 
 Norma
 
@@ -5058,7 +5054,7 @@ ambito alle altre Parti contraenti che hanno accettato il presente Capitolo.
 0.631.21
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 Appendice I
 1. Exporter (name, address, country
@@ -5117,7 +5113,7 @@ Autres renseignements
 Weitere Angaben
 Altre indicazioni
 
-Dogane
+Ordinamento generale delle dogane
 
 It is hereby certified that the abovementioned goods originate in:
 Il est certifié par la présente que les
@@ -5159,7 +5155,7 @@ Firma autorizzata
 ……………………………………………
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -5214,7 +5210,7 @@ Paese di destinazione.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
 Riquadro n. 4:
 
@@ -5266,7 +5262,7 @@ anche una dichiarazione firmata dall’esportatore (oppure del fornitore o del f
 96
 
 Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
+Prot. di emendamento
 
 0.631.21
 
@@ -5302,9 +5298,10 @@ essere rilasciate, oltre al certificato, una o più copie di esso.
 
 0.631.21
 
-Dogane
+Ordinamento generale delle dogane
 
-Campo d’applicazione del Protocollo il 30 dicembre 201110
+Campo d’applicazione della Convenzione di Kyoto riveduta,
+il 12 dicembre 201310
 Stati partecipanti
 
 Ratifica
@@ -5312,23 +5309,30 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Albania
 Algeria
 Arabia Saudita
+Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
+Bangladesh
 Belarus
 Belgio
 Botswana
 Bulgaria
 Canada
+Capo Verde
 Ceca, Repubblica
 Cina
 Cipro
 Corea (Sud)
+Costa d’Avorio
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
 Estonia
@@ -5336,11 +5340,188 @@ Figi
 Filippine*
 Finlandia
 Francia
+Gabon
 Germania
 Giappone
 Giordania
 Grecia
 India
+
+4 giugno
+26 giugno
+4 maggio
+19 luglio
+10 ottobre
+30 aprile
+3 febbraio
+31 maggio
+27 settembre
+10 gennaio
+30 aprile
+26 giugno
+17 marzo
+9 novembre
+27 giugno
+17 settembre
+15 giugno
+25 ottobre
+19 febbraio
+27 giugno
+2 novembre
+26 giugno
+30 aprile
+28 giugno
+8 gennaio
+31 maggio
+28 luglio
+26 gennaio
+25 giugno
+30 aprile
+22 luglio
+15 novembre
+30 aprile
+26 giugno
+8 dicembre
+30 aprile
+3 novembre
+
+10
+
+98
+
+Entrata in vigore
+
+2013 A
+1999 Fi
+2011 A
+2013 A
+2000
+2004 Fi
+2006 A
+2012 A
+2012 A
+2011 A
+2004 Fi
+2006 A
+2004 A
+2000 Fi
+2013 A
+2001
+2000 Fi
+2004
+2003 Fi
+2013 A
+2005 A
+2009 A
+2004 Fi
+2012 A
+2008 A
+2010 A
+2006 A
+2010 A
+2010 A
+2004 Fi
+2004 A
+2012 A
+2004 Fi
+2001 Fi
+2006 A
+2004 Fi
+2005 A
+
+4 settembre
+3 febbraio
+4 agosto
+19 ottobre
+3 febbraio
+3 febbraio
+3 febbraio
+31 agosto
+27 dicembre
+10 aprile
+3 febbraio
+26 settembre
+3 febbraio
+3 febbraio
+27 settembre
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+27 settembre
+3 febbraio
+26 settembre
+3 febbraio
+28 settembre
+8 aprile
+31 agosto
+28 ottobre
+26 aprile
+25 settembre
+3 febbraio
+3 febbraio
+15 febbraio
+3 febbraio
+3 febbraio
+8 marzo
+3 febbraio
+3 febbraio
+
+RU 2007 2431, 2011 3551, 2012 411 e 2014 93.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+2013
+2006
+2011
+2013
+2006
+2006
+2006
+2012
+2012
+2011
+2006
+2006
+2006
+2006
+2013
+2006
+2006
+2006
+2006
+2013
+2006
+2009
+2006
+2012
+2008
+2010
+2006
+2010
+2010
+2006
+2006
+2013
+2006
+2006
+2007
+2006
+2006
+
+0.631.21
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firma senza riserva
+di ratifica (Fi)
+
+Iran
 Irlanda
 Italia
 Kazakistan
@@ -5350,186 +5531,8 @@ Lettonia
 Lituania
 Lussemburgo
 Macedonia
-
-26 giugno
-4 maggio
-10 ottobre
-30 aprile
-3 febbraio
-10 gennaio
-30 aprile
-26 giugno
-17 marzo
-9 novembre
-17 settembre
-15 giugno
-25 ottobre
-19 febbraio
-2 novembre
-26 giugno
-30 aprile
-8 gennaio
-31 maggio
-28 luglio
-26 gennaio
-25 giugno
-30 aprile
-22 luglio
-30 aprile
-26 giugno
-8 dicembre
-30 aprile
-3 novembre
-30 aprile
-30 aprile
-19 giugno
-25 giugno
-15 giugno
-20 settembre
-27 aprile
-26 gennaio
-28 luglio
-
-10
-
-98
-
-Entrata in vigore
-
-1999 Fi
-2011 A
-2000
-2004 Fi
-2006 A
-2011 A
-2004 Fi
-2006 A
-2004 A
-2000 Fi
-2001
-2000 Fi
-2004
-2003 Fi
-2005 A
-2009 A
-2004 Fi
-2008 A
-2010 A
-2006 A
-2010 A
-2010 A
-2004 Fi
-2004 A
-2004 Fi
-2001 Fi
-2006 A
-2004 Fi
-2005 A
-2004 Fi
-2004 Fi
-2009 A
-2010 A
-2000 Fi
-2001
-2004 A
-2006 A
-2009 A
-
-3 febbraio
-4 agosto
-3 febbraio
-3 febbraio
-3 febbraio
-10 aprile
-3 febbraio
-26 settembre
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-26 settembre
-3 febbraio
-8 aprile
-31 agosto
-28 ottobre
-26 aprile
-25 settembre
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-8 marzo
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-19 settembre
-25 settembre
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-28 ottobre
-
-Completa quelli in RU 2007 2468, 2011 3551 e 2012 411
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-2006
-2011
-2006
-2006
-2006
-2011
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2009
-2006
-2008
-2010
-2006
-2010
-2010
-2006
-2006
-2006
-2006
-2007
-2006
-2006
-2006
-2006
-2009
-2010
-2006
-2006
-2006
-2006
-2009
-
-0.631.21
-
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento della Conv. del 1973
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Firma senza riserva
-di ratifica (Fi)
-
 Madagascar
+Malawi
 Malaysia
 Mali
 Malta
@@ -5537,6 +5540,7 @@ Marocco
 Maurizio
 Mongolia
 Montenegro
+Mozambico
 Namibia
 Norvegia
 Nuova Zelanda
@@ -5547,6 +5551,7 @@ Portogallo
 Qatar
 Regno Unito
 Romania
+Ruanda
 Russia
 Senegal
 Serbia
@@ -5559,16 +5564,19 @@ Sudafrica
 Sudan
 Svezia
 Svizzera
-Turchia
-Ucraina
-Uganda
-Ungheria
-Unione europea
-Vietnam
-Zambia
-Zimbabwe
 
+20 luglio
+30 aprile
+30 aprile
+19 giugno
+25 giugno
+15 giugno
+20 settembre
+27 aprile
+26 gennaio
+28 luglio
 29 giugno
+6 settembre
 30 giugno
 4 maggio
 11 maggio
@@ -5576,6 +5584,7 @@ Zimbabwe
 24 settembre
 1° luglio
 23 giugno
+11 luglio
 3 febbraio
 9 gennaio
 7 luglio
@@ -5586,6 +5595,7 @@ Zimbabwe
 13 luglio
 30 aprile
 22 febbraio
+21 novembre
 4 aprile
 21 marzo
 18 settembre
@@ -5598,20 +5608,21 @@ Zimbabwe
 16 agosto
 30 aprile
 26 giugno
-3 maggio
-15 giugno
-27 giugno
-29 aprile
-30 aprile
-8 gennaio
-1° luglio
-10 febbraio
-
-*
 
 Entrata in vigore
 
+2011 A
+2004 Fi
+2004 Fi
+2009 A
+2010 A
+2000 Fi
+2001
+2004 A
+2006 A
+2009 A
 2007 A
+2013 A
 2008 A
 2010 A
 2010 A
@@ -5619,6 +5630,7 @@ Entrata in vigore
 2008 A
 2006 A
 2008 A
+2012 A
 2006 A
 2007 A
 2000 A
@@ -5628,6 +5640,7 @@ Entrata in vigore
 2005 A
 2009 A
 2004 Fi
+2011 A
 2011 A
 2011 A
 2006 A
@@ -5641,16 +5654,19 @@ Entrata in vigore
 2009 A
 2004 Fi
 2004
-2006 A
-2011 A
-2002 Fi
-2004 A
-2004 A
-2008 A
-2006
-2003
 
+20 ottobre
+3 febbraio
+3 febbraio
+19 settembre
+25 settembre
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+28 ottobre
 29 settembre
+6 dicembre
 30 settembre
 4 agosto
 11 agosto
@@ -5658,6 +5674,7 @@ Entrata in vigore
 24 dicembre
 1° ottobre
 23 settembre
+11 ottobre
 3 febbraio
 9 aprile
 3 febbraio
@@ -5668,6 +5685,7 @@ Entrata in vigore
 13 ottobre
 3 febbraio
 22 maggio
+21 febbraio
 4 luglio
 21 giugno
 18 dicembre
@@ -5680,63 +5698,138 @@ Entrata in vigore
 16 novembre
 3 febbraio
 3 febbraio
+
+2011
+2006
+2006
+2009
+2010
+2006
+2006
+2006
+2006
+2009
+2007
+2013
+2008
+2010
+2010
+2006
+2008
+2006
+2008
+2012
+2006
+2007
+2006
+2006
+2006
+2006
+2006
+2009
+2006
+2011
+2012
+2011
+2006
+2007
+2006
+2006
+2006
+2009
+2006
+2006
+2009
+2006
+2006
+99
+
+0.631.21
+
+Ordinamento generale delle dogane
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firma senza riserva
+di ratifica (Fi)
+
+Swaziland
+Turchia
+Ucraina
+Uganda
+Ungheria
+Unione europea
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+31 ottobre
+3 maggio
+15 giugno
+27 giugno
+29 aprile
+30 aprile
+8 gennaio
+27 giugno
+1° luglio
+10 febbraio
+
+*
+
+100
+
+Entrata in vigore
+
+2012 A
+2006 A
+2011 A
+2002 Fi
+2004 A
+2004 A
+2008 A
+2013 A
+2006
+2003
+
+31 gennaio
 3 agosto
 15 settembre
 3 febbraio
 3 febbraio
 3 febbraio
 8 aprile
+27 settembre
 1° ottobre
 3 febbraio
-
-2007
-2008
-2010
-2010
-2006
-2008
-2006
-2008
-2006
-2007
-2006
-2006
-2006
-2006
-2006
-2009
-2006
-2011
-2011
-2006
-2007
-2006
-2006
-2006
-2009
-2006
-2006
-2009
-2006
-2006
-2006
-2011
-2006
-2006
-2006
-2008
-2006
-2006
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-99
+2013
+2006
+2011
+2006
+2006
+2006
+2008
+2013
+2006
+2006
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
 
 0.631.21
 
-100
+101
 
-Dogane
+0.631.21
+
+102
+
+Ordinamento generale delle dogane

@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-fr-pdf-a.pdf"
+version: "2013-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20131212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20131212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par le Conseil fédéral le 7 juin 2004
 Instrument de ratification déposé par la Suisse le 26 juin 2004
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 30
+(Etat le 12
 
-décembre 2011)
+décembre 2013)
 
 Les Parties contractantes à la Convention internationale pour la simplification et
 l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée
@@ -120,7 +120,7 @@ déposé un instrument de ratification ou d’adhésion.
 
 Les Annexes spécifiques ne sont pas ratifiées par la Suisse.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -166,7 +166,7 @@ l’appendice I du présent Protocole.
 
 4
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 Appendice I
@@ -280,7 +280,7 @@ h)
 
 «Comité technique permanent»: le Comité technique permanent du Conseil;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -367,7 +367,7 @@ i) les amendements à apporter au Corps de la présente Convention,
 ii) les amendements à apporter à l’Annexe générale, aux Annexes spécifiques et aux Chapitres de celles-ci, l’adjonction de nouveaux Chapitres à
 l’Annexe générale, et
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -481,7 +481,7 @@ Convention. Elle informe alors le dépositaire de sa compétence en relation
 avec les matières couvertes par la présente Convention. Elle informe également le dépositaire de toute modification substantielle apportée à l’étendue
 de sa compétence.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 b)
 
@@ -563,7 +563,7 @@ de ces pratiques recommandées.
 Lorsque la période prévue au par. 1 ou 2 du présent article pourrait, dans la
 pratique, se révéler insuffisante pour une Partie contractante souhaitant mettre en oeuvre les dispositions de l’Annexe générale, cette Partie contractante
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -658,7 +658,7 @@ invitée, par le Secrétaire général du Conseil, à prendre part aux délibér
 Comité de gestion. Le texte de tout amendement et de toute nouvelle pratique recommandée ainsi arrêté est communiqué par le Secrétaire général du Conseil aux
 14
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -755,7 +755,7 @@ Annexe spécifique ou Chapitre de celle-ci entre en vigueur conformément à l�
 présente Convention,
 – le retrait de l’acceptation des Annexes/Chapitres par les Parties contractantes,
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 –
 –
@@ -846,7 +846,7 @@ C. Examen du recours
 
 18
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -975,7 +975,7 @@ effectuées par les intéressés et par la douane pour satisfaire à la législa
 
 20
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1084,7 +1084,7 @@ déclarant.
 
 22
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 b)
 
@@ -1183,7 +1183,7 @@ douane.
 
 24
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1281,7 +1281,7 @@ prend les dispositions utiles pour une intervention coordonnée, et si possible 
 
 26
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 b)
 
@@ -1388,7 +1388,7 @@ applicables à ces déchets et débris s’ils étaient importés ou exportés d
 
 28
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1472,7 +1472,7 @@ Le délai accordé pour le paiement différé des droits et taxes est d’au moi
 jours.
 30
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1557,7 +1557,7 @@ nécessité la mise en place de la garantie ont été dûment remplies.
 
 32
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1642,7 +1642,7 @@ propre compte ne font pas l’objet d’un traitement moins favorable, et ne son
 
 34
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1713,7 +1713,7 @@ La législation nationale prévoit un droit de recours en matière douanière.
 
 36
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -1771,7 +1771,7 @@ jugement des autorités indépendantes ou judiciaires dès que possible, sauf lo
 
 0.631.21
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 Appendice III7
 
@@ -1912,7 +1912,7 @@ elle, uniquement lorsqu’elle l’estime nécessaire pour les besoins du contr�
 
 40
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2028,7 +2028,7 @@ emplacements autorisés à cet effet.
 
 42
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2157,7 +2157,7 @@ jugées valables par la douane, faire l’objet des opérations usuelles destin�
 
 44
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2255,7 +2255,7 @@ la douane en vue de faciliter leur réimportation en l’état;
 
 46
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2382,7 +2382,7 @@ Pratique recommandée
 Les marchandises exportées avec réserve de retour devraient bénéficier de la suspension des droits et taxes à l’exportation éventuellement applicables.
 48
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 2.14
 
@@ -2506,7 +2506,7 @@ cadeaux personnels, à l’exclusion de l’alcool, des boissons alcoolisées et
 tabacs, dont la valeur ne dépasse pas une valeur totale fixée par la législation
 nationale sur la base des prix de détail;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2588,10 +2588,9 @@ en pays étranger.
 
 52
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
-
 Annexe spécifique D
 
 Entrepôts de douane et zones franches
@@ -2720,7 +2719,7 @@ présentation ou leur qualité marchande ou les conditionner pour le transport,
 telles que la division ou la réunion de colis, l’assortiment et le classement
 des marchandises, le changement d’emballage.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2833,7 +2832,7 @@ des prohibitions ou restrictions autres que celles:
 
 56
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -2952,7 +2951,7 @@ sur les documents accompagnant lesdites marchandises.
 
 58
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -3054,7 +3053,7 @@ Le transit douanier est régi par les dispositions du présent Chapitre et, dans
 
 60
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -3218,7 +3217,7 @@ la fixation d’un itinéraire et de délais stricts; ou
 
 le transport sous escorte douanière.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -3357,7 +3356,7 @@ de transit douanier international, tenir compte des normes et pratiques recomman
 
 64
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 Appendice
@@ -3424,9 +3423,9 @@ reportés sur le document de transit.
 
 66
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
-
 0.631.21
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 Annexe spécifique F
 
@@ -3543,7 +3542,7 @@ temporaire des marchandises pour perfectionnement passif.
 
 68
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 2.13
 
@@ -3659,7 +3658,7 @@ déterminé, ce délai devrait pouvoir être prorogé pour des raisons, d’ordr
 
 70
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -3754,7 +3753,7 @@ pour assurer leur conservation pendant leur séjour dans le territoire douanier.
 
 72
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -3884,7 +3883,7 @@ devrait être accordée aux marchandises reprises dans les annexes suivantes de 
 
 74
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4001,7 +4000,7 @@ le territoire de son pays («résident de retour dans son pays»).
 
 76
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4136,7 +4135,7 @@ douane, de même que pour le paiement des droits et taxes.
 
 78
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4304,7 +4303,7 @@ est normalement équipé est admis en franchise des droits et taxes à l’impor
 
 80
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 1.25
 
@@ -4432,7 +4431,7 @@ F1./E1.
 envois postaux et décrites dans les Actes de l’Union postale universelle
 actuellement en vigueur;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4581,7 +4580,7 @@ Dans ces cas, une déclaration de marchandises distincte est exigée.
 
 84
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4686,9 +4685,9 @@ libres de toutes prohibitions ou restrictions de caractère économique à l’i
 
 86
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
-
 0.631.21
+
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 Annexe spécifique K
 
@@ -4833,7 +4832,7 @@ manipulations destinées à améliorer la présentation ou la qualité marchande
 des produits ou à les conditionner pour le transport, telles que la division ou
 la réunion de colis, l’assortiment et le classement des marchandises, le changement d’emballage;
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -4958,7 +4957,7 @@ l’Annexe générale.
 
 90
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -5080,7 +5079,7 @@ conserver, pendant une période d’au moins deux ans, les demandes ou les exemp
 
 92
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -5217,7 +5216,7 @@ est accompagnée de la preuve documentaire de l’origine à contrôler, ou
 d’une photocopie de celle-ci, ainsi qu’éventuellement de documents tels que
 factures, correspondance, etc., susceptibles de faciliter le contrôle.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 3.6
 
@@ -5324,7 +5323,7 @@ Bruttogewicht
 
 7.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 8. Other information
 Autres renseignements
@@ -5414,7 +5413,7 @@ Case no 3:
 Les indications prévues dans cette case peuvent être remplacées par la
 mention «à ordre» suivie, éventuellement, du nom du pays de destination.
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
@@ -5501,11 +5500,12 @@ en plus de l’original, une ou plusieurs copies.
 
 100
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
-
 0.631.21
 
-Champ d’application du Protocole le 30 décembre 20119
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+Champ d’application de la Convention de Kyoto révisée,
+le 12 décembre 20139
 Etats parties
 
 Ratification
@@ -5517,20 +5517,26 @@ réserve de ratification
 Entrée en vigueur
 
 Afrique du Sud
+Albanie
 Algérie
 Allemagne
 Arabie Saoudite
+Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahreïn
 Bélarus
+Bangladesh
 Belgique
 Botswana
 Bulgarie
 Canada
+Cap-Vert
 Chine
 Chypre
 Corée (Sud)
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -5542,29 +5548,29 @@ Etats-Unis
 Fidji
 Finlande
 France
-Grèce
-Hongrie
-Inde
-Irlande
-Italie
-Japon
-Jordanie
+Gabon
 
 18 mai
+4 juin
 26 juin
 30 avril
 4 mai
+19 juillet
 10 octobre
 30 avril
 3 février
+31 mai
 10 janvier
+27 septembre
 30 avril
 26 juin
 17 mars
 9 novembre
+27 juin
 15 juin
 25 octobre
 19 février
+27 juin
 2 novembre
 26 juin
 30 avril
@@ -5576,29 +5582,29 @@ Jordanie
 26 janvier
 30 avril
 22 juillet
-30 avril
-29 avril
-3 novembre
-30 avril
-30 avril
-26 juin
-8 décembre
+15 novembre
 
 3 février
+4 septembre
 3 février
 3 février
 4 août
+19 octobre
 3 février
 3 février
 3 février
+31 août
 10 avril
+27 décembre
 3 février
 26 septembre
 3 février
 3 février
+27 septembre
 3 février
 3 février
 3 février
+27 septembre
 3 février
 26 septembre
 3 février
@@ -5610,31 +5616,31 @@ Jordanie
 26 avril
 3 février
 3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-8 mars
+15 février
 
 9
 
 2004 A
+2013 A
 1999 Si
 2004 Si
 2011 A
+2013 A
 2000
 2004 Si
 2006 A
+2012 A
 2011 A
+2012 A
 2004 Si
 2006 A
 2004 A
 2000 Si
+2013 A
 2000 Si
 2004
 2003 Si
+2013 A
 2005 A
 2009 A
 2004 Si
@@ -5646,29 +5652,29 @@ Jordanie
 2010 A
 2004 Si
 2004 A
-2004 Si
-2004 A
-2005 A
-2004 Si
-2004 Si
-2001 Si
-2006 A
+2012 A
 
 2006
+2013
 2006
 2006
 2011
+2013
 2006
 2006
 2006
+2012
 2011
+2012
 2006
 2006
 2006
 2006
+2013
 2006
 2006
 2006
+2013
 2006
 2009
 2006
@@ -5680,17 +5686,11 @@ Jordanie
 2010
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2006
-2007
+2013
 
-La présente publication complète celles qui figurent au RO 2007 2468, 2011 3551 et
-2012 411. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+La présente publication complète celles qui figurent au RO 2007 2468, 2011 3551,
+2012 411 et 2014 93. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
 101
 
@@ -5708,6 +5708,14 @@ réserve de ratification
 
 Entrée en vigueur
 
+Grèce
+Hongrie
+Inde
+Iran
+Irlande
+Italie
+Japon
+Jordanie
 Kazakhstan
 Kenya
 Lesotho
@@ -5717,12 +5725,14 @@ Luxembourg
 Macédoine
 Madagascar
 Malaisie
+Malawi
 Mali
 Malte
 Maroc
 Maurice
 Mongolie
 Monténégro
+Mozambique
 Namibie
 Norvège
 Nouvelle-Zélande
@@ -5733,22 +5743,23 @@ Philippines*
 Pologne
 Portugal
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
+Rwanda
 Sénégal
 Serbie
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Turquie
-Ukraine
-Union européenne (UE)
 
+30 avril
+29 avril
+3 novembre
+20 juillet
+30 avril
+30 avril
+26 juin
+8 décembre
 19 juin
 25 juin
 15 juin
@@ -5758,12 +5769,14 @@ Union européenne (UE)
 28 juillet
 29 juin
 30 juin
+6 septembre
 4 mai
 11 mai
 16 juin
 24 septembre
 1er juillet
 23 juin
+11 juillet
 3 février
 9 janvier
 7 juillet
@@ -5774,22 +5787,23 @@ Union européenne (UE)
 9 juillet
 15 avril
 13 juillet
+28 juin
 17 septembre
 22 février
 30 avril
 4 avril
+21 novembre
 21 mars
 18 septembre
-19 septembre
-27 avril
-16 août
-26 juin
-30 avril
-26 juin
-3 mai
-15 juin
-30 avril
 
+3 février
+3 février
+3 février
+20 octobre
+3 février
+3 février
+3 février
+8 mars
 19 septembre
 25 septembre
 3 février
@@ -5799,12 +5813,14 @@ Union européenne (UE)
 28 octobre
 29 septembre
 30 septembre
+6 décembre
 4 août
 11 août
 3 février
 24 décembre
 1er octobre
 23 septembre
+11 octobre
 3 février
 9 avril
 3 février
@@ -5815,24 +5831,25 @@ Union européenne (UE)
 3 février
 3 février
 13 octobre
+28 septembre
 3 février
 22 mai
 3 février
 4 juillet
+21 février
 21 juin
 18 décembre
-3 février
-3 février
-16 novembre
-26 septembre
-3 février
-3 février
-3 août
-15 septembre
-3 février
 
 102
 
+2004 Si
+2004 A
+2005 A
+2011 A
+2004 Si
+2004 Si
+2001 Si
+2006 A
 2009 A
 2010 A
 2000 Si
@@ -5842,12 +5859,14 @@ Union européenne (UE)
 2009 A
 2007 A
 2008 A
+2013 A
 2010 A
 2010 A
 2000 Si
 2008 A
 2006 A
 2008 A
+2012 A
 2006 A
 2007 A
 2000 A
@@ -5858,22 +5877,23 @@ Union européenne (UE)
 2004
 2005 A
 2009 A
+2012 A
 2001
 2011 A
 2004 Si
 2011 A
+2011 A
 2006 A
 2007 A
-2002
-2004 A
-2009 A
-2009
-2004 Si
-2004
-2006 A
-2011 A
-2004 A
 
+2006
+2006
+2006
+2011
+2006
+2006
+2006
+2007
 2009
 2010
 2006
@@ -5883,12 +5903,14 @@ Union européenne (UE)
 2009
 2007
 2008
+2013
 2010
 2010
 2006
 2008
 2006
 2008
+2012
 2006
 2007
 2006
@@ -5899,23 +5921,18 @@ Union européenne (UE)
 2006
 2006
 2009
+2012
 2006
 2011
 2006
 2011
+2012
 2006
 2007
-2006
-2006
-2009
-2009
-2006
-2006
-2006
-2011
-2006
 
-Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’am.
+
+0.631.21
 
 Etats parties
 
@@ -5925,29 +5942,82 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Turquie
+Ukraine
+Union européenne (UE)
 Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+19 septembre
+27 avril
+16 août
+26 juin
+30 avril
+26 juin
+31 octobre
+3 mai
+15 juin
+30 avril
 8 janvier
+27 juin
 1er juillet
 10 février
 
-*
-
-0.631.21
-
-Entrée en vigueur
-
-2008 A
-2006
-2003
-
+3 février
+3 février
+16 novembre
+26 septembre
+3 février
+3 février
+31 janvier
+3 août
+15 septembre
+3 février
 8 avril
+27 septembre
 1er octobre
 3 février
 
+*
+
+2002
+2004 A
+2009 A
+2009
+2004 Si
+2004
+2012 A
+2006 A
+2011 A
+2004 A
+2008 A
+2013 A
+2006
+2003
+
+2006
+2006
+2009
+2009
+2006
+2006
+2013
+2006
+2011
+2006
 2008
+2013
 2006
 2006
 
