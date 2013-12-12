@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131201-de-pdf-a.pdf"
+version: "2013-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Dezember 2013)
+vom 16. Mai 2007 (Stand am 13. Dezember 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -258,9 +258,9 @@ Nov. 2012 (AS 2012 6883), vom 28. Febr. 2013 (AS 2013 801), vom 26. März 2013 (
 2013 1061), vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni 2013 (AS 2013 2129), vom
 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013
 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013
-3249), vom 30. Sept. 2013 (AS 2013 3265), vom 11. Nov. 2013 (AS 2013 4089), vom 13.
-Nov. 2013 (AS 2013 4093) und vom 6. Nov. 2013, in Kraft seit 1. Dez. 2013 (AS 2013
-4005).
+3249), vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11.
+Nov. 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093) und vom 11. Dez. 2013,
+in Kraft seit 13. Dez. 2013 (AS 2013 5345).
 
 916.443.106
 
@@ -290,8 +290,8 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
 11.3.2004, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
+ABl. L 326 vom 6.12.2013, S. 49.
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
@@ -735,10 +735,9 @@ des Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
 
 Entscheidung 92/260/EWG der Kommission vom
 10. April 1992 über die tierseuchenrechtlichen Bedingungen
-und die Beurkundung für die zeitweilige Zulassung registrierter
-Pferde, ABl. L 130 vom 15.5.1992, S. 67;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+und die Beurkundung für die zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992, S. 67;
+zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
+ABl. L 326 vom 6.12.2013, S. 49.
 Entscheidung 2008/698/EG der Kommission vom
 8. August 2008 über die vorübergehende Zulassung und die
 Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft,
@@ -764,8 +763,8 @@ Entscheidung 93/196/EWG der Kommission vom
 5. Februar 1993 über die tierseuchenrechtlichen Bedingungen
 und die Beurkundung für die Einfuhr von Schlachtequiden,
 ABl. L 86 vom 6.4.1993, S. 7;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
+ABl. L 326 vom 6.12.2013, S. 49.
 
 11
 
@@ -785,8 +784,8 @@ Entscheidung 93/197/EWG der Kommission vom
 und die Beurkundung für die Einfuhr von registrierten Equiden
 sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993,
 S. 16;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
+ABl. L 326 vom 6.12.2013, S. 49.
 
 7. Geflügel; Eintagsküken;
 Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
