@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131201-it-pdf-a.pdf"
+version: "2013-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° dicembre 2013)
+del 16 maggio 2007 (Stato 13 dicembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -263,9 +263,9 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013
 801), del 26 mar. 2013 (RU 2013 1061), del 5 giu. 2013 (RU 2013 1755), del 26 giu.
 2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
-2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), dell’11 nov.
-2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013 4093) e del 6 nov. 2013, in vigore dal
-1° dic. 2013 (RU 2013 4005).
+2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
+2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
+4093) e dell’11 dic. 2013, in vigore dal 13 dic. 2013 (RU 2013 5345).
 
 916.443.106
 
@@ -296,8 +296,8 @@ Decisione 2004/211/CE della Commissione, del
 parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi nonché di sperma, ovuli ed
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -747,8 +747,8 @@ Decisione 92/260/CEE della Commissione, del 10 aprile 1992,
 relativa alle condizioni di polizia sanitaria e alla certificazione
 veterinaria cui è subordinata l’ammissione temporanea
 di cavalli registrati, GU L 130 del 15.5.1992, pag. 67;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 Decisione 2008/698/CE della Commissione,
 dell’8 agosto 2008, relativa all’ammissione temporanea e alle
 importazioni nella Comunità di cavalli registrati in provenienza
@@ -770,8 +770,8 @@ modificata in ultimo dalla decisione di esecuzione
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
 11
 
@@ -790,8 +790,8 @@ e produzione
 Decisione 93/197/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi registrati e di equidi da riproduzione e produzione, GU L 86 del 6.4.1993, pag. 16;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
 7. pollame; pulcini di un
 giorno; uova da cova; uova

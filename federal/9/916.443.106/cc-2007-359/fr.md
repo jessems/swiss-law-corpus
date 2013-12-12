@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131201-fr-pdf-a.pdf"
+version: "2013-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er décembre 2013)
+du 16 mai 2007 (Etat le 13 décembre 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -266,9 +266,9 @@ du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), du 5 juin 2013
 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343),
 du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
-(RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 11 nov. 2013 (RO 2013 4089),
-du 13 nov. 2013 (RO 2013 4093) et du 6 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 4005).
+(RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013 (RO 2013 4005), du
+11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093) et du 11 déc. 2013, en
+vigueur depuis le 13 déc. 2013 (RO 2013 5345).
 
 916.443.106
 
@@ -299,8 +299,8 @@ ces pays en provenance desquels les Etats membres autorisent
 les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/718/UE, JO L 326 du 6.12.2013, p. 49.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -747,8 +747,8 @@ Décision 92/260/CEE de la Commission, du 10 avril 1992,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés,
 JO L 130 du 15.5.1992, p. 67;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/718/UE, JO L 326 du 6.12.2013, p. 49.
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
@@ -783,8 +783,8 @@ Décision 93/196/CEE de la Commission du 5 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés de boucherie, JO L 86
 du 6.4.1993, p. 7;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/718/UE, JO L 326 du 6.12.2013, p. 49.
 
 6. équidés enregistrés;
 équidés d’élevage et
@@ -794,8 +794,8 @@ Décision 93/197/CEE de la Commission du 5 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés enregistrés ainsi que
 d’équidés d’élevage et de rente, JO L 86 du 6.4.1993, p. 16;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/718/UE, JO L 326 du 6.12.2013, p. 49.
 
 7. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -893,10 +893,11 @@ modifiée en dernier lieu par la décision d’exécution
 13. oiseaux, à l’exclusion
 des volailles
 
-Règlement d’exécution (UE) no 139/2013 de la Commission du
-7 janvier 2013 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans l’Union et les
-conditions de quarantaine qui leur sont applicables, version du
-JO L 47 du 20.2.2013, p. 1.
+Règlement d’exécution (UE) no 139/2013 de la Commission
+du 7 janvier 2013 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans l’Union
+et les conditions de quarantaine qui leur sont applicables,
+version du JO L 47 du 20.2.2013, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
