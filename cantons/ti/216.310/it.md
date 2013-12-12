@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.310"
 title: "Regolamento sulla misurazione ufficiale"
 lang: "it"
-version: "2008-05-09"
-source: "https://www.lexfind.ch/tolv/123040/it"
+version: "2013-12-13"
+source: "https://www.lexfind.ch/tolv/123042/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22152"
 format: "pdf"
 ---
@@ -64,8 +64,6 @@ c) l’assenza di azioni proposte dinanzi al giudice civile entro i termini prev
 azioni proposte dinanzi al giudice civile, dandone comunicazione al geometra per le sue
 incombenze.
 c) indennità (art. 12)
-
-1
 
 1Per le sedute, i sopralluoghi e la preparazione di rapporti o di decisioni, le indennità
 Art. 6
@@ -130,8 +128,6 @@ a) in generale
 
 Cpv. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 235.
 
-2
-
 Art. 11
 Gli altri documenti idonei per l’accertamento dei confini sono le foto, le ortofoto, i
 modelli digitali del terreno, i piani delle mappe censuarie, i vecchi registri descrittivi delle proprietà,
@@ -193,8 +189,6 @@ Art. 17
 In caso di contestazione, i Municipi interessati trasmettono l’incarto completo alla
 Commissione di misurazione entro il termine di tre mesi dalla decisione dei rispettivi organi
 legislativi dandone comunicazione all’Ufficio.
-
-3
 
 Accertamento e rettifica dei confini
 territoriali cantonali (art. 26)
@@ -259,8 +253,6 @@ particelle appartenenti ad un medesimo proprietario e qualora l’operazione, in
 ad una riduzione complessiva dei costi.
 2Il protocollo contiene:
 
-4
-
 nome, cognome, qualifica e domicilio dell’estensore;
 nome, cognome, data di nascita e il domicilio del proprietario; se la data di nascita e il
 domicilio non sono conosciuti, va eseguita una ricerca nei registri comunali da parte della
@@ -324,8 +316,6 @@ spedita al proprietario interessato.
 7Una risposta scritta da parte del geometra viene data in ogni caso.
 TITOLO 7
 
-5
-
 Esecuzione della misurazione ufficiale
 Capitolo 1
 Disposizioni generali
@@ -385,8 +375,6 @@ approvata secondo l’ordinamento previgente, in una forma numerica mediante dig
 provvisoria.
 Sostituzione delle digitalizzazioni provvisorie
 a) in modo completo (art. 46)
-
-6
 
 Art. 34
 La sostituzione in modo completo (in blocco) delle digitalizzazioni provvisorie è inserita
@@ -449,8 +437,6 @@ f) l’Amministrazione federale per quanto attiene a:
 2Il sistema di comunicazione e i termini della tenuta a giorno sono i seguenti:
 a) per i Municipi, tramite una tabella di notifica con scadenza almeno semestrale;
 b) per gli Uffici dei registri, secondo la legislazione cantonale in materia di registro fondiario;
-
-7
 
 per la Sezione degli Enti Locali, mediante l’invio immediato del Decreto Legislativo relativo
 alle aggregazioni dei comuni interessati per il tramite dell’Ufficio;
@@ -522,8 +508,6 @@ assuntore.
 presso il geometra revisore.
 TITOLO 9
 
-8
-
 Consultazione e diffusione di estratti della misurazione ufficiale
 Servizi competenti (art. 60)
 1Il geometra revisore è competente per la diffusione di estratti e di elaborati della
@@ -583,8 +567,6 @@ protezione dei dati personali.
 3La sicurezza informatica è regolata dalle Linee direttive per la sicurezza informatica
 nell’Amministrazione cantonale.
 b) comitato direttivo
-
-9
 
 1Il Consiglio di Stato nomina un Comitato direttivo SIT-TI con i seguenti compiti
 Art. 51
@@ -651,8 +633,6 @@ sul loro contenuto.
 questi abbiano una particolare riservatezza per motivi d’interesse pubblico o di protezione della
 sfera privata.
 
-10
-
 Partecipazione alle spese (art. 66)
 1La visualizzazione di dati pubblici secondo il catalogo dei dati stilato dall’Ufficio è
 Art. 57
@@ -664,20 +644,79 @@ Ripartizione delle spese
 Capitolo 1
 Esecuzione
 Demarcazione (art. 67)
-1La ripartizione dei costi residui a carico dei proprietari avviene in base al numero delle
+1La partecipazione alle spese di demarcazione dei confini territoriali e di proprietà,
 Art. 58
-particelle e dei punti di confine materializzati.
-2La tabella di ripartizione viene elaborata dal geometra assuntore e approvata dall’Ufficio.
+dedotte eventuali indennità federali, è la seguente:
+a) Cantone:
+– zone forestali:
+30%
+– tutte le altre zone:
+20%
+b) Comune:
+2
+– tutte le zone:
+20%.
+2La ripartizione dei costi residui a carico dei proprietari avviene in base al numero delle particelle e
+dei punti di confine materializzati. La tabella di ripartizione viene elaborata dal geometra assuntore
+3
+e approvata dall’Ufficio.
 3Al comune interessato viene addebitato, sul suo conto corrente con lo Stato, l’importo di
 partecipazione comunale alle spese di demarcazione e l’anticipo dei costi residui da ripartire fra i
 proprietari fondiari pubblici e privati.
 4L’incasso delle quote a carico di ogni singolo proprietario è di competenza del Municipio.
+Primo rilevamento (art. 68)
+4
+Art. 58a Le spese d’esecuzione del primo rilevamento dei dati della misurazione di cui all’art. 68
+cpv. 2 LMU, dedotte le indennità federali, sono così ripartite:
+a) Comuni finanziariamente forti:
+– Cantone:
+30%
+– Comune:
+70%
+b) Comuni finanziariamente medi:
+– Cantone:
+40%
+– Comune:
+60%
+c) Comuni finanziariamente deboli:
+– Cantone:
+50%
+– Comune:
+50%
 Rinnovamento (art. 69)
-1La forza finanziaria dei Comuni è stabilita secondo la legislazione cantonale sulla
+5
+1Le spese di rinnovamento della misurazione ufficiale, dedotte le indennità federali,
 Art. 59
-perequazione finanziaria intercomunale.
-2La data della firma del contratto è determinante per stabilire la forza finanziaria dei comuni.
+sono così ripartite:
+a) Comuni finanziariamente forti:
+– Cantone:
+40%
+– Comune:
+60%
+b) Comuni finanziariamente medi:
+– Cantone:
+50%
+– Comune:
+50%
+c) Comuni finanziariamente deboli:
+– Cantone:
+60%
+– Comune:
+40%
+2La forza finanziaria dei Comuni è stabilita secondo la legislazione cantonale sulla perequazione
+finanziaria intercomunale.
+3La data della firma del contratto è determinante per stabilire la forza finanziaria dei Comuni.
 Versamento di acconti
+2
+
+Cpv. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
+Cpv. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
+4
+Art. introdotto dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
+5
+Art. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
+3
+
 1Per le spese di esecuzione dei lavori di misurazione l’Ufficio può concedere acconti
 Art. 60
 all’ingegnere geometra assuntore nei limiti dell’importo stabilito nel contratto e in funzione dello
@@ -685,6 +724,7 @@ stato di adempimento del compito, sino ad un ammontare massimo pari all’80% de
 contrattuale.
 2La concessione di acconti per le spese di esecuzione dei lavori di tenuta a giorno è di
 competenza comunale.
+
 Capitolo 2
 Tenuta a giorno
 Tenuta a giorno permanente (art. 73)
@@ -712,9 +752,6 @@ c) ultimata la procedura di verifica, l’Ufficio preavvisa al Comune il pagamen
 d) entro trenta giorni dalla ricezione del preavviso, il Comune paga il geometra e provvede poi
 ad incassare le quote a carico dei proprietari.
 b) eccezioni alla procedura ordinaria
-
-11
-
 1La procedura ordinaria di cui sopra ammette le seguenti eccezioni:
 Art. 63
 a) le quote a carico dei proprietari riguardanti mutazioni ordinate direttamente dai proprietari o
@@ -725,7 +762,6 @@ risoluzione volta a delegare la competenza dell’incasso al geometra e sottoscr
 contratto di riscossione o inserisca una norma speciale in tal senso nell’ambito del consueto
 contratto di tenuta a giorno.
 2In questi casi, il geometra ne terrà debito conto nell’ambito del calcolo del saldo a lui dovuto.
-
 c) procedura per altre prestazioni
 Art. 64
 Il pagamento del geometra per altre spese di tenuta a giorno che esulano dal campo
@@ -743,6 +779,7 @@ Art. 66
 Per la scala e le modalità di sussidiamento sono valide le disposizioni relative alla
 tenuta a giorno permanente.
 Versamento di acconti
+
 Art. 67
 La concessione di acconti per le spese di esecuzione dei lavori di tenuta a giorno è di
 competenza comunale.
@@ -776,15 +813,11 @@ c) registro fiscale, che permette l’accesso alle informazioni riguardanti i fo
 di partita fiscale.
 2L’Ufficio emana le direttive sull’allestimento dei piani e dei registri.
 b) procedura (art. 85)
-
-12
-
 1Per la procedura di deposito pubblico sono applicabili per analogia le norme del titolo
 Art. 71
 6.
 2L’autorità competente ad approvare e a mettere in vigore le mappe censuarie aggiornate e le
 misurazioni provvisorie rilevate aerofotogrammetricamente è il Dipartimento.
-
 c) tenuta a giorno (art. 86)
 Art. 72
 Per la tenuta a giorno delle misurazioni provvisorie e delle mappe censuarie aggiornate
@@ -807,6 +840,7 @@ Art. 75
 L’Ufficio decide se, ed eventualmente fino a che punto, le misurazioni attuate secondo
 il diritto previgente debbano essere aggiornate conformemente al diritto vigente.
 Abrogazioni
+
 Art. 76
 Con l’entrata in vigore del presente regolamento sono abrogati:
 il Regolamento della legge sulla misurazione catastale del 9 luglio 1935;
@@ -822,13 +856,11 @@ catastali nel Cantone Ticino del 17 dicembre 2002.
 Entrata in vigore
 Art. 77
 Il presente regolamento, unitamente all’allegato, è pubblicato nel Bollettino ufficiale
-2
+6
 delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2006, 414.
 
-2
+6
 
 Entrata in vigore: 13 ottobre 2006 - BU 2006, 414.
-
-13
