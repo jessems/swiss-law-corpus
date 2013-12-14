@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/120188/de"
+version: "2013-12-15"
+source: "https://www.lexfind.ch/tolv/120192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "pdf"
 ---
@@ -24,25 +24,31 @@ Der Verkehrsrat beschliesst:
 4.800
 4.801
 
+4.81
+4.810
+4.824
+
+4.8206
+
 Gebühren
 Selbstbehalt bei Erstattungen
 Abzug vom Bruttoerstattungsbetrag
 Abzug bei Erstattung von Fahrausweisen, die
 anstelle eines vergessenen oder verlorenen
 persönlichen Monats-, Jahres-, General- oder
-Halbtax-Abonnements gelöst wurden
+Halbtax-Abonnements gelöst wurden; Rückgabegebühr ZVV-Plastikabonnement vor Geltungsbeginn
 
 Fr.
 
-4.81
-4.810
-
 Karten- und Ersatzgebühren
-Gebühr für den Ersatz eines Abonnements
+Gebühr für den Ersatz eines persönlichen
+Abonnements
 
 Fr. 30.–
 
-4.824
+Fr. 20.–
+
+5.–
 
 Gebühren und Zuschläge bei Unregelmässigkeiten
 Die Art und Höhe der Zuschläge unter 4.820/4.821
@@ -64,13 +70,7 @@ Ziff. 4.821 vorweisen kann.
 Reisende ohne gültigen Fahrausweis bezahlen
 den vollen Zuschlag.
 
-4.8204
-
-1. 7. 11 - 73
-
-Fr. 20.–
-
-5.–
+1. 1. 14 - 83
 
 1
 
@@ -83,15 +83,47 @@ Fr. 20.–
 Verbundtarif des Zürcher Verkehrsverbunds
 
 Ausnahme: Nur den reduzierten Zuschlag
-gemäss Ziff. 4.821 bezahlt, wer bei Verbundfahrausweisen max. 1 Zone oder bei nationalen
-Fahrausweisen max. 1 Haltestelle zu wenig
-gelöst hat.
-Zusätzlich zum Zuschlag wird die Fahrpreispauschale gemäss Ziff. 4.822 erhoben.
+gemäss Ziff. 4.821 bezahlt, wer
+– einen nationalen Fahrausweis 1. oder 2. Klasse
+vorweisen kann, der mindestens zwischen zwei
+Haltestellen der befahrenen Strecke gültig ist.
+– bei der Kontrolle einen Fahrausweis 1. oder
+2. Klasse des entsprechenden oder eines
+angrenzenden Tarif- oder Verkehrsverbundes
+vorweisen kann, welcher mindestens für eine
+Teilstrecke gültig ist (inkl. Berücksichtigung
+allfälliger Kurzstrecken- oder Lokalnetz-Tarife).
+Fahrausweise, die mindestens einen Kalendertag
+gültig sind (z. B. nationale Fahrausweise, Tageskarten und Verbundabonnemente), müssen zum
+Zeitpunkt der Kontrolle zeitlich gültig sein.
+Bei Fahrausweisen, die weniger als einen
+Kalendertag gültig sind (z. B. nationale
+Mehrfahrtenkarten mit einer Gültigkeit
+von 4 Stunden pro Entwertung oder Verbundfahrausweise), ist nur der reduzierte Zuschlag
+zu bezahlen, sofern die Gültigkeitsdauer
+des Fahrausweises zum Zeitpunkt der Kontrolle
+um maximal die Hälfte überschritten ist.
+Beispiel: Eine Mehrfahrtenkarte Nidau–Neuchâtel
+via Biel/Bienne ist pro Fahrt 4 Stunden gültig.
+– Entwertung um 12.00 Uhr
+– Gültig bis 15.59 Uhr
+– Kontrolle bis 17.59 Uhr: «Fahren mit teilgültigem
+Fahrausweis» mit reduziertem Zuschlag gemäss
+Ziff. 4.821, ab 18.00 Uhr «Fahren ohne gültigen
+Fahrausweis» mit vollem Zuschlag.
+Zusätzlich zum Zuschlag wird die Fahrpreispauschale gemäss Ziff. 4.822 erhoben
 Zuschlag für Fahren mit teilgültigem Fahrausweis
 (Barzahlung oder Rechnungsstellung)
 Für den 1. Fall
+Fr. 70.–
 Für den 2. Fall (innert 2 Jahren)
-Für den 3. Fall (und weitere Fälle innert 2 Jahren)
+Fr. 110.–
+Für den 3. Fall (und weitere Fälle innert 2 Jahren) Fr. 140.–
+
+Verbundtarif des Zürcher Verkehrsverbunds
+
+4.8223
+
 Als Fahrgast «mit teilgültigem Fahrausweis» gilt,
 wer einen auf dem gesamten Reiseweg an sich
 gültigen, aber in einem der folgenden konkreten
@@ -102,7 +134,7 @@ Fälle ungenügenden Fahrausweis vorweisen kann:
 (Fahrausweis zum halben oder ermässigten Preis
 ohne Berechtigung)
 – Fehlender Streckenwechsel bzw. abweichende
-Strecke (jedoch gleiche Abgangs- und Bestimmungsstation bzw. Abgangs- und Bestimmungszone, anderer, direkter und vergleichbarer Weg)
+Strecke
 – Falsche Verkehrsmittelwahl auf Teilstrecke
 (z.B. Bern–Zürich Enge via Zürich HB,
 Teilstrecke in Zürich wird mit dem Tram
@@ -115,25 +147,6 @@ mehrfacher Hinsicht ungenügend ist (z. B. auf
 dem Nachtnetz ZVV mit einem Billett 2. Klasse
 in der 1. Klasse und ohne Nachtzuschlag unterwegs).
 Zusätzlich zum Zuschlag wird die Fahrpreispauschale gemäss Ziff. 4.822 erhoben.
-
-Fr. 70.–
-Fr. 110.–
-Fr. 140.–
-
-Verbundtarif des Zürcher Verkehrsverbunds
-
-4.8223
-
-4.83
-4.830
-4.831
-4.832
-4.833
-4.834
-4.835
-4.836
-4.837
-
 Fahrpreispauschale
 Zur Deckung des Fahrpreises wird eine
 Pauschale erhoben. Diese beträgt:
@@ -144,18 +157,8 @@ bzw. mit vollem Zuschlag
 Die im ZVV ausgegebene Fahrpreispauschale
 gilt während 1 Stunde in allen ZVV-Zonen
 als gültiger Fahrausweis. Es sind keine Ermässigungen oder Vergünstigungen anrechenbar.
-Zusatzgebühren zu Ziff. 4.82
-Missbrauch sowie Angabe falscher Personalien
-und Adressen, Flucht
-Vorweisen eines gefälschten Fahrausweises
-Mahnung/Verfügung
-Erstellen einer Strafanzeige
-offen
-Betreibung
-Löschen des Betreibungsregistereintrags
-auf Antrag des Fahrgastes
-Zeittarif: je angebrochene ¼ Stunde und
-beschäftigte Person
+
+1. 1. 14 - 83
 
 740.13
 
@@ -164,6 +167,51 @@ Fr.
 5.–
 
 Fr. 10.–
+
+3
+
+740.13
+4.823
+
+4.8245
+4.8255
+4.83
+4.830
+4.831
+4.832
+4.833
+4.834
+4.835
+4.836
+4.837
+
+Verbundtarif des Zürcher Verkehrsverbunds
+
+Bearbeitungsgebühr, wird erhoben
+– Nachträgliches Vorweisen eines zur Zeit
+der Kontrolle gültigen, persönlichen Monats-,
+Jahres-, General- oder Halbtax-Abonnements
+innert 10 Tagen
+– bei nachträglicher nahtloser Erneuerung eines
+abgelaufenen persönlichen Jahres-Abonnements Fr. 5.–
+Gebühr «E-Ticket vor Abfahrt gelöst,
+aber bei Kontrolle nicht vorweisbar»
+Fr. 30.–
+Gebühr «Persönliches Abo nachträglich
+nicht / nicht rechtzeitig vorgewiesen»
+Fr. 30.–
+Zusatzgebühren zu Ziff. 4.82
+Missbrauch sowie Angabe falscher Personalien
+und Adressen, Flucht
+Vorweisen eines gefälschten Fahrausweises
+Mahnung
+Erstellen einer Strafanzeige
+offen
+Betreibung
+Löschen des Betreibungsregistereintrags
+auf Antrag des Fahrgastes
+Zeittarif: je angebrochene ¼ Stunde und
+beschäftigte Person
 
 Fr. 100.–
 Fr. 200.–
@@ -185,13 +233,11 @@ vorbehalten.
 5 Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung
 eingeleitet. Gefälschte Fahrausweise werden eingezogen.
 
-1. 7. 11 - 73
-
-3
-
-740.13
+4
 
 Verbundtarif des Zürcher Verkehrsverbunds
+
+740.13
 
 Der vollständige Verbundtarif 2011 des Zürcher Verkehrsverbunds
 ist publiziert im Amtsblatt 2010, 2802. Er kann eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370,
@@ -205,6 +251,12 @@ Vom Regierungsrat genehmigt am 24. März 2010.
 seit 1. Juni 2011.
 4 Fassung gemäss B vom 12. Mai 2011 (OS 66, 401; ABl 2011, 1516). In Kraft seit
 1. Juni 2011.
+5 Eingefügt durch B vom 2. Dezember 2013 (OS 68, 526; ABl 2013-12-13). In
+Kraft seit 15. Dezember 2013.
+6 Fassung gemäss B vom 2. Dezember 2013 (OS 68, 526; ABl 2013-12-13). In
+Kraft seit 15. Dezember 2013.
 2
 
-4
+1. 1. 14 - 83
+
+5
