@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.20"
 title: "Règlement de fonctionnement du conseil supérieur de la magistrature"
 lang: "fr"
-version: "2011-04-12"
-source: "https://www.lexfind.ch/tolv/180052/fr"
+version: "2013-12-17"
+source: "https://www.lexfind.ch/tolv/180053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31901"
 format: "pdf"
 ---
@@ -108,10 +108,9 @@ procédure.
 
 7 En cas d’urgence, le conseil peut procéder par voie de circulation, sauf si l’un des membres s’y oppose.
 Art. 8 Décisions
-1 Le dispositif des décisions du conseil mentionne si la décision a été prise à la majorité ou à l’unanimité des votants.
-2 Le conseil publie régulièrement sa jurisprudence dans une forme et une mesure qu’il décide.
-3 Le conseil décide s’il y a lieu de publier la sanction infligée à un magistrat au sens de l’article 19, alinéa 8, LOJ et décide dans chaque cas de la mesure dans laquelle il se justifie de
-donner connaissance des considérants.
+1 Le conseil publie régulièrement sa jurisprudence dans une forme et une mesure qu’il décide. (1)
+2 Le conseil décide s’il y a lieu de publier la sanction infligée à un magistrat au sens de l’article 19, alinéa 6, LOJ et décide dans chaque cas de la mesure dans laquelle il se justifie de
+donner connaissance des considérants.(1)
 Art. 9 Contrôles semestriels
 1 Deux fois par année, en principe aux mois de juin et de décembre, le conseil procède à un contrôle de l’activité de chaque juridiction.
 2 Les rapports semestriels comportent des informations permettant de contrôler la bonne marche des juridictions selon des critères définis par le conseil.
@@ -172,10 +171,17 @@ E 2 05.20
 
 R de fonctionnement du conseil supérieur de la magistrature
 
-Modification : néant
-
 Date d'adoption
-11.04.2011
 
 Entrée en vigueur
+
+11.04.2011
+
 12.04.2011
+
+16.12.2013
+
+17.12.2013
+
+Modifications :
+1. a. : 8/1 (d. : 8/2-3 >> 8/1-2)
