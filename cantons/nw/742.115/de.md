@@ -3,65 +3,162 @@ jurisdiction: "NW"
 number: "742.115"
 title: "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64135/de"
+version: "2013-12-17"
+source: "https://www.lexfind.ch/tolv/64137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12267"
 format: "pdf"
 ---
 
 742.115 Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten (Pflegeheimliste)
-vom 18. Dezember 1995 1
-Der Regierungsrat,
-gestützt auf Art. 65 der Kantonsverfassung und in Ausführung von Art. 39 des Bundesgesetzes vom 18. März 1994 über
-die Krankenversicherung (KVG) 2 ,
+vom 17. Dezember 2013 1
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39 des Bundesgesetzes vom 18. März 1994 über die
+Krankenversicherung (KVG) 2 und Art. 5 Ziff. 2 und 3 des Einführungsgesetzes vom 25. Oktober 2006 zum
+Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG) 3 ,
 beschliesst:
 1.
-Als Leistungserbringer (Pflegeheime) für die Pflege von Langzeitpatienten und -patientinnen werden zugelassen:
+Als Leistungserbringer (Pflegeheime und Pflegeabteilungen) für die Pflege von Langzeitpatientinnen und -patienten
+werden zugelassen:
 a)
 
-die Stiftung Alters- und Pflegeheim Nidwalden für das Wohnheim Nägeligasse;
+die Stiftung Altersfürsorge Beckenried für das Alterswohnheim Hungacher;
 
 b)
 
-die Stiftung Altersfürsorge Hergiswil für das Seniorenzentrum Zwyden;
+die Stiftung Altersfürsorge Buochs für das Alterswohnheim Buochs;
 
 c)
 
-die Stiftung Altersfürsorge Beckenried für das Alterswohnheim Hungacher.
+die Altersstiftung Ennetbürgen für das Altersheim Oeltrotte;
+
+d)
+
+die HEiMET für betreute Wohngemeinschaft AG, Ennetbürgen für die HEiMET AG;
+
+e)
+
+die Stiftung Altersfürsorge Hergiswil NW für das Seniorenzentrum Zwyden;
+
+f)
+
+die Politische Gemeinde Stans für das Wohnhaus Mettenweg;
+
+g)
+
+das Alters- und Pflegeheim Nidwalden (Stiftung) für das Wohnheim Nägeligasse.
 
 2.
-Als Leistungserbringer (Pflegeabteilung in Altersheimen) für die Pflege von Langzeitpatienten und -patientinnen werden
-zugelassen:
-a)
+Die Pflegeheime und Pflegeabteilungen haben folgende Leistungsaufträge zu erfüllen und einzuhalten:
+Grundangebote
+Einrichtung
 
-die Politische Gemeinde Stans für das Wohnheim Mettenweg;
+Ort
 
-b)
+Maximale Anzahl
+Pflegebetten*
 
-die Stiftung Altersfürsorge Buochs für das Altersheim Buochs;
+Pflegestufe
 
-c)
+Alterswohnheim
+Hungacher
 
-die Stiftung Altersfürsoge Ennetbürgen für das Altersheim Oeltrotte;
+Beckenried
 
-d) 3
+42
 
-die Aktiengesellschaft HEIMET für betreute Wohngemeinschaft AG, Ennetbürgen, mit 26 Pflegebetten und mit
-einer maximalen Pflegeleistung von 180 Minuten pro Tag (Pflegestufe 9).
+1–12
+
+Alterswohnheim
+Buochs
+
+Buochs
+
+71
+
+1–12
+
+Altersheim Oeltrotte
+
+Ennetbürgen
+
+20
+
+1–7
+
+HEiMET AG
+
+Ennetbürgen
+
+45
+
+1–9
+
+Seniorenzentrum
+Zwyden
+
+Hergiswil
+
+83
+
+1–12
+
+Wohnhaus Mettenweg
+
+Stans
+
+24
+
+1–9
+
+Wohnheim Nägeligasse Stans
+
+121
+
+1–12
+
+*
+
+**
+
+Akut- & Übergangspflege
+
+Ferienbetten
+
+Die maximale Bettenanzahl darf bei begründeten Fällen wie Doppelbelegungen durch Ehepaare oder Geschwister
+kurzzeitig überschritten werden.
+mit Leistungsvereinbarung 4
 
 3.
-1 Dieser Beschluss tritt auf den 1. Januar 1996 in Kraft.
-2 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+Die Pflegeheime und Pflegeabteilungen:
+1.
+
+unterstehen einer uneingeschränkten Aufnahmepflicht, sofern sie über freie Bettenkapazitäten verfügen;
+
+2.
+
+ziehen bei der Aufnahme Personen mit bisherigem Wohnsitz im Kanton Nidwalden vor. Abweichende
+Bestimmungen in Verträgen mit anderen Kantonen oder ausserkantonalen Gemeinden bleiben vorbehalten; und
+
+3.
+
+benötigen zur Aufnahme von Personen, die weiterhin Wohnsitz ausserhalb des Kantons Nidwalden haben, eine
+Kostengutsprache des Wohnsitzkantons.
 
 4.
-Gegen diesen Beschluss kann innerhalb von 30 Tagen nach erfolgter Eröffnung (Publikation) Beschwerde an den
-Bundesrat erhoben werden (Art. 53 KVG). Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz über das
-Verwaltungsverfahren.
+Der Regierungsratsbeschluss vom 28. August 2012 betreffend die Liste der Heime für die Pflege von
+Langzeitpatientinnen und -patienten (Pflegeheimliste) 5 wird aufgehoben.
+5.
+1 Dieser Beschluss tritt am 17. Dezember 2013 in Kraft.
+2 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+
+6.
+Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Bundesverwaltungsgericht
+Beschwerde erhoben werden (Art. 53 des Bundesgesetzes über die Krankenversicherung, KVG) 2 .
 Endnoten
 1
 
-A 1995, 2162
+A 2014, 30
 
 2
 
@@ -69,4 +166,12 @@ SR 832.10
 
 3
 
-Fassung gemäss Regierungsratsbeschluss vom 22. Februar 2011, A 2011, 354, in Kraft seit 1. Januar 2011
+NG 742.1
+
+4
+
+Die Vereinbarung ist auf der Direktion einsehbar.
+
+5
+
+A 2012, 1324
