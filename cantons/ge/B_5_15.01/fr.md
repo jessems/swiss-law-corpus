@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2013-10-16"
-source: "https://www.lexfind.ch/tolv/171030/fr"
+version: "2013-12-18"
+source: "https://www.lexfind.ch/tolv/171031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -132,8 +132,7 @@ Art. 11C(22) Rémunération complémentaire
 En application de l'article 9, alinéa 2, de la loi, le chef du département, agissant d'entente avec l'office du personnel, ou le conseil d'administration de l'établissement, peut allouer à des
 membres du personnel chargés, pour une période déterminée, de tâches supplémentaires ou exceptionnelles clairement identifiées une indemnité spéciale destinée à compenser le
 surcroît de temps et d'efforts consacrés à ces activités. Cette indemnité exclut la prise en considération d'heures supplémentaires ou toute autre forme de compensation.
-Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche
-et les jours fériés
+Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche et les jours fériés
 1 Le travail accompli le samedi, le dimanche, les jours fériés ou la nuit, c'est‑à-dire entre 19 h et 6 h, en référence à l'article 7, alinéa 4, du règlement d'application de la loi générale
 relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, donne droit à des indemnités.
 2 Le montant de ces indemnités est fixé à 7,55 F (valeur 2011) par heure.
@@ -163,25 +162,19 @@ Art. 13D(4) Gratification pour années de service
 La gratification visée à l’article 20 de la loi est versée au bénéficiaire, dans le premier cas avec le traitement du mois coïncidant avec ses 25 ans de service et, dans le deuxième cas,
 avec le traitement du mois coïncidant avec ses 30 ans de service.
 Art. 13E (4) Allocation à la naissance
-1 L’allocation prévue par l’article 21 de la loi est versée :
-a) au père ou à la mère lorsque :
-1° les 2 conjoints travaillent à l’Etat de Genève ou dans l’un de ses établissements publics médicaux,
-2° et que l’un et l’autre ont accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance,
-3° l’avis de naissance, dûment accompagné de la renonciation écrite de l’un des parents au versement de l’allocation, a été notifié. A défaut de renonciation écrite de l’un des
-parents, l’allocation est versée par moitié au père et par moitié à la mère;
-b) au père ou à la mère lorsque :
-1° l’un d’eux seulement travaille à l’Etat de Genève ou dans l’un de ses établissements publics médicaux,
-2° et que ce parent a accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance,
-3° l’avis de naissance a été notifié.
+1 L’allocation prévue par l’article 21 de la loi est versée au père ou à la mère lorsque :
+a) les deux conjoints travaillent à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance, dûment accompagné de la renonciation écrite
+de l’un des parents au versement de l’allocation, a été notifié; à défaut de renonciation écrite, l’allocation est versée par moitié au père et par moitié à la mère;
+b) seul l’un des conjoints travaille à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance a été notifié. (42)
 2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 500 F le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que l’enfant
 soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
 Art. 13F(23) Prestations aux survivants
 L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/13 du montant du salaire annuel, n’est pas soumise à la retenue AVS.
-
 Art. 13G(24) Indemnité prévue à l’article 23A de la loi
 La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
+
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
 abrogé.(1)
 Art. 15 Entrée en vigueur
@@ -221,12 +214,16 @@ Versement et calcul du 13 e salaire
 7 A titre transitoire durant les années 2009 et 2010, le 13 e salaire est versé en deux mensualités, la moitié avec le traitement de juin et l’autre moitié avec le traitement de décembre.
 ANNEXE (24)
 Liste des fonctions de cadres supérieurs, classe 27 et plus, avec responsabilités hiérarchiques
+
 N°
+
 1.
+
+Fonction /
 
 UO libellé
 
-Fonction / libellé du poste (33)
+libellé du poste (33)
 
 Classe de fonction
 
@@ -348,6 +345,18 @@ Protection des données et transparence
 
 Préposé
 
+31(34)
+
+Service des affaires fédérales et intercantonales
+
+Chef de service
+
+27(34)
+
+Service communication et information
+
+Directeur
+
 2.2
 2.3
 2.4
@@ -366,27 +375,16 @@ Chancellerie
 3.4
 3.5
 3.6
+3.7
+
+3.8
 
 27
 29
 
-31(34)
-
-3.7
-3.8
-4.
-
-Service des affaires fédérales et intercantonales
-
-Chef de service
-
-27(34)
-
-Service communication et information
-
-Directeur
-
 27(39)
+
+4.
 
 Département des finances
 4.1
@@ -563,6 +561,15 @@ Département de l'instruction publique, de la culture et du sport (28)
 5.9
 
 5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
+5.17
+5.18
+5.19
 
 Secrétariat général
 
@@ -601,12 +608,7 @@ Direction des ressources humaines
 
 Directeur
 
-5.11 Direction générale de l'enseignement postobligatoire
-5.12
-5.13
-5.14
-5.15
-5.16
+Direction générale de l'enseignement postobligatoire
 
 Directeur général
 
@@ -630,6 +632,18 @@ Direction générale de l'enseignement primaire
 
 Directeur général
 
+Direction des affaires juridiques
+
+Directeur de l’unité juridique
+
+Direction du contrôle interne et de la gestion des risques
+
+Directeur du contrôle interne
+
+Secrétariat général
+
+Secrétaire adjoint 3
+
 32
 30
 30(31)
@@ -646,25 +660,13 @@ Directeur général
 32
 27
 30(26)
-
-5.17
-
 27
-
-Direction des affaires juridiques
-
-Directeur de l’unité juridique
-
-Direction du contrôle interne et de la gestion des risques
-
-Directeur du contrôle interne
-
-Secrétariat général
-
-Secrétaire adjoint 3
-
+27
 27(29)
 
+6.
+
+Département de la sécurité (35)
 Secrétariat général
 
 Secrétaire général
@@ -831,6 +833,8 @@ Corps de police
 
 Chef du centre des opérations et planification
 
+27(36)
+
 Office cantonal de la protection de la population et des affaires militaires
 
 Directeur général
@@ -849,13 +853,6 @@ Directeur
 
 28(41)
 
-5.18
-5.19
-6.
-
-27
-
-Département de la sécurité (35)
 6.1
 6.2
 6.3
@@ -865,7 +862,6 @@ Département de la sécurité (35)
 6.7
 6.8
 6.9
-
 6.10
 6.11
 6.12
@@ -885,12 +881,9 @@ Département de la sécurité (35)
 6.26
 6.27
 6.28
-
 6.29
 
 7.
-
-27(36)
 
 Département de l’urbanisme (35)
 7.1
@@ -898,6 +891,8 @@ Département de l’urbanisme (35)
 7.3
 7.4
 7.5
+7.6
+7.7
 
 32
 
@@ -929,14 +924,6 @@ Directeur
 
 28(35)
 
-7.6
-7.7
-7.8
-7.9
-7.10
-7.11
-7.12
-
 Office des bâtiments
 
 Directeur général
@@ -948,6 +935,12 @@ Office des bâtiments
 Directeur gestion et valorisation
 
 27(35)
+
+7.8
+7.9
+7.10
+7.11
+7.12
 
 Office du registre foncier
 
@@ -1009,6 +1002,7 @@ Département de l'intérieur, de la mobilité et de l'environnement (35)
 8.19
 8.20
 8.21
+
 8.22
 9.
 
@@ -1136,12 +1130,11 @@ Direction générale du génie civil
 
 Directeur
 
-28(35)
-
 Direction générale du génie civil
 
 Directeur
 
+28(35)
 27(35)
 
 Département de la solidarité et de l’emploi
@@ -1156,6 +1149,8 @@ Département de la solidarité et de l’emploi
 9.9
 
 9.10
+9.11
+9.12
 
 32
 
@@ -1205,6 +1200,18 @@ OCIRT
 
 Directeur général
 
+Secrétariat général
+
+Directeur des systèmes d'information
+
+27(31)
+
+Office cantonal de l'emploi
+
+Directeur ORP
+
+27(34)
+
 27
 
 27
@@ -1213,8 +1220,6 @@ Directeur général
 31
 27
 
-9.11
-9.12
 10.
 10.1
 10.2
@@ -1236,18 +1241,7 @@ Directeur général
 11.2
 11.3
 11.4
-
-Secrétariat général
-
-Directeur des systèmes d'information
-
-27(31)
-
-Office cantonal de l'emploi
-
-Directeur ORP
-
-27(34)
+11.5
 
 Département des affaires régionales, de l'économie et de la santé (28)
 Secrétaire général
@@ -1352,7 +1346,20 @@ Directeur financier Université
 
 28(27)
 
-11.7
+Université
+
+Directeur de la promotion et de la communication de l'université
+
+27(27)
+
+Université
+
+Directeur des affaires juridiques université
+
+Université
+
+Directeur de la division des étudiants et de la formation
+
 12.
 12.1
 12.2
@@ -1371,25 +1378,16 @@ Directeur financier Université
 13.6
 
 14.1
+15.
+15.1
+16.
 
 29
 28
 
-Directeur de la promotion et de la communication de l'université
-
 27
 
-27(27)
-
-Université
-
-Directeur des affaires juridiques université
-
 27(29)
-
-Université
-
-Directeur de la division des étudiants et de la formation
 
 28(31)
 
@@ -1467,9 +1465,9 @@ Directeur
 
 Université de Genève
 
-11.5 Université
-
 11.6
+
+11.7
 
 32
 
@@ -1492,16 +1490,42 @@ Directeur général
 
 30
 
-15.
-15.1
-16.
+EMS publics
+Maison de Vessy
+Office cantonal des assurances sociales
+
+Directeur général
+
+27
+
 16.1
 16.2
 16.3
 
-EMS publics
-Maison de Vessy
+Direction
 
+Directeur général
+
+30(29)
+
+CCGC
+
+Directeur
+
+29(29)
+
+Finances
+
+Directeur
+
+27(34)
+
+Directeur adjoint
+
+27(41)
+
+16.4 Direction
+17.
 17.1
 17.2
 17.3
@@ -1541,36 +1565,8 @@ Maison de Vessy
 17.37
 17.38
 17.39
-
-27
-
-Office cantonal des assurances sociales
-Direction
-
-Directeur général
-
-30(29)
-
-CCGC
-
-Directeur
-
-29(29)
-
-Finances
-
-Directeur
-
-27(34)
-
-Directeur adjoint
-
-27(41)
-
-16.4 Direction
-17.
-
-Directeur général
+17.40
+17.41
 
 Hôpitaux universitaires de Genève
 DG – Direction générale
@@ -1729,6 +1725,14 @@ DIG – Unité applicatifs de développement
 
 Responsable unité développement
 
+DIG – Unité architecture technique
+
+Responsable unité architecture technique
+
+AP - Psychopharmacologie clinique
+
+Médecin adjoint agrégé
+
 32
 28
 27
@@ -1768,9 +1772,9 @@ Responsable unité développement
 28
 27
 27
+27
+28
 
-17.40
-17.41
 17.42
 17.43
 17.44
@@ -1778,44 +1782,7 @@ Responsable unité développement
 17.46
 17.47
 17.48
-
-DIG – Unité architecture technique
-
-Responsable unité architecture technique
-
-AP - Psychopharmacologie clinique
-
-Médecin adjoint agrégé
-
-AP – Unité d'anesthésie chir. ambulatoire
-
-Médecin adjoint agrégé
-
-AP – un anest pédiatrie
-
-Médecin adjoint agrégé resp. d’unité
-
-AP – Clinique des soins intensifs
-
-Médecin chef de service
-
-AP – Secteur chirurgie cardio-vasculaire et thorac.
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie digestive et urologie
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie digestive et urologie
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie orthopédique
-
-Médecin adjoint agrégé
-
-17.49 CH – Clinique de chirurgie cardio-vasculaire n-c
+17.49
 17.50
 17.51
 17.52
@@ -1852,6 +1819,37 @@ Médecin adjoint agrégé
 17.83
 17.84
 17.85
+17.86
+
+AP – Unité d'anesthésie chir. ambulatoire
+
+Médecin adjoint agrégé
+
+AP – un anest pédiatrie
+
+Médecin adjoint agrégé resp. d’unité
+
+AP – Clinique des soins intensifs
+
+Médecin chef de service
+
+AP – Secteur chirurgie cardio-vasculaire et thorac.
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie digestive et urologie
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie digestive et urologie
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie orthopédique
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie cardio-vasculaire n-c
 
 Médecin chef de service
 
@@ -1999,55 +1997,63 @@ RG – Etat-major maladies osseuses
 
 Médecin chef de service
 
-27
-28
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
+RG – Etat-major service de gériatrie
 
-17.86
+Médecin chef de service
+
+RG – Médecins – Service de gériatrie
+
+Médecin adjoint agrégé
+
 17.87
+
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+27
+
 17.88
 17.89
 17.90
@@ -2078,7 +2084,6 @@ Médecin chef de service
 17.115
 17.116
 17.117
-
 17.118
 17.119
 17.120
@@ -2093,14 +2098,8 @@ Médecin chef de service
 17.129
 17.130
 17.131
-
-RG – Etat-major service de gériatrie
-
-Médecin chef de service
-
-RG – Médecins – Service de gériatrie
-
-Médecin adjoint agrégé
+17.132
+17.133
 
 RG – Cabinet dentaire Trois-Chêne
 
@@ -2278,39 +2277,44 @@ MC – Consultations interdiscipl. méd. prév., violen
 
 Médecin adjoint agrégé
 
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
+MC – Unité de chirurgie d'accueil et d'urgences
 
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+MC – Direction / enseignement
+
+Médecin adjoint resp. d’unité + univ.
+
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
 28
 28
 28
@@ -2323,11 +2327,11 @@ Médecin adjoint agrégé
 28
 28
 28
+27
+27
 27
 27
 
-17.132
-17.133
 17.134
 17.135
 17.136
@@ -2372,14 +2376,8 @@ Médecin adjoint agrégé
 17.175
 17.176
 17.177
-
-MC – Unité de chirurgie d'accueil et d'urgences
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-MC – Direction / enseignement
-
-Médecin adjoint resp. d’unité + univ.
+17.178
+17.179
 
 MC – Unité de médecine forensique
 
@@ -2557,8 +2555,14 @@ NS – Neurochirurgie – « INV »
 
 Médecin chef de service
 
-27
-27
+NS – Unité d'évaluation préchirurgicale de l'épile
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Ophtalmologie – « INV »
+
+Médecin adjoint agrégé resp. d’unité
+
 27
 27
 28
@@ -2599,13 +2603,13 @@ Médecin chef de service
 27
 27
 27
+28
+28
 28
 28
 28
 28
 
-17.178
-17.179
 17.180
 17.181
 17.182
@@ -2617,47 +2621,7 @@ Médecin chef de service
 17.188
 17.189
 17.190
-
 17.191
-17.192
-17.193
-17.194
-17.195
-17.196
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
-17.203
-17.204
-17.205
-17.206
-17.207
-17.208
-17.209
-17.210
-17.211
-17.212
-18.
-18.1
-18.2
-19.
-19.1
-19.2
-
-28
-
-NS – Unité d'évaluation préchirurgicale de l'épile
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Ophtalmologie – « INV »
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Policlinique de neurologie
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2829,21 +2793,52 @@ Directeur
 
 29(34)
 
+17.192
+
+17.193
+17.194
+17.195
+17.196
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+17.205
+17.206
+17.207
+17.208
+17.209
+17.210
+17.211
+17.212
+18.
+18.1
+18.2
+19.
+19.1
+19.2
+
 28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
+
+NS – Policlinique de neurologie
 
 28
 28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+
 28
 28
 28
@@ -2883,10 +2878,6 @@ IMAD(37)
 
 Directeur des systèmes d'information
 
-31
-29
-27
-
 20.4
 
 IMAD(37)
@@ -2898,6 +2889,12 @@ Directeur financier
 IMAD(37)
 
 Directeur des pratiques professionnelles
+
+31
+29
+27
+27
+27
 
 20.6
 
@@ -2934,12 +2931,11 @@ Directeur-adjoint des prestations
 Fondation pour les terrains industriels de Genève
 
 21.1
+
 21.2
 22.
 22.1
 
-27
-27
 27
 
 31
@@ -3088,6 +3084,8 @@ n.t. : annexe (4.23, 11.1, 18.1, 19.1)
 41. n. : annexe (2.7, 2.8, 2.9, 2.10, 2.11, 6.30, 6.31, 7.13, 13.7, 16.4);
 09.10.2013
 n.t. : annexe (2.2)
+42. n.t. : 13E/1
+11.12.2013
 
 01.02.1982
 
@@ -3138,3 +3136,4 @@ Modifications et commentaire :
 15.05.2013
 05.06.2013
 16.10.2013
+18.12.2013
