@@ -1,246 +1,206 @@
 ---
 jurisdiction: "NE"
 number: "821.121.20"
-title: "Arrêté d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à charge de l'assurance-maladie obligatoire"
+title: "Arrêté d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54242/fr"
+version: "2013-12-18"
+source: "https://www.lexfind.ch/tolv/226233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10196"
 format: "pdf"
 ---
 
 821.121.20
-24
-mars
-2010
+18
+décembre
+2013
 
-Arrêté d'application
-de l'ordonnance sur la limitation de l'admission des
-fournisseurs de prestations à pratiquer à charge de
-l'assurance-maladie obligatoire
+Arrêté
+d'application de l'ordonnance sur la limitation de
+l'admission des fournisseurs de prestations à pratiquer à
+la charge de l'assurance-maladie obligatoire
 
-Etat au
-er
-1 août 2013
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 55a de la loi fédérale sur l'assurance-maladie, du 18 mars 19941)
-(ci-après: LAMal);
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu l'article 55a de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars
+19941);
 vu l'ordonnance sur la limitation de l'admission des fournisseurs de prestations
 à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF), du 3 juillet
-20022);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
-des affaires sociales,
+20132);
+sur la proposition du conseiller d'Etat, chef du Département des finances et de
+la santé,
 arrête:
+But
 
-Buts
-
-Article premier Le présent arrêté a pour buts:
-a) de définir le champ d’application personnel de la limitation de l'admission à
-pratiquer à la charge de l'assurance-maladie obligatoire;
-b) de définir les exceptions à la limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
-c) de régler la procédure applicable aux admissions exceptionnelles de
-fournisseurs de prestations (exceptions) soumis au régime général de la
-limitation;
-d) de fixer les modalités d'application relatives à l'expiration de l'admission à
-pratiquer à la charge de l'assurance-maladie obligatoire.
+Article premier Le présent arrêté a pour but de fixer les modalités
+d'application des dispositions fédérales relatives à la limitation de l'admission
+des médecins à pratiquer à la charge de l'assurance-maladie obligatoire.
 
 Principe
 
-Art. 23) 1Les fournisseurs de prestations au sens des articles 36 et 37 de la loi
-fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994, exerçant à titre
+Art. 2 1Sont soumis à la limitation de l’admission à pratiquer à charge de
+l’assurance-maladie obligatoire (ci-après: AOS) les médecins au sens de
+l'article 36 de la loi fédérale sur l'assurance-maladie (LAMal) exerçant à titre
 dépendant ou indépendant au sens de la législation en matière d'assurances
-sociales, ainsi que les médecins actifs au sein d’institutions de soins
-ambulatoires au sens de l’article 36a LAMal ou dans le domaine ambulatoire
-des hôpitaux au sens de l’article 39 LAMal (ci-après les fournisseurs de
-prestations), sont en principe soumis à la limitation de l’admission à pratiquer à
-charge de l’assurance-maladie obligatoire.
+sociales et sous leur propre responsabilité, dans un cabinet médical, au sein
+d’institutions de soins ambulatoires au sens de l’article 36a LAMal ou dans le
+domaine ambulatoire des hôpitaux au sens de l’article 39 LAMal.
+L’admission à pratiquer des médecins au sens de l’alinéa 1 peut être assortie
+de conditions.
 2
 
-L’admission à pratiquer des fournisseurs de prestations au sens de l’alinéa 1
-peut être assortie de conditions.
+3
 
-o
+Le département en charge de la santé (ci-après: le département) peut
+dépasser les limites fixées à l’annexe 1 de l'ordonnance sur la limitation de
+l'admission des fournisseurs de prestations à pratiquer à la charge de
+l'assurance-maladie obligatoire (OLAF), du 3 juillet 2013.
+Exceptions
 
-FO 2010 N 12
-1)
-RS 832.10
-2)
-RS 832.103
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Art. 3 Sont admis, sans limitation, à pratiquer à charge de l'AOS:
+a) les médecins qui ont exercé pendant au moins trois ans dans un
+établissement suisse de formation reconnu (art. 55a, al.2 LAMal);
+b) les médecins suivant une formation postgrade accréditée, toutes spécialités
+confondues;
+c) les médecins admis à pratiquer à charge de l'AOS avant l’entrée en vigueur
+du présent arrêté. L'article 8 est réservé;
+
+FO 2013 No 51
+1) RS 832.10; RO 2013 2065
+2) RS 832.103
 
 1
 
 821.121.20
-3
+d) les médecins qui ont exercé au sein d'une institution de soins ambulatoires
+(art. 36a LAMal) ou dans le domaine ambulatoire d'un hôpital (art. 39
+LAMal) avant l'entrée en vigueur du présent arrêté, s'ils continuent d'exercer
+au sein de la même institution ou dans le domaine ambulatoire du même
+hôpital.
+Preuve du besoin
 
-Le Département des finances et de la santé (ci-après: le département)
-augmente de manière appropriée les limites fixées à l’annexe 1 de
-l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à
-pratiquer à la charge de l'assurance-maladie obligatoire (OLAF), du 3 juillet
-2002.
-Exceptions
-générales
+Art. 4 Les médecins soumis à la limitation de l'admission et qui souhaitent
+pratiquer à charge de l'AOS doivent démontrer qu'ils pallient à l'insuffisance de
+la couverture des besoins de la population dans une région donnée, dans une
+spécialité donnée ou dans les deux à la fois; dans ce cas, l'autorisation de
+pratiquer à la charge de l'AOS est limitée à la région, à la spécialité en
+question, ou aux deux à la fois.
 
-Art. 3 1Les catégories suivantes de fournisseurs de prestations sont admises
-sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire:
-a) les médecins au bénéfice d’un des titres postgrades suivants (art. 55, al. 1,
-let. a à d LAMal):
-– médecine générale;
-– médecin praticien, pour autant que le praticien concerné ne soit pas au
-bénéfice d’un autre titre postgrade;
-– médecine interne, pour autant que le praticien concerné ne soit pas au
-bénéfice d’un autre titre postgrade;
-– pédiatrie;
-b) les médecins-assistants et les chefs de clinique, toutes spécialités
-confondues, exerçant dans le domaine ambulatoire des hôpitaux au sens
-de l’article 39 LAMal;
-c) les médecins-dentistes;
-d) les pharmaciens.
-2
+Compétences
+supplémentaires
+requises
 
-La limitation de l'admission à pratiquer à la charge de l'assurance-maladie
-obligatoire ne concerne pas l’activité des médecins qui, jusqu’à l’entrée en
-vigueur du présent arrêté, pratiquaient au sein d’une institution au sens de
-l’article 36a LAMal ou dans le domaine ambulatoire d’un hôpital au sens de
-l’article 39 LAMal et qui continuent d’y exercer.
-3Les
-
-admissions à pratiquer existant avant l’entrée en vigueur du présent
-arrêté restent valables. L'article 7, alinéas 2 à 4, est réservé.
-Exception
-particulière
-
-Art. 4 Les fournisseurs de prestations soumis à la limitation de l'admission ne
-peuvent se prévaloir d'une exception (admission exceptionnelle) que s'ils
-pallient l'insuffisance de la couverture des besoins de la population dans une
-région et/ou dans une spécialité donnée; dans ce cas, l'autorisation de
-pratiquer à la charge de l'assurance obligatoire est limitée à la région et/ou la
-spécialité en question.
+Art. 5 Les médecins soumis à limitation au sens de l'article 4 doivent
+démontrer:
+a) avoir suivi une formation reconnue sur les systèmes suisses de santé et
+d'assurances sociales, et;
+b) maîtriser la langue française.
 
 Procédure
 d’admission
 
-Art. 54) 1Le fournisseur de prestations qui entend se prévaloir d'une exception
-au sens de l'article 4 doit s'adresser au département, par l’intermédiaire du
-service cantonal de la santé publique (ci-après: le service).
-2Avant
-
-de se prononcer, le département peut requérir l'avis de la Société
-neuchâteloise de médecine (SNM) ou de l’association professionnelle de la
-spécialité concernée ainsi que de santésuisse.
-3La décision du département est communiquée à l'intéressé ainsi qu'à la SNM
-
-et à santésuisse.
-
-4)
-
+Art. 6 1La demande d'autorisation de pratiquer à la charge de l'AOS doit être
+adressée au département, par l’intermédiaire du service cantonal de la santé
+publique (ci-après: le service).
 2
 
-er
+Avant de se prononcer, le département peut requérir l'avis de la Société
+neuchâteloise de médecine (ci-après: SNM).
+3
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-
-821.121.20
-4La
-
-décision peut faire l'objet d'un recours auprès du Tribunal cantonal. La
-procédure et les voies de droit sont régies par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19795).
+La décision du département est communiquée à l'intéressé, à la SNM, ainsi
+qu'aux assureurs par l'intermédiaire de leur société faîtière.
 Devoir
 d’information
 
-Art. 6 1Les institutions au sens de l’article 36a LAMal doivent communiquer
-au service, dans les 60 jours à compter de l’entrée en vigueur du présent
-arrêté, le nombre de médecins soumis à limitation en vertu du présent arrêté
-exerçant en leur sein, leur période d’embauche et les catégories (spécialités)
-au sens de l’annexe 1 de l’OLAF dans laquelle ils exercent.
-2Les hôpitaux au sens de l’article 39 LAMal doivent communiquer au service,
+Art. 7 1Les institutions de soins ambulatoires (art. 36a LAMal) et les hôpitaux
+(art. 39 LAMal) pour leur domaine ambulatoire annoncent au service, dans un
+délai d'un mois, tout changement relatif aux médecins soumis à la limitation en
+vertu du présent arrêté.
+2
 
-dans les 60 jours à compter de l’entrée en vigueur du présent arrêté, le
-nombre de médecins soumis à limitation en vertu du présent arrêté exerçant
-dans le domaine ambulatoire, leur période d’embauche, les catégories
-(spécialités) au sens de l’annexe 1 de l’OLAF dans laquelle ils exercent, ainsi
-que le taux d’activité qu’ils consacrent au domaine ambulatoire.
-3Toute modification du nombre de médecins soumis à limitation en vertu du
+Les modifications à annoncer concernent notamment:
 
-présent arrêté exerçant dans une institution de soins ambulatoires visée à
-l’article 36a LAMal ou dans le domaine ambulatoire d’un hôpital au sens de
-l’article 39 LAMal, de leur période d’embauche ou des catégories (spécialités)
-au sens de l’annexe 1 de l’OLAF dans laquelle ils exercent ou de leur taux
-d’activité, doit être annoncée dans le délai d’un mois au service par l’institution
-concernée.
-4Le
-
-département, par l’intermédiaire du service, est habilité à solliciter toute
+- le nombre de médecins;
+- la période d'engagement;
+- le taux d'occupation dans les catégories (spécialités) au sens de l’annexe 1
+de l’OLAF.
+Le département, par l’intermédiaire du service, est habilité à solliciter toute
 autre information utile auprès des institutions de soins ambulatoires et des
-hôpitaux en lien avec l’objet du présent arrêté.
+hôpitaux pour leur domaine ambulatoire en lien avec l’objet du présent arrêté.
+3
+
 Expiration de
 l'admission
 
-Art. 7 1Le fournisseur de prestations au bénéfice d'une admission au sens de
-l'article 4 doit en faire usage dans un délai de 12 mois après sa délivrance. A
-défaut, l'admission est automatiquement caduque.
+Art. 8 1Le médecin au bénéfice d'une admission au sens de l'article 4 doit en
+faire usage dans un délai de six mois après sa délivrance. A défaut,
+l'admission devient automatiquement caduque.
 2
 
-Le fournisseur de prestations qui exerce en institution de soins ambulatoires
-visée à l'article 36a LAMal ou dans le domaine ambulatoire des hôpitaux au
-sens de l'article 39 LAMal doit démontrer que la condition posée à l'alinéa 1 est
-satisfaite.
-3Le fournisseur de prestations admis à pratiquer à la charge de l'assurance-
-
-maladie obligatoire avant le 1er janvier 2010 est également soumis au délai de
-12 mois fixé à l'alinéa 1. Dans ce cas, le délai commence à courir dès l'entrée
-en vigueur du présent arrêté.
-4Fait
-
-usage de son admission à pratiquer à charge de l’assurance-maladie
-obligatoire au sens du présent arrêté, le fournisseur de prestations qui dispose
-d’un numéro de code créancier en vigueur à l’échéance du délai de 12 mois
-fixé à l'alinéa 1.
-5Tout fournisseur de prestations qui ne peut pas respecter le délai de 12 mois
-
-fixé à l'alinéa 1 peut en demander la prolongation au département. La
-demande doit être formulée par écrit et être motivée. Le département
-n'accorde la prolongation que si elle est fondée sur de justes motifs comme
-une maladie, une maternité ou une formation postgraduée.
-
-5)
-
-RSN 152.130
-
+Le médecin qui exerce en institution de soins ambulatoires (36a LAMal) ou
+dans le domaine ambulatoire des hôpitaux (39 LAMal) doit démontrer que la
+condition posée à l'alinéa 1 est satisfaite.
 3
 
-821.121.20
-6La décision rendue par le département est communiquée aux intéressés au
+Le médecin admis à pratiquer à la charge de l'AOS avant l'entrée en vigueur
+du présent arrêté est également soumis au délai de six mois fixé à l'alinéa 1.
 
-sens de l'article 5, alinéa 3. Elle peut faire l'objet d'un recours selon les
-modalités prévues à l'article 5, alinéa 4.
+2
+
+821.121.20
+Dans ce cas, le délai commence à courir dès l'entrée en vigueur du présent
+arrêté.
+Fait usage de son admission à pratiquer à charge de l’AOS au sens du
+présent arrêté le médecin qui a facturé des prestations à charge de la LAMal à
+l’échéance du délai de six mois fixé à l'alinéa 1.
+4
+
+Prolongation de
+l'admission
+
+Art. 9 1Sur demande écrite et motivée du médecin, le département peut, pour
+de justes motifs tels que la maladie, la maternité ou le suivi d'une formation
+postgrade, prolonger le délai prévu à l'article 8, alinéa 1.
+2
+
+La décision du département est notifiée aux intéressés conformément à
+l'article 6, alinéa 3.
+Emoluments
+
+Art. 10 1Un émolument de 300 francs est perçu lors de l'octroi d'une
+autorisation de pratiquer à charge de l'AOS.
+2
+
+Un émolument de 100 francs est perçu pour l'octroi d'une prolongation du
+délai selon l'article 9.
+Voies de droit
+
+Art. 11 Les décisions du département peuvent faire l'objet d'un recours
+auprès du Tribunal cantonal. La procédure et les voies de droit sont régies par
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793).
+
 Abrogation
 
-Art. 8 Le présent arrêté abroge l'arrêté d'application de l'ordonnance sur la
+Art. 12 Le présent arrêté abroge l'arrêté d'application de l'ordonnance sur la
 limitation de l'admission des fournisseurs de prestations à pratiquer à charge
-de l'assurance-maladie obligatoire, du 27 juin 20056).
+de l'assurance-maladie obligatoire, du 24 mars 20104).
 
 Entrée en vigueur
 
-Art. 9
+Art. 13
 
-1Le présent arrêté entre en vigueur le 1er avril 2010.
+1
 
-2Il sera publié
+Le présent arrêté entre en vigueur le 18 décembre 2013.
 
-neuchâteloise.
+2
 
-6)
+Il sera publié dans la Feuille officielle et publié sur le site du service cantonal
+de la santé publique.
 
-4
+3)
+4)
 
-FO 2005 N° 49
+RSN 152.130
+FO 2010 N° 12
 
-dans la Feuille officielle et inséré au Recueil de la législation
+3
