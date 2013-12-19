@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131115-it-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ che istituisce provvedimenti nei confronti della Liberia
 
 946.231.16
 
-del 19 gennaio 2005 (Stato 15 novembre 2013)
+del 19 gennaio 2005 (Stato 20 dicembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -143,7 +143,7 @@ elencate nell’allegato 2.
 Abrogato dal n. I dell’O del 30 mag. 2007, con effetto dal 5 giu. 2007 (RU 2007 2425).
 Abrogato dal n. I dell’O del 15 nov. 2006, con effetto dal 1° dic. 2006 (RU 2006 4687).
 
-Provvedimenti nei confronti della Liberia
+Provvedimenti nei confronti della Liberia. O
 
 946.231.16
 
@@ -245,7 +245,7 @@ Introdotto dal n. I 8 dell’O del 19 dic. 2012 sulla modifica della pubblicazio
 ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [RU 2001 1686, 2002 3964, 2003 2185 2186]
 
-Provvedimenti nei confronti della Liberia
+Provvedimenti nei confronti della Liberia. O
 
 946.231.16
 Allegato 115
@@ -258,7 +258,7 @@ dalle sanzioni finanziarie
 
 5
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto degli allegati presso il
+Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto degli all. presso il
 settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo
 Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
@@ -275,7 +275,7 @@ Persone fisiche interessate dal divieto di entrata e di transito
 
 6
 
-Non pubblicato nella RU (vedi RU 2013 255 1223 2709 3287 e 4099). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 1223 2709 3287 4099 e 5501). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi.

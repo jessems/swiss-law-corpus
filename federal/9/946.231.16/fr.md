@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131115-fr-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 15 novembre 2013)
+du 19 janvier 2005 (Etat le 20 décembre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -143,7 +143,7 @@ que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 RS 946.202
 RS 514.51
 
-Mesures à l’encontre du Libéria
+Mesures à l’encontre du Libéria. O
 
 946.231.16
 
@@ -263,7 +263,7 @@ Introduit par le ch. I 8 de l’O du 19 déc. 2012 modifiant la publication des 
 relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [RO 2001 1686, 2002 3964, 2003 2185 2186]
 
-Mesures à l’encontre du Libéria
+Mesures à l’encontre du Libéria. O
 
 946.231.16
 Annexe 1
@@ -294,6 +294,6 @@ de transit
 
 6
 
-Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
