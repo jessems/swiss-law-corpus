@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131010/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131010-de-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 10. Oktober 2013)
+vom 19. Januar 2011 (Stand am 20. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -119,7 +119,7 @@ die Durchfuhr von Gütern mit der Exportkontrollnummer 0A001 sowie von
 niedrig angereichertem Uran in fertiggestellten Brennelementen, sofern sie
 ausschliesslich für Leichtwasserreaktoren bestimmt sind, deren Bau vor Dezember 2006 begonnen hat;
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -254,7 +254,7 @@ der Verwendung von Gütern nach Absatz 1 sind verboten.
 
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -390,7 +390,7 @@ Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -548,7 +548,7 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -693,7 +693,7 @@ unterstützen.
 
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 Art. 16
 
@@ -833,7 +833,7 @@ des UNO-Sicherheitsrates und der IAEO in Übereinstimmung mit den Resolutionen
 [AS 2007 403, 2008 1821 4101, 2010 2879 3569]
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -948,7 +948,7 @@ SR 946.202.1. Anhang 2 GKV ist im Internet abrufbar unter:
 www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
 SR 732.11
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1062,7 +1062,7 @@ einer Anfangsrelativpermeabilität (initial relative permeability) grösser/glei
 
 16
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1170,7 +1170,7 @@ Ausscheidungshärtung der Legierung.
 
 1C226
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1265,7 +1265,7 @@ Werkzeugmaschinen, erfasst in Nummer 2B001 oder
 2B201b
 2B001c
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1370,7 +1370,7 @@ Fliessdrückfunktion als Fliessdrückmaschinen betrachtet.
 
 22
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1473,7 +1473,7 @@ a) hergestellt aus einem der folgenden Systeme:
 
 24
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1576,7 +1576,7 @@ Anmerkung: Diese Nummer erfasst nicht Argonionen«Laser», erfasst in Unternumme
 6A005a6
 6A205a
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1690,7 +1690,7 @@ kleiner/gleich 500 W und
 
 6A205d
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1779,7 +1779,7 @@ einer kreisförmigen Normalverteilung den
 Referenznummer
 in Anhang 2 GKV
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1882,7 +1882,7 @@ d) Polychlortrifluorethylen (PCTFE, z.B. Kel-F ®);
 Fassung gemäss Ziff. II Abs. 1 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -1990,7 +1990,7 @@ Anmerkung 1: Für rostfreien Stahl mit mehr als
 
 2B350d
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2097,7 +2097,7 @@ ohne chemisches Aufschliessen des Materials
 
 2B352d
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2216,7 +2216,7 @@ der in Teil A (Güter) aufgeführten Güter erforderlich ist.
 Referenznummer
 in Anhang 2 GKV
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 Anhang 3
@@ -2358,7 +2358,7 @@ Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2450,7 +2450,7 @@ Sprechererkennungs- und Sprecherverarbeitungsausrüstung
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2553,7 +2553,7 @@ von Gesprächsinhalten oder Netzdaten.
 
 946.231.143.6
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 Anhang 454
 (Art. 6 Abs. 1 und 2)
@@ -2676,7 +2676,7 @@ Gesteins- und Lagerstättenformation.
 
 Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2807,7 +2807,7 @@ und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigk
 
 48
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -2947,7 +2947,7 @@ besonders konstruierte Bauteile hierfür,
 
 50
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -3036,7 +3036,7 @@ Das technische Wissen wird in der Form von «technischen Unterlagen» oder
 
 52
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 Anhang 4a55
@@ -3198,7 +3198,7 @@ Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherp
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -3332,7 +3332,7 @@ Ethylen, Propylen, Butylen und Butadien
 
 56
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 Anhang 4c57
@@ -3401,7 +3401,7 @@ Finanzsanktionen richten
 In der AS nicht veröffentlicht (siehe AS 2013 255 955). Der Inhalt des Anhangs kann
 beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
@@ -3415,7 +3415,9 @@ Finanzsanktionen richten
 
 59
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285 5499). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
+werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 59
 

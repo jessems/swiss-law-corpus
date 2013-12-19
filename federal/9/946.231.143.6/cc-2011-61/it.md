@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131010-it-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 10 ottobre 2013)
+del 19 gennaio 2011 (Stato 20 dicembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -116,7 +116,7 @@ b.
 le transazioni commissionate dal programma di Cooperazione tecnica
 dell’Agenzia internazionale per l’energia atomica (AIEA);
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 c.
 
@@ -255,7 +255,7 @@ conto o sotto la loro direzione.
 
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -400,7 +400,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -554,7 +554,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -701,7 +701,7 @@ obbligazioni.
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 Art. 16
 
@@ -847,7 +847,7 @@ ne.
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -965,7 +965,7 @@ www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportaz
 Prodotti industriali > Leggi ed elenchi dei beni).
 RS 732.11
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1107,7 +1107,7 @@ spessore compreso tra 0,05 e 0,1 mm.
 
 1C003a
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1235,7 +1235,7 @@ tungsteno;
 
 1C226
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1351,7 +1351,7 @@ aventi massa superiore a 3 kg
 
 2B119
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1474,7 +1474,7 @@ contatto con la sostanza o le sostanze chimiche trattate
 sono:
 22
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1592,7 +1592,7 @@ b) fatte di acciaio inossidabile e di uno o più materiali
 specificati in II.A2.016a.
 24
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1718,7 +1718,7 @@ superiori a 100;
 
 6A005b
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1832,7 +1832,7 @@ alle voci 6A205d, 0B001h6. e 6A005d.
 
 6A205d
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -1950,7 +1950,7 @@ sono inseriti (integrati) in un’unità singola per
 assicurare migliori prestazioni.
 30
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2067,7 +2067,7 @@ d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
 Nuovo testo giusta il n. II cpv. 1 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2193,7 +2193,7 @@ seguenti:
 
 2B350d
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2316,7 +2316,7 @@ appositamente progettati per le apparecchiature mediche.
 
 36
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2440,7 +2440,7 @@ A9.003a.
 
 38
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2527,7 +2527,7 @@ Prodotti industriali > Leggi ed elenchi dei beni).
 
 40
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2630,7 +2630,7 @@ degli articoli di cui al presente elenco.
 
 42
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 Allegato 3a40
@@ -2784,7 +2784,7 @@ DHCP è la sigla di «Dinamyc Host Configuration Protocol» (protocollo di confi
 SMTP è la sigla di «Simple Mail Transfer Protocol» (protocollo semplice per il trasferimento di posta).
 GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il GPRS).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2856,7 +2856,7 @@ IT 27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
 Aggiornato dal n. II cpv. 2 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -2991,7 +2991,7 @@ B. Raffinazione di greggio e liquefazione di gas naturale
 Scambiatori di calore quali esposti in appresso e loro componenti appositamente progettati:
 a) Scambiatori di calore a piastre (plate-fin) con un rapporto superficie/volume superiore a 500 m2 /m3 , specialmente concepiti per il preraffreddamento del gas naturale;
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -3143,7 +3143,7 @@ appresso:
 
 50
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -3291,7 +3291,7 @@ relativo software appositamente sviluppato.
 
 52
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -3379,7 +3379,7 @@ bitume di petrolio, di catrame minerale o di pece di catrame minerale (ad esempi
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 Allegato 4b57
@@ -3618,7 +3618,7 @@ Etilene, propilene, butilene e butadilene
 
 56
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 Allegato 4c58
@@ -3686,10 +3686,11 @@ organizzazioni interessate dalle sanzioni finanziarie
 58
 
 Non pubblicato nella RU (vedi RU 2013 255 e 955). È possibile ordinare il contenuto
-degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
 economica esterna > Sanzioni / Embarghi.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
@@ -3702,10 +3703,9 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 60
 
-Non pubblicato nella RU (vedi RU 2013 255 955 2155 e 3285). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 e 5499). È possibile ordinare
+il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 59
 
@@ -3722,7 +3722,7 @@ Persone fisiche interessate dalle sanzioni finanziarie
 
 60
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente
+indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
+Embarghi
