@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "843.310"
 title: "Regolamento della Legge d’applicazione della Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist) e della Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN) dell’11 marzo 2008"
 lang: "it"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/127995/it"
+version: "2013-12-20"
+source: "https://www.lexfind.ch/tolv/128002/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22829"
 format: "pdf"
 ---
@@ -40,7 +40,11 @@ b) la ricezione delle segnalazioni e l’attribuzione di compiti d’accertament
 c) la procedura di notifica prevista per i lavoratori dipendenti distaccati (art. 6 LDist), i prestatori
 di servizio indipendenti e i lavoratori dipendenti presso un datore di lavoro svizzero che
 esercitano un’attività lucrativa fino a 3 mesi o 90 giorni lavorativi per anno civile;
-d) la comminazione di sanzioni per violazioni dell’obbligo di notifica di cui all’art. 2 lett. c;
+d) la comminazione di sanzioni per violazioni dell’obbligo di notifica di cui alla lettera c) e per
+violazioni dell’art. 12 cpv. 1 lett. c) LDist, limitatamente ai casi di mancato pagamento
+dell’importo della sanzione amministrativa passata in giudicato a seguito di infrazioni all’art. 6
+1
+LDist;
 e) le decisioni d’esclusione dagli appalti pubblici e di riduzione degli aiuti finanziari (art. 13 LLN);
 f) lo svolgimento dei compiti attribuiti al segretariato permanente della Commissione tripartita
 (art. 5 LLDist-LLN );
@@ -56,25 +60,32 @@ Ufficio dell’ispettorato del lavoro
 Art. 3
 L’UIL è competente per:
 a) i controlli previsti dalla legislazione federale;
-b) la comminazione delle sanzioni previste dagli art. 9 e 12 LDist e delle contravvenzioni giusta
-l’art. 18 LLN;
+b) la comminazione delle sanzioni previste dagli art. 9 e 12 LDist, ad eccezione delle sanzioni di
+competenza dell’USML di cui all’art. 2 lett. d) del presente regolamento, e la comminazione
+2
+delle contravvenzioni giusta l’art. 18 LNN;
 c) la trasmissione degli atti all’autorità penale nei casi previsti dalla legislazione federale (art. 12
 LDist);
-d) i controlli che la legislazione federale attribuisce alla Commissione tripartita per quanto
-riguarda le disposizioni di un contratto normale di lavoro sui salari minimi ai sensi dell’art.
 1
-360a CO;
-e) la denuncia all’autorità penale, in virtù dell’art. 292 CP, per mancato rispetto dei salari minimi
 2
+
+Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+
+d)
+
+e)
+
+i controlli che la legislazione federale attribuisce alla Commissione tripartita per quanto
+riguarda le disposizioni di un contratto normale di lavoro sui salari minimi ai sensi dell’art.
+3
+360a CO;
+la denuncia all’autorità penale, in virtù dell’art. 292 CP, per mancato rispetto dei salari minimi
+4
 obbligatori stabiliti da un CNL ai sensi dell’art. 360a CO.
-1
-
-Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
-
-1
-
 Capitolo secondo:
 Commissione tripartita
+
 Composizione
 1La commissione tripartita è composta di 18 membri: 6 in rappresentanza dei datori di
 Art. 4
@@ -120,20 +131,21 @@ settore.
 Capitolo quarto:
 Disposizioni finali
 Disposizione finale
+
+3
+4
+
+Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
+Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
+
 Art. 11
 Il presente Regolamento, unitamente al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino Ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-3
+5
 vigore.
 
 Pubblicato nel BU 2008, 560.
 
-2
-3
+5
 
-Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
 Entrata in vigore: 26 settembre 2008 - BU 2008, 560.
-
-2
-
-3
