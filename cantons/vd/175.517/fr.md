@@ -3,218 +3,79 @@ jurisdiction: "VD"
 number: "175.517"
 title: "DÉCRET réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/136091/fr"
+version: "2013-12-20"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/175.517?id=1d2f4d77-b58a-4b9f-a946-023d5e9214a9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24292"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 02.10.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2011 (en vigueur)
-
 DÉCRET
-175.517
-réglant les modalités d'application de l'impact financier de la RPT sur les communes
-vaudoises pour la facture sociale
+
+réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale
+
 (DRPTC)
+
 du 2 octobre 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003 A
-vu l'article 17, alinéa 1 de la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale (LOF) B
-vu la loi du 28 juin 2005 sur les péréquations intercommunales (LPIC) C
-vu le décret du 28 juin 2005 fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la loi sur les
-péréquations intercommunales (DLPIC) D
-vu le projet de décret présenté par le Conseil d’Etat
+vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003[^1]
+
+vu l'article 17, alinéa 1 de la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale (LOF)[^2]
+
+vu la loi du 28 juin 2005 sur les péréquations intercommunales (LPIC)[^3]
+
+vu le décret du 28 juin 2005 fixant pour les années 2006, 2007, 2008 et 2009 les modalités d'application de la loi sur les péréquations intercommunales (DLPIC)[^4]
+
+vu le projet de décret présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1 2
-1
+###### Art. 1[^5]
 
-Le présent décret a pour but d'adapter les modalités de financement de la facture sociale pour tenir compte de
-l'accroissement des charges communales découlant de l'entrée en vigueur le 1er janvier 2008 de la Réforme de la
-péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT).
-2
+<sup>1</sup> Le présent décret a pour but d'adapter les modalités de financement de la facture sociale pour tenir compte de l'accroissement des charges communales découlant de l'entrée en vigueur le 1er janvier 2008 de la Réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), ainsi que de l'accord sur les négociations financières canton-communes conclu en 2013.
 
-…
+<sup>2</sup> …
 
-Art. 2 1
-1
+###### Art. 2[^6]
 
-Le montant total à charge des communes en application de l'article 17 LOF Asera réduit d'un montant de 38 Mios de francs
-qui sera pris en charge par l'Etat.
-2
+<sup>1</sup> Le montant total à charge des communes en application de l'article 17 LOF[^2] est réduit comme suit :
 
-La réduction opérée selon l'alinéa premier est diminuée du montant de la charge résultant pour l'Etat de l'application de
-l'article 17a LOF ; la Plate-forme canton-communes mise en place par le Conseil d'Etat est chargée de la validation prévue
-par la disposition précitée.
-Art. 3 2
+- a. pour l'année 2013, d'un montant de 20,9 mios de francs ;
+- b. pour les années 2014 et 2015, la réduction annuelle en faveur des communes est de 10,9 mios de francs par année ;
+- c. pour l'année 2016, la réduction annuelle en faveur des communes est de 5,9 mios de francs ;
+- d. pour l'année 2017, la réduction annuelle en faveur des communes est de 900'000 francs ;
+- e. pour l'année 2018, la réduction annuelle en faveur des communes est de 10 mios de francs ;
+- f. pour l'année 2019, la réduction annuelle en faveur des communes est de 5 mios de francs ;
+- g. il n'y a plus de réduction du montant total à charge des communes dès 2020.
 
-…
+<sup>2</sup> …
 
-Art. 4 2
+###### Art. 3 …[^7]
 
-…
+###### Art. 4 …[^8]
 
-2
+###### Art. 5 …[^9]
 
-…
+###### Art. 6 …[^10]
 
-Art. 6 2
+###### Art. 7 …[^11]
 
-…
+###### Art. 8 …[^12]
 
-Art. 7 2
+###### Art. 9
 
-…
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Art. 5
-
-Art. 8
-1
-
-Dès le 1er janvier 2018, le montant total à charge des communes en application de l'article 17 LOF Asera réduit d'un
-montant supplémentaire de 14,1 Mios de francs qui sera pris en charge par l’Etat.
-Art. 9
-1
-
-Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
-lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.2008
-
-en vigueur
-Etat au 01.01.2011
-
-Tableau des modifications ( DRPTC )
-
-175.517
-
-Décret réglant les modalités d'application de l'impact financier de la Actes liés
-RPT sur les communes vaudoises pour la facture sociale (DRPTC)
-
-175.517-01
-
-du 02.10.2007
-
-(RA/FAO 26.10.2007)
-
-ev le 01.01.2008
-
-(RA/FAO 18.12.2007)
-
-modif. en
-
-(RA/FAO 25/29.12.2009)
-
-ev le 01.01.2010
-
-(RA/FAO 19.02.2010)
-
-bloc le 09.12.2009
-Actes liés
-Art.
-2
-
-Alinéa(s)
-2
-
-175.517-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Introduction
-
-(RA/FAO 22.06.2010)
-
-historique
-
-ev le 01.01.2011
-
-(RA/FAO 17.08.2010)
-
-bloc le 15.06.2010
-Actes liés
-Art.
-1
-
-Alinéa(s)
-1
-
-1
-
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Abrogation
-
-historique
-
-3
-
-Abrogation
-
-historique
-
-4
-
-Abrogation
-
-historique
-
-5
-
-Abrogation
-
-historique
-
-6
-
-Abrogation
-
-historique
-
-7
-
-Abrogation
-
-historique
-
-Tableau des commentaires (DRPTC)
-
-175.517
-
-en vigueur
-
-lien vers acte en vigueur
-
-Décret réglant les modalités d'application de l'impact financier de la RPT sur les
-communes vaudoises pour la facture sociale (DRPTC)
-du 02.10.2007
-
-Préambule
-Comm. A : Constitution du canton de Vaud du 14.03.2003 (RSV 101.01)
-Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
-Comm. C : Loi du 15.06.2010 sur les péréquations intercommunales (RSV 175.51)
-Comm. D : Décret du 2815.06.2010 ﬁxant pour les années 2011 à 2018 les modalités d'application de la
-loi sur les péréquations inteercommunales (RSV 175.515)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^3]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+[^4]: Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations inteercommunales (BLV 175.515)
+[^5]: Historique: Modif. 2 du 15.06.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011) / Modif. 3 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 20.12.2013)
+[^6]: Historique: Modif. 1 du 09.12.2009 (Introduction Al. 2; entrée en vigueur au 01.01.2010) / Modif. 3 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 20.12.2013; Abrogation Al. 2; entrée en vigueur au 20.12.2013)
+[^7]: Historique: Modif. 2 du 15.06.2010 (Abrogation Art. 3; entrée en vigueur au 01.01.2011)
+[^8]: Historique: Modif. 2 du 15.06.2010 (Abrogation Art. 4; entrée en vigueur au 01.01.2011)
+[^9]: Historique: Modif. 2 du 15.06.2010 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
+[^10]: Historique: Modif. 2 du 15.06.2010 (Abrogation Art. 6; entrée en vigueur au 01.01.2011)
+[^11]: Historique: Modif. 2 du 15.06.2010 (Abrogation Art. 7; entrée en vigueur au 01.01.2011)
+[^12]: Historique: Modif. 3 du 05.11.2013 (Abrogation Art. 8; entrée en vigueur au 20.12.2013)
