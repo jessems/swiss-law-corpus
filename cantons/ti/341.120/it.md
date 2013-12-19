@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "341.120"
 title: "Regolamento sull’esecuzione della pena nella forma degli arresti domiciliari"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/99916/it"
+version: "2013-12-20"
+source: "https://www.lexfind.ch/tolv/99919/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19518"
 format: "pdf"
 ---
@@ -29,17 +29,18 @@ Una pena può essere scontata nella forma degli arresti domiciliari, con l’acc
 persona condannata, quando si tratti:
 a) di pene privative di libertà di breve durata (da 20 giorni a 12 mesi; in seguito dette «pene di
 breve durata»);
-b) di altre pene, durante il periodo di semilibertà, per la durata compresa fra un mese e un anno
+b) di altre pene, durante il periodo di lavoro esterno, per la durata compresa fra un mese e un
 1
-(in seguito «regime di fine pena»).
+anno (in seguito «regime di fine pena»).
 Autorizzazione agli arresti domiciliari
 1Su richiesta, il condannato ai sensi dell’art. 1 può essere autorizzato ad eseguire la
 Art. 2
 pena nella forma degli arresti domiciliari se, in ragione del suo carattere e dei suoi precedenti,
 risulta capace di rispettarne le condizioni.
 2L’autorizzazione è concessa a condizione che il condannato e le persone che vivono con lui
-diano il loro accordo, che ci sia un domicilio fisso con un collegamento telefonico e elettrico e che
-il condannato eserciti un’attività riconosciuta.
+diano il loro accordo, che ci sia un domicilio fisso e che il condannato eserciti un’attività
+2
+riconosciuta.
 Natura degli arresti domiciliari
 Art. 3
 Il condannato, durante il suo tempo libero e di riposo, è sottoposto agli arresti
@@ -51,42 +52,51 @@ Art. 4
 3Una sospensione provvisoria può essere accordata per motivi gravi.
 Capitolo II
 Procedura
-Procedura
-2
-1La Divisione della giustizia (Divisione) convoca il condannato ed esamina con lui le
-Art. 5
-modalità degli arresti domiciliari, statuisce sulla sua domanda fissando segnatamente le date di
-esecuzione.
-2La Divisione informa il condannato sul regolamento e sull’assistenza sociale volontaria.
-Contratto
 3
-Art. 6
-La Divisione stipula con il condannato un contratto che precisa le condizioni alle quali
-quest’ultimo è sottoposto e le norme di condotta che gli sono imposte.
 
-1
-
-Lett. modificata dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-3
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-2
-
-1
-
-Modifica della decisione
+Competenza
 4
-Art. 7
-La decisione della Divisione può essere modificata nel corso dell’esecuzione della pena
-in presenza di un grave motivo.
-Pena soggetta alla liberazione condizionale
+1Il Giudice dei provvedimenti coercitivi (GPC) è competente ad autorizzare l’esecuzione
+Art. 5
+della pena nella forma degli arresti domiciliari.
+2Il GPC statuisce sulla domanda del condannato, che deve essere presentata dopo il passaggio in
+giudicato della sentenza di condanna, e si esprime sul principio dell’autorizzazione degli arresti
+domiciliari; nel caso dell’esecuzione in regime di fine pena, il GPC raccoglie il preavviso della
+Direzione delle strutture carcerarie e dell’Ufficio dell’assistenza riabilitativa.
+1
+
+Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2006, 127.
+2
+Cpv. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+3
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+4
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+
 5
+
+Delega alla Divisione della giustizia
+6
+Art. 6
+Il GPC può delegare al servizio della Divisione della giustizia il compito di definire le
+condizioni e le norme di condotta alle quali il condannato è sottoposto.
+Art. 7
+
+7
+
+La decisione può essere modificata se le circostanze lo esigono.
+8
+
+Procedura applicabile
+9
 Art. 7a
-Qualora la pena privativa di libertà di breve durata sia soggetta alla liberazione
-condizionale, la Divisione, se reputa che siano adempiuti i presupposti per sottoporre il
-condannato all’assistenza riabilitativa, segnala il caso al Patronato.
+La procedura è retta dalla legge sull’esecuzione delle pene e delle misure per gli adulti
+del 20 aprile 2010.
 Capitolo III
-Responsabilità, assicurazione contro gli infortuni, spese
+10
+Esecuzione, contratto, controllo e interruzione
 Responsabilità civile
 Art. 8
 Lo Stato non risponde del danno causato a terzi da un condannato agli arresti
@@ -97,60 +107,82 @@ Il condannato che esegue una pena nella forma degli arresti domiciliari non è
 assicurato contro gli infortuni da parte dello Stato.
 Partecipazione alle spese
 Art. 10
-Il condannato partecipa alle spese di sorveglianza elettronica in ragione di 10.-- (dieci)
+Il condannato partecipa alle spese di sorveglianza elettronica in ragione di 10.– (dieci)
 franchi al giorno.
 Capitolo IV
 Controllo, sospensione e interruzioni
-Informazioni
-6
-Art. 11
-L’incaricato della sorveglianza degli arresti domiciliari informa senza indugio la
-Divisione di qualsiasi violazione del contratto e sugli incidenti causati o subiti dal condannato.
-Controllo
-7
-Art. 12
-La Divisione controlla l’esecuzione della decisione e, se è il caso, si reca sul luogo di
-domicilio del condannato.
-Sospensione, interruzione
-8
-1Se il condannato non rispetta le condizioni fissate o non si dimostra motivato durante
-Art. 13
-l’esecuzione agli arresti domiciliari, la Divisione può sospendere la sua applicazione.
-2Nel caso dell’esecuzione nel regime di fine pena, la Divisione sente preventivamente il Patronato
-e la Direzione delle strutture carcerarie.
-3La Divisione intima al condannato prima di tutto un avvertimento formale e può, dopo averlo
-sentito, ordinare l’interruzione degli arresti domiciliari. La Divisione può anche modificare le regole
-di condotta imposte al condannato.
-4La sospensione e l’interruzione degli arresti domiciliari possono ugualmente essere ordinate per
-ragioni non direttamente imputabili al condannato.
-5L’interruzione può essere decisa, in casi gravi, senza preavviso.
-Esecuzione del saldo di pena
-9
-1Se il condannato rinuncia all’esecuzione della pena nella forma degli arresti
-Art. 14
-domiciliari, la pena residua viene eseguita, a breve termine, secondo un regime definito dal
-10
-Giudice dell’applicazione della pena.
-2In caso di interruzione degli arresti domiciliari, la pena residua viene eseguita in regime ordinario
-o di fine pena.
-4
+11
 
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-6
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-7
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-8
-Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
-9
-Art. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
-10
-Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 562.
+Competenza e contratto
+12
+1L’esecuzione e la sorveglianza degli arresti domiciliari competono a un collaboratore
+Art. 11
+della Divisione della giustizia.
+2L’incaricato della sorveglianza stipula con il condannato un contratto, che fissa le modalità degli
+arresti domiciliari e le date di esecuzione e che precisa le norme di condotta imposte al
+condannato.
+3L’incaricato della sorveglianza informa il condannato sul regolamento e sull’assistenza sociale
+volontaria.
+13
+
+Controllo e informazione
+14
+1L’incaricato della sorveglianza controlla l’esecuzione della decisione e, se è il caso, si
+Art. 12
+reca nel luogo di domicilio del condannato.
+2L’incaricato della sorveglianza informa senza indugio il GPC di qualsiasi violazione del contratto.
+Interruzione
 5
 
-2
+15
 
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+7
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+8
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+9
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+10
+Titolo modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+11
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+12
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+13
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+14
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+15
+Nota marginale modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+6
+
+16
+
+1Se il condannato non rispetta le condizioni fissate, il GPC può interrompere
+Art. 13
+l’applicazione degli arresti domiciliari.
+2…
+3…
+4L’interruzione degli arresti domiciliari può ugualmente essere ordinata per ragioni non
+direttamente imputabili al condannato.
+5L’interruzione può essere decisa, qualora vi sia seriamente da attendersi che il condannato possa
+commettere nuovi reati o in altri casi gravi, senza preavviso; in una simila evenienza, il GPC
+ripristina immediatamente l’esecuzione della pena in carcere chiuso.
+
+Esecuzione del saldo di pena
+17
+1Se il condannato rinuncia all’esecuzione della pena nella forma degli arresti
+Art. 14
+domiciliari, la pena residua viene eseguita, a breve termine, secondo un regime definito dal GPC.
+2In caso di interruzione degli arresti domiciliari, la pena residua viene eseguita in regime ordinario
+o di fine pena; è riservato l’art. 13 cpv. 5.
 Capitolo V
 Agevolazioni
 Tempo libero
@@ -160,8 +192,7 @@ a) per pene di breve durata:
 il I mese
 4 ore al sabato
 4 ore alla domenica
-dal II al IV mese
-8 ore al sabato
+dal II al IV mese 8 ore al sabato
 8 ore alla domenica
 dal V al VIII mese 16 ore al sabato
 16 ore alla domenica
@@ -171,18 +202,17 @@ b) per il regime di fine pena:
 il I mese
 8 ore al sabato
 8 ore alla domenica;
-dal II al IV mese
-16 ore al sabato
+dal II al IV mese 16 ore al sabato
 16 ore alla domenica;
-11
-dal V al XII mese
-da sabato ore 08.00 a domenica ore 20.00.
-2Gli orari sono fissati all’inizio del programma con l’incaricato della sorveglianza e possono essere
-modificati con il suo accordo.
+18
+dal V al XII mese da sabato ore 08.00 a domenica ore 20.00.
+2Tali agevolazioni sono indicate nel contratto e vengono fatte eseguire dall’incaricato della
+19
+sorveglianza.
 3I giorni festivi riconosciuti vengono considerati come domeniche.
 Art. 16
 
-12
+20
 
 ...
 
@@ -199,17 +229,23 @@ arresti domiciliari del 25 agosto 1999 è abrogato.
 2Il regolamento sull’esecuzione di pene di breve durata nella forma degli arresti domiciliari del 25
 agosto 1999 è abrogato.
 3Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-13
+21
 entra in vigore immediatamente.
 
-Pubblicato nel BU 2004, 289.
+16
 
-11
-
-Lett. modificata dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedente modifica: BU
+2010, 562.
+17
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558; precedenti modifiche: BU
+2006, 127; BU 2010, 562.
+18
+Lett. modificata dal R 20.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
+19
+Cpv. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 558.
+20
 Art. abrogato dal R 10.11.2009; in vigore dal 13.11.2009 - BU 2009, 491.
-13
+21
 Entrata in vigore: 16 luglio 2004 - BU 2004, 289.
-12
 
-3
+Pubblicato nel BU 2004, 289.
