@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "1990-07-04"
-source: "https://www.lexfind.ch/tolv/95623/de"
+version: "2013-12-20"
+source: "https://www.lexfind.ch/tolv/95627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "pdf"
 ---
@@ -390,50 +390,59 @@ Beschwerde erhoben werden.
 Das verwaltungsgerichtliche Beschwerdeverfahren richtet sich nach den
 Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege.
-Art. 31
-Fonds gemäss Art. 69 WRG-VS: a) Erhebung der Beiträge
+Art. 31 1
+
+Fonds gemäss Artikel 69 WRG-VS: a) Erhebung der Beiträge
+
 1
-Die von den Gemeinden dem Fonds für die Korrektion und den Unterhalt der
-Gewässer und die Deckung unversicherbarer Elementarschäden geschuldeten
-Beträge werden jährlich im Laufe des Monats Februar von der kantonalen
-Finanzverwaltung eingezogen.
+
+Die von den Gemeinden dem Fonds für die Gewässer und für die Deckung
+nicht versicherbarer Elementarschäden geschuldeten Beträge werden jährlich
+von der Finanzverwaltung, während des Monats Februar, eingenommen.1
 2
-Zu diesem Zwecke haben die Kraftwerkgesellschaften dieser Dienststelle
-jährlich auf Ende Januar ein Doppel der an die Gemeinde eingereichten
-Wasserzinserklärungen zu übermitteln.
+Die Wasserkraftgesellschaften übermitteln zu diesem Zwecke der
+Dienststelle für Energie und Wasserkraft, bis spätestens Ende Januar, ein
+Doppel der an die Gemeinden gerichteten Wasserzinsdeklarationen.1
 3
 Auf die Einsprachen und Beschwerden sind die vorstehenden Artikel 28 ff.
 anwendbar.
-Art. 32
-b) Anteil für die Korrektion und den Unterhalt der Gewässer
+Art. 32 1
 1
-Der vorgenannte Fonds wird für alle seit dem 1. Januar 1958 unternommenen
-Arbeiten zur Korrektion und zum von Gewässern in Anspruch genommen
-werden.
+
+b) Anteil für die Gewässer
+
+Der oben genannte Fonds wird zu 20 Prozent seiner jährlichen Speisung für
+Subventionen und/oder eine Direktfinanzierung aller Projekte der
+Gewässerrenaturierung, nach Genehmigung durch die zuständigen
+Dienststellen, zur Verfügung gestellt.1
 2
-Für den Unterhalt des Rottens wird die diesem Fonds zu entnehmende
-zusätzliche Subvention auf 20 Prozent der effektiven Kosten des Werkes
-festgesetzt.
+Der oben genannte Fonds wird zu 30 Prozent seiner jährlichen Speisung den
+Gemeinden zur Gewährung von Subventionen für den Wasserbau und den
+Unterhalt der Gewässer zur Verfügung gestellt.1
 3
-Für die Korrektion des Rottens sowie für die Korrektion und den Unterhalt
-der Wildbäche, Bäche und Kanäle ist der Subventionsansatz derjenige, der im
-Rahmen der abgestuften Subventionierung der Unterhalts- und Betriebskosten
-bis zu einem Höchstansatz von 20 Prozent des Gemeindeanteils festgesetzt ist.
+Am Ende jeder Vierjahresperiode, beginnend ab dem 1. Januar 1958, wird
+der eventuell verbleibende Saldo aus den Anteilen für den Fonds für die
+Gewässer dem kantonalen Hilfsfonds für nicht versicherbaren
+Elementarschäden überwiesen.1
+4
+Abweichend von Absatz 3, wird der Saldo der Vierjahresperiode zum
+31.12.2013 dem Kanton für die Subventionierung und/oder direkte
 
 721.800
--8Art. 33
-c) Voranschlag
-Die den Gemeinden aufgrund der obigen Bestimmungen zugeteilten Beträge
-werden einem Kredit entnommen, der jährlich in den Kostenvoranschlag
-aufgenommen und durch eine Abhebung von Spezialfonds gedeckt wird.
-Art. 34
-d) Anteil an die Entschädigung der nicht versicherbaren Schäden
+-8Finanzierung von Renaturierungsprojekten sowie den Gemeinden eine
+Subvention für den Wasserbau und den Unterhalt der Gewässer zur
+Verfügung gestellt.
+Art. 33 1
+Aufgehoben
+Art. 34 1
+
+c) Anteil für die Deckung nicht versicherbarer Schäden
+
 1
-Alle vier Jahre wird der zur Verfügung stehende Saldo des Fonds, nach
-Auszahlung der den Gemeinden für die Arbeiten zur Korrektion und zum
-Unter-halt von Gewässern geschuldeten nicht zusätzlichen Subventionen, an
-den kantonalen Hilfsfonds für nicht versicherbare Elementarschäden
-überwiesen.
+
+Jedes Jahr werden 50 Prozent der jährlichen Speisung des oben angeführten
+Fonds für die Gewässer dem kantonalen Hilfsfonds für nicht versicherbare
+Elementarschäden überwiesen.1
 2
 Auf Entscheid des Staatsrates können indessen jährliche Vorschüsse an
 diesen Fonds geleistet werden, wobei allfällige zuviel bezogene Beiträge bei
@@ -476,12 +485,13 @@ Dieses Formular soll auch alle erforderlichen Angaben für das Steuerwesen
 enthaltenwie die Berechnung der Leistung der Anfangsgebühr, des jährlichen
 Wasserzinses, der Spezialsteuer und das Datum der hauptsächlichen
 Grundbucheintragungen.
-5
-Sämtliche Werke sind mit ihren Transportleitungen auf eine Übersichtskarte
-im Massstab von 1:50 000 zu übertragen.
 
 721.800
--9Art. 38
+-9Sämtliche Werke sind mit ihren Transportleitungen auf eine Übersichtskarte
+im Massstab von 1:50 000 zu übertragen.
+5
+
+Art. 38
 Ermittlung der Wasserrechte (Art. 79 WRG-VS)
 1
 Der Staatsrat kann jederzeit die Aufnahme der an den öffentlichen
@@ -533,17 +543,36 @@ Stromexporteure
 Die Exporteure von elektrischer Energie übermitteln dem Energiedepartement
 jeweilen auf Ende April eine Tabelle mit den monatlich produzierten
 Strommengen und den Ausfuhrmengen aus dem Kanton.
-Art. 41
+
+721.800
+- 10 Art. 41
 Inkrafttreten
 Das vorliegende Reglement hebt dasjenige vom 15. Oktober 1986 auf und tritt
 mit seiner Veröffentlichung im Amtsblatt in Kraft. Es findet erstmals für die
-
-721.800
-- 10 Berechnung der Wasserzinse und der besonderen Wasserkraftsteuer und der
+Berechnung der Wasserzinse und der besonderen Wasserkraftsteuer und der
 Pumpwerkabgabe des Jahres 1990 Anwendung.
 So beschlossen im Staatsrate zu Sitten, den 4. Juli 1990.
 Der Präsident des Staatsrates: Dr. Bernard Bornet
 Der Staatskanzler: Henri v. Roten
-Genehmigt im Grossen Rat zu Sitten, den 25. September 1990.
+Titel und Änderungen
+Reglement betreffend die Ausführung des
+Gesetzes über die Nutzbarmachung der
+Wasserkräfte vom 4. Juli 1990, Genehmigt
+im Grossen Rat zu Sitten den 25. September
+1990.
+1
+Änderungen vom 25. September 2013 und
+vom 9. Dezember 2013, Genehmigt an der
+Sitzung des Grossen Rates in Sitten am 12.
+Dezember 2013.
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+GS/VS 1990, 211
+
+Inkrafftreten
+
+Abl. Nr. 51/2013
+
+20.12.13
