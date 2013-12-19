@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131115-de-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 15. November 2013)
+vom 19. Januar 2005 (Stand am 20. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -252,7 +252,7 @@ Eingefügt durch Ziff. I 8 der V vom 19. Dez. 2012 über die Änd. der Veröffen
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [AS 2001 1686, 2002 3964, 2003 2185 2186]
 
-Massnahmen gegenüber Liberia
+Massnahmen gegenüber Liberia. V
 
 946.231.16
 Anhang 115
@@ -282,6 +282,5 @@ Durchreiseverbot richtet
 
 6
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 1223 2709 3287 4099). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 1223 2709 3287 4099 5501). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
+bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
