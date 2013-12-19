@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131010-fr-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 10 octobre 2013)
+du 19 janvier 2011 (Etat le 20 décembre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -128,7 +128,7 @@ b.
 
 aux opérations prévues dans le cadre du programme de coopération technique de l’Agence internationale de l’énergie atomique (AIEA);
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 c.
 
@@ -263,7 +263,7 @@ leur compte ou selon leurs instructions.
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -394,7 +394,7 @@ Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 20
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -559,7 +559,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 e.
 
@@ -713,7 +713,7 @@ publics;
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -871,7 +871,7 @@ les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 c.
 
@@ -962,7 +962,7 @@ La présente ordonnance entre en vigueur le 20 janvier 2011.
 
 946.231.143.6
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 Annexe 133
 (art. 2, al. 1 et 2, et art. 3)
@@ -1099,7 +1099,7 @@ pompes à vide à sec, à vis, à soufflet d’étanchéité.
 
 2B231
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1225,7 +1225,7 @@ ou filamenteux» désignés sous 1C010e.
 1C010e
 1C210
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1333,7 +1333,7 @@ b. commandes numériques, associées avec les «logiciels»
 d’essais spécialement conçus, avec une bande passante
 20
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1452,7 +1452,7 @@ en continu sans propagation d’aérosols et fabriqués à
 
 2B352c
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1560,7 +1560,7 @@ Note technique: Les matériaux utilisés pour les joints et
 
 2B350d
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1664,7 +1664,7 @@ a. une sortie polyphasée pouvant fournir une puissance
 égale ou supérieure à 40 W;
 26
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1785,7 +1785,7 @@ résister à une dose de rayonnement totale de plus de
 
 6A203c
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1894,7 +1894,7 @@ contrôle après un alignement normal, ayant une pré30
 7A003
 7A103
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -1992,7 +1992,7 @@ N° de référence
 dans l’annexe 2
 OCB
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 Annexe 236
@@ -2105,7 +2105,7 @@ g) éther caprolactone à terminaison hydroxyle (HTCE).
 
 1C111
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -2216,7 +2216,7 @@ commande par calculateur ou à «commande numérique», 2B206a
 ou machines de contrôle dimensionnel, présentant, à
 36
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -2339,7 +2339,7 @@ de Pirani, les jauges de Penning et les manomètres à capacitance.
 
 0B001b
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -2438,7 +2438,7 @@ des articles de la partie A (Biens) ci-dessus.
 
 40
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 Annexe 3
@@ -2577,7 +2577,7 @@ souffrances;
 
 42
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -2677,7 +2677,7 @@ Equipements de reconnaissance et de traitement de la voix.
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 40
 
@@ -2785,7 +2785,7 @@ description générale des «systèmes d’interception et de surveillance des c
 
 46
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 Annexe 454
@@ -2916,7 +2916,7 @@ rocheuse et de la couche pétrolifère.
 Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -3053,7 +3053,7 @@ caverneuse. La résistance à la corrosion des aciers inoxydables et des alliage
 
 50
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -3193,7 +3193,7 @@ Technologies de craquage catalytique et thermique.
 
 52
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -3296,7 +3296,7 @@ technique» ou de l’«assistance technique».
 
 54
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 Annexe 4a55
@@ -3458,7 +3458,7 @@ Autres dérivés halogénés des hydrocarbures aromatiques
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -3589,7 +3589,7 @@ Ethylène, propylène, butylène et butadiène
 
 Commerce extérieur
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 Annexe 4c57
@@ -3661,7 +3661,7 @@ Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être com
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-Mesures à l’encontre de la République islamique d’Iran
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
@@ -3674,9 +3674,9 @@ par les sanctions financières
 
 59
 
-Non publiée au RO (voir RO 2013 255 955 2155 3285). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 955 2155 3285 5499). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 61
 
