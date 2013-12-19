@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "1990-07-04"
-source: "https://www.lexfind.ch/tolv/95623/fr"
+version: "2013-12-20"
+source: "https://www.lexfind.ch/tolv/95627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "pdf"
 ---
@@ -370,50 +370,62 @@ administratif cantonal.
 Les dispositions de la loi sur la procédure et la juridiction administratives
 sont applicables à la procédure de recours par-devant le Tribunal
 administratif.
-Art. 31
-Fonds institué par l'article 69 LFH-VS a) Perception
+Art. 31 1
+
+Fonds institué par l'article 69 LFH-VS a) Perception des montants
+
 1
-Les montants dus par les communes au fonds destiné à la correction et à
-l'entretien des cours d'eau et à l'indemnisation des dommages non assurables
-sont encaissés annuellement, durant le mois de février, par l'Administration
-des finances.
+
+Les montants dus par les communes au fonds pour les cours d'eau et pour
+l'indemnisation des dommages non assurables sont encaissés annuellement,
+durant le mois de février, par l'administration des finances.1
 2
-A cet effet, les entreprises hydroélectriques transmettent à ce service, pour
-fin janvier, un double des déclarations de redevances adressées aux
-communes.
+A cet effet, les entreprises hydroélectriques transmettent au Service de
+l'énergie et des forces hydrauliques, pour fin janvier, un double des
+déclarations de redevances adressées aux communes.1
 3
 Les articles 14 ss qui précèdent sont applicables aux réclamations et recours.
-Art. 32
-b) Part destinée à la correction et à l'entretien des cours d'eau
+Art. 32 1
+
+b) Part pour les cours d'eau
+
 1
-Le fonds précité sera mis à contribution pour tous les travaux de correction et
-d'entretien de cours d'eau entrepris dès le 1er janvier 1958.
+
+Le fonds précité est mis à disposition pour 20 pour cent de son alimentation
+annuelle pour accorder des subventions et/ou un financement direct pour tous
+les projets de renaturation des cours d'eau, acceptés par les services
+compétents.1
 2
-Pour l'entretien du Rhône, la subvention complémentaire à prélever sur ce
-fonds est fixée à 20 pour cent du coût effectif de l'oeuvre.
+Le fonds précité est mis à disposition pour 30 pour cent de son alimentation
+annuelle pour octroyer aux communes une subvention pour l'aménagement et
+l'entretien des cours d'eau.1
 3
-Pour la correction du Rhône, de même que pour la correction et l'entretien
-des torrents, rivières et canaux, le taux de cette subvention est celui qui est
-arrêté dans le cadre du subventionnement différentiel des frais d'entretien et de
-fonctionnement, mais au maximum 20 pour cent de la part communale.
-Art. 33
-c) Budgétisation
-Les montants alloués aux communes, en vertu des dispositions qui précèdent,
-sont prélevés sur un crédit porté annuellement au budget et couvert par un
-prélèvement sur le fonds spécial.
-Art. 34
-d) Part destinée à l'indemnisation des dommages non assurables
+A la fin de chaque période de quatre ans, à compter du 1er janvier 1958, le
+solde éventuel des parts du fonds destinées au cours d'eau est attribué au
+Fonds cantonal de secours pour dommages non assurables.1
+4
+Nonobstant l'alinéa 3, le solde au 31.12.2013 de la période quadriennale est
+mis à disposition du Canton pour le subventionnement et/ou le financement
+direct des projets de renaturation ainsi que pour l'octroi aux communes d'une
+subvention pour l'aménagement et l'entretien des cours d'eau.1
+Art. 33 1
+Abrogé
+Art. 34 1
 1
-Chaque quatre ans à compter du 1er janvier 1958, le solde disponible du
-fonds, après paiement des subventions complémentaires dues aux communes
-pour les travaux de correction et d'entretien des cours d'eau, est attribué au
-Fonds cantonal de secours pour dommages non assurables.
+
+c) Part à l'indemnisation des dommages non assurables
+
+Le 50 pour cent de l'alimentation annuelle du fonds pour les cours d'eau est
+attribué annuellement au Fonds cantonal de secours pour dommages non
+
+721.800
+-81
+
+assurables.
 2
 Sur décision du Conseil d'Etat, des avances peuvent cependant être faites
 annuellement sur ce fonds, le trop-perçu éventuel étant ristourné lors du
-
-721.800
--8règlement de comptes périodique.
+règlement de comptes périodique.
 Art. 35
 Indications à fournir (art. 77 LFH-VS)
 Les indications à fournir par le concessionnaire en vertu de l'article 77
@@ -466,15 +478,14 @@ cause est invitée, par un avis du Département de l'énergie publié dans deux
 numéros consécutifs du Bulletin officiel et aux criées ordinaires de la ou des
 communes respectives, à les consigner dans les 30 jours auprès de ce
 département.
-4
-Les droits d'eau fondés sur des concessions accordées par l'Etat ou par des
+
+721.800
+-9Les droits d'eau fondés sur des concessions accordées par l'Etat ou par des
 communes avec l'approbation du Conseil d'Etat n'ont pas à être consignés.
 5
 Un registre provisoire des droits d'eau est ensuite établi pour chaque
 commune sur la base des consignes faites et des données résultant des
-
-721.800
--9registres officiels.
+registres officiels.
 6
 Ce registre est soumis à l'enquête publique dans les communes respectives
 pendant 30 jours. Un avis du Département de l'énergie, publié dans la forme
@@ -490,6 +501,8 @@ lors de l'épuration, sont présumés éteints. Ils ne peuvent être inscrits
 ultérieurement dans le registre que sur production d'un titre d'acquisition, d'un
 jugement rendu par l'autorité judiciaire compétente ou d'un autre document de
 même portée juridique.
+4
+
 Art. 39
 Installations de transport d'énergie (art. 84 LFH-VS)
 Les propriétaires d'installations de transport d'énergie électrique visés par
@@ -509,11 +522,30 @@ Le présent règlement abroge celui du 15 octobre 1986 et entre en vigueur dès
 sa publication dans le Bulletin officiel. Il est applicable pour la première fois
 pour le calcul des redevances, impôt spécial et taxe de pompage-turbinage de
 l'année 1990.
-Ainsi arrêté en séance du Conseil d'Etat, à Sion, le 4 juillet 19901 .
+Ainsi arrêté en séance du Conseil d'Etat, à Sion, le 4 juillet 1990.
 Le président du Conseil d'Etat: Bernard Bornet
 Le chancelier d'Etat: Henri v. Roten
+
+721.800
+- 10 Intitulé et modifications
+Règlement concernant l'exécution de la loi
+sur l'utilisation des forces hydrauliques du 4
+juillet 1990, approuvé par le Grand Conseil
+le 25 septembre 1990.
 1
+Modifications des 25 septembre et 9
+décembre 2013, approuvé en séance du Grand
+Conseil à Sion le 12 décembre 2013.
 
 Powered by TCPDF (www.tcpdf.org)
 
-Approuvé par le Grand Conseil, le 25 septembre 1990.
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 1990, 211
+
+BO No 51/2013
+
+20.12.13
