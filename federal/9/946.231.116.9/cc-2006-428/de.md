@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2013-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130717-de-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20131220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20131220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 17. Juli 2013)
+vom 28. Juni 2006 (Stand am 20. Dezember 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -129,7 +129,7 @@ der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 Fassung gemäss Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-Massnahmen gegenüber Belarus
+Massnahmen gegenüber Belarus. V
 
 Art. 6
 
@@ -190,7 +190,7 @@ Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 300
 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
 Sanktionen/Embargos eingesehen werden.
 
-Masnahmen gegenüber Belarus
+Masnahmen gegenüber Belarus. V
 
 946.231.116.9
 Anhang 28
@@ -198,7 +198,7 @@ Anhang 28
 8
 
 Aufgehoben durch Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2012
-(AS 2013 255 2074).
+(AS 2013 255 2074 5495).
 
 5
 

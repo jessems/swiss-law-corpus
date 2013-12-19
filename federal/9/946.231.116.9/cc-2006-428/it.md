@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2013-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130717/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130717-it-pdf-a.pdf"
+version: "2013-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20131220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20131220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 17 luglio 2013)
+del 28 giugno 2006 (Stato 20 dicembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -64,7 +64,7 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 
 946.231.116.9
 
-Commercio con l'estero
+Commercio con l’estero
 
 b.
 
@@ -131,7 +131,7 @@ delle risorse economiche bloccati.
 Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
-Provvedimenti nei confronti della Bielorussia
+Provvedimenti nei confronti della Bielorussia. O
 
 Art. 6
 
@@ -191,10 +191,9 @@ di entrata e di transito nonché imprese e organizzazioni interessate dalle sanz
 
 4
 
-Originario all. 1. Non pubblicato nella RU (vedi RU 2013 255 2071 e 2447). È possibile
-ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi.
+Originario all. 1. Non pubblicato nella RU (vedi RU 2013 255 2071 2447 e 5495). È
+possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Bielorussia
 
