@@ -1,19 +1,21 @@
 ---
 jurisdiction: "ZG"
 number: "151.1"
-title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen"
+title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrats"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/1131/show_as_json"
+version: "2013-12-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/2931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20901"
 format: "lexwork"
 ---
 
 151.1
 
-Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen
+Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrats
 
-Vom 25. April 1949 (Stand 1. Januar 2013)
+(GO RR)
+
+Vom 26. September 2013 (Stand 21. Dezember 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -23,496 +25,214 @@ beschliesst:
 
 # 1. Konstituierung
 
-###### § 1
+###### § 1 Eid oder Gelöbnis
 
-<sup>1</sup> Die Mitglieder des Regierungsrates legen den Amtseid in der gleichen Form ab wie die Mitglieder des Kantonsrates.
+<sup>1</sup> Eid oder Gelöbnis sind Voraussetzung für die regierungsrätliche Tätigkeit.
 
-###### § 2
+<sup>2</sup> Die Ratsmitglieder legen den Eid oder das Gelöbnis zusammen mit den Mitgliedern des Kantonsrats an dessen konstituierender Sitzung ab.[^2]
 
-<sup>1</sup> Abgesehen von Landammann und Statthalter nehmen die Mitglieder ihren Sitz in der Reihenfolge ihres Eintrittes in den Regierungsrat ein. Bei gleichzeitiger Wahl entscheidet das Lebensalter.
+<sup>3</sup> Tritt ein Ratsmitglied später in den Regierungsrat ein, legt es den Eid oder das Gelöbnis vor dem Amtsantritt an einer Kantonsratssitzung ab.
 
-###### § 3
+<sup>4</sup> Kann ein Ratsmitglied infolge Krankheit, Unfall oder höherer Gewalt an der dafür vorgesehenen Kantonsratssitzung nicht teilnehmen, legt es den Eid oder das Gelöbnis an der nächstmöglichen Regierungsratssitzung ab.
 
-<sup>1</sup> Den Vorsitz des Regierungsrates führt der Landammann; sein Stellvertreter ist der Statthalter, bei dessen Verhinderung das amtsälteste Mitglied.
+###### § 2 Amtsantritt
 
-###### § 4
-
-<sup>1</sup> Der Bundesversammlung dürfen gemäss § 45 der Kantonsverfassung nur zwei Mitglieder des Regierungsrates angehören.
-
-<sup>2</sup> Werden weitere Mitglieder des Regierungsrates in die Bundesversammlung oder weitere Mitglieder der Bundesversammlung in den Regierungsrat gewählt, so haben sie sich binnen 14 Tagen nach der Wahl zu entscheiden, welches Mandat sie bekleiden wollen.
-
-<sup>3</sup> Zwischen mehreren gleichzeitig neugewählten überzähligen Mitgliedern entscheidet das Los.
+<sup>1</sup> Der Regierungsrat tritt nach den Gesamterneuerungswahlen sein Amt am 1. Januar der neuen Amtsdauer an.
 
 # 2. Sitzungen
 
-###### § 5
+###### § 3 Einladung
 
-<sup>1</sup> Der Regierungsrat setzt die Sitzungen fest; nötigenfalls kann der Landammann weitere Sitzungen anordnen.
+<sup>1</sup> Der Regierungsrat setzt die Sitzungsdaten fest. Er versammelt sich, so oft es die Geschäfte erfordern. Die Frau Landammann oder der Landammann kann weitere Sitzungen anordnen.
 
-<sup>2</sup> Der Termin ist den Mitgliedern durch die Kanzlei schriftlich anzuzeigen.
+<sup>2</sup> Die Landschreiberin oder der Landschreiber lädt den Regierungsrat zu den Sitzungen ein und stellt gleichzeitig die Traktandenliste zu.
 
-<sup>3</sup> Eine Sitzung dauert in der Regel drei Stunden.
+###### § 4 Beschlussfähigkeit
 
-###### § 6
+<sup>1</sup> Die Anwesenheit von vier Ratsmitgliedern ist nötig, um eine Sitzung eröffnen, Geschäfte beraten, beschliessen sowie wählen und anstellen zu können.
 
-<sup>1</sup> Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet. Kein Mitglied darf sich ohne vorherige Anzeige an den Vorsitzenden vor dem Schluss aus der Sitzung entfernen.
+###### § 5 Teilnahme
 
-###### § 7
+<sup>1</sup> Alle Ratsmitglieder sowie die Landschreiberin oder der Landschreiber nehmen an den Sitzungen teil.
 
-<sup>1</sup> Ist ein Mitglied verhindert, an der Sitzung teilzunehmen, so hat es dies dem Landammann oder dem Landschreiber unter Angabe des Grundes mitzuteilen.
+<sup>2</sup> Die Landschreiberin oder der Landschreiber nimmt an den Sitzungen mit beratender Stimme teil und hat in rechtlichen, organisatorischen und planerischen Belangen ein Antragsrecht.
 
-<sup>2</sup> Die Abwesenheit wird im Protokoll vorgemerkt.
+<sup>3</sup> Der stellvertretenden Landschreiberin oder dem stellvertretenden Landschreiber stehen im Vertretungsfall dieselben Rechte und Pflichten wie der Landschreiberin oder dem Landschreiber zu.
 
-###### § 8
+<sup>4</sup> Die Frau Landammann oder der Landammann kann ausnahmsweise verwaltungsinterne und/oder verwaltungsexterne Sachverständige an die Sitzungen einladen.
 
-<sup>1</sup> Zur Eröffnung der Sitzung und Fassung eines gültigen Beschlusses ist die Anwesenheit von vier Mitgliedern erforderlich.
+###### § 6 Protokoll
 
-###### § 9
+<sup>1</sup> Die Landschreiberin oder der Landschreiber führt das Protokoll. Der Regierungsrat genehmigt es an seiner nächsten Sitzung.
 
-<sup>1</sup> Zu Beginn der Sitzung wird das Protokoll der letzten Sitzung zur Genehmigung vorgelegt.
+<sup>2</sup> Das Protokoll enthält die Beschlüsse sowie die Abstimmungen, Wahlen und Anstellungen mit Angabe der Stimmenzahl. Bei strittigen Geschäften werden die wichtigsten, in die Beratung eingebrachten Argumente aufgeführt.
 
-<sup>2</sup> Vor der Behandlung der Direktionsgeschäfte werden die eingegangenen Mitteilungen bekanntgegeben, die keiner Überweisung an eine Direktion oder Kommission bedürfen.
+<sup>3</sup> Jedes Ratsmitglied ist berechtigt, eine kurz begründete Erklärung zu Protokoll abzugeben.
 
-<sup>3</sup> Besonders wichtige Geschäfte sollen den Mitgliedern an der vorausgehenden Sitzung oder mit der Einladung angezeigt werden.
+###### § 7 Ausstand
 
-###### § 10
+<sup>1</sup> Ratsmitglieder treten bei Geschäften des Regierungsrats und der von ihnen geleiteten Direktion in den Ausstand,
 
-<sup>1</sup> Die Direktionsgeschäfte werden in einer bestimmten Reihenfolge behandelt, die kein Mitglied benachteiligt.
+- 1. wenn sie am Geschäft ein unmittelbares persönliches Interesse haben;
+- 2. wenn sie mit einer Person, die am Geschäft ein unmittelbares persönliches Interesse hat, in gerader Linie oder in der Seitenlinie bis zum dritten Grade verwandt, verschwägert oder durch Ehe, Verlobung, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden sind;
+- 3. wenn ihre eigenen Entscheide vor dem Regierungsrat angefochten werden;
+- 4. wenn sie Vertreterinnen oder Vertreter einer Person sind, die am Geschäft ein unmittelbares persönliches Interesse hat, oder für diese in der gleichen Sache tätig waren;
+- 5. wenn sie bei objektiver Betrachtungsweise offensichtlich den Anschein der Befangenheit erwecken.
 
-###### § 11
+<sup>2</sup> Treten Ratsmitglieder in den Ausstand, legen sie die Ausstandsgründe dar.
 
-<sup>1</sup> Ein Mitglied hat in den Ausstand zu treten:
+<sup>3</sup> Über Ausstandsfragen entscheidet der Regierungsrat unter Ausschluss des betreffenden Ratsmitglieds.
 
-- 1. In eigener Sache; in Sachen einer Person, deren Vertreter, Vormund, Beistand oder Pflegevater es ist, oder wenn es sonst ein unmittelbares persönliches, wirtschaftliches oder anderweitiges Interesse am Geschäft hat;
-- 2. \* wenn es mit einer am Geschäft interessierten Person in auf- oder absteigender Linie im zweiten Grad einschliesslich blutsverwandt ist oder mit ihr im Verwandschaftsverhältnis eines Stiefvaters oder Stiefsohnes, Schwiegervaters oder Schwiegersohnes oder Schwagers steht oder mit ihr durch eine eingetragene Partnerschaft verbunden ist.
+<sup>4</sup> Der Ausstand ist im Protokoll festzuhalten.
 
-###### § 12
+###### § 8 Ratsgeheimnis
 
-<sup>1</sup> Wohnsitz oder Bürgerrecht in einer Gemeinde verpflichten nicht zum Ausstand.
+<sup>1</sup> Die Beratungen des Regierungsrats sind nicht öffentlich.
 
-<sup>2</sup> Über Ausstandsfragen entscheidet der Regierungsrat in Abwesenheit des betreffenden Mitgliedes.
+<sup>2</sup> Die Ratsmitglieder dürfen unberechtigten Dritten keine Wahrnehmungen weitergeben, die sie bei der Ausübung ihres Amts machen.
 
-<sup>3</sup> Der Ausstand ist im Protokoll vorzumerken; er verpflichtet zum Verlassen des Sitzungssaales.
+<sup>3</sup> Der Zugang zu den amtlichen Dokumenten des Regierungsrats richtet sich nach der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz).
 
-###### § 13
+###### § 9 Orientierung über die Regierungsratssitzungen
 
-<sup>1</sup> Die §§ 11 und 12 sind auf die Amtstätigkeit der einzelnen Mitglieder des Regierungsrates, der Kommissionen, sowie der Beamten und Angestellten des Kantons sinngemäss anwendbar.
+<sup>1</sup> Der Regierungsrat orientiert die Öffentlichkeit und die kantonale Verwaltung regelmässig und rasch über seine Beschlüsse von allgemeinem Interesse, soweit sie nicht dem Amtsgeheimnis unterliegen.
 
-###### § 14
+###### § 10 Kollegialitätsprinzip
 
-<sup>1</sup> Die Sitzungen des Regierungsrates sind nicht öffentlich.
+<sup>1</sup> Die Ratsmitglieder stehen ungeachtet ihrer persönlichen Meinung für die Beschlüsse des Regierungsrats gegenüber Dritten ein.
 
-<sup>2</sup> Den Mitgliedern ist untersagt, an unberechtigte Drittpersonen Wahrnehmungen weiter zu geben, die sie bei der Ausübung ihres Amtes machen und die nicht zur Veröffentlichung bestimmt sind.
+<sup>2</sup> Der Regierungsrat kann Ratsmitglieder aus schwerwiegenden persönlichen Gründen für ein einzelnes Geschäft vom Kollegialitätsprinzip entbinden.
 
-<sup>3</sup> Der Landschreiber erstattet der Presse über die Verhandlungen einen kurzgefassten Bericht, dem aber keine Rechtsverbindlichkeit zukommt.
+# 3. Beratungen
 
-###### § 15
+###### § 11 Anträge und Art der Beratungen
 
-<sup>1</sup> Zu den Sitzungen dürfen keine Drittpersonen zugezogen werden.
+<sup>1</sup> Die Direktionen unterbreiten für die Geschäfte in ihrem Zuständigkeitsbereich dem Regierungsrat Bericht und Antrag.
 
-<sup>2</sup> Deren Anhörung ist Sache der zuständigen Direktion oder einer vom Regierungsrat zu bestellenden Abordnung.
+<sup>2</sup> Der Regierungsrat entscheidet in der Regel nach gemeinsamer Beratung, bei einfachen Geschäften ohne Beratung. Jedes Ratsmitglied kann bei einfachen Geschäften die Beratung verlangen.
 
-###### § 16
+###### § 12 Eintreten und Debattenordnung
 
-<sup>1</sup> Der Standesweibel bedient während der Sitzungen den Regierungsrat.
+<sup>1</sup> Der Regierungsrat beschliesst vorerst, ob auf ein Geschäft einzutreten ist.
 
-# 3. Form der Beratung
+<sup>2</sup> Die Bereinigung und die Reihenfolge der Anträge, die Behandlung von Ordnungs- und Eventualanträgen sowie die Teilung von Abstimmungsfragen richten sich nach der Geschäftsordnung des Kantonsrats.[^3]
 
-###### § 17
+###### § 13 Mehrheit bei Abstimmungen
 
-<sup>1</sup> Die Mitglieder sind verpflichtet, ihre Anträge, besonders in Beschwerdefällen, schriftlich, mit kurzgefasster Darstellung des Tatbestandes und Begründung in derjenigen Form einzureichen, in der sie ausgefertigt werden sollen.
+<sup>1</sup> Abstimmungen im Regierungsrat erfolgen offen. Ein Beschluss benötigt die Mehrheit der Stimmenden, sofern die Geschäftsordnung nichts anderes bestimmt. Die Frau Landammann oder der Landammann stimmt mit.
 
-<sup>2</sup> Ausnahmen sind nur zulässig bei kurzen, keiner besondern Begründung bedürftigen Beschlüssen, bei Wahlvorschlägen oder untergeordneten Angelegenheiten.
+<sup>2</sup> Eine Stimmenthaltung ist kurz zu begründen und mit Begründung zu protokollieren.
 
-###### § 18
+<sup>3</sup> Bei Stimmengleichheit gibt die Frau Landammann oder der Landammann den Stichentscheid.
 
-<sup>1</sup> Die Beratung eines Geschäftes beginnt mit der Mitteilung der einschlägigen Akten.
+<sup>4</sup> Ein Beschluss ist gültig, wenn er wenigstens die Stimmen von drei Ratsmitgliedern auf sich vereinigt.
 
-<sup>2</sup> An Stelle der Mitteilung tritt bei wichtigen oder umfangreichen Geschäften, sofern sie nicht dringlicher Art sind, die Zirkulation oder die Auflage auf dem Kanzleitisch.
+###### § 14 Rückkommensanträge
 
-<sup>3</sup> Geschäfte nicht dringlicher Natur müssen auf Begehren von zwei Mitgliedern in Zirkulation gesetzt oder auf dem Kanzleitisch aufgelegt werden.
+<sup>1</sup> Anträge, einen früheren Beschluss nochmals zu beraten, benötigen an derselben Sitzung vier, an einer späteren Sitzung fünf Stimmen.
 
-###### § 19
+<sup>2</sup> Sofern sich die Beratung eines Geschäfts bei derselben Lesung über zwei oder mehr Sitzungen erstreckt, benötigt ein Rückkommensantrag an der letzten Sitzung vier Stimmen. An einer folgenden Sitzung nach Abschluss dieser Lesung sind fünf Stimmen nötig.
 
-<sup>1</sup> Nach Kenntnisnahme des Antrages und der Akten wird über die Eintretensfrage entschieden.
+<sup>3</sup> Bei einem Geschäft mit zwei oder mehr Lesungen benötigt ein Rückkommensantrag, das Ergebnis einer früheren Lesung nochmals zu beraten, vier Stimmen.
 
-<sup>2</sup> Nachher erteilt der Vorsitzende das Wort in der Sitzordnung.
+<sup>4</sup> Ein Rückkommensantrag, während derselben Lesung einen früheren Teilbeschluss nochmals zu beraten, benötigt die Mehrheit der Stimmenden gemäss § 13 dieser Geschäftsordnung.
 
-###### § 20
+<sup>5</sup> Wird der Rückkommensantrag angenommen, kann ein früherer Beschluss mit der Mehrheit der Stimmenden gemäss § 13 dieser Geschäftsordnung geändert werden.
 
-<sup>1</sup> Die Beschlussfassung erfolgt offen nach Massgabe des absoluten Mehrs der Stimmenden, wobei der Vorsitzende mitstimmt.
+###### § 15 Stellvertretung
 
-<sup>2</sup> Bei gleichgeteilten Stimmen gibt der Vorsitzende ausserdem den Stichentscheid.
+<sup>1</sup> Sofern ein Ratsmitglied abwesend ist, vertritt mit seinem Einverständnis die Stellvertreterin oder der Stellvertreter seine Geschäfte vor dem Regierungsrat. Sofern sie oder er auch abwesend ist, übernimmt ihre bzw. seine Stellvertretung mit dem Einverständnis beider Ratsmitglieder deren Geschäfte.
 
-<sup>3</sup> Sind nur vier Mitglieder anwesend, so sind zur Beschlussfassung mindestens drei Stimmen erforderlich.
+<sup>2</sup> Sofern das Einverständnis infolge Krankheit, Unfall oder höherer Gewalt nicht eingeholt werden kann und das Geschäft dringend ist, kann der Regierungsrat das Geschäft dennoch behandeln.
 
-###### § 21
+###### § 16 Zirkular- und Notbeschlüsse
 
-<sup>1</sup> Jedes Mitglied nimmt an der Abstimmung teil; eine allfällige Enthaltung ist zu begründen.
+<sup>1</sup> Der Regierungsrat kann auf Antrag eines Ratsmitglieds Zirkularbeschlüsse fassen sowie bei Katastrophen und Notlagen Telefon-, Video- oder ähnliche Sitzungen beschliessen. Jedes Ratsmitglied und die Landschreiberin bzw. der Landschreiber können dagegen innert angemessener Frist Einsprache erheben und die Behandlung an einer ordentlichen Sitzung verlangen.
 
-<sup>2</sup> Jedes Mitglied ist berechtigt, eine kurz begründete Erklärung zu Protokoll abzugeben.
+<sup>2</sup> Sofern eine ausserordentliche Sitzungsform gemäss Abs. 1 beschlossen wurde, berechnet sich bei der materiellen Behandlung des Geschäfts die Mehrheit gemäss § 13 dieser Geschäftsordnung.
 
-###### § 22
+###### § 17 Dringlichkeitsbeschlüsse
 
-<sup>1</sup> Bei der Abstimmung ist zuerst über allfällige Ordnungsanträge zu entscheiden.
+<sup>1</sup> Vier Ratsmitglieder können ausnahmsweise bei Dringlichkeit und einstimmig Beschlüsse im Zuständigkeitsbereich des Regierungsrats fassen, sofern dieser dazu nicht in der Lage ist. Sie müssen sich dazu entgegen § 3 Abs. 1 Satz 2 dieser Geschäftsordnung nicht versammeln.
 
-<sup>2</sup> Bei der materiellen Behandlung wird zuerst über Zusatz- und Eventualanträge und zuletzt über die Hauptfrage entschieden, wobei der Direktionsantrag den Vorzug hat.
+<sup>2</sup> Dringlichkeitsbeschlüsse werden dem Regierungsrat an der nächsten Sitzung zur Kenntnis gebracht.
 
-<sup>3</sup> Der Vorsitzende fasst, auch wenn keine Abstimmung stattfindet, das Ergebnis der Beratung kurz zusammen.
+###### § 18 Wahlen und Anstellungen
 
-###### § 23
+<sup>1</sup> Gewählt oder angestellt ist im offenen Verfahren, wer das absolute Mehr der gültig abgegebenen Stimmen erreicht. Ergibt der erste oder folgende Gang kein absolutes Mehr, fällt diejenige Person, welche die geringste Stimmenzahl aufweist, jeweils aus der Wahl oder dem Anstellungsverfahren.
 
-<sup>1</sup> Zur Aufhebung eines bereits gefassten Beschlusses bedarf es in der nämlichen Sitzung mindestens vier, in einer spätern Sitzung mindestens fünf Stimmen.
+<sup>2</sup> Die Frau Landammann oder der Landammann nimmt an Wahlen oder Anstellungsverfahren ohne Recht auf den Stichentscheid teil. Sofern das Verfahren wegen Stimmengleichheit nicht fortgesetzt werden kann, zieht die Frau Landammann oder der Landammann das Los darüber, wer aus der Wahl oder dem Anstellungsverfahren fällt.
 
-<sup>2</sup> Diese Vorschrift gilt nicht für die Beratung von Gesetzes- und Beschlussesentwürfen zu Handen des Kantonsrates sowie von Verordnungen und Reglementen. Dagegen findet hier eine Schlussabstimmung statt, auch wenn kein Gegenantrag vorliegt.
-
-###### § 24
-
-<sup>1</sup> Anträge abwesender Mitglieder können nicht in Beratung gezogen werden.
-
-<sup>2</sup> Dagegen ist es in dringenden Fällen dem Stellvertreter oder einem andern Mitglied gestattet, Anträge des abwesenden Mitgliedes mit dessen Einverständnis zur Behandlung zu bringen.
-
-###### § 25
-
-<sup>1</sup> Zur Vornahme von Wahlen ist die Anwesenheit von mindestens sechs Mitgliedern erforderlich.
-
-<sup>2</sup> Die zu treffenden Wahlen erfolgen auf den Vorschlag der zuständigen Direktion; doch ist es jedem andern Mitglied gestattet, weitere Vorschläge zu machen oder andern Bewerbern zu stimmen.
-
-<sup>3</sup> Die erstmaligen Wahlen von Beamten und Angestellten erfolgen im geheimen, alle andern sowie die Bestätigungswahlen im offenen Verfahren.
-
-<sup>4</sup> Auf Verlangen eines Mitgliedes ist auch in diesen Fällen geheim abzustimmen.
-
-###### § 26
-
-<sup>1</sup> Ergibt eine Wahl keine absolute Mehrheit, so wird sie wiederholt, wobei derjenige, der am wenigsten Stimmen aufweist, aus der Wahl fällt.
-
-<sup>2</sup> Weisen bei der Wiederholung mehrere Bewerber die gleiche Stimmenzahl auf, so bestimmt das Los denjenigen, der aus der Wahl zu fallen hat.
-
-<sup>3</sup> Das Los wird vom Vorsitzenden gezogen.
+<sup>3</sup> § 13 Abs. 2 und 4 dieser Geschäftsordnung kommen ergänzend zur Anwendung.
 
 # 4. Geschäftsführung
 
-###### § 27
+###### § 19 Eingaben an den Regierungsrat
 
-<sup>1</sup> Sofern die Gesetzgebung nichts anderes bestimmt, gehen alle Entscheide vom Regierungsrat aus.
+<sup>1</sup> Die Landschreiberin oder der Landschreiber teilt Eingaben an den Regierungsrat einer Direktion oder der Staatskanzlei zu Bericht und Antrag oder zur direkten Erledigung zu. Eine Umteilung bereits zugeteilter Eingaben von einer Direktion zu einer anderen bedarf der Zustimmung der Landschreiberin oder des Landschreibers.
 
-<sup>2</sup> Dagegen werden die erforderlichen Vollziehungsmassnahmen, soweit sie nicht im Beschlusse selbst niedergelegt sind, von den Direktionen oder den ihr unterstellten Kommissionen oder Beamten getroffen.
+<sup>2</sup> Bei Streitigkeiten entscheidet die Frau Landammann oder der Landammann umgehend.
 
-<sup>3</sup> Ebenso können die Direktionen im Dringlichkeitsfalle, nach Verständigung von mindestens drei weitern Mitgliedern, Massnahmen treffen, die in die Zuständigkeit des Rates fallen, unter Anzeige an diesen in der nächstfolgenden Sitzung.
+<sup>3</sup> Eingaben untergeordneter Art kann die Frau Landammann oder der Landammann selber erledigen, mit Befugnis zur Delegation an die Landschreiberin oder an den Landschreiber. Der Regierungsrat wird über das Geschäft orientiert.
 
-###### § 28
+###### § 20 Gutachten
 
-<sup>1</sup> Der Landammann nimmt die an den Regierungsrat gerichteten Schreiben und andern Akten in Empfang.
+<sup>1</sup> Verwaltungsexterne Gutachten bedürfen der Zustimmung des Regierungsrats.
 
-<sup>2</sup> Er entscheidet, ob sie unmittelbar dem Regierungsrat vorgelegt oder an eine Kommission oder Direktion und an welche sie zur Vorbereitung oder Erledigung überwiesen werden sollen.
+###### § 21 Wechsel der Direktionen
 
-###### § 29
+<sup>1</sup> Der Regierungsrat kann während der Amtsdauer einen Wechsel in der Zuteilung der Direktionen nur mit Zustimmung der betroffenen Ratsmitglieder beschliessen.
 
-<sup>1</sup> Eingaben untergeordneter Art kann der Landammann selbst erledigen oder der Kanzlei zur Erledigung übertragen.
+###### § 22 Einsatz der Elektronik
 
-<sup>2</sup> Auf Begehren, zu deren Erledigung eine andere Behörde zuständig ist, wird nicht eingetreten; die Überweisung an diese erfolgt von Amtes wegen, unter Mitteilung an den Gesuchsteller.
+<sup>1</sup> Der Regierungsrat setzt elektronische, verfahrensbezogene Abläufe und Systeme ein.
 
-###### § 30
+# 5. Delegationen und Kommissionen
 
-<sup>1</sup> Vor dem Vollzug werden die Überweisungen von der Kanzlei in eine Geschäftskontrolle eingetragen.
+###### § 23 Delegationen
 
-<sup>2</sup> In die gleiche Kontrolle werden die vom Regierungsrat verfügten Überweisungen eingetragen.
+<sup>1</sup> Der Regierungsrat kann aus seiner Mitte Delegationen bestimmen. Diese bestehen in der Regel aus drei Ratsmitgliedern. Den Vorsitz übt dasjenige Ratsmitglied aus, dessen Direktion von der Thematik besonders betroffen ist.
 
-###### § 31
+<sup>2</sup> Die Delegationen bereiten Beschlüsse des Regierungsrats in bestimmten Bereichen vor. Sie können für den Regierungsrat Verhandlungen mit anderen Behörden oder mit Privaten führen.
 
-<sup>1</sup> Der Landammann überwacht die Erledigung der überwiesenen Geschäfte an Hand eines Verzeichnisses der Pendenzen, das von der Kanzlei vierteljährlich erstellt wird.
+###### § 24 Kommissionen
 
-###### § 32
+<sup>1</sup> Der Regierungsrat kann Kommissionen einsetzen, die ihn beraten.
 
-<sup>1</sup> Die Direktionen sind zur Führung einer Geschäftskontrolle verpflichtet.
+<sup>2</sup> Er wählt die Mitglieder und regelt die Aufgaben sowie die Organisation. Eine Kommission wird administrativ derjenigen Direktion, die von der Thematik besonders betroffen ist, oder allenfalls der Staatskanzlei zugeordnet.
 
-###### § 33
+<sup>3</sup> Kommissionen mit Entscheidungsbefugnissen benötigen ein formelles Gesetz als Grundlage.
 
-<sup>1</sup> Der Regierungsrat kann zur Behandlung bestimmter Geschäfte oder Geschäftszweige Kommissionen bestellen, denen auch Nichtmitglieder angehören können. Den Vorsitz führt ein Mitglied des Regierungsrates.
+<sup>4</sup> § 12 dieser Geschäftsordnung kommt sinngemäss zur Anwendung.
 
-###### § 34
+###### § 25 Ausstand bei Kommissionen; Kommissionsgeheimnis
 
-<sup>1</sup> Die Einholung von Sachverständigengutachten bedarf in allen Fällen der Zustimmung des Regierungsrates.
+<sup>1</sup> Ein Kommissionsmitglied tritt in den Ausstand, falls ein Ausstandsgrund gemäss § 7 Abs. 1 dieser Geschäftsordnung vorliegt. § 7 Abs. 2 und 3 dieser Geschäftsordnung kommen sinngemäss zur Anwendung.
 
-###### § 35
+<sup>2</sup> Die Beratungen der Kommissionen sind geheim. Über eine Orientierung Dritter entscheidet bei Kommissionen des Regierungsrats der Regierungsrat und bei Kommissionen mit Entscheidungsbefugnissen die Kommission selber. Der Zugang zu den amtlichen Dokumenten der Kommissionen richtet sich nach der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz).
 
-<sup>1</sup> Jede Direktion führt die Aufsicht über die ihr unterstellten Kommissionen, Beamten und Angestellten.
+<sup>3</sup> Sofern ein formelles Gesetz den Ausstand oder die Geheimhaltung für ein Kommissionsmitglied anders als diese Geschäftsordnung regelt, geht es dieser Geschäftsordnung vor.
 
-###### § 36 \*
+# 6. Ausführungsbestimmungen
 
-<sup>1</sup> Die Verwaltungsgeschäfte werden auf folgende neun Direktionen verteilt:
+###### § 26 Ausführungsbestimmungen; effizienter Ratsbetrieb
 
-- 1. Direktion des Innern;
-- 2. Erziehungs- und Kultusdirektion;
-- 3. Volkswirtschaftsdirektion;
-- 4. Baudirektion;
-- 5. Justiz- und Polizeidirektion;
-- 6. Sanitätsdirektion;
-- 7. Militärdirektion;
-- 8. Forstdirektion;
-- 9. Finanzdirektion.
+<sup>1</sup> Der Regierungsrat beschliesst Ausführungsbestimmungen zu dieser Geschäftsordnung und stellt dabei einen effizienten Ratsbetrieb sicher.
 
-###### § 37
-
-<sup>1</sup> Für jede Direktion wird ein Stellvertreter bezeichnet, der bei Ausstand, Verhinderung oder längerer Abwesenheit die Geschäfte zu führen hat.
-
-###### § 38
-
-<sup>1</sup> Zu Beginn jeder Amtsdauer werden die Direktionen zugeteilt und die Stellvertreter bezeichnet; das Verzeichnis ist im Amtsblatt zu veröffentlichen.
-
-<sup>2</sup> Jedes Mitglied kann zur Übernahme von zwei Direktionen und zwei Stellvertretungen verpflichtet werden; dabei ist auf den Geschäftsumfang Rücksicht zu nehmen.
-
-<sup>3</sup> Während der Amtsdauer, ausgenommen bei Ersatzwahlen, ist ein Wechsel in der Zuteilung nur mit Zustimmung der betroffenen Mitglieder zulässig.
-
-<sup>4</sup> Beim Wechsel einer Direktion hat unter Beizug eines Protokollführers eine Amtsübergabe stattzufinden. Das Protokoll ist von allen Mitwirkenden zu unterzeichnen.
-
-###### § 39
-
-<sup>1</sup> Über Zuständigkeitsfragen entscheidet der Regierungsrat.
-
-<sup>2</sup> Bei Geschäften, die in den Bereich mehrerer Direktionen einschlagen, bezeichnen diese die Direktion, die den Hauptbericht zu erstatten hat; die andern erstatten einen Mitbericht.
-
-###### § 40
-
-<sup>1</sup> Der Regierungsrat entscheidet endgültig.[^2]
-
-<sup>2</sup> Der Weiterzug an eidgenössische Behörden nach Bundesrecht bleibt vorbehalten.
-
-###### § 41
-
-<sup>1</sup> Der Regierungsrat ist befugt, die nachfolgende Zuteilung der einzelnen Geschäftszweige vorübergehend abzuändern oder zu ergänzen.
-
-<sup>2</sup> Die Zuteilung umfasst auch den Vollzug der einschlägigen Bundesgesetzgebung, soweit sie Sache des Kantons ist.
-
-###### § 42 [^3]
-
-<sup>1</sup> Der Direktion des Innern kommen zu:
-
-- 1. die Aufsicht über den Bestand der kantonalen Behörden, Beamten und Angestellten;
-- 2. die Aufsicht über die Wahlen und Abstimmungen;
-- 3. die Aufsicht über sämtliche Gemeindeangelegenheiten, insbesondere über das Rechnungswesen der Einwohner- und Bürgergemeinden;
-- 4. \* die Aufsicht über das Sozialwesen und den Kindes- und Erwachsenenschutz;
-- 5. die Aufsicht über das Zivilstands- und Bürgerrechtswesen;
-- 6. die Aufsicht über die Stiftungen, soweit sie Sache des Kantons ist;
-- 7. die Aufsicht über das Staatsarchiv[^4].
-
-###### § 43 [^5]
-
-<sup>1</sup> Der Erziehungs- und Kultusdirektion kommen zu:
-
-- 1. die Aufsicht über das gesamte Volks- und Mittelschulwesen, sowie die privaten Lehranstalten;
-- 2. die Förderung der Kunst und Wissenschaft, sowie der allgemeinen Bildungsanstalten;
-- 3. die Aufsicht über das Kultuswesen, insbesondere über das Rechnungswesen der Kirchgemeinden.
-
-###### § 44 \* [^6]
-
-<sup>1</sup> Der Volkswirtschaftsdirektion kommen zu:
-
-- 1. die Förderung der Volkswirtschaft und Leitung der volkswirtschaftlichen Angelegenheiten;
-- 2. die Aufsicht über das landwirtschaftliche, gewerbliche und kaufmännische Bildungswesen;
-- 3. die Aufsicht über die Massnahmen zur Förderung der Landwirtschaft;
-- 4. die Aufsicht über die Massnahmen zum Schutze der Landwirtschaft;
-- 5. die Aufsicht über die Massnahmen zum Schutze der Arbeitnehmer;
-- 6. die Aufsicht über die Arbeitslosenversicherung, Stellenvermittlung, Krisenhilfe und Kriegsvorsorge;
-- 7. die Aufsicht über Alters- und Hinterlassenenversicherung, die Ausgleichskassen für Familien- und Kinderzulagen, die Erwerbsersatzordnung, die Familienzulage für landwirtschaftliche Arbeitnehmer und Bergbauern, die zusätzliche Altersbeihilfe und die Invalidenversicherung;
-- 8. die Aufsicht über das Verkehrswesen.
-
-###### § 45 \* …
-
-###### § 46 [^7]
-
-<sup>1</sup> Der Baudirektion kommen zu:
-
-- 1. die Aufsicht über Bau und Unterhalt der dem Kanton gehörenden Liegenschaften und Gebäude, sowie über das Mobiliar;
-- 2. die Aufsicht über Bau und Unterhalt der Kantonsstrassen;
-- 3. die Aufsicht über Bau und Unterhalt der Gemeinde- und Güterstrassen, soweit der Kanton an die Erstellung Beiträge leistet;
-- 4. die Aufsicht über die öffentlichen Gewässer und deren Verbauung und Nutzbarmachung;
-- 5. die Aufsicht über den Natur- und Heimatschutz;
-- 6. \* die Aufsicht über das Energiewesen.
-
-###### § 47 \*
-
-<sup>1</sup> Der Sicherheitsdirektion kommen zu:
-
-- 1. der Schutz der Verfassung und der von ihr gewährleisteten Rechte;
-- 2. die Sorge für Erhaltung der öffentlichen Ruhe und Sicherheit;
-- 3. die Aufsicht über die Polizei;
-- 4. die Aufsicht über das Wirtschafts- und Lotteriewesen;
-- 5. \* …
-- 6. die Aufsicht über das Beurkundungswesen, das Handelsregister und Grundbuch, einschliesslich Grundbuchvermessung und deren Nachführung;
-- 7. die Aufsicht über den Strafvollzug und das Strafregister;
-- 8. \* die Aufsicht über die Feuerschutz- und Verkehrsgesetzgebung;
-- 9. die Aufsicht über den Vollzug der Vorschriften über Mass und Gewicht;
-- 10. die Aufsicht über den Vollzug der Vorschriften über Aufenthalt und Niederlassung der Ausländer.
-
-###### § 48 [^8]
-
-<sup>1</sup> Der Sanitätsdirektion kommen zu:
-
-- 1. die Aufsicht über das Medizinalpersonal;
-- 2. die Aufsicht über den Vollzug der Gesetzgebung über ansteckende Krankheiten bei Menschen und Tieren;
-- 3. die Aufsicht über die Irrenpflege, das Pflegekinderwesen und den Betrieb der Kranken- und Pflegeanstalten, Armen- und Waisenhäuser;
-- 4. die Aufsicht über den Vollzug der Lebensmittelgesetzgebung;
-- 5. die Aufsicht über die Kranken- und Unfallversicherung.
-
-###### § 49 [^9]
-
-<sup>1</sup> Der Militärdirektion kommen zu:
-
-- 1. der Vollzug der Militärgesetzgebung des Bundes;
-- 2. die Aufsicht über die militärischen Fürsorgemassnahmen;
-- 3. die Aufsicht über den militärischen Vorunterricht;[^10]
-- 4. die Aufsicht über den Zeughausbetrieb des Kantons.
-
-###### § 50 [^11]
-
-<sup>1</sup> Der Forstdirektion kommen zu:
-
-- 1. die Aufsicht über den Vollzug der Forstgesetzgebung;
-- 2. die Aufsicht über den Staatswald;
-- 3. die Aufsicht über das Jagd- und Fischereiwesen.
-
-###### § 51 [^12]
-
-<sup>1</sup> Der Finanzdirektion kommen zu:
-
-- 1. die Aufsicht über das gesamte Rechnungswesen, insbesondere die Staatsbuchhaltung und die Ablage der Staatsrechnung;
-- 2. die Aufsicht über die Aufstellung des Voranschlages;
-- 3. die Aufsicht über die Veranlagung und den Bezug der kantonalen und eidgenössischen Steuern;
-- 4. die Aufsicht über die Verwaltung der Kapitalien und Separatfonds;
-- 5. \* die Aufsicht über das Besoldungs- und Amtsbürgschaftswesen und die Ruhegehälter;
-- 6. die Aufsicht über die Salzverwaltung;
-- 7. die Aufsicht über die Gebäudeversicherungsanstalt, sowie die Mobiliar-, Unfall- und Haftpflichtversicherung.
-
-# 6. Protokoll, Ausfertigung und Archiv
-
-###### § 52
-
-<sup>1</sup> An den Sitzungen des Regierungsrates führt der Landschreiber das Protokoll.
-
-<sup>2</sup> Sein Stellvertreter ist der 1. Regierungssekretär.
-
-###### § 53
-
-<sup>1</sup> Das Protokoll enthält alle Beratungsgegenstände, die Namen der Antragsteller, die Anträge, in der Regel mit einer kurzen Begründung unter Hinweis auf die einschlägige Gesetzgebung, die gefassten Beschlüsse, die Abstimmungen und die Wahlen mit Angabe der Stimmenzahl.
-
-<sup>2</sup> Der Regierungsrat kann über die Abfassung und Ausfertigung des Protokolls ergänzende Weisungen erlassen.
-
-###### § 54
-
-<sup>1</sup> Die Mitteilungen des Regierungsrates ergehen in der Regel in Form von Auszügen aus dem Protokoll.
-
-<sup>2</sup> Jede Direktion stellt mit der Hauptsache Antrag, an wen die Mitteilungen zu erfolgen haben.
-
-<sup>3</sup> Jeder Direktion ist auf Verlangen eine Ausfertigung der in ihren Geschäftskreis gehörenden Mitteilungen abzugeben.
-
-###### § 55
-
-<sup>1</sup> Die Erlasse und Mitteilungen des Regierungsrates werden vom Landammann und Landschreiber unterzeichnet und mit dem Amtsstempel versehen.
-
-<sup>2</sup> Für besondere, vom Regierungsrat zu bezeichnende Gattungen von Mitteilungen untergeordneter Art genügt die Unterschrift des Landschreibers.
-
-###### § 56
-
-<sup>1</sup> Besonders wichtige Ausfertigungen werden mit dem Staatssiegel versehen; dieses wird vom Landschreiber verwahrt.
-
-###### § 57
-
-<sup>1</sup> Alle Protokolle und Akten des Regierungsrates, der Direktionen, Kommissionen und übrigen kantonalen Amtsstellen werden dem Staatsarchiv[^13] einverleibt.
-
-<sup>2</sup> Der Regierungsrat setzt den Archivplan sowie die Grundsätze über die Ausscheidung entbehrlichen Materials und die Benützung des Archivs fest.
-
-###### § 58
-
-<sup>1</sup> Die Staatskanzlei[^14] steht unter der Aufsicht des Landammanns.
-
-# 7. Rechnungsführung und Berichterstattung
-
-###### § 59
-
-<sup>1</sup> Der Regierungsrat erlässt die Vorschriften über Buchführung, Rechnungsablage und Aufstellung des Voranschlages.
-
-###### § 60
-
-<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, verfügen die Direktionen über die Verwendung der auf dem Wege des Voranschlages oder von Nachkrediten festgesetzten Ausgaben.
-
-<sup>2</sup> Der Regierungsrat kann, abgesehen vom freien Kredit, in einzelnen dringenden Fällen Ausgaben, die im Voranschlag nicht enthalten sind, bis zum Betrage von Fr. 5000.– beschliessen.
-
-###### § 61
-
-<sup>1</sup> Die Staatsrechnung wird mit dem Kalenderjahr abgeschlossen.
-
-<sup>2</sup> Die Finanzdirektion sorgt für den Eingang der im Rechnungsjahr vorgesehenen Einnahmen bis zum 15. Februar.
-
-<sup>3</sup> Die zuständigen Amtsstellen sind verpflichtet, der Kantonskasse[^15] bis zum 15. Februar die Belege und Verfügungen für das abgelaufene Jahr buchungsfertig zuzustellen.
-
-###### § 62
-
-<sup>1</sup> Jede Direktion hat über ihren Geschäftskreis bis zum 31. März einen schriftlichen Bericht zu erstatten.
-
-<sup>2</sup> Sie ist berechtigt, zu dessen Abfassung von den ihr unterstellten Beamten Teilberichte zu verlangen.
-
-###### § 63
-
-<sup>1</sup> Die Direktionsberichte und die Staatsrechnung sind vom Regierungsrat zu genehmigen und dem Kantonsrat bis zum 30. Juni gedruckt vorzulegen.
-
-<sup>2</sup> Dem Rechenschaftsbericht ist mindestens alle vier Jahre eine Übersicht der grundsätzlichen Verwaltungsentscheide beizugeben.
-
-# 8. Schlussbestimmungen
-
-###### § 64
-
-<sup>1</sup> Dieser Beschluss tritt am 1. Juli 1949 in Kraft. Er ist in die Gesetzessammlung aufzunehmen.
-
-<sup>2</sup> Gleichzeitig werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere die Geschäftsordnung des Regierungsrates vom 16. November 1887[^16].
-
-GS 16, 281
+GS 2013/079
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 25.04.1949 | 01.07.1949 | Erlass | Erstfassung | GS 16, 281 |
-| 05.11.1959 | 01.01.1960 | § 36 | totalrevidiert | GS 17, 554 |
-| 05.11.1959 | 01.01.1960 | § 44 | totalrevidiert | GS 17, 554 |
-| 05.11.1959 | 01.01.1960 | § 45 | aufgehoben | GS 17, 554 |
-| 30.05.1985 | 01.07.1985 | § 46 Abs. 1, 6. | eingefügt | GS 22, 695 |
-| 28.06.1990 | 01.01.1991 | § 47 Abs. 1, 5. | aufgehoben | GS 23, 629 |
-| 15.12.1994 | 01.01.1995 | § 47 Abs. 1, 8. | geändert | GS 25, 39 |
-| 31.08.2006 | 01.01.2008 | § 51 Abs. 1, 5. | geändert | GS 29, 435 |
-| 30.11.2006 | 01.01.2008 | § 47 | totalrevidiert | GS 29, 33 |
-| 29.03.2007 | 01.01.2007 | § 11 Abs. 1, 2. | geändert | GS 29, 203 |
-| 26.01.2012 | 01.01.2013 | § 42 Abs. 1, 4. | geändert | GS 31, 441 |
+| 26.09.2013 | 21.12.2013 | Erlass | Erstfassung | GS 2013/079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 25.04.1949 | 01.07.1949 | Erstfassung | GS 16, 281 |
-| § 11 Abs. 1, 2. | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
-| § 36 | 05.11.1959 | 01.01.1960 | totalrevidiert | GS 17, 554 |
-| § 42 Abs. 1, 4. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
-| § 44 | 05.11.1959 | 01.01.1960 | totalrevidiert | GS 17, 554 |
-| § 45 | 05.11.1959 | 01.01.1960 | aufgehoben | GS 17, 554 |
-| § 46 Abs. 1, 6. | 30.05.1985 | 01.07.1985 | eingefügt | GS 22, 695 |
-| § 47 | 30.11.2006 | 01.01.2008 | totalrevidiert | GS 29, 33 |
-| § 47 Abs. 1, 5. | 28.06.1990 | 01.01.1991 | aufgehoben | GS 23, 629 |
-| § 47 Abs. 1, 8. | 15.12.1994 | 01.01.1995 | geändert | GS 25, 39 |
-| § 51 Abs. 1, 5. | 31.08.2006 | 01.01.2008 | geändert | GS 29, 435 |
+| Erlass | 26.09.2013 | 21.12.2013 | Erstfassung | GS 2013/079 |
 
 [^1]: BGS 111.1
-[^2]: Heute ist gegen Verwaltungsentscheide des Regierungsrates die Beschwerde an das Verwaltungsgericht zulässig, soweit die Gesetzgebung den Weiterzug nicht ausschliesst (§ 61 Abs. 1 VRG).
-[^3]: Vgl. § 7 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^4]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^5]: Vgl. § 8 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^6]: Vgl. § 9 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^7]: Vgl. § 10 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^8]: Vgl. § 12 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^9]: Vgl. § 13 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^10]: Der militärische Vorunterricht ist abgeschafft und durch die Institution «Jugend und Sport» ersetzt worden (vgl. das BG vom 17. März 1972 über die Förderung von Turnen und Sport – SR 415.0 – und die weiteren einschlägigen Erlasse des Bundes). Die Durchführung von «Jugend und Sport» ist im Kanton Zug einem der Erziehungsdirektion unterstellten Amt für Jugend und Sport übertragen worden; dem Amt ist eine beratende Kommission beigegeben (vgl. § 8 Ziff. 4 des G vom 10. April 1967 über die Organisation der Staatsverwaltung – BGS 153.1 – und V vom 20. November 1972 über die Durchführung von «Jugend und Sport» – BGS 417.1).
-[^11]: Vgl. § 14 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^12]: Vgl. § 15 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^13]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^14]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-[^15]: Heute Staatskasse.
-[^16]: GS 7, 85
+[^2]: BGS 141.1
+[^3]: BGS 141.1
