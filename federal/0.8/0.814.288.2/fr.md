@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-fr-pdf-a.pdf"
+version: "2013-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20131224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20131224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 23
+(Etat le 24
 
-juin 2011)
+décembre 2013)
 
 Les Parties au présent Protocole,
 reconnaissant que la Convention internationale de 1973 pour la prévention de la pollution par les navires peut contribuer de manière appréciable à la protection du
@@ -59,9 +59,10 @@ RO 1988 1652; FF 1986 II 741
 1
 Art. 3 let. a de l’AF du 9 mars 1987 (RO 1988 1240).
 2
-N’étant pas publiée au RO, cette annexe et ses modifications ne figurent pas dans le
-présent recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL,
-Vente des publications fédérales, 3003 Berne (voir RO 1993 2522).
+N’étant pas publiée au RO, cette annexe et ses mod. ne figurent pas dans le présent
+recueil. Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions
+et de la logistique, Publications fédérales, 3003 Berne, ou par internet:
+www.publicationsfederales.ch. (voir RO 1989 636, 1993 2522).
 
 1
 
@@ -107,7 +108,7 @@ fonctionnaires. L’Autorité doit donc notifier à l’Organisation les respons
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
 Internationale».
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 Art. IV
 
@@ -221,6 +222,10 @@ Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 
 RS 0.120
 
+Prévention de la pollution par les navires. Prot. de 1978
+
+0.814.288.2
+
 Convention internationale de 1973
 pour la prévention de la pollution par les navires
 Conclue à Londres le 2 novembre 1973
@@ -260,7 +265,7 @@ On peut en obtenir des exemplaires tirés à part, sous le titre «Convention in
 17 fév. 1978 y relatif (Conv. MARPOL 73/78) – Annexes I à V avec appendices», auprès
 de l’OFCL, Vente des publications fédérales, 3003 Berne, ou par internet au
 «www.bbl.admin.ch/bundespublikationen». (Voir RO 1989 866, 1990 1366, 1991 2077,
-1992 937, 1996 943, 2003 3229).
+1992 937, 1996 943, 2003 3229, 2013 5525).
 
 5
 
@@ -326,7 +331,7 @@ ressources naturelles, l’Autorité est le gouvernement de l’Etat riverain in
 
 RS 0.814.287
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -438,7 +443,7 @@ pour ne pas faire bénéficier ces navires de conditions plus favorables.
 
 8
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 Art. 6
 
@@ -546,7 +551,7 @@ Protocole II de la présente Convention.
 
 10
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 Art. 11
 
@@ -668,7 +673,7 @@ l’adhésion prend effet au moment de l’entrée en vigueur de la Convention o
 
 12
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -780,7 +785,7 @@ c)
 à moins que la conférence n’en décide autrement, l’amendement est réputé
 accepté et entre en vigueur selon les procédures prévues à cet effet au paragraphe 2, alinéas f) et g) ci-dessus.
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -882,7 +887,7 @@ Fait à Londres ce deux novembre mil neuf cent soixante-treize.
 
 RS 0.120
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -1000,7 +1005,7 @@ procédures à suivre lorsqu’il est fait rapport sur des événements entraîn
 
 18
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -1078,7 +1083,7 @@ législation et en usant de tous les moyens dont elles disposent, les Parties:
 
 20
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -1301,9 +1306,9 @@ Congo (Kinshasa) c
 
 RO 2005 1665, 2007 5199, 2009 619 et 2011 3557.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -1754,7 +1759,7 @@ Portugal c
 1986
 1988
 
-Prévention de la pollution par les navires – prot. de 1978
+Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
@@ -2030,7 +2035,7 @@ Les réserves, déclarations et objections ne sont pas publiées au RO. Les text
 peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE,
 Section des traités internationaux, 3003 Berne.
 Cet Etat a accepté les annexes III et V de la convention.
-Cet Etat n'a pas accepté l'annexe IV de la convention.
+Cet Etat n’a pas accepté l’annexe IV de la convention.
 Cet Etat a accepté les annexes III, IV et V de la convention.
 Cet Etat a accepté l’annexe V de la convention.
 Cet Etat n’a pas accepté les annexes III, IV et V de la convention.
@@ -2056,7 +2061,7 @@ Les annexes III et V s’appliquent également à Aruba, Curaçao et Sint Maarte
 L’annexe IV s’applique également à Aruba.
 L’annexe IV à la convention s’applique à Curaçao et Sint Maarten à partir du
 14 sept. 2009.
-Cet Etat n'a pas accepté l'annexe III de la convention.
+Cet Etat n’a pas accepté l’annexe III de la convention.
 Cet Etat a accepté les annexes IV et V de la convention.
 La ratification ne vaut que pour les annexes I, II, III et V de la convention.
 Les annexes I, II, III et V de la convention sont applicables également à l’Ile de Man.
