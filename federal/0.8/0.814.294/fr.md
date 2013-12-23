@@ -1,0 +1,1191 @@
+---
+jurisdiction: "CH"
+sr: "0.814.294"
+eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
+title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
+lang: "fr"
+version: "2013-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20131224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20131224-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.814.294
+
+Convention internationale de 2001
+sur la responsabilité civile pour les dommages dus
+à la pollution par les hydrocarbures de soute
+Conclue à Londres le 23 mars 2001
+Approuvée par l’Assemblée fédérale le 22 mars 20131
+Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
+Entrée en vigueur pour la Suisse le 24 décembre 2013
+
+(Etat le 24 décembre 2013)
+
+Les Etats parties à la présente Convention,
+rappelant l’art. 194 de la Convention des Nations Unies de 1982 sur le droit de la
+mer2, qui dispose que les Etats doivent prendre toutes les mesures nécessaires pour
+prévenir, réduire et maîtriser la pollution du milieu marin,
+rappelant également l’art. 235 de cette convention, qui dispose que, en vue d’assurer
+une indemnisation rapide et adéquate de tous dommages résultant de la pollution du
+milieu marin, les Etats doivent coopérer pour assurer le développement des règles
+pertinentes du droit international,
+notant le succès de la Convention internationale de 1992 sur la responsabilité civile
+pour les dommages dus à la pollution par les hydrocarbures3 et de la Convention
+internationale de 1992 portant création d’un Fonds international d’indemnisation
+pour les dommages dus à la pollution par les hydrocarbures4, pour ce qui est de
+garantir une indemnisation des personnes qui subissent des dommages causés par la
+pollution résultant de fuites ou de rejets d’hydrocarbures transportés par mer en vrac
+à bord de navires,
+notant également que la Convention internationale de 1996 sur la responsabilité et
+l’indemnisation pour les dommages liés au transport par mer de substances nocives
+et potentiellement dangereuses a été adoptée en vue de fournir une indemnisation
+convenable, prompte et efficace pour les dommages causés par des événements liés
+au transport par mer de substances nocives et potentiellement dangereuses,
+reconnaissant qu’il importe d’établir une responsabilité objective pour toutes les
+formes de pollution par les hydrocarbures qui soit liée à une limitation appropriée du
+montant de cette responsabilité,
+considérant que des mesures complémentaires sont nécessaires pour assurer le
+versement d’une indemnisation convenable, prompte et efficace pour les dommages
+causés par la pollution résultant de fuites ou de rejets d’hydrocarbures de soute
+provenant de navires,
+
+RO 2013 5527; FF 2012 7979
+1
+Art. 1 al. 1 let. b de l’AF du 22 mars 2013 (RO 2013 5523)
+2
+RS 0.747.305.15
+3
+RS 0.814.291.2
+4
+RS 0.814.292
+
+1
+
+0.814.294
+
+Protection de l’équilibre écologique
+
+désireux d’adopter des règles et procédures internationales uniformes pour déterminer les questions de responsabilité et fournir une indemnisation adéquate dans de tels
+cas,
+sont convenus de ce qui suit:
+Art. 1
+
+Définitions
+
+Aux fins de la présente Convention:
+1 «Navire» signifie tout bâtiment de mer ou engin marin, quel qu’il soit.
+2 «Personne» signifie toute personne physique ou toute personne morale de droit
+
+public ou de droit privé, y compris un Etat et ses subdivisions politiques.
+3 «Propriétaire du navire» signifie le propriétaire, y compris le propriétaire inscrit,
+
+l’affréteur coque nue, l’armateur gérant et l’exploitant du navire.
+4 «Propriétaire inscrit» signifie la personne ou les personnes au nom de laquelle ou
+
+desquelles le navire est immatriculé ou, à défaut d’immatriculation, la personne ou
+les personnes dont le navire est la propriété. Toutefois, dans le cas d’un navire
+appartenant à un Etat et exploité par une compagnie qui, dans cet Etat, est enregistrée comme étant l’exploitant du navire, l’expression «propriétaire inscrit» désigne
+cette compagnie.
+5 «Hydrocarbures de soute» signifie tous les hydrocarbures minéraux, y compris
+
+l’huile de graissage, utilisés ou destinés à être utilisés pour l’exploitation ou la
+propulsion du navire, et les résidus de tels hydrocarbures.
+6 «Convention sur la responsabilité civile» signifie la Convention internationale de
+
+1992 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures, telle que modifiée.
+7 «Mesures de sauvegarde» signifie toutes mesures raisonnables prises par toute
+
+personne après la survenance d’un événement pour prévenir ou limiter le dommage
+par pollution.
+8 «Evénement» signifie tout fait ou tout ensemble de faits ayant la même origine et
+
+dont résulte un dommage par pollution ou qui constitue une menace grave et imminente de dommage par pollution.
+9 «Dommage par pollution» signifie:
+
+2
+
+a)
+
+le préjudice ou le dommage causé à l’extérieur du navire par contamination
+survenue à la suite d’une fuite ou d’un rejet d’hydrocarbures de soute du
+navire, où que cette fuite ou ce rejet se produise, étant entendu que les
+indemnités versées au titre de l’altération de l’environnement autres que le
+manque à gagner dû à cette altération seront limitées au coût des mesures
+raisonnables de remise en état qui ont été effectivement prises ou qui le
+seront; et
+
+b)
+
+le coût des mesures de sauvegarde et les autres préjudices ou dommages
+causés par ces mesures.
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+0.814.294
+
+10 «Etat d’immatriculation du navire» signifie, à l’égard d’un navire immatriculé,
+l’Etat dans lequel le navire a été immatriculé et, à l’égard d’un navire non immatriculé, l’Etat dont le navire est autorisé à battre le pavillon.
+11 «Jauge brute» signifie la jauge brute calculée conformément aux règles sur le
+jaugeage qui figurent à l’Annexe I de la Convention internationale de 1969 sur le
+jaugeage des navires5.
+12 «Organisation» signifie l’Organisation maritime internationale.
+13 «Secrétaire général» signifie le Secrétaire général de l’Organisation.
+
+Art. 2
+
+Champ d’application
+
+La présente Convention s’applique exclusivement:
+a)
+
+aux dommages par pollution survenus:
+i) sur le territoire, y compris la mer territoriale, d’un Etat partie, et
+ii) dans la zone économique exclusive d’un Etat partie établie conformément au droit international ou, si un Etat partie n’a pas établi cette zone,
+dans une zone située au-delà de la mer territoriale de cet Etat et adjacente à celle-ci, déterminée par cet Etat conformément au droit international et ne s’étendant pas au-delà de 200 milles marins des lignes de
+base à partir desquelles est mesurée la largeur de la mer territoriale;
+
+b)
+
+aux mesures de sauvegarde, où qu’elles soient prises, destinées à prévenir ou
+à limiter de tels dommages.
+
+Art. 3
+
+Responsabilité du propriétaire du navire
+
+1 Sauf dans les cas prévus aux par. 3 et 4, le propriétaire du navire au moment d’un
+
+événement est responsable de tout dommage par pollution causé par des hydrocarbures de soute se trouvant à bord ou provenant du navire, sous réserve que, si un événement consiste en un ensemble de faits ayant la même origine, la responsabilité
+repose sur le propriétaire du navire au moment du premier de ces faits.
+2 Lorsque plus d’une personne sont responsables en vertu du par. 1, leur responsabi-
+
+lité est conjointe et solidaire.
+3 Le propriétaire du navire n’est pas responsable s’il prouve:
+
+5
+
+a)
+
+que le dommage par pollution résulte d’un acte de guerre, d’hostilités, d’une
+guerre civile, d’une insurrection ou d’un phénomène naturel de caractère
+exceptionnel, inévitable et irrésistible; ou
+
+b)
+
+que le dommage par pollution résulte en totalité du fait qu’un tiers a délibérément agi ou omis d’agir dans l’intention de causer un dommage; ou
+
+RS 0.747.305.412
+
+3
+
+0.814.294
+c)
+
+Protection de l’équilibre écologique
+
+que le dommage par pollution résulte en totalité de la négligence ou d’une
+autre action préjudiciable d’un gouvernement ou d’une autre autorité responsable de l’entretien des feux ou d’autres aides à la navigation dans l’exercice
+de cette fonction.
+
+4 Si le propriétaire du navire prouve que le dommage par pollution résulte en totalité
+
+ou en partie soit du fait que la personne qui l’a subi a délibérément agi ou omis
+d’agir dans l’intention de causer un dommage, soit de la négligence de cette personne, le propriétaire du navire peut être exonéré intégralement ou partiellement de
+sa responsabilité envers ladite personne.
+5 Aucune demande en réparation d’un dommage par pollution ne peut être formée
+
+contre le propriétaire du navire autrement que sur la base de la présente Convention.
+6 Aucune
+
+disposition de la présente Convention ne porte atteinte aux droits de
+recours du propriétaire du navire qui pourraient exister indépendamment de la présente Convention.
+Art. 4
+
+Exclusions
+
+1 La présente Convention ne s’applique pas à un dommage par pollution tel que
+
+défini dans la Convention sur la responsabilité civile, qu’une indemnisation soit due
+ou non au titre de ce dommage en vertu de cette convention.
+2 Sauf dans le cas prévu au par. 3, les dispositions de la présente Convention ne sont
+
+pas applicables aux navires de guerre, aux navires de guerre auxiliaires ou aux autres
+navires appartenant à un Etat ou exploité par lui et utilisés exclusivement, à l’époque
+considérée, pour un service public non commercial.
+3 Un Etat partie peut décider d’appliquer la présente Convention à ses navires de
+guerre ou autres navires visés au par. 2, auquel cas il notifie sa décision au Secrétaire
+général en précisant les conditions et modalités de cette application.
+4 En ce qui concerne les navires appartenant à un Etat partie et utilisés à des fins
+
+commerciales, chaque Etat est passible de poursuites devant les juridictions visées à
+l’art. 9 et renonce à toutes les défenses dont il pourrait se prévaloir en sa qualité
+d’Etat souverain.
+Art. 5
+
+Evénements mettant en cause deux ou plusieurs navires
+
+Lorsqu’un événement met en cause deux ou plusieurs navires et qu’un dommage par
+pollution en résulte, les propriétaires de tous les navires en cause sont, sous réserve
+des exemptions prévues à l’art. 3, conjointement et solidairement responsables pour
+la totalité du dommage qui n’est pas raisonnablement divisible.
+Art. 6
+
+Limitation de la responsabilité
+
+Aucune disposition de la présente Convention n’affecte le droit du propriétaire du
+navire et de la personne ou des personnes qui fournissent l’assurance ou autre garantie financière de limiter leur responsabilité en vertu de tout régime national ou inter-
+
+4
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+0.814.294
+
+national applicable, tel que la Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes6, telle que modifiée.
+Art. 7
+
+Assurance obligatoire ou garantie financière
+
+1 Le propriétaire inscrit d’un navire d’une jauge brute supérieure à 1.000 immatri-
+
+culé dans un Etat partie est tenu de souscrire une assurance ou autre garantie financière, telle que le cautionnement d’une banque ou d’une institution financière similaire, pour couvrir sa responsabilité pour dommages par pollution, pour un montant
+équivalant aux limites de responsabilité prescrites par le régime de limitation national ou international applicable, mais n’excédant en aucun cas un montant calculé
+conformément à la Convention de 1976 sur la limitation de la responsabilité en
+matière de créances maritimes7, telle que modifiée.
+2 Un certificat attestant qu’une assurance ou autre garantie financière est en cours de
+
+validité conformément aux dispositions de la présente Convention est délivré à
+chaque navire après que l’autorité compétente d’un Etat partie s’est assuré qu’il est
+satisfait aux prescriptions du par. 1. Lorsqu’il s’agit d’un navire immatriculé dans un
+Etat partie, ce certificat est délivré ou visé par l’autorité compétente de l’Etat
+d’immatriculation du navire; lorsqu’il s’agit d’un navire non immatriculé dans un
+Etat partie, le certificat peut être délivré ou visé par l’autorité compétente de tout
+Etat partie. Le certificat doit être conforme au modèle joint en annexe à la présente
+Convention et comporter les renseignements suivants:
+a)
+
+nom du navire, lettres ou numéro distinctifs et port d’immatriculation;
+
+b)
+
+nom et lieu de l’établissement principal du propriétaire inscrit;
+
+c)
+
+numéro OMI d’identification du navire;
+
+d)
+
+type et durée de la garantie;
+
+e)
+
+nom et lieu de l’établissement principal de l’assureur ou de toute autre personne fournissant la garantie et, le cas échéant, lieu de l’établissement auprès
+duquel l’assurance ou la garantie a été souscrite;
+
+f)
+
+période de validité du certificat, qui ne saurait excéder celle de l’assurance
+ou de la garantie.
+
+3 a)
+
+Un Etat partie peut autoriser une institution ou un organisme reconnu par lui
+à délivrer le certificat mentionné au par. 2. Cette institution ou cet organisme
+informe cet Etat de la délivrance de chaque certificat. Dans tous les cas,
+l’Etat partie se porte pleinement garant du caractère complet et exact du certificat ainsi délivré et s’engage à prendre les mesures nécessaires pour satisfaire à cette obligation.
+
+b)
+
+Un Etat partie notifie au Secrétaire général:
+i) les responsabilités spécifiques et les conditions de l’habilitation d’une
+institution ou d’un organisme reconnu par lui;
+
+6
+7
+
+RS 0.747.331.53
+RS 0.747.331.53
+
+5
+
+0.814.294
+
+Protection de l’équilibre écologique
+
+ii) le retrait d’une telle habilitation; et
+iii) la date à compter de laquelle une telle habilitation ou le retrait d’une
+telle habilitation prend effet.
+L’habilitation ne prend pas effet avant l’expiration d’un délai de trois mois à
+compter de la date à laquelle une notification en ce sens a été donnée au
+Secrétaire général.
+c)
+
+L’institution ou l’organisme autorisé à délivrer des certificats conformément
+au présent paragraphe est, au minimum, autorisé à retirer ces certificats si les
+conditions dans lesquelles ils ont été délivres ne sont pas maintenues. Dans
+tous les cas, l’institution ou l’organisme signale ce retrait à l’Etat au nom
+duquel le certificat avait été délivre.
+
+4 Le certificat est établi dans la ou les langues officielles de l’Etat qui le délivre. Si la
+langue utilisée n’est pas l’anglais, l’espagnol, ou le français, le texte comporte une
+traduction dans l’une de ces langues et, si l’Etat en décide ainsi, la langue officielle
+de cet Etat peut ne pas être utilisée.
+5 Le certificat doit se trouver à bord du navire et une copie doit en être déposée
+
+auprès de l’autorité qui tient le registre d’immatriculation du navire ou, si le navire
+n’est pas immatriculé dans un Etat partie, auprès de l’autorité qui a délivré ou visé le
+certificat.
+6 Une assurance ou autre garantie financière ne satisfait pas aux prescriptions du
+
+présent article si elle peut cesser d’avoir effet, pour une raison autre que l’expiration
+de la période de validité indiquée dans le certificat en vertu du par. 2 du présent
+article, avant l’expiration d’un délai de trois mois à compter du jour où préavis en a
+été donné à l’autorité spécifiée au par. 5 du présent article, à moins que le certificat
+n’ait été restitué à cette autorité ou qu’un nouveau certificat n’ait été délivré avant la
+fin de ce délai. Les dispositions qui précèdent s’appliquent également à toute modification de l’assurance ou de la garantie ayant pour effet que celle-ci ne satisfait plus
+aux prescriptions du présent article.
+7 L’Etat d’immatriculation du navire détermine les conditions de délivrance et de
+
+validité du certificat, sous réserve des dispositions du présent article.
+8 Aucune disposition de la présente Convention ne doit être interprétée comme
+
+empêchant un Etat partie de donner foi aux renseignements obtenus d’autres Etats
+ou de l’Organisation ou d’autres organismes internationaux concernant la situation
+financière des assureurs ou des personnes dont émane la garantie financière aux fins
+de la présente Convention. Dans de tels cas, l’Etat partie qui donne foi à de tels
+renseignements n’est pas dégagé de sa responsabilité en tant qu’Etat qui délivre le
+certificat prescrit au par. 2.
+9 Les certificats délivrés ou visés sous l’autorité d’un Etat partie sont acceptés par les
+
+autres Etats parties aux fins de la présente Convention et sont considérés par eux
+comme ayant la même valeur que les certificats qu’ils ont eux-mêmes délivrés ou
+visés, même lorsqu’il s’agit d’un navire qui n’est pas immatriculé dans un Etat
+partie. Un Etat partie peut à tout moment demander à l’Etat qui a délivré ou visé le
+certificat de procéder à un échange de vues s’il estime que l’assureur ou le garant
+
+6
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+0.814.294
+
+porté sur le certificat d’assurance n’est pas financièrement capable de faire face aux
+obligations imposées par la présente Convention.
+10 Toute demande en réparation d’un dommage par pollution peut être formée directement contre l’assureur ou l’autre personne dont émane la garantie financière couvrant la responsabilité du propriétaire inscrit pour les dommages par pollution. Dans
+un tel cas, le défendeur peut se prévaloir des moyens de défense que le propriétaire
+du navire serait fondé à invoquer (excepté ceux tirés de la faillite ou mise en liquidation du propriétaire du navire), y compris la limitation de la responsabilité en vertu
+de l’art. 6. En outre, le défendeur peut, même si le propriétaire du navire n’est pas en
+droit de limiter sa responsabilité conformément à l’art. 6, limiter sa responsabilité à
+un montant égal à la valeur de l’assurance ou autre garantie financière qu’il est exigé
+de souscrire conformément au par. 1. De surcroît, le défendeur peut se prévaloir du
+fait que le dommage par pollution résulte d’une faute intentionnelle du propriétaire
+du navire, mais il ne peut se prévaloir d’aucun des autres moyens de défense qu’il
+aurait pu être fondé à invoquer dans une action intentée par le propriétaire du navire
+contre lui. Le défendeur peut dans tous les cas obliger le propriétaire du navire à se
+joindre à la procédure.
+11 Un Etat partie n’autorise pas un navire soumis aux dispositions du présent article
+et battant son pavillon à être exploité à tout moment si ce navire n’est pas muni d’un
+certificat délivré en vertu du par. 2 ou du par. 14.
+12 Sous réserve des dispositions du présent article, chaque Etat partie veille à ce
+qu’en vertu de son droit national, une assurance ou autre garantie correspondant aux
+exigences du par. 1 couvre tout navire d’une jauge brute supérieure à 1.000, quel que
+soit son lieu d’immatriculation, qui touche ou quitte un port de son territoire ou une
+installation au large située dans sa mer territoriale.
+13 Nonobstant les dispositions du par. 5, un Etat partie peut notifier au Secrétaire
+général qu’aux fins du par. 12 les navires ne sont pas tenus d’avoir à bord ou de
+produire le certificat prescrit au par. 2 lorsqu’ils touchent ou quittent les ports ou les
+installations au large situés dans son territoire, sous réserve que l’Etat partie qui
+délivre le certificat prescrit au par. 2 ait notifié au Secrétaire général qu’il tient, sous
+forme électronique, des dossiers accessibles à tous les Etats Parties, attestant
+l’existence du certificat et permettant aux Etats parties de s’acquitter de leurs obligations en vertu du par. 12.
+14 Si un navire appartenant à un Etat partie n’est pas couvert par une assurance ou
+autre garantie financière, les dispositions pertinentes du présent article ne lui sont
+pas applicables. Ce navire doit toutefois être muni d’un certificat délivre par
+l’autorité compétente de l’Etat d’immatriculation attestant que le navire appartient à
+cet Etat et que sa responsabilité est couverte dans les limites prescrites conformément au par. 1. Ce certificat suit d’aussi près que possible le modèle prescrit au
+par. 2.
+15 Un Etat peut, au moment de la ratification, de l’acceptation ou de l’approbation de
+la présente Convention ou de l’adhésion a celle-ci, ou à tout moment par la suite,
+déclarer que le présent article ne s’applique pas aux navires exploités exclusivement
+à l’intérieur de la zone de cet Etat visée à l’art. 2 a) i).
+
+7
+
+0.814.294
+Art. 8
+
+Protection de l’équilibre écologique
+
+Délais de prescription
+
+Les droits à indemnisation prévus par la présente Convention s’éteignent à défaut
+d’action en justice intentée dans les trois ans à compter de la date à laquelle le dommage est survenu. Néanmoins, aucune action en justice ne peut être intentée après un
+délai de six ans à compter de la date où s’est produit l’événement ayant occasionné
+le dommage. Lorsque cet événement consiste en un ensemble de faits, le délai de six
+ans court à dater du premier de ces faits.
+Art. 9
+
+Tribunaux compétents
+
+1 Lorsqu’un événement a causé un dommage par pollution sur le territoire, y compris
+
+la mer territoriale, ou dans une zone visée à l’art. 2 a) ii) d’un ou de plusieurs Etats
+Parties, ou que des mesures de sauvegarde ont été prises pour prévenir ou limiter
+tout dommage par pollution sur ce territoire, y compris la mer territoriale, ou dans
+cette zone, des actions en réparation contre le propriétaire du navire, l’assureur ou
+l’autre personne fournissant la garantie financière pour la responsabilité du propriétaire du navire ne peuvent être présentées que devant les tribunaux de ces Etats
+Parties.
+2 Un préavis raisonnable est donné à chaque défendeur pour toute action intentée en
+
+vertu du par. 1.
+3 Chaque Etat partie veille à ce que ses tribunaux aient compétence pour connaître
+
+de telles actions en réparation en vertu de la présente Convention.
+Art. 10
+
+Reconnaissance et exécution des jugements
+
+1 Tout jugement rendu par un tribunal compétent en vertu de l’art. 9, qui est exécu-
+
+toire dans l’Etat d’origine où il ne peut plus faire l’objet d’un recours ordinaire est
+reconnu dans tout Etat partie, sauf:
+a)
+
+si le jugement a été obtenu frauduleusement; ou
+
+b)
+
+si le défendeur n’a pas été averti dans des délais raisonnables et mis en mesure de préparer sa défense.
+
+2 Tout jugement qui est reconnu en vertu du par. 1 est exécutoire dans chaque Etat
+
+partie dès que les procédures requises dans cet Etat ont été remplies. Ces procédures
+ne sauraient autoriser une révision au fond de la demande.
+Art. 11
+
+Clause de substitution
+
+La présente Convention l’emporte sur les conventions qui, à la date à laquelle elle
+est ouverte la signature, sont en vigueur ou ouvertes à la signature, à la ratification
+ou à l’adhésion mais seulement dans la mesure où ces conventions seraient en conflit
+avec elle; toutefois, le présent article n’affecte pas les obligations que les Etats
+parties peuvent avoir, du fait de ces conventions, envers les Etats qui ne sont pas
+Parties à la présente Convention.
+
+8
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+Art. 12
+
+0.814.294
+
+Signature, ratification, acceptation, approbation et adhésion
+
+1 La présente Convention est ouverte à la signature, au Siège de l’Organisation, du
+
+ler octobre 2001 au 30 septembre 2002 et reste ensuite ouverte à l’adhésion.
+2 Les Etats peuvent exprimer leur consentement à être liés par la présente Conven-
+
+tion par:
+a)
+
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+
+b)
+
+signature sous réserve de ratification, d’acceptation ou d’approbation suivie
+de ratification, d’acceptation ou d’approbation; ou
+
+c)
+
+adhésion.
+
+3 La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt
+
+d’un instrument à cet effet auprès du Secrétaire général.
+4 Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déposé
+
+après l’entrée en vigueur d’un amendement à la présente Convention à l’égard de
+tous les actuels Etats Parties, ou après l’accomplissement de toutes les mesures
+requises pour l’entrée en vigueur de l’amendement à l’égard de ces Etats Parties, est
+réputé s’appliquer à la Convention telle que modifiée par l’amendement.
+Art. 13
+
+Etats ayant plus d’un régime juridique
+
+1 S’il possède deux ou plusieurs unités territoriales dans lesquelles des régimes
+
+juridiques différents sont applicables pour ce qui est des matières traitées dans la
+présente Convention, un Etat peut, au moment de la signature, de la ratification, de
+l’acceptation, de l’approbation ou de l’adhésion, déclarer que la présente Convention
+s’applique à l’ensemble de ses unités territoriales ou seulement à une ou plusieurs
+d’entre elles, et il peut modifier cette déclaration en présentant une autre déclaration
+à tout moment.
+2 La déclaration est notifiée au Secrétaire général et précise expressément les unités
+
+territoriales auxquelles s’applique la présente Convention.
+3 Dans le cas d’un Etat partie qui a fait une telle déclaration:
+
+a)
+
+dans la définition du «propriétaire inscrit» donnée à l’art. 1 4), les références
+à un Etat sont interprétées comme visant une telle unité territoriale;
+
+b)
+
+les références à l’Etat d’immatriculation d’un navire et, pour ce qui est d’un
+certificat d’assurance obligatoire, à l’Etat qui a délivré ou visé le certificat,
+sont interprétées comme visant respectivement l’unité territoriale dans
+laquelle le navire est immatriculé et celle qui délivre ou vise le certificat;
+
+c)
+
+les références faites dans la présente Convention aux prescriptions du droit
+national sont interprétées comme visant les prescriptions du droit de l’unité
+territoriale pertinente; et
+
+d)
+
+les références faites dans les art. 9 et 10 aux tribunaux des Etats parties et
+aux jugements qui doivent être reconnus dans ces Etats sont interprétées
+comme visant respectivement les tribunaux de l’unité territoriale pertinente
+et les jugements qui doivent être reconnus dans cette unité territoriale.
+9
+
+0.814.294
+Art. 14
+
+Protection de l’équilibre écologique
+
+Entrée en vigueur
+
+1 La présente Convention entre en vigueur un an après la date à laquelle dix-huit
+
+Etats, y compris cinq Etats ayant chacun des navires dont la jauge brute totale n’est
+pas inférieure à 1 million, soit l’ont signée sans réserve quant à la ratification,
+l’acceptation ou l’approbation, soit ont déposé un instrument de ratification,
+d’acceptation, d’approbation ou d’adhésion auprès du Secrétaire général.
+2 Pour tout Etat qui la ratifie, l’accepte, l’approuve ou y adhère après que les condi-
+
+tions d’entrée en vigueur prévues au par. 1 ont été remplies, la présente Convention
+entre en vigueur trois mois après la date du dépôt par cet Etat de l’instrument approprié.
+Art. 15
+
+Dénonciation
+
+1 La présente Convention peut être dénoncée par l’un quelconque des Etats parties à
+
+tout moment après la date à laquelle elle entre en vigueur à l’égard de cet Etat.
+2 La dénonciation s’effectue par le dépôt d’un instrument auprès du Secrétaire géné-
+
+ral.
+3 La dénonciation prend effet un an après la date du dépôt de l’instrument de dénon-
+
+ciation auprès du Secrétaire général ou à l’expiration de toute période plus longue
+qui pourrait être spécifiée dans cet instrument.
+Art. 16
+
+Révision ou modification
+
+1 L’Organisation peut convoquer une conférence ayant pour objet de réviser ou de
+
+modifier la présente Convention.
+2 L’Organisation convoque une conférence des Etats parties ayant pour objet de
+
+réviser ou de modifier la présente Convention à la demande du tiers au moins des
+Etats Parties.
+Art. 17
+
+Dépositaire
+
+1 La présente Convention est déposée auprès du Secrétaire général.
+2 Le Secrétaire général:
+
+10
+
+a)
+
+informe tous les Etats qui ont signé la présente Convention ou y ont adhéré:
+i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument,
+ainsi que de leur date,
+ii) de la date d’entrée en vigueur de la présente Convention,
+iii) du dépôt de tout instrument de dénonciation de la présente Convention
+et de la date à laquelle ce dépôt est intervenu ainsi que de la date à
+laquelle la dénonciation prend effet, et
+iv) des autres déclarations et notifications faites en vertu de la présente
+Convention;
+
+b)
+
+transmet des copies certifiées conformes de la présente Convention à tous les
+Etats qui l’ont signée ou qui y ont adhéré.
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+Art. 18
+
+0.814.294
+
+Transmission à l’Organisation des Nations Unies
+
+Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en transmet
+le texte au Secrétariat de l’Organisation des Nations Unies en vue de son enregistrement et de sa publication, conformément a l’art. 102 de la Charte des Nations
+Unies8.
+Art. 19
+
+Langues
+
+La présente Convention est établie en un seul exemplaire original en langues
+anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
+En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
+respectifs, ont apposé leur signature à la présente Convention.
+Fait à Londres, ce vingt-trois mars deux mille un.
+(Suivent les signatures)
+
+8
+
+RS 0.120
+
+11
+
+0.814.294
+
+Protection de l’équilibre écologique
+
+Annexe
+
+Certificat d’assurance ou autre garantie financière relative à la
+responsabilité civile pour les dommages dus à la pollution par les
+hydrocarbures de soute
+Délivré conformément aux dispositions de l’art. 7
+de la Convention internationale de 2001 sur la responsabilité civile pour
+les dommages dus à la pollution par les hydrocarbures de soute.
+Nom du
+navire
+
+Lettres ou numéro
+distinctifs d’identification du navire
+
+Numéro OMI
+
+Port d’immatriculation
+
+Nom et adresse complète de
+l’établissement principal du
+propriétaire inscrit
+
+Il est certifié que le navire susmentionné est couvert par une police d’assurance ou autre
+garantie financière satisfaisant aux prescriptions de l’art. 7 de la Convention internationale de
+2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de
+soute.
+Type de garantie ............................................................................................................................
+Durée de la garantie: .....................................................................................................................
+Nom et adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)
+Nom: ..............................................................................................................................................
+Adresse: .........................................................................................................................................
+Le présent certificat est valable jusqu’à: .......................................................................................
+Délivré ou visé par le Gouvernement de: ......................................................................................
+........................................................................................................................................................
+(nom complet de l’Etat)
+ou
+Il conviendrait d’utiliser le texte suivant lorsqu’un Etat partie se prévaut des dispositions de
+l’art. 7 3).
+Le présent certificat est délivré sous l’autorité du Gouvernement de: ..........................................
+........................................................................................................................................................
+(nom complet de l’Etat)
+Par .................................................................................................................................................
+(nom de l’institution ou de l’organisme)
+A: ............................................................................
+le: ........................................................
+(lieu)
+(date)
+........................................................................................................................................................
+(signature et titre du fonctionnaire qui délivré ou vise le certificat)
+
+12
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+0.814.294
+
+Notes explicatives:
+1. En désignant l’Etat, on peut, si on le désire, mentionner l’autorité publique compétente du pays dans lequel le certificat est délivré.
+2. Lorsque le montant total de la garantie provient de plusieurs sources, il convient
+d’indiquer le montant fourni par chacune d’elles.
+3. Lorsque la garantie est fournie sous plusieurs formes, il conviendrait de les
+énumérer.
+4. Dans la rubrique «Durée de la garantie», il faut préciser la date à laquelle celle-ci
+prend effet.
+5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou
+des garants)», il convient d’indiquer l’adresse de l’établissement principal de
+l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il
+convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
+
+13
+
+0.814.294
+
+Protection de l’équilibre écologique
+
+Champ d’application le 31 octobre 2013
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Albanie
+Allemagne
+Antigua-et-Barbuda
+Australie
+Autriche
+Azerbaïdjan
+Bahamas*
+Barbade
+Belgique*
+Belize
+Bulgarie*
+Canada
+Chine*
+Hong Kong
+Macao
+Chypre
+Corée (Nord)
+Corée (Sud)
+Côte d’Ivoire
+Croatie
+Danemark
+Egypte*
+Espagne*
+Estonie*
+Ethiopie
+Finlande
+France
+Grèce
+Hongrie
+Iles Cook
+Iles Marshall
+Iran
+Irlande*
+Italie
+Jamaïque
+Jordanie
+Kiribati
+Lettonie
+Libéria
+Lituanie
+Luxembourg*
+Malaisie
+Malte*
+
+30 avril
+24 avril
+19 décembre
+16 mars
+30 janvier
+22 juin
+30 janvier
+15 octobre
+11 septembre
+22 août
+6 juillet
+2 octobre
+9 décembre
+22 janvier
+9 mars
+10 janvier
+17 juillet
+28 août
+8 juillet
+15 décembre
+23 juillet
+15 février
+10 décembre
+5 octobre
+17 février
+18 novembre
+19 octobre
+22 décembre
+30 janvier
+21 août
+9 mai
+21 novembre
+23 décembre
+18 novembre
+2 mai
+24 mars
+29 juillet
+19 avril
+21 août
+14 septembre
+21 novembre
+21 novembre
+12 novembre
+
+14
+
+Entrée en vigueur
+
+2010 A
+2007
+2008 A
+2009
+2013 A
+2010 A
+2008 A
+2009 A
+2009 A
+2011 A
+2007 A
+2009 A
+2008 A
+2010
+2009
+2005
+2009 A
+2009 A
+2013 A
+2006 A
+2008
+2010 A
+2003
+2006 A
+2009 A
+2008
+2010 A
+2005 A
+2008 A
+2008 A
+2008 A
+2011 A
+2008 A
+2010
+2003 A
+2010 A
+2009 A
+2005 A
+2008 A
+2007 A
+2005 A
+2008 A
+2008 A
+
+30 juillet
+21 novembre
+19 mars
+16 juin
+30 avril
+22 septembre
+21 novembre
+15 janvier
+11 novembre
+22 novembre
+21 novembre
+2 janvier
+9 mars
+22 janvier
+9 mars
+21 novembre
+17 octobre
+28 novembre
+8 octobre
+21 novembre
+21 novembre
+15 mai
+21 novembre
+21 novembre
+17 mai
+18 février
+19 janvier
+21 novembre
+21 novembre
+21 novembre
+21 novembre
+21 février
+23 mars
+18 février
+21 novembre
+24 juin
+29 octobre
+21 novembre
+21 novembre
+21 novembre
+21 novembre
+12 février
+12 février
+
+2010
+2008
+2010
+2009
+2013
+2010
+2008
+2010
+2009
+2011
+2008
+2010
+2009
+2010
+2009
+2008
+2009
+2009
+2013
+2008
+2008
+2010
+2008
+2008
+2009
+2009
+2011
+2008
+2008
+2008
+2008
+2012
+2009
+2011
+2008
+2010
+2009
+2008
+2008
+2008
+2008
+2009
+2009
+
+Responsabilité civile pour les dommages dus à la pollution par
+les hydrocarbures de soute. Conv. internationale de 2001
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Maroc
+Maurice
+Mongolie
+Monténégro
+Nigéria
+Nioué
+Norvège*
+Palaos
+Panama
+Pays-Bas
+Pologne*
+République tchèque
+Roumanie*
+Royaume-Uni*
+Bermudes
+Gibraltar
+Ile de Man
+Iles Cayman
+Iles Vierges britanniques
+Russie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Samoa
+Serbie
+Sierra Leone
+Singapour*
+Slovaquie
+Slovénie
+Suède*
+Suisse
+Syrie*
+Togo
+Tonga
+Tunisie*
+Turquie
+Tuvalu
+Vanuatu
+Vietnam
+
+14 avril
+17 juillet
+28 septembre
+29 novembre
+1er octobre
+18 mai
+25 mars
+28 septembre
+17 février
+23 décembre
+15 décembre
+20 décembre
+15 juin
+29 juin
+16 janvier
+28 novembre
+21 novembre
+12 janvier
+9 septembre
+24 février
+21 octobre
+26 novembre
+18 mai
+8 juillet
+21 novembre
+31 mars
+1er mai
+20 mai
+3 juin
+24 septembre
+24 avril
+23 avril
+18 septembre
+5 septembre
+12 septembre
+12 janvier
+20 août
+18 juin
+
+*
+
+0.814.294
+
+Entrée en vigueur
+
+2010
+2013 A
+2011 A
+2011 A
+2010 A
+2012 A
+2008
+2011 A
+2009 A
+2010 A
+2006 A
+2012 A
+2009 A
+2006
+2009
+2009
+2008
+2011
+2013
+2009 A
+2009 A
+2008 A
+2004 A
+2010 A
+2007 A
+2006 A
+2013 A
+2004 A
+2013
+2013 A
+2009 A
+2012 A
+2003 A
+2011 A
+2013 A
+2009 A
+2008 A
+2010 A
+
+14 juillet
+17 octobre
+28 décembre
+29 février
+1er janvier
+18 août
+21 novembre
+28 décembre
+17 mai
+23 mars
+21 novembre
+20 mars
+15 septembre
+21 novembre
+16 janvier
+28 novembre
+21 novembre
+12 janvier
+9 septembre
+24 mai
+21 janvier
+26 février
+21 novembre
+8 octobre
+21 novembre
+21 novembre
+1er août
+21 novembre
+3 septembre
+24 décembre
+24 juillet
+23 juillet
+21 novembre
+5 décembre
+12 décembre
+12 avril
+21 novembre
+18 septembre
+
+2010
+2013
+2011
+2012
+2011
+2012
+2008
+2011
+2009
+2011
+2008
+2013
+2009
+2008
+2009
+2009
+2008
+2011
+2013
+2009
+2010
+2009
+2008
+2010
+2008
+2008
+2013
+2008
+2013
+2013
+2009
+2012
+2008
+2011
+2013
+2009
+2008
+2010
+
+Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
+www.imo.org/ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
+
+15
+
+0.814.294
+
+16
+
+Protection de l’équilibre écologique
