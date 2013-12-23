@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-de-pdf-a.pdf"
+version: "2013-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20131224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20131224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 23. Juni 2011)
+(Stand am 24. Dezember 2013)
 
 Die Vertragsparteien dieses Protokolls,
 in Erkenntnis des wichtigen Beitrags, den das Internationale Übereinkommen von
@@ -57,7 +57,8 @@ Art. 3 Bst. a des BB vom 17. Feb. 1978 (AS 1988 1240)
 3
 Der Text dieser Anlage und ihrer Änderungen wird in der Amtlichen Sammlung des
 Bundesrechts nicht veröffentlicht. Separatdrucke sind beim BBL, Verkauf
-Bundespublikationen, 3003 Bern, erhältlich (siehe AS 1989 636, 1993 2522).
+Bundespublikationen, 3003 Bern, oder über bbl.admin.ch/bundespublikationen erhältlich
+(siehe AS 1989 636, 1993 2522).
 
 1
 
@@ -114,7 +115,7 @@ unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
 Die Organisation führt ab 22. Mai 1982 den Namen «Internationale
 Seeschiffahrts-Organisation».
 
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 c)
 
@@ -238,6 +239,7 @@ verhüten.
 2. Soweit nicht ausdrücklich etwas anderes bestimmt ist, bedeutet eine Bezugnahme
 auf dieses Übereinkommen gleichzeitig eine Bezugnahme auf seine Protokolle und
 auf die Anlagen.
+
 6
 7
 
@@ -245,10 +247,10 @@ SR 0.814.288.1
 Der Text dieser Anlagen wird in der AS nicht veröffentlicht. Separatdrucke unter dem
 Titel «Internationales Übereink. vom 2. Nov. 1973 zur Verhütung der
 Meeresverschmutzung durch Schiffe und Protokoll vom 17. Febr. 1978 zu diesem
-Übereink. (MARPOL 73/78-Konvention). Anlagen I bis V mit Anhängen» sind beim
-BBL, Verkauf Bundespublikationen, 3003 Bern, oder über
-«www.bbl.admin.ch/bundespublikationen» erhältlich (siehe AS 1989 866, 1990 1366,
-1991 2077, 1992 937, 1996 943, 2003 3229).
+Übereink. (MARPOL 73/78-Konvention). Anlagen I–VI mit Anhängen» sind beim BBL,
+Verkauf Bundespublikationen, 3003 Bern, oder über bbl.admin.ch/bundespublikationen
+erhältlich (siehe AS 1989 866, 1990 1366, 1991 2077, 1992 937, 1996 943, 2003 3229,
+2013 5525).
 
 5
 
@@ -855,9 +857,11 @@ Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 0.814.288.2
 
 Protokoll I13
+
 Bestimmungen über Meldungen von Ereignissen in Verbindung
 mit Schadstoffen
 (nach Art. 8 des Übereinkommens)
+
 Art. I
 
 Meldepflicht
@@ -888,13 +892,21 @@ ein Einleiten von Öl oder schädlichen flüssigen Stoffen während des Betriebs
 Menge oder jeweilige Einleitrate hinaus.
 
 2) Im Sinne dieses Protokolls
+a)
 
 13
 
-a)
-
 bezeichnet der in Absatz 1 Buchstabe a verwendete Ausdruck «Öl» im
 Sinne der Regel 1 Nummer 1 der Anlage I des Übereinkommens;
+
+Fassung gemäss der Resolution des Ausschusses für den Schutz der Meereswelt der
+Internationalen Seeschiffahrts-Organisation vom 5. Dez. 1985 (AS 1989 492).
+
+17
+
+0.814.288.2
+
+Schutz des ökologischen Gleichgewichts
 
 b)
 
@@ -908,15 +920,7 @@ bezeichnet der in Absatz 1 Buchstabe b verwendete Ausdruck «Schadstoffe»
 in verpackter Form Stoffe, die im Internationalen Code für die Beförderung
 gefährlicher Güter mit Seeschiffen (IMDG-Code) als Meeresschadstoffe bezeichnet sind.
 
-Fassung gemäss der Resolution des Ausschusses für den Schutz der Meereswelt der
-Internationalen Seeschiffahrts-Organisation vom 5. Dez. 1985 (AS 1989 492).
-
-17
-
-0.814.288.2
 Art. III
-
-Schutz des ökologischen Gleichgewichts
 
 Inhalt der Meldung
 
@@ -967,8 +971,10 @@ Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 0.814.288.2
 
 Protokoll II
+
 Schiedsverfahren
 (nach Artikel 10 des Übereinkommens)
+
 Art. I
 Sofern die Streitparteien nichts anderes beschliessen, wird das Schiedsverfahren
 nach Massgabe dieses Protokolls durchgeführt.
@@ -994,9 +1000,6 @@ Personen auswählt.
 2. Hat eine Partei nicht binnen sechzig Tagen nach Eingang des Ersuchens dasjenige Mitglied des Gerichts ernannt, für dessen Bestimmung sie verantwortlich ist, so
 kann die andere Partei unmittelbar den Generalsekretär der Organisation unterrichten; dieser ernennt binnen sechzig Tagen den Obmann, indem er ihn aus der in
 Absatz 1 vorgeschriebenen Liste auswählt.
-3. Der Obmann ersucht nach seiner Ernennung die Partei, die noch keinen Schiedsrichter gestellt hat, dies in derselben Weise und unter denselben Bedingungen zu
-tun. Nimmt die Partei die erforderliche Ernennung nicht vor, so ersucht der Obmann
-den Generalsekretär der Organisation, die Ernennung in der in Absatz 2 vorgeschriebenen Form und unter den dort vorgesehenen Bedingungen vorzunehmen.
 
 19
 
@@ -1004,6 +1007,9 @@ den Generalsekretär der Organisation, die Ernennung in der in Absatz 2 vorgesch
 
 Schutz des ökologischen Gleichgewichts
 
+3. Der Obmann ersucht nach seiner Ernennung die Partei, die noch keinen Schiedsrichter gestellt hat, dies in derselben Weise und unter denselben Bedingungen zu
+tun. Nimmt die Partei die erforderliche Ernennung nicht vor, so ersucht der Obmann
+den Generalsekretär der Organisation, die Ernennung in der in Absatz 2 vorgeschriebenen Form und unter den dort vorgesehenen Bedingungen vorzunehmen.
 4. Der Obmann darf, wenn er nach diesem Artikel ernannt wird, nicht Staatsangehöriger einer der beteiligten Parteien sein oder gewesen sein, es sei denn mit Zustimmung der anderen Partei.
 5. Im Fall des Todes oder des Nichterscheinens eines Schiedsrichters, für dessen
 Ernennung eine der Parteien verantwortlich ist, ernennt diese Partei binnen sechzig
@@ -1029,15 +1035,14 @@ Art. IX
 1. Entscheidungen des Gerichts, die sein Verfahren und seinen Tagungsort oder
 eine ihm vorgelegte Frage betreffen, bedürfen der Stimmenmehrheit der Mitglieder;
 die Abwesenheit oder Stimmenthaltung eines Mitglieds des Gerichts, für dessen
-Ernennung die Parteien verantwortlich waren, stellt kein Hindernis für Entscheidungen des Gerichts dar. Bei Stimmengleichheit gibt die Stimme des Obmanns den
-Ausschlag.
-
-20
+Ernennung die Parteien verantwortlich waren, stellt kein Hindernis für Entscheidun20
 
 Verhütung der Meeresverschmutzung durch Schiffe. Prot. von 1978
 
 0.814.288.2
 
+gen des Gerichts dar. Bei Stimmengleichheit gibt die Stimme des Obmanns den
+Ausschlag.
 2. Die Parteien erleichtern die Arbeit des Gerichts und werden insbesondere nach
 Massgabe ihrer Rechtsvorschriften und unter Einsatz aller verfügbaren Mittel
 a)
@@ -1067,8 +1072,8 @@ ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vo
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 23. Juni 2011 des Protokolls von 1978 und
-des durch das Protokoll geänderten Übereinkommens14
+Geltungsbereich am 23. Juni 2011 des Protokolls von 1978 und des
+durch das Protokoll geänderten Übereinkommens14
 Vertragsstaaten
 
 Ratifikation
@@ -1912,7 +1917,7 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 ** Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
 
-der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der
+der Schweiz. Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der
 DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
 Dieser Staat hat die Anlagen III und V des Übereink. angenommen.

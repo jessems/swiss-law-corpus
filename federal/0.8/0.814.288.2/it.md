@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell'inquinamento da parte delle navi, del 17 febbraio 1978 (con allegati)"
 lang: "it"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20110623-it-pdf-a.pdf"
+version: "2013-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20131224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20131224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 9 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 23 giugno 2011)
+(Stato 24 dicembre 2013)
 
 Le Parti contraenti del presente Protocollo,
 Riconoscendo il significativo contributo che può essere dato, dalla Convenzione
@@ -49,11 +49,6 @@ a)
 al presente Protocollo ed al suo Annesso3 allegato che ne costituisce parte
 integrante; e
 
-b)
-
-alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
-con le modifiche e le aggiunte stabilite nel presente Protocollo.
-
 RU 1988 1652; FF 1986 II 541
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -61,15 +56,19 @@ presente Raccolta.
 2
 Art. 3 lett. a del DF del 17 feb. 1978 (RU 1988 1240).
 3
-Il testo di tale annesso e le sue modifiche, non è pubblicato nella RU. Estratti possono
-essere ottenuti presso l’UFCL, vendita di pubblicazioni ufficiali, 3003 Berna (vedi RU
-1989 636, 1993 2522).
+Il testo di tale annesso e le sue modifiche, non è pubblicato nella RU (vedi RU 1989 636,
+1993 2522). Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni
+ufficiali, 3003 Berna, o all’indirizzo Internet: www.bbl.admin.ch/bundespublikationen
 
 1
 
 0.814.288.2
+b)
 
 Protezione dell’equilibrio ecologico
+
+alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
+con le modifiche e le aggiunte stabilite nel presente Protocollo.
 
 2. Le disposizioni della Convenzione e del presente Protocollo devono essere lette e
 interpretate come un unico strumento.
@@ -109,14 +108,19 @@ Firma, ratifica, accettazione, approvazione e adesione
 1. Il presente Protocollo sarà aperto presso la sede dell’Organizzazione, per la firma,
 dal 1° giugno 1978 al 1° maggio 1979 e rimarrà indi aperto per l’adesione. Gli Stati
 possono divenire Parti contraenti del presente Protocollo mediante:
-
+a)
 4
 
 2
 
-a)
-
 firma senza riserva per ratifica, accettazione o approvazione; oppure
+
+Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima
+Internazionale».
+
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
+
+0.814.288.2
 
 b)
 
@@ -126,13 +130,6 @@ accettazione o approvazione; oppure
 c)
 
 adesione.
-
-Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Marittima
-Internazionale».
-
-Inquinamento da parte delle navi. Conv.
-
-0.814.288.2
 
 2. Ratifica, accettazione, approvazione o adesione saranno effettuate mediante
 deposito di uno strumento a tale effetto presso la Segreteria generale dell’Organizzazione.
@@ -173,11 +170,6 @@ Depositario
 
 1. Il presente Protocollo sarà depositato presso la Segreteria generale dell’Organizzazione (da qui in avanti indicata come «il Depositario»).
 2. Il Depositario deve:
-a)
-
-informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
-hanno aderito su:
-i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
 
 3
 
@@ -185,11 +177,17 @@ i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione,
 
 Protezione dell’equilibrio ecologico
 
+a)
+
+informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
+hanno aderito su:
+i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
 ii) data di entrata in vigore del presente Protocollo;
 iii) deposito di ogni strumento di denuncia del presente Protocollo insieme
 con la data in cui esso è stato ricevuto e la data alla quale la denuncia ha
 effetto;
 iv) ogni decisione presa secondo l’articolo II paragrafo 1 del presente Protocollo;
+
 b)
 
 trasmettere copie autentiche legalizzate del presente Protocollo a tutti gli
@@ -216,7 +214,7 @@ Fatto a Londra il 7 febbraio 1978.
 
 RS 0.120
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -252,11 +250,12 @@ Convenzione costituisce al tempo stesso un riferimento ai suoi Protocolli e Alle
 7
 
 RS 0.814.288.1
-Il testo di tali Annessi non è pubblicato nella RU. Estratti possoono esere ottenuti, sotto il
-titolo «Conv. internazionale del 2 nov. 1973 per la prevenzione dell’inquinamentio causato da navi (Convenzione MARPOL 73/78). Annessi I – V con appendici», presso l’UFCL,
-vendita di pubblicazioni ufficiali, 3003 Berna, o all’indirizzo Internet
-«www.bbl.admin.ch/bundespublikationen». (vedi RU 1989 866, 1990 1366, 1991 2077,
-1992 937, 1996 943, 2003 3229).
+Il testo di tali Annessi non è pubblicato nella RU (vedi RU 1989 866, 1990 1366,
+1991 2077, 1992 937, 1996 943, 2003 3229, 2013 5525). Estratti possono essere ottenuti,
+sotto il titolo «Convenzione internazionale del 2 nov. 1973 per la prevenzione
+dell’inquinamento causato da navi (Convenzione MARPOL 73/78). Gli allegati I – VI
+con appendici, presso l’Ufficio federale delle costruzioni e della logistica, 3003 Berna,
+o all’indirizzo Internet: www.bbl.admin.ch/bundespublikationen
 
 5
 
@@ -326,7 +325,7 @@ RS 0.814.287
 Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima
 Internazionale».
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 Art. 3
 
@@ -433,7 +432,7 @@ nocive contravvenendo alle disposizioni contenute nelle norme. Nel caso in cui l
 rendiconto all’Autorità affinché questa adotti delle misure appropriate.
 8
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -549,7 +548,7 @@ un elenco degli impianti di raccolta comprendente la loro ubicazione, capacità,
 
 Vedi anche l’art. III del Prot. del 1978 all’inizio.
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -656,7 +655,7 @@ efficacia tre mesi dopo la data del deposito dello strumento.
 
 Vedi anche l’art. II del Prot. del 1978 all’inizio.
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -771,7 +770,7 @@ viene trattata come non Parte ai soli fini dell’applicazione di tale emendamen
 
 14
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -862,7 +861,7 @@ Fatto a Londra il 2 novembre 1973.
 
 RS 0.120
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -979,7 +978,7 @@ nocive.
 
 18
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -1065,7 +1064,7 @@ b)
 danno al tribunale la possibilità di entrare sul loro territorio, di ascoltare dei
 testimoni o degli esperti e di esaminare i luoghi.
 
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 0.814.288.2
 
@@ -1244,7 +1243,7 @@ Entrata in vigore
 
 RU 2005 1665, 2007 5199, 2009 619 e 2011 3557.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2007
 1989
@@ -1281,9 +1280,9 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2001
 2004
 
-0.814.288.2
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
-Inquinamento da parte delle navi. Conv.
+0.814.288.2
 
 Stati partecipanti
 
@@ -1721,9 +1720,9 @@ Entrata in vigore
 1985
 1994
 
-0.814.288.2
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
-Inquinamento da parte delle navi. Conv.
+0.814.288.2
 
 Stati partecipanti
 
@@ -1966,16 +1965,6 @@ Vietname
 *
 **
 
-a
-b
-c
-d
-e
-f
-g
-h
-i
-
 Entrata in vigore
 
 1985 A
@@ -2008,16 +1997,15 @@ Le riserve, dichiarazioni e le obiezioni, non sono pubblicate nella RU. Il testo
 può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
 (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-Questo Stato ha accettato gli all. III, IV e V della Conv.
-Questo Stato ha accettato gli all. III e V della Conv.
-Questo Stato non ha accettato l’all. IV della Conv.
-Questo Stato ha accettato l’all. V della Conv.
-Questo Stato non ha accettato gli all. III, IV e V della Conv.
-Questo Stato non ha accettato gli all. IV e V della Conv.
-Questo Stato ha accettato gli all. III e IV della Conv.
-Gli all. III, IV e V della Conv. valgono per Hong Kong.
-Dall’11 apr. 1985 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+a Questo Stato ha accettato gli all. III, IV e V della Conv.
+b Questo Stato ha accettato gli all. III e V della Conv.
+c Questo Stato non ha accettato l’all. IV della Conv.
+d Questo Stato ha accettato l’all. V della Conv.
+e Questo Stato non ha accettato gli all. III, IV e V della Conv.
+f Questo Stato non ha accettato gli all. IV e V della Conv.
+g Questo Stato ha accettato gli all. III e IV della Conv.
+h Gli all. III, IV e V della Conv. valgono per Hong Kong.
+i Dall’11 apr. 1985 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 20 giu. 1997, la Conv. è applicabile anche alla RAS
@@ -2036,16 +2024,14 @@ q L’all. IV della Conv. vale anche per Aruba dal 20 apr. 2006.
 r L’all. IV della Conv. vale anche per Curaçao e Sint Maarten dal 14 set. 2009.
 s La ratifica vale soltanto per gli all. I, II, III e V della Conv.
 t Gli all. I, II, III e V della Conv. si applicano anche all’Isola di Man.
+u Questo Stato ha accettato gli all. IV e V della Conv.
 
 26
 
-0.814.288.2
-
-Inquinamento da parte delle navi. Conv.
+Prevenzione dell’inquinamento da parte delle navi. Prot. del 1978
 
 Stati partecipanti
 
-u
 v
 w
 x
@@ -2057,9 +2043,10 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+0.814.288.2
+
 Entrata in vigore
 
-Questo Stato ha accettato gli all. IV e V della Conv.
 Questo Stato non ha accettato l’all. III della Conv.
 31 ott. 1980: Adesione dalla Repubblica socialista federale di Jugoslavia.
 4 feb.2003: La Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
