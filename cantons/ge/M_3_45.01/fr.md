@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2012-12-05"
-source: "https://www.lexfind.ch/tolv/169727/fr"
+version: "2013-12-25"
+source: "https://www.lexfind.ch/tolv/169728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -201,8 +201,10 @@ Art. 23 Délai d'inscription
 Toute personne domiciliée sur le territoire du canton doit faire identifier et enregistrer son chien auprès d'ANIS dans les 10 jours dès son acquisition, et ce au plus tard 3 mois après la
 naissance du chiot mais dans tous les cas avant de le céder.
 Art. 24 Accès et utilisation des données
-Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de la police municipale, la police cantonale et les gardes-faune ont
-accès aux données contenues dans ANIS.
+1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de la police municipale, la police cantonale et les gardes-faune
+ont accès aux données contenues dans ANIS.
+2 En vue de la perception des impôts cantonal et communal sur les chiens et conformément aux articles 34, alinéa 2, et 35, alinéa 2, de la loi, les autorités chargées de la taxation ainsi
+que le département utilisent des numéros d'identification personnels communs délivrés par l'office cantonal de la population et des migrations. (2)
 Art. 25 Données et contenu de la banque de données
 Conformément à la législation fédérale sur les épizooties, les données suivantes doivent être relevées lors de l'identification du chien :
 a) son nom;
@@ -254,8 +256,11 @@ Entrée en vigueur
 30.08.2011
 
 28.11.2012
+18.12.2013
 
 05.12.2012
+25.12.2013
 
 Modifications :
 1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
+2. n. : 24/2
