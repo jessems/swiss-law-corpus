@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)"
 short: "LCR"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20130701-fr-pdf-a.pdf"
+version: "2013-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20131227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20131227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
