@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20130701-de-pdf-a.pdf"
+version: "2013-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20131227/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20131227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strassenverkehrsgesetz
 741.01
 
 (SVG)1
-vom 19. Dezember 1958 (Stand am 1. Juli 2013)
+vom 19. Dezember 1958 (Stand am 27. Dezember 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 82 Absätze 1 und 2, 110 Absatz 1 Buchstabe a, 122 Absatz 1
@@ -139,9 +139,9 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
 (AS 1991 71; BBl 1986 III 209).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 Art. 2a15
 Prävention
@@ -276,9 +276,9 @@ Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447), mit Ausnahme der Abs. 1, 3 und 4 in Kraft seit 1. Juli
 2013.
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 2 Der Bund erlässt in Zusammenarbeit mit den Kantonen Vorschriften
 
@@ -401,7 +401,7 @@ Aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung seit 1. Dez. 2005
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 2 Der Fahrzeugausweis kann verweigert werden, wenn der Halter die
 
@@ -553,7 +553,7 @@ Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 a.
 
@@ -708,7 +708,7 @@ Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 Art. 15c48
 Gültigkeitsdauer
@@ -846,7 +846,7 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 b.
 
@@ -1001,7 +1001,7 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 c.
 
@@ -1121,7 +1121,7 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Jan. 2005
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 b.
 
@@ -1256,9 +1256,9 @@ Fassung gemäss Ziff. I des BG vom 19. Dez. 1997, in Kraft seit 15. Mai 1998
 Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 22
@@ -1415,7 +1415,7 @@ Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 i.
 
@@ -1547,9 +1547,9 @@ Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft se
 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 sischen Departement für Umwelt, Verkehr, Energie und Kommunikation einräumen.85
 Art. 31
@@ -1672,9 +1672,9 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 (AS 1962 1362 1364 Art. 99 Abs. 2; BBl 1961 I 405).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 4 In unübersichtlichen Kurven, auf und unmittelbar vor Bahnübergän-
 
@@ -1800,9 +1800,9 @@ det wird.
 
 26
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 Art. 42
 Vermeiden von
@@ -1920,9 +1920,9 @@ Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Jan. 197
 Fassung gemäss Ziff. I des BG vom 23. Juni 1961, in Kraft seit 1. Jan. 1963
 (AS 1962 1362 1364 Art. 99 Abs. 2; BBl 1961 I 405).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 Art. 50
 Reiter, Tiere
@@ -2048,7 +2048,7 @@ Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 2 Die Polizei kann schwere Motorwagen zum Gütertransport, welche
 
@@ -2179,7 +2179,7 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 3 Der Bundesrat kann verbieten, dass der Lohn berufsmässiger Motor-
 
@@ -2317,7 +2317,7 @@ Fassung gemäss Ziff. II 18 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 a.
 
@@ -2442,7 +2442,7 @@ BBl 1973 II 1173).
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 a.
 
@@ -2564,9 +2564,9 @@ seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 38
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 Art. 64128
 Mindestversicherung
@@ -2689,7 +2689,7 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. März 2004
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 gelenkt, so haftet sein Halter solidarisch mit dem Halter des Zugfahrzeuges.
 2 Die
@@ -2811,7 +2811,7 @@ Fassung des zweiten Satzes gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft sei
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 3 Bund und Kantone regulieren nach den für die Haftpflichtversiche-
 
@@ -2952,7 +2952,7 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 5 Der Bundesrat kann im Falle von Absatz 2 Buchstabe a:
 
@@ -3078,9 +3078,9 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 
 46
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 Halters über die endgültige Ausserverkehrsetzung eines Fahrzeuges
 einzuziehen.154
@@ -3205,7 +3205,7 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Febr. 2003
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 Art. 79d161
 Entschädigungsstelle
@@ -3327,9 +3327,9 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
 Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Jan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
 
-741.01
+Strassenverkehrsgesetz
 
-Bundesgesetz
+741.01
 
 3 Der Rückgriff unter den Haftpflichtigen aus einem Unfall mit Motor-
 
@@ -3459,7 +3459,7 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 1.
 2.
@@ -3620,7 +3620,7 @@ Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 4 Absatz
 
@@ -3760,7 +3760,7 @@ BBl 1999 4462). Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
 Art. 94185
 Entwendung
@@ -3902,15 +3902,11 @@ Missbrauch von
 Ausweisen und
 Schildern
 
+188
+
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft,
 
 wer:
-a.
-
-188
-
-Ausweise und Kontrollschilder verwendet, die nicht für ihn
-oder sein Fahrzeug bestimmt sind;
 
 Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
@@ -3921,8 +3917,10 @@ Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
 
+a.190 Ausweise oder Kontrollschilder verwendet, die nicht für ihn
+oder sein Fahrzeug bestimmt sind;
 b.
 
 ungültige oder entzogene Ausweise oder Kontrollschilder trotz
@@ -3950,10 +3948,10 @@ g.
 sich vorsätzlich Kontrollschilder widerrechtlich aneignet, um
 sie zu verwenden oder andern zum Gebrauch zu überlassen.
 
-2 Die besonderen Bestimmungen des Strafgesetzbuches190 finden in
+2 Die besonderen Bestimmungen des Strafgesetzbuches191 finden in
 
 diesen Fällen keine Anwendung.
-Art. 98191
+Art. 98192
 Signale und
 Markierungen
 
@@ -3975,7 +3973,7 @@ d.
 
 ohne behördliche Ermächtigung ein Signal oder eine Markierung anbringt.
 
-Art. 98a192
+Art. 98a193
 Warnungen
 vor Verkehrskontrollen
 
@@ -3986,29 +3984,29 @@ a.
 Geräte oder Vorrichtungen, die dazu bestimmt sind, die
 behördliche Kontrolle des Strassenverkehrs zu erschweren, zu
 stören oder unwirksam zu machen, einführt, anpreist, weitergibt, verkauft, sonst wie abgibt oder überlässt, in Fahrzeuge
-einbaut, darin mitführt, an ihnen befestigt oder in irgendeiner
-Form verwendet;
-
-b.
-
-bei den Tatbeständen nach Buchstabe a Hilfe leistet (Art. 25
-des Strafgesetzbuches193).
 
 190
-191
 
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+Berichtigung der RedK der BVers vom 10. Dez. 2013, veröffentlicht am 27. Dez. 2013
+(AS 2013 5577).
+191 SR 311.0
+192 Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
-192 Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+193 Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
-193 SR 311.0
 
 59
 
 741.01
 
 Strassenverkehr
+
+einbaut, darin mitführt, an ihnen befestigt oder in irgendeiner
+Form verwendet;
+b.
+
+bei den Tatbeständen nach Buchstabe a Hilfe leistet (Art. 25
+des Strafgesetzbuches194).
 
 2 Die Kontrollorgane stellen solche Geräte oder Vorrichtungen sicher.
 
@@ -4043,33 +4041,33 @@ Handel bringt, wird mit Busse bestraft.
 Motorfahrzeuganhängers von einem andern Halter oder nach Verlegung des Standortes in einen andern Kanton nicht fristgemäss einen
 neuen Fahrzeugausweis einholt, wird mit Busse bis zu 100 Franken
 bestraft.
-3. Der Fahrzeugführer, der die erforderlichen Ausweise oder Bewilligungen nicht mit sich führt, wird mit Busse bestraft.194
+3. Der Fahrzeugführer, der die erforderlichen Ausweise oder Bewilligungen nicht mit sich führt, wird mit Busse bestraft.195
 3.bis Wer sich weigert, den Kontrollorganen auf Verlangen die erforderlichen Ausweise oder Bewilligungen vorzuweisen, wird mit Busse
-bestraft.195
-4. …196
+bestraft.196
+4. …197
 5. Wer die besonderen Warnsignale der Feuerwehr, der Sanität, der
 Polizei, des Zolls oder der Bergpost nachahmt,
 wer sich die Verwendung von Kennzeichen der Verkehrspolizei anmasst,
-wird mit Busse bestraft.197
-6. Wer unerlaubterweise an Motorfahrzeugen Lautsprecher verwendet, wird mit Busse bestraft.
 
 194
+195
 
+SR 311.0
 Fassung gemäss Ziff. II des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
 (AS 1996 1075; BBl 1993 III 769).
-195 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+196 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-196 Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012
+197 Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-197 Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 
 60
 
+Strassenverkehrsgesetz
+
 741.01
 
-Bundesgesetz
-
+wird mit Busse bestraft.198
+6. Wer unerlaubterweise an Motorfahrzeugen Lautsprecher verwendet, wird mit Busse bestraft.
 7. Wer unerlaubterweise motor- oder radsportliche Veranstaltungen
 oder Versuchsfahrten durchführt oder bei bewilligten Veranstaltungen
 dieser Art die verlangten Sicherheitsmassnahmen nicht trifft, wird mit
@@ -4078,17 +4076,17 @@ Busse bestraft.
 des Strassenverkehrs erschweren, stören oder unwirksam machen können, in Verkehr bringt, erwirbt, in Fahrzeuge einbaut, darin mitführt,
 an ihnen befestigt oder in irgendeiner Form verwendet,
 wer beim Anpreisen von solchen Geräten oder Vorrichtungen mitwirkt,
-wird mit Busse bestraft.198
+wird mit Busse bestraft.199
 Art. 100
 Strafbarkeit
 
 1. Bestimmt es dieses Gesetz nicht ausdrücklich anders, so ist auch
 die fahrlässige Handlung strafbar.
-In besonders leichten Fällen wird von der Strafe Umgang genommen.199
+In besonders leichten Fällen wird von der Strafe Umgang genommen.200
 2. Der Arbeitgeber oder Vorgesetzte, der eine nach diesem Gesetz
 strafbare Handlung des Motorfahrzeugführers veranlasst oder nicht
 nach seinen Möglichkeiten verhindert hat, untersteht der gleichen
-Strafandrohung wie der Führer.200
+Strafandrohung wie der Führer.201
 Ist für die Tat nur Busse angedroht, so kann der Richter den Führer
 milder bestrafen oder von seiner Bestrafung Umgang nehmen, wenn
 die Umstände es rechtfertigen.
@@ -4096,21 +4094,17 @@ die Umstände es rechtfertigen.
 Übernahme der Begleitung oblagen.
 Der Fahrschüler ist verantwortlich, soweit er eine Widerhandlung nach
 dem Stand seiner Ausbildung hätte vermeiden können.
-4.201 Der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeuges ist auf einer dringlichen Dienstfahrt wegen Missachtung der
-Verkehrsregeln und der besonderen Anordnungen für den Verkehr nicht
-strafbar, sofern er die erforderlichen Warnsignale gab und alle Sorgfalt
-beobachtete, die nach den besonderen Verhältnissen erforderlich war.
 
 198
 
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
-(AS 1991 71; BBl 1986 III 209).
-199 Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
-1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-200 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-201 Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
+Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+199 Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
+(AS 1991 71; BBl 1986 III 209).
+200 Fassung des zweiten Satzes durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
+1. Jan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
+201 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
 
 61
 
@@ -4118,6 +4112,10 @@ Eingefügt durch Ziff. I des BG vom 6. Okt. 1989, in Kraft seit 1. Febr. 1991
 
 Strassenverkehr
 
+4.202 Der Führer eines Feuerwehr-, Sanitäts-, Polizei- oder Zollfahrzeuges ist auf einer dringlichen Dienstfahrt wegen Missachtung der
+Verkehrsregeln und der besonderen Anordnungen für den Verkehr nicht
+strafbar, sofern er die erforderlichen Warnsignale gab und alle Sorgfalt
+beobachtete, die nach den besonderen Verhältnissen erforderlich war.
 Art. 101
 Widerhandlungen im
 Ausland
@@ -4133,11 +4131,11 @@ er in der Schweiz wohnt und sich hier aufhält und sich der ausländischen Straf
 2 Der Richter wendet die schweizerischen Strafbestimmungen an, ver-
 
 hängt jedoch keine Freiheitsstrafe, wenn das Recht des Begehungsortes keine solche androht.
-Art. 102202
+Art. 102203
 Verhältnis zu
 andern Strafgesetzen
 
-1 Die allgemeinen Bestimmungen des Strafgesetzbuches203 sind an-
+1 Die allgemeinen Bestimmungen des Strafgesetzbuches204 sind an-
 
 wendbar, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
 2 Die besonderen Bestimmungen des Strafgesetzbuches bleiben vor-
@@ -4157,8 +4155,22 @@ ten zu diesem Gesetz Busse androhen.
 Entscheide, die nicht in das eidgenössische Strafregister eingetragen
 werden.
 
+202
+
+Fassung gemäss Anhang Ziff. 14 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+203 Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
+(AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
+204 SR 311.0
+
+62
+
+741.01
+
+Strassenverkehrsgesetz
+
 VI. Titel: Ausführungs- und Schlussbestimmungen
-Art. 104204
+Art. 104205
 Meldungen
 
 1 Die Polizei- und die Strafbehörden müssen der zuständigen Behörde
@@ -4170,23 +4182,9 @@ Massnahme nach sich ziehen könnten.
 Polizei- und die Strafbehörden müssen dem Bundesamt für
 Verkehr schwere oder wiederholte Widerhandlungen gegen dieses
 Gesetz oder die Vollzugsvorschriften des Bundesrates melden, die
-
-202
-
-Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
-(AS 1975 1257 1268 Art. 1; BBl 1973 II 1173).
-203 SR 311.0
-204 Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-62
-
-741.01
-
-Bundesgesetz
-
 durch im Personen- oder im Güterverkehr tätige Strassentransportunternehmen sowie deren Mitarbeiter begangen wurden.
-Art. 104a205
+Art. 104a206
+
 Fahrzeug- und
 Fahrzeughalterregister
 
@@ -4197,52 +4195,36 @@ siertes Fahrzeug- und Fahrzeughalterregister (MOFIS).
 
 a.
 
-Kontrolle der Verkehrszulassung, Fahrzeugversicherung, Verzollung und Versteuerung nach AStG206;
+Kontrolle der Verkehrszulassung, Fahrzeugversicherung, Verzollung und Versteuerung nach AStG207;
 
 b.
 
 Erstellung der Fahrzeugstatistik;
 
-c.207 Identifikation des Halters, Verkehrsopferschutz und Fahndung;
+c.208 Identifikation des Halters, Verkehrsopferschutz und Fahndung;
 d.
 
 Belegung und Einmietung der Fahrzeuge für die Armee, den
 Zivilschutz und die wirtschaftliche Landesversorgung;
 
-e.208 Vollzug der Verminderung der CO2-Emissionen bei Personenwagen.
+e.209 Vollzug der Verminderung der CO2-Emissionen bei Personenwagen.
 3 Das Register enthält alle in der Schweiz gegenwärtig und früher
 
 zugelassenen Fahrzeuge, die Namen, Geburtsdaten, Adressen und
-Heimatstaaten der Halter sowie Angaben zu deren Haftpflichtversicherung.209
+Heimatstaaten der Halter sowie Angaben zu deren Haftpflichtversicherung.210
 4 Neben dem für die Führung des Registers zuständigen Bundesamt
 
 bearbeiten folgende Behörden im Register die Personen- und Fahrzeugdaten:
-a.
-
-die für die Erteilung und den Entzug der Fahrzeugausweise zuständigen Behörden des Bundes und der Kantone;
-
-b.
-
-die für die Aufgabenerfüllung nach Absatz 2 Buchstabe d zuständige Behörde.
-
-5 Folgende Stellen können durch ein Abrufverfahren Einsicht in das
-
-Register nehmen:
 
 205
 206
 207
 208
 209
+210
 
-a.
-
-die für die Fahrzeugprüfungen zuständigen Behörden des Bundes und der Kantone;
-
-b.
-
-das Bundesamt für Statistik in die Fahrzeugdaten;
-
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6291; BBl 2010 8447).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Okt. 2003
 (AS 2000 2795, 2003 3368; BBl 1997 IV 1293).
 SR 641.51
@@ -4259,11 +4241,30 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
 
 Strassenverkehr
 
-c.210 das Nationale Versicherungsbüro und der Nationale Garantiefonds, soweit dies zur Erfüllung ihrer Aufgaben erforderlich
+a.
+
+die für die Erteilung und den Entzug der Fahrzeugausweise zuständigen Behörden des Bundes und der Kantone;
+
+b.
+
+die für die Aufgabenerfüllung nach Absatz 2 Buchstabe d zuständige Behörde.
+
+5 Folgende Stellen können durch ein Abrufverfahren Einsicht in das
+
+Register nehmen:
+a.
+
+die für die Fahrzeugprüfungen zuständigen Behörden des Bundes und der Kantone;
+
+b.
+
+das Bundesamt für Statistik in die Fahrzeugdaten;
+
+c.211 das Nationale Versicherungsbüro und der Nationale Garantiefonds, soweit dies zur Erfüllung ihrer Aufgaben erforderlich
 ist. Diese sind im Rahmen der Bestimmungen dieses Gesetzes
 befugt, Daten aus dem Register an Dritte weiterzugeben;
-d.211 die Polizei- und Zollorgane sowie der Nachrichtendienst des
-Bundes (NDB)212 in die erforderlichen Daten für die Kontrolle
+d.212 die Polizei- und Zollorgane sowie der Nachrichtendienst des
+Bundes (NDB)213 in die erforderlichen Daten für die Kontrolle
 der Verkehrszulassung, die Identifikation des Halters und seines Versicherers sowie die Fahndung;
 e.
 
@@ -4271,9 +4272,11 @@ die Zollorgane in die für die Kontrolle der Verzollung und der
 Versteuerung nach Automobilsteuergesetz vom 21. Juni 1996
 erforderlichen Daten;
 
-f.213 das Bundesamt für Energie für den Vollzug der Verminderung
+f.214 das Bundesamt für Energie für den Vollzug der Verminderung
 der CO2-Emissionen bei Personenwagen.
 6 Der Bundesrat legt die Einzelheiten fest, insbesondere:
+
+211
 
 a.
 
@@ -4295,7 +4298,23 @@ e.
 
 die Organisation und den Betrieb des automatisierten Datensystems;
 
-f.214 die Zusammenarbeit mit den betroffenen Behörden und Organisationen;
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+212 Fassung gemäss Ziff. I 7 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+213 Ausdruck gemäss Ziff. I 8 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
+seit 1. Jan. 2010 (AS 2009 6921). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+214 Eingefügt durch Ziff. II des BG vom 18. März 2011, in Kraft seit 1. Mai 2012
+(AS 2012 351; BBl 2010 973).
+
+64
+
+741.01
+
+Strassenverkehrsgesetz
+
+f.215 die Zusammenarbeit mit den betroffenen Behörden und Organisationen;
 g.
 
 die Behörden, denen Daten im Einzelfall bekannt gegeben
@@ -4309,40 +4328,13 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-
-210
-211
-
-212
-
-213
-214
-
-64
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-Fassung gemäss Ziff. I 7 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
-Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-Ausdruck gemäss Ziff. I 8 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
-seit 1. Jan. 2010 (AS 2009 6921). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. II des BG vom 18. März 2011, in Kraft seit 1. Mai 2012
-(AS 2012 351; BBl 2010 973).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-
-741.01
-
-Bundesgesetz
-
-Art. 104b215
+Art. 104b216
 Administrativmassnahmen
 Register
 
 1 Das ASTRA führt in Zusammenarbeit mit den Kantonen ein automa-
 
-tisiertes Administrativmassnahmenregister (ADMAS).216
+tisiertes Administrativmassnahmenregister (ADMAS).217
 2 Das Register dient der Erfüllung folgender gesetzlicher Aufgaben:
 
 a.
@@ -4361,7 +4353,7 @@ Erstellung der Statistik der Administrativmassnahmen.
 3 Das Register enthält alle von schweizerischen Behörden verfügten
 
 oder von ausländischen Behörden gegen Personen mit Wohnsitz in der
-Schweiz angeordneten Administrativmassnahmen:217
+Schweiz angeordneten Administrativmassnahmen:218
 a.
 
 Verweigerung und Entzug von Ausweisen und Bewilligungen;
@@ -4403,29 +4395,15 @@ j.
 Aufhebung oder Abänderung von Massnahmen nach den
 Buchstaben a–i;
 
-k.218 Verlängerung der Befristung des Führerausweises auf Probe;
-l.219 Verfall des Führerausweises auf Probe;
-m.220 Aufhebung oder Abänderung von Massnahmen nach den
-Buchstaben a–l.
-
 215
-216
-217
-218
-219
-220
 
-Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2001
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Okt. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+216 Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2001
 (AS 2000 2795; BBl 1997 IV 1293).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+217 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
 (AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+218 Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
 (AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
 
 65
@@ -4434,10 +4412,14 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
 
 Strassenverkehr
 
+k.219 Verlängerung der Befristung des Führerausweises auf Probe;
+l.220 Verfall des Führerausweises auf Probe;
+m.221 Aufhebung oder Abänderung von Massnahmen nach den
+Buchstaben a–l.
 4 Neben dem ASTRA bearbeiten die für die Erteilung und den Entzug
 
 der Ausweise zuständigen Behörden des Bundes und der Kantone im
-Register Personendaten.221
+Register Personendaten.222
 5 Im Rahmen von Verfahren zur Beurteilung von Strassenverkehrs-
 
 widerhandlungen können die Strafverfolgungs- und die Gerichtsbehörden durch ein Abrufverfahren Einsicht in das Register nehmen.
@@ -4480,7 +4462,7 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-Art. 104c222
+Art. 104c223
 Fahrberechtigungsregister
 
 1 Das ASTRA führt in Zusammenarbeit mit den Kantonen ein automa-
@@ -4489,8 +4471,30 @@ tisiertes Fahrberechtigungsregister (FABER).
 2 Das Register dient der Erfüllung folgender gesetzlicher Aufgaben:
 
 a.
+219
+220
+221
+222
+223
+
+66
 
 Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen;
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
+(AS 2002 2767; BBl 1999 4462).
+
+741.01
+
+Strassenverkehrsgesetz
 
 b.
 
@@ -4504,21 +4508,8 @@ Erstellung der Statistik der Fahrberechtigungen.
 
 a.
 
-221
-
 die von schweizerischen Behörden oder von ausländischen Behörden für Personen mit Wohnsitz in der Schweiz erteilten
 Fahrberechtigungen;
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Dez. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 2; BBl 1999 4462).
-222 Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. April 2003
-(AS 2002 2767; BBl 1999 4462).
-
-66
-
-741.01
-
-Bundesgesetz
 
 b.
 
@@ -4584,24 +4575,20 @@ die Datensicherheit.
 
 welche Aufgaben nach den Absätzen 4 und 5 erfüllen, die Beteiligung
 an Führung und Nutzung des Registers bewilligen.
-Art. 104d223
-Fahrzeugtypenregister
-
-223
-
-1 Das
-
-ASTRA führt ein automatisiertes Fahrzeugtypenregister
-(TARGA).
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
-(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
 
 67
 
 741.01
 
 Strassenverkehr
+
+Art. 104d224
+Fahrzeugtypenregister
+
+1 Das
+
+ASTRA führt ein automatisiertes Fahrzeugtypenregister
+(TARGA).
 
 2 Das Register dient der Erfüllung namentlich folgender gesetzlicher
 
@@ -4650,8 +4637,10 @@ a.
 
 die für die Fahrzeugzulassung zuständigen Behörden des Bundes und der Kantone sowie die für die Durchführung von amtlichen Fahrzeugprüfungen bezeichneten Stellen;
 
-b.224 die Polizei- und Zollorgane sowie der NDB.
+b.225 die Polizei- und Zollorgane sowie der NDB.
 5 Der Bundesrat legt die Einzelheiten fest, insbesondere:
+
+224
 
 a.
 
@@ -4677,6 +4666,18 @@ f.
 
 die Zusammenarbeit mit den betroffenen Behörden;
 
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Febr. 2005
+(AS 2002 2767, 2004 5053 Art. 1 Abs. 1; BBl 1999 4462).
+225 Fassung gemäss Ziff. I 7 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+68
+
+741.01
+
+Strassenverkehrsgesetz
+
 g.
 
 die Behörden, denen Daten im Einzelfall bekannt gegeben
@@ -4689,18 +4690,6 @@ die Datensicherheit.
 6 Der Bundesrat kann den Behörden des Fürstentums Liechtenstein,
 
 welche Aufgaben nach Absatz 4 erfüllen, die Beteiligung an der Nutzung des Registers bewilligen.
-224
-
-68
-
-Fassung gemäss Ziff. I 7 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
-Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-
-741.01
-
-Bundesgesetz
-
 Art. 105
 Steuern und
 Gebühren
@@ -4715,8 +4704,8 @@ können im neuen Standortkanton von dem Tag an besteuert werden, an
 dem sie mit dem Fahrzeugausweis und den Kontrollschildern des
 neuen Standortkantons versehen werden oder hätten versehen werden
 müssen. Der alte Standortkanton muss Steuern, die für weitere Zeit
-erhoben wurden, zurückerstatten.225
-3 …226
+erhoben wurden, zurückerstatten.226
+3 …227
 4 Die Kantone können die Motorfahrzeuge des Bundes für ihre ausser-
 
 dienstliche Verwendung besteuern. Fahrräder des Bundes sind steuerund gebührenfrei.
@@ -4734,27 +4723,18 @@ des Gesetzes
 
 1 Der Bundesrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 
-Vorschriften und bezeichnet die zur Durchführung zuständigen eidgenössischen Behörden. Er kann das ASTRA zur Regelung von Einzelheiten ermächtigen.227
+Vorschriften und bezeichnet die zur Durchführung zuständigen eidgenössischen Behörden. Er kann das ASTRA zur Regelung von Einzelheiten ermächtigen.228
 2 Im Übrigen führen die Kantone dieses Gesetz durch. Sie treffen die
 
 dafür notwendigen Massnahmen und bezeichnen die zuständigen kantonalen Behörden.
-3 Die Kantone bleiben zuständig zum Erlass ergänzender Vorschriften
-
-über den Strassenverkehr, ausgenommen für Motorfahrzeuge und
-Fahrräder sowie für Eisenbahnfahrzeuge.
-4 Der Bundesrat kann Fragen der Durchführung dieses Gesetzes durch
-
-Sachverständige oder Fachkommissionen begutachten lassen. …228
-225
+226
 
 Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
-226 Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012
+227 Aufgehoben durch Ziff. I des BG vom 1. Okt. 2010, mit Wirkung seit 1. Jan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-227 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
+228 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit
 1. April 2003 (AS 2002 2767; BBl 1999 4462).
-228 Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung
-seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
 
 69
 
@@ -4762,6 +4742,13 @@ seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
 
 Strassenverkehr
 
+3 Die Kantone bleiben zuständig zum Erlass ergänzender Vorschriften
+
+über den Strassenverkehr, ausgenommen für Motorfahrzeuge und
+Fahrräder sowie für Eisenbahnfahrzeuge.
+4 Der Bundesrat kann Fragen der Durchführung dieses Gesetzes durch
+
+Sachverständige oder Fachkommissionen begutachten lassen. …229
 5 Beim Auftreten neuer technischer Erscheinungen auf dem Gebiete
 
 des Strassenverkehrs sowie zur Durchführung zwischenstaatlicher
@@ -4771,26 +4758,27 @@ Vereinbarungen kann der Bundesrat die vorläufigen Massnahmen treffen, die sich 
 Befreiungen stehen, kann der Bundesrat die Zuständigkeit der Behörden abweichend regeln und die weiteren Ausnahmen von diesem
 Gesetz vorsehen, die sich aus den völkerrechtlichen Gepflogenheiten
 ergeben.
-7 …229
+7 …230
 8 Der Bundesrat kann Fahrten ausländischer Fahrzeuge verbieten, kon-
 
 tingentieren, der Bewilligungspflicht unterstellen oder andern Beschränkungen unterwerfen, wenn ein ausländischer Staat gegenüber
 schweizerischen Fahrzeugen und deren Führern solche Massnahmen
 anordnet oder strengere Verkehrsvorschriften anwendet als für die
-eigenen Fahrzeuge und deren Führer.230
-9 … 231
-10 Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.232
+eigenen Fahrzeuge und deren Führer.231
+9 … 232
+10 Der Bundesrat kann die Ausführung bestimmter Arbeiten an Fahrzeugen einer Bewilligungspflicht unterstellen, soweit die Verkehrssicherheit oder der Umweltschutz dies erfordern. Er legt die Bewilligungsvoraussetzungen fest und regelt die Aufsicht.233
 
-Art. 106a233
+Art. 106a234
 Völkerrechtliche
 Verträge
 
 229
 230
 231
-
 232
+
 233
+234
 
 70
 
@@ -4798,17 +4786,9 @@ Verträge
 
 über den grenzüberschreitenden Motorfahrzeugverkehr. Im Rahmen
 solcher Verträge kann er:
-a.
 
-auf den Umtausch des Führerausweises bei Wohnsitzwechsel
-über die Landesgrenzen verzichten;
-
-b.
-
-Bewilligungen vorsehen für Fahrten von schweizerischen und
-ausländischen Fahrzeugen, welche die in Artikel 9 festgelegten
-Gewichte überschreiten; die Bewilligungen erteilt er nur ausnahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.
-
+Zweiter und dritter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 2001, mit Wirkung
+seit 1. April 2003 (AS 2002 2767; BBl 1999 4462).
 Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
@@ -4823,7 +4803,18 @@ Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
 
 741.01
 
-Bundesgesetz
+Strassenverkehrsgesetz
+
+a.
+
+auf den Umtausch des Führerausweises bei Wohnsitzwechsel
+über die Landesgrenzen verzichten;
+
+b.
+
+Bewilligungen vorsehen für Fahrten von schweizerischen und
+ausländischen Fahrzeugen, welche die in Artikel 9 festgelegten
+Gewichte überschreiten; die Bewilligungen erteilt er nur ausnahmsweise und soweit es die Interessen der Verkehrssicherheit und des Umweltschutzes gestatten.
 
 2 Der Bundesrat kann völkerrechtliche Verträge über den Bau und die
 
@@ -4832,7 +4823,7 @@ und die gegenseitige Anerkennung damit zusammenhängender Prüfungen abschliesse
 Verkehr, Energie und Kommunikation kann Änderungen technischer
 Regelungen zu solchen Verträgen übernehmen, wenn das schweizerische Recht nicht angepasst werden muss. Es kann auch Änderungen
 der Anlagen des Europäischen Übereinkommens vom 30. September
-1957234 über die internationale Beförderung gefährlicher Güter auf der
+1957235 über die internationale Beförderung gefährlicher Güter auf der
 Strasse übernehmen.
 3 Der Bundesrat kann mit ausländischen Staaten Verträge über den
 
@@ -4858,26 +4849,15 @@ die Anpassung der bestehenden Haftpflichtversicherungsverträge an
 dieses Gesetz.
 3 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgeho-
 
-ben, namentlich das Bundesgesetz vom 15. März 1932235 über den
+ben, namentlich das Bundesgesetz vom 15. März 1932236 über den
 Motorfahrzeug- und Fahrradverkehr.
-Art. 108236
-Übergangsbestimmung der
-Revision von
-1980
 
-Die neuen Artikel 76237 und 76a gelten von ihrem Inkrafttreten an
-auch für die vorher eingetretenen und noch nicht erledigten Schäden.
-Der Bundesrat regelt die Einzelheiten.
-
-234
 235
+236
 
 SR 0.741.621
 [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308
 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3]
-236 Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1509; BBl 1980 I 477).
-237 Dieser Art. hat heute eine neue Fassung.
 
 71
 
@@ -4885,15 +4865,23 @@ Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3]
 
 Strassenverkehr
 
-Datum des Inkrafttretens:
-Art. 10 Abs. 3, 104–107: 1. Oktober 1959238
-Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960239
-Art. 8, 9, 93. 100, 101, 103: 1. November 1960240
-Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960241
-Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963242
-Art. 12: 1. März 1967243
+Art. 108237
+Übergangsbestimmung der
+Revision von
+1980
 
-Schlussbestimmungen der Änderung vom 23. Juni 1995244
+Die neuen Artikel 76238 und 76a gelten von ihrem Inkrafttreten an
+auch für die vorher eingetretenen und noch nicht erledigten Schäden.
+Der Bundesrat regelt die Einzelheiten.
+Datum des Inkrafttretens:
+Art. 10 Abs. 3, 104–107: 1. Oktober 1959239
+Art. 58–75, 77–89, 96, 97, 99 Ziff. 4: 1. Januar 1960240
+Art. 8, 9, 93. 100, 101, 103: 1. November 1960241
+Art. 10 Abs. 1, 2, 4, Art. 95, 99 Ziff. 3: 1. Dezember 1960242
+Alle übrigen Bestimmungen ohne Art. 12: 1. Januar 1963243
+Art. 12: 1. März 1967244
+
+Schlussbestimmungen der Änderung vom 23. Juni 1995245
 1 Der
 
 geänderte Artikel 63 Absatz 3 Buchstabe a ist auf alle Schadenereignisse
@@ -4903,7 +4891,7 @@ anwendbar, die ab Inkrafttreten dieser Änderung eintreten. Anders lautende Best
 
 ten Artikel 63 Absatz 3 Buchstabe a anzupassen.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 2001245
+Schlussbestimmungen der Änderung vom 14. Dezember 2001246
 1 Nach den Vorschriften dieser Änderung wird beurteilt, wer nach ihrem Inkrafttre-
 
 ten eine leichte, mittelschwere oder schwere Widerhandlung gegen die Strassenverkehrsvorschriften begeht.
@@ -4914,7 +4902,7 @@ berücksichtigt.
 
 stabe e gelten auch für Führerausweisentzüge nach dem bisherigen Artikel 16
 Absatz 3 Buchstabe e.
-
+237
 238
 239
 240
@@ -4923,9 +4911,13 @@ Absatz 3 Buchstabe e.
 243
 244
 245
+246
 
 72
 
+Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
+(AS 1980 1509; BBl 1980 I 477).
+Dieser Art. hat heute eine neue Fassung.
 Ziff. 4 des BRB vom 25. Aug. 1959 (AS 1959 715).
 Art. 61 Abs. 1 der V vom 20. Nov. 1959 (SR 741.31). Siehe jedoch die Art. 71 Abs. 1 und
 73 Abs. 1 dieser Verordnung.
