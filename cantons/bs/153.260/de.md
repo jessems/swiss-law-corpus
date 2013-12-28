@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/2549/show_as_json"
+version: "2013-12-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/2789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 9. Juni 2010 (Stand 28. April 2013)
+Vom 9. Juni 2010 (Stand 29. Dezember 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -129,6 +129,26 @@ beschliesst:
 - b) es für eine in einem Gesetz klar umschriebene Aufgabe zwingend notwendig ist.
 
 <sup>3</sup> Das Bearbeiten von Personendaten hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
+
+###### § 9a \* Voraussetzungen für das Bearbeiten von besonderen Personendaten im Rahmen von Pilotversuchen
+
+<sup>1</sup> Der Regierungsrat kann, nachdem er im Rahmen einer Vorabkontrolle nach § 13 die Beurteilung der oder des Datenschutzbeauftragten eingeholt hat, vor Wirksamwerden eines Gesetzes die Bearbeitung von besonderen Personendaten bewilligen, wenn:
+
+- a) die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz geregelt sind,
+- b) ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden und
+- c) die praktische Umsetzung einer Datenbearbeitung eine Testphase vor dem Wirksamwerden des Gesetzes zwingend erfordert.
+
+<sup>2</sup> Die praktische Umsetzung einer Datenbearbeitung kann eine Testphase dann zwingend erfordern, wenn:
+
+- a) die Erfüllung einer Aufgabe technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert werden müssen,
+- b) die Erfüllung einer Aufgabe bedeutende organisatorische oder technische Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit mit öffentlichen Organen des Bundes und anderer Kantone und Privaten; oder
+- c) sie die Übermittlung von besonderen Personendaten an Dritte mittels eines Abrufverfahrens erfordert.
+
+<sup>3</sup> Pilotprojekte sind auf maximal fünf Jahre zu befristen.
+
+<sup>4</sup> Jedes Pilotprojekt ist zu evaluieren.
+
+<sup>5</sup> Der Regierungsrat regelt die Modalitäten der Datenbearbeitung in einer Verordnung.
 
 ###### § 10 Voraussetzungen für das Bearbeiten von Personendaten zu einem nicht personenbezogenen Zweck
 
@@ -567,12 +587,14 @@ KB 12.06.2010
 | 13.03.2013 | 28.04.2013 | § 41 | totalrevidiert | - |
 | 13.03.2013 | 28.04.2013 | § 42 | totalrevidiert | - |
 | 13.03.2013 | 28.04.2013 | § 45 Abs. 3 | eingefügt | - |
+| 13.11.2013 | 29.12.2013 | § 9a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2012 | Erstfassung | KB 12.06.2010 |
+| § 9a | 13.11.2013 | 29.12.2013 | eingefügt | - |
 | § 41 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 42 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 45 Abs. 3 | 13.03.2013 | 28.04.2013 | eingefügt | - |
