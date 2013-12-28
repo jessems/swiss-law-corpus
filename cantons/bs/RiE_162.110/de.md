@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2013-06-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/2617/show_as_json"
+version: "2013-12-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/2796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 27. Juni 2013)
+Vom 16. Juli 2002 (Stand 29. Dezember 2013)
 
 Der Gemeinderat Riehen
 
@@ -171,17 +171,17 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Bei Missbrauch können Mitarbeiterinnen und Mitarbeiter von den direkten Vorgesetzten verpflichtet werden, ihre Arbeitsleistung zu festen Zeiten zu erbringen.
 
-###### § 18 Arbeit ausserhalb der Erfassungszone und bezahlte Abwesenheit \*
+###### § 18 Arbeit ausserhalb der Erfassungszone und bezahlte Abwesenheit
 
-<sup>1</sup> Bei bezahlter Abwesenheit wird der effektive Aufwand bis maximal 8 Stunden 18 Minuten pro Tag angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung.
+<sup>1</sup> Bei bezahlter Abwesenheit wird der effektive Aufwand bis maximal 8 Stunden 18 Minuten pro Tag angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung. \*
 
 <sup>2</sup> Bei Dienstreisen und Arbeitszeit ausserhalb der Erfassungszone wird mit Zustimmung der direkten Vorgesetzen die effektive Reiseund Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet.
 
-<sup>3</sup> Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde.
+<sup>3</sup> Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. \*
 
-###### § 19 \* Werktagsarbeit, Tagesarbeit
+###### § 19 Werktagsarbeit, Tagesarbeit
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erledigen ihre Arbeit in der Regel von Montag bis Freitag (Werktagsarbeit) im Zeitfenster von 6 Uhr bis 20 Uhr (Tagesarbeit). Vorbehalten bleiben abweichende Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erledigen ihre Arbeit in der Regel von Montag bis Freitag (Werktagsarbeit) im Zeitfenster von 6 Uhr bis 20 Uhr (Tagesarbeit). Vorbehalten bleiben abweichende Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben. \*
 
 <sup>2</sup> Als Abendarbeit gilt die Zeit, welche von 20 Uhr bis 23 Uhr geleistet wird.
 
@@ -189,7 +189,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>4</sup> Als Samstagsarbeit gilt die Zeit, welche von Freitag, 23 Uhr, bis Samstag, 23 Uhr geleistet wird.
 
-<sup>5</sup> Als Sonn- und Feiertagsarbeit gilt die Zeit, welche von Samstag, 23 Uhr, bis Sonntag, 23 Uhr, sowie im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird.
+<sup>5</sup> Als Sonn- und Feiertagsarbeit gilt die Zeit, welche von Samstag, 23 Uhr, bis Sonntag, 23 Uhr, sowie im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird. \*
 
 ###### § 19a \* Zuschläge für Nacht- sowie Sonn- und Feiertagsarbeit
 
@@ -216,14 +216,14 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Gemeindeverwalterin oder der Gemeindeverwalter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehalten.
 
-###### § 21 Einschränkungen \*
+###### § 21 Einschränkungen
 
 <sup>1</sup> Mitarbeiterinnen, Mitarbeiter und Vorgesetzte wirken darauf hin, dass
 
 - a) die tägliche Arbeitszeit nur ausnahmsweise mehr als 12 Stunden beträgt,
 - b) die wöchentliche Arbeitszeit nur ausnahmsweise mehr als 50 Stunden beträgt,
 - c) nach spätestens sechs Stunden Arbeitszeit eine unbezahlte Pause erfolgt, welche mindestens 45 Minuten dauert und es Mitarbeiterinnen und Mitarbeitern erlaubt, den Arbeitsplatz zu verlassen,
-- d) nur ausnahmsweise Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit geleistet wird und diese den betreffenden Mitarbeiterinnen und Mitarbeitern möglichst früh im Voraus angezeigt wird. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
+- d) \* nur ausnahmsweise Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit geleistet wird und diese den betreffenden Mitarbeiterinnen und Mitarbeitern möglichst früh im Voraus angezeigt wird. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
 - e) Jugendliche unter zwanzig Jahren und Lehrlinge nicht mehr als 9 Stunden pro Tag beschäftigt werden,
 - f) bei der Einteilung der Arbeitszeit auf die persönlichen und familiären Verpflichtungen der Mitarbeiterinnen und Mitarbeiter angemessen Rücksicht genommen wird.
 
@@ -231,7 +231,9 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Lärm verursachende Tätigkeiten werden nur in Ausnahmefällen vor 7 Uhr, zwischen 12 und 13 Uhr sowie nach 19 Uhr ausgeführt.
 
-###### § 22 Jahreszeitsaldo \*
+<sup>4</sup> … \*
+
+###### § 22 Jahreszeitsaldo
 
 <sup>1</sup> Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
 
@@ -242,6 +244,8 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 <sup>4</sup> Mitarbeiterinnen und Mitarbeiter erhalten mindestens einmal monatlich einen Auszug über die geleistete Arbeitszeit. Mindestens zweimal pro Jahr besprechen sie mit ihren direkten Vorgesetzten die Arbeitszeitplanung.
 
 <sup>5</sup> Weicht die effektiv geleistete Arbeitszeit erheblich von der Arbeitszeitplanung ab, treffen die direkten Vorgesetzten nach Anhörung der Mitarbeiterinnen und Mitarbeiter die notwendigen Massnahmen. Sie können die Bandbreite der Arbeitszeitschwankungen gemäss Abs. 2 hiervor auf plus 40 oder minus 20 Stunden herabsetzen, wobei eine solche Einschränkung den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im voraus schriftlich anzuzeigen ist.
+
+<sup>6</sup> … \*
 
 ###### § 22a \* Jahreszeitsaldo für Teilzeitbeschäftigte
 
@@ -263,11 +267,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 # IV. Ferien
 
-###### § 26 \* Umfang
+###### § 26 Umfang
 
 <sup>1</sup> Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umfang von § 13 Personalordnung.
 
 <sup>2</sup> Jugendliche bis zum zurückgelegten 20. Altersjahr und Lehrlinge haben Anspruch auf fünf Wochen Ferien.
+
+<sup>3</sup> … \*
 
 ###### § 27 Bestimmung des Zeitpunktes
 
@@ -306,11 +312,11 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 # V. Urlaub
 
-###### § 32 Gesuch \*
+###### § 32 Gesuch
 
-<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37 dieses Reglements (Weiterbildung) bewilligt.
+<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37[^2] dieses Reglements (Weiterbildung) bewilligt.
 
-<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles.
+<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles. \*
 
 ###### § 33 Öffentliches Amt
 
@@ -319,7 +325,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - a) die Arbeit als Mitglied eidgenössischer, kantonaler und kommunaler Behörden und Kommissionen sowie kirchlicher Behörden;
 - b) die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannten Prüfungen.
 
-<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^2]
+<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^3]
 
 ###### § 34 Sitzung der Personalverbände und Personalausschüsse
 
@@ -329,26 +335,26 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - b) als Delegierte oder Delegierter von Personalverbänden in Dachorganisationen oder zwischenverbandlichen Arbeitsgemeinschaften;
 - c) als Mitglied der von Personalverbänden zur Behandlung von Personal- oder Fachfragen gebildeten Kommissionen oder von gewählten Personalausschüssen.
 
-###### § 35 Jubiläumstag \*
+###### § 35 \* Jubiläumstag
 
 <sup>1</sup> Bei jedem Dienstjubiläum gemäss § 18 der Lohnordnung hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf einen Jubiläumstag in Form eines arbeitsfreien Tages.
 
 <sup>2</sup> Der Jubiläumstag ist spätestens innert einem Monat seit dem Zeitpunkt des Jubiläums zu beziehen. Ansonsten verfällt der Anspruch. Die Vorgesetzte oder der Vorgesetzte kann aus betrieblichen Gründen einen späteren Bezug bewilligen.
 
-###### § 36 Dringende persönliche Angelegenheiten \*
+###### § 36 Dringende persönliche Angelegenheiten
 
 <sup>1</sup> Dringende persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt.
 
 <sup>2</sup> Anspruch auf bezahlten Urlaub besteht bei folgenden Ereignissen im nachgenannten Umfang:
 
-- a) Heirat der Mitarbeiterin oder des Mitarbeiters oder naher Angehöriger: 1–2 Tage
-- b) Geburt eines Kindes: 5 Tage für den Vater oder die eingetragene Partnerin
-- c) Adoption eines Kindes: 5 Tage
-- d) Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: bis zu 4 Tagen
-- e) Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt: bis zu 3 Tagen
-- f) Wohnungswechsel: 1 Tag
+- a) \* Heirat der Mitarbeiterin oder des Mitarbeiters oder naher Angehöriger: 1–2 Tage
+- b) \* Geburt eines Kindes: 5 Tage für den Vater oder die eingetragene Partnerin
+- c) \* Adoption eines Kindes: 5 Tage
+- d) \* Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: bis zu 4 Tagen
+- e) \* Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt: bis zu 3 Tagen
+- f) \* Wohnungswechsel: 1 Tag
 
-###### § 37 Weiterbildung \*
+###### § 37 Weiterbildung
 
 <sup>1</sup> Die Arbeitgeberin fördert die Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter.
 
@@ -356,11 +362,11 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Über die Gewährung von bezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements. Eine Kombination von bezahltem und unbezahltem Urlaub ist möglich.
 
-<sup>4</sup> Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles im Rahmen ihrer Finanzkompetenzen.
+<sup>4</sup> Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles im Rahmen ihrer Finanzkompetenzen. \*
 
-<sup>5</sup> Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird.
+<sup>5</sup> Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. \*
 
-###### § 38 Weiterer bezahlter und unbezahlter Urlaub \*
+###### § 38 \* Weiterer bezahlter und unbezahlter Urlaub
 
 <sup>1</sup> Die Anstellungsinstanz kann nach Rücksprache mit der Leitung Personelles folgende Urlaube bewilligen:
 
@@ -415,7 +421,15 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Zuständig ist die Anstellungsinstanz, welche sowohl den betrieblichen Erfordernissen wie auch den Interessen der Mitarbeiterin oder des Mitarbeiters angemessen Rechnung trägt.
 
-###### § 46 Adoption \*
+###### § 45a \* Stillzeit bei Mutterschaft
+
+<sup>1</sup> Sofern betrieblich möglich, darf eine Mitarbeiterin ihr Kind am Arbeitsort stillen.
+
+<sup>2</sup> Stillzeit und die benötigte Zeit zum Abpumpen von Muttermilch im Betrieb gelten als bezahlte Arbeitszeit.
+
+<sup>3</sup> Verlässt die Mitarbeiterin den Arbeitsort zum Stillen, ist die Hälfte dieser Abwesenheit als Arbeitszeit anzuerkennen.
+
+###### § 46 \* Adoption
 
 <sup>1</sup> Für die Zeit eines unbezahlten Elternurlaubs gemäss § 15 Abs. 2 der Personalordnung wird der Mitarbeiterin oder dem Mitarbeiter der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
 
@@ -480,7 +494,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Aus der Pflicht zum Tragen von speziellen Kleidern dürfen den Mitarbeiterinnen und Mitarbeitern keine Mehrkosten entstehen.
 
-###### § 53 Sachschäden an Privateigentum von Mitarbeiterinnen und Mitarbeitern \*
+###### § 53 \* Sachschäden an Privateigentum von Mitarbeiterinnen und Mitarbeitern
 
 <sup>1</sup> Die Arbeitgeberin kann den Mitarbeiterinnen und Mitarbeitern Sachschäden an Privateigentum ersetzen, wenn
 
@@ -499,11 +513,11 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Ist mit Kosten von über 5000 Franken zu rechnen, entscheidet der Gemeinderat.
 
-###### § 55 Arbeitsunfähigkeit \*
+###### § 55 Arbeitsunfähigkeit
 
 <sup>1</sup> Dauert die Arbeitsunfähigkeit gemäss § 12 Personalordnung mehr als drei Arbeitstage, reicht die Mitarbeiterin oder der Mitarbeiter den direkten Vorgesetzten unaufgefordert ein Arztzeugnis ein.
 
-<sup>2</sup> Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung Personelles ein Arztzeugnis ab dem zweiten Tag verlangen.
+<sup>2</sup> Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung Personelles ein Arztzeugnis ab dem zweiten Tag verlangen. \*
 
 <sup>3</sup> Die Anordnung einer vertrauensärztlichen Untersuchung gemäss § 8 dieses Reglements bleibt vorbehalten.
 
@@ -628,7 +642,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 75 Publikation und Wirksamkeit
 
-<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^3]
+<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^4]
 
 KB 24.07.2002
 
@@ -642,25 +656,34 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 5a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 14 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 15a | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 18 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 19 | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 18 Abs. 1 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 18 Abs. 3 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 19 Abs. 1 | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 19 Abs. 5 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19b | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 21 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 22 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 21 Abs. 1, lit. d) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 21 Abs. 4 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 22 Abs. 6 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 22a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 25 | aufgehoben | - |
-| 09.12.2008 | 01.01.2009 | § 32 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 35 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 36 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 37 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 38 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 32 Abs. 2 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 35 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. a) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. b) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. c) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. d) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. e) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. f) | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 37 Abs. 4 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 37 Abs. 5 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 38 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 42 Abs. 1 | geändert | - |
-| 09.12.2008 | 01.01.2009 | § 46 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 46 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 51a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 51b | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 53 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 55 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 53 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 55 Abs. 2 | geändert | - |
 | 09.12.2008 | 01.01.2009 | Titel XI. | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 66 | Titel geändert | - |
 | 09.12.2008 | 01.01.2009 | § 67 | aufgehoben | - |
@@ -670,8 +693,10 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 71 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 72 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 73 | aufgehoben | - |
-| 16.06.2009 | 01.08.2009 | § 26 | aufgehoben | - |
+| 16.06.2009 | 01.08.2009 | § 26 Abs. 3 | aufgehoben | - |
 | 18.06.2013 | 27.06.2013 | § 15 Abs. 4 | geändert | - |
+| 17.12.2013 | 29.12.2013 | § 22 Abs. 6 | eingefügt | KB 28.12.2013 |
+| 17.12.2013 | 29.12.2013 | § 45a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -684,26 +709,37 @@ KB 24.07.2002
 | § 14 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 15 Abs. 4 | 18.06.2013 | 27.06.2013 | geändert | - |
 | § 15a | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 18 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 19 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 18 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 18 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 19 Abs. 1 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19 Abs. 5 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19b | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 21 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 22 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 21 Abs. 1, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 21 Abs. 4 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 22 Abs. 6 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 22 Abs. 6 | 17.12.2013 | 29.12.2013 | eingefügt | KB 28.12.2013 |
 | § 22a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 25 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
-| § 26 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
-| § 32 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 35 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 36 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 37 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 38 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 26 Abs. 3 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
+| § 32 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. b) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. c) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. e) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. f) | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 37 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 37 Abs. 5 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 38 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 42 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 46 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
+| § 46 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 51a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 53 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 55 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 53 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 55 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 | Titel XI. | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 66 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
 | § 67 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
@@ -715,5 +751,6 @@ KB 24.07.2002
 | § 73 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 
 [^1]: RiE 162.100.
-[^2]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-[^3]: Publiziert am 24. 7. 2002.
+[^2]: § 32 Abs. 1: Verweis redaktionell berichtigt.
+[^3]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+[^4]: Publiziert am 24. 7. 2002.
