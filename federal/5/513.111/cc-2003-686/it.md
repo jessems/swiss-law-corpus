@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2013)
+del 28 novembre 2003 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -69,11 +69,6 @@ Subordinazioni particolari
 
 Le subordinazioni particolari dei corpi di truppa e delle formazioni nei settori
 dell’istruzione e degli affari concernenti il personale sono stabilite nell’appendice 3.
-Art. 4
-
-Esecuzione
-
-1 Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
 
 RU 2003 4737
 1
@@ -87,9 +82,13 @@ Abrogata dal n. I dell’O del DDPS del 1° dic. 2008, con effetto dal 1° gen. 
 1
 
 513.111
+Art. 4
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
 
+Esecuzione
+
+1 Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
 2 Stabilisce i segni convenzionali dei corpi di truppa e delle formazioni.4
 
 Art. 5
@@ -123,7 +122,7 @@ Introdotto dal n. I dell’O del DDPS del 5 dic. 2011, in vigore dal 1° gen. 20
 2002 892 art. 24 cpv. 2 n. 2]
 Non pubblicata nella RU.
 
-O del DDPS
+Organizzazione dell’esercito. O del DDPS
 
 513.111
 Appendici 1 e 27
@@ -132,13 +131,14 @@ Appendici 1 e 27
 7
 
 La presente appendice e le sue mod. non sono pubblicate nella RU (vedi RU 2004 5385,
-2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987).
+2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987 e
+2013 4467).
 
 3
 
 513.111
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
 
 Appendice 38
 (art. 3)
