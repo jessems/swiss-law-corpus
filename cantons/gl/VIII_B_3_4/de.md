@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/3/4"
-title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub"
+title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und unverschmutztem Aushub"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/36930/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/36932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7337"
 format: "pdf"
 ---
 
 VIII B/3/4
 Verordnung über die Erhebung einer Abfallabgabe auf
-die Deponierung von Inertstoffen und sauberem
+die Deponierung von Inertstoffen und unverschmutztem
 Aushub *
-Vom 1. April 2003 (Stand 1. Januar 2007)
+Vom 1. April 2003 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 35 des Kantonalen Umweltschutzgesetzes 1),
@@ -29,12 +29,13 @@ Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die
 beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle
 belastete Standorte sowie für entsprechende Abklärungen anfallen.
 Art. 2
-1
 
 Abgabepflicht
 
-Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
+1
 
+Die Abgabe ist vom Betreiber von Deponien und Rekultivierungen geschuldet, auf denen Inertstoffe und/oder unverschmutzter Aushub abgelagert
+werden. *
 Art. 3
 
 Abgabesatz
@@ -71,7 +72,6 @@ Art. 5
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
-
 GS VIII B/1/3
 
 SBE VIII/7 400
@@ -131,6 +131,26 @@ geändert
 
 SBE X/3 133
 
+14.05.2013
+
+01.01.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2013 27
+
+14.05.2013
+
+01.01.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2013 27
+
 2
 
 VIII B/3/4
@@ -155,6 +175,26 @@ Erlasstitel
 geändert
 
 SBE X/3 133
+
+Erlasstitel
+
+14.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 27
+
+Art. 2 Abs. 1
+
+14.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 27
 
 Art. 3 Abs. 1
 
