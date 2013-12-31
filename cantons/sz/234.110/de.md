@@ -1,35 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "234.110"
-title: "Verordnung über die Verwaltungsrechtspflege"
+title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84623/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17147"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Verwaltungsrechtspflege[^1]
+# Verwaltungsrechtspflegegesetz (VRP)[^1]
 
 (Vom 6. Juni 1974)
 
-Der Kantonsrat des Kantons Schwyz,
-
-gestützt auf § 40 Buchstabe h der Kantonsverfassung,[^2]
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 
 # I. Geltungsbereich und Begriffe
 
 ###### § 1 1. Geltungsbereich – a) Volle Geltung
 
-Diese Verordnung ordnet das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen und Entscheiden, welche getroffen werden:
+Dieses Gesetz ordnet das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen und Entscheiden, welche getroffen werden:
 
 - a) von den Verwaltungsbehörden der Gemeinden, der Bezirke und des Kantons, ihrer Anstalten und der von ihnen gegründeten Zweckverbände;
 - b) von den Organen privatrechtlicher Organisationen, soweit sie mit einer öffentlichen Aufgabe betraut sind;
 - c) von selbständigen Rekurskommissionen und vom Verwaltungsgericht.
 
-###### § 2[^3] b) Teilweise Geltung
+###### § 2[^2] b) Teilweise Geltung
 
 <sup>1</sup> Die Vorschriften über das Einsprache- und Rechtsmittelverfahren gelten auch:
 
@@ -38,9 +34,9 @@ Diese Verordnung ordnet das Verfahren für den Erlass, die Abänderung oder die 
 
 <sup>2</sup> Für die Beurteilung von Streitigkeiten aus öffentlich-rechtlichen Verträgen sind die §§ 67-70 anwendbar.
 
-###### § 3[^4] c) Ausnahmen
+###### § 3[^3] c) Ausnahmen
 
-Die Verordnung ist nicht anwendbar auf:
+Das Gesetz ist nicht anwendbar auf:
 
 - a) das Verwaltungsstrafverfahren, soweit nicht Verwaltungsbehörden für den Verfügungserlass zuständig sind;
 - b) die Gewährung und Verweigerung von Zahlungserleichterungen für öffentliche Abgaben, namentlich deren Stundung.
@@ -48,15 +44,15 @@ Die Verordnung ist nicht anwendbar auf:
 - d) Weisungen und Dienstbefehle an untergeordnete Behörden und Funktionäre;
 - e) Verfügungen und Entscheide, für welche das Bundesrecht oder das kantonale Recht abweichende Verfahrensvorschriften vorsieht.
 
-###### § 4[^5] d) Anwendung der Justizverordnung
+###### § 4[^4] d) Anwendung des Justizgesetzes
 
-<sup>1</sup> Die Bestimmungen über den Ausstand, über Vorladungen und andere Zustellungen, Fristen, Erläuterung und Berichtigung sowie die allgemeinen Bestimmungen des kantonalen Prozessrechts in der Justizverordnung gelten sinngemäss auch für das Verfahren vor den Verwaltungsbehörden und den selbständigen Rekursbehörden.
+<sup>1</sup> Die Bestimmungen über den Ausstand, über Vorladungen und andere Zustellungen, Fristen, Erläuterung und Berichtigung sowie die allgemeinen Bestimmungen des kantonalen Prozessrechts im Justizgesetz gelten sinngemäss auch für das Verfahren vor den Verwaltungsbehörden und den selbständigen Rekursbehörden.
 
-<sup>2</sup> Auf das Verfahren vor dem Verwaltungsgericht sind die Vorschriften der Justizverordnung anwendbar, soweit diese Verordnung das Verfahren nicht selbst regelt.
+<sup>2</sup> Auf das Verfahren vor dem Verwaltungsgericht sind die Vorschriften des Justizgesetzes anwendbar, soweit dieses Gesetz das Verfahren nicht selbst regelt.
 
 ###### § 5 2. Begriffe – a) Behörde
 
-Als Behörden im Sinne dieser Verordnung gelten neben den in § 1 und § 2 Abs. 1 Buchstabe a bezeichneten auch Departemente, Amtsstellen und Funktionäre, welche Verfügungen und Entscheide treffen oder vorbereiten.
+Als Behörden im Sinne dieses Gesetzes gelten neben den in § 1 und § 2 Abs. 1 Buchstabe a bezeichneten auch Departemente, Amtsstellen und Funktionäre, welche Verfügungen und Entscheide treffen oder vorbereiten.
 
 ###### § 6 b) Verfügungen
 
@@ -87,7 +83,7 @@ Zwischenbescheide sind verfahrensleitende Anordnungen, welche die Behörde im Ve
 
 ## A. Zuständigkeit
 
-###### § 9[^6] 1. Festsetzung der Zuständigkeit
+###### § 9[^5] 1. Festsetzung der Zuständigkeit
 
 <sup>1</sup> Die Zuständigkeit wird durch Gesetz oder Verordnung bestimmt.
 
@@ -113,7 +109,7 @@ Parteifähig sind natürliche und juristische Personen oder Personenvereinigunge
 
 Verfahrensfähig ist, wer nach Privatrecht oder öffentlichem Recht selbständig handeln oder einen Vertreter bestellen kann.
 
-###### § 13[^7] 3. Streitgenossenschaft, Parteiwechsel
+###### § 13[^6] 3. Streitgenossenschaft, Parteiwechsel
 
 Die Vorschriften der Schweizerischen Zivilprozessordnung über die Streitgenossenschaft und den Parteiwechsel sind für das Verfahren vor den Verwaltungsbehörden, den selbständigen Rekurskommissionen und dem Verwaltungsgericht sinngemäss anwendbar.
 
@@ -125,7 +121,7 @@ Die Vorschriften der Schweizerischen Zivilprozessordnung über die Streitgenosse
 
 <sup>3</sup> Die Verfügung oder der Entscheid wird auch gegenüber dem Beigeladenen rechtswirksam.
 
-###### § 15[^8] 5. Vertretung – a) Zulässigkeit
+###### § 15[^7] 5. Vertretung – a) Zulässigkeit
 
 <sup>1</sup> Wer nicht verfahrensfähig ist, wird durch seine gesetzlichen Vertreter vertreten.
 
@@ -141,7 +137,7 @@ Die Vorschriften der Schweizerischen Zivilprozessordnung über die Streitgenosse
 
 <sup>3</sup> Solange die Partei die Vollmacht nicht widerruft, gilt ihr Vertreter als Empfänger aller behördlichen Zustellungen.
 
-###### § 16a[^9] 6. Massenverfahren
+###### § 16a[^8] 6. Massenverfahren
 
 <sup>1</sup> Treten in einer Sache mehr als 20 Parteien mit weitgehend identischen Eingaben auf, um gleiche Interessen wahrzunehmen, so kann die Behörde verlangen, dass sie für das Verfahren einen oder mehrere Zustellempfänger bestellen.
 
@@ -191,7 +187,7 @@ Die Behörden sind zur gegenseitigen Rechtshilfe verpflichtet, soweit dies für 
 - d) bei Verfügungen, mit welchen dem Begehren einer Partei voll entsprochen oder durch welche niemand beschwert wird;
 - e) bei Vollstreckungsverfügungen oder andern Verfügungen, die ihrer Natur nach oder aus Gründen der Dringlichkeit den Ausschluss der Anhörung rechtfertigen.
 
-###### § 22[^10] b) Akteneinsicht
+###### § 22[^9] b) Akteneinsicht
 
 <sup>1</sup> Den Parteien steht das Recht zur Akteneinsicht zu.
 
@@ -201,7 +197,7 @@ Die Behörden sind zur gegenseitigen Rechtshilfe verpflichtet, soweit dies für 
 
 <sup>4</sup> Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum Nachteil einer Partei nur berücksichtigen, wenn diese vom wesentlichen Inhalt Kenntnis erhalten und Gelegenheit hatte, sich dazu zu äussern.
 
-###### § 23[^11] 4. Verfahrensleitung
+###### § 23[^10] 4. Verfahrensleitung
 
 <sup>1</sup> Bei Kollegialbehörden kann die Abklärung des Sachverhaltes und die Leitung des Verfahrens bis zum Entscheid dem Vorsitzenden, einem andern Mitglied oder einem Beamten übertragen werden.
 
@@ -209,7 +205,7 @@ Die Behörden sind zur gegenseitigen Rechtshilfe verpflichtet, soweit dies für 
 
 <sup>3</sup> Die Behörde kann Parteien und Dritten, die ein Verfahren leichtfertig einleiten oder führen oder in anderer Weise den gebotenen Anstand verletzen, einen Verweis erteilen oder eine Ordnungsbusse bis zu 1000 Franken auferlegen.
 
-###### § 24[^12] 5. Beweisverfahren – a) Beweismittel
+###### § 24[^11] 5. Beweisverfahren – a) Beweismittel
 
 <sup>1</sup> Beweismittel sind insbesondere:
 
@@ -228,7 +224,7 @@ Die Behörden sind zur gegenseitigen Rechtshilfe verpflichtet, soweit dies für 
 
 Die Behörde würdigt die Beweise nach pflichtgemässem Ermessen.
 
-###### § 26[^13] 6. Rechtsanwendung von Amtes wegen
+###### § 26[^12] 6. Rechtsanwendung von Amtes wegen
 
 <sup>1</sup> Die Behörde wendet das Recht von Amtes wegen an.
 
@@ -236,7 +232,7 @@ Die Behörde würdigt die Beweise nach pflichtgemässem Ermessen.
 
 <sup>3</sup> Erlasse der Bezirke, Gemeinden und der andern öffentlich-rechtlichen Körperschaften und Anstalten sind nur soweit verbindlich, als sie dem kantonalen Recht entsprechen.
 
-<sup>4</sup> Das Verwaltungsgericht ist an Erlasse des Kantons- und des Regierungsrates, welche der Kantonsverfassung, Gesetzen oder gesetzesvertretenden Verordnungen widersprechen, nicht gebunden.
+<sup>4</sup> Das Verwaltungsgericht ist an Erlasse des Kantons- und des Regierungsrates, welche der Kantonsverfassung oder Gesetzen widersprechen, nicht gebunden.
 
 ###### § 27 7. Entscheidungsverfahren – a) Prüfung der Entscheidungsvoraussetzungen
 
@@ -252,7 +248,7 @@ Die Behörde würdigt die Beweise nach pflichtgemässem Ermessen.
 
 <sup>2</sup> Ist eine dieser Voraussetzungen nicht gegeben, trifft die Behörde eine Nichteintretensverfügung oder einen Nichteintretensentscheid.
 
-###### § 28[^14] b) Abschreibung
+###### § 28[^13] b) Abschreibung
 
 Die Behörde oder die mit der Vorbereitung des Verfahrens beauftragte Instanz schreibt das Verfahren ab, wenn:
 
@@ -271,7 +267,7 @@ In allen andern Fällen erlässt die Behörde eine Sachverfügung oder einen Sac
 
 <sup>2</sup> Entscheide und selbständig anfechtbare Zwischenbescheide sind den Parteien schriftlich zuzustellen, auch wenn sie vorgängig mündlich eröffnet wurden.
 
-###### § 31[^15] e) Inhalt
+###### § 31[^14] e) Inhalt
 
 <sup>1</sup> Verfügungen und Entscheide müssen enthalten:
 
@@ -308,9 +304,9 @@ In allen andern Fällen erlässt die Behörde eine Sachverfügung oder einen Sac
 
 <sup>3</sup> Entsteht dem aus einer Verfügung Berechtigten wegen des Widerrufs ein Schaden, so hat er Anspruch auf eine Entschädigung, wenn er in Hinsicht auf die Verfügung gutgläubig Aufwendungen vorgenommen und den Widerruf nicht verursacht hat. Für die Verjährung des Entschädigungsanspruches gilt das Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre.
 
-# IIa. Realakte[^16]
+# IIa. Realakte[^15]
 
-###### § 34a[^17] Verfügung über Realakte
+###### § 34a[^16] Verfügung über Realakte
 
 <sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, welche sich auf öffentliches Recht stützen und Rechte oder Pflichten berühren, verlangen, dass sie:
 
@@ -347,7 +343,7 @@ Rechtsmittel sind:
 
 <sup>2</sup> Andere Zwischenbescheide können nur mit der Hauptsache angefochten werden.
 
-###### § 37[^18] 3. Rechtsmittelbefugnis
+###### § 37[^17] 3. Rechtsmittelbefugnis
 
 <sup>1</sup> Zur Einreichung eines Rechtsmittels ist berechtigt, wer:
 
@@ -360,7 +356,7 @@ Rechtsmittel sind:
 - a) Gemeinden und andere öffentlich-rechtliche Körperschaften, wenn sie die Verletzung von Garantien rügen, die ihnen die Kantons- oder Bundesverfassung gewährt;
 - b) Personen, Organisationen und Behörden, wenn sie dazu durch einen Rechtssatz ermächtigt sind.
 
-###### § 38[^19] 4. Rechtsmitteleingabe – a) Anforderungen
+###### § 38[^18] 4. Rechtsmitteleingabe – a) Anforderungen
 
 <sup>1</sup> Die Rechtsmitteleingabe ist der zuständigen Rechtsmittelinstanz im Doppel einzureichen. Sie darf weder ungebührlichen Inhalts noch weitschweifig oder schwer lesbar sein.
 
@@ -370,7 +366,7 @@ Rechtsmittel sind:
 
 <sup>4</sup> Urkunden, auf die sich die Partei beruft, und die sich in ihrem Besitz befinden, sind mit der Eingabe einzureichen.
 
-###### § 39[^20] b) Mangelhafte Eingabe
+###### § 39[^19] b) Mangelhafte Eingabe
 
 <sup>1</sup> Genügt eine Beschwerdeeingabe den Anforderungen des § 38 nicht, und erweist sich das Rechtsmittel nicht als offensichtlich unzulässig, so wird der Partei eine Frist unter Androhung der Rechtsfolgen zur Verbesserung oder Ergänzung angesetzt.
 
@@ -392,7 +388,7 @@ Rechtsmittel sind:
 
 Die Rechtsmittelinstanz kann auf Antrag der Vorinstanz oder der Parteien oder von Amtes wegen einen zweiten Schriftenwechsel anordnen.
 
-###### § 42[^21] 7. Aufschiebende Wirkung
+###### § 42[^20] 7. Aufschiebende Wirkung
 
 <sup>1</sup> Der Verwaltungs- und der Verwaltungsgerichtsbeschwerde kommt aufschiebende Wirkung zu, soweit nicht durch Rechtssatz etwas anderes bestimmt wird.
 
@@ -437,7 +433,7 @@ Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischen
 
 <sup>2</sup> Gegenüber Bezirks- und Gemeindebehörden sowie Organen kommunaler Zweckverbände kann die kantonale Behörde Ermessensfehler nur überprüfen, soweit dadurch die Autonomie der von ihnen vertretenen Körperschaften nicht verletzt wird.
 
-###### § 47[^22] 4. Beschwerdefrist
+###### § 47[^21] 4. Beschwerdefrist
 
 <sup>1</sup> Die Beschwerdefrist beträgt 20 Tage, sofern nicht ein anderer Erlass eine abweichende Frist vorschreibt.
 
@@ -457,13 +453,13 @@ Die Beschwerdeinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann 
 
 ###### § 50 1. Verwaltungsgerichtsbeschwerde an selbständige Rekurskommissionen
 
-Für das Verfahren vor den selbständigen Rekurskommissionen sind die Vorschriften dieser Verordnung massgebend, wobei mangels abweichender Bestimmungen das Verfahren über die Verwaltungsbeschwerde zu beachten ist.
+Für das Verfahren vor den selbständigen Rekurskommissionen sind die Vorschriften dieses Gesetzes massgebend, wobei mangels abweichender Bestimmungen das Verfahren über die Verwaltungsbeschwerde zu beachten ist.
 
-###### § 51[^23] 2. Verwaltungsgerichtsbeschwerde – a) Gegenstand
+###### § 51[^22] 2. Verwaltungsgerichtsbeschwerde – a) Gegenstand
 
 Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochten werden:
 
-- a) Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide des Regierungsrates, soweit nicht durch diese Verordnung oder einen andern Erlass der Weiterzug an das Verwaltungsgericht ausgeschlossen wird;
+- a) Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide des Regierungsrates, soweit nicht durch dieses Gesetz oder einen andern Erlass der Weiterzug an das Verwaltungsgericht ausgeschlossen wird;
 - b) Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide anderer Instanzen, sofern dies durch einen Rechtssatz vorgesehen ist;
 - c) Einspracheentscheide der Departemente über die Anordnung vorsorglicher Massnahmen;
 - d) Ergebnisse von Volkswahlen in den Bezirken und Gemeinden und von Sachabstimmungen des Volkes sowie Bezirks- und Gemeindeversammlungsbeschlüsse;
@@ -472,13 +468,13 @@ Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochte
 - g) Vollstreckungsandrohungen und Vollstreckungsverfügungen, wenn sie selbständig angefochten werden;
 - h) letztinstanzliche Entscheide der kantonalkirchlichen Behörden.
 
-###### § 52[^24] b) Sprungbeschwerde
+###### § 52[^23] b) Sprungbeschwerde
 
 <sup>1</sup> Der Regierungsrat ist befugt, eine Verwaltungsbeschwerde, welche er zu beurteilen hat, unmittelbar an das Verwaltungsgericht zu überweisen.
 
 <sup>2</sup> Die direkte Überweisung an das Verwaltungsgericht ist ausgeschlossen, wenn die Beschwerde vorwiegend aufsichtsrechtlicher Natur ist, ein Ausstandsbegehren betrifft oder die Verwaltungsgerichtsbeschwerde nach §§ 53 und 54 unzulässig ist.
 
-###### § 53[^25] c) Ausnahmen
+###### § 53[^24] c) Ausnahmen
 
 <sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist unzulässig:
 
@@ -493,11 +489,11 @@ Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochte
 
 <sup>3</sup> Soweit übergeordnetes Recht eine gerichtliche Beurteilung durch eine kantonale Gerichtsinstanz zwingend verlangt, gelten diese Ausschlussgründe nicht.
 
-###### § 54[^26]
+###### § 54[^25]
 
-###### § 54a[^27]
+###### § 54a[^26]
 
-###### § 55[^28] d) Beschwerdegründe
+###### § 55[^27] d) Beschwerdegründe
 
 <sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde kann geltend gemacht werden:
 
@@ -515,7 +511,7 @@ Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochte
 
 <sup>4</sup> Dem Verwaltungsgericht steht gegenüber letztinstanzlichen Entscheiden der kantonalkirchlichen Behörden lediglich die Prüfung der unrichtigen Rechtsanwendung, einschliesslich der Überschreitung oder des Missbrauchs des Ermessens zu.
 
-###### § 56[^29] e) Beschwerdefrist
+###### § 56[^28] e) Beschwerdefrist
 
 <sup>1</sup> Die Beschwerdefrist beträgt 20 Tage, sofern nicht ein anderer Erlass eine abweichende Frist vorschreibt.
 
@@ -529,21 +525,21 @@ Mit der Verwaltungsgerichtsbeschwerde können beim Verwaltungsgericht angefochte
 
 <sup>3</sup> Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden, die das Verwaltungsgericht unmittelbar zu beurteilen hat, sind an keine Frist gebunden.
 
-###### § 57[^30] f) Neue Tatsachen und Beweismittel
+###### § 57[^29] f) Neue Tatsachen und Beweismittel
 
 <sup>1</sup> Neue Tatsachen und Beweismittel sind zulässig, soweit der angefochtene Entscheid dazu Anlass gibt.
 
 <sup>2</sup> Steht dem Verwaltungsgericht die Ermessensüberprüfung zu (§ 55 Abs. 2), ist § 48 anwendbar.
 
-###### § 58[^31] g) Bindung an Parteianträge – aa) Grundsatz
+###### § 58[^30] g) Bindung an Parteianträge – aa) Grundsatz
 
 Das Verwaltungsgericht ist an die Parteianträge gebunden. Es darf weder zu Gunsten noch zu Ungunsten der Parteien über deren Begehren hinausgehen.
 
-###### § 59[^32] bb) Ausnahmen
+###### § 59[^31] bb) Ausnahmen
 
 Legt ein Rechtssatz etwas Abweichendes fest oder steht dem Verwaltungsgericht die Ermessensüberprüfung zu, ist § 49 anwendbar.
 
-###### § 60[^33] h) Einzelrichterentscheid
+###### § 60[^32] h) Einzelrichterentscheid
 
 Ist auf eine verwaltungsgerichtliche Beschwerde oder Klage offensichtlich mangels einer Sachurteilsvoraussetzung nicht einzutreten oder ist sie wegen klaren Rechts ohne weiteres begründet oder unbegründet, trifft der Präsident oder ein vom Verwaltungsgericht bezeichneter Richter einen Einzelrichterentscheid.
 
@@ -566,11 +562,11 @@ Das Revisionsbegehren ist innert 90 Tagen seit Feststellung des Revisionsgrundes
 
 Dem Revisionsbegehren kommt keine aufschiebende Wirkung zu, wenn die Revisionsinstanz keine gegenteilige Anordnung trifft.
 
-###### § 63a[^34] 4. Rechtsmittel gegen Revisionsentscheide
+###### § 63a[^33] 4. Rechtsmittel gegen Revisionsentscheide
 
 Gegen Revisionsentscheide sind die ordentlichen Rechtsmittel gegeben.
 
-###### § 63b[^35] 5. Verweis auf die Schweizerische Zivilprozessordnung
+###### § 63b[^34] 5. Verweis auf die Schweizerische Zivilprozessordnung
 
 Im Übrigen sind die Bestimmungen der Schweizerischen Zivilprozessordnung sinngemäss anwendbar.
 
@@ -594,7 +590,7 @@ Die §§ 9 bis 43 sind sinngemäss anwendbar, soweit der die Einsprache vorsehen
 
 # V. Verwaltungsgerichtliche Klage
 
-###### § 67[^36] 1. Gegenstand der Klage
+###### § 67[^35] 1. Gegenstand der Klage
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt als einzige Instanz:
 
@@ -620,9 +616,9 @@ Die §§ 9 bis 43 sind sinngemäss anwendbar, soweit der die Einsprache vorsehen
 
 Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig gemacht.
 
-###### § 70[^37] 4. Verfahren
+###### § 70[^36] 4. Verfahren
 
-<sup>1</sup> Für das Verfahren sind die §§ 9 bis 33 sowie 60 dieser Verordnung und im Übrigen die Bestimmungen der Schweizerischen Zivilprozessordnung, insbesondere jene über die Widerklage, die Rechtshängigkeit der Klage und die Säumnis, sinngemäss anwendbar.
+<sup>1</sup> Für das Verfahren sind die §§ 9 bis 33 sowie 60 dieses Gesetzes und im Übrigen die Bestimmungen der Schweizerischen Zivilprozessordnung, insbesondere jene über die Widerklage, die Rechtshängigkeit der Klage und die Säumnis, sinngemäss anwendbar.
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt die ihm vorgelegten Anträge in tatsächlicher und rechtlicher Hinsicht frei.
 
@@ -634,7 +630,7 @@ Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig
 
 <sup>2</sup> Ist das Verfahren nach Bundesrecht oder kantonalem Recht unentgeltlich, werden keine Kosten erhoben.
 
-###### § 72[^38] 2. Kostenauflage
+###### § 72[^37] 2. Kostenauflage
 
 <sup>1</sup> Die Kosten für den Erlass von Verfügungen trägt in der Regel die Partei, welche den Erlass verlangt hat.
 
@@ -644,7 +640,7 @@ Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig
 
 <sup>4</sup> Wird ein Verfahren gegenstandslos, so liegt der Entscheid über die Kostenfolge im Ermessen der Behörde.
 
-###### § 73[^39] 3. Kostenvorschuss
+###### § 73[^38] 3. Kostenvorschuss
 
 <sup>1</sup> Die Behörde kann von einer Partei, die den Erlass einer Verfügung oder eines Entscheides verlangt oder die Durchführung von Beweiserhebungen beantragt, einen Kostenvorschuss verlangen.
 
@@ -652,13 +648,13 @@ Die Klage wird durch eine schriftliche Eingabe beim Verwaltungsgericht anhängig
 
 <sup>3</sup> Kommt die Partei trotz Ansetzung einer angemessenen Nachfrist ihrer Kostenvorschusspflicht nicht nach, so tritt die Behörde auf das Begehren oder die Beweisanträge nicht ein.
 
-###### § 74[^40] 4. Parteientschädigung
+###### § 74[^39] 4. Parteientschädigung
 
 <sup>1</sup> Im Rechtsmittelverfahren und in verwaltungsgerichtlichen Klagefällen hat die unterliegende der obsiegenden Partei eine dem Aufwand angemessene Entschädigung auszurichten, welche die Behörde festsetzt.
 
 <sup>2</sup> Obsiegt die Behörde im Rechtsmittelverfahren, so wird der von ihr vertretenen juristischen Person keine Parteientschädigung zugesprochen. Soweit jedoch Bezirke, Gemeinden und Körperschaften des kantonalen öffentlichen Rechts sich im Verfahren anwaltschaftlich vertreten lassen, findet Abs. 1 Anwendung.
 
-###### § 75[^41] 5. Unentgeltliche Rechtspflege
+###### § 75[^40] 5. Unentgeltliche Rechtspflege
 
 <sup>1</sup> Ist eine Partei bedürftig und erscheint das Verfahren nicht als aussichtslos, so befreit sie die Behörde auf Antrag ganz oder teilweise von der Kostentragung und der Kostenvorschusspflicht.
 
@@ -675,13 +671,13 @@ Verfügungen und Entscheide sind vollstreckbar:
 - a) wenn sie nicht mehr durch Einsprache, Verwaltungsbeschwerde oder Verwaltungsgerichtsbeschwerde angefochten werden können.
 - b) wenn diesen Rechtsmitteln keine aufschiebende Wirkung zukommt, oder wenn ihnen die aufschiebende Wirkung entzogen wurde.
 
-###### § 77[^42] 2. Zuständigkeit
+###### § 77[^41] 2. Zuständigkeit
 
 <sup>1</sup> Die Vollstreckung obliegt der Behörde, welche die Verfügung oder den Entscheid erstinstanzlich getroffen hat.
 
 <sup>2</sup> Urteile des Verwaltungsgerichtes in Klagefällen werden nach den Vorschriften der Schweizerischen Zivilprozessordnung vollstreckt, soweit sich aus der Natur der Sache nichts anderes ergibt.
 
-###### § 78[^43] 3. Vollstreckungsmassnahmen
+###### § 78[^42] 3. Vollstreckungsmassnahmen
 
 <sup>1</sup> Vollstreckungsmassnahmen sind:
 
@@ -698,7 +694,7 @@ Verfügungen und Entscheide sind vollstreckbar:
 
 <sup>5</sup> Die Ordnungsbusse beträgt maximal 500 Franken für jeden Tag der Nichterfüllung. Sie wird von der für die Vollstreckung zuständigen Verwaltungsbehörde nach Massgabe des öffentlichen Interesses an der Durchsetzung eines Entscheides oder einer Verfügung und nach den wirtschaftlichen Verhältnissen des Pflichtigen angedroht und festgesetzt.
 
-###### § 79[^44] 4. Verfahren
+###### § 79[^43] 4. Verfahren
 
 <sup>1</sup> Vor Anordnung der in § 78 Abs. 1 Buchstaben b, c und d bezeichneten Vollstreckungsmassnahmen wird der Pflichtige unter Ansetzung einer Frist zur Erfüllung aufgefordert, wenn nicht Gefahr in Verzug ist.
 
@@ -706,27 +702,27 @@ Verfügungen und Entscheide sind vollstreckbar:
 
 <sup>3</sup> Die angedrohte Ordnungsbusse für jeden Tag der Nichterfüllung ist periodisch, längstens in Zeitabständen von 30 Tagen festzusetzen und einzutreiben. Zeigt sich spätestens nach 90 Tagen, dass ein Fortbestand der Ordnungsbussenandrohung den Pflichtigen nicht zur Erfüllung anzuhalten vermag, so sind vollstreckbare Entscheide und Verfügungen mittels Ersatzvornahme oder unmittelbarem Zwang durchzusetzen.
 
-###### § 79a[^45] 5. Sicherstellung der Vollstreckungskosten
+###### § 79a[^44] 5. Sicherstellung der Vollstreckungskosten
 
-Dem für die Vollstreckung zuständigen Gemeinwesen steht für die Kosten von Vollstreckungsmassnahmen an Grundstücken, für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss § 77a des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch[^46] zu.
+Dem für die Vollstreckung zuständigen Gemeinwesen steht für die Kosten von Vollstreckungsmassnahmen an Grundstücken, für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss § 77a des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch[^45] zu.
 
 # VIII. Schlussbestimmungen
 
-###### § 80 1. Anwendung der Verordnung auf bisherige Erlasse
+###### § 80 1. Anwendung des Gesetzes auf bisherige Erlasse
 
-Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten, vom 7. Oktober 1858,[^47] oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz, vom 18. Juli 1951,[^48] verwiesen wird, sind die Bestimmungen dieser Verordnung massgebend.
+Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten vom 7. Oktober 1858[^46] oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz vom 18. Juli 1951[^47] verwiesen wird, sind die Bestimmungen dieses Gesetzes massgebend.
 
-###### § 81[^49]
+###### § 81[^48]
 
-###### § 82[^50] 3. Änderung bisherigen Rechts
+###### § 82[^49] 3. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre[^51]
+- a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre[^50]
 
 § 14 Abs. 2[^2] Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
 
-- b) Steuergesetz vom 9. Februar 2000[^52]
+- b) Steuergesetz vom 9. Februar 2000[^51]
 
 § 125 Abs. 2 und 3[^2] Die kantonale Steuerverwaltung erlässt Haftungsverfügungen aufgrund dieses Gesetzes und entscheidet über Steuererlassgesuche.
 
@@ -740,57 +736,57 @@ Abs. 3 wird aufgehoben.
 
 <sup>5</sup> Bei offensichtlich unbegründeten Gesuchen können Verfahrenskosten erhoben werden.
 
-- c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^53]
+- c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^52]
 
 § 20 Abs. 2[^2] Gegen Entscheide über Steuererlassgesuche kann Beschwerde beim Regierungsrat gemäss der Verordnung über die Verwaltungsrechtspflege erhoben werden.
 
-- d) Gerichtsordnung vom 10. Mai 1974[^54]
+- d) Gerichtsordnung vom 10. Mai 1974[^53]
 
 § 124 Abs. 1
 
 <sup>1</sup> Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten Tag der Frist an die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein. Zahlungen müssen spätestens am letzten Tag der Frist zugunsten der Bestimmungsstelle der Schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden sein.
 
-- e) Verordnung über die Landumlegung und die Grenzbereinigung vom 30. November 1989[^55]
+- e) Verordnung über die Landumlegung und die Grenzbereinigung vom 30. November 1989[^54]
 
 § 25 Abs. 2
 
 <sup>2</sup> Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden.
 
-- f) Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe vom 9. Dezember 1981[^56]
+- f) Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe vom 9. Dezember 1981[^55]
 
 § 8 Abs. 1
 
 <sup>1</sup> Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der Beschwerde an das zuständige Bundesamt.
 
-- g) Gesetz über das Halten von Hunden vom 23. Juni 1983[^57]
+- g) Gesetz über das Halten von Hunden vom 23. Juni 1983[^56]
 
 § 11 Abs. 3[^3] Wer ein Interesse dartut, kann dagegen innert 20 Tagen seit der Veröffentlichung Einsprache an den Gemeinderat und gegen dessen Entscheid Beschwerde an den Regierungsrat erheben.
 
-- h) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom 24. Mai 2000[^58]
+- h) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom 24. Mai 2000[^57]
 
 § 35 Abs. 3 Satz 2 wird aufgehoben.
 
-- i) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^59]
+- i) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^58]
 
 § 46 Abs. 3 Satz 2 wird aufgehoben.
 
 ###### § 83 4. Übergangsbestimmungen
 
-<sup>1</sup> Verfahren, die im Zeitpunkt des Inkrafttretens dieser Verordnung bei einer Behörde, welche aufgehoben und durch das Verwaltungsgericht ersetzt wird, anhängig sind, bringt das Verwaltungsgericht nach den Vorschriften dieser Verordnung zum Abschluss.
+<sup>1</sup> Verfahren, die im Zeitpunkt des Inkrafttretens dieses Erlasses bei einer Behörde, welche aufgehoben und durch das Verwaltungsgericht ersetzt wird, anhängig sind, bringt das Verwaltungsgericht nach den Vorschriften dieses Erlasses zum Abschluss.
 
-<sup>2</sup> Im Übrigen werden die Verfahren nach bisherigem Recht beendigt. Für Verfügungen und Entscheide, welche nach Inkrafttreten dieser Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
+<sup>2</sup> Im Übrigen werden die Verfahren nach bisherigem Recht beendigt. Für Verfügungen und Entscheide, welche nach Inkrafttreten dieses Erlasses eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
 ###### § 84 5. Genehmigung durch Bundesbehörden
 
-Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen dieser Verordnung durch die Bundesbehörden ein.
+Der Regierungsrat holt die vom Bundesrecht vorgeschriebenen Genehmigungen dieses Gesetzes durch die Bundesbehörden ein.
 
-###### § 85 6. Inkrafttreten
+###### § 85[^59] 6. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^60]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^60]
 
 ## Übergangsbestimmung zur Änderung vom 17. März 1988
 
@@ -808,63 +804,63 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 
 <sup>2</sup> Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148) und vom 18. November 2009 (Justizverordnung, GS 22-82v).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 1 Ingress in der Verfassung vom 17. März 1988.
-[^4]: Bst. a in der Fassung vom 14. Dezember 1995, Bst. b in der Fassung vom und Bst. c aufgehoben am 24. Oktober 2007.
-[^5]: Fassung vom 18. November 2009.
-[^6]: Abs. 2 (neu) in der Fassung vom 17. März 1988; der bisherige Abs. 2 wird zu Abs. 3.
-[^7]: Fassung vom 18. November 2009.
-[^8]: Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 29. Mai 2002.
-[^9]: Neu eingefügt am 14. Dezember 1995.
-[^10]: Abs. 2 neu eingefügt am 18. November 2009; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
-[^11]: Abs. 3 in der Fassung gemäss § 241 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601) und Abs. 2 in der Fassung vom 17. März 1988.
-[^12]: Abs. 3 in der Fassung vom 18. November 2009.
-[^13]: Abs. 4 in der Fassung vom 17. März 1988.
-[^14]: Ingress und Bst. c in der Fassung vom 17. März 1988.
-[^15]: Abs. 1 Bst. b in der Fassung vom 14. Dezember 1995 und Abs. 3 neu eingefügt am 24. Oktober 2007.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Abs. 1 Ingress in der Verfassung vom 17. März 1988.
+[^3]: Bst. a in der Fassung vom 14. Dezember 1995, Bst. b in der Fassung vom und Bst. c aufgehoben am 24. Oktober 2007.
+[^4]: Fassung vom 18. November 2009.
+[^5]: Abs. 2 (neu) in der Fassung vom 17. März 1988; der bisherige Abs. 2 wird zu Abs. 3.
+[^6]: Fassung vom 18. November 2009.
+[^7]: Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 29. Mai 2002.
+[^8]: Neu eingefügt am 14. Dezember 1995.
+[^9]: Abs. 2 neu eingefügt am 18. November 2009; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+[^10]: Abs. 3 in der Fassung gemäss § 241 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601) und Abs. 2 in der Fassung vom 17. März 1988.
+[^11]: Abs. 3 in der Fassung vom 18. November 2009.
+[^12]: Abs. 4 in der Fassung vom 17. Dezember 2013.
+[^13]: Ingress und Bst. c in der Fassung vom 17. März 1988.
+[^14]: Abs. 1 Bst. b in der Fassung vom 14. Dezember 1995 und Abs. 3 neu eingefügt am 24. Oktober 2007.
+[^15]: Neu eingefügt am 24. Oktober 2007.
 [^16]: Neu eingefügt am 24. Oktober 2007.
-[^17]: Neu eingefügt am 24. Oktober 2007.
-[^18]: Fassung vom 24. Oktober 2007 (Abs. 2 neu).
-[^19]: Abs. 1 in der Fassung vom 18. November 2009.
-[^20]: Abs. 2 in der Fassung vom 17. März 1988; Abs. 3 und 4 (neu) in der Fassung vom 18. November 2009.
-[^21]: Abs. 2 und 3 (neu) in der Fassung vom 14. Mai 1987. Vergleiche auch Abl 1988 324.
-[^22]: Abs. 1 in der Fassung vom 17. März 1988.
-[^23]: Bst. c, d, e, f und g (neu) in der Fassung vom 14. Dezember 1995 und Bst. h neu eingefügt am 26. Juni 1997.
-[^24]: Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
-[^25]: Überschrift und Abs. 1 Bst. b in der Fassung vom sowie Abs. 2 und 3 neu eingefügt am 24. Oktober 2007.
+[^17]: Fassung vom 24. Oktober 2007 (Abs. 2 neu).
+[^18]: Abs. 1 in der Fassung vom 18. November 2009.
+[^19]: Abs. 2 in der Fassung vom 17. März 1988; Abs. 3 und 4 (neu) in der Fassung vom 18. November 2009.
+[^20]: Abs. 2 und 3 (neu) in der Fassung vom 14. Mai 1987. Vergleiche auch Abl 1988 324.
+[^21]: Abs. 1 in der Fassung vom 17. März 1988.
+[^22]: Bst. c, d, e, f und g (neu) in der Fassung vom 14. Dezember 1995 und Bst. h neu eingefügt am 26. Juni 1997.
+[^23]: Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
+[^24]: Überschrift und Abs. 1 Bst. b in der Fassung vom sowie Abs. 2 und 3 neu eingefügt am 24. Oktober 2007.
+[^25]: Aufgehoben am 24. Oktober 2007.
 [^26]: Aufgehoben am 24. Oktober 2007.
-[^27]: Aufgehoben am 24. Oktober 2007.
-[^28]: Abs. 2 Bst. b in der Fassung vom 17. März 1988 und Bst. d neu eingefügt am 8. Mai 1996 sowie Abs. 4 neu eingefügt am 26. Juni 1997.
-[^29]: Abs. 1 in der Fassung vom 17. März 1988 und Abs. 2 in der Fassung vom 27. Januar 1993.
+[^27]: Abs. 2 Bst. b in der Fassung vom 17. März 1988 und Bst. d neu eingefügt am 8. Mai 1996 sowie Abs. 4 neu eingefügt am 26. Juni 1997.
+[^28]: Abs. 1 in der Fassung vom 17. März 1988 und Abs. 2 in der Fassung vom 27. Januar 1993.
+[^29]: Fassung vom 4. Dezember 1975.
 [^30]: Fassung vom 4. Dezember 1975.
 [^31]: Fassung vom 4. Dezember 1975.
-[^32]: Fassung vom 4. Dezember 1975.
-[^33]: Fassung vom 14. Dezember 1995.
-[^34]: Neu eingefügt am 17. März 1988.
-[^35]: Fassung vom 18. November 2009.
-[^36]: Abs. 1 Bst. d in der Fassung vom 22. März 2000; Abs. 2 und 3 in der Fassung vom 18. November 2009.
-[^37]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober 2007.
-[^38]: Abs. 4 neu eingefügt am 17. März 1988.
-[^39]: Abs. 3 in der Fassung vom 17. März 1988.
+[^32]: Fassung vom 14. Dezember 1995.
+[^33]: Neu eingefügt am 17. März 1988.
+[^34]: Fassung vom 18. November 2009.
+[^35]: Abs. 1 Bst. d in der Fassung vom 22. März 2000; Abs. 2 und 3 in der Fassung vom 18. November 2009.
+[^36]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober 2007.
+[^37]: Abs. 4 neu eingefügt am 17. März 1988.
+[^38]: Abs. 3 in der Fassung vom 17. März 1988.
+[^39]: Fassung vom 17. März 1988.
 [^40]: Fassung vom 17. März 1988.
-[^41]: Fassung vom 17. März 1988.
-[^42]: Abs. 2 in der Fassung vom 18. November 2009.
-[^43]: Abs. 1 Bst. c und d (neu) und Abs. 3 in der Fassung vom 14. Dezember 1995; Abs. 5 neu eingefügt am 14. Dezember 1995.
-[^44]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 14. Dezember 1995.
-[^45]: Neu eingefügt am 14. Dezember 1995.
-[^46]: SRSZ 210.100.
-[^47]: RGS I 142, GS 1-395, 8-457, 9-453.
-[^48]: GS 13-422, 15-737.
-[^49]: Aufgehoben am 17. März 1988.
-[^50]: Fassung vom 24. Oktober 2008.
-[^51]: SRSZ 140.100; GS 15-733.
-[^52]: SRSZ 172.200; GS 19-492.
-[^53]: SRSZ 172.500; GS 16-863.
-[^54]: SRSZ 231.110; GS 16-427.
-[^55]: SRSZ 400.210; GS 17-861.
-[^56]: SRSZ 541.320; GS 17-326.
-[^57]: SRSZ 546.100; GS 17-445.
-[^58]: SRSZ 711.110; GS 19-603.
-[^59]: SRSZ 712.110; GS 19-580.
-[^60]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. Sep-tember 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
+[^41]: Abs. 2 in der Fassung vom 18. November 2009.
+[^42]: Abs. 1 Bst. c und d (neu) und Abs. 3 in der Fassung vom 14. Dezember 1995; Abs. 5 neu eingefügt am 14. Dezember 1995.
+[^43]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 14. Dezember 1995.
+[^44]: Neu eingefügt am 14. Dezember 1995.
+[^45]: SRSZ 210.100.
+[^46]: RGS I 142, GS 1-395, 8-457, 9-453.
+[^47]: GS 13-422, 15-737.
+[^48]: Aufgehoben am 17. März 1988.
+[^49]: Fassung vom 24. Oktober 2008.
+[^50]: SRSZ 140.100; GS 15-733.
+[^51]: SRSZ 172.200; GS 19-492.
+[^52]: SRSZ 172.500; GS 16-863.
+[^53]: SRSZ 231.110; GS 16-427.
+[^54]: SRSZ 400.210; GS 17-861.
+[^55]: SRSZ 541.320; GS 17-326.
+[^56]: SRSZ 546.100; GS 17-445.
+[^57]: SRSZ 711.110; GS 19-603.
+[^58]: SRSZ 712.110; GS 19-580.
+[^59]: Fassung vom 17. Dezember 2013.
+[^60]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
