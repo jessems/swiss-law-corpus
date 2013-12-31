@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "172.113"
-title: "Verordnung über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke"
+title: "Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke --> 172.230"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81431/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16520"
 format: "pdf-layout"
 ---
 
-# Verordnung über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke[^1]
+# Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke[^1]
 
 (Vom 24. November 2004)
 
@@ -21,15 +21,15 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 1. Gegenstand und Geltungsbereich
+###### § 1[^3] 1. Gegenstand und Geltungsbereich
 
-<sup>1</sup> Nach dieser Verordnung werden Eigenmietwert und Vermögenssteuerwert von nichtlandwirtschaftlichen Grundstücken ermittelt.
+<sup>1</sup> Nach diesem Gesetz werden Eigenmietwert und Vermögenssteuerwert von nichtlandwirtschaftlichen Grundstücken ermittelt.
 
-<sup>2</sup> Als nichtlandwirtschaftlich gilt ein Grundstück, wenn es nicht in den Geltungsbereich des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)[^3] fällt. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.
+<sup>2</sup> Als nichtlandwirtschaftlich gilt ein Grundstück, wenn es nicht in den Geltungsbereich des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)[^4] fällt. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.
 
-###### § 2 2. Verhältnis zum Steuergesetz und dessen übrigen Ausführungsbestimmungen
+###### § 2[^5] 2. Verhältnis zum Steuergesetz und dessen übrigen Ausführungsbestimmungen
 
-Soweit diese Verordnung keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
+Soweit dieses Gesetz keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
 
 ###### § 3 3. Sprachliche Gleichstellung
 
@@ -169,52 +169,46 @@ Der Regierungsrat erlässt die Ausführungsbestimmungen in einer Schätzungsanle
 
 ###### § 21 1. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften aufgehoben, insbesondere die Verordnung über die steueramtliche Schätzung von Grundstücken vom 17. April 1984.[^4]
+Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften aufgehoben, insbesondere die Verordnung über die steueramtliche Schätzung von Grundstücken vom 17. April 1984.[^6]
 
-###### § 22 2. Inkrafttreten und Veröffentlichung
+###### § 22[^7] 2. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 # Anhang
 
 Ortschaften für die Festlegung des örtlichen Mietpreisniveaus gemäss § 12 Abs. 1
 
-Ortschaft Ortschaft Ortschaft
+| Ortschaft | Ortschaft | Ortschaft |
+|---|---|---|
+| Alpthal | Illgau | Rothenthurm |
+| Altendorf | Immensee | Sattel |
+| Arth | Ingenbohl | Schindellegi |
+| Bäch | Innerthal | Schübelbach |
+| Bennau | Küssnacht | Schwyz |
+| Biberbrugg | Lachen | Seewen |
+| Brunnen | Lauerz | Siebnen |
+| Buttikon | Merlischachen | Steinen |
+| Egg | Morschach | Steinerberg |
+| Einsiedeln | Muotathal | Stoos |
+| Euthal | Nuolen | Studen |
+| Feusisberg | Oberarth | Trachslau |
+| Freienbach | Oberiberg | Tuggen |
+| Galgenen | Pfäffikon | Unteriberg |
+| Gersau | Reichenburg | Vorderthal |
+| Goldau | Rickenbach | Wangen |
+| Gross | Ried | Wilen |
+| Ibach | Riemenstalden | Willerzell Wollerau |
 
-| Alpthal Illgau | Rothenthurm |
-|---|---|
-
-Altendorf Immensee Sattel Arth Ingenbohl Schindellegi Bäch Innerthal Schübelbach Bennau Küssnacht Schwyz
-
-| Biberbrugg Lachen | Seewen |
-|---|---|
-| Brunnen Lauerz | Siebnen |
-
-Buttikon Merlischachen Steinen Egg Morschach Steinerberg
-
-| Einsiedeln Muotathal | Stoos |
-|---|---|
-
-Euthal Nuolen Studen
-
-| Feusisberg Oberarth | Trachslau |
-|---|---|
-| Freienbach Oberiberg | Tuggen |
-| Galgenen Pfäffikon | Unteriberg |
-
-Gersau Reichenburg Vorderthal Goldau Rickenbach Wangen
-
-| Gross Ried | Wilen |
-|---|---|
-
-Ibach Riemenstalden Willerzell Wollerau
-
-[^1]: GS 21-4.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-4 mit Änderungen, vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80g) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 172.200.
-[^3]: SR 211.412.11.
-[^4]: GS 17-493.
-[^5]: 1. Januar 2005 (Abl 2005 1410).
+[^3]: Abs. 1 in der Fassung vom 25. September 2013.
+[^4]: SR 211.412.11.
+[^5]: Fassung vom 25. September 2013.
+[^6]: GS 17-493.
+[^7]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^8]: 1. Januar 2005 (Abl 2005 1410); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
