@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/87317/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/87321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,17 +12,17 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Januar 2013)
+vom 19. Dezember 1989 (Stand 1. Januar 2014)
 
 1. Regierungsrat
 1.1. Allgemeines
 § 1
 Präsidium
-1 Die Präsidentin oder der Präsident führt den Vorsitz an den Regierungsratssitzungen, regelt den schriftlichen Verkehr des Kollegiums und beaufsichtigt die Staatskanzlei. *
+1 Die Präsidentin oder der Präsident führt den Vorsitz an den Regierungsratssitzun gen, regelt den schriftlichen Verkehr des Kollegiums und beaufsichtigt die Staatskanzlei. *
 2 Ist die Präsidentin oder der Präsident verhindert, tritt das Vizepräsidium und nachfolgend das amtsälteste Mitglied des Regierungsrates an seine Stelle. *
 § 2
 Verteilung der Departemente
-1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departe mente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
+1 Der Regierungsrat entscheidet über die Verteilung und Gliederung der Departemente sowie über die Stellvertretung unter seinen Mitgliedern. Keinem Mitglied soll
 dabei das bisher geleitete Departement gegen seinen Willen entzogen werden. *
 2 Die Verteilung der Departemente und die Regelung der Stellvertretungen sind im
 Anhang 1 festgehalten.
@@ -53,7 +53,7 @@ Anträge
 1 Die Departemente und die Staatskanzlei unterbreiten dem Rat ihre Anträge formuliert als Regierungsratsbeschlüsse.
 2 Die Anträge mit den Akten sind für die Zirkulation im Rat bei der Staatskanzlei
 einzureichen.
-3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als ver bindlich erklären. *
+3 Die Staatskanzlei kann Weisungen erlassen und elektronische Vorlagen als verbindlich erklären. *
 § 6*
 Zirkulationsbeschlüsse
 1 In Angelegenheiten von Dringlichkeit erfolgt die Beschlussfassung auf dem Weg
@@ -118,8 +118,8 @@ Interesse und zur Vorbereitung zukünftiger Entscheide. *
 Erledigung der Anträge
 1 Die Anträge werden unverändert oder mit Änderungen zum Beschluss erhoben, in
 weitere Zirkulation gesetzt oder zurückgewiesen. *
-2 Weist der Rat einen Antrag zurück, kann er Anweisungen erteilen, in welchem
-Sinn dieser zu überarbeiten ist.
+2 Weist der Rat einen Antrag zurück, kann er Anweisungen erteilen, in welchem Sinn
+dieser zu überarbeiten ist.
 
 3
 
@@ -151,7 +151,7 @@ Adjunkten oder einen Generalsekretär vertreten. *
 § 20
 Aufgaben
 1 Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
-2 Sie sorgt nach den Weisungen des Regierungsrates für die Information der Öffent lichkeit.
+2 Sie sorgt nach den Weisungen des Regierungsrates für die Information der Öffentlichkeit.
 3 Bei eidgenössischen und kantonalen Urnengängen sowie bei Bezirks- und Kreiswahlen amtet die Staatskanzlei als kantonales Wahlbüro.
 4 Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
@@ -200,6 +200,7 @@ Geschäftsreglement des Regierungsrates
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1
 § 1 Abs. 2
 § 2 Abs. 1
@@ -229,6 +230,7 @@ Element
 6
 
 Beschluss
+19.12.1989
 29.05.2012
 29.05.2012
 29.05.2012
@@ -256,6 +258,7 @@ Beschluss
 29.05.2012
 
 Inkrafttreten
+01.01.1990
 01.06.2012
 01.06.2012
 01.06.2012
@@ -283,6 +286,7 @@ Inkrafttreten
 01.06.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -310,6 +314,7 @@ geändert
 geändert
 
 Amtsblatt
+keine Angabe
 ABl. 22/2012
 ABl. 22/2012
 ABl. 22/2012
@@ -382,21 +387,20 @@ Claudius Graf-Schelling, Dr. iur.
 
 172.1
 
-Anhang 2
-(Fassung gemäss RRB vom 4. Dezember 2012, in Kraft gesetzt auf 1. Januar 2013)
+Anhang 21)
 
 Gliederung der Staatskanzlei und der Departemente
 
 Staatskanzlei (SK)
 Rechtsdienst; Dienststelle für Aussenbeziehungen; Informationsdienst; Parlamentsdienste; Regierungskanzlei; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und
-Drucksachenzentrale.
+Drucksachenzentrale, Aufsichtsstelle Datenschutz.
 Die Staatskanzlei amtet auch als kantonales Wahl- und Abstimmungsbüro, führt das
 Protokoll des Grossen Rates, koordiniert und überwacht innerhalb der Verwaltung
 die Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
 
 Departement für Inneres und Volkswirtschaft (DIV)
 Generalsekretariat;
-Inneres: Staatsarchiv; Amt für Geoinformation; Amt für AHV und IV;
+Inneres: Staatsarchiv; Amt für Geoinformation; Sozialversicherungszentrum Thurgau;
 Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt; Bildungs- und
 Beratungszentrum Arenenberg; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht
@@ -407,16 +411,20 @@ Departement für Erziehung und Kultur (DEK)
 Generalsekretariat;
 Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt für Berufsbildung und Berufsberatung; Sportamt;
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
-Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
-für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
+
+1)
+
+Fassung gemäss RRB vom 10. Dezember 2013, in Kraft getreten auf den 1. Januar 2014.
 
 1
 
 172.1
+Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
+für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
+
 Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat;
-Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Kalchrain
-Massnahmenzentrum für junge Erwachsene; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
+Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Massnahmenzentrum Kalchrain; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagdund Fischereiverwaltung;
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das Bürgerrechts- und
 Pflegekinderwesen; Fragen betreffend Aufenthalt und Niederlassung, die Gewerbepolizei sowie den Straf- und Massnahmenvollzug. Es verkehrt mit der kantonalen
@@ -431,8 +439,10 @@ Das Departement ist auch zuständig für Fragen der Wohnbauförderung und das
 
 Departement für Finanzen und Soziales (DFS)
 Generalsekretariat;
-Finanzen: Personalamt; Amt für Informatik; Finanzkontrolle/Datenschutz; Finanzverwaltung; Steuerverwaltung;
-Soziales: Fürsorgeamt; Gesundheitsamt; Kantonsärztlicher Dienst; Kantonsapotheker; Kantonales Laboratorium.
+Finanzen: Personalamt; Amt für Informatik; Finanzkontrolle; Finanzverwaltung;
+Steuerverwaltung;
+Soziales: Sozialamt des Kantons Thurgau; Gesundheitsamt; Kantonsärztlicher
+Dienst; Kantonsapotheker; Kantonales Laboratorium.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
 und der Pensionskasse Thurgau. Es ist auch für das Salzregal zuständig.
 
