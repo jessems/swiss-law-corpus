@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21247/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/21249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -104,11 +104,13 @@ Pêche – L
 Art. 6
 Direction
 1 La Direction en charge de la pêche 1) (ci-après : la Direction) prend les
-mesures nécessaires à la surveillance et aux intérêts de la pêche, à la
-protection de la faune piscicole et de la flore aquatique.
+mesures nécessaires à la surveillance et aux intérêts de la pêche ainsi qu’à
+la protection de la faune piscicole.
 2 Elle est l’autorité compétente en matière de pêche au sens de la loi
 fédérale sur la pêche.
-3 ...
+3 Elle collabore avec les organes chargés de la protection de la nature et du
+paysage pour tout ce qui concerne la protection de la flore aquatique et des
+biotopes de la faune piscicole.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 7
@@ -119,12 +121,17 @@ pêche.
 2 Il accomplit les tâches spéciales, notamment administratives, que lui
 confie la Direction.
 Art. 8
+
 Commission consultative
+
 1 La Commission consultative de la pêche est composée de douze à quinze
+
 membres, représentant
+
 a) la Fédération fribourgeoise des sociétés de pêche ;
 b) le Service de l’environnement ;
-c) la Commission pour la protection de la nature et du paysage ;
+c) la Commission pour la protection de l’environnement, de la nature et du
+paysage ;
 d) les propriétaires riverains.
 2 Elle est présidée par le conseiller d’Etat-Directeur.
 3 La Commission donne au Conseil d’Etat son préavis sur les projets de
@@ -136,21 +143,25 @@ définis.
 CHAPITRE III
 Régale
 Art. 9
+1
 
 A. Répartition des eaux
 
 Le Conseil d’Etat désigne :
-a) les eaux soumises au régime de l’affermage ;
-b) les eaux soumises au régime du permis ;
 3
 
 923.1
 
 Pêche – L
 
+a) les eaux soumises au régime de l’affermage ;
+b) les eaux soumises au régime du permis ;
 c) les eaux dans lesquelles la pêche est libre sous certaines conditions ;
 d) les réserves permanentes et temporaires ;
 e) les cours d’eau affectés à l’élevage.
+2 Il veille à assurer une bonne coordination entre la répartition des eaux et
+la mise sous protection des biotopes décidée en application de la législation
+sur la protection de la nature.
 Art. 10
 
 B. Permis de pêche – Conditions générales
@@ -181,13 +192,6 @@ auxquelles est subordonné le droit de pêcher au lieu de leur domicile.
 intentionnelle à la législation sur la pêche ou pour l’une des infractions
 énoncées à l’alinéa premier let. c, d, ou e du présent article, la décision
 quant à l’octroi du permis est différée.
-Art. 11
-
-Mineurs
-a) Pêche libre
-1 Les mineurs de moins de 14 ans révolus peuvent pêcher avec leurs
-propres engins dans les eaux sur lesquelles s’étend la régale de l’Etat sans
-être au bénéfice d’un permis.
 
 4
 
@@ -195,33 +199,36 @@ propres engins dans les eaux sur lesquelles s’étend la régale de l’Etat sa
 
 Pêche – L
 
-Ce droit ne leur appartient, toutefois, qu’en présence du détenteur de
+Art. 11
+
+Mineurs
+a) Pêche libre
+1 Les mineurs de moins de 14 ans révolus peuvent pêcher avec leurs
+propres engins dans les eaux sur lesquelles s’étend la régale de l’Etat sans
+être au bénéfice d’un permis.
+2 Ce droit ne leur appartient, toutefois, qu’en présence du détenteur de
 l’autorité parentale concessionnaire d’un droit de pêche ou d’un autre
 adulte, également concessionnaire, à qui leur garde a été confiée.
 3 Le produit de cette pêche libre doit être porté au carnet de contrôle et dans
 la statistique du concessionnaire présent.
 4 Aucun concessionnaire de droit de pêche ne peut avoir simultanément
 sous sa surveillance plus de trois mineurs de moins de 14 ans révolus.
-2
-
 Art. 12
 b) Permis
 Les mineurs ne peuvent obtenir un permis de pêche qu’avec l’autorisation
 écrite du détenteur de l’autorité parentale.
 Art. 13
-
 Montants, taxes, émoluments
-
 1 Pour les personnes domiciliés dans le canton, le montant d’un permis
-
 n’excède pas 300 francs.
-
 2 L’ensemble des taxes et des émoluments ne dépasse pas 50 francs.
-3 Le montant du permis est majoré de 100 % au plus pour le pêcheur
+
+Le montant du permis est majoré de 100 % au plus pour le pêcheur
 domicilié hors du canton au moment où il présente sa demande. Ce
 montant, toutefois, ne peut être inférieur à celui qui est exigé d’un pêcheur
 domicilié dans le canton de Fribourg pour obtenir un permis équivalent
 dans le canton de domicile du requérant.
+3
 
 Art. 14
 
@@ -239,27 +246,30 @@ photographie récente du concessionnaire.
 2 Tout pêcheur est tenu de porter son permis et de le présenter sur
 réquisition d’un agent chargé de la surveillance de la pêche ou du
 propriétaire, du locataire ou du fermier du bien-fonds riverain.
-3 Les pêcheurs ont le droit de se demander réciproquement la présentation
-de leurs permis.
-Art. 16
-Retrait / Rétention
-1 Le permis est immédiatement retiré par le Service, lorsqu’un fait excluant
-son octroi se produit ou se révèle après coup.
 5
 
 923.1
 
 Pêche – L
 
-2 Le Service retient, jusqu’à droit connu, le permis dont le titulaire fait
+3 Les pêcheurs ont le droit de se demander réciproquement la présentation
 
+de leurs permis.
+
+Art. 16
+Retrait / Rétention
+1 Le permis est immédiatement retiré par le Service, lorsqu’un fait excluant
+son octroi se produit ou se révèle après coup.
+2 Le Service retient, jusqu’à droit connu, le permis dont le titulaire fait
 l’objet d’une poursuite pénale pour infraction intentionnelle à la législation
 sur la pêche ou pour l’une des infractions énoncées à l’article 10 al. 1 let. c,
 d ou e.
 3 L’interdiction d’exercer la pêche, prononcée par une autorité judiciaire
 suisse comme peine accessoire, est réservée.
 Art. 17
+
 Impossibilité de pêcher
+
 Lorsqu’un permis est retiré ou retenu, lorsqu’il est impossible de pêcher
 pour une raison quelconque, l’Etat n’est pas tenu de verser une indemnité ni
 de rembourser tout ou partie du montant du permis, des taxes et des
@@ -271,9 +281,13 @@ de lots de pêche.
 2 Les personnes qui n’ont pas l’exercice des droits civils ne peuvent obtenir
 l’adjudication d’un lot de pêche.
 Art. 19
+
 Durée et clauses particulières
-1 Le Conseil d’Etat détermine la durée d’affermage et les conditions
+
+Le Conseil d’Etat détermine la durée d’affermage et les conditions
 générales d’enchères des lots de pêche.
+1
+
 2 La Direction fixe les clauses particulières à chaque contrat d’affermage.
 
 CHAPITRE IV
@@ -290,20 +304,18 @@ Dans l’espace
 
 Il est interdit de pêcher :
 a) dans les eaux constituées en réserves par le Conseil d’Etat ;
-b) dans les installations servant à l’élevage du poisson.
-Art. 22
-Droit de marchepied
-1 Les pêcheurs ont le droit de marcher et de stationner au bord des eaux sur
-lesquelles s’étend la régale cantonale.
-
 6
 
 923.1
 
 Pêche – L
 
+b) dans les installations servant à l’élevage du poisson.
+Art. 22
+Droit de marchepied
+1 Les pêcheurs ont le droit de marcher et de stationner au bord des eaux sur
+lesquelles s’étend la régale cantonale.
 2 L’exercice de ce droit ne peut être empêché ou restreint par des clôtures,
-
 des mises à ban ou des interdictions privées de circuler.
 3 Les pêcheurs ne peuvent toutefois s’introduire dans les bâtiments, les
 usines, les chantiers et leurs dépendances. Ils sont responsables, selon le
@@ -344,14 +356,15 @@ Protection du poisson
 a) Longueur minimale
 1 Le Conseil d’Etat arrête la longueur minimale que doivent avoir atteinte
 les poissons pour être capturés.
-2 Tout poisson capturé qui n’atteint pas la dimension exigée doit être
-immédiatement remis à l’eau, mort ou vif.
-
 7
 
 923.1
 
 Pêche – L
+
+Tout poisson capturé qui n’atteint pas la dimension exigée doit être
+immédiatement remis à l’eau, mort ou vif.
+2
 
 Art. 26
 b) Périodes de protection
@@ -651,18 +664,20 @@ sont confisqués au profit de l’Etat, même si aucune personne déterminée ne
 peut être poursuivie ou condamnée.
 2 Les engins autorisés sont restitués à leur propriétaire après paiement de
 l’amende et des frais de procédure.
+
 Art. 49
 Poursuite et jugement
 La poursuite et le jugement des infractions ont lieu conformément à la loi
 sur la justice.
-
 Art. 50
 Communication des jugements
-1 Tout jugement pénal rendu en matière de pêche est, dès qu’il est
+Tout jugement pénal rendu en matière de pêche est, dès qu’il est
 exécutoire, communiqué par le greffe du tribunal au Service.
 2 Lorsque la privation du droit de pêche a été prononcée, communication en
 est faite par le Service à l’Office fédéral de la protection de
 l’environnement, Division de la pêche.
+1
+
 CHAPITRE VIII
 Dispositions finales
 Art. 51
