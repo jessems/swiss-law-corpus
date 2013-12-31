@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/4"
 title: "Verordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/950/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/1385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII B/1/4
 
 Verordnung zum kantonalen Umweltschutzgesetz
 
-Vom 26.06.1991 (Stand 01.01.2011)
+Vom 26.06.1991 (Stand 01.01.2014)
 
 Der Landrat,
 
@@ -68,7 +68,7 @@ verordnet:
 - f. die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
 - g. der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 
-<sup>2</sup> Die kantonale Fachstelle für Brandschutz und Feuerwehr kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden.
+<sup>2</sup> Die Glarnersach kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden. \*
 
 # 3. Schutz vor Lärm
 
@@ -225,6 +225,7 @@ SBE V/1 34
 | 15.02.2006 | 07.05.2006 | Art. 18 Abs. 2 | geändert | SBE IX/6 311 |
 | 24.11.2010 | 01.01.2011 | Art. 13 | totalrevidiert | SBE XI/7 491 |
 | 24.11.2010 | 01.01.2011 | Art. 17 | totalrevidiert | SBE XI/7 491 |
+| 05.11.2013 | 01.01.2014 | Art. 6 Abs. 2 | geändert | SBE 2013 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,6 +239,7 @@ SBE V/1 34
 | Art. 5 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
 | Art. 6 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
 | Art. 6 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Art. 6 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 | Art. 7 Abs. 1, b. | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
 | Art. 7 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
 | Art. 7 Abs. 3 | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
