@@ -4,12 +4,13 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2012-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20121218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20121218-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Accord international de 1992 sur le sucre
+Accord international de 1992
+sur le sucre
 
 0.916.113.1
 
@@ -18,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 18 décembre 2012)
+(Etat le 1er janvier 2014)
 
 Chapitre premier
 Objectifs
@@ -31,19 +32,21 @@ présent Accord») sont, à la lumière des termes de la résolution 93 (IV) ado
 la Conférence des Nations Unies sur le commerce et le développement:
 a)
 
-D’accroître la coopération internationale concernant les questions qui ont directement ou indirectement trait au sucre dans le monde;
+d’accroître la coopération internationale concernant les questions qui ont
+directement ou indirectement trait au sucre dans le monde;
 
 b)
 
-De fournir un cadre pour les consultations intergouvernementales sur le sucre et sur les moyens d’améliorer l’économie mondiale du sucre;
+de fournir un cadre pour les consultations intergouvernementales sur le sucre
+et sur les moyens d’améliorer l’économie mondiale du sucre;
 
 c)
 
-De faciliter le commerce du sucre par la collecte et la diffusion de renseignements sur le marché mondial du sucre et sur d’autres édulcorants;
+de faciliter le commerce du sucre par la collecte et la diffusion de renseignements sur le marché mondial du sucre et sur d’autres édulcorants;
 
 d)
 
-D’encourager l’augmentation de la demande de sucre, en particulier pour des
+d’encourager l’augmentation de la demande de sucre, en particulier pour des
 utilisations nouvelles.
 
 Chapitre II
@@ -55,15 +58,16 @@ Définitions
 Aux fins du présent Accord:
 1.
 
-Le terme «Organisation» désigne l’Organisation internationale du sucre visée à l’article 3;
+Le terme «Organisation» désigne l’Organisation internationale du sucre
+visée à l’article 3.
 
 2.
 
-Le terme «Conseil» désigne le Conseil international du sucre visé au paragraphe 3 de l’article 3;
+Le terme «Conseil» désigne le Conseil international du sucre visé au paragraphe 3 de l’article 3.
 
 3.
 
-Le terme «Membre» désigne une Partie au présent Accord;
+Le terme «Membre» désigne une Partie au présent Accord.
 
 4.
 
@@ -78,36 +82,38 @@ RO 1994 1803
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
-tion que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants;
+tion que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants.
 5.
 
 Par «vote à la majorité simple», il convient d’entendre un vote requérant
 plus de la moitié du total des suffrages exprimés par les Membres présents et
 votants, à condition que ces suffrages soient exprimés par la moitié au moins
-des Membres présents et votants;
+des Membres présents et votants.
 
 6.
 
-Par «année», il faut entendre l’année civile;
+Par «année», il faut entendre l’année civile.
 
 7.
 
-Le terme «sucre» désigne le sucre sous toutes ses formes commerciales reconnues, extrait de la canne à sucre ou de la betterave à sucre, y compris les
-mélasses comestibles et mélasses fantaisie, les sirops et toutes autres formes
-de sucre liquide, mais non les mélasses d’arrière-produit ni les sucres non
-centrifugés de qualité inférieure produits par des méthodes primitives;
+Le terme «sucre» désigne le sucre sous toutes ses formes commerciales
+reconnues, extrait de la canne à sucre ou de la betterave à sucre, y compris
+les mélasses comestibles et mélasses fantaisie, les sirops et toutes autres
+formes de sucre liquide, mais non les mélasses d’arrière-produit ni les sucres
+non centrifugés de qualité inférieure produits par des méthodes primitives.
 
 8.
 
 L’expression «entrée en vigueur» désigne la date à laquelle l’Accord entre
 en vigueur à titre provisoire ou définitif, conformément aux dispositions de
-l’article 40;
+l’article 40.
 
 9.
 
-L’expression «marché libre» désigne le total des importations nettes du marché mondial, à l’exception de celles qui résultent de l’application d’arrangements spéciaux tels que ceux qui sont définis au chapitre IX de l’Accord international de 1977 sur le sucre;
+L’expression «marché libre» désigne le total des importations nettes du marché mondial, à l’exception de celles qui résultent de l’application d’arrangements spéciaux tels que ceux qui sont définis au chapitre IX de l’Accord
+international de 1977 sur le sucre.
 
 10. L’expression «marché mondial» désigne le marché international du sucre et
 englobe à la fois le sucre échangé sur le marché libre et le sucre échangé en
@@ -172,32 +178,31 @@ fonctions.
 accord, le nouveau Membre hôte:
 a)
 
-Exonère de tous impôts les émoluments versés par l’Organisation à son personnel, l’exonération ne s’appliquant pas nécessairement à ses propres ressortissants; et
+exonère de tous impôts les émoluments versés par l’Organisation à son personnel, l’exonération ne s’appliquant pas nécessairement à ses propres ressortissants; et
 
 b)
 
-Exonère de tous impôts les avoirs, revenus et autres biens de l’Organisation.
-
-3
-
-0.916.113.1
-
-Agriculture
+exonère de tous impôts les avoirs, revenus et autres biens de l’Organisation.
 
 6. Si le siège de l’Organisation est transféré dans un pays qui n’est pas Membre de
 l’Organisation, le Conseil doit, avant le transfert, obtenir du gouvernement de ce
 pays une assurance écrite attestant:
 a)
 
-Qu’il conclura aussitôt que possible avec l’Organisation un accord comme
+qu’il conclura aussitôt que possible avec l’Organisation un accord comme
 celui qui est visé au paragraphe 4 du présent article; et
+3
 
+0.916.113.1
 b)
 
-Qu’en attendant la conclusion d’un tel accord, il accordera les exonérations
+Production agricole
+
+qu’en attendant la conclusion d’un tel accord, il accordera les exonérations
 prévues au paragraphe 5 du présent article.
 
-7. Le Conseil s’efforce de conclure, avant le transfert du siège, l’accord visé au paragraphe 4 du présent article avec le gouvernement du pays dans lequel le siège de
+7. Le Conseil s’efforce de conclure, avant le transfert du siège, l’accord visé au
+paragraphe 4 du présent article avec le gouvernement du pays dans lequel le siège de
 l’Organisation doit être transféré.
 
 Chapitre IV
@@ -220,12 +225,21 @@ de toutes les fonctions qui sont nécessaires à l’application des disposition
 délégués par le Conseil dudit Accord au Conseil de l’Accord international de 1984 et
 à celui de l’Accord international de 1987 sur le sucre3, en vertu du paragraphe 1 de
 l’article 8 de ce dernier.
-2. Le Conseil adopte, par un vote spécial, les règlements qui sont nécessaires à l’application des dispositions du présent Accord et compatibles avec celles-ci, notamment le règlement intérieur du Conseil et de ses comités, ainsi que le règlement financier et le statut du personnel de l’Organisation. Le Conseil peut prévoir, dans son
-règlement intérieur, une procédure lui permettant de prendre, sans se réunir, des décisions sur des questions spécifiques.
+2. Le Conseil adopte, par un vote spécial, les règlements qui sont nécessaires à l’application des dispositions du présent Accord et compatibles avec celles-ci, notamment le règlement intérieur du Conseil et de ses comités, ainsi que le règlement
+financier et le statut du personnel de l’Organisation. Le Conseil peut prévoir, dans
+son règlement intérieur, une procédure lui permettant de prendre, sans se réunir, des
+décisions sur des questions spécifiques.
 3. Le Conseil recueille et tient la documentation dont il a besoin pour s’acquitter des
 fonctions que le présent Accord lui confère et toute autre documentation qu’il juge
 appropriée.
-4. Le Conseil publie un rapport annuel et tous autres renseignements qu’il juge appropriés.
+4. Le Conseil publie un rapport annuel et tous autres renseignements qu’il juge
+appropriés.
+Art. 9
+
+Président et Vice-Président du Conseil
+
+1. Pour chaque année, le Conseil élit parmi les délégations un président et un viceprésident, qui peuvent être réélus et ne sont pas rémunérés par l’Organisation.
+
 3
 
 4
@@ -234,13 +248,8 @@ appropriée.
 
 Ac. International de 1992 sur le sucre
 
-Art. 9
-
 0.916.113.1
 
-Président et Vice-Président du Conseil
-
-1. Pour chaque année, le Conseil élit parmi les délégations un président et un viceprésident, qui peuvent être réélus et ne sont pas rémunérés par l’Organisation.
 2. En l’absence du Président, ses fonctions sont assumées par le Vice-Président. En
 cas d’absence temporaire simultanée du Président et du Vice-Président, ou en cas
 d’absence permanente de l’un ou de l’autre ou des deux, le Conseil peut élire, parmi
@@ -258,15 +267,16 @@ Sessions du Conseil
 en est requis:
 a)
 
-Soit par cinq Membres;
+soit par cinq Membres;
 
 b)
 
-Soit par deux Membres ou plus détenant ensemble au moins 250 voix au titre de l’article 11 et conformément aux dispositions de l’article 25;
+soit par deux Membres ou plus détenant ensemble au moins 250 voix au titre
+de l’article 11 et conformément aux dispositions de l’article 25;
 
 c)
 
-Soit par le Comité administratif.
+soit par le Comité administratif.
 
 3. Les sessions du Conseil sont annoncées aux Membres au moins 30 jours à
 l’avance, sauf en cas d’urgence, où le préavis est d’au moins 10 jours.
@@ -292,14 +302,17 @@ Procédure de vote du Conseil
 1. Chaque Membre dispose, pour le vote, du nombre de voix qu’il détient au titre de
 l’article 11 et conformément aux dispositions de l’article 25. Il n’a pas la faculté de
 diviser ces voix.
+2. Par notification écrite adressée au Président, tout Membre peut autoriser tout
+autre Membre à représenter ses intérêts et à utiliser ses voix à toute réunion du
+
 5
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
-2. Par notification écrite adressée au Président, tout Membre peut autoriser tout autre Membre à représenter ses intérêts et à utiliser ses voix à toute réunion du Conseil.
-Copie de ces autorisations est soumise à l’examen de toute commission de vérification des pouvoirs créée en application du règlement intérieur du Conseil.
+Conseil. Copie de ces autorisations est soumise à l’examen de toute commission de
+vérification des pouvoirs créée en application du règlement intérieur du Conseil.
 3. Un Membre autorisé par un autre Membre à utiliser les voix que celui-ci détient
 au titre de l’article 11 et conformément aux dispositions de l’article 25 utilise ces
 voix comme il y est autorisé et en conformité avec le paragraphe 2 du présent article.
@@ -307,7 +320,8 @@ Art. 13
 
 Décisions du Conseil
 
-1. Le Conseil prend toutes ses décisions et fait toutes ses recommandations, en principe, par consensus. En l’absence de consensus, toutes les décisions et toutes les recommandations sont adoptées par un vote à la majorité simple, à moins que le présent Accord ne prescrive un vote spécial.
+1. Le Conseil prend toutes ses décisions et fait toutes ses recommandations, en principe, par consensus. En l’absence de consensus, toutes les décisions et toutes les
+recommandations sont adoptées par un vote à la majorité simple, à moins que le présent Accord ne prescrive un vote spécial.
 2. Dans le décompte des suffrages nécessaires à l’adoption de toute décision du
 Conseil, les voix des Membres qui s’abstiennent ne sont pas prises en considération
 et lesdits Membres ne sont pas considérés comme «votants» aux fins des définitions
@@ -334,16 +348,15 @@ Art. 15
 Relations avec le Fonds commun pour les produits de base
 
 1. L’Organisation utilise au mieux les mécanismes du Fonds commun pour les produits de base.
-
-6
+2. En ce qui concerne la mise en œuvre de tout projet en application du paragraphe
+1 du présent article, l’Organisation ne joue pas le rôle d’agent d’exécution et n’assume aucune obligation financière au titre de garanties données par des Membres ou
+par d’autres entités. L’appartenance à l’Organisation n’entraîne, pour aucun Mem6
 
 Ac. International de 1992 sur le sucre
 
 0.916.113.1
 
-2. En ce qui concerne la mise en œuvre de tout projet en application du paragraphe
-1 du présent article, l’Organisation ne joue pas le rôle d’agent d’exécution et n’assume aucune obligation financière au titre de garanties données par des Membres ou
-par d’autres entités. L’appartenance à l’Organisation n’entraîne, pour aucun Membre, aucune responsabilité du fait des emprunts contractés ou des prêts consentis par
+bre, aucune responsabilité du fait des emprunts contractés ou des prêts consentis par
 tout autre Membre ou toute autre entité dans le cadre de tels projets.
 Art. 16
 
@@ -374,24 +387,25 @@ Composition du Comité administratif
 1. Le Comité administratif se compose de 18 Membres. 10 Membres sont, en principe, les Membres versant les plus grosses contributions financières chaque année, et
 8 Membres sont élus parmi les autres Membres du Conseil.
 2. Si un ou plusieurs des dix Membres versant les plus grosses contributions financières chaque année ne souhaitent pas être automatiquement nommés au Comité
-administratif, il sera remédié à cette lacune en nommant le ou les plus gros contribuants suivants qui acceptent de siéger au Comité. Quand ces dix Membres du Comité administratif ont été nommés, les huit autres Membres du Comité sont élus
+administratif, il sera remédié à cette lacune en nommant le ou les plus gros contribuants suivants qui acceptent de siéger au Comité. Quand ces dix Membres du
+Comité administratif ont été nommés, les huit autres Membres du Comité sont élus
 parmi les autres Membres du Conseil.
-
+3. L’élection des 8 Membres supplémentaires a lieu chaque année sur la base des
+voix indiquées à l’article 11 et conformément aux dispositions de l’article 25. Les
+Membres nommés au Comité administratif conformément aux dispositions des
+paragraphes 1 ou 2 du présent article ne prennent pas part à cette élection.
+4. Aucun Membre ne peut siéger au Comité administratif s’il n’a pas versé intégralement ses contributions conformément à l’article 26.
 7
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
-3. L’élection des 8 Membres supplémentaires a lieu chaque année sur la base des
-voix indiquées à l’article 11 et conformément aux dispositions de l’article 25. Les
-Membres nommés au Comité administratif conformément aux dispositions des paragraphes 1 ou 2 du présent article ne prennent pas part à cette élection.
-4. Aucun Membre ne peut siéger au Comité administratif s’il n’a pas versé intégralement ses contributions conformément à l’article 26.
 5. Chaque Membre du Comité administratif nomme un représentant et peut également nommer un ou plusieurs suppléants et conseillers. En outre, tous les Membres
 du Conseil peuvent assister aux réunions du Comité en qualité d’observateurs et être
 invités à prendre la parole.
-6. Le Comité administratif élit son président et son vice-président pour chaque année. Le Président n’a pas le droit de vote; il est rééligible. En l’absence du Président,
-ses fonctions sont exercées par le Vice-Président.
+6. Le Comité administratif élit son président et son vice-président pour chaque
+année. Le Président n’a pas le droit de vote; il est rééligible. En l’absence du Président, ses fonctions sont exercées par le Vice-Président.
 7. Le Comité administratif se réunit normalement trois fois par an.
 8. Le Comité administratif se réunit au siège de l’Organisation, à moins qu’il n’en
 décide autrement. Si un Membre invite le Comité à se réunir ailleurs qu’au siège de
@@ -420,19 +434,18 @@ nécessaire, un vote a lieu pour élire un membre supplémentaire du Comité. Si
 Membre élu au Comité cesse d’être Membre de l’Organisation, une élection a lieu
 pour le remplacer. Tout Membre qui a voté pour le Membre ayant cessé de faire
 partie de l’Organisation ou qui lui a attribué ses voix, et qui ne vote pas en faveur du
-
-8
-
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
 Membre élu pour pourvoir le poste vacant au Comité, peut attribuer ses voix à un
 autre Membre du Comité.
 5. Dans des circonstances particulières, et après consultation avec le membre du
 Comité administratif pour lequel il a voté ou auquel il a attribué ses voix conformément aux dispositions du présent article, un Membre peut retirer ses voix à ce membre pour le reste de l’année. Il peut alors attribuer ces voix à un autre membre du
 Comité administratif, mais ne peut les lui retirer pendant le reste de l’année. Le
 membre du Comité administratif auquel les voix ont été retirées conserve son siège
+8
+
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 au Comité pendant le reste de l’année. Toute mesure prise en application des dispositions du présent paragraphe prend effet après que le Président du Comité administratif en a été avisé par écrit.
 Art. 20
 
@@ -442,30 +455,31 @@ Délégation de pouvoirs du Conseil au Comité administratif
 partie de ses pouvoirs, à l’exception des suivants:
 a)
 
-Choix du siège de l’Organisation conformément au paragraphe 2 de l’article
+choix du siège de l’Organisation conformément au paragraphe 2 de l’article
 3;
 
 b)
 
-Nomination du Directeur exécutif et de tout haut fonctionnaire conformément à l’article 23;
+nomination du Directeur exécutif et de tout haut fonctionnaire conformément à l’article 23;
 
 c)
 
-Adoption du budget administratif et fixation des contributions conformément à l’article 25;
+adoption du budget administratif et fixation des contributions conformément
+à l’article 25;
 
 d)
 
-Toute demande faite au Secrétaire général de la Conférence des Nations
+toute demande faite au Secrétaire général de la Conférence des Nations
 Unies sur le commerce et le développement de convoquer une conférence de
 négociation conformément au paragraphe 2 de l’article 35;
 
 e)
 
-Recommandation d’amendement conformément à l’article 44;
+recommandation d’amendement conformément à l’article 44;
 
 f)
 
-Prorogation ou fin du présent Accord en vertu de l’article 45.
+prorogation ou fin du présent Accord en vertu de l’article 45.
 
 2. Le Conseil peut à tout moment révoquer la délégation de tout pouvoir au Comité
 administratif.
@@ -485,11 +499,12 @@ Quorum aux réunions du Comité administratif
 
 Pour toute réunion du Comité administratif, le quorum est constitué par la présence
 de plus de la moitié des Membres du Comité, les Membres ainsi présents représentant les deux tiers au moins du total des voix de l’ensemble des Membres du Comité.
+
 9
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
 Chapitre VI
 Directeur exécutif et personnel
@@ -510,7 +525,8 @@ définissant les conditions d’emploi fondamentales ainsi que les droits, devoi
 obligations de base de tous les Membres du secrétariat.
 6. Ni le Directeur exécutif, ni les autres Membres du personnel ne doivent avoir
 d’intérêt financier dans l’industrie ou le commerce du sucre.
-7. Dans l’accomplissement de leurs devoirs aux termes du présent Accord, ni le Directeur exécutif, ni les autres Membres du personnel ne sollicitent ni n’acceptent
+7. Dans l’accomplissement de leurs devoirs aux termes du présent Accord, ni le
+Directeur exécutif, ni les autres Membres du personnel ne sollicitent ni n’acceptent
 d’instructions d’aucun Membre ni d’aucune autorité extérieure à l’Organisation. Ils
 s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires internationaux responsables seulement envers l’Organisation. Chaque Membre doit respecter le caractère exclusivement international des fonctions du Directeur exécutif et du
 personnel et ne pas chercher à les influencer dans l’exécution de leurs tâches.
@@ -521,9 +537,11 @@ Art. 24
 
 Dépenses
 
-1. Les dépenses des délégations au Conseil, au Comité administratif ou à tout comité du Conseil ou du Comité administratif sont à la charge des Membres intéressés.
+1. Les dépenses des délégations au Conseil, au Comité administratif ou à tout
+comité du Conseil ou du Comité administratif sont à la charge des Membres intéressés.
 2. Pour couvrir les dépenses requises par l’application du présent Accord, les Membres versent une contribution annuelle fixée comme il est indiqué à l’article 25.
-Toutefois, si un Membre demande des services spéciaux, le Conseil peut lui en réclamer le paiement.
+Toutefois, si un Membre demande des services spéciaux, le Conseil peut lui en
+réclamer le paiement.
 3. Des comptes appropriés sont tenus pour l’administration du présent Accord.
 
 10
@@ -549,14 +567,16 @@ Aucun Membre ne détient moins de six voix.
 c)
 
 Il n’y a pas de fractionnement de voix. Les chiffres peuvent être arrondis au
-cours des calculs et pour veiller à ce que le nombre total de voix soient réparties.
+cours des calculs et pour veiller à ce que le nombre total de voix soient
+réparties.
 
 d)
 
 Les voix indiquées dans l’annexe qui ne sont pas attribuées au moment de
-l’entrée en vigueur du présent Accord sont réparties entre les Membres autres que ceux qui détiennent six voix comme indiqué dans l’annexe. Les voix
-non attribuées sont réparties selon le rapport qui existe entre le nombre de
-leurs voix indiquées dans l’annexe et le nombre total de voix de tous les
+l’entrée en vigueur du présent Accord sont réparties entre les Membres
+autres que ceux qui détiennent six voix comme indiqué dans l’annexe. Les
+voix non attribuées sont réparties selon le rapport qui existe entre le nombre
+de leurs voix indiquées dans l’annexe et le nombre total de voix de tous les
 Membres détenant plus de six voix.
 
 3. Les voix sont révisées annuellement selon la procédure indiquée ci-après:
@@ -591,7 +611,7 @@ l’évolution de sa part dans le total des bases composites de tonnage de l’e
 0.916.113.1
 c)
 
-Agriculture
+Production agricole
 
 Les Membres qui détiennent six voix ne bénéficient d’un ajustement à la
 hausse en vertu des dispositions de l’alinéa b) ci-dessus que si leur part du
@@ -605,7 +625,8 @@ ou ces Membres ne figurent pas dans l’annexe du présent Accord, le Conseil d�
 du nombre de voix à lui ou à leur attribuer. Après l’acceptation par le ou les Membres considérés ne figurant pas dans l’annexe du nombre de voix qui lui ou leur sont
 attribuées par le Conseil, les voix des Membres existants sont recalculées de façon
 que le total des voix reste de 2000.
-5. En cas de retrait d’un ou de Membres, les voix de ce ou de ces Membres sont réparties entre les Membres restants au prorata de leur part dans le total des voix de
+5. En cas de retrait d’un ou de Membres, les voix de ce ou de ces Membres sont
+réparties entre les Membres restants au prorata de leur part dans le total des voix de
 l’ensemble des Membres restants de façon que le total des voix de l’ensemble des
 Membres reste de 2000.
 6. Arrangements transitoires:
@@ -651,21 +672,24 @@ Ac. International de 1992 sur le sucre
 
 a)
 
-Pour ceux qui sont Membres au moment de l’adoption finale du budget administratif, le nombre de voix qu’ils détiennent alors;
+Pour ceux qui sont Membres au moment de l’adoption finale du budget
+administratif, le nombre de voix qu’ils détiennent alors;
 
 b)
 
 Pour ceux qui deviennent Membres après l’adoption du budget administratif,
 le nombre de voix qu’ils reçoivent au moment de leur adhésion, ajusté en
 fonction de la fraction non écoulée de la période d’application du ou des
-budgets; les contributions demandées aux autres Membres demeurent inchangées.
+budgets; les contributions demandées aux autres Membres demeurent
+inchangées.
 
 10. Si le présent Accord entre en vigueur plus de huit mois avant le début de sa
 première année complète, le Conseil adopte, à sa première session, un budget administratif pour la période allant jusqu’au début de cette première année complète.
 Dans les autres cas, le premier budget administratif couvre à la fois la période initiale et la première année complète.
 11. Le Conseil peut prendre, par vote spécial, les mesures qu’il juge appropriées
 pour atténuer les effets, sur le montant des contributions des Membres, d’une participation éventuellement réduite au moment de l’adoption du budget administratif
-pour la première année d’application du présent Accord ou de toute diminution importante de cette participation pouvant survenir par la suite.
+pour la première année d’application du présent Accord ou de toute diminution
+importante de cette participation pouvant survenir par la suite.
 Art. 26
 
 Versement des contributions
@@ -678,7 +702,8 @@ laquelle ils le deviennent.
 2. Si un Membre ne verse pas intégralement sa contribution au budget administratif
 dans un délai de quatre mois à compter de la date à laquelle sa contribution est exigible en vertu du paragraphe 1 du présent article, le Directeur exécutif lui demande
 d’en effectuer le paiement le plus tôt possible. Si, à l’expiration d’un délai de deux
-mois à compter de la date de la demande du Directeur exécutif, le Membre en question n’a toujours pas versé sa contribution, ses droits de vote au Conseil et au Comité administratif sont suspendus jusqu’au versement intégral de la contribution.
+mois à compter de la date de la demande du Directeur exécutif, le Membre en question n’a toujours pas versé sa contribution, ses droits de vote au Conseil et au
+Comité administratif sont suspendus jusqu’au versement intégral de la contribution.
 3. Le Conseil peut décider, par un vote spécial, qu’un Membre qui n’a pas payé sa
 contribution depuis deux ans cesse de jouir des droits reconnus aux Membres ou
 cesse d’être pris en compte aux fins du budget. Ce Membre reste tenu de verser sa
@@ -696,7 +721,7 @@ au Conseil pour approbation et publication.
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
 Chapitre VIII
 Engagement général des Membres
@@ -711,7 +736,8 @@ Art. 29
 
 Conditions de travail
 
-Les Membres veillent à ce que les conditions de travail soient bonnes dans leur industrie du sucre et ils s’efforcent, autant que possible, d’améliorer le niveau de vie
+Les Membres veillent à ce que les conditions de travail soient bonnes dans leur
+industrie du sucre et ils s’efforcent, autant que possible, d’améliorer le niveau de vie
 des travailleurs agricoles et des ouvriers dans les différentes branches de la production sucrière, ainsi que des cultivateurs de canne et de betterave à sucre.
 Art. 30
 
@@ -723,8 +749,8 @@ Art. 31
 
 Obligations financières des Membres
 
-Les obligations financières de chaque Membre vis-à-vis de l’Organisation et des autres Membres se limitent à ses obligations concernant les contributions aux budgets
-administratifs adoptés par le Conseil dans le cadre du présent Accord.
+Les obligations financières de chaque Membre vis-à-vis de l’Organisation et des
+autres Membres se limitent à ses obligations concernant les contributions aux budgets administratifs adoptés par le Conseil dans le cadre du présent Accord.
 
 Chapitre IX
 Information et études
@@ -732,7 +758,8 @@ Art. 32
 
 Information et études
 
-1. L’Organisation sert de centre pour le rassemblement et la publication de renseignements statistiques et d’études sur la production, les prix, les exportations et importations, la consommation et les stocks de sucre (à la fois pour le sucre brut et le
+1. L’Organisation sert de centre pour le rassemblement et la publication de renseignements statistiques et d’études sur la production, les prix, les exportations et
+importations, la consommation et les stocks de sucre (à la fois pour le sucre brut et le
 sucre raffiné) et d’autres édulcorants, ainsi que les taxes sur le sucre et autres édulcorants, à l’échelle mondiale.
 2. Les Membres s’engagent à fournir à l’Organisation, dans les délais que le règlement intérieur peut fixer, toutes les statistiques et tous les renseignements disponibles qui, aux termes dudit règlement intérieur, lui sont nécessaires pour s’acquitter
 des fonctions que le présent Accord lui confère. Au besoin, l’Organisation utilise les
@@ -759,25 +786,25 @@ l’Organisation en application de l’article 32.
 3. Le Comité est chargé des tâches suivantes:
 a)
 
-Etablissement de statistiques du sucre et analyse statistique de la production,
+établissement de statistiques du sucre et analyse statistique de la production,
 de la consommation, des stocks, du commerce international et des prix du
 sucre;
 
 b)
 
-Analyse du comportement du marché et des facteurs influant sur celui-ci, eu
+analyse du comportement du marché et des facteurs influant sur celui-ci, eu
 égard tout particulièrement à la participation de pays en développement au
 commerce mondial;
 
 c)
 
-Analyse de la demande de sucre et des effets que l’emploi de produits de
+analyse de la demande de sucre et des effets que l’emploi de produits de
 remplacement naturels ou artificiels, sous quelque forme que ce soit, exerce
 sur la consommation et le commerce mondiaux de sucre;
 
 d)
 
-Etude d’autres questions approuvées par le Conseil.
+étude d’autres questions approuvées par le Conseil.
 
 4. Le Conseil examine chaque année un projet de programme de travail, accompagné d’estimations concernant les ressources nécessaires, qui est établi par le Directeur exécutif.
 
@@ -796,7 +823,7 @@ n’assumer aucune obligation financière supplémentaire.
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
 Chapitre XI
 Préparatifs en vue d’un nouvel accord
@@ -805,7 +832,8 @@ Art. 35
 Préparatifs en vue d’un nouvel accord
 
 1. Le Conseil peut étudier la possibilité de négocier un nouvel accord international
-sur le sucre, y compris un accord éventuel qui contiendrait des dispositions économiques, faire rapport aux Membres et élaborer les recommandations qu’il juge appropriées.
+sur le sucre, y compris un accord éventuel qui contiendrait des dispositions économiques, faire rapport aux Membres et élaborer les recommandations qu’il juge
+appropriées.
 2. Le Conseil peut, aussitôt qu’il le juge approprié, prier le Secrétaire général de la
 Conférence des Nations Unies sur le commerce et le développement de réunir une
 conférence de négociation.
@@ -888,7 +916,7 @@ le gouvernement accepte toutes les conditions fixées par le Conseil.
 0.916.113.1
 Art. 42
 
-Agriculture
+Production agricole
 
 Retrait
 
@@ -902,10 +930,12 @@ Art. 43
 Liquidation des comptes
 
 1. Le Conseil procède, dans les conditions qu’il juge équitables, à la liquidation des
-comptes d’un Membre qui s’est retiré du présent Accord ou qui a, de toute autre manière, cessé d’être Partie au présent Accord. L’Organisation conserve les sommes
+comptes d’un Membre qui s’est retiré du présent Accord ou qui a, de toute autre
+manière, cessé d’être Partie au présent Accord. L’Organisation conserve les sommes
 déjà versées par ledit Membre. Celui-ci est tenu de régler toute somme qu’il doit à
 l’Organisation.
-2. A la fin du présent Accord, un Membre se trouvant dans la situation visée au paragraphe 1 du présent article n’a droit à aucune part du produit de la liquidation ni
+2. A la fin du présent Accord, un Membre se trouvant dans la situation visée au
+paragraphe 1 du présent article n’a droit à aucune part du produit de la liquidation ni
 des autres avoirs de l’Organisation; il ne peut non plus avoir à couvrir aucune partie
 du déficit éventuel de l’Organisation.
 Art. 44
@@ -918,7 +948,8 @@ au dépositaire qu’il accepte l’amendement. L’amendement prend effet 100 j
 après que le dépositaire a reçu des notifications d’acceptation de Membres détenant
 au moins les deux tiers du nombre total des voix de l’ensemble des Membres au titre
 de l’article 11 et conformément aux dispositions de l’article 25, ou à une date ultérieure que le Conseil peut avoir fixée par un vote spécial. Le Conseil peut assigner
-aux Membres un délai pour faire savoir au dépositaire qu’ils acceptent l’amendement; si l’amendement n’est pas entré en vigueur à l’expiration de ce délai, il est réputé retiré. Le Conseil fournit au dépositaire les renseignements nécessaires pour
+aux Membres un délai pour faire savoir au dépositaire qu’ils acceptent l’amendement; si l’amendement n’est pas entré en vigueur à l’expiration de ce délai, il est
+réputé retiré. Le Conseil fournit au dépositaire les renseignements nécessaires pour
 déterminer si les notifications d’acceptation reçues sont suffisantes pour que l’amendement prenne effet.
 2. Tout Membre, au nom duquel il n’a pas été fait de notification d’acceptation d’un
 amendement à la date où celui-ci prend effet, cesse, à compter de cette date, d’être
@@ -969,20 +1000,21 @@ Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, f
 
 6
 
-Cet accord a été prorogé par les Résolutions du Conseil international du sucre du 1er déc.
-1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au 31 déc. 1999
-(RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du 30 mai 2001
-jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au 31 déc. 2005
-(RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du 31 mai 2007
-jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au 31 déc. 2011
-(RO 2009 3435) et du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197).
+Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre du
+1er déc. 1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au
+31 déc. 1999 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du
+30 mai 2001 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au
+31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du
+31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au
+31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197) et du
+6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105).
 [RO 1991 454]
 
 19
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
 Appendice
 
@@ -1028,6 +1060,8 @@ Mexique
 Nicaragua
 Norvège
 Ouganda
+Panama*
+Papouasie-Nouv.-Guinée*
 20
 
 46
@@ -1071,13 +1105,13 @@ Ouganda
 6
 19
 6
+6
+6
 
 0.916.113.1
 
 Ac. International de 1992 sur le sucre
 
-Panama*
-Papouasie-Nouv.-Guinée*
 Pérou
 Philippines
 République de Corée
@@ -1093,8 +1127,6 @@ Union européenne (UE)
 Uruguay
 Zimbabwe
 
-6
-6
 9
 12
 59
@@ -1114,15 +1146,15 @@ Total
 
 2000
 
-* Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en
-sa qualité de Membre de l’Organisation internationale du sucre créée en vertu de l’Accord
+* Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en sa
+qualité de Membre de l’Organisation internationale du sucre créée en vertu de l’Accord
 international de 1987 sur le sucre
 
 21
 
 0.916.113.1
 
-Agriculture
+Production agricole
 
 Champ d’application le 18 décembre 20127
 Etats parties
@@ -1331,7 +1363,7 @@ Entrée en vigueur
 2007
 2002
 
-RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 et
+RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
 2013 197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
@@ -1458,4 +1490,4 @@ Soudan
 
 24
 
-Agriculture
+Production agricole

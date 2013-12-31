@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2012-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20121218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20121218-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 18. Dezember 2012)
+(Stand am 1. Januar 2014)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -130,7 +130,8 @@ von 1973, 1977, 1984 und 19873 fortgeführt wurde, bleibt zur Anwendung dieses
 Übereinkommens und zur Überwachung seiner Durchführung mit den in diesem
 Übereinkommen genannten Bestimmungen über Mitgliedschaft, Befugnisse und
 Aufgaben weiterhin tätig.
-2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere Abstimmung nichts anderes beschliesst.
+2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere
+Abstimmung nichts anderes beschliesst.
 3
 
 2
@@ -152,19 +153,20 @@ Art. 5
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
-Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das
-Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte,
-insbesondere von Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt
-jede Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, die Ratifizierung, die Annahme oder die Genehmigung oder die Notifikation der vorläufigen
-Anwendung oder auf den Beitritt hinsichtlich einer solchen zwischenstaatlichen
-Organisation gleichzeitig als Bezugnahme auf die Unterzeichnung, die Ratifizierung,
-die Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatliche Organisation.
+Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf
+«Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt jede
+Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, die Ratifizierung,
+die Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die Unterzeichnung, die Ratifizierung, die
+Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung
+oder auf den Beitritt durch die zwischenstaatliche Organisation.
 Art. 6
 
 Vorrechte und Immunitäten
 
 1. Die Organisation besitzt Rechtspersönlichkeit.
-2. Sie hat insbesondere die Fähigkeit, Verträge abzuschliessen, bewegliches und unbewegliches Vermögen zu erwerben und darüber zu verfügen sowie vor Gericht aufzutreten.
+2. Sie hat insbesondere die Fähigkeit, Verträge abzuschliessen, bewegliches und
+unbewegliches Vermögen zu erwerben und darüber zu verfügen sowie vor Gericht
+aufzutreten.
 3. Die Rechtsstellung sowie die Vorrechte und Immunitäten der Organisation im
 Hoheitsgebiet des Vereinigten Königreichs werden weiterhin durch das am 29. Mai
 1969 in London zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland und der Internationalen Zucker-Organisation geschlossene
@@ -191,8 +193,8 @@ für die Guthaben, Einkünfte und sonstigen Vermögenswerte der Organisation.
 
 Landwirtschaft
 
-6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes die
-schriftliche Zusicherung zu erwirken,
+6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes
+die schriftliche Zusicherung zu erwirken,
 a)
 
 dass es so bald wie möglich mit der Organisation ein Abkommen gemäss
@@ -200,10 +202,12 @@ Absatz 4 abschliesst und
 
 b)
 
-dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5 genannten Befreiungen gewährt.
+dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5
+genannten Befreiungen gewährt.
 
-7. Der Rat trägt dafür Sorge, dass er das Abkommen gemäss Absatz 4 mit der Regierung des Landes abschliesst, in das der Sitz der Organisation verlegt werden soll,
-bevor die Sitzverlegung erfolgt.
+7. Der Rat trägt dafür Sorge, dass er das Abkommen gemäss Absatz 4 mit der
+Regierung des Landes abschliesst, in das der Sitz der Organisation verlegt werden
+soll, bevor die Sitzverlegung erfolgt.
 
 Kapitel IV
 Internationaler Zuckerrat
@@ -211,26 +215,24 @@ Art. 7
 
 Zusammensetzung des Internationalen Zuckerrats
 
-1. Der Internationale Zuckerrat, der sich aus allen Mitgliedern der Organisation zusammensetzt, ist die höchste Instanz der Organisation.
+1. Der Internationale Zuckerrat, der sich aus allen Mitgliedern der Organisation
+zusammensetzt, ist die höchste Instanz der Organisation.
 2. Jedes Mitglied hat einen Delegierten im Rat und gegebenenfalls einen oder mehrere Stellvertreter. Ein Mitglied kann ferner einen oder mehrere Berater für seine
 Delegierten oder dessen Stellvertreter benennen.
 Art. 8
 
 Befugnisse und Aufgaben des Rates
 
-1. Der Rat übt alle Befugnisse aus und übernimmt oder veranlasst die Wahrnehmung
-aller Aufgaben, die zur Durchführung der Bestimmungen dieses Übereinkommens
-und zur Vornahme der Liquidation des aufgrund von Artikel 49 des Internationalen
-Zucker-Übereinkommens von 1977 eingerichteten Fonds zur Bestandesfinanzierung
-erforderlich sind, so wie sie der Rat nach dem Übereinkommen von 1977 dem Rat
-nach dem Internationalen Zucker-Übereinkommen von 1984 und dem Internationalen Zucker-Übereinkommen von 19874 aufgrund von Artikel 8 Absatz 1 des letztgenannten Übereinkommens übertragen hat.
+1. Der Rat übt alle Befugnisse aus und übernimmt oder veranlasst die Wahrnehmung aller Aufgaben, die zur Durchführung der Bestimmungen dieses Übereinkommens und zur Vornahme der Liquidation des aufgrund von Artikel 49 des Internationalen Zucker-Übereinkommens von 1977 eingerichteten Fonds zur Bestandesfinanzierung erforderlich sind, so wie sie der Rat nach dem Übereinkommen von
+1977 dem Rat nach dem Internationalen Zucker-Übereinkommen von 1984 und dem
+Internationalen Zucker-Übereinkommen von 19874 aufgrund von Artikel 8 Absatz 1
+des letztgenannten Übereinkommens übertragen hat.
 2. Der Rat beschliesst durch besondere Abstimmung die zur Durchführung dieses
 Übereinkommens notwendigen und mit diesem in Einklang stehenden Vorschriften
 und Regelungen einschliesslich seiner Geschäftsordnung und derjenigen seiner Ausschüsse sowie der Finanz- und Personalvorschriften der Organisation. Der Rat kann
 in seiner Geschäftsordnung ein Verfahren vorsehen, wonach er bestimmte Fragen
 ohne Sitzung entscheiden kann.
-3. Der Rat führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem
-Übereinkommen erforderlich sind, sowie alle sonstigen Unterlagen, die er für
+3. Der Rat führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem Übereinkommen erforderlich sind, sowie alle sonstigen Unterlagen, die er für
 zweckdienlich hält.
 
 4
@@ -255,7 +257,8 @@ Bei vorübergehender Abwesenheit des Präsidenten und des Vizepräsidenten oder 
 ständiger Abwesenheit von einem oder beider kann der Rat aus der Mitte der Delegierten neue Vorstandsmitglieder wählen, die ihr Amt je nach Bedarf vorübergehend
 oder ständig ausüben.
 3. Weder der Präsident noch ein anderer Amtsinhaber, der bei Ratstagungen den
-Vorsitz führt, nimmt an der Abstimmung teil. Von ihnen kann aber eine Person bestellt werden, die das Stimmrecht des durch sie vertretenen Mitglieds ausübt.
+Vorsitz führt, nimmt an der Abstimmung teil. Von ihnen kann aber eine Person
+bestellt werden, die das Stimmrecht des durch sie vertretenen Mitglieds ausübt.
 Art. 10
 
 Tagungen des Rates
@@ -269,7 +272,8 @@ von fünf Mitgliedern,
 
 b)
 
-von zwei oder mehr Mitgliedern mit insgesamt mindestens 250 Stimmen gemäss Artikel 11 sowie Artikel 25
+von zwei oder mehr Mitgliedern mit insgesamt mindestens 250 Stimmen
+gemäss Artikel 11 sowie Artikel 25
 
 c)
 
@@ -304,17 +308,18 @@ Abstimmungsverfahren des Rates
 zustehenden Stimmen abzugeben. Es kann seine Stimmen nicht teilen.
 2. Durch schriftliche Notifikation an den Präsidenten des Rates kann jedes Mitglied
 ein anderes Mitglied ermächtigen, auf einer Sitzung oder auf Sitzungen des Rates
-seine Interessen zu vertreten und seine Stimmen abzugeben. Eine Kopie dieser Ermächtigung wird von einem Vollmachtenprüfungsausschuss geprüft, der gegebenenfalls nach den Verfahrensregeln des Rates eingesetzt wird.
-3. Ein Mitglied, das von einem anderen Mitglied ermächtigt worden ist, die Stimmen
-des ermächtigenden Mitglieds nach Artikel 11 abzugeben, gibt diese im Rahmen der
-Ermächtigung und gemäss Absatz 2 dieses Artikels ab.
+seine Interessen zu vertreten und seine Stimmen abzugeben. Eine Kopie dieser
+Ermächtigung wird von einem Vollmachtenprüfungsausschuss geprüft, der gegebenenfalls nach den Verfahrensregeln des Rates eingesetzt wird.
+3. Ein Mitglied, das von einem anderen Mitglied ermächtigt worden ist, die Stimmen des ermächtigenden Mitglieds nach Artikel 11 abzugeben, gibt diese im Rahmen der Ermächtigung und gemäss Absatz 2 dieses Artikels ab.
 Art. 13
 
 Beschlüsse des Rates
 
-1. Alle Beschlüsse und Empfehlungen des Rates werden grundsätzlich einvernehmlich gefasst bzw. abgegeben. Wird kein Einvernehmen erzielt, so kommen die Beschlüsse und Empfehlungen durch Abstimmung mit einfacher Mehrheit zustande,
+1. Alle Beschlüsse und Empfehlungen des Rates werden grundsätzlich einvernehmlich gefasst bzw. abgegeben. Wird kein Einvernehmen erzielt, so kommen die
+Beschlüsse und Empfehlungen durch Abstimmung mit einfacher Mehrheit zustande,
 sofern dieses Übereinkommen hiefür nicht die besondere Abstimmung vorsieht.
-2. Bei der Berechnung der für einen Beschluss des Rates erforderlichen Stimmenzahl werden die Stimmen der sich enthaltenden Mitglieder nicht berücksichtigt; zudem gelten diese Mitglieder nicht als «abstimmend» im Sinne der Begriffsbestimmungen 4 bzw. 5 des Artikels 2. Nimmt ein Mitglied den Artikel 12 Absatz 2 in
+2. Bei der Berechnung der für einen Beschluss des Rates erforderlichen Stimmenzahl werden die Stimmen der sich enthaltenden Mitglieder nicht berücksichtigt;
+zudem gelten diese Mitglieder nicht als «abstimmend» im Sinne der Begriffsbestimmungen 4 bzw. 5 des Artikels 2. Nimmt ein Mitglied den Artikel 12 Absatz 2 in
 Anspruch und werden seine Stimmen auf einer Sitzung des Rates abgegeben, so gilt
 ein solches Mitglied im Hinblick auf Absatz 1 als anwesend und an der Abstimmung
 teilnehmend.
@@ -324,13 +329,11 @@ Art. 14
 
 Zusammenarbeit mit anderen Organisationen
 
-1. Der Rat trifft alle geeigneten Massnahmen zur Konsultation oder Zusammenarbeit
-mit der Handels- und Entwicklungskonferenz der Vereinten Nationen (UNCTAD),
-der Ernährungs- und Landwirtschaftsorganisation (FAO) und anderen in Betracht
-kommenden Sonderorganisationen der Vereinten Nationen und zwischenstaatlichen
-Organisationen.
-2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit
-und seine Arbeitsprogramme.
+1. Der Rat trifft alle geeigneten Massnahmen zur Konsultation oder Zusammenarbeit mit der Handels- und Entwicklungskonferenz der Vereinten Nationen
+(UNCTAD), der Ernährungs- und Landwirtschaftsorganisation (FAO) und anderen
+in Betracht kommenden Sonderorganisationen der Vereinten Nationen und zwischenstaatlichen Organisationen.
+2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen
+Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit und seine Arbeitsprogramme.
 3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und verarbeitern zu unterhalten.
 
 6
@@ -376,23 +379,25 @@ Zusammensetzung des Exekutivausschusses
 1. Der Exekutivausschuss setzt sich aus 18 Mitgliedern zusammen: 10 davon vertreten in der Regel die Mitgliedstaaten, die in dem betreffenden Jahr den grössten
 Finanzbeitrag leisten; 8 Mitglieder werden aus den verbleibenden Ratsmitgliedern
 gewählt.
-2. Sofern von den Mitgliedern, die in dem betreffenden Jahr den grössten Finanzbeitrag leisten, eines oder mehrere nicht automatisch in den Exekutivausschuss berufen werden möchten, können die vakanten Ausschusssitze mit Mitgliedern besetzt
-werden, die den jeweils nächstkleineren Finanzbeitrag leisten bzw. mit Mitgliedern,
-die sich der Wahl stellen. Nach Benennung dieser zehn Exekutivausschussmitglieder
-werden aus der Mitte der verbleibenden Ratsmitglieder weitere acht Ausschussmitglieder gewählt.
-
+2. Sofern von den Mitgliedern, die in dem betreffenden Jahr den grössten Finanzbeitrag leisten, eines oder mehrere nicht automatisch in den Exekutivausschuss
+berufen werden möchten, können die vakanten Ausschusssitze mit Mitgliedern
+besetzt werden, die den jeweils nächstkleineren Finanzbeitrag leisten bzw. mit
+Mitgliedern, die sich der Wahl stellen. Nach Benennung dieser zehn Exekutivausschussmitglieder werden aus der Mitte der verbleibenden Ratsmitglieder weitere
+acht Ausschussmitglieder gewählt.
 7
 
 0.916.113.1
 
 Landwirtschaft
 
-3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
+3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen
+gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
 bestellten Exekutivausschussmitglieder sind bei dieser Wahl nicht stimmberechtigt.
 4. Ein Mitglied kann nur dann in den Exekutivausschuss gewählt werden, wenn es
 gemäss Artikel 26 seinen Beitrag entrichtet hat.
-5. Jedes Exekutivausschussmitglied benennt einen Vertreter und gegebenenfalls zusätzlich einen oder mehrere Stellvertreter und Berater. Ferner können alle Ratsmitglieder an den Sitzungen des Exekutivausschusses als Beobachter teilnehmen und
-geniessen Rederecht.
+5. Jedes Exekutivausschussmitglied benennt einen Vertreter und gegebenenfalls
+zusätzlich einen oder mehrere Stellvertreter und Berater. Ferner können alle Ratsmitglieder an den Sitzungen des Exekutivausschusses als Beobachter teilnehmen
+und geniessen Rederecht.
 6. Der Exekutivausschuss wählt aus seiner Mitte einen Präsidenten und einen Vizepräsidenten für jeweils ein Jahr. Der Präsident ist nicht stimmberechtigt; Wiederwahl ist zulässig. Bei Abwesenheit des Präsidenten übernimmt der Vizepräsident die
 Amtsführung.
 7. Der Exekutivausschuss tritt in der Regel dreimal jährlich zusammen.
@@ -406,12 +411,11 @@ Wahl des Exekutivausschusses
 1. Die Mitglieder, die aus den Mitgliedstaaten stammen, die in dem betreffenden
 Jahr den grössten Finanzbeitrag leisten und die nach dem Verfahren des Artikels 18
 Absätze 1 und 2 benannt wurden, werden in den Ausschuss berufen.
-2. Die Wahl der acht zusätzlichen Exekutivausschussmitglieder erfolgt im Rat. Jedes
-wahlberechtigte Mitglied gemäss Artikel 18 Absätze 1, 2 und 3 gibt alle Stimmen,
-die ihm nach Artikel 11 und Artikel 25 zustehen, für einen einzigen Kandidaten ab.
-Stimmen, zu deren Abgabe ein Mitglied nach Artikel 12 Absatz 2 ermächtigt ist,
-können auch für einen anderen Bewerber abgegeben werden. Die acht Kandidaten,
-die die meisten Stimmen auf sich vereinen, sind gewählt.
+2. Die Wahl der acht zusätzlichen Exekutivausschussmitglieder erfolgt im Rat.
+Jedes wahlberechtigte Mitglied gemäss Artikel 18 Absätze 1, 2 und 3 gibt alle
+Stimmen, die ihm nach Artikel 11 und Artikel 25 zustehen, für einen einzigen Kandidaten ab. Stimmen, zu deren Abgabe ein Mitglied nach Artikel 12 Absatz 2
+ermächtigt ist, können auch für einen anderen Bewerber abgegeben werden. Die acht
+Kandidaten, die die meisten Stimmen auf sich vereinen, sind gewählt.
 3. Wird einem Mitglied des Exekutivausschusses die Ausübung seines Stimmrechts
 nach einer der diesbezüglichen Vorschriften dieses Übereinkommens entzogen, so
 kann jedes Mitglied, das seine Stimme für dieses Mitglied abgegeben oder seine
@@ -420,7 +424,8 @@ Entzugs seine Stimmen jedem anderen Mitglied des Ausschusses übertragen.
 4. Gehört ein gemäss Artikel 18 Absätze 1 und 2 benanntes Exekutivausschussmitglied nicht mehr der Organisation an, so wird es durch das Mitglied ersetzt, das den
 jeweils nächstkleineren Finanzbeitrag leistet und sich der Wahl stellt; gegebenenfalls
 wird ein zusätzliches Mitglied in den Ausschuss berufen. Gehört ein in den Ausschuss gewähltes Mitglied nicht mehr der Organisation an, so wird dieses Mitglied
-durch Neuwahl ersetzt. Jedes Mitglied, das seine Stimme für das nicht mehr der Organisation angehörende Ausschussmitglied abgegeben oder diesem übertragen hat
+durch Neuwahl ersetzt. Jedes Mitglied, das seine Stimme für das nicht mehr der
+Organisation angehörende Ausschussmitglied abgegeben oder diesem übertragen hat
 und nicht für das zur Besetzung der freien Stelle gewählte Mitglied stimmt, kann
 seine Stimme einem anderen Mitglied des Ausschusses übertragen.
 
@@ -465,7 +470,8 @@ die Empfehlung von Änderungen nach Artikel 44;
 
 f)
 
-die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 45.
+die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach
+Artikel 45.
 
 2. Der Rat kann jederzeit eine Übertragung von Befugnissen auf den Exekutivausschuss rückgängig machen.
 Art. 21
@@ -511,7 +517,8 @@ Exekutivdirektor und das Personal von keinem Mitglied und von keiner Stelle auss
 Handlungen zu unterlassen, die ihre Stellung als internationale Beamte, die nur der
 Organisation verantwortlich sind, beeinträchtigen könnten. Jedes Mitglied hat den
 ausschliesslich internationalen Charakter der Obliegenheiten des Exekutivdirektors
-und des Personals zu achten und darf nicht versuchen, sie bei der Wahrnehmung ihrer Aufgaben zu beeinflussen.
+und des Personals zu achten und darf nicht versuchen, sie bei der Wahrnehmung
+ihrer Aufgaben zu beeinflussen.
 
 Kapitel VII
 Finanzfragen
@@ -522,7 +529,8 @@ Ausgaben
 1. Die Ausgaben für die Vertreter beim Rat, beim Exekutivausschuss und bei allen
 Ausschüssen des Rates oder des Exekutivausschusses werden von den betreffenden
 Mitgliedern getragen.
-2. Die für die Durchführung dieses Übereinkommens erforderlichen Ausgaben werden aus den nach Artikel 25 festgesetzten jährlichen Beiträgen der Mitglieder bestritten. Verlangt jedoch ein Mitglied besondere Dienstleistungen, so kann der Rat
+2. Die für die Durchführung dieses Übereinkommens erforderlichen Ausgaben werden aus den nach Artikel 25 festgesetzten jährlichen Beiträgen der Mitglieder
+bestritten. Verlangt jedoch ein Mitglied besondere Dienstleistungen, so kann der Rat
 dieses Mitglied auffordern, die Kosten selbst zu übernehmen.
 3. Zur Anwendung dieses Übereinkommens wird eine geeignete Rechnungslegung
 geführt.
@@ -564,8 +572,8 @@ mehr als sechs Stimmen verteilt.
 3. Die Stimmenzahl wird alljährlich nach Massgabe des folgenden Verfahrens angepasst:
 a)
 
-Jedes Jahr, einschliesslich des Jahres des Inkrafttretens dieses Übereinkommens, wird zum Zeitpunkt der Veröffentlichung des Zuckerjahrbuchs der Internationalen Zucker-Organisation für jedes Mitglied eine Menge berechnet,
-die sich wie folgt zusammensetzt:
+Jedes Jahr, einschliesslich des Jahres des Inkrafttretens dieses Übereinkommens, wird zum Zeitpunkt der Veröffentlichung des Zuckerjahrbuchs der
+Internationalen Zucker-Organisation für jedes Mitglied eine Menge berechnet, die sich wie folgt zusammensetzt:
 35 Prozent der Ausfuhren des Mitglieds nach dem freien Markt
 zuzüglich
 15 Prozent der Gesamtausfuhren des Mitglieds im Wege von Sondervereinbarungen
@@ -582,7 +590,9 @@ Mitgliedern zum Zeitpunkt der Berechnung mitgeteilt.
 b)
 
 Ab dem zweiten Jahr des Inkrafttretens dieses Übereinkommens werden die
-Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres Anteils an der Gesamtmenge aller Mitglieder gegenüber dem jeweiligen Vorjahresanteil angepasst.
+Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres
+Anteils an der Gesamtmenge aller Mitglieder gegenüber dem jeweiligen
+Vorjahresanteil angepasst.
 
 11
 
@@ -591,7 +601,8 @@ c)
 
 Landwirtschaft
 
-Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
+Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung
+gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
 0,3 Prozent übersteigt.
 
 4. Die Stimmenzahl von nach Inkrafttreten dieses Übereinkommens etwa beitretenden Mitgliedern wird nach Massgabe des gemäss den vorstehenden Absätzen 2 und
@@ -628,7 +639,8 @@ Gesamtstimmenzahl ermittelt.
 7. Die Bestimmungen des Artikels 26 Absatz 2 bezüglich des Stimmrechtsentzugs
 bei Nichteinhaltung der Verpflichtungen sind auf diesen Artikel nicht anwendbar.
 8. In der zweiten Hälfte jedes Jahres genehmigt der Rat das Verwaltungsbudget der
-Organisation für das folgende Jahr und setzt unter Berücksichtigung der Bedingungen des Absatzes 6 dieses Artikels den von den Mitgliedern je Stimme zu entrichtenden Betrag für die ersten beiden Jahre fest, der für die Deckung des Budgets erforderlich ist.
+Organisation für das folgende Jahr und setzt unter Berücksichtigung der Bedingungen des Absatzes 6 dieses Artikels den von den Mitgliedern je Stimme zu entrichtenden Betrag für die ersten beiden Jahre fest, der für die Deckung des Budgets
+erforderlich ist.
 9. Der Beitrag eines jeden Mitgliedstaats zum Verwaltungsbudget wird berechnet
 durch Multiplikation des Beitrags je Stimme mit der Anzahl der Stimmen, über die
 das betreffende Mitglied nach Massgabe dieses Artikels verfügt und die sich wie
@@ -658,17 +670,15 @@ für die übrigen Mitglieder festgesetzten Beträge bleiben davon unberührt.
 Anwendungsjahres in Kraft, so verabschiedet der Rat auf seiner ersten Tagung ein
 Verwaltungsbudget, das für den Zeitabschnitt bis zum Beginn des ersten vollen Jahres gilt. Andernfalls gilt das erste Verwaltungsbudget sowohl für den ersten Zeitabschnitt als auch für das erste volle Jahr.
 11. Der Rat kann in besonderer Abstimmung Massnahmen treffen, die er für geeignet hält, die Auswirkungen auf die Mitgliedsbeiträge abzuschwächen, die sich aus
-einer zum Zeitpunkt der Verabschiedung des Verwaltungsbudgets für das erste Anwendungsjahr dieses Übereinkommens möglicherweise begrenzten Mitgliederzahl
-oder aus einem späteren bedeutsamen Rückgang der Mitgliederzahl ergeben können.
+einer zum Zeitpunkt der Verabschiedung des Verwaltungsbudgets für das erste
+Anwendungsjahr dieses Übereinkommens möglicherweise begrenzten Mitgliederzahl oder aus einem späteren bedeutsamen Rückgang der Mitgliederzahl ergeben
+können.
 Art. 26
 
 Zahlung von Beiträgen
 
 1. Die Mitglieder entrichten ihre Beiträge zum Verwaltungsbudget für jedes Jahr
-gemäss ihren jeweiligen Verfassungsverfahren. Die Beiträge zum Verwaltungsbudget für jedes Jahr sind in frei konvertierbaren Währungen am ersten Tag des
-betreffenden Jahres zu entrichten; die Mitgliedsbeiträge für das Jahr, in dem die
-Mitglieder der Organisation beitreten, werden zu dem Zeitpunkt fällig, zu dem sie
-Mitglieder werden.
+gemäss ihren jeweiligen Verfassungsverfahren. Die Beiträge zum Verwaltungsbudget für jedes Jahr sind in frei konvertierbaren Währungen am ersten Tag des betreffenden Jahres zu entrichten; die Mitgliedsbeiträge für das Jahr, in dem die Mitglieder der Organisation beitreten, werden zu dem Zeitpunkt fällig, zu dem sie Mitglieder werden.
 2. Hat ein Mitglied seinen vollen Beitrag zum Verwaltungsbudget nicht binnen vier
 Monaten nach Fälligkeit des Betrages gemäss Absatz 1 gezahlt, so ersucht der Exekutivdirektor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied seinen Beitrag binnen zwei Monaten nach dem Ersuchen des Exekutivdirektors
 noch nicht gezahlt, so wird dem Mitglied sein Stimmrecht im Rat und im Exekutivausschuss so lange entzogen, bis der volle Beitrag entrichtet ist.
@@ -679,15 +689,14 @@ Art. 27
 
 Prüfung und Veröffentlichung der Rechnungslegung
 
-Nach Abschluss jedes Jahres wird dem Rat so bald wie möglich eine von einem unabhängigen Bücherrevisor geprüfte Aufstellung über die Einnahmen und Ausgaben
-
-13
+Nach Abschluss jedes Jahres wird dem Rat so bald wie möglich eine von einem
+unabhängigen Bücherrevisor geprüfte Aufstellung über die Einnahmen und Ausga13
 
 0.916.113.1
 
 Landwirtschaft
 
-der Organisation während des betreffenden Jahres zur Genehmigung und Veröffentlichung vorgelegt.
+ben der Organisation während des betreffenden Jahres zur Genehmigung und Veröffentlichung vorgelegt.
 
 Kapitel VIII
 Allgemeine Verpflichtungen der Mitglieder
@@ -701,7 +710,9 @@ Art. 29
 
 Arbeitsbedingungen
 
-Die Mitglieder tragen dafür Sorge, dass in der Zuckerwirtschaft ihrer Länder angemessene Arbeitsbedingungen aufrechterhalten werden, und bemühen sich, den Lebensstandard der Land- und Industriearbeiter in den verschiedenen Zweigen der
+Die Mitglieder tragen dafür Sorge, dass in der Zuckerwirtschaft ihrer Länder
+angemessene Arbeitsbedingungen aufrechterhalten werden, und bemühen sich, den
+Lebensstandard der Land- und Industriearbeiter in den verschiedenen Zweigen der
 Zuckerproduktion sowie denjenigen der Anbauer von Zuckerrohr und Zuckerrüben
 weitestmöglich zu verbessern.
 Art. 30
@@ -778,7 +789,9 @@ Art. 34
 Forschung und Entwicklung
 
 Zur Verwirklichung der Ziele gemäss Artikel 1 kann der Rat sowohl Forschung und
-Entwicklung in der Zuckerwirtschaft als auch die Verbreitung ihrer Ergebnisse unterstützen. Hierzu kann der Rat mit internationalen Organisationen und Forschungseinrichtungen zusammenarbeiten, ohne dabei jedoch weitere finanzielle Verpflichtungen einzugehen.
+Entwicklung in der Zuckerwirtschaft als auch die Verbreitung ihrer Ergebnisse
+unterstützen. Hierzu kann der Rat mit internationalen Organisationen und Forschungseinrichtungen zusammenarbeiten, ohne dabei jedoch weitere finanzielle
+Verpflichtungen einzugehen.
 
 15
 
@@ -792,9 +805,10 @@ Art. 35
 
 Vorbereitung eines neuen Übereinkommens
 
-1. Der Rat kann die Grundlagen und den Rahmen für ein neues Zucker-Übereinkommen und gegebenenfalls ein Übereinkommen mit wirtschaftlichen Bestimmungen prüfen und den Mitgliedern darüber Bericht erstatten sowie Empfehlungen unterbreiten, die er für angezeigt hält.
-2. Der Rat kann, sobald er dies für angezeigt hält, den Generalsekretär der UNCTAD
-auffordern, eine Verhandlungskonferenz einzuberufen.
+1. Der Rat kann die Grundlagen und den Rahmen für ein neues Zucker-Übereinkommen und gegebenenfalls ein Übereinkommen mit wirtschaftlichen Bestimmungen prüfen und den Mitgliedern darüber Bericht erstatten sowie Empfehlungen
+unterbreiten, die er für angezeigt hält.
+2. Der Rat kann, sobald er dies für angezeigt hält, den Generalsekretär der
+UNCTAD auffordern, eine Verhandlungskonferenz einzuberufen.
 
 Kapitel XII
 Schlussbestimmungen
@@ -817,7 +831,8 @@ Ratifizierung, Annahme, Genehmigung
 1. Dieses Übereinkommen bedarf der Ratifizierung, Annahme oder Genehmigung
 durch die Regierungen der Signatarstaaten in Übereinstimmung mit ihren verfassungsrechtlichen Verfahren.
 2. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden bis zum
-31. Dezember 1992 beim Depositar hinterlegt. Der Rat kann jedoch denjenigen Regierungen der Signatarstaaten, die ihre Urkunden bis zu diesem Tag nicht hinterlegen können, Fristverlängerungen gewähren.
+31. Dezember 1992 beim Depositar hinterlegt. Der Rat kann jedoch denjenigen
+Regierungen der Signatarstaaten, die ihre Urkunden bis zu diesem Tag nicht hinterlegen können, Fristverlängerungen gewähren.
 Art. 39
 
 Notifikation der vorläufigen Anwendung
@@ -829,15 +844,15 @@ konnte, kann dem Depositar jederzeit mitteilen, dass sie dieses Übereinkommen
 vorläufig anwenden will, entweder wenn es nach Artikel 40 in Kraft tritt oder –
 wenn es bereits in Kraft getreten ist – von einem bestimmten Zeitpunkt an.
 2. Eine Regierung, die nach Absatz 1 mitgeteilt hat, dass sie dieses Übereinkommen
-entweder ab dem Inkrafttreten oder – wenn es bereits in Kraft getreten ist – von ei16
+entweder ab dem Inkrafttreten oder – wenn es bereits in Kraft getreten ist – von
+16
 
 Internationales Zucker-Übereinkommen von 1992
 
 0.916.113.1
 
-nem bestimmten Zeitpunkt an anwenden wird, ist von diesem Zeitpunkt an so lange
-vorläufiges Mitglied, bis sie ihre Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde hinterlegt und somit Mitglied wird.
+einem bestimmten Zeitpunkt an anwenden wird, ist von diesem Zeitpunkt an so
+lange vorläufiges Mitglied, bis sie ihre Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde hinterlegt und somit Mitglied wird.
 Art. 40
 
 Inkrafttreten
@@ -847,14 +862,12 @@ Zeitpunkt in Kraft, sobald Regierungen, die 60 Prozent der Stimmen gemäss der i
 Anhang zu diesem Übereinkommen festgesetzten Verteilung auf sich vereinen, ihre
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben.
 2. Ist dieses Übereinkommen nicht am 1. Januar 1993 nach Absatz 1 in Kraft getreten, so tritt es vorläufig in Kraft, sobald Regierungen, die die erforderlichen Prozentsätze nach Absatz 1 auf sich vereinen, ihre Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihre Notifikation der vorläufigen Anwendung hinterlegt haben.
-3. Sind am 1. Januar 1993 die erforderlichen Prozentsätze für das Inkrafttreten dieses
-Übereinkommens nach Absatz 1 oder 2 nicht erfüllt, so fordert der Generalsekretär
-der Vereinten Nationen die Regierungen, die eine Ratifikations-, Annahme- oder
-Genehmigungsurkunde oder eine Notifikation der vorläufigen Anwendung hinterlegt
-haben, auf, darüber zu entscheiden, ob sie dieses Übereinkommen im Verhältnis
-untereinander ganz oder teilweise vorläufig oder endgültig zu einem von ihnen zu
-bestimmenden Zeitpunkt in Kraft setzen wollen. Ist dieses Übereinkommen nach
-diesem Absatz vorläufig in Kraft getreten, so tritt es nach Erfüllung der Voraussetzungen gemäss Absatz 1 endgültig in Kraft, ohne dass dazu ein weiterer Beschluss notwendig wäre.
+3. Sind am 1. Januar 1993 die erforderlichen Prozentsätze für das Inkrafttreten dieses Übereinkommens nach Absatz 1 oder 2 nicht erfüllt, so fordert der Generalsekretär der Vereinten Nationen die Regierungen, die eine Ratifikations-, Annahmeoder Genehmigungsurkunde oder eine Notifikation der vorläufigen Anwendung
+hinterlegt haben, auf, darüber zu entscheiden, ob sie dieses Übereinkommen im
+Verhältnis untereinander ganz oder teilweise vorläufig oder endgültig zu einem von
+ihnen zu bestimmenden Zeitpunkt in Kraft setzen wollen. Ist dieses Übereinkommen
+nach diesem Absatz vorläufig in Kraft getreten, so tritt es nach Erfüllung der Voraussetzungen gemäss Absatz 1 endgültig in Kraft, ohne dass dazu ein weiterer
+Beschluss notwendig wäre.
 4. Für eine Regierung, in deren Namen eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder eine Notifikation der vorläufigen Anwendung
 nach Inkrafttreten dieses Übereinkommens gemäss den Absätzen 1, 2 oder 3 dieses
 Artikels hinterlegt worden ist, wird die Urkunde oder die Notifikation zum Zeitpunkt
@@ -898,8 +911,10 @@ Art. 44
 Übereinkommens empfehlen. Er kann einen Zeitpunkt festsetzen, nach dem jedes
 Mitglied dem Depositar seine Annahme der Änderung zu notifizieren hat. Die Änderung wird einhundert Tage nach dem Zeitpunkt, zu dem die Annahmenotifikationen
 von Mitgliedern, die mindestens zwei Drittel der Gesamtstimmen aller Mitglieder
-nach Artikel 11 sowie Artikel 25 innehaben, beim Depositar eingehen, oder zu einem vom Rat durch besondere Abstimmung zu beschliessenden späteren Zeitpunkt
-wirksam. Der Rat kann eine Frist festlegen, innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum
+nach Artikel 11 sowie Artikel 25 innehaben, beim Depositar eingehen, oder zu
+einem vom Rat durch besondere Abstimmung zu beschliessenden späteren Zeitpunkt
+wirksam. Der Rat kann eine Frist festlegen, innerhalb derer jedes Mitglied dem
+Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum
 Ablauf dieser Frist nicht wirksam geworden, so gilt sie als zurückgenommen. Der
 Rat erteilt dem Depositar die notwendigen Mitteilungen, damit dieser feststellen
 kann, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung
@@ -918,8 +933,6 @@ Geltungsdauer, Verlängerung und Ausserkraftsetzung
 
 1. Dieses Übereinkommen bleibt bis zum 31. Dezember 1995 in Kraft, sofern es nicht
 nach Absatz 2 verlängert oder nach Absatz 3 früher ausser Kraft gesetzt worden ist.
-2. Der Rat kann dieses Übereinkommen durch besondere Abstimmung über den
-31. Dezember 1995 hinaus um weitere Zeiträume von jeweils höchstens zwei Jahren
 
 18
 
@@ -927,6 +940,8 @@ Internationales Zucker-Übereinkommen von 1992
 
 0.916.113.1
 
+2. Der Rat kann dieses Übereinkommen durch besondere Abstimmung über den
+31. Dezember 1995 hinaus um weitere Zeiträume von jeweils höchstens zwei Jahren
 verlängern.6 Ein Mitglied, das eine Verlängerung dieses Übereinkommens nicht billigt, unterrichtet den Rat schriftlich davon und scheidet vom Beginn des Verlängerungszeitraums von der Teilnahme an diesem Übereinkommen aus.
 3. Der Rat kann durch besondere Abstimmung jederzeit beschliessen, dieses Übereinkommen ab einem von ihm festzusetzenden Zeitpunkt und nach von ihm festzulegenden Bedingungen ausser Kraft zu setzen.
 4. Nach der Ausserkraftsetzung dieses Übereinkommens bleibt die Organisation so
@@ -940,13 +955,10 @@ Art. 46
 1. Massnahmen, die im Rahmen der Anwendung des Übereinkommens von 19877
 vollzogen, vorgesehen oder nicht vollzogen wurden und die gemäss dem Internationalen Zucker-Übereinkommen von 1987 jeweils im folgenden Jahr wirksam wurden,
 werden sich unter diesem Übereinkommen so auswirken, als befänden sich die diesbezüglichen Bestimmungen des Übereinkommens von 1987 weiterhin in Kraft.
-2. Das Verwaltungsbudget der Organisation für 1993 wird vom Rat gemäss dem Internationalen Zucker-Übereinkommen von 1992 auf seiner letzten ordentlichen Tagung 1987, vorbehältlich der endgültigen Genehmigung durch den Rat gemäss diesem Übereinkommen auf seiner ersten Tagung 1993 vorläufig genehmigt.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an den neben ihrer Unterschrift vermerkten Tagen unterschrieben.
-Geschehen zu Genf am zwanzigsten März neunzehnhundertzweiundneunzig.
-Der arabische, englische, französische, russische und spanische Wortlaut dieses
-Übereinkommens ist gleichermassen verbindlich.
-
-(Es folgen die Unterschriften)
+2. Das Verwaltungsbudget der Organisation für 1993 wird vom Rat gemäss dem
+Internationalen Zucker-Übereinkommen von 1992 auf seiner letzten ordentlichen
+Tagung 1987, vorbehältlich der endgültigen Genehmigung durch den Rat gemäss
+diesem Übereinkommen auf seiner ersten Tagung 1993 vorläufig genehmigt.
 
 6
 
@@ -959,8 +971,9 @@ bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999 2513),
 bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746),
 bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451),
 bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643),
-bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435) und
-bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197).
+bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435),
+bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197) und
+bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105).
 [AS 1991 454]
 
 19
@@ -968,6 +981,18 @@ bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197).
 0.916.113.1
 
 Landwirtschaft
+
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an den neben ihrer Unterschrift vermerkten Tagen unterschrieben.
+Geschehen zu Genf am zwanzigsten März neunzehnhundertzweiundneunzig.
+Der arabische, englische, französische, russische und spanische Wortlaut dieses
+Übereinkommens ist gleichermassen verbindlich.
+(Es folgen die Unterschriften)
+
+20
+
+0.916.113.1
+
+Internationales Zucker-Übereinkommen von 1992
 
 Anhang
 
@@ -1091,14 +1116,14 @@ Insgesamt
 
 2000
 
-(*) Nimmt zwar an der Zuckerkonferenz der Vereinten Nationen von 1992 nicht teil,
-wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zucker-Organisation gleichwohl aufgeführt.
+* Nimmt zwar an der Zuckerkonferenz der Vereinten Nationen von 1992 nicht teil, wird aber
+als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen ZuckerOrganisation gleichwohl aufgeführt.
 
-20
+21
 
 0.916.113.1
 
-Internationales Zucker-Übereinkommen von 1992
+Landwirtschaft
 
 Geltungsbereich am 18. Dezember 20128
 Vertragsstaaten
@@ -1273,14 +1298,14 @@ Nigeria
 
 8
 
+22
+
 AS 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 und
 2013 197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-21
-
 0.916.113.1
 
-Landwirtschaft
+Internationales Zucker-Übereinkommen von 1992
 
 Vertragsstaaten
 
@@ -1385,4 +1410,10 @@ El Salvador
 Panama
 Sudan
 
-22
+23
+
+0.916.113.1
+
+24
+
+Landwirtschaft
