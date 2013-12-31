@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/560/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz
 
 (Kindes- und Erwachsenenschutzverordnung, KESV)
 
-vom 22.10.2012 (Stand 01.01.2013)
+vom 22.10.2012 (Stand 01.01.2014)
 
 # 1. Organisation der Kindes- und Erwachsenenschutzbehörden
 
@@ -505,28 +505,40 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 <sup>4</sup> Bei der Publikation von Entscheiden ist grundsätzlich das vollständige Dispositiv zu veröffentlichen. Aus triftigen Gründen und mit Rücksicht auf die Interessen der betroffenen Person oder allenfalls anderer Verfahrensbeteiligter kann die Publikation in abgekürzter Form erfolgen und sich auf die wesentlichen Punkte beschränken. Die Rechtsmittelfrist beginnt bei öffentlicher Publikation am Tag nach dem Erscheinen des Amtsblatts zu laufen.
 
-###### § 61 Mitteilungen
+###### § 61 Mitteilungen im Allgemeinen \*
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde teilt ihre Entscheide den Behörden mit, die zur Erfüllung ihrer gesetzlichen Aufgabe Kenntnis von Anordnungen und Massnahmen sowie deren Beendigung haben müssen.
 
-<sup>2</sup> Mitteilungen an Amtsstellen und an Drittpersonen können auf dem Korrespondenzweg oder mit Formular erfolgen, insbesondere in den Fällen von Artikel 413 Absatz 3 und Artikel 452 Absatz 2 ZGB sowie an:
+<sup>2</sup> Mitteilungen an Amtsstellen und an Drittpersonen können auf dem Korrespondenzweg oder mit Formular erfolgen, insbesondere in den Fällen von Artikel 413 Absatz 3 und Artikel 452 Absatz 2 ZGB[^11] sowie an: \*
 
-- 1. das Betreibungsamt gemäss Artikel 68c und 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^11];
+- 1. das Betreibungsamt gemäss Artikel 68c und 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^12];
 - 2. das Grundbuchamt gemäss Artikel 395 Absatz 4 ZGB;
 - 3. die Banken und andere Institute gemäss Artikel 395 Absatz 3 ZGB;
-- 4. das Zivilstandsamt gemäss Artikel 449c ZGB;
-- 5. das kantonale Migrationsamt gemäss Artikel 82 Absatz 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^12];
-- 6. die Kantonale Ausweisstelle gemäss Artikel 13 Absatz 1 Buchstabe c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^13];
-- 7. den zuständigen konsularischen Posten gemäss Artikel 37 Buchstabe b des Wiener Übereinkommens über die konsularischen Beziehungen[^14];
-- 8. die Zentrale Ausgleichskasse gemäss Artikel 18c der Verordnung über die Familienzulagen (FamZV)[^15];
-- 9. die Einwohnerdienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, zuhanden des Stimmregisters in den Fällen von Artikel 449c ZGB;
-- 10. die Einwohnerdienste der Politischen Gemeinde im Hinblick auf die Ausstellung von Handlungsfähigkeitszeugnissen, wenn Massnahmen angeordnet werden, welche die Handlungsfähigkeit einer Person einschränken;
-- 11. die Sozialen Dienste der Politischen Gemeinde, soweit es um die Anordnung und Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht;
-- 12. die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss.
+- 4. \* das Zivilstandsamt gemäss Artikel 449c ZGB und Artikel 42 Absatz 1 Buchstabe c der Zivilstandsverordnung[^13];
+- 5. das kantonale Migrationsamt gemäss Artikel 82 Absatz 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^14];
+- 6. die Kantonale Ausweisstelle gemäss Artikel 13 Absatz 1 Buchstabe c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^15];
+- 7. den zuständigen konsularischen Posten gemäss Artikel 37 Buchstabe b des Wiener Übereinkommens über die konsularischen Beziehungen[^16];
+- 8. die Zentrale Ausgleichskasse gemäss Artikel 18c der Verordnung über die Familienzulagen (FamZV)[^17];
+- 9. \* die Sozialen Dienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, soweit es um die Anordnung und Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht;
+- 10. \* die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss.
+- 11.–12. \* …
 
 <sup>3</sup> Einem Kind, welches das 14. Altersjahr vollendet hat, ist der Entscheid zuzustellen, wenn damit Kinderbelange geregelt werden. Kindern unter 14 Jahren können Entscheide über Kinderbelange zugestellt werden, sofern die Behörde dies als notwendig erachtet.
 
 <sup>4</sup> Entscheide betreffend die fürsorgerische Unterbringung oder ambulante Massnahmen oder Massnahmen zur Nachbetreuung sind gegebenenfalls der Vertrauensperson der betroffenen Person ebenfalls zuzustellen.
+
+###### § 61a \* Meldungen an das Einwohneramt
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde meldet dem Einwohneramt der Politischen Gemeinde, in welcher die betroffene Person ihren aktuellen oder zuletzt bekannten Hauptwohnsitz hat:
+
+- 1. die Anordnung, Übertragung, Übernahme, Änderung oder Aufhebung von umfassenden Beistandschaften sowie von anderen Beistandschaften unter Angabe der Art der Beistandschaft sowie mit einem ausdrücklichem Vermerk, wenn durch die Massnahme die Handlungsfähigkeit der betroffenen Person eingeschränkt wird;
+- 2. die Feststellung oder den Verlust der Wirksamkeit des Vorsorgeauftrags für eine dauernd urteilsunfähige Person;
+- 3. die Anordnung, Übertragung, Übernahme, Änderung oder Aufhebung einer Vormundschaft über eine minderjährige Person;
+- 4. andere Entscheide, welche einen Einfluss auf den Wohnsitz einer Person haben, insbesondere im Zusammenhang mit der Obhut über minderjährige Personen.
+
+<sup>2</sup> In diesen Fällen teilt die Behörde dem Einwohneramt gleichzeitig die Kontaktadresse der zuständigen Mandatsträgerin oder des zuständigen Mandatsträgers sowie gegebenenfalls des Aufenthaltsorts der betroffenen Partei, wie etwa Erziehungs-, Versorgungs-, Heil- oder Strafanstalt oder Pflegefamilie, sowie den Wechsel dieser Adressen mit.
+
+<sup>3</sup> Das Einwohneramt der Gemeinde ist bezüglich der erhaltenen Informationen an das Amtsgeheimnis gemäss Artikel 451 ZGB[^18] gebunden und vorbehältlich besonderer rechtlicher Grundlagen nicht berechtigt, diese Informationen an andere Amtsstellen oder Dritte weiterzugeben. Vorbehalten bleiben Mitteilungen an andere Einwohnerämter.
 
 ###### § 62 Verfahrenskosten
 
@@ -574,7 +586,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 ###### § 67 Rechtskraftbescheinigungen
 
-<sup>1</sup> Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide der Kindes- und Erwachsenenschutzbehörde aus. Vorbehalten bleibt § 9 Absatz 4 ZSRV[^16].
+<sup>1</sup> Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide der Kindes- und Erwachsenenschutzbehörde aus. Vorbehalten bleibt § 9 Absatz 4 ZSRV[^19]. \*
 
 ###### § 68 Archivierung
 
@@ -638,7 +650,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 ###### § 76 Kostenverlegung
 
-<sup>1</sup> Die Kostenverlegung richtet sich sinngemäss nach den Bestimmungen der ZPO[^17].
+<sup>1</sup> Die Kostenverlegung richtet sich sinngemäss nach den Bestimmungen der ZPO[^20]. \*
 
 <sup>2</sup> Soweit die betroffene Person das Verfahren nicht mutwillig oder leichtfertig veranlasst oder dessen Durchführung in vorwerfbarer Weise erschwert hat, werden in Verfahren betreffend fürsorgerische Unterbringung und in Verfahren betreffend Sterilisation keine Gebühren erhoben.
 
@@ -656,7 +668,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 ###### § 78 Berufsbeistandschaften
 
-<sup>1</sup> Die Politischen Gemeinden stellen sicher, dass bei den von ihnen bestellten Berufsbeistandschaften genügend Personen tätig sind, welche die Anforderungen von Artikel 400 Absatz 1 ZGB[^18] erfüllen.
+<sup>1</sup> Die Politischen Gemeinden stellen sicher, dass bei den von ihnen bestellten Berufsbeistandschaften genügend Personen tätig sind, welche die Anforderungen von Artikel 400 Absatz 1 ZGB[^21] erfüllen.
 
 <sup>2</sup> Personen, die als Berufsbeiständin oder Berufsbeistand tätig sind, haben in der Regel über einen anerkannten Abschluss in den Bereichen Soziale Arbeit, Recht, Psychologie, Pädagogik oder über einen Nachdiplomkurs für vormundschaftliche Mandatsführung, je verbunden mit entsprechender Berufspraxis und Weiterbildung, sowie über Grundkenntnisse in Administration und Buchhaltung zu verfügen.
 
@@ -700,7 +712,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 <sup>3</sup> Hat die Beiständin oder der Beistand das Inventar aufgenommen, gelten bei Mängeln des Inventars oder bei Verzug bei dessen Erstellung die Bestimmungen von § 86 sinngemäss.
 
-<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^19]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
+<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^22]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
 
 ###### § 84 Bericht über die persönlichen Verhältnisse
 
@@ -721,29 +733,29 @@ vom 22.10.2012 (Stand 01.01.2013)
 - 4. Bilanz über die Einkommens- und Vermögensänderungen;
 - 5. Nachweise zu Rechnung und Bilanz mit Originalbelegen und zugehöriger Korrespondenz.
 
-<sup>2</sup> Soweit nicht ein Berufsbeistand eingesetzt wird, entscheidet die Kindes- und Erwachsenenschutzbehörde, ob die Rechnung in der Form der doppelten Buchhaltung oder als einfache Kassenrechnung zu führen ist. Die Behörde legt nötigenfalls den Kontenplan beziehungsweise die Rubriken der Kassenrechnung fest.
+<sup>2</sup> Soweit nicht ein Berufsbeistand eingesetzt wird, entscheidet die Kindes- und Erwachsenenschutzbehörde, ob die Rechnung in der Form der doppelten Buchhaltung oder als einfache Kassenrechnung zu führen ist. Die Behörde legt nötigenfalls den Kontenplan beziehungsweise die Rubriken der Kassenrechnung fest. Die Behörde kann in der Rechnung bezüglich der Auslagen zugunsten der verbeiständeten Person gegebenenfalls Pauschalierungen zulassen. \*
 
 <sup>3</sup> Die Buchführung für Geschäftsbetriebe richtet sich nach den üblichen Grundsätzen. Eigenkapital oder Bilanzfehlbeträge sind in die Bilanz betreffend Beistandschaft aufzunehmen.
 
 ###### § 86 Berichterstattung
 
-<sup>1</sup> Die Beiständin oder der Beistand legt den Bericht über die persönlichen Verhältnisse und die Rechnung innerhalb von zwei Monaten nach Ablauf der Berichts- oder Rechnungsperiode oder nach Beendigung des Mandats vor. Die Kindes- und Erwachsenenschutzbehörde kann aus triftigen Gründen diese Frist verlängern oder verkürzen.
+<sup>1</sup> Die Beiständin oder der Beistand legt den Bericht über die persönlichen Verhältnisse und die Rechnung innerhalb von vier Monaten nach Ablauf der Berichts- oder Rechnungsperiode oder nach Beendigung des Mandats vor. Die Kindes- und Erwachsenenschutzbehörde kann aus triftigen Gründen diese Frist verlängern oder verkürzen. \*
 
 <sup>2</sup> Die Behörde führt über die Fälligkeit von Berichten und Rechnungen eine Kontrolle.
 
-<sup>3</sup> Sie prüft Bericht und Rechnung, insbesondere hinsichtlich Vollständigkeit und Korrektheit sowie hinsichtlich der Vorgaben des Bundes über die Anlage und Aufbewahrung von Vermögen, und entscheidet in der Regel innert zwei Monaten über die Genehmigung.
+<sup>3</sup> Sie prüft Bericht und Rechnung, insbesondere hinsichtlich Vollständigkeit und Korrektheit sowie hinsichtlich der Vorgaben des Bundes über die Anlage und Aufbewahrung von Vermögen, und entscheidet in der Regel innert vier Monaten über die Genehmigung. \*
 
 <sup>4</sup> Der Bericht und die Rechnung werden den Akten beigefügt. Der Beiständin oder dem Beistand sind Bericht und Rechnung samt Genehmigungsvermerk in einer Kopie auszuhändigen.
 
 <sup>5</sup> Wird die Rechnung innert einer Nachfrist nicht eingereicht oder weist sie erhebliche Mängel auf, kann die Behörde die Rechnung durch einen Dritten erstellen lassen. Die entstehenden Kosten können der Beiständin oder dem Beistand auferlegt werden; dieser oder diesem steht das Beschwerderecht zu.
 
-<sup>6</sup> Wird der Bericht innert einer Nachfrist nicht oder mangelhaft eingereicht, erstattet die Behörde zunächst eine Meldung an die Leitung der Berufsbeistandschaft und sodann an deren Trägerschaft. Vorbehalten bleibt eine Untersuchung der Amtsführung der Beiständin oder des Beistands sowie eine Entlassung im Sinn von Artikel 423 ZGB.
+<sup>6</sup> Wird der Bericht innert einer Nachfrist nicht oder mangelhaft eingereicht, erstattet die Behörde zunächst eine Meldung an die Leitung der Berufsbeistandschaft und sodann an deren Trägerschaft. Vorbehalten bleibt eine Untersuchung der Amtsführung der Beiständin oder des Beistands sowie eine Entlassung im Sinn von Artikel 423 ZGB[^23]. \*
 
 ###### § 87 Versteigerung
 
 <sup>1</sup> Der Verkauf von Gegenständen oder Rechten mit einem geschätzten Wert von über Fr. 10 000.– sowie der Verkauf von Grundstücken erfolgt durch öffentliche Versteigerung, sofern die Kindes- und Erwachsenenschutzbehörde nicht einen freihändigen Verkauf bewilligt.
 
-<sup>2</sup> Die öffentliche Versteigerung erfolgt nach den Grundsätzen von §§ 79 ff. EG ZGB[^20].
+<sup>2</sup> Die öffentliche Versteigerung erfolgt nach den Grundsätzen von §§ 79 ff. EG ZGB[^24]. \*
 
 <sup>3</sup> Vor dem Verkauf ist die Schätzung eines Experten einzuholen, wenn bei Gegenständen die Schätzung gemäss Eingangsinventar als nicht mehr zutreffend erscheint, oder wenn ein Grundstück einen Wert von offensichtlich über Fr. 50 000.– aufweist.
 
@@ -759,7 +771,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 <sup>4</sup> Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese nach den üblichen Ansätzen oder Berufstarifen entschädigt werden.
 
-<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^21]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100.– bis Fr. 400.– pro Jahr zugesprochen werden.
+<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^25]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100.– bis Fr. 400.– pro Jahr zugesprochen werden.
 
 <sup>6</sup> Wird die Tätigkeit als Beiständin oder Beistand in Erfüllung einer sittlichen Pflicht geleistet, kann die Entschädigung auf Spesen und Auslagen beschränkt werden.
 
@@ -835,7 +847,7 @@ vom 22.10.2012 (Stand 01.01.2013)
 
 <sup>2</sup> Die betroffene Person kann für die Dauer der ambulanten Massnahmen oder der Nachbetreuung in sinngemässer Anwendung von Artikel 432 ZGB eine Person ihres Vertrauens beiziehen. Der beigezogenen Person steht für ihre Tätigkeit keine Entschädigung zu.
 
-<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Artikel 128 ZPO[^22] Ordnungsbussen verhängen, nach Artikel 292 des Strafgesetzbuchs (StGB)[^23] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
+<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Artikel 128 ZPO[^26] Ordnungsbussen verhängen, nach Artikel 292 des Strafgesetzbuchs (StGB)[^27] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
 
 <sup>4</sup> Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
 
@@ -874,6 +886,21 @@ vom 22.10.2012 (Stand 01.01.2013)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 22.10.2012 | 01.01.2013 | Erstfassung | 45/2012 |
+| § 61 | 26.11.2013 | 01.01.2014 | Titel geändert | 50/2013 |
+| § 61 Abs. 2 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 61 Abs. 2, 4. | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 61 Abs. 2, 9. | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 61 Abs. 2, 10. | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 61 Abs. 2, 11. | 26.11.2013 | 01.01.2014 | aufgehoben | 50/2013 |
+| § 61 Abs. 2, 12. | 26.11.2013 | 01.01.2014 | aufgehoben | 50/2013 |
+| § 61a | 26.11.2013 | 01.01.2014 | eingefügt | 50/2013 |
+| § 67 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 76 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 85 Abs. 2 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 86 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 86 Abs. 3 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 86 Abs. 6 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
+| § 87 Abs. 2 | 26.11.2013 | 01.01.2014 | geändert | 50/2013 |
 
 [^1]: 271.11
 [^2]: SR 272
@@ -885,16 +912,20 @@ vom 22.10.2012 (Stand 01.01.2013)
 [^8]: 271.11
 [^9]: 271.31
 [^10]: 176.31
-[^11]: SR 281.1
-[^12]: SR 142.201
-[^13]: SR 143.1
-[^14]: SR 0.191.02
-[^15]: SR 836.21
-[^16]: 271.11
-[^17]: SR 272
+[^11]: SR 210
+[^12]: SR 281.1
+[^13]: SR 211.112.2
+[^14]: SR 142.201
+[^15]: SR 143.1
+[^16]: SR 0.191.02
+[^17]: SR 836.21
 [^18]: SR 210
-[^19]: 211.34
-[^20]: SR 210
-[^21]: 177.112
-[^22]: SR 272
-[^23]: SR 311.0
+[^19]: 271.11
+[^20]: SR 272
+[^21]: SR 210
+[^22]: 211.34
+[^23]: SR 210
+[^24]: 210.1
+[^25]: 177.112
+[^26]: SR 272
+[^27]: SR 311.0
