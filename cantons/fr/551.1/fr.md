@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29353/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 15 novembre 1990
 
 sur la Police cantonale
-
 Le Grand Conseil du canton de Fribourg
 Vu l’article 76 de la Constitution du canton de Fribourg du 16 mai 2004 ;
 Vu le message du Conseil d’Etat du 24 avril 1990 ;
@@ -24,10 +23,16 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Mission générale
-1 La Police cantonale a pour mission générale d’assurer la sécurité
+
+La Police cantonale a pour mission générale d’assurer la sécurité
 publique, le maintien de l’ordre et l’observation des lois.
+
+1
+
 2 Elle est au service de la population et des autorités.
+
 Art. 2
 
 Tâches
@@ -50,12 +55,10 @@ spéciale.
 
 Police cantonale – L
 
-Art. 3
-
 551.1
 
+Art. 3
 Subordination
-
 La Police cantonale relève de la Direction en charge de la sécurité et de
 l’ordre publics 1) (ci-après : la Direction), dont elle constitue l’un des
 services.
@@ -71,7 +74,7 @@ Réquisition
 1 La Police cantonale peut être requise, dans les cas prévus par la loi, par
 
 les autorités que celle-ci détermine.
-Parmi ces autorités, sont habilités à requérir directement la Police
+2 Parmi ces autorités, sont habilités à requérir directement la Police
 cantonale :
 a) le Conseil d’Etat et ses Directions ;
 b) les préfets ;
@@ -80,17 +83,11 @@ d) les autorités d’exécution des peines ;
 e) les autorités qui le sont par d’autres lois.
 3 Les autres autorités requièrent la Police cantonale par l’intermédiaire du
 préfet.
-2
-
 Art. 5
-
 Unité de la force publique
-
 1 La Police cantonale exerce l’ensemble de ses tâches sur tout le territoire
-
 cantonal.
 2 Ses agents sont seuls habilités à opérer des actes de police et à recourir à
-
 la force, sous réserve des pouvoirs expressément attribués par la loi à
 d’autres agents.
 3 L’utilisation du terme « police », en particulier son inscription sur les
@@ -108,7 +105,9 @@ Police cantonale – L
 CHAPITRE 2
 Organisation
 Art. 6
+
 Organisation générale
+
 La Police cantonale est formée de la gendarmerie, de la police de sûreté et
 des services de support.
 Art. 7
@@ -118,6 +117,7 @@ Commandement
 1 La Police cantonale est dirigée par un commandant, assisté d’un état-
 
 major.
+
 2 La composition de l’état-major est fixée par le Conseil d’Etat.
 
 Art. 8
@@ -145,6 +145,7 @@ circulation et de la police de la navigation.
 l’intervention de la police de sûreté.
 3 Elle accomplit les tâches de police administrative qui sont attribuées à la
 Police cantonale par la législation spéciale.
+
 Art. 10
 
 b) Organisation territoriale
@@ -162,6 +163,7 @@ Police cantonale – L
 
 c) une région formée des districts du Lac et de la Broye.
 2 Chaque région comprend :
+
 a) un centre de région, qui assure la permanence du service avec une
 section de police mobile ;
 b) une section de police de proximité, organisée en secteurs ou quartiers.
@@ -174,6 +176,7 @@ c) Uniforme et armement
 1 Les gendarmes portent l’uniforme et sont armés pour leur service. Le
 
 commandant règle les exceptions.
+
 2 Les agents auxiliaires portent également un uniforme, distinct de celui des
 
 gendarmes. Ils sont armés s’ils accomplissent des tâches qui l’exigent.
@@ -181,10 +184,16 @@ Art. 12
 
 Police de sûreté
 a) Tâches
+
 1 La police de sûreté est chargée de la police criminelle.
-2 Elle exerce la police judiciaire dans les affaires dont l’importance, la
+
+Elle exerce la police judiciaire dans les affaires dont l’importance, la
 complexité ou la nature particulière exigent son intervention.
+
+2
+
 3 Elle assure le service d’identification judiciaire.
+
 Art. 13
 
 b) Stationnement
@@ -195,7 +204,9 @@ c) Armement et tenue
 Les inspecteurs sont, sauf exceptions réglées par le commandant, armés
 pour leur service. Ils ne portent pas d’uniforme.
 Art. 15
+
 Droit complémentaire
+
 Le Conseil d’Etat :
 a) règle l’organisation de la gendarmerie et de la police de sûreté ;
 b) fixe les tâches et l’organisation des services généraux ainsi que le statut
@@ -214,7 +225,10 @@ Police cantonale – L
 f) règle l’habillement, l’équipement et l’armement des agents.
 CHAPITRE 2a
 Police de proximité
-Art. 15a But
+Art. 15a
+
+But
+
 1 La police de proximité a pour but d’améliorer la sécurité de la population.
 2 Elle exerce son action par une présence accrue dans les lieux à risques,
 par des contacts réguliers avec la population et par une démarche
@@ -222,6 +236,7 @@ partenariale de résolution des problèmes, en particulier avec les autorités
 communales et scolaires.
 3 Elle informe, dans les limites de la loi, les autorités concernées en cas
 d'événements particuliers et entretient avec elles des contacts réguliers.
+
 Art. 15b
 
 Organisation
@@ -230,7 +245,6 @@ Organisation
 
 chacune de ses régions, une section constituée à cet effet.
 2 La section de police de proximité est organisée en secteurs ou quartiers,
-
 basés sur les postes décentralisés. Elle comprend également un groupe
 d’investigations de proximité.
 Art. 15c
@@ -260,8 +274,11 @@ Police cantonale – L
 
 1. Agents de police
 Art. 17
+
 Conditions d’engagement
+
 1 Pour être engagé comme agent de police, il faut être de nationalité suisse,
+
 jouir d’une bonne réputation, posséder les aptitudes requises et être au
 bénéfice de la formation officielle reconnue.
 2 Le Conseil d’Etat précise les conditions d’engagement. Il peut autoriser,
@@ -274,45 +291,35 @@ Engagement
 1 Le commandant et les officiers de la Police cantonale sont engagés par le
 
 Conseil d’Etat, les autres agents par la Direction.
+
 2 Dès leur entrée en fonction, les agents font l’objet d’une reconnaissance
 
 officielle.
+
 Art. 19
 Prestation de serment
 Les agents de police prêtent serment ou font la promesse solennelle devant
 le conseiller d’Etat-Directeur.
 Art. 20
-
 Affectation
-
 1 Les agents de police sont librement affectés aux fonctions à pourvoir au
-
 sein du corps de police.
 2 Ils reçoivent périodiquement une nouvelle affectation.
 3 L’affectation initiale et les mutations sont ordonnées par le commandant,
 
 lequel entend au préalable les agents concernés.
 4 Pour les mutations entraînant un changement de lieu de stationnement, le
-
 commandant tient compte, dans la mesure du possible, de la situation
 familiale des agents.
 Art. 21
-
 Domicile
-
 1 Les agents de police doivent prendre domicile à leur lieu de stationnement
-
 ou dans un rayon fixé selon les besoins du service.
 2 Ils sont tenus, le cas échéant, d’occuper le logement de service qui leur est
-
 attribué.
 Art. 22
-
 Devoirs de service
-
-1
-
-L’agent de police accomplit ses tâches avec conscience, courage et
+1 L’agent de police accomplit ses tâches avec conscience, courage et
 discipline.
 
 6
@@ -321,10 +328,11 @@ Police cantonale – L
 
 551.1
 
-2
-
 Dans ses relations avec le public, il fait preuve de politesse et
 d’impartialité.
+
+2
+
 Art. 23
 
 Disponibilité hors service
@@ -332,6 +340,7 @@ Disponibilité hors service
 1 L’agent de police est tenu d’intervenir en cas de nécessité, même s’il n’est
 
 pas en service.
+
 2 Il peut être rappelé pendant un congé ou, exceptionnellement, pendant ses
 
 vacances.
@@ -349,14 +358,12 @@ Le commandant est compétent pour prononcer, à l’encontre des officiers et
 des autres agents de police, les sanctions du blâme et de l’amende.
 Art. 26
 b) Procédure
-Dans les cas visés à l’article 25, la procédure est orale. Il n’y a ni
+1 Dans les cas visés à l’article 25, la procédure est orale. Il n’y a ni
 mémoire justificatif ni complément d’enquête.
 2 Le prononcé disciplinaire est confirmé par écrit, avec indication des
 motifs.
 3 La décision du commandant peut, dans les trente jours, faire l’objet d’un
 recours auprès de la Direction.
-1
-
 Art. 27
 
 Assistance juridique
@@ -386,9 +393,13 @@ aux agents auxiliaires, à l’exception de celles qui concernent l’affectatio
 3. Collaborateurs civils
 Art. 30
 1 Les collaborateurs civils prêtent serment ou font la promesse solennelle
+
 devant le conseiller d’Etat-Directeur.
+
 2 Ils sont soumis, en ce qui concerne le secret de fonction, aux mêmes
+
 obligations que les agents de police.
+
 CHAPITRE 4
 Activité de la police
 Principes généraux
@@ -399,12 +410,10 @@ Principe de la légalité
 1 Dans l'accomplissement de ses missions et l'exercice de ses tâches, la
 
 Police cantonale est soumise à la Constitution et aux lois.
+
 2 Elle respecte les droits fondamentaux.
 
-Art. 30b
-
-Clause générale de police
-
+Art. 30b Clause générale de police
 La police prend, même sans base légale particulière, les mesures d'urgence
 indispensables pour préserver la sécurité et l'ordre publics d'un danger
 sérieux qui les menace d'une façon directe et imminente.
@@ -427,10 +436,7 @@ Police cantonale – L
 
 l'animal et contre la personne qui en est propriétaire ou qui en a la maîtrise
 effective à un autre titre.
-Art. 30d
-
-b) Autres personnes
-
+Art. 30d b) Autres personnes
 Lorsqu'il s'agit de réprimer un trouble grave ou d'écarter un danger
 imminent et sérieux menaçant la sécurité et l'ordre publics, l'action de la
 police peut être dirigée contre d'autres personnes aux conditions
@@ -440,15 +446,10 @@ responsable au sens de l'article 30c ou ces dernières sont dénuées de
 chances de succès ;
 b) l'action ne constitue pas une atteinte importante aux droits de la
 personne et elle est limitée dans le temps.
-Art. 30e
-
-Avis au juge et au préfet
-
+Art. 30e Avis au juge et au préfet
 1 Dans tous les cas prévus par la loi, la police avise le magistrat compétent
-
 des mesures qu'elle prend dans l'exercice de ses tâches.
 2 Lorsque le magistrat doit veiller au bon déroulement des opérations ou
-
 ordonner des mesures complémentaires, l'avis a lieu sans délai.
 2. Mesures de police et contrainte
 Art. 31
@@ -480,22 +481,19 @@ procédure pénale.
 
 Police cantonale – L
 
-Art. 31b
-
 551.1
 
-Avis de recherche
-
+Art. 31b Avis de recherche
 1 La Police cantonale lance un avis de recherche au sujet d'une personne
-
 dont le lieu de séjour est inconnu :
 a) lorsque la personne est portée disparue, ou
 b) lorsque le comportement de la personne donne de sérieuses raisons de
 soupçonner qu'elle est sur le point de commettre un crime ou qu'elle en
 prépare un.
 2 L'avis de recherche est révoqué dès qu'il n'a plus de raison d'être.
+
 Art. 31c Localisation d'une personne portée disparue
-En dehors de la poursuite d'actes punissables, une surveillance de la
+1 En dehors de la poursuite d'actes punissables, une surveillance de la
 correspondance par télécommunication limitée à l'identification des usagers
 et aux données relatives au trafic peut être ordonnée pour retrouver une
 personne disparue.
@@ -522,18 +520,14 @@ par poste et télécommunication.
 provoqué la mesure. En cas de décès, ces frais sont supportés par les
 héritiers. Les dispositions réglementaires concernant les émoluments de la
 Police cantonale s'appliquent pour le surplus.
-1
 
 10
 
 Police cantonale – L
 
-Art. 31d
-
 551.1
 
-Renvoi et interdiction d'accès
-
+Art. 31d Renvoi et interdiction d'accès
 La Police cantonale peut renvoyer temporairement des personnes d'un lieu
 ou leur en interdire l'accès :
 a) si elles sont menacées d'un danger grave et imminent ;
@@ -554,6 +548,7 @@ violé un renvoi et/ou une interdiction d'accès signifiée verbalement, la
 police peut la conduire dans un poste ou un bureau de police pour lui
 notifier une décision écrite.
 3 La décision écrite doit mentionner :
+
 a) la durée du renvoi et/ou de l'interdiction d'accès, qui ne peut excéder
 trois mois ;
 b) la désignation précise du lieu ou du périmètre interdit ;
@@ -567,12 +562,9 @@ f) l'indication selon laquelle la décision est toutefois exécutoire
 nonobstant recours.
 Art. 32
 Appréhension, contrôle d'identité
-La police peut, lorsque l'accomplissement de ses tâches l'exige,
+1 La police peut, lorsque l'accomplissement de ses tâches l'exige,
 notamment pour écarter un danger menaçant la sécurité et l'ordre publics,
 appréhender une personne, en contrôler l'identité et établir si cette personne
-
-1
-
 11
 
 Police cantonale – L
@@ -594,11 +586,8 @@ un proche du fait qu’elle est momentanément retenue au poste. Cette
 information peut être différée s’il existe un risque que des complices soient
 avertis.
 Art. 33
-
 Mesures d’identification
-
 1 La police peut, lorsque l'accomplissement de ses tâches l'exige, soumettre
-
 à des mesures d'identification telles que prise de photographies ou
 d'empreintes une personne dont l'identité n'a pu être établie par aucun autre
 moyen.
@@ -612,6 +601,71 @@ l'intéressé.
 de données signalétiques sont réservées.
 5 L’identification au moyen de profils d’ADN est régie par la législation
 spéciale.
+Art. 33a Observation préventive
+1 Afin d’empêcher la commission de crimes ou de délits, la Police
+cantonale peut, par décision d’un officier de police judiciaire, observer
+secrètement des personnes et des choses dans des lieux librement
+accessibles, si nécessaire par des moyens techniques, et effectuer des
+enregistrements audio et vidéo si :
+a) elle dispose d’indices sérieux laissant présumer qu’un crime ou un délit
+pourrait être commis et que
+12
+
+Police cantonale – L
+
+551.1
+
+b) d’autres mesures de recherche d’informations paraissent vouées à
+l’échec ou sont excessivement difficiles.
+2 La poursuite d’une observation préventive au-delà d’un mois est soumise
+à l’approbation du Ministère public.
+3 Au surplus, les articles 141 et 283 du code du 5 octobre 2007 de
+procédure pénale suisse (CPP) s’appliquent par analogie.
+Art. 33b Recherches préventives secrètes
+1 Afin d’empêcher la commission de crimes ou de délits, la Police
+cantonale peut, par décision d’un officier de police judiciaire, mener des
+recherches préventives secrètes si :
+a) elle dispose d’indices sérieux laissant présumer qu’un crime ou un délit
+pourrait être commis et que
+b) d’autres mesures de recherche d’informations paraissent vouées à
+l’échec ou sont excessivement difficiles.
+2 La poursuite de recherches préventives secrètes au-delà d’un mois est
+soumise à l’approbation du Ministère public.
+3 Les agents affectés aux recherches préventives secrètes ne sont pas munis
+d’une identité d’emprunt. Leur véritable identité ainsi que leur fonction
+figurent dans les dossiers de la procédure et sont divulguées lors des
+auditions.
+4 Au surplus, les articles 141 et 298a à 298d CPP s’appliquent par analogie.
+
+Art. 33c
+
+Investigation préventive secrète
+
+1 Afin d’empêcher la commission de crimes ou de délits, la Police cantonale
+
+peut, par décision d’un officier de police judiciaire, ordonner une
+investigation préventive secrète si :
+a) elle dispose d’indices sérieux laissant présumer que l’une des
+infractions visées à l’article 286 al. 2 CPP pourrait être commise ;
+
+b) la gravité de cette infraction justifie l’emploi de la méthode et que
+c) d’autres mesures de recherche d’informations paraissent vouées à
+l’échec ou sont excessivement difficiles.
+2 Le commandant de la Police cantonale peut doter les agents infiltrés d’une
+identité d’emprunt.
+3 L’intervention d’agents infiltrés requiert l’approbation préalable du
+Tribunal des mesures de contrainte. Dans les cas urgents, la Police
+cantonale peut adresser sa demande au plus tard vingt-quatre heures après
+que l’investigation secrète a été ordonnée.
+13
+
+Police cantonale – L
+
+551.1
+
+4 Au surplus, les articles 141, 151 et 285a à 298 CPP s’appliquent par
+
+analogie.
 Art. 34
 
 Fouille de personnes
@@ -623,12 +677,6 @@ a) pour assurer sa propre sécurité, notamment en cas d'appréhension de la
 personne ;
 b) pour prévenir, en un lieu déterminé, un risque concret d’atteinte à la
 sécurité de personnes ou de biens ;
-
-12
-
-Police cantonale – L
-
-551.1
 
 c) …
 d) pour établir l’identité de la personne, si elle est inconsciente, en état de
@@ -644,14 +692,14 @@ Art. 35
 
 Fouille d'objets mobiliers
 
-1
-
 La Police cantonale peut fouiller des véhicules ou d'autres objets
 mobiliers s'ils se trouvent en la possession d'une personne susceptible d'être
 fouillée au sens de l'article 34.
 2 La fouille est dans la mesure du possible effectuée en présence de la
 personne qui a la maîtrise de l'objet. En son absence, il est dressé un
 procès-verbal de la fouille.
+1
+
 Art. 36
 
 Intervention d’urgence dans un domicile
@@ -662,6 +710,13 @@ b) en cas de danger grave et imminent pour des personnes se trouvant dans
 le domicile ou à proximité de celui-là ;
 c) lorsque des indices sérieux font présumer de la violence, des menaces
 ou du harcèlement.
+
+14
+
+Police cantonale – L
+
+551.1
+
 Art. 36a
 
 Accès aux propriétés privées et aux chemins
@@ -670,20 +725,11 @@ La police a le droit de passer, nonobstant toute défense, par tout chemin ou
 sentier publics ou privés ou au travers des propriétés lorsqu'elle le juge utile
 ou nécessaire à l'accomplissement de ses tâches.
 Art. 37
-
 Contrainte physique et usage des armes
-
 1 Lorsqu’il n’existe pas d’autre moyen d’agir, la police peut recourir à la
-
 contrainte physique ou, si la situation l’exige, faire usage des armes, dans
 une mesure proportionnée aux circonstances.
 2 A ces conditions, un recours aux armes est autorisé en particulier :
-
-13
-
-Police cantonale – L
-
-551.1
 
 a) lorsque la police ou un tiers est attaqué ou menacé d’une attaque
 imminente ;
@@ -714,27 +760,32 @@ conseiller d’Etat-Directeur.
 2 Celui-ci se prononce sur le bien-fondé de la plainte.
 3 Sa décision peut faire l’objet d’un recours au Tribunal cantonal.
 4 Demeure réservé le recours prévu par le code de procédure pénale suisse
-contre les actes de procédure et contre les décisions de la police.
-CHAPITRE 4a
-Traitement des données de police
-Art. 38a Principes
-1 La Police cantonale est habilitée à traiter les données personnelles
-nécessaires à l’accomplissement des tâches qui lui incombent en vertu de la
-présente loi (données de police).
-2 Le traitement des données de police est régi par la loi sur la protection des
-données ainsi que par les dispositions de la présente loi.
 
-14
+contre les actes de procédure et contre les décisions de la police.
+
+15
 
 Police cantonale – L
 
 551.1
 
-3 A moins qu’elles ne soient incompatibles avec les règles de la procédure
+CHAPITRE 4a
+Traitement des données de police
+Art. 38a
 
+Principes
+
+La Police cantonale est habilitée à traiter les données personnelles
+nécessaires à l’accomplissement des tâches qui lui incombent en vertu de la
+présente loi (données de police).
+2 Le traitement des données de police est régi par la loi sur la protection des
+données ainsi que par les dispositions de la présente loi.
+3 A moins qu’elles ne soient incompatibles avec les règles de la procédure
 pénale, les dispositions de la loi sur la protection des données et celles de la
 présente loi s’appliquent également lorsque le traitement est effectué pour
 les besoins d’une enquête ou d’une instruction pénales en cours.
+1
+
 Art. 38b
 
 Collecte de données
@@ -745,19 +796,30 @@ observant une personne ou en la prenant en filature.
 2 Toutefois, des mesures portant atteinte à la sphère privée des personnes ne
 peuvent être prises que dans les cas prévus par la loi.
 Art. 38c b) Données sensibles
+1
 La Police cantonale ne peut recueillir des données sensibles que dans la
 mesure où les besoins d’une enquête en cours l’exigent.
-Art. 38d
+2 Les articles 33a à 33c de la présente loi sont réservés.
 
-Conservation des données
-
+Art. 38d Conservation des données
 1 La Police cantonale peut, aux conditions posées par la loi sur la protection
-
 des données, conserver les données qu’elle a recueillies dans
 l’accomplissement de ses tâches, en vue de les réutiliser à des fins de
 police.
+1bis
+La Police cantonale détruit les données enregistrées dans le cadre des
+démarches entreprises au sens des articles 33a à 33c dès qu’il est établi
+qu’elles ne seront pas utilisées pour la poursuite d’une infraction, mais au
+plus tard trois mois après la fin de l’enregistrement si aucune enquête n’a
+été ouverte.
 2 La Direction règle par des directives la durée de conservation des diverses
 catégories de données de police.
+16
+
+Police cantonale – L
+
+551.1
+
 Art. 38e
 
 Fichiers de police
@@ -776,13 +838,6 @@ criminelle
 d’un règlement de traitement, soumis à l’approbation de la Direction.
 2 Le règlement définit en particulier, outre les éléments nécessaires à la
 déclaration des fichiers :
-
-15
-
-Police cantonale – L
-
-551.1
-
 a) les fichiers et sous-fichiers utilisés, leur structure et les connexions
 entre eux;
 b) les catégories de données qui peuvent être enregistrées dans chacun des
@@ -809,6 +864,12 @@ données lorsque dans un cas d’espèce :
 a) un organe de police en a besoin pour l’accomplissement de sa tâche;
 b) un autre organe public en a exceptionnellement besoin à des fins de
 police;
+17
+
+Police cantonale – L
+
+551.1
+
 c) la communication est nécessaire pour éviter un danger grave et
 imminent;
 d) la personne concernée a consenti à la communication, ou les
@@ -825,15 +886,10 @@ Légitimation
 
 d’office s’ils sont en tenue civile et sur demande s’ils sont en uniforme.
 
-16
-
-Police cantonale – L
-
-551.1
-
 3 La personne qui a fait l’objet d’une intervention peut demander à l’agent
 
-qu’il lui indique son nom.
+qu’il s’identifie. Celui-ci le fait en donnant son nom ou son numéro de
+matricule.
 Art. 40
 
 Informations de police
@@ -844,18 +900,16 @@ Art. 41
 
 b) Prise de vues lors de réunions publiques
 
-1 La police peut photographier ou filmer les participants à une réunion
-
+La police peut photographier ou filmer les participants à une réunion
 publique s’il existe un risque concret que des crimes ou des délits soient
 commis lors de cette réunion ou en relation avec celle-ci.
 2 Elle détruit les images ainsi enregistrées dès qu’il est établi qu’elles ne
 seront pas utilisées pour la poursuite d’infractions commises à l’occasion
 de la réunion, mais au plus tard, si aucune enquête n’a été ouverte, trois
 mois après la réunion.
-Art. 41a
+1
 
-Information du public
-
+Art. 41a Information du public
 L’information du public et le droit d’accès aux documents sont régis par la
 législation y relative, dans la mesure où ils ne le sont pas par les règles de
 la procédure pénale.
@@ -867,6 +921,13 @@ Frais
 2 Donnent cependant lieu à la perception d’un émolument, selon un tarif
 
 arrêté par le Conseil d’Etat :
+
+18
+
+Police cantonale – L
+
+551.1
+
 a) les services fournis principalement dans l’intérêt des particuliers ;
 b) certains frais liés à des opérations de police judiciaire ;
 c) tout ou partie des frais liés au service d’ordre et de protection à
@@ -875,24 +936,13 @@ par les personnes qui ont participé à des actes de violence et par les
 organisateurs de la manifestation s’ils ont gravement contrevenu à leurs
 obligations dans le domaine de la sécurité.
 Art. 43
-
 Assistance prêtée par des tiers
-
 1 L’Etat indemnise le tiers qui subit un dommage en prêtant assistance,
-
 spontanément ou sur demande, à un agent de la Police cantonale agissant
 dans l’exercice de ses fonctions. La procédure est réglée par la loi sur la
 responsabilité civile des collectivités publiques et de leurs agents,
 applicable par analogie.
-
-17
-
-Police cantonale – L
-
-551.1
-
 2 La Direction peut allouer une récompense au tiers qui a contribué de
-
 manière déterminante à prévenir une grave infraction ou à en découvrir
 l’auteur.
 CHAPITRE 6
@@ -909,6 +959,7 @@ c) la loi du 28 septembre 1988 concernant la suppression de la justice
 militaire cantonale (abrogation de la législation y relative et régime
 transitoire).
 2 Sont en outre abrogés :
+
 a) le règlement administratif et de service du 29 novembre 1852 pour le
 corps de la gendarmerie ;
 b) l’arrêté du 1er décembre 1894 concernant les attributions de la
@@ -918,12 +969,19 @@ ville de Fribourg ;
 d) le règlement de service provisoire du 15 octobre 1920 du corps d’agents
 de la sûreté ;
 e) l’arrêté du 22 septembre 1945 sur le Service d’identification judiciaire ;
+19
+
+Police cantonale – L
+
+551.1
+
 f) l’arrêté du 17 novembre 1981 instituant un commandement de la Police
 cantonale.
 Art. 45
 
 Modifications
 a) Loi sur les préfets
+
 La loi du 20 octobre 1975 sur les préfets est modifiée comme suit :
 ...
 Art. 46
@@ -932,13 +990,6 @@ b) Loi d’application du code pénal
 
 La loi du 9 mai 1974 d’application du code pénal est modifiée comme suit :
 ...
-
-18
-
-Police cantonale – L
-
-551.1
-
 Art. 47
 
 c) Loi d’application de la législation fédérale sur la circulation
@@ -946,10 +997,9 @@ routière
 La loi du 12 novembre 1981 d’application de la législation fédérale sur la
 circulation routière est modifiée comme suit :
 ...
+
 Art. 48
-
 d) Loi organique concernant les Etablissements de Bellechasse
-
 La loi organique du 10 février 1933 concernant les Etablissements de
 Bellechasse est modifiée comme suit :
 ...
@@ -978,8 +1028,16 @@ maladie
 1 Les agents de la police qui étaient en fonction le 31 décembre 1993
 continuent de bénéficier de prestations de l’Etat en cas de maladie, selon
 les nouvelles modalités fixées par le Conseil d’Etat.
-2 Il en est de même pour les aspirants de police dont le contrat
+20
+
+Police cantonale – L
+
+551.1
+
+Il en est de même pour les aspirants de police dont le contrat
 d’engagement a été établi avant cette date.
+2
+
 Art. 52
 
 Entrée en vigueur
@@ -988,10 +1046,4 @@ Entrée en vigueur
 2 Il fixe la date de son entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er janvier 1992 (ACE 26.3.1991).
 
-19
-
-Police cantonale – L
-
-551.1
-
-20
+21
