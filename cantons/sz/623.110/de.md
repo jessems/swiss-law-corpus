@@ -1,31 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "623.110"
-title: "Verordnung über die Mittelschulen"
+title: "Mittelschulgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/84913/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Mittelschulen[^1]
+# Mittelschulgesetz[^1]
 
 (Vom 20. Mai 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972[^2] und § 40 Buchstabe e der Kantonsverfassung vom 23. Oktober 1898,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt das Mittelschulwesen. Als Mittelschulen gelten allgemeinbildende Vollzeitschulen der Sekundarstufe II.
+<sup>1</sup> Dieses Gesetz regelt das Mittelschulwesen. Als Mittelschulen gelten allgemeinbildende Vollzeitschulen der Sekundarstufe II.
 
-<sup>2</sup> Diese Verordnung gilt für die kantonalen Mittelschulen vollumfänglich.
+<sup>2</sup> Dieses Gesetz gilt für die kantonalen Mittelschulen vollumfänglich.
 
 <sup>3</sup> Für die privaten Mittelschulen gelten die Bestimmungen der Abschnitte I., III. und IX. sowie die weiteren Bestimmungen, in denen sie ausdrücklich erwähnt sind.
 
@@ -115,7 +115,7 @@ Eine kantonale Mittelschule ist eine geleitete, pädagogische und betriebliche O
 
 <sup>2</sup> Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
 
-<sup>3</sup> Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von dieser Verordnung und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
+<sup>3</sup> Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von diesem Gesetz und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
 
 <sup>4</sup> Schulversuche werden befristet, fachlich begleitet und ausgewertet.
 
@@ -189,7 +189,7 @@ Lehrpersonen verfügen über die für die Ausübung ihres Berufes notwendigen fa
 
 ###### § 24 Anstellung
 
-Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen wird in der Personal- und Besoldungsverordnung und den entsprechenden Ausführungserlassen geregelt.
+Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen wird im Personalgesetz[^8] und den entsprechenden Ausführungserlassen geregelt.
 
 # VII. Organe
 
@@ -205,7 +205,7 @@ Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen wird
 
 <sup>1</sup> Der Erziehungsrat führt die pädagogische Aufsicht über das Mittelschulwesen.
 
-<sup>2</sup> Er erlässt die ihm in dieser Verordnung und in den Vollzugsvorschriften des Regierungsrates übertragenen Weisungen und Verfügungen.
+<sup>2</sup> Er erlässt die ihm in diesem Gesetz und in den Vollzugsvorschriften des Regierungsrates übertragenen Weisungen und Verfügungen.
 
 <sup>3</sup> Er wählt die Prüfungskommissionen.
 
@@ -257,9 +257,9 @@ Das vom Regierungsrat bezeichnete Departement leitet das Mittelschulwesen. Es ni
 
 # VIII. Finanzen
 
-###### § 31 Kostentragung
+###### § 31[^9] Kostentragung
 
-Die Betriebskosten der kantonalen Mittelschulen trägt der Kanton gemäss § 3 des Mittelschulgesetzes, soweit nicht andere Kostenträger Beiträge entrichten.
+Die Betriebskosten der kantonalen Mittelschulen trägt der Kanton gemäss § 3 des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972[^10], so weit nicht andere Kostenträger Beiträge entrichten.
 
 ###### § 32 Schulgelder
 
@@ -295,7 +295,7 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 
 <sup>2</sup> Der Leistungsauftrag orientiert sich am Leistungsauftrag der kantonalen Mittelschulen. Zusätzlich sind darin die Bedingungen für die Ausrichtung von Kantonsbeiträgen zu regeln.
 
-###### § 37 Bestehende private Mittelschulen
+###### § 37[^11] Bestehende private Mittelschulen
 
 <sup>1</sup> Die folgenden privaten Mittelschulen gelten als bestehend und anerkannt:
 
@@ -303,7 +303,7 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 - b) Gymnasium Immensee;
 - c) Theresianum Ingenbohl.
 
-<sup>2</sup> Mit diesen Schulen werden Leistungsaufträge abgeschlossen, die die bisherigen Angebote der einzelnen Schulen berücksichtigen. Sie erhalten kantonale Beiträge im Rahmen der Verordnung.
+<sup>2</sup> Mit diesen Schulen werden Leistungsaufträge abgeschlossen, die die bisherigen Angebote der einzelnen Schulen berücksichtigen. Sie erhalten kantonale Beiträge im Rahmen dieses Gesetzes.
 
 <sup>3</sup> Die Schulleitungen der bestehenden privaten Mittelschulen nehmen Einsitz in die Konferenz der Rektorinnen und Rektoren.
 
@@ -323,55 +323,63 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 
 ###### § 39 Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^8] bezeichneten Instanzen.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^12] bezeichneten Instanzen.
 
 <sup>2</sup> Entscheide der anerkannten privaten Mittelschulen unterliegen der Beschwerde an den Regierungsrat, soweit öffentliches Recht angewendet wird.
 
-<sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz.
 
-###### § 40 Übergangsbestimmungen – a) Amtsdauer
+###### § 40[^13] Übergangsbestimmungen – a) Amtsdauer
 
-Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte endet mit Inkrafttreten der Verordnung.
+Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte endet mit Inkrafttreten dieses Erlasses.
 
 ###### § 41 b) Handelsmittelschule
 
-<sup>1</sup> Gestützt auf das Berufsbildungsgesetz[^9] und die Verordnung über die Berufsbildung[^10] gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als Mittelschul-, sondern als Berufsbildungsangebot.
+<sup>1</sup> Gestützt auf das Berufsbildungsgesetz[^14] und die Verordnung über die Berufsbildung[^15] gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als Mittelschul-, sondern als Berufsbildungsangebot.
 
 <sup>2</sup> Schülerinnen und Schüler, welche die Handelsmittelschule nach der bisherigen Regelung als Mittelschulangebot besuchen und bis zum Schuljahr 2012/13 noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
 
-###### § 42 Aufhebung und Änderung des bisherigen Rechts
+###### § 42[^16] Aufhebung und Änderung des bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
 
-- a) Verordnung über die Mittelschulen vom 9. Mai 1973;[^11]
-- b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;[^12]
-- c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;[^13]
-- d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf dem zweiten Bildungsweg.[^14]
+- a) Verordnung über die Mittelschulen vom 9. Mai 1973;[^17]
+- b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;[^18]
+- c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;[^19]
+- d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf dem zweiten Bildungsweg.[^20]
 
-<sup>2</sup> Die Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^15] wird wie folgt geändert:
+<sup>2</sup> Die Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^21] wird wie folgt geändert:
 
 § 24 Abs. 2 Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten oder an private Organisationen übertragen werden. Unselbständige Anstalten werden einem Departement oder einem Amt unterstellt, selbständige Anstalten zugeordnet.
 
-###### § 43 Referendum, Vollzug, Inkrafttreten
+###### § 43[^22] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^23]
 
-[^1]: GS 22-66.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ao) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 623.100.
-[^3]: SRSZ 100.000.
+[^3]: Abs. 1 und 2 in der Fassung vom 25. September 2013.
 [^4]: Rechtssammlung der EDK 4.3.1.1.
 [^5]: Rechtssammlung der EDK 4.3.1.2.
 [^6]: SRSZ 620.110.1.
 [^7]: SR 210.
-[^8]: SRSZ 234.110.
-[^9]: SR 412.10.
-[^10]: SR 412.101.
-[^11]: GS 16-275.
-[^12]: SRSZ 625.110; GS 15-467.
-[^13]: SRSZ 625.111; GS 15-469.
-[^14]: SRSZ 625.210; GS 18-233.
-[^15]: SRSZ 143.110; GS 17-620.
+[^8]: SRSZ 145.110.
+[^9]: Fassung vom 25. September 2013.
+[^10]: SRSZ 623.100.
+[^11]: Abs. 2 in der Fassung vom 25. September 2013.
+[^12]: SRSZ 234.110.
+[^13]: Fassung vom 25. September 2013.
+[^14]: SR 412.10.
+[^15]: SR 412.101.
+[^16]: Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
+[^17]: GS 16-275.
+[^18]: SRSZ 625.110; GS 15-467.
+[^19]: SRSZ 625.111; GS 15-469.
+[^20]: SRSZ 625.210; GS 18-233.
+[^21]: SRSZ 143.110; GS 17-620.
+[^22]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17. Dezember 2013.
+[^23]: Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
