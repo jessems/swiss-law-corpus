@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/77046/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/77051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. November 2013)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -380,10 +380,11 @@ Zulassung zu einem Rechtspraktikum5)
 Abänderung oder Abbruch eines Rechtspraktikums6)
 1ter
 Verlängerung der Prüfungsfrist7)
-2
-Ablegen von Prüfungen
-a) als Rechtsanwalt1)
-als Notar
+
+100
+100
+100
+
 ________________
 
 1
@@ -408,7 +409,7 @@ ________________
 6
 
 § 19ter eingefügt am 22. September 2013.
-§ 21 litera a Fassung vom 10. Mai 2000.
+§ 21 Buchstabe a Fassung vom 10. Mai 2000.
 § 22bis eingefügt am 4. Dezember 1991; GS 92, 267.
 §§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
 2010.
@@ -416,20 +417,21 @@ ________________
 § 22ter Absatz 1bis eingefügt am 10. März 2010.
 § 22ter Absatz 1ter eingefügt am 10. März 2010.
 
-100
-100
-100
-800
-500
-
 615.11
+Franken
+2
+
+Ablegen von Prüfungen
+a) als Rechtsanwalt1)
+als Notar
 b) als Gerichtsschreiber
 3
 Wiederholung einer Prüfung
 a) einer schriftlichen Prüfung
 b) einer mündlichen Prüfung
 
-Franken
+800
+500
 300
 100
 200
@@ -478,6 +480,8 @@ Verfügungen über medizinische Staatshaftung nach
 
 100-5'000
 
+________________
+
 1
 
 § 22ter Absatz 2 litera a Fassung vom 10. Mai 2000.
@@ -504,8 +508,8 @@ Verfügungen über medizinische Staatshaftung nach
 2010.
 11
 ) § 22octies eingefügt am 29. August 2012.
-12)
-BGS 817.11.
+12
+) BGS 817.11.
 )
 )
 
@@ -1282,13 +1286,12 @@ ________________
 )
 7
 )
+8
+)
+9
+)
 2
 3
-
-8)
-9
-
-)
 
 Amt für Landwirtschaft, Volkswirtschaftsdepartement.
 § 44 Fassung vom 2. April 1996; GS 93, 915.
@@ -1359,18 +1362,16 @@ ________________
 )
 5
 )
+6
+)
+7
+)
+8
+)
+9
+)
 2
 3
-
-6)
-7
-
-)
-)
-)
-
-8
-9
 
 18
 
@@ -1400,24 +1401,24 @@ Kontrollen, Dienstleistungen und Bewilligungen nach Artikel
 
 § 51bis…3)
 § 52.4) Tierschutz
-a) Bewilligungen nach der Tierschutzgesetzgebung
+a) Bewilligungen nach der Tierschutzgesetzgebung5)
 b) Anordnen von Verwaltungsmassnahmen
-c) Kontrollen, Zertifikate, usw.
+c) Kontrollen, Zertifikate, usw. 6)
 
-50-5'000
 100-5'000
-50-2'000
+100-5'000
+100-2'000
 
-§ 52bis.5)
-Hundehaltung nach dem Gesetz über das Halten von Hunden6)
-a) Bewilligungen nach der Tierschutzgesetzgebung7)
+§ 52bis.7)
+Hundehaltung nach dem Gesetz über das Halten von Hunden8)
+a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
 b) Anordnung von Massnahmen (§ 5)
-c) Kontrollen, Zertifikate, usw.8)
+c) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
 d) Mahngebühr pro Mahnung
 
-100-5'000
 100-1'500
-100-2‘000
+100-1'500
+20
 50
 
 § 52ter.9) Tierarzneimittel
@@ -1436,12 +1437,11 @@ ________________
 1
 
 )
-
-2)
-3
-
 )
 )
+4
+)
+5
 )
 6
 )
@@ -1451,21 +1451,20 @@ ________________
 )
 9
 )
-4
-5
-
-10)
 
 § 51 Fassung vom 22. September 2013.
 SR 817.0.
 § 51bis aufgehoben am 22. September 2013.
 § 52 Fassung vom 2. April 1996; GS 93, 916.
-§ 52bis eingefügt am 7. November 2006.
-BGS 614.71.
 § 52 Buchstabe a Fassung vom 22. September 2013.
 § 52 Buchstabe c Fassung vom 22. September 2013.
+§ 52bis eingefügt am 7. November 2006.
+BGS 614.71.
 § 52ter eingefügt am 22. September 2013.
-SR 812.212.27.
+10
+) SR 812.212.27.
+2
+3
 
 19
 
@@ -1673,10 +1672,7 @@ mindestens
 Tätigkeiten nach der eidgenössischen Umweltschutzgesetzgebung
 a) Bewilligung und Erlass einer Verfügung
 b) Herausgabe von Daten ausserhalb der ordentlichen Publikationen
-2
-Beurteilung von Umweltverträglichkeitsprüfungen (inkl.
-Erfolgskontrolle nach der eidgenössischen Verordnung über
-die Umweltverträglichkeitsprüfung.1)
+
 ________________
 
 1
@@ -1716,10 +1712,17 @@ Franken
 
 100-10'000
 50-20'000
-100-50'000
 
 615.11
 Franken
+2
+
+Beurteilung von Umweltverträglichkeitsprüfungen (inkl.
+Erfolgskontrolle nach der eidgenössischen Verordnung über
+die Umweltverträglichkeitsprüfung.1)
+
+100-50'000
+
 3
 
 Tätigkeiten nach der eidgenössischen Verordnung über den
@@ -1768,6 +1771,8 @@ b) Kontrolle und Erlass einer Verfügung
 
 100-2'000
 100-10'000
+
+________________
 
 1
 
@@ -2597,25 +2602,40 @@ BGS 511.11.
 
 615.11
 Franken
-§ 103 ter.1)
+§ 103ter.1)
 Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die
 Gerichtsorganisation vom 13. März 19772))
 
 20-100
 
-12. Departement des Innern / Gesundheitsamt3)
+§ 103quater.3)
+Verfügungen über Rayonverbote, Meldeauflagen und Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt
+anlässlich von Sportveranstaltungen vom 15.11.20074))
+
+100-500
+
+12. Departement des Innern / Gesundheitsamt5)
 Franken
-§ 104.4)
+§ 104.6)
 Bewilligung zur Berufsausübung
 a) Medizinalpersonen (§ 22 GHG)
 b) Psychotherapeuten und Psychotherapeutinnen, Heilpraktiker und Heilpraktikerinnen (§§ 26 & 27 GHG)
 c) Andere Berufe der Gesundheitspflege (§ 28 GHG, §§ 27-66
 VVGHG)
 d) Assistenten und Assistentinnen, Stellvertreter und Stellvertreterinnen (§ 16 GHG)
-§ 105.5)
+
+500
+500
+300
+200
+
+§ 105.7)
 1. Betriebsbewilligungen
 a) Öffentliche Apotheken und Drogerien (§§ 16 und 23
 EGHMG)
+
+100-1'000
+
 b) Private Apotheken (§ 19 EGHMG)
 - neue Bewilligungen
 - bisherige Bewilligungsinhaber/innen
@@ -2624,8 +2644,14 @@ d) Versandhandel (§ 24 EGHMG)
 e) Übrige Abgabestellen (§§ 13 und 15 EGHMG)
 f) Lagerung von Blut und Blutprodukten (§ 26 EGHMG)
 g) Private Spitäler (§ 48 GHG)
-h) Private Laboratorien, medizinische Institute und Ausbildungsstätten für Gesundheitsberufe (§ 57 GHG)
-i) Andere Einrichtungen des Gesundheitspflege (Geburtshäuser, Krankentransportdienste, ErgotherapieInstitutionen etc.; § 57 GHG)
+
+100-500
+50
+100-2'000
+100-2'000
+100-500
+100-1'000
+2'000-10'000
 
 ________________
 
@@ -2635,38 +2661,34 @@ ________________
 )
 3
 )
-4
-)
-5
-)
 2
+
+)
+
+4
+5
+
+)
+)
+)
+
+6
+7
 
 34
 
 § 103ter eingefügt am 10. März 2010.
 BGS 125.12.
+§ 103quater eingefügt am 27. August 2013.
+BGS 511.514.
 Ziffer 12 Fassung vom 8. September 1999.
 § 104 Fassung vom 8. September 1999.
 § 105 Fassung vom 17. März 2004.
 
-500
-500
-300
-200
-
-100-1'000
-100-500
-50
-100-2'000
-100-2'000
-100-500
-100-1'000
-2'000-10'000
-500-5'000
-500-5'000
-
 615.11
 Franken
+h) Private Laboratorien, medizinische Institute und Ausbildungsstätten für Gesundheitsberufe (§ 57 GHG)
+i) Andere Einrichtungen des Gesundheitspflege (Geburtshäuser, Krankentransportdienste, ErgotherapieInstitutionen etc.; § 57 GHG)
 2. Andere Bewilligungen
 a) Herstellung von Arzneimitteln (§ 25 EGHMG)
 b) Zulassung von Leistungserbringern zur Tätigkeit zu
@@ -2687,6 +2709,8 @@ Lebensmittelkontrolle
 4
 Prüfung für Lebensmittelkontrolleure und Lebensmittelkontrolleurinnen
 
+500-5'000
+500-5'000
 400-2'000
 100-1'000
 
@@ -2714,11 +2738,6 @@ Abschlussprüfung in der beruflichen Grundbildung einschliesslich der Berufsmatu
 
 200
 
-§ 108.
-Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 19698)
-
-50-800
-
 ________________
 
 1
@@ -2737,8 +2756,6 @@ ________________
 )
 7
 )
-8
-)
 5
 6
 
@@ -2750,15 +2767,20 @@ Nicht abgedruckt. Kann beim Kantonalen Laboratorium eingesehen werden
 § 106ter eingefügt am 22. September 2013.
 Neue Departementsbezeichnung ab 1. August 2000.
 § 107 Fassung vom 3. September 2008 GBB.
-BGS 413.111.
 
 35
 
 615.11
 Franken
+
+§ 108.
+Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 19691)
+
+50-800
+
 § 109.
 Genehmigung des Organisationsstatuts von Zweckverbänden
-nach dem Volksschulgesetz vom 14. September 19691)
+nach dem Volksschulgesetz vom 14. September 19692)
 
 100-1'000
 
@@ -2770,24 +2792,23 @@ b) ohne gewinnstrebenden Charakter
 300-1'000
 100-500
 
-§ 110bis.2)
+§ 110bis.3)
 Wiedererteilung der Unterrichtsberechtigung
 
 200-1'000
 
-14. …3)
-§§ 111-119. …4)
-§§ 120–134. ...5)
-15. Amtschreibereien6)
+14. …4)
+§§ 111-119. …5)
+§§ 120–134. ...6)
+15. Amtschreibereien7)
 Franken
-a) Personenrecht
-§ 135.7)
+§ 135.8)
 Errichtung oder Änderung einer Stiftungsurkunde
 
 300-3'000
 
 b) Familienrecht
-§ 136.8)
+§ 136.9)
 1
 Güterausscheidung in einer besonderen Urkunde
 2
@@ -2819,11 +2840,14 @@ ________________
 )
 8
 )
+9
+)
 2
 3
 
 36
 
+BGS 413.111.
 § 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
 § 110bis eingefügt am 27. Juni 2006.
 Titel 14. aufgehoben am 25. Januar 2012.
@@ -3855,6 +3879,7 @@ GS 87, 36.
 - 25. Januar 2012 am 1. Januar 2013;
 - 29. August 2012 am 1. Januar 2013;
 - 12. Dezember 2012 am 1. August 2013; § 31 am 1. November 2013;
-- 22. September 2013 am 1. November 2013.
+- 22. September 2013 am 1. November 2013;
+- 27. August 2013 am 1. Januar 2014.
 
 52
