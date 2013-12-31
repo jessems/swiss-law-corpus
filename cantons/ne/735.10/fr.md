@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53574/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/53575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 août 2013
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -311,8 +311,8 @@ entièrement à la charge des communes et des intéressés.
 En cas de négligence dans l'entretien ou dans la police desdits chemins, le
 département pourvoira aux travaux nécessaires, à la charge des communes et
 des intéressés.
-Art. 35a19) 1Les 3% du produit de la taxe des véhicules automobiles, des
-remorques et des bateaux sont versés dans un fonds spécial dénommé "fonds
+Art. 35a19) 1Une part du produit de la taxe des véhicules automobiles, des
+remorques et des bateaux est versée dans un fonds spécial dénommé "fonds
 des routes communales", géré par l'Etat.
 2
 
@@ -340,9 +340,7 @@ a) le renouvellement des revêtements des routes et chemins communaux ou
 privés faisant partie d'un parcours de cyclotourisme aménagé par l'Etat,
 ainsi que pour les frais de déneigement des routes touristiques très
 fréquentées et ouvertes au trafic tout l'hiver;
-b) l'aménagement de places de parc à buts touristiques ou sportifs, hors
-localités, ainsi que de places d'arrêts pour les transports publics en bordure
-des routes cantonales et communales.
+
 18)
 
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
@@ -350,7 +348,10 @@ mai 2005
 19)
 er
 Teneur selon L du 2 décembre 2008 (FO 2008 N° 56), modification temporaire du 1 janvier
-2009 au 31 décembre 2011 et L du 2 décembre 2009 (FO 2009 N° 49)
+er
+2009 au 31 décembre 2011, L du 2 décembre 2009 (FO 2009 N° 49) et L du 1 octobre
+er
+2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
 20)
 Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 21)
@@ -361,6 +362,9 @@ Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 6
 
 735.10
+b) l'aménagement de places de parc à buts touristiques ou sportifs, hors
+localités, ainsi que de places d'arrêts pour les transports publics en bordure
+des routes cantonales et communales.
 Art. 35e23) 1Les travaux à l'intérieur des localités concernant les passages,
 places, terrains communaux, les routes collectrices et de desserte ne peuvent
 pas bénéficier de subventions.
