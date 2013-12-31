@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.113"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/83850/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16979"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,[^2]
 
-gestützt auf §§ 6 und 13 der Verordnung über die Mittelschulen vom 20. Mai 2009[^2] und auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995 (MAR),
+gestützt auf §§ 6 und 13 des Mittelschulgesetzes vom 20. Mai 2009[^2] und auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsschulen vom 16. Januar/15. Februar 1995 (MAR),
 
 beschliesst:
 
@@ -160,7 +160,7 @@ Zuständig für den Vollzug der eidgenössischen und kantonalen Vorschriften üb
 
 <sup>8</sup> Die Maturitätskommission ist befugt, einen angemeldeten Schüler aus schwer wiegenden Gründen von den Prüfungen auszuschliessen oder wegzuweisen. Einer hingegen an den Regierungsrat gerichteten Beschwerde wird die aufschiebende Wirkung versagt.
 
-<sup>9</sup> Die Mitglieder beziehen die in der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionen festgesetzten Vergütungen.
+<sup>9</sup> Die Mitglieder beziehen die im Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder festgesetzten Vergütungen.
 
 <sup>10</sup> Der Rektor und die Fachlehrpersonen, welche Maturitätsnoten erteilen, sowie die anwesenden Vertreter der Maturitätskommission bilden die Zensurkonferenz, an welcher allfällige Differenzen beglichen und die endgültigen Maturitätsnoten festgesetzt werden. Es wird ein Beschluss-Protokoll geführt.
 
@@ -237,7 +237,7 @@ Zur Maturitätsprüfung wird zugelassen:
 
 <sup>3</sup> Die schriftliche Prüfung in den musischen Schwerpunkt- und Ergänzungsfächern (Musik, Bildnerisches Gestalten) sowie im Ergänzungsfach Sport kann praktische Teilbereiche enthalten.
 
-Prüfungsfächer Zusätzliche
+Zusätzliche Prüfungsfächer
 
 <sup>4</sup> Der Kandidat kann in begründeten Fällen beantragen, sich zusätzlich zu den in Abs. 1 aufgeführten Fächern in einem Fach nach freier Wahl zur schriftlichen Prüfung zu melden, wenn das betreffende Fach an der Maturitätsschule geführt wurde. Es wird im Maturitätsausweis ausdrücklich als zusätzliches Prüfungsfach bezeichnet.
 
@@ -439,15 +439,17 @@ Der Maturitätsausweis muss enthalten:
 
 ### h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten der Maturitätskommission sowie des Rektors der Schule.
 
-###### § 35 Beschwerdeverfahren
+###### § 35[^25] Beschwerdeverfahren
 
-Streitigkeiten, die sich aus der Anwendung dieser Verordnung ergeben, werden vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege beurteilt.
+Streitigkeiten, dies sich aus der Anwendung dieses Reglements ergeben, werden vom Regierungsrat nach den Vorschriften des Verwaltungsrechtspflegegesetzes beurteilt.
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 36[^25] Übergangsbestimmungen
+###### § 36[^26] Übergangsbestimmungen
 
-<sup>1</sup> Dieses Reglement findet auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gilt weiterhin das Reglement über die Maturitätsprüfungen in der Fassung vor der Änderung vom 14. Februar 2008.
+# [^1] Dieses Reglement findet auf Schüler der Maturitätsschulen, die den Ausbil-
+
+dungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gilt weiterhin das Reglement über die Maturitätsprüfungen in der Fassung vor der Änderung vom 14. Februar 2008.
 
 <sup>2</sup> Vorbehalten bleibt eine Wiederholung der Maturitätsprüfung wegen Nichtbestehens des ersten Versuchs (gemäss § 33). Eine solche Wiederholung erfolgt nach bisherigem Recht, wobei die Vorbereitung innerhalb des Unterrichts gemäss dem neuen Recht zu erfolgen hat. Es sind Absprachen zwischen Schulleitung und Kandidat sowie entsprechende Flexibilität notwendig.
 
@@ -455,22 +457,22 @@ Streitigkeiten, die sich aus der Anwendung dieser Verordnung ergeben, werden vom
 
 ###### § 37 Aufhebung des bisherigen Rechts
 
-Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^26] und die seitherigen Abänderungen werden, unter Berücksichtigung von § 36, spätestens auf Ende des Schuljahres 2001/02 aufgehoben.
+Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^27] und die seitherigen Abänderungen werden, unter Berücksichtigung von § 36, spätestens auf Ende des Schuljahres 2001/02 aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 1999 in Kraft und findet erstmals Anwendung auf die Maturitätsprüfungen am Ende des Schuljahres 2001/02.[^27]
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1999 in Kraft und findet erstmals Anwendung auf die Maturitätsprüfungen am Ende des Schuljahres 2001/02.[^28]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b) und vom 6. Juli 2011 (GS 23-9).
+[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b), vom 6. Juli 2011 (GS 23-9) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 [^2]: Ingress in der Fassung vom 11. September 2009.
 [^3]: Abs. 1 in der Fassung vom 11. September 2009.
 [^4]: Abs. 1, 2, 4 und 6 (neu) in der Fassung vom 14. Februar 2008 und Abs. 5 in der Fassung vom 6. Juli 2011.
 [^5]: Abs. 1 und 3 in der Fassung vom 14. Februar 2008.
 [^6]: Abs. 1 und 2 in der Fassung vom 11. September 2009.
 [^7]: Fassung vom 11. September 2009.
-[^8]: Abs. 1, 11 und 12 in der Fassung vom 14. Februar 2008; Abs. 6 Bst. c aufgehoben am 11. September 2009, bisheriger Bst. d wird zu Bst. c; Abs. 8 aufgehoben am 6. Juli 2011, bisherige Abs. 9 bis 12 werden zu Abs. 8 bis 11.
+[^8]: Abs. 1, 11 und 12 in der Fassung vom 14. Februar 2008; Abs. 6 Bst. c aufgehoben am 11. September 2009, bisheriger Bst. d wird zu Bst. c; Abs. 8 aufgehoben am 6. Juli 2011, bisherige Abs. 9 bis 12 werden zu Abs. 8 bis 11; Abs. 9 in der Fassung vom 12. Dezember 2013.
 [^9]: Fassung vom 14. Februar 2008.
 [^10]: Bst. a und b aufgehoben am 11. September 2009; bisherige Bst. c und d werden zu Bst. a und b.
 [^11]: Abs. 1 und 2 in der Fassung vom 11. September 2009.
@@ -487,6 +489,7 @@ Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^26] und die
 [^22]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008.
 [^23]: Abs. 1 bis 3 in der Fassung vom 14. Februar 2008.
 [^24]: Bst, e, f und h in der Fassung vom 14. Februar 2008.
-[^25]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008; Abs. 3 neu eingefügt am 11. September 2009.
-[^26]: GS 17-751.
-[^27]: Änderungen vom 25. Mai 2000 sind am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 6. Juli 2011 am 1. Oktober 2011 (Abl 2011 1587) in Kraft getreten.
+[^25]: Fassung vom 12. Dezember 2013.
+[^26]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008; Abs. 3 neu eingefügt am 11. September 2009.
+[^27]: GS 17-751.
+[^28]: Änderungen vom 25. Mai 2000 am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 6. Juli 2011 am 1. Oktober 2011 (Abl 2011 1587) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
