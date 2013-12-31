@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130869/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/130872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -220,181 +220,185 @@ Gemeinden der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
 14. Büren an der Aare
 
-72. Plagne
+72. … [Aufgehoben am 6. 11. 2013]
 
 15. ... [Aufgehoben am 22. 12. 2010]
 
-73. Pontenet
+72a. Plateau de Diesse [Eingefügt am 6. 11. 2013]
 
 16. Champoz
 
-74. Port
+73. Pontenet
 
 17. Châtelat
 
-75. Prêles
+74. Port
 
 18. Corcelles (BE)
 
-76. Radelfingen
+75. … [Aufgehoben am 6. 11. 2013]
 
 19. Corgémont
 
-77. Rapperswil (BE)
+76. Radelfingen
 
 20. Cormoret
 
-78. Rebévelier
+77. Rapperswil (BE)
 
 21. Cortébert
 
-79. Reconvilier
+78. Rebévelier
 
 22. Court
 
-80. Renan (BE)
+79. Reconvilier
 
 23. Courtelary
 
-81. Roches (BE)
+80. Renan (BE)
 
 24. Crémines
 
-82. Romont (BE)
+81. Roches (BE)
 
 25. Diessbach bei Büren
 
+82. Romont (BE)
+
+26. … [Aufgehoben am 6. 11. 2013]
+
 83. ... [Aufgehoben am 7. 11. 2012]
-
-26. Diesse
-
-84. Rüti bei Büren
 
 27. Dotzigen
 
-85. Safnern
+84. Rüti bei Büren
 
 28. Epsach
 
-86. Saicourt
+85. Safnern
 
 29. Erlach
 
-87. Saules (BE)
+86. Saicourt
 
 30. Eschert
 
-88. Schelten
+86a. Sauge [Eingefügt am 6. 11. 2013]
 
 31. Evilard (Leubringen)
 
-89. Scheuren
+87. Saules (BE)
 
 32. Finsterhennen
 
-90. Schüpfen
+88. Schelten
 
 33. Gals
 
-91. Schwadernau
+89. Scheuren
 
 34. Gampelen
 
-92. Seedorf (BE)
+90. Schüpfen
 
 35. Grandval
 
-93. Seehof
+91. Schwadernau
 
 36. Grossaffoltern
 
-94. Siselen
+92. Seedorf (BE)
 
 37. Hagneck
 
-95. Sonceboz-Sombeval
+93. Seehof
 
 38. Hermrigen
 
-96. Sonvilier
+94. Siselen
 
 39. Ins
 
-97. Sornetan
+95. Sonceboz-Sombeval
 
 40. Ipsach
 
-98. Sorvilier
+96. Sonvilier
 
 41. Jens
 
-99. Souboz
+97. Sornetan
 
 42. Kallnach
 
-100. St-Imier
+98. Sorvilier
 
 43. Kappelen
 
-101. Studen (BE)
+99. Souboz
 
 44. La Ferrière
 
-102. Sutz-Lattrigen
+100. St-Imier
 
 45. La Heutte
 
-103. Täuffelen
+101. Studen (BE)
 
 46. La Neuveville
 
-104. Tavannes
+102. Sutz-Lattrigen
 
-47. Lamboing
+47. … [Aufgehoben am 6. 11. 2013]
 
-105. Tramelan
+103. Täuffelen
 
 48. Lengnau (BE)
 
-106. Treiten
+104. Tavannes
 
 49. Leuzigen
 
-107. Tschugg
+105. Tramelan
 
 50. Ligerz
 
-108. ... [Aufgehoben am 11. 11. 2009]
+106. Treiten
 
 51. Loveresse
 
-109. Twann-Tüscherz [Fassung vom 11. 11. 2009]
+107. Tschugg
 
 52. Lüscherz
 
-110. Vauffelin
+108. ... [Aufgehoben am 11. 11. 2009]
 
 53. Lyss
 
-111. Villeret
+109. Twann-Tüscherz [Fassung vom 11. 11. 2009]
 
 54. Malleray
 
-112. Vinelz
+110. … [Aufgehoben am 6. 11. 2013]
 
 55. Meienried
 
-113. Walperswil
+111. Villeret
 
 56. Meinisberg
 
-114. Wengi
+112. Vinelz
 
 57. Merzligen
 
-115. Worben
+113. Walperswil
 
 58. Monible
+
+114. Wengi
+115. Worben
+
 2. Regionalkonferenz Oberaargau
 Perimeter
 Die Regionalkonferenz Oberaargau umfasst das Gebiet des Verwaltungskreises Oberaargau (als Teil der
@@ -509,8 +513,8 @@ Gemeinden der Regionalkonferenz Oberaargau
 Perimeter
 Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der
 Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
-Gemeinden der Regionalkonferenz Emmental
 
+Gemeinden der Regionalkonferenz Emmental
 1. Aefligen
 
 22. Mötschwil
@@ -630,7 +634,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 8. ... [Aufgehoben am 14. 12. 2011]
 
-59. Mülchi
+59. … [Aufgehoben am 6. 11. 2013]
 
 9. Bern
 
@@ -640,9 +644,9 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 61. Münchenwiler
 
-11. Bleiken bei Oberdiessbach
+11. … [Aufgehoben am 6. 11. 2013]
 
-62. Münchringen
+62. … [Aufgehoben am 13. 11. 2013]
 
 12. Bolligen
 
@@ -660,7 +664,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 66. Niederhünigen
 
-16. Büren zum Hof
+16. … [Aufgehoben am 6. 11. 2013]
 
 67. Niedermuhlern
 
@@ -676,7 +680,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 70. Oberdiessbach
 
-20. Etzelkofen
+20. … [Aufgehoben am 6. 11. 2013]
 
 71. Oberhünigen
 
@@ -708,7 +712,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 78. Rümligen
 
-28. Grafenried
+28. … [Aufgehoben am 6. 11. 2013]
 
 79. Rüschegg
 
@@ -718,11 +722,11 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 30. Guggisberg
 
-81. Schalunen
+81. … [Aufgehoben am 6. 11. 2013]
 
 31. Gurbrü
 
-82. Scheunen
+82. … [Aufgehoben am 13. 11. 2013]
 
 32. Häutligen
 
@@ -790,9 +794,9 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 48. Laupen
 
-98. Zauggenried
+98. … [Aufgehoben am 6. 11. 2013]
 
-49. Limpach
+49. … [Aufgehoben am 6. 11. 2013]
 
 99. Zäziwil
 
@@ -813,7 +817,7 @@ nachfolgend aufgeführten Gemeinden.
 Gemeinden der Regionalkonferenz Thun-Oberland West
 1. Adelboden
 
-29. Niederstocken
+29. … [Aufgehoben am 6. 11. 2013]
 
 2. Aeschi bei Spiez
 
@@ -825,7 +829,7 @@ Gemeinden der Regionalkonferenz Thun-Oberland West
 
 4. Blumenstein
 
-32. Oberstocken
+32. … [Aufgehoben am 6. 11. 2013]
 
 5. Boltigen
 
@@ -873,53 +877,56 @@ Gemeinden der Regionalkonferenz Thun-Oberland West
 
 16. Gurzelen
 
-44. Teuffenthal (BE)
+43a. Stocken-Höfen [Eingefügt am 6. 11. 2013]
 
 17. Heiligenschwendi
 
-45. Thierachern
+44. Teuffenthal (BE)
 
 18. Heimberg
 
-46. Thun
+45. Thierachern
 
 19. Hilterfingen
 
+46. Thun
+
+20. … [Aufgehoben am 6. 11. 2013]
+
 47. Uebeschi
-
-20. Höfen
-
-48. Uetendorf
 
 21. Homberg
 
-49. Unterlangenegg
+48. Uetendorf
 
 22. Horrenbach-Buchen
 
-50. Uttigen
+49. Unterlangenegg
 
 23. Kandergrund
 
-51. Wachseldorn
+50. Uttigen
 
 24. Kandersteg
 
+51. Wachseldorn
+
+25. … [Aufgehoben am 6. 11. 2013]
+
 52. Wattenwil
-
-25. Kienersrüti
-
-53. Wimmis
 
 26. Krattigen
 
-54. Zweisimmen
+53. Wimmis
 
 27. Lauenen
 
-55. Zwieselberg
+54. Zweisimmen
 
 28. Lenk
+
+55. Zwieselberg
+
 6. Regionalkonferenz Oberland-Ost
 Perimeter
 Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als
@@ -945,7 +952,7 @@ Gemeinden der Regionalkonferenz Oberland Ost
 
 20. Matten bei Interlaken
 
-6. Gadmen
+6. … [Aufgehoben am 6. 11. 2013]
 
 21. Meiringen
 
@@ -1002,3 +1009,7 @@ BAG 12–8, in Kraft am 1. 1. 2012
 Gemeindeverordnung, BAG 12–94 (II.), in Kraft am 1. 1. 2013
 7.11.2012 V
 BAG 12–104, in Kraft am 1. 1. 2013
+6.11.2013 V
+BAG 13–98, in Kraft am 1. 1. 2014
+13.11.2013 V
+BAG 13–101, in Kraft am 1. 1. 2014
