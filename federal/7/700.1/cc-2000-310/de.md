@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. Januar 2013)
+vom 28. Juni 2000 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -1127,17 +1127,11 @@ Besonders tierfreundliche Haltung (Art. 24d Abs. 1bis RPG)
 
 eine besonders tierfreundliche Haltung festlegt29, müssen die in bestehende Bauten
 und Anlagen eingebauten Einrichtungen für die hobbymässige Tierhaltung diese
-Anforderungen erfüllen.
+Anforderungen erfüllen.30
 2 Wo
 
 das Bundesrecht keine solchen Kriterien festlegt, entscheidet die Bewilligungsbehörde im Einzelfall, welche Mindestvoraussetzungen eine besonders tierfreundliche Haltung gewährleisten.
-Art. 43
 
-Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG) 30
-
-1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
-
-Bauten und Anlagen, können bewilligt werden, wenn:
 22
 23
 24
@@ -1162,10 +1156,10 @@ Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5537).
 Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3641).
-Nach geltendem Recht insbesondere in der V des WBF vom 25. Juni 2008 über
-Ethoprogramme (SR 910.132.4).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
+Nach geltendem Recht insbesondere der Tierwohlbeiträge nach den Artikeln 72–76 der
+Direktzahlungsverordnung vom 23. Okt. 2013 (SR 910.13).
+Fassung gemäss Anhang 9 Ziff. 11 der Direktzahlungsverordnung vom 23. Okt. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 17
 
@@ -1173,6 +1167,13 @@ Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 
 Landes-, Regional- und Ortsplanung
 
+Art. 43
+
+Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG) 31
+
+1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
+
+Bauten und Anlagen, können bewilligt werden, wenn:
 a.
 
 die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
@@ -1185,7 +1186,7 @@ c.
 
 die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
 
-d.–f. …31
+d.–f. …32
 2 Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweite-
 
 rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
@@ -1193,7 +1194,7 @@ rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerec
 
 mens um mehr als 100 m2 erweitert werden, so darf dies nur dann bewilligt werden,
 wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
-Art. 43a32
+Art. 43a33
 
 Gemeinsame Bestimmungen
 
@@ -1229,11 +1230,22 @@ Art. 44
 
 Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
 Grundstück anmerken:
-
 31
 32
+33
 
 18
+
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
+(AS 2012 5537).
+Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+
+Raumplanungsverordnung
+
+700.1
 
 a.
 
@@ -1246,15 +1258,6 @@ auflösende Bedingungen, unter denen eine Bewilligung erteilt worden ist;
 c.
 
 die Verpflichtung zur Wiederherstellung des rechtmässigen Zustands.
-
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-
-Raumplanungsverordnung
-
-700.1
 
 2 Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfü-
 
@@ -1301,10 +1304,6 @@ Art. 48
 Aufgaben und Kompetenzen des Bundesamtes
 
 1 Das Bundesamt nimmt zu raumwirksamen Vorhaben des Bundes Stellung.
-2 Es erarbeitet Grundlagen für die Abstimmung der raumwirksamen Tätigkeiten des
-
-Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der
-Raumplanung in den Kantonen.
 
 19
 
@@ -1312,19 +1311,23 @@ Raumplanung in den Kantonen.
 
 Landes-, Regional- und Ortsplanung
 
+2 Es erarbeitet Grundlagen für die Abstimmung der raumwirksamen Tätigkeiten des
+
+Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der
+Raumplanung in den Kantonen.
 3 Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
 4 Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Be-
 
-stimmungen über die Bundesrechtspflege berechtigt.33
+stimmungen über die Bundesrechtspflege berechtigt.34
 Art. 49
 
 Verfahrenskoordination
 
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199334 über das
+besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199335 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung
 einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 199135 über das bäuerliche Bodenrecht oder der
+Bundesgesetzes vom 4. Oktober 199136 über das bäuerliche Bodenrecht oder der
 Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück
 nicht dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht
 untersteht.
@@ -1332,19 +1335,19 @@ Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 198936 über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 198937 über die Raumplanung wird aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
-…37
+…38
 Art. 52
 
 Übergangsbestimmungen
 
 1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
 
-20. März 199838 hängig sind, werden nach neuem Recht beurteilt.
+20. März 199839 hängig sind, werden nach neuem Recht beurteilt.
 2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
 
 sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
@@ -1355,13 +1358,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
-33
-
 34
+
 35
 36
 37
 38
+39
 
 20
 
