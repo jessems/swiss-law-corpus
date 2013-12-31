@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° luglio 2013)
+del 18 settembre 2003 (Stato 1° gennaio 2014)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -74,7 +74,7 @@ CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 172.220.113.40
 Art. 2
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Competenze
 
@@ -133,7 +133,7 @@ PF ne rendono conto al Consiglio dei PF.
 Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 172.220.113.40
 
@@ -184,7 +184,7 @@ rimunerate svolte per conto di terzi, i professori devono versare un’indennit�
 
 172.220.113.40
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 3: Inizio, modifica e risoluzione del rapporto di lavoro
 Art. 7
@@ -261,7 +261,7 @@ indeterminato (tenure track), a condizione che raggiungano un determinato obiett
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 172.220.113.40
 
@@ -327,7 +327,7 @@ RS 172.220.142.2
 
 172.220.113.40
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 razione la parte della rendita scoperta al momento della risoluzione del rapporto di
 lavoro. La rendita transitoria non è finanziata dal datore di lavoro.11
@@ -413,7 +413,7 @@ Non pubblicato nella RU (vedi FF 2008 5254).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 172.220.113.40
 
@@ -441,19 +441,19 @@ Stipendio
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2013):
+2 Gli stipendi minimi e massimi ammontano (stato 2014):
 
 a.
 
-per i professori ordinari rispettivamente a 208 233 e 273 989 franchi;
+per i professori ordinari rispettivamente a 209 274 e 275 359 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 178 105 e 243 861 franchi;
+per i professori straordinari rispettivamente a 178 996 e 245 080 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 147 942 e 213 699 franchi.17
+per i professori assistenti rispettivamente a 148 682 e 214 767 franchi.17
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -479,8 +479,8 @@ degli stipendi minimi e massimi previsti dall’articolo 16 capoverso 2 lettere 
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF
-il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF
+il 29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
@@ -488,7 +488,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, appro
 
 172.220.113.40
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 3 Il presidente del PF può aumentare in singoli casi lo stipendio:
 
@@ -556,7 +556,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, appro
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 RS 172.220.113.43
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 172.220.113.40
 
@@ -611,7 +611,7 @@ devono essere autorizzate dal capo dell’unità d’insegnamento e di ricerca c
 
 172.220.113.40
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 6: Pagamento dello stipendio e assegni di custodia
 Art. 26
@@ -675,7 +675,7 @@ l’incapacità al guadagno è parziale.
 
 RS 832.20
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 Art. 3024
 
@@ -716,15 +716,15 @@ Prestazioni che integrano l’assegno familiare
 che questo sia inferiore a:
 a.
 
-4409 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4431 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2847 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2861 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 c.
 
-3218 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3234 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
 al guadagno.28
 
@@ -751,8 +751,8 @@ CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 830.1
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF
-il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF
+il 29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
 RS 836.2
 
 11
@@ -760,7 +760,7 @@ RS 836.2
 172.220.113.40
 b.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 gli assegni familiari, gli assegni per i figli, gli assegni di formazione e gli
 assegni di custodia percepiti ’dal collaboratore o da altre persone presso altri
@@ -828,7 +828,7 @@ RS 831.42
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 172.220.113.40
 
@@ -866,7 +866,6 @@ commissione di ricorso dei PF.
 essere interposto ricorso al Tribunale amministrativo federale.44
 3 La procedura è retta dalla legge federale del 20 dicembre 196845 sulla procedura
 amministrativa.
-
 36
 37
 38
@@ -898,7 +897,7 @@ RS 172.021
 172.220.113.40
 Art. 3646
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Violazione degli obblighi derivanti dal diritto del lavoro
 
@@ -958,7 +957,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, appro
 RS 172.220.113
 RU 2004 725
 
-Corpo professorale dei PF
+O sul corpo professorale dei PF
 
 Art. 40
 
@@ -995,4 +994,4 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
 16
 
-Personale federale
+Consiglio federale e Amministrazione federale
