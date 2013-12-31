@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5703/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/5704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. August 2013)
+Vom 19. August 2009 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -27,20 +27,18 @@ Beurteilungsarten
 a) Lernbericht
 1
 Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler jeweils
-am Ende des 1. und 2. Kindergartenjahrs, der 1. Klasse der Primarschule, des 1. und
-2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendliche mit besonderen schulischen Bedürfnissen einen
-Lernbericht aus. *
+am Ende der 1. Klasse der Primarschule, des 1. und 2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendliche mit besonderen schulischen Bedürfnissen einen Lernbericht aus. *
 2
 Der Lernbericht enthält eine in Worte gefasste Gesamtbeurteilung über die Leistungsentwicklung sowie über Stärken und Schwächen in der Sachkompetenz. *
 § 2
 b) Zeugnis
+1
 Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab der
 2. Klasse der Primarschule am Ende jedes Schuljahrs ein Zeugnis aus.
 2
 Das Zeugnis enthält eine Leistungsbeurteilung in Form von ganzen und halben
 Noten. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende
 Leistungen.
-1
 
 1)
 
@@ -54,12 +52,10 @@ AGS 2010 S. 43
 421.352
 § 3
 c) Zwischenbericht
-1
-Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab dem
-1. Kindergartenjahr am Ende jedes ersten Schulhalbjahrs einen Zwischenbericht aus.
-Auf ausdrücklichen Wunsch der Schülerin, des Schülers oder der Eltern oder wenn
-bedeutende Veränderungen in der Sach-, Sozial- oder Selbstkompetenz der Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche
-Lehrperson auch am Ende des Schuljahrs einen solchen Bericht aus. *
+Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab der
+1. Klasse der Primarschule am Ende jedes ersten Schulhalbjahrs einen Zwischenbericht aus. Auf ausdrücklichen Wunsch der Schülerin, des Schülers oder der Eltern
+oder wenn bedeutende Veränderungen in der Sach-, Sozial- oder Selbstkompetenz
+der Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson auch am Ende des Schuljahrs einen solchen Bericht aus. *
 2
 Der Zwischenbericht enthält eine in Worte gefasste Gesamtbeurteilung über die
 Leistungsentwicklung sowie über Stärken und Schwächen in der Selbst- und Sozialkompetenz. Die Sachkompetenz wird bei denjenigen Schülerinnen und Schülern, die
@@ -68,13 +64,20 @@ festgelegt, in welchen Fächern gemäss den Anhängen 2–5 zusätzlich eine Lei
 einen Lernbericht erhalten, erfolgt die Beurteilung der Sachkompetenz in Worten.
 3
 …*
-§ 4
-Form der Beurteilungsdokumente
-Das Departement Bildung, Kultur und Sport macht verbindliche Vorgaben zur
-Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und Zwischenberichte, der Förderplanung und der Festlegung individueller Lernziele.
-
 1
 
+§ 3a * d) Einschätzungsbogen
+1
+Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler im Kindergarten einmal im Jahr einen Einschätzungsbogen aus.
+2
+Der Einschätzungsbogen enthält die Beobachtungsergebnisse in Bezug auf den
+Entwicklungsstand der Schülerin beziehungsweise des Schülers in der Selbst-, Sozial- und Sachkompetenz.
+§ 4
+Form der Beurteilungsdokumente
+1
+Das Departement Bildung, Kultur und Sport macht verbindliche Vorgaben zur
+Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und Zwischenberichte, des Einschätzungsbogens, der Förderplanung und der Festlegung
+individueller Lernziele. *
 § 5
 Beurteilungsdossier; Beurteilungsbelege
 Prüfungen, aussagekräftige Arbeiten sowie mündliche Leistungen von Schülerinnen und Schülern sind zu dokumentieren, mit dem Entstehungsdatum zu versehen
@@ -83,7 +86,13 @@ und in einem Beurteilungsdossier zu sammeln.
 Diese Beurteilungsbelege dienen der Ermittlung der einzelnen Zeugnisnoten beziehungsweise der Begründung eines Laufbahnentscheids, wo dieser nicht unmittelbar
 auf Zeugnisnoten basiert. Die Gewichtung liegt im pflichtgemässen Ermessen der
 Lehrpersonen, wobei auf die Entwicklung während der Beurteilungsperiode besonders Rücksicht genommen werden muss.
+1
+
+2
+
+421.352
 3
+
 Zur Begründung einer Zeugnisnote beziehungsweise einer Leistungsbeurteilung in
 Worten müssen pro Schulhalbjahr und Fach im Beurteilungsdossier mindestens so
 viele Beurteilungsbelege ausgewiesen werden, wie im Lehrplan für das beurteilte
@@ -92,14 +101,8 @@ Beurteilungsbelege erforderlich.
 4
 Schülerinnen und Schüler können Dokumente, die ihren Lernprozess aus ihrer
 Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
-1
-
-2
-
-421.352
 § 6
 Freiwillige Repetition und freiwilliger Übertritt
-1
 Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit
 Bewilligung der Schulpflege ausnahmsweise zulässig bei *
 a)
@@ -111,6 +114,8 @@ Vorliegen weiterer wichtiger Gründe, die während der Beurteilungsperiode
 wegen einschneidender persönlicher Umstände bei der betroffenen Schülerin
 beziehungsweise beim betroffenen Schüler die Entwicklung beeinträchtigt
 und zu einem Leistungseinbruch geführt haben.
+1
+
 § 7
 Überspringen
 1
@@ -132,6 +137,10 @@ Bedarf das Kind im 2. Schulhalbjahr des 2. Kindergartenjahrs einer besonderen
 schulischen Förderung, empfiehlt es die verantwortliche Kindergartenlehrperson für
 eine heilpädagogische Förderung im Rahmen der integrativen Schulung oder für die
 Einschulung in die Kleinklasse. *
+
+3
+
+421.352
 § 9
 Verfahren
 Im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Auf Wunsch der Eltern ist
@@ -140,9 +149,6 @@ dabei auch das Kind anzuhören. *
 Kommt keine Einigung über den Übertritt zustande, entscheidet die Schulpflege. *
 1
 
-3
-
-421.352
 § 10
 Zuweisung bei Eintritt während der obligatorischen Schuljahre
 1
@@ -169,6 +175,10 @@ Ausnahmefällen zulässig.
 Rückversetzungen aus der 1. Klasse in den Kindergarten oder aus der 2. Klasse der
 Primarschule in die Einschulungsklasse sind nicht zulässig.
 
+4
+
+421.352
+
 3.2. 2.–4. Klasse
 § 12
 Promotion
@@ -186,9 +196,6 @@ nicht erfüllt, wird demjenigen schulischen Angebot für Kinder und Jugendliche 
 besonderen Bedürfnissen zugewiesen, das den vorhandenen Fähigkeiten und dem
 Leistungsvermögen entspricht.
 
-4
-
-421.352
 3.3. 5. Klasse
 § 13
 
@@ -217,9 +224,12 @@ erhält.
 3
 Für den Übertritt in die Realschule wird empfohlen, wer aufgrund der Gesamtbeurteilung im Zwischenbericht der 5. Klasse in den Kern- und Erweiterungsfächern
 gemäss Anhang 2 überwiegend genügende Leistungen aufweist.
+
+5
+
+421.352
 § 14
 b) Verfahren
-1
 Spätestens im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen
 der abgebenden und verantwortlichen Lehrperson, den Eltern sowie der Schülerin
 beziehungsweise dem Schüler statt.
@@ -231,14 +241,8 @@ Wer keine Empfehlung für den gewünschten Schultyp erhält, hat die Möglichkei
 sich nach Massgabe einer Prüfung gemäss § 1 Abs. 1 und § 2 Abs. 1 der Verordnung
 über die Übertrittsprüfungen in die Sekundar- und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004 1) für den jeweiligen Schultyp an der
 Oberstufe zu qualifizieren.
+1
 
-1)
-
-SAR 421.355
-
-5
-
-421.352
 4. Realschule
 § 15
 Promotion
@@ -270,11 +274,21 @@ besonders auszeichnet,
 c)
 eine günstige Entwicklungsprognose für den Verbleib in der Sekundarschule
 erhält.
+
+1)
+
+6
+
+SAR 421.355
+
+421.352
 2
+
 Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Realschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt in
 die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
 § 17
 b) Verfahren
+1
 Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
 sowie der Schülerin beziehungsweise dem Schüler statt.
 2
@@ -283,11 +297,7 @@ Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 3
 Im Lauf der 1. und 3. Klasse der Realschule besteht überdies die Möglichkeit, sich
 nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für den jeweiligen Schultyp zu qualifizieren.
-1
 
-6
-
-421.352
 5. Sekundarschule
 § 18
 Promotion
@@ -320,12 +330,16 @@ besonders auszeichnet,
 c)
 eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule
 erhält.
+7
+
+421.352
 2
+
 Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Sekundarschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt
 in die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
-
 § 20
 b) Verfahren
+1
 Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
 sowie der Schülerin beziehungsweise dem Schüler statt.
 2
@@ -334,11 +348,7 @@ Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 3
 Im Lauf der 1. und 3. Klasse der Sekundarschule besteht überdies die Möglichkeit,
 sich nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für die Bezirksschule zu qualifizieren.
-1
 
-7
-
-421.352
 6. Bezirksschule
 § 21
 Promotion
@@ -360,21 +370,13 @@ absolvierte Klasse anschliesst.
 
 7. Angebote für Kinder und Jugendliche mit besonderen
 schulischen Bedürfnissen
-§ 22
-Zuweisung, Verfahren
-1
-Zeigt sich während der Einschulungsklasse oder im Lauf der Primar- oder Realschule, dass eine Schülerin oder ein Schüler die entsprechenden Lernziele nach
-Lehrplan voraussichtlich nicht erfüllen wird, sind gestützt auf die Förderplanung
-unterstützende Massnahmen einzuleiten.
-2
-Erreicht eine Schülerin oder ein Schüler trotz unterstützender Massnahmen die
-jeweiligen Lernziele nach Lehrplan nicht, einigen sich die beteiligten Lehr- und
-Fachpersonen mit den Eltern aufgrund einer Gesamtbeurteilung der schulischen
-Stärken und Schwächen über die weiteren Massnahmen oder den Übertritt in ein
-entsprechendes Angebot für Kinder und Jugendliche mit besonderen schulischen
-Bedürfnissen.
-3
-Kommt keine Einigung zustande, entscheidet die Schulpflege auf Antrag der verantwortlichen Lehrperson.
+§ 22 *
+
+8
+
+…
+
+421.352
 § 23
 
 Promotion und Übertritte
@@ -382,10 +384,10 @@ a) Einschulungsklasse
 1
 Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der Primarschule nach Lehrplan erreicht hat, wird aus der Einschulungsklasse in die 2. Klasse
 der Primarschule befördert.
-
-8
-
-421.352
+2
+Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der Primarschule nach Lehrplan nicht erreicht hat, wird in ein anderes Angebot für Kinder und
+Jugendliche mit besonderen schulischen Bedürfnissen oder der Sonderschulung
+zugewiesen. *
 § 24
 b) Kleinklasse
 1
@@ -400,8 +402,8 @@ an die Schulpflege, welche nach Anhörung der Eltern entscheidet.
 § 25
 c) Integrierte Heilpädagogik *
 Für Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in Regelklassen unterrichtet werden, sind in den Fächern, in denen sie die Lernziele nach
-Lehrplan nicht erreichen können, mindestens für die Dauer der unterstützenden
-Massnahme individuelle Lernziele festzusetzen.
+Lehrplan nicht erreichen können, mindestens für die Dauer der heilpädagogischen
+Unterstützung entsprechend angepasste individuelle Lernziele festzusetzen. *
 2
 In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die betreffenden Lehrpersonen eine Note im Zeugnis.
 3
@@ -413,53 +415,50 @@ wurde, werden aufgrund einer Gesamtbeurteilung und mit Blick auf das Erreichen
 der individuellen Lernziele befördert oder versetzt.
 1
 
-§ 26
-d) Fremdsprachige
-Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den
-Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan
-voraussichtlich nicht erreichen können, mindestens für die Dauer der unterstützenden Massnahme in Deutsch als Zweitsprache entsprechend angepasste individuelle
-Lernziele festzusetzen.
-2
-Im Übrigen gilt § 25 sinngemäss.
-1
-
-§ 27
-e) Therapie von Lernschwierigkeiten
-Bei Schülerinnen und Schülern, die in einer vom Kanton anerkannten Therapie von
-Lernschwierigkeiten stehen, kann auf Verlangen der Eltern die Benotung in einzelnen Fächern ausgesetzt werden.
-
-1
-
 9
 
 421.352
+§ 26
+d) Fremdsprachige
+1
+Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den
+Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan
+voraussichtlich nicht erreichen können, mindestens für die Dauer der Fördermassnahme Deutsch als Zweitsprache entsprechend angepasste individuelle Lernziele
+festzusetzen. *
 2
-
-Der Leistungsstand in den betreffenden Fächern und der Behandlungsfortschritt in
-der Therapie von Lernschwierigkeiten sind in einem dem Zeugnis beiliegenden
-Lernbericht darzustellen, der von der verantwortlichen Lehrperson und der Fachperson für die individuelle Förderung gemeinsam verfasst wird.
+Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
+§ 27
+e) Therapie von Lernschwierigkeiten
+Bei Schülerinnen und Schülern sind in den Fächern, in denen sie wegen ihrer Lernschwierigkeiten die Lernziele nach Lehrplan nicht erreichen können, mindestens für
+die Dauer der therapeutischen Massnahme entsprechend angepasste individuelle
+Lernziele festzusetzen. *
+2
+Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
 3
-Die Schulpflege entscheidet in diesen Fällen unabhängig vom Notendurchschnitt
-auf Antrag der verantwortlichen Lehrperson über die Promotion. Die Lehrperson hat
-dem Antrag das Zeugnis und den Lernbericht beizulegen.
+…*
+1
+
 § 28
 f) Schülerinnen und Schüler mit besonderen Begabungen
+1
 Für Schülerinnen und Schüler mit besonderen Begabungen, die ein Angebot gemäss den §§ 21, 22 oder 24 der Verordnung über die Förderung von Kindern und
-Jugendlichen mit besonderen schulischen Bedürfnissen vom 28. Juni 2000 1) besuchen, sind erweiterte individuelle Lernziele im entsprechenden Begabungsbereich
-festzusetzen. Die Beurteilung erfolgt in Form eines Lernberichts zu den individuellen Lernzielen.
+Jugendlichen mit besonderen schulischen Bedürfnissen vom 28. Juni 2000 1) besuchen, sind angepasste individuelle Lernziele im entsprechenden Begabungsbereich
+festzusetzen. Die Beurteilung erfolgt in Form eines Lernberichts zu den individuellen Lernzielen. *
 2
 Schülerinnen und Schüler, die gemäss § 20 Abs. 2 der oben erwähnten Verordnung
 Lektionen in einer höheren Klasse oder in einem anderen Schultyp besuchen, werden in diesem Fach oder in diesen Fächern mit einem Lernbericht beurteilt.
-1
-
+3
+Im Übrigen gilt § 25 Abs. 2 und 4 sinngemäss. *
 § 29
 g) Sonderschule und integrative Schulung *
 1
 In Fächern, in denen die Schülerinnen und Schüler an Sonderschulen das Lernziel
 nach Lehrplan erreichen, setzen die Lehrpersonen eine Note ins Zeugnis. In den
-übrigen Fächern legen sie auf der Grundlage der Förderplanung individuelle Lernziele fest und verfassen darauf basierend einen Lernbericht. *
+übrigen Fächern legen sie auf der Grundlage der Förderplanung entsprechend angepasste individuelle Lernziele fest und verfassen darauf basierend einen Lernbericht. *
 2
 Dasselbe gilt für Schülerinnen und Schüler mit Behinderungen in der Regelklasse. *
+3
+Im Übrigen gilt § 25 Abs. 4 sinngemäss. *
 
 1)
 
@@ -468,7 +467,6 @@ Dasselbe gilt für Schülerinnen und Schüler mit Behinderungen in der Regelklas
 SAR 421.331
 
 421.352
-
 8. Übergangs- und Schlussbestimmungen
 § 30
 Publikation und Inkrafttreten
@@ -509,6 +507,22 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
 
 12
 
@@ -532,6 +546,22 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 § 1 Abs. 2
@@ -553,6 +583,22 @@ Titel 2.
 § 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
+§ 1 Abs. 1
+§ 3 Abs. 1
+§ 3a
+§ 4 Abs. 1
+§ 22
+§ 23 Abs. 2
+§ 25 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
+§ 28 Abs. 1
+§ 28 Abs. 3
+§ 29 Abs. 1
+§ 29 Abs. 3
 
 Änderung
 geändert
@@ -574,6 +620,22 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2011/1-4
@@ -595,16 +657,36 @@ AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
 
 421.352
 
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 1
+§ 1 Abs. 1
 § 1 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 3
+§ 3a
+§ 4 Abs. 1
 § 6 Abs. 1
 § 7 Abs. 1
 Titel 2.
@@ -614,17 +696,34 @@ Titel 2.
 § 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
+§ 22
+§ 23 Abs. 2
 § 24 Abs. 1bis
 § 25
+§ 25 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
+§ 28 Abs. 1
+§ 28 Abs. 3
 § 29
 § 29 Abs. 1
+§ 29 Abs. 1
 § 29 Abs. 2
+§ 29 Abs. 3
 
 Beschluss
 27.06.2012
+21.08.2013
 22.12.2010
 22.12.2010
 27.06.2012
+21.08.2013
+27.06.2012
+21.08.2013
+21.08.2013
 27.06.2012
 27.06.2012
 27.06.2012
@@ -634,18 +733,34 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
-27.06.2012
+21.08.2013
+21.08.2013
 22.12.2010
 27.04.2011
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
 27.04.2011
 27.04.2011
+21.08.2013
 27.04.2011
+21.08.2013
 
 Inkrafttreten
 01.08.2013
+01.01.2014
 01.03.2011
 01.03.2011
 01.08.2013
+01.01.2014
+01.08.2013
+01.01.2014
+01.01.2014
 01.08.2013
 01.08.2013
 01.08.2013
@@ -655,39 +770,71 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
+01.01.2014
+01.01.2014
 01.03.2011
 01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.08.2011
 01.08.2011
+01.01.2014
 01.08.2011
+01.01.2014
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
 eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
 
 AGS Fundstelle
 AGS 2012/7-15
+AGS 2013/7-8
 AGS 2011/1-4
 AGS 2011/1-4
 AGS 2012/7-15
+AGS 2013/7-8
+AGS 2012/7-15
+AGS 2013/7-8
+AGS 2013/7-8
 AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
@@ -697,12 +844,23 @@ AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
-AGS 2012/7-15
+AGS 2013/7-8
+AGS 2013/7-8
 AGS 2011/1-4
 AGS 2011/3-22
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
+AGS 2013/7-8
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2013/7-8
 AGS 2011/3-22
+AGS 2013/7-8
 
 13
 
