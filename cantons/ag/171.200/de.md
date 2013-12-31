@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.200"
 title: "Gesetz über die Ortsbürgergemeinden"
 lang: "de"
-version: "1999-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.200/versions/558/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.200/versions/1880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/75"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Ortsbürgergemeinden
 
-Vom 19.12.1978 (Stand 01.03.1999)
+Vom 19.12.1978 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -74,8 +74,8 @@ beschliesst:
 
 <sup>2</sup> Der Ortsbürgergemeindeversammlung obliegen:
 
-- a) die Festlegung des Voranschlages und eines allfälligen Steuerfusses;
-- b) die Entgegennahme des Rechenschaftsberichtes sowie der Gemeinderechnungen und die Beschlussfassung darüber;
+- a) \* die Festlegung des Budgets und eines allfälligen Steuerfusses;
+- b) \* die Entgegennahme des Rechenschaftsberichtes, der Jahresrechnung und der Kreditabrechnungen sowie die Beschlussfassung darüber;
 - c) die Beschlussfassung über Verpflichtungskredite und neue jährlich wiederkehrende Ausgaben;
 - d) der Erwerb, die Veräusserung und der Tausch von Grundstücken sowie die Einräumung von Rechten an solchen;
 - e) die Aufnahme von Darlehen, Anleihen und Krediten;
@@ -197,6 +197,8 @@ Bd. 10 S. 209
 | 19.12.1978 | 01.01.1981 | § 17 | eingefügt | Bd. 10 S. 209 |
 | 19.12.1978 | 01.01.1981 | § 18 | eingefügt | Bd. 10 S. 209 |
 | 01.07.1997 | 01.03.1999 | § 4 | totalrevidiert | 1999 S. 14 |
+| 08.05.2012 | 01.01.2014 | § 7 Abs. 2, lit. a) | geändert | 2013/7-01 |
+| 08.05.2012 | 01.01.2014 | § 7 Abs. 2, lit. b) | geändert | 2013/7-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -204,6 +206,8 @@ Bd. 10 S. 209
 |---|---|---|---|---|
 | Erlass | 19.12.1978 | 01.07.1981 | Erstfassung | Bd. 10 S. 209 |
 | § 4 | 01.07.1997 | 01.03.1999 | totalrevidiert | 1999 S. 14 |
+| § 7 Abs. 2, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
+| § 7 Abs. 2, lit. b) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 14 | 19.12.1978 | 01.01.1981 | eingefügt | Bd. 10 S. 209 |
 | § 17 | 19.12.1978 | 01.01.1981 | eingefügt | Bd. 10 S. 209 |
 | § 18 | 19.12.1978 | 01.01.1981 | eingefügt | Bd. 10 S. 209 |
