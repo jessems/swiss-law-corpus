@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "312.310"
 title: "Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/82329/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16700"
 format: "pdf-layout"
 ---
 
-# Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung[^1]
+# Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung[^1]
 
 (Vom 28. Juni 1979)
 
@@ -21,15 +21,15 @@ beschliesst:
 
 # I. Geltungsbereich
 
-###### § 1 1. Grundsatz und Ausnahme
+###### § 1[^5] 1. Grundsatz und Ausnahme
 
-<sup>1</sup> Diese Verordnung regelt die gemeinschaftlichen Zusammenschlüsse zur Verbesserung und Erschliessung des Bodens und zum Unterhalt solcher Werke, sofern der Kanton daran Beiträge leistet.
+<sup>1</sup> Dieses Gesetz regelt die gemeinschaftlichen Zusammenschlüsse zur Verbesserung und Erschliessung des Bodens und zum Unterhalt solcher Werke, sofern der Kanton daran Beiträge leistet.
 
 <sup>2</sup> Ausnahmsweise können gemeinschaftliche Massnahmen vertraglich durchgeführt werden, sofern daran nur wenige Grundeigentümer beteiligt sind und der Regierungsrat diesem Vorgehen zustimmt. Der Vertrag muss alle den Bau und Unterhalt betreffenden Einzelheiten regeln.
 
-<sup>3</sup> Diese Verordnung gilt ausserdem für Einzelmassnahmen zur Bodenverbesserung, sofern der Kanton daran Beiträge leistet.
+<sup>3</sup> Dieses Gesetz gilt ausserdem für Einzelmassnahmen zur Bodenverbesserung, sofern der Kanton daran Beiträge leistet.
 
-###### § 2[^5] 2. Zuständigkeiten
+###### § 2[^6] 2. Zuständigkeiten
 
 <sup>1</sup> Unter Vorbehalt nachfolgender Bestimmungen ist das Meliorationsamt für landwirtschaftliche und das Kantonsforstamt für forstwirtschaftliche Massnahmen zuständig.
 
@@ -141,7 +141,7 @@ Wird das Projektierungsverfahren nicht fortgesetzt, übernimmt der Kanton die Ko
 - 3. die voraussehbare Intensität der Benützung unter Berücksichtigung der Zubringerdienste;
 - 4. die besonderen Umstände, welche sich auf das Interesse am Unternehmen auswirken.
 
-<sup>4</sup> Für Wasserversorgungen und Abwasseranlagen verteilen sich die Baukosten nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstükke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
+<sup>4</sup> Für Wasserversorgungen und Abwasseranlagen verteilen sich die Baukosten nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstücke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
 
 <sup>5</sup> Bei Entwässerungen werden die Bau- und Unterhaltskosten für gemeinsame Anlagen gleichmässig nach Massgabe des entwässerten Gebietes verteilt; für die übrigen Anlagen nach Massgabe der Kosten, welche auf die Grundstücke entfallen.
 
@@ -169,7 +169,7 @@ Wird das Projektierungsverfahren nicht fortgesetzt, übernimmt der Kanton die Ko
 
 <sup>3</sup> Die Genossenschaft ist aufgrund der Genehmigung berechtigt, nach Massgabe der Statuten und des Kostenverteilplanes Beiträge zu erheben. Sie kann zwangsweise Rechte erwerben, sofern hierüber keine Einigung zustande kommt; über die Entschädigung entscheidet die kantonale Schätzungskommission in Enteignungssachen.
 
-###### § 17[^6] 6. Beiträge
+###### § 17[^7] 6. Beiträge
 
 <sup>1</sup> Mit der Genehmigung des Ausführungsprojektes setzt der Regierungsrat den Kantonsbeitrag fest.
 
@@ -195,7 +195,7 @@ Wird das Projektierungsverfahren nicht fortgesetzt, übernimmt der Kanton die Ko
 
 ###### § 20 9. Bauarbeiten – a) Baubeginn
 
-<sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn alle Subventionszusicherungen und die erforderlichen Bewilligungen rechtskräftig sind.[^7]
+<sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn alle Subventionszusicherungen und die erforderlichen Bewilligungen rechtskräftig sind.[^8]
 
 <sup>2</sup> Ausnahmsweise können die Bauarbeiten mit Bewilligung des zuständigen Amtes des Bundes und des Kantons vorzeitig begonnen werden.
 
@@ -291,9 +291,9 @@ Bei langdauernden Unternehmen kann das Departement Teilzahlungen anordnen.
 
 Bei Strassen, die mit öffentlichen Mitteln unterstützt wurden, können der Vorstand oder das Departement dem Regierungsrat öffentliche Verkehrsbeschränkungen beantragen.
 
-###### § 34[^8]
+###### § 34[^9]
 
-###### § 35[^9]
+###### § 35[^10]
 
 ###### § 36 VIII. Nachträgliche Änderungen
 
@@ -305,15 +305,15 @@ Bei Strassen, die mit öffentlichen Mitteln unterstützt wurden, können der Vor
 
 <sup>4</sup> Ändert sich die Bewirtschaftung oder Nutzung eines beteiligten Grundstückes und wirkt sich diese Änderung auf das Interesse eines einzelnen Genossenschafters aus, ist das Kostentreffnis auf Antrag der Schätzungskommission vom Vorstand neu festzusetzen. Ergibt sich daraus eine Mehrbelastung der übrigen Genossenschafter, ist das Verfahren nach § 14 durchzuführen.
 
-###### § 37 IX. Verweis auf anwendbares Recht
+###### § 37[^11] IX. Verweis auf anwendbares Recht
 
-<sup>1</sup> Für das Einsprache- und Beschwerdeverfahren gilt die Verordnung über die Verwaltungsrechtspflege.
+<sup>1</sup> Für das Einsprache- und Beschwerdeverfahren gilt das Verwaltungsrechtspflegegesetz.
 
-<sup>2</sup> Enthalten im übrigen diese Verordnung oder die gestützt darauf erlassenen Statuten keine Regelung, finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
+<sup>2</sup> Enthalten im Übrigen dieses Gesetz oder die gestützt darauf erlassenen Statuten keine Regelung, finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
 
-###### § 38 X. Bestehende Flurgenossenschaften
+###### § 38[^12] X. Bestehende Flurgenossenschaften
 
-<sup>1</sup> Vor Inkrafttreten dieser Verordnung bestehende Flurgenossenschaften unterstehen dieser Verordnung.
+<sup>1</sup> Vor Inkrafttreten dieses Erlasses bestehende Flurgenossenschaften unterstehen diesem Gesetz.
 
 <sup>2</sup> Soweit erforderlich, kann die Aufsichtsbehörde Anpassungen der Statuten verlangen.
 
@@ -321,15 +321,15 @@ Bei Strassen, die mit öffentlichen Mitteln unterstützt wurden, können der Vor
 
 ###### § 39 1. Allgemeines
 
-<sup>1</sup> Durch die Güterzusammenlegung werden vereinzelte Parzellen zu einer oder wenigen Parzellen so zusammengefasst oder ungünstige Formen von Grundstükken so verbessert, dass die neuen Parzellen für die Bewirtschaftung eine möglichst zweckmässige Lage, Form und Wegsamkeit erhalten.
+<sup>1</sup> Durch die Güterzusammenlegung werden vereinzelte Parzellen zu einer oder wenigen Parzellen so zusammengefasst oder ungünstige Formen von Grundstücken so verbessert, dass die neuen Parzellen für die Bewirtschaftung eine möglichst zweckmässige Lage, Form und Wegsamkeit erhalten.
 
 <sup>2</sup> In die Zusammenlegung werden alle Grundstücke innerhalb eines natürlichen oder wirtschaftlich abgegrenzten Gebietes einbezogen, welche erfasst werden müssen, um das Unternehmen in zweckentsprechender Weise durchzuführen.
 
 <sup>3</sup> In der Regel sind in land- und forstwirtschaftliche Zusammenlegungen kein Bau-, Garten- und Rebland sowie keine Grundstücke, auf denen Wohnhäuser oder gewerbliche Bauten stehen oder auf denen Steine, Kies, Lehm usw. gewerblich ausgebeutet wird, einzubeziehen.
 
-###### § 40 2. Durchführung – a) Reihenfolge
+###### § 40[^13] 2. Durchführung – a) Reihenfolge
 
-Nach Erteilung der Genehmigung gemäss § 11 dieser Verordnung sollen die Durchführungsarbeiten in folgender Reihenfolge vorgenommen werden:
+Nach Erteilung der Genehmigung gemäss § 11 dieses Gesetzes sollen die Durchführungsarbeiten in folgender Reihenfolge vorgenommen werden:
 
 - a) Aufnahme und Bonitierung des alten Besitzstandes;
 - b) Erstellen des generellen Projektes für neue gemeinsame Anlagen;
@@ -377,15 +377,15 @@ Die Schätzungskommission berücksichtigt bei der Bonitierung des alten Besitzst
 
 ###### § 44 5. Gemeinsame Anlagen
 
-<sup>1</sup> Bei der Ausführung von gemeinsamen Anlagen wie Strassen, Wege, Kanalisationen und Wasserleitungen ist nach Genehmigung der Vorarbeiten durch den Regierungsrat (§11) sinngemäss wie bei den übrigen Bodenverbesserungsmassnahmen (§§ 12 ff.) vorzugehen.
+<sup>1</sup> Bei der Ausführung von gemeinsamen Anlagen wie Strassen, Wege, Kanalisationen und Wasserleitungen ist nach Genehmigung der Vorarbeiten durch den Regierungsrat (§ 11) sinngemäss wie bei den übrigen Bodenverbesserungsmassnahmen (§§ 12 ff.) vorzugehen.
 
 <sup>2</sup> Für die Erstellung solcher Anlagen sind der Landbedarf zu ermitteln und bei den Grundstücken vom Bonitierungswert ein gleichmässiger Abzug vorzunehmen.
 
 <sup>3</sup> Die Beiträge der Beteiligten können sofort oder im Rahmen der Abrechnung über die gesamte Güterzusammenlegung erhoben werden.
 
-###### § 45 6. Genehmigung des Regierungsrates
+###### § 45[^14] 6. Genehmigung des Regierungsrates
 
-<sup>1</sup> Die einzelnen Anordnungen gemäss § 42 Absatz 1 dieser Verordnung sind dem Regierungsrat nach Abschluss des Einsprache- und Beschwerdeverfahrens zur Genehmigung einzureichen.
+<sup>1</sup> Die einzelnen Anordnungen gemäss § 42 Absatz 1 dieses Gesetzes sind dem Regierungsrat nach Abschluss des Einsprache- und Beschwerdeverfahrens zur Genehmigung einzureichen.
 
 <sup>2</sup> Mit der Genehmigung der Neuzuteilung durch den Regierungsrat gehen die neuen Grundstücke ins Eigentum jener Person über, denen sie zugeteilt sind; damit tritt auch die Neuordnung der Dienstbarkeiten, Grundlasten, An- und Vormerkungen in Kraft. Der Regierungsrat kann zudem den Zeitpunkt des Besitzüberganges festsetzen.
 
@@ -427,9 +427,9 @@ Für das Verfahren sind die allgemeinen Bestimmungen über Flurgenossenschaften 
 
 <sup>2</sup> Der Regierungsrat entscheidet über die Ausarbeitung eines Vorprojektes.
 
-###### § 52 3. Vorprojekt
+###### § 52[^15] 3. Vorprojekt
 
-<sup>1</sup> Das Vorprojekt gemäss § 6 dieser Verordnung umfasst alle Massnahmen, welche im Rahmen des Integralprojektes zur Durchführung gelangen sollen, sowie den mutmasslichen Zeitpunkt ihrer Verwirklichung.
+<sup>1</sup> Das Vorprojekt gemäss § 6 dieses Gesetzes umfasst alle Massnahmen, welche im Rahmen des Integralprojektes zur Durchführung gelangen sollen, sowie den mutmasslichen Zeitpunkt ihrer Verwirklichung.
 
 <sup>2</sup> Es ist so auszuarbeiten, dass es die Grundlage für die Erstellung des Kostenverteilplanes bilden kann.
 
@@ -445,19 +445,19 @@ Nach Genehmigung der Gründung lässt der Vorstand in Zusammenarbeit mit den zus
 
 <sup>3</sup> Ergeben sich bei der Verwirklichung des Vorprojektes oder der Ausarbeitung der Detailprojekte erhebliche Abweichungen gegenüber den ursprünglichen Vorhaben, oder ist der Nutzen einzelner am lntegralprojekt Beteiligter wesentlich anders, als dies nach dem Vorprojekt anzunehmen war, ordnet die Schätzungskommission eine Neuüberprüfung des Kostenverteilplanes an; Abweichungen gegenüber dem ersten Kostenverteilplan unterliegen dem Auflage- und Einspracheverfahren gemäss § 14 und § 15.
 
-###### § 55 3. Auflage-, Einsprache- und Beschwerdeverfahren; weiteres Vorgehen und Wirkungen
+###### § 55[^16] 3. Auflage-, Einsprache- und Beschwerdeverfahren; weiteres Vorgehen und Wirkungen
 
 <sup>1</sup> Der Vorstand legt den Plan des Einzugsgebietes, das Vorprojekt, die Kostenschätzung und den Kostenverteilplan öffentlich auf.
 
-<sup>2</sup> Das weitere Verfahren richtet sich nach den §§ 14 bis 16 dieser Verordnung.
+<sup>2</sup> Das weitere Verfahren richtet sich nach den §§ 14 bis 16 dieses Gesetzes.
 
 <sup>3</sup> Mit der Genehmigung der in Absatz 1 erwähnten Unterlagen durch den Regierungsrat treten die in § 16 Absatz 3 genannten Wirkungen ein.
 
-###### § 56 4. Ausführungsprojekte
+###### § 56[^17] 4. Ausführungsprojekte
 
 <sup>1</sup> Die Ausführungsprojekte werden entsprechend dem Baufortschritt ausgearbeitet.
 
-<sup>2</sup> Das Auflage- und Einspracheverfahren richtet sich nach § 14 dieser Verordnung; die Auflage ist öffentlich und den unmittelbar Betroffenen schriftlich anzuzeigen.
+<sup>2</sup> Das Auflage- und Einspracheverfahren richtet sich nach § 14 dieses Gesetzes; die Auflage ist öffentlich und den unmittelbar Betroffenen schriftlich anzuzeigen.
 
 <sup>3</sup> Nach Abschluss des Verfahrens gemäss Absatz 2 unterbreitet der Vorstand das Projekt dem Regierungsrat zur Genehmigung.
 
@@ -467,9 +467,9 @@ Nach Genehmigung der Gründung lässt der Vorstand in Zusammenarbeit mit den zus
 
 Für Einzelmassnahmen finden die allgemeinen Bestimmungen über die Flurgenossenschaften sinngemäss Anwendung.
 
-###### § 58 2. Abweichende Bestimmungen
+###### § 58[^18] 2. Abweichende Bestimmungen
 
-<sup>1</sup> Das Gesuch an das zuständige Amt gemäss § 3 dieser Verordnung muss enthalten:
+<sup>1</sup> Das Gesuch an das zuständige Amt gemäss § 3 dieses Gesetzes muss enthalten:
 
 - a) Name, Vorname, Beruf und Wohnort des Gesuchstellers;
 - b) Bezeichnung der dem Gesuchsteller zu Eigentum gehörenden und der in Pacht genommenen Grundstücke;
@@ -483,24 +483,34 @@ Für Einzelmassnahmen finden die allgemeinen Bestimmungen über die Flurgenossen
 
 ###### § 59 1. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 8. April 1968 betreffend den Vollzug des Gesetzes über Staatsbeiträge an landwirtschaftliche Meliorationsmassnahmen[^10] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 8. April 1968 betreffend den Vollzug des Gesetzes über Staatsbeiträge an landwirtschaftliche Meliorationsmassnahmen[^19] aufgehoben.
 
-###### § 60 2. Inkrafttreten
+###### § 60[^20] 2. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^21]
 
-[^1]: GS 17-137 mit Änderungen vom 28. November 1985 (GS 17-582), vom 8. Mai 1996 (GS 19-126) und vom 26. November 2003 (LandwirtschaftsG; Abl 2003 1923).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-137 mit Änderungen vom 28. November 1985 (GS 17-582), vom 8. Mai 1996 (GS 19-126), vom 26. November 2003 (LandwirtschaftsG; Abl 2003 1923), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80n) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 210.100.
 [^3]: SRSZ 312.100.
 [^4]: SRSZ 312.110.
-[^5]: Abs. 1 in der Fassung vom 26. November 2003.
-[^6]: Abs. 3 aufgehoben am 26. November 2003.
-[^7]: Abs. 1 in der Fassung vom 8. Mai 1996.
-[^8]: Aufhebung vom 28. November 1985.
+[^5]: Abs. 1 und 3 in der Fassung vom 25. September 2013.
+[^6]: Abs. 1 in der Fassung vom 26. November 2003.
+[^7]: Abs. 3 aufgehoben am 26. November 2003.
+[^8]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^9]: Aufhebung vom 28. November 1985.
-[^10]: GS 15-487.
-[^11]: Am 1. September 1979 (Abl 1979 740) und Änderungen vom 28. November 1985 am 1. Januar 1986 (Abl 1986 35), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738) und vom 26. November 2003 am 1. Januar 2005 (Abl 2004 1834) in Kraft getreten.
+[^10]: Aufhebung vom 28. November 1985.
+[^11]: Abs. 2 in der Fassung vom 25. September 2013.
+[^12]: Abs. 1 in der Fassung vom 25. September 2013.
+[^13]: Fassung vom 25. September 2013.
+[^14]: Abs. 1 in der Fassung vom 25. September 2013.
+[^15]: Abs. 1 in der Fassung vom 25. September 2013.
+[^16]: Abs. 2 in der Fassung vom 25. September 2013.
+[^17]: Abs. 2 in der Fassung vom 25. September 2013.
+[^18]: Abs. 1 in der Fassung vom 25. September 2013.
+[^19]: GS 15-487.
+[^20]: Abs. 1 und 2 Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^21]: Am 1. September 1979 (Abl 1979 740) und Änderungen vom 28. November 1985 am 1. Januar 1986 (Abl 1986 35), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 26. November 2003 am 1. Januar 2005 (Abl 2004 1834), vom 25. September 2013 am1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
