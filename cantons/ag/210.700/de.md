@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.700"
 title: "Gesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/1850/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/1876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die BVG- und Stiftungsaufsicht
 
 (G-BVSA)
 
-Vom 15.01.2013 (Stand 01.08.2013)
+Vom 15.01.2013 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
