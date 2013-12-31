@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "771.110"
-title: "Kantonale Fischereiverordnung"
+title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83761/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf"
 ---
 
 771.110
-Kantonale Fischereiverordnung (KFV)
+Kantonales Fischereigesetz (KFG)
 
 1
 
@@ -18,25 +18,25 @@ Kantonale Fischereiverordnung (KFV)
 
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 22 des Bundesgesetzes über die Fischerei (BGF) vom
-21. Juni 1991,2 gestützt auf § 40 Bst. e der Kantonsverfassung (KV) vom
-23. Oktober 18983 sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai
-1965,4 nach Einsicht in Bericht und Vorlage des Regierungsrates,
+21. Juni 1991 2 sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai
+1965, 3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§1
+§14
 
 Zweck
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Fischerei und
-des Gesetzes über die Fischerei.
-§2
+Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei und die
+Ausübung der Fischerei gemäss dem Gesetz über die Fischerei.
+§25
 
 Geltungsbereich
 
-Diese Verordnung gilt für öffentliche und private Gewässer.
+Dieses Gesetz gilt für öffentliche und private Gewässer.
 Abweichende Vereinbarungen mit den Nachbarkantonen über die Fischerei in
 den Grenzgewässern bleiben vorbehalten.
+
 1
 2
 
@@ -45,7 +45,6 @@ II. Patentfischerei
 
 1. Patente
 
-1
 Es werden folgende Patente erteilt:
 a) Seefischerei vom Ufer aus;
 b) Seefischerei vom Boot aus;
@@ -57,6 +56,7 @@ Es können Jahres-, Monats-, Wochen- und Tagespatente erteilt werden. Für die
 Berufsfischerei werden nur Jahres- und Fünf-Jahrespatente vergeben.
 3
 Die Patente sind persönlich und nicht übertragbar.
+1
 
 §4
 
@@ -68,7 +68,8 @@ a) die das 14. Altersjahr vollendet haben;
 b) die nach § 7 über ausreichende Kenntnisse über Fische und Krebse und die
 tierschutzgerechte Ausübung der Fischerei verfügen;
 c) gegen die keine Verweigerungsgründe vorliegen.
-SRSZ 1.2.2010
+
+SRSZ 1.1.2015
 
 1
 
@@ -102,11 +103,11 @@ c) gegen die keine Verweigerungsgründe vorliegen.
 
 d) Sachkundenachweis und Berufsausübung
 
-1
 Der Regierungsrat regelt die Anforderungen an den Nachweis der ausreichenden Kenntnisse über Fische und Krebse und die tierschutzgerechte Ausübung
 der Fischerei zur Erlangung der verschiedenen Patentarten.
 2
 Er orientiert sich dabei an den Vollzugshilfen des Bundes.
+1
 
 §8
 
@@ -146,17 +147,16 @@ mehr erfüllt sind.
 
 4. Vorweispflicht
 
-1
 Die Inhaberin oder der Inhaber eines Fischereipatentes hat dieses den berechtigten Aufsichts- und Kontrollorganen auf Verlangen vorzuweisen und sich auszuweisen.
 2
 Gleiches gilt gegenüber Eigentümerinnen oder Eigentümern, deren Grundstücke entlang der Wasserlinie zum Zwecke der Ausübung der Fischerei begangen
 werden.
+1
 
 § 12
 
 5. Gäste, Familienangehörige, Gehilfinnen und Gehilfen
 
-1
 Inhaberinnen und Inhabern eines Jahrespatentes für die Seefischerei vom Boot
 aus kann eine Gästekarte erteilt werden. Diese berechtigt sie, unter ihrer Aufsicht einen Gast mitfischen zu lassen. Ausgenommen sind Personen, denen die
 Fischereiausübung untersagt worden ist (§ 8 Bst. a).
@@ -172,13 +172,13 @@ Berufsfischerinnen und Berufsfischer dürfen unter ihrer Aufsicht und Verantwort
 15. Altersjahr vollendet haben und darf die Fischerei nur in Begleitung der
 Patentinhaberin oder des Patentinhabers ausüben. In ausserordentlichen Fällen
 können befristete Ausnahmen bewilligt werden.
+1
 
 § 13
 
 6. Patentgebühren
 a) Grundsatz
 
-1
 Der Regierungsrat legt die Gebühren für Fischereipatente und Gästekarten
 innerhalb der Bandbreiten nach §§ 14 bis 16 fest.
 2
@@ -191,8 +191,9 @@ Gebühr.
 4
 Die Gebühreneinnahmen haben die Aufwendungen des Kantons für die Fischereiaufsicht, das Patentwesen sowie die Bewirtschaftung der Patentgewässer zu
 decken.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
@@ -228,8 +229,8 @@ d) Berufsfischerei
 
 Für die Berufsfischerei werden folgende Gebühren pro Jahr erhoben:
 Grundgebühr
-Fr. 170.- bis Fr. 260.1 Satz Grundnetze
-Fr. 120.- bis Fr. 190.1 Satz Schwebnetze
+Fr. 170.- bis Fr. 260.Fr. 120.- bis Fr. 190.1 Satz Grundnetze
+1 Satz Schwebnetze
 Fr. 240.- bis Fr. 450.Ankersatz
 Fr. 80.- bis Fr. 130.Landgarn
 Fr. 90.- bis Fr. 150.III. Pachtfischerei
@@ -255,13 +256,13 @@ Die Rechte und Pflichten der Vertragsparteien sind in einer schriftlichen Verein
 
 Pachtnutzung
 
-1
 Die Pächterin oder der Pächter kann verpflichtet werden, Patente für die Fischerei im Pachtgewässer an Personen abzugeben, welche die Voraussetzungen
 nach §§ 4 oder 5 erfüllen.
 2
 Eine Unterpacht ist nicht zulässig.
 3
 Der Regierungsrat erlässt besondere Vorschriften für die Fischerei in Pachtgewässern.
+1
 
 IV. Ausübung der Fischerei
 § 19
@@ -299,7 +300,8 @@ V. Förderung der Fischerei
 1. Schutz der Lebensräume
 a) Grundsatz
 
-Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und Fischnährtieren erhalten und nach Möglichkeit verbessert werden.
+Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und
+Fischnährtieren erhalten und nach Möglichkeit verbessert werden.
 § 22
 
 b) Kantonsbeiträge
@@ -307,9 +309,10 @@ b) Kantonsbeiträge
 Der Kantonsrat kann im Rahmen des Voranschlages Beiträge an Massnahmen
 zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen
 Wiederherstellung oder Verbesserung ihrer Lebensräume gewähren.
+
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 5
 
@@ -319,6 +322,7 @@ a) ein erheblicher fischereilicher Nutzen resultiert,
 b) Laichgebiete und Lebensräume geschaffen, zugänglich gemacht oder vernetzt werden,
 c) die Artenvielfalt erhöht wird oder
 d) bedrohte Arten gefördert werden.
+
 2
 
 § 23
@@ -326,13 +330,12 @@ d) bedrohte Arten gefördert werden.
 c) Technische Eingriffe in Gewässer
 
 Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme
-der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.5
+der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz. 6
 § 24
 
 2. Bewirtschaftung
 a) Grundsatz
 
-1
 Die Bewirtschaftung der Fischgewässer erfolgt durch das zuständige Amt und
 ist insbesondere darauf auszurichten, dass:
 a) die natürliche Artenvielfalt und der Bestand einheimischer Fische und Krebse erhalten bleiben;
@@ -342,17 +345,18 @@ fördern.
 2
 Mittels Vereinbarung können auch Pächterinnen und Pächter oder andere
 geeignete Personen damit betraut werden.
+1
 
 § 25
 
 b) Sonderfänge
 
-1
 Das zuständige Amt kann im Interesse der Artenvielfalt und des Bestandes
 einheimischer Fische, Krebse und Fischnährtiere sowie zu wissenschaftlichen
 Zwecken Sonderfänge durchführen.
 2
 Es kann Berufsfischerinnen und Berufsfischer sowie andere geeignete Personen dazu ermächtigen.
+1
 
 § 26
 
@@ -426,13 +430,13 @@ VII. Verfahren und Rechtsschutz
 
 1. Verwaltungsverfahren
 
-Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.6
+Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. 7
 2
-Abweichende Bestimmungen dieser Verordnung und des Bundesrechts bleiben
+Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben
 vorbehalten.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 7
 
@@ -441,7 +445,6 @@ SRSZ 1.2.2010
 
 2. Verwaltungsmassnahmen und polizeiliche Befugnisse
 
-1
 Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug der Fischereigesetzgebung erforderlich sind.
 2
 Es kann insbesondere:
@@ -457,6 +460,7 @@ a) Personalien festzustellen;
 b) Anlagen, Boote, Fahrzeuge und Behälter zu durchsuchen;
 c) verbotene Fanggeräte und widerrechtlich gefangene Fische oder Krebse
 sicherzustellen;
+1
 
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 § 33
@@ -506,38 +510,46 @@ Sachkundenachweis nach § 7 befreit.
 
 3. Aufhebung bisherigen Rechts
 
-Die Kantonale Fischereiverordnung vom 9. September 19767 wird aufgehoben.
-§ 37
+Die Kantonale Fischereiverordnung vom 9. September 1976 8 wird aufgehoben.
+§ 37 9
 
-4. Referendum, Vollzug und Inkrafttreten
+4. Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.8
+des Inkrafttretens. 10
+1
 
 1
 
-GS 22-62.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
+GS 23-80as) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+2
 SR 923.0.
 3
-SRSZ 100.000.
-4
 SRSZ 771.100.
+4
+Fassung vom 25. September 2013.
 5
-SRSZ 400.100.
+Abs. 1 in der Fassung vom 25. September 2013.
 6
-SRSZ 234.110.
+SRSZ 400.100.
 7
-GS 16-789.
+SRSZ 234.110.
 8
-1. Januar 2010 (Abl 2009 2821).
-2
+GS 16-789.
+9
+Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17.
+Dezember 2013.
+10
+1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014
+(Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
+getreten.
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 9
