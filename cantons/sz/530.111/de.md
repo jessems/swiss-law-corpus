@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "530.111"
-title: "Vollzugsverordnung zur Verordnung über den Feuerschutz"
+title: "Feuerschutzverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81847/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über den Feuerschutz[^1]
+# Feuerschutzverordnung (FSV)[^1]
 
 (Vom 26. März 2013)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 4 Abs. 2 und § 49 Abs. 3 der Verordnung über den Feuerschutz vom 12. Dezember 2012 (FSV),[^2]
+gestützt auf §§ 4 Abs. 2 und 49 Abs. 3 des Feuerschutzgesetzes (FSG) vom 12. Dezember 2012,[^2]
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 1. Normale Brandgefahr
 
-Gebäude und Gebäudeteile mit normaler Brandgefahr im Sinne von § 11 Abs. 1 Bst. a FSV sind:
+Gebäude und Gebäudeteile mit normaler Brandgefahr im Sinne von § 11 Abs. 1 Bst. a FSG sind:
 
 - a) Wohngebäude bis und mit fünf Erd- und Obergeschossen;
 - b) Fahrzeugeinstellräume bis zu einer Grundfläche von 600 m<sup>2</sup>;
@@ -43,7 +43,7 @@ Gebäude und Gebäudeteile mit normaler Brandgefahr im Sinne von § 11 Abs. 1 Bs
 
 ###### § 3 2. Hohe Brandgefahr und grosse Personengefährdung
 
-Als Gebäude und Gebäudeteile mit hoher Brandgefahr und grosser Personengefährdung im Sinne von § 11 Abs. 2 FSV gelten:
+Als Gebäude und Gebäudeteile mit hoher Brandgefahr und grosser Personengefährdung im Sinne von § 11 Abs. 2 FSG gelten:
 
 - a) Mehrfamilienhäuser mit sechs und mehr Erd- und Obergeschossen;
 - b) Fahrzeugeinstellräume ab einer Grundfläche von 600 m<sup>2</sup>;
@@ -147,14 +147,14 @@ Als Gebäude und Gebäudeteile mit hoher Brandgefahr und grosser Personengefähr
 
 ###### § 14 2. Feuerwehrpflicht
 
-<sup>1</sup> Als Feuerwehrdienst im Sinne von § 26 Abs. 1 FSV gilt auch die Erfüllung der Aufgaben des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes durch Angehörige der Feuerwehr.
+<sup>1</sup> Als Feuerwehrdienst im Sinne von § 26 Abs. 1 FSG gilt auch die Erfüllung der Aufgaben des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes durch Angehörige der Feuerwehr.
 
-<sup>2</sup> Die im Seerettungsdienst oder im sanitätsdienstlichen Ersteinsatzelement eingesetzten Feuerwehrangehörigen erfüllen die Vorgaben gemäss § 26 Abs. 2 FSV, indem sie:
+<sup>2</sup> Die im Seerettungsdienst oder im sanitätsdienstlichen Ersteinsatzelement eingesetzten Feuerwehrangehörigen erfüllen die Vorgaben gemäss § 26 Abs. 2 FSG, indem sie:
 
 - a) die Feuerwehrausbildung abschliessen;
 - b) und zusätzlich die vom Gemeinderat für den Seerettungsdienst bzw. vom Departement des Innern für das sanitätsdienstliche Ersteinsatzelement vorgeschriebenen Aus- und Weiterbildungen sowie Übungen absolvieren.
 
-<sup>3</sup> Von der Feuerwehrpflicht befreit sind nach § 27 Abs. 1 Bst. c und f FSV:
+<sup>3</sup> Von der Feuerwehrpflicht befreit sind nach § 27 Abs. 1 Bst. c und f FSG:
 
 - a) Personen, welche 25 Jahre aktiven Feuerwehrdienst in einer anerkannten Feuerwehr in der Schweiz nachweisen;
 - b) Angehörige des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes der Wohnsitzgemeinde.
@@ -179,7 +179,7 @@ Als Gebäude und Gebäudeteile mit hoher Brandgefahr und grosser Personengefähr
 
 <sup>2</sup> Die übrigen Einsatzkosten sind durch die Beitragsleistungen des Kantons abgegolten.
 
-<sup>3</sup> Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher nach § 23 Abs. 2 FSV.
+<sup>3</sup> Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher nach § 23 Abs. 2 FSG.
 
 ## C. Strahlenwehr
 
@@ -223,7 +223,7 @@ Die Alarmierung gilt für:
 <sup>1</sup> Das Sicherheitsdepartement erlässt Richtlinien über:
 
 - a) den Betrieb der Alarmierung;
-- a) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
+- b) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
 - c) die Kompetenzen, Abläufe und Mittel zur Übermittlung der Alarmmeldungen und die Erreichbarkeit der Bereitschafts- und Einsatzdienste.
 
 <sup>2</sup> Die Anforderungen und die Beschaffung der Kommunikations- bzw. Alarmierungsmittel richten sich im Übrigen nach dem Raum- und Ausrüstungskonzept für die Feuerwehren.
@@ -423,7 +423,7 @@ Bst. a) bis f) unverändert.
 
 <sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft.[^13]
 
-[^1]: GS 23-69.
+[^1]: GS 23-69 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 530.110.
 [^3]: SRSZ 400.100.
 [^4]: SRSZ 173.111.
@@ -435,4 +435,4 @@ Bst. a) bis f) unverändert.
 [^10]: SRSZ 153.111.
 [^11]: SRSZ 145.111.
 [^12]: SRSZ 612.111.
-[^13]: Abl 2013 812.
+[^13]: Abl 2013 812; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
