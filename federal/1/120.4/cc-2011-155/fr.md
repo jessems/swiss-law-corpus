@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 4 mars 2011 (Etat le 1er janvier 2013)
+du 4 mars 2011 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 1, 3 et 4, 21, al. 1, 4 et 5, et 30, de la loi fédérale du 21 mars 1997
@@ -1061,9 +1061,10 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 29
 
 Mise à jour selon le ch. II du l’O du 9 mars 2012 (RO 2012 1153), l’art. 15 ch. 1 de l’O
-du 17 oct. 2012 sur la guerre électronique et l’exploration radio (RO 2012 5527) et le ch. I
-1 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le
-1er janv. 2013 (RO 2012 3631).
+du 17 oct. 2012 sur la guerre électronique et l’exploration radio (RO 2012 5527), le ch. I
+1 de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631) et le ch. I 1
+de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires
+vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
 
 15
 
@@ -1116,8 +1117,8 @@ fédéral et du Parlement, suppl. et collaborateurs
 Office fédéral de la santé
 publique
 
-Cadres des divisions Sécurité alimentaire,
-Radioprotection et Produits chimiques
+Cadres des divisions Radioprotection et Produits
+chimiques
 
 Archives fédérales
 
@@ -1127,14 +1128,15 @@ Toutes
 
 Contrôles de sécurité relatifs aux personnes
 
-Office vétérinaire fédéral
+Office fédéral de la sécurité
+alimentaire et des affaires
+vétérinaires
 
 120.4
 
 Directeur de l’Institut de virologie et
-d’immunoprophylaxie IVI et suppl.
-Responsable de la sécurité biologique de l’Institut
-de virologie et d’immunoprophylaxie IVI
+d’immunologie (IVI) et suppl.
+Responsable de la sécurité biologique de l’IVI.
 
 2.4 Département fédéral de justice et police
 Unité administrative
@@ -1203,6 +1205,11 @@ Collaborateurs scientifiques
 (juristes)
 Spécialistes
 
+Office fédéral des migrations
+En général
+
+Responsables des domaines de direction et suppl.
+Chef Etat-major Conduite de l’office et suppl.
 17
 
 120.4
@@ -1213,11 +1220,6 @@ Sécurité de la Confédération
 
 Fonctions
 
-Office fédéral des migrations
-En général
-
-Responsables des domaines de direction et suppl.
-Chef Etat-major Conduite de l’office et suppl.
 Chef Information et communication et suppl.
 Chefs de division et suppl.
 Collaborateurs ayant accès à des informations et
@@ -1230,7 +1232,6 @@ Assistants des membres de la direction
 Adjoints des chefs de division
 Assistants des chefs de division
 Attachés de migration
-
 Services linguistiques
 
 toutes
@@ -1286,12 +1287,6 @@ Section Management auditions
 
 toutes
 
-18
-
-Contrôles de sécurité relatifs aux personnes
-
-120.4
-
 2.5 Département fédéral de la défense, de la protection de la population
 et des sports
 Unité administrative
@@ -1305,8 +1300,17 @@ Personnel militaire selon l’art. 47 LAAM
 
 SG DDPS
 Support chef DDPS et SG
+18
 
 Secrétaires du chef DDPS et du SG
+
+Contrôles de sécurité relatifs aux personnes
+
+120.4
+
+Unité administrative
+
+Fonctions
 
 Etat-major du chef DDPS
 – Surveillance des services de
@@ -1390,16 +1394,6 @@ Office de l’auditeur en chef
 
 toutes
 
-19
-
-120.4
-
-Unité administrative
-
-Sécurité de la Confédération
-
-Fonctions
-
 Groupement Défense
 Etat-major de l’armée
 
@@ -1419,6 +1413,15 @@ toutes
 Forces aériennes
 
 toutes
+19
+
+120.4
+
+Sécurité de la Confédération
+
+Unité administrative
+
+Fonctions
 
 Base logistique de l’armée
 
@@ -1606,7 +1609,8 @@ Fonctions
 Autorité fédérale de surveillan- Président du conseil d’administration
 ce des marchés financiers
 
-2.7 Département fédéral de l’économie, de la formation et de la recherche
+2.7 Département fédéral de l’économie, de la formation et de la
+recherche
 Unité administrative
 
 Fonctions
@@ -1653,12 +1657,6 @@ Domaine des EPF
 
 Président du Conseil des EPF
 
-EPF Zurich
-
-Collaborateurs ayant accès à des informations et
-du matériel à partir de l’échelon de classification
-CONFIDENTIEL ou à des installations militaires
-des zones protégées 2 ou plus
 23
 
 120.4
@@ -1668,6 +1666,13 @@ Sécurité de la Confédération
 Unité administrative
 
 Fonctions
+
+EPF Zurich
+
+Collaborateurs ayant accès à des informations et
+du matériel à partir de l’échelon de classification
+CONFIDENTIEL ou à des installations militaires
+des zones protégées 2 ou plus
 
 EPF Lausanne
 
@@ -1711,8 +1716,8 @@ du matériel à partir de l’échelon de classification
 CONFIDENTIEL ou à des installations militaires
 des zones protégées 2 ou plus
 
-2.8 Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication
+2.8 Département fédéral de l’environnement, des transports, de
+l’énergie et de la communication
 Unité administrative
 
 Fonctions
