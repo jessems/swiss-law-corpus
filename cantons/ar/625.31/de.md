@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2013-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/819/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-vom 06.04.2004 (Stand 01.06.2013)
+vom 06.04.2004 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -40,6 +40,10 @@ verordnet:
 
 <sup>1</sup> Als Rekurskommission wird das Obergericht eingesetzt. \*
 
+###### Art. 4a \* Pass- und Schriftensperre
+
+<sup>1</sup> Kantonal zuständige richterliche Behörde für die Pass- und Schriftensperre ist die Einzelrichterin oder der Einzelrichter des Obergerichts[^5].
+
 ###### Art. 5 \* …
 
 ###### Art. 6 Inkrafttreten
@@ -55,6 +59,7 @@ Lf. Nr. / Abl. 864
 | 06.04.2004 | 06.04.2004 | Erlass | Erstfassung | 864 |
 | 07.05.2013 | 01.06.2013 | Art. 4 Abs. 1 | geändert | 1252 / 2013, S. 554 |
 | 07.05.2013 | 01.06.2013 | Art. 5 | aufgehoben | 1252 / 2013, S. 554 |
+| 07.01.2014 | 01.01.2014 | Art. 4a | eingefügt | 1265 / 2014, S. 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -62,9 +67,11 @@ Lf. Nr. / Abl. 864
 |---|---|---|---|---|
 | Erlass | 06.04.2004 | 06.04.2004 | Erstfassung | 864 |
 | Art. 4 Abs. 1 | 07.05.2013 | 01.06.2013 | geändert | 1252 / 2013, S. 554 |
+| Art. 4a | 07.01.2014 | 01.01.2014 | eingefügt | 1265 / 2014, S. 6 |
 | Art. 5 | 07.05.2013 | 01.06.2013 | aufgehoben | 1252 / 2013, S. 554 |
 
 [^1]: SR 661
 [^2]: bGS 111.1
 [^3]: Art. 24 Abs. 2 WPEG (SR 661)
 [^4]: Art. 22 Abs. 3 WPEG (SR 661)
+[^5]: Art. 49 Abs. 2 WPEV (SR 661.1)
