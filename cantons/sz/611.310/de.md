@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.310"
 title: "Gesetz über Beiträge an Schulanlagen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/83978/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17003"
 format: "pdf-layout"
 ---
@@ -13,11 +13,7 @@ format: "pdf-layout"
 
 (Vom 26. November 1986)
 
-Der Kantonsrat des Kantons Schwyz,
-
-nach Einsicht in Bericht und Vorlage des Regierungsrates,
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 
 # I. Allgemeine Bestimmungen
 
@@ -89,19 +85,19 @@ Der Regierungsrat beschliesst über die definitive Zusicherung des Baubeitrages.
 
 # IV. Schlussbestimmungen
 
-###### § 13[^11] Übergangsbestimmung zur Teilrevision 2012
+###### § 13<sup>11</sup> Übergangsbestimmung zur Änderung vom 17. April 2013
 
-Vor dem Inkrafttreten dieser Gesetzesänderung zugesicherte Kantonsbeiträge werden nach den bisherigen Bestimmungen und beitragsberechtigten Kosten ausgerichtet.
+Vor dem Inkrafttreten dieses Erlasses zugesicherte Kantonsbeiträge werden nach den bisherigen Bestimmungen und beitragsberechtigten Kosten ausgerichtet.
 
-###### § 14 Inkraftsetzung, Vollzug
+###### § 14[^12] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12] Er ist mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^13] Er ist mit dem Vollzug beauftragt.
 
-[^1]: GS 17-617 mit Änderungen vom 27. Oktober 1993 (GS 18-358), vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281) und vom 17. April 2013 (GS 23-76).
+[^1]: GS 17-617 mit Änderungen vom 27. Oktober 1993 (GS 18-358), vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281), vom 17. April 2013 (GS 23-76) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Abs. 2 in der Fassung vom 7. Februar 2001; Abs. 1 und 3 in der Fassung vom 17. April 2013.
 [^3]: Überschrift in der Fassung vom 27. Oktober 1993; Abs. 1 in der Fassung vom, Abs. 2 und 3 aufgehoben am 17. April 2013.
 [^4]: Aufgehoben am 27. Oktober 1993.
@@ -111,5 +107,6 @@ Vor dem Inkrafttreten dieser Gesetzesänderung zugesicherte Kantonsbeiträge wer
 [^8]: Überschrift und Abs. 1 in der Fassung vom 17. April 2013.
 [^9]: Aufgehoben am 17. April 2013.
 [^10]: Aufgehoben am 17. April 2013.
-[^11]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 17. April 2013.
-[^12]: 1. Januar 1987 (GS 17-620); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (Abl 1993 1585), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 17. April 2013 am 1. August 2013 (Abl 2013 1922) in Kraft getreten.
+[^11]: <sup>1</sup>Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013; Abs. 2 aufgehoben am 17. April 2013.
+[^12]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^13]: 1. Januar 1987 (GS 17-620); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (Abl 1993 1585), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 17. April 2013 am 1. August 2013 (Abl 2013 1922) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
