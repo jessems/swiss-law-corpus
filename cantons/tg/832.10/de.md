@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86800/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Krankenversicherung
-vom 20. Dezember 2011 (Stand 1. Januar 2013)
+vom 20. Dezember 2011 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,6 +24,7 @@ Zuständigkeit
 1 Das Departement für Finanzen und Soziales leitet und beaufsichtigt den Vollzug.
 2 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Gesundheitsamt. Dieses erteilt den beauftragten Stellen die erforderlichen Weisungen.
 3 Für den Vollzug der Bestimmungen über die Versicherungspflicht sind die Krankenkassen-Kontrollstellen der Gemeinden zuständig.
+4 Die kantonale Ausgleichskasse führt Mandate aufgrund individueller Leistungsvereinbarungen in der Durchführung der Prämienverbilligung und in der Pflegefinanzierung aus. *
 
 2. Versicherungspflicht
 § 3
@@ -33,7 +34,6 @@ ist auf eine angemessene Verteilung auf die Versicherer zu achten.
 § 4
 Zuständige kantonale Behörde
 1 Das Departement bestimmt die zuständige kantonale Behörde sowie die Revisionsstelle gemäss Artikel 64a KVG. Es kann als kantonale Behörde eine Gemeinde beauftragen.
-
 1)
 2)
 
@@ -50,8 +50,8 @@ RRV Krankenversicherung (TG KVV)
 
 § 5
 Verlustscheine und gleichwertige Rechtstitel
-1 Als Verlustscheine und einem Verlustschein gleichwertige Rechtstitel im Sinne
-von Artikel 64a KVG1) gelten:
+1 Als Verlustscheine und einem Verlustschein gleichwertige Rechtstitel im Sinne von
+Artikel 64a KVG1) gelten:
 1.
 definitiver Verlustschein nach Artikel 149 beziehungsweise 265 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)2);
 2.
@@ -66,13 +66,15 @@ behördliche Insolvenzbestätigung aus Ländern der Europäischen Union, Island 
 5.
 behördliche Bestätigung betreffend Ausschlagung der Erbschaft;
 6.
-Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven
-gemäss Artikel 230 SchKG.
+Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven gemäss Artikel 230 SchKG.
 § 6
 Beiträge an Verlustscheine und gleichwertige Rechtstitel
 1 Die Wohnsitz- oder Aufenthaltsgemeinde des Versicherten übernimmt nach Massgabe des KVG die in der Schlussabrechnung des Versicherers ausgewiesenen Forderungen aus der obligatorischen Krankenpflegeversicherung, die zur Ausstellung eines Verlustscheins geführt haben.
 2 Rückvergütungen gemäss Artikel 64a Absatz 5 KVG werden Gemeinden erstattet,
 die Forderungen gemäss Absatz 1 übernommen haben.
+3 Die Wohnsitz- oder Aufenthaltsgemeinde, die Forderungen gemäss Absatz 1 übernommen hat, hat gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im
+Kanton das Rückgriffsrecht anteilmässig für dort entstandene Forderungen, die in
+den Verlustscheinen und gleichwertigen Rechtstiteln zusammengefasst wurden. *
 § 7
 Aufhebung von Leistungsaufschüben
 1 Übernimmt die Wohnsitz- oder Aufenthaltsgemeinde die gesamten ausstehenden
@@ -97,9 +99,7 @@ Beiträge aus der Prämienverbilligung
 1 Zur Abgeltung der von den Gemeinden übernommenen Ausstände von Versicherten wird aus den Mitteln der Prämienverbilligung ein vom Regierungsrat jährlich
 festzulegender Betrag zur Verfügung gestellt. An die Beiträge der Gemeinden für
 Verlustscheine und gleichwertige Rechtstitel erfolgt keine Mitfinanzierung.
-2 Den Gemeinden werden höchstens zwei Drittel ihrer Aufwendungen ersetzt. Liegt
-der rechnerische Zweidrittelanteil über dem Betrag gemäss Absatz 1, werden die
-Gemeinden für ihre Aufwendungen anteilmässig entschädigt.
+2 Liegen die Aufwendungen der Gemeinden über dem Betrag gemäss Absatz 1, werden die Gemeinden für ihre Aufwendungen anteilmässig entschädigt. *
 3 Die Gemeinden reichen dem Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen Aufwendungen bis zum 15. Januar des Folgejahres ein.
 § 9
 Datenpool
@@ -114,12 +114,10 @@ das Gesundheitsamt und der Datenschutzbeauftragte.
 und Zahnärztinnen.
 § 10
 Datenerfassung
-1 Der Versicherer meldet der kantonalen Behörde Schuldner und Schuldnerinnen
-von Forderungen aus der obligatorischen Krankenpflegeversicherung spätestens bei
-Anhebung der Betreibung.
-2 Die kantonale Behörde erfasst die Betroffenen im Datenpool und erstattet dem
-Versicherer Meldung. Sie setzt die zuständige Gemeinde über die Erfassung sowie
-den Leistungsaufschub des Versicherers in Kenntnis.
+1 Der Versicherer meldet der kantonalen Behörde Schuldner und Schuldnerinnen von
+Forderungen aus der obligatorischen Krankenpflegeversicherung spätestens bei Anhebung der Betreibung.
+2 Die kantonale Behörde erfasst die Betroffenen im Datenpool und erstattet dem Versicherer Meldung. Sie setzt die zuständige Gemeinde über die Erfassung sowie den
+Leistungsaufschub des Versicherers in Kenntnis.
 3 Die kantonale Behörde übermittelt der Gemeinde elektronisch die Meldung des
 Versicherers über die Aufhebung des Leistungsaufschubs.
 4 Die Wohn- oder Aufenthaltsgemeinde ist für die vollständige Erfassung und die
@@ -145,7 +143,8 @@ Sie betreiben ein Case Management mit dem Ziel, den Versicherungsschutz wiederhe
 § 12
 Verlustscheine
 1 Die kantonale Behörde erfasst die Verlustscheinmeldungen der Versicherer im Datenpool.
-2 Sie übermittelt dem Gesundheitsamt jeweils bis zum 10. April die Schlussabrechnung über die im Vorjahr angefallenen Verlustscheine und gleichwertigen Rechtstitel zur Weiterverrechnung an die Gemeinden.
+2 Sie übermittelt dem Gesundheitsamt jeweils bis zum 10. April die Schlussabrechnung über die im Vorjahr angefallenen Verlustscheine und gleichwertigen Rechtstitel
+zur Weiterverrechnung an die Gemeinden.
 § 13
 Ausstand
 1 Leistungserbringer, die es im Sinne von Artikel 44 Absatz 2 KVG1) ablehnen, gesetzliche Leistungen zu erbringen, haben dies dem Gesundheitsamt zu melden.
@@ -160,15 +159,15 @@ Fr. 1 680.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu 100 %;
 Fr. 1 260.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu 100 %;
 3.
 Fr. 840.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu 100 %;
-4.
-Fr. 630.– für Kinder;
-5.
-Fr. 3 042.– für erwachsene Sozialhilfeempfänger.
+4. * Fr. 828.– für Kinder bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
+100 % und ohne steuerbares Vermögen der Eltern;
+5. * Fr. 516.– für Kinder bis zum Steuerbetrag von Fr. 1 600.– einfache Steuer zu
+100 % und ohne steuerbares Vermögen der Eltern;
+6. * Fr. 3 024.– für erwachsene Sozialhilfeempfänger;
+7. * Fr. 828.– für Sozialhilfeempfänger bis zum 18. Altersjahr.
 § 15
 Bemessung für Niedergelassene und Jahresaufenthalter
 1 Solange keine definitive Einschätzung vorliegt, wird die Prämienverbilligung aufgrund der vorjährigen provisorischen Steuerrechnung bemessen.
-2 Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person spätestens innert
-30 Tagen seit Rechtskraft der Schlussrechnung eine Neubemessung der Prämienverbilligung verlangen. Differenzbeträge von weniger als Fr. 30.– werden weder ausbezahlt noch zurückgefordert.
 
 1)
 
@@ -179,6 +178,10 @@ SR 832.10
 RRV Krankenversicherung (TG KVV)
 
 832.10
+
+Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person spätestens innert
+30 Tagen seit Rechtskraft der Schlussrechnung eine Neubemessung der Prämienverbilligung verlangen. Differenzbeträge von weniger als Fr. 30.– werden weder ausbezahlt noch zurückgefordert.
+2
 
 § 16
 Bemessung für Kurzaufenthalter und Grenzgänger
@@ -195,22 +198,18 @@ abzustellen.
 Vermögens die volle Mitwirkungs- und Beweispflicht.
 § 17
 Prämienverbilligung bei Zahlungsausständen
-1 Die Wohnsitz- oder Aufenthaltsgemeinde kann die Prämienverbilligung von Anspruchsberechtigten mit ausstehenden Prämien direkt beantragen und dem Versicherer zur Deckung der Ausstände überweisen.
+1 Die Wohnsitz- oder Aufenthaltsgemeinde kann die Prämienverbilligung von Anspruchsberechtigten mit ausstehenden Prämien direkt beantragen und durch die
+kantonale Ausgleichskasse dem Versicherer zur Deckung der Ausstände überweisen
+lassen. *
 2 Reicht eine berechtigte Person mit ausstehenden Prämien ihren Antrag nicht oder
-unvollständig ein, kann die Wohnsitz- oder Aufenthaltsgemeinde die Prämienverbilligung beantragen und direkt dem Versicherer zur Deckung der Ausstände überwei sen.
+unvollständig ein, kann die Wohnsitz- oder Aufenthaltsgemeinde die Prämienverbilligung beantragen und durch die kantonale Ausgleichskasse direkt dem Versicherer
+zur Deckung der Ausstände überweisen lassen. *
 § 18
 Kinder und junge Erwachsene in Ausbildung
-1 Versicherte Kinder, deren Eltern ein steuerbares Vermögen ausweisen, erhalten
-keine Prämienverbilligung.
+1 Versicherte Kinder, deren Eltern ein steuerbares Vermögen ausweisen, erhalten keine Prämienverbilligung.
 2 Der Prämienverbilligungsanspruch für Kinder beträgt 50 % der effektiven Prämie,
 maximal jedoch 50 % der vom Eidgenössischen Departement des Innern errechneten
 kantonalen Durchschnittsprämie für Kinder.
-3 Junge Erwachsene mit einem Steuerbetrag von maximal Fr. 800.– einfache Steuer
-zu 100 %, welche das 18., aber noch nicht das 25. Altersjahr vollendet und sich am
-Ende des Jahres, für das die Prämienverbilligung geltend gemacht wird, in einer
-Ausbildung im Sinne des kantonalen Steuerrechts befunden haben, haben Anspruch
-auf eine Verbilligung von 50 % der effektiven Prämie, maximal von 50 % der vom
-Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie von Fr. 3 852.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 15 Absatz 2. *
 
 5
 
@@ -218,17 +217,24 @@ Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprä
 
 RRV Krankenversicherung (TG KVV)
 
+Junge Erwachsene mit einem Steuerbetrag von maximal Fr. 800.– einfache Steuer
+zu 100 %, welche das 18., aber noch nicht das 25. Altersjahr vollendet und sich am
+Ende des Jahres, für das die Prämienverbilligung geltend gemacht wird, in einer
+Ausbildung im Sinne des kantonalen Steuerrechts befunden haben, haben Anspruch
+auf eine Verbilligung von 50 % der effektiven Prämie, maximal von 50 % der vom
+Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie von Fr. 3 948.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 15 Absatz 2. *
+3
+
 § 19
 Sozialhilfeempfänger
-1 Die
-Versicherungsprämien für Sozialhilfeempfänger werden von der Gemeindefürsorge übernommen. Das kantonale Amt für AHV und IV erstattet die Prämienverbilligung den Berechtigten oder der Gemeinde.
+1 Die Prämien der obligatorischen Krankenversicherung für Sozialhilfeempfänger
+werden von der Gemeindefürsorge übernommen. Die Prämienverbilligung ist anzurechnen. *
 § 20
 Empfänger von Ergänzungsleistungen
-1 Das kantonale Amt für AHV und IV stellt den Gemeinden zu Beginn des Jahres
-eine Liste der Empfänger und Empfängerinnen von Ergänzungsleistungen zur AHV
-und IV zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung
-nach den §§ 4 und 5 des Gesetzes aus.
-2 Das Amt erstattet den Empfängern die Prämie monatlich im Ausmass der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien.
+1 Die kantonale Ausgleichskasse stellt den Gemeinden zu Beginn des Jahres die Da ten der Empfänger und Empfängerinnen von Ergänzungsleistungen zur AHV und IV
+zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung nach
+§§ 4 und 5 des Gesetzes aus. *
+2 Die kantonale Ausgleichskasse erstattet den Versicherern zu Gunsten der Empfänger und Empfängerinnen die Prämie monatlich im Ausmass der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien. *
 § 21
 Anspruch von Niedergelassenen und Jahresaufenthaltern
 1 Die Ansprüche von Personen, die Sozialhilfe oder Ergänzungsleistungen zur
@@ -239,13 +245,6 @@ lebt der Anspruch einer versicherten Person unter den Voraussetzungen gemäss
 3 Der Anspruch erlischt für die Zeit der Sistierung der Versicherungspflicht gemäss
 Artikel 3 Absatz 4 des Bundesgesetzes1). Die Rückforderung richtet sich nach § 12
 des Gesetzes.
-§ 22
-Anspruch von Kurzaufenthaltern und Grenzgängern
-1 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
-grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
-2 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
-grundversichert sind und Leistungen aus der schweizerischen Arbeitslosenversicherung erhalten, verfällt der Anspruch auf Prämienverbilligung mit dem Erlöschen der
-Versicherungspflicht.
 
 1)
 
@@ -257,20 +256,34 @@ RRV Krankenversicherung (TG KVV)
 
 832.10
 
-Kurzaufenthalter haben den Antrag auf die Prämienverbilligung bis spätestens 30
-Tage vor Ablauf der Aufenthaltsbewilligung beziehungsweise bis spätestens 30
-Tage vor ihrer Abreise ins Ausland zu stellen, ansonsten der Anspruch auf die Prämienverbilligung verfällt.
+§ 22
+Anspruch von Kurzaufenthaltern und Grenzgängern
+1 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
+grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
+2 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
+grundversichert sind und Leistungen aus der schweizerischen Arbeitslosenversicherung erhalten, verfällt der Anspruch auf Prämienverbilligung mit dem Erlöschen der
+Versicherungspflicht.
+3 Kurzaufenthalter haben den Antrag auf die Prämienverbilligung bis spätestens 30
+Tage vor Ablauf der Aufenthaltsbewilligung beziehungsweise bis spätestens 30 Tage
+vor ihrer Abreise ins Ausland zu stellen, ansonsten der Anspruch auf die Prämienverbilligung verfällt.
 4 Grenzgänger haben den Antrag auf die Prämienverbilligung bis zum 31. Dezember
 des Jahres zu stellen, für das die Prämienverbilligung geltend gemacht wird. Mit Ablauf dieser Frist verfällt der Anspruch auf die Prämienverbilligung.
-3
-
 § 23
 Fehlender Wohnsitz in der Schweiz
 1 Personen ohne Wohnsitz in der Schweiz, die gemäss KVG bei einem Schweizer
 Krankenversicherer obligatorisch grundversichert sind, haben Anspruch auf Prämienverbilligung, sofern sie die Anspruchsvoraussetzungen im Sinne dieser Verordnung erfüllen und bei der zuständigen Gemeinde einen Antrag auf Prämienverbilligung stellen.
 § 24
-Abrechnung
-1 Der Kanton stellt den Gemeinden Rechnung über den Gemeindeanteil der ausgerichteten Prämienverbilligungen.
+Auszahlung und Abrechnung *
+1 Die Prämienverbilligung für 2014 und die nachfolgenden Jahre wird an die Versicherer ausgerichtet. Der Versicherer meldet jährlich bis zum 31. Januar den ge samten aktuellen Versichertenbestand mittels Datenaustauschplattform Sedex an die
+kantonale Ausgleichskasse. *
+2 Der Versicherer legt der kantonalen Ausgleichskasse bis zum 31. Januar des Folgejahres die Jahresrechnung vor. Die Rechnung umfasst sämtliche Zahlungen und Gutschriften des Kalenderjahres. *
+3 Der Kanton stellt den Gemeinden Rechnung über den Gemeindeanteil der ausgerichteten Prämienverbilligungen. *
+
+7
+
+832.10
+
+RRV Krankenversicherung (TG KVV)
 
 4. Pflegefinanzierung
 4.1. Stationäre Pflegeversorgung im Pflegeheim
@@ -281,20 +294,12 @@ Pflegeheimliste
 Rechnungslegung
 1 Die Pflegeheime führen eine Leistungserfassung sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Zur Ermittlung
 der Kosten für die Anlagenutzung ist eine Anlagebuchhaltung zu führen. Für die
-Rechnungslegung ist das aktuelle Handbuch des Branchenverbandes Curaviva massgebend.
-
-7
-
-832.10
-
-RRV Krankenversicherung (TG KVV)
-
-Dem Kostenträger der Pflege dürfen nur Leistungen der Pflege gemäss Artikel 25a Absatz 1 KVG1) zugeordnet werden. Leistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG sind separat als zusätzlicher Kostenträger
+Rechnungslegung ist das aktuelle Handbuch des Branchenverbandes Curaviva
+massgebend.
+2 Dem Kostenträger der Pflege dürfen nur Leistungen der Pflege gemäss Artikel 25a Absatz 1 KVG1) zugeordnet werden. Leistungen der Akut- und Übergangspflege gemäss Artikel 25a Absatz 2 KVG sind separat als zusätzlicher Kostenträger
 auszuweisen.
 3 Das Departement legt ein einheitliches Formular für die Kostenrechnung sowie den
 anwendbaren Verteilschlüssel für die Abgrenzung der direkten und indirekten Pflegekosten von den nicht anrechenbaren Kosten fest.
-2
-
 § 27
 Bedarfserfassungssysteme
 1 Die Pflegeheime verwenden für die Bedarfserfassung der stationären Langzeitpflege die aktuellen Bedarfsabklärungssysteme BESA oder RAI / RUG NH.
@@ -306,11 +311,6 @@ und die Vergleichbarkeit der Heime notwendigen Daten kostenlos bekannt zu geben.
 gemäss Artikel 22a KVG bis zum 30. April des dem Geschäftsjahr folgenden Jahres
 einzureichen. *
 3 Auf Anfrage sind dem Gesundheitsamt weitere Daten, wie Bilanz und Erfolgsrechnung, zur Überprüfung der Kostenrechnung und Kostenentwicklung sowie der wirtschaftlichen und effizienten Leistungserbringung in der erforderlichen Qualität bekannt zu geben.
-4 Leistungserbringern, welche die Datenbekanntgabe verweigern, werden die Normkostenbeiträge nach vorangegangener Verwarnung um bis zu 20 % gekürzt. Die dadurch ungedeckten Kosten dürfen nicht dem Leistungsbezüger oder der Leistungsbezügerin auferlegt werden.
-§ 29
-Datenveröffentlichung
-1 Betriebsbezogene Daten können veröffentlicht werden, soweit diese zur Vergleichbarkeit der Pflegeheime in Bezug auf Angebot, Kosten und Qualität und zur Information der Bevölkerung erforderlich sind.
-2 Es können insbesondere Daten über den Rechtsträger, die Rechtsform, das Leistungsangebot, die Pflegeleistungen, die Kosten der Pflege- und Betreuungsleistungen sowie der Hotellerie und das Verhältnis zwischen Fach- und Verwaltungspersonal sowie übrigem Personal veröffentlicht werden.
 
 1)
 
@@ -322,6 +322,13 @@ RRV Krankenversicherung (TG KVV)
 
 832.10
 
+Leistungserbringern, welche die Datenbekanntgabe verweigern, werden die Normkostenbeiträge nach vorangegangener Verwarnung um bis zu 20 % gekürzt. Die dadurch ungedeckten Kosten dürfen nicht dem Leistungsbezüger oder der Leistungsbezügerin auferlegt werden.
+4
+
+§ 29
+Datenveröffentlichung
+1 Betriebsbezogene Daten können veröffentlicht werden, soweit diese zur Vergleichbarkeit der Pflegeheime in Bezug auf Angebot, Kosten und Qualität und zur Information der Bevölkerung erforderlich sind.
+2 Es können insbesondere Daten über den Rechtsträger, die Rechtsform, das Leis tungsangebot, die Pflegeleistungen, die Kosten der Pflege- und Betreuungsleistungen sowie der Hotellerie und das Verhältnis zwischen Fach- und Verwaltungspersonal sowie übrigem Personal veröffentlicht werden.
 § 30
 Festlegung der Normkostenbeiträge
 1 Für die Abgeltung der Pflegerestkosten im Pflegeheim gelten die pauschalierten
@@ -347,15 +354,6 @@ Zuständigkeit
 1 Die kantonale Ausgleichskasse ist für die Festsetzung, Auszahlung und allfällige
 Rückforderung der Restfinanzierungsbeiträge für stationäre Pflegeleistungen im
 Pflegeheim zuständig.
-2 Der Kanton trägt die Kosten der kantonalen Ausgleichskasse, die Gemeinden die
-Kosten der AHV-Gemeindezweigstellen.
-§ 33
-Geltendmachung
-1 Gesuche um Ausrichtung der Restfinanzierung sind schriftlich bei der AHV-Gemeindezweigstelle am Wohnsitz des Leistungsbezügers oder der Leistungsbezügerin
-einzureichen.
-2 Für die monatliche Weitergewährung der Restfinanzierung muss jeweils die Rechnung des Pflegeheims bei der kantonalen Ausgleichskasse eingereicht werden.
-3 Bezieht der Gesuchsteller oder die Gesuchstellerin Ergänzungsleistungen oder werden solche beantragt, wird die monatliche Restfinanzierung zusätzlich zu den Ergänzungsleistungen ausgerichtet. Sofern aufgrund der Prüfung kein Anspruch auf Ergänzungsleistungen besteht, ist die EL-Anmeldung als Gesuch um Ausrichtung der
-Restfinanzierung zu betrachten.
 
 9
 
@@ -363,6 +361,16 @@ Restfinanzierung zu betrachten.
 
 RRV Krankenversicherung (TG KVV)
 
+Der Kanton trägt die Kosten der kantonalen Ausgleichskasse, die Gemeinden die
+Kosten der AHV-Gemeindezweigstellen.
+2
+
+§ 33
+Geltendmachung
+1 Gesuche um Ausrichtung der Restfinanzierung sind schriftlich bei der AHVGemeindezweigstelle am Wohnsitz des Leistungsbezügers oder der Leistungsbezügerin einzureichen.
+2 Für die monatliche Weitergewährung der Restfinanzierung muss jeweils die Rechnung des Pflegeheims bei der kantonalen Ausgleichskasse eingereicht werden.
+3 Bezieht der Gesuchsteller oder die Gesuchstellerin Ergänzungsleistungen oder werden solche beantragt, wird die monatliche Restfinanzierung zusätzlich zu den Ergänzungsleistungen ausgerichtet. Sofern aufgrund der Prüfung kein Anspruch auf Ergänzungsleistungen besteht, ist die EL-Anmeldung als Gesuch um Ausrichtung der
+Restfinanzierung zu betrachten.
 § 34
 Auskunft
 1 Personen, die Leistungen der Restkostenfinanzierung beanspruchen, haben alle
@@ -383,22 +391,17 @@ Abrechnung gegenüber den Gemeinden
 1 Die kantonale Ausgleichskasse erstellt die Schlussabrechnung über die Restfinanzierung pro Kalenderjahr zuhanden des Departementes für Finanzen und Soziales jeweils bis zum 31. Januar. Für die Abrechnung gegenüber den Gemeinden sind die
 tatsächlich ausbezahlten Beträge pro Kalenderjahr massgebend.
 
-4.2. Ambulante Pflege sowie Hilfe und Betreuung
-§ 39 *
-Spitexorganisationen
-1 Die privaten oder öffentlich-rechtlichen Spitexorganisationen oder gemeindeeigene
-Spitexdienste sowie die Tagesheime, Tages- und Nachtstrukturen werden als Leistungserbringer im Sinne des KVG1) zugelassen, sofern sie über eine gesundheitspolizeiliche Bewilligung verfügen.
-
-1)
-
 10
-
-SR 832.10
 
 RRV Krankenversicherung (TG KVV)
 
 832.10
 
+4.2. Ambulante Pflege sowie Hilfe und Betreuung
+§ 39 *
+Spitexorganisationen
+1 Die privaten oder öffentlich-rechtlichen Spitexorganisationen oder gemeindeeigene
+Spitexdienste sowie die Tagesheime, Tages- und Nachtstrukturen werden als Leistungserbringer im Sinne des KVG1) zugelassen, sofern sie über eine gesundheitspolizeiliche Bewilligung verfügen.
 § 40
 Rechnungslegung
 1 Leistungserbringer der ambulanten Pflege führen eine Leistungserfassung und eine
@@ -420,12 +423,10 @@ Artikel 22a KVG, kostenlos bekannt zu geben.
 Datenveröffentlichung
 1 Betriebsbezogene Daten können veröffentlicht werden, soweit diese zur Vergleichbarkeit der Leistungserbringer in Bezug auf Angebot, Kosten und Qualität und zur
 Information der Bevölkerung erforderlich sind.
-2 Es können insbesondere Daten über den Rechtsträger, die Rechtsform, das Leistungsangebot, die Leistungen und die Pflegetage, die Kosten der Pflegeleistungen
-sowie der Hilfe zu Hause und das Verhältnis zwischen Fach- und Verwaltungspersonal sowie übrigem Personal veröffentlicht werden.
-§ 44
-Mindestbeiträge der Gemeinden an die Leistungserbringer *
-1 Der Mindestbeitrag pro Aufenthaltstag im Tagesheim beträgt Fr. 60.–, in einer bewilligten Tages- und Nachtstruktur im Pflegeheim Fr. 40.–.
-2 Der Mindestbeitrag pro ausgelieferte Mahlzeit beträgt einen Franken.
+
+1)
+
+SR 832.10
 
 11
 
@@ -433,9 +434,17 @@ Mindestbeiträge der Gemeinden an die Leistungserbringer *
 
 RRV Krankenversicherung (TG KVV)
 
-Der Mindestbeitrag für den Entlastungsdienst beträgt pro Betreuungsstunde im
-Durchschnitt Fr. 12.–. Die Gemeinden können mit den Entlastungsdiensten abgestufte Tarife vereinbaren, welche die wirtschaftliche Leistungsfähigkeit des Bezügers oder der Bezügerin berücksichtigen.
-3
+Es können insbesondere Daten über den Rechtsträger, die Rechtsform, das Leis tungsangebot, die Leistungen und die Pflegetage, die Kosten der Pflegeleistungen
+sowie der Hilfe zu Hause und das Verhältnis zwischen Fach- und Verwaltungspersonal sowie übrigem Personal veröffentlicht werden.
+2
+
+§ 44
+Mindestbeiträge der Gemeinden an die Leistungserbringer *
+1 Der Mindestbeitrag pro Aufenthaltstag im Tagesheim beträgt Fr. 60.–, in einer bewilligten Tages- und Nachtstruktur im Pflegeheim Fr. 40.–.
+2 Der Mindestbeitrag pro ausgelieferte Mahlzeit beträgt einen Franken.
+3 Der Mindestbeitrag für den Entlastungsdienst beträgt pro Betreuungsstunde im
+Durchschnitt Fr. 12.–. Die Gemeinden können mit den Entlastungsdiensten abgestufte Tarife vereinbaren, welche die wirtschaftliche Leistungsfähigkeit des Bezügers
+oder der Bezügerin berücksichtigen.
 
 4.3. Akut- und Übergangspflege
 § 45
@@ -456,6 +465,13 @@ der Patient oder die Patientin benötigt zur weiteren Genesung oder zur Erhöhun
 Pflege durch eine diplomierte Pflegefachperson.
 2 Die Anordnung der Akut- und Übergangspflege beinhaltet die für die Genesung
 und Erhöhung der Selbstpflegekompetenzen erforderlichen Massnahmen.
+
+12
+
+RRV Krankenversicherung (TG KVV)
+
+832.10
+
 § 47
 Leistungserbringer
 1 Zur Erbringung von Leistungen der Akut- und Übergangspflege ist eine Zusatzbewilligung zur kantonalen Berufsausübungsbewilligung als Pflegefachfrau oder Pflegefachmann, zur kantonalen Bewilligung als Spitexorganisation oder zur kantonalen
@@ -468,15 +484,7 @@ die Fort- und Weiterbildung gewährleistet ist,
 3.
 die Erbringung der Akut- und Übergangspflege örtlich, zeitlich, sachlich und
 personell in einem Konzept geregelt ist und
-
-12
-
-RRV Krankenversicherung (TG KVV)
-
-832.10
-
 4.
-
 die Zusammenarbeit mit der örtlichen Spitex, den Pflegeheimen, den betreuenden Ärzten sowie den Spitälern sichergestellt ist.
 3 Das Departement regelt die Einzelheiten.
 § 48
@@ -498,16 +506,18 @@ Bedarfsfall nur für Heimbewohner und Heimbewohnerinnen anbieten, welche bereits
 Anteil an der Akut- und Übergangspflege
 1 Der Anteil der öffentlichen Hand an der Akut- und Übergangspflege wird auf 55 %
 festgesetzt.
-2 Der Leistungserbringer stellt dem Kanton quartalsweise eine detaillierte Sammel rechnung zu und weist die auf Kanton und Versicherer entfallenden Anteile je ge sondert aus. Die Einzelrechnungen sind beizulegen.
-3 Der Leistungserbringer gibt dem Kanton alle Angaben bekannt, die er benötigt, um
-die Berechnung der Vergütung und die Wirtschaftlichkeit der Leistung überprüfen
-zu können.
 
 13
 
 832.10
 
 RRV Krankenversicherung (TG KVV)
+
+Der Leistungserbringer stellt dem Kanton quartalsweise eine detaillierte Sammel rechnung zu und weist die auf Kanton und Versicherer entfallenden Anteile je geson dert aus. Die Einzelrechnungen sind beizulegen.
+3 Der Leistungserbringer gibt dem Kanton alle Angaben bekannt, die er benötigt, um
+die Berechnung der Vergütung und die Wirtschaftlichkeit der Leistung überprüfen zu
+können.
+2
 
 5. Spitalplanung und Spitalfinanzierung
 5.1. Spitalplanung
@@ -537,13 +547,6 @@ Qualitätsmanagement und Berichtswesen;
 Vorgehen und Massnahmen bei Nichteinhaltung von Teilen des Leistungsauftrages oder der Leistungserbringung gemäss Spitalliste und Richtlinien;
 5.
 Finanzierungsmodalitäten.
-2 Die Leistungsaufträge werden den Trägerschaften der Leistungserbringer erteilt.
-Sie sind an den zugelassenen Standorten gemäss gesundheitspolizeilicher Bewilligung zu erbringen. Eine Verlegung des Standortes bedingt die Zustimmung des Departementes.
-3 Die Listenspitäler erbringen ihre Leistungen in der Regel nur auf Zuweisung durch
-die niedergelassenen Ärzte und Ärztinnen.
-4 Kann der Leistungsauftrag nicht mehr oder nicht vollumfänglich erfüllt werden, ist
-das Departement umgehend zu informieren. Dieses ordnet die nötigen Massnahmen
-an.
 
 14
 
@@ -551,14 +554,21 @@ RRV Krankenversicherung (TG KVV)
 
 832.10
 
-Die Rückgabe von Leistungsaufträgen oder einzelnen Leistungsgruppen ist nur aus
+Die Leistungsaufträge werden den Trägerschaften der Leistungserbringer erteilt.
+Sie sind an den zugelassenen Standorten gemäss gesundheitspolizeilicher Bewilligung zu erbringen. Eine Verlegung des Standortes bedingt die Zustimmung des Departementes.
+3 Die Listenspitäler erbringen ihre Leistungen in der Regel nur auf Zuweisung durch
+die niedergelassenen Ärzte und Ärztinnen.
+4 Kann der Leistungsauftrag nicht mehr oder nicht vollumfänglich erfüllt werden, ist
+das Departement umgehend zu informieren. Dieses ordnet die nötigen Massnahmen
+an.
+5 Die Rückgabe von Leistungsaufträgen oder einzelnen Leistungsgruppen ist nur aus
 wichtigen Gründen zulässig. Sie kann nach schriftlicher Ankündigung an das Departement mit einer Frist von mindestens zwölf Monaten auf den 31. Dezember des
 Folgejahres erfolgen, in der Regel nur auf den Zeitpunkt des Ablaufs des vierjährigen Leistungsauftrags.
 6 Als Verstösse gegen den Leistungsauftrag gelten insbesondere Qualitätsmängel in
 einzelnen Leistungsgruppen, Nichterfüllen von Anforderungen der Aufsichtsinstanzen oder wiederholte Unterlassung der fristgerechten Einreichung von Unterlagen.
 7 Der Entzug oder die Sistierung der gesundheitspolizeilichen Bewilligung führen
 gleichzeitig zum Entzug oder zur Sistierung des Leistungsauftrags.
-5
+2
 
 § 54
 Aufnahme- und Behandlungspflicht
@@ -571,14 +581,6 @@ an ausschliesslich grundversicherte Thurgauer Patienten und Patientinnen zu erbr
 365 Tagen entspricht. Nach Um- und Erweiterungsbauten ist der durchschnittliche
 Mindestanteil anteilsmässig zu steigern. Der Mindestanteil wird vom Gesundheitsamt unter Berücksichtigung des kantonalen Bedarfs neu festgelegt.
 4 Die Kantonsspitäler Münsterlingen und Frauenfeld sowie die Psychiatrischen Kliniken Clienia Littenheid AG und PKM Münsterlingen haben eine umfassende Aufnahme- und Behandlungspflicht für die Thurgauer Wohnbevölkerung.
-§ 55
-Mindestfallzahlen
-1 Es gelten die in den Weisungen des Regierungsrates zur Erteilung einer gesundheitspolizeilichen Bewilligung festgelegten Mindestfallzahlen pro Jahr und Leistungsgruppe.
-2 Bei Unterschreitung der Mindestfallzahlen über zwei Jahre in Folge respektive bei
-drei von fünf aufeinander folgenden Jahren überprüft das Departement den Leistungsauftrag.
-§ 56
-Referenztarife
-1 Die Referenztarife werden für die Akutsomatik, die Psychiatrie und die Rehabilitation einzeln festgelegt.
 
 15
 
@@ -586,13 +588,19 @@ Referenztarife
 
 RRV Krankenversicherung (TG KVV)
 
-Die Referenztarife orientieren sich an den mit den Patientenströmen gewichteten
+§ 55
+Mindestfallzahlen
+1 Es gelten die in den Weisungen des Regierungsrates zur Erteilung einer gesund heitspolizeilichen Bewilligung festgelegten Mindestfallzahlen pro Jahr und Leistungsgruppe.
+2 Bei Unterschreitung der Mindestfallzahlen über zwei Jahre in Folge respektive bei
+drei von fünf aufeinander folgenden Jahren überprüft das Departement den Leistungsauftrag.
+§ 56
+Referenztarife
+1 Die Referenztarife werden für die Akutsomatik, die Psychiatrie und die Rehabilitation einzeln festgelegt.
+2 Die Referenztarife orientieren sich an den mit den Patientenströmen gewichteten
 Tarifen der relevanten kantonalen Listenspitäler. Als relevant gilt ein Spital dann,
 wenn der kantonale Bedarf mehrheitlich durch dieses Spital erbracht wird. In der
 Regel sind dies die kantonalen Listenspitäler mit Standort im Kanton.
 3 Die Referenztarife werden auf der Homepage des Gesundheitsamtes publiziert.
-2
-
 § 57
 Daten
 1 Die Listenspitäler haben dem Gesundheitsamt die gemäss Artikel 22a Absatz 1
@@ -606,12 +614,6 @@ Hplus (Rekole) verbindlich anzuwenden.
 § 58
 Finanzierungsanteil
 1 Der Regierungsrat setzt jährlich bis zum Erreichen des Wertes von 55 % den Finanzierungsanteil des Kantons an den stationären Behandlungen nach Artikel 49a Absatz 2 KVG fest.
-§ 59
-Abgeltungen des Kantons
-1 Die Abgeltungen der stationären Leistungen durch den Kanton und die Krankenversicherer basieren auf den Finanzierungsanteilen des Kantons multipliziert mit
-dem rechtsgültigen Tarif zu 100 % des Listenspitals für die beauftragte Leistung.
-2 Die Beiträge des Kantons für die stationären Leistungen sind von den Listenspitälern mit Standort im Kanton in ihren Jahresrechnungen gesondert nach Erträgen aus
-Leistungsfinanzierung, Projektfinanzierung sowie für gemeinwirtschaftliche Leistungen auszuweisen.
 
 1)
 
@@ -623,19 +625,22 @@ RRV Krankenversicherung (TG KVV)
 
 832.10
 
-Für Listenspitäler ohne Leistungsauftrag des Kantons kommt der Tarif des Spitals
+§ 59
+Abgeltungen des Kantons
+1 Die Abgeltungen der stationären Leistungen durch den Kanton und die Krankenversicherer basieren auf den Finanzierungsanteilen des Kantons multipliziert mit
+dem rechtsgültigen Tarif zu 100 % des Listenspitals für die beauftragte Leistung.
+2 Die Beiträge des Kantons für die stationären Leistungen sind von den Listenspitälern mit Standort im Kanton in ihren Jahresrechnungen gesondert nach Erträgen aus
+Leistungsfinanzierung, Projektfinanzierung sowie für gemeinwirtschaftliche Leistungen auszuweisen.
+3 Für Listenspitäler ohne Leistungsauftrag des Kantons kommt der Tarif des Spitals
 bis höchstens zum Thurgauer Referenztarif für die entsprechende Leistung zur Anwendung. Von dieser Regelung ausgenommen sind vorgängig erteilte Kostengutsprachen und Indikationsentscheide sowie Notfallbehandlungen. Zusätzliche Abgeltungen für Aus- und Weiterbildung oder weitere gemeinwirtschaftliche Leistungen
 sind nicht geschuldet.
-4 Fehlen anderweitige Regelungen, ist für die Tarifanwendung der Zeitpunkt des
-Spitaleintritts massgebend.
+4 Fehlen anderweitige Regelungen, ist für die Tarifanwendung der Zeitpunkt des Spitaleintritts massgebend.
 5 Differenzbeträge aus Leistungen der obligatorischen Krankenpflegeversicherung,
 insbesondere aus höheren Tarifen des Leistungserbringers oder gemeinwirtschaftlichen Aufwendungen, sind unter Berücksichtigung des Tarifschutzes der versicherten
 Person beziehungsweise ihrer Zusatzversicherung in Rechnung zu stellen.
 6 Die Abgeltungen sind für obligatorisch Krankenversicherte mit zivilrechtlichem
 Wohnsitz im Kanton sowie Grenzgängerinnen und Grenzgänger und ihre Angehörigen mit Quellensteuerpflicht im Kanton geschuldet.
 7 Mit der Sistierung oder dem Entzug eines Leistungsauftrags entfallen die Abgeltungen des Kantons für die betroffenen Leistungsgruppen. Das Departement entscheidet über die Rückforderung bereits geleisteter Abgeltungen.
-3
-
 § 60
 Kodierrevision
 1 Die Listenspitäler haben die mit den Krankenversicherern vereinbarten Kodierrevisionen durchzuführen.
@@ -644,14 +649,8 @@ zum 31. Mai zuzustellen.
 § 61
 Kostengutsprache und Indikationsentscheid
 1 Wird
-eine medizinische Pflichtleistung der obligatorischen Krankenpflegeversicherung in Spitälern der Thurgauer Spitalliste nicht erbracht oder ist sie vorübergehend nicht verfügbar, kann dafür vom kantonsärztlichen Dienst an andere zugelassene Leistungserbringer Kostengutsprache erteilt werden. Die Abgeltung basiert auf den rechtsgültigen Tarifen des Leistungserbringers, höchstens jedoch der
+eine medizinische Pflichtleistung der obligatorischen Krankenpflegeversicherung in Spitälern der Thurgauer Spitalliste nicht erbracht oder ist sie vor übergehend nicht verfügbar, kann dafür vom kantonsärztlichen Dienst an andere zugelassene Leistungserbringer Kostengutsprache erteilt werden. Die Abgeltung basiert auf den rechtsgültigen Tarifen des Leistungserbringers, höchstens jedoch der
 gelisteten Universitätsspitäler.
-2 Auf Indikationsentscheid des kantonsärztlichen Dienstes kann für die Finanzierung
-von Spitalaufenthalten im Rahmen der obligatorischen Krankenpflegeversicherung
-anstelle des Referenztarifs ein anderer Tarif, in der Regel derjenige des behandelnden Listenspitals des Standortkantons angewendet werden.
-3 Liegt eine Kostengutsprache beziehungsweise ein Indikationsentscheid vor, können
-angemessene Beiträge für gemeinwirtschaftliche Leistungen gemäss den §§ 37 bis
-39 des Gesetzes gewährt werden.
 
 17
 
@@ -659,11 +658,17 @@ angemessene Beiträge für gemeinwirtschaftliche Leistungen gemäss den §§ 37 
 
 RRV Krankenversicherung (TG KVV)
 
-Die Kostengutsprache oder der Indikationsentscheid müssen bei Spitaleintritt vorliegen.
+Auf Indikationsentscheid des kantonsärztlichen Dienstes kann für die Finanzierung
+von Spitalaufenthalten im Rahmen der obligatorischen Krankenpflegeversicherung
+anstelle des Referenztarifs ein anderer Tarif, in der Regel derjenige des behandeln den Listenspitals des Standortkantons angewendet werden.
+3 Liegt eine Kostengutsprache beziehungsweise ein Indikationsentscheid vor, können
+angemessene Beiträge für gemeinwirtschaftliche Leistungen gemäss den §§ 37 bis
+39 des Gesetzes gewährt werden.
+4 Die Kostengutsprache oder der Indikationsentscheid müssen bei Spitaleintritt vorliegen.
 5 Hospitalisationen in Rehabilitations- und Psychiatrischen Kliniken von mehr als 30
 Tagen bedürfen einer neuen Kostengutsprache oder eines neuen Indikationsentscheids.
 6 Vorbehalten bleiben besondere Regelungen mit anderen Kantonen und den betroffenen Listenspitälern.
-4
+2
 
 § 62
 Notfallbehandlung
@@ -682,33 +687,25 @@ betreffend des anwendbaren Tarifs.
 4 Für Behandlungen von Personen mit Leistungsaufschub des Krankenversicherers,
 die über Absatz 1 hinaus gehen, kommt der Kanton nicht auf. Die Behandlungskosten sind dem Patienten oder der Patientin in Rechnung zu stellen.
 5 Wird der Kanton in diesen Fällen dennoch für Behandlungskosten in Anspruch genommen, steht ihm das Rückgriffsrecht auf den Patienten oder die Patientin zu.
+
+18
+
+RRV Krankenversicherung (TG KVV)
+
+832.10
+
 § 63
 Investitionen
 1 Betriebsnotwendige Investitionen gemäss Artikel 8 Absatz 1 der Verordnung über
 die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und
 Pflegeheime in der Krankenversicherung 1) sind über den rechtsgültigen Tarif durch
 den Kanton und den Krankenversicherer abgegolten.
-2 Die Betriebsnotwendigkeit definiert sich aus dem Leistungsauftrag gemäss Artikel 39 KVG2) beziehungsweise dem Leistungsspektrum gemäss Artikel 58e Absatz 2 der Verordnung des Bundesrates über die Krankenversicherung (KVV)3).
-1)
-2)
-3)
-
-18
-
-SR 832.104
-SR 832.10
-SR 832.102
-
-RRV Krankenversicherung (TG KVV)
-
-832.10
-
-Zur Prüfung der laufenden Investitionen ist eine Übersicht über die Anlagebuchhaltung gemäss den aktuellen Richtlinien des Branchenverbandes Hplus
+2 Die Betriebsnotwendigkeit definiert sich aus dem Leistungsauftrag gemäss Artikel 39 KVG2) beziehungsweise dem Leistungsspektrum gemäss Artikel 58e Absatz 2
+der Verordnung des Bundesrates über die Krankenversicherung (KVV)3).
+3 Zur Prüfung der laufenden Investitionen ist eine Übersicht über die Anlagebuchhaltung gemäss den aktuellen Richtlinien des Branchenverbandes Hplus
 (Rekole) sowie eine zweckmässige Investitionsplanung zu führen.
 4 Die Investitionsplanung ist dem Gesundheitsamt jeweils spätestens bis zum
 31. Mai einzureichen.
-3
-
 § 64
 Universitäre Lehre und Forschung
 1 Die Abgeltung von Leistungen für universitäre Lehre und Forschung gemäss § 37
@@ -717,7 +714,7 @@ des Gesetzes erfolgt nach Massgabe der Ostschweizer Spitalvereinbarung vom
 § 65
 Nicht universitäre Aus- und Weiterbildung
 1 Die zugelassenen Leistungserbringer haben gesamthaft mindestens ihren Bedarf an
-Pflegefachpersonen der Tertiärstufe und der Sekundarstufe II auszubilden. Sie kön nen zu diesem Zweck Ausbildungskooperationen bilden.
+Pflegefachpersonen der Tertiärstufe und der Sekundarstufe II auszubilden. Sie können zu diesem Zweck Ausbildungskooperationen bilden.
 2 Das Departement legt nach Anhörung der Leistungserbringer den Bedarf fest. Wird
 die jährliche Ausbildungsleistung bis Ende 2014 nicht erreicht, ordnet der Regierungsrat Massnahmen zulasten jener Leistungserbringer an, die diese Leistung nicht
 erreichen.
@@ -732,26 +729,34 @@ Palliative Care gemäss kantonalem Konzept;
 3.
 Behandlung von Kleinkindern auf der Eltern-Kind-Station der Psychiatrischen
 Dienste Thurgau (PDT);
-4.
-intensivierte ambulante Angebote der Psychiatrie;
-5.
-Notfall- und Rettungswesen;
-6.
-koordinierter Sanitätsdienst;
-7.
-Gesundheitsförderung, Prävention und Sucht gemäss gültigen kantonalen
-Konzepten.
-§ 67
-Verfahren
-1 Anträge für gemeinwirtschaftliche Leistungen für das Folgejahr sind jeweils bis
-zum 31. Januar beim Gesundheitsamt einzureichen.
+1)
+2)
+3)
+
+SR 832.104
+SR 832.10
+SR 832.102
 
 19
 
 832.10
+4.
+5.
+6.
+7.
 
 RRV Krankenversicherung (TG KVV)
 
+intensivierte ambulante Angebote der Psychiatrie;
+Notfall- und Rettungswesen;
+koordinierter Sanitätsdienst;
+Gesundheitsförderung, Prävention und Sucht gemäss gültigen kantonalen
+Konzepten.
+
+§ 67
+Verfahren
+1 Anträge für gemeinwirtschaftliche Leistungen für das Folgejahr sind jeweils bis
+zum 31. Januar beim Gesundheitsamt einzureichen.
 § 68
 Abrechnung und Auszahlung
 1 Abgeltung und Rechnungsabwicklung für stationäre Leistungen durch den Kanton
@@ -773,9 +778,6 @@ ein.
 § 70
 Verordnete Medikamente
 1 Die Abgabe ärztlich verordneter Medikamente erfolgt durch die öffentlichen Apotheken, durch die praktizierenden Ärzte, die Privatkliniken und Pflegeheime mit einer Privatapotheke sowie durch die Apotheke der Spital Thurgau AG.
-2 Patientinnen oder Patienten steht das Wahlrecht zu, wo sie ärztlich verordnete Medikamente beziehen wollen.
-3 Die Einzelheiten legt eine Regelung fest, welche der Thurgauische Apothekerverein und die Thurgauische Ärztegesellschaft vereinbaren.
-4 Diese Regelung ist dem Departement zur Genehmigung zu unterbreiten.
 
 20
 
@@ -783,14 +785,22 @@ RRV Krankenversicherung (TG KVV)
 
 832.10
 
+Patientinnen oder Patienten steht das Wahlrecht zu, wo sie ärztlich verordnete Medikamente beziehen wollen.
+3 Die Einzelheiten legt eine Regelung fest, welche der Thurgauische Apothekerverein und die Thurgauische Ärztegesellschaft vereinbaren.
+4 Diese Regelung ist dem Departement zur Genehmigung zu unterbreiten.
+2
+
 7. Übergangs- und Schlussbestimmungen
 § 71
 Leistungsaufschübe bis 31. Dezember 2011
 1 Bei Leistungsaufschüben der Versicherer, die vor dem 31. Dezember 2011 verfügt
-und der Wohnsitz- oder Aufenthaltsgemeinde angezeigt wurden, übernimmt die Gemeinde die Prämienrückstände, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten oder die Behandlungskosten.
+und der Wohnsitz- oder Aufenthaltsgemeinde angezeigt wurden, übernimmt die
+Gemeinde die Prämienrückstände, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten oder die Behandlungskosten.
 2 Übernimmt die Gemeinde die Behandlungskosten, so hat der Leistungserbringer
-Inkassobemühungen bis zum allfälligen Rechtsvorschlag des Versicherten nachzuweisen. Für Behandlungen unter Fr. 500.– genügt der Nachweis, dass der Versicherte nach der Rechnungsstellung zweimal erfolglos gemahnt worden ist.
-3 Begleicht die Wohnsitz- bzw. Aufenthaltsgemeinde im Versicherungsfall die Kosten gemäss Absatz 2, hat sie gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht für dort entstandene Prämienrückstände und
+Inkassobemühungen bis zum allfälligen Rechtsvorschlag des Versicherten nachzuweisen. Für Behandlungen unter Fr. 500.– genügt der Nachweis, dass der Versicherte
+nach der Rechnungsstellung zweimal erfolglos gemahnt worden ist.
+3 Begleicht die Wohnsitz- bzw. Aufenthaltsgemeinde im Versicherungsfall die
+Kosten gemäss Absatz 2, hat sie gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht für dort entstandene Prämienrückstände und
 Kostenbeteiligungen, abzüglich die bezogenen Entschädigungen gemäss § 8 Absatz 2.
 § 72
 Bundesrechtliche Tarife
@@ -801,13 +811,6 @@ Festlegung der Tarife durch die Gemeinden
 1 Die Gemeinden legen die Pflegetarife gemäss § 25 des Gesetzes innert drei Jahren
 nach Inkrafttreten der Neuordnung der Pflegefinanzierung fest.
 2 Bis zur Festlegung der Pflegetarife durch die Gemeinden gelten für die zugelassenen Leistungserbringer mit kommunalem Leistungsauftrag die bisherigen Finanzierungen der Gemeinden.
-3 Für zugelassene Leistungserbringer ohne kommunalen Leistungsauftrag kann der
-Verband Thurgauer Gemeinden (VTG) mit den Branchenverbänden die Pflegetarife
-vereinbaren. Soweit die Gemeinden diesen Vereinbarungen beitreten, gelten die vereinbarten Tarife als Pflegetarife gemäss § 25 Absatz 2 des Gesetzes.
-§ 74
-Fehlendes Bedarfserfassungssystem
-1 Leistungserbringer ohne zugelassenes Bedarfsabklärungssystem sind bis zu dessen
-Einführung nicht zur Geltendmachung der Restkostenfinanzierung berechtigt.
 
 21
 
@@ -815,6 +818,15 @@ Einführung nicht zur Geltendmachung der Restkostenfinanzierung berechtigt.
 
 RRV Krankenversicherung (TG KVV)
 
+Für zugelassene Leistungserbringer ohne kommunalen Leistungsauftrag kann der
+Verband Thurgauer Gemeinden (VTG) mit den Branchenverbänden die Pflegetarife
+vereinbaren. Soweit die Gemeinden diesen Vereinbarungen beitreten, gelten die vereinbarten Tarife als Pflegetarife gemäss § 25 Absatz 2 des Gesetzes.
+3
+
+§ 74
+Fehlendes Bedarfserfassungssystem
+1 Leistungserbringer ohne zugelassenes Bedarfsabklärungssystem sind bis zu dessen
+Einführung nicht zur Geltendmachung der Restkostenfinanzierung berechtigt.
 § 75
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung
@@ -832,31 +844,121 @@ RRV Krankenversicherung (TG KVV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 2 Abs. 4
+§ 6 Abs. 3
+§ 8 Abs. 2
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 6.
+§ 14 Abs. 1, 7.
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 18 Abs. 3
+§ 18 Abs. 3
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
 § 28 Abs. 2
 § 39
 § 44
 
 Beschluss
+20.12.2011
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
 27.11.2012
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
 02.10.2012
 02.10.2012
 02.10.2012
 
 Inkrafttreten
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2013
 01.01.2013
 01.01.2013
 
 Änderung
+Erstfassung
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 Titel geändert
 
 Amtsblatt
+ABl. 51/2011
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
 48/2012
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
 40/2012
 40/2012
 40/2012
@@ -865,212 +967,117 @@ Amtsblatt
 
 832.10
 
-Anhang:
-
-RAI/RUG NH-Stufe
-
-Anrechenbare Norm kosten
-
-Eigenanteil Leistungsbezüger
-
-Normkostenbeitrag
-
-1 bis 6
-
-PA0
-
-14.80
-
-9.00
-
-5.80
-
-0.00
-
-21 bis 40
-
-7 bis 13
-
-PA1
-
-38.10
-
-18.00
-
-20.10
-
-0.00
-
-3
-4
-
-41 bis 60
-
-14 bis 20
-
-BA1; PA2
-
-48.60
-
-27.00
-
-21.60
-
-0.00
-
-61 bis 80
-
-21 bis 26
-
-IA1; BA2;
-PB1; PB2
-
-70.30
-
-36.00
-
-21.60
-
-12.70
-
-5
-
-81 bis 100
-
-27 bis 33
-
-BB1; CA1;
-IB1; PC1
-
-97.90
-
-45.00
-
-21.60
-
-31.30
+Anhang1)
 
 6
 7
-
-101 bis 120
-
-34 bis 40 BB2; PC2; IA2 115.60
-
-54.00
-
-21.60
-
-40.00
-
-121 bis 140
-
-41 bis 46 IB2; CA2; PD1 137.00
-
-63.00
-
-21.60
-
-52.40
-
 8
-
-141 bis 160
-
-47 bis 53
-
-PD2; CB1;
-RMA;
-RLA;CB2;
-SSA
-
-150.00
-
-72.00
-
-21.60
-
-56.40
 
 9
 
-161 bis 180
-
-54 bis 60
-
-RMB; CC1;
-SSB; PE1;
-RLB; CC2
-
-175.70
-
-81.00
-
-21.60
-
-73.10
-
 10
-
-181 bis 200
-
-61 bis 66
-
-PE2; SE1
-
-183.10
-
-90.00
-
-21.60
-
-71.50
-
 11
-
-201 bis 220
-
-SSC
-
-206.40
-
-99.00
-
-21.60
-
-85.80
-
-67 bis 73
-mehr als 220 mehr als 74
-
-RMC; SE2;
-SE3
-
-BeitragVersicherer
-
-Punkte BESA LK 2005
-
-bis 20
-
-2
-
-Stufe1
-1
-
 12
 
-1
+Eigenanteil Leistungsbezüger
 
-Pflegebedarf in Minuten1
+15.05
+38.70
+48.60
+71.40
+
+9.00 6.05
+18.00 20.70
+27.00 21.60
+36.00 21.60
+
+0.00
+0.00
+0.00
+13.80
+
+99.40
+
+45.00 21.60
+
+32.80
+
+117.45
+139.10
+152.40
+
+54.00 21.60
+63.00 21.60
+72.00 21.60
+
+41.85
+54.50
+58.80
+
+178.50
+
+81.00 21.60
+
+75.90
+
+185.95 90.00 21.60
+209.60 99.00 21.60
+281.70 108.00 21.60
+
+74.35
+89.00
+152.10
+
+Normkostenbeitrag
+
+RAI/RUG NH-Stufe
+
+Beitrag Versicherer
+
+5
+
+bis 20
+PA0
+21 bis 40
+PA1
+41 bis 60
+BA1; PA2
+61 bis 80 IA1; BA2; PB1;
+PB2
+81 bis 100 BB1; CA1; IB1;
+PC1
+101 bis 120 BB2; PC2; IA2
+121 bis 140 IB2; CA2; PD1
+141 bis 160
+PD2; CB1;
+RMA; RLA;
+CB2; SSA
+161 bis 180
+RMB; CC1;
+SSB; PE1; RLB;
+CC2
+PE2; SE1
+181 bis 200
+201 bis 220
+SSC
+mehr als 220 RMC; SE2; SE3
+
+Anrechenbare Normkosten
+
+1
+2
+3
+4
+
+Pflegebedarf in Minuten2)
 RAI/RUG NH und BESA LK
 2010 kalibriert
 
+Stufe2)
+
 Normkostenbeiträge in Pflegeheimen gemäss § 30
 
-277.40 108.00
-
-21.60 147.80
-
-entspricht der Einteilung a bis l gemäss Art. 7a Abs.3 KLV
+1) Fassung gemäss RRB vom 24. September 2013, in Kraft getreten auf den 1. Januar 2014.
+2) entspricht der Einteilung a bis 1 gemäss Art. 7a Abs. 3 KLV
 
 1
