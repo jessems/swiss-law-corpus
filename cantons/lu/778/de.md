@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/59304/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/59305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug
 des Strassenverkehrsamtes
-vom 30. Oktober 2001* (Stand 1. Januar 2012)
+vom 30. Oktober 2001* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994 1, Artikel 62 des Bundesgesetzes
@@ -101,7 +101,7 @@ Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnu
 unentgeltlich einen beschwerdefähigen Entscheid verlangen.
 3
 Das Strassenverkehrsamt legt die Zahlungsfrist fest. Bei Nichteinhaltung der Zahlungsfrist wird die gebührenpflichtige Person gemahnt. Nach erfolgloser Mahnung erlässt das
-Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt 30 Franken. 8
+Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt 50 Franken. 8
 4
 
 Bei ausstehenden Fahrzeug- oder Schiffsgebühren werden die Ausweise und Kontrollschilder entzogen.
@@ -110,7 +110,7 @@ Bei ausstehenden Fahrzeug- oder Schiffsgebühren werden die Ausweise und Kontrol
 8
 
 SRL Nr. 680
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 542).
+Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).
 
 Nr. 778
 
@@ -163,8 +163,8 @@ Das Strassenverkehrsamt setzt die Dauer der Prüfungen fest.
 Zuschläge
 
 Zusätzlich zur Prüfungsgebühr nach § 8 werden folgende Zuschläge erhoben:
-Fr. 10.– 12
 a. beim Einsatz eines Begleitfahrzeugs für die Abnahme
+Fr. 10.– 12
 einer praktischen Motorradführerprüfung
 b. für Segelschiffe mit Aussenbord-Verbrennungsmotor
 Fr. 15.–
@@ -225,8 +225,7 @@ Fr. 200.– 14
 
 Nachkontrollen
 
-Die Gebühr für die Nachkontrolle von beanstandeten Fahrzeugen und Schiffen ohne
-Voranmeldung beträgt 25 bis 200 Franken.
+Die Gebühr für die Nachkontrolle von beanstandeten Fahrzeugen und Schiffen ohne Voranmeldung beträgt 25 bis 200 Franken.
 
 § 12
 
@@ -296,12 +295,13 @@ Ausweise zur Führung von Motorfahrzeugen und Schiffen
 Die Gebühren betragen für
 a. das Ausstellen eines Lernfahrausweises aller Kategorien (inkl.
 Gesuchsbearbeitung und Anmeldekarte zur Prüfung)
-b. die Bearbeitung eines Gesuches für den Führerausweis der
-Spezialkategorien G und M sowie den Schiffsführerausweis
+b. die Bearbeitung eines Gesuches für den Führerausweis der Kategorie D, der Spezialkategorien G und M, für die Eintragung der
+Codes Nr. 121 und 122 im Führerausweis sowie
+für den Schiffsführerausweis
 
 15
 
-Fr. 55.– 21
+Fr. 50.– 21
 Fr. 30.– 22
 
 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
@@ -315,9 +315,9 @@ Eingefügt durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 201
 20
 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
 21
-Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 393).
+Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).
 22
-Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 393).
+Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).
 16
 
 6
@@ -339,8 +339,8 @@ die Umschreibung eines ausländischen Führerausweises
 
 Fr. 50.–
 Fr. 30.–
-Fr. 50.– 23
-Fr. 30.– 24
+Fr. 45.– 23
+Fr. 25.– 24
 Fr. 90.– 25
 
 2
@@ -382,8 +382,8 @@ Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden.
 
 23
 
-Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 542).
+Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).
+Fassung gemäss Änderung vom 26. November 2013, in Kraft seit dem 1. Januar 2014 (G 2013 618).
 25
 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
 26
@@ -782,6 +782,7 @@ b. Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989 63.
 Inkrafttreten
 
 Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
+
 Luzern, 30. Oktober 2001
 Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
