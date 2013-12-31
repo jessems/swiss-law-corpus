@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116313/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/116322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -426,7 +426,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 7. 11. 2012]
+Anhang 1 [Fassung vom 13. 11. 2013]
 Zu Artikel 1 Absatz 2
 Gemeinde
 
@@ -476,10 +476,6 @@ Crémines
 
 Berner Jura
 
-Diesse
-
-Berner Jura
-
 Eschert
 
 Berner Jura
@@ -497,10 +493,6 @@ La Heutte
 Berner Jura
 
 La Neuveville
-
-Berner Jura
-
-Lamboing
 
 Berner Jura
 
@@ -540,15 +532,11 @@ Péry
 
 Berner Jura
 
-Plagne
+Plateau de Diesse
 
 Berner Jura
 
 Pontenet
-
-Berner Jura
-
-Prêles
 
 Berner Jura
 
@@ -577,6 +565,10 @@ Saicourt
 Berner Jura
 
 Saint-Imier
+
+Berner Jura
+
+Sauge
 
 Berner Jura
 
@@ -620,10 +612,6 @@ Tramelan
 
 Berner Jura
 
-Vauffelin
-
-Berner Jura
-
 Villeret
 
 Berner Jura
@@ -640,10 +628,6 @@ Bremgarten bei Bern
 
 Bern–Nord
 
-Büren zum Hof
-
-Bern–Nord
-
 Clavaleyres
 
 Bern–Nord
@@ -653,10 +637,6 @@ Deisswil bei Münchenbuchsee
 Bern–Nord
 
 Diemerswil
-
-Bern–Nord
-
-Etzelkofen
 
 Bern–Nord
 
@@ -673,10 +653,6 @@ Frauenkappelen
 Bern–Nord
 
 Golaten
-
-Bern–Nord
-
-Grafenried
 
 Bern–Nord
 
@@ -708,10 +684,6 @@ Laupen
 
 Bern–Nord
 
-Limpach
-
-Bern–Nord
-
 Mattstetten
 
 Bern–Nord
@@ -728,10 +700,6 @@ Mühleberg
 
 Bern–Nord
 
-Mülchi
-
-Bern–Nord
-
 Münchenbuchsee
 
 Bern–Nord
@@ -740,23 +708,11 @@ Münchenwiler
 
 Bern–Nord
 
-Münchringen
-
-Bern–Nord
-
 Neuenegg
 
 Bern–Nord
 
 Ostermundigen
-
-Bern–Nord
-
-Schalunen
-
-Bern–Nord
-
-Scheunen
 
 Bern–Nord
 
@@ -789,10 +745,6 @@ Wileroltigen
 Bern–Nord
 
 Wohlen bei Bern
-
-Bern–Nord
-
-Zauggenried
 
 Bern–Nord
 
@@ -961,10 +913,6 @@ Bäriswil
 Emmental
 
 Biglen
-
-Emmental
-
-Bleiken bei Oberdiessbach
 
 Emmental
 
@@ -1408,19 +1356,11 @@ Hilterfingen
 
 Oberland–Nord
 
-Höfen
-
-Oberland–Nord
-
 Homberg
 
 Oberland–Nord
 
 Horrenbach-Buchen
-
-Oberland–Nord
-
-Kienersrüti
 
 Oberland–Nord
 
@@ -1449,6 +1389,10 @@ Sigriswil
 Oberland–Nord
 
 Steffisburg
+
+Oberland–Nord
+
+Stocken-Höfen
 
 Oberland–Nord
 
@@ -1540,10 +1484,6 @@ Frutigen
 
 Oberland–Süd
 
-Gadmen
-
-Oberland–Süd
-
 Grindelwald
 
 Oberland–Süd
@@ -1632,15 +1572,7 @@ Niederried bei Interlaken
 
 Oberland–Süd
 
-Niederstocken
-
-Oberland–Süd
-
 Oberried am Brienzersee
-
-Oberland–Süd
-
-Oberstocken
 
 Oberland–Süd
 
@@ -1967,10 +1899,13 @@ Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
-
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
 2.5.2012 V
 BAG 12–41, in Kraft am 1. 7. 2012
 7.11.2012 V
 über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
+6.11.2013 V
+über die Regionalkonferenzen, BAG 13–98 (II.), in Kraft am 1. 1. 2014
+13.11.2013 V
+über die Regionalkonferenzen, BAG 13–101 (II.), in Kraft am 1. 1. 2014
