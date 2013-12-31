@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "333.100"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/83437/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16894"
 format: "pdf-layout"
 ---
@@ -181,15 +181,15 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 - d) der Vollziehungsbeschluss betreffend Ausstellung von Patenten für den Kleinverkauf gebrannter Wasser an ausserkantonale Firmen vom 28. Dezember 1900;[^9]
 - e) die Verordnung über das Tanzen und Maskengehen vom 14. Dezember 1971.[^10]
 
-###### § 21 Volksabstimmung, Inkrafttreten
+###### § 21[^11] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: Abl 1997 1447.
+[^1]: Abl 1997 1447 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 7. Dezember 1997 mit 14 736 Ja gegen 10 487 Nein (Abl 1997 1829).
 [^3]: SR 101.
 [^4]: SR 680.
@@ -199,4 +199,5 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 [^8]: GS 3-414.
 [^9]: GS 3-415, 4-373.
 [^10]: GS 16-97.
-[^11]: §§ 6 und 7 am 1. Januar 1998 (Abl 1998 8) und §§ 1 bis 5 und 8 bis 21 am 1. Januar 1999 (Abl 1998 1099).
+[^11]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: §§ 6 und 7 am 1. Januar 1998 (Abl 1998 8) und §§ 1 bis 5 und 8 bis 21 am 1. Januar 1999 (Abl 1998 1099); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
