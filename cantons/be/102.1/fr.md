@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/130046/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/130063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -590,14 +590,14 @@ Jura bernois afin de permettre un accomplissement efficace de ces tâches.
 communes.
 9. Initiative régionale
 Art. 54
-Champ d’application
-1 L’initiative régionale est une initiative populaire dont le sujet doit être lié à l’identité ou à la spécificité
+Champ d'application
+1 L'initiative régionale est une initiative populaire dont le sujet doit être lié à l'identité ou à la spécificité
 
 linguistique ou culturelle du Jura bernois.
-2 Les dispositions de la Constitution cantonale et de la loi du 5 mai 1980 sur les droits politiques (LDP)
+2 Les dispositions de la Constitution cantonale et de la loi du 5 juin 2012 sur les droits politiques (LDP)
 
-[RSB 141.1] relatives à l’initiative populaire s’appliquent à l’initiative régionale, sauf dispositions contraires
-de la présente loi.
+[RSB 141.1] relatives à l'initiative populaire s'appliquent à l'initiative régionale, sauf dispositions contraires
+de la présente loi. [Teneur du 5. 6. 2012]
 
 Art. 55
 Objet
@@ -752,9 +752,11 @@ Dossiers en cours, budget
 2 Il reprend également le budget du Conseil régional jusqu’à la fin de l’année en cours.
 
 Art. 71
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 5 mai 1980 sur les droits politiques (LDP): [RSB 141.1]
+1. Loi du 5 mai 1980 sur les droits politiques (LDP): [Abrogée par L du 5. 6. 2012 sur les droits
+politiques; RSB 141.1]
+
 2. Loi du 8 novembre 1988 sur le Grand Conseil (LGC): [RSB 151.21]
 3. Loi du 9 avril 2003 sur le Centre interrégional de perfectionnement (LCIP): [RSB 435.311]
 4. Loi du 4 mai 1993 sur les loteries: [RSB 935.52]
@@ -764,8 +766,8 @@ La loi du 19 janvier 1994 sur le renforcement de la participation politique du J
 population francophone du district de Bienne (loi sur la participation politique; LPJB) (RSB 104.1) est
 abrogée.
 Art. 73
-Entrée en vigueur
 
+Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 2006.
 Berne, le 13 septembre 2004
 Au nom du Grand Conseil,
@@ -785,3 +787,5 @@ ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
 ROB 12–91 (art. 43); L sur l'encouragement des activités culturelles (LEAC); en vigueur dès le 1. 1. 2013
 28.1.2013 L
 ROB 13–46; en vigueur dès le 1. 8. 2013
+5.6.2012 L
+ROB 13–68 (art. 170); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
