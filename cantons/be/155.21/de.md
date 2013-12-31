@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/124243/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/124251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -840,9 +840,9 @@ Abstimmungssachen,
 2 Beschwerden gegen Akte gemäss Absatz 1 Buchstabe b sind erst zulässig, wenn das in der Sache
 
 endgültig zuständige Gemeindeorgan beschlossen hat.
-3 Vorbehalten bleiben die besonderen Rechtsmittel nach den Vorschriften des Gesetzes vom 5. Mai 1980
+3 Vorbehalten bleiben die Rechtsmittel nach den Vorschriften des Gesetzes vom 5. Juni 2012 über die
 
-über die politischen Rechte (GPR) [BSG 141.1].
+politischen Rechte (PRG) [BSG 141.1]. [Fassung vom 5. 6. 2012]
 Art. 61 [Fassung vom 10. 4. 2008]
 Zwischenverfügungen
 1 Als Zwischenverfügungen gelten Verfügungen, die das Verfahren weder ganz noch teilweise
@@ -935,7 +935,8 @@ an eine andere Instanz vor, [Fassung vom 24. 3. 2010]
 
 b
 
-Akte im Sinne von Artikel 60 Absatz 1 Buchstabe b.
+Akte im Sinne von Artikel 60 Absatz 1 Buchstabe b, ausser das Gesetz sehe eine Beschwerde
+an eine andere Instanz vor. [Fassung vom 5. 6. 2012]
 
 2 Zuständig ist die Regierungsstatthalterin oder der Regierungsstatthalter am Sitz der handelnden
 
@@ -1015,8 +1016,8 @@ Gemeinden berühren.
 
 Art. 66 [Fassung vom 10. 4. 2008]
 Beschwerdegründe
-Mit Beschwerde können gerügt werden
 
+Mit Beschwerde können gerügt werden
 a
 
 unrichtige oder unvollständige Feststellung des Sachverhalts,
@@ -1088,8 +1089,8 @@ Doppel zu und führt den Schriftenwechsel durch.
 3 Es kann ein weiterer Schriftenwechsel angeordnet oder eine Verhandlung durchgeführt werden.
 
 Art. 70
-2. Regierungsrat als Beschwerdeinstanz
 
+2. Regierungsrat als Beschwerdeinstanz
 1 Ist der Regierungsrat Beschwerdeinstanz, so obliegt die Beschwerdeinstruktion
 
 a
@@ -1162,7 +1163,8 @@ Entscheide, die sich auf öffentliches Recht stützen.
 
 a
 
-kantonale Wahl- und Abstimmungssachen nach den Vorschriften des GPR,
+kantonale Wahl- und Abstimmungssachen nach den Vorschriften des PRG, [Fassung vom 5. 6.
+2012]
 
 b
 
@@ -1350,7 +1352,6 @@ Form und Frist
 1 Die Verwaltungsgerichtsbeschwerde ist innert 30 Tagen seit Eröffnung des Entscheids oder der
 
 Verfügung schriftlich und unter Beachtung der Formvorschriften von Artikel 32 zu erheben.
-
 2 Die Frist beträgt zehn Tage zur Anfechtung von [Absatz 2 Fassung vom 10. 4. 2008]
 
 a
@@ -1398,6 +1399,7 @@ Zuständigkeit
 Die Gesetzgebung legt die Zuständigkeit anderer verwaltungsunabhängiger Justizbehörden fest.
 Art. 86 [Fassung vom 20. 11. 2012]
 Verfahren
+
 1 Soweit die Gesetzgebung keine besonderen Verfahrensvorschriften aufstellt, richtet sich das Verfahren
 
 vor den anderen verwaltungsunabhängigen Justizbehörden nach diesem Gesetz; namentlich finden die
@@ -1480,6 +1482,7 @@ Instruktion
 1 Soweit die Gesetzgebung nichts anderes vorsieht, richtet sich die Instruktion des Klageverfahrens
 
 sinngemäss nach Artikel 69.
+
 2 Die Behörde kann die Parteien zu einer Einigungsverhandlung vorladen.
 
 Art. 92
@@ -1557,7 +1560,6 @@ den angefochtenen Entscheid.
 Entscheids aufschieben und weitere vorsorgliche Anordnungen treffen; sie kann dafür eine
 Sicherheitsleistung verlangen.
 Art. 99
-
 Entscheid
 1 Findet die Verwaltungsjustizbehörde, der behauptete Revisionsgrund treffe zu, so hebt sie den früheren
 
@@ -1600,6 +1602,7 @@ und dergleichen können zusätzliche Gebühren erhoben werden. [Fassung vom 24. 
 2 Die Behörde setzt die Gebühr gestützt auf die gesetzliche Gebührenordnung nach pflichtgemässem
 
 Ermessen fest.
+
 3 Kosten für behördlich angeordnete Beweismassnahmen trägt vorläufig das Gemeinwesen; die Behörde
 
 kann angemessenen Kostenvorschuss verlangen, wenn die Beweismassnahme von einer Partei beantragt
@@ -1662,6 +1665,7 @@ Art. 108
 
 Verhalten einer Partei gebiete eine andere Verlegung oder die besonderen Umstände rechtfertigten, keine
 Verfahrenskosten zu erheben.
+
 2 Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe awerden keine Verfahrenskosten auferlegt.
 
 Anderen Vorinstanzen oder beschwerdeführenden und unterliegenden Behörden werden
@@ -1670,16 +1674,25 @@ Verfahrenskosten nur auferlegt, wenn sie in ihren Vermögensinteressen betroffen
 
 prozessuales Verhalten oder die besonderen Umstände eine andere Teilung oder die Wettschlagung
 gebieten oder die Auflage der Parteikosten an das Gemeinwesen als gerechtfertigt erscheint.
+Art. 108a [Eingefügt am 5. 6. 2012]
+3. im Beschwerdeverfahren in kommunalen Wahl– und Abstimmungssachen
+1 Im Beschwerdeverfahren in kommunalen Wahl- und Abstimmungssachen werden vorbehältlich
+
+mutwilliger oder leichtfertiger Prozessführung keine Verfahrenskosten erhoben.
+2 Die Kosten für besondere Untersuchungen im Rahmen des Beschwerdeverfahrens können ganz oder
+
+teilweise der Gemeinde auferlegt werden, deren Organe die Unregelmässigkeit zu vertreten haben.
+3 Der Anspruch auf Parteikostenersatz richtet sich nach diesem Gesetz.
+
 Art. 109
-3. im Klageverfahren
+4. im Klageverfahren [Fassung vom 5. 6. 2012]
 1 Verfahrens- und Parteikosten sind nach Massgabe des Unterliegens auf die Parteien zu verlegen.
 2 Hat die obsiegende Partei zuviel gefordert oder den Prozessaufwand durch unnötige Weitläufigkeiten
 
 vermehrt, so kann je nach den Umständen auf eine verhältnismässige Teilung der Verfahrens- und
 Parteikosten erkannt werden.
 Art. 110
-
-4. bei Rückzug, Abstand oder Gegenstandslosigkeit
+5. bei Rückzug, Abstand oder Gegenstandslosigkeit [Fassung vom 5. 6. 2012]
 1 Wer ein Gesuch, eine Klage oder ein Rechtsmittel zurückzieht, den Abstand erklärt oder auf andere
 
 Weise dafür sorgt, dass das Verfahren gegenstandslos wird, gilt als unterliegende Partei.
@@ -1722,6 +1735,7 @@ Verfahren und Rechtsmittel
 
 keine Verfahrenskosten erhoben; die Anwältin oder der Anwalt wird bei amtlicher Beiordnung nach den
 besonderen Bestimmungen der Anwaltsgesetzgebung [Fassung vom 28. 3. 2006] entschädigt. Der
+
 obsiegenden Gegenpartei im Gesuchsverfahren steht kein Parteikostenersatz zu.
 2 Gesuch und Verfahren richten sich im Übrigen nach den Vorschriften der Schweizerischen
 
@@ -1748,7 +1762,6 @@ Rechtskraft als Voraussetzung
 
 Rechtsmittel mehr unterliegen oder wenn einem solchen die aufschiebende Wirkung entzogen worden ist
 oder von Gesetzes wegen fehlt.
-
 2 Auf Geldzahlung oder Sicherheitsleistung lautende, rechtskräftige Verfügungen und
 
 Beschwerdeentscheide von Behörden im Sinne von Artikel 2 sind vollstreckbaren gerichtlichen Urteilen im
@@ -1785,6 +1798,7 @@ den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs [SR 281.1
 
 Unterlassen, so erfolgt die Zwangsvollstreckung durch kostenpflichtige Ersatzvornahme oder amtlichen
 Zwang, notfalls mit Hilfe der Polizei.
+
 3 ... [Aufgehoben am 10. 4. 2008]
 
 Art. 118
@@ -1803,11 +1817,10 @@ X. Wahl und Organisation des Verwaltungsgerichts
 Art. 119 [Fassung vom 11. 6. 2009]
 Verwaltungsgericht, Gliederung und Bestand
 Die Wahl und die Organisation des Verwaltungsgerichts einschliesslich der Spruchbehörden und
-Kompetenzen richten sich nach den Vorschriften des GSOG [Fassung vom 20. 11. 2012].
+Kompetenzen richten sich nach den Vorschriften des GSOG [Fassung vom 20. 11. 2012] .
 Art. 120 bis Art. 123
 ... [Aufgehoben am 11. 6. 2009]
 2. ... [Aufgehoben am 11. 6. 2009]
-
 Art. 124 bis Art. 128
 ... [Aufgehoben am 11. 6. 2009]
 3. ... [Aufgehoben am 11. 6. 2009]
@@ -1856,7 +1869,6 @@ Klageverfahren durch «Appellation» ersetzt.
 «Verwaltungsgericht» ersetzt.
 5. Änderungen einzelner Gesetze und Dekrete (Reihenfolge nach der Bernischen Systematischen
 Gesetzessammlung)
-
 Art. 137
 Folgende Erlasse werden geändert:
 1. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates und der
@@ -1886,6 +1898,7 @@ Wassernutzungsgesetz vom 23. 11. 1997; BSG 752.41].
 6. Aufhebung bisherigen Rechts
 Art. 138
 Allgemeiner Art
+
 1 Vorschriften des bisherigen Rechts, die für die Beurteilung von Streitigkeiten auf den Klageweg
 
 verweisen, werden aufgehoben, es sei denn,
@@ -1977,6 +1990,7 @@ in Gesetzen und Dekreten mit diesem Gesetz in Übereinstimmung.
 8. Inkrafttreten
 Art. 142
 1 Die Vorschriften über die Wahl des Verwaltungsgerichts treten auf den 1. Oktober 1989 in Kraft.
+
 2 Im übrigen tritt dieses Gesetz am 1. Januar 1990 in Kraft.
 
 Bern, 23. Mai 1989
@@ -1998,7 +2012,6 @@ Feuerschutz- und Wehrdienstgesetz, BAG 94–68 (Art. 52), in Kraft am 1. 1. 1995
 8.5.1995 G
 über das öffentliche Dienstrecht, BAG 95–78 (II.), in Kraft am 1. 1. 1996
 14.3.1995 G
-
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
 1. 1997
 26.11.1997 G
@@ -2027,6 +2040,7 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 2010
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+
 10.4.2008 G
 BAG 08–109, in Kraft am 1. 1. 2009
 Übergangsbestimmungen
@@ -2051,7 +2065,8 @@ Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 9.6.2010 G
 Kantonales Anwaltsgesetz, BAG 10–115 (II.), in Kraft am 1. 1. 2011
 1.2.2012 G
-
 über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
 20.11.2012 G
 BAG 13–23, in Kraft am 1. 6. 2013
+5.6.2012 G
+über die politischen Rechte, BAG 13–68 (Art. 170), in Kraft am 1. 1. 2014

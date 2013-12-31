@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/124243/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/124251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -825,19 +825,18 @@ les décisions, sauf disposition contraire de la présente loi,
 
 b
 
-les actes suivants émanant d’autorités au sens de l’article 2, alinéa 1, lettre b:
+les actes suivants émanant d'autorités au sens de l'article 2, alinéa 1, lettre b:
 1. actes législatifs,
-2. élections et votations ainsi qu’arrêtés et décisions rendus en matière d’élections et de
+2. élections et votations ainsi qu'arrêtés et décisions rendus en matière d'élections et de
 votations,
-3. autres arrêtés, lorsqu’aucun autre moyen de droit n’est recevable contre eux.
+3. autres arrêtés, lorsqu'aucun autre moyen de droit n'est recevable contre eux.
 
-2 Le recours contre les actes au sens de l’alinéa 1, lettre b n’est pas recevable avant que l’organe
+2 Le recours contre les actes au sens de l'alinéa 1, lettre b n'est pas recevable avant que l'organe
 
 communal compétent sur le fond ait définitivement statué.
-3 Les voies de droit particulières prévues par la loi du 5 mai 1980 sur les droits politiques (LDP) [RSB
+3 Les voies de droit prévues par la loi du 5 juin 2012 sur les droits politiques (LDP) [RSB 141.1] sont
 
-141.1] sont réservées.
-
+réservées. [Teneur du 5. 6. 2012]
 Art. 61 [Teneur du 10. 4. 2008]
 Décisions incidentes
 1 Sont réputées décisions incidentes les décisions qui ne closent ni entièrement, ni partiellement la
@@ -931,7 +930,8 @@ recours à une autre instance, et
 
 b
 
-les actes au sens de l'article 60, alinéa 1, lettre b.
+les actes au sens de l'article 60, alinéa 1, lettre b, sauf si la loi prévoit le recours à une autre
+instance. [Teneur du 5. 6. 2012]
 
 2 La compétence appartient au préfet du siège de l'autorité qui a agi. Les recours formés contre des actes
 
@@ -1006,7 +1006,6 @@ jouit du droit de vote dans la commune s’agissant des arrêtés qui touchent a
 de la commune.
 
 Art. 66 [Teneur du 10. 4. 2008]
-
 Motifs de recours
 Le recourant ou la recourante peut invoquer
 a
@@ -1075,8 +1074,8 @@ et dirige l'échange des mémoires.
 3 L'autorité de recours peut ordonner un nouvel échange de mémoires ou prévoir une audience.
 
 Art. 70
-2. Conseil-exécutif en tant qu'autorité de recours
 
+2. Conseil-exécutif en tant qu'autorité de recours
 1 Si le Conseil-exécutif est instance de recours, l'instruction du recours incombe
 
 a
@@ -1674,8 +1673,19 @@ recourantes et succombantes que si elles sont atteintes dans leurs intérêts p�
 
 cette dernière au cours de la procédure ou des circonstances particulières justifient une autre répartition
 ou la compensation des dépens, ou encore qu'ils ne doivent être mis à la charge de la collectivité.
+Art. 108a [Introduit le 5. 6. 2012]
+3. En procédure de recours en matière d'élections et de votations communales
+1 Il n'est pas perçu de frais pour les procédures de recours en matière de votations et d'élections
+
+communales, sous réserve des cas de recours dilatoire ou téméraire.
+2 Les frais des enquêtes particulières menées dans le cadre de la procédure de recours peuvent être mis
+
+partiellement ou totalement à la charge de la commune dont les organes sont responsables des
+irrégularités constatées.
+3 Le droit au remboursement des dépens est régi par la présente loi.
+
 Art. 109
-3. En procédure d'action
+4. En procédure d'action [Teneur du 5. 6. 2012]
 1 Les frais de procédure et les dépens sont supportés par les parties dans la mesure où elles
 
 succombent.
@@ -1684,7 +1694,7 @@ succombent.
 longueurs inutiles, les frais de procédure et dépens pourront, suivant les circonstances, être répartis
 proportionnellement entre les parties.
 Art. 110
-4. En cas de retrait, de désistement ou de procédure devenue sans objet
+5. En cas de retrait, de désistement ou de procédure devenue sans objet [Teneur du 5. 6. 2012]
 1 Quiconque retire une requête, une action ou un moyen de droit, acquiesce ou s'arrange de toute autre
 
 manière pour que la procédure devienne sans objet, est considéré comme partie succombante.
@@ -1717,6 +1727,7 @@ circonstances de fait et de droit le justifient.
 3 L'assistance judiciaire peut être octroyée avec effet totalement ou partiellement rétroactif à l'ouverture
 
 de la procédure devant l'autorité saisie de l'affaire. Elle ne dispense pas du versement des dépens ou
+
 d'une indemnité à la partie adverse. [Teneur du 11. 6. 2009]
 4 L'autorité chargée de l'instruction retire l'assistance judiciaire lorsque les conditions d'octroi ne sont plus
 
@@ -1779,6 +1790,7 @@ pour l'exécution, l'autorité décide à quel moment et de quelle manière se d
 3 La décision d'exécution est sujette au même moyen de droit que la décision ou le jugement au fond.
 
 Art. 117
+
 Exécution forcée
 1. Envers des personnes privées
 1 Les décisions, décisions sur recours et jugements condamnant à payer une somme d'argent ou à fournir
@@ -1826,6 +1838,7 @@ Art. 132b
 XI. Dispositions transitoires et finales
 1. Première élection du Tribunal administratif d'après la présente loi
 Art. 133
+
 Le Grand Conseil procède pour la première fois à l'élection du Tribunal administratif selon les dispositions
 de la présente loi en automne 1989.
 2. Droit de procédure applicable après l'entrée en vigueur de la présente loi
@@ -1877,6 +1890,7 @@ bernoises (RSB 414.51):
 9. Loi du 4 juin 1961 portant introduction de la loi fédérale sur l'assurance-invalidité (RSB 841.21):
 6. Abrogation du droit en vigueur
 Art. 138
+
 De manière générale
 1 Sont abrogées les prescriptions du droit en vigueur prévoyant la voie de l'action pour obtenir le jugement
 
@@ -1893,7 +1907,6 @@ le jugement des prétentions invoquées en première instance.
 2 Sont abrogées les dispositions du droit en vigueur en vertu desquelles le Conseil-exécutif statue
 
 souverainement sur des recours, dans la mesure où elles sont contraires à la présente loi.
-
 3 Sont abrogées les dispositions du droit en vigueur en vertu desquelles recours peut être formé selon les
 
 dispositions de la loi sur les communes contre des décisions d'organes communaux.
@@ -1960,6 +1973,7 @@ procédure et de compétence contenues dans les lois et décrets en fonction de 
 
 8. Entrée en vigueur
 Art. 142
+
 1 Les dispositions sur l'élection du Tribunal administratif entrent en vigueur le 1er octobre 1989.
 2 Pour le reste, la présente loi entre en vigueur le 1er janvier 1990.
 
@@ -1968,7 +1982,6 @@ Au nom du Grand Conseil,
 le président: Schmidlin
 le chancelier: Nuspliger
 Appendice
-
 23.5.1989 L
 BL 1989/285; en vigueur dès le 1. 1. 1990
 Modifications
@@ -2016,7 +2029,6 @@ ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 
 10.4.2008 L
 ROB 08–109; en vigueur dès le 1. 1. 2009
 Dispositions transitoires
-
 1. Les procédures administratives et les procédures de recours administratif pendantes au moment
 de l'entrée en vigueur de la présente modification sont liquidées par l'autorité compétente selon
 l'ancien droit. La ou les autres voies de droit ainsi que la recevabilité d'un moyen de droit dont est
@@ -2043,3 +2055,5 @@ ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en
 20.11.2012 L
 ROB 13–23; L concernant la mise à jour de la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 6. 2013
+5.6.2012 L
+ROB 13–68 (art. 170); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
