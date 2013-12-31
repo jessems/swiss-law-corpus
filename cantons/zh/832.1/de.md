@@ -3,191 +3,225 @@ jurisdiction: "ZH"
 number: "832.1"
 title: "Verordnung zum EG KVG"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/832.1-059.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/832.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22723"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum EG KVG
+Verordnung zum EG KVG (VEG KVG)
 
-(vom 28. November 2007)[^1]
+(vom 6. November 2013)[^1][^2]
 
 Der Regierungsrat,
 
-gestützt auf §§ 5 a, 9 Abs. 4, 14 Abs. 4, 16 und 16 a Abs. 4 des Einführungsgesetzes zum Krankenversicherungsgesetz (EG KVG) vom 13. Juni 1999[^2],
+gestützt auf §§ 3 Abs. 3 und 4, 9 Abs. 6, 16, 16 a Abs. 4 und 18 a Abs. 7 des Einführungsgesetzes zum Krankenversicherungsgesetz (EG KVG) vom 13. Juni 1999[^3],
 
 beschliesst:
 
 # A. Organisatorische Bestimmungen
 
-###### § 1 Vollzug (§ 1 EG KVG)
+###### § 1 Datenaustausch
 
-<sup>1</sup> Die Gesundheitsdirektion, die Gemeinden und die Sozialversicherungsanstalt können in den ihnen obliegenden Vollzugsbereichen Weisungen erlassen.
+Die Sozialversicherungsanstalt (SVA) legt nach Anhörung der Gemeinden fest, in welcher Form der gesetzlich vorgesehene Datenaustausch zwischen ihr und den Gemeinden zu erfolgen hat.
 
-<sup>2</sup> Die Gesundheitsdirektion regelt insbesondere die Einzelheiten über die Versicherungspflicht und die Prämienverbilligung.
+###### § 2 Mitwirkungspflichten
 
-###### § 2 Mitwirkungspflichten (§ 2 EG KVG)
+Die Arbeitgeber sind verpflichtet, Auskünfte im Sinne von § 25 a EG KVG zu erteilen und beim Vollzug der Krankenversicherungsgesetzgebung mitzuwirken.
 
-<sup>1</sup> Die Sozialversicherungsanstalt legt in Absprache mit der Gesundheitsdirektion die für den Vollzug der Prämienverbilligung erforderlichen Termine fest und teilt sie den Gemeinden mit. Sie bestimmt die Form der Datenlieferung.
+###### § 3 Revisionsstelle
 
-<sup>2</sup> Die Arbeitgeber sind zur Amts- und Verwaltungshilfe gemäss § 2 EG KVG und zur Mitwirkung beim Vollzug der Krankenversicherungsgesetzgebung verpflichtet.
+<sup>1</sup> Die Revisionsstelle nach Art. 64 a Abs. 3 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^4] ist die ordentliche Revisionsstelle gemäss Art. 86 Abs. 1 der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)[^5].
+
+<sup>2</sup> Die Direktion kann für einen Versicherer eine andere Revisionsstelle bezeichnen.
 
 # B. Versicherungspflicht
 
-###### § 3 Information (Art. 6 a KVG)
+###### § 4 Information
 
-Zuständig für die Information über die Versicherungspflicht nach Art. 6 a Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG)[^3] sind
+Zuständig für die Information über die Versicherungspflicht nach Art. 6 a KVG sind
 
-- a. das Amt für Wirtschaft und Arbeit bei Personen gemäss Art. 6 a Abs. 1 lit. a KVG (Grenzgängerinnen und Grenzgänger),
-- b. die Gesundheitsdirektion bei Personen gemäss Art. 6 a Abs. 1 lit. b und c KVG,
-- c. die Gemeinden bei Personen gemäss Art. 6 a Abs. 2 KVG.
+- a. das Migrationsamt bei Personen gemäss Art. 6a Abs. 1 Bst. a KVG (Grenzgängerinnen und Grenzgänger),
+- b. die Gesundheitsdirektion bei Personen gemäss Art. 6 a Abs. 1 Bst. b und c KVG (Bezügerinnen und Bezüger von Leistungen der Arbeitslosenversicherung oder von Renten).
 
-###### § 4 Einhaltung der Versicherungspflicht; Zuteilung (§§ 3 und 4 EG KVG)
+###### § 5 Kontrolle und Durchsetzung
 
-Abweichend von § 3 Abs. 1 und § 4 EG KVG sorgt die Gesundheitsdirektion für die Einhaltung der Versicherungspflicht von Grenzgängerinnen und Grenzgängern und deren versicherungspflichtigen Familienangehörigen sowie von Bezügerinnen und Bezügern einer Leistung der schweizerischen Arbeitslosenversicherung. Sie teilt Personen, die ihrer Versicherungspflicht nicht nachkommen, einem Versicherer zu.
+<sup>1</sup> Die Gesundheitsdirektion sorgt für die Einhaltung der Versicherungspflicht von Grenzgängerinnen und Grenzgängern und deren versicherungspflichtigen Familienangehörigen.
 
-###### § 5 Berücksichtigung der Versicherer bei der Zuteilung (§ 4 EG KVG)
+<sup>2</sup> Sie teilt Personen, die ihrer Versicherungspflicht nicht nachkommen, einem Versicherer zu.
 
-Die Gemeinden und die Gesundheitsdirektion sorgen bei der Zuteilung von Personen, die ihrer Versicherungspflicht nicht nachkommen, für eine angemessene Berücksichtigung der im Kanton tätigen Versicherer.
+###### § 6 Berücksichtigung der Versicherer bei der Zuteilung
 
-###### § 6 Ausnahmen von der Versicherungspflicht (§ 5 EG KVG)
+Personen, die ihrer Versicherungspflicht nicht nachkommen, werden einem Versicherer zugewiesen, dessen Prämien höchstens der regionalen Durchschnittsprämie entsprechen.
 
-<sup>1</sup> Gesuche um Ausnahme von der Versicherungspflicht sind mit den erforderlichen Unterlagen bei der Gesundheitsdirektion einzureichen.
+###### § 7 Ausnahmen und Befreiungen von der Versicherungspflicht
 
-<sup>2</sup> Tritt die Gesundheitsdirektion auf ein Gesuch nicht ein oder lehnt sie es ab, hat sich die Person innert dreier Monate für Krankenpflege zu versichern.
+<sup>1</sup> Bei der Gesundheitsdirektion sind mit den erforderlichen Unterlagen einzureichen:
+
+- a. Gesuche um Feststellung, dass eine Person dem Versicherungsobligatorium nicht unterstellt ist,
+- b. Gesuche um Befreiung von der Versicherungspflicht.
+
+<sup>2</sup> Wird dem Gesuch nicht entsprochen, hat sich die gesuchstellende Person innert drei Monaten ab Eröffnung des erstinstanzlichen Entscheids gemäss KVG zu versichern.
 
 # C. Prämienverbilligung
 
-###### § 7 Mitteilung – a. Bei quellensteuerpflichtigen Personen (§ 15 Abs. 2 EG KVG)
+###### § 8 Festlegungen durch den Regierungsrat
 
-Das kantonale Steueramt teilt der Gemeinde die quellensteuerpflichtigen Personen jährlich bis zum 31. Juli mit. Die Gemeinde liefert die Daten der Berechtigten bis zum 31. August an die Sozialversicherungsanstalt.
+<sup>1</sup> Der Regierungsrat legt jährlich fest:
 
-###### § 8 b. Bei Personen mit Ergänzungsleistungen oder Beihilfen zur AHV/IV (§ 14 EG KVG)
+- a. bis Ende Februar des dem Auszahlungsjahr vorangehenden Jahres: die Einkommens- und Vermögensgrenzen nach § 8 Abs. 2 EG KVG,
+- b. bis Ende September des dem Auszahlungsjahr vorangehenden Jahres: die Höhe der Prämienverbilligungsbeiträge gemäss § 17 Abs. 2 EG KVG.
 
-Die Gemeinde sorgt dafür, dass Personen, die Ergänzungsleistungen oder Beihilfen zur AHV/IV beziehen, nicht als Personen mit Recht auf Prämienverbilligung an die Sozialversicherungsanstalt gemeldet werden.
+<sup>2</sup> Die Beträge werden im Amtsblatt veröffentlicht.
 
-###### § 9 c. Meldung des Versicherers nach Art. 64 a KVG
+###### § 9 Ermittlung der Berechtigten – a. quellensteuerpflichtige Personen
 
-Der Versicherer meldet der Gemeinde den gegenüber einer versicherten Person angeordneten Leistungsaufschub.
+<sup>1</sup> Das kantonale Steueramt stellt per Jahresende den Kreis der quellensteuerpflichtigen Personen des Vorjahres und deren Quellensteuerbeträge fest. Es teilt diese Daten den Gemeinden bis Ende Januar mit.
 
-###### § 10 Geltendmachung des Anspruchs – a. Grundsatz (§ 19 Abs. 2 EG KVG)
+<sup>2</sup> Die Gemeinden ermitteln am darauf folgenden Stichtag gemäss § 9 Abs. 1 EG KVG, ob die Quellensteuerpflichtigen für das anschliessende Auszahlungsjahr einen Anspruch auf Prämienverbilligung haben.
 
-<sup>1</sup> Der Antrag auf Prämienverbilligung ist innert zwei Monaten nach Empfang der Mitteilung gemäss § 19 Abs. 2 EG KVG bei der Sozialversicherungsanstalt zu stellen.
+<sup>3</sup> Das weitere Verfahren richtet sich nach § 19 a EG KVG.
 
-<sup>2</sup> In begründeten Fällen kann der Antrag später eingereicht werden. Nach Ablauf der Verjährungsfrist von § 21 Abs. 2 EG KVG ist eine Prämienverbilligung ausgeschlossen.
+###### § 10 b. Personen mit Ergänzungsleistungen zur AHV/IV
 
-###### § 11 b. Junge Erwachsene in Ausbildung (§ 13 EG KVG)
+Die Gemeinden sorgen dafür, dass Personen, die Ergänzungsleistungen zur AHV/IV beziehen, nicht als Personen mit Recht auf Prämienverbilligung an die SVA gemeldet werden.
 
-<sup>1</sup> Junge Erwachsene in Ausbildung legen dem Antrag eine aktuelle, von der Ausbildungsstätte ausgestellte Bescheinigung mit den erforderlichen Angaben über ihre Ausbildung bei.
+###### § 11 Geltendmachung des Anspruchs durch die Gemeinde
 
-<sup>2</sup> Beginnt die Ausbildung erst nach Ablauf der Antragsfrist gemäss § 10 Abs. 1, kann der Antrag innert zwei Monaten seit Ausbildungsbeginn eingereicht werden.
+Anstelle der versicherten Person kann die Gemeinde Antrag auf Prämienverbilligung stellen, wenn
 
-<sup>3</sup> Beginnt die Ausbildung während des Auszahlungsjahres, wird die Prämienverbilligung anteilsmässig ausgerichtet.
+- a. sie für diese Person Prämien gemäss § 18 Abs. 1 EG KVG übernommen hat oder
+- b. für diese Person eine Betreibungsmeldung gemäss § 18 a Abs. 3 EG KVG vorliegt.
 
-###### § 12 c. Durch die Gemeinde
+###### § 12 Ermittlung des Anspruchs – a. Prämienverbilligungen nach Altersgruppen
 
-Hat eine Person, für welche die Gemeinde die Prämien nach § 18 EG KVG übernommen hat, die Prämienverbilligung nicht oder nicht rechtzeitig beantragt, kann an ihrer Stelle die Wohngemeinde Antrag stellen.
+Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsberechtigten Person, ist für das ganze Auszahlungsjahr das Alter am 1. Januar dieses Jahres massgebend.
 
-###### § 13 Höhe der Prämienverbilligung – a. Veröffentlichung (§ 8 Abs. 2 EG KVG)
+###### § 13 b. junge Erwachsene in Ausbildung
 
-Der Regierungsrat legt jährlich die Einkommens- und Vermögensgrenzen nach § 8 Abs. 2 EG KVG und die Höhe der Prämienverbilligungsbeiträge fest. Die Beträge werden im Amtsblatt veröffentlicht.
+<sup>1</sup> Junge Erwachsene in Ausbildung legen dem Antrag auf Prämienverbilligung eine aktuelle, von der Ausbildungsstätte ausgestellte Bescheinigung mit den erforderlichen Angaben über ihre Ausbildung bei.
 
-###### § 14 b. Versicherte mit Wohnsitz in der EG, in Island oder in Norwegen (§ 16 a EG KVG)
+<sup>2</sup> Beginnt die Ausbildung während des Auszahlungsjahres, besteht der Anspruch auf Prämienverbilligung anteilsmässig ab Beginn des Folgemonats.
 
-<sup>1</sup> Die Sozialversicherungsanstalt entscheidet über Anträge von Personen mit Wohnsitz in einem Mitgliedstaat der EG, in Island oder in Norwegen nach Art. 65 a KVG.
+###### § 14 c. quellensteuerpflichtige Versicherte mit Wohnsitz im Ausland
 
-<sup>2</sup> Bei Grenzgängerinnen und Grenzgängern ist für die Bemessung der Prämienverbilligung das quellensteuerpflichtige Einkommen massgebend. Dieses wird in ein steuerbares Gesamteinkommen, wie es sich im ordentlichen Einschätzungsverfahren ergeben würde, umgerechnet.
+<sup>1</sup> Zur Bestimmung des massgebenden Einkommens von quellensteuerpflichtigen Personen mit Wohnsitz in der EU, in Island oder in Norwegen nach § 16 a Abs. 2 EG KVG wird das quellensteuerpflichtige Einkommen um einen Sozialabzug von 25% und um den Kinderabzug gemäss § 34 des Steuergesetzes vom 8. Juni 1997[^6] vermindert. Der sich daraus ergebende Betrag wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst. Im Ausland erzieltes weiteres Einkommen wird hinzugerechnet.
 
-<sup>3</sup> Bei Bezügerinnen und Bezügern einer Leistung der schweizerischen Arbeitslosenversicherung und ihren nicht erwerbstätigen Familienangehörigen bestimmt sich das für eine Prämienverbilligung massgebende Einkommen nach der Höhe der bezogenen Leistungen. Ein zusätzliches quellensteuerpflichtiges Einkommen wird im Sinne von Abs. 2 hinzugerechnet.
+<sup>2</sup> Das quellensteuerpflichtige Einkommen von Versicherten mit Wohnsitz in der EU, in Island oder in Norwegen gilt als quellensteuerpflichtiges Einkommen ihrer nicht erwerbstätigen Familienangehörigen.
 
-<sup>4</sup> Bei nicht erwerbstätigen Familienangehörigen einer Person mit Wohnsitz oder Aufenthaltsbewilligung in der Schweiz bestimmt sich das für eine Prämienverbilligung der Familienangehörigen massgebende Einkommen nach dem Einkommen dieser Person.
+<sup>3</sup> Bezieht eine Person mit Wohnsitz in der EU, in Island oder in Norwegen eine Leistung der schweizerischen Arbeitslosenversicherung, gilt diese Leistung als quellensteuerpflichtiges Einkommen.
 
-<sup>5</sup> Weicht das Preisniveau im Wohnsitzstaat der Anspruchsberechtigten von jenem der Schweiz ab, werden die nach Abs. 2–4 berechneten massgebenden Einkommen entsprechend angepasst.
+<sup>4</sup> § 16 a Abs. 1–3 EG KVG und § 14 Abs. 1 dieser Verordnung gelten sinngemäss für quellensteuerpflichtige Versicherte mit Wohnsitz in einem andern ausländischen Staat.
 
-###### § 15 c. Prämienverbilligungen nach Altersgruppen
+<sup>5</sup> Über Anträge auf Prämienverbilligung von quellensteuerpflichtigen Versicherten mit Wohnsitz im Ausland entscheidet die SVA.
 
-Bei einer Abstufung der Prämienverbilligungsbeiträge nach Altersgruppen sind für das ganze Auszahlungsjahr die Verhältnisse am 1. Januar dieses Jahres massgebend.
+###### § 15 Veränderung der Verhältnisse – a. persönliche Verhältnisse
 
-###### § 16 Veränderung der Verhältnisse (§ 9 Abs. 3 EG KVG) – a. Persönliche Verhältnisse
+<sup>1</sup> Verändern sich die persönlichen Verhältnisse einer Person dauerhaft, kann sie bei der Gemeinde eine Prämienverbilligung oder deren Anpassung beantragen. Sie muss für jedes Auszahlungsjahr einen eigenen Antrag stellen.
 
-<sup>1</sup> Verändern sich die persönlichen Verhältnisse einer Person, kann sie im betreffenden Jahr bei der Gemeinde eine Prämienverbilligung oder deren Anpassung beantragen. Der Antrag ist nur für das Antragsjahr gültig.
-
-<sup>2</sup> Als Veränderung der persönlichen Verhältnisse gilt
+<sup>2</sup> Als Veränderung der persönlichen Verhältnisse gelten:
 
 - a. die Begründung und die Auflösung der Ehe oder der eingetragenen Partnerschaft,
-- b. die gerichtliche oder tatsächliche Trennung der Ehe oder der eingetragenen Partnerschaft, wenn
-  - 1. die Antrag stellende Person eine mindestens sechs Monate dauernde Veränderung der wirtschaftlichen Verhältnisse nachweist und
-  - 2. die aktuellen Steuerfaktoren der getrennten Besteuerung nach § 52 Abs. 3 des Steuergesetzes[^4] ein steuerbares Gesamteinkommen und ein steuerbares Gesamtvermögen ergeben, das je unter den Berechtigungsgrenzen von § 8 Abs. 2 EG KVG liegt,
-- c. bei einer nicht verheirateten Person die Geburt des ersten Kindes, sofern ihr die elterliche Sorge zusteht.
+- b. die gerichtliche oder tatsächliche Trennung der Ehe oder der eingetragenen Partnerschaft,
+- c. bei einer nicht verheirateten Person die Geburt des ersten Kindes, sofern ihr die elterliche Sorge oder Obhut zusteht,
+- d. weitere dauerhafte Veränderungen der persönlichen Verhältnisse, die zu einem Anspruch auf Prämienverbilligung führen oder deren Betrag beeinflussen.
 
-<sup>3</sup> Die Sozialversicherungsanstalt berechnet die Prämienverbilligung oder deren Anpassung anteilsmässig ab Eintritt der Veränderung der Verhältnisse. Die Ausrichtung und die Gutschrift gemäss § 19 Abs. 4 EG KVG erfolgen im Jahr der Antragstellung. Gesamtbeträge von weniger als 100 Franken werden nicht ausgerichtet.
+<sup>3</sup> Die Gemeinde teilt der SVA die veränderten Verhältnisse mit. Massgebend sind die wirtschaftlichen Verhältnisse nach dem Eintritt der Veränderung der persönlichen Verhältnisse.
 
-###### § 17 b. Wirtschaftliche Verhältnisse
+<sup>4</sup> Die SVA berechnet die Prämienverbilligung oder deren Anpassung anteilsmässig ab Beginn des Monats, welcher der Veränderung der persönlichen Verhältnisse folgt. Sie richtet den angepassten Betrag innert drei Monaten ab Eingang der Mitteilung aus.
 
-<sup>1</sup> Weichen die wirtschaftlichen Verhältnisse einer Person massgebend von den nach § 9 Abs. 2 EG KVG bestimmten Steuerfaktoren ab, kann sie im Folgejahr bei der Gemeinde eine Prämienverbilligung oder deren Anpassung beantragen. Der Antrag gilt nur für das Jahr, in dem er gestellt wurde.
+<sup>5</sup> Erhöht sich der Betrag gemäss Abs. 4 um weniger als Fr. 200 pro Antrag, erfolgt keine Anpassung.
 
-<sup>2</sup> Als massgebend gilt eine Veränderung der wirtschaftlichen Verhältnisse, wenn sich das steuerbare Gesamteinkommen um mindestens 30% verändert und das steuerbare Gesamtvermögen unter der Vermögensgrenze von § 8 Abs. 2 EG KVG liegt.
+###### § 16 b. wirtschaftliche Verhältnisse
 
-<sup>3</sup> Die Sozialversicherungsanstalt berechnet die Prämienverbilligung oder deren Anpassung ab 1. Januar des Jahres der Antragstellung. Die Ausrichtung und die Gutschrift gemäss § 19 Abs. 4 EG KVG erfolgen im Jahr der Antragstellung.
+<sup>1</sup> Weichen die wirtschaftlichen Verhältnisse einer Person von dem gemäss § 9 Abs. 1 und 2 EG KVG bestimmten Einkommen und Vermögen ab, kann sie ab dem Folgejahr für dieses Jahr bei der Gemeinde eine Prämienverbilligung oder deren Anpassung verlangen. Der Antrag ist nur für das betreffende Jahr gültig.
 
-###### § 18 Wohnsitzwechsel (§ 9 Abs. 1 EG KVG) – a. Zuzug aus anderem Kanton
+<sup>2</sup> Die Gemeinde entscheidet über den Anspruch und leitet die Daten an die SVA weiter. Massgebend sind die wirtschaftlichen Verhältnisse gemäss den Steuerfaktoren des Vorjahres zum Jahr, für das der Antrag gestellt worden ist.
 
-<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz von einem anderen Kanton in den Kanton Zürich, kann sie im Folgejahr bei der Gemeinde eine Prämienverbilligung beantragen.
+<sup>3</sup> Die SVA berechnet die Prämienverbilligung oder deren Anpassung ab 1. Januar des Jahres, für das der Antrag gestellt worden ist. Sie richtet den angepassten Betrag innert drei Monaten ab Eingang der Mitteilung aus.
 
-<sup>2</sup> Die Gemeinde entscheidet über den Antrag auf Grund der aktuellen dem Kanton bekannten Steuerfaktoren.
+<sup>4</sup> Erhöht sich der Betrag gemäss Abs. 3 um weniger als Fr. 200 pro Antrag, erfolgt keine Anpassung.
 
-<sup>3</sup> Sie berechnet die Prämienverbilligung ab 1. Januar des Jahres der Antragstellung. Die Ausrichtung und die Gutschrift gemäss § 19 Abs. 4 EG KVG erfolgen im Jahr der Antragstellung.
+###### § 17 Wohnsitzwechsel – a. Zuzug aus einem andern Kanton
 
-###### § 19 b. Zuzug aus dem Ausland
+<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz von einem andern Kanton in den Kanton Zürich, kann sie ab dem Folgejahr für dieses Jahr bei der Gemeinde eine Prämienverbilligung beantragen.
 
-<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz vom Ausland in den Kanton Zürich, kann sie im betreffenden Jahr bei der Gemeinde eine Prämienverbilligung beantragen.
+<sup>2</sup> Die Gemeinde entscheidet über den Anspruch aufgrund der Steuerfaktoren des Zuzugsjahres und übermittelt die Daten an die SVA.
 
-<sup>2</sup> Die Gemeinde entscheidet über den Antrag auf Grund der aktuellen wirtschaftlichen Verhältnisse.
+<sup>3</sup> Die SVA berechnet die Prämienverbilligung ab 1. Januar des Jahres, für das der Antrag gestellt worden ist. Sie richtet den Betrag innert drei Monaten ab Eingang der Mitteilung aus.
 
-<sup>3</sup> Sie berechnet die Prämienverbilligung anteilsmässig ab dem Zeitpunkt des Zuzugs aus dem Ausland. Die Ausrichtung und die Gutschrift gemäss § 19 Abs. 4 EG KVG erfolgen im Jahr der Antragstellung. Gesamtbeträge von weniger als 100 Franken werden nicht ausgerichtet.
+###### § 18 b. Zuzug aus dem Ausland
 
-<sup>4</sup> Für das Folgejahr gilt § 18 Abs. 1 und 2 sinngemäss.
+<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz vom Ausland in den Kanton Zürich, kann sie für das betreffende Jahr bei der Gemeinde eine Prämienverbilligung beantragen.
 
-###### § 20 c. Umzug in andere Prämienregion
+<sup>2</sup> Die Gemeinde entscheidet über den Anspruch aufgrund der aktuellen wirtschaftlichen Verhältnisse und übermittelt die Daten an die SVA.
 
-<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz in eine andere Prämienregion des Kantons, kann sie bei der neuen Wohngemeinde die Anpassung der Prämienverbilligung beantragen. Sie legt dem Antrag einen Versicherungsausweis der neuen Prämienregion bei.
+<sup>3</sup> Die SVA berechnet die Prämienverbilligung anteilsmässig ab Beginn des Folgemonats des Zuzugs aus dem Ausland. Sie richtet den Betrag innert drei Monaten ab Eingang der Mitteilung aus.
 
-<sup>2</sup> Die Gemeinde entscheidet über den Antrag.
+###### § 19 c. Umzug in andere Prämienregion
 
-<sup>3</sup> Sie berechnet die Anpassung der Prämienverbilligung ab Beginn des Monats, ab dem die Person die Krankenversicherungsprämien der neuen Prämienregion bezahlt. Die Ausrichtung und die Gutschrift der Differenz gemäss § 19 Abs. 4 EG KVG erfolgen im Jahr der Antragstellung. Gesamtbeträge von weniger als 100 Franken werden nicht ausgerichtet.
+<sup>1</sup> Verlegt eine Person ihren zivilrechtlichen Wohnsitz in eine andere Prämienregion des Kantons, kann sie für das betreffende Jahr bei der SVA die Anpassung der Prämienverbilligung beantragen. Sie legt dem Antrag einen aktuellen Versicherungsausweis bei.
 
-###### § 21 Rückforderung (§ 20 EG KVG) – a. Überprüfung der Berechtigung
+<sup>2</sup> Die SVA berechnet die Anpassung der Prämienverbilligung ab Beginn des Monats, ab dem die Person die Krankenversicherungsprämien der neuen Prämienregion bezahlt.
 
-<sup>1</sup> Wurde einer Person auf Grund veränderter wirtschaftlicher oder persönlicher Verhältnisse oder auf Grund eines Zuzugs in den Kanton eine Prämienverbilligung gewährt oder die bisherige Prämienverbilligung angepasst, überprüft die Gemeinde die Berechtigung, sobald die definitiven Steuerfaktoren vorliegen.
+<sup>3</sup> Erhöht sich der Prämienverbilligungsbeitrag gemäss Abs. 2 um weniger als Fr. 200 pro Antrag, erfolgt keine Anpassung.
 
-<sup>2</sup> Zeigt sich, dass die Prämienverbilligung zu Unrecht ausgerichtet oder angepasst wurde, teilt sie dies der Sozialversicherungsanstalt mit.
+# D. Nichtbezahlung von Prämien und Kostenbeteiligungen
 
-###### § 22 b. Prämienübernahmen (§ 18 EG KVG)
+###### § 20 Übernahme von Prämien vor Sozialhilfebezug
 
-<sup>1</sup> Übernimmt die Gemeinde die Prämien gemäss § 18 Abs. 1 EG KVG, gehen die Forderungen des Versicherers für diese Prämien auf sie über.
+Gewährt eine Gemeinde einer Person Sozialhilfe, kann sie Prämienforderungen der obligatorischen Krankenpflegeversicherung, die für die Zeit vor Beginn des Sozialhilfebezuges bestehen und noch nicht betrieben worden sind, auch dann zulasten des Gesamtbetrags für die Prämienverbilligung begleichen, wenn die Person damals das nach dem Sozialhilferecht berechnete soziale Existenzminimum erreicht hat. § 18 Abs. 2–4 EG KVG gelten sinngemäss.
 
-<sup>2</sup> Die Gemeinde bewirtschaftet übernommene Forderungen, für die ein Verlustschein vorliegt.
+###### § 21 Einem Verlustschein gleichgestellte Rechtstitel
 
-<sup>3</sup> Der Kanton erhält die Hälfte eines Erlöses. Die Gemeinde trägt die Betreibungskosten. Sie verrechnet den Anteil des Kantons mit ihrer Forderung nach § 18 EG KVG.
+Die rechtskräftige Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven nach Art. 230 Abs. 1 SchKG[^7] ist ein dem Verlustschein gleichgestellter Rechtstitel im Sinne von Art. 105 i KVV.
 
-###### § 23 Abrechnung gegenüber dem Kanton (§§ 14 und 18 EG KVG)
+# E. Abrechnung gegenüber dem Kanton
 
-<sup>1</sup> Die Gemeinde erstellt bis Ende Februar eine Abrechnung über die ausgerichteten Prämienverbilligungen und die Prämienübernahmen gemäss §§ 14 und 18 EG KVG.
+###### § 22 Quartalsmeldungen über Verlustscheine
 
-<sup>2</sup> Sie lässt die Abrechnung durch eine gemäss § 140 a des Gemeindegesetzes[^5] anerkannte Revisionsstelle prüfen und reicht deren Bericht der Gesundheitsdirektion bis Ende Mai ein. Erfolgen in einer Gemeinde bei weniger als 100 Personen Prämienverbilligungen oder -übernahmen, kann sie stattdessen einen Bericht ihrer Rechnungsprüfungskommission einreichen.
+Die Meldungen gemäss Art. 105 f Abs. 1 KVV sind bis zu folgenden Terminen abzuliefern: 15. April, 15. Juli, 15. Oktober und 15. Januar.
+
+###### § 23 Abrechnung der Prämienübernahmen
+
+<sup>1</sup> Die Gemeinde erstellt jährlich bis Ende Februar eine Abrechnung über die Prämienübernahmen gemäss § 18 EG KVG und die Forderungsübernahme gemäss § 20 dieser Verordnung.
+
+<sup>2</sup> Sie lässt die Abrechnung in sinngemässer Anwendung der §§ 34– 35 a der Verordnung über den Gemeindehaushalt vom 26. September 1984[^8] finanztechnisch prüfen. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.
 
 <sup>3</sup> Erfolgen die Abrechnung und die Berichterstattung nicht fristgerecht oder entsprechen sie nicht den Anforderungen des Kantons und des Bundes, kann der Kanton die Rückvergütung kürzen oder verweigern.
 
-# D. Schlussbestimmung
+# F. Übergangsrecht
 
-###### § 24 Inkrafttreten
+###### § 24 Forderungsübergang bei altrechtlicher Prämienübernahme
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Begleicht eine Gemeinde eine Prämienforderung gemäss
 
-[^1]: OS 62, 526; Begründung siehe ABl 2007, 2216.
-[^2]: LS 832.01.
-[^3]: SR 832.10.
-[^4]: LS 631.1.
-[^5]: LS 131.1.
+§ 18 Abs. 2 EG KVG in der bis 31. Dezember 2013 gültigen Fassung, so geht die Forderung auf sie über.
+
+###### § 25 Abrechnung über die altrechtliche Verlustscheinbewirtschaftung
+
+<sup>1</sup> Die Gemeinde erstellt bis Ende Februar eine Abrechnung über die Verlustscheinbewirtschaftung gemäss Ziffer III des Kantonsratsbeschlusses vom 14. Januar 2013 betreffend Übergangsbestimmung zur Änderung des Einführungsgesetzes zum Krankenversicherungsgesetz.
+
+<sup>2</sup> § 23 Abs. 2 gilt sinngemäss.
+
+###### § 26 Abrechnung der Gemeinde über Pauschalbeträge nach altem Recht
+
+<sup>1</sup> Die Gemeinde erstellt bis Ende Februar eine Abrechnung über die im Vorjahr nach § 14 EG KVG in der bis 31. Dezember 2013 gültigen Fassung bezahlten Pauschalbeträge an die Empfängerinnen und Empfänger von Ergänzungsleistungen oder Beihilfen.
+
+<sup>2</sup> § 23 Abs. 2 gilt sinngemäss.
+
+###### § 27 Revision der Verlustscheinentschädigungen nach bisherigem Recht
+
+<sup>1</sup> Macht eine Krankenversicherung Entschädigungen für Verlustscheine betreffend Prämienforderungen mit Fälligkeit vor dem 1. Januar 2012 gemäss § 18 Abs. 2 EG KVG in der bis 31. Dezember 2013 gültigen Fassung geltend, muss sie diese Forderungen von ihrer Revisionsstelle prüfen lassen. Die Revisionsstelle wendet Art. 105 j KVV sinngemäss an. Sie prüft zusätzlich den Einbezug der Rückerstattung der Erlöse aus der Verlustscheinbewirtschaftung an den Kanton in sinngemässer Anwendung von Art. 105 f Abs. 2 KVV.
+
+<sup>2</sup> Der Prüfbericht ist zusammen mit der Abrechnung bis 31. März der SVA einzureichen.
+
+[^1]: OS 68, 478; Begründung siehe ABl 2013-11-22.
+[^2]: Inkrafttreten: 1. Januar 2014.
+[^3]: LS 832.01.
+[^4]: SR 832.10.
+[^5]: SR 832.102.
+[^6]: LS 631.1.
+[^7]: SR 281.1.
+[^8]: LS 133.1.
