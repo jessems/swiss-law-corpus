@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordinanza del DFF
 concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° luglio 2013)
+del 6 dicembre 2001 (Stato 1° gennaio 2014)
 
-Il Dipartimento federale delle finanze
-visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011
-sul personale federale (OPers)
+Il Dipartimento federale delle finanze (DFF),
+visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011 sul personale
+federale (OPers)
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -27,14 +27,17 @@ Art. 1
 Campo d’applicazione
 (art. 1 e 2 OPers)
 
-1 La presente ordinanza si applica alle unità amministrative centralizzate e decentra-
-
-lizzate di cui all’articolo 1 dell’OPers.
+1 La presente ordinanza si applica al personale di cui all’articolo 1 OPers.2
 2 La competenza per decisioni del datore di lavoro nel quadro della presente ordi-
 
 nanza si fonda sull’articolo 2 OPers.
-3 ...2
+3 …3
 4 Nella presente ordinanza il termine «dipartimenti» designa i dipartimenti e la Cancelleria federale.
+5 Per il proprio personale il Ministero pubblico della Confederazione e l’autorità di
+
+vigilanza sul Ministero pubblico della Confederazione come datori di lavoro si
+avvalgono per analogia delle competenze che la presente ordinanza attribuisce ai
+Dipartimenti.4
 
 Capitolo 2: Colloquio con il collaboratore e valutazione del personale
 Art. 2
@@ -48,6 +51,25 @@ a.
 
 il punto della situazione lavorativa e gestionale;
 
+RU 2001 3198
+1
+RS 172.220.111.3
+2
+Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4401).
+3
+Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
+4
+Introdotto dal n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4401).
+
+1
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
 b.
 
 lo sviluppo personale;
@@ -59,20 +81,7 @@ la concertazione di obiettivi di prestazione e di comportamento.
 2 Oggetto della valutazione del personale sono gli obiettivi di prestazione e di com-
 
 portamento convenuti.
-
-RU 2001 3198
-1
-RS 172.220.111.3
-2
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-
-1
-
-172.220.111.31
 Art. 3
-
-Personale federale
 
 Obiettivi di prestazione e di comportamento
 (art. 15 OPers)
@@ -105,7 +114,7 @@ valutazione del personale. Può anche consultare l’intero incarto di valutazio
 
 allesticono una statistica. Essa indica la ripartizione del personale tra i quattro livelli
 di valutazione previsti nell’articolo 17 capoverso 1 OPers ed è suddivisa in base a
-lingua, età e sesso dell’impiegato.3
+lingua, età e sesso dell’impiegato.5
 Art. 6
 
 Eliminazione delle divergenze
@@ -119,12 +128,8 @@ effettua un colloquio con le parti in conflitto e prende una decisione entro 14 
 2 Se non è raggiunto un accordo, gli Uffici federali prevedono un altro servizio
 
 interno all’ufficio al quale può essere richiesto per iscritto un ulteriore riesame colloquiale. Si applicano le medesime scadenze.
-3 Nel procedimento di eliminazione delle divergenze i collaboratori possono chie-
 
-dere la partecipazione di una persona di loro fiducia e consentirle la consultazione
-dell’incarto.
-
-3
+5
 
 2
 
@@ -135,14 +140,26 @@ Personale federale. O del DFF
 
 172.220.111.31
 
-Art. 74
+3 Nel procedimento di eliminazione delle divergenze i collaboratori possono chie-
 
-Capitolo 3:5 Pensionamento anticipato6
-Art. 87
+dere la partecipazione di una persona di loro fiducia e consentirle la consultazione
+dell’incarto.
+Art. 76
 
-…8
+Capitolo 3:7 Pensionamento anticipato8
+Art. 89
+
+…10
 
 Il rapporto di lavoro termina:
+
+6
+7
+8
+9
+
+10
+
 a.
 
 per gli impiegati di cui all’articolo 33 capoverso 1 lettere a e b Opers, l’ultimo giorno del mese in cui compiono 61 anni, se adempiono le condizioni
@@ -171,26 +188,6 @@ e.
 per gli impiegati di cui all’articolo 33 capoverso 3 OPers, l’ultimo giorno del
 mese in cui compiono 62 anni, se adempiono le condizioni per il pensionamento anticipato di cui all’articolo 88g capoverso 1 lettera c OPers.
 
-Capitolo 4: Prestazioni del datore di lavoro
-Sezione 1: Stipendio
-Art. 9
-
-Evoluzione dello stipendio
-(art. 39 OPers)
-
-1 La valutazione del personale ha effetti sullo stipendio a partire dal 1° gennaio
-
-dell’anno successivo.
-2 Se il rapporto di lavoro ha inizio nel corso dell’anno l’aumento di stipendio per
-
-l’anno successivo è calcolato di regola in misura proporzionale.
-4
-5
-6
-7
-
-8
-
 Abrogato dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010
 (RU 2009 6575).
 Originario avanti art. 7.
@@ -205,9 +202,23 @@ Abrogata dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen.
 3
 
 172.220.111.31
-Art. 10
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+Capitolo 4: Prestazioni del datore di lavoro
+Sezione 1: Stipendio
+Art. 9
+
+Evoluzione dello stipendio
+(art. 39 OPers)
+
+1 La valutazione del personale ha effetti sullo stipendio a partire dal 1° gennaio
+
+dell’anno successivo.
+2 Se il rapporto di lavoro ha inizio nel corso dell’anno l’aumento di stipendio per
+
+l’anno successivo è calcolato di regola in misura proporzionale.
+Art. 10
 
 Versamento
 (art. 41 OPers)
@@ -239,7 +250,7 @@ stipendio conformemente alle lettere a–d (art. 44 OPers).
 3 L’indennità di residenza (art. 43 OPers), l’assegno familiare (art. 51 OPers), le
 
 prestazioni che integrano l’assegno familiare (art. 51a OPers) e l’assegno per il
-sostegno a congiunti (art. 51b OPers) sono versati in dodici parti.9
+sostegno a congiunti (art. 51b OPers) sono versati in dodici parti.11
 4 La tredicesima parte delle prestazioni ai sensi del capoverso 2 è versata nel modo
 
 seguente:
@@ -266,6 +277,17 @@ Indennità di residenza
 di residenza ammonta al massimo a 4953 franchi all’anno (stato
 dell’indice 2001).
 
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+
+Personale federale. O del DFF
+
+172.220.111.31
+
 2 I luoghi di lavoro con indennità di residenza sono ripartiti in 13 zone. I relativi
 
 importi sono indicati nell’allegato 1.
@@ -280,27 +302,17 @@ Indennità per lavoro domenicale e notturno
 1 Per ogni ora di lavoro ordinata la domenica e i giorni festivi è versata un’indennità
 
 pari al 33 per cento dello stipendio orario.
+2 Sono
 
-9
+ritenuti giorni festivi che danno diritto a indennità quelli menzionati
+nell’articolo 66 capoverso 2 OPers.12
 
-4
-
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
-2 Sono ritenuti giorni festivi che danno diritto a indennità quelli menzionati nel-
-
-l’articolo 66 capoverso 3 OPers.10
 3 Per ogni ora di lavoro ordinata tra le ore 20 e le ore 6 oppure il sabato dalle ore 18
 
-è versata un’indennità di 6.59 franchi.11
+è versata un’indennità di 6.59 franchi.13
 4 Per gli impiegati delle aziende industriali le indennità ai sensi dei capoversi 1 e 3
 
-sono disciplinate di massima dalla legge del 13 marzo 196412 sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene
+sono disciplinate di massima dalla legge del 13 marzo 196414 sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene
 d’intesa con l’UFPER.
 Art. 13
 
@@ -309,36 +321,28 @@ Servizio di picchetto
 1 L’indennità per il servizio di picchetto per gli impiegati assegnati alla 20a classe di
 
 stipendio o alle classi inferiori ammonta a 6.59 franchi all’ora. L’indennità per gli
-impiegati dalla 21a classe di stipendio in poi ammonta a 7.68 franchi all’ora.13
+impiegati dalla 21a classe di stipendio in poi ammonta a 7.68 franchi all’ora.15
 2 Invece dell’indennità secondo il capoverso 1 il servizio competente può assegnare
 
 una compensazione oraria pari al 10 per cento del tempo di lavoro e un’indennità
-pari a 1.30 franchi.14
+pari a 1.30 franchi.16
 2bis Il servizio competente può stabilire un’indennità inferiore del 70 per cento al
 massimo rispetto a quella prevista nel capoverso 1 per gli impiegati la cui mobilità
-non è limitata dal servizio di picchetto.15
+non è limitata dal servizio di picchetto.17
 3 Al servizio di picchetto sono applicabili anche gli articoli 14 e 15 dell’ordinanza 1
 
-del 10 maggio 200016 concernente la legge sul lavoro.
-Art. 1417
+del 10 maggio 200018 concernente la legge sul lavoro.
 
-Premi in natura
-(art. 49 OPers)
-
-Per la ricompensa spontanea di impieghi e prestazioni particolari possono essere
-assegnati premi in natura fino al controvalore di 500 franchi.
-
-10
-11
 12
 13
 14
 15
 16
 17
+18
 
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 822.11
@@ -349,15 +353,20 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 822.111
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
 
 5
 
 172.220.111.31
-Art. 1518
+Art. 1419
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+Premi in natura
+(art. 49 OPers)
+
+Per la ricompensa spontanea di impieghi e prestazioni particolari possono essere
+assegnati premi in natura fino al controvalore di 500 franchi.
+Art. 1520
 
 Indennità per impieghi in modo irregolare
 (art. 45 cpv. 1 lett. c OPers)
@@ -368,14 +377,14 @@ lare nell’ambito di piani di servizio fissi senza orario flessibile di lavoro.
 2 I dipartimenti possono designare le unità organizzative che versano un’indennità
 
 per impieghi in modo irregolare e stabilire le relative condizioni.
-Art. 1619
+Art. 1621
 Art. 17
 
 Indennità in funzione del mercato del lavoro
 (art. 50 OPers)
 
 L’indennità in funzione del mercato del lavoro è verificata almeno una volta all’anno. Essa non è più versata se non sussistono le condizioni per la sua concessione.
-Art. 1820
+Art. 1822
 Art. 19
 
 Stipendio orario e supplementi allo stipendio orario
@@ -383,32 +392,27 @@ Stipendio orario e supplementi allo stipendio orario
 1 Lo stipendio orario di un impiegato corrisponde alla 2050a parte della somma di
 
 stipendio annuale, indennità di residenza, prestazioni che integrano l’assegno familiare e assegno per il sostegno a congiunti. Il 13° stipendio mensile è compreso nello
-stipendio orario.21
+stipendio orario.23
 2 Invece della continuazione del pagamento dello stipendio gli impiegati remunerati
 
 con lo stipendio orario ricevono in caso di malattia un supplemento pari al 2,5 per
 cento.
 3 Il supplemento sostitutivo del diritto alle vacanze ammonta a:
 
-18
+a.
+
 19
 20
 21
+22
+23
 
 6
 
-a.
+10,64 per cento per cinque settimane di vacanza;
 
-8,33 per cento per quattro settimane di vacanze;
-
-b.
-
-10,64 per cento per cinque settimane di vacanze;
-
-c.
-
-13,04 per cento per sei settimane di vacanze.
-
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6575).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
@@ -419,6 +423,14 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 (RU 2013 1605).
 
 Personale federale. O del DFF
+
+b.
+
+13,04 per cento per sei settimane di vacanza;
+
+c.
+
+15,56 per cento per sette settimane di vacanza.24
 
 172.220.111.31
 
@@ -437,12 +449,12 @@ colo 52 capoverso 3 OPers e del confronto con gli altri posti.
 3 La Conferenza delle risorse umane (CRU) coordina l’assegnazione delle funzioni
 
 comparabili a livello interdipartimentale alle classi di stipendio tra 1 e 17.
-4 ...22
+4 …25
 
-Art. 21 e 2223
+Art. 21 e 2226
 
 Sezione 4: Prestazioni sociali
-Art. 2324
+Art. 2327
 Art. 24
 
 Computo delle prestazioni delle assicurazioni sociali sullo stipendio
@@ -453,21 +465,18 @@ Computo delle prestazioni delle assicurazioni sociali sullo stipendio
 caso di malattia o infortunio, queste sono computate sui pagamenti effettuati
 all’impiegato conformemente all’articolo 56 OPers fino a quel momento ma al più
 tardi fino alla sua uscita dall’Amministrazione federale. Non sono inserite nel computo le rendite del coniuge e dei figli dell’impiegato percepite a causa della loro
-invalidità.25
+invalidità.28
 2 La parte delle prestazioni delle assicurazioni sociali che supera i pagamenti previsti
 
 all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
-3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
-
-zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del
-20 dicembre 198226 sull’assicurazione contro gli infortuni oppure quelli ai sensi
-
-22
-23
 24
 25
 26
+27
+28
 
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
 Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
 (RU 2013 1605).
 Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema
@@ -476,17 +485,20 @@ Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 20
 (RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
-RS 832.202
 
 7
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-dell’articolo 21 dell’ordinanza del 10 novembre 199327 sull’assicurazione militare
+3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
+
+zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del
+20 dicembre 198229 sull’assicurazione contro gli infortuni oppure quelli ai sensi
+dell’articolo 21 dell’ordinanza del 10 novembre 199330 sull’assicurazione militare
 sono ridotti.
-Art. 2528
+Art. 2531
 
 Assegni sociali
 (art. 57 cpv. 1, 59 cpv. 5 e 60 cpv. 1 OPers)
@@ -501,24 +513,25 @@ Prestazioni in caso di infortunio professionale
 
 1 Si ritengono guadagno determinante:
 
-27
-28
 29
 30
 31
 32
+33
+34
+35
 
 8
 
 a.
 
 per l’impiegato divenuto invalido a causa di un infortunio professionale
-1.29 l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
+1.32 l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
 indennità di residenza, assegno familiare, prestazioni che integrano
 l’assegno familiare, assegno per il sostegno a congiunti e compensazione del rincaro),
-2.30 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
+2.33 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
 dell’articolo 70 capoverso 2 OPers,
-3.31 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
+3.34 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
 l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
 all’importo massimo della classe di stipendio stabilita nel contratto,
 4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50
@@ -529,12 +542,9 @@ b.
 
 per il coniuge superstite oppure per il convivente
 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
-194632 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
-dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
-della lettera a,
-2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
-senza figli: 85 per cento del guadagno determinante ai sensi della lettera a,
+194635 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
 
+RS 832.202
 RS 833.11
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
@@ -548,10 +558,15 @@ RS 831.10
 
 Personale federale. O del DFF
 
+2.
 3.
 
 172.220.111.31
 
+dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
+della lettera a,
+con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
+senza figli: 85 per cento del guadagno determinante ai sensi della lettera a,
 senza diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
 senza figli: 65 per cento del guadagno determinante ai sensi della lettera a;
 
@@ -593,19 +608,9 @@ l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha affro
 
 2 In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge
 
-federale del 20 marzo 198133 sull’assicurazione contro gli infortuni.
+federale del 20 marzo 198136 sull’assicurazione contro gli infortuni.
 
-Sezione 5: Tempo di lavoro, vacanze, congedi
-Art. 28
-
-Orario di lavoro flessibile
-(art. 64 OPers)
-
-1 L’orario flessibile si estende di regola da lunedì a venerdì dalle ore 6 alle ore 20.
-
-Per motivi aziendali può subire mutamenti, può essere esteso al sabato oppure limitato nel senso di un orario di lavoro fisso.
-
-33
+36
 
 RS 832.20
 
@@ -613,121 +618,143 @@ RS 832.20
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-2 All’interno delle fasce flessibili sono fissati orari di lavoro e di presenza obbliga-
+Sezione 5: Tempo di lavoro, vacanze, congedi
+Art. 2837
 
-tori. Si tiene conto delle esigenze degli impiegati nei limiti delle possibilità dell’azienda.
-3 Il lavoro viene sospeso per una pausa meridiana di almeno 30 minuti.
-
-Art. 29
-
-Saldo orario
+Tempo di lavoro
 (art. 64 OPers)
 
-1 Nell’orario di lavoro flessibile il saldo orario alla fine del mese è limitato a una
+1 Gli impiegati lavorano di regola da lunedì a venerdì tra le ore 6 e le ore 20. Per
 
-fascia compresa fra +50 e –25 ore.34
-2 Il saldo attivo che eccede il limite superiore della fascia decade di massima senza
+motivi aziendali il tempo di lavoro può subire mutamenti, può essere esteso al sabato
+oppure limitato nel senso di un orario di lavoro fisso.
+2 All’interno delle fasce orarie di cui al capoverso 1 possono essere fissati orari di
 
-indennità.
-Art. 30
+lavoro e di presenza obbligatori. Si tiene conto delle esigenze degli impiegati nei
+limiti delle possibilità dell’azienda.
+3 Il lavoro giornaliero che dura più di sette ore dev’essere interrotto con una pausa di
 
-Differenti forme di durata del lavoro
+almeno 30 minuti. La pausa conta come tempo di lavoro quando all’impiegato non è
+consentito lasciare il posto di lavoro.
+4 Per ogni mezza giornata lavorativa gli impiegati possono prendere una pausa di
+
+15 minuti. Le pause contano come tempo di lavoro.
+5 La durata massima del lavoro non può mediamente superare le 45 ore settimanali
+
+sull’arco di un anno civile.
+Art. 2938
+
+Convenzione sul modello di orario di lavoro
 (art. 64 OPers)
 
-1 L’orario di lavoro flessibile comprende forme come il modello con diverse varianti
+Gli impiegati assegnati alle classi di stipendio 1–29 convengono con il loro superiore il modello di orario di lavoro.
+Art. 3039
 
-di durata del lavoro, la durata del lavoro calcolata sull’arco dell’anno, l’orario del
-lavoro effettuato in gruppo, il congedo sabbatico, l’orario di lavoro basato sulla
-fiducia e il telelavoro.
-2 Le differenti forme di durata del lavoro sono concordate per iscritto tra il servizio
+Orario di lavoro calcolato sull’arco dell’anno
+(art. 64 OPers)
 
-competente e l’impiegato se l’esercizio e i mezzi finanziari lo consentono.
-3 Le disposizioni sull’orario di lavoro flessibile (art. 28 e 29) sono applicabili anche
+1 Nel modello dell’orario di lavoro calcolato sull’arco dell’anno il saldo orario alla
 
-alle differenti forme di durata del lavoro. Nel caso della durata del lavoro calcolata
-sull’arco dell’anno (art. 32) la regola del saldo orario è applicabile solo alla fine
-dell’anno civile.35
-4 …36
+fine dell’anno civile è limitato a una fascia compresa fra +50 e –25 ore.
+2 Il saldo attivo che alla fine dell’anno civile eccede il limite superiore della fascia
 
-Art. 31
+decade senza indennità.
+3 D’intesa con il superiore la durata annua del lavoro convenuta può essere portata a
+
+termine in meno di 12 mesi. In tal caso lo stipendio mensile rimane invariato.
+
+37
+38
+39
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+
+Personale federale. O del DFF
+
+Art. 3140
+
+172.220.111.31
+
+Orario di lavoro flessibile
+(art. 64 OPers)
+
+1 Nel modello dell’orario di lavoro flessibile il saldo orario alla fine del mese è
+
+limitato a una fascia compresa fra +50 e –25 ore.
+2 Il saldo attivo che alla fine del mese eccede il limite superiore della fascia decade
+
+senza indennità.
+Art. 3241
 
 Modello con diverse varianti di durata del lavoro
 (art. 64 OPers)
 
-1 Fatto salvo l’articolo 30 capoverso 2, gli impiegati a tempo pieno possono concor-
+1 Gli impiegati con orario di lavoro flessibile possono concordare con i loro supe-
 
-dare una durata settimanale del lavoro in una fascia compresa fra +/– 2 ore e uno stipendio compreso fra il +/– 4 per cento.
+riori di aumentare la durata settimanale del lavoro di una o due ore oppure di ridurre
+lo stipendio del 2 o del 4 per cento.
 2 L’aumento di un’ora della durata settimanale del lavoro o la riduzione del 2 per
 
-cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.37
-
-34
-35
-36
-37
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
-3 La compensazione della combinazione di un aumento della durata settimanale del
-
-lavoro e di una riduzione dello stipendio è limitata a dieci giorni di compensazione
-supplementari.38
-4 I giorni di compensazione devono essere presi nel corso dell’anno civile in cui
+cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.
+3 I giorni di compensazione devono essere presi nel corso dell’anno civile in cui
 
 nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
-indennità.39
-5 I supplementi di stipendio che dipendono dal tasso di occupazione (art. 43 segg.
+indennità.
+4 Se viene scelta una variante con una riduzione dello stipendio, i supplementi di
 
-OPers) non devono superare il 100 per cento.
-Art. 32
+stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
+Art. 3342
 
-Durata del lavoro calcolata sull’arco dell’anno
-(art. 64 OPers)
+Telelavoro
+(art. 64 e 64a OPers)
 
-1 Gli impiegati possono portare a termine la durata annua del lavoro convenuta in
-
-meno di dodici mesi. Lo stipendio mensile rimane invariato.
-2 La durata massima del lavoro non può mediamente superare le 45 ore settimanali
-
-sull’arco di un anno civile.
-Art. 33
-
-Orario del lavoro effettuato in gruppo
-(art. 64 OPers)
-
-1 Se il lavoro è organizzato in gruppi di almeno due impiegati la responsabilità della
-
-determinazione dell’orario di lavoro può essere delegata, con o senza condizioni, al
-gruppo.
-2 Si applicano per analogia le disposizioni sulla durata del lavoro calcolata sull’arco
-
-dell’anno.
+D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro
+integralmente o parzialmente fuori del posto di lavoro.
 Art. 34
 
 Congedo sabbatico
 (art. 64 OPers)
 
-1 L’impiegato può utilizzare per un congedo sabbatico complessivamente un mas-
+1 Il servizio competente conviene con l’impiegato l’apertura di un conto sabbatico e
 
-simo di 100 ore di lavoro aggiuntivo o di lavoro straordinario all’anno e i premi di
-fedeltà ai sensi dell’articolo 73 OPers.
+l’utilizzo del congedo sabbatico se l’esercizio e i mezzi finanziari lo consentono.43
+1bis Per un congedo sabbatico possono essere riportate su un conto sabbatico com-
+
+plessivamente un massimo di 100 ore di lavoro aggiuntivo o di lavoro straordinario
+all’anno.44
+40
+41
+42
+43
+44
+
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014
+(RU 2013 1605).
+
+11
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
 2 Il congedo sabbatico può essere concesso agli impiegati a partire dalla 24a classe.
-
 In casi giustificati il congedo sabbatico può essere concesso a anche impiegati assegnati a una classe inferiore.
 3 L’impiegato può prendere un congedo sabbatico una volta ogni cinque anni. Un
 
@@ -735,43 +762,28 @@ congedo sabbatico supplementare può essere convenuto con l’impiegato.
 4 Il saldo attivo decade dopo cinque anni dal suo riporto nel conto sabbatico. In casi
 
 giustificati il termine può essere prolungato.
-38
-39
+5 … 45
 
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-11
-
-172.220.111.31
-
-Personale federale
-
-5 Con la fine del rapporto di lavoro decade il saldo attivo non utilizzato. Ad ecce-
-
-zione dei premi di fedeltà non avviene nessun pagamento in contanti.
-Art. 3540
+Art. 3546
 
 Lavoro a squadre
 (art. 64 OPers)
 
 1 Sono applicabili al lavoro a squadre le disposizioni sulla tutela dei lavoratori della
 
-legge del 13 marzo 196441 sul lavoro e dell’ordinanza 1 del 10 maggio 200042
+legge del 13 marzo 196447 sul lavoro e dell’ordinanza 1 del 10 maggio 200048
 concernente la legge sul lavoro.
 2 I dipartimenti sono competenti per l’autorizzazione del lavoro a squadre e per
 
 l’approvazione dei relativi turni.
-Art. 35a43
+Art. 35a49
 
 Calcolo dell’indennità in contanti in caso di orario di lavoro basato
 sulla fiducia
 (art. 64a OPers)
 
 Lo stipendio annuo che funge da base per il calcolo dell’indennità in contanti
-secondo l’articolo 64a capoverso 5 OPers comprende:44
+secondo l’articolo 64a capoverso 5 OPers comprende:50
 a.
 
 lo stipendio ai sensi dell’articolo 36 OPers;
@@ -788,25 +800,22 @@ Giorni di libero
 1 I giorni festivi che cadono in un periodo di assenza per malattia, infortunio o servi-
 
 zio obbligatorio si ritengono presi.
-2 I giorni festivi che cadono in un periodo di vacanza non contano come giorni di
+2 I giorni festivi di cui all’articolo 66 capoverso 2 OPers che cadono in un periodo di
 
-vacanza.
-Art. 37
+vacanza non contano come giorni di vacanza.51
 
-Interruzione delle vacanze
-(art. 67 OPers)
-
-Le vacanze si ritengono interrotte se l’impiegato è richiamato per motivi aziendali
-oppure in caso di infortunio o malattia.
-
-40
-41
-42
-43
-44
+45
+46
+47
+48
+49
+50
+51
 
 12
 
+Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 822.11
@@ -815,12 +824,21 @@ Introdotto dal n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 20
 (RU 2008 6413).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
 
 Personale federale. O del DFF
 
-Art. 38
+Art. 37
 
 172.220.111.31
+
+Interruzione delle vacanze
+(art. 67 OPers)
+
+Le vacanze si ritengono interrotte se l’impiegato è richiamato per motivi aziendali
+oppure in caso di infortunio o malattia.
+Art. 38
 
 Compensazione delle vacanze
 (art. 67 OPers)
@@ -843,7 +861,7 @@ dal lavoro.
 3 Se il rapporto di lavoro si scioglie per decesso dell’impiegato le vacanze non sono
 
 compensate.
-Art. 3945
+Art. 3952
 
 Vacanze in caso di modifica del tasso di occupazione
 (art. 67 OPers)
@@ -876,15 +894,8 @@ Congedi
 impiegati può essere concesso, tenuto conto delle esigenze aziendali e
 dell’oggetto del congedo, un congedo pagato, parzialmente pagato o non pagato.
 
-2 Un congedo pagato può essere concesso in particolare per le seguenti attività:
+52
 
-a.
-
-45
-
-partecipazione attiva o collaborazione a significative manifestazioni culturali
-e sportive: il tempo necessario fino a un massimo di otto giorni di lavoro
-all’anno;
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 
@@ -892,7 +903,15 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+2 Un congedo pagato può essere concesso in particolare per le seguenti attività:
+
+a.
+
+partecipazione attiva o collaborazione a significative manifestazioni culturali
+e sportive: il tempo necessario fino a un massimo di otto giorni di lavoro
+all’anno;
 
 b.
 
@@ -926,18 +945,18 @@ massimo di 30 giorni lavorativi all’anno.
 
 3 Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
 
-a.46 matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione
+a.53 matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione
 domestica: 1 giorno lavorativo;
-b.47 nascita di un figlio proprio (congedo paternità): dieci giorni lavorativi, da
-prendere di seguito o singolarmente, nei 12 mesi successivi alla nascita di
-uno o più figli;
-c.48 malattia o infortunio di un membro della famiglia o del convivente, per le
+b.54 nascita di un figlio proprio (congedo paternità) oppure di quello del partner
+registrato: dieci giorni lavorativi, da prendere di seguito o singolarmente, nei
+12 mesi successivi alla nascita di uno o più figli;
+c.55 malattia o infortunio di un membro della famiglia o del convivente, per le
 prime cure e l’organizzazione delle cure successive: il tempo necessario fino
 a un massimo di due giorni lavorativi per ogni evento;
 
-46
-47
-48
+53
+54
+55
 
 14
 
@@ -955,24 +974,24 @@ f.
 
 trasloco: il tempo necessario fino a un massimo di 1 giorno lavorativo;
 
-g.
-
-convocazione da parte di un’autorità: il tempo necessario nei limiti in cui
-l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si
-tratta di una questione privata;
-
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4401).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 
 Personale federale. O del DFF
 
+g.
+
 172.220.111.31
 
-h.49 brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo 1 ora per il viaggio di andata e ritorno, ma
+convocazione da parte di un’autorità: il tempo necessario nei limiti in cui
+l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si
+tratta di una questione privata;
+
+h.56 brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo 1 ora per il viaggio di andata e ritorno, ma
 l’assenza sommata alle ore di lavoro effettuate non deve superare la durata
 giornaliera del lavoro convenuta.
 4 I congedi previsti dai capoversi 2 e 3 sono computati sulla durata dell’impiego.
@@ -1001,11 +1020,11 @@ Spese
 
 di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello
 di domicilio sono rimborsate purché esse non siano risarcite da terzi oppure da un
-altro servizio di compensazione della Confederazione.50
+altro servizio di compensazione della Confederazione.57
 1bis Sono rimborsate anche le spese supplementari per l’utilizzazione dei mezzi di
 trasporto pubblici sostenute dall’impiegato nell’esercizio della sua attività all’interno
 di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di
-domicilio.51
+domicilio.58
 2 Gli impiegati occupati a tempo parziale ricevono le stesse indennità degli impiegati
 
 occupati a tempo pieno.
@@ -1017,13 +1036,10 @@ Viaggi di servizio
 1 Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici oppu-
 
 re i veicoli a motore appartenenti alla Confederazione.
-2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
 
-vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
-
-49
-50
-51
+56
+57
+58
 
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
@@ -1035,9 +1051,13 @@ Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 20
 15
 
 172.220.111.31
-Art. 43
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
+
+vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
+Art. 43
 
 Indennità per i pasti
 (art. 72 cpv. 2 lett. a OPers)
@@ -1051,7 +1071,7 @@ a.
 
 b.
 
-27.50 franchi per il pranzo o la cena.52
+27.50 franchi per il pranzo o la cena.59
 
 2 Il servizio competente può rimborsare con questi importi forfettari le spese per
 
@@ -1078,7 +1098,7 @@ carta giornaliera di percorso delle FFS.
 2 Gli impiegati a partire della 16° classe di stipendio possono utilizzare la 1a classe
 
 nei mezzi di trasporto pubblici.
-Art. 4653
+Art. 4660
 
 Rimborso per l’utilizzo di veicoli a motore privati
 (art. 72 cpv. 2 lett. a OPers)
@@ -1094,9 +1114,8 @@ Viaggi in aereo
 1 Per i viaggi in aereo dalla Svizzera verso l’estero, all’estero o dall’estero verso la
 
 Svizzera si applicano le seguenti condizioni:
-
-52
-53
+59
+60
 
 16
 
@@ -1109,20 +1128,20 @@ Personale federale. O del DFF
 
 172.220.111.31
 
-a.54 fino a 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
+a.61 fino a 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
 di una compagnia aerea IATA;
-b.55 oltre 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
+b.62 oltre 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
 o, con l’approvazione del servizio competente, in classe «Business» di una
 compagnia aerea IATA;
 c.
 
 se lo esigono motivi impellenti, il servizio competente può autorizzare una
-classe più elevata.56
+classe più elevata.63
 
 2 Con l’approvazione del servizio competente, gli impiegati possono far prenotare i
 
-viaggi in aereo dalla Centrale viaggi della Confederazione anche presso una compagnia aerea non IATA. A questo proposito, le compagnie aeree57 che figurano sulla
-lista nera delle compagnie aeree bandite dall’UE possono essere prese in considerazione soltanto se la destinazione del viaggio non è raggiungibile con un’altra compagnia.58
+viaggi in aereo dalla Centrale viaggi della Confederazione anche presso una compagnia aerea non IATA. A questo proposito, le compagnie aeree64 che figurano sulla
+lista nera delle compagnie aeree bandite dall’UE possono essere prese in considerazione soltanto se la destinazione del viaggio non è raggiungibile con un’altra compagnia.65
 3 Se il pacchetto scelto dall’impiegato è vincolato alla condizione di un soggiorno di
 
 uno o più giorni nel luogo di destinazione (pacchetto speciale) e tali giorni non sono
@@ -1144,16 +1163,16 @@ e la partecipazione a conferenze internazionali
 ammissibili sul posto.
 2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
 
-federale del 1° febbraio 200659 concernenti l’invio di delegazioni a conferenze
-internazionali nonché i relativi lavori preparatori e successivi.60
-54
-55
-56
-57
+federale del 1° febbraio 200666 concernenti l’invio di delegazioni a conferenze
+internazionali nonché i relativi lavori preparatori e successivi.67
+61
+62
+63
+64
 
-58
-59
-60
+65
+66
+67
 
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
@@ -1174,7 +1193,7 @@ Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1
 172.220.111.31
 Art. 49
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Rimborso in caso di trasloco per motivi di servizio
 (art. 72 cpv. 2 lett. d OPers)
@@ -1233,7 +1252,7 @@ c.
 
 di rappresentanza della Confederazione.
 
-Art. 51a61
+Art. 51a68
 
 Sostegno di strutture destinate alla custodia di bambini
 complementare alla famiglia da parte dei dipartimenti
@@ -1242,7 +1261,7 @@ complementare alla famiglia da parte dei dipartimenti
 1 Il datore di lavoro partecipa ai costi per la custodia di bambini complementare alla
 
 famiglia.
-61
+68
 
 18
 
@@ -1264,7 +1283,7 @@ b.
 finanziare posti in strutture di custodia esterne e riservarli per i bambini dei
 loro impiegati.
 
-Art. 51b62
+Art. 51b69
 
 Rimborso dei costi della custodia di bambini complementare
 alla famiglia
@@ -1279,7 +1298,7 @@ rare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il
 rimborso non può superare i 2400 franchi mensili.
 3 Dal rimborso sono dedotti:
 
-a.63 …
+a.70 …
 b.
 
 i rimborsi di altri datori di lavoro; e
@@ -1290,9 +1309,9 @@ i risparmi fiscali calcolati su base forfettaria dall’Amministrazione federale
 delle contribuzioni a seguito di deduzioni per la custodia dei bambini
 nell’ambito dell’imposta federale diretta.
 
-4 Se entrambi i genitori svolgono un’attività lucrativa e vivono nella stessa economia
-domestica, il rimborso proporzionale corrisponde alla somma dei tassi d’occupazione, diminuita di 100 punti percentuali.
+4 Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupa-
 
+zione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75b lettera a OPers diminuita del 100 per cento.71
 Art. 52
 
 Premi di fedeltà
@@ -1300,24 +1319,24 @@ Premi di fedeltà
 
 1 Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego
 
-necessari.64
+necessari.72
 2 Il congedo pagato deve essere preso entro cinque anni dalla sua esigibilità.
 3 L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai
 sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si
-tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.65
-4 In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio
+tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.73
 
-di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
-
-62
-63
-64
-65
+69
+70
+71
+72
+73
 
 Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5967).
 Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013
 (RU 2012 6973).
+Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4401).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
@@ -1327,8 +1346,11 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
+4 In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio
+
+di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
 cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio
 annuale computato al 100 per cento al momento della esigibilità del premio.
 5 Se
@@ -1346,11 +1368,11 @@ b.
 
 c.
 
-22 giorni dopo ulteriori cinque anni d’impiego.66
+22 giorni dopo ulteriori cinque anni d’impiego.74
 
-6 Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.67
+6 Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.75
 
-Art. 5368
+Art. 5376
 
 Abbonamento generale e abbonamento metà-prezzo delle FFS
 (art. 76 OPers)
@@ -1385,7 +1407,7 @@ d.
 viaggiano per ragioni di servizio almeno 90 giorni all’anno: al 100 per cento.
 
 2bis Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e
-di quello di domicilio degli impiegati.69
+di quello di domicilio degli impiegati.77
 3 In luogo di abbonamenti generali ai sensi del capoverso 2 lettere b–d, possono
 
 essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di
@@ -1395,10 +1417,10 @@ trasporto se ciò è più vantaggioso per la Confederazione.
 
 privatamente a condizioni più vantaggiose rispetto a quelle del capoverso 2, le spese
 
-66
-67
-68
-69
+74
+75
+76
+77
 
 20
 
@@ -1416,8 +1438,8 @@ Personale federale. O del DFF
 172.220.111.31
 
 di viaggio gli sono rimborsate per un importo annuo massimo pari al 5 per cento del
-costo dell’abbonamento generale «adulti».70
-Art. 5471
+costo dell’abbonamento generale «adulti».78
+Art. 5479
 
 Sezione 7: Gestione delle idee
 Art. 55
@@ -1453,8 +1475,8 @@ sibile raddoppiare l’importo massimo di cui al capoverso 4.
 
 sono a carico dell’unità organizzativa che trae beneficio dall’idea.
 
-70
-71
+78
+79
 
 Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
@@ -1464,9 +1486,9 @@ Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 20
 21
 
 172.220.111.31
-Art. 5772
+Art. 5780
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Competenze
 (art. 74 OPers)
@@ -1475,7 +1497,7 @@ I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le
 d’innovazione da promuovere.
 
 Capitolo 5: Obblighi del personale
-Art. 5873
+Art. 5881
 Art. 59
 
 Alloggio di servizio
@@ -1513,8 +1535,8 @@ Comportamento in caso di malattia o infortunio
 
 malattia o infortunio.
 
-72
-73
+80
+81
 
 22
 
@@ -1533,11 +1555,11 @@ medico al servizio competente. In caso di assenze ripetute per malattia tale ter
 può essere ridotto.
 2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
 termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
-l’inizio e la fine della misura.74
+l’inizio e la fine della misura.82
 2ter Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per
 
 almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza su
-presentazione di un certificato medico.75
+presentazione di un certificato medico.83
 3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
 
 infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
@@ -1556,7 +1578,7 @@ necessari per la determinazione e il versamento delle prestazioni del datore di 
 favore di terzi.
 2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù degli articoli 63 e 79
 
-capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.76
+capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.84
 3 Gli
 
 impiegati devono essere informati in maniera appropriata dell’obbligo di
@@ -1571,9 +1593,9 @@ Comitato di seguito delle parti sociali
 Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni
 riguardanti il tempo di lavoro e i congedi concernenti in particolare:
 
-74
-75
-76
+82
+83
+84
 
 a.
 
@@ -1595,7 +1617,7 @@ diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore 
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 c.
 
@@ -1611,19 +1633,19 @@ e.
 l’utilizzazione da parte del superiore di un più grande margine di apprezzamento nella concessione dei congedi.
 
 Capitolo 7: Disposizioni finali
-Art. 64 e 6577
-Art. 6678
-Art. 6779
+Art. 64 e 6585
+Art. 6686
+Art. 6787
 Art. 68
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-77
-78
+85
+86
 
-79
+87
 
 24
 
@@ -1697,7 +1719,7 @@ obbligatorie. L’importo del supplemento è indicato nella terza parte.
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2.
 
@@ -2217,7 +2239,7 @@ Bätterkinden
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -2782,7 +2804,7 @@ Zona
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -3421,7 +3443,7 @@ Cugnasco
 Cugy (FR)
 Cugy (VD)
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -3924,7 +3946,7 @@ N. Comune
 
 Luogo di lavoro
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -4426,7 +4448,7 @@ Zona
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -4984,7 +5006,7 @@ A
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -5587,7 +5609,7 @@ N. Comune
 
 Luogo di lavoro
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -6087,7 +6109,7 @@ Mézières (FR)
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -6655,7 +6677,7 @@ Zona
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -7222,7 +7244,7 @@ Zona
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -7771,7 +7793,7 @@ Rüte
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -8423,7 +8445,7 @@ St-Livres
 *
 St-Luc
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -9118,7 +9140,7 @@ Uzwil
 
 Luogo di lavoro
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 0
 4
@@ -9451,7 +9473,7 @@ Zona
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -9920,7 +9942,7 @@ Zwischbergen
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Seconda parte
 Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti
@@ -10004,12 +10026,13 @@ oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
 172.220.111.31
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-Allegato 280
+Allegato 288
 (art. 51b cpv. 1)
 
-Tariffe per il rimborso dei costi per la custodia di bambini complementare alla famiglia
+Tariffe per il rimborso dei costi per la custodia di bambini
+complementare alla famiglia
 Reddito lordo dell’economia domestica al mese
 (in franchi)
 
@@ -10039,7 +10062,7 @@ meno di 4 600
 95
 100
 
-80
+88
 
 58
 
