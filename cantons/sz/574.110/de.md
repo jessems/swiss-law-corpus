@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "574.110"
-title: "Spitalverordnung"
+title: "Spitalgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85483/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17381"
 format: "pdf-layout"
 ---
 
-# Spitalverordnung[^1]
+# Spitalgesetz (SpitG)[^1]
 
 (Vom 22. Oktober 2003)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,11 +23,11 @@ beschliesst:
 
 ###### § 1 1. Zweck
 
-Diese Verordnung will eine quantitativ und qualitativ bedarfsgerechte sowie wirtschaftliche Spitalversorgung der Bevölkerung gewährleisten.
+Dieses Gesetz will eine quantitativ und qualitativ bedarfsgerechte sowie wirtschaftliche Spitalversorgung der Bevölkerung gewährleisten.
 
 ###### § 2 2. Geltungsbereich
 
-Diese Verordnung regelt:
+Dieses Gesetz regelt:
 
 - a) die Bewilligungspflicht für Spitäler und ähnliche Einrichtungen;
 - b) den Erlass der Spitalplanung und der Spitalliste sowie die Erteilung des Leistungsauftrages;
@@ -227,9 +227,9 @@ Der Regierungsrat regelt die Voraussetzungen und das Verfahren der Kostenüberna
 
 <sup>2</sup> Das zuständige Departement überprüft die Ordnungsmässigkeit von Wirtschaftlichkeits-, Zweckmässigkeits- und Wirksamkeitsdaten.
 
-# VI. Akut- und Übergangspflege[^3]
+# VI. Akut- und Übergangspflege[^2]
 
-###### § 29[^4] Leistungserbringer und Finanzierung
+###### § 29[^3] Leistungserbringer und Finanzierung
 
 <sup>1</sup> Der Regierungsrat kann für die stationäre und ambulante Akut- und Übergangspflege mit einzelnen Leistungserbringern Leistungsvereinbarungen abschliessen und ihnen Investitionsbeiträge oder -zuschläge ausrichten.
 
@@ -237,39 +237,38 @@ Der Regierungsrat regelt die Voraussetzungen und das Verfahren der Kostenüberna
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere das Durchführungs- und Abrechnungsverfahren.
 
-# VII. Schlussbestimmungen[^5]
+# VII. Schlussbestimmungen[^4]
 
-###### § 30[^6] 1. Finanzierungsausgleich
+###### § 30[^5] 1. Finanzierungsausgleich
 
-<sup>1</sup> Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieser Verordnung einen einmaligen Finanzierungssausgleich unter den drei bestehenden Regionalspitälern vor.
+<sup>1</sup> Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieses Erlasses einen einmaligen Finanzierungssausgleich unter den drei bestehenden Regionalspitälern vor.
 
 <sup>2</sup> Die Ausgleichszahlungen sind durch die Spitalträger in einen Erneuerungsfonds zu legen und zweckgemäss zu verwenden.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten und legt die Ausgleichszahlungen abschliessend fest.
 
-###### § 31[^7] 2. Aufhebung bisherigen Rechts
+###### § 31[^6] 2. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+Mit dem Inkrafttreten dieses Erlasses werden aufgehoben:
 
-- a) die Spitalverordnung vom 24. Juni 1993;[^8]
-- b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember 2002.[^9]
+- a) die Spitalverordnung vom 24. Juni 1993;[^7]
+- b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember 2002.[^8]
 
-###### § 32[^10] 3. Referendum, Inkrafttreten
+###### § 32[^9] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10] und wird mit dem Vollzug beauftragt.
 
-[^1]: GS 20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102d).
-[^2]: SRSZ 100.000.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102d) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 20. Mai 2010.
 [^3]: Fassung vom 20. Mai 2010.
 [^4]: Fassung vom 20. Mai 2010.
-[^5]: Fassung vom 20. Mai 2010.
+[^5]: Umnummeriert am 20. Mai 2010.
 [^6]: Umnummeriert am 20. Mai 2010.
-[^7]: Umnummeriert am 20. Mai 2010.
-[^8]: GS 18-347.
-[^9]: Abl 2003 2.
-[^10]: Umnummeriert am 20. Mai 2010.
-[^11]: Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094); Änderung vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418).
+[^7]: GS 18-347.
+[^8]: Abl 2003 2.
+[^9]: Umnummeriert am 20. Mai 2010; Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^10]: Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094); Änderung vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
