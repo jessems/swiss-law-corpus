@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180911/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/180913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32109"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 204
 Verordnung
 über die Aufnahme von Pflegekindern
-vom 25. September 2001* (Stand 1. Januar 2013)
+vom 25. September 2001* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes
@@ -72,24 +72,28 @@ Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtes Luzern ist 
 Sie oder er zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen
 auferlegt werden kann. 8
 
-§3
+§ 39
 
 Gesundheits- und Sozialdepartement
 
-Das Gesundheits- und Sozialdepartement ist zuständig für die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und
-20 PAVO) und für die Aufsicht über diese Heime (Art. 19 PAVO).
+Das Gesundheits- und Sozialdepartement ist zuständig für
+a. die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO),
+b. die Aufsicht über diese Heime (Art. 19 PAVO),
+c. die Entgegennahme von Meldungen und die Aufsicht für Dienstleistungsangebote in
+der Familienpflege (Art. 2 Abs. 1b und 20a ff. PAVO).
 
 II. Familienpflege
 §4
 1
 
 Aufgaben der Aufsichtsperson
+
 Die Aufgaben der Aufsichtsperson ergeben sich aus Artikel 10 PAVO.
 
 2
 
 Die Aufsichtsperson erstattet der Gemeinde alle zwei Jahre Bericht und wendet sich
-unverzüglich an diese, wenn besondere Massnahmen erforderlich sind. 9
+unverzüglich an diese, wenn besondere Massnahmen erforderlich sind. 10
 
 6
 
@@ -99,6 +103,8 @@ Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2
 8
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 9
+Fassung gemäss Änderung vom 12. November 2013, in Kraft seit dem Januar 2014 (G 2013 587).
+10
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 7
 
@@ -118,9 +124,8 @@ oder Behandlung tagsüber und nachts aufnimmt, untersteht den Bestimmungen über
 Heimpflege.
 2
 
-Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung 10.
+Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung 11.
 3
-
 Nicht als Heime im Sinn dieser Verordnung gelten Internate und andere Schulen mit
 Übernachtungsmöglichkeiten.
 
@@ -132,18 +137,18 @@ PAVO.
 2
 
 Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten
-die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986 11 und der
+die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986 12 und der
 besonderen öffentlich-rechtlichen Bestimmungen.
 
 V. Schlussbestimmungen
 §7
 
 Aufhebung eines Erlasses
-Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978 12 wird aufgehoben.
+Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978 13 wird aufgehoben.
 
-10
 11
 12
+13
 
 SRL Nr. 895
 SRL Nr. 894
@@ -157,7 +162,7 @@ Nr. 204
 
 Inkrafttreten
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 13 am 1. Januar 2002
+Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 14 am 1. Januar 2002
 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
@@ -165,6 +170,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-13
+14
 
 Vom Bund genehmigt am 4. Dezember 2001.
