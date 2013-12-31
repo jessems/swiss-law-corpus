@@ -1,101 +1,149 @@
 ---
 jurisdiction: "FR"
 number: "212.3.85"
-title: "Beschluss über die Aufnahme von Pflegekindern"
+title: "Verordnung über die Pflegekinderaufsicht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27699/de"
+version: "2014-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.3.85/versions/8439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5936"
-format: "pdf"
+format: "lexwork"
 ---
 
 212.3.85
-Beschluss
-vom 16. August 1989
 
-über die Aufnahme von Pflegekindern
+Verordnung über die Pflegekinderaufsicht
+
+vom 01.10.2013 (Fassung in Kraft getreten am 01.01.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 316 des Schweizerischen Zivilgesetzbuches;
-gestützt auf die Verordnung des Bundesrates vom 19. Oktober 1977 über
-die Aufnahme von Pflegekindern (BRV);
-gestützt auf Artikel 86 des Einführungsgesetzes vom 22. November 1911
-zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (EGZGB);
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+
+gestützt auf Artikel 316 ZGB vom 10. Dezember 1907 (ZGB);
+
+gestützt auf die eidgenössische Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO);
+
+gestützt auf Artikel 12 des Einführungsgesetzes vom 10. Februar 2012 zum Schweizerischen Zivilgesetzbuch (EGZGB);
+
+gestützt auf Artikel 7 des Gesetzes vom 9. Juni 2011 über die familienergänzenden Tagesbetreuungseinrichtungen (FBG);
+
+gestützt auf Artikel 22 Abs. 2 Bst. c des Jugendgesetzes vom 12. Mai 2006 (JuG);
+
+auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Gegenstand (Art. 1 BRV)
-Die Aufnahme von Kindern ausserhalb des Elternhauses und die Aufsicht
-über die Aufnahmeplätze richten sich nach der Bundesratsverordnung vom
-19. Oktober 1977 (im folgenden: die Verordnung), nach dem Artikel 12
-EGZGB und den Bestimmungen dieses Beschlusses.
-Art. 2
 
-Tagespflege (Art. 12 und 13 BRV)
+# 1 Allgemeine Bestimmungen
 
-1 Die in Artikel 12 der Verordnung vorgeschriebenen Meldungen sind an
+###### Art. 1 Gegenstand
 
-das Jugendamt zu richten.
+<sup>1</sup> Diese Verordnung regelt die Ausführung von Artikel 12 EGZGB[^1].
 
-2 Als Tagespflege im Sinne der Artikel 12 und 13 der Verordnung gilt die
+###### Art. 2 Definitionen
 
-Aufnahme eines Kindes für einen ganzen oder halben Tag wie auch für
-einzelne Stunden.
-Art. 3
-Verkehr zwischen den zuständigen Behörden (Art. 24 BRV)
-1 Die bevollmächtigten Stellen und Institutionen sind verpflichtet, dem
-Jugendamt Mängel, Schwierigkeiten und Verstösse gegen die
-Gesetzgebung über die Aufnahme von Pflegekindern, die sie in Ausübung
-ihrer Aufsichtspflicht feststellen, zu melden und die ihnen mitgeteilten
-Beanstandungen weiterzuleiten.
+<sup>1</sup> Als Aufnahme von Kindern bei Pflegefamilien gilt der Umstand, dass ein Kind Personen ausserhalb des Elternhauses, Privatpersonen oder Heimen, für die Tagespflege oder für die dauerhafte Aufnahme, auf Initiative der Eltern oder auf behördliche Anordnung, anvertraut wird.
 
-1
+<sup>2</sup> Als Tagespflege gilt die Aufnahme eines Kindes für einen ganzen oder halben Tag oder auch für einzelne Stunden, jedoch nicht in der Nacht.
 
-212.3.85
-2 Das Jugendamt erstattet der Direktion für Gesundheit und Soziales (die
+<sup>3</sup> Als Dauerpflege gilt die Aufnahme des Kindes tagsüber und in der Nacht.
 
-Direktion) jährlich einen Bericht über seine Tätigkeit und über die Tätigkeit
-der bevollmächtigten Stellen und Institutionen.
-Art. 4
+###### Art. 3 Organisation
 
-Formulare (Art. 17 und 21 BRV)
+<sup>1</sup> Das Jugendamt (das Amt) ist die zuständige kantonale Behörde für die Erteilung oder den Widerruf der Aufnahmebewilligung sowie die Annahme von Meldungen und den Erlass von Aufnahmeverboten. Es beaufsichtigt die Aufnahme der Kinder bei Pflegeeltern.
 
-Das Jugendamt stellt die Formulare aus für Bewilligungsgesuche und
-Aufnahmemeldungen sowie für die Angaben, die in den Verzeichnissen der
-in den Heimen aufgenommenen Minderjährigen enthalten sein müssen.
-2 Über die Vorlagen zu Formularen entscheidet die Direktion nach
-Rücksprache mit dem Jugendamt.
-1
+<sup>2</sup> Das Amt kann weitere Massnahmen treffen, die vom Bundesrecht oder dem kantonalen Recht über die Aufnahme von Pflegekindern vorgesehen sind, insbesondere solche im Sinne von Artikel 3 Abs. 2 PAVO[^2].
 
-Art. 5
-Widerhandlungen (Art. 26 BRV)
-Die Widerhandlungen nach Artikel 26 Abs. 1 der Verordnung werden nach
-dem Justizgesetz verfolgt und beurteilt.
-Art. 6
-Beschwerde (Art. 27 BRV)
-Verfügungen, die in Anwendung von Artikel 12 EGZGB getroffen wurden,
-sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
-anfechtbar.
-Art. 7
+<sup>3</sup> Es gewährleistet die Information und die Beratung der Personen, welchen die ausserfamiliäre Betreuung des Pflegekinds obliegt. Das Amt stellt Formulare und Mustervorlagen für Bewilligungsgesuche und Aufnahmemeldungen zur Verfügung.
 
-Übergangsbestimmung
+<sup>4</sup> Die Direktion für Gesundheit und Soziales (die Direktion) kann bestimmte Aufgaben an öffentliche oder private Dienste oder Einrichtungen delegieren, die über erforderliche Kenntnisse in der Kindererziehung oder -betreuung verfügen und entsprechend organisiert sind.
 
-...
+<sup>5</sup> Die genannten Dienste und Einrichtungen sind dazu verpflichtet, dem Amt Mängel, Schwierigkeiten oder Verstösse gegen die Gesetzgebung über Pflegekinderaufnahme, die sie bei der Ausübung ihrer Aufgaben feststellen, zu melden und die empfangenen Beanstandungen weiterzuleiten.
 
-Art. 8
-Aufhebung bisherigen Rechts
-Der Ausführungsbeschluss vom 18. August 1987 zur Verordnung des
-Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern
-wird aufgehoben.
-Art. 9
+###### Art. 4 Datenschutz
 
-Inkrafttreten
+<sup>1</sup> Personendaten werden gemäss den Grundsätzen der Gesetzmässigkeit, der Zweckbindung, der Verhältnismässigkeit und der Richtigkeit bearbeitet.
 
-1 Dieser Beschluss tritt am 1. September 1989 in Kraft.
+# 2 Tagespflege
 
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+###### Art. 5 Meldung
 
-2
+<sup>1</sup> Personen, die ein Pflegekind tagsüber gemäss Artikel 12 PAVO[^3] aufnehmen, können dies entweder als Selbständige oder als Mitglieder eines Vereins tun. Auf jeden Fall müssen sie dies dem Amt melden.
 
-2
+<sup>2</sup> Selbständige Tageseltern müssen dies direkt dem Amt melden.
+
+<sup>3</sup> Tageseltern, die Mitglieder eines Vereins sind, werden über diesen Verein gemeldet.
+
+###### Art. 6 Aufsicht und Aufnahmeverbot
+
+<sup>1</sup> Das Amt beaufsichtigt die Aufnahme bei Tagespflegeeltern und überprüft, ob die Bedingungen nach Artikel 5 und 10 PAVO[^4] erfüllt sind.
+
+<sup>2</sup> Das Amt kann die Aufnahme tagsüber bei einer Pflegefamilie untersagen, wenn die beteiligten Personen erzieherisch, verhaltensmässig, charakterlich oder gesundheitlich ihrer Aufgabe nicht gewachsen sind oder die Verhältnisse offensichtlich nicht genügen.
+
+# 3 Dauerhafte Aufnahme in einer Pflegefamilie ohne Adoptionsabsicht
+
+###### Art. 7 Nicht professionelle Pflegefamilien
+
+<sup>1</sup> Das Amt ist zuständig für die Bewilligung einer dauerhaften Aufnahme des Pflegekindes gemäss Artikel 4–11 PAVO[^5], für die Aufsicht über das Pflegeverhältnis und allenfalls für den Entzug der Bewilligung.
+
+<sup>2</sup> Das Amt bietet den Pflegefamilien eine entsprechende Schulung an.
+
+<sup>3</sup> Die Direktion erlässt die Entschädigungstarife und legt die Regeln für die Übernahme der Nebenkosten fest.
+
+<sup>4</sup> Für die Aufnahme eines ausländischen Kindes, das bisher im Ausland gelebt hat, gelten die Bewilligungsvoraussetzungen gemäss den Artikeln 6–8b PAVO[^6]. Das Amt kann insbesondere nur eine Aufnahmebewilligung erteilen, wenn das Amt für Bevölkerung und Migration vorgängig ein Visum oder eine Aufenthaltsbewilligung für das Kind ausgestellt hat.
+
+###### Art. 8 Professionelle Pflegefamilien
+
+<sup>1</sup> Gestützt auf die Stellungnahme des Amtes und des Sozialvorsorgeamtes anerkennt die Direktion die professionellen Pflegefamilien.
+
+<sup>2</sup> Das Amt stellt die Aufnahmebewilligung aus, beaufsichtigt die Aufnahme und entzieht einer professionellen Pflegefamilie allenfalls die Aufnahmebewilligung, wenn sie gegen die kantonale oder die eidgenössischen Gesetzgebung verstösst.
+
+# 4 Aufnahme in institutionellen Einrichtungen
+
+###### Art. 9 Tagespflege
+
+<sup>1</sup> Institutionelle Einrichtungen, die Kinder tagsüber aufnehmen, (Kindertagesstätten, Horte, ausserschulische Betreuungseinrichtungen, Spielgruppen und andere Angebote zur Frühförderung) brauchen eine Bewilligung und unterstehen der Aufsicht des Amts, gemäss den Voraussetzungen und den Modalitäten der Artikel 13–20 PAVO[^7] und des Gesetzes über die familienergänzenden Tagesbetreuungseinrichtungen.
+
+<sup>2</sup> Das Amt ist auch zuständig für den Entzug der Aufnahmebewilligung, wenn die Betreuungseinrichtung die gesetzlichen Bestimmungen nicht beachtet.
+
+###### Art. 10 Dauerpflege
+
+<sup>1</sup> Das Amt bewilligt und beaufsichtigt die Dauerpflege in einer Institution; das Bundesrecht bleibt vorbehalten.
+
+# 5 Dienstleistungsangebote in der Familienpflege
+
+###### Art. 11 Meldung und Aufsicht
+
+<sup>1</sup> Wer im Rahmen der Aufnahme von Kindern bei Pflegefamilien Leistungen gemäss Artikel 20a PAVO[^8] erbringt, muss dies beim Amt melden.
+
+<sup>2</sup> Das Amt übt die Aufsicht über die leistungserbringenden Personen aus und ordnet die vom Bundesrecht vorgesehenen Massnahmen an.
+
+# 6 Schlussbestimmungen
+
+###### Art. 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss vom 16. August 1989 über die Aufnahme von Pflegekindern (SGF 212.3.85) wird aufgehoben.
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+2013_075
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 01.10.2013 | Erlass | Grunderlass | 01.01.2014 | 2013_075 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 01.10.2013 | 01.01.2014 | 2013_075 |
+
+[^1]: SGF 210.1
+[^2]: SR 211.222.338
+[^3]: SR 211.222.338
+[^4]: SR 211.222.338
+[^5]: SR 211.222.338
+[^6]: SR 211.222.338
+[^7]: SR 211.222.338
+[^8]: SR 211.222.338
