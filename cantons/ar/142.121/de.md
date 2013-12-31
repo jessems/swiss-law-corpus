@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/8822/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2013)
+vom 31. Mai 2005 (Stand 1. Januar 2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -592,7 +592,8 @@ Verwahrung
 
 1
 
-Hat ein Mitglied des Regierungsrates die Verwahrung gegen einen Beschluss erklärt, hat es das Recht, die Verwahrung einschliesslich einer kurzen Begründung gegen aussen zu erklären.
+Hat ein Mitglied des Regierungsrates die Verwahrung gegen einen Beschluss erklärt, hat es das Recht, die Verwahrung einschliesslich einer
+kurzen Begründung gegen aussen zu erklären.
 
 2. Abschnitt: Kantonale Vernehmlassungsverfahren
 Art. 33
@@ -768,16 +769,11 @@ Sicherung der dokumentarischen Überlieferung des Kantons
 12. Betrieb einer Dienstleistungs- und Materialzentrale
 13. * Ausweise
 b) * Stabsstelle Controlling:
-1.
-Prüfungen nach Art. 42 Finanzhaushaltsgesetz
-2.
-Vollzug von Art. 38 Abs. 4 lit. a und b OrG im Auftrag des Departements Finanzen
-3.
-Vollzug von Art. 38 Abs. 4 lit. c OrG im Auftrag des Departements Inneres und Kultur
-4.
-Revisions- und Kontrollstellenmandate, für welche der Regierungsrat einen Auftrag erteilt hat
-5.
-Vollzug von Art. 38 Abs. 4 lit. e OrG im Auftrag des Regierungsrates
+1. * …
+2. * …
+3. * …
+4. * …
+5. * …
 6.
 Koordination des Risiko- und Versicherungsmanagements
 2
@@ -786,15 +782,18 @@ Dem Departement Finanzen sind folgende Aufgaben zugeteilt: *
 
 a)
 b)
-
-Führung der Staatsrechnung und Finanzdienste
-Sicherstellung der Liquidität
-13
-
-142.121
 c) *
 d) *
 e) *
+
+Führung der Staatsrechnung und Finanzdienste
+Sicherstellung der Liquidität
+Verwaltung der Finanzen und Vermögenswerte
+Führung der Gerichtskasse
+Erstellung von Voranschlag, Finanz- und Aufgabenplan
+13
+
+142.121
 f) *
 g) *
 h) *
@@ -819,9 +818,6 @@ y) *
 
 Ausserrhodische Gesetzessammlung
 
-Verwaltung der Finanzen und Vermögenswerte
-Führung der Gerichtskasse
-Erstellung von Voranschlag, Finanz- und Aufgabenplan
 Finanzaufsicht über die Gemeinden
 Finanzausgleich Kanton-Gemeinden
 Koordination NFA Bund-Kantone
@@ -838,8 +834,8 @@ Verwaltung des Lotteriefonds
 Bewirtschaftung von Verlustscheinen
 Verwaltung der Haftpflichtversicherungen
 Verwaltung der Personenversicherungen
-Administrative Leitung der Pensionskasse AR
-Führung der Pensionskassen-Rechnung
+…
+…
 Koordination der IKT-Belange
 Koordination Telefon- und Netzwerkdienste
 
@@ -857,24 +853,23 @@ e)
 Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
 f)
 Aufsicht über die Berufsbildung
+g)
+Führung einer Berufs- und Laufbahnberatung
+h)
+Administration der Ausbildungs- und Studienbeiträge
+i)
+Führung einer Mittelschule und Planung der Rahmenbedingungen
 
 14
 
 Ausserrhodische Gesetzessammlung
 
-g)
-h)
-i)
 j)
 4
 
 142.121
 
-Führung einer Berufs- und Laufbahnberatung
-Administration der Ausbildungs- und Studienbeiträge
-Führung einer Mittelschule und Planung der Rahmenbedingungen
 Führung einer Berufsfachschule und Planung der Rahmenbedingungen
-
 Dem Departement Gesundheit sind folgende Aufgaben zugeteilt: *
 
 a)
@@ -926,13 +921,15 @@ Führung der IVSE-Verbindungsstelle
 Dem Departement Bau und Umwelt sind folgende Aufgaben zugeteilt: *
 
 a)
+b)
+c)
 
 Planung, Bau und Unterhalt der Kantonsstrassen
+Wasserbau, Hochwasserschutz, Gewässernutzung und Wasserwirtschaft
+Amtliche Vermessung und Geoinformation
 15
 
 142.121
-b)
-c)
 d)
 e)
 f)
@@ -952,8 +949,6 @@ s)
 
 Ausserrhodische Gesetzessammlung
 
-Wasserbau, Hochwasserschutz, Gewässernutzung und Wasserwirtschaft
-Amtliche Vermessung und Geoinformation
 Seilbahnen und Skilifte
 Enteignungswesen
 Flurgenossenschaften
@@ -985,6 +980,9 @@ h)
 i)
 j)
 k)
+l)
+m)
+
 16
 
 Arbeitslosenversicherung und Arbeitsvermittlung
@@ -998,11 +996,11 @@ Tourismusförderung
 Wirtschaftsförderung
 Landwirtschaftliche Ausbildung und Beratung
 Administration der Direktzahlungen des Bundes an die Landwirtschaft
+Tierzuchtmassnahmen
+Strukturverbesserungen
 
 Ausserrhodische Gesetzessammlung
 
-l)
-m)
 n)
 o)
 p)
@@ -1012,8 +1010,6 @@ s)
 
 142.121
 
-Tierzuchtmassnahmen
-Strukturverbesserungen
 Landwirtschaftliche Kreditkasse
 Bäuerliches Bodenrecht und Pachtrecht
 Pflanzenschutz
@@ -1065,32 +1061,29 @@ t)
 Rassismus (Ombudsstelle)
 u)
 Rechtshilfe in Zivil- und Strafsachen
+v)
+Konkurswesen
+w) Reisendengewerbe
 
 17
 
 142.121
-v)
-w)
-x)
-y)
-z)
-aa)
-ab)
-ac)
-ad)
-ae)
-8
 
-Konkurswesen
-Reisendengewerbe
+Ausserrhodische Gesetzessammlung
+
+x)
 Straf- und Massnahmenvollzug
+y)
 Strafverfahren: Amtliche Verteidigung, unentgeltliche Rechtspflege
+z)
 Strafregister: kantonale Koordinationsstelle
-Strassenverkehr/ Fahrzeugabgaben
-Schutzaufsicht und Bewährungshilfe
-Waffen und Munition
-Wehrpflichtersatzabgabe
-wirtschaftliche Landesversorgung
+aa) Strassenverkehr/ Fahrzeugabgaben
+ab) Schutzaufsicht und Bewährungshilfe
+ac) Waffen und Munition
+ad) Wehrpflichtersatzabgabe
+ae) wirtschaftliche Landesversorgung
+af) * betrieblicher Gesundheitsschutz und Arbeitssicherheit
+8
 
 Dem Departement Inneres und Kultur sind folgende Aufgaben zugeteilt: *
 
@@ -1114,8 +1107,6 @@ q)
 r)
 
 18
-
-Ausserrhodische Gesetzessammlung
 
 Aufsicht über Gemeinden und Körperschaften des öffentlichen Rechts
 Aufsicht über das Grundbuch (ohne Vermessung)
@@ -1180,8 +1171,7 @@ Personalamt
 5. * Grundstückschätzungsbehörde
 6. * …
 b) * Dem Departement Finanzen sind zugeordnet:
-1.
-Pensionskasse
+1. * Pensionskasse AR
 2. * AR Informatik AG
 3
 
@@ -1222,17 +1212,13 @@ a) * Das Departement Gesundheit ist wie folgt gegliedert:
 Departementssekretariat
 2.
 Spitalamt
-3.
-Amt für Gesundheit: Kantonsärztlicher Dienst; Kantonszahnärztlicher Dienst; Veterinärdienst; Beratungsstelle für Suchtfragen;
-Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle
+3. * Amt für Gesundheit: Kantonsärztlicher Dienst; Kantonszahnärztlicher Dienst; Beratungsstelle für Suchtfragen; Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle
 4.
 Amt für Lebensmittelkontrolle: Kantonales Lebensmittelinspektorat beider Appenzell
-5.
-Amt für Soziale Einrichtungen: Heimaufsicht und -beratung; Spitexaufsicht und -beratung
+5. * Amt für Soziale Einrichtungen: Fachstelle Alter und Spitex
 b)
 Dem Departement Gesundheit ist zugeordnet:
-1.
-Spitalverbund
+1. * Spitalverbund Appenzell Ausserrhoden
 5
 
 Departement Bau und Umwelt
@@ -1240,7 +1226,8 @@ Departement Bau und Umwelt
 a) * Das Departement Bau und Umwelt ist wie folgt gegliedert:
 1.
 Departementssekretariat, Baukoordinationsdienst und Rechtsdienst: Rechnungswesen
-2. * Tiefbauamt: Strassen- und Brückenbau; Strassenunterhalt; Wasserbau
+2. * Tiefbauamt: Strassen- und Brückenbau; Strassenunterhalt;
+Wasserbau
 3.
 Hochbauamt: Neu- und Umbauten; Liegenschaftenverwaltung;
 Gutachten / Beratung
@@ -1334,11 +1321,27 @@ Ausserrhodische Gesetzessammlung
 Fachstelle für Sozialhilfe und Sozialarbeit
 8. * Kindes- und Erwachsenenschutzbehörde
 Dem Departement Inneres und Kultur sind zugeordnet:
-1.
-Beratungsstelle für Flüchtlinge (Fachstelle Asyl und Integration)
+1. * …
 2.
 Ausgleichskasse und IV-Stelle Appenzell Ausserrhoden
 
+Art. 44a * Finanzkompetenzen
+1
+
+Die Departemente und die Kantonskanzlei haben, sofern im Voranschlag
+ein Kredit bewilligt ist und soweit keine besondere Regelung besteht, eine
+Finanzkompetenz für:
+a)
+b)
+
+neue Ausgaben einmalig bis Fr. 100'000 und wiederkehrend bis Fr.
+50'000;
+gebundene Ausgaben bis zur Höhe des Voranschlagkredits.
+
+2
+
+Die Departemente können die Finanzkompetenzen nach Abs. 1 vollständig
+oder teilweise an die unterstellten Ämter delegieren.
 Art. 45
 
 Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
@@ -1363,6 +1366,13 @@ strafrechtliche Verfahren bleiben vorbehalten.
 3
 
 Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
+
+22
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 Art. 45b * Anordnung
 1
 
@@ -1375,12 +1385,6 @@ Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
 Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht
 der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des
 Sachverhaltes mitzuwirken.
-22
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 3
 
 Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
@@ -1388,7 +1392,7 @@ Art. 45c * Durchführung
 1
 
 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan
-der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege 1). Ausgenommen ist die Zeugeneinvernahme.
+der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege1). Ausgenommen ist die Zeugeneinvernahme.
 2
 
 Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
@@ -1403,6 +1407,17 @@ und verbeiständen lassen.
 Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen,
 die unter die Schweigepflicht fallen, aus anderen Departementen oder den
 Stabsstellen des Regierungsrates notwendig sind, so hat das Untersuchungsorgan vorgängig das Einverständnis der Vorsteherin oder des Vorstehers des Departements oder des Landammanns einzuholen.
+
+1)
+
+bGS 143.1
+
+23
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 Art. 45d * Ergebnisse
 1
 
@@ -1419,16 +1434,6 @@ die Folgen der Administrativuntersuchung.
 
 Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
 die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
-
-1)
-
-bGS 143.1
-
-23
-
-142.121
-
-Ausserrhodische Gesetzessammlung
 
 5. Abschnitt: Schlussbestimmung
 Art. 46
@@ -1801,6 +1806,30 @@ Inkrafttreten
 
 01.01.2013
 
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
 26
 
 Element
@@ -1847,6 +1876,17 @@ Art. 44 Abs. 2, b),
 2.
 Art. 44 Abs. 8, a),
 8.
+Art. 42 Abs. 1, b),
+1.
+Art. 42 Abs. 1, b),
+2.
+Art. 42 Abs. 1, b),
+3.
+Art. 42 Abs. 1, b),
+4.
+Art. 42 Abs. 1, b),
+5.
+Art. 42 Abs. 2, v)
 
 Änderung
 geändert
@@ -1936,9 +1976,114 @@ eingefügt
 
 1241 / 2012, S. 1504
 
+aufgehoben
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+17.12.2013
+17.12.2013
+17.12.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+17.12.2013
+
+01.01.2014
+
+Element
+Art. 42 Abs. 2, w)
+Art. 42 Abs. 7, af)
+Art. 44 Abs. 2, b),
+1.
+Art. 44 Abs. 4, a),
+3.
+Art. 44 Abs. 4, a),
+5.
+Art. 44 Abs. 4, b),
+1.
+Art. 44 Abs. 8, b),
+1.
+Art. 44a
+
 142.121
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+
+Lf. Nr. / Abl.
+1262 / 2013, S. 1433
+1262 / 2013, S. 1433
+1262 / 2013, S. 1433
+
+geändert
+
+1262 / 2013, S. 1433
+
+geändert
+
+1262 / 2013, S. 1433
+
+geändert
+
+1262 / 2013, S. 1433
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+eingefügt
+
+1263 / 2013, S. 1435
+
+27
+
+142.121
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1957,6 +2102,16 @@ Art. 42 Abs. 1, a)
 Art. 42 Abs. 1, a),
 13.
 Art. 42 Abs. 1, b)
+Art. 42 Abs. 1, b),
+1.
+Art. 42 Abs. 1, b),
+2.
+Art. 42 Abs. 1, b),
+3.
+Art. 42 Abs. 1, b),
+4.
+Art. 42 Abs. 1, b),
+5.
 Art. 42 Abs. 2
 Art. 42 Abs. 2
 Art. 42 Abs. 2, c)
@@ -1978,19 +2133,11 @@ Art. 42 Abs. 2, s)
 Art. 42 Abs. 2, t)
 Art. 42 Abs. 2, u)
 Art. 42 Abs. 2, v)
+Art. 42 Abs. 2, v)
 Art. 42 Abs. 2, w)
-Art. 42 Abs. 2, x)
-Art. 42 Abs. 2, y)
-Art. 42 Abs. 3
-Art. 42 Abs. 3, c)
-Art. 42 Abs. 3, d)
-Art. 42 Abs. 4
-Art. 42 Abs. 4, d)
-Art. 42 Abs. 5
-Art. 42 Abs. 5
-Art. 42 Abs. 7
-Art. 42 Abs. 7
-Art. 42 Abs. 7, h)
+Art. 42 Abs. 2, w)
+
+28
 
 Beschluss
 11.12.2007
@@ -2053,42 +2200,74 @@ Lf. Nr. / Abl.
 1181 / 2010, S. 1507
 
 07.12.2010
-11.12.2007
-07.12.2010
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2007
-26.06.2012
-03.05.2011
-11.12.2007
-13.12.2011
-11.12.2007
-07.12.2010
-11.12.2007
-07.12.2010
-11.12.2012
+17.12.2013
 
 01.01.2011
+01.01.2014
+
+geändert
+aufgehoben
+
+1181 / 2010, S. 1507
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+11.12.2007
+07.12.2010
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+17.12.2013
+11.12.2012
+17.12.2013
+
 01.01.2008
 01.01.2011
 01.01.2013
@@ -2110,19 +2289,9 @@ Lf. Nr. / Abl.
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2014
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2008
-01.08.2012
-01.09.2011
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2011
-01.01.2008
-01.01.2011
-01.01.2013
+01.01.2014
 
 geändert
 geändert
@@ -2136,19 +2305,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -2159,8 +2315,9 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
 
-1181 / 2010, S. 1507
 1065 / 2007, S. 1419
 1181 / 2010, S. 1507
 1240 / 2012, S. 1502
@@ -2182,24 +2339,26 @@ aufgehoben
 1240 / 2012, S. 1502
 1240 / 2012, S. 1502
 1240 / 2012, S. 1502
+1262 / 2013, S. 1433
 1240 / 2012, S. 1502
-1240 / 2012, S. 1502
-1240 / 2012, S. 1502
-1065 / 2007, S. 1419
-1227 / 2012, S. 860
-1194 / 2011, S. 989
-1065 / 2007, S. 1419
-1200 / 2011, S. 1452
-1065 / 2007, S. 1419
-1181 / 2010, S. 1507
-1065 / 2007, S. 1419
-1181 / 2010, S. 1507
-1240 / 2012, S. 1502
+1262 / 2013, S. 1433
 
-27
+Ausserrhodische Gesetzessammlung
 
-142.121
 Element
+Art. 42 Abs. 2, x)
+Art. 42 Abs. 2, y)
+Art. 42 Abs. 3
+Art. 42 Abs. 3, c)
+Art. 42 Abs. 3, d)
+Art. 42 Abs. 4
+Art. 42 Abs. 4, d)
+Art. 42 Abs. 5
+Art. 42 Abs. 5
+Art. 42 Abs. 7
+Art. 42 Abs. 7
+Art. 42 Abs. 7, h)
+Art. 42 Abs. 7, af)
 Art. 42 Abs. 8
 Art. 42 Abs. 8
 Art. 42 Abs. 8, f)
@@ -2220,10 +2379,18 @@ Art. 44 Abs. 2, a),
 6.
 Art. 44 Abs. 2, b)
 Art. 44 Abs. 2, b),
+1.
+Art. 44 Abs. 2, b),
 2.
 Art. 44 Abs. 3, a)
 Art. 44 Abs. 4, a)
 Art. 44 Abs. 4, a)
+Art. 44 Abs. 4, a),
+3.
+Art. 44 Abs. 4, a),
+5.
+Art. 44 Abs. 4, b),
+1.
 Art. 44 Abs. 5, a)
 Art. 44 Abs. 5, a),
 2.
@@ -2233,22 +2400,23 @@ Art. 44 Abs. 7
 Art. 44 Abs. 7
 Art. 44 Abs. 8
 Art. 44 Abs. 8
-Art. 44 Abs. 8, a)
-Art. 44 Abs. 8, a),
-2.
-Art. 44 Abs. 8, a),
-8.
-Titel 4a.
-Art. 45a
-Art. 45b
-Art. 45c
-Art. 45d
 
-28
-
-Ausserrhodische Gesetzessammlung
+142.121
 
 Beschluss
+11.12.2012
+11.12.2012
+11.12.2007
+26.06.2012
+03.05.2011
+11.12.2007
+13.12.2011
+11.12.2007
+07.12.2010
+11.12.2007
+07.12.2010
+11.12.2012
+17.12.2013
 11.12.2007
 07.12.2010
 11.12.2012
@@ -2260,6 +2428,19 @@ Beschluss
 11.12.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2008
+01.08.2012
+01.09.2011
+01.01.2008
+01.01.2012
+01.01.2008
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2013
+01.01.2014
 01.01.2008
 01.01.2011
 01.01.2013
@@ -2272,6 +2453,19 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2282,6 +2476,19 @@ geändert
 geändert
 
 Lf. Nr. / Abl.
+1240 / 2012, S. 1502
+1240 / 2012, S. 1502
+1065 / 2007, S. 1419
+1227 / 2012, S. 860
+1194 / 2011, S. 989
+1065 / 2007, S. 1419
+1200 / 2011, S. 1452
+1065 / 2007, S. 1419
+1181 / 2010, S. 1507
+1065 / 2007, S. 1419
+1181 / 2010, S. 1507
+1240 / 2012, S. 1502
+1262 / 2013, S. 1433
 1065 / 2007, S. 1419
 1181 / 2010, S. 1507
 1241 / 2012, S. 1504
@@ -2325,30 +2532,35 @@ aufgehoben
 1240 / 2012, S. 1502
 
 11.12.2012
+17.12.2013
+
+01.01.2013
+01.01.2014
+
+geändert
+geändert
+
+1240 / 2012, S. 1502
+1262 / 2013, S. 1433
+
 11.12.2012
 
 01.01.2013
-01.01.2013
 
-geändert
 eingefügt
 
-1240 / 2012, S. 1502
 1240 / 2012, S. 1502
 
 07.12.2010
 24.04.2007
 07.12.2010
-07.12.2010
-15.02.2001
+17.12.2013
 
 01.01.2011
 01.05.2007
 01.01.2011
-01.01.2011
-01.03.2011
+01.01.2014
 
-geändert
 geändert
 geändert
 geändert
@@ -2357,6 +2569,33 @@ geändert
 1181 / 2010, S. 1507
 983 / 2007, S. 378
 1181 / 2010, S. 1507
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+1262 / 2013, S. 1433
+
+17.12.2013
+
+01.01.2014
+
+geändert
+
+1262 / 2013, S. 1433
+
+07.12.2010
+15.02.2001
+
+01.01.2011
+01.03.2011
+
+geändert
+geändert
+
 1181 / 2010, S. 1507
 1185 / 2011, S. 168
 
@@ -2366,8 +2605,6 @@ geändert
 07.12.2010
 11.12.2007
 31.08.2010
-07.12.2010
-24.01.2012
 
 01.01.2011
 01.01.2008
@@ -2375,11 +2612,7 @@ geändert
 01.01.2011
 01.01.2008
 01.01.2011
-01.01.2011
-01.06.2012
 
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2393,6 +2626,42 @@ geändert
 1181 / 2010, S. 1507
 1065 / 2007, S. 1419
 1171 / 2010, S. 1060
+
+29
+
+142.121
+Element
+Art. 44 Abs. 8, a)
+Art. 44 Abs. 8, a),
+2.
+Art. 44 Abs. 8, a),
+8.
+Art. 44 Abs. 8, b),
+1.
+Art. 44a
+Titel 4a.
+Art. 45a
+Art. 45b
+Art. 45c
+Art. 45d
+
+30
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+07.12.2010
+24.01.2012
+
+Inkrafttreten
+01.01.2011
+01.06.2012
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
 1181 / 2010, S. 1507
 1204 / 2012, S. 172
 
@@ -2404,12 +2673,22 @@ eingefügt
 
 1241 / 2012, S. 1504
 
+17.12.2013
+
+01.01.2014
+
+aufgehoben
+
+1262 / 2013, S. 1433
+
+17.12.2013
 11.12.2007
 11.12.2007
 11.12.2007
 11.12.2007
 11.12.2007
 
+01.01.2014
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2421,7 +2700,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
+1263 / 2013, S. 1435
 1065 / 2007, S. 1419
 1065 / 2007, S. 1419
 1065 / 2007, S. 1419
