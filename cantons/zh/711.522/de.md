@@ -1,0 +1,127 @@
+---
+jurisdiction: "ZH"
+number: "711.522"
+title: "Staatsvertrag zwischen dem Kanton Aargau und dem Kanton Zürich über den Abwasserverband Kelleramt"
+lang: "de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/134041/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23956"
+format: "pdf"
+---
+
+Abwasserverband Kelleramt
+
+711.522
+
+Staatsvertrag
+zwischen dem Kanton Aargau
+und dem Kanton Zürich
+über den Abwasserverband Kelleramt
+(vom 4. September 2013 / 30. Oktober 2013)1
+Die Kantone Aargau und Zürich, vertreten durch die Regierungsräte,
+gestützt auf § 83 Abs. 3 des Gesetzes über die Einwohnergemeinden
+(Gemeindegesetz) des Kantons Aargau vom 19. Dezember 19784 und
+Art. 69 Abs. 1 in Verbindung mit Art. 38 Abs. 2 der Verfassung des
+Kantons Zürich vom 27. Februar 20052,
+vereinbaren, was folgt:
+Art. 1 1 Die Gemeinden Arni, Islisberg, Jonen, Oberlunkhofen, Gegenstand
+Oberwil-Lieli, Rottenschwil und Unterlunkhofen des Kantons Aargau
+sowie die Politische Gemeinde Ottenbach des Kantons Zürich bilden
+den Abwasserverband Kelleramt, ein Verband nach aargauischem
+Recht.
+2 Dieser Staatsvertrag regelt die Stellung der Gemeinden im Verband.
+Art. 2 1 Der Verband untersteht dem aargauischen Recht.
+Anwendbares
+2 Die demokratischen Mitwirkungsrechte der Stimmberechtigten Recht
+richten sich nach den Vorschriften des Gesetzes über die politischen
+Rechte (GPR)3 und dem Gesetz über die Einwohnergemeinden (Gemeindegesetz)4 des Kantons Aargau.
+3 Durch den Beitritt zum Gemeindeverband unterstellt sich die
+zürcherische Gemeinde in Verbandsangelegenheiten dem Recht des
+Kantons Aargau.
+Art. 3 1 Auf den Bau, Bestand und Betrieb der Anlagen des Ver- Vorbehalt
+bands sowie der gemeindeeigenen Anlagen findet das Recht der gelegenen Sache Anwendung. Vorbehalten bleiben abweichende Regelungen in den Satzungen des Verbands.
+2 Die den Verbandsgemeinden obliegenden Pflichten richten sich
+nach der jeweiligen Gesetzgebung der Vertragskantone.
+3 Die Aufsicht über den Verband wird einvernehmlich durch die
+zuständigen Instanzen der Vertragskantone ausgeübt. Die Aufsicht
+über die Verbandsgemeinden richtet sich nach der jeweiligen Gesetzgebung der Vertragskantone.
+1. 4. 14 - 84
+
+1
+
+711.522
+
+Abwasserverband Kelleramt
+
+Beitritt weiterer
+Gemeinden
+
+Art. 4 Der Verband kann durch übereinstimmende Beschlüsse
+der zuständigen Behörden der Vertragskantone verpflichtet werden,
+weitere Gemeinden in den Verband aufzunehmen.
+
+Haftung
+
+Art. 5 Haftbar ist im Umfang der übernommenen Aufgabe der
+Kanton Aargau.
+
+Schiedsgericht
+a. Grundsatz
+
+Art. 6 1 Streitigkeiten zwischen den Verbandsgemeinden oder
+zwischen dem Verband und einer oder mehreren Verbandsgemeinden
+werden, sofern eine Verständigung im Verband selber nicht möglich
+ist, durch ein Schiedsgericht entschieden.
+2 Die Regierungen der Vertragskantone bestimmen innert 30 Tagen
+nach Anrufung des Schiedsgerichts durch den Verband oder eine Verbandsgemeinde je eine Schiedsperson. Die beiden ernannten Personen
+bezeichnen gemeinsam innert einer weiteren Frist von 15 Tagen ein
+drittes Mitglied, welchem die Leitung obliegt. Können sich die beiden
+Schiedspersonen nicht innert der Frist auf eine Person einigen, ist die
+Wahl durch das Präsidium des Obergerichts des Kantons Aargau zu
+treffen.
+3 Im Übrigen bestimmt sich das Verfahren nach den Vorschriften der
+Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO)5.
+4 Die Entscheide des Schiedsgerichts sind unter Vorbehalt eines allfälligen eidgenössischen Rechtsmittels endgültig. Sie sind den Regierungen der Vertragskantone mitzuteilen.
+5 Die Kosten des Schiedsverfahrens gehen grundsätzlich zulasten
+der unterliegenden Partei.
+
+b. Vorbehalt
+
+Art. 7 Die Zuständigkeiten der Gerichts- und Verwaltungsbehörden der Vertragskantone in zivilrechtlichen Streitigkeiten sowie in Fällen, bei welchem dem Verband oder einer beteiligten Gemeinde lediglich die Rechtsstellung eines Privaten zukommt, bleiben vorbehalten.
+
+Durchsetzung
+
+Art. 8 Die Regierungen der Vertragskantone sind verpflichtet,
+die vom Schiedsgericht oder von den zuständigen Behörden des anderen Kantons gefällten Entscheide zu beachten und notwendigenfalls
+durchzusetzen.
+
+Anpassung
+
+Art. 9 Die Vertragskantone passen den Staatsvertrag einvernehmlich den künftigen Rechtsänderungen auf kantonaler oder eidgenössischer Ebene an.
+
+2
+
+Abwasserverband Kelleramt
+
+711.522
+
+Art. 10 1 Der Staatsvertrag kann unter Einhaltung einer zwölf- Beendigung
+monatigen Kündigungsfrist auf das Ende eines Kalenderjahres gekündigt werden.
+2 Er fällt im Übrigen dahin, wenn sämtliche Verbandsgemeinden
+eines Vertragskantons austreten oder sich der Verband auflöst.
+Art. 11 Dieser Staatsvertrag tritt am 1. Januar 2014 in Kraft und Inkrafttreten
+wird in den Gesetzessammlungen der beiden Vertragskantone publi- und Publikation
+ziert.
+
+1
+
+OS 69, 37; Begründung siehe ABl 2013-12-06.
+LS 101.
+3 SAR 131.100.
+4 SAR 171.100.
+5 SR 272.
+2
+
+1. 4. 14 - 84
+
+3
