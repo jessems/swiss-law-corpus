@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Januar 2013)
+vom 20. Oktober 2010 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -76,7 +76,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 916.351.0
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2 Die
 
@@ -101,10 +101,9 @@ Ausnahmen
 1 Milch kann von der Prüfung ausgenommen werden, wenn die Erhebung und der
 
 Transport der Milchproben mit unverhältnismässig hohem Aufwand verbunden sind.
-2 Die Prüflaboratorien bezeichnen im Einvernehmen mit dem Bundesamt für Vete-
+2 Die Prüflaboratorien bezeichnen im Einvernehmen mit dem Bundesamt für Le-
 
-rinärwesen (BVET) die Produzentinnen und Produzenten, deren Milch von der
-Prüfung ausgenommen ist.
+bensmittelsicherheit und Veterinärwesen (BLV) die Produzentinnen und Produzenten, deren Milch von der Prüfung ausgenommen ist.4
 Art. 6
 
 Mitteilung der Ergebnisse der Milchprüfung
@@ -117,12 +116,14 @@ Stelle (Administrationsstelle).
 2 Sie müssen die Ergebnisse den zuständigen Vollzugsstellen melden, wenn die
 
 Voraussetzungen für eine Milchliefersperre nach Artikel 15 erfüllt sind.
-3 Sie geben regelmässig die folgenden Angaben in die Labor-Datenbank des BVET
+3 Sie geben regelmässig die folgenden Angaben in die Labor-Datenbank des BLV5
 
-nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 19954 ein:
+nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 19956 ein:
 
 4
 5
+
+6
 
 2
 
@@ -134,30 +135,27 @@ b.
 
 Identifikationsnummern der Tierhaltungen, von denen die Proben stammen;
 
-c.
-
-Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der
-vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen
-über die Hygiene bei der Milchproduktion durchgeführt worden sind.5
-
+Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Ausdruck gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 SR 916.401
-Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6857).
 
 Milchprüfungsverordnung
 
-Art. 7
+c.
 
 916.351.0
 
+Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der
+vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen
+über die Hygiene bei der Milchproduktion durchgeführt worden sind.7
+
+Art. 7
+
 Zugriff auf die Prüfungsdaten
 
-1 Das
+1 Das BLV, das nationale Referenzlaboratorium (Art. 13) und die kantonalen Voll-
 
-BVET, das nationale Referenzlaboratorium (Art. 13) und die kantonalen
-Vollzugsstellen haben Zugriff auf die an die Administrationsstelle übermittelten
-Prüfungsdaten.
-
+zugsstellen haben Zugriff auf die an die Administrationsstelle übermittelten Prüfungsdaten.
 2 Die Verwerterinnen und Verwerter, die die Milch direkt von den Produzentinnen
 
 und Produzenten beziehen (Erstmilchkäuferinnen und Erstmilchkäufer), haben
@@ -184,37 +182,41 @@ die Milch oder daraus hergestellte Produkte direkt abliefern, sowie die Verwerte
 4 Die Administrationsstelle ist verantwortlich für das Inkasso und zieht die Beiträge
 
 jährlich bei den Erstmilchkäuferinnen und Erstmilchkäufern ein.
-Art. 10
+Art. 108
 
 Mehrjähriger nationaler Kontrollplan
 
-Das BVET erstellt gemeinsam mit dem Bundesamt für Gesundheit und dem Bundesamt für Landwirtschaft und nach Anhörung der kantonalen Vollzugsbehörden
-einen mehrjährigen nationalen Kontrollplan.
+Das BLV erstellt gemeinsam mit dem Bundesamt für Landwirtschaft und nach
+Anhörung der kantonalen Vollzugsbehörden einen mehrjährigen nationalen Kontrollplan.
+
+7
+8
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6857).
+Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+
+3
+
+916.351.0
+
+Landwirtschaftliche Produktion
 
 3. Abschnitt: Laboratorien
 Art. 11
 
 Prüflaboratorien
 
-1–3…6
-4 Das BVET erlässt Weisungen über die technischen Mindeststandards der Prüflabo-
+1–3…9
+4 Das BLV erlässt Weisungen über die technischen Mindeststandards der Prüflabo-
 
 ratorien.
-
-6
-
-Diese Absätze treten erst am 1. Jan. 2015 in Kraft (siehe Art. 20 Abs. 2).
-
-3
-
-916.351.0
 Art. 12
-
-Landwirtschaft
 
 Aufsicht
 
-Die Prüflaboratorien müssen dem BVET jährlich Bericht erstatten über ihre Tätigkeit, namentlich über die Verwendung der Bundesmittel.
+Die Prüflaboratorien müssen dem BLV jährlich Bericht erstatten über ihre Tätigkeit,
+namentlich über die Verwendung der Bundesmittel.
 Art. 13
 
 Nationales Referenzlaboratorium
@@ -226,7 +228,7 @@ Agroscope.
 
 a.
 
-Es schlägt dem BVET die offiziellen Prüfverfahren vor.
+Es schlägt dem BLV die offiziellen Prüfverfahren vor.
 
 b.
 
@@ -241,13 +243,13 @@ Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzla
 
 die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium
 durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19967 akkreditiert.
+Bezeichnungsverordnung vom 17. Juni 199610 akkreditiert.
 
 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 Art. 14
 1 Die Kantone sorgen dafür, dass die Tierhaltungen auf die Einhaltung der Hygiene-
 
-vorschriften und den Gesundheitszustand der Tiere kontrolliert werden. Das BVET
+vorschriften und den Gesundheitszustand der Tiere kontrolliert werden. Das BLV
 erlässt technische Weisungen über die Durchführung der Kontrollen.
 2 Milchtiere müssen kontrolliert werden; es muss überprüft werden, ob:
 
@@ -263,34 +265,29 @@ die Vorschriften über die Arzneimittel eingehalten sind.
 3 Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforde-
 
 rungen nicht entspricht, so muss es tierärztlich untersucht werden.
-4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
-
-Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»8 und der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19969 akkreditiert sind.10
-
-7
-8
 9
 10
 
 4
 
+Diese Absätze treten erst am 1. Jan. 2015 in Kraft (siehe Art. 20 Abs. 2).
 SR 946.512
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-SR 946.512
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 
 Milchprüfungsverordnung
 
 916.351.0
 
-5 Die
+4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
-Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
-Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
-26. Oktober 201111.12
+Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen»11 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199612 akkreditiert sind.13
+5 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
+
+nung vom 23. Oktober 201314 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.15
+6 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
+
+zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
+29. April 1998 erfasst oder dahin übermittelt werden.16
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
@@ -304,8 +301,7 @@ Monatsergebnis innert vier Untersuchungsmonaten;
 
 b.
 
-bei der vierten Beanstandung der somatischen Zellen in Kuhmilch beim
-gemittelten Monatsergebnis innert fünf Untersuchungsmonaten;
+bei der vierten Beanstandung der somatischen Zellen in Kuhmilch beim gemittelten Monatsergebnis innert fünf Untersuchungsmonaten;
 
 c.
 
@@ -320,45 +316,56 @@ Art. 16
 
 Vollzug
 
-Soweit nichts anderes festgelegt ist, vollzieht das BVET diese Verordnung.
+Soweit nichts anderes festgelegt ist, vollzieht das BLV diese Verordnung.
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 200513 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200517 wird aufgehoben.
+11
+12
+13
+14
+15
+16
+
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+SR 946.512
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+
+5
+
+916.351.0
 Art. 18
+
+Landwirtschaftliche Produktion
 
 Änderung bisherigen Rechts
 
-…14
+…18
 Art. 19
 
 Übergangsbestimmung
 
 Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zum
 31. Dezember 2014 das bisherige Recht.
-
-11
-12
-13
-14
-
-SR 910.15
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
-Die Änderungen können unter AS 2010 5019 konsultiert werden.
-
-5
-
-916.351.0
 Art. 20
-
-Landwirtschaft
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
 2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
 
+17
+18
+
 6
+
+[AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
+Die Änderungen können unter AS 2010 5019 konsultiert werden.

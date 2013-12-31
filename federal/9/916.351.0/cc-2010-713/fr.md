@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordonnance du 20 octobre 2010 sur le contrôle du lait (OCL)"
 short: "OCL"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle du lait
 916.351.0
 
 (OCL)
-du 20 octobre 2010 (Etat le 1er janvier 2013)
+du 20 octobre 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37, al. 1 de la loi du 9 octobre 1992 sur les denrées
@@ -76,7 +76,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 
 916.351.0
 
-Agriculture
+Production agricole
 
 l’art, 2, al. 1 soient respectées et à ce que les équipements et les moyens auxiliaires
 soient employés conformément à l’usage auquel ils sont destinés.
@@ -105,9 +105,10 @@ Dérogations
 1 On peut renoncer à contrôler un lait si le prélèvement et le transport des échantil-
 
 lons de lait entraînent des charges disproportionnées.
-2 Les laboratoires d’essais désignent, en accord avec l’Office vétérinaire fédéral
+2 Les laboratoires d’essais désignent, en accord avec l’Office fédéral de la sécurité
 
-(OVF), les producteurs dont le lait est exempté du contrôle.
+alimentaire et des affaires vétérinaires (OSAV), les producteurs dont le lait est
+exempté du contrôle.4
 Art. 6
 
 Communication des résultats du contrôle du lait
@@ -121,11 +122,14 @@ désigné par les organisations de producteurs et d’utilisateurs (service admi
 conditions d’une interdiction de livrer le lait visées à l’art. 15 sont réunies.
 3 Ils saisissent régulièrement dans la banque de données des laboratoires gérée par
 
-l’OVF citée à l’art. 312, al. 4, de l’ordonnance du 7 juin 1995 sur les épizooties4 les
-données suivantes:
+l’OSAV5 citée à l’art. 312, al. 4, de l’ordonnance du 7 juin 1995 sur les épizooties6
+les données suivantes:
 
 4
+
 5
+
+6
 
 2
 
@@ -137,25 +141,29 @@ b.
 
 le numéro d’identification des unités d’élevage dont proviennent les échantillons;
 
-c.
-
-les résultats de toutes les analyses effectuées en application de la présente
-ordonnance et des dispositions réglant l’hygiène de la production laitière
-édictées par le DFI sur la base de l’art. 2 de la présente ordonnance.5
-
+Nouvelle teneur selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+Nouvelle expression selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041). Il a été tenu compte de cette mod. dans tout le texte.
 RS 916.401
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6857).
+
+Contrôle du lait. O
+
+c.
 
 916.351.0
 
-Contrôle du lait
+les résultats de toutes les analyses effectuées en application de la présente
+ordonnance et des dispositions réglant l’hygiène de la production laitière
+édictées par le DFI sur la base de l’art. 2 de la présente ordonnance.7
 
 Art. 7
 
 Accès aux données relatives au contrôle du lait
 
-1 L’OVF, le laboratoire national de référence (art. 13) et les autorités d’exécution
+1 L’OSAV, le laboratoire national de référence (art. 13) et les autorités d’exécution
 
 cantonales ont accès aux données relatives au contrôle du lait qui ont été transmises
 au service administratif.
@@ -186,13 +194,27 @@ les utilisateurs.
 4 Le service administratif est responsable de l’encaissement et perçoit les contribu-
 
 tions annuelles auprès des premiers acheteurs de lait.
-Art. 10
+Art. 108
 
 Plan de contrôle national pluriannuel
 
-Après avoir entendu les autorités d’exécution cantonales, l’OVF établit un plan de
-contrôle national pluriannuel en collaboration avec l’Office fédéral de la santé
-publique et l’Office fédéral de l’agriculture.
+Après avoir entendu les autorités d’exécution cantonales, l’OSAV établit un plan de
+contrôle national pluriannuel en collaboration avec l’Office fédéral de l’agriculture.
+
+7
+8
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6857).
+Nouvelle teneur selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+
+3
+
+916.351.0
+
+Production agricole
 
 Section 3
 
@@ -202,25 +224,15 @@ Art. 11
 
 Laboratoires d’essais
 
-1 à 3 ...6
-4 L’OVF édicte des directives relatives aux normes techniques minimales applica-
+1 à 3 …9
+4 L’OSAV édicte des directives relatives aux normes techniques minimales applica-
 
 bles aux laboratoires d’essais.
-
-6
-
-Les al. 1 à 3 entrent en vigueur le 1er janv. 2015 (voir art. 20 al. 2).
-
-3
-
-916.351.0
 Art. 12
-
-Agriculture
 
 Surveillance
 
-Les laboratoires d’essais doivent rendre compte de leur activité à l’OVF en lui
+Les laboratoires d’essais doivent rendre compte de leur activité à l’OSAV en lui
 remettant un rapport annuel qui renseigne notamment sur l’utilisation des fonds de la
 Confédération.
 Art. 13
@@ -234,7 +246,7 @@ recherche Agroscope.
 
 a.
 
-il propose les méthodes d’analyse officielles à l’OVF;
+il propose les méthodes d’analyse officielles à l’OSAV;
 
 b.
 
@@ -248,7 +260,7 @@ référence de l’Union européenne.
 
 3 Il est accrédité par le Service d’accréditation suisse, conformément à l’ordonnance
 
-du 17 juin 1996 sur l’accréditation et la désignation7, pour effectuer les tests de
+du 17 juin 1996 sur l’accréditation et la désignation10, pour effectuer les tests de
 compétence des laboratoires d’essais.
 
 Section 4
@@ -258,7 +270,8 @@ Contrôle des unités d’élevage et des animaux
 Art. 14
 1 Les cantons contrôlent le respect des exigences d’hygiène par les unités d’élevage
 
-et l’état de santé des animaux. L’OVF édicte des directives techniques réglant l’exécution des contrôles.
+et l’état de santé des animaux. L’OSAV édicte des directives techniques réglant
+l’exécution des contrôles.
 2 Le bétail laitier doit être contrôlé; il faut vérifier si:
 
 a.
@@ -272,34 +285,30 @@ les règles applicables aux médicaments sont respectées.
 3 En cas de soupçon qu’une bête ne remplit pas les exigences sanitaires ou les règles
 
 relatives aux médicaments, la bête sera examinée par un vétérinaire.
-4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
-
-à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
-types d’organismes procédant à l’inspection»8 et à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation9.10
-
-7
-8
 9
 10
 
 4
 
+Les al. 1 à 3 entrent en vigueur le 1er janv. 2015 (voir art. 20 al. 2).
 RS 946.512
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+
+Contrôle du lait. O
 
 916.351.0
 
-Contrôle du lait
+4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
-5 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
+à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
+types d’organismes procédant à l’inspection»11 et à l’ordonnance du 17 juin 1996
+sur l’accréditation et la désignation12.13
+5 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles11.12
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles14.15
+6 Les autorités cantonales compétentes veillent à ce que les données de contrôle
+
+soient saisies ou transférées dans le système d’information central visé à l’art. 165d
+de la loi du 29 avril 1998 sur l’agriculture.16
 
 Section 5
 
@@ -335,47 +344,61 @@ Art. 16
 
 Exécution
 
-L’OVF exécute la présente ordonnance, sauf disposition contraire.
+L’OSAV exécute la présente ordonnance, sauf disposition contraire.
+
+11
+12
+13
+14
+15
+
+16
+
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 910.15
+Nouvelle teneur selon le ch. 4 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
+contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
+(RO 2013 3867).
+Introduit par le ch. 4 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
+dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
+
+5
+
+916.351.0
 Art. 17
+
+Production agricole
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 2005 sur la qualité du lait13 est abrogée.
+L’ordonnance du 23 novembre 2005 sur la qualité du lait17 est abrogée.
 Art. 18
 
 Modification du droit en vigueur
 
-Les ordonnances suivantes sont modifiées comme suit:
-...14
+…18
 Art. 19
 
 Disposition transitoire
 
 La désignation des laboratoires d’essais qui effectueront le contrôle du lait est faite
 jusqu’au 31 décembre 2014 sur la base de l’ancien droit.
-
-11
-12
-13
-14
-
-RS 910.15
-Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-[RO 2005 5567, 2006 4863 5217 annexe ch. 5, 2007 6167 annexe ch. 2, 2008 565,
-2009 559]
-Les mod. peuvent être consultées au RO 2010 5019.
-
-5
-
-916.351.0
 Art. 20
-
-Agriculture
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2011 sous réserve de l’al. 2.
 2 L’art. 11, al. 1 à 3, entre en vigueur le 1er janvier 2015.
 
+17
+18
+
 6
+
+[RO 2005 5567, 2006 4863 5217 annexe ch. 5, 2007 6167 annexe ch. 2, 2008 565,
+2009 559]
+Les mod. peuvent être consultées au RO 2010 5019.
