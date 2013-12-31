@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.314"
 title: "Verordnung betreffend Nutzung und Schutz der Ibergeregg"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/85908/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17473"
 format: "pdf"
 ---
@@ -32,7 +32,6 @@ I. Zweck und Geltungsbereich
 
 Zweck und Schutzziele
 
-1
 Die Verordnung regelt die Nutzung und den Schutz der Natur- und Kulturlandschaft Ibergeregg. Diese zeichnet sich aus durch die Verzahnung von Wald und
 Moor, eine reichhaltige Fauna und Flora, eine geringe Besiedlungs- und Erschliessungsdichte sowie die touristische Nutzung.
 2
@@ -54,8 +53,9 @@ a) die Grenzen des Gebietes und der Moorlandschaft Nr. 25 Ibergeregg festgelegt;
 b) Zonen für die einzelnen Nutzungs- und Schutzansprüche bezeichnet;
 c) die Bewirtschaftung von Hoch- und Flachmooren von nationaler Bedeutung
 mit Verträgen geregelt.
+1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -102,7 +102,6 @@ Bestimmungen sowie allfälliger Bewirtschaftungs- und Abgeltungsverträge gestat
 
 Allgemeine Verhaltensvorschriften
 
-1
 Im Gebiet Ibergeregg ist untersagt:
 a) das Befahren der mit Fahrverboten gekennzeichneten Strassen mit Motorfahrzeugen aller Art;
 b) das Campieren sowie das Überlassen von Flächen hiezu;
@@ -118,6 +117,7 @@ Das Sammeln von Beeren und Pilzen ist gemäss den übrigen Bestimmungen
 dieser Verordnung und anderen Erlassen erlaubt.
 3
 Vorbehalten bleiben abweichende Sondervorschriften für einzelne Zonen.
+1
 
 2
 
@@ -167,7 +167,6 @@ Die einzelnen Zonenvorschriften und die Bestimmungen der Bewirtschaftungsverträ
 
 Waldpflege
 
-1
 Die Waldpflege richtet sich nach den Schutzzielen, die in den regionalen
 Waldplänen zu berücksichtigen sind. Über Zielkonflikte entscheidet der Regierungsrat.
 2
@@ -175,8 +174,9 @@ Ist für die Waldpflege eine Erschliessung für Fahrzeuge notwendig, so ist sie
 als temporäre Waldpiste (lastwagenbefahrbarer Maschinenweg) anzulegen. Solche Wege sind im Rahmen der übrigen Bestimmungen zulässig.
 3
 Im Übrigen bleibt die Waldgesetzgebung vorbehalten.
+1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -228,9 +228,10 @@ c) der Wildhut und den Forstorganen sowie weiteren vom zuständigen Departement 
 
 Zone für Wintertourismus
 
-1
 In der Zone für Wintertourismus sind die Ausübung des Wintersportes sowie
 die maschinelle Pistenpräparierung und die künstliche Beschneiung zulässig.
+
+1
 
 4
 
@@ -264,7 +265,6 @@ Für Unterhalt und Erneuerung von Bauten und Anlagen gelten die Bestimmungen von
 
 Zone Moorschutzzentrum
 
-1
 In der Zone Moorschutzzentrum ist das Erstellen von Bauten und Anlagen für
 die Einrichtung eines Moorschutzzentrums zulässig. Es dient der Information der
 Besucher über die Bedeutung, die Schönheit und die Nutzungsmöglichkeiten
@@ -272,6 +272,7 @@ des Gebietes Ibergeregg sowie der Förderung des Moor- und Naturschutzverständn
 2
 Die Bauten und Anlagen in der Zone Moorschutzzentrum sind sorgfältig in die
 Landschaft einzufügen und möglichst ökologisch zu betreiben. Im Übrigen gelten die Bestimmungen nach § 6.
+1
 
 § 15
 
@@ -292,7 +293,7 @@ Abgeltungsverträge abgeschlossen werden.
 Kommt kein Vertrag zustande, so verfügt das zuständige Departement.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
@@ -309,12 +310,12 @@ V. Schlussbestimmungen
 
 Zuständigkeit und Aufgabenübertragung
 
-1
 Das zuständige Departement vollzieht die Bestimmungen dieser Verordnung
 und erlässt die erforderlichen Verfügungen. Es arbeitet dabei mit den betroffenen Gemeinden und interessierten Organisationen zusammen.
 2
 Aufgaben gemäss dieser Verordnung können mit einer Leistungsvereinbarung
 auch einem geeigneten Dritten übertragen werden. Diese Vereinbarung hat mindestens die Aufgaben und die Beitragsleistung des Gemeinwesens festzulegen.
+1
 
 § 19
 
@@ -342,27 +343,28 @@ a) Bauten oder Anlagen errichtet, ändert oder erneuert;
 b) Bodenveränderungen vornimmt;
 c) das Schutzgebiet befährt oder betritt (§10);
 d) die in §§ 4 und 7 erlassenen Schutzvorschriften verletzt.
-§ 22
+§ 22 13
 
 Rechtsmittel
 
 Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können
-nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni
-1974 angefochten werden. 13
+nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974 angefochten werden. 14
 6
 
 722.314
-§ 23 14
+§ 23 15
 
 Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten
-in die Gesetzsammlung aufgenommen. 15
+in die Gesetzsammlung aufgenommen. 16
 
 1
 
-GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77).
+1
+GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77) und vom 17. Dezember 2013
+(RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 400.100.
 3
 SRSZ 721.110.
@@ -386,14 +388,15 @@ Fassung vom 26. August 2013.
 12
 Fassung vom 26. August 2013.
 13
-SRSZ 234.110.
+Fassung vom 17. Dezember 2013.
 14
-Abs. 2 und 3 aufgehoben am 26. August 2013.
+SRSZ 234.110.
 15
-Abl 2008 2638. Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923)
-in Kraft getreten.
-2
+Abs. 2 und 3 aufgehoben am 26. August 2013.
+16
+Abl 2008 2638; Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923)
+und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
