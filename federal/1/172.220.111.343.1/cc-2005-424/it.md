@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20070101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla valutazione delle funzioni particolari nel DDPS
 (Ordinanza sulla valutazione delle funzioni nel DDPS)
-del 21 giugno 2005 (Stato 19 dicembre 2006)
+del 21 giugno 2005 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS);
@@ -57,19 +57,20 @@ soddisfatto se la formazione o il perfezionamento sono stati conclusi con succes
 6 La valutazione e l’assegnazione di singoli posti a una classe di stipendio tra la
 
 diciottesima e la trentottesima avvengono d’intesa con gli organi di valutazione di cui
-all’articolo 53 lettere a e b OPers. Le classificazioni di singoli posti nelle classi di
 RU 2005 2481
 1
 RS 172.220.111.3
 2
-Nuovo testo giusta il n. I dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+Nuovo testo giusta il n. I dell’O del DDPS del 13 dic. 2006, in vigore il 1° gen. 2007
+(RU 2006 5275).
 
 1
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
+all’articolo 53 lettere a e b OPers. Le classificazioni di singoli posti nelle classi di
 stipendio ventottesima e superiori, di cui alla presente ordinanza, si fondano su
 valutazioni del DFF in base a raccomandazioni della Commissione di coordinamento
 per la classificazione delle funzioni superiori.
@@ -91,7 +92,7 @@ La presente ordinanza entra in vigore il 1° luglio 2005.
 
 [RU 2002 83, 2003 1278]
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 1
@@ -119,7 +120,7 @@ tempo pieno in qualità di maestri di guida.
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 2
 (art. 1)
@@ -161,7 +162,7 @@ Cartografi che eseguono lavori cartografici particolarmente difficili.
 
 19
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 34
@@ -228,16 +229,16 @@ professione d’unità in scuole e corsi, in qualità di capiclasse in scuole
 per i quadri e scuole specializzate oppure in funzioni
 equipollenti.
 (Gruppo d’impiego 2)
-
 4
 
-Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006, in vigore il 1° gen. 2007
+(RU 2006 5275).
 
 5
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -305,7 +306,7 @@ oppure in funzioni equipollenti.
 
 31
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 
@@ -384,7 +385,7 @@ oppure in funzioni equipollenti.
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -406,7 +407,7 @@ BLEs, ISQ, capi dell’istruzione, cdt FOA oppure in qualità di capicorso press
 
 8
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 4
@@ -489,7 +490,7 @@ l’istruzione a cdt U e che sono impiegati in quanto tali.
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -512,7 +513,7 @@ violazioni del diritto internazionale umanitario.
 
 10
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 55
@@ -586,13 +587,14 @@ equipollenti.
 
 5
 
-Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006, in vigore il 1° gen. 2007
+(RU 2006 5275).
 
 11
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -649,7 +651,7 @@ oppure in funzioni equipollenti.
 
 26
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 6
@@ -712,7 +714,7 @@ ingegneri addetti alle prove in volo.
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 7
 (art. 1)
@@ -769,13 +771,13 @@ materiale.
 
 12
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-Allegato 8
+Allegato 86
 (art. 1)
 
-Servizio infermieristico
+Servizio cure dell’esercito
 Numero
 
 Funzione, criteri di valutazione
@@ -787,47 +789,54 @@ stipendio
 
 Infermiere/infermiera
 
-12
-
-Infermieri in possesso di un diploma di una scuola per infermieri
-riconosciuta dalla Croce Rossa Svizzera o di un diploma della
-Società svizzera di psichiatria nonché assistenti di studio medico
-impiegati nel servizio infermieristico in scuole e corsi.
-2
-
-Capo infermiere/capo infermiera
-
-13
-
-Capi infermieri ai quali è affidata la direzione di un’infermeria. Per la
-classificazione in questa funzione è necessario aver concluso la
-pertinente istruzione alla condotta.
-3
-
-Capo infermiere/capo infermiera
-
 14
 
-Capi infermieri ai quali è affidata la direzione di un’infermeria
-centrale o di grandi dimensioni (Thun, Andermatt, centro medico di
-una regione), oppure capi infermieri di un’infermeria impiegati
-inoltre in qualità di istruttori infermieri (formatori) in scuole e corsi.
-4
+Infermieri dipl. SSS, o con una formazione equivalente, impiegati
+come specialisti in un centro medico o in un’infermeria, ai quali sono
+affidati compiti inerenti alla cura, al trattamento e
+all’assistenza di pazienti, all’esercizio amministrativo e logistico
+nonché all’istruzione specialistica dei militari della truppa.
+2
 
-Capo infermiere/capo infermiera
+Responsabile dell’infermeria/Centro medico regionale
 
 15
 
-Capi infermieri ai quali è affidata la direzione di un’infermeria
-centrale o di grandi dimensioni (Thun, Andermatt, centro medico di
-una regione) e che sono inoltre impiegati in qualità di istruttori
-infermieri (formatori) in scuole e corsi.
+Infermieri dipl. SSS, o con una formazione equivalente,
+che dirigono un Centro medico regionale o un’infermeria.
+3
+
+Responsabile del Servizio cure di una regione medica militare
+
+16
+
+Infermieri dipl. SSS, o con una formazione equivalente, con
+esperienza di condotta, ai quali compete la responsabilità globale
+per una regione medica militare e che contemporaneamente
+dirigono un Centro medico regionale o un’infermeria.
+4
+
+Responsabile del Servizio cure dell’esercito
+
+25
+
+Titolare di un Bachelor of Science in cure infermieristiche o di un
+diploma di infermiere/infermiera SSS con esperienza professionale
+e di condotta pluriennale, al quale compete la responsabilità globale
+per la progettazione, l’organizzazione e l’istruzione di un servizio
+cure stazionario e dell’assistenza ambulatoriale dei pazienti in seno
+all’esercito.
+
+6
+
+Nuovo testo giusta il n. I dell’O del DDPS del 4 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3703).
 
 15
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 9
 (art. 1)
@@ -880,7 +889,7 @@ formazione o che assolvono compiti di direzione equivalenti.
 
 25
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 Allegato 10
@@ -890,12 +899,12 @@ Personale istruttore dell’Ufficio federale della protezione
 della popolazione
 Numero
 
+1
+
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
-
-1
 
 Istruttore/istruttrice
 
@@ -953,7 +962,7 @@ corsi d’istruzione per il personale insegnante.
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -977,10 +986,10 @@ esterni alla protezione della popolazione.
 
 18
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-Allegato 116
+Allegato 117
 (art. 1)
 
 Ufficiale di professione specialista, sottufficiale di professione
@@ -1043,15 +1052,16 @@ polizia oppure dell’eliminazione di munizioni inesplose e che sono
 impiegati in qualità di sost cdt cp mob, uff impiego PM/sost capo
 impg, capo sez DSPM o capo dist KAMIBES.
 
-6
+7
 
-Introdotto dal n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+Introdotto dal n. II dell’O del DDPS del 13 dic. 2006, in vigore il 1° gen. 2007
+(RU 2006 5275).
 
 19
 
 172.220.111.343.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -1124,7 +1134,7 @@ che sono impiegati in qualità di capi nuclei PM mob.
 
 20
 
-Valutazione delle funzioni nel DDPS
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 
@@ -1203,7 +1213,7 @@ Numero
 
 17
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Funzione, criteri di valutazione
 
