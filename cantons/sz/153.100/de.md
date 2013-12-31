@@ -1,30 +1,28 @@
 ---
 jurisdiction: "SZ"
 number: "153.100"
-title: "Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
+title: "Finanzhaushaltsgesetz für die Bezirke und Gemeinden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/85756/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17437"
 format: "pdf"
 ---
 
 153.100
-Gesetz über den Finanzhaushalt der Bezirke und Gemeinden
-(Vom 27. Januar 1994)
+Finanzhaushaltsgesetz für die Bezirke und Gemeinden (FHG-BG)
 
 1
 
-2
+(Vom 27. Januar 1994) 2
 
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
-I. Geltungsbereich und Grundsätze
-§1
 
-3
+I. Geltungsbereich und Grundsätze
+§13
 
 1. Geltungsbereich
 
@@ -55,8 +53,8 @@ Die Laufende Rechnung ist mittelfristig auszugleichen.
 
 d) Sparsamkeit
 
-Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Die
-Ausgaben sind in der Reihenfolge der Dringlichkeit vorzunehmen.
+Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen.
+Die Ausgaben sind in der Reihenfolge der Dringlichkeit vorzunehmen.
 §6
 
 e) Wirtschaftlichkeit
@@ -64,8 +62,8 @@ e) Wirtschaftlichkeit
 1
 
 Für jedes Vorhaben ist die wirtschaftlich günstigste Lösung vorzuziehen.
-Vermögenswerte sind sorgfältig zu bewirtschaften, um ihre Substanz und Gebrauchsfähigkeit zu erhalten.
-
+Vermögenswerte sind sorgfältig zu bewirtschaften, um ihre Substanz und
+Gebrauchsfähigkeit zu erhalten.
 2
 
 §7
@@ -73,7 +71,7 @@ Vermögenswerte sind sorgfältig zu bewirtschaften, um ihre Substanz und Gebrauc
 f) Verursacherfinanzierung
 
 Wer besondere Leistungen beansprucht, hat die zumutbaren Kosten zu tragen.
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 1
 
@@ -84,6 +82,7 @@ g) Vorteilsabgeltung
 
 Wer besondere wirtschaftliche Vorteile aus öffentlichen Anordnungen und Einrichtungen gewinnt, hat dafür zumutbare Beiträge zu leisten, deren Höhe die
 Kosten nicht übersteigen dürfen.
+
 Il. Rechnungswesen
 §9
 
@@ -91,8 +90,9 @@ Il. Rechnungswesen
 
 1
 
-Die Rechnungsführung hat eine klare, vollständige und wahrheitsgetreue Übersicht über den Finanzhaushalt, das Vermögen und die Schulden zu vermitteln.
-Finanzplan, Voranschlag und Rechnung sind nach diesen Grundsätzen zu erstellen.
+Die Rechnungsführung hat eine klare, vollständige und wahrheitsgetreue
+Übersicht über den Finanzhaushalt, das Vermögen und die Schulden zu vermitteln. Finanzplan, Voranschlag und Rechnung sind nach diesen Grundsätzen zu
+erstellen.
 2
 Ausserdem sind die Vorherigkeit, Jährlichkeit, die Brutto- und Sollverbuchung
 sowie die qualitative, quantitative und zeitliche Bindung der im Voranschlag
@@ -126,7 +126,8 @@ Die Passiven setzen sich aus dem Fremdkapital, den Verpflichtungen für Spezialf
 
 d) Spezialfinanzierungen
 
-Spezialfinanzierungen sind durch Rechtssatz zweckgebundene Mittel zur Erfüllung bestimmter öffentlicher Aufgaben.
+Spezialfinanzierungen sind durch Rechtssatz zweckgebundene Mittel zur
+Erfüllung bestimmter öffentlicher Aufgaben.
 2
 Die Einlagen in Spezialfinanzierungen dürfen die zweckgebundenen Einnahmen oder die veranschlagten Beträge nicht übersteigen.
 3
@@ -149,12 +150,14 @@ f) Bewertungsgrundsätze
 1
 
 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Abzug
-angemessener Abschreibungen bilanziert. Darlehen und Beteiligungen sind nach
-kaufmännischen Grundsätzen zu bewerten. Die Passiven werden zum Nominalwert bilanziert.
+angemessener Abschreibungen bilanziert. Darlehen und Beteiligungen sind
+nach kaufmännischen Grundsätzen zu bewerten. Die Passiven werden zum
+Nominalwert bilanziert.
 2
 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen wird diesem neben
-dem Beschaffungs- oder Herstellungswert eine marktübliche Verzinsung belastet. Der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen. Die
-Veräusserung von Vermögenswerten an Dritte erfolgt grundsätzlich zum Verkehrswert.
+dem Beschaffungs- oder Herstellungswert eine marktübliche Verzinsung belastet. Der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen.
+Die Veräusserung von Vermögenswerten an Dritte erfolgt grundsätzlich zum
+Verkehrswert.
 3
 Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt
 werden, sind ins Finanzvermögen zu übertragen.
@@ -166,12 +169,11 @@ werden, sind ins Finanzvermögen zu übertragen.
 
 Die Rechnung setzt sich aus der Laufenden Rechnung und der Investitionsrechnung zusammen. Sie enthält alle Ausgaben und Einnahmen, die der öffentlichen Aufgabenerfüllung dienen.
 2
-Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
-Aufgaben.
+Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
 3
 Einnahmen sind jene Finanzvorfälle, die das Eigenkapital vermehren oder den
-Bilanzfehlbetrag vermindern sowie die Verwertung von Verwaltungsvermögen und
-die Leistungen Dritter an die Schaffung von Verwaltungsvermögen.
+Bilanzfehlbetrag vermindern sowie die Verwertung von Verwaltungsvermögen
+und die Leistungen Dritter an die Schaffung von Verwaltungsvermögen.
 § 17
 
 4. Laufende Rechnung
@@ -201,8 +203,7 @@ c) Interne Verrechnungen
 
 Interne Verrechnungen sind Gutschriften und Belastungen zwischen einzelnen
 Rechnungsabschnitten.
-
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 3
 
@@ -258,27 +259,26 @@ III. Finanzplan, Voranschlag, Rechnung
 
 1
 
-Jährlich ist ein Finanzplan zu erstellen, der den Voranschlag um drei anschliessende Kalenderjahre ergänzt.
+Jährlich ist ein Finanzplan zu erstellen, der den Voranschlag um drei anschlies-sende Kalenderjahre ergänzt.
 2
 Er enthält einen Überblick über Aufwand und Ertrag der Laufenden Rechnung,
 über die Investitionen, über den geschätzten Finanzbedarf und die Finanzierungsmöglichkeiten sowie über die Entwicklung des Vermögens und der Schulden.
 § 25
 1
 
+4
+
 2. Voranschlag
 a) Grundsätze
 
 Für jedes Kalenderjahr ist ein Voranschlag zu erstellen.
-In der Laufenden Rechnung soll der Aufwand durch den Ertrag gedeckt werden. Ein Aufwandüberschuss darf budgetiert werden, soweit er das Eigenkapital
-nicht übersteigt.
-
-2
-
-4
 
 153.100
-3
+2
 
+In der Laufenden Rechnung soll der Aufwand durch den Ertrag gedeckt werden. Ein Aufwandüberschuss darf budgetiert werden, soweit er das Eigenkapital
+nicht übersteigt.
+3
 Der Steuerfuss ist so anzusetzen, dass der budgetierte Deckungserfolg der
 Laufenden Rechnung erreicht werden kann.
 § 26
@@ -318,9 +318,7 @@ Eventualverpflichtungen, den Stand der Verpflichtungskredite, die den Abschreibu
 Anstalten und der Zuwendungen Dritter.
 3
 Die Rechnung ist in einem Bericht zu erläutern. Wesentliche Abweichungen
-gegenüber dem Voranschlag sind zu begründen. Die Rechnung ist bis spätestens
-am ersten Sonntag im Mai des nachfolgenden Kalenderjahres zur Genehmigung
-zu unterbreiten.
+gegenüber dem Voranschlag sind zu begründen. Die Rechnung ist bis spätestens am ersten Sonntag im Mai des nachfolgenden Kalenderjahres zur Genehmigung zu unterbreiten.
 § 29
 
 4. Veröffentlichung und Zustellung
@@ -332,21 +330,18 @@ zusammengefasster Form an alle Haushaltungen zuzustellen.
 2
 Werden die Unterlagen in zusammengefasster Form versandt, kann jedermann
 die vollständigen Unterlagen kostenlos beziehen.
+SRSZ 1.1.2015
+
+5
+
+153.100
 IV. Ausgabenbewilligung
 § 30
 
 1. Grundlage
 
-Damit eine Ausgabe vorgenommen werden darf, ist dafür ein Verpflichtungs- und
-ein Voranschlagskredit zu bewilligen.
-SRSZ 31.1.2001
-
-5
-
-153.100
-§ 31
-
-4
+Damit eine Ausgabe vorgenommen werden darf, ist dafür ein Verpflichtungsund ein Voranschlagskredit zu bewilligen.
+§ 31 4
 
 2. Ausnahmen
 a) vom Verpflichtungskredit
@@ -374,11 +369,10 @@ c) für Notausgaben zur Gefahrenabwehr oder zur unaufschiebbaren Schadensbehebun
 Soweit solche Ausgaben vorhersehbar sind, sind sie der Vollständigkeit halber
 in den Voranschlag einzustellen.
 § 33
+1
 
 3. Verpflichtungskredit
 a) Grundform
-
-1
 
 Ein Verpflichtungskredit ermächtigt den Bezirksrat oder den Gemeinderat, für
 ein bestimmtes Vorhaben bis zum bewilligten Betrag finanzielle Verpflichtungen
@@ -391,18 +385,20 @@ der Folgekosten zu begründen.
 Ein Verpflichtungskredit ist nach Abschluss des Vorhabens abzurechnen. Die
 Abrechnung des Verpflichtungskredites untersteht dem gleichen Prüfungs- und
 Genehmigungsverfahren wie die Rechnung.
-§ 34
-1
-
-b) Zusatzkredit
-
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist ohne Verzug ein Zusatzkredit einzuholen.
-2
-Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern. Diese
-sind aber in der Abrechnung auszuweisen.
 6
 
 153.100
+§ 34
+
+b) Zusatzkredit
+
+1
+
+Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist ohne Verzug ein Zusatzkredit
+einzuholen.
+2
+Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern. Diese
+sind aber in der Abrechnung auszuweisen.
 § 35
 
 4. Voranschlagskredit
@@ -437,8 +433,8 @@ a) Ausgabenbeschluss
 
 1
 
-Mit dem Ausgabenbeschluss wird die konkrete Verwendung der Mittel geregelt,
-die im Rahmen der Verpflichtungs- und Voranschlagskredite beansprucht werden dürfen.
+Mit dem Ausgabenbeschluss wird die konkrete Verwendung der Mittel geregelt, die im Rahmen der Verpflichtungs- und Voranschlagskredite beansprucht
+werden dürfen.
 2
 Gestützt auf den Ausgabenbeschluss dürfen Verpflichtungen gegenüber Dritten
 eingegangen werden.
@@ -453,7 +449,11 @@ erforderlich.
 2
 Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg
 zu vermerken.
+SRSZ 1.1.2015
 
+7
+
+153.100
 V. Organe und Kompetenzen
 § 39
 
@@ -465,11 +465,6 @@ Die Bezirksgemeinde oder die Gemeindeversammlung ist zuständig für:
 a) die Festsetzung des Voranschlages, der Nachkredite und des Steuerfusses;
 b) die Genehmigung der Rechnung;
 c) die Bewilligung von Verpflichtungs- und Zusatzkrediten;
-SRSZ 31.1.2001
-
-7
-
-153.100
 d) den Erwerb und die Veräusserung von Grundstücken mit Ausnahme geringfügiger Geschäfte;
 e) die Kenntnisnahme des Finanzplans.
 2
@@ -507,25 +502,21 @@ kann Sachverständige zur Prüfung beiziehen.
 2
 
 Vl. Schlussbestimmungen
-§ 42
-
-5
+§ 42 5
 
 1. Übergangsbestimmungen
 a) Eingangsbilanz
 
 Auf den 1. Januar 1996 ist eine Eingangsbilanz nach den Vorschriften des
 neuen Rechts zu erstellen, wobei das gesamte Vermögen in das Finanz- und
+8
+
+153.100
 Verwaltungsvermögen aufzuteilen und die Zuwendungen Dritter auszuscheiden
 sind. Die frei werdenden Reserven aus bisherigem Fondsvermögen bilden Eigenkapital oder dürfen als Verpflichtungen für Spezialfinanzierungen eingestellt
 werden, sofern sie aus zweckgebundenen Einnahmen und nicht aus allgemeinen
 Steuermitteln gebildet worden sind.
-8
-
-153.100
-§ 43
-
-6
+§ 43 6
 
 b) Abschreibungen
 
@@ -537,9 +528,7 @@ b) für Mobilien und Maschinen
 20 Prozent
 c) für Investitionsbeiträge
 25 Prozent
-§ 44
-
-7
+§ 44 7
 
 2. Vollzug
 
@@ -550,30 +539,30 @@ Er erlässt die erforderlichen Vollzugsvorschriften, namentlich über die Spezia
 die Abschreibungen sowie über die Kassa-, Buch- und Inventarführung.
 2
 
-§ 45
+§ 45 8
 
-8
-
-3. Inkrafttreten
+3. Referendum, Publikation, Inkrafttreten
 
 1
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-9
-Es tritt nach Annahme durch das Volk am 1. Januar 1996 in Kraft. Der Voranschlag 1996 ist nach neuem Recht zu erstellen, die Rechnung 1995 nach
-bisherigem Recht abzuschliessen.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Es tritt nach Annahme durch das Volk am 1. Januar 1996 in Kraft.9 Der Voranschlag 1996 ist nach neuem Recht zu erstellen, die Rechnung 1995 nach
+bisherigem Recht abzuschliessen. Der Regierungsrat wird mit dem Vollzug
+beauftragt.
 1
 
-GS 18-501 mit Änderungen vom 26. Juni 1997 (AbI 1997 980) und vom 9. Februar 2000
-(Abl 2000 1120, Steuergesetz) .
+GS 18-501 mit Änderungen vom 26. Juni 1997 (AbI 1997 980), vom 9. Februar 2000 (Abl
+2000 1120, Steuergesetz) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 12. Juni 1994 mit 16196 Ja gegen 15190 Nein
 (AbI 1994 920).
 3
 Abs. 3 aufgehoben am 26. Juni 1997, in Kraft getreten am 1. Januar 1999 (AbI 1998 1774).
 4
+
 Bst. c und d in der Fassung vom 9. Februar 2000, in Kraft getreten am 1. Januar 2001 (Abl
 2000 1529).
 5
@@ -582,11 +571,16 @@ Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werde
 Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
 7
 Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
+SRSZ 1.1.2015
+
+9
+
+153.100
 8
-Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
-9
-GS 18-509.
 
-SRSZ 31.1.2001
-
+Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
 9
+GS 18-509; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
+getreten.
+
+10
