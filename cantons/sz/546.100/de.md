@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "546.100"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85365/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17343"
 format: "pdf"
 ---
@@ -56,6 +56,7 @@ c) Verbote
 Es ist untersagt, Hunde unbeaufsichtigt öffentlich umherlaufen zu lassen.
 Es ist untersagt, Hunde landwirtschaftliche Kulturen und fremdes, nicht öffentlich zugängliches Eigentum ohne Einwilligung des Berechtigten betreten zu
 lassen.
+
 1
 2
 
@@ -70,12 +71,12 @@ b) Jagdhunde, deren Halter im Vorjahr ein Jagdpatent erworben hat.
 
 Hundesteuer
 
-1
 Für jeden im Kanton Schwyz gehaltenen, mindestens vier Monate alten Hund
 hat der Halter seiner Wohngemeinde die Hundesteuer zu entrichten. Vorbehalten
 bleibt § 7.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -98,7 +99,8 @@ Bei Wohnortswechsel wird der in einer andern Gemeinde des Kantons entrichtete St
 Sonderfälle
 
 Für Hunde, die zur Ausübung eines Berufes benötigt werden, sowie für Hunde
-einer gewerbsmässigen Hundezucht oder eines Tierheimes kann der Gemeinderat den Steuerbetrag herabsetzen oder eine Pauschale festlegen.
+einer gewerbsmässigen Hundezucht oder eines Tierheimes kann der Gemeinderat
+den Steuerbetrag herabsetzen oder eine Pauschale festlegen.
 2
 In Härtefällen kann der Gemeinderat die Steuer ermässigen oder erlassen.
 1
@@ -123,15 +125,15 @@ Verfügung.
 
 Hundemarke
 
-Jeder Hund muss eine amtliche Hundemarke mit der Wohngemeinde des
-Halters und der Kontrollnummer gut sichtbar am Halsband tragen. Jagdhunden
-darf für die Jagd und die Anlernzeit die Hundemarke abgenommen werden.
+Jeder Hund muss eine amtliche Hundemarke mit der Wohngemeinde des Halters und der Kontrollnummer gut sichtbar am Halsband tragen. Jagdhunden darf
+für die Jagd und die Anlernzeit die Hundemarke abgenommen werden.
 2
 Die Hundemarke wird von der Bezugsstelle abgegeben, wenn die geschuldete
 Hundesteuer entrichtet und der Versicherungsnachweis vorgelegt wird.
 3
 Hunde ohne amtliche Hundemarke werden von der Polizei eingefangen und auf
-Kosten des Halters verwahrt. Werden sie nicht binnen zehn Tagen nach Bekanntgabe im Amtsblatt abgeholt, können sie verkauft, weggegeben oder abgetan werden.
+Kosten des Halters verwahrt. Werden sie nicht binnen zehn Tagen nach Bekanntgabe im Amtsblatt abgeholt, können sie verkauft, weggegeben oder abgetan
+werden.
 1
 
 § 10
@@ -140,6 +142,7 @@ Verwaltungsmassnahmen
 
 Der Gemeinderat ordnet gegenüber Haltern, die Vorschriften dieses Gesetzes
 missachten, das Geeignete an.
+
 1
 
 2
@@ -149,6 +152,7 @@ Personen, die wiederholt wegen Übertretung der Vorschriften dieses Gesetzes
 oder wegen Missachtung von Anordnungen oder Verfügungen des Gemeinderates
 bestraft worden sind, kann der Gemeinderat ungeachtet der Strafbarkeit die
 Hundehaltung auf bestimmte oder unbestimmte Zeit verbieten.
+
 2
 
 § 11 3
@@ -177,40 +181,50 @@ Strafbestimmungen anderer Erlasse bleiben vorbehalten.
 
 Rechtsschutz
 
-Verfügungen des Gemeinderates sind nach Massgabe der Verordnung über die
-Verwaltungsrechtspflege mit Beschwerde anfechtbar.
+Verfügungen des Gemeinderates sind nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde anfechtbar.
 § 14
 
 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Halten von
-Hunden vom 16. Februar 1967 aufgehoben.4
-§ 15
+Hunden vom 16. Februar 1967 aufgehoben. 4
+§ 15 5
 
-Volksabstimmung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat ist mit dem Vollzug beauftragt; er bestimmt den Zeitpunkt
-des Inkrafttretens.5
-1
-2
-
+des Inkrafttretens. 6
 1
 
-GS 17-445 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148g).
-Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 862 Ja gegen 9 158
-Nein (Abl 1983 1062). Inkraftsetzung auf den 1. Januar 1984 (Abl 1983 1146).
+1
+
+GS 17-445 mit Änderungen vom 24. Oktober 2007 (VRP, GS 21-148g) und vom 17. Dezember
+2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 862 Ja gegen 9 158 Nein
+(Abl 1983 1062). Inkraftsetzung auf den 1. Januar 1984 (Abl 1983 1146).
 3
 Abs. 3 in der Fassung vom 24. Oktober 2007.
-4
-GS 15-374.
-5
-1. Januar 1984 (Abl 1983 1146. Änderung vom 24. Oktober 2007 ist am 1. Januar 2009 (Abl
-2008 2697) in Kraft getreten.
 2
 
-SRSZ 1.2.2009
+4
+
+GS 15-374.
+
+SRSZ 1.1.2015
 
 3
+
+546.100
+5
+
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+1. Januar 1984 (Abl 1983 1146); Änderungen vom 24. Oktober 2007 am 1. Januar 2009 (Abl
+2008 2697) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+6
+
+4
