@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "681.211"
-title: "Reglement über den Fonds zur Förderung des Sports"
+title: "Verordnung über den Fonds zur Förderung des Sports"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/84033/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17014"
 format: "pdf"
 ---
 
 681.211
-Reglement über den Fonds zur Förderung des Sports
+Verordnung über den Fonds zur Förderung des Sports
 
 1
 
@@ -18,7 +18,7 @@ Reglement über den Fonds zur Förderung des Sports
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf das Bundesgesetz vom 8. Juni 1923 über die Lotterien und die
-gewerbsmässigen Wetten, 2 die Statuten der Schweizerischen Sport-TotoGeseIIschaft vom 9. Juni 1984 und § 27 Abs. 3 der Verordnung über den Finanzhaushalt vom 22. Oktober 1986, 3
+gewerbsmässigen Wetten, 2 die Statuten der Schweizerischen Sport-TotoGeseIIschaft vom 9. Juni 1984 und § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986, 3
 
 beschliesst:
 §14
@@ -26,7 +26,7 @@ beschliesst:
 1. Zweck
 
 Es besteht ein «Fonds zur Förderung des Sports» als Spezialfonds im Sinne
-von § 27 der Verordnung über den Finanzhaushalt.
+von § 27 des Gesetzes über den kantonalen Finanzhaushalt. 5
 2
 Die Mittel des Fonds sind zur Förderung des freiwilligen Breitensports zu verwenden.
 3
@@ -34,7 +34,7 @@ Die Mittel des Fonds können zur Talent- und Nachwuchsförderung verwendet
 werden. Es sind auch persönliche Beiträge möglich.
 1
 
-§25
+§26
 
 2. Einlagen
 
@@ -42,7 +42,7 @@ In den Fonds werden eingelegt:
 a) die Swisslos-/Sport-Toto-Anteile;
 b) freiwillige Zuwendungen;
 c) der Zinsertrag.
-§36
+§37
 
 3. Beiträge
 a) Arten
@@ -53,7 +53,7 @@ b) an die Beschaffung von Material und Sportgeräten sowie die Miete von
 Sportanlagen;
 c) an den Bau von Sportanlagen.
 d) zur Unterstützung von Sporttalenten.
-§47
+§48
 
 b) Beitragsempfänger
 
@@ -62,7 +62,7 @@ a) Verbände, die von Swiss Olympic anerkannt sind und dem Sportverband des
 Kantons Schwyz angehören;
 b) Sportorganisationen im Kanton Schwyz, die Mitglieder der Verbände nach
 Buchstabe a sind;
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -102,7 +102,7 @@ von Sportanlagen, die dem Breitensport dienen.
 Nicht beitragsberechtigt sind Sportanlagen, die aus gesetzlichem Auftrag bereitzustellen sind, die kommerziellen Zwecken dienen sowie die Unterhaltsarbeiten während der normalen Nutzungsdauer von Sportanlagen.
 1
 
-§88
+§89
 
 f) Beitragsleistung
 
@@ -120,7 +120,7 @@ Beiträgen an die Sporttalente fest.
 1
 2
 
-§99
+§ 9 10
 
 g) Verteilung
 
@@ -139,7 +139,7 @@ Fonds.
 Die Auszahlung der Beiträge an Sportanlagen kann in Raten erfolgen.
 1
 
-§ 11 10
+§ 11 11
 
 4. Organe
 a) Regierungsrat
@@ -153,7 +153,7 @@ Sportvereine.
 1
 2
 
-§ 12 11
+§ 12 12
 
 b) Sport-Toto-Kommission
 
@@ -166,7 +166,7 @@ bzw. dem Regierungsrat Antrag für höhere Beitragsleistungen.
 Die Abteilung Sport ist die Geschäftsstelle der Sport-Toto-Kommission.
 1
 
-§ 13 12
+§ 13 13
 
 c) Bildungsdepartement
 
@@ -182,20 +182,21 @@ d) Aufwand
 
 Der Aufwand der Sport-Toto-Kommission wird dem Fonds belastet.
 
-§ 15 13
+§ 15 14
 
 5. Verfahren
 a) Gesuchseingabe
 
 Beitragsgesuche sind der Abteilung Sport einzureichen:
 a) bis spätestens 31. Mai des Folgejahres für wiederkehrende Beiträge;
-b) laufend vor der Durchführung eines Anlasses oder dem Baubeginn einer
-Sportanlage für einmalige Beiträge.
-SRSZ 1.2.2013
+
+SRSZ 1.1.2015
 
 3
 
 681.211
+b) laufend vor der Durchführung eines Anlasses oder dem Baubeginn einer
+Sportanlage für einmalige Beiträge.
 § 16
 
 b) Sportanlagen
@@ -215,53 +216,75 @@ c) Kontrolle
 
 Die Sport-Toto-Kommission darf zur Kontrolle die Vorlage von Abrechnungen und
 Rechnungsbelegen verlangen.
-§ 18
+§ 18 15
 
 6. Schlussbestimmungen
 
 Das Reglement über die Verwendung der Sport-Toto-Gewinnanteile vom 22.
-Mai 1978 14 wird aufgehoben.
+Mai 1978 16 wird aufgehoben.
 2
-Dieses Reglement tritt am 1. Januar 1995 15 in Kraft.
+Dieser Erlass tritt am 1. Januar 1995 in Kraft. 17
 3
-Dieses Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen.
+Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 
 1
-GS 18-489 mit Änderungen vom 22. Juni 1999 (GS 19-397), vom 17. Juni 2008 (GS 22-15)
-und vom 18. Dezember 2012 (GS 23-65).
+GS 18-489 mit Änderungen vom 22. Juni 1999 (GS 19-397), vom 17. Juni 2008 (GS 22-15),
+vom 18. Dezember 2012 (GS 23-65) und vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97).
 2
 SR 935.51.
 3
+4
+5
+6
 
 SRSZ 144.110.
-Abs. 3 neu eingefügt am 18. Dezember 2012.
-5
+Abs. 3 neu eingefügt am 18. Dezember 2012; Abs. 1 in der Fassung vom 17. Dezember 2013.
+SRSZ 144.110.
 Bst. a in der Fassung vom 17. Juni 2008.
-6
-Bst. d neu eingefügt am 18. Dezember 2012.
+
 7
-Bst. a in der Fassung vom 17. Juni 2008; Bst. e neu eingefügt am 18. Dezember 2012.
+
+Bst. d neu eingefügt am 18. Dezember 2012.
+
 8
+
+Bst. a in der Fassung vom 17. Juni 2008; Bst. e neu eingefügt am 18. Dezember 2012.
 Abs. 3 in der Fassung vom 17. Juni 2008; Abs. 4 und 5 neu eingefügt am 18. Dezember 2012.
+
 9
-Fassung vom 17. Juni 2008.
+
 10
-Abs. 2 und Abs. 3 (neu) in der Fassung vom 22. Juni 1999.
 11
-Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+
+Fassung vom 17. Juni 2008.
+Abs. 2 und Abs. 3 (neu) in der Fassung vom 22. Juni 1999.
+
 12
+
+Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
 Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 2 neu eingefügt am 22. Juni
 1999.
-13
-Einleitung in der Fassung vom 17. Juni 2008.
 14
-GS 17-37.
+Einleitung in der Fassung vom 17. Juni 2008.
+13
+
 15
-Änderungen vom 22. Juni 1999 sind am 1. Juli 1999, vom 17. Juni 2008 am 1. Juli 2008
-(Abl 2008 1329) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2932) in Kraft
-getreten.
-4
+
+Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+
+16
+
+GS 17-37.
 
 4
+
+681.211
+17
+Änderungen vom 22. Juni 1999 am 1. Juli 1999, vom 17. Juni 2008 am 1. Juli 2008 (Abl
+2008 1329), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2932) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
+
+5
