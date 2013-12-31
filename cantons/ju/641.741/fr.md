@@ -3,339 +3,224 @@ jurisdiction: "JU"
 number: "641.741"
 title: "Ordonnance concernant la remise d'impôt"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/45397/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/45399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8464"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-641.741
+Ordonnance concernant la remise d'impôt
 
-Ordonnance
-concernant la remise d'impôt
-du 10 octobre 1989
+du 29 octobre 2013
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 187 de la loi d'impôt du 26 mai 19881),
+
+vu l'article 187 de la loi d'impôt du 26 mai 1988 (LI)[^1],
+
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Champ
-d'application
+# CHAPITRE PREMIER : Dispositions générales
 
-Article premier La présente ordonnance s'applique à la remise en matière
-d'impôts directs cantonaux, communaux et ecclésiastiques, y compris les
-rappels d'impôts, les amendes et les intérêts moratoires, mais à l'exclusion
-des frais de poursuites et d'expertise.
+###### Article premier Champ d'application
 
-Rapport avec la
-décision de
-taxation
+<sup>1</sup> La présente ordonnance s'applique à la remise en matière d'impôts directs cantonaux, communaux et ecclésiastiques, ainsi qu'en matière d'impôts de succession et de donation, y compris les rappels d'impôts, les amendes et les intérêts moratoires.
 
-Art. 2 La remise n'a pas pour but de corriger une taxation définitive.
+<sup>2</sup> Elle s'applique aux personnes physiques et aux personnes morales.
 
-Bénéficiaires de
-la remise
+<sup>3</sup> La remise des frais de poursuite, d'expertise, de rappel et de sommation ainsi que des émoluments au sens de l'article 159, alinéa 3, LI n'entre pas dans le champ d'application de la présente ordonnance.
 
-Art. 3 1 La remise doit bénéficier essentiellement au contribuable.
-2
+###### Art. 2 Terminologie
 
-Elle n'est pas accordée lorsque le contribuable est obéré ou en faillite.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-3
+###### Art. 3 But de la remise
 
-En cas de concordat extrajudiciaire, l'impôt peut être remis
-proportionnellement aux abandons de créances des autres créanciers. Le
-montant d'impôt abandonné dans le cadre d'un concordat judiciaire est
-éliminé.
-Objet et étendue
+<sup>1</sup> La remise a pour but de contribuer durablement à l'assainissement de la situation économique du contribuable.
 
-Art. 4 1 La remise porte sur les impôts définitivement fixés et échus, payés ou
-non.
-2
+<sup>2</sup> Elle doit profiter au contribuable personnellement et non à ses créanciers.
 
-Motifs de refus
+<sup>3</sup> Elle n'a pas pour but de corriger une taxation définitive.
 
-La remise peut être totale ou partielle.
+###### Art. 4 Portée de la remise
 
-Art. 5 La remise peut être refusée entièrement ou partiellement :
-a) si le requérant a contrevenu gravement à ses obligations en procédure de
-taxation, par exemple en ne déposant pas de déclaration d'impôt ou en ne
-produisant pas les justificatifs requis, ou
+<sup>1</sup> L'impôt remis est définitivement abandonné par les collectivités publiques concernées.
 
-1
+<sup>2</sup> L'article 23 est réservé.
 
-641.741
+###### Art. 5 Etendue de la remise
 
-b) s'il ne fournit pas les pièces nécessaires à l'appréciation de sa demande
-de remise.
-CHAPITRE II : Motifs de la remise pour les personnes physiques
-Généralités
+<sup>1</sup> La remise peut être totale ou partielle.
 
-Art. 6 1 Le contribuable a droit à une remise lorsqu'il est tombé dans le
-dénuement ou lorsque le paiement entraînerait pour lui des conséquences
-très dures.
-2
+<sup>2</sup> La remise partielle peut être assortie de conditions concernant le paiement des montants restant dus.
 
-Le paiement implique des conséquences très dures quand le contribuable :
+<sup>3</sup> La remise porte sur les impôts définitivement fixés et échus.
 
-a) ...2)
-b) …3)
-c) tomberait dans le dénuement en cas de paiement de l'impôt;
-d) peut justifier d'autres motifs graves (art. 14).
-Dénuement
+<sup>4</sup> Elle ne concerne en principe pas des montants déjà payés, à l'exception de la remise de l'imposition à la source.
 
-Art. 7 1 Le contribuable est dans le dénuement lorsque ses seules
-ressources ne lui permettent pas de couvrir ses besoins élémentaires, en
-particulier lorsqu'il bénéficie du soutien financier de l'aide sociale.
-2
+<sup>5</sup> La remise de l'impôt entraîne la remise de l'intérêt moratoire, sous réserve d'une décision contraire.
 
-La remise est réduite ou refusée si le contribuable s'est volontairement mis
-dans une situation telle qu'il ne peut acquitter ses impôts.
-Art. 8 à 122)
-Art. 133)
-Autres motifs
-graves
+###### Art. 6 Liberté d'appréciation
 
-Art. 14 Par autres motifs graves, on entend notamment l'existence d'une
-situation choquante découlant de l'application des dispositions légales en
-vigueur, qui apparaît ni voulue ni prévue par le législateur.
-CHAPITRE III : Motifs de remise pour les personnes morales
+Le contribuable n'a pas un droit à la remise, laquelle relève de la liberté d'appréciation de l'autorité de remise.
 
-Conditions
-d'octroi
+# CHAPITRE II : Demande de remise
 
-Art. 15 L'impôt est remis lorsque son paiement met en danger l'existence
-économique de la personne morale ou de nombreux postes de travail
+###### Art. 7 Requérants
 
-2
+<sup>1</sup> Peuvent présenter une demande de remise :
 
-641.741
+- a) le contribuable, pour lui-même;
+- b) l'héritier qui succède au contribuable et qui, en cas de paiement de l'impôt, remplirait les conditions de l'article 185, alinéa 1, LI;
+- c) le représentant légal ou contractuel du contribuable ou des héritiers de ce dernier.
 
-CHAPITRE IV : Procédure
-SECTION 1 : Dispositions générales
-Requérants
+<sup>2</sup> Le décès du requérant ou la faillite de celui-ci rendent caduque la demande de remise.
 
-Art. 16 Peuvent présenter une demande de remise :
-a) le contribuable, pour lui-même et les personnes auxquelles il est substitué
-dans la procédure de taxation;
-b) les héritiers qui succèdent au contribuable;
-c) le représentant légal ou contractuel du contribuable ou de ses héritiers.
+###### Art. 8 Situation déterminante
 
-Autorités
+<sup>1</sup> La situation économique globale du contribuable au moment où la décision de remise est prise est déterminante.
 
-Art. 17 1 Le Département des Finances4) statue lorsque la requête porte sur
-un montant total d'impôt d'Etat supérieur à 10 000 francs; dans les autres cas,
-le Service des contributions est compétent.
-2
+<sup>2</sup> A ce titre, l'autorité tient compte en particulier :
 
-Le règlement communal désigne l'autorité municipale compétente pour
-émettre le préavis prévu par la loi (art. 185, al. 2, LI).
-Situation
-déterminante
+- a) de l'évolution de la situation financière du contribuable depuis la taxation à laquelle la demande de remise se rapporte;
+- b) des perspectives d'avenir;
+- c) du fait que le contribuable peut ou aurait pu restreindre son train de vie dans des conditions acceptables. De telles restrictions sont en principe acceptables si les dépenses d'entretien excèdent le minimum vital au sens de l'article 93 de la loi fédérale sur la poursuite pour dettes et la faillite (LP)[^2];
+- d) du fait qu'au moment de l'échéance de l'impôt, le contribuable était en mesure de s'acquitter de la somme due dans un délai convenable.
 
-Art. 18 La situation déterminante est celle qui existe au moment de la
-décision de remise.
+<sup>3</sup> Si le contribuable dispose de fortune, une remise ne peut être accordée que dans les cas où la mise à contribution ou la réalisation de la fortune implique des conséquences très dures pour le contribuable.
 
-Octroi de facilités
-de paiement
+<sup>4</sup> Les éléments de la fortune sont pris en compte à leur valeur vénale.
 
-Art. 19 S'il rejette ou n'admet que partiellement la demande de remise, le
-Service des contributions peut d'office accorder des facilités de paiement.
-SECTION 2 : Déroulement de la procédure
+###### Art. 9 Forme de la demande
 
-Dépôt de la
-demande
+<sup>1</sup> La demande doit être motivée et complétée au moyen du formulaire officiel.
 
-Art. 20 La demande de remise est présentée à la commune de domicile du
-requérant, ou à la commune de taxation pour l'impôt en cause lorsqu'elle est
-différente.
+<sup>2</sup> Elle doit comprendre l'ensemble des pièces justificatives nécessaires, tel que le budget du ménage.
 
-Forme de la
-demande
+<sup>3</sup> L'autorité impartit un bref délai au contribuable pour remédier aux informalités constatées.
 
-Art. 21 1 La demande doit être motivée de manière complète et comprendre
-l'ensemble des pièces justificatives nécessaires.
-2
+<sup>4</sup> Au surplus, l'article 60, alinéa 2, du Code de procédure administrative[^3] s'applique.
 
-Si la demande ne remplit pas les conditions posées à l'alinéa 1, la commune
-impartit un bref délai au contribuable pour remédier aux informalités
-constatées.
-Préavis de la
-commune
+###### Art. 10 Effet suspensif
 
-Art. 22 1 La commune examine la demande et donne son préavis. En cas de
-partage de l'impôt elle transmet pour préavis une copie de la demande aux
-autres communes concernées.
+Sur demande écrite et motivée du contribuable ou d'office, l'autorité peut surseoir à l'encaissement de la créance fiscale jusqu'au prononcé de la décision de remise.
 
-3
+# CHAPITRE III : Motifs de remise
 
-641.741
+###### Art. 11 Principe
 
-2
+La remise est octroyée dans les cas exceptionnels répondant aux conditions de l'article 185, alinéa 1, LI.
 
-La commune transmet ensuite le dossier à la Recette et Administration de
-district, qui l'adresse au Service des contributions avec son appréciation.
-Instruction
+###### Art. 12 Dénuement
 
-Art. 23 1 Le Service des contributions examine la demande et prend d'office
-les mesures d'instruction nécessaires, en demandant au besoin des
-renseignements complémentaires au contribuable et à la commune.
-2
+<sup>1</sup> Il y a dénuement (art. 185, al. 1, LI) lorsque le paiement de l'impôt dû représente pour le contribuable un sacrifice manifestement disproportionné par rapport à sa capacité financière.
 
-Les dispositions de la loi d'impôt relatives au devoir de collaboration du
-contribuable (art. 138 et 139 LI) s'appliquent par analogie.
-Droit d'être
-entendu
+<sup>2</sup> La disproportion s'évalue de cas en cas, notamment en ramenant le train de vie du contribuable au minimum vital tel que défini à l'article 93 LP.
 
-Art. 24 1 Le requérant bénéficie du droit d'être entendu et de consulter le
-dossier, dans la mesure prévue par le Code de procédure administrative5) (art.
-73 et suivants).
-2
+<sup>3</sup> En tous les cas, il y a dénuement lorsque le contribuable ne dispose d'aucun revenu et d'aucune fortune ou que les pouvoirs publics doivent subvenir à l'entretien du contribuable et de sa famille.
 
-Pour le surplus, les règles générales de la loi d'impôt et du Code de
-procédure administrative sont applicables à la procédure de remise.
-Effet suspensif
+###### Art. 13 Conséquences très dures
 
-Art. 25 1 Par décision incidente, le Service des contributions peut suspendre
-l'encaissement de la créance fiscale, d'office ou sur demande, jusqu'au
-prononcé de la décision finale.
-2
+Le paiement de l'impôt dû implique des conséquences très dures (art. 185, al. 1, LI) :
 
-Si la décision finale relève de la compétence du Département des Finances,
-l'octroi de l'effet suspensif décidé par le Service des contributions est imputé
-au Département, qui en est immédiatement informé.
-3
+- a) lorsque les charges de famille et d'obligations d'entretien réduisent la capacité contributive du contribuable dans une mesure telle que le paiement de l'impôt le ferait tomber dans le dénuement;
+- b) en cas de rigueur manifeste du régime légal ou d'injustice choquante d'un cas particulier que le législateur n'avait ni envisagé ni recherché.
 
-La décision incidente accordant ou refusant l'effet suspensif est sujette à
-opposition puis à recours au Gouvernement dans les 10 jours à compter de la
-notification.
-Forme de la
-décision
+###### Art. 14 En matière commerciale
 
-Art. 26
-droit.
+<sup>1</sup> En matière commerciale, une remise peut notamment être accordée lorsque le paiement de l'impôt met en danger l'existence économique de l'entreprise ou ses emplois, pour autant qu'il y ait un intérêt économique particulier.
 
-1
+<sup>2</sup> Par intérêt économique particulier, on entend notamment un nombre d'emplois important ou particulièrement spécialisés, un domaine d'activité unique ou une spécificité de l'entreprise qui soit digne de protection.
 
-La décision de remise doit être motivée et indiquer les voies de
+###### Art. 15 Paiement des dettes fiscales au moyen de la fortune
 
-2
+L'impôt de succession et de donation de même que l'impôt sur les bénéfices de liquidation et les bénéfices en capital sont prioritairement acquittés par prélèvement sur la fortune.
 
-Elle est notifiée au contribuable ainsi qu'à la commune intéressée et
-communiquée à la Recette et Administration de district.
-SECTION 3 : Voies de droit
-Opposition
+# CHAPITRE IV : Motifs de refus
 
-Art. 27 1 La décision de remise est sujette à opposition de la part du
-contribuable et de la commune.
+###### Art. 16 Motifs de refus
 
-4
+Une remise est refusée notamment lorsque le contribuable :
 
-641.741
+- a) s'est mis intentionnellement ou par négligence dans l'impossibilité de s'acquitter de ses dettes fiscales. La négligence et l'intention seront en particulier retenues en l'absence de paiements pendant douze mois consécutifs sans motif pertinent, respectivement dans le cas d'application de l'article 578 du Code civil suisse[^4];
+- b) est obéré et que la remise d'impôt profiterait avant tout à ses autres créanciers, à moins que ceux-ci n'abandonnent leurs créances dans une mesure équivalente;
+- c) a gravement contrevenu à ses obligations en procédure de taxation, notamment en ne remettant pas sa déclaration d'impôt ou les pièces réclamées par l'autorité fiscale. L'autorité de remise n'entre notamment pas en matière sur une demande de remise déposée après le prononcé d'une taxation d'office;
+- d) est en mesure de s'acquitter de ses arriérés fiscaux dans un avenir prévisible en bénéficiant de facilités de paiement acceptables.
 
-2
+###### Art. 17 Fluctuations du revenu et soustraction
 
-L'opposition doit être adressée à l'autorité qui a pris la décision, dans les 30
-jours à compter de la notification.
-3
+<sup>1</sup> Les fluctuations de revenu du contribuable qui sont périodiquement prises en compte lors de la taxation ne constituent pas un motif de remise.
 
-Elle énonce les conclusions retenues par le contribuable ainsi qu'un exposé
-des motifs; les pièces justificatives seront jointes.
-4
+<sup>2</sup> Lorsque le contribuable a volontairement soustrait des éléments de son revenu ou de sa fortune, ces diminutions ne seront pas prises en compte pour une remise.
 
-Pour le surplus, les règles du Code de procédure administrative relatives à
-la procédure d'opposition s'appliquent par analogie (art. 94 et suivants).
-Décision sur
-opposition
+# CHAPITRE V : Concordat
 
-Art. 28 La décision sur opposition est notifiée sous pli recommandé au
-contribuable ainsi qu'à la commune et communiquée à la Recette et
-Administration de district.
+###### Art. 18 Concordat judiciaire, extrajudiciaire et règlement amiable
 
-Recours au
-Gouvernement
+<sup>1</sup> Si le contribuable obtient un concordat judiciaire, un concordat extrajudiciaire ou un règlement à l'amiable au sens de l'article 333 LP, la part du montant d'impôt non couverte est considérée comme remise, à la condition que les autres créanciers de même rang abandonnent leurs créances dans une mesure équivalente.
 
-Art. 29 1 La décision sur opposition est sujette à recours administratif auprès
-du Gouvernement dans les 30 jours à compter de la notification.
-2
+<sup>2</sup> L'article 23 de la présente ordonnance est applicable par analogie en cas de révocation du concordat ou du règlement à l'amiable.
 
-Le mémoire de recours doit contenir l'exposé des faits et des motifs ainsi
-que les conclusions retenues par le contribuable ou la commune. Il est
-accompagné des pièces justificatives et de la décision attaquée. Le mémoire
-est daté et signé.
-CHAPITRE V : Effets de la décision
-Portée de la
-remise
-a) En général
+# CHAPITRE VI : Procédure
 
-Art. 30 L'impôt remis est définitivement abandonné par l'Etat. L'article 33 est
-réservé.
+## SECTION 1 : Décision de remise
 
-b) Intérêts
-moratoires
+###### Art. 19 Préavis communal
 
-Art. 31 La remise d'impôt entraîne la remise de l'intérêt moratoire y relatif.
+<sup>1</sup> La Recette et Administration de district recueille la demande de remise et la transmet aux communes concernées pour préavis.
 
-c) Intérêts
-rémunératoires
+<sup>2</sup> Les communes préavisent la demande avec une brève motivation.
 
-Art. 32 Aucun intérêt rémunératoire n'est accordé sur un impôt remis et
-remboursé, à moins que l'autorité n'en décide autrement.
-CHAPITRE VI : Infractions
+<sup>3</sup> La Recette et Administration de district transmet la demande de remise, le préavis communal, ainsi que toute information utile au Service des contributions.
 
-Principe
+###### Art. 20 Forme de la décision
 
-Art. 33 1 Les dispositions des articles 198 et suivants de la loi d'impôt
-s'appliquent à la répression d'infraction.
-2
+La décision de remise est notifiée au requérant et aux communes concernées.
 
-Dans tous les cas, le montant de l'impôt remis à tort doit être remboursé
-dans un délai de 30 jours, avec l'intérêt moratoire à partir de l'échéance de
-l'impôt. Pour le surplus, les dispositions relatives au rappel d'impôt
-s'appliquent par analogie (art. 173 à 175 LI).
-5
+###### Art. 21 Renvoi
 
-641.741
+Au surplus, le Code de procédure administrative[^3] s'applique à la procédure de remise.
 
-CHAPITRE VII : Dispositions finales
-Abrogation
+## SECTION 2 : Voies de droit
 
-Art. 34
-L'ordonnance du 6 décembre 1978 concernant la prise en
-considération de frais de maladie en procédure de remise d'impôt est
-abrogée.
+###### Art. 22 En général
 
-Entrée en
-vigueur
+<sup>1</sup> La décision de remise est sujette à réclamation, puis à recours, de la part du requérant et de la commune intéressée (art. 186, al. 3, LI).
 
-Art. 35 La présente ordonnance prend effet le 1er janvier 1989.
-Delémont, le 10 octobre 1989
+<sup>2</sup> Les articles 157 et suivants LI s'appliquent aux procédures de réclamation et de recours devant la Commission cantonale des recours en matière d'impôts et la Cour administrative, au besoin par analogie.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Pierre Beuret
-Le chancelier : Joseph Boinay
+###### Art. 23 Révocation
 
-1)
-2)
+<sup>1</sup> La décision de remise peut être révoquée lorsqu'il apparaît que les conditions de l'article 173 LI, applicable par analogie, sont réalisées.
 
-3)
+<sup>2</sup> Cas échéant, les dispositions de la LI relatives au rappel d'impôt régissent la procédure et la prescription (art. 173 à 175 LI).
 
-4)
+<sup>3</sup> La décision de révocation est sujette à réclamation, puis à recours. L'article 22 s'applique par analogie.
 
-5)
+# CHAPITRE VII : Infractions
 
-RSJU 641.11
-Abrogé(e)(s) par le ch. I de l'ordonnance du 27 septembre 1994, en vigueur depuis le
-er
-1 janvier 1994
-Abrogé(e) par le ch. I de l'ordonnance du 19 décembre 2000, en vigueur depuis le
-er
-1 janvier 2001
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111). Il a été tenu compte de cette modification dans toute la présente ordonnance.
-RSJU 175.1
+###### Art. 24 Répression d'infractions
 
-6
+Les dispositions des articles 199 à 212 LI s'appliquent à la répression d'infractions.
+
+# CHAPITRE VIII : Dispositions transitoire et finales
+
+###### Art. 25 Disposition transitoire
+
+L'ordonnance du 10 octobre 1989 concernant la remise d'impôt s'applique aux demandes de remise déposées avant l'entrée en vigueur de la présente ordonnance.
+
+###### Art. 26 Abrogation
+
+L'ordonnance du 10 octobre 1989 concernant la remise d'impôt est abrogée.
+
+###### Art. 27 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2014.
+
+Delémont, le 29 octobre 2013
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Michel Probst Le chancelier : Jean-Christophe Kübler
+
+[^1]: RSJU 641.11
+[^2]: RS 281.1
+[^3]: RSJU 175.1
+[^4]: RS 211
