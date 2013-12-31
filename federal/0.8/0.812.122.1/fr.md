@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2013)
+(Etat le 1er janvier 2014)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -554,15 +554,26 @@ adhérer à celle-ci.
 
 10
 
-0.812.122.1
-
 Dopage. Conv.
 
+0.812.122.1
 Annexe4
 
-La liste des interdictions 2013/Code mondial antidopage:
+La liste des interdictions 2014/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
+
+4
+
+Cette annexe n’est publiée ni au RO ni au RS. Elle peut être obtenue auprès de l’Office
+fédéral du sport, 2532 Macolin (voir RO 2013 841, 2014 895).
+
+11
+
+0.812.122.1
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 Champ d’application le 19 décembre 20115
 Etats parties
 
@@ -601,6 +612,15 @@ Grèce
 Hongrie
 Irlande
 Islande
+Italie
+Lettonie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malte
+Moldova*
+Monaco
 
 15 novembre
 28 avril
@@ -688,6 +708,15 @@ Islande
 29 janvier
 29 janvier
 25 mars
+12 février
+23 janvier
+22 mai
+17 mai
+21 juin
+30 mars
+3 novembre
+27 janvier
+28 novembre
 
 1991
 2003
@@ -695,6 +724,15 @@ Islande
 1990 Si
 2003
 1991 Si
+1996
+1997
+2000
+1996
+1996
+1994 A
+2011
+2009
+2003
 
 1er mars
 1er juillet
@@ -702,6 +740,15 @@ Islande
 1er mars
 1er mars
 1er mai
+1er avril
+1er mars
+1er juillet
+1er juillet
+1er août
+1er mai
+1er janvier
+1er mars
+1er janvier
 
 1991
 2003
@@ -709,23 +756,29 @@ Islande
 1990
 2003
 1991
+1996
+1997
+2000
+1996
+1996
+1994
+2012
+2009
+2004
 
-4
 5
+
+12
 
 Entrée en vigueur
 
-Cette annexe n’est publiée ni au RO ni au RS. Elle peut être obtenue auprès de l’Office
-fédéral du sport, 2532 Macolin (voir RO 2013 841).
 RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307, 2005
 1007, 2007 4465, 2009 1133 et 2012 433. Une version du champ d’application mise à
 jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
-11
-
 0.812.122.1
 
-Substances thérapeutiques. Matériel médical et de laboratoire
+Dopage. Conv.
 
 Etats parties
 
@@ -737,15 +790,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Italie
-Lettonie
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Malte
-Moldova*
-Monaco
 Monténégro
 Norvège
 Pays-Bas b
@@ -770,60 +814,24 @@ Tunisie
 Turquie
 Ukraine
 
-12 février
-23 janvier
-22 mai
-17 mai
-21 juin
-30 mars
-3 novembre
-27 janvier
-28 novembre
 6 juin
 16 novembre
 11 avril
 1er janvier
 1er janvier
 
-1996
-1997
-2000
-1996
-1996
-1994 A
-2011
-2009
-2003
 2006 S
 1989 Si
 1995
 2009
 2009
 
-1er avril
-1er mars
-1er juillet
-1er juillet
-1er août
-1er mai
-1er janvier
-1er mars
-1er janvier
 6 juin
 1er mars
 1er juin
 1er janvier
 1er janvier
 
-1996
-1997
-2000
-1996
-1996
-1994
-2012
-2009
-2004
 2006
 1990
 1995
@@ -907,21 +915,15 @@ Ukraine
 a
 b
 
-12
-
 Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
 Pour le Royaume en Europe
-
-Dopage. Conv.
-
-0.812.122.1
 
 13
 

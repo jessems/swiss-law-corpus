@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2013)
+(Stand am 1. Januar 2014)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -111,7 +111,7 @@ c)
 bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -213,17 +213,16 @@ Sport deutlich gemacht werden. Sie richten sich sowohl an junge Menschen in
 Schulen und Sportvereinen als auch an deren Eltern und an erwachsene Sportler und
 Sportlerinnen, an Sportverantwortliche und -betreuer sowie an Trainer. Für die im
 medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung hervorgehoben, die der Beachtung der medizinischen Ethik zukommt.
-(2) Die Vertragsparteien verpflichten sich, in Zusammenarbeit mit den betreffenden
-regionalen, nationalen und internationalen Sportorganisationen Forschungsarbeiten
-zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissen-
 
 4
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
-schaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
+(2) Die Vertragsparteien verpflichten sich, in Zusammenarbeit mit den betreffenden
+regionalen, nationalen und internationalen Sportorganisationen Forschungsarbeiten
+zur Aufstellung physiologischer und psychologischer Lehrprogramme auf wissenschaftlicher Grundlage anzuregen und zu fördern, welche die Unversehrtheit des
 menschlichen Körpers achten.
 Art. 7
 
@@ -274,18 +273,19 @@ Verfahren zur gegenseitigen Anerkennung des Ausschlusses oder anderer
 Strafen, die von anderen Sportorganisationen im eigenen Land oder in anderen Ländern verhängt werden.
 
 (3) Darüber hinaus ermutigen die Vertragsparteien ihre nationalen Sportorganisationen,
-a)
-
-in wirksamem Umfang Dopingkontrollen nicht nur bei, sondern auch ohne
-Ankündigung jederzeit ausserhalb von Wettkämpfen vorzunehmen; diese
-Kontrollen sind in einer für alle Sportler und Sportlerinnen gleichen Art und
-Weise durchzuführen, und die Personen, die einem Test oder einem Wiederholungstest unterzogen werden, sind gegebenenfalls stichprobenartig auszuwählen;
 
 5
 
 0.812.122.1
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+a)
+
+in wirksamem Umfang Dopingkontrollen nicht nur bei, sondern auch ohne
+Ankündigung jederzeit ausserhalb von Wettkämpfen vorzunehmen; diese
+Kontrollen sind in einer für alle Sportler und Sportlerinnen gleichen Art und
+Weise durchzuführen, und die Personen, die einem Test oder einem Wiederholungstest unterzogen werden, sind gegebenenfalls stichprobenartig auszuwählen;
 
 b)
 
@@ -336,10 +336,9 @@ auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen
 
 (3) Die Vertragsparteien, die über die nach Artikel 5 eingerichteten oder betriebenen Laboratorien verfügen, verpflichten sich, anderen Vertragsparteien behilflich zu
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
-
 6
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 Art. 9
 
@@ -436,7 +435,7 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 
 8
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -541,7 +540,7 @@ i)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -560,7 +559,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der verbotenen Wirkstoffe und Methoden 2013/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in
+Liste der verbotenen Wirkstoffe und Methoden 2014/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in
 und ausserhalb von Wettkämpfen)
 
 6
@@ -569,11 +568,11 @@ und ausserhalb von Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen,
-erhältlich (siehe 2013 841).
+erhältlich (siehe 2013 841, 2014 895).
 
 0.812.122.1
 
-Übereinkommen gegen Doping
+Doping. Übereink.
 
 Geltungsbereich am 19. Dezember 20117
 Vertragsstaaten
@@ -595,7 +594,7 @@ Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
-Dänemark a
+Dänemarka
 Deutschland
 Estland
 Finnland
@@ -759,7 +758,7 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Niederlande b
+Niederlandeb
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
