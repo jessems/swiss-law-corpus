@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130088/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/130097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2013 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -21,11 +21,11 @@ du 16 mars 2005
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI A)
+vu l'article 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LIA)
 vu les articles 58, 58a, 58b et 81 de la loi du 27 février 1963 concernant le droit de mutation et l'impôt sur les successions et
-donations (LMSD) B
-vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux (LIC C)
-vu la loi annuelle d'impôt D
+donations (LMSD)B
+vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux (LICC)
+vu la loi annuelle d'impôtD
 vu le préavis du Département des finances
 arrête
 
@@ -34,11 +34,11 @@ Art. 1
 
 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues. L'article 2 est réservé.
 
-Art. 2 3, 5, 7
+Art. 2 3, 5, 7, 8
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiques A et des personnes morales B (art. 223, al. 2 LI C) est calculé au
+perception échelonnée des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C) est calculé au
 taux de :
 – 1,5 % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
@@ -73,19 +73,18 @@ créancière est calculé au taux de :
 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
 la loi annuelle d'impôt.
 3
-
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
 sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
-Art. 4 3, 4, 5, 6
-1
-
-L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
-immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
 
 642.11.6
 
 R. perception des contributions
 
+Art. 4 3, 4, 5, 6, 8
+1
+
+L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
+immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
@@ -94,10 +93,8 @@ R. perception des contributions
 L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
 al. 3 LI).
 2
-
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
-
-Art. 5 3, 4, 5
+Art. 5 3, 4, 5, 8
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour suivant la date du décès ou
@@ -112,11 +109,10 @@ Art. 6
 1
 
 L'intérêt à bonifier sur les montants à restituer est calculé aux taux prévus à l'article 2, alinéa 1.
-
-2
-
 L'intérêt moratoire est calculé aux taux prévus à l'article 2, alinéa 2. A partir de la période fiscale 2004, il en va de même
 de l'intérêt de retard sur les retenues à la source.
+2
+
 Art. 7
 1
 
@@ -133,57 +129,50 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3, 4, 5, 6, 7
+Art. 10 1, 2, 3, 4, 5, 6, 7, 8, 9
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
 revenu et pour l'impôt sur la fortune des personnes physiques (art. 217, al. 2, 2ème phrase LI A).
 2
-
 Pour la période fiscale 2004, le montant des tranches 2003 est indexé de 2 %.
-
 3
-
 Pour le calcul des tranches 2005, l'indexation se rapportant à la période fiscale 2005 est de 2 % pour l'impôt sur le revenu
 des personnes physiques. Pour l'impôt sur la fortune des personnes physiques, l'indexation 2005 est de 2 %.
 4
-
 Pour le calcul des tranches 2006, l'indexation se rapportant à la période fiscale 2006 est de 2 % pour l'impôt sur le revenu
 et pour l'impôt sur la fortune des personnes physiques.
 5
-
 Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007 est de 3 % pour l'impôt sur le revenu
 et de 2 % pour l'impôt sur la fortune des personnes physiques.
 6
-
 Pour le calcul des tranches 2008, l'indexation se rapportant à la période fiscale 2008 est de 3 % pour l'impôt sur le revenu
 et de 2 % pour l'impôt sur la fortune des personnes physiques.
 7
-
 Pour le calcul des tranches 2009, l'indexation se rapportant à la période fiscale 2009 est de 3% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 8
-
 Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour l'impôt sur le revenu
 et la fortune.
 9
-
 Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 10
-
 Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu
-des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
-11
-
-Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 Impôts cantonaux sur le revenu et la fortune
 
-Art. 11 1
-
 642.11.6
+
+11
+
+Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+12
+Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+Art. 11 1
 
 …
 
@@ -196,27 +185,23 @@ Art. 13
 1
 
 La procédure de remise est gratuite.
-
-2
-
 En cas de demandes manifestement infondées (art. 231, al. 4 LI A), un émolument d'arrêté et d'écritures de 50 à 1'000
 francs peut être mis à la charge du requérant.
+2
+
 Art. 14
 1
 
 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI A) doit être opérée :
-a. par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de Vaud sans frais;
-à première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
-b. soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la portera au
-crédit du contribuable.
-
+a. par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de Vaud sans frais; à
+première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
+b. soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la portera au crédit
+du contribuable.
 2
-
 L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale d'une garantie
 irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses
 d'épargne B, ayant son siège ou l'une de ses agences dans le canton.
 3
-
 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à la consignation opérée, la
 différence est restituée à l'ayant droit; le cas échéant, l'autorité de perception avise le notaire.
 Art. 15
@@ -232,9 +217,7 @@ Art. 16
 Lorsque l'Etat perçoit les impôts communaux, les impôts cantonaux et communaux sont perçus globalement par l'autorité
 compétente.
 2
-
 L'alinéa premier s'applique aux dispositions relatives aux garanties (art. 233 à 237 LI A).
-
 Art. 17
 1
 
@@ -250,17 +233,14 @@ Art. 19
 
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( RPerc )
 
 642.11.6
 
-en vigueur
-Etat au 01.01.2013
-
 Règlement concernant la perception des contributions (RPerc)
-
-642.11.6-01
-
 du 16.03.2005
 
 (RA/FAO 25.03.2005)
@@ -269,7 +249,10 @@ ev le 01.01.2005
 
 (RA/FAO 25.03.2005)
 
+642.11.6-01
+
 modif. en
+bloc le 22.03.2006
 
 (RA/FAO 31.03.2006)
 
@@ -277,190 +260,243 @@ ev le 01.01.2006
 
 (RA/FAO 31.03.2006)
 
-bloc le 22.03.2006
 Art.
 10
-11
-
-Alinéa(s)
-
-642.11.6-02
 
 En vigueur le
 
-modif. en
-
 Etat
 Modification
+
+historique
+
 Abrogation
 
-(RA/FAO 08.12.2006)
-
-historique
 historique
 
-ev le 01.01.2007
+Alinéa(s)
 
-(RA/FAO 08.12.2006)
+11
 
+642.11.6-02
+
+modif. en
 bloc le 22.11.2006
+
+(RA/FAO 08.12.2006)
+
 Art.
-10
 10
 
 Alinéa(s)
 3-4
-5
-
-642.11.6-03
 
 En vigueur le
 
-modif. en
-
 Etat
 Modification
+
+historique
+
+10
+
+5
+
 Introduction
+
+historique
+
+642.11.6-03
+
+modif. en
+bloc le 28.11.2007
 
 (RA/FAO 07.12.2007)
 
-historique
-historique
+ev le 01.01.2007
 
 ev le 01.01.2008
 
-(RA/FAO 07.12.2007)
+(RA/FAO 08.12.2006)
 
-bloc le 28.11.2007
+(RA/FAO 07.12.2007)
 Actes liés
+
 Art.
 2
-3
-4
-5
-10
 
 Alinéa(s)
 1-2
+
+3
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+4
+
 1
+
+Modification
+
+historique
+
+5
+
 1
+
+Modification
+
+historique
+
+10
+
 6
+
+Introduction
+
+historique
 
 642.11.6-04
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Introduction
+bloc le 25.02.2009
 
 (RA/FAO 06.03.2009)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2009
 
 (RA/FAO 06.03.2009)
-
-bloc le 25.02.2009
 Actes liés
+
 Art.
 3
-4
-5
-10
 
 Alinéa(s)
 3
+
+4
+
+Etat
+Modification
+
+historique
+
 2
+
+Modification
+
+historique
+
+5
+
 2
+
+Modification
+
+historique
+
+10
+
 7
+
+Introduction
+
+historique
 
 642.11.6-05
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Introduction
+bloc le 16.12.2009
 
 (RA/FAO 25/29.12.2009)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.2010
 
 (RA/FAO 25/29.12.2009)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 2
-3
-4
-5
-10
 
 Alinéa(s)
 1-2
+
+3
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+4
+
 1
+
+Modification
+
+historique
+
+5
+
 1
+
+Modification
+
+historique
+
+10
+
 8
+
+Introduction
+
+historique
 
 642.11.6-06
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Introduction
+bloc le 19.01.2011
 
 (RA/FAO 28.01.2011)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
 (RA/FAO 28.01.2011)
-
-bloc le 19.01.2011
 Actes liés
+
 Art.
-4
 
 Alinéa(s)
-1bis
 
 En vigueur le
 
 Etat
+
+4
+
+1bis
+
 Introduction
 
 historique
@@ -469,28 +505,30 @@ historique
 
 9
 
-642.11.6-07
-
 Introduction
 
+historique
+
+642.11.6-07
+
 modif. en
+bloc le 19.12.2011
 
 (RA/FAO 27/30.12.2011)
-
-historique
 
 ev le 01.01.2012
 
 (RA/FAO 27/30.12.2011)
-
-bloc le 19.12.2011
 Actes liés
+
 Art.
 2
-10
 
 Alinéa(s)
 2
+
+10
+
 10
 
 642.11.6-08
@@ -498,49 +536,117 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 05.12.2012
 
 Etat
 Modification
+
+historique
+
 Introduction
 
-(RA/FAO 14.12.2012)
+historique
 
-historique
-historique
+(RA/FAO 14.12.2012)
 
 ev le 01.01.2013
 
 (RA/FAO 14.12.2012)
-
-bloc le 05.12.2012
 Actes liés
+
 Art.
 2
-3
-4
-5
-10
 
 Alinéa(s)
 1
+
+3
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+4
+
 1
+
+Modification
+
+historique
+
+5
+
 1
+
+Modification
+
+historique
+
+10
+
 11
+
+Introduction
+
+historique
+
+642.11.6-09
+
+En vigueur le
+
+modif. en
+bloc le 04.12.2013
+
+(RA/FAO 13.12.2013)
+
+ev le 01.01.2014
+
+(RA/FAO 13.12.2013)
+Actes liés
+
+Art.
+10
+
+Alinéa(s)
+12
+
+642.11.6-10
+
+En vigueur le
+
+modif. en
+bloc le 26.11.2014
+
+Etat
+Introduction
+
+(RA/FAO 09.12.2014)
+
+historique
+
+ev le 01.01.2015
+
+(RA/FAO 09.12.2014)
+Actes liés
+
+Art.
+10
+
+Alinéa(s)
+13
 
 En vigueur le
 
 Etat
-Modification
-Modification
-Modification
-Modification
 Introduction
 
-historique
-historique
-historique
-historique
 historique
 
 642.11.6
@@ -553,6 +659,7 @@ lien vers acte en vigueur
 
 Règlement concernant la perception des contributions (RPerc)
 du 16.03.2005
+
 Préambule
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
