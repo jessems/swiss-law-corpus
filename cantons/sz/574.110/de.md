@@ -1,24 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "574.110"
-title: "Spitalverordnung"
+title: "Spitalgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85483/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17381"
 format: "pdf"
 ---
 
 574.110
-Spitalverordnung
+Spitalgesetz (SpitG)
 
 1
 
 (Vom 22. Oktober 2003)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,2 nach Einsicht in Bericht
-und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -27,13 +26,12 @@ I. Allgemeine Bestimmungen
 
 1. Zweck
 
-Diese Verordnung will eine quantitativ und qualitativ bedarfsgerechte sowie
-wirtschaftliche Spitalversorgung der Bevölkerung gewährleisten.
+Dieses Gesetz will eine quantitativ und qualitativ bedarfsgerechte sowie wirtschaftliche Spitalversorgung der Bevölkerung gewährleisten.
 §2
 
 2. Geltungsbereich
 
-Diese Verordnung regelt:
+Dieses Gesetz regelt:
 a) die Bewilligungspflicht für Spitäler und ähnliche Einrichtungen;
 b) den Erlass der Spitalplanung und der Spitalliste sowie die Erteilung des
 Leistungsauftrages;
@@ -46,7 +44,6 @@ II. Betrieb von Spitälern
 
 1. Bewilligungspflicht
 
-1
 Der Betrieb eines Spitals oder einer vergleichbaren stationären Einrichtung
 bedarf der Bewilligung des Regierungsrates.
 2
@@ -58,8 +55,9 @@ c) die baulichen und betrieblichen Voraussetzungen erfüllt sind und die Einrich
 d) eine gesicherte finanzielle Grundlage vorhanden ist.
 3
 Der Regierungsrat kann die Bewilligung entziehen, mit Auflagen oder Bedingungen versehen, wenn eine oder mehrere Voraussetzungen entfallen.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -72,6 +70,7 @@ Der Regierungsrat übt die Oberaufsicht über die Spitalversorgung aus.
 Das zuständige Departement nimmt für den Regierungsrat die Aufsicht im
 Spitalwesen wahr, insbesondere die Aufsicht über Einrichtungen im Sinne von
 § 3.
+
 1
 2
 
@@ -92,10 +91,10 @@ Spitalinfrastruktur bedürfen.
 
 b) Freie Spitalwahl und Notfallaufnahme
 
-1
 Die Patienten haben die freie Wahl, sich in jenem Spital mit Leistungsvereinbarung im Kanton Schwyz behandeln zu lassen, das die benötigte Leistung anbietet.
 2
 Spitäler mit Leistungsvereinbarung sind verpflichtet, Notfälle aufzunehmen.
+1
 
 §8
 
@@ -127,6 +126,7 @@ Er berücksichtigt das Angebot mit dem günstigsten Preis-Leistungsverhältnis.
 4. Spitalplanung und Spitalliste
 
 Der Regierungsrat erarbeitet die Spitalplanung und erlässt die Spitalliste.
+
 2
 
 574.110
@@ -174,7 +174,6 @@ werden sollen.
 
 6. Leistungsvereinbarungen für die Grundversorgung
 
-1
 Gestützt auf den Leistungsauftrag schliesst der Regierungsrat mit einzelnen
 Spitalträgern jährlich eine Leistungsvereinbarung ab. Einzelne Teile einer Leistungsvereinbarung können für mehrere Jahre vereinbart werden.
 2
@@ -189,8 +188,9 @@ f) das Berichtswesen.
 3
 Kommt eine Leistungsvereinbarung nicht zu Stande, so legt der Regierungsrat
 die Mindestleistungen gemäss Abs. 2 abschliessend fest.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 3
 
@@ -217,7 +217,6 @@ Spitalträgern.
 
 b) Globalkredit und Zusatzkredit
 
-1
 Der Globalkredit deckt zusammen mit den Leistungen der Patienten und der
 Versicherer den Aufwand, mit dem die Spitäler bei wirtschaftlicher Betriebsführung den Leistungsauftrag für die innerkantonale Spitalversorgung erfüllen können.
 2
@@ -226,6 +225,7 @@ Er umfasst eine ganze Leistungsperiode und hat die Wirkung eines Verpflichtungsk
 Wird ein Leistungsauftrag während der Leistungsperiode geändert und reicht
 dafür der bewilligte Globalkredit nicht aus, ist beim Kantonsrat ein Zusatzkredit
 zu beantragen.
+1
 
 § 18
 
@@ -263,6 +263,7 @@ und für die Übertragung von Gewinn und Verlust.
 Die fallabhängigen Leistungen werden je Leistungsgruppe festgelegt.
 Der Regierungsrat setzt nach Bedarf die Steuerungsgrössen, insbesondere die
 Anzahl der Fälle, die durchschnittlichen Fallgewichte und den Normpreis fest.
+
 1
 2
 
@@ -292,11 +293,11 @@ Im Übrigen legt der Regierungsrat den Investitionszuschlag und dessen Rahmenbed
 
 5. Festlegung der Bemessungsgrundlagen
 
-1
 Der Regierungsrat berücksichtigt für die Festlegung der Bemessungsgrundlagen wie Steuerungsgrössen, Mengen, Pauschalen und Investitionszuschlag anerkannte Vergleichszahlen, wobei vergleichbare Mittelwerte nicht überschritten
 werden dürfen.
 2
 Er kann dafür Normen oder Richtlinien als verbindlich erklären.
+1
 
 § 24
 
@@ -316,7 +317,7 @@ Kantons gedeckt werden, haben dafür die Spitalträger aufzukommen.
 Vorbehalten bleiben Verpflichtungen Dritter zur Übernahme ungedeckter Betriebskosten.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 5
 
@@ -359,8 +360,8 @@ des Globalkredites.
 Das zuständige Departement überprüft die Ordnungsmässigkeit von Wirtschaftlichkeits-, Zweckmässigkeits- und Wirksamkeitsdaten.
 1
 
-VI. Akut- und Übergangspflege 3
-§ 29 4
+VI. Akut- und Übergangspflege 2
+§ 29 3
 
 Leistungserbringer und Finanzierung
 
@@ -375,65 +376,69 @@ Der Regierungsrat regelt die Einzelheiten, insbesondere das Durchführungsund Ab
 6
 
 574.110
-VII. Schlussbestimmungen 5
-§ 30 6
+VII. Schlussbestimmungen
+§ 30 5
+
+4
 
 1. Finanzierungsausgleich
 
-1
-Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieser Verordnung einen einmaligen Finanzierungssausgleich unter den drei bestehenden
-Regionalspitälern vor.
+Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieses Erlasses
+einen einmaligen Finanzierungssausgleich unter den drei bestehenden Regionalspitälern vor.
 2
 Die Ausgleichszahlungen sind durch die Spitalträger in einen Erneuerungsfonds zu legen und zweckgemäss zu verwenden.
 3
 Der Regierungsrat regelt die Einzelheiten und legt die Ausgleichszahlungen
 abschliessend fest.
+1
 
-§ 31 7
+§ 31 6
 
 2. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a) die Spitalverordnung vom 24. Juni 1993;8
+Mit dem Inkrafttreten dieses Erlasses werden aufgehoben:
+a) die Spitalverordnung vom 24. Juni 1993; 7
 b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember
-2002.9
-§ 32 10
+2002. 8
+§ 32 9
 
-3. Referendum, Inkrafttreten
+3. Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens11 und wird mit
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 10 und wird mit
 dem Vollzug beauftragt.
+1
 
 1
-GS 20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22102d).
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102d)
+und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 100.000.
+Fassung vom 20. Mai 2010.
 3
 Fassung vom 20. Mai 2010.
 4
 Fassung vom 20. Mai 2010.
 5
-Fassung vom 20. Mai 2010.
+Umnummeriert am 20. Mai 2010.
 6
 Umnummeriert am 20. Mai 2010.
 7
-Umnummeriert am 20. Mai 2010.
-8
 GS 18-347.
-9
+8
 Abl 2003 2.
+9
+Umnummeriert am 20. Mai 2010; Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember
+2013.
 10
-Umnummeriert am 20. Mai 2010.
-11
 Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094); Änderung vom 20. Mai 2010 am 1.
-Januar 2011 (Abl 2010 2418).
+Januar 2011 (Abl 2010 2418) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 7
