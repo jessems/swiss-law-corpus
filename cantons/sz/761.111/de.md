@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Reglement über die Jägerprüfung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/84544/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 der Kantonalen Jagd- und Wildschutzverordnung (JV) vom 20. Dezember 1989,[^2]
+gestützt auf § 46 des Jagd- und Wildschutzgesetzes (JWG) vom 20. Dezember 1989,[^2]
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Der Jagdlehrgang wird durch einen Fachausschuss des Schwyzer Kantonalen Patentjägerverbandes, in dem der Jagdverwalter oder die Jagdverwalterin von Amtes wegen Einsitz hat, organisiert. Der Ausbildungsstoff richtet sich nach den Anforderungen gemäss den Anhängen zu diesem Reglement.
 
-<sup>3</sup> Die Durchführung der Jägerprüfung obliegt der Jägerprüfungskommission (§ 5 JV).
+<sup>3</sup> Die Durchführung der Jägerprüfung obliegt der Jägerprüfungskommission (§ 5 JWG).
 
 ###### § 2[^4] Jägerprüfungsausweis
 
@@ -79,7 +79,7 @@ beschliesst:
 - b) der Schiessprüfung;
 - c) der Theorieprüfung.
 
-<sup>2</sup> Wer eine dieser Prüfungen nicht besteht, gilt als durchgefallen und wird vom Jagdlehrgang und weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JV).
+<sup>2</sup> Wer eine dieser Prüfungen nicht besteht, gilt als durchgefallen und wird vom Jagdlehrgang und weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JWG).
 
 ###### § 7[^9] Eintrittsprüfung
 
@@ -162,9 +162,9 @@ Die Prüfung gilt als bestanden, wenn die Gesamtnote den Wert von 4.0 nicht unte
 
 | a) die Eintritts- und Schiessprüfung zusammen | Fr. 300.-- |
 |---|---|
-| b) den Jagdlehrgang | 250.-- Fr. |
-| c) die Theorieprüfung | 250.-- Fr. |
-| d) die Nachprüfung | 100.-- Fr. |
+| b) den Jagdlehrgang | Fr. 250.-- |
+| c) die Theorieprüfung | Fr. 250.-- |
+| d) die Nachprüfung | Fr. 100.-- |
 
 <sup>2</sup> Die Gebühren müssen jeweils vor Kurs- oder Prüfungsantritt beglichen sein.
 
@@ -234,10 +234,8 @@ Jagdausübung Jagdarten; Jagdausübung; Verhalten vor und nach der Schussabgabe;
 | Kaliber | mindestens 7 mm |
 | Stellung | sitzend; frei oder angestrichen |
 | Hilfsmittel | Zielfernrohr gestattet; nicht gestattet sind Schiess-Brillen, Schiessjacken, Handschuhe, Augendeckel und weitere Standschiess-Hilfsmittel |
-
-Schiessprogramm 2 Probeschüsse 6 gültige Schüsse; Scheibe pro Schuss 15 Sekunden, kommandiert. Die Waffe darf erst bei Erteilung des Kommandos angebackt werden.
-
-Anforderungen 52 Punkte
+| Schiessprogramm | 2 Probeschüsse 6 gültige Schüsse; Scheibe pro Schuss 15 Sekunden, kommandiert. Die Waffe darf erst bei Erteilung des Kommandos angebackt werden. |
+| Anforderungen | 52 Punkte |
 
 - b) Programm mit der Flinte
 
@@ -248,14 +246,12 @@ Anforderungen 52 Punkte
 | Kaliber | 12, 16 oder 20 |
 | Munition | Nr. 3 (3.5 mm) |
 | Stellung | stehend; die Waffe darf erst nach Auslösen des Hasen in Anschlag genommen werden. |
-
-Schiessprogramm 2 Probeschüsse 8 gültige Schüsse;
-
-Das Auslösen des Hasen erfolgt durch die Schützin oder den Schützen Anforderung 6 Treffer Als Treffer gilt das Kippen von 2 Segmenten.
+| Schiessprogramm | 2 Probeschüsse 8 gültige Schüsse; Das Auslösen des Hasen erfolgt durch die Schützin oder den Schützen |
+| Anforderung | 6 Treffer Als Treffer gilt das Kippen von 2 Segmenten. |
 
 Ein infolge gesicherter Büchse oder Flinte oder anderer Umstände nicht abgegebener Schuss gilt als Null. Das anwesende Mitglied der Jägerprüfungskommission entscheidet bei Unklarheiten. Es entscheidet ebenfalls über die Zulässigkeit der Waffenhaltung.
 
-[^1]: GS 18-156 mit Änderungen vom 23. Dezember 1997 (GS 19-273), vom 8. August 2000 (GS 19-633) und vom 15. Dezember 2009 (GS 22-86).
+[^1]: GS 18-156 mit Änderungen vom 23. Dezember 1997 (GS 19-273), vom 8. August 2000 (GS 19-633), vom 15. Dezember 2009 (GS 22-86) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 761.110.
 [^3]: Abs. 2 und 3 in der Fassung vom 15. Dezember 2009.
 [^4]: Fassung vom 15. Dezember 2009 (Abs. 3 neu).
@@ -273,7 +269,7 @@ Ein infolge gesicherter Büchse oder Flinte oder anderer Umstände nicht abgegeb
 [^16]: Neu eingefügt am 15. Dezember 2009.
 [^17]: Fassung vom 15. Dezember 2009.
 [^18]: Fassung vom 15. Dezember 2009.
-[^19]: In Kraft getreten am 1. Januar 1992; Änderungen vom 23. Dezember 1997 am 1. Januar 1998 (Abl 1998 8), vom 8. August 2000 am 18. August 2000 (Abl 2000 1309) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2949)..
+[^19]: In Kraft getreten am 1. Januar 1992; Änderungen vom 23. Dezember 1997 am 1. Januar 1998 (Abl 1998 8), vom 8. August 2000 am 18. August 2000 (Abl 2000 1309), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2949) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974).
 [^20]: GS 16-379.
 [^21]: Titel in der Fassung vom 15. Dezember 2009.
 [^22]: Fassung vom 15. Dezember 2009.
