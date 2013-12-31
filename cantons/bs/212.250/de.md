@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.250"
 title: "Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien"
 lang: "de"
-version: "2013-06-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.250/versions/2669/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.250/versions/3655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien \*
 
-Vom 9. September 1997 (Stand 30. Juni 2013)
+Vom 9. September 1997 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -41,13 +41,15 @@ gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
 <sup>2</sup> … \*
 
+<sup>3</sup> Zuständig für die Entgegennahme von Meldungen und die Aufsicht über Dienstleistungsangebote in der Familienpflege ist das Erziehungsdepartement. \*
+
 ###### § 4 Kantonales Recht
 
 <sup>1</sup> Das zuständige Departement fördert das Pflegekinderwesen im Sinne von Art. 3 Abs. 2 der Bundesverordnung über die Aufnahme von Pflegekindern (PAVO) und erlässt die entsprechenden Richtlinien und Weisungen. \*
 
 ###### § 5 \* Rechtshilfe
 
-<sup>1</sup> Die kantonalen Behörden und Amtsstellen leisten der Bewilligungsbehörde Amts- und Rechtshilfe. Die Behörde ist berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten und der dazugehörenden Abteilung Sucht, beim Kinder- und Jugenddienst, bei den Universitätskliniken und Universitätspolikliniken, bei der Strafbehörde und den Sozialdiensten der Polizei sowie bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte über Pflegeeltern einzuholen.
+<sup>1</sup> Die kantonalen Behörden und Amtsstellen leisten der Bewilligungsbehörde Amts- und Rechtshilfe. Die Behörde ist berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten[^3] und der dazugehörenden Abteilung Sucht, beim Kinder- und Jugenddienst, bei den Universitätskliniken und Universitätspolikliniken, bei der Strafbehörde und den Sozialdiensten der Polizei sowie bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte über Pflegeeltern einzuholen.
 
 ###### § 6 Kantonsbeiträge
 
@@ -146,6 +148,10 @@ gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
 <sup>2</sup> Bei besonderen Vorkommnissen, welche die Entwicklung des Kindes nachteilig beeinflusst haben könnten, soll diese Untersuchung möglichst sofort erfolgen.
 
+###### § 19a \* Dienstleistungsangebote in der Familienpflege
+
+<sup>1</sup> Für Dienstleistungsangebote in der Familienpflege gelten die Bestimmungen gemäss Art. 20a bis 20f der Bundesverordnung.
+
 ## 3. Heimpflege
 
 ###### § 20
@@ -194,7 +200,7 @@ gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
 <sup>1</sup> Mit der Wirksamkeit dieser Verordnung wird die Verordnung des Kantons Basel-Stadt über die Aufnahme von Pflegekindern vom 11. April 1978 aufgehoben.
 
-<sup>2</sup> In der Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 1988[^3] lautet § 15 neu:[^4]
+<sup>2</sup> In der Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 1988[^4] lautet § 15 neu:[^5]
 
 ###### § 27 Wirksamkeit
 
@@ -223,6 +229,7 @@ KB 13.09.1997
 | 25.06.2013 | 30.06.2013 | § 2 Abs. 3 | aufgehoben | - |
 | 25.06.2013 | 30.06.2013 | § 3 Abs. 1 | geändert | - |
 | 25.06.2013 | 30.06.2013 | § 3 Abs. 2 | aufgehoben | - |
+| 25.06.2013 | 01.01.2014 | § 3 Abs. 3 | eingefügt | - |
 | 25.06.2013 | 30.06.2013 | § 4 Abs. 1 | geändert | - |
 | 25.06.2013 | 30.06.2013 | § 5 | totalrevidiert | - |
 | 25.06.2013 | 30.06.2013 | § 8 Abs. 1 | geändert | - |
@@ -234,6 +241,7 @@ KB 13.09.1997
 | 25.06.2013 | 30.05.2013 | § 17 Abs. 1 | geändert | - |
 | 25.06.2013 | 30.06.2013 | § 17 Abs. 3 | geändert | - |
 | 25.06.2013 | 30.06.2013 | § 19 | totalrevidiert | - |
+| 25.06.2013 | 01.01.2014 | § 19a | eingefügt | - |
 | 25.06.2013 | 30.06.2013 | § 20 Abs. 2 | aufgehoben | - |
 | 25.06.2013 | 30.06.2013 | § 20 Abs. 3 | eingefügt | - |
 
@@ -249,6 +257,7 @@ KB 13.09.1997
 | § 2 Abs. 3 | 25.06.2013 | 30.06.2013 | aufgehoben | - |
 | § 3 Abs. 1 | 25.06.2013 | 30.06.2013 | geändert | - |
 | § 3 Abs. 2 | 25.06.2013 | 30.06.2013 | aufgehoben | - |
+| § 3 Abs. 3 | 25.06.2013 | 01.01.2014 | eingefügt | - |
 | § 4 Abs. 1 | 25.06.2013 | 30.06.2013 | geändert | - |
 | § 5 | 25.06.2013 | 30.06.2013 | totalrevidiert | - |
 | § 7 | 16.04.2013 | 01.01.2013 | totalrevidiert | - |
@@ -269,10 +278,12 @@ KB 13.09.1997
 | § 17 Abs. 2 | 20.03.2012 | 25.03.2012 | aufgehoben | - |
 | § 17 Abs. 3 | 25.06.2013 | 30.06.2013 | geändert | - |
 | § 19 | 25.06.2013 | 30.06.2013 | totalrevidiert | - |
+| § 19a | 25.06.2013 | 01.01.2014 | eingefügt | - |
 | § 20 Abs. 2 | 25.06.2013 | 30.06.2013 | aufgehoben | - |
 | § 20 Abs. 3 | 25.06.2013 | 30.06.2013 | eingefügt | - |
 
 [^1]: SG 211.100.
 [^2]: SR 211.222.338.
-[^3]: SG 212.470.
-[^4]: § 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
+[^3]: § 5: Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^4]: SG 212.470.
+[^5]: § 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
