@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "321.100"
 title: "Gesetz über die Schwyzer Kantonalbank"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83641/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16936"
 format: "pdf"
 ---
@@ -61,10 +61,11 @@ Grundkapital
 Das Grundkapital besteht aus dem Dotationskapital.
 Das Dotationskapital wird der Kantonalbank vom Kanton zur Verfügung gestellt
 und von ihr zu marktüblichen Konditionen verzinst.
+
 1
 2
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -84,12 +85,12 @@ sowie die Aufnahme von nachrangigen Verbindlichkeiten.
 
 Staatsgarantie
 
-1
 Der Kanton haftet für alle Verbindlichkeiten der Kantonalbank, soweit deren
 eigene Mittel nicht ausreichen. Ausgenommen von der Staatshaftung sind nachrangige Verbindlichkeiten der Kantonalbank.
 2
 Die Bank leistet dem Kanton für die Staatsgarantie eine Abgeltung. Diese
 beträgt ein Prozent der bundesrechtlich erforderlichen eigenen Mittel.
+1
 
 III. Geschäftsbereich
 §8
@@ -98,6 +99,7 @@ Sachlicher Geschäftsbereich
 
 Die Kantonalbank betreibt im Rahmen ihres Zweckes alle Bankgeschäfte.
 Sie tätigt keine Eigengeschäfte, bei denen unverhältnismässige Risiken eingegangen werden.
+
 1
 2
 
@@ -169,7 +171,6 @@ Gesetz oder Reglement einem anderen Organ übertragen sind.
 
 c) Oberleitung
 
-1
 Dem Bankrat obliegen folgende unübertragbare und unentziehbare Oberleitungsaufgaben:
 a) die Oberleitung der Kantonalbank und die Erteilung der dafür erforderlichen
 Weisungen;
@@ -184,7 +185,9 @@ g) die Verabschiedung des Geschäftsberichtes (Jahresbericht, Jahresrechnung);
 h) die Bestimmung des Dotationskapitals im Rahmen der vom Kantonsrat
 festgelegten Limiten;
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 3
 
@@ -237,6 +240,7 @@ Geschäftsleitung
 Der Geschäftsleitung obliegt die Geschäftsführung der Kantonalbank.
 Die Zusammensetzung und die Organisation der Geschäftsleitung sowie deren
 Aufgaben und Kompetenzen legt der Bankrat im Organisationsreglement fest.
+
 1
 2
 
@@ -301,17 +305,17 @@ f) Festsetzung der Minimal- und Maximallimite des Dotationskapitals auf Antrag d
 
 Kantonsrätliche Aufsichtskommission
 
-1
 Die kantonsrätliche Aufsichtskommission besteht aus fünf Mitgliedern, die auf
 eine Amtsdauer von vier Jahren gewählt werden. In Bezug auf die Wählbarkeit
-sind die in § 10 genannten Ausschlussgründe mit Ausnahme der Zugehörigkeit
+sind die in § 11 genannten Ausschlussgründe mit Ausnahme der Zugehörigkeit
 zum Kantonsrat anwendbar.
 2
 Die Kommission nimmt Kenntnis von den Berichten der Revisionsstelle an die
 Eidgenössische Finanzmarktaufsicht und an den Kantonsrat. Sie behandelt
 diese Berichte sowie den Jahresbericht und die Jahresrechnung. Sie kann dazu
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -325,12 +329,12 @@ VI. Jahresrechnung und Gewinnverwendung
 
 Jahresrechnung
 
-1
 Die Jahresrechnung besteht aus der Erfolgsrechnung, der Bilanz und dem
 Anhang. Sie ist nach den Bestimmungen des Bundesgesetzes über die Banken
 und Sparkassen und des Obligationenrechts zu erstellen.
 2
 Das Rechnungsjahr entspricht dem Kalenderjahr.
+1
 
 § 24
 
@@ -349,28 +353,40 @@ VII. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die Schwyzer
-Kantonalbank vom 26. März 1980,3 die Vollzugsverordnung zum Gesetz über die
-Schwyzer Kantonalbank vom 23. Oktober 19964 sowie alle weiteren ihm widersprechenden Bestimmungen aufgehoben.
-§ 26
+Kantonalbank vom 26. März 1980, 3 die Vollzugsverordnung zum Gesetz über die
+Schwyzer Kantonalbank vom 23. Oktober 1996 4 sowie alle weiteren ihm widersprechenden Bestimmungen aufgehoben.
+§ 26 5
 
-Volksabstimmung, Veröffentlichung und Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2011 in Kraft.
+Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2011 in Kraft. 6
+Der Regierungsrat wird mit dem Vollzug beauftragt.
 1
+
+1
+
+GS 22-95 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+
+6
+
+321.100
 2
 
-1
-
-SRSZ 321.100.
 Angenommen in der Volksabstimmung vom 26. September 2010 mit 26 023 Ja gegen 3611
 Nein (Abl 2010 2147).
 3
 GS 17-242.
 4
 GS 19-155.
-2
-
+5
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
 6
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
+
+7
