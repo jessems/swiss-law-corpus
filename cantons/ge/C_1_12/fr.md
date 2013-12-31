@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179590/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/179591/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31837"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ de l'article 109 de la loi sur les constructions et les installations diverses, 
 3 L'Etat encourage l'expression des bénéficiaires et soutient les initiatives visant à intégrer ces derniers dans les activités socioculturelles.
 4 L'Etat détermine les conditions nécessaires et accrédite les institutions et prestataires d'exercice public ou privé qui dispensent des mesures de pédagogie spécialisée.
 Art. 5 Secrétariat à la pédagogie spécialisée
-1 L'Etat désigne un secrétariat à la pédagogie spécialisée chargé de l'octroi et du financement des prestations définies par la présente loi.
+1 L'Etat désigne un secrétariat à la pédagogie spécialisée, chargé de l'octroi des prestations définies par la présente loi. (3)
 2 Le secrétariat à la pédagogie spécialisée désigne les prestataires de service. Il évalue périodiquement les écoles spéciales, les structures de jour ou à caractère résidentiel de
 pédagogie spécialisée.
 3 La détermination des besoins de pédagogie spécialisée se fait dans le cadre d'une procédure d'évaluation standardisée, confiée par le secrétariat à des structures d'évaluation
@@ -139,10 +139,13 @@ Entrée en vigueur
 
 18.05.2010
 01.01.2011
+04.10.2013
 
 18.05.2010
 01.01.2011
+01.01.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a)
 2. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+3. n.t. : 5/1
