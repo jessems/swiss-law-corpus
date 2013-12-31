@@ -1,34 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "623.110"
-title: "Verordnung über die Mittelschulen"
+title: "Mittelschulgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/84913/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf"
 ---
 
 623.110
-Verordnung über die Mittelschulen
-
-1
-
+Mittelschulgesetz 1
 (Vom 20. Mai 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom
-23. März 19722 und § 40 Buchstabe e der Kantonsverfassung vom 23. Oktober 1898,3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
+23. März 1972, 2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§1
+§13
 
 Geltungsbereich
 
-Diese Verordnung regelt das Mittelschulwesen. Als Mittelschulen gelten allgemeinbildende Vollzeitschulen der Sekundarstufe II.
+Dieses Gesetz regelt das Mittelschulwesen. Als Mittelschulen gelten allgemeinbildende Vollzeitschulen der Sekundarstufe II.
 2
-Diese Verordnung gilt für die kantonalen Mittelschulen vollumfänglich.
+Dieses Gesetz gilt für die kantonalen Mittelschulen vollumfänglich.
 3
 Für die privaten Mittelschulen gelten die Bestimmungen der Abschnitte I., III.
 und IX. sowie die weiteren Bestimmungen, in denen sie ausdrücklich erwähnt
@@ -54,10 +51,10 @@ Sie orientieren sich an christlichen, humanistischen und demokratischen Wertvors
 
 Zielsetzung
 
-1
 Der Kanton ist für ein leistungsfähiges, qualitativ hoch stehendes und bedarfsgerechtes Mittelschulangebot besorgt.
 2
 Die Mittelschulangebote erfüllen die Voraussetzungen für die gesamtschweizerische Anerkennung.
+1
 
 §4
 
@@ -65,7 +62,8 @@ Qualitätssicherung und -entwicklung
 
 Die Qualität der Mittelschulen ist zu sichern, zu entwickeln und regelmässig zu
 überprüfen. Der Regierungsrat legt die Rahmenbedingungen fest.
-SRSZ 1.2.2010
+
+SRSZ 1.1.2015
 
 1
 
@@ -83,7 +81,7 @@ Gymnasiale Maturitätsschule (Gymnasium)
 
 Die Maturitätsschule hat die Anforderungen der Verordnung des Bundesrats
 und des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen
-(MAR)4 zu erfüllen. Sie strebt somit eine breit gefächerte, ausgewogene und
+(MAR) 4 zu erfüllen. Sie strebt somit eine breit gefächerte, ausgewogene und
 kohärente Bildung an, nicht aber eine fachspezifische oder berufliche Ausbildung (Art. 5 MAR). Der erfolgreiche Besuch der gymnasialen Maturitätsschule
 führt zur eidgenössisch anerkannten gymnasialen Maturität.
 2
@@ -95,7 +93,7 @@ dem MAR fest.
 
 Fachmittelschule
 
-Die Fachmittelschule hat den Anforderungen des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der EDK (EDK-Anerkennungsreglement FMS)5 zu entsprechen. Sie vermittelt eine erweiterte Allgemeinbildung mit berufsspezifischen Kompetenzen in definierten Berufsfeldern. Der
+Die Fachmittelschule hat den Anforderungen des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der EDK (EDK-Anerkennungsreglement FMS) 5 zu entsprechen. Sie vermittelt eine erweiterte Allgemeinbildung mit berufsspezifischen Kompetenzen in definierten Berufsfeldern. Der
 erfolgreiche Besuch der Fachmittelschule führt zu einem Fachmittelschulabschluss und in ausgewählten Berufsfeldern zur Fachmaturität.
 2
 Der Regierungsrat legt die Dauer der Fachmittelschule unter Berücksichtigung
@@ -107,6 +105,7 @@ II. Kantonale Mittelschulen
 
 Trägerschaft
 
+1
 Der Kanton führt folgende kantonale Mittelschulen als unselbstständige öffentlich-rechtliche Anstalten mit Leistungsaufträgen:
 a) Kantonsschule Kollegium Schwyz;
 b) Kantonsschule Ausserschwyz.
@@ -116,7 +115,6 @@ Schulangebote führen.
 3
 Der Kanton erstellt, betreibt und unterhält die Bauten der kantonalen Mittelschulen mit den notwendigen Räumlichkeiten und Einrichtungen für einen
 zeitgemässen, stufengerechten Unterricht. Er sorgt für angemessene Aufenthalts- und Verpflegungsmöglichkeiten.
-1
 
 2
 
@@ -164,31 +162,31 @@ Anerkennung.
 
 Aufnahme, Promotion und Prüfungen
 
+1
 Der Erziehungsrat regelt die Aufnahme- und Promotionsbedingungen sowie die
 Beurteilung des Arbeits- und Sozialverhaltens der Schülerinnen und Schüler.
 2
 Er erlässt die Prüfungsreglemente für die einzelnen Schultypen im Rahmen des
 Bundesrechts und der Interkantonalen Vereinbarung über die Anerkennung von
-Ausbildungsabschlüssen.6
-1
+Ausbildungsabschlüssen. 6
 
 § 14
 
 Schulversuche
 
-1
 Die Mittelschulen können Schulversuche durchführen. Diese bedürfen der
 Bewilligung des Erziehungsrates.
 2
 Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
 623.110
 Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von
-dieser Verordnung und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
+diesem Gesetz und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
 4
 Schulversuche werden befristet, fachlich begleitet und ausgewertet.
 3
@@ -237,11 +235,11 @@ Sie können sich in einer Schülerorganisation zusammenschliessen.
 
 Pflichten
 
+1
 Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
 2
 Sie haben die Anordnung von Lehrpersonen und Schulbehörden zu befolgen
 und die Schul- und Hausordnung einzuhalten.
-1
 
 4
 
@@ -273,11 +271,12 @@ V. Erziehungsberechtigte
 Begriff
 
 Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des
-Schweizerischen Zivilgesetzbuches7 berechtigt sind, die Schülerinnen und Schüler bei Entscheiden in schulischen Belangen zu vertreten.
+Schweizerischen Zivilgesetzbuches 7 berechtigt sind, die Schülerinnen und Schüler bei Entscheiden in schulischen Belangen zu vertreten.
 § 21
 
 Information und Zusammenarbeit
 
+1
 Die Schulen informieren die Erziehungsberechtigten über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Jugendlichen.
 2
 Die Erziehungsberechtigten sind für den regelmässigen Besuch des Unterrichts
@@ -286,7 +285,6 @@ und der Schulveranstaltungen der ihnen anvertrauten minderjährigen Jugendlichen
 Sie arbeiten bei der Ausbildung und Erziehung der Jugendlichen ihrer Verantwortlichkeit gemäss mit den Lehrpersonen und der Schulleitung zusammen.
 Nach Absprache mit der Schulleitung haben sie das Recht, den Unterricht und
 die Schulveranstaltungen ihrer Kinder zu besuchen. Die Leitbilder oder Schulordnungen der einzelnen Schulen können weitere Mitwirkungsrechte vorsehen.
-1
 
 VI. Lehrpersonen
 § 22
@@ -295,7 +293,7 @@ Auftrag
 
 Lehrpersonen erfüllen ihren beruflichen Auftrag, indem sie Aufgaben in den
 Bereichen Unterricht und Erziehung, Gestaltung und qualitative Weiterentwicklung der Schule sowie regelmässige Weiterbildung wahrnehmen.
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 5
 
@@ -312,7 +310,7 @@ Ausbildung.
 Anstellung
 
 Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen
-wird in der Personal- und Besoldungsverordnung und den entsprechenden Ausführungserlassen geregelt.
+wird im Personalgesetz 8 und den entsprechenden Ausführungserlassen geregelt.
 VII. Organe
 § 25
 
@@ -334,8 +332,7 @@ Beteiligung an interkantonalen Trägerschaften vorsehen.
 Erziehungsrat
 
 Der Erziehungsrat führt die pädagogische Aufsicht über das Mittelschulwesen.
-Er erlässt die ihm in dieser Verordnung und in den Vollzugsvorschriften des
-Regierungsrates übertragenen Weisungen und Verfügungen.
+Er erlässt die ihm in diesem Gesetz und in den Vollzugsvorschriften des Regierungsrates übertragenen Weisungen und Verfügungen.
 3
 Er wählt die Prüfungskommissionen.
 4
@@ -363,6 +360,7 @@ Einhaltung der gesetzlichen Bestimmungen.
 6
 
 623.110
+2
 Es trifft alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
 3
 Zu seinen Aufgaben gehören insbesondere:
@@ -372,7 +370,6 @@ b) Aufsicht über die Aufnahme- und Abschlussprüfungen;
 c) Leitung des Prüfungsverfahrens;
 d) Schulzuweisungen (§ 16);
 e) Vertretung des Kantons in Fachgremien.
-2
 
 § 29
 
@@ -408,24 +405,25 @@ Sie konstituiert sich selbst.
 1
 
 VIII. Finanzen
-§ 31
+§ 31 9
 
 Kostentragung
 
 Die Betriebskosten der kantonalen Mittelschulen trägt der Kanton gemäss § 3
-des Mittelschulgesetzes, soweit nicht andere Kostenträger Beiträge entrichten.
+des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972 10,
+so weit nicht andere Kostenträger Beiträge entrichten.
 § 32
 
 Schulgelder
 
-1
 Die Schülerinnen und Schüler an den kantonalen Mittelschulen entrichten
 Schulgelder für den Regelunterricht. Für fakultative Unterrichtsangebote können
 zusätzliche Schulgelder erhoben werden.
 2
 Der Regierungsrat legt die Schulgelder in der Vollzugsverordnung fest.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 7
 
@@ -451,6 +449,7 @@ IX. Private Mittelschulen
 
 Anerkennung
 
+1
 Der Regierungsrat entscheidet über die kantonale Anerkennung der angebotenen Schultypen sowie der Abschlusszeugnisse, die an privaten Mittelschulen
 erworben werden.
 2
@@ -463,33 +462,32 @@ kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden,
 sofern die Voraussetzungen nicht mehr erfüllt sind.
 4
 Anerkannte private Mittelschulen unterstehen der Aufsicht des Kantons.
-1
 
 § 36
 
 Leistungsauftrag
 
-1
 Der Regierungsrat kann private Anbieter mit der Führung von Mittelschulen
 beauftragen. Er schliesst dazu nach Anhören des Erziehungsrates einen Leistungsauftrag ab.
 2
 Der Leistungsauftrag orientiert sich am Leistungsauftrag der kantonalen Mittelschulen. Zusätzlich sind darin die Bedingungen für die Ausrichtung von Kantonsbeiträgen zu regeln.
+1
 
-§ 37
+§ 37 11
 
 Bestehende private Mittelschulen
 
+1
 Die folgenden privaten Mittelschulen gelten als bestehend und anerkannt:
 a) Stiftsschule Einsiedeln;
 b) Gymnasium Immensee;
 c) Theresianum Ingenbohl.
 2
 Mit diesen Schulen werden Leistungsaufträge abgeschlossen, die die bisherigen Angebote der einzelnen Schulen berücksichtigen. Sie erhalten kantonale
-Beiträge im Rahmen der Verordnung.
+Beiträge im Rahmen dieses Gesetzes.
 3
 Die Schulleitungen der bestehenden privaten Mittelschulen nehmen Einsitz in
 die Konferenz der Rektorinnen und Rektoren.
-1
 
 8
 
@@ -517,54 +515,52 @@ X. Verfahrens-, Übergangs- und Schlussbestimmungen
 Verfahren und Rechtsschutz
 
 Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide
-des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c der Verordnung über
-die Verwaltungsrechtspflege8 bezeichneten Instanzen.
+des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes 12 bezeichneten Instanzen.
 2
 Entscheide der anerkannten privaten Mittelschulen unterliegen der Beschwerde
 an den Regierungsrat, soweit öffentliches Recht angewendet wird.
 3
-Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über
-die Verwaltungsrechtspflege.
+Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz.
 1
 
-§ 40
+§ 40 13
 
 Übergangsbestimmungen
 a) Amtsdauer
 
 Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte
-endet mit Inkrafttreten der Verordnung.
+endet mit Inkrafttreten dieses Erlasses.
 § 41
 
 b) Handelsmittelschule
 
-Gestützt auf das Berufsbildungsgesetz9 und die Verordnung über die Berufsbildung10 gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als
-Mittelschul-, sondern als Berufsbildungsangebot.
+Gestützt auf das Berufsbildungsgesetz 14 und die Verordnung über die Berufsbildung 15 gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr
+als Mittelschul-, sondern als Berufsbildungsangebot.
 2
 Schülerinnen und Schüler, welche die Handelsmittelschule nach der bisherigen Regelung als Mittelschulangebot besuchen und bis zum Schuljahr 2012/13
 noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen
 Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 9
 
 623.110
-§ 42
+§ 42 16
 
 Aufhebung und Änderung des bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-a) Verordnung über die Mittelschulen vom 9. Mai 1973;11
+Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
+a) Verordnung über die Mittelschulen vom 9. Mai 1973; 17
 b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum
-Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;12
-c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;13
+Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967; 18
+c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976; 19
 d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf
-dem zweiten Bildungsweg.14
+dem zweiten Bildungsweg. 20
 2
 Die Verordnung über die Organisation des Regierungsrates und der kantonalen
-Verwaltung15 wird wie folgt geändert:
+Verwaltung 21 wird wie folgt geändert:
 1
 
 § 24 Abs. 2
@@ -572,25 +568,27 @@ Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten
 oder an private Organisationen übertragen werden. Unselbständige Anstalten
 werden einem Departement oder einem Amt unterstellt, selbständige Anstalten
 zugeordnet.
-§ 43
+§ 43 22
 
-Referendum, Vollzug, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.
+des Inkrafttretens. 23
+1
 
 1
 
-GS 22-66.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
+GS 23-80ao) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+2
 SRSZ 623.100.
 3
-SRSZ 100.000.
+Abs. 1 und 2 in der Fassung vom 25. September 2013.
 4
 Rechtssammlung der EDK 4.3.1.1.
 5
@@ -600,21 +598,44 @@ SRSZ 620.110.1.
 7
 SR 210.
 8
-SRSZ 234.110.
+SRSZ 145.110.
 9
-SR 412.10.
+Fassung vom 25. September 2013.
 10
-SR 412.101.
+SRSZ 623.100.
 11
-GS 16-275.
+Abs. 2 in der Fassung vom 25. September 2013.
 12
-SRSZ 625.110; GS 15-467.
+SRSZ 234.110.
 13
-SRSZ 625.111; GS 15-469.
+Fassung vom 25. September 2013.
 14
-SRSZ 625.210; GS 18-233.
+SR 412.10.
 15
-SRSZ 143.110; GS 17-620.
-2
-
+SR 412.101.
+16
+Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
 10
+
+623.110
+17
+
+GS 16-275.
+SRSZ 625.110; GS 15-467.
+19
+SRSZ 625.111; GS 15-469.
+20
+SRSZ 625.210; GS 18-233.
+21
+SRSZ 143.110; GS 17-620.
+22
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17.
+Dezember 2013.
+23
+Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+18
+
+SRSZ 1.1.2015
+
+11
