@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21247/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/21249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -105,23 +105,28 @@ Art. 6
 Direktion
 1 Die für die Fischerei zuständige Direktion 1) (die Direktion), trifft die
 notwendigen Massnahmen zur Aufsicht über die Fischerei und zur
-Wahrung ihrer Interessen sowie zum Schutz der Tier- und Pflanzenwelt des
-Wassers.
+Wahrung ihrer Interessen sowie zum Schutz der Fischfauna.
 2 Sie ist die im Sinne des Bundesgesetzes über die Fischerei zuständige
 Behörde.
-3…
+3 Beim Schutz der Wasserflora und der Lebensräume der Fischfauna
+arbeitet sie mit den Organen zusammen, die mit dem Natur- und
+Landschaftsschutz beauftragt sind.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 7
+
 Amt
+
 1 Das Amt für Wald, Wild und Fischerei (das Amt) ist mit den direkten
+
 Vollzugs- und den fischereitechnischen Aufgaben beauftragt.
-2 Es erfüllt die Sonderaufgaben, namentlich auch in administrativer
+Es erfüllt die Sonderaufgaben, namentlich auch in administrativer
 Hinsicht, die ihm von der Direktion übertragen werden.
+
+2
+
 Art. 8
-
 Konsultativkommission
-
 Die Konsultativkommission für die Fischerei setzt sich aus zwölf bis
 fünfzehn Mitgliedern zusammen, welche
 
@@ -129,23 +134,24 @@ fünfzehn Mitgliedern zusammen, welche
 
 a) den Freiburgischen Verband der Fischereivereine,
 b) das Amt für Umwelt,
-c) die kantonale Naturschutzkommission und
+c) die Kommission für Umwelt-, Natur- und Landschaftsschutz,
 d) die Ufereigentümer vertreten.
 2 Sie steht unter dem Vorsitz des Direktionsvorstehers.
 3 Die Kommission begutachtet zu Handen des Staatsrates die Entwürfe der
-
 Konkordate, der Ausführungsreglemente zu den Konkordaten, der Verträge
 und Beschlüsse über die Fischerei und ganz allgemein alle Fragen, welche
 ihr von den obgenannten Ausführungsorganen unterbreitet werden.
+
 III. KAPITEL
 Regal
 Art. 9
+1
 
 a) Verteilung der Gewässer
 
 Der Staatsrat bezeichnet:
-a) die Pachtgewässer;
 
+a) die Pachtgewässer;
 3
 
 923.1
@@ -157,6 +163,10 @@ c) die Gewässer, in denen die Fischerei unter gewissen Bedingungen
 freigegeben ist;
 d) die dauernden oder zeitweiligen Schongebiete;
 e) die Wasserläufe, die der Aufzucht dienen.
+2
+Er gewährleistet die Koordination zwischen der Verteilung der Gewässer
+und der Unterschutzstellung der Biotope, die in Anwendung der
+Gesetzgebung über den Naturschutz beschlossen wird.
 Art. 10
 
 b) Fischereipatente – Allgemeine Bedingungen
@@ -545,7 +555,8 @@ Art. 39
 Verschiedene Einrichtungen
 1 Die Pumpanlagen, die Schleusen und Wannen von Teichen,
 Schwimmbecken und Bewässerungsanlagen, welche das Wasser eines Sees,
-eines Kanals oder eines Wasserlaufs benützen, sind mit
+eines Kanals oder eines Wasserlaufs benützen, sind
+mit
 Schutzvorrichtungen gegen das Eindringen von Fischen zu versehen.
 2 Die Direktion kann jederzeit die Inspektion von Werkanlagen oder
 hydraulischen Einrichtungen, welche Regalgewässer benützen, anordnen.
@@ -584,7 +595,8 @@ Fischereiaufsicht betrauten Beamten sowie der Berufsfischer;
 der
 
 d) zur Förderung des Absatzes inländischer Fische;
-e) zur Wiederherstellung und Verbesserung der öffentlichen
+e) zur Wiederherstellung und
+Verbesserung der öffentlichen
 Fischgewässer;
 f) zur Förderung einer der Kenntnis der Pflanzen- und Tierwelt des
 Wassers dienenden Aufklärung.
@@ -719,8 +731,11 @@ Verfolgung und Beurteilung
 
 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 Art. 50
+
 Bekanntgabe der Urteile
+
 1 Jedes Strafurteil betreffend die Fischerei muss, sobald es rechtskräftig ist,
+
 durch die Gerichtsschreiberei dem Amt mitgeteilt werden.
 2 Der Entzug eines Fischereirechtes ist durch das Amt dem Eidgenössischen
 Amt für Umweltschutz, Abteilung Fischerei, mitzuteilen.
