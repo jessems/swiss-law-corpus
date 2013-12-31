@@ -3,742 +3,1154 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/128917/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
 
+1
+
 141.112
-10 décembre 1980
 
 Ordonnance
-sur les droits politiques (ODP) [Teneur du 18. 10. 2000]
+sur les droits politiques (ODP)
+du 04.09.2013 (état au 01.01.2014)
+
 Le Conseil-exécutif du canton de Berne,
-en exécution des articles 13 et 78 de la loi sur les droits politiques (LDP) [RSB 141.1],
-sur proposition de la Section présidentielle,
+vu les articles 9, alinéa 2, 27, alinéa 5, 35, alinéa 4, 38, alinéa 2, 47, alinéa 1,
+48, alinéa 5, 53, alinéa 2, 104, alinéa 2 et 168 de la loi du 5 juin 2012 sur les
+droits politiques (LDP)1),
+sur proposition de la Chancellerie d’Etat,
 arrête:
-1. Tâches incombant aux autorités
-1.1 Préfet (art. 69 LDP [RSB 141.1])
-Article premier
-Surveillance
-Le préfet surveille les mesures que prennent les communes pour l'organisation des élections et des
-votations.
+
+1 Champ d’application
+Art. 1
+1
+Le champ d’application de la présente ordonnance est défini à l’article 2 LDP.
+Les élections et votations communales sont régies par la loi du 16 mars 1998
+sur les communes (LCo)2) et, par analogie, par la législation sur les droits politiques.
+2
+
+La tenue du registre électoral est régie par l’ordonnance du 10 décembre
+1980 concernant le registre des électeurs3) et les dispositions du droit fédéral.
+3
+
+Le vote électronique des Suisses et Suissesses de l’étranger est régi par l’ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et élec trices suisses de l’étranger (OVEESE)4).
+
+1)
+
+RSB 141.1
+RSB 170.11
+3)
+RSB 141.113
+4)
+RSB 141.114
+* Tableaux des modifications à la fin du document
+13-71
+2)
+
+141.112
+
+2
+
+2 Droit de vote
+2.1 Participation aux votations et élections
 Art. 2
-Autres tâches
-1 Le préfet transmet sans délai aux communes les textes soumis au vote, ainsi que les instructions et les
+Vote des personnes handicapées
+1
+Lorsque le local de vote n’est pas accessible en fauteuil roulant, l’électeur ou
+l’électrice souffrant de graves troubles de la motricité peut remettre l’enveloppe-réponse telle que prévue par l’article 4 ou la carte de légitimation accompagnée des bulletins à une personne chargée d’une fonction publique.
+2
 
-formules.
-2 Il incombe notamment au préfet, pour assurer, aussi rapidement que possible, le dépouillement du
+L’électeur ou l’électrice dans l’incapacité d’écrire de sa main peut lors d’une
+votation ou d’une élection communiquer son vote à une personne chargée
+d’une fonction publique, en présentant sa carte de légitimation. La personne
+ainsi mandatée inscrit le vote de l’électeur ou de l’électrice sur le bulletin, en sa
+présence, et glisse le bulletin dans l’enveloppe de vote ou dans l’urne.
+3
 
-scrutin et la communication des résultats, d'étudier si les communes doivent élargir leur bureau électoral
-lors de votations portant sur plusieurs objets ou lors d'élections.
-3 Le préfet communique le résultat des votations et élections obtenu dans son arrondissement
+La personne mandatée est tenue au secret.
 
-administratif [Teneur du 14. 10. 2009] aussi rapidement que possible à la Chancellerie d'Etat.
-4 Le préfet présente un rapport à la Chancellerie d'Etat concernant toute irrégularité ou tout retard dans le
-
-dépouillement du scrutin.
-1.2 Communes (art. 70 à 72 LDP [RSB 141.1])
 Art. 3
-Registre des électeurs
-Chaque commune tient un registre des électeurs. Les dispositions relatives à ce registre seront édictées
-dans une ordonnance spéciale.
+
+Enveloppe-réponse et enveloppe de vote
+1. Présentation
+1
+L’enveloppe-réponse des communes se présente sous forme d’enveloppe
+avec une enveloppe de vote séparée.
+2
+
+L’enveloppe-réponse ou la carte de légitimation présente les indications suivantes:
+a
+b
+c
+
+d*
+e
+f
+
+1)
+
+la marche à suivre pour le vote par correspondance au sens des articles
+4, 5 et 7;
+la mention selon laquelle l’électeur lui-même ou l’électrice elle-même doit
+apposer sa signature sur la carte de légitimation;
+le renvoi à l’article 282bis du Code pénal suisse1), au terme duquel quiconque recueille, remplit ou modifie systématiquement des bulletins de
+vote, ou quiconque distribue les bulletins ainsi remplis ou modifiés sera
+puni d’une amende;
+lorsque la commune ne prend pas les frais de port à sa charge, la mention indiquant que les enveloppes-réponses doivent être affranchies;
+les heures d’ouverture du local de vote le jour du scrutin et
+l’heure de la dernière levée de la boîte aux lettres désignée par la commune (art. 16, al. 2 LDP).
+
+RS 311.0
+
+3
+
+141.112
+
+3
+
+L’enveloppe de vote est une enveloppe neutre portant la mention «bulletin de
+vote/bulletin électoral». Il est permis d’y faire imprimer des indications sur la
+marche à suivre pour le vote par correspondance.
+4
+
+L’enveloppe-réponse ou la carte de légitimation pour les Suisses et Suissesses de l’étranger contient les indications énumérées à l’alinéa 2, lettres a à
+c ainsi que la précision selon laquelle l’enveloppe-réponse doit être affranchie.
 Art. 4
-Matériel de vote et d'élection
-1 Les électeurs reçoivent le matériel de vote (art. 77, lit. a à c et f LDP [RSB 141.1] ). [Teneur du 17. 4.
+2. Marche à suivre pour le vote par correspondance
+1
+L’électeur ou l’électrice glisse le bulletin dans l’enveloppe de vote, et ferme
+celle-ci.
+2
 
-1991] pour les votations populaires au plus tard trois semaines avant le jour du scrutin.
-2 Les électeurs doivent être en possession des bulletins électoraux au plus tard dix jours avant le scrutin.
-3 En cas de ballottage, les bulletins doivent être envoyés au plus tard cinq jours avant le second tour de
+Il ou elle appose sa signature sur la carte de légitimation et la glisse dans
+l’enveloppe-réponse avec l’enveloppe de vote fermée.
+Art. 5 *
 
-scrutin.
-Art. 5
-Carte de légitimation
-1 Pour toute votation ou élection l'autorité communale compétente doit envoyer à l'électeur une carte de
-
-légitimation avec tout le matériel de vote et d'élection.
-2 La carte de légitimation doit comporter toutes les indications qui permettent d'identifier l'électeur se
-
-rendant aux urnes et renseignent sur les votations et élections auxquelles l'électeur a le droit de participer.
-
-3 Les électeurs qui sont inscrits au registre et qui n'ont pas reçu leur carte de légitimation ou qui l'ont
-
-perdue, peuvent en demander un double au préposé au registre des électeurs. La demande doit être
-déposée au plus tard la veille de l'ouverture du scrutin avant la fermeture du bureau.
-4 La nouvelle carte doit porter la mention «double». Le cas échéant, elle ne sera délivrée qu'à l'électeur en
-
-personne sur présentation d'une pièce d'identité et contre récépissé.
-5 Les cartes de légitimation sont remises gratuitement par l'Etat aux communes.
-
-Art. 5a
-Enveloppe-réponse [Titre marginal selon teneur du 12. 10. 1994]
-Les dispositions de l'article 5, 3e et 4e alinéas s'appliquent au remplacement de l'enveloppe-réponse.
-[Teneur du 12. 10. 1994]
+…
 
 Art. 6
-Bureaux électoraux
-1. Election
-1 Dans les communes qui sont divisées en plusieurs circonscriptions électorales, un bureau électoral doit
-
-être élu pour chaque circonscription.
-2 Si plusieurs communes sont regroupées en une circonscription électorale, le bureau électoral sera élu
-
-par le conseil communal de la commune qui est le siège de la circonscription; toutes les communes seront
-représentées dans ce bureau électoral par au moins un membre.
+Conservation des enveloppes-réponses
+1
+Les enveloppes-réponses parvenues à la commune sont conservées en lieu
+sûr, sans être ouvertes, jusqu’au début du traitement des bulletins transmis par
+correspondance au sens de l’article 8.
 Art. 7
-1 Si plusieurs locaux sont prévus dans une circonscription, le président du bureau général dirige les
-
-opérations dans le local principal. Au moins cinq membres doivent être attribués à chaque circonscription,
-l'un d'eux étant désigné comme responsable.
-2 Le bureau électoral qui a été élu par le conseil communal doit être porté à la connaissance du public
-
-selon l'usage local.
+Enveloppes-réponses arrivées après le délai
+1
+Les enveloppes-réponses qui sont arrivées après le délai fixé ne sont pas
+prises en considération dans le dépouillement; elles sont munies de la date de
+réception et sont gardées fermées jusqu’à la validation du résultat.
 Art. 8
-2. Instruction
-L'autorité communale compétente peut convoquer les membres du bureau à une séance d'instruction
-avant le jour du scrutin.
+Traitement des bulletins transmis par correspondance
+1
+Un membre ou un groupe du bureau électoral retire la carte de légitimation de
+l’enveloppe-réponse et vérifie si la carte porte la signature de l’électeur ou de
+l’électrice. Les cartes de légitimation valables sont jointes aux autres cartes déposées aux urnes.
+2
+
+L’enveloppe de vote est remise à un autre membre ou groupe du bureau électoral. Celui-ci l’ouvre, fait timbrer les bulletins qu’elle contient et les joint aux
+bulletins déposés dans l’urne.
+3
+
+Les communes de plus de 1000 électeurs et électrices peuvent recourir, en
+lieu et place de l’apposition du timbre officiel, à un procédé de marquage automatique équivalent.
+
+141.112
+
+4
+
+4
+
+Les bulletins transmis par correspondance peuvent être traités conformément
+aux alinéas 1 à 3 à partir du premier jour du scrutin (art. 52 LDP). Les communes de plus de 5000 électeurs et électrices qui n’ont pas ouvert les urnes
+les jours précédant le jour du scrutin peuvent traiter les bulletins transmis par
+correspondance déjà la veille du jour du scrutin.
+5
+
+En cas de circonstances particulières, le Conseil-exécutif peut fixer des règles
+spéciales concernant le traitement des bulletins déposés par correspondance.
+
+2.2 Résultats des votations et des élections
+2.2.1 Dépouillement
 Art. 9
-Locaux de vote
-1. Sauvegarde du secret du vote
-L'autorité communale compétente veille à la sauvegarde du secret du vote. A cet effet elle fait aménager
-dans le local de vote les équipements nécessaires.
-Art. 10
-2. Emplacement
-1 La commune du siège doit mettre à disposition le local de vote.
-2 Les locaux de vote ne doivent pas être aménagés dans une auberge ou dans l'annexe d'une auberge.
-
-Art. 11
-3. Equipement
-1 L'autorité communale compétente s'occupe de l'aménagement du local de vote. Les équipements
-
-suivants sont indispensables:
+Votations
+1
+Lors de votations, le bureau électoral détermine, dans sa circonscription,
 a
-
-deux urnes, l'une devant recevoir les cartes de légitimation, l'autre les bulletins de vote;
-
 b
+c
 
-une table pour disposer les bulletins et pour timbrer les cartes.
+le nombre de cartes de légitimation rentrées;
+le nombre total de bulletins rentrés;
+le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
+et bulletins nuls);
+d
+le nombre de bulletins entrant en ligne de compte (bulletins valables);
+e
+le nombre des oui et des non par objet;
+f
+le résultat concernant la question subsidiaire.
+2
+Il consigne dans le procès-verbal de sa circonscription le nombre d’électeurs
+et électrices et le nombre de Suisses et de Suissesses de l’étranger inscrits
+dans le registre électoral.
+3
 
-2 L'autorité communale veille à ce que les bulletins de vote et les bulletins électoraux officiels ainsi que les
+Quand le dépouillement est terminé dans son arrondissement administratif, la
+préfecture communique les résultats à la Chancellerie d’Etat.
+Art. 10
+Elections selon le mode proportionnel
+1
+Lors d’élections selon le mode proportionnel, le bureau électoral détermine,
+dans sa circonscription,
+a
+b
+c
+d
+e
+f
 
-exemplaires des directives en matière de votations et d'élections soient à la disposition du bureau électoral
-dans les locaux; il en va de même des formules pour procès-verbaux et du matériel nécessaire pour écrire,
+le nombre de cartes de légitimation rentrées;
+le nombre total de bulletins rentrés;
+le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
+et bulletins nuls);
+le nombre de bulletins entrant en ligne de compte (bulletins valables);
+le nombre de suffrages obtenus individuellement par chaque candidat et
+candidate de chaque liste (suffrages nominatifs);
+le nombre de suffrages complémentaires de chaque liste;
 
-sceller et emballer.
+5
+
+141.112
+
+g
+
+la somme des suffrages nominatifs et des suffrages complémentaires obtenus par chacune des listes (suffrages de partis);
+h
+le nombre de suffrages blancs.
+2
+Il consigne dans le procès-verbal de sa circonscription le nombre d’électeurs
+et électrices et le nombre de Suisses et de Suissesses de l’étranger inscrits
+dans le registre électoral.
+3
+
+La préfecture compétente pour le cercle électoral détermine la répartition des
+sièges entre les listes ainsi que le nom des candidats et candidates élus et des
+viennent-ensuite.
+4
+
+L’article 62 LDP ainsi que la législation fédérale sur les droits politiques s’appliquent à l’élection du Conseil national.
+Art. 11
+Elections selon le mode majoritaire
+1
+Lors d’élections selon le mode majoritaire, le bureau électoral détermine,
+dans sa circonscription,
+a
+b
+c
+
+le nombre de cartes de légitimation rentrées;
+le nombre total de bulletins rentrés;
+le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
+et bulletins nuls);
+d
+le nombre de bulletins entrant en ligne de compte (bulletins valables);
+e
+le nombre de suffrages obtenus individuellement par chaque candidat et
+candidate;
+f
+le nombre de suffrages blancs.
+2
+Il consigne dans le procès-verbal de sa circonscription le nombre d’électeurs
+et électrices et le nombre de Suisses et de Suissesses de l’étranger inscrits
+dans le registre électoral.
+3
+
+Lors de l’élection du Conseil-exécutif et des membres bernois du Conseil des
+Etats, la Chancellerie d’Etat calcule la majorité absolue et détermine la répartition des sièges.
+4
+
+Lors de l’élection des préfets et préfètes, la préfecture de l’arrondissement
+administratif détermine le résultat.
 Art. 12
-4. Urnes
-Si plusieurs scrutins se déroulent en même temps, il peut être ordonné qu'une urne spéciale soit prévue
-pour chaque objet. Les urnes doivent être pourvues d'indications claires concernant chaque objet.
+Local de dépouillement
+1
+Le bureau électoral se réunit, immédiatement après la fermeture du local de
+vote, dans un local approprié de la circonscription pour procéder au dépouillement au sens des articles 9 à 11.
+
+141.112
+
+6
+
+2
+
+Il procède au dépouillement aussi rapidement que possible et sans interruption.
+3
+
+Les dispositions concernant le dépouillement anticipé sont réservées.
+
 Art. 13
-5. Heures d'ouverture
-Si plusieurs locaux de vote sont ouverts, le conseil communal peut ordonner que les locaux secondaires
-ferment plus tôt que les locaux principaux.
-2. Tâches incombant aux bureaux électoraux
+Circonscriptions comprenant plusieurs locaux de vote
+1
+Si une circonscription comprend plusieurs locaux de vote, le contenu des
+urnes est transporté dans des récipients scellés et sous l’accompagnement de
+deux membres du bureau électoral, dans le local de dépouillement où les récipients sont ensuite descellés; le contenu des urnes de tous les locaux est mélangé avant le début du dépouillement.
 Art. 14
-Réunion du bureau électoral
-1 Les membres du bureau électoral se réunissent avant le début du service dans le local de vote qui leur
-
-a été attribué.
-2 Le président du bureau électoral ou le responsable de la section porte à la connaissance des membres
-
-la teneur des articles 14 à 22 de la présente ordonnance et règle le service des urnes.
+Ordre de dépouillement
+1
+L’ordre suivant doit être respecté lors du dépouillement: votation ou élection
+fédérale, cantonale, communale. L’élection du Conseil du Jura bernois est dépouillée après celles du Grand Conseil et du Conseil-exécutif.
 Art. 15
-Répartition
-Le bureau électoral ou ses sections peuvent se subdiviser en groupes pour le service des urnes. Pendant
-toute la durée des opérations trois membres doivent être présents en permanence. Dans les locaux
-secondaires pour lesquels l'expérience montre que le nombre d'électeurs s'y rendant est faible, la
-présence de deux membres suffit. Le conseil communal désigne ces locaux.
+Mise au point des bulletins électoraux
+1
+Les radiations et corrections effectuées par le bureau électoral doivent être
+marquées en rouge. Quand la volonté de l’électeur ou de l’électrice est clairement exprimée, il est permis de corriger l’orthographe d’un nom. Aucun autre
+changement au texte des bulletins ne peut être apporté par le bureau électoral.
 Art. 16
-Ouverture des locaux de vote
-Le local de vote doit être ouvert à l'heure exacte qui aura été publiée.
+L’évaluation de la validité des bulletins
+1
+Le bureau électoral au complet ou un groupe préalablement désigné à cet effet apprécie la validité d’un bulletin et tout cas douteux tel qu’un nom difficile ment lisible ou mal orthographié.
 Art. 17
-Contrôle des cartes
-1 Un membre du bureau prend la carte de chaque électeur et, après l'avoir contrôlée, la dépose dans
+Inscription des résultats et transmission du procès-verbal
+1
+Immédiatement après les opérations de dépouillement, le bureau électoral
+inscrit les résultats dans un procès-verbal; il les communique à la préfecture
+compétente.
+2
 
-l'urne prévue à cet effet.
-2 Les membres du bureau doivent s'assurer, dans la mesure du possible, que la carte porte vraiment le
+Il envoie le procès-verbal à la Chancellerie d’Etat. Pour l’élection du Grand
+Conseil, celle du Conseil national et celle du Conseil du Jura bernois, il envoie
+les procès-verbaux à la préfecture compétente.
+3
 
-nom de celui qui la présente.
+Il remet un double du procès-verbal à la personne compétente de la commune, qui le contrôle le lundi et le conserve jusqu’à la validation des résultats.
+Toute incohérence constatée dans les procès-verbaux doit être signalée immédiatement à la Chancellerie d’Etat.
+
+7
+
+141.112
+
+4
+
+Le procès-verbal doit contenir, avec distinction entre les votations et élections
+fédérales ou cantonales, les indications mentionnées aux articles 9 à 11.
+5
+
+Il est signé au nom du bureau électoral par le président ou la présidente et
+par le ou la secrétaire.
+6
+
+Les membres du bureau électoral qui ne sont pas d’accord avec le contenu
+du procès-verbal ou qui ont constaté des irrégularités mentionnent leurs remarques au bas du procès-verbal.
 Art. 18
-Droit de voter
-Le bureau doit permettre de voter à tout citoyen qui possède une carte portant son nom. S'il éprouve un
-doute concernant le droit de vote de ce citoyen, il doit en faire état dans le procès-verbal.
+Conservation et destruction du matériel de vote
+1
+Les bulletins et les cartes de légitimation sont emballés, scellés et conservés
+en lieu sûr dans les locaux de l’administration communale.
+2
+
+Les bulletins blancs, ceux qui ont été déclarés nuls et les bulletins non timbrés sont séparés et emballés avec les bulletins valables.
+3
+
+La Chancellerie d’Etat informe les administrations communales quand les bulletins et les cartes de légitimation peuvent être détruits.
+4
+
+La destruction du matériel de vote doit être consignée dans un procès- verbal.
+
 Art. 19
-Information
-Le bureau doit, si nécessaire, informer les électeurs sur la façon de procéder pour voter. Il ne peut en
-aucun cas se renseigner sur le contenu du bulletin; il est notamment interdit aux membres de distribuer
-des bulletins électoraux ni même d'en mentionner l'existence aux électeurs.
+Dépouillement anticipé
+1
+Pour les votations et les élections, les communes de plus de 1000 électeurs
+et électrices peuvent ouvrir les urnes le jour du scrutin à 8 heures, en vue du
+dépouillement anticipé.
+2
+
+Les communes comptant plus de 5000 électeurs et électrices peuvent ouvrir
+les urnes la veille du jour du scrutin à partir de 8 heures en vue du dépouillement anticipé.
+3
+
+Le jour du scrutin, des urnes vides sont installées.
+
+4
+
+Le dépouillement anticipé a lieu dans une salle séparée du local de vote.
+
+5
+
+Les résultats du dépouillement anticipé au sens des alinéas 1 et 2 sont gardés secrets jusqu’à la fin du dépouillement le jour du scrutin.
+
+2.2.2 Recomptage
 Art. 20
-Surveillance du vote
-Le membre du bureau qui est chargé de timbrer les bulletins doit soigneusement veiller à ce que chaque
-électeur ne présente, pour chaque objet soumis à votation ou pour chaque élection, qu'un seul bulletin qu'il
-dépose personnellement dans l'urne. Un membre du bureau doit notamment surveiller les urnes dans
-lesquelles sont déposés les bulletins. Il lui est interdit de chercher à connaître le contenu des bulletins.
+
+En cas de résultats très serrés
+1. Décision
+1
+Si le résultat définitif d’une votation cantonale ou d’une élection selon le mode
+majoritaire est très serré au sens de l’article 27 LDP, le Conseil-exécutif en ordonne le recomptage.
+
+141.112
+
+8
 
 Art. 21
-Fermeture des locaux
-Le bureau suspend les opérations à l'heure précise fixée et déclare clos le scrutin. Il est interdit de voter
-une fois cette clôture prononcée.
+2. Contenu
+1
+Le recomptage se limite à la vérification de la validité des bulletins et aux objets de votation ou aux élections dont les résultats sont jugés très serrés.
+2
+
+Lors du recomptage, la conformité des bulletins avec le premier dépouillement est contrôlée. Les décisions divergentes quant à la validité d’un bulletin et
+les résultats divergents du dépouillement sont consignées dans un procès-verbal.
+3
+
+Les dispositions du droit fédéral régissant le contrôle du vote électronique
+sont réservées.
 Art. 22
-Utilisation des urnes de la veille
-Dans les locaux dans lesquels on a pu voter la veille, les mêmes urnes peuvent être utilisées le jour
-principal. Entre-temps, les urnes seront scellées ou plombées et gardées en lieu sûr. Elles ne seront
-réinstallées qu'immédiatement avant le début du scrutin; le bureau ne peut pas prendre connaissance du
-contenu des urnes.
-3. Exercice du droit de vote
-3.1 Vote par correspondance (art. 10 et 11 LDP [RSB 141.1])
-Art. 23 [Teneur du 15. 9. 2004]
-Enveloppe-réponse
-1. Présentation [Teneur du 12. 10. 1994]
-1 L’enveloppe-réponse de la commune se présente sous forme d’enveloppe avec deux compartiments
+3. Procédure
+1
+Le recomptage est en règle générale effectué sans interruption par les bureaux électoraux des communes le jour désigné par le Conseil-exécutif.
+2
 
-séparés ou sous forme d’enveloppe avec ou sans pochette transparente.
-2 L’enveloppe-réponse ou la carte de légitimation présente les indications suivantes:
+Les communes communiquent les résultats du recomptage aux préfectures et
+envoient le procès-verbal de recomptage à la Chancellerie d’Etat. Les préfectures communiquent les résultats du recomptage à la Chancellerie d’Etat.
+3
 
-a
+La Chancellerie d’Etat détermine le résultat définitif du recomptage sur la
+base des indications fournies par les préfectures et des procès-verbaux de recomptage.
+Art. 23
+4. Résultat une nouvelle fois très serré
+1
+Si le recomptage aboutit une nouvelle fois à un résultat très serré, un nouveau recomptage selon les articles 20 à 22 est exclu.
+Art. 24
+Présomption d’irrégularités
+1
+Si le Conseil-exécutif ordonne une enquête officielle au sens de l’article 159,
+alinéa 2 LDP en raison d’irrégularités ou de vices survenus lors d’une votation
+ou d’une élection, il peut faire procéder à un recomptage, dans l’ensemble du
+canton ou dans certaines circonscriptions.
+2
 
-la marche à suivre pour le vote par correspondance au sens des articles 25 à 26,
+Il décide de l’ampleur du recomptage et de la marche à suivre.
 
-b
+Art. 25
+Doutes sur la fiabilité d’un résultat
+1
+La Chancellerie d’Etat peut faire recompter les résultats d’une circonscription
+si elle a des doutes fondés sur leur fiabilité.
+2
 
-la mention selon laquelle l’électeur lui-même ou l’électrice elle-même doit apposer sa signature
-sur la carte de légitimation,
+Elle peut charger les communes de procéder au recomptage ou y procéder
+elle-même.
 
-c
+9
 
-le renvoi à l’article 282bis du Code pénal suisse [RS 311.0], au terme duquel quiconque recueille,
-remplit ou modifie systématiquement des bulletins de vote ou quiconque distribue les bulletins
-ainsi remplis ou modifiés sera puni d’une amende, et,
+141.112
 
-d
-
-lorsque la commune ne prend pas les frais de port à sa charge, la mention selon laquelle les
-enveloppes-réponses non affranchies ou insuffisamment affranchies seront refusées.
-
-3 Les communes qui utilisent l’enveloppe-réponse selon l'article 25b font parvenir en plus aux électeurs et
-
-électrices une enveloppe de vote neutre portant la mention «bulletin électoral/bulletin de vote».
-Art. 24 [Teneur du 17. 4. 1991]
-2. Affranchissement [Teneur du 17. 4. 1991]
-Les communes sont libres de prendre ou non les frais de port à leur charge. Elles peuvent également
-utiliser la correspondance commerciale-réponse en guise d'enveloppe-réponse.
-Art. 25 [Teneur du 15. 9. 2004]
-Marche à suivre
-1. Enveloppe-réponse à deux compartiments [Teneur du 15. 9. 2004]
-1 L’électeur ou l’électrice appose sa signature sur la carte de légitimation et, en l’absence de texte
-
-préimprimé, y inscrit le numéro postal d’acheminement et le nom de la localité où siège l’administration
-communale, et la glisse dans le compartiment pourvu de la fenêtre.
-2 Il ou elle glisse le bulletin électoral ou le bulletin de vote dans le compartiment de l’enveloppe-réponse
-
-prévu à cette fin, et ferme celle-ci.
-3 L’enveloppe-réponse ne doit porter aucun signe distinctif.
-
-Art. 25a [Teneur du 15. 9. 2004]
-2. Enveloppe-réponse avec pochette transparente [Teneur du 15. 9. 2004]
-1 L’électeur ou l’électrice appose sa signature sur la carte de légitimation et, en l’absence de texte
-
-préimprimé, y inscrit le numéro postal d’acheminement et le nom de la localité où siège l’administration
-communale, et la glisse dans la pochette transparente.
-2 Il ou elle glisse le bulletin électoral ou le bulletin de vote dans l'enveloppe-réponse, et ferme celle-ci.
-
-3 L’enveloppe-réponse ne doit porter aucun signe distinctif.
-
-Art. 25b [Introduit le 15. 9. 2004]
-3. Enveloppe-réponse avec enveloppe de vote
-1 L’électeur ou l’électrice glisse le bulletin électoral ou le bulletin de vote dans l'enveloppe de vote, et
-
-ferme celle-ci.
-2 L’enveloppe de vote ne doit porter aucun signe distinctif.
-3 L’électeur ou l’électrice appose sa signature sur la carte de légitimation et la glisse dans l’enveloppe-
-
-réponse avec l’enveloppe de vote fermée.
+2.2.3 Avis d’élection et rapport sur les résultats
 Art. 26
-Transmission [Teneur du 17. 4. 1991]
-1 L'enveloppe-réponse est remise
 
-a
-
-à la poste ou
-
-b
-
-au service communal compétent (guichet pendant les heures d'ouverture du bureau ou boîtes
-aux lettres indiquées par l'administration communale). [Teneur du 16. 12. 1992]
-
-2 Si l'enveloppe-réponse est postée, le représentant de la commune doit pouvoir la retirer à la poste au
-
-plus tard le vendredi précédant le jour du scrutin.
-3 Les enveloppes-réponses remises au service communal seront munies de leur date de réception.
-
-[Teneur du 16. 12. 1992]
-4 Lorsque la commune ne prend pas les frais de port à sa charge, elle peut refuser les enveloppes non
-
-affranchies ou insuffisamment affranchies. [Introduit le 12. 10. 1994]
-Art. 27 [Teneur du 12. 10. 1994]
-Nullité du vote par correspondance
-1 Le vote par correspondance est nul si
-
-a
-
-l'électeur ou l'électrice n'a pas utilisé l'enveloppe-réponse;
-
-b
-
-la carte de légitimation ne porte pas la signature manuscrite de l'électeur ou de l'électrice;
-
-c
-
-l'enveloppe-réponse parvient à la commune après le délai fixé;
-
-d
-
-l'enveloppe-réponse contient plus d'une carte de légitimation;
-
-e
-
-l’enveloppe-réponse ou l’enveloppe de vote porte un signe distinctif. [Teneur du 15. 9. 2004]
-
-2 Si, pour la même votation ou élection, l’enveloppe-réponse ou l’enveloppe de vote contient deux ou
-
-plusieurs bulletins de vote ou bulletins électoraux remplis différemment, ces bulletins sont nuls. [Teneur du
-15. 9. 2004]
-3 Si, pour la même votation ou élection, l’enveloppe-réponse ou l’enveloppe de vote contient plusieurs
-
-bulletins de vote ou bulletins électoraux portant les mêmes mentions, un seul sera timbré et pris en
-considération dans le dépouillement du scrutin. [Teneur du 15. 9. 2004]
-4 Les enveloppes-réponses qui sont arrivées après le délai fixé ne peuvent pas être prises en
-
-considération dans le dépouillement; elles seront gardées fermées jusqu'à l'entrée en force de la décision
-s'il y a eu recours.
-5 Les motifs de nullité énumérés aux articles 17 et 32 de la loi sur les droits politiques [RSB 141.1] sont
-
-réservés.
-6 ... [Abrogé le 12. 10. 1994]
-
+Avis d’élection lors de l’élection du Conseil-exécutif et du Conseil
+des Etats
+1
+Lors de l’élection du Conseil-exécutif et du Conseil des Etats, le Conseil-exécutif communique le résultat validé de l’élection aux élus, au Grand Conseil et,
+pour les élections au Conseil des Etats, également au Conseil fédéral et au secrétariat du Conseil des Etats.
+Art. 27
+Avis d’élection lors de l’élection du Grand Conseil
+1
+Lors de l’élection du Grand Conseil, la Chancellerie d’Etat avise les candidats
+et les candidates de leur élection.
 Art. 28
-Traitement des bulletins transmis par correspondance [Teneur du 17. 4. 1991]
-1 Les enveloppes-réponses [Teneur du 17. 4. 1991] rentrées seront remises en temps voulu au bureau
 
-électoral.
-2 Un groupe de membres du bureau retire la carte de légitimation de l'enveloppe-réponse et vérifie si la
+Rapport sur l’élection du Grand Conseil et du Conseil du Jura bernois
+1
+Le Conseil-exécutif présente au Grand Conseil un rapport sur l’élection du
+Grand Conseil.
+2
 
-carte porte la signature de l'électeur ou de l'électrice. [Teneur du 12. 10. 1994]
-
-3 Les cartes de légitimation valables sont jointes aux autres cartes rentrées. L'enveloppe-réponse ou
-
-l'enveloppe de vote est remise à un autre membre du bureau. Celui-ci l'ouvre, fait timbrer les bulletins de
-vote ou les bulletins électoraux qu'elle contient et les dépose dans l'urne. [Teneur du 15. 9. 2004]
-4 Les bulletins déposés par correspondance peuvent être traités conformément aux alinéas 2 et 3 à partir
-
-du premier jour du scrutin. En cas de circonstances particulières, le Conseil-exécutif peut fixer des règles
-spéciales concernant le traitement des bulletins déposés par correspondance. [Teneur du 3. 7. 2013]
-5 Les communes de plus de 1000 électeurs peuvent recourir, en lieu et place de l'apposition du timbre
-
-officiel, à un procédé de marquage automatique équivalent. [Teneur du 14. 9. 2005]
-3.2 Vote anticipé (art. 9 LDP [RSB 141.1])
+La Chancellerie d’Etat présente au Conseil-exécutif un rapport sur l’élection
+du Conseil du Jura bernois. Ce rapport est transmis pour information au Grand
+Conseil.
 Art. 29
-Vote aux urnes
-Les communes sont habilitées à installer les urnes dans un service officiel pour le vote anticipé. Le
-service des urnes peut dans ce cas être assuré par deux fonctionnaires communaux ou deux membres du
-bureau électoral au moins.
+Communication des résultats des votations et élections fédérales
+1
+Le Conseil-exécutif communique à la Chancellerie fédérale les résultats provisoires et les résultats définitifs des votations et des élections fédérales au sens
+des articles 14 et 52 de la loi fédérale du 17 décembre 1976 sur les droits politiques1).
+
+3 Organisation des votations et des élections
+3.1 Autorités
+3.1.1 Chancellerie d’Etat
 Art. 30
-Vote dans un service officiel
-1 Si la commune ne peut pas assurer un service des urnes pour le vote anticipé, le vote doit être rendu
 
-possible dans un service communal officiel ou dans une boîte à lettres de l’administration communale
-conformément à l’article 7 de la loi fédérale sur les droits politiques [RS 161.1]. [Teneur du 15. 9. 2004]
-2 La marche à suivre est régie par les dispositions sur le vote par correspondance. [Teneur du 17. 4. 1991]
-3 Le secret du vote doit être sauvegardé.
+Tâches de la Chancellerie d’Etat
+1. Généralités
+1
+La Chancellerie d’Etat envoie dans les délais aux centres d’emballage et
+d’envoi désignés par les préfectures le matériel de vote destiné aux électeurs
+et électrices.
+1)
 
-3.3 ... [Abrogé le 17. 4. 1991]
+RS 161.1
+
+141.112
+
+10
+
+2
+
+Elle veille aux publications prescrites dans le domaine des votations et des
+élections, et donne aux préfectures et aux communes des renseignements juridiques.
 Art. 31
-... [Abrogé le 17. 4. 1991]
-3.4 Vote des personnes handicapées [Titre selon teneur du 3. 9. 1997]
+2. Instructions
+1
+La Chancellerie d’Etat émet les instructions nécessaires à l’organisation des
+votations et des élections fédérales et cantonales.
 Art. 32
-1 Si, pour cause de handicap, l’électeur ou l’électrice capable de discernement n'est pas en mesure
+3. Détermination des résultats
+1
+La Chancellerie d’Etat détermine les résultats provisoires sur la base des indications fournies par les préfectures, et les résultats définitifs sur la base des
+procès-verbaux des circonscriptions.
+2
 
-d'accomplir lui-même ou elle-même les opérations de vote, il ou elle peut demander l’aide d’un officiel ou
-d’un membre du bureau électoral. Les formes d’aide suivantes sont notamment admises: [Teneur du 15. 9.
-2004]
+Elle peut corriger elle-même les procès-verbaux comportant des erreurs ou
+les renvoyer aux communes pour les faire corriger ou compléter.
+3
 
-a
+Au vu de la mise au point des procès-verbaux et de leur récapitulation, elle
+présente au Conseil-exécutif un rapport sur les résultats de la votation ou de
+l’élection cantonale.
 
-Lorsque le local de vote n'est pas accessible en fauteuil roulant, la personne souffrant de graves
-troubles de la motricité peut remettre l'enveloppe-réponse telle que prévue par les articles 25,
-25a ou 25b [Teneur du 15. 9. 2004] ou la carte de légitimation accompagnée des bulletins de vote
-à un membre du bureau électoral à l'entrée du local de vote.
-
-b
-
-La personne qui n'est pas en mesure d'écrire de sa propre main peut, en présentant sa carte de
-légitimation, communiquer son vote à un officiel de l'administration communale ou de la
-préfecture ou à un membre du bureau électoral désigné à cette fin. La personne de confiance
-inscrit le vote sur le bulletin en présence de l'électeur et glisse le bulletin dans une envelopperéponse ou dans l'urne. La personne de confiance est tenue au secret.
-
-2 Le secret du vote doit être sauvegardé.
-
-4. Détermination des résultats
+3.1.2 Préfectures
 Art. 33
-Généralités
-1 Les résultats des votations et élections de la circonscription sont déterminés par le bureau électoral.
-2 A cet effet, le bureau électoral se réunit le jour du scrutin, immédiatement après la clôture de celui-ci,
-
-dans un local approprié de la circonscription; il procède au dépouillement aussi rapidement que possible et
-sans interruption.
-
-3 Le dépouillement se déroule en public. Cependant les spectateurs ne peuvent pas y participer ni
-
-perturber en aucune façon le travail.
-4 Le dépouillement s'effectue dans le local prévu à cet effet. Dans les grandes circonscriptions, il peut être
-
-effectué dans un autre local que le conseil communal désignera et fera connaître publiquement avant la
-votation.
+Examen des candidatures
+1
+La préfecture examine les listes de candidatures et les annonces, dans la mesure où elles doivent lui être remises, et fait éliminer les vices.
 Art. 34
-Circonscriptions comprenant plusieurs locaux de vote [Teneur du 2. 11. 2005]
-Si une circonscription comprend plusieurs locaux de vote, les urnes des locaux secondaires sont
-transportées, sans être ouvertes et sous l'accompagnement de deux membres du bureau, dans le local
-principal où elles sont ensuite descellées; le contenu des urnes de tous les locaux est mélangé avant que
-le dépouillement ne puisse commencer.
+Surveillance des communes
+1
+La préfecture surveille la préparation et le déroulement des votations et des
+élections dans son arrondissement administratif, et donne aux communes renseignements juridiques et instructions.
 Art. 35
-Présence au dépouillement [Teneur du 2. 11. 2005]
-Au moins un membre de chaque local secondaire doit être présent lors du dépouillement.
-Art. 36 [Teneur du 2. 11. 2005]
-Instructions de la Chancellerie d’Etat [Teneur du 2. 11. 2005]
-La détermination des résultats des élections au Grand Conseil et du Conseil du Jura bernois fait l’objet
-d’instructions spéciales édictées par la Chancellerie d’Etat.
-Art. 37 [Teneur du 2. 11. 2005]
-Ordre dans lequel se déroule le dépouillement
-L’ordre suivant doit être respecté lors du dépouillement: élection ou votation fédérale, cantonale,
-communale. L’élection du Conseil du Jura bernois est dépouillée après celle du Grand Conseil et du
-Conseil-exécutif.
+Autres tâches
+1
+La préfecture transmet sans délai aux communes les instructions et les formules de la Chancellerie d’Etat.
+2
+
+Si les communes n’emballent et n’expédient pas elles-mêmes le matériel de
+vote, ou ne confient pas ces tâches à des tiers, la préfecture a la responsabilité
+de l’emballage et de l’expédition du matériel de vote aux électeurs et électrices
+dans les délais.
+3
+
+Elle communique dès que possible à la Chancellerie d’Etat le résultat des votations et des élections obtenu dans son arrondissement administratif.
+
+11
+
+141.112
+
+4
+
+Elle présente un rapport à la Chancellerie d’Etat concernant toute irrégularité
+ou tout retard dans la préparation d’un scrutin et dans le dépouillement des résultats.
+
+3.1.3 Conseil communal
+Art. 36
+1
+Dans chaque commune municipale ou commune mixte, le conseil communal
+nomme les membres du bureau électoral.
+2
+
+Par ailleurs, il veille
+
+a
+
+à la distribution en temps utile du matériel de vote aux électeurs et électrices,
+b
+à la mise à disposition de locaux de vote équipés,
+c
+au dédommagement éventuel des membres des bureaux électoraux,
+d
+à un dépouillement des votations et des élections rapide et fiable.
+3
+Lorsqu’une petite commune est attribuée à une autre circonscription électorale (art. 38, al. 2 LDP), ses tâches incombent encore à son conseil communal.
+
+3.1.4 Bureaux électoraux
+Art. 37
+Désignation des bureaux électoraux
+1
+Le règlement communal détermine si le bureau électoral ou certains de ses
+membres forment une commission permanente nommée pour une période de
+fonction déterminée, ou si le bureau électoral doit être renouvelé intégralement
+ou partiellement lors de chaque votation ou élection.
+2
+
+Dans les communes comptant moins de 1000 électeurs et électrices, le bureau électoral compte au moins trois membres permanents ou non permanents.
+3
+
+Lors de la désignation des membres permanents du bureau électoral, il sera
+tenu compte de manière appropriée de la constellation politique de la commune. Les personnes choisies seront personnellement informées par écrit de
+leur nomination.
+4
+
+Chaque bureau électoral est doté d’un président ou d’une présidente ainsi
+que d’un ou d’une secrétaire.
+5
+
+Les communes élargissent leur bureau électoral lors des scrutins portant sur
+plusieurs objets ou lors d’élections si cela est nécessaire pour assurer le dépouillement et la communication rapides des résultats.
+
+141.112
+
+12
+
+6
+
+La composition du bureau électoral est publiée à chaque changement. La publication sur Internet suffit.
 Art. 38
-Mise au point des bulletins électoraux
-Les radiations effectuées par le bureau doivent être rendues reconnaissables comme telles (encre rouge).
-Aucun complément au texte des bulletins (correction de noms, etc.) ne peut être apporté par le bureau
-électoral.
+Circonscriptions comptant plusieurs communes
+1
+Si plusieurs communes sont regroupées en une circonscription électorale, le
+bureau électoral sera élu par le conseil communal de la commune qui est le
+siège de la circonscription.
+2
+
+Toutes les communes seront représentées dans ce bureau électoral par au
+moins un membre.
 Art. 39
-Le bureau général ou un groupe spécialement désigné apprécie la validité d'un bulletin et tout autre cas
-douteux (noms difficilement lisibles, etc.).
+Dispense des membres non permanents
+1
+S’il y a un motif d’exemption au sens de l’article 37, alinéa 3 LDP, l’autorité
+communale compétente peut dispenser le membre désigné de l’obligation d’assumer la charge au sein du bureau électoral.
+2
+
+La demande de dispense doit être adressée par écrit au conseil communal
+dans les dix jours à compter de la réception de l’avis de nomination ou du moment où le motif de dispense est apparu.
+3
+
+La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)1).
 Art. 40
-Inscription des résultats dans le procès-verbal et transmission
-1 Immédiatement après les opérations de dépouillement le bureau électoral inscrit les résultats dans un
+Instruction des bureaux électoraux
+1
+La commune assure l’instruction du bureau électoral avant le scrutin.
+2
 
-procès-verbal; il les communique par téléphone à la préfecture.
-2 Il envoie le procès-verbal à la Chancellerie d’Etat. Pour l’élection du Grand Conseil, celle du Conseil
+L’instruction inclut en particulier, outre l’explication des tâches ordinaires (art.
+9 à 19), des indications concernant la garantie du secret du vote et l’interdiction
+de communiquer avant l’heure les résultats du scrutin.
+Art. 41
 
-national et celle du Conseil du Jura bernois, les procès-verbaux doivent être envoyés à la préfecture
-compétente. [Teneur du 2. 11. 2005]
-3 Il remet un double du procès-verbal au secrétaire communal qui le contrôle le lundi et le conserve. Toute
+Tâches des bureaux électoraux
+1. Principe
+1
+Le bureau électoral maintient l’ordre et la tranquillité dans et devant le local
+de vote, et empêche tout acte illicite.
+Art. 42
+2. Principe du double contrôle
+1
+Les opérations qui peuvent avoir une influence sur le résultat du scrutin sont
+surveillées ou contrôlées par au moins un deuxième membre du bureau électoral.
 
-irrégularité est à signaler immédiatement à la Chancellerie d'Etat.
-4 Le procès-verbal doit contenir, avec distinction entre les votations et élections fédérales ou cantonales:
+1)
 
-a
+RSB 155.21
 
-le nombre d'électeurs conformément au registre des électeurs;
+13
 
-b
+141.112
 
-le nombre de cartes rentrées;
-
-c
-
-le nombre total de bulletins rentrés;
-
-d
-
-le nombre de bulletins blancs;
-
-e
-
-le nombre de bulletins nuls;
-
-f
-
-le nombre de bulletins entrant en ligne de compte (valables);
-
-g
-
-pour les votations, le nombre d'électeurs ayant accepté le projet et le nombre de ceux qui l'ont
-rejeté;
-
-h
-
-pour les élections, les indications fixées conformément à l'article 16 du décret.
-
-5 Le procès-verbal est signé au nom du bureau par le président et le secrétaire.
-6 Les membres du bureau qui ne sont pas d'accord avec le contenu du procès-verbal ou qui ont constaté
-
-des irrégularités peuvent faire état de leurs remarques au bas du procès-verbal.
-Art. 41 [Teneur du 17. 4. 1991]
-Envoi des cartes de légitimation et des enveloppes-réponses [Teneur du 17. 4. 1991]
-Les cartes de légitimation et les enveloppes-réponses sont scellées puis envoyées au secrétariat
-communal qui les garde sous scellés jusqu'à ce que le résultat de la votation ou de l'élection ait été validé.
-Art. 42 [Teneur du 12. 10. 1994]
-Transmission des bulletins
-1 Les bulletins blancs et ceux qui ont été déclarés nuls et timbrés comme tels sont séparés et emballés
-
-avec les bulletins valables.
-2 Les bulletins non timbrés ne sont pas pris en considération et sont détruits.
-3 Les bulletins sont triés par objet et emballés, scellés et, sauf dans le cas de l'élection du Conseil
-
-national, conservés en lieu sûr dans les locaux de l'administration communale. Après que les éventuels
-recours ont été liquidés par une décision entrée en force, les bulletins peuvent être détruits. [Teneur du 18.
-10. 2000]
-4 Les bulletins de l'élection du Conseil national sont transmis par la commune à la préfecture compétente,
-
-à l'adresse de la Chancellerie d'Etat. [Teneur du 18. 10. 2000]
 Art. 43
-Dépouillement anticipé
-1 Pour les élections et les votations, les communes de plus de 1000 électeurs peuvent ouvrir les urnes le
+3. Ouverture et fermeture des locaux de vote
+1
+Le local de vote est ouvert et fermé à l’heure fixée.
+2
 
-jour du scrutin à 8 heures, en vue du dépouillement des résultats. [Teneur du 14. 9. 2005]
-2 Les communes comptant plus de 5000 électeurs et électrices peuvent ouvrir les urnes la veille du jour
-
-du scrutin de 8 heures à 18 heures en vue du dépouillement anticipé des résultats. [Teneur du 14. 10. 2009]
-3 Le jour du scrutin, des urnes vides et scellées doivent être installées. [Anciens alinéas 2 et 3]
-4 Le dépouillement anticipé doit se dérouler dans une salle séparée du local de vote. [Anciens alinéas 2 et
-
-3]
-5 Les résultats du dépouillement anticipé au sens des alinéas 1 et 2 sont gardés secrets. [Teneur du 14.
-
-10. 2009]
-
-5. Tâches et compétences de la Chancellerie d'Etat
+Le vote est interdit après la fermeture du local. Seules les personnes arrivées
+avant la fermeture sont encore admises à voter après la fermeture du local de
+vote.
 Art. 44
-1 La Chancellerie d'Etat détermine les résultats provisoires sur la base des indications fournies par
+4. Examen de la carte de légitimation
+1
+Toute personne qui présente une carte de légitimation à son nom peut voter.
+S’il y a des doutes sur le droit d’une personne de voter, le bureau électoral de mande en outre une pièce d’identité telle que le passeport, la carte d’identité, le
+permis de conduire, l’abonnement demi-tarif ou un document similaire.
+2
 
-téléphone par le préfet, et les résultats définitifs sur la base des procès-verbaux des circonscriptions.
-2 La Chancellerie d'Etat renvoie les procès-verbaux inexacts au conseil communal en chargeant celui-ci
+Après avoir été examinée par le bureau électoral, la carte de légitimation est
+déposée dans l’urne prévue à cet effet.
+3
 
-de les rectifier ou de les compléter. Elle peut, quand elle le juge nécessaire, dépouiller une nouvelle fois
-les bulletins de vote ou les bulletins électoraux et rectifier elle-même les procès-verbaux inexacts. A cet
-effet, elle peut faire appel à des représentants de la commune. Les frais engendrés par cette vérification,
-si elle entraîne une rectification, peuvent être mis à la charge de la commune.
-3 Au vu de la mise au point des procès-verbaux et de leur récapitulation, la Chancellerie d'Etat présente
-
-au Conseil-exécutif un rapport sur les résultats de la votation ou de l'élection.
-6. Validation et publication des résultats
+L’exclusion du scrutin au sens de l’article 13, alinéa 3 LDP doit être consignée
+dans le procès-verbal.
 Art. 45
-Validation
+5. Information et surveillance du vote
+1
+Le bureau électoral informe au besoin les électeurs et électrices sur la
+marche à suivre lors du vote.
+2
 
-1 Le Conseil-exécutif constate officiellement (valide) les résultats des votations et élections cantonales. La
-
-validation des résultats de l’élection du Conseil du Jura bernois incombe à la Chancellerie d’Etat. [Teneur
-du 29. 10. 2008]
-2 Le Conseil-exécutif communique:
-
-a
-
-à la Chancellerie fédérale les résultats mis au point des votations et élections fédérales
-conformément aux prescriptions du droit fédéral;
-
-b
-
-au Grand Conseil les résultats validés des votations cantonales, ainsi que ceux des élections au
-Grand Conseil, au Conseil des Etats, au Conseil-exécutif et au Conseil du Jura bernois. [Teneur
-du 2. 11. 2005]
-
-3 ... [Abrogé le 12. 10. 1994]
-
+Il ne s’exprime pas sur le contenu du bulletin. Le soutien prévu à l’article 2 est
+réservé.
 Art. 46
-Publication et avis d'élection
-1 La Chancellerie d'Etat publie les résultats validés des votations populaires et des élections dans la
+6. Utilisation des urnes de la veille
+1
+Dans les locaux de vote dans lesquels il était possible de voter déjà la veille,
+les mêmes urnes peuvent être utilisées le jour du scrutin.
+2
 
-Feuille officielle. [Teneur du 6. 10. 1985]
-2 ... [Abrogé le 2. 11. 2005]
-3 Lors d'élections, chaque élu reçoit en outre un avis personnel. [Ancien alinéa 2]
+Entre-temps, les urnes seront scellées ou plombées, et gardées en lieu sûr.
+Elles ne seront réinstallées qu’immédiatement avant le début du scrutin.
+3
 
-7. Demande de vote populaire (référendum et initiative) [Titre selon teneur du 3. 9. 1997]
-Art. 46a [Introduit le 3. 9. 1997]
-Signature des électeurs incapables d'écrire
-L'électeur qui signe une demande de référendum au nom d'un électeur incapable d'écrire inscrira toutes
-les indications requises portant sur la personne au nom de laquelle il signe. A la rubrique «signature
-manuscrite», il écrira son propre nom et la mention «par ordre/p. o.» en majuscules et signera de sa main.
+Le bureau électoral ne peut pas prendre connaissance du contenu des urnes.
+
+3.2 Matériel de vote et documents de propagande électorale
 Art. 47
-Attestation de la qualité d'électeur
-1 L'attestation est accordée lorsque le signataire est inscrit au registre des électeurs le jour où la liste des
-
-signatures a été présentée pour attestation.
-2 Lorsque le service officiel refuse l'attestation, il en indique le motif en recourant à l'une des formules
-
-suivantes: [Teneur du 3. 9. 1997]
+Carte de légitimation
+1
+La carte de légitimation présente au moins les indications suivantes:
 a
-
-illisible;
-
 b
 
-non identifiable;
+nom, prénom(s), sexe, année de naissance, adresse de l’électeur ou de
+l’électrice;
+renseignements sur les votations et les élections auxquelles l’électeur ou
+l’électrice a le droit de participer;
+
+141.112
+
+14
 
 c
 
-signature donnée plusieurs fois;
+date de la votation ou de l’élection.
+Les cartes de légitimation des Suisses et Suissesses de l’étranger ne présentent pas d’indication sur l’année de naissance.
+2
 
-d
+3
 
-signatures de la même main;
+Les électeurs et électrices qui sont inscrits au registre et qui n’ont pas reçu
+leur carte de légitimation ou qui l’ont perdue peuvent en demander un double
+au service responsable de la tenue du registre électoral. La demande doit être
+déposée au plus tard le dernier jour ouvrable avant le jour du scrutin, avant la
+fermeture du bureau communal.
+4
 
-e
+Le double de la carte de légitimation ne peut être délivré à l’électeur ou l’électrice que sur présentation du passeport ou de la carte d’identité, et contre récépissé. Elle doit porter la mention «Double».
+5
 
-signature non manuscrite;
-
-f
-
-n'est pas inscrit au registre;
-
-g
-
-absence de signature manuscrite. [Introduite le 3. 9. 1997]
-
-3 Le service officiel indique sur chaque liste ou dans l'attestation collective le nombre des signatures
-
-valables et celui des signatures non valables.
+Les dispositions de l’alinéa 3 s’appliquent par analogie au remplacement de
+l’enveloppe-réponse.
 Art. 48
-Attestation collective
-1 L'attestation collective doit porter sur les indications suivantes:
 
-a
+Matériel de vote
+1. Production
+1
+Les documents énumérés à l’article 45, lettres a à e LDP sont fournis par le
+canton, l’enveloppe-réponse ou l’enveloppe de vote au sens de l’article 45,
+lettre f LDP, par la commune.
+2
 
-le titre du référendum ou de l'initiative;
-
-b
-
-le nombre de signatures valables;
-
-c
-
-le lieu et la date;
-
-d
-
-la qualité officielle de la personne qui atteste (apposition d'un timbre ou adjonction);
-
-e
-
-la signature manuscrite de la personne qui atteste.
-
-2 L'attestation collective doit être agrafée aux listes de signatures.
+Les communes peuvent éditer les cartes de légitimation à leurs frais.
 
 Art. 49
-Dépôt
-... [Abrogé le 12. 10. 1994]
-8. Envoi des documents de propagande électorale [Titre selon teneur du 17. 4. 1991]
-8.1 Préparatifs [Introduit le 17. 4. 1991]
-Art. 50 [Teneur du 16. 12. 1992]
-Nature des documents de propagande électorale
-Les tracts ou les prospectus des participants sont admis au titre des documents de propagande
-électorale.
-Art. 51 [Teneur du 3. 9. 1997]
-Publication des conditions
-1. Elections du Conseil national, du Conseil des Etats, du Grand Conseil, du Conseil-exécutif et du Conseil
-du Jura bernois [Teneur du 2. 11. 2005]
-Cinq semaines au moins avant l'expiration du délai d'annonce au sens de l'article 77c, 1er alinéa, lettres a
-et b LDP [RSB 141.1], les préfectures publient les conditions de participation à l'envoi des documents de
-propagande électorale dans les feuilles officielles d'avis.
-Art. 51a [Teneur du 3. 9. 1997]
-2. Election des autorités d’arrondissement [Teneur du 14. 10. 2009]
-Dès qu'il est établi que l'élection va avoir lieu par scrutin public, la préfecture compétente publie les
-conditions dans les feuilles officielles d'avis.
-Art. 51b [Introduit le 3. 9. 1997]
-Coordination
-1 Les préfectures coordonnent dans leur arrondissement administratif l’envoi des documents de
 
-propagande électorale. En particulier, elles désignent un ou plusieurs centres d’envoi. [Teneur du 14. 10.
-2009]
-2 Elles reçoivent les annonces des participants.
-3 Elles communiquent toutes les indications utiles aux participants.
+2. Impression des bulletins pour l’élection du Grand Conseil et du
+Conseil du Jura bernois
+1
+La préfecture compétente pour le cercle électoral fait imprimer les bulletins
+électoraux pour toutes les listes, selon les instructions de la Chancellerie
+d’Etat. Les mandataires des listes peuvent faire imprimer à leurs frais des
+exemplaires supplémentaires des bulletins de vote imprimés.
+2
 
-8.2 Déroulement [Titre selon teneur du 3. 9. 1997]
-Art. 52 [Teneur du 14. 10. 2009]
-Envois centralisés [Teneur du 3. 9. 1997]
-1 Dans les arrondissements administratifs, les envois sont centralisés pour les élections fédérales et
+Les mandataires des listes doivent disposer d’au moins un jour pour vérifier
+l’épreuve d’imprimerie et apporter des remarques à l’intention de la préfecture
+compétente pour le cercle électoral.
+3
 
-cantonales. L'alinéa 2 est réservé.
-2 Les communes comptant plus de 5000 électeurs et électrices peuvent être dispensées de l'envoi
+En outre, la préfecture compétente pour le cercle électoral fait imprimer des
+bulletins électoraux sans impression ainsi qu’une brève notice explicative.
+Art. 50
+Forme des bulletins adaptés à la saisie automatisée
+1
+Lors des votations, les bulletins adaptés à la saisie électronique sont pourvus
+d’une case libellée oui et d’une case libellée non à cocher pour chacune des
+questions de la votation.
 
-centralisé.
-Art. 52a [Introduit le 17. 5. 1995]
-Suisses et Suissesses de l'étranger
-1 Les communes peuvent limiter aux personnes qui en ont fait la demande par écrit l'envoi des documents
+15
 
-de propagande électorale aux électeurs et électrices domiciliés à l'étranger.
-2 Les communes qui souhaitent limiter l'envoi font parvenir en temps utile aux Suisses et Suissesses de
+141.112
 
-l'étranger un bulletin de commande à cet effet.
-8.3 Financement [Titre selon teneur du 3. 9. 1997]
-Art. 53 [Teneur du 14. 10. 2009]
+2
 
-Fixation des subventions cantonales
-1 Le canton rembourse aux communes les frais de port supplémentaires résultant du surplus de poids
+Les bulletins adaptés à la saisie électronique présentent une case à cocher à
+côté de chaque nom et à chaque ligne vide et, pour les élections selon le mode
+proportionnel, à côté de la dénomination de la liste.
+Art. 51
 
-généré par les documents de propagande électorale.
-2 La Chancellerie d’Etat fixe le montant de l’indemnité par électeur et électrice. Les décomptes sont faits
+Envoi groupé de matériel de propagande électorale
+1. Marche à suivre
+1
+L’envoi groupé est réalisé dans les mêmes conditions pour tous les participants. Le préfet compétent ou la préfète compétente définit les conditions de
+participation à l’envoi du matériel de propagande électorale et les publie dans
+les feuilles officielles cantonales au plus tard cinq semaines avant le délai de
+dépôt des candidatures.
+2
 
-après les élections; le nombre d’électeurs et d’électrices au moment du scrutin et le poids du matériel
-électoral sont déterminants.
+Les partis ou les groupes qui ont déposé une liste de candidatures sont répu tés annoncés pour l’envoi groupé. S’ils souhaitent renoncer à la participation
+dans un ou plusieurs cercles électoraux, ils doivent en informer la préfecture
+compétente dans le délai imparti.
+3
+
+Le préfet compétent ou la préfète compétente exclut les participants de l’envoi groupé
+a
+b
+c
+
+s’ils ont livré tardivement les documents de propagande électorale ou ne
+les ont pas livrés au bon endroit;
+si les documents de propagande électorale ne répondent pas aux exigences fixées par les autorités ou
+si les documents de propagande électorale comportent une publicité commerciale ou des listes destinées à la collecte de signatures.
+
+Art. 52
+2. Financement
+1
+La Chancellerie d’Etat fixe le montant de l’indemnité par électeur et électrice
+au sens de l’article 49 LDP. Le nombre d’électeurs et d’électrices au moment
+du scrutin et le poids du matériel électoral sont déterminants.
+2
+
+Les décomptes sont faits après les élections.
+
+Art. 53
+Suisses et Suissesses de l’étranger
+1
+Les communes peuvent limiter l’envoi de matériel de propagande aux électeurs et électrices domiciliés à l’étranger aux personnes qui en font expressément la demande par écrit.
+2
+
+Les communes qui souhaitent limiter l’envoi font parvenir en temps utile une
+carte de commande aux électeurs et électrices suisses de l’étranger.
+
+141.112
+
+16
+
+3.3 Locaux de vote et urnes
 Art. 54
-... [Abrogé le 14. 10. 2009]
+Généralités
+1
+Aucune propagande ne doit être faite à l’intérieur des locaux de vote. Il est en
+particulier interdit de distribuer, afficher ou déposer des appels ou des
+consignes de vote ou d’élection.
 Art. 55
-... [Abrogé le 14. 10. 2009]
-9. Dispositions finales [Titre selon teneur du 17. 4. 1991, ancien titre 8]
-Art. 56 [Teneur du 17. 4. 1991, ancien article 50]
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 1981.
-Art. 57 [Teneur du 17. 4. 1991, ancien article 51]
-Textes abrogés
-Les textes suivants sont abrogés:
-1. l'ordonnance du 30 décembre 1921 concernant les fonctions que les conseils municipaux et les
-bureaux de vote ont à remplir dans les votations et élections populaires;
-2. l'ordonnance du 23 septembre 1966 concernant l'exercice du droit de vote par correspondance;
-3. la circulaire du 28 février 1979 du Conseil-exécutif concernant l'exercice du droit de vote par
-correspondance.
-Berne, 10 décembre 1980
-Au nom du Conseil-exécutif,
-le président: Favre
-le chancelier: Josi
-Approuvée par le Conseil fédéral le 2 février 1981
-Appendice
-10.12.1980 O
-BL 1980/312; en vigueur dès le 1. 1. 1981
-Modifications
-16.10.1985 O
-BL 1985/386; en vigueur dès le 1. 1. 1986
-17.4.1991 O
-BL 1991/103; en vigueur dès le 1. 7. 1991
-16.12.1992 O
-BL 1992/551; en vigueur dès le 1. 1. 1993
-12.10.1994 O
-ROB 94–101; en vigueur dès le 1. 1. 1995
-24.8.1994 O
-ROB 94–84 (art. 12); O sur l'élection des officiers et officières de l'état civil; en vigueur dès le 1. 11. 1994
-17.5.1995 O
-ROB 95–36; en vigueur dès le 1. 8. 1995
-3.9.1997 O
-ROB 97–73; en vigueur dès le 1. 1. 1998
+Secret du vote
+1
+La commune fait aménager dans le local de vote les équipements nécessaires à la sauvegarde du secret du vote.
+Art. 56
+Emplacement
+1
+La commune met à disposition le local de vote. Il ne doit pas être aménagé
+dans un établissement d’hôtellerie ou de restauration.
+Art. 57
+Aménagement
+1
+La commune s’occupe de l’aménagement du local de vote. Les équipements
+indispensables sont deux urnes, l’une devant recevoir les cartes de légitimation, l’autre les bulletins.
+2
 
-18.10.2000 O
-ROB 00–88; en vigueur dès le 1. 1. 2001
-15.9.2004 O
-ROB 04–69; en vigueur dès le 1. 1. 2005
-14.9.2005 O
-ROB 05–108; en vigueur dès le 1. 1. 2006
-2.11.2005 O
-ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
-bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
-29.10.2008 O
-ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
-administratives; en vigueur dès le 1. 1. 2009
-14.10.2009 O
-ROB 09–115; en vigueur dès le 1. 1. 2010
-La Chancellerie fédérale a approuvé cette modification d'ordonnance le 1er décembre 2009. (ROB 10–14)
-Communication
-En raison d'une erreur dans le document fourni à l'imprimerie par la Chancellerie d'Etat, l'article 52 fait
-défaut dans la modification du 14 octobre 2009 de l'ordonnance sur les droits politiques publiée dans le
-ROB 09–115. (ROB 10–116)
-3.7.2013 O
-ROB 13–59; en vigueur dès le 1. 8. 2013
-La Chancellerie fédérale a approuvé cette modification d'ordonnance le 23 juillet 2013 [ROB 13–63]
+La commune veille à ce que les bulletins ainsi que les exemplaires nécessaires des prescriptions en matière de votations et d’élections et des formules
+pour procès-verbaux soient à la disposition du bureau électoral dans les locaux.
+Art. 58
+Urnes
+1
+Si plusieurs scrutins se déroulent en même temps, une urne peut être prévue
+pour chaque votation ou élection. Les urnes doivent être pourvues d’indications
+claires concernant chaque votation ou élection.
+Art. 59
+Heures d’ouverture
+1
+Si plusieurs locaux de vote sont ouverts, le conseil communal peut ordonner
+que les locaux secondaires ferment plus tôt que les locaux principaux.
+Art. 60
+Vote anticipé aux urnes
+1
+Pour le vote anticipé, le service des urnes est assuré par deux membres du
+bureau électoral.
+
+17
+
+141.112
+
+3.4 Moyens techniques
+Art. 61
+1
+Des balances de précision et des machines à compter peuvent être utilisées
+pour le comptage automatique.
+2
+
+Immédiatement avant le dépouillement, une valeur de référence doit être définie au moyen d’un nombre déterminé de bulletins de vote (100 ou un multiple
+de 100 de chaque sorte).
+3
+
+Cette valeur de référence est contrôlée périodiquement de même qu’à la fin
+du dépouillement.
+
+4 Elections
+4.1 Elections selon le mode proportionnel
+Art. 62
+Mise au point des listes de candidatures (art. 71 LDP)
+1
+Le ou la mandataire de la liste peut en particulier modifier des dénominations
+ou la dénomination de la liste elle-même qui peuvent prêter à confusion (art. 72
+LDP).
+Art. 63
+
+Numéro d’ordre lors de l’élection du Grand Conseil et du Conseil
+du Jura bernois
+1
+Lors de l’élection du Grand Conseil et du Conseil du Jura bernois, l’ordre des
+numéros d’ordre portés sur les listes électorales résulte de l’ordre d’arrivée des
+listes de candidatures à la préfecture compétente pour le cercle électoral (art.
+79 LDP).
+2
+
+Les listes du même groupement politique sont numérotées dans l’ordre.
+
+3
+
+Les listes de candidatures déposées à l’avance sont numérotées comme si
+elles avaient été déposées le premier jour.
+4
+
+Les listes déposées le même jour sont numérotées selon un tirage au sort. Le
+préfet compétent ou la préfète compétente pour le cercle électoral procède au
+tirage au sort. Les mandataires des listes peuvent y assister.
+5
+
+Les listes des groupements politiques qui participent aussi bien à l’élection du
+Grand Conseil qu’à celle du Conseil du Jura bernois portent le même numéro
+d’ordre si elles portent la même dénomination pour les deux élections. Le numéro d’ordre attribué à la liste pour l’élection du Grand Conseil est déterminant.
+
+141.112
+
+18
+
+6
+
+Les listes électorales participant uniquement à l’élection du Conseil du Jura
+bernois sont numérotées conformément aux alinéas 1 à 4. La numérotation de
+ces listes commence par le numéro qui suit le numéro d’ordre de la dernière
+liste de l’élection au Grand Conseil.
+
+4.2 Elections selon le mode majoritaire
+Art. 64
+1
+La liste des noms des candidats et des candidates au sens de l’article 104
+LDP présente pour chaque personne les indications suivantes:
+a
+b
+c
+d
+e
+
+les nom et prénom,
+l’année de naissance,
+le domicile,
+le cas échéant la mention «sortant» ou «sortante»,
+le parti ou le groupement ayant proposé la candidature de la personne en
+question.
+
+4.3 Dispositions communes
+Art. 65
+Dénomination de la profession
+1
+La dénomination de la profession sur le bulletin au sens de l’article 59 LDP se
+fonde sur les indications figurant sur la liste de candidatures (art. 66, al. 4
+LDP).
+2
+
+La Chancellerie d’Etat fixe la dénomination des professions sur les bulletins.
+
+Art. 66
+Délais
+1
+Les délais fixés aux articles 68, 69, 74, alinéa 1, 75, 79, alinéa 2, 98, 101, alinéa 1, 110, alinéa 1, 111, alinéa 1, 117 et 121 LDP ne sont considérés comme
+observés que si les actes écrits parviennent en originaux le dernier jour du délai, jusqu’à 12 heures, à l’autorité concernée. Pour tout autre délai, la LPJA
+s’applique.
+
+5 Demande de vote populaire (référendum), projet populaire
+(contre-projet citoyen) et initiative
+Art. 67
+Forme des listes de signatures
+1
+L’utilisation de cartes pour la récolte de signatures en faveur d’initiatives et de
+demandes de vote populaire est autorisée.
+
+19
+
+141.112
+
+Art. 68
+Demande de vote populaire, attestation de la qualité d’électeur
+1
+Le service responsable de la tenue du registre électoral contrôle la conformité
+aux dispositions légales (art. 128 et 129 LDP).
+2
+
+Il atteste la qualité d’électeur et d’électrice des signataires non rayés; il date
+et signe l’attestation; il ajoute son timbre ou certifie sa qualité officielle.
+3
+
+L’attestation peut être établie collectivement pour plusieurs listes ou cartes.
+
+Art. 69
+Attestation collective
+1
+L’attestation collective du service responsable de la tenue du registre électoral doit porter sur les indications suivantes:
+a
+
+le titre de la demande de vote populaire, du projet populaire (contre-projet
+citoyen) ou de l’initiative,
+b
+le nombre de signatures valables,
+c
+le lieu et la date,
+d
+la qualité officielle de la personne qui atteste (apposition d’un timbre ou
+adjonction),
+e
+la signature manuscrite de la personne qui atteste.
+2
+L’attestation collective doit être agrafée aux listes de signatures.
+Art. 70
+Publication des objets soumis à la votation facultative
+1
+La publication des lois et des autres décisions soumises à la votation facultative est régie par l’article 124 LDP.
+2
+
+a
+b
+
+Cette publication mentionne
+que les électeurs et électrices peuvent obtenir le texte auprès de la Chancellerie d’Etat, ou encore en demander l’envoi gratuit;
+que le vote populaire peut être demandé et quels sont les prescriptions et
+délais applicables.
+
+6 Dispositions finales
+Art. 71
+Dispositions transitoires
+1
+Les communes disposent d’un délai jusqu’au 31 janvier 2015 pour l’introduction de l’enveloppe-réponse au sens de l’article 3, alinéa 1.
+
+141.112
+
+20
+
+Art. 72
+Modification de textes législatifs
+1
+Les actes législatifs suivants sont modifiés:
+1.
+2.
+
+Ordonnance du 10 décembre 1980 concernant le registre des électeurs
+(ORE)1)
+Ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et
+électrices suisses de l’étranger (OVEESE)2)
+
+Art. 73
+Abrogation d’un acte législatif
+1
+L’ordonnance du 10 décembre 1980 sur les droits politiques (ODP) (RSB
+141.112) est abrogée.
+Art. 74
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur comme suit:
+a
+b
+
+L’article 63 entre en vigueur le 1er novembre 2013.
+Les autres articles entrent en vigueur le 1er janvier 2014.
+
+Berne, le 4 septembre 2013
+
+Au nom du Conseil-exécutif,
+le président: Neuhaus
+le chancelier: Auer
+
+Approuvée, à l'exception des articles 3, alinéa 2, lettres d et 5, par la Chancellerie fédérale le 27 septembre 2013 (ROB 13–108)
+
+1)
+2)
+
+RSB 141.113
+RSB 141.114
+
+21
+
+141.112
+
+Tableau des modifications par date de décision
+Décision
+04.09.2013
+11.12.2013
+11.12.2013
+
+Entrée en vigueur
+01.11.2013
+01.01.2014
+01.01.2014
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 3 al. 2, d
+Art. 5
+
+première version
+modifié
+abrogé
+
+13-71
+14-14
+14-14
+
+141.112
+
+22
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 3 al. 2, d
+Art. 5
+
+04.09.2013
+11.12.2013
+11.12.2013
+
+Entrée en vigueur
+01.11.2013
+01.01.2014
+01.01.2014
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+abrogé
+
+13-71
+14-14
+14-14
