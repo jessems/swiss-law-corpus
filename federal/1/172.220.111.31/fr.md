@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.31
 
 (O-OPers)
-du 6 décembre 2001 (Etat le 1er juillet 2013)
+du 6 décembre 2001 (Etat le 1er janvier 2014)
 
 Le Département fédéral des finances,
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel
@@ -31,17 +31,18 @@ Dispositions générales
 Champ d’application
 (art. 1 et 2 OPers)
 
-1 La présente ordonnance s’applique aux unités de l’administration fédérale centrale
-
-et aux unités de l’administration fédérale décentralisées conformément à l’art. 1
-OPers.
+1 Cette ordonnance est applicable au personnel au sens de l’art. 1 OPers.2
 2 Dans la présente ordonnance, la compétence de l’employeur de prendre des déci-
 
 sions est réglée par l’art. 2 OPers.
-3 …2
+3 …3
 4 Dans la présente ordonnance, le terme de «département» désigne les départements
 
 et la Chancellerie fédérale.
+5 Le Ministère public de la Confédération et l’autorité de surveillance du Ministère
+
+public de la Confédération assument comme employeurs pour leur personnel par
+analogie les compétences que la présente ordonnance attribue aux départements.4
 
 Chapitre 2
 Art. 2
@@ -56,6 +57,25 @@ a.
 
 sa situation professionnelle et la manière dont il est dirigé;
 
+RO 2001 3198
+1
+RS 172.220.111.3
+2
+Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4401).
+3
+Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013
+(RO 2013 1605).
+4
+Introduit par le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4401).
+
+1
+
+172.220.111.31
+
+Conseil fédéral et administration fédérale
+
 b.
 
 son développement personnel;
@@ -64,19 +84,7 @@ c.
 
 l’accord sur les objectifs en matière de prestations et de comportement.
 
-RO 2001 3198
-1
-RS 172.220.111.3
-2
-Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013
-(RO 2013 1605).
-
-1
-
-172.220.111.31
 2 L’évaluation
-
-Personnel fédéral
 
 personnelle concerne les objectifs touchant aux prestations et au
 
@@ -118,7 +126,7 @@ l’évaluation personnelle. Il peut consulter l’ensemble du dossier d’éval
 
 établissent une statistique des résultats. Celle-ci indique comment le personnel se
 répartit sur les quatre échelons d’évaluation prévus à l’art. 17, al. 1, OPers. Les
-résultats sont ventilés en fonction de la langue, de l’âge et du sexe des employés.3
+résultats sont ventilés en fonction de la langue, de l’âge et du sexe des employés.5
 Art. 6
 
 Elimination des divergences d’appréciation
@@ -133,12 +141,7 @@ l’évaluation dans les quatorze jours.
 2 Au cas où aucun accord ne se dégage, l’office fédéral prévoit une autre instance en
 son sein à laquelle une nouvelle réévaluation sous la forme d’un entretien peut être
 demandée par écrit. Les mêmes délais sont applicables.
-3 Tout
-
-collaborateur peut associer une personne de son choix au processus
-d’élimination des divergences et lui permettre de consulter son dossier.
-
-3
+5
 
 2
 
@@ -149,15 +152,19 @@ Personnel de la Confédération. O du DFF
 
 172.220.111.31
 
-Art. 74
+3 Tout
+
+collaborateur peut associer une personne de son choix au processus
+d’élimination des divergences et lui permettre de consulter son dossier.
+Art. 76
 
 Chapitre 3
 
-Retraite anticipée5
+Retraite anticipée7
 
-Art. 86
+Art. 88
 
-…7
+…9
 
 Les rapports de travail prennent fin:
 a.
@@ -203,15 +210,11 @@ Evolution du salaire
 
 partir du 1er janvier suivant.
 
-2 Lorsque les rapports de travail ont débuté dans l’année, une augmentation de
-
-salaire pour l’année suivante est en règle générale calculée au prorata.
-
-4
-5
 6
-
 7
+8
+
+9
 
 Abrogé par le ch. I de l’O du DFF du 11 déc. 2009, avec effet au 1er janv. 2010
 (RO 2009 6575).
@@ -226,9 +229,13 @@ Abrogé par le ch. I de l’O du DFF du 11 déc. 2009, avec effet au 1er janv. 2
 3
 
 172.220.111.31
-Art. 10
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
+
+2 Lorsque les rapports de travail ont débuté dans l’année, une augmentation de
+
+salaire pour l’année suivante est en règle générale calculée au prorata.
+Art. 10
 
 Versement
 (art. 41 OPers)
@@ -260,7 +267,7 @@ le salaire qui sont énumérés aux let. a à d (art. 44 OPers).
 3 L’indemnité de résidence (art. 43 OPers), l’allocation familiale (art. 51 OPers), les
 
 allocations complétant l’allocation familiale (art. 51a OPers) et l’allocation pour
-assistance aux proches parents (art. 51b OPers) sont versées en douze parts.8
+assistance aux proches parents (art. 51b OPers) sont versées en douze parts.10
 4 La 13e part des prestations visées à l’al. 2 est versée comme suit:
 
 a.
@@ -296,16 +303,8 @@ l’indice 2001).
 3 Si l’indemnité de résidence du lieu de domicile de l’employé est supérieure à celle
 
 de son lieu de travail, c’est l’indemnité de résidence du lieu de domicile qui est versée.
-Art. 12
 
-Indemnité pour le travail effectué le dimanche et la nuit
-(art. 45 OPers)
-
-1 Une indemnité égale à 33 % du salaire horaire est versée pour les heures de travail
-
-effectuées sur ordre le dimanche et les jours fériés.
-
-8
+10
 
 4
 
@@ -314,16 +313,25 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis
 
 Personnel de la Confédération. O du DFF
 
+Art. 12
+
 172.220.111.31
 
+Indemnité pour le travail effectué le dimanche et la nuit
+(art. 45 OPers)
+
+1 Une indemnité égale à 33 % du salaire horaire est versée pour les heures de travail
+
+effectuées sur ordre le dimanche et les jours fériés.
 2 Sont considérés comme des jours fériés donnant droit à une indemnisation les jours
-fériés mentionnés à l’art. 66, al. 3, OPers.9
+
+fériés mentionnés à l’art. 66, al. 2, OPers.11
 3 Une indemnité de 6 fr. 59 est versée pour chaque heure de travail de nuit effectuée
 
-sur ordre entre 20 heures et 6 heures et, le samedi, à partir de 18 heures.10
+sur ordre entre 20 heures et 6 heures et, le samedi, à partir de 18 heures.12
 4 Pour les employés des entreprises industrielles, les indemnités visées aux al. 1 et 3
 
-sont en principe régies par la loi du 13 mars 1964 sur le travail11. La désignation des
+sont en principe régies par la loi du 13 mars 1964 sur le travail13. La désignation des
 entreprises industrielles et la fixation du montant de l’indemnité s’effectuent après
 entente avec l’OFPER.
 Art. 13
@@ -333,18 +341,18 @@ Service de permanence
 1 Pour les employés rangés dans la 20e classe de salaire et en deçà, le montant de
 
 l’indemnité pour le service de permanence s’élève à 6 fr. 59 par heure. Pour les
-employés de la 21e classe de salaire et au-delà, il est de 7 fr. 68 par heure.12
+employés de la 21e classe de salaire et au-delà, il est de 7 fr. 68 par heure.14
 2 L’autorité
 
 compétente peut allouer une compensation de 10 % sous la forme
-d’heures de congé et de 1 fr. 30 par heure à la place de l’indemnité prévue à l’al. 1.13
+d’heures de congé et de 1 fr. 30 par heure à la place de l’indemnité prévue à l’al. 1.15
 
 2bis Elle peut fixer une indemnité d’au plus 70 % moins élevée que celle prévue à
-l’al. 1 pour les employés dont la mobilité n’est pas réduite par le service de permanence.14
-3 Les art. 14 et 15 de l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail15
+l’al. 1 pour les employés dont la mobilité n’est pas réduite par le service de permanence.16
+3 Les art. 14 et 15 de l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail17
 
 sont applicables au service de permanence.
-Art. 1416
+Art. 1418
 
 Primes en nature
 (art. 49 OPers)
@@ -352,17 +360,17 @@ Primes en nature
 Des primes en nature à concurrence de 500 francs peuvent être accordées pour
 récompenser spontanément des prestations et des engagements particuliers.
 
-9
-10
 11
 12
 13
 14
 15
 16
+17
+18
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6575).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
 RS 822.11
@@ -379,9 +387,9 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depu
 5
 
 172.220.111.31
-Art. 1517
+Art. 1519
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Allocation pour engagements irréguliers
 (art. 45, al. 1, let. c, OPers)
@@ -392,7 +400,7 @@ le cadre de plans de service fixes où l’horaire de travail mobile n’est pas
 2 Les départements désignent les unités d’organisation qui versent une allocation
 
 pour engagements irréguliers et fixent les conditions applicables en la matière.
-Art. 1618
+Art. 1620
 Art. 17
 
 Allocation liée au marché de l’emploi
@@ -400,7 +408,7 @@ Allocation liée au marché de l’emploi
 
 L’allocation liée au marché de l’emploi est examinée une fois par an au moins. Elle
 n’est plus versée si les conditions de son octroi ne sont plus remplies.
-Art. 1819
+Art. 1821
 Art. 19
 
 Salaire horaire et suppléments sur le salaire horaire
@@ -409,41 +417,31 @@ Salaire horaire et suppléments sur le salaire horaire
 
 salaire annuel, de l’indemnité de résidence, des allocations complétant l’allocation
 familiale et de l’allocation pour assistance aux proches parents. Le 13e salaire est
-compris dans le salaire horaire.20
+compris dans le salaire horaire.22
 2 Les employés rémunérés sur la base d’un salaire horaire reçoivent à la place du
 
 salaire en cas de maladie un supplément de 2,5 % sur le salaire horaire.
 3 L’indemnité remplaçant les vacances s’élève à:
 
+19
+20
+21
+22
+23
+
+6
+
 a.
 
-8,33 % s’ils ont 4 semaines de vacances;
+10,64 % si l’employé a 5 semaines de vacances;
 
 b.
 
-10,64 % s’ils ont 5 semaines de vacances;
+13,04 % si l’employé a 6 semaines de vacances;
 
 c.
 
-13,04 % s’ils ont 6 semaines de vacances.
-
-Section 3
-
-Evaluation de la fonction
-
-Art. 20
-
-Bases d’évaluation des fonctions
-(art. 52 OPers)
-
-1 L’évaluation d’une fonction se base sur la description du poste (cahier des charges).
-
-17
-18
-19
-20
-
-6
+15,56 % si l’employé a 7 semaines de vacances.23
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
@@ -453,26 +451,36 @@ Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2
 (RO 2008 6413).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
 
 Personnel de la Confédération. O du DFF
 
+Section 3
+Art. 20
+
 172.220.111.31
 
+Evaluation de la fonction
+Bases d’évaluation des fonctions
+(art. 52 OPers)
+
+1 L’évaluation d’une fonction se base sur la description du poste (cahier des charges).
 2 L’évaluation se fait sur la base des exigences liées à la fonction, visées à l’art. 52,
 
 al. 3, OPers, et en comparaison avec d’autres postes.
 3 La Conférence des ressources humaines (CRH) coordonne l’affectation des fonc-
 
 tions comparables au niveau supradépartemental dans les classes de salaire 1 à 17.
-4 …21
+4 …24
 
-Art. 21 et 2222
+Art. 21 et 2225
 
 Section 4
 
 Prestations sociales
 
-Art. 2323
+Art. 2326
 Art. 24
 
 Imputation des prestations des assurances sociales sur le traitement
@@ -482,7 +490,7 @@ Imputation des prestations des assurances sociales sur le traitement
 
 maladie ou d’accident sont imputées sur les paiements faits à l’employé, en vertu de
 l’art. 56 OPers, jusquà cette date et au plus tard jusqu’à son départ de l’administration fédérale. Ne sont pas incluses dans le calcul les rentes du conjoint et des enfants
-de l’employé, qu’ils perçoivent en raison de leur propre invalidité.24
+de l’employé, qu’ils perçoivent en raison de leur propre invalidité.27
 2 La part des prestations des assurances sociales qui dépasse les paiements visés à
 
 l’art. 56 OPers reste entre les mains de l’employé, sous réserve des décomptes entre
@@ -490,22 +498,15 @@ les assureurs sociaux.
 3 Si l’employé séjourne dans un établissement de soins à la charge de l’assurance
 
 militaire ou de la SUVA, les droits prévus par l’art. 27 de l’ordonnance du
-20 décembre 1982 sur l’assurance-accident25 ou par l’art. 21 de l’ordonnance du
-10 novembre 1993 sur l’assurance militaire26 sont réduits.
-Art. 2527
+20 décembre 1982 sur l’assurance-accident28 ou par l’art. 21 de l’ordonnance du
+10 novembre 1993 sur l’assurance militaire29 sont réduits.
 
-Allocations sociales
-(art. 57, al. 1, 59, al. 5, et 60, al. 1, OPers)
-
-Sont considérées comme des allocations sociales l’allocation familiale, les allocations complétant l’allocation familiale, l’allocation pour assistance aux proches
-parents, l’indemnité de résidence et les allocations liées au séjour à l’étranger.
-21
-22
-23
 24
 25
 26
 27
+28
+29
 
 Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013
 (RO 2013 1605).
@@ -517,31 +518,44 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis
 1er juil. 2013 (RO 2013 1605).
 RS 832.202
 RS 833.11
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
 
 7
 
 172.220.111.31
-Art. 26
+Art. 2530
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
+
+Allocations sociales
+(art. 57, al. 1, 59, al. 5, et 60, al. 1, OPers)
+
+Sont considérées comme des allocations sociales l’allocation familiale, les allocations complétant l’allocation familiale, l’allocation pour assistance aux proches
+parents, l’indemnité de résidence et les allocations liées au séjour à l’étranger.
+Art. 26
 
 Prestations en cas d’accident professionnel
 (art. 63 OPers)
 
 1 Est réputé gain déterminant:
 
+30
+31
+32
+33
+34
+
+8
+
 a.
 
 pour l’employé devenu invalide à la suite d’un accident professionnel:
-1.28 le dernier salaire que l’employé a perçu avant l’accident (y compris
+1.31 le dernier salaire que l’employé a perçu avant l’accident (y compris
 l’indemnité de résidence, l’allocation familiale, les allocations complétant l’allocation familiale, l’allocation pour assistance aux proches
 parents et la compensation du renchérissement),
-2.29 les primes de fonction et de prestations touchées en vertu des art. 46 et
+2.32 les primes de fonction et de prestations touchées en vertu des art. 46 et
 49 OPers durant l’année qui a précédé l’accident, ainsi que les indemnités versées en vertu de l’art. 45, al. 1, let. a, et de l’art. 70, al. 2,
 OPers,
-3.30 les augmentations de salaire correspondant à l’échelon d’évaluation 3
+3.33 les augmentations de salaire correspondant à l’échelon d’évaluation 3
 que l’employé pouvait s’attendre à recevoir dans les trois années suivantes, mais au plus le montant maximum de la classe de salaire fixée
 dans le contrat de travail,
 4. l’allocation liée au marché de l’emploi visé à l’art. 50 OPers,
@@ -550,7 +564,7 @@ dans le contrat de travail,
 b.
 
 pour le conjoint ou le partenaire survivant :
-1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)31 et de la
+1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)34 et de la
 SUVA et ayant un ou plusieurs enfants: 100 % du gain déterminant en
 vertu de la let. a,
 2. ayant droit à une rente de survivant en vertu de la LAVS et de la SUVA
@@ -558,6 +572,20 @@ et n’ayant pas d’enfant: 85 % du gain déterminant en vertu de la let. a,
 3. n’ayant pas droit à une rente de survivant en vertu de la LAVS et de la
 SUVA et n’ayant pas d’enfant: 65 % du gain déterminant en vertu de la
 let. a;
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du
+système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
+Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du
+système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
+RS 831.10
+
+Personnel de la Confédération. O du DFF
+
+172.220.111.31
 
 c.
 
@@ -573,26 +601,6 @@ la let. a.
 2 En cas d’application d’un autre système salarial que celui de l’administration fédé-
 
 rale, le gain déterminant est fixé après entente avec l’OFPER.
-
-28
-29
-30
-31
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du
-système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
-Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du
-système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
-RS 831.10
-
-Personnel de la Confédération. O du DFF
-
-172.220.111.31
-
 3 Les prestations en cas d’accident professionnel ou en cas d’atteinte à la santé due à
 
 une maladie professionnelle assimilable à un accident professionnel ne sont versées
@@ -615,142 +623,139 @@ b. si l’employé s’est exposé intentionnellement à un risque exceptionnel 
 lancé dans une entreprise téméraire.
 2 En cas de négligence grave les principes fixés à l’art. 37 de la loi fédérale du
 
-20 mars 1981 sur l’assurance-accidents32 sont déterminants.
+20 mars 1981 sur l’assurance-accidents35 sont déterminants.
 
 Section 5
-Art. 28
 
 Temps de travail, vacances, congé
-Horaire de travail mobile
+
+Art. 2836
+
+Temps de travail
 (art. 64 OPers)
 
-1 En règle générale, l’horaire mobile s’étend du lundi au vendredi, de 6 heures à
+1 Les employés travaillent en règle générale du lundi au vendredi, entre 6 heures et
 
-20 heures. Si des raisons de service l’exigent, il peut être modifié, étendu au samedi
-ou des heures de travail fixes peuvent être arrêtées.
-2 Les
+20 heures. Si des raisons de service l’exigent, cet horaire peut être modifié, étendu
+au samedi ou des heures de travail fixes peuvent être arrêtées.
+2 Les heures de travail et de présence obligatoires peuvent être fixées dans la four-
 
-heures de travail et de présence obligatoires sont fixées à l’intérieur de
-l’horaire mobile. Les intérêts des employés sont pris en compte dans la mesure des
-possibilités de l’exploitation.
+chette horaire définie à l’al. 1. Les intérêts des employés sont pris en compte dans la
+mesure des possibilités de l’exploitation.
 
-3 A midi, le travail est interrompu pendant au moins 30 minutes.
-
-Art. 29
-
-Solde horaire
-(art. 64 OPers)
-
-1 Dans le cas de l’horaire de travail mobile, le solde à la fin du mois doit se situer
-
-dans une fourchette de +50 heures à –25 heures.33
-2 Le solde horaire positif dépassant à la fin du mois la limite supérieure de la four-
-
-chette est en principe perdu et n’est pas compensé.
-32
-33
+35
+36
 
 RS 832.20
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
 
 9
 
 172.220.111.31
-Art. 30
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
-Horaire à la carte
+3 Si la journée de travail dure plus de sept heures, le travail est interrompu pendant
+
+au moins 30 minutes. Cette pause compte comme temps de travail lorsque l’employé
+n’est pas autorisé à quitter sa place de travail.
+4 Les employés peuvent faire une pause de 15 minutes par demi-jour de travail. Les
+
+pauses comptent comme temps de travail.
+5 La durée hebdomadaire du travail ne peut dépasser une moyenne de 45 heures
+
+pendant une année civile.
+Art. 2937
+
+Convention sur le modèle de temps de travail
 (art. 64 OPers)
 
-1 L’horaire à la carte couvre les formes de travail telles que le système des menus,
-
-l’horaire à l’année, l’horaire par groupe, le congé sabbatique, le temps de travail
-fondé sur la confiance et le télétravail.
-2 Les formes d’horaire à la carte, pour autant que le budget et la bonne marche du
-service les autorisent, sont convenues par écrit entre l’autorité compétente et
-l’employé.
-3 Les dispositions régissant l’horaire de travail mobile (art. 28 et 29) s’appliquent
-
-également à l’horaire à la carte. La réglementation prévue pour le solde horaire n’est
-applicable à l’horaire à l’année (art. 32) qu’à la fin de l’année.34
-4 …35
-
-Art. 31
-
-Système des menus
-(art. 64 OPers)
-
-1 Les employés travaillant à plein temps peuvent fixer leur horaire de travail hebdo-
-
-madaire dans une fourchette de plus ou moins 2 heures et leur salaire dans une fourchette de plus ou moins 4 %, sous réserve de l’art. 30, al. 2.
-2 Un horaire de travail hebdomadaire comptant une heure de plus ou une réduction
-
-du salaire de 2 % donne droit à cinq jours de compensation supplémentaires.36
-3 La compensation de la combinaison d’un horaire de travail hebdomadaire plus long
-
-et d’une réduction du salaire est limitée à dix jours de compensation supplémentaires.37
-4 Les jours de compensation doivent être pris durant l’année où naît le droit à ces
-
-jours de compensation. S’ils ne peuvent l’être pour cause de maladie, d’accident ou
-de maternité, ils sont pris l’année suivante. S’ils ne sont pas pris pour d’autres raisons, ils sont perdus sans donner droit à un dédommagement.38
-5 Les suppléments sur le salaire dépendant du taux d’occupation (art. 43 et ss OPers)
-
-ne peuvent dépasser 100 %.
-Art. 32
+Les employés rangés dans les classes de salaire 1 à 29 conviennent d’un modèle de
+temps de travail avec leur supérieur hiérarchique.
+Art. 3038
 
 Horaire à l’année
 (art. 64 OPers)
 
-1 Les employés peuvent fournir en moins de douze mois le nombre d’heures de tra-
+1 Dans le cas de l’horaire à l’année, le solde à la fin de l’année civile doit se situer
 
-vail dues dans l’année. Le salaire mensuel reste inchangé.
-34
-35
-36
+dans une fourchette de +50 heures à –25 heures.
+2 Le solde horaire positif dépassant à la fin de l’année civile la limite supérieure de
+
+la fourchette est perdu sans donner droit à un dédommagement.
+3 En accord avec leur supérieur hiérarchique, les employés peuvent fournir le nom-
+
+bre d’heures de travail dues dans l’année en moins de douze mois. Le salaire mensuel reste inchangé.
+Art. 3139
+
+Horaire de travail mobile
+(art. 64 OPers)
+
+1 Dans le cas de l’horaire de travail mobile, le solde à la fin du mois doit se situer
+
+dans une fourchette de +50 heures à –25 heures.
+2 Le solde horaire positif dépassant à la fin du mois la limite supérieure de la four-
+
+chette est perdu sans donner droit à un dédommagement.
+Art. 3240
+
+Système des menus
+(art. 64 OPers)
+
+1 Les employés travaillant selon l’horaire de travail mobile peuvent convenir avec
+
+leur supérieur hiérarchique d’augmenter leur durée de travail hebdomadaire d’une
+ou deux heures ou de réduire leur salaire de 2 ou 4 %.
 37
 38
+39
+40
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
-Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2009
-(RO 2008 6413).
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
 
 Personnel de la Confédération. O du DFF
 
 172.220.111.31
 
-2 Leur horaire de travail hebdomadaire ne peut toutefois dépasser une moyenne de
+2 Un horaire de travail hebdomadaire augmenté d’une heure ou un salaire réduit de
 
-45 heures pendant une année civile.
-Art. 33
+2 % donne droit à cinq jours de compensation supplémentaires.
+3 Les jours de compensation doivent être pris durant l’année civile où naît le droit à
 
-Horaire par groupe
-(art. 64 OPers)
+ces jours de compensation. S’ils ne peuvent l’être pour cause de maladie, d’accident
+ou de maternité, ils sont pris l’année suivante. S’ils ne sont pas pris pour d’autres
+raisons, ils sont perdus sans donner droit à un dédommagement.
+4 Si l’employé opte pour un système de menus avec réduction de salaire, les supplé-
 
-1 Lorsque le travail est organisé par groupes d’au moins deux employés, la respon-
+ments sur le salaire sont diminués au prorata de la réduction de salaire.
+Art. 3341
 
-sabilité  liée ou non à certaines charges  de l’aménagement de l’horaire de travail
-peut être déléguée au groupe.
+Télétravail
+(art. 64 et 64a OPers)
 
-2 Les dispositions régissant l’horaire à l’année s’appliquent par analogie.
-
+En accord avec l’autorité compétente, les employés peuvent effectuer l’ensemble ou
+une partie de leur travail en dehors de leur place de travail.
 Art. 34
 
 Congé sabbatique
 (art. 64 OPers)
 
-1 L’employé peut utiliser au maximum 100 heures supplémentaires ou heures
-d’appoint par an ainsi que la prime de fidélité prévue par l’art. 73 OPers pour prendre un congé sabbatique.
+1 L’autorité compétente convient avec l’employé de l’ouverture d’un compte pour
+
+congé sabbatique et de la prise dudit congé, pour autant que le budget et la bonne
+marche du service le permettent.42
+1bis L’employé peut transférer au maximum 100 heures supplémentaires ou heures
+d’appoint par an sur un compte pour congé sabbatique.43
 2 Le congé sabbatique est possible pour les employés rangés dans la 24e classe de
 
 salaire et au-delà. Dans des cas motivés, les employés rangés dans des classes de
@@ -761,44 +766,47 @@ gés supplémentaires peuvent être convenus avec l’employé.
 4 Les soldes horaires positifs sont perdus cinq ans après leur mise en compte pour le
 
 congé sabbatique. Ce délai peut être prolongé pour des motifs importants.
-5 A la fin des rapports de travail, le solde horaire positif qui n’a pas été utilisé est
+5 …44
 
-annulé. A l’exception de la prime de fidélité, aucun versement en espèce n’est effectué à titre de compensation.
-Art. 3539
+41
+42
+43
+44
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1605).
+Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er janv. 2014
+(RO 2013 1605).
+
+11
+
+172.220.111.31
+Art. 3545
+
+Conseil fédéral et administration fédérale
 
 Travail en équipe
 (art. 64 OPers)
 
 1 Les dispositions concernant la protection des employés de la loi du 13 mars 1964
 
-sur le travail40 et l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail41
+sur le travail46 et l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail47
 s’appliquent au travail en équipe.
 2 Les départements ont la compétence d’autoriser le travail en équipe et d’approuver
 
 les plans d’équipe.
-
-39
-40
-41
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-RS 822.11
-RS 822.111
-
-11
-
-172.220.111.31
-Art. 35a42
-
-Personnel fédéral
+Art. 35a48
 
 Calcul de l’indemnité en espèces liée à l’horaire de travail fondé
 sur la confiance
 (art. 64a OPers)
 
 Le salaire annuel servant de base au calcul de l’indemnité en espèce selon l’art. 64a,
-al. 5, OPers comprend:43
+al. 5, OPers comprend:49
 a.
 
 le salaire au sens de l’art. 36 OPers;
@@ -817,9 +825,9 @@ Jours de congé
 jours fériés qui tombent pendant une absence pour cause de maladie,
 d’accident ou de service obligatoire sont considérés comme pris.
 
-2 Les jours fériés qui tombent pendant les vacances ne comptent pas comme des
+2 Les jours fériés mentionnés à l’art. 66, al. 2, OPers qui tombent pendant les vacan-
 
-jours de vacances.
+ces ne comptent pas comme des jours de vacances.50
 Art. 37
 
 Interruption des vacances
@@ -837,6 +845,30 @@ Compensation des vacances
 compensées en espèces ni par d’autres prestations.
 2 Exceptionnellement, elles peuvent être compensées:
 
+45
+46
+47
+48
+49
+50
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+RS 822.11
+RS 822.111
+Introduit par le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1605).
+
+Personnel de la Confédération. O du DFF
+
+172.220.111.31
+
 a.
 
 si elles ne peuvent être prises avant la résiliation des rapports de travail, pour
@@ -850,7 +882,7 @@ absence.
 3 En cas de résiliation des rapports de travail à la suite d’un décès, les vacances ne
 
 peuvent être compensées.
-Art. 3944
+Art. 3951
 
 Vacances en cas de modification du taux d’occupation
 (art. 67 OPers)
@@ -858,23 +890,6 @@ Vacances en cas de modification du taux d’occupation
 1 Les jours de vacances doivent être pris prorata temporis avant toute modification
 
 du taux d’occupation.
-42
-43
-44
-
-12
-
-Introduit par le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6413).
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-
-Personnel de la Confédération. O du DFF
-
-172.220.111.31
-
 2 Si l’employé ne peut pas prendre tous ses jours de vacances, on calcule les jours de
 
 vacances auxquels l’employé a droit après le changement de taux d’occupation en
@@ -901,6 +916,8 @@ Congés
 non payés, les besoins du service et le but du congé devant être pris en compte.
 2 Un congé payé peut être accordé en particulier pour les activités suivantes:
 
+51
+
 a.
 
 participation active ou collaboration à des manifestations culturelles ou sportives importantes: le temps nécessaire, mais 8 jours de travail par an au
@@ -913,7 +930,18 @@ activités dans une association professionnelle du personnel de la Confédérati
 maximum,
 2. membres de la direction ou du comité central: le temps nécessaire, mais
 20 jours de travail par an au maximum,
-3. autres employés exerçant une activité dans les organes de l’association:
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+
+13
+
+172.220.111.31
+3.
+
+Conseil fédéral et administration fédérale
+
+autres employés exerçant une activité dans les organes de l’association:
 le temps nécessaire, 8 jours de travail par an au maximum;
 
 c.
@@ -935,18 +963,13 @@ f.
 
 participation à des compétitions sportives internationales: le temps nécessaire, 30 jours de travail par an au maximum.
 
-13
-
-172.220.111.31
-
-Personnel fédéral
-
 3 Un congé payé est accordé à l’employé lors des événements suivants:
 
-a.45 son mariage (y compris le mariage civil) ou l’enregistrement de son partenariat: 1 jour de travail;
-b.46 naissance de son enfant (congé paternité): 10 jours de travail à prendre, en
-bloc ou séparément, durant les 12 mois après la naissance d’un ou de plusieurs enfants;
-c.47 premiers soins et organisation des soins ultérieurs à donner à un membre de
+a.52 son mariage (y compris le mariage civil) ou l’enregistrement de son partenariat: 1 jour de travail;
+b.53 naissance de son enfant (congé paternité) ou de l’enfant du partenaire
+enregistré: 10 jours de travail à prendre, en bloc ou séparément, durant les
+12 mois après la naissance d’un ou de plusieurs enfants;
+c.54 premiers soins et organisation des soins ultérieurs à donner à un membre de
 la famille ou au partenaire tombé malade ou victime d’un accident: le temps
 nécessaire, jusqu’à 2 jours de travail par événement;
 d.
@@ -968,24 +991,36 @@ g.
 convocation par les autorités: le temps nécessaire, pour autant que la convocation ne puisse être repoussée en dehors des heures de travail et qu’il ne
 s’agisse pas d’une affaire privée;
 
-h.48 courte absence en cas de rendez-vous chez le médecin ou le dentiste: le
+h.55 courte absence en cas de rendez-vous chez le médecin ou le dentiste: le
 temps nécessaire à la visite plus une heure de trajet aller et retour au maximum; le temps de travail effectué et la courte absence ne doivent pas dépasser ensemble le temps de travail quotidien réglementaire.
 4 Les
 
 congés prévus par les al. 2 et 3 sont pris en compte dans la durée de
 l’engagement.
 
-5 Lorsqu’un congé est accordé, et notamment un congé non payé de longue durée, la
-
-personne concernée est informée du fait qu’elle doit continuer à cotiser aux assurances sociales et il est convenu avec elle:
-
-45
-46
-47
-48
+52
+53
+54
+55
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4401).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+
+Personnel de la Confédération. O du DFF
+
+172.220.111.31
+
+5 Lorsqu’un congé est accordé, et notamment un congé non payé de longue durée, la
+
+personne concernée est informée du fait qu’elle doit continuer à cotiser aux assurances sociales et il est convenu avec elle:
 a.
 
 des conditions de reprise du travail;
@@ -999,21 +1034,8 @@ c.
 de la poursuite ou non de la prévoyance professionnelle et si oui à quelles
 conditions, notamment en ce qui concerne l’obligation de cotiser.
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-
-Personnel de la Confédération. O du DFF
-
 Section 6
 Art. 41
-
-172.220.111.31
 
 Autres prestations de l’employeur
 Frais
@@ -1023,11 +1045,11 @@ Frais
 
 professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et
 du lieu de domicile sont indemnisés, pour autant qu’ils ne soient pas remboursés par
-des tiers ou par un autre service compétent de la Confédération.49
+des tiers ou par un autre service compétent de la Confédération.56
 1bis Les frais supplémentaires occasionnés à l’employé par l’utilisation des transports
 publics pour des raisons professionnelles peuvent être remboursés même si le lieu où
 l’activité est exercée se situe dans un rayon de 10 kilomètres à vol d’oiseau du lieu
-de travail et du lieu de domicile.50
+de travail et du lieu de domicile.57
 2 Les employés à temps partiel reçoivent les mêmes indemnités que les employés à
 
 plein temps.
@@ -1052,11 +1074,24 @@ Indemnités pour repas
 cile ou du lieu de travail donnent lieu au versement des forfaits suivants:
 a.
 
+56
+57
+
 14 francs pour le petit-déjeuner;
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1605).
+
+15
+
+172.220.111.31
 b.
 
-27 fr. 50 pour le repas de midi ou celui du soir.51
+Conseil fédéral et administration fédérale
+
+27 fr. 50 pour le repas de midi ou celui du soir.58
 
 2 L’instance compétente peut rembourser les frais déboursés pour des repas pris au
 
@@ -1064,24 +1099,7 @@ lieu de travail pour des raisons de service sur la base de ces forfaits
 3 Dans certains cas justifiés, le forfait peut être remplacé par le montant effectif des
 
 frais supplémentaires déboursés.
-
-49
-50
-51
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6413).
-
-15
-
-172.220.111.31
 Art. 44
-
-Personnel fédéral
 
 Remboursement des nuits d’hôtel
 (art. 72, al. 2, let. a, OPers)
@@ -1099,7 +1117,7 @@ journalière de transport des CFF.
 2 Les employés rangés dans la 16e classe de salaire et au-delà peuvent voyager en
 
 première classe dans les transports publics.
-Art. 4652
+Art. 4659
 
 Remboursement pour l’utilisation de véhicules privés
 (art. 72, al. 2, let. a, OPers)
@@ -1115,45 +1133,45 @@ Voyages en avion
 1 Pour ce qui est des voyages en avion de la Suisse vers l’étranger, à l’étranger, ou
 
 de l’étranger vers la Suisse, les conditions suivantes sont appliquées:
-a.53 pour une durée de voyage jusqu’à 4 heures (du décollage à l’atterrissage à la
+a.60 pour une durée de voyage jusqu’à 4 heures (du décollage à l’atterrissage à la
 destination finale): classe «Economy» la meilleur marché d’une compagnie
 aérienne membre de l’IATA, pour tous les employés;
-b.54 pour une durée de voyage de plus de 4 heures (du décollage à l’atterrissage à
+b.61 pour une durée de voyage de plus de 4 heures (du décollage à l’atterrissage à
 la destination finale): classe «Economy» ou, avec l’accord de l’autorité
-compétente, classe «Business» la meilleur marché d’une compagnie aérienne
-membre de l’IATA, pour tous les employés;
-c.
 
-si la situation l’exige, une classe plus élevée peut être autorisée par l’autorité
-compétente.55
-
-2 Avec l’accord de l’autorité compétente, les employés peuvent également réserver
-
-des vols avec une compagnie aérienne non-membre de l’IATA par le biais de la
-Centrale des voyages de la Confédération. Les compagnies aériennes figurant sur la
-
-52
-53
-54
-55
+58
+59
+60
+61
 
 16
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6413).
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6413).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
-Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2006 17).
 
 Personnel de la Confédération. O du DFF
 
 172.220.111.31
 
-liste de l’UE des compagnies interdites56 ne peuvent entrer en ligne de compte qu’à
-la condition que la destination ne puisse être atteinte avec aucune autre compagnie.57
+compétente, classe «Business» la meilleur marché d’une compagnie aérienne
+membre de l’IATA, pour tous les employés;
+c.
+
+si la situation l’exige, une classe plus élevée peut être autorisée par l’autorité
+compétente.62
+
+2 Avec l’accord de l’autorité compétente, les employés peuvent également réserver
+
+des vols avec une compagnie aérienne non-membre de l’IATA par le biais de la
+Centrale des voyages de la Confédération. Les compagnies aériennes figurant sur la
+liste de l’UE des compagnies interdites63 ne peuvent entrer en ligne de compte qu’à
+la condition que la destination ne puisse être atteinte avec aucune autre compagnie.64
 3 Si l’arrangement choisi pour le vol par l’employé comprend obligatoirement un
 
 séjour d’un ou plusieurs jours au lieu de destination (arrangement spécial) et si ces
@@ -1180,7 +1198,7 @@ sonnables qui sont en usage.
 réservées les réglementations de l’indemnisation des frais régies par les
 directives du Conseil fédéral du 1er février 2006 concernant l’envoi de délégations à
 des conférences internationales ainsi que les travaux de préparation et de suivi qui
-s’y rapportent58.59
+s’y rapportent65.66
 Art. 49
 
 Remboursement de frais de déménagement
@@ -1188,6 +1206,28 @@ pour des raisons de service
 (art. 72, al. 2, let. d, OPers)
 
 1 Les frais de déménagement sont remboursés à l’employé:
+
+62
+63
+64
+65
+66
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2006 17).
+La version actuelle de cette liste peut être consultée sur le site Internet de l’OFAC
+(www.bazl.admin.ch > Services > Compagnies interdites en Suisse)
+Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1605).
+FF 2006 2407
+Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6575).
+
+17
+
+172.220.111.31
+
+Conseil fédéral et administration fédérale
 
 a.
 
@@ -1202,25 +1242,7 @@ si l’employeur l’oblige à prendre ou à rendre un logement de service.
 de travail, les frais de déménagement ne sont pas remboursés.
 3 Les départements règlent les détails spécifiques à leur domaine.
 
-56
-57
-58
-59
-
-La version actuelle de cette liste peut être consultée sur le site Internet de l’OFAC
-(www.bazl.admin.ch > Services > Compagnies interdites en Suisse)
-Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1605).
-FF 2006 2407
-Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6575).
-
-17
-
-172.220.111.31
 Art. 50
-
-Personnel fédéral
 
 Frais de représentation forfaitaires
 (art. 72, al. 2, let. e, OPers)
@@ -1262,7 +1284,7 @@ c.
 
 des frais engendrés par la représentation de la Confédération.
 
-Art. 51a60
+Art. 51a67
 
 Soutien des départements à l’accueil extrafamilial d’enfants
 (art. 75a, al. 1, let. a, OPers)
@@ -1270,28 +1292,28 @@ Soutien des départements à l’accueil extrafamilial d’enfants
 1 L’employeur participe aux coûts de l’accueil extrafamilial d’enfants.
 2 Les départements peuvent:
 
-60
+a.
+
+67
 
 18
 
-a.
-
 exploiter leurs propres structures d’accueil pour les enfants de leurs
 employés;
-
-b.
-
-financer des places de crèche dans des structures externes et les réserver aux
-enfants de leurs employés.
 
 Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5967).
 
 Personnel de la Confédération. O du DFF
 
-Art. 51b61
+b.
 
 172.220.111.31
+
+financer des places de crèche dans des structures externes et les réserver aux
+enfants de leurs employés.
+
+Art. 51b68
 
 Remboursement du coût de l’accueil extrafamilial d’enfants
 (art. 75a, al. 2, OPers)
@@ -1306,7 +1328,7 @@ conformément à l’annexe 2.
 sement mensuel maximal de 3600 francs, celui d’un enfant plus âgé à un remboursement mensuel maximal de 2400 francs.
 3 Sont déduits du remboursement:
 
-a.62 …
+a.69 …
 b.
 
 les remboursements consentis par d’autres employeurs; et
@@ -1316,10 +1338,12 @@ c.
 les économies fiscales forfaitaires de l’impôt fédéral direct calculées par
 l’administration fiscale suite à la déduction pour l’accueil des enfants.
 
-4 Lorsque les deux parents exercent une activité lucrative et vivent dans le même
+4 Le
 
-ménage, le remboursement proportionnel correspond à la somme des pourcentages
-d’occupation moins 100 %.
+remboursement proportionnel par enfant correspond à la somme des taux
+d’occupation des personnes formant un ménage commun visées à l’art. 75b, let. a,
+OPers moins 100 %.70
+
 Art. 52
 
 Prime de fidélité
@@ -1327,41 +1351,32 @@ Prime de fidélité
 
 1 La prime de fidélité est échue le jour où l’employé a accompli les années de travail
 
-nécessaires.63
+nécessaires.71
 2 Le congé payé doit être pris dans les cinq années qui suivent la date à laquelle la
 
 prime est échue.
 3 Le
 
 montant en espèces est fonction des éléments du salaire assurable selon
-l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.64
+l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.72
 
 4 En cas d’horaire de travail irrégulier ou de taux d’occupation qui ont varié, la
 prime de fidélité correspond à la moyenne des taux d’occupation des cinq années
 précédentes. Le calcul du montant versé en espèces est basé sur un salaire annuel
 pour un taux d’activité de 100 % à la date à laquelle la prime est échue.
-5 Si, au moment du versement de la prime de fidélité, l’employé a un taux d’occupa-
 
-tion inférieur à la moyenne des taux d’occupation des cinq dernières années, au
-maximum les jours de congé payé suivants lui sont accordés:
-
-61
-62
-63
-64
-
-a.
-
-5,5 jours après cinq années de travail;
-
-b.
-
-11 jours après dix ou quinze années de travail;
+68
+69
+70
+71
+72
 
 Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5967).
 Abrogée par le ch. I de l’O du DFF du 30 nov. 2012, avec effet au 1er janv. 2013
 (RO 2012 6973).
+Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4401).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1605).
 Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le
@@ -1370,15 +1385,28 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis
 19
 
 172.220.111.31
+
+Conseil fédéral et administration fédérale
+
+5 Si, au moment du versement de la prime de fidélité, l’employé a un taux d’occupa-
+
+tion inférieur à la moyenne des taux d’occupation des cinq dernières années, au
+maximum les jours de congé payé suivants lui sont accordés:
+a.
+
+5,5 jours après cinq années de travail;
+
+b.
+
+11 jours après dix ou quinze années de travail;
+
 c.
 
-Personnel fédéral
+22 jours après chaque nouvelle tranche de cinq années de travail.73
 
-22 jours après chaque nouvelle tranche de cinq années de travail.65
+6 Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.74
 
-6 Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.66
-
-Art. 5367
+Art. 5375
 
 Abonnement général et abonnement demi-tarif des CFF
 (art. 76 OPers)
@@ -1413,9 +1441,8 @@ d.
 à partir de 90 jours par an pour des raisons de service: 100 %.
 
 2bis Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité
-
 professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et
-du lieu de domicile de l’employé.68
+du lieu de domicile de l’employé.76
 3 Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut
 
 être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b à d, si cette
@@ -1423,15 +1450,13 @@ solution est meilleur marché pour la Confédération.
 4 L’abonnement doit être utilisé pour les voyages de service.
 5 S’il utilise pour ses voyages de service un abonnement général privé acquis à des
 
-conditions plus avantageuses que celles prévues à l’al. 2, l’employé a droit au remboursement de ses frais de voyage jusqu’à concurrence de 5 % du prix de l’abonnement général «Adulte» par année.69
-Art. 5470
+conditions plus avantageuses que celles prévues à l’al. 2, l’employé a droit au remboursement de ses frais de voyage jusqu’à concurrence de 5 % du prix de l’abonnement général «Adulte» par année.77
 
-65
-66
-67
-68
-69
-70
+73
+74
+75
+76
+77
 
 20
 
@@ -1445,15 +1470,15 @@ Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er 
 (RO 2013 1605).
 Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1605).
-Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013
-(RO 2013 1605).
 
 Personnel de la Confédération. O du DFF
 
+172.220.111.31
+
+Art. 5478
+
 Section 7
 Art. 55
-
-172.220.111.31
 
 Management d’idées
 Buts
@@ -1487,7 +1512,7 @@ importants, il est possible de doubler, au maximum, le montant prévu à l’al.
 6 Les primes et les mesures sont inscrites à l’article de compte «rétribution du per-
 
 sonnel» et portées à la charge de l’unité d’organisation à qui profite l’idée.
-Art. 5771
+Art. 5779
 
 Compétences
 (art. 74 OPers)
@@ -1495,8 +1520,11 @@ Compétences
 Les départements définissent le cercle des participants, l’organisation, les compétences, le système de primes et des prestations, les compétences financières et les
 domaines d’innovation à encourager.
 
-71
+78
+79
 
+Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013
+(RO 2013 1605).
 Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6575).
 
@@ -1506,11 +1534,11 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depu
 
 Chapitre 5
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Devoirs du personnel
 
-Art. 5872
+Art. 5880
 Art. 59
 
 Logement de service
@@ -1548,17 +1576,17 @@ Comportement en cas de maladie ou d’accident
 d’accident.
 2 Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical
 
-à l’autorité compétente.73 Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+à l’autorité compétente.81 Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
 2bis Lors de pandémies représentant une menace pour la santé publique, le délai visé
-à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.74
+à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.82
 2ter Si l’employé est en incapacité de travail pour cause de maladie ou d’accident
 
 pendant au moins trois jours de vacances consécutifs et qu’il présente un certificat
-médical, les jours de vacances concernés peuvent être pris ultérieurement.75
-72
-73
-74
-75
+médical, les jours de vacances concernés peuvent être pris ultérieurement.83
+80
+81
+82
+83
 
 22
 
@@ -1593,7 +1621,7 @@ exerce éventuellement au profit de tiers.
 2 Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu
 
 des art. 63 et 79, al. 5, OPers, il communique à l’unité d’organisation dans laquelle il
-était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.76
+était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.84
 3 Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
 
 Chapitre 6
@@ -1605,7 +1633,7 @@ Comité de suivi des partenaires sociaux
 
 Le comité de suivi des partenaires sociaux assure l’accompagnement de la rémunération et des questions relatives aux horaires de travail et aux congés, particulièrement en ce qui concerne:
 
-76
+84
 
 a.
 
@@ -1640,23 +1668,23 @@ Nouvelle teneur selon le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le dr
 
 Chapitre 7
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Dispositions finales
 
-Art. 64 et 6577
-Art. 6678
-Art. 6779
+Art. 64 et 6585
+Art. 6686
+Art. 6787
 Art. 68
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-77
-78
+85
+86
 
-79
+87
 
 24
 
@@ -1735,7 +1763,7 @@ du supplément est mentionné dans la partie 3.
 172.220.111.31
 c.
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 d’un supplément par enfant du début à la fin de la scolarité obligatoire.
 Le montant du supplément est mentionné dans la partie 3.
@@ -2240,7 +2268,7 @@ Bäriswil
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -2899,7 +2927,7 @@ Bursins
 Burtigny
 Büsserach
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -3413,7 +3441,7 @@ No
 
 Lieu de travail
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -3908,7 +3936,7 @@ Ennetmoos
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -4463,7 +4491,7 @@ Zone
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -5025,7 +5053,7 @@ A
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -5683,7 +5711,7 @@ Ligornetto
 Limpach
 Lindau
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -6201,7 +6229,7 @@ No
 
 Lieu de travail
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -6716,7 +6744,7 @@ Zone
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -6908,8 +6936,8 @@ Oberägeri
 1
 Oberbalm
 1
-1
 Oberbipp
+1
 Oberbözberg
 0
 Oberbuchsiten
@@ -7290,7 +7318,7 @@ No
 
 Lieu de travail
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -7842,7 +7870,7 @@ Rümlingen
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -8497,7 +8525,7 @@ A St-Cergue/La Cure
 *
 *
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Zone
 1989
@@ -9236,7 +9264,7 @@ Valcolla
 
 Lieu de travail
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 0
 4
@@ -9529,7 +9557,7 @@ Zone
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Commune
 No
@@ -10031,7 +10059,7 @@ Zwischbergen
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Partie 2
 Exploitations ou parties d’exploitations transférées qui donnent droit
@@ -10072,6 +10100,12 @@ Uttigen, dépôt fédéral des munitions
 Zimmerwald, OFTRM
 
 13
+
+56
+
+172.220.111.31
+
+Personnel de la Confédération. O du DFF
 
 Partie 3
 Indemnité de résidence en vertu du ch. 4, al. 1, let. a
@@ -10127,12 +10161,6 @@ Zone
 
 3
 
-56
-
-172.220.111.31
-
-Personnel de la Confédération. O du DFF
-
 7203 St-Louis
 
 4
@@ -10159,9 +10187,9 @@ les enfants de plus de 12 ans, ce montant s’élève à 1275 francs (état 2001
 
 172.220.111.31
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
-Annexe 280
+Annexe 288
 (art. 51b, al. 1)
 
 Tarif applicable au calcul du remboursement des coûts
@@ -10196,7 +10224,7 @@ moins de 4 600
 95
 100
 
-80
+88
 
 58
 
