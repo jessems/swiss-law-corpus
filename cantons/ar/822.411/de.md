@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/6743/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/6744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz
 über die Familienzulagen
 (V zum FamZG)
-vom 16. Dezember 2008 (Stand 1. Juli 2013)
+vom 16. Dezember 2008 (Stand 1. Januar 2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Einführungsgesetz vom 1. Dezember 2008 zum Bundesgesetz über die Familienzulagen1),
@@ -211,8 +211,8 @@ Beitragssätze (Art. 6 Abs. 3 EG zum FamZG)
 
 1
 
-Der Beitragssatz beträgt 1.4 Prozent für Arbeitgebende und 1.7 Prozent für
-Selbständigerwerbende. *
+Der Beitragssatz beträgt für Arbeitgebende und für Selbständigerwerbende
+je 1.6 Prozent. *
 Art. 15
 
 Nichterwerbstätige (Art. 8 Abs. 1 und 3 EG zum FamZG) *
@@ -343,24 +343,29 @@ Beschluss
 29.06.2010
 18.06.2013
 18.06.2013
+18.06.2013
 
 Inkrafttreten
 01.01.2011
+01.01.2014
 01.07.2013
 01.07.2013
 
 Element
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 15
 Art. 15 Abs. 2
 
 Änderung
 geändert
+geändert
 Titel geändert
 eingefügt
 
 Lf. Nr. / Abl.
 1163 / 2010, S. 837
+1256 / 2013, 472
 1256 / 2013, 472
 1256 / 2013, 472
 
@@ -373,6 +378,7 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 15
 Art. 15 Abs. 2
 
@@ -382,18 +388,22 @@ Beschluss
 29.06.2010
 18.06.2013
 18.06.2013
+18.06.2013
 
 Inkrafttreten
 01.01.2011
+01.01.2014
 01.07.2013
 01.07.2013
 
 Änderung
+geändert
 geändert
 Titel geändert
 eingefügt
 
 Lf. Nr. / Abl.
 1163 / 2010, S. 837
+1256 / 2013, 472
 1256 / 2013, 472
 1256 / 2013, 472
