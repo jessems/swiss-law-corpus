@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56515/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/56516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des automobiles et de la navigation
 
 Etat au
 er
-1 août 2013
+1 janvier 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -59,7 +59,6 @@ Examen pratique, catégories
 - A1-M................................................................................
 - B-B1-BE-D1-F-G-TPP .....................................................
 - C-CE-C1-C1E-D1-D1E ....................................................
-- D-Trolleybus ....................................................................
 
 1.2.
 
@@ -74,7 +73,7 @@ Fr.
 
 30.-
 
-40.40.40.120.70.100.80.120.180.240.-
+40.40.40.120.70.100.80.120.180.-
 
 o
 
@@ -89,13 +88,16 @@ RS 747.201
 RSN 766.10
 5)
 er
-Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012 et A du
+Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012, A du 19
 er
-19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013 et A du 18 décembre 2013
+er
+(FO 2013 N° 51) avec effet au 1 janvier 2014
 
 1
 
 761.43
+
 1.7.
 
 2.
@@ -106,7 +108,7 @@ Dispositions concernant les conducteurs
 
 Permis de conduire (PCC) format carte de crédit:
 
-240.-
+240.240.-
 
 - Établissement, ajout, suppression de catégorie ...............
 
@@ -126,13 +128,13 @@ Adjonction de catégorie(s) supplémentaire(s) sur un
 permis de conduire au vu d'un permis étranger ou
 militaire ..............................................................................
 
-95.-
+55.-
 
 2.4.
 
 Permis de conduire international valable 3 ans ..................
 
-70.-
+45.-
 
 2.5.
 
@@ -149,13 +151,6 @@ conditions spéciales, pour trafic interne d'entreprise, de la
 faculté de conduire un véhicule adapté pour un
 conducteur handicapé, etc .................................................
 
-2.2.
-
-2.3.
-
-2.7.
-2.8.
-
 70.à 500.-
 
 Test d'aptitude sur demande du conducteur ou exigé par
@@ -168,6 +163,12 @@ cantonale facturée par l'Office fédéral des routes) .............
 
 30.-
 
+2.2.
+
+2.3.
+
+2.7.
+2.8.
 3.
 
 Ecoles de conduite – Apprentis chauffeurs de camions
@@ -218,7 +219,6 @@ Permis de circulation, toutes catégories, sauf pour
 cyclomoteurs
 - Établissement ..................................................................
 - Duplicata, changement de nom, d'assurance, reprise
-plaques interchangeables, etc.........................................
 
 3.2.
 3.3.
@@ -226,17 +226,19 @@ plaques interchangeables, etc.........................................
 2
 
 - D-Trolleybus ....................................................................
+- D-Trolleybus ....................................................................
 Les défauts et les examens non effectués pour des
 raisons de non-conformités de documents, de véhicules
 et d'équipements de sécurité exigés, ainsi que les
 examens supplémentaires lors d’échec théorique ou
 pratique sont facturés selon ch.1.2 à 1.6
 
-70.40.-
+70.-
 
 761.43
 
-- ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
+plaques interchangeables, etc.........................................
+40.- ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
 
 4.3.
 
@@ -359,13 +361,11 @@ Attribution de plaques professionnelles
 - Enquête partielle pour changement de situation et
 demande d'attribution supplémentaire.............................
 Autres expertises, contrôles, enquêtes, renseignements,
-étude de dossier, non mentionnés expressément. Selon
 
-20.à 200.300.100.180.-
-
-3
+20.à 200.300.100.180.3
 
 761.43
+étude de dossier, non mentionnés expressément. Selon
 temps consacré, recherches effectuées et appareils
 utilisés (frais de déplacement non compris) par heure .......
 5.17.
@@ -493,7 +493,6 @@ Examen pratique, catégories
 120.240.-
 
 8.4.
-
 4
 
 Dispense de présenter les véhicules neufs au contrôle:
@@ -501,9 +500,9 @@ Dispense de présenter les véhicules neufs au contrôle:
 modification ou mutation .................................................
 
 Les défauts et les examens supplémentaires lors d’échec
-théorique ou pratique sont facturés selon ch. 8.2 et 8.3.
 
 761.43
+théorique ou pratique sont facturés selon ch. 8.2 et 8.3.
 8.5.
 
 Etablissement du permis de conduire ................................
@@ -548,8 +547,6 @@ inspection périodique)
 
 d'admission
 
-60.-
-
 ou
 
 Bateaux de sport et de plaisance pour la conduite
@@ -593,6 +590,14 @@ les appareils utilisés (frais de déplacement non compris)
 par heure ...........................................................................
 
 9.11.
+9.12.
+
+9.13.
+10
+
+60.-
+
+180.-
 
 Enquête et inspection locale en vue de l'attribution de
 plaques professionnelles, au dépôt de la demande ...........
@@ -610,23 +615,15 @@ l'étranger (assurance non comprise) ..................................
 
 70.-
 
-9.12.
-
-9.13.
-10
-
 Dispositions concernant le louage de bateaux et les
 écoles de navigation
+5
 
+761.43
 10.1.
 
 Autorisation d'exploiter une entreprise de louage ...............
 
-180.-
-
-300.5
-
-761.43
 10.2.
 
 Contrôle périodique des bateaux de location, par
@@ -693,7 +690,7 @@ fixées par l'article 79 OCR
 Transports exceptionnels dont les poids et dimensions
 excèdent les normes fixées par l'article 79 OCR
 
-30.60.-
+300.30.60.-
 
 50.- à 500.-
 
@@ -764,11 +761,11 @@ Fr.
 
 250.Poids total en
 kg de 36.000
-à 56.000
 
 6
 
 761.43
+à 56.000
 150.-
 
 200.-
@@ -795,17 +792,16 @@ d'utilisation de la voie publique
 Courses automobiles, courses de motocycles, courses en
 circuit, selon le genre et la durée .......................................
 
-13.2.
-13.3.
-
-Rallyes, moto-cross, karting, etc., selon le genre et la
-durée .................................................................................
-
 de
 
 150.- à 500.-
 
-30.- à 200.-
+13.2.
+
+Rallyes, moto-cross, karting, etc., selon le genre et la
+durée .................................................................................
+
+13.3.
 
 Manifestations sportives nautiques, fêtes nautiques, etc.,
 selon le genre et la durée ..................................................
@@ -823,6 +819,8 @@ Autres manifestations sportives, selon le genre et la durée
 Autres demandes d'autorisations .......................................
 
 50.- à 500.-
+
+30.- à 200.-
 
 Le cas échéant, les frais de déplacement et d'enquête, selon chiffre 15 du
 présent ACE, seront perçus en sus des émoluments ci-dessus.
@@ -892,13 +890,12 @@ cantonal des automobiles et de la navigation, le tarif suivant est appliqué.
 
 Déplacement:
 - selon temps consacré, par heure .....................................
-- kilomètres parcourus .......................................................
 
 180.-.70
-
 7
 
 761.43
+- kilomètres parcourus .......................................................
 15.2.
 
 Service de police, remorquage, renflouage, recherches et
@@ -1010,7 +1007,6 @@ La notification d'une décision de retrait du permis de conduire par la police e
 assujettie à un émolument de 60 francs.
 Art. 3 1Le SCAN édicte des directives d'application, en accord avec la
 législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
-
 6)
 
 8
