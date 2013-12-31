@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "2013-08-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/1204/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/1272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Rechtsstellung der Mitglieder des Regierungsrats \*
 
-Vom 1. Februar 1990 (Stand 3. August 2013)
+Vom 1. Februar 1990 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -81,27 +81,27 @@ beschliesst:
 
 ###### § 8 \* Pensionskasse
 
-<sup>1</sup> Die Mitglieder des Regierungsrates sind bei der Pensionskasse des Kantons Zug nach den Vorschriften des Pensionskassengesetzes versichert, jedoch mit folgenden Abweichungen:
+<sup>1</sup> Die Mitglieder des Regierungsrats sind bei der Zuger Pensionskasse nach den Vorschriften des Pensionskassengesetzes versichert, jedoch mit folgenden Abweichungen: \*
 
-- a) Der Kanton bezahlt zusätzlich zum gesetzlichen Sparbeitrag des Arbeitgebers die folgenden ausserordentlichen Sparbeiträge in Prozenten des beitragspflichtigen Lohnes:
-  -  vom 1. bis 4. Jahr: 20 Prozent pro Jahr
-  -  vom 5. bis 8. Jahr: 15 Prozent pro Jahr
-  -  vom 9. bis 12. Jahr: 10 Prozent pro Jahr
-  -  Die Berechnung der massgebenden Jahre erfolgt vom Tag des Amtsantritts bis zum Tag des Austritts aus dem Amt.
-  -  Die ausserordentlichen Sparbeiträge werden unabhängig vom Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
+- a) \* Der Kanton bezahlt zusätzlich zum gesetzlichen Sparbeitrag des Arbeitgebers die folgenden ausserordentlichen Sparbeiträge in Prozenten des versicherten Lohnes. Die Berechnung der massgebenden Jahre erfolgt vom Tag des Amtsantritts bis zum Tag des Austritts aus dem Amt. Die ausserordentlichen Sparbeiträge werden unabhängig vom Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
+  -  im 1. bis 4. Jahr: 20 Prozent;
+  -  im 5. bis 8. Jahr: 15 Prozent;
+  -  im 9. bis 12. Jahr: 10 Prozent.
+  -  …
+  -  …
 - b) \* …
-- c) \* Scheiden die Versicherten vor Vollendung des 65. Altersjahres aus dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus dem Amt die Wahl zwischen:
+- c) \* Scheiden die Versicherten vor Vollendung des 65. Altersjahrs aus dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus dem Amt die Wahl zwischen:
   -  dem Austritt aus der Kasse mit dem Anspruch auf die gesetzlichen Freizügigkeitsleistungen;
   -  dem Bezug einer Altersrente gemäss Bst. d, was frühestens ab dem vollendeten 58. Altersjahr möglich ist;
-  -  der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 65. Altersjahres auf eigene Kosten gemäss Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem vollendeten 58. Altersjahr.
-- d) \* Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt. Der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse[^2] reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen übersteigen.
-- e) \* Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten. Zur Äufnung ihres persönlichen Sparguthabens können sie Einlagen im Rahmen von § 17 Abs. 1 des Pensionskassengesetzes leisten.
+  -  der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 65. Altersjahrs auf eigene Kosten gemäss Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem vollendeten 58. Altersjahr.
+- d) \* Wählen die Versicherten die Altersrenten, so wird ihr Sparguthaben in eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende Umwandlungssatz der Zuger Pensionskasse reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozentpunkte. Bei Rentenbeginn vor dem vollendeten 65. Altersjahr erstattet der Kanton der Pensionskasse die Kosten für das zusätzlich zu stellende Vorsorgekapital samt Rückstellungen, welches sich aufgrund des gegenüber der Zuger Pensionskasse höheren Umwandlungssatzes bestimmt.
+- e) \* Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; Einkäufe bis zur maximal vorgesehen Höhe ihres Sparkontos sind zulässig.
 
 # 4. Schlussbestimmungen
 
 ###### § 9 Änderung bisherigen Rechts
 
-<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^3] wird wie folgt geändert:
+<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^2] wird wie folgt geändert:
 
 ###### § 10 \* Übergangsrecht und Besitzstand
 
@@ -163,6 +163,17 @@ GS 23, 493
 | 23.05.2013 | 03.08.2013 | § 8 Abs. 1, c), 3. | geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 8 Abs. 1, d) | geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 8 Abs. 1, e) | geändert | GS 2013/042 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a) | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a), 1. | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a), 2. | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a), 3. | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a), 4. | aufgehoben | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, a), 5. | aufgehoben | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, c) | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, c), 3. | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, d) | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 8 Abs. 1, e) | geändert | GS 2013/065 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,15 +202,25 @@ GS 23, 493
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 7 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
 | § 8 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
+| § 8 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a), 1. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a), 2. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a), 3. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a), 4. | 29.08.2013 | 01.01.2014 | aufgehoben | GS 2013/065 |
+| § 8 Abs. 1, a), 5. | 29.08.2013 | 01.01.2014 | aufgehoben | GS 2013/065 |
 | § 8 Abs. 1, b) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 8 Abs. 1, c) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, c) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, c), 2. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, c), 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, c), 3. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, d) | 31.08.2006 | 01.01.2008 | geändert | GS 29, 435 |
 | § 8 Abs. 1, d) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, d) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, e) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, e) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 10 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
 
 [^1]: BGS 111.1
-[^2]: BGS 154.31
-[^3]: Die Änderungen sind in der GO KR publiziert.
+[^2]: Die Änderungen sind in der GO KR publiziert.
