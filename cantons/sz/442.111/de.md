@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "442.111"
-title: "Vollzugsverordnung zur Strassenverordnung"
+title: "Strassenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82254/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Strassenverordnung[^1]
+# Strassenverordnung[^1]
 
 (Vom 18. Januar 2000)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 6 Abs. 3, 62 Abs. 1 und 68 der Strassenverordnung vom 15. September 1999,[^2]
+gestützt auf §§ 6 Abs. 3, 62 Abs. 1 und 68 des Strassengesetzes vom 15. September 1999,[^2]
 
 beschliesst:
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung bezeichnet die zuständigen Stellen des Kantons, der Bezirke und Gemeinden, regelt die delegierten Kompetenzen und präzisiert den Vollzug der Strassenverordnung.
+<sup>1</sup> Diese Verordnung bezeichnet die zuständigen Stellen des Kantons, der Bezirke und Gemeinden, regelt die delegierten Kompetenzen und präzisiert den Vollzug des Strassengesetzes.
 
 <sup>2</sup> Für Strassen, die in einem Nutzungsplan als Groberschliessungsstrassen festgelegt sind, gilt das Planungs- und Baugesetz.[^3]
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 Konkretisierung der Kriterien
 
-<sup>1</sup> Strassen im Sinne von § 6 der Strassenverordnung können als Verbindungsstrassen bezeichnet werden, wenn sie
+<sup>1</sup> Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungsstrassen bezeichnet werden, wenn sie
 
 - a) Ortschaften mit einander verbinden,
 - b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent der Länge ausweisen und
@@ -105,7 +105,7 @@ Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache m
 
 ###### § 12 Auflage und Einsprache
 
-<sup>1</sup> Projekte nach § 16 Abs. 1 der Strassenverordnung werden auf der Kanzlei der betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
+<sup>1</sup> Projekte nach § 16 Abs. 1 des Strassengesetzes werden auf der Kanzlei der betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
 
 <sup>2</sup> Innerhalb der Auflagefrist kann für Hauptstrassen beim Baudepartement, für Bezirksstrassen beim Bezirksrat und für Gemeindestrassen beim Gemeinderat Einsprache erhoben werden.
 
@@ -123,7 +123,7 @@ Die Gemeinden legen die Nebenradrouten und die örtlichen Radwege in Absprache m
 
 <sup>1</sup> Die Projektunterlagen sind der kantonalen Baukontrolle für das kantonale Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
 
-<sup>2</sup> Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 der Strassenverordnung.
+<sup>2</sup> Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 des Strassengesetzes.
 
 <sup>3</sup> Das Koordinationsverfahren richtet sich im Übrigen nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -181,7 +181,7 @@ Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den 
 
 ###### § 21 Duldungspflicht
 
-Anstössern und Eigentümern angrenzender Grundstücke wird im Bestreitungsfall die Duldungspflicht nach § 39 der Strassenverordnung durch anfechtbare Verfügung des Strassenträgers eröffnet.
+Anstössern und Eigentümern angrenzender Grundstücke wird im Bestreitungsfall die Duldungspflicht nach § 39 des Strassengesetzes durch anfechtbare Verfügung des Strassenträgers eröffnet.
 
 ###### § 22 Überbau und Unterbau
 
@@ -208,7 +208,7 @@ Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewil
 
 ###### § 25 Zufahrten und Zugänge
 
-<sup>1</sup> Zufahrten und Zugänge nach § 47 Strassenverordnung sind bewilligungspflichtig,
+<sup>1</sup> Zufahrten und Zugänge nach § 47 Strassengesetz sind bewilligungspflichtig,
 
 - a) wenn sie neu erstellt werden oder
 - b) wenn Planungsmassnahmen oder Bauprojekte für bestehende Einfahrten und Zugänge eine zusätzliche oder andersartige Belastung erwarten lassen.
@@ -217,13 +217,13 @@ Die Erstellung einer Baute über oder unter einer Strasse bedarf nebst der Bewil
 
 <sup>3</sup> Private Zugänge sind befahrbare Flächen entlang von Strassen, die nicht der Öffentlichkeit dienen und nicht als Fahrbahn ausgestaltet sind.
 
-<sup>4</sup> Die Bewilligung wird im Projektgenehmigungsverfahren nach der Strassenverordnung oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz erteilt.
+<sup>4</sup> Die Bewilligung wird im Projektgenehmigungsverfahren nach dem Strassengesetz oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz erteilt.
 
 # IX. Kosten
 
 ###### § 26 Bauliche Massnahmen
 
-Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 der Strassenverordnung sind mit der Bewilligung für die Zufahrt oder den Zugang festzulegen.
+Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 des Strassengesetzes sind mit der Bewilligung für die Zufahrt oder den Zugang festzulegen.
 
 ###### § 27 Beleuchtung
 
@@ -233,7 +233,7 @@ Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 der
 
 <sup>3</sup> Nach der Erstellung gehen die Beleuchtungsanlagen ohne Ausgleichszahlungen ins Eigentum der Standortgemeinde über. Der Zeitpunkt ist vertraglich zu regeln.
 
-###### § 28 Vorteilsabgabe nach § 58 der Strassenverordnung
+###### § 28 Vorteilsabgabe nach § 58 des Strassengesetzes
 
 <sup>1</sup> Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstrassen 5 Prozent.
 
@@ -271,16 +271,14 @@ Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den V
 
 Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^15] wird wie folgt geändert:
 
-| Nr. Anlagetyp | Massgebliches Verfahren Zuständige Behörde |
+| Nr. Anlagetyp Massgebliches Verfahren | Zuständige Behörde |
 |---|---|
 | 1 Verkehr: |  |
 | 11 Strassenverkehr |  |
-| 11.2 Hauptstrassen (§ 5 StrV): | Projektgenehmigungs-Regierungsrat verfahren (§ 18 StrV) (§§ 14, 15 ff. StrV) |
-
-- 11.3 Verbindungsstras- Projektgenehmigungs- Gemeinde-/Bezirksrat
-
-| sen (§ 6 StrV) | verfahren (§§ 14, 15 ff. StrV) | (§ 21 StrV) |
-|---|---|---|
+| 11.2 Hauptstrassen (§ 5 StraG): Projektgenehmigungs- | Regierungsrat |
+| verfahren (§§ 14, 15 ff. StraG) | (§ 18 StraG) |
+| 11.3 Verbindungsstras- Projektgenehmigungs- | Gemeinde-/Bezirksrat |
+| sen (§ 6 StraG) verfahren (§§ 14, 15 ff. StraG) | (§ 21 StraG) |
 
 ###### § 31 Inkrafttreten
 
@@ -288,42 +286,34 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-# Anhang: Liste der Verbindungsstrassen (§ 6 Strassenverordnung)
+# Anhang: Liste der Verbindungsstrassen (§ 6 Strassengesetz)
 
-| Anfangspunkt: Endpunkt: | Länge in m[^1]: |
-|---|---|
-| Bezirk Schwyz[^17] Hauptplatz Schwyz Schmiedgasse Herrengasse (Verbindungsstück der | 36 |
-| Hauptstrasse Nr. 8) Steinerstrasse Hauptstrasse Nr. 8 Hauptstrasse Nr. 371 | 8770 |
-| (Eglismatt, Schwyz) (Schutt, Goldau) Pragelstrasse Hauptstrasse Nr. 387 Einmündung Bisisthaler- | 224 |
-| (Hinterthal) strasse (Stützli) Morschacherstrasse Axenstrasse (Wolfs-Katastergrenze Gemeinde- | 1715 |
-| sprung) strasse Morschach | 10745 |
+|  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
+|---|---|---|---|
+| Bezirk Schwyz[^17] Hauptplatz Schwyz (Verbindungsstück der Hauptstrasse Nr. 8) | Schmiedgasse | Herrengasse | 36 |
+| Steinerstrasse | Hauptstrasse Nr. 8 (Eglismatt, Schwyz) | Hauptstrasse Nr. 371 (Schutt, Goldau) | 8770 |
+| Pragelstrasse | Hauptstrasse Nr. 387 (Hinterthal) | Einmündung Bisisthalerstrasse (Stützli) | 224 |
+| Morschacherstrasse | Axenstrasse (Wolfssprung) | Katastergrenze Gemeindestrasse Morschach | 1715 10745 |
 
-| Bezirk March Giessenstrasse Hauptstrasse Nr. 3 (Reichenburg) | Kantonsgrenze SZ/SG | 1689 |
-|---|---|---|
-| Mühlenenstrasse Hauptstrasse Nr. 3 | Hauptstrasse Nr. 390 (Tug- | 3089 |
-| (Schübelbach) | gen) |  |
-| Bahnhofstrasse Hauptstrasse Nr. 3 | Hauptstrasse Nr. 390 (Wan- | 1884 |
-| (Siebnen) | gen) |  |
-| Wägitalstrasse Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11 436 |
-| Bezirk Einsiedeln[^18] Bennauer-/Burgern-/ SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
-| Schnabelsbergstrasse Biberbrugg | (Einsiedeln) |  |
-| Langrüti-/Trachslauer-/ Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
-| Alpthalerstrasse Bahnhofplatz/Eisenbahn- Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
-| strasse (Bahnhof Einsiedeln) Birchlistrasse Grosser Herrgott | Verkehrsknoten Birchli | 996 |
-| Etzelstrasse Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
-| Alte Etzelstrasse Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse 405 |  |
-| Staumauer-/Rabennest-Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
-| strasse | genberg) |  |
-
-Staumauer-/Sulzelstrasse Staumauer (exklusiv) Viaduktstrasse (Willerzell) 3369
-
+| Bezirk March Giessenstrasse | Hauptstrasse Nr. 3 (Reichenburg) | Kantonsgrenze SZ/SG | 1689 |
+|---|---|---|---|
+| Mühlenenstrasse | Hauptstrasse Nr. 3 (Schübelbach) | Hauptstrasse Nr. 390 (Tuggen) | 3089 |
+| Bahnhofstrasse | Hauptstrasse Nr. 3 (Siebnen) | Hauptstrasse Nr. 390 (Wangen) | 1884 |
+| Wägitalstrasse | Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11 436 |
+| Bezirk Einsiedeln[^18] Bennauer-/Burgern-/ | SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
+| Schnabelsbergstrasse | Biberbrugg | (Einsiedeln) |  |
+| Langrüti-/Trachslauer-/ | Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
+| Alpthalerstrasse Bahnhofplatz/Eisenbahn- | Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
+| strasse | (Bahnhof Einsiedeln) |  |  |
+| Birchlistrasse | Grosser Herrgott | Verkehrsknoten Birchli | 996 |
+| Etzelstrasse | Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
+| Alte Etzelstrasse | Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse | 405 |
+| Staumauer-/Rabennest- | Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
+| strasse |  | genberg) |  |
+| Staumauer-/Sulzelstrasse | Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
 | Seestrasse | Kirche Willerzell | Hauptstrasse Nr. 386 (Steinbachviadukt) | 3332 |
-|---|---|---|---|
-
-Eggerstrasse Verkehrsknoten Langrüti Kirche Egg 1574
-
+| Eggerstrasse | Verkehrsknoten Langrüti | Kirche Egg | 1574 |
 | Studenstrasse | Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 24856 |
-|---|---|---|---|
 
 | Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU | 3044 |
 |---|---|---|
@@ -331,23 +321,26 @@ Eggerstrasse Verkehrsknoten Langrüti Kirche Egg 1574
 | Baer | strasse |  |
 | Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee | 545 3672 |
 
-| Gemeinde Schwyz Bienenheimstrasse | Hauptstrasse Nr. 2 (Seewen) | Steinerstrasse 548 |
-|---|---|---|
+| Gemeinde Schwyz Bienenheimstrasse | Hauptstrasse Nr. 2 (Seewen) | Steinerstrasse | 548 |
+|---|---|---|---|
 
-| Gemeinde Muotathal[^19] Bisisthalerstrasse Stützli | Gasthaus Schönenboden 6118 |
+| Gemeinde | Muotathal[^19] |
 |---|---|
 
-| Gemeinde Steinen Rossbergstrasse Dorfplatz | Gemeindegrenze Sattel 2873 |
-|---|---|
+| Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
+|---|---|---|---|
+
+| Gemeinde Steinen Rossbergstrasse | Dorfplatz | Gemeindegrenze Sattel | 2873 |
+|---|---|---|---|
 
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
 |---|---|---|---|
 
-| Gemeinde Unteriberg[^20] Studenstrasse Bezirksgrenze Einsiedeln Sihlbrücke Studen (inklusive) | 85 |
-|---|---|
-| Waagtalstrasse Hauptstrasse Nr. 386 Weglosen | 4449 4534 |
-| Gemeinde Morschach Morschacherstrasse Katastergrenze Bezirks- Post Morschach strasse | 331 |
-| Gemeinde Alpthal Alpthalerstrasse Bezirksgrenze Einsiedeln Brunni | 5725 |
+| Gemeinde Unteriberg[^20] Studenstrasse | Bezirksgrenze Einsiedeln Sihlbrücke Studen (inklusive) | 85 |
+|---|---|---|
+| Waagtalstrasse | Hauptstrasse Nr. 386 Weglosen | 4449 4534 |
+| Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirks-Post Morschach strasse | 331 |
+| Gemeinde Alpthal Alpthalerstrasse | Bezirksgrenze Einsiedeln Brunni | 5725 |
 
 | Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
 |---|---|---|---|
@@ -358,8 +351,12 @@ Eggerstrasse Verkehrsknoten Langrüti Kirche Egg 1574
 | Gemeinde Wangen Seestrasse | Hauptstrasse Nr. 390 (Knoten Wangen) | Kollegium Nuolen | 2160 |
 |---|---|---|---|
 
-| Gemeinde Wollerau Bächerstrasse Hauptstrasse Nr. 389 Hauptstrasse Nr. 3 (Bäch) 1430 Roosstrasse Hauptstrasse Nr. 389 A3-Zubringer 421 (Dorfplatz) Samstagernstrasse Hauptstrasse Nr. 389 Kantonsgrenze SZ/ZH 1756 (Fürti) Verenastrasse A3-Zubringer Roosstrasse 222 Wilenstrasse Hauptstrasse Nr. 389 Gemeindegrenze Freienbach 152 (Weingarten) 3981 |
-|---|
+| Gemeinde Wollerau Bächerstrasse | Hauptstrasse Nr. 389 | Hauptstrasse Nr. 3 (Bäch) | 1430 |
+|---|---|---|---|
+| Roosstrasse | Hauptstrasse Nr. 389 (Dorfplatz) | A3-Zubringer | 421 |
+| Samstagernstrasse | Hauptstrasse Nr. 389 (Fürti) | Kantonsgrenze SZ/ZH | 1756 |
+| Verenastrasse | A3-Zubringer | Roosstrasse | 222 |
+| Wilenstrasse | Hauptstrasse Nr. 389 (Weingarten) | Gemeindegrenze Freienbach | 152 3981 |
 
 | Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) | Gemeindegrenze Wollerau | 2823 |
 |---|---|---|---|
@@ -369,14 +366,16 @@ Eggerstrasse Verkehrsknoten Langrüti Kirche Egg 1574
 
 Oberallmeindkorporation Schwyz[^21]
 
-Genossame Muotathal[^22]
+| Genossame | Muotathal[^22] |
+|---|---|
 
 Elektrizitätswerk des Bezirkes Schwyz[^23]
 
-Etzelwerk AG, Altendorf[^24] Strassenkonsortium Studen-Ochsenboden
+| Etzelwerk | AG, | Altendorf[^24] |
+|---|---|---|
 
-| Studenstrasse Sihlbrücke (exklusiv) Dorfeingang Studen | 253 |
-|---|---|
+| Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
+|---|---|---|---|
 
 | Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) | 30 |
 |---|---|
@@ -385,7 +384,7 @@ Etzelwerk AG, Altendorf[^24] Strassenkonsortium Studen-Ochsenboden
 | SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
 | Total Länge | 90 646 |
 
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e) und vom 16. Dezember 2008 (GS 22-53).
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
@@ -400,7 +399,7 @@ Etzelwerk AG, Altendorf[^24] Strassenkonsortium Studen-Ochsenboden
 [^13]: Neu eingefügt am 11. Dezember 2007.
 [^14]: GS 15-110.
 [^15]: SRSZ 711.114.
-[^16]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323) und vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3) in Kraft getreten.
+[^16]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 [^17]: Fassung vom 16. Dezember 2008.
 [^18]: Fassung vom 16. Dezember 2008.
 [^19]: Fassung vom 29. November 2005.
