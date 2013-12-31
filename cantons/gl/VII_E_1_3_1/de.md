@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Vollzugsverordnung über den Energiefonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/992/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/1314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 
 Vollzugsverordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.01.2013)
+Vom 21.12.2010 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -63,7 +63,20 @@ verordnet:
 
 <sup>2</sup> Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10'000 Franken gewährt.
 
-<sup>3</sup> Für Betriebe mit einem Elektrizitätsverbrauch von mehr als 60'000 kWh pro Jahr kann der Kanton an die Kosten einer Energieberatung nach den Vorgaben der Energieagentur der Wirtschaft (EnAW) 25 Prozent, im Maximum 2000 Franken, an die Beratungskosten leisten. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014. \*
+<sup>3</sup> Für Betriebe mit einem Elektrizitätsverbrauch von mehr als 60'000 kWh pro Jahr kann der Kanton an die Kosten einer Energieberatung nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen 25 Prozent, im Maximum 2000 Franken, an die Beratungskosten leisten. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014. \*
+
+<sup>4</sup> Für Betriebe, die als Grossverbraucher gelten, kann der Kanton an die Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten. Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Maximum 8000 Franken. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014. \*
+
+###### Art. 3b \* \* Energieeffizienz-Gebäudetechnik
+
+<sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der Norm SIA 386.110 (EN 15232) wird ein Beitrag gewährt.
+
+<sup>2</sup> Der Beitrag wird wie folgt festgelegt:
+
+- a. Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse B, 10 Prozent der Investitionen pro Gewerk
+- b. Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse A, 20 Prozent der Investitionen pro Gewerk
+- c. Sanierungen: Verbesserung um eine GA-Effizienzklasse A, 10 Prozent der Investitionen pro Gewerk
+- d. Sanierungen: Verbesserung um zwei GA-Effizienzklassen A, 20 Prozent der Investitionen pro Gewerk
 
 ###### Art. 4 Energiecoaching
 
@@ -91,6 +104,8 @@ verordnet:
 
 <sup>1</sup> Für thermische Solaranlagen wird ein Grundbeitrag von 2000 Franken und ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren werden mit einem Faktor von 1.6 bewertet. Für thermische Solaranlagen wird maximal ein Förderbeitrag von 10'000 Franken ausbezahlt. \*
 
+<sup>2</sup> Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der nicht amortisierbaren Mehrkosten, im Maximum 10'000 Franken pro Objekt. \*
+
 ###### Art. 7 Ersatz von Elektroheizungen
 
 <sup>1</sup> Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2014 ein Beitrag von 4000 Franken gewährt. \*
@@ -102,6 +117,14 @@ verordnet:
 ###### Art. 7a \* Anschluss an Wärmenetze
 
 <sup>1</sup> Für den Anschluss an Wärmenetze wird ein pauschaler Beitrag von 4500 Franken für Ein- und Zweifamilienhäuser, 9000 Franken für Mehrfamilienhäuser, 9000 Franken für Nichtwohnbauten gewährt, wenn das Wärmenetz im Jahresmittel zu mehr als 50 Prozent mit erneuerbaren Energiequellen gespiesen wird.
+
+###### Art. 7b \* \* Mikro-Blockheizkraftwerke
+
+<sup>1</sup> Für den Einsatz eines Mikro-Blockheizkraftwerkes für Ein- und Zweifamilienhäuser wird ein einmaliger Investitionsbeitrag von 4000 Franken gewährt.
+
+<sup>2</sup> Für Mehrfamilienhäuser (ab drei Wohneinheiten) und für Nicht-Wohnbauten beträgt der Beitrag 2000 Franken pro kW elektrischer Leistung. Der maximale Beitrag pro Anlage beträgt 50'000 Franken. Im Sinne einer Förderung von Pilotanlagen werden maximal zehn Anlagen bis Ende 2015 unterstützt.
+
+<sup>3</sup> Ein Zusatzbeitrag soll ausbezahlt werden, wenn auch das hydraulische System (Wärmeverteilung im Haus, Radiatoren in den einzelnen Räumen) neu erstellt wird. Es gelten hier dieselben Bedingungen bezüglich des Einsatzes von erneuerbaren Energien wie beim Ersatz von Elektroheizungen (Art. 7 Abs. 2).
 
 ###### Art. 8 Einzelfallweise Festlegung von Beiträgen \*
 
@@ -153,6 +176,11 @@ SBE XI/8 527
 | 22.01.2013 | 01.01.2013 | Art. 7 Abs. 2 | eingefügt | SBE 2013 03 |
 | 22.01.2013 | 01.01.2013 | Art. 7 Abs. 3 | eingefügt | SBE 2013 03 |
 | 22.01.2013 | 01.01.2013 | Art. 7a | eingefügt | SBE 2013 03 |
+| 23.12.2013 | 01.01.2014 | Art. 3a Abs. 3 | geändert | SBE 2014 02 |
+| 23.12.2013 | 01.01.2014 | Art. 3a Abs. 4 | eingefügt | SBE 2014 02 |
+| 23.12.2013 | 01.01.2014 | Art. 3b \* | eingefügt | SBE 2014 02 |
+| 23.12.2013 | 01.01.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 02 |
+| 23.12.2013 | 01.01.2014 | Art. 7b \* | eingefügt | SBE 2014 02 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -167,14 +195,19 @@ SBE XI/8 527
 | Art. 3a | 29.11.2011 | 01.01.2012 | eingefügt | SBE XII/3 216 |
 | Art. 3a Abs. 1 | 22.01.2013 | 01.01.2013 | aufgehoben | SBE 2013 03 |
 | Art. 3a Abs. 3 | 19.06.2012 | 01.07.2012 | eingefügt | SBE XII/4 311 |
+| Art. 3a Abs. 3 | 23.12.2013 | 01.01.2014 | geändert | SBE 2014 02 |
+| Art. 3a Abs. 4 | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 02 |
+| Art. 3b \* | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 02 |
 | Art. 4 Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | SBE XII/3 216 |
 | Art. 4a | 22.01.2013 | 01.01.2013 | eingefügt | SBE 2013 03 |
 | Art. 5 Abs. 2 | 29.11.2011 | 01.01.2012 | aufgehoben | SBE XII/3 216 |
 | Art. 6 Abs. 1 | 22.01.2013 | 01.01.2013 | geändert | SBE 2013 03 |
+| Art. 6 Abs. 2 | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 02 |
 | Art. 7 Abs. 1 | 22.01.2013 | 01.01.2013 | geändert | SBE 2013 03 |
 | Art. 7 Abs. 2 | 22.01.2013 | 01.01.2013 | eingefügt | SBE 2013 03 |
 | Art. 7 Abs. 3 | 22.01.2013 | 01.01.2013 | eingefügt | SBE 2013 03 |
 | Art. 7a | 22.01.2013 | 01.01.2013 | eingefügt | SBE 2013 03 |
+| Art. 7b \* | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 02 |
 | Art. 8 | 29.11.2011 | 01.01.2012 | Sachüberschrift geänd. | SBE XII/3 216 |
 
 [^1]: GS VII E/1/3
