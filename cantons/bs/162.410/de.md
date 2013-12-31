@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18578/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ferien- und Urlaubsverordnung
 Verordnung betreffend Ferien und Urlaub der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Ferien- und Urlaubsverordnung)
-Vom 6. Juli 2004 (Stand 1. Januar 2012)
+Vom 6. Juli 2004 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -134,8 +134,8 @@ Arbeitsverhältnisses verfügt. In allen übrigen Fällen zieht ein Ferienüberz
 Kürzung des Ferienanspruches bei Krankheit und Unfall
 
 Ist eine Mitarbeiterin bzw. ein Mitarbeiter insgesamt während mehr
-als drei Monaten innerhalb eines Jahres infolge Krankheit oder Unfall arbeitsunfähig, verkürzt sich die Feriendauer ab dem 4. Monat um
-jeweils 1/12 pro Abwesenheitsmonat.
+als drei Monaten innerhalb eines Jahres infolge Krankheit oder Unfall
+arbeitsunfähig, verkürzt sich die Feriendauer ab dem 4. Monat um jeweils 1/12 pro Abwesenheitsmonat.
 1
 
 2
@@ -152,7 +152,8 @@ am 1. Januar nicht unterbrochen.
 
 Kürzung der Ferien bei Urlaub
 
-Die Gewährung von bezahltem Urlaub hat keine Kürzung der Ferien zur Folge.
+Die Gewährung von bezahltem Urlaub hat keine Kürzung der Ferien
+zur Folge.
 2
 Unbezahlter Urlaub bis zu einem Monat hat keinen Einfluss auf den
 Ferienanspruch. Dauert der unbezahlte Urlaub länger als einen Monat, so werden die Ferien im Verhältnis des Urlaubes zum vollen Jahr
@@ -163,8 +164,8 @@ gekürzt.
 
 Finanzielle Abgeltung bei Beendigung des Arbeitsverhältnisses
 
-Eine finanzielle Abgeltung von Ferien ist nur dann zulässig, wenn
-die Ferien bis zur Beendigung des Arbeitsverhältnisses nicht bezogen
+Eine finanzielle Abgeltung von Ferien ist nur dann zulässig, wenn die
+Ferien bis zur Beendigung des Arbeitsverhältnisses nicht bezogen
 werden können.
 2
 Endet das Arbeitsverhältnis durch Invalidität oder Tod, werden die
@@ -186,9 +187,9 @@ Zuständig zur Bewilligung von bezahltem Urlaub ist die Anstellungsbehörde, sof
 
 Urlaubsgrund in den Ferien
 
-Fällt ein Urlaubsgrund in die Ferien oder auf einen arbeitsfreien
-Tag, einschliesslich arbeitsfreien Samstag oder Sonntag, so wird der
-Urlaub nicht vor- oder nachgewährt.
+Fällt ein Urlaubsgrund in die Ferien oder auf einen arbeitsfreien Tag,
+einschliesslich arbeitsfreien Samstag oder Sonntag, so wird der Urlaub
+nicht vor- oder nachgewährt.
 2
 Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
 1
@@ -230,35 +231,37 @@ Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren mit jedem Dienstalters
 
 Bezahlter Urlaub für ausserschulische Jugendarbeit
 
-Auszubildende erhalten bis zum vollendeten 30. Altersjahr bezahlten Urlaub von bis zu fünf Arbeitstagen pro Kalenderjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen
-der ausserschulischen Jugendarbeit in einer kulturellen, sportlichen
-oder sozialen Organisation.
+Auszubildende erhalten bis zum vollendeten 30. Altersjahr bezahlten
+Urlaub von bis zu fünf Arbeitstagen pro Kalenderjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen der
+ausserschulischen Jugendarbeit in einer kulturellen, sportlichen oder
+sozialen Organisation.
 2
 Diese Regelung gilt für Auszubildende, die sich in einer Berufslehre,
-einer Vor- und Anlehre sowie einem Praktikum von mindestens einem Jahr Dauer befinden.
+einer Vor- und Anlehre sowie einem Praktikum von mindestens einem
+Jahr Dauer befinden.
 3
 Die Lohnzahlung erfolgt unter Verrechnung allfälliger Lohnersatzzahlungen Dritter.
 1
 
 § 16.
+1
 
 Bezahlter Urlaub für die Ausübung eines öffentlichen
 Amtes
 
-Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes gilt
-die:
+Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes gilt die:
 a)
 Mitgliedschaft in einem kantonalen Parlament,
 b)
 Mitgliedschaft im eidgenössischen Parlament,
-1
 
 § 15 samt Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1.
 2008).
 § 15a eingefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008, publiziert
 am 6. 9. 2008).
 4)
-§ 15b eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publi ziert am 30. 1. 2010).
+§ 15b eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert
+am 30. 1. 2010).
 2)
 
 3)
@@ -294,15 +297,10 @@ werden.
 Sofern Verbandsfunktionärinnen und -funktionäre von ihrem Personalverband ein entsprechendes Mandat haben, kann ihnen pro Jahr
 bezahlter Urlaub im folgenden Umfang bewilligt werden:
 – als Delegierte von Personalverbänden in Dachorganisationen oder
-zwischenstaatlichen
-Arbeitsgemeinschaften:
-die
-erforderliche
-Arbeitszeit, maximal 15 Arbeitstage
+zwischenstaatlichen Arbeitsgemeinschaften: die erforderliche Arbeitszeit, maximal 15 Arbeitstage
 – als Mitglied der von Personalverbänden gewählten Vorstände sowie
 als Mitglied von Personalverbänden zur Behandlung von Personalund Fachfragen gebildeten Kommissionen: die erforderliche Arbeitszeit, maximal 10 Arbeitstage
-– weitere mandatierte Verbandsfunktionäre: die erforderliche
-Arbeitszeit, maximal 5 Arbeitstage.
+– weitere mandatierte Verbandsfunktionäre: die erforderliche Arbeitszeit, maximal 5 Arbeitstage.
 3
 Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht kumuliert werden.
 1
@@ -311,7 +309,8 @@ Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht ku
 
 Bezahlter Urlaub für persönliche Angelegenheiten
 
-Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub in folgendem Umfang:
+Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub
+in folgendem Umfang:
 1. 5)
 Heirat oder Eintragung der Partnerschaft der Mitarbeiterin
 bzw. des Mitarbeiters 2 Arbeitstage
@@ -336,9 +335,8 @@ Staatspersonal: Dienstverhältnis
 
 3. 7)
 
-Geburt des Kindes der Partnerin 5 Tage Der Bezug dieser
-fünf Arbeitstage hat innert drei Monaten zu erfolgen. Der
-Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
+Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die
+Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
 4. 8)
 Bei unvorhergesehenen Betreuungsengpässen von eigenen
 Kindern bzw. nahen Angehörigen können Mitarbeiterinnen
@@ -355,11 +353,11 @@ Personen: Bestattung in Basel und Umgebung bis ½ Arbeitstag bei grösserer Entf
 8.
 Wohnungswechsel 1 Arbeitstag
 9.
-Im erforderlichen Umfang bei Vorladungen vor eine Behörde oder ein Gericht als Zeugin, Zeuge, Auskunftsperson oder
+Im erforderlichen Umfang bei Vorladungen vor eine Behörde
+oder ein Gericht als Zeugin, Zeuge, Auskunftsperson oder
 Expertin, Experte
 2
-Als nahe Angehörige im Sinne dieser Verordnung gelten alle im
-gleichen Haushalt wohnenden Personen sowie die Ehegattin bzw. der
+Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt wohnenden Personen sowie die Ehegattin bzw. der
 Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner
 und die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, die Kinder, die Eltern, die Geschwister, Stiefeltern und
 Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des
@@ -379,8 +377,8 @@ Adoptivkind bisher nicht im selben Haushalt lebte und nicht älter ist
 als 5 Jahre.
 1
 
-§ 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 5. 7. 2011 (wirksam seit 10. 7.
-2011).
+§ 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 14. 1. 2014 (wirksam seit 1. 1.
+2014, publiziert am 18. 1. 2014).
 8)
 § 18 Abs. 1 Ziff. 4 in der Fassung des RRB vom 5. 7. 2011 (wirksam seit 10. 7.
 2011).
@@ -402,8 +400,10 @@ Ferien- und Urlaubsverordnung
 
 162.410
 
-Arbeiten beide künftigen Adoptiveltern beim Kanton Basel-Stadt,
-so besteht insgesamt nur ein Anspruch auf bezahlten Urlaub im Umfang von acht Wochen. Die künftigen Adoptiveltern können den Anspruch nach eigenem Ermessen unter sich aufteilen.
+Arbeiten beide künftigen Adoptiveltern beim Kanton Basel-Stadt, so
+besteht insgesamt nur ein Anspruch auf bezahlten Urlaub im Umfang
+von acht Wochen. Die künftigen Adoptiveltern können den Anspruch
+nach eigenem Ermessen unter sich aufteilen.
 3
 Krankheit oder Unfall nach Antritt des Adoptionsurlaubs verlängert
 den Urlaub nicht.
@@ -433,12 +433,9 @@ Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des 
 wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits bezogenen unbezahlten Urlaubstage angerechnet werden. Die Mitarbeiterin bzw. der Mitarbeiter hat jeweils den gemäss Pensionskassengesetz
 zu entrichtenden Arbeitnehmerbeitrag zu bezahlen. 13)
 5
-Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin
-bzw. dem Mitarbeiter bezüglich der Pensionskassenversicherung das
-Wahlrecht zu, entweder die Vollversicherung unter Übernahme sowohl der Arbeitnehmer- als auch der Arbeitgeberbeiträge für die
-Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber
-nur eine Risikoversicherung für Tod und Invalidität abzuschliessen
-unter Übernahme des Risikobeitrags für die gesamte Dauer des unbezahlten Urlaubs. 14)
+Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw.
+dem Mitarbeiter bezüglich der Pensionskassenversicherung das Wahlrecht zu, entweder die Vollversicherung unter Übernahme sowohl der
+Arbeitnehmer- als auch der Arbeitgeberbeiträge für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber nur eine Risikoversicherung für Tod und Invalidität abzuschliessen unter Übernahme des Risikobeitrags für die gesamte Dauer des unbezahlten Urlaubs. 14)
 6
 Unbezahlter Urlaub kann erst bewilligt werden, wenn vorgängig allfällige Ferienrestanzen bezogen und Überstundenguthaben kompensiert worden sind. 15)
 1
@@ -474,8 +471,8 @@ Unbezahlte Elternzeit
 Mitarbeiterinnen und Mitarbeitern wird bei Geburt eines oder mehrerer Kinder auf Gesuch hin für die Dauer von längstens 8 Monaten
 unbezahlte Elternzeit gewährt.
 2
-Bei Wiederaufnahme der Arbeit wird die bisherige Stelle zugesichert. Falls dies aus betrieblichen Gründen nicht möglich ist, wird
-eine der Ausbildung entsprechende Stelle angeboten.
+Bei Wiederaufnahme der Arbeit wird die bisherige Stelle zugesichert. Falls dies aus betrieblichen Gründen nicht möglich ist, wird eine
+der Ausbildung entsprechende Stelle angeboten.
 3
 Arbeiten beide Eltern beim Kanton Basel-Stadt, besteht insgesamt
 ein Anspruch auf 8 Monate Elternzeit. Die Eltern können die unbezahlte Elternzeit frei untereinander aufteilen.
@@ -496,15 +493,21 @@ V. Schluss- und Übergangsbestimmungen
 
 Übergangsbestimmung
 
-Allfällige Ferienrestanzen aus den Jahren 2004 und früher sind innert fünf Jahren nach Wirksamwerden dieser Verordnung zu beziehen. In dieser Frist nicht bezogene Ferienrestanzen verfallen.
+Allfällige Ferienrestanzen aus den Jahren 2004 und früher sind innert fünf Jahren nach Wirksamwerden dieser Verordnung zu beziehen.
+In dieser Frist nicht bezogene Ferienrestanzen verfallen.
 1
 
 § 22.
 
 Aufhebung von Erlassen
 
-Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die
-Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September 1970 aufgehoben.
+Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten
+des Kantons Basel-Stadt vom 15. September 1970 aufgehoben.
+1
+
+§ 23.
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2005
+wirksam.
 1
 
 16)
@@ -514,14 +517,3 @@ Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons
 
 § 20a eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 § 20b eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-
-Ferien- und Urlaubsverordnung
-
-162.410
-
-§ 23.
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2005
-wirksam.
-1
-
-9
