@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden)"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20101101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kräutertee, Kaffee, Säfte, Sirupe, Limonaden)
 
 817.022.111
 
-vom 23. November 2005 (Stand am 1. November 2010)
+vom 23. November 2005 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -57,18 +57,15 @@ g.
 
 Gemüsesaft;
 
-h.
+h.3
 
-Instant- und Fertiggetränke;
+Instant- und Fertiggetränke auf Basis von Zutaten wie Kaffee, KaffeeErsatzmitteln, Tee, Kräutern, Früchten oder Guarana sowie coffeinhaltige
+Fertiggetränke;
 
-i.3
+i.4
 
 alkoholfreier Wermut, alkoholfreier Aperitif, alkoholfreier Bitter, alkoholfreier Obstwein, alkoholfreies Bier, alkoholfreier Wein, alkoholfreier
 Schaumwein;
-
-j.
-
-Kaffee, Kaffee-Ersatzmittel;
 
 AS 2005 6135
 1
@@ -77,6 +74,9 @@ SR 817.02
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 3
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+4
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 
@@ -85,6 +85,10 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 817.022.111
 
 Lebensmittel und Gebrauchsgegenstände
+
+j.
+
+Kaffee, Kaffee-Ersatzmittel;
 
 k.
 
@@ -94,10 +98,10 @@ l.
 
 Guarana;
 
-m.4 Sojadrink und Getreidedrink.
+m.5 Sojadrink und Getreidedrink.
 2 Sie gilt nicht für Wasser für den menschlichen Gebrauch; dieses ist in der Verord-
 
-nung des EDI vom 23. November 20055 über Trink-, Quell- und Mineralwasser
+nung des EDI vom 23. November 20056 über Trink-, Quell- und Mineralwasser
 geregelt.
 Art. 2
 
@@ -107,127 +111,114 @@ Ethylalkoholgehalt
 
 Ethylalkoholgehalt von alkoholfreien Getränken darf 0,5 Volumenprozent
 nicht überschreiten.
+
 2 Für Sirup ist die trinkfertige Verdünnung massgebend.
 
 2. Kapitel: Fruchtsaft, Fruchtnektar
 1. Abschnitt: Fruchtsaft
-Art. 3
+Art. 37
 
 Definitionen
 
-1 Fruchtsaft
+1 Fruchtsaft ist ein unvergorener, gärfähiger Saft aus den geniessbaren Teilen fri-
 
-ist ein unvergorener, gärfähiger Saft aus frischen oder durch Kälte
-haltbar gemachten, gesunden und reifen Früchten, der die charakteristische Farbe,
-das charakteristische Aroma und den charakteristischen Geschmack der Früchte
-besitzt, von denen er stammt.6
+scher oder durch Kälte haltbar gemachter gesunder und reifer Früchte einer oder
+mehrerer Fruchtarten. Der Fruchtsaft besitzt die charakteristische Farbe, das charakteristische Aroma und den charakteristischen Geschmack der Früchte, aus denen
+er stammt.
+2 Fruchtsaft ist auch der Saft, der aus konzentriertem Fruchtsaft mit Trinkwasser
 
-2 Fruchtsaft ist auch der Saft, der aus konzentriertem Fruchtsaft durch Rückverdün-
+wiederhergestellt worden ist.
+3 Konzentrierter Fruchtsaft (Fruchtsaftkonzentrat) ist Fruchtsaft einer oder mehrerer
 
-nung mit Trinkwasser hergestellt worden ist und gleichartige sensorische und analytische Eigenschaften besitzt wie der aus Früchten derselben Art hergestellte Fruchtsaft nach Absatz 1.
+Fruchtarten, dem auf physikalischem Wege ein bestimmter Anteil des natürlichen
+Wassers entzogen worden ist.
+4 Getrockneter
 
-3 Konzentrierter Fruchtsaft ist Fruchtsaft, dem auf physikalischem Wege Wasser
-
+Fruchtsaft (Fruchtsaftpulver) ist Fruchtsaft einer oder mehrerer
+Fruchtarten, dem auf physikalischem Wege nahezu das gesamte natürliche Wasser
 entzogen worden ist.
-
-4 Getrockneter Fruchtsaft ist Fruchtsaft, dem auf physikalischem Wege nahezu das
-
-gesamte Wasser entzogen worden ist.
 
 5 Verdünnter Fruchtsaft ist ein Getränk, das durch Verdünnen von Fruchtsaft, kon-
 
 zentriertem Fruchtsaft, Fruchtmark, konzentriertem Fruchtmark oder deren Gemisch
 mit Trinkwasser hergestellt worden ist.
-6 Fruchtmark ist das unvergorene gärfähige Mark, das aus dem passierten geniessbaren Teil der ganzen oder geschälten Frucht ohne Abtrennen des Saftes gewonnen
-worden ist.
+6 Mit Wasser extrahierter Fruchtsaft ist Fruchtsaft, der gewonnen worden ist durch
 
-4
+die Diffusion mit Wasser aus:
 5
 6
+7
 
 2
 
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 SR 817.022.102
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
 
-Alkoholfreie Getränke
-
-Art. 3a7
+Alkoholfreie Getränke. V des EDI
 
 817.022.111
 
+a.
+
+fleischigen ganzen Früchten, deren Saft nicht mit physikalischen Verfahren
+extrahiert werden kann; oder
+
+b.
+
+getrockneten ganzen Früchten.
+
+7 Fruchtmark ist das unvergorene gärfähige Erzeugnis, das durch geeignete physika-
+
+lische Verfahren wie Passieren, Zerkleinern oder Mahlen des geniessbaren Teils der
+ganzen oder geschälten Frucht ohne Abtrennen des Saftes gewonnen worden ist.
+8 Konzentriertes Fruchtmark ist das aus Fruchtmark durch physikalisches Abtrennen
+
+eines bestimmten Anteils des natürlichen Wassergehalts gewonnene Erzeugnis. Ihm
+können Restaurationsaromen hinzugefügt werden. Diese müssen mit geeigneten
+physikalischen Verfahren gemäss Anhang 1 erzeugt und von derselben Fruchtart
+gewonnen sein.
+9 Fruchtfleisch oder Zellen sind die aus den geniessbaren Teilen von Früchten der
+
+gleichen Art, ohne Abtrennen des Saftes, gewonnenen Erzeugnisse. Bei Zitrusfrüchten sind Fruchtfleisch oder Zellen die aus dem Endokarp gewonnenen Saftsäcke.
+10 Restaurationsaromen werden in Abweichung von Anhang 3 Ziffer 24 der Verordnung des EDI vom 23. November 20058 über die Kennzeichnung und Anpreisung
+von Lebensmitteln (LKV) bei der Verarbeitung der Früchte mittels geeigneter physikalischer Verfahren gewonnen. Diese physikalischen Verfahren können eingesetzt
+werden, um die Aromaqualität zu erhalten, zu bewahren oder zu stabilisieren und
+umfassen vor allem Pressen, Extraktion, Destillation, Filtern, Adsorption, Evaporation, Fraktionieren und Konzentrieren. Das Aroma wird aus den geniessbaren Teilen
+der Frucht gewonnen, kann jedoch auch kaltgepresstes Öl aus Zitrusschalen und
+Bestandteile der Steine enthalten.
+
+Art. 3a9
+
 Zulässige Behandlungen und Stoffe
 
-Für die Lebensmittel nach Artikel 3 Absätze 1–4 sind die Behandlungen und Stoffe
-gemäss Anhang 1 zulässig.
+Für die Lebensmittel nach Artikel 3 Absätze 1–4 und 6 sind die Behandlungen und
+Stoffe gemäss Anhang 1 zulässig.
 Art. 4
 
 Anforderungen
 
 1 Fruchtsaft muss folgende Anforderungen erfüllen:
 
+8
+9
+
 a.
 
-Der Gehalt an gesamter aus der Frucht stammender löslicher Trockensubstanz muss dem natürlichen Gehalt der verwendeten Frucht entsprechen.
+Der Gehalt an gesamter aus der Frucht stammender löslicher Trockensubstanz muss dem natürlichen Gehalt der verwendeten Frucht entsprechen und
+darf, ausser bei Verschnitten mit Saft derselben Fruchtart, nicht verändert
+werden.
 
 b.
 
-Das Mischen verschiedener Fruchtsäfte oder von Fruchtmark ist erlaubt.
+Bei der Herstellung von Fruchtsaft ist das Mischen von Fruchtsaft mit
+Fruchtmark zulässig. Bei der Herstellung von Fruchtsaft aus Fruchtsaftkonzentrat ist das Mischen von Fruchtsaft oder konzentriertem Fruchtsaft mit
+Fruchtmark oder konzentriertem Fruchtmark erlaubt.
 
-c.
-
-Apfelsaft darf bis höchstens 10 Massenprozent Birnensaft, Birnensaft bis
-höchstens 10 Massenprozent Apfelsaft und Orangensaft bis höchstens
-10 Massenprozent Mandarinensaft oder je die entsprechende Menge Konzentrat enthalten.
-
-d.
-
-Die Zugabe von Kohlendioxid ist erlaubt.
-
-e.8
-
-Die Zugabe von Zuckerarten ist zu folgenden Zwecken und bis zu folgenden
-Anteilen zugelassen:
-1. zur Korrektur eines natürlichen Mangels an Zuckerarten: bis höchstens
-insgesamt 15 g pro Liter (ausgedrückt in Trockenmasse);
-2. zur Erzielung eines süssen Geschmacks: bis höchstens insgesamt 150 g
-pro Liter (ausgedrückt in Trockenmasse); bei Saft von Zitronen, Limetten, Bergamotten sowie schwarzen, roten oder weissen Johannisbeeren:
-bis höchstens insgesamt 200 g pro Liter;
-3. zur Korrektur sowohl eines natürlichen Mangels an Zuckerarten wie
-auch zur Erzielung eines süssen Geschmacks: zusammen insgesamt
-höchstens 150 g pro Liter; bei Saft von Zitronen, Limetten, Bergamotten sowie schwarzen, roten oder weissen Johannisbeeren: höchstens
-200 g pro Liter.
-
-f.9
-
-Bei Birnen- und Traubensaft ist die Zugabe von Zuckerarten verboten.
-
-g.
-
-Die Zuckerung und die Säuerung ein und desselben Fruchtsaftes schliessen
-einander aus.
-
-h.
-
-Das Aroma von rückverdünntem Fruchtsaft muss mit Hilfe der flüchtigen
-Aromastoffe, die bei der Konzentrierung des ursprünglichen Fruchtsaftes
-aufgefangen worden sind, wiederhergestellt werden.
-
-i.10 Fruchtsaft aus Konzentrat muss im Vergleich zu einem durchschnittlichen,
-aus Früchten derselben Art nach Artikel 3 Absatz 1 gewonnenen Saft
-zumindest gleichartige organoleptische und analytische Eigenschaften aufweisen. Die Mindestbrixwerte richten sich nach Anhang 3.
-7
-8
-9
-10
-
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4645).
+SR 817.022.21
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021). Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 5017).
 
 3
 
@@ -235,20 +226,82 @@ Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 
 
 Lebensmittel und Gebrauchsgegenstände
 
+c.
+
+Es dürfen enthalten:
+1. Apfelsaft: höchstens 10 Massenprozent Birnensaft oder die entsprechende Menge Konzentrat;
+2. Birnensaft: höchstens 10 Massenprozent Apfelsaft oder die entsprechende Menge Konzentrat;
+3. Orangensaft: höchstens 10 Massenprozent Mandarinensaft oder die entsprechende Menge Konzentrat;
+
+d.
+
+Die Zugabe von fruchtarteigenem Restaurationsaroma, Fruchtfleisch und
+Zellen zu Fruchtsaft und Fruchtsaft aus Fruchtsaftkonzentrat sowie die
+Zugabe von wieder hinzugefügten Weinsäuresalzen zu Traubensaft sind
+erlaubt.
+
+e.
+
+Die Zugabe von Zuckerarten ist verboten.
+
+f.
+
+Aroma, Fruchtfleisch und Zellen, die mit geeigneten physikalischen Verfahren aus derselben Fruchtart gewonnen wurden, dürfen im Fruchtsaft und im
+Fruchtsaft aus Fruchtsaftkonzentrat wiederhergestellt werden.
+
+g.
+
+Die lösliche Trockenmasse von Fruchtsaft aus Konzentrat muss dem Mindestbrixwert für wiederhergestellte Fruchtsäfte gemäss Anhang 3 entsprechen. Wird Fruchtsaft aus Fruchtsaftkonzentrat aus einer in Anhang 3 nicht
+aufgeführten Frucht hergestellt, so muss der Mindestbrixwert des wiederhergestellten Fruchtsaftes dem Brixwert des Saftes, der aus der zur Herstellung
+des Konzentrats verwendeten Frucht extrahiert wurde, entsprechen.
+
+h.
+
+Bei Zitrusfrüchten muss der Fruchtsaft vom Endokarp stammen. Ausgenommen ist Limettensaft; dieser kann aus der ganzen Frucht gewonnen werden.
+
+i.
+
+Wird Fruchtsaft aus Früchten mit Kernen, Samenkörnern und Schale hergestellt, so dürfen Stücke oder Bestandteile von Kernen, Samenkörnern und
+Schale nicht im Saft enthalten sein. Ausgenommen sind Fälle, in denen Stücke oder Bestandteile von Kernen, Samenkörnern und Schale nicht durch
+Verfahren der guten Herstellungspraxis entfernt werden können.
+
+j.
+
+Fruchtsaft aus Fruchtsaftkonzentrat muss mit geeigneten Verfahren hergestellt werden, sodass er die wesentlichen physikalischen, chemischen, organoleptischen und nährstoffbezogenen Merkmale eines durchschnittlichen,
+aus Früchten derselben Art hergestellten Saftes aufweist.
+
+k.
+
+Fruchtsaft, Fruchtsaft aus Fruchtsaftkonzentrat und mit Wasser extrahiertem
+Fruchtsaft dürfen zur Korrektur des sauren Geschmacks bis zu 3 g/l Zitronen- oder Limettensaft oder konzentrierter Zitronen- oder Limettensaft, ausgedrückt als Zitronensäureanhydrid, zugesetzt werden.
+
+l.
+
+Die Zugabe von Kohlendioxid ist erlaubt.10
+
 2 Für konzentrierten, getrockneten und verdünnten Fruchtsaft, der für die unmittel-
 
 bare Abgabe an Konsumentinnen und Konsumenten bestimmt ist, gelten folgende
 Anforderungen:
+10
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+Alkoholfreie Getränke. V des EDI
+
 a.
+
+817.022.111
 
 Konzentrierter Fruchtsaft muss mindestens auf die Hälfte des Volumens des
 ursprünglichen Fruchtsaftes reduziert sein.
 
-b.
-
-Die bei der Konzentrierung oder Trocknung aufgefangenen Aromastoffe
-müssen wieder zugesetzt werden.
-
+b.11 Aroma, Fruchtfleisch und Zellen, die mit geeigneten physikalischen Verfahren aus derselben Fruchtart gewonnen wurden, dürfen im konzentrierten
+Fruchtsaft wiederhergestellt werden.
+bbis.12 Sie dürfen zur Korrektur des sauren Geschmacks bis zu 3 g/l Zitronenoder Limettensaft oder konzentrierten Zitronen- oder Limettensaft, ausgedrückt als Zitronensäureanhydrid, enthalten.
 c.
 
 Bei verdünntem Fruchtsaft muss der Fruchtsaftanteil im Enderzeugnis mindestens 50 Massenprozent betragen.
@@ -261,37 +314,59 @@ Art. 5
 
 Sachbezeichnung
 
-1 Enthält ein Fruchtsaft mehrere Fruchtsaftarten, so muss dies aus der Sachbezeich-
+1 Enthält ein Fruchtsaft zwei oder mehr Fruchtsaftarten, so muss dies aus der Sach-
 
-nung deutlich hervorgehen (z.B. «Fruchtsaftgemisch»). Ebenfalls zulässig ist die
-Angabe der einzelnen Fruchtsaftarten in mengenmässig absteigender Reihenfolge
-(z.B. «Saft aus Orangen und Aprikosen»).
-
+bezeichnung deutlich hervorgehen (z. B. «Fruchtsaftgemisch», «Mehrfruchtsaft»).
+Ebenfalls zulässig ist die Angabe der einzelnen Fruchtsaftarten in absteigender
+Reihenfolge des Volumens entsprechend den Angaben in der Zutatenliste (z. B.
+«Saft aus Orangen und Aprikosen»).13
+1bis Absatz 1 gilt nicht für die Zugabe von Zitronen- oder Limettensaft zur Korrektur
+des sauren Geschmacks eines Fruchtsafts.14
 2 Apfel- und Birnensaft und deren Mischungen dürfen als «Kernobstsaft», «Obst-
 
 saft» oder «Süssmost» bezeichnet werden.
-3 Bei
+3 …15
+4 Wird in der Sachbezeichnung auf eine Fruchtsorte hingewiesen (z.B. «Gravenstei-
 
-Fruchtsäften, denen Zuckerarten zur Erzielung eines süssen Geschmackes
-zugegeben worden sind, muss die Sachbezeichnung durch eine Angabe wie «gezuckert» oder «mit Zuckerzusatz», gefolgt von der Angabe der Höchstmenge der
-zugegebenen Zuckerarten, ergänzt werden.
-
-4 Wird in der Sachbezeichnung auf eine Fruchtsorte hingewiesen (z.B. «Gravensteiner-Apfelsaft»), so muss deren Saftanteil im Endprodukt mindestens 80 Massenprozent betragen.
+ner-Apfelsaft»), so muss deren Saftanteil im Endprodukt mindestens 80 Massenprozent betragen.
 5 Bei getrocknetem Fruchtsaft kann «getrocknet» durch «in Pulverform» ersetzt und
 
 durch die Angabe der angewandten Sonderbehandlung ergänzt oder ersetzt werden
 (z.B. «gefriergetrocknet»).
+6 Bei Fruchtsaft und Fruchtmark, die mit der entsprechenden Sachbezeichnung oder
+
+der gebräuchlichen Bezeichnung der jeweils verwendeten Frucht benannt sind, sind
+die in Anhang 3 aufgeführten Fruchtarten zu verwenden. Bei Fruchtarten, die nicht
+
+11
+12
+13
+14
+15
+
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Aufgehoben durch Ziff. I der V des EDI vom 25. Nov. 2013, mit Wirkung seit
+1. Jan. 2014 (AS 2013 5017).
+
+5
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
+in Anhang 3 aufgeführt sind, ist der korrekte botanische oder allgemein gebräuchliche Name zu verwenden.16
 Art. 6
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23. November 200511 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV)
-sind anzugeben:
-
-11
-
-4
-
+Zusätzlich zu den Angaben nach Artikel 2 LKV17 sind anzugeben:18
 a.
 
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung bei
@@ -302,22 +377,18 @@ b.
 der Mindestgehalt an Fruchtsaft, Fruchtmark oder einem Gemisch dieser
 Bestandteile in der Nähe der Sachbezeichnung bei verdünntem Fruchtsaft.
 
-SR 817.022.21
-
-Alkoholfreie Getränke
-
-817.022.111
-
 2. Abschnitt: Fruchtnektar
 Art. 7
 
 Definition
 
-1 Fruchtnektar ist ein unvergorenes gärfähiges Getränk aus Fruchtsaft, konzentrier-
+1 Fruchtnektar
 
-tem Fruchtsaft, Fruchtmark, konzentriertem Fruchtmark oder deren Gemisch, das
-mit Trinkwasser verdünnt wurde und dem Zuckerarten zugegeben worden sind.
-2 Zur Herstellung sind die Behandlungen und Stoffe gemäss Anhang 1 zulässig.12
+ist ein unvergorenes gärfähiges Erzeugnis, das durch Zusatz von
+Wasser, mit oder ohne Zusatz von Zuckerarten oder Honig, zu Fruchtsaft, Fruchtsaft
+aus Konzentrat, aus Wasser extrahiertem Fruchtsaft, Fruchtsaftkonzentrat, Fruchtmark oder konzentriertem Fruchtmark oder zu deren Gemisch hergestellt wird.19
+
+2 Zur Herstellung sind die Behandlungen und Stoffe gemäss Anhang 1 zulässig.20
 
 Art. 8
 
@@ -325,33 +396,69 @@ Anforderungen
 
 1 Die fertigen Erzeugnisse müssen je nach Fruchtart die Mindestgehalte an Frucht-
 
-saft oder Fruchtmark nach Anhang 2 aufweisen.13
+saft oder Fruchtmark nach Anhang 2 aufweisen.21
+2 Die Zugabe von Zuckerarten oder Honig bis zu 20 Massenprozent des Endproduk-
 
-2 Die Zugabe von Zuckerarten ist bis insgesamt höchstens 20 Massenprozent des
-Endproduktes zulässig. Die Zuckerarten dürfen vollständig durch Honig ersetzt
-werden; dafür gilt dieselbe Höchstmenge.
-3 Das Mischen von Fruchtnektar einer oder mehrerer Fruchtarten untereinander,
+tes sowie die Zugabe von fruchtarteigenem Restaurationsaroma, Fruchtfleisch und
+Zellen ist zulässig.22
+3 Das
+
+Mischen von Fruchtnektar einer oder mehrerer Fruchtarten untereinander,
 gegebenenfalls unter Zugabe von Fruchtsaft oder Fruchtmark, ist zulässig. In diesem
 Falle muss die Summe der einzelnen Quotienten (Fruchtsaft- und Fruchtmarkanteil
-dividiert durch den angegebenen Mindestgehalt der entsprechenden Frucht nach
-Anhang 2) mindestens 1 sein.14
-4 Die Zugabe von Kohlendioxid ist erlaubt.
 
+16
+17
+18
+19
+20
+21
+22
+
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1021).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1021).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+Alkoholfreie Getränke. V des EDI
+
+817.022.111
+
+dividiert durch den angegebenen Mindestgehalt der entsprechenden Frucht nach
+Anhang 2) mindestens 1 sein.23
+4 Die Zugabe von Kohlendioxid ist erlaubt.
+5 Aroma, Fruchtfleisch und Zellen, die mit geeigneten physikalischen Verfahren aus
+
+derselben Fruchtart gewonnen wurden, dürfen im Fruchtnektar wiederhergestellt
+werden.24
 Art. 9
 
 Sachbezeichnung
 
-Für die Sachbezeichnung von Fruchtnektar gilt Artikel 5 Absatz 1 sinngemäss.
+1 Für die Sachbezeichnung von Fruchtnektar gilt Artikel 5 Absatz 1 sinngemäss.
+2 Bei
+
+Fruchtnektaren, die mit der entsprechenden Sachbezeichnung oder der
+gebräuchlichen Bezeichnung der jeweils verwendeten Frucht benannt sind, sind die
+in Anhang 3 aufgeführten Fruchtarten zu verwenden. Ist die Fruchtart nicht in
+Anhang 3 aufgeführt, so ist der korrekte botanische oder allgemein gebräuchliche
+Name zu verwenden.25
 Art. 10
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV15 sind anzugeben:
-
-12
-13
-14
-15
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV26 sind anzugeben:
 
 a.
 
@@ -362,19 +469,44 @@ b.
 
 der Mindestgehalt an Fruchtbestandteilen in der Nähe der Sachbezeichnung.
 
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-SR 817.022.21
+2 Eine Angabe, dass dem Fruchtnektar keine Zuckerarten zugesetzt wurden, oder
 
-5
+eine andere Angabe, bei der davon auszugehen ist, dass sie für die Konsumentin
+oder den Konsumenten dieselbe Bedeutung hat, ist nur zulässig, wenn das Erzeugnis
+keine zugesetzten Monosaccharide oder Disaccharide oder andere Lebensmittel
+enthält, die wegen ihrer süssenden Eigenschaften verwendet werden.27
+3 Sind Zuckerarten von Natur aus im Fruchtnektar enthalten, so muss zusätzlich zu
+
+einem Hinweis nach Absatz 2 der Hinweis «Enthält von Natur aus Zuckerarten» auf
+dem Etikett aufgeführt werden.28
+
+23
+24
+25
+26
+27
+28
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1021).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+SR 817.022.21
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+7
 
 817.022.111
 
 Lebensmittel und Gebrauchsgegenstände
 
-3. Kapitel: Sirup, Fruchtsirup und Ahornsirup16
-Art. 1117
+3. Kapitel: Sirup, Fruchtsirup und Ahornsirup29
+Art. 1130
 
 Definitionen
 
@@ -383,14 +515,12 @@ Definitionen
 Kräutern, essbaren Blüten, Gemüse, Früchten oder Aromen unter Zugabe von
 Zuckerarten hergestellt wird. Anstelle von Gewürzen, Kräutern, Gemüse oder
 Früchten dürfen auch deren Extrakte verwendet werden.
-
 2 Grenadinesirup (Grenadine) ist ein Sirup, der im Wesentlichen mit Säften von
 
 roten Früchten sowie mit Vanille oder deren Extrakten und eventuell mit Zitronensaft aromatisiert ist.
 3 Fruchtsirup ist das dickflüssige Erzeugnis, das aus Fruchtsaft oder dessen Konzent-
 
 raten unter Zugabe von Zuckerarten nach dem Koch- oder Kaltlöseverfahren hergestellt wird.
-
 4 Ahornsirup ist ein aus Zuckerahorn (Acer saccharum) oder aus anderen geeigneten
 
 Ahornarten gewonnener und eingedickter Blutungssaft.
@@ -400,10 +530,9 @@ Anforderungen
 
 1 Die lösliche Trockenmasse von Sirup, Fruchtsirup und Ahornsirup muss mindes-
 
-tens 60 Massenprozent betragen.18
-
+tens 60 Massenprozent betragen.31
 2 Fruchtsirup muss mindestens 30 Massenprozent Fruchtsaft enthalten.
-3 …19
+3 …32
 
 Art. 13
 
@@ -413,15 +542,15 @@ Sachbezeichnung
 
 zeichnung deutlich hervorgehen (z.B. «gemischter Fruchtsirup»). Ebenfalls zulässig
 ist die Angabe der einzelnen Fruchtsaftarten in mengenmässig absteigender Reihenfolge (z.B. «Orangen-Aprikosen-Sirup»).
-2 Für Sirup nach Artikel 11 Absatz 1 gilt Absatz 1 sinngemäss.20
+2 Für Sirup nach Artikel 11 Absatz 1 gilt Absatz 1 sinngemäss.33
 
-16
-17
-18
-19
-20
+29
+30
+31
+32
+33
 
-6
+8
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
@@ -434,18 +563,18 @@ Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4975).
 
-Alkoholfreie Getränke
+Alkoholfreie Getränke. V des EDI
 
 817.022.111
 
 4. Kapitel: Tafelgetränk mit Fruchtsaft
-Art. 14
+Art. 1434
 
 Definition
 
-Tafelgetränk mit Fruchtsaft ist ein Getränk aus Fruchtsaft, konzentriertem Fruchtsaft
-oder Fruchtsirup, das mit Trinkwasser oder natürlichem Mineralwasser verdünnt
-wurde und dem eventuell Zuckerarten zugegeben wurden.
+Tafelgetränk mit Fruchtsaft (Fruchtsaftgetränk) ist ein Getränk aus Fruchtsaft,
+konzentriertem Fruchtsaft oder Fruchtsirup, das mit Trinkwasser oder natürlichem
+Mineralwasser verdünnt wurde und dem eventuell Zuckerarten zugegeben wurden.
 Art. 15
 
 Anforderungen
@@ -453,7 +582,6 @@ Anforderungen
 1 Der Fruchtsaftanteil im Enderzeugnis muss mindestens 10 Massenprozent betra-
 
 gen.
-
 2 Tafelgetränke, die ausschliesslich mit Zitronensaft hergestellt werden, müssen im
 
 Endprodukt mindestens 6 Massenprozent Zitronensaft enthalten.
@@ -465,8 +593,10 @@ Sachbezeichnung
 
 1 Enthält ein Tafelgetränk mehrere Fruchtsaftarten, so muss dies aus der Sachbe-
 
-zeichnung deutlich hervorgehen (z.B. «Tafelgetränk mit Fruchtsäften»). Ebenfalls
-zulässig ist die Angabe der verwendeten Fruchtsaftarten in mengenmässig absteigender Reihenfolge (z.B. «Tafelgetränk mit Orangen- und Aprikosensaft»).
+zeichnung deutlich hervorgehen (z. B. «Tafelgetränk mit Fruchtsäften»). Ebenfalls
+zulässig ist die Angabe der verwendeten Fruchtsaftarten in mengenmässig absteigender Reihenfolge (z. B. «Tafelgetränk mit Orangen- und Aprikosensaft»).35
+1bis Absatz 1 gilt nicht für die Zugabe von Zitronen- oder Limettensaft zur Korrektur
+des sauren Geschmacks eines Fruchtsafts.36
 2 Wird zur Herstellung des Erzeugnisses ein natürliches Mineralwasser verwendet,
 
 so darf in der Sachbezeichnung der Ursprung des betreffenden Mineralwassers
@@ -475,7 +605,13 @@ Art. 17
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV21 sind anzugeben:
+Zusätzlich zu den Angaben nach Artikel 2 LKV37 sind anzugeben:
+
+34
+35
+36
+37
+
 a.
 
 der Fruchtsaftanteil im Endprodukt in Massenprozent in der Nähe der Sachbezeichnung;
@@ -485,6 +621,20 @@ b.
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung bei
 Erzeugnissen, die mehr als 2 g Kohlendioxid pro Liter enthalten.
 
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+SR 817.022.21
+
+9
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
 5. Kapitel: Limonade
 Art. 18
 
@@ -493,24 +643,13 @@ Definition
 Limonade (Erfrischungsgetränk) ist ein Getränk mit oder ohne Kohlensäure aus
 Trinkwasser oder natürlichem Mineralwasser und Fruchtsaft oder Aromen mit oder
 ohne Zugabe von Zuckerarten, Coffein oder Chinin.
-
-21
-
-SR 817.022.21
-
-7
-
-817.022.111
 Art. 19
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
 1 Kohlensäurehaltige Limonade muss mindestens 2 g Kohlendioxid pro Liter enthal-
 
 ten.
-
 2 Coffeinhaltige Limonade darf nicht mehr als 250 mg Coffein pro Liter enthalten.
 3 Chininhaltige Limonade darf nicht mehr als 80 mg Chinin pro Liter, berechnet als
 
@@ -528,8 +667,8 @@ in der Nähe der Sachbezeichnung anzugeben.
 
 zeichnung z.B. «Limonade mit Zitronenaroma». Die ganze Sachbezeichnung muss
 in gleich grossen Buchstaben gedruckt werden.
-
 3 Wurde zur Herstellung an Stelle von Trinkwasser ein natürliches Mineralwasser
+
 verwendet, so darf das Erzeugnis als «Tafelwasser» bezeichnet werden (z.B. «Tafelwasser mit Zitronensaft bzw. Zitronenaroma»); dabei darf der Ursprung des
 betreffenden Mineralwassers erwähnt werden. Die Angabe der detaillierten Mineralwasseranalyse ist verboten.
 4 Enthält das Erzeugnis mehrere Fruchtsaftarten oder Aromen, so muss dies aus der
@@ -545,26 +684,33 @@ Art. 21
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV22 sind anzugeben:
-a.23 in der Nähe der Sachbezeichnung ein Hinweis wie «coffeinhaltig» bei
-Erzeugnissen mit einem Coffeingehalt von über 30 mg/l beziehungsweise
-der Hinweis «erhöhter Coffeingehalt», gefolgt in Klammern von der Angabe
-des Coffeingehaltes in mg/100 ml, bei Erzeugnissen mit einem Coffeingehalt von mehr als 150 mg/l; beträgt der Coffeingehalt bei einem Getränk, das
-üblicherweise coffeinhaltig ist, weniger als 1 mg/l, so ist dies in der Nähe
-der Sachbezeichnung kenntlich zu machen (z.B. durch den Hinweis «coffeinfrei»);
+Zusätzlich zu den Angaben nach Artikel 2 LKV38 sind anzugeben:
+a.39 bezüglich des Gehalts von Coffein:
+38
+39
 
-22
-23
-
-8
+10
 
 SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
 
-Alkoholfreie Getränke
+Alkoholfreie Getränke. V des EDI
+
+1.
+2.
+
+3.
 
 817.022.111
+
+bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l und höchstens 150 mg/l: ein Hinweis wie «coffeinhaltig»,
+bei Erzeugnissen mit einem Coffeingehalt von mehr als 150 mg/l: der
+Hinweis «Erhöhter Coffeingehalt. Für Kinder und schwangere oder stillende Frauen nicht empfohlen»; der Hinweis ist im selben Sichtfeld wie
+die Sachbezeichnung anzugeben, gefolgt in Klammern von der Angabe
+des Coffeingehaltes in mg/100 ml,
+bei einem Getränk, das üblicherweise coffeinhaltig ist, dessen Coffeingehalt jedoch weniger als 1 mg/l beträgt: der Hinweis, dass das Getränk
+kein Coffein enthält (z. B. durch den Hinweis «coffeinfrei»); der Hinweis ist in der Nähe der Sachbezeichnung anzubringen;
 
 b.
 
@@ -596,6 +742,7 @@ Anforderungen
 
 Anteil an Milch aller Fettstufen und an Buttermilch muss mindestens
 10 Massenprozent, an Molke mindestens 20 Massenprozent, an Milchserum mindestens 25 Massenprozent betragen.
+
 2 Die Zugabe von Kohlendioxid ist erlaubt.
 
 Art. 24
@@ -605,19 +752,21 @@ Sachbezeichnung
 1 Die Sachbezeichnung muss mit der Angabe des verwendeten Grundstoffes ergänzt
 
 werden (z.B. «Tafelgetränk mit Buttermilch»).
-
 2 Wird zur Herstellung des Erzeugnisses ein natürliches Mineralwasser verwendet,
 
 so darf in der Sachbezeichnung der Ursprung des betreffenden Mineralwassers
 erwähnt werden. Die Angabe der detaillierten Mineralwasseranalyse ist verboten.
+
+11
+
+817.022.111
 Art. 25
+
+Lebensmittel und Gebrauchsgegenstände
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV24 sind anzugeben:
-
-24
-
+Zusätzlich zu den Angaben nach Artikel 2 LKV40 sind anzugeben:
 a.
 
 der Anteil des verwendeten Grundstoffes im Endprodukt in Massenprozent
@@ -629,14 +778,6 @@ ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung,
 wenn dem Erzeugnis Kohlendioxid in einer Menge von mehr als 2 g pro
 Liter zugegeben worden ist.
 
-SR 817.022.21
-
-9
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
 7. Kapitel:
 Pulver und Konzentrat zur Herstellung alkoholfreier Getränke
 Art. 26
@@ -647,10 +788,9 @@ Definition
 
 das durch Zugabe von Wasser ein alkoholfreies Getränk nach den Artikeln 3
 Absatz 5, 7, 14, 18 oder 22 ergibt.
-
 2 Konzentrat zur Herstellung von alkoholfreien Getränken ist ein halbflüssiges oder
-flüssiges Erzeugnis in konzentrierter Form, das durch Zugabe von Wasser ein alkoholfreies Getränk nach den Artikeln 3 Absatz 5, 7, 14, 18 oder 22 ergibt.
 
+flüssiges Erzeugnis in konzentrierter Form, das durch Zugabe von Wasser ein alkoholfreies Getränk nach den Artikeln 3 Absatz 5, 7, 14, 18 oder 22 ergibt.
 Art. 27
 
 Anforderungen
@@ -677,6 +817,15 @@ und für die Abgabe an Konsumentinnen und Konsumenten bestimmt ist.
 
 hergestellte Saft, der mit Trinkwasser auf den ursprünglichen Gehalt rückverdünnt
 worden ist.
+40
+
+12
+
+SR 817.022.21
+
+Alkoholfreie Getränke. V des EDI
+
+817.022.111
 
 3 Gemüsemark ist der gärfähige, unvergorene oder milchsauer vergorene Gemüse-
 
@@ -685,23 +834,16 @@ Saftes gewonnen wird.
 4 Konzentrierter Gemüsesaft ist Gemüsesaft, dem auf physikalischem Weg Wasser
 
 entzogen worden ist.
+5 Getrockneter
 
-5 Getrockneter Gemüsesaft
-
-ist Gemüsesaft, dem das Wasser auf physikalischem
+Gemüsesaft ist Gemüsesaft, dem das Wasser auf physikalischem
 Weg praktisch vollständig entzogen worden ist.
+
 6 Verdünnter Gemüsesaft ist ein Getränk, das durch Verdünnen von Gemüsesaft
 
 oder Gemüsesaftkonzentrat mit Trinkwasser hergestellt und auf physikalischem
 Wege haltbar gemacht worden ist.
-
-10
-
-Alkoholfreie Getränke
-
 Art. 30
-
-817.022.111
 
 Anforderungen
 
@@ -749,6 +891,12 @@ Bei Gemüsesaftkonzentrat muss der Gehalt an gesamter aus dem Gemüse
 stammender löslicher Trockenmasse mindestens doppelt so hoch sein wie
 derjenige des Saftes. Bei Tomatensaftkonzentrat muss er mindestens 8 Massenprozent betragen.
 
+13
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
 b.
 
 Das Konzentrat von rückverdünntem Gemüsesaft muss die Anforderungen,
@@ -769,18 +917,10 @@ Sachbezeichnung
 1 Milchsauer vergorene Gemüsesäfte sind in der Sachbezeichnung als solche zu
 
 kennzeichnen (z.B. als «milchsauer vergorener Karottensaft» bzw. «milchsauer vergorenes Karottensaftkonzentrat»).
-
-11
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Enthält ein Gemüsesaft mehrere Gemüsesaftarten, so muss dies aus der Sachbe-
 
 zeichnung deutlich hervorgehen (z.B. Gemüsesaft-Cocktail). Zulässig ist die Angabe
 der verwendeten Gemüsearten in mengenmässig absteigender Reihenfolge.
-
 3 Enthält ein Gemüsesaft Zutaten nach Artikel 30 Absatz 1 Buchstabe e, so ist die
 
 Sachbezeichnung zu ergänzen, z.B. mit den Worten «mit Zuckerzusatz» oder «gezuckert».
@@ -791,7 +931,7 @@ Art. 32
 
 Übrige Kennzeichnung
 
-1 Zusätzlich zu den Angaben nach Artikel 2 LKV25 ist anzugeben:
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV41 ist anzugeben:
 
 a.
 
@@ -817,35 +957,101 @@ bei verdünntem Gemüsesaft: der Gemüsesaftanteil im Endprodukt in Massenprozen
 
 bezeichnet werden.
 
-9. Kapitel: Instant- und Fertiggetränke
-Art. 33
+41
 
-Definition
-
-1 Instant- und Fertiggetränke (z.B. «Eistee», «Erfrischungsgetränk mit Teeextrakt»)
-
-sind küchen- oder genussfertige Getränke auf Basis von Zutaten wie Kaffee, KaffeeErsatzmitteln, Tee und Guarana, Kräutern oder Früchten oder von deren Extrakten
-oder Konzentraten.26
-2 Sie können Zutaten wie Zuckerarten, Maltodextrin, Milchpulver oder Kohlendioxid enthalten.
-
-25
-26
-
-12
+14
 
 SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 2023).
 
-Alkoholfreie Getränke
-
-Art. 34
+Alkoholfreie Getränke. V des EDI
 
 817.022.111
 
-Kennzeichnung
+9. Kapitel: Instant- und Fertiggetränke
+1. Abschnitt:
+Instant- und Fertiggetränke auf Basis von Zutaten wie Kaffee,
+Kaffee-Ersatzmitteln, Tee, Kräutern, Früchten oder Guarana42
+Art. 3343
 
-1 Zusätzlich zu den Angaben nach Artikel 2 LKV27 sind anzugeben: 28
+Definition
+
+1 Instant- und Fertiggetränke (z. B. «Eistee», «Erfrischungsgetränk mit Teeextrakt»)
+
+sind küchen- oder genussfertige Getränke auf Basis von Zutaten wie Kaffee, KaffeeErsatzmitteln, Tee und Guarana, Kräutern oder Früchten oder von deren Extrakten
+oder Konzentraten.
+2 Instant- und Fertiggetränke oder Zutaten davon können mit gesundheitlich unbe-
+
+denklichen, für Lebensmittelzwecke geeigneten Mikroorganismen fermentiert werden.
+3 Instant- und Fertiggetränke können Zutaten wie Zuckerarten, Maltodextrin, Milch-
+
+pulver oder Kohlendioxid enthalten.
+Art. 33a44
+
+Anforderung
+
+Im Endprodukt müssen die für die Fermentation eingesetzten Mikroorganismen
+inaktiviert worden sein.
+
+2. Abschnitt:45 Coffeinhaltige Fertiggetränke
+Art. 33b
+
+Definition
+
+1 Coffeinhaltige
+
+Fertiggetränke sind energieliefernde Fertiggetränke mit Coffein
+oder coffeinhaltigen Lebensmitteln mit oder ohne Zugabe von Taurin, Glucuronolacton oder Inosit.
+
+2 Sie können Zutaten wie Zuckerarten, Maltodextrin, Fruchtsaft oder Kohlendioxid
+
+enthalten.
+Art. 33c
+
+Anforderungen
+
+1 Coffeinhaltige Fertiggetränke müssen einen Energiewert von mindestens 190 kJ
+
+oder 45 kcal/100 ml aufweisen. Die Energie muss überwiegend aus Kohlenhydraten
+stammen.
+
+42
+43
+44
+45
+
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+15
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
+2 Sie
+
+müssen einen Coffeingehalt von mehr als 25 mg/100 ml und höchstens
+160 mg/Tagesration aufweisen.
+
+3 Werden Taurin, Glucuronolacton, Inosit, Niacin, Vitamin B6, Pantothensäure oder
+
+Vitamin B12 zugesetzt, so gelten in Abweichung zur Verordnung des EDI vom
+23. November 200546 über den Zusatz essenzieller oder physiologisch nützlicher
+Stoffe zu Lebensmitteln die Höchstmengen nach Anhang 4. Die Höchstmengen
+beziehen sich auf den Gehalt zum Zeitpunkt der Abgabe.
+
+3. Abschnitt: Kennzeichnung47
+Art. 34
+
+…48
+
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV49 sind anzugeben: 50
 
 a.
 
@@ -856,17 +1062,63 @@ b.
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung,
 wenn das Erzeugnis mehr als 2 g Kohlendioxid pro Liter enthält;
 
-c.29 in der Nähe der Sachbezeichnung ein Hinweis wie «coffeinhaltig» bei
-Erzeugnissen mit einem Coffeingehalt von über 30 mg/l beziehungsweise
-der Hinweis «erhöhter Coffeingehalt», gefolgt in Klammern von der Angabe
-des Coffeingehaltes in mg/100 ml, bei Erzeugnisse mit einem Coffeingehalt
-von mehr als 150 mg/l; ausgenommen sind Erzeugnisse, die in der Sachbezeichnung einen Hinweis auf Kaffee oder Tee enthalten.
-2 …30
+c.51 ein Hinweis zum Coffeingehalt, mit Ausnahme von Erzeugnissen, die auf
+Kaffee, Tee oder auf Kaffee- oder Tee-Extrakt basieren und die in der Sachbezeichnung einen Hinweis auf Kaffee oder Tee enthalten:
+1. bei Erzeugnissen mit einem Coffeingehalt von über 30 mg/l und höchstens 150 mg/l: ein Hinweis wie «coffeinhaltig»,
+2. bei Erzeugnissen mit einem Coffeingehalt von über 150 mg/ l: der
+Hinweis «Erhöhter Coffeingehalt. Für Kinder und schwangere oder stillende Frauen nicht empfohlen»; der Hinweis ist im selben Sichtfeld wie
+die Sachbezeichnung anzugeben, gefolgt in Klammern von der Angabe
+des Coffeingehalts in mg pro 100 ml;
+d.52 für coffeinhaltige Fertiggetränke gemäss Artikel 33b zudem:
+1. ein Hinweis, dass das Getränk wegen des erhöhten Coffeingehalts nur
+in begrenzten Mengen konsumiert werden sollte,
+2. die Nährwertkennzeichnung nach den Artikeln 22–29 LKV; dabei sind
+die Gehalte an Vitaminen zum Zeitpunkt der Abgabe anzugeben,
+
+46
+47
+48
+49
+50
+51
+52
+
+16
+
+SR 817.022.32
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Aufgehoben durch Ziff. I der V des EDI vom 25. Nov. 2013, mit Wirkung seit
+1. Jan. 2014 (AS 2013 5017).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4975).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+Alkoholfreie Getränke. V des EDI
+
+3.
+4.
+
+817.022.111
+
+der Gehalt an Taurin und Glucuronolacton in mg pro 100 ml oder deren
+prozentualer Anteil,
+die empfohlene Tagesration.
+
+2 Bei coffeinhaltigen Fertiggetränken gemäss Artikel 33b sind die Sachbezeichnun-
+
+gen «coffeinhaltiges Erfrischungsgetränk», «Energydrink» oder «Energy Drink» und
+bei coffeinhaltigen Fertiggetränken in Portionen unter 100 ml die Sachbezeichnung
+«Energy Shots» zulässig.53
 
 10. Kapitel:
 Alkoholfreier Wermut, alkoholfreier Aperitif, alkoholfreier Bitter,
 alkoholfreier Obstwein, alkoholfreies Bier, alkoholfreier Wein,
-alkoholfreier Schaumwein31
+alkoholfreier Schaumwein54
 1. Abschnitt: Alkoholfreier Wermut
 Art. 35
 
@@ -880,34 +1132,10 @@ Anforderungen
 
 Der zuckerfreie Extrakt muss mindestens 10 g pro Liter betragen.
 
-27
-28
-29
-30
+2. Abschnitt: …
+Art. 37–4055
 
-31
-
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4975). Aufgehoben
-durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit 25. Mai 2009
-(AS 2009 2023).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-
-13
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
-2. Abschnitt: 32 …
-Art. 37–40
-
-3. Abschnitt: Alkoholfreier Aperitif, alkoholfreier Bitter33
+3. Abschnitt: Alkoholfreier Aperitif, alkoholfreier Bitter56
 Art. 41
 
 Definitionen
@@ -920,7 +1148,25 @@ schen Pflanzen oder Aromen.
 Bitter ist ein Getränk gemäss Absatz 1 mit einem bitteren Ge-
 
 schmack.
+53
+54
+55
+56
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4975).Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 5017).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4975).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4975).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4975).
+
+17
+
+817.022.111
 Art. 42
+
+Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
@@ -936,35 +1182,16 @@ Sachbezeichnungen
 1 Die Sachbezeichnung für alkoholfreien Aperitif lautet: «alkoholfreier Aperitif»
 
 oder «Aperitif ohne Alkohol».
-
 2 Die Sachbezeichnung für alkoholfreien Bitter lautet: «alkoholfreier Bitter» oder
 
 «Bitter ohne Alkohol».
-
 3 Wird dem alkoholfreien Aperitif oder Bitter Kohlendioxid in einer Menge von
 
 mehr als 2 g pro Liter zugegeben, so muss in der Nähe der Sachbezeichnung ein
 Hinweis wie «kohlensäurehaltig» angebracht werden.
 
-4. Abschnitt:34 …
-Art. 43−46
-
-32
-33
-34
-
-14
-
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4975).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4913).
-
-Alkoholfreie Getränke
-
-817.022.111
+4. Abschnitt: …
+Art. 434657
 
 5. Abschnitt: Alkoholfreier Obstwein
 Art. 47
@@ -990,7 +1217,19 @@ Sachbezeichnung
 
 Die Sachbezeichnung lautet «alkoholfreier Obstwein», «Obstwein ohne Alkohol»
 oder «entalkoholisierter Obstwein».
+
+57
+
+18
+
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4913).
+
+Alkoholfreie Getränke. V des EDI
+
 Art. 50
+
+817.022.111
 
 Übrige Kennzeichnung
 
@@ -1012,23 +1251,14 @@ Anforderungen
 1 Alkoholfreies Bier darf aus Konzentrat durch Rückverdünnen hergestellt werden.
 2 Für alkoholfreies Bier gelten die Anforderungen an Bier nach Artikel 41 der Ver-
 
-ordnung des EDI vom 23. November 200535 über alkoholische Getränke sinngemäss.
+ordnung des EDI vom 23. November 200558 über alkoholische Getränke sinngemäss.
 Art. 53
 
 Sachbezeichnung
 
 Die Sachbezeichnung lautet: «alkoholfreies Bier», «Bier ohne Alkohol» oder «entalkoholisiertes Bier».
-35
 
-SR 817.022.110
-
-15
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
-7. Abschnitt:36 Alkoholfreier Wein, alkoholfreier Schaumwein
+7. Abschnitt:59 Alkoholfreier Wein, alkoholfreier Schaumwein
 Art. 53a
 
 Definition
@@ -1042,19 +1272,29 @@ Anforderungen
 1 Alkoholfreier Wein darf mit Kohlendioxid versetzt werden. Alkoholfreier Schaum-
 
 wein muss einen Kohlendioxidgehalt von mindestens 4 g pro Liter aufweisen.
-
 2 Die Zugabe von Traubenmost, rektifiziertem Traubenmostkonzentrat oder Saccha-
 
 rose ist zulässig.
-
 3 Flüchtige Bestandteile, die bei der Entalkoholisierung anfallen, dürfen dem alko-
 
 holfreien Wein in derjenigen Menge wieder zugegeben werden, wie vorher entzogen.
+58
+59
+
+SR 817.022.110
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4975).
+
+19
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
 
 4 Im Übrigen gelten für alkoholfreien Wein und Schaumwein die Anforderungen an
-Wein nach Artikel 6 der Verordnung des EDI vom 23. November 200537 über
-alkoholische Getränke sinngemäss.
 
+Wein nach Artikel 6 der Verordnung des EDI vom 23. November 200560 über
+alkoholische Getränke sinngemäss.
 Art. 53c
 
 Kennzeichnung
@@ -1074,19 +1314,6 @@ geht, ist zu deklarieren.
 
 mehr als 2 g pro Liter zugegeben, so muss in der Nähe der Sachbezeichnung ein
 Hinweis wie «kohlensäurehaltig» angebracht werden.
-
-36
-37
-
-16
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-SR 817.022.110
-
-Alkoholfreie Getränke
-
-817.022.111
 
 11. Kapitel: Kaffee, Kaffee-Ersatzmittel
 1. Abschnitt: Rohkaffee
@@ -1113,15 +1340,26 @@ Art. 56
 Definition
 
 Röstkaffee ist gerösteter Rohkaffee.
+
+60
+
+20
+
+SR 817.022.110
+
+Alkoholfreie Getränke. V des EDI
+
 Art. 57
+
+817.022.111
 
 Anforderungen
 
 1 Röstkaffee darf nicht mehr als 1 Massenprozent verkohlte Bohnen und nicht mehr
 
 als 5 Massenprozent Wasser enthalten.
-
 2 Röstkaffee muss, bezogen auf die Trockenmasse, mindestens 22 Massenprozent
+
 wasserlöslichen Extrakt ergeben.
 
 3. Abschnitt: Entcoffeinierter Kaffee
@@ -1140,13 +1378,6 @@ Anforderungen
 
 wünschterweise entzogen worden sind. Die zugegebenen Mengen dürfen nicht
 grösser sein als die entzogenen Mengen.
-
-17
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Der Wassergehalt darf nicht höher sein als:
 
 a.
@@ -1176,6 +1407,12 @@ Anforderungen
 1 Die Bestimmungen der Artikel 54–57 gelten sinngemäss.
 2 Für entcoffeinierten behandelten Kaffee gelten die Artikel 58 und 59 sinngemäss.
 
+21
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
 5. Abschnitt: Kaffee-Extrakt
 Art. 62
 
@@ -1191,7 +1428,6 @@ Anforderungen
 1 Kaffee-Extrakt darf, ausser fabrikationstechnisch nicht vermeidbaren unlöslichen
 
 Stoffen, lediglich die löslichen und aromatischen Anteile des Kaffees enthalten.
-
 2 Hydrolyseverfahren unter Zusatz von Säuren oder Basen sind verboten.
 3 Der Gehalt an aus Kaffee stammender Trockenmasse muss betragen:
 
@@ -1209,23 +1445,17 @@ c.
 bei flüssigem Kaffee-Extrakt: 15–55 Massenprozent.
 
 4 Kaffee-Extrakt in fester Form und in Pastenform darf keine anderen als die aus der
+
 Extraktion gewonnenen Bestandteile enthalten.
-
-18
-
-817.022.111
-
-Alkoholfreie Getränke
-
 5 Flüssiger
 
 Kaffee-Extrakt darf gebrannte oder ungebrannte Zuckerarten bis zu
 höchstens 12 Massenprozent enthalten.
-6 Coffeinfreier Kaffee-Extrakt darf, auf die
 
+6 Coffeinfreier
+
+Kaffee-Extrakt darf, auf die Trockensubstanz bezogen, höchstens
 0,3 Massenprozent Coffein enthalten.
-
-Trockensubstanz bezogen, höchstens
 
 7 Für Extrakte aus behandeltem Kaffee gelten die Artikel 60 und 61 sinngemäss.
 
@@ -1243,6 +1473,12 @@ Anforderungen
 
 Kaffee-Ersatzmittel und Kaffee-Zusätze müssen mindestens 95 Massenprozent
 Trockenmasse enthalten.
+
+22
+
+Alkoholfreie Getränke. V des EDI
+
+817.022.111
 
 7. Abschnitt: Zichorien-Extrakt
 Art. 66
@@ -1274,22 +1510,13 @@ bei flüssigem Zichorien-Extrakt: 25–55 Massenprozent.
 2 Zichorien-Extrakt in fester Form und in Pastenform dürfen keine anderen als die
 
 aus der Extraktion gewonnenen Bestandteile enthalten.
-
 3 Der Gehalt an nicht aus Zichorie stammenden Stoffen darf 1 Massenprozent nicht
 
 überschreiten.
-
 4 Flüssiger Zichorien-Extrakt darf Zuckerarten bis zu einem Anteil von 35 Massen-
 
 prozent enthalten.
-
 5 Hydrolyseverfahren unter Zusatz von Säuren oder Basen sind verboten.
-
-19
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
 
 8. Abschnitt: Extrakt aus anderen Kaffee-Ersatzmitteln
 Art. 68
@@ -1307,7 +1534,6 @@ Anforderungen
 1 Extrakt in fester Form muss mindestens 95 Massenprozent Trockenmasse enthal-
 
 ten.
-
 2 Hydrolyseverfahren unter Zusatz von Säuren und Basen sind verboten.
 
 9. Abschnitt: Kennzeichnung
@@ -1316,6 +1542,12 @@ Art. 70
 Sachbezeichnung
 
 Die Sachbezeichnung kann durch die Angabe «konzentriert» ergänzt werden:
+23
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
 a.
 
 bei flüssigem Kaffee-Extrakt, dessen Gehalt an aus Kaffee stammender Trockenmasse mehr als 25 Massenprozent beträgt;
@@ -1331,12 +1563,7 @@ Art. 71
 
 1 Bei Extrakten aus Kaffee und Zichorien sind zusätzlich zu den Angaben nach
 
-Artikel 2 LKV38 anzugeben:
-
-38
-
-20
-
+Artikel 2 LKV61 anzugeben:
 a.
 
 der Hinweis «entcoffeiniert» oder «coffeinfrei» bei den entsprechenden
@@ -1359,12 +1586,6 @@ d.
 der Hinweis «gezuckert» oder «mit Zucker haltbar gemacht» oder «mit
 Zuckerzusatz», wenn der Zucker dem Ausgangsstoff nach dem Rösten zugegeben worden ist; werden an Stelle von Zucker andere Zuckerarten verwendet, so müssen diese angegeben werden.
 
-SR 817.022.21
-
-Alkoholfreie Getränke
-
-817.022.111
-
 2 Bei Mischungen von Kaffee mit Kaffee-Ersatzmitteln sowie bei Mischungen von
 
 Extrakten aus Kaffee und Kaffee-Ersatzmitteln muss der Gehalt an Kaffee in der
@@ -1385,8 +1606,17 @@ Anforderungen
 1 Je nach der Herkunft darf Tee auch geringere oder grössere Mengen Stengelteile
 
 enthalten.
-
 2 Der Wassergehalt von Tee darf 12 Massenprozent nicht übersteigen.
+
+61
+
+24
+
+SR 817.022.21
+
+Alkoholfreie Getränke. V des EDI
+
+817.022.111
 
 2. Abschnitt: Entcoffeinierter Tee
 Art. 74
@@ -1414,11 +1644,6 @@ Art. 77
 Gerösteter Mate
 
 Gerösteter Mate muss den Anforderungen an Mate entsprechen.
-21
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
 
 4. Abschnitt: Kräutertee, Früchtetee
 Art. 78
@@ -1438,9 +1663,19 @@ Gewürzen nur Kräuter zugelassen, die nicht giftig sind und keine vorwiegende
 pharmakologische Wirkung aufweisen.
 2 Zur Herstellung von Früchtetee sind die Früchte zulässig, die in Artikel 2 der
 
-Verordnung des EDI vom 23. November 200539 über Obst, Gemüse und daraus
+Verordnung des EDI vom 23. November 200562 über Obst, Gemüse und daraus
 hergestellte Erzeugnisse aufgeführt sind. An Stelle der Vollfrucht dürfen auch
 Fruchtbestandteile (z.B. die Fruchtschale) verwendet werden.
+
+62
+
+SR 817.022.107
+
+25
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
 
 3 Mischungen aus Kräutertee, Früchtetee und schwarzem Tee sind gestattet. Die
 
@@ -1448,34 +1683,24 @@ Färbung mit Frucht- und Gemüsesäften oder deren Konzentraten ist zulässig.
 
 5. Abschnitt: Kennzeichnung
 Art. 80
-1 Besteht Kräutertee oder Früchtetee aus einer Mischung von mehreren Pflanzenoder Fruchtarten, so muss dies aus der Sachbezeichnung deutlich hervorgehen (z.B.
+1 Besteht Kräutertee oder Früchtetee aus einer Mischung von mehreren Pflanzen-
+
+oder Fruchtarten, so muss dies aus der Sachbezeichnung deutlich hervorgehen (z.B.
 «Kräuterteemischung»). Zulässig ist die Angabe der einzelnen Pflanzenarten in
 mengenmässig absteigender Reihenfolge (z.B. «Tee aus Pfefferminze, Zitronenmelisse und Apfelschale»).
 2 Bei aromatisiertem Schwarz-, Kräuter- oder Früchtetee lautet die Sachbezeichnung
 
 «aromatisierter Tee (Kräutertee oder Früchtetee)» oder «Tee (Kräutertee oder Früchtetee) aromatisiert».
-3 …40
-
-39
-40
-
-22
-
-SR 817.022.107
-Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
-25. Mai 2009 (AS 2009 2023).
-
-Alkoholfreie Getränke
-
-817.022.111
+3 …63
 
 13. Kapitel: Guarana
-Art. 81
+Art. 8164
 
 Definition
 
-Guarana ist der Samen der Liane Paullinia cupana var. sorbilis mit einem Coffeingehalt von mindestens 3 Massenprozent. Er kann geschält und getrocknet sowie
-geröstet oder gemahlen sein.
+Guarana ist der Samen der Liane Paullinia cupana Kunth ex H. B. K. mit einem
+Coffeingehalt von mindestens 3 Massenprozent. Er kann geschält und getrocknet
+sowie geröstet oder gemahlen sein.
 Art. 82
 
 Anforderungen
@@ -1488,89 +1713,115 @@ Kennzeichnung
 1 Neben der Sachbezeichnung ist ein Hinweis wie «coffeinhaltig» anzubringen und
 
 der Coffeingehalt in mg pro 100 g anzugeben.
-
 2 Bei Lebensmitteln, die Guarana als Zutat enthalten (z.B. Kaugummis, Zucker-
 
 waren oder Riegel), ist ein Hinweis wie «coffeinhaltig» anzubringen, wenn der
 Coffeingehalt 30 mg pro Tagesportion überschreitet.
 
-13a. Kapitel:41 Sojadrink und Getreidedrink
-Art. 83a42
+63
+64
+
+26
+
+Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
+25. Mai 2009 (AS 2009 2023).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+Alkoholfreie Getränke. V des EDI
+
+817.022.111
+
+13a. Kapitel:65 Sojadrink und Getreidedrink
+Art. 83a66
 
 Sojadrink
 
 Sojadrink ist der wässerige Extrakt aus der eingeweichten und zermahlenen Sojabohne, der gefiltert oder dekantiert und gekocht wird. Sojadrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen, allenfalls unter Zusatz von
-Zuckerarten als Gärungssubstrat, gesäuert werden.43
+Zuckerarten als Gärungssubstrat, gesäuert werden.67
 Art. 83b
 
 Getreidedrink
 
 1 Getreidedrink ist ein Erzeugnis aus Wasser und Müllereiprodukten, mit oder ohne
 
-enzymatischer Verzuckerung, wobei die Enzyme vor dem Inverkehrbringen inaktiviert werden. Er kann gefiltert oder dekantiert sein und weitere Zutaten wie Speiseöl, Speisesalz, Maltodextrine und Stärke enthalten. Getreidedrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen gesäuert werden.44
+enzymatischer Verzuckerung, wobei die Enzyme vor dem Inverkehrbringen inaktiviert werden. Er kann gefiltert oder dekantiert sein und weitere Zutaten wie Speiseöl, Speisesalz, Maltodextrine und Stärke enthalten. Getreidedrink kann mit gesundheitlich unbedenklichen geeigneten Mikroorganismen gesäuert werden.68
 2 Die Sachbezeichnung lautet: «x-drink», «Getreidedrink aus x» oder «Getränk auf
+
 x-Basis», wobei x für die Getreideart steht. Wurde ein Getreidedrink aus mehreren
 Getreidearten hergestellt, so kann die Angabe der verwendeten Getreidearten in
-
-41
-42
-43
-44
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4975).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-Fassung des zweiten Satzes gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit
-25. Mai 2009 (AS 2009 2023).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1021).
-
-23
-
-817.022.111
-
-Lebensmittel und Gebrauchsgegenstände
-
 mengenmässig absteigender Reihenfolge erfolgen (z.B. «Reis-Hafer-Drink» oder
 «Getreidedrink aus Reis und Hafer»).
 
-14. Kapitel: Anpassung des Anhanges
-Art. 8445
-Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
-dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
+14. Kapitel:69 Anpassung der Anhänge
+Art. 84
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt die Anhänge
+dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie
+dem Recht der wichtigsten Handelspartner der Schweiz an.
 
 15. Kapitel: Inkrafttreten
 Art. 85
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Schlussbestimmung der Änderung vom 15. Nov. 200646
+65
+66
+67
+68
+69
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4975).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1021).
+Fassung des zweiten Satzes gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit
+25. Mai 2009 (AS 2009 2023).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 1021).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
+
+27
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
+Schlussbestimmung der Änderung vom 15. Nov. 200670
 Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
 zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-Übergangsbestimmungen der Änderung vom 7. März 200847
+Übergangsbestimmungen der Änderung vom 7. März 200871
 Die von den Änderungen vom 7. März 2008 dieser Verordnung betroffenen Lebensmittel dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt,
 hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
 Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-45
-46
-47
+Übergangsbestimmungen zur Änderung vom 25. November 201372
+1 Lebensmittel, die der Änderung vom 25. November 2013 dieser Verordnung nicht
 
-24
+entsprechen, dürfen noch bis zum 31. Dezember 2015 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden.
+2 Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an
 
-Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6043).
+Konsumentinnen und Konsumenten abgegeben werden.
+
+70
+71
+72
+
+28
+
 AS 2006 4975
 AS 2008 1021
+AS 2013 5017
 
-Alkoholfreie Getränke
+Alkoholfreie Getränke. V des EDI
 
 817.022.111
-Anhang 148
-(Art. 3a)
+Anhang 173
+(Art. 3 Abs. 8, 3a, 7 Abs. 2)
 
 Zulässige Behandlungen und Stoffe
-Für die Lebensmittel nach Artikel 3 Absätze 1–4 und Artikel 7 sind die folgenden
-Behandlungen und die folgenden Stoffe zulässig:
+Für die Lebensmittel nach Artikel 3 Absätze 1–4, 6 und 8 sowie Artikel 7 sind die
+folgenden Behandlungen und die folgenden Stoffe zulässig:
 A. Behandlungen
 1.
 
@@ -1590,6 +1841,11 @@ bei Traubensäften ist für den Fall, dass die Trauben mit Schwefeldioxid behand
 nicht überschreitet,
 
 B. Stoffe
+
+73
+
+74
+
 1.
 
 pektolytische Enzyme,
@@ -1625,25 +1881,30 @@ Kohle,
 9.
 
 chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliche Polyamide, Polyvinylpolypyrolidon oder Polystyren, die mit
-der Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 200449 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Verordnung EG Nr. 1935/2004), im Einklang stehen,
+der Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 200474 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Verordnung EG Nr. 1935/2004), im Einklang stehen,
 
-10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG)
-Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussaftes zu verringern, ohne hierdurch die
-limonoiden Glukoside, die Säure, die Zucker (einschliesslich der Oligosaccharide) oder den Mineralgehalt erheblich zu vermindern.
-48
-49
-
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1021).
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1021). Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
 ABl. L 338/4 vom 13.11.2004, S. 4; der Text dieser Verordnung kann beim Bundesamt
 für Gesundheit, 3003 Bern, eingesehen oder gegen Verrechnung bezogen werden.
 
-25
+29
 
 817.022.111
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 250
+10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG)
+Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussaftes zu verringern, ohne hierdurch die
+limonoiden Glukoside, die Säure, die Zucker (einschliesslich der Oligosaccharide) oder den Mineralgehalt erheblich zu vermindern.
+
+30
+
+817.022.111
+
+Alkoholfreie Getränke. V des EDI
+
+Anhang 275
 (Art. 8 Abs. 1 und 3)
 
 Mindestgehalte an Fruchtsaft oder Fruchtmark in Fruchtnektar
@@ -1654,7 +1915,7 @@ Gebräuchlicher Name der Frucht
 
 Botanischer Name
 
-Massenprozent
+Volumenprozent
 (bezogen auf
 Endprodukt)
 
@@ -1706,15 +1967,13 @@ Himbeeren
 Aprikosen
 Erdbeeren
 Brombeeren
-Preiselbeeren
+Kranbeere/Cranberries
 Quitten
 Zitronen und Limetten
 Andere Früchte
 dieser Kategorie
 
-50
-
-26
+75
 
 Vaccinium myrtillus L.,
 Vaccinium corymbosum L.,
@@ -1744,21 +2003,22 @@ Panz.) Swingle
 25
 25
 
-Ursprünglich Anhang. Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010,
-in Kraft seit 1. Nov. 2010 (AS 2010 4645).
+Ursprünglich Anhang. Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013,
+in Kraft seit 1. Jan. 2014 (AS 2013 5017).
+
+31
 
 817.022.111
-
-Alkoholfreie Getränke
-
 2
+
+Lebensmittel und Gebrauchsgegenstände
 
 Früchte mit geringem Säuregehalt oder viel Fruchtfleisch oder sehr aromatische Früchte mit Saft, der zum unmittelbaren Genuss nicht geeignet ist:
 Gebräuchlicher Name der Frucht
 
 Botanischer Name
 
-Massenprozent
+Volumenprozent
 (bezogen auf
 Endprodukt)
 
@@ -1773,7 +2033,7 @@ Netzannone
 Cherimoya
 Granatäpfel
 Kaschuäpfel
-Rote Mombinpflaumen
+Mombinpflaumen
 Umbu
 
 Mangifera indica L.
@@ -1787,7 +2047,7 @@ Annona reticulata L.
 Annona cherimola Mill.
 Punica granatum L.
 Anacardium occidentale L.
-Spondias purpurea L.
+Spondias L.
 Spondias tuberosa Arruda ex
 H.Kost.
 
@@ -1807,17 +2067,14 @@ H.Kost.
 
 Andere Früchte
 dieser Kategorie
-
 3
-
-25
 
 Früchte mit Saft, der zum unmittelbaren Genuss geeignet ist:
 Gebräuchlicher Name der Frucht
 
 Botanischer Name
 
-Massenprozent
+Volumenprozent
 (bezogen auf
 Endprodukt)
 
@@ -1827,8 +2084,8 @@ Pfirsiche
 
 Malus domestica Borkh.
 Pyrus communis L.
-Prunus persica (L.) Batsch var.
-persica
+Prunus persica (L.)
+Batsch var. persica
 
 50
 50
@@ -1840,20 +2097,22 @@ Ananas
 Andere Früchte
 dieser Kategorie
 
+32
+
+25
+
 50
 Ananas comosus (L.) Merr.
 
 50
 50
 
-27
-
 817.022.111
 
-Lebensmittel und Gebrauchsgegenstände
+Alkoholfreie Getränke. V des EDI
 
-Anhang 351
-(Art. 4 Abs. 1 Bst. i)
+Anhang 376
+(Art. 4 Abs. 1 Bst. g, 5 Abs. 6, 9 Abs. 2)
 
 Mindestbrixwerte für Fruchtsaft aus Konzentrat
 Gebräuchlicher Name
@@ -1863,24 +2122,23 @@ Botanischer Name
 
 Mindestbrixwerte
 für rückverdünnten
-Fruchtsaft und rückverdünntes Fruchtmark
+Fruchtsaft und
+rückverdünntes
+Fruchtmark
 
 Apfel (*)
 Aprikose (**)
 Banane (**)
-Schwarze
-Johannisbeere (*)
-Weintraube (*)
 
 Malus domestica Borkh.
 Prunus armeniaca L.
-Musa sp.
+Musa x paradisiaca L.
+(ausser Mehlbananen)
 Ribes nigrum L.
 
 11,2
 11,2
 21,0
-11,6
 
 Vitis vinifera L. oder deren Hybride
 Vitis labrusca L. oder deren Hybride
@@ -1901,6 +2159,9 @@ Citrus reticulata Blanco
 
 15,9
 
+Schwarze
+Johannisbeere (*)
+Weintraube (*)
 Grapefruit (*)
 Guave (**)
 Zitrone (*)
@@ -1915,12 +2176,14 @@ Sauerkirsche (*)
 Erdbeere (*)
 Mandarine (*)
 
+11,0
+
 10,0
-9,5
+8,5
 8,0
-15,0
-11,2
 13,5
+11,2
+12,0
 10,0
 11,9
 12,8
@@ -1929,19 +2192,67 @@ Mandarine (*)
 7,0
 11,2
 
-1 Bei Fruchtsaft aus Fruchtsaftkonzentrat, der aus einer in der obigen Liste nicht aufgeführten
-Frucht hergestellt wurde, ist der Mindestbrixwert des rückverdünnten Fruchtsafts der Brixwert
-des Saftes, der aus der zur Herstellung des Konzentrats verwendeten Frucht extrahiert wurde.
-2 Für die mit einem Sternchen (*) gekennzeichneten Erzeugnisse, die als Saft erzeugt werden,
+Diese Mindestbrixwerte beziehen sich auf den rückverdünnten Fruchtsaft beziehungsweise auf
+das rückverdünnte Fruchtmark, ohne hinzugefügte fakultative Zutaten (inkl. Zusatzstoffe).
+Für die mit einem Sternchen (*) gekennzeichneten Erzeugnisse, die als Saft erzeugt werden,
 wird ein Mindestwert für die relative Dichte, bezogen auf Wasser bei 20/20 °C, bestimmt.
-3 Für die mit zwei Sternchen (**) gekennzeichneten Erzeugnisse, die als Fruchtmark erzeugt
+Für die mit zwei Sternchen (**) gekennzeichneten Erzeugnisse, die als Fruchtmark erzeugt
 werden, wird nur ein unkorrigierter Mindestbrixwert (ohne Säurekorrektur) bestimmt.
-4 Bei schwarzen Johannisbeeren, Guaven, Mangos und Passionsfrüchten gelten die Mindestbrixwerte nur für rückverdünnten Fruchtsaft und rückverdünntes Fruchtmark, der bzw. das
-in der Schweiz hergestellt wurde.
 
-51
+76
 
-28
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 13. Okt. 2010 (AS 2010 4645). Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5017).
 
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4645).
+33
+
+817.022.111
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 477
+(Art. 33c Abs. 3)
+
+Höchstmengen bestimmter Stoffe in coffeinhaltigen
+Fertiggetränken
+Stoff
+
+Taurin
+Glucuronolacton
+Inosit
+Niacin
+Vitamin B6
+Pantothensäure
+Vitamin B12
+
+77
+
+34
+
+coffeinhaltige Fertiggetränke
+
+coffeinhaltige Fertiggetränke
+in Portionen ≤ 100 ml (Energy Shots)
+
+Höchstmenge pro 100 ml
+
+Höchstmenge pro Tagesration
+
+400 mg
+240 mg
+20 mg
+8 mg
+2 mg
+4 mg
+2 µg
+
+2000 mg
+1200 mg
+100 mg
+16 mg
+1,4 mg
+6 mg
+2,5 µg
+
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 25. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 5017).
