@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/2759/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/2823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2012)
+Vom 6. Juli 2004 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -161,7 +161,7 @@ beschliesst:
 
 - 1. \* Heirat oder Eintragung der Partnerschaft der Mitarbeiterin bzw. des Mitarbeiters 2 Arbeitstage
 - 2. \* Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
-- 3. \* Geburt des Kindes der Partnerin 5 Tage Der Bezug dieser fünf Arbeitstage hat innert drei Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
+- 3. \* Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
 - 4. \* Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal sechs Arbeitstagen, davon maximal zwei Tage pro Ereignis, gewährt.
 - 5. \* …
 - 6. Todesfall von nahen Angehörigen bis 5 Arbeitstage
@@ -254,13 +254,13 @@ KB 10.07.2004
 | 02.09.2008 | 01.01.2008 | § 20 Abs. 5 | eingefügt | - |
 | 02.06.2009 | 07.06.2009 | § 18a | eingefügt | - |
 | 26.01.2010 | 01.01.2010 | § 15b | eingefügt | - |
-| 05.07.2011 | 10.07.2011 | § 18 Abs. 1, lit. 3. | geändert | - |
 | 05.07.2011 | 10.07.2011 | § 18 Abs. 1, lit. 4. | geändert | - |
 | 05.07.2011 | 10.07.2011 | § 18 Abs. 1, lit. 5. | geändert | - |
 | 05.07.2011 | 10.07.2011 | § 18 Abs. 3 | eingefügt | - |
 | 05.07.2011 | 10.07.2011 | § 20 Abs. 6 | eingefügt | - |
 | 05.07.2011 | 10.07.2011 | § 20a | eingefügt | - |
 | 05.07.2011 | 10.07.2011 | § 20b | eingefügt | - |
+| 14.01.2014 | 01.01.2014 | § 18 Abs. 1, lit. 3. | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -273,7 +273,7 @@ KB 10.07.2004
 | § 15b | 26.01.2010 | 01.01.2010 | eingefügt | - |
 | § 18 Abs. 1, lit. 1. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 2. | 11.07.2006 | 10.12.2006 | geändert | - |
-| § 18 Abs. 1, lit. 3. | 05.07.2011 | 10.07.2011 | geändert | - |
+| § 18 Abs. 1, lit. 3. | 14.01.2014 | 01.01.2014 | geändert | - |
 | § 18 Abs. 1, lit. 4. | 05.07.2011 | 10.07.2011 | geändert | - |
 | § 18 Abs. 1, lit. 5. | 05.07.2011 | 10.07.2011 | geändert | - |
 | § 18 Abs. 2 | 11.07.2006 | 10.12.2006 | geändert | - |
