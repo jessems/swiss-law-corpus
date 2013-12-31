@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "151.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/682/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/151.11/versions/975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-vom 07.06.1998 (Stand 01.01.2011)
+vom 07.06.1998 (Stand 01.01.2014)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -131,7 +131,7 @@ beschliessen:
 - b) Erlass, Aufhebung und Änderung allgemeinverbindlicher Reglemente der Gemeinden, sofern das kantonale Recht keine abweichende Zuständigkeit vorsieht,
 - c) Vereinbarungen mit gesetzgebendem Charakter,
 - d) die Jahresrechnung,
-- e) Voranschlag und Steuerfuss der laufenden Rechnung,
+- e) \* Voranschlag und Steuerfuss,
 - f) einmalige oder wiederkehrende neue Ausgaben nach Massgabe der Gemeindeordnung,
 - g) Änderungen des Gemeindegebietes, ausgenommen Grenzkorrekturen,
 - h) die Mitgliedschaft in Zweckverbänden, die Genehmigung oder wesentliche Änderungen der Statuten von Zweckverbänden,
@@ -258,11 +258,11 @@ beschliessen:
 
 <sup>1</sup> Der Zweckverband ist eine Körperschaft des kantonalen öffentlichen Rechts mit eigener Rechtspersönlichkeit.
 
-<sup>2</sup> Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtlicheKörperschaften oder Anstalten können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
+<sup>2</sup> Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtliche Körperschaften oder Anstalten können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 
 ###### Art. 32 b) Entstehung
 
-<sup>1</sup> Der Zweckverband entsteht mit der Zustimmung aller beteiligten Gemeinden, Körperschaften und Anstalten zu den Statuten und deren Genehmigung durch den Regierungsrat[^15]. Mit der Genehmigung erlangt der Zweckverbanddie Rechtspersönlichkeit. Änderungen der Statuten bedürfen der Zustimmung aller Beteiligten und Genehmigung durch den Regierungsrat.
+<sup>1</sup> Der Zweckverband entsteht mit der Zustimmung aller beteiligten Gemeinden, Körperschaften und Anstalten zu den Statuten und deren Genehmigung durch den Regierungsrat[^15]. Mit der Genehmigung erlangt der Zweckverband die Rechtspersönlichkeit. Änderungen der Statuten bedürfen der Zustimmung aller Beteiligten und Genehmigung durch den Regierungsrat.
 
 <sup>2</sup> Der Regierungsrat kann Gemeinden verpflichten, sich zu einem Zweckverband zusammenzuschliessen oder einem Zweckverband beizutreten, wenn gesetzliche Aufgaben anders nicht erfüllt werden können. Aus den gleichen Gründen kann er einen Zweckverband verpflichten, weitere Gemeinden aufzunehmen. Bei Uneinigkeit über die Bedingungen des Zusammenschlusses oder des Beitritts entscheidet der Regierungsrat nach Anhörung der Beteiligten.
 
@@ -388,6 +388,7 @@ Lf. Nr. / Abl. 669
 | 22.03.2010 | 01.01.2011 | Art. 12 Abs. 2 | aufgehoben | 1175 / 2009, S. 1583 |
 | 13.09.2010 | 01.01.2011 | Art. 15 Abs. 1, c) | aufgehoben | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 16 Abs. 1, d), 4. | aufgehoben | 1173 / 2010, S. 1124 |
+| 04.06.2012 | 01.01.2014 | Art. 15 Abs. 3, e) | geändert | 1224 / 2012, S. 704 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -397,6 +398,7 @@ Lf. Nr. / Abl. 669
 | Art. 6 Abs. 2 | 20.08.2007 | 30.10.2007 | geändert | 1008 / 2007, S. 837 |
 | Art. 12 Abs. 2 | 22.03.2010 | 01.01.2011 | aufgehoben | 1175 / 2009, S. 1583 |
 | Art. 15 Abs. 1, c) | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
+| Art. 15 Abs. 3, e) | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
 | Art. 16 Abs. 1, d), 4. | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
 
 [^1]: bGS 111.1
