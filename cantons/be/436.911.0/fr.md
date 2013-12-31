@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "436.911.0"
-title: "Statut der deutschsprachigen Pädagogischen Hochschule"
+title: "Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113398/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
 format: "pdf"
 ---
