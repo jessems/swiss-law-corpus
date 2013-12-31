@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "266.11"
 title: "Verordnung über das Massnahmenzentrum für junge Erwachsene Arxhof"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/10265/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/10282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2793"
 format: "pdf"
 ---
@@ -14,591 +14,595 @@ format: "pdf"
 266.11
 
 Verordnung
-über das Massnahmezentrum für junge Erwachsene
-Arxhof 1
-Vom 1. Juni 1993
-GS 31.246
+über das Massnahmenzentrum für junge Erwachsene
+Arxhof
+Vom 21. Januar 2014 (Stand 1. Januar 2014)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung 2 , beschliesst:
-I.
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+beschliesst:
 
-Allgem eine Bestimmungen
-
-§ 13
-Auftrag des Massnahmezentrums
-Das Massnahmezentrum für junge Erwachsene Arxhof ist eine offene Anstalt
-des Massnahmenvollzugs, die in ihrer Entwicklung gefährdete Jugendliche und
-junge Erwachsene aufnimmt. Sie soll durch erzieherische und therapeutische
-Massnahmen sowie berufliche Ausbildung dem jungen Menschen die Fähigkeit
-zur Selbst- und Mitverantwortung vermitteln.
+1 Allgemeine Bestimmungen
+§ 1
+Auftrag der Institution
+1
+Der Arxhof, Massnahmenzentrum für junge Erwachsene (MZjE Arxhof), ist
+eine Institution des Kantons Basel-Landschaft und des Straf- und Massnahmenvollzugs-Konkordats der Nordwest- und Innerschweiz (NWI), die in ihrer
+Entwicklung gefährdete männliche Jugendliche und junge erwachsene Männer
+aufnimmt.
 2
-Das Massnahmezentrum für junge Erwachsene Arxhof ist eine Therapeutische
-Gemeinschaft.
-
-1
-
-§ 24
-Voraussetzungen zur Aufnahme
-In das Massnahmezentrum für junge Erwachsene Arxhof können aufgenommen
-werden:
-a. Junge Erwachsene, die in eine Einrichtung für junge Erwachsene eingewiesen worden sind (Artikel 61 StGB 5 );
-b. Jugendliche über 17 Jahren, wenn die Massnahme in einer Einrichtung für
-junge Erwachsene durchgeführt wird (Artikel 16 Absatz 3 JStG 6 );
-c. weitere Personen, für welche im Sinne von Art. 387 Abs. 4 Buchstabe a StGB
-abweichende Vollzugsformen gewährt werden.
-§3
-Das Aufnahmeverfahren
-1
-Dem Aufnahmegesuch sind beizulegen:
-1
-2
+Das MZjE Arxhof vermittelt durch erzieherische und therapeutische Massnahmen sowie berufliche Ausbildung dem jungen Menschen die Fähigkeit zur
+Selbstverantwortung, zur Mitverantwortung für andere und zu einer deliktfreien
+Lebensführung.
 3
+Das MZjE Arxhof arbeitet mit einem sozialtherapeutischen Milieu, mit konfrontativer Pädagogik und deliktorientierten Psychotherapiekonzepten.
 4
-5
-6
+Das MZjE Arxhof hat einen Leistungsauftrag seitens des Kantons BaselLandschaft. Das Strafvollzugskonkordat der Nordwest- und Innerschweiz setzt
+Standards, zu deren Einhaltung sich das MZjE Arxhof verpflichtet .
+§ 2
+Voraussetzungen zur Aufnahme
+1
+In das MZjE Arxhof können aufgenommen werden:
+a.
+junge erwachsene Männer, die in ein Massnahmenzentrum nach Art. 61
+des Strafgesetzbuchs2) (StGB) einzuweisen sind;
 
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-GS 29.276, SGS 100
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-SR 311.0
-SR 311.1
+1) GS 29.276, SGS 100
+2) SR 311.0
 
-91 - 1.9.2013
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
 
 2
 
 266.11
 
-a.
 b.
 
-der die Einweisung anordnende Entscheid;
-ein ärztliches Zeugnis über die Gesundheit und die Arbeitsfähigkeit des
-Eingewiesenen;
-die Kostengutsprache der zuständigen Behörde;
-die weiteren für den Aufnahmeentscheid notwendigen Akten.
+Jugendliche über 17 Jahre, wenn eine Massnahme nach Art. 15 des Jugendstrafgesetzes3) (JStG) in einer Einrichtung für junge Erwachsene
+durchgeführt werden soll (Art. 16 Abs. 3 JStG);
+junge erwachsene Männer mit Suchtproblematik, bei denen eine Massnahme nach Art. 60 StGB in Kombination mit Art. 61 StGB angezeigt ist;
+junge erwachsene Männer, die einer stationären therapeutischen Massnahme bedürfen (Art. 59 StGB in Kombination mit Art. 61 StGB);
+junge erwachsene Männer, wenn eine Massnahme nach Art. 307,
+Art. 310 oder Art. 405 des Zivilgesetzbuchs 4) (ZGB) durchgeführt werden
+soll.
 
 c.
 d.
-2
+e.
 
-Die Direktion des Massnahmezentrums für junge Erwachsene Arxhof legt die
-Einzelheiten des Aufnahmeverfahrens fest.1
+§ 3
+Aufnahmeverfahren
+1
+Die Direktion des MZjE Arxhof legt die Einzelheiten des Aufnahmeverfahrens
+und die Aufnahmebedingungen fest.
+§ 4
+Ausschlussgründe
+1
+Die Direktion des MZjE Arxhof kann den Bewohner ausschliessen, wenn er:
+a.
+sich so verhält, dass die Wirksamkeit der Massnahme in Frage gestellt
+ist, oder
+b.
+wiederholt und in schwerwiegender Weise gegen die Regeln des MZjE
+Arxhof verstösst, oder
+c.
+durch sein Verhalten das Institutionsmilieu und andere Bewohner gefährdet, oder
+d.
+gegenüber Bewohnern oder Mitarbeitenden Gewalt anwendet.
 
-II.
-
-Grundsätze der Therapeutischen Gem einschaft
-
-§4
+2 Grundsätze der Institution
+§ 5
 Ziel
 1
-Die Therapeutische Gemeinschaft vermittelt dem Bewohner Einsicht in seine
-Probleme und versucht, ihn und seine Familie zur Mitarbeit zu gewinnen. Der
-Bewohner soll lernen, Verantwortung für sich selbst und Mitverantwortung für
-andere zu tragen.
+Das MZjE Arxhof vermittelt dem Bewohner Einsicht in seine Probleme und
+versucht, ihn und seine Familie zur Mitarbeit zu gewinnen.
 2
-Zur Therapeutischen Gemeinschaft gehören neben den Bewohnern alle auf
-dem Arxhof beschäftigten Personen. Sie tragen zur Erhaltung und Pflege des
-therapeutischen Milieus bei und werden in Grundsatzentscheide einbezogen.
+Der Bewohner soll lernen, sich an die Gesetze zu halten und Verantwortung
+für sich selbst und Mitverantwortung für andere zu tragen.
+§ 6
+Sozialtherapeutisches Milieu und die Kardinalregeln
+1
+Grundlage für die Arbeit mit dem Bewohner bildet das sozialtherapeutische
+Milieu. Dieses Milieu dient dazu, den Bewohner in das MZjE Arxhof einzubinden und zur Verantwortungsübernahme zu motivieren, indem es ihm Mitbe stimmungs- und Mitgestaltungsmöglichkeiten anbietet.
+3) SR 311.1
+4) SR 210
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
 3
-Die Freiheit eines Bewohners darf nur insoweit beschränkt werden, als es das
-therapeutische oder überwiegende öffentliche Interesse erfordert.
-§5
+
+266.11
+
+2
+
+Das MZjE Arxhof verfügt über 5 Kardinalregeln. Sie verbieten:
+a.
+das Androhen oder Ausüben von Gewalt,
+b.
+das Einschleusen von Drogen, nicht verordneten Medikamenten oder Al kohol,
+c.
+das Diskriminieren und Beleidigen von Mitmenschen,
+d.
+das Verüben einer Straftat,
+e.
+das unerlaubte Verlassen des Areals.
+§ 7
+Betreuung und Behandlungsangebote
+1
+Das MZjE Arxhof bietet eine spezifische pädagogische Betreuung und
+psychotherapeutische Behandlung an.
+2
+Das Arxhof-Konzept beschreibt die einzelnen Angebote. Die Behandlungsangebote orientieren sich an den Störungen der Persönlichkeit und des Verhaltens der Eingewiesenen.
+§ 8
 Berufliche Ausbildung
 1
-Ausbildungs- und Arbeitsbereiche sind Bestandteile der Therapeutischen
-Gemeinschaft.
+Ausbildungs- und Arbeitsbereiche sind Bestandteile des sozialtherapeutischen Angebots.
 2
-Jedem Bewohner wird entsprechend seinen Fähigkeiten und Neigungen die
-Möglichkeit geboten, einen Beruf zu erlernen oder auszuüben. Fehlen einem
-Bewohner die Voraussetzungen zu einer Berufslehre, wird ihm eine Anlehre oder
-eine Arbeit als Hilfsarbeiter angeboten.
+Das MZjE Arxhof bietet verschiedene duale berufliche Grundausbildungen im
+Rahmen der Berufsbildungsgesetzgebung des Bundes und des Kantons an.
+Das MZjE Arxhof:
+a.
+erteilt den Berufsfachschulunterricht in fachlicher Kooperation mit der entsprechenden Berufsfachschule des Kantons;
+b.
+organisiert die berufsspezifischen überbetrieblichen Kurse;
+c.
+ist verantwortlich für die interne betriebliche Ausbildung.
 3
 Im Einzelfall können je nach Persönlichkeitsentwicklung externe Ausbildungsmöglichkeiten angeboten werden.
 4
-Der Arxhof führt eine interne Berufsschule.
-§6
-Sozialpädagogik
-Das sozialpädagogische Personal steht den Bewohnern bei der Bewältigung der
-im alltäglichen Leben anfallenden Probleme bei. Es vermittelt ihnen Hilfe zur
-Selbsthilfe und fördert deren Selbstorganisation und Eigenverantwortlichkeit in
-allen Bereichen des Zusammenlebens.
+Regulär entlassene Bewohner haben die Möglichkeit, ihre im MZjE Arxhof
+begonnene Ausbildung abzuschliessen.
+5
+Die Dienststelle Berufsbildung und Berufsberatung der Bildungs-, Kultur- und
+Sportdirektion (BKSD) ist für die fachliche Aufsicht sowie für die Prüfungslei tung im Rahmen des ordentlichen Qualifikationsverfahrens zuständig.
 
+3 Organisation der Institution
+§ 9
+Bereiche
 1
+Das MZjE Arxhof gliedert sich in 3 Bereiche: die Sozialpädagogik, die
+Psychotherapie und die Ausbildung.
+2
+Jedem Bereich ist ein Bereichsleiter oder eine Bereichsleiterin vorgesetzt.
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+GS 2014.008
 
-3
+4
 
 266.11
-
-§7
-Therapie
-Dem Bewohner werden entsprechend seiner individuellen Entwicklung Einzel-,
-Gruppen- und Familientherapien angeboten.
-2
-Bei disziplinarischen Schwierigkeiten hat der Versuch, ihre Ursachen aufzuklären und in Zusammenarbeit mit dem Bewohner zu beseitigen, grundsätzlich
-den Vorrang vor einer disziplinarischen Bestrafung.
-
-1
-
-III.
-
-Entw icklungsphasen
-
-§8
-Gliederung
-W ährend seines Anstaltaufenthaltes durchläuft der Bewohner seiner persönlichen Entwicklung entsprechend die Eintrittsstufe, die Entwicklungsstufe und die
-Austrittsstufe.
-§9
-Eintrittsstufe
-In den ersten W ochen seit seinem Eintritt wird dem Neubewohner Gelegenheit
-geboten, sich mit der Institution und den Mitgliedern der Therapeutischen Gemeinschaft vertraut zu machen.
-2
-Die Dauer der Eintrittsstufe beträgt 6–10 W ochen.
-1
 
 § 10
-Entwicklungsstufe
-Die Entwicklungsstufe ist durch intensive therapeutische Auseinandersetzung
-des Bewohners mit sich selbst und der Therapeutischen Gemeinschaft geprägt.
-2
-Dem Bewohner wird, dem Grade seiner Persönlichkeitsentwicklung folgend,
-zunehmend Selbst- und Mitverantwortung übertragen.
-
-1
-
-§ 11
-Austrittsstufe
-Die Austrittstufe bereitet den Bewohner auf sein Leben in Freiheit vor.
-2
-Der W echsel in die externe Wohngruppe kann frühestens nach 3 Monaten
-erfolgen.
-3
-Sofern der Austritt über die externe Wohngruppe erfolgt, ist eine Mindestaufenthaltsdauer von 3 Monaten zu beachten.
-
-1
-
-§ 12
-Rückfälle
-W ird ein Bewohner rückfällig, so kann er aus seiner Entwicklungsphase rückversetzt werden.
-2
-Ein verkürzter W iederaufstieg ist zulässig.
-
-1
-
-91 - 1.9.2013
-
-4
-
-266.11
-
-IV.
-
-Organisation der Anstalt
-
-§ 13
-Direktion
-Die Leitung des Massnahmezentrums für junge Erwachsene Arxhof obliegt der
-Direktion. Diese besteht aus Direktor oder Direktorin, Ausbildungsleiter oder
-Ausbildungsleiterin, Sozialpädagogischem Leiter oder Sozialpädagogischer
-Leiterin sowie Therapeutischem Leiter oder Therapeutischer Leiterin.1
-2
-Die Direktion ist verantwortlich für die Verwirklichung der Gesamtaufgabe des
-Massnahmezentrums und trifft alle Entscheidungen, für die nicht ausdrücklich
-eine andere Zuständigkeit vorgesehen ist.2
-3
-Bei Stimmengleichheit gibt der Direktor oder die Direktorin den Stichentscheid.
-
-1
-
-§ 14 3
 Direktor oder Direktorin
-Der Direktor oder die Direktorin leitet die Direktion und vertritt das Massnahmezentrum nach aussen.
-§ 15
-Übrige Direktionsmitglieder
-Die übrigen Direktionsmitglieder sind für ihre Bereiche zuständig. Das Nähere
-regelt das Geschäftsreglement.
-§ 16
-Sozialpädagogisches Personal
 1
-Das im sozialpädagogischen Bereich tätige Personal ist für das tägliche Zusammenleben der Bewohner und deren Freizeitgestaltung verantwortlich. Es
-steht den Bewohnern bei der Bewältigung von Alltagsproblemen bei und fördert
-deren Selbstverantwortlichkeit und Selbstorganisation.
+Die Leitung des MZjE Arxhof obliegt dem Direktor oder der Direktorin.
 2
-Das sozialpädagogische Personal ist für die Koordination zwischen den Bereichen Sozialpädagogik, Therapie und Ausbildung verantwortlich.
+Der Direktor oder die Direktorin ist verantwortlich für die Verwirklichung der
+Gesamtaufgabe der Institution und trifft alle Entscheidungen, für die nicht aus drücklich eine andere Zuständigkeit vorgesehen ist.
 3
-Jeder Pavillon wird von einem Sozialpädagogen oder einer Sozialpädagogin
-geleitet.
-4
-Der Pavillonleiter oder die Pavillonleiterin plant, koordiniert und überwacht die
-Arbeit des sozialpädagogischen Personals des Pavillons. Der Pavillonleiter oder
-die Pavillonleiterin ist verantwortlich für die praktische Umsetzung der therapeutischen und sozialpädagogischen Intentionen.
-§ 17
-Psychotherapeutisches Personal
-Das im psychotherapeutischen Bereich tätige Personal ist zur Schaffung und
-Erhaltung des therapeutischen Milieus verpflichtet. Ihm obliegt die Abklärung der
-persönlichen Verhältnisse der Bewohner und die Vermittlung therapeutischer
-Hilfen.
-
+Er oder sie erlässt das Geschäftsreglement. Das Geschäftsreglement regelt
+die Zusammenarbeit, die Aufgabenverteilung und die Entscheidkompetenzen
+innerhalb der Direktion.
+§ 11
+Direktion
 1
+Der Direktor oder die Direktorin, der Leiter oder die Leiterin des Bereichs
+Ausbildung, der Leiter oder die Leiterin des Bereichs Sozialpädagogik sowie
+der Leiter oder die Leiterin des Bereichs Psychotherapie bilden zusammen die
+Direktion.
 2
-3
-
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-
-5
-
-266.11
-
-§ 18
-Sozialdienst
-Der Sozialdienst gibt dem Bewohner Anleitung und Hilfe, seine finanziellen und
-rechtlichen Probleme selbstverantwortlich zu lösen.
-§ 19
-Personal des Werkbereichs
-Das im W erkbereich tätige Personal führt die W erkstätten. Ihm obliegt die
-berufliche Ausbildung und Betreuung der Bewohner.
-§ 20
-Lehrerschaft
-Die Gewerbeschule wird als Internat geführt.
-2
-Die Lehrerschaft untersteht dem Ausbildungsleiter oder der Ausbildungsleiterin.
-Sie nimmt Einsitz im Konvent der gewerblich-industriellen Berufsschule in Liestal.
-1
-
-§ 21
+Die Aufgaben und Zuständigkeiten der Direktion richten sich nach dieser Verordnung.
+§ 12
 Stellenbeschreibung
-Für die einzelnen Funktionen besteht eine Stellenbeschreibung.
-§ 22
+1
+Für die einzelnen Funktionen bestehen Stellenbeschreibungen.
+§ 13
+Berufsgeheimnis
+1
+Alle Mitarbeitenden sind an das Berufsgeheimnis gebunden.
+§ 14
 Delegiertenrat
 1
-Die Direktionsmitglieder, je ein Vertreter der Mitarbeiter jedes Pavillons, der
-Bewohner jedes Pavillons, der Psychotherapeuten, der Lehrer und des Sozialdienstes sowie vier Vertreter der Gewerbe bilden den Delegiertenrat.
+Der Delegiertenrat (DR) ist ein Entscheidungsorgan des MZjE Arxhof. Als Teil
+der Idee des sozialtherapeutischen Milieus bildet er ein Forum, das Mitsprache, Mitgestaltung und Informationstransparenz ermöglicht.
 2
-Der Delegiertenrat entscheidet über:
-a. Therapeutische und sozialpädagogische Massnahmen, die einen Bewohner
-in seiner Stufenentwicklung betreffen;
-b. Austritt oder Ausschluss eines Bewohners;
-c. Begehren seitens der Bewohner;
-d. Anträge an die Sicherheitsdirektion 1 auf Erlass oder Revision der Hausordnung;
-e. Disziplinarmassnahmen gemäss § 32.
+Der Direktor oder die Direktorin oder seine oder ihre Stellvertretung leitet den
+DR.
 3
-
-Der Delegiertenrat wird von der Direktion zur Beratung aller die Organisation
-und die Leitung der Anstalt betreffenden Grundsatzfragen beigezogen. Er kann
-Anträge an die Aufsichtskommission stellen.2
+Der DR setzt sich wie folgt zusammen:
+a.
+Bewohner:
+4 Delegierte;
+b.
+Bereich Sozialpädagogik:
+4 Delegierte;
+c.
+Bereich Ausbildung:
+4 Delegierte;
+d.
+Schule, AWG/Externate und soziale Dienste:gemeinsam 1 Delegierter oder 1 Delegierte;
+e.
+Bereich Psychotherapie:
+1 Delegierter oder 1 Delegierte;
+f.
+Direktion:
+2 Delegierte.
 4
-Der Delegiertenrat beschliesst mit Stimmenmehrheit. Bei Stimmengleichheit
-entscheidet die Stimme des sitzungsleitenden Direktionsmitgliedes.
+Die Delegierten entscheiden bei Abstimmungen aufgrund ihrer eigenen Meinung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
 5
-Über die Beschlüsse des Delegiertenrates wird ein Protokoll geführt.
-
-1
-2
-
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-
-91 - 1.9.2013
-
-6
-V.
 
 266.11
-Rechte und Pflichten der Bewohner
 
-§ 23
-Persönliche Rechte
-Soweit nicht zwingende erzieherische oder hygienische Gründe dagegen sprechen, ist der Bewohner berechtigt, ausserhalb der Arbeitszeit eigene Kleidung zu
-tragen, persönliche Gebrauchsgegenstände zu besitzen oder zu erwerben und
-über seine äussere Erscheinung zu entscheiden.
-§ 24
+5
+
+Jeder Bewohner und alle Mitarbeitenden haben das Recht, Anträge zu stellen. Die Anträge müssen rechtzeitig eingereicht werden, begründet sein und
+mit dem Konzept übereinstimmen.
+6
+Abstimmungen über Disziplinararreste können wenn nötig auf schriftlichem
+Weg erfolgen.
+7
+Der DR erlässt die Hausordnung. Er beschliesst die Änderungen der Haus ordnung und der Regeln.
+8
+Entscheide erfolgen nach dem einfachen Mehr. Der DR ist entscheidungsfähig, wenn mehr als die Hälfte der Delegierten anwesend sind. Bei Stimmen gleichheit entscheidet die Stimme der Sitzungsleitung.
+9
+Die Aufgaben und Pflichten des DR sind im Reglement festgelegt. Das Reglement kann durch den DR in Übereinstimmung mit der Direktion geändert
+werden.
+§ 15
+Fachkommission für öffentliche Sicherheit
+1
+Die Fachkommission für öffentliche Sicherheit überprüft, welches Risiko ein
+Bewohner für die öffentliche Sicherheit darstellt. Sie entscheidet, ob und in
+welcher Form der Bewohner sich ausserhalb des MZjE Arxhofs aufhalten darf.
+2
+Die Fachkommission besteht aus den Mitgliedern der Direktion des MZjE
+Arxhof. Sie kann bei Bedarf externe Fachleute beiziehen.
+
+4 Rechte und Pflichten der Bewohner
+§ 16
 Ärztliche und zahnärztliche Behandlung
-Die ärztliche und zahnärztliche Behandlung ist gewährleistet.
-2
-Der Bewohner ist während seines Aufenthaltes im Massnahmezentrum gegen
-Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert.1
 1
+Die erforderliche ärztliche und zahnärztliche Versorgung ist gewährleistet.
+2
+Der Bewohner ist während seines Aufenthaltes auf dem MZjE Arxhof gegen
+Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert. Er muss
+sich gegen Krankheit versichern.
+§ 17
+Ausübung der religiösen Tätigkeit
+1
+Das MZjE Arxhof ist religiös neutral.
+2
+Die Ausübung der Religion ist gewährleistet, soweit sie nicht gegen das Kon zept und die Regeln des MZjE Arxhof verstösst.
+§ 18
+Pekulium (Arbeitsentgelt)
+1
+Der Bewohner hat Anspruch auf ein Pekulium (Arbeitsentgelt) im Rahmen
+des von der Direktion erlassenen Reglements.
+2
+Das Arbeitsentgelt darf die von der Konkordatskonferenz festgelegten Mindestansätze nicht unterschreiten.
+* Änderungstabellen am Schluss des Erlasses
 
-§ 25
-Seelsorge
-Die seelsorgerische Betreuung der Bewohner ist gewährleistet.
-§ 26
-Arbeitsentgelt
-1
-Der Bewohner hat Anspruch auf ein Arbeitsentgelt im Rahmen der von der
-Direktion erlassenen Ordnung.
-2
-Das Entgelt darf die von der Konkordatskonferenz festgelegten Mindestansätze
-nicht unterschreiten.
-§ 27
+GS 2014.008
+
+6
+
+266.11
+
+3
+
+Der Bewohner hat die Möglichkeit, sich durch gute Leistungen und spezielle
+Aufgaben einen Zusatzverdienst zu erarbeiten.
+§ 19
 Schäden
 1
-Der Bewohner haftet dem Massnahmezentrum für absichtlich oder grobfahrlässig durch ihn verursachten Schaden an ihm zur Verfügung gestellten Sachen,
-Mobilien und Immobilien.2
+Der Bewohner haftet dem MZjE Arxhof für absichtlich oder grobfahrlässig
+durch ihn verursachten Schaden an Sachen, Mobilien und Immobilien.
 2
-Zur Schadensbehebung kann angemessen auf seine finanziellen Mittel zurückgegriffen werden.
-§ 28
+Zur Schadensbehebung wird auf die finanziellen Mittel des Bewohners zurückgegriffen. In Härtefällen kann die Direktion den Schadenersatz begrenzen.
+§ 20
 Briefverkehr
 1
 Der Bewohner kann unbeschränkt Briefe empfangen und absenden.
 2
-Der Briefverkehr unterliegt keiner Zensur. Ausgenommen sind Stichproben,
-solange sich der Bewohner in der Eintrittsstufe befindet.
+Der eingehende Briefverkehr wird grundsätzlich durch den Bewohner in Anwesenheit eines Mitarbeitenden geöffnet.
 3
-W ird ein Brief aus erzieherischen Gründen beschlagnahmt, so sind der Bewohner und der Direktor oder die Direktorin zu unterrichten.
-§ 29
-Besuch und Urlaub
-Der Bewohner ist berechtigt, regelmässig Besuche zu empfangen. Während
-der Eintrittsstufe beschränkt sich dieses Recht auf nahestehende Personen. Der
-Besuch muss angemeldet und bewilligt werden.
-
+Der ausgehende Briefverkehr unterliegt keiner Zensur oder Kontrolle. Ausge nommen sind Stichproben aus Gründen der Deliktprävention.
+4
+Wird ein ausgehender Brief aus Sicherheitserwägungen beschlagnahmt, so
+sind der Bewohner und der Direktor oder die Direktorin zu unterrichten.
+5
+Der Zugang zu elektronischem Briefverkehr und zu elektronischer Kommunikation ist nicht gewährleistet. Ansonsten gelten die gleichen Regeln wie beim
+Briefverkehr.
+§ 21
+Besuche und Urlaube
 1
-
-1
+Der Bewohner ist berechtigt, wöchentlich Besuche zu empfangen. Ausge nommen sind Personen, die dem alten kriminellen Milieu angehören.
 2
+Die Besuchszeit beträgt höchstens 4 Stunden.
+3
+Der Bewohner hat Anrecht auf Urlaube (Ausgänge und Übernachtungen).
+Das Ausmass an Ausgängen ist von der Entwicklung des Bewohners abhän gig. Einzelheiten werden in der Hausordnung und im Trainingsprogramm für
+Ausgänge geregelt.
+4
+Bei Missbrauch oder aus Sicherheitserwägungen können das Besuchsrecht
+und das Recht auf Urlaube aufgehoben oder eingeschränkt werden.
+§ 22
+Recht auf Information
+1
+Dem Bewohner wird Gelegenheit geboten, sich durch Zeitungslektüre sowie
+durch Radio- und Fernsehsendungen zu informieren.
+2
+Der Medienkonsum wird aus pädagogischen Gründen reguliert.
+§ 23
+Recht auf Aussprache
+1
+Der Bewohner kann mit allen Mitarbeitenden und Bewohnern eine Aussprache verlangen.
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+GS 2014.008
 
 7
 
 266.11
 
-2
-
-Anspruch auf Urlaub besteht frühestens zehn W ochen nach Eintritt in die
-Entwicklungsstufe.
-3
-Die Einzelheiten regelt die Hausordnung.
-§ 30
-Recht auf Information
-Dem Bewohner wird Gelegenheit geboten, sich durch Zeitungslektüre, Radiound Fernsehsendungen zu informieren.
-§ 31
-Recht auf Aussprache
-Der Bewohner kann mit allen Mitgliedern der Therapeutischen Gemeinschaft
-eine Aussprache verlangen.
-
-VI.
-
-Disziplinarmassnahm en
-
-§ 32
-Disziplinartatbestände und -strafen
-Verletzt der Bewohner seine Pflichten in schwerwiegender W eise, so kann er
-disziplinarisch bestraft werden.
-2
-Disziplinarstrafen sind:
-a. der zeitweise Entzug von Vergünstigungen;
-b. die Urlaubssperre;
-c. der Arrest.
-
+5 Freiheitsbeschränkende Massnahmen
+§ 24
+Definition
 1
-
-§ 33
-Zeitweiser Entzug von Vergünstigungen
-Als Vergünstigungen gelten:
-a. Die Teilnahme an externen Veranstaltungen;
-b. der begleitete oder unbegleitete Ausgang.
-§ 34
-Urlaubssperre
-Die Urlaubssperre besteht in der Verschiebung des nächsten Urlaubstermins um
-maximal vier W ochen.
-§ 35
-Arrest
+Als freiheitsbeschränkende Massnahmen gelten Disziplinarmassnahmen, Sicherungsmassnahmen und Zwangsmittel.
+§ 25
+Grundsatz und Zielsetzung
 1
-Der Arrest wird durch Einschliessung in einer besonders gesicherten Zelle
-ausserhalb der Anstalt vollzogen.
+Die Achtung der Würde und der Individualität des Bewohners sowie der
+Schutz vor Gewalt, Diskriminierung, Drogen und Alkohol sind gewährleistet.
 2
-Er darf die Dauer von 10 Tagen nicht überschreiten.
+Die Freiheit eines Bewohners darf nur insoweit beschränkt werden, als es
+das sozialtherapeutische oder das überwiegende öffentliche Interesse erfordert.
 3
-Der Eingeschlossene muss mindestens einmal täglich durch einen Mitarbeiter
-oder eine Mitarbeiterin der Anstalt besucht werden.
+Das Zusammenleben wird durch die Hausordnung und durch die Kardinalregeln bestimmt.
+§ 26
+Subsidiarität der Massnahmen
+1
+Freiheitsbeschränkende Massnahmen dürfen nur eingesetzt werden, wenn
+das Ziel mit anderen Mitteln nicht erreicht werden kann.
+§ 27
+Schulung der Mitarbeitenden
+1
+Die Mitarbeitenden des MZjE Arxhof werden für die Durchführung von
+freiheitsbeschränkenden Massnahmen geschult und sensibilisiert.
+§ 28
+Kontrollen und Durchsuchungen
+1
+Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können folgende Kontrollen und Durchsuchungen anordnen:
+a.
+Kontrolle der persönlichen Gegenstände: beim Auffinden verbotener Gegenstände (gemäss Hausordnung) können diese konfisziert werden;
+b.
+oberflächliche Leibesvisitation;
+c.
+Atemluftkontrolle;
+d.
+Urinprobe.
+2
+Die oberflächliche Leibesvisitation und die Urinprobe werden durch eine
+gleichgeschlechtliche Person, allenfalls unter Beizug einer Drittperson, in einem abgesonderten Raum unter Ausschluss anderer Personen durchgeführt
+bzw. abgenommen.
+§ 29
+Blutprobe und intime Leibesvisitation
+1
+Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum unerlaubter Substanzen kann die Direktion des MZjE Arxhof Blutproben und intime Leibesvisitationen anordnen.
+* Änderungstabellen am Schluss des Erlasses
 
-91 - 1.9.2013
-
-8
+GS 2014.008
 
 266.11
 
-§ 36
-Zuständigkeit zur Anordnung von Diszilplinarstrafen
-Über Disziplinarmassnahmen gemäss Art. 32 entscheidet der Delegiertenrat mit
-Ausnahme von Arreststrafen bis zu drei Tagen, über welche der Direktor oder die
-Direktorin entscheidet.
-§ 37
-Recht auf Gehör
-Vor Anordnung einer Disziplinarstrafe ist der Betroffene anzuhören.
+8
 2
-In dringenden Fällen kann der Direktor oder die Direktorin bzw. ein Mitarbeiter
-oder eine Mitarbeiterin vorläufige Massnahmen treffen.
-3
-Die Anordnung ist dem Betroffenen schriftlich zu eröffnen.
-1
 
-§ 38
-Beschwerde
+Die intime Leibesvisitation wird durch einen Arzt durchgeführt.
+
+§ 30
+Besondere Sicherungsmassnahmen
 1
-Dem Betroffenen steht gegen Disziplinarstrafen die Beschwerde gemäss § 41
-zu.
+Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können bei Bedrohung bzw. Gefahr von Gewaltanwendung gegenüber Dritten,
+sich selbst oder Sachen sowie bei Verweigerung bzw. fehlender Führbarkeit
+als besondere Sicherungsmassnahme die Polizei beiziehen.
+§ 31
+Einschlusszimmer
+1
+Einschliessungen über Nacht können vorgenommen werden, wenn neu aufgenommene Bewohner eine der in Art. 64 Abs. 1 des Schweizerischen Strafgesetzbuchs aufgezählten Straftaten begangen haben oder wenn eine hohe
+Fluchtgefahr gegeben ist und damit die Gefahr besteht, dass sich der Bewoh ner der Massnahme entzieht.
+§ 32
+Disziplinartatbestände
+1
+Verletzt der Bewohner seine Pflichten in schwerwiegender Weise oder verstösst er gegen eine der Kardinalregeln, kann er disziplinarisch belangt werden.
 2
-Die Beschwerde gegen eine Arreststrafe hat aufschiebende W irkung, sofern
-nicht die Sicherheitsdirektion 1 den sofortigen Vollzug verfügt.
-
-VII.
-
-Aufsichtskommission
-
-§ 39
-Wahl und Zusammensetzung
+Versuch, Anstiftung und Gehilfenschaft können ebenfalls geahndet werden.
+§ 33
+Disziplinarmassnahmen
 1
-Die Aufsichtskommission besteht aus neun Mitgliedern, von denen 4 vom
-Landrat und 4 vom Regierungsrat gewählt werden. Der Vorsteher oder die
-Vorsteherin der Sicherheitsdirektion2 gehört ihr von Amtes wegen an.
+Disziplinarmassnahmen sind:
+a.
+die Verlegung in das Besinnungszimmer;
+b.
+der schriftliche Verweis;
+c.
+der Entzug oder die Einschränkung des Besuchs- und Urlaubsrechts
+während längstens 20 Tagen;
+d.
+der Disziplinararrest.
+§ 34
+Rechtliches Gehör
+1
+Der Bewohner ist vor der Anordnung einer Disziplinarmassnahme anzuhören.
+§ 35
+Verlegung in das Besinnungszimmer
+1
+Der Bewohner darf das Besinnungszimmer während seiner Freizeit nur mit
+Erlaubnis des Mitarbeiters oder der Mitarbeiterin für kurze Zeit verlassen.
 2
-Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
-3
-Die Amtsperiode beträgt 4 Jahre.
-4 3
-Mit beratender Stimme nehmen an den Aufsichtskommissionssitzungen teil:
-a. die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion4 ;
-b. der Direktor oder die Direktorin des Massnahmezentrums;
-c. weitere im Bedarfsfall zugezogene Mitglieder der Direktion des Massnahmezentrums.
-§ 40
-Aufgaben
-1
-Die Aufsichtskommission tritt mindestens einmal pro Quartal zusammen. Ihr
-obliegen:
-a.5 die Aufsicht über den Betrieb des Massnahmezentrums;
+Der Mitarbeiter oder die Mitarbeiterin kann die Verlegung in das Besinnungs zimmer für längstens 3 Tagen anordnen. Die Anordnung muss innert 12 Stunden von der Direktion genehmigt werden.
 
-1
-2
-3
-4
-5
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+GS 2014.008
 
 9
 
 266.11
 
-b.
-
-die Stellungnahme zu wichtigen organisatorischen, personellen und baulichen Fragen sowie zu Bewerbungen für Anstellungen von Direktionsmitgliedern;
-die Stellungnahme bei wichtigen Punkten der Hausordnung und die Antragstellung an die Sicherheitsdirektion1 über organisatorische, personelle und
-bauliche Massnahmen;
-Prüfung und Genehmigung der Jahresrechnung und des Jahresbudgets
-zuhanden der Sicherheitsdirektion2 .
-
-c.
-
-d.
-
-2
-Die Mitglieder der Aufsichtskommission sind verpflichtet, den Kontakt mit dem
-Massnahmezentrum zu pflegen.3
-
-VIII. Beschw erden
-§ 41
-Entscheidung über Beschwerden
-Gegen Entscheide der Direktion und des Delegiertenrates entscheidet die
-Sicherheitsdirektion4 .
-
-IX.
-
-Zutritt
-
-§ 425
-Zutrittsrecht
-Unbefugten Dritten ist das Betreten des Areals des Massnahmezentrums verboten.
-
-X.
-
-Schluss- und Übergangsbestimmungen
-
-§ 43
-Ausführungsbestimmungen
-Die Sicherheitsdirektion 6 erlässt eine Hausordnung sowie erforderlichenfalls
-weitere Ausführungsbestimmungen.
-§ 44
-Aufhebung bisherigen Rechts
-Die landrätliche Verordnung über den Arxhof vom 3. Dezember 1973 7 wird,
-gestützt auf § 148 Absatz 2 der Kantonsverfassung des Kantons Basel-Landschaft8 , aufgehoben.
+§ 36
+Disziplinararrest
 1
+Der Disziplinararrest wird durch die Einschliessung in einer besonders gesicherten Zelle ausserhalb des MZjE Arxhof vollzogen, in der Regel in der Ju gendabteilung des Untersuchungsgefängnisses Basel-Stadt.
 2
+In der Regel wird der Eingeschlossene in der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt von Mitarbeitenden des MZjE Arxhof betreut.
 3
+Der Disziplinararrest darf nicht länger als 20 Tage dauern.
 4
+Zuständig für die Anordnung des Disziplinararrests bis zu 3 Tagen ist der Direktor oder die Direktorin, in seiner oder ihrer Abwesenheit ein Mitglied der Direktion.
 5
-6
-7
-8
+Über Disziplinararreste bis zu 10 Tagen entscheidet der Delegiertenrat und
+über eine Verlängerung von bis zu weiteren 10 Tagen entscheidet, auf Antrag
+der Direktion, ebenfalls der Delegiertenrat.
+§ 37
 
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 4. Juni 2013 (GS 38.138), in Kraft seit 1. Juli 2013.
-GS 25.314, SGS 266.1
-GS 29.276, SGS 100
+Zuständigkeit zur Anordnung von anderen Disziplinarmassnahmen
+1
+Zuständig zur Anordnung des schriftlichen Verweis und zur Einschränkung
+oder zum Entzug des Besuchs- und Urlaubsrechts ist der Direktor oder die Di rektorin des MZjE Arxhof.
+§ 38
+Beschwerden gegen die Disziplinarmassnahmen
+1
+Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Buchstaben a-c kann innert 10 Tagen beim Delegiertenrat Beschwerde erhoben werden.
+2
+Gegen Entscheide des Delegiertenrats kann innert 10 Tagen bei der Sicherheitsdirektion Beschwerde erhoben werden.
+3
+Gegen Entscheide zur Anordnung des Disziplinararrests kann innert 10 Tagen bei der Sicherheitsdirektion Beschwerde erhoben werden.
+4
+Der Direktor oder die Direktorin kann die aufschiebende Wirkung einer Beschwerde entziehen, wenn der sofortige Vollzug aus Sicherheits- oder Ordnungsgründen erforderlich ist.
+§ 39
+Andere Beschwerden
+1
+.Fühlt sich ein Bewohner ungerecht behandelt oder macht er andere Unzulänglichkeiten geltend, so kann er dies jederzeit seinen Vorgesetzten oder dem
+Direktor oder der Direktorin vorbringen.
+2
+Dem Anzeigenden ist Auskunft über die Erledigung der Beschwerde zu erstatten.
+3
+Gegen Entscheide der Direktors oder der Direktorin kann innert 10 Tagen bei
+der Sicherheitsdirektion Beschwerde erhoben werden.
 
-91 - 1.9.2013
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
 
 10
 
 266.11
 
-§ 45
-Übergangsbestimmung
-Bis zum Ende der laufenden Amtsperiode bleibt die bisherige Mitgliederzahl der
-Aufsichtskommission unverändert. Eintretende Vakanzen werden jedoch nur bis
-zur neuen Mitgliederzahl gemäss § 39 Absatz 1 ersetzt.
-§ 46
-Inkrafttreten
-Diese Verordnung tritt am 1. Juni 1993 in Kraft.
+6 Arxhofkommission
+§ 40
+Wahl und Zusammensetzung
+1
+Die Arxhofkommission besteht aus 9 Mitgliedern, von denen 4 vom Landrat
+und 4 vom Regierungsrat gewählt werden. Der Vorsteher oder die Vorsteherin
+der Sicherheitsdirektion gehört der Arxhofkommission von Amtes wegen an
+und leitet sie.
+2
+Mit beratender Stimme nehmen an den Sitzungen der Arxhofkommission teil:
+a.
+der Generalsekretär oder die Generalsekretärin der Sicherheitsdirektion;
+b.
+der Direktor oder die Direktorin des MZjE Arxhof.
+§ 41
+Aufgaben
+1
+Die Arxhofkommission berät und unterstützt den Direktor oder die Direktorin
+des MZjE Arxhof in seiner oder ihrer Arbeit.
+2
+Der Direktor oder die Direktorin des MZjE Arxhof informiert die Arxhofkommission über wichtige bauliche, betriebliche, finanzielle und personelle Angelegenheiten sowie über besondere Vorkommnisse betreffend das MZjE Arxhof.
+3
+Die Mitglieder der Arxhofkommission sind verpflichtet, den Kontakt mit der Institution zu pflegen.
+4
+Die Arxhofkommission tritt mindestens einmal pro Quartal zusammen.
+
+7 Zutritt
+§ 42
+Zutrittsrecht
+1
+Unbefugten Dritten ist das Betreten des Areals des MZjE Arxhof verboten.
+
+8 Schlussbestimmungen
+§ 43
+Ausführungsbestimmungen
+1
+Die Sicherheitsdirektion erlässt, falls erforderlich, weitere Ausführungsbestimmungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+266.11
 
 11
 
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+21.01.2014
+
+01.01.2014
+
+Erlass
+
+Erstfassung
+
+GS 2014.008
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
 266.11
 
-Vademekum
-Erlasstitel
+12
 
-Verordnung
-über das Massnahmezentrum für junge Erwachsene
-Arxhof
+Änderungstabelle - Nach Artikel
+Element
 
-SGS-Nr.
+Beschluss
 
-266.11
+Inkraft seit
 
-GS-Nr.
+Wirkung
 
-31.246
+Publiziert mit
 
-Erlass-Datum
+Erlass
 
-1. Juni 1993
+21.01.2014
 
-In Kraft seit
+01.01.2014
 
-1. Januar 1993
+Erstfassung
 
-Inkrafttreten der
-letzten Änderung
+GS 2014.008
 
-1. Juli 2013
+* Änderungstabellen am Schluss des Erlasses
 
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-91 - 1.9.2013
+GS 2014.008
