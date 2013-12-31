@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "154.100"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83355/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16875"
 format: "pdf-layout"
 ---
@@ -96,9 +96,9 @@ Mit dem horizontalen Finanzausgleich wird die unterschiedliche relative Steuerkr
 
 ###### § 13 5. Verfahren
 
-<sup>1</sup> Die Beiträge der Bezirke und Gemeinden zugunsten des Steuerkraftausgleichs und die Bezirks- und Gemeindeanteile am Ertrag der Grundstückgewinnsteuer, die für den Steuerkraftausgleich zur Verfügung stehen, werden in getrennte Spezialfinanzierungen des Kantons für die Bezirke und die Gemeinden eingelegt.
+<sup>1</sup> Die Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs und die Bezirks- und Gemeindeanteile am Ertrag der Grundstückgewinnsteuer, die für den Steuerkraftausgleich zur Verfügung stehen, werden in getrennte Spezialfinanzierungen des Kantons für die Bezirke und die Gemeinden eingelegt.
 
-<sup>2</sup> Der Regierungsrat ermittelt auf der Grundlage der Vorjahreswerte die jährlichen Einlagen der Bezirke und Gemeinden in die Spezialfinanzierungen und das zuständige Departement bezieht die Beiträge der Bezirke und Gemeinden zugunsten des Steuerkraftausgleichs.
+<sup>2</sup> Der Regierungsrat ermittelt auf der Grundlage der Vorjahreswerte die jährlichen Einlagen der Bezirke und Gemeinden in die Spezialfinanzierungen und das zuständige Departement bezieht die Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs.
 
 <sup>3</sup> Der Regierungsrat sichert den Bezirken und Gemeinden auf der Grundlage der Vorjahreswerte die Auszahlungen aus den Spezialfinanzierungen zum Voraus für das kommende Rechnungsjahr zu. Das zuständige Departement nimmt die Auszahlungen vor.
 
@@ -126,7 +126,7 @@ Mit dem horizontalen Finanzausgleich wird die unterschiedliche relative Steuerkr
 
 ###### § 17 d) Normertrag
 
-<sup>1</sup> Der Normertrag der einzelnen Gemeinden umfasst die Kantonsbeiträge, Beiträge zugunsten oder aus dem Steuerkraftausgleich, den Anteil am Ertrag der Grundstückgewinnsteuer, ausserordentliche Erträge sowie den Normertrag der Steuern der Laufenden Rechnung.
+<sup>1</sup> Der Normertrag der einzelnen Gemeinden umfasst die Kantonsbeiträge, Beiträge zu Gunsten oder aus dem Steuerkraftausgleich, den Anteil am Ertrag der Grundstückgewinnsteuer, ausserordentliche Erträge sowie den Normertrag der Steuern der Laufenden Rechnung.
 
 <sup>2</sup> Der Normertrag der Steuern berechnet sich aus dem Steuerertrag des jeweiligen Rechnungsjahres und einem einheitlichen Normsteuerfuss.
 
@@ -166,9 +166,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 14 Abs. 2 wird aufgehoben.
 
-- e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von
-
-Tierseuchen vom 28. November 1991:[^7]
+- e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 28. November 1991:[^7]
 
 § 22 Buchstaben b und c (Als zweckgebundene Einnahmen werden in die Spezialfinanzierung eingelegt:)
 
@@ -238,15 +236,15 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzausgleich vom 
 
 Der Regierungsrat prüft und genehmigt nach den Grundsätzen der Sparsamkeit und Wirtschaftlichkeit den Voranschlag und Steuerfuss 2002 von Gemeinden, die für das Rechnungsjahr 2001 eine Zusicherung für Leistungen des Finanzausgleichs eingeholt haben.
 
-###### § 23 4. Inkrafttreten und Vollzug
+###### § 23[^16] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet. Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.[^17] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: Abl 2001 277.
+[^1]: GS 20-37 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 10. Juni 2001 mit 31619 Ja gegen 9651 Nein (Abl 2001 970).
 [^3]: SRSZ 362.400.
 [^4]: SRSZ 380.100.
@@ -261,3 +259,5 @@ Der Regierungsrat prüft und genehmigt nach den Grundsätzen der Sparsamkeit und
 [^13]: SRSZ 530.110.
 [^14]: SRSZ 172.200
 [^15]: GS 17-593.
+[^16]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^17]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
