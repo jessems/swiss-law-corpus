@@ -3,17 +3,17 @@ jurisdiction: "TG"
 number: "131.2"
 title: "Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/91604/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/91612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18391"
 format: "pdf"
 ---
 
 131.2
 
-Verordnung des Regierungsrates über das
-Rechnungswesen der Gemeinden
-vom 16. Mai 2000 (Stand 1. Januar 2004)
+Verordnung des Regierungsrates über das Rechnungswesen
+der Gemeinden
+vom 16. Mai 2000 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,7 +24,7 @@ Jahresrechnung
 1 Die Jahresrechnung gliedert sich in die Bestandes- und in die Verwaltungsrechnung.
 § 3
 Verwaltungsrechnung
-1 Die Verwaltungsrechnung besteht aus der Laufenden Rechnung und der Investitionsrechnung.
+1 Die Verwaltungsrechnung besteht aus der Laufenden Rechnung und der Investiti onsrechnung.
 § 4
 Haushaltsgleichgewicht
 1 Die Laufende Rechnung ist spätestens innert zehn Jahren auszugleichen.
@@ -37,7 +37,7 @@ Kontenrahmen
 Entsorgungsbetriebe können im Rahmen der massgeblichen fachtechnischen Empfehlungen andere Kontenpläne verwenden. *
 2 Kontenrahmenänderungen sind ab dem folgenden Rechnungsjahr anzuwenden.
 
-* Änderungstabellen am Schluss des Erlasses
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
@@ -51,7 +51,8 @@ Verbot der Zweckbindung von Steuern
 der Ertrags- und Kapitalsteuern der juristischen Personen sowie der Anteil der
 Grundstückgewinn- und Liegenschaftensteuern dürfen nicht zur Deckung einzelner
 Ausgaben über Spezialfinanzierungen oder unmittelbar zur Abschreibung bestimmter Ausgaben verwendet werden.
-§ 7a * Steuerkraft
+§ 7a *
+Steuerkraft
 1 Die Steuerkraft wird aufgrund folgender Faktoren ermittelt:
 1.
 Laufende Steuertabelle der natürlichen und juristischen Personen, der ergänzenden Vermögenssteuern, der Kapitalabfindungssteuern sowie der Quellensteuern;
@@ -67,7 +68,8 @@ Nachsteuern und Hinterziehungsbussen.
 Ordnungsbussen sowie Ausgleichs-, Verzugs- und Rückerstattungszinsen;
 2.
 Abschreibungen von Ordnungsbussen und Zinsen.
-§ 7b * Kreditkontrolle, Nachtragskredite
+§ 7b *
+Kreditkontrolle, Nachtragskredite
 1 Die vom zuständigen Organ bewilligten Kredite dürfen nicht überschritten werden.
 Die Exekutive sorgt für eine ständige Kreditkontrolle.
 2 Wenn die bewilligten Kredite nicht ausreichen, hat die Exekutive beim zuständigen
@@ -88,11 +90,11 @@ Rechnungswesen der Gemeinden - RRV
 2.1. Bestandesrechnung
 § 8
 Inhalt
-1 Die Bestandesrechnung enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+1 Die Bestandesrechnung enthält die Vermögenswerte und die Verpflichtungen sowie
+das Eigenkapital oder den Bilanzfehlbetrag.
 § 9
 Aktiven
-1 Die Aktiven setzen sich aus dem Finanz- und dem Verwaltungsvermögen, den
-Vorschüssen an Spezialfinanzierungen sowie dem allfälligen Bilanzfehlbetrag zusammen.
+1 Die Aktiven setzen sich aus dem Finanz- und dem Verwaltungsvermögen, den Vorschüssen an Spezialfinanzierungen sowie dem allfälligen Bilanzfehlbetrag zusammen.
 2 Dem Finanzvermögen werden neben liquiden Mitteln und Forderungen diejenigen
 Vermögenswerte zugeordnet, welche ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 3 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Es sind dies insbesondere die Investitionen
@@ -111,6 +113,7 @@ Spezialfinanzierungen
 für die Erfüllung einer öffentlichen Aufgabe. Sie sind wie Ausgaben zu beschliessen.
 2 Die Einlagen in Spezialfinanzierungen dürfen die zweckgebundenen Einnahmen
 oder die veranschlagten Beträge nicht übersteigen.
+3 Vorschüsse an Spezialfinanzierungen sind lediglich bei zweckgebundenen Einnahmen, die den Aufwand vorübergehend nicht decken, zulässig.
 
 3
 
@@ -118,12 +121,11 @@ oder die veranschlagten Beträge nicht übersteigen.
 
 Rechnungswesen der Gemeinden - RRV
 
-Vorschüsse an Spezialfinanzierungen sind lediglich bei zweckgebundenen Einnahmen, die den Aufwand vorübergehend nicht decken, zulässig.
-4 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind in der Regel zu
+Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind in der Regel zu
 verzinsen.
 5 Eine Spezialfinanzierung ist aufzulösen, wenn ihr Verwendungszweck entfällt oder
 seit 5 Jahren nicht mehr verfolgt werden kann.
-3
+4
 
 § 12
 Bewertungsgrundsätze
@@ -136,14 +138,17 @@ werden, sind ins Finanzvermögen zu überführen mit gleichzeitiger entsprechend
 Wertberichtigung.
 5 Die Veräusserung von Vermögenswerten an Dritte hat grundsätzlich zum Verkehrswert zu erfolgen.
 6 Bei der echten Privatisierung von Gemeindeaufgaben erfolgt eine Übertragung der
-Vermögenswerte vom Verwaltungsvermögen in das Finanzvermögen zum Verkehrswert. Eine echte Privatisierung liegt vor, wenn die Gemeinde auf die Erfüllung
-von nicht hoheitlichen Aufgaben verzichtet. *
+Vermögenswerte vom Verwaltungsvermögen in das Finanzvermögen zum Verkehrswert. Eine echte Privatisierung liegt vor, wenn die Gemeinde auf die Erfüllung von
+nicht hoheitlichen Aufgaben verzichtet. *
 7 Bei der unechten Privatisierung von Gemeindeaufgaben erfolgt eine Übertragung
-der Vermögenswerte vom abzuschreibenden Verwaltungsvermögen ins nicht abzuschreibende Verwaltungsvermögen zum Buchwert. Eine unechte Privatisierung liegt
-vor, wenn die Gemeinde hoheitliche Aufgaben durch rechtlich verselbständigte Verwaltungseinheiten oder durch Private erfüllen lässt. *
+der Vermögenswerte vom abzuschreibenden Verwaltungsvermögen ins nicht
+abzuschreibende Verwaltungsvermögen zum Buchwert. Eine unechte Privatisierung
+liegt vor, wenn die Gemeinde hoheitliche Aufgaben durch rechtlich verselbständigte
+Verwaltungseinheiten oder durch Private erfüllen lässt. *
 
 2.2. Abschreibungen
-§ 13 * Verwaltungsvermögen
+§ 13 *
+Verwaltungsvermögen
 1 Das Verwaltungsvermögen wird nach den Grundsätzen von Wertverzehr sowie einer finanz- und volkswirtschaftlich angemessenen Selbstfinanzierung abgeschrieben.
 Im Regelfall wird vom Restbuchwert abgeschrieben (degressive Methode). Nach der
 degressiven Methode werden die Abschreibungen vom Bilanzwert nach Abschluss
@@ -153,9 +158,14 @@ der Abschreibungsbeginn auf das Jahr des Projektabschlusses festgesetzt werden.
 1.
 bei Tief- und Hochbauten (inkl. Landkosten);
 8%
+1a. * bei Schulbauten (inkl. Landkosten) linear
+3%
 2.
 bei Investitionsbeiträgen;
 8%
+3.
+bei Mobilien, Maschinen und Fahrzeugen;
+20 %
 
 4
 
@@ -163,9 +173,6 @@ Rechnungswesen der Gemeinden - RRV
 
 131.2
 
-3.
-bei Mobilien, Maschinen und Fahrzeugen;
-20 %
 4.
 bei übrigen Sachgütern;
 20 %
@@ -192,7 +199,7 @@ bei übrigen Sachgütern;
 5.
 bei Informatikaufwendungen.
 20 %
-Der lineare Abschreibungssatz von 4 % darf ausserhalb fachtechnischer Empfehlungen nicht unterschritten werden.
+Der lineare Abschreibungssatz von 4 % darf ausserhalb fachtechnischer Empfehlun gen nicht unterschritten werden.
 § 14
 Bilanzfehlbetrag
 1 Der Bilanzfehlbetrag ist innert fünf Jahren, das heisst jährlich mindestens um einen
@@ -209,17 +216,15 @@ Bürgergemeinden
 Zweckverbände, Betriebe für Ver- und Entsorgung
 1 Zweckverbände und Betriebe für Ver- und Entsorgung können die fachspezifischen
 Abschreibungsrichtlinien anwenden.
+§ 17 *
+
+…
 
 5
 
 131.2
 
 Rechnungswesen der Gemeinden - RRV
-
-§ 17 * Schulbauten
-1 Bei Investitionen für Schulbauten können die Abschreibungen in Anlehnung an
-§ 15 der Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die
-Kosten der Volksschule und des Kindergartens um ein Jahr verzögert erfolgen.
 
 3. Hauptrechnung und Sonderrechnungen
 3.1. Hauptrechnung
@@ -228,7 +233,8 @@ Laufende Rechnung
 1 Die Laufende Rechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres. Der Saldo der Laufenden Rechnung ist der Rechnungsvorschlag oder der Rech nungsrückschlag. Dieser verändert das Eigenkapital beziehungsweise den Bilanzfehlbetrag.
 § 19
 Investitionsrechnung
-1 Die Investitionsrechnung erfasst diejenigen Finanzvorfälle, welche bedeutende eigene oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen.
+1 Die Investitionsrechnung erfasst diejenigen Finanzvorfälle, welche bedeutende
+eigene oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen.
 2 Sie weist die Brutto- und Nettoinvestitionen aus.
 3 Geringfügige Investitionsausgaben können der Laufenden Rechnung belastet werden. Als Abgrenzungslimiten zur Laufenden Rechnung gelten 20 % der Steuerkraft
 der Gemeinde, mindestens Fr. 15 000.–, höchstens Fr. 100 000.–.
@@ -244,15 +250,13 @@ im Anhang zur Jahresrechnung aufzuführen.
 Gemeindezweckverbände
 1 Erfüllt eine Gemeinde öffentliche Aufgaben zusammen mit anderen Gemeinden,
 hat sie ihren Anteil in der Rechnung auszuweisen.
+2 Zweckverbände teilen ihre Betriebsgewinne und Betriebsverluste sowie die Investitionskosten jährlich auf die beteiligten Gemeinden auf.
 
 6
 
 Rechnungswesen der Gemeinden - RRV
 
 131.2
-
-Zweckverbände teilen ihre Betriebsgewinne und Betriebsverluste sowie die Investitionskosten jährlich auf die beteiligten Gemeinden auf.
-2
 
 4. Rechnungsführung
 § 22
@@ -269,7 +273,8 @@ die Gemeinde durch übergeordnetes Recht dazu verpflichtet ist oder
 2.
 sie es aus organisatorischen oder wirtschaftlichen Gründen als notwendig erachtet.
 2 Gemeinden mit Forstbetrieben haben eine separate Betriebsrechnung für das Forstwesen zu führen. Der Regierungsrat kann Ausnahmen bewilligen.
-3 Beim Jahresabschluss werden separat geführte Rechnungen in die allgemeine Gemeinderechnung einbezogen.
+3 Beim Jahresabschluss werden separat geführte Rechnungen in die allgemeine
+Gemeinderechnung einbezogen.
 4 Betriebsgewinne und Betriebsverluste sind in der Regel auf Spezialfinanzierungskonten vorzutragen. Sie dürfen eine für die Bedürfnisse des Betriebes angemessene
 Höhe nicht übersteigen.
 
@@ -341,10 +346,14 @@ Rechnungswesen der Gemeinden - RRV
 
 Finanzierungsnachweis;
 Finanzkennzahlen:
-4.1 Selbstfinanzierungsgrad;
-4.2 Nettozinsbelastungsanteil;
-4.3 Verschuldung pro Kopf der Wohnbevölkerung;
-4.4 Steuerkraft (Entwicklung, Aussicht, pro Kopf der Wohnbevölkerung).
+4.1
+Selbstfinanzierungsgrad;
+4.2
+Nettozinsbelastungsanteil;
+4.3
+Verschuldung pro Kopf der Wohnbevölkerung;
+4.4
+Steuerkraft (Entwicklung, Aussicht, pro Kopf der Wohnbevölkerung).
 
 § 28
 Globalbudget
@@ -358,7 +367,7 @@ Aufgaben der Rechnungsprüfungskommission
 1 Die Rechnungsprüfungskommission prüft die Buchhaltung und die Jahresrechnung
 in formeller und materieller Hinsicht.
 2 Sie erstattet der Exekutive und den für die Genehmigung der Rechnung zuständigen Instanzen einen schriftlichen Bericht. *
-3 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle Auskünfte zu verlangen, die sie für die Durchführung einer einwandfreien Prüfung als notwendig erachtet.
+3 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle Auskünfte zu verlangen, die sie für die Durchfüh rung einer einwandfreien Prüfung als notwendig erachtet.
 § 30
 Umfang
 1 Zur Prüfung gehören insbesondere:
@@ -397,11 +406,11 @@ kantonalen Steuerverwaltung.
 
 § 31
 Kontrolle
-1 Die Rechnungsprüfungskommission kann während des Jahres unangemeldete Kontrollen des Kassenbestandes, der Geldkonten und des Wertschriftenbestandes sowie
-angemeldete Zwischenrevisionen vornehmen.
+1 Die Rechnungsprüfungskommission kann während des Jahres unangemeldete
+Kontrollen des Kassenbestandes, der Geldkonten und des Wertschriftenbestandes sowie angemeldete Zwischenrevisionen vornehmen.
 § 32
 Protokoll
-1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprü fungskommission unterzeichneten Protokoll festzuhalten. Dieses ist dem Original
+1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungskommission unterzeichneten Protokoll festzuhalten. Dieses ist dem Original
 der Jahresrechnung beizulegen. Details zur Prüfung werden in einem internen Bericht zu Handen der Exekutive festgehalten.
 2 Die Exekutive beziehungsweise die betroffenen Amtsstellen haben zu einem internen Revisionsbericht innert 60 Tagen Stellung zu nehmen.
 § 33
@@ -422,34 +431,35 @@ Jahresrechnungen dauernd im Archiv schadensicher aufzubewahren.
 2 Der Registratur- und Archivplan für Gemeinden des Staatsarchivs ist sinngemäss
 anzuwenden. *
 
-10
-
-Rechnungswesen der Gemeinden - RRV
-
-131.2
-
 7. Übergangs- und Schlussbestimmungen
 § 35
+1)
+
+10
 
 ...1)
 
+Änderung und Aufhebung bisherigen Rechts, ABl. 20/2000, Seiten 1182 f.
+
+Rechnungswesen der Gemeinden - RRV
+
 § 36
+
+131.2
 
 ...2)
 
 § 37
 Übergangsbestimmungen
 1 Landkosten im Verwaltungsvermögen sind im Rechnungsjahr ab 2001 abzuschreiben.
-2 In den Rechnungsjahren 1996 bis 2000 sind Tief- und Hochbauten sowie Investiti onsbeiträge in Abweichung zu Absatz 1 zu mindestens 6 % abzuschreiben.
+2 In den Rechnungsjahren 1996 bis 2000 sind Tief- und Hochbauten sowie Investitionsbeiträge in Abweichung zu Absatz 1 zu mindestens 6 % abzuschreiben.
 3 Der Finanzplan ist erstmals für die Jahre 2002 und folgende zu erstellen.
 § 38
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Juni 2000 in Kraft.
 
-1)
 2)
 
-Änderung und Aufhebung bisherigen Rechts, ABl. 20/2000, Seiten 1182 f.
 Änderung und Aufhebung bisherigen Rechts, ABl. 20/2000, Seiten 1182 f.
 
 11
@@ -460,6 +470,7 @@ Rechnungswesen der Gemeinden - RRV
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 6 Abs. 1
 § 7a
 § 7b
@@ -468,6 +479,8 @@ Element
 § 12 Abs. 6
 § 12 Abs. 7
 § 13
+§ 13 Abs. 2, 1a.
+§ 17
 § 17
 § 24a
 § 24b
@@ -479,6 +492,7 @@ Element
 12
 
 Beschluss
+16.05.2000
 09.12.2003
 04.03.2003
 09.12.2003
@@ -487,7 +501,9 @@ Beschluss
 09.12.2003
 09.12.2003
 09.12.2003
+17.12.2013
 09.12.2003
+17.12.2013
 09.12.2003
 09.12.2003
 09.12.2003
@@ -496,6 +512,7 @@ Beschluss
 09.12.2003
 
 Inkrafttreten
+01.06.2000
 01.01.2004
 01.01.2003
 01.01.2004
@@ -504,7 +521,9 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2014
 01.01.2004
+01.01.2014
 01.01.2004
 01.01.2004
 01.01.2004
@@ -513,6 +532,7 @@ Inkrafttreten
 01.01.2004
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -520,13 +540,15 @@ Titel geändert
 eingefügt
 geändert
 geändert
-
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
 geändert
 
 Amtsblatt
+ABl. 20/2000
 49/2003
 9/2003
 49/2003
@@ -535,7 +557,9 @@ Amtsblatt
 49/2003
 49/2003
 49/2003
+51/2013
 49/2003
+51/2013
 49/2003
 49/2003
 49/2003
