@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2013"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2014"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50666/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/50667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2013
-du 27 novembre 2012
+financière pour l'année 2014
+du 19 novembre 2013
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -28,8 +28,8 @@ a) Revenu fiscal harmonisé
 
 :
 
-Selon liste par communes
-en annexe3)
+Selon liste par commune en
+annexe3)
 
 b) Revenu fiscal harmonisé par
 habitant
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'556.51 CHF/habitant
+2'668.20 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -82,16 +82,16 @@ Q générale moyenne
 
 :
 
-80
+79
 
 :
 :
 :
 :
 
-0.085
-0.55
-350
+0.095
+0.365
+450
 100
 
 :
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.30 (arrondi)
-2.30 (arrondi)
+1.29 (arrondi)
+2.29 (arrondi)
 1
 0.75
-2.30 (arrondi)
+2.29 (arrondi)
 1
 
 651.111
@@ -115,8 +115,8 @@ a
 b
 :
 
-0.3846 (arrondi)
-55.38 (arrondi)
+0.4231 (arrondi)
+51.92 (arrondi)
 
 Coefficient de
 transfert de la
@@ -164,7 +164,7 @@ habitant S com hab
 Surface moyenne par habitant S com hab :
 
 Selon tableau en annexe3)
-1,19 ha/hab
+1,18 ha/hab
 
 Coefficient de compensation ks
 
@@ -243,22 +243,7 @@ jeunes
 Centre de la jeunesse
 Ludothèque municipale
 Piscine de plein air
-c) Isochrones
 
-Valeurs des isochrones
-
-d) Répartition
-pour le district
-de Delémont
-
-District de Delémont
-
-e) Répartition
-pour le district
-de Porrentruy
-
-CHF 958'217
-CHF 232'275
 Communes
 de la couronne
 
@@ -278,20 +263,9 @@ du district
 15 %
 
 :
-:
 
 25 %
 
-15 %
-
-25 %
-25 %
-25 %
-25 %
-
-15 %
-15 %
-15 %
 15 %
 
 :
@@ -299,6 +273,37 @@ du district
 :
 :
 
+25 %
+25 %
+25 %
+25 %
+
+15 %
+15 %
+15 %
+15 %
+
+:
+
+10 minutes
+15 minutes
+20 minutes
+
+c) Isochrones
+
+Valeurs des isochrones
+d) Répartition
+pour le district
+de Delémont
+
+e) Répartition
+pour le district
+de Porrentruy
+
+CHF 864'502
+CHF 227'394
+
+District de Delémont
 Communes de la couronne
 
 :
@@ -314,10 +319,6 @@ Isochrone 15 minutes
 Isochrone 20 minutes
 
 :
-
-10 minutes
-15 minutes
-20 minutes
 
 Courrendlin, Courroux, Courtételle,
 Develier, Rossemaison et Soyhières.
@@ -377,20 +378,20 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 6 décembre 2011 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2012 est
+Art. 7 L'arrêté du Gouvernement du 27 novembre 2012 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2013 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2013.
-Delémont, le 27 novembre 2012
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2014.
+Delémont, le 19 novembre 2013
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+Le président : Michel Probst
+Le chancelier : Jean-Christophe Kübler
 
 1)
 2)
@@ -399,6 +400,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2012, n° 44, p. 907-908
+se trouve dans le Journal officiel 2013, n° 43, p. 869-870
 
 4
