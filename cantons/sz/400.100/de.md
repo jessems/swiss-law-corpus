@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83561/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf"
 ---
@@ -25,10 +25,10 @@ I. Allgemeine Bestimmung
 
 Zweck
 
-1
 Dieses Gesetz bezweckt die haushälterische Nutzung und eine geordnete Besiedlung des Bodens.
 2
 Es dient dem Schutz der Lebensgrundlagen, strebt eine ausgewogene Entwicklung des Kantons an und berücksichtigt die Anliegen des Natur-, Landschaftsund Ortsbildschutzes.
+1
 
 Il. Raumplanung
 
@@ -38,8 +38,8 @@ A. Allgemeine Bestimmungen
 1. Planungspflicht
 
 Der Kanton und die Gemeinden sorgen für die Planung im Sinne des Bundesgesetzes über die Raumplanung. Sie informieren die Öffentlichkeit frühzeitig
-über Ziele und Ablauf ihrer Planungen und sorgen dafür, dass die Bevölkerung
-in geeigneter Weise mitwirken kann.
+über Ziele und Ablauf ihrer Planungen und sorgen dafür, dass die Bevölkerung in
+geeigneter Weise mitwirken kann.
 2
 Andere Personen des öffentlichen oder privaten Rechts, die raumwirksame
 öffentliche Aufgaben erfüllen, sind zur Mitwirkung bei der Planung berechtigt
@@ -51,7 +51,6 @@ und verpflichtet.
 2. Begriffe
 a) Richtpläne
 
-1
 Richtpläne zeigen, wie die raumwirksamen Tätigkeiten im Hinblick auf die
 anzustrebende Entwicklung aufeinander abgestimmt werden, und sie geben an,
 in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben zu erfüllen.
@@ -59,6 +58,7 @@ in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben
 Richtpläne sind für die Behörden verbindlich.
 3
 Die Richtpläne können von jedermann eingesehen werden.
+1
 
 §4
 1
@@ -69,7 +69,7 @@ b) Nutzungspläne
 Nutzungspläne ordnen die zulässige Nutzung des Bodens.
 Nutzungspläne sind für jedermann verbindlich.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -81,22 +81,19 @@ B. Kantonalplanung
 1. Richtplanung
 a) Grundlagen
 
-1
 Der Regierungsrat erarbeitet die Grundlagen für die Erstellung des kantonalen
 Richtplanes.
 2
 Er berücksichtigt dabei die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone, Planungen der Gemeinden sowie regionale Entwicklungskonzepte und Pläne.
 3
-Er arbeitet mit den Behörden des Bundes, der Nachbarkantone sowie der
-Bezirke und Gemeinden zusammen, soweit sich Aufgaben berühren. Er kann
-sich an interkantonalen und regionalen Planungen beteiligen und mit anderen
-Planungsträgern Vereinbarungen abschliessen.
+Er arbeitet mit den Behörden des Bundes, der Nachbarkantone sowie der Bezirke und Gemeinden zusammen, soweit sich Aufgaben berühren. Er kann sich
+an interkantonalen und regionalen Planungen beteiligen und mit anderen Planungsträgern Vereinbarungen abschliessen.
+1
 
 §6
 
 b) Konsultation und Mitwirkung der Bezirke und Gemeinden
 
-1
 Der Regierungsrat gibt den Bezirken und Gemeinden von den Grundlagen
 Kenntnis und stellt ihnen den Entwurf des Richtplanes zu. Gleichzeitig fordert er
 die Bezirks- und Gemeindebehörden auf, ihre Pläne, Vorhaben und Absichten
@@ -104,11 +101,13 @@ mit räumlichen Auswirkungen bekanntzugeben und zum Richtplanentwurf Stellung zu
 2
 Widerspricht der Richtplanentwurf den Plänen, Vorhaben und Absichten der
 Bezirke und Gemeinden, strebt der Regierungsrat die einvernehmliche Bereinigung solcher Konflikte an.
+1
 
 §75
 
 c) Information und Mitwirkung der Bevölkerung
 
+1
 Der Regierungsrat unterrichtet die Bevölkerung periodisch über Stand, Ablauf
 und Ziele der Richtplanung.
 2
@@ -117,7 +116,6 @@ während 60 Tagen, bei einzelnen Anpassungen während 30 Tagen öffentlich
 aufgelegt. Die Auflage wird im Amtsblatt publiziert.
 3
 Während der Auflagefrist kann sich jedermann dazu schriftlich beim Regierungsrat äussern.
-1
 
 §86
 
@@ -147,7 +145,6 @@ Verhältnissen oder neuen Aufgaben an.
 2. Kantonale Nutzungspläne
 a) Arten
 
-1
 Das vom Regierungsrat bezeichnete Departement ist befugt, Nutzungspläne
 mit den zugehörigen Vorschriften zu erlassen für:
 a) schutzwürdige Gebiete und Objekte von mindestens regionaler Bedeutung;
@@ -164,12 +161,12 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 Kantonale Nutzungspläne gehen Nutzungsplänen der Gemeinde vor.
 4
 Bei erheblicher Veränderung der Verhältnisse, spätestens nach fünfzehn Jahren, sind kantonale Nutzungspläne zu überprüfen und nötigenfalls anzupassen.
+1
 
 § 11 9
 
 b) Verfahren
 
-1
 Der Entwurf kantonaler Nutzungspläne ist den Gemeinderäten zur Stellungnahme zu unterbreiten.
 2
 Hernach wird er unter Bekanntgabe im Amtsblatt während 30 Tagen in den
@@ -177,22 +174,23 @@ betreffenden Gemeinden öffentlich aufgelegt.
 3
 Während der Auflagefrist können die betroffenen Gemeinden und wer durch
 den Nutzungsplan in seinen Interessen berührt ist, beim zuständigen Departement schriftlich Einsprache erheben. Gegen den Einspracheentscheid können
-sie die Rechtsmittel gemäss Verordnung über die Verwaltungsrechtspflege ergreifen.
+sie die Rechtsmittel gemäss Verwaltungsrechtspflegegesetz ergreifen.
 4
 Zur Einsprache und Beschwerde sind überdies juristische Personen befugt, die
 zum Zeitpunkt der Rechtsmitteleingabe ihren statutarischen Sitz nachweislich
 seit mindestens zehn Jahren im Kanton Schwyz haben. Zudem müssen sich
 diese statutengemäss zur Hauptsache dem Natur- und Heimatschutz oder verwandten, rein ideellen Zwecken widmen.
+1
 
 § 12 10
 
 3. Planungszonen
 
-1
 Das zuständige Departement kann bis zum Erlass oder während der Änderung
 von kantonalen Nutzungsplänen Planungszonen festlegen, in denen nichts unternommen werden darf, was die Nutzungsplanung erschweren könnte.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -225,7 +223,6 @@ Sinne von § 28.
 
 2. Kommunale Planungszonen
 
-1
 Der Gemeinderat kann bis zum Erlass oder während der Änderung von kommunalen Nutzungsplänen Planungszonen festlegen, in denen nichts unternommen
 werden darf, was die Nutzungsplanung erschweren könnte.
 2
@@ -237,20 +234,21 @@ Die Auflage ist den Grundeigentümern schriftlich mitzuteilen, wenn ihre Adresse
 4
 Während der Auflagefrist von 30 Tagen kann, wer durch die Planungszone in
 seinen Interessen berührt ist, beim Gemeinderat Einsprache erheben. Gegen den
-Einspracheentscheid sind die Rechtsmittel gemäss Verordnung über die Verwaltungsrechtspflege zulässig.
+Einspracheentscheid sind die Rechtsmittel gemäss Verwaltungsrechtspflegegesetz zulässig.
+1
 
 § 15 13
 
 3. Kommunale Nutzungspläne
 a) Planungspflicht, Gemeindeautonomie
 
-1
 Die Gemeinden sind verpflichtet, Zonenpläne und Erschliessungspläne samt
 den zugehörigen Vorschriften zu erlassen. Bei Änderungen der Zonenordnung ist
 der Erschliessungsplan zu überprüfen und nötigenfalls gleichzeitig anzupassen.
 2
 Bei erheblicher Veränderung der Verhältnisse, spätestens nach fünfzehn Jahren, sind die Zonen- und Erschliessungspläne zu überprüfen und nötigenfalls
 anzupassen.
+1
 
 4
 
@@ -282,6 +280,7 @@ Das Departement gewährt dem zuständigen Gemeinderat das rechtliche Gehör.
 4. Zonenplan
 a) Inhalt im Allgemeinen
 
+1
 Die Gemeinde scheidet im Zonenplan die erforderlichen Bau-, Landwirtschafts-, Schutz- und Gefahrenzonen aus und sichert den Raumbedarf der
 Fliessgewässer. Schutz- und Gefahrenzonen können andere Zonen überlagern.
 2
@@ -289,13 +288,11 @@ Es können weitere Zonenarten festgelegt werden.
 3
 Im Zonenplan können auch Gebiete mit dauernden Bodenverschiebungen
 (Art. 660a ZGB) bezeichnet werden.
-1
 
 § 18 15
 
 b) Bauzonen
 
-1
 Bauzonen umfassen Land, das sich für die Überbauung eignet und weitgehend
 überbaut ist oder voraussichtlich innert 15 Jahren benötigt und erschlossen
 wird.
@@ -312,8 +309,9 @@ g) lntensiverholungszonen für Bauten und Anlagen zu Erholungszwecken wie
 Camping- und Zeltplätze, Sport- und Reithallen.
 3
 Die einzelnen Zonen können weiter unterteilt werden. Es können auch gemischte Zonen vorgesehen werden.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
 
@@ -322,7 +320,6 @@ SRSZ 1.2.2012
 
 c) Landwirtschaftszonen
 
-1
 Landwirtschaftszonen umfassen Land, das sich für die landwirtschaftliche
 Bewirtschaftung oder den produzierenden Gartenbau eignet und zur Erfüllung
 der verschiedenen Aufgaben der Landwirtschaft benötigt wird oder das im Gesamtinteresse landwirtschaftlich bewirtschaftet werden soll. Soweit möglich werden grössere zusammenhängende Flächen ausgeschieden.
@@ -330,26 +327,26 @@ der verschiedenen Aufgaben der Landwirtschaft benötigt wird oder das im Gesamti
 Die Errichtung und Änderung von Bauten und Anlagen in der Landwirtschaftszone richten sich nach den Bestimmungen des Bundesrechts.
 3
 Immissionen aus der üblichen landwirtschaftlichen oder gartenbaulichen Nutzung sind in benachbarten Bauzonen hinzunehmen.
+1
 
 § 20 17
 
 d) Schutz- und Gefahrenzonen
 
-1
 Schutzzonen können ausgeschieden werden für historische Stätten, Natur- und
 Kulturdenkmäler, Ortsbilder, besonders schöne Landschaften, Fluss- und Seeufer sowie für Lebensräume für schutzwürdige Tiere und Pflanzen.
 2
 Für die Erschwernisse der naturschutzgerechten Pflege und Nutzung der kommunalen Natur- und Landschaftsschutzgebiete sind Bewirtschaftungsbeiträge
 und Abgeltungen auszurichten.
 3
-Gefahrenzonen werden nach den vom Kanton erstellten Gefahrenkarten für
-jene Gebiete ausgeschieden, die durch Naturgewalten gefährdet sind.
+Gefahrenzonen werden nach den vom Kanton erstellten Gefahrenkarten für jene
+Gebiete ausgeschieden, die durch Naturgewalten gefährdet sind.
+1
 
 § 21 18
 
 5. Baureglement
 
-1
 Das Baureglement enthält Bestimmungen, die den Zonenplan näher umschreiben.
 2
 Mindestens muss es Vorschriften enthalten über:
@@ -358,6 +355,7 @@ b) den Schutz des Orts- und Landschaftsbildes;
 c) das Mass der in den einzelnen Zonen zulässigen Immissionen;
 d) die Pflicht zur Anlage von Kinderspielplätzen und von Abstellplätzen für
 Motorfahrzeuge sowie über die Höhe von Ersatzabgaben.
+1
 
 § 22
 
@@ -382,12 +380,12 @@ verhindert eine unnötige Belastung dieser Zone mit Erschliessungswerken.
 
 b) Inhalt, Angaben
 
-1
 Der Erschliessungsplan legt die Groberschliessung der Bauzonen gesamthaft
-oder für Teile davon fest. Er bezeichnet dafür die Etappen, das Ausbauprogramm und die Kosten für die einzelnen Etappen.
+oder für Teile davon fest. Er bezeichnet dafür die Etappen, das Ausbauprogramm
+und die Kosten für die einzelnen Etappen.
 2
 Nach Bedarf enthält er namentlich:
-a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassen- netz;
+a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassennetz;
 b) die Linienführung von Groberschliessungsstrassen, Fuss-, Rad-, Ski- und
 Schlittelwegen sowie die Lage öffentlicher Plätze (Verkehrsanlagen); dafür
 können auch Baulinien festgelegt werden;
@@ -402,12 +400,12 @@ und die dafür notwendigen Ausgaben anzugeben.
 4
 Die Gemeindeversammlung bewilligt die notwendigen Ausgaben der weiteren
 Etappen.
+1
 
 § 24 20
 
 7. Gestaltungsplan
 
-1
 Der Gestaltungsplan enthält für eine zusammenhängende Baulandfläche von
 mindestens 3000 m2 Sonderbestimmungen, welche in der Regel auf einem Plan
 und in Vorschriften festgehalten werden. Für die Kernzone können die Gemeinden die Mindestfläche auf 1500 m2 herabsetzen.
@@ -423,8 +421,9 @@ auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen
 ausgewiesen werden.
 4
 Die Gemeinden können im Zonenplan oder Baureglement für bestimmte Gebiete oder für grössere Bauten und Anlagen die Gestaltungsplanpflicht einführen.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
@@ -453,7 +452,7 @@ b) Behandlung der Einsprachen; Rechtsmittelverfahren
 Der Gemeinderat entscheidet über die Einsprachen.
 Gegen den Einspracheentscheid können Personen, die durch ihn berührt sind
 und an seiner Aufhebung oder Änderung ein schutzwürdiges Interesse haben
-sowie die in § 11 Abs. 4 erwähnten Organisationen Beschwerde gemäss Verordnung über die Verwaltungsrechtspflege erheben.
+sowie die in § 11 Abs. 4 erwähnten Organisationen Beschwerde gemäss Verwaltungsrechtspflegegesetz erheben.
 3
 Haben die Entscheide im Einsprache- oder Beschwerdeverfahren eine wesentliche Änderung des Entwurfs zur Folge, so wiederholt der Gemeinderat das Auflage- und Einspracheverfahren.
 1
@@ -471,8 +470,8 @@ vorgängig anzuhören.
 2
 An der Gemeindeversammlung sind Abänderungsanträge zu Zonen- und Erschliessungsplänen sowie den zugehörigen Vorschriften unzulässig.
 3
-Gegen Beschlüsse der Gemeindeversammlung kann innert zehn Tagen seit
-dem Versammlungs- oder Abstimmungstag Beschwerde beim Verwaltungsgericht
+Gegen Beschlüsse der Gemeindeversammlung kann innert zehn Tagen seit dem
+Versammlungs- oder Abstimmungstag Beschwerde beim Verwaltungsgericht
 wegen Verletzung des Stimmrechts oder wegen Unregelmässigkeiten bei der
 Vorbereitung oder Durchführung der Abstimmung erhoben werden.
 1
@@ -491,13 +490,13 @@ der Genehmigung des Regierungsrates.
 400.100
 Der Regierungsrat überprüft Pläne und Vorschriften auf ihre Rechtmässigkeit
 und auf ihre Übereinstimmung mit kantonalen Plänen.
+
 2
 
 § 29 23
 
 e) Nachträgliche Änderungen
 
-1
 Das Verfahren für den Erlass von Zonen- und Erschliessungsplänen und die
 zugehörigen Vorschriften findet grundsätzlich auch auf nachträgliche Änderungen Anwendung.
 2
@@ -505,13 +504,13 @@ Der Gemeinderat ist befugt, an unzweckmässig verlaufenden Zonengrenzen
 oder Festlegungen im Erschliessungsplan geringfügige Korrekturen anzubringen
 und ungenaue Zonengrenzen oder Linienführungen im Erschliessungsplan verbindlich festzulegen. Die durch solche Änderungen Betroffenen sind vorgängig
 anzuhören. Sie können die Änderungen nach § 26 Abs. 2 anfechten.
+1
 
 § 30 24
 
 2. Gestaltungsplan
 a) Erlass
 
-1
 Gestaltungspläne werden auf Antrag sämtlicher Grundeigentümer des Einzugsgebietes vom Gemeinderat erlassen. Besteht Gestaltungsplanpflicht für mehrere
 Grundeigentümer und können sich diese nicht auf einen Gestaltungsplan einigen, so genügt der Antrag eines oder mehrerer Grundeigentümer, denen mindestens die Hälfte des Einzugsgebietes gehört.
 2
@@ -523,25 +522,25 @@ Wer durch den Plan oder die Sonderbauvorschriften berührt ist und an deren
 Aufhebung oder Änderung ein schutzwürdiges Interesse hat, kann während der
 Auflagefrist beim Gemeinderat Einsprache erheben.
 4
-Gegen Entscheide des Gemeinderates über den Plan und die Sonderbauvorschriften kann Beschwerde gemäss Verordnung über die Verwaltungsrechtspflege
-erhoben werden. Über das Baugesuch darf erst entschieden werden, wenn der
-Gestaltungsplan genehmigt ist.
+Gegen Entscheide des Gemeinderates über den Plan und die Sonderbauvorschriften kann Beschwerde gemäss Verwaltungsrechtspflegegesetz erhoben
+werden. Über das Baugesuch darf erst entschieden werden, wenn der Gestaltungsplan genehmigt ist.
 5
 Gestaltungspläne bedürfen zu ihrer Verbindlichkeit der Genehmigung des
 Regierungsrates nach § 28 Abs. 2. Mit der Genehmigung wird der Gestaltungsplan für alle Grundeigentümer des Einzugsgebietes verbindlich.
+1
 
 § 31
 
 b) Aufhebung
 
-1
 Der Gestaltungsplan kann nach Anhören der Grundeigentümer durch Verfügung
 des Gemeinderates aufgehoben werden, wenn innert fünfzehn Jahren seit Inkrafttreten nicht in wesentlichen Teilen mit der Verwirklichung begonnen wurde.
 2
 Die Gemeindeversammlung kann beim Erlass oder bei der Änderung des Zonenplanes die Aufhebung von Gestaltungsplänen beschliessen, sofern dadurch
 der Grundsatz von Treu und Glauben nicht verletzt wird.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 9
 
@@ -552,19 +551,18 @@ E. Abtretungspflicht und Eigentumsbeschränkungen
 
 1. Abtretungspflicht
 
-1
 Die Grundeigentümer sind verpflichtet, das in den Nutzungsplänen für öffentliche Bauten und Anlagen bestimmte Land dem zuständigen Gemeinwesen abzutreten und die erforderlichen dinglichen Rechte einzuräumen.
 2
 Das Enteignungsrecht kann vom Gemeinderat auch für solche Anlagen der
 Groberschliessung ausgeübt werden, die von öffentlich- oder privatrechtlichen
 Versorgungswerken oder von Grundeigentümern nach § 39 Abs. 3 erstellt werden. Die Enteignung erfolgt diesfalls zugunsten und auf Kosten des betreffenden
 Versorgungswerkes oder der Grundeigentümer.
+1
 
 § 33
 
 2. Eigentumsbeschränkung
 
-1
 Das in den Nutzungsplänen für öffentliche Bauten und Anlagen bestimmte und
 das innerhalb von Baulinien liegende Land darf nicht mehr anderweitig überbaut
 werden. An bestehenden Bauten und Anlagen dürfen nur die zum Unterhalt
@@ -573,6 +571,7 @@ erforderlichen Arbeiten vorgenommen werden.
 Die Behörden und ihre Beauftragten sind befugt, zur Projektierung von im
 öffentlichen Interesse liegenden Bauten und Anlagen fremde Grundstücke zu
 betreten und darauf vorbereitende Handlungen vorzunehmen. Der Grundeigentümer ist vorher zu benachrichtigen; das Grundeigentum ist möglichst zu schonen, Schaden zu ersetzen.
+1
 
 § 34 26
 
@@ -582,19 +581,20 @@ Der Eigentümer eines Grundstückes, das teilweise für öffentliche Bauten oder
 Anlagen abgetreten werden muss, kann die Übernahme des gesamten Grundstückes verlangen, wenn die bestimmungsgemässe Verwendung des verbleibenden
 Teils verunmöglicht oder unverhältnismässig erschwert ist.
 2
-Wird durch die Eigentumsbeschränkungen im Sinne von § 33 Abs. 1 die Überbauung des unbelasteten Teils verunmöglicht oder unverhältnismässig erschwert, so kann der Eigentümer vom Gemeinwesen die sofortige Übernahme
-des ganzen Grundstückes verlangen.
+Wird durch die Eigentumsbeschränkungen im Sinne von § 33 Abs. 1 die Überbauung des unbelasteten Teils verunmöglicht oder unverhältnismässig erschwert,
+so kann der Eigentümer vom Gemeinwesen die sofortige Übernahme des ganzen
+Grundstückes verlangen.
 1
 
 § 35 27
 
 4. Entschädigung, Zusprechung des Eigentums
 
-1
 Das interessierte Gemeinwesen hat für Abtretungen und für Eigentumsbeschränkungen, die in ihrer Wirkung einer Enteignung gleichkommen, volle Entschädigung zu leisten.
 2
 Beträgt die Entschädigungsforderung für die Einräumung beschränkter dinglicher Rechte oder für Eigentumsbeschränkungen mehr als zwei Drittel des Verkehrswertes und kann der Rest für sich alleine nicht mehr genutzt werden, kann
 das Gemeinwesen die Zusprechung des Landes zu Eigentum verlangen.
+1
 
 10
 
@@ -625,9 +625,8 @@ nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
 2
 Bei der Erschliessung ist auf eine haushälterische Nutzung des Bodens Rücksicht zu nehmen.
 3
-Genügende Zugänglichkeit setzt eine rechtlich gesicherte und technisch hinreichende Zufahrt, ausnahmsweise einen blossen Zugang voraus. Technisch
-hinreichend ist eine Zufahrt, wenn sie verkehrssicher und so beschaffen ist, dass
-sie der zu erwartenden Beanspruchung durch Benützer und öffentliche Dienste
+Genügende Zugänglichkeit setzt eine rechtlich gesicherte und technisch hinreichende Zufahrt, ausnahmsweise einen blossen Zugang voraus. Technisch hinreichend ist eine Zufahrt, wenn sie verkehrssicher und so beschaffen ist, dass sie
+der zu erwartenden Beanspruchung durch Benützer und öffentliche Dienste
 gewachsen ist.
 4
 Die Groberschliessung besteht in der Ausstattung des Baugebietes mit den
@@ -641,27 +640,30 @@ B. Erschliessungspflicht
 1. Groberschliessung
 a) Grundsätze
 
-1
 Die Gemeinden sind für die Groberschliessung der Bauzonen verantwortlich.
 Sie bezeichnen die Anlagen der Groberschliessung in den Erschliessungsplänen.
 2
-Die Gemeinden können in den Nutzungsplänen oder den zugehörigen Vorschriften bestimmen, dass die Grundeigentümer die Groberschliessung von
-abgelegenen Zonen und von Ferienhauszonen nach den durch die Gemeinde
-genehmigten Plänen selbst und auf eigene Kosten durchzuführen haben.
+Die Gemeinden können in den Nutzungsplänen oder den zugehörigen Vorschriften bestimmen, dass die Grundeigentümer die Groberschliessung von abgelegenen Zonen und von Ferienhauszonen nach den durch die Gemeinde genehmigten
+Plänen selbst und auf eigene Kosten durchzuführen haben.
 3
 Soweit die Versorgung mit Wasser oder Energie nicht durch die Gemeinde oder
 ihre Anstalten erfolgt, obliegt die Pflicht zur Groberschliessung dem betreffenden Versorgungswerk (z. B. öffentlich- oder privatrechtliche Wassergenossenschaft, Elektrizitätswerk).
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 11
 
 400.100
-4
 In den Fällen von Absatz 3 ist das Rechtsverhältnis zwischen Gemeinde und
 Versorgungswerk durch Konzession zu regeln. Die Konzession muss mindestens
-Bestimmungen enthalten über die Rechte zur Inanspruchnahme von Grundeigentum der Gemeinde für die Durchführung von Leitungen und die Erstellung
-von Anlagen, über das Tätigkeitsgebiet, die Leistungspflichten und die Grundsätze der Abgabenordnung des Konzessionärs sowie über die Dauer der Konzession oder das Kündigungsrecht.
+Bestimmungen enthalten über die Rechte zur Inanspruchnahme von Grundeigentum der Gemeinde für die Durchführung von Leitungen und die Erstellung von
+Anlagen, über das Tätigkeitsgebiet, die Leistungspflichten und die Grundsätze
+der Abgabenordnung des Konzessionärs sowie über die Dauer der Konzession
+oder das Kündigungsrecht.
+
+4
+
 § 39 28
 
 b) Durchführung der Groberschliessung
@@ -688,7 +690,6 @@ richtet sich nach diesem Gesetz.
 2. Feinerschliessung
 a) Grundsatz
 
-1
 Die Feinerschliessung der Baugrundstücke obliegt den Grundeigentümern,
 soweit sie nicht nach den einschlägigen Gemeindevorschriften oder durch Ersatzvornahme von der Gemeinde besorgt wird.
 2
@@ -696,21 +697,22 @@ Das Bewilligungsverfahren richtet sich nach diesem Gesetz. Private Erschliessung
 3
 Die Grundeigentümer können Erstellung und Unterhalt von Erschliessungsanlagen, die mehreren Grundstücken dienen, vertraglich regeln oder zu diesem
 Zweck eine öffentlichrechtliche Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch gründen.
+1
 
 § 41 30
 
 b) Mitbenützung durch Dritte
 
-1
 Der Gemeinderat verpflichtet die Eigentümer und direkten Anstösser bestehender privater Erschliessungsanlagen, die Mitbenützung und den Ausbau durch
 Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar und für eine
 landsparende oder zweckmässige technische Lösung notwendig ist.
 
+1
+
 12
 
 400.100
-Können sich die Beteiligten nicht einigen, enteignet der Gemeinderat die
-erforderlichen Rechte zugunsten des interessierten Dritten und veranlasst nach
+Können sich die Beteiligten nicht einigen, enteignet der Gemeinderat die erforderlichen Rechte zugunsten des interessierten Dritten und veranlasst nach
 Bezahlung der Entschädigung die Eintragung im Grundbuch.
 3
 Die Entschädigung wird, sofern sich die Beteiligten darauf nicht einigen können, auf Begehren des Enteigneten, des Dritten oder der Gemeinde von der nach
@@ -764,16 +766,18 @@ Sondervorteil erwächst, angemessene Beiträge.
 
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 13
 
 400.100
-2
 Die Gemeinde beteiligt sich in dem Mass an den Kosten, als die Anlagen dem
 Gemeingebrauch dienen. Sie legt im Erschliessungsplan ihren Kostenanteil für
 die einzelnen Verkehrsanlagen fest oder bestimmt in einem Reglement, wie sich
 ihr Kostenanteil bemisst.
+
+2
+
 § 45 33
 
 b) Beitragsplan
@@ -790,9 +794,7 @@ den örtlichen Publikationsorganen öffentlich aufzulegen. Den beitragspflichtig
 Eigentümern ist die Auflage und ihr Treffnis überdies schriftlich mitzuteilen,
 wenn ihre Adressen bekannt sind.
 4
-Während der Auflagefrist kann gegen den Beitragsplan nach der Verordnung
-über die Verwaltungsrechtspflege Einsprache an den Gemeinderat erhoben
-werden.
+Während der Auflagefrist kann gegen den Beitragsplan nach dem Verwaltungsrechtspflegegesetz Einsprache an den Gemeinderat erhoben werden.
 5
 Der rechtskräftige Beitragsplan hat die Wirkung eines vollstreckbaren gerichtlichen Urteils.
 1
@@ -883,18 +885,19 @@ A. Allgemeine Bestimmungen
 Die kantonalen Bauvorschriften gelten als Mindestvorschriften in allen Gemeinden. Abweichende kantonale Bestimmungen bleiben vorbehalten.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 15
 
 400.100
-2
 Die Gemeinden können grössere Masse als in den kantonalen Mindestvorschriften vorschreiben. Sie können zudem im Zonenplan oder in den zugehörigen
 Vorschriften geringere Masse festlegen:
 a) generell für Grenz- und Gebäudeabstände in Kernzonen sowie reinen Gewerbe- und Industriezonen;
 b) in begründeten Fällen für einzelne Strassen-, Gewässer- und Waldabstände.
 3
 Der Regierungsrat definiert die Baubegriffe, Messweisen und Verfahrensabläufe. Er kann harmonisierte Baubegriffe übernehmen und ist ermächtigt, entsprechenden interkantonalen Vereinbarungen beizutreten.
+2
+
 § 53
 
 2. Baureife
@@ -907,16 +910,17 @@ Bauten und Anlagen dürfen nur auf gemäss § 37 Abs. 1 erschlossenen Grundstüc
 Bauten und Anlagen sind so zu erstellen und zu unterhalten, dass sie weder
 Personen noch Sachen gefährden.
 2
-Bauten und Anlagen müssen den Regeln der Baukunde und den Anforderungen des Gesundheitsschutzes entsprechen.
+Bauten und Anlagen müssen den Regeln der Baukunde und den Anforderungen
+des Gesundheitsschutzes entsprechen.
 1
 
 § 55
 
 4. Emissionen und Immissionen
 
-Bauten und Anlagen sind so auszuführen, anzupassen und zu unterhalten,
-dass sie sowenig Lärm, Rauch, Dünste, Gerüche, Erschütterungen und andere
-Emissionen erzeugen, wie dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+Bauten und Anlagen sind so auszuführen, anzupassen und zu unterhalten, dass
+sie sowenig Lärm, Rauch, Dünste, Gerüche, Erschütterungen und andere Emissionen erzeugen, wie dies technisch und betrieblich möglich und wirtschaftlich
+tragbar ist.
 2
 Die Baubewilligung ist zu verweigern, wenn der bestimmungsgemässe Gebrauch einer Baute oder Anlage für die Nachbarschaft nach Lage und Ortsgebrauch übermässige Einwirkungen zur Folge hätte.
 1
@@ -925,17 +929,16 @@ Die Baubewilligung ist zu verweigern, wenn der bestimmungsgemässe Gebrauch eine
 
 5. Schutz des Landschafts- und Ortsbildes
 
-1
-Bauten und Anlagen müssen sich so in die Umgebung eingliedern, dass sie
-das Landschafts-, Orts-, Quartier- und Strassenbild nicht stören.
+Bauten und Anlagen müssen sich so in die Umgebung eingliedern, dass sie das
+Landschafts-, Orts-, Quartier- und Strassenbild nicht stören.
 2
 Die besonderen Vorschriften über den Natur- und Heimatschutz bleiben vorbehalten.
+1
 
 § 57 38
 
 6. Behindertengerechtes Bauen
 
-1
 Bauten und Anlagen haben für Menschen mit Behinderungen die Anforderungen des Bundesrechts zu erfüllen.
 2
 Bei der Errichtung und bei wesentlichen Erweiterungen von öffentlich zugänglichen Bauten sind die dem Publikum zugänglichen Bereiche so zu gestalten,
@@ -943,6 +946,7 @@ dass sie für Menschen mit Behinderungen zugänglich und benutzbar sind.
 3
 Mehrfamilienhäuser mit sechs und mehr Wohneinheiten und Gebäude mit
 mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie den speziellen Bedürfnissen von Menschen mit Behinderungen angepasst werden können. Entstehen
+1
 
 16
 
@@ -953,16 +957,15 @@ kann auf Vorkehren für Menschen mit Behinderungen ganz oder teilweise verzichte
 
 7. Abstellflächen für Motorfahrzeuge
 
-1
 Bei neuen Bauten und Anlagen sind in angemessener Nähe genügend Abstellflächen für Motorfahrzeuge auf privatem Grund zu schaffen und dauernd zu
-diesem Zweck zu erhalten. Bei Umbauten, Erweiterungen oder Zweckänderungen bestehender Bauten und Anlagen besteht die Pflicht zur Schaffung von
-Abstellflächen im Umfang des durch die baulichen Vorkehren geschaffenen
-Mehrbedarfs.
+diesem Zweck zu erhalten. Bei Umbauten, Erweiterungen oder Zweckänderungen
+bestehender Bauten und Anlagen besteht die Pflicht zur Schaffung von Abstellflächen im Umfang des durch die baulichen Vorkehren geschaffenen Mehrbedarfs.
 2
 Ist die Erstellung der erforderlichen Anzahl Abstellflächen auf privatem Grund
 nicht möglich oder nicht zumutbar, so hat der Bauherr eine Ersatzabgabe an die
 Gemeinde zu leisten, die zweckgebunden für den Bau und Betrieb öffentlicher
 Parkierungsanlagen zu verwenden ist.
+1
 
 B. Abstände
 § 59
@@ -970,13 +973,13 @@ B. Abstände
 1. Grenzabstand
 a) Begriff und Messweise
 
-1
 Der Grenzabstand ist die kürzeste Verbindung zwischen Grenze und Fassade.
 Er wird senkrecht auf die Fassade und über die Ecken mit dem kleineren Radius
 gemessen.
 2
 Über die Fassade vorspringende Gebäudeteile, wie Dachvorsprünge, Balkone,
 Erker usw. werden nur insoweit mitberechnet, als ihre Ausladung 1.50 m übersteigt.
+1
 
 § 60 39
 
@@ -1000,21 +1003,23 @@ Bei Dachneigungen über 45 Grad wird das Mehrmass, das sich bei einem 45
 Grad geneigten Dach ergäbe, zur Gebäudehöhe gerechnet.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 17
 
 400.100
-5
 Bei in der Höhe gestaffelten Bauten wird die Gebäudehöhe jedes Baukörpers
 gesondert bestimmt.
+
+5
+
 § 61
 
 c) Nebenbauten, unterirdische Bauten
 
-Nebenbauten sind eingeschossige, unbewohnte Bauten, wie Garagen, Kleinbauten usw., die nicht mehr als 3.50 m Gebäudehöhe, 4.50 m Firsthöhe und
-60 m2 Grundfläche aufweisen. Sie haben einen Grenzabstand von mindestens
-2.50 m einzuhalten.
+Nebenbauten sind eingeschossige, unbewohnte Bauten, wie Garagen, Kleinbauten usw., die nicht mehr als 3.50 m Gebäudehöhe, 4.50 m Firsthöhe und 60
+m2 Grundfläche aufweisen. Sie haben einen Grenzabstand von mindestens 2.50
+m einzuhalten.
 2
 Unterirdische Bauten, die das gewachsene Terrain nicht oder um nicht mehr
 als 1 m überragen, dürfen bis 1 m an die Grenze heranreichen.
@@ -1036,7 +1041,6 @@ Bewilligungsbehörde gelöscht werden.
 2. Gebäudeabstand
 a) Im Allgemeinen
 
-1
 Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Fassaden; er
 entspricht der Summe der Grenzabstände gemäss § 59 ff.
 2
@@ -1049,6 +1053,7 @@ Steht bei Inkrafttreten dieses Gesetzes auf dem Nachbargrundstück bereits
 eine Hochbaute in geringerem Abstand zur Grenze, als dieses Gesetz oder das
 Gemeinde-Baureglement vorschreiben, genügt anstelle des Gebäudeabstandes
 die Einhaltung des Grenzabstandes.
+1
 
 § 64
 
@@ -1063,18 +1068,16 @@ Wo bereits Strassen und Plätze mit zusammenhängenden Häuserreihen bestehen, m
 
 3. Strassenabstand
 
+1
 Der Abstand gegenüber öffentlichen Strassen richtet sich nach den Vorschriften der Strassengesetzgebung.
 2
 Bei Privatstrassen, die nicht dem Gemeingebrauch gewidmet sind, ist zwischen
 Fassade und Fahrbahnrand ein Abstand von mindestens 3 m einzuhalten.
-1
 
 18
 
 400.100
-§ 66
-
-40
+§ 66 40
 
 4. Gewässerabstand
 
@@ -1083,7 +1086,7 @@ ab Grenze der Wasserzone einzuhalten.
 2
 Die Gemeinden haben in den Nutzungsplänen durch Baulinien oder durch
 Bestimmungen im Baureglement Abstände von Bauten und Anlagen gegenüber
-fliessenden Gewässern festzulegen. Der Abstand wird von der oberen Böschungskante aus gemessen und beträgt gegenüber den im kantonalen Wasserrechtsgesetz41 namentlich aufgezählten Fliessgewässern mindestens 8 m, in den
+fliessenden Gewässern festzulegen. Der Abstand wird von der oberen Böschungskante aus gemessen und beträgt gegenüber den im kantonalen Wasserrechtsgesetz 41 namentlich aufgezählten Fliessgewässern mindestens 8 m, in den
 anderen Fällen mindestens 5 m.
 3
 Sie bezeichnen im Baureglement in Grenzfällen jene Gewässer, die als Seen
@@ -1105,7 +1108,6 @@ im Abstandsbereich zulässig.
 
 6. Andere Abstandsvorschriften
 
-1
 Abstandsvorschriften anderer Erlasse des Bundes und des Kantons sowie abweichende Abstandsvorschriften der Gemeinden im Sinne von § 52 bleiben
 vorbehalten.
 2
@@ -1113,6 +1115,7 @@ Soweit Baulinien bestehen, gehen diese den Abstandsvorschriften vor.
 3
 Unter mehreren anwendbaren Abstandsvorschriften geht jene vor, die den
 grössten Abstand vorsieht. Gegenüber öffentlichen Strassen ist allein der Strassenabstand anwendbar.
+1
 
 C. Besondere Bauten und Anlagen
 § 69 44
@@ -1131,19 +1134,22 @@ Die Bewilligungsbehörde legt in der Baubewilligung namentlich die Erschliessung
 
 2. Wohnwagen, Mobilheime
 
-1
 Wohnwagen, Mobilheime und dergleichen dürfen zur Benützung für mehr als
 48 Stunden nur auf bewilligten Campingplätzen aufgestellt werden.
 
-SRSZ 1.2.2012
+1
+
+SRSZ 1.1.2015
 
 19
 
 400.100
-2
 Die Bewilligungsbehörde kann Fahrenden das Aufstellen von Wohnwagen und
 deren Benützung ausserhalb von Campingplätzen an geeigneten Standorten
 gestatten.
+
+2
+
 § 71 46
 
 3. Anlagen zur Materialgewinnung und -ablagerung
@@ -1161,7 +1167,6 @@ Mensch, Umwelt und Allgemeinheit. Er hat Gewähr für eine rasche, angemessene W
 4. Bestehende Bauten und Anlagen;
 Änderung, Wiederaufbau
 
-1
 Bestehende, rechtmässig erstellte Bauten und Anlagen, die den neuen Vorschriften widersprechen, sind in ihrem Bestande garantiert.
 2
 Bestehende gewerbliche und industrielle Betriebe und Anlagen, die in einer
@@ -1175,6 +1180,7 @@ Bestehende, gegen Wärmeverlust unzureichend geschützte Bauten dürfen mit
 einer nachträglichen Aussenisolation die Grenz- und Gebäudeabstände um jenes
 Mass unterschreiten, das für eine ausreichende Wärmedämmung notwendig ist.
 Ebenso wird die dafür erforderliche Grundfläche bei der Berechnung des Nutzungsmasses nicht berücksichtigt.
+1
 
 D. Ausnahmen
 § 73
@@ -1203,7 +1209,6 @@ sein und darf keine wesentlichen Interessen von Nachbarn verletzen.
 
 2. Ausserhalb der Bauzonen
 
-1
 Die Erteilung von Ausnahmebewilligungen für die Errichtung oder Zweckänderung von zonenwidrigen Bauten und Anlagen ausserhalb der Bauzonen richtet
 sich nach den Bestimmungen des Bundesrechts.
 2
@@ -1215,6 +1220,7 @@ c) Bauten in Streusiedlungsgebieten,
 d) landschaftsprägenden Bauten.
 3
 Ausnahmen von anderen kantonalen und kommunalen Bauvorschriften beurteilt die Bewilligungsbehörde nach den Grundsätzen von § 73.
+1
 
 V. Baubewilligungsverfahren
 § 75 49
@@ -1245,7 +1251,7 @@ seit Eingang ohne Widerspruch, so gilt es als bewilligt. Die Bewilligungsbehörd
 kann die Zuständigkeit zum Widerspruch an die Bauverwaltung delegieren.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 21
 
@@ -1299,13 +1305,10 @@ gestatten, wenn es der Stand des Verfahrens erlaubt.
 22
 
 400.100
-§ 79
-
-53
+§ 79 53
 
 c) Vereinfachtes Verfahren
 
-1
 Die Bewilligungsbehörde bewilligt kleinere Bauvorhaben oder Änderungen
 bewilligter Bauvorhaben ohne Auflage und Publikation, wenn das schriftliche
 Einverständnis der direkten Anstösser und der zuständigen Bewilligungsinstanzen des Kantons und des Bezirks vorliegt. Sie dispensiert in solchen und anderen begründeten Fällen auch von der Erstellung eines Baugespannes.
@@ -1314,6 +1317,7 @@ Sie zeigt die Bewilligung den direkten Anstössern und den zuständigen Bewillig
 3
 Fehlt das schriftliche Einverständnis eines direkten Anstössers, so wird diesem
 mit der schriftlichen Anzeige eine Frist von 20 Tagen angesetzt mit dem Hinweis, dass innert dieser Frist Einsprache erhoben werden kann.
+1
 
 § 80 54
 
@@ -1322,9 +1326,9 @@ d) Einsprache
 Während der Auflagefrist kann gegen das Bauvorhaben Einsprache erhoben
 werden.
 2
-Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die
-Verwaltungsrechtspflege bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach Massgabe der Justizverordnung beim zuständigen Einzelrichter für
-den Ort der gelegenen Sache einzureichen.
+Öffentlich-rechtliche Einsprachen sind nach Massgabe des Verwaltungsrechtspflegegesetzes bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach
+Massgabe des Justizgesetzes beim zuständigen Einzelrichter für den Ort der
+gelegenen Sache einzureichen.
 3
 Spätere Einsprachen sind zulässig, wenn die baulichen Vorkehren aus dem
 Baugespann und den aufgelegten Plänen nicht deutlich ersichtlich waren oder
@@ -1339,7 +1343,6 @@ der Regel unabhängig voneinander und ohne Verzug zu Ende zu führen.
 
 e) Entscheide
 
-1
 Die Bewilligungsbehörde und die kantonalen Amtsstellen sorgen für eine beförderliche und koordinierte Behandlung der Baugesuche. In der Regel hat die
 Bewilligungsbehörde das Baugesuch innert zwei Monaten nach Einreichung der
 genügenden Unterlagen zu entscheiden.
@@ -1349,23 +1352,26 @@ Beschluss zu fassen. Die kommunale Baubewilligung und der Einspracheentscheid si
 3
 In der Baubewilligung können technische Bewilligungen vorbehalten und nach
 Rechtskraft der Baubewilligung erteilt werden.
+1
 
 § 82 56
 
 f) Beschwerde; Missbräuchliche Einsprachen und Rechtsmittel
 
-1
-Gegen die kommunale und kantonale Baubewilligung sowie den Einspracheentscheid kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erhoben werden.
+Gegen die kommunale und kantonale Baubewilligung sowie den Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde an den Regierungsrat erhoben werden.
 
-SRSZ 1.2.2012
+1
+
+SRSZ 1.1.2015
 
 23
 
 400.100
-2
 Wer offensichtlich unbegründete, böswillige oder trölerische Einsprachen oder
 Rechtsmittel gegen ein Bauvorhaben erhebt, hat dem Bauherrn nach den Vorschriften des Bundeszivilrechtes (Art. 41 ff. OR) Schadenersatz zu leisten. Über
 Schadenersatzbegehren entscheidet der Zivilrichter.
+2
+
 § 83 57
 
 4. Kantonale Baubewilligung
@@ -1387,8 +1393,8 @@ Anforderungen an ein Projekt und das zu beachtende Verfahren.
 2
 Zur Abklärung wichtiger Baufragen kann der Bewilligungsbehörde das Gesuch
 um einen Vorentscheid unterbreitet werden. Der Vorentscheid ist hinsichtlich der
-behandelten Fragen in gleicher Weise verbindlich, gültig und anfechtbar wie
-eine Baubewilligung.
+behandelten Fragen in gleicher Weise verbindlich, gültig und anfechtbar wie eine
+Baubewilligung.
 3
 Für Dritte erlangt der Vorentscheid nur Verbindlichkeit, wenn das ordentliche
 Baubewilligungsverfahren nach §§ 78 ff. durchgeführt worden ist, was der Gesuchsteller ausdrücklich verlangen muss.
@@ -1399,7 +1405,6 @@ Baubewilligungsverfahren nach §§ 78 ff. durchgeführt worden ist, was der Gesu
 6. Bauausführung
 a) Baubeginn und -unterbruch
 
-1
 Mit den Bauarbeiten darf erst begonnen werden, wenn die Baubewilligung und
 die Entscheide über öffentlich- und zivilrechtliche Einsprachen rechtskräftig
 sind.
@@ -1407,6 +1412,7 @@ sind.
 Die Bewilligungsbehörde ordnet die Fortsetzung der Bauarbeiten an, wenn
 diese während längerer Zeit stillstehen. Sie droht gleichzeitig die erforderlichen
 Sanktionen bei Säumnis an.
+1
 
 § 86 60
 
@@ -1423,8 +1429,7 @@ Die zweijährige Frist für den Baubeginn steht während der Dauer eines Zivilpr
 
 c) Einstellung von Bauarbeiten; Wiederinstandstellung
 
-Die Bewilligungsbehörde verfügt die Einstellung von Bauarbeiten, die der
-erteilten Bewilligung widersprechen oder ohne Bewilligung in Angriff genommen
+Die Bewilligungsbehörde verfügt die Einstellung von Bauarbeiten, die der erteilten Bewilligung widersprechen oder ohne Bewilligung in Angriff genommen
 worden sind. Einer dagegen erhobenen Beschwerde kommt keine aufschiebende
 Wirkung zu.
 1
@@ -1435,27 +1440,28 @@ Wirkung zu.
 Die Bewilligungsbehörde verfügt auf Kosten des Bauherrn die Abänderung oder
 Entfernung von widerrechtlichen Bauten und Anlagen, sofern die Abweichung
 gegenüber den Bauvorschriften nicht bedeutungslos ist.
+
 2
 
 § 88
 
 7. Baukontrolle
 
-1
-Die Gemeinde führt mindestens vor Baubeginn eine Kontrolle des Schnurgerüstes sowie der Höhenfixpunkte und nach Bauvollendung eine Abnahme der
-Baute oder Anlage durch.
+Die Gemeinde führt mindestens vor Baubeginn eine Kontrolle des Schnurgerüstes sowie der Höhenfixpunkte und nach Bauvollendung eine Abnahme der Baute
+oder Anlage durch.
 2
 Bei der Abnahme ist auch zu prüfen, ob Bewilligungen kantonaler Instanzen
 eingehalten worden sind. Abweichungen sind der zuständigen kantonalen Instanz zu melden.
 3
 Das Ergebnis der Abnahme ist in einem Protokoll festzuhalten.
+1
 
 § 89
 
 8. Gebühren
 
 Die Bewilligungsbehörde erhebt für die Behandlung von Bau- und Vorentscheidgesuchen Gebühren nach der Gebührenordnung für die Verwaltung und
-die Rechtspflege im Kanton Schwyz.62
+die Rechtspflege im Kanton Schwyz. 62
 2
 Die Gemeinden können abweichende Gebührenordnungen erlassen.
 1
@@ -1463,23 +1469,20 @@ Die Gemeinden können abweichende Gebührenordnungen erlassen.
 VI. Schluss-, Straf- und Übergangsbestimmungen
 § 90 63
 
-1. Verordnungen und Anpassungen dieses Gesetzes
+1. Weitere Vorschriften
 
-Der Kantonsrat ist ermächtigt, unter Vorbehalt des fakultativen Referendums
-Vorschriften zu erlassen über:
+Der Kantonsrat kann Vorschriften erlassen über:
 a) die Berechnung der Grundeigentümerbeiträge an Verkehrsanlagen;
 b) die Landumlegung und die Grenzbereinigung;
 c) Massnahmen zur Förderung der Energieeffizienz;
 d) Massnahmen für verkehrsintensive Einrichtungen;
 e) die Förderung, Koordination und Finanzierung der vom Bund mitfinanzierten
 Verkehrsinfrastrukturen in Agglomerationen.
-2
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
-Referendums den jeweiligen Änderungen des Bundesrechts und allfälligen interkantonalen Vereinbarungen anzupassen.
 § 91 64
 
 2. Vollzug
 
+1
 Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 Vollzugsvorschriften und übt die Aufsicht über die Gemeinden beim Vollzug
 dieses Gesetzes aus.
@@ -1487,18 +1490,18 @@ dieses Gesetzes aus.
 Er kann für den Vollzug Normen und Richtlinien als verbindlich erklären und
 insbesondere für die Anforderungen an die Baugesuchsunterlagen sowie das
 kommunale und kantonale Bewilligungsverfahren einheitliche Vorschriften erlassen.
-1
-
-SRSZ 1.2.2012
-
-25
-
-400.100
 3
 Sind die technischen und organisatorischen Voraussetzungen erfüllt, so kann
 der Regierungsrat ganz oder teilweise das elektronische Bewilligungsverfahren
 einführen. Die Kosten für die Einführung und den Betrieb des elektronischen
-Bewilligungsverfahrens tragen Kanton und Gemeinden nach verhältnismässigen Anteilen.
+
+SRSZ 1.1.2015
+
+25
+
+400.100
+Bewilligungsverfahrens tragen Kanton und Gemeinden nach verhältnismässigen
+Anteilen.
 4
 Der Regierungsrat erlässt die erforderlichen Vorschriften und bestimmt die
 zulässigen Datenformate. Er kann seine Befugnis an ein Departement delegieren.
@@ -1506,32 +1509,32 @@ zulässigen Datenformate. Er kann seine Befugnis an ein Departement delegieren.
 
 3. Strafbestimmungen
 
-1
-Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr.
-50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag
-der Busse nicht gebunden.
+Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften des Justizgesetzes und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50
+000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der
+Busse nicht gebunden.
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch
-Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer
-und Bauleiter. Versuch, Anstiftung und Gehilfenschaft sind strafbar.
+Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und
+Bauleiter. Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 3
 Die Strafverfolgung verjährt in sieben Jahren.
 4
 Widerrechtliche Gewinne und Vermögenswerte, die aus der Nutzung von Bauten und Anlagen stammen, die ohne oder in Abweichung einer Baubewilligung
 errichtet, geändert oder genutzt werden, werden nach den Bestimmungen des
 Schweizerischen Strafgesetzbuches eingezogen.
+1
 
 § 93 66
 
 4. Aufhebung und Änderung von Erlassen
 
-1
 Mit dem Inkrafttreten der Änderung vom 8. Mai 1996 wird die Verordnung
-über die Hochhäuser vom 29. Juni 197167 aufgehoben.
+über die Hochhäuser vom 29. Juni 1971 67 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
+1
 
-a) Gerichtsordnung vom 10. Mai 1974:68
+a) Gerichtsordnung vom 10. Mai 1974: 68
 
 § 94 Abs. 3
 3
@@ -1539,7 +1542,7 @@ Vorbehalten bleiben Verhandlungen in dringenden Fällen und vorsorgliche
 Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Planungs-, Bau-, Beitrags- und Enteignungssachen, das öffentliche
 Beschaffungswesen, das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
 b) Kantonale Verordnung zum Bundesgesetz über den Umweltschutz vom 24.
-Mai 2000:69
+Mai 2000: 69
 
 § 30 Abs. 1
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach
@@ -1550,7 +1553,7 @@ richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 400.100
 c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom
-19. April 200:70
+19. April 200: 70
 
 § 28 Abs. 3
 3
@@ -1560,68 +1563,70 @@ Bächen und Flüssen die Bestimmungen des Planungs- und Baugesetzes.
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach
 der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren
 richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
-d) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989:71
+d) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989: 71
 
 § 41 Abs. 1
 1
 Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewilligung einzuholen. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
-e) Kantonale Fischereiverordnung vom 9. September 1976:72
+e) Kantonale Fischereiverordnung vom 9. September 1976: 72
 
 § 5 Abs. 2 Bst. g
 [Sie ist insbesondere zuständig für:]
 g) die Stellungnahme zu technischen Eingriffen in Gewässern (Art. 8 ff. des
-Bundesgesetzes). Im Übrigen richtet sich das Baubewilligungsverfahren
-nach den Bestimmungen der Planungs- und Baugesetzgebung.
+Bundesgesetzes). Im Übrigen richtet sich das Baubewilligungsverfahren nach
+den Bestimmungen der Planungs- und Baugesetzgebung.
 f) Verordnung über den öffentlichen Strandboden und Materialentnahmen aus
-öffentlichen Gewässern vom 14. März 1975:73
+öffentlichen Gewässern vom 14. März 1975: 73
 
 § 3 Abs. 2
 2
 Das Bewilligungsverfahren für Materialentnahmen richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
-g) Strassenverordnung vom 15. September 1999:74
+g) Strassenverordnung vom 15. September 1999: 74
 
 § 46 Abs. 2
 2
 Ist der Kanton Strassenträger, findet das Verfahren nach den Bestimmungen
 der Planungs- und Baugesetzgebung Anwendung.
 h) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober
-1998:75
+1998: 75
 
 §4
 1
 Ist in einem Nutzungsplan- oder Baubewilligungsverfahren ein Waldfeststellungs- oder Rodungsgesuch erforderlich, so erfolgt die öffentliche Auflage
 gleichzeitig mit dem Nutzungsplanentwurf oder dem Baugesuch.
-
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 27
 
 400.100
-2
+
 Die Gesuchsunterlagen sind bei der betroffenen Gemeinde aufzulegen. Während der Auflagefrist kann bei der zuständigen Stelle Einsprache erhoben werden.
 3
 Im Übrigen findet das Verfahren nach den Bestimmungen der Planungs- und
 Baugesetzgebung Anwendung.
+2
 
 § 7a (neu)
 Gefahrenkarten
-1
 Gefahrenkarten zeigen, welche Gebiete durch Naturgefahren oder schädliche
 Einwirkungen erheblich bedroht sind.
 2
-Öffentlichkeit und Grundeigentümer sind in die Erarbeitung der Gefahrenkarten einzubeziehen. Die Entwürfe werden während 30 Tagen öffentlich aufgelegt.
+Öffentlichkeit und Grundeigentümer sind in die Erarbeitung der Gefahrenkarten
+einzubeziehen. Die Entwürfe werden während 30 Tagen öffentlich aufgelegt.
 Während der Auflagefrist können alle Interessierten dem zuständigen Amt eine
 schriftliche Stellungnahme unterbreiten.
 3
 Die Kosten für die Erarbeitung der Gefahrenkarten trägt der Kanton.
-i) Wasserrechtsgesetz vom 11. September 1973:76
+1
+
+i) Wasserrechtsgesetz vom 11. September 1973: 76
 
 § 41 Abs. 2
 2
 Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an. Im Übrigen
 richtet sich bei baulichen Veränderungen oder technischen Eingriffen an Bächen
 und Flüssen das Verfahren nach den Bestimmungen des Planungs- und Baugesetzes.
-k) Verordnung über das Energiesparen bei Bauten und Anlagen vom 15. Dezember 1993:77
+k) Verordnung über das Energiesparen bei Bauten und Anlagen vom 15. Dezember 1993: 77
 
 § 4 Abs. 2 (neu)
 2
@@ -1629,7 +1634,7 @@ Werden zur Förderung der Energieeffizienz bauliche Massnahmen getroffen,
 die sich auf die Berechnung des Nutzungsmasses auswirken, so werden die
 dafür erforderlichen Grundflächen gegenüber einer konventionellen Bauweise
 nicht angerechnet.
-l) Verordnung über die Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982:78
+l) Verordnung über die Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch vom 6. Juli 1982: 78
 
 § 4 Bst. c
 Auf Anordnung der zuständigen Behörde können im Bereich des öffentlichen
@@ -1641,8 +1646,9 @@ zeitlich längerer Dauer sind und die Anmerkung einem Bedürfnis entspricht.
 
 5. Übergangsbestimmungen
 
-1
 Dieses Gesetz findet unter Vorbehalt von Abs. 2 auf alle Baugesuche Anwendung, die nach dem Inkrafttreten eingereicht werden.
+
+1
 
 28
 
@@ -1658,25 +1664,24 @@ bei ihrer Erneuerung diesem Gesetz (§ 38 Abs. 4) anzupassen.
 5
 Ist das Rechtsverhältnis zwischen Gemeinde und Versorgungswerk nicht durch
 Konzession geregelt, so ist innert fünf Jahren ab Inkrafttreten dieses Gesetzes
-eine Konzession abzuschliessen. Kommt eine Konzession nicht zustande, hat
-die Gemeinde die Anlagen und Einrichtungen des Versorgungswerkes innert
-weiteren fünf Jahren gegen Entschädigung des Zeitwertes zu übernehmen und
-als kommunale Anstalt weiterzuführen.
+eine Konzession abzuschliessen. Kommt eine Konzession nicht zustande, hat die
+Gemeinde die Anlagen und Einrichtungen des Versorgungswerkes innert weiteren
+fünf Jahren gegen Entschädigung des Zeitwertes zu übernehmen und als kommunale Anstalt weiterzuführen.
 2
 
-§ 95
+§ 95 79
 
-6. Volksabstimmung, Inkrafttreten
+6. Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterstellt.
-Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens. 79
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 80
 1
-2
 
 Übergangsbestimmungen zur Änderung vom 8. Mai 1996
-1
 Die Gemeinden haben innert drei Jahren seit Inkrafttreten der Änderung vom
 8. Mai 1996 den Entwurf eines Erschliessungsplanes öffentlich aufzulegen.
 Darin sind mindestens die bestehenden Anlagen der Groberschliessung und die
@@ -1694,15 +1699,15 @@ Erschliessungsplan bzw. das Reglement bleibt vorbehalten.
 4
 Die beim Inkrafttreten dieser Änderung bei den zuständigen Departementen
 hängigen Genehmigungsverfahren für Ausnahmen von kantonalen Bauvorschriften sind durch die Departemente zu Ende zu führen.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 29
 
 400.100
 
 Übergangsbestimmungen zur Änderung vom 19. September 2007
-1
 Die Gemeinden haben
 a) die Gefahrenzonen in ihren Nutzungsplänen innert zwei Jahren nach Erstellung der Gefahrenkarten auszuscheiden. Für Gebiete mit erheblicher Gefährdung prüfen die Gemeinderäte den Erlass kommunaler Planungszonen;
 b) die Abstände von Fliessgewässern (§ 66 Abs. 2) innert zwei Jahren seit
@@ -1714,12 +1719,17 @@ haben.
 3
 Die beim Inkrafttreten dieser Änderung bei kantonalen Amtsstellen hängigen
 Baugesuche sind durch diese zu Ende zu führen.
+1
 
 1
-GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16.
-September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März
-2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae) und vom
-22. April 2009 (EntG, GS 22-72b).
+
+GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung
+über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September
+1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS
+19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009
+(Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009
+(EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS
+23-80s) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113
 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember
@@ -1737,6 +1747,7 @@ Abs. 3 in der Fassung vom 16. September 1998.
 7
 Abs. 2 aufgehoben am 19. September 2007.
 8
+
 Abs. 1 und 2 (neu) in der Fassung vom 19. September 2007; bisherige Abs. 2 und 3 werden zu
 Abs. 3 und 4.
 9
@@ -1763,17 +1774,20 @@ Abs. Bst. a in der Fassung vom 19. September 2007.
 Fassung vom 8. Mai 1996.
 20
 Abs. 2 und 3 in der Fassung vom 16. September 2009.
-21
-Abs. 1 in der Fassung vom 8. Mai 1996.
-22
-Abs. 1 in der Fassung vom 8. Mai 1996.
-23
-Abs. 2 in der Fassung vom 19. September 2007.
 
 30
 
 400.100
+21
+22
+23
+
+Abs. 1 in der Fassung vom 8. Mai 1996.
+Abs. 1 in der Fassung vom 8. Mai 1996.
+Abs. 2 in der Fassung vom 19. September 2007.
+
 24
+
 Abs. 1 und 5 in der Fassung vom 8. Mai 1996 und Abs. 2 und 4 in der Fassung vom 19.
 September 2007.
 25
@@ -1781,20 +1795,24 @@ Abs. 2 in der Fassung vom 8. Mai 1996.
 26
 Abs. 1 und 2 in der Fassung vom 22. April 2009.
 27
+
 Abs. 2 in der Fassung vom 22. April 2009.
-28
 Abs. 3, 4 und 5 neu eingefügt am 8. Mai 1996.
 29
 Abs. 1 und 2 in der Fassung vom 19. September 2007.
+28
+
 30
-Abs. 1 in der Fassung vom 19. September 2007.
 31
-Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 19. September 2007.
 32
+
+Abs. 1 in der Fassung vom 19. September 2007.
+Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 19. September 2007.
 Abs. 4 in der Fassung vom 19. September 2007.
+
 33
+
 Abs. 3 in der Fassung vom 19. September 2007.
-34
 Abs. 2 in der Fassung vom 26. Oktober 1994 und Abs. 3 in der Fassung vom 19. September
 2007.
 35
@@ -1806,12 +1824,13 @@ Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 und 3 in der Fassung vom 19. Se
 Abs. 2 in der Fassung vom 19. September 2007.
 38
 Fassung vom 19. September 2007 (Abs. 3 neu).
+34
+
 39
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 3 Bst. c in der Fassung vom 19. September
 2007.
 40
-Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 und 3 (neu) in der Fassung vom 19.
-September 2007.
+Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 und 3 (neu) in der Fassung vom 19. September 2007.
 41
 SRSZ 451.100.
 42
@@ -1819,8 +1838,8 @@ Abs. 1 in der Fassung vom 8. Mai 1996.
 43
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 3 in der Fassung vom 19. September 2007.
 44
+
 Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
-45
 Abs. 2 in der Fassung vom 8. Mai 1996.
 46
 Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
@@ -1828,7 +1847,10 @@ Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 Abs. 4 in der Fassung vom 19. September 2007.
 48
 Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 19. September 2007.
+45
+
 49
+
 Abs. 3 in der Fassung vom 8. Mai 1996 und Abs. 1, 5 und 6 in der Fassung vom 19. September 2007.
 50
 Abs. 1, 2 und 3 in der Fassung vom 8. Mai 1996.
@@ -1837,8 +1859,8 @@ Abs. 3 in der Fassung vom 19. September 2007.
 52
 Abs. 2 und 3 in der Fassung vom 8. Mai 1996.
 53
+
 Abs. 1, 2 und 3 (neu) in der Fassung vom 19. September 2007.
-54
 Abs. 2 und 4 in der Fassung vom 18. November 2009.
 55
 Abs. 1 bis 3 in der Fassung vom 19. September 2007.
@@ -1855,55 +1877,76 @@ Fassung vom 19. September 2007 (Abs. 2 neu).
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
 61
 Abs. 1 in der Fassung vom 19. September 2007.
+54
+
+SRSZ 1.1.2015
+
+31
+
+400.100
 62
+
 SRSZ 173.111.
-63
-Überschrift, Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007.
+Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007; Überschrift,
+Abs. 1 Einleitungssatz in der Fassung vom und Abs. 2 aufgehoben am 25. September 2013.
 64
 Abs. 1 in der Fassung vom und Abs. 2 bis 4 neu eingefügt am 19. September 2007.
 65
 Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 bis 3 in der Fassung vom und Abs. 4
 neu eingefügt am 19. September 2007.
-
-SRSZ 1.2.2012
-
-31
-
-400.100
 66
-
 Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
+67
 GS 16-59.
+63
+
 68
-SRSZ 231.110; GS 16-427.
 69
+
+SRSZ 231.110; GS 16-427.
 SRSZ 711.110; GS 19-603.
+
 70
+
 SRSZ 712.110; GS 19-580.
-71
 SRSZ 761.110; GS 18-1.
 72
 SRSZ 771.110; GS 16-789.
+71
+
 73
+
 SRSZ 454.110; GS 16-681.
+
 74
+
 SRSZ 442.110; GS 19-422.
+
 75
+
 SRSZ 313.110; GS 19-329.
-76
 SRSZ 451.100; GS 16-313.
 77
 SRSZ 420.110; GS 18-363.
+76
+
 78
-SRSZ 213.421; GS 17-376.
 79
-Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994
-am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730),
-vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76),
-vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar
-2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16.
-September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar
-2011 (Abl 2010 1508) und vom 22. April 2009 am 1. April 2011 (Abl 2010 2648).
-67
+
+SRSZ 213.421; GS 17-376.
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+
+80
+
+Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am
+1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom
+8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember
+1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15.
+Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl
+2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September
+2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010
+1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1.
+Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
 32
