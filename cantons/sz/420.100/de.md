@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.100"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/86010/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17498"
 format: "pdf"
 ---
@@ -54,6 +54,7 @@ Fachstelle
 Der Kanton führt eine Energiefachstelle.
 Die Energiefachstelle berät Behörden, Fachleute und Private über die Möglichkeiten einer sparsamen und rationellen Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen und erfüllt die weiteren, ihr
 durch die Gesetzgebung zugewiesenen Aufgaben.
+
 1
 2
 
@@ -63,7 +64,7 @@ Baubewilligungsbehörde der Gemeinde
 
 Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen,
 vollzieht die Baubewilligungsbehörde der Gemeinde die Energiegesetzgebung.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -87,8 +88,7 @@ b) die Gebäudetechnik sowie den Elektrizitätsbedarf für die Beleuchtung, Lüf
 c) den Höchstanteil an nichterneuerbarer Energien beim zulässigen Wärmebedarf für Raumheizung und Warmwasser bei Neubauten und Erweiterungen
 von bestehenden Bauten;
 d) den sommerlichen Wärmeschutz;
-e) die Ausstellung des freiwilligen Gebäudeenergieausweises der Kantone
-(GEAK).
+e) die Ausstellung des freiwilligen Gebäudeenergieausweises der Kantone (GEAK).
 1
 
 §7
@@ -126,7 +126,6 @@ die Entwicklung des Energieverbrauchs einzuhalten.
 Grossverbraucher, die individuell oder in einer Gruppe Zielvereinbarungen
 abschliessen, können für die Dauer dieser Zielvereinbarung von der Einhaltung
 der §§ 6 bis 10 entbunden werden. Das zuständige Departement kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
-
 4
 
 § 10
@@ -176,12 +175,13 @@ fachgerecht und weitgehend genutzt wird.
 
 Ausnahmen
 
-1
 Die zuständige Bewilligungsbehörde kann Ausnahmen oder Erleichterungen
 von den Bestimmungen dieses Gesetzes oder von den Ausführungsvorschriften
 bewilligen, wenn:
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 3
 
@@ -212,7 +212,7 @@ Zielsetzungen dieses Gesetzes.
 Förderprogramm
 
 Der Kanton fördert Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung von erneuerbaren Energien und Abwärme, sofern der
-Bund diese mit Globalbeiträgen nach EnG3 unterstützt.
+Bund diese mit Globalbeiträgen nach EnG 3 unterstützt.
 2
 Insbesondere fördert der Kanton die Umstellung des Gebäudewärmebezugs von
 nichterneuerbarer Energie auf erneuerbare Energie oder Abwärme mit einem
@@ -231,10 +231,10 @@ V. Verfahrens- und Strafbestimmungen
 
 Grundsatz
 
-1
 Werden Massnahmen nach diesem Gesetz im Zusammenhang mit dem Errichten oder Ändern von Bauten umgesetzt, richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 2
-Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege.4
+Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. 4
+1
 
 4
 
@@ -253,7 +253,6 @@ Der Regierungsrat kann eine generelle Nachweisbefreiung für kleinere Umbauten u
 
 Vollzugskontrolle
 
-1
 Die Vollzugsbehörde kontrolliert stichprobenweise, ob die Anforderungen dieses
 Gesetzes erfüllt und ob die in den Nachweisen beschriebenen Massnahmen
 realisiert werden.
@@ -264,6 +263,7 @@ und für die Kontrolle der Einhaltung der energierechtlichen Vorgaben aussensteh
 Der Regierungsrat kann ein System der privaten Kontrolle einrichten, mit dem
 Dritte ermächtigt werden, durch ihre Unterschrift auf dem Nachweis oder durch
 einen Bericht zu bestätigen, dass die massgebenden Bestimmungen beim Projekt (Projektkontrolle) und bei der Ausführung (Ausführungskontrolle) eingehalten werden.
+1
 
 § 19
 
@@ -286,7 +286,7 @@ Es kommt das kantonale Enteignungsrecht zur Anwendung.
 Strafbestimmungen
 
 Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen
-werden nach den Strafbestimmungen des Planungs- und Baugesetzes5 verfolgt.
+werden nach den Strafbestimmungen des Planungs- und Baugesetzes 5 verfolgt.
 
 VI. Schlussbestimmungen
 § 22
@@ -294,17 +294,18 @@ VI. Schlussbestimmungen
 Aufhebung und Änderung bisherigen Rechts
 
 Die Verordnung über das Energiesparen bei Bauten und Anlagen (ESpV) vom
-15. Dezember 19936 wird aufgehoben.
+15. Dezember 1993 6 wird aufgehoben.
+
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
 420.100
 2
 
-Das Planungs- und Baugesetz vom 14. Mai 19877 wird wie folgt geändert:
+Das Planungs- und Baugesetz vom 14. Mai 1987 7 wird wie folgt geändert:
 
 § 24 Abs. 2 und 3
 2
@@ -317,21 +318,22 @@ grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorg
 sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders
 auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen
 ausgewiesen werden.
-§ 23
+§ 23 8
 
-Volksabstimmung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.8
+des Inkrafttretens. 9
 1
+
+1
+
+GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-
-1
-
-GS 22-77.
 Angenommen in der Volksabstimmung vom 29. November 2009 mit 31 104 Ja gegen 14 789
 Nein (Abl 2009 2725).
 3
@@ -345,7 +347,9 @@ SRSZ 420.110; GS 18-363.
 7
 SRSZ 400.100; GS 17-685.
 8
-Am 1. April 2010 in Kraft getreten (Abl 2010 450).
-2
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+9
+Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am
+1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 6
