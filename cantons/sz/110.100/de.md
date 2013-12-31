@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "110.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83348/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16874"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ Bürgerrechtsgesetz
 (Vom 20. April 2011) 2
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung von §§ 35 und 55 der Kantonsverfassung,3
+in Ausführung von § 25 der Kantonsverfassung, 3 nach Einsicht in Bericht und
+Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -38,12 +39,12 @@ II. Erwerb des Bürgerrechts
 Ordentliche Einbürgerung
 a) Wohnsitzerfordernis
 
-1
 Wer das Einbürgerungsgesuch einreicht, muss im Besitz der Niederlassungsbewilligung sein und seit mindestens fünf Jahren ununterbrochenen Wohnsitz in
 der betreffenden Gemeinde haben.
 2
 Bei einem Wohnsitzwechsel nach Gesuchseinreichung fällt die Zuständigkeit
 nicht dahin, ausser wenn der Wohnsitz ins Ausland verlegt wird.
+1
 
 §4
 
@@ -60,14 +61,14 @@ Geeignet ist, wer:
 a) in die kommunalen, kantonalen und schweizerischen Verhältnisse eingegliedert ist;
 b) mit den Lebensgewohnheiten, Sitten und Gebräuchen in der Schweiz, im
 Kanton und in der Gemeinde vertraut ist;
-c) einen tadellosen Leumund besitzt, die schweizerische Rechtsordnung beachtet und die innere und äussere Sicherheit der Schweiz nicht gefährdet;
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
 110.100
+c) einen tadellosen Leumund besitzt, die schweizerische Rechtsordnung beachtet und die innere und äussere Sicherheit der Schweiz nicht gefährdet;
 d) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennt;
 e) ausreichende schriftliche und mündliche Deutschkenntnisse zur Verständigung mit Behörden und Mitbürgern besitzt;
 f) geordnete persönliche und finanzielle Verhältnisse aufweist.
@@ -114,13 +115,14 @@ ortsüblicher Weise publiziert.
 2
 Innert 20 Tagen kann jedermann zu den Einbürgerungsgesuchen Einwände
 oder Bemerkungen anbringen.
-3
-Personen, die Einwände oder Bemerkungen anbringen, haben im Einbürgerungsverfahren keine Parteistellung.
 1
 
 2
 
 110.100
+Personen, die Einwände oder Bemerkungen anbringen, haben im Einbürgerungsverfahren keine Parteistellung.
+3
+
 §9
 
 Anhörung der Gesuchsteller
@@ -136,13 +138,13 @@ oder Antrag.
 Erteilung des Gemeindebürgerrechts
 a) Einbürgerungsbehörde
 
-1
 Der Gemeinderat bestellt eine Einbürgerungsbehörde, die aus mindestens fünf
 Mitgliedern besteht und von einem Mitglied des Gemeinderates präsidiert wird.
 2
 Die Einbürgerungsbehörde entscheidet über die Erteilung des Gemeindebürgerrechts.
 3
 Ist die Gemeindeversammlung zur Erteilung des Gemeindebürgerrechts zuständig, so stellt sie als Einbürgerungskommission dem Gemeinderat Antrag.
+1
 
 § 11
 
@@ -167,35 +169,35 @@ Erteilung des Gemeindebürgerrechts und Vorliegen der eidgenössischen Einbürge
 
 Rechtsschutz
 
-1
 Ein ablehnender Entscheid der Einbürgerungsbehörde oder des Kantonsrates
 kann vom Gesuchsteller innert 20 Tagen beim Verwaltungsgericht angefochten
 werden.
 2
 Entscheide der Gemeindeversammlung können nach den Bestimmungen des
-Gesetzes über die Organisation der Bezirke und Gemeinden4 innert 10 Tagen
+Gesetzes über die Organisation der Bezirke und Gemeinden 4 innert 10 Tagen
 beim Verwaltungsgericht angefochten werden.
+1
 
+SRSZ 1.1.2015
+
+3
+
+110.100
 § 14
 
 Rechtskraft
 
 Die Einbürgerung tritt mit Erteilung des Kantonsbürgerrechts und der Bezahlung
 aller Gebühren in Kraft.
-SRSZ 1.2.2013
-
-3
-
-110.100
 
 B. Wiedereinbürgerung und erleichterte Einbürgerung
 § 15
-1
 Das zuständige Departement nimmt im Verfahren der Wiedereinbürgerung und
 der erleichterten Einbürgerung gegenüber dem Bund Stellung.
 2
 Es ordnet die Erhebung an und kann damit die örtliche Polizeistelle oder die
 Einbürgerungsbehörde der Gemeinde beauftragen.
+1
 
 IV. Verlust des Bürgerrechts
 § 16
@@ -208,7 +210,6 @@ V. Datenschutz und Gebühren
 
 Bearbeitung von Personendaten
 
-1
 Die zuständigen kantonalen und kommunalen Behörden sowie die von ihnen
 beauftragten Stellen können für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Personendaten. Dazu gehören Informationen über:
 a) religiöse und weltanschauliche Ansichten;
@@ -223,7 +224,12 @@ h) administrative oder strafrechtliche Verfolgungen und Sanktionen;
 i) schulisches Verhalten;
 j) weitere personenbezogene Informationen, sofern diese zur Erfüllung der
 Aufgabe notwendig und geeignet sind.
-2
+
+1
+
+4
+
+110.100
 Kantonale und kommunale Behörden sowie Amtsstellen sind ermächtigt und
 verpflichtet, die dafür erforderlichen Auskünfte unentgeltlich zu erteilen.
 3
@@ -231,10 +237,8 @@ Die kantonalen und kommunalen Behörden sowie beauftragte Stellen, die mit
 Bürgerrechtsangelegenheiten betraut sind, sind ermächtigt, sich gegenseitig und
 den zuständigen eidgenössischen Stellen alle Personendaten bekannt zu geben,
 die zur Erfüllung dieser Aufgabe notwendig und geeignet sind.
+2
 
-4
-
-110.100
 § 18
 
 Gebühren
@@ -257,40 +261,46 @@ Recht beurteilt.
 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über Erwerb und Verlust
-des Kantons- und Gemeindebürgerrechts vom 19. Februar 19705 aufgehoben.
-§ 21
+des Kantons- und Gemeindebürgerrechts vom 19. Februar 1970 5 aufgehoben.
+§ 21 6
+§ 22 7
 
-Abänderung dieses Gesetzes
+Referendum, Publikation, Inkrafttreten
 
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
-Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
-§ 22
-
-Volksabstimmung, Vollzug, Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6 und wird mit
-dem Vollzug beauftragt.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 8
 1
+
+1
+
+GS 23-12 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80x) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
+23-97).
 2
-
-1
-
-GS 23-12.
 Angenommen an der Volksabstimmung vom 27. November 2011 mit 29 384 Ja gegen 12 818
 Nein (Abl 2011 2502).
 3
-SRSZ 100.000.
+SRSZ 100.100.
 4
 SRSZ 152.100.
+SRSZ 1.1.2015
+
 5
+
+110.100
+5
+
 GS 15-716.
+Aufgehoben am 25. September 2013.
+7
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+8
+§ 11 Abs. 1 am 1. Juli 2012 und Rest am 1. Januar 2013 (Abl 2012 1379); Änderungen vom
+25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
 6
-§ 11 Abs. 1 am 1. Juli 2012 und Rest am 1. Januar 2013 (Abl 2012 1379).
-2
 
-SRSZ 1.2.2013
-
-5
+6
