@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2013-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130115-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 15 gennaio 2013)
+del 28 giugno 2000 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -40,10 +40,7 @@ a.
 promuovere il benessere fisico, spirituale e sociale degli abitanti della Svizzera e impegnarsi affinché siano protetti da pericoli per la salute e da rischi
 sociali;
 
-b.
-
-…3
-
+b.3 …
 c.
 
 mettere a disposizione dati ed informazioni per una migliore comprensione
@@ -186,13 +183,14 @@ proprie competenze, come sono fissate nella legislazione federale.
 
 nazionali spetta ai singoli Uffici in ragione del loro settore d’attività; nel caso di atti
 internazionali, la preparazione avviene in accordo con il Dipartimento federale degli
-affari esteri (DFAE) e con il DFE (economia esterna).
+affari esteri (DFAE) e con il Dipartimento federale dell’economia, della formazione
+e delle ricerca (DEFR)10 (economia esterna).
 3 Nei loro ambiti di competenza, gli Uffici adempiono i compiti esecutivi assegnati
 
 loro dagli atti legislativi federali e dagli accordi internazionali.
 4 Nell’ambito dei propri compiti e nel quadro degli obiettivi di politica estera della
 
-Svizzera nonché in accordo con il DFAE e con il DFE (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali ed
+Svizzera nonché in accordo con il DFAE e con il DEFR (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali ed
 internazionali e all’elaborazione ed esecuzione di accordi internazionali.
 
 Sezione 3: I singoli uffici
@@ -204,11 +202,27 @@ Ufficio federale per l’uguaglianza fra donna e uomo
 
 tente in materia di parità tra i sessi.
 2 L’UFU persegue soprattutto gli obiettivi seguenti:
-
 6
 7
 8
 9
+10
+
+Nuovo testo giusta l’art. 13 cpv. 2 dell’O del 14 ott. 2009 sui progetti in favore dei diritti
+umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
+Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
+(RU 2003 4501).
+RS 151.3
+RS 151.31
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013. Di detta modifica è tenuto conto in tutto il presente testo.
+
+3
+
+172.212.1
+
+Cancelleria federale e Dipartimenti federali
 
 a.
 
@@ -217,19 +231,6 @@ lottare contro ogni forma di discriminazione sessuale diretta o indiretta;
 b.
 
 promuovere e garantire la parità tra i sessi in tutti gli ambiti.
-
-Nuovo testo giusta l’art. 13 cpv. 2 dell’O del 14 ott. 2009 sui progetti in favore dei diritti
-umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
-Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RU 2003 4501).
-RS 151.3
-RS 151.31
-
-3
-
-172.212.1
-
-Cancelleria federale e Dipartimenti federali
 
 3 Al fine di raggiungere questi obiettivi, l’UFU assume le funzioni seguenti:
 
@@ -252,7 +253,7 @@ nazionale ed internazionale, organizzando conferenze, distribuendo pubblicazioni
 a.
 
 esamina le domande di aiuto finanziario ai sensi della legge federale del
-24 marzo 199510 sulla parità dei sessi e controlla l’esecuzione dei programmi di promovimento;
+24 marzo 199511 sulla parità dei sessi e controlla l’esecuzione dei programmi di promovimento;
 
 b.
 
@@ -283,7 +284,7 @@ comunità linguistiche e culturali.
 
 3 Al fine di raggiungere questi obiettivi, l’UFC assume le funzioni seguenti:
 
-10
+11
 
 4
 
@@ -302,24 +303,20 @@ c.
 
 controlla, coordina e collabora all’elaborazione ed all’esecuzione del diritto
 in ambito culturale;
-
 RS 151.1
 
 Organizzazione del Dipartimento federale dell'interno
 
 172.212.1
 
-d.11 disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato;
+d.12 disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato;
 e.
 
 gestisce e sostiene istituzioni attive nella raccolta, cura, accesso e mediazione di beni culturali.
 
 4 Inoltre l’UFC adempie i seguenti compiti particolari:
 
-a.
-
-…12
-
+a.13 …
 b.
 
 promuove la formazione dei giovani svizzeri all’estero;
@@ -332,7 +329,7 @@ Art. 7
 
 Archivio federale svizzero
 
-1 L’Archivio federale svizzero (AFS)13 è l’autorità competente in materia di archi-
+1 L’Archivio federale svizzero (AFS)14 è l’autorità competente in materia di archi-
 
 viazione dei documenti della Confederazione.
 2 L’AFS persegue soprattutto gli obiettivi seguenti:
@@ -354,9 +351,9 @@ promuovere l’archiviazione a livello nazionale ed internazionale.
 
 3 Al fine di raggiungere questi obiettivi, l’AFS assume le funzioni seguenti:
 
-11
 12
 13
+14
 
 a.
 
@@ -388,7 +385,7 @@ in vigore dal 1° giu. 2005 (RU 2010 2653).
 Abrogata dal n. I dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5255).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
-è stato tenuto conto in tutto il presente testo.
+è tenuto conto in tutto il presente testo.
 
 5
 
@@ -419,7 +416,8 @@ l’esercito e la Centrale nazionale di allarme.
 
 a.
 
-fornisce prestazioni meteorologiche e climatologiche per il fabbisogno della comunità. In particolare segnala i fenomeni climatici pericolosi;
+fornisce prestazioni meteorologiche e climatologiche per il fabbisogno della
+comunità. In particolare segnala i fenomeni climatici pericolosi;
 
 b.
 
@@ -447,7 +445,7 @@ Ufficio federale della sanità pubblica
 
 di salute umana, di politica nazionale della sanità, di collaborazione della Svizzera
 con la politica internazionale della sanità, di sicurezza sociale nei settori malattia e
-infortunio e nei settori della protezione del consumatore che gli sono stati affidati.14
+infortunio e nei settori della protezione del consumatore che gli sono stati affidati.15
 2 L’UFSP persegue in particolare gli obiettivi seguenti:
 
 a.
@@ -468,10 +466,10 @@ d.
 
 proteggere, nel proprio ambito di attività, il consumatore da frode;
 
-e.15 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
+e.16 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
 
-14
 15
+16
 
 6
 
@@ -483,27 +481,68 @@ Organizzazione del Dipartimento federale dell'interno
 
 172.212.1
 
-f.16 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
+f.17 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
 3 Al fine di raggiungere questi obiettivi, l’UFSP assume le funzioni seguenti:
 
 a.
 
 prepara, controlla, coordina e partecipa all’elaborazione ed all’esecuzione di
-atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:17
+atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:18
 1. controllo e lotta alle malattie contagiose, ampiamente diffuse o maligne, in particolare anche la prevenzione di malattie da tossicodipendenza,
 2. radioprotezione,
 3. trapianto di organi, tessuti e cellule,
-4. lavoro con generi alimentari, con riserva delle competenze dell’Ufficio
-federale di veterinaria (UFV), e con farmaci, sostanze stupefacenti,
-organismi, prodotti chimici ed oggetti che possono rappresentare una
-minaccia per la salute,
-5. formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche,
-6.18 assicurazione malattie, assicurazione infortuni e assicurazione militare;
+4.19 medicina riproduttiva, fatte salve le competenze dell’Ufficio federale
+dello stato civile e dell’Ufficio federale di statistica,
+5.20 esami genetici sull’essere umano, fatte salve le competenze dell’Ufficio
+federale di polizia,
+6.21 ricerca sull’essere umano, inclusa la ricerca sulle cellule staminali
+embrionali umane,
+7.22 impiego di farmaci, tabacco e altri articoli per fumatori, prodotti del
+tabacco, stupefacenti, organismi e sostanze chimiche,
+8.23 formazione, perfezionamento e aggiornamento nelle professioni mediche accademiche,
+9.24 assicurazione malattie, assicurazione infortuni e assicurazione militare;
 
-b.19 indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed
+b.25 indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed
 aggiornamento nelle professioni mediche accademiche;
-c.20 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
-d.21 informa sulla protezione della salute, dei consumatori e degli assicurati;
+c.26 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
+d.27 informa sulla protezione della salute, dei consumatori e degli assicurati;
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5009).
+Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1447).
+Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1447).
+Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. I
+dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+Nuovo testo giusta il n. 3 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5009).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5009).
+
+7
+
+172.212.1
+
+Cancelleria federale e Dipartimenti federali
+
 e.
 
 controlla le ripercussioni di misure legislative o di altro genere sulla salute;
@@ -519,32 +558,6 @@ Ufficio federale di statistica
 1 L’Ufficio federale di statistica (UST) è l’autorità competente per la statistica uffi-
 
 ciale in Svizzera.
-
-16
-17
-18
-19
-20
-21
-
-Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5009).
-Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. 3
-dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2885).
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5009).
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5009).
-
-7
-
-172.212.1
-
-Cancelleria federale e Dipartimenti federali
-
 2 L’UST persegue in maniera indipendente dal punto di vista tecnico e secondo prin-
 
 cipi scientifici soprattutto gli obiettivi seguenti:
@@ -599,15 +612,21 @@ Ufficio federale delle assicurazioni sociali
 materia di sicurezza sociale.
 2 L’UFAS persegue soprattutto gli obiettivi seguenti:
 
-a.22 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
+a.28 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
 perdita della persona che si assume il sostentamento e di perdita di guadagno
 delle persone che prestano il servizio militare, il servizio civile, il servizio di
 protezione civile;
 
-22
-23
+28
 
 8
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5009).
+
+Organizzazione del Dipartimento federale dell'interno
+
+172.212.1
 
 b.
 
@@ -619,21 +638,11 @@ c.
 sostenere e promuovere la politica a favore delle famiglie, dei giovani, dei
 bambini e della maternità;
 
-d.
-
-…23
-
+d.29 …
 e.
 
 impegnarsi per raggiungere un equilibrio sociale tra gruppi di popolazione in
 grado di fornire prestazioni economiche differenti;
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5009).
-Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
-
-Organizzazione del Dipartimento federale dell'interno
-
-172.212.1
 
 3 Al fine di raggiungere questi obiettivi, l’UFAS assume le funzioni seguenti:
 
@@ -656,101 +665,141 @@ d.
 promuove, nel settore delle assicurazioni sociali, la collaborazione tra le cerchie interessate. Coordina ed adegua tra loro le varie misure tanto all’interno
 del proprio settore di competenze quanto con le ulteriori misure sociopolitiche della Confederazione, dei Cantoni, dei Comuni.
 
-Art. 1224
+Art. 1230
 
-Ufficio federale di veterinaria
+Ufficio federale della sicurezza alimentare e di veterinaria
 
-1 L’Ufficio federale di veterinaria (UFV) è il centro di competenza della Confedera-
+1 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è il centro di
 
-zione nei campi della salute degli animali, della protezione degli animali e della
-protezione delle specie nel commercio internazionale.
-2 Sulla base dei risultati della ricerca scientifica, l’UFV persegue in particolare i
+competenza della Confederazione nei settori della sicurezza alimentare, degli oggetti
+d’uso, dell’alimentazione, della salute animale e della protezione degli animali,
+nonché della protezione delle specie nel commercio internazionale.
+2 Sulla base dei risultati della ricerca scientifica, l’USAV persegue soprattutto gli
 
-seguenti obiettivi:
+obiettivi seguenti:
+
+29
+30
+
 a.
 
-garantire che gli animali siano esenti da epizoozie trasmissibili ad altri animali e all’uomo;
+vigilare sulla garanzia della qualità e sulla protezione dei consumatori
+all’atto della produzione di derrate alimentari, della fabbricazione di oggetti
+d’uso e dell’importazione e dell’esportazione di questi prodotti;
 
 b.
 
-vigilare sulla protezione degli animali contro i dolori, le sofferenze o le
-lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato
-selvatico;
+proteggere, nel proprio ambito di attività, il consumatore da frode;
 
 c.
 
-vigilare sulla protezione dei consumatori e sulla garanzia della qualità
-all’atto della produzione, dell’importazione e dell’esportazione di derrate
-alimentari di origine animale;
+vigilare affinché il pubblico sia informato sulle conoscenze scientifiche di
+interesse generale in ambito nutrizionale, che assumono segnatamente
+importanza per la prevenzione delle malattie e la protezione della salute;
 
 d.
 
-promuovere l’apertura dei mercati per gli animali e i prodotti animali.
+garantire che gli animali siano indenni da epizoozie trasmissibili ad altri
+animali e agli esseri umani;
 
-3 L’Istituto
+e.
 
-di virologia e di immunoprofilassi (IVI) è subordinato all’UFV, in
-quanto istituto di ricerca. L’IVI è il centro di competenza della Confederazione in
-materia di lotta contro le epizoozie. Esso si occupa segnatamente della diagnostica,
-della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento
-di impedire danni sanitari ed economici; esso procede parimenti alla registrazione
-dei vaccini a uso veterinario.
-
-4 Nel campo della legislazione sulle derrate alimentari, l’UFV svolge i compiti legati
-all’ingrasso e alla macellazione del bestiame, nonché alla produzione della carne,
-controlla l’importazione, il transito e l’esportazione della carne e dei prodotti a base
-di carne e vigila sulla garanzia della qualità del latte e di altre derrate alimentari di
-origine animale; per il rimanente il settore delle derrate alimentari è di competenza
-dell’UFSP.
-
-24
-
-Nuovo testo giusta il n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
-vigore dal 1° gen. 2013 (RU 2012 3631).
+vigilare sulla protezione degli animali contro i dolori, le sofferenze e le
+lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato
+selvatico;
+Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
+Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1447).
 
 9
 
 172.212.1
+f.
 
 Cancelleria federale e Dipartimenti federali
 
-5 L’Unità federale per la filiera alimentare (UFAL) è aggregata amministrativamente
+promuovere l’apertura dei mercati per le derrate alimentari, gli oggetti d’uso,
+gli animali e i prodotti animali.
 
-all’UFV. È condotta congiuntamente dai direttori dell’Ufficio federale dell’agricoltura, dell’UFV e dell’UFSP. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali,
-epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione
-del piano di controllo nazionale. Quale organo di coordinamento contribuisce a
-garantire la sicurezza delle derrate alimentari a tutte le tappe di produzione lungo la
-catena alimentare.
-Art. 1325
-Art. 14 e 1526
+3 L’USAV
 
-Capitolo 3:
-Unità amministrative dell’amministrazione federale decentrata
-Art. 1627
-Art. 16a28
-Art. 16b e 16c29
-Art. 16d30
+prepara e partecipa all’elaborazione di atti normativi sulla sicurezza
+alimentare, sull’alimentazione, sulla salute animale, sulla protezione degli animali e
+sulla protezione delle specie nel commercio internazionale. Controlla e coordina la
+loro esecuzione.
 
-Museo nazionale svizzero
+4 All’USAV è subordinato in quanto istituto di ricerca l’Istituto di virologia e di
 
-I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati
-nella legge del 12 giugno 200931 sui musei e le collezioni.
+immunologia (IVI). L’IVI è il centro di competenza della Confederazione in materia
+di lotta contro le epizoozie. Si occupa segnatamente della diagnostica, della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di impedire
+danni sanitari ed economici; esso procede parimenti alla registrazione dei vaccini a
+uso veterinario.
+5 All’USAV è aggregata amministrativamente l’Unità federale per la filiera alimen-
 
-25
-26
-27
-28
+tare (UFAL). È condotta congiuntamente dai direttori dell’Ufficio federale
+dell’agricoltura e dell’USAV. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione del
+piano di controllo nazionale. Quale organo di coordinamento contribuisce a garantire
+la sicurezza delle derrate alimentari in tutte le fasi di produzione lungo la catena
+alimentare.
+Art. 1331
+Art. 14 e 1532
 
-29
-
-30
 31
+32
 
 10
 
 Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 1° gen. 2013 (RU 2012 3631).
 Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
+
+Organizzazione del Dipartimento federale dell'interno
+
+172.212.1
+
+Capitolo 3:
+Unità amministrative dell’amministrazione federale decentrata
+Art. 1633
+Art. 16a34
+Art. 16b e 16c35
+Art. 16d36
+
+Museo nazionale svizzero
+
+I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati
+nella legge del 12 giugno 200937 sui musei e le collezioni.
+Art. 16e38
+
+Fondazione «Pro Helvetia»
+
+1 I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati
+
+nella legge federale del 17 dicembre 196539 concernente la Fondazione «Pro Helvetia».
+2 Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del
+
+Codice delle obbligazioni40.
+Art. 16f41
+
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+
+I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200042 sugli agenti terapeutici e
+nell’ordinanza del 28 settembre 200143 concernente l’organizzazione dell’Istituto
+svizzero per gli agenti terapeutici.
+
+33
+34
+
+35
+
+36
+37
+38
+39
+40
+41
+42
+43
+
 Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
 Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
@@ -763,34 +812,26 @@ dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1
 Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 432.30
+Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 447.1
+RS 220
+Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 812.21
+RS 812.216
 
-Organizzazione del Dipartimento federale dell'interno
-
-Art. 16e32
+11
 
 172.212.1
+Art. 16g44
 
-Fondazione «Pro Helvetia»
-
-1 I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati
-
-nella legge federale del 17 dicembre 196533 concernente la Fondazione «Pro Helvetia».
-2 Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del
-
-Codice delle obbligazioni34.
-Art. 16f35
-
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-
-I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200036 sugli agenti terapeutici e
-nell’ordinanza del 28 settembre 200137 concernente l’organizzazione dell’Istituto
-svizzero per gli agenti terapeutici.
-Art. 16g38
+Cancelleria federale e Dipartimenti federali
 
 Commissione di alta vigilanza della previdenza professionale
 
 I compiti e l’organizzazione della Commissione di alta vigilanza della previdenza
-professionale sono disciplinati nella legge federale del 25 giugno 198239 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
+professionale sono disciplinati nella legge federale del 25 giugno 198245 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
 organizzazione e di gestione emanato conformemente a tale legge.
 
 Capitolo 4: Disposizioni finali
@@ -803,46 +844,27 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198840 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198846 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-…41
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 447.1
-RS 220
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 812.21
-RS 812.216
-Introdotto dal n. I dell’O del 10 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3321).
-RS 831.40
-[RU 1988 408]
-Le mod. possono essere consultate alla RU 2000 1837.
-
-11
-
-172.212.1
+…47
 Art. 20
-
-Cancelleria federale e Dipartimenti federali
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 20
 
+44
+45
+46
+47
+
 12
+
+Introdotto dal n. I dell’O del 10 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3321).
+RS 831.40
+[RU 1988 408]
+Le mod. possono essere consultate alla RU 2000 1837.

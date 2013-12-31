@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2013-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20130115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20130115-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 15 janvier 2013)
+du 28 juin 2000 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -31,10 +31,11 @@ Art. 1
 
 Objectifs
 
-1 Le Département fédéral de l’intérieur (département) s’emploie à promouvoir les
+1 Le Département fédéral de l’intérieur (DFI) s’emploie à promouvoir les conditions
 
-conditions sociales, sanitaires et culturelles nécessaires pour assurer le bien-être des
-personnes vivant en Suisse. Il contribue ainsi à la justice, à la tolérance et à l’ouverture de la Suisse ainsi qu’à sa prospérité durable.
+sociales, sanitaires et culturelles nécessaires pour assurer le bien-être des personnes
+vivant en Suisse. Il contribue ainsi à la justice, à la tolérance et à l’ouverture de la
+Suisse ainsi qu’à sa prospérité durable.
 2 Il poursuit les objectifs suivants:
 
 a.
@@ -86,11 +87,11 @@ Art. 2
 
 Chancellerie fédérale et départements
 
-Principes régissant l’activité du département
+Principes régissant l’activité du DFI
 
-Le département poursuit ses objectifs et accomplit ses tâches tout en respectant les
-principes généraux qui régissent l’activité administrative (art. 11 OLOGA) et les
-principes suivants:
+Le DFI poursuit ses objectifs et accomplit ses tâches tout en respectant les principes
+généraux qui régissent l’activité administrative (art. 11 OLOGA) et les principes
+suivants:
 a.
 
 il travaille en étroite collaboration avec les cantons, les communes, les organisations non étatiques, les partenaires sociaux et les associations économiques;
@@ -126,8 +127,8 @@ Fonctions5
 tions centrales suivantes:
 a.
 
-soutien du chef de département dans ses fonctions de membre du Conseil
-fédéral et de chef du département;
+soutien du chef de DFI dans ses fonctions de membre du Conseil fédéral et
+de chef du DFI;
 
 b.
 
@@ -155,7 +156,7 @@ surveillance des fondations d’utilité publique assujetties à la Confédérat
 
 b.
 
-instruction des recours interjetés contre des offices du département;
+instruction des recours interjetés contre des offices du DFI;
 
 c.6 il dirige le Service de lutte contre le racisme et assure le secrétariat de la
 Commission fédérale contre le racisme;
@@ -164,8 +165,8 @@ Commission fédérale contre le racisme;
 
 2
 
-Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour
-les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les
+handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 Nouvelle teneur selon l’art. 13 al. 2 de l’O du 14 oct. 2009 sur les projets en faveur des
 droits de l’homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010
 (RO 2009 5327).
@@ -188,17 +189,18 @@ Dispositions communes aux offices
 Art. 4
 1 Les objectifs définis aux art. 5 à 13 de la présente ordonnance constituent pour les
 
-unités administratives du département les lignes directrices qui servent à l’accomplissement des tâches et à l’exercice des compétences fixées par la législation fédérale.
+unités administratives du DFI les lignes directrices qui servent à l’accomplissement
+des tâches et à l’exercice des compétences fixées par la législation fédérale.
 2 La préparation des actes normatifs fédéraux et des conventions internationales
 
 relevant de leur propre domaine incombe en principe aux offices; dans le domaine
-international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le DFE (affaires économiques extérieures).
+international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le Département fédéral de l’économie, de la formation et de la recherche (DEFR)10 (affaires économiques extérieures).
 3 Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévo-
 
 lues par la législation fédérale et par les conventions de droit international public.
 4 Dans l’accomplissement de leurs tâches et dans le cadre des objectifs de la Suisse
 
-en matière de politique extérieure, les offices, après entente avec le DFAE, le DFE
+en matière de politique extérieure, les offices, après entente avec le DFAE, le DEFR
 (affaires économiques extérieures) et, le cas échéant, d’autres départements ou offices, représentent la Suisse au sein d’organisations internationales et participent aux
 travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à
 l’application de conventions internationales.
@@ -216,29 +218,33 @@ Bureau fédéral de l’égalité entre femmes et hommes
 pétente pour toutes les questions relevant de l’égalité entre les sexes.
 2 Il poursuit notamment les objectifs suivants:
 
+a.
+
 7
 8
 9
-
-a.
+10
 
 lutter contre toute forme de discrimination directe ou indirecte entre les
 sexes;
 
-b.
-
-encourager et garantir l’égalité entre les sexes dans tous les domaines de la
-vie.
-
-Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les
+handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 RS 151.3
 RS 151.31
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
 172.212.1
+b.
 
 Chancellerie fédérale et départements
+
+encourager et garantir l’égalité entre les sexes dans tous les domaines de la
+vie.
 
 3 Dans ce cadre, le BFEG exerce les fonctions suivantes:
 
@@ -262,7 +268,7 @@ des publications et en gérant un centre de documentation;
 a.
 
 examiner les demandes d’aides financières prévues par la loi fédérale du
-24 mars 1995 sur l’égalité entre femmes et hommes10 et surveiller la mise en
+24 mars 1995 sur l’égalité entre femmes et hommes11 et surveiller la mise en
 œuvre des programmes d’encouragement;
 
 b.
@@ -293,7 +299,7 @@ conserver et entretenir le patrimoine culturel, encourager les échanges culture
 
 3 Dans ce cadre, l’OFC exerce les fonctions suivantes:
 
-10
+11
 
 4
 
@@ -308,25 +314,25 @@ domaines de la création artistique, notamment le cinéma, les beaux-arts et
 les arts appliqués, la protection des monuments historiques, la protection des
 sites et l’archéologie;
 
-c.
-
-participer à la préparation et à l’élaboration des actes normatifs relevant du
-domaine culturel, en surveiller et coordonner l’exécution;
-
 RS 151.1
 
 Organisation du Département fédéral de l’intérieur
 
+c.
+
 172.212.1
 
-d.11 réglementer le transfert des biens culturels et gérer le service spécialisé;
+participer à la préparation et à l’élaboration des actes normatifs relevant du
+domaine culturel, en surveiller et coordonner l’exécution;
+
+d.12 réglementer le transfert des biens culturels et gérer le service spécialisé;
 e.
 
 gérer et encourager les institutions qui ont pour mission de collecter, conserver, exploiter ou rendre accessibles les biens culturels.
 
 4 Il accomplit en outre les tâches particulières suivantes:
 
-a.12 …
+a.13 …
 b.
 
 encourager l’éducation des jeunes Suisses de l’étranger;
@@ -339,7 +345,7 @@ Art. 7
 
 Archives fédérales suisses
 
-1 Les Archives fédérales suisses (AFS)13 sont l’autorité compétente pour l’archivage
+1 Les Archives fédérales suisses (AFS)14 sont l’autorité compétente pour l’archivage
 
 des documents de la Confédération.
 2 Elles poursuivent notamment les objectifs suivants:
@@ -359,6 +365,10 @@ c.
 encourager l’archivage aux niveaux national et international.
 
 3 Dans ce cadre, les AFS accomplissent les tâches suivantes:
+
+12
+13
+14
 
 a.
 
@@ -383,18 +393,6 @@ e.
 
 mettre en valeur les archives, les exploiter et en permettre la consultation.
 
-Art. 8
-
-Office fédéral de météorologie et de climatologie (MétéoSuisse)
-
-1 L’Office fédéral de météorologie et de climatologie (MétéoSuisse) est l’autorité
-
-compétente pour les domaines météorologique et climatologique.
-
-11
-12
-13
-
 Nouvelle teneur selon l’art. 28 de l’O du 13 avril 2005 sur le transfert des biens culturels,
 en vigueur depuis le 1er juin 2005 (RO 2005 1883).
 Abrogée par le ch. I de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5255).
@@ -405,9 +403,15 @@ de cette mod. dans tout le texte.
 5
 
 172.212.1
+Art. 8
 
 Chancellerie fédérale et départements
 
+Office fédéral de météorologie et de climatologie (MétéoSuisse)
+
+1 L’Office fédéral de météorologie et de climatologie (MétéoSuisse) est l’autorité
+
+compétente pour les domaines météorologique et climatologique.
 2 Il poursuit notamment les objectifs suivants:
 
 a.
@@ -454,8 +458,12 @@ Office fédéral de la santé publique
 
 de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans
 le domaine de la maladie et des accidents et des domaines de la protection des
-consommateurs qui lui ont été délégués.14
+consommateurs qui lui ont été délégués.15
 2 Il poursuit notamment les objectifs suivants:
+
+15
+
+6
 
 a.
 
@@ -476,23 +484,16 @@ d.
 
 protéger les consommateurs contre les fraudes dans son domaine d’activité;
 
-e.15 garantir et développer durablement la sécurité sociale en ce qui concerne les
-conséquences de la maladie et des accidents;
-14
-15
-
-6
-
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5009).
 
 Organisation du Département fédéral de l’intérieur
 
 172.212.1
 
-f.16 garantir à l’ensemble de la population l’accès à des soins médicaux complets
+e.16 garantir et développer durablement la sécurité sociale en ce qui concerne les
+conséquences de la maladie et des accidents;
+f.17 garantir à l’ensemble de la population l’accès à des soins médicaux complets
 et de bonne qualité, à des coûts qui restent supportables.
 3 Dans ce cadre, l’OFSP exerce les fonctions suivantes:
 
@@ -501,35 +502,68 @@ a.
 participer à la préparation et à l’élaboration des actes normatifs concernant la
 santé publique et la sécurité sociale pour ce qui est des conséquences de la
 maladie et des accidents; surveiller et coordonner leur exécution, notamment
-dans les domaines suivants:17
+dans les domaines suivants:18
 1. la lutte contre les maladies transmissibles, les maladies très répandues
 ou particulièrement dangereuses, et plus particulièrement la prévention
 des dépendances ainsi que les mesures de surveillance dans ce domaine,
 2. la protection contre les rayonnements,
 3. la transplantation d’organes, de tissus et de cellules,
-4. les denrées alimentaires, sous réserve de la compétence l’Office vétérinaire fédéral (OVF), ainsi que les produits thérapeutiques, les stupéfiants, les organismes, les produits chimiques et les objets susceptibles
-de constituer un danger pour la santé,
-5. la formation, la formation postgrade et la formation continue dans les
+4.19 la procréation médicalement assistée sous réserve des compétences de
+l’Office fédéral de l’état civil et de l’Office fédéral de la statistique,
+5.20 l’analyse génétique humaine sous réserve des compétences de l’Office
+fédéral de la police,
+6.21 la recherche sur l’être humain, y compris la recherche sur les cellules
+souches embryonnaires humaines,
+7.22 les produits thérapeutiques, le tabac, les autres produits destinés à être
+fumés et les produits du tabac, les stupéfiants, les organismes et les
+produits chimiques,
+8.23 la formation, la formation postgrade et la formation continue dans les
 filières médicales universitaires,
-6.18 l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
+9.24 l’assurance-maladie, l’assurance-accidents et l’assurance militaire;
 
-b.19 piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans
-les domaines de la formation, de la formation postgrade et de la formation
-continue dans les filières médicales universitaires;
-c.20 participer au pilotage de processus importants en matière de politique de la
-santé et de politique sociale et à l’élaboration des bases nécessaires à cet
-égard;
-d.21 fournir des informations sur la protection de la santé, des assurés et des
-consommateurs;
-
+b.25 piloter la recherche dans le domaine sanitaire, dans le domaine de l’assurance-maladie, de l’assurance-accidents et de l’assurance militaire, et dans
 16
 17
 18
-
 19
 20
 21
+22
+23
+24
 
+Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
+Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon le
+ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
+Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
+Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
+
+7
+
+172.212.1
+
+Chancellerie fédérale et départements
+
+les domaines de la formation, de la formation postgrade et de la formation
+continue dans les filières médicales universitaires;
+c.26 participer au pilotage de processus importants en matière de politique de la
+santé et de politique sociale et à l’élaboration des bases nécessaires à cet
+égard;
+d.27 fournir des informations sur la protection de la santé, des assurés et des
+consommateurs;
 e.
 
 étudier les effets des mesures législatives et autres sur la santé;
@@ -538,26 +572,7 @@ f.
 
 assurer une collaboration active sur le plan international.
 
-Introduite par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009). Nouvelle teneur selon
-le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005
-(RO 2005 2885).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
-1er juillet 2005 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-
-7
-
-172.212.1
 Art. 10
-
-Chancellerie fédérale et départements
 
 Office fédéral de la statistique
 
@@ -584,6 +599,12 @@ cantons et des communes.
 
 3 Dans ce cadre, l’OFS exerce les fonctions suivantes:
 
+25
+26
+27
+
+8
+
 a.
 
 mettre des informations statistiques à la disposition du public, exploiter les
@@ -606,7 +627,18 @@ d.
 entretenir une étroite collaboration et échanger des connaissances avec la
 science et la recherche;
 
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
+1er juil. 2005 (RO 2005 2885).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
+
+Organisation du Département fédéral de l’intérieur
+
 e.
+
+172.212.1
 
 veiller à l’intégration de la statistique suisse dans les systèmes statistiques
 internationaux, notamment dans celui de l’Union européenne.
@@ -622,31 +654,20 @@ matière de sécurité sociale.
 
 2 Il poursuit notamment les objectifs suivants:
 
-a.22 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
+a.28 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
 gain des personnes devant effectuer le service militaire, le service civil ou la
 protection civile.
 b.
 
-22
-
-8
-
 développer durablement les assurances sociales en tenant compte de la
 conjoncture économique et sociale et de son évolution;
 
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5009).
-
-Organisation du Département fédéral de l’intérieur
-
 c.
-
-172.212.1
 
 soutenir et promouvoir la politique en faveur de la famille, des enfants, des
 jeunes et de la maternité;
 
-d.23 …
+d.29 …
 e.
 
 s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
@@ -675,47 +696,23 @@ assurances sociales; coordonner et harmoniser les différentes mesures tant au
 sein de son propre domaine de compétence qu’avec les autres mesures de
 politique sociale de la Confédération, des cantons et des communes.
 
-Art. 1224
+Art. 1230
 
-Office vétérinaire fédéral
+Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
-1 L’Office vétérinaire fédéral (OVF) est le centre de compétences de la Confédéra-
+1 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est
 
-tion dans les domaines de la santé animale, de la protection des animaux et de la
-protection des espèces dans le commerce international.
-2 Se fondant sur les résultats de la recherche scientifique, il poursuit notamment les
+le centre de compétences de la Confédération dans les domaines de la sécurité alimentaire, des objets usuels, de la nutrition, de la santé animale, de la protection des
+animaux et de la protection des espèces dans le commerce international.
+28
+29
+30
 
-objectifs suivants:
-a.
-
-garantir que les animaux sont exempts d’épizooties transmissibles à d’autres
-animaux et à l’homme;
-
-b.
-
-veiller à la protection des animaux contre les douleurs, les maux ou les
-dommages et à l’utilisation durable des animaux vivant à l’état sauvage;
-
-c.
-
-veiller à la protection des consommateurs et à l’assurance de la qualité lors
-de la production, de l’importation et de l’exportation des denrées alimentaires d’origine animale;
-
-d.
-
-encourager l’ouverture des marchés aux animaux et aux produits animaux.
-
-3 L’Institut de virologie et d’immunoprophylaxie (IVI) est subordonné à l’OVF, en
-
-tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération
-en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la
-surveillance et au contrôle des épizooties hautement contagieuses dans le but
-d’empêcher les dommages sanitaires et économiques; il procède également à l’enregistrement des vaccins à usage vétérinaire.
-23
-24
-
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5009).
 Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
-Nouvelle teneur selon le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1447).
 
 9
 
@@ -723,109 +720,130 @@ Nouvelle teneur selon le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des d
 
 Chancellerie fédérale et départements
 
-4 Dans le domaine de la législation sur les denrées alimentaires, l’OVF accomplit les
-tâches liées à l’engraissement et à l’abattage du bétail ainsi qu’à la production de la
-viande, contrôle l’importation, le transit et l’exportation de la viande et des produits
-carnés et veille à l’assurance de la qualité du lait et des autres denrées alimentaires
-d’origine animale; pour le reste, le domaine des denrées alimentaires relève de
-l’OFSP.
-5 L’Unité fédérale pour la filière alimentaire (UFAL) est rattachée administrativement à l’OVF. Elle est dirigée conjointement par les directeurs de l’Office fédéral de
-l’agriculture, de l’OVF et de l’OFSP. Elle soutient ces offices dans la surveillance de
+2 Se fondant sur les résultats de la recherche scientifique, l’OSAV poursuit notam-
+
+ment les objectifs suivants:
+a.
+
+veiller, lors de la production des denrées alimentaires, de la fabrication des
+objets usuels, de l’importation et de l’exportation de ces produits, à ce que la
+qualité soit garantie et à ce que les consommateurs soient protégés;
+
+b.
+
+veiller à ce que les consommateurs soient protégés contre les fraudes dans
+son domaine d’activité;
+
+c.
+
+veiller à ce que le public soit informé sur les connaissances scientifiques
+d’intérêt général en matière de nutrition revêtant une importance notamment
+pour la prévention des maladies et la protection de la santé;
+
+d.
+
+garantir que les animaux sont exempts d’épizooties transmissibles à d’autres
+animaux et à l’homme;
+
+e.
+
+veiller à la protection des animaux contre les douleurs, les maux ou les
+dommages et à l’utilisation durable des animaux vivant à l’état sauvage;
+
+f.
+
+soutenir l’ouverture des marchés aux denrées alimentaires, aux objets usuels,
+aux animaux et aux produits animaux.
+
+3 L’OSAV participe à la préparation et à l’élaboration des actes normatifs en matière
+
+de sécurité alimentaire, de nutrition, de santé animale, de protection des animaux et
+de protection des espèces dans le commerce international. Il surveille et coordonne
+leur exécution.
+4 L’Institut de virologie et d’immunologie (IVI) est subordonné à l’OSAV, en tant
+
+qu’institut de recherche. L’IVI est le centre de compétences de la Confédération en
+matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la
+surveillance et au contrôle des épizooties hautement contagieuses dans le but
+d’empêcher les dommages sanitaires et économiques; il procède également à
+l’enregistrement des vaccins à usage vétérinaire.
+5 L’Unité fédérale pour la filière alimentaire (UFAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral
+de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de
 l’exécution de la législation phytosanitaire et de la législation relative aux aliments
-pour animaux, à la santé animale, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de
+pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de
 coordination, elle contribue à garantir la sécurité alimentaire à toutes les étapes de la
 chaîne de production alimentaire.
 
-Art. 1325
-Art. 14 et 1526
+Art. 1331
+Art. 14 et 1532
 
-Chapitre 3
-
-Unités de l’administration fédérale décentralisée
-
-Art. 1627
-Art. 16a28
-Art. 16b et 16c29
-
-25
-26
-27
-
-28
-
-29
+31
+32
 
 10
 
 Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
 effet au 1er janv. 2013 (RO 2012 3631).
 Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
-EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des
-département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
-des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l’annexe 3
-à l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012
-(Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-Introduits par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010 (RO 2010 3175). Abrogés par
-le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au
-15 janv. 2012 (RO 2012 3631, 2013 199).
 
 Organisation du Département fédéral de l’intérieur
 
-Art. 16d30
+Chapitre 3
 
 172.212.1
+
+Unités de l’administration fédérale décentralisée
+
+Art. 1633
+Art. 16a34
+Art. 16b et 16c35
+Art. 16d36
 
 Musée national suisse
 
 Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du
-12 juin 2009 sur les musées et les collections31.
-Art. 16e32
+12 juin 2009 sur les musées et les collections37.
+Art. 16e38
 
 Fondation Pro Helvetia
 
 1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
 
-fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia33.
+fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia39.
 2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
 
-soumis au code des obligations34.
-Art. 16f35
+soumis au code des obligations40.
+Art. 16f41
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
-Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques36 et
+Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques42 et
 par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques37.
-Art. 16g38
+produits thérapeutiques43.
 
-Commission de haute surveillance de la prévoyance professionnelle
-
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité39 et par le règlement
-d’organisation et de gestion édicté sur cette base.
-
-Chapitre 4
-
-Dispositions finales
-
-Art. 17
-
-Règlement d’organisation
-
-Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
-
-30
-31
-32
 33
+
 34
+
 35
+
 36
 37
 38
 39
+40
+41
+42
+43
 
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
+EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l’annexe 3
+à l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+Introduits par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010 (RO 2010 3175). Abrogés par
+le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au
+15 janv. 2012 (RO 2012 3631, 2013 199).
 Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 432.30
@@ -837,36 +855,55 @@ Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depu
 1er août 2010 (RO 2010 3175).
 RS 812.21
 RS 812.216
-Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
-(RO 2011 3321).
-RS 831.40
 
 11
 
 172.212.1
-Art. 18
 
 Chancellerie fédérale et départements
+
+Art. 16g44
+
+Commission de haute surveillance de la prévoyance professionnelle
+
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité45 et par le règlement
+d’organisation et de gestion édicté sur cette base.
+
+Chapitre 4
+
+Dispositions finales
+
+Art. 17
+
+Règlement d’organisation
+
+Le DFI édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
+Art. 18
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes40 est abrogée.
+hommes46 est abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
-…41
+…47
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-40
-41
+44
+45
+46
+47
 
 12
 
+Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3321).
+RS 831.40
 [RO 1988 408]
 Les mod. peuvent être consultées au RO 2000 1837.
