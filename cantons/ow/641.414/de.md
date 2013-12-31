@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.414"
 title: "Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen"
 lang: "de"
-version: "2005-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.414/versions/194/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.414/versions/792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12617"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Quellensteuern von natürlichen und juristischen Personen
 
-vom 16.01.1995 (Stand 01.03.2005)
+vom 16.01.1995 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,20 +33,20 @@ beschliesst:
 
 ###### Art. 3 \* Pflichten der Einwohnerkontrollen
 
-<sup>1</sup> Die Einwohnerkontrollstellen an den Aufenthaltsorten der quellensteuerpflichtigen Personen lassen die von der Abteilung Aufenthaltsregelungen erhaltenen Meldungen gemäss Art. 5 dieser Ausführungsbestimmungen sowie weitere für den Bezug der Quellensteuer benötigte Angaben der kantonalen Steuerverwaltung (Abteilung Sondersteuern) zukommen.
+<sup>1</sup> Die Einwohnerkontrollstellen an den Aufenthaltsorten der quellensteuerpflichtigen Personen lassen die von der Abteilung Aufenthaltsregelungen erhaltenen Meldungen gemäss Art. 5 dieser Ausführungsbestimmungen sowie weitere für den Bezug der Quellensteuer benötigte Angaben der kantonalen Steuerverwaltung zukommen. \*
 
 ###### Art. 4 Pflichten der Arbeitgeber und Arbeitgeberinnen
 
 <sup>1</sup> Die Arbeitgeber und Arbeitgeberinnen sind verpflichtet:
 
-- a. \* der kantonalen Steuerverwaltung (Abteilung Sondersteuern) tarifbestimmende Änderungen in den Verhältnissen der Quellensteuerpflichtigen zu melden und ihr auf Verlangen auch weitere, für den Bezug der Quellensteuer benötigte Informationen zuzustellen;
-- b. die steuerbaren Leistungen um die mit deren Auszahlung, Überweisung, Gutschrift oder Verrechnung fällig werdende Steuer gemäss Tarif zu kürzen; dabei haben sie im Hinblick auf die Anwendung des richtigen Steuertarifs (A, B, C oder D) mindestens einmal pro Kalenderjahr abzuklären, ob ein Ehepartner oder eine Ehepartnerin der quellensteuerpflichtigen Arbeitnehmer oder Arbeitnehmerinnen die Erwerbstätigkeit in der Schweiz aufgenommen bzw. aufgegeben hat, und den Tarif, wenn nötig, entsprechend anzupassen;
-- c. \* zu Handen der kantonalen Steuerverwaltung (Abteilung Sondersteuern) periodisch die Abrechnung über die Steuerabzüge zu erstellen und die Steuerbetreffnisse zu überweisen;
+- a. \* der kantonalen Steuerverwaltung tarifbestimmende Änderungen in den Verhältnissen der Quellensteuerpflichtigen zu melden und ihr auf Verlangen auch weitere, für den Bezug der Quellensteuer benötigte Informationen zuzustellen. Quellensteuerpflichtige Personen sind der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular zu melden;
+- b. \* die steuerbaren Leistungen um die mit deren Auszahlung, Überweisung, Gutschrift oder Verrechnung fällig werdende Steuer gemäss Tarif zu kürzen; dabei haben sie im Hinblick auf die Anwendung des richtigen Steuertarifs (A, B, C, D oder H) mindestens einmal pro Kalenderjahr abzuklären, ob ein Ehepartner oder eine Ehepartnerin der quellensteuerpflichtigen Arbeitnehmer oder Arbeitnehmerinnen die Erwerbstätigkeit aufgenommen bzw. aufgegeben hat, und den Tarif, wenn nötig, entsprechend anzupassen;
+- c. \* zu Handen der kantonalen Steuerverwaltung periodisch die Abrechnung über die Steuerabzüge zu erstellen und die Steuerbetreffnisse zu überweisen;
 - d. den Steuerpflichtigen auf Verlangen eine Bescheinigung über den Steuerabzug auszustellen.
 
-###### Art. 5 \* Meldepflicht der Abteilung Aufenthaltsregelungen
+###### Art. 5 \* Meldepflicht der Abteilung Migration \*
 
-<sup>1</sup> Die Abteilung Aufenthaltsregelungen ist verpflichtet, den Gemeindekanzleien zuhanden der Einwohnerkontrollstellen an den Aufenthaltsorten der Steuerpflichtigen Meldungen zu machen über:
+<sup>1</sup> Die Abteilung Migration ist verpflichtet, den Gemeindekanzleien zuhanden der Einwohnerkontrollstellen an den Aufenthaltsorten der Steuerpflichtigen Meldungen zu machen über: \*
 
 - a. Zu- und Wegzüge sowie
 - b. erteilte, verlängerte, geänderte und auslaufende Aufenthalts- und Arbeitsbewilligungen.
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### Art. 8 Tarifkorrekturen
 
-<sup>1</sup> Begehren um Verfügung eines andern Tarifs oder einer andern Tarifstufe sind von Arbeitgeber- oder Arbeitnehmerseite oder der Versicherung (IV, UV, ALV, KUV, BVG usw.) bei der kantonalen Steuerverwaltung (Abteilung Sondersteuern) bis Ende März des Folgejahres einzureichen. \*
+<sup>1</sup> Begehren um Verfügung eines andern Tarifs oder einer andern Tarifstufe sind von Arbeitgeber- oder Arbeitnehmerseite oder der Versicherung (IV, UV, ALV, KUV, BVG usw.) bei der kantonalen Steuerverwaltung bis Ende März des Folgejahres einzureichen. \*
 
 <sup>2</sup> Im Säumnisfall verliert der Arbeitnehmer oder die Arbeitnehmerin einen Anspruch auf Rückerstattung.
 
@@ -117,11 +117,11 @@ beschliesst:
 
 ###### Art. 18 \* Abrechnungsfrist
 
-<sup>1</sup> Die Abrechnungen über die abgezogenen Steuern und die Bezugsprovisionen sind durch den Schuldner oder die Schuldnerin der steuerbaren Leistung innert 30 Tagen nach Ablauf der Abrechnungsperiode der kantonalen Steuerverwaltung (Abteilung Sondersteuern) einzureichen.
+<sup>1</sup> Die Abrechnungen über die abgezogenen Steuern und die Bezugsprovisionen sind durch den Schuldner oder die Schuldnerin der steuerbaren Leistung innert 30 Tagen nach Ablauf der Abrechnungsperiode der kantonalen Steuerverwaltung einzureichen. \*
 
 ###### Art. 19 \* Zahlungsfrist
 
-<sup>1</sup> Der Steuerbetrag ist innert 45 Tagen nach Ablauf der Abrechnungsperiode vom Schuldner oder der Schuldnerin der steuerbaren Leistung der kantonalen Steuerverwaltung (Abteilung Sondersteuern) zu überweisen.
+<sup>1</sup> Der Steuerbetrag ist innert 45 Tagen nach Ablauf der Abrechnungsperiode vom Schuldner oder der Schuldnerin der steuerbaren Leistung der kantonalen Steuerverwaltung zu überweisen. \*
 
 ###### Art. 20 Verzugszinsen
 
@@ -160,7 +160,8 @@ Ursprüngliche Fundstelle: OGS 1995, 60
 geändert durch:
 
 - Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 30),
-- die Ausführungsbestimmungen über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März 2005 (OGS 2005, 7)
+- die Ausführungsbestimmungen über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März 2005 (OGS 2005, 7),
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1.Januar 2014 (OGS 2013, 44)
 
 OGS 1995, 60
 
@@ -178,6 +179,15 @@ OGS 1995, 60
 | 20.03.2001 | 01.01.2001 | Art. 18 | totalrevidiert | OGS 2001, 30 |
 | 20.03.2001 | 01.01.2001 | Art. 19 | totalrevidiert | OGS 2001, 30 |
 | 11.01.2005 | 01.03.2005 | Art. 21 Abs. 1 | geändert | OGS 2005, 7 |
+| 15.10.2013 | 01.01.2014 | Art. 3 Abs. 1 | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 4 Abs. 1, a. | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 4 Abs. 1, b. | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 4 Abs. 1, c. | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 5 | Titel geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1 | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 8 Abs. 1 | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 18 Abs. 1 | geändert | OGS 2013, 44 |
+| 15.10.2013 | 01.01.2014 | Art. 19 Abs. 1 | geändert | OGS 2013, 44 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -186,12 +196,21 @@ OGS 1995, 60
 | Erlass | 16.01.1995 | 01.01.1995 | Erstfassung | OGS 1995, 60 |
 | Art. 2 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
 | Art. 3 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
+| Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 4 Abs. 1, a. | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 30 |
+| Art. 4 Abs. 1, a. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
+| Art. 4 Abs. 1, b. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 4 Abs. 1, c. | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 30 |
+| Art. 4 Abs. 1, c. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 5 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
+| Art. 5 | 15.10.2013 | 01.01.2014 | Titel geändert | OGS 2013, 44 |
+| Art. 5 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 8 Abs. 1 | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 30 |
+| Art. 8 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 18 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
+| Art. 18 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 19 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
+| Art. 19 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 21 Abs. 1 | 11.01.2005 | 01.03.2005 | geändert | OGS 2005, 7 |
 
 [^1]: GDB 641.41
