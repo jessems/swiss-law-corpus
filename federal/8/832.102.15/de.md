@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20120101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die Reserven in der sozialen Krankenversicherung
 (ResV-EDI)
-vom 18. Oktober 2011 (Stand am 1. Januar 2012)
+vom 18. Oktober 2011 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 78 Absatz 5, 78a Absatz 2 und 78c Absatz 3 der Verordnung
@@ -127,7 +127,7 @@ Antrag vereinfachte Methoden zur Auswertung der Szenarien gestatten.
 
 SR 832.10
 
-Reserven in der sozialen Krankenversicherung
+Reserven in der sozialen Krankenversicherung. V des EDI
 
 Art. 7
 
@@ -190,13 +190,15 @@ Elektronisches Formular zur Ermittlung
 der Mindesthöhe der Reserven5
 
 4
+
 5
 
 4
 
-Eingefügt durch Ziff. II der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6257).
+Eingefügt durch Ziff. II der V des EDI vom 5. Dez. 2011 (AS 2011 6257). Fassung
+gemäss Ziff. I der V des EDI vom 9. Dez. 2013, in Kraft seit 1. Jan. 2014 (AS 2013
+5327).
 Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes
 vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter
 www.bag.admin.ch > Themen > Krankenversicherung > Versicherer und Aufsicht >
-KVG-Solvenztest eingesehen werden. Es gilt die Fassung vom 1.12.2011.
+KVG-Solvenztest eingesehen werden. Es gilt die Fassung vom 8. November 2013.

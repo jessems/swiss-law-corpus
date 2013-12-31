@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI)"
 short: "ORAMal-DFI"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20120101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le riserve nell’assicurazione sociale malattie
 (ORAMal-DFI)
-del 18 ottobre 2011 (Stato 1° gennaio 2012)
+del 18 ottobre 2011 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 78 capoverso 5, 78a capoverso 2 e 78c capoverso 3 dell’ordinanza
@@ -130,7 +130,7 @@ probabilità di realizzazione.
 
 RS 832.10
 
-Riserve nell’assicurazione sociale malattie
+Riserve nell’assicurazione sociale malattie. O del DFI
 
 832.102.15
 
@@ -200,9 +200,10 @@ Modulo elettronico per la determinazione delle riserve minime5
 
 4
 
-Introdotto dal n. II dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6257).
-Conformemente all’art. 5 cpv. 1 lett. c della LF del 18 giu. 2004 sulle pubblicazioni
-federali (RS 170.512), il modulo elettronico non è pubblicato nella RU. Esso può essere
-consultato all’indirizzo www.bag.admin.ch nella rubrica Temi > Assicurazione malattie >
-Assicuratori e vigilanza > Test di solvibilità LAMal. Fa stato la versione del 1° dic. 2011.
+Introdotto dal n. II dell’O del DFI del 5 dic. 2011 (RU 2011 6257). Nuovo testo giusta il
+n. I dell’O del DFI del 9 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5327).
+Conformemente all’art. 5 cpv. 1 lett. c della legge del 18 giugno 2004 sulle pubblicazioni
+ufficiali (RS 170.512), il modulo elettronico non è pubblicato nella RU. Esso può essere
+consultato all’indirizzo: www.bag.admin.ch nella rubrica Temi > Assicurazione malattie
+> Assicuratori e vigilanza > Test di solvibilità LAMal
+Fa stato la versione dell’8 novembre 2013.

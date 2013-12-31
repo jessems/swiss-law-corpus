@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20120101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les réserves dans l’assurance-maladie sociale
 832.102.15
 
 (ORe-DFI)
-du 18 octobre 2011 (Etat le 1er janvier 2012)
+du 18 octobre 2011 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 78, al. 5, 78a, al. 2, et 78c, al. 3, de l’ordonnance du 27 juin 1995
@@ -46,7 +46,7 @@ reconnu actuariellement;
 
 b.
 
-reposant dans la mesure du possible sur des grandeurs du marché observées,
+reposant dans la mesure du possible sur des grandeurs du marché observées;
 et
 
 c.
@@ -145,7 +145,7 @@ demande, à évaluer les scénarios selon des méthodes simplifiées.
 
 RS 832.10
 
-Réserves dans l’assurance-maladie sociale.
+Réserves dans l’assurance-maladie sociale. O du DFI
 
 Art. 7
 
@@ -215,12 +215,15 @@ Formulaire électronique pour le calcul
 du niveau minimal des réserves5
 
 4
+
 5
 
 4
 
-Introduite par le ch. II de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6257).
-Conformément à l’art. 5, al. 1, let. c, de la LF du 18 juin 2004 sur les publications
+Introduite par le ch. II de l’O du DFI du 5 déc. 2011 (RO 2011 6257). Nouvelle teneur
+selon le ch. I de l’O du DFI du 9 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5327).
+Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications
 officielles (RS 170.512), le formulaire électronique n’est pas publié au RO. Il peut être
-consulté sous www.ofsp.admin.ch > Thèmes > Assurance-maladie > Assureurs et surveillance > Test de solvabilité LAMal. La version en vigueur est celle du 01.12.2011.
+consulté sous www.bag.admin.ch > Thèmes > Assurance-maladie > Assureurs et
+surveillance > Test de solvabilité LAMal. La version en vigueur est celle du 8 nov. 2013.
