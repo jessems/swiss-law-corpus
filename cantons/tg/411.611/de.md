@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/88124/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/88128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2013)
+vom 28. September 2010 (Stand 1. Januar 2014)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -24,7 +24,7 @@ Durchschnittliche Lehrerbesoldung pro Lektion
 Lektion dient die gesamte Bruttolohnsumme des Kantons pro Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro Stufe dividiert.
 2 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich
 fest.
-3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
+3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
 § 2
 Lektionenfaktor
 1 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -58,7 +58,7 @@ Besoldung Schulleitung
 
 411.611
 
-Beitragsverordnung - RRV
+RRV Beitragsverordnung
 
 Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt
 sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule 1).
@@ -72,9 +72,9 @@ Besoldungspauschale
 
 1.2. Zusätzliche Beiträge
 § 5
-Beitrag für Mehrklassen auf der Primarstufe
-1 Als zusätzlicher Beitrag für Primarschülerinnen und -schüler in Mehrklassen mit
-drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet.
+Beitrag für Mehrklassen auf der Primarstufe und für die Basisstufe *
+1 Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der
+Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet. *
 § 6
 Beitrag aufgrund der Grösse einer Sekundarschule
 1 Der zusätzliche Beitrag für Sekundarschulen wird auf der Basis des Lektionenfaktors mit folgenden zusätzlichen Lektionenfaktoren angerechnet:
@@ -84,7 +84,7 @@ Schulen bis 120 Schülerinnen und Schüler:
 2.
 Schulen ab 121 bis 180 Schülerinnen und Schüler :
 0.25.
-2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Aus gangspunkt ist die Situation vor dem Wechsel der Kategorie.
+2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel der Kategorie.
 § 7
 Anzahl ausländische Schülerinnen und Schüler
 1 Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und
@@ -100,7 +100,7 @@ ein Beitrag in der Höhe von Fr. 30.– pro Schülerin oder Schüler angerechnet
 
 411.111
 
-Beitragsverordnung - RRV
+RRV Beitragsverordnung
 
 411.611
 
@@ -110,22 +110,19 @@ Gebäudeaufwand
 1 Der Gebäudeaufwand ergibt sich aus dem Betrag für die Abschreibung und Verzinsung sowie dem Gebäudeunterhalt.
 2 Das Departement legt zur Berechnung der Abschreibung und Verzinsung den Investitionswert pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde
 fest, welcher sich aus dem Sollraumprogramm ergibt.
-3 Die Abschreibungsdauer beträgt linear 25 Jahre. Der Zinssatz liegt bei 3 %. Der
-Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt.
+3 Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 2 %. Der
+Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt. *
 4 Das Departement erlässt eine Richtlinie über die Schulbauten.
 § 10
 Betriebspauschale
 1 Die Betriebspauschale beträgt pro Schülerin oder Schüler:
-1.
-Kindergarten:
-2.
-Primarschule:
-3.
-Sekundarschule:
+1. * Kindergarten:
+2. * Primarschule:
+3. * Sekundarschule:
 
-4 100.-;
-5 700.-;
-7 500.-.
+3 900.–;
+5 600.–;
+7 400.–.
 
 3. Weitere Leistungen
 § 11
@@ -151,7 +148,7 @@ vom Kanton Fr. 160.–;
 411.611
 2.
 
-Beitragsverordnung - RRV
+RRV Beitragsverordnung
 
 von der abgebenden Schulgemeinde Fr. 100.–.
 
@@ -170,8 +167,8 @@ Anzahl Schülerinnen und Schüler
 1 Die Anzahl Schülerinnen und Schüler pro Kalenderjahr und der Anteil ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern ergibt sich aus dem
 Durchschnitt der Schülerbestände am 15. Februar und 15. September.
 2 Schülerinnen und Schüler, deren Schulort sich nach § 36 Absatz 1 des Gesetzes
-über die Volksschule2) ausserhalb des Kantons befindet, werden bei der Ermittlung
-der massgebenden Schülerzahl nicht angerechnet. Das Departement regelt die An rechnung weiterer Sonderfälle.
+über die Volksschule 2) ausserhalb des Kantons befindet, werden bei der Ermittlung
+der massgebenden Schülerzahl nicht angerechnet. Das Departement regelt die Anrechnung weiterer Sonderfälle.
 3 Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36 Absatz 2 des
 Gesetzes über die Volksschule oder besucht eine Schülerin oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule, werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
 § 17
@@ -180,10 +177,9 @@ Rechnungsjahr
 Jahr.
 § 18
 Bekanntgabe der Daten und Säumnisfolgen
-1 Das Amt legt die zu erhebenden Daten und die Form der Bekanntgabe fest, welche
-zur Festlegung der Berechnungselemente notwendig sind.
-2 Die Daten sind bis Ende Februar einzureichen. Säumigen Schulgemeinden ist eine
-Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen.
+1 Das Amt legt die zu erhebenden Daten, die Fristen und die Form der Bekanntgabe
+fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
+2 Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. *
 1)
 2)
 
@@ -192,7 +188,7 @@ Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumni
 411.114
 411.11
 
-Beitragsverordnung - RRV
+RRV Beitragsverordnung
 
 411.611
 
@@ -211,38 +207,22 @@ Beitragszahlung und Ausgleichszahlung
 ihrer mutmasslichen Zahlung, Ende Oktober der Restbetrag in Rechnung gestellt.
 
 5. Übergangs- und Schlussbestimmungen
-§ 21
-Lektionenfaktoren für Schulen ohne Blockzeiten
-1 Für ein Kind im Kindergarten vor Einführung der Blockzeiten wird der Lektionen faktor um 0,17 Wochenlektionen und im Jahr der Einführung der Blockzeiten um
-0,09 reduziert.
-2 Für ein Kind an der Primarschule vor Einführung der Blockzeiten wird der Lektio nenfaktor um 0,02 Wochenlektionen und im Jahr der Einführung der Blockzeiten
-um 0,01 reduziert.
-3 Voraussetzung für den Wegfall der Reduktion ist, dass die Blockzeiten für alle
-Schulstandorte und Schulstufen gleichzeitig eingeführt werden.
-§ 21a * Lektionenfaktor Primarschule im Rechnungsjahr 2012
-1 Im Rechnungsjahr 2012 beträgt der Lektionenfaktor für die Primarschule 1.69.
-§ 22
-Anwendung Beitragsverordnung
-1 Mit Ausnahme der §§ 11 bis 14 gelten die Bestimmungen dieser Verordnung erstmals für das Beitragsjahr 2012.
+§ 21 *
 
-5
+…
 
-411.611
+§ 21a *
 
-Beitragsverordnung - RRV
+…
 
-§ 23
-Übergangsregelung Besoldung unter besonderen Umständen
-1 Bei einer Arbeitsunfähigkeit infolge Krankheit oder Unfall einer Lehrperson kann
-der Kanton den gesetzlichen Leistungsanspruch unter folgenden Umständen übernehmen:
-1.
-die Arbeitsunfähigkeit ist vor dem 1. Januar 2011 eingetreten;
-2.
-die Arbeitsunfähigkeit konnte nicht versichert werden;
-3.
-die Arbeitsunfähigkeit dauert mindestens sechs Monate.
-2 Das Gesuch ist nach Ablauf der Arbeitsunfähigkeit dem Departement einzureichen,
-welches über das Gesuch entscheidet.
+§ 22 *
+
+…
+
+§ 23 *
+
+…
+
 § 24
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die
@@ -252,41 +232,111 @@ Kosten der Volksschule und des Kindergartens (Beitragsverordnung) vom
 Inkrafttreten
 1 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
-6
+5
 
 411.611
 
-Beitragsverordnung - RRV
+RRV Beitragsverordnung
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 3
 § 1 Abs. 3
 § 2 Abs. 2
 § 3 Abs. 3
+§5
+§ 5 Abs. 1
+§ 9 Abs. 3
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
+§ 10 Abs. 1, 3.
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 21
 § 21a
+§ 21a
+§ 22
+§ 23
+
+6
 
 Beschluss
+28.09.2010
 20.12.2011
+17.12.2013
 20.12.2011
 18.12.2012
+28.05.2013
+28.05.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
 20.12.2011
+17.12.2013
+17.12.2013
+17.12.2013
 
 Inkrafttreten
+01.01.2011
 01.01.2012
+01.01.2014
 01.01.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 Amtsblatt
+ABl. 39/2010
 51/2011
+51/2013
 51/2011
 51/2012
+22/2013
+22/2013
+51/2013
+51/2013
+51/2013
+51/2013
+51/2013
+51/2013
+51/2013
 51/2011
-
-7
+51/2013
+51/2013
+51/2013
