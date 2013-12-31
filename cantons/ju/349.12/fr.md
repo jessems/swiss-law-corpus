@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.12"
 title: "Arrêté approuvant le règlement du 29 octobre 2010 concernant la liste des établissements pour l'exécution des privations de liberté à caractère pénal (détention avant jugement, peines et mesures, respectivement sanctions pénales en force ou subies à titre anticipé)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50878/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/50880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9618"
 format: "pdf"
 ---
@@ -58,6 +58,50 @@ Le chancelier : Sigismond Jacquod
 
 349.12
 
+Arrêté
+approuvant la modification du règlement du 29 octobre 2010
+concernant la liste des établissements pour l'exécution des
+privations de liberté à caractère pénal (détention avant
+jugement, peines et mesures, respectivement sanctions
+pénales en force ou subies à titre anticipé)
+du 28 janvier 2014
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat sur l'exécution des peines privatives de liberté et
+des mesures concernant les adultes et les jeunes adultes dans les cantons
+latins,
+vu l'article 45 de la loi sur l’exécution des peines et mesures12),
+arrête :
+
+Article premier 1 La modification du 31 décembre 2013 du règlement du 29
+octobre 2010 concernant la liste des établissements pour l'exécution des
+privations de liberté à caractère pénal (détention avant jugement, peines et
+mesures, respectivement sanctions pénales en force ou subies à titre
+anticipé), adoptée par la Conférence latine des autorités cantonales
+compétentes en matière d'exécution des peines et des mesures, est
+approuvée.
+2 Elle est intégrée dans le texte du règlement publié en annexe.
+
+3
+
+349.12
+
+Art. 2 Le présent arrêté prend effet le 1er janvier 2014.
+Delémont, le 28 janvier 2014
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Charles Juillard
+Le chancelier : Jean-Christophe Kübler
+
+4
+
+349.12
+
 Annexe
 Règlement concernant la liste des établissements pour
 l'exécution des privations de liberté à caractère pénal
@@ -91,41 +135,35 @@ d'une peine ou d'une mesure, des établissements fermés ou ouverts pouvant
 disposer aussi d’une ou de plusieurs sections ouvertes ou fermées,
 respectivement très fermées (sécurité renforcée).
 
-3
+5
 
 349.12
 
-2
+2 Dans
 
-Dans ces établissements, le principe de progression est appliqué et la
+ces établissements, le principe de progression est appliqué et la
 possibilité est donnée de développer le comportement social de la personne
 détenue qui doit y prendre une part active. En plus, des processus de
 socialisation sont mis en place (planification et plan d’exécution de la sanction
 pénale en force ou subie à titre anticipé), en prenant en compte les besoins
 de la personne détenue, tout en garantissant la protection de la collectivité, du
 personnel et des co-détenus.
+3 Les établissements sont conçus et organisés en fonction de l'importance du
 
-3
-
-Les établissements sont conçus et organisés en fonction de l'importance du
 risque d'évasion et de celui qualifié de réitération que représente la personne
 qui y est placée pour y exécuter sa détention. L’évaluation est faite en
 fonction des circonstances et de différents éléments (notamment durée de la
 détention, infractions et conditions dans lesquelles elles ont été commises,
 conditions personnelles de la personne détenue, liens avec la Suisse et statut
 administratif).
+4 Des établissements ou des sections d'établissements doivent être prévus
 
-4
-
-Des établissements ou des sections d'établissements doivent être prévus
 pour y assurer des formes d'exécution dérogatoires en faveur des personnes
 détenues.
-5
+5 Compte tenu de l'évolution de la situation, des capacités des cantons et des
 
-Compte tenu de l'évolution de la situation, des capacités des cantons et des
 subventions fédérales allouées, les structures des établissements sont
 adaptées par étapes.
-
 Art. 2
 
 Etablissements ouverts ou établissements fermés pouvant
@@ -133,14 +171,12 @@ disposer d'une section ouverte pour l'exécution des peines ou
 l'exécution anticipée de la peine ou de la mesure ainsi que la
 détention avant jugement
 
-1
+1 Ce sont des établissements ou des sections pour lesquels les mesures de
 
-Ce sont des établissements ou des sections pour lesquels les mesures de
 sécurité prises sur le plan de l'organisation, du personnel, des constructions et
 des équipements techniques sont en principe peu importantes.
-2
+2 Dans ces types d'établissements ou de sections sont exécutés les types et
 
-Dans ces types d'établissements ou de sections sont exécutés les types et
 régimes de détention suivants :
 1. Types de détention
 a) détention avant jugement (ci-après : "DAJ") au sens de l'article 110, alinéa
@@ -150,7 +186,7 @@ b) exécution anticipée des sanctions pénales (peines ou mesures) au sens
 de l'article 236 CPP;
 c) exécution des sanctions pénales.
 
-4
+6
 
 349.12
 2. Régimes de détention
@@ -176,34 +212,30 @@ disposer d'une section fermée pour l'exécution des peines ou
 l'exécution anticipée de la peine ou de la mesure ainsi que la
 détention avant jugement
 
-1
+1 Ce sont des établissements ou des sections pour lesquels les mesures de
 
-Ce sont des établissements ou des sections pour lesquels les mesures de
 sécurité prises sur le plan de l'organisation, du personnel, des constructions et
 des équipements techniques sont importantes ou très importantes et qui
 permettent d'assurer la protection de la collectivité, du personnel et des codétenus.
-2
+2 Dans ces types d'établissements ou de sections sont exécutés :
 
-Dans ces types d'établissements ou de sections sont exécutés :
-en règle générale, la détention anticipée de peine ou de mesure;
-le régime ordinaire fermé qui précède l'exécution en régime plus ouvert;
-le régime de sécurité renforcée, notamment pour les très longues peines ou
+ en règle générale, la détention anticipée de peine ou de mesure;
+ le régime ordinaire fermé qui précède l'exécution en régime plus ouvert;
+ le régime de sécurité renforcée, notamment pour les très longues peines ou
 mesures (par ex. art. 123a de la Constitution fédérale et les dispositions de
 la loi fédérale du 21 décembre 2007 modifiant le CPS [Internement à vie des
 délinquants extrêmement dangereux], aussi longtemps qu'un autre
 établissement n'a pas été réalisé en Suisse);
-le traitement institutionnel de la personne internée ayant des troubles
+ le traitement institutionnel de la personne internée ayant des troubles
 mentaux (art. 59, al. 3, CPS) qui ne peut pas encore être placée dans une
 section ouverte d’un établissement ouvert;
-les peines prononcées à l'encontre des personnes détenues dangereuses
+ les peines prononcées à l'encontre des personnes détenues dangereuses
 souffrant d'un grave trouble mental, qui devront par la suite exécuter une
 mesure d'internement (art. 64, al. 1, lettres a et b, CPS).
+3 Les personnes en détention avant jugement peuvent être également placées
 
-3
-
-Les personnes en détention avant jugement peuvent être également placées
 dans ce type d'établissements ou de sections (secteurs non concordataires).
-5
+7
 
 349.12
 
@@ -218,12 +250,12 @@ personnel au bénéfice d'une formation spécifique pour exécuter ces mesures
 thérapeutiques institutionnelles (art. 59 à 61 CPS) qui précéderont l'exécution
 d'une peine privative de liberté (art. 57, al. 2, CPS), sauf pour l'internement
 (art. 64, al. 2, CPS) et pour l’internement à vie (art. 64, al. 1bis, CPS), à savoir :
-les mesures thérapeutiques institutionnelles pour le traitement des troubles
+ les mesures thérapeutiques institutionnelles pour le traitement des troubles
 mentaux (art. 59 CPS);
-le traitement des addictions (art. 60 CPS);
-les mesures applicables aux jeunes adultes (art. 61 CPS);
-l’internement (art. 64, al. 1, lettres a et b, CPS) ;
-l’internement à vie (art. 64, al. 1bis, CPS).
+ le traitement des addictions (art. 60 CPS);
+ les mesures applicables aux jeunes adultes (art. 61 CPS);
+ l’internement (art. 64, al. 1, lettres a et b, CPS) ;
+ l’internement à vie (art. 64, al. 1bis, CPS).
 II. Etablissements mis à disposition
 Etablissements
 pour l'exécution
@@ -245,21 +277,20 @@ des mesures en régime fermé en Suisse latine, l'exécution de ces mesures se
 fait dans les établissements pénitentiaires, pour autant qu'ils soient dotés du
 personnel qualifié (art. 59, al. 3, CPS) ou en fonction d'accords avec des
 établissements appropriés des deux autres concordats pénitentiaires. La mise
-en service de l'établissement "Curabilis" (GE), à partir de 2013, permettra de
-combler cette lacune et complètera le dispositif du concordat latin.
-2
+en service de l'établissement "Curabilis" (GE) permet de combler cette lacune
+et complète le dispositif du concordat latin.13)
+2 Pour
 
-Pour le traitement des addictions (art. 60 CPS), chaque canton dispose,
+le traitement des addictions (art. 60 CPS), chaque canton dispose,
 dans une certaine mesure, d'établissements ou de places en milieu hospitalier
 ou para-hospitalier ouvert ou fermé, y compris pour les femmes. Néanmoins,
 les autorités d’application des sanctions pénales sont souvent confrontées à
 des difficultés pour y effectuer des placements.
-3
+3 Pour les mesures applicables aux jeunes adultes (art. 61 CPS), le canton du
 
-Pour les mesures applicables aux jeunes adultes (art. 61 CPS), le canton du
 Valais met à disposition un secteur distinct du Centre éducatif de Pramont.
 
-6
+8
 
 349.12
 
@@ -280,11 +311,11 @@ Les femmes condamnées exécutent en principe les sanctions pénales à la
 Prison de La Tuillière et à Riant Parc qui disposent de personnel qualifié (art.
 59, al. 3, CPS) ou dans d’autres sections ou établissements du concordat latin
 (annexe).
-3
-
 Des placements peuvent également être effectués dans d’autres
 établissements des deux autres concordats pénitentiaires (par exemple : à
 Hindelbank) ou dans d’autres établissements (hôpitaux, cliniques, etc.).
+3
+
 Etablissements
 mis à disposition
 pour les formes
@@ -294,9 +325,8 @@ dérogatoires
 Art. 8 1 Les formes d’exécution dérogatoires (art. 80 CPS) sont exécutées
 dans différents établissements des cantons partenaires au Concordat latin, en
 principe cités dans l’annexe.
-2
+2 Chaque canton met en plus à disposition un établissement approprié ou des
 
-Chaque canton met en plus à disposition un établissement approprié ou des
 places affectées à l'exécution des peines ou des mesures pour les personnes
 condamnées infirmes ou âgées qui ne peuvent pas être placées dans un
 établissement affecté à l'exécution des peines ou des mesures.
@@ -321,26 +351,22 @@ Art. 11 1 Le présent règlement abroge le règlement du 25 septembre 2008
 concernant la liste des établissements pour l'exécution des sanctions pénales
 privatives de liberté en force ou subies à titre anticipé.
 
-7
+9
 
 349.12
 
-2
+2 La
 
-La Conférence invite dès lors les gouvernements de la Suisse latine à
+Conférence invite dès lors les gouvernements de la Suisse latine à
 adapter par la suite leurs réglementations cantonales relatives aux lieux de
 détention ou aux établissements.
-3
+3 Le présent règlement entre en vigueur le 1 er janvier 2011.
+4 Il est publié sur le site internet de la Conférence et par chaque canton selon
 
-Le présent règlement entre en vigueur le 1er janvier 2011.
-
-4
-
-Il est publié sur le site internet de la Conférence et par chaque canton selon
 la procédure qui lui est propre.
 Suivent les signatures
 
-8
+10
 
 349.12
 
@@ -396,31 +422,34 @@ Etablissements
 
 Types et régimes de détention
 
-EPO, Orbe
+EPO, Orbe13)
 
 Isolement cellulaire à titre de sûreté – sécurité renforcée
 Exécution anticipée5) d'une sanction pénale4) ou exécution d’une
 sanction pénale4) dans la section fermée d'un établissement fermé
 (sécurité élevée) - Pénitencier
 
-9
+11
 
 349.12
+
+EPO, Orbe
+
+La Tuilière, Lonay13)
+
 Exécution anticipée5) d’une sanction pénale4) ou exécution d’une
-4)
-sanction pénale dans la section fermée d’un établissement fermé
+sanction pénale4) dans la section fermée d’un établissement fermé
 (sécurité élevée) – Unité psychiatrique (art. 80 CPS)
 Exécution d’une sanction pénale4) dans la section fermée d’un
 établissement ouvert (sécurité normale) – La Colonie : section
 fermée
 Exécution d’une sanction pénale4) dans la section ouverte d’un
 établissement fermé (basse sécurité) – La Colonie : section ouverte
-La Tuilière, Lonay
-
 Détention avant jugement (ci-après : "DAJ")7)
 Détention dans un établissement DAJ en attente de placement en
-9
-exécution de sanction pénale
+exécution de sanction pénale9)
+DAJ ou EAP avec occupation régulière et encadrée de la personne
+détenue par du personnel
 Exécution de courtes peines8)
 Régime de semi-détention
 Régime de journées séparées
@@ -432,51 +461,51 @@ mère
 Exécution d’une sanction pénale4) (mère et enfant) : complément
 par enfant
 DAJ7) (mère et enfant) : tarif pour la mère
-DAJ7) (mère et enfant) : complément par enfant
+DAJ ou EAP avec occupation régulière et encadrée de la personne
+détenue par du personnel (mère et enfant) : tarif pour la mère
+DAJ7) ou EAP (mère et enfant) : complément par enfant
 Unité psychiatrique (art. 80 CPS) – DAJ hommes
 
-Le Tulipier, Morges (jusqu'à sa
-réaffectation)
+…14)
 
-Régime de semi-détention
-Régime de travail externe
+…
 
-Salles d'arrêts, Lausanne
-(jusqu'à sa réaffectation)
+…14)
 
-Régime de semi-détention
-Régime de journées séparées
+…
 
-"Simplon, Lausanne" (mise en
-service probable dès 2012)
+"Simplon", Lausanne13)
 
 Régime de travail externe
 Régime de semi-détention
+Journées séparées
 
-La Croisée, Orbe
+La Croisée, Orbe13)
 
 DAJ7)
 Détention dans un établissement DAJ en attente de placement en
 exécution de sanction pénale4)
-Détention dans un établissement DAJ avec occupation régulière et
-encadrée de la personne détenue par du personnel
+DAJ ou EAP avec occupation régulière et encadrée de la personne
+détenue par du personnel
 Exécution de courtes peines8)
 
-Bois-Mermet, Lausanne
+Bois-Mermet, Lausanne13)
 
 DAJ7)
 Détention dans un établissement DAJ en attente de placement en
-4)
-exécution de sanction pénale
-Détention dans un établissement DAJ avec occupation régulière et
-encadrée de la personne détenue par du personnel
+exécution de sanction pénale4)
+DAJ ou EAP avec occupation régulière et encadrée de la personne
+détenue par du personnel
 Exécution de courtes peines8)
-Régime de journées séparées
 
-10
+12
 
 349.12
+Bois-Mermet, Lausanne
+
+Régime de journées séparées
 Régime de travail et de logement externes
+
 AD
 
 Arrêts domiciliaires
@@ -498,8 +527,7 @@ Les Iles, Sion
 
 Détention avant jugement (ci-après : "DAJ")7)
 Détention dans un établissement DAJ en attente de placement en
-11)
-exécution de sanction pénale
+exécution de sanction pénale11)
 Détention dans un établissement DAJ avec occupation régulière et
 encadrée de la personne détenue par du personnel
 Exécution d'une sanction pénale4) dans la section fermée d'un
@@ -532,29 +560,31 @@ Régime de semi-détention
 Régime de travail externe
 Régime de travail et de logement externes
 
-11
+13
 
 349.12
 
-Pramont, Granges
+Pramont, Granges13)
 
 Jeunes adultes (art. 61 CPS)
 Jeunes adultes (art. 61 CPS) – régime de travail externe
+Jeunes adultes (art. 61 CPS) – régime de travail et de logement
+externes
 
 Canton de Neuchâtel
 Etablissements
-EEP "Bellevue", Gorgier
 
 Types et régimes de détention
-5)
-Exécution anticipée d'une sanction pénale (ci-après : "EAP") ou
-4)
-exécution d’une sanction pénale dans la section fermée d'un
-établissement fermé (sécurité élevée) - Pénitencier
 
+EEP "Bellevue", Gorgier
+
+Exécution anticipée5) d'une sanction pénale (ci-après : "EAP") ou
+exécution d’une sanction pénale4) dans la section fermée d'un
+établissement fermé (sécurité élevée) - Pénitencier
 Exécution d'une sanction pénale4) dans la section fermée d'un
 établissement fermé (sécurité élevée)
 Régime de travail externe
+
 ED La Promenade,
 La Chaux-de-Fonds
 
@@ -584,7 +614,7 @@ Etablissements
 
 Types et régimes de détention
 
-Champ-Dollon, Thônex
+Champ-Dollon, Puplinge13)
 
 Détention avant jugement (ci-après : DAJ)7)
 Détention dans un établissement DAJ en attente de placement en
@@ -598,16 +628,7 @@ Unité carcérale hospitalière
 
 Prestations sécuritaires uniquement (art. 80 CPS)
 
-Unité carcérale psychiatrique
-(UCP), Genève
-
-Prestations sécuritaires uniquement (art. 80 CPS)
-
-La Pâquerette, Champ-Dollon
-
-Exécution d'une sanction pénale4) à La Pâquerette
-
-12
+14
 
 349.12
 
@@ -636,31 +657,26 @@ Régime de travail et de logement externes
 
 Villars, Genève
 
-4)
-Exécution d'une sanction pénale dans la section ouverte d'un
+Exécution d'une sanction pénale4) dans la section ouverte d'un
 établissement fermé (basse sécurité)
-
 Régime de journées séparées
 Exécution de courtes peines8)
 Régime de semi-détention
 Régime de travail externe
 Régime de travail et de logement externes
-Favra, Thônex
+
+…14)
+
+…
+
+La Brenaz 1, Puplinge13)
 
 Exécution d'une sanction pénale4) dans un établissement fermé
 (section fermée)
 Exécution de courtes peines8)
 
-La Brenaz 1, Thônex et par la
-suite La Brenaz 2
-(à partir de 2012)
 Riant-Parc, Genève
 
-4)
-
-Exécution d'une sanction pénale dans un établissement fermé
-(section fermée)
-Exécution de courtes peines8)
 Détention avant jugement (ci-après : "DAJ")7)
 DAJ (mère et enfant) : tarif pour la mère
 DAJ (mère et enfant) : complément par enfant
@@ -671,21 +687,33 @@ Exécution de courtes peines8)
 Régime de journées séparées
 Régime de semi-détention
 Régime de travail externe
+Régime de travail et de logement externes
 
-13
+15
 
 349.12
-Régime de travail et de logement externes
+
 AD
 
 Arrêts domiciliaires
 
-Curabilis, Thônex (mise en
-service probable dès 2013)
+Curabilis, Puplinge (mise en
+service dès 2014)13)
 
 Mesures thérapeutiques institutionnelles et internements selon les
 art. 59, 60 et 64 CPS dans un établissement d'exécution des
 mesures
+Exécution d'une sanction pénale dans la section fermée d'un
+établissement fermé (sécurité élevée)
+
+Unité carcérale psychiatrique
+(UCP)
+
+Prestations sécuritaires uniquement (art. 80 CPS)
+
+La Pâquerette
+
+Exécution d'une sanction pénale à La Pâquerette
 
 Canton du Jura
 Etablissements
@@ -694,15 +722,13 @@ Types et régimes de détention
 
 Porrentruy
 
-Détention avant jugement (ci-après : "DAJ")
-
-7)
-
+Détention avant jugement (ci-après : "DAJ")7)
 Détention dans un établissement DAJ en attente de placement en
 exécution de sanction pénale
 Détention dans un établissement DAJ avec occupation régulière et
 encadrée de la personne détenue par du personnel
 Exécution de courtes peines8)
+
 L'Orangerie, Porrentruy
 
 Régime de travail externe
@@ -712,48 +738,51 @@ Régime de travail et de logement externes
 
 Canton du Tessin
 Etablissements
-La Stampa, Lugano
 
 Types et régimes de détention
-5)
-Exécution anticipée d'une sanction pénale (ci-après : "EAP") ou
+
+La Stampa, Lugano
+
+Exécution anticipée5) d'une sanction pénale (ci-après : "EAP") ou
 exécution d'une sanction pénale4) dans la section fermée d'un
 établissement fermé (sécurité élevée)
-
 Exécution d'une sanction pénale4) dans la section fermée d'un
 établissement fermé (sécurité élevée)
+
 Le Stampino, Lugano
 
-4)
-Exécution d'une sanction pénale dans la section ouverte d'un
+Exécution d'une sanction pénale4) dans la section ouverte d'un
 établissement ouvert (basse sécurité)
-
 Régime de semi-détention
 Régime de travail externe
 Régime de travail externe avec prise en charge
 socioprofessionnelle au sein de l'établissement
+
 Torricella
 
-4)
-Exécution d'une sanction pénale dans la section ouverte d'un
+Exécution d'une sanction pénale4) dans la section ouverte d'un
 établissement ouvert (basse sécurité)
-
 Régime de semi-détention
 Régime de travail externe
+
+16
+
+349.12
+
+Torricella
+
 Régime de travail externe avec prise en charge
 socioprofessionnelle au sein de l'établissement
+
 La Farera, Lugano
 
 DAJ7)
 Régime de journées séparées
-
-14
-
-349.12
 Détention dans un établissement DAJ en attente de placement en
 exécution de sanction pénale
 Détention dans un établissement DAJ avec occupation régulière et
 encadrée de la personne détenue par du personnel
+
 AD
 
 Arrêts domiciliaires
@@ -761,43 +790,32 @@ Arrêts domiciliaires
 Suivent les signatures
 
 1)
-2)
-3)
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-9)
-10)
-
-11)
 
 RSJU 349.1
 RSJU 321.1
-RSJU 349.12
-Par sanction pénale, on entend peine ou mesure (mesures thérapeutiques
-institutionnelles [art. 59 et 60 CPS ainsi que 61 CPS pour les jeunes adultes] et
-internements [art. 64, al. 1 et 1bis, CPS]).
-L’exécution anticipée d’une peine ou d’une mesure est régie par l’art. 236 CPP, en
-vigueur depuis le 1er janvier 2011.
-Ce foyer accueille également des personnes privées de liberté à des fins d’assistance
-(art. 397a ss CCS).
-La détention avant jugement est définie par l’art. 110, al. 7, CPS (cf. art. 4 de la Décision
+4) Par sanction pénale, on entend peine ou mesure (mesures thérapeutiques institutionnelles
+[art. 59 et 60 CPS ainsi que 61 CPS pour les jeunes adultes] et internements [art. 64, al. 1
+et 1bis, CPS]).
+5) L’exécution anticipée d’une peine ou d’une mesure est régie par l’art. 236 CPP, en vigueur
+depuis le 1er janvier 2011.
+6) Ce foyer accueille également des personnes privées de liberté à des fins d’assistance (art.
+397a ss CCS).
+7) La détention avant jugement est définie par l’art. 110, al. 7, CPS (cf. art. 4 de la Décision
 B-2/15).
-Peine(s) ou solde de peine(s) à exécuter dont la durée n'excède pas 6 mois.
-Longues peines et mesures thérapeutiques institutionnelles ainsi que les internements.
-Longues peines et mesures thérapeutiques institutionnelles ainsi que les internements,
-en cas de risque de fuite, risque de collusion ou risque d’agression.
-En prévision : réaffectation de certains bâtiments ou d’une partie d'un bâtiment (projet
+8) Peine(s) ou solde de peine(s) à exécuter dont la durée n'excède pas 6 mois.
+9) Longues peines et mesures thérapeutiques institutionnelles ainsi que les internements.
+10) Longues peines et mesures thérapeutiques institutionnelles ainsi que les internements, en
+cas de risque de fuite, risque de collusion ou risque d’agression.
+11) En prévision : réaffectation de certains bâtiments ou d’une partie d'un bâtiment (projet
 adopté par la CLDJP).
+12) RSJU 341.1
+13) Nouvelle teneur selon la modification du 31 décembre 2013, en vigueur depuis le
+1er janvier 2014
+14) Abrogé par la modification du 31 décembre 2013, en vigueur depuis le 1 er janvier 2014
+2)
 
-15
+17
 
 349.12
 
-16
+18
