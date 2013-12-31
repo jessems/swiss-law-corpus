@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/178003/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -323,22 +323,20 @@ gré est soumise aux dispositions relatives à l’expropriation pour cause d’
 affectées aux interventions décidées par ces services.
 
 § 2 Financement (fonds cantonal de renaturation) (21)
-Art. 46(21) Principe
-1 Le programme de renaturation tel que prévu à l’article 109 est à la charge de l’Etat. Il est financé par le budget des grands travaux (loi sur la gestion administrative et financière de
-l’Etat de Genève, du 7 octobre 1993), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation.
-2 Le montant annuel alloué à cette fin dans le cadre du budget des grands travaux est d’au moins 10 millions de francs.
+Art. 46(34) Principe
+1 Le programme de renaturation tel que prévu à l'article 109 est à la charge de l'Etat. Il est financé en application des procédures budgétaires ordinaires prévues par la loi sur la
+gestion administrative et financière de l'Etat, du 4 octobre 2013, selon une priorité définie par le Conseil d'Etat, et par le fonds cantonal de renaturation.
+2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 Art. 47(21) Fonds cantonal de renaturation
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
 que celui de l’assistance à maîtrise d’œuvre, au moyen :
-a) des contributions de l’Etat inscrites au budget annuel;
+a) des attributions budgétaires annuelles de l'Etat; (34)
 b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
 c) des redevances perçues en vertu de l’article 32, alinéa 5, de la présente loi;
 d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
 
-Art. 48(21) Budget
-1 Le budget du financement spécial est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat.
-2 Les mouvements du financement spécial doivent figurer chaque année au rapport annuel de gestion du Conseil d’Etat.
+Art. 48(34)
 [Art. 49, 50, 51, 52] (21)
 
 Titre V(21) Evacuation et traitement des eaux
@@ -416,8 +414,8 @@ Art. 62(19) Déclaration d’utilité publique
 1 L’aliénation des droits et immeubles nécessaires à l’établissement des réseaux d’assainissement et des installations de traitement des eaux prévus aux plans régionaux et généraux
 d’évacuation des eaux, approuvés par le Conseil d’Etat, est déclarée d’utilité publique, au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du
 10 juin 1933.
-
 2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
+
 pour cause d’utilité publique.
 Art. 63(19) Entretien des réseaux d’assainissement sur terrains privés
 Les propriétaires sont tenus de tolérer les travaux d’entretien et de réparation pour les réseaux publics d’assainissement sis sur leurs terrains. Demeure réservée la réparation des
@@ -489,8 +487,8 @@ l’inobservation des prescriptions légales et réglementaires.
 [Art. 79, 80, 81, 82, 83] (19)
 
 Chapitre IV(19) Financement
-
 § 1 Financement (Fonds cantonal d’assainissement des eaux) (15)
+
 Art. 84(25) Principe
 1 L'établissement, la transformation, l'entretien et l'exploitation du réseau primaire tels que définis à l'article 57, sont à la charge des Services industriels. Le financement est assuré par
 des taxes annuelles d'épuration, perçues auprès des propriétaires d'immeubles.
@@ -573,9 +571,9 @@ réservées.
 3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux
 différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels.
 4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le
-
 rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la
 commission interne du personnel instituée à l’alinéa 6 ci-après.
+
 5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33).
 6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7
 représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
@@ -656,7 +654,6 @@ conformes aux prescriptions légales.
 3 Il est tenu compte, dans la fixation de l’amende, du degré de gravité de l’infraction.
 Art. 123 Procès-verbaux
 1 Les amendes sont infligées par l’autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits.
-
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 
 Chapitre III Recouvrement des frais, participations et contributions
@@ -727,8 +724,8 @@ La part de la taxe provisoire d’épuration attribuée aux communes par le règ
 application du titre IV.
 Art. 154 Autorisations et concessions
 Toutes les autorisations et concessions accordées antérieurement à la présente loi restent en vigueur.
-
 Art. 154A(21) Constructions en zones de danger dû aux crues
+
 Pour les constructions et installations existantes dûment autorisées, situées en zones de danger élevé ou moyen au sens de l’article 14 de la présente loi et présentant un déficit
 flagrant de protection, le département(33) prend, selon les possibilités, les mesures adaptées pour protéger les biens et les personnes contre les dangers dus aux crues.
 Art. 154B(21) Carte des surfaces inconstructibles
@@ -827,6 +824,7 @@ a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 32. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1)
 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3,
 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
+34. n.t. : 46, 47/a; a. : 48
 
 19.04.1963 31.05.1963
 06.12.1968 01.03.1969
@@ -866,3 +864,4 @@ a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 27.05.2011 27.09.2011
 15.05.2012 15.05.2012
 03.06.2013 03.06.2013
+04.10.2013 01.01.2014
