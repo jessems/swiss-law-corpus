@@ -4,21 +4,21 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Verordnung des BLV vom 27. August 2008 über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung)"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20081001-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des BVET
-über die Haltung von Nutztieren und Haustieren
+Verordnung des BLV
+über die Haltung von Nutztieren und Haustieren1
 
 455.110.1
 
-vom 27. August 2008 (Stand am 1. Oktober 2008)
+vom 27. August 2008 (Stand am 1. Januar 2014)
 
-Das Bundesamt für Veterinärwesen,
-gestützt auf Artikel 209 Absatz 1 der Tierschutzverordnung vom 23. April 20081
-(TSchV),
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
+gestützt auf Artikel 209 Absatz 1 der Tierschutzverordnung vom 23. April 20082
+(TSchV),3
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
@@ -49,21 +49,29 @@ minimalen Stegbreiten für perforierte Böden für Rinder der verschiedenen Gewi
 2 Perforierte Schwemmkanalabdeckungen wie T-Stabroste oder Wabenroste dürfen
 
 nicht grossflächig, sondern nur in Elementbreite eingesetzt werden.
+
+AS 2008 4325
+1
+Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3787).
+2
+SR 455.1
+3
+Fassung gemäss Ziff. I der V des BLV vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3787).
+
+1
+
+455.110.1
+
+Natur- und Heimatschutz
+
 3 Rundstabroste dürfen in neu eingerichteten Ställen nicht in Laufställen oder Lauf-
 
 höfen eingesetzt werden.
 4 Yaks dürfen nicht auf Betonflächenrosten und Lochböden gehalten werden.
 
-AS 2008 4325
-1
-SR 455.1
-
-1
-
-455.110.1
 Art. 4
-
-Natur- und Heimatschutz
 
 Perforierte Böden für Schweine
 
@@ -120,16 +128,15 @@ festgelegten Flächen aufweisen.
 
 werden, so ist bei extremer Witterung durch geeignete Massnahmen sicherzustellen,
 dass dem Ruhe- und Schutzbedarf der Tiere entsprochen wird.
-3 Böden in Bereichen, in denen sich Tiere vorwiegend aufhalten, dürfen nicht moras-
-
-tig und nicht erheblich mit Kot oder Harn verunreinigt sein.
-
 2
 
-Haltung von Nutztieren und Haustieren
+Haltung von Nutztieren und Haustieren. V des BLV
 
 455.110.1
 
+3 Böden in Bereichen, in denen sich Tiere vorwiegend aufhalten, dürfen nicht moras-
+
+tig und nicht erheblich mit Kot oder Harn verunreinigt sein.
 4 Futter, das ergänzend zur Weide zur Verfügung gestellt wird, muss den üblichen
 
 Qualitäts- und Hygieneanforderungen genügen. Nötigenfalls sind dazu geeignete
@@ -154,8 +161,16 @@ werden.
 stallt werden und in den ersten beiden Wochen nach der Geburt jederzeit Zugang zu
 einer Unterkunft haben.
 
-3. Abschnitt: Auslaufjournal
+3. Abschnitt: Auslauf4
+Art. 7a5
+
+Winterfütterungsperiode
+
+Als Winterfütterungsperiode gilt der Zeitraum vom 1. November bis zum 30. April.
 Art. 8
+
+Auslaufjournal6
+
 1 Der Auslauf für angebunden gehaltene Rinder und Ziegen sowie für Pferde ist
 
 spätestens nach drei Tagen im Journal einzutragen.
@@ -166,6 +181,24 @@ werden.
 
 ernd Auslauf gewährt, so muss im Auslaufjournal nur am ersten und letzten Tag
 dieser Zeitspanne eine entsprechende Eintragung gemacht werden.
+
+4
+5
+6
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3787).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3787).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3787).
+
+3
+
+455.110.1
+
+Natur- und Heimatschutz
+
 4 Für Pferde mit dauerndem Zugang zu einer Auslauffläche, die die Mindestabmes-
 
 sung nach Anhang 1 Tabelle 7 Ziffer 31 TSchV aufweist, muss kein Auslaufjournal
@@ -174,12 +207,6 @@ geführt werden.
 
 TSchV müssen mit Bezeichnung des Grundes und für die Buchstaben c und d unter
 Angabe von Ort und Anlass eingetragen werden.
-
-3
-
-455.110.1
-
-Natur- und Heimatschutz
 
 3. Kapitel: Rinder
 1. Abschnitt: Kälberhaltung
@@ -222,11 +249,17 @@ Anbindevorrichtungen
 
 a.
 
+4
+
 genügend Spiel der Anbindung in Längsrichtung, damit ein arttypisches
 Aufstehen und Abliegen sowie Zurücktreten des Rindes für das Koten und
 Harnen möglich sind;
 
+Haltung von Nutztieren und Haustieren. V des BLV
+
 b.
+
+455.110.1
 
 genügend Spiel der Anbindung in der Vertikalen, damit das stehende Rind
 den Kopf aufrecht halten kann und beim Sich-Lecken möglichst wenig eingeschränkt ist.
@@ -234,14 +267,7 @@ den Kopf aufrecht halten kann und beim Sich-Lecken möglichst wenig eingeschrän
 2 Starre Halsrahmen und Federstahlhalsrahmen dürfen nicht neu eingerichtet wer-
 
 den. Defekte Halsrahmen dieser Art sind durch geeignete Anbindesysteme zu ersetzen.
-
-4
-
-Haltung von Nutztieren und Haustieren
-
 Art. 13
-
-455.110.1
 
 Auslauf für angebunden gehaltene Zuchtstiere
 
@@ -291,6 +317,12 @@ Liegeboxen
 1 In Abhängigkeit von der nach Anhang 1 Tabelle 1 Ziffern 322 und 323 TSchV
 
 vorgegebenen Gesamtlänge der Liegeboxen muss in neu eingerichteten Ställen die
+5
+
+455.110.1
+
+Natur- und Heimatschutz
+
 Liegefläche zwischen Kotkante und Bugkante die in Anhang 3 genannte Mindestlänge aufweisen.
 2 Die Bodenfreiheit zwischen der Liegefläche und dem Trennbügel muss für Rinder
 
@@ -299,12 +331,6 @@ mit mehr als 400 kg Körpergewicht mindestens 40 cm betragen.
 
 Bugkante und Bodenniveau des Kopfraumes dürfen die Liegefläche um nicht mehr
 als 10 cm überragen.
-5
-
-455.110.1
-
-Natur- und Heimatschutz
-
 4 Gegenständige
 
 Boxen müssen bei der Verwendung von starren Nackenrohren
@@ -356,7 +382,14 @@ Art. 19
 Tränkezapfen
 
 Tränkezapfen oder Tränkenippel zur Wasseraufnahme dürfen nicht eingesetzt werden.
+
+6
+
+Haltung von Nutztieren und Haustieren. V des BLV
+
 Art. 20
+
+455.110.1
 
 Abkalbebucht
 
@@ -364,12 +397,6 @@ Das besondere Abteil zum Abkalben (Abkalbebucht) ist als eingestreute Laufbucht
 auszuführen. Sie muss mindestens 10 m2 gross sein und eine Breite von mindestens
 2,5 m aufweisen. Wird in Gruppen abgekalbt, so muss die Fläche pro Tier 10 m2
 betragen.
-
-6
-
-Haltung von Nutztieren und Haustieren
-
-455.110.1
 
 4. Abschnitt: Spezifische Anforderungen für Wasserbüffel und Yaks
 Art. 21
@@ -428,16 +455,16 @@ Vom Verzinken herrührende Gräte müssen abgeschliffen sein.
 5 Die Abstände zwischen den Trogunterteilungen von Fütterungssystemen müssen
 
 so gross sein, dass die Schnauze der Tiere dazwischen ausreichend Platz hat. Als
-Trogunterteiler gelten Stäbe, die im Trogbereich angebracht sind und nicht über den
-Trogrand ragen. Als Mindestabstände sind bei Ferkeln bis 25 kg 15 cm und bei
-Mastschweinen ab 25 kg 20 cm einzuhalten.
-
 7
 
 455.110.1
-Art. 24
 
 Natur- und Heimatschutz
+
+Trogunterteiler gelten Stäbe, die im Trogbereich angebracht sind und nicht über den
+Trogrand ragen. Als Mindestabstände sind bei Ferkeln bis 25 kg 15 cm und bei
+Mastschweinen ab 25 kg 20 cm einzuhalten.
+Art. 24
 
 Beschäftigung
 
@@ -488,7 +515,14 @@ muss das Material bodendeckend vorhanden sein.
 
 bereich der Sau und der Ferkel täglich mit Langstroh, Strohhäcksel, Chinaschilf oder
 entstaubten Hobelspänen eingestreut werden.
+
+8
+
+Haltung von Nutztieren und Haustieren. V des BLV
+
 Art. 27
+
+455.110.1
 
 Schutz vor Kälte
 
@@ -496,10 +530,6 @@ Schutz vor Kälte
 
 Liegebereich wärmegedämmt, ausreichend eingestreut oder mit einer Heizung
 versehen sein:
-8
-
-Haltung von Nutztieren und Haustieren
-
 a.
 
 24 °C für Ferkel bis zum Absetzen;
@@ -510,13 +540,11 @@ b.
 
 c.
 
-15 °C für Schweine von 25−60 kg;
+15 °C für Schweine von 2560 kg;
 
 d.
 
 9 °C für Schweine ab 60 kg.
-
-455.110.1
 
 2 Die Temperatur im Ferkelnest muss in den ersten drei Tagen nach der Geburt
 
@@ -559,7 +587,6 @@ führt werden.
 3 Bei Schafen, die dauernd im Freien gehalten werden, muss die Schur zeitlich so
 
 erfolgen, dass die Dicke des Vlieses an die Witterungsverhältnisse angepasst ist.
-
 9
 
 455.110.1
@@ -618,7 +645,7 @@ Gehege ohne Einstreu dürfen nur in Räumen verwendet werden, in denen im Tierbe
 
 10
 
-Haltung von Nutztieren und Haustieren
+Haltung von Nutztieren und Haustieren. V des BLV
 
 455.110.1
 
@@ -636,7 +663,7 @@ Anhang 1
 (Art. 3 Abs. 1 und 4 Abs. 1)
 
 Spaltenweiten und Lochgrössen für perforierte Böden
-12 Rinder
+17 Rinder
 Perforierter Boden
 
 Gewichtskategorie
@@ -680,7 +707,7 @@ Laufhöfen
 
 Die Wabenlänge darf maximal 90 mm betragen.
 
-2
+7
 
 AS 2009 5389
 
@@ -691,7 +718,7 @@ AS 2009 5389
 
 455.110.1
 
-Haltung von Nutztieren und Haustieren
+Haltung von Nutztieren und Haustieren. V des BLV
 
 2 Schweine
 Perforierter Boden
@@ -919,7 +946,7 @@ Bei weiblichen Ziegen ist das Gewicht bei Nichtträchtigkeit massgebend.
 
 455.110.1
 
-Haltung von Nutztieren und Haustieren
+Haltung von Nutztieren und Haustieren. V des BLV
 
 Anhang 3
 (Art. 16 Abs. 1)
