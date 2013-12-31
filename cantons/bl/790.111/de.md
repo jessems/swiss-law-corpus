@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/14907/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/14909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 27.165 vom 18. September 1979
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
 GS 27.166 vom 18. September 1979
 Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
-90 - 1.1.2013
+92 - 1.1.2014
 
 2
 
@@ -111,7 +111,7 @@ Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 
-90 - 1.1.2013
+92 - 1.1.2014
 
 4
 
@@ -176,7 +176,7 @@ Verordnung über das Naturschutzgebiet "Widenhölzli", Gemeinde Reigoldswil
 GS 34.905 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
 Reigoldswil und Titterten
-90 - 1.1.2013
+92 - 1.1.2014
 
 6
 
@@ -193,7 +193,7 @@ Verordnung über das Naturschutzgebiet "Bürtenflue-Ängiberg", Lauwil und
 Reigoldswil
 GS 34.892 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Sonnenberg", Maisprach
-GS 34.896 vom 25. März 2003
+GS 34.897 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
 GS 35.495 vom 15. März 2005
 Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
@@ -240,7 +240,7 @@ Verordnung über das Naturschutzgebiet "Neuligen", Anwil
 GS 36.1254 vom 24. November 2009
 Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
 
-90 - 1.1.2013
+92 - 1.1.2014
 
 8
 
@@ -303,7 +303,7 @@ Verordnung über das Naturschutzgebiet "Brunnhollen", Röschenz
 GS 37.796 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Forstweid", Röschenz
 
-90 - 1.1.2013
+92 - 1.1.2014
 
 10
 
@@ -344,13 +344,16 @@ GS 37.1236 vom 18. Dezember 2012
 Verordnung über das Naturschutzgebiet "Strickhübel", Röschenz
 GS 38.0026 vom 22. Januar 2013
 Verordnung über das Naturschutzgebiet "Roti Flue - Dübach", Rothenfluh
+GS 38.0333 vom 3. Dezember 2013
+Verordnung über das Naturschutzgebiet "Zigflue", Oltingen.
 
-90 - 1.1.2013
+92 - 1.1.2014
 
 12
 
 790.111
 
+Vademekum
 Erlasstitel
 
 Verordnung
@@ -371,11 +374,11 @@ Erlass-Datum
 
 In Kraft seit
 
-12. März 2001
+19.02.2001
 
 Inkrafttreten der
 letzten Änderung
 
-1. März 2013
+1. Januar 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
