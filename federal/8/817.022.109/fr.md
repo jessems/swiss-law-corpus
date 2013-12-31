@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20101101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les protéines végétales et leurs dérivés
 
 817.022.109
 
-du 23 novembre 2005 (Etat le 1er novembre 2010)
+du 23 novembre 2005 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -60,8 +60,8 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4965).
 4
-Introduite par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
+Introduite par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4639).
 
 1
 
@@ -105,7 +105,6 @@ Produits de mouture
 
 l’amidon de plantes non graminées, des légumineuses ou des graines oléagineuses
 broyés mécaniquement. Ils peuvent être soumis à un traitement supplémentaire. 7
-
 2 Selon le procédé de fabrication, on distingue:
 
 a.
@@ -141,7 +140,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4639).
 
-Céréales, légumineuses, protéines végétales et leurs dérivés
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
 
 817.022.109
 
@@ -154,7 +153,7 @@ f.
 
 le fin finot: semoule moulue fine et nettoyée;
 
-g.9 la farine: grains et parties de grains finement moulus dont la plupart des particules ont une grosseur inférieure à 180 μm;
+g.9 la farine: grains et parties de grains finement moulus dont la plupart des particules ont une grosseur inférieure à 180 m;
 h.
 
 la plantule: embryon du grain contenant les matières grasses et les protéines,
@@ -264,8 +263,8 @@ Art. 11
 1 La teneur en eau des produits de mouture ne peut excéder 15,5 % masse. L’al. 5,
 
 let. a, est réservé. 15
-
 2 Les farines normales doivent présenter les teneurs suivantes en sels minéraux
+
 (teneur en cendres), rapportées à la matière sèche:
 
 12
@@ -275,8 +274,8 @@ let. a, est réservé. 15
 
 4
 
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4639).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4639).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
@@ -284,7 +283,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4639).
 
-Céréales, légumineuses, protéines végétales et leurs dérivés
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
 
 a.
 
@@ -313,12 +312,12 @@ au minimum 1,70 % masse
 817.022.109
 
 3 Pour faciliter la panification, il est admis d’incorporer à la farine normale, jusqu’à
+
 concurrence de 5 % masse, des ingrédients tels qu’épeautre, seigle, farines de gonflement, gluten, germes de blé, farine de malt enzymatiquement active, poudre
 d’acérola ou tout autre ingrédient naturellement riche en acide ascorbique. 16
 4 La poudre d’acérola peut contenir à titre de support des ingrédients tels qu’amidon
 
 ou maltodextrine, jusqu’à concurrence de 70 % masse. 17
-
 5 Les amidons doivent satisfaire aux exigences suivantes:
 
 a.
@@ -335,8 +334,10 @@ Traitements
 
 Art. 12
 1 Le traitement des céréales (p. ex. le riz et l’orge) avec du sucre d’amidon, des
+
 graisses ou des huiles comestibles est admis jusqu’à 0,8 % masse.
 2 Il est interdit de blanchir la farine et de traiter les produits de mouture avec des gaz
+
 nitreux, des composés halogènes oxygénés, des persulfates ou d’autres substances
 dégageant de l’oxygène, avec du chlore ou des substances dégageant du chlore, ou
 avec des composés ayant des propriétés semblables.
@@ -383,7 +384,6 @@ Art. 13a
 
 four ou par des procédés analogues (par ex. extrusion) à partir de produits de mouture et d’autres ingrédients tels que des céréales, des légumineuses, de l’amidon, des
 sucres, des matières grasses, des œufs ou des composants de l’œuf.
-
 2 Ils sont classés dans les sous-groupes suivants:
 
 a.
@@ -407,13 +407,6 @@ Définitions
 male, d’eau, de sel comestible, de levure de boulangerie ou de levain-chef.
 2 Le pain spécial est:
 
-20
-21
-22
-23
-
-6
-
 a.
 
 du pain additionné d’autres ingrédients tels que lait, matières grasses, fruits
@@ -424,20 +417,31 @@ b.
 de la pâte cuite au four, obtenue à partir de farine spéciale, additionnée ou
 non d’ingrédients tels que lait, matières grasses, fruits ou fibres alimentaires.23
 
+Art. 1524
+
+20
+21
+22
+23
+24
+
+6
+
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4639).
-Introduite par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
+Introduite par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4639).
 Anciennement Section 1.
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4965).
+Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4965).
 
-Céréales, légumineuses, protéines végétales et leurs dérivés
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
+
+Art. 16
 
 817.022.109
-
-Art. 1524
-Art. 16
 
 Dénomination spécifique
 
@@ -481,20 +485,6 @@ Indications complémentaires
 Si du pain est fabriqué à partir de farine normale à laquelle ont été incorporés des
 ingrédients visés à l’art. 11, al. 3, ces derniers, y compris les ingrédients naturellement riches en acide ascorbique, doivent figurer sur la liste des ingrédients.
 
-24
-25
-
-Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4965).
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-
-7
-
-817.022.109
-
-Denrées alimentaires et objets usuels
-
 Section 3
 Articles de petite boulangerie et articles de biscuiterie et de biscotterie26
 Art. 1827
@@ -505,10 +495,26 @@ Définition
 
 cuisson au four, grillage, séchage ou par des procédés analogues (par ex. extrusion)
 à partir de pâtes ou de masses en utilisant des céréales, des fruits indéhiscents contenant de l’amidon de plantes non graminées ou des produits de mouture, de l’amidon,
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
+Anciennement Section 2. Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en
+vigueur depuis le 1er nov. 2010 (RO 2010 4639).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
+
+7
+
+817.022.109
+
+Denrées alimentaires et objets usuels
+
 des matières grasses et des sucres. Ils peuvent être additionnés d’ingrédients tels que
 lait, produits laitiers, cacao, chocolat, masse de couverture, masse de glaçage, miel,
 épices, noix ou préparations de fruits.
-
 2 Les articles de biscuiterie et de biscotterie sont des articles de petite boulangerie
 
 qui, entreposés de façon appropriée, se conservent au moins un mois.
@@ -527,14 +533,6 @@ du lait (graisse de beurre). L’addition de graisses ou d’huiles comestibles,
 margarine ou de minarine n’est pas admise, sauf pour le petit-beurre traditionnel. Le petit-beurre doit avoir une teneur en beurre d’au moins 25 g par
 kilogramme du produit fini, et la graisse de beurre doit représenter au moins
 20 % masse de la matière grasse totale;
-
-26
-27
-28
-29
-
-8
-
 c.
 
 œufs: 1 kg de la partie biscuit doit contenir au moins 100 g d’œufs complets
@@ -549,20 +547,7 @@ e.29
 céréales complètes: la part de farine doit contenir au moins 70 % masse de
 produit de mouture complet ou de produit de mouture complet spécial.
 
-Anciennement Section 2. Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en
-vigueur depuis le 1er nov. 2010 (RO 2010 4639).
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-
-Céréales, légumineuses, protéines végétales et leurs dérivés
-
 Art. 2030
-
-817.022.109
 
 Indications complémentaires
 
@@ -583,6 +568,23 @@ Définition
 
 Elles peuvent contenir des ingrédients tels qu’œufs, lait ou légumes.
 
+28
+29
+30
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
+
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
+
+817.022.109
+
 2 Les pâtes fraîches sont des pâtes non déshydratées ou seulement légèrement sé-
 
 chées lors de la fabrication. Elles peuvent être traitées à l’eau chaude ou à la vapeur
@@ -595,7 +597,9 @@ Art. 22
 Exigences
 
 1 La teneur en eau des pâtes sèches de toutes sortes ne peut dépasser 13 % masse.
-2 L’acidité titrable des pâtes sèches, à l’exception des pâtes aux œufs, ne peut dépasser 10 ml NaOH (1 mol/l) par 100 grammes.
+2 L’acidité titrable des pâtes sèches, à l’exception des pâtes aux œufs, ne peut dépas-
+
+ser 10 ml NaOH (1 mol/l) par 100 grammes.
 3 L’adjonction de protéines d’œufs de poule ou de gluten, de graisses ou d’huiles
 
 comestibles ainsi que de sel comestible est admise.
@@ -606,16 +610,12 @@ Dénomination spécifique
 1 Les produits désignés comme «pâtes» doivent être obtenus exclusivement à partir
 
 de produits de mouture de blé.
-
 2 Les pâtes fabriquées avec d’autres produits de mouture (p. ex. farine de seigle,
 
 d’orge, d’avoine, d’épeautre ou de soja) doivent porter, dans la dénomination spécifique, l’indication de la céréale utilisée.
 3 La dénomination spécifique doit mentionner l’adjonction de légumes ou d’autres
 
 ingrédients. Sont exceptés:
-
-30
-
 a.
 
 les ingrédients mentionnés à l’art. 22, al. 3;
@@ -628,28 +628,24 @@ c.
 
 le lait.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
+4 La dénomination spécifique peut mentionner les œufs («pâtes aux œufs») lorsque
+
+le produit contient au moins 135 g d’œufs en coquille ou d’œufs congelés ou 36 g
+d’œufs entiers secs par kilogramme de produit de mouture. Si on utilise des conserves d’œufs, le rapport entre blanc et jaune d’œuf devra être le même que pour l’œuf
+entier.
+5 La dénomination spécifique peut mentionner le lait («pâtes au lait»), lorsque le
+
+produit contient au moins 20 g de matière sèche provenant du lait par kilogramme de
+produit de mouture.
+6 Si des pâtes alimentaires aux œufs contiennent des œufs autres que ceux de poule,
+
+le genre des œufs ajoutés doit être indiqué dans la dénomination spécifique.
 
 9
 
 817.022.109
 
 Denrées alimentaires et objets usuels
-
-4 La dénomination spécifique peut mentionner les œufs («pâtes aux œufs») lorsque
-
-le produit contient au moins 135 g d’œufs en coquille ou d’œufs congelés ou 36 g
-d’œufs entiers secs par kilogramme de produit de mouture. Si on utilise des conserves d’œufs, le rapport entre blanc et jaune d’œuf devra être le même que pour l’œuf
-entier.
-
-5 La dénomination spécifique peut mentionner le lait («pâtes au lait»), lorsque le
-
-produit contient au moins 20 g de matière sèche provenant du lait par kilogramme de
-produit de mouture.
-
-6 Si des pâtes alimentaires aux œufs contiennent des œufs autres que ceux de poule,
-le genre des œufs ajoutés doit être indiqué dans la dénomination spécifique.
 
 Chapitre 5
 Tofu, tempeh et autres produits à base de protéines végétales31
@@ -658,9 +654,10 @@ Art. 24
 Tofu et tempeh32
 
 1 Le tofu est un produit, égoutté ou non, fabriqué à partir de fèves de soja et d’eau,
+
 avec addition d’un agent coagulant.
 2 Peuvent être utilisés les agents coagulants répertoriés dans l’annexe.
-3 ...33
+3 …33
 4 Le tempeh est un produit à base de fèves de soja, fermentées au moyen de cultures
 
 appropriées (p. ex. Rhizopus oligosporus). Il peut être fabriqué à partir de céréales.
@@ -671,7 +668,6 @@ Autres produits à base de protéines végétales
 1 Les autres produits à base de protéines végétales sont des produits fabriqués à
 
 partir de protéines de céréales ou de protéines de légumineuses et d’autres ingrédients d’origine exclusivement végétale, à l’exception des produits visés à l’art. 24.
-
 2 La
 
 dénomination spécifique est régie par l’art. 3 de l’ordonnance du DFI du
@@ -679,10 +675,32 @@ dénomination spécifique est régie par l’art. 3 de l’ordonnance du DFI du
 succédanés de viande peuvent porter une dénomination complémentaire telle que
 «escalope végétarienne», «burger végétarien», «ragoût végétarien», etc.
 
+Chapitre 6
+
+Pouding, crème
+
+Art. 2635
+
+Pouding, crème
+
+1 Le pouding et la crème sont des préparations pâteuses ou visqueuses obtenues à
+
+partir de produits de mouture, d’amidons, de lait et de produits laitiers, de matières
+grasses, d’œufs, de sucres, d’eau ou d’autres ingrédients.
+2 Ils peuvent contenir des ingrédients de saveur tels que fruits, jus de fruits, cacao,
+
+amandes ou noix moulues, fruits secs ou parties de fruits et épices.
+Art. 27
+
+Poudre pour pouding et poudre pour crème
+
+La poudre pour pouding et la poudre pour crème doivent donner, lorsqu’elles sont
+préparées selon le mode d’emploi, une denrée alimentaire conforme à l’art. 26.
 31
 32
 33
 34
+35
 
 10
 
@@ -693,36 +711,15 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4965).
 RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4639).
 
-Céréales, légumineuses, protéines végétales et leurs dérivés
-
-Chapitre 6
-
-Pouding, crème
-
-Art. 2635
-
-Pouding, crème
-
-817.022.109
-
-1 Le pouding et la crème sont des préparations pâteuses ou visqueuses obtenues à
-
-partir de produits de mouture, d’amidons, de lait et de produits laitiers, de matières
-grasses, d’œufs, de sucres, d’eau ou d’autres ingrédients.
-
-2 Ils peuvent contenir des ingrédients de saveur tels que fruits, jus de fruits, cacao,
-amandes ou noix moulues, fruits secs ou parties de fruits et épices.
-
-Art. 27
-
-Poudre pour pouding et poudre pour crème
-
-La poudre pour pouding et la poudre pour crème doivent donner, lorsqu’elles sont
-préparées selon le mode d’emploi, une denrée alimentaire conforme à l’art. 26.
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
 
 Chapitre 6a36
 Art. 27a
+
+817.022.109
 
 Graines oléagineuses
 
@@ -732,37 +729,60 @@ Par graines oléagineuses, on entend des semences de plantes sous forme de petit
 granulés, telles que les graines de colza, de tournesol, de lin, de pavot ou de sésame,
 qui servent principalement à produire des huiles végétales ou qui servent, sous forme
 entière ou broyée, d’ingrédients à d’autres denrées alimentaires.
-Art. 27b
+Art. 27b37
 
 Graines de Chia
 
 1 Les graines de Chia (Salvia hispanica) et les graines de Chia broyées peuvent être
 
-utilisées dans les articles de boulangerie, jusqu’à hauteur de 5 % dans le produit fini.
-2 Elles doivent être conformes aux caractéristiques décrites à l’annexe de la décision
+utilisées jusqu’à hauteur de 10 % dans le produit fini dans:
+a.
 
-2009/827/CE37.
+les articles de boulangerie;
+
+b.
+
+les céréales pour petit-déjeuner;
+
+c.
+
+les mélanges de fruits, de fruits à coque et de graines.
+
+2 Les graines de chia en tant que telles ne peuvent être vendues au consommateur
+
+que sous une forme préemballée.
+3 Il est nécessaire de prévoir un étiquetage supplémentaire des graines de chia pré-
+
+emballées pour informer le consommateur que l’apport journalier est limité à 15 g.
+4 Les
+
+graines de Chia doivent être conformes aux caractéristiques décrites à
+l’annexe I de la décision d’exécution 2013/50/UE38.
 
 Chapitre 7
 
 Modification de l’annexe
 
-Art. 28
-L’Office fédéral de la santé publique adapte régulièrement l’annexe de la présente
-ordonnance selon l’évolution des connaissances scientifiques et techniques ainsi que
-des législations des principaux partenaires commerciaux de la Suisse.
-35
+Art. 2839
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires adapte régulièrement l’annexe de la présente ordonnance selon l’évolution des connaissances
+scientifiques et techniques ainsi que des législations des principaux partenaires
+commerciaux de la Suisse.
+
 36
 37
+38
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4639).
-Décision 2009/827/CE de la Commission du 13 oct. 2009 autorisant la mise sur le marché
-de graines de Chia (Salvia hispanica) en tant que nouvel ingrédient alimentaire en
-application du règlement (CE) no 258/97 du Parlement européen et du Conseil, JO L 294
-du 11.11.2009, p. 14.
+39
+
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4639).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4975).
+D d’exécution 2013/50/UE de la Commission du 22 janvier 2013 autorisant une extension
+de l’utilisation des graines de chia (Salvia hispanica) en tant que nouvel ingrédient alimentaire en application du règlement (CE) no 258/97 du Parlement européen et du
+Conseil, JO L 21 du 24.1.2013, p. 34.
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4975).
 
 11
 
@@ -777,19 +797,19 @@ Entrée en vigueur
 Art. 29
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition transitoire de la modification du 13 octobre 201038
+Disposition transitoire de la modification du 13 octobre 201040
 Les denrées alimentaires non conformes à la présente ordonnance, dans la version de
 la modification du 13 octobre 2010, peuvent être importées, fabriquées et étiquetées
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur). Elles
 peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-38
+40
 
 12
 
 RO 2010 4639
 
-Céréales, légumineuses, protéines végétales et leurs dérivés
+Céréales, légumineuses, protéines végétales et leurs dérivés. O du DFI
 
 817.022.109
 Annexe
