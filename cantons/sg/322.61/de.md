@@ -1,110 +1,134 @@
 ---
 jurisdiction: "SG"
 number: "322.61"
-title: "Tarif der Heimstätten Wil"
+title: "Verordnung über die Benützungsgebühren der Heimstätten Wil"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70769/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/70772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14016"
 format: "pdf"
 ---
 
-322.61
-
 Gesetzessammlung des Kantons St.Gallen
 
-Tarif der Heimstätten Wil
-vom 5. Februar 2013 (Stand 1. Januar 2013)
+322.61
+
+Verordnung
+über die Benützungsgebühren der Heimstätten Wil
+vom 28. Januar 2014 (Stand 1. Januar 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni 19791
-als Tarif:2
+als Verordnung:2
+
+Art. 1
+
+Benützungsgebühren
+
+1
+
+Bewohnerinnen und Bewohner der Heimstätten Wil entrichten die in diesem
+­Erlass festgelegten Benützungsgebühren.
+Art. 2
+
+1
+
+Tarif
+
+Die Benützungsgebühren werden nach folgendem Tarif erhoben:
+
 Nr.
 
 Fr.
 
-1	Wohnheim für Menschen mit geistiger Behinderung (mit
-Wohnsitz im Kanton St.Gallen, je Tag)  . . . . . . . . . . . . . . . . . . .
+1	Wohnheim für Bewohnerinnen und Bewohner mit Wohnsitz im
+Kanton St.Gallen, pauschal je Monat  . . . . . . . . . . . . . . . . . . . . . . . .
 
-130.—
+4260.—
 
-2	Wohnheim für Menschen mit psychischer Behinderung (mit
-Wohnsitz im Kanton St.Gallen, je Tag)  . . . . . . . . . . . . . . . . . . .
+2	Wohnheim für Bewohnerinnen und Bewohner mit Wohnsitz im
+Kanton St.Gallen, je Tag  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-130.—
+142.—
 
-für Personen im
-AHV-Rentenalter
-Fr.
+3	Ermässigung je Abwesenheitstag (gemäss Punkt 7.2 der Richtlinien
+zur Rechnungslegung und Kostenrechnung des kantonalen Amtes
+für Soziales vom 3. Januar 2013)  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-im Allgemeinen
-Fr.
-
-7.65
-19.20
-30.75
-
-3.80
-9.60
-15.35
-
-7.65
-19.20
-30.75
-
-3.80
-9.60
-15.35
-
-3
-Hilflosigkeit
-3.1 Zuschlag infolge Hilflosigkeit (je Tag)
-3.11		 leicht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3.12		 mittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3.13		 schwer  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3.2
-
-Rückvergütung Zuschlag infolge Hilflosigkeit
-bei Urlaub oder Spitalaufenthalt (je Tag)
-3.21		 leicht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3.22		 mittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3.23		 schwer  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.—
 
 1
 sGS 311.1.
-2	Abgekürzt THW. Im Amtsblatt veröffentlicht am 18. Februar 2013, ABl 2013, 553 f.; in Vollzug
-ab 1. Januar 2013.
+2	Abgekürzt GebVHW. Im Amtsblatt veröffentlicht am 10. Februar 2014, ABl 2014, 377 f.; in
+Vollzug ab 1. Januar 2014.
 
-nGS 48–49
+nGS 2014-026
 
 322.61
-für Personen im
+Für Personen im
 AHV-Rentenalter
 Fr.
 
-im Allgemeinen
+Im
+Allgemeinen
 Fr.
 
-4
-4.1
+7.65
+19.20
+30.75
+
+3.80
+9.60
+15.35
 
 Besondere Leistungen
-Begleitung zu Untersuch, Behandlung oder
-Aufnahme im Spital (je Stunde) . . . . . . . . . . 		30.—
-4.2 Zuschlag für Inkontinenzeinlagen (je Monat)
+Inkontinenzeinlagen (Einstufungen nach der Mittel- und Gegenstände-Liste gemäss der eidgenössischen Krankenpflege-Leistungsverordnung vom 29. September 19953), je Monat
+5.11	  leichte Inkontinenz  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5.12	  mittlere Inkontinenz  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5.13	  schwere Inkontinenz  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5.14	  totale Inkontinenz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5.2	Begleitung zu Untersuch, Behandlung, Aufnahme im Spital
+oder Einzelaktivität (je Stunde)  . . . . . . . . . . . . . . . . . . . . . . . . .
+5.3	Persönliche Auslagen (wie Taschengelder, Kleider nach Kostengutsprache, Transportkosten, Toilettenartikel, Coiffeur)  . . . . .
+
 25.—
-4.3	
-Persönliche Auslagen (wie Taschengelder,
-Kleider nach Kostengutsprache, Transporte
-nach Fahrkosten, Toilettenartikel, Coiffeur)		Selbstkosten
+52.—
+105.—
+157.—
+
+Nr.
+
+4
+Hilflosigkeit
+4.1	Zuschlag infolge Hilflosigkeit,
+je Anwesenheitstag
+4.11	  leicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4.12	  mittel  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4.13	  schwer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5
-Schlussbestimmungen
-5.1	Der Tarif der Wohnheime für Menschen mit geistiger und psychischer Behinderung der Heimstätten Wil vom 6. März 20123 wird aufgehoben.
-5.2 Dieser Erlass wird ab 1. Januar 2013 angewendet.
+5.1
+
+30.—
+Selbstkosten
+
+Art. 3	Schlussbestimmungen
+a) Aufhebung bisherigen Rechts
+1
+
+Der Tarif der Heimstätten Wil vom 5. Februar 20134 wird aufgehoben.
+
+Art. 4
+1
 
 3
+4
 
 2
 
-nGS 47–49 (sGS 322.61).
+b) Vollzugsbeginn
+
+Dieser Erlass wird ab 1. Januar 2014 angewendet.
+
+SR 832.112.31, Anhang 2.
+nGS 48– 49 (sGS 322.61).
