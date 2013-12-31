@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/9507/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/9508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 145.31
 
 Justizgesetz
-vom 13. September 2010 (Stand 1. Januar 2013)
+vom 13. September 2010 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
@@ -581,7 +581,7 @@ a) Rechtsmittelinstanz
 1
 
 Das Obergericht ist Berufungs- und Beschwerdeinstanz in der allgemeinen
-Strafrechtspflege und in Jugendstrafsachen 3), unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
+Strafrechtspflege und in Jugendstrafsachen3), unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin.
 Art. 27
 
 b) Einzelrichter, Einzelrichterin
@@ -643,7 +643,8 @@ a)
 
 über Beschwerden und Klagen in vermögensrechtlichen Streitigkeiten
 bis zu einem Streitwert von Fr. 15 000.--, ausgenommen in Steuersachen;
-b) * über Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung, gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer psychischen Störung ohne Zustimmung sowie gegen Massnahmen zur
+b) * über Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung, gegen die Zurückbehaltung in einer Einrichtung und die Abweisung von Entlassungsgesuchen, gegen die Behandlung einer
+psychischen Störung ohne Zustimmung sowie gegen Massnahmen zur
 Einschränkung der Bewegungsfreiheit (Art. 439 ZGB);
 c)
 über Zwangsmassnahmen im Ausländerrecht;1)
@@ -732,7 +733,7 @@ Art. 34
 
 Strafverfolgung
 
-Die Kantonspolizei erfüllt in der Strafverfolgung die Aufgaben der Polizei.1)
+Die Kantonspolizei erfüllt in der Strafverfolgung die Aufgaben der Polizei. 1)
 
 2
 
@@ -772,7 +773,7 @@ Art. 37
 
 Aufgaben
 
-Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich.1)
+Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich. 1)
 
 2
 
@@ -1230,7 +1231,7 @@ der Art. 117 ff. ZPO sowie Art. 136 ff. StPO. Die beschuldigte Person hat Anspru
 2
 
 Für das Verfahren vor dem Obergericht in Verwaltungssachen gelten Art.
-25 des Gesetzes über die Verwaltungsrechtspflege3) und Art. 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts4).
+25 des Gesetzes über die Verwaltungsrechtspflege 3) und Art. 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts4).
 3
 
 Zuständig für deren Gewährung ist die jeweilige Verfahrensleitung.
@@ -1274,7 +1275,7 @@ Prozesskosten
 1
 
 Für die Verfahrenskosten gilt die Verordnung über die Rechtskosten und
-Entschädigungen in der Zivil- und Strafrechtspflege1). Vorbehalten bleibt in
+Entschädigungen in der Zivil- und Strafrechtspflege 1). Vorbehalten bleibt in
 der Verwaltungsrechtspflege vor Obergericht die Anwendung des Gesetzes
 über die Gebühren in Verwaltungssachen2).
 Art. 65
@@ -1541,7 +1542,7 @@ Bundesrechtliche Ordnungsbussen
 
 1
 
-In den durch die Gesetzgebung des Bundes vorgesehenen Fällen 2) ist die
+In den durch die Gesetzgebung des Bundes vorgesehenen Fällen2) ist die
 Kantonspolizei befugt, selber eine Busse zu verhängen und einzuziehen.
 
 1)
@@ -1629,7 +1630,7 @@ Errichtung von Vollzugseinrichtungen zu treffen.2)
 
 Im Übrigen richtet sich der Straf- und Massnahmenvollzug nach dem Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und
 Massnahmen3), nach der Verordnung über den Vollzug von Strafen und
-Massnahmen4), nach der Verordnung für den Vollzug gemeinnütziger Arbeit5)
+Massnahmen4), nach der Verordnung für den Vollzug gemeinnütziger Arbeit 5)
 und nach der Verordnung über den Vollzug der Halbgefangenschaft6).
 Art. 88
 
@@ -1637,7 +1638,7 @@ Zuständigkeit
 
 1
 
-Der Vollzug von Strafen und Massnahmen an erwachsenen Personen7)
+Der Vollzug von Strafen und Massnahmen an erwachsenen Personen 7)
 steht unter der Aufsicht des zuständigen Departementes.
 2
 
@@ -1762,7 +1763,7 @@ Eigener Rechnungsabschnitt
 
 1
 
-In der Verwaltungsrechnung wird für die Gerichte ein separater Rechnungsabschnitt geführt.
+In der Staatsrechnung wird für die Gerichte ein separater Rechnungsabschnitt geführt. *
 Art. 94
 
 Ausführungsbestimmungen
@@ -2027,11 +2028,15 @@ Art. 23
 eingefügt
 
 20.02.2012
+04.06.2012
 
 01.01.2013
+01.01.2014
 
 Art. 29 Abs. 1, b)
+Art. 93 Abs. 1
 
+geändert
 geändert
 
 Lf. Nr. / Abl.
@@ -2040,6 +2045,7 @@ Lf. Nr. / Abl.
 1173 / 2010, S. 1124,
 1419
 1206 / 2012, S. 246
+1224 / 2012, S. 704
 
 33
 
@@ -2072,6 +2078,14 @@ Art. 45 Abs. 3
 geändert
 eingefügt
 
+Art. 93 Abs. 1
+
+04.06.2012
+
+01.01.2014
+
+geändert
+
 34
 
 Lf. Nr. / Abl.
@@ -2080,3 +2094,4 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 1173 / 2010, S. 1124,
 1419
+1224 / 2012, S. 704
