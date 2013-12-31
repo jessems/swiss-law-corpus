@@ -3,57 +3,59 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60958/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/60962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "pdf"
 ---
 
 Nr. 710
-Natur- und Landschaftsschutzverordnung
-vom 4. Juni 1991* (Stand 1. Januar 2010)
+Natur- und Landschaftsschutzverordnung *
+(NLV)
+vom 4. Juni 1991 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 19901,
 auf Antrag des Justizdepartementes,
 beschliesst:
 
-I. Zuständigkeit 2
-§ 13
+1 Zuständigkeit *
+§ 1*
 1
 
 Das Bau-, Umwelt- und Wirtschaftsdepartement
-a. ist das zuständige Departement nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 19904,
-b. handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
+a.
+ist das zuständige Departement nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 19902,
+b.
+handelt als Instruktionsinstanz, wenn der Regierungsrat über kantonale Schutzverordnungen entscheidet.
 2
-
 Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und
 Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse
-wahr. 5
+wahr. *
 
-* K 1991 1409 und G 1991 137; Abkürzung NLV. Fassung des Titels gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
 1
-SRL Nr. 709a
 2
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-3
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-4
+
+*
+
+SRL Nr. 709a
 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-5
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 1991 1409 | G 1991 137
 
 2
 
 Nr. 710
 
-II. Ersatzabgaben6
-§ 1a7
+2 Ersatzabgaben *
+§ 1a *
 
 Festlegung
 Die Höhe der Ersatzabgabe im Sinn von § 30 des Gesetzes über den Natur- und Landschaftsschutz und ihre Berechnung sind im Ausnahmebewilligungsentscheid festzulegen.
+1
 
-§2
+§ 2
 1
 
 Berechnung
@@ -67,373 +69,570 @@ Kostenvoranschlag zu erstellen.
 
 Massgeblich sind die Kosten im Zeitpunkt der Erteilung der Ausnahmebewilligung.
 
-III. Beiträge
-1. Pflegebeiträge und Abgeltungen 8
-§3
+3 Beiträge
+3.1 Pflegebeiträge und Abgeltungen *
+§ 3
 
 Ausrichtung der Beiträge
-Pflegebeiträge und Abgeltungen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet. 9
-
+Pflegebeiträge und Abgeltungen werden aufgrund von Verträgen oder, wenn die gesetzlichen Voraussetzungen erfüllt sind, auf Gesuch hin ausgerichtet. *
 1
 
 2
 
 Gesuche sind mit den erforderlichen Unterlagen an die Gemeinde oder die Dienststelle
-Landwirtschaft und Wald zu richten. 10
-
+Landwirtschaft und Wald zu richten. *
 3
 
 Kommt mit dem Gesuchsteller keine vertragliche Regelung zustande, erlässt bei Objekten von nationaler oder regionaler Bedeutung die Dienststelle Landwirtschaft und
-Wald, bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung. 11
+Wald, bei Objekten von lokaler Bedeutung die Gemeinde eine Verfügung. *
 
-6
+§ 4*
 
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-9
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-10
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-11
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-7
-8
+…
+
+§ 5
+
+Auflagen und Bedingungen
+Pflegebeiträge und Abgeltungen können mit Auflagen und Bedingungen verbunden
+werden.
+1
+
+§ 6*
+
+…
 
 Nr. 710
 
 3
 
-§ 412
-§5
-
-Auflagen und Bedingungen
-Pflegebeiträge und Abgeltungen können mit Auflagen und Bedingungen verbunden
-werden.
-
-§ 613
-§ 714
+§ 7*
 
 Meldung und Auszahlung
 Die beitragsberechtigten Vertragspartner haben der Dienststelle Landwirtschaft und
-Wald die Erfüllung der vertraglichen Bestimmungen zu melden. 15
-
+Wald die Erfüllung der vertraglichen Bestimmungen zu melden. *
 1
 
 2
 
 Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
 
-§8
-Bewirtschafter
-Als Bewirtschafter gilt diejenige natürliche oder juristische Person, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
-§ 916
+§ 8
 
-… 17
+Bewirtschafter
+Als Bewirtschafter gilt diejenige natürliche oder juristische Person, die das Land auf
+eigene Rechnung und Gefahr bewirtschaftet.
+1
+
+§ 9*
+
+…
+
+3.2 … *
 § 10
 
 Begriff der Pflege
 Als Pflege gilt die Bewirtschaftung einer schutzwürdigen Fläche, wenn der Aufwand
 den Ertrag erheblich übersteigt.
-
-12
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 412).
-13
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-14
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-15
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-16
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-17
-Der Zwischentitel «2. Pflegebeiträge» wurde gemäss Änderung vom 30. November 2007, in Kraft seit
-dem 1. Januar 2008 (G 2007 412), aufgehoben.
-
-4
-
-Nr. 710
-
-§ 11
-
-Höhe der Pflegebeiträge 18
-Der Pflegebeitrag beträgt je nach Bewirtschaftungsmöglichkeit (maschinell oder Handarbeit) pro Jahr und Are:
 1
 
-Arbeitsgang
+§ 11 *
 
-–
-–
-
-Mähen
-Wegführen
-
-maschinelle Bewirtschaftung
-
-Fr. 2.–
-Fr. 4.–
-
+Pflegebeiträge für geschützte oder schutzwürdige
+Wiesen und Streuflächen
+1
+Für Wiesen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Art der Nutzung. Der Pflegebeitrag beträgt pro Jahr und Are:
+a.
+für extensiv genutzte Wiesen
+Fr. 13.–
+b.
+für wenig intensiv genutzte Wiesen
+Fr. 7.–
 2
-Es können folgende Zuschläge pro Are ausgerichtet werden:
-a. für Kleinparzellen
-von 5 bis 15 Aren
-von 16 bis 30 Aren
-von 31 bis 50 Aren
-b. für besonders schwierige Verhältnisse:
-a. bucklige Oberfläche
-teilweise
-extrem
-b. Verbuschung, Gräben, andere Hindernisse
-teilweise
-extrem
-c. Nässe
-teilweise
-extrem
-d. Zufahrt
-erschwert
-nicht möglich
+Für Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche beträgt der Pflegebeitrag pro Jahr und Are Fr. 13.–.
 3
 
-Handarbeit
+Für Zusatzleistungen auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen innerhalb der landwirtschaftlichen Nutzfläche, für welche keine Beiträge nach
+der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 20133 ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt
+pro Jahr und Are:
+a.
+Erschwernisstufe 1: Einsatz eines Einachs-Motormähers: Fr. 2.–
+b.
+Erschwernisstufe 2: Schnittgut muss von Hand trocken zusammengenommen und
+ausserhalb der Teilfläche verladen werden: Fr. 3.–
+c.
+Erschwernisstufe 3: Schnittgut muss von Hand nass zusammengenommen und
+ausserhalb der Teilfläche getrocknet und verladen werden: Fr. 6.–
+3
 
-Fr. 5.–
-Fr. 7.–
-
-Fr. 4.–
-Fr. 2.–
-Fr. 1.–
-Fr. 1.–
-Fr. 2.–
-Fr. 1.–
-Fr. 2.–
-Fr. 1.–
-Fr. 2.–
-Fr. 1.–
-Fr. 2.–
-
-… 19
+SR 910.13. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 4
 
-Wenn dem Bewirtschafter durch die besondere Art der Bewirtschaftung (Schnittzeitpunkt, Beweidung usw.) ein erheblicher Nutzen verbleibt, können Abzüge bis Fr. 4.–
-pro Are gemacht werden.
+Nr. 710
 
-§ 1220
+d.
+
+Erschwernisstufe 4: alle Arbeitsschritte müssen von Hand vorgenommen werden
+(inkl. Mahd): Fr. 10.–
+4
+Für die zeitlich gestaffelte Mahd eines gleichartigen Pflanzenbestandes von über
+50 Aren beträgt der Beitrag pro Jahr und Are Fr. 2.–.
+5
+
+Für den zusätzlichen Schnitt einer einschürigen Wiese im Sinne einer vorübergehenden, naturschutzfachlich begründeten Pflegemassnahme beträgt der Pflegebeitrag pro
+Jahr und Are Fr. 6.–.
+
+§ 11a *
+
+Pflegebeiträge für geschützte oder schutzwürdige
+extensiv genutzte Weiden
+1
+Die Nutzung und Pflege von extensiven Moorweiden in grossen Weidegebieten haben
+nach einem hierfür erarbeiteten Pflegekonzept zu erfolgen. Für die angepasste Nutzung
+und Pflege beträgt der Pflegebeitrag pro Jahr und Are Fr. 5.–.
+2
+
+An die zusätzlichen Aufwendungen für die Streunutzung nicht ausreichend abgeweideter Teilflächen (Weidestreuschnitt) in extensiven Moorweiden wird pro Jahr und effektiv
+gemähter Fläche ein Pflegebeitrag von Fr. 5.– pro Are ausgerichtet.
+3
+
+An die zusätzlichen Aufwendungen für die Strukturpflege in extensiv genutzten Trockenweiden wird ein Pflegebeitrag von Fr. 5.– pro Jahr und Are ausgerichtet.
+
+§ 12 *
 
 Einzäunung
-Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet sich
-die Entschädigung nach folgenden Ansätzen pro Laufmeter:
-a. Erstellen eines neuen Zauns inklusive Material
-Fr. 2.–
-bis Fr. 3.–,
-b. Ablegen und Aufstellen des bestehenden Zauns zusammen Fr. –.20 bis Fr. –.50.
+Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet
+sich die Entschädigung nach folgenden Ansätzen pro Laufmeter:
+a.
+Erstellen eines neuen Zauns inklusive Material
+Fr. 2.50 bis Fr. 4.–
+b.
+jährliches Ablegen und Aufstellen des bestehenden Zauns
+Fr. –.30 bis Fr. –.70
+1
 
-… 21
+3.3 … *
+§ 13 *
 
-18
-
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412).
-Aufgehoben durch Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997
-453).
-20
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-21
-Der Zwischentitel «3. Abgeltung von Mindererträgen» wurde gemäss Änderung vom 30. November 2007,
-in Kraft seit dem 1. Januar 2008 (G 2007 412), aufgehoben.
-19
+Abgeltungen für geschützte oder schutzwürdige Wiesen,
+Streuflächen und Weiden
+1
+Ertragsausfälle als Folge der extensiven oder wenig intensiven Nutzung von Wiesen,
+der Nutzung von Streuflächen und der extensiven Nutzung von Weiden innerhalb der
+landwirtschaftlichen Nutzfläche, welche die Qualitätsstufe II gemäss Anhang 4 der Direktzahlungsverordnung nicht erreichen, werden abgegolten. Für die Höhe der Abgeltung gelten folgende Ansätze pro Jahr und Are:
+a.
+extensiv genutzte Wiesen
+1.
+Talzone, Hügelzone, Bergzone I und II
+Fr. 7.–
+2.
+Bergzone III und IV
+Fr. 5.–
+b.
+wenig intensiv genutzte Wiesen
+1.
+Talzone, Hügelzone, Bergzone I und II
+Fr. 3.–
 
 Nr. 710
+
+c.
+d.
 
 5
 
-§ 13
-1
+2.
+Bergzone III und IV
+Streuflächen
+1.
+Talzone, Hügelzone, Bergzone I – IV
+extensiv genutzte Weiden
+1.
+Talzone, Hügelzone, Bergzone I – IV
 
-Höhe der Abgeltungen 22
-Für die Höhe der Abgeltung gelten im Regelfall die folgenden Ansätze pro Are:
+§ 14 *
 
-Bisherige Nutzung
+Fr. 2.–
+Fr. 7.–
+Fr. 2.–
 
-Höhenlage
-m ü.M.
+…
 
-Ackerbau
-in Fruchtfolge
-Dauerwiese
-intensiv
-Dauerwiese
-wenig intensiv
-(Stand)weide
-gedüngt
-(Stand)weide
-ungedüngt
-
-– 600
-600– 800
-800–1100
-über 1100
-– 600
-600– 800
-800–1100
-über 1100
-– 600
-600– 800
-800–1100
-über 1100
-– 600
-600– 800
-800–1100
-über 1100
-– 600
-600– 800
-800–1100
-über 1100
-
-Zukünftige Nutzung Dauerwiese
-wenig intensiv
-
-extensiv
-
-extensiv
-
-Mist
-
-Düngeverbot,
-
-Düngeverbot,
-
-Weide zulässig
-
-Weideverbot
-
-Fr.
-
-17.–
-16.–
-15.–
-14.–
-11.–
-11.–
-10.–
-10.–
-
-Fr.
-
-21.–
-20.–
-19.–
-16.–
-16.–
-15.–
-14.–
-12.–
-12.–
-11.–
-9.–
-8.–
-9.–
-8.–
-5.–
-5.–
-
-Fr.
-
-24.–
-23.–
-22.–
-19.–
-19.–
-18.–
-17.–
-15.–
-15.–
-14.–
-12.–
-11.–
-11.–
-8.–
-7.–
-5.–
-3.–
-3.–
-2.–
-2.–23
-
-2
-
-Bei Flächen in Lagen mit besonders günstigen Wachstumsbedingungen kann der Abgeltungsbetrag bis zu 20 Prozent erhöht werden.
-3
-Bei Flächen in schattigen, mageren, trockenen oder nassen Lagen kann der Abgeltungsbetrag bis zu 20 Prozent reduziert werden.
-4
-
-Ist ein erheblicher Teil (in der Regel mehr als 10%) der landwirtschaftlich bewirtschafteten Nutzfläche (Eigen- und Pachtland) eines Landwirtschaftsbetriebes von Schutzmassnahmen mit Bewirtschaftungseinschränkungen betroffen, ist die Abgeltung gestützt
-auf eine betriebswirtschaftliche Überprüfung festzulegen. 24
-
-22
-Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde
-die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
-23
-Fassung gemäss Änderung vom 16. Dezember 1997, in Kraft seit dem 1. Januar 1998 (G 1997 453).
-24
-Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurde
-die Sachüberschrift neu gefasst und der Absatz 4 eingefügt.
-
-6
-
-Nr. 710
-
-§ 1425
 § 15
 
 Randbereiche
 Düngebeschränkungen im Randbereich von Gewässern werden bis auf einen Abstand
 von drei Metern nicht entschädigt.
+1
 
-4. Allgemeine Beiträge
+3.4 Allgemeine Beiträge
 § 16
 
 Grundsatz
 Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind.
+1
 
-§ 1726
+§ 17 *
 
 Gesuch
-Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Landwirtschaft
-und Wald einzureichen.
+Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Landwirtschaft und Wald einzureichen.
+1
 
-… 27
-§§ 18–2128
+4…*
+§ 18 *
 
-V. Schlussbestimmungen
+…
+
+§ 19 *
+
+…
+
+§ 20 *
+
+…
+
+§ 21 *
+
+…
+
+6
+
+Nr. 710
+
+5 Schlussbestimmungen
 § 22
 
 Aufhebung eines Erlasses
-Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965 29 wird aufgehoben.
 
-25
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 412).
-26
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-27
-Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden
-der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben.
-28
-Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 412), wurden
-der Zwischentitel «IV. Kostentragung» sowie die §§ 18–21 aufgehoben.
-29
+Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 19654 wird aufgehoben.
+1
+
+§ 23
+1
+
+4
+
+Inkrafttreten
+Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
+
 V XVI 1032 (SRL Nr. 710)
 
 Nr. 710
 
-§ 23
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 1991 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 4. Juni 1991
-Im Namen des Regierungsrates
-Statthalter: Brigitte Mürner
-Staatsschreiber: Viktor Baumeler
-
 7
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+Titel 1
+§1
+§ 1 Abs. 2
+Titel 2
+§ 1a
+Titel 3.1
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§4
+§6
+§7
+§ 7 Abs. 1
+§9
+Titel 3.2
+§ 11
+§ 11a
+§ 12
+Titel 3.3
+§ 13
+§ 14
+§ 17
+Titel 4
+§ 18
+§ 19
+§ 20
+§ 21
+
+Beschlussdatum
+04.06.1991
+30.11.2007
+23.03.2004
+23.03.2004
+18.12.2009
+23.03.2004
+23.03.2004
+30.11.2007
+30.11.2007
+18.12.2009
+18.12.2009
+30.11.2007
+30.11.2007
+16.12.1997
+18.12.2009
+30.11.2007
+30.11.2007
+06.12.2013
+06.12.2013
+06.12.2013
+30.11.2007
+06.12.2013
+30.11.2007
+18.12.2009
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+
+Inkrafttreten
+01.07.1991
+01.01.2008
+01.04.2004
+01.04.2004
+01.01.2010
+01.04.2004
+01.04.2004
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.1998
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2008
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
+K 1991 1409 | G 1991 137
+G 2007 412
+G 2004 176
+G 2004 176
+G 2009 470
+G 2004 176
+G 2004 176
+G 2007 412
+G 2007 412
+G 2009 470
+G 2009 470
+G 2007 412
+G 2007 412
+G 1997 453
+G 2009 470
+G 2007 412
+G 2007 412
+G 2013 643
+G 2013 643
+G 2013 643
+G 2007 412
+G 2013 643
+G 2007 412
+G 2009 470
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+
+8
+
+Nr. 710
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+04.06.1991
+16.12.1997
+23.03.2004
+23.03.2004
+23.03.2004
+23.03.2004
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+30.11.2007
+18.12.2009
+18.12.2009
+18.12.2009
+18.12.2009
+18.12.2009
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+
+Inkrafttreten
+01.07.1991
+01.01.1998
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlass
+§7
+Titel 1
+§1
+Titel 2
+§ 1a
+Erlasstitel
+Titel 3.1
+§ 3 Abs. 1
+§4
+§6
+§9
+Titel 3.2
+Titel 3.3
+§ 14
+Titel 4
+§ 18
+§ 19
+§ 20
+§ 21
+§ 1 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 7 Abs. 1
+§ 17
+§ 11
+§ 11a
+§ 12
+§ 13
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Fundstelle G
+K 1991 1409 | G 1991 137
+G 1997 453
+G 2004 176
+G 2004 176
+G 2004 176
+G 2004 176
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2007 412
+G 2009 470
+G 2009 470
+G 2009 470
+G 2009 470
+G 2009 470
+G 2013 643
+G 2013 643
+G 2013 643
+G 2013 643
