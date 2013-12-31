@@ -1,292 +1,187 @@
 ---
 jurisdiction: "GL"
 number: "IX A/4"
-title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung"
+title: "Gesetz über die Standortförderung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/37414/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/37416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7405"
 format: "pdf"
 ---
 
 IX A/4
-Gesetz über die Förderung der wirtschaftlichen
-Entwicklung
-(Wirtschaftsförderungsgesetz)
-Vom 21. Mai 1978 (Stand 1. Juli 2011)
+Gesetz über die Standortförderung
+(Standortförderungsgesetz)
+Vom 5. Mai 2013 (Stand 1. Januar 2014)
 
-(Erlassen von der Landsgemeinde am 21. Mai 1978)
+(Erlassen von der Landsgemeinde am 5. Mai 2013)
+
+1. Allgemeine Bestimmungen
 Art. 1
 
 Zweck
 
 1
 
-Der Kanton trifft Massnahmen zur Förderung einer regional und strukturell
-ausgewogenen Entwicklung seiner Wirtschaft.
+Der Kanton trifft Massnahmen zur Standortförderung und unterstützt die
+Entwicklung einer hohen Standortqualität des Kantons Glarus und seiner
+Gemeinden.
 Art. 2
 
 Ziele
 
 1
 
-Insbesondere werden zur Unterstützung der privaten Initiative angestrebt:
-a.
-die Erhaltung bestehender, lebensfähiger Betriebe, deren Weiterbestand für den Kanton, eine Region oder eine Gemeinde wichtig ist;
-b.
-die Niederlassung neuer Firmen des industriellen und gewerblichen
-Sektors sowie des Dienstleistungssektors, die für den Kanton auf die
-Dauer wirtschaftlich interessant sein können;
-c.
-die Erhaltung bestehender und die Schaffung neuer, qualitativ guter
-Arbeitsplätze.
+Ziele des Gesetzes zu Gunsten des Standortes Glarus sind nachhaltiges
+Wachstum der Volkswirtschaft, Erhöhung der Wettbewerbsfähigkeit und
+Förderung der Standortqualität.
 Art. 3
 
-Fonds
+Standortförderung
 
 1
 
-Zur Erfüllung dieser Aufgaben wird ein Fonds von 6 Millionen Franken geschaffen.
-2
-Dieser Fonds wird wie folgt geäufnet:
-3 Millionen Franken werden dem Fonds für Arbeitslosenfürsorge entnommen; 3 Millionen Franken werden seitens der Platzbanken von Glarus gegen
-Bürgschaft des Kantons zur Verfügung gestellt.
+Die Standortförderung umfasst Massnahmen der Standortentwicklung, der
+Bestandespflege und der Standortpromotion.
 Art. 4
 
-Verwendung der Mittel
+Standortentwicklung
 
 1
 
-Der Kanton setzt die Mittel dieses Fonds wie folgt ein:
-a.
-zur Verbürgung von Bankkrediten;
-b.
-zur Gewährung zinsgünstiger, zu amortisierender Darlehen;
-c. * zur Mitfinanzierung von Forschungs-, Investitions- und Entwicklungsprojekten, wobei diese Darlehen zeitlich zu befristen und nach angemessener Dauer zurückzuzahlen sind;
-d. * zur Gewährung von Zinskostenbeiträgen.
+Der Kanton sorgt für attraktive Rahmenbedingungen für Unternehmen und
+Privatpersonen und verbessert diese laufend.
 2
-Bei allen Förderungsmassnahmen ist auf das Interesse des Kantons, der
-betreffenden Region oder Gemeinde Rücksicht zu nehmen. Den Belangen
-der Landwirtschaft sowie des Umweltschutzes ist im Rahmen des Möglichen Rechnung zu tragen.
-
-SBE I/5 147
-
-1
-
-IX A/4
-Art. 4a *
-
-Weitergehende Massnahmen
-
-1
-
-Der Kanton kann ferner in Anwendung des Bundesbeschlusses über Finanzierungsbeihilfen zugunsten wirtschaftlich bedrohter Regionen allfällige
-Bürgschaftsverluste bis zur Hälfte übernehmen oder sich mit gleichhohen
-Zinskostenbeiträgen wie der Bund beteiligen.
+Er trifft und fördert entwicklungspolitische Massnahmen und betreibt und
+unterstützt institutionelle Zusammenarbeit.
 Art. 5
 
-Kommission
+Bestandespflege
 
 1
 
-Zur Vorberatung der Gesuche gemäss Artikel 4 bestellt der Regierungsrat
-eine Kommission, der insbesondere Vertreter der Industrie, des Gewerbes,
-des Dienstleistungssektors und der Arbeitnehmer angehören.
-2
-Den Vorsitz führt der Vorsteher oder die Vorsteherin des mit der Volkswirtschaft befassten Departements (Departement). *
-3
-Das Departement holt für die einzelnen Gesuche zuhanden der Kommission und des Regierungsrates die Stellungnahme der zuständigen Organe der
-betroffenen Gemeinde oder Region ein. *
+Der Kanton trifft zur Förderung der Standortzufriedenheit und zur Entwicklung von ansässigen Unternehmen geeignete Massnahmen.
 Art. 6
 
-Entscheid
+Standortpromotion
 
 1
 
-Der Regierungsrat befindet über die Gesuche auf Antrag der vorberatenden Kommission nach freiem Ermessen. Seine Entscheide sind endgültig;
-vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung
-des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter
-Zuwendungen. *
+Der Kanton trifft zur Gründung und Ansiedlung von Unternehmen sowie zur
+Förderung der Wohnsitznahme von Privatpersonen geeignete Massnahmen.
 Art. 7
+
+Zusammenarbeit
+
 1
 
-Inkrafttreten, Vollzug
+Der Kanton arbeitet mit andern Gemeinwesen, Wirtschaftsverbänden und
+Sozialpartnern, Organisationen der regionalen und lokalen Standortförderung, Tourismusorganisationen und weiteren öffentlich-rechtlichen und privatrechtlichen Institutionen und Organisationen zusammen.
+SBE 2013 24
 
-Dieses Gesetz tritt auf den 1. Juli 1978 in Kraft.
+1
+
+IX A/4
+2. Umsetzungsmassnahmen
+Art. 8
+
+Instrumente der Umsetzung
+
+1
+
+Der Kanton kann zur Standortförderung namentlich
+a.
+Beiträge leisten an die Erarbeitung von Studien und Konzepten, an die
+Forschung und die Entwicklung von Produkten und Dienstleistungen;
+b.
+Mitgliedschaften bei Institutionen eingehen;
+c.
+überbetriebliche Kooperationsprojekte unterstützen;
+d.
+Beratung und Dienstleistungen anbieten oder diese finanzieren;
+e.
+Promotionsanlässe selbst durchführen oder sich daran beteiligen;
+f.
+Kredite verbürgen sowie Darlehen und Zinskostenbeiträge gewähren.
 2
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Er kann nach Massgabe des Bundesgesetzes über die Regionalpolitik Beiträge leisten, Investitionshilfedarlehen gewähren und Massnahmen zur Regionalentwicklung treffen.
 3
-Er erstattet dem Landrat alljährlich im Amtsbericht Rechenschaft über die
-in Anwendung dieses Gesetzes getroffenen Massnahmen.
+Die Leistungen des Kantons sind zu befristen und können mit Bedingungen und Auflagen verbunden werden. Namentlich können sie von Eigenleistungen oder von Leistungen Dritter abhängig gemacht werden.
+Art. 9
+
+Auskunftspflicht
+
+1
+
+Wer um Leistungen nachsucht oder Leistungen erhalten hat, erteilt die notwendigen Auskünfte und reicht die erforderlichen Unterlagen und Berichte
+ein.
+Art. 10
+
+Rückforderung
+
+1
+
+Finanzhilfen werden mit Zins rückgefordert, wenn
+a.
+Bedingungen und Auflagen trotz Mahnung nicht erfüllt werden;
+b.
+vereinbarte Verpflichtungen trotz Mahnung nicht eingehalten werden;
+c.
+die Finanzhilfen aus einem nicht verwirklichten oder nachträglich wegfallenden Grund erfolgten;
+d.
+der Begünstigte innerhalb von fünf Jahren nach Wegfall der Finanzhilfe
+den Kanton verlässt.
+2
+Im Härtefall kann auf die Rückforderung verzichtet werden.
+Art. 11
+1
+
+Koordination
+
+Die Massnahmen nach diesem Gesetz sind auf die Ziele und Massnahmen
+der Richtplanung, der kommunalen Entwicklungskonzepte sowie die Zonenplanung auszurichten.
 
 2
 
 IX A/4
+3. Finanzierung und Zuständigkeiten
+Art. 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Finanzierung
 
-Inkrafttreten
+1
 
-Element
+Die Mittel für Massnahmen nach Artikel 8 Absatz 1 Buchstaben a – e werden über einen Budgetkredit bereitgestellt.
+2
+Die Umsetzungsinstrumente nach Artikel 8 Absatz 1 Buchstabe f werden
+über den Standortförderungsfonds finanziert. Der Landrat setzt die Einlagen
+in diesen Fonds über das Budget fest.
+3
+Für die Investitionshilfedarlehen des Kantons wird ein unbefristeter Verpflichtungskredit von 6 Millionen Franken zur Verfügung gestellt. Alle andern
+Beiträge und Massnahmen nach Massgabe des Bundesgesetzes über die
+Regionalpolitik werden über einen Budgetkredit finanziert.
+Art. 13
 
-Änderung
+Standortförderungskommission
 
-SBE Fundstelle
+1
 
-04.05.1980
+Zur Vorberatung der Gesuche gemäss Artikel 8 Absatz 1 Buchstabe f bestellt der Regierungsrat eine Kommission, der insbesondere Vertreter der Industrie, des Gewerbes, des Dienstleistungssektors und der Arbeitnehmenden angehören.
+2
+Den Vorsitz führt der Vorsteher oder die Vorsteherin des mit der Volkswirtschaft befassten Departements.
+Art. 14
 
-04.05.1980
+Regierungsrat
 
-Art. 4a
+1
 
-eingefügt
-
-SBE I/11 368
-
-07.05.1995
-
-01.07.1995
-
-Art. 4 Abs. 1, c.
-
-geändert
-
-SBE VI/1 28
-
-07.05.1995
-
-01.07.1995
-
-Art. 4 Abs. 1, d.
-
-eingefügt
-
-SBE VI/1 28
-
-07.05.2006
-
-07.05.2006
-
-Art. 5 Abs. 2
-
-geändert
-
-SBE X/1 79
-
-07.05.2006
-
-07.05.2006
-
-Art. 5 Abs. 3
-
-geändert
-
-SBE X/1 79
-
-04.05.2008
-
-01.01.2009
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE X/7 520
-
-02.05.2010
-
-01.07.2011
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE XI/5 381
+Der Regierungsrat entscheidet über Investitionshilfedarlehen und über die
+von der Standortförderungskommission vorberatenen Gesuche. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens, Verfügungen nach Massgabe des Bundesgesetzes über Regionalpolitik sowie solche betreffend die Rückforderung gewährter Investitionshilfen.
+2
+Der Regierungsrat bezeichnet die zuständige Stelle für Standortförderung.
+Diese stellt die verwaltungsinterne und -externe Koordination sicher und
+holt für die einzelnen Gesuche zuhanden der Kommission und des Regierungsrates die Stellungnahme der betroffenen Gemeinde ein.
+3
+Der Regierungsrat regelt die weiteren Aufgaben und Kompetenzen.
 
 3
-
-IX A/4
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 4 Abs. 1, c.
-
-07.05.1995
-
-01.07.1995
-
-geändert
-
-SBE VI/1 28
-
-Art. 4 Abs. 1, d.
-
-07.05.1995
-
-01.07.1995
-
-eingefügt
-
-SBE VI/1 28
-
-Art. 4a
-
-04.05.1980
-
-04.05.1980
-
-eingefügt
-
-SBE I/11 368
-
-Art. 5 Abs. 2
-
-07.05.2006
-
-07.05.2006
-
-geändert
-
-SBE X/1 79
-
-Art. 5 Abs. 3
-
-07.05.2006
-
-07.05.2006
-
-geändert
-
-SBE X/1 79
-
-Art. 6 Abs. 1
-
-04.05.2008
-
-01.01.2009
-
-geändert
-
-SBE X/7 520
-
-Art. 6 Abs. 1
-
-02.05.2010
-
-01.07.2011
-
-geändert
-
-SBE XI/5 381
-
-4
