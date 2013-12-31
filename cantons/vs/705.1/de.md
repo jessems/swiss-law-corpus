@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95096/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -309,9 +309,9 @@ werden.
 Falls bei Widersprüchen keine Einigung erzielt werden kann, fällt die für
 das massgebliche Verfahren zuständige Behörde einen Entscheid.
 3ter
-Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn eine
-Konzentration der Kompetenzen nicht realisierbar ist, namentlich wenn das
-massgebliche Verfahren auf Gemeindeebene entschieden wird.
+Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn diese
+Kompetenzattraktion nicht realisierbar ist, namentlich wenn das massgebliche
+Verfahren auf Gemeindeebene entschieden wird.5
 4
 Die Leitverfahren sind im kantonalen Ausführungsreglement zur
 Bundesverordnung über die Umweltverträglichkeitsprüfung festgelegt.
@@ -326,17 +326,16 @@ Ortsbild- und Landschaftsschutz
 1
 Bauten und Anlagen müssen sich namentlich hinsichtlich ihrer Grösse,
 Stellung, Form, Material und Farbe in die bauliche und landschaftliche
-Umgebung einordnen.
 
 705.1
--6Bauten und Anlagen sowie ihre Umgebung sind zur Wahrung eines schutzwürdigen Orts- und Landschaftsbildes in gutem Zustand zu erhalten.
+-6Umgebung einordnen.
+2
+Bauten und Anlagen sowie ihre Umgebung sind zur Wahrung eines schutzwürdigen Orts- und Landschaftsbildes in gutem Zustand zu erhalten.
 3
 Die zuständige Baubewilligungsbehörde kann verfügen, dass Gebäude oder
 andere Anlagen, die so verfallen sind, dass sie das Landschafts- und Ortsbild
 beeinträchtigen oder für die Öffentlichkeit eine Gefahr darstellen, wieder
 instandgestellt oder beseitigt werden.
-2
-
 Art. 18 1
 
 Besonders schutzwürdige Objekte
@@ -1235,6 +1234,10 @@ Titel und Änderungen
 Fassung gemäss Ziff. II Abs. 2 Bst. b der
 Änderung des Gesetzes über den Natur- und
 Heimatschutz vom 14.09.2011
+5
+Änderung vom 16. Mai 2013 (Kantonales
+Gewässerschutzgesetz vom 16. Mai 2013, Art.
+51)
 4
 
 Powered by TCPDF (www.tcpdf.org)
@@ -1251,5 +1254,11 @@ Inkrafftreten
 1.01.1997
 1.07.2004
 1.01.2010
+
+Abl. Nr. 36/2013,
+Abl. Nr. 52/2013
+
+01.01.14
+
 26.04.2011
 1.01.2012
