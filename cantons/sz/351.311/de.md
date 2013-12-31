@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.311"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Heimarbeit (Heimarbeitsgesetz)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83583/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16922"
 format: "pdf-layout"
 ---
@@ -37,15 +37,15 @@ Die Vollzugsbehörde trifft die für den Vollzug erforderlichen Massnahmen, name
 - f) Erstattung der jährlichen Berichte an das Bundesamt für Industrie, Gewerbe und Arbeit (Art. 11 Abs. 3 der Heimarbeitsverordnung)
 - g) Koordination der Vollzugsmassnahmen mit den Vollzugsbehörden anderer Kantone bei Ausgabe von Heimarbeit über die Kantonsgrenze hinaus.
 
-###### § 3 Rechtsmittel
+###### § 3[^5] Rechtsmittel
 
-Gegen Verfügungen der Vollzugsbehörde kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege beim Regierungsrat Beschwerde erhoben werden.
+Gegen Verfügungen der Vollzugsbehörde kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes beim Regierungsrat Beschwerde erhoben werden.
 
 ###### § 4 Gebühren
 
 Für Bewilligungen nach Art. 7 Abs. 1 des Heimarbeitsgesetzes wird vom Arbeitgeber eine Gebühr von Fr. 20.- bis Fr. 200.- erhoben.
 
-###### § 5[^5] Strafverfolgung
+###### § 5[^6] Strafverfolgung
 
 Widerhandlungen im Sinne der Strafbestimmungen des Heimarbeitsgesetzes werden nach den Vorschriften der Schweizerischen Strafprozessordnung verfolgt.
 
@@ -53,11 +53,12 @@ Widerhandlungen im Sinne der Strafbestimmungen des Heimarbeitsgesetzes werden na
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Oktober 1983 in Kraft.[^6]
+<sup>2</sup> Sie tritt am 1. Oktober 1983 in Kraft.[^7]
 
-[^1]: GS 17-432 mit Änderungen vom 16. Juni 1992 (GS 18-242) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131q).
+[^1]: GS 17-432 mit Änderungen vom 16. Juni 1992 (GS 18-242), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131q) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 822.31.
 [^3]: SR 822.311.
 [^4]: Abs. 2 in der Fassung vom 16. Juni 1992.
-[^5]: Fassung vom 7. Dezember 2010.
-[^6]: Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: Fassung vom 7. Dezember 2010.
+[^7]: Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
