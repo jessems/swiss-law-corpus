@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/172110/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -363,10 +363,8 @@ Art. 33 Principe de causalité
 Le détenteur des déchets assume le coût de leur élimination sous réserve des dispositions prévues par le droit fédéral ou la présente loi.
 
 Art. 34 Fonds cantonal pour la gestion des déchets
-1 Il est constitué un financement spécial, dénommé fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets.
+1 Il est constitué un fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets. (13)
 2 Ce fonds est alimenté par une redevance calculée en fonction de la quantité de déchets incinérés ou stockés en décharge contrôlée.
-3 Le budget du fonds est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. Les mouvements du fonds doivent figurer chaque année au
-rapport de gestion du Conseil d’Etat.
 Art. 35 Redevance
 1 Une redevance de maximum 30 F/tonne prélevée sur chaque tonne de déchets incinérés ou stockés en décharge contrôlée peut être perçue par l'Etat auprès des clients des
 exploitants d'installations d'incinération de déchets ou de décharges contrôlées. Les exploitants sont chargés de percevoir cette redevance au nom et pour le compte de l'Etat.(3)
@@ -444,9 +442,9 @@ Art. 48 Hypothèque légale
 la présente loi, sont garantis par une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux propriétaires.
 2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang en concours avec les autres hypothèques légales de droit
 public et prime tout autre gage immobilier.
-
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
+
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département accompagnée de la décision ou du bordereau de l’autorité compétente, dûment
 visé par le département.
 
@@ -529,8 +527,10 @@ Entrée en vigueur
 07.11.2012
 
 13.10.2011
+04.10.2013
 
 07.11.2012
+01.01.2014
 
 Modifications :
 1. n.t. : 49-51
@@ -549,3 +549,4 @@ a. : 32F, 32H
 n.t. : 3/5, 30/4;
 a. : chap. IV (d. : chap. IVA >> chap. IV)
 12. n. : 43/3; n.t. : 43/2
+13. n.t. : 34/1; a. : 34/3
