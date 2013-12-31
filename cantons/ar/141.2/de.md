@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "141.2"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2011-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/141.2/versions/683/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/141.2/versions/825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2338"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung<br>des Kantonsrates
 
-vom 24.03.2003 (Stand 01.06.2011)
+vom 24.03.2003 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -119,15 +119,19 @@ verordnet:
 
 <sup>1</sup> Die Finanzkommission besteht unter Vorbehalt von Abs. 4 aus mindestens fünf Mitgliedern des Kantonsrates, die nicht zugleich der Staatswirtschaftlichen Kommission angehören dürfen.
 
-<sup>2</sup> Sie prüft durch eigene Kontrollen und unter Beizug der Stabsstelle Controlling und der Finanzkontrolle sowie allenfalls privater Treuhand- und Revisionsgesellschaften und Sachverständiger den gesamten Finanzhaushalt des Staates und der staatlichen Anstalten. Sie berät den Voranschlag, den Finanz- und Investitionsplan sowie die Rechnungen und stellt dem Kantonsrat Antrag.
+<sup>2</sup> Sie prüft durch eigene Kontrollen und unter Beizug der Finanzkontrolle und von Sachverständigen den gesamten Finanzhaushalt des Staates und der staatlichen Anstalten. Sie berät den Aufgaben- und Finanzplan, den Voranschlag sowie die Jahresrechnungen und stellt dem Kantonsrat Antrag. \*
 
 <sup>3</sup> Sie prüft alle weiteren Geschäfte des Kantonsrates von finanzieller Tragweite und befasst sich ferner mit grundsätzlichen Fragen der kantonalen Finanzpolitik. Sie erstattet dem Kantonsrat schriftlich oder mündlich Bericht und stellt allenfalls Antrag. Setzt der Kantonsrat eine besondere Kommission ein, verständigen sich Finanzkommission und besondere Kommission über das Vorgehen.
 
 <sup>4</sup> Besoldungsvorlagen werden der Finanzkommission zur Berichterstattung und Antragstellung zugewiesen. Sie kann hierfür durch Beschluss des Kantonsrates erweitert werden.
 
-<sup>5</sup> Voranschlagsentwurf, Jahresrechnung, Finanz- und Investitionsplan sowie andere Finanz- und Besoldungsvorlagen sind der Finanzkommission so frühzeitig vorzulegen, dass allfällige Änderungsanträge dem Regierungsrat noch vor der Weiterleitung der Vorlage an den Kantonsrat bekannt gegeben werden können.
+<sup>5</sup> Aufgaben- und Finanzplan, Voranschlag, Jahresrechnung sowie weitere Finanz- und Besoldungsvorlagen sind der Finanzkommission so frühzeitig vorzulegen, dass allfällige Änderungsanträge dem Regierungsrat noch vor der Weiterleitung an den Kantonsrat bekannt gegeben werden können. \*
 
 <sup>6</sup> Die Finanzkommission bereitet die Wahl der Finanzkontrolle vor.
+
+<sup>7</sup> Die Präsidentin oder der Präsident der Finanzkommission ist zuständig für die Aufgaben nach Art. 8 Abs. 2 des Personalgesetzes. \*
+
+<sup>8</sup> Die Finanzkommission ist zuständig für die Antragstellung in den übrigen Belangen der Finanzkontrolle nach Art. 38 Abs. 3 des Finanzhaushaltsgesetzes. \*
 
 ###### Art. 10 d) Verhältnis zwischen der Staatswirtschaftlichen Kommission und der Finanzkommission
 
@@ -757,6 +761,11 @@ Lf. Nr. / Abl. 987
 | 21.03.2011 | 01.06.2011 | Art. 11 Abs. 4 | aufgehoben | 1188/2011, S. 373 |
 | 21.03.2011 | 01.06.2011 | Art. 25a Abs. 1, d) | geändert | 1188/2011, S. 373 |
 | 21.03.2011 | 01.06.2011 | Art. 28 Abs. 1, g) | geändert | 1188/2011, S. 373 |
+| 04.06.2012 | 01.01.2014 | Art. 9 Abs. 2 | geändert | 1225 / 2012, S. 722 |
+| 04.06.2012 | 01.01.2014 | Art. 9 Abs. 5 | geändert | 1225 / 2012, S. 722 |
+| 04.06.2012 | 01.01.2014 | Art. 9 Abs. 7 | eingefügt | 1225 / 2012, S. 722 |
+| 04.06.2012 | 01.01.2014 | Art. 9 Abs. 8 | eingefügt | 1225 / 2012, S. 722 |
+| 04.06.2012 | 01.01.2014 | Art. 25a Abs. 1, c), 1. | geändert | 1225 / 2012, S. 722 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -767,6 +776,10 @@ Lf. Nr. / Abl. 987
 | Art. 4 Abs. 2 | 25.09.2006 | 01.06.2007 | geändert | 955 / 2006, 829 |
 | Art. 6 | 23.05.2006 | 01.06.2006 | totalrevidiert | 908 / 2005, S. 461 |
 | Art. 9 | 25.09.2006 | 25.09.2006 | totalrevidiert | 955 / 2006, 829 |
+| Art. 9 Abs. 2 | 04.06.2012 | 01.01.2014 | geändert | 1225 / 2012, S. 722 |
+| Art. 9 Abs. 5 | 04.06.2012 | 01.01.2014 | geändert | 1225 / 2012, S. 722 |
+| Art. 9 Abs. 7 | 04.06.2012 | 01.01.2014 | eingefügt | 1225 / 2012, S. 722 |
+| Art. 9 Abs. 8 | 04.06.2012 | 01.01.2014 | eingefügt | 1225 / 2012, S. 722 |
 | Art. 11 Abs. 1 | 21.03.2011 | 01.06.2011 | geändert | 1188/2011, S. 373 |
 | Art. 11 Abs. 2 | 21.03.2011 | 01.06.2011 | geändert | 1188/2011, S. 373 |
 | Art. 11 Abs. 2<sup>bis</sup> | 18.02.2008 | 01.06.2008 | eingefügt | 1089 / 2008, S. 602 |
@@ -780,6 +793,7 @@ Lf. Nr. / Abl. 987
 | Art. 11 Abs. 4 | 21.03.2011 | 01.06.2011 | aufgehoben | 1188/2011, S. 373 |
 | Art. 13 | 23.05.2005 | 01.06.2005 | totalrevidiert | 908 / 2005, S. 461 |
 | Art. 25a | 25.09.2006 | 01.01.2007 | eingefügt | 955 / 2006, 829 |
+| Art. 25a Abs. 1, c), 1. | 04.06.2012 | 01.01.2014 | geändert | 1225 / 2012, S. 722 |
 | Art. 25a Abs. 1, d) | 21.03.2011 | 01.06.2011 | geändert | 1188/2011, S. 373 |
 | Art. 25b | 25.09.2006 | 01.01.2007 | eingefügt | 955 / 2006, 829 |
 | Art. 25c | 25.09.2006 | 01.01.2007 | eingefügt | 955 / 2006, 829 |
