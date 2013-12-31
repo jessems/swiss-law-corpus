@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.62"
 title: "Verordnung über Steuern und Gebühren für Motorfahrzeuge, Fahrräder und Schiffe"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/79900/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/79901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16125"
 format: "pdf"
 ---
@@ -13,14 +13,12 @@ format: "pdf"
 Verordnung über Steuern und Gebühren
 für Motorfahrzeuge, Fahrräder und
 Schiffe1)
-KRB vom 1. Oktober 1962
+KRB vom 1. Oktober 1962 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 105 des Bundesgesetzes über den Strassenverkehr vom
-2
-19. Dezember 1958 ) und das Gesetz über die Steuern und Gebühren für
-3
-Motorfahrzeuge und Fahrräder vom 23. Juli 1961 )
+19. Dezember 19582) und das Gesetz über die Steuern und Gebühren für
+Motorfahrzeuge und Fahrräder vom 23. Juli 19613)
 beschliesst:
 Erster Teil
 
@@ -33,8 +31,7 @@ Der Besteuerung unterliegen die Motorfahrzeuge und ihre Anhänger mit
 Standort im Kanton Solothurn, welche auf öffentlichem Strassengebiet
 verkehren. Ausgenommen sind die durch das Bundesrecht den Fahrrädern
 gleichgestellten Motorfahrzeuge (Art. 37 der Verordnung des Bundesrates
-über Haftpflicht und Versicherungen im Strassenverkehr vom 20. Novem4
-ber 1959 )).
+über Haftpflicht und Versicherungen im Strassenverkehr vom 20. November 19594)).
 2
 Die Motorfahrzeuge des Bundes werden für ihre ausserdienstliche Verwendung besteuert.
 3
@@ -44,8 +41,11 @@ festgelegten Voraussetzungen besteuert.
 Steuersubjekte
 Steuerpflichtig ist der Halter des Motorfahrzeuges. Mit ihm haftet der
 Eigentümer für die Steuer solidarisch.
-
+§ 3.
+Steuerperiode
+Die Steuerperiode ist das Kalenderjahr.
 ________________
+
 1
 
 )
@@ -64,9 +64,6 @@ SR 741.31.
 1
 
 614.62
-§ 3.
-Steuerperiode
-Die Steuerperiode ist das Kalenderjahr.
 § 4.
 Beginn der Steuerpflicht
 1
@@ -74,29 +71,20 @@ Die Steuerpflicht beginnt mit der Abgabe der Kontrollschilder oder wenn
 das Fahrzeug früher in Verkehr gesetzt wird, mit der Inverkehrsetzung.
 Die Steuerpflicht endigt mit der Hinterlegung der Kontrollschilder bei der
 Motorfahrzeugkontrolle oder, wenn das Fahrzeug später ausser Verkehr
-1
-gesetzt wird, mit der Ausserverkehrsetzung )
+gesetzt wird, mit der Ausserverkehrsetzung1)
 2
 Als Hinterlegungsdatum gilt der tatsächliche Abgabetag. Bei Zustellung
 der Kontrollschilder durch die Post gilt der Poststempel. Befinden sich die
-Kontrollschilder bei Arbeitsbeginn im Briefkasten der Motorfahrzeugkon2
-trolle, gilt dieser Tag als Hinterlegungsdatum )
+Kontrollschilder bei Arbeitsbeginn im Briefkasten der Motorfahrzeugkontrolle, gilt dieser Tag als Hinterlegungsdatum2)
 3
-Werden die Kontrollschilder spätestens am ersten Arbeitstag eines Ka3
-lenderjahres hinterlegt, wird keine Steuer erhoben. )
-4
-
-§ 5. ) Beginn und Ende der Steuerpflicht
+Werden die Kontrollschilder spätestens am ersten Arbeitstag eines Kalenderjahres hinterlegt, wird keine Steuer erhoben.3)
+§ 5. 4) Beginn und Ende der Steuerpflicht
 Wird ein Fahrzeug im Verlauf der Steuerperiode in Verkehr gesetzt, ist die
 Steuer vom Einlösungstag bis zum Ende der Steuerperiode zu entrichten.
-5
-
-§ 6. ) Ende der Steuerpflicht
+§ 6. 5) Ende der Steuerpflicht
 Wird ein Fahrzeug im Verlauf der Steuerperiode ausser Verkehr gesetzt,
 wird die bereits über den Abgabetermin hinaus bezahlte Steuer zurückerstattet.
-6
-
-§ 7. ) Bemessungsgrundlagen
+§ 7. 6) Bemessungsgrundlagen
 1
 Die Steuer bemisst sich für Personenwagen, leichte und schwere Wohnmotorwagen und Motorräder mit Hubkolbenmotor oder ähnlichen Systemen nach dem Hubraum.
 2
@@ -104,18 +92,20 @@ Für leichte und schwere Motorwagen zum Gütertransport und deren
 Anhänger wird die Steuer nach der effektiven Nutzlast nach dem Fahrzeugausweis bemessen.
 3
 Für alle übrigen Fahrzeugkategorien gelten feste Steueransätze.
-7
-
-§ 8. ... )
-8
-
-§ 9. ) Wechselschilder
+§ 8. ...7)
+§ 9. 8) Wechselschilder
 1
 Die Abgabe der Wechselschilder richtet sich nach den jeweilig geltenden
 bundesrechtlichen Vorschriften, speziell der Verordnung des Bundesrates
 über Haftpflicht und Versicherungen im Strassenverkehr.
-
+2
+Bei Verwendung von Wechselschildern wird für das Fahrzeug mit dem
+höchsten Steueransatz der ganze Steuerbetrag erhoben. Für die weiteren
+Fahrzeuge ist eine jährliche Zuschlagssteuer zu entrichten.9)
+3
+....1)
 ________________
+
 1
 
 )
@@ -133,37 +123,31 @@ ________________
 )
 8
 )
+9
+)
 3
 4
 
 2
 
-§ 4 Abs. 1 Fassung vom 28. Oktober 1970; GS 85, 212. Satz 2 Fassung vom
+§ 4 Absatz 1 Fassung vom 28. Oktober 1970; GS 85, 212. Satz 2 Fassung vom
 28. November 1990; GS 91, 844.
-§ 4 Abs. 2 Fassung vom 28. November 1990.
-§ 4 Abs. 3 eingefügt am 16. März 1993; GS 92, 723.
+§ 4 Absatz 2 Fassung vom 28. November 1990.
+§ 4 Absatz 3 eingefügt am 16. März 1993; GS 92, 723.
 § 5 Fassung vom 28. November 1990.
 § 6 Fassung vom 28. November 1990.
 § 7 Fassung vom 28. Oktober 1970.
 § 8 aufgehoben am 28. Oktober 1970.
 § 9 Fassung vom 28. Oktober 1970; GS 85, 212.
+§ 9 Absatz 2 Fassung vom 16. März 1993; GS 92, 723.
 
 614.62
-2
+4
 
-Bei Verwendung von Wechselschildern wird für das Fahrzeug mit dem
-höchsten Steueransatz der ganze Steuerbetrag erhoben. Für die weiteren
+Bei missbräuchlicher Verwendung der Wechselschilder ist für die weiteren Fahrzeuge die Normalsteuer nachzubezahlen.2)
+
+§ 10. 3) Steuerbezug
 1
-Fahrzeuge ist eine jährliche Zuschlagssteuer zu entrichten. )
-3
-2
-.... )
-4
-Bei missbräuchlicher Verwendung der Wechselschilder ist für die weite3
-ren Fahrzeuge die Normalsteuer nachzubezahlen. )
-4
-
-§ 10. ) Steuerbezug
 Die Steuer wird zum voraus für die ganze Steuerperiode oder deren Rest
 bezogen.
 2
@@ -177,40 +161,31 @@ gesetzt werden, wird unter Angabe einer Zahlungsfrist für die Steuern
 und Gebühren Rechnung gestellt. Sie können in bar bezahlt oder per
 Nachnahme erhoben werden.
 4
-5
-... )
+...4)
 5
 Werden die Steuern und Gebühren nicht fristgemäss bezahlt, lässt die
 Motorfahrzeugkontrolle nach einmaliger Mahnung die Kontrollschilder
 und den Fahrzeugausweis auf Kosten des Steuerpflichtigen durch die
 Polizei einziehen.
 6
-6
-... )
-1
-
-7
-
-§ 11. ) Standortwechsel
+...5)
+§ 11.6) Standortwechsel
 Die Bestimmungen über den Beginn der Steuerpflicht in den §§ 4 und 5
 gelten auch beim Standortwechsel von Fahrzeugen aus einem anderen
 Kanton in den Kanton Solothurn.
-8
-
-§ 12. ) Fahrzeugwechsel
+§ 12.7) Fahrzeugwechsel
 Wechselt der Halter sein Fahrzeug während der Steuerperiode, gilt die für
 das neu eingelöste Fahrzeug geschuldete Steuer vom Einlösungstag an.
 Die Differenz gegenüber der Steuer für das bisherige Fahrzeug ist nachzuzahlen beziehungsweise zurückzuerstatten.
-9
-
-§ 13. ) Halterwechsel
+§ 13.8) Halterwechsel
 Die Kontrollschilder dürfen nicht auf den neuen Halter übertragen werden.
 2
 Ausgenommen ist die Übertragung
 a) auf den Ehegatten
+b) bei Zusammenschlüssen, Aufteilungen und Wechsel der Rechtsform
+von Unternehmungen, die im Handelsregister eintragungspflichtig oder -bedürftig sind.
 1
 
-________________
 1
 
 )
@@ -226,17 +201,14 @@ ________________
 )
 8
 )
-9
-)
 2
 3
 
-§ 9 Abs. 2 Fassung vom 16. März 1993; GS 92, 723.
-§ 9 Abs. 3 aufgehoben am 16. März 1993.
-§ 9 Abs. 4 Fassung vom 16. März 1993
+§ 9 Absatz 3 aufgehoben am 16. März 1993.
+§ 9 Absatz 4 Fassung vom 16. März 1993
 § 10 Fassung vom 28. Oktober 1970.
-§ 10 Abs. 4 aufgehoben am 28. November 1990; GS 91, 844.
-§ 10 Abs. 6 aufgehoben am 28. November 1990.
+§ 10 Absatz 4 aufgehoben am 28. November 1990; GS 91, 844.
+§ 10 Absatz 6 aufgehoben am 28. November 1990.
 § 11 Fassung vom 28. November 1990.
 § 12 Fassung vom 28. November 1990; GS 91, 844.
 § 13 Fassung vom 27. August 2002.
@@ -244,29 +216,19 @@ ________________
 3
 
 614.62
-b) bei Zusammenschlüssen, Aufteilungen und Wechsel der Rechtsform
-von Unternehmungen, die im Handelsregister eintragungspflichtig
-oder -bedürftig sind.
-1
-
-§ 14. ) Steuerrückerstattung bei Verlegung des Steuerortes
+§ 14. 1) Steuerrückerstattung bei Verlegung des Steuerortes
 Die Bestimmungen über das Ende der Steuerpflicht in den §§ 4 und 6 gelten auch beim Standortwechsel von Fahrzeugen in einen andern Kanton.
-2
-
-§ 15. ... )
-3
-
-§ 16. ) Ersatzwagen
+§ 15. ...2)
+§ 16. 3) Ersatzwagen
 Die Benützung eines Ersatzfahrzeuges beeinflusst die Steuer nicht.
 § 17. Nachzahlung und Rückerstattung
 Ergibt sich nachträglich, dass ein Steuerpflichtiger aus irgendeinem Grunde nicht oder nur unvollständig zur Steuer herangezogen worden ist, so
 hat er das in den letzten 5 Jahren zu wenig bezahlte Steuerbetreffnis
 nachzuzahlen. Die gleiche Regelung gilt für eine Rückerstattung zuviel
-4
-bezahlter Steuern. )
+bezahlter Steuern.4)
 § 18. Strafsteuer
-Ausser der Nachzahlung der Steuer hat eine Strafsteuer bis zu 2000 Fran5
-ken (15 % Zuschlag: 300 Franken) ) zu entrichten:
+1
+Ausser der Nachzahlung der Steuer hat eine Strafsteuer bis zu 2000 Franken (15 % Zuschlag: 300 Franken)5) zu entrichten:
 1. Der Halter eines Motorfahrzeuges, Anhängers oder Seitenwagens, der
 ein Fahrzeug in Verkehr setzt, ohne vorher die Anmeldung zur Steuerveranlagung vorzunehmen.
 2. Der Halter eines Motorfahrzeuges oder Anhängers, der ein Fahrzeug
@@ -277,18 +239,13 @@ Verkehr verwendet, an dem eine Veränderung vorgenommen worden
 ist, die eine höhere Steuer zur Folge hat, als bezahlt wurde.
 2
 Die Höhe der Strafsteuer wird nach der Schwere des Verschuldens bemessen.
-1
-
-6
-
-§ 19. ... )
-bis
-
-7
-
-§ 19 . ... )
+§ 19. ...6)
+§ 19bis. ...7)
+§ 19ter.8) Steuerbefreiung für Solarfahrzeuge
+Elektrofahrzeuge und Solarfahrzeuge sind von der Steuerpflicht befreit.
 
 ________________
+
 1
 
 )
@@ -305,8 +262,10 @@ ________________
 
 )
 )
+)
 
 7
+8
 
 4
 
@@ -317,94 +276,71 @@ ________________
 Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
 § 19 aufgehoben am 16. März 1993; GS 92, 723.
-bis
-§ 19 aufgehoben am 16. März 1993.
+§ 19bis aufgehoben am 16. März 1993.
+§ 19bis Fassung vom 28. November 1990; GS 91, 844.
 
 614.62
-ter 1
-
-§ 19 . ) Steuerbefreiung für Solarfahrzeuge
-Elektrofahrzeuge und Solarfahrzeuge sind von der Steuerpflicht befreit.
-2
-
-§ 20. ) Steuererlass
+§ 20. 1) Steuererlass
 Auf Gesuch hin kann die Steuer erlassen werden für Motorfahrzeuge von
 Personen, die nach vertrauensärztlichem Befund invalid und auf die Benützung eines Motorfahrzeuges angewiesen sind.
-3
-
-§ 21. ... )
-4
-
-§ 22. ... )
-5
-
-§ 23. ) Leichte Motorwagen zum Personentransport
+§ 21. ...2)
+§ 22. ...3)
+§ 23. 4) Leichte Motorwagen zum Personentransport
 Die Steuer für Leichtmotorfahrzeuge, Kleinmotorfahrzeuge, leichte Motorwagen und dreirädrige Motorfahrzeuge zum Personentransport sowie
-6
-schwere Motorwagen wird wie folgt festgesetzt: )
-Hubraum
-
-Fr.
-3
-
-15% Zu7
-schlag )
-
+schwere Motorwagen wird wie folgt festgesetzt:5)
 Hubraum
 
 Fr.
 
-15% Zu6
-schlag )
+15% Zuschlag6)
 
-3
+Hubraum
 
-bis 600 cm
+Fr.
+
+15% Zuschlag6)
+
+bis 600 cm3
 172.50
 26.00
-1000 – 1099 cm
-230.00
+1000 – 1099 cm3 230.00
 35.00
-3
-3
-601 – 699 m 184.00
+601 – 699
+184.00
 28.00
-1100 – 1199 cm
-241.50
+1100 – 1199 cm3 241.50
 36.00
 3
-3
-700 – 799 m 195.50
+m
+700 – 799
+195.50
 29.00
-1200 – 1299 cm
-253.00
+1200 – 1299 cm3 253.00
 38.00
 3
-3
-800 – 899 m 207.00
+m
+800 – 899
+207.00
 31.00
-1300 – 1399 cm
-264.50
+1300 – 1399 cm3 264.50
 40.00
 3
-3
-900 – 999 m 218.50
+m
+900 – 999
+218.50
 33.00
-1400 – 1499 cm
-276.00
+1400 – 1499 cm3 276.00
 41.00
-3
-Ab 1500 cm wird ein Zuschlag für je weitere volle oder angebrochene 100
-3
-6
-cm Hubraum von 15 Franken (15 % Zuschlag: 2 Franken) ) erhoben.
+m31500 cm3 wird ein Zuschlag für je weitere volle oder angebrochene 100
+Ab
+cm3 Hubraum von 15 Franken (15 % Zuschlag: 2 Franken)6) erhoben.
 
 ________________
+
 1
 
 )
 )
-3
 )
 4
 )
@@ -412,13 +348,9 @@ ________________
 )
 6
 )
-7
-)
 2
+3
 
-bis
-
-§ 19 Fassung vom 28. November 1990; GS 91, 844.
 § 20 Fassung vom 16. März 1993.
 § 21 aufgehoben am 16. März 1993.
 § 22 aufgehoben am 16. März 1993.
@@ -430,15 +362,12 @@ Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
 5
 
 614.62
-1
-
-§ 24. ) Leichte Motorwagen zum Gütertransport,
+§ 24. 1) Leichte Motorwagen zum Gütertransport,
 schwere Motorwagen, usw.
 1
 Die Steuer für Leichtmotorfahrzeuge, Kleinmotorfahrzeuge und leichte
 Motorwagen zum Sachentransport, dreirädrige Motorfahrzeuge zum
-Sachentransport, schwere Motorwagen zum Sachentransport sowie Sat2
-telmotorfahrzeuge und Sattelschlepper wird wie folgt festgesetzt: )
+Sachentransport, schwere Motorwagen zum Sachentransport sowie Sattelmotorfahrzeuge und Sattelschlepper wird wie folgt festgesetzt:2)
 Nutzlast
 bis 500 kg
 501 – 1000 kg
@@ -456,8 +385,7 @@ bis 500 kg
 
 Fr.
 
-15% Zu3
-schlag )
+15% Zuschlag3)
 
 Nutzlast
 
@@ -504,8 +432,7 @@ für weitere 500 kg
 
 Fr.
 
-15% Zu3
-schlag )
+15% Zuschlag3)
 
 1463
 1507
@@ -539,16 +466,15 @@ Sattelmotorfahrzeuge:
 Sattelschlepper: 1/3 des zulässigen Satteldruckes wird nach den Ansätzen
 von Absatz 1 besteuert.
 Sattelanhänger: 2/3 der Nutzlast werden nach den für Anhänger an Motorwagen geltenden Ansätzen nach § 26 Ziffer 1 besteuert.
-bis 4
-
-§ 24 . ) Schwere Motorwagen zum Personentransport
+§ 24bis. 4) Schwere Motorwagen zum Personentransport
 Die Steuer für schwere Motorwagen zum Personentransport (Car) wird wie
 folgt festgesetzt:
 Pro bewilligten und im Fahrzeugausweis eingetragenen Sitzplatz (inklusive
-5
-Führer) wird eine Steuer von 33 Franken (15 % Zuschlag: 5 Franken) ) erhoben.
+Führer) wird eine Steuer von 33 Franken (15 % Zuschlag: 5 Franken)5)
+erhoben.
 
 ________________
+
 1
 
 )
@@ -571,19 +497,14 @@ ________________
 Fassung vom 28. August 1996; GS 93, 1032.
 Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-bis
-§ 24 eingefügt am 28. Oktober 1970, Fassung vom 26. Juni 1973.
+§ 24bis eingefügt am 28. Oktober 1970, Fassung vom 26. Juni 1973.
 Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
 
 614.62
-1
-
-§ 25. ) Traktoren, Motorkarren usw.
+§ 25.1) Traktoren, Motorkarren usw.
 Die Steuer für Traktoren und Motorkarren wird wie folgt festgesetzt:
-Fr. 15% Zu2
-
-schlag )
+Fr. 15% Zuschlag2)
 
 1.
 2.
@@ -617,8 +538,7 @@ für Motorkarren über 3500 kg Gesamtgewicht
 
 Fr.
 
-15% Zu4
-schlag )
+15% Zuschlag4)
 
 82
 165
@@ -631,9 +551,7 @@ schlag )
 7 mehr
 7 mehr
 
-3
-
-§ 26. ) Motorfahrzeuganhänger
+§ 26.3) Motorfahrzeuganhänger
 Die Steuer für Anhänger wird wie folgt festgesetzt:
 
 1. an leichten und schweren Motorwagen sowie an
@@ -657,21 +575,15 @@ und Kleinmotorrädern
 7
 8
 
-5
-
-§ 27. ) Motorräder
+§ 27.5) Motorräder
 Die Steuer für Kleinmotorräder und Motorräder wird wie folgt festgesetzt:
 Hubraum
-Fr. 15% Zu6
-
-schlag )
+Fr. 15% Zuschlag6)
 3
 
 bis 50 cm
-3
-51 – 99 cm
-3
-100 – 199 cm
+51 – 99 cm3
+100 – 199 cm3
 
 33
 44
@@ -682,6 +594,7 @@ bis 50 cm
 8
 
 ________________
+
 1
 
 )
@@ -718,44 +631,34 @@ Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten"
 614.62
 Hubraum
 
-Fr. 15% Zu1
-
-schlag )
+Fr. 15% Zuschlag1)
 3
 
 200 – 299 cm
 66
 10
-3
-300 – 399 cm
+300 – 399 cm3
 77
 11
-3
-400 – 499 cm
+400 – 499 cm3
 88
 13
-3
-500 – 599 cm
+500 – 599 cm3
 99
 15
-3
-600 – 699 cm
+600 – 699 cm3
 110
 17
-3
-Zuschlag für je weitere volle oder angebrochene 100 cm
+Zuschlag für je weitere volle oder angebrochene 100 cm3
 5
 1
 Zuschlag für einen Seitenwagen
 55
 8
 Dreirädrige Motorräder werden wie Motorräder mit Seitenwagen besteuert.
-2
-
-§ 28. ) Arbeitsmaschinen, Arbeitskarren
+§ 28.2) Arbeitsmaschinen, Arbeitskarren
 Die Steuer für Arbeitsmaschinen und Arbeitskarren wird wie folgt festgesetzt:
-Fr. 15% Zu3
-schlag )
+Fr. 15% Zuschlag3)
 1. für gewerbliche Arbeitsmaschinen bis 3500 kg Gesamtgewicht
 110
 17
@@ -769,9 +672,7 @@ Gesamtgewicht
 4. für Arbeitskarren über 3500 kg Gesamtgewicht
 110
 17
-4
-
-§ 29. ) Händlerschilder
+§ 29.4) Händlerschilder
 Die Steuer für Händlerschilder wird wie folgt festgesetzt:
 
 1.
@@ -782,11 +683,9 @@ Die Steuer für Händlerschilder wird wie folgt festgesetzt:
 leichte und schwere Motorwagen
 Motorräder
 Kleinmotorräder
-landwirtschaftliche Traktoren, Motoreinachser,
-Arbeitsmaschinen, Arbeitskarren und Anhänger
+landwirtschaftliche Traktoren, Motoreinachser, Arbeitsmaschinen, Arbeitskarren und Anhänger
 
-Fr. 15% Zu5
-schlag )
+Fr. 15% Zuschlag5)
 600
 90
 150
@@ -796,6 +695,7 @@ schlag )
 100
 
 ________________
+
 1
 
 )
@@ -828,13 +728,9 @@ Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
 12
 
 614.62
-1
-
-§ 30. ) Tagesbewilligung
+§ 30.1) Tagesbewilligung
 Bei Ausstellung einer Tagesbewilligung beträgt die Steuer pro Tag für:
-Fr. 15% Zu
-2
-schlag )
+Fr. 15% Zuschlag2)
 
 1
 
@@ -848,15 +744,11 @@ Dazu kommen Ausstellungsgebühr und Versicherungsprämie.
 2
 1
 
-3
-
-§ 31. ) Wechselschilder
+§ 31.3) Wechselschilder
 Für die weiteren Fahrzeuge beträgt die jährliche Zuschlagssteuer für:
-Fr. 15 % Zu4
-schlag )
-8
+Fr. 15% Zuschlag4)
 1. leichte Motorwagen
-55
+55 schlag58)
 2. schwere Motorwagen
 165
 25
@@ -866,26 +758,30 @@ schlag )
 4. andere Fahrzeugkategorien
 22
 3
-5
-
-§ 32. ) Fahrzeugausweis
+§ 32.6) Fahrzeugausweis
 1
 Ausstellen eines Fahrzeugausweises oder eines Duplikates
 a) für Motorfahrzeuge aller Kategorien
 b) für Motorfahrräder ,
 2
-6
-Ausstellen eines internationalen Fahrzeugausweises )
+Ausstellen eines internationalen Fahrzeugausweises7)
 3
 Ausstellen eines Fahrzeugausweises bei Wechsel des
-7
-Haftpflichtversicherers )
+Haftpflichtversicherers8)
 4
-8
-Ausstellen eines Beiblattes für bewilligte Änderung )
+Ausstellen eines Beiblattes für bewilligte Änderung9)
 5
-9
-Ausstellen einer Ausfuhrbewilligung )
+Ausstellen einer Ausfuhrbewilligung10)
+§ 33.11) Lernfahrausweis
+1
+Ausstellen eines Lernfahrausweises für alle Kategorien
+2
+Ausstellen eines Duplikates12)
+3
+Gleichzeitiges Ausstellen von weiteren Lernfahrausweisen
+pro Ausweis zusätzlich13)
+4
+Verlängerung der Gültigkeitsdauer
 
 Franken
 50
@@ -895,100 +791,103 @@ Franken
 50
 100-500
 
-10
-
-§ 33. ) Lernfahrausweis
-Ausstellen eines Lernfahrausweises für alle Kategorien
 60
-2
-11
-Ausstellen eines Duplikates )
 50
-3
-Gleichzeitiges Ausstellen von weiteren Lernfahrausweisen
-12
-pro Ausweis zusätzlich )
 50
-4
-Verlängerung der Gültigkeitsdauer
 40–100
-5
-Die Verkehrsvorschriften werden zum Selbstkostenpreis abgegeben.
-1
 
 ________________
+
 1
 
 )
 )
 
-§ 30 Abs. 1 Fassung vom 16. März 1993.
+2
+
+3
+
+)
+)
+
+4
+
+5
+
+)
+
+6
+
+)
+)
+)
+9
+)
+7
+8
+
+10
+
+)
+)
+)
+13
+)
+11
+12
+
+§ 30 Absatz 1 Fassung vom 16. März 1993.
 Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-3
-) § 31 Fassung vom 16. März 1993.
-4
-) Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
+§ 31 Fassung vom 16. März 1993.
+Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
 Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
-5
-) § 32 Fassung vom 16. März 1993; GS 92, 723.
-6
-) § 32 Abs. 2 Fassung vom 28. August 1996; GS 93, 1032.
-7
-) § 32 Abs. 3 Fassung vom 28. August 1996.
-8
-) § 32 Abs. 4 eingefügt am 28. August 1996.
-9
-) § 32 Abs. 5 eingefügt am 28. August 1996.
-10
-) § 33 Fassung vom 16. März 1993.
-11
-) § 33 Abs. 2 Fassung vom 28. August 1996.
-12
-) § 33 Abs. 3 Fassung vom 28. August 1996.
-2
+Zuschlag gemäss Volksabstimmung vom 2. Juni 2002 zur Finanzierung der
+Projekte "Solothurn, Entlastung West" und "Entlastung Region Olten".
+§ 32 Fassung vom 16. März 1993; GS 92, 723.
+§ 32 Absatz 2 Fassung vom 28. August 1996; GS 93, 1032.
+§ 32 Absatz 3 Fassung vom 28. August 1996.
+§ 32 Absatz 4 eingefügt am 28. August 1996.
+§ 32 Absatz 5 eingefügt am 28. August 1996.
+§ 33 Fassung vom 16. März 1993.
+§ 33 Absatz 2 Fassung vom 28. August 1996.
+§ 33 Absatz 3 Fassung vom 28. August 1996.
 
 9
 
 614.62
-1
+5
 
-§ 34. ) Führerausweis
-1
+Die Verkehrsvorschriften werden zum Selbstkostenpreis abgegeben.
+
+§ 34.1) Führerausweis
 Ausstellen eines Führerausweises oder eines Duplikates
 a) für Motorfahrzeuge aller Kategorien
+b) für Motorfahrräder2)
 2
-b) für Motorfahrräder )
-2
+Ausstellen eines internationalen Führerausweises3)
 3
-Ausstellen eines internationalen Führerausweises )
-3
-4
-Umtausch eines ausländischen Führerausweises )
+Umtausch eines ausländischen Führerausweises4)
 4
 Ausstellen eines Fahrlehrerausweises oder eines Duplikates
+1
 
 Franken
 50
 30
-100
+50
 200–500
 50
 
-5
-
-§ 35. ) Bewilligungen
-1
+§ 35. 5) Bewilligungen
 Bewilligung zur Ausübung des Fahrlehrerberufes oder
 zum Betreiben einer Fahrschule
 100
 2
-6
-Tagesbewilligung für alle Kategorien )
+Tagesbewilligung für alle Kategorien6)
 100
 3
-7
-Bewilligung für Ersatzfahrzeug )
+Bewilligung für Ersatzfahrzeug7)
 50
 4
 Sonderbewilligungen, wie Spezialtransporte, Sonntags- und
@@ -1001,39 +900,35 @@ Absatz 4 erhoben.
 Bewilligung für Versuchs- oder Wettfahrten
 50–1000
 7
-8
-Bescheinigungen, schriftliche Auskünfte )
+Bescheinigungen, schriftliche Auskünfte8)
 20–1000
 8
 Bewilligungen nach der Strassenverkehrsgesetzgebung,
-9
-soweit keine spezielle Gebühr vorgesehen ist )
+soweit keine spezielle Gebühr vorgesehen ist9)
 20–200
 9
 Kontrolle der durch Garagen und Händlerfirmen
-10
-ausgestellten Prüfungsberichte für Neueinlösungen )
+ausgestellten Prüfungsberichte für Neueinlösungen10)
 30
 10
 Errichtung einer Sperre zur Verhinderung
-11
-der Immatrikulation eines Fahrzeuges durch Unberechtigte )
+der Immatrikulation eines Fahrzeuges durch Unberechtigte11)
 50
 11
-12
-Fotoaufnahmen )
+Fotoaufnahmen12)
 a) schwarzweiss
 10
 b) farbig
 15
 c) Sofortbilder
 10
-bis 13
+1
 
-§ 35 . ) ARV-Kontrollen und -Instruktionen
+§ 35bis.13) ARV-Kontrollen und -Instruktionen
 ARV-Kontrollen, ARV-Instruktionen
 
 ________________
+
 1
 
 )
@@ -1051,88 +946,78 @@ ________________
 )
 9
 )
-10
-)
-11
-)
-12
-)
-13
-)
 2
 3
 
 10
 
+)
+)
+)
+13
+)
+11
+12
+
+10
+
 § 34 Fassung vom 16. März 1993.
-§ 34 Abs. 1 lit. b Fassung vom 28. August 1996; GS 93, 1032.
-§ 34 Abs. 2 Fassung vom 28. August 1996.
-§ 34 Abs. 3 Fassung vom 28. August 1996.
+§ 34 Absatz 1 Buchstabe b Fassung vom 28. August 1996; GS 93, 1032.
+§ 34 Absatz 2 Fassung vom 26. Juni 2013.
+§ 34 Absatz 3 Fassung vom 28. August 1996.
 § 35 Fassung vom 22. Oktober 1986; GS 90, 589.
-§ 35 Abs. 2 Fassung vom 28. August 1996.
-§ 35 Abs. 3 Fassung vom 3. März 1998.
-§ 35 Abs. 7 Fassung vom 28. August 1996.
-§ 35 Abs. 8 Fassung vom 16. März 1993; GS 92, 723.
-§ 35 Abs. 9 Fassung vom 28. August 1996.
-§ 35 Abs. 10 eingefügt am 28. August 1996.
-§ 35 Abs. 11 eingefügt am 28. August 1996.
-bis
-§ 35 eingefügt am 28. August 1996; GS 93, 1032.
+§ 35 Absatz 2 Fassung vom 28. August 1996.
+§ 35 Absatz 3 Fassung vom 3. März 1998.
+§ 35 Absatz 7 Fassung vom 28. August 1996.
+§ 35 Absatz 8 Fassung vom 16. März 1993; GS 92, 723.
+§ 35 Absatz 9 Fassung vom 28. August 1996.
+§ 35 Absatz 10 eingefügt am 28. August 1996.
+§ 35 Absatz 11 eingefügt am 28. August 1996.
+§ 35bis eingefügt am 28. August 1996; GS 93, 1032.
 
 100–5000
 
 614.62
 § 36. Kontrollschilder
 1
-1
-Abgabe von Kontrollschildern: )
+Abgabe von Kontrollschildern:1)
 Franken
-2
+a) Schilderpaar2)
 50
-a) Schilderpaar )
 b) Einzelschild
 25
 2
-3
-Einzug von Kontrollschildern und Ausweisen )
+Einzug von Kontrollschildern und Ausweisen3)
 300
 3
 Deponierung der Kontrollschilder und Wiedereinlösen
 40
 4
 Reservation eines bestimmten Schildes und
-4
-Wiederzuteilung nach Ablauf der Sperrfrist )
+Wiederzuteilung nach Ablauf der Sperrfrist4)
 200
 5
-5
-Zustellung aufgefundener Kontrollschilder )
+Zustellung aufgefundener Kontrollschilder5)
 30
 6
 Bearbeitungsgebühr für schriftliche Mitteilung an Fahrzeughalter
-6
-bei Aussetzen der Haftpflichtversicherung )
+bei Aussetzen der Haftpflichtversicherung6)
 20
-bis 7
-
-§ 36 . ) Abgabe von Kontrollschildern
+§ 36bis.7) Abgabe von Kontrollschildern
 Die Motorfahrzeugkontrolle kann bestimmte Kontrollschilder versteigern
 oder freihändig gegen einen bestimmten Betrag abgeben. Der Regierungsrat regelt die Einzelheiten in Weisungen. Er kann für die Rückgabe
 bestimmter Kontrollschilder Gebührenfreiheit gewähren.
-8
-
-§ 37. ) Fahrzeugprüfungen
+§ 37.8) Fahrzeugprüfungen
+1
 Prüfung von Motorfahrzeugen und Motorfahrrädern,
-9
-pro Stunde )
+pro Stunde9)
 150
 2
 Der mindestverrechenbare Zeitaufwand beträgt eine Viertelstunde.
 3
 Wird ein zur Prüfung angemeldetes oder aufgebotenes Fahrzeug ohne
 Abmeldung nicht vorgeführt oder nicht mindestens 10 Werktage vor der
-10
-Prüfung abgemeldet, ist die ordentliche Prüfungsgebühr geschuldet. )
+Prüfung abgemeldet, ist die ordentliche Prüfungsgebühr geschuldet.10)
 4
 Die Absätze 1-3 sind auch für Fahrzeugprüfungen ausserhalb der Amtsstelle anwendbar. Anfahrzeit und Auslagenersatz werden ebenfalls in
 Rechnung gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach § 38
@@ -1140,20 +1025,17 @@ Absatz 1.
 5
 Für die zweite und jede weitere Verschiebung des Prüfungstermins wird
 eine Gebühr von 50 Franken erhoben.
-1
-
-11
-
-§ 38. ) Sonderaufgaben der Experten
-1
+§ 38.11) Sonderaufgaben der Experten
 Sonderaufgaben wie Erstellen von Expertisen, Kontrolle von
-12
-Garagen und Fahrschulen, pro Stunde )
+Garagen und Fahrschulen, pro Stunde12)
 150
 2
 Anfahrzeit und Auslagenersatz werden ebenfalls in Rechnung gestellt.
 Die Gebühr für die Anfahrzeit bemisst sich nach Absatz 1.
+1
+
 ________________
+
 1
 
 )
@@ -1171,90 +1053,73 @@ ________________
 )
 9
 )
+
+§ 36 Absatz 1 Fassung vom 16. März 1993.
+§ 36 Absatz 1 Buchstabe a Fassung vom 28. August 1996.
+§ 36 Absatz 2 Fassung vom 28. August 1996.
+§ 36 Absatz 4 eingefügt am 28. August 1996.
+§ 36 Absatz 5 eingefügt am 28. August 1996.
+§ 36 Absatz 6 eingefügt am 28. August 1996.
+§ 36bis Fassung vom 28. August 1996.
+§ 37 Fassung vom 16. März 1993.
+§ 37 Absatz 1 Fassung vom 3. März 1998.
 10
-)
+) § 37 Absatz 3 Fassung vom 28. August 1996.
 11
-)
+) § 38 Fassung vom 16. März 1993; GS 92, 723.
 12
-)
+) § 38 Absatz 1 Fassung vom 28. August 1996; GS 93, 1032.
 2
 3
-
-§ 36 Abs. 1 Fassung vom 16. März 1993.
-§ 36 Abs. 1 lit. a Fassung vom 28. August 1996.
-§ 36 Abs. 2 Fassung vom 28. August 1996.
-§ 36 Abs. 4 eingefügt am 28. August 1996.
-§ 36 Abs. 5 eingefügt am 28. August 1996.
-§ 36 Abs. 6 eingefügt am 28. August 1996.
-bis
-§ 36 Fassung vom 28. August 1996.
-§ 37 Fassung vom 16. März 1993.
-§ 37 Abs. 1 Fassung vom 3. März 1998.
-§ 37 Abs. 3 Fassung vom 28. August 1996.
-§ 38 Fassung vom 16. März 1993; GS 92, 723.
-§ 38 Abs. 1 Fassung vom 28. August 1996; GS 93, 1032.
 
 11
 
 614.62
-1
-
-§ 39. ) Führerprüfung
+§ 39.1) Führerprüfung
 1
 Theoretische Führerprüfung
 Franken
 a) in der Gruppe
 30
-2
+b) Einzelprüfung2)
 120
-b) Einzelprüfung )
 2
-3
-Praktische Führerprüfung, pro Stunde )
+Praktische Führerprüfung, pro Stunde3)
 120
 3
 Bei unentschuldigtem Fernbleiben oder bei Nichtabmeldung mindestens
-4
-10 Werktage vor der Prüfung ist die ordentliche Gebühr zu entrichten. )
+10 Werktage vor der Prüfung ist die ordentliche Gebühr zu entrichten.4)
 4
 Für die zweite und jede weitere Verschiebung des Prüftermins
 50
 5
 Die Absätze 1-4 sind auch für Führerprüfungen ausserhalb der Amtsstelle
 anwendbar. Anfahrzeit und Auslagenersatz werden ebenfalls in Rechnung
-5
-gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach § 38 Absatz 1. )
-6
-
-§ 40. ... )
-7
-
-§ 41. ) Gebührenverfall
-1
+gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach § 38 Absatz 1.5)
+§ 40. ...6)
+§ 41.7) Gebührenverfall
 Wird ein Fahrzeug während des Jahres ausser Verkehr gesetzt, erfolgt
 keine Rückerstattung der Gebühren.
 2
 Werden Gebühren nicht fristgemäss bezahlt, lässt die Motorfahrzeugkontrolle nach einmaliger Mahnung die entsprechenden Ausweise durch
 die Polizei einziehen.
-§ 42. Gebühren für Motorfahrräder und Fahrräder
 1
+
+§ 42. Gebühren für Motorfahrräder und Fahrräder
 Für das Inverkehrsetzen eines Motorfahrrades wird eine jährliche Gebühr
-8
-von 20 Franken erhoben. )
+von 20 Franken erhoben.8)
 2
 Die mit der Verteilung der Fahrradkennzeichen betrauten Stellen verlangen für die Abgabe eines Fahrradkennzeichens einen Betrag, der vom
 Regierungsrat festgesetzt wird und der zusammen mit der Versicherungsprämie höchstens 6 Franken betragen darf.
-9
+1
 
-§ 43. ) Gebührenrahmen
+§ 43.9) Gebührenrahmen
 Innerhalb eines Gebührenrahmens sind die Gebühren nach den in § 3 des
-10
-Gebührentarifs vom 24. Oktober 1979 ) enthaltenen Regeln zu bemessen.
-11
-
-§ 44. ... )
+Gebührentarifs vom 24. Oktober 197910) enthaltenen Regeln zu bemessen.
+§ 44. ...11)
 
 ________________
+
 1
 
 )
@@ -1272,55 +1137,43 @@ ________________
 )
 9
 )
+
+§ 39 Fassung vom 16. März 1993.
+§ 39 Absatz 1 Buchstabe b Fassung vom 28. August 1996.
+§ 39 Absatz 2 Fassung vom 28. August 1996.
+§ 39 Absatz 3 Fassung vom 28. August 1996.
+§ 39 Absatz 5 eingefügt am 28. August 1996.
+§ 40 aufgehoben am 28. August 1996.
+§ 41 Fassung vom 28. Oktober 1970; GS 85, 212.
+§ 42 Absatz 1 Fassung vom 16. März 1993.
+§ 43 Fassung vom 22. Oktober 1986; GS 90, 589.
 10
-)
+) BGS 615.11.
 11
-)
+) § 44 aufgehoben am 28. August 1996; GS 93, 1032.
 2
 3
 
 12
 
-§ 39 Fassung vom 16. März 1993.
-§ 39 Abs. 1 lit. b Fassung vom 28. August 1996.
-§ 39 Abs. 2 Fassung vom 28. August 1996.
-§ 39 Abs. 3 Fassung vom 28. August 1996.
-§ 39 Abs. 5 eingefügt am 28. August 1996.
-§ 40 aufgehoben am 28. August 1996.
-§ 41 Fassung vom 28. Oktober 1970; GS 85, 212.
-§ 42 Abs. 1 Fassung vom 16. März 1993.
-§ 43 Fassung vom 22. Oktober 1986; GS 90, 589.
-BGS 615.11.
-§ 44 aufgehoben am 28. August 1996; GS 93, 1032.
-
 614.62
-bis 1
-
-§ 44 . ) Portospesen und Mahngebühren
+§ 44bis.1) Portospesen und Mahngebühren
 1
 Portospesen trägt, mit Ausnahme der Taxe für die Zustellung mit B-Post,
 der Empfänger.
 2
-Die erste Mahnung ist kostenlos. Für die zweite Mahnung wird eine Ge2
-bühr von 100 Franken erhoben. )
-ter 3
-
-§ 44 . )
-1
+Die erste Mahnung ist kostenlos. Für die zweite Mahnung wird eine Gebühr von 100 Franken erhoben.2)
+§ 44ter.3)
 Beträge unter 10 Franken werden nicht zurückerstattet.
 2
-Gebühren- und Steuerbeträge unter 10 Franken werden nicht eingefor4
-dert. Davon ausgenommen sind Drucksachen, Plaketten etc. )
+Gebühren- und Steuerbeträge unter 10 Franken werden nicht eingefordert. Davon ausgenommen sind Drucksachen, Plaketten etc.4)
 3
 Vorbehalten bleibt die Nachforderung von Beträgen, die der Schuldner
-ohne Grund vom Rechnungsbetrag abgezogen hat. In diesen Fällen werbis
-den mindestens 20 Franken und allenfalls eine Mahngebühr nach § 44
-5
-Absatz 2 erhoben. )
-quater 6
+ohne Grund vom Rechnungsbetrag abgezogen hat. In diesen Fällen werden mindestens 20 Franken und allenfalls eine Mahngebühr nach § 44bis
+Absatz 2 erhoben.5)
+1
 
-§ 44
-. ) Abstellen oder Einstellen
+§ 44quater.6) Abstellen oder Einstellen
 Für Fahrzeuge, die länger als sieben Tage auf dem Areal oder in den Gebäulichkeiten der MFK ab- oder eingestellt werden, sind ab dem achten
 Tag Standplatzgebühren pro Tag zu entrichten:
 Franken
@@ -1332,12 +1185,9 @@ c) Einstellen von schweren Fahrzeugen
 15
 d) Einstellen von Motorrädern und Motorfahrrädern
 5
-quinquies 7
-
-. ) Schiffsprüfungen
-§ 44
-8
-Prüfung von Schiffen, pro Stunde )
+§ 44quinquies.7) Schiffsprüfungen
+1
+Prüfung von Schiffen, pro Stunde8)
 150
 2
 Der mindestverrechenbare Zeitaufwand beträgt eine Viertelstunde.
@@ -1348,13 +1198,8 @@ Bei unentschuldigtem Fernbleiben oder bei Nichtabmeldung mindestens
 Für die zweite und jede weitere Verschiebung des Prüftermins
 50
 5
-Die Absätze 1–4 sind auch für Schiffsprüfungen ausserhalb der Amtsstellen anwendbar. Anfahrzeit und Auslagenersatz werden ebenfalls in Rechnung gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach § 38 Absatz
-1.
-1
-
-sexies 9
-
-§ 44 . ) Betriebsbewilligungen und Prüfungen
+Die Absätze 1–4 sind auch für Schiffsprüfungen ausserhalb der Amtsstellen anwendbar. Anfahrzeit und Auslagenersatz werden ebenfalls in Rechnung gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach § 38 Absatz 1.
+§ 44sexies.9) Betriebsbewilligungen und Prüfungen
 Ausstellen einer Betriebsbewilligung für Schiffe (Schiffsausweis)
 oder eines Duplikates
 2
@@ -1365,6 +1210,7 @@ Ausstellen eines Schiffsführerausweises oder eines Duplikates
 50
 
 ________________
+
 1
 
 )
@@ -1385,29 +1231,15 @@ ________________
 )
 2
 
-bis
-
-§ 44 eingefügt am 16. März 1993.
-bis
-§ 44 Abs. 2 Fassung vom 28. August 1996.
-ter
-§ 44 eingefügt am 16. März 1993.
-ter
-§ 44 Abs. 2 Fassung vom 28. August 1996.
-ter
-§ 44 Abs. 3 Fassung vom 28. August 1996.
-quater
-§ 44
-eingefügt am 28. August 1996.
-quinquies
-§ 44
-eingefügt am 28. August 1996.
-quinquies
-§ 44
-Abs. 1 Fassung vom 3. März 1998.
-sexies
-§ 44
-eingefügt am 28. August 1996; GS 93, 1032.
+§ 44bis eingefügt am 16. März 1993.
+§ 44bis Absatz 2 Fassung vom 28. August 1996.
+§ 44ter eingefügt am 16. März 1993.
+§ 44ter Absatz 2 Fassung vom 28. August 1996.
+§ 44ter Absatz 3 Fassung vom 28. August 1996.
+§ 44quater eingefügt am 28. August 1996.
+§ 44quinquies eingefügt am 28. August 1996.
+§ 44quinquies Absatz 1 Fassung vom 3. März 1998.
+§ 44sexies eingefügt am 28. August 1996; GS 93, 1032.
 
 13
 
@@ -1435,31 +1267,24 @@ Für die zweite und jede weitere Verschiebung des Prüfungstermins
 Die Absätze 3-5 und 7 sind auch für Schiffsführerprüfungen ausserhalb
 der Amtsstelle anwendbar. Anfahrzeit und Auslagenersatz werden ebenfalls in Rechnung gestellt. Die Gebühr für die Anfahrzeit bemisst sich nach
 § 38 Absatz 1.
-septies 1
-
-§ 44
-. ) Kontrollschilder
-1
+§ 44septies.1) Kontrollschilder
 Abgabe von Kontrollschildern, pro Paar
 2
 Einzug von Kontrollschildern und Schiffs- oder
 Schiffsführerausweisen
+1
 
 40
 300
 
-octies 2
-
-§ 44 . ) Gebührenfreiheit
-1
+§ 44octies.2) Gebührenfreiheit
 Für Schiffe des Bundes, der Kantone und der Gemeinden, die militärischen oder polizeilichen Zwecken oder zur Rettung dienen, sind keine
 Gebühren zu entrichten.
 2
 Die Motorfahrzeugkontrolle kann auf Gesuch hin klubeigene Rennruderboote von der Gebührenpflicht befreien.
-nonies 3
+1
 
-§ 44
-. ) Administrativverfahren
+§ 44nonies.3) Administrativverfahren
 1
 Administrativverfahren nach der Strassenverkehrsgesetzgebung
 des Bundes
@@ -1470,18 +1295,15 @@ Administrativverfahren nach der Bundesgesetzgebung
 30–600
 50–500
 
-4
-
-§ 45. ) Zuständigkeit
+§ 45.4) Zuständigkeit
 Für den Vollzug dieser Verordnung ist die kantonale Motorfahrzeugkontrolle zuständig.
-5
-
-§ 46. ) Beschwerde an das Polizei-Departement
+§ 46.5) Beschwerde an das Polizei-Departement
 Gegen Verfügungen der Motorfahrzeugkontrolle kann der Betroffene
 innert 10 Tagen seit Zustellung der Verfügung beim Polizei-Departement
 Beschwerde erheben.
 
 ________________
+
 1
 
 )
@@ -1496,29 +1318,18 @@ ________________
 
 14
 
-septies
-
-§ 44
-eingefügt am 28. August 1996.
-octies
-§ 44
-eingefügt am 28. August 1996.
-nonies
-§ 44
-eingefügt am 28. August 1996.
+§ 44septies eingefügt am 28. August 1996.
+§ 44octies eingefügt am 28. August 1996.
+§ 44nonies eingefügt am 28. August 1996.
 § 45 Fassung vom 28. Oktober 1970; GS 85, 212.
 § 46 Fassung vom 22. Oktober 1986.
 
 614.62
-1
-
-§ 47. ) Beschwerde an das Kantonale Steuergericht
+§ 47.1) Beschwerde an das Kantonale Steuergericht
 Gegen Entscheide des Polizei-Departementes kann der Betroffene innert
 10 Tagen seit Zustellung des Entscheides beim Kantonalen Steuergericht
 Beschwerde erheben.
-2
-
-§ 48. ... )
+§ 48. ...2)
 Zweiter Teil
 
 Schlussbestimmungen
@@ -1527,15 +1338,12 @@ Die rechtskräftigen Verfügungen und Entscheide der zuständigen Instanzen übe
 Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG).
 § 50. Aufhebung bisherigen Rechts
 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle widersprechenden Bestimmungen aufgehoben, insbesondere die Verordnung des Regierungsrates über die Steuern und Gebühren für den Verkehr
-3
-bis
-mit Motorfahrzeugen vom 15. September 1959 ) und §§ 49 und 50 Absatz 2 letzter Satz der Verordnung über den Motorfahrzeug- und Fahr4
-radverkehr vom 19. Juni 1933 ).
+mit Motorfahrzeugen vom 15. September 19593) und §§ 49 und 50bis Absatz 2 letzter Satz der Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 19. Juni 19334).
 § 51. Inkrafttreten
-5
-Diese Verordnung tritt am 1. Januar 1963 in Kraft. )
+Diese Verordnung tritt am 1. Januar 1963 in Kraft.5)
 
 ________________
+
 1
 
 )
@@ -1555,8 +1363,7 @@ Vollständig aufgehoben durch V vom 3. März 1978; GS 87, 458.
 Inkrafttreten der Änderungen vom:
 - 28. Oktober 1970 am 1. Januar 1971.
 - 26. Juni 1973 am 1. Januar 1974.
-bis
-- 23. Januar 1985, § 19 am 23. Januar 1985, § 19 Ziffer 5 am 1. Januar 1986.
+- 23. Januar 1985, § 19bis am 23. Januar 1985, § 19 Ziffer 5 am 1. Januar 1986.
 - 22. Oktober 1986 am 1. Januar 1987.
 - 23. März 1988 rückwirkend am 1. Januar 1988.
 - 28. November 1990 am 1. Januar 1991.
@@ -1565,6 +1372,7 @@ bis
 - 3. März 1998 am 1. Juli 1998;
 - 27. August 2002 am 1. Januar 2003;
 - 2. Juni 2002 am 1. Januar 2003. Der Zuschlag entfällt, wenn die Nettokosten
-des Kantons bezahlt sind, spätestens aber 20 Jahre nach Inkraftsetzung.
+des Kantons bezahlt sind, spätestens aber 20 Jahre nach Inkraftsetzung;
+- 26. Juni 2013 am 1. Januar 2014.
 
 15
