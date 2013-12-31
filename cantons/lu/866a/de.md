@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/58246/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/58247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien
 der Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995* (Stand 1. Juli 2013)
+vom 12. Dezember 1995* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 1995 1, 2
@@ -101,25 +101,25 @@ Anrechenbare Prämien
 Zur Berechnung des Anspruchs auf Prämienverbilligung gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
 a. Prämienregion 1:
 Erwachsene
-3972.–
+3936.–
 junge Erwachsene
-3552.–
+3516.–
 Kinder
-900.–
+888.–
 b. Prämienregion 2:
 Erwachsene
-3696.–
+3660.–
 junge Erwachsene
-3324.–
+3300.–
 Kinder
-828.–
+816.–
 c. Prämienregion 3:
 Erwachsene
-3540.–
+3504.–
 junge Erwachsene
-3156.–
+3132.–
 Kinder
-792.– 10
+780.– 10
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
 für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die
@@ -146,7 +146,7 @@ in Ausbildung 9000 Franken.
 9
 
 Fassung gemäss Änderung vom 17. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 382).
-Fassung gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 423).
+Fassung gemäss Änderung vom 17. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2013 684).
 Eingefügt durch Änderung vom 11. Juni 2013, in Kraft seit dem 1. Juli 2013 (G 2013 276).
 12
 SRL Nr. 620
@@ -194,7 +194,6 @@ Absatz 1 und macht die notwendigen Berechnungen. 18
 Bezüger von Sozialhilfe
 Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss
 den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 20 oder Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beziehen. 21
-
 1
 
 2
@@ -205,6 +204,7 @@ Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wi
 
 Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a
 Abs. 1 der Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991 23) und vorläufig aufgenommene Ausländer ohne Flüchtlingseigenschaft mit Ausländerausweis F. 24
+
 14
 
 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001
