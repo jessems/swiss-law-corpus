@@ -1,515 +1,277 @@
 ---
 jurisdiction: "VD"
 number: "963.41.2"
-title: "RÈGLEMENT sur l'allocation de subventions en vue de la prévention et de la défense contre l'incendie et les éléments naturels"
+title: "RÈGLEMENT sur la participation aux frais du service de défense contre l'incendie et de secours"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/123473/fr"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/303374aa-f120-4394-abbe-d68de731a854/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22217"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 14.12.1984, entrée en vigueur le 14.12.1984 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-963.41.2
-sur l'allocation de subventions en vue de la prévention et de la défense contre l'incendie et
-les éléments naturels
-(RSIEN)
-du 14 décembre 1984
+
+sur la participation aux frais du service de défense contre l'incendie et de secours
+
+(RPFSDIS)
+
+du 15 janvier 2014
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 72, 73 et 74 de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre
-l'incendie et les éléments naturels A
-vu le préavis du Département de la prévoyance sociale et des assurances B
+vu les articles 73a à 73e de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (LAIEN)[^1]
+
+vu l'article 20, alinéa 1 de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (LSDIS)[^2]
+
+vu le préavis du Département du territoire et de l'environnement
+
 arrête
 
-Chapitre I
+# Chapitre I Champ d'application et principes généraux
 
-Principes généraux
+###### Art. 1
 
-SECTION I
+<sup>1</sup> Le présent règlement a pour objet l'affectation par l'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA) de la part des primes d'assurance consacrée aux frais des services de défense contre l'incendie et de secours (ci-après : SDIS).
 
-DROIT AUX SUBVENTIONS
+<sup>2</sup> L'ECA contribue aux dépenses des SDIS, aux conditions fixées aux articles 73a à 73e LAIEN[^1] et à l'article 20, alinéa 1 LSDIS[^2] .
 
-Art. 1
-1
+<sup>3</sup> La participation financière de l'ECA au sens de l'alinéa précédent doit viser une utilisation judicieuse et modérée des ressources, en vue de garantir une sécurité de proximité efficace et uniforme sur l'ensemble du territoire.
 
-Seules peuvent être mises au bénéfice d'une subvention les dépenses faites en vue de la prévention et de la défense contre
-l'incendie des biens assurés auprès de l'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de
-Vaud (ci-après: l'établissement).
+<sup>4</sup> Le présent règlement détermine :
 
-Chapitre II
+- a. les conditions et la procédure relatives à la mise à disposition des SDIS d'équipements, de matériel et de véhicules au sens des articles 73a et 73b LAIEN ;
+- b. les modalités relatives aux taux, aux conditions et aux procédures d'octroi et de paiement des participations prévues à l'article 73c LAIEN, ainsi qu'à leur utilisation.
 
-Modalité d'allocation, de paiement et de contrôle
+<sup>5</sup> L'ECA peut compléter le présent règlement par des directives s'inscrivant dans les limites de celui-ci et tenant compte des impératifs d'économie et d'efficacité mentionnés à l'alinéa 3.
 
-SECTION I
+# Chapitre II Mise à disposition au sens de l'article 73b LAIEN
 
-ALLOCATION
+###### Art. 2[^3]
 
-Art. 2
-1
+<sup>1</sup> L'ECA, après consultation de la Fédération vaudoise des sapeurs-pompiers (FVSP) s'agissant de la planification générale des besoins, détermine la dotation nécessaire en équipements, matériel et véhicules (ci-après : les moyens) du SDIS, sur la base des exigences fixées par le standard de sécurité cantonal et en fonction des missions attribuées aux intervenants.
 
-Toute demande de subvention doit être formulée à l'établissement avant l'adjudication des travaux ou l'achat du matériel.
-Elle doit être accompagnée d'un devis, le cas échéant de plans, épures hydrauliques, plan directeur du réseau d'hydrants,
-plan financier ou pièces justificatives.
-2
+<sup>2</sup> Il planifie les acquisitions ou les remplacements nécessaires et établit un plan d'investissement pour garantir durablement le respect du standard de sécurité cantonal.
 
-L'établissement peut renoncer à la production de ces pièces pour les achats courants.
+<sup>3</sup> La planification peut être ajustée en fonction de l'évolution de la situation.
 
-Art. 3
-1
+###### Art. 3
 
-Lorsque l'établissement promet une subvention, l'exécution des travaux, respectivement l'achat du matériel, doit intervenir
-dans les deux ans; l'établissement peut toutefois accorder des prolongations de délai.
-Art. 4
-1
+<sup>1</sup> La participation de l'ECA doit inclure une réserve pour les équipements personnels et le matériel devenus défectueux ou détruits suite à un engagement, et dont le remplacement doit intervenir rapidement sous peine de compromettre la sécurité.
 
-Les taux des subventions sont, suivant leur objet, soit fixes, soit variables.
+###### Art. 4
 
-2
+<sup>1</sup> Les communes ou entités intercommunales exploitant un SDIS qui entendent bénéficier de prestations supplémentaires à la dotation définie par l'ECA au sens de l'article 2, alinéa 1 peuvent déposer une demande écrite en ce sens à l'ECA.
 
-Les maximums des taux variables sur les dépenses subventionnables effective-ment à la charge des communes sont fixés
-en fonction de leur situation financière, conformément au tableau dressé par le Département de l'intérieur et de la santé
-publique A :
-Classe 1 à 3
-20 %
-Classe 4 à 6
-25 %
-Classe 7 à 8
-30 %
-Classe 9 à 10
-35 %
-Classe 11 à 13
-40 %
-Les taux minimaux ne peuvent être inférieurs à 10 %.
+<sup>2</sup> L'ECA se détermine par écrit en appliquant les principes de l'article 1 et en respectant les limites financières de son budget annuel.
 
-SECTION II
+###### Art. 5
 
-PAIEMENT
+<sup>1</sup> Les frais effectifs d'entretien, de maintenance et de réparation relatifs aux moyens mis à disposition au sens de l'article 73b LAIEN[^1] sont pris en charge par l'ECA.
 
-Art. 5
-1
+<sup>2</sup> Une directive de l'ECA réglemente la prise en charge des frais du carburant utilisé dans le cadre d'interventions couvertes par l'ECA ou d'exercices prescrits par l'ECA.
 
-La subvention se calcule sur la base du montant effectif de la dépense. Elle ne peut cependant, sauf exception, dépasser la
-somme que l'établissement a initialement promise.
-Art. 6
-1
+<sup>3</sup> Les opérations courantes d'entretien, telles que lavage, contrôle des niveaux et de la pression des pneumatiques, sont à la charge des communes ou entités intercommunales exploitant un SDIS.
 
-La subvention est payée au vu du décompte et des pièces justificatives visés par l'autorité compétente ou le bénéficiaire, le
-cas échéant après reconnaissance des travaux et du matériel.
+###### Art. 6
 
-963.41.2
+<sup>1</sup> Les frais découlant de dommages survenant sur les moyens mis à disposition au sens de l'article 73b LAIEN[^1] et utilisés pour les besoins du service, ainsi que les frais relatifs aux assurances contractées pour couvrir ces dommages en vertu de l'article 73e, alinéa 1, chiffre 3 LAIEN, sont pris en charge par l'ECA.
 
-R. subventions défense c. l'incendie et les éléments naturels
+<sup>2</sup> En cas de dommages intentionnels ou causés par une négligence grave, l'ECA peut demander le remboursement des frais y relatifs aux communes ou entités intercommunales exploitant un SDIS à la disposition desquelles les moyens ont été remis. Elles peuvent également être tenues de rembourser à l'ECA les frais résultant de dommages au matériel qui auraient pu être évités par la mise en œuvre de mesures préventives adéquates.
 
-Art. 7
-1
+# Chapitre III Participations financières et prestations de l'ECA
 
-Des acomptes peuvent être payés pour des travaux importants sur présentation d'un état de situation.
+## Section I Participations financières versées aux services de défense incendie et de secours (SDIS)
 
-SECTION III
+### Sous-section I Frais d'exercices et d'intervention des SDIS
 
-CONTRÔLE
+###### Art. 7
 
-Art. 8
-1
+<sup>1</sup> La solde versée aux membres d'un SDIS suite à un exercice prescrit par l'ECA ou à une intervention pour des biens assurés auprès de l'ECA fait l'objet d'une participation financière.
 
-Le bénéficiaire d'une subvention est tenu de maintenir en bon état les installations et appareils subventionnés.
+###### Art. 8[^4]
 
-Art. 9
-1
+<sup>1</sup> Les montants pris en charge sont fixés dans un tarif établi par l'ECA. Ils peuvent être différenciés en fonction des attributions, du genre de prestations, ainsi que du grade.
 
-En cas de sinistre, le matériel subventionné doit être mis à la disposition des corps de sapeurs-pompiers ou des civils qui
-sont à même de l'utiliser.
-Art. 10
-1
+<sup>2</sup> Les montants du tarif versés par membre participant doivent être compris dans les limites suivantes :
 
-L'établissement peut contrôler en tout temps l'état et le fonctionnement des ouvrages et du matériel subventionnés, du
-point de vue de la prévention et de la défense contre l'incendie.
-2
+- a. exercices : de 20 à 25 francs de l'heure ;
+- b. interventions : de 30 à 35 francs de l'heure.
 
-Ces contrôles laissent entière l'éventuelle responsabilité du propriétaire de l'ouvrage ou du matériel en cas de vice de
-construction ou de défaut d'entretien.
-Art. 11
-1
+###### Art. 9
 
-L'établissement peut réclamer le remboursement de tout ou partie d'une subvention qui aurait été payée sur le vu
-d'indications erronées ou incomplètes. Il possède le même droit si l'installation ou le matériel subventionné est vendu ou
-supprimé, ou si un entretien défectueux compromet leur utilisation.
-2
+<sup>1</sup> Le montant total de la participation allouée pour une intervention est en principe limité à l'effectif mis sur pied par le centre de traitement des alarmes pour faire face à l'événement. Toutefois, si des circonstances le justifient, la rémunération d'intervenants supplémentaires peut également faire l'objet d'une participation financière.
 
-L'action se prescrit par 5 ans à compter du jour où l'établissement a eu connaissance du fait l'autorisant à exiger ce
-remboursement.
-3
+<sup>2</sup> Le principe et les modalités de la participation financière sont déterminés sur la base d'un rapport établi pour chaque intervention par le SDIS. Ce rapport est transmis à l'ECA. La procédure de transmission est fixée par une directive de l'ECA.
 
-Cette action est sans préjudice d'éventuelles poursuites pénales.
+###### Art. 10[^5]
 
-Chapitre III
+<sup>1</sup> L'ECA participe au maximum à hauteur de 5 francs par an et par sapeur incorporé au paiement de la cotisation à la Caisse de secours de la Fédération suisse des sapeurs-pompiers.
 
-Catégories et taux de subventions
+### Sous-section II Frais de formation cantonale des membres des SDIS
 
-SECTION I
+###### Art. 11[^6]
 
-RÉSEAUX D'HYDRANTS
+<sup>1</sup> Un montant forfaitaire de 100 francs par participant est versé par jour de formation organisé par l'ECA.
 
-Art. 12
-1
+<sup>2</sup> Chaque participant à un cours exigeant une formation théorique préalable et individuelle perçoit pour celle-ci un montant forfaitaire unique de :
 
-Seuls peuvent être mis au bénéfice d'une subvention les projets comportant une amélioration importante des conditions de
-lutte contre le feu et conformes aux exigences de l'établissement.
-Art. 13
-1
+- a. 25 francs pour les cours de moins d'un jour ;
+- b. 50 francs pour les cours d'un jour et plus.
 
-Ne peuvent bénéficier d'une subvention: les dépenses pour la constitution du capital nécessaire à l'exécution des travaux,
-le prix d'achat de l'eau ou des terrains, les frais de recherche d'eau, les essais de pompage, les frais de servitudes constituées
-sur les terrains, les frais d'installation concernant les concessions d'eau particulières, les installations de traitement de l'eau,
-les révisions et l'entretien des réseaux (sans remplacement de conduites), les frais de contrôle par les autorités communales,
-les indemnités pour dégâts aux cultures, les frais d'inauguration, comme d'ailleurs toutes les dépenses qui n'auraient pas été
-faites dans l'intérêt exclusif de l'oeuvre elle-même.
-2
+### Sous-section III Frais d'entretien des moyens propriété des communes ou entités intercommunales exploitant un SDIS
 
-Pour les réseaux d'hydrants et d'alimentation dépourvus de compteurs domestiques, les frais de captage, d'adduction, de
-construction de stations de pompage et de réservoirs d'alimentation ne bénéficient d'aucune subvention.
-Art. 14
-1
+###### Art. 12[^7]
 
-Lorsque les travaux sont en relation avec de l'eau de boisson, la subvention ne peut être payée qu'après une enquête
-établissant que l'eau est potable et que les travaux de captage et d'amenée ont été convenablement exécutés.
-2
+<sup>1</sup> Pour autant qu'ils soient reconnus nécessaires au respect du standard de sécurité cantonal, les véhicules propriété des communes ou entités intercommunales exploitant un SDIS sont mis au bénéfice des mêmes participations ou prestations que celles prévues à l'article 5, alinéa 2.
 
-Le Laboratoire cantonal communique à l'établissement le résultat de son enquête ainsi qu'un rapport sur l'exécution des
-travaux.
-Art. 15
-1
+<sup>2</sup> La participation aux autres frais d'entretien et de maintenance des véhicules désignés à l'alinéa 1 fait l'objet d'un montant forfaitaire annuel de 800 francs par véhicule de moins de 6 tonnes et de 1'500 francs par véhicule de 6 tonnes ou plus. Font exception les frais d'entretien et de réparation nécessaires à l'engagement opérationnel des échelles automobiles et des véhicules tonne-pompe, qui sont couverts intégralement par l'ECA moyennant une analyse de la situation au cas par cas.
 
-La réserve incendie doit être proportionnée au nombre et à l'importance des bâtiments à protéger. Elle ne doit pas être
-inférieure à 150 m pour les hameaux ou les petites communes.
-2
+### Sous-section IV Détachements de premier secours (DPS)
 
-Pour les réseaux ou zones de pression ne disposant que d'un réservoir, la réserve incendie doit être répartie dans 2 cuves
-munies d'un by-pass.
-3
+###### Art. 13[^8]
 
-Elle doit être maintenue en permanence et ne peut être utilisée à d'autres fins.
+<sup>1</sup> Une directive de l'ECA règle la participation financière aux frais des DPS mentionnés ci-dessous, dans les limites suivantes :
 
-4
+- a. frais de permanence, définis en fonction de la catégorie de site opérationnel DPS, au sens de l'article 16, alinéas 2 et 3 du règlement du 15 décembre 2010 d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (RLSDIS)[^9] , compris dans les limites de 40 à 60 francs par personne et par jour de permanence ;
+- b. frais administratifs de gestion du DPS, compris dans les limites de 20 à 30 francs par incorporé DPS et par année, au sens de l'article 20, alinéa 2 RLSDIS ;
+- c. émoluments perçus par le Service des automobiles et de la navigation (SAN) pour l'acquisition du permis C1, sur la base d'un montant forfaitaire de 140 francs par permis C1 délivré ;
+- d. frais d'examens médicaux pour les titulaires d'un permis C1, sur la base d'un montant forfaitaire annuel de 135 francs pour 50% de l'effectif du DPS, déterminé conformément à l'article 20, alinéa 2 RLSDIS ;
+- e. frais d'examens médicaux pour porteur d'appareil respiratoire isolant, sur la base d'un montant forfaitaire annuel de 135 francs pour 50% de l'effectif du DPS, déterminé conformément à l'article 20, alinéa 2 RLSDIS ;
+- f. émoluments inhérents aux concessions de radiocommunication, sur la base des frais effectifs facturés par l'Office fédéral de la communication (OFCOM) correspondant aux canaux de radiocommunication reconnus par l'ECA.
 
-Le volume de la réserve d'alimentation ne sera pas inférieur à celui de la réserve incendie.
+### Sous-section V Service de défense contre l'incendie et de secours de la Ville de Lausanne (SDIS Lausanne)
 
-Assurances contre les incendies et les éléments naturels
+###### Art. 14[^10]
 
-963.41.2
+<sup>1</sup> Les frais d'exercices, d'intervention, de formation interne et de permanence des membres professionnels du SDIS Lausanne font l'objet d'une participation financière, selon les modalités prévues par le présent règlement.
 
-Art. 16
-1
+<sup>2</sup> Cette participation financière est limitée aux frais nécessaires au respect du standard de sécurité cantonal. Elle est calculée sur la base d'un montant de 65 francs par heure et par sapeur-pompier professionnel.
 
-L'établissement peut exiger la commande à distance de la vanne incendie du réservoir.
+###### Art. 15
 
-Art. 17
-1
+<sup>1</sup> L'engagement par l'ECA du SDIS Lausanne pour des missions de soutien cantonal ou pour des engagements nécessitant des compétences ou des moyens particuliers en dehors du territoire de la commune de Lausanne fait l'objet d'une convention passée entre l'ECA et la Ville de Lausanne.
 
-Le calibre des conduites alimentant les hydrants (bouches d'incendie) doit être adapté aux conditions locales. Il ne doit
-cependant pas être inférieur à 125 mm, sauf autorisation de l'établissement.
-Art. 18
-1
+<sup>2</sup> L'ECA peut également s'engager, par convention passée avec la Ville de Lausanne, à augmenter sa participation financière aux frais du SDIS Lausanne en contrepartie d'activités de soutien logistique ou d'autres activités convenues. Cas échéant, la convention règlera également les modalités de collaboration entre l'ECA et le SDIS Lausanne, notamment en matière opérationnelle et administrative.
 
-Sont hydrants à haute pression, les bouches d'incendie répondant aux conditions débit/pression minimales suivantes:
-1. Débit: 500 litres par minute; pression dynamique 6 bar (60 mCE), ou
-2. Débit: 1000 litres par minute; pression dynamique 3 bar (30 mCE).
+## Section II Participations financières versées dans le cadre des cours cantonaux et régionaux de formation des sapeurs-pompiers
 
-2
+###### Art. 16[^11]
 
-Sont hydrants à basse pression les bouches d'incendie répondant aux conditions débit/pression minimales suivantes:
-1. Débit: 500 litres par minute; pression dynamique 3 bar (30 mCE), ou
-2. Débit: 1000 litres par minute; pression dynamique nulle.
+<sup>1</sup> La solde versée aux personnels engagés pour la formation des sapeurs-pompiers fait l'objet d'une participation financière de l'ECA en application de l'article 73d, alinéa 1, lettre b LAIEN[^1] .
 
-3
+<sup>2</sup> Les tarifs des soldes prises en charge sont fixés dans une directive établie par l'ECA. Ils sont différenciés en fonction des attributions et du genre de prestations, et compris dans les limites suivantes :
 
-Dans l'étude de projets importants, il sera tenu compte des débits d'alimentation qui devront s'ajouter aux débits incendie.
+- a. commandant de cours de 37 à 50 francs de l'heure ;
+- b. chef de classe de 30 à 40 francs de l'heure ;
+- c. personnel auxiliaire de 22 à 30 francs de l'heure.
 
-4
+<sup>3</sup> Des indemnités pour frais de déplacement et frais divers sont définies dans une directive établie par l'ECA et peuvent être allouées aux personnels engagés pour la formation des sapeurs-pompiers.
 
-Lorsque la pression statique dépasse 10 bar, l'établissement peut imposer des réducteurs de pression.
+## Section III Prestations fournies aux services de défense incendie et de secours internes
 
-Art. 19
-1
+###### Art. 17
 
-Les zones industrielles doivent être équipées d'hydrants (bouches d'incendie) à haute pression.
+<sup>1</sup> L'ECA fournit uniquement l'équipement personnel des sapeurs-pompiers membres des services de défense incendie et de secours internes au sens de l'article 15 LSDIS[^2] .
 
-2
+# Chapitre IV Modalités des participations financières
 
-Quand les circonstances locales le justifient, notamment lorsque la densité des constructions est particulièrement élevée
-ou que des exploitations présentent des risques spéciaux, l'établissement peut exiger en n'importe quel point des zones
-industrielles et des groupes de bâtiments importants, un débit supérieur permettant notamment d'alimenter les installations
-d'extinction automatique.
-Art. 20
-1
+## Section I Effectifs
 
-Peuvent bénéficier d'une subvention la construction de réservoirs couverts pour prises directes pour motopompes et
-l'aménagement de barrages ou retenues sur cours d'eau.
-Art. 21
-1
+###### Art. 18
 
-L'établissement peut exiger la mise en soumission des travaux importants. Il peut en outre demander à prendre
-connaissance des soumissions avant de fixer le montant de sa subvention.
-2
+<sup>1</sup> Les critères permettant la détermination de la participation financière de l'ECA aux rémunérations et aux soldes des membres des SDIS fixées à l'article 8, ainsi que la fourniture de l'équipement personnel font l'objet d'une directive de l'ECA établie conformément à l'article 20 RLSDIS[^9] , qui tient compte notamment du nombre d'habitants, du nombre de communes et de l'effectif nécessaire à la réalisation des missions dévolues aux SDIS.
 
-Les travaux ne doivent être adjugés qu'après approbation du projet par l'établissement. Ils doivent être exécutés
-conformément aux règles de l'art.
-3
+## Section II Locaux
 
-L'établissement peut établir des directives administratives et techniques.
+###### Art. 19
 
-Art. 22
-1
+<sup>1</sup> La construction, la transformation ou l'agrandissement de locaux techniques, administratifs et servant à l'entreposage des moyens des sites opérationnels des DPS, au sens de l'article 2, propriété des communes ou entités intercommunales exploitant un SDIS, fait l'objet d'une participation financière unique.
 
-La subvention est calculée en fonction des obligations légales, de l'amélioration de la défense incendie, de la situation
-financière de la commune et de la rentabilité du réseau.
-Art. 23
-1
+<sup>2</sup> Une participation financière unique reste réservée pour les locaux définis à l'alinéa 1 qui ne seraient pas propriété des communes ou entités intercommunales exploitant un SDIS.
 
-Les comptes des travaux de captage et d'adduction d'eau, de station de pompage, de réservoirs et de réseaux d'hydrants
-doivent être distincts.
-2
+<sup>3</sup> L'ECA fixe dans une directive les conditions auxquelles il octroie sa participation financière prévue aux alinéas 1 et 2, en différenciant les locaux techniques et administratifs d'une hauteur de 2,50 m des locaux d'une hauteur de 4,50 m servant à l'entreposage du matériel roulant.
 
-Ils seront accompagnés des plans de repérage et d'exécution.
+###### Art. 20
 
-Art. 24
-1
+<sup>1</sup> L'ECA fixe dans la directive la détermination des volumes pris en compte en fonction de l'affectation des locaux (techniques, administratifs ou d'entreposage). Il limite sa participation aux volumes nécessaires à la réalisation des missions attribuées aux sites opérationnels des DPS, et dans la mesure où les locaux respectent les prescriptions sur la protection incendie édictées par l'Association des établissements cantonaux d'assurance incendie (AEAI).
 
-Les subventions ne sont allouées que si les installations sont sous contrôle des autorités compétentes.
+<sup>2</sup> Les montants des participations sont indexés en fonction de l'indice du coût de construction fixé par le Conseil d'Etat selon l'article 25 LAIEN[^1] et en vigueur au jour de la décision d'octroi de la participation. Le tarif maximal appliqué est de :
 
-963.41.2
+605 francs par m<sup>3</sup>à l'indice 117 pour les locaux techniques et administratifs ;
 
-R. subventions défense c. l'incendie et les éléments naturels
+440 francs par m<sup>3</sup>à l'indice 117 pour les locaux servant à l'entreposage du matériel roulant.
 
-Art. 25
-1
+Ces montants peuvent être augmentés de 10% si la construction obtient le label Minergie.
 
-Les réseaux d'hydrants répondant aux conditions fixées aux articles 12 à 24 du présent règlement bénéficient:
-1. d'un taux variable fixé à l'article 4 du présent règlement pour les réserves incendie de réservoirs, pour les
-conduites sous pression alimentant des hydrants (bouches d'incendie), pour les hydrants (bouches d'incendie),
-pour la télécommande de vannes incendie;
-2. d'un taux fixe de 10 % pour les captages, les pompages, les adductions et leurs installations de télécommande et
-télémesure, sur le montant des travaux concernant la tranche de débit total d'alimentation (à l'étiage) inférieur à
-3 litres/minute par m de réserve incendie;
-3. d'un taux fixe de 10 % pour les réserves d'alimentation des réservoirs;
-4. d'un taux fixe de 20 % pour les remplacements de conduites sous pression alimentant des hydrants (bouches
-d'incendie), la création de réservoirs couverts et les aménagements de barrages et retenues sur cours d'eau;
-5. d'un taux fixe de 10 % pour les remplacements des conduites d'adduction, de transport ou de liaison;
-6. d'un taux fixe de 20 % sur les dépenses subventionnables à charge des particuliers; toutefois, le paiement ne
-peut intervenir que si la valeur d'assurance de base des bâtiments protégés par ces aménagements atteint Fr. 500
-000.-, 5 ans au plus après l'allocation de la subvention.
+<sup>3</sup> La participation financière peut être refusée ou réduite en fonction de la durée de l'amortissement calculée sur une période de 30 ans de locaux ayant déjà fait l'objet d'une participation de l'ECA.
 
-Art. 26
-1
+###### Art. 21
 
-Afin de faciliter la création de réseaux régionaux utiles à la défense contre l'incendie, l'établissement peut allouer des
-subventions complémentaires.
-2
+<sup>1</sup> Avant le paiement de sa participation financière unique, l'ECA doit vérifier le coût réel des locaux concernés.
 
-Les réseaux régionaux intéressant au moins 3 communes peuvent bénéficier d'un taux complémentaire de 5 à 10 %.
+<sup>2</sup> Si les coûts devisés s'avèrent supérieurs aux coûts réels, la participation de l'ECA ne pourra dépasser ces derniers.
 
-Art. 27
-1
+<sup>3</sup> Sauf circonstances particulières justifiées, le montant payé ne peut pas être supérieur à celui pour lequel l'ECA s'est engagé.
 
-Toute subvention peut être refusée à une commune qui n'aura pas accepté de participer à l'établissement d'un réseau
-régional si, par la suite, elle décide de créer ses propres installations.
-Art. 28
-1
+###### Art. 22
 
-Les extensions à basse pression, celles non imposées par des obligations légales, ne bénéficient que d'une subvention
-réduite, soit le taux maximum moins un taux de 5 à 20 %. Il en est de même pour les réseaux dont la rentabilité financière
-est favorable.
-Art. 29
-1
+<sup>1</sup> Le remboursement de la participation financière peut être exigé dans les situations suivantes :
 
-Les communes qui ont reçu une subvention pour l'installation d'un réseau de distribution d'eau ne peuvent vendre de l'eau
-à d'autres communes ou accorder des concessions d'eau à des particuliers domiciliés en dehors de leur territoire sans
-l'autorisation de l'établissement, et à des conditions approuvées par lui.
-2
+- a. la participation financière a été payée sur la base d'indications erronées ou incomplètes ;
+- b. les locaux ayant fait l'objet d'une participation financière sont supprimés ou vendus ;
+- c. les locaux ayant fait l'objet d'une participation financière changent d'affection ;
+- d. l'entretien des locaux ayant fait l'objet d'une participation financière est défectueux.
 
-En cas d'abus, le remboursement total ou partiel de la subvention peut être réclamé.
+<sup>2</sup> Le droit au remboursement des participations financières se prescrit par un an à compter du jour où l'ECA a eu connaissance des motifs du remboursement, mais au plus tard dix ans après sa naissance.
 
-SECTION II
+<sup>3</sup> Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, ce dernier est applicable.
 
-PRÉVENTION DES INCENDIES
+## Section III Conditions applicables à toutes les participations financières versées par l'ECA
 
-Art. 30
-1
+###### Art. 23
 
-Les postes à alimentation axiale, les extincteurs, les seaux-pompes et les pompes à main peuvent bénéficier d'une
-subvention, au taux fixe de:
-1. 20 % pour les postes à alimentation axiale et les seaux-pompes et les pompes à main;
-2. 15 % pour les extincteurs.
-Art. 31
-1
+<sup>1</sup> Les participations financières sont versées aux communes ou entités intercommunales exploitant un SDIS.
 
-Les installations de détection des incendies et d'extinction automatique assurant une protection totale du bâtiment peuvent
-bénéficier d'une subvention, au taux maximum de:
-1. 20 % pour les installations de détection des incendies.
-2. 30 % pour les installations d'extinction automatique.
-2
+<sup>2</sup> Sous réserve des sapeurs-pompiers salariés au sens de l'article 17, alinéa 2 LSDIS[^2] , les participations financières relatives aux soldes pour la formation cantonale, les exercices, les interventions ou les permanences doivent être intégralement redistribuées aux sapeurs-pompiers dont l'activité a donné lieu à l'octroi de la participation, sous réserve des modalités d'application de la législation sur les assurances sociales par les communes ou entités intercommunales exploitant un SDIS.
 
-Lorsque ces mesures de prévention des incendies sont imposables ou imposées en application de dispositions légales,
-réglementaires ou de décisions d'un service officiel, le taux de subvention est réduit de moitié.
-Art. 32
-1
+###### Art. 24
 
-La construction de murs coupe-feu ou de rideaux coupe-feu, ainsi que l'installation d'un paratonnerre peuvent bénéficier
-d'une subvention au taux fixe de 20 %, lorsque ces mesures de prévention des incendies ne sont pas imposables ou
-imposées en application de dispositions légales, réglementaires ou de décisions d'un service officiel.
+<sup>1</sup> Tout changement d'affectation des locaux ayant fait l'objet d'une participation financière de l'ECA ou toute modification des moyens mis à disposition par l'ECA doivent faire l'objet d'une demande préalable à celui-ci ; l'article 22, alinéa 1, lettre c est réservé.
 
-Assurances contre les incendies et les éléments naturels
+<sup>2</sup> L'ECA peut contrôler en tout temps l'état, respectivement le fonctionnement, des locaux ayant fait l'objet d'une participation financière et des moyens mis à disposition ; l'article 22, alinéa 1, lettre d est réservé.
 
-SECTION III
+<sup>3</sup> Ces contrôles laissent entière l'éventuelle responsabilité du propriétaire de l'ouvrage, respectivement du bénéficiaire de moyens, en cas de vice de construction ou de défaut d'entretien.
 
-963.41.2
+###### Art. 25
 
-SERVICE DE DÉFENSE CONTRE L'INCENDIE
+<sup>1</sup> Lorsque des locaux ou des moyens bénéficient également d'autres subventions ou participations financières que celle accordée par l'ECA, la participation financière de ce dernier peut être réduite.
 
-Art. 33
-1
+###### Art. 26
 
-L'établissement prend à sa charge les frais:
-1. des cours de district destinés à former les machinistes de motopompes, les aspirants sous-officiers, les
-sous-officiers sapeurs-pompiers;
-2. des cours cantonaux pour les aspirants-officiers et les aspirants-commandants sapeurs-pompiers;
-3. des cours cantonaux pour les spécialistes des corps de sapeurs-pompiers et des centres de renfort;
-4. des cours cantonaux de perfectionnement pour les officiers sapeurs-pompiers.
+<sup>1</sup> L'ECA peut demander la rétrocession de la part de la facturation émise au sens de l'article 22 LSDIS[^2] correspondant aux frais d'acquisition et d'entretien qu'il a consentis pour les moyens mis à disposition, dès lors qu'ils sont utilisés pour d'autres missions ou tâches que celles de la défense contre l'incendie et les dangers résultant des éléments naturels définies par la LAIEN.
 
-Art. 34
-1
+# Chapitre V Dispositions finales et transitoires
 
-Peuvent bénéficier d'une subvention les primes d'assurance contre les accidents et la maladie des sapeurs-pompiers en
-service payées par les communes.
-2
+###### Art. 27
 
-Le paiement de la subvention intervient après réception de la liste nominative de l'effectif du corps de sapeurs-pompiers.
+<sup>1</sup> Le règlement du 14 décembre 1984 sur l'allocation de subventions en vue de la prévention et de la défense contre l'incendie et les éléments naturels (RSIEN) est abrogé.
 
-3
+###### Art. 28
 
-La participation de l'établissement au paiement des primes d'assurance est fixée à Fr. 3.- par an et par sapeur-pompier
-incorporé.
-Art. 35
-1
+<sup>1</sup> Le règlement du 19 mai 1999 sur la participation aux frais de prévention et de défense contre l'incendie et les éléments naturels (RPFIEN) est abrogé.
 
-L'établissement peut fixer la dotation en matériel subventionnable des différents corps communaux de sapeurs-pompiers
-et des centres de renfort.
-Art. 36
-1
+###### Art. 29
 
-Il n'est payé aucune subvention inférieure à Fr. 100.- pour l'acquisition de matériel de secours par les communes.
+<sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014.
 
-Art. 37
-1
-
-Le matériel et les aménagements de défense contre l'incendie qui sont au bénéfice d'une subvention accordée dans le cadre
-de la protection civile ne peuvent être subventionnés par l'établissement.
-Art. 38
-1
-
-Le matériel de secours bénéficie:
-1. d'un taux variable fixé à l'article 4 du présent règlement pour les communes;
-2. d'un taux fixe de 20 % pour les particuliers.
-
-Art. 39 1
-1
-
-L'établissement participe aux frais d'achat de matériel et d'exploitation des centres de renfort.
-
-2
-
-Ces frais, sur la base d'une demande préalable ou d'un budget annuel, peuvent bénéficier d'une subvention maximale de 75
-%.
-3
-
-Les frais d'intervention des centres de renfort hors de la commune de stationnement pour des sinistres de bâtiments ou de
-biens mobiliers assurés par l'établissement sont remboursables.
-
-Chapitre IV
-
-Dispositions finales
-
-Art. 40
-1
-
-L'arrêté du 6 août 1968 sur l'allocation de subsides en vue de la prévention et de la défense contre l'incendie et autres
-dommages est abrogé.
-Art. 41
-1
-
-Le Département de la prévoyance sociale et des assurances A (Etablissement cantonal d'assurance contre l'incendie) est
-chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
-
-Tableau des modifications ( RSIEN )
-
-963.41.2
-
-en vigueur
-Etat au 01.04.2004
-
-Règlement sur l'allocation de subventions en vue de la prévention et
-de la défense contre l'incendie et les éléments naturels (RSIEN)
-
-963.41.2-01
-
-du 14.12.1984
-
-(RA/FAO 1984 586)
-
-ev le 14.12.1984
-
-(RA/FAO 1984 586)
-
-modif. en
-
-(RA/FAO 1994 353)
-
-ev le 01.01.1995
-
-(RA/FAO 1994 353)
-
-bloc le 09.11.1994
-Art.
-39
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-963.41.2
-
-Tableau des commentaires (RSIEN)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur l'allocation de subventions en vue de la prévention et de la
-défense contre l'incendie et les éléments naturels (RSIEN)
-du 14.12.1984
-Préambule
-Comm. A : Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les
-éléments naturels (RSV 963.41)
-Comm. B : Actuellement Département de la sécurité et de l'envrionnement
-
-Art. 4
-
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l’environnement
-
-Art. 41
-
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l'envrionnement
+[^1]: Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (BLV 963.41)
+[^2]: Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15)
+[^3]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 1-2; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^4]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 2, a-b; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^5]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 1; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^6]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 1; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^7]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 1; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^8]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 1, a-c; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^9]: Règlement du 15.12.2010 d'application de la loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15.1)
+[^10]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 2; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
+[^11]: Historique: Modif. 1 du 06.09.2023 (Modification Al. 2, a-c; entrée en vigueur au 06.09.2023; Introduction Art. 28a; entrée en vigueur au 06.09.2023)
