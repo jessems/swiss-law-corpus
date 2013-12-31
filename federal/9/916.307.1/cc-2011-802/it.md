@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Ordinanza del DEFR del 26 ottobre 2011 concernente la produzione e l'immissione sul mercato degli alimenti per animali, additivi per alimenti per animali e alimenti dietetici per animali (Ordinanza sul libro dei prodotti destinati all'alimentazione animale, OLAlA)"
 short: "OLAlA"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ alimenti per animali, additivi per alimenti per animali e
 alimenti dietetici per animali
 (Ordinanza sul libro dei prodotti destinati all’alimentazione animale,
 OLAlA)1
-del 26 ottobre 2011 (Stato 1° luglio 2013)
+del 26 ottobre 2011 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)2,
 visti gli articoli 7 capoverso 2, 8, 9 capoverso 1, 11, 15 capoverso 2, 16,
@@ -7000,8 +7000,6 @@ Tutti i prodotti naturali –
 e i prodotti sintetici
 corrispondenti
 
-52
-
 6
 
 7
@@ -7024,10 +7022,6 @@ Tutte
 
 –
 –
-
-916.307.1
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Categoria 3: additivi nutrizionali
 Gruppo funzionale a): vitamine, provitamine e sostanze chimicamente definite ad effetto analogo
@@ -7109,8 +7103,6 @@ alimenti per bestiame giovane
 
 Altre specie o categorie
 animali
-Suinetti
-Vitelli
 
 –
 
@@ -7121,56 +7113,11 @@ alimenti
 d’allattamento
 Tutti gli alimenti
 
-–
-
-10000 UI
-
-Soltanto negli
-alimenti
-d’allattamento
-
-–
-
-4000 UI
-
-–
-
-La somministrazione
-simultanea di
-vitamina D3 è
-vietata
-"
-
-–
-
-2000 UI
-
-–
-
-"
-
-E 670
-
-3
-
-a
-
-Vitamina D2
-
-–
-
-Bovini
-Ovini
-Equidi
-Altre specie o categorie
-animali, ad eccezione di
-pollame e pesci
-
-53
+52
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Numero
 d’identifi
@@ -7218,18 +7165,55 @@ Altre disposizioni
 
 9
 
-E 671
+E 670
 
 3
 
 a
 
-Vitamina D3
+Vitamina D2
 
 –
 
 Suinetti
 Vitelli
+
+–
+
+10000 UI
+
+Soltanto negli
+alimenti
+d’allattamento
+
+Bovini
+Ovini
+Equidi
+Altre specie o categorie
+animali, ad eccezione di
+pollame e pesci
+Suinetti
+Vitelli
+
+–
+
+4000 UI
+
+–
+
+La somministrazione
+simultanea di
+vitamina D3 è
+vietata
+"
+
+–
+
+2000 UI
+
+–
+
+"
 
 –
 
@@ -7285,6 +7269,87 @@ vietata
 
 "
 
+E 671
+
+53
+
+3
+
+a
+
+Vitamina D3
+
+–
+
+916.307.1
+
+Agricoltura
+
+Numero
+d’identifi
+cazione
+
+Categoria
+
+Gruppo
+funzionale
+
+Additivo
+
+Denominazione
+chimica,
+descrizione
+
+Specie animale o
+categoria di animali
+
+Età
+massima
+
+Tenore massimo per
+kg di alimento
+completo con
+un’umidità del 12 %
+
+Altre disposizioni
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+3a670a
+
+3
+
+a
+
+25-idrossicolecalciferolo
+
+Composizione
+dell’additivo:
+forma stabilizzata
+di 25-idrossicolecalciferolo
+Caratterizzazione
+del principio attivo:
+25-idrossicolecalciferolo,
+C27H44O2.H2O
+numero CAS:
+63283-36-3
+
 Polli da ingrasso
 Altro pollame
 Tacchini da ingrasso
@@ -7311,77 +7376,6 @@ con vitamina D3
 per kg di alimento
 completo
 
-3a670a
-
-54
-
-3
-
-a
-
-25-idrossicolecalciferolo
-
-Composizione
-dell’additivo:
-forma stabilizzata
-di 25-idrossicolecalciferolo
-Caratterizzazione
-del principio attivo:
-25-idrossicolecalciferolo,
-C27H44O2.H2O
-numero CAS:
-63283-36-3
-
-916.307.1
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
-
-Numero
-d’identifi
-cazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione
-chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Età
-massima
-
-Tenore massimo per
-kg di alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
 Criteri di purezza:
 25-idrossicolecalciferolo > 94 %,
 Altri steroli correlati < 1 % ciascuno
@@ -7394,17 +7388,8 @@ alte prestazioni
 insieme a uno
 spettrometro di
 massa (HPLC-MS)
-Determinazione
-della vitamina D3
-nell’alimento
-completo:
-metodo HPLC a
-fase inversa con
-rivelazione UV a
-265 nm [EN
-12821:2000]
 
-55
+54
 
 (40 UI vit. D3 =
 0,001 mg):
@@ -7416,21 +7401,10 @@ i polli da ingrasso e i tacchini da ingrasso,
 l’altro pollame,
 – ≤ 0,050 mg per
 i suini
-3. Non è consentito
-l’uso simultaneo
-di vitamina D2
-4. Il tenore di
-etossichina deve
-essere riportato
-sull’etichetta
-5. Ai fini della
-sicurezza: utilizzare dispositivi di
-protezione
-dell’apparato respiratorio
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Numero
 d’identifi
@@ -7450,6 +7424,16 @@ descrizione
 Specie animale o
 categoria di animali
 
+Età
+massima
+
+Tenore massimo per
+kg di alimento
+completo con
+un’umidità del 12 %
+
+Altre disposizioni
+
 1
 
 2
@@ -7462,27 +7446,6 @@ categoria di animali
 
 6
 
-–
-
-Tutte le sostanze
-del gruppo, ad eccezione
-della vitamina A e della
-vitamina D
-
-Tutte
-
-56
-
-Età
-massima
-
-Tenore massimo per
-kg di alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
 7
 
 8
@@ -7491,13 +7454,45 @@ Altre disposizioni
 
 –
 
+3. Non è consentito
+l’uso simultaneo
+di vitamina D2
+4. Il tenore di
+etossichina deve
+essere riportato
+sull’etichetta
+5. Ai fini della
+sicurezza: utilizzare dispositivi di
+protezione
+dell’apparato respiratorio
+Tutti gli alimenti
+
+Determinazione
+della vitamina D3
+nell’alimento
+completo:
+metodo HPLC a
+fase inversa con
+rivelazione UV a
+265 nm [EN
+12821:2000]
+
 –
 
-Tutti gli alimenti
+55
+
+Tutte le sostanze
+del gruppo, ad eccezione
+della vitamina A e della
+vitamina D
+
+Tutte
+
+–
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Categoria 3: additivi nutrizionali
 Gruppo funzionale: b) composti di oligoelementi
@@ -7580,7 +7575,7 @@ totale)
 Chelato ferroso di idrato di
 glicina
 
-57
+56
 
 FeCl3 · 6H2O
 Fe3(C6H5O7)2 · 6H2O
@@ -7615,7 +7610,7 @@ sintetica)
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Numero
 d’identificazione
@@ -7647,7 +7642,7 @@ Iodio – I
 
 E3
 
-58
+57
 
 3
 
@@ -7736,7 +7731,7 @@ Co(NO3)2 · 6H2O
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Numero
 d’identificazione
@@ -7845,7 +7840,7 @@ talune razze ovine»
 Chelato rameico di idrato di
 glicina
 
-59
+58
 
 CuCO3 · Cu(OH)2 · H2O
 CuCl2 · 2H2O
@@ -7864,7 +7859,7 @@ sintetica)
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Numero
 d’identificazione
@@ -7887,8 +7882,6 @@ completo con un’umidità del
 
 Altre disposizioni
 
-8
-
 1
 
 2
@@ -7902,6 +7895,8 @@ Altre disposizioni
 6
 
 7
+
+8
 
 E5
 
@@ -7931,14 +7926,17 @@ MnCO3
 MnCl2 · 4H2O
 
 Pesci 100 (in totale)
+Altre specie 150 (in
+totale)
+
 –
-Altre specie 150 (in totale) –
+–
 
 Chelato di manganese di
 idrato di glicina
 E6
 
-60
+59
 
 3
 
@@ -8000,7 +7998,7 @@ Alimenti per allattamento
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Numero
 d’identificazione
@@ -8075,7 +8073,7 @@ b
 
 b
 
-61
+60
 
 Molibdeno – Molibdato di ammonio
 Mo
@@ -8127,7 +8125,7 @@ dispositivi di protezione
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Numero
 d’identificazione
@@ -8180,7 +8178,7 @@ Selenio – Se
 
 34
 
-62
+61
 
 (97–99 % di selenio organico)
 Metodo analitico34:
@@ -8245,7 +8243,7 @@ utenti durante la manipolazione: dispositivi di protezione dell’apparato re-
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Numero
 d’identificazione
@@ -8296,14 +8294,14 @@ atomico con fornetto di grafite
 Zeeman (AAS) oppure AAS
 ibrido
 
-63
+62
 
 spiratorio, guanti e
 occhiali di sicurezza.
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Categoria 3: additivi nutrizionali
 Gruppo funzionale c): aminoacidi, loro sali e analoghi
@@ -8363,7 +8361,7 @@ liquido
 
 c
 
-64
+63
 
 DL-metionina
 per ruminanti,
@@ -8433,7 +8431,7 @@ min. 6,2 %
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 N.
 
@@ -8477,7 +8475,7 @@ Sale di calcio di acido DL-2idrossi-4-metilmercaptobutirrico
 
 3.1.7
 
-65
+64
 
 3
 
@@ -8564,7 +8562,7 @@ monomero
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 N.
 
@@ -8607,7 +8605,7 @@ originale)
 
 35
 
-66
+65
 
 3
 
@@ -8661,7 +8659,7 @@ dell’analogo della
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 N.
 
@@ -8745,7 +8743,7 @@ liquido
 (L-lisina HCl,
 liquido)
 
-67
+66
 
 L-Lisina, tecnicamente pura
 NH2-(CH2)4-CH(NH2)COOH
@@ -8796,7 +8794,7 @@ min. 22,4 %
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 N.
 
@@ -8825,7 +8823,7 @@ c
 
 3c3.7.1 3
 
-68
+67
 
 Descrizione
 
@@ -8859,8 +8857,8 @@ c
 
 L-valina
 
-Acqua
 Solfato di L-lisina e relativi
+Acqua
 sottoprodotti risultanti dalla
 L-lisina
 fermentazione di sciroppo di
@@ -8868,11 +8866,11 @@ zucchero, melassa, cereali,
 prodotti amidacei e relativi
 idrolisati con Corynebacterium glutamicum
 [NH2-(CH2)4-CH(NH2)COOH]2 · HSO4
-L-treonina, tecnicamente
 Acqua
+L-treonina, tecnicamente
 pura
-LCH3-CH(OH)-CH(NH2)treonina
-COOH
+Ltreonina
+CH3-CH(OH)-CH(NH2)COOH
 Composizione dell’additivo: Acqua
 L-valina
 L-valina con una purezza
@@ -8906,7 +8904,7 @@ min. 98 %
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 N.
 
@@ -8925,7 +8923,7 @@ Additivo
 
 3.4.1
 
-69
+68
 
 3
 
@@ -8975,7 +8973,7 @@ min. 98 %
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Categoria 3: additivi nutrizionali
 Gruppo funzionale d): urea e suoi derivati
@@ -9023,7 +9021,7 @@ rumine funzionante
 Biureto tecnicamente puro
 (CONH2)2-NH
 
-70
+69
 
 Descrizione
 
@@ -9087,11 +9085,10 @@ per animali:
 denominazione del
 prodotto come
 descritto nella
-colonna 4
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 N.
 
@@ -9135,8 +9132,6 @@ Osservazioni
 
 2.1.3.
 
-71
-
 3
 
 d
@@ -9149,6 +9144,8 @@ C0(NH2)2 · H3PO4
 rumine funzionante
 (fosfato d’urea)
 
+70
+
 Azoto
 Fosforo
 
@@ -9159,6 +9156,7 @@ min.
 16,5 %
 min. 18 %
 
+colonna 4
 tenore del prodotto
 nell’ alimento per
 animali
@@ -9187,7 +9185,7 @@ grezza totale)
 
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 N.
 
@@ -9220,7 +9218,7 @@ rumine funzionante
 (isobutilene
 diuretico)
 
-72
+71
 
 Descrizione
 
@@ -9274,8 +9272,9 @@ proteina grezza (in %
 riferito alla proteina
 grezza totale)
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
+916.307.1
 RU 2011
 
 Categoria 4: additivi zootecnici36
@@ -9284,17 +9283,16 @@ Categoria 5: coccidiostatici e istomonostatici37
 36
 37
 
-73
+72
 
 Liste degli additivi autorizzati per alimenti per animali della categoria 4 consultabili in Internet sotto www.agroscope.admin.ch > Pratica > Nutrizione animale
 > Controllo degli alimenti per animali > Basi legali dal 2012 > Allegati 1-11 > Allegato 2 > Allegato 2.4a >Allegato 2.4b e Allegato 2.4d
 Lista degli additivi autorizzati per alimenti per animali della categoria 5 consultabile in Internet sotto www.agroscope.admin.ch > Pratica > Nutrizione animale
 > Controllo degli alimenti per animali > Basi legali dal 2012 > Allegati 1-11 > Allegato 2 > Allegato 2.5
 
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+
 916.307.1
-
-Agricoltura
-
 Allegato 3
 (art. 5, 6 e 10)
 
@@ -9306,16 +9304,16 @@ della direttiva 2008/38/CE38.
 
 38
 
-74
-
 Direttiva 2008/38/CE della Commissione del 5 mar. 2008 che stabilisce un elenco degli
 usi previsti per gli alimenti per animali destinati a particolari fini nutrizionali, GU L 62
 del 6.3.2008, pag. 9; modificata da ultimo dal Regolamento (UE) 1070/2010, GU L 306
 del 23.11.2010, pag. 42.
 
+73
+
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Allegato 4.139
 (art. 2)
@@ -9329,6 +9327,8 @@ mercato come alimenti per animali:
 
 39
 40
+
+74
 
 a.
 
@@ -9381,11 +9381,9 @@ provenienti da condutture indipendenti nell’industria di produzione di derrate
 alimenti per animali; se queste condutture sono alimentate con acqua, essa non può essere
 utilizzata negli alimenti per animali, a meno che si tratti di acque salubri e pulite.
 
-75
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
 
 Parte 2
 Per quanto riguarda gli animali da reddito, i prodotti seguenti non possono essere
@@ -9404,13 +9402,13 @@ l’alimentazione animale solo se sono conformi agli articoli 27–34 dell’ord
 
 41
 
-76
-
 RS 916.441.22
+
+75
 
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Allegato 4.2
 (art. 3)
@@ -9446,6 +9444,8 @@ segue:
 
 43
 
+76
+
 a.
 
 «Comunità europea» come «Svizzera»;
@@ -9463,12 +9463,9 @@ applicazione del regolamento (CE) n. 882/2004 del Parlamento europeo e del Consi
 relativo al livello accresciuto di controlli ufficiali sulle importazioni di alcuni mangimi e
 alimenti di origine non animale e che modifica la decisione 2006/504/CE della Commissione, GU L 194 del 25.7.2009, pag. 11; modificato da ultimo dal regolamento di esecuzione (UE) n.799/2011 del 9.8.2011, GU L 205 del 10.8.2011, pagg. 15–21.
 
-77
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 5
 (art. 16)
 
@@ -9478,9 +9475,6 @@ e l’omologazione di additivi per alimenti per animali
 1 Una domanda di omologazione di un additivo per alimenti per animali deve conte-
 
 nere le indicazioni e gli allegati seguenti:
-
-78
-
 a.
 
 data;
@@ -9525,14 +9519,14 @@ un campione dell’additivo per alimenti per animali con indicazione di:
 3. durata di conservazione,
 4. tenore di principio attivo,
 5. peso,
+77
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
-
+916.307.1
 6.
 7.
 8.
 
-916.307.1
+Agricoltura
 
 descrizione delle proprietà,
 descrizione dell’imballaggio,
@@ -9553,17 +9547,16 @@ n. 429/200844.
 
 44
 
+78
+
 Regolamento (CE) n. 429/2008 della Commissione del 25 apr. 2008 sulle modalità di
 applicazione del regolamento (CE) n. 1831/2003 del Parlamento europeo e del Consiglio
 per quanto riguarda la preparazione e la presentazione delle domande e la valutazione e
 l’autorizzazione di additivi per mangimi, GU. L 133 del 22.5.2008, pag. 1.
 
-79
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 6.1
 (art. 17)
 
@@ -9629,11 +9622,11 @@ m. sostanze per la riduzione della contaminazione degli alimenti per animali
 dalle micotossine: sostanze che inibiscono o riducono l’assorbimento delle
 micotossine, ne facilitano l’escrezione o ne modificano il modo di agire.
 
-80
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+79
 
 916.307.1
+
+Agricoltura
 
 2 Della categoria «2. Additivi organolettici» fanno parte i seguenti gruppi funzionali:
 
@@ -9692,22 +9685,18 @@ altri additivi zootecnici.
 funzionali:
 a.
 
+80
+
 determinate sostanze a effetto coccidiostatico e istomonostatico.
 
-81
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 6.2
 (art. 15)
 
 Condizioni generali per l’uso di additivi
 per alimenti per animali
-
-82
-
 1.
 
 Il quantitativo di additivi che esiste in taluni alimenti per animali allo stato
@@ -9732,9 +9721,12 @@ Nel caso di premiscele contenenti additivi per l’insilamento, sull’etichetta
 devono essere aggiunte chiaramente dopo «PREMISCELA» le parole «con
 additivi per l’insilamento».
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+81
 
 916.307.1
+
+Agricoltura
+
 Allegato 7
 (art. 21)
 
@@ -9748,6 +9740,8 @@ variazioni procedurali, i valori riportati al capoverso 2 devono essere adattati
 conseguenza, in modo da interessare unicamente i margini di tolleranza tecnica.
 2 Ove si riscontri che la composizione di una materia prima o di un alimento composto per animali deroghi al valore di etichettatura dei componenti analitici stabilito
 negli allegati 1.1, 1.2, 8.2 e 8.3, si applicano le tolleranze seguenti:
+
+82
 
 a.
 
@@ -9775,11 +9769,9 @@ ii) ± 20 % del tenore dichiarato per i tenori dichiarati inferiori al 5 %, ma
 pari o superiori all’1 %,
 iii) ± 0,2 % della massa o del volume complessivi per i tenori dichiarati inferiori all’1 %;
 
-83
-
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 d.
 
@@ -9882,13 +9874,13 @@ da 16 a meno di 24
 25 %
 6,0 unità
 
-84
+83
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+916.307.1
 
 Elemento analitico
 
-916.307.1
+Agricoltura
 
 Tenore dichiarato
 
@@ -10038,6 +10030,8 @@ consentiti
 
 Acqua (umidità)
 
+84
+
 da 1 a meno di 5
 5 e più
 
@@ -10056,16 +10050,12 @@ da 5 a meno di 12,5
 1,0 unità
 8%
 
-85
-
-916.307.1
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Elemento analitico
 
 Tenore energetico
 Tenore proteico
-
-Agricoltura
 
 Tenore dichiarato
 
@@ -10079,6 +10069,8 @@ se non diversamente 5 %
 prescritto da un
 10 %
 metodo ufficiale
+
+916.307.1
 
 verso l’alto
 
@@ -10134,14 +10126,14 @@ ammesso.
 
 45
 
-86
-
 Nel presente punto, 1 unità corrisponde a 1 mg, 1000 UI (unità internazionali), 1 × 109
 UFC (unità formanti colonie) o 100 unità di attività dell’enzima dell’additivo per alimento per animale corrispondente per kg di alimento per animale, a seconda dei casi.
 
+85
+
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Allegato 8.1
 (art. 7, 8 e 9)
@@ -10178,25 +10170,21 @@ alimenti per animali nella razione giornaliera.
 
 5.
 
+86
+
 Fermi restando i metodi analitici, nel caso di alimenti per animali da compagnia è possibile sostituire l’espressione «proteina grezza» con «proteina»,
 «oli e grassi grezzi» con «tenore in materia grassa» e «ceneri grezze» con
 «residuo incenerito» o «materia inorganica».
 
-87
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 8.2
 (art. 7 e 9)
 
 Indicazioni di etichettatura per materie prime
 e alimenti composti per animali da reddito
 Capitolo I: Etichettatura di additivi per alimenti per animali
-
-88
-
 1.
 
 Il nome specifico dell’additivo per alimenti per animali definito nell’atto
@@ -10235,14 +10223,18 @@ sua quantità aggiunta.
 
 Se un additivo fa parte di più gruppi funzionali, si indica il gruppo funzionale o la categoria corrispondente alla sua funzione principale per quanto attiene all’alimento per animali interessato.
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+87
 
 916.307.1
+
+Agricoltura
 
 Capitolo II: Etichettatura di componenti analitici
 1.
 
 2.
+
+88
 
 I componenti analitici di alimenti composti per animali da reddito devono
 essere etichettati come segue:
@@ -10321,12 +10313,9 @@ Se indicati sotto la dicitura dei «Componenti analitici», gli aminoacidi, le
 vitamine e/o gli oligoelementi devono essere dichiarati con la loro quantità
 totale.
 
-89
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 8.3
 (art. 7 e 9)
 
@@ -10349,8 +10338,6 @@ categoria «additivi nutrizionali» secondo l’allegato 6.1.
 In deroga al capoverso 1, per gli additivi dei gruppi funzionali «conservanti», «antiossidanti» e «coloranti» secondo l’allegato 6.1, occorre indicare unicamente il gruppo funzionale rispettivo.
 In tal caso, lo stabilimento responsabile dell’etichettatura deve comunicare
 all’acquirente, su richiesta, le informazioni secondo il capoverso 1.
-
-90
 
 3.
 
@@ -10379,11 +10366,12 @@ sua quantità aggiunta.
 
 Se un additivo fa parte di più gruppi funzionali, si indica il gruppo funzionale o la categoria corrispondente alla sua funzione principale per quanto attiene all’alimento per animali interessato.
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
-
-8.
+89
 
 916.307.1
+8.
+
+Agricoltura
 
 Lo stabilimento responsabile dell’etichettatura fornisce alle autorità competenti ogni informazione concernente la composizione o le proprietà dichiarate dell’alimento per animali che immette sul mercato. Ciò consente di verificare l’esattezza delle informazioni figuranti sull’etichetta, comprese le
 indicazioni complete su tutti gli additivi utilizzati.
@@ -10401,19 +10389,6 @@ li
 Fibra grezza
 Oli e grassi grezzi
 Ceneri grezze
-
-Gatti, cani e animali
-da pelliccia
-Gatti, cani e animali
-da pelliccia
-Gatti, cani e animali
-da pelliccia
-Gatti, cani e animali
-da pelliccia
-
-Alimenti minerali
-complementari per animali
-
 Calcio
 Sodio
 Fosforo
@@ -10437,8 +10412,24 @@ Gatti, cani e animali
 da pelliccia
 
 Fibra grezza
-Oli e grassi grezzi
+
 Ceneri grezze
+
+90
+
+Gatti, cani e animali
+da pelliccia
+Gatti, cani e animali
+da pelliccia
+Gatti, cani e animali
+da pelliccia
+Gatti, cani e animali
+da pelliccia
+
+Alimenti minerali
+complementari per animali
+
+Oli e grassi grezzi
 
 2.
 
@@ -10448,20 +10439,14 @@ Se indicati sotto la dicitura dei «Componenti analitici», gli aminoacidi, le
 vitamine e/o gli oligoelementi devono essere dichiarati con la loro quantità
 totale.
 
-91
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 8.4
 (art. 12)
 
 Disposizioni specifiche relative all’etichettatura
 di alimenti non conformi per animali
-
-92
-
 1.
 
 I materiali contaminati devono riportare in etichetta la dicitura «alimenti per
@@ -10476,15 +10461,21 @@ seguente indicazione aggiuntiva «alimenti per animali contenenti livelli eccess
 secondo l’allegato 10); da usarsi a fini di alimentazione animale unicamente
 previa adeguata purificazione».
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+91
 
 916.307.1
+
+Agricoltura
+
 Allegato 8.5
 (art. 18)
 
 Prescrizioni specifiche relative all’etichettatura di premiscele
 e di determinati additivi per alimenti per animali
 Per gli additivi per alimenti per animali menzionati e per le premiscele che li contengono devono essere fornite le seguenti indicazioni supplementari:
+
+92
+
 a.
 
 additivi zootecnici e additivi coccidiostatici e istomonostatici:
@@ -10527,11 +10518,9 @@ f.
 sostanze aromatiche:
 – quantità aggiunta nelle premiscele.
 
-93
-
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 Allegato 8.6
 (art. 14)
@@ -10574,11 +10563,11 @@ PAISO (g/kg) = 560 + 0,00033xPG2SO – 5,8230xrPG – 0,00384xLG2SO –
 0,4886xFGSO
 Indicazione dei tenori di sostanza nutritiva in g/kg SO, dati di rPG in %.
 
-94
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+93
 
 916.307.1
+
+Agricoltura
 
 2. Suini
 Energia digeribile suini (EDS)
@@ -10617,11 +10606,11 @@ Energia digeribile cavalli (EDC)
 EDCSO (MJ/kg) = 13,24 + 0,0097xPGSO – 0,0126xFGSO + 0,0216xLGSO
 Indicazione delle sostanze nutritive grezze in g/kg SO
 
-95
+94
+
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
 
 5. Vitelli da ingrasso
 Energia metabolizzabile vitelli (EMV)
@@ -10656,11 +10645,11 @@ Indicazione delle sostanze nutritive grezze in g/kg di alimento.
 Il valore del tenore energetico in alimenti composti per animali viene espresso
 con un decimale.
 
-96
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+95
 
 916.307.1
+
+Agricoltura
 
 Abbreviazioni
 A
@@ -10676,6 +10665,8 @@ rPG
 SO
 SS
 Zuc
+
+96
 
 =
 =
@@ -10705,12 +10696,9 @@ Sostanza organica (SS meno CG)
 Sostanza secca
 Zuccheri totali, calcolati come saccarosio
 
-97
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
-
 Allegato 946
 (art. 21)
 
@@ -10722,8 +10710,6 @@ animali sono conformi agli allegati I–VIII del regolamento (CE) n. 152/200947.
 46
 47
 
-98
-
 Nuovo testo giusta il n. II cpv. 2 dell’O del DEFR del 15 mag. 2013, in vigore dal
 1° lug. 2013 (RU 2013 1739).
 Regolamento (CE) n. 152/2009 della Commissione del 27 gen. 2009 che fissa i metodi di
@@ -10731,9 +10717,11 @@ campionamento e d’analisi per i controlli ufficiali degli alimenti per gli ani
 del 26.2.2009, pag. 1; da ultimo modificato dal regolamento (UE) n. 51/2013, GU L 20
 del 23.1.2013, pag. 33.
 
+97
+
 916.307.1
 
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+Agricoltura
 
 Allegato 1048
 (art. 19)
@@ -10770,6 +10758,8 @@ prodotto utilizzato come alimento per animale:
 
 50
 
+98
+
 Aggiornato dal n. II cpv. 2 dell’O del DEFR del 15 mag. 2013, in vigore dal
 1° lug. 2013 (RU 2013 1739).
 Direttiva 2002/32/CE del Parlamento europeo e del Consiglio del 7 mag. 2002 relativa
@@ -10778,20 +10768,40 @@ pag. 10; da ultimo modificata dal regolamento (UE) n. 107/2013, GU L 35 del 6.2.
 pag. 1.
 RS 817.021.23
 
-99
-
 916.307.1
 
-Agricoltura
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
-Allegato 11
+Allegato 1151
 (art. 20)
 
 Requisiti relativi alle imprese del settore dell’alimentazione
-animale diverse da quelle al livello della produzione primaria
-di alimenti per animali che devono essere registrate
-od omologate secondo gli articoli 47 e 48 OsAlA
+animale diverse da quelle al livello della produzione primaria di
+alimenti per animali che devono essere registrate od omologate
+secondo gli articoli 47 e 48 OsAlA
+Definizione
+L’espressione prodotti derivati da oli vegetali designa qualsivoglia prodotto diverso
+dall’olio raffinato derivato da oli vegetali greggi o recuperati mediante:
+1.
+
+trattamento oleochimico,
+
+2.
+
+trattamento per il biodiesel,
+
+3.
+
+distillazione, o
+
+4.
+
+raffinazione chimica o fisica.
+
 Impianti e attrezzature
+
+51
+
 1.
 
 Gli impianti per la trasformazione e lo stoccaggio degli alimenti per animali,
@@ -10814,7 +10824,19 @@ a. tutte le bilance e gli strumenti di misurazione usati nella produzione di
 alimenti per animali devono essere appropriati per la gamma di pesi o
 volumi da misurarsi e devono essere regolarmente sottoposti a verifiche
 della loro precisione;
-b. tutti i miscelatori usati nella produzione di alimenti per animali devono
+
+Aggiornato dal n. II cpv. 2 dell’O del DEFR del 15 mag. 2013, in vigore dal
+1° gen. 2014 (RU 2013 1739).
+
+99
+
+916.307.1
+
+Agricoltura
+
+b.
+
+tutti i miscelatori usati nella produzione di alimenti per animali devono
 essere appropriati per la gamma di pesi e volumi da miscelarsi e in grado di produrre opportune miscele e diluizioni omogenee. Gli operatori
 devono dimostrare l’efficacia dei miscelatori per quanto concerne
 l’omogeneità.
@@ -10831,12 +10853,6 @@ Gli impianti di scarico devono essere adatti allo scopo; devono essere concepiti
 
 L’acqua usata nella produzione degli alimenti per animali deve essere di
 qualità adatta per gli animali; le condutture dell’acqua devono essere in materiale inerte.
-
-100
-
-Ordinanza sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
 
 7.
 
@@ -10870,9 +10886,15 @@ Deve essere designata una persona qualificata quale responsabile della produzion
 
 Gli operatori del settore dell’alimentazione animale devono assicurare che le
 diverse fasi della produzione si svolgono secondo procedure e istruzioni
+
+100
+
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+
+916.307.1
+
 scritte prestabilite allo scopo di definire, verificare e gestire i punti critici del
 processo di fabbricazione.
-
 3.
 
 Devono essere prese misure tecniche od organizzative per evitare o, eventualmente, ridurre al minimo le contaminazioni incrociate e gli errori. Devono essere disponibili mezzi sufficienti e idonei per poter effettuare i controlli
@@ -10882,12 +10904,6 @@ durante la fabbricazione.
 
 La presenza di alimenti per animali vietati ai fini della protezione della salute dell’uomo o degli animali, di sostanze indesiderabili e di altri contaminanti deve essere sorvegliata e devono essere poste in atto appropriate strategie
 di controllo per ridurre al minimo il rischio.
-
-101
-
-916.307.1
-
-Agricoltura
 
 5.
 
@@ -10900,6 +10916,22 @@ per animali.
 
 Gli imprenditori del settore dell’alimentazione animale devono adottare le
 misure adeguate per garantire l’efficace tracciabilità dei prodotti.
+
+7.
+
+I produttori di oli o grassi miscelati che immettono sul mercato determinati
+prodotti destinati all’alimentazione animale, devono tenere detti prodotti
+fisicamente separati dai prodotti destinati a scopi diversi, a meno che questi
+ultimi adempiano i requisiti di cui all’allegato 10.
+
+8.
+
+L’etichettatura deve indicare chiaramente se i prodotti sono destinati
+all’alimentazione animale o ad altri scopi, come l’impiego tecnico. Se il
+produttore dichiara espressamente sull’etichetta che una determinata partita
+di un prodotto non è destinata all’alimentazione animale o umana, questa
+dichiarazione non deve in seguito essere modificata da un operatore in una
+fase successiva della filiera di produzione.
 
 Controllo della qualità
 1.
@@ -10924,6 +10956,12 @@ caso di non conformità – dalle materie prime ai prodotti finali.
 4.
 
 Per garantire la rintracciabilità, il produttore deve provvedere a una documentazione sulle materie prime utilizzate nel prodotto finale. Tale documentazione deve essere tenuta a disposizione dell’autorità competente, almeno
+101
+
+916.307.1
+
+Agricoltura
+
 per un periodo commisurato all’uso per il quale i prodotti sono immessi sul
 mercato. Inoltre, devono essere prelevati campioni degli ingredienti e di ciascuna partita di prodotto fabbricato e immesso sul mercato o di ciascuna
 porzione specifica di produzione (in caso di produzione continua) in quantità
@@ -10935,18 +10973,221 @@ per il quale gli alimenti per animali sono immessi sul mercato. Nel caso di
 alimenti per animali da compagnia, il fabbricante deve conservare soltanto
 campioni del prodotto finito.
 
-Stoccaggio e trasporto
+Monitoraggio della diossina
 1.
+
+Gli operatori del settore dell’alimentazione umana e animale che immettono
+sul mercato grassi, oli o prodotti da essi derivati destinati all’alimentazione
+animale devono fare analizzare tali prodotti presso laboratori accreditati per
+il tenore di diossine e PCB diossina-simili, in conformità dell’allegato 9. Tali
+analisi sono effettuate a complemento del sistema di «analisi dei rischi e
+controllo dei punti critici» (principi HACCP) conformemente all’articolo 44
+OsAlA:
+
+2.
+
+Le analisi di cui al numero 1 vanno effettuate come segue:
+
+2.1
+
+Trasformatori di oli vegetali greggi
+
+2.1.1
+
+Deve essere analizzato il 100 per cento delle partite di oli di cocco greggi.
+Una partita può comprendere al massimo 1000 tonnellate di olio di cocco
+greggio.
+
+2.1.2
+
+Deve essere analizzato il 100 per cento delle partite dei prodotti derivati da
+oli vegetali destinate all’alimentazione animale a eccezione di glicerolo,
+lecitina e gomme. Una partita può comprendere al massimo 1000 tonnellate
+di prodotti derivati da oli vegetali.
+
+2.2
+
+Produttori di grassi animali
+Deve essere effettuata un’analisi rappresentativa ogni 2000 tonnellate di
+grasso animale e di prodotti da esso derivati appartenenti alla categoria 3,
+secondo l’articolo 7 dell’ordinanza del 25 maggio 201152 concernente
+l’eliminazione dei sottoprodotti di origine animale (OESA).
+
+2.3
+
+52
 
 102
 
-Gli alimenti per animali trasformati devono essere tenuti separati dai componenti delle materie prime e dagli additivi non trasformati per evitare una
-contaminazione incrociata degli alimenti per animali trasformati; si devono
-usare adeguati materiali di imballaggio.
+Produttori di olio di pesce
+
+RS 916.441.22
 
 Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
+
+2.3.1
+
+Deve essere analizzato il 100 per cento delle partite di olio di pesce se ottenuto da:
+– prodotti derivati da olio di pesce greggio diverso dall’olio di pesce raffinato;
+– prodotti della pesca per i quali non si dispone di dati storici di monitoraggio, di origine non specificata o provenienti dal mar Baltico;
+– sottoprodotti di origine ittica provenienti da stabilimenti di produzione
+di pesce destinato al consumo umano non riconosciuti in virtù della
+legislazione sulle derrate alimentari;
+– melù o menade.
+Una partita può comprendere al massimo 1000 tonnellate di olio di pesce.
+
+2.3.2
+
+Deve essere analizzato il 100 per cento delle partite in uscita derivate da olio
+di pesce greggio diverso dall’olio di pesce raffinato. Una partita può comprendere al massimo 1000 tonnellate di olio di pesce greggio.
+
+2.3.3
+
+Per quanto riguarda l’olio di pesce non menzionato nel numero 2.3.1 deve
+essere condotta un’analisi rappresentativa ogni 2000 tonnellate.
+
+2.3.4
+
+L’olio di pesce decontaminato per mezzo di un trattamento ufficialmente
+riconosciuto deve essere analizzato secondo i principi HACCP conformemente all’articolo 44 OsAlA.
+
+2.4
+
+Industria oleochimica e del biodiesel
+
+2.4.1
+
+Deve essere analizzato il 100 per cento delle partite in entrata destinate
+all’alimentazione animale di:
+– oli di cocco greggi e di prodotti derivati da oli vegetali a eccezione di
+glicerolo, lecitina e gomme,
+– grassi animali che non rientrano nel numero 2.2,
+– olio di pesce che non rientra nel numero 2.3,
+– oli recuperati dell’industria agroalimentare,
+– grassi miscelati.
+Una partita può comprendere al massimo 1000 tonnellate di tali prodotti.
+
+2.4.2
+
+Deve essere analizzato il 100 per cento delle partite di prodotti derivati dalla
+trasformazione dei prodotti di cui al numero 2.4.1 a eccezione di glicerolo,
+lecitina e gomme.
+
+2.5
+
+Produttore di oli o grassi miscelati
+Nel quadro della sua valutazione di rischio, il produttore di oli o grassi
+miscelati comunica all’autorità competente quale delle due seguenti analisi
+elencate nei numeri 2.5.1 e 2.5.2 sceglie:
+
+2.5.1
+
+Deve essere analizzato il 100 per cento delle partite in entrata di:
+– oli di cocco greggi e di prodotti derivati da oli vegetali a eccezione di
+glicerolo, lecitina e gomme,
+– grassi animali che non rientrano nel numero 2.2,
+– olio di pesce che non rientra nel numero 2.3,
+103
+
+916.307.1
+
+Agricoltura
+
+– oli recuperati dell’industria alimentare,
+– grassi miscelati destinati all’alimentazione animale.
+Una partita può comprendere al massimo 1000 tonnellate di tali prodotti;
+2.5.2
+
+Deve essere analizzato il 100 per cento delle partite dei grassi miscelati
+destinati all’alimentazione animale. Una partita può comprendere al massimo 1000 tonnellate di tali grassi miscelati.
+
+2.6
+
+Produttori di alimenti composti per animali destinati alla produzione di
+derrate alimentari diversi da quelli indicati nel numero 2.5:
+
+2.6.1
+
+Deve essere analizzato il 100 per cento delle partite in entrata di:
+– oli di cocco greggi e di prodotti derivati da oli vegetali a eccezione di
+glicerolo, lecitina, gomme e additivi per alimenti per animali,
+– grassi animali che non rientrano nel numero 2.2,
+– olio di pesce che non rientra nel numero 2.3,
+– oli recuperati dell’industria alimentare,
+– grassi miscelati destinati all’alimentazione animale.
+Una partita può comprendere al massimo 1000 tonnellate di tali prodotti;
+
+2.6.2
+
+Deve essere analizzato l’1 per cento delle partite di alimenti composti per
+animali contenenti prodotti di cui al numero 2.6.1.
+
+3.
+
+I grassi e gli oli che sono stati raffinati attraverso un processo riconosciuto
+sufficiente per rispettare i valori massimi fissati nell’allegato 10 parte 1
+(sezione V della direttiva 2002/32/CE53) devono essere analizzati secondo i
+principi generali HACCP conformemente all’articolo 44 OsAlA.
+
+4.
+
+Se un operatore del settore dell’alimentazione animale dimostra che un invio
+omogeneo è più grande della dimensione massima della partita di cui al
+numero 2 e che è stata campionata in modo rappresentativo, i risultati
+dell’analisi del campione opportunamente estratto e sigillato saranno considerati accettabili.
+
+5.
+
+Qualsiasi consegna di prodotti di cui ai numeri 2.4.1, 2.5.1 e 2.6.1 deve
+essere accompagnata dalla prova che tali prodotti o tutti i relativi componenti sono stati analizzati in base ai requisiti di cui al numero 2.2 o 2.3.3 o
+sono conformi a essi.
+
+6.
+
+Se un operatore del settore dell’alimentazione animale dimostra che una
+partita di un prodotto o tutti i componenti di una partita di cui al numero 2,
+immessi nella sua attività sono già stati analizzati in una fase precedente
+della produzione, trasformazione o distribuzione, o sono conformi ai requisiti di cui al numero 2.2 o 2.3.3, l’operatore in questione è esentato
+dall’obbligo di far analizzare tale partita e deve analizzarla secondo i principi HACCP conformemente all’articolo 44 OsAlA.
+
+53
+
+104
+
+Vedasi nota relativa all’allegato 10 parte 1.
+
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
+
+916.307.1
+
+7.
+
+Se tutte le partite in entrata dei prodotti di cui ai numeri 2.4.1, 2.5.1 e 2.6.1
+che entrano in un processo di produzione sono state analizzate conformemente ai requisiti della presente ordinanza o se può essere assicurato che il
+processo di produzione, la manipolazione e lo stoccaggio non aumentano la
+contaminazione di diossina, l’operatore del settore dell’alimentazione animale è esentato dall’obbligo di far analizzare il prodotto finale e deve analizzarlo secondo i principi HACCP conformemente all’articolo 44 OsAlA.
+
+8.
+
+Se un operatore del settore dell’alimentazione animale affida a un laboratorio il compito di eseguire un’analisi conformemente al numero 1, egli deve
+chiedere al laboratorio di comunicare i risultati di tale analisi all’autorità
+competente del Paese in cui ha sede il laboratorio, nel caso in cui vengano
+superati i limiti per la diossina secondo l’allegato 10 parte 1 (sezione V n. 1
+e 2 della direttiva 2002/32/CE54).
+Se un operatore del settore dell’alimentazione animale affida a un laboratorio che si trova in un Paese terzo il compito di eseguire un’analisi deve
+informarne l’UFAG.
+
+Stoccaggio e trasporto
+
+54
+
+1.
+
+Gli alimenti per animali trasformati devono essere tenuti separati dai componenti delle materie prime e dagli additivi non trasformati per evitare una
+contaminazione incrociata degli alimenti per animali trasformati; si devono
+usare adeguati materiali di imballaggio.
 
 2.
 
@@ -10972,6 +11213,30 @@ Si devono ridurre al minimo e tenere sotto controllo le impurità per contenere 
 6.
 
 Se del caso, le temperature devono essere mantenute quanto più basse possibile per evitare la condensa e il deterioramento.
+
+Vedasi nota relativa all’allegato 10 parte 1.
+
+105
+
+916.307.1
+7.
+
+Agricoltura
+
+Contenitori
+7.1 I contenitori che devono servire per lo stoccaggio o il trasporto di grassi
+miscelati, oli di origine vegetale o prodotti da essi derivati destinati
+all’alimentazione animale non devono essere utilizzati per il trasporto o
+lo stoccaggio di prodotti diversi da questi, a meno che questi ultimi
+prodotti soddisfino i requisiti della presente ordinanza.
+7.2 Essi devono essere tenuti separati da qualsiasi altro carico, laddove esista un rischio di contaminazione.
+7.3 Nei casi in cui questo uso separato non sia possibile, è necessario pulire
+in modo efficiente, così da eliminare ogni traccia di prodotto, quei contenitori precedentemente utilizzati per prodotti non conformi ai requisiti
+dell’allegato 10.
+7.4 In virtù delle disposizioni dell’allegato 4 numeri 21–24 OESA55 i grassi
+animali appartenenti alla categoria 3 destinati all’alimentazione animale
+devono essere immagazzinati e trasportati conformemente ai requisiti
+dell’OESA.
 
 Documentazione
 1.
@@ -11001,11 +11266,15 @@ i. per additivi di alimenti per animali:
 – nome e indirizzo dello stabilimento cui gli additivi sono stati
 consegnati, natura e quantità degli additivi consegnati e, e-
 
-103
+55
+
+106
+
+RS 916.441.22
+
+Ordinanza sul libro dei prodotti destinati all’alimentazione animale
 
 916.307.1
-
-Agricoltura
 
 ventualmente, numero della partita o della porzione specifica
 di produzione, in caso di fabbricazione continua;
@@ -11038,4 +11307,10 @@ Essi introducono, ove necessario, un sistema per il rapido ritiro dei prodotti
 immessi nel circuito di distribuzione. Devono stabilire per scritto la destinazione dei prodotti ritirati che, prima di essere reimmessi sul mercato devono
 essere sottoposti a un nuovo controllo della qualità.
 
-104
+107
+
+916.307.1
+
+108
+
+Agricoltura

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Ordonnance du DEFR du 26 octobre 2011 sur la production et la mise en circulation des aliments pour animaux, des additifs destinés à l'alimentation animale et des aliments diététiques pour animaux (Ordonnance sur le Livre des aliments pour animaux, OLALA)"
 short: "OLALA"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production et la mise en circulation des aliments
 pour animaux, des additifs destinés à l’alimentation
 animale et des aliments diététiques pour animaux
 (Ordonnance sur le Livre des aliments pour animaux, OLALA)1
-du 26 octobre 2011 (Etat le 1er juillet 2013)
+du 26 octobre 2011 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
 vu les art. 7, al. 2, 8, 9, al. 1, 11, 15, al. 2, 16, 19, al. 3, 20, 21, al. 2, 25, al. 2 et 3,
@@ -69,7 +69,7 @@ Introduit par le ch. I de l’O du DEFR du 15 mai 2013, en vigueur depuis le 1er
 916.307.1
 Art. 3
 
-Agriculture
+Production agricole
 
 Contrôles renforcés
 
@@ -188,7 +188,7 @@ les indications définies dans le catalogue des matières premières pour alimen
 
 916.307.1
 
-Agriculture
+Production agricole
 
 2 En plus des indications prévues à l’al. 1, l’étiquetage des matières premières pour
 
@@ -325,7 +325,7 @@ En plus des indications requises à l’art. 15 OSALA et à l’art. 9, l’éti
 
 916.307.1
 
-Agriculture
+Production agricole
 
 ou un autre moyen de communication approprié permettant à l’acheteur d’obtenir,
 outre les indications à caractère obligatoire, des informations sur:
@@ -460,7 +460,7 @@ dans l’annexe 6.1.
 916.307.1
 Art. 18
 
-Agriculture
+Production agricole
 
 Exigences particulières pour l’étiquetage des additifs et
 des prémélanges pour l’alimentation animale
@@ -575,7 +575,7 @@ Introduit par le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1e
 
 916.307.1
 
-Agriculture
+Production agricole
 
 Annexe 1.1
 (art. 1 et 7)
@@ -648,7 +648,7 @@ animaux ayant une teneur en produits laitiers supérieure à 40 %,
 
 916.307.1
 
-Agriculture
+Production agricole
 
 Annexe 1.2
 (art. 8)
@@ -799,7 +799,7 @@ si > 3,5 % de matière sèche
 
 916.307.1
 
-Agriculture
+Production agricole
 
 Annexe 1.3
 (art. 9)
@@ -952,7 +952,7 @@ un traitement approprié.
 
 916.307.1
 
-Agriculture
+Production agricole
 
 Annexe 1.410
 (art. 1a)
@@ -6484,8 +6484,8 @@ carotinifaciens
 riche en caroténoïde
 rouge
 
-Substance active:
 Saumons, truites
+Substance active:
 Astaxanthine
 (C40H52O4,
 CAS: 472-61-7)
@@ -6509,12 +6509,6 @@ d’adonirubine
 – 1–5 g/kg de canthaxanthine
 Méthodes d’analyse
 Chromatographie
-liquide à haute performance (CLHP) en
-phase normale associée
-à détection UV/visible
-pour la détermination
-de l’astaxanthine, de
-l’adonirubine et de la
 
 –
 
@@ -6602,37 +6596,46 @@ Rouge d’oxyde de fer
 Toutes les matières colorantes autorisées pour colorer les denrées alimentaires, autres que le bleu patenté V et
 le vert acide brillant BS et Canthaxanthine
 
-Fe2O3
+–
 
+–
+
+–
+
+Teneur
+maximale
+
+–
+
+–
+
+–
+
+Autres dispositions
+
+mg/kg d’aliment complet
+
+liquide à haute performance (CLHP) en
+phase normale associée
+à détection UV/visible
+pour la détermination
+de l’astaxanthine, de
+l’adonirubine et de la
+canthaxanthine dans les
+aliments pour animaux
+et les tissus de poisson
+Fe2O3
 Poissons d’ornement
 Toutes les espèces
 animales ou catégories d’animaux
 
-–
-
-–
-
-–
-
 Chiens et chats
-
-–
-
-–
-
-–
 
 50
 
 Teneur
 minimale
 
-Teneur
-maximale
-
-Autres dispositions
-
-mg/kg d’aliment complet
 9
 
 –
@@ -6646,8 +6649,8 @@ II) d’autres matériaux
 de base dénaturés au
 moyen de ces substances ou colorés
 lors de la préparation
-technique pour permettre l’identification nécessaire
-en cours de fabrication
+technique pour permettre l’identification nécessaire en
+cours de fabrication
 –
 
 916.307.1
@@ -10210,7 +10213,7 @@ contrôle des aliments pour animaux sont conformes aux annexes I à VIII du règ
 
 94
 
-Nouvelle teneur selon le ch. II de l’O du DEFR du 15 mai 2013, en vigueur depuis le
+Nouvelle teneur selon le ch. II al. 2 de l’O du DEFR du 15 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1739).
 R (CE) no 152/2009 de la Commission du 27 janv. 2009 portant fixation des méthodes
 d’échantillonnage et d’analyse destinées au contrôle officiel des aliments pour animaux.
@@ -10259,8 +10262,8 @@ indiquées dans le tableau suivant:
 
 50
 
-Mise à jour selon le ch. II al. 2 de l’O du DEFR du 15 mai 2013, en vigueur depuis le1er
-juil. 2013 (RO 2013 1739).
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 15 mai 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1739).
 Directive 2002/32/CE du Parlement européen et du Conseil du 7 mai 2002 sur les
 substances indésirables dans les aliments pour animaux, JO L 140 du 30.5.2002, p. 10,
 modifiée en dernier lieu par le R (UE) no 107/2013, JO L 35 du 6.2.2013, p. 1 à 2.
@@ -10272,7 +10275,7 @@ RS 817.021.23
 
 Agriculture
 
-Annexe 11
+Annexe 1151
 (art. 20)
 
 Prescriptions applicables aux entreprises du secteur de
@@ -10280,7 +10283,27 @@ l’alimentation animale n’exerçant pas d’activités de production
 primaire d’aliments pour animaux ou aux entreprises
 de la production primaire qui sont enregistrées ou agréées
 selon les art. 47 et 48 OSALA
+Définition
+L’expression «produits dérivés d’huiles végétales» désigne tout produit, à l’exception de l’huile raffinée, obtenu à partir d’huiles végétales brutes ou récupérées:
+1.
+
+par transformation oléochimique,
+
+2.
+
+par transformation de biodiesel,
+
+3.
+
+par distillation, ou
+
+4.
+
+par raffinage physique ou chimique.
+
 Installations et équipements
+
+51
 
 96
 
@@ -10308,9 +10331,19 @@ mélange et/ou de fabrication doivent faire régulièrement l’objet de vérifi
 le fabricant pour les produits.
 a. L’ensemble des balances et dispositifs de mesure utilisés pour la
 fabrication des aliments pour animaux doivent être appropriés pour la
+
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 15 mai 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 1739).
+
+Ordonnance sur le Livre des aliments pour animaux
+
+b.
+
+916.307.1
+
 gamme de poids ou de volumes à mesurer, et leur précision doit être
 contrôlée régulièrement;
-b. Tous les dispositifs de mélange utilisés dans la fabrication d’aliments
+Tous les dispositifs de mélange utilisés dans la fabrication d’aliments
 pour animaux doivent être appropriés pour la gamme de poids ou de
 volumes mélangés et doivent pouvoir fabriquer des mélanges et dilutions homogènes. Les exploitants doivent démontrer l’efficacité des
 dispositifs de mélange quant à l’homogénéité.
@@ -10324,10 +10357,6 @@ Les installations doivent comporter un éclairage naturel et/ou artificiel suffi
 Les systèmes d’évacuation des eaux résiduaires doivent être adaptés à
 l’usage auxquels ils sont destinés; ils doivent être conçus et construits de
 manière à éviter tout risque de contamination des aliments pour animaux.
-
-Ordonnance sur le Livre des aliments pour animaux
-
-916.307.1
 
 6.
 
@@ -10360,6 +10389,12 @@ et les responsabilités du personnel d’encadrement doit être établi et mis �
 doit être clairement informé par écrit de ses fonctions, responsabilités et compétences, et ce, notamment lors de chaque modification, de manière à obtenir la qualité
 recherchée des produits.
 
+97
+
+916.307.1
+
+Agriculture
+
 Production
 1.
 
@@ -10381,15 +10416,9 @@ moyens suffisants et appropriés doivent être en place pour effectuer des véri
 
 Une surveillance doit être assurée pour détecter la présence d’aliments
 pour animaux, de substances indésirables et d’autres contaminants interdits pour des raisons liées à la santé humaine ou animale, et des stratégies
-
-97
-
-916.307.1
-
-Agriculture
-
 de contrôle appropriées visant à réduire le risque au minimum doivent
 être mises en place.
+
 5.
 
 Les déchets et les matières ne convenant pas pour l’alimentation animale
@@ -10400,6 +10429,20 @@ ne doivent pas être utilisées comme aliments pour animaux.
 
 Les exploitants du secteur de l’alimentation animale prennent les mesures
 appropriées pour assurer un traçage effectif des produits.
+
+7.
+
+Les établissements de mélange d’huiles ou de graisses qui commercialisent des produits destinés aux aliments pour animaux les conservent en un
+lieu physiquement distinct des produits destinés à d’autres fins, à moins
+que ces produits ne soient conformes aux exigences de l’annexe 10.
+
+8.
+
+L’étiquette des produits fait clairement apparaître s’ils sont destinés à des
+aliments pour animaux ou à d’autres fins comme un usage technique.Si le
+producteur déclare expressément sur l’étiquetage qu’un certain lot de produits n’est pas destiné à des aliments pour animaux, cette déclaration ne
+doit pas être modifiée ultérieurement par un exploitant intervenant plus en
+aval dans la chaîne de production.
 
 Contrôle de la qualité
 
@@ -10421,11 +10464,15 @@ doté d’un personnel et des équipements adéquats.
 Un plan de contrôle de la qualité doit être établi par écrit et mis en œuvre;
 il doit comporter, en particulier, des vérifications des points critiques du
 processus de fabrication, des procédures et fréquences d’échantillonnage,
+
+Ordonnance sur le Livre des aliments pour animaux
+
+916.307.1
+
 des méthodes d’analyse et leur fréquence, le respect des spécifications –
 ainsi que la destination à donner aux produits en cas de non-conformité
 – entre le stade des matières premières transformées et celui des produits
 finaux.
-
 4.
 
 Les documents relatifs aux matières premières utilisées pour la fabrication
@@ -10443,9 +10490,220 @@ auquel sont destinés les aliments pour animaux mis sur le marché. Dans le
 cas d’aliments destinés à des animaux de compagnie, le producteur
 d’aliments ne doit garder que des échantillons du produit fini.
 
-Ordonnance sur le Livre des aliments pour animaux
+Surveillance de la dioxine
+1.
+
+Les exploitants du secteur de l’alimentation animale qui commercialisent des
+graisses, des huiles ou des produits dérivés destinés à être utilisés dans des
+aliments pour animaux font analyser ces produits dans des laboratoires
+accrédités, afin que ceux-ci en déterminent la teneur en dioxine et en PCB de
+type dioxine, conformément à l’annexe 9. En complément du système
+HACCP de l’exploitant du secteur de l’alimentation animale, les analyses
+visées au ch. 1 sont réalisées selon l’art. 44 OSALA.
+
+2.
+
+Les analyses visées au ch. 1 doivent être effectuées comme suit:
+
+2.1
+
+Établissements de transformation d’huiles végétales brutes
+
+2.1.1
+
+100 % des lots d’huile de coco brute sont analysés. Un lot correspond au
+maximum à 1000 tonnes de ce produit;
+
+2.1.2
+
+100 % des lots de produits dérivés d’huiles végétales destinés aux aliments
+pour animaux sont analysés, sauf glycérol, lécithine et gommes. Un lot correspond au maximum à 1000 tonnes de ce produit;
+
+2.2
+
+Producteurs de graisse animale:
+une analyse représentative pour 2000 tonnes de graisses animales et de
+produits dérivés de catégorie 3, conformément à l’art. 7 de l’ordonnance du
+
+99
 
 916.307.1
+
+Agriculture
+
+25 mai 2011 concernant l’élimination des sous-produits animaux
+(OESPA)52.
+2.3
+
+Exploitants d’huile de poisson:
+
+2.3.1
+
+100 % des lots d’huile de poisson sont analysés si l’huile est fabriquée:
+– à partir de produits dérivés d’huile de poisson brute autre qu’une huile
+de poisson raffinée;
+– dans des poissonneries qui n’ont pas encore fait l’objet d’un suivi, dont
+l’origine est indéterminée ou qui sont situées sur la mer Baltique;
+– à partir de sous-produits de la pêche issus d’établissements fabriquant
+des produits de la pêche destinés à la consommation humaine qui ne
+bénéficient pas de l’agrément selon la législation sur les denrées alimentaires;
+– à base de merlan bleu ou de menhaden.
+Un lot correspond au maximum à 1000 tonnes d’huile de poisson.
+
+2.3.2
+
+100 % des lots sortants de produits dérivés d’huile de poisson brute autre
+qu’une huile de poisson raffinée sont analysés. Un lot correspond au maximum à 1000 tonnes de ce produit;
+
+2.3.3
+
+une analyse représentative est réalisée par tranche de 2000 tonnes d’huile de
+poisson non visée au ch. 2.3.1;
+
+2.3.4
+
+les huiles de poisson décontaminées à l’aide d’un traitement bénéficiant d’un
+agrément officiel sont analysées selon les principes généraux HACCP, en
+conformité avec l’art. 44 OSALA.
+
+2.4
+
+Secteur de l’oléochimie et du biodiesel:
+
+2.4.1
+
+100 % des lots entrants destinés à l’alimentation animale sont à analyser:
+– d’huile de coco brute ainsi que des produits dérivés d’huiles végétales,
+sauf glycérol, lécithine et gommes,
+– de graisses animales autres qu’au ch. 2.2,
+– d’huile de poisson autre qu’au ch. 2.3,
+– d’huiles récupérées par l’industrie agroalimentaire,
+– de graisses mélangées.
+Un lot correspond au maximum à 1000 tonnes de produit.
+
+2.4.2
+
+100 % des lots de produits dérivés, issus de la transformation des produits
+visés au ch. 2.4.1, sauf glycérol, lécithine et gommes, sont analysés.
+
+2.5
+
+Fabricant de mélanges de graisses:
+Dans le cadre de son évaluation de risque, le fabricant de mélanges de graisses informe l’autorité compétente de l’option qu’il choisit entre les analyses
+selon les ch. 2.5.1 et 2.5.2:
+
+2.5.1
+52
+
+100
+
+100 % des lots entrants:
+
+RS 916.441.22
+
+Ordonnance sur le Livre des aliments pour animaux
+
+–
+–
+–
+–
+–
+
+916.307.1
+
+d’huile de coco brute ainsi que de produits dérivés d’huiles végétales,
+sauf glycérol, lécithine et gommes,
+de graisses animales autres qu’au ch. 2.2,
+d’huile de poisson autre qu’au ch. 2.3,
+d’huiles récupérées par l’industrie agroalimentaire,
+de graisses mélangées destinés à être utilisés dans des aliments pour
+animaux.
+
+Un lot correspond au maximum à 1000 tonnes de ce produit.
+ou
+2.5.2
+
+100 % des lots de graisses mélangées destinées à être utilisées dans des
+aliments pour animaux. Un lot correspond au maximum à 1000 tonnes de ce
+produit.
+
+2.6
+
+Producteurs d’aliments composés pour animaux producteurs de denrées
+alimentaires autres que ceux mentionnés au ch. 2.5:
+
+2.6.1
+
+100 % des lots entrants doivent être analysés:
+– d’huile de coco brute ainsi que de produits dérivés d’huiles végétales,
+sauf glycérol, lécithine, gommes et additifs pour aliments des animaux,
+– de graisses animales autres qu’au ch. 2.2,
+– d’huile de poisson autre qu’au ch. 2.3,
+– d’huiles récupérées par l’industrie agroalimentaire,
+– de graisses mélangées destinés à être utilisés dans des aliments pour
+animaux.
+Un lot correspond au maximum à 1000 tonnes de ce produit;
+
+2.6.2
+
+une fréquence d’échantillonnage de 1 % des lots d’aliments composés pour
+animaux contenant des produits visés au ch. 2.6.1.
+
+3.
+
+Les graisses et les huiles qui ont été raffinées par un procédé reconnu suffisant pour que les valeurs maximales fixées dans l’annexe 10, partie 1 (section V de la directive 2002/32/CE53) soient respectées sont analysées selon
+les principes généraux HACCP, en conformité avec l’art. 44 OSALA.
+
+4.
+
+S’il est prouvé que le volume d’un chargement homogène est plus important
+que la taille maximale autorisée pour un lot conformément au ch. 2 et si le
+lot a fait l’objet d’un prélèvement représentatif, les résultats de l’analyse de
+l’échantillon ayant été dûment prélevé et scellé seront considérés comme
+acceptables.
+
+5.
+
+Toute livraison de produits visée aux ch. 2.4.1, 2.5.1 et 2.6.1 est accompagnée d’un justificatif attestant que ces produits ou toutes leurs composantes
+ont été analysés ou sont conformes aux exigences du ch. 2.2, ou du ch. 2.3.3.
+
+6.
+
+Lorsqu’un exploitant du secteur de l’alimentation animale prouve qu’un lot
+de produit ou que l’ensemble des composants d’un lot, tel que visé au ch. 2,
+
+53
+
+Voir note de bas de page de l’annexe 10, partie 1
+
+101
+
+916.307.1
+
+Agriculture
+
+qui entrent dans son exploitation ont déjà été analysés au préalable durant la
+phase de production, de transformation ou de distribution, ou sont conformes
+aux exigences du ch. 2.2 ou 2.3.3, l’exploitant en question est dégagé de sa
+responsabilité d’analyser ce lot et procède à l’analyse conformément aux
+principes généraux HACCP, en conformité avec l’art. 44 OSALA.
+7.
+
+Si l’ensemble des lots de produits entrants mentionnés au ch. 2.4.1, 2.5.1, ou
+2.6.1, qui sont intégrés dans un processus de production ont été analysés
+conformément aux exigences de la présente ordonnance ou s’il est possible
+de s’assurer que le processus de production, de manipulation et d’entreposage n’entraîne aucune augmentation de la contamination à la dioxine,
+l’exploitant du secteur de l’alimentation animale est dégagé de sa responsabilité d’analyser le produit final et procède à l’analyse conformément au système HACCP, dans le respect des dispositions de l’art. 44 OSALA.
+
+8.
+
+Lorsqu’un exploitant du secteur de l’alimentation animale demande à un
+laboratoire de réaliser une analyse telle que prévue au ch. 1, il donne instruction au laboratoire de communiquer les résultats de cette analyse à l’autorité
+compétente, au cas où les plafonds de teneurs en dioxine visés à la partie 1
+de l’annexe 10 (section V, ch. 1 et 2 de la directive 2002/32/CE54) seraient
+dépassés.
+Si un exploitant du secteur de l’alimentation animale fait appel à un laboratoire situé dans un pays tiers pour une analyse prévue au ch. 1, il en informe
+l’OFAG.
 
 Entreposage et transport
 1.
@@ -10475,6 +10733,16 @@ doivent être maintenus en état de propreté. Des plans de nettoyage doivent
 être instaurés et la présence de traces de détergents et de désinfectants
 doit être réduite au minimum.
 
+54
+
+102
+
+Voir note de bas de page de l’annexe 10, partie 1
+
+Ordonnance sur le Livre des aliments pour animaux
+
+916.307.1
+
 5.
 
 Toute souillure doit être réduite au minimum et maîtrisée afin de limiter
@@ -10485,7 +10753,27 @@ l’invasion par des organismes nuisibles.
 S’il y a lieu, les températures doivent être maintenues au niveau le plus
 bas possible pour éviter toute condensation et toute souillure.
 
+7.
+
+Conteneurs
+7.1 Les conteneurs qui servent à l’entreposage ou au transport de graisses
+mélangées, d’huiles d’origine végétale ou de produits dérivés qui sont
+destinés à des aliments pour animaux ne sont pas utilisés pour l’entreposage ou le transport d’autres produits, à moins que ces produits ne
+soient conformes aux exigences de la présente ordonnance.
+7.2 En cas de risque de contamination, ils sont conservés séparément de
+toute autre marchandise.
+7.3 Lorsqu’il n’est pas possible de procéder à cette séparation, les conteneurs sont à nettoyer soigneusement de manière à faire disparaître toute
+trace de produit, dans les cas où ces conteneurs auraient été utilisés
+auparavant pour des produits qui ne sont pas conformes aux exigences
+de l’annexe 10.
+7.4 Conformément aux dispositions de l’annexe 4, ch. 21 à 24 de l’ordonnance du 25 mai 2011 concernant l’élimination des sous-produits animaux (OESPA)55, les graisses animales de catégorie 3 destinées à être
+utilisées dans la fabrication d’aliments pour animaux sont entreposées
+et transportées conformément aux exigences de l’OESPA.
+
 Tenue de registres
+
+55
+
 1.
 
 Tous les exploitants du secteur de l’alimentation animale, y compris ceux
@@ -10505,16 +10793,21 @@ d’un système de documentation conçu pour définir et maîtriser les
 points critiques du processus de fabrication ainsi que pour établir et
 mettre en œuvre un plan de contrôle de la qualité. Elles doivent
 conserver les résultats des contrôles effectués. Ce jeu de documents
-doit être conservé pour permettre de retracer l’historique de la fabrication de chaque lot de produits mis en circulation et d’établir les responsabilités en cas de réclamation.
+doit être conservé pour permettre de retracer l’historique de la fabrica-
 
-99
+RS 916.441.22
+
+103
 
 916.307.1
 
-Agriculture
-
 b.
 
+104
+
+Agriculture
+
+tion de chaque lot de produits mis en circulation et d’établir les responsabilités en cas de réclamation.
 Documents relatifs à la traçabilité, en particulier:
 i. pour les additifs pour aliments pour animaux:
 – la nature et la quantité des additifs produits, leurs dates de
@@ -10549,16 +10842,17 @@ d’aliments pour animaux et des aliments complémentaires
 pour animaux et la date de livraison,
 – le type, la quantité et la formulation des aliments composés
 pour animaux,
-– la nature et la quantité de matières premières d’aliments pour
-animaux ou d’aliments composés fabriqués ainsi que la date
-de fabrication, et le nom et l’adresse de l’acheteur (par exemple un exploitant agricole ou d’autres exploitants du secteur
-de l’alimentation animale).
-
-100
 
 Ordonnance sur le Livre des aliments pour animaux
 
+–
+
 916.307.1
+
+la nature et la quantité de matières premières d’aliments pour
+animaux ou d’aliments composés fabriqués ainsi que la date
+de fabrication, et le nom et l’adresse de l’acheteur (par exemple un exploitant agricole ou d’autres exploitants du secteur
+de l’alimentation animale).
 
 Réclamations et rappel des produits
 1.
@@ -10571,10 +10865,10 @@ Ils doivent mettre en place, lorsque cela s’avère nécessaire, un système pe
 produit rappelé et, avant que de tels produits soient remis en circulation, ces
 produits doivent faire l’objet d’un nouveau contrôle de la qualité.
 
-101
+105
 
 916.307.1
 
-102
+106
 
 Agriculture

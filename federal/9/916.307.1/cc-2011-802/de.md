@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Verordnung des WBF vom 26. Oktober 2011 über die Produktion und das Inverkehrbringen von Futtermitteln, Zusatzstoffen für die Tierernährung und Diätfuttermitteln (Futtermittelbuch-Verordnung, FMBV)"
 short: "FMBV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20130701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ für die Tierernährung und Diätfuttermitteln
 916.307.1
 
 (Futtermittelbuch-Verordnung, FMBV)1
-vom 26. Oktober 2011 (Stand am 1. Juli 2013)
+vom 26. Oktober 2011 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf die Artikel 7 Absatz 2, 8, 9 Absatz 1, 11, 15 Absatz 2, 16, 19 Absatz 3,
@@ -4260,12 +4260,9 @@ j
 j
 
 E 500(iii)
-E 501(ii)
 
 1
-1
 
-j
 j
 
 Dikaliumhydrogenorthophosphat
@@ -4285,7 +4282,6 @@ Pentakaliumtriphosphat
 Dinatriumcarbonat
 Natriumhydrogencarbonat
 Natriumsesquicarbonat
-Kaliumhydrogen-
 
 34
 
@@ -4422,18 +4418,13 @@ Hunde und Katzen
 –
 
 Hunde und Katzen
-Hunde und Katzen
 
-–
-–
-
-–
 –
 
 –
-–
 
 –
+
 –
 
 mg/kg des Alleinfuttermittels
@@ -4458,6 +4449,12 @@ Futtermittelzusatzstoff
 3
 
 4
+
+E 501(ii)
+
+1
+
+j
 
 E 503(i)
 E 503(ii)
@@ -4495,9 +4492,7 @@ j
 j
 j
 
-35
-
-carbonat
+Kaliumhydrogencarbonat
 Ammoniumcarbonat
 Ammoniumhydrogencarbonat
 Salzsäure
@@ -4509,8 +4504,11 @@ Calciumhydroxid
 Calciumoxid
 Dicalciumdiphosphat
 
+35
+
 Chemische Bezeichnung,
 Beschreibung
+5
 
 Tierart oder
 Tierkategorie
@@ -4523,13 +4521,23 @@ Höchstgehalt
 
 Sonstige Bestimmungen
 
-5
+mg/kg des Alleinfuttermittels
 
 6
 
 7
 
 8
+
+Hunde und Katzen
+
+–
+
+–
+
+–
+
+–
 
 Hunde und Katzen –
 Hunde und Katzen –
@@ -4583,8 +4591,6 @@ Schaf- und Ziegenlämmer
 –
 –
 –
-
-mg/kg des Alleinfuttermittels
 
 –
 –
@@ -6096,23 +6102,17 @@ Gruppe
 
 3
 
-a(ii)
-
-2a(ii)167 2
-
-47
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder
-Tierkategorie
-
 4
 
 5
 
 6
+
+7
+
+8
+
+a(ii)
 
 Panaferd
 An roten Carotinoiden
@@ -6120,8 +6120,6 @@ reiches Paracoccus
 carotinifaciens
 
 Wirkstoff:
-Lachse,
-Forellen
 Astaxanthin
 (C40H52O4,
 CAS: 472-61-7)
@@ -6145,12 +6143,23 @@ Astaxanthin,
 Canthaxanthin.
 Analysemethode:
 NormalphasenHochleistungsflüssigkeitschromatografie
-(HPLC) verbunden mit
-UV/Vis-Detektion zur
-Bestimmung von
-Astaxanthin, Adonirubin und Canthaxanthin
-in Futtermitteln und
-Fischgewebe
+
+Lachse,
+Forellen
+
+–
+
+–
+
+2a(ii)167 2
+
+47
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
 
 Höchstalter
 
@@ -6161,14 +6170,6 @@ Höchstgehalt
 Sonstige Bestimmungen
 
 mg/kg des Alleinfuttermittels
-7
-
-8
-
-–
-
-–
-
 9
 
 100
@@ -6209,22 +6210,11 @@ Kategorie
 Funktions- Futtermittelzusatzstoff
 Gruppe
 
-Chemische Bezeichnung,
-Beschreibung
-
 1
 
 2
 
 3
-
-5
-
-6
-
-7
-
-8
 
 E 172
 
@@ -6236,10 +6226,25 @@ Lebensmitteln zugelassen sind, ausser
 Patentblau V, Brillantsäuregrün und
 Canthaxanthin
 
-Fe2O3
+48
 
-Zierfische
-Alle
+4
+
+Chemische Bezeichnung,
+Beschreibung
+
+Tierart oder
+Tierkategorie
+
+Höchstalter
+
+5
+
+6
+
+7
+
+8
 
 –
 
@@ -6253,14 +6258,15 @@ Hunde und Katzen –
 
 –
 
-48
-
-4
-
-Tierart oder
-Tierkategorie
-
-Höchstalter
+(HPLC) verbunden mit
+UV/Vis-Detektion zur
+Bestimmung von
+Astaxanthin, Adonirubin und Canthaxanthin
+in Futtermitteln und
+Fischgewebe
+Fe2O3
+Zierfische
+Alle
 
 Mindestgehalt
 
@@ -6616,6 +6622,7 @@ oder Tierkategorien
 Masthühner
 Sonstiges Geflügel
 Masttruthühner
+Schweine
 
 –
 
@@ -6656,14 +6663,27 @@ D2 unzulässig
 –
 –
 –
+–
 
 0,100 mg
 0,080 mg
 0,100 mg
+0,050 mg
 
 1. Der Zusatzstoff
 wird Futtermitteln
 als Vormischung
+beigegeben.
+2. Höchstgehalt der
+Kombination
+25-Hydroxychole
+calciferol/
+Vitamin D3 (Cholecalciferol) je kg
+Alleinfuttermittel
+(40 IE Vit. D3 =
+0,001 mg):
+– ≤ 0,125 mg
+(5000 IE Vi-
 
 3a670a
 
@@ -6678,39 +6698,7 @@ a
 Zusammensetzung
 des Zusatzstoffs:
 Stabilisierte Form
-
-916.307.1
-
-Landwirtschaft
-
-Kennnummer
-
-Kategorie
-
-Funktions- Futtermittelzusatzgruppe
-stoff
-
-Chemische Bezeichnung,
-Beschreibung
-
-Tierart oder Tierkategorie
-
-1
-
-2
-
-3
-
-5
-
-6
-
-52
-
-4
-
-von 25-HydroxySchweine
-cholecalciferol
+von 25-Hydroxycholecalciferol
 Charakterisierung
 des Wirkstoffs:
 25-Hydroxycholecalciferol,
@@ -6718,71 +6706,10 @@ C27H44O2.H2O,
 CAS-Nummer:
 63283-36-3
 Reinheitsanforderungen: 25-Hydroxycholecalciferol
-> 94 %
-Sonstige verwandte
-Sterole jeweils < 1 %
-Erythrosin < 5 mg/kg
-Analysemethode:
-Bestimmung von
-25-Hydroxycholecalciferol: Hochleistungsflüssigchromatographie mit
-Massenspektrometrie-Kopplung
-(HPLC-MS)
-Bestimmung von
-Vitamin D3 in
-Alleinfuttermittel:
-Reverse-Phase-HPLC
-mit UV-Detektion bei
-265 nm
-[EN 12821:2000]
-
-Höchstalter
-
-Höchstgehalt pro kg
-Alleinfuttermittel mit
-12 % Feuchtigkeitsgehalt
-
-Sonstige Bestimmungen
-
-7
-
-8
-
-9
-
-–
-
-0,050 mg
-
-beigegeben.
-2. Höchstgehalt der
-Kombination
-25-Hydroxychole
-calciferol/
-Vitamin D3 (Cholecalciferol) je kg
-Alleinfuttermittel
-(40 IE Vit. D3 =
-0,001 mg):
-– ≤ 0,125 mg
-(5000 IE Vitamin D3) für
-Masthühner
-und Masttruthühner;
-– ≤ 0,080 mg für
-sonstiges Geflügel;
-– ≤ 0,050 mg für
-Schweine.
-3. Gleichzeitige
-Verabreichung
-von Vitamin D2
-unzulässig
-4. Ethoxyquingehalt
-ist auf dem Etikett anzugeben.
-5. Sicherheit: Es ist
-Atemschutz zu
-tragen.
 
 916.307.1
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 Kennnummer
 
@@ -6834,7 +6761,47 @@ Alle
 
 Alle Futtermittel
 
+52
+
 4
+
+> 94 %
+Sonstige verwandte
+Sterole jeweils < 1 %
+Erythrosin < 5 mg/kg
+Analysemethode:
+Bestimmung von
+25-Hydroxycholecalciferol: Hochleistungsflüssigchromatographie mit
+Massenspektrometrie-Kopplung
+(HPLC-MS)
+Bestimmung von
+Vitamin D3 in
+Alleinfuttermittel:
+Reverse-Phase-HPLC
+mit UV-Detektion bei
+265 nm
+[EN 12821:2000]
+
+tamin D3) für
+Masthühner
+und Masttruthühner;
+– ≤ 0,080 mg für
+sonstiges Geflügel;
+– ≤ 0,050 mg für
+Schweine.
+3. Gleichzeitige
+Verabreichung
+von Vitamin D2
+unzulässig
+4. Ethoxyquingehalt
+ist auf dem Etikett anzugeben.
+5. Sicherheit: Es ist
+Atemschutz zu
+tragen.
+
+916.307.1
+
+Futtermittelbuch-Verordnung
 
 3. Kategorie: Ernährungsphysiologische Futtermittelzusatzstoffe
 Funktionsgruppe: b) Verbindungen von Spurenelementen
@@ -6892,6 +6859,10 @@ Trihydrat
 Eisen-(III)-oxid
 Eisen-(II)-sulfat,
 Monohydrat
+Eisen-(II)-sulfat,
+Heptahydrat
+Eisenaminosäurenchelat,
+Hydrat
 
 FeCO3
 FeCl2 · 4H2O
@@ -6909,20 +6880,38 @@ andere Tierarten 750
 –
 –
 
+Glycin-Eisenchelat-Hydrat
+
 53
 
 FeCl3 · 6H2O
 Fe3(C6H5O7) · 6H2O
 FeC4H2O4
 Fe(C3H5O3)2 · 3H2O
-Fe2O3
-FeSO4 · H2O
 
 –
 –
 –
 –
+
+Fe2O3
+FeSO4 · H2O
+
 –
+–
+
+FeSO4 · 7H2O
+
+–
+
+Fe(x)1–3 · nH2O (x = Anion
+von Aminosäuren aus Sojaproteinen, hydrolysiert)
+Molekulargewicht unter 1500
+Fe(x)1–3 · nH2O (x = Anion
+des synthetischen Glycins)
+
+–
+
 –
 
 916.307.1
@@ -6936,14 +6925,6 @@ Kategorie
 Funktions- Element
 gruppe
 
-1
-
-2
-
-3
-
-4
-
 Futtermittelzusatzstoff
 
 Chemische Bezeichnung
@@ -6954,6 +6935,14 @@ mg/kg des Alleinfuttermittels mit
 
 Sonstige Bestimmungen
 
+1
+
+2
+
+3
+
+4
+
 5
 
 6
@@ -6962,28 +6951,6 @@ Sonstige Bestimmungen
 
 8
 
-Eisen-(II)-sulfat,
-Heptahydrat
-Eisenaminosäurenchelat,
-Hydrat
-
-FeSO4 · 7H2O
-
-–
-
-Fe(x)1–3 · nH2O (x = Anion
-von Aminosäuren aus Sojaproteinen, hydrolysiert)
-Molekulargewicht unter 1500
-Fe(x)1–3 · nH2O (x = Anion
-des synthetischen Glycins)
-Ca(IO3)2 · 6H2O
-Ca(IO3)2
-NaI
-KI
-
-–
-
-Glycin-Eisenchelat-Hydrat
 E2
 
 3
@@ -6997,6 +6964,16 @@ Calciumjodat, Hexahydrat
 Calciumjodat, wasserfrei
 Natriumjodid
 Kaliumjodid
+
+Ca(IO3)2 · 6H2O
+Ca(IO3)2
+NaI
+KI
+
+–
+–
+–
+–
 
 E3
 
@@ -7017,12 +6994,16 @@ Kobalt-(II)-sulfat,
 Monohydrat
 Kobalt-(II)-nitrat,
 Hexahydrat
-
-54
+Kupfer-(II)-acetat,
+Monohydrat
+Basisches Kupfer-(II)carbonat, Monohydrat
+Kupfer-(II)-chlorid,
+Dihydrat
+Kupfer-(II)-Methionat
+Kupfer-(II)-oxid
 
 Co(CH3COO)2 · 4H2O
 
-–
 Equiden: 4 (insgesamt);
 Milchkühe und Legehennen 5 (insgesamt);
 Fische: 20 (insgesamt)
@@ -7031,10 +7012,16 @@ Tierkategorien: 10
 (insgesamt)
 2 (insgesamt)
 
-–
-–
-–
-–
+E4
+
+54
+
+3
+
+b
+
+Kupfer – Cu
+
 –
 
 2CoCO3 · 3Co(OH)2 · H2O
@@ -7057,6 +7044,27 @@ Co(NO3)2 · 6H2O
 
 –
 
+Cu(CH1COO)2 · H2O
+CuCO3 · Cu(OH)2 · H2O
+CuCl2 · 2H2O
+Cu(C5H10NO2S)2
+CuO
+
+Schweine
+– Ferkel bis zu 12 Wochen: 170 (insgesamt)
+– sonstige Schweine 25
+(insgesamt)
+Rinder*
+– Milchaustauschfuttermittel und sonstige
+Alleinfuttermittel für
+
+Folgende Erklärungen sind
+auf dem Etikett und in den
+Begleitpapieren anzubringen:
+* Bei Rindern nach
+Beginn des Wiederkäueralters: Sofern der
+Kupfergehalt in Futtermitteln weniger als
+
 916.307.1
 
 Futtermittelbuch-Verordnung
@@ -7068,6 +7076,14 @@ Kategorie
 Funktions- Element
 gruppe
 
+1
+
+2
+
+3
+
+4
+
 Futtermittelzusatzstoff
 
 Chemische Bezeichnung
@@ -7078,14 +7094,6 @@ mg/kg des Alleinfuttermittels mit
 
 Sonstige Bestimmungen
 
-1
-
-2
-
-3
-
-4
-
 5
 
 6
@@ -7094,21 +7102,6 @@ Sonstige Bestimmungen
 
 8
 
-E4
-
-3
-
-b
-
-Kupfer – Cu
-
-Kupfer-(II)-acetat,
-Monohydrat
-Basisches Kupfer-(II)carbonat, Monohydrat
-Kupfer-(II)-chlorid,
-Dihydrat
-Kupfer-(II)-Methionat
-Kupfer-(II)-oxid
 Kupfer-(II)-sulfat,
 Monohydrat
 Kupfer-(II)-sulfat,
@@ -7116,42 +7109,7 @@ Pentahydrat
 Aminosäuren-Kupferchelat,
 Hydrat
 
-Cu(CH1COO)2 · H2O
-
-Schweine
-– Ferkel bis zu 12 Wochen: 170 (insgesamt)
-– sonstige Schweine 25
-(insgesamt)
-Rinder*
-– Milchaustauschfuttermittel und sonstige
-Alleinfuttermittel für
-Rinder vor dem Wiederkäueralter 15 (insgesamt)
-– sonstige Rinder 35
-(insgesamt)
-Schafe** 15 (insgesamt)
-Fische 25 (insgesamt)
-Schalentiere 50 (insgesamt)
-sonstige Tierarten 25
-(insgesamt)
-
-Folgende Erklärungen sind
-auf dem Etikett und in den
-Begleitpapieren anzubringen:
-* Bei Rindern nach
-Beginn des Wiederkäueralters: Sofern der
-Kupfergehalt in Futtermitteln weniger als
-20 mg/kg beträgt: «Der
-Kupfergehalt dieses
-Futtermittels kann bei
-Rindern, die auf Weiden mit hohem Molybdän- oder Schwefelgehalt gehalten werden, zu
-Kupfermangel führen».
-** Bei Schafen: Sofern
-der Gehalt an Kupfer in
-Futtermitteln 10 mg/kg
-übersteigt: «Der Kupfergehalt dieses Futtermittels kann bei bestimmten Schafrassen zu
-Vergiftungen führen».
-–
-–
+CuSO4 · H2O
 
 Glycin-Kupferchelat-Hydrat
 
@@ -7170,12 +7128,56 @@ Mangan-(II)-carbonat
 Mangan-(II)-chlorid,
 Tetrahydrat
 Sekundäres Mangan-(II)phosphat, Trihydrat
+Mangan-(II)-oxid
+Mangan-(II,III)-oxid
+Mangan-(III)-oxid
+Mangan-(II)-sulfat,
+Tetrahydrat
+Mangan-(II)-sulfat,
+Monohydrat
 
-CuCO3 · Cu(OH)2 · H2O
-CuCl2 · 2H2O
-Cu(C5H10NO2S)2
-CuO
-CuSO4 · H2O
+MnCO3
+MnCl2 · 4H2O
+
+Rinder vor dem Wie20 mg/kg beträgt: «Der
+derkäueralter 15 (insgeKupfergehalt dieses
+samt)
+Futtermittels kann bei
+– sonstige Rinder 35
+Rindern, die auf Wei(insgesamt)
+den mit hohem Molybdän- oder SchwefelgeSchafe** 15 (insgesamt)
+halt gehalten werden, zu
+Fische 25 (insgesamt)
+Kupfermangel führen».
+** Bei Schafen: Sofern
+Schalentiere 50 (insgeder Gehalt an Kupfer in
+samt)
+Futtermitteln 10 mg/kg
+sonstige Tierarten 25
+übersteigt: «Der Kup(insgesamt)
+fergehalt dieses Futtermittels kann bei bestimmten Schafrassen zu
+Vergiftungen führen».
+Fische 100 (insgesamt)
+–
+sonstige Tierarten 150
+–
+(insgesamt)
+
+MnHPO4 · 3H2O
+
+–
+
+MnO
+MnO Mn2O3
+Mn2O3
+MnSO4 · 4H2O
+
+–
+
+MnSO4 · H2O
+
+–
+
 CuSO4 · 5H2O
 Cu(x)1–3 · nH2O
 (x = Anion von Aminosäuren
@@ -7184,14 +7186,8 @@ höchstens 1500
 Cu (x)1–3 · nH2O
 (x = Anion des synthetischen
 Glycins)
-MnCO3
-MnCl2 · 4H2O
-MnHPO4 · 3H2O
 
-Fische 100 (insgesamt)
-sonstige Tierarten 150
-(insgesamt)
-
+–
 –
 
 916.307.1
@@ -7213,8 +7209,6 @@ gruppe
 
 E6
 
-56
-
 3
 
 b
@@ -7222,6 +7216,25 @@ b
 4
 
 Zink – Zn
+
+E7
+
+3
+
+b
+
+Molybdän –
+Mo
+
+E8
+
+3
+
+b
+
+Selen – Se
+
+56
 
 Futtermittelzusatzstoff
 
@@ -7237,60 +7250,48 @@ mg/kg des Alleinfuttermittels mit
 
 7
 
-Mangan-(II)-oxid
-Mangan-(II,III)-oxid
-Mangan-(III)-oxid
-Mangan-(II)-sulfat,
-Tetrahydrat
-Mangan-(II)-sulfat,
-Monohydrat
-Aminosäuren-Manganchelat,
+Aminosäuren-Manganchelat, Mn(x)1–3 · nH2O (x = Anion
 Hydrat
-
-MnO
-MnO Mn2O3
-Mn2O3
-MnSO4 · 4H2O
-
-–
-
-MnSO4 · H2O
-
-–
-
-Mn(x)1–3 · nH2O (x = Anion
 von Aminosäuren aus hydrolisiertem Sojaprotein) Molekulargewicht höchstens 1500
 Mn (x)1–3 · nH2O (x = Anion
+Glycin-ManganchelatHydrat
 des synthetischen Glycins)
+Zinklactat, Trihydrat
 Zn(C3H5O3)2 · 3H2O
+Zinkacetat, Dihydrat
 Zn(CH3  COO)2 · 2H2O
+Zinkcarbonat
 ZnCO3
+Zinkchlorid, Monohydrat
 ZnCl2 · H2O
+Zinkoxid
 ZnO
+Zinksulfat, Heptahydrat
 ZnSO4 · 7H2O
+Zinksulfat, Monohydrat
 ZnSO4 · H2O
+Aminosäuren-Zinkchelat,
 Zn(x)1–3 · nH2O
+Hydrat
 (x = Anion von Aminosäuren
 aus hydrolisiertem Sojaprotein), Molekulargewicht
 höchstens 1500
-
-–
-
-Glycin-ManganchelatHydrat
-Zinklactat, Trihydrat
-Zinkacetat, Dihydrat
-Zinkcarbonat
-Zinkchlorid, Monohydrat
-Zinkoxid
-Zinksulfat, Heptahydrat
-Zinksulfat, Monohydrat
-Aminosäuren-Zinkchelat,
-Hydrat
+Glycin-Zinkchelat-Hydrat
+Zn (x)1–3 · nH2O
+(x = Anion des synthetischen
+Glycins)
+Ammoniummolybdat
+(NH4)6Mo7O24 · 4H2O
+Natriummolybdat
+Na2MoO4 · 2H2O
+Natriumselenit
+Na2SeO3
+Natriumselenat
+Na2SeO4
 
 Sonstige Bestimmungen
 8
 
-–
 –
 
 –
@@ -7310,6 +7311,15 @@ Bleigehalt max. 600 mg/kg
 –
 –
 
+–
+2,5 (insgesamt)
+0,5 (insgesamt)
+
+–
+–
+–
+–
+
 916.307.1
 
 Futtermittelbuch-Verordnung
@@ -7321,6 +7331,8 @@ Kategorie
 Funktions- Element
 gruppe
 
+Futtermittelzusatzstoff
+
 1
 
 2
@@ -7329,22 +7341,7 @@ gruppe
 
 4
 
-E7
-
-3
-
-b
-
-Molybdän –
-Mo
-
-E8
-
-3
-
-b
-
-Selen – Se
+5
 
 3b8.10
 (E 8.1)
@@ -7355,6 +7352,11 @@ b
 
 Selen
 
+Selen in organischer Form
+aus Saccharomyces
+cerevisiae CNCM I-3060
+(inaktivierte Selenhefe)
+
 3b8.11
 
 3
@@ -7363,11 +7365,24 @@ b
 
 Se
 
+Alcosel 2000
+Selenmethionin aus Saccharomyces cerevisiae NCYC
+R397 (inaktivierte Selenhefe)
+
+3b8.12
+
+3
+
+b
+
+Se
+
+Selsaf
+Selenmethionin aus Saccha-
+
 34
 
 57
-
-Futtermittelzusatzstoff
 
 Chemische Bezeichnung
 
@@ -7375,21 +7390,14 @@ Höchstgehalt des Elementes in
 mg/kg des Alleinfuttermittels mit
 12 % Feuchtigkeitsgehalt
 
-5
+Sonstige Bestimmungen
 
 6
 
 7
 
-Glycin-Zinkchelat-Hydrat
+8
 
-Zn (x)1–3 · nH2O
-(x = Anion des synthetischen
-Glycins)
-(NH4)6Mo7O24 · 4H2O
-Na2MoO4 · 2H2O
-Na2SeO3
-Na2SeO4
 Selen in organischer Form,
 hauptsächlich Selenmethionin
 (63 %), und Selenverbindungen mit niedrigem Molekulargewicht (34–36 %) mit einem
@@ -7404,45 +7412,36 @@ Charakterisierung des Wirkstoffs:
 Selen in organischer Form,
 hauptsächlich Selenmethionin
 (63 %) Inhalt von 2000–2400
+mg Se/kg (97–99 % Selen in
+organischer Form)
+Analysemethode:
+Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
+(AAS) oder Hydrid-AAS
+Charakterisierung des Zusatzstoffs:
 
-Ammoniummolybdat
-Natriummolybdat
-Natriumselenit
-Natriumselenat
-Selen in organischer Form
-aus Saccharomyces
-cerevisiae CNCM I-3060
-(inaktivierte Selenhefe)
-
-Alcosel 2000
-Selenmethionin aus Saccharomyces cerevisiae NCYC
-R397 (inaktivierte Selenhefe)
-
-Sonstige Bestimmungen
-8
-
-–
-2,5 (insgesamt)
-0,5 (insgesamt)
 0,5 (insgesamt)
 
-Alle Tierarten
-0,5 (insgesamt)
-
-–
-–
-–
-–
 Der Zusatzstoff soll in
 Form einer Vormischung
 Bestandteil von Mischfuttermitteln sein.
 Zur Sicherheit der Anwender: Atemschutz, Schutzbrille und Handschuhe
 während der Handhabung.
 
+Alle Tierarten
+0,5 (insgesamt)
+
 1. Der Zusatzstoff wird
 Futtermitteln als Vormischung beigegeben.
 2. Zur Sicherheit der
 Anwender: Atemschutz,
+Schutzbrille und Handschuhe während der
+Handhabung.
+
+Alle Tierarten
+0,5 (insgesamt)
+
+1. Der Zusatzstoff wird
+Futtermitteln als Vormischung beigegeben.
 
 Ausführliche Informationen zu den Analysemethoden sind auf der Homepage des gemeinschaftlichen Referenzlabors unter www.irmm.jrc.be/html/crlfaa/
 abrufbar.
@@ -7460,53 +7459,30 @@ gruppe
 
 Futtermittelzusatzstoff
 
-1
-
-2
-
-3
-
-4
-
-5
-
-3b8.12
-
-3
-
-b
-
-Se
-
-Selsaf
-Selenmethionin aus Saccharomyces cerevisiae CNCM
-I-3399 (inaktivierte
-Selenhefe)
-
-58
-
 Chemische Bezeichnung
 
 Höchstgehalt des Elementes in
 mg/kg des Alleinfuttermittels mit
 12 % Feuchtigkeitsgehalt
 
-Sonstige Bestimmungen
+1
+
+2
+
+3
+
+5
 
 6
 
 7
 
-8
+4
 
-mg Se/kg (97–99 % Selen in
-organischer Form)
-Analysemethode:
-Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
-(AAS) oder Hydrid-AAS
-Charakterisierung des Zusatz- Alle Tierarten
-0,5 (insgesamt)
-stoffs:
+romyces cerevisiae CNCM
+I-3399 (inaktivierte
+Selenhefe)
+
 Selen in organischer Form,
 hauptsächlich Selenmethionin
 (63 %) Inhalt von 2000–
@@ -7519,19 +7495,13 @@ Analysemethode:
 Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 (AAS) oder Hydrid-AAS
 
-Schutzbrille und Handschuhe während der
-Handhabung.
+Sonstige Bestimmungen
+8
 
-1. Der Zusatzstoff wird
-Futtermitteln als Vormischung beigegeben.
 2. Zur Sicherheit der
 Anwender: Atemschutz,
 Schutzbrille und Handschuhe während der
 Handhabung.
-
-916.307.1
-
-Futtermittelbuch-Verordnung
 
 3. Kategorie: Ernährungsphysiologische Futtermittelzusatzstoffe
 Funktionsgruppe: c) Aminosäuren, deren Salze und Analoge
@@ -7581,232 +7551,18 @@ c
 
 DL-Methionin
 
+DL-Methionin, technisch
+rein
+CH3S(CH2)2-CH(NH2)COOH
+
 Wasser
 DL-Methionin
+
+58
 
 DL-Methionin
 
 min. 98 %
-
-3.1.3
-
-3
-
-c
-
-Wasser
-DL-Methionin
-
-DL-Methionin
-Zink
-
-min. 80 %
-max. 18,5 %
-
-3.1.4
-
-3
-
-c
-
-Zink-Methionin für
-Rinder, Schafe und
-Ziegen mit Pansenfunktion (ZinkMethionin)
-DL-MethioninNatrium-Konzentrat, flüssig
-
-DL-Methionin, technisch
-rein
-CH3S(CH2)2-CH(NH2)COOH
-Zink-Methionin, technisch
-rein
-[CH3S(CH2)2-CH(NH2)COO]2Zn
-
-Wasser
-DL-Methionin
-
-DL-Methionin
-Natrium
-
-min. 40 %
-min. 6,2 %
-
-3.1.5
-
-3
-
-c
-
-DL-Methionin-NatriumKonzentrat, flüssig, technisch rein
-[CH3S(CH2)2-CH(NH2)COO]Na
-DL-Methionin, technisch
-rein, geschützt durch
-Copolymere Vinylpyridinestyrene
-
-3.1.6
-
-3
-
-c
-
-Gesamtsäure
-
-min. 85 %
-min. 65 %
-
-59
-
-DL-Methionin,
-pansengeschützt,
-für Wiederkäuer
-(DL-Methionin,
-pansengeschützt)
-DL-2-Hydroxy-4methyl-mercaptobuttersäure für
-alle Tierarten
-(Hydroxy-Analog
-
-DL-2-Hydroxy-4-methylmercapto-buttersäure
-CH3-S-(CH2)2-CH(OH)COOH
-
-Wasser
-DL-Methionin
-Wasser
-Gesamtsäure
-Monomere
-Säure
-
-Monomere
-Säure
-
-Angabe auf Etikette
-oder Verpackung von
-Mischfuttermitteln
-Bezeichnung des
-Produktes gemäss
-
-916.307.1
-
-Landwirtschaft
-
-Nr.
-
-Kategorie.
-
-FunktionsGruppe
-
-1
-
-2
-
-3
-
-Futtermittelzusatzstoff
-
-Beschreibung
-
-Obligatorische
-Angaben
-
-Fakult.
-Ang
-
-Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
-
-Bemerkung
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-von Methionin)
-
-3.1.7
-
-3.1.8
-
-35
-
-60
-
-3
-
-3
-
-c
-
-c
-
-Wasser
-Monomere
-Säure
-
-Calciumsalz der
-DL-2-Hydroxy-4methyl-mercaptobuttersäure für
-alle Tierarten
-(Calciumsalz des
-Hydroxy-Analogs
-von Methionin)
-
-Calciumsalz der DL-2Hydroxy-4-methylmercapto-buttersäure
-[CH3-S-(CH2)2-CH(OH)COO]2 Ca
-
-Methionin-analoge
-
-Isopropylester des Methio- Wasser
-ninhydroxyanalogs
-Ester
-CH3-S-CH2-C(OH)HCOOCH-(CH3)2
-
-in der Trockensubstanz
-
-Monomere
-Säure
-Calcium
-
-min. 83 %
-
-Monomere
-Ester35
-Feuchtigkeitsgehalt:
-
-min 90 %
-
-min. 12 %
-
-max. 1 %
-
-Spalte 4
-Gehalt an monomerer
-Säure und Gesamtsäure
-Anteil des Produktes
-im Futtermittel
-Angabe auf Etikette
-oder Verpackung von
-Mischfuttermitteln
-Bezeichnung des
-Produktes gemäss
-Spalte 4
-Gehalt an monomerer
-Säure
-Anteil des Produktes
-im Futtermittel
-Auf der Etikette oder
-der Verpackung des
-Produkts anzugeben:
-– Isopropylester der
-2-Hydroxy-4 methylthiobuttersäure
-Auf dem Etikett oder
-der Verpackung des
-Mischfuttermittels
-anzugeben:
-– Methioninanalog:
 
 916.307.1
 
@@ -7850,14 +7606,274 @@ Bemerkung
 
 9
 
+3.1.3
+
+3
+
+c
+
+Zink-Methionin, technisch
+rein
+[CH3S(CH2)2-CH(NH2)COO]2Zn
+
+Wasser
+DL-Methionin
+
+DL-Methionin
+Zink
+
+min. 80 %
+max. 18,5 %
+
+3.1.4
+
+3
+
+c
+
+Zink-Methionin für
+Rinder, Schafe und
+Ziegen mit Pansenfunktion (ZinkMethionin)
+DL-MethioninNatrium-Konzentrat, flüssig
+
+Wasser
+DL-Methionin
+
+DL-Methionin
+Natrium
+
+min. 40 %
+min. 6,2 %
+
+3.1.5
+
+3
+
+c
+
+DL-Methionin-NatriumKonzentrat, flüssig, technisch rein
+[CH3S(CH2)2-CH(NH2)COO]Na
+DL-Methionin, technisch
+rein, geschützt durch
+Copolymere Vinylpyridinestyrene
+
+3.1.6
+
+3
+
+c
+
+Gesamtsäure
+
+min. 85 %
+min. 65 %
+
+59
+
+DL-Methionin,
+pansengeschützt,
+für Wiederkäuer
+(DL-Methionin,
+pansengeschützt)
+DL-2-Hydroxy-4methyl-mercaptobuttersäure für
+alle Tierarten
+(Hydroxy-Analog
+von Methionin)
+
+DL-2-Hydroxy-4-methylmercapto-buttersäure
+CH3-S-(CH2)2-CH(OH)COOH
+
+Wasser
+DL-Methionin
+Wasser
+Gesamtsäure
+Monomere
+Säure
+
+Monomere
+Säure
+
+Angabe auf Etikette
+oder Verpackung von
+Mischfuttermitteln
+Bezeichnung des
+Produktes gemäss
+Spalte 4
+Gehalt an monomerer
+Säure und Gesamtsäure
+Anteil des Produktes
+im Futtermittel
+
+916.307.1
+
+Landwirtschaft
+
+Nr.
+
+Kategorie.
+
+FunktionsGruppe
+
+Futtermittelzusatzstoff
+
+Beschreibung
+
+Obligatorische
+Angaben
+
+Fakult.
+Ang
+
+Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
+
+Bemerkung
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+3.1.7
+
+3
+
+c
+
+Calciumsalz der
+DL-2-Hydroxy-4methyl-mercaptobuttersäure für
+alle Tierarten
+(Calciumsalz des
+Hydroxy-Analogs
+von Methionin)
+
+Calciumsalz der DL-2Hydroxy-4-methylmercapto-buttersäure
+[CH3-S-(CH2)2-CH(OH)COO]2 Ca
+
+Wasser
+Monomere
+Säure
+
+Methionin-analoge
+
+Isopropylester des Methio- Wasser
+ninhydroxyanalogs
+Ester
+CH3-S-CH2-C(OH)HCOOCH-(CH3)2
+
+3.1.8
+
+35
+
+60
+
+3
+
+c
+
+in der Trockensubstanz
+
+Monomere
+Säure
+Calcium
+
+min. 83 %
+
+Monomere
+Ester35
+Feuchtigkeitsgehalt:
+
+min 90 %
+
+min. 12 %
+
+max. 1 %
+
+Angabe auf Etikette
+oder Verpackung von
+Mischfuttermitteln
+Bezeichnung des
+Produktes gemäss
+Spalte 4
+Gehalt an monomerer
+Säure
+Anteil des Produktes
+im Futtermittel
+Auf der Etikette oder
+der Verpackung des
+Produkts anzugeben:
+– Isopropylester der
+2-Hydroxy-4 methylthiobuttersäure
+Auf dem Etikett oder
+der Verpackung des
+Mischfuttermittels
+anzugeben:
+– Methioninanalog:
 Isopropylester der 2Hydroxy-4-methylthio-Buttersäure
 – Prozentsatz des
 Methioninanaloggehalts im Futtermittel
+
+916.307.1
+
+Futtermittelbuch-Verordnung
+
+Nr.
+
+Kategorie.
+
+FunktionsGruppe
+
+Futtermittelzusatzstoff
+
+Beschreibung
+
+Obligatorische
+Angaben
+
+Fakult.
+Ang
+
+Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
+
+Bemerkung
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
 3.2.1
 
 3
 
 c
+
+L-Lysin
 
 3.2.2
 
@@ -7878,8 +7894,6 @@ c
 c
 
 61
-
-L-Lysin
 
 L-Lysin, technisch rein
 NH2-(CH2)4-CH(NH2)COOH
@@ -8000,18 +8014,6 @@ Hydrolysaten mit Corynebacterium glutamicum
 L-Threonin,
 technisch rein
 CH3-CH(OH)-CH(NH2)COOH
-Zusammensetzung des
-Zusatzstoffs: L-Val in mit
-einem Reinheitsgrad von
-mindestens 98 % (in der
-Trockensubstanz), hergestellt aus Escherichia coli
-(K-12 AG314) FERM
-ABP-10640
-Charakterisierung des
-Wirkstoffs:
-L-Val in (C 5H 11NO 2)
-Analysemethode:
-Gemeinschaftliche Methode zur Bestimmung des
 
 Wasser
 L-Threonin
@@ -8022,24 +8024,13 @@ min. 98 %
 
 3.3.1
 
+62
+
 3
 
 c
 
 L-Threonin
-
-3c3.7.1
-
-3
-
-c
-
-L-Valin
-
-62
-
-Wasser
-L-Valin
 
 916.307.1
 
@@ -8053,20 +8044,6 @@ FunktionsGruppe
 
 Futtermittelzusatzstoff
 
-1
-
-2
-
-3
-
-3.4.1
-
-63
-
-3
-
-c
-
 Beschreibung
 
 Obligatorische
@@ -8078,6 +8055,12 @@ Ang
 Anforderungen hinsichtlich der Zusammensetzung (in der Originalsubstanz)
 
 Bemerkung
+
+1
+
+2
+
+3
 
 4
 
@@ -8091,17 +8074,49 @@ Bemerkung
 
 9
 
+3c3.7.1
+
+3
+
+c
+
+L-Valin
+
+Wasser
+L-Valin
+
+3.4.1
+
+3
+
+c
+
 L-Tryptophan
 
+Zusammensetzung des
+Zusatzstoffs: L-Val in mit
+einem Reinheitsgrad von
+mindestens 98 % (in der
+Trockensubstanz), hergestellt aus Escherichia coli
+(K-12 AG314) FERM
+ABP-10640
+Charakterisierung des
+Wirkstoffs:
+L-Val in (C 5H 11NO 2)
+Analysemethode:
+Gemeinschaftliche Methode zur Bestimmung des
 Gehalts an Aminosäuren
 (Verordnung (EG ) Nr.
 152/2009 der Kommission
-Wasser
 L-Tryptophan,
 technisch rein
-L-Tryptophan
 (C8H5NH)-CH2-CH-COOH
 NH2
+
+63
+
+Wasser
+L-Tryptophan
 
 L-Tryptophan
 
@@ -9785,14 +9800,37 @@ SR 817.021.23
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 11
+Anhang 1151
 (Art. 20)
 
 Anforderungen an die Futtermittelunternehmen, die sich nicht
 auf der Stufe der Futtermittelprimärproduktion befinden oder
 sich in der Primärproduktion befinden und nach den Artikeln 47
 und 48 FMV registriert oder zugelassen sein müssen
+Definition
+Der Ausdruck Erzeugnisse aus pflanzlichen Ölen bezeichnet Öl-Nebenprodukte, mit
+Ausnahme von raffiniertem Öl, die hergestellt wurden aus rohen pflanzlichen Ölen
+oder aus zurückgewonnenen pflanzlichen Ölen aus:
+1.
+
+der oleochemischen Verarbeitung,
+
+2.
+
+der Biodieselverarbeitung,
+
+3.
+
+der Destillation, oder
+
+4.
+
+der chemischen oder physikalischen Raffination.
+
 Einrichtungen und Ausrüstungen
+
+51
+
 1.
 
 Futtermittelverarbeitungs- und -lagereinrichtungen, Ausrüstungen, Behälter,
@@ -9812,15 +9850,29 @@ Nassreinigungen zu trocknen.
 Einrichtungen und Ausrüstungen für Misch- und/oder Herstellungsvorgänge
 müssen einer angemessenen und regelmässigen Prüfung nach den Verfahrensbeschreibungen unterzogen werden, die vom Hersteller im Voraus für
 die Herstellung der Erzeugnisse schriftlich erstellt worden sind:
-a. sämtliche bei der Herstellung von Futtermitteln verwendeten Waagen
+
+Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 15. Mai 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 1739).
+
+93
+
+916.307.1
+
+Landwirtschaft
+
+a.
+
+sämtliche bei der Herstellung von Futtermitteln verwendeten Waagen
 und Messgeräte müssen für die Skala der zu ermittelnden Gewichte
 oder Volumen geeignet sein und regelmässig auf Genauigkeit geprüft
 werden;
-b. sämtliche bei der Herstellung von Futtermitteln verwendeten Mischanlagen müssen für die Skala der zu mischenden Gewichte oder Volumen
+sämtliche bei der Herstellung von Futtermitteln verwendeten Mischanlagen müssen für die Skala der zu mischenden Gewichte oder Volumen
 geeignet und in der Lage sein, angemessene homogene Mischungen
 und homogene Verdünnungen herzustellen. Die Unternehmer müssen
 die Wirksamkeit der Mischanlagen in Bezug auf die Homogenität
 nachweisen.
+
+b.
 
 4.
 
@@ -9835,12 +9887,6 @@ dass jedes Risiko der Kontamination von Futtermitteln vermieden wird.
 
 Bei der Herstellung von Futtermitteln verwendetes Wasser muss für Tiere
 geeignet sein; die Wasserleitungen müssen aus inertem Material sein.
-
-93
-
-916.307.1
-
-Landwirtschaft
 
 7.
 
@@ -9861,14 +9907,19 @@ können, vermindert werden.
 
 Personal
 Die Futtermittelunternehmen müssen über ausreichend Personal verfügen, das die
-zur Herstellung der betreffenden Erzeugnisse erforderlichen Kenntnisse und Qualifikationen besitzt. Es ist ein Organisations- und Stellenplan mit Angabe der jeweiligen Befähigung (allfällige Abschlüsse, spezifische Berufserfahrung) und der Verantwortungsbereiche des leitenden Personals zu erstellen und den zuständigen
-Behörden, die mit der Kontrolle beauftragt sind, vorzulegen. Das gesamte Personal
-ist schriftlich eindeutig über seine Aufgaben, Verantwortungsbereiche und Befugnisse zu informieren, insbesondere bei jeder Änderung, damit die gewünschte Qualität der betreffenden Erzeugnisse erreicht wird.
-
-Herstellung
+zur Herstellung der betreffenden Erzeugnisse erforderlichen Kenntnisse und Qualifikationen besitzt. Es ist ein Organisations- und Stellenplan mit Angabe der jeweiligen
+Befähigung (allfällige Abschlüsse, spezifische Berufserfahrung) und der Verantwortungsbereiche des leitenden Personals zu erstellen und den zuständigen Behörden, die mit der Kontrolle beauftragt sind, vorzulegen. Das gesamte Personal ist
+schriftlich eindeutig über seine Aufgaben, Verantwortungsbereiche und Befugnisse
+zu informieren, insbesondere bei jeder Änderung, damit die gewünschte Qualität der
+betreffenden Erzeugnisse erreicht wird.
 
 94
 
+Futtermittelbuch-Verordnung
+
+916.307.1
+
+Herstellung
 1.
 
 Es ist eine für die Herstellung verantwortliche Fachkraft zu bezeichnen.
@@ -9892,10 +9943,6 @@ Das Vorhandensein von verbotenen Futtermitteln, im Hinblick auf den
 Schutz der Gesundheit von Mensch oder Tier, unerwünschten Stoffen sowie
 anderen Kontaminanten ist zu überwachen und es sind geeignete Kontrollstrategien zur Gefahrenminimierung vorzusehen.
 
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 5.
 
 Abfälle und Stoffe, die nicht als Futtermittel geeignet sind, sollten isoliert
@@ -9907,11 +9954,33 @@ verwendet werden.
 
 Die Futtermittelunternehmer müssen durch angemessene Massnahmen gewährleisten, dass die Erzeugnisse auf jeden Fall zurückverfolgt werden können.
 
+7.
+
+Hersteller von Mischölen oder Mischfetten, die zur Verwendung als Futtermittel bestimmte Erzeugnisse in Verkehr bringen, müssen diese räumlich
+getrennt halten von Erzeugnissen, die zu anderen Zwecken bestimmt sind, es
+sei denn, die zu anderen Zwecken bestimmten Erzeugnisse erfüllen die
+Anforderungen nach Anhang 10.
+
+8.
+
+Aus der Kennzeichnung von Erzeugnissen muss eindeutig hervorgehen, ob
+sie zur Verwendung als Futtermittel oder für andere Zwecke wie zum Beispiel für technische Zwecke bestimmt sind. Erklärt der Hersteller auf der
+Kennzeichnung ausdrücklich, dass eine bestimmte Partie eines Erzeugnisses
+nicht als Futtermittel oder nicht als Lebensmittel bestimmt ist, so darf diese
+Erklärung nicht später von einem Unternehmer in einer nachgeordneten
+Phase der Produktionskette geändert werden.
+
 Qualitätskontrolle
 1.
 
 Im Bedarfsfall ist eine für die Qualitätskontrolle verantwortliche Fachkraft
 zu bezeichnen.
+
+95
+
+916.307.1
+
+Landwirtschaft
 
 2.
 
@@ -9937,18 +10006,213 @@ Rückverfolgbarkeit sicherzustellen (regelmässig in dem Fall, dass die Herstell
 versiegelt und so gekennzeichnet, dass sie leicht zu identifizieren sind; sie
 sind unter Lagerbedingungen aufzubewahren, die anomale Änderungen der
 Zusammensetzung der Probe oder Veränderungen der Probe ausschliessen.
-Sie müssen für die zuständigen Behörden während eines Zeitraums verfügbar sein, der dem Verwendungszweck der Futtermittel, für den sie in
-Verkehr gebracht werden, angemessen ist. Im Falle von Futtermitteln für
-Heimtiere muss der Futtermittelhersteller nur Proben des Enderzeugnisses
+Sie müssen für die zuständigen Behörden während eines Zeitraums verfügbar sein, der dem Verwendungszweck der Futtermittel, für den sie in Verkehr gebracht werden, angemessen ist. Im Falle von Futtermitteln für Heimtiere muss der Futtermittelhersteller nur Proben des Enderzeugnisses
 aufbewahren.
 
-95
+Dioxinüberwachung
+1.
+
+Lebensmittel- und Futtermittelunternehmer, die Fette, Öle oder daraus
+gewonnene Erzeugnisse, die zur Verwendung in Futtermitteln bestimmt
+sind, in Verkehr bringen, lassen diese Fette, Öle und Erzeugnisse in akkreditierten Labors nach Verfahren und Methoden nach Anhang 9 auf den Gehalt
+an Dioxinen und dioxinähnlichen PCB analysieren. Die Analysen sind in
+Ergänzung des Systems «Gefahrenanalyse und kritische Lenkungspunkte»
+(HACCP-Grundsätze) nach Artikel 44 FMV durchzuführen.
+
+2.
+
+Die Analysen nach Ziffer 1 sind wie folgt durchzuführen:
+
+2.1
+
+Verarbeiter von rohen pflanzlichen Ölen:
+
+2.1.1
+
+Analysiert werden müssen 100 Prozent der Partien roher Kokosöle. Eine
+Partie darf höchstens 1000 Tonnen rohen Kokosöls umfassen.
+
+96
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
+2.1.2
+
+Analysiert werden müssen 100 Prozent der Partien von Erzeugnissen aus
+pflanzlichen Ölen, die zur Verwendung in Futtermitteln bestimmt sind, ausgenommen Glycerin, Lecithin und Gummen. Eine Partie darf höchstens
+1000 Tonnen von Erzeugnissen aus pflanzlichen Ölen umfassen.
+
+2.2
+
+Hersteller von tierischem Fett:
+Pro 2000 Tonnen tierischen Fetts und daraus gewonnener Erzeugnisse der
+Kategorie 3 nach Artikel 7 der Verordnung vom 25. Mai 201152 über die
+Entsorgung von tierischen Nebenprodukten (VTNP) erfolgt eine repräsentative Analyse.
+
+2.3
+
+Hersteller von Fischöl:
+
+2.3.1
+
+Analysiert werden müssen 100 Prozent der Partien von Fischöl, falls dieses
+hergestellt wurde aus:
+– Erzeugnissen aus rohem Fischöl, ausgenommen raffiniertes Fischöl;
+– Fisch ohne Überwachungshistorie, mit ungeklärtem Ursprung oder mit
+Ursprung in der Ostsee;
+– Fischnebenprodukten aus Betrieben, die Fischerzeugnisse für den
+menschlichen Verzehr herstellen und die gemäss Lebensmittelgesetzgebung nicht zugelassen sind;
+– Blauem Wittling oder Menhaden.
+Eine Partie darf höchstens 1000 Tonnen Fischöl umfassen.
+
+2.3.2
+
+Analysiert werden müssen 100 Prozent der ausgehenden Partien an Erzeugnissen aus rohem Fischöl, ausgenommen raffiniertes Fischöl. Eine Partie
+darf höchstens 1000 Tonnen Erzeugnisse aus rohem Fischöl umfassen;
+
+2.3.3
+
+Bei Fischöl, das nicht unter Ziffer 2.3.1 fällt, erfolgt je 2000 Tonnen eine
+repräsentative Analyse.
+
+2.3.4
+
+Fischöl, das mittels einer amtlich zugelassenen Behandlung dekontaminiert
+wurde, wird nach den HACCP-Grundsätzen nach Artikel 44 FMV analysiert.
+
+2.4
+
+Oleochemische Industrie und Biodieselindustrie:
+
+2.4.1
+
+Analysiert werden müssen 100 Prozent der als Futtermittel bestimmten
+eingehenden Partien:
+– roher Kokosöle und von Erzeugnissen aus pflanzlichen Ölen, ausgenommen Glycerin, Lecithin und Gummen;
+– tierischer Fette, die nicht unter Ziffer 2.2 fallen;
+– von Fischöl, das nicht unter Ziffer 2.3 fällt;
+– zurückgewonnener Öle aus der Lebensmittelindustrie;
+– von Mischfetten.
+Eine Partie darf höchstens 1000 Tonnen dieser Erzeugnisse umfassen.
+
+52
+
+SR 916.441.22
+
+97
 
 916.307.1
 
 Landwirtschaft
 
+2.4.2
+
+Analysiert werden müssen 100 Prozent der Partien von Erzeugnissen, die
+aus der Verarbeitung der Erzeugnisse nach Ziffer 2.4.1 gewonnen wurden,
+ausgenommen Glycerin, Lecithin und Gummen.
+
+2.5
+
+Hersteller von Mischölen oder Mischfetten:
+Der Hersteller von Mischölen oder Mischfetten teilt der zuständigen Behörde im Rahmen seiner Risikobewertung mit, welche der folgenden zwei
+Analysen nach den Ziffern 2.5.1 und 2.5.2 er wählt:
+
+2.5.1
+
+Analysiert werden müssen 100 Prozent der eingehenden Partien:
+– roher Kokosöle und von Erzeugnissen aus pflanzlichen Ölen, ausgenommen Glycerin, Lecithin und Gummen;
+– tierischer Fette, die nicht unter Ziffer 2.2 fallen;
+– von Fischöl, das nicht unter Ziffer 2.3 fällt;
+– zurückgewonnener Öle aus der Lebensmittelindustrie;
+– von Mischfetten, die zur Verwendung in Futtermitteln bestimmt sind.
+Eine Partie darf höchstens 1000 Tonnen dieser Erzeugnisse umfassen.
+
+2.5.2
+
+Analysiert werden müssen 100 Prozent der Partien von Mischfetten, die zur
+Verwendung in Futtermitteln bestimmt sind. Eine Partie darf höchstens
+1000 Tonnen solcher Mischfette umfassen.
+
+2.6
+
+Hersteller von Mischfuttermitteln für Tiere, die zur Lebensmittelgewinnung
+bestimmt sind, ausgenommen die Betriebe nach Ziffer 2.5:
+
+2.6.1
+
+Analysiert werden müssen 100 Prozent der eingehenden Partien:
+– roher Kokosöle und von Erzeugnissen aus pflanzlichen Ölen, ausgenommen Glycerin, Lecithin, Gummen und Futtermittelzusatzstoffe;
+– tierischer Fette, die nicht unter Ziffer 2.2 fallen;
+– von Fischöl, das nicht unter Ziffer 2.3 fällt;
+– zurückgewonnener Öle aus der Lebensmittelindustrie;
+– von Mischfetten, die zur Verwendung in Futtermitteln bestimmt sind.
+Eine Partie darf höchstens 1000 Tonnen dieser Erzeugnisse umfassen.
+
+2.6.2
+
+Analysiert werden müssen 1 Prozent der Mischfuttermittel, die Erzeugnisse
+nach Ziffer 2.6.1 enthalten.
+
+3.
+
+Fette und Öle, die mit einem anerkannten Prozess raffiniert sind, sodass die
+Maximalwerte nach Anhang 10 Teil 1 (Abschnitt V der Richtlinie
+2002/32/EG53) eingehalten werden, müssen nach den allgemeinen HACCPGrundsätzen nach Artikel 44 der FMV analysiert werden.
+
+4.
+
+Weist ein Futtermittelunternehmer nach, dass eine homogene Sendung die
+maximale Partiegrösse nach Ziffer 2 übersteigt und dass sie in repräsentativer Weise beprobt wurde, so werden die Analysenergebnisse der ordnungsgemäss entnommenen und verplombten Probe als akzeptabel erachtet.
+
+53
+
+98
+
+Siehe Fussnote zu Anhang 10 Teil 1.
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
+5.
+
+Jeder Lieferung von Erzeugnissen nach den Ziffern 2.4.1, 2.5.1 und 2.6.1
+liegt ein Nachweis darüber bei, dass diese Erzeugnisse oder alle Bestandteile
+analysiert wurden oder dass die Anforderungen nach Ziffer 2.2 oder 2.3.3
+erfüllen.
+
+6.
+
+Weist ein Futtermittelunternehmer nach, dass eine Partie eines Erzeugnisses
+oder alle Bestandteile einer Partie nach Ziffer 2, die in seinen Betrieb eingehen, bereits in einer früheren Phase der Herstellung, Verarbeitung oder Verteilung analysiert wurden oder die Anforderungen nach Ziffer 2.2 oder 2.3.3
+erfüllen, so wird er von seiner Verpflichtung entbunden, diese Partie analysieren zu lassen, und er analysiert sie nach den HACCP-Grundsätzen nach
+Artikel 44 der FMV.
+
+7.
+
+Wurden alle eingehenden Partien von Erzeugnissen nach den Ziffern 2.4.1,
+2.5.1 und 2.6.1, die in einen Produktionsprozess eingeführt werden, entsprechend den Anforderungen der vorliegenden Verordnung analysiert oder
+kann gewährleistet werden, dass Produktionsprozess, Handhabung und
+Lagerung die Dioxinkontamination nicht erhöhen, so wird der Futtermittelunternehmer von seiner Verpflichtung entbunden, das Enderzeugnis analysieren zu lassen, und er analysiert es nach den HACCP-Grundsätzen nach
+Artikel 44 der FMV.
+
+8.
+
+Beauftragt ein Futtermittelunternehmer ein Labor mit der Durchführung
+einer Analyse nach Ziffer 1, so muss er das Labor anweisen, die Ergebnisse
+der zuständigen Behörde des Landes, in dem das Labor angesiedelt ist, zu
+melden, wenn die Analyse ergibt, dass die Dioxinhöchstgehalte nach
+Anhang 10 Teil 1 (Abschnitt V Ziffern 1 und 2 der Richtlinie 2002/32/EG54)
+überschritten wurden.
+Beauftragt ein Futtermittelunternehmer ein Labor aus einem Drittstaat mit
+der Durchführung einer Analyse nach Ziffer 1, so informiert er das BLW.
+
 Lagerung und Beförderung
+
+54
+
 1.
 
 Verarbeitete Futtermittel sind von nicht verarbeiteten Futtermittel-Ausgangserzeugnissen und -zusatzstoffen getrennt zu halten, um eine Kreuzkontamination der verarbeiteten Futtermittel zu vermeiden; es ist geeignetes
@@ -9960,6 +10224,14 @@ Futtermittel sind in geeigneten Behältern zu lagern und zu befördern. Sie
 müssen an Orten gelagert werden, die so gestaltet, angepasst und instandgehalten werden, damit gute Lagerungsbedingungen gewährleistet sind, und
 zu denen nur von den Futtermittelunternehmern ermächtigte Personen Zutritt
 haben.
+
+Siehe Fussnote zu Anhang 10 Teil 1.
+
+99
+
+916.307.1
+
+Landwirtschaft
 
 3.
 
@@ -9982,10 +10254,22 @@ Verunreinigungen sind so gering zu halten, dass ein Eindringen von Schädlingen 
 Die Temperatur ist gegebenenfalls so niedrig wie möglich zu halten, damit
 Kondenswasserbildung und Verunreinigungen vermieden werden.
 
+7.
+
+Behälter:
+7.1 Behälter, die zur Lagerung oder Beförderung von Mischfetten, Ölen
+pflanzlichen Ursprungs oder daraus gewonnenen Erzeugnissen, die zur
+Verwendung in Futtermitteln bestimmt sind, genutzt werden sollen,
+dürfen nicht zur Lagerung oder Beförderung anderer Erzeugnisse verwendet werden, es sei denn, letztere Erzeugnisse entsprechenden den
+Anforderungen dieser Verordnung.
+7.2 Sie werden von jeglicher anderer Ladung getrennt gehalten, wenn das
+Risiko einer Kontamination besteht.
+7.3 Ist eine solche getrennte Nutzung nicht möglich und wurden die Behälter vorher für Erzeugnisse verwendet, die den Anforderungen von
+Anhang 10 nicht entsprechen, so sind die Behälter gründlich zu reinigen und ist jede Spur des zuvor enthaltenen Erzeugnisses zu beseitigen.
+7.4 Nach den Bestimmungen von Anhang 4 Ziffern 21–24 VTNP55 werden
+tierische Fette der Kategorie 3, die zur Verwendung in Futtermitteln bestimmt sind, im Einklang mit der VTNP gelagert und befördert.
+
 Dokumentation
-
-96
-
 1.
 
 Alle Futtermittelunternehmer, auch wenn sie ausschliesslich als Händler tätig sind, ohne dass sich die Erzeugnisse jemals auf ihrem Betriebsgelände
@@ -9998,27 +10282,33 @@ einschliesslich Ausfuhr bis zum Endverbraucher enthalten.
 Die Futtermittelunternehmer, mit Ausnahme derjenigen, die nur als Händler
 tätig sind, ohne dass sich die Erzeugnisse jemals auf ihrem Betriebsgelände
 befinden, müssen in einem Register Folgendes aufbewahren:
-a. Unterlagen über das Herstellungsverfahren und Kontrollen
-Die Futtermittelunternehmen müssen über ein Dokumentationssystem
-verfügen, das sowohl dazu dient, die kritischen Punkte des Herstellungsprozesses zu identifizieren und zu beherrschen, als auch dazu, einen Qualitätskontrollplan zu erstellen und durchzuführen. Sie müssen
-die Ergebnisse der entsprechenden Kontrollen aufbewahren. Diese Unterlagen müssen aufbewahrt werden, damit der Werdegang einer jeden
-in Verkehr gebrachten Partie des Erzeugnisses zurückverfolgt und da-
+
+55
+
+100
+
+SR 916.441.22
 
 Futtermittelbuch-Verordnung
+
+a.
 
 b.
 
 916.307.1
 
-mit bei Beschwerden festgestellt werden kann, wer die Verantwortung
+Unterlagen über das Herstellungsverfahren und Kontrollen
+Die Futtermittelunternehmen müssen über ein Dokumentationssystem
+verfügen, das sowohl dazu dient, die kritischen Punkte des Herstellungsprozesses zu identifizieren und zu beherrschen, als auch dazu, einen Qualitätskontrollplan zu erstellen und durchzuführen. Sie müssen
+die Ergebnisse der entsprechenden Kontrollen aufbewahren. Diese Unterlagen müssen aufbewahrt werden, damit der Werdegang einer jeden
+in Verkehr gebrachten Partie des Erzeugnisses zurückverfolgt und damit bei Beschwerden festgestellt werden kann, wer die Verantwortung
 getragen hat.
 Unterlagen über die Rückverfolgbarkeit, und zwar insbesondere in Bezug auf
 i. Futtermittelzusatzstoffe:
 – Art und Menge der hergestellten Zusatzstoffe, jeweiliges Herstellungsdatum und gegebenenfalls Nummer der Partie oder
 der Teilpartie bei kontinuierlicher Herstellung,
-– Name und Anschrift des Betriebs, der mit dem Futtermittelzusatzstoff beliefert wurde, Art und Menge der gelieferten
-Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder
-der Teilpartie bei kontinuierlicher Herstellung;
+– Name und Anschrift des Betriebs, der mit dem Futtermittelzusatzstoff beliefert wurde, Art und Menge der gelieferten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der
+Teilpartie bei kontinuierlicher Herstellung;
 ii. Vormischungen:
 – Name und Anschrift der Hersteller oder Lieferanten von Zusatzstoffen, Art und Menge der verwendeten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der Teilpartie bei
 kontinuierlicher Herstellung,
@@ -10035,6 +10325,12 @@ verwendeten Vormischung, gegebenenfalls Nummer der Partie,
 – Art und Menge der hergestellten Futtermittel-Ausgangserzeugnisse oder Mischfuttermittel, mit Herstellungsdatum,
 sowie Name und Anschrift des Käufers (z.B. Landwirte, sonstige Futtermittelunternehmer).
 
+101
+
+916.307.1
+
+Landwirtschaft
+
 Beanstandungen und Produktrückruf
 1.
 
@@ -10046,10 +10342,5 @@ Die Futtermittelunternehmer richten ein System zur Aufzeichnung und
 Sie führen erforderlichenfalls ein System zum schnellen Rückruf von Erzeugnissen im Verteilungsnetzwerk ein. Sie müssen den Verbleib der zurückgerufenen Erzeugnisse schriftlich festhalten; diese Erzeugnisse müssen
 vor einem etwaigen erneuten Inverkehrbringen durch eine Qualitätskontrolle
 erneut beurteilt werden.
-97
 
-916.307.1
-
-98
-
-Landwirtschaft
+102
