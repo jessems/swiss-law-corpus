@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20080101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.111
 
 (Ordonnance sur le service de l’emploi, OSE)
-du 16 janvier 1991 (Etat le 1er janvier 2008)
+du 16 janvier 1991 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
@@ -32,7 +32,7 @@ Délimitation des activités soumises à autorisation
 Activité de placement
 (art. 2, al. 1, LSE)
 
-Est réputé placeur, celui qui
+Est réputé placeur, celui qui:
 a.
 
 entretient des contacts avec des demandeurs d’emploi et des employeurs et
@@ -119,7 +119,7 @@ Notion de régularité
 L’activité de placement est considérée comme régulière lorsque le placeur:
 a.
 
-offre d’exercer la fonction de placeur dans une majorité de cas ou
+offre d’exercer la fonction de placeur dans une majorité de cas; ou
 
 b.
 
@@ -140,13 +140,7 @@ manifestations semblables
 Est considéré comme placement de personnes pour des représentations artistiques ou
 des manifestations semblables le fait de procurer des occasions de prestations publiques pour lesquelles la personne est engagée par contrat de travail ou autre type de
 contrat.
-Art. 5
 
-Placement à l’étranger
-(art. 2, al. 3 et 4, LSE)
-
-Est également considérée comme placement à l’étranger l’activité d’un placeur qui,
-de Suisse:
 4
 
 2
@@ -154,16 +148,23 @@ de Suisse:
 Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l’emploi – O
+O sur le service de l’emploi
+
+Art. 5
 
 823.111
 
+Placement à l’étranger
+(art. 2, al. 3 et 4, LSE)
+
+Est également considérée comme placement à l’étranger l’activité d’un placeur qui,
+de Suisse:
 a.
 
 place des demandeurs d’emploi domiciliés à l’étranger dans un pays tiers,
 pour autant qu’une partie au moins de l’activité de placement s’effectue en
 Suisse ou que les relations contractuelles entre le placeur et les demandeurs
-d’emploi ou les employeurs soient régies par le droit suisse ou
+d’emploi ou les employeurs soient régies par le droit suisse; ou
 
 b.
 
@@ -174,7 +175,7 @@ Art. 6
 Activités de placement non soumises à autorisation
 (art. 2, LSE)
 
-Ne sont pas soumises à autorisation les activités de placement:
+N’est pas soumise à autorisation l’activité de placement exercée gratuitement par:5
 a.
 
 des institutions de formation qui se bornent exclusivement à placer leurs élèves après que ceux-ci ont obtenu un diplôme final reconnu par l’Etat ou par
@@ -202,6 +203,9 @@ Conditions auxquelles doit répondre l’entreprise
 1 Une autorisation ne sera pas accordée lorsque l’activité de placement est suscepti-
 
 ble d’être liée à d’autres affaires:
+
+5
+
 a.
 
 qui entravent la liberté de décision des demandeurs d’emploi ou des
@@ -212,7 +216,16 @@ b.
 qui accroissent, en leur imposant des obligations supplémentaires, leur
 dépendance à l’égard du placeur.
 
-2 Ne peuvent obtenir d’autorisation notamment:5
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+3
+
+823.111
+
+Marché du travail et possibilités de travail
+
+2 Ne peuvent obtenir d’autorisation notamment:6
 
 a.
 
@@ -226,23 +239,17 @@ c.
 
 les établissements de crédit;
 
-d.6 les personnes qui dirigent un établissement de ce genre ou y travaillent.
-5
-6
+d.7
 
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
+les personnes qui dirigent un établissement de ce genre ou y travaillent.
 
-3
+3 L’autorisation peut faire l’objet d’un refus, lorsque l’auteur de la demande veut
 
-823.111
-Art. 97
-
-Marché du travail et possibilités de travail
-
+placer des demandeurs d’emploi auprès de personnes dont il n’est pas indépendant.8
 Conditions auxquelles doivent répondre les personnes responsables
+
+Art. 99
+
 (art. 3, al. 2, let. b, LSE)
 
 Les personnes titulaires d’un certificat de fin d’apprentissage ou d’une formation
@@ -273,7 +280,37 @@ b.
 
 la législation en matière de placement en vigueur dans les pays concernés.
 
+Art. 10a10
+
+Examen du modèle du contrat de placement
+
+L’autorité qui délivre l'autorisation examine le modèle du contrat de placement des
+entreprises qui exigent une taxe d'inscription ou une commission de placement de la
+part des demandeurs d’emploi.
+6
+7
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Introduite par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+O sur le service de l’emploi
+
 Art. 11
+
+823.111
 
 Demande d’autorisation
 (art. 3, al. 5, LSE)
@@ -281,12 +318,20 @@ Demande d’autorisation
 1 La demande d’autorisation est présentée par écrit auprès de l’organe désigné par le
 
 canton.
-2 Le Secrétariat d’Etat à l’Economie8 (SECO) met à disposition des cantons des for-
+1bis Il incombe aux entreprises qui exigent une taxe d'inscription ou une commission
+
+de placement de la part des demandeurs d’emploi de joindre à la demande le modèle
+du contrat de placement avec lequel elles veulent travailler.11
+2 Le Secrétariat d’Etat à l’Economie12 (SECO) met à disposition des cantons des for-
 
 mulaires de demande d’autorisation.
 3 L’autorité cantonale compétente transmet au SECO, avec son préavis, les deman-
 
 des d’autorisation d’exercer une activité de placement intéressant l’étranger.
+4 Les autorités qui délivrent les autorisations rendent une décision dans les 40 jours à
+
+compter de la réception des dossiers complets. L’art. 4, al. 1, let. c, de l’ordonnance
+du 25 mai 2011 sur les délais d’ordre13 est réservé pour les demandes complexes.14
 Art. 12
 
 Obligation de déclarer les succursales
@@ -300,23 +345,8 @@ a elle-même son siège.
 le dossier de sa propre demande d’autorisation.
 3 L’art. 11 est applicable par analogie.
 
-7
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
-tout le présent texte.
-
-Service de l’emploi – O
-
 Section 3
 Art. 13
-
-823.111
 
 Octroi, retrait et suppression de l’autorisation
 Autorisation
@@ -325,6 +355,12 @@ Autorisation
 1 L’autorisation est établie au nom de l’entreprise.
 2 Sont consignés dans l’autorisation:
 
+11
+12
+
+13
+14
+
 a.
 
 le nom et l’adresse de l’entreprise;
@@ -332,6 +368,21 @@ le nom et l’adresse de l’entreprise;
 b.
 
 les noms des responsables du placement;
+
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur
+depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le
+texte.
+RS 172.010.14
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+5
+
+823.111
+
+Marché du travail et possibilités de travail
 
 c.
 
@@ -361,12 +412,9 @@ a.
 
 lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
 
-b.
-
-arrêter dans la décision de retrait que l’entreprise n’aura le droit de déposer
-une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
-de deux ans au plus.
-
+b.15 arrêter dans la décision de retrait que l’entreprise, le responsable ou l’ayantdroit économique n’a le droit de déposer une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente de deux ans au plus; jusqu’à
+échéance du délai d’attente prononcé, le responsable et l’ayant-droit économique ne peuvent pas prendre part aux activités des entreprises qui ont
+déposé une demande ou être actifs pour elles.
 2 L’autorité cantonale compétente annonce au SECO toutes les sanctions prises en
 
 application de l’art. 5, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement
@@ -389,11 +437,14 @@ a cessé toute activité de placement.
 
 placements durant toute une année civile.
 
-5
+15
 
-823.111
+6
 
-Marché du travail et possibilités de travail
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+O sur le service de l’emploi
 
 Section 4
 
@@ -402,6 +453,8 @@ Droits et obligations du placeur
 Art. 17
 
 Comptabilité
+
+823.111
 
 Le placeur tient la comptabilité des taxes d’inscription et des commissions de placement encaissées pour chaque demandeur d’emploi.
 Art. 18
@@ -463,13 +516,12 @@ après résiliation du mandat de placement, qu’avec l’assentiment de la pers
 
 tout temps. La personne concernée doit être informée de ce droit.
 
-6
-
-Service de l’emploi – O
-
-Art. 20
+7
 
 823.111
+Art. 20
+
+Marché du travail et possibilités de travail
 
 Commission de placement à charge des demandeurs d’emploi
 (art. 9, al. 1, LSE)
@@ -538,11 +590,11 @@ Commission de placement
 La commission de placement à charge des personnes placées pour des représentations artistiques ou manifestations semblables est calculée en pour-cent du cachet
 brut effectivement dû.
 
-7
+8
+
+O sur le service de l’emploi
 
 823.111
-
-Marché du travail et possibilités de travail
 
 Section 6
 Aides financières accordées à des services de placement privés
@@ -552,7 +604,7 @@ Institutions ayant droit à des aides financières
 (art. 11, LSE)
 
 Les institutions suivantes ont droit à des aides financières:
-a.9 le Service suisse de placement pour les musiciennes et musiciens (SFM);
+a.16 …
 b.
 
 le Cercle commercial suisse de Paris;
@@ -566,9 +618,9 @@ Art. 25
 Frais d’exploitation à prendre en compte
 (art. 11, al. 2, LSE)
 
-1 Les frais de personnel et les frais d’exploitation proprement dits sont pris en
+1 Les frais de personnel et les frais d’exploitation proprement dits sont pris en comp-
 
-compte à titre de frais d’exploitation.
+te à titre de frais d’exploitation.
 2 Lorsque le déficit d’exploitation dépasse 30 % des frais d’exploitation, la Confédé-
 
 ration peut exceptionnellement couvrir la totalité de ce déficit, si aucune autre solution n’est envisageable et que l’existence même de l’institution est de ce fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de
@@ -577,17 +629,64 @@ contributions.
 
 Chapitre 2
 Section 1
+Art. 26
 
 La location de services
 Principes
-
-Art. 26
-
 Activité de location de services
 (art. 12, al. 1, LSE)
 
-Est réputé bailleur de services celui qui loue les services d’un travailleur à une entreprise locataire en abandonnant à celle-ci l’essentiel de ses pouvoirs de direction à
-l’égard du travailleur.
+1 Est réputé bailleur de services celui qui loue les services d’un travailleur à une
+
+entreprise locataire en abandonnant à celle-ci l’essentiel de ses pouvoirs de direction
+à l’égard du travailleur.
+2 On peut également conclure à une activité de location de services, notamment
+
+lorsque:
+
+16
+17
+
+a.
+
+le travailleur est impliqué dans l’organisation de travail de l’entreprise locataire sur le plan personnel, organisationnel, matériel et temporel;
+
+b.
+
+le travailleur réalise les travaux avec les outils, le matériel ou les appareils de
+l’entreprise locataire;
+
+c.
+
+l’entreprise locataire supporte elle-même le risque en cas de mauvaise exécution du contrat.17
+Abrogée par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 5321).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+9
+
+823.111
+
+Marché du travail et possibilités de travail
+
+3 La location de services de travailleurs dont les services ont déjà été loués (sous-
+
+location ou location intermédiaire) n’est pas autorisée. En revanche, la location d’un
+travailleur à une troisième entreprise est autorisée si:
+a.
+
+la première entreprise cède le rapport de travail à la deuxième entreprise
+pour la durée de l’engagement, la deuxième entreprise devient l’employeur,
+dispose d’une autorisation de pratiquer la location de services et met à disposition les services du travailleur à une troisième entreprise; ou si
+
+b.
+
+la première entreprise reste l’employeur, qu’elle conclut un contrat de location de services avec la troisième entreprise et que la deuxième entreprise assume uniquement le rôle d’intermédiaire dans la relation de location.18
+
+4 Si des entreprises associées en communauté de travail mettent leurs travailleurs à la
+
+disposition de cette communauté, il ne s’agit pas de location de services, à moins
+qu’une part essentielle des pouvoirs de direction ne soit cédée.19
 Art. 27
 
 Formes de la location de services
@@ -601,17 +700,6 @@ de travailleurs.
 
 le bailleur de services et le travailleur sont limités à une seule mission dans une
 entreprise locataire.
-9
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-Service de l’emploi – O
-
-823.111
-
 3 Il y a mise à disposition de travailleurs à titre principal (travail en régie):
 
 a.
@@ -626,6 +714,11 @@ la durée du contrat de travail est en principe indépendante des missions
 effectuées dans les entreprises locataires.
 
 4 Il y a mise à disposition occasionnelle de travailleurs:
+
+18
+19
+
+10
 
 a.
 
@@ -642,16 +735,29 @@ c.
 que la durée du contrat de travail est indépendante d’éventuelles missions
 effectuées dans des entreprises locataires.
 
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+O sur le service de l’emploi
+
 Section 2
 Art. 28
+
+823.111
 
 Délimitation des activités soumises à autorisation
 Formes de location de services soumises à autorisation
 (art. 12, al. 1, LSE)
 
-La location de services n’est soumise à autorisation que sous la forme du travail
+1 La location de services n’est soumise à autorisation que sous la forme du travail
+
 temporaire et de la mise à disposition de travailleurs à titre principal (travail en
 régie).
+2 Les entreprises qui louent exclusivement les services du propriétaire ou du copro-
+
+priétaire de l’entreprise ne sont pas soumises à autorisation.20
 Art. 29
 
 Définitions
@@ -661,29 +767,23 @@ Définitions
 
 des entreprises locataires de manière régulière et dans l’intention de réaliser un profit
 ou qui réalise par son activité de location de services un chiffre d’affaires annuel de
-100 000 francs au moins.10
+100 000 francs au moins.21
 2 Exerce régulièrement celui qui conclut avec les entreprises locataires, en l’espace
 de douze mois, plus de dix contrats de locations de services portant sur l’engagement
 ininterrompu d’un travailleur individuel ou d’un groupe de travailleurs.
 
-10
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-9
-
-823.111
-
-Marché du travail et possibilités de travail
-
-Art. 3011
+Art. 3022
 Art. 31
 
 Succursales
 (art. 12, al. 3, LSE)
 
 Une succursale sise dans le même canton que la maison mère est autorisée à pratiquer la location de services dès que:
+
+20
+21
+22
+
 a.
 
 la maison mère a déclaré l’ouverture de la succursale à l’autorité compétente
@@ -692,6 +792,18 @@ et que
 b.
 
 la caution requise pour la succursale a été déposée auprès de l’organe compétent désigné par le canton.
+
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Abrogé par le ch. I de l’O du 16 juin 2006, avec effet au 1er juil. 2006 (RO 2006 2487).
+
+11
+
+823.111
+
+Marché du travail et possibilités de travail
 
 Section 3
 
@@ -702,7 +814,8 @@ Art. 32
 Conditions auxquelles doit répondre l’entreprise
 (art. 13, al. 1, let. c, LSE)
 
-Une autorisation ne sera pas accordée lorsque l’activité de location de services est
+1 Une autorisation ne sera pas accordée lorsque l’activité de location de services est
+
 susceptible d’être liée à d’autres affaires:
 a.
 
@@ -714,7 +827,10 @@ b.
 qui accroissent, en leur imposant des obligations supplémentaires, leur
 dépendance à l’égard du bailleur de services.
 
-Art. 3312
+2 L’autorisation peut faire l’objet d’un refus, lorsque l’auteur de la demande veut
+
+louer les services de travailleurs à des entreprises locataires dont il n’est pas indépendant.23
+Art. 3324
 
 Conditions auxquelles doivent répondre les personnes responsables
 (art. 13, al. 1, let. c, LSE)
@@ -722,12 +838,6 @@ Conditions auxquelles doivent répondre les personnes responsables
 Les personnes titulaires d’un certificat de fin d’apprentissage ou d’une formation
 équivalente et pouvant se prévaloir d’une expérience professionnelle de plusieurs
 années sont considérées comme possédant les compétences professionnelles nécessaires pour diriger une entreprise de location de services si elles possèdent notamment:
-
-11
-12
-
-10
-
 a.
 
 une formation reconnue de placeur ou de bailleur de services; ou
@@ -737,15 +847,7 @@ b.
 une expérience professionnelle de plusieurs années dans les domaines du
 placement, de la location de services, du conseil en personnel, en organisation ou en entreprise ou de la gestion du personnel.
 
-Abrogé par le ch. I de l’O du 16 juin 2006 (RO 2006 2487).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-Service de l’emploi – O
-
 Art. 34
-
-823.111
 
 Conditions pour l’octroi d’une autorisation de pratiquer la location
 de services vers l’étranger
@@ -753,6 +855,12 @@ de services vers l’étranger
 
 Les entreprises qui louent les services de travailleurs vers l’étranger doivent disposer
 de personnel connaissant notamment:
+
+23
+24
+
+12
+
 a.
 
 les dispositions régissant l’immigration et la prise d’emploi dans les pays
@@ -763,6 +871,22 @@ b.
 la législation en matière de location de services en vigueur dans les pays
 concernés.
 
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+
+O sur le service de l’emploi
+
+Art. 34a25
+
+823.111
+
+Examen des modèles du contrat de travail et du contrat de location
+de services
+
+L’autorité qui délivre l’autorisation examine le modèle du contrat de travail et le
+modèle du contrat de location de services.
 Art. 35
 
 Sûretés à fournir
@@ -811,20 +935,34 @@ d.
 
 de dépôt en espèces.
 
-11
-
-823.111
 Art. 38
-
-Marché du travail et possibilités de travail
 
 Libération des sûretés
 (art. 14, al. 2, LSE)
 
-Les sûretés sont libérées au plus tôt un an après le retrait ou la suppression de l’autorisation. Si, à cette échéance, des travailleurs dont les services ont été loués ont
+1 Les sûretés sont libérées au plus tôt un an après le retrait ou la suppression de l’au-
+
+torisation. Si, à cette échéance, des travailleurs dont les services ont été loués ont
 encore des créances de salaire à faire valoir contre le bailleur de services, une part
+
+25
+
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+13
+
+823.111
+
+Marché du travail et possibilités de travail
+
 équivalente des sûretés sera bloquée jusqu’à ce que ces créances aient été honorées
 ou éteintes.
+2 L’al. 1 est également valable si la personne qui fournit les sûretés change, sauf si
+
+cette nouvelle personne couvre, durant une année, les créances antérieures à l’accord
+régissant les nouvelles sûretés et qui ne sont pas encore prescrites, conformément à
+l’art. 128, ch. 3, du code des obligations (CO)26.27
 Art. 39
 
 Emploi des sûretés
@@ -833,16 +971,20 @@ Emploi des sûretés
 1 En cas de faillite du bailleur de services, les sûretés sont réservées au rembourse-
 
 ment des créances de salaire des travailleurs dont les services ont été loués.
+1bis Les sûretés peuvent également être utilisées lorsque l’autorisation de pratiquer la
+
+location de services a été retirée ou supprimée et qu’il existe encore des créances de
+salaire ouvertes de travailleurs dont les services ont été loués.28
 2 L’assurance-chômage ne peut faire valoir ses droits de recours sur les sûretés
 
 qu’une fois remboursées toutes les créances de salaire des travailleurs dont les services ont été loués, non couvertes par l’indemnité en cas d’insolvabilité de l’assurance-chômage.
 3 L’office des faillites est compétent pour l’utilisation des sûretés selon l’art. 37,
 
-let. b à d, fournies par le bailleur de services lui-même.13
+let. b à d, fournies par le bailleur de services lui-même.29
 4 L’office cantonal est compétent pour l’utilisation des sûretés selon l’art. 37, let. a,
 
 de même que pour les sûretés selon l’art. 37, let. b à d, fournies par des tiers pour le
-bailleur de services.14
+bailleur de services.30
 Art. 40
 
 Demande d’autorisation
@@ -851,12 +993,44 @@ Demande d’autorisation
 1 La demande d’autorisation doit être déposée par écrit auprès de l’autorité désignée
 
 par le canton.
+1bis Les bailleurs de services doivent joindre à la demande le modèle du contrat de
+
+travail et le modèle du contrat de location de services avec lesquels ils veulent travailler.31
 2 Le SECO met des formulaires de demandes d’autorisation à la disposition des can-
 
 tons.
+26
+27
+28
+29
+30
+31
+
+14
+
+RS 220
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+O sur le service de l’emploi
+
+823.111
+
 3 L’autorité cantonale compétente transmet au SECO, avec son préavis, les deman-
 
 des d’autorisation d’exercer une activité de location de services vers l’étranger.
+4 Les autorités qui délivrent les autorisations rendent une décision dans les 40 jours à
+
+compter de la réception des dossiers complets. L’art. 4, al. 1, let. c, de l’ordonnance
+du 25 mai 2011 sur les délais d’ordre32 est réservé pour les demandes complexes.33
 Art. 41
 
 Obligation de déclarer les succursales
@@ -869,22 +1043,9 @@ a elle-même son siège.
 
 le dossier de sa propre demande d’autorisation.
 3 L’art. 40 est applicable par analogie.
-13
-14
-
-12
-
-Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-Service de l’emploi – O
 
 Section 4
 Art. 42
-
-823.111
 
 Octroi, retrait et suppression de l’autorisation
 Autorisation
@@ -924,16 +1085,26 @@ Retrait de l’autorisation
 1 Si le bailleur de services se trouve dans l’une des situations d’infraction prévues à
 
 l’art. 16, al. 1, let. a ou b, LSE, l’autorité compétente peut:
+
+32
+33
+
+RS 172.010.14
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+15
+
+823.111
 a.
+
+Marché du travail et possibilités de travail
 
 lui retirer l’autorisation sans lui impartir de délai pour régulariser sa situation;
 
-b.
-
-arrêter, dans la décision de retrait, que l’entreprise n’aura le droit de déposer
-une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
-de deux ans au plus.
-
+b.34 arrêter dans la décision de retrait que l’entreprise, le responsable ou l’ayantdroit économique n’a le droit de déposer une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente de deux ans au plus; jusqu’à
+échéance du délai d’attente prononcé, le responsable et l’ayant-droit économique ne peuvent pas prendre part aux activités des entreprises qui ont
+déposé une demande ou être actifs pour elles.
 2 L’autorité cantonale compétente annonce au SECO toutes les sanctions prises en
 
 application de l’art. 16, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement la
@@ -955,12 +1126,6 @@ a cessé toute activité de placement.
 2 Il y a présomption de cessation d’activité lorsque l’entreprise n’a plus loué les ser-
 
 vices de travailleurs durant toute une année civile.
-
-13
-
-823.111
-
-Marché du travail et possibilités de travail
 
 Section 5
 
@@ -989,7 +1154,19 @@ a loué les services.
 4 Le bailleur de services soumis à autorisation peut être tenu de fournir au SECO,
 
 dans le cadre d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à la personne des travailleurs dont il a loué les services et à leurs caractéristiques intéressant le marché du travail.
+
+34
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+
+O sur le service de l’emploi
+
 Art. 47
+
+823.111
 
 Protection des données
 (art. 18, al. 3, LSE)
@@ -1035,14 +1212,7 @@ les obligations découlant d’autres normes relatives à l’archivage de certa
 4 Les intéressés doivent avoir donné leur assentiment par écrit et peuvent le retirer en
 
 tout temps. La personne concernée doit être informée de ce droit.
-
-14
-
-Service de l’emploi – O
-
 Art. 48
-
-823.111
 
 Forme et contenu du contrat de travail
 (art. 19, al. 1, LSE)
@@ -1054,7 +1224,7 @@ Dans un tel cas, le contrat devra être rédigé par écrit dans les plus brefs 
 2 En cas d’urgence, les parties peuvent renoncer définitivement à conclure un contrat
 
 écrit si la durée de la mission n’excède pas six heures.
-Art. 48a15
+Art. 48a35
 
 Dispositions concernant le salaire et la durée du travail
 (art. 20 LSE)
@@ -1063,10 +1233,21 @@ Dispositions concernant le salaire et la durée du travail
 
 a.
 
+35
+
 le salaire minimum, dans lequel ne doivent pas être incorporés d’éventuels
 frais; en l’absence de salaire minimum imposé, son montant ne peut être
 inférieur au salaire moyen dans l’entreprise;
+Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
 
+17
+
+823.111
+
+Marché du travail et possibilités de travail
+
+abis.36 les frais;
 b.
 
 les suppléments pour heures supplémentaires, travail posté, travail à la tâche,
@@ -1087,7 +1268,7 @@ les jours fériés et les jours de repos payés;
 f.
 
 le salaire en cas d’empêchement du travailleur sans faute de sa part selon
-l’art. 324a du code des obligations16 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile,
+l’art. 324a du code des obligations37 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile,
 mariage, naissance, décès, déménagement, soins à un membre de la famille
 malade;
 
@@ -1097,9 +1278,6 @@ la part des primes à l’assurance-maladie (assurance pour perte de gain) selon
 l’art. 324a, al. 4, CO.
 
 2 Les dispositions concernant la durée du travail sont des dispositions régissant:
-
-15
-16
 
 a.
 
@@ -1129,16 +1307,7 @@ g.
 
 les temps de déplacement et d’attente.
 
-Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-RS 220
-
-15
-
-823.111
-Art. 48b17
-
-Marché du travail et possibilités de travail
+Art. 48b38
 
 Contributions aux frais de formation continue et aux frais
 d’exécution
@@ -1157,20 +1326,34 @@ collective.
 de la branche:
 a.
 
+36
+37
+38
+
+18
+
 à la formation continue financée à l’aide des contributions aux frais de formation continue;
+Introduite par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5321).
+RS 220
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+
+O sur le service de l’emploi
 
 b.
+
+823.111
 
 aux autres prestations financées à l’aide des contributions aux frais
 d’exécution.
 
-Art. 48c18
+Art. 48c39
 
 Retraite anticipée
 (art. 20, al. 3, LSE)
 
 1 Si une convention collective de travail déclarée de force obligatoire prévoit une
-
 obligation de verser une contribution de retraite anticipée, cette obligation naît le
 jour où un travailleur entre dans le champ d’application de cette convention collective.
 2 Sont exemptés de l’obligation de verser la contribution les travailleurs:
@@ -1191,7 +1374,7 @@ dont la mission est limitée à trois mois.
 3 Les contributions sont payées et affectées selon les règles fixées par la convention
 
 collective.
-Art. 48d19
+Art. 48d40
 
 Frais de contrôle et peines conventionnelles; contrôles
 (art. 20, al. 2, LSE)
@@ -1199,24 +1382,6 @@ Frais de contrôle et peines conventionnelles; contrôles
 1 Les peines conventionnelles et les frais de contrôle facturés au bailleur de services
 
 sont payés et affectés selon les règles fixées par la convention collective.
-
-17
-18
-19
-
-16
-
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-
-Service de l’emploi – O
-
-823.111
-
 2 Les organes paritaires traitent le bailleur de services, lors des contrôles, comme les
 
 autres employeurs de la branche. Ils lui annoncent les contrôles dans un délai raisonnable.
@@ -1228,16 +1393,31 @@ En cas d’infraction grave, ils sont tenus d’en informer l’office cantonal 
 de la déclaration d’extension que le contrôle soit effectué par un organe de contrôle
 indépendant des parties contractantes. L’art. 6 de la loi fédérale du 28 septembre
 1956 permettant d’étendre le champ d’application de la convention collective de
-travail20 est applicable par analogie.
+travail41 est applicable par analogie.
 
-Art. 48e21
+39
+40
+41
+
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+RS 221.215.311
+
+19
+
+823.111
+Art. 48e42
+
+Marché du travail et possibilités de travail
 
 Obligation de rendre compte et de présenter un rapport
 (art. 20 LSE)
 
-1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveil-
+1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveillan-
 
-lance, soit le SECO, de la situation en matière de formation continue des travailleurs
+ce, soit le SECO, de la situation en matière de formation continue des travailleurs
 dont les services sont loués, d’application des régimes de retraite anticipée à ces
 travailleurs et des peines conventionnelles et frais de contrôle imposés aux bailleurs
 de services fautifs. Ils établissent chaque année un rapport à l’intention de l’autorité
@@ -1260,19 +1440,6 @@ Contrat de location de services
 Le contrat de location de services doit en principe être conclu avant l’entrée en fonctions, à moins que l’urgence de la situation ne permette plus la conclusion d’un contrat écrit. Dans de tels cas, le contrat devra être rédigé par écrit dans les plus brefs
 délais.
 
-20
-21
-
-RS 221.215.311
-Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 965).
-
-17
-
-823.111
-
-Marché du travail et possibilités de travail
-
 Chapitre 3
 
 Le service public de l’emploi
@@ -1290,12 +1457,24 @@ mes les demandeurs d’emploi qui se présentent et les emplois vacants annoncé
 
 manière à ce que celles-ci s’adressent aux personnes des deux sexes. Des dérogations ne sont possibles que dans les cas où la loi le prévoit ou lorsque l’activité
 concernée ne peut être exercée que par une personne d’un sexe donné.
+
+42
+
+20
+
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+
+O sur le service de l’emploi
+
 Art. 52
+
+823.111
 
 Orientation des demandeurs d’emploi
 (art. 24, LSE)
 
-Les autorités compétentes veillent à ce qu’il soit procédé si nécessaire:22
+Les autorités compétentes veillent à ce qu’il soit procédé si nécessaire:43
 a.
 
 à une clarification des dispositions et des goûts des demandeurs d’emploi;
@@ -1316,17 +1495,10 @@ prises touchant au moins dix travailleurs.
 2 Là où la dimension et les structures du marché du travail local le requièrent, les
 
 cantons peuvent abaisser à six le nombre des travailleurs déterminant l’obligation de
-déclarer les licenciements et les fermetures d’entreprises.23
+déclarer les licenciements et les fermetures d’entreprises.44
 3 L’employeur soumis à cette obligation doit communiquer à l’autorité compétente
 
 les indications suivantes:
-
-22
-23
-24
-
-18
-
 a.
 
 nombre, sexe et nationalité (suisse ou étrangère) des travailleurs touchés;
@@ -1342,20 +1514,9 @@ la branche à laquelle appartient l’entreprise qui licencie des employés;
 d.
 
 le moment à partir duquel le congé prend effet (mois de référence ou date
-ultérieure).24
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-Service de l’emploi – O
+ultérieure).45
 
 Art. 54
-
-823.111
 
 Formation
 (art. 31, al. 4, LSE)
@@ -1368,7 +1529,24 @@ de services.
 2 Le SECO peut financer tout ou partie de ces cours. Les frais de projet y relatifs
 
 sont également imputables comme frais de cours.
-Art. 5525
+
+43
+44
+45
+
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+
+21
+
+823.111
+Art. 5546
+
+Marché du travail et possibilités de travail
 
 Collaboration des autorités dont relève le marché du travail avec
 les placeurs privés et les bailleurs de services
@@ -1384,41 +1562,21 @@ d’autres services publics
 
 1 Tous les services publics actifs dans le domaine coordonnent leurs activités avec
 
-celles des autorités dont relève le marché du travail. Ils s’efforcent notamment d’inscrire auprès de l’autorité compétente comme demandeurs d’emploi tous les chômeurs aptes au placement et désirant être placés.26
+celles des autorités dont relève le marché du travail. Ils s’efforcent notamment d’inscrire auprès de l’autorité compétente comme demandeurs d’emploi tous les chômeurs aptes au placement et désirant être placés.47
 2 L’autorité compétente détermine, en collaboration avec les autres services publics
 
-concernés, si le chômeur est apte au placement. Les conflits portant sur la compétence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.27
+concernés, si le chômeur est apte au placement. Les conflits portant sur la compétence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.48
 3 Les services publics cantonaux s’occupant de placement organisent leur collabora-
 
 tion d’entente avec les offices fédéraux compétents.
-Art. 5728
+Art. 5749
 
 Communication de données
 (art. 34a, LSE)
 
 Les autorités dont relève le marché du travail peuvent communiquer aux demandeurs d’emploi les emplois vacants annoncés par les employeurs, même sans
 l’assentiment exprès de ces derniers.
-
-25
-26
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-
-19
-
-823.111
-Art. 57a29
-
-Marché du travail et possibilités de travail
+Art. 57a50
 
 Frais de communication et de publication de données
 (art. 34a LSE)
@@ -1428,7 +1586,33 @@ Frais de communication et de publication de données
 munication de données nécessite de nombreuses copies ou autres reproductions ou
 des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative30.
+procédure administrative51.
+
+46
+47
+48
+49
+50
+51
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+RS 172.041.0
+
+O sur le service de l’emploi
+
+823.111
+
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -1437,7 +1621,7 @@ l’art. 34a, al. 3, LSE.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
-Art. 5831
+Art. 5852
 
 Droit de la personne concernée à être renseignée
 (art. 34a, 34b et 35 LSE)
@@ -1492,23 +1676,7 @@ art. 18 et 46 et dressent la statistique prescrite à l’art. 53.
 2 Les offices du travail transmettent au SECO les résultats obtenus. Celui-ci veille à
 
 ce que cette opération se fasse selon un mode uniforme et publie les résultats.
-29
-30
-31
-
-20
-
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-RS 172.041.0
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-
-Service de l’emploi – O
-
-Art. 59a32
-
-823.111
+Art. 59a53
 
 Fichier des entreprises de placement et de location
 de services autorisées
@@ -1516,7 +1684,21 @@ de services autorisées
 
 A l’exception des données visées à l’art. 35b, al. 2, LSE, le fichier peut être rendu
 accessible au public sur l’Internet ou sous forme d’imprimé.
+
+52
+53
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
+ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
+
+23
+
+823.111
 Art. 60
+
+Marché du travail et possibilités de travail
 
 Rapports des cantons sur le marché du travail
 (art. 36, al. 2, LSE)
@@ -1533,37 +1715,30 @@ chaque année, sur le placement privé et la location de services.
 
 2 Le SECO édicte des directives concernant la présentation de ces rapports.
 
-Art. 6133
+Art. 6154
 
 Chapitre 4
-Art. 62
 
 Dispositions finales
+
+Art. 62
+
 Organe de contrôle
 (art. 31 et 40, LSE)
 
 Le SECO surveille l’exécution de la présente ordonnance.
-Art. 6334
+Art. 6355
 Art. 64
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1991.
 
-32
-33
-34
+54
+55
 
-Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
-ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
+24
+
 Abrogé par le ch. I de l’O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
 Abrogé par le ch. IV 40 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-21
-
-823.111
-
-22
-
-Marché du travail et possibilités de travail
