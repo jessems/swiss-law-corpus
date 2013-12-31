@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55908/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/55909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 de santé (LS)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -71,7 +72,8 @@ o
 FO 1995 N 14
 1)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
-avec effet au 1er janvier 2013
+er
+avec effet au 1 janvier 2013
 
 1
 
@@ -147,7 +149,8 @@ er
 
 Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 Teneur selon L du 6 septembre 2006 (FO 2006 N° 69), L du 29 janvier 2008 (RSN 802.310;
-FO 2008 N° 11) et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+er
+FO 2008 N° 11) et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 
 800.1
 2
@@ -299,7 +302,8 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 
 er
 52) avec effet au 1 avril 2009
 Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005
+er
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005
 
 800.1
 3
@@ -442,13 +446,12 @@ prescriptions qu'il a acceptées.
 
 En institution, il observe le règlement intérieur.
 
-Droit d'être informé Art. 2313)
+Droit d'être informé Art. 2313) 1Chaque patient
 a) principe
+appropriée sur son état
 
-1
-
-Chaque patient a le droit d'être informé de manière claire et
-appropriée sur son état de santé, sur les mesures prophylactiques
+a le droit d'être informé de manière claire et
+de santé, sur les mesures prophylactiques
 envisageables, sur la nature, les modalités, le but, les risques et l'aspect
 financier et la couverture d'assurance de base des différentes mesures
 diagnostiques et thérapeutiques proposées ou possibles.
@@ -482,7 +485,8 @@ er
 FO 2012 N° 46) avec effet au 1 janvier 2013
 14)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 6 novembre 2012 (RSN 213.32;
-FO 2012 N° 46) avec effet au 1er janvier 2013
+er
+FO 2012 N° 46) avec effet au 1 janvier 2013
 
 6
 
@@ -567,7 +571,8 @@ représentant est en outre requis.
 15)
 
 Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 6 novembre 2012
-(RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013
+er
+(RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
 
 7
 
@@ -655,15 +660,19 @@ danger d'autrui et où la demande n'intervient pas en temps inopportun.
 
 16)
 
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié
+er
+
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+er
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et modifié
 par L du 2 novembre 2010 (FO 2010 N° 45)
 18)
 RS 810.21
 19)
 RS 272
 20)
-Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+er
+Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 21)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 2 novembre 2010 (FO 2010 N° 45)
 er
@@ -918,14 +927,10 @@ l'alcoolisme et
 autres
 toxicomanies
 
-Art. 5028) 1L'Etat organise
+Art. 5028) 1L'Etat
 toxicomanies.
 
-la lutte
-
-contre
-
-l'alcoolisme et
+organise la lutte contre l'alcoolisme et
 
 les autres
 
@@ -1017,7 +1022,8 @@ lorsqu'elles sont commises:
 er
 
 Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+er
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 
 800.1
 a) par les responsables des institutions ou exploitations qui n'appliquent pas
@@ -1085,7 +1091,9 @@ Art. 5534) 1Les ressortissants étrangers qui, en vertu de traités internationa
 ont le droit d'exercer à titre indépendant ou dépendant, sans autorisation, une
 31)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005 et L du
+er
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du
 er
 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 32)
@@ -1099,7 +1107,8 @@ er
 avec effet au 1 juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril
 2009
 34)
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 
 13
 
@@ -1178,7 +1187,8 @@ d'études ou de formation postgrade accréditée.
 14
 
 RS 811.11
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 
 800.1
 5
@@ -1253,7 +1263,9 @@ postgrade et l'exercice des professions médicales universitaires, du 27 juin
 
 37)
 
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
+er
+
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 er
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 39)
@@ -1340,13 +1352,16 @@ Le secret professionnel a pour but de protéger la sphère privée du patient.
 42)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 1er juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril
+er
+er
+avec effet au 1 juin 2005 et L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril
 2009
 43)
 er
 Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 44)
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+er
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 45)
 er
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
@@ -1445,7 +1460,8 @@ er
 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 52)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 4 novembre 2008 (FO 2008
-N°52) avec effet au 1er avril 2009
+er
+N°52) avec effet au 1 avril 2009
 53)
 er
 Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
@@ -1453,7 +1469,8 @@ Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 er
 Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 55)
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 51)
 
 17
@@ -1529,11 +1546,14 @@ l'équipement et l'aménagement des locaux.
 
 56)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005 et L du 4
+er
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du 4
 er
 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 57)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005 et L du 4
+er
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 juin 2005 et L du 4
 er
 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
 58)
@@ -1544,7 +1564,8 @@ N°52) avec effet au 1 avril 2009
 er
 Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 60)
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 
 18
 
@@ -1616,11 +1637,14 @@ institutions publiques ou privées;
 
 61)
 
-Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
+er
+
+Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
 er
 Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
 63)
-Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
+er
+Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
 er
 2011 et A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 janvier 2011
 64)
@@ -1698,7 +1722,8 @@ er
 Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
 er
 2013, L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du 29 mai
-2012 (FO 2012 N° 23) avec effet au 1er janvier 2013
+er
+2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
 
 800.1
 1bis
@@ -1781,7 +1806,8 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012
 er
 avec effet au 1 janvier 2013
 69)
-Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1er avril 2009
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 avril 2009
 70)
 er
 Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
@@ -1791,7 +1817,8 @@ er
 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
 71)
 Introduit par L du 2 février 1998 (FO 1998 N° 12) et modifié par L du 27 septembre 2011 (FO
-2011 N° 41) avec effet au 1er janvier 2012
+er
+2011 N° 41) avec effet au 1 janvier 2012
 
 21
 
@@ -1866,7 +1893,8 @@ reconnu;
 er
 
 Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013
+er
+Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
 74)
 er
 Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
@@ -1904,7 +1932,7 @@ Art. 86 Les institutions reconnues d'utilité publique peuvent bénéficier du
 soutien financier des pouvoirs publics.
 
 Section 2: Services de prévention et de conseil, services d’aide et de
-soins à domicile et autres services extrahospitaliers 76)
+soins à domicile et autres services extrahospitaliers76)
 But
 
 Art. 8777) 1L'Etat privilégie les structures qui permettent aux personnes
@@ -1942,7 +1970,7 @@ Art. 90 Le Conseil d'Etat arrête les principes généraux relatifs à l'organis
 et au fonctionnement de l'ensemble des activités définies dans la présente
 section.
 
-Section 2bis: Maintien à domicile 79)
+Section 2bis: Maintien à domicile79)
 NOMAD
 
 Art. 90a80) Le maintien à domicile est réglé par la loi portant constitution d'un
@@ -2033,21 +2061,25 @@ Art. 93a87) 1Le Conseil d'Etat fixe le nombre d'appartements pour personnes
 82)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 28 septembre 2010 (RSN 832.30;
-FO 2010 N° 41) avec effet au 1er janvier 2013 et L du 29 mai 2012 (FO 2012 N° 23) avec
-effet au 1er janvier 2013
+er
+FO 2010 N° 41) avec effet au 1 janvier 2013 et L du 29 mai 2012 (FO 2012 N° 23) avec
+er
+effet au 1 janvier 2013
 83)
 RS 831.10
 84)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 85)
 Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 29 mai 2012 (FO 2012
-N° 23) avec effet au 1er janvier 2013
+er
+N° 23) avec effet au 1 janvier 2013
 86)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 29 mai 2012 (FO 2012 N° 23)
 er
 avec effet au 1 janvier 2013
 87)
-Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013
+er
+Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
 
 24
 
@@ -2073,9 +2105,11 @@ Ces prestations sont des prestations de maintien à domicile au sens de la loi
 portant constitution d'un établissement de droit public pour le maintien à
 domicile (NOMAD – Neuchâtel organise le maintien à domicile), du 6
 septembre 2006.
-d) établissements Art. 9489) Les EMS sont des institutions qui accueillent des personnes qui
-médico-sociaux sont en principe en âge de bénéficier des prestations selon la loi fédérale sur
+d) établissements
+médico-sociaux
 
+Art. 9489) Les EMS sont des institutions qui accueillent des personnes qui
+sont en principe en âge de bénéficier des prestations selon la loi fédérale sur
 l'assurance-vieillesse et survivants, dont l'état de santé, physique ou
 psychique, exige de l'aide et des soins sous surveillance médicale, sans
 justifier un traitement hospitalier.
@@ -2108,7 +2142,7 @@ Art. 9692) Les établissements spécialisés pour enfants et adolescents ou
 adultes handicapés ou dépendants et les ateliers protégés sont soumis à la
 présente loi pour les prestations qu'ils fournissent dans le domaine de la santé.
 
-Section 4: Hôpitaux et cliniques 93)
+Section 4: Hôpitaux et cliniques93)
 Définition
 
 Art. 9794) 1Les hôpitaux et les cliniques sont des institutions qui accueillent et
@@ -2119,7 +2153,8 @@ er
 
 Introduit par L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 janvier 2013
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
-FO 2010 N° 41) avec effet au 1er janvier 2013
+er
+FO 2010 N° 41) avec effet au 1 janvier 2013
 90)
 er
 Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
@@ -2159,12 +2194,16 @@ b) les hôpitaux psychiatriques;
 c) abrogée.
 
 a) hôpitaux pour
-Art. 9996) 1Les hôpitaux pour soins physiques
-soins physiques l'ensemble de la population du canton.
+Art. 9996)
+soins physiques
+
+1
+
+Les hôpitaux pour soins physiques offrent leurs prestations à
+l'ensemble de la population du canton.
+
 b) hôpitaux
 psychiatriques
-
-offrent leurs prestations à
 
 Art. 10097) Les hôpitaux psychiatriques sont des institutions qui accueillent et
 qui traitent des personnes dont l'état de santé psychique ou mental nécessite
@@ -2204,7 +2243,8 @@ mais, en principe, sans relation thérapeutique individualisée.
 
 Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 29
 janvier 2008 (RSN 802.310; FO 2008 N° 11) et L du 27 septembre 2011 (FO 2011 N° 41)
-avec effet au 1er janvier 2012
+er
+avec effet au 1 janvier 2012
 96)
 Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 97)
@@ -2288,7 +2328,8 @@ administrative (LPJA), du 27 juin 1979.
 103)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 28 septembre 2010 (RSN 832.30;
-FO 2010 N° 41) avec effet au 1er janvier 2013 et L du 27 septembre 2011 (FO 2011 N° 41)
+er
+FO 2010 N° 41) avec effet au 1 janvier 2013 et L du 27 septembre 2011 (FO 2011 N° 41)
 er
 avec effet au 1 janvier 2012
 104)
@@ -2358,7 +2399,9 @@ Art. 107110)
 
 108)
 
-Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
+er
+
+Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005 (FO 2005 N° 10)
 er
 avec effet au 1 juin 2005
@@ -2525,7 +2568,8 @@ L'autorisation est délivrée:
 
 Introduit par L du 4 novembre 2008 (FO 2008 N° 52)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 1er juin 2005 et L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec
+er
+avec effet au 1 juin 2005 et L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec
 er
 effet au 1 janvier 2013
 118)
@@ -2570,7 +2614,25 @@ nécessaire.
 
 CHAPITRE 9
 Mesures sanitaires d'urgence
-Section 1: Transports de patients
+Section 1: Organisation et prise en charge des soins préhospitaliers122)
+Principe
+
+Art. 116a123) Le Conseil d'Etat exerce la haute surveillance sur l'organisation
+et la coordination de la prise en charge des soins préhospitaliers dans le
+canton.
+
+Centrale
+d'alarme et
+d'engagement
+
+Art. 116b124) 1Le Conseil d'Etat organise et assure l'exploitation et le
+financement d'une centrale sanitaire d'alarme et d'engagement.
+2
+
+Il peut déléguer l'exploitation de la centrale à un tiers par un contrat de droit
+public ou privé.
+
+Section 1bis: Transports de patients125)
 Principe
 
 Art. 117 1Les communes assurent le service officiel d'ambulance et les autres
@@ -2583,6 +2645,27 @@ arrête les dispositions d'exécution nécessaires, notamment en ce qui concerne
 les exigences requises en matière de formation du personnel, ainsi que pour
 l'équipement et l'aménagement des véhicules.
 
+120)
+
+Teneur selon L du 24 février 2004 (FO 2004 N° 20)
+Abrogé par L du 24 février 2004 (FO 2004 N° 20)
+122)
+er
+Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
+123)
+er
+Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
+124)
+er
+Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
+125)
+er
+Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
+121)
+
+31
+
+800.1
 Section 2: Service de secours en cas de catastrophe et service sanitaire
 coordonné
 Principe
@@ -2603,15 +2686,6 @@ a) les institutions relevant de la présente loi, avec leur personnel et l'ensem
 de leurs moyens;
 b) les personnes exerçant une profession médicale ou une autre profession de
 la santé;
-120)
-121)
-
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-Abrogé par L du 24 février 2004 (FO 2004 N° 20)
-
-31
-
-800.1
 c) les services et organismes dont la collaboration se révèle nécessaire.
 2
 
@@ -2637,7 +2711,7 @@ CHAPITRE 10
 Dispositions
 pénales,
 mesures
-disciplinaires et voies de droit122)
+disciplinaires et voies de droit126)
 Séquestre et
 confiscation
 
@@ -2645,13 +2719,13 @@ administratives,
 
 mesures
 
-Art. 122123) 1Les infractions à la présente loi et à ses dispositions d'exécution,
+Art. 122127) 1Les infractions à la présente loi et à ses dispositions d'exécution,
 commises intentionnellement ou par négligence, sont punies de l'amende de
 500 francs à 100.000 francs.
 2
 
 Le séquestre et la confiscation sont régis par le code de procédure pénale
-suisse (CPP), du 5 octobre 2007124).
+suisse (CPP), du 5 octobre 2007128).
 3
 
 En cas de vente, le produit des biens confisqués est versé à l'Etat.
@@ -2659,8 +2733,30 @@ En cas de vente, le produit des biens confisqués est versé à l'Etat.
 Mesures
 administratives
 
-Art. 123125) 1Les autorités compétentes prennent toute mesure propre à faire
+Art. 123129) 1Les autorités compétentes prennent toute mesure propre à faire
 cesser un état de fait contraire au droit.
+126)
+
+er
+
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N°
+er
+er
+52) avec effet au 1 avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+janvier 2011
+128)
+RS 312.1
+129)
+er
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+127)
+
+32
+
+800.1
 2
 
 Elles peuvent notamment:
@@ -2682,30 +2778,9 @@ disciplinaires
 a) professionnels
 de la santé
 
-Art. 123a126) 1En cas de violation des dispositions de la LPMéd et de ses
+Art. 123a130) 1En cas de violation des dispositions de la LPMéd et de ses
 dispositions d'exécution, de même que de la présente loi et de ses dispositions
 d'exécution par des professionnels de la santé au sens de l'article 53, l'autorité
-
-122)
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 4 novembre 2008 (FO 2008 N°
-52) avec effet au 1er avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er
-janvier 2011
-124)
-RS 312.1
-125)
-er
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-126)
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
-123)
-
-32
-
-800.1
 de surveillance au sens de l'article 72 peut prononcer les mesures
 disciplinaires suivantes:
 a) un avertissement;
@@ -2748,11 +2823,23 @@ officielle.
 b) responsables
 des institutions
 
-Art. 123b127) 1En cas de violation des dispositions de la présente loi et de ses
+Art. 123b131) 1En cas de violation des dispositions de la présente loi et de ses
 dispositions d'exécution par des institutions au sens des articles 77 et suivants
 ou par des pharmacies ou drogueries au sens des articles 109 et suivants, les
 autorités compétentes pour prononcer des mesures disciplinaires à l'encontre
 de leurs responsables sont les suivantes:
+130)
+131)
+
+er
+
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+er
+Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
+
+33
+
+800.1
 a) le médecin cantonal et le pharmacien cantonal,
 avertissement, blâme et amende jusqu'à 20.000 francs;
 
@@ -2777,30 +2864,23 @@ Les mesures disciplinaires peuvent en particulier être accompagnées de
 l'injonction de suivre une formation complémentaire ou de procéder aux
 aménagements nécessaires pour se mettre en conformité avec les conditions
 liées à l'autorisation.
-127)
-
-Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009
-
-33
-
-800.1
 Prescription
 
-Art. 124128) Les dispositions prévues à l'article 46 de la loi fédérale sur les
+Art. 124132) Les dispositions prévues à l'article 46 de la loi fédérale sur les
 professions médicales universitaires (LPMéd), du 23 juin 2006, en matière de
 prescription sont applicables par analogie à la présente loi et à ses dispositions
 d'exécution.
 
-CHAPITRE 10A129)
+CHAPITRE 10A133)
 Procédure – voies de droit
 Généralités
 
-Art. 124a130) La procédure et les voies de droit sont régies par la loi sur la
+Art. 124a134) La procédure et les voies de droit sont régies par la loi sur la
 procédure et la juridiction administratives (LPJA), du 27 juin 1979.
 
 Recours
 
-Art. 124b131) 1Les décisions du Conseil d'Etat prises en application de l'article
+Art. 124b135) 1Les décisions du Conseil d'Etat prises en application de l'article
 109, alinéa 2, peuvent faire l'objet d'un recours au Tribunal cantonal.
 2
 
@@ -2822,6 +2902,26 @@ Les décisions prises par la commission cantonale de contrôle psychiatrique
 en application de l'article 37a, alinéa 5 peuvent faire l'objet d'un recours au
 département, puis au Tribunal cantonal.
 
+132)
+
+er
+
+Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+134)
+er
+Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009 et modifié par
+er
+L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+135)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+133)
+
+34
+
+800.1
 CHAPITRE 11
 Dispositions transitoires et finales
 Dispositions
@@ -2850,24 +2950,6 @@ Art. 127 1Les personnes qui exercent une profession ou exploitent une
 institution soumise à la présente loi, mais dont l'activité n'était pas réglementée
 jusqu'à présent, doivent, si elles entendent la poursuivre, adresser au
 département, dans les trois mois, une demande d'autorisation.
-128)
-
-er
-
-Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-130)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009 et modifié par
-er
-L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-131)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-129)
-
-34
-
-800.1
 2
 
 Au besoin, elles pourront bénéficier d'un délai pour s'adapter aux nouvelles
@@ -2889,67 +2971,57 @@ Modification de la
 LESPA
 
 Art. 130 1Les articles 5, 6, 13, alinéa 1, et 16 de la loi sur les établissements
-spécialisés pour personnes âgées (LESPA), du 21 mars 1972 132), sont abrogés
+spécialisés pour personnes âgées (LESPA), du 21 mars 1972136), sont abrogés
 et remplacés par les dispositions suivantes:
-Art. 5 133)
-Art. 6 134)
-Art. 13 135)
-Art. 16 136)
+Art. 5 137)
+Art. 6 138)
+Art. 13 139)
+Art. 16 140)
 2
 
 La loi sur les établissements spécialisés pour personnes âgées est complétée
 par les articles 13a et 19a suivants:
-Art. 13a 137)
-Art. 19a 138)
+Art. 13a 141)
+Art. 19a 142)
 3
 
 Les articles 27 et 28 de la loi sur les établissements spécialisés pour
 personnes âgées sont abrogés.
-Abrogation du droit Art. 131139)
-antérieur
 
-Sont abrogés dès l'entrée en vigueur de la présente loi:
-
-a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940 140);
-b) abrogée
-c) la loi sur la police sanitaire, du 17 novembre 1959141);
-d) la loi sur l'exercice des professions médicales, du 21 mai 1952 142);
-e) la loi sur les vaccinations, du 28 février 1961143);
-f) la loi sur la protection et la surveillance des personnes atteintes d'affections
-mentales, du 17 novembre 1936144);
-g) la loi sur le traitement, la surveillance et l'internement des personnes
-atteintes d'alcoolisme, du 21 mai 1952145).
-132)
+136)
 
 RSN 832.30
-Texte inséré dans ladite loi
-134)
-Texte inséré dans ladite loi
-135)
-Texte inséré dans ladite loi
-136)
-Texte inséré dans ladite loi
-137)
 Texte inséré dans ladite loi
 138)
 Texte inséré dans ladite loi
 139)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Texte inséré dans ladite loi
 140)
-RSN 312.0
+Texte inséré dans ladite loi
 141)
-RLN II 812
+Texte inséré dans ladite loi
 142)
-RLN II 379
-143)
-RLN III 24
-144)
-RLN I 663
-133)
+Texte inséré dans ladite loi
+137)
 
 35
 
 800.1
+Abrogation du droit Art. 131143)
+antérieur
+
+Sont abrogés dès l'entrée en vigueur de la présente loi:
+
+a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940144);
+b) abrogée
+c) la loi sur la police sanitaire, du 17 novembre 1959145);
+d) la loi sur l'exercice des professions médicales, du 21 mai 1952146);
+e) la loi sur les vaccinations, du 28 février 1961147);
+f) la loi sur la protection et la surveillance des personnes atteintes d'affections
+mentales, du 17 novembre 1936148);
+g) la loi sur le traitement, la surveillance et l'internement des personnes
+atteintes d'alcoolisme, du 21 mai 1952149).
+
 Référendum
 
 Art. 132 La présente loi est soumise au référendum facultatif.
@@ -2962,22 +3034,51 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-Disposition transitoire à la modification du 29 mai 2012146)
+Disposition transitoire à la modification du 29 mai 2012150)
 Les familles d'accueil qui sont autorisées à accueillir des résidents au moment
 de l'entrée en vigueur de la modification du 29 mai 2012 restent au bénéfice de
 cette autorisation pour une durée maximale de trois ans après l'entrée en
 vigueur.
+Dispositions finales à la modification du 10 avril 2013151)
+1
+
+En cas de délégation de la gestion de la centrale sanitaire d'alarme et
+d'engagement à un tiers en application de l'article 116b, alinéa 2, LS, le
+Conseil d'Etat limitera la durée initiale du contrat conclu à cet effet à 3 ans.
+2
+
+Dans un délai d'un an dès l'entrée en vigueur de la modification de ladite loi
+du 10 avril 2013, le Conseil d'Etat rédigera un rapport rendant compte
+notamment de la faisabilité et de l'opportunité de confier à un organisme du
+canton la gestion d'une centrale sanitaire d'alarme et d'engagement commune
+aux domaines sanitaire et du feu.
 
 Loi promulguée par le Conseil d'Etat le 13 décembre 1995.
-L'entrée en vigueur est fixée avec effet au 1 er janvier 1996.
+L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
+143)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 312.0
 145)
+RLN II 812
 146)
+RLN II 379
+147)
+RLN III 24
+148)
+RLN I 663
+149)
+RLN II 386
+150)
+FO 2012 N° 23
+151)
+FO 2013 N° 18
+144)
 
 36
-
-RLN II 386
-FO 2012 N° 23
 
 800.1
 TABLE DES MATIERES
@@ -3117,7 +3218,7 @@ Hygiène, médecine et sécurité du travail ...................................
 Lutte contre les maladies transmissibles ..........................................
 Lutte contre les maladies socialement coûteuses ............................
 Registre cantonal des tumeurs
-Lutte contre l'alcoolisme et autres toxicomanies ...............................
+Lutte contre l'alcoolisme et autres toxicomanies ..............................
 Protection contre la fumée passive ..................................................
 Surveillance et sanctions .................................................................
 Prévention des accidents .................................................................
@@ -3238,7 +3339,7 @@ Retrait de l'autorisation ......................................................
 Planification
 a) en général ...................................................................................
 b) au sens de la LAMal ....................................................................
-Orientation dans le réseau de santé ..................................................
+Orientation dans le réseau de santé..................................................
 Institutions d'utilité publique .............................................................
 a) reconnaissance ...........................................................................
 b) obligations ...................................................................................
@@ -3277,7 +3378,7 @@ Nomad ..........................................................................
 82
 
 Section 3: Établissements spécialisés
-Établissements pour personnes âgées .............................................
+Établissements pour personnes âgées ............................................
 91
 39
 
@@ -3307,7 +3408,7 @@ Autres établissements spécialisés ...........................................
 Section 4: Hôpitaux et cliniques
 Définition ..........................................................................................
 Hôpitaux répertoriés .........................................................................
-a) hôpitaux pour soins physiques .....................................................
+a) hôpitaux pour soins physiques ....................................................
 b) hôpitaux psychiatriques ...............................................................
 c) Abrogé .........................................................................................
 d) Abrogé .........................................................................................
@@ -3374,20 +3475,25 @@ Abus de médicaments psychotropes et stimulants ...........................
 
 CHAPITRE 9
 Mesures sanitaires d'urgence
-Section 1: Transports de patients
+Section 1: Organisation et prise en charge des soins préhospitaliers
+Principe ............................................................................................
+
+116a
+
+Centrale d'alarme et d'engagement ..................................................
+
+116b
+
+Section 1bis: Transports de patients
 Principe ............................................................................................
 
 117
 
+800.1
 Section 2: Service de secours en cas de catastrophe et service
 sanitaire coordonné
 Principe ............................................................................................
 Institutions et personnes astreintes ..................................................
-
-118
-119
-
-800.1
 Obligations .......................................................................................
 Suspension des droits ......................................................................
 CHAPITRE 10
@@ -3401,6 +3507,8 @@ b) responsables des institutions ...............................................
 Mesures disciplinaires
 Prescription ......................................................................................
 
+118
+119
 120
 121
 
