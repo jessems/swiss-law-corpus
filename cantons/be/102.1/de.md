@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/130046/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/130063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -607,8 +607,8 @@ Anwendungsbereich
 sprachlichen oder der kulturellen Eigenart des Berner Juras stehen muss.
 2 Sofern dieses Gesetz nichts anderes vorsieht, kommen bei den Regionalinitiativen die für die
 
-Volksinitiativen geltenden Bestimmungen der Kantonsverfassung und des Gesetzes vom 5. Mai 1980 über
-die politischen Rechte (GPR [BSG 141.1]) zur Anwendung.
+Volksinitiativen geltenden Bestimmungen der Kantonsverfassung und des Gesetzes vom 5. Juni 2012
+über die politischen Rechte (PRG) [BSG 141.1] zur Anwendung. [Fassung vom 5. 6. 2012]
 Art. 55
 Gegenstand
 Die Regionalinitiative betrifft dieselben Gegenstände, die für die Volksinitiative zugelassen sind (Art. 58
@@ -748,7 +748,7 @@ Rechtspflege
 1 Für das Verfahren und den Rechtsschutz gilt das Gesetz vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege (VRPG [BSG 155.21]).
-2 Abweichende Bestimmungen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG [bsg 641.1] )
+2 Abweichende Bestimmungen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG) [BSG 641.1]
 
 über die Rechtspflege sind nicht anwendbar.
 13. Übergangs- und Schlussbestimmungen
@@ -766,11 +766,12 @@ Hängige Dossiers, Budget
 Art. 71
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR [BSG 141.1]):
+1. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR [Aufgehoben durch G vom 5. 6. 2012
+über die politischen Rechte, BSG 141.1]):
 2. Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz, GRG [BSG 151.21]):
 3. Gesetz vom 9. April 2003 über das Interregionale Fortbildungszentrum (IFZG [BSG 435.311]):
-4. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]:
 
+4. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]:
 Art. 72
 Aufhebung eines Erlasses
 Das Gesetz vom 19. Januar 1994 über die Verstärkung der politischen Mitwirkung des Berner Juras und
@@ -796,4 +797,6 @@ Kantonales Kulturförderungsgesetz, BAG 12–91 (Art. 43), in Kraft am 1. 1. 201
 23.9.2012 G
 Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
 28.1.2013 G
-BAG 12–46, in Kraft am 1. 8. 2013
+BAG 13–46, in Kraft am 1. 8. 2013
+5.6.2012 G
+über die politischen Rechte, BAG 13–68 (Art. 170), in Kraft am 1. 1. 2014
