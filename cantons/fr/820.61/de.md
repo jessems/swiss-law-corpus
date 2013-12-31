@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31263/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 25. Januar 2011
 
 über die Neuordnung der Pflegefinanzierung
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 9. Dezember 2010 zum
 Bundesgesetz über die Neuordnung der Pflegefinanzierung (das Gesetz);
@@ -22,8 +21,10 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
+
 Berechnung der Pflegekosten
-1 Die Kosten für Pflegeleistungen, die in einem Pflegeheim erbracht
+
+Die Kosten für Pflegeleistungen, die in einem Pflegeheim erbracht
 werden, das zur Tätigkeit zu Lasten der obligatorischen
 Krankenpflegeversicherung
 zugelassen
@@ -32,11 +33,42 @@ werden
 durch
 die
 Spezialgesetzgebung festgelegt.
-2 Für die Organisationen der Krankenpflege und Hilfe zu Hause sowie für
-die Pflegefachpersonen entsprechen die Pflegekosten den Beträgen nach
-Artikel 7a Abs. 1 der Verordnung des Eidgenössischen Departements des
-Innern vom 29. September 1995 über Leistungen in der obligatorischen
-Krankenpflegeversicherung.
+2 Für die Organisationen für Pflege und Hilfe zu Hause entsprechen die
+Pflegekosten den Beträgen nach Artikel 7a Abs. 1 der Verordnung des
+Eidgenössischen Departements des Innern vom 29. September 1995 über
+Leistungen in der obligatorischen Krankenpflegeversicherung.
+3 Die von Pflegefachpersonen erbrachten Leistungen werden wie folgt
+verrechnet:
+1
+
+Fr./Std.
+
+–
+
+Abklärung, Beratung und Koordination
+
+89.15
+
+–
+
+Untersuchungen und Behandlungen
+
+73.10
+
+–
+
+Grundpflege
+61.00
+Die Direktion für Gesundheit und Soziales bestimmt für
+Pflegefachpersonen die Bedingungen und Fakturierungsmodalitäten von
+Pflegekosten, die von der obligatorischen Krankenversicherung nicht
+übernommen werden.
+
+4
+
+1
+
+820.61
 Art. 2
 
 Finanzierung der Pflegekosten für Personen, die nicht
@@ -54,10 +86,6 @@ Für die Kosten für Pflegeleistungen, die in einem Pflegeheim einer nicht im
 Kanton wohnhaften Person erteilt werden, muss das Pflegeheim bei der
 zuständigen Behörde des betroffenen Kantons ein Gesuch um eine
 Kostenübernahmegarantie einreichen.
-
-1
-
-820.61
 Art. 4
 
 Änderung bisherigen Rechts
