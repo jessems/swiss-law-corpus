@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.111"
 title: "Gebührenordnung für die Schifffahrt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81592/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16553"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 2 Abs. 2 Buchstabe f der kantonalen Vollzugsverordnung vom 25. Oktober 1979 zum Bundesgesetz über die Binnenschifffahrt,[^2]
+gestützt auf § 2 Abs. 2 Bst. f des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 25. Oktober 1979,[^2]
 
 beschliesst:
 
@@ -43,15 +43,16 @@ Für die Tätigkeiten des Verkehrsamts werden folgende Gebühren erhoben:
 
 Güterschiffe ohne Maschinenantrieb 80.-
 
-Güterschiffe mit Maschinenantrieb 200 Tonnen bis 170.- 500 Tonnen bis 220.- 500 Tonnen über 260.-
-
-| Schiffe zum Schleppdienst für Spezialzwecke | 120.- |
+| Güterschiffe mit Maschinenantrieb bis 200 Tonnen | 170.- |
 |---|---|
+| bis 500 Tonnen | 220.- |
+| über 500 Tonnen | 260.- |
+| Schiffe zum Schleppdienst für Spezialzwecke | 120.- |
 | schwimmende Geräte | 80.- |
 | Nachkontrolle beanstandeter Schiffe | 60.- |
 | Abnahme zusätzlicher Motoren | 20.- |
 | Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe ohne oder mit Maschinenantrieb | 50.- |
-| Zuschlag für die Durchführung einer Geräuschmessung | 100.-- |
+| Zuschlag für die Durchführung einer Geräuschmessung | 100.- |
 | b) Gebühren für Schiffsführerprüfungen | Fr. |
 | Theorieprüfung | 40.- |
 | praktische Prüfung Kategorie A, D | 120.- |
@@ -70,17 +71,17 @@ Für Begutachtungen, Teilprüfungen und spezielle Prüfungen, die in § 1 nicht 
 
 ###### § 3[^5] Gebühren für weitere Verrichtungen
 
-Für weitere Verrichtungen des Verkehrsamts gemäss § 4 der kantonalen Vollzugsverordnung zum Bundesgesetz über die Binnenschifffahrt können Gebühren bis zu Fr. 2 000.- erhoben werden.
+Für weitere Verrichtungen des Verkehrsamts gemäss § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^6] können Gebühren bis zu Fr. 2 000.- erhoben werden.
 
 ###### § 4 Ermässigung
 
 Führt ein Halter bei der periodischen Prüfung gleichzeitig mindestens fünf Schiffe vor, so wird die Gebühr vom zweiten Schiff an um einen Viertel ermässigt.
 
-###### § 5[^6] Verspätung oder Nichterscheinen zur Prüfung
+###### § 5[^7] Verspätung oder Nichterscheinen zur Prüfung
 
 Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht Folge leisten können, haben sich 48 Stunden vor der angesetzten Prüfung beim Verkehrsamt abzumelden. Bei unentschuldigtem Fernbleiben ist die volle Gebühr zu entrichten.
 
-###### § 6[^7] Gebührenbezug
+###### § 6[^8] Gebührenbezug
 
 <sup>1</sup> Die Gebühren werden durch das Verkehrsamt eingezogen.
 
@@ -90,16 +91,17 @@ Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht 
 
 ###### § 7 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^8] Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom 28. April 1980.[^9]
+<sup>1</sup> Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^9] Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom 28. April 1980.[^10]
 
 <sup>2</sup> Die Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20-192), vom 16. Dezember 2003 (GS 20-474) und vom 19. Dezember 2006 (GS 21-110).
+[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20-192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 784.210.
-[^3]: Fassung vom 19. Dezember 2006.
+[^3]: Fassung vom 17. Dezember 2013.
 [^4]: Fassung vom 19. Dezember 2006.
-[^5]: Fassung vom 19. Dezember 2006.
-[^6]: Fassung vom 19. Dezember 2006.
-[^7]: Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 neu eingefügt am 11. Dezember 2001.
-[^8]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 sind am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember 2003 am 1. Januar 2004 und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301) in Kraft getreten.
-[^9]: GS 17-219.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: SRSZ 784.210.
+[^7]: Fassung vom 19. Dezember 2006.
+[^8]: Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 neu eingefügt am 11. Dezember 2001.
+[^9]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember 2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^10]: GS 17-219.
