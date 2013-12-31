@@ -1,25 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "322.110"
-title: "Kantonsratsbeschluss über den Bürgschaftsfonds des Kantons Schwyz"
+title: "Gesetz über den Bürgschaftsfonds des Kantons Schwyz"
 lang: "de"
-version: "1997-05-01"
-source: "https://www.lexfind.ch/tolv/84445/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17095"
 format: "pdf"
 ---
 
 322.110
-Kantonsratsbeschluss über den Bürgschaftsfonds des Kantons Schwyz
+Gesetz über den Bürgschaftsfonds des Kantons Schwyz
 
 1
 
 (Vom 18. Mai 1972)
-
 Der Kantonsrat des Kantons Schwyz,
-nach Einsicht einer Vorlage des Bankrates der Kantonalbank Schwyz und
-auf Antrag des Regierungsrates,
-
+auf Antrag des Bankrates der Schwyzer Kantonalbank und nach Einsicht in
+Bericht und Vorlage des Regierungsrates,
 beschliesst:
 §1
 
@@ -28,18 +26,14 @@ Name, Anstalt, Sitz und Gerichtsstand
 Unter dem Namen ”Bürgschafts-Fonds des Kantons Schwyz” (nachstehend
 ”Fonds”, genannt) besteht eine mit juristischer Persönlichkeit ausgestattete
 kantonale Anstalt mit Sitz und Gerichtsstand in Schwyz.
-§2
-
-2
+§22
 
 Zweck
 
-Der Fonds bezweckt, in der Regel für natürliche und juristische Personen mit
-Wohnsitz oder Sitz im Kanton Schwyz, insbesondere des Gewerbe-, Handwerkerund Bauernstandes sowie der Arbeitnehmerschaft, die sich als kredit- und vertrauenswürdig erweisen, Bürgschaften für Darlehen, Kredite und Garantien zu
-übernehmen.
-§3
-
-3
+Der Fonds bezweckt, für natürliche und juristische Personen mit Wohnsitz oder
+Sitz im Kanton Schwyz, die sich als kredit- und vertrauenswürdig erweisen,
+Bürgschaften für Darlehen, Kredite und Garantien zu übernehmen.
+§33
 
 Verwendung der verbürgten Kredite
 
@@ -49,11 +43,8 @@ die benötigt werden:
 a) für den Erwerb, die Erstellung, den Unterhalt und die Verbesserung von
 Wohnhäusern, Eigentumswohnungen, gewerblichen und landwirtschaftlichen
 Liegenschaften (Liegenschaftskredite);
-b) für die Errichtung, Erhaltung, Verbesserung und Erweiterung von Betrieben
-des Gewerbes, des Handwerkes und der Landwirtschaft (Betriebskredite);
-c) für die Deckung persönlicher Ausgaben von selbständig und unselbständig
-Erwerbenden, insbesondere für Gründung, Ausbau oder Festigung einer Existenz sowie zur Familiengründung (persönliche Kredite);
-d) für Start- und Risikofinanzierungen von Unternehmungen.
+b) für die Errichtung, Erhaltung, Verbesserung und Erweiterung von Dienstleistungsunternehmen, gewerblich-industriellen und landwirtschaftlichen Betrieben (Betriebskredite);
+c) für Start- und Risikofinanzierungen von Unternehmungen.
 §4
 
 Bürgschaftsarten
@@ -67,14 +58,7 @@ b) als reine Bürgschaft ohne weitere Deckung.
 2
 Der Fonds kann für einzugehende Risiken Neben- oder Rückbürgschaften
 verlangen.
-SRSZ 31.1.2000
-
-1
-
-322.110
-§5
-
-4
+§54
 
 Bürgschaftslimiten
 
@@ -82,23 +66,32 @@ Bürgschaftslimiten
 
 Um das Risiko des Fonds angemessen zu verteilen und die Bürgschaftsnehmer
 vor einer übermässigen Verschuldung zu schützen, dürfen auf einen Gesuchsteller nicht übersteigen:
-Fr. 100 000.- die ergänzende Bürgschaft;
-Fr. 50 000.- die reine Bürgschaft;
-Fr. 300 000.- die Start- und Risikofinanzierung.
-2
-Der Verwaltungsrat des Fonds ist ermächtigt, die vorstehenden Bürgschaftslimiten entsprechend der wirtschaftlichen Entwicklung bis maximal zum doppelten Betrag zu erhöhen.
-§6
-
-5
-
-Bürgschaftsgläubiger
+a) Fr. 500 000.-- die ergänzende Bürgschaft;
+b) Fr. 2 000 000.-- die ergänzende Bürgschaft für Wohnbaugenossenschaften
+und -stiftungen;
+SRSZ 1.1.2015
 
 1
 
-Der Fonds kann sich durch Bürgschaften nur gegenüber der Schwyzer Kantonalbank verpflichten.
-Geldanlage, Wertschriftendepot
+322.110
+c) Fr. 200 000.-- die reine Bürgschaft;
+d) Fr. 1 000 000.-- die Start- und Risikofinanzierung.
 2
+Der Verwaltungsrat des Fonds ist ermächtigt, die vorstehenden Bürgschaftslimiten entsprechend der wirtschaftlichen Entwicklung bis maximal zum doppelten Betrag zu erhöhen.
+§65
 
+Bürgschaftsgläubiger
+
+Der Fonds kann sich durch Bürgschaften nur gegenüber der Schwyzer Kantonalbank verpflichten.
+§ 6a 6
+
+Stammkapital, Geldanlage und Wertschriftendepot
+
+1
+
+Das Stammkapital besteht aus den nach Bedarf des Fonds freiwillig geleisteten
+Stammeinlagen der Schwyzer Kantonalbank und aus allfällig weiteren Zuwendungen.
+2
 Die verfügbaren Gelder des Fonds sind vorab bei der Schwyzer Kantonalbank
 anzulegen; daselbst sind auch die Wertschriften aufzubewahren.
 §7
@@ -124,26 +117,14 @@ Rückversicherung, Beteiligung
 
 Der Fonds kann seine Bürgschaftsrisiken rückversichern.
 Der Fonds ist befugt, sich bei andern Bürgschaftsinstituten mit schwyzerischem Arbeitsgebiet zu beteiligen.
+
 2
 
-§9
-
-6
+§97
 
 Haftung
 
-1
-
 Für die Verbindlichkeiten des Fonds haften das Stammkapital und die Reserven.
-Stammkapital
-2
-
-Das Stammkapital besteht aus den nach Bedarf des Fonds freiwillig geleisteten
-Stammeinlagen der Schwyzer Kantonalbank und aus allfällig weiteren Zuwendungen.
-
-2
-
-322.110
 § 10
 
 Mittelverwendung
@@ -151,38 +132,57 @@ Mittelverwendung
 Der Fonds hat die ihm zufliessenden Mittel ausschliesslich zur Deckung der
 Betriebsauslagen einschliesslich allfälliger Betriebsverluste sowie zur Äufnung
 des Reservefonds zu verwenden.
-§ 11
 
-7
+2
+
+322.110
+§ 11 8
 
 Organisation
 
 1
 
 Die Organe des Fonds sind identisch mit denjenigen der Schwyzer Kantonalbank.
-2
 Es werden demnach ausgeübt die Funktionen:
 a) des Verwaltungsrates vom Bankrat;
-b) des Verwaltungsausschusses von der Bankenkommission;
-c) der Geschäftsleitung von der Direktion;
-d) der Revisionsstelle vom Inspektorat.
+b) der Geschäftsführung von der Geschäftsleitung;
+c) der Revisionsstelle vom Inspektorat.
+
+2
+
 § 12
 
 Verwaltungsrat
 
 1
-
 Der Verwaltungsrat ist, vorbehältlich des Oberaufsichtsrechtes des Kantonsrates, die oberste Verwaltungs- und Kontrollbehörde des Fonds.
 2
 Er erlässt ein Geschäftsreglement für die Geschäftstätigkeit sowie für die Organisation des Fonds und erstattet alljährlich Bericht und Antrag an den Kantonsrat über die Jahresrechnung des Fonds.
+
+§ 12a 9
+
+Kantonsrat
+
+Der Kantonsrat übt die Oberaufsicht über den Fonds aus. Er genehmigt insbesondere den Jahresbericht und die Jahresrechnung des Fonds.
+§ 12b 10
+
+Kantonsrätliche Aufsichtskommission
+
+1
+
+Die kantonsrätliche Aufsichtskommission behandelt den Jahresbericht und die
+Jahresrechnung sowie den Bericht der Revisionsstelle an den Kantonsrat. Sie
+kann dazu von der Geschäftsführung die erforderlichen Auskünfte verlangen und
+der Revisionsstelle besondere Prüfungsaufträge erteilen.
+2
+Die Kommission erstattet dem Kantonsrat Bericht und unterbreitet ihm alle
+Anträge, die zur Wahrnehmung seiner Oberaufsicht erforderlich sind.
 § 13
 
 Steuerfreiheit
 
 Der Fonds ist steuerfrei.
-§ 14
-
-8
+§ 14 11
 
 Auflösung
 
@@ -192,46 +192,57 @@ Wird der Fonds aufgelöst oder seine Tätigkeit eingestellt, so fällt das Liqui
 Aufhebung geltenden Rechts
 
 Der Kantonsratsbeschluss zur Schaffung eines Bürgschaftsfonds des Kantons
-Schwyz vom 16. September 1943 sowie sämtliche Abänderungen sind aufgeho9
-ben.
-§ 16
+Schwyz vom 16. September 1943 sowie sämtliche Abänderungen sind aufgehoben. 12
+§ 16 13
 
-Referendum, Inkraftsetzung
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Dieser Kantonsratsbeschluss wird dem fakultativen Referendum unterstellt.
-Nach unbenütztem Ablauf der Referendumsfrist tritt er sofort in Kraft.
-3
-Der Regierungsrat wird mit der Veröffentlichung im Amtsblatt und in der Gesetzsammlung beauftragt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-
-SRSZ 31.1.2000
+Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+SRSZ 1.1.2015
 
 3
 
 322.110
+3
+
 1
 
-GS 16-135 mit Änderungen vom 19. September 1985 (GS 17-560) und vom 12. Dezember
-1996 (Abl 1996 1736).
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 14
+
+GS 16-135 mit Änderungen vom 19. September 1985 (GS 17-560), vom 12. Dezember 1996
+(Abl 1996 1736), vom 23. Oktober 2013 (GS 23-82) und vom 17. Dezember 2013 (GS 23-97).
 2
-In der Fassung vom 19. September 1985; in Kraft getreten am 1. November 1985 (GS 17561).
+Fassung vom 23. Oktober 2013.
 3
-Buchstabe d am 19. September 1985 neu eingefügt.
+Bst. b und c in der Fassung vom, Bst. d aufgehoben am 23. Oktober 2013.
 4
-Abs. 1 in der Fassung vom 19. September 1985.
+Abs. 1 Einleitungssatz in der Fassung vom 19. September 1985; Abs. 1 Bst. a bis d in der
+Fassung vom 23. Oktober 2013.
 5
-Abs. 1 und 2 in der Fassung vom 12. Dezember 1996; in Kraft getreten am 1. Mai 1997 (Abl
-1997 724).
+Fassung vom 23. Oktober 2013.
 6
-Abs. 2 in der Fassung vom 12. Dezember 1996.
+Neu eingefügt am 23. Oktober 2013.
 7
-Abs. 1 und 2 in der Fassung vom 12. Dezember 1996; in Kraft getreten am 1. Mai 1997 (AbI
-1997 724).
+Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 23. Oktober 2013.
 8
-In der Fassung vom 12. Dezember 1996.
+Abs. 1 und 2 Einleitungssatz und Bst. a in der Fassung vom 12. Dezember 1996; Abs. 2 Bst. b
+und c in der Fassung vom und Bst. d aufgehoben am 23. Oktober 2013.
 9
+Neu eingefügt am 23. Oktober 2013.
+10
+Neu eingefügt am 23. Oktober 2013.
+11
+In der Fassung vom 12. Dezember 1996.
+12
 GS 12-342, 14-590, 15-644.
+13
+Abs. 1 bis 3 in der Fassung vom 23. Oktober 2013; Überschrift in der Fassung vom 17.
+Dezember 2013.
+14
+Änderungen vom 23. Oktober 2013 am 1. Januar 2014 (Abl 2014 130) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 4
