@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.100"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83623/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16931"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Enteignungsgesetz (EntG)
 (Vom 22. April 2009) 2
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 13 und § 40 Bst. h der Kantonsverfassung,3 nach Einsicht in
-Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -26,7 +25,6 @@ I. Allgemeine Bestimmungen
 
 1. Geltungsbereich
 
-1
 Das Gesetz findet auf alle Enteignungen Anwendung, die auf dem Gebiet des
 Kantons Schwyz vorgenommen werden.
 2
@@ -34,6 +32,7 @@ Das Gesetz ist ebenfalls anwendbar auf die Feststellung und Entschädigung
 von Eigentumsbeschränkungen, die in ihrer Wirkung einer Enteignung gleichkommen (materielle Enteignung).
 3
 Vorbehalten bleibt die Bundesgesetzgebung.
+1
 
 §2
 
@@ -58,7 +57,8 @@ a) Bau, Betrieb und Unterhalt sowie künftige Erweiterung von Werken, die im
 b) Bezug, Transport und Lagerung von Bau- und Aushubmaterial, das für Werke, welche im öffentlichen Interesse liegen, erforderlich ist;
 c) Ausführung von Schutzbauwerken und Renaturierungsmassnahmen an öffentlichen und privaten Gewässern sowie von Schutzbauten für die Abwehr
 von Naturgefahren;
-SRSZ 1.2.2011
+
+SRSZ 1.1.2015
 
 1
 
@@ -93,7 +93,6 @@ betrifft.
 
 4. Gegenstand
 
-1
 Enteignet werden können:
 a) Grundeigentum und andere dingliche Rechte an Grundstücken;
 b) Nachbarrechte;
@@ -105,19 +104,20 @@ Grundstücken, die einem öffentlichen Zweck dienen, enteignet werden.
 3
 Diese Rechte können dauernd oder vorübergehend entzogen oder beschränkt
 werden.
+1
 
 §8
 
 5. Beschränkungen
 a) Zeitliche
 
-1
 Eine vorübergehende Enteignung ist auf fünf Jahre ab der Besitzeseinweisung
 beschränkt.
 2
 Sie endigt drei Monate nach Vollendung des Werkes, ausser wenn sie im Hinblick auf eine künftige Erweiterung desselben ausgesprochen wurde.
 3
 Anderslautende gesetzliche und vertragliche Bestimmungen bleiben vorbehalten.
+1
 
 2
 
@@ -126,13 +126,13 @@ Anderslautende gesetzliche und vertragliche Bestimmungen bleiben vorbehalten.
 
 b) Öffentlich-rechtliche und nachbarrechtliche
 
-1
 Werden bestehende öffentliche Einrichtungen und Anlagen durch die Ausführung oder den Betrieb des Unternehmens des Enteigners in Mitleidenschaft gezogen, so hat er alle Vorkehren zu treffen, um deren Fortbenützung
 sicherzustellen, soweit dies durch das öffentliche Interesse gefordert wird.
 2
 Ebenso ist der Enteigner verpflichtet, die geeigneten Vorrichtungen zu erstellen, um die Öffentlichkeit und die benachbarten Grundstücke gegen Gefahren und Nachteile zu schützen, die mit der Erstellung und dem Betrieb seines
 Unternehmens notwendig verbunden und nicht nach Nachbarrecht zu dulden
 sind.
+1
 
 § 10
 
@@ -170,7 +170,7 @@ Das Verfahren zur Geltendmachung der Ausdehnung der Enteignung wird
 durch den Regierungsrat bestimmt.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -187,16 +187,15 @@ allein nicht mehr genutzt werden kann.
 7. Materielle Enteignung
 a) Feststellung
 
-1
 Bei Eigentumsbeschränkungen, die in ihrer Wirkung einer Enteignung gleichkommen, ist volle Entschädigung zu leisten.
 2
 Die Schätzungskommission stellt fest, ob eine materielle Enteignung vorliegt.
+1
 
 § 15
 
 b) Rückerstattung
 
-1
 Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich gemildert, so hat der Enteignete die Entschädigung zurückzuerstatten. Die Zeit der
 effektiven Eigentumsbeschränkung ist anzurechnen. Der Rückerstattungsbetrag
 ist nicht zu verzinsen.
@@ -206,6 +205,7 @@ der Aufhebung oder Milderung des Eingriffs geltend zu machen.
 3
 Sofern zwischen der Eigentumsbeschränkung und deren Aufhebung 15 Jahre
 vergangen sind, fällt die Rückerstattungspflicht dahin.
+1
 
 § 16
 
@@ -242,6 +242,7 @@ Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt u
 nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem
 Fall werden die Pfandrechte gemäss Art. 802 ZGB verlegt. Vorbehalten bleiben
 die Vorschriften über Güterzusammenlegung und Bodenverbesserung.
+
 3
 
 § 19
@@ -292,7 +293,7 @@ bis zur Schätzungsverhandlung verlangen, dass jene Rechte bei der Ermittlung
 des Verkehrswertes nicht berücksichtigt werden.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -301,24 +302,24 @@ SRSZ 1.2.2011
 
 c) Teilenteignung
 
+1
 Bei einer Teilenteignung ist für den Minderwert des verbleibenden Teils insoweit kein Ersatz zu leisten, als er durch besondere Vorteile, die dem Enteigneten
 aus dem Unternehmen des Enteigners entstehen, aufgewogen wird.
 2
 Dagegen ist auch derjenige Schaden zu berücksichtigen, der aus dem Entzug
 oder der Beeinträchtigung solcher den Verkehrswert beeinflussender Eigenschaften entsteht, die ohne die Enteignung aller Voraussicht nach dem verbleibenden
 Teile erhalten geblieben wären.
-1
 
 § 23
 
 d) Zeitpunkt
 
-1
 Massgebend sind in der Regel die Verhältnisse im Zeitpunkt der Rechtskraft
 der Enteignung.
 2
 Bei der materiellen Enteignung ist auf den Zeitpunkt des Inkrafttretens der
 Eigentumsbeschränkung abzustellen.
+1
 
 § 24
 
@@ -326,6 +327,7 @@ Eigentumsbeschränkung abzustellen.
 Rechte
 a) Entschädigung für Dienstbarkeiten und persönliche Rechte
 
+1
 Für enteignete Dienstbarkeiten mit Ausnahme der Nutzniessungen und für die
 im Grundbuch vorgemerkten persönlichen Rechte ist den Berechtigten der ganze
 aus ihrer Beschränkung oder ihrem Erlöschen entstehende Schaden zu vergüten,
@@ -335,7 +337,6 @@ Personen mit Miet- und Pachtrechten können, auch wenn ihre Rechte im
 Grundbuch nicht vorgemerkt sind, Ersatz allen Schadens verlangen, der ihnen
 aus der vorzeitigen Aufhebung ihrer vor Einleitung des Enteignungsverfahrens
 abgeschlossenen Miet- und Pachtverträge entsteht.
-1
 
 § 25
 
@@ -398,7 +399,6 @@ IV. Enteignungsverfahren
 
 1. Entscheid über die Zulässigkeit
 
-1
 Über die Zulässigkeit der Enteignung entscheiden:
 a) für die Gemeinde und im Falle von § 6 Abs. 2 Bst. a der Gemeinderat;
 b) für den Bezirk der Bezirksrat;
@@ -407,9 +407,10 @@ d) für eine nach der Spezialgesetzgebung enteignungsberechtigte Körperschaft
 ihr geschäftsführendes Organ.
 2
 Gegen die Enteignung steht den Betroffenen die Beschwerdemöglichkeit nach
-der Verordnung über die Verwaltungsrechtspflege4 zur Verfügung.
+dem Verwaltungsrechtspflegegesetz 3 zur Verfügung.
 3
 Dem Verwaltungsgericht steht volle Kognition zu.
+1
 
 § 31
 
@@ -433,10 +434,9 @@ die Pläne betreffen, bereits im Bau- und Projektbewilligungsverfahren anzubring
 4. Zusammenlegung mit dem Enteignungsverfahren
 
 Sofern aus verfahrensökonomischen Gründen angezeigt, kann die Baubewilligungsbehörde auf Antrag der Enteignungsbehörde das Bau- oder Projektbewilligungsverfahren mit dem Enteignungsverfahren zusammenlegen.
-
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
 
@@ -503,6 +503,7 @@ VI. Enteignungsbann
 
 Inhalt
 
+1
 Vom Zeitpunkt der Mitteilung der Einleitung des Enteignungsverfahrens dürfen
 ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen mehr getroffen werden.
 2
@@ -511,7 +512,6 @@ Der Enteigner kann von diesem Zeitpunkt an den Enteignungsbann im Grundbuch anme
 Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
 4
 Der Regierungsrat erlässt hierzu die Verfahrensbestimmungen.
-1
 
 VII. Vorzeitige Besitzeseinweisung
 § 40
@@ -548,10 +548,9 @@ Enteigner die Frist erstrecken;
 b) wenn bei Enteignung für die künftige Erweiterung eines bestehenden Werkes
 das enteignete Recht innert 25 Jahren nicht zu diesem Zwecke verwendet
 wurde;
-
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 9
 
@@ -574,13 +573,13 @@ Grunddienstbarkeit enteignet, so sind der Enteignete und seine Erben zur Rückfo
 
 3. Anzeige
 
+1
 Der Enteigner muss es den Rückforderungsberechtigten anzeigen, wenn er das
 enteignete Recht veräussern oder zu einem Zwecke verwenden will, für den das
 Enteignungsrecht nicht bewilligt ist.
 2
 Kann infolge schuldhafter Unterlassung der Anzeige das Rückforderungsrecht
 nicht mehr ausgeübt werden, so wird der Enteigner den Berechtigten schadenersatzpflichtig.
-1
 
 § 44
 
@@ -640,21 +639,20 @@ trägt im erstinstanzlichen Verfahren der Enteigner.
 2
 Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen können die Kosten ganz oder teilweise dem Enteigneten auferlegt werden.
 3
-Im Rechtsmittelverfahren richtet sich die Kostenfolge nach der Verordnung
-über die Verwaltungsrechtspflege.
+Im Rechtsmittelverfahren richtet sich die Kostenfolge nach dem Verwaltungsrechtspflegegesetz.
 1
 
 § 49
 
 2. Parteientschädigung
 
+1
 Der Enteigner hat für die notwendigen aussergerichtlichen Kosten des Enteigneten im erstinstanzlichen Enteignungs- und im Schätzungsverfahren eine angemessene Entschädigung zu bezahlen.
 2
 Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen kann von der Zusprechung einer Parteientschädigung ganz oder
 teilweise abgesehen werden und der Enteignete kann zur Bezahlung einer Parteientschädigung an den Enteigner verhalten werden.
 3
-Im Rechtsmittelverfahren richtet sich die Parteientschädigung nach der Verordnung über die Verwaltungsrechtspflege.
-1
+Im Rechtsmittelverfahren richtet sich die Parteientschädigung nach dem Verwaltungsrechtspflegegesetz.
 
 X. Übergangs- und Schlussbestimmungen
 § 50
@@ -662,7 +660,7 @@ X. Übergangs- und Schlussbestimmungen
 1. Vollzugsbestimmungen
 
 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 11
 
@@ -672,8 +670,8 @@ SRSZ 1.2.2011
 2. Aufhebung und Änderungen von Erlassen
 
 a) Mit dem Inkrafttreten dieses Gesetzes wird das Expropriationsgesetz des
-Kantons Schwyz vom 1. Dezember 18705 aufgehoben.
-b) Das Planungs- und Baugesetz vom 14. Mai 19876 wird wie folgt geändert:
+Kantons Schwyz vom 1. Dezember 1870 4 aufgehoben.
+b) Das Planungs- und Baugesetz vom 14. Mai 1987 5 wird wie folgt geändert:
 
 § 34
 1
@@ -698,32 +696,32 @@ Die vom Kantonsrat gewählten Mitglieder der Schätzungskommission sind bis
 Ende der laufenden Legislatur gewählt.
 1
 
-§ 53
+§ 53 6
 
-4. Volksabstimmung und Inkrafttreten
+4. Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.7
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 7
 1
+
+1
+
+GS 22-72 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-
-1
-
-GS 22-72.
 Angenommen in der Volksabstimmung vom 27. September 2009 mit 22 894 Ja gegen 11 525
 Nein (Abl 2009 2245).
 3
-SRSZ 100.000.
-4
 SRSZ 234.110.
-5
+4
 RGS II 376.
-6
+5
 GS 17-685; SRSZ 400.100.
+6
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
 7
-1. April 2011 (Abl 2010 2648).
-2
-
+1. April 2011 (Abl 2010 2648); Änderungen vom vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 12
