@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "620.1"
 title: "Gesetz über die Walliser Kantonalbank"
 lang: "de"
-version: "2001-09-01"
-source: "https://www.lexfind.ch/tolv/94467/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18741"
 format: "pdf"
 ---
@@ -175,8 +175,8 @@ Die Mitglieder des Verwaltungsrates werden für eine Vierjahresperiode
 gewählt und sind wiederwählbar. Die Amtsdauer ist auf zwölf Jahre
 beschränkt.
 2
-Die Mitglieder sind gehalten, ihr Amt am Ende der Verwaltungsperiode, in
-der sie das 65. Altersjahr erreichen, niederzulegen.
+DiDie Mitglieder sind gehalten, ihr Amt am Ende der Verwaltungsperiode, in
+der sie das vollendete 70. Altersjahr erreichen, niederzulegen.3
 Art. 15 2
 
 Generaldirektion
@@ -227,10 +227,12 @@ Bestimmungen des Bundesgesetzes über die Banken und Sparkassen richtet.
 
 Aufsicht und Vertretung
 
-Art. 20 1 Eidgenössische Bankenkommission
-Die Bank untersteht vollumfänglich der Aufsicht der Eidgenössischen
-Bankenkommission im Sinne der Bestimmungen des Bundesgesetzes über die
-Banken und Sparkassen.
+Art. 20 1, 3
+
+FINMA
+
+Die Bank untersteht vollumfänglich der Aufsicht der FINMA im Sinne der
+Bestimmungen des Bundesgesetzes über die Banken und Sparkassen.3
 Art. 21 1,2 Grosser Rat
 1
 
@@ -255,8 +257,8 @@ Er erstellt alljährlich zuhanden des Grossen Rates einen Bericht mit einer
 Beurteilung der Strategie des Staates als Aktionär und Garant, sowie des
 spezifischen Berichts des Bankrevisors.
 4
-Er wacht über den Vollzug der rechtskräftigen Verfügungen der
-Eidgenössischen Bankenkommission durch die Bank.
+Er wacht über den Vollzug der rechtskräftigen Verfügungen der FINMA
+durch die Bank.3
 
 620.1
 -52
@@ -409,6 +411,8 @@ bis 22
 n.W.: Art. 2, 4, 6, 10 bis 12, 14 bis 19, 21 bis
 24, 26
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+3
+Änderung vom 14. Juni 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -425,3 +429,8 @@ GS/VS 1997, 42
 GS/VS 2001, 56
 
 1.9.2001
+
+Abl. Nr. 27/2013,
+Abl. Nr. 49/2013
+
+01.01.14
