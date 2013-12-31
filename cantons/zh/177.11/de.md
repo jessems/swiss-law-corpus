@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128584/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 1
 
@@ -135,7 +135,7 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 3
 
@@ -218,31 +218,28 @@ wird dabei angemessen berücksichtigt.
 2 Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung,
 eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung
 entwickeln.
-§ 17.14 1 Angestellten mit der Qualifikation «Gut» kann eine Indi- Individuelle
-viduelle Lohnerhöhung bis zwei Lohnstufen pro Kalenderjahr bis zum Lohnerhöhungen
-Maximum der Einreihungsklasse gewährt werden.
+§ 17.18 1 Angestellten mit der Qualifikation «Gut» kann pro Ka- Individuelle
+lenderjahr eine Individuelle Lohnerhöhung um bis zwei Lohnstufen Lohnerhöhungen
+bis zum Maximum der Einreihungsklasse gewährt werden.
 a. Einreihungs2 Angestellten, die mit mindestens «Sehr gut» qualifiziert werden,
 klasse
-kann eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen
-pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt
-werden.
+kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf
+Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
 § 18.14 1 Angestellten in Lohnstufe 25 oder höher der Einreihungs- b. Leistungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine klassen
 Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
 2 Angestellten in Lohnstufe 25 oder höher der ersten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann eine Individuelle
 Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 3 Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
-
-1. 1. 12 - 75
+4 Angestellten in der ersten Leistungsklasse, die mit mindestens
+«Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
+gewährt werden.18
+1. 1. 14 - 83
 
 5
 
 177.11
 
 Personalverordnung
-
-4 Angestellten in der ersten Leistungsklasse, die mit mindestens
-«Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen
-gewährt werden.
 
 Rückstufung
 
@@ -283,20 +280,20 @@ und Sonderregelungen
 
 § 21.14 1 Individuelle Lohnerhöhungen sind nur im Rahmen der
 bewilligten Kredite und Quoten zulässig.
+2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
+übereinstimmend weitere Einzelheiten über die Individuellen Lohnerhöhungen, namentlich Bestandesquoten in den Leistungsklassen,
+Wartefristen sowie besondere Verhältnisse.
 
+Naturalleistungen
+
+§ 22. Der Gegenwert von Naturalleistungen in Form von Verpflegung und Wohnung für die Angestellten selbst und für Familienangehörige wird vom Lohn abgezogen. Der Regierungsrat setzt den
+Abzug unter Berücksichtigung der Verhältnisse fest.
 6
 
 Personalverordnung
 
 177.11
 
-2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
-übereinstimmend weitere Einzelheiten über die Individuellen Lohnerhöhungen, namentlich Bestandesquoten in den Leistungsklassen,
-Wartefristen sowie besondere Verhältnisse.
-
-§ 22. Der Gegenwert von Naturalleistungen in Form von Ver- Naturalpflegung und Wohnung für die Angestellten selbst und für Familien- leistungen
-angehörige wird vom Lohn abgezogen. Der Regierungsrat setzt den
-Abzug unter Berücksichtigung der Verhältnisse fest.
 § 23. Sofern die Aufgaben von Angestellten die Mitwirkung von Mitarbeit
 Familienangehörigen oder Drittpersonen erfordern, wird mit diesen von Familienangehörigen
 ein besonderes Arbeitsverhältnis begründet.
@@ -324,8 +321,15 @@ werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt
 die Einzelheiten.14
 4 Einmalzulagen sind nur im Rahmen der bewilligten Kredite und
 Quoten zulässig.14
-
-1. 1. 12 - 75
+§ 27. Die Anstellungsbehörde kann zur Gewinnung oder Erhal- Gewinnung
+tung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine oder Erhaltung
+Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen vorzüglicher
+Angestellter
+Höchstlohn gewähren.
+§ 28.8 1 Für treue Tätigkeit im Staatsdienst wird den Angestellten Dienstaltersnach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeits- geschenk
+tage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von
+40 Jahren 30 Arbeitstage.
+1. 1. 14 - 83
 
 7
 
@@ -333,20 +337,6 @@ Quoten zulässig.14
 
 Personalverordnung
 
-Gewinnung
-oder Erhaltung
-vorzüglicher
-Angestellter
-
-§ 27. Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine
-Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen
-Höchstlohn gewähren.
-
-Dienstaltersgeschenk
-
-§ 28.8 1 Für treue Tätigkeit im Staatsdienst wird den Angestellten
-nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von
-40 Jahren 30 Arbeitstage.
 2 Auf Wunsch der oder des Angestellten, oder wenn die betrieblichen Verhältnisse den Urlaub nicht zulassen, wird das Dienstaltersgeschenk ausbezahlt.
 3 Ein Anteil des nächstfälligen Dienstaltersgeschenks wird gewährt,
 wenn bei Auflösung des Arbeitsverhältnisses mindestens 21 Jahre im
@@ -371,6 +361,15 @@ Beschäftigungsgrad, Geschäftslast
 § 29. 1 Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen
 Lohnklasse.14
 2 Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
+3 Der Regierungsrat, das Obergericht und der Kantonsrat legen
+den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei
+Bedarf auch während derselben, auf der Grundlage der Geschäftslast
+der betreffenden Behörde fest.15
+
+Bezirksbehörden
+
+§ 30. Die Mitglieder der Bezirksräte und die nicht vollamtlichen
+Mitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet.
 
 8
 
@@ -378,12 +377,6 @@ Personalverordnung
 
 177.11
 
-3 Der Regierungsrat, das Obergericht und der Kantonsrat legen
-den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei
-Bedarf auch während derselben, auf der Grundlage der Geschäftslast
-der betreffenden Behörde fest.15
-
-§ 30. Die Mitglieder der Bezirksräte und die nicht vollamtlichen BezirksMitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet. behörden
 § 31.15 1 Die Mitglieder des Baurekursgerichts werden gemäss BaurekursLohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsi- gericht
 denten gemäss Lohnklasse 24 entlöhnt.
 2 Das Verwaltungsgericht legt die Höhe der besonderen Entschädigungen für Referententätigkeit, Teilnahme an Augenscheinen, schriftliche Fachberichte und für weitere besondere Leistungen sowie die
@@ -407,22 +400,20 @@ Lohnklasse 24. Die Präsidentin oder der Präsident des Bezirksgerichts
 kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
-1. 1. 12 - 75
+§ 35.15 Ersatzmitglieder des Baurekursgerichts erhalten eine Fall- Ersatzmitglieder
+pauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit, des BaurekursAugenscheine und Fachberichte werden zusätzlich die besonderen gerichts
+Vergütungen nach § 31 ausgerichtet.
+§ 36.9
+
+1. 1. 14 - 83
 
 9
 
 177.11
-Ersatzmitglieder
-des Baurekursgerichts
 
 Personalverordnung
 
-§ 35.15 Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit,
-Augenscheine und Fachberichte werden zusätzlich die besonderen
-Vergütungen nach § 31 ausgerichtet.
-§ 36.9
 § 37.12
-
 Handelsgericht
 
 § 38.15 1 Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
@@ -453,8 +444,15 @@ Ersatz der
 Fahrauslagen
 
 § 40.15 Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten
-Behördenmitgliedern steht der Einsatz der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der
+Behördenmitgliedern steht der Ersatz19 der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der
 dienstlichen Auslagen zu.
+
+Kommissionen,
+weitere Taggelder und
+Vergütungen
+
+§ 41. 1 Der Regierungsrat regelt die Taggelder und die weiteren
+Vergütungen für die Kommissionen seiner Direktionen. Der Vorbereitungsaufwand kann in besondern Fällen separat vergütet werden.
 
 10
 
@@ -462,10 +460,6 @@ Personalverordnung
 
 177.11
 
-§ 41. 1 Der Regierungsrat regelt die Taggelder und die weiteren Kommissionen,
-Vergütungen für die Kommissionen seiner Direktionen. Der Vorberei- weitere Taggelder und
-tungsaufwand kann in besondern Fällen separat vergütet werden.
-Vergütungen
 2 Angestellte haben für die Mitwirkung in Kommissionen gemäss
 Abs. 1 keinen Anspruch auf eine Vergütung, sofern die Mitwirkung zu
 ihrem Aufgabenkreis gehört oder während der Arbeitszeit erfolgt. Die
@@ -493,7 +487,7 @@ Bundesgesetz über die Familienzulagen vom 24. März 20066 und dem Recht
 hierzu erlassenen kantonalen Einführungsrecht4.
 § 44.12
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 11
 
@@ -544,7 +538,6 @@ a. Stellungnahme zu Fragen der Organisation, des Arbeitsablaufs
 und der Arbeitszeitregelung, soweit das Amt zu deren Gestaltung
 zuständig ist,
 b. Stellungnahmen zu Rationalisierungsmassnahmen sowie zu technischen und betrieblichen Neuerungen,
-c. Stellungnahmen zur betrieblichen Aus- und Weiterbildung,
 
 12
 
@@ -552,6 +545,7 @@ Personalverordnung
 
 177.11
 
+c. Stellungnahmen zur betrieblichen Aus- und Weiterbildung,
 d. Stellungnahmen zur Verpflegung sowie zu Sozial- und Freizeiteinrichtungen,
 e. Stellungnahmen zu Fragen, die ihnen von der Amtsleitung unterbreitet werden,
 f. Wahrnehmung der besondern Mitwirkungsrechte gemäss § 51,
@@ -583,10 +577,8 @@ verlangt.
 Mitglieder anwesend ist. Wahlen und Abstimmungen erfolgen offen,
 wobei das einfache Mehr entscheidet. Bei Stimmengleichheit steht der
 oder dem Vorsitzenden der Stichentscheid zu.
-3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
-wird der Amtsleitung zugestellt.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 13
 
@@ -594,6 +586,8 @@ wird der Amtsleitung zugestellt.
 
 Personalverordnung
 
+3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
+wird der Amtsleitung zugestellt.
 4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
 der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
 
@@ -672,9 +666,12 @@ Kraft seit 1. Januar 2011.
 Kraft seit 1. Juli 2011.
 17 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
 In Kraft seit 1. Januar 2012.
+18 Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In
+Kraft seit 1. Januar 2014.
+19 Redaktionell berichtigt.
 2
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 15
 
