@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.52"
 title: "Reglement über die Ausübung der Fischerei im Neuenburgersee in den Jahren 2013, 2014 und 2015"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27684/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5933"
 format: "pdf"
 ---
@@ -48,7 +48,6 @@ Spezialberufspatent
 
 Inhaber eines Patents B dürfen höchstens die Hälfte der in den
 Artikeln 4–10, 12 und 13 bewilligten Fischereigeräte verwenden.
-
 2 Sie dürfen keine Zugnetze verwenden.
 3 Sie dürfen höchstens die Hälfte der Netze verwenden, die höher als 2 m
 
@@ -145,8 +144,11 @@ die Technische Kommission andere Wassertiefen festlegen.
 3 Artikel 6 bleibt vorbehalten.
 
 Art. 5
+
 c) Bodennetz mit 33–39,9 mm Maschenweite
+
 1 Der Gebrauch des Bodennetzes mit 33–39,9 mm Maschenweite unterliegt
+
 folgenden Einschränkungen:
 a) Es dürfen höchstens 40 dieser Netze mit einer Maximalhöhe von 2 m
 und höchstens 6, die höher als 2 m sind, gesetzt werden. Wenn die 2
@@ -217,10 +219,13 @@ d) Vom 15. März bis 15. April ist die Anzahl der Netze überall auf 10
 beschränkt.
 Art. 9
 g) Verankertes Schwebnetz
-1 Die Verwendung des verankerten Schwebnetzes unterliegt folgenden
+Die Verwendung des verankerten Schwebnetzes unterliegt folgenden
 Einschränkungen:
 a) Die Maschenweite dieses Netzes muss zwischen 33 und 39,9 mm
 betragen.
+
+1
+
 b) Dieses Netz muss ein Monofil-Maschengewebe enthalten.
 c) Dieses Netz muss mit Ankern an beiden Enden verankert und mit zwei
 Bojen gekennzeichnet sein; die Anker dürfen ohne Netz während
@@ -348,38 +353,15 @@ Angelhaken versehen sein.
 
 Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
-Art. 17
-
 923.52
 
+Art. 17
 Angeln mit Widerhaken
-
-1 Angeln mit Widerhaken dürfen nicht verwendet werden.
-2 Berufsfischer und Sportfischer, die Inhaber eines Sachkundenachweises
-sind, dürfen Angeln mit Widerhaken jedoch verwenden für:
-
-–
-
-die Gamben- (Hegenen-) Fischerei;
-
-–
-
-die Schleppangelfischerei;
-
-–
-
-die Fischerei mit lebenden Köderfischen.
-
-3 Berufsfischer, die Inhaber eines Patents A oder B sind, dürfen Angeln mit
-
-Widerhaken zudem für die Fischerei mit der Setzschnur und der
-Schwebschnur verwenden.
+Die Verwendung von Angeln mit Widerhaken ist nur Berufsfischern und
+Sportfischern, die Inhaber eines Sachkundenachweises (SaNa) sind, erlaubt.
 Art. 18
-
 Schnur
-
 1 Die Inhaber eines Berufspatents dürfen beliebig viele Setzschnüre und
-
 Schwebschnüre verwenden, wobei letztere höchstens 500 Angelhaken
 aufweisen dürfen.
 2 Die Inhaber eines Sportfischereipatents dürfen nur eine Setzschnur
@@ -414,15 +396,23 @@ gebildeten
 Quadrats
 (einschliesslich der Untiefen von «La Motte») nicht gesetzt werden.
 f) Sie muss senkrecht zum Ufer gesetzt werden.
+g) Sie muss verankert und an jedem Ende mit einer Boje von mindestens 5
+l, die mit dem Namen des Eigentümers versehen ist, gekennzeichnet
+sein.
+Art. 18bis Schäubli
+1 Die Inhaber eines Berufspatents dürfen beliebig viele Schäubli
+verwenden.
+
 8
 
 Ausübung der Fischerei im Neuenburgersee - Interkantonales R
 
 923.52
 
-g) Sie muss verankert und an jedem Ende mit einer Boje von mindestens 5
-l, die mit dem Namen des Eigentümers versehen ist, gekennzeichnet
-sein.
+Die Inhaber eines Sportfischereipatents dürfen höchstens 8 Schäubli
+verwenden.
+2
+
 Art. 19
 
 Angeln
@@ -442,16 +432,23 @@ b) Senkangel
 
 Es darf nur eine Senkangel verwendet werden.
 Art. 21
+
 c) Gambe für den Fang von Barschen (Egli) und Felchen
+
 Es darf nur eine Gambe verwendet werden, und zwar unter folgenden
 Bedingungen:
-a) Sie darf vom 15. April bis 31. Mai und vom 1. November bis zum
-letzten Tag im Februar nicht verwendet werden.
+a) Sie darf für den Fang von Barschen (Egli) vom 15. April bis 31. Mai
+und für den Fang von Felchen vom 15. Oktober bis zum letzten Tag im
+Februar nicht verwendet werden.
 b) Sie darf mit höchstens 6 einfachen Angelhaken verwendet werden.
-c) Ihre Verwendung von einem verankerten oder absichtlich getriebenen
-Wasserfahrzeug aus ist nicht gestattet, und es ist verboten, das
-Wasserfahrzeug an einer Boje oder einem Fischereigerät zu befestigen
-oder sich diesen auf weniger als 50 m zu nähern.
+c) Ihre Verwendung von einem absichtlich getriebenen Wasserfahrzeug
+aus ist nicht gestattet, und es ist verboten, das Wasserfahrzeug an einer
+Boje oder einem Fischereigerät zu befestigen.
+bis
+c ) Es ist nicht gestattet, sich einem Fischereigerät auf weniger als 50
+m zu nähern, wenn mit der Gambe von einem nicht verankerten
+Wasserfahrzeug aus gefischt wird, und auf weniger als 100 m, wenn
+von einem verankerten Wasserfahrzeug aus gefischt wird.
 d) Das Werfen mit der Gambe von einem Wasserfahrzeug aus ist
 verboten.
 e) Die Beschwerung der Gambe darf nur am Ende der Angel oder
