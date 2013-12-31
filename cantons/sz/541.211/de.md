@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "541.211"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2008-12-12"
-source: "https://www.lexfind.ch/tolv/84531/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17119"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ I. Allgemeines
 
 Zweck und Gegenstand
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 19973 sowie der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)
-vom 2. Juli 2008.4
+Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 3 sowie der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom
+2. Juli 2008. 4
 §25
 
 Zuständigkeit
@@ -48,7 +48,7 @@ i) die Beschlagnahme und Einziehung von polizeilich sichergestellten Waffen,
 wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen oder gefährlichen Gegenständen ausserhalb von Strafverfahren und unter Vorbehalt der Militärgesetzgebung (Art. 31 WG).
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -76,11 +76,11 @@ Prüfung
 Für die Waffentragbewilligung prüft die Kantonspolizei die Kenntnisse der
 rechtlichen Voraussetzungen des Waffengebrauchs und die Handhabung von
 Waffen gemäss den Bestimmungen des Reglementes des Eidgenössischen
-Justiz- und Polizeidepartementes über die Prüfung für die Waffentragbewilligung.8
+Justiz- und Polizeidepartementes über die Prüfung für die Waffentragbewilligung. 8
 2
 Für die Waffenhandelsbewilligung prüft die Kantonspolizei die Kenntnisse der
 Waffen- und Munitionsarten sowie der gesetzlichen Bestimmungen gemäss den
-Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffenhandelsbewilligung.9
+Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffenhandelsbewilligung. 9
 3
 Für die Durchführung der praktischen Teilprüfung kann die Kantonspolizei
 Sachverständige ernennen.
@@ -107,31 +107,35 @@ erfolgt oder die Rückgabe nicht möglich ist und führt das Entschädigungsverf
 541.211
 Sieht die zuständige Strafbehörde in einem Strafverfahren von der Beschlagnahme oder Einziehung von sichergestellten Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen oder anderen gefährlichen Gegenständen ab, erstattet sie der
 Kantonspolizei darüber Meldung.
+
 3
 
-§7
+§ 7 11
 
 Beschwerde
 
 Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können
-nach Massgabe der Verordnung über die Verwaltungsrechtspflege mit Beschwerde beim Regierungsrat angefochten werden.
+nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde beim
+Regierungsrat angefochten werden.
 IV. Schlussbestimmung
 §8
 
 Veröffentlichung, Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt auf den 1. Januar 1999 in Kraft.11
+Sie tritt auf den 1. Januar 1999 in Kraft. 12
 3
 Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss betreffend den Vollzug des Konkordates über den Handel mit Waffen
-und Munition vom 9. November 197012 aufgehoben.
+und Munition vom 9. November 1970 13 aufgehoben.
+1
 
 1
 
-GS 19-357 mit Änderung vom 25. November 2008 (GS 22-45).
+GS 19-357 mit Änderungen vom 25. November 2008 (GS 22-45) und vom 17. Dezember 2013
+(RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Fassung vom 25. November 2008.
 3
 SR 514.54.
@@ -146,16 +150,18 @@ Abs. 3 in der Fassung vom 25. November 2008.
 8
 SR 514.546.1.
 9
+
 SR 514.544.1.
-10
 Fassung vom 25. November 2008 (Abs. 2 und 3 neu).
 11
-Änderung vom 25. November 2008 ist am 12. Dezember 2008 (Abl 2008 2520) in Kraft
-getreten.
+Fassung vom 17. Dezember 2013.
 12
+Änderungen vom 25. November 2008 am 12. Dezember 2008 (Abl 2008 2520) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+13
 GS 15-820.
-2
+10
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
