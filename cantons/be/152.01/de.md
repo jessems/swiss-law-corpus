@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/128448/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -941,23 +941,51 @@ Die in Artikel 38 umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 24. Einwohnergemeinde Wynigen.
 
 7. Französischsprachiger Amtsbezirk Courtelary mit Hauptort Courtelary:
-1. Einwohnergemeinde Corgémont,
-2. Einwohnergemeinde Cormoret,
-3. Einwohnergemeinde Cortébert,
-4. Einwohnergemeinde Courtelary,
-5. Einwohnergemeinde La Ferrière,
-6. Einwohnergemeinde La Heutte,
-7. Einwohnergemeinde Mont-Tramelan,
-8. Einwohnergemeinde Orvin,
-9. Einwohnergemeinde Péry,
-10. Einwohnergemeinde Plagne,
+1.
+
+Einwohnergemeinde Corgémont,
+
+2.
+
+Einwohnergemeinde Cormoret,
+
+3.
+
+Einwohnergemeinde Cortébert,
+
+4.
+
+Einwohnergemeinde Courtelary,
+
+5.
+
+Einwohnergemeinde La Ferrière,
+
+6.
+
+Einwohnergemeinde La Heutte,
+
+7.
+
+Einwohnergemeinde Mont-Tramelan,
+
+8.
+
+Einwohnergemeinde Orvin,
+
+9.
+
+Einwohnergemeinde Péry,
+
+10. … [Aufgehoben am 6. 11. 2013]
 11. Einwohnergemeinde Renan (BE),
 12. Einwohnergemeinde Romont (BE),
 13. Einwohnergemeinde Saint-Imier,
+13a. Einwohnergemeinde Sauge [Eingefügt am 6. 11. 2013]
 14. Einwohnergemeinde Sonceboz-Sombeval,
 15. Einwohnergemeinde Sonvilier,
 16. Einwohnergemeinde Tramelan,
-17. Einwohnergemeinde Vauffelin,
+17. … [Aufgehoben am 6. 11. 2013]
 18. Einwohnergemeinde Villeret.
 
 8. Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
@@ -978,28 +1006,28 @@ Die in Artikel 38 umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 1. ... [Aufgehoben am 24. 2. 2009]
 2. Einwohnergemeinde Bangerten,
 3. Einwohnergemeinde Bätterkinden,
-4. Einwohnergemeinde Büren zum Hof,
+4. … [Aufgehoben am 6. 11. 2013]
 5. Einwohnergemeinde Deisswil bei Münchenbuchsee,
 6. Einwohnergemeinde Diemerswil,
-7. Einwohnergemeinde Etzelkofen,
+7. … [Aufgehoben am 6. 11. 2013]
 8. Einwohnergemeinde Fraubrunnen,
-9. Einwohnergemeinde Grafenried,
+9. … [Aufgehoben am 6. 11. 2013]
 10. Einwohnergemeinde Jegenstorf,
 11. Einwohnergemeinde Iffwil,
-12. Einwohnergemeinde Limpach,
+12. … [Aufgehoben am 6. 11. 2013]
 13. Einwohnergemeinde Mattstetten,
 14. Einwohnergemeinde Moosseedorf,
-15. Einwohnergemeinde Mülchi,
+15. … [Aufgehoben am 6. 11. 2013]
 16. Einwohnergemeinde Münchenbuchsee,
-17. Einwohnergemeinde Münchringen,
+17. … [Aufgehoben am 13. 11. 2013]
 18. ... [Aufgehoben am 7. 11. 2012]
-19. Einwohnergemeinde Schalunen,
-20. Einwohnergemeinde Scheunen,
+19. … [Aufgehoben am 6. 11. 2013]
+20. … [Aufgehoben am 13. 11. 2013]
 21. Einwohnergemeinde Urtenen-Schönbühl, [Fassung vom 12. 12. 2001]
 22. Einwohnergemeinde Utzenstorf,
 23. Einwohnergemeinde Wiggiswil,
 24. Einwohnergemeinde Wiler bei Utzenstorf,
-25. Einwohnergemeinde Zauggenried,
+25. … [Aufgehoben am 6. 11. 2013]
 26. Einwohnergemeinde Zielebach,
 27. Einwohnergemeinde Zuzwil (BE).
 10. Deutschsprachiger Amtsbezirk Frutigen mit Hauptort Frutigen:
@@ -1057,7 +1085,7 @@ Einwohnergemeinde Biglen,
 
 5.
 
-Einwohnergemeinde Bleiken bei Oberdiessbach,
+… [Aufgehoben am 6. 11. 2013]
 
 6.
 
@@ -1141,11 +1169,12 @@ Einwohnergemeinde Grosshöchstetten,
 27. ... [Aufgehoben am 19. 2.1997]
 
 15. Französischsprachiger Amtsbezirk La Neuveville mit Hauptort La Neuveville:
-1. Gemischte Gemeinde Diesse,
-2. Gemischte Gemeinde Lamboing,
+1. … [Aufgehoben am 6. 11. 2013]
+2. … [Aufgehoben am 6. 11. 2013]
 3. Einwohnergemeinde La Neuveville,
 4. Gemischte Gemeinde Nods,
-5. Einwohnergemeinde Prêles.
+5. … [Aufgehoben am 6. 11. 2013]
+5a. Gemischte Gemeinde Plateau de Diesse [Eingefügt am 6. 11. 2013]
 16. Deutschsprachiger Amtsbezirk Nidau mit Hauptort Nidau:
 1. Einwohnergemeinde Aegerten,
 2. Einwohnergemeinde Bellmund,
@@ -1179,14 +1208,14 @@ und der Amtsgrenze Biel-Nidau.
 1. Einwohnergemeinde Därstetten,
 2. Gemischte Gemeinde Diemtigen,
 3. Einwohnergemeinde Erlenbach im Simmental,
-4. Einwohnergemeinde Niederstocken,
-5. Einwohnergemeinde Oberstocken,
+4. … [Aufgehoben am 6. 11. 2013]
+5. … [Aufgehoben am 6. 11. 2013]
 6. Einwohnergemeinde Oberwil im Simmental,
 7. Einwohnergemeinde Reutigen,
 8. Einwohnergemeinde Spiez,
 9. Einwohnergemeinde Wimmis.
 18. Deutschsprachiger Amtsbezirk Oberhasli mit Hauptort Meiringen:
-1. Einwohnergemeinde Gadmen,
+1. … [Aufgehoben am 6. 11. 2013]
 2. Einwohnergemeinde Guttannen,
 3. Einwohnergemeinde Hasliberg,
 4. Einwohnergemeinde Innertkirchen, [Fassung vom 17. 2. 2003]
@@ -1245,7 +1274,7 @@ Einwohnergemeinde Jaberg,
 Einwohnergemeinde Kaufdorf,
 
 10. Einwohnergemeinde Kehrsatz,
-11. Einwohnergemeinde Kienersrüti,
+11. … [Aufgehoben am 6. 11. 2013]
 12. Einwohnergemeinde Kirchdorf (BE),
 13. Einwohnergemeinde Kirchenthurnen,
 14. Einwohnergemeinde Lohnstorf,
@@ -1275,16 +1304,43 @@ Einwohnergemeinde Kaufdorf,
 9. Einwohnergemeinde Trubschachen.
 
 24. Deutschsprachiger Amtsbezirk Thun mit Hauptort Thun:
-1. Einwohnergemeinde Amsoldingen,
-2. Einwohnergemeinde Blumenstein,
-3. Einwohnergemeinde Buchholterberg,
-4. Einwohnergemeinde Eriz,
-5. Einwohnergemeinde Fahrni,
-6. Einwohnergemeinde Forst-Längenbühl, [Fassung vom 8. 8. 2006]
-7. Einwohnergemeinde Heiligenschwendi,
-8. Einwohnergemeinde Heimberg,
-9. Einwohnergemeinde Hilterfingen,
-10. Einwohnergemeinde Höfen,
+1.
+
+Einwohnergemeinde Amsoldingen,
+
+2.
+
+Einwohnergemeinde Blumenstein,
+
+3.
+
+Einwohnergemeinde Buchholterberg,
+
+4.
+
+Einwohnergemeinde Eriz,
+
+5.
+
+Einwohnergemeinde Fahrni,
+
+6.
+
+Einwohnergemeinde Forst-Längenbühl, [Fassung vom 8. 8. 2006]
+
+7.
+
+Einwohnergemeinde Heiligenschwendi,
+
+8.
+
+Einwohnergemeinde Heimberg,
+
+9.
+
+Einwohnergemeinde Hilterfingen,
+
+10. … [Aufgehoben am 6. 11. 2013]
 11. Einwohnergemeinde Homberg,
 12. Einwohnergemeinde Horrenbach-Buchen,
 13. ... [Aufgehoben am 8. 8. 2006]
@@ -1294,6 +1350,7 @@ Einwohnergemeinde Kaufdorf,
 17. Einwohnergemeinde Schwendibach,
 18. Einwohnergemeinde Sigriswil,
 19. Einwohnergemeinde Steffisburg,
+19a. Einwohnergemeinde Stocken-Höfen [Eingefügt am 6. 11. 2013]
 20. Einwohnergemeinde Teuffenthal (BE),
 21. Einwohnergemeinde Thierachern,
 22. Einwohnergemeinde Thun,
@@ -1316,7 +1373,6 @@ Gemeinden.
 8. Einwohnergemeinde Trachselwald,
 9. Einwohnergemeinde Walterswil (BE),
 10. Einwohnergemeinde Wyssachen.
-
 26. Deutschsprachiger Amtsbezirk Wangen mit Hauptort Wangen:
 1. Einwohnergemeinde Attiswil,
 2. Einwohnergemeinde Berken,
@@ -1346,29 +1402,56 @@ Gemeinden.
 26. Gemischte Gemeinde Wolfisberg.
 
 Anhang 2 [Eingefügt am 28. 3. 2006]
-zu Artikel 39a Organisationsgesetz
+zu Artikel 39a
+
 Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
 Gemeinden:
 1. Französischsprachige Verwaltungsregion Berner Jura und französischsprachiger
 Verwaltungskreis Berner Jura
-1. Gemischte Gemeinde Belprahon,
-2. Einwohnergemeinde Bévilard,
-3. Gemischte Gemeinde Champoz,
-4. Gemischte Gemeinde Châtelat,
-5. Gemischte Gemeinde Corcelles (BE),
-6. Einwohnergemeinde Corgémont,
-7. Einwohnergemeinde Cormoret,
-8. Einwohnergemeinde Cortébert,
+1.
 
-9. Einwohnergemeinde Court,
+Gemischte Gemeinde Belprahon,
+
+2.
+
+Einwohnergemeinde Bévilard,
+
+3.
+
+Gemischte Gemeinde Champoz,
+
+4.
+
+Gemischte Gemeinde Châtelat,
+
+5.
+
+Gemischte Gemeinde Corcelles (BE),
+
+6.
+
+Einwohnergemeinde Corgémont,
+
+7.
+
+Einwohnergemeinde Cormoret,
+
+8.
+
+Einwohnergemeinde Cortébert,
+
+9.
+
+Einwohnergemeinde Court,
+
 10. Einwohnergemeinde Courtelary,
 11. Gemischte Gemeinde Crémines,
-12. Gemischte Gemeinde Diesse,
+12. … [Aufgehoben am 6. 11. 2013]
 13. Gemischte Gemeinde Eschert,
 14. Einwohnergemeinde Grandval,
 15. Einwohnergemeinde La Ferrière,
 16. Einwohnergemeinde La Heutte,
-17. Gemischte Gemeinde Lamboing,
+17. … [Aufgehoben am 6. 11. 2013]
 18. Einwohnergemeinde La Neuveville,
 19. Gemischte Gemeinde Loveresse,
 20. Einwohnergemeinde Malleray,
@@ -1379,9 +1462,10 @@ Verwaltungskreis Berner Jura
 25. Gemischte Gemeinde Nods,
 26. Einwohnergemeinde Perrefitte,
 27. Einwohnergemeinde Péry,
-28. Einwohnergemeinde Plagne,
+28. … [Aufgehoben am 6. 11. 2013]
+28a. Gemischte Gemeinde Plateau de Diesse [Eingefügt am 6. 11. 2013]
 29. Gemischte Gemeinde Pontenet,
-30. Einwohnergemeinde Prêles,
+30. … [Aufgehoben am 6. 11. 2013]
 31. Einwohnergemeinde Rebévelier,
 32. Einwohnergemeinde Reconvilier,
 33. Einwohnergemeinde Renan (BE),
@@ -1389,6 +1473,8 @@ Verwaltungskreis Berner Jura
 35. Einwohnergemeinde Romont (BE),
 36. Einwohnergemeinde Saicourt,
 37. Einwohnergemeinde Saint-Imier,
+37a. Einwohnergemeinde Sauge [Eingefügt am 6. 11. 2013]
+
 38. Gemischte Gemeinde Saules (BE),
 39. Einwohnergemeinde Schelten,
 40. Einwohnergemeinde Seehof,
@@ -1399,10 +1485,9 @@ Verwaltungskreis Berner Jura
 45. Gemischte Gemeinde Souboz,
 46. Einwohnergemeinde Tavannes,
 47. Einwohnergemeinde Tramelan,
-48. Einwohnergemeinde Vauffelin,
+48. … [Aufgehoben am 6. 11. 2013]
 49. Einwohnergemeinde Villeret.
 2. Zweisprachige Verwaltungsregion Seeland
-
 a) Verwaltungskreis Biel/Bienne [Fassung vom 11. 6. 2009]
 1. Einwohnergemeinde Aegerten,
 2. Einwohnergemeinde Bellmund,
@@ -1432,6 +1517,7 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 4. Einwohnergemeinde Bargen (BE),
 5. Einwohnergemeinde Brüttelen,
 6. Einwohnergemeinde Büetigen,
+
 7. Einwohnergemeinde Bühl,
 8. Einwohnergemeinde Büren an der Aare,
 9. ... [Aufgehoben am 25. 11. 2010]
@@ -1444,7 +1530,6 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 16. Einwohnergemeinde Gampelen,
 17. Einwohnergemeinde Grossaffoltern,
 18. Einwohnergemeinde Hagneck,
-
 19. Einwohnergemeinde Hermrigen,
 20. Einwohnergemeinde Jens,
 21. Einwohnergemeinde Ins,
@@ -1475,10 +1560,10 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 46. Einwohnergemeinde Worben.
 
 3. Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
+
 a) Verwaltungskreis Oberaargau
 1. Einwohnergemeinde Aarwangen,
 2. Einwohnergemeinde Attiswil,
-
 3. Einwohnergemeinde Auswil,
 4. Einwohnergemeinde Bannwil,
 5. Einwohnergemeinde Berken,
@@ -1517,11 +1602,11 @@ a) Verwaltungskreis Oberaargau
 38 Einwohnergemeinde Rumisberg,
 39. Einwohnergemeinde Rütschelen,
 40. Einwohnergemeinde Schwarzhäusern,
+
 41. Einwohnergemeinde Seeberg,
 42. Einwohnergemeinde Thörigen,
 43. Einwohnergemeinde Thunstetten,
 44. ... [Aufgehoben am 13. 10. 2009]
-
 45. Einwohnergemeinde Ursenbach,
 46. Einwohnergemeinde Walliswil bei Niederbipp,
 47. Einwohnergemeinde Walliswil bei Wangen,
@@ -1559,12 +1644,12 @@ b) Verwaltungskreis Emmental
 23. Einwohnergemeinde Niederösch,
 24. Einwohnergemeinde Oberburg,
 25. Einwohnergemeinde Oberösch,
+
 26. Einwohnergemeinde Röthenbach im Emmental,
 27. Einwohnergemeinde Rüderswil,
 28. Einwohnergemeinde Rüdtligen-Alchenflüh,
 29. Einwohnergemeinde Rüegsau,
 30. Einwohnergemeinde Rumendingen,
-
 31. Einwohnergemeinde Rüti bei Lyssach,
 32. Einwohnergemeinde Schangnau,
 33. Einwohnergemeinde Signau,
@@ -1617,25 +1702,25 @@ Einwohnergemeinde Belp,
 Einwohnergemeinde Bern,
 
 10. Einwohnergemeinde Biglen,
-11. Einwohnergemeinde Bleiken bei Oberdiessbach,
+11. … [Aufgehoben am 6. 11. 2013]
 12. Einwohnergemeinde Bolligen,
 13. Einwohnergemeinde Bowil,
 14. Einwohnergemeinde Bremgarten bei Bern,
 15. Einwohnergemeinde Brenzikofen,
-16. Einwohnergemeinde Büren zum Hof,
+16. … [Aufgehoben am 6. 11. 2013]
 17. Einwohnergemeinde Clavaleyres,
 18. Einwohnergemeinde Diemerswil,
 19. Einwohnergemeinde Deisswil bei Münchenbuchsee,
-20. Einwohnergemeinde Etzelkofen,
+20. … [Aufgehoben am 6. 11. 2013]
 21. Einwohnergemeinde Fraubrunnen,
 22. Einwohnergemeinde Ferenbalm,
+
 23. Einwohnergemeinde Frauenkappelen,
 24. Einwohnergemeinde Freimettigen,
 25. Einwohnergemeinde Gelterfingen,
 26. Einwohnergemeinde Gerzensee,
 27. Einwohnergemeinde Golaten,
-
-28. Einwohnergemeinde Grafenried,
+28. … [Aufgehoben am 6. 11. 2013]
 29. Einwohnergemeinde Grosshöchstetten,
 30. Einwohnergemeinde Guggisberg,
 31. Einwohnergemeinde Gurbrü,
@@ -1656,7 +1741,7 @@ Einwohnergemeinde Bern,
 46. Einwohnergemeinde Kriechenwil,
 47. Einwohnergemeinde Landiswil,
 48. Einwohnergemeinde Laupen,
-49. Einwohnergemeinde Limpach,
+49. … [Aufgehoben am 6. 11. 2013]
 50. Einwohnergemeinde Linden,
 51. Einwohnergemeinde Lohnstorf,
 52. Einwohnergemeinde Mattstetten,
@@ -1666,18 +1751,18 @@ Einwohnergemeinde Bern,
 56. Einwohnergemeinde Mühleberg,
 57. Einwohnergemeinde Mühledorf (BE),
 58. Einwohnergemeinde Mühlethurnen,
-59. Einwohnergemeinde Mülchi,
+59. … [Aufgehoben am 6. 11. 2013]
 60. Einwohnergemeinde Münchenbuchsee,
-61. Einwohnergemeinde Münchringen,
+61. … [Aufgehoben am 13. 11. 2013]
 62. Einwohnergemeinde Münchenwiler,
 63. Einwohnergemeinde Münsingen,
 64. Einwohnergemeinde Muri bei Bern,
+
 65. Einwohnergemeinde Neuenegg,
 66. Einwohnergemeinde Niederhünigen,
 67. Einwohnergemeinde Niedermuhlern,
 68. Einwohnergemeinde Noflen,
 69. Einwohnergemeinde Oberbalm,
-
 70. Einwohnergemeinde Oberdiessbach,
 71. Einwohnergemeinde Oberhünigen,
 72. Einwohnergemeinde Oberthal,
@@ -1689,8 +1774,8 @@ Einwohnergemeinde Bern,
 78. Einwohnergemeinde Rümligen,
 79. Einwohnergemeinde Rüschegg,
 80. ... [Aufgehoben am 5. 8. 2008]
-81. Einwohnergemeinde Schalunen,
-82. Einwohnergemeinde Scheunen,
+81. … [Aufgehoben am 6. 11. 2013]
+82. … [Aufgehoben am 13. 11. 2013]
 83. Einwohnergemeinde Schlosswil,
 84. Einwohnergemeinde Stettlen,
 85. Einwohnergemeinde Tägertschi,
@@ -1706,7 +1791,7 @@ Einwohnergemeinde Bern,
 95. Einwohnergemeinde Wileroltigen,
 96. Einwohnergemeinde Wohlen bei Bern,
 97. Einwohnergemeinde Worb,
-98. Einwohnergemeinde Zauggenried,
+98. … [Aufgehoben am 6. 11. 2013]
 99. Einwohnergemeinde Zäziwil,
 100. Einwohnergemeinde Zollikofen,
 101. Einwohnergemeinde Zuzwil (BE).
@@ -1714,32 +1799,60 @@ Einwohnergemeinde Bern,
 5. Deutschsprachige Verwaltungsregion Oberland:
 
 a) Verwaltungskreis Thun
-1. Einwohnergemeinde Amsoldingen,
-2. Einwohnergemeinde Blumenstein,
-3. Einwohnergemeinde Buchholterberg,
-4. Einwohnergemeinde Burgistein,
-5. Einwohnergemeinde Eriz,
-6. Einwohnergemeinde Fahrni,
-7. Einwohnergemeinde Forst-Längenbühl, [Fassung vom 5. 8. 2008]
-8. Einwohnergemeinde Gurzelen,
-9. Einwohnergemeinde Heiligenschwendi,
+1.
+
+Einwohnergemeinde Amsoldingen,
+
+2.
+
+Einwohnergemeinde Blumenstein,
+
+3.
+
+Einwohnergemeinde Buchholterberg,
+
+4.
+
+Einwohnergemeinde Burgistein,
+
+5.
+
+Einwohnergemeinde Eriz,
+
+6.
+
+Einwohnergemeinde Fahrni,
+
+7.
+
+Einwohnergemeinde Forst-Längenbühl, [Fassung vom 5. 8. 2008]
+
+8.
+
+Einwohnergemeinde Gurzelen,
+
+9.
+
+Einwohnergemeinde Heiligenschwendi,
+
 10. Einwohnergemeinde Heimberg,
 11. Einwohnergemeinde Hilterfingen,
-12. Einwohnergemeinde Höfen,
+12. … [Aufgehoben am 6. 11. 2013]
 13. Einwohnergemeinde Homberg,
 14. Einwohnergemeinde Horrenbach-Buchen,
-15. Einwohnergemeinde Kienersrüti,
+15. … [Aufgehoben am 6. 11. 2013]
 16. ... [Aufgehoben am 5. 8. 2008]
-17. Einwohnergemeinde Niederstocken,
+17. … [Aufgehoben am 6. 11. 2013]
 18. Einwohnergemeinde Oberhofen am Thunersee,
 19. Einwohnergemeinde Oberlangenegg,
-20. Einwohnergemeinde Oberstocken,
+20. … [Aufgehoben am 6. 11. 2013]
 21. Einwohnergemeinde Pohlern,
 22. Einwohnergemeinde Reutigen,
 23. Einwohnergemeinde Schwendibach,
 24. Einwohnergemeinde Seftigen,
 25. Einwohnergemeinde Sigriswil,
 26. Einwohnergemeinde Steffisburg,
+26a. Einwohnergemeinde Stocken-Höfen [Eingefügt am 6. 11. 2013]
 27. Einwohnergemeinde Teuffenthal (BE),
 28. Einwohnergemeinde Thierachern,
 29. Einwohnergemeinde Thun,
@@ -1782,7 +1895,7 @@ d) Verwaltungskreis Interlaken-Oberhasli
 3. Einwohnergemeinde Brienz (BE),
 4. Gemischte Gemeinde Brienzwiler,
 5. Einwohnergemeinde Därligen,
-6. Einwohnergemeinde Gadmen,
+6. … [Aufgehoben am 6. 11. 2013]
 7. Einwohnergemeinde Grindelwald,
 8. Einwohnergemeinde Gsteigwiler,
 9. Einwohnergemeinde Gündlischwand,
@@ -1816,7 +1929,6 @@ BAG 95–116, in Kraft am 1. 1. 1996
 19.2.1997 V
 BAG 97–27, in Kraft am 1. 7. 1996
 1.12.1999 G
-
 über die Finanzkontrolle, BAG 00–29 (Art. 30), in Kraft am 1. 1. 2001
 30.1.2001 GRB
 BAG 01–54, in Kraft am 1. 10. 2001
@@ -1829,6 +1941,7 @@ BAG 03–111, in Kraft am 1. 1. 2004
 26.6.2003 G
 betreffend die Einführung des Schweizerischen Strafgesetzbuches, BAG 03–112 (II), in Kraft am 1. 1.
 2004
+
 26.11.2003 GRB
 BAG 03–116, in Kraft am 1. 1. 2004
 14.4.2003 G
@@ -1868,7 +1981,6 @@ Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
-
 BAG 08–104, in Kraft am 1. 1. 2010
 5.8.2008 GRB
 BAG 08–105, in Kraft am 1. 1. 2009
@@ -1881,6 +1993,7 @@ BAG 09–98, in Kraft am 1. 11. 2009
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2010 bzw. 1. 1. 2011 (Art. 39a und 50);RRB Nr. 591 vom 21. 4. 2010; BAG 10–44
+
 11.8.2009 GRB
 BAG 09–79, in Kraft am 1. 1. 2010
 2.9.2009 EG
@@ -1903,3 +2016,7 @@ BAG 12–7, in Kraft am 1. 1. 2012
 Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
 7.11.2012 G
 BAG 12–103, in Kraft am 1. 1. 2013
+6.11.2013 G
+BAG 13–97, in Kraft am 1. 1. 2014
+13.11.2013 G
+über die politischen Rechte, BAG 13–100 (II.), in Kraft am 1. 1. 2014
