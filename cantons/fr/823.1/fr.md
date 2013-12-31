@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18950/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 8 septembre 2005
 
 sur l’aide et les soins à domicile (LASD)
-
 Le Grand Conseil du canton de Fribourg
 Vu l’article 68 de la Constitution du canton de Fribourg du 16 mai 2004 ;
 Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie ;
@@ -27,11 +26,15 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Objet
+
 La présente loi régit l’organisation et le financement de l’aide et des soins à
 domicile.
 Art. 2
+
 But
+
 La présente loi a pour but d’offrir à toute personne malade, handicapée ou
 nécessitant un soutien ou une surveillance, indépendamment de sa situation
 économique et sociale, la possibilité de continuer à vivre dans son
@@ -59,6 +62,7 @@ Art. 3
 
 Prestations
 a) En général
+
 Les prestations accordées en vertu de la présente loi comprennent :
 a) l’indemnité forfaitaire ;
 b) l’aide et les soins à domicile ;
@@ -88,9 +92,7 @@ nécessaires au maintien à domicile.
 2 La liste des prestations obligatoires est établie dans le règlement
 d’exécution.
 Art. 6
-
 d) Autres mesures
-
 Les autres mesures de maintien à domicile, fournies par des institutions de
 santé, comprennent en particulier les prestations aux personnes atteintes de
 2
@@ -107,6 +109,7 @@ Art. 7
 
 Autorités d’application
 a) En général
+
 Les autorités d’application sont :
 a) les communes ;
 b) les commissions de district ;
@@ -117,8 +120,6 @@ d) le Conseil d’Etat.
 Art. 8
 
 b) Communes
-
-1
 
 Les communes se réunissent en association (ci-après : association de
 communes) groupant l’ensemble des communes d’un district, voire
@@ -136,6 +137,8 @@ de soins à domicile.
 l’octroi de l’indemnité forfaitaire et font, à l’intention du Conseil d’Etat,
 une proposition unique sur le montant de cette indemnité qui, en principe,
 est régulièrement adaptée au coût de la vie.
+1
+
 Art. 9
 
 c) Commissions de district
@@ -145,7 +148,6 @@ c) Commissions de district
 a) elle élabore le règlement concernant l’octroi de l’indemnité forfaitaire
 et fait, à l’intention de l’association de communes, une proposition sur
 le montant de cette indemnité ;
-
 3
 
 Aide et soins à domicile – L
@@ -162,6 +164,7 @@ ressortissent pas à une autre autorité.
 3 Le détail de ses compétences, sa composition et son organisation sont
 fixés par le Conseil d’Etat.
 4 Une commission peut être instituée pour un ou plusieurs districts.
+
 Art. 10
 
 d) Direction
@@ -186,7 +189,9 @@ devant être rendues anonymes conformément à l’article 16 de la loi du
 g) elle peut également confier des mandats spécifiques à un organe faîtier
 ou à un tiers.
 Art. 11
+
 e) Conseil d’Etat
+
 Le Conseil d’Etat a les attributions suivantes :
 a) il fixe le tarif applicable en matière d’aide à domicile ;
 b) il approuve les conventions conclues entre les services et les assureurs
@@ -212,7 +217,9 @@ d’aide et de soins à domicile.
 CHAPITRE 3
 Subventions et financement
 Art. 13
+
 Indemnité forfaitaire
+
 Les communes paient l’indemnité forfaitaire prévue à l’article 4. La
 répartition de la charge financière de l’indemnité forfaitaire entre les
 communes se fait conformément aux statuts de l’association.
@@ -249,6 +256,7 @@ e) appliquer les conditions cadres d’exploitation arrêtées par la Direction 
 f) répondre, compte tenu de la planification sanitaire cantonale, aux
 besoins de la population en matière de maintien à domicile.
 2…
+
 Art. 15
 
 b) Mandats de prestations
@@ -268,13 +276,11 @@ aa) Aide et soins à domicile
 l’article 8 al. 3 est pris en charge par les communes.
 2 L’Etat alloue aux services mandatés des subventions pour les frais du
 personnel exécutant les prestations définies à l’article 5. Le taux de
-subvention est de 35 %.
+subvention est de 30 %.
 3 Les modalités de calcul de la subvention sont définies dans le règlement
 d’exécution.
 Art. 17
-
 bb) Autres mesures
-
 Pour les institutions de santé fournissant les autres mesures de maintien à
 domicile, l’Etat alloue des montants forfaitaires au titre de subvention. Les
 subventions prévues tiennent compte des prestations fixées dans le mandat,
@@ -297,25 +303,26 @@ conformément à l’article 10 let. g.
 
 Aide et soins à domicile – L
 
-Art. 20
-
 823.1
 
+Art. 20
 Tarifs
-
 Les tarifs de l’aide à domicile sont fixés en fonction du revenu et de la
 fortune des bénéficiaires de prestations, de telle façon que leur participation
 soit économiquement supportable.
 CHAPITRE 4
 Voies de droit
 Art. 21
-1 Les décisions des commissions de district doivent être motivées et
+Les décisions des commissions de district doivent être motivées et
 notifiées par écrit à la personne intéressée dans un délai de nonante jours
 dès le dépôt de la demande, en indiquant la voie ordinaire de recours et le
 délai pour l’utiliser. Elles sont sujettes à réclamation auprès de la
 commission, dans les trente jours dès leur communication.
+1
+
 2 Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
 3 Les décisions prises par les autres autorités d’application peuvent faire
+
 l’objet d’un recours, conformément au code de procédure et de juridiction
 administrative.
 CHAPITRE 5

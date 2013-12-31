@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18950/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 8. September 2005
 
 über die Hilfe und Pflege zu Hause (HPflG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 68 der Verfassung des Kantons Freiburg vom 16.
 Mai 2004;
@@ -29,13 +28,13 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Gegenstand
+
 Dieses Gesetz regelt die Organisation und die Finanzierung der Hilfe und
 Pflege zu Hause.
 Art. 2
-
 Zweck
-
 Das Gesetz soll es jeder kranken, behinderten oder einer Unterstützung
 oder Überwachung bedürfenden Person ermöglichen, unabhängig von ihrer
 wirtschaftlichen und sozialen Lage so lange als möglich in ihrem
@@ -62,6 +61,7 @@ Art. 3
 
 Leistungen
 a) Allgemein
+
 Die aufgrund des Gesetzes gewährten Leistungen umfassen:
 a) die Pauschalentschädigung;
 b) die Hilfe und Pflege zu Hause;
@@ -72,11 +72,8 @@ Die Pauschalentschädigung ist eine finanzielle Hilfe an Angehörige und
 Nahestehende, die einer hilflosen Person langfristig und regelmässig Hilfe
 in bedeutendem Umfang leisten, so dass sie zu Hause leben kann.
 Art. 5
-
 c) Hilfe und Pflege zu Hause
-
 1 Die Hilfe und die Pflege zu Hause sind Leistungen sozialmedizinischer
-
 Art, die keine institutionelle Infrastruktur erfordern und dank denen eine
 Person in ihrem gewohnten Umfeld verbleiben kann. Im Besonderen
 handelt es sich um die folgenden Leistungen:
@@ -99,12 +96,10 @@ Ausführungsreglement erstellt.
 
 Hilfe und Pflege zu Hause – G
 
-Art. 6
-
 823.1
 
+Art. 6
 d) Weitere Massnahmen
-
 Die weiteren Massnahmen für den Verbleib zu Hause, die von Institutionen
 des Gesundheitswesens erteilt werden, umfassen insbesondere Leistungen
 für Personen mit besonderen chronischen Krankheiten, namentlich für
@@ -115,6 +110,7 @@ Art. 7
 
 Vollzugsbehörden
 a) Allgemein
+
 Die Vollzugsbehörden sind:
 a) die Gemeinden;
 b) die Bezirkskommissionen;
@@ -123,12 +119,8 @@ d) der Staatsrat.
 1) Heute: Direktion für Gesundheit und Soziales.
 
 Art. 8
-
 b) Gemeinden
-
-1
-
-Die Gemeinden schliessen sich in einem Verband zusammen (der
+1 Die Gemeinden schliessen sich in einem Verband zusammen (der
 Gemeindeverband), der alle Gemeinden eines Bezirks oder mehrerer
 Bezirke umfasst, um die Deckung des Bedarfs der Bevölkerung auf dem
 Gebiet der Hilfe und Pflege zu Hause zu gewährleisten. Sie können auch
@@ -169,6 +161,7 @@ Zuständigkeitsbereich einer anderen Behörde fallen.
 3 Im Einzelnen werden ihre Kompetenzen, ihre Zusammensetzung und ihre
 Organisation vom Staatsrat festgesetzt.
 4 Eine Kommission kann für einen oder mehrere Bezirke eingesetzt werden.
+
 Art. 10
 
 d) Direktion
@@ -223,7 +216,6 @@ bilden einen kantonalen Dachverband.
 Dieses Dachorgan ist der vorrangige Ansprechpartner der Direktion,
 namentlich für die Bestimmung der Rahmenbedingungen für den Betrieb
 der Dienste für Hilfe und Pflege zu Hause.
-
 2
 
 3. KAPITEL
@@ -277,6 +269,7 @@ kantonalen
 Gesundheitsplanung dem Bedarf der Bevölkerung auf dem Gebiet der
 Versorgung zu Hause.
 2…
+
 Art. 15
 
 b) Leistungsaufträge
@@ -295,8 +288,8 @@ aa) Hilfe und Pflege zu Hause
 1 Der Betriebskostenüberschuss der nach Artikel 8 Abs. 3 beauftragten
 Dienste wird von den Gemeinden übernommen.
 2 Der Staat gewährt den beauftragten Diensten Beiträge an die Kosten des
-Personals, das die Leistungen nach Artikel 5 ausführt. Der Beitragsansatz
-beträgt 35 %.
+Personals, das die Leistungen nach Artikel 5 ausführt. Der Beitragssatz
+beträgt 30 %.
 3
 Die
 Modalitäten
@@ -310,12 +303,10 @@ Ausführungsreglement festgelegt.
 
 Hilfe und Pflege zu Hause – G
 
-Art. 17
-
 823.1
 
+Art. 17
 bb) Weitere Massnahmen
-
 Für die Institutionen des Gesundheitswesens, die weitere Massnahmen für
 den Verbleib zu Hause erteilen, gewährt der Staat eine Subvention in Form
 von Pauschalbeträgen. Die vorgesehenen Beiträge berücksichtigen die im
@@ -364,7 +355,9 @@ Hilfe und Pflege zu Hause – G
 5. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 22
+
 Übergangsbestimmung
+
 Die Gemeinden müssen sich innerhalb von drei Jahren ab dem Inkrafttreten
 des Gesetzes gemäss den Anforderungen von Artikel 8 Abs. 1 organisieren.
 Art. 23
