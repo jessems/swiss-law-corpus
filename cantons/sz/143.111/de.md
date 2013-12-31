@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/85664/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ und der Staatskanzlei 1
 (Vom 11. September 2007)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 29 der Verordnung über die Organisation des Regierungsrates und
-der kantonalen Verwaltung vom 27. November 1986, 2
+gestützt auf § 29 des Regierungs- und Verwaltungsorganisationsgesetzes vom
+27. November 1986,2
 
 beschliesst:
 
@@ -47,17 +47,17 @@ g) Gesundheit, Spitäler und Krankenversicherung,
 h) Verkehr mit Lebensmitteln, Giften und umweltgefährdenden Stoffen,
 i) Bio- und Gentechnologie,
 j) Tierschutz, Tierseuchenbekämpfung und Fleischhygiene.
-§3
+§34
 
 3. Volkswirtschaftsdepartement
 
 Dem Volkswirtschaftsdepartement sind folgende Aufgaben zugeteilt:
 a) Arbeitsmarkt, Arbeitsbedingungen, Arbeitslosenversicherung,
-b) Gewerbeaufsicht, Eichwesen, Konsumentenschutz,
+b) Gewerbeaufsicht, Eichwesen, Konsumentenschutz, Risikosportarten,
 c) Wirtschaftsförderung, Regionalpolitik, Tourismus, Wirtschaftsdaten,
 d) Handelsregister,
 e) Passbüro,
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -72,6 +72,7 @@ l) Raumplanung,
 m) Koordination der Baubewilligungsverfahren,
 n) Wohnbauförderung, Mietwesen, Grundstückerwerb durch Personen im Ausland,
 o) wirtschaftliche Landesversorgung.
+
 §4
 
 4. Bildungsdepartement
@@ -90,7 +91,8 @@ j) Denkmalpflege, Archäologie,
 k) Kulturförderung und Kulturgüterschutz,
 l) Archive und Bibliotheken,
 m) Bundesbriefmuseum.
-§54
+
+§55
 
 5. Sicherheitsdepartement
 
@@ -157,6 +159,7 @@ g) Fuss- und Wanderwege,
 h) Elementarschäden,
 i) Wassernutzung und Hochwasserschutz,
 j) amtliche Vermessung und Geoinformation.
+
 II. Gliederung
 §9
 1
@@ -165,7 +168,7 @@ II. Gliederung
 
 Die Staatskanzlei ist dem Landammann unterstellt.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -179,7 +182,7 @@ Kanzlei,
 Information und Kommunikation,
 Drucksachen- und Materialverwaltung.
 
-§ 10 5
+§ 10 6
 
 2. Departement des Innern
 
@@ -194,7 +197,7 @@ c) Anstalten:
 - Ausgleichskasse,
 - IV-Stelle,
 - Laboratorium der Urkantone (Konkordatsanstalt).
-§ 11 6
+§ 11 7
 
 3. Volkswirtschaftsdepartement
 
@@ -227,15 +230,12 @@ b) Ämter:
 - Kantonsschule Kollegium Schwyz,
 - Kantonsschule Ausserschwyz,
 - Teilschule Schwyz der Pädagogischen Hochschule Zentralschweiz.
+- Amt für Berufs- und Studienberatung,
+- Amt für Kultur.
 4
 
 143.111
--
-
-Amt für Berufs- und Studienberatung,
-Amt für Kultur.
-
-§ 13 7
+§ 13 8
 
 5. Sicherheitsdepartement
 
@@ -287,56 +287,57 @@ a) Stabstelle:
 b) Ämter:
 - Amt für Umweltschutz,
 - Amt für Natur, Jagd und Fischerei,
-SRSZ 1.2.2013
+- Amt für Wald und Naturgefahren,
+- Amt für Wasserbau,
+- Amt für Vermessung und Geoinformation.
+SRSZ 1.1.2015
 
 5
 
 143.111
--
-
-Amt für Wald und Naturgefahren,
-Amt für Wasserbau,
-Amt für Vermessung und Geoinformation.
-
 III. Schlussbestimmungen
 § 17
 
 1. Aufhebung bisherigen Rechts
 
 Die Verordnung über die Aufgaben und die Gliederung der Departemente und
-der Staatskanzlei vom 16. Juni 1992 8 wird aufgehoben.
+der Staatskanzlei vom 16. Juni 19929 wird aufgehoben.
 § 18
 
 2. Veröffentlichung, Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2008 in Kraft. 9
-Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
+
+Diese Verordnung tritt am 1. Juli 2008 in Kraft.10
+Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
 
 1
 
 GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a), vom 7. Dezember 2010
-(Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS
-23-69b).
+(Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 2369b), vom 29. Oktober 2013 (GS 23-88) und vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97).
 2
 SRSZ 143.110.
 3
 Bst. b in der Fassung vom 18. Dezember 2012.
 4
-Bst. k in der Fassung vom 26. März 2013.
+Bst. b in der Fassung vom 29. Oktober 2013.
 5
-Bst. b in der Fassung vom 18. Dezember 2012.
+Bst. k in der Fassung vom 26. März 2013.
 6
-Bst. b in der Fassung vom 18. Juni 2008.
+Bst. b in der Fassung vom 18. Dezember 2012.
 7
-Bst. b in der Fassung vom 7. Dezember 2010.
+Bst. b in der Fassung vom 18. Juni 2008.
 8
-GS 18-237.
+Bst. b in der Fassung vom 7. Dezember 2010.
 9
-Abl 2007 1712; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323), vom
-7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar
-2013 (Abl. 2012 2958) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft
-getreten.
+GS 18-237.
+10
+Abl 2007 1712; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7.
+Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar
+2013 (Abl. 2012 2958), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 29.
+Oktober 2013 am 1. Januar 2014 (Abl 2013 2546) und vom 17. Dezember 2013 am 1. Januar
+2014 (Abl 2013 2974) in Kraft getreten.
 
 6
