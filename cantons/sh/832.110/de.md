@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.110"
 title: "Dekret über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/71630/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/71632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14173"
 format: "pdf"
 ---
@@ -122,52 +122,47 @@ nach Weisung der AHV-Ausgleichskasse alle Aufgaben wahrnehmen, die den Gemeinden
 3 … 13)
 4 Der Regierungsrat regelt die Aufsicht sowie die Einzelheiten des
 Vollzuges auf dem Verordnungswege.
-14)
-
 § 8a
-1
-Die Summe der pro Jahr ausbezahlten Beiträge des Kantons und Verfügbare
-der Gemeinden an die Prämienverbilligung entspricht 80 Prozent Beitragssumme
-des Bundesbeitrages nach Art. 66 KVG.
-2
-Beiträge zur Finanzierung von Prämienausständen und anderen
-Kosten im Sinne von Art. 64a KVG bzw. § 26a ff. dieses Dekrets
-werden an die Beitragssumme gemäss Abs. 1 angerechnet.
+
+17)
+
 § 9
-1 Anspruch auf Prämienverbilligung haben Personen mit steuer- Persönliche
+1
+Anspruch auf Prämienverbilligung haben Personen mit steuer- Persönliche
 rechtlichem Wohnsitz im Kanton, die durch die Prämien der obliga- Voraussetzungen
 torischen Krankenversicherung stark belastet sind, sowie analog
 belastete Personen gemäss Art. 65a KVG, welche der Versicherungspflicht gemäss KVG unterliegen und einem vom Bund aner6)
 kannten Versicherer angehören.
-2 Gemeinsam besteuerte Personen haben einen gemeinschaftlichen Anspruch. Kinder und Jugendliche bis zum vollendeten 20.
+2
+Gemeinsam besteuerte Personen haben einen gemeinschaftlichen Anspruch. Kinder und Jugendliche bis zum vollendeten 20.
 Altersjahr haben in der Regel einen gemeinschaftlichen Anspruch
 mit den Eltern. In begründeten Fällen, insbesondere bei nachgewiesener wirtschaftlicher Unabhängigkeit von den Eltern, kann ab
+dem vollendeten 18. Altersjahr ein eigener Anspruch geltend ge8)
+macht werden.
+3 Für die Berechtigung massgeblich sind in der Regel die persönlichen Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird. In besonderen Fällen, insbesondere bei Beitragsberechtigten im Sinne von § 19 und § 20,
+kann ein anderer Stichtag als massgeblich anerkannt werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 3
 
 832.110
 
 Dekret über den Vollzug des Krankenversicherungsgesetzes
-dem vollendeten 18. Altersjahr ein eigener Anspruch geltend ge8)
-macht werden.
-3
-Für die Berechtigung massgeblich sind in der Regel die persönlichen Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird. In besonderen Fällen, insbesondere bei Beitragsberechtigten im Sinne von § 19 und § 20,
-kann ein anderer Stichtag als massgeblich anerkannt werden.
-4 Asylsuchende und vorläufig Aufgenommene, deren Krankenversicherung durch den Bund gewährleistet wird, haben keinen Anspruch auf Prämienverbilligung nach diesem Dekret.
-15)
+4
+Asylsuchende und vorläufig Aufgenommene, deren Krankenversicherung durch den Bund gewährleistet wird, haben keinen Anspruch auf Prämienverbilligung nach diesem Dekret.
+
+18)
 
 Wirtschaftliche
 Voraussetzungen
 
 § 10
-Ein Anspruch auf Prämienverbilligung kann geltend gemacht werden, wenn die anrechenbaren Prämien der obligatorischen Krankenversicherung einen vom Regierungsrat nach Massgaben der
-verfügbaren Mittel gemäss § 8a dieses Dekrets festgelegten Anteil
-des anrechenbaren Einkommens übersteigen.
-15)
+Ein Anspruch auf Prämienverbilligung kann geltend gemacht werden, wenn die anrechenbaren Prämien der obligatorischen Krankenpflegeversicherung 15 % des anrechenbaren Einkommens
+übersteigen (Art. 1 Abs. 2 Krankenversicherungsgesetz).
+18)
 
 Anrechenbare
 Prämien
@@ -178,27 +173,36 @@ Einkommen
 4
 
 § 11
-Die anrechenbaren Prämien entsprechen den vom Bund für die
-Berechnung der Ergänzungsleistungen im Kanton Schaffhausen
-festgelegten Durchschnittsprämien.
+1 Die anrechenbaren Prämien entsprechen den folgenden Anteilen
+der vom Bund für die Ergänzungsleistungen zur AHV / IV im Kanton Schaffhausen festgelegten Durchschnittsprämien:
+a) 85 % der Durchschnittsprämien bei Personen ab dem 26. Altersjahr sowie bei Kindern bis zum vollendeten 18. Altersjahr;
+b) 75 % der Durchschnittsprämien bei Personen vom 19. bis zum
+vollendeten 25. Altersjahr.
 § 12
 1 Als anrechenbares Einkommen gilt das Reineinkommen nach
 kantonalem Steuerrecht, korrigiert um die nachfolgenden Elemen15)
 te:
-a) Grund-Abzug Fr. 15’000 bei Haushalten mit Kindern bis zum
-vollendeten 20. Altersjahr, die mit den Eltern einen gemeinschaftlichen Anspruch haben, bzw. Fr. 7’500 bei den übrigen
+18)
+Grund-Abzug Fr. 16'000 bei Haushalten mit Kindern bis zum
+a)
+vollendeten 20. Altersjahr, die mit den Eltern einen gemeinschaftlichen Anspruch haben, bzw. Fr. 8'000 bei den übrigen
 Haushalten;
-b) Entlastungsabzug gemäss Art. 37 Abs. 1 Bst. d des kantonalen
-16)
-Steuergesetzes
-(einheitliche Anwendung der Ansätze gemäss Ziffer 1 auch für Nicht-Rentner, Anrechnung der Ansätze
-für Paare auch für Alleinerziehende);
-c) Zuschlag 10 % des nach kantonalem Recht steuerpflichtigen
+b) Entlastungsabzug gemäss Art. 37 Abs. 1 Bst. d des kantona16)
+len Steuergesetzes
+(einheitliche Anwendung der Ansätze
+gemäss Ziffer 1 auch für Nicht-Rentner, Anrechnung der Ansätze für Paare auch für Alleinerziehende);
+18)
+c)
+Zuschlag 15 % des nach kantonalem Recht steuerpflichtigen
 Vermögens;
-d) Aufrechnung allfälliger Negativsaldi der Einkünfte aus Grundeigentum, wenn die Gesamtkosten für Unterhalt und Verwaltung
-von Grundeigentum die Brutto-Mieterträge übersteigen;
+d) Aufrechnung allfälliger Negativsaldi der Einkünfte aus Grundeigentum, wenn die Gesamtkosten für Unterhalt und Verwaltung von Grundeigentum die Brutto-Mieterträge übersteigen;
 e) Aufrechnung allfälliger Abzüge für Einlagen in die gebundene
-Selbstvorsorge sowie für Zuwendungen an gemeinnützige Organisationen und politische Parteien.
+Selbstvorsorge sowie für Zuwendungen an gemeinnützige
+Organisationen und politische Parteien.
+2
+Massgebend sind die definitiven Steuerwerte für das zweite oder
+– bei deren Fehlen – das dritte dem Zahlungsjahr vorangehende
+Jahr.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -206,14 +210,11 @@ Dekret über den Vollzug des Krankenversicherungsgesetzes
 
 832.110
 
-2
-Massgebend sind die definitiven Steuerwerte für das zweite oder
-– bei deren Fehlen – das dritte dem Zahlungsjahr vorangehende
-Jahr.
 3
 Liegen zum Zeitpunkt der Beitragsberechnung keine Werte gemäss Absatz 2 vor, wird auf die letzten verfügbaren provisorischen
 Werte abgestellt.
-4 Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten zugesprochen wurden, können Rückforderungen bzw. Nachzahlungen erfolgen, wenn die später festgelegten definitiven Steuerdaten erheblich abweichen. Der Regierungsrat regelt die Einzelheiten.
+4
+Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten zugesprochen wurden, können Rückforderungen bzw. Nachzahlungen erfolgen, wenn die später festgelegten definitiven Steuerdaten erheblich abweichen. Der Regierungsrat regelt die Einzelheiten.
 
 § 13
 Die Höhe der Beiträge entspricht der Differenz zwischen den an- Höhe der
@@ -224,15 +225,15 @@ zentsatz des anrechenbaren Einkommens.
 ausbezahlt
 3 Unter Vorbehalt von § 19 werden maximal 65 Prozent der anre15)
 chenbaren Prämien erstattet.
-4
-Auf Leistungen, die nach diesem Dekret ausgerichtet werden,
+4 Auf Leistungen, die nach diesem Dekret ausgerichtet werden,
 sind weder Vergütungs- noch Verzugszinsen geschuldet.
 1
 
 8)
 
 § 14
-1 Die kantonale Steuerbehörde stellt der AHV-Ausgleichskasse die Ermittlung der
+1
+Die kantonale Steuerbehörde stellt der AHV-Ausgleichskasse die Ermittlung der
 zur Ermittlung der Beitragsberechtigung benötigten Steuer- und Beitragsberechtigung
 Personendaten derjenigen Personen, die nach ihrem Kenntnisstand Anspruch auf Prämienverbilligung haben, zur Verfügung. So
 weit erforderlich kann sie dazu andere betroffenen Stellen des
@@ -246,83 +247,76 @@ erforderlichen Angaben durch die Versicherten nicht innert der angesetzten Frist
 
 § 15
 1 Personen, die aufgrund der vorhandenen Steuerdaten im Verfah- Antragsren gemäss § 14 nicht berücksichtigt wurden und einen Anspruch verfahren
+geltend machen wollen, müssen bei der AHV-Ausgleichskasse ein
+Antragsformular einfordern.
+2 Die Anträge sind innerhalb der durch Verordnung des Regierungsrates festgelegten Frist samt den benötigten Beilagen bei der
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 5
 
 832.110
 
 Dekret über den Vollzug des Krankenversicherungsgesetzes
-geltend machen wollen, müssen bei der AHV-Ausgleichskasse ein
-Antragsformular einfordern.
-2
-Die Anträge sind innerhalb der durch Verordnung des Regierungsrates festgelegten Frist samt den benötigten Beilagen bei der
 AHV-Ausgleichskasse einzureichen. Diese prüft die Unterlagen unter Beizug der Steuerbehörden.
-3 Wird innerhalb der gesetzten Frist kein Antrag eingereicht, ist der
+3
+Wird innerhalb der gesetzten Frist kein Antrag eingereicht, ist der
 Anspruch auf Prämienverbilligung verwirkt.
 8)
 
 Entscheid
-
-Auszahlung
-
-Auszahlung an
-Dritte
-
-Sonderfälle
-
-6
 
 § 16
 1 Über den Anspruch und die Höhe der Prämienverbilligung entscheidet die AHV-Ausgleichskasse mit Verfügung.
 2 Bei Anspruch auf Prämienverbilligung teilt sie den Anspruchsberechtigten die Höhe der Beiträge mit. Institutionen oder Personen,
 die eine Drittauszahlung gemäss § 19 beanspruchen, werden
 durch Zustellung einer Kopie der Verfügung informiert.
+18)
+
+Auszahlung
+
 § 17
-1
-Die Beiträge werden an die Versicherer der Beitragsberechtigten
+1 Die Beiträge werden an die Versicherer der Beitragsberechtigten
 überwiesen und von diesen dem Prämienkonto der Versicherten
-gutgeschrieben. Der Regierungsrat regelt die Einzelheiten und
-schliesst mit den Versicherern die nötigen Vereinbarungen ab.
+gutgeschrieben.
 2
-Solange die Voraussetzungen für eine Auszahlung gemäss Abs.
-1 nicht gegeben sind, werden die Beiträge direkt an eine durch die
-bezugsberechtigte Person bzw. deren Rechtsvertreter bezeichnete
-Zahlungsadresse ausbezahlt.
+Irrtümlich ausbezahlte Beiträge zugunsten von Personen, die
+nicht mehr beim entsprechenden Versicherer versichert sind, sowie Beiträge, welche die Höhe der Prämie übersteigen, sind der
+auszahlenden Stelle zurückzuerstatten.
+3
+In besonderen Fällen, wenn die Auszahlung an den Versicherer
+nicht möglich ist, kann die Auszahlung direkt an eine durch die bezugsberechtigte Person bzw. deren Rechtsvertretung bezeichnete
+Zahlungsadresse erfolgen.
 § 18
-1 Solange die Beiträge nicht an die Versicherer ausbezahlt werden,
-kann zur Gewährleistung einer zweckmässigen Mittelverwendung
-eine Auszahlung an Dritte im Einzelfall beantragt werden durch
-Behörden, Angehörige oder Dritte, welche die Prämien der Krankenversicherung bevorschussen.
-2 Die Krankenversicherer können eine Drittauszahlung im gleichen
-Sinne beantragen, wenn fällige Prämien für die obligatorische Versicherung einzelner Versicherter ausstehen.
-3 In der Regel muss die anspruchsberechtigte Person der Auszahlung an Dritte schriftlich zustimmen.
+
+17)
+
+18)
+
+Sozialhilfe 18)
+
 § 19
-1
-Bei Personen, die durch die öffentliche Sozialhilfe unterstützt
-werden, sowie bei Betagten und Behinderten, deren Bedürftigkeit
+Bei Personen, die durch die öffentliche Sozialhilfe unterstützt werden, können auf Antrag der zuständigen Sozialhilfebehörden die
+effektiv bezahlten Grundprämien erstattet werden, soweit sie die
+vom Bund für die Berechnung der Ergänzungsleistungen im Kanton Schaffhausen festgelegten Durchschnittsprämien nicht übersteigen.
+18)
+
+Ergänzungsleistungen
+
+6
+
+§ 20
+Die Beitragszahlungen an Personen, die Ergänzungsleistungen zur
+AHV / IV beziehen, richten sich nach den Vorgaben des Bundesrechts.
+
 Schaffhauser Rechtsbuch 1997
 
 Dekret über den Vollzug des Krankenversicherungsgesetzes
 
 832.110
 
-durch private Institutionen der Sozialhilfe (z. B. Pro Senectute, Pro
-Infirmis) im Einzelfall abgeklärt und nachgewiesen wird, können die
-effektiv bezahlten Grundprämien oder die Richtprämien vollumfänglich erstattet werden.
-2
-Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere
-eine Direktauszahlung der Beiträge an die Krankenversicherer
-bzw. an die Stellen, welche die Prämien nachgewiesenermassen
-bezahlen, vorsehen, um eine zweckentsprechende Mittelverwendung sicherzustellen.
-§ 20
-1 Personen, die Ergänzungsleistungen zur Alters-, Hinterlassenen- Ergänzungsund Invalidenversicherung (AHV/IV) beziehen, haben keinen eige- leistungen
-nen Anspruch auf Prämienverbilligung. Dieser geht auf die ELStelle über, die ihn unabhängig von § 13 in der Höhe der vollen
-Richtprämie direkt geltend macht.
-2 Der Regierungsrat regelt den Anspruch von Personen, die während des Jahres einen Anspruch auf Ergänzungsleistungen erwerben oder verlieren.
 6)
 
 § 21
@@ -334,37 +328,24 @@ nach Möglichkeit erreicht wird.
 12)
 Finanzierung
 ...
-2
-Der Kanton und die Gemeinden kommen für den bei ihnen anfallenden Verwaltungsaufwand auf.
+2 Der Kanton und die Gemeinden kommen für den bei ihnen anfallenden Verwaltungsaufwand auf.
 3 Der
 AHV-Ausgleichskasse werden die Durchführungskosten
 durch den Kanton vergütet. Der Regierungsrat regelt die Einzelheiten. Es kann ein fester Verwaltungskostenbeitrag, der sich nach
 den ausbezahlten Leistungen richtet, vereinbart werden.
 4 Der Kanton stellt der AHV-Ausgleichskasse die auszuzahlenden
 Beiträge vorschüssig zur Verfügung.
-5 Die Gemeinden überweisen dem Kanton 80 Prozent ihres Kostenanteils bis zum 30. September des Rechnungsjahres. Der
+5
+Die Gemeinden überweisen dem Kanton 80 Prozent ihres Kostenanteils bis zum 30. September des Rechnungsjahres. Der
 Restbetrag ist im Folgejahr, spätestens einen Monat nach erfolgter
 Schlussabrechnung, zu begleichen.
 1
 
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-7
-
-832.110
-
-Rückforderung
-
-Rechtsmittel
-
-Dekret über den Vollzug des Krankenversicherungsgesetzes
 § 23
-Leistungen, die zu Unrecht ausgerichtet wurden, sind durch die
+1
+Leistungen, die zu Unrecht ausgerichtet wurden, sind durch die Rückforderung
 AHV- Ausgleichskasse bei den Personen, Behörden oder Institutionen, welche sie bezogen haben, zurückzufordern.
-2
-Die Rückforderung verjährt innert eines Jahres ab dem Zeitpunkt,
+2 Die Rückforderung verjährt innert eines Jahres ab dem Zeitpunkt,
 in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt,
 spätestens jedoch fünf Jahre nach der Auszahlung.
 3 Bei gutem Glauben und gleichzeitigem Vorliegen einer grossen
@@ -372,17 +353,25 @@ Härte kann von der Rückforderung abgesehen werden. Die Vorschriften des Bundes
 4 Rückforderungen von zu Unrecht bezogenen Leistungen können
 14)
 mit fälligen Prämienverbilligungen verrechnet werden
-1
-
 § 24
-Gegen die Entscheide der AHV-Ausgleichskasse kann innert 30
+Gegen die Entscheide der AHV-Ausgleichskasse kann innert 30 Rechtsmittel
 Tagen seit der Mitteilung bei der AHV-Ausgleichskasse schriftlich
 und begründet Einsprache erhoben werden.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+7
+
+832.110
+
+Dekret über den Vollzug des Krankenversicherungsgesetzes
 2
 Gegen Einspracheentscheide der AHV-Ausgleichskasse kann innert 30 Tagen seit der Mitteilung beim Obergericht schriftlich und
 10)
 begründet Beschwerde erhoben werden (Art. 36a VRG).
-1
 
 Strafbestimmungen
 
@@ -402,28 +391,24 @@ IV. Zahlungsverzug der Versicherten 14)
 
 Zuständigkeiten
 
-8
-
 § 26a
 1 Die AHV-Ausgleichskasse des Kantons Schaffhausen nimmt in
 Ergänzung zu den Aufgaben gemäss Art. 8 Abs. 1 dieses Dekrets
 die nachfolgend genannten Aufgaben zum Vollzug von § 64a KVG
 wahr.
 2 In Bezug auf die Zusammenarbeit der involvierten Parteien sowie
-die Finanzierung der ausbezahlten Beträge und der VerwaltungsSchaffhauser Rechtsbuch 1997
-
-Dekret über den Vollzug des Krankenversicherungsgesetzes
-
-832.110
-
-kosten gelten die für den Vollzug der Prämienverbilligung massgeblichen Bestimmungen sinngemäss.
-3
-Der Regierungsrat bezeichnet die Revisionsstellen gemäss Art.
+die Finanzierung der ausbezahlten Beträge und der Verwaltungskosten gelten die für den Vollzug der Prämienverbilligung massgeblichen Bestimmungen sinngemäss.
+3 Der Regierungsrat bezeichnet die Revisionsstellen gemäss Art.
 64a Abs. 3 KVG.
 14)
 
+Meldepflichten
+
+8
+
 § 26b
-1 Die Versicherer melden der AHV-Ausgleichskasse unverzüglich Meldepflichten
+1
+Die Versicherer melden der AHV-Ausgleichskasse unverzüglich
 und unaufgefordert diejenigen versicherten Personen, gegen die
 sie im Betreibungsverfahren wegen ausstehender Prämien und
 Kostenbeteiligungen das Fortsetzungsbegehren stellen.
@@ -434,6 +419,13 @@ die Ergänzungsleistungen zur AHV/IV oder Erwerbsersatzleistungen für Alleinerz
 Bedürftigkeit gemäss der Sozialhilfegesetzgebung. Sie meldet der
 AHV-Ausgleichskasse die Personen, die wirtschaftliche Sozialhilfe
 beziehen.
+
+Schaffhauser Rechtsbuch 1997
+
+Dekret über den Vollzug des Krankenversicherungsgesetzes
+
+832.110
+
 14)
 
 § 26c
@@ -442,8 +434,7 @@ desrechtlich festgelegten Anteil der offenen Forderungen und offener
 Forderungen
 nimmt deren Rückzahlungen entgegen (Art. 64a Abs. 4 und 5
 KVG).
-2
-Der Kanton kann sich von den Krankenversicherern Verlustscheine abtreten lassen. Der Regierungsrat regelt die Einzelheiten.
+2 Der Kanton kann sich von den Krankenversicherern Verlustscheine abtreten lassen. Der Regierungsrat regelt die Einzelheiten.
 14)
 
 § 26d
@@ -461,29 +452,29 @@ nicht aufgeführt.
 Über die allfällige Übernahme von Forderungen, die auf Zahlungs- Übergangsausstände vor dem 1. Januar 2012 zurückgehen, entscheidet die bestimmung
 AHV-Ausgleichskasse nach Anhörung der Sozialhilfebehörde der
 Gemeinde.
+
+V. Schlussbestimmungen
+
+15)
+
+§ 27
+Die Verordnung über die Ausrichtung von Beiträgen zur Verbilli- Übergangsgung der Krankenversicherungsprämien von Personen mit Ergän- bestimmung
+zungsleistungen vom 19. Dezember 1995 gilt unabhängig von § 28
+bis zum 31. Dezember 1996.
+§ 28
+Dieses Dekret tritt rückwirkend auf den 1. Januar 1996 in Kraft. Es Inkrafttreten
+5)
+ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 9
 
 832.110
 
 Dekret über den Vollzug des Krankenversicherungsgesetzes
-
-V. Schlussbestimmungen 15)
-
-Übergangsbestimmung
-
-Inkrafttreten
-
-§ 27
-Die Verordnung über die Ausrichtung von Beiträgen zur Verbilligung der Krankenversicherungsprämien von Personen mit Ergänzungsleistungen vom 19. Dezember 1995 gilt unabhängig von § 28
-bis zum 31. Dezember 1996.
-§ 28
-Dieses Dekret tritt rückwirkend auf den 1. Januar 1996 in Kraft. Es
-5)
-ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
 1)
@@ -499,6 +490,8 @@ Fussnoten:
 14)
 15)
 16)
+17)
+18)
 
 10
 
@@ -522,5 +515,9 @@ Eingefügt durch D vom 31. Oktober 2011, in Kraft getreten am
 Fassung gemäss D vom 31. Oktober 2011, in Kraft getreten am
 1. Januar 2012 (Amtsblatt 2011, S. 1471).
 SHR 641.100.
+Aufgehoben durch D vom 2. Dezember 2013, in Kraft getreten am 1.
+Januar 2014 (Amtsblatt 2013, S. 1795).
+Fassung gemäss D vom 2. Dezember 2013, in Kraft getreten am 1.
+Januar 2014 (Amtsblatt 2013, S. 1795).
 
 Schaffhauser Rechtsbuch 1997
