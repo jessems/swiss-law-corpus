@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "412.2.12"
-title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
+title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg --> 433.12"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/29138/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6142"
 format: "pdf"
 ---
@@ -60,14 +60,14 @@ Art. 2
 1 Die Studierenden in der Grundausbildung bezahlen pro Semester folgende
 
 Studiengebühr:
-a) 500 Franken für die Studierenden, die ihren Wohnsitz im Kanton oder
+a) 600 Franken für die Studierenden, die ihren Wohnsitz im Kanton oder
 in
 einem
 Mitgliedkanton
 der
 Interkantonalen
 Fachhochschulvereinbarung (FHV) haben;
-b) 2100 Franken für die Studierenden, die ihren Wohnsitz in einem
+b) 4200 Franken für die Studierenden, die ihren Wohnsitz in einem
 anderen Kanton oder im Ausland haben.
 2 Während eines Urlaubssemesters wird die Studiengebühr auf 150 Franken
 reduziert.
