@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2013-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130910-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’état civil
 211.112.2
 
 (OEC)
-du 28 avril 2004 (Etat le 10 septembre 2013)
+du 28 avril 2004 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 40, 43a, 44, al. 2, 45a, al. 3, 48, 103 et l’art. 6a, al. 1, titre final, du code
@@ -693,14 +693,6 @@ tout officier de l’état civil et, à l’étranger, à la représentation de 
 
 Art. 14b37
 
-Déclaration concernant le nom au sens de l’art. 13d, titre final, CC,
-ou de l’art. 37a LPart
-
-1 Les déclarations au sens des art. 13d, titre final, CC ou 37a LPart peuvent être
-remises, en Suisse, à tout officier de l’état civil et, à l’étranger, à la représentation de
-la Suisse.
-2 Les signatures doivent être légalisées.
-
 Chapitre 3
 Section 1
 
@@ -716,6 +708,12 @@ Principes
 
 personne concernée n’y est pas saisie et que ses données ne sont pas à jour, sauf
 naissance d’un enfant trouvé (art. 10) ou décès d’une personne inconnue.
+3 Les faits d’état civil sont enregistrés dans l’ordre chronologique.
+4 Les séquences de données (ensemble des données se rapportant à une personne)
+
+des personnes saisies dans le registre de l’état civil sont reliées entre elles du fait de
+la naissance d’un rapport relevant du droit de la famille. La relation est supprimée
+lorsque ce rapport juridique est rompu.
 34
 35
 36
@@ -729,8 +727,8 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er
 (RO 2012 6463).
 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
-Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463). Cet art. s’applique jusqu’au 31 déc. 2013.
+Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur du 1er janv. au 31 déc. 2013
+(RO 2012 6463).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 
@@ -738,12 +736,6 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 
 Etat civil
 
-3 Les faits d’état civil sont enregistrés dans l’ordre chronologique.
-4 Les séquences de données (ensemble des données se rapportant à une personne)
-
-des personnes saisies dans le registre de l’état civil sont reliées entre elles du fait de
-la naissance d’un rapport relevant du droit de la famille. La relation est supprimée
-lorsque ce rapport juridique est rompu.
 5 Les données de toutes les personnes concernées par un fait d’état civil sont mises à
 
 jour lors de l’enregistrement de ce fait.
@@ -790,9 +782,16 @@ b.
 s’assure de l’identité et de la capacité civile des personnes concernées;
 
 c.41 vérifie que les données disponibles du système et les indications à enregistrer sont exactes, complètes et conformes à l’état actuel.
+2 Les personnes concernées doivent produire les pièces requises. Celles-ci ne doivent
+
+pas dater de plus de six mois. Si l’obtention de tels documents s’avère impossible ou
+ne peut manifestement être exigée, des documents plus anciens sont admis dans des
+cas fondés.
+3 …42
 39
 40
 41
+42
 
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
@@ -800,6 +799,7 @@ Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2
 (RO 2012 6463).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2923).
+Abrogé par le ch. I de l’O du 28 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2923).
 
 11
 
@@ -807,12 +807,6 @@ Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1e
 
 Disp. complémentaires et d’exécution du CC
 
-2 Les personnes concernées doivent produire les pièces requises. Celles-ci ne doivent
-
-pas dater de plus de six mois. Si l’obtention de tels documents s’avère impossible ou
-ne peut manifestement être exigée, des documents plus anciens sont admis dans des
-cas fondés.
-3 …42
 4 Il n’est pas nécessaire de produire des documents pour prouver des faits d’état civil
 
 qui sont disponibles dans le système.43
@@ -854,17 +848,23 @@ lorsqu’il vérifie l’état des données disponibles dans le système.
 2 Avant de recevoir la confirmation de l’exactitude des données, l’officier de l’état
 
 civil rend la personne attentive aux conséquences pénales de l’obtention frauduleuse
+d’une constatation fausse (art. 253 du code pénal48). L’établissement de la confirmation et sa réception sont gratuits.
+3 La confirmation de l’exactitude des données est signée par la personne concernée
 
-42
+ou par son représentant légal. Sauf cas exceptionnels particulièrement fondés, la
+signature est apposée en présence d’un officier de l’état civil.
+4 La confirmation de l’exactitude des données est archivée avec les pièces justifi-
+
+catives du processus d’enregistrement.
 43
 44
 45
 46
 47
+48
 
 12
 
-Abrogé par le ch. I de l’O du 28 juin 2006, avec effet au 1er janv. 2007 (RO 2006 2923).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2923).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
@@ -875,19 +875,12 @@ Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 
 (RO 2013 1045).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
+RS 311.0
 
 211.112.2
 
 Etat civil
 
-d’une constatation fausse (art. 253 du code pénal48). L’établissement de la confirmation et sa réception sont gratuits.
-3 La confirmation de l’exactitude des données est signée par la personne concernée
-
-ou par son représentant légal. Sauf cas exceptionnels particulièrement fondés, la
-signature est apposée en présence d’un officier de l’état civil.
-4 La confirmation de l’exactitude des données est archivée avec les pièces justifi-
-
-catives du processus d’enregistrement.
 Art. 17
 
 Preuve de données non litigieuses (art. 41 CC)
@@ -920,11 +913,6 @@ Signature
 1 Les actes suivants doivent être signés à la main et en présence de la personne
 
 chargée de leur réception ou de leur enregistrement:
-
-48
-49
-50
-
 a.
 
 le consentement à la reconnaissance (art. 11, al. 4);
@@ -947,18 +935,6 @@ e.
 la déclaration concernant le nom après la dissolution du mariage (art. 13,
 al. 2);
 
-RS 311.0
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-
-13
-
-211.112.2
-
-Disp. complémentaires et d’exécution du CC
-
 f.
 
 la déclaration concernant le nom après la dissolution du partenariat enregistré (art. 13a, al. 2);
@@ -968,8 +944,12 @@ g.
 la déclaration concernant le nom au sens de l’art. 8a, titre final, CC (art. 14a,
 al. 2);
 
-h.51 la déclaration concernant le nom au sens de l’art. 13d, titre final, CC, ou de
-l’art. 37a LPart (art. 14b, al. 2);
+h.51 …
+
+49
+50
+51
+
 i.
 
 la confirmation de l’exactitude des données (art. 16a);
@@ -982,7 +962,18 @@ k.
 
 la déclaration du nom de l’enfant (art. 37, al. 5, et 37a, al. 5);
 
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Pour la teneur applicable du 1er janv. au 31 déc. 2013, voir RO 2012 6463.
+
+13
+
+211.112.2
 l.
+
+Disp. complémentaires et d’exécution du CC
 
 le consentement de l’enfant au changement de nom (art. 37b, al. 2);
 
@@ -991,11 +982,8 @@ n.
 
 la confirmation du mariage (art. 71, al. 4);
 
-o.53
-
-la déclaration relative aux conditions d’enregistrement du partenariat
+o.53 la déclaration relative aux conditions d’enregistrement du partenariat
 (art. 75d, al. 1 et 2);
-
 p.
 
 la déclaration de volonté de conclure un partenariat enregistré (art. 75k,
@@ -1023,28 +1011,6 @@ Art. 1955
 Délai d’enregistrement des données de l’état civil
 
 Les données de l’état civil dûment établies sont enregistrées sans délai.
-51
-52
-53
-54
-55
-
-14
-
-Cette let. s’applique jusqu’au 31 déc. 2013.
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-
-211.112.2
-
-Etat civil
-
 Art. 19a56
 
 Inexactitudes
@@ -1056,6 +1022,29 @@ inexactitudes à l’autorité de surveillance.
 3 Si elle a accepté des documents contenant des inexactitudes, la personne concernée
 
 doit être entendue avant leur rectification.
+
+52
+53
+54
+55
+56
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+211.112.2
+
+Etat civil
 
 Section 2
 
@@ -1097,12 +1086,16 @@ compétent enregistre à nouveau le décès. Le lieu, la date et l’heure du d�
 toujours être rectifiés d’office ou, si la preuve est litigieuse, sur décision judiciaire.
 5 Si le défunt ne peut être identifié dans un délai raisonnable, l’office de l’état civil
 compétent enregistre le lieu, la date et l’heure du décès ou de la découverte du corps,
-56
+le sexe, l’âge présumé, les éventuels signes distinctifs et les circonstances du décès
+ou de la découverte du corps.
+6 Si l’identité du défunt est établie ultérieurement, l’office de l’état civil compétent
+
+l’indique en complément dans l’enregistrement effectué selon l’al. 5 sur décision de
+l’autorité de surveillance et enregistre à nouveau le décès.
+
 57
 58
 
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
@@ -1111,16 +1104,9 @@ Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2
 15
 
 211.112.2
+Art. 20b59
 
 Disp. complémentaires et d’exécution du CC
-
-le sexe, l’âge présumé, les éventuels signes distinctifs et les circonstances du décès
-ou de la découverte du corps.
-6 Si l’identité du défunt est établie ultérieurement, l’office de l’état civil compétent
-
-l’indique en complément dans l’enregistrement effectué selon l’al. 5 sur décision de
-l’autorité de surveillance et enregistre à nouveau le décès.
-Art. 20b59
 
 Cas particuliers de naissances et de décès
 
@@ -1157,6 +1143,14 @@ Les offices spécialisés conservent la compétence prévue à l’art. 2, al. 2
 reçue par l’office de l’état civil qui saisit la personne étrangère dans le registre de
 l’état civil.
 
+Art. 22
+
+Décisions et naturalisations prononcées en Suisse
+
+1 Les décisions judiciaires et administratives ainsi que les naturalisations prononcées
+
+en Suisse sont enregistrées dans le canton où elles ont été prononcées.
+
 59
 60
 61
@@ -1184,13 +1178,6 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er
 
 Etat civil
 
-Art. 22
-
-Décisions et naturalisations prononcées en Suisse
-
-1 Les décisions judiciaires et administratives ainsi que les naturalisations prononcées
-
-en Suisse sont enregistrées dans le canton où elles ont été prononcées.
 2 Les arrêts du Tribunal fédéral sont enregistrés dans le canton où l’autorité de
 
 première instance a son siège et les décisions de l’administration fédérale dans le
@@ -1243,10 +1230,13 @@ ments prévus à l’art. 2, al. 2, let. a, ou al. 3.
 5 La dénonciation des infractions pénales constatées et les mesures de protection sont
 
 régies par l’art. 16 al. 7. L’obligation d’informer l’autorité compétente pour intenter
+l’action en annulation des mariages et partenariats enregistrés entachés d’un vice
+entraînant leur nullité est régie par l’art. 16, al. 8.70
 66
 67
 68
 69
+70
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5679).
@@ -1254,16 +1244,15 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 (RO 2010 3061).
 RS 291
 RS 142.201
+Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
 
 17
 
 211.112.2
+Art. 23a71
 
 Disp. complémentaires et d’exécution du CC
-
-l’action en annulation des mariages et partenariats enregistrés entachés d’un vice
-entraînant leur nullité est régie par l’art. 16, al. 8.70
-Art. 23a71
 
 Mandat pour cause d’inaptitude
 
@@ -1314,32 +1303,19 @@ Art. 25
 Titres et grades
 
 Les titres et les grades ne sont pas saisis.
-
-70
-71
-72
-73
-
-18
-
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-
-211.112.2
-
-Etat civil
-
 Art. 2674
 
 Noms des localités
 
 Est enregistré comme lieu:
+
+71
+72
+73
+74
+
+18
+
 a.
 
 le nom des communes suisses tel qu’il figure dans le répertoire officiel des
@@ -1349,8 +1325,21 @@ b.
 
 le nom des Etats étrangers ou des zones géographiques délimitées
 d’importance internationale; les villes, quartiers, localités et divisions territoriales sont saisis à titre complémentaire en respectant la graphie des pièces
-probantes, pour autant que le jeu de caractères mentionné à l’art. 80 le permette.
 
+Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+211.112.2
+
+Etat civil
+
+probantes, pour autant que le jeu de caractères mentionné à l’art. 80 le permette.
 Art. 27
 
 Nationalité des étrangers et apatridie
@@ -1392,21 +1381,6 @@ l’office de l’état civil fautif sous sa seule responsabilité.75
 2 Lorsque plusieurs autorités de surveillance sont concernées, la modification doit
 
 intervenir conformément aux directives de l’OFEC.
-
-74
-75
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-
-19
-
-211.112.2
-
-Disp. complémentaires et d’exécution du CC
-
 3 et 4 …76
 
 Art. 30
@@ -1417,6 +1391,22 @@ Par les tribunaux
 
 l’état civil (art. 42 CC).
 2 …77
+
+75
+76
+77
+
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+Abrogés par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+Abrogé par le ch. II 2 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet
+au 1er janv. 2011 (RO 2010 3053).
+
+19
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
 
 Section 6
 
@@ -1459,24 +1449,10 @@ Naissances
 
 Sont tenus d’annoncer les naissances:
 
-76
-77
 78
 79
 
 20
-
-Abrogés par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-Abrogé par le ch. II 2 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet
-au 1er janv. 2011 (RO 2010 3053).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-211.112.2
-
-Etat civil
 
 a.
 
@@ -1497,6 +1473,15 @@ si l’enfant est trouvé, l’autorité compétente selon le droit cantonal (ar
 d.
 
 si la naissance n’a pas été annoncée, toute autorité qui en a eu connaissance.
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+211.112.2
+
+Etat civil
 
 Art. 34a80
 
@@ -1544,24 +1529,6 @@ part, il provoque une décision de l’autorité de surveillance.
 3 L’office de l’état civil signale à l’autorité de surveillance les personnes qui n’ont
 
 pas annoncé une naissance ou un décès en temps utile (art. 91, al. 2).
-
-80
-81
-82
-
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-
-21
-
-211.112.2
-
-Disp. complémentaires et d’exécution du CC
-
 4 Le droit cantonal peut autoriser les personnes mentionnées à l’art. 34a, al. 1, let. b,
 
 à annoncer les décès à un service administratif de la commune du dernier domicile
@@ -1570,7 +1537,27 @@ l’annonce du décès, signée par la personne qui était tenue de l’annoncer
 5 Toute annonce de décès ou d’enfant mort-né doit être accompagnée d’un certificat
 
 médical.
+
+80
+81
+82
+83
+
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+21
+
+211.112.2
 Art. 36
+
+Disp. complémentaires et d’exécution du CC
 
 Inhumation
 
@@ -1611,15 +1598,20 @@ Art. 37a85
 Nom de l’enfant de parents non mariés ensemble
 
 1 Le nom de l’enfant de parents non mariés ensemble est régi par l’art. 270a CC.
+2 Lorsque l’autorité de protection de l’enfant attribue l’autorité parentale aux deux
+parents, ces derniers peuvent faire à l’officier de l’état civil, conjointement et par
+écrit, la déclaration visée à l’art. 270a, al. 2, CC, au moment de l’annonce de la
+naissance ou dans le délai d’une année suivant l’attribution de l’autorité parentale.
+3 Le père peut faire la même déclaration s’il est le seul détenteur de l’autorité paren-
 
-83
+tale (art. 270a, al. 3, CC). Dans la mesure du possible, la mère est informée de la
+déclaration (art. 275a, al. 1, CC).
+
 84
 85
 
 22
 
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
@@ -1629,14 +1621,6 @@ Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2
 
 Etat civil
 
-2 Lorsque l’autorité de protection de l’enfant attribue l’autorité parentale aux deux
-parents, ces derniers peuvent faire à l’officier de l’état civil, conjointement et par
-écrit, la déclaration visée à l’art. 270a, al. 2, CC, au moment de l’annonce de la
-naissance ou dans le délai d’une année suivant l’attribution de l’autorité parentale.
-3 Le père peut faire la même déclaration s’il est le seul détenteur de l’autorité paren-
-
-tale (art. 270a, al. 3, CC). Dans la mesure du possible, la mère est informée de la
-déclaration (art. 275a, al. 1, CC).
 4 La déclaration peut être remise en Suisse à tout officier de l’état civil. A l’étranger,
 
 elle peut l’être à la représentation de la Suisse.
@@ -1681,6 +1665,14 @@ l’office de l’état civil.
 
 ils doivent être enregistrés par ordre de l’autorité de surveillance.
 
+Section 2
+Faits survenus à l’étranger, déclarations et décisions étrangères
+Art. 39
+Les personnes de nationalité suisse ainsi que les ressortissants étrangers qui ont une
+relation avec un citoyen suisse en vertu du droit de la famille sont tenus d’annoncer
+la survenance des faits d’état civil qui les concernent à la représentation compétente
+de la Suisse; elles ont la même obligation s’agissant des déclarations et des décisions
+étrangères.
 86
 87
 
@@ -1693,15 +1685,6 @@ Anciennement art. 37.
 211.112.2
 
 Disp. complémentaires et d’exécution du CC
-
-Section 2
-Faits survenus à l’étranger, déclarations et décisions étrangères
-Art. 39
-Les personnes de nationalité suisse ainsi que les ressortissants étrangers qui ont une
-relation avec un citoyen suisse en vertu du droit de la famille sont tenus d’annoncer
-la survenance des faits d’état civil qui les concernent à la représentation compétente
-de la Suisse; elles ont la même obligation s’agissant des déclarations et des décisions
-étrangères.
 
 Chapitre 5
 
@@ -1753,27 +1736,6 @@ l’annulation de l’adoption (art. 269 ss CC);
 j.89 le changement de sexe et la modification du prénom rendue nécessaire;
 k.90 la constatation de l’état civil ainsi que la rectification et la radiation de données de l’état civil (art. 42 CC);
 l.91 le jugement constatant le partenariat;
-
-88
-89
-90
-91
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5625).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-
-211.112.2
-
-Etat civil
-
 m.92 le jugement prononçant la dissolution (art. 29 ss. LPart) et le jugement
 d’annulation (art. 9 ss. LPart) d’un partenariat enregistré.
 2 L’obligation de procéder à une communication officielle comprend également la
@@ -1784,6 +1746,15 @@ Art. 41
 Autorités administratives
 
 Les autorités administratives communiquent les décisions suivantes:
+
+88
+89
+90
+91
+92
+
+24
+
 a.
 
 l’acquisition et la perte de droits de cité communaux et cantonaux;
@@ -1791,6 +1762,21 @@ l’acquisition et la perte de droits de cité communaux et cantonaux;
 b.
 
 l’acquisition et la perte de la nationalité suisse;
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5625).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+
+211.112.2
+
+Etat civil
 
 c.93 le changement de nom (art. 30, al. 1, CC);
 d.94 le changement de nom qui entraîne une modification du droit de cité
@@ -1821,37 +1807,7 @@ d.99 l’opposition à la divulgation de données et sa levée (art. 46).
 
 tence d’ouvrir le testament (art. 557, al. 1, CC); elle a lieu sous la forme d’un extrait
 du testament.
-92
-93
-94
-95
-96
-97
-98
-99
-
-Introduite par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-RS 141.0
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-25
-
-211.112.2
 Art. 43
-
-Disp. complémentaires et d’exécution du CC
 
 Autorité compétente, forme de la communication et délai
 
@@ -1864,6 +1820,37 @@ civil compétent pour enregistrement.100
 lance, au siège de la première instance; les décisions de l’administration fédérale
 doivent quant à elles être communiquées à l’autorité de surveillance du canton
 d’origine de la personne concernée.
+
+93
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+94
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+95
+Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+96
+RS 141.0
+97
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+98
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+99
+Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+100 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+25
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 3 Si le droit cantonal désigne une autre autorité (art. 2), les communications lui
 
 seront adressées directement, conformément aux al. 1 et 2.
@@ -1904,24 +1891,6 @@ service.
 2 La divulgation de données personnelles fondée sur des dispositions particulières
 
 est réservée.
-
-100
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-101 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-102 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-103 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-26
-
-211.112.2
-
-Etat civil
-
 Art. 44a104
 
 Compétence pour la divulgation des données
@@ -1930,6 +1899,8 @@ Compétence pour la divulgation des données
 
 guer d’office les données.
 2 L’établissement sur demande de documents d’état civil est réglé comme suit:
+
+101
 
 a.
 
@@ -1940,9 +1911,24 @@ b.
 
 les certificats relatifs à l’état civil ou au statut familial sont délivrés par
 l’office de l’état civil du lieu d’origine ou, si la personne ne possède pas la
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+102 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+103 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+104 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+26
+
+211.112.2
+
+Etat civil
+
 nationalité suisse, par l’office de l’état civil du domicile, du lieu de séjour ou
 du dernier domicile;
-
 c.
 
 les certificats de famille et les certificats de partenariat peuvent en outre être
@@ -1976,36 +1962,32 @@ concernée l’exige ou que cela soit prévu par la loi;
 b.107 sur la base d’une décision judiciaire;
 c.108 à titre de mesure superprovisionnelle prise dans l’attente d’une décision
 judiciaire; le recours n’a pas d’effet suspensif.
-
-104
-105
-106
-107
-108
-
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-27
-
-211.112.2
-
-Disp. complémentaires et d’exécution du CC
-
 1bis A titre de mesure superprovisionnelle selon l’al. 1, let. c, l’autorité de surveillance fait notamment bloquer la divulgation lorsqu’une procédure d’annulation du
 mariage ou du partenariat est engagée.109
 2 Si les conditions de l’opposition ne sont plus données, elle fait procéder à sa levée.
 3 Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses
 
 parents biologiques est réservé (art. 268c CC).
+
+105
+106
+
+Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+107 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+108 Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+109 Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+
+27
+
+211.112.2
 Art. 46a110
+
+Disp. complémentaires et d’exécution du CC
 
 Blocage de l’utilisation
 
@@ -2058,21 +2040,6 @@ Force probante
 Les documents mentionnés à l’art. 47 ont la même force probante que les supports
 de données (registres de l’état civil et pièces justificatives) originaux.
 
-109
-
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-110 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-111 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-28
-
-211.112.2
-
-Etat civil
-
 Section 2
 
 Divulgation d’office112
@@ -2082,6 +2049,23 @@ Art. 48a113
 Délai de la divulgation
 
 Les données divulguées d’office le sont sans délai.
+
+110
+
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+111 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+112 Anciennement avant l’art. 49.
+113 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+28
+
+211.112.2
+
+Etat civil
+
 Art. 49114
 
 A l’administration communale du domicile ou du lieu de séjour
@@ -2140,29 +2124,31 @@ c.
 
 toute modification des données personnelles.
 
-112
-113
-
-Anciennement avant l’art. 49.
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-114 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-115 Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I
-de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-
-29
-
-211.112.2
 Art. 50
-
-Disp. complémentaires et d’exécution du CC
 
 A l’autorité de protection de l’enfant116
 
 1 L’office de l’état civil compétent pour l’enregistrement communique à l’autorité de
 
 protection de l’enfant:117
+
+114
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+115 Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I
+de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+116 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+117 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+
+29
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 a.
 
 la naissance d’un enfant dont les parents ne sont pas mariés ensemble ainsi
@@ -2212,17 +2198,6 @@ A l’Office fédéral des migrations
 munique à l’Office fédéral des migrations les faits d’état civil suivants se rapportant
 à des personnes qui demandent l’asile, qui ont été admises provisoirement ou qui ont
 été reconnues comme réfugiées:
-
-116
-117
-118
-119
-120
-121
-122
-
-30
-
 a.
 
 les naissances;
@@ -2231,10 +2206,27 @@ b.
 
 les reconnaissances d’enfants;
 
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
+c.
+
+les mariages et les partenariats enregistrés;
+
+d.
+
+les décès.
+
+2 L’office de l’état civil compétent pour la préparation du mariage ou du partenariat
+
+enregistré procède en outre aux communications prévues aux art. 67, al. 5, 74a, al. 6,
+let. b et c, et 7, 75f, al. 5, et 75m, al. 6, let. b et c, et 7.
+
+118
+119
+120
+121
+122
+
+30
+
 Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
@@ -2250,18 +2242,6 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 
 Etat civil
 
-c.
-
-les mariages et les partenariats enregistrés;
-
-d.
-
-les décès.
-
-2 L’office de l’état civil compétent pour la préparation du mariage ou du partenariat
-
-enregistré procède en outre aux communications prévues aux art. 67, al. 5, 74a, al. 6,
-let. b et c, et 7, 75f, al. 5, et 75m, al. 6, let. b et c, et 7.
 Art. 52
 
 A l’Office fédéral de la statistique
@@ -2312,6 +2292,15 @@ officielle d’extraits à la demande d’autorités étrangères (art. 61).
 civil directement à l’OFEC, à l’intention de la représentation étrangère, pour autant
 que la convention internationale n’en dispose pas autrement.126
 
+Art. 55
+
+Avis de décès aux représentations étrangères
+
+1 L’office de l’état civil du lieu de décès annonce tous les décès de ressortissants
+
+étrangers à la représentation de l’Etat d’origine dans la circonscription de laquelle le
+décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les
+relations consulaires127).
 123
 124
 
@@ -2322,21 +2311,14 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 (RO 2010 3061).
 126 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5679).
+127 RS 0.191.02
 
 31
 
 211.112.2
-Art. 55
 
 Disp. complémentaires et d’exécution du CC
 
-Avis de décès aux représentations étrangères
-
-1 L’office de l’état civil du lieu de décès annonce tous les décès de ressortissants
-
-étrangers à la représentation de l’Etat d’origine dans la circonscription de laquelle le
-décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les
-relations consulaires127).
 2 L’avis est à notifier sans retard et contient, pour autant qu’elles soient disponibles,
 
 les indications suivantes:
@@ -2397,10 +2379,8 @@ l’un des deux fiancés en cas de célébration d’un mariage;
 
 d.131 l’un ou l’une des partenaires en cas d’enregistrement d’un partenariat.
 
-127
 128
 
-RS 0.191.02
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5679).
 129 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
@@ -4283,12 +4263,15 @@ A
 5.1
 5.2
 5.3
+5.4
 
 Naissance
 Date
 Heure
 Lieu
+Enfant mort-né
 
+E
 E
 E
 E
@@ -4296,11 +4279,14 @@ E
 S
 S
 S
+S
 
 A
 A
 A
+A
 
+A
 A
 A
 A
@@ -4338,18 +4324,6 @@ ACS
 OFEC
 + Aut.
 hab.
-
-5.4
-
-Enfant mort-né
-
-E
-
-S
-
-A
-
-A
 
 6.
 6.1
@@ -4607,15 +4581,3 @@ A
 A
 
 58
-
-Etat civil
-
-211.112.2
-
-59
-
-211.112.2
-
-60
-
-Disp. complémentaires et d’exécution du CC
