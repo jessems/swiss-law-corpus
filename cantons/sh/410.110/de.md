@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/72413/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/72415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -165,7 +165,7 @@ Unterricht ihrer Kinder zu besuchen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2014
 
 3
 
@@ -198,20 +198,26 @@ a) Kindergarten
 b) Primarschule
 Klassen 1–6
 25 Schüler
-Schulabteilungen mit zusammengelegten Klassen
+Schulabteilungen mit zusammengelegten
+Klassen
 21 Schüler
 c) Orientierungsschule, nach Ablauf der Probezeit
 Sekundarschulklassen
 24 Schüler
 Realschulklassen
 20 Schüler
-d) Schulabteilungen der Orientierungsschule mit zusammengelegten Klassen, nach Ablauf der Probezeit
+d) Schulabteilungen der Orientierungsschule mit
+zusammengelegten Klassen, nach Ablauf der
+Probezeit
 Sekundarschulklassen
 22 Schüler
 Realschulklassen
 18 Schüler
+40)
 e) Kantonsschule, nach Ablauf der Probezeit
-25 Schüler
+25 Schüler,
+maximal
+30 Schüler
 26)
 
 Eine Klasse soll nicht mehr umfassen als:
@@ -222,11 +228,13 @@ für die Primarschule
 14 Schüler
 für die Orientierungsschule
 12 Schüler
-3 Bei tiefen Schülerzahlen gemäss Abs. 1 lit. a - d und Abs. 2 sind
+3
+Bei tiefen Schülerzahlen gemäss Abs. 1 lit. a - d und Abs. 2 sind
 die Gemeinden verpflichtet, die Möglichkeit der Zusammenarbeit
 26)
 mit den Nachbargemeinden zu prüfen.
-4 Die Maximalzahl der Schüler in den Klassen der Sonderschulen
+4
+Die Maximalzahl der Schüler in den Klassen der Sonderschulen
 2)
 wird auf Antrag des Erziehungsdepartementes durch den Regierungsrat bestimmt.
 5
@@ -894,22 +902,15 @@ von Kreisschulen für Schüler aus andern Gemeinden sind von den Schulgelder
 Schullasten jene Kosten auszunehmen, welche ausschliesslich
 durch in der Schulortsgemeinde wohnende Schüler verursacht
 werden.
+40)
+
 § 63
-Der Kanton richtet nach Abzug der Bundes- und Kursteilnehmer- Fortbildungs18)
-beiträge Staatsbeiträge gemäss Art. 92 des Schulgesetzes aus. unterricht
+Der Kanton richtet für Fortbildungsunterricht gemäss Art. 53 Abs. 2 Fortbildungslit. a und b des Schulgesetzes nach Abzug der Bundes- und unterricht
+Kursteilnehmerbeiträge Staatsbeiträge gemäss Art. 92 des Schulgesetzes aus.
 
-VII.
-
-Übergangsbestimmungen
-
-§ 64
-Die Gemeinden haben bis spätestens Ende 1988 ihre Zulagen Anpassung der
-18)
-gemäss Art. 79 Absatz 4 des Schulgesetzes an das neue Recht Gemeindezulagen
-anzupassen.
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 15
 
@@ -917,9 +918,21 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
+VII.
+
+Anpassung der
+Gemeindezulagen
+
 Besoldung der
 Orientierungsschullehrer
 
+Übergangsbestimmungen
+
+§ 64
+Die Gemeinden haben bis spätestens Ende 1988 ihre Zulagen
+18)
+gemäss Art. 79 Absatz 4 des Schulgesetzes an das neue Recht
+anzupassen.
 § 65
 Den Lehrern der Realschule steht, sofern sie sich über den von §
 37 Abs. 1 lit. c vorgeschriebenen Ausbildungsstand ausweisen
@@ -944,24 +957,17 @@ c) das Dekret betreffend die Organisation der Kantonsschule vom
 d) das Dekret betreffend die Errichtung und Organisation eines
 Kindergärtnerinnenseminars vom 15. Februar 1971;
 e) das Dekret betreffend Errichtung und Organisation einer Diplommittelschule Schaffhausen (DMS) vom 28. Januar 1974.
+
 Fussnoten:
 1) SHR 410.101.
-2) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 1043).
-3) Fassung gemäss GRB vom 30. März 1998, in Kraft getreten am 1.
-August 1998 (Amtsblatt 1998, S. 669).
+2) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am
+1. Januar 1987 (Amtsblatt 1986, S. 1043).
+3) Fassung gemäss GRB vom 30. März 1998, in Kraft getreten am
+1. August 1998 (Amtsblatt 1998, S. 669).
 4) Fassung gemäss D des GR vom 24. März 1986, in Kraft getreten ab
 Schuljahr 1990/91 (Amtsblatt 1986, S. 303).
-5) Fassung gemäss GRB vom 6. März 1995, in Kraft getreten am 1.
-August 1995 (Amtsblatt 1995, S. 362).
-6) SHR 411.102.
-7) Fassung gemäss GRB vom 4. November 1996, in Kraft getreten am
-1. August 1997 (Amtsblatt 1996, S. 1609). Gemäss Übergangsbestimmung (Ziff. II Abs. 2) werden die im Zeitpunkt des Inkrafttretens
-dieses Beschlusses in die zweite oder eine höhere Klasse der bisherigen Mittelschulabteilungen übertretenden Schüler weiterhin nach
-bisherigem Recht unterrichtet.
-8) SHR 413.101.
-9) Aufgehoben durch GRB vom 4. November 1996, in Kraft getreten
-am 1. August 1997 (Amtsblatt 1996, S. 1609).
+5) Fassung gemäss GRB vom 6. März 1995, in Kraft getreten am
+1. August 1995 (Amtsblatt 1995, S. 362).
 
 16
 
@@ -971,10 +977,18 @@ Schuldekret
 
 410.110
 
+6) SHR 411.102.
+7) Fassung gemäss GRB vom 4. November 1996, in Kraft getreten am
+1. August 1997 (Amtsblatt 1996, S. 1609). Gemäss Übergangsbestimmung (Ziff. II Abs. 2) werden die im Zeitpunkt des Inkrafttretens
+dieses Beschlusses in die zweite oder eine höhere Klasse der bisherigen Mittelschulabteilungen übertretenden Schüler weiterhin nach
+bisherigem Recht unterrichtet.
+8) SHR 413.101.
+9) Aufgehoben durch GRB vom 4. November 1996, in Kraft getreten
+am 1. August 1997 (Amtsblatt 1996, S. 1609).
 11) Aufgehoben durch GRB vom 12. Januar 1987, in Kraft getreten am
 21. April 1987 (Amtsblatt 1987, S. 19).
-12) Eingefügt gemäss GRB vom 30. März 1998, in Kraft getreten am 1.
-August 1998 (Amtsblatt 1998, S. 669).
+12) Eingefügt gemäss GRB vom 30. März 1998, in Kraft getreten am
+1. August 1998 (Amtsblatt 1998, S. 669).
 13) SHR 410.302, 413.105.
 14) SHR 413.102.
 15) SHR 410.303.
@@ -983,34 +997,29 @@ August 1998 (Amtsblatt 1998, S. 669).
 19) SHR 410.111.
 20) Amtsblatt 1981, S. 853.
 22) Eingefügt durch GRB vom 17. Juni 2002, in Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1921).
-23) Fassung gemäss GRB vom 17. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1921).
-24) Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1921). Die durch diesen Erlass bezüglich des Primarschulseminars und des Kindergartenseminars
+23) Fassung gemäss GRB vom 17. Juni 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 1921).
+24) Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 1921). Die durch diesen Erlass
+bezüglich des Primarschulseminars und des Kindergartenseminars
 aufgehobenen Bestimmungen bleiben bis zur endgültigen Aufhebung der beiden Seminare weiterhin anwendbar.
 25) Berichtigung durch das Büro des Kantonsrates gemäss § 84 Abs. 2
 der Geschäftsordnung des Kantonsrates.
-26) Fassung gemäss KRB vom 20. Januar 2003, in Kraft getreten am 1.
-August 2003 (Amtsblatt 2003, S. 989).
-27) Eingefügt durch KRB vom 20. Januar 2003, in Kraft getreten am 1.
-August 2003 (Amtsblatt 2003, S. 989). Die Reduktion der Unterrichtsverpflichtung der Primarlehrer darf in der 5. und 6. Klasse nicht
+26) Fassung gemäss KRB vom 20. Januar 2003, in Kraft getreten am
+1. August 2003 (Amtsblatt 2003, S. 989).
+27) Eingefügt durch KRB vom 20. Januar 2003, in Kraft getreten am
+1. August 2003 (Amtsblatt 2003, S. 989). Die Reduktion der Unterrichtsverpflichtung der Primarlehrer darf in der 5. und 6. Klasse nicht
 zum Verlust von Abteilungsstunden führen.
-28) Fassung gemäss KRB vom 12. Januar 2004, in Kraft getreten am 1.
-August 2004 (Amtsblatt 2004, S. 56).
-29) Fassung gemäss KRB vom 1. März 2004, in Kraft getreten am 1.
-August 2004 (Amtsblatt 2004, S. 883).
-30) Eingefügt durch KRB vom 19. Januar 2004, in Kraft getreten am 1.
-Januar 2005 (Amtsblatt 2004, S. 1332).
+28) Fassung gemäss KRB vom 12. Januar 2004, in Kraft getreten am
+1. August 2004 (Amtsblatt 2004, S. 56).
+29) Fassung gemäss KRB vom 1. März 2004, in Kraft getreten am
+1. August 2004 (Amtsblatt 2004, S. 883).
+30) Eingefügt durch KRB vom 19. Januar 2004, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2004, S. 1332).
 31) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1825, S. 1875).
-32) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1825, S. 1875).
-33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
-34) Fassung gemäss KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522).
-35) Eingefügt durch KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522). Als Blockzeitenmodell
-gilt für den Kindergarten Modell K 1 gemäss Vorlage des Regierungsrates vom 30. November 2004 und für die Primarschule Modell
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 17
 
@@ -1018,20 +1027,22 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-36)
-37)
-38)
-39)
-
-18
-
+32) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2004, S. 1825, S. 1875).
+33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
+34) Fassung gemäss KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522).
+35) Eingefügt durch KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522). Als Blockzeitenmodell
+gilt für den Kindergarten Modell K 1 gemäss Vorlage des Regierungsrates vom 30. November 2004 und für die Primarschule Modell
 P2+ gemäss Vorlage der Spezialkommission vom 24. Februar 2005
 zur Einführung von umfassenden Blockzeiten am Kindergarten und
 an der Primarschule.
-Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1157).
-Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. August 2007 (Amtsblatt 2006, S. 1157).
-Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
-Aufgehoben durch KRB vom 4. Juli 2011, in Kraft getreten am
+36) Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1157).
+37) Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. August 2007 (Amtsblatt 2006, S. 1157).
+38) Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
+39) Aufgehoben durch KRB vom 4. Juli 2011, in Kraft getreten am
 1. Januar 2012 (Amtsblatt 2011, S. 1470, S. 1475).
+40) Fassung gemäss KRB vom 1. Juli 2013, in Kraft getreten am 1. Januar 2014 (Amtsblatt 2013, S. 1861, S. 1863).
+
+18
 
 Schaffhauser Rechtsbuch 1997
