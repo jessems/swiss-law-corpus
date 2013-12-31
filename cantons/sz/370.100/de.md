@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/85069/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17248"
 format: "pdf-layout"
 ---
@@ -73,7 +73,7 @@ Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
 <sup>1</sup> Es besteht Anspruch auf eine Geburtszulage nach Art. 3 Abs. 3 FamZG für alle diesem Gesetz unterstellten Personen.
 
-<sup>2</sup> Die Höhe der Zulage beträgt Fr. 1 000.--.
+<sup>2</sup> Die Höhe der Zulage beträgt Fr. 1000.--.
 
 # IV. Zuständigkeiten und Organisation der Familienausgleichskassen
 
@@ -204,13 +204,11 @@ Die Familienausgleichskassen stellen der Familienausgleichskasse Schwyz unentgel
 
 <sup>2</sup> Rechtskräftige Verfügungen über die Erhebung von Beiträgen sind nach den Bestimmungen der Bundesgesetzgebung über Schuldbetreibung und Konkurs[^18] vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 
-###### § 28 2. Abänderung dieses Gesetzes
-
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+###### § 28[^19]
 
 ###### § 29 3. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002[^19] aufgehoben.
+Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002[^20] aufgehoben.
 
 ###### § 30 4. Übergangsbestimmungen
 
@@ -220,7 +218,7 @@ Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzu
 
 <sup>3</sup> Der Reservefonds der Familienausgleichskasse Schwyz mit Stand vom 31. Dezember 2008 wird per 1. Januar 2009 in die Eingangsbilanz nach diesem Gesetz übertragen.
 
-###### § 30a[^20] Übergangsbestimmung zur Änderung vom 28. Juni 2012
+###### § 30a[^21] Übergangsbestimmung zur Änderung vom 28. Juni 2012
 
 <sup>1</sup> Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
 
@@ -230,15 +228,15 @@ Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzu
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-###### § 32 6. Volksabstimmung, Inkrafttreten
+###### § 32[^22] 6. Referendum, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt am 1. Januar 2009[^21] in Kraft.
+<sup>3</sup> Es tritt am 1. Januar 2009 in Kraft.[^23]
 
-[^1]: GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46).
+[^1]: GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ah) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 28. September 2008 mit 24 266 Ja gegen 6114 Nein (Abl 2008 2036); Änderungen vom 28. Juni 2012 in der Volksabstimmung vom 23. September 2012 mit 31 494 Ja gegen 12 152 Nein (Abl 2012 2261).
 [^3]: SR 836.2.
 [^4]: Bst. b und c in der Fassung vom, Bst. d aufgehoben am 28. Juni 2012.
@@ -256,6 +254,8 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestim
 [^16]: SR 831.101.
 [^17]: Fassung vom 28. Juni 2012.
 [^18]: SR 281.1.
-[^19]: GS 20-297.
-[^20]: Neu eingefügt am 28. Juni 2012.
-[^21]: Abl 2008 1450; Änderungen vom 28. Juni 2012 sind am 1. Januar 2013 in Kraft getreten (Abl 2012 1765).
+[^19]: Aufgehoben am 25. September 2013.
+[^20]: GS 20-297.
+[^21]: Neu eingefügt am 28. Juni 2012.
+[^22]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^23]: Abl 2008 1450; Änderungen vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 1765), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
