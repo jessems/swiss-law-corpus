@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.01"
 title: "Règlement d'exécution de la loi sur l'action sociale"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57120/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/57123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'action sociale
 
 Etat au
 er
-1 août 2013
+1 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes
@@ -123,7 +123,10 @@ Est considérée comme suffisante une structure administrative correspondant
 qualifié à plein temps.
 b) compétence
 
-Art. 3a7) 1Les services sociaux instruisent les dossiers d'aide sociale et les
+Art. 3a7) 1Les services sociaux instruisent les dossiers d'aide sociale en
+principe après réception de la demande de prestations transmise par les
+guichets sociaux régionaux au sens de la loi sur l'harmonisation et la
+coordination des prestations sociale (LHaCoPS), du 23 février 20058) et les
 soumettent à l'autorité d'aide sociale pour décision.
 2
 
@@ -139,19 +142,11 @@ collaboration avec un groupe de travail composé de représentants des
 services de l'administration cantonale concernés par la politique sociale de
 l'Etat.
 
-Groupe de travail
-a) organisation
-
-Art. 5 1Le groupe de travail est nommé par le Conseil d'Etat au début de
-chaque période administrative.
-2
-
-Il est présidé par le chef du service et son secrétariat est assuré par le
-service.
-
 5)
 6)
 7)
+
+8)
 
 2
 
@@ -161,9 +156,21 @@ Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 jan
 er
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+er
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+RSN 831.4
 
 831.01
+Groupe de travail
+a) organisation
+
+Art. 5 1Le groupe de travail est nommé par le Conseil d'Etat au début de
+chaque période administrative.
+2
+
+Il est présidé par le chef du service et son secrétariat est assuré par le
+service.
 b) attributions
 
 Art. 6
@@ -184,7 +191,7 @@ Coordination de
 l'action sociale
 publique et privée
 
-Art. 78) 1Le service veille à la mise en œuvre des principes définis par le
+Art. 79) 1Le service veille à la mise en œuvre des principes définis par le
 Conseil d'Etat en matière de coordination de l'action sociale publique et privée.
 2
 
@@ -231,7 +238,7 @@ promesses ou octroi de prestations.
 Sont réservées les dispositions relatives au séjour et à l'établissement des
 étrangers.
 
-8)
+9)
 
 er
 
@@ -242,7 +249,7 @@ Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janv
 831.01
 CHAPITRE 3
 Contrat d'insertion
-Section 1: Projet et contrat9)
+Section 1: Projet et contrat10)
 Principe
 
 Art. 10 1L'autorité chargée de l'aide sociale propose la conclusion d'un
@@ -275,7 +282,7 @@ sociale en vue de la conclusion d'un contrat.
 Contrat
 a) forme
 
-Art. 1310)
+Art. 1311)
 
 1
 
@@ -291,7 +298,7 @@ L'autorité d'aide sociale ne peut déléguer cette compétence à la personne e
 charge du dossier.
 b) contenu
 
-Art. 1411) Le contrat indique:
+Art. 1412) Le contrat indique:
 a) la définition du projet et les moyens envisagés pour le réaliser;
 b) les engagements pris par les parties;
 c) les prestations particulières versées au bénéficiaire;
@@ -320,18 +327,17 @@ moins tous les trois mois.
 S'il apparaît que le contrat ou certaines de ses clauses ne sont pas ou plus
 adaptés aux circonstances, les parties peuvent, d'un commun accord,
 procéder à leur révision.
-
-9)
+10)
 
 er
 
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 er
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-11)
+12)
 er
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-10)
+11)
 
 4
 
@@ -339,7 +345,7 @@ Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janv
 Devoir
 d'information
 
-Art. 1712) 1L'autorité d'aide sociale donne au bénéficiaire les conseils
+Art. 1713) 1L'autorité d'aide sociale donne au bénéficiaire les conseils
 nécessaires.
 2
 
@@ -351,11 +357,11 @@ En cas de contestation sur le principe, le contenu ou la résiliation du contrat
 d'insertion, l'autorité d'aide sociale informe l'intéressé qu'il peut s'adresser au
 service.
 
-Section 2: Financement et collaboration13)
+Section 2: Financement et collaboration14)
 Financement des
 programmes
 
-Art. 1814) 1L'Etat et les communes assurent le financement des programmes
+Art. 1815) 1L'Etat et les communes assurent le financement des programmes
 d'insertion mis en place par l'Etat (art. 53, al. 1, LASoc).
 2
 
@@ -365,20 +371,20 @@ les communes ou les organisations privées (art. 53, al. 2, LASoc).
 Autres
 programmes
 
-Art. 1915)
+Art. 1916)
 
-Section 3: Autorité de conciliation16)
+Section 3: Autorité de conciliation17)
 Composition
 
-Art. 2017)
+Art. 2018)
 
 Demande
 
-Art. 2118)
+Art. 2119)
 
 Instruction
 
-Art. 2219)
+Art. 2220)
 
 CHAPITRE 4
 Dispositions d'exécution
@@ -401,20 +407,16 @@ non neuchâteloise.
 
 Dans les autres cas, le décompte doit être présenté dans les soixante jours
 qui suivent la fin de chaque semestre.
-
-12)
+13)
 
 er
 
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-14)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 15)
 er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 16)
 er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
@@ -427,12 +429,15 @@ Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvi
 19)
 er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-13)
+20)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+14)
 
 5
 
 831.01
-Frais de personnel Art. 24a20)
+Frais de personnel Art. 24a21)
 
 1
 
@@ -445,7 +450,7 @@ décompte définitif.
 Dotation en
 personnel
 
-Art. 24b21) 1Sont pris en compte dans le calcul de la dotation les postes du
+Art. 24b22) 1Sont pris en compte dans le calcul de la dotation les postes du
 personnel social qualifié et du personnel administratif liés directement à la
 gestion des dossiers d'aide sociale.
 2
@@ -462,18 +467,18 @@ Les postes des personnes en formation ne sont pris en compte que pour la
 part du temps de travail effectivement consacrée à la gestion des dossiers.
 Répartition
 
-Art. 24c22) 1Fait l'objet de la répartition entre l'Etat et les communes la somme
+Art. 24c23) 1Fait l'objet de la répartition entre l'Etat et les communes la somme
 totale des forfaits accordés pour les postes pris en compte dans le calcul de la
 dotation.
 2
 
 Pour le personnel social qualifié, le forfait annuel s'élève à 100.000 francs par
-poste à plein temps. Il est de 75.000 francs pour le personnel administratif et
+poste à plein temps. Il est de 80.000 francs pour le personnel administratif et
 de 11.000 francs pour les apprenti-e-s.
 Modalités
 d'application
 
-Art. 2523) 1Le département détermine la forme et le contenu des avis d'aide
+Art. 2524) 1Le département détermine la forme et le contenu des avis d'aide
 sociale, des décomptes périodiques et des décomptes de frais de personnel,
 ainsi que les modalités d'application nécessaires.
 2
@@ -482,7 +487,7 @@ Il fixe les données statistiques qui doivent lui être transmises.
 
 Décompte global
 
-Art. 25a24) 1Le service adresse aux autorités d'aide sociale en décembre le
+Art. 25a25) 1Le service adresse aux autorités d'aide sociale en décembre le
 décompte global comprenant, pour l'année en cours, les frais de personnel des
 services sociaux et le financement des programmes d'insertion, de même que
 la répartition de ces charges (art. 64ss LASoc).
@@ -502,27 +507,30 @@ Lorsque l'aide est accordée par suite d'un événement engageant la
 responsabilité d'un tiers, le bénéficiaire cède ses droits à l'autorité d'aide
 sociale, à concurrence des prestations reçues.
 
-20)
+21)
 
 er
 
 Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-22)
 er
 Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 23)
 er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+er
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 24)
 er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+25)
+er
 Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-21)
+22)
 
 6
 
 831.01
+
 Intérêt
 
 Art. 27 Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la dette
@@ -554,7 +562,7 @@ Abrogation
 
 Art. 30 L'arrêté concernant la prise en charge des frais d'exécution des
 mesures pénales et leur remboursement aux autorités d'assistance, du
-24 novembre 199325), est abrogé.
+24 novembre 199326), est abrogé.
 
 Entrée en vigueur
 
@@ -569,7 +577,7 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
+26)
 
 FO 1993 N° 93
 
