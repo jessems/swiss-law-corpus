@@ -1,109 +1,117 @@
 ---
 jurisdiction: "SZ"
 number: "782.311"
-title: "Regierungsratsbeschluss über die Gebühren für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
+title: "Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81489/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16535"
 format: "pdf"
 ---
 
 782.311
-Regierungsratsbeschluss über die Gebühren für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz 1
+Gebührenordnung für
+Strassenverkehrsgesetz 1
+
+Motorfahrzeuge
+
+und
+
+Motorfahrzeugführer
+
+nach
+
 (Vom 18. Dezember 1972)
-
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 11 der Verordnung über die Motorfahrzeugabgaben vom 13. Mai
-1992,2 3
-
+gestützt auf § 16 Abs. 2 des Gesetzes über die Motorfahrzeugabgaben vom 20.
+April 2011,2
 beschliesst:
 A. Prüfungsgebühren
-
 1. Prüfung der Fahrzeuge
-§14
+§13
 Die Berechnung der Gebühr für die Fahrzeugprüfungen erfolgt nach Zeitaufwand. Der Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 130.--. Die Minimalgebühr entspricht einem Zeitaufwand von 15 Minuten.
 §2
 Die Prüfungsgebühr ist bei der Kontrolle des Fahrzeuges zu entrichten.
-§35
+§34
 Wird ein Fahrzeug auf Vorladung hin ohne Entschuldigung nicht vorgeführt, wird
 die ausgefallene Arbeitszeit verrechnet.
-§46
+§45
 Es werden erhoben:
 a) für die Überprüfung einer Eigenabnahme durch die Garage
 b) für die Verarbeitung einer Reparaturbestätigung
 durch die Garage
 
-Fr. 25.Fr. 25.-
+Fr. 25.-Fr. 25.--
 
 2. Prüfung der Fahrzeugführer
-§57
+§56
 Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. Der
 Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 120.-. Für Theorieprüfungen in
 Gruppen werden pro Prüfung Fr. 40.- verrechnet.
-SRSZ 1.2.2008
+§67
+Erscheint ein Vorgeladener ohne Entschuldigung nicht zur Führerprüfung, wird
+die ausgefallene Gebühr verrechnet.
+SRSZ 1.1.2015
 
 1
 
 782.311
-§68
-Erscheint ein Vorgeladener ohne Entschuldigung nicht zur Führerprüfung, wird
-die ausgefallene Gebühr verrechnet.
 B. Gebühren für die Ausstellung von Ausweisen
-
-1. Lernfahrausweise und Zulassungen 9
-§ 7 10
+1. Lernfahrausweise und Zulassungen 8
+§79
 1
+
 Es werden erhoben:
 a) Für die Ausstellung eines Lernfahrausweises oder einer
 Zulassungsbewilligung
-Fr. 80.b) für die Prüfung eines Gesuches um Umschreibung des
+Fr. 80.-b) für die Prüfung eines Gesuches um Umschreibung des
 ausländischen Führerausweises
-Fr. 80.2
+Fr. 80.-2
 In diesen Gebühren sind die Kosten für die nötigen Drucksachen und für Verlängerungen inbegriffen.
-
 2. Übrige Ausweise
-§ 8 11
+§ 8 10
+1
+
 Es werden erhoben:
 a) Für das erstmalige Ausstellen eines Führerausweis im
 Kreditkartenformat (FAK)
-Fr.
-60.b) für die Ausstellung eines neuen FAK infolge Verlust,
+Fr. 60.-b) für die Ausstellung eines neuen FAK infolge Verlust,
 Nachträgen, freiwilligem Verzicht auf Kategorien, Eintrag
 oder Aufhebung von Befristungen, Auflagen oder Ergänzungen
 Fr. 20.-c) für die Ausstellung eines internationalen Führerausweises
-Fr. 40.d) für die Ausstellung eines ordentlichen oder befristeten
+Fr. 40.-d) für die Ausstellung eines ordentlichen oder befristeten
 Fahrzeugausweises, eines Ausweises für ein Ersatzfahrzeug oder eines Tagesausweises (24 Stunden ohne Versicherungsprämie) sowie für den Eintrag „Halterwechsel
 verboten“
-Fr. 50.e) für die Ausstellung eines Fahrzeugausweises infolge
+Fr. 50.-e) für die Ausstellung eines Fahrzeugausweises infolge
 Verlust, Namensänderung, Versicherungswechsel, Eintrag
 oder Aufhebung von Auflagen oder technischen Daten,
 Ablauf der Gültigkeitsdauer
-Fr. 30.f) für die Ausstellung eines internationalen Fahrzeug- und
+Fr. 30.-f) für die Ausstellung eines internationalen Fahrzeug- und
 Zulassungsscheines
-Fr. 30.g) für die Ausstellung eines Mofa-Ausweises
-Fr. 20.2
+Fr. 30.-g) für die Ausstellung eines Mofa-Ausweises
+Fr. 20.-2
 Für die Neuanfertigung eines Ausweises in Papierformat infolge Adressänderung wird keine Gebühr erhoben.
-1
+
+C. Bewilligungen
+§ 9 11
+Es werden erhoben:
+a) Für die Bewilligung für zivile motor- und radsportliche
+Veranstaltungen (Wettfahrten)
+Fr. 50.- bis Fr. 1000.--
 
 2
 
 782.311
-C. Bewilligungen
-§ 9 12
-Es werden erhoben:
-a) Für die Bewilligung für zivile motor- und radsportliche
-Veranstaltungen (Wettfahrten)
-Fr. 50.- bis Fr. 1000.b) für Sonderbewilligungen oder Streckenabklärungen bei
+b) für Sonderbewilligungen oder Streckenabklärungen bei
 grenzüberschreitendem Verkehr eine Grund- und eine
 Zusatzgebühr:
 - Grundgebühr wegen Überschreitung der gesetzlichen
 Masse und Gewichte
-Fr. 50.- Zusatzgebühr bei Überschreitung des gesetzlichen
+Fr. 50.-- Zusatzgebühr bei Überschreitung des gesetzlichen
 Höchstgewichtes je weitere angebrochene 10 t
-Fr. 20.- Zusatzgebühr bei Überschreitung der gesetzlichen
+Fr. 20.-- Zusatzgebühr bei Überschreitung der gesetzlichen
 Höchstbreite je weiteren angebrochenen halben Meter
-Fr. 10.Für die Retourfahrt innert vier Wochen wird die Grundgebühr nur einmal berechnet, die Zusatzgebühr jedoch
+Fr. 10.-Für die Retourfahrt innert vier Wochen wird die Grundgebühr nur einmal berechnet, die Zusatzgebühr jedoch
 auch für den Rücktransport.
 Für Mehrfachfahrten wird die Grundgebühr einmal, die
 Zusatzgebühr jedoch für jede Fahrt berechnet.
@@ -111,134 +119,149 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 Für Fahrten bis maximal zwei Kilometer ist nur die Hälfte der Zusatzgebühr zu entrichten.
 c) für Sonntags- und Nachtfahrbewilligungen
 - für einen Sonntag oder eine Nacht
-Fr. 50.- für jeden weiteren Sonntag oder jede weitere Nacht
-Fr. 10.- für das ganze Jahr
-Fr. 200.d) für Jahresbewilligungen
+Fr. 50.-Fr. 10.-- für jeden weiteren Sonntag oder jede weitere Nacht
+- für das ganze Jahr
+Fr. 200.-d) für Jahresbewilligungen
 - für die pauschale Bewilligung
-Fr. 200.- Zusatzgebühr bei Überschreitung des gesetzlichen
+Fr. 200.-- Zusatzgebühr bei Überschreitung des gesetzlichen
 Höchstgewichts je weitere angebrochene 5 t
-Fr. 150.- für werkinternen Verkehr auf öffentlichen Strassen
+Fr. 150.-- für werkinternen Verkehr auf öffentlichen Strassen
 (Fahrzeuge ohne Fahrzeugausweis und Kontrollschilder)
-Fr. 50.- für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen (Schneeräumung, Kehrichtabfuhr
+Fr. 50.-- für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen (Schneeräumung, Kehrichtabfuhr
 usw.)
-Fr. 100.- für Pisten- und Raupenfahrzeuge
-Fr. 50.- für Schaustellerfahrzeuge
-Fr. 100.e) für das Befahren von Strassen mit Beschränkungen
+Fr. 100.-- für Pisten- und Raupenfahrzeuge
+Fr. 50.-- für Schaustellerfahrzeuge
+Fr. 100.-e) für das Befahren von Strassen mit Beschränkungen
 - für ein bis zehn Tage
-Fr. 50.- für einen Monat
-Fr. 100.- Jahresbewilligung
-Fr. 200.f) Kosten für besondere Aufwendungen
+Fr. 50.-- für einen Monat
+Fr. 100.-- Jahresbewilligung
+Fr. 200.-f) Kosten für besondere Aufwendungen
 - für Berechnungsarbeiten durch Dritte zum Befahren
 von Brückenobjekten, Unterführungen usw.
-Fr. 100.-SRSZ 1.2.2008
-
-3
-
-782.311
-- für Abklärungen bei grenzüberschreitendem Verkehr
+Fr. 100.-- für Abklärungen bei grenzüberschreitendem Verkehr
 Fr. 60.-- für Abklärungen für das Befahren von Bezirks-, Gemeinde- oder Privatstrassen
 Fr. 20.-- für die Neuausstellung einer Bewilligung infolge Verlust
 Fr. 20. -g) für andere, nicht ausdrücklich genannte
 Sonderbewilligungen
-Fr. 50.-bis Fr. 1000.h) für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht
-Fr. 30.D. Übrige Gebühren und Materialkosten 13
-§ 10 14
+Fr. 50.-- bis Fr. 1000.-h) für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht
+Fr. 30.--
+
+SRSZ 1.1.2015
+
+3
+
+782.311
+D. Übrige Gebühren und Materialkosten 12
+§ 10 13
 1
+
 Es werden erhoben:
 a) Für ein Kontrollschilderpaar
-Fr. 35.für ein Einzelschild
-Fr. 20.für ein Wunschschild oder
-ein besonderes Schild
-Fr. 150.- bis Fr. 10'000.b) für die Wiederausgabe deponierter Schilder
-Fr. 30.c) für eine Mofa-Vignette
-Fr. 20.d) für Verfügungen (Fahrzeugausweis- und Schilderentzug)
-Fr. 80.e) für den Einzugsauftrag von Ausweis und Schildern an die
+Fr. 35.-für ein Einzelschild
+Fr. 20.-für ein Wunschschild oder
+ein besonderes Schild, unter Vorbehalt von § 12a Fr. 150.-- bis Fr. 10'000.-b) für die Wiederausgabe deponierter Schilder
+Fr. 30.-c) für eine Mofa-Vignette
+Fr. 20.-d) für Verfügungen (Fahrzeugausweis- und Schilderentzug)
+Fr. 80.-e) für den Einzugsauftrag von Ausweis und Schildern an die
 Polizei
-Fr. 120.f) für Administrativmassnahmen (Entzüge, Verweigerungen,
+Fr. 120.-f) für Administrativmassnahmen (Entzüge, Verweigerungen,
 Aberkennungen, Fahrverbote, Verwarnungen, Aufhebungen usw.)
-Fr. 50.- bis Fr.500.g) für Expertisen nach Zeitaufwand je Stunde
-Fr. 130.h) für andere im vorliegenden Beschluss nicht erwähnte
-Massnahmen und Dienstleistungen je nach Aufwand Fr.30.- bis Fr. 2000.2
+Fr. 50.-- bis Fr. 500.-g) für Expertisen nach Zeitaufwand je Stunde
+Fr. 130.-h) für andere im vorliegenden Beschluss nicht erwähnte
+Massnahmen und Dienstleistungen je nach Aufwand Fr. 30.-- bis Fr. 2000.-2
 Versandkosten für Schilder, Expressporto, Drucksachen und Fotokopien werden
 gesondert verrechnet.
 
 E. Besondere Bestimmungen
-§ 11 15
+§ 11 14
 1
+
 Zuviel geleistete Verkehrsabgaben, soweit sie nicht mit neuen Forderungen
 dem gleichen Halter verrechnet werden können, sind unter Anrechnung einer
 Behandlungsgebühr von Fr. 6.- zurückzuerstatten.
 2
 Beträge unter Fr. 5.- werden nicht zurückerstattet und fallen dem Kanton zu.
-
-§ 12 16
+§ 12 15
 1
+
 Bei der Entrichtung der Motorfahrzeugsteuer in zwei Raten wird ein Zuschlag
 von je Fr. 10.-- erhoben.
-2
 Für jede Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
+
+2
+
+§ 12a 16
+Kontrollschilder mit tiefen Nummern oder mit besonderen Zifferkombinationen
+werden in der Regel versteigert und an den Meistbietenden abgegeben.
 
 4
 
 782.311
 F. Schlussbestimmungen
-§ 13
-Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss vom
-13. November 1967 über die Gebühren für Motorfahrzeuge und Motorfahrzeugführer17 aufgehoben.
-§ 14
-Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen. Er tritt am 1. Januar 1973 in Kraft.18
+§ 13 17
+Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom
+13. November 1967 über die Gebühren für Motorfahrzeuge und Motorfahrzeugführer18 aufgehoben.
+§ 14 19
+Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
+aufgenommen. Sie tritt am 1. Januar 1973 in Kraft.20
 1
+
 GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 (GS
 17-807), vom 6. Juni 1989 (GS 17-836), vom 16. Juni 1992 (GS 18-246), vom 8. Juni 1993
 (GS 18-367), vom 31. Mai 1994 (GS 18-414), vom 7. Juni 1995 (GS 19-45), vom 18. August
 1998 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20262), vom 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6.
-Dezember 2005 (GS 21-46) und vom 27. November 2007 (GS 21-152).
+Dezember 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013
+(RRB Entlastungsprogramm 2014-2017, GS 23-90d) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 782.310.
+SRSZ 782.300.
 3
-Ingress in der Fassung vom 7. Juni 1995.
-4
 Fassung vom 13. November 2002.
-5
+4
 Fassung vom 2. November 1988.
-6
+5
 Bst. a in der Fassung vom 6. Dezember 2005 und Bst. b in der Fassung vom 16. Dezember
 2003.
-7
+6
 Fassung vom 6. Dezember 2005.
-8
+7
 Fassung vom 2. November 1988.
-9
+8
 Fassung vom 6. Juni 1989.
-10
+9
 Abs. 1 in der Fassung vom 27. November 2007 und Abs. 2 in der Fassung vom 6. Juni 1989.
-11
+10
 Abs. 1 Bst. b in der Fassung vom 27. November 2007 und Bst. c aufgehoben; bisherige Bst. d
 bis h werden zu Bst. c bis g. Abs. 2 in der Fassung vom 6. Dezember 2005.
-12
+11
 Bst. f in der Fassung vom 27. November 2007.
-13
+12
 Fassung vom 6. Juni 1989.
-14
+13
 Abs. 1 Bst. c neu eingefügt am 27. November 2007; bisherige Bst. c bis g werden zu Bst. d
-bis h.
-15
+bis h; Abs. 1 Bst. a in der Fassung vom 29. Oktober 2013.
+14
 Abs. 1 in der Fassung vom 16. Dezember 2003 und Abs. 2 in der Fassung vom 6. Juni 1989.
-16
+15
 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 27. November 2007.
+16
+Neu eingefügt am 29. Oktober 2013.
 17
-GS 15-444.
+Fassung vom 17. Dezember 2013.
 18
-Änderungen vom 2. November 1988 sind am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar
+GS 15-444.
+19
+Fassung vom 17. Dezember 2013.
+20
+Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar
 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7.
 Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl
 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September
 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl
 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1.
-Januar 2006 (Abl 2005 2024) und vom 27. November 2007 am 1. Januar 2008 (Abl 2007
-2252) in Kraft getreten.
+Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252),
+vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 5
