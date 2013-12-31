@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle de la circulation routière
 741.013
 
 (OCCR)
-du 28 mars 2007 (Etat le 1er janvier 2013)
+du 28 mars 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 55, al. 7, 56, al. 1, 57, al. 3, let. b, 103 et 106, al. 1,
@@ -188,9 +188,9 @@ RS 822.222
 RS 510.710
 RS 741.03
 
-741.013
+Contrôle de la circulation routière. O
 
-Contrôle
+741.013
 
 a.
 
@@ -220,7 +220,7 @@ Contrôles
 1 Les autorités cantonales concentrent leurs contrôles sur les comportements qui
 
 compromettent la sécurité, sur les endroits dangereux et sur le soutien aux efforts
-visant à atteindre l’objectif de la loi du 8 octobre 1999 sur le transfert du trafic11.
+visant à atteindre l’objectif de la loi du 19 décembre 2008 sur le transfert du transport de marchandises11.12
 2 Les contrôles se font par sondages, de manière systématique ou dans le cadre
 
 d’opérations d’envergure. Ils peuvent être coordonnés au niveau supracantonal ou
@@ -244,22 +244,20 @@ La police peut détourner des véhicules automobiles et des remorques de leur it
 
 10
 11
+12
 
 RS 631.0
-[RO 2000 2864. RO 2009 5949 art. 10]. Voir actuellement la loi du 19 déc. 2008 sur le
-transfert du transport de marchandises (RS 740.1).
+RS 740.1
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
 
 3
 
 741.013
-Art. 8
 
 Circulation routière
 
-Administration des preuves
-
-Les preuves d’infractions aux prescriptions de la circulation routière sont administrées selon la procédure pénale cantonale, pour autant que le droit fédéral n’en règle
-pas l’administration.
+Art. 813
 Art. 9
 
 Recours à des moyens techniques
@@ -300,14 +298,13 @@ h.
 de l’utilisation d’un téléphone sans dispositif «mains libres» pendant la
 course;
 
-i.12 du taux d’alcool dans l’haleine.
+i.14 du taux d’alcool dans l’haleine.
 1bis Les moyens techniques qui servent à mesurer sont régis par l’ordonnance du
-
-15 février 2006 sur les instruments de mesure13 et les prescriptions d’exécution du
-Département fédéral de justice et police relatives à cette ordonnance.14
+15 février 2006 sur les instruments de mesure15 et les prescriptions d’exécution du
+Département fédéral de justice et police relatives à cette ordonnance.16
 2 Pour les contrôles effectués à l’aide de moyens techniques, l’OFROU fixe, en
 
-accord avec l’Institut fédéral de métrologie:15
+accord avec l’Institut fédéral de métrologie:17
 a.
 
 les modalités d’exécution et la procédure qui s’y rapporte;
@@ -325,15 +322,18 @@ l’évaluation.
 4 Pour l’expérimentation de nouveaux outils techniques, l’OFROU peut délivrer un
 
 permis d’exploitation temporaire basé sur un rapport d’essai de l’Institut fédéral de
-métrologie et définir les marges de sécurité en fonction de la technique.16
-12
+métrologie et définir les marges de sécurité en fonction de la technique.18
+
 13
 14
 15
 16
+17
+18
 
 4
 
+Abrogé par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4671).
 Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355).
 RS 941.210
@@ -345,9 +345,7 @@ Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2
 (RO 2011 2355). Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases
 légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 
-741.013
-
-Contrôle
+Contrôle de la circulation routière. O
 
 Chapitre 2
 Section 1
@@ -358,6 +356,8 @@ Contrôle de la capacité de conduire
 Art. 10
 
 Tests préliminaires
+
+741.013
 
 1 La police peut utiliser des appareils de test préliminaire pour déterminer s’il y a eu
 
@@ -378,7 +378,7 @@ d’incapacité de conduire.
 5 Si le résultat du test préliminaire révèle la présence d’alcool ou que la police a
 
 renoncé à utiliser un appareil de test préliminaire, elle procède à un contrôle au
-moyen d’un éthylomètre17.
+moyen d’un éthylomètre19.
 Art. 11
 
 Contrôle au moyen de l’éthylomètre
@@ -397,19 +397,20 @@ indications éventuelles du fabricant de l’appareil.
 2 Les contrôles doivent être effectués au moyen d’éthylomètres qui convertissent le
 
 taux d’alcool mesuré dans l’haleine (mg/l) avec un facteur de 2000 l/kg en taux
-d’alcool dans le sang (g/kg).18
+d’alcool dans le sang (g/kg).20
 3 L’OFROU règle le maniement des appareils utilisés pour contrôler le taux d’alcool
 
-au moyen de l’éthylomètre.19
+au moyen de l’éthylomètre.21
 4 Il y a lieu d’effectuer deux mesures. Si elles divergent de plus de 0,10 pour mille, il
 
 convient de procéder à deux nouvelles mesures. Si la différence dépasse de nouveau
 0,10 pour mille et s’il y a des indices de consommation d’alcool, il y a lieu d’ordonner une analyse de sang.
-5 L’incapacité de conduire est réputée établie si la personne concernée a conduit:
+5 La personne concernée peut reconnaître par sa signature le résultat inférieur des
 
-17
-18
+deux mesures si celui-ci correspond aux taux d’alcool dans le sang suivants:
 19
+20
+21
 
 Actuellement "éthylotest".
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
@@ -425,49 +426,38 @@ Circulation routière
 
 a.
 
-un véhicule automobile, que le résultat inférieur des deux mesures correspond à un taux d’alcool dans le sang de 0,50 pour mille ou plus, mais de
-moins de 0,80, et qu’elle reconnaît cette valeur par sa signature, ou
+pour les personnes qui conduisaient un véhicule automobile: 0,50 pour mille
+ou plus, mais moins de 0,80;
 
 b.
 
-un véhicule non motorisé ou un cyclomoteur, que le résultat inférieur des
-deux mesures correspond à un taux d’alcool dans le sang de 0,50 pour mille
-ou plus, mais de moins de 1,10, et qu’elle reconnaît cette valeur par sa signature.
+pour les personnes qui conduisaient un véhicule non motorisé ou un cyclomoteur: 0,50 pour mille ou plus, mais moins de 1,10;
 
-6 Le non-respect de l’interdiction de consommer de l’alcool visée à l’art. 2, al. 5,
+c.
 
-OCR20 est réputé établi si le résultat inférieur des deux mesures correspond à un
-taux d’alcool dans le sang de 0,10 pour mille ou plus, mais de moins de 0,50 pour
-mille, et que la personne concernée reconnaît cette valeur par sa signature.21
+pour les personnes soumises à l’interdiction de conduire sous l’influence de
+l’alcool visée à l’art. 2a, al. 1, OCR22: 0,10 pour mille ou plus, mais moins
+de 0,50.23
+
+6 …24
+
 Art. 12
 
 Analyse de sang et des urines
 
 1 Il y a lieu d’ordonner une analyse de sang lorsque:
 
-20
-21
-22
-
-6
-
-a.
-
-le résultat inférieur des deux mesures au moyen de l’éthylomètre correspond:
-1. à un taux d’alcool dans le sang de 0,80 pour mille ou plus pour les
-conducteurs de véhicules automobiles ou à un taux d’alcool dans le
-sang de 1,10 pour mille ou plus pour les conducteurs de véhicules non
-motorisés ou de cyclomoteurs,
-2. à un taux d’alcool dans le sang de 0,50 pour mille ou plus, mais de
-moins de 0,80, pour les conducteurs de véhicules automobiles ou de
-0,50 pour mille ou plus, mais de moins de 1,10, pour les conducteurs de
-véhicules non motorisés ou de cyclomoteurs et que la personne concernée ne reconnaît pas les résultats obtenus,
-2bis.22 à un taux d’alcool dans le sang de 0,10 pour mille ou plus, mais de
-moins de 0,80 pour mille, pour les conducteurs de véhicules automobiles en trafic voyageurs transfrontalier soumis à concession ou à autorisation, et que la personne concernée ne reconnaît pas les résultats obtenus,
-3. à un taux d’alcool dans le sang d’au moins 0,30 pour mille et que la
-personne contrôlée est soupçonnée d’avoir conduit un véhicule en état
-d’ébriété deux heures ou plus avant le contrôle;
-
+a. 25 le résultat inférieur des deux mesures au moyen de l’éthylomètre:
+1. correspond aux taux d’alcool dans le sang suivants:
+– pour les personnes qui conduisaient un véhicule automobile: 0,80
+pour mille ou plus,
+– pour les personnes qui conduisaient un véhicule non motorisé ou
+un cyclomoteur: 1,10 pour mille ou plus,
+2. pourrait être reconnu par la personne concernée au moyen de sa signature conformément à l’art. 11, al. 5, mais que celle-ci n’a pas reconnu le
+résultat,
+3. correspond à un taux d’alcool dans le sang de 0,30 pour mille ou plus et
+que la personne concernée est soupçonnée d’avoir conduit un véhicule
+en état d’ébriété deux heures ou plus avant le contrôle;
 b.
 
 il existe des indices accréditant que la personne contrôlée est incapable de
@@ -479,15 +469,6 @@ c.
 il n’est pas possible de procéder à un test préliminaire ou à un contrôle au
 moyen de l’éthylomètre et qu’il existe des indices accréditant une incapacité
 de conduire.
-RS 741.11
-Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
-2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
-2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-
-741.013
-
-Contrôle
 
 2 Il est en outre possible d’ordonner de recueillir les urines lorsqu’il existe des indi-
 
@@ -496,7 +477,29 @@ autre substance que l’alcool et qu’elle a conduit un véhicule dans cet éta
 3 S’il n’est pas possible de déterminer, parmi plusieurs personnes, celle qui condui-
 
 sait le véhicule, toutes peuvent être soumises aux examens.
+
+22
+23
+24
+
+25
+
+6
+
+RS 741.11
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de
+fer 2; RO 2009 5959. Abrogé par ch. I de l’O du 29 nov. 2013, avec effet au
+1er janv. 2014 (RO 2013 4671).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+
+Contrôle de la circulation routière. O
+
 Art. 13
+
+741.013
 
 Obligations de la police
 
@@ -546,20 +549,19 @@ Examen médical
 
 examinera en outre si le suspect présente des indices d’incapacité de conduire qui,
 en raison d’une consommation d’alcool, de stupéfiants ou de médicaments, peuvent
-
-7
-
-741.013
-
-Circulation routière
-
 être médicalement constatés. L’OFROU définit les exigences minimales relatives à
 la forme et au contenu du rapport correspondant.
 2 L’autorité compétente peut libérer le médecin de l’obligation de procéder à un
 
 examen si la personne concernée ne présente, dans son comportement, aucun indice
 révélant une autre cause d’incapacité de conduire que l’alcool.
+
+7
+
+741.013
 Art. 16
+
+Circulation routière
 
 Avis d’experts
 
@@ -571,7 +573,7 @@ le retrait du permis, quant à leur portée sur la capacité de conduire, lorsqu
 a.
 
 il est prouvé que le sang contient une substance diminuant la capacité de
-conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR23;
+conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR26;
 
 b.
 
@@ -595,7 +597,7 @@ b.
 justifient de connaissances théoriques et pratiques exhaustives dans l’interprétation des résultats des analyses chimiques quant à leur influence sur la
 capacité de conduire.
 
-Art. 17
+Art. 1727
 
 Autre constatation de l’incapacité de conduire
 
@@ -603,25 +605,13 @@ Il est également possible de constater l’ébriété ou l’influence d’une 
 de la personne suspectée ou les indications obtenues sur la quantité consommée,
 notamment lorsque le contrôle au moyen de l’éthylomètre, le test préliminaire en
 matière de stupéfiants ou de médicaments ou le prélèvement de sang n’ont pas pu
-être effectués. Les dispositions plus sévères du code de procédure cantonal sont
-réservées.
+être effectués.
 Art. 18
 
 Procédure
 
 L’OFROU règle les autres exigences concernant la procédure de constatation de
 l’incapacité de conduire sous l’effet de l’alcool, de stupéfiants ou de médicaments.
-
-23
-
-8
-
-RS 741.11
-
-741.013
-
-Contrôle
-
 Art. 19
 
 Diplomates et personnes ayant un statut analogue
@@ -629,16 +619,29 @@ Diplomates et personnes ayant un statut analogue
 Les conducteurs bénéficiant de privilèges ou d’immunités diplomatiques ou consulaires ne peuvent faire l’objet, sans leur consentement, de tests visant à constater
 l’incapacité de conduire.
 
+26
+27
+
+8
+
+RS 741.11
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+
+Contrôle de la circulation routière. O
+
+741.013
+
 Section 2
 Contrôle de la durée du travail, de la conduite et du repos
 des conducteurs professionnels de véhicules automobiles
-Art. 2024
+Art. 2028
 
 Contrôles
 
 1 La durée du travail, de la conduite et du repos des conducteurs de véhicules auto-
 
-mobiles soumis à l’OTR 125 et à l’OTR 226 font l’objet de contrôles.
+mobiles soumis à l’OTR 129 et à l’OTR 230 font l’objet de contrôles.
 2 Pour les conducteurs soumis à l’OTR 1, les autorités cantonales veillent à ce que,
 
 chaque année, des contrôles soient effectués sur au moins 3 % des jours de travail;
@@ -692,12 +695,21 @@ b.
 s’il y a soupçon d’une infraction commise par l’employeur.
 
 3 Les contrôles visés à l’al. 2 sont inclus dans les contrôles visés à l’art. 20.
-24
-25
-26
+4 Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents
+
+de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle
+visés à l’art. 13, let. b, c et d, OTR 131 ou à l’art. 16a OTR 232, elle peut, en prenant
+
+28
+29
+30
+31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4929).
+RS 822.221
+RS 822.222
 RS 822.221
 RS 822.222
 
@@ -707,11 +719,7 @@ RS 822.222
 
 Circulation routière
 
-4 Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents
-
-de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle
-visés à l’art. 13, let. b, c et d, OTR 127 ou à l’art. 16a OTR 228, elle peut, en prenant
-les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.29
+les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.33
 5 Si possible, l’évaluation se fonde sur les moyens de contrôle d’au moins un mois.
 6 Les contrôles portent sur les éléments suivants:
 
@@ -774,9 +782,8 @@ Contrôle des véhicules utilitaires
 
 1 Au moins une des procédures de contrôle suivantes doit être effectuée:
 
-27
-28
-29
+33
+34
 
 10
 
@@ -788,26 +795,22 @@ b.
 
 examen des documents attestant:
 1. un contrôle récent de l’état technique du véhicule (al. 4),
+2. le dernier contrôle subséquent effectué selon l’art. 33 OETV34 ou la
+législation étrangère;
 
-RS 822.221
-RS 822.222
 Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4929).
+RS 741.41
+
+Contrôle de la circulation routière. O
 
 741.013
-
-Contrôle
-
-2.
-
-le dernier contrôle subséquent effectué selon l’art. 33 OETV30 ou la
-législation étrangère;
 
 c.
 
 inspection technique visant à déceler les défauts d’entretien concernant un,
 plusieurs ou l’ensemble des points faisant l’objet du contrôle selon l’annexe
-I, ch. 10, de la directive 2000/30/CE31;
+I, ch. 10, de la directive 2000/30/CE35;
 
 d.
 
@@ -838,20 +841,18 @@ Art. 25
 
 Contrôle d’entretien du système antipollution
 
-1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV32), la police contrôle si le
+1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV36), la police contrôle si le
 
-détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR33 a
+détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR37 a
 fait effectuer le service d’entretien du système antipollution.
 2 Elle peut effectuer des contrôles subséquents des gaz d’échappement selon l’art. 36
 OETV sur la route et en collaboration avec l’autorité d’immatriculation.
 
-30
-31
+35
 
-32
-33
+36
+37
 
-RS 741.41
 Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
 contrôle technique routier des véhicules utilitaires circulant dans la Communauté
 (JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE,
@@ -875,7 +876,7 @@ Contrôles routiers
 
 1 Le contrôle des transports de marchandises dangereuses doit se faire selon la liste
 
-de l’annexe I de la directive 95/50/CE34.
+de l’annexe I de la directive 95/50/CE38.
 2 Les autorités cantonales veillent à ce qu’une proportion représentative des trans-
 
 ports routiers de marchandises dangereuses soit soumise à des contrôles.
@@ -914,7 +915,7 @@ ne constitue pas un danger pour la sécurité. Ils sont adressés, en vue de leu
 
 peuvent être interdits ou les emballages saisis.
 
-34
+38
 
 12
 
@@ -924,12 +925,12 @@ matière de contrôle des transports de marchandises dangereuses par route
 du Parlement européen et du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11),
 (voir RO 2009 3139).
 
-741.013
-
-Contrôle
+Contrôle de la circulation routière. O
 
 Chapitre 4
 Section 1
+
+741.013
 
 Mesures
 Conformité aux prescriptions
@@ -970,6 +971,14 @@ c.
 si le contrôle au moyen d’un éthylomètre révèle un taux d’alcool dans le
 sang de 0,50 pour mille ou plus;
 
+cbis.39 si le contrôle au moyen d’un éthylomètre révèle un taux d’alcool dans le
+sang de 0,10 pour mille ou plus, et si le conducteur est soumis à
+l’interdiction de conduire sous l’influence de l’alcool visée à l’art. 2a, al. 1,
+OCR;
+
+39
+40
+
 d.
 
 si le conducteur n’observe pas une condition concernant la capacité visuelle;
@@ -982,18 +991,24 @@ taille;
 
 f.
 
-s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC35, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
+s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC40, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
 
+Introduite par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+RS 741.51
+
+13
+
+741.013
 Art. 31
+
+Circulation routière
 
 Saisie du permis d’élève conducteur ou du permis de conduire
 
 1 La police saisit le permis d’élève conducteur ou le permis de conduire sur-le-
 
 champ si le conducteur:
-
-35
-
 a.
 
 est manifestement pris de boisson ou présente un taux d’alcool dans le sang
@@ -1003,14 +1018,7 @@ b.
 
 est manifestement incapable de conduire pour d’autres raisons; ou qu’il
 
-RS 741.51
-
-13
-
-741.013
 c.
-
-Circulation routière
 
 effectue une course d’apprentissage sans être accompagné conformément
 aux prescriptions.
@@ -1067,7 +1075,14 @@ son chargement, présente un danger pour la circulation ou cause du bruit qui po
 3 La saisie du permis de circulation entraîne aussi celle des plaques et l’interdiction
 
 de reprendre la route. Le véhicule peut être saisi et soumis à un contrôle.
+
+14
+
+Contrôle de la circulation routière. O
+
 Art. 33
+
+741.013
 
 Procédure
 
@@ -1079,13 +1094,6 @@ en indiquant les conséquences juridiques de ces mesures.
 
 canton de domicile chargée des retraits de permis; les plaques et les permis de circulation saisis, à l’autorité chargée des retraits de permis du canton de stationnement
 du véhicule. Le rapport de police sera joint dans les deux cas.
-
-14
-
-741.013
-
-Contrôle
-
 3 Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction de
 
 reprendre la route deviennent sans objet, le permis, les plaques et le véhicule seront
@@ -1101,7 +1109,7 @@ qui se trouvent manifestement dans un état non réglementaire.
 2 La saisie de plaques et de permis de circulation étrangers est également admissible
 
 si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2e phrase, de
-l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules36 est réservé.
+l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules41 est réservé.
 3 Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule
 
 incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de
@@ -1125,6 +1133,16 @@ d’identité délivrée par le Département fédéral des affaires étrangères
 
 cule sont dans un état tel qu’il en résulterait un danger grave pour la circulation.
 
+41
+
+RS 741.31
+
+15
+
+741.013
+
+Circulation routière
+
 Section 3
 
 Communications de la police
@@ -1137,20 +1155,8 @@ La police communique à l’autorité compétente dans le domaine de la circulat
 routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction
 à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations
 effectuées en vertu de l’art. 6, al. 3, dernière phrase, de la loi du 24 juin 1970 sur les
-amendes d’ordre37.
-
-36
-37
-
-RS 741.31
-RS 741.03
-
-15
-
-741.013
+amendes d’ordre42.
 Art. 37
-
-Circulation routière
 
 Soupçon d’inaptitude à la conduite
 
@@ -1187,6 +1193,16 @@ ou des entreprises concernées.
 2 Si des conducteurs de véhicules suisses ou des entreprises suisses commettent des
 
 infractions graves ou répétées dans un Etat membre de l’Union européenne et que
+42
+
+16
+
+RS 741.03
+
+Contrôle de la circulation routière. O
+
+741.013
+
 les autorités cantonales procèdent de ce fait à un contrôle dans les locaux de
 l’entreprise concernée, elles en communiquent le résultat à l’Etat qui signale ces
 constatations ou qui demande ces informations.
@@ -1198,12 +1214,6 @@ Durée du travail, de la conduite et du repos
 
 graves ou répétées aux prescriptions relatives à la durée du travail, de la conduite et
 du repos, les autorités cantonales les signalent, de même que les mesures prises le
-
-16
-
-741.013
-
-Contrôle
 
 cas échéant, aux autorités compétentes de l’Etat dans lequel l’entreprise du conducteur est établie. Les autorités cantonales peuvent demander à l’Etat étranger de
 procéder à un contrôle dans les locaux de l’entreprise concernée et de leur en
@@ -1234,6 +1244,12 @@ Communications des Etats membres de l’Union européenne
 L’OFROU réceptionne les communications des Etats membres de l’Union européenne concernant les infractions commises avec des véhicules immatriculés ou par
 des entreprises établies en Suisse et les transmet à l’autorité cantonale compétente.
 
+17
+
+741.013
+
+Circulation routière
+
 Chapitre 6
 Section 1
 
@@ -1245,8 +1261,6 @@ Art. 44
 Communications à l’OFROU
 
 1 Les cantons communiquent annuellement à l’OFROU:
-
-38
 
 a.
 
@@ -1265,16 +1279,9 @@ de repos au sens de l’art. 48, let. b, ch. 3;
 
 d.
 
-le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 138, ont été contrôlées;
+le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 143, ont été contrôlées;
 
-RS 822.221
-
-17
-
-741.013
 e.
-
-Circulation routière
 
 les infractions commises en matière de périodes de travail, de conduite et de
 repos par les conducteurs étrangers en Suisse et les sanctions infligées ainsi
@@ -1315,15 +1322,27 @@ Art. 46
 
 a.
 
+43
+
+18
+
 à la Commission de l’Union européenne:
-1. annuellement, concernant les contrôles relatifs aux marchandises dangereuses,
-2. tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos et les contrôles techniques;
 
-b.
+RS 822.221
 
-au secrétariat de la Conférence européenne des ministres des transports
-(CEMT), tous les deux ans, concernant les contrôles relatifs aux périodes de
-travail, de conduite et de repos.
+Contrôle de la circulation routière. O
+
+1.
+2.
+
+741.013
+
+annuellement, concernant les contrôles relatifs aux marchandises dangereuses,
+tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos et les contrôles techniques;
+
+b.44 au Forum international des transports de l’Organisation de coordination et de
+développement économiques, tous les deux ans, concernant les contrôles
+relatifs aux périodes de travail, de conduite et de repos.
 
 Section 3
 
@@ -1340,19 +1359,12 @@ gère une base de données centralisée.
 
 a.
 
-18
-
 à établir les statistiques relatives aux contrôles exécutés conformément à la
 présente ordonnance;
 
-741.013
-
-Contrôle
-
-b.
-
-à dresser le rapport à l’intention de la Commission européenne et du secrétariat de la CEMT concernant les contrôles exécutés conformément à la présente ordonnance.
-
+b.45 à dresser le rapport à l’intention de la Commission européenne et du Forum
+international des transports concernant les contrôles exécutés conformément
+à la présente ordonnance.
 3 Il est interdit de traiter toute donnée (art. 44 à 46 et 48) qui se rapporte à une per-
 
 sonne identifiée ou identifiable.
@@ -1366,6 +1378,9 @@ Contenu de la base de données
 La base contient les données suivantes:
 a.
 
+44
+45
+
 à titre de statistiques:
 1. genre de contrôle,
 2. autorité qui exécute le contrôle,
@@ -1376,9 +1391,20 @@ contrôlés,
 6. nationalité du conducteur contrôlé,
 7. Etat d’immatriculation des véhicules contrôlés,
 8. genre et nombre des infractions constatées,
-9. genre et nombre des mesures ordonnées;
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
 
+19
+
+741.013
+9.
 b.
+
+Circulation routière
+
+genre et nombre des mesures ordonnées;
 
 à titre de rapport:
 1. sur les contrôles relatifs aux marchandises dangereuses:
@@ -1398,19 +1424,9 @@ nationalités, par transports de personnes et par transports de marchandises,
 – nombre des conducteurs concernés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
 – nombre des jours de travail relevés par contrôle routier, classés par
 transports de personnes et par transports de marchandises,
-19
-
-741.013
-
-Circulation routière
-
-–
-–
-–
-
-nombre des jours de travail relevés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
-nombre des entreprises contrôlées,
-genre et nombre des infractions constatées.
+– nombre des jours de travail relevés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
+– nombre des entreprises contrôlées,
+– genre et nombre des infractions constatées.
 
 Chapitre 7
 
@@ -1421,6 +1437,9 @@ Art. 49
 Dispositions pénales
 
 Sera puni de l’amende quiconque:
+
+20
+
 a.
 
 refuse de présenter aux autorités d’exécution, sur leur demande, les permis,
@@ -1437,13 +1456,17 @@ c.
 entrave intentionnellement ou essaie de faire échouer de toute autre manière
 les contrôles prévus par la présente ordonnance.
 
+Contrôle de la circulation routière. O
+
 Art. 50
+
+741.013
 
 Disposition transitoire
 
 En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs
-soumis à l’OTR 139 devront être contrôlés en 2008 et en 2009.
-Art. 50a40
+soumis à l’OTR 146 devront être contrôlés en 2008 et en 2009.
+Art. 50a47
 
 Disposition transitoire relative à la modification du 4 novembre 2009
 
@@ -1455,11 +1478,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-39
-40
-
-20
+46
+47
 
 RS 822.221
 Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+
+21
+
+741.013
+
+22
+
+Circulation routière
