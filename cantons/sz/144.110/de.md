@@ -1,37 +1,36 @@
 ---
 jurisdiction: "SZ"
 number: "144.110"
-title: "Verordnung über den Finanzhaushalt"
+title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/85237/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf"
 ---
 
 144.110
-Verordnung über den Finanzhaushalt
+Gesetz über den kantonalen Finanzhaushalt (FHG)
 
 1
 
 (Vom 22. Oktober 1986)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf §§ 40 und 49 der Kantonsverfassung, 2 nach Einsicht einer Vorlage
-des Regierungsrates,
+nach Einsicht einer Vorlage des Regierungsrates,
 
 beschliesst:
 
 I. Geltungsbereich und Grundsätze
-§13
+§12
 
 Geltungsbereich
 
-Diese Verordnung regelt die Haushaltführung, insbesondere die Finanzplanung,
+1
+Dieses Gesetz regelt die Haushaltführung, insbesondere die Finanzplanung,
 den Voranschlag, die Jahresrechnung und die Kreditarten.
 2
-Sie gilt für die kantonale Verwaltung, die kantonalen Anstalten und die Verwaltung der Rechtspflege.
-1
+Es gilt für die kantonale Verwaltung, die kantonalen Anstalten und die Verwaltung der Rechtspflege.
 
 §2
 
@@ -60,7 +59,7 @@ Sparsamkeit
 
 Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Die
 Ausgaben sind in der Reihenfolge ihrer Dringlichkeit vorzunehmen.
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -114,7 +113,6 @@ Die Passiven setzen sich zusammen aus:
 a) dem Fremdkapital;
 b) den Verpflichtungen für Spezialfinanzierungen;
 c) dem allfälligen Eigenkapital.
-
 2
 
 144.110
@@ -180,15 +178,16 @@ jeweiligen Restbuchwert der Ausgaben abgeschrieben.
 
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
 144.110
-2
 Soweit es die Finanz- und Konjunkturlage erlaubt, können zusätzliche Abschreibungen in den Voranschlag eingestellt werden.
 3
 Der Bilanzfehlbetrag ist unter Berücksichtigung der Konjunkturlage mittelfristig abzuschreiben.
+2
+
 § 18
 
 Interne Verrechnungen
@@ -211,7 +210,6 @@ III. Kreditarten
 
 Verpflichtungskredit
 
-1
 Der Verpflichtungskredit gibt die Ermächtigung, bis zu einer bestimmten
 Summe für einen bestimmten Zweck finanzielle Verpflichtungen einzugehen. Er
 ist für Investitionen, Betriebs- und Investitionsbeiträge anzufordern, deren Abwicklung sich über mehrere Jahre erstreckt.
@@ -222,6 +220,7 @@ ihrer Höhe rechtskräftig zugesichert sind oder der Kredit vorbehältlich besti
 Verpflichtungskredite sind beim Kantonsrat mit besonderer Vorlage einzuholen.
 4
 Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben aufgegeben wird. Er ist nach Abschluss des Vorhabens abzurechnen.
+1
 
 § 21
 
@@ -240,7 +239,6 @@ Voranschlagskredit
 Mit dem Voranschlagskredit ermächtigt der Kantonsrat den Regierungsrat, die
 Verwaltungsrechnung für einen bestimmten Zweck bis zum festgelegten Betrag
 zu belasten.
-
 4
 
 144.110
@@ -298,13 +296,15 @@ e) den Finanzierungsausweis über den gesamten Finanzverkehr;
 f) die funktionale Gliederung.
 1
 
-§ 27
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
-Spezialfonds
 5
 
 144.110
+§ 27
+
+Spezialfonds
+
 1
 Spezialfonds sind Vermögenswerte, die dem Kanton von Dritten mit bestimmten Auflagen oder als Legate und Stiftungen zugewendet werden.
 2
@@ -312,6 +312,7 @@ Die Ausgaben und Einnahmen erfolgen ausserhalb der Verwaltungsrechnung.
 3
 Der Regierungsrat ordnet die Verwaltung der Spezialfonds im Rahmen der
 Auflagen.
+
 V. Organe und Kompetenzen
 § 28
 
@@ -324,8 +325,8 @@ Verpflichtungskredite, die Zusatzkredite, die Nachkredite und die Rechnung.
 Regierungsrat
 
 Der Regierungsrat ist zuständig für:
-a) die Vorlage des Voranschlags, der Verpflichtungskredite, der Nachkredite
-und der Rechnung;
+a) die Vorlage des Voranschlags, der Verpflichtungskredite, der Nachkredite und
+der Rechnung;
 b) den Finanzplan;
 c) die einzugehenden Verpflichtungen im Rahmen des Voranschlags, soweit
 hiefür nicht die Departemente ermächtigt sind;
@@ -338,8 +339,7 @@ Massnahmen verknüpft sind;
 h) die Eingehung von Bürgschafts- und Garantieverpflichtungen;
 i) die Verfügung über die Spezialfonds im Rahmen der Auflagen.
 2
-Der Regierungsrat hat beim Entwurf von Erlassen und Beschlüssen die finanziellen Auswirkungen zu beurteilen und in den Vorlagen an den Kantonsrat
-darzustellen.
+Der Regierungsrat hat beim Entwurf von Erlassen und Beschlüssen die finanziellen Auswirkungen zu beurteilen und in den Vorlagen an den Kantonsrat darzustellen.
 3
 Der Regierungsrat regelt die Verfügungsberechtigung im Kassen- und Zahlungswesen und legt die Grenzen für die Departemente zur Vornahme von Ausgaben, zur Übernahme von Verpflichtungen, zur Vergebung von Arbeiten und
 Lieferungen und bei der Verwendung rechtskräftiger Kredite fest.
@@ -355,26 +355,22 @@ b) der Erlass von Weisungen über die Finanzverwaltung;
 c) die Führung der Buchhaltung und der Kasse, soweit nicht andere Stellen
 damit beauftragt sind;
 d) die Verwaltung des Finanzvermögens und der Spezialfonds;
-e) der Entwurf des Finanzplans, des Voranschlags, der Nachkredite und der
-Rechnung;
 6
 
 144.110
-f)
-g)
-h)
-i)
-
-die Antragstellung für die Aufnahme langfristiger Mittel;
-die Beschaffung kurzfristiger Mittel;
-die Anlage kurzfristig verfügbarer Gelder;
-die Stellungnahme zu den finanziellen Auswirkungen von Geschäften im
+e) der Entwurf des Finanzplans, des Voranschlags, der Nachkredite und der
+Rechnung;
+f) die Antragstellung für die Aufnahme langfristiger Mittel;
+g) die Beschaffung kurzfristiger Mittel;
+h) die Anlage kurzfristig verfügbarer Gelder;
+i) die Stellungnahme zu den finanziellen Auswirkungen von Geschäften im
 Mitberichtsverfahren;
 k) die Zustimmung zu Verfügungen der Departemente über im Voranschlag
 enthaltene Ausgaben ab einer bestimmten Höhe;
 l) die Führung von Prozessen über finanzielle Ansprüche, soweit sie nicht
 anderen Stellen vorbehalten ist;
 m) die Bewilligung separater Buchführungen für bedeutende Verwaltungseinheiten.
+
 § 31
 
 Departemente
@@ -386,44 +382,33 @@ b) die Geltendmachung finanzieller Ansprüche gegenüber Dritten;
 c) die vorschriftsgemässe Führung der Verpflichtungs- und Voranschlagskreditkontrolle sowie der sonstigen Bücher und Inventare;
 d) die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltführung.
 
-VI. … 4
-§§ 32 – 37 5
+VI. … 3
+
+§§ 32 – 37 4
 
 VII. Schlussbestimmungen
-§ 38 6
 
-Begrenzung Aufwandüberschuss
-
-Der Aufwandüberschuss in der Laufenden Rechnung des Voranschlags darf
-unter Beibehaltung des Steuerfusses von 120% der einfachen Steuer folgende
-Beträge nicht überschreiten:
-2013
-80 Mio. Franken
-2014
-70 Mio. Franken
-2
-Weist die Rechnung einen höheren Fehlbetrag aus, so sperrt der Regierungsrat
-bewilligte Voranschlagskredite des Folgejahres in gleicher Höhe sofort und vorsorglich.
-3
-Der Kantonsrat entscheidet definitiv über die gesperrten Kredite.
-1
+§ 38 5
 
 § 39
-SRSZ 1.2.2013
 
 Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über den Finanzhaushalt
+des Kantons Schwyz vom 21. Februar 1973 6 aufgehoben.
+
+SRSZ 1.1.2015
+
 7
 
 144.110
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973 7 aufgehoben.
-§ 40
+§ 40 7
 
-Referendum, Vollzug, Inkraftsetzung
+Referendum, Publikation, Inkraftsetzung
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens. 8
@@ -433,28 +418,30 @@ VIII. … 9
 § 41 - 43 10
 
 1
-GS 17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS
-20-445), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a) und vom 28. Juni 2012
-(GS 23-44b, Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS 20445), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a), vom 28. Juni 2012 (GS 2344b, Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung), vom 17. Dezember 2013
+(RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Juni 2014 (GS 24-16).
 2
-SRSZ 100.000.
-3
 Abs. 1 in der Fassung vom 25. April 2012.
+3
+Aufgehoben am 25. April 2012.
 4
 Aufgehoben am 25. April 2012.
 5
-Aufgehoben am 25. April 2012.
+Aufgehoben am 25. Juni 2014.
 6
-Abs. 1-3 sowie Randtitel in der Fassung vom 28. Juni 2012.
-7
+
 GS 16-233, 16-840.
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
 8
 1. Januar 1987 (GS 17-606); Änderungen vom 27. November 2003 sind am 1. Februar 2004
-(AbI 2004 43). vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 28. Juni 2012
-am 1. Dezember 2012 (Abl 2012 2757) in Kraft getreten.
+(AbI 2004 43). vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539), vom 28. Juni 2012 am 1.
+Dezember 2012 (Abl 2012 2757), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+und vom 25. Juni 2014 am 1. Januar 2014 (Abl 2014 2387) in Kraft getreten.
 9
 Aufgehoben am 28. Juni 2012.
 10
 Aufgehoben am 28. Juni 2012.
+7
 
 8
