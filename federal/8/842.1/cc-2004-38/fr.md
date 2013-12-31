@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordonnance du 26 novembre 2003 encourageant le logement à loyer ou à prix modérés (Ordonnance sur le logement, OLOG)"
 short: "OLOG"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ encourageant le logement à loyer ou à prix modérés
 842.1
 
 (Ordonnance sur le logement, OLOG)
-du 26 novembre 2003 (Etat le 1er janvier 2013)
+du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 46, al. 1, de la loi du 21 mars 2003 sur le logement (LOG)1,
@@ -55,7 +55,13 @@ l’acquisition.
 d’indemnisation, les travaux de planification et le financement avant le début des
 travaux de construction ainsi que les frais d’équipement général, y compris les
 contributions d’équipement versées aux communes et aux collectivités.
+3 Coût de la construction: le coût des travaux préparatoires, de la construction pro-
 
+prement dite, des travaux d’aménagement, d’équipement et de raccordement
+ainsi que les frais annexes liés à la construction.
+4 Coût d’acquisition: le prix d’achat, les frais de notaire, les frais d’enregistrement
+
+au registre foncier et les droits de mutation.
 RO 2004 551
 1
 RS 842
@@ -66,13 +72,6 @@ RS 842
 
 Habitat
 
-3 Coût de la construction: le coût des travaux préparatoires, de la construction pro-
-
-prement dite, des travaux d’aménagement, d’équipement et de raccordement
-ainsi que les frais annexes liés à la construction.
-4 Coût d’acquisition: le prix d’achat, les frais de notaire, les frais d’enregistrement
-
-au registre foncier et les droits de mutation.
 Art. 3
 
 Rénovation de logements existants
@@ -121,24 +120,15 @@ du coût de revient par des fonds propres.
 2 Pour les rénovations, 10 % de l’ensemble des frais de rénovation doivent, en règle
 
 générale, être financés par des fonds propres.
-
-2
-
-2
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-Ordonnance sur le logement
-
 Art. 8
-
-842.1
 
 Coûts immobiliers à prendre en compte
 
 1 Les coûts immobiliers à prendre en compte sont:
+
+2
+
+2
 
 a.
 
@@ -151,6 +141,11 @@ la rente du droit de superficie;
 c.
 
 les amortissements;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+O sur le logement
 
 d.
 
@@ -167,6 +162,8 @@ le supplément-risque;
 g.
 
 les charges et les impôts liés à la chose.
+
+842.1
 
 2 Le taux d’intérêt sur le capital propre investi ne doit pas dépasser le taux d’intérêt
 
@@ -210,12 +207,6 @@ loyers d’un immeuble ne doit pas dépasser le total des loyers maxima autoris�
 annexes de l’immeuble. Sont exceptés les logements de type particulier et les
 ateliers ou autres locaux qui ne font pas l’objet de l’aide fédérale.
 
-3
-
-842.1
-
-Habitat
-
 Art. 11
 
 Adaptations des loyers
@@ -230,6 +221,11 @@ de superficie;
 b.
 
 à la suite d’améliorations augmentant la valeur de la chose louée;
+3
+
+842.1
+
+Habitat
 
 c.
 
@@ -240,14 +236,10 @@ d.
 pour les logements dont le loyer est abaissé, en fonction de la baisse de
 la réduction d’intérêts visée à l’art. 15, al. 2.
 
-2
+2 Les réductions de loyer résultant de l’al. 1, let. a, doivent être effectives au plus
 
-Les réductions de loyer résultant de l’al. 1, let. a, doivent être effectives au plus
 tard au début du prochain terme de résiliation possible.
-
-3
-
-Le DEFR fixe de façon forfaitaire les hausses résultant de l’al. 1, let. c.
+3 Le DEFR fixe de façon forfaitaire les hausses résultant de l’al. 1, let. c.
 
 Art. 12
 
@@ -285,23 +277,24 @@ Début de la réduction d’intérêts
 Le locataire a droit à la réduction d’intérêts dès le premier jour du mois où le bail
 débute. En cas de rénovation, si le bail se poursuit, c’est la date d’entrée en vigueur
 du nouveau contrat de bail qui est déterminante.
-3
-
-4
-
-RS 220
-
-Ordonnance sur le logement
-
 Art. 17
-
-842.1
 
 Limites de revenu
 
 1 La réduction d’intérêts consentie sur le prêt est accordée si le logement est occupé
 
 par une ou deux personnes majeures, dont le revenu imposable conformément à la
+
+3
+
+4
+
+RS 220
+
+O sur le logement
+
+842.1
+
 loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct4 ne dépasse pas 50 000
 francs.
 2 Pour les ménages comptant plus de deux personnes majeures, la limite de revenu
@@ -359,6 +352,11 @@ Contrôle des conditions de réduction d’intérêts
 
 Les services compétents vérifient chaque année que les prescriptions en matière de
 revenu, de fortune et d’occupation sont respectées.
+Art. 21
+
+Fin de la réduction d’intérêts
+
+1 La réduction d’intérêts consentie sur le prêt prend fin:
 4
 
 RS 642.11
@@ -368,12 +366,6 @@ RS 642.11
 842.1
 
 Habitat
-
-Art. 21
-
-Fin de la réduction d’intérêts
-
-1 La réduction d’intérêts consentie sur le prêt prend fin:
 
 a.
 
@@ -430,10 +422,6 @@ Mutation
 être autorisé par l’office.
 2 L’office en donne l’autorisation si l’acquéreur s’engage:
 
-5
-
-6
-
 a.
 
 à conclure un contrat de droit public avec la Confédération;
@@ -446,17 +434,22 @@ c.
 
 à prendre en charge l’obligation de rembourser le prêt.
 
-RS 220
-
-Ordonnance sur le logement
-
-842.1
-
 3 Est réputé transfert de propriété toute forme de changement de propriétaire, à
+
 savoir la vente, l’échange, le don, le partage de succession et l’assignation judiciaire.
 4 En cas d’assignation judiciaire, l’al. 1 s’applique par analogie.
 
+5
+
+6
+
+RS 220
+
+O sur le logement
+
 Art. 25
+
+842.1
 
 Réalisation forcée
 
@@ -515,6 +508,7 @@ tune prévues par les art. 17 et 18 s’appliquent par analogie.
 2 Un arrière-cautionnement est accordé si la fortune du propriétaire ne dépasse pas,
 
 après déduction des dettes prouvées, 50 % du coût de revient.
+
 6
 
 RS 281.1
@@ -591,7 +585,7 @@ Mutation
 
 RS 220
 
-Ordonnance sur le logement
+O sur le logement
 
 Art. 35
 
@@ -669,10 +663,9 @@ Art. 39
 
 Rapport d’activité et présentation des comptes
 
-1 Les
+1 Les organisations d’utilité publique présentent un rapport d’activité annuel con-
 
-organisations d’utilité publique présentent un rapport d’activité annuel
-conformément aux principes prévus dans les art. 662 à 670 CO10.
+formément aux principes prévus dans les art. 662 à 670 CO10.
 2 L’office peut leur imposer d’autres exigences quant à la présentation des comptes.
 
 Art. 4011
@@ -690,8 +683,8 @@ l’art. 727a CO. Le contrôle doit être fait par une personne indépendante ag
 l’Autorité fédérale de surveillance en matière de révision.
 4 Pour les organisations visées à l’al. 3 qui disposent d’un parc maximal de 30 appar-
 
-tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des comptes annuels selon ses directives, pour autant que la personne chargée du contrôle
-possède les capacités requises.
+tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des
+comptes annuels selon ses directives, pour autant que la personne chargée du contrôle possède les capacités requises.
 Art. 40a13
 
 Contrôles
@@ -738,14 +731,14 @@ RS 220
 Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7125).
 
-Ordonnance sur le logement
+O sur le logement
 
 Art. 41
 
 842.1
 
-Cautionnement des emprunts par obligations émis par les centrales
-d’émission
+Cautionnement des emprunts par obligations émis par les
+centrales d’émission
 
 Le cautionnement de l’office est accordé sous la forme du cautionnement solidaire,
 conformément à l’art. 496 CO14.
@@ -769,11 +762,14 @@ Prêts sans intérêt ou à taux préférentiel aux organisations faîtières
 1 L’office peut, à titre fiduciaire et dans un but précis, mettre à la disposition des
 
 organisations faîtières des moyens financiers pour qu’elles alimentent un fonds.
-2 Grâce à ce fonds, les organisations faîtières accordent aux maîtres d’ouvrage
+2 Grâce
 
-d’utilité publique des prêts au titre d’aides au financement restant liées à l’objet.
-Les remboursements des prêts viennent réapprovisionner le fonds et peuvent être
-utilisés pour d’autres prêts.
+à ce fonds, les organisations faîtières accordent aux maîtres d’ouvrage
+d’utilité publique des prêts au titre d’aides au financement restant liées à l’objet ou
+au titre d’aides au financement pour l’acquisition de terrain en vue de la construction
+de logements à loyer ou à prix modérés. Les remboursements des prêts viennent
+réapprovisionner le fonds et peuvent être utilisés pour d’autres prêts.16
+
 3 Les organisations faîtières doivent gérer ce fonds séparément. Les moyens financiers mis à leur disposition doivent être placés auprès d’un institut bancaire et rapporter des intérêts ou être investis dans des obligations à faible risque. Exceptionnellement, des placements à cours terme, garantis par gage immobilier auprès des
 maîtres d’ouvrage d’utilité publique, seront permis.
 4 La durée du contrat, la résiliation, le dédommagement des organisations faîtières
@@ -782,21 +778,17 @@ ainsi que les modalités à respecter pour les prêts accordés sont réglés da
 de contrats de droit public conclus entre l’office et les organisations faîtières.
 5 Le fonds de la Fondation suisse pour la promotion de l’accession à la propriété
 du logement sera maintenu conformément aux dispositions de la loi fédérale du
-4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)16.
-
-Art. 44
-
-Participations au capital
-
-La participation de la Confédération au capital des organisations d’utilité publique
-ne doit pas, en règle générale, dépasser 50 % du capital de la société, de la coopérative ou de la fondation.
+4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)17.
 
 14
 15
 16
+17
 
 RS 220
 RS 220
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3557).
 RS 843
 
 11
@@ -805,6 +797,12 @@ RS 843
 
 Habitat
 
+Art. 44
+
+Participations au capital
+
+La participation de la Confédération au capital des organisations d’utilité publique
+ne doit pas, en règle générale, dépasser 50 % du capital de la société, de la coopérative ou de la fondation.
 Art. 45
 
 Suspension extraordinaire de l’encouragement
@@ -862,9 +860,14 @@ Art. 49
 les données qu’il lui faut pour vérifier s’ils ont droit à l’aide fédérale, pour faire une
 évaluation scientifique des mesures prises en vertu de la loi et pour promouvoir la
 recherche.
-2 Il peut notamment recueillir et traiter des données concernant:
 
 12
+
+O sur le logement
+
+842.1
+
+2 Il peut notamment recueillir et traiter des données concernant:
 
 a.
 
@@ -878,11 +881,7 @@ c.
 
 les prestations d’aide sociale;
 
-Ordonnance sur le logement
-
 d.
-
-842.1
 
 l’occupation du logement.
 
@@ -942,19 +941,19 @@ Art. 51
 Calcul des coûts des devis
 
 En règle générale, le calcul des coûts des devis qui doivent être établis par des professionnels se base sur les prix pratiqués au moment du dépôt de la demande.
+
+13
+
+842.1
 Art. 52
+
+Habitat
 
 Changement dans les projets et les travaux déjà effectués
 
 Les bénéficiaires de l’aide fédérale ne doivent entreprendre aucun changement
 important ou occasionnant des frais supplémentaires dans les projets et les constructions terminées sans l’autorisation du service compétent.
-
-13
-
-842.1
 Art. 53
-
-Habitat
 
 Frais supplémentaires
 
@@ -1005,19 +1004,19 @@ Demande de réduction d’intérêts
 
 une réduction d’intérêts. Cette demande doit être accompagnée d’un certificat de
 l’autorité fiscale qui établira que les prescriptions en matière de revenu et de fortune sont remplies.
+
+14
+
+O sur le logement
+
+842.1
+
 2 Les locataires doivent fournir des renseignements sur l’occupation du logement.
 3 Les locataires doivent déposer la demande dans les deux mois qui suivent le début
 
 du bail ou l’entrée en vigueur du nouveau bail en cas de rénovation. Si la
 demande est déposée plus tard, la réduction est accordée à partir du premier jour
 du mois où la demande a été déposée.
-
-14
-
-Ordonnance sur le logement
-
-842.1
-
 4 Les propriétaires du logement qu’ils habitent doivent déposer la demande avant la
 promesse de l’aide fédérale.
 
@@ -1052,7 +1051,7 @@ Art. 60
 1 Le DEFR édicte des dispositions pour les coopératives de construction de loge-
 
 ments qui ont bénéficié de prêts conformément à l’arrêté fédéral du 7 octobre 1947
-tendant à encourager la construction de logements pour le personnel de la Confédération17. Il règle notamment la fixation et le contrôle des loyers.
+tendant à encourager la construction de logements pour le personnel de la Confédération18. Il règle notamment la fixation et le contrôle des loyers.
 2 Afin de garantir le maintien de l’affectation pour les terrains faisant l’objet de
 
 l’aide fédérale, l’interdiction du changement d’affectation et la restriction du droit
@@ -1062,12 +1061,7 @@ public à la propriété.
 
 d’un immeuble faisant l’objet de l’aide fédérale, le produit de la liquidation devra
 être affecté à la Confédération.
-4 L’office règle dans le cadre d’un contrat avec la Caisse de pension de la Confédé-
-
-ration (PUBLICA) la gestion des prêts hypothécaires accordés aux coopératives de
-construction de logements de la Confédération à partir des fonds de la Caisse fédérale d’assurance (CFA), aujourd’hui PUBLICA.
-
-17
+18
 
 [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1].
 
@@ -1076,6 +1070,11 @@ construction de logements de la Confédération à partir des fonds de la Caisse
 842.1
 
 Habitat
+
+4 L’office règle dans le cadre d’un contrat avec la Caisse de pension de la Confédé-
+
+ration (PUBLICA) la gestion des prêts hypothécaires accordés aux coopératives de
+construction de logements de la Confédération à partir des fonds de la Caisse fédérale d’assurance (CFA), aujourd’hui PUBLICA.
 
 Section 9
 
@@ -1089,30 +1088,30 @@ Sont abrogées:
 1.
 
 l’ordonnance (1) du 22 février 1966 concernant l’aide fédérale visant à
-encourager la construction de logements18;
+encourager la construction de logements19;
 
 2.
 
 l’ordonnance (2) du 22 février 1966 concernant l’aide fédérale destinée à
-encourager la construction de logements19;
+encourager la construction de logements20;
 
 3.
 
-l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers20.
+l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers21.
 
 4.
 
 l’ordonnance du 18 février 1976 concernant les limites du coût de revient
-autorisées pour l’abaissement des loyers21;
+autorisées pour l’abaissement des loyers22;
 
 5.
 
 l’ordonnance du 20 novembre 1991 concernant la fixation des loyers de
-logements objets de l’aide fédérale22;
+logements objets de l’aide fédérale23;
 
 6.
 
-l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)23.
+l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)24.
 
 Art. 62
 
@@ -1120,12 +1119,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
-18
 19
 20
 21
 22
 23
+24
 
 16
 
