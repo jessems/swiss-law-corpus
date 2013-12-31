@@ -3,25 +3,25 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83483/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf-layout"
 ---
 
-# Reglement über den Fonds zur Förderung der Kultur[^1]
+# Verordnung über den Fonds zur Förderung der Kultur[^1]
 
 (Vom 25. Juni 1996)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 27 Abs. 3 der Verordnung über den Finanzhaushalt vom 22. Oktober 1986,[^2]
+gestützt auf § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986,[^2]
 
 beschliesst:
 
-###### § 1 1. Zweck
+###### § 1[^3] 1. Zweck
 
-<sup>1</sup> Es besteht ein «Fonds zur Förderung der Kultur» (Kulturfonds) als Spezialfonds im Sinne von § 27 der Verordnung über den Finanzhaushalt.
+<sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 27 des Gesetzes über den kantonalen Finanzhaushalt.[^4]
 
 <sup>2</sup> Die Mittel des Fonds sind zur Förderung des künstlerischen Schaffens und der kulturellen Bestrebungen zu verwenden.
 
@@ -90,13 +90,13 @@ Beiträge können ausgerichtet werden an Personen und Institutionen, die Wohnsit
 
 <sup>3</sup> Er entscheidet über die Auszeichnung von Personen und Institutionen.
 
-###### § 9[^3] 6. Bildungsdepartement
+###### § 9[^5] 6. Bildungsdepartement
 
 <sup>1</sup> Das Bildungsdepartement entscheidet über Ausgaben bis zum Betrag von Fr. 2000.-.
 
 <sup>2</sup> Das Sekretariat des Bildungsdepartementes ist die Geschäftsstelle der Kulturkommission.
 
-###### § 10[^4] 7. Kulturkommission – a) Zusammensetzung
+###### § 10[^6] 7. Kulturkommission – a) Zusammensetzung
 
 <sup>1</sup> Die Kulturkommission besteht aus sieben Mitgliedern.
 
@@ -118,17 +118,20 @@ Beiträge können ausgerichtet werden an Personen und Institutionen, die Wohnsit
 
 Der Aufwand der Kulturkommission wird dem Fonds belastet.
 
-###### § 13 8. Schlussbestimmungen
+###### § 13[^7] 8. Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966[^5] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966[^8] wird aufgehoben.
 
-<sup>2</sup> Dieses Reglement tritt am 1. Januar 1997 in Kraft.[^6]
+<sup>2</sup> Dieser Erlass tritt am 1. Januar 1997 in Kraft.[^9]
 
-<sup>3</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab).
+[^1]: GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 144.110.
-[^3]: Fassung vom 17. Juni 2008.
-[^4]: Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
-[^5]: GS 15-284.
-[^6]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^3]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^4]: SRSZ 144.110.
+[^5]: Fassung vom 17. Juni 2008.
+[^6]: Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+[^7]: Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^8]: GS 15-284.
+[^9]: Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
