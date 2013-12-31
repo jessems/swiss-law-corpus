@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.100"
 title: "Legge sullo sviluppo territoriale"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120271/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/120274/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21769"
 format: "pdf"
 ---
@@ -71,14 +71,12 @@ Art. 6
 I piani previsti da questa legge sono elaborati da tecnici che dispongono delle
 qualifiche stabilite dal Consiglio di Stato.
 
+Art. 7
+
 1
 
-Geodati
-1I piani previsti da questa legge sono elaborati in forma di geodati digitali, cui è
-Art. 7
-conferito effetto giuridico.
-2Il Consiglio di Stato stabilisce i requisiti qualitativi e tecnici e provvede alla conservazione e
-accessibilità dei geodati e dei geometadati.
+…
+
 TITOLO II
 Strumenti della pianificazione territoriale
 Capitolo primo
@@ -132,13 +130,14 @@ i piani.
 Entrata in vigore
 1Gli obiettivi pianificatori entrano in vigore con l’adozione del Gran Consiglio.
 Art. 15
-
-2
-
 2Le schede di dato acquisito ed i piani entrano in vigore con la loro crescita in giudicato; quelle di
-
 risultato intermedio ed informazione preliminare con l’adozione del Consiglio di Stato.
+1
+
+Art. abrogato dalla L 28.1.2013; in vigore dal 1.1.2014 - BU 2013, 547.
+
 3Gli obiettivi, le schede ed i piani sono in seguito trasmessi al Consiglio federale per approvazione.
+
 Effetti
 1Il piano direttore vincola le Autorità e gli enti regionali per lo sviluppo.
 Art. 16
@@ -206,16 +205,19 @@ zona senza destinazione specifica.
 4Sono ammesse le zone miste e le sovrapposizioni di zona, se conformi agli scopi e ai principi
 della pianificazione del territorio.
 Piano dell’urbanizzazione
-
-3
-
 Art. 21
 Il piano dell’urbanizzazione stabilisce l’urbanizzazione generale e particolare,
 segnatamente:
-a) la rete delle vie di comunicazione (strade, sentieri, vie ciclabili, ecc.) con le relative linee
+
+a)
+b)
+c)
+
+la rete delle vie di comunicazione (strade, sentieri, vie ciclabili, ecc.) con le relative linee
 d’arretramento,
-b) la rete di smaltimento delle acque,
-c) la rete e le infrastrutture per l’approvvigionamento idrico e di energie.
+la rete di smaltimento delle acque,
+la rete e le infrastrutture per l’approvvigionamento idrico e di energie.
+
 Programma d’urbanizzazione
 1Il programma d’urbanizzazione stabilisce i comprensori da urbanizzare e i termini
 Art. 22
@@ -270,10 +272,8 @@ a) ogni cittadino attivo nel Comune,
 b) ogni altra persona o ente che dimostri un interesse degno di protezione.
 3Il ricorso è presentato per mezzo del Municipio, il quale, entro sei mesi dalla scadenza del
 termine di pubblicazione, trasmette al Consiglio di Stato tutti i ricorsi con le sue osservazioni.
-
-4
-
 Approvazione
+
 1Il Consiglio di Stato esamina gli atti, decide i ricorsi e approva in tutto o in parte il
 Art. 29
 piano regolatore; oppure nega l’approvazione.
@@ -282,6 +282,7 @@ affinché vi provveda ripetendo la procedura ordinaria; il Consiglio di Stato in
 prescindere dall’esame preliminare o applicare la procedura semplificata.
 3La decisione del Consiglio di Stato è intimata al Comune, ai ricorrenti e ai proprietari dei fondi la
 cui situazione è stata modificata dalla risoluzione ed è pubblicata nella sua parte dispositiva.
+
 Ricorso al Tribunale cantonale amministrativo
 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 Art. 30
@@ -332,9 +333,6 @@ Procedura del programma d’urbanizzazione
 Art. 36
 finanziario, e lo pubblica per un periodo di trenta giorni presso la cancelleria comunale; durante
 questo periodo ogni interessato può presentare osservazioni.
-
-5
-
 2Il Municipio adotta il programma d’urbanizzazione.
 3Il programma d’urbanizzazione è modificato in caso di mutate circostanze.
 
@@ -401,13 +399,10 @@ b) verifica periodica
 1Il Consiglio di Stato ne verifica periodicamente i parametri del Regolamento e l’elenco
 Art. 43
 dei Comuni interessati; li adatta, se del caso, sentita la commissione consultiva.
-
-6
-
 2Il Regolamento abroga tutte le norme comunali che definiscono il fabbisogno di posteggi privati;
-
 restano riservate disposizioni più restrittive a tutela dei nuclei o per motivi di mobilità e protezione
 dell’ambiente.
+
 Sezione 3
 Piano d’utilizzazione cantonale
 Definizione e componenti
@@ -464,10 +459,8 @@ Art. 50
 d’adozione.
 Sezione 4
 Piano particolareggiato
-
-7
-
 Definizione e scopo
+
 Art. 51
 Il piano particolareggiato stabilisce nel dettaglio scopo, luogo e misura dell’uso
 ammissibile del suolo di una parte esattamente delimitata del territorio comunale, quando lo
@@ -527,14 +520,8 @@ Misure
 Art. 56
 Sono misure di salvaguardia della pianificazione:
 a) la zona di pianificazione,
-
-8
-
-b)
-c)
-
-la decisione sospensiva,
-il blocco edilizio.
+b) la decisione sospensiva,
+c) il blocco edilizio.
 
 Zona di pianificazione
 a) definizione e scopo
@@ -594,11 +581,9 @@ b) il Comune, contro la zona di pianificazione stabilita dal Consiglio di Stato.
 3Contro le decisioni di sospensione o di blocco edilizio è dato ricorso ai sensi della legge edilizia
 cantonale del 13 marzo 1991 (LE).
 Capitolo terzo
-
-9
-
 Edificabilità dei fondi
 Sezione 1
+
 Principio e eccezioni
 Autorizzazione edilizia
 1L’edificazione o trasformazione di costruzioni è permessa solo con l’autorizzazione
@@ -658,12 +643,9 @@ sparsi ed edifici tipici del paesaggio
 Art. 70
 l’insediamento duraturo dev’essere rafforzato in vista dello sviluppo auspicabile del territorio ai
 sensi dell’art. 39 cpv. 1 OPT.
-
-10
-
 2Può essere autorizzata, siccome d’ubicazione vincolata, la modifica dell’utilizzazione di edifici
-
 esistenti, protetti perché elementi tipici del paesaggio ai sensi dell’art. 39 cpv. 2 OPT; il piano
+
 direttore indica i criteri secondo i quali va valutato il carattere degno di protezione dei paesaggi e
 degli edifici tipici ai sensi di tale norma. Devono essere adempiute le condizioni dell’art. 39 cpv. 3
 OPT.
@@ -726,15 +708,12 @@ unicamente nei comparti per grandi generatori di traffico e nei centri dei poli 
 pianificazione dell’utilizzazione ha delimitato conformemente alle indicazioni del piano direttore.
 2L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico è rilasciata:
 a) se il progetto è conforme ad una zona ai sensi dell’art. 73 cpv. 2 o cpv. 3 e
-
-11
-
-b)
-
-se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
+b) se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
 infrastrutture di mobilità e quelle di sistemazione urbanistica; gli oneri sono stabiliti
 dall’autorizzazione edilizia o da un contratto di diritto pubblico.
+
 3L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico stabilisce che
+
 l’allacciamento alla rete viaria e l’integrazione nella rete dei trasporti pubblici siano realizzati al più
 tardi con l’entrata in esercizio dell’impianto.
 Eccezioni per grandi generatori di traffico
@@ -789,13 +768,11 @@ Il Comune può delimitare zone edificabili d’interesse comunale (ZEIC), nelle 
 a disposizione delle persone fisiche o giuridiche che adempiono i requisiti legali terreni destinati
 alla residenza primaria o all’attività di produzione non intensiva di beni, al fine di realizzare gli
 obiettivi di sviluppo socio-economico del piano regolatore.
-
-12
-
 b) acquisizione
 Art. 81
 Il Comune acquisisce i terreni necessari in via contrattuale o mediante espropriazione,
 al valore precedente l’attribuzione alla zona edificabile d’interesse comunale.
+
 c) assegnazione di terreni destinati
 alla residenza primaria
 1Il Comune assegna il terreno destinato alla residenza primaria alle persone fisiche che
@@ -853,11 +830,9 @@ c) le condizioni di assegnazione dei fondi,
 d) la forma, il prezzo d’assegnazione e le condizioni di pagamento,
 e) le condizioni dell’esercizio del diritto di recupera e prelazione e il calcolo del plusvalore.
 TITOLO IV
-
-13
-
 Finanziamento della pianificazione
 Principio
+
 Art. 88
 Il Cantone ed i Comuni finanziano, nell’ambito delle rispettive competenze,
 l’elaborazione e l’attuazione dei piani previsti da questa legge.
@@ -915,13 +890,11 @@ classificati in oggetti d’importanza nazionale, cantonale o locale.
 possibile conservati nelle loro caratteristiche.
 3I Comuni rilevano i paesaggi d’importanza locale nella procedura di pianificazione
 dell’utilizzazione.
-
-14
-
 b) istituzione della tutela
 Art. 96
 Gli strumenti della pianificazione territoriale stabiliscono contenuti e modalità della
 tutela.
+
 Sezione 2
 Misure di valorizzazione
 Progetto di paesaggio
@@ -972,12 +945,10 @@ Art. 103 1Il Cantone finanzia misure di tutela di oggetti d’importanza naziona
 2Per gli oggetti d’importanza cantonale i Comuni, dopo essere stati sentiti, possono essere
 chiamati a partecipare alla spesa in base alla loro capacità finanziaria, sino ad un massimo del
 25%; il contributo è stabilito dal Consiglio di Stato.
-
-15
-
 b) oggetti d’importanza locale
 Art. 104 I Comuni finanziano misure di tutela di oggetti d’importanza locale, cui il Cantone può
 partecipare accordando contributi sino ad un massimo del 50% della spesa.
+
 Misure di valorizzazione
 Art. 105 1I Comuni finanziano l’elaborazione del progetto di paesaggio comprensoriale, cui il
 Cantone può contribuire nella misura del 50% della spesa.
@@ -998,9 +969,12 @@ Art. 107 Le procedure in corso prima dell’entrata in vigore di questa legge so
 secondo il diritto anteriore.
 Tecnici qualificati
 Art. 108 Per il riconoscimento della qualifica di tecnici restano riservati i diritti acquisiti.
-Geodati
-Art. 109 Per un periodo di cinque anni dall’entrata in vigore di questa legge, il Consiglio di Stato
-può rinunciare all’obbligo di elaborare i piani in forma di geodati digitali.
+Art. 109
+
+2
+
+…
+
 Urbanizzazione
 Art. 110 1Il piano e il programma dell’urbanizzazione di cui agli articoli 21 e 22 devono essere
 adottati al più tardi entro cinque anni dall’entrata in vigore di questa legge.
@@ -1017,12 +991,12 @@ Entrata in vigore
 Art. 112 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge ed il suo
 allegato di abrogazione e modifica di leggi sono pubblicati nel Bollettino ufficiale delle leggi e degli
 atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 1
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 3
 
 Pubblicata nel BU 2011, 525.
 
-1
+2
+3
 
+Art. abrogato dalla L 28.1.2013; in vigore dal 1.1.2014 - BU 2013, 547.
 Entrata in vigore: 1° gennaio 2012 - BU 2011, 525.
-
-16
