@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20130701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Juli 2013)
+vom 30. Oktober 2002 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -80,7 +80,7 @@ SR 910.1
 919.117.72
 c.
 
-Landwirtschaft
+Vollzug des Landwirtschaftsgesetzes
 
 auf Marktentlastungsmassnahmen.3
 
@@ -141,7 +141,7 @@ verarbeitet wird, in der Organisation angemessen vertreten sind;
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
-Branchen- und Produzentenorganisationen
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -215,7 +215,7 @@ men auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
 
 919.117.72
 
-Landwirtschaft
+Vollzug des Landwirtschaftsgesetzes
 
 4 Vereinigt ein Betrieb zwei Drittel oder mehr der Stimmberechtigten seiner Stufe
 
@@ -272,7 +272,7 @@ zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
-Branchen- und Produzentenorganisationen
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -341,7 +341,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 919.117.72
 
-Landwirtschaft
+Vollzug des Landwirtschaftsgesetzes
 
 (WBF)7 über die Beitragsänderungen. Das WBF passt den Anhang entsprechend
 an.8
@@ -403,7 +403,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012
 (AS 2011 5481)
 
-Branchen- und Produzentenorganisationen
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
@@ -433,7 +433,7 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 919.117.72
 
-Landwirtschaft
+Vollzug des Landwirtschaftsgesetzes
 
 Anhang 111
 (Art. 10)
@@ -492,11 +492,11 @@ b.
 
 Fettgehalt in der Trockenmasse über 530 g/kg
 
-Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom 23.
-Mai 2012 (AS 2012 3471) und vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013
-1759).
+Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
+23. Mai 2012 (AS 2012 3471), vom 7. Juni 2013 (AS 2013 1759) und vom 23. Okt. 2013,
+in Kraft seit 1. Jan. 2014 (AS 2013 4025).
 
-Branchen- und Produzentenorganisationen
+Verordnung über die Branchen- und Produzentenorganisationen
 
 c.
 
@@ -567,7 +567,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 919.117.72
 
-Landwirtschaft
+Vollzug des Landwirtschaftsgesetzes
 
 B. Branchenorganisation Milch
 1. Geltungsbereich
@@ -590,52 +590,15 @@ Milchverwerter: Milchverwerter nach Artikel 4 der landwirtschaftlichen
 Begriffsverordnung vom 7. Dezember 199812.
 
 3. Milchkaufverträge
-3.1 Die Milchkaufverträge nach Artikel 36b Absatz 2 des Landwirtschaftsgesetzes
-vom 29. April 199813 (LwG) der Milchproduzentinnen und Milchproduzenten mit
-einem Milchverwerter (Erstmilchkäufer) müssen:
+3.1 …
+3.2 Milchproduzentinnen, Milchproduzenten, Milchverwerter und Milchhändler
+müssen beim Kauf und Verkauf von Milch einen schriftlichen Milchkaufvertrag für
+die Dauer von mindestens einem Jahr abschliessen. Der Vertrag muss:
 a.
-
-schriftlich abgeschlossen werden; und
-
-b.
-
-die Milchmenge nach ihrem Verwendungszweck in die folgenden Segmente
-unterteilen:
-Segment
-
-Milch zur Verwendung für:
-
-A
-
-– Milchprodukte mit hoher Wertschöpfung (geschützt oder
-gestützt)
-
-B
-
-– Milchprodukte mit eingeschränkter Wertschöpfung bzw. höherem Konkurrenzdruck (ungeschützt und ungestützt, einschliesslich verkäste Industriemilch für den Export)
-
-C
-
-– Regulierprodukte bzw. Abräumprodukte ohne Beihilfe
-
-3.2 Milchverwerter und Milchhändler müssen beim Kauf und Verkauf von Milch
-einen schriftlichen Milchkaufvertrag für die Dauer von mindestens einem Jahr
-abschliessen. Der Vertrag muss:
-a.
-12
-13
-
-10
 
 eine Vereinbarung über Milchmenge und Milchpreise enthalten; und
-SR 910.91
-SR 910.1
-
-Branchen- und Produzentenorganisationen
 
 b.
-
-919.117.72
 
 die Milchmenge nach ihrem Verwendungszweck in die folgenden Segmente
 unterteilen:
@@ -659,6 +622,17 @@ C
 
 3.3 Die Einteilung der einzelnen Milchprodukte in das A-, B- oder C-Segment
 erfolgt gemäss der nachfolgenden Tabelle:
+
+12
+
+10
+
+SR 910.91
+
+Verordnung über die Branchen- und Produzentenorganisationen
+
+919.117.72
+
 Segment
 
 Milch zur Verwendung für:
@@ -692,19 +666,10 @@ C
 Regulierprodukte bzw. Abräumprodukte ohne Beihilfe
 – Butter und Magermilchpulver Export
 – Vollmilchpulver Export
-11
-
-919.117.72
-
-Segment
-
-Landwirtschaft
-
-Milch zur Verwendung für:
-
 – Rahm Export
 – Milch (mehr als 3,0 Prozent Fett) Export
 – Rahm für Butterexport
+
 4. Statuten oder Reglemente
 4.1 Auf den Abschluss eines schriftlichen Vertrags kann verzichtet werden, wenn
 sich die übrigen Anforderungen nach Ziffer 3.1 oder 3.2 aus Statuten oder Reglementen einer Vertragspartei ergeben.
@@ -712,6 +677,12 @@ sich die übrigen Anforderungen nach Ziffer 3.1 oder 3.2 aus Statuten oder Regle
 minimale einjährige Milchliefer- bzw. Milchabnahmepflicht auch bei einem Austritt
 oder Ausschluss aus der Organisation garantieren, sofern beiden Parteien die Einhaltung der Pflichten auch nach dem Austritt oder Ausschluss weiterhin zugemutet
 werden kann.
+11
+
+919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
+
 5. Informationspflichten
 5.1 Der Milchverwerter muss den Milchverkäufer auf Anfrage darüber informieren,
 in welchen Segmenten und zu welchen Produkten seine gelieferte Milch verarbeitet
@@ -730,9 +701,6 @@ Segment ausgewiesen werden.
 8. Meldepflicht betreffend Segmentierung
 8.1 Der TSM Treuhand GmbH (TSM) sind monatlich die nachfolgenden Daten zu
 melden:
-
-12
-
 a.
 
 die Milcheinkäufe in den einzelnen Segmenten je Milchverkäufer;
@@ -745,10 +713,6 @@ c.
 
 die mit Milch aus dem B- und dem C-Segment hergestellten und exportierten Milchprodukte nach der von der BO Milch vorgegebenen Struktur.
 
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 8.2 Die gestützt auf Artikel 43 Absatz 1 LwG erhobenen Daten können von der
 TSM für die Plausibilisierung der Meldungen nach Ziffer 8.1 und für die Berechnung der Milchfett- und Milchproteinbilanz nach Ziffer 9.3 verwendet werden.
 8.3 Der TSM sind, auf deren Verlangen hin, zu Kontrollzwecken die Verkaufs- und
@@ -759,6 +723,12 @@ Exportbelege für die im B- und C-Segment hergestellten und exportierten Milchpr
 zugekauften Milchmengen mit den im B- und C-Segment verkauften Milchmengen
 respektive mit den im B- und C-Segment hergestellten und exportierten Milchprodukten übereineinstimmen.
 9.2 Über die Periode vom 1. Juli bis zum 30. Juni des Folgejahres darf die Abweichung zwischen eingekaufter und verkaufter respektive verarbeiteter und exportierter B- und C-Milch je Segment maximal 5 Prozent der im jeweiligen Segment eingekauften Milchmenge betragen.
+12
+
+Verordnung über die Branchen- und Produzentenorganisationen
+
+919.117.72
+
 9.3 Die Kontrolle erfolgt, falls keine Milchprodukte hergestellt wurden, auf Basis
 eines Milchmengenvergleiches. Bei der Herstellung von Milchprodukten im
 B-Segment wird zur Kontrolle eine Milchproteinbilanz (in Kilogramm) und bei der
@@ -790,12 +760,6 @@ c.
 
 die Summe der mit Milch aus dem B- und C-Segment hergestellten und exportierten Milchprodukte.
 
-13
-
-919.117.72
-
-Landwirtschaft
-
 12. Sanktionssystem
 12.1 Werden Mängel in der Umsetzung der Bestimmungen in den Ziffern 7–9
 festgestellt, müssen die Mängel innerhalb von 30 Tagen behoben werden. Liegt ein
@@ -811,15 +775,16 @@ erhoben werden, der höchstens der Differenz zwischen dem Einkaufspreis und dem
 Richtpreis der BO Milch für das A-Segment plus 10 Rappen entspricht.
 13. Vollzug
 Die BO Milch vollzieht die Bestimmungen dieses Anhangs. Sie überweist die eingeforderten Beträge dem Bund.
+
+13
+
+919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
+
 14. Geltungsdauer
 Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis zum
 30. Juni 2015.
-
-14
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
 
 C. Branchenorganisation Emmentaler Switzerland
 1. Geltungsbereich
@@ -836,6 +801,9 @@ durch Übertragung von einer schliessenden Produktionsstätte unter Berücksicht
 in Ziffer 3.2 zugeteilt.
 3. Bemessungsgrundlage für die Referenzmenge
 3.1 Für Produktionsstätten, die bereits im Zeitpunkt des Inkrafttretens dieses Anhangs Emmentaler herstellen, wird die Referenzmenge wie folgt bemessen:
+
+14
+
 a.
 
 Für eine Produktionsstätte, die im Produktionsjahr 2010/2011 (1. Mai 2010
@@ -849,15 +817,14 @@ Inkrafttreten dieses Anhangs pflichtenheftkonforme Milch von schliessenden Produ
 Summe aus ihrer eigenen Referenzmenge nach Buchstabe a und der von der
 ES nachgeprüften Referenzmenge, die die schliessende Produktionsstätte
 übertragen darf. Die Referenzmenge der schliessenden Produktionsstätten
-wird der übernehmenden Produktionsstätte übertragen, sofern die übernommene Milch in dieser während mindestens einem Jahr verarbeitet wird. Diese Referenzmenge ergibt sich aus der übernommenen pflichtenheftkonformen Milchmenge, berechnet mit dem Ausbeutefaktor 8.15. Milch, die aus
-anderen Quellen bezogen wurde, berechtigt die übernehmende Produktionsstätte nicht zu einer zusätzlichen Referenzmenge.
+wird der übernehmenden Produktionsstätte übertragen, sofern die übernommene Milch in dieser während mindestens einem Jahr verarbeitet wird. Diese Referenzmenge ergibt sich aus der übernommenen pflichtenheftkonfor-
 
-15
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
-Landwirtschaft
-
+men Milchmenge, berechnet mit dem Ausbeutefaktor 8.15. Milch, die aus
+anderen Quellen bezogen wurde, berechtigt die übernehmende Produktionsstätte nicht zu einer zusätzlichen Referenzmenge.
 3.2 Für Produktionsstätten, die ab Inkrafttreten dieses Anhangs die Produktion von
 Emmentaler neu aufnehmen wollen, wird die Referenzmenge unter Berücksichtigung folgender Punkte festgelegt:
 a.
@@ -893,13 +860,16 @@ nicht über eine Handelsfirma vermarktet.
 der letzten sechs Monate taxierten Monatsproduktionen als Referenz. Die durchschnittlichen Taxationspunkte jeder Produktionsstätte werden für jede freigegebene
 Produktionsmenge neu berechnet. Die Produktionsstätten werden entsprechend der
 Qualität in der Referenzperiode in folgende sieben Stufen eingeteilt:
-
-16
-
 a.
 
 Stufe 1 (19.75–20.00 Taxationspunkte): erhält einen Bonus (Basismenge
 plus 10 Prozent);
+
+15
+
+919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
 
 b.
 
@@ -910,10 +880,6 @@ c.
 
 Stufe 3 (19.25–<19.50 Taxationspunkte): erhält einen Bonus (Basismenge
 plus 5 Prozent);
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
 
 d.
 
@@ -957,15 +923,14 @@ zusätzlich innerhalb von 12 Monaten kompensieren. Die zu kompensierende Menge
 wird in der Regel nach Bekanntwerden ihres Umfangs bei der nächsten einzelbetrieblichen Freigabe einer Produktionsmenge in Abzug gebracht.
 7.3 Jeder Produktionsstätte wird eine abgabefreie Überschreitung von 5 Prozent von
 einem Zwölftel der Referenzmenge gewährt. Diese Überschreitung wird bei jeder
-einzelbetrieblichen Freigabe einer Produktionsmenge rollend und unter Berücksichtigung allfälliger Über- oder Unterschreitungen neu berechnet. Unterschreitungen
-dienen ausschliesslich dazu, die tolerierte abgabefreie Überschreitung wieder wettzumachen, und berechtigen nicht zur Nachproduktion.
+einzelbetrieblichen Freigabe einer Produktionsmenge rollend und unter Berücksich16
 
-17
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
-Landwirtschaft
-
+tigung allfälliger Über- oder Unterschreitungen neu berechnet. Unterschreitungen
+dienen ausschliesslich dazu, die tolerierte abgabefreie Überschreitung wieder wettzumachen, und berechtigen nicht zur Nachproduktion.
 7.4 Wer weniger produziert als die freigegebene Produktionsmenge, verliert das
 Anrecht auf die nicht produzierte Menge. Vorbehalten bleibt Ziffer 7.3.
 8. Übertragung von Referenzmengen
@@ -1012,17 +977,17 @@ ausserhalb dieser Produktionsgemeinschaft weiter, so nimmt sie ihre Referenzmeng
 mit.
 10.3 Stellte oder stellt eine Produktionsstätte nach dem Produktionsjahr 2010/2011
 die Produktion ein, so kann ihre Referenzmenge auf die übrigen bisherigen Produktionsstätten der Produktionsgemeinschaft übertragen werden.
+
+17
+
+919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
+
 11. Meldepflicht der Hersteller
 Die Hersteller melden der ES die Mitte des dritten Monats nach dem Produktionsmonat eingewogene Menge an Emmentaler (inkl. Ortsreserve) sowie die zu Klasse 2
 oder 3 deklassierte Ware in Kilogramm und die jeweilige Anzahl Laibe. Die Daten
 sind bis zum ersten Tag des Folgemonats der ES zu übermitteln.
-
-18
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 12. Weitergabe von Daten
 Die TSM Treuhand GmbH (TSM) übermittelt der ES auf Anfrage folgende Daten
 von jeder Produktionsstätte, die Emmentaler oder «übrige Hartkäse vollfett» gemäss
@@ -1071,13 +1036,12 @@ die Geltungsdauer nach Ziffer 14.1 bis zum 30. Juni 2015 verlängern, sofern die
 bis Ende Februar 2014 den schriftlichen Nachweis erbringt, dass sie erfolgreich an
 der Umsetzung der Premiumstrategie für den Emmentaler gearbeitet hat.
 
-19
+18
+
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
-
-Landwirtschaft
-
-Anhang 214
+Anhang 213
 (Art. 11)
 
 A. Produzentenorganisation Schweizer Milchproduzenten
@@ -1126,19 +1090,19 @@ die Milchmenge, welche die Produzentinnen und Produzenten den Milchverwertern ve
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
-14
-
-20
+13
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
 25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
 (AS 2011 2417), vom 31. Aug. 2011 (AS 2011 4347), Ziff. II der V vom 26. Okt. 2011
-(AS 2011 5481) und Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3471).
+(AS 2011 5481), Ziff. I der V vom 23. Mai 2012 (AS 2012 3471) und vom 23. Okt. 2013,
+in Kraft seit 1. Jan. 2014 (AS 2013 4025).
 
-Branchen- und Produzentenorganisationen
+19
 
 919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
 
 B. Produzentenorganisation Schweizerischer Bauernverband
 1. Höhe der Beiträge
@@ -1162,7 +1126,7 @@ d.
 
 2. Verwendung der Beiträge
 Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikation
-Schweizer Landwirtschaft gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199815 eingesetzt werden.
+Schweizer Landwirtschaft gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199814 eingesetzt werden.
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
@@ -1186,16 +1150,16 @@ Legelinien) oder 500 Legehennen halten.
 Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikation
 Schweizer Ei gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 1998 eingesetzt werden.
 
-15
+14
+
+20
 
 [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
 
-21
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
-
-Landwirtschaft
 
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
@@ -1236,9 +1200,6 @@ Messen und Ausstellungen.
 3. Weitergabe von Daten
 Die TSM Treuhand GmbH übermittelt der ES auf Anfrage folgende Daten von
 jedem Betrieb, der Emmentaler oder «übrige Hartkäse vollfett» gemäss Produkteliste ASMB nach Buchstabe d herstellt:
-
-22
-
 a.
 
 die Adressen der Hersteller und, falls vorhanden, der Affineure;
@@ -1261,9 +1222,11 @@ e.
 die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von mehr als
 70 Kilogramm verarbeitete Milchmenge;
 
-Branchen- und Produzentenorganisationen
+21
 
 919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
 
 f.
 
@@ -1327,30 +1290,13 @@ die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
-23
+22
+
+Verordnung über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
-Landwirtschaft
-
-F. Branchenorganisation Milch
-1. Höhe der Beiträge
-Milchproduzentinnen und Milchproduzenten, die Nichtmitglieder sind, müssen
-1 Rappen je Kilogramm vermarktete Milch an die Branchenorganisation Milch
-(BO Milch) als Branchenorganisation nach Artikel 2 Absatz 1 leisten.
-2. Verwendung der Beiträge
-Die nach Ziffer 1 geleisteten Beiträge müssen zur zeitlich befristeten Förderung des
-Absatzes von Butter, Vollmilchpulver, Rahm und Milch (mit mehr als 3,0 % Fettgehalt) eingesetzt werden.
-3. Weitergabe von Daten
-Die TSM Treuhand GmbH übermittelt der BO Milch auf Anfrage folgende Daten:
-a. die Adressen der Milchverwerter und der Direktvermarkter;
-b. die Milchmenge, welche die Produzentinnen und Produzenten den Milchverwertern verkauft haben.
-4. Kontrolle
-Die Umsetzung der Massnahmen nach Ziffer 2 wird von einer von der BO Milch
-unabhängigen Stelle kontrolliert.
-5. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 30. April 2013.
-
+F. …
 G. …
 H. …
 I. Branchenverband Schweizer Reben und Weine
@@ -1361,13 +1307,7 @@ eingetragene Fläche des dem Einzug vorangehenden Jahres.
 1.2 Einkellerer, die Nichtmitglieder sind, müssen pro Kilogramm eingekellerter
 Trauben einen Jahresbeitrag von 0,55 Rappen an den Branchenverband Schweizer
 Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Der
-Einzug des Jahresbeitrags basiert auf der nach Artikel 29 Absatz 6 der Weinverord24
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
-nung vom 14. November 200716 eingereichten Einkellerungsmeldung des dem
+Einzug des Jahresbeitrags basiert auf der nach Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200715 eingereichten Einkellerungsmeldung des dem
 Einzug vorangehenden Jahres.
 1.3 Die Nichtmitglieder sind von der Beitragspflicht befreit, wenn der Kanton, eine
 Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge gemäss seinen eigenen Bestimmungen erhebt und die Beiträge der Nichtmitglieder selber leistet.
@@ -1380,6 +1320,17 @@ beträgt, wird auf die Beitragserhebung bei Nichtmitgliedern verzichtet.
 Der nach Ziffer 1 zu leistende Beitrag darf nur für die Werbekampagne der Jahre
 2012, 2013 und 2014 zur Förderung von Schweizer Wein eingesetzt werden. Die
 nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf neue Rechnung vorgetragen werden.
+
+15
+
+SR 916.140
+
+23
+
+919.117.72
+
+Vollzug des Landwirtschaftsgesetzes
+
 3. Weitergabe von Daten
 3.1 Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen
 Stellen übermitteln dem Branchenverband Schweizer Reben und Weine oder den
@@ -1394,14 +1345,4 @@ Produzenten und Einkellerer.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2014.
 
-16
-
-SR 916.140
-
-25
-
-919.117.72
-
-26
-
-Landwirtschaft
+24
