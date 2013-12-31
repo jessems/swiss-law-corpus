@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20101101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und deren Erzeugnisse
 
 817.022.109
 
-vom 23. November 2005 (Stand am 1. November 2010)
+vom 23. November 2005 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -101,6 +101,7 @@ Müllereiprodukte
 1 Müllereiprodukte
 
 sind mechanisch zerkleinerte Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte oder Ölsaaten. Sie können zusätzlich behandelt sein.7
+
 2 Je nach Herstellungsverfahren werden unterschieden:
 
 a.
@@ -143,11 +144,11 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4639).
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
 
 817.022.109
 
-g.9 Mehl: fein vermahlene Körner und Teile von Körnern mit einer Partikelgrösse von mehrheitlich weniger als 180 μm;
+g.9 Mehl: fein vermahlene Körner und Teile von Körnern mit einer Partikelgrösse von mehrheitlich weniger als 180 m;
 h.
 
 Keimling: fett- und proteinhaltiger Embryo, mit oder ohne Scutellum
@@ -192,8 +193,9 @@ Spezialmehl
 1 Spezialmehl ist Mehl, das sich von Normalmehl entweder durch seine Zusammen-
 
 setzung oder durch den Verwendungszweck deutlich unterscheidet (z.B. Dinkelmehl, Roggenmehl, Gerstenmehl, Fünfkornmehl, Mehl mit Zugabe von Weizenkeimlingen, Kuchenmehl, Biskuitmehl).
-2 Spezialvollkornmehl ist ein aus dem ganzen Getreidekorn oder aus ganzen stärkehaltigen Körnerfrüchten gewonnenes Mehl; ausgenommen ist Weizen.12
+2 Spezialvollkornmehl ist ein aus dem ganzen Getreidekorn oder aus ganzen stärke-
 
+haltigen Körnerfrüchten gewonnenes Mehl; ausgenommen ist Weizen.12
 Art. 713
 
 Stärke
@@ -247,7 +249,9 @@ im Malz natürlicherweise vorhandenen Enzymen gewonnen werden.14
 
 2. Abschnitt: Anforderungen
 Art. 11
-1 Der Wassergehalt von Müllereiprodukten darf 15,5 Massenprozent nicht übersteigen. Vorbehalten bleibt Absatz 5 Buchstabe a.15
+1 Der Wassergehalt von Müllereiprodukten darf 15,5 Massenprozent nicht überstei-
+
+gen. Vorbehalten bleibt Absatz 5 Buchstabe a.15
 2 Normalmehle
 
 müssen folgende Mineralstoffgehalte (Aschegehalt) aufweisen
@@ -296,14 +300,13 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4639).
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
 
 817.022.109
 
 4 Acerolapulver darf als Trägerstoffe Zutaten wie Stärke oder Maltodextrin bis zu
 
 70 Massenprozent enthalten.17
-
 5 Stärke muss folgende Anforderungen erfüllen:
 
 a.
@@ -317,6 +320,7 @@ die Trockensubstanz).
 3. Abschnitt: Behandlungsverfahren
 Art. 12
 1 Die Behandlung von Getreide (z.B. Reis oder Gerste) mit Stärkezucker, Speiseölen
+
 oder Speisefetten ist bis 0,8 Massenprozent gestattet.
 2 Verboten sind die Bleichung von Mehl und die Behandlung von Müllereiprodukten
 
@@ -328,8 +332,8 @@ Art. 13
 1 Bei Malz, Malzmehl und Malzextrakt sowie bei Spezialvollkornmehl muss die
 
 Getreideart angegeben werden (z.B. Gerstenmalz, Roggenvollkornmehl).19
-
 2 Zugaben nach Artikel 11 Absatz 3, einschliesslich die Trägerstoffe der natürlichen
+
 Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.
 
 17
@@ -393,7 +397,6 @@ Sachbezeichnung
 1 Als «Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Normalbrot
 
 bezeichnet werden.
-
 2 Spezialbrot muss entsprechend bezeichnet werden (z.B. als Roggenbrot, Dinkel-
 
 brot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder Früchtebrot).
@@ -417,7 +420,7 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4965).
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
 
 817.022.109
 
@@ -450,8 +453,7 @@ Art. 17
 
 Übrige Kennzeichnung
 
-Wird Normalbrot aus Normalmehl hergestellt, dem Zutaten nach Artikel 11
-Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der
+Wird Normalbrot aus Normalmehl hergestellt, dem Zutaten nach Artikel 11 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der
 natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
 3. Abschnitt:26 Back- und Dauerbackwaren
@@ -467,8 +469,14 @@ Fetten und Zuckerarten durch Backen, Rösten, Trocknen oder ähnliche Verfahren
 Milch und Milchprodukte, Kakao, Schokolade, Couverture, Glasurmassen, Honig,
 Gewürze, Nüsse und Fruchtzubereitungen verwendet werden.
 2 Dauerbackwaren sind Feinbackwaren, die bei sachgemässer Lagerung mindestens
-einen Monat haltbar sind.
 
+einen Monat haltbar sind.
+Art. 19
+
+Sachbezeichnung
+
+Wird in der Sachbezeichnung auf eine der nachstehenden Zutaten hingewiesen, so
+gelten folgende Anforderungen:
 25
 26
 27
@@ -482,15 +490,9 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2
 7
 
 817.022.109
-Art. 19
+a.
 
 Lebensmittel und Gebrauchsgegenstände
-
-Sachbezeichnung
-
-Wird in der Sachbezeichnung auf eine der nachstehenden Zutaten hingewiesen, so
-gelten folgende Anforderungen:
-a.
 
 Milch: 1 kg des Gebäckanteils muss mindestens 100 g Milch oder die entsprechende Menge Vollmilchpulver enthalten.
 
@@ -528,7 +530,13 @@ lediglich angetrocknet werden. Die Behandlung mit heissem Wasser oder mit Wasser
 3 Sterilisierte Teigwaren sind frische Teigwaren, die jedoch vor dem Inverkehrbrin-
 
 gen sterilisiert werden.
+Art. 22
 
+Anforderungen
+
+1 Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht
+
+überschreiten.
 28
 29
 30
@@ -542,27 +550,16 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4639).
 
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
-
-Art. 22
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
 
 817.022.109
 
-Anforderungen
-
-1 Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht
-
-überschreiten.
-
-2 Die titrierbare Säure von Trockenteigwaren darf nicht mehr als 10
+2 Die titrierbare Säure von Trockenteigwaren darf nicht mehr als 10 ml NaOH
 
 (1 mol/l) pro 100 g betragen; ausgenommen sind Eierteigwaren.
-
-ml NaOH
-
 3 Die Zugabe von Hühnereiweiss und Klebereiweiss, Speisefett und Speiseöl sowie
-von Speisesalz ist gestattet.
 
+von Speisesalz ist gestattet.
 Art. 23
 
 Sachbezeichnung
@@ -571,7 +568,10 @@ Sachbezeichnung
 
 «Teigwaren» bezeichnete Produkte dürfen nur aus Weizenmahlprodukten
 hergestellt sein.
-2 Werden Teigwaren mit anderen Müllereiprodukten (z.B. Mehl von Roggen, Gerste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
+
+2 Werden Teigwaren mit anderen Müllereiprodukten (z.B. Mehl von Roggen, Ger-
+
+ste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
 3 Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung ange-
 
 geben werden. Ausgenommen sind:
@@ -594,6 +594,7 @@ wenn das Erzeugnis mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern
 oder 36 g Trockenvollei auf 1 kg Müllereiprodukte enthält. Bei Verwendung von
 Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von Vollei
 entsprechen.
+
 5 In der Sachbezeichnung darf auf Milch hingewiesen werden («Milchteigwaren»),
 
 wenn das Erzeugnis mindestens 20 g Milchtrockenmasse pro Kilogramm Müllereiprodukte enthält.
@@ -609,14 +610,19 @@ Tofu und Tempeh32
 1 Tofu ist ein Erzeugnis, das hergestellt wird aus Sojabohnen und Wasser unter
 
 Zusatz eines Koagulierungsmittels mit oder ohne Abscheidung von Flüssigkeit.
+2 Zur Koagulierung dürfen die Mittel gemäss Anhang verwendet werden.
+3 …33
 
 31
 32
+33
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4965).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4965).
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4965).
 
 9
 
@@ -624,8 +630,6 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Zur Koagulierung dürfen die Mittel gemäss Anhang verwendet werden.
-3 …33
 4 Tempeh
 
 ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen (z.B.
@@ -639,8 +643,8 @@ Andere Produkte aus Pflanzenproteinen
 
 nen oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutaten
 hergestellt werden und die nicht Produkte nach Artikel 24 sind.
-
 2 Die Sachbezeichnung richtet sich nach Artikel 3 der Verordnung des EDI vom
+
 23. November 200534 über die Kennzeichnung und Anpreisung von Lebensmitteln.
 Fleischersatzprodukte können zusätzlich als «vegetarisches Schnitzel», «vegetarisches Plätzli», «vegetarisches Ragout» usw. bezeichnet werden.
 
@@ -664,25 +668,6 @@ Pudding- und Crèmepulver
 Pudding- und Crèmepulver muss bei Zubereitung nach Gebrauchsanweisung ein
 Lebensmittel nach Artikel 26 ergeben.
 
-33
-34
-35
-36
-
-10
-
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4965).
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4639).
-Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4639).
-
-Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse
-
-817.022.109
-
 6a. Kapitel:37 Ölsaaten
 Art. 27a
 
@@ -691,46 +676,81 @@ Definition
 Unter Ölsaaten werden kleinkörnige Pflanzensamen wie Raps, Sonnenblumenkerne,
 Leinsamen, Mohn oder Sesam verstanden, die vorwiegend zur Gewinnung von
 Pflanzenölen oder ganz oder gemahlen als Zutat zu anderen Lebensmitteln dienen.
-Art. 27b
+
+34
+35
+36
+37
+
+10
+
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4639).
+
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
+
+Art. 27b38
+
+817.022.109
 
 Chiasamen
 
-1 Chiasamen (Salvia hispanica) und gemahlene Chiasamen sind zur Verwendung in
+1 Chiasamen (Salvia hispanica) und gemahlene Chiasamen sind zur Verwendung bis
 
-Backwaren bis zu 5 % des Endproduktes zulässig.
+zu 10 Prozent des Endproduktes zulässig in:
+a.
 
-2 Sie müssen der Spezifikation gemäss Anhang der Entscheidung 2009/827/EG38
+Backwaren;
 
-entsprechen.
+b.
+
+Frühstückscerealien;
+
+c.
+
+Mischungen aus Früchten, Nüssen und Samen.
+
+2 Chiasamen als solcher darf nur vorverpackt an Konsumentinnen und Konsumenten
+
+verkauft werden.
+3 Bei
+
+vorverpackten Chiasamen ist eine zusätzliche Kennzeichnung erforderlich,
+welche die Angabe für die Konsumentinnen und Konsumenten enthält, dass eine
+tägliche Aufnahme von 15 g nicht überschritten werden darf.
+
+4 Chiasamen
+
+muss den Anforderungen gemäss Anhang I des Durchführungsbeschlusses 2013/50/EU39 entsprechen.
 
 7. Kapitel: Anpassung des Anhangs
-Art. 28
-Das Bundesamt für Gesundheit passt den Anhang dieser Verordnung regelmässig
-dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
+Art. 2840
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt den Anhang
+dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie
+dem Recht der wichtigsten Handelspartner der Schweiz an.
 
 8. Kapitel: Inkrafttreten
 Art. 29
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 13. Oktober 201039
-Lebensmittel, die der Änderung vom 13. Oktober 2010 dieser Verordnung nicht
-entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr nach Inkrafttreten) nach
-bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
-noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
-abgegeben werden.
-
-37
 38
-
 39
 
-Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4639).
-Entscheidung 2009/827/EG der Kommission vom 13. Oktober 2009 über die Zulassung
-des Inverkehrbringens von Chiasamen (Salvia Hispanica) als neuartige Lebensmittelzutat
-gemäss der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates,
-ABl. L 294 vom 11.11.2009, S. 14.
-AS 2010 4639
+40
+
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4975).
+Durchführungsbeschluss 2013/50/EU der Kommission vom 22. Jan. 2013 über die
+Genehmigung einer Erweiterung der Verwendungszwecke von Chiasamen (Salvia
+hispanica) als neuartige Lebensmittelzutat gemäss der Verordnung (EG) Nr. 258/97
+des Europäischen Parlaments und des Rates, ABl. L 21 vom 24.1.2013, S. 34.
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4975).
 
 11
 
@@ -738,15 +758,29 @@ AS 2010 4639
 
 Lebensmittel und Gebrauchsgegenstände
 
+Übergangsbestimmung zur Änderung vom 13. Oktober 201041
+Lebensmittel, die der Änderung vom 13. Oktober 2010 dieser Verordnung nicht
+entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr nach Inkrafttreten) nach
+bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
+noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
+abgegeben werden.
+
+41
+
+12
+
+AS 2010 4639
+
+817.022.109
+
+Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse. V des EDI
+
 Anhang
 (Art. 24 Abs. 2)
 
 Für die Tofuherstellung zulässige Koagulierungsmittel
 Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet
 werden:
-
-12
-
 1.
 
 Nigari (Magnesiumchlorid und Magnesiumsulfat),
@@ -770,3 +804,11 @@ Genusssäuren,
 6.
 
 Kulturen von gesundheitlich unbedenklichen Milchsäurebakterien.
+
+13
+
+817.022.109
+
+14
+
+Lebensmittel und Gebrauchsgegenstände
