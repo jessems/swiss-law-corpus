@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/132218/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/132220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 1
 
@@ -157,7 +157,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 3
 
@@ -249,7 +249,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 5
 
@@ -332,7 +332,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 7
 
@@ -424,7 +424,7 @@ sing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht für Leasing
 (Finanzierungsleasing) als einmalig behandelt.
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 9
 
@@ -519,7 +519,7 @@ c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 11
 
@@ -612,7 +612,7 @@ Zuwendungen
 Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
 Dritter
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 13
 
@@ -680,9 +680,13 @@ In Kraft seit 1. Januar 2013.
 In Kraft seit 1. Januar 2013.
 11 Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In
 Kraft seit 1. Januar 2013.
+12 Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22).
+In Kraft seit 1. Januar 2014.
+13 Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22).
+In Kraft seit 1. Januar 2014.
 2
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 15
 
@@ -775,7 +779,7 @@ LS 410.3
 
 LS 412.100
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 Einführungsgesetz zum Opferhilfegesetz
 – Kostenanteile an Opferhilfeberatungsstellen
@@ -962,21 +966,26 @@ Strassen mit überkommunaler Bedeutung
 
 6
 
-LS 832.01
+LS 832.0113
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 29 Abs. 1
 30 Abs. 1
 46 und 47
 
-Einführungsgesetz
-Krankenversicherungsgesetz
-– Beiträge an Gemeinden für die Prämien14 Abs. 3
-übernahme der Bezügerinnen und Bezüger
-von Ergänzungsleistungen und Beihilfen
-– Beiträge an Gemeinden für die Prämien18 Abs. 4
-übernahme für Personen unter dem Existenzminimum und aufgrund von Verlustscheinen
+Einführungsgesetz zum Krankenversicherungsgesetz
+– Beiträge für die Prämienübernahme
+der Bezügerinnen und Bezüger von
+Ergänzungsleistungen
+14 Abs. 2
+– Beiträge für die Prämienübernahme
+für Personen unter dem Existenzminimum
+18 Abs. 4
+– Entschädigungen für Verlustscheine
+aufgrund unbezahlter Prämien
+und Kostenbeteiligungen
+18 a Abs. 6
 
 19
 
@@ -985,17 +994,26 @@ von Ergänzungsleistungen und Beihilfen
 Finanzcontrollingverordnung (FCV)
 
 Nr.
+LS 832.1
+
+12
+
+SR 836.1
 
 Erlass
 
-SR 836.1
+§§
+
+Verordnung zum EG KVG
+– Beiträge für die Prämienübernahmen
+für die Zeit vor dem Sozialhilfebezug
+
+20
 
 Bundesgesetz über die Familienzulagen
 in der Landwirtschaft
 – Beitrag an den Bund für Familienzulagen
 in der Landwirtschaft
-
-§§
 
 Art. 21
 
