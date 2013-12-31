@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/126659/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/126665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -259,34 +259,47 @@ ist Anlaufstelle für Datenschutzfragen des Generalsekretariates und der Ämter.
 2 In Geschäften, in denen dem Rechtsamt im Beschwerdefall die Instruktion des Verfahrens obliegen würde, ist
 
 ihm jede Mitwirkung oder Beratung untersagt.
-Art. 8
-Amt für Umweltkoordination und Energie (AUE) [Fassung vom 26. 10. 2005]
-Das Amt für Umweltkoordination und Energie [Einleitungssatz Fassung vom 26. 10. 2005]
+Art. 8 [Fassung vom 23. 10. 2013]
+Amt für Umweltkoordination und Energie (AUE)
+Das Amt für Umweltkoordination und Energie
 a
 
-berät Regierung und Verwaltung in Umweltschutzfragen, soweit nicht eine andere Fachstelle zuständig
-ist;
+berät Regierung und Verwaltung in Energiefragen,
 
 b
 
-besorgt die allgemeine Koordination der kantonalen Umweltschutzaufgaben und beurteilt Umweltfragen
-von grundsätzlicher Bedeutung;
+fördert die effiziente Energienutzung und den Einsatz erneuerbarer Energien auf kantonaler und
+kommunaler Ebene sowie bei Privaten,
 
 c
 
-beurteilt nach Rücksprache mit den besonderen Fachstellen die Umweltverträglichkeitsberichte und
-beantragt für den Entscheid der zuständigen Behörde die zu treffenden Massnahmen;
+plant und organisiert die Umsetzung der kantonalen Energiestrategie,
 
 d
 
-führt die Geschäftsstelle der Umweltschutzdelegation des Regierungsrates; [Fassung vom 26. 10. 2005]
+ist Fachstelle für den Vollzug der kantonalen Energiegesetzgebung und vollzieht die kantonalen
+Aufgaben im Bereich der Stromversorgung,
 
 e
 
-behandelt die Geschäfte im Zusammenhang mit dem Energiewesen. [Eingefügt am 26. 10. 2005]
+ist Fachstelle und gegebenenfalls Leitbehörde in Bewilligungsverfahren für Energieleitungen,
+
+f
+
+beurteilt nach Rücksprache mit den besonderen Fachstellen die Umweltverträglichkeitsberichte und
+beantragt für den Entscheid der zuständigen Behörde die zu treffenden Massnahmen,
+
+g
+
+ist Koordinationsorgan bei amts- und direktionsübergreifenden Umweltfragen und behandelt
+Umweltfragen, soweit nicht eine andere Fachstelle zuständig ist,
+
+h
+
+fördert die nachhaltige Entwicklung auf kantonaler und kommunaler Ebene.
 
 Art. 9 [Fassung vom 26. 1. 2005]
-Amt für Geoinformation (AGI) [Fassung vom 26. 1. 2005]
+Amt für Geoinformation(AGI) [Fassung vom 26. 1. 2005]
 Das Amt für Geoinformation [Fassung vom 26. 1. 2005]
 a
 
@@ -339,8 +352,15 @@ legt die Abgrenzung, den Namen und die Schreibweise fest; [Eingefügt am 15. 9. 
 l
 
 koordiniert die Änderungen des Perimeters einer Ortschaft mit den betroffenen Gemeinden und der
-Post, legt die Änderungen räumlich fest und meldet sie dem Bundesamt für Landestopografie.
+Post, legt die Änderungen räumlich fest und meldet sie dem Bundesamt für Landestopografie;
 [Eingefügt am 15. 9. 2010]
+
+m ist die für die Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen verantwortliche Stelle nach
+Artikel 17 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen (ÖREBKV) [SR 510.622.4] ; [Eingefügt am 18. 9. 2013]
+n
+
+ist die zuständige Stelle für die Erstellung und Abgabe beglaubigter Auszüge aus dem Kataster der
+öffentlich-rechtlichen Eigentumsbeschränkungen. [Eingefügt am 18. 9. 2013]
 
 Art. 10 [Fassung vom 29. 10. 2008]
 Amt für Wasser und Abfall (AWA)
@@ -400,6 +420,7 @@ Art. 11
 Art. 12 [Fassung vom 29. 10. 2008]
 Tiefbauamt (TBA)
 Das Tiefbauamt
+
 a
 
 plant, erstellt, unterhält und betreibt die Kantonsstrassen und erlässt die nötigen Verfügungen,
@@ -511,7 +532,6 @@ Bern, 18. Oktober 1995
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
-
 Anhang I [Fassung vom 29. 10. 2008]
 (Artikel 2)
 
@@ -531,6 +551,7 @@ BAG 04–4, in Kraft am 1. 3. 2004
 BAG 04–86, in Kraft am 1. 1. 2005
 26.1.2005 V
 BAG 05–11, in Kraft am 1. 4. 2005
+
 26.10.2005 V
 BAG 05–129, in Kraft am 1. 1. 2006
 29.10.2008 V
@@ -539,6 +560,10 @@ Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 BAG 08–125, in Kraft am 1. 1. 2009
 15.9.2010 V
 über die Nomenklaturkommission, BAG 10–70 (Art. 8), in Kraft am 1. 1. 2011
-
 23.1.2013 V
 BAG 13–10, in Kraft am 1. 4. 2013
+18.9.2013 EV
+zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, BAG
+13–80 (Art. 9), in Kraft am 1. 1. 2014
+23.10.2013 V
+BAG 13–84, in Kraft am 1. 1. 2014

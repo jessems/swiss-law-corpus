@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/126659/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/126665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -260,32 +260,45 @@ données. [Introduite le 20. 10. 2004]
 2 Dans les affaires où l'Office juridique aurait à instruire un éventuel recours, tout conseil ou toute intervention lui sont
 
 interdits.
-Art. 8
-Office de la coordination environnementale et de l'énergie (OCEE) [Teneur du 26. 10. 2005]
-L’Office de la coordination environnementale et de l’énergie [Teneur du 26. 10. 2005]
+Art. 8 [Teneur du 23. 10. 2013]
+Office de la coordination environnementale et de l'énergie (OCEE)
+L'Office de la coordination environnementale et de l'énergie
 a
 
-conseille le gouvernement et l'administration dans le domaine de la protection de l'environnement, pour
-autant qu'aucun autre service spécialisé ne soit compétent;
+conseille le gouvernement et l'administration dans le domaine de l'énergie;
 
 b
 
-assure la coordination générale des tâches incombant au canton en matière de protection de l'environnement
-et évalue les questions fondamentales relatives à l'environnement;
+encourage l'utilisation efficace de l'énergie et le recours aux énergies renouvelables au niveau cantonal,
+communal ainsi qu'auprès des privés;
 
 c
+
+planifie et organise la mise en œuvre de la stratégie énergétique cantonale;
+
+d
+
+est le service spécialisé dans l'application de la législation cantonale sur l'énergie et exécute les tâches
+cantonales dans le domaine de l'approvisionnement en électricité;
+
+e
+
+est le service spécialisé et, le cas échéant, l'autorité directrice dans le cadre de la procédure d'autorisation
+pour les conduites d'énergie;
+
+f
 
 évalue, d'entente avec les services spécialisés concernés, les rapports d'impact sur l'environnement et
 propose les mesures nécessaires à l'autorité chargée de rendre la décision;
 
-d
+g
 
-assure le secrétariat de la Délégation du Conseil-exécutif à la protection de l’environnement; [Teneur du 26.
-10. 2005]
+est l'organe de coordination pour les questions relatives à l'environnement impliquant plusieurs offices ou
+plusieurs directions et traite ces questions, pour autant qu'aucun autre service spécialisé ne soit compétent;
 
-e
+h
 
-traite les affaires en rapport avec les questions énergétiques. [Introduite le 26. 10. 2005]
+encourage le développement durable au niveau cantonal et communal.
 
 Art. 9
 Office de l'information géographique (OIG) [Teneur du 26. 1. 2005]
@@ -339,8 +352,16 @@ délimitation, le nom et l'orthographe; [Introduite le 15. 9. 2010]
 l
 
 coordonne les modifications du périmètre d'une localité avec les communes concernées et La Poste Suisse,
-fixe ces modifications territoriales et les communique à l'Office fédéral de topographie. [Introduite le 15. 9.
+fixe ces modifications territoriales et les communique à l'Office fédéral de topographie; [Introduite le 15. 9.
 2010]
+
+m est l'organisme responsable du cadastre des restrictions de droit public à la propriété foncière au sens de
+l'article 17 de l'ordonnance du Conseil fédéral du 2 septembre 2009 sur le cadastre des restrictions de droit
+public à la propriété foncière (OCRDP) [RS 510.622.4]; [Introduite le 18. 9. 2013]
+n
+
+a compétence pour produire et délivrer des extraits certifiés conformes du cadastre des restrictions de droit
+public à la propriété foncière. [Introduite le 18. 9. 2013]
 
 Art. 10 [Teneur du 29. 10. 2008]
 Office des eaux et des déchets (OED) [Teneur du 29. 10. 2008]
@@ -399,6 +420,7 @@ m est compétent pour accomplir les tâches d’exécution dans le domaine de la
 Art. 11
 ... [Abrogé le 29. 10. 2008]
 Art. 12 [Teneur du 29. 10. 2008]
+
 Office des ponts et chaussées (OPC)
 L'Office des ponts et chaussées
 a
@@ -512,7 +534,6 @@ sept chefs ou cheffes d’office. [Teneur du 29. 10. 2008]
 2 Le règlement de la Direction énumère les autres postes de cadre.
 
 VI. Disposition finale
-
 Art. 17
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 Berne, 18 octobre 1995
@@ -525,7 +546,6 @@ Annexe I [Teneur du 29. 10. 2008]
 Appendice
 18.10.1995 O
 ROB 95–96; en vigueur dès le 1. 1. 1996
-
 Modifications
 2.7.1997 O
 ROB 97–54; en vigueur dès le 1. 1. 1998
@@ -533,12 +553,12 @@ ROB 97–54; en vigueur dès le 1. 1. 1998
 ROB 97–100; en vigueur dès le 1. 1. 1998
 10.11.1999 O
 ROB 00–1; en vigueur dès le 1. 2. 2000
+
 17.12.2003 O
 ROB 04–4; en vigueur dès le 1. 3. 2004
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction des travaux
 publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
-
 26.1.2005 O
 ROB 05–11; en vigueur dès le 1. 4. 2005
 26.10.2005 O
@@ -551,3 +571,8 @@ ROB 08–125; en vigueur dès le 1. 1. 2009
 ROB 10–70 (art. 8); O sur la commission de nomenclature (OCN); en vigueur dès le 1. 1. 2011
 23.1.2013 O
 ROB 13–10; en vigueur dès le 1. 4. 2013
+18.9.2013 Oi
+ROB 13–80 (art. 9); O portant introduction de l'ordonnance fédérale sur le cadastre des restrictions de droit public à la
+propriété foncière (OiOCRDP); en vigueur dès le 1. 1. 2014
+23.10.2013 O
+ROB 13–84; en vigueur dès le 1. 1. 2014
