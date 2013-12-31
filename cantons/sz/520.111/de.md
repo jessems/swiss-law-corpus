@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85023/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dienstreglement der Kantonspolizei (DR)
 (Vom 23. Januar 2001)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf die §§ 28 und 30 der Verordnung über die Kantonspolizei2
+gestützt auf §§ 28 und 30 des Polizeigesetzes, 2
 
 beschliesst:
 I. Allgemeines
@@ -33,11 +33,11 @@ c) die Rahmenbedingungen für den Dienstbetrieb.
 
 Begriffe
 
-1
 Die Kantonspolizei setzt sich aus den Angehörigen des Polizeikorps und den
 zivilen Angestellten zusammen.
 2
 Das Polizeikorps besteht aus den Polizisten und den polizeilichen Hilfskräften.
+1
 
 §3
 
@@ -68,7 +68,7 @@ des Leistungsauftrags sicher und erfüllt die ihm durch die Gesetzgebung und
 dieses Reglement übertragenen, weiteren Aufgaben.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -98,18 +98,17 @@ B. Kommandostab
 
 Organisation
 
+1
 Die dem Polizeikommandanten direkt unterstellten Polizeioffiziere bilden den
 Kommandostab.
 2
 Der Regierungsrat bestimmt einen Angehörigen des Kommandostabes als
 Stellvertreter des Kommandanten.
-1
 
 § 8 10
 
 Aufgaben
 
-1
 Der Kommandostab unterstützt den Kommandanten in seinen Führungstätigkeiten und in der Entscheidfindung.
 2
 Er setzt die vom Kommandanten getroffenen Entscheide um und kontrolliert
@@ -119,6 +118,7 @@ Die Angehörigen des Kommandostabes führen eine Abteilung. Sie können vom
 Polizeikommandanten zusätzlich mit der Leitung von Sonderformationen, der
 Leitung von Einsätzen, der Mithilfe bei der Ausbildung des Polizeikorps und der
 Erfüllung besonderer Aufgaben beauftragt werden.
+1
 
 C. Abteilungen 11
 § 9 12
@@ -152,18 +152,14 @@ Alarm- und Aufgebotswesen, die Ersteinsatzleitung und die Information der
 Polizei sowie der kantonalen Rettungskräfte sicher, insbesondere in besonderen
 und ausserordentlichen Lagen.
 §§ 13 und 14 16
-§ 15 17
-
 Sicherheitspolizei
-
+§ 15 17
 1
-Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1
-der Polizeiverordnung,18 soweit sie nicht einer anderen Abteilung zugewiesen
-sind.
+Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss §
+1des Polizeigesetzes, 18 soweit sie nicht einer anderen Abteilung zugewiesensind.
 2
 Die Sicherheitspolizei unterhält Polizeiposten. Der Polizeikommandant regelt
 die Postenöffnungszeiten.
-
 §§ 16 bis 23 19
 § 24 20
 
@@ -184,7 +180,8 @@ Aufgaben
 
 Die Kantonspolizei unterhält für die Bewältigung von besonderen Aufgaben
 Sonderformationen, insbesondere für den Ordnungsdienst, den Einsatz von
-SRSZ 1.2.2011
+
+SRSZ 1.1.2015
 
 3
 
@@ -202,7 +199,7 @@ Die Kantonspolizei betreibt nachrichtendienstliche Tätigkeiten. Sie hat als pr�
 
 Wahrung der inneren Sicherheit
 
-Die Kantonspolizei erfüllt die Aufgaben des Staatsschutzes gemäss dem Bundesgesetz über die Wahrung der inneren Sicherheit vom 21. März 1997.28
+Die Kantonspolizei erfüllt die Aufgaben des Staatsschutzes gemäss dem Bundesgesetz über die Wahrung der inneren Sicherheit vom 21. März 1997. 28
 IV. Beförderungen und Dienstgrade
 
 A. Allgemeines
@@ -232,7 +229,6 @@ Angehörigen des Polizeikorps innerhalb der persönlichen Dienstgrade.
 
 Beförderungsregeln
 
-1
 Während der Ausbildung stehen die Mitarbeiter im Rang eines Polizeianwärtes.
 Das Ausbildungsjahr gilt als erstes Dienstjahr.
 2
@@ -241,6 +237,7 @@ erhält den Dienstgrad eines Polizisten.
 3
 Unter der Voraussetzung einer guten Arbeitsleistung können die weiteren Beförderungen in den Rang eines Polizeigefreiten, eines Polizeikorporals und eines
 Polizeiwachtmeisters vorgenommen werden.
+1
 
 4
 
@@ -256,12 +253,12 @@ C. Funktionsdienstgrade
 
 Bedeutung
 
-1
 Die Funktionsdienstgrade werden mit der Übernahme einer Führungsfunktion
 verliehen.
 2
 Funktionsdienstgrade sind nicht an Dienstalter oder persönlichen Grad geknüpft. Der Grad wird nur für die Zeitdauer der Ausübung der entsprechenden
 Funktion verliehen.
+1
 
 § 39 33
 
@@ -307,7 +304,7 @@ Der Polizeikommandant bzw. der Departementsvorsteher klärt den Sachverhalt
 ab und hört den Betroffenen an. Er verfügt allenfalls die erforderlichen Massnahmen.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -361,13 +358,13 @@ Verbrechen oder schweres Vergehen festgestellt, so ist er gehalten, dessen Ahndu
 
 Auftreten, Haltung, Erscheinungsbild
 
-1
 Die Angehörigen des Polizeikorps haben ihren Dienst im Auftreten und Verhalten untadelig zu verrichten.
 2
 Im Kontakt mit der Bevölkerung sind sie höflich, hilfsbereit und bestimmt. Sie
 stellen sich mit Namen vor, sofern nicht polizeiliche Gründe dagegen sprechen.
 3
 Sie vermeiden jedes Verhalten, das ihrem persönlichen Ruf sowie dem Ansehen und der Glaubwürdigkeit der Kantonspolizei schadet.
+1
 
 6
 
@@ -430,25 +427,25 @@ Physisches Leistungsvermögen
 
 Die Angehörigen des Polizeikorps sind verpflichtet, eigenverantwortlich ein der
 Funktion entsprechendes physisches Leistungsvermögen zu erhalten.
-
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
 
 520.111
 Der Polizeikommandant überprüft periodisch das physische Leistungsvermögen.
+
 2
 
 § 56 44
 
 Schiessfertigkeit
 
-1
 Jeder bewaffnete Angehörige des Polizeikorps hat mit der persönlichen Dienstwaffe eine gute Schiessfertigkeit zu erreichen und zu erhalten.
 2
 Der Polizeikommandant regelt die Schiesspflicht der Angehörigen des Polizeikorps.
+1
 
 VII. Dienstvorschriften
 § 57
@@ -546,7 +543,7 @@ Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und
 Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte des
 Bürgers zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und mit ganzer Kraft meine Aufgaben zu
 erfüllen."
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 9
 
@@ -555,7 +552,6 @@ SRSZ 1.2.2011
 
 Austritt
 
-1
 Aus dem Polizeikorps Austretende haben dem Kanton den Aufwand für die
 Polizeischule oder für aufwändige intensive Spezialausbildungen anteilsmässig
 zurückzuerstatten, sofern sie nach Abschluss der Ausbildung nicht mindestens
@@ -563,6 +559,8 @@ drei Jahre Polizeidienst verrichtet haben.
 2
 Während der Ausbildungszeit austretende Polizeianwärter haben dem Kanton
 in der Regel den Aufwand für die Polizeischule anteilsmässig zurückzuerstatten.
+
+1
 
 IX. Bekleidung, Bewaffnung und Ausrüstung
 § 67 52
@@ -600,27 +598,29 @@ X. Beschwerden gegen Angehörige des Polizeikorps
 
 Entgegennahme
 
-1
 Beschwerden gegen Angehörige des Polizeikorps sind dem Polizeikommando
 schriftlich einzureichen.
+
+1
 
 10
 
 520.111
 Der Polizeikommandant oder ein von ihm bestimmter Polizeioffizer nimmt die
 Beschwerde entgegen und ordnet die notwendigen Massnahmen zu deren Behandlung an. Der Betroffene ist dazu anzuhören.
+
 2
 
 § 73 56
 
 Erledigung
 
-1
 Der Polizeikommandant fordert vom Betroffenen eine Stellungnahme ein und
 entscheidet, ob eine fehlbare Handlung vorliegt, und ob sie allenfalls mit einem
 Verweis geahndet oder strafrechtlich verfolgt werden muss.
 2
 Über das Ergebnis gibt er dem Beschwerdeführer Auskunft.
+1
 
 XI. Übergangs- und Schlussbestimmungen
 § 74
@@ -637,17 +637,18 @@ Der Polizeikommandant regelt die Einzelheiten in Dienstbefehlen.
 
 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizeikorps vom 8. Juni 196358 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizeikorps vom 8. Juni 1963 58 aufgehoben.
 § 77
 
 Inkrafttreten
 
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001
-in Kraft.59
+in Kraft. 59
 1
+
 GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS
-20-581), vom 21. August 2007 (GS 21-140) und vom 7. Dezember 2010 (Anpassung StPO und
-JV, GS 22-131t).
+20-581), vom 21. August 2007 (GS 21-140), vom 7. Dezember 2010 (Anpassung StPO und JV,
+GS 22-131t) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
 2
 SRSZ 520.110.
 3
@@ -668,8 +669,7 @@ Fassung vom 21. August 2007.
 Abs. 3 in der Fassung vom 21. August 2007.
 11
 Fassung vom 21. August 2007.
-
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 11
 
@@ -776,9 +776,10 @@ GS 4-731.
 59
 Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 sind
 am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004
-1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568) und vom 7. Dezember
-2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568), vom 7. Dezember 2010
+am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 13
