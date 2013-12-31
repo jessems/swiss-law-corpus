@@ -3,143 +3,122 @@ jurisdiction: "BL"
 number: "640.65"
 title: "Verordnung über die BerufsWegBereitung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/16669/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/16677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3855"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über die BerufsW egBereitung (BW B)
-
 1
 
-SGS-Nr.
-
 640.65
-
-GS-Nr.
-
-37.0497
 
 Verordnung
 über die BerufsWegBereitung (BWB)
+Vom 19. April 2011 (Stand 1. Januar 2014)
 
-Erlass-Datum
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
+der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1), beschliesst:
 
-19. April 2011
+1 Allgemeines
+§ 1
+Geltungsbereich
+1
+Die BerufsWegBereitung gilt für Jugendliche bzw. junge Erwachsene, die die
+Sekundarschule in den letzten beiden Schuljahren besuchen, sich in der beruflichen Grundbildung befinden oder noch keine Anschlussmöglichkeit auf Sekundarstufe II erreicht haben.
+§ 2*
+BerufsWegBereitungs-Prozess
+1
+Die BerufsWegBereitung unterstützt Jugendliche, deren Übertritt in eine berufliche Grundausbildung oder deren Abschluss einer solchen nicht sicher gestellt ist, beim Zugang und Durchlaufen einer solchen Ausbildung.
+2
+Mit der BerufsWegBereitung werden auf den individuellen Bedarf abgestimmte Unterstützungsmassnahmen für Jugendliche erbracht. Die Unterstützung erfolgt, basierend auf dem Ansatz von Case Management, in einem systematisch
+geführten, kooperativen Prozess durch verschiedene Institutionen.
+3
+…
 
-In Kraft seit
+2 Angebot der BerufsWegBereitung
+§ 3
+Struktur des Angebots
+1
+Das Angebot der BerufsWegBereitung setzt sich aus folgenden Teilabschnitten zusammen:
+a.
+einem System zur Erkennung von Jugendlichen und jungen Erwachsenen, deren nachhaltiger Übertritt in die berufliche Grundbildung
+oder der Abschluss derselben gefährdet ist;
+1) GS 20.276, SGS 100
 
-1. Mai 2011
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-640.65
-
-Vom 19. April 2011
+* Änderungstabellen am Schluss des Erlasses
 
 GS 37.0497
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 , beschliesst:
-A.
-
-Allgemeines
-
-§1
-Geltungsbereich
-Die BerufsW egBereitung gilt für Jugendliche bzw. junge Erwachsene, die die
-Sekundarschule in den letzten beiden Schuljahren besuchen, sich in der beruflichen Grundbildung befinden oder noch keine Anschlussmöglichkeit auf Sekundarstufe II erreicht haben.
-§2
-BerufsWegBereitungs-Prozess
-Die BerufsW egBereitung ist ein Unterstützungsprozess, der Jugendliche, deren
-Übertritt in eine berufliche Grundausbildung oder deren Abschluss nicht sicher
-gestellt ist, beim Zugang und Durchlaufen einer solchen Ausbildung unterstützt.
-2
-Die BerufsW egBereitung basiert auf dem Ansatz von Case Management. Dabei
-werden in einem systematisch geführten, kooperativen Prozess durch verschiedene Institutionen auf den individuellen Bedarf abgestimmte Unterstützungsmassnahmen erbracht, um gemeinsam vereinbarte Ziele und W irkungen mit
-hoher Qualität effizient zu erreichen.
-3
-Der BerufsW egBereitungs-Prozess wird durch die BW B-Leitungen beim Amt für
-Volksschule (AVS) und beim Amt für Berufsbildung und Berufsberatung (AfBB)
-geleitet.
-
-1
-
-B.
-
-Angebot der BerufsWegBereitung
-
-§3
-Struktur des Angebots
-Das Angebot der BerufsW egBereitung setzt sich aus folgenden Teilabschnitten
-zusammen:
-1
-
-GS 20.276, SGS 100
-
-87 - 1.9.2011
 
 2
 
 640.65
 
-a. einem System zur Erkennung von Jugendlichen und jungen Erwachsenen,
-deren nachhaltiger Übertritt in die berufliche Grundbildung oder der Abschluss derselben gefährdet ist;
-b. einem System zur Erfassung dieser Jugendlichen und jungen Erwachsenen;
-c. der Vereinbarung von Zielen und Massnahmen;
-d. der Begleitung dieser Jugendlichen und jungen Erwachsenen während der
-Durchführung der Massnahme und die Überprüfung der Zielerreichung.
-§4
+b.
+
+einem System zur Erfassung dieser Jugendlichen und jungen Erwachsenen;
+der Vereinbarung von Zielen und Massnahmen;
+der Begleitung dieser Jugendlichen und jungen Erwachsenen während
+der Durchführung der Massnahme und die Überprüfung der Zielerreichung.
+
+c.
+d.
+
+§ 4
 Erkennung in der Sekundar- und Berufsfachschule
 1
-Die Klassenlehrperson beurteilt unter Einbezug der anderen in der Klasse
-unterrichtenden Lehrpersonen alle Schülerinnen und Schüler ab dem 3. Sekundarschuljahr bzw. an der Berufsfachschule semesterweise auf eine aufgrund
-schulischer, persönlicher oder sozialer Gründe allfällig notwendige Unterstützung
-durch BerufsW egBereitung. Sie meldet Kandidatinnen und Kandidaten der BWBFachperson.
+Die Klassenlehrperson beurteilt unter Einbezug der anderen in der Klasse unterrichtenden Lehrpersonen alle Schülerinnen und Schüler ab dem 3. Sekundarschuljahr bzw. an der Berufsfachschule semesterweise auf eine aufgrund
+schulischer, persönlicher oder sozialer Gründe allfällig notwendige Unterstützung durch BerufsWegBereitung. Sie meldet Kandidatinnen und Kandidaten
+der BWB-Fachperson.
 2
-Die BW B-Fachperson führt mit der Kandidatin bzw. dem Kandidaten eine
-vertrauliche Standortbestimmung durch.
+Die BWB-Fachperson führt mit der Kandidatin bzw. dem Kandidaten eine vertrauliche Standortbestimmung durch.
 3
-Das Ergebnis der Standortbestimmung wird in einem Fazit festgehalten. Dieses
-enthält:
-a. je eine Einschätzung durch die Kandidatin bzw. den Kandidaten und durch
-die BW B-Fachperson;
-b. eine BW B-Einstufung, welche Auskunft über die Notwendigkeit der Unterstützung durch BerufsW egBereitung gibt;
-c. die Zustimmung oder Ablehnung der oder des Jugendlichen oder jungen
-Erwachsenen oder bei Minderjährigen der Erziehungsberechtigten zur Unterstützung durch BerufsW eg-Bereitung.
+Das Ergebnis der Standortbestimmung wird in einem Fazit festgehalten. Dieses enthält:
+a.
+je eine Einschätzung durch die Kandidatin bzw. den Kandidaten und
+durch die BWB-Fachperson;
+b.
+eine BWB-Einstufung, welche Auskunft über die Notwendigkeit der Unterstützung durch BerufsWegBereitung gibt;
+c.
+die Zustimmung oder Ablehnung der oder des Jugendlichen oder jungen
+Erwachsenen oder bei Minderjährigen der Erziehungsberechtigten zur
+Unterstützung durch BerufsWeg-Bereitung.
 4
-
-Bei Vorliegen der Zustimmung können Massnahmen gemäss § 8, die ohne den
-Einbezug weiterer Stellen festgelegt werden können, bereits zu diesem Zeitpunkt
-vereinbart werden.
-§5
+Bei Vorliegen der Zustimmung können Massnahmen gemäss § 8, die ohne
+den Einbezug weiterer Stellen festgelegt werden können, bereits zu diesem
+Zeitpunkt vereinbart werden.
+§ 5
 Erkennung bei Fehlen einer Anschlussmöglichkeit
 1
 Die Erkennung von Jugendlichen und jungen Erwachsenen, die ohne eine
-Anschlusslösung aus der Sekundarstufe I oder aus der beruflichen Grundbildung
-ausgeschieden sind, erfolgt aufgrund einer Meldung an die BW B-Leitung des
-Amtes für Berufsbildung und Berufsberatung:
-a. durch die Betroffene oder den Betroffenen selbst;
-b. durch amtliche Stellen, Angehörige und anderer Bezugspersonen;
-c. im Falle einer Auflösung des Lehrvertrags durch die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater.
+Anschlusslösung aus der Sekundarstufe I oder aus der beruflichen Grundbildung ausgeschieden sind, erfolgt aufgrund einer Meldung an die BWB-Leitung
+des Amtes für Berufsbildung und Berufsberatung:
+a.
+durch die Betroffene oder den Betroffenen selbst;
+b.
+durch amtliche Stellen, Angehörige und anderer Bezugspersonen;
+c.
+im Falle einer Auflösung des Lehrvertrags durch die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0497
 
 3
 
 640.65
 
+2
+
+Aufgrund der Meldung nimmt eine von der BWB-Leitung beauftragte Person
+Kontakt mit der betroffenen Person auf und bespricht mit ihr die Situation, plant
 gemeinsam mit ihr Unterstützungsmassnahmen und begleitet sie bis zur Übernahme der Fallführung durch eine neue mit dem Fall betrauten Fachperson.
-§6
+§ 6
 Erfassung
+1
 Erfasst werden jene Jugendliche und junge Erwachsene, bei denen aufgrund
-einer Mehrfachproblematik ein erhöhtes Risiko besteht, dass ihnen der Eintritt in
-die berufliche Grundbildung oder deren Abschluss nicht nachhaltig gelingt.
+einer Mehrfachproblematik ein erhöhtes Risiko besteht, dass ihnen der Eintritt
+in die berufliche Grundbildung oder deren Abschluss nicht nachhaltig gelingt.
 2
 Erfasst werden ausschliesslich Jugendliche und junge Erwachsene, die ihr
 Einverständnis schriftlich mitgeteilt haben. Bei Minderjährigen erfolgt die Einverständniserklärung durch die Erziehungsberechtigten.
@@ -147,243 +126,468 @@ Einverständnis schriftlich mitgeteilt haben. Bei Minderjährigen erfolgt die Ei
 Die Erfassung erfolgt in einer speziellen Datenbank.
 4
 Mit der Erfassung werden den Betroffenen und bei Minderjährigen ihren Erziehungsberechtigten die vorgesehenen Massnahmen bekannt gegeben.
-1
-
-§7
+§ 7
 Fehlendes Einverständnis
 1
-Liegt kein Einverständnis für eine Unterstützung durch die BerufsW egBereitung
-vor, erfolgt keine Erfassung, ausgenommen wenn:
-a. die Unterstützung durch BerufsWegBereitung gemäss § 4 Absatz 3 Buchstabe b indiziert ist;
-b. ein vorzeitiger Schulaustritt oder ein Lehrabbruch vorliegt.
+Liegt kein Einverständnis für eine Unterstützung durch die BerufsWegBereitung vor, erfolgt keine Erfassung, ausgenommen wenn:
+a.
+die Unterstützung durch BerufsWegBereitung gemäss § 4 Absatz 3 Buchstabe b indiziert ist;
+b.
+ein vorzeitiger Schulaustritt oder ein Lehrabbruch vorliegt.
 2
-
-Im Fall von Absatz 1 Buchstabe a und b werden lediglich der Name, der Vorname und das Geburtsdatum der oder des Jugendlichen oder jungen Erwachsenen erfasst.
-
-§8
+Im Fall von Absatz 1 Buchstabe a und b werden lediglich der Name, der Vorname, das Geschlecht und das Geburtsdatum der oder des Jugendlichen oder
+jungen Erwachsenen erfasst. *
+§ 8
 Ziel- und Massnahmenvereinbarung
+1
 Es sind insbesondere pädagogische, sozialpädagogische, berufs- und schulwahlvorbereitende, berufsbegleitende und therapeutische Unterstützungsmassnahmen möglich
 2
 Zur Planung der Unterstützungsmassnahmen kann die Fall führende Person:
-a. personenbezogene Erkundigungen bei den zuständigen Fachpersonen
+a.
+personenbezogene Erkundigungen bei den zuständigen Fachpersonen
 bisheriger pädagogischer, sozialpädagogischer, berufs- und schulwahlvorbereitender, berufsbegleitender und therapeutischer Massnahmen einholen;
-b. bei Bedarf und Vorliegen einer expliziten Ermächtigung personenbezogene
-Erkundigungen bei Ärztinnen und Ärzten sowie bei Psychiaterinnen und
-Psychiatern einholen;
-c. diese Fachpersonen zur Planung möglicher Unterstützungsmassnahmen
+b.
+bei Bedarf und Vorliegen einer expliziten Ermächtigung personenbezogene Erkundigungen bei Ärztinnen und Ärzten sowie bei Psychiaterinnen
+und Psychiatern einholen;
+c.
+diese Fachpersonen zur Planung möglicher Unterstützungsmassnahmen
 beiziehen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-3
-
-Die Fall führende Person vereinbart mit der oder dem Jugendlichen oder jungen
-Erwachsenen die Ziele und die zu ergreifenden Unterstützungsmassnahmen.
-
-2
-
-Aufgrund der Meldung nimmt eine von der BW B-Leitung beauftragte Person
-Kontakt mit der betroffenen Person auf und bespricht mit ihr die Situation, plant
-87 - 1.9.2011
+GS 37.0497
 
 4
 
 640.65
 
-§9
+3
+
+Die Fall führende Person vereinbart mit der oder dem Jugendlichen oder jungen Erwachsenen die Ziele und die zu ergreifenden Unterstützungsmassnahmen.
+§ 9
 Begleitung und Überprüfung der Zielerreichung
 1
-Mit der Begleitung der Umsetzung der vereinbarten Unterstützungsmassnahmen ist jeweils eine Fall führende Person betraut. Diese übernimmt die Fallführung bis zur Übergabe an eine neue Fall führende Person einer anderen
-Institution oder bis zum Abschluss der Unterstützung durch BerufsWegBereitung.
+Mit der Begleitung der Umsetzung der vereinbarten Unterstützungsmassnahmen ist jeweils eine Fall führende Person betraut. Diese übernimmt die Fallführung bis zur Übergabe an eine neue Fall führende Person einer anderen Insti tution oder bis zum Abschluss der Unterstützung durch BerufsWegBereitung.
 2
 Sie überprüft die Umsetzung regelmässig während der Dauer der Unterstützungsmassnahme.
 3
 Die Zielerreichung wird dokumentiert.
 4
-W ird das Ziel mit den vereinbarten Unterstützungsmassnahmen nicht erreicht,
-können neue Massnahmen und gegebenenfalls neue Ziele gemäss § 8 vereinbart werden.
+Wird das Ziel mit den vereinbarten Unterstützungsmassnahmen nicht erreicht, können neue Massnahmen und gegebenenfalls neue Ziele gemäss § 8
+vereinbart werden.
 § 10
 
-Dauer und Abschluss der Unterstützung durch
-BerufsWegBereitung
+Dauer und Abschluss der Unterstützung durch BerufsWegBereitung
 1
-Die BerufsW egBereitung dauert maximal bis zum Abschluss der beruflichen
+Die BerufsWegBereitung dauert maximal bis zum Abschluss der beruflichen
 Grundbildung oder bis zum vollendeten 24. Altersjahr.
 2
 Sie wird abgeschlossen:
-a. wenn die vereinbarten Ziele erreicht sind;
-b. auf Verlangen der oder des Jugendlichen oder jungen Erwachsenen und bei
-Minderjährigen auf Verlangen ihrer Erziehungsberechtigten.
+a.
+wenn die vereinbarten Ziele erreicht sind;
+b.
+auf Verlangen der oder des Jugendlichen oder jungen Erwachsenen und
+bei Minderjährigen auf Verlangen ihrer Erziehungsberechtigten.
 3
+Die BWB-Leitung kann die Unterstützung zudem einstellen, wenn die Kooperationsbereitschaft der oder des Jugendlichen oder jungen Erwachsenen fehlt.
+Bei Minderjährigen werden die Erziehungsberechtigten informiert.
 
-Die BW B-Leitung kann die Unterstützung zudem einstellen, wenn die Kooperationsbereitschaft der oder des Jugendlichen oder jungen Erwachsenen fehlt. Bei
-Minderjährigen werden die Erziehungsberechtigten informiert.
-
-C.
-
-Organisation und Zusammenarbeit
-
+3 Organisation und Zusammenarbeit
 § 11
 Organisationsstruktur
 1
-Die BerufsW egBereitung arbeitet stufen- und institutionsübergreifend.
+Die BerufsWegBereitung arbeitet stufen- und institutionsübergreifend.
 2
-Sie wird für die Sekundarstufe I vom Amt für Volksschule und für die berufliche
-Grundbildung auf Sekundarstufe II vom Amt für Berufsbildung und Berufsberatung geleitet (BW B-Leitung).
+Sie wird für die Sekundarstufe I vom Amt für Volksschule und für die berufliche Grundbildung auf Sekundarstufe II vom Amt für Berufsbildung und Berufsberatung geleitet (BWB-Leitung).
 3
 Die beiden Dienststellen koordinieren ihre Tätigkeit.
 4
-Sie beauftragen eine Fachperson einer kantonalen oder vom Kanton beauftragten Stelle, eine BW B-Fachperson oder einen Scout mit der Begleitung der
+Sie beauftragen eine Fachperson einer kantonalen oder vom Kanton beauftragten Stelle, eine BWB-Fachperson oder einen Scout mit der Begleitung der
 vereinbarten Massnahmen im Einzelfall (Fall führende Person).
-5
-Als kantonale oder vom Kanton beauftragte Stellen sind für die BerufsW egBereitung insbesondere tätig:
-a. Amt für Volksschulen, Abteilung Unterstützung;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0497
 
 5
 
 640.65
 
-b. Amt für Berufsbildung und Berufsberatung, Hauptabteilungen Berufsintegration, Berufs-, Studien- und Laufbahnberatung und Betriebliche Ausbildung;
-c. Programm,Mentoring beider Basel';
-d. Programm,check-in aprentas';
-e. Programm ‚e Lehr mit kick';
-f. vom Kanton finanzierte Brückenangebote.
+5
+
+Als kantonale oder vom Kanton beauftragte Stellen sind für die BerufsWegBereitung insbesondere tätig:
+a.
+Amt für Volksschulen, Abteilung Unterstützung;
+b.
+Amt für Berufsbildung und Berufsberatung, Hauptabteilungen Berufsintegration, Berufs-, Studien- und Laufbahnberatung und Betriebliche Ausbildung;
+c.
+Programm «Mentoring beider Basel»;
+d.
+Programm «check-in aprentas»;
+e.
+Programm «e Lehr mit kick»;
+f.
+vom Kanton finanzierte Brückenangebote.
 § 12
 BWB-Leitung
-Die BW B-Leitung hat insbesondere folgende Aufgaben:
-a. Unterstützung der Schulen, der kantonalen oder vom Kanton beauftragten
-Stellen und Scouts;
-b. Entscheid über externe Unterstützungsassnahmen;
-c. Koordination BW B-Fachpersonen und der Scouts;
-d. W eiterbildung der BW B-Fachpersonen und der Scouts;
-e. Zusammenarbeit mit dem Kantonalen Amt für Industrie, Gewerbe und Arbeit
-(KIGA);
-f. Ansprechperson für das Kantonale Sozialamt;
-g. Qualitätssicherung.
+1
+Die BWB-Leitung hat insbesondere folgende Aufgaben:
+a.
+Unterstützung der Schulen, der kantonalen oder vom Kanton beauftragten Stellen und Scouts;
+b.
+Entscheid über externe Unterstützungsassnahmen;
+c.
+Koordination BWB-Fachpersonen und der Scouts;
+d.
+Weiterbildung der BWB-Fachpersonen und der Scouts;
+e.
+Zusammenarbeit mit dem Kantonalen Amt für Industrie, Gewerbe und
+Arbeit (KIGA);
+f.
+Ansprechperson für das Kantonale Sozialamt;
+g. * Qualitätssicherung (sie achtet u. a. auf die angemessene Vertretung von
+Frauen und Männern unter den BWB-Fachpersonen und Scouts).
 § 13
 BWB-Fachpersonen
-Die BW B-Fachpersonen werden von der Schulleitung der jeweiligen Sekundaroder Berufsfachschule eingesetzt.
+1
+Die BWB-Fachpersonen werden von der Schulleitung der jeweiligen Sekundar- oder Berufsfachschule nach Absprache mit der BWB-Leitung eingesetzt. *
 2
-Die BW B-Fachpersonen sind Lehrpersonen, die mit der schulinternen Organisation und Durchführung der BerufsW egBereitung beauftragt sind.
+Die BWB-Fachpersonen sind Lehrpersonen, die mit der schulinternen Organisation und Durchführung der BerufsWegBereitung beauftragt sind.
 3
-Sie verfügen über eine von der BW B-Leitung festgelegte Zusatzausbildung oder
-erwerben diese unmittelbar nach ihrer Einsetzung.
+Sie verfügen über eine von der BWB-Leitung festgelegte Zusatzausbildung
+oder erwerben diese unmittelbar nach ihrer Einsetzung.
 4
 Ihre Aufgaben sind insbesondere:
-a. Erkennung und Erfassung der Kandidatinnen und Kandidaten für BerufsW egBereitung auf ihrer Schulstufe;
-b. Vereinbarung, Begleitung und Überprüfung der Unterstützungsmassnahmen
-als Fall führende Person;
-c. Koordination der Unterstützungsmassnahmen als Fall führende Person und
-Zusammenarbeit mit den anderen mit dem Fall befassten Personen;
-d. Beratung der involvierten Lehrpersonen;
-e. Führung des Nahtstellengesprächs bei Fallübergabe mit der neuen Fall
-führenden Person;
-f. Meldung über fehlendes Einverständnis zur Aufnahme der Unterstützung
-durch BerufsW egBereitung und Abbruch von Unterstützungsmassnahmen an
-die BW B-Leitung der jeweiligen Schulstufe;
-1
+a.
+Erkennung und Erfassung der Kandidatinnen und Kandidaten für BerufsWegBereitung auf ihrer Schulstufe;
+b.
+Vereinbarung, Begleitung und Überprüfung der Unterstützungsmassnahmen als Fall führende Person;
+c.
+Koordination der Unterstützungsmassnahmen als Fall führende Person
+und Zusammenarbeit mit den anderen mit dem Fall befassten Personen;
+d.
+Beratung der involvierten Lehrpersonen;
+*
+e.
+Dokumentierte Fallübergabe zur neuen Fall führenden Person;
+* Änderungstabellen am Schluss des Erlasses
 
-87 - 1.9.2011
+GS 37.0497
 
 6
 
 640.65
 
-g. Teilnahme an BW B-relevanten Weiterbildungen.
+f.
+
+Meldung über fehlendes Einverständnis zur Aufnahme der Unterstützung
+durch BerufsWegBereitung und Abbruch von Unterstützungsmassnahmen an die BWB-Leitung der jeweiligen Schulstufe;
+Teilnahme an BWB-relevanten Weiterbildungen.
+
+g.
+
 § 14
 Scouts
+1
 Scouts werden beim Amt für Berufsbildung und Berufsberatung angestellt und
-erhalten ihre Aufträge von der BW B-Leitung.
+erhalten ihre Aufträge von der BWB-Leitung.
 2
-Sie verfügen über eine von der BW B-Leitung festgelegte Zusatzausbildung oder
-erwerben diese unmittelbar nach ihrer Einsetzung.
+Sie verfügen über eine von der BWB-Leitung festgelegte Zusatzausbildung
+oder erwerben diese unmittelbar nach ihrer Einsetzung.
 3
 Ihre Aufgaben sind insbesondere:
-a. Kontaktaufnahme mit Jugendlichen und jungen Erwachsenen, die noch keine
-Anschlussmöglichkeit auf Sekundarstufe II erreicht haben und nicht mehr im
-Bildungssystem sind;
-b. persönliche Begleitung der Jugendlichen und jungen Erwachsenen, die sie im
-Rahmen von BerufsW egBereitung kontaktieren und betreuen;
-c. sämtliche Aufgaben gemäss § 13 Absatz 4.
+a.
+Kontaktaufnahme mit Jugendlichen und jungen Erwachsenen, die noch
+keine Anschlussmöglichkeit auf Sekundarstufe II erreicht haben und nicht
+mehr im Bildungssystem sind;
+b.
+persönliche Begleitung der Jugendlichen und jungen Erwachsenen, die
+sie im Rahmen von BerufsWegBereitung kontaktieren und betreuen;
+c.
+sämtliche Aufgaben gemäss § 13 Absatz 4.
 
-1
-
-D.
-
-Datenschutz
-
+4 Datenschutz
 § 15
 Verantwortung für den Datenschutz
-Verantwortlich für den Datenschutz im Rahmen dieser Verordnung sind für den
-Bereich der Sekundarstufe I das Amt für Volksschulen und für den Bereich der
-beruflichen Grundbildung das Amt für Berufsbildung und Berufsberatung.
+1
+Verantwortlich für den Datenschutz im Rahmen dieser Verordnung sind für
+den Bereich der Sekundarstufe I das Amt für Volksschulen und für den Bereich
+der beruflichen Grundbildung das Amt für Berufsbildung und Berufsberatung.
 § 16
 Datenerfassung und Datenweitergabe
 1
-Im Rahmen der BerufsW egBereitung werden ausschliesslich Daten erhoben,
-die zur Sicherung des Ausbildungserfolges gemäss § 1 Absatz 1 notwendig sind.
-Insbesondere werden folgende Daten erhoben:
-a. schulische Leistungen;
-b. Leistungen am Arbeitsplatz;
-c. Leistungen in den überbetrieblichen Kursen;
-d. im Rahmen der Schule, der Berufsausbildung oder BW B bereits getroffene
-Massnahmen;
-e. schulische, arbeitsplatzbezogene, persönliche und soziale Umstände, welche
-den Ausbildungserfolg beeinträchtigen oder den Anschluss an eine Ausbildung auf Sekundarstufe II verhindern.
+Im Rahmen der BerufsWegBereitung werden ausschliesslich Daten erhoben,
+die zur Sicherung des Ausbildungserfolges gemäss § 1 Absatz 1 notwendig
+sind. Insbesondere werden folgende Daten erhoben:
+a.
+schulische Leistungen;
+b.
+Leistungen am Arbeitsplatz;
+c.
+Leistungen in den überbetrieblichen Kursen;
+d.
+im Rahmen der Schule, der Berufsausbildung oder BWB bereits getroffene Massnahmen;
+e.
+schulische, arbeitsplatzbezogene, persönliche und soziale Umstände,
+welche den Ausbildungserfolg beeinträchtigen oder den Anschluss an
+eine Ausbildung auf Sekundarstufe II verhindern.
+2
+Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis mit der betroffenen Person erfasst.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0497
 
 7
 
 640.65
 
-a. die BW B-Fachpersonen der Sekundarschulen und der Berufsfachschulen;
-b. die Scouts;
-c. die mit der Fallführung beauftragte Person einer kantonalen oder vom Kanton
-beauftragten Stelle gemäss § 11 Absatz 5.
-4
+3
 
+Erfasst und geführt werden die Daten von der Fall führenden Person. Dies
+können sein:
+a.
+die BWB-Fachpersonen der Sekundarschulen und der Berufsfachschulen;
+b.
+die Scouts;
+c.
+die mit der Fallführung beauftragte Person einer kantonalen oder vom
+Kanton beauftragten Stelle gemäss § 11 Absatz 5.
+4
 Zugriff zu den Daten haben:
-a. die BW B-Fachpersonen, die Scouts und die Fall führende Person in ihre
+a.
+die BWB-Fachpersonen, die Scouts und die Fall führende Person in ihre
 Falldossiers;
-b. die von der Fall führenden Person beigezogenen Fachpersonen der in kantonalen oder vom Kanton beauftragten Stellen gemäss § 11 Absatz 5 in das
-jeweilige Falldossier;
-c. die BW B-Leitung Sekundarstufe I des Amt für Volksschule und die BW BLeitung Sekundarstufe II des Amt für Berufsbildung und Berufsberatung in
+b.
+die von der Fall führenden Person beigezogenen Fachpersonen der in
+kantonalen oder vom Kanton beauftragten Stellen gemäss § 11 Absatz 5
+in das jeweilige Falldossier;
+c.
+die BWB-Leitung Sekundarstufe I des Amt für Volksschule und die BWBLeitung Sekundarstufe II des Amt für Berufsbildung und Berufsberatung in
 alle Fälle.
 5
-
-W echselt die Fallführung von einer Fachperson zur nächsten, werden die Daten
-an die neue Fall führende Person weiter gegeben.
+Wechselt die Fallführung von einer Fachperson zur nächsten, werden die Daten an die neue Fall führende Person weiter gegeben.
 6
-Eine Weitergabe von Daten an externe Institutionen und amtliche Stellen erfolgt
-nur im. Interesse der betroffenen Person und mit deren ausdrücklichem Einverständnis. Bei Minderjährigen erfolgt die Einverständniserklärung durch die Erziehungsberechtigten.
+Eine Weitergabe von Daten an externe Institutionen und amtliche Stellen erfolgt nur im. Interesse der betroffenen Person und mit deren ausdrücklichem
+Einverständnis. Bei Minderjährigen erfolgt die Einverständniserklärung durch
+die Erziehungsberechtigten.
 7
-Daten, die im Rahmen von BW B erhoben werden, können von den Betroffenen
-bzw. ihren Erziehungsberechtigten jederzeit eingesehen werden.
+Daten, die im Rahmen von BWB erhoben werden, können von den Betroffenen bzw. ihren Erziehungsberechtigten jederzeit eingesehen werden.
 § 17
 Löschung von Daten
 1
-Nach Abschluss der Unterstützung durch BerufsW egBereitung gemäss § 10
-oder bei Personen, die gemäss § 7 erfasst wurden, mit Erreichen des 22. Altersjahrs werden alle persönlichen Daten gelöscht.
+Alle persönlichen Daten werden gelöscht: *
+a.
+nach Abschluss der Unterstützung durch BerufsWegBereitung gemäss
+§ 10;
+b.
+bei Personen, die gemäss § 7 erfasst wurden, mit Erreichen des 22. Altersjahrs.
 2
-Über diesen Zeitpunkt hinaus werden lediglich anonymisierte Daten zu
-Evaluations- und Monitoring-Zwecken aufbewahrt.
+Über diesen Zeitpunkt hinaus werden lediglich anonymisierte Daten zu Evaluations- und Monitoring-Zwecken aufbewahrt.
 
-E.
-
-Inkrafttreten
-
+5 Inkrafttreten
 § 18
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 2
-Sie tritt am 31. Dezember 2013 ausser Kraft.
+…*
+* Änderungstabellen am Schluss des Erlasses
 
-2
+GS 37.0497
 
-Daten zu persönlichen und sozialen Umständen werden nur im Einverständnis
-mit der betroffenen Person erfasst.
-3
-Erfasst und geführt werden die Daten von der Fall führenden Person. Dies
-können sein:
+640.65
 
-87 - 1.9.2011
+8
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.04.2011
+
+01.05.2011
+
+Erlass
+
+Erstfassung
+
+GS 37.0497
+
+12.08.2014
+
+01.01.2014
+
+§2
+
+totalrevidiert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 12 Abs. 1, lit. g.
+
+geändert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 13 Abs. 4, lit. e.
+
+geändert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2014.081
+
+12.08.2014
+
+01.01.2014
+
+§ 18 Abs. 2
+
+aufgehoben
+
+GS 2014.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0497
+
+640.65
+
+9
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+19.04.2011
+
+01.05.2011
+
+Erstfassung
+
+GS 37.0497
+
+§2
+
+12.08.2014
+
+01.01.2014
+
+totalrevidiert
+
+GS 2014.081
+
+§ 7 Abs. 2
+
+12.08.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.081
+
+§ 12 Abs. 1, lit. g.
+
+12.08.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.081
+
+§ 13 Abs. 1
+
+12.08.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.081
+
+§ 13 Abs. 4, lit. e.
+
+12.08.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.081
+
+§ 17 Abs. 1
+
+12.08.2014
+
+01.01.2014
+
+geändert
+
+GS 2014.081
+
+§ 18 Abs. 2
+
+12.08.2014
+
+01.01.2014
+
+aufgehoben
+
+GS 2014.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0497
