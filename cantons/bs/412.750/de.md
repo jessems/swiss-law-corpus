@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2013-06-23"
-source: "https://www.lexfind.ch/tolv/20320/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/20322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Sonderpädagogik: V
 Verordnung über die Schulung und Förderung von
 Schülerinnen und Schülern mit besonderem Bildungsbedarf
 (Sonderpädagogikverordnung; SPV)
-Vom 21. Dezember 2010 (Stand 23. Juni 2013)
+Vom 21. Dezember 2010 (Stand 1. Januar 2014)
 Der Regierungsrat,
 gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes
 vom 4. April 1929 1), in Ausführung der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom
@@ -594,12 +594,11 @@ Verpflichtungen und Dispensationen
 
 Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und
 Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder
-vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden
-dispensieren.
+im Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. 27)
 1
 
-VIbis. Individuelle Lernziele 27)
-§ 21a. 28)
+VIbis. Individuelle Lernziele 28)
+§ 21a. 29)
 Für Schülerinnen und Schüler mit besonderem Bildungsbedarf, die
 Förderangebote oder verstärkte Massnahmen erhalten und die Lehrplanziele markant und über eine längere Zeit nicht erreichen oder
 übertreffen, können in einem Fach oder in mehreren Fächern ganz
@@ -618,11 +617,13 @@ ob die individuellen Lernziele angepasst oder aufgehoben werden sollen.
 1
 
 § 20 Abs. 1 geändert durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
+§ 21 geändert durch RRB vom 18. 6. 2013 (wirksam seit 1. 1. 2014).
 Titel VIbis eingefügt durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
-28)
+29)
 § 21a eingefügt durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
 26)
 27)
+28)
 
 10
 
@@ -640,7 +641,7 @@ verstärkten Massnahmen, insbesondere der Sonderschulung, beauftragen.
 2
 Zu diesem Zweck schliesst die Leiterin oder der Leiter der Volksschulen mit der Leistungsanbieterin oder dem Leistungsanbieter eine
 Leistungsvereinbarung ab. In der Vereinbarung werden insbesondere
-festgelegt: 29)
+festgelegt: 30)
 a)
 Art, Umfang und Qualität der Leistungen der Leistungsanbieterin bzw. des Leistungsanbieters;
 b)
@@ -670,7 +671,7 @@ Anerkennung von nichtstaatlichen Leistungsanbieterinnen und Leistungsanbietern
 
 Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter im
 Bereich der Sonderschulung bedürfen einer Anerkennung durch die
-Stabsstelle Zusätzliche Unterstützung. 30)
+Stabsstelle Zusätzliche Unterstützung. 31)
 2
 Voraussetzung für die Anerkennung sind, dass die Leistungsanbieterin oder der Leistungsanbieter
 a)
@@ -679,8 +680,8 @@ Leistungsanbietern im Bereich der Sonderpädagogik der
 Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erfüllt;
 1
 
-29)
 30)
+31)
 
 § 22 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 § 24 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
@@ -692,7 +693,7 @@ Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erfüllt;
 Kindergärten / Primraschulen / Schulen für Behinderte
 
 b)
-c) 31)
+c) 32)
 
 sich an den Lehrplänen der staatlichen Schulen orientiert;
 den Unterricht so gestaltet, dass ein Übertritt einer Schülerin
@@ -707,7 +708,7 @@ Aufsicht
 
 Die Stabsstelle Zusätzliche Unterstützung übt die Aufsicht über die
 anerkannten nichtstaatlichen Leistungsanbieterinnen und -anbieter
-aus. 32)
+aus. 33)
 1
 
 § 26.
@@ -716,7 +717,7 @@ Liste gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)
 
 Die Stabsstelle Zusätzliche Unterstützung kann dem Sekretariat der
 Konferenz der kantonalen Sozialdirektoren (SODK) Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung melden, die auf die Liste gemäss der Interkantonalen Vereinbarung für
-Soziale Einrichtungen (IVSE) aufgenommen werden sollen. 33)
+Soziale Einrichtungen (IVSE) aufgenommen werden sollen. 34)
 2
 Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter können gemeldet werden, wenn die folgenden Voraussetzungen erfüllt
 sind:
@@ -737,25 +738,25 @@ Leistungsanbieterin oder des nichtstaatlichen Leistungsanbieters sind personell 
 IX. Zuständigkeiten
 § 27.
 
-Stabsstelle Zusätzliche Unterstützung 34)
+Stabsstelle Zusätzliche Unterstützung 35)
 
 Die Stabsstelle Zusätzliche Unterstützung ist zuständig für die
 kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete
-Finanzplanung der verstärkten Massnahmen. 35)
+Finanzplanung der verstärkten Massnahmen. 36)
 1
 
 § 24 Abs. 2 lit. c geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6.
 2013).
 § 25 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-33)
-§ 26 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 34)
-§ 27 Titel geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+§ 26 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 35)
+§ 27 Titel geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+36)
 § 27 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-31)
-
 32)
+
+33)
 
 12
 
@@ -789,7 +790,7 @@ Entscheide der Leiterin oder des Leiters Volksschule und der Stabsstelle Zusätz
 Organisationsgesetzes bei der zuständigen Departementsvorsteherin
 bzw. dem zuständigen Departementsvorsteher angefochten werden,
 Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen
-Stelle der Gemeinden. 36)
+Stelle der Gemeinden. 37)
 1
 
 XI. Übergangs- und Schlussbestimmungen
@@ -814,7 +815,7 @@ Die nach § 23 der Sonderschulverordnung anerkannten Sonderschulen gelten als an
 Leistungsanbieter nach § 24 dieser Verordnung.
 1
 
-36)
+37)
 
 § 29 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 
