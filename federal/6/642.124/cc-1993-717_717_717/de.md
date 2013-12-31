@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 1. Januar 2013)
+vom 10. Dezember 1992 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -148,7 +148,7 @@ Fälligkeit und Verzinsung der direkten Bundessteuer
 
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2013 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2014 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -159,22 +159,23 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2013
-20126
-20117
-20108
-20099
-200810
-200711
-200612
-200513
-200414
-200315
-200216
-200117
+2014
+20136
+20127
+20118
+20109
+200910
+200811
+200712
+200613
+200514
+200415
+200316
+200217
 
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
@@ -185,8 +186,8 @@ für Vorauszahlungen
 3,5
 4,0
 4,0
-4,5
 
+0,25
 0,25
 1,0
 1,0
@@ -199,7 +200,6 @@ für Vorauszahlungen
 1,0
 1,5
 1,5
-2,0
 
 4
 
@@ -218,10 +218,11 @@ für Vorauszahlungen
 17
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5425).
+gemäss Ziff. I der V des EFD vom 27. Sept. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3507).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
+Änderung vom 21. Sept. 2012, AS 2012 5425
 Änderung vom 29. Sept. 2011, AS 2011 4545
 Änderung vom 23. Nov. 2010, AS 2010 5189
 Änderung vom 22. Sept. 2009, AS 2009 5397
@@ -233,7 +234,6 @@ gelangende Zinssätze.
 Änderung vom 19. Nov. 2003, AS 2003 4287
 Änderung vom 19. Nov. 2002, AS 2002 4055
 Änderung vom 28. Nov. 2001, AS 2001 3088
-Änderung vom 27. Nov. 2000, AS 2000 2862
 
 3
 
