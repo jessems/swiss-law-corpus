@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.205
 
 (VIntA)
-vom 24. Oktober 2007 (Stand am 1. April 2013)
+vom 24. Oktober 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55 Absatz 3, 58 Absatz 5 und 87 Absatz 1 Buchstabe a
@@ -46,8 +46,7 @@ Kommission für Migrationsfragen (Kommission);
 c.
 
 regelt die Zusammenarbeit der Bundesstellen bei der Integrationsförderung
-sowie die Zusammenarbeit zwischen dem BFM und den kantonalen
-Ansprechstellen für Integrationsfragen;
+sowie die Zusammenarbeit zwischen dem BFM und den kantonalen Ansprechstellen für Integrationsfragen;
 
 d.
 
@@ -61,11 +60,7 @@ Grundsätze und Ziele
 1 Ziel der Integration ist die chancengleiche Teilhabe der Ausländerinnen und Aus-
 
 länder an der schweizerischen Gesellschaft.
-2 Die Integration ist eine Querschnittaufgabe, welche die eidgenössischen, kantona-
 
-len und kommunalen Behörden zusammen mit den nichtstaatlichen Organisationen,
-einschliesslich der Sozialpartner und der Ausländerorganisationen, wahrzunehmen
-haben.
 AS 2007 5551
 1
 SR 142.20
@@ -78,6 +73,11 @@ SR 142.31
 
 Migration
 
+2 Die Integration ist eine Querschnittaufgabe, welche die eidgenössischen, kantona-
+
+len und kommunalen Behörden zusammen mit den nichtstaatlichen Organisationen,
+einschliesslich der Sozialpartner und der Ausländerorganisationen, wahrzunehmen
+haben.
 3 Sie hat in erster Linie über die Regelstrukturen zu erfolgen, namentlich über die
 
 Schule, die Berufsbildung, die Arbeitswelt sowie die Institutionen der sozialen
@@ -101,8 +101,7 @@ Art. 4
 Beitrag der Ausländerinnen und Ausländer zur Integration
 (Art. 4 AuG)
 
-Der Beitrag der Ausländerinnen und Ausländer zu ihrer Integration zeigt sich
-namentlich:
+Der Beitrag der Ausländerinnen und Ausländer zu ihrer Integration zeigt sich namentlich:
 a.
 
 in der Respektierung der rechtsstaatlichen Ordnung und der Werte der Bundesverfassung;
@@ -131,20 +130,19 @@ gung können die zuständigen Behörden mit Ausländerinnen und Ausländern Inte
 
 vereinbarten Massnahmen sowie die möglichen Folgen im Falle einer Nichterfüllung
 fest.
-3 Ziel der Integrationsvereinbarung ist insbesondere die Förderung des Erwerbs der
-
-am Wohnort gesprochenen Landessprache sowie von Kenntnissen über:
-
 3
 
 2
 
 SR 142.201
 
-Integration von Ausländerinnen und Ausländern
+Integration von Ausländerinnen und Ausländern. V
 
 142.205
 
+3 Ziel der Integrationsvereinbarung ist insbesondere die Förderung des Erwerbs der
+
+am Wohnort gesprochenen Landessprache sowie von Kenntnissen über:
 a.
 
 die gesellschaftlichen Verhältnisse und Lebensbedingungen in der Schweiz;
@@ -249,8 +247,7 @@ die Verwendung der vom BFM ausgerichteten finanziellen Beiträge sowie
 b.
 
 die Koordination der kantonalen Integrationsmassnahmen sowie über die
-Zusammenarbeit der mit Integrationsbelangen befassten Behörden und
-Organisationen;
+Zusammenarbeit der mit Integrationsbelangen befassten Behörden und Organisationen;
 
 c.
 
@@ -284,60 +281,23 @@ zuständigen Behörden auf geeignete Kursangebote aufmerksam gemacht.
 
 4
 
-Integration von Ausländerinnen und Ausländern
+Integration von Ausländerinnen und Ausländern. V
 
 142.205
 
 4. Kapitel: Finanzielle Beiträge zur Förderung der Integration
-1. Abschnitt: Finanzielle Beiträge nach dem AuG
-Art. 11
+1. Abschnitt: Allgemeine Bestimmungen5
+Art. 116
 
 Beitragsgewährung
 
-1 Das BFM kann finanzielle Beiträge nach Artikel 55 AuG im Rahmen der bewil-
-
-ligten Kredite gewähren, um Projekte und kantonale Programme zu fördern.
-2 Die finanziellen Beiträge für kantonale Programme werden vom BFM mit den
-
-Kantonen vertraglich vereinbart. Diese Vereinbarungen beinhalten namentlich die
-Ausrichtung und Zielsetzung des Programms sowie Indikatoren für die Messung der
-Zielerreichung.
-3 Die Kantone entscheiden im Rahmen der kantonalen Programme über die Gewäh-
-
-rung finanzieller Beiträge an einzelne Projekte.
-4 Projekte
-
-nach Absatz 1 sind namentlich Projekte von nationaler Bedeutung,
-Modellvorhaben (Art. 13 Abs. 1 Bst. d) und wissenschaftliche Untersuchungen.
-Art. 12
-
-Begünstigte Personen
-
-Finanzielle Beiträge für Integrationsmassnahmen nach Artikel 55 AuG können
-verwendet werden für die Förderung der Integration von:
-a.
-
-Ausländerinnen und Ausländern mit einer Aufenthaltsbewilligung (Art. 33
-AuG) oder mit einer Niederlassungsbewilligung (Art. 34 AuG);
-
-b.
-
-anerkannten Flüchtlingen;
-
-c.
-
-vorläufig aufgenommene Personen (Art. 83 AuG);
-
-d.
-
-Ausländerinnen und Ausländern mit einer Kurzaufenthaltsbewilligung
-(Art. 32 AuG), die eine Betreuungs- oder Lehrtätigkeit ausüben (Art. 7) und
-die an Integrationsmassnahmen teilnehmen oder zur Teilnahme daran verpflichtet werden.
-
+Das BFM gewährt im Rahmen der bewilligten Kredite finanzielle Beiträge nach
+Artikel 55 Absätze 2 und 3 AuG. Die Höhe der Beiträge richtet sich nach Artikel 17b und 18.
+Art. 127
 Art. 13
 
 Förderungsbereiche
-(Art. 55 Abs. 3 AuG)
+(Art. 55 Abs. 3 und 5 AuG) 8
 
 1 Finanzielle Beiträge können insbesondere gewährt werden, um:
 
@@ -359,25 +319,11 @@ d.
 
 Modellvorhaben zu unterstützen, die namentlich dazu dienen, Innovationen
 von nationaler Bedeutung zu fördern und die den Erfahrungsaustausch zwischen den für Integrationsbelange zuständigen Stellen sowie Dritten gewährleisten.
-5
-
-142.205
-
-Migration
 
 2 Das Eidgenössische Justiz- und Polizeidepartement (Departement) kann weitere
 
 Förderungsbereiche festlegen.
-Art. 14
-
-Schwerpunktprogramm
-
-1 Das Departement erlässt auf Antrag des BFM ein Schwerpunktprogramm (Priori-
-
-tätenordnung). Dieses wird vom BFM unter Mitwirkung der Kommission erstellt.
-2 Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfüg-
-
-baren Mittel, werden die Gesuche aufgrund des Schwerpunktprogramms beurteilt.
+Art. 149
 Art. 15
 
 Einreichung und Prüfung der Gesuche
@@ -385,25 +331,34 @@ Einreichung und Prüfung der Gesuche
 1 Gesuche um finanzielle Beiträge (Art. 11) sind in der Regel beim BFM einzurei-
 
 chen.
-2 Das Schwerpunktprogramm legt fest, welche Gesuche bei der Kommission einge-
 
-reicht und geprüft werden. Dies betrifft namentlich Modellvorhaben von nationaler
-Bedeutung, welche in der Regel von nichtstaatlichen Organisationen beantragt und
-durchgeführt werden. Die Kommission leitet diese Gesuche mit einer Stellungnahme
-an das BFM zum Entscheid weiter.
-3 Das BFM kann in Absprache mit den zuständigen kantonalen Behörden die kanto-
+5
+6
+7
+8
+9
 
-nale Ansprechstelle für Integrationsfragen (Art. 9) ermächtigen, Gesuche für Projekte (Art. 11 Abs. 1) entgegenzunehmen und mit einer Empfehlung an das BFM
-weiterzuleiten.
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 5351).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 5351).
+
+5
+
+142.205
+
+Migration
+
+2 und 3 …10
 4 Das BFM erlässt Weisungen über die Modalitäten des Gesuchsverfahrens.
 
-Art. 16
-
-Stellungnahme der Kommission
-(Art. 58 Abs. 4 AuG)
-
-Die Kommission leitet ihre Stellungnahme zu den eingereichten Gesuchen an das
-BFM zum Entscheid weiter.
+Art. 1611
 Art. 17
 
 Entscheid und Modalitäten der Auszahlung
@@ -411,50 +366,175 @@ Entscheid und Modalitäten der Auszahlung
 Über die Gewährung von finanziellen Beiträgen entscheidet das BFM im Rahmen
 der bewilligten Kredite; es erlässt Weisungen über die Modalitäten der Auszahlung.
 
+1a. Abschnitt:12 Kantonale Integrationsprogramme
+Art. 17a
+
+Kantonale Integrationsprogramme
+(Art. 55 Abs. 2 und 3 AuG)
+
+1 Mit kantonalen Integrationsprogrammen werden die vom Bund und von den Kan-
+
+tonen vereinbarten strategischen Ziele der Integrationsförderung umgesetzt.
+2 Das BFM gewährt die finanziellen Beiträge für die Umsetzung von kantonalen
+
+Integrationsprogrammen auf der Grundlage einer Programmvereinbarung gemäss
+Artikel 20a des Subventionsgesetzes vom 5. Oktober 199013. Ausnahmsweise
+können die finanziellen Beiträge auch in Leistungsvereinbarungen vorgesehen oder
+durch Verfügung gewährt werden.
+3 Die Programmvereinbarung beinhaltet insbesondere die strategischen Programm-
+
+ziele, die Beitragsleistung des Bundes, sowie Indikatoren für die Messung der Zielerreichung. Sie wird spätestens nach vier Jahren erneuert.
+4 Die Gemeinden sind an der Ausgestaltung der kantonalen Integrationsprogramme
+
+angemessen zu beteiligen.
+5 Die Kantone entscheiden im Rahmen ihrer Integrationsprogramme über die Ge-
+
+währung finanzieller Beiträge an einzelne Projekte.
+6 Das BFM arbeitet mit den Kantonen bei der Umsetzung des Programms eng zu-
+
+sammen.
+Art. 17b
+
+Verteilung und Höhe der Beiträge
+
+1 Das EJPD legt nach Anhörung der Kantone die Verteilung der finanziellen Bei-
+
+träge nach Artikel 55 Absatz 3 AuG zugunsten der kantonalen Integrationsprogramme fest.
+10
+11
+12
+13
+
 6
 
-Integration von Ausländerinnen und Ausländern
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 5351).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 5351).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+SR 616.1
+
+Integration von Ausländerinnen und Ausländern. V
 
 142.205
 
-2. Abschnitt:
+2 Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationspro-
+
+gramme nach Artikel 55 Absatz 3 AuG entsprechen mindestens der Höhe des Bundesbeitrags.
+3 Der Bundesbeitrag nach Artikel 55 Absatz 2 AuG an die kantonalen Integrations-
+
+programme richtet sich nach Artikel 18.
+Art. 17c
+
+Beitragsberechtigte Aufwendungen
+
+1 Finanzielle Beiträge für kantonale Integrationsprogramme werden für Massnahmen
+
+der spezifischen Integrationsförderung in den Kantonen ausserhalb des Regelstrukturangebots gewährt.
+2 Ausnahmsweise
+
+können namentlich zur Anschubfinanzierung im Rahmen der
+kantonalen Integrationsprogramme auch Beiträge an Massnahmen des Regelstrukturangebots gewährt werden.
+
+3 Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Koor-
+
+dinationsaufgaben der kantonalen Ansprechstellen für Integrationsfragen nach
+Artikel 9.
+Art. 17d
+
+Berichterstattung und Kontrolle
+
+1 Die Kantone erstatten dem BFM jährlich Bericht über die Verwendung der finan-
+
+ziellen Beiträge.
+2 Die Berichterstattung beinhaltet namentlich den Fortschritt bei der Erreichung der
+
+strategischen Zielsetzungen des kantonalen Integrationsprogramms anhand der
+vereinbarten Indikatoren oder erbrachten Leistungen.
+3 Die Finanzaufsicht richtet sich nach den Bestimmungen des Subventionsgesetzes
+
+vom 5. Oktober 199014.
+
+1b. Abschnitt:15 Programme und Projekte von nationaler Bedeutung
+Art. 17e
+
+Programme und Projekte
+
+1 Das BFM gewährt finanzielle Beiträge für Programme und Projekte oder wissen-
+
+schaftliche Untersuchungen von nationaler Bedeutung.
+2 Das BFM kann die Durchführung und Koordination der Projekttätigkeiten nach
+
+Absatz 1 Dritten übertragen.
+3 Die Kommission kann auf der Grundlage einer Vereinbarung mit dem BFM Pro-
+
+gramme und Projekte oder wissenschaftliche Untersuchungen von nationaler Bedeutung durchführen und koordinieren.
+
+14
+15
+
+SR 616.1
+Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+
+7
+
+142.205
+
+Migration
+
+2. Abschnitt:16
 Finanzielle Beiträge für die Integration von vorläufig aufgenommenen
-Personen und von Flüchtlingen
+Personen, anerkannten Flüchtlingen und Schutzbedürftigen
+mit Aufenthaltsbewilligung
 Art. 18
 
 Integrationspauschale
-(Art. 87 AuG und Art. 88 AsylG)
+(Art. 55 Abs. 2 AuG)
 
-1 Der
+1 Der Bund zahlt den Kantonen pro vorläufig aufgenommene Person, pro anerkann-
 
-Bund zahlt den Kantonen quartalsweise pro anerkannten Flüchtling und
-pro vorläufig aufgenommene Person eine einmalige Integrationspauschale von
-6000 Franken. Diese ist zweckgebunden und dient namentlich der Förderung der
-beruflichen Integration und des Erwerbs einer Landessprache.
-
-2 …5
-3 Das BFM richtet die Pauschale nach Absatz 1 an die kantonalen Ansprechstellen
-
-für Integrationsfragen (Art. 9) aus. Sie sorgen dafür, dass die Förderungsmassnahmen mit den Projekten und Programmen nach den Artikeln 11 und 12 koordiniert
-werden.
-4 Die Pauschale nach Absatz 1 basiert auf dem Stand des Landesindexes der Kon-
+ten Flüchtling und pro schutzbedürftige Person mit Aufenthaltsbewilligung eine
+einmalige Integrationspauschale von 6000 Franken. Diese ist zweckgebunden und
+bedarfsgerecht einzusetzen und dient namentlich der Förderung der beruflichen
+Integration und des Erwerbs einer Landessprache.
+2 Die Pauschale nach Absatz 1 basiert auf dem Stand des Landesindexes der Kon-
 
 sumentenpreise vom 31. Oktober 2007. Das BFM passt diese Pauschale jeweils
 Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
+3 Das BFM kann die Pauschale nach Absatz 1 auf der Grundlage einer Programm-
+
+vereinbarung zugunsten der kantonalen Integrationsprogramme entrichten. Massgebend für die Festsetzung des jährlichen Beitrages ist der Durchschnittswert der
+Anzahl Personen nach Absatz 1, die dem Kanton während der vorangehenden Periode zugewiesen wurde. Der errechnete Betrag wird mit einer Zulage von 10 Prozent
+erhöht.
+4 Das BFM fordert nach Ablauf der Programmperiode nicht verwendete Mittel von
+
+den Kantonen zurück.
+5 Sollte kein kantonales Integrationsprogramm vereinbart werden, richtet das BFM
+
+die Pauschale nach Absatz 1 an die kantonalen Ansprechstellen für Integrationsfragen (Art. 9) aus. Sie sorgen dafür, dass die Förderungsmassnahmen mit den Projekten und Programmen nach den Artikeln 17a und 17e koordiniert werden.
+6 Die Kantone können die Integrationspauschale auch für Integrationsmassnahmen
+
+zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und
+schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, welche im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als
+Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni
+197717 gelten.
 Art. 19
+Aufgehoben
 
-Weitere Integrationsbeiträge
-(Art. 91 Abs. 4 AsylG)
+16
+17
 
-1 Das BFM kann sich an den Aufwendungen zur sozialen und beruflichen Integra-
+8
 
-tion von Flüchtlingen, Schutzbedürftigen mit Aufenthaltsbewilligung und vorläufig
-aufgenommenen Personen beteiligen. Namentlich sollen Projekte und Modellvorhaben von nationaler Bedeutung gefördert werden. Auf die Ausrichtung von Bundesbeiträgen besteht kein Rechtsanspruch.
-2 Das BFM kann die Durchführung, Koordination und Finanzierung der Projekt-
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 5351).
+SR 851.1
 
-tätigkeiten mit einem Leistungsauftrag Dritten übertragen. Die Abgeltungen des
-Bundes für die personellen und administrativen Aufwendungen des Beauftragten
-werden im Leistungsvertrag festgelegt.
+Integration von Ausländerinnen und Ausländern. V
+
+142.205
 
 5. Kapitel: Kommission
 Art. 20
@@ -467,17 +547,7 @@ Tätigkeitsbereich
 derinnen und Ausländern, einschliesslich von Asylsuchenden, anerkannten Flüchtlingen und vorläufig aufgenommenen Personen, ergeben.
 2 Sie koordiniert ihre Tätigkeit mit weiteren Eidgenössischen Kommissionen.
 
-5
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. April 2013
-(AS 2012 6947).
-
-7
-
-142.205
 Art. 21
-
-Migration
 
 Information
 
@@ -519,7 +589,12 @@ präsidentinnen oder Vizepräsidenten zusammengesetzt.
 3 Die Kommission ist administrativ dem BFM zugeordnet.
 4 Im Übrigen organisiert sich die Kommission selbst.
 
+9
+
+142.205
 Art. 27
+
+Migration
 
 Verhältnis zum BFM
 (Art. 58 Abs. 4 AuG)
@@ -527,18 +602,12 @@ Verhältnis zum BFM
 1 Das BFM nimmt mit beratender Stimme an den Sitzungen der Kommission teil.
 2 Es stellt der Kommission ein unabhängiges Sekretariat zur Verfügung.
 
-8
-
-Integration von Ausländerinnen und Ausländern
-
-142.205
-
 6. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. September 20006 über die Integration von Ausländerinnen
+Die Verordnung vom 13. September 200018 über die Integration von Ausländerinnen
 und Ausländern wird aufgehoben.
 Art. 29
 
@@ -551,14 +620,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-6
-
-[AS 2000 2281, 2005 4769]
-
-9
-
-142.205
+18
 
 10
 
-Migration
+[AS 2000 2281, 2005 4769]
