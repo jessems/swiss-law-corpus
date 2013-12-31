@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95056/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -1122,15 +1122,18 @@ Il dirige la politique de l'Etat, coordonne l'activité de ses membres et tranch
 les conflits de compétence entre les départements.
 3
 Il adopte son propre règlement d'organisation.
-Art. 87
-Etat de nécessité
+Art. 87 7
 1
-En cas de nécessité provoquant un état d'urgence, le Conseil d'Etat peut
-prendre toutes les dispositions propres à assurer, dans la mesure du possible,
-le maintien des activités gouvernementales, administratives et judiciaires.
+
+Situation extraordinaire
+
+En cas de situation extraordinaire, le Conseil d’Etat peut prendre toutes les
+dispositions propres à assurer, dans la mesure du possible, le maintien des
+activités gouvernementales, administratives et judiciaires.7
 2
-Demeurent réservées les dispositions légales spéciales sur l'organisation en
-cas de catastrophes et de situations extraordinaires.
+Demeurent réservées les dispositions légales spéciales de la loi sur la
+protection de la population et la gestion des situations particulières et
+extraordinaires.7
 3
 Le Conseil d'Etat présente au Grand Conseil un rapport sur les mesures prises
 dans ces circonstances.
@@ -1927,6 +1930,11 @@ t.: art. 129, 133
 6
 Modification du 16 juin 2010: n.t.: art. 100
 a.: abrogé: n.: nouveau: n.t.: nouvelle teneur
+7
+Modification du 15 février 2013 (Loi sur la
+protection de la population et la gestion des
+situations particulières et extraordinaires du 15
+février 2013, art. 45)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1960,3 +1968,8 @@ BO No 13/2009
 BO No 28/2010
 
 1.1.2011
+
+BO No 9/2013, BO
+No 52/2013
+
+01.01.14
