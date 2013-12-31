@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF)"
 short: "OPers PF"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+172.220.113
 Ordinanza
 del Consiglio dei PF sul personale del settore
 dei politecnici federali
-
-172.220.113
-
 (Ordinanza sul personale del settore dei PF, OPers PF)1
-del 15 marzo 2001 (Stato 1° luglio 2013)
+del 15 marzo 2001 (Stato 1° gennaio 2014)
 Approvata dal Consiglio federale il 25 aprile 2001
 
 Il Consiglio dei PF,
@@ -65,9 +63,10 @@ RS 172.220.113.40
 1
 
 172.220.113
+
 b.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 agli apprendisti che sottostanno alla legge federale del 19 aprile 19788 sulla
 formazione professionale.
@@ -87,10 +86,7 @@ b.
 
 i collaboratori del Consiglio dei PF;
 
-c.10
-
-i collaboratori della segreteria della Commissione di ricorso dei PF; le decisioni sono prese d’intesa con il presidente della Commissione.
-
+c.10 i collaboratori della segreteria della Commissione di ricorso dei PF; le decisioni sono prese d’intesa con il presidente della Commissione.
 2 Il Consiglio dei PF può delegare le competenze di cui al capoverso 1 lettere b e c al
 
 suo presidente o al suo segretario generale.11
@@ -139,7 +135,7 @@ il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -201,7 +197,7 @@ in capo e i collaboratori scientifici.
 172.220.113
 Art. 7
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Colloquio di valutazione e di promozione14
 (art. 4 cpv. 3 LPers)
@@ -273,7 +269,7 @@ RS 414.110
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il
 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 b.
 
@@ -351,7 +347,7 @@ i costi del personale;
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 c.
 
@@ -415,7 +411,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
 1° gen. 2013.
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 Art. 16
 
@@ -504,7 +500,7 @@ Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal C
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 3 I rapporti di lavoro di durata determinata non possono essere conclusi allo scopo di
 
@@ -577,7 +573,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approv
 Abrogata dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu.
 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 b.
 
@@ -654,7 +650,7 @@ il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 172.220.113
 Art. 23
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Prestazioni supplementari del datore di lavoro
 (art. 31 cpv. 3 e 5 LPers)
@@ -718,7 +714,7 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 Art. 2736
 
@@ -807,7 +803,7 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Per l’adeguamento della scala salariale si tiene conto, in particolare, del mercato
 del lavoro e del rincaro.
@@ -873,7 +869,7 @@ il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF
 il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 b.
 
@@ -941,7 +937,7 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 172.220.113
 Art. 36a49
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Durata del diritto allo stipendio in caso di malattia o infortunio
 (art. 29 LPers)
@@ -999,7 +995,7 @@ caso di servizio volontario lo stipendio può essere pagato per al massimo
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -1074,7 +1070,7 @@ Non pubblicato nella RU ( vedi FF 2008 5254).
 172.220.113
 Art. 4055
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Diritto allo stipendio in caso di decesso
 (art. 29 cpv. 2 LPers)
@@ -1114,15 +1110,15 @@ Prestazioni che integrano l’assegno familiare
 integrano l’assegno familiare, sempre che questo sia inferiore a:
 a.
 
-4409 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4431 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2847 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2861 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 c.
 
-3218 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3234 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
 al guadagno.59
 
@@ -1147,11 +1143,11 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 RS 830.1
 Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF il
-15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF il
+29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
 RS 836.2
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -1219,7 +1215,7 @@ Non pubblicato nella RU (vedi FF 2008 5254).
 172.220.113
 Art. 42a65
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Pensione transitoria
 (art. 32k cpv. 2 LPers)
@@ -1283,7 +1279,7 @@ Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 Non pubblicato nella RU (vedi FF 2008 5254).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -1357,7 +1353,7 @@ il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Fintanto che la sentenza non è pronunciata vengono fornite unicamente garanzie
 
@@ -1433,7 +1429,7 @@ RS 414.110.3
 
 172.220.113
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 Sezione 4: Vacanze e congedi
 Art. 50
@@ -1504,9 +1500,9 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approv
 
 172.220.113
 
-c.73 per la nascita di un figlio proprio (congedo paternità)
+Consiglio federale e Amministrazione federale
 
-Personale federale
+c.73 per la nascita di un figlio proprio (congedo paternità)
 
 10 giorni
 
@@ -1607,7 +1603,7 @@ il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 o.
 
@@ -1673,7 +1669,7 @@ il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 172.220.113
 Art. 54
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Tempo di lavoro
 (art. 17 LPers)
@@ -1728,7 +1724,7 @@ nel contratto di lavoro dei quadri.
 
 24
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 Art. 5682
 
@@ -1813,7 +1809,7 @@ RS 172.220.12
 172.220.113
 Art. 56b86
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Accettazione di vantaggi
 (art. 21 cpv. 3 LPers)
@@ -1876,7 +1872,7 @@ RS 172.010.1
 Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF
 il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -1941,7 +1937,7 @@ RS 235.11
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 I due PF e gli istituti di ricerca designano per il proprio settore i servizi competenti
 
@@ -2020,7 +2016,7 @@ persona interessata non ha acconsentito per scritto a una durata di conservazion
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 172.512.1).
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 172.220.113
 
@@ -2038,10 +2034,7 @@ a.
 la Centrale di compensazione dell’assicurazione per la vecchiaia e per i
 superstiti: dati necessari all’aggiornamento dei conti individuali;
 
-b.
-
-…97
-
+b.97 …
 c.
 
 la Cassa pensioni della Confederazione: dati necessari all’aggiornamento dei
@@ -2084,7 +2077,7 @@ il 18 feb. 2009, con effetto dal 1° gen. 2009 (RU 2009 809).
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Ricorsi
 Art. 6298
@@ -2157,7 +2150,7 @@ Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 [RU 2002 4153, 2005 11 4795, 2007 463 art. 6 n. 3]
 
-Ordinanza sul personale del settore dei PF
+O sul personale del settore dei PF
 
 Art. 65
 
@@ -2185,7 +2178,7 @@ il 23 set. 2005 (RU 2005 4795). Abrogato dal n. I dell’O del Consiglio dei PF 
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 1109
 (art. 25 cpv. 1)
@@ -2359,7 +2352,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, appro
 
 172.220.113
 
-OPers PF
+O sul personale del settore dei PF
 
 Codice
 
@@ -2499,12 +2492,12 @@ Livello
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 2110
 (art. 26 cpv. 1, 28 cpv. 1, 30 cpv. 3)
 
-Scala salariale del settore dei PF 2013
+Scala salariale del settore dei PF 2014
 Linea di valutazione «a.»
 Anni di
 esperienza
@@ -2535,69 +2528,69 @@ Livello di funzione
 
 3
 
-60 728
-61 943
-63 157
-64 372
-65 586
-66 801
-67 712
-68 623
-69 534
-70 445
-71 355
-71 963
-72 570
-73 177
+61 032
+62 252
+63 473
+64 694
+65 914
+67 135
+68 050
+68 966
+69 881
+70 797
+71 712
+72 323
+72 933
+73 543
 
-65 737
-67 052
-68 366
-69 681
-70 996
-72 311
-73 297
-74 283
-75 269
-76 255
-77 241
-77 898
-78 556
-79 213
+66 066
+67 387
+68 708
+70 029
+71 351
+72 672
+73 663
+74 654
+75 645
+76 636
+77 627
+78 288
+78 948
+79 609
 
-71 194
-72 618
-74 042
-75 466
-76 890
-78 314
-79 382
-80 449
-81 517
-82 585
-83 653
-84 365
-85 077
-85 789
+71 550
+72 981
+74 412
+75 843
+77 274
+78 705
+79 778
+80 852
+81 925
+82 998
+84 071
+84 787
+85 502
+86 218
 
 4
 
 5
 
-77 138 83 618
-78 681 85 290
-80 224 86 962
-81 767 88 635
-83 309 90 307
-84 852 91 979
-86 009 93 234
-87 166 94 488
-88 323 95 742
-89 480 96 996
-90 638 98 251
-91 409 99 087
-92 180 99 923
-92 952 100 759
+77 524 84 036
+79 075 85 716
+80 625 87 397
+82 175 89 078
+83 726 90 759
+85 276 92 439
+86 439 93 700
+87 602 94 960
+88 765 96 221
+89 928 97 481
+91 091 98 742
+91 866 99 582
+92 641 100 423
+93 416 101 263
 
 6
 
@@ -2615,156 +2608,154 @@ Livello di funzione
 
 13
 
-90 851
-92 668
-94 485
-96 302
-98 119
-99 936
-101 299
-102 662
-104 025
-105 387
-106 750
-107 659
-108 567
-109 476
+91 305
+93 132
+94 958
+96 784
+98 610
+100 436
+101 806
+103 175
+104 545
+105 914
+107 284
+108 197
+109 110
+110 023
 
-99 118
-101 101
-103 083
-105 065
-107 048
-109 030
-110 517
-112 004
-113 490
-114 977
-116 464
-117 455
-118 446
-119 437
+99 614
+101 606
+103 598
+105 591
+107 583
+109 575
+111 069
+112 564
+114 058
+115 552
+117 046
+118 042
+119 038
+120 035
 
-108 783
-110 959
-113 134
-115 310
-117 486
-119 661
-121 293
-122 925
-124 556
-126 188
-127 820
-128 908
-129 996
-131 083
+109 327
+111 513
+113 700
+115 886
+118 073
+120 260
+121 899
+123 539
+125 179
+126 819
+128 459
+129 552
+130 646
+131 739
 
-120 313
-122 719
-125 126
-127 532
-129 938
-132 344
-134 149
-135 954
-137 758
-139 563
-141 368
-142 571
-143 774
-144 977
+120 915
+123 333
+125 751
+128 170
+130 588
+133 006
+134 820
+136 634
+138 447
+140 261
+142 075
+143 284
+144 493
+145 702
 
-134 691
-137 385
-140 079
-142 773
-145 466
-148 160
-150 181
-152 201
-154 221
-156 242
-158 262
-159 609
-160 956
-162 303
+135 365
+138 072
+140 779
+143 486
+146 194
+148 901
+150 931
+152 962
+154 992
+157 023
+159 053
+160 407
+161 761
+163 114
 
-153 278
-156 343
-159 409
-162 474
-165 540
-168 605
-170 905
-173 204
-175 503
-177 802
-180 101
-181 634
-183 167
-184 700
+154 044
+157 125
+160 206
+163 287
+166 368
+169 449
+171 759
+174 070
+176 381
+178 691
+181 002
+182 542
+184 083
+185 623
 
-178 033
-181 593
-185 154
-188 715
-192 275
-195 836
-198 507
-201 177
-203 847
-206 518
-209 188
-210 969
-212 749
-214 529
+178 923
+182 501
+186 080
+189 658
+193 237
+196 815
+199 499
+202 183
+204 867
+207 551
+210 234
+212 024
+213 813
+215 602
 
-211 859
-216 096
-220 333
-224 570
-228 807
-233 045
-236 222
-239 400
-242 578
-245 756
-248 934
-251 053
-253 171
-255 290
+212 918
+217 176
+221 435
+225 693
+229 951
+234 210
+237 404
+240 597
+243 791
+246 985
+250 179
+252 308
+254 437
+256 566
 
 14
 
 15
 
-259 209
-264 393
-269 577
-274 762
-279 946
+260 505
+265 715
+270 925
+276 135
+281 345
 Gli
-285 130 stipendi
-di questo
-289 018 livello
+286 556 stipendi
+290 463 di questo
+livello
+294 371
 sono
-292 906
-fissati
-296 794
-dal
-300 682 Consiglio
-federale
-304 571
-307 163
-309 755
-312 347
+298 278 fissati dal
+Consiglio
+302 186 federale
+306 093
+308 698
+311 304
+313 909
 
-Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 6 dic. 2012, approvata dal CF il 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 931).
+Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 26 set. 2013, approvata dal CF il 29 gen. 2014, in vigore dal 1° gen. 2014 (RU 2014 409).
 
 172.220.113
 
-OPers PF
+O sul personale del settore dei PF
 
 Anni di
 esperienza
@@ -2779,14 +2770,14 @@ Livello di funzione
 
 3
 
-73 785
-74 392
+74 153
+74 764
 
-79 870
-80 528
+80 270
+80 930
 
-86 501
-87 213
+86 934
+87 649
 
 4
 
@@ -2812,8 +2803,8 @@ Livello di funzione
 
 15
 
-93 723 101 595 110 384 120 429 132 171 146 180 163 650 186 232 216 310 257 408 314 939
-94 494 102 432 111 293 121 420 133 259 147 384 164 997 187 765 218 090 259 527 317 531
+94 192 102 103 110 936 121 031 132 832 146 911 164 468 187 164 217 391 258 695 316 514
+94 967 102 944 111 849 122 027 133 925 148 120 165 822 188 704 219 181 260 825 319 119
 
 Linea di valutazione «b.»
 Anni di
@@ -2834,6 +2825,7 @@ esperienza
 12
 13
 14
+15
 
 35
 
@@ -2864,289 +2856,255 @@ Livello di funzione
 
 13
 
-56 767
-57 903
-59 038
-60 174
-61 309
-62 444
-63 296
-64 147
-64 999
-65 850
-66 702
-67 269
-67 837
-68 405
-68 973
+57 051
+58 192
+59 333
+60 474
+61 615
+62 756
+63 612
+64 468
+65 324
+66 180
+67 035
+67 606
+68 176
+68 747
+69 317
+69 888
 
-61 450
-62 679
-63 908
-65 137
-66 366
-67 595
-68 516
-69 438
-70 360
-71 282
-72 203
-72 818
-73 432
-74 047
-74 661
+61 757
+62 992
+64 227
+65 462
+66 697
+67 933
+68 859
+69 785
+70 712
+71 638
+72 564
+73 182
+73 800
+74 417
+75 035
+75 652
 
-66 551
-67 882
-69 213
-70 544
-71 875
-73 206
-74 205
-75 203
-76 201
-77 199
-78 198
-78 863
-79 529
-80 194
-80 860
+66 884
+68 222
+69 559
+70 897
+72 235
+73 572
+74 576
+75 579
+76 582
+77 585
+78 589
+79 257
+79 926
+80 595
+81 264
+81 933
 
-72 108
-73 550
-74 992
-76 434
-77 876
-79 318
-80 400
-81 482
-82 563
-83 645
-84 726
-85 447
-86 169
-86 890
-87 611
+72 468
+73 917
+75 367
+76 816
+78 266
+79 715
+80 802
+81 889
+82 976
+84 063
+85 150
+85 875
+86 599
+87 324
+88 049
+88 773
 
-78 164
-79 728
-81 291
-82 854
-84 417
-85 981
-87 153
-88 326
-89 498
-90 671
-91 843
-92 625
-93 406
-94 188
-94 970
+78 555
+80 126
+81 697
+83 268
+84 840
+86 411
+87 589
+88 767
+89 946
+91 124
+92 302
+93 088
+93 873
+94 659
+95 444
+96 230
 
-84 926
-86 625
-88 323
-90 022
-91 720
-93 419
-94 693
-95 967
-97 240
-98 514
-99 788
-100 637
-101 487
-102 336
-103 185
+85 351
+87 058
+88 765
+90 472
+92 179
+93 886
+95 166
+96 446
+97 727
+99 007
+100 287
+101 141
+101 994
+102 848
+103 701
+104 555
 
-92 654
-94 507
-96 360
-98 213
-100 066
-101 919
-103 309
-104 699
-106 089
-107 479
-108 868
-109 795
-110 721
-111 648
-112 575
+93 117
+94 980
+96 842
+98 704
+100 567
+102 429
+103 826
+105 222
+106 619
+108 016
+109 413
+110 344
+111 275
+112 206
+113 137
+114 069
 
-101 688
-103 722
-105 756
-107 790
-109 823
-111 857
-113 383
-114 908
-116 433
-117 959
-119 484
-120 501
-121 518
-122 534
-123 551
+102 197
+104 241
+106 285
+108 329
+110 373
+112 417
+113 949
+115 482
+117 015
+118 548
+120 081
+121 103
+122 125
+123 147
+124 169
+125 191
 
-112 467
-114 716
-116 965
-119 215
-121 464
-123 713
-125 400
-127 087
-128 774
-130 461
-132 148
-133 273
-134 398
-135 522
-136 647
+113 029
+115 289
+117 550
+119 811
+122 071
+124 332
+126 027
+127 723
+129 418
+131 114
+132 809
+133 939
+135 070
+136 200
+137 330
+138 460
 
-125 907
-128 425
-130 943
-133 461
-135 979
-138 498
-140 386
-142 275
-144 163
-146 052
-147 941
-149 200
-150 459
-151 718
-152 977
+126 536
+129 067
+131 598
+134 129
+136 659
+139 190
+141 088
+142 986
+144 884
+146 782
+148 680
+149 946
+151 211
+152 476
+153 742
+155 007
 
-143 281
-146 147
-149 013
-151 878
-154 744
-157 609
-159 759
-161 908
-164 057
-166 206
-168 356
-169 788
-171 221
-172 654
-174 087
+143 998
+146 878
+149 758
+152 638
+155 518
+158 398
+160 557
+162 717
+164 877
+167 037
+169 197
+170 637
+172 077
+173 517
+174 957
+176 397
 
-166 422
-169 750
-173 079
-176 407
-179 736
-183 064
-185 560
-188 057
-190 553
-193 049
-195 546
-197 210
-198 874
-200 538
-202 203
+167 254
+170 599
+173 944
+177 289
+180 634
+183 979
+186 488
+188 997
+191 506
+194 015
+196 523
+198 196
+199 869
+201 541
+203 214
+204 886
 
-198 042
-202 003
-205 964
-209 924
-213 885
-217 846
-220 817
-223 787
-226 758
-229 729
-232 699
-234 680
-236 660
-238 640
-240 621
+199 032
+203 013
+206 993
+210 974
+214 955
+218 935
+221 921
+224 906
+227 892
+230 877
+233 863
+235 853
+237 843
+239 834
+241 824
+243 814
 
 14
 
 15
 
-242 304
-247 150
-251 996
-256 842
-261 688
+243 516
+248 386
+253 256
+258 127
+262 997
 Gli
-266 534 stipendi
-di questo
-270 169 livello
+267 867 stipendi
+271 520 di questo
+livello
+275 173
 sono
-273 804
-fissati
-277 438
-dal
-281 073 Consiglio
-federale
-284 707
-287 130
-289 553
-291 976
-294 399
+278 825 fissati dal
+Consiglio
+282 478 federale
+286 131
+288 566
+291 001
+293 436
+295 871
+298 307
 
 172.220.113
 
-Personale federale
-
-Anni di
-esperienza
-
-15
-
-Livello di funzione
-1
-
-2
-
-3
-
-4
-
-69 540
-
-75 276
-
-81 525
-
-88 332
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-95 751 104 035 113 501 124 568 137 772 154 236 175 520 203 867 242 601 296 822
+Consiglio federale e Amministrazione federale
 
 Linea di valutazione «c.»
 Anni di
@@ -3198,257 +3156,255 @@ Livello di funzione
 
 13
 
-52 807
-53 863
-54 919
-55 975
-57 032
-58 088
-58 880
-59 672
-60 464
-61 256
-62 048
-62 576
-63 104
-63 632
-64 160
-64 689
+53 071
+54 132
+55 194
+56 255
+57 317
+58 378
+59 174
+59 970
+60 766
+61 562
+62 358
+62 889
+63 420
+63 951
+64 481
+65 012
 
-57 162
-58 306
-59 449
-60 592
-61 735
-62 879
-63 736
-64 594
-65 451
-66 308
-67 166
-67 738
-68 309
-68 881
-69 452
-70 024
+57 448
+58 597
+59 746
+60 895
+62 044
+63 193
+64 055
+64 917
+65 778
+66 640
+67 502
+68 076
+68 651
+69 225
+69 800
+70 374
 
-61 908
-63 146
-64 384
-65 623
-66 861
-68 099
-69 027
-69 956
-70 885
-71 813
-72 742
-73 361
-73 980
-74 599
-75 218
-75 837
+62 218
+63 462
+64 706
+65 951
+67 195
+68 439
+69 373
+70 306
+71 239
+72 172
+73 106
+73 728
+74 350
+74 972
+75 594
+76 217
 
-67 077
-68 418
-69 760
-71 101
-72 443
-73 785
-74 791
-75 797
-76 803
-77 809
-78 815
-79 486
-80 157
-80 828
-81 498
-82 169
+67 412
+68 760
+70 109
+71 457
+72 805
+74 153
+75 165
+76 176
+77 187
+78 198
+79 209
+79 883
+80 558
+81 232
+81 906
+82 580
 
-72 711
-74 165
-75 619
-77 074
-78 528
-79 982
-81 073
-82 163
-83 254
-84 345
-85 435
-86 162
-86 890
-87 617
-88 344
-89 071
+73 075
+74 536
+75 998
+77 459
+78 920
+80 382
+81 478
+82 574
+83 670
+84 766
+85 863
+86 593
+87 324
+88 055
+88 786
+89 516
 
-79 001
-80 581
-82 161
-83 741
-85 321
-86 901
-88 086
-89 271
-90 456
-91 641
-92 826
-93 616
-94 406
-95 196
-95 986
-96 776
+79 396
+80 984
+82 572
+84 160
+85 748
+87 336
+88 527
+89 718
+90 908
+92 099
+93 290
+94 084
+94 878
+95 672
+96 466
+97 260
 
-86 190
-87 914
-89 637
-91 361
-93 085
-94 809
-96 102
-97 394
-98 687
-99 980
-101 273
-102 135
-102 997
-103 859
-104 720
-105 582
+86 621
+88 353
+90 085
+91 818
+93 550
+95 283
+96 582
+97 881
+99 181
+100 480
+101 779
+102 645
+103 512
+104 378
+105 244
+106 110
 
-94 594
-96 486
-98 378
-100 269
-102 161
-104 053
-105 472
-106 891
-108 310
-109 729
-111 148
-112 094
-113 040
-113 986
-114 932
-115 877
+95 067
+96 968
+98 869
+100 771
+102 672
+104 573
+105 999
+107 425
+108 851
+110 278
+111 704
+112 654
+113 605
+114 556
+115 506
+116 457
 
-104 620
-106 712
-108 805
-110 897
-112 990
-115 082
-116 651
-118 221
-119 790
-121 359
-122 929
-123 975
-125 021
-126 067
-127 113
-128 160
+105 143
+107 246
+109 349
+111 452
+113 555
+115 657
+117 235
+118 812
+120 389
+121 966
+123 543
+124 595
+125 646
+126 698
+127 749
+128 800
 
-117 123
-119 465
-121 808
-124 150
-126 492
-128 835
-130 592
-132 349
-134 105
-135 862
-137 619
-138 790
-139 962
-141 133
-142 304
-143 475
+117 708
+120 062
+122 417
+124 771
+127 125
+129 479
+131 245
+133 010
+134 776
+136 542
+138 307
+139 484
+140 661
+141 838
+143 016
+144 193
 
-133 285
-135 951
-138 616
-141 282
-143 948
-146 613
-148 613
-150 612
-152 611
-154 611
-156 610
-157 943
-159 276
-160 608
-161 941
-163 274
+133 951
+136 630
+139 309
+141 988
+144 668
+147 347
+149 356
+151 365
+153 374
+155 384
+157 393
+158 732
+160 072
+161 411
+162 751
+164 090
 
-154 811
-157 907
-161 004
-164 100
-167 196
-170 292
-172 614
-174 937
-177 259
-179 581
-181 903
-183 451
-184 999
-186 547
-188 095
-189 644
+155 585
+158 697
+161 809
+164 920
+168 032
+171 144
+173 477
+175 811
+178 145
+180 479
+182 813
+184 368
+185 924
+187 480
+189 036
+190 592
 
-184 225
-187 909
-191 594
-195 278
-198 963
-202 647
-205 411
-208 174
-210 938
-213 701
-216 464
-218 307
-220 149
-221 991
-223 833
-225 676
+185 146
+188 849
+192 552
+196 255
+199 958
+203 661
+206 438
+209 215
+211 992
+214 769
+217 547
+219 398
+221 250
+223 101
+224 953
+226 804
 
 14
 
 15
 
-225 399
-229 907
-234 415
-238 923
-243 431
+226 526
+231 057
+235 587
+240 118
+244 648
 Gli
-247 939 stipendi
-di questo
-251 320 livello
+249 179 stipendi
+252 577 di questo
+livello
+255 975
 sono
-254 701
-fissati
-258 082
-dal
-261 463 Consiglio
-federale
-264 844
-267 098
-269 352
-271 606
-273 860
-276 114
+259 372 fissati dal
+Consiglio
+262 770 federale
+266 168
+268 433
+270 699
+272 964
+275 229
+277 495
 
 172.220.113
 
-OPers PF
+O sul personale del settore dei PF
 
 Linea di valutazione «d.»
 Anni di
@@ -3498,259 +3454,240 @@ Livello di funzione
 
 12
 
+49 091
+50 072
+51 054
+52 036
+53 018
+54 000
+54 736
+55 472
+56 209
+56 945
+57 682
+58 172
+58 663
+59 154
+59 645
+60 136
+
+53 140
+54 202
+55 265
+56 328
+57 391
+58 454
+59 251
+60 048
+60 845
+61 642
+62 439
+62 971
+63 502
+64 033
+64 565
+65 096
+
+57 551
+58 702
+59 853
+61 004
+62 155
+63 306
+64 170
+65 033
+65 896
+66 759
+67 623
+68 198
+68 774
+69 349
+69 925
+70 500
+
+62 356
+63 603
+64 851
+66 098
+67 345
+68 592
+69 527
+70 463
+71 398
+72 333
+73 269
+73 892
+74 516
+75 139
+75 763
+76 386
+
+67 594
+68 946
+70 298
+71 650
+73 001
+74 353
+75 367
+76 381
+77 395
+78 409
+79 423
+80 099
+80 775
+81 451
+82 127
+82 803
+
+73 441
+74 910
+76 379
+77 848
+79 317
+80 785
+81 887
+82 989
+84 090
+85 192
+86 294
+87 028
+87 762
+88 497
+89 231
+89 966
+
+80 124
+81 727
+83 329
+84 932
+86 534
+88 137
+89 338
+90 540
+91 742
+92 944
+94 146
+94 947
+95 748
+96 550
+97 351
+98 152
+
+87 937
+89 696
+91 454
+93 213
+94 972
+96 730
+98 050
+99 369
+100 688
+102 007
+103 326
+104 205
+105 084
+105 964
+106 843
+107 723
+
+97 257
+99 203
+101 148
+103 093
+105 038
+106 983
+108 442
+109 901
+111 360
+112 819
+114 277
+115 250
+116 223
+117 195
+118 168
+119 140
+
+108 880
+111 058
+113 235
+115 413
+117 591
+119 768
+121 401
+123 035
+124 668
+126 301
+127 934
+129 023
+130 112
+131 201
+132 289
+133 378
+
+123 905
+126 383
+128 861
+131 339
+133 817
+136 296
+138 154
+140 013
+141 871
+143 730
+145 588
+146 827
+148 067
+149 306
+150 545
+151 784
+
+143 916
+146 795
+149 673
+152 551
+155 430
+158 308
+160 467
+162 625
+164 784
+166 943
+169 102
+170 541
+171 980
+173 419
+174 858
+176 297
+
 13
-
-48 846
-49 823
-50 800
-51 777
-52 754
-53 731
-54 464
-55 196
-55 929
-56 662
-57 395
-57 883
-58 372
-58 860
-59 348
-59 837
-
-52 875
-53 933
-54 990
-56 048
-57 105
-58 163
-58 956
-59 749
-60 542
-61 335
-62 128
-62 657
-63 186
-63 715
-64 243
-64 772
-
-57 265
-58 410
-59 556
-60 701
-61 846
-62 991
-63 850
-64 709
-65 568
-66 427
-67 286
-67 859
-68 432
-69 004
-69 577
-70 150
-
-62 046
-63 287
-64 528
-65 769
-67 010
-68 251
-69 181
-70 112
-71 043
-71 973
-72 904
-73 525
-74 145
-74 766
-75 386
-76 006
-
-67 258
-68 603
-69 948
-71 293
-72 638
-73 983
-74 992
-76 001
-77 010
-78 019
-79 028
-79 700
-80 373
-81 045
-81 718
-82 391
-
-73 076
-74 537
-75 999
-77 461
-78 922
-80 384
-81 480
-82 576
-83 672
-84 768
-85 864
-86 595
-87 326
-88 057
-88 787
-89 518
-
-79 725
-81 320
-82 915
-84 509
-86 104
-87 698
-88 894
-90 090
-91 286
-92 482
-93 677
-94 475
-95 272
-96 069
-96 866
-97 664
-
-87 499
-89 249
-90 999
-92 749
-94 499
-96 249
-97 562
-98 874
-100 187
-101 499
-102 812
-103 687
-104 562
-105 437
-106 312
-107 187
-
-96 774
-98 709
-100 645
-102 580
-104 515
-106 451
-107 903
-109 354
-110 806
-112 257
-113 709
-114 677
-115 644
-116 612
-117 580
-118 548
-
-108 338
-110 505
-112 672
-114 839
-117 006
-119 172
-120 797
-122 422
-124 048
-125 673
-127 298
-128 381
-129 464
-130 548
-131 631
-132 715
-
-123 289
-125 754
-128 220
-130 686
-133 152
-135 617
-137 467
-139 316
-141 165
-143 015
-144 864
-146 097
-147 330
-148 563
-149 796
-151 029
-
-143 200
-146 064
-148 928
-151 792
-154 656
-157 520
-159 668
-161 816
-163 964
-166 112
-168 260
-169 692
-171 124
-172 556
-173 988
-175 420
-
-170 408
-173 816
-177 224
-180 633
-184 041
-187 449
-190 005
-192 561
-195 117
-197 673
-200 230
-201 934
-203 638
-205 342
-207 046
-208 750
 
 14
 
 15
 
-208 494
-212 664
-216 834
-221 004
-225 174
+171 260 209 537
+174 685 213 727
+178 111 217 918
+181 536 222 109
+184 961 226 300
 Gli
-229 344 stipendi
-di questo
-232 471 livello
+188 386 230 490 stipendi
+190 955 233 633 di questo
+livello
+193 524 236 776
 sono
-235 598
-fissati
-238 726
-dal
-241 853 Consiglio
-federale
-244 981
-247 066
-249 151
-251 236
-253 320
-255 405
+196 093 239 919 fissati dal
+Consiglio
+198 662 243 063 federale
+201 231 246 206
+202 943 248 301
+204 656 250 396
+206 368 252 492
+208 081 254 587
+209 794 256 682
 
 172.220.113
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Linea di valutazione «e.»
 Anni di
@@ -3805,224 +3742,224 @@ Livello di funzione
 
 *
 *
-46 681
-47 579
-48 477
-49 375
-50 048
-50 721
-51 394
-52 068
-52 741
-53 190
-53 639
-54 088
-54 536
-54 985
+46 915
+47 817
+48 719
+49 621
+50 298
+50 975
+51 651
+52 328
+53 005
+53 456
+53 907
+54 358
+54 809
+55 260
 
-48 588
-49 560
-50 532
-51 503
-52 475
-53 447
-54 176
-54 905
-55 633
-56 362
-57 091
-57 577
-58 063
-58 549
-59 035
-59 520
+48 831
+49 808
+50 784
+51 761
+52 738
+53 714
+54 447
+55 179
+55 912
+56 644
+57 376
+57 865
+58 353
+58 841
+59 330
+59 818
 
-52 622
-53 674
-54 727
-55 779
-56 832
-57 884
-58 673
-59 463
-60 252
-61 041
-61 831
-62 357
-62 883
-63 409
-63 936
-64 462
+52 885
+53 943
+55 000
+56 058
+57 116
+58 173
+58 967
+59 760
+60 553
+61 347
+62 140
+62 669
+63 197
+63 726
+64 255
+64 784
 
-57 015
-58 156
-59 296
-60 436
-61 577
-62 717
-63 572
-64 427
-65 283
-66 138
-66 993
-67 563
-68 133
-68 703
-69 274
-69 844
+57 300
+58 446
+59 592
+60 738
+61 884
+63 030
+63 890
+64 749
+65 609
+66 468
+67 328
+67 901
+68 474
+69 047
+69 620
+70 193
 
-61 804
-63 040
-64 276
-65 513
-66 749
-67 985
-68 912
-69 839
-70 766
-71 693
-72 620
-73 238
-73 856
-74 474
-75 092
-75 710
+62 113
+63 356
+64 598
+65 840
+67 082
+68 325
+69 256
+70 188
+71 120
+72 051
+72 983
+73 604
+74 225
+74 847
+75 468
+76 089
 
-67 151
-68 494
-69 837
-71 180
-72 523
-73 866
-74 873
-75 881
-76 888
-77 895
-78 902
-79 574
-80 245
-80 917
-81 588
-82 260
+67 487
+68 836
+70 186
+71 536
+72 886
+74 235
+75 248
+76 260
+77 272
+78 285
+79 297
+79 972
+80 647
+81 321
+81 996
+82 671
 
-73 261
-74 726
-76 192
-77 657
-79 122
-80 587
-81 686
-82 785
-83 884
-84 983
-86 082
-86 815
-87 547
-88 280
-89 012
-89 745
+73 628
+75 100
+76 573
+78 045
+79 518
+80 990
+82 095
+83 199
+84 304
+85 408
+86 512
+87 249
+87 985
+88 721
+89 457
+90 194
 
-80 405
-82 013
-83 621
-85 229
-86 837
-88 445
-89 651
-90 857
-92 063
-93 270
-94 476
-95 280
-96 084
-96 888
-97 692
-98 496
+80 807
+82 423
+84 039
+85 655
+87 271
+88 887
+90 100
+91 312
+92 524
+93 736
+94 948
+95 756
+96 564
+97 372
+98 180
+98 988
 
-88 927
-90 706
-92 484
-94 263
-96 041
-97 820
-99 154
-100 488
-101 821
-103 155
-104 489
-105 379
-106 268
-107 157
-108 046
-108 936
+89 372
+91 159
+92 947
+94 734
+96 521
+98 309
+99 649
+100 990
+102 331
+103 671
+105 012
+105 905
+106 799
+107 693
+108 587
+109 480
 
-99 554
-101 545
-103 536
-105 528
-107 519
-109 510
-111 003
-112 496
-113 990
-115 483
-116 976
-117 972
-118 967
-119 963
-120 958
-121 954
+100 052
+102 053
+104 054
+106 055
+108 056
+110 057
+111 558
+113 059
+114 560
+116 060
+117 561
+118 562
+119 562
+120 563
+121 563
+122 564
 
-113 292
-115 558
-117 824
-120 090
-122 356
-124 621
-126 321
-128 020
-129 720
-131 419
-133 118
-134 251
-135 384
-136 517
-137 650
-138 783
+113 859
+116 136
+118 413
+120 690
+122 967
+125 245
+126 952
+128 660
+130 368
+132 076
+133 784
+134 923
+136 061
+137 200
+138 338
+139 477
 
-131 589
-134 221
-136 853
-139 485
-142 117
-144 748
-146 722
-148 696
-150 670
-152 644
-154 618
-155 933
-157 249
-158 565
-159 881
-161 197
+132 247
+134 892
+137 537
+140 182
+142 827
+145 472
+147 456
+149 440
+151 423
+153 407
+155 391
+156 713
+158 036
+159 358
+160 681
+162 003
 
-156 591
-159 723
-162 855
-165 987
-169 119
-172 250
-174 599
-176 948
-179 297
-181 646
-183 995
-185 561
-187 127
-188 692
-190 258
-191 824
+157 374
+160 522
+163 669
+166 817
+169 964
+173 112
+175 472
+177 833
+180 193
+182 554
+184 915
+186 488
+188 062
+189 636
+191 210
+192 783
 
 Stipendi che non trovano applicazione nel settore dei PF.
 
@@ -4030,30 +3967,28 @@ Stipendi che non trovano applicazione nel settore dei PF.
 
 15
 
-191 589
-195 421
-199 253
-203 085
-206 916
+192 547
+196 398
+200 249
+204 100
+207 951
 Gli
-210 748 stipendi
-di questo
-213 622 livello
+211 802 stipendi
+214 690 di questo
+livello
+217 578
 sono
-216 496
-fissati
-219 370
-dal
-222 244 Consiglio
-federale
-225 117
-227 033
-228 949
-230 865
-232 781
-234 697
+220 467 fissati dal
+Consiglio
+223 355 federale
+226 243
+228 168
+230 094
+232 019
+233 945
+235 870
 
-OPers PF
+O sul personale del settore dei PF
 
 172.220.113
 Allegato 3111
@@ -4082,7 +4017,7 @@ Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata da
 dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, con effetto dal 1° gen. 2009
 (RU 2009 809).
 
-OPers PF
+O sul personale del settore dei PF
 
 172.220.113
 Allegato 5113
