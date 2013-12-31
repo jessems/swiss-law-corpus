@@ -1,455 +1,629 @@
 ---
 jurisdiction: "UR"
 number: "2.3323"
-title: "REGLEMENT über die Koordination im Verwaltungsverfahren"
+title: "Reglement über die Koordination im Verwaltungsverfahren"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/88739/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/256544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17951"
 format: "pdf"
 ---
 
 2.3323
-REGLEMENT
-über die Koordination im Verwaltungsverfahren
-(vom 7. März 1994 1 ; Stand am 1. Oktober 2013)
 
+Kanton Uri
+
+Reglement
+über die Koordination im
+Verwaltungsverfahren
+Vom 7. März 1994 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Uri,
-Gestützt auf Artikel 107 Absatz 2 des Planungs- und Baugesetzes 2 , auf Artikel 66b Absatz 2 der Verordnung über die Organisation der Regierungsund der Verwaltungstätigkeit 3 und auf Artikel 94 der Kantonsverfassung 4 ,
+gestützt auf Artikel 107 Absatz 2 des Planungs- und Baugesetzes
+(RB 40.1111), auf Artikel 66b Absatz 2 der Verordnung über die Organisation der Regierungs- und der Verwaltungstätigkeit (RB 2.3321) und auf Artikel 94 der Kantonsverfassung (RB 1.1101),
 beschliesst:
 Artikel 1
+1
 
 Geltungsbereich
 
-1 Dieses Reglement gilt für alle bewilligungspflichtigen Bauten und Anlagen.
-2 Für Vorhaben, die zwar keiner Baubewilligung bedürfen, die aber nach der
+Dieses Reglement gilt für alle bewilligungspflichtigen Bauten und Anlagen.
 
+Für Vorhaben, die zwar keiner Baubewilligung bedürfen, die aber nach der
 Organisationsverordnung koordiniert werden müssen, gelten die Bestimmungen dieses Reglements sinngemäss.
-3 Verfügungen, die für die Verwirklichung der Bauten und Anlagen nicht
-notwendig sind, die aber damit eng zusammenhängen, wie Subventionsverfügungen und dergleichen, sollen erst getroffen werden, wenn feststeht,
-dass das Vorhaben rechtskräftig bewilligt ist. Werden sie vorher erlassen,
-sollen sie jedenfalls mit dem entsprechenden Vorbehalt verbunden werden.
+2
+
+Verfügungen, die für die Verwirklichung der Bauten und Anlagen nicht notwendig sind, die aber damit eng zusammenhängen, wie Subventionsverfügungen und dergleichen, sollen erst getroffen werden, wenn feststeht, dass
+das Vorhaben rechtskräftig bewilligt ist. Werden sie vorher erlassen, sollen
+sie jedenfalls mit dem entsprechenden Vorbehalt verbunden werden.
+3
+
 Artikel 2
 
 Zweck
 
 Dieses Reglement bestimmt das Leitverfahren, in dem verschiedene behördliche Verfügungen für ein Vorhaben nach Artikel 1 Absatz 1 und 2 inhaltlich und verfahrensmässig koordiniert werden.
+1
+
 Artikel 3
 
 Begriffe
 
-1 Bauten und Anlagen sind jene Vorhaben, die nach eidgenössischem oder
-
+Bauten und Anlagen sind jene Vorhaben, die nach eidgenössischem oder
 kantonalem Recht nur mit behördlicher Bewilligung errichtet oder geändert
 werden dürfen.
-2 Als Behörde gelten alle Instanzen, die zur Verwirklichung einer Baute oder
-Anlage eine Verfügung (Bewilligung, Zustimmung, Genehmigung) treffen
-müssen.
-___________
 1
 
-AB vom 18. März 1994
-RB 40.1111
-3
-RB 2.3321
-4
-RB 1.1101
-2
-
 1
+* Änderungstabellen am Schluss des Erlasses
 
 2.3323
-3 Leitbehörde ist die Behörde, die das Leitverfahren durchführt.
+
+Kanton Uri
+
+Als Behörde gelten alle Instanzen, die zur Verwirklichung einer Baute oder
+Anlage eine Verfügung (Bewilligung, Zustimmung, Genehmigung) treffen
+müssen.
+2
+
+3
+
+Leitbehörde ist die Behörde, die das Leitverfahren durchführt.
 
 Artikel 4
 
 Bestimmung des Leitverfahrens
 
-1 Ist für ein Vorhaben eine Umweltverträglichkeitsprüfung im Sinne der Ver-
+Ist für ein Vorhaben eine Umweltverträglichkeitsprüfung im Sinne der Verordnung über die Umweltverträglichkeitsprüfung (SR 814.011) nötig, gilt das
+massgebliche Verfahren im Sinne dieser bundesrätlichen Verordnung als
+Leitverfahren.
+1
 
-ordnung über die Umweltverträglichkeitsprüfung 5 nötig, gilt das massgebliche Verfahren im Sinne dieser bundesrätlichen Verordnung als Leitverfahren.
-2 Das für ein Vorhaben geltende Leitverfahren wird im Anhang bestimmt.
-Der Anhang ist Bestandteil des Reglements.
-3 Die Behörde, bei der ein Gesuch zuerst eingereicht wird, bestimmt das
-Leitverfahren nach den Regeln der Absätze 1 und 2. Sie teilt ihren Entscheid den Behörden mit, die ebenfalls Verfügungen treffen müssen, damit
-das Vorhaben verwirklicht werden kann. Bei Meinungsverschiedenheiten
-über das zu wählende Leitverfahren versuchen die betroffenen Behörden,
-sich zu einigen. Gelingt das nicht, entscheidet der Regierungsrat.
-4 Steht fest, welches Verfahren als Leitverfahren gilt, hat die Leitbehörde
-das dem Gesuchsteller mitzuteilen.
+Das für ein Vorhaben geltende Leitverfahren wird im Anhang bestimmt. Der
+Anhang ist Bestandteil des Reglements.
+2
+
+Die Behörde, bei der ein Gesuch zuerst eingereicht wird, bestimmt das
+Leitverfahren nach den Regeln der Absätze 1 und 2. Sie teilt ihren Entscheid
+den Behörden mit, die ebenfalls Verfügungen treffen müssen, damit das
+Vorhaben verwirklicht werden kann. Bei Meinungsverschiedenheiten über
+das zu wählende Leitverfahren versuchen die betroffenen Behörden, sich zu
+einigen. Gelingt das nicht, entscheidet der Regierungsrat.
+3
+
+Steht fest, welches Verfahren als Leitverfahren gilt, hat die Leitbehörde das
+dem Gesuchsteller mitzuteilen.
+4
+
 Artikel 5
 
-Koordinationsverfahren
-a) im allgemeinen
+Koordinationsverfahren: im Allgemeinen
 
-1 Sobald das Gesuch eingereicht ist und das Leitverfahren feststeht, prüft
+Sobald das Gesuch eingereicht ist und das Leitverfahren feststeht, prüft die
+Leitbehörde, welche Verfügungen erforderlich sind, damit das Vorhaben verwirklicht werden kann.
+1
 
-die Leitbehörde, welche Verfügungen erforderlich sind, damit das Vorhaben
-verwirklicht werden kann.
-2 Stellt die Leitbehörde fest, dass Rechtsvorschriften, die sie eigenständig
-anzuwenden hat, dem Vorhaben entgegenstehen, weist sie das Gesuch
-ohne weiteres ab.
-3 Trifft das nicht zu und ergibt sich, dass Verfügungen nötig sind, für die die
+Stellt die Leitbehörde fest, dass Rechtsvorschriften, die sie eigenständig
+anzuwenden hat, dem Vorhaben entgegenstehen, weist sie das Gesuch ohne weiteres ab.
+2
+
+Trifft das nicht zu und ergibt sich, dass Verfügungen nötig sind, für die die
 Leitbehörde nicht zuständig ist, leitet sie das Gesuch den zuständigen Behörden weiter.
-4 Die zuständigen Behörden treffen die notwendigen Verfügungen und schicken sie der Leitbehörde. Allenfalls können sie eine verbindliche Stellungnahme abgeben, wenn die Voraussetzungen nach Artikel 66a Absatz 3 der
-Organisationsverordnung erfüllt sind.
-5 Die Leitbehörde sichtet sämtliche Verfügungen und Stellungnahmen und
-vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit den betroffenen Behörden Verbindung auf, um die
-Widersprüche möglichst zu beseitigen. Die gesetzliche Zuständigkeitsordnung bleibt dadurch unberührt.
-6 Sind die erforderlichen Verfügungen und Stellungnahmen inhaltlich koordiniert, eröffnet die Leitbehörde diese der gesuchstellenden Person gleichzeitig und mit einer einheitlichen Rechtsmittelbelehrung.
-___________
-5
+3
 
-SR 814.011
+Die zuständigen Behörden treffen die notwendigen Verfügungen und schicken sie der Leitbehörde. Allenfalls können sie eine verbindliche Stellungnahme abgeben, wenn die Voraussetzungen nach Artikel 66a Absatz 3 der
+Organisationsverordnung erfüllt sind.
+4
 
 2
 
 2.3323
-7 Vorbehalten
 
-bleiben insbesondere Bestimmungen des Reglements über
-die Umweltverträglichkeitsprüfung 6 . 7
+Kanton Uri
+
+Die Leitbehörde sichtet sämtliche Verfügungen und Stellungnahmen und
+vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit den betroffenen Behörden Verbindung auf, um die
+Widersprüche möglichst zu beseitigen. Die gesetzliche Zuständigkeitsordnung bleibt dadurch unberührt.
+5
+
+Sind die erforderlichen Verfügungen und Stellungnahmen inhaltlich koordiniert, eröffnet die Leitbehörde diese der gesuchstellenden Person gleichzeitig und mit einer einheitlichen Rechtsmittelbelehrung.
+6
+
+Vorbehalten bleiben insbesondere Bestimmungen des Reglements über
+die Umweltverträglichkeitsprüfung (RB 40.7017). *
+7
 
 Artikel 6
 
-b) gemeindliche Leitbehörde
+Koordinationsverfahren: gemeindliche Leitbehörde
 
-1 Ist die Leitbehörde eine Behörde der Gemeinde und zeigt sich, dass zur
+Ist die Leitbehörde eine Behörde der Gemeinde und zeigt sich, dass zur
+Verwirklichung des Vorhabens kantonale oder Verfügungen des Bundes erforderlich sind, hat die Leitbehörde das Gesuch der Koordinationsstelle des
+Kantons (Art. 107 Abs. 2 des Planungs- und Baugesetzes) weiterzuleiten. *
+1
 
-Verwirklichung des Vorhabens kantonale oder Verfügungen des Bundes
-erforderlich sind, hat die Leitbehörde das Gesuch der Koordinationsstelle
-des Kantons (Art. 107 Abs. 2 des Planungs- und Baugesetzes) weiterzuleiten. 8
-2 Die Koordinationsstelle übernimmt das Koordinationsverfahren für die Verfügungen und Stellungnahmen des Kantons und des Bundes. Ist dieses
-Verfahren abgeschlossen, schickt sie diese Verfügungen und Stellungnahmen der Leitbehörde.
-3 Die Leitbehörde sichtet diese Verfügungen und Stellungnahmen und vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit der Koordinationsstelle des Kantons Verbindung auf,
-um die Widersprüche zu beseitigen.
-4 Im übrigen gilt Artikel 5.
+Die Koordinationsstelle übernimmt das Koordinationsverfahren für die Verfügungen und Stellungnahmen des Kantons und des Bundes. Ist dieses Verfahren abgeschlossen, schickt sie diese Verfügungen und Stellungnahmen
+der Leitbehörde.
+2
+
+Die Leitbehörde sichtet diese Verfügungen und Stellungnahmen und vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit der Koordinationsstelle des Kantons Verbindung auf, um
+die Widersprüche zu beseitigen.
+3
+
+4
+
+Im Übrigen gilt Artikel 5.
+
 Artikel 7
 
 Erledigungsfristen
 
-1 Kantonale Amtsstellen haben die Geschäfte, welche die Leitbehörde oder
-
+Kantonale Amtsstellen haben die Geschäfte, welche die Leitbehörde oder
 die Koordinationsstelle des Kantons ihnen unterbreiten, innert zweier Monate zu erledigen.
-2 Können sie diese Fristen nicht einhalten, haben sie das vor dem Ablauf
-der Frist schriftlich zu begründen und eine neue Erledigungsfrist anzugeben.
-3 Die Leitbehörde oder die Koordinationsstelle des Kantons sorgt dafür,
-dass der Gesuchsteller über die verlängerte Erledigungsfrist orientiert wird.
-4 Verfügungen über die Erledigungsfristen sind nicht anfechtbar.
-Artikel 8
+1
 
-Inkrafttreten
+Können sie diese Fristen nicht einhalten, haben sie das vor dem Ablauf der
+Frist schriftlich zu begründen und eine neue Erledigungsfrist anzugeben.
+2
 
-Dieses Reglement tritt am 1. März 1994 in Kraft.
+Die Leitbehörde oder die Koordinationsstelle des Kantons sorgt dafür, dass
+der Gesuchsteller über die verlängerte Erledigungsfrist orientiert wird.
+3
 
-___________
-6
+4
 
-RB 40.7017
-Eingefügt durch RRB vom 10. Juli 2007, in Kraft gesetzt auf den 1. August 2007
-(AB vom 20. Juli 2007).
-8
-Fassung gemäss RRB vom 3. September 2013, in Kraft gesetzt auf den 1. Oktober 2013
-(AB vom 20 September 2013).
-7
+Verfügungen über die Erledigungsfristen sind nicht anfechtbar.
 
 3
 
 2.3323
-Im Namen des Regierungsrates
-Der Landammann: Dr. Hansruedi Stadler
-Der Kanzleidirektor: Dr. Peter Huber
+Artikel 8
+1
 
-Anhang nach Artikel 4
+Kanton Uri
+Inkrafttreten
 
-4
+Dieses Reglement tritt am 1. März 1994 in Kraft.
 
-2.3323
-Anhang 9
-nach Artikel 4 Absatz 2
-Art der Baute oder Anlage 10
-1. Strassen
-1.1 Strassen Kantonsstrassen, Gemeindestrassen, Korporationsstrassen
+A1 Anhang 1: Leitverfahren gemäss Artikel 4 Absatz 2: *
+Artikel A1-1 *
+Leitverfahren (nicht aufgenommen sind jene Bauten und Anlagen, die gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung
+(SR 814.011) der Umweltverträglichkeitsprüfung unterliegen):
+1
 
-2.
+Nr.
 
-3.
-
-4.
-
-5.
+Art der Baute oder
+Anlage
 
 Leitverfahren
 
-Genehmigungsverfahren nach
-Artikel 30 des Strassenbaugesetzes (RB 50.1111) in Verbindung mit Artikel 20 des
-Enteignungsgesetzes
-(RB 3.3211)
-1.2 übrige Strassen und Baubewilligungsverfahren
+1.1
+
+Kantonsstrassen,
+Gemeindestrassen,
+Korporationsstrassen
+
+Genehmigungsverfah- Regierungsrat
+ren nach Artikel 30 des
+Strassengesetzes
+(RB 50.1111) in Verbindung mit Artikel 20
+des Enteignungsgesetzes (RB 3.3211)
+
+1.2
+
+übrige Strassen und
 Wege
-nach Artikel 102 ff. des
-Planungs- und Baugesetzes
-(RB 40.1111)
-Bauten und Anlagen im Wasser
-2.1 WasserbaumassGenehmigungsverfahren nach
-nahmen an öffentliArtikel 12 des Wasserbaugechen Gewässern
-setzes (RB 40.1211)
-2.2 WasserbaumassBewilligungsverfahren nach
-nahmen an privaten Artikel 19 des WasserbauGewässern
-gesetzes (RB 40.1211)
+
+Baubewilligungsverfahren nach Artikel 102 ff. des Planungs- und Baugesetzes (RB 40.1111)
+
+2.1
+
+Wasserbaumassnahmen an öffentlichen
+Gewässern
+
+Genehmigungsverfah- Regierungsrat
+ren nach Artikel 12 des
+Wasserbaugesetzes
+(RB 40.1211))
+
+2.2
+
+Wasserbaumassnahmen an privaten
+Gewässern
+
+Bewilligungsverfahren
+nach Artikel 19 des
+Wasserbaugesetzes
+(RB 40.1211)
+
+3.
+
 Gewässernutzung
-Konzessions- bzw. Bewilligungsverfahren nach
-Gewässernutzungsgesetz
+
+Konzessions- bzw. Be- Regierungsrat
+willigungsverfahren
+nach Gewässernutzungsgesetz
 (RB 40.4101)
-Deponien
-Nutzungsplanverfahren nach
-Artikel 42 des Planungs- und
-Baugesetzes (RB 40.1111)
-oder, falls ein geeigneter Nutzungsplan bereits besteht, das
-Bewilligungsverfahren nach
-Artikel 30 des Bundesgesetzes
-über den Umweltschutz
-(SR 814.01)
-GewässerschutzBaubewilligungsverfahren
-anlagen
-nach Artikel 102 ff. des Planungs- und Baugesetzes
-(RB 40.1111)
+
+4
 
 Leitbehörde
-Regierungsrat
-Regierungsrat
 
-zuständige
-Gemeindebehörde
-
-Regierungsrat
+zuständige Gemeindebehörde
 
 Baudirektion
 
-Regierungsrat
-
-zuständige
-Gemeindebehörde
-Amt für
-Umweltschutz
-
-zuständige
-Gemeindebehörde
-
-___________
-9
-
-Fassung gemäss RRB vom 10. September 2013, in Kraft gesetzt auf den 1. Oktober
-2013 (AB vom 20. September 2013).
-10
-Nicht aufgenommen sind jene Bauten und Anlagen, die gemäss Anhang zur Verordnung
-über die Umweltverträglichkeitsprüfung (SR 814.011) der Umweltverträglichkeitsprüfung
-unterliegen.
-
-5
-
 2.3323
+
+Kanton Uri
+Nr.
+
+Art der Baute oder
+Anlage
+
+Leitverfahren
+
+Leitbehörde
+
+4.
+
+Deponien
+
+Nutzungsplanverfahzuständige Gemeinderen nach Artikel 42 des behörde oder Amt für
+Planungs- und Bauge- Umweltschutz
+setzes (RB 40.1111)
+oder falls ein geeigneter Nutzungsplan bereits besteht, das Bewilligungsverfahren
+nach Artikel 30 des
+Bundesgesetzes über
+den Umweltschutz
+(SR 814.01)
+
+5.
+
+Gewässerschutzanlagen
+
+Baubewilligungsverzuständige Gemeindefahren nach Artibehörde oder Regiekel 102 ff. des Plarungsrat
+nungs- und Baugesetzes (RB 40.1111)
+oder, falls das Enteignungsverfahren durchgeführt wird, das Genehmigungsverfahren
+nach Artikel 20 des
+Enteignungsgesetzes
+(RB 3.3211)
 
 6.
 
 Meliorationswerke
 
+Baubewilligungsverzuständige Gemeindefahren nach Artibehörde oder Regiekel 102 ff. des Plarungsrat
+nungs- und Baugesetzes (RB 40.1111)
+oder, falls Enteignungsverfahren durchgeführt wird, das Genehmigungsverfahren
+nach Artikel 20 des
+Enteignungsgesetzes
+(RB 3.3211)
+
 7.
 
-Trinkwasserversorgungsanlagen
-(ohne Grundwassernutzung)
+Trinkwasserversorgungsanlagen (ohne
+Grundwassernutzung)
+
+Baubewilligungsverzuständige Gemeindefahren nach Artibehörde oder Regiekel 102 ff. des Plarungsrat
+nungs- und Baugesetzes (RB 40.1111)
+oder, falls das Enteignungsverfahren durchgeführt wird, das Genehmigungsverfahren
+nach Artikel 20 des
+Enteignungsgesetzes
+(RB 3.3211)
+
+5
+
+2.3323
+
+Kanton Uri
+
+Nr.
+
+Art der Baute oder
+Anlage
+
+Leitverfahren
 
 8.
 
 Seilbahnen ohne Bundeskonzession
 
+Betriebsbewilligungs- Regierungsrat
+verfahren nach Artikel 1 ff. des Seilbahngesetzes (RB 50.3215)
+
 9.
 
 Skilifte
+
+Betriebsbewilligungs- Regierungsrat
+verfahren nach Artikel 1 des Seilbahnreglements (RB 50.3215)
 
 10.
 
 Schulhausbauten
 
+Baubewilligungsverfahren nach Artikel 102 ff. des Planungs- und Baugesetzes (RB 40.1111)
+
 11.
 
 Terrainveränderungen
+
+Baubewilligungsverzuständige Gemeindefahren nach Artikel 102 behörde
+des Planungs- und
+Baugesetzes
+(RB 40.1111)
 
 12.
 
 Schlachtlokale
 
+Baubewilligungsverzuständige Gemeindefahren nach Artikel 102 behörde
+des Planungs- und
+Baugesetzes
+(RB 40.1111)
+
 13.
 
-Alters-, Pflege- und
-Invalidenheime
-
-6
-
-oder, falls das Enteignungsverfahren durchgeführt wird, das
-Genehmigungsverfahren nach
-Artikel 20 des Enteignungsgesetzes (RB 3.3211)
-Baubewilligungsverfahren
-nach Artikel 102 ff. des
-Planungs- und Baugesetzes
-(RB 40.1111)
-oder, falls Enteignungsverfahren durchgeführt wird, das
-Genehmigungsverfahren nach
-Artikel 20 des Enteignungsgesetzes (RB 3.3211)
-Baubewilligungsverfahren
-nach Artikel 102 ff. des
-Planungs- und Baugesetzes
-(RB 40.1111)
-oder, falls das Enteignungsverfahren durchgeführt wird,
-das Genehmigungsverfahren
-nach Artikel 20 des Enteignungsgesetzes (RB 3.3211)
-Betriebsbewilligungsverfahren
-nach Artikel 1 ff. des Seilbahngesetzes (RB 50.3215)
-Betriebsbewilligungsverfahren
-nach Artikel 1 des Seilbahnreglements (RB 50.3215)
-Baubewilligungsverfahren
-nach Artikel 102 ff. des Planungs- und Baugesetzes
-(RB 40.1111)
-Baubewilligungsverfahren
-nach Artikel 102 des
-Planungs- und Baugesetzes
-(RB 40.1111)
-Baubewilligungsverfahren
-nach Artikel 102 des
-Planungs- und Baugesetzes
-(RB 40.1111)
-Baubewilligungsverfahren
-nach Artikel 102 des
-Planungs- und Baugesetzes
+Alters-, Pflege- und In- Baubewilligungsverzuständige Gemeindevalidenheime
+fahren nach Artikel 102 behörde
+des Planungs- und
+Baugesetzes
 (RB 40.1111)
 
-Regierungsrat
-
-zuständige
-Gemeindebehörde
-Regierungsrat
-
-zuständige
-Gemeindebehörde
-Regierungsrat
-
-Regierungsrat
-
-Regierungsrat
-
-zuständige
-Gemeindebehörde
-zuständige
-Gemeindebehörde
-zuständige
-Gemeindebehörde
-zuständige
-Gemeindebehörde
-
-2.3323
 14.
 
 Industrielle Betriebe
+
+Plangenehmigungsver- Volkswirtschaftsdirektifahren nach Artikel 7
+on
+des Arbeitsgesetzes
+(SR 822.11))
 
 15.
 
 Reklamen
 
+Bewilligungsverfahren zuständige Gemeindenach Artikel 2 der Ver- behörde
+ordnung über das Reklamewesen
+(RB 70.1411)
+
+6
+
+Leitbehörde
+
+zuständige Gemeindebehörde
+
+2.3323
+
+Kanton Uri
+Nr.
+
+Art der Baute oder
+Anlage
+
+Leitverfahren
+
+Leitbehörde
+
 16.
 
 Feuerungsanlagen
+
+Baubewilligungsverzuständige Gemeindefahren nach Artibehörde oder Volkskel 102 ff. des Plawirtschaftsdirektion
+nungs- und Baugeset- oder zuständige
+zes (RB 40.1111)
+Gemeindebehörde
+oder, falls es sich um
+eine Anlage im Sinne
+des Arbeitsgesetzes
+(SR 822.11) handelt,
+das Genehmigungsverfahren nach Artikel 3 der kantonalen
+Vollziehungsverordnung (RB 20.1111)
+oder, falls keines dieser Bewilligungsverfahren durchzuführen
+ist, das Verfahren nach
+Artikel 10 des Gesetzes über Feuerschutz
+(RB 30.3111)
 
 17.
 
 Lawinenverbauungen
 
+Projektgenehmigung
+Regierungsrat oder zuund Zusicherung von
+ständige GemeindebeKantonsbeiträgen
+hörde
+durch den Regierungsrat nach Artikel 24 der
+Kantonalen Waldverordnung (RB 40.2111)
+oder, falls keine
+Projektgenehmigung
+des Regierungsrats
+gemäss der Kantonalen Waldverordnung
+(RB 40.2111) erfolgen
+muss, das Baubewilligungsverfahren nach
+Artikel 102 ff. des Planungs- und Baugesetzes (RB 40.1111)
+
 18.
 
 Waldbauprojekte
 
-19.
-
-Rodungen soweit nicht
-der Bund zuständig
-
-Plangenehmigungsverfahren
-nach Artikel 7 des Arbeitsgesetzes (SR 822.11)
-Bewilligungsverfahren nach
-Artikel 2 der Verordnung über
-das Reklamewesen
-(RB 70.1411)
-Baubewilligungsverfahren
-nach Artikel 102 ff. des Planungs- und Baugesetzes
-(RB 40.1111)
-oder, falls es sich um eine
-Anlage im Sinne des Arbeitsgesetzes 11 handelt, das Genehmigungsverfahren nach
-Artikel 3 der kantonalen Vollziehungsverordnung
-(RB 20.1111)
-oder, falls keines dieser Bewilligungsverfahren durchzuführen ist, das Verfahren nach
-Artikel 10 des Gesetzes über
-Feuerschutz (RB 30.3111)
-Projektgenehmigung und Zusicherung von Kantonsbeiträgen
-durch den Regierungsrat nach
-Artikel 24 der Kantonalen
-Waldverordnung (RB 40.2111)
-oder, falls keine Projektgenehmigung des Regierungsrats
-gemäss der Kantonalen Waldverordnung (RB 40.2111) erfolgen muss, das Baubewilligungsverfahren nach Artikel
-102 ff. des Planungs- und
-Baugesetzes (RB 40.1111)
-Verfahren zur Projektgenehmigung nach Artikel 24 der
-kantonalen Waldverordnung
+Verfahren zur Projekt- Regierungsrat
+genehmigung nach Artikel 24 der kantonalen
+Waldverordnung
 (RB 40.2111)
-Rodungsbewilligung nach
-Artikel 5 der Kantonalen Waldverordnung (RB 40.2111)
-
-Volkswirtschaftsdirektion
-zuständige
-Gemeindebehörde
-zuständige
-Gemeindebehörde
-Volkswirtschaftsdirektion
-
-zuständige
-Gemeindebehörde
-
-Regierungsrat
-
-zuständige
-Gemeindebehörde
-
-Regierungsrat
-
-Regierungsrat
-
-___________
-11
-
-SR 822.11
 
 7
 
 2.3323
 
-20.
+Kanton Uri
 
-8
+Nr.
+
+Art der Baute oder
+Anlage
+
+19.
+
+Rodungen soweit nicht Rodungsbewilligung
+Regierungsrat
+der Bund zuständig
+nach Artikel 5 der
+Kantonalen Waldverordnung (RB 40.2111)
+oder, falls die Rodung
+für die Verwirklichung
+einer Baute oder Anlage nötig ist, das für
+dieses Vorhaben geltende Leitverfahren
+
+20.
 
 andere, nicht speziell
 erwähnte Bauten und
 Anlagen
 
-oder, falls die Rodung für die
-Verwirklichung einer Baute
-oder Anlage nötig ist, das für
-dieses Vorhaben geltende
+8
+
 Leitverfahren
-Baubewilligungsverfahren
-nach Artikel 102 ff. des
-Planungs- und Baugesetzes
-(RB 40.1111)
-oder, falls kein Baubewilligungsverfahren durchzuführen
-ist, das für dieses Vorhaben
+
+Leitbehörde
+
+Baubewilligungsverzuständige Gemeindefahren nach Artibehörde
+kel 102 ff. des Planungs- und Baugesetzes (RB 40.1111))
+oder, falls kein Baubewilligungsverfahren
+durchzuführen ist, das
+für dieses Vorhaben
 geltende Leitverfahren
 
-zuständige
-Gemeindebehörde
+2.3323
+
+Kanton Uri
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+CRS Fundstelle
+
+07.03.1994
+
+01.03.1994
+
+Erlass
+
+Erstfassung
+
+AB 18.03.1994
+
+10.07.2007
+
+01.08.2007
+
+Artikel 5 Abs. 7
+
+eingefügt
+
+AB 20.07.2007
+
+03.09.2013
+
+01.10.2013
+
+Artikel 6 Abs. 1
+
+geändert
+
+AB 20.09.2013
+
+10.09.2013
+
+01.01.2014
+
+Titel A1
+
+geändert
+
+AB 20.09.2013
+
+10.09.2013
+
+01.01.2014
+
+Artikel A1-1
+
+totalrevidiert
+
+AB 20.09.2013
+
+9
+
+2.3323
+
+Kanton Uri
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Erlass
+
+07.03.1994
+
+01.03.1994
+
+Erstfassung
+
+AB 18.03.1994
+
+Artikel 5 Abs. 7
+
+10.07.2007
+
+01.08.2007
+
+eingefügt
+
+AB 20.07.2007
+
+Artikel 6 Abs. 1
+
+03.09.2013
+
+01.10.2013
+
+geändert
+
+AB 20.09.2013
+
+Titel A1
+
+10.09.2013
+
+01.01.2014
+
+geändert
+
+AB 20.09.2013
+
+Artikel A1-1
+
+10.09.2013
+
+01.01.2014
+
+totalrevidiert
+
+AB 20.09.2013
+
+10
