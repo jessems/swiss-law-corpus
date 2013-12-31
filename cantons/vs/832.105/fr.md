@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94029/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -110,23 +110,25 @@ dans des cas particulièrement pénibles et dignes d'intérêt.
 Art. 5
 Primes de référence pour les réductions de primes cantonales
 1
-Les primes de référence sont celles qui sont déterminées chaque année par la
-Confédération.
+Les primes de référence utilisées pour les adultes, les jeunes entre 19 et 25
+ans et les enfants sont celles qui sont déterminées chaque année par la
+Confédération.1
 2
-Pour la réduction individuelle des primes des jeunes entre 19 et 25 ans, la
-prime de référence des adultes est appliquée.
+Abrogé1
 Art. 6
 Calcul
 1
-La réduction individuelle des primes s'élève au minimum au 20 pour cent et
-au maximum au 100 pour cent des primes de référence, selon une échelle
+Les taux de réduction individuelle des primes sont calculés sur les primes de
+référence, selon une échelle dégressive établie par le Conseil d'Etat en
 
 832.105
--3dégressive établie par le Conseil d’Etat en fonction des revenus.
+-32
+
+fonction des revenus.
 2
-Pour les familles au bénéfice d’une réduction des primes entre 20 et 100 pour
-cent, le subside attribué aux enfants et aux jeunes adultes jusqu’à 20 ans ne
-peut pas être inférieur à 50 pour cent de la prime moyenne de référence.
+Pour les familles au bénéfice d'une réduction des primes, le subside attribué
+aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 50
+pour cent de la prime moyenne de référence.2
 3
 Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice
 d’une réduction des primes inférieure à 50 pour cent, peuvent demander un
@@ -138,8 +140,12 @@ Les primes moyennes sont également prises en considération pour les assurés
 ayant conclu une assurance avec franchise.
 5
 Les bénéficiaires des prestations complémentaires à l'AVS/AI et les
-bénéficiaires de l’aide sociale obtiennent une réduction correspondant au 100
-pour cent de la prime de référence.
+bénéficiaires de l'aide sociale obtiennent une réduction correspondant aux 100
+pour cent de la prime de référence. Le droit à la réduction de prime débute le
+1er du mois lors duquel la reconnaissance du droit à la prestation
+complémentaire ou à l'aide sociale a été reconnue. Lorsque la fin du droit à la
+prestation complémentaire ou à l'aide sociale est communiquée, le droit à la
+réduction de prime est valable jusqu'à la fin de l'année en cours.1
 6
 La réduction individuelle de primes ne peut excéder le montant de la prime
 effective de l'assurance-maladie obligatoire des soins.
@@ -155,37 +161,40 @@ c) la situation familiale des personnes concernées.
 Art. 8
 Revenu déterminant
 1
-Le revenu déterminant le droit au subside est le revenu net avant les
-déductions personnelles (chiffre 24) tel qu’il ressort du bordereau d'impôt de
-la période fiscale qui précède de deux ans l’année pour laquelle une réduction
-individuelle de primes est envisagée (année x – 2 ans), auquel s'ajoutent le
-cinq pour cent de la fortune revalorisée nette et les prestations en capital.
-Demeure réservée la période fiscale retenue en cas de demande spéciale au
-sens de l’article 12 de la présente ordonnance ou pour les personnes entamant
-une activité lucrative à l’issue d’une formation au sens de l’article 10 alinéa 4
-de la présente ordonnance.
+Le revenu déterminant le droit au subside est basé sur le revenu net avant les
+déductions personnelles (chiffre 2400) tel qu'il ressort du bordereau d'impôt
+de la période fiscale qui précède de deux ans l'année pour laquelle une
+réduction individuelle de primes est envisagée (année x - 2 ans), auquel:1
+a) s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisations à
+des formes reconnues de prévoyance individuelle liée (pilier 3a) jusqu'à
+concurrence du montant maximal admis pour les salariés, les éléments de
+revenus et de fortune acquis à l'étranger ainsi que les revenus de la fortune
+immobilière négatifs;1
+b) se déduisent les pensions alimentaires versées en vertu du droit de la
+famille ou d'une convention ainsi que les prestations en capital reçues.1
 2
-Les éléments de revenus et de fortune acquis à l'étranger sont pris en compte
-dans le calcul du revenu déterminant.
-3
 La fortune revalorisée nette correspond à la fortune fiscale revalorisée brute
 diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments est
-réévaluée sur la base d'un coefficient fixé par le Conseil d'Etat.
-4
+réévaluée sur la base d'un coefficient fixé par le Conseil d'Etat.1
+3
 Les assurés ou familles dont la fortune revalorisée brute excède un montant
-fixé par le Conseil d'Etat n'ont pas droit au subside.
-5
-Sont déduites du revenu déterminant les pensions alimentaires versées en
-vertu du droit de la famille ou d'une convention.
-6
-Les revenus de la fortune immobilière négatifs ne sont pas retenus pour la
-réduction de primes.
+fixé par le Conseil d'Etat n'ont pas droit au subside.1
 
 832.105
--4Pour les personnes imposées à la source, le revenu correspond au 80 pour
-cent du revenu brut soumis à l'impôt l'année précédente ou l'année en cours
-auquel s'ajoutent les éléments de fortune.
+-4Le revenu déterminant basé sur une taxation d'office ne donne pas lieu à une
+réduction de primes.1
+5
+Pour les personnes imposées à la source, le revenu déterminant correspond
+aux 80 pour cent du revenu brut soumis à l'impôt l'année précédente ou
+l'année en cours auquel s'ajoutent les éléments de fortune.1
+6
+Demeure réservée la période fiscale retenue en cas de demande spéciale au
+sens de l'article 12 de la présente ordonnance ou pour les personnes entamant
+une activité lucrative à l'issue d'une formation au sens de l'article 10 alinéa 4
+de la présente ordonnance.1
 7
+Abrogé1
+4
 
 Art. 9
 Personnes prises en compte
@@ -223,32 +232,32 @@ Les changements dans la situation familiale ou personnelle intervenant en
 cours d'année sont pris en compte l'année suivante.
 4
 Si, lors de la notification du droit à une réduction individuelle des primes, le
-revenu pris en compte s'est modifié de façon essentielle et durable l’année
+revenu pris en compte a augmenté de façon essentielle et durable l'année
 précédente, par exemple pour les personnes entamant une activité lucrative à
-l’issue d’une formation, le droit à la réduction de primes est examiné d’après la
-période fiscale qui précède l’année du subside (année x – 1 an).
+l'issue d'une formation, le droit à la réduction de primes est examiné d'après la
+période fiscale qui précède l'année du subside (année x - 1 an).1
 5
-Lorsque la situation financière de l’année précédant le subside s'écarte de 30
-pour cent ou plus du revenu déterminant au sens de l'article 8, il est possible,
-pour des motifs d'équité, sur demande motivée, de se fonder sur cette situation
-en calculant le revenu déterminant sur la base de la déclaration fiscale établie
-par le requérant l’année précédant l’année pour laquelle une réduction
-individuelle des primes est envisagée.
-6
-Lorsque la situation financière s’est fortement dégradée durant l’année du
+Lorsque la situation financière de l'année précédant le subside a diminué de
+façon essentielle et durable de 30 pour cent ou plus du revenu déterminant au
+sens de l'article 8, il est possible, pour des motifs d'équité, sur demande
+motivée, de se fonder sur cette situation en calculant le revenu déterminant sur
+la base de la déclaration fiscale établie par le requérant l'année précédant
+l'année pour laquelle une réduction individuelle des primes est envisagée.1
+
+832.105
+-5Lorsque la situation financière s’est fortement dégradée durant l’année du
 subside, l’autorité communale statue sur le droit à l’aide sociale. Pour ces
 personnes, le subside est octroyé sur la base de cette décision.
 7
 Dans le cas où le revenu déterminant a augmenté de façon essentielle et
 durable au cours de l'année pour laquelle une réduction individuelle des
 primes est octroyée, la réduction accordée reste acquise.
-
-832.105
--5Lorsqu'un assuré transfère son domicile dans un autre canton, le droit à la
+8
+Lorsqu'un assuré transfère son domicile dans un autre canton, le droit à la
 réduction des primes existe pour toute la durée de l'année civile considérée,
 excepté pour les bénéficiaires de la prestation complémentaire AVS/AI et les
 bénéficiaires de l’aide sociale.
-8
+6
 
 Art. 11
 Notification du droit à la réduction individuelle des primes
@@ -288,6 +297,9 @@ Le bénéficiaire d’une réduction individuelle des primes doit communiquer
 sans retard à la Caisse de compensation tout changement durable dans sa
 situation personnelle ou matérielle.
 
+832.105
+-6-
+
 Section 3:
 
 Organisation
@@ -302,9 +314,8 @@ dispositions prévues dans l’Ordonnance fédérale sur l’assurance-maladie
 Lorsque l'employeur participe au paiement de la prime de l'assurance
 obligatoire des soins, l’assureur doit communiquer la prime effectivement à la
 charge de l'assuré.
-
-832.105
--6Les subsides accordés aux assurés sont portés en déduction des primes dues.
+3
+Les subsides accordés aux assurés sont portés en déduction des primes dues.
 4
 Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au
 sens de la présente ordonnance, à savoir:
@@ -314,11 +325,10 @@ décompte;
 b) ils remboursent les subsides qui ne peuvent pas être portés en déduction
 des primes de l'année en cours, notamment en raison d’un décès, d’un
 départ à l'étranger ou d’un service militaire de plus de 60 jours;
-c) ils transmettent, sur demande, les informations nécessaires pour le
-traitement de la réduction des primes au canton, notamment la liste
-nominative de l’ensemble de leurs assurés valaisans.
-3
-
+c) ils transmettent, sur demande, les données personnelles au sens de l'article
+105g de l'ordonnance fédérale sur l'assurance-maladie du 27 juin 1995
+(OAMal) et celles relatives à la couverture d'assurance LAMal de
+l'ensemble de leurs assurés valaisans.1
 Art. 15
 Tâches incombant à la Caisse de compensation
 1
@@ -348,7 +358,9 @@ particulier il:
 a) informe les assurés conformément à l'article 23 ci-après;
 b) propose au Conseil d'Etat les limites de revenus et l'échelle de
 subventionnement à retenir;
-c) paie les subsides sur la base des bordereaux établis par la Caisse de
+
+832.105
+-7c) paie les subsides sur la base des bordereaux établis par la Caisse de
 compensation;
 d) encaisse les subsides versés indûment;
 e) effectue les avances des frais administratifs à la Caisse de compensation;
@@ -359,13 +371,10 @@ Frais administratifs
 1
 Les frais administratifs de la Caisse de compensation sont inclus dans les
 frais de fonctionnement du Service de la santé.
-
-832.105
--7L'Etat fait à la Caisse de compensation des avances trimestrielles
+2
+L'Etat fait à la Caisse de compensation des avances trimestrielles
 correspondant aux dépenses prévisibles. Le règlement final intervient en fin
 d'exercice, sur la base de la facture établie par la Caisse de compensation.
-2
-
 Art. 18
 Modalités de versement des subsides
 1
@@ -388,8 +397,11 @@ le bénéficiaire ou ses héritiers.
 La restitution ne sera toutefois pas exigée lorsque la personne concernée était
 de bonne foi et qu’il en résulterait une charge trop lourde pour elle.
 3
-La Caisse de compensation est chargée de gérer les demandes de restitution,
-en collaboration avec le Service de la santé.
+Sur information de la Caisse de compensation, les assureurs-maladie sont
+chargés de gérer les demandes de restitution de l'année en cours.1
+4
+La Caisse de compensation est chargée de gérer les demandes de restitution
+rétroactives, en collaboration avec le Service de la santé publique.1
 
 Section 4:
 
@@ -407,8 +419,9 @@ contentieux s’appliquent à tous les assurés domiciliés dans le canton du Va
 au moment de la délivrance de l’acte de défaut de biens, et ayant une
 couverture d’assurance obligatoire des soins auprès d’un assureur suisse
 reconnu.
-2
-Le département précise, par voie de directives, les principes et la procédure
+
+832.105
+-8Le département précise, par voie de directives, les principes et la procédure
 en matière de prise en charge des arriérés de primes, de participations aux
 coûts, d’intérêts moratoires et de frais de l’office des poursuites. Les directives
 définissent notamment:
@@ -420,9 +433,9 @@ e) l’attribution rétroactive d’un subside;
 f) les modalités de paiement entre les assureurs et le canton;
 g) le contenu du décompte et du rapport de l’organe de révision externe de
 l’assureur relatifs au contentieux.
+2
 
-832.105
--8Art. 22
+Art. 22
 Financement
 1
 Une fois les procédures de recouvrement menées à terme par les assureurs, le
@@ -468,7 +481,9 @@ Les décisions prises sur réclamation peuvent faire l'objet d'un recours auprè
 du Conseil d'Etat dans les 30 jours à compter de leur notification, dans les
 formes prévues par la législation cantonale sur la procédure et la juridiction
 administrative.
-Art. 25
+
+832.105
+-9Art. 25
 Dispositions transitoires et finales
 1
 L’ordonnance concernant l’assurance-maladie obligatoire et les subventions
@@ -484,10 +499,30 @@ Le département est chargé de l’application de la présente ordonnance.
 4
 La présente ordonnance est publiée au Bulletin officiel et entre en vigueur le
 1er janvier 2012.
-
-832.105
--9Ainsi adopté en Conseil d’Etat, à Sion, le 16 novembre 2011.
+Ainsi adopté en Conseil d’Etat, à Sion, le 16 novembre 2011.
 Le président du Conseil d’Etat: Jacques Melly
 Le chancelier d’Etat: Philipp Spörri
+Intitulé et modifications
+Ordonnance concernant
+l'assurance-maladie obligatoire et les
+réductions individuelles des primes du 16
+novembre 2011
+1
+Modification du 18.09.2013
+2
+Modification du 19 février 2014
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+BO No 48/2011
+
+Entrée en
+vigueur
+01.01.2012
+
+BO No 39/2013
+BO No 9/2014
+
+01.01.2014
+01.01.14
