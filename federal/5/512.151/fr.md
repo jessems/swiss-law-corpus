@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordonnance du DDPS du 28 novembre 2003 concernant l'instruction prémilitaire (OInstr prém DDPS)"
 short: "OInstr prém DDPS"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ concernant l’instruction prémilitaire
 512.151
 
 (OInstr prém DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2008)
+du 28 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Département fédéral de la défense, de la protection de la population et
-des sports,
+des sports (DDPS),
 vu les art. 2 et 7 de l’ordonnance du 26 novembre 2003 concernant l’instruction
 prémilitaire1,
 arrête:
@@ -68,13 +68,17 @@ les cours du train et les cours vétérinaires;
 
 f.
 
-les cours pour maréchaux-ferrants.
+les cours pour maréchaux-ferrants;
 
+g.2 les cours sanitaires.
 2 Elle relève des Forces terrestres.
 
 RO 2003 4603
 1
 RS 512.15
+2
+Introduite par le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3807).
 
 1
 
@@ -129,13 +133,18 @@ Cours pour maréchaux-ferrants
 Centre de compétence animalier et
 vétérinaire de l’armée
 
+g.3 Cours sanitaires
+
+Formation d’application de
+la logistique/Affaires sanitaires
+de la Base logistique de l’armée
+
 2 En accord avec le commandant des Forces terrestres, les unités structurelles diri-
 
 geantes peuvent confier à des sociétés militaires ou à des associations faîtières militaires l’organisation des cours d’instruction.
-3 Après entente avec le commandant des Forces terrestres, l’organisation des cours
+3 En accord avec le commandant des Forces terrestres, l’organisation des cours pour
 
-pour explorateurs radio, des cours de musique militaire et des cours pour maréchaux-ferrants peut être confiée par les unités structurelles dirigeantes à des tiers sur
-des bases contractuelles.
+explorateurs radio, des cours de musique militaire, des cours pour maréchauxferrants et des cours sanitaires peut être confiée par les unités structurelles dirigeantes à des tiers sur des bases contractuelles.4
 Art. 4
 
 Participation
@@ -149,6 +158,18 @@ Livret de performances militaire
 L’accomplissement des cours d’instruction prémilitaire et des cours de formation de
 moniteurs est inscrit dans le livret de performances militaire.
 
+3
+4
+
+2
+
+Introduite par le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3807).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 1er nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3807).
+
+Instruction prémilitaire. O du DDPS
+
 Section 2
 
 Prestations de la Confédération
@@ -157,18 +178,13 @@ Art. 6
 
 Indemnités
 
+512.151
+
 1 Les indemnités sont fixées en annexe.
 2 L’organisation d’un camp n’est indemnisée qu’une fois par année et par domaine
 
 spécifique.
-
-2
-
-Instruction prémilitaire - O du DDPS
-
 Art. 7
-
-512.151
 
 Expédition et frais de port
 
@@ -226,7 +242,7 @@ Instruction
 
 Dispositions finales
 
-Art. 122
+Art. 125
 Art. 13
 
 Directives techniques
@@ -247,7 +263,7 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 décembre 1975 concernant les cours techniques prémilitaires3
+L’ordonnance du 18 décembre 1975 concernant les cours techniques prémilitaires6
 est abrogée.
 Art. 16
 
@@ -255,18 +271,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-2
-3
+5
+6
 
 4
 
 Abrogé par le ch. V 4 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Non publiée dans le RO.
+Non publiée au RO.
 
 512.151
 
-Instruction prémilitaire - O du DDPS
+Instruction prémilitaire. O du DDPS
 
 Annexe
 (art. 6, al. 1)
@@ -329,7 +345,7 @@ aux participants à des cours de formation des moniteurs
 
 40 francs
 
-2 Les temps consacré à l’activité est calculé depuis le départ du lieu de travail ou de
+2 Le temps consacré à l’activité est calculé depuis le départ du lieu de travail ou de
 
 domicile jusqu’au retour. Lorsque l’activité dure moins de quatre heures, le droit à
 l’indemnité journalière est réduit de moitié.

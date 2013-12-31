@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordinanza del DDPS del 28 novembre 2003 concernente l'istruzione premilitare (OISP-DDPS)"
 short: "OISP-DDPS"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’istruzione premilitare
 512.151
 
 (OISP-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2008)
+del 28 novembre 2003 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -66,13 +66,17 @@ corsi veterinari e del treno;
 
 f.
 
-corsi per maniscalchi.
+corsi per maniscalchi;
 
+g.2 corsi sanitari.
 2 Essa è subordinata alle Forze terrestri.
 
 RU 2003 4603
 1
 RS 512.15
+2
+Introdotta dal n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3807).
 
 1
 
@@ -129,13 +133,19 @@ corsi per maniscalchi
 Centro di competenza per gli animali
 dell’esercito
 
+g.3 corsi sanitari
+
+Formazione d’addestramento della
+logistica / Sanità militare della Base
+logistica dell’esercito
+
 2 Le unità organizzative dirigenti possono, d’intesa con il comandante delle Forze
 
 terrestri, affidare a società militari e ad associazioni militari mantello l’organizzazione di corsi d’istruzione premilitare.
 3 Le unità organizzative dirigenti possono, d’intesa con il comandante delle Forze
 
 terrestri, affidare a terzi per contratto l’organizzazione di corsi per esploratori radio,
-di corsi della musica militare e di corsi per maniscalchi.
+corsi della musica militare, corsi per maniscalchi e corsi sanitari.4
 Art. 4
 
 Partecipazione
@@ -148,6 +158,20 @@ Libretto delle prestazioni militari
 
 L’assolvimento dei corsi d’istruzione premilitare e dei corsi d’istruzione per monitori dell’istruzione premilitare è iscritto nel libretto delle prestazioni militari.
 
+3
+4
+
+2
+
+Introdotta dal n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3807).
+Nuovo testo giusta il n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3807).
+
+Istruzione premilitare. O del DDPS
+
+512.151
+
 Sezione 2: Prestazioni della Confederazione
 Art. 6
 
@@ -157,14 +181,7 @@ Indennità
 2 L’organizzazione di campi è indennizzata una sola volta per anno e per settore
 
 specialistico.
-
-2
-
-Istruzione premilitare – O del DDPS
-
 Art. 7
-
-512.151
 
 Spedizione e spese di porto
 
@@ -209,8 +226,14 @@ Organo di revisione
 
 L’Istruzione delle Forze terrestri è l’organo di revisione per l’istruzione premilitare.
 
+3
+
+512.151
+
+Istruzione
+
 Sezione 4: Disposizioni finali
-Art. 122
+Art. 125
 Art. 13
 
 Istruzioni tecniche
@@ -218,17 +241,6 @@ Istruzioni tecniche
 1 Le unità organizzative dirigenti emanano le istruzioni tecniche d’intesa con le
 
 Forze terrestri.
-2
-
-Abrogato dal n. V 4 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-3
-
-512.151
-
-Istruzione
-
 2 In tali istruzioni, esse stabiliscono segnatamente i monitori dell’istruzione premili-
 
 tare, le classi d’età con diritto di partecipazione e le ulteriori condizioni per la partecipazione.
@@ -241,7 +253,7 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DMF del 18 dicembre 19753 concernente i corsi tecnici premilitari è
+L’ordinanza del DMF del 18 dicembre 19756 concernente i corsi tecnici premilitari è
 abrogata.
 Art. 16
 
@@ -249,15 +261,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-3
+5
+6
 
 4
 
+Abrogato dal n. V 4 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Non pubblicata nella RU.
 
 512.151
 
-Istruzione premilitare – O del DDPS
+Istruzione premilitare. O del DDPS
 
 Allegato
 (art. 6 cpv. 1)
