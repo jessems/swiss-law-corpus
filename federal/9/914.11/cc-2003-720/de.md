@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)"
 short: "SBMV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20100101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Landwirtschaft
 914.11
 
 (SBMV)
-vom 26. November 2003 (Stand am 1. Januar 2010)
+vom 26. November 2003 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 79 Absatz 2, 80 Absätze 2 und 3, 81 Absatz 1, 86a Absatz 2
@@ -76,49 +76,59 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 914.11
 
-Landwirtschaft
+Landwirtschaftlicher Kredit
 
-2 Das Bundesamt kann abweichend von Artikel 3 der landwirtschaftlichen Begriffs-
+2 Das Bundesamt für Landwirtschaft (BLW) kann ergänzend zu Artikel 3 der Land-
 
-verordnung vom 7. Dezember 19985 für spezielle Betriebszweige für die Berechnung der SAK zusätzliche Faktoren festlegen.
+wirtschaftlichen Begriffsverordnung vom 7. Dezember 19985 für spezielle Betriebszweige für die Berechnung der SAK zusätzliche Faktoren festlegen.6
 3 Für die Berechnung des Arbeitsbedarfs werden nicht berücksichtigt:
 
-a.
-
-landwirtschaftliche Nutzflächen ausserhalb des ortsüblichen Bewirtschaftungsbereiches;
-
+a.7 landwirtschaftliche Nutzflächen, die in einer Fahrdistanz von mehr als
+15 km vom Betriebszentrum entfernt liegen;
 b.
-
-Massnahmen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und
-landwirtschaftsnahen Bereich nach Artikel 106 Absatz 1 Buchstabe c LwG.
 
 Art. 3
 
+Massnahmen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und
+landwirtschaftsnahen Bereich nach Artikel 106 Absatz 1 Buchstabe c LwG.
 Erforderlicher Arbeitsbedarf in gefährdeten Gebieten
 
-1 In Gebieten des Berg- und Hügelgebietes, in denen die Bewirtschaftung oder eine
+1 In Gebieten des Berg- und Hügelgebiets, in denen die Bewirtschaftung oder eine
 
 genügende Besiedelungsdichte gefährdet ist, beträgt der erforderliche Arbeitsbedarf
-mindestens 0,75 SAK.
-2 Das Bundesamt legt die Kriterien für den Entscheid fest, ob ein Betrieb in einem
-gefährdeten Gebiet liegt.
+mindestens 0,60 SAK.8
+2 Das BLW9 legt die Kriterien für den Entscheid fest, ob ein Betrieb in einem ge-
 
+fährdeten Gebiet liegt.
 Art. 4
 
 Persönliche Voraussetzungen
 
 1 Betriebshilfedarlehen werden nur ausgerichtet, wenn die Bewirtschafterin oder der
 
-Bewirtschafter die allgemeinen Bestimmungen des 1. Titels der Verordnung vom
-7. Dezember 19986 über die Direktzahlungen an die Landwirtschaft erfüllt.
+Bewirtschafter die Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 der
+Direktzahlungsverordnung vom 23. Oktober 201310 erfüllt.11
 2 Die Gewährung eines Betriebshilfedarlehens nach Artikel 1 Absatz 1 Buchstabe b
 
 setzt zudem voraus, dass die Gesuchstellerin oder der Gesuchsteller über eine der
 folgenden Qualifikationen verfügt:
+
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+2
+
 a.
 
 eine berufliche Grundbildung als Landwirtin/Landwirt mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom
-13. Dezember 20027 (BBG);
+13. Dezember 200212 (BBG);
 
 b.
 
@@ -126,7 +136,26 @@ eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
 
 c.
 
-eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.8
+eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.13
+SR 910.91
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927). Die Änderung wurde im ganzen Text vorgenommen.
+SR 910.13
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+SR 412.10
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+
+Soziale Begleitmassnahmen in der Landwirtschaft. V
+
+914.11
 
 3 Bei
 
@@ -135,34 +164,13 @@ Ehepartner die Voraussetzungen nach Absatz 2 erfüllt.
 
 4 Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung
 
-ist den Qualifikationen nach Absatz 2 gleichgestellt.9
-
-5
-6
-7
-8
-9
-
-2
-
-SR 910.91
-SR 910.13
-SR 412.10
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 887).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 887).
-
-Soziale Begleitmassnahmen
-
-914.11
-
+ist den Qualifikationen nach Absatz 2 gleichgestellt.14
 5 Für
 
 Bewirtschafterinnen oder Bewirtschafter von Betrieben in Gebieten nach
 Artikel 3 Absatz 1 ist der beruflichen Grundbildung nach Absatz 2 Buchstabe a eine
 andere berufliche Grundbildung mit einem Eidgenössischen Berufsattest nach Artikel 37 BBG oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG
-gleichgestellt.10
+gleichgestellt.15
 
 Art. 5
 
@@ -177,7 +185,7 @@ hilfedarlehen nach Artikel 1 Absatz 1 Buchstabe b pro 5000 Franken Mehreinkommen
 werden nicht ausgerichtet.
 3 Als massgebliches Einkommen gilt das steuerbare Einkommen nach dem Bundes-
 
-gesetz vom 14. Dezember 199011 über die direkte Bundessteuer, vermindert um
+gesetz vom 14. Dezember 199016 über die direkte Bundessteuer, vermindert um
 40 000 Franken für verheiratete Gesuchstellerinnen oder Gesuchsteller.
 4 Übersteigt das bereinigte Vermögen der Gesuchstellerin oder des Gesuchstellers
 
@@ -186,36 +194,29 @@ gewährt.
 5 Das
 
 bereinigte Vermögen umfasst sämtliche Vermögensbestandteile abzüglich
-Betriebsinventar ohne Finanzvermögen, Dauerkulturen und Fremdkapital.12
+Betriebsinventar ohne Finanzvermögen, Dauerkulturen und Fremdkapital.17
 
 6 Bauland ist zum ortsüblichen Verkehrswert anzurechnen, ausgenommen landwirt-
 
 schaftlich genutzte Hofparzellen.
-Art. 613
+Art. 618
 
 Voraussetzungen für eine Umschuldung
 
 1 Nach Abschluss einer grösseren Investition kann ein Darlehen nach Artikel 1
 
 Absatz 1 Buchstabe b erst nach einer Wartefrist von drei Jahren gewährt werden.
-2 Die Wartefrist verlängert sich auf mindestens fünf Jahre, wenn:
+2 …19
 
-10
-11
-12
-13
 14
+15
+16
+17
+18
+19
 
-a.
-
-innerhalb der Familie das Gewerbe oder einzelne Grundstücke nicht nach
-den Bestimmungen des Bundesgesetzes vom 4. Oktober 199114 über das
-bäuerliche Bodenrecht übernommen wurden; oder
-
-b.
-
-ausserhalb der Familie das Gewerbe über dem zweieinhalbfachen Ertragswert oder ein Grundstück über dem achtfachen Ertragswert gekauft wurde.
-
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 887).
 SR 642.11
@@ -223,28 +224,28 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6353).
-SR 211.412.11
+Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 3927).
 
 3
 
 914.11
 
-Landwirtschaft
+Landwirtschaftlicher Kredit
 
 3 Die verzinslichen Schulden des Betriebes dürfen vor der Umschuldung nicht höher
 
 als der zweieinhalbfache Ertragswert sein.
 4 Die letzte Umschuldung muss mindestens zehn Jahre zurückliegen.
 
-Art. 6a15
+Art. 6a20
 
 Voraussetzungen für Darlehen bei Betriebsaufgabe
 
-1 Darlehen nach Artikel 1 Absatz 1 Buchstabe c können gewährt werden, wenn das
+1 Darlehen nach Artikel 1 Absatz 1 Buchstabe c können nur gewährt werden, wenn
 
-frei werdende Land an ein oder mehrere bestehende, im ortsüblichen Bewirtschaftungsbereich liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom
-4. Oktober 199116 über das bäuerliche Bodenrecht verkauft oder für mindestens
-12 Jahre verpachtet wird.
+das frei werdende Land an ein oder mehrere bestehende, innerhalb einer Fahrdistanz
+von höchstens 15 km liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 199121 über das bäuerliche Bodenrecht verkauft oder für mindestens 12 Jahre verpachtet wird.22
 2 Die Gesuchstellerinnen und Gesuchsteller können die Gebäude und eine Fläche
 
 von höchstens 100 Aren landwirtschaftliche Nutzfläche, wovon höchstens 30 Aren
@@ -287,37 +288,37 @@ Franken
 a.
 b.
 
+20
+21
+22
+23
+
+4
+
 in der Talzone
 in der Hügelzone und im Berggebiet
 
-Art. 818
-
 800 000
-700 000.17
-
-Höhe der Darlehen für Umschuldungen
-
-Mit Darlehen nach Artikel 1 Absatz 1 Buchstabe b können die verzinslichen Schulden bis auf 50 Prozent des Ertragswertes umfinanziert werden.
-15
-16
-17
-18
-
-4
+700 000.23
 
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
 SR 211.412.11
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6353).
 
-Soziale Begleitmassnahmen
+Soziale Begleitmassnahmen in der Landwirtschaft. V
 
-Art. 9
+Art. 824
 
 914.11
+
+Höhe der Darlehen für Umschuldungen
+
+Mit Darlehen nach Artikel 1 Absatz 1 Buchstabe b können die verzinslichen Schulden bis auf 50 Prozent des Ertragswertes umfinanziert werden.
+Art. 9
 
 Gesuche, Prüfung und Entscheid
 
@@ -328,25 +329,25 @@ Gesuch und legt im Einzelfall die Bedingungen und Auflagen fest. Er kann auf die
 Gewährung von Darlehen unter 20 000 Franken verzichten.
 3 Bei Gesuchen bis zum Grenzbetrag nach Artikel 10 Absatz 2 orientiert der Kanton
 
-gleichzeitig mit der Eröffnung der Verfügung an die Gesuchstellerin oder den Gesuchsteller das Bundesamt mittels Meldeblatt. Die kantonale Verfügung eröffnet er
-dem Bundesamt auf dessen Verlangen.19
+gleichzeitig mit der Eröffnung der Verfügung an die Gesuchstellerin oder den Gesuchsteller das BLW mittels Meldeblatt. Die kantonale Verfügung eröffnet er dem
+BLW auf dessen Verlangen.25
 4 Bei Gesuchen über dem Grenzbetrag unterbreitet der Kanton seinen Entscheid dem
 
-Bundesamt unter Beilage der sachdienlichen Unterlagen. Er eröffnet der Gesuchstellerin oder dem Gesuchsteller den Entscheid nach dessen Genehmigung durch das
-Bundesamt.
+BLW unter Beilage der sachdienlichen Unterlagen. Er eröffnet der Gesuchstellerin
+oder dem Gesuchsteller den Entscheid nach dessen Genehmigung durch das BLW.
 Art. 10
 
 Genehmigungsverfahren
 
 1 Die Genehmigungsfrist von 30 Tagen beginnt am Tag nach dem Posteingang der
 
-vollständigen Akten beim Bundesamt.
+vollständigen Akten beim BLW.
 2 Der Grenzbetrag beträgt 350 000 Franken, einschliesslich Saldo früherer Investi-
 
-tionskredite und Betriebshilfedarlehen.20
-3 Entscheidet das Bundesamt in der Sache selbst, so legt es im Einzelfall die Bedin-
+tionskredite und Betriebshilfedarlehen.26
+3 Entscheidet das BLW in der Sache selbst, so legt es im Einzelfall die Bedingungen
 
-gungen und Auflagen fest.
+und Auflagen fest.
 Art. 11
 
 Buchhaltungspflicht
@@ -366,11 +367,13 @@ Sicherung der Darlehen
 
 die Darlehensnehmerin oder der Darlehensnehmer kein bestehendes
 Grundpfandrecht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen
-mit dem Entscheid über die Darlehensgewährung die Errichtung einer Grundpfandverschreibung zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung im Grundbuch.
 
-19
-20
+24
+25
+26
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6353).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -380,10 +383,11 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 914.11
 
-Landwirtschaft
+Landwirtschaftlicher Kredit
 
+mit dem Entscheid über die Darlehensgewährung die Errichtung einer Grundpfandverschreibung zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung im Grundbuch.
 3 Der Kanton kann die jährlichen Rückzahlungen mit den fälligen Leistungen des
-Bundes an die Darlehensnehmerin oder den Darlehensnehmer verrechnen.21
+Bundes an die Darlehensnehmerin oder den Darlehensnehmer verrechnen.27
 
 Art. 13
 
@@ -402,7 +406,7 @@ die Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zw
 c.
 
 die Aufgabe der Selbstbewirtschaftung nach Artikel 9 des Bundesgesetzes
-vom 4. Oktober 199122 über das bäuerliche Bodenrecht, ausser bei Verpachtung an einen Nachkommen;
+vom 4. Oktober 199128 über das bäuerliche Bodenrecht, ausser bei Verpachtung an einen Nachkommen;
 
 d.
 
@@ -434,26 +438,19 @@ die Gewährung eines Darlehens auf Grund falscher oder irreführender Angaben.
 
 2 Für
 
-Darlehen bei Betriebsaufgabe gelten nur diejenigen nach Absatz 1 Buchstaben e, h und i als wichtige Gründe.23
+Darlehen bei Betriebsaufgabe gelten nur diejenigen nach Absatz 1 Buchstaben e, h und i als wichtige Gründe.29
 
-Art. 14
+3 Anstelle eines Widerrufs gestützt auf Absatz 1 Buchstabe a oder c kann der Kanton
+bei einer Verpachtung ausserhalb der Familie oder bei einem Verkauf des Betriebes
+das Betriebshilfedarlehen zu gleichen Bedingungen an die Nachfolgerin oder den
+Nachfolger übertragen, sofern diese oder dieser die Eintretensbedingungen nach den
+Artikeln 2–7 erfüllt und die verlangte Sicherheit gewährleistet. Artikel 15 bleibt
+vorbehalten.30
 
-Rückzahlung
-
-1 Die verfügende Behörde bestimmt die Frist für die Rückzahlung des Darlehens.
-
-Sie beträgt höchstens 20 Jahre, für Darlehen bei Betriebsaufgabe höchstens 10
-Jahre.24
-2 Die Rückzahlungsfristen der Darlehen sind nach den wirtschaftlichen Möglichkei-
-
-ten der Darlehensnehmerin oder des Darlehensnehmers festzusetzen.
-3 Der Kanton kann die Rückzahlung der Darlehen nach Artikel 1 Absatz 1 Buchsta-
-
-be a innerhalb der Frist nach Absatz 1 um höchstens drei Jahre aufschieben.
-21
-22
-23
-24
+27
+28
+29
+30
 
 6
 
@@ -462,13 +459,27 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 SR 211.412.11
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
 
-Soziale Begleitmassnahmen
+Soziale Begleitmassnahmen in der Landwirtschaft. V
+
+Art. 14
 
 914.11
 
+Rückzahlung
+
+1 Die verfügende Behörde bestimmt die Frist für die Rückzahlung des Darlehens.
+
+Sie beträgt höchstens 20 Jahre, für Darlehen bei Betriebsaufgabe höchstens 10
+Jahre.31
+2 Die Rückzahlungsfristen der Darlehen sind nach den wirtschaftlichen Möglichkei-
+
+ten der Darlehensnehmerin oder des Darlehensnehmers festzusetzen.
+3 Der Kanton kann die Rückzahlung der Darlehen nach Artikel 1 Absatz 1 Buchsta-
+
+be a innerhalb der Frist nach Absatz 1 um höchstens drei Jahre aufschieben.
 4 Er kann die Rückzahlung des Darlehens innerhalb der Frist nach Absatz 1 um ein
 
 Jahr stunden, falls sich die wirtschaftlichen Verhältnisse der Darlehensnehmerin
@@ -485,49 +496,33 @@ Gewinnbringende Veräusserung
 1 Bei
 
 gewinnbringender Veräusserung vor Ablauf der ursprünglich vereinbarten
-Rückzahlungsfrist sind Betriebshilfedarlehen zurückzuzahlen.25
+Rückzahlungsfrist sind Betriebshilfedarlehen zurückzuzahlen.32
 
 2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des Bundesgesetzes
 
-vom 4. Oktober 199126 über das bäuerliche Bodenrecht berechnet. Das Bundesamt
-legt die Anrechnungswerte fest.
-3 …27
+vom 4. Oktober 199133 über das bäuerliche Bodenrecht berechnet. Das BLW legt
+die Anrechnungswerte fest.
+3 …34
 
 Art. 16
 
 Finanzierung
 
-1 Die Leistung des Kantons beträgt 100 Prozent der Bundesleistung.28
-2 Der
+1 Die Leistung des Kantons beträgt 100 Prozent der Bundesleistung.35
+2 Der Kanton beantragt beim BLW die Bundesmittel nach Massgabe des Bedarfs.
+3 Das BLW prüft den Antrag des Kantons und überweist diesem die Mittel im Rah-
 
-Kanton beantragt beim Bundesamt die Bundesmittel nach Massgabe des
-Bedarfs.
+men der bewilligten Kredite. Die Bundesmittel werden erst nach der Bewilligung
+der Kantonsleistung ausbezahlt.
 
-3 Das Bundesamt prüft den Antrag des Kantons und überweist diesem die Mittel im
+31
+32
+33
+34
+35
 
-Rahmen der bewilligten Kredite. Die Bundesmittel werden erst nach der Bewilligung der Kantonsleistung ausbezahlt.
-Art. 17
-
-Verwaltung der Bundesmittel
-
-1 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
-
-giger Rechnung und legt dem Bundesamt den Jahresabschluss bis Ende April vor.
-2 Er meldet den Bestand und die aufgelaufenen Zinsen dem Bundesamt bis zum
-
-10. Januar des dem Rechnungsjahr folgenden Jahres.29
-Art. 18
-
-Rückforderung der Bundesmittel
-
-Die Kündigungsfrist für rückzufordernde Bundesmittel beträgt sechs Monate.
-
-25
-26
-27
-28
-29
-
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
 SR 211.412.11
@@ -535,16 +530,64 @@ Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 6211).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
 
 7
 
 914.11
 
-Landwirtschaft
+Landwirtschaftlicher Kredit
 
-2. Abschnitt: Umschulungsbeihilfen für die Jahre 2004–201530
+Art. 17
+
+Verwaltung der Bundesmittel
+
+1 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
+
+giger Rechnung und legt dem BLW den Jahresabschluss bis Ende April vor.
+2 Er meldet dem BLW bis zum 10. Januar folgende Bestände per 31. Dezember des
+
+vorangehenden Rechnungsjahres:
+a.
+
+den Gesamtbestand der Bundesmittel;
+
+b.
+
+den Gesamtbestand der Kantonsmittel;
+
+c.
+
+die aufgelaufenen Zinsen der Bundes- und der Kantonsmittel;
+
+d.
+
+die Verwendung der Zinsen nach Artikel 85 Absatz 2 LwG;
+
+e.
+
+die liquiden Mittel;
+
+f.
+
+die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.36
+
+3 Er meldet dem BLW bis zum 15. Juli folgende Bestände per 30. Juni:
+
+a.
+
+die liquiden Mittel;
+
+b.
+
+die Summe der gewährten, jedoch noch nicht ausbezahlten Betriebshilfedarlehen.37
+
+Art. 1838
+
+Kündigungsfrist für die Rückforderung der Bundesmittel
+
+Die Kündigungsfrist für rückzufordernde Bundesmittel beträgt drei Monate.
+
+2. Abschnitt: Umschulungsbeihilfen für die Jahre 2004–201939
 Art. 19
 
 Umschulungsbeihilfen
@@ -561,7 +604,27 @@ Lebenskostenbeiträge.
 
 2 Pro Betrieb kann nur eine Person Umschulungsbeihilfen beantragen.
 
-Art. 2031
+36
+37
+38
+39
+
+8
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6211). Fassung gemäss Ziff. I
+der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3927).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
+
+Soziale Begleitmassnahmen in der Landwirtschaft. V
+
+Art. 2040
+
+914.11
 
 Voraussetzungen
 
@@ -582,7 +645,7 @@ mindestens 0,75 SAK beansprucht.
 c.
 
 Das frei werdende Land wird an ein oder mehrere bestehende, im ortsüblichen Bewirtschaftungsbereich liegende Gewerbe nach den Artikeln 5
-und 7 des Bundesgesetzes vom 4. Oktober 199132 über das bäuerliche Bodenrecht verkauft oder für mindestens 12 Jahre verpachtet.
+und 7 des Bundesgesetzes vom 4. Oktober 199141 über das bäuerliche Bodenrecht verkauft oder für mindestens 12 Jahre verpachtet.
 
 d.
 
@@ -602,30 +665,8 @@ Unterstützte Umschulungen
 Monate dauern.
 2 Sie muss den Kriterien des Qualifikationsverfahrens einer Bildungsverordnung
 
-nach Artikel 19 BBG33 entsprechen oder eine gleichwertige Ausbildung umfassen.34
-
-30
-31
-32
-33
-34
-
-8
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
-SR 211.412.11
-SR 412.10
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
-
-Soziale Begleitmassnahmen
-
+nach Artikel 19 BBG42 entsprechen oder eine gleichwertige Ausbildung umfassen.43
 Art. 22
-
-914.11
 
 Beiträge
 
@@ -640,15 +681,34 @@ Art. 23
 Anrechenbare Umschulungskosten
 
 An die Umschulungskosten angerechnet werden Schul- oder Kursgeld sowie eine
-Wegentschädigung berechnet nach dem Bundesgesetz vom 14. Dezember 199035
+Wegentschädigung berechnet nach dem Bundesgesetz vom 14. Dezember 199044
 über die direkte Bundessteuer.
+40
+41
+42
+43
+44
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
+SR 211.412.11
+SR 412.10
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
+SR 642.11
+
+9
+
+914.11
 Art. 24
+
+Landwirtschaftlicher Kredit
 
 Abstufung der Lebenskostenbeiträge
 
-1 Das Bundesamt legt für die Lebenskostenbeiträge Pauschalen fest. Es berücksich-
+1 Das BLW legt für die Lebenskostenbeiträge Pauschalen fest. Es berücksichtigt
 
-tigt dabei insbesondere:
+dabei insbesondere:
 a.
 
 den Zeitpunkt der Betriebsaufgabe;
@@ -695,17 +755,6 @@ Reduktion der Umschulungsbeihilfen
 1 Übersteigt das massgebliche Einkommen nach Artikel 5 Absatz 3 der Gesuchstel-
 
 lerin oder des Gesuchstellers bzw. des Ehepaares 80 000 Franken, so wird die Umschulungsbeihilfe pro 5000 Franken Mehreinkommen um 20 Prozent gekürzt. Beiträge unter 20 Prozent der ungekürzten Beihilfe werden nicht ausgerichtet.
-
-35
-
-SR 642.11
-
-9
-
-914.11
-
-Landwirtschaft
-
 2 Übersteigt das bereinigte Vermögen nach Artikel 5 Absatz 5 der Gesuchstellerin
 oder des Gesuchstellers bzw. des Ehepaares bei Gesuchseingang 600 000 Franken,
 so wird die Umschulungsbeihilfe pro 20 000 Franken Mehrvermögen um 10 000
@@ -715,8 +764,12 @@ Art. 26
 
 Gesuche, Prüfung und Entscheid
 
-1 Gesuche um Beihilfen sind dem Kanton vor der Betriebsaufgabe einzureichen.36
+1 Gesuche um Beihilfen sind dem Kanton vor der Betriebsaufgabe einzureichen.45
 2 Das Beitragsgesuch umfasst insbesondere die folgenden Unterlagen:
+
+45
+
+10
 
 a.
 
@@ -737,6 +790,10 @@ Angaben zum bisher geführten Betrieb;
 e.
 
 voraussichtliches Datum der Betriebsaufgabe;
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+
+Soziale Begleitmassnahmen in der Landwirtschaft. V
 
 f.
 
@@ -746,13 +803,15 @@ g.
 
 Einkommens- und Vermögenslage.
 
+914.11
+
 3 Ergeben die in Absatz 2 Buchstaben a–c verlangten Angaben keine ausreichende
 
 Klarheit über die Zweckmässigkeit der Ausbildung, kann von der Gesuchstellerin
 oder dem Gesuchsteller das Ergebnis einer Laufbahnberatung verlangt werden.
 4 Der Kanton prüft das Gesuch und leitet es mit seinem Antrag zum Entscheid an
 
-das Bundesamt weiter.
+das BLW weiter.
 Art. 27
 
 Auszahlung
@@ -770,57 +829,59 @@ Grundbuchanmerkung
 1 Bei der Aufgabe des Betriebes erfolgt eine Anmerkung als öffentlich-rechtliche
 
 Eigentumsbeschränkung im Grundbuch, welche untersagt, dass die der Gesuchstellerin oder dem Gesuchsteller verbleibende Fläche sowie das Gebäude Bestandteile
-eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199837 bilden.
+eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199846 bilden.
 2 Die Anmerkung gilt ab Aufgabe des Betriebes für die Dauer von 20 Jahren. Die
 
 Kosten trägt die Gesuchstellerin oder der Gesuchsteller. Eine Löschung dieser
-Eigentumsbeschränkung innerhalb dieser Frist kann nur mit Zustimmung des Bundesamtes erfolgen.
-36
-37
-
-10
-
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 887).
-SR 910.91
-
-Soziale Begleitmassnahmen
-
+Eigentumsbeschränkung innerhalb dieser Frist kann nur mit Zustimmung des BLW
+erfolgen.
 Art. 29
-
-914.11
 
 Rückzahlung von Beihilfen
 
 1 Erfolgt die Aufgabe der Bewirtschaftung des Betriebes einer Gesuchstellerin oder
 
 eines Gesuchstellers nicht spätestens zwei Jahre nach Auszahlung der letzten Beihilfen, so müssen diese innerhalb von zwei Jahren voll zurückbezahlt werden. Es
-werden 1000 Franken Verwaltungskosten verrechnet.38
+werden 1000 Franken Verwaltungskosten verrechnet.47
 2 Wird eine Umschulung abgebrochen, so sind die bezogenen Beihilfen zurückzu-
 
 zahlen, sofern der Betrieb weitergeführt wird. Zusätzlich werden Verwaltungskosten
 in der Höhe von 1000 Franken erhoben. Bei einer unverschuldeten finanziellen
-Notlage kann das Bundesamt auf die erforderliche Rückzahlung teilweise oder ganz
+Notlage kann das BLW auf die erforderliche Rückzahlung teilweise oder ganz
 verzichten.
+
+46
+47
+
+SR 910.91
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
+
+11
+
+914.11
+
+Landwirtschaftlicher Kredit
+
 3 Wer nach Erhalt von Umschulungsbeihilfen und der Betriebsaufgabe innerhalb von
 
 20 Jahren seit der letzten Auszahlung erneut einen Betrieb übernimmt und nach der
-Direktzahlungsverordnung vom 7. Dezember 199839 Beiträge erhält, muss die
+Direktzahlungsverordnung vom 7. Dezember 199848 Beiträge erhält, muss die
 Umschulungsbeihilfen zurückzahlen. Die Frist für die Rückzahlung und die Verwaltungskosten richten sich nach Absatz 1. Der zu bezahlende Betrag wird von den
-Direktzahlungen abgezogen.40
+Direktzahlungen abgezogen.49
 Art. 30
 
 Oberaufsicht
 
-Das Bundesamt übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
+Das BLW übt die Oberaufsicht aus. Es kann Kontrollen vor Ort durchführen.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 31
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199841 über die Betriebshilfe als soziale Begleitmassnahme in der Landwirtschaft wird aufgehoben.
-Art. 3242
+Die Verordnung vom 7. Dezember 199850 über die Betriebshilfe als soziale Begleitmassnahme in der Landwirtschaft wird aufgehoben.
+Art. 3251
 Art. 33
 
 Inkrafttreten
@@ -828,16 +889,20 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2004 in Kraft.
 2 Der 2. Abschnitt (Art. 19–30) tritt am 1. Januar 2004 in Kraft und gilt bis zum
 
-31. Dezember 2015.43
-38
-39
-40
-41
-42
-43
+31. Dezember 2015.52
+3 Die Geltungsdauer des 2. Abschnitts (Art. 19–30) wird bis zum 31. Dezember
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
+2019 verlängert.53
+
+48
+49
+50
+51
+52
+53
+
+12
+
 SR 910.13
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
@@ -846,11 +911,5 @@ Aufgehoben durch Ziff. IV 60 der V vom 22. Aug. 2007 zur formellen Bereinigung d
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6211).
-
-11
-
-914.11
-
-12
-
-Landwirtschaft
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3927).
