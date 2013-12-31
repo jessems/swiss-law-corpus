@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,20 +13,19 @@ format: "pdf"
 Ordinanza
 concernente l’assegnazione di contributi ai costi
 per l’eliminazione dei sottoprodotti di origine animale
-del 10 novembre 2004 (Stato 1° luglio 2013)
+del 10 novembre 2004 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
-visti gli articoli 53 capoverso 1 e 62 capoverso 3 della legge del 1° luglio 19661
-sulle epizoozie,
+visti gli articoli 45a capoverso 3 e 53 capoverso 1 della legge del 1° luglio 19661 sulle
+epizoozie,2
 ordina:
 Art. 1
 
 Contributi
 
-Per sostenere i costi di eliminazione dei sottoprodotti di origine animale che devono
-essere inceneriti o eliminati in altro modo secondo gli articoli 22–24 dell’ordinanza
-del 25 maggio 20112 concernente l’eliminazione dei sottoprodotti di origine animale
-(OESA), sono assegnati i seguenti contributi:3
+Onde sostenere i costi per l’eliminazione dei sottoprodotti di origine animale che
+devono essere inceneriti o eliminati in altro modo secondo gli articoli 22–24 dell’ordinanza del 25 maggio 2011 3 concernente l’eliminazione dei sottoprodotti di
+origine animale (OESA), sono assegnati i seguenti contributi:4
 a.
 
 per ogni vitello: 25 franchi all’azienda in cui il vitello è nato;
@@ -38,70 +37,135 @@ per ogni animale della specie bovina macellato: 25 franchi al macello;
 c.
 
 per ogni animale della specie ovina, caprina o suina macellato: 4.50 franchi al
-macello.
+macello;
 
-Art. 2
+d.5 per ogni equide macellato: 25 franchi al macello;
+e.6 per il pollame macellato: 12 franchi la tonnellata di peso vivo al macello.
+Art. 27
 
 Condizioni per l’assegnazione dei contributi
 
-1 Trattandosi di animali della specie bovina, i contributi sono assegnati se la banca
+1 Trattandosi di animali della specie bovina, i contributi sono assegnati:
 
-dati sul traffico di animali ha ricevuto la notifica di nascita o di macellazione
-dell’animale.4
-1bis Trattandosi di animali della specie suina, i contributi sono assegnati se la banca
-dati sul traffico di animali ha ricevuto la notifica di macellazione dell’animale.5
-2 Trattandosi di animali della specie bovina, al momento della notifica di macella-
+a.
 
-zione deve essere registrata nella banca dati sul traffico di animali la notifica di
-nascita.
+se la banca dati sul traffico di animali ha ricevuto la notifica di nascita
+dell’animale;
+
+b.
+
+se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione
+dell’animale e se all’atto della notifica di macellazione:
 
 RU 2004 4925
 1
 RS 916.40
 2
-RS 916.441.22
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4003).
 3
-Nuovo testo giusta il n. II 5 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione dei
-sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+RS 916.441.22
 4
-Nuovo testo giusta il n. 3 dell’all. all’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4255).
+Nuovo testo giusta il n. II 5 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4003).
 5
-Introdotto dal n. 3 dell’all. all’O del 19 ago. 2009, in vigore dal 1° gen. 2011
-(RU 2009 4255).
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+6
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+7
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4003).
 
 1
 
 916.407
+1.
+2.
 
-Agricoltura
+Produzione agricola
 
-3 Trattandosi di animali della specie bovina, lo stato della storia dell’animale secondo
-l’articolo 3 capoverso 1bis dell’ordinanza BDTA del 26 ottobre 20116 al momento
-della notifica di macellazione dev’essere «OK» o «provvisoriamente OK».7
-4 I contributi ai macelli sono assegnati soltanto se i sottoprodotti derivati da animali
+la notifica di nascita era registrata nella banca dati sul traffico di animali,
+e
+la storia dell’animale di cui all’articolo 3 capoverso 1bis dell’ordinanza
+BDTA del 26 ottobre 20118 ha lo stato «OK» o «provvisoriamente OK».
 
-delle specie bovina, ovina, caprina e suina sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OESA8.9
+2 Trattandosi di animali delle specie suina, i contributi sono assegnati se la banca dati
+
+sul traffico di animali ha ricevuto la notifica di macellazione dell’animale.
+3 Trattandosi di equidi, i contributi sono assegnati:
+
+a.
+
+se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione
+dell’animale; e
+
+b.
+
+se la banca dati sul traffico di animali ha ricevuto la notifica di identificazione,
+a condizione che l’animale sia nato dopo il 1° gennaio 2011.
+
+4 Trattandosi di pollame, i contributi sono assegnati se il gestore della banca dati sul
+
+traffico di animali ha ricevuto la domanda.
+5 I contributi ai macelli sono assegnati soltanto se i sottoprodotti di origine animale
+
+sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo
+36 capoverso 2 OESA9.
 Art. 310
 
 Versamento e compensazione dei contributi
 
-Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contributi.
-Può compensare tali contributi con emolumenti dovuti all’azienda in virtù
+1 Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contri-
+
+buti. Può compensare tali contributi con emolumenti dovuti all’azienda in virtù
 dell’ordinanza del 16 giugno 200611 sugli emolumenti per il traffico di animali.
+2 Al momento del loro versamento, i contributi destinati ai macelli vengono ridotti di
+un importo pari alle tasse di macellazione che questi ultimi riscuotono secondo
+l’articolo 38a dell’ordinanza del 27 giugno 199512 sulle epizoozie.13
+
 Art. 4
 
 Rimedi giuridici
 
-1 Chi non è d’accordo con il conteggio può chiedere entro 30 giorni all’Ufficio
+1 Chi non è d’accordo con il conteggio dei contributi o delle tasse di macellazione può
 
-federale dell’agricoltura di emanare una decisione.
+chiedere entro 30 giorni all’Ufficio federale dell’agricoltura di emanare una decisione.14
 2 Il
 
 ricorso contro tale decisione è retto dalle disposizioni generali concernenti
-l’organizzazione giudiziaria.12
+l’organizzazione giudiziaria.15
 
-3 …13
+8
+9
+10
+11
+12
+13
+14
+15
+
+2
+
+RS 916.404.1
+RS 916.441.22
+Nuovo testo giusta il n. III dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
+RS 916.404.2
+RS 916.401
+Introdotto dal n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 947).
+Nuovo testo giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014
+(RU 2013 947).
+Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+Assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti
+di origine animale. O
+
+916.407
+
+3 …16
 
 Art. 5
 
@@ -120,30 +184,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-6
-7
-8
-9
-10
-11
-12
+16
 
-13
-
-2
-
-RS 916.404.1
-Nuovo testo giusta il n. II dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1753).
-RS 916.441.22
-Nuovo testo giusta il n. II 5 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione dei
-sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-Nuovo testo giusta il n. III dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5475).
-RS 916.404.2
-Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogato dal n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
+
+3
+
+916.407
+
+4
+
+Produzione agricola
