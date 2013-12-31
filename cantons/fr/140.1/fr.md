@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/24313/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -213,10 +213,8 @@ d’autres commissions prévues par la loi et relevant de sa compétence ;
 p) elle surveille l’administration de la commune ;
 q) elle désigne l’organe de révision ;
 r) elle prend acte du plan financier et de ses mises à jour.
-L’assemblée communale peut déléguer au conseil communal la
+2 L’assemblée communale peut déléguer au conseil communal la
 compétence de procéder aux opérations mentionnées à l’alinéa 1 let. g à j
-
-2
 
 4
 
@@ -607,6 +605,7 @@ a) En général
 des cinq premiers mois pour se prononcer sur le rapport de gestion et
 approuver les comptes de l’année précédente, et une fois avant la fin de
 l’année, notamment pour décider le budget de l’année suivante.
+
 2 Le conseil général doit être réuni dans le délai de trente jours :
 
 a) lorsque le conseil communal le demande ;
@@ -714,10 +713,10 @@ Art. 51ter Droit d’initiative
 actifs peuvent présenter une initiative concernant :
 a) une dépense qui ne peut être couverte en un seul exercice ou un
 cautionnement pouvant entraîner une telle dépense ;
+
 b) un règlement de portée générale ;
 c) la constitution d’une association de communes ou l’adhésion à une telle
 association ;
-
 d) …
 e) le changement du nombre de conseillers généraux.
 2 L’initiative doit être déposée par écrit. Elle peut prendre la forme d’une
@@ -888,6 +887,7 @@ d’égalité des suffrages, le sort décide. Le doyen d’âge procède alors a
 tirage au sort en présence des personnes intéressées.
 4 Le conseil communal désigne, le cas échéant, le ou les membres du
 conseil qui exerceront leur fonction à plein temps.
+
 Art. 58a
 
 b) provisoire
@@ -940,7 +940,6 @@ communale ou du conseil général :
 a) de préparer les objets à traiter par l’assemblée communale ou par le
 conseil général et d’exécuter leurs décisions ;
 b) de gérer les biens communaux ;
-
 c) d’administrer les services publics ;
 d) de décider des émoluments de chancellerie et, en cas de délégation,
 d’arrêter le tarif des contributions publiques ;
@@ -1025,20 +1024,15 @@ c) à la demande du préfet.
 Ses séances ne sont pas publiques ; les dispositions de la loi sur
 l’information et l’accès aux documents concernant le huis clos sont
 réservées.
-
 3
 
 Art. 63
-
 b) Obligation de siéger
-
 1 Le conseiller communal qui, sans motif légitime, manque trois séances du
-
 conseil en l’espace d’un an, est dénoncé au préfet qui, après l’avoir
 entendu, lui adresse un avertissement écrit.
 2 En cas de nouvelle absence injustifiée dans l’année qui suit
 l’avertissement, le préfet déclare ce conseiller déchu de sa fonction.
-
 Art. 64
 c) Décisions et nominations
 1 Le conseil communal ne peut prendre de décisions ou procéder à des
@@ -1135,8 +1129,11 @@ L’alinéa 2 demeure réservé.
 2 Les mandats conférés par une élection populaire ne sont pas régis par le
 présent chapitre.
 Art. 70
+
 Droit applicable
+
 1 Sous réserve des dispositions de la présente loi, les communes peuvent
+
 adopter, par un règlement de portée générale, leurs propres règles relatives
 au personnel.
 2 A défaut d’un règlement communal de portée générale et sous réserve de
@@ -1241,12 +1238,9 @@ Formation et perfectionnement
 1 La formation et le perfectionnement du personnel communal relèvent du
 
 collaborateur et du conseil communal.
-
 2 L’Etat collabore avec les associations du personnel et des communes et
-
 les soutient dans leurs activités relatives à la formation et au
 perfectionnement du personnel.
-
 CHAPITRE IV
 Administration de la commune
 Art. 82
@@ -1633,7 +1627,9 @@ d) Démission et résiliation
 1 Lorsqu’un organe de révision démissionne, il en indique les motifs au
 
 conseil communal et en informe immédiatement le Service des communes.
+
 2 L’assemblée communale ou le conseil général peut résilier en tout temps
+
 le mandat de l’organe de révision. Le conseil communal en informe
 immédiatement le Service des communes.
 Art. 98d
@@ -1655,6 +1651,7 @@ f) Rapport
 1 L’organe de révision présente au conseil communal et à la commission
 
 financière un rapport écrit sur le résultat de sa vérification. A la demande
+
 31
 
 Communes – L
@@ -1688,6 +1685,7 @@ g) Avis obligatoires
 
 Si l’organe de révision constate des violations de la loi, il en avertit
 immédiatement le conseil communal.
+
 1
 
 2 L’organe de révision informe immédiatement le Service des communes :
@@ -1825,16 +1823,11 @@ Principe et formes
 1 Plusieurs communes peuvent collaborer pour l’accomplissement de tâches
 
 d’intérêt commun.
-
 2 A cet effet, elles participent à une conférence régionale, concluent une
-
 entente intercommunale ou constituent une association de communes.
-
 2bis Elles peuvent aussi se constituer en agglomération, conformément à la
-
 législation en la matière.
 3…
-
 4 Sont réservées les dispositions de la législation spéciale.
 
 Art. 107bis Conférence régionale
@@ -1995,12 +1988,15 @@ e) Assemblée des délégués
 aa) Composition
 1 L’assemblée des délégués se compose de représentants de chacune des
 communes de l’association.
-2 Les statuts déterminent le nombre de délégués ainsi que le nombre de voix
-dont dispose chaque délégué, en tenant compte notamment du chiffre de la
-population et de l’importance que l’entreprise revêt pour chacune des
-communes. Toutefois, un délégué ne peut avoir plus de 5 voix.
+2 Les statuts déterminent la répartition des voix entre les communes
+membres en tenant compte notamment du chiffre de la population et de
+l’importance que l’entreprise revêt pour chacune des communes. Ils
+déterminent également le nombre de délégués par commune et, le cas
+échéant, le nombre de voix dont dispose chaque délégué ; à défaut
+d’indication, chaque délégué dispose d’une voix.
 3 Une commune ne peut disposer de plus de la moitié des voix.
 4 Le conseil communal désigne, en principe en son sein, les délégués de la
+
 commune. Le mandat de délégué peut porter sur la législature ou sur une
 période plus limitée. Dans l’exercice de leur fonction, notamment lorsqu’il
 s’agit de dépenses d’investissement nouvelles, les délégués se réfèrent à
@@ -2014,22 +2010,17 @@ fonction de leurs successeurs.
 leur qualité de délégué.
 6 Le président de l’assemblée des délégués peut aussi être le président du
 comité de direction si les statuts le prévoient.
-
-Art. 116
-
-bb) Attributions
-
+Art. 116 bb) Attributions
 1 L’assemblée des délégués se constitue pour la législature en élisant, sous
-
 réserve de désignations statutaires, son président, son vice-président et son
 secrétaire.
-2 L’assemblée des délégués a les attributions suivantes :
-
 38
 
 Communes – L
 
 140.1
+
+2 L’assemblée des délégués a les attributions suivantes :
 
 a) elle élit le président et les autres membres du comité de direction ;
 b) elle décide du budget, approuve les comptes et le rapport de gestion ;
@@ -2066,19 +2057,18 @@ aa) Composition et élection
 membres.
 2 Les membres du comité de direction sont élus par l’assemblée des
 délégués pour la législature ou le reste de celle-ci.
-Art. 119 bb) Attributions
-1 Le comité de direction dirige et administre l’association. Il la représente
-envers les tiers.
+
 39
 
 Communes – L
 
 140.1
 
+Art. 119 bb) Attributions
+1 Le comité de direction dirige et administre l’association. Il la représente
+envers les tiers.
 2 Il prépare les objets à soumettre à l’assemblée des délégués et exécute ses
-
 décisions.
-
 3 Il engage le personnel de l’association et surveille son activité.
 4 Il exerce les attributions qui lui sont déférées par les statuts ainsi que
 
@@ -2086,10 +2076,7 @@ celles qui ne sont pas déférées à un autre organe.
 
 5 Il ne peut déléguer des pouvoirs de décision que si les statuts le prévoient.
 
-Art. 120
-
-cc) Séances
-
+Art. 120 cc) Séances
 Les règles relatives aux séances du conseil communal (art. 62 à 66), et aux
 commissions (art. 67) sont applicables. Toutefois, les statuts peuvent
 déroger aux articles 62 al. 1 et 2, 63 et 67.
@@ -2106,7 +2093,6 @@ h) Budget et comptes
 
 1 L’association établit chaque année un budget et des comptes.
 1bis Le budget et les comptes des associations à buts multiples distinguent
-
 les charges et les produits de chaque tâche. Les frais communs ainsi que les
 frais financiers sont imputés à chaque tâche selon une clé de répartition
 définie par les statuts.
@@ -2117,16 +2103,17 @@ composent de l’intérêt et de l’amortissement de la dette.
 applicables par analogie.
 3 Le budget et les comptes sont communiqués aux communes membres ; la
 communication du budget doit avoir lieu avant novembre.
-Art. 123 i) Dépenses
-1 Les dépenses de l’association sont faites sur la base du budget ou d’une
-décision spéciale de l’assemblée des délégués.
-2 Doivent faire l’objet d’une décision spéciale de l’assemblée des délégués :
 
 40
 
 Communes – L
 
 140.1
+
+Art. 123 i) Dépenses
+1 Les dépenses de l’association sont faites sur la base du budget ou d’une
+décision spéciale de l’assemblée des délégués.
+2 Doivent faire l’objet d’une décision spéciale de l’assemblée des délégués :
 
 a) les dépenses d’investissement, les crédits supplémentaires qui s’y
 rapportent, ainsi que la couverture de ces dépenses ;
@@ -2146,13 +2133,9 @@ d) des participations au sens de l’article 121 al. 2 ;
 e) une modification des statuts.
 Art. 123b bb) Procédure
 1 La demande d’initiative, puis les listes de signatures sont déposées au
-
 secrétariat communal du lieu où l’association a son siège.
-
 2 Les listes de signatures sont vérifiées conformément aux règles prévues en
-
 matière de referendum facultatif (art. 123d al. 2 et 3).
-
 Art. 123c cc) Règles communes
 1 Le scrutin doit se dérouler simultanément dans toutes les communes
 membres.
@@ -2162,10 +2145,6 @@ citoyens votants et des communes.
 applicables par analogie. Les tâches attribuées par celle-ci au conseil
 communal sont exercées par le comité de direction, et celles qui sont
 confiées au conseil général sont exercées par l’assemblée des délégués.
-Art. 123d iter) Referendum
-aa) Facultatif
-1 Le dixième du total des citoyens actifs des communes membres ou les
-conseils communaux du quart des communes membres peuvent demander
 
 41
 
@@ -2173,6 +2152,10 @@ Communes – L
 
 140.1
 
+Art. 123d iter) Referendum
+aa) Facultatif
+1 Le dixième du total des citoyens actifs des communes membres ou les
+conseils communaux du quart des communes membres peuvent demander
 qu’une décision de l’assemblée des délégués soit soumise au vote des
 citoyens lorsqu’elle a pour objet :
 a) une dépense nette supérieure au montant fixé dans les statuts ;
@@ -2210,29 +2193,22 @@ j) Organe de révision
 
 Les articles 98 à 98f sont applicables par analogie à la révision des comptes
 de l’association.
-Art. 125
-
-k) Rapport de gestion
-
-Le comité de direction établit un rapport de gestion, qu’il présente à
-l’assemblée des délégués en même temps que les comptes.
-
-1
-
 42
 
 Communes – L
 
 140.1
 
+Art. 125 k) Rapport de gestion
+1 Le comité de direction établit un rapport de gestion, qu’il présente à
+l’assemblée des délégués en même temps que les comptes.
 2 Le rapport de gestion est transmis à l’organe de révision pour information
-
 et soumis à l’assemblée des délégués pour approbation. Il est communiqué
 aux communes membres.
 3…
 
 Art. 125a kbis) Information et consultation de la population
-Les assemblées communales ou conseils généraux des communes
+1 Les assemblées communales ou conseils généraux des communes
 membres sont régulièrement informés des activités de l’association par les
 conseils communaux.
 2 L’information du public et des médias sur ces activités est assurée en
@@ -2242,12 +2218,7 @@ la population.
 3 Les citoyens actifs des communes membres peuvent être invités par le
 conseil communal ou le comité de direction à lui adresser, dans un délai
 déterminé, leur avis en relation avec ces activités.
-1
-
-Art. 126
-
-1) Autres règles
-
+Art. 126 1) Autres règles
 Les dispositions de la présente loi relatives au personnel communal (art. 69
 à 76), à la représentation (art. 83), au secret de fonction (art. 83b), à la
 responsabilité civile (art. 83c), aux actes communaux (art. 84 à 86), aux
@@ -2272,48 +2243,51 @@ aa) Cas
 1 L’association est dissoute conformément aux statuts ou par décision
 unanime des communes membres. La décision de dissolution est soumise à
 la Direction en charge des communes 1) pour approbation.
-2 Pour des motifs d’intérêt public majeur, le Conseil d’Etat peut dissoudre
-une association, après avoir entendu les intéressés et pris l’avis du préfet.
-1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 43
 
-140.1
-
 Communes – L
 
-Art. 129 bb) Effets
-1 L’association dissoute entre en liquidation, à moins que ses biens ne
+140.1
+
+2 Pour des motifs d’intérêt public majeur, le Conseil d’Etat peut dissoudre
+
+une association, après avoir entendu les intéressés et pris l’avis du préfet.
+1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
+
+Art. 129
+
+bb) Effets
+
+L’association dissoute entre en liquidation, à moins que ses biens ne
 soient repris par une commune membre ou par un tiers. Les dettes non
 couvertes passent aux communes et sont réparties entre elles conformément
 aux statuts.
 2 L’association cesse d’exister avec l’approbation, par le Conseil d’Etat, de
 la reprise ou de la liquidation. L’arrêté d’approbation est publié dans la
 Feuille officielle.
+1
+
 Art. 130
 
 o) Surveillance
 
 …
-Art. 131 p) Voies de droit
+Art. 131
+
+p) Voies de droit
+
 1 Les dispositions du chapitre IX sur les voies de droit sont applicables par
+
 analogie aux associations de communes.
 2 Toutefois, lorsque les parties ne sont pas du même district, un suppléant,
 désigné par le Conseil d’Etat parmi les préfets des autres districts, statue.
-Art. 132
 
-Collaboration avec des communes d’autres cantons
-
+Art. 132 Collaboration avec des communes d’autres cantons
 1 Le Conseil d’Etat encourage la collaboration intercommunale avec des
-
 communes d’autres cantons.
-
-2 Il convient avec les cantons intéressés des
-
+2 Il convient avec les cantons intéressés des règles applicables et approuve
 les accords de collaboration.
-
-règles applicables et approuve
-
 CHAPITRE VII
 Fusion de communes
 Art. 133
@@ -2328,7 +2302,6 @@ La fusion avec une ou plusieurs communes peut être demandée par l’Etat,
 l’assemblée communale sur l’initiative d’un citoyen (art. 17 al. 1), le
 conseil général sur l’initiative de l’un de ses membres (art. 51bis et 17 al. 1),
 le conseil communal ou le dixième des citoyens actifs.
-
 44
 
 Communes – L
@@ -2679,7 +2652,9 @@ respectivement au conseil communal, au conseil général ou au comité de
 direction d’exercer les compétences qui lui sont dévolues.
 Art. 150a b) Mesures
 1 Le syndic peut, dans sa sphère de compétences, prendre notamment les
+
 mesures suivantes :
+
 a) ordonner une enquête administrative ;
 b) après l’avoir entendu, décharger un conseiller communal d’un dossier
 ou de tout ou partie de son domaine de responsabilités, le temps de
@@ -2821,6 +2796,7 @@ c) Décision du préfet
 
 juridiction administrative. Ce recours peut aussi être interjeté par le conseil
 communal.
+
 Art. 156
 
 d) Procédure
@@ -2888,7 +2864,6 @@ a) de la loi sur l’exercice des droits politiques
 La loi du 18 février 1976 sur l’exercice des droits politiques est modifiée
 comme il suit :
 …
-
 Art. 170
 
 b) de la loi sur les impôts communaux et paroissiaux

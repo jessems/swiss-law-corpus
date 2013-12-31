@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/24313/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -28,6 +28,7 @@ Begriff der Gemeinde
 
 Die Gemeinde ist eine autonome Gebietskörperschaft des öffentlichen
 Rechts.
+
 1
 
 2 Sie sorgt im örtlichen Bereich für das Gemeinwohl.
@@ -1287,6 +1288,7 @@ Art. 75bis Datenschutz
 Organe der Gemeinden dürfen Daten über einen Mitarbeiter nur
 bearbeiten, soweit diese für die Begründung und die Verwaltung des
 Dienstverhältnisses erforderlich sind.
+
 1 Die
 
 2 Es gelten die Bestimmungen des Gesetzes über den Datenschutz.
@@ -1496,7 +1498,6 @@ Gemeinden – G
 den Kostenpflichtigen übermässig belasten würden. Beim Erlass kann
 vorbehalten werden, dass der Betrag eingefordert wird, wenn der Schuldner
 später zu hinreichenden Mitteln gelangt.
-
 Art. 86b c) Verrichtung einer gemeinnützigen Arbeit
 Die Gemeinde erlässt die notwendigen Bestimmungen über die Verrichtung
 der gemeinnützigen Arbeit.
@@ -1507,6 +1508,7 @@ der öffentlichen Haushalte
 Bei der Erstellung ihres Voranschlags und der Rechnungsführung wenden
 die Gemeinden die vom Staatsrat festgelegten Grundsätze des
 Rechnungswesens der öffentlichen Haushalte an.
+
 Art. 86d
 
 Finanzplan
@@ -2142,12 +2144,19 @@ aa) Bestand
 1
 Die Delegiertenversammlung setzt sich aus Vertretern jeder
 Verbandsgemeinde zusammen.
-2 Die Statuten bestimmen die Zahl der Delegierten und die Anzahl Stimmen
-je Delegierten, insbesondere unter Berücksichtigung der Bevölkerungszahl
-und der Bedeutung des Unternehmens für die einzelnen Gemeinden, Ein
-Delegierter darf jedoch nicht über mehr als fünf Stimmen verfügen.
+2 Die Statuten bestimmen die Verteilung der Stimmen unter den
+Mitgliedgemeinden,
+insbesondere
+unter
+Berücksichtigung
+der
+Bevölkerungszahl und der Bedeutung des Unternehmens für die einzelnen
+Gemeinden. Sie bestimmen weiter die Zahl der Delegierten je Gemeinde
+und gegebenenfalls die Anzahl Stimmen je Delegierten. Ohne
+anderslautende Angaben verfügt jeder Delegierte über eine Stimme.
 3 Keine Gemeinde darf über mehr als die Hälfte der Stimmen verfügen.
 4 Der Gemeinderat ernennt die Delegierten grundsätzlich aus seiner Mitte.
+
 Das Mandat der Delegierten kann sich über eine Legislaturperiode oder
 über einen kürzeren Zeitraum erstrecken. Bei der Ausübung ihres Amtes,
 insbesondere wenn neue Investitionsausgaben beschlossen werden, richten
@@ -2162,11 +2171,15 @@ verlieren ihre Eigenschaft als Delegierte.
 6
 Der Präsident des Vorstandes kann ebenfalls Präsident der
 Delegiertenversammlung sein, wenn die Statuten dies vorsehen.
+Art. 116
 
-Art. 116 bb) Befugnisse
+bb) Befugnisse
+
 1 Die Delegiertenversammlung konstituiert sich für die Legislaturperiode,
+
 indem sie, vorbehaltlich statutarischer Bezeichnungen, ihren Präsidenten,
 ihren Vizepräsidenten und ihren Sekretär wählt.
+
 2 Der Delegiertenversammlung stehen folgende Befugnisse zu:
 
 a) Sie wählt den Präsidenten und die übrigen Mitglieder des Vorstandes.
@@ -2176,35 +2189,30 @@ c) Sie bewilligt die Investitionsausgaben und die diesbezüglichen
 Zusatzkredite und beschliesst die Deckung dieser Ausgaben.
 d) Sie bewilligt die im Voranschlag nicht vorgesehenen Ausgaben.
 e) Sie erlässt die Reglemente.
-ebis) Sie genehmigt die gemäss Artikel 112 Abs. 2 abgeschlossenen
-Verträge.
 40
-
-140.1
 
 Gemeinden – G
 
-f) Sie beschliesst
+140.1
+
+ebis) Sie genehmigt die gemäss Artikel 112 Abs. 2 abgeschlossenen
+Verträge.
+f) Sie beschliesst Statutenänderungen und die Aufnahme neuer
 Mitglieder.
-
-Statutenänderungen
-
-und
-
-die
-
-Aufnahme
-
-neuer
-
 g) Sie wählt die Revisionsstelle.
 h) Sie beaufsichtigt die Verwaltung des Verbandes.
 3 ...
 
-Art. 117 cc) Sitzungen und Beratungen
+Art. 117
+
+cc) Sitzungen und Beratungen
+
 1 Die Delegiertenversammlung ist nur beschlussfähig, wenn die Mehrheit
+
 der Stimmen vertreten ist.
+
 1bis Die Bestimmungen über den Ausstand eines Mitglieds (Art. 21) und
+
 über die Öffentlichkeit der Sitzungen (Art. 9bis) der Gemeindeversammlung
 sowie die Bestimmungen über die Bekanntmachung der Sitzungen und den
 öffentlichen Charakter der Dokumente des Generalrats (Art. 38 Abs. 4)
@@ -2238,15 +2246,17 @@ aussen.
 vor und vollzieht ihre Beschlüsse.
 3 Er stellt das Verbandspersonal an und überwacht seine Tätigkeit.
 4 Er übt die Befugnisse aus, die ihm durch die Statuten übertragen werden,
-
 und nimmt die Aufgaben wahr, die nicht einem anderen Organ obliegen.
-5 Er kann Entscheidungsbefugnisse nur delegieren, wenn die Statuten es
-vorsehen.
+
 41
 
 Gemeinden – G
 
 140.1
+
+5 Er kann Entscheidungsbefugnisse nur delegieren, wenn die Statuten es
+
+vorsehen.
 
 Art. 120 cc) Sitzungen
 Die Bestimmungen über die Gemeinderatssitzungen (Art. 62-66) und die
@@ -2270,6 +2280,7 @@ h) Voranschlag und Rechnung
 
 1 Der Vorstand erstellt jährlich einen Voranschlag und eine Jahresrechnung.
 1bis Der Voranschlag und die Rechnung der Mehrzweckverbände weisen
+
 Aufwand und Ertrag jeder Aufgabe gesondert aus. Die gemeinschaftlichen
 Kosten und die Kreditkosten werden jeder Aufgabe nach einem in den
 Statuten festgelegten Schlüssel belastet.
@@ -2282,7 +2293,6 @@ und 95 gelten sinngemäss.
 3 Der Voranschlag und die Jahresrechnung sind den Mitgliedgemeinden
 zuzustellen; die Zustellung des Voranschlages hat vor November zu
 erfolgen.
-
 Art. 123
 
 i) Ausgaben
@@ -2296,13 +2306,15 @@ eines besonderen Beschlusses der Delegiertenversammlung getätigt.
 a) die Investitionsausgaben, die diesbezüglichen Zusatzkredite sowie die
 Deckung dieser Ausgaben;
 b) die im Voranschlag nicht vorgesehenen Ausgaben.
-3 Unter Vorbehalt besonderer Statutenbestimmungen sind die Artikel 90
-und 91 sinngemäss anwendbar.
 42
 
 Gemeinden – G
 
 140.1
+
+3 Unter Vorbehalt besonderer Statutenbestimmungen sind die Artikel 90
+
+und 91 sinngemäss anwendbar.
 
 Art. 123a ibis) Initiative
 aa) Fälle
@@ -2341,16 +2353,17 @@ aa) Fakultatives Referendum
 Gemeinderäte eines Viertels der Verbandsgemeinden können verlangen,
 dass ein Beschluss der Delegiertenversammlung den Aktivbürgern zur
 Abstimmung unterbreitet wird, wenn er folgende Bereiche betrifft:
-a) eine Nettoausgabe, die den in den Statuten festgelegten Betrag
-übersteigt;
-b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche
-Ausgabe nach sich ziehen könnten;
+
 43
 
 Gemeinden – G
 
 140.1
 
+a) eine Nettoausgabe, die den in den Statuten festgelegten Betrag
+übersteigt;
+b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche
+Ausgabe nach sich ziehen könnten;
 c) die Annahme, Aufhebung oder Änderung eines allgemeinverbindlichen
 Reglements.
 2 Das Referendumsbegehren wird innert 60 Tagen seit der Veröffentlichung
@@ -2379,33 +2392,29 @@ des doppelten Mehrs der Stimmenden und der Gemeinden.
 der politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz
 über die politischen Rechte übertragenen Aufgaben werden vom Vorstand
 wahrgenommen.
-Art. 124
-
-j) Revisionsstelle
-
+Art. 124 j) Revisionsstelle
 Die Artikel 98–98f gelten sinngemäss für die Rechnungsprüfung des
 Verbandes.
-Art. 125
-
-k) Rechenschaftsbericht
-
-Der Vorstand hat einen Rechenschaftsbericht abzufassen, den er
+Art. 125 k) Rechenschaftsbericht
+1 Der Vorstand hat einen Rechenschaftsbericht abzufassen, den er
 gleichzeitig mit der Jahresrechnung der Delegiertenversammlung vorlegt.
-2 Der Rechenschaftsbericht wird der Revisionsstelle zur Information
-zugestellt und der Delegiertenversammlung zur Genehmigung unterbreitet.
-Er wird den Mitgliedgemeinden zugestellt.
-1
-
-3…
-
 44
 
 Gemeinden – G
 
 140.1
 
+Der Rechenschaftsbericht wird der Revisionsstelle zur Information
+zugestellt und der Delegiertenversammlung zur Genehmigung unterbreitet.
+Er wird den Mitgliedgemeinden zugestellt.
+
+2
+
+3…
+
 Art. 125a kbis) Information und Konsultation der Bevölkerung
 1 Die Gemeindeversammlungen oder Generalräte der Mitgliedgemeinden
+
 werden von den Gemeinderäten regelmässig über die Verbandstätigkeit
 informiert.
 2 Die Information der Öffentlichkeit und der Medien über diese Tätigkeit
@@ -2445,20 +2454,15 @@ Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und
 die Ansicht des Oberamtmannes eingeholt hat.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
-Art. 129
-
-bb) Folgen
-
-1 Der aufgelöste Verband tritt in Liquidation, ausser wenn sein Vermögen
-
-von einer Mitgliedgemeinde oder einem Dritten übernommen wird. Die
-
 45
 
 Gemeinden – G
 
 140.1
 
+Art. 129 bb) Folgen
+1 Der aufgelöste Verband tritt in Liquidation, ausser wenn sein Vermögen
+von einer Mitgliedgemeinde oder einem Dritten übernommen wird. Die
 ungedeckten Schulden gehen auf die Gemeinden über und werden gemäss
 den Statuten unter ihnen verteilt.
 2 Mit der Genehmigung der Übernahme oder der Liquidation durch den
@@ -2545,7 +2549,6 @@ Ausnahme der Bestimmungen über die Weiterleitung und Gültigerklärung
 der Initiative anwendbar.
 Art. 134d e) Gemeinsame Bestimmungen
 1 In jedem Fusionsprojekt muss der Fusionsperimeter bezeichnet werden.
-
 2 Betrifft der Zusammenschluss mehr als zwei Gemeinden und stimmt nur
 ein Teil von ihnen dem Zusammenschluss im Grundsatz zu, so wird das
 Fusionsverfahren unterbrochen.
@@ -2946,7 +2949,7 @@ d) die Akten an den Staatsrat weiterleiten, wenn eine der vorgesehenen
 Massnahmen in den Zuständigkeitsbereich dieser Behörde fällt;
 e) die Kosten für das Eingreifen der Aufsichtsbehörde festlegen.
 Art. 151d e) Massnahmen des Amts und der Direktion
-1 In seinem Zuständigkeitsbereich kann das Amt für Gemeinden die
+In seinem Zuständigkeitsbereich kann das Amt für Gemeinden die
 gleichen Massnahmen treffen, wie sie dem Oberamtmann in Artikel 151
 Abs. 1 übertragen werden. Es kann der für die Gemeinden zuständigen
 Direktion andere in den Artikeln 151 Abs. 2–151c vorgesehene
@@ -2954,6 +2957,8 @@ Massnahmen vorschlagen.
 2 Die für die Gemeinden zuständige Direktion kann die gleichen
 Massnahmen treffen, wie sie der Oberamtmann gemäss den Artikeln 151
 Abs. 2–151c ergreifen kann.
+1
+
 Art. 151e f) Massnahmen des Staatsrats
 Zusätzlich zu den Massnahmen, die in den Zuständigkeitsbereich des
 Oberamtmanns fallen, kann der Staatsrat nach Abschluss der Untersuchung
@@ -3197,9 +3202,14 @@ Gemeinden – G
 140.1
 
 …
-Art. 183 Aufhebung
+Art. 183
+
+Aufhebung
+
 1 Das Gesetz vom 19. Mai 1894 über die Gemeinden und Pfarreien wird
+
 aufgehoben.
+
 2 Ferner werden aufgehoben:
 
 a) die Gesetze vom 7. Mai 1864 und vom 26. Mai 1879 über die
