@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.100"
 title: "Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85205/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17281"
 format: "pdf-layout"
 ---
@@ -47,9 +47,7 @@ Das zuständige Amt vollzieht die Landwirtschaftsgesetzgebung, soweit dieses Ges
 
 # II. Produktion und Absatz
 
-###### § 5 1. Qualitätsförderung
-
-Der Kanton unterhält im Auftrag des Bundes zusammen mit den Organisationen der Produzenten und Produzentinnen oder der entsprechenden Branche Qualitätssicherungsdienste und beteiligt sich an deren Finanzierung (Art. 11 LwG).
+###### § 5[^7]
 
 ###### § 6 2. Innovationsförderung und Selbsthilfe
 
@@ -73,7 +71,7 @@ Der Kanton unterhält im Auftrag des Bundes zusammen mit den Organisationen der 
 
 Zum Schutz und zur Pflege der Kulturlandschaft richtet der Kanton Beiträge aus für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen von mehr als 50 Prozent Neigung.
 
-###### § 9[^7] 5. Tierzucht
+###### § 9[^8] 5. Tierzucht
 
 <sup>1</sup> Er unterstützt die Durchführung von Ausstellungen und Wettbewerben der Gattungen Rindvieh, Ziege und Schaf, die der Verbesserung der Zuchtqualität dienen.
 
@@ -89,21 +87,21 @@ Der Regierungsrat kann Vorschriften über die standortgerechte, umweltschonende 
 
 <sup>2</sup> Er kann Eigentümer angemessen entschädigen, wenn Gegenstände infolge behördlich angeordneter Abwehrmassnahmen oder durch Desinfektion oder ähnliche Vorkehrungen in ihrem Wert verringert oder vernichtet werden (Art. 156 LwG).
 
-###### § 12 8. Ökologische Ausgleichsflächen
+###### § 12[^9] 8. Vernetzung von Biodiversitätsförderflächen
 
-Der Kanton leistet ergänzende Beiträge an Massnahmen zur Förderung der ökologischen Ausgleichsflächen (Art. 76 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
+Der Kanton leistet ergänzende Beiträge zur Vernetzung von Biodiversitätsförderflächen (Art. 73 Abs. 3 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
 
-###### § 12a[^8] 8a. Nachhaltige Nutzung natürlicher Ressourcen
+###### § 12a[^10]
 
-<sup>1</sup> Der Kanton unterstützt regionale und branchenspezifische Projekte zur Verbesserung der Nachhaltigkeit in der Nutzung natürlicher Ressourcen (Art. 77a LwG), sofern der Bund eine finanzielle Leistung erbringt.
+###### § 12b[^11] 8b. Landschaftsqualität
 
-<sup>2</sup> Die Höhe der Beiträge richtet sich nach der ökologischen und agronomischen Wirkung des Projekts, namentlich der Steigerung der Effizienz im Einsatz von Stoffen und Energie oder der Verminderung von Schadstoffemissionen.
+<sup>1</sup> Der Kanton leistet ergänzende Beiträge zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften (Art. 74 Abs. 3 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
 
-<sup>3</sup> Die Gesamtleistungen von Bund und Kanton decken höchstens die anrechenbaren Kosten für die Realisierung der Projekte und Massnahmen (Art. 77b LwG).
+<sup>2</sup> Der Regierungsrat regelt in der Vollzugsverordnung die Festlegung der Ziele und Massnahmen sowie den Abschluss von Bewirtschaftungsvereinbarungen (Art. 74 Abs. 2 Bst. a und b LwG).
 
 ###### § 13 9. Förderung der Wasserqualität
 
-<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^9]).
+<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^12]).
 
 <sup>2</sup> Die Beiträge werden an Einzelmassnahmen oder Massnahmenkonzepte geleistet, die auf einer zweckmässigen Planung beruhen, einen sachgemässen Gewässerschutz gewährleisten, dem Stand der Technik entsprechen und wirtschaftlich nicht tragbar sind.
 
@@ -113,9 +111,13 @@ Der Kanton leistet ergänzende Beiträge an Massnahmen zur Förderung der ökolo
 
 Der Kanton leistet ergänzende Beiträge an Marktentlastungsmassnahmen (Art. 13 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
 
+###### § 14a[^13] 11. Pflicht zur Duldung der Bewirtschaftung von Brachland
+
+Der Regierungsrat regelt die Pflicht zur Duldung der Bewirtschaftung von Brachland (Art. 165b LwG).
+
 # III. Soziale Begleitmassnahmen
 
-###### § 15[^10] Betriebshilfe
+###### § 15[^14] Betriebshilfe
 
 <sup>1</sup> Der Kanton gewährt Betriebshilfe als zinslose Darlehen nach der Bundesgesetzgebung (Art. 78 ff. LwG), um:
 
@@ -172,21 +174,21 @@ Die Bezirke richten einen Beitrag aus, der einem Drittel der Leistung des Kanton
 
 # VI. Bäuerliches Bodenrecht
 
-###### § 22[^11] 1. Geltungsbereich
+###### § 22[^15] 1. Geltungsbereich
 
 <sup>1</sup> Das Bundesgesetz über das bäuerliche Bodenrecht (BGBB) gelangt nicht zur Anwendung auf Anteils- und Nutzungsrechte an Allmenden, Alpen, Wald und Weiden, die im Eigentum von Allmendgenossenschaften, Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen, es sei denn, diese Rechte gehören zu einem landwirtschaftlichen Gewerbe (Art. 5 Bst. b BGBB).
 
-<sup>2</sup> Landwirtschaftliche Betriebe im Berggebiet gemäss Art. 1 Abs. 3 der Verordnung über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen vom 7. Dezember 1998[^12] sind den Bestimmungen über die landwirtschaftlichen Gewerbe unterstellt, sofern für ihre Bewirtschaftung mindestens 0.75 Standardarbeitskräfte (SAK) nötig sind (Art. 5 Bst. a BGBB[^13]).
+<sup>2</sup> Landwirtschaftliche Betriebe im Berggebiet gemäss Art. 1 Abs. 3 der Verordnung über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen vom 7. Dezember 1998[^16] sind den Bestimmungen über die landwirtschaftlichen Gewerbe unterstellt, sofern für ihre Bewirtschaftung mindestens 0.75 Standardarbeitskräfte (SAK) nötig sind (Art. 5 Bst. a BGBB[^17]).
 
 ###### § 23 2. Kantonale Steuerkommission
 
-Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^14] über das Einspracheverfahren gelten sinngemäss.
+Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^18] über das Einspracheverfahren gelten sinngemäss.
 
 ###### § 24 3. Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt Beschwerden gegen Einspracheentscheide der kantonalen Steuerkommission und gegen Verfügungen der Bewilligungsbehörde gemäss Art. 90 Bst. a BGBB.
 
-###### § 25[^15] 4. Einzelrichter
+###### § 25[^19] 4. Einzelrichter
 
 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten über das Kaufs- und Vorkaufsrecht der Verwandten (Art. 25 und 42 BGBB) sowie das Vorkaufsrecht des Pächters (Art. 47 BGBB).
 
@@ -224,7 +226,7 @@ Das Bundesgesetz über die landwirtschaftliche Pacht (LPG) gilt für die Pacht v
 
 Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen der Bewilligungsbehörde.
 
-###### § 31[^16] 4. Einzelrichter
+###### § 31[^20] 4. Einzelrichter
 
 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten aus Verträgen über die landwirtschaftliche Pacht und Begehren um Erstreckung des Pachtverhältnisses (Art. 15 Abs. 3 und 26 LPG).
 
@@ -232,7 +234,7 @@ Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten aus Verträgen übe
 
 ###### § 32 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege[^17] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^18]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz[^21] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^22]
 
 <sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechtes bleiben vorbehalten.
 
@@ -250,7 +252,7 @@ Beiträge werden gekürzt oder verweigert, wenn der Leistungsempfänger dieses G
 
 <sup>4</sup> Muss der Kanton dem Bund Beiträge wegen grober Vernachlässigung der Bewirtschaftung oder des Unterhalts sowie unsachgemässer Pflege zurückerstatten (Art. 103 Abs. 2 LwG), tritt er im Zeitpunkt der Rückzahlung in die Ansprüche des Bundes gegen den Leistungsempfänger ein.
 
-###### § 35[^19] 4. Strafbestimmung
+###### § 35[^23] 4. Strafbestimmung
 
 Mit Busse bis Fr. 40 000.-- wird bestraft, wer:
 
@@ -277,16 +279,16 @@ Der Elementarschadenfonds und der Landwirtschaftsfonds werden mit Inkrafttreten 
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^20]
-- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^21]
-- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^22]
-- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^23]
+- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^24]
+- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^25]
+- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^26]
+- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^27]
 
-###### § 40[^24] 5. Änderung bisherigen Rechts
+###### § 40[^28] 5. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^25]
+- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^29]
 
 § 2 Abs. 1
 
@@ -294,15 +296,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 17 Abs. 3 wird aufgehoben
 
-- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^26]
+- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^30]
 
 §§ 1 – 4 werden aufgehoben
 
-- c) Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV) vom 21. April 2004:[^27]
+- c) Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV) vom 21. April 2004:[^31]
 
 § 1 Abs. 2
 
-<sup>2</sup> Als landwirtschaftlich gilt ein Grundstück, wenn es in den Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 fällt. Die Zuordnung in landwirtschaftliche Grundstücke und landwirtschaftliche Gewerbe erfolgt analog Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22 Abs. 2 des Gesetzes über die Landwirtschaft (LG) vom 26. November 2003. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.[^28]
+<sup>2</sup> Als landwirtschaftlich gilt ein Grundstück, wenn es in den Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 fällt. Die Zuordnung in landwirtschaftliche Grundstücke und landwirtschaftliche Gewerbe erfolgt analog Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22 Abs. 2 des Gesetzes über die Landwirtschaft (LG) vom 26. November 2003. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.[^32]
 
 § 12 Bst. a (Eigentümer, welche die landwirtschaftliche Liegenschaft mit der Absicht der regelmässigen Gewinnerzielung selber bewirtschaften und denen gemäss eidg. Schätzungsanleitung Normalbedarf an Wohnraum zusteht, haben Anspruch auf einen landwirtschaftlichen Eigenmietwert der gesamten Betriebsleiterwohnung, wenn)
 
@@ -316,49 +318,58 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Eine landwirtschaftliche Nutzung der Grundstücke im Sinne von § 42 Abs. 2 StG liegt vor, wenn die Voraussetzungen eines landwirtschaftlichen Gewerbes erfüllt sind (Art. 7 BGBB sowie § 22 Abs. 2 LG).
 
-###### § 40a[^29] 5a. Übergangsbestimmung zur Änderung vom 21. Oktober 2009
+###### § 40a[^33] 5a. Übergangsbestimmung zur Änderung vom 21. Oktober 2009
 
 Die Übergangsbestimmungen in Art. 94 und 95 BGBB gelten sinngemäss auch für die Änderung vom 21. Oktober 2009 dieses Gesetzes.
 
-###### § 41 6. Anpassung an Änderungen des Bundesrechts
+###### § 40b[^34] 5b. Übergangsbestimmung zur Änderung vom 16. April 2014
 
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den Änderungen des Bundesrechts anzupassen.
+§ 12a wird per 1. Januar 2016 aufgehoben.
 
-###### § 42 7. Inkrafttreten
+###### § 41[^35]
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+###### § 42[^36] 7. Referendum, Publikation, Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^30]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^37] Er wird mit dem Vollzug beauftragt.
 
-[^1]: GS 20-452 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115c), vom 21. Oktober 2009 (GS 22-78) und vom 18. November 2009 (Justizverordnung, GS 22-82y).
+[^1]: GS 20-452 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115c), vom 21. Oktober 2009 (GS 22-78), vom 18. November 2009 (Justizverordnung, GS 22-82y), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ad) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 16. April 2014 (GS 24-5).
 [^2]: Angenommen in der Volksabstimmung vom 8. Februar 2004 mit 27 608 Ja gegen 10 805 Nein (Abl 2004 237).
 [^3]: SR 910.1.
 [^4]: SR 211.412.11.
 [^5]: SR 221.213.2.
 [^6]: Abs. 2 in der Fassung vom 28. März 2007.
-[^7]: Abs. 1 in der Fassung vom 28. März 2007 aufgehoben. Bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
-[^8]: Neu eingefügt am 21. Oktober 2009.
-[^9]: SR 814.2.
-[^10]: Abs. 2 in der Fassung vom 21. Oktober 2009. Bisheriger Abs. 2 wird zu Abs. 3.
-[^11]: Abs. 2 neu eingefügt am 21. Oktober 2009.
-[^12]: SR 912.1.
-[^13]: SR 211.412.11.
-[^14]: SRSZ 172.200.
-[^15]: Fassung vom 18. November 2009.
-[^16]: Fassung vom 18. November 2009.
-[^17]: SRSZ 234.110.
-[^18]: SRSZ 173.111.
-[^19]: Fassung vom 21. Oktober 2009.
-[^20]: GS 16-740.
-[^21]: GS 16-829.
-[^22]: GS 18-30.
-[^23]: GS 17-31.
-[^24]: Bst. c neu eingefügt am 21. Oktober 2009.
-[^25]: SRSZ 312.310.
-[^26]: SRSZ 312.220.
-[^27]: SRSZ 172.220.
-[^28]: SRSZ 172.200.
-[^29]: Neu eingefügt am 21. Oktober 2009.
-[^30]: 1. Januar 2005 (Abl 2004 1834). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398), vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^7]: Aufgehoben am 16. April 2014.
+[^8]: Abs. 1 in der Fassung vom 28. März 2007 aufgehoben. Bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
+[^9]: Überschrift und Absatz in der Fassung vom 16. April 2014.
+[^10]: Aufgehoben am 16. April 2014.
+[^11]: Neu eingefügt am 16. April 2014.
+[^12]: SR 814.2.
+[^13]: Neu eingefügt am 16. April 2014.
+[^14]: Abs. 2 in der Fassung vom 21. Oktober 2009. Bisheriger Abs. 2 wird zu Abs. 3.
+[^15]: Abs. 2 neu eingefügt am 21. Oktober 2009.
+[^16]: SR 912.1.
+[^17]: SR 211.412.11.
+[^18]: SRSZ 172.200.
+[^19]: Fassung vom 18. November 2009.
+[^20]: Fassung vom 18. November 2009.
+[^21]: SRSZ 234.110.
+[^22]: SRSZ 173.111.
+[^23]: Fassung vom 21. Oktober 2009.
+[^24]: GS 16-740.
+[^25]: GS 16-829.
+[^26]: GS 18-30.
+[^27]: GS 17-31.
+[^28]: Bst. c neu eingefügt am 21. Oktober 2009.
+[^29]: SRSZ 312.310.
+[^30]: SRSZ 312.220.
+[^31]: SRSZ 172.220.
+[^32]: SRSZ 172.200.
+[^33]: Neu eingefügt am 21. Oktober 2009.
+[^34]: Neu eingefügt am 16. April 2014.
+[^35]: Aufgehoben am 25. September 2013.
+[^36]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^37]: 1. Januar 2005 (Abl 2004 1834); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 16. April 2014 am 1. Januar 2014 (Abl 2014 2066) in Kraft getreten.
