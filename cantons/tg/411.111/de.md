@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/623/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 01.01.2012)
+vom 11.12.2007 (Stand 01.01.2014)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -145,6 +145,7 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 - 1. Kindergarten 20;
 - 2. Regelklasse 24;
+- 2a. \* Basisstufe 26;
 - 3. Einschulungsklasse 12;
 - 4. Sonderklasse 11;
 - 5. Werken, Textilarbeit, Hauswirtschaftsunterricht an Regelklassen 12;
@@ -229,6 +230,24 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 <sup>2</sup> Die Kinder im ersten Kindergartenjahr werden in der Regel während 20 Lektionen, die anderen während 24 Lektionen pro Woche unterrichtet.
 
+###### § 23a \* Bewilligung einer Basisstufe
+
+<sup>1</sup> Das Gesuch um Bewilligung einer Basisstufe ist von der Schulbehörde bis zum 1. Oktober vor dem geplanten Schuljahresbeginn an das Departement einzureichen. Mit der Einführung der Basisstufe verpflichtet sich die Schulgemeinde, mindestens einen Zyklus durchzuführen. Die Bewilligung erfolgt unbefristet, die Schulgemeinde entscheidet nach Ablauf eines Zyklus über die Fortführung.
+
+<sup>2</sup> Die Bewilligung setzt voraus, dass in Bezug auf einen Schulstandort besondere strukturelle Verhältnisse vorliegen. Diese sind gegeben, wenn ohne die Einführung der Basisstufe der Schulstandort aus betriebswirtschaftlicher Sicht nicht betrieben werden könnte. Als Schulstandort gilt auch eine Tagesschule.
+
+<sup>3</sup> Dem Gesuch ist ein pädagogisches Konzept Basisstufe beizufügen, welches Modell, Organisation, Personal, Infrastruktur und Information regelt.
+
+<sup>4</sup> Die Kindergarten- und Primarstufe muss mit einem Pensum von je mindestens 60 % vertreten sein.
+
+###### § 23b \* Anwendbarkeit der Bestimmungen über den Kindergarten oder die Primarschule
+
+<sup>1</sup> Schülerinnen und Schüler einer Basisstufe werden formell dem ersten oder zweiten Kindergarten oder der Primarschule zugeordnet. Die Zuteilung erfolgt mittels Entscheid der Schulbehörde oder bei einer Kompetenzübertragung der Schulleitung, sofern der Verbleib im Kindergarten zwei Jahre und in der Primarschule bei einer dreijährigen Basisstufe ein oder bei einer vierjährigen Basisstufe zwei Jahre über- oder unterschreitet.
+
+<sup>2</sup> Die maximale Verweildauer beträgt bei der dreijährigen Basisstufe vier, bei der vierjährigen fünf Jahre.
+
+<sup>3</sup> Nach Abschluss der Basisstufe kann ein Kind der Primarschule höchstens einmal die Klasse repetieren.
+
 ## 4.2. Sekundarschule
 
 ###### § 24 Übertritt in die Sekundarschule
@@ -270,7 +289,7 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 <sup>2</sup> Die Schulgemeinde erlässt ein Förderkonzept, welches folgende Bereiche regelt: \*
 
-- 1. \* Zielsetzung und Festlegung der Stütz- und Fördermassnahmen, der sonderpädagogischen Massnahmen sowie der Massnahmen der Begabtenförderung;
+- 1. \* Zielsetzung und Festlegung der sonderpädagogischen Massnahmen sowie der Massnahmen der Begabtenförderung;
 - 2. \* Umgang mit sonderschulbedürftigen Kindern;
 - 3. \* Verfahren und Zuständigkeiten betreffend Anordnung von Massnahmen;
 - 4. \* Zusammenarbeit aller beteiligten Personen;
@@ -289,17 +308,17 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 <sup>1</sup> Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit, Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrperson unentgeltlichen Nachhilfeunterricht.
 
-###### § 31 \* Stütz- und Fördermassnahmen
+###### § 31 \* Niederschwellige sonderpädagogische Massnahmen \*
 
-<sup>1</sup> Stütz- und Fördermassnahmen können für Schülerinnen und Schüler angeordnet werden, welche in einzelnen Bereichen, unter anderem in Folge Fremdsprachigkeit, keine genügende Leistung zu erbringen vermögen. Sie sind in der Regel unentgeltlich.
+<sup>1</sup> Niederschwellige sonderpädagogische Massnahmen können für Schülerinnen und Schüler angeordnet werden, welche in einzelnen Bereichen, unter anderem in Folge Fremdsprachigkeit, keine genügende Leistung zu erbringen vermögen. Sie sind in der Regel unentgeltlich. \*
 
 <sup>2</sup> Sie werden durch Lehrpersonen oder andere geeignete Personen durchgeführt. Deren Rechtsstellung regelt die Schulgemeinde.
 
-###### § 32 \* Sonderpädagogische Massnahmen
+###### § 32 \* Höherschwellige sonderpädagogische Massnahmen \*
 
-<sup>1</sup> Bei besonderem Förder- oder Unterstützungsbedarf im Zusammenhang mit Teilleistungsschwächen wie Lese-, Rechtschreib- und Rechenschwächen, Bewegungsauffälligkeiten, Auffälligkeiten der Sprache und des Sprechens oder Verhaltensschwierigkeiten sind von der Schulbehörde oder der Schulleitung sonderpädagogische Massnahmen zu ergreifen. Sie sind unentgeltlich. \*
+<sup>1</sup> Bei besonderem Förder- oder Unterstützungsbedarf im Zusammenhang mit Teilleistungsschwächen wie Lese-, Rechtschreib- und Rechenschwächen, Bewegungsauffälligkeiten, Auffälligkeiten der Sprache und des Sprechens oder Verhaltensschwierigkeiten sind von der Schulbehörde oder der Schulleitung höherschwellige sonderpädagogische Massnahmen zu ergreifen. Sie sind unentgeltlich. \*
 
-<sup>2</sup> Mit der Durchführung von sonderpädagogischen Massnahmen dürfen nur Fachpersonen mit einer von der EDK oder vom Amt anerkannten Ausbildung beauftragt werden.
+<sup>2</sup> Mit der Durchführung von höherschwelligen sonderpädagogischen Massnahmen dürfen nur Fachpersonen mit einer von der EDK oder vom Amt anerkannten Ausbildung beauftragt werden. \*
 
 <sup>3</sup> … \*
 
@@ -337,7 +356,7 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 <sup>4</sup> … \*
 
-###### § 37 Förderung Hochbegabter
+###### § 37 Förderung von Kindern mit besonderen Begabungen \*
 
 <sup>1</sup> Der Förderung besonders begabter Kinder ist durch eine individuelle Betreuung und durch die Einrichtung spezifischer Programme und Organisationsformen Rechnung zu tragen.
 
@@ -413,14 +432,11 @@ vom 11.12.2007 (Stand 01.01.2012)
 
 # 8. Schlussbestimmungen
 
-###### § 47 Übergangsregelungen
+###### § 47 Übergangsregelung Basisstufe \*
 
-<sup>1</sup> Es gelten folgende Übergangsregelungen:
+<sup>1</sup> Schulen, welche die Basisstufe per 1. August 2014 einführen wollen, reichen ihr Gesuch bis am 10. Januar 2014 ein. Das Departement entscheidet bis Ende Februar 2014. \*
 
-- 1. Die Qualitätsanforderungen gemäss den §§ 7 bis 10 sind spätestens bis Beginn des Schuljahres 2009/2010 zu erfüllen. Eingesetzte Schulleitungen, welche die Anstellungsvoraussetzungen nicht erfüllen, müssen sich bis Beginn des Schuljahres 2009/2010 nachqualifizieren. § 20 Absätze 3 und 4 gelten sinngemäss.
-- 2. Schulgemeinden, die vor dem 1. August 2004 Kindergärten mit weniger als 16 Stunden pro Woche geführt haben, müssen das Pensum bis zum Beginn des Schuljahres 2008/2009 angepasst haben. Das Departement kann für Schulgemeinden, die von dieser Übergangsregelung Gebrauch machen, einen von § 1 Absatz 2 der Beitragsverordnung abweichenden Beitragsfaktor festsetzen.
-- 3. Das Kindergartenobligatorium setzt für Kinder, welche den Kindergarten noch nicht besuchen, aber 2007 vor dem Stichtag gemäss § 37 beziehungsweise § 66 des Gesetzes über die Volksschule vier Jahre alt geworden sind, mit Beginn des Schuljahres 2008/2009 ein.
-- 4. Bewilligungen und Anerkennungen nach bisherigem Recht gelten unter neuem Recht fort, es sei denn, es werde gestützt auf neues Recht im Einzelfall ein anderslautender Entscheid erlassen.
+<sup>2</sup> Die fünf bisherigen Versuchsschulen sind an ihren Standort gebunden und gelten durch den Versuch als bewilligt. \*
 
 ###### § 48 \* Übergangsregelung Förderkonzept
 
@@ -444,12 +460,16 @@ ABl. 50/2007
 | § 4a | 11.03.2008 | 15.03.2008 | eingefügt | 11/2008 |
 | § 5 | 27.09.2011 | 01.01.2012 | aufgehoben | 39/2011 |
 | § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 14 Abs. 1, 2a. | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 16 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 19 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 20 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 22 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
+| § 23a | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
+| § 23b | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 28 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 28 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
+| § 28 Abs. 2, 1. | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 28 Abs. 2, 2. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 3. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 4. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
@@ -457,11 +477,24 @@ ABl. 50/2007
 | § 28 Abs. 2, 6. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 31 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 31 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
+| § 31 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
+| § 32 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 32 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 32 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 32 Abs. 2 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
 | § 32 Abs. 3 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
 | § 36 Abs. 4 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
+| § 37 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 41 | 27.09.2011 | 01.01.2012 | geändert | 39/2011 |
 | § 42 | 27.09.2011 | 01.01.2012 | geändert | 39/2011 |
 | § 43 | 15.09.2009 | 01.01.2010 | geändert | 38/2009 |
+| § 47 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
+| § 47 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 47 Abs. 1, 1. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
+| § 47 Abs. 1, 2. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
+| § 47 Abs. 1, 3. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
+| § 47 Abs. 1, 4. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
+| § 47 Abs. 2 | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 48 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
