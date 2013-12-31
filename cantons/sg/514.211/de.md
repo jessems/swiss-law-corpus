@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.211"
 title: "Gesamtarbeitsvertrag für die Tankstellen-Shops des Kantons St.Gallen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84095/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17027"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesamtarbeitsvertrag
 für die Tankstellen-Shops des Kantons St.Gallen
-vom 1. Januar 20111 (Stand 1. Januar 2011)
+vom 1. Januar 20111 (Stand 1. Januar 2014)
 
 (Die Wahl der weiblichen und männlichen Form in den einzelnen GAV-Kapiteln
 erfolgt alternierend. Es sind immer sowohl Frauen als auch Männer gemeint.)
@@ -50,7 +50,7 @@ Friedenspflicht
 
 1
 
-In Vollzug vom 1. Januar 2011 bis 31. Dezember 2013.
+In Vollzug vom 1. Januar 2011 bis 31. Dezember 2015.
 
 nGS 46–116
 
@@ -399,17 +399,25 @@ Schlichtung von Meinungsverschiedenheiten aus dem GAV
 .2	Ist eine gütliche Einigung unter den Parteien dieses GAV nicht möglich, so kann
 jede Partei das kantonale Einigungsamt als Vermittlungsstelle anrufen.
 
+9
+
+514.211
+
 4
 
 Vertragsdauer
 
 .1	Dieser GAV tritt am 1. Januar 2011 in Kraft und gilt für eine Dauer von 3 Jahren,
-d. h. bis zum 31. Dezember 2013.
+d. h. bis zum 31. Dezember 2013.1
 .2	Jede vertragsschliessende Partei kann mit Wirkung für alle Parteien den Vertrag
 auf 31. Dezember 2013 kündigen. Wird der Vertrag nicht drei Monate vor Ablauf
 schriftlich gekündigt, so gilt er jeweils für ein weiteres Jahr.
 
-9
+1	Die Vertragsdauer wurde durch die Verlängerung vom 29. Oktober 2013 der Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für
+die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004, nGS 2014-019 (sGS 514.21), bis
+31. Dezember 2015 verlängert.
+
+10
 
 514.211
 Anhang 1
@@ -430,4 +438,8 @@ gestellt werden.
 4.	Frauen und Männer, die gleichwertige Arbeit leisten, haben Anspruch auf den
 gleichen Lohn.
 
-10
+11
+
+514.211
+
+12
