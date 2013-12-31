@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945"
 title: "Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD)"
 short: "LPD"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20110101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei dati
 235.1
 
 (LPD)
-del 19 giugno 1992 (Stato 1° gennaio 2011)
+del 19 giugno 1992 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95, 122 e 173 capoverso 2 della Costituzione federale1;2
@@ -89,14 +89,6 @@ Art. 3
 Definizioni
 
 I seguenti termini significano:
-
-4
-5
-6
-7
-
-2
-
 a.
 
 dati personali (dati)4: tutte le informazioni relative a una persona identificata
@@ -152,11 +144,16 @@ legge in senso formale:
 2. decisioni vincolanti per la Svizzera di organizzazioni internazionali e
 accordi internazionali con contenuto normativo approvati dall’Assemblea federale.
 
-k.
+k.7 ...
 
-...7
+4
+5
+6
+7
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+2
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
 (RU 2007 4983; FF 2003 1885).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
@@ -615,8 +612,8 @@ interessata; questo obbligo sussiste anche laddove i dati siano raccolti presso 
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
 (RU 2007 4983; FF 2003 1885).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
 Nuovo testo giusta il n. 3 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
 decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito
 della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
@@ -996,11 +993,11 @@ non hanno più bisogno in modo permanente.
 44
 45
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [(art. 33 LRC; RU 1974 1051).
 RU 1993 2022
 Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
 Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RS 152.3).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
@@ -1096,7 +1093,7 @@ decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell�
 della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
 (RU 2010 3387 3418; FF 2009 5873).
 Abrogato dall’art. 31 della LF del 21 mar. 1997 sulle misure per la salvaguardia della
-sicurezza interna (RU 1998 1546; FF 1994 II 1004).
+sicurezza interna, con effetto dal 1° lug. 1998 (RU 1998 1546; FF 1994 II 1004).
 
 Protezione dei dati. LF
 
@@ -1165,7 +1162,7 @@ zioni da alcuna autorità. È aggregato amministrativamente alla Cancelleria fed
 
 RS 172.021
 Abrogato dal n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
 RS 152.3
@@ -1248,8 +1245,8 @@ quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito d
 cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
 (RU 2010 3387 3418; FF 2009 5873).
 Nuova denominazione giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783). Di detta modifica è stato
-tenuto conto in tutto il presente testo.
+in vigore dal 1° lug. 2006 (RU 2006 2319; FF 2003 1783). Di detta mod. è tenuto conto in
+tutto il presente testo.
 RS 172.021
 
 Protezione dei dati. LF
@@ -1377,7 +1374,7 @@ decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell�
 della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
 (RU 2010 3387 3418; FF 2009 5873).
 Nuovo testo del per. giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RU 2006 2319; FF 2003 1783).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
@@ -1397,23 +1394,9 @@ g.70 assumere i compiti conferitigli dalla legge del 17 dicembre 200471 sulla tr
 
 protezione dei dati, anche se la presente legge non è applicabile in virtù dell’articolo
 2 capoverso 2 lettere c e d. Tali organi possono accordargli accesso ai loro atti.
-Art. 32
+Art. 3272
 
-Compiti nel campo della ricerca medica
-
-1 L’Incaricato consiglia la Commissione peritale del segreto professionale in materia
-
-di ricerca medica (art. 321bis CP72).
-2 Se tale commissione ha autorizzato la divulgazione del segreto professionale, egli
-
-sorveglia il rispetto degli oneri vincolati all’autorizzazione. A tale proposito può
-chiarire i fatti ai sensi dell’articolo 27 capoverso 3.
-3 L’Incaricato può impugnare le decisioni della commissione peritale con ricorso al
-
-Tribunale amministrativo federale.73
-4 L’Incaricato interviene affinché i pazienti siano informati dei loro diritti.
-
-Sezione 6:74 Protezione giuridica
+Sezione 6:73 Protezione giuridica
 Art. 33
 1 La protezione giuridica è retta dalle disposizioni generali sull’amministrazione
 
@@ -1422,30 +1405,7 @@ della giustizia federale.
 
 secondo l’articolo 29 capoverso 1 risulti che le persone interessate rischiano di
 subire un pregiudizio non facilmente riparabile, l’Incaricato può chiedere provvedimenti cautelari al presidente della corte del Tribunale amministrativo federale competente in materia di protezione dei dati. La procedura è retta per analogia dagli
-articoli 79–84 della legge del 4 dicembre 194775 di procedura civile federale.
-
-70
-71
-72
-73
-74
-75
-
-Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008 (RU 2007 4983;
-FF 2003 1885).
-RS 152.3
-RS 311.0
-Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-RS 273
-
-19
-
-235.1
-
-Proprietà intellettuale
+articoli 79–84 della legge del 4 dicembre 194774 di procedura civile federale.
 
 Sezione 7: Disposizioni penali
 Art. 34
@@ -1455,6 +1415,12 @@ e di collaborazione
 
 1 Sono punite, a querela di parte, con la multa le persone private che:
 
+70
+71
+72
+73
+74
+
 a.
 
 contravvengono agli obblighi previsti dagli articoli 8–10 e 14 fornendo intenzionalmente informazioni inesatte o incomplete;
@@ -1463,11 +1429,29 @@ b.
 
 omettono intenzionalmente:
 1. di informare la persona interessata conformemente all’articolo 14 capoverso 1, oppure
-2. di fornire alla persona interessata le informazioni previste dall’articolo 14 capoverso 2.76
 
-2 Sono punite con la multa le persone private che intenzionalmente:77
+Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008 (RU 2007 4983;
+FF 2003 1885).
+RS 152.3
+Abrogato dal n. 1 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, con effetto dal
+1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+RS 273
 
-a.78 omettono di informare l’Incaricato conformemente all’articolo 6 capoverso 3
+19
+
+235.1
+
+Proprietà intellettuale
+
+2.
+
+di fornire alla persona interessata le informazioni previste dall’articolo 14 capoverso 2.75
+
+2 Sono punite con la multa le persone private che intenzionalmente:76
+
+a.77 omettono di informare l’Incaricato conformemente all’articolo 6 capoverso 3
 o di notificare le loro collezioni di dati secondo l’articolo 11a o, in tal ambito, forniscono informazioni inesatte;
 b.
 
@@ -1481,7 +1465,7 @@ Violazione dell’obbligo di discrezione
 
 particolare protezione o profili della personalità, dei quali è venuto a conoscenza
 nell’esercizio di una professione che richiede la conoscenza di tali dati, è punito, a
-querela di parte, con la multa.79
+querela di parte, con la multa.78
 2 È passibile della stessa pena chiunque intenzionalmente rivela in modo illecito dati
 
 personali segreti e degni di particolare protezione o profili della personalità, dei
@@ -1492,8 +1476,20 @@ astretta all’obbligo del segreto o in occasione della sua formazione presso ta
 profili della personalità è punibile anche dopo la cessazione dei rapporti di lavoro o
 di formazione.
 
-76
+Sezione 8: Disposizioni finali
+Art. 36
 
+Esecuzione
+
+1 Il Consiglio federale emana le disposizioni d’esecuzione.
+2 ...79
+3 Esso può prevedere deroghe agli articoli 8 e 9 per quanto concerne le informazioni
+
+fornite dalle rappresentanze diplomatiche e consolari svizzere all’estero.
+4 Esso può inoltre determinare:
+75
+
+76
 77
 78
 79
@@ -1510,22 +1506,12 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 200
 (RU 2007 4983; FF 2003 1885).
 Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Abrogato dall’art. 25 della LF del 26 giu. 1998 sull’archiviazione, con effetto dal
+1° ott. 1999 (RU 1999 2243; FF 1997 II 753).
 
 Protezione dei dati. LF
 
 235.1
-
-Sezione 8: Disposizioni finali
-Art. 36
-
-Esecuzione
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 ...80
-3 Esso può prevedere deroghe agli articoli 8 e 9 per quanto concerne le informazioni
-
-fornite dalle rappresentanze diplomatiche e consolari svizzere all’estero.
-4 Esso può inoltre determinare:
 
 a.
 
@@ -1555,7 +1541,7 @@ Esecuzione da parte dei Cantoni
 
 garantiscano una protezione adeguata, il trattamento di dati personali da parte di
 organi cantonali che agiscono in applicazione del diritto federale è disciplinato dagli
-articoli 1–11a, 16, 17, 18–22 e 25 capoversi 1–3 della presente legge.81
+articoli 1–11a, 16, 17, 18–22 e 25 capoversi 1–3 della presente legge.80
 2 I Cantoni designano un organo incaricato di controllare il rispetto della protezione
 
 dei dati. Sono applicabili per analogia gli articoli 27, 30 e 31.
@@ -1573,13 +1559,16 @@ misure necessarie ad assicurare l’esercizio del diritto d’accesso ai sensi d
 8.
 3 Gli organi federali possono continuare a utilizzare fino al 31 dicembre 2000 le
 
-collezioni di dati esistenti che contengono dati personali degni di particolare prote80
+collezioni di dati esistenti che contengono dati personali degni di particolare protezione o profili della personalità, senza che siano soddisfatte le premesse dell’articolo
+17 capoverso 2.81
+
+80
 81
 
-Abrogato dall’art. 25 della LF del 26 giu. 1998 sull’archiviazione (RU 1999 2243;
-FF 1997 II 753).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2008
 (RU 2007 4983; FF 2003 1885).
+Nuovo testo giusta il n. I del DF del 26 giu. 1998, in vigore fino al 31 dic. 2000
+(RU 1998 1586; FF 1998 1145 1149).
 
 21
 
@@ -1587,12 +1576,10 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 200
 
 Proprietà intellettuale
 
-zione o profili della personalità, senza che siano soddisfatte le premesse dell’articolo
-17 capoverso 2.82
-4 Nel settore dell’asilo e degli stranieri, il termine previsto nel capoverso 3 è prorogato fino all’entrata in vigore della legge del 26 giugno 199883 sull’asilo completamente riveduta e della modifica della legge federale del 26 marzo 193184 sulla
-dimora e il domicilio degli stranieri.85
+4 Nel settore dell’asilo e degli stranieri, il termine previsto nel capoverso 3 è prorogato fino all’entrata in vigore della legge del 26 giugno 199882 sull’asilo completamente riveduta e della modifica della legge federale del 26 marzo 193183 sulla
+dimora e il domicilio degli stranieri.84
 
-Art. 38a86
+Art. 38a85
 
 Disposizione transitoria della modifica del 19 marzo 2010
 
@@ -1605,27 +1592,24 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199387
+Data dell’entrata in vigore: 1° luglio 199386
 
-Disposizione transitoria della modifica del 24 marzo 200688
+Disposizione transitoria della modifica del 24 marzo 200687
 Entro un anno dall’entrata in vigore della presente legge, i detentori di collezioni di
 dati devono essere in grado di assicurare l’informazione delle persone interessate ai
 sensi degli articoli 4 capoverso 4 e 7a.
 
 82
 83
+
 84
-
 85
-86
 
+86
 87
-88
 
 22
 
-Nuovo testo giusta il n. I del DF del 26 giu. 1998, in vigore fino al 31 dic. 2000
-(RU 1998 1586; FF 1998 1145 1149).
 RS 142.31. Entrata in vigore il 1° ott. 1999.
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
@@ -1647,11 +1631,12 @@ Protezione dei dati. LF
 Allegato
 
 Modifica di leggi federali
-...89
+Le leggi federali qui appresso sono modificate come segue:
+...88
 
-89
+88
 
-Le modifiche possono essere consultate alla RU 1993 1945.
+Le mod. possono essere consultate alla RU 1993 1945.
 
 23
 
