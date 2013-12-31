@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177455/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/177456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31606"
 format: "pdf"
 ---
@@ -92,11 +92,11 @@ Art. 11 Emoluments et redevances
 1 Les autorisations « à bien plaire » ne sont délivrées que contre paiement d'un émolument administratif et d'une redevance annuelle.
 2 Les redevances annuelles ne sont ni fractionnables, ni remboursables; elles sont dues pour l'année entière même si l'occupation n'a subsisté qu'une partie de l'année.
 3 Le montant de l'émolument administratif varie de 20 F à 500 F en fonction de la complexité ou de la durée d'examen du dossier.
-4 Le montant des redevances annuelles est fixé par le Conseil d'Etat par voie réglementaire et varie :
-a) entre 33 F et 50 F par m2 , en fonction des dimensions globales des bateaux, pour les places d'amarrage sur le lac;
+4 Le montant des redevances annuelles est fixé par le Conseil d’Etat par voie réglementaire et varie, hors indexation : (3)
+a) entre 46 F et 60 F par m2 , en fonction des dimensions globales des bateaux, pour les places d’amarrage sur le lac; (3)
 b) entre 100 F et 200 F pour les amarrages sur les cours d'eau;
 
-c) entre 300 F et 400 F pour les corps-morts;
+c) entre 26 F et 60 F par m 2 , en fonction des dimensions globales des bateaux, pour les places d’amarrage sur corps-morts; (3)
 d) entre 200 F et 300 F pour les places à terre;
 e) entre 50 F et 200 F pour les emplacements pour les planches à voile.
 5 Lorsque les chaînes et les corps-morts sont fournis par le bénéficiaire, le montant de la redevance est réduit.
@@ -305,10 +305,13 @@ Entrée en vigueur
 
 17.11.2006
 27.08.2009
+28.06.2013
 
 27.01.2007
 01.01.2011
+01.01.2014
 
 Modifications :
 1. n.t. : 41/1
 2. n.t. : section 2 du chap. IV, 21, 22
+3. n.t. : 11/4 phr. 1, 11/4a, 11/4c
