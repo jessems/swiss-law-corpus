@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58174/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/58176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des fonctionnaires (RDF)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -73,7 +73,9 @@ besoins des usager-ère-s, les besoins du service et les intérêts des
 collaborateur-trice-s de l’entité le permettent, le ou la chef-fe de service peut
 l’autoriser, avec l’accord du service des ressources humaines.
 
-FO 2005 No 20
+o
+
+FO 2005 N 20
 1)
 RSN 152.510
 2)
@@ -204,11 +206,11 @@ ne peuvent donner lieu à une rétribution en espèces qu'à la demande motivée
 du ou de la chef/fe de service au ou à la chef/fe du département concerné.
 Règles
 Art. 10 1Les secrétaires généraux, les chef/fes de service ainsi que les
-particulières pour titulaires des autres fonctions énumérées dans la liste annexée faisant partie
+particulières pour
+titulaires des autres fonctions énumérées dans la liste annexée faisant partie
 certaines fonctions
 
 intégrante du présent règlement gèrent librement leur temps de travail.
-
 2
 
 Ces fonctionnaires ne sont pas soumis aux dispositions régissant les
@@ -386,15 +388,10 @@ fréquentation peut être imposée aux fonctionnaires lorsqu'ils sont nécessair
 
 La participation à des cours facultatifs est subordonnée à l'accord du ou de la
 chef/fe de service lorsqu'elle dépasse deux jours par année.
-Encouragement du Art. 20
-perfectionnement
+Encouragement du Art. 20 1Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
+perfectionnement financièrement ou mettre du temps à sa disposition pour autant que la
 
-1
-
-Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
-financièrement ou mettre du temps à sa disposition pour autant que la
 formation en question ait un lien avec la fonction.
-
 2
 
 L'aide accordée peut être assortie de conditions fixées par convention,
@@ -473,7 +470,6 @@ Art. 24 1En cas de déplacement dans un autre poste ou une autre fonction
 ordonné en vertu de l'article 48, alinéa 4, LSt, le nouveau traitement initial est
 fixé dans les limites de classement de cette fonction.
 2
-
 Dans la règle, le déplacement implique un nouvel engagement provisoire.
 
 Ergonomie
@@ -521,83 +517,97 @@ Art. 28 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-ANNEXE
-Liste des autres fonctions dont les titulaires sont soumis à des règles
-particulières (art. 10)
-DJSS
-Office de la politique familiale et de l'égalité:
-– Délégué/e.
-Service des poursuites et faillites et du registre du commerce:
-–
-–
-–
-–
-
-Chef/fe de l'office du registre du commerce;
-Chef/fe de l'office des poursuites du Littoral;
-Chef/fe de l'office des poursuites des Montagnes;
-Chef/fe de l'office des faillites.
-
-Service de la santé publique:
-– Pharmacien/ne cantonal/e;
-– Médecin cantonal/e;
-– Médecin cantonal/e adjoint/e.
-Police cantonale:
-–
-–
-–
-–
-–
-
-Commandant/e;
-Adjoint/e au/à la commandant/e;
-Commandant/e de la gendarmerie;
-Chef/fe de la police de sûreté;
-Chef/fe des services généraux.
-
-Etablissements et installations militaires de Colombier:
-Intendant/e.
-DFAS
-Secrétariat général:
-– Chef/fe de l'office d'organisation.
-Service informatique de l'Entité neuchâteloise6)
-– Ingénieur/e en chef;
-– Chef/fe du développement.
-Service de la gérance des immeubles:
-– Chef/fe du bureau technique.
 5)
-6)
 
 FO 1996 N° 5
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 7
 
 152.512
-Administration de la Caisse de pensions de l'Etat:
-– Administrateur/trice.
-DGT
-Service des ponts et chaussées:
-– Chef/fe de l'office de construction A5;
-– Chef/fe de l'office des routes cantonales;
-– Chef/fe de l'office de l'entretien.
-DEP
-Observatoire cantonal:
-– Directeur/trice.
-Site de Cernier:
-– Directeur/trice.
-Centre neuchâtelois d'intégration professionnelle:
-– Directeur/trice.
-Caisse cantonale neuchâteloise d'assurance-chômage:
-– Directeur/trice.
-Caisse cantonale neuchâteloise de compensation:
-– Directeur/trice.
-Office de l'assurance-invalidité:
-– Directeur/trice.
-Bureau du délégué aux étrangers:
-– Délégué/e.
-DIPAC
-Service de la jeunesse:
-– Chef/fe de l'office cantonal d'orientation scolaire et professionnelle.
+ANNEXE
+Liste des autres fonctions dont les titulaires sont soumis à des règles
+particulières (art. 10)6)
+Département des finances et de la santé (DFS)
+Secrétariat général:
+– Chef de l'office d'organisation.
+Service financier:
+– Chef de l'office du contentieux général.
+Service de la santé publique:
+– Chef de l'office de la surveillance, de la prévention des maladies et de la
+promotion de la santé, Médecin cantonal;
+– Médecin cantonal adjoint;
+– Chef de l'office des prestataires ambulatoires, Pharmacien cantonal.
+Service informatique de l'Entité neuchâteloise:
+– Ingénieur en chef;
+– Chef de développement;
+– Responsable des infrastructures-système.
+Département de la justice, de la sécurité et de la culture (DJSC)
+Service pénitentiaire:
+– Directeur d'établissement pénitentiaire.
+Service des poursuites et faillites:
+– Adjoint du chef de service;
+– Préposé à l'Office des faillites;
+– Préposé à l'Office des poursuites.
+Police neuchâteloise:
+–
+–
+–
+–
+
+Commandant de la Police neuchâteloise;
+Adjoint au commandant de la Police neuchâteloise;
+Chef de la police judiciaire;
+Chef administration et gestion.
+
+Service de la culture:
+– Chef de l'office des archives;
+– Chef de l'office du patrimoine et de l'archéologie;
+– Archéologue cantonal.
+Département de l'éducation et de la famille (DEF)
+Secrétariat général:
+– Chef de l'office de la politique familiale et de l'égalité.
+Service des formations postobligatoires et de l'orientation:
+– Chef de l'office cantonal de l'orientation scolaire et professionnelle.
+
+6)
 
 8
+
+er
+
+Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet rétroactif au 1 janvier 2014
+
+152.512
+Département du développement territorial et de l'environnement (DDTE)
+Service des ponts et chaussées:
+– Chef de l'office des ressources générales;
+– Chef de l'office des routes cantonales;
+– Chef de l'office de l'entretien.
+Service de l'agriculture:
+– Administrateur d'Evologia.
+Service de la consommation et des affaires vétérinaires:
+– Chimiste cantonal.
+Département de l'économie et des affaires sociales (DEAS)
+Secrétariat général:
+– Secrétaire général adjoint.
+Service de l'économie:
+–
+–
+–
+–
+–
+
+Adjoint du chef de service;
+Chef de l'Office du registre du commerce;
+Chef de l'Office de la promotion économique;
+Chef de projet I OPEN;
+Chargé de mission OPEN.
+
+Caisse cantonale neuchâteloise d'assurance-chômage:
+– Directeur.
+Service de l'emploi:
+– Adjoint du chef de service;
+– Chef de l'office régional de placement neuchâtelois;
+– Chef de l'office de logistique des mesures du marché du travail.
+
+9
