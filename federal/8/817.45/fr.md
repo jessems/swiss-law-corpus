@@ -5,175 +5,99 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordonnance du 8 décembre 1997 concernant le contrôle des denrées alimentaires à l'armée (OCDA)"
 short: "OCDA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20140101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-concernant le contrôle des denrées
-alimentaires à l’armée
-
 817.45
+
+Ordonnance<br>concernant le contrôle des denrées alimentaires à l’armée
 
 (OCDA)
-du 8 décembre 1997 (Etat le 1er janvier 2012)
+
+du 8 décembre 1997 (État le 1<sup>er</sup> janvier 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 35 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
-arrête :
-Art. 1
 
-Contrôle officiel des denrées alimentaires
+vu les art. 35 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)[^1],
 
-Il incombe aux autorités d’exécution cantonales de contrôler les denrées alimentaires
-dans les installations fixes, notamment les casernes, les cantonnements de la troupe
-et d’autres emplacements de l’armée équipés de cuisines permanentes, ainsi que
-dans les dépôts de stockage de l’administration militaire.
-Art. 2
+arrête:
 
-Contrôle lors des abattages
+###### Art. 1 Contrôle officiel des denrées alimentaires
 
-1 Lorsqu’une section de bouchers est engagée dans des abattoirs autorisés au sens de
+Il incombe aux autorités d’exécution cantonales de contrôler les denrées alimentaires dans les installations fixes, notamment les casernes, les cantonnements de la troupe et d’autres emplacements de l’armée équipés de cuisines permanentes, ainsi que dans les dépôts de stockage de l’administration militaire.
 
-l’art. 16, al. 1, LDAl, l’autorité cantonale compétente peut déléguer à l’officier
-vétérinaire la responsabilité du contrôle des animaux avant et après l’abattage pour
-une partie ou toute la durée de l’engagement de la troupe.
-2 ...2
-3 L’officier vétérinaire doit remplir les exigences de l’ordonnance du 16 novembre
-2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public3 ou pouvoir démontrer qu’il possède les connaissances techniques nécessaires.4
-4 ...5
+###### Art. 2 Contrôle lors des abattages
 
-Art. 3
+<sup>1</sup> Lorsqu’une section de bouchers est engagée dans des abattoirs autorisés au sens de l’art. 16, al. 1, LDAl, l’autorité cantonale compétente peut déléguer à l’officier vétérinaire la responsabilité du contrôle des animaux avant et après l’abattage pour une partie ou toute la durée de l’engagement de la troupe.
 
-Contrôle personnel
+<sup>2</sup> …[^2]
 
-1 L’armée effectue le contrôle personnel.
+<sup>3</sup> L’officier vétérinaire doit remplir les exigences de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^3] ou pouvoir démontrer qu’il possède les connaissances techniques nécessaires.[^4]
 
-RO 1998 236
-1
-RS 817.0
-2
-Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
-et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
-3
-RS 916.402
-4
-Nouvelle teneur selon le ch. II 5 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le 1er janv. 2012
-(RO 2011 5803).
-5
-Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
-et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
+<sup>4</sup> …[^5]
 
-1
+###### Art. 3 Contrôle personnel
 
-817.45
+<sup>1</sup> L’armée effectue le contrôle personnel.
 
-Denrées alimentaires et objets usuels
+<sup>2</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) réglemente le contrôle personnel dans une ordonnance.
 
-2 Le Département fédéral de la défense, de la protection de la population et des
+<sup>3</sup> Le Service vétérinaire de l’armée (S vét A) rédige un rapport annuel sur l’exécution du contrôle personnel à l’attention de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).[^6]
 
-sports (DDPS) réglemente le contrôle personnel dans une ordonnance.
-3 Le
+###### Art. 4 Analyses de laboratoire
 
-Service vétérinaire de l’armée (S vét A) rédige un rapport annuel sur
-l’exécution du contrôle personnel à l’attention de l’Office fédéral de la santé publique (OFSP) et de l’Office vétérinaire fédéral (OVF).
-Art. 4
+<sup>1</sup> Le S vét A désigne les laboratoires qui analysent les échantillons pour le contrôle personnel.
 
-Analyses de laboratoire
+<sup>2</sup> Le S vét A peut exploiter son propre laboratoire.
 
-1 Le S vét A désigne les laboratoires qui analysent les échantillons pour le contrôle
+###### Art. 5 Communication des lieux et des dates d’occupation
 
-personnel.
-2 Le S vét A peut exploiter son propre laboratoire.
+<sup>1</sup> Le S vét A établit une liste des lieux et des dates d’occupation connus ainsi que des propriétaires des cuisines et des dépôts de stockage dans les ouvrages non classifiés que la troupe et l’administration militaire utiliseront l’année suivante, de même que des abattoirs situés dans des ouvrages non classifiés qui seront utilisés l’année suivante, et fait parvenir la liste chaque année, pour la fin novembre, à l’OSAV et aux organes d’exécution cantonaux.[^7]
 
-Art. 5
+<sup>2</sup> …[^8]
 
-Communication des lieux et des dates d’occupation
+<sup>3</sup> Le S vét A communique aux organes d’exécution cantonaux les lieux et les dates d’occupation.
 
-1 Le S vét A établit une liste des lieux et des dates d’occupation connus ainsi que des
+###### Art. 6 Contrôle des denrées alimentaires dans les ouvrages militaires d’accès limité
 
-propriétaires des cuisines et des dépôts de stockage dans les ouvrages non classifiés
-que la troupe et l’administration militaire utiliseront l’année suivante. Il la fait parvenir chaque année, pour la fin novembre, à l’OFSP et aux organes d’exécution cantonaux.
-2 Le S vét A établit une liste des lieux et des dates d’occupation connus ainsi que des
+<sup>1</sup> Les cantons désignent une ou plusieurs personnes pour contrôler les denrées alimentaires des ouvrages militaires d’accès limité. Celles-ci font l’objet d’un contrôle de sécurité par le DDPS selon l’ordonnance du 15 avril 1992 relative aux contrôles de sécurité dans l’Administration fédérale[^9].
 
-propriétaires des abattoirs dans les ouvrages non classifiés que la troupe et l’administration militaire utiliseront l’année suivante. Il la fait parvenir chaque année, pour
-la fin novembre, à l’OVF et aux organes d’exécution cantonaux.
-3 Le S vét A communique aux organes d’exécution cantonaux les lieux et les dates
+<sup>2</sup> Les personnes qui ont fait l’objet d’un contrôle de sécurité reçoivent une autorisation pour accéder aux ouvrages militaires conformément à l’ordonnance du 2 mai 1990 concernant la protection des ouvrages militaires[^10].
 
-d’occupation.
-Art. 6
+###### Art. 7 Mesures
 
-Contrôle des denrées alimentaires dans les ouvrages militaires
-d’accès limité
+<sup>1</sup> Les autorités d’exécution cantonales prescrivent les mesures au sens des art. 28 à 31 LDAl.
 
-1 Les cantons désignent une ou plusieurs personnes pour contrôler les denrées ali-
+<sup>2</sup>
 
-mentaires des ouvrages militaires d’accès limité. Celles-ci font l’objet d’un contrôle
-de sécurité par le DDPS selon l’ordonnance du 15 avril 1992 relative aux contrôles
-de sécurité dans l’Administration fédérale6.
-2 Les personnes qui ont fait l’objet d’un contrôle de sécurité reçoivent une autorisa-
+Si la Confédération suisse ou l’armée sont responsables de la cause faisant l’objet d’une décision, cette dernière est adressée:
 
-tion pour accéder aux ouvrages militaires conformément à l’ordonnance du 2 mai
-1990 concernant la protection des ouvrages militaires7.
-Art. 7
+- a. à la Confédération suisse, représentée par le S vét A, dans le cas de mesures prises selon les art. 28 à 30 LDAl. Une copie de la décision doit être remise au commandant de troupe ou au commandant de place d’armes compétents;
+- b. au commandant de troupe ou au commandant de place d’armes compétents, dans le cas d’avertissements fondés sur l’art. 31, al. 2, LDAl.
 
-Mesures
+<sup>3</sup> Les autorités d’exécution cantonales informent l’OSAV, ainsi que le S vét A, du résultat du contrôle des denrées alimentaires et des mesures prescrites selon les art. 28 à 31 LDAl.[^11]
 
-1 Les autorités d’exécution cantonales prescrivent les mesures au sens des art. 28 à
+###### Art. 8[^12]
 
-31 LDAl.
-2 Si la Confédération suisse ou l’armée sont responsables de la cause faisant l’objet
+###### Art. 9 Exécution
 
-d’une décision, cette dernière est adressée:
-6
-7
+Le DDPS est chargé de l’exécution de la présente ordonnance pour autant qu’elle ne prévoie pas l’exécution par les cantons.
 
-2
+###### Art. 10 Entrée en vigueur
 
-[RO 1992 1022, 1996 150. RO 1999 655 art. 23 let. a]
-RS 510.518.1
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-Contrôle des denrées alimentaires à l’armée
-
-817.45
-
-a.
-
-à la Confédération suisse, représentée par le S vét A, dans le cas de mesures
-prises selon les art. 28 à 30 LDAl. Une copie de la décision doit être remise
-au commandant de troupe ou au commandant de place d’armes compétents;
-
-b.
-
-au commandant de troupe ou au commandant de place d’armes compétents,
-dans le cas d’avertissements fondés sur l’art. 31, al. 2, LDAl.
-
-3 Selon l’art. 5, al. 1 et 2, les autorités d’exécution cantonales informent l’office
-
-fédéral compétent, ainsi que le S vét A, du résultat du contrôle des denrées alimentaires et des mesures prescrites selon les art. 28 à 31 LDAl.
-Art. 88
-Art. 9
-
-Exécution
-
-Le DDPS est chargé de l’exécution de la présente ordonnance pour autant qu’elle ne
-prévoie pas l’exécution par les cantons.
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1998.
-
-8
-
-Abrogé par le ch. IV 36 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-3
-
-817.45
-
-4
-
-Denrées alimentaires et objets usuels
+[^1]: RS 817.0
+[^2]: Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
+[^3]: RS 916.402
+[^4]: Nouvelle teneur selon le ch. II 5 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^5]: Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
+[^6]: Nouvelle teneur selon le ch. I 9 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^7]: Nouvelle teneur selon le ch. I 9 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^8]: Abrogé par le ch. I 9 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), avec effet au 1er janv. 2014 (RO 2013 3041).
+[^9]: [RO 1992 1022, 1996 150. RO 1999 655 art. 23 let. a]
+[^10]: RS 510.518.1
+[^11]: Nouvelle teneur selon le ch. I 9 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^12]: Abrogé par le ch. IV 36 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
