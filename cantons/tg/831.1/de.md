@@ -1,50 +1,43 @@
 ---
 jurisdiction: "TG"
 number: "831.1"
-title: "Gesetz über die Einführung der eidgenössischen Alters- und Hinterlassenenversicherung im Kanton Thurgau"
+title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89916/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/237387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18130"
 format: "pdf"
 ---
 
 831.1
 
-Gesetz über die Einführung der eidgenössischen Altersund Hinterlassenenversicherung im Kanton Thurgau
-vom 6. Dezember 1947 (Stand 1. Januar 2008)
+Einführungsgesetz zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und über die
+Invalidenversicherung (EG AHVG/IVG)
+vom 12. Juni 2013 (Stand 1. Januar 2014)
 
+1. Allgemeine Bestimmungen
 § 1
-1 Der Kanton errichtet eine Ausgleichskasse im Sinne der Artikel 61 und 63 bis 70
-des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung1).
-2 Der Regierungsrat erlässt im Rahmen der einschlägigen Bundesvorschriften die nötigen Bestimmungen über die Ausgleichskasse, insbesondere über deren Mitgliederkreis, Organisation, Aufgaben, Kompetenzen und Beaufsichtigung, über die Deckung ihrer Verwaltungskosten, sowie über die Errichtung von Zweigstellen in den
-Gemeinden.
+Rechtsform, Sitz, Name
+1 Die Ausgleichskasse des Kantons Thurgau für die Alters- und Hinterlassenenversicherung (AHV-Ausgleichskasse) und die IV-Stelle des Kantons Thurgau (IV-Stelle)
+sind öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und Sitz in
+Frauenfeld.
+2 Sie sind in einem Amt mit dem Namen "Sozialversicherungszentrum Thurgau" zusammengefasst.
 § 2
-1 Der Regierungsrat bezeichnet eines seiner Departemente als Behörde im Sinne von
-Artikel 11, Absatz 2, des Bundesgesetzes, welche nach Anhörung der Gemeindebehörde die Beitragserlassgesuche obligatorisch Versicherter zu begutachten hat.
-2 … *
-§ 3*
-
-…
-
-§ 4
-1 Widerhandlungen im Sinne der Artikel 87 bis 89 des Bundesgesetzes werden durch
-die ordentlichen kantonalen Strafbehörden verfolgt und beurteilt.
-§ 5*
-
-…
-
-§ 6*
-
-…
-
-§ 7*
-
-…
+Aufgaben
+1 Die AHV-Ausgleichskasse und die IV-Stelle nehmen bundesrechtliche Aufgaben
+wahr, insbesondere gestützt auf das Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)1) sowie auf das Bundesgesetz über die Invalidenversicherung (IVG)2).
+2 Die AHV-Ausgleichskasse und die IV-Stelle sind bei der Erfüllung der bundesrechtlichen Aufgaben von der kantonalen Verwaltung unabhängig.
+3 Der Kanton kann ihnen mit Zustimmung des Bundes weitere Aufgaben zuweisen.
+§ 3
+Aufsicht
+1 Das vom Regierungsrat bezeichnete Departement übt die Aufsicht über die AHVAusgleichskasse und die IV-Stelle aus, soweit diese nicht der Bundesaufsicht unterstehen.
+2 Dem Departement obliegen insbesondere die personellen Belange und die Genehmigung der internen Organisation.
 
 1)
+2)
 
 SR 831.10
+SR 831.20
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -52,65 +45,131 @@ SR 831.10
 
 831.1
 
-G Einführung der AHV im Kanton TG
+EG AHVG/IVG
 
+§ 4
+Organe
+1 Organe der AHV-Ausgleichskasse sind:
+1.
+die Leiterin oder der Leiter der AHV-Ausgleichskasse;
+2.
+die Gemeindezweigstellen;
+3.
+die externe Revisionsstelle.
+2 Organe der IV-Stelle sind:
+1.
+die Leiterin oder der Leiter der IV-Stelle;
+2.
+die externe Revisionsstelle.
+§ 5
+Leitung, Personal
+1 Die Chefin oder der Chef des Sozialversicherungszentrums Thurgau ist Leiterin
+oder Leiter der AHV-Ausgleichskasse und der IV-Stelle.
+2 Der Regierungsrat bestimmt die Aufgaben und Befugnisse der Chefin oder des
+Chefs des Sozialversicherungszentrums Thurgau, sofern sie nicht durch Bundesrecht
+geregelt sind.
+3 Die Anstellung des Personals richtet sich nach den personalrechtlichen Bestimmungen für das Staatspersonal.
+§ 6
+Gemeindezweigstellen
+1 Jede Gemeinde führt eine Zweigstelle der AHV-Ausgleichskasse, welche die vom
+Regierungsrat festgelegten Aufgaben und Befugnisse wahrnimmt.
+2 Das Departement kann eine gemeinsame Zweigstelle für mehrere Gemeinden bewilligen.
+3 Die Zweigstellen unterliegen der direkten fachlichen Aufsicht und Weisungsbefugnis der AHV-Ausgleichskasse.
+§ 7
+Revisionsstelle
+1 Der Regierungsrat bestimmt die Revisionsstelle, welche die Voraussetzungen der
+vom Bund erlassenen Vorschriften zu erfüllen hat.
 § 8
-1 Der § 2 des Gesetzes über die Sanierung des Krisenfonds vom 15. September 1938
-wird aufgehoben.
-2 … *
-§ 9
-1 Dieses Gesetz tritt nach Annahme durch das Volk und Genehmigung durch den
-Bundesrat in Kraft1).
-
-1)
+Arbeitgeberkontrolle
+1 Die Arbeitgeberkontrolle obliegt der AHV-Ausgleichskasse. Diese kann geeignete
+Dritte beiziehen.
 
 2
 
-Vom Bundesrat genehmigt am 17. Januar 1948.
+EG AHVG/IVG
 
 831.1
 
-G Einführung der AHV im Kanton TG
+2. Finanzierung
+§ 9
+Kosten der AHV-Ausgleichskasse
+1 Die Kosten der AHV-Ausgleichskasse werden durch Verwaltungskostenbeiträge
+gemäss Art. 69 AHVG gedeckt, soweit Bundesaufgaben wahrgenommen werden.
+2 Der Kanton trägt die Kosten der von ihm übertragenen Aufgaben, soweit nichts
+anderes bestimmt ist.
+§ 10
+Verwaltungskostenbeiträge
+1 Die Mitglieder der AHV-Ausgleichskasse bezahlen unter Berücksichtigung des
+Aufwandes und ihrer wirtschaftlichen Leistungsfähigkeit Beiträge an die Verwaltungskosten.
+2 Der Regierungsrat legt unter Berücksichtigung der vom Bund erlassenen Vorschriften die Verwaltungskostenbeiträge fest.
+3 Die Gemeinden erhalten einen angemessenen Beitrag an die Kosten ihrer Zweigstellen.
+§ 11
+Erlass von Beiträgen
+1 Die AHV-Ausgleichskasse entscheidet über Gesuche um Herabsetzung oder Erlass
+von Beiträgen. Anzuhörende Behörde gemäss Art. 11 Abs. 2 AHVG ist das Departement.
+2 Der Kanton bezahlt die erlassenen Versicherungsbeiträge.
+§ 12
+Kosten der IV-Stelle
+1 Die Kosten der IV-Stelle werden durch Kostenvergütungen gemäss Art. 67 IVG
+gedeckt, soweit Bundesaufgaben wahrgenommen werden.
+2 Der Kanton trägt die Kosten der von ihm übertragenen Aufgaben, soweit nichts
+anderes bestimmt ist.
+
+3. Haftung und Rückgriff
+§ 13
+Haftung
+1 Die Haftung für Schäden aus der bundesrechtlichen Tätigkeit der AHV-Ausgleichskasse und ihrer Zweigstellen sowie der IV-Stelle richtet sich nach Bundesrecht.
+
+3
+
+831.1
+
+EG AHVG/IVG
+
+Die Haftung des Kantons für Schäden aus der Erfüllung von Aufgaben, die vom
+Kanton an die AHV-Ausgleichskasse oder die IV-Stelle übertragen wurden, richtet
+sich nach dem Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz)1).
+2
+
+§ 14
+Rückgriff
+1 Der Rückgriff auf Gemeinden oder fehlbare Personen richtet sich nach dem Verantwortlichkeitsgesetz.
+
+4. Schlussbestimmungen
+§ 15
+Aufhebung bisherigen Rechtes
+1 Das Gesetz über die Einführung der eidgenössischen Alters- und Hinterlassenenversicherung im Kanton Thurgau vom 6. Dezember 1947 wird aufgehoben.
+§ 16
+Inkrafttreten
+1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
+in Kraft2).
+
+1)
+2)
+
+4
+
+RB 170.3
+In Kraft getreten auf den 1. Januar 2014, vom Bund genehmigt am 14. Oktober 2013.
+
+831.1
+
+EG AHVG/IVG
 
 Änderungstabelle - Nach Paragraph
 Element
-§ 2 Abs. 2
-§3
-§5
-§6
-§7
-§ 8 Abs. 2
+Erlass
 
 Beschluss
-23.10.2002
-21.03.2007
-25.04.2007
-16.09.1987
-16.09.1987
-16.09.1987
+12.06.2013
 
 Inkrafttreten
-01.01.2004
-01.01.2008
-01.01.2008
-24.10.1987
-24.10.1987
-24.10.1987
+01.01.2014
 
 Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+Erstfassung
 
 Amtsblatt
-44/2002 31/2003
-13/2007
-13/2007
-42/1987
-42/1987
-42/1987
+25/2013
 
-3
+5
