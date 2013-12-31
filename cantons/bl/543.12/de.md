@@ -3,302 +3,198 @@ jurisdiction: "BL"
 number: "543.12"
 title: "Verordnung über den Swisslos-Fonds"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/8013/de"
+version: "2014-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/543.12/versions/2424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2197"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 543.12
 
-Verordnung
-über den Swisslos-Fonds
-Vom 29. März 2011
+Verordnung<br>über den Swisslos-Fonds
+
+Vom 29.03.2011 (Stand 01.01.2014)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 17 Abs. 3 des Finanzhaushaltsgesetzes vom 18. Juni 1987[^2],
+
+beschliesst:
+
+###### § 1 \* Zuweisung der Swisslos-Mittel
+
+<sup>1</sup> Dem Swisslos-Fonds werden in den Jahren 2014 bis 2018 71 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonalen Landeslotterie zugewiesen.
+
+###### § 2 Grundsätze für die Verwendung der Swisslos-Fondsgelder
+
+<sup>1</sup> Die Swisslos-Fondsgelder werden für wohltätige, gemeinnützige und kulturelle Projekte verwendet; als solche gelten auch Projekte der in- und ausländischen Entwicklungszusammenarbeit sowie der Katastrophenhilfe und der humanitären Hilfe im In- und Ausland. \*
+
+<sup>2</sup> Die Swisslos-Fondsgelder werden für im Kanton Basel-Landschaft realisierte oder einer breiteren Bevölkerung des Kantons zugute kommende Projekte eingesetzt; vorbehalten bleibt Abs. 1 2. Satz.
+
+<sup>3</sup> Die Unterstützung politischer Parteien und politischer Aktivitäten sowie von Wahl- und Abstimmungskomitees ist ausgeschlossen.
+
+<sup>4</sup> Es werden nur konkrete und überschaubare Projekte unterstützt; auf pauschale Unterstützungsgesuche wird nicht eingetreten.
+
+<sup>5</sup> Projektunterstützungen sind in der Regel einmaliger Natur; Veranstaltungen wie Festivals und Events mit regionaler Ausstrahlung und/oder wechselnden Programmen können wiederkehrend berücksichtigt werden.
+
+<sup>6</sup> Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch.
+
+<sup>7</sup> Wiederkehrende Beiträge an Beitragsempfänger gemäss § 8 Bst. a und b im Sozial-, Gesundheits- und Kulturwesen sind in Ausnahmefällen möglich. \*
+
+<sup>8</sup> Die Swisslos-Fondsgelder können für die Durchführung von Anerkennungspreisen (Kulturpreis, Chancengleichheitspreis und weitere) eingesetzt werden. \*
+
+<sup>9</sup> Swisslos-Fondsgelder werden nicht gewährt, wenn eine zwingende öffentlich-rechtliche gesetzliche Verpflichtung des Staates besteht. \*
+
+###### § 3 Ergänzende Bestimmungen für die Verwendung der Swisslos-Fondsgelder
+
+<sup>1</sup> Die Swisslos-Fondsgelder können subsidiär oder in Absprache mit anderen Kantonen auch für Projekte mit regionaler oder nationaler Bedeutung eingesetzt werden; sie setzen zwingend die substanzielle Beteiligung des jeweiligen Standortkantons voraus.
+
+<sup>2</sup> Beiträge an Institutionen, die von Bund oder Kanton bereits mitfinanziert werden und Leistungsvereinbarungen abgeschlossen haben, werden erwogen, wenn das zu unterstützende Projekt nicht Bestandteil einer gemäss Vereinbarung zu erbingenden Leistung ist.
+
+<sup>3</sup> Swisslos-Fondsgelder können gemäss § 2 Abs. 7 in Ausnahmefällen an laufende und wiederkehrende Betriebskosten von gemeinnützigen Institutionen für jeweils 3 Jahre eingesetzt werden. Aufgrund der Stellungnahme der Fachdirektion zum Gesuch schliesst die Sicherheitsdirektion als Verwalterin des Swisslos-Fonds eine Leistungsvereinbarung ab. \*
+
+###### § 4 Beitragsausrichtung, Abrechnung
+
+<sup>1</sup> Die Projektbeiträge werden à fonds perdu als einmalige Auszahlung, gestaffelt, in Form von Defizitgarantien oder als Darlehen ausgerichtet.
+
+<sup>2</sup> Die Beitragsempfänger erstatten innert 90 Tagen nach der Projektrealisierung eine Abrechnung über die Verwendung der zugesprochenen Swisslos-Mittel.
+
+###### § 5 Bemessung der Beitragshöhe
+
+<sup>1</sup> Die Beitragshöhe bemisst sich an den Projektkosten, dem Eigenfinanzierungsgrad und der Beteiligung Dritter (Sponsoren, Gemeinwesen etc.).
+
+<sup>2</sup> Bei Anschubfinanzierungen wird eine vollumfängliche Kostenübernahme geleistet, sofern die Folgefinanzierung gesichert erscheint.
+
+<sup>3</sup> Für Festschriften, Chroniken, Jubiläumsaktivitäten und neue Vereinsfahnen wird ein Drittel der Projektkosten geleistet unter Berücksichtigung eines angemessenen Engagements der Gemeinde.
+
+###### § 6 Unterstützte Bereiche
+
+<sup>1</sup> Die Swisslos-Fondsbeiträge werden folgenden Sparten zugeteilt:
+
+- a. Kultur (Tanz- und Theaterprojekte, Festivals und Sonderausstellungen mit überregionaler Bedeutung, Ausstellungen in Ortsmuseen, Uniformierung und Teilinstrumentierung von Musikkorps, Jodlertrachten, Publikationen mit Bezug zum Baselbiet oder von regionaler und/oder gesamtschweizerischer Bedeutung, einmalige Infrastrukturbeiträge an kulturelle Institutionen, Projekte der regionalen kulturellen Standortförderung usw.);
+- b. Denkmalpflege;
+- c. Sozialwesen;
+- d. Jugend und Erziehung;
+- e. Gesundheit;
+- f. Bildung und Forschung;
+- g. Umwelt und Entwicklungshilfe (Natur-, Umwelt- und Landschaftsprojekte, Projekte zur nachhaltigen Entwicklung des sanften Tourismus, in- und ausländische Entwicklungszusammenarbeit, humanitäre Soforthilfe und Katastrophenhilfe usw.);
+- h. übrige gemeinnützige Projekte.
+
+###### § 7 Ausschluss von Beiträgen
+
+<sup>1</sup> Keine Beiträge werden gewährt an:
+
+- a. \* laufende und wiederkehrende Betriebskosten von Institutionen; vorbehalten bleibt § 2 Abs. 7;
+- b. ordentlichen Gebäudeunterhalt von kulturellen und sozialen Einrichtungen;
+- c. Fachtagungen und Konferenzen;
+- d. Herstellung, Publikation und Vertrieb von Lehrmitteln;
+- e. Äufnungen von Fonds und Vereinsvermögen;
+- f. Nach- und Restfinanzierungen, nachträgliche Übernahme von Defiziten;
+- g. bereits in Realisation befindliche Projekte;
+- h. nicht öffentliche Vereinsanlässe und Aktivitäten;
+- i. Benefizveranstaltungen;
+- j. \* Projekte von Direktionen, Dienststellen und Abteilungen der kantonalen Verwaltung, von Gemeinden und Schulen aller Bildungsstufen gemäss Bildungsgesetzgebung, die der Erfüllung einer gesetzlichen Aufgabe dienen.
+
+###### § 8 Beitragsempfänger
+
+<sup>1</sup> Beiträge können geleistet werden an: \*
+
+- a. gemeinnützige, kulturelle und soziale Institutionen, Vereinigungen, Stiftungen und Unternehmen;
+- b. Vereine im Kanton Basel-Landschaft;
+- c. Einzelpersonen.
+
+###### § 9 Verwaltung des Swisslos-Fonds
+
+<sup>1</sup> Die Verwaltung des Swisslos-Fonds untersteht der Sicherheitsdirektion.
+
+<sup>2</sup> Der Vollzugsaufwand wird der Sicherheitsdirektion zu Vollkosten aus Swisslos-Mitteln abgegolten.
+
+<sup>3</sup> Die Verwaltung des Swisslos-Fonds schliesst die notwendigen Vereinbarungen ab und überwacht deren Einhaltung.
+
+###### § 10 Mitwirkung und Beratung
+
+<sup>1</sup> Bei Gesuchen um Beiträge für Projekte von kommunaler oder regionaler Bedeutung wird eine materielle Beteiligung (Koordination, Mitfinanzierung) der betreffenden Gemeinde vorausgesetzt.
+
+<sup>2</sup> Vor der Antragstellung an den Regierungsrat holt die Verwaltung des Swisslos-Fonds bei den Fachdirektionen Stellungnahmen ein.
+
+<sup>3</sup> Bei Unklarheiten bezüglich der Rechtmässigkeit einer Unterstützung mit Swisslos-Mitteln muss der Rechtsdienst des Regierungsrats beigezogen werden.
+
+###### § 11 Beitragsgesuche
+
+<sup>1</sup> Gesuche um Unterstützung sind schriftlich und begründet bei der Verwaltung Swisslos-Fonds der Sicherheitsdirektion einzureichen und müssen Angaben zum Projekt (Inhalt, Ort, Zeit, Verantwortlichkeit, Organisation) sowie Budget und Finanzierungsplan enthalten.
+
+<sup>2</sup> Bei Projekten der zeitgenössischen Kultur und von kulturellen Vereinen des Kantons ist gemäss den Förderkriterien der Bildungs-, Kultur- und Sportdirektion zu verfahren.
+
+<sup>3</sup> Bei Projekten im Sportbereich ist gemäss den Kriterien des Swisslos-Sportfonds der Bildungs-, Kultur- und Sportdirektion zu verfahren.
+
+###### § 12 Zuständigkeiten
+
+<sup>1</sup> Über die Bewilligung sämtlicher Beiträge aus dem Swisslos-Fonds entscheidet der Regierungsrat auf Antrag der Sicherheitsdirektion.
+
+<sup>2</sup> Gesuche, die die Voraussetzungen für eine Unterstützung nicht erfüllen, werden von der Sicherheitsdirektion oder vom Regierungsrat abgewiesen.
+
+<sup>3</sup> Spätestens zu Beginn des Geschäftsjahres beschliesst der Regierungsrat auf Antrag der Sicherheitsdirektion plafonierte Spartenbeträge ohne Bestehen einer Budgetpflicht.
+
+###### § 13 Termine
+
+<sup>1</sup> Beitragsgesuche an den Swisslos-Fonds werden laufend bearbeitet.
+
+<sup>2</sup> Die Prüfungdauer beträgt in der Regel 3 Monate.
+
+<sup>3</sup> Beitragsgesuche müssen spätestens 3 Monate vor der Realisation eingereicht werden.
+
+<sup>4</sup> Beitragsgesuche im Rahmen der ausländischen Entwicklungszusammenarbeit sind bis 31. Oktober des dem Vergabejahr vorangehenden Jahres einzureichen.
+
+<sup>5</sup> Für Beitragsgesuche im Bereich der zeitgenössischen Kultur gelten die Eingabefristen der Bildungs-, Kultur- und Sportdirektion.
+
+###### § 14 Rechenschaftsablegung
+
+<sup>1</sup> Über die Zuwendungen und Zahlungsverpflichtungen erstattet der Regierungsrat dem Landrat im Rahmen der Jahresrechnung Bericht.
+
+<sup>2</sup> Eine Aufstellung der im Geschäftsjahr bewilligten Beiträge und Projekte wird im Internet und auf der Swisslos-Homepage regelmässig publiziert und bis Ende Juni des Folgejahres der Lotterie- und Wettkommission Comlot zur Kenntnisnahme unterbreitet.
+
+<sup>3</sup> Die Geschäftsführung der Swisslos-Fondsverwaltung wird von der Finanzkontrolle geprüft.
+
+###### § 15 Aufhebung bisherigen Rechts und Inkrafttreten
+
+<sup>1</sup> Die Verordnung vom 14. Dezember 2004[^3] über den Lotteriefonds wird aufgehoben.
+
+<sup>2</sup> Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
 GS 37.0469
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 und § 17 Absatz 3 des
-Finanzhaushaltsgesetzes vom 18. Juni 1987 2 , beschliesst:
-§1
-Zuweisung der Swisslos-Mittel
-Dem Swisslos-Fonds werden 75 Prozent des dem Kanton zufallenden Anteils
-am Reingewinn der Interkantonalen Landeslotterie Swisslos zugewiesen.
-§2
-Grundsätze für die Verwendung der Swisslos-Fondsgelder
-1
-Die Swisslos-Fondsgelder werden für wohltätige, gemeinnützige und kulturelle
-Projekte verwendet; als solche gelten auch Projekte der in- und ausländischen
-Entwicklungszusammenarbeit sowie der Katastrophenhilfe und der humanitären
-Hilfe im In- und Ausland.3
-2
-Die Swisslos-Fondsgelder werden für im Kanton Basel-Landschaft realisierte
-oder einer breiteren Bevölkerung des Kantons zu Gute kommende Projekte
-eingesetzt; vorbehalten bleibt Absatz 1 zweiter Satz.
-3
-Die Unterstützung politischer Parteien und politischer Aktivitäten sowie von
-W ahl- und Abstimmungskomitees ist ausgeschlossen.
-4
-Es werden nur konkrete und überschaubare Projekte unterstützt; auf pauschale
-Unterstützungsgesuche wird nicht eingetreten.
-5
-Projektunterstützungen sind in der Regel einmaliger Natur; Veranstaltungen wie
-Festivals und Events mit regionaler Ausstrahlung und/oder wechselnden Programmen können wiederkehrend berücksichtigt werden.
-6
-Auf Beiträge aus dem Swisslos-Fonds besteht kein Rechtsanspruch.
-7
-W iederkehrende Beiträge an Beitragsempfänger gemäss § 8 Buchstaben a und
-b im Sozial-, Gesundheits- und Kulturwesen sind in Ausnahmefällen möglich.4
-8
-Die Swisslos-Fondsgelder können für die Durchführung von Anerkennungspreisen (Kulturpreis, Chancengleichheitspreis und weitere) eingesetzt werden.5
-1
-2
-3
-4
-5
+# Änderungstabelle - Nach Beschlussdatum
 
-GS 29.276, SGS 100
-GS 29.492, SGS 310
-Fassung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-Ergänzung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-Ergänzung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 29.03.2011 | 01.05.2011 | Erlass | Erstfassung | GS 37.0469 |
+| 05.02.2013 | 01.03.2013 | § 2 Abs. 1 | geändert | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 2 Abs. 7 | eingefügt | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 2 Abs. 8 | eingefügt | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 2 Abs. 9 | eingefügt | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 3 Abs. 3 | eingefügt | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 7 Abs. 1, Bst. a. | geändert | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 7 Abs. 1, Bst. j. | geändert | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 8 Abs. 1 | geändert | GS 38.58 |
+| 05.02.2013 | 01.03.2013 | § 8 Abs. 1 | geändert | GS 38.58 |
+| 24.06.2014 | 01.01.2014 | § 1 | totalrevidiert | GS 2014.066 |
 
-91 - 1.9.2013
+# Änderungstabelle - Nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 29.03.2011 | 01.05.2011 | Erstfassung | GS 37.0469 |
+| § 1 | 24.06.2014 | 01.01.2014 | totalrevidiert | GS 2014.066 |
+| § 2 Abs. 1 | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
+| § 2 Abs. 7 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
+| § 2 Abs. 8 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
+| § 2 Abs. 9 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
+| § 3 Abs. 3 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
+| § 7 Abs. 1, Bst. a. | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
+| § 7 Abs. 1, Bst. j. | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
+| § 8 Abs. 1 | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
+| § 8 Abs. 1 | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
 
-543.12
-
-9
-
-Swisslos-Fondsgelder werden nicht gewährt, wenn eine zwingende öffentlichrechtliche gesetzliche Verpflichtung des Staates besteht.1
-§3
-
-Ergänzende Bestimmungen für die Verwendung der SwisslosFondsgelder
-1
-Die Swisslos-Fondsgelder können subsidiär oder in Absprache mit anderen
-Kantonen auch für Projekte mit regionaler oder nationaler Bedeutung eingesetzt
-werden; sie setzen zwingend die substanzielle Beteiligung des jeweiligen Standortkantons voraus.
-2
-Beiträge an Institutionen, die von Bund oder Kanton bereits mitfinanziert werden und Leistungsvereinbarungen abgeschlossen haben, werden erwogen,
-wenn das zu unterstützende Projekt nicht Bestandteil einer gemäss Vereinbarung zu erbingenden Leistung ist.
-3
-Swisslos-Fondsgelder können gemäss § 2 Absatz 7 in Ausnahmefällen an
-laufende und wiederkehrende Betriebskosten von gemeinnützigen Institutionen
-für jeweils drei Jahre eingesetzt werden. Aufgrund der Stellungnahme der Fachdirektion zum Gesuch schliesst die Sicherheitsdirektion als Verwalterin des
-Swisslos-Fonds eine Leistungsvereinbarung ab.2
-§4
-Beitragsausrichtung, Abrechnung
-1
-Die Projektbeiträge werden à fonds perdu als einmalige Auszahlung, gestaffelt,
-in Form von Defizitgarantien oder als Darlehen ausgerichtet.
-2
-Die Beitragsempfänger erstatten innert 90 Tagen nach der Projektrealisierung
-eine Abrechnung über die Verwendung der zugesprochenen Swisslos-Mittel.
-§5
-Bemessung der Beitragshöhe
-1
-Die Beitragshöhe bemisst sich an den Projektkosten, dem Eigenfinanzierungsgrad und der Beteiligung Dritter (Sponsoren, Gemeinwesen etc.).
-2
-Bei Anschubfinanzierungen wird eine vollumfängliche Kostenübernahme
-geleistet, sofern die Folgefinanzierung gesichert erscheint.
-3
-Für Festschriften, Chroniken, Jubiläumsaktivitäten und neue Vereinsfahnen
-wird ein Drittel der Projektkosten geleistet unter Berücksichtigung eines angemessenen Engagements der Gemeinde.
-§6
-Unterstützte Bereiche
-Die Swisslos-Fondsbeiträge werden folgenden Sparten zugeteilt:
-a. Kultur (Tanz- und Theaterprojekte, Festivals und Sonderausstellungen mit
-überregionaler Bedeutung, Ausstellungen in Ortsmuseen, Uniformierung und
-Teilinstrumentierung von Musikkorps, Jodlertrachten, Publikationen mit
-Bezug zum Baselbiet oder von regionaler und/oder gesamtschweizerischer
-1
-2
-
-Ergänzung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-Ergänzung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-
-3
-
-b.
-c.
-d.
-e.
-f.
-g.
-
-h.
-
-543.12
-Bedeutung, einmalige Infrastrukturbeiträge an kulturelle Institutionen, Projekte der regionalen kulturellen Standortförderung usw.);
-Denkmalpflege;
-Sozialwesen;
-Jugend und Erziehung;
-Gesundheit;
-Bildung und Forschung;
-Umwelt und Entwicklungshilfe (Natur-, Umwelt- und Landschaftsprojekte,
-Projekte zur nachhaltigen Entwicklung des sanften Tourismus, in- und ausländische Entwicklungszusammenarbeit, humanitäre Soforthilfe und Katastrophenhilfe usw.);
-übrige gemeinnützige Projekte.
-
-§7
-Ausschluss von Beiträgen
-Keine Beiträge werden gewährt an:
-a.1 laufende und wiederkehrende Betriebskosten von Institutionen. Vorbehalten
-bleibt § 2 Absatz 7.
-b. ordentlichen Gebäudeunterhalt von kulturellen und sozialen Einrichtungen;
-c. Fachtagungen und Konferenzen;
-d. Herstellung, Publikation und Vertrieb von Lehrmitteln;
-e. Äufnungen von Fonds und Vereinsvermögen;
-f. Nach- und Restfinanzierungen, nachträgliche Übernahme von Defiziten;
-g. bereits in Realisation befindliche Projekte;
-h. nicht öffentliche Vereinsanlässe und Aktivitäten;
-i. Benefizveranstaltungen;
-j.2 Projekte von Direktionen, Dienststellen und Abteilungen der kantonalen
-Verwaltung, von Gemeinden und Schulen aller Bildungsstufen gemäss
-Bildungsgesetzgebung, die der Erfüllung einer gesetzlichen Aufgabe dienen.
-
-§8
-Beitragsempfänger
-Beiträge können geleistet werden an:3
-a. gemeinnützige, kulturelle und soziale Institutionen, Vereinigungen, Stiftungen
-und Unternehmen;
-b. Vereine im Kanton Basel-Landschaft;
-c. Einzelpersonen.
-
-1
-2
-3
-
-Fassung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-Fassung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-Fassung vom 5. Februar 2013 (GS 38.58), in Kraft seit 1. März 2013.
-
-91 - 1.9.2013
-
-4
-
-543.12
-
-§9
-Verwaltung des Swisslos-Fonds
-1
-Die Verwaltung des Swisslos-Fonds untersteht der Sicherheitsdirektion.
-2
-Der Vollzugsaufwand wird der Sicherheitsdirektion zu Vollkosten aus SwisslosMitteln abgegolten.
-3
-Die Verwaltung des Swisslos-Fonds schliesst die notwendigen Vereinbarungen
-ab und überwacht deren Einhaltung.
-§ 10
-Mitwirkung und Beratung
-Bei Gesuchen um Beiträge für Projekte von kommunaler oder regionaler Bedeutung wird eine materielle Beteiligung (Koordination, Mitfinanzierung) der
-betreffenden Gemeinde vorausgesetzt.
-2
-Vor der Antragstellung an den Regierungsrat holt die Verwaltung des SwisslosFonds bei den Fachdirektionen Stellungnahmen ein.
-3
-Bei Unklarheiten bezüglich der Rechtmässigkeit einer Unterstützung mit
-Swisslos-Mitteln muss der Rechtsdienst des Regierungsrats beigezogen werden.
-1
-
-§ 11
-Beitragsgesuche
-Gesuche um Unterstützung sind schriftlich und begründet bei der Verwaltung
-Swisslos-Fonds der Sicherheitsdirektion einzureichen und müssen Angaben zum
-Projekt (Inhalt, Ort, Zeit, Verantwortlichkeit, Organisation) sowie Budget und
-Finanzierungsplan enthalten.
-2
-Bei Projekten der zeitgenössischen Kultur und von kulturellen Vereinen des
-Kantons ist gemäss den Förderkriterien der Bildungs-, Kultur- und Sportdirektion
-zu verfahren.
-3
-Bei Projekten im Sportbereich ist gemäss den Kriterien des Swisslos-Sportfonds der Bildungs-, Kultur- und Sportdirektion zu verfahren.
-1
-
-§ 12
-Zuständigkeiten
-1
-Über die Bewilligung sämtlicher Beiträge aus dem Swisslos-Fonds entscheidet
-der Regierungsrat auf Antrag der Sicherheitsdirektion.
-2
-Gesuche, die die Voraussetzungen für eine Unterstützung nicht erfüllen, werden von der Sicherheitsdirektion oder vom Regierungsrat abgewiesen.
-3
-Spätestens zu Beginn des Geschäftsjahres beschliesst der Regierungsrat auf
-Antrag der Sicherheitsdirektion plafonierte Spartenbeträge ohne Bestehen einer
-Budgetpflicht.
-§ 13
-Termine
-Beitragsgesuche an den Swisslos-Fonds werden laufend bearbeitet.
-2
-Die Prüfungdauer beträgt in der Regel drei Monate.
-3
-Beitragsgesuche müssen spätestens drei Monate vor der Realisation eingereicht werden.
-4
-Beitragsgesuche im Rahmen der ausländischen Entwicklungszusammenarbeit
-
-1
-
-5
-
-543.12
-
-sind bis 31. Oktober des dem Vergabejahr vorangehenden Jahres einzureichen.
-5
-Für Beitragsgesuche im Bereich der zeitgenössischen Kultur gelten die Eingabefristen der Bildungs-, Kultur- und Sportdirektion.
-§ 14
-Rechenschaftsablegung
-Über die Zuwendungen und Zahlungsverpflichtungen erstattet der Regierungsrat dem Landrat im Rahmen der Jahresrechnung Bericht.
-2
-Eine Aufstellung der im Geschäftsjahr bewilligten Beiträge und Projekte wird im
-Internet und auf der Swisslos-Homepage regelmässig publiziert und bis Ende
-Juni des Folgejahres der Lotterie- und W ettkommission Comlot zur Kenntnisnahme unterbreitet.
-3
-Die Geschäftsführung der Swisslos-Fondsverwaltung wird von der Finanzkontrolle geprüft.
-
-1
-
-§ 15
-Aufhebung bisherigen Rechts und Inkrafttreten
-Die Verordnung vom 14. Dezember 2004 1 über den Lotteriefonds wird aufgehoben.
-2
-Diese Verordnung tritt am 1. Mai 2011 in Kraft.
-
-1
-
-1
-
-GS 35.417, SGS 543.12
-
-91 - 1.9.2013
-
-6
-
-543.12
-
-Vademekum
-Erlasstitel
-
-Verordnung
-über den Swisslos-Fonds
-
-SGS-Nr.
-
-543.12
-
-GS-Nr.
-
-37.0469
-
-Erlass-Datum
-
-29. März 2011
-
-In Kraft seit
-
-07.04.2011
-
-Inkrafttreten der
-letzten Änderung
-
-1. März 2013
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+[^1]: SGS 100
+[^2]: GS 29.492, SGS 310
+[^3]: GS 35.417, SGS 543.12
