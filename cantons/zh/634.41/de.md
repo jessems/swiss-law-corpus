@@ -3,132 +3,96 @@ jurisdiction: "ZH"
 number: "634.41"
 title: "Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehaltes auf Dividenden und Zinsen von amerikanischen Gesellschaften und Obligationenschuldnern"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/129198/de"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/634.41-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23006"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über Steuerrückbehalt Amerika
+Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehaltes auf Dividenden und Zinsen von amerikanischen Gesellschaften und Obligationenschuldnern
 
-634.41
+(vom 13. März 1952)[^1]
 
-Verordnung
-über die Rückerstattung des zusätzlichen
-Steuerrückbehaltes auf Dividenden und Zinsen
-von amerikanischen Gesellschaften
-und Obligationenschuldnern
-(vom 13. März 1952)1
-Der Regierungsrat,7
-gestützt auf Art. 17 der Verordnung des Bundesrates vom 15. Juni
-1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 19965 und Art. 35 des Bundesgesetzes über die
-Verrechnungssteuer vom 13. Oktober 19654,
+Der Regierungsrat,[^2]
+
+gestützt auf Art. 17 der Verordnung des Bundesrates vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996[^3] und Art. 35 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965[^4],
+
 beschliesst:
-§ 1. Der zusätzliche Steuerrückbehalt auf Dividenden und Zinsen Rückerstattung
-von amerikanischen Gesellschaften und Obligationenschuldnern, dessen Rückerstattung oder Verrechnung beim Kanton verlangt werden
-kann, wird nach Massgabe des Bundesrechts zurückerstattet.
-§ 2.7 Soweit das Bundesrecht oder die nachfolgenden Bestim- Verfahren
-mungen nichts anderes anordnen, werden die im Steuergesetz vom
-8. Juni 19972 und in der Verordnung zum Steuergesetz vom 1. April
-19983 enthaltenen Verfahrensbestimmungen angewendet.
-§ 3. 1 Der Antrag auf Rückerstattung des zusätzlichen Steuer- Antrag
-rückbehaltes ist vom Anspruchsberechtigten zusammen mit den Originalabrechnungen über den Steuerrückbehalt oder einem gleichwertigen Sammelausweis beim kantonalen Steueramt einzureichen.
-2 Die Rückerstattung kann frühestens in dem auf die Fälligkeit der
-Dividenden oder Zinsen folgenden Kalenderjahr beantragt werden.
-3 Bei Tod, Wegreise ins Ausland oder Konkurs kann die Rückerstattung schon im Jahre der Fälligkeit der Dividenden oder Zinsen beantragt
-werden.
-4 Die Rückerstattung ist in allen Fällen vor Ende des dritten auf die
-Fälligkeit folgenden Kalenderjahres zu beantragen.
-5 Das Antragsformular wird dem Anspruchsberechtigten vom kantonalen Steueramt auf Verlangen unentgeltlich abgegeben. Soweit er
-dem kantonalen Steueramt bekannt ist, wird ihm das Formular von
-Amtes wegen zugestellt.
 
-1. 10. 10 - 70
+###### § 1 Rückerstattung
 
-1
+Der zusätzliche Steuerrückbehalt auf Dividenden und Zinsen von amerikanischen Gesellschaften und Obligationenschuldnern, dessen Rückerstattung oder Verrechnung beim Kanton verlangt werden kann, wird nach Massgabe des Bundesrechts zurückerstattet.
 
-634.41
+###### § 2[^2] Verfahren
 
-Verordnung über Steuerrückbehalt Amerika
+Soweit das Bundesrecht oder die nachfolgenden Bestimmungen nichts anderes anordnen, werden die im Steuergesetz vom 8. Juni 1997[^5] und in der Verordnung zum Steuergesetz vom 1. April 1998[^6] enthaltenen Verfahrensbestimmungen angewendet.
 
-Register
+###### § 3 Antrag
 
-§ 4. Das kantonale Steueramt führt das Register über den zusätzlichen Steuerrückbehalt.
+<sup>1</sup> Der Antrag auf Rückerstattung des zusätzlichen Steuerrückbehaltes ist vom Anspruchsberechtigten zusammen mit den Originalabrechnungen über den Steuerrückbehalt oder einem gleichwertigen Sammelausweis beim kantonalen Steueramt einzureichen.
 
-Entscheid
+<sup>2</sup> Die Rückerstattung kann frühestens in dem auf die Fälligkeit der Dividenden oder Zinsen folgenden Kalenderjahr beantragt werden.
 
-§ 5. 1 Das kantonale Steueramt entscheidet über den Antrag auf
-Rückerstattung des zusätzlichen Steuerrückbehaltes.
-2 Von dem aus einem andern Kanton zugezogenen Antragsteller
-kann das kantonale Steueramt eine Bescheinigung darüber verlangen,
-dass der zur Rückerstattung angemeldete zusätzliche Steuerrückbehalt am früheren Wohnort nicht schon zurückerstattet oder verrechnet worden ist. Wird die verlangte Bescheinigung nicht beigebracht, so
-wird der Antrag abgewiesen.
+<sup>3</sup> Bei Tod, Wegreise ins Ausland oder Konkurs kann die Rückerstattung schon im Jahre der Fälligkeit der Dividenden oder Zinsen beantragt werden.
 
-Mitteilung
-des Entscheides
+<sup>4</sup> Die Rückerstattung ist in allen Fällen vor Ende des dritten auf die Fälligkeit folgenden Kalenderjahres zu beantragen.
 
-§ 6. 1 Entspricht das kantonale Steueramt dem Antrag, so überweist es den zurückzuerstattenden Betrag mit der Mitteilung, dass dem
-Antrag entsprochen worden ist.
-2 Entspricht das kantonale Steueramt dem Antrag nicht oder nur
-teilweise, so teilt es dem Antragsteller den Entscheid mit Begründung
-mit.
+<sup>5</sup> Das Antragsformular wird dem Anspruchsberechtigten vom kantonalen Steueramt auf Verlangen unentgeltlich abgegeben. Soweit er dem kantonalen Steueramt bekannt ist, wird ihm das Formular von Amtes wegen zugestellt.
 
-Einsprache
+###### § 4 Register
 
-§ 7.9 Gegen den Entscheid des kantonalen Steueramtes kann der
-Antragsteller innert 30 Tagen nach Zustellung beim kantonalen Steueramt schriftlich Einsprache erheben.
+Das kantonale Steueramt führt das Register über den zusätzlichen Steuerrückbehalt.
 
-Beschwerde
+###### § 5 Entscheid
 
-§ 8.9 Gegen den Einspracheentscheid des kantonalen Steueramtes
-kann der Antragsteller innert 30 Tagen nach Zustellung bei den kantonalen Steuerrekurskommissionen schriftlich Beschwerde erheben.
+<sup>1</sup> Das kantonale Steueramt entscheidet über den Antrag auf Rückerstattung des zusätzlichen Steuerrückbehaltes.
 
-Auszahlung
+<sup>2</sup> Von dem aus einem andern Kanton zugezogenen Antragsteller kann das kantonale Steueramt eine Bescheinigung darüber verlangen, dass der zur Rückerstattung angemeldete zusätzliche Steuerrückbehalt am früheren Wohnort nicht schon zurückerstattet oder verrechnet worden ist. Wird die verlangte Bescheinigung nicht beigebracht, so wird der Antrag abgewiesen.
 
-§ 9. 1 Der zurückzuerstattende Betrag wird durch die Staatskasse
-ausbezahlt.
-2 Im Konkursfall oder bei anderer Gefährdung des Steueranspruches von Kanton oder Gemeinde kann das kantonale Steueramt die
-Verrechnung mit den Staats- und Gemeindesteuern anordnen.
+###### § 6 Mitteilung des Entscheides
 
-Wiedereinzug
+<sup>1</sup> Entspricht das kantonale Steueramt dem Antrag, so überweist es den zurückzuerstattenden Betrag mit der Mitteilung, dass dem Antrag entsprochen worden ist.
 
-§ 10. Das kantonale Steueramt führt den Wiedereinzug ungerechtfertigt zurückerstatteter Beträge durch.
+<sup>2</sup> Entspricht das kantonale Steueramt dem Antrag nicht oder nur teilweise, so teilt es dem Antragsteller den Entscheid mit Begründung mit.
 
-Strafverfolgung
+###### § 7[^7] Einsprache
 
-§ 11. Bei Widerhandlungen im Verfahren vor einer kantonalen
-Behörde beantragt das kantonale Steueramt bei der Eidgenössischen
-Steuerverwaltung die Einleitung der Strafverfolgung.
+Gegen den Entscheid des kantonalen Steueramtes kann der Antragsteller innert 30 Tagen nach Zustellung beim kantonalen Steueramt schriftlich Einsprache erheben.
 
-Aktenaufbewahrung
+###### § 8[^8] Beschwerde
 
-§ 12. Die Akten über den zusätzlichen Steuerrückbehalt werden
-vom kantonalen Steueramt zentral aufbewahrt.
+Gegen den Einspracheentscheid des kantonalen Steueramtes kann der Antragsteller innert 30 Tagen nach Zustellung beim Steuerrekursgericht schriftlich Beschwerde erheben.
 
-2
+###### § 9 Auszahlung
 
-Verordnung über Steuerrückbehalt Amerika
+<sup>1</sup> Der zurückzuerstattende Betrag wird durch die Staatskasse ausbezahlt.
 
-634.41
+<sup>2</sup> Im Konkursfall oder bei anderer Gefährdung des Steueranspruches von Kanton oder Gemeinde kann das kantonale Steueramt die Verrechnung mit den Staats- und Gemeindesteuern anordnen.
 
-§ 13.7 Diese Verordnung tritt nach Genehmigung6 durch das Eid- Inkrafttreten
-genössische Finanzdepartement in Kraft.
+###### § 10 Wiedereinzug
 
-1
+Das kantonale Steueramt führt den Wiedereinzug ungerechtfertigt zurückerstatteter Beträge durch.
 
-OS 39, 30 und GS IV, 479.
-LS 631.1.
-3 LS 631.11.
-4 SR 642.21.
-5 SR 672.933.61.
-6 Vom Eidgenössischen Finanzdepartement genehmigt am 14. Januar 2004.
-7 Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar
-2004.
-8 Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
-9 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 475; ABl 2010, 1481). In Kraft
-seit 1. August 2010.
-2
+###### § 11 Strafverfolgung
 
-1. 10. 10 - 70
+Bei Widerhandlungen im Verfahren vor einer kantonalen Behörde beantragt das kantonale Steueramt bei der Eidgenössischen Steuerverwaltung die Einleitung der Strafverfolgung.
 
-3
+###### § 12 Aktenaufbewahrung
+
+Die Akten über den zusätzlichen Steuerrückbehalt werden vom kantonalen Steueramt zentral aufbewahrt.
+
+###### § 13[^2] Inkrafttreten
+
+Diese Verordnung tritt nach Genehmigung[^9] durch das Eidgenössische Finanzdepartement in Kraft.
+
+[^1]: OS 39, 30 und GS IV, 479.
+[^2]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
+[^3]: SR 672.933.61.
+[^4]: SR 642.21.
+[^5]: LS 631.1.
+[^6]: LS 631.11.
+[^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 475; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^8]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 387; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^9]: Vom Eidgenössischen Finanzdepartement genehmigt am 14. Januar 2004.
+[^10]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
