@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27380/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -328,11 +328,8 @@ In einem Zuständigkeitskonflikt zwischen Verwaltungsbehörden
 entscheidet bei Zweifeln oder einer Bestreitung hinsichtlich der oberen
 Behörde der Staatsrat über die Zuständigkeit.
 Art. 20
-
 c) Zwischen Behörden verschiedener Staatsgewalten
-
 1 Zuständigkeitskonflikte zwischen Behörden, von denen jede einer anderen
-
 Dienst- oder Aufsichtsgewalt untersteht, und zwar derjenigen des
 Staatsrates oder des Kantonsgerichts, werden von den betroffenen oberen
 Behörden im gegenseitigen Einvernehmen entschieden. Dasselbe gilt, wenn
@@ -445,12 +442,15 @@ Berechnung
 1 Die nach Tagen bestimmten Fristen beginnen an dem Tag zu laufen, der
 
 auf ihre Mitteilung oder auf das auslösende Ereignis folgt.
+
 2 Die Frist endet am nächstfolgenden Werktag, wenn der letzte Tag der
+
 Frist auf einen Samstag, einen Sonntag, den Auffahrtstag, den
 Pfingstmontag, den Fronleichnamstag (2. Donnerstag nach Pfingsten), den
 1. August, den 15. August, den 1. November oder den 8. Dezember fällt.
 3 Im Übrigen finden die Artikel 76 und 77 des Obligationenrechts
 sinngemäss Anwendung.
+
 Art. 28
 Einhaltung
 1 Eine Frist gilt als eingehalten, wenn eine schriftliche Eingabe spätestens
@@ -491,7 +491,9 @@ Fristen stehen still:
 a) vom siebenten Tag vor Ostern bis und mit dem siebenten Tag nach
 Ostern;
 b) vom 18. Dezember bis und mit dem 2. Januar.
+
 2 In den Sachen, die in die Zuständigkeit des Kantonsgerichts fallen, stehen
+
 die Fristen auch vom 15. Juli bis und mit dem 15. August still.
 
 Art. 31
@@ -645,13 +647,11 @@ Parteien gemeinsam gestellt wurde, in mehrere Verfahren aufteilen.
 Partei eine unzulässige Verzögerung bewirken.
 Art. 43
 Zurückweisung von Eingaben
-Unleserliche, den Anstand verletzende oder weitschweifige Eingaben
+1 Unleserliche, den Anstand verletzende oder weitschweifige Eingaben
 schickt die Behörde an den Absender zurück und fordert ihn auf, sie neu
 abzufassen.
 2 Eine Eingabe, die nicht innert der von der Behörde gesetzten Frist
 geändert wird, gilt als zurückgezogen.
-1
-
 Art. 44
 
 Verfahrensdisziplin
@@ -1712,12 +1712,8 @@ Rechtsmittelbelehrung sind die Parteien darauf aufmerksam zu machen.
 3 Weisungen, die eine Beschwerdeinstanz erteilt, wenn sie in der Sache
 entscheidet und diese an die Vorinstanz zurückweist, gelten nicht als
 Weisungen im Sinne von Absatz 1.
-Art. 120
-
-Beschwerde gegen Zwischenentscheide
-
+Art. 120 Beschwerde gegen Zwischenentscheide
 1 Zwischenentscheide sind selbständig durch Beschwerde anfechtbar, wenn
-
 sie die Zuständigkeit, den Ausstand, die Verfahrenssprache, die
 aufschiebende Wirkung oder die unentgeltliche Rechtspflege betreffen.
 2 In den übrigen Fällen sind Zwischenentscheide nur dann selbständig
@@ -1992,8 +1988,11 @@ Voraussetzungen für ihre Gewährung im Verlauf des Verfahrens wegfallen.
 1
 
 Art. 143 Inhalt
-1 Die unentgeltliche Rechtspflege umfasst für den Berechtigten die
+Die unentgeltliche Rechtspflege umfasst für den Berechtigten die
 vollständige oder teilweise Befreiung von:
+
+1
+
 a) den Verfahrenskosten;
 b) der Verpflichtung, einen Kostenvorschuss oder Sicherheiten zu leisten.
 2 Ist es aufgrund der Schwierigkeit der Angelegenheit nötig, so umfasst die
@@ -2075,6 +2074,12 @@ machen.
 entscheidet über die Rückerstattung der Entschädigungen, die von den
 Behörden nach Artikel 2 Bst. a und von den Verwaltungsjustizbehörden
 festgesetzt worden sind.
+5 Um periodisch zu überprüfen, ob die Bedingungen für eine solche
+Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen
+Gewalt zuständige Amt im Abrufverfahren auf die Daten des für die
+direkten Steuern zuständigen kantonalen Amtes und der Betreibungsämter
+zugreifen; die Bestimmungen des Datenschutzes bleiben vorbehalten. Der
+Staatsrat legt die Modalitäten in einem Reglement fest.
 1) Heute: Amt für Justiz.
 
 Art. 145c Rechtsmittel
@@ -2103,18 +2108,20 @@ Tarife
 a) den Tarif der Verfahrenskosten vor den Verwaltungsjustizbehörden;
 b) den Tarif der Parteientschädigungen;
 c) den Tarif der Entschädigungen der zugewiesenen Rechtsbeistände.
-2 Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
-Spezialgesetzgebung erlassen.
-Art. 148 Rechtsmittel
-1
-Gegen die Festsetzung der Höhe der Verfahrenskosten, der
-Parteientschädigung oder der Entschädigung des zugewiesenen
 40
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 
 150.1
 
+Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
+Spezialgesetzgebung erlassen.
+2
+
+Art. 148 Rechtsmittel
+1
+Gegen die Festsetzung der Höhe der Verfahrenskosten, der
+Parteientschädigung oder der Entschädigung des zugewiesenen
 Rechtsbeistands ist die Einsprache an die Behörde, die entschieden hat,
 zulässig, sofern nur dieser Teil des Entscheides angefochten wird.
 2 Geht der Einspracheentscheid von einer Behörde aus, die nicht als letzte
@@ -2122,16 +2129,17 @@ kantonale Instanz entscheidet, so kann er bei der für die Hauptsache
 zuständigen Beschwerdeinstanz angefochten werden.
 5. TITEL
 Schlussbestimmungen
-Art. 149 Anpassung der Gesetzgebung
+Art. 149
+
+Anpassung der Gesetzgebung
+
 1 Die wegen des Inkrafttretens dieses Gesetzes erforderlichen Aufhebungen
+
 und Änderungen der kantonalen Gesetzgebung werden in einem
 Anpassungsgesetz und einem Anpassungsbeschluss vorgenommen.
 2 Das erforderliche Übergangsrecht wird ebenfalls im Anpassungsgesetz
 und im Anpassungsbeschluss geregelt.
-Art. 150
-
-Inkrafttreten
-
+Art. 150 Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Es tritt
 gleichzeitig mit dem Gesetz über die Organisation des Verwaltungsgerichts
 sowie dem Anpassungsgesetz und dem Anpassungsbeschluss in Kraft. 1)
