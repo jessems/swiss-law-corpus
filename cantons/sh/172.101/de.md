@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/71478/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/71480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -186,7 +186,7 @@ d) Tourismus
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 3
 
@@ -208,7 +208,8 @@ k) Finanzausgleich
 l) Grundbuch
 m) Grundstückschätzung
 n) Bodenrecht
-o) Vermessung
+44)
+o) Vermessung und Geoinformation
 p) Meliorationswesen
 q) Handelsregister
 22)
@@ -229,7 +230,8 @@ f) Staatsanwaltschaft
 g) Gefängnisverwaltung
 h) Grundbuchamt
 i) Amt für Grundstückschätzungen
-j) Vermessungsamt
+44)
+j) Amt für Geoinformation
 40)
 k) Handelsregisteramt/Notariat
 3 Dem Volkswirtschaftsdepartement werden zugeordnet:
@@ -426,7 +428,7 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2012 (Amtsblatt 2011, S.1666).
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 7
 
@@ -436,6 +438,8 @@ Organisationsverordnung
 
 43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2012, S. 1817).
+44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 
 8
 
