@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.62"
 title: "Reglement über die Ausübung der Fischerei im Murtensee in den Jahren 2013, 2014 und 2015"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24224/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5442"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ vom 8. August 2012
 
 über die Ausübung der Fischerei im Murtensee in den
 Jahren 2013, 2014 und 2015
+
 Die Interkantonale Kommission für die Fischerei im Murtensee
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)
 und die dazugehörige Verordnung vom 24. November 1993;
@@ -29,15 +30,10 @@ beschliesst:
 1. KAPITEL
 Fanggeräte für die Berufsfischerei
 Art. 1
-
 Netze: Allgemeines
-
 1 Das einfache Netz darf nicht länger als 100 m und nicht höher als 5 m
-
 sein. Es kann als Bodennetz oder als Schwebnetz verwendet werden.
-
 2 Das Spiegelnetz, das nur als Bodennetz verwendet werden darf, darf nicht
-
 länger als 100 m und nicht höher als 2 m sein. Die Maschenweite muss
 mindestens 45 mm betragen.
 3 Schwebnetze müssen verankert und mindestens 2 m unter der
@@ -51,20 +47,15 @@ Tabelle in Anhang 2 bestimmt.
 
 Ausübung der Fischerei im Murtensee - Interkantonales R
 
-Art. 2
-
 923.62
+
+Art. 2
 
 Bodennetze
 a) Allgemeines
-
 1 Das Bodennetz muss auf seiner ganzen Länge auf dem Grund aufliegen.
-
-Es dürfen ungeachtet der Maschenweite höchstens 25 Bodennetze
+2 Es dürfen ungeachtet der Maschenweite höchstens 25 Bodennetze
 gleichzeitig gesetzt werden.
-
-2
-
 Art. 3
 
 b) 23–28,9 mm Maschenweite
@@ -124,7 +115,9 @@ verwendet werden und muss aus dem See gehoben werden.
 e) Die Sätze müssen in gerader Linie und senkrecht zur grossen Achse des
 Sees gesetzt werden.
 Art. 7
+
 Netz mit 26–29,9 mm Maschenweite
+
 Der Gebrauch eines einzigen über 2 m hohen Netzes mit einer
 Maschenweite von 26–29,9 mm, das sitzend oder schwimmend gesetzt
 werden kann, ist unter folgenden Bedingungen gestattet:
@@ -135,8 +128,11 @@ gesetzt werden.
 d) Es darf von Samstag um 7 Uhr bis Sonntag um 16 Uhr nicht verwendet
 werden und muss aus dem See gehoben werden.
 Art. 8
+
 Netz für den Fang von Cypriniden (Weissfischen)
+
 1 Für den Fang von Cypriniden dürfen 2 Boden- oder Schwebnetze mit
+
 einer Maschenweite von 28–31,9 mm verwendet werden.
 2 Dieses Gerät darf nur in den Teilen des Sees, die mindestens 10 m tief
 sind, gesetzt werden.
@@ -154,11 +150,12 @@ Ausübung der Fischerei im Murtensee - Interkantonales R
 
 Dauer für den Gebrauch der Netze Abweichungen von
 vorgeschriebenen Wassertiefen nach den Artikeln 3–8 festlegen.
+Art. 10
 
 den
 
-Art. 10
 Netz für den Fang von Kleinfischen
+
 Jeder Kanton kann mit dem Einverständnis des anderen Kantons den
 Gebrauch von Netzen für den Fang von Kleinfischen bewilligen. Die Masse
 dieser Geräte können von den Bestimmungen in Artikel 1 abweichen.
@@ -171,7 +168,6 @@ Reuse
 Durchmesser dürfen 1,25 m nicht überschreiten. Sie kann einen oder zwei
 Eingänge haben. Die Maschenweite muss mindestens 23 mm betragen.
 2 Der Gebrauch der Reuse unterliegt folgenden Einschränkungen:
-
 a) Vom 1. Juni bis zum letzten Tag im Februar dürfen höchstens 10
 Reusen gesetzt werden.
 b) Vom Beginn der Schonzeit des Hechts bis am 31. Mai dürfen höchstens
@@ -185,16 +181,16 @@ Artikeln 3–6, 8 und 11 bewilligten Geräte verwenden.
 2 Sie dürfen höchstens die Hälfte der Netze verwenden, die höher als 2 m
 sind. Ist die Anzahl der Geräte ungerade, so wird sie aufgerundet.
 Art. 13
+
 Schnur
+
 Die Inhaber des Patents A dürfen beliebig viele Setzschnüre und
 Schwebschnüre verwenden, wobei letztere höchstens 500 einfache,
 doppelte oder dreifache Angelhaken aufweisen dürfen.
 2. KAPITEL
 Fanggeräte für die Berufs- und Sportfischerei
 Art. 14
-
 Schäubli
-
 1 Die Inhaber eines Patents A dürfen beliebig viele Schäubli verwenden.
 2 Die Inhaber eines Patents B oder C dürfen höchstens 12 Schäubli
 verwenden.
@@ -205,12 +201,14 @@ Ausübung der Fischerei im Murtensee - Interkantonales R
 
 923.62
 
-Das Schäubli darf nur einen einzigen einfachen, doppelten oder
-dreifachen Angelhaken aufweisen (siehe Art. 17).
 3
 
+Das Schäubli darf nur einen einzigen einfachen, doppelten oder
+dreifachen Angelhaken aufweisen (siehe Art. 17).
 Art. 15
+
 Angeln: Allgemeines
+
 Die Angeln dürfen mit Ausnahme der Schleppangel und der Hegene
 (Gambe) einen einzigen Köder mit einfachen, doppelten oder dreifachen
 Angelhaken, insgesamt jedoch höchstens 9 Schenkel aufweisen.
@@ -218,13 +216,13 @@ Art. 16
 
 Angelhaken und Köder
 
+1
+
 Die Verwendung von lebenden Köderfischen für den Fang von
 Raubfischen ist nur Berufsfischern und Sportfischern, die Inhaber eines
 Sachkundenachweises (SaNa) sind, erlaubt.
 2 Die Verwendung lebender Köderfische ist nur innerhalb eines 300 m
 breiten Streifens der Uferzone und mit folgenden Geräten erlaubt:
-1
-
 a) der von einem Berufspatentinhaber verwendeten Schnur;
 b) dem von einem Sportfischereipatentinhaber verwendeten Schäubli;
 c) der Schwebangel, Senkangel (abgesehen von der Gambe) oder
@@ -233,7 +231,6 @@ aus verwendet werden.
 3 Lebende Köderfische dürfen nur am Maul am Angelhaken befestigt
 werden.
 4 Als Köder dürfen nicht verwendet werden:
-
 a) Fische und Krebse, die zu einer im Murtensee standortfremden Art
 gehören;
 b) Fische mit Gefährdungsstatus 1, 2, 3 oder 4 gemäss Anhang 1;
@@ -242,44 +239,24 @@ Art. 17
 
 Angeln mit Widerhaken
 
-1 Angeln mit Widerhaken dürfen nicht verwendet werden.
-2 Berufsfischer und Sportfischer, die Inhaber eines SaNa sind, dürfen
-Angeln mit Widerhaken jedoch verwenden für:
+Die Verwendung von Angeln mit Widerhaken ist nur Berufsfischern und
+Sportfischern, die Inhaber eines Sachkundenachweises (SaNa) sind, erlaubt.
+Art. 18
 
-–
+Gambe für den Fang von Barschen (Egli) und Felchen (Palée)
 
-die Gambenfischerei;
-
-–
-
-die Schleppangelfischerei;
-
-–
-–
-
-die Fischerei mit lebenden Köderfischen;
-die Fischerei mit dem Schäubli, unter der Bedingung, dass der Fischer
-das Gerät aus der Nähe überwacht.
-
+Es darf nur eine Gambe verwendet werden, und zwar unter folgenden
+Bedingungen:
+a) Ihre Verwendung ist für den Fang von Barschen (Egli) vom 15. April
+bis 31. Mai und für den Fang von Felchen (Palée) vom 15. Oktober bis
+31. Dezember verboten.
+b) Sie darf mit höchstens 5 einfachen Angelhaken verwendet werden.
 5
 
 Ausübung der Fischerei im Murtensee - Interkantonales R
 
 923.62
 
-3 Berufsfischer, die Inhaber eines Patents A oder B sind, dürfen Angeln mit
-
-Widerhaken zudem für die Fischerei mit der Setzschnur und der
-Schwebschnur verwenden.
-Art. 18
-
-Gambe für den Fang von Barschen (Egli) und Felchen
-
-Es darf nur eine Gambe verwendet werden, und zwar unter folgenden
-Bedingungen:
-a) Ihre Verwendung ist vom 15. April bis 31. Mai und vom 15. Oktober
-bis 31. Dezember verboten.
-b) Sie darf mit höchstens 5 einfachen Angelhaken verwendet werden.
 c) Ihre Verwendung von einem absichtlich getriebenen Wasserfahrzeug
 aus ist nicht gestattet, und es ist verboten, das Wasserfahrzeug an einer
 Boje oder einem Fischereigerät zu befestigen oder sich diesen auf
@@ -310,16 +287,13 @@ Ausübung der Schleppangelfischerei innerhalb der inneren Uferzone
 parallel zum Ufer zu fahren, vorausgesetzt, dass das Wasserfahrzeug die
 vorgeschriebene Kennzeichnung trägt. Die Höchstgeschwindigkeit ist auf
 10 km/h beschränkt.
-
-6
-
-Ausübung der Fischerei im Murtensee - Interkantonales R
-
-923.62
-
 Art. 20
+
 Andere Angeln
-1 Von den folgenden Angeln dürfen höchstens 4 verwendet werden:
+
+1
+
+Von den folgenden Angeln dürfen höchstens 4 verwendet werden:
 Schwebangel, Senkangel, Setzangel oder Wurfangel.
 2 Die vom Ufer aus verwendete Angelrute darf nicht mehr als 10 m vom
 Fischer entfernt sein. Jede Angel muss überwacht werden.
@@ -331,6 +305,12 @@ Es darf nur eine Köderfischsenke verwendet werden. Ihr Gebrauch ist wie
 folgt geregelt:
 a) Die Köderfischsenke darf eine Seitenlänge von höchstens 1 m haben.
 b) Sie darf in höchstens 1 m Tiefe gesetzt werden.
+6
+
+Ausübung der Fischerei im Murtensee - Interkantonales R
+
+923.62
+
 c) Sie darf nur für den Fang von Köderfischen und nur für den
 Eigenbedarf des Inhabers des Fischereipatents verwendet werden.
 d) Mit der Köderfischsenke dürfen nur Fische der in Artikel 26 Abs. 1
@@ -341,33 +321,32 @@ Köderflasche
 
 1 Es ist verboten, mehr als 2 Köderflaschen zu verwenden.
 2 Die Köderflasche darf nur für den Fang von Ködern verwendet werden,
-
 die der Fischer für den persönlichen Gebrauch benötigt.
 
 Art. 23
+
 Kescher oder Feumer
+
 Der Kescher oder Feumer darf nur dazu verwendet werden, um den mit
 einem anderen Gerät gefangenen Fisch aus dem Wasser zu ziehen.
 Art. 24
+
 Pflicht, die Geräte zu heben
+
 1 Die Patentinhaber müssen ihre Geräte mit Ausnahme der in der Zeit vom
+
 1. Mai bis 30. September in weniger als 20 m Wassertiefe gesetzten Reuse
 innert 24 Stunden heben.
 2 Bei anhaltend schlechtem Wetter können die Fischereiaufseher
 Ausnahmen von Absatz 1 gestatten.
 Art. 25
+
 Kennzeichnung der Fischereigeräte
+
 Jedes ins Wasser ausgesetzte oder ausgelegte Fischereigerät muss mit
 einem schwimmenden Kennzeichen versehen sein, das den Namen und
 Vornamen des Eigentümers des Geräts aufweist. Zudem muss Folgendes
 beachtet werden:
-
-7
-
-Ausübung der Fischerei im Murtensee - Interkantonales R
-
-923.62
-
 a) Die Netze und Sätze werden an jedem Ende mit einer Boje von
 mindestens 10 l oder mit einer Fahne versehen, die mindestens 60 cm
 aus dem Wasser ragt.
@@ -381,6 +360,13 @@ werden.
 d) Das Schäubli und die Köderflasche müssen ebenfalls mit einem gut
 lesbaren Kennzeichen versehen werden, so dass der Eigentümer
 identifiziert werden kann.
+
+7
+
+Ausübung der Fischerei im Murtensee - Interkantonales R
+
+923.62
+
 e) Die Kennzeichen dürfen nur mit einer Kette oder einem Metallkabel
 befestigt werden, wenn die ersten 2 Meter der Kette bzw. des Kabels
 unter der Wasseroberfläche durch eine steife Hülle geschützt oder durch
@@ -457,6 +443,7 @@ Fischereiverbot
 –
 
 3 Sportfischer dürfen keine Krebse fangen.
+4
 
 Geschützte Fische oder solche, die das in Absatz 1 vorgeschriebene
 Mindestmass nicht erreichen und die von den Fischern als nicht mehr
@@ -467,38 +454,23 @@ werden. Felchen und Barsche (Egli), die mit Netzen oder Reusen gefangen
 werden, können jedoch behalten werden.
 5 Krebse, die von Berufsfischern im Murtensee gefangen wurden, dürfen
 ausserhalb des Sees nicht lebendig transportiert werden.
-4
-
 Art. 27
-
 Fangzeiten
-
 1 Das Fischen ist zu folgenden Zeiten gestattet:
-
-–
-
-Sommerzeit: von 4 bis 22 Uhr;
-
-–
-
-Winterzeit: von 6 bis 19 Uhr.
-
+– Sommerzeit: von 4 bis 22 Uhr;
+– Winterzeit: von 6 bis 19 Uhr.
 2 Eine halbe Stunde vor Fischereibeginn ist es erlaubt, auf dem See mit
-
 trockenen Fischereigeräten zu fahren.
-Eine halbe Stunde nach Fischereischluss ist es verboten, sich mit
+3 Eine halbe Stunde nach Fischereischluss ist es verboten, sich mit
 Fischereigeräten oder mit Fischen auf dem See zu befinden.
 4 Es ist verboten, Fischereigeräte am Vortag ihrer Verbotszeit zu setzen und
 sie am ersten Tage nach der Verbotszeit zu heben.
-3
-
 Art. 28
 
 Kontrolle und Hälterung der gefangenen Fische
 
 1 Fische und Krebse müssen schonend gefangen werden.
 2 Zum Verzehr bestimmte Fische sind unverzüglich zu töten. Berufsfischer
-
 und Fischer, die über einen SaNa gemäss Artikel 5a der eidgenössischen
 Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei
 (VBGF) verfügen, dürfen lebende Fische kurzfristig hältern; die Fische
@@ -515,8 +487,7 @@ Ausübung der Fischerei im Murtensee - Interkantonales R
 können gemacht werden bei Fischen, die möseln (Karpfen und andere
 Weissfische im Sommer).
 4 Verletzte Fische dürfen nicht lebend gehältert werden.
-
-Fische, die von Berufsfischern gefangen worden sind und die wegen
+5 Fische, die von Berufsfischern gefangen worden sind und die wegen
 widriger Witterungsverhältnisse oder Massenfang nicht unverzüglich
 getötet werden können, dürfen auf Eis oder in Eiswasser transportiert
 werden und sind zum frühestmöglichen Zeitpunkt, jedoch spätestens bei
@@ -524,39 +495,28 @@ Ankunft im Betrieb zu töten.
 6 Die gefangenen Fische dürfen vor dem Ende des Fischereiausflugs nicht
 so verstümmelt werden, dass ihre Grösse und Anzahl nicht mehr ermittelt
 werden kann.
-5
-
 7 Gehälterte Fische dürfen nicht wieder ins Wasser ausgesetzt werden.
 8 Die Bestimmungen der Absätze 2–4 gelten nicht für lebende Köderfische.
 9
 Fische und Krebse müssen gemäss den Anforderungen der
 eidgenössischen Tierschutzverordnung vom 23. April 2008 (Art. 177 ff.
 TSchV) getötet werden.
-
 Art. 29
+
 Höchstfangzahl
+
 1
+
 Inhaber von Sportfischereipatenten und Personen, die keine
 patentpflichtige Fischerei ausüben, dürfen pro Tag höchstens 70 Barsche
 (Egli) und pro Kalenderjahr höchstens 1500 Barsche (Egli) fangen.
 2
 Inhaber von Sportfischereipatenten und Personen, die keine
 patentpflichtige Fischerei ausüben, dürfen pro Tag höchstens fangen:
-–
-
-5 Hechte;
-
-–
-
-8 Zander;
-
-–
-
-10 Felchen;
-
-–
-
-2 Forellen.
+– 5 Hechte;
+– 8 Zander;
+– 10 Felchen;
+– 2 Forellen.
 3
 Inhaber von Sportfischereipatenten und Personen, die keine
 patentpflichtige Fischerei ausüben, dürfen pro Kalenderjahr höchstens 150
@@ -577,9 +537,7 @@ Ausübung der Fischerei im Murtensee - Interkantonales R
 4. KAPITEL
 Örtliches Fischereiverbot
 Art. 30
-
 Schongebiete
-
 Jegliche Fischerei ist verboten:
 a) in dem Teil des Broyekanals, der sich im See befindet, und in einem
 Umkreis von 100 m von den Molenenden mit Netzen oder Reusen;
@@ -598,7 +556,6 @@ a) von Molen und Landestegen aus bei der Aus- oder Einfahrt eines
 Kursschiffes;
 b) weniger als 30 m von den offenen, öffentlichen Badeanstalten entfernt.
 2 Am Eingang und innerhalb von Häfen ist es verboten:
-
 a) Angeln auszuwerfen oder mit einer Wurfangel zu fischen;
 b) Netze und Reusen so zu setzen, dass sie die Schifffahrt behindern oder
 Schiffe und ihre Insassen gefährden.
@@ -622,9 +579,12 @@ Ausübung der Fischerei im Murtensee - Interkantonales R
 923.62
 
 Genehmigung
-Die Artikel 1–30, 33 und Anhänge 1 und 2 dieses Reglements sind vom
-Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation am 2.10.2012 genehmigt worden.
+Die Artikel 1–30, 33 und Anhänge 1 und 2 dieses Reglements sind am
+2.10.2012 vom Eidgenössischen Departement für Umwelt, Verkehr,
+Energie und Kommunikation genehmigt worden.
+Die durch Beschluss vom 23.1.2014 geänderte Artikel 17 und 18 sind am
+9.4.2014 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie
+und Kommunikation genehmigt worden.
 
 12
 
@@ -633,7 +593,6 @@ Kommunikation am 2.10.2012 genehmigt worden.
 Ausübung der Fischerei im Murtensee - Interkantonales R
 
 ANHANG 1
-
 Gefährdungsstatus der Fische im Murtensee (Art. 16)
 Nom vernaculaire/
 local
@@ -679,25 +638,20 @@ Schneider
 Abramis brama
 Alburnoides
 bipunctatus
-Alburnus alburnus
-Barbus barbus
-Blicca bjoerkna
-Chondrostoma
-nasus
-Cyprinus carpio
-Gobio gobio
-Leuciscus
-leuciscus
-Phoxinus phoxinus
-Rhodeus amarus
-Rutilus rutilus
 
 NG
 3, E
 
-NG
+13
 
-NG
+923.62
+
+Ausübung der Fischerei im Murtensee - Interkantonales R
+
+Nom vernaculaire/
+local
+
+Name deutsch/lokal
 
 Ablette
 Barbeau
@@ -732,22 +686,34 @@ Blageon
 Tanche
 Esocidae:
 Brochet
-
-Alet
-Strömer
-Schleie
-
-Scardinius
-erythrophthalmus
-Squalius cephalus
-Telestes souffia
-Tinca tinca
-
-Hecht
-
-Esox lucius
+Gadidae:
+Lotte
+Gasterosteidae:
+Epinoche
+Nemacheilidae:
+Loche franche
+Percidae:
+Grémille
 
 Rotfeder
+
+Name
+wissenschaftlich
+
+Alburnus alburnus
+Barbus barbus
+Blicca bjoerkna
+Chondrostoma
+nasus
+Cyprinus carpio
+Gobio gobio
+Leuciscus
+leuciscus
+Phoxinus phoxinus
+Rhodeus amarus
+Rutilus rutilus
+
+Gefährdungsstatus 1
 
 NG
 4
@@ -760,34 +726,26 @@ NG
 2, E
 NG
 
+Alet
+Strömer
+Schleie
+
+Scardinius
+erythrophthalmus
+Squalius cephalus
+Telestes souffia
+Tinca tinca
+
+NG
 NG
 3, E
 NG
 
-13
+Hecht
 
-923.62
+Esox lucius
 
-Ausübung der Fischerei im Murtensee - Interkantonales R
-
-Nom vernaculaire/
-local
-
-Gadidae:
-Lotte
-Gasterosteidae:
-Epinoche
-Nemacheilidae:
-Loche franche
-Percidae:
-Grémille
-
-Name deutsch/lokal
-
-Name
-wissenschaftlich
-
-Gefährdungsstatus 1
+NG
 
 Trüsche
 
@@ -814,25 +772,44 @@ Kaulbarsch
 
 Gymnocephalus
 cernua
-Perca fluviatilis
 
 NG
 
-4
-2
+14
 
-4, E
+923.62
+
+Ausübung der Fischerei im Murtensee - Interkantonales R
+
+Nom vernaculaire/
+local
 
 Perche
 Salmonidae:
 Truite de rivière
 Truite lacustre
-
-Flussbarsch, Egli
-
 Omble-chevalier
 Siluridae:
 Silure glâne
+
+Name deutsch/lokal
+
+Name
+wissenschaftlich
+
+Gefährdungsstatus 1
+
+Flussbarsch, Egli
+
+Perca fluviatilis
+
+NG
+
+Bachforelle
+Seeforelle
+
+4
+2
 
 Seesaibling
 
@@ -845,22 +822,18 @@ Wels
 
 Silurus glanis
 
-Bachforelle
-Seeforelle
-
-NG
+4, E
 
 3
 
-1 Gefährdungsstatus der Art: 1 = vom
+1 Gefährdungsstatus der Art: 1 = vom Aussterben bedroht, 2 = stark gefährdet,
 
-Aussterben bedroht, 2 = stark gefährdet,
 3 = gefährdet, 4 = potenziell gefährdet, NG = nicht gefährdet, E = europäisch
 geschützt nach Berner Konvention.
 Nach Anhang 1 der Verordnung vom 24. November 1993 zum Bundesgesetz über
 die Fischerei
 
-14
+15
 
 Ausübung der Fischerei im Murtensee - Interkantonales R
 
@@ -925,14 +898,13 @@ Krebs)
 Orconectes
 limosus
 
-15
+16
 
 923.62
 
 Ausübung der Fischerei im Murtensee - Interkantonales R
 
 ANHANG 2
-
 Messen der Fischereinetzhöhe (Art. 1 Abs. 5)
 Fischereinetzhöhe im Wasser HP = 2 m
 Maschenweite
@@ -1026,5 +998,10 @@ geschlossene Maschen (m)
 5,0
 4,9
 5,0
+17
 
-16
+Ausübung der Fischerei im Murtensee - Interkantonales R
+
+923.62
+
+18
