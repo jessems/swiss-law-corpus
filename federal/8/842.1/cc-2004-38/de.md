@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Verordnung vom 26. November 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsverordnung, WFV)"
 short: "WFV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 842.1
 
 (Wohnraumförderungsverordnung, WFV)
-vom 26. November 2003 (Stand am 1. Januar 2013)
+vom 26. November 2003 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46 Absatz 1 des Bundesgesetzes vom 21. März 20031 über die
@@ -758,7 +758,9 @@ Finanzmittel zur Äufnung eines Fonds zur Verfügung stellen.
 
 2 Die Dachorganisationen richten Trägern des gemeinnützigen Wohnungsbaus aus
 
-dem Fonds Darlehen als objektbezogene Restfinanzierungshilfen aus. Darlehensrückzahlungen fliessen in den Fonds zurück und können für weitere Darlehen verwendet werden.
+dem Fonds Darlehen als objektbezogene Restfinanzierungshilfen oder als Finanzierungshilfen für den Erwerb von Land zur Erstellung von preisgünstigem Wohnraum
+aus. Darlehensrückzahlungen fliessen in den Fonds zurück und können für weitere
+Darlehen verwendet werden.16
 3 Die Dachorganisationen haben den Fonds separat auszuweisen. Sie sind verpflich-
 
 tet, die Mittel bei einem Bankinstitut verzinslich anzulegen oder in risikoarme
@@ -771,14 +773,17 @@ digung, die Entschädigung der Dachorganisationen sowie die für die auszurichte
 5 Der Fonds der Schweizerischen Stiftung zur Förderung von Wohneigentum wird
 
 nach den Bestimmungen des Wohnbau- und Eigentumsförderungsgesetzes vom
-4. Oktober 197416 (WEG) weiter geführt.
+4. Oktober 197417 (WEG) weiter geführt.
 
 14
 15
 16
+17
 
 SR 220
 SR 220
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3557).
 SR 843
 
 11
@@ -1035,9 +1040,9 @@ zu viel bezogenen Beträge an die Mieterschaft gesetzt.
 Art. 60
 1 Das WBF erlässt Bestimmungen für Wohnbaugenossenschaften, die gestützt auf
 
-den Bundesbeschluss vom 7. Oktober 194717 über Wohnungsfürsorge für Bundespersonal Darlehen erhalten haben. Dabei regelt es insbesondere die Mietzinsgestaltung sowie die Überprüfung der Mietzinse.
+den Bundesbeschluss vom 7. Oktober 194718 über Wohnungsfürsorge für Bundespersonal Darlehen erhalten haben. Dabei regelt es insbesondere die Mietzinsgestaltung sowie die Überprüfung der Mietzinse.
 
-17
+18
 
 [BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
 
@@ -1069,31 +1074,31 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung (1) vom 22. Februar 196618 über Bundeshilfe zur Förderung des
+Verordnung (1) vom 22. Februar 196619 über Bundeshilfe zur Förderung des
 Wohnungsbaues;
 
 2.
 
-Verordnung (2) vom 22. Februar 196619 über Bundeshilfe zur Förderung des
+Verordnung (2) vom 22. Februar 196620 über Bundeshilfe zur Förderung des
 Wohnungsbaues;
 
 3.
 
-Verordnung vom 24. Januar 199220 über die Einkommens- und Vermögensgrenzen bei der Verbilligung der Mietzinse;
+Verordnung vom 24. Januar 199221 über die Einkommens- und Vermögensgrenzen bei der Verbilligung der Mietzinse;
 
 4.
 
-Verordnung vom 18. Februar 197621 über die Bruttoanlagekosten bei der
+Verordnung vom 18. Februar 197622 über die Bruttoanlagekosten bei der
 Verbilligung der Mietzinse;
 
 5.
 
-Verordnung vom 20. November 199122 über die Mietzinsfestsetzung bei
+Verordnung vom 20. November 199123 über die Mietzinsfestsetzung bei
 Wohnbauten mit Bundeshilfe;
 
 6.
 
-Vollzugsverordnung III vom 16. September 197023 zum Bundesgesetz über
+Vollzugsverordnung III vom 16. September 197024 zum Bundesgesetz über
 Massnahmen zur Förderung des Wohnungsbaues (Erschliessungshilfe).
 
 Art. 62
@@ -1102,12 +1107,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
-18
 19
 20
 21
 22
 23
+24
 
 16
 
