@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/8460/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Verordnung fest.
 KV (bGS 111.1)
 PG (bGS 142.21)
 * vgl. Änderungstabelle am Schluss des Erlasses
-965
+Lf. Nr. / Abl. 965
 2)
 
 1
@@ -72,9 +72,12 @@ Anwendungsbereich
 Diese Verordnung gilt für alle Angestellten des Kantons, die dem Personalgesetz unterstellt sind.
 2
 
-Für die Angestellten nach Art. 10 PG, die Direktorin oder den Direktor Spitalverbund, die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte, die Lehrenden an kantonalen Schulen, ausgenommen die Rektorinnen und Rektoren, die Fachpersonen der Logopädie und Psychomotoriktherapie, die Angehörigen der Kantonspolizei und Personen mit speziellen Funktionen gelten
-im Besonderen die Bestimmungen im 2. Abschnitt und, soweit sie diesen
-nicht widersprechen, die Bestimmungen im 1. Abschnitt.
+Für die Angestellten nach Art. 10 PG, die Direktorin oder den Direktor
+Spitalverbund, die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte, die
+Lehrenden an kantonalen Schulen, ausgenommen die Rektorinnen und
+Rektoren, die Fachpersonen der Logopädie und Psychomotoriktherapie, die
+Angehörigen der Kantonspolizei und Personen mit speziellen Funktionen
+gelten im Besonderen die Bestimmungen im 2. Abschnitt und, soweit sie diesen nicht widersprechen, die Bestimmungen im 1. Abschnitt.
 II. Lohn
 Art. 3
 
@@ -190,8 +193,8 @@ bis zu 5 % unterhalb des Minimums einer Gehaltsklasse festlegen.
 2
 
 Der Regierungsrat kann zur Gewinnung oder Erhaltung von besonders
-qualifizierten Angestellten in begründeten Ausnahmefällen einen bis zu 10 %
-über dem Maximum einer Gehaltsklasse liegenden Lohn gewähren.
+qualifizierten Angestellten in begründeten Ausnahmefällen einen bis zu
+10 % über dem Maximum einer Gehaltsklasse liegenden Lohn gewähren.
 3
 
 Die Lohngrenzen nach Art. 34 Abs. 4 PG dürfen nicht unter- oder überschritten werden.
@@ -307,7 +310,8 @@ die Betreuung eines Kindes während der Arbeitszeit kann nicht anders
 sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
 die Betreuung erfolgt durch eine dazu spezialisierte Einrichtung oder
 Person;
-der Kanton stellt kein eigenes oder entsprechend vergünstigtes Betreuungsangebot zur Verfügung;
+der Kanton stellt kein eigenes oder entsprechend vergünstigtes
+Betreuungsangebot zur Verfügung;
 es werden anderweitig keine Beiträge ausgerichtet.
 
 2
@@ -708,8 +712,7 @@ Inkrafttreten
 
 Element
 Art. 9 Abs. 1
-Art. 15 Abs. 1,
-b)
+Art. 15 Abs. 1, b)
 
 Änderung
 geändert
@@ -717,8 +720,7 @@ aufgehoben
 
 Lf. Nr. / Abl.
 1136
-1178 / Abl.
-2010, S. 1501
+1178 / 2010, S. 1501
 
 13
 
@@ -729,8 +731,7 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 9 Abs. 1
-Art. 15 Abs. 1,
-b)
+Art. 15 Abs. 1, b)
 
 14
 
@@ -748,11 +749,10 @@ aufgehoben
 
 Lf. Nr. / Abl.
 1136
-1178 / Abl.
-2010, S. 1501
+1178 / 2010, S. 1501
 
-Lohntabelle 2013 – BVO Anhang 1
-(Löhne 2013; ohne generelle Erhöhung)
+Lohntabelle 2014 – BVO Anhang 1
+(Löhne 2014; inkl. 0.4% generelle Erhöhung)
 
 Jahresgehalt
 Gehaltsklasse
@@ -779,407 +779,407 @@ Differenz
 
 1
 
-1-108
+1 - 108
 
-53'067
+53'279
 
-42'453
+42'623
 
-63'680
+63'935
 
-21'227
+21'312
 
-4'082
+4'099
 
-3'266
+3'279
 
-4'898
+4'918
 
-1'632
+1'639
 
 2
 
-109-135
+109 - 135
 
-57'040
+57'268
 
-45'632
+45'815
 
-68'447
+68'721
 
-22'815
+22'906
 
-4'388
+4'405
 
-3'510
+3'524
 
-5'265
+5'286
 
-1'755
+1'762
 
 3
 
-136-163
+136 - 163
 
-61'310
+61'555
 
-49'660
+49'859
 
-72'959
+73'251
 
-23'299
+23'392
 
-4'716
+4'735
 
-3'820
+3'835
 
-5'612
+5'635
 
-1'792
+1'800
 
 4
 
-164-192
+164 - 192
 
-65'899
+66'163
 
-53'378
+53'592
 
-78'420
+78'734
 
-25'042
+25'142
 
-5'069
+5'089
 
-4'106
+4'122
 
-6'032
+6'056
 
-1'926
+1'934
 
 5
 
-193-222
+193 - 222
 
-70'833
+71'116
 
-58'082
+58'314
 
-83'584
+83'918
 
-25'502
+25'604
 
-5'449
+5'471
 
-4'468
+4'486
 
-6'430
+6'455
 
-1'962
+1'969
 
 6
 
-223-253
+223 - 253
 
-76'138
+76'442
 
-62'433
+62'683
 
-89'842
+90'201
 
-27'409
+27'518
 
-5'857
+5'881
 
-4'803
+4'822
 
-6'911
+6'939
 
-2'108
+2'117
 
 7
 
-254-285
+254 - 285
 
-81'836
+82'164
 
-67'924
+68'196
 
-95'748
+96'131
 
-27'824
+27'935
 
-6'295
+6'321
 
-5'225
+5'246
 
-7'365
+7'395
 
-2'140
+2'149
 
 8
 
-286-318
+286 - 318
 
-87'963
+88'315
 
-73'009
+73'301
 
-102'917
+103'329
 
-29'908
+30'028
 
-6'767
+6'794
 
-5'616
+5'639
 
-7'917
+7'948
 
-2'301
+2'309
 
 9
 
-319-352
+319 - 352
 
-94'548
+94'927
 
-79'421
+79'739
 
-109'675
+110'114
 
-30'254
+30'375
 
-7'273
+7'302
 
-6'109
+6'134
 
-8'437
+8'470
 
-2'328
+2'336
 
 10
 
-353-387
+353 - 387
 
-101'625
+102'032
 
-85'365
+85'706
 
-117'885
+118'357
 
-32'520
+32'651
 
-7'818
+7'849
 
-6'567
+6'593
 
-9'068
+9'104
 
-2'501
+2'511
 
 11
 
-388-423
+388 - 423
 
-109'234
+109'671
 
-92'850
+93'221
 
-125'618
+126'120
 
-32'768
+32'899
 
-8'403
+8'437
 
-7'142
+7'171
 
-9'663
+9'702
 
-2'521
+2'531
 
 12
 
-424-460
+424 - 460
 
-117'411
+117'880
 
-99'798
+100'197
 
-135'023
+135'563
 
-35'225
+35'366
 
-9'032
+9'068
 
-7'677
+7'707
 
-10'386
+10'428
 
-2'709
+2'721
 
 13
 
-461-498
+461 - 498
 
-126'201
+126'706
 
-107'270
+107'699
 
-145'131
+145'712
 
-37'861
+38'013
 
-9'708
+9'747
 
-8'252
+8'285
 
-11'164
+11'209
 
-2'912
+2'924
 
 14
 
-499-537
+499 - 537
 
-135'648
+136'191
 
-115'301
+115'762
 
-155'995
+156'619
 
-40'694
+40'857
 
-10'435
+10'477
 
-8'869
+8'905
 
-12'000
+12'048
 
-3'131
+3'143
 
 15
 
-538-577
+538 - 577
 
-145'803
+146'387
 
-123'933
+124'429
 
-167'673
+168'344
 
-43'740
+43'915
 
-11'216
+11'261
 
-9'533
+9'571
 
-12'898
+12'950
 
-3'365
+3'379
 
 16
 
-578-618
+578 - 618
 
-156'717
+157'344
 
-133'209
+133'742
 
-180'224
+180'945
 
-47'015
+47'203
 
-12'055
+12'104
 
-10'247
+10'288
 
-13'863
+13'919
 
-3'616
+3'631
 
 17
 
-619-660
+619 - 660
 
-168'448
+169'122
 
-143'182
+143'755
 
-193'714
+194'489
 
-50'532
+50'734
 
-12'958
+13'010
 
-11'014
+11'058
 
-14'901
+14'961
 
-3'887
+3'903
 
 18
 
-661-703
+661 - 703
 
-181'058
+181'783
 
-153'899
+154'515
 
-208'217
+209'050
 
-54'318
+54'535
 
-13'928
+13'984
 
-11'838
+11'886
 
-16'017
+16'081
 
-4'179
+4'195
 
 19
 
-704-747
+704 - 747
 
-194'611
+195'390
 
-165'419
+166'081
 
-223'803
+224'698
 
-58'384
+58'617
 
-14'971
+15'030
 
-12'725
+12'775
 
-17'216
+17'284
 
-4'491
+4'509
 
 20
 
 ab 748
 
-209'179
+210'015
 
-177'801
+178'512
 
-240'556
+241'518
 
-62'755
+63'006
 
-16'091
+16'155
 
-13'677
+13'732
 
-18'504
+18'578
 
-4'827
+4'846
 
-Gemäss RRB-2012-641 vom 13. November 2012 werden die Werte 2012 (Anhang 1 BVO) per 1. Januar 2013 generell nicht erhöht.
-Gemäss RRB-2012-245 vom 8. Mai 2012 beschliesst der Regierungsrat die Anpassung des Höchstlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 254'400 und die
-Anpassung des Mindestlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 42'400.
+Gemäss RRB-2013-610 vom 10. Dezember 2013 werden die Werte 2013 (Anhang 1 BVO) per 1. Januar 2014 generell um 0.4% erhöht.
+Gemäss RRB-2012-245 vom 8. Mai 2012 hat der Regierungsrat beschlossen, die Anpassung des Höchstlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 254'400 und die
+Anpassung des Mindestlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 42'400 festzusetzen.
 
 "OIBOH
 
@@ -1387,14 +1387,14 @@ Total
 
 1000
 
-142.211
-
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2012
+142.211
+
+Lohntabelle für kantonale Lehrende für das Jahr 2014
 Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über
-die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
-vom 26. Mai 2010.
+die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen
+Schulen vom 26. Mai 2010.
 Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
 Laufbahn-
 
@@ -1416,213 +1416,213 @@ Kategorie D
 
 1
 
-92'850
+93'221
 
-90'529
+90'891
 
-88'207
+88'560
 
-83'565
+83'899
 
 2
 
-98'167
+98'560
 
-95'713
+96'096
 
-93'259
+93'632
 
-88'351
+88'704
 
 3
 
-103'485
+103'899
 
-100'898
+101'302
 
-98'311
+98'704
 
-93'137
+93'510
 
 4
 
-110'498
+110'940
 
-107'736
+108'167
 
-104'973
+105'393
 
-99'448
+99'846
 
 5
 
-113'761
+114'216
 
-110'917
+111'361
 
-108'073
+108'505
 
-102'385
+102'795
 
 6
 
-119'201
+119'678
 
-116'221
+116'686
 
-113'241
+113'694
 
-107'281
+107'710
 
 7
 
-121'497
+121'983
 
-118'459
+118'933
 
-115'422
+115'884
 
-109'347
+109'784
 
 8
 
-123'675
+124'170
 
-120'583
+121'065
 
-117'491
+117'961
 
-111'307
+111'752
 
 9
 
-124'763
+125'262
 
-121'644
+122'131
 
-118'525
+118'999
 
-112'287
+112'736
 
 10
 
-125'618
+126'120
 
-122'478
+122'968
 
-119'337
+119'814
 
-113'056
+113'508
 
 11
 
-134'697
+135'236
 
-131'330
+131'855
 
-127'962
+128'474
 
-121'228
+121'713
 
 12
 
-136'876
+137'424
 
-133'454
+133'988
 
-130'033
+130'553
 
-123'189
+123'682
 
 13
 
-139'057
+139'613
 
-135'581
+136'123
 
-132'104
+132'632
 
-125'152
+125'653
 
 14
 
-141'237
+141'802
 
-137'706
+138'257
 
-134'176
+134'713
 
-127'114
+127'622
 
 15
 
-143'418
+143'992
 
-139'833
+140'392
 
-136'247
+136'792
 
-129'077
+129'593
 
 16
 
-149'959
+150'559
 
-146'210
+146'795
 
-142'461
+143'031
 
-134'963
+135'503
 
 17
 
-152'437
+153'047
 
-148'626
+149'221
 
-144'815
+145'394
 
-137'193
+137'742
 
 18
 
-153'529
+154'143
 
-149'690
+150'289
 
-145'852
+146'435
 
-138'176
+138'729
 
 19
 
-154'322
+154'939
 
-150'464
+151'066
 
-146'606
+147'192
 
-138'890
+139'446
 
 20
 
-155'995
+156'619
 
-152'096
+152'704
 
-148'196
+148'789
 
-140'396
+140'958
 
 max.
 
-155'995
+156'619
 
-152'096
+152'704
 
-148'196
+148'789
 
-140'396
+140'958
 
-Gemäss Beschluss des Regierungsrats vom 6. Dezember 2011 wurde die Werte 2011 per
-1. Januar 2012 generell um 0.6% erhöht.
+Gemäss Beschluss des Regierungsrates vom 10. Dezember 2013 wurden die Werte 2013
+um 0.4% erhöht (Ausgleich von höheren Pensionskassenbeiträgen).
