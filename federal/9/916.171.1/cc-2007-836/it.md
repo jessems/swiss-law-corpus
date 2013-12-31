@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/836"
 title: "Ordinanza del DEFR del 16 novembre 2007 sulla messa in commercio di concimi (Ordinanza DEFR sul libro dei concimi, OLCon)"
 short: "OLCon"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla messa in commercio di concimi
 916.171.1
 
 (Ordinanza DEFR sul libro dei concimi, OLCon)
-del 16 novembre 2007 (Stato 1° gennaio 2013)
+del 16 novembre 2007 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 4 capoverso 1, 7 capoverso 3, 14 capoverso 3, 19 capoverso 2,
@@ -40,17 +40,14 @@ Deroghe all’obbligo di notifica
 
 10 gennaio 2001 sui concimi i concimi minerali e gli ammendanti del suolo che
 corrispondono a uno dei tipi di concime menzionati nell’allegato 1 parti 1, 2 e 5
-numero 1, nonché i concimi CE conformemente all’allegato 1.
+numeri 1–5, nonché i concimi CE conformemente all’allegato 1.3
 2 I prodotti provenienti da impianti di fermentazione e compostaggio sono conside-
 
 rati notificati se l’Ufficio federale dell’agricoltura ha ricevuto una copia dell’autorizzazione d’esercizio cantonale.
+3 I concimi aziendali forniti direttamente o mediante un intermediario al consumato-
 
-Sezione 2: Esigenze generali
-Art. 3
-
-Esigenze generali
-
-Oltre alle esigenze definite dall’allegato 1, i singoli tipi di concime devono adempiere le seguenti esigenze:
+re finale da un’azienda con allevamento di animali da reddito non soggiacciono
+all’obbligo di notifica se sono registrati nel sistema d’informazione di cui all’articolo 165f della legge del 29 aprile 19984 sull’agricoltura.5
 
 RU 2007 6311
 1
@@ -59,13 +56,27 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
 RS 916.171
+3
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+4
+RS 910.1
+5
+Introdotto dal n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
 
 1
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
+Sezione 2: Esigenze generali
+Art. 3
+
+Esigenze generali
+
+Oltre alle esigenze definite dall’allegato 1, i singoli tipi di concime devono adempiere le seguenti esigenze:
 a.
 
 ai concimi minerali semplici e composti non devono essere aggiunti elementi nutritivi di origine animale, vegetale o microbica;
@@ -75,12 +86,9 @@ b.
 nei concimi organici e organo-minerali nonché negli ammendanti del suolo
 il materiale della sostanza organica contenente carbonio deve provenire dalla
 preparazione di materiale animale, vegetale o microbico. Ai concimi organominerali possono essere aggiunti anche microelementi, calcio, magnesio,
-sodio e zolfo;
+sodio e zolfo.
 
-c.
-
-gli ammendanti del suolo possono contenere, nella sostanza secca, complessivamente il 3 per cento al massimo di una o più delle seguenti sostanze:
-azoto, fosfato, potassio o zolfo.
+c.6 ...
 
 Sezione 3: Caratterizzazione
 Art. 4
@@ -116,6 +124,8 @@ tutti gli imballaggi o sulle etichette ad essi applicate o, in caso di fornitura
 documenti di accompagnamento, devono figurare le seguenti indicazioni su peso e
 volume:
 
+6
+
 2
 
 a.
@@ -132,6 +142,12 @@ il volume in litri o in metri cubi;
 c.
 
 per i concimi in forma gassosa, il peso netto in chilogrammi;
+Abrogata dal n. I dell’O del DEFR del 23 ott. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4267).
+
+916.171.1
+
+O DEFR sul libro dei concimi
 
 d.
 
@@ -141,10 +157,6 @@ e la tara in chilogrammi oppure il volume in litri o in metri cubi;
 e.
 
 per i concimi miscelati a base di torba, il volume in litri o in metri cubi.
-
-916.171.1
-
-Ordinanza DEFR sul libro dei concimi
 
 Art. 6
 
@@ -187,6 +199,7 @@ Manganese
 Molibdeno
 Zinco
 Silicio
+Sostanza secca
 Sostanza organica
 
 N
@@ -213,13 +226,27 @@ Mn
 Mo
 Zn
 Si
-SO
+SS
+SO. 7
 
+7
+
+Aggiornato dal n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+
+3
+
+916.171.1
 Art. 7
+
+Produzione agricola
 
 Indicazioni relative agli ossidi
 
 I macroelementi vanno indicati nelle forme seguenti:
+
+4
+
 a.
 
 Il tenore di azoto totale può essere dichiarato e indicato soltanto in forma
@@ -230,17 +257,7 @@ b.
 Il tenore di fosforo e potassio può essere dichiarato e indicato:
 1. in forma elementare (P, K),
 2. in forma ossidata (P2O5, K2O) o
-
-3
-
-916.171.1
-3.
-
-4
-
-Agricoltura
-
-in entrambe le forme.
+3. in entrambe le forme.
 
 c.
 
@@ -287,8 +304,6 @@ Sodio
 Ossido di sodio
 Zolfo
 Zolfo
-Triossido di zolfo
-Solfato
 
 P
 P2O5
@@ -316,8 +331,6 @@ Na
 Na2O
 S
 S
-SO3
-SO42-
 
 × 2,291
 × 0,436
@@ -345,8 +358,6 @@ SO42-
 × 0,742
 × 2,995
 × 2,498
-× 0,400
-× 0,334
 
 P2O5
 P
@@ -372,14 +383,33 @@ MgO
 MgCO3
 Na2O
 Na
-SO42SO32S
-S
+SO42SO32-
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
-Art. 8
+Art. 88
+
+Sostanze
+
+Simbolo
+
+Fattore
+
+Risultato
+
+Triossido di zolfo
+Solfato
+
+SO3
+SO42-
+
+× 0,400
+× 0,334
+
+S
+S
 
 Indicazioni relative all’azoto
 
@@ -423,7 +453,7 @@ NRc
 
 7.
 
-Ureaformaldeide
+Urea-formaldeide
 
 NRf
 
@@ -439,12 +469,14 @@ Azoto legato organicamente
 
 NO o Norg
 
-2 Fatte salve disposizioni specifiche per i concimi ottenuti dal riciclaggio e i concimi
+10. Azoto amminico
 
-aziendali, i tenori di singole forme inferiori all’1 per cento non vanno indicati. Se
-raggiungono almeno l’1 per cento in massa, le forme di azoto secondo il capoverso 1
-numeri 1–5 per i concimi minerali composti designati come concimi CE devono
-essere dichiarate.
+Nam
+
+2 Se raggiungono almeno l’1 per cento in massa, le forme di azoto secondo i numeri
+
+1–5 per i concimi minerali composti designati come concimi CE devono essere
+dichiarate.
 Art. 9
 
 Indicazioni relative al fosforo
@@ -453,9 +485,11 @@ Per i concimi minerali e organo-minerali contenenti fosforo o fosfato, ai fini d
 indicazioni concernenti solubilità, passaggio al setaccio e esigenze relative ai concimi CE va osservato quanto segue:
 a.
 
+8
+
 le solubilità dell’anidride fosforica (indicata come P2O5 o P) e le loro abbreviazioni vanno indicate nel modo seguente:
-PS
 1. P2O5 e P solubili in acqua
+PS
 2. P2O5 e P solubili in citrato ammonico neutro
 PA
 3. P2O5 e P solubili in citrato ammonico neutro e in acqua
@@ -466,9 +500,21 @@ P
 PAp
 6a. P2O5 e P solubili in acidi minerali, di cui almeno il 75 % del PCj
 tenore dichiarato di P2O5 e P solubili in acido citrico al 2 %
-6b. P2O5 e P solubili in acido citrico al 2 %
 PC
-7. P2O5 e P solubili in acidi minerali, di cui almeno il 75 % del PAj
+6b. P2O5 e P solubili in acido citrico al 2 %
+
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+
+5
+
+916.171.1
+
+Produzione agricola
+
+7.
+
+P2O5 e P solubili in acidi minerali, di cui almeno il 75 % del PAj
 tenore dichiarato di P2O5 e P solubile in citrato ammonico
 alcalino (Joulie)
 8. P2O5 e P solubili in acidi minerali, di cui almeno il 55 % del PF
@@ -477,12 +523,6 @@ tenore dichiarato di P2O5 e P solubile in acido formico al 2 %
 tenore dichiarato di P2O5 e P solubile in acido formico al 2 %,
 almeno il 20 % del tenore dichiarato di P2O5 e P solubile in
 acqua
-5
-
-916.171.1
-
-Agricoltura
-
 10. P2O5 e P solubili in acido citrico al 2 % e in citrato ammonico PC/PAp
 alcalino (Petermann)
 b.
@@ -516,15 +556,15 @@ CE deve adempiere le indicazioni sui tenori e le esigenze menzionate di seguito:
 Concime minerale
 composto con:
 
-Alla denominazione
-del tipo deve essere
-aggiunta l’indicazione:
-
 a. meno del 2 %
 di P2O5I solubile in acqua
 b. 2 % e più di
 P2O5II solubile
 in acqua
+
+Alla denominazione
+del tipo deve essere
+aggiunta l’indicazione:
 
 Indicazione
 Tenore minimo
@@ -553,30 +593,13 @@ Fosfato naturale «con fosfato
 o fosfato naturale naturale» o «con 3
 parzialmente
 fosfato naturale 4
-solubile
 parzialmente
+solubile
 solubile»
 Fosfato
 «con fosfato
 1II
 alluminocalcico alluminocalcico»
-
-Fosfato termico
-
-Scorie Thomas
-
-«con fosfato
-termico»
-
-5
-
-«con scorie
-6a o 6b
-Thomas»
-Fosfato naturale «con fosfato
-8
-tenero
-naturale tenero»
 
 6
 
@@ -595,31 +618,27 @@ fosfato naturale
 parzialmente
 solubile, fosfato
 naturale
-Altri tipi
-di fosfato
-Altri tipi
-di fosfato
-Altri tipi di
-fosfato
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concime minerale
 composto con:
+
+Fosfato termico
 
 Alla denominazione
 del tipo deve essere
 aggiunta l’indicazione:
 
-Indicazione
-Tenore minimo
-della solubilità della solubilità
-(secondo lett. a) (in percentuale
-in massa)
-
-9
+«con fosfato
+termico»
+Scorie Thomas «con scorie
+Thomas»
+Fosfato naturale «con fosfato
+tenero
+naturale tenero»
 Fosfato naturale «con fosfato
 con una parte
 naturale con una
@@ -631,13 +650,31 @@ III
 
 Art. 10
 
-Solubilità
-1:2 %
+Indicazione
+Tenore minimo
+della solubilità della solubilità
+(secondo lett. a) (in percentuale
+in massa)
 
 Non può contenere:
 
+5
+
+Altri tipi
+di fosfato
+Altri tipi
+di fosfato
 Altri tipi di
 fosfato
+Altri tipi di
+fosfato
+
+6a o 6b
+8
+9
+
+Solubilità
+1:2 %
 
 La parte di P2O5 solubile esclusivamente in acidi minerali non deve superare il
 2 %.
@@ -665,39 +702,30 @@ nei concimi organici o organo-minerali: 2 per cento di ossido di calcio o
 magnesio; 1,5 per cento di ossido di sodio o 1,1 per cento di sodio; 2,5 per
 cento di triossido di zolfo o 1 per cento di zolfo.
 
-2 Il tenore di calcio o i carbonati possono essere indicati soltanto se il Ca o il Mg è
+2 Per tutti gli ammendanti del suolo contenenti calcio e magnesio devono essere
 
-presente come sostanza ad azione basica. L’indicazione deve essere fornita come
-CaCO3 o MgCO3. Oltre ai tenori dei carbonati, i rispettivi tenori possono essere
-indicati nella forma elementare o nella forma ossidata. Per la conversione si applicano i fattori giusta l’articolo 7.
-3 Per gli ammendanti minerali del suolo dei tipi di concime con i numeri 1710–1753,
+dichiarati il valore neutralizzante e il tenore di calcio, nonché il tenore di ossido di
+magnesio se questo è superiore al 3 per cento. Possono essere altresì indicati i tenori
+corrispondenti di magnesio, ossido di calcio e carbonati.9
+3 ...10
+4 La sostanza organica (SO) è definita come solido volatile. Devono essere indicate
 
-il tenore di magnesio può essere indicato soltanto se ammonta almeno al:
-a.
+le materie prime della sostanza organica, per i concimi aziendali il tipo, l’origine
 
-5 per cento quale carbonato di magnesio nel carbonato di calcio e nel calcio
-con fosfato naturale tenero;
+9
+10
 
-b.
-
-5 per cento quale ossido di magnesio nella calce viva, nel carbonato di calcio
-a pezzi, nella calce spenta, nella calce mescolata, nella calce residuale, nella
-calce di escrementi di volatili e nella calce viva di potassio;
-
-c.
-
-3 per cento quale ossido di magnesio nella calce metallurgica e nella calce di
-convertitore.
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+Abrogato dal n. I dell’O del DEFR del 23 ott. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4267).
 
 7
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
-4 La sostanza organica (SO) è definita come solido volatile. Devono essere indicate
-
-le materie prime della sostanza organica, per i concimi aziendali il tipo, l’origine
 (specie animale) e il trattamento, per la torba il grado di decomposizione e la quota
 approssimativa di sostanza organica.
 5 Per i tipi di concime menzionati nell’allegato 1 devono essere fornite le indicazioni
@@ -735,19 +763,21 @@ concimi azotati fluidi e i concimi composti devono essere provvisti di
 un’indicazione concernente il corretto immagazzinamento ed in particolare la temperatura di stoccaggio e le misure per prevenire incidenti, comprese le indicazioni di
 pericolosità per le acque.
 
-5 Se vengono dichiarati microelementi, deve essere apposta la dicitura «con microe-
+5 Se vengono dichiarati microelementi, deve essere apposta la dicitura «con micro-
 
-lementi» o la preposizione «con», seguita dai nomi dei microelementi presenti e dal
-loro simbolo chimico.
+elementi» o la preposizione «con», seguita dai nomi dei microelementi presenti o dal
+loro simbolo chimico.11
 6 Per i concimi con microelementi contenenti più di un microelemento deve essere
 
 indicata la denominazione del tipo «miscela di microelementi», seguita dai nomi dei
 microelementi presenti e dal loro simbolo chimico.
 7 Per i concimi con microelementi devono essere fornite le seguenti indicazioni:
 
-a.
+11
 
 8
+
+a.
 
 se un microelemento è presente interamente o parzialmente in forma legata
 organicamente, il suo tenore nel concime deve essere dichiarato in percentuale in massa, immediatamente dopo l’indicazione del tenore solubile in
@@ -755,18 +785,21 @@ acqua, usando la dicitura «chelato con …» o «… complessato con …».
 Nell’indicazione degli agenti chelanti o complessanti possono essere usate
 soltanto le denominazioni previste dall’allegato 1 parte 4;
 
-Ordinanza DEFR sul libro dei concimi
-
-916.171.1
-
 b.
 
 se un microelemento è presente in forma chelata, deve essere indicato
 l’intervallo di pH che garantisce una buona stabilità della frazione chelata.
+
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+
+O DEFR sul libro dei concimi
+
+916.171.1
+
 Ciò non si applica per i concimi minerali composti e per i concimi organici e
 organo-minerali contenenti complessivamente meno del 2 per cento di uno o
 più microelementi;
-
 c.
 
 il prodotto, se non lascia residuo solido dopo la sua dissoluzione in acqua,
@@ -788,12 +821,7 @@ indicazioni sui tenori di microelementi.
 
 come additivi per concimi o agenti compostanti, deve essere indicato il tipo di
 concime.
-10 Per gli ammendanti minerali del suolo si applicano, considerate le disposizioni della
-colonna 6 dell’allegato 1 parte 5, i tenori minimi e i tenori dichiarati di Ca e Mg, anche
-se il concime contiene una parte di MgO invece di una parte di CaO e una parte di
-MgCO3 invece di una parte di CaCO3. Fatte salve altre esigenze secondo l’articolo 10
-capoverso 3, un tenore di carbonato di magnesio può essere indicato soltanto se questo,
-valutato come MgCO3, raggiunge almeno il 5 per cento.
+10 ...12
 
 Art. 12
 
@@ -824,13 +852,9 @@ e.
 
 la categoria secondo l’articolo 5 dell’ordinanza del 10 gennaio 2001 sui concimi, a meno che essa sia obbligatoria.
 
-9
-
-916.171.1
-
-Agricoltura
-
 2 Per i concimi sono inoltre ammesse le seguenti denominazioni:
+
+12
 
 a.
 
@@ -845,6 +869,14 @@ c.
 
 «a basso tenore di cloro» qualora il tenore di cloro non sia superiore al
 2,0 per cento;
+Abrogato dal n. I dell’O del DEFR del 23 ott. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4267).
+
+9
+
+916.171.1
+
+Produzione agricola
 
 d.
 
@@ -869,57 +901,8 @@ h.
 
 «a basso tenore di biureto» qualora il tenore di biureto in un concime contenente azoto minerale non sia superiore allo 0,2 per cento.
 
-Sezione 4: Divieto d’impiego
-Art. 13
-I concimi contenenti i seguenti sottoprodotti di origine animale o da essi costituiti
-non possono essere impiegati, a meno che ne sia stata autorizzata la messa in commercio secondo l’articolo 2 capoverso 2 lettera b dell’ordinanza del 10 gennaio 2001
-sui concimi:
-
-10
-
-a.
-
-farina di sangue e altri prodotti sanguigni;
-
-b.
-
-gelatina ottenuta da cascami di ruminanti;
-
-c.
-
-farina di carne e farina di carne e ossi;
-
-d.
-
-farina di ciccioli e panelli di ciccioli;
-
-e.
-
-polvere di ossi;
-
-f.
-
-grasso estratto da parti di cascami della macellazione non commestibili;
-
-g.
-
-polvere di corna e di zoccoli;
-
-h.
-
-residui solidi e fanghi presenti nelle acque di scarico dei macelli;
-
-i.
-
-prodotti fabbricati a partire dai prodotti menzionati alle lettere a–g;
-
-j.
-
-cascami di prodotti menzionati alle lettere a–h.
-
-Ordinanza DEFR sul libro dei concimi
-
-916.171.1
+Sezione 4: ...
+Art. 1313
 
 Sezione 5:
 Prescrizioni relative alla campionatura e all’analisi, limiti di tolleranza
@@ -929,23 +912,47 @@ Prescrizioni relative alla campionatura e all’analisi
 
 1 Per i concimi minerali e i concimi con microelementi, le prescrizioni relative alla
 
-campionatura e all’analisi sono rette dal regolamento (CE) n. 2003/2003 del Parlamento Europeo e del Consiglio del 13 ottobre 20003 relativo ai concimi nonché dal
-regolamento (CE) n. 162/2007 della Commissione del 19 febbraio 20074 che modifica gli allegati I e IV del summenzionato regolamento n. 2003/2003. Possono essere
-applicate anche altre prescrizioni relative alla campionatura e all’analisi che diano
-risultati equivalenti. Per tutti gli altri concimi possono essere applicati anche altri
-metodi che danno gli stessi risultati ottenuti con l’applicazione dei metodi di riferimento della Stazione federale di ricerca Agroscope Reckenholz-Tänikon.
+campionatura e all’analisi sono rette dal regolamento (CE) n. 2003/200314. Possono
+essere applicate anche altre prescrizioni relative alla campionatura e all’analisi che
+diano risultati equivalenti. Per tutti gli altri concimi possono essere applicati metodi
+che danno gli stessi risultati ottenuti con l’applicazione dei metodi di riferimento
+della Stazione federale di ricerca Agroscope Reckenholz-Tänikon.15
 2 Per i concimi messi in commercio sotto forma di granulati, per le cui materie prime
 
 sono state fissate finezze di macinazione, la finezza di macinazione è determinata in
 base alla decomposizione dei granelli sotto l’influsso dell’umidità.
+
+13
+14
+
+15
+
+10
+
+Abrogato dal n. I dell’O del DEFR del 23 ott. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4267).
+Regolamento (CE) n. 2003/2003 del Parlamento Europeo e del Consiglio del 13 ott. 2003
+relativo ai concimi, GU L 304 del 21.11.2003, pag. 1; modificato da regolamento (CE)
+n. 162/2007 della Commissione del 19 feb. 2007, GU L 51 del 20.2.2007, pag. 7; regolamento (CE) n. 1107/2008 della Commissione del 7 nov. 2008, GU L 299 dell’8.11.2008,
+pag. 13; regolamento (CE) n. 1020/2009 della Commissione del 28 ott. 2009, GU L 282
+del 29.10.2009, pag. 7; regolamento (UE) n. 137/2011 della Commissione del 16 feb.
+2011, GU L 43 del 17.2.2011, pag. 1; regolamento (UE) n. 223/2012 della Commissione
+del 14 marzo 2012, GU L 75 del 15.3.2012, pag. 12; regolamento (UE) n. 463/2013 della
+Commissione del 17 maggio 2013, GU L 134 del 18.5.2013, pag. 1.
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+
+O DEFR sul libro dei concimi
+
 Art. 15
+
+916.171.1
 
 Limiti di tolleranza
 
-1 Ad eccezione dei concimi aziendali, della composta e del digestato, in caso di
+1 Ad eccezione dei concimi aziendali, del compost e del digestato, in caso di diffe-
 
-differenze rispetto ai tenori e alle solubilità dichiarati sono applicabili i limiti di
-tolleranza menzionati nell’allegato 2.
+renze rispetto ai tenori e alle solubilità dichiarati sono applicabili i limiti di tolleranza menzionati nell’allegato 2.16
 2 Non è ammesso abusare sistematicamente dei limiti di tolleranza.
 
 Sezione 6: Disposizioni finali
@@ -954,53 +961,50 @@ Art. 16
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
-1 L’ordinanza del DFE del 28 febbraio 20015 sulla messa in commercio di concimi
-
+1 L’ordinanza del DFE del 28 febbraio 200117 sulla messa in commercio di concimi
 (Ordinanza DFE sul libro dei concimi, OLCon).
-2 L’ordinanza dell’UFAG e dell’UFSP del 1° marzo 20016 concernente la lista dei
-
+2 L’ordinanza dell’UFAG e dell’UFSP del 1° marzo 200118 concernente la lista dei
 tipi di concime di cui è autorizzata l’importazione (Lista dei concimi comune di
 UFAG e UFSP).
+
 Art. 17
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata dall’allegato 3.
-
-3
-4
-5
-6
-
-GU n. L 304 del 21.11.2003, pag. 1
-GU n. L 51 del 20.2.2007, pag. 7
-[RU 2001 722]
-[RU 2001 996]
-
-11
-
-916.171.1
-Art. 18
-
-Agricoltura
+Art. 1819
 
 Disposizione transitoria
 
-I concimi caratterizzati in base al diritto previgente possono essere messi in commercio fino al 31 dicembre 2010.
+I concimi caratterizzati ed etichettati in base al diritto previgente possono essere
+messi in commercio fino al 31 dicembre 2015.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-12
+16
+17
+18
+19
+
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+[RU 2001 722]
+[RU 2001 996]
+Nuovo testo giusta il n. I dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4267).
+
+11
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
-Allegato 1, parte 17
-(art. 1–12)
+Allegato 120
+(art. 1, 2 cpv. 1, 3, 10 cpv. 5, 11 cpv. 7 lett. a, 12 cpv. 1 lett. c e d)
+Parte 1
 
 Lista dei concimi
 Disposizioni generali
@@ -1050,51 +1054,30 @@ Disposizioni particolari
 
 Azoto totale
 
-Calcio, anche nitrato
-ammonico
-
-I tenori di azoto nitrico e
-azoto ammoniacale possono
-essere dichiarati.
-
-13 % N
-5 % MgO
-
-Azoto nitrico,
-ossido di magnesio
-solubile in acqua
-
-Azoto valutato come azoto totale
-o come azoto nitrico ed ammoniacale. Tenore massimo di azoto
+Azoto valutato come azoto totale Calcio, anche nitrato
+o come azoto nitrico ed ammoammonico
+niacale. Tenore massimo di azoto
 ammoniacale: 1,5 %
-Azoto valutato come azoto
-nitrico. Tenore di magnesio
-in forma di sali solubili in
-acqua espresso come ossido
-di magnesio
 
 1.
 Concimi azotati
 110 Nitrato di calcio
 (nitrato di calce)
 *
-111 Nitrato di calcio e di
-magnesio (nitrato di
-calce e di magnesio)
-*
 
-7
+20
 
-13
+12
 
-Aggiornato dal n. I dell'O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+I tenori di azoto nitrico e
+azoto ammoniacale possono
+essere dichiarati.
 
-Nitrato di calcio,
-nitrato di magnesio
+Aggiornato dal n. I dell’O del DEFR del 12 nov. (RU 2008 5847) e dal n. II dell’O del DEFR del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4267).
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -1134,6 +1117,21 @@ Disposizioni particolari
 
 7
 
+111 Nitrato di calcio e di
+magnesio (nitrato di
+calce e di magnesio)
+*
+
+13 % N
+5 % MgO
+
+Azoto nitrico,
+ossido di magnesio
+solubile in acqua
+
+Nitrato di calcio,
+nitrato di magnesio
+
 112 Nitrato di magnesio
 *
 
@@ -1145,14 +1143,6 @@ ossido di magnesio
 solubile in
 acqua
 
-Nitrato di calcio,
-nitrato di magnesio
-
-Qualora il nitrato di magnesio sia commercializzato in
-forma di cristalli può venir
-aggiunta la menzione «in
-forma cristallizzata».
-
 113 Nitrato di sodio
 (di soda)
 *
@@ -1163,6 +1153,11 @@ forma cristallizzata».
 
 Azoto nitrico
 
+Azoto valutato come azoto
+nitrico. Tenore di magnesio
+in forma di sali solubili in
+acqua espresso come ossido
+di magnesio
 Azoto valutato come azoto
 nitrico. Tenore di magnesio
 in forma di sali solubili in acqua
@@ -1191,23 +1186,13 @@ nitrata
 Azoto totale,
 azoto nitrico
 
-122 Sospensione
-di nitrato di calcio
-*
-
-8%N
-
-Azoto totale o azoto
-nitrico e azoto
-ammoniacale,
-ossido di calcio
-
-14
-
-14 % CaO
+13
 
 Azoto valutato come azoto
 nitrico
+
+Nitrato di calcio,
+nitrato di magnesio
 
 Nitrato di sodio
 
@@ -1215,9 +1200,9 @@ Nitrato di sodio;
 preparato a partire dal
 caliche
 Azoto valutato come azoto totale, Calciocianamide,
+di cui almeno il 75 % di azoto
 ossido di calcio, nitrato,
-di cui almeno il 75 %
-di azoto cianamidico
+cianamidico
 sali d’ammonio e urea
 Azoto valutato come azoto totale. Calciocianamide,
 Almeno il 75 %
@@ -1227,19 +1212,15 @@ in forma d’azoto cianamidico.
 d’ammonio e urea
 Tenore di azoto nitrico: da 1 a
 3%N
-Azoto valutato come azoto totale Azoto totale, azoto
-o come azoto nitrico ed
-nitrico, ossido di calcio
-ammoniacale.
-solubile in acqua
-Tenore massimo di azoto
-ammoniacale: 1,0 %.
-Calcio valutato come CaO
-solubile in acqua
+
+Qualora il nitrato di magnesio sia commercializzato in
+forma di cristalli può venir
+aggiunta la menzione «in
+forma cristallizzata».
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -1279,21 +1260,33 @@ Disposizioni particolari
 
 7
 
+14 % CaO
+
+Azoto totale o azoto
+nitrico e azoto
+ammoniacale,
+ossido di calcio
+
+Azoto totale, azoto
+nitrico, ossido di calcio
+solubile in acqua
+
 130 Solfato ammonico*
 
 20 % N
 
 Azoto ammoniacale
 
+Azoto valutato come azoto totale
+o come azoto nitrico ed
+ammoniacale.
+Tenore massimo di azoto
+ammoniacale: 1,0 %.
+Calcio valutato come CaO
+solubile in acqua
 Azoto valutato come azoto
 ammoniacale, massimo 2,2 % N
 come nitrato
-
-Il concime può essere
-designato come «solfato di
-ammoniaca». Indicazione
-dell’azoto totale se è stato
-aggiunto nitrato di calcio.
 
 140 Nitrato ammonico
 (nitrato ammonico
@@ -1306,6 +1299,16 @@ Azoto totale,
 azoto ammoniacale,
 azoto nitrico
 
+122 Sospensione
+di nitrato di calcio
+*
+
+8%N
+
+>28 % N
+
+14
+
 Principalmente solfato
 ammonico, con
 l’aggiunta di al
@@ -1316,11 +1319,11 @@ anche carbonati e
 solfati di calcio e di
 magnesio
 
->28 % N
-
->28 % N
-
-15
+Il concime può essere
+designato come «solfato di
+ammoniaca». Indicazione
+dell’azoto totale se è stato
+aggiunto nitrato di calcio.
 
 Azoto valutato come azoto
 ammoniacale e azoto nitrico;
@@ -1333,18 +1336,10 @@ Qualora il concime contenga più del 28 % di azoto, l’imballaggio deve indicar
 di esplosione. La denominazione «nitrato ammonico calcareo» può venir impiegata soltanto per concimi che oltre al
 nitrato ammonico contengono esclusivamente carbonato di calcio (roccia calcarea) o roccia dolomitica. Il tenore
 minimo di questi carbonati deve essere del 20 % ed il loro grado di purezza non deve risultare inferiore al 90 %.
-Per i concimi a base di nitrato ammonico ad elevato tenore di azoto (>28 % N) vanno tenute in considerazione le
-seguenti esigenze:
-a. porosità (ritenzione d’olio): la ritenzione d’olio del concime sottoposto a due cicli termici a temperatura
-compresa tra i 25 e i 50 °C non deve superare il 4 % in massa;
-b. materiale combustibile: la percentuale in massa di materiale combustibile espresso in carbonio (C) non deve
-superare lo 0,2 % nei concimi con un tenore di azoto pari ad almeno il 31,5 % in massa e non deve superare lo 0,4 %
-nei concimi il cui tenore di azoto è pari ad almeno il 28 %, ma inferiore al 31,5 % in massa;
-c. pH: una soluzione di 10 g di concime in 100 ml d’acqua deve avere un pH pari o superiore a 4,5;
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -1384,23 +1379,17 @@ Disposizioni particolari
 
 7
 
-d.
+>28 % N
 
-141 Solfonitrato
-ammonico
-*
-
-25 % N
-
-142 Solfonitrato
-d’ammonio,
-ricoperto o parzialmente ricoperto
-
-20 % N
-
-16
-
-dimensioni dei granuli: non più del 5 % in massa del concime deve passare attraverso un setaccio con maglie
+Per i concimi a base di nitrato ammonico ad elevato tenore di azoto (>28 % N) vanno tenute in considerazione le
+seguenti esigenze:
+a. porosità (ritenzione d’olio): la ritenzione d’olio del concime sottoposto a due cicli termici a temperatura
+compresa tra i 25 e i 50 °C non deve superare il 4 % in massa;
+b. materiale combustibile: la percentuale in massa di materiale combustibile espresso in carbonio (C) non deve
+superare lo 0,2 % nei concimi con un tenore di azoto pari ad almeno il 31,5 % in massa e non deve superare lo 0,4 %
+nei concimi il cui tenore di azoto è pari ad almeno il 28 %, ma inferiore al 31,5 % in massa;
+c. pH: una soluzione di 10 g di concime in 100 ml d’acqua deve avere un pH pari o superiore a 4,5;
+d. dimensioni dei granuli: non più del 5 % in massa del concime deve passare attraverso un setaccio con maglie
 di 1 millimetro e non più del 3 % in massa deve passare attraverso un setaccio con maglie di 0,5 mm;
 e. cloro: il tenore massimo di cloro del concime non deve superare lo 0,02 % in massa;
 f. metalli pesanti: va esclusa qualsiasi aggiunta deliberata di metalli pesanti;
@@ -1413,7 +1402,7 @@ azoto ammoniacale,
 ammoniacale e azoto nitrico.
 azoto nitrico
 Tenore minimo di azoto nitrico:
-5 %N.
+5 % N.
 Nitrato ammonico,
 Azoto totale,
 Azoto valutato come azoto
@@ -1430,12 +1419,24 @@ salute. La percentuale
 ricoperta non deve
 essere inferiore al
 50 %, rispettivamente
-al 25 % del solfonitrato
-d’ammonio.
+
+141 Solfonitrato
+ammonico
+*
+
+19.7 % N
+
+142 Solfonitrato
+d’ammonio,
+ricoperto o parzialmente ricoperto
+
+20 % N
+
+15
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -1526,6 +1527,10 @@ Tenore minimo di azoto nitrico:
 6 % N. Magnesio valutato come
 ossido di magnesio totale
 
+16
+
+al 25 % del solfonitrato
+d’ammonio.
 Nitrato ammonico,
 anche carbonati e
 solfati di calcio e di
@@ -1540,18 +1545,16 @@ Nitrato ammonico,
 solfato ammonico,
 solfato di magnesio
 
-17
-
-Nitrati, composti di
-Il tenore di ossido di magneammonio e di magnesio sio solubile in acqua deve
-(roccia dolomitica,
+Il tenore di ossido di magneNitrati, composti di
+ammonio e di magnesio sio solubile in acqua deve
 essere dichiarato.
+(roccia dolomitica,
 carbonato di magnesio
 o solfato di magnesio)
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -1621,26 +1624,14 @@ azoto ureico
 
 161 Urea-ammonio
 solfato
+*
 
 30 % N
-12 % SO3
 
 Azoto totale, azoto
-ureico, azoto ammoniacale, anidride solforica
+ureico, azoto ammoniacale,
+anidride solforica
 solubile in acqua
-
-162 Urea-ammonio solfato
-con carbonato di calcio
-di alghe marine
-
-Azoto totale,
-20 % N
-8 % CaCO3 azoto ureico, azoto
-ammoniacale, carbonato
-12 % SO3
-di calcio, anidride
-solforica solubile in
-acqua
 
 Azoto valutato come azoto totale,
 azoto ammoniacale e azoto
@@ -1659,14 +1650,31 @@ Tenore minimo di azoto ureico:
 di azoto ammoniacale: 4 % N.
 Tenore massimo di biureto:
 0,9 %. Zolfo valutato come S
-o SO3
+(5 %) o SO3
 Azoto valutato come azoto totale.
-Tenore minimo di azoto ammoniacale: 4 %N. Tenore massimo
+Tenore minimo di azoto ammoniacale: 4 % N. Tenore massimo
 di biureto: 0,9 %. Calce valutata
 come CaCO3. Zolfo valutato
-come S o SO3
+come S (5 %) o SO3
 
-18
+162 Urea-ammonio solfato
+con carbonato di calcio
+di alghe marine
+
+17
+
+12 % SO3
+
+20 % N
+8 % CaCO3
+12 % SO3
+
+Azoto totale,
+azoto ureico, azoto
+ammoniacale,
+carbonato di calcio,
+anidride solforica
+solubile in acqua
 
 Carbamide
 
@@ -1680,7 +1688,7 @@ alghe marine
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -1752,7 +1760,7 @@ isobutilidendiurea
 
 172 Urea-isobutilidendiurea 32 % N
 
-19
+18
 
 Azoto totale,
 azoto ureico
@@ -1791,7 +1799,7 @@ raggiunge l’1 %.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -1885,7 +1893,7 @@ ammoniacale o nitrica o ureica.
 Tenore massimo di biureto:
 (N ureico + N della crotonilidendiurea) × 0,026
 
-20
+19
 
 Ureaformaldeide,
 carbamide
@@ -1904,7 +1912,7 @@ azoto della clotonilidendiurea.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -2032,7 +2040,7 @@ che raggiunge almeno l’1 %
 – azoto ureico
 azoto dell’ureaformaldeide.
 
-21
+20
 
 Ureaformaldeide,
 anche nitrato
@@ -2042,7 +2050,7 @@ anche nitrato
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -2082,11 +2090,6 @@ Disposizioni particolari
 
 7
 
-179 Sospensione di
-concime azotato
-con ureaformaldeide
-*
-
 18 % N
 
 Azoto totale,
@@ -2095,35 +2098,13 @@ azoto nitrico, azoto
 ureico, ureaformaldeide
 
 Azoto valutato come azoto totale. Ureaformaldeide,
-Almeno ⅓ dell’azoto totale
 anche nitrato
+Almeno ⅓ dell’azoto totale
 dichiarato deve provenire
 dall’ureaformaldeide. Almeno
 3 % N di azoto in forma ammoniacale o nitrica o ureica. Tenore
 massimo di biureto: (N ureico +
 N dell’ureaformaldeide) × 0,026
-
-180 Urea-ammonio solfato
-
-30 % N
-30 % SO3
-
-Azoto totale,
-azoto ureico, azoto
-ammoniacale, anidride
-solforica solubile in
-acqua
-
-Azoto valutato come azoto
-ammoniacale e azoto ureico.
-Tenore minimo di azoto ammoniacale: 4 %. Tenore minimo di
-zolfo in forma di anidride solforica: 12 %. Tenore massimo di
-biureto: 0,9 %
-
-22
-
-Carbamide, solfato
-d’ammonio
 
 Azoto totale, il tenore di
 azoto nitrico può essere
@@ -2139,9 +2120,45 @@ azoto dell’ureaformaldeide
 solubile unicamente in acqua
 calda.
 
+8%N
+
+Azoto totale
+
+Azoto totale valutato come azoto
+nitrico, tenore massimo di azoto
+ammoniacale: 1 % N, tenore
+massimo di calcio valutato come
+CaO solubile in acqua
+
+I tenori di azoto nitrico e
+ammoniacale possono essere
+dichiarati. Può essere indicato il campo d’applicazione.
+La denominazione del tipo
+può esser seguita, secondo i
+casi, da una delle seguenti
+indicazioni:
+– per applicazione fogliare
+– per la preparazione di
+soluzioni nutritive
+
+179 Sospensione di
+concime azotato
+con ureaformaldeide
+*
+
+180 Abrogato
+181 Soluzione di nitrato
+di calcio
+*
+
+21
+
+Dissoluzione di nitrato
+di calcio in acqua
+
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -2180,43 +2197,6 @@ Disposizioni particolari
 6
 
 7
-
-I tenori di azoto nitrico e
-ammoniacale possono essere
-dichiarati. Può essere indicato il campo d’applicazione.
-La denominazione del tipo
-può esser seguita, secondo i
-casi, da una delle seguenti
-indicazioni:
-– per applicazione fogliare
-– per la preparazione di
-soluzioni nutritive
-– per irrigazione fertilizzante
-Ossido di calcio solubile in
-acqua solo per gli impieghi
-di cui sopra.
-L’indicazione concernente i
-tenori può fare accenno al
-tenore di calcio, valutato
-come Ca, qualora questo sia
-almeno del 10 %.
-
-181 Soluzione di nitrato
-di calcio
-*
-
-8%N
-
-Azoto totale
-
-Azoto totale valutato come azoto
-nitrico, tenore massimo di azoto
-ammoniacale: 1 % N, tenore
-massimo di calcio valutato come
-CaO solubile in acqua
-
-Dissoluzione di nitrato
-di calcio in acqua
 
 182 Soluzione di nitrato
 di calcio-urea
@@ -2243,19 +2223,68 @@ Azoto totale,
 azoto ureico,
 azoto nitrico
 
+Carbamide, nitrato
+
+184 Soluzione di concime
+azotato
+*
+
+15 % N
+
+Azoto totale e azoto
+ureico, azoto ammoniacale o nitrico, se i tenori
+raggiungono l’1 %
+
 Azoto valutato come azoto totale
 o come azoto ureico e nitrico.
 Almeno l’80 % dell’azoto totale
 dichiarato in forma d’azoto
 nitrico
+Azoto valutato come azoto totale
+o come azoto ureico, ammoniacale o nitrico. Tenore massimo di
+biureto: N ureico  0,026
 
-Carbamide, nitrato
+185 Soluzione di nitrato
+ammonico-urea
+*
 
-23
+26 % N
+
+Azoto totale, azoto
+ureico, azoto ammoniacale, azoto nitrico
+
+22
+
+Prodotto ottenuto per
+via chimica o per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+Azoto valutato come azoto totale, Carbamide, nitrato
+costituito per circa la metà da
+ammonico. Prodotto
+azoto ureico. Tenore massimo di ottenuto per via chimibiureto: 0,5 %
+ca o per dissoluzione in
+acqua
+
+– per irrigazione fertilizzante
+Ossido di calcio solubile in
+acqua solo per gli impieghi
+di cui sopra.
+L’indicazione concernente i
+tenori può fare accenno al
+tenore di calcio, valutato
+come Ca, qualora questo sia
+almeno del 10 %.
+L’indicazione concernente i
+tenori può fare accenno al
+tenore di calcio, valutato
+come Ca, qualora questo sia
+almeno del 10 %.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -2295,28 +2324,11 @@ Disposizioni particolari
 
 7
 
-184 Soluzione di concime
-azotato
-*
-
-15 % N
-
-Azoto totale e azoto
-ureico, azoto ammoniacale o nitrico, se i tenori
-raggiungono l’1 %
-
-Azoto valutato come azoto totale
-o come azoto ureico, ammoniacale o nitrico. Tenore massimo di
-biureto: N ureico  0,026
-
-185 Soluzione di nitrato
-ammonico-urea
-*
-
-26 % N
-
-Azoto totale, azoto
-ureico, azoto ammoniacale, azoto nitrico
+Il concime deve essere
+messo in commercio unicamente in contenitori chiusi
+provvisti di indicazioni
+inerenti ai settori
+d’applicazione.
 
 186 Soluzione di nitrato
 potassico
@@ -2327,6 +2339,15 @@ potassico
 Azoto nitrico, ossido di
 potassio solubile in
 acqua
+
+Azoto valutato come azoto
+nitrico. Potassio valutato come
+K2O solubile in acqua
+
+Prodotto ottenuto
+mediante miscelazione
+con nitrato potassico e
+acido nitrico
 
 187 Soluzione di nitrato di
 magnesio
@@ -2344,26 +2365,6 @@ magnesio totale
 
 Azoto ammoniacale
 
-24
-
-Prodotto ottenuto per
-via chimica o per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-Azoto valutato come azoto totale, Carbamide, nitrato
-costituito per circa la metà da
-ammonico. Prodotto
-azoto ureico. Tenore massimo di ottenuto per via chimibiureto: 0,5 %
-ca o per dissoluzione in
-acqua
-Azoto valutato come azoto
-Prodotto ottenuto
-nitrico. Potassio valutato come
-mediante miscelazione
-K2O solubile in acqua
-con nitrato potassico e
-acido nitrico
 Azoto valutato come azoto
 nitrico. Magnesio valutato come
 ossido di magnesio solubile in
@@ -2378,12 +2379,23 @@ di magnesio in acqua
 Acqua contenente
 ammoniaca
 
-Il concime deve essere
-messo in commercio unicamente in contenitori chiusi
-provvisti di indicazioni
-inerenti ai settori
-d’applicazione.
+189 Gas ammoniacale
 
+80 % N
+
+Azoto ammoniacale
+
+Azoto valutato come azoto
+ammoniacale
+
+Ammoniaca
+
+23
+
+Il concime deve portare
+l’indicazione che in forma
+non diluita non è idoneo per
+una concimazione in superficie.
 Il concime deve portare
 l’indicazione che in forma
 non diluita non è idoneo per
@@ -2391,7 +2403,7 @@ una concimazione in superficie.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -2430,22 +2442,6 @@ Disposizioni particolari
 6
 
 7
-
-80 % N
-
-Azoto ammoniacale
-
-Azoto valutato come azoto
-ammoniacale
-
-Ammoniaca
-
-Il concime deve portare
-l’indicazione che in forma
-non diluita non è idoneo per
-una concimazione in superficie.
-
-189 Gas ammoniacale
 
 2.
 
@@ -2492,11 +2488,11 @@ naturale macinato con
 Pesata: 1 g
 acido solforico
 
-25
+24
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -2597,7 +2593,7 @@ reazione del fosfato
 naturale macinato con
 acido fosforico
 
-26
+25
 
 Fosfato monocalcico,
 fosfato tricalcico,
@@ -2611,7 +2607,7 @@ fosforico
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -2654,6 +2650,7 @@ Disposizioni particolari
 231 Fosfato naturale
 parzialmente solubile
 con magnesio
+*
 
 16 % P2O5
 
@@ -2724,7 +2721,7 @@ solubile delle ossa
 
 6 % MgO
 
-27
+26
 
 Fosfato bicalcico,
 fosfato di magnesio,
@@ -2735,7 +2732,7 @@ essere dichiarato.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -2830,7 +2827,7 @@ fosfato solubile in
 citrato ammonico
 alcalino
 
-28
+27
 
 Fosfato monocalcico,
 fosfato tricalcico,
@@ -2842,8 +2839,8 @@ reazione con acido
 solforico
 Fosfati di alluminio e
 Fosfato valutato come P2O5
-solubile in acidi minerali, almeno di calcio. Disgregazioil 75 % del tenore dichiarato di
-ne termica del fosfato
+solubile in acidi minerali, almeno di calcio. Disgregazione termica del fosfato
+il 75 % del tenore dichiarato di
 P2O5 solubile in citrato ammoni- naturale
 co alcalino
 Finezza di macinazione:
@@ -2854,7 +2851,7 @@ setaccio a maglie di 0,16 mm
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -2927,6 +2924,30 @@ in acidi minerali,
 fosfato solubile in acido
 formico al 2 %
 
+Fosfato tricalcico,
+carbonato di calcio,
+Prodotto ottenuto dalla
+macinazione di fosfato
+naturale tenero
+
+Deve essere dichiarata la
+percentuale in massa del
+prodotto che passa attraverso
+un setaccio a maglie di
+0,063 mm.
+
+272 Fosfato naturale
+tenero con magnesio
+
+16 % P2O5
+
+Fosfato solubile
+in acidi minerali,
+fosfato solubile in acido
+formico al 2 %,
+ossido di magnesio
+totale
+
 Fosfato valutato come P2O5 solubile in acidi minerali, almeno il
 40 % del tenore dichiarato di
 P2O5 solubile in acido formico al
@@ -2945,24 +2966,30 @@ passaggio di almeno il 99 % al
 setaccio a maglie di 0,125 mm,
 passaggio di almeno il 90 % al
 setaccio a maglie di 0,063 mm
+Fosfato valutato come P2O5 solubile in acidi minerali, almeno il
+55 % del tenore dichiarato di
+P2O5 solubile in acido formico al
+2 %. Magnesio valutato come
+ossido di magnesio totale
+Finezza di macinazione:
+passaggio di almeno il 99 % al
+
+6 % MgO
+
+28
 
 Fosfato tricalcico,
 carbonato di calcio,
+solfato di magnesio.
 Prodotto ottenuto dalla
 macinazione di fosfato
-naturale tenero
-
-Deve essere dichiarata la
-percentuale in massa del
-prodotto che passa attraverso
-un setaccio a maglie di
-0,063 mm.
-
-29
+naturale tenero, con
+aggiunta di solfato di
+magnesio
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -3001,59 +3028,6 @@ Disposizioni particolari
 6
 
 7
-
-16 % P2O5
-
-Fosfato solubile
-in acidi minerali,
-fosfato solubile in acido
-formico al 2 %,
-ossido di magnesio
-totale
-
-Fosfato valutato come P2O5 solubile in acidi minerali, almeno il
-55 % del tenore dichiarato di
-P2O5 solubile in acido formico al
-2 %. Magnesio valutato come
-ossido di magnesio totale
-Finezza di macinazione:
-passaggio di almeno il 99 % al
-setaccio a maglie di 0,125 mm,
-passaggio di almeno il 90 % al
-setaccio a maglie di 0,063 mm
-Fosfato valutato come P2O5
-solubile in acidi minerali, almeno
-il 40 % del tenore dichiarato di
-P2O5 solubile in acido formico al
-2 %.
-Calce valutata come CaCO3
-
-Fosfato tricalcico,
-carbonato di calcio,
-solfato di magnesio.
-Prodotto ottenuto dalla
-macinazione di fosfato
-naturale tenero, con
-aggiunta di solfato di
-magnesio
-
-272 Fosfato naturale
-tenero con magnesio
-
-6 % MgO
-
-280 Fosfato naturale con
-carbonato di calcio
-
-30
-
-Fosfato solubile
-in acidi minerali,
-fosfato solubile in acido
-formico al 2 %,
-40 % CaCO3 carbonato di calcio
-
-14 % P2O5
 
 Fosfato tricalcico,
 carbonato di calcio.
@@ -3070,15 +3044,44 @@ maglia di 0,16 mm
 con
 b) carbonato di calcio
 con finezza di macinazione:
+passaggio di almeno
+il 97 % al setaccio a
+maglia di 1,0 mm
+passaggio di almeno
+il 70 % al setaccio a
+maglia di 0,315 mm
 
 Il concime deve essere
 provvisto di un’indicazione
 inerente al settore
 d’applicazione.
 
+280 Fosfato naturale con
+carbonato di calcio
+
+29
+
+14 % P2O5
+
+Fosfato solubile
+in acidi minerali,
+fosfato solubile in acido
+formico al 2 %,
+40 % CaCO3 carbonato di calcio
+
+setaccio a maglie di 0,125 mm,
+passaggio di almeno il 90 % al
+setaccio a maglie di 0,063 mm
+Fosfato valutato come P2O5
+solubile in acidi minerali, almeno
+il 40 % del tenore dichiarato di
+P2O5 solubile in acido formico al
+2 %.
+Calce valutata come CaCO3
+
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -3118,36 +3121,18 @@ Disposizioni particolari
 
 7
 
-281 Fosfato naturale con
-carbonato di calcio di
-alghe marine
-
-31
-
-14 % P2O5
-
-Fosfato solubile
-in acidi minerali,
-fosfato solubile in acido
-formico al 2 %,
-40 % CaCO3 carbonato di calcio
-
-passaggio di almeno
-il 97 % al setaccio a
-maglia di 1,0 mm
-passaggio di almeno
-il 70 % al setaccio a
-maglia di 0,315 mm
-Fosfato tricalcico,
 Fosfato valutato come P2O5
-solubile in acidi minerali, almeno carbonato di calcio.
+solubile in acidi minerali, almeno
 il 40 % del tenore dichiarato di
-Miscela di
 P2O5 solubile in acido formico
-a) fosfato naturale
 al 2 %.
-tenero con finezza di
 Calce valutata come CaCO3
+
+Fosfato tricalcico,
+carbonato di calcio.
+Miscela di
+a) fosfato naturale
+tenero con finezza di
 macinazione:
 passaggio di almeno
 il 98 % al setaccio a
@@ -3171,9 +3156,23 @@ provvisto di un’indicazione
 inerente al settore
 d’applicazione.
 
+281 Fosfato naturale con
+carbonato di calcio di
+alghe marine
+
+30
+
+Fosfato solubile
+in acidi minerali,
+fosfato solubile in acido
+formico al 2 %,
+40 % CaCO3 carbonato di calcio
+
+14 % P2O5
+
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -3251,7 +3250,7 @@ d’applicazione.
 282 Fosfato naturale con
 carbonato di magnesio
 
-32
+31
 
 14 % P2O5
 
@@ -3264,7 +3263,7 @@ formico al 2 %,
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -3306,6 +3305,18 @@ Disposizioni particolari
 
 10 % K2O
 
+Ossido di potassio
+solubile in acqua,
+ossido di magnesio
+solubile in acqua
+
+Sale grezzo di potassio
+
+3.
+Concimi potassici
+310 Sale grezzo di potassio
+*
+
 311 Sale grezzo di potassio
 arricchito
 *
@@ -3321,15 +3332,6 @@ Magnesio in forma di sali
 solubili in acqua, espresso come
 ossido di magnesio
 Potassio valutato come K2O
-solubile in acqua
-
-Sale grezzo di potassio
-
-5 % MgO
-
-Ossido di potassio
-solubile in acqua,
-ossido di magnesio
 solubile in acqua
 
 320 Cloruro di potassio
@@ -3348,7 +3350,6 @@ con magnesio
 *
 
 37 % K2O;
-5 % MgO
 
 Ossido di potassio
 solubile in acqua,
@@ -3360,9 +3361,6 @@ solubile in acqua
 
 47 % K2O
 
-Ossido di potassio
-solubile in acqua
-
 Potassio valutato come K2O
 solubile in acqua
 Magnesio in forma di sali solubili in acqua, espresso come ossido
@@ -3371,12 +3369,14 @@ Potassio valutato come K2O
 solubile in acqua
 Tenore massimo di cloro: 3 % Cl
 
-3.
-Concimi potassici
-310 Sale grezzo di potassio
-*
+32
 
-33
+5 % MgO
+
+5 % MgO
+
+Ossido di potassio
+solubile in acqua
 
 Sali grezzi di potassio,
 cloruro di potassio
@@ -3394,7 +3394,7 @@ essere dichiarato se superiore a 5 % MgO.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -3470,7 +3470,7 @@ di potassio
 335 Solfato di potassio
 ricoperto o parzialmente ricoperto
 
-34
+33
 
 8 % MgO
 
@@ -3529,7 +3529,7 @@ settori d’applicazione.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -3652,11 +3652,11 @@ Anidride solforica
 *
 35 % SO3
 
-35
+34
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -3705,27 +3705,53 @@ Calcio
 411 Soluzione di cloruro
 di calcio
 *
-420 Solfato di magnesio
+412 Formiato di calcio
 *
 
 12 % CaO
 
+413 Formiato di calcio
+fluido
+*
+
+21 % CaO
+
+Ossido di calcio solubile Calcio valutato come CaO
+in acqua
+solubile in acqua
+35 % formiato formiato
+
+420 Solfato di magnesio
+*
+
+15 % MgO
+
 421 Soluzione di solfato
 di magnesio
 *
+422 Idrossido di magnesio
+*
 
-5 % MgO
-
-15 % MgO
-28 % SO3
-
-10 % SO3
+35
 
 Calcio valutato come Ca
 solubile in acqua
 Ossido di calcio solubile Calcio valutato come CaO
 in acqua
 solubile in acqua
+
+33.6 % CaO
+
+Ossido di calcio solubile Calcio valutato come CaO
+in acqua
+solubile in acqua
+56 % formiato formiato
+
+28 % SO3
+5 % MgO
+10 % SO3
+60 % MgO
+
 Ossido di magnesio
 solubile in acqua,
 anidride solforica
@@ -3743,37 +3769,26 @@ Magnesio valutato come MgO
 solubile in acqua.
 Zolfo valutato come S (4 %)
 o SO3 solubile in acqua
+
+Ossido di magnesio
+totale
+
 Magnesio valutato come ossido
 di magnesio totale.
 Finezza di macinazione:
 passaggio di almeno il 99 % al
 setaccio a maglia di 0,063 mm
-Magnesio valutato come ossido
-di magnesio totale;
-Finezza di macinazione:
-passaggio di almeno il 99 % al
-setaccio a maglia di 0,063 mm
-
-422 Idrossido di magnesio
-*
-
-60 % MgO
-
-Ossido di magnesio
-totale
-
-423 Sospensione di idrossido di magnesio
-*
-
-24 % MgO
-
-Ossido di magnesio
-totale
-
-36
 
 Cloruro di calcio
 Cloruro di calcio
+Prodotto ottenuto per
+via chimica contenente
+essenziale formiato di
+calcio
+Prodotto ottenuto per
+via chimica contenente
+essenziale formiato di
+calcio
 Solfato di magnesio
 (× 7 H2O)
 Solfato di magnesio
@@ -3786,11 +3801,11 @@ via chimica contenente
 come componente
 essenziale idrossido di
 magnesio
-Idrossido di magnesio
 
 Può essere aggiunta
 un’indicazione concernente
 la polverizzazione su piante.
+
 Il tenore di zolfo o di anidride solforica può essere
 dichiarato.
 Il tenore di zolfo o di anidride solforica può essere
@@ -3798,7 +3813,7 @@ dichiarato.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -3838,6 +3853,16 @@ Disposizioni particolari
 
 7
 
+423 Sospensione di idrossido di magnesio
+*
+
+24 % MgO
+
+Ossido di magnesio
+totale
+
+Idrossido di magnesio
+
 424 Polvere di roccia di
 magnesio
 
@@ -3845,13 +3870,18 @@ magnesio
 
 Ossido di magnesio
 
-Silicati di magnesio.
-Lavorazione meccanica
-di rocce contenenti
-magnesio, anche
-granulazione del
-prodotto macinato
-secondo quanto specificato nella colonna 5
+Magnesio valutato come ossido
+di magnesio totale;
+Finezza di macinazione:
+passaggio di almeno il 99 % al
+setaccio a maglia di 0,063 mm
+Magnesio valutato come ossido
+di magnesio totale;
+Finezza di macinazione:
+passaggio di almeno il 97 % al
+setaccio a maglia di 0,2 mm,
+passaggio di almeno il 65 % al
+setaccio a maglia di 0,032 mm.
 
 425 Kieserite
 *
@@ -3867,16 +3897,16 @@ totale,
 ossido di potassio
 solubile in acqua
 
-Magnesio valutato come ossido
-di magnesio totale;
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 0,2 mm,
-passaggio di almeno il 65 % al
-setaccio a maglia di 0,032 mm.
-Se granulato:
-decomposizione dei granelli sotto
-l’influsso dell’umidità
+426 Kieserite con potassio e
+carbonato di magnesio
+
+45 % SO3
+8 % MgO
+6 % K2O
+totale 20 %
+
+36
+
 Magnesio valutato come MgO
 solubile in acqua. Zolfo valutato
 come S (18 %) o SO3 solubile in
@@ -3887,27 +3917,14 @@ di magnesio totale, almeno il
 Potassio valutato come K2O
 solubile in acqua;
 Tenore massimo di cloro: 3 % Cl
-Magnesio valutato come ossido
-di magnesio totale, almeno il
-60 % del tenore dichiarato di
-MgO solubile in acqua
 
-426 Kieserite con potassio e
-carbonato di magnesio
-
-45 % SO3
-8 % MgO
-6 % K2O
-totale 20 %
-
-427 Kieserite con carbonato 20 % MgO
-di magnesio
-
-37
-
-Ossido di magnesio
-totale
-
+Silicati di magnesio.
+Lavorazione meccanica
+di rocce contenenti
+magnesio, anche
+granulazione del
+prodotto macinato
+secondo quanto specificato nella colonna 5
 Solfato di magnesio
 monoidrato
 Solfato di magnesio
@@ -3916,18 +3933,13 @@ di magnesio ottenuto
 dal carbonato di calcio
 e magnesio, solfato di
 potassio
-Solfato di magnesio
-monoidrato, carbonato
-di magnesio ottenuto da
-carbonato di calcio e
-magnesio
 
 Il tenore di zolfo può essere
 dichiarato.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi minerali semplici
 
@@ -3967,6 +3979,17 @@ Disposizioni particolari
 
 7
 
+427 Kieserite con carbonato 20 % MgO
+di magnesio
+
+Ossido di magnesio
+totale
+
+Magnesio valutato come ossido
+di magnesio totale, almeno il
+60 % del tenore dichiarato di
+MgO solubile in acqua
+
 430 Soluzione di cloruro di 13 % MgO
 magnesio
 *
@@ -3978,9 +4001,14 @@ solubile in acqua
 
 Magnesio valutato come MgO
 solubile in acqua.
-Tenore massimo di calcio: 2 %
+Tenore massimo di calcio: 3 %
 Magnesio valutato come magnesio totale
 
+Solfato di magnesio
+monoidrato, carbonato
+di magnesio ottenuto da
+carbonato di calcio e
+magnesio
 Cloruro di magnesio,
 anche cloruro di calcio
 
@@ -4003,7 +4031,7 @@ Zolfo
 
 Zolfo
 
-38
+37
 
 Ossido di magnesio
 solubile in acqua
@@ -4032,7 +4060,7 @@ salute
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali semplici
 
@@ -4116,15 +4144,15 @@ additivi di formulazione non dannosa per la
 salute. Prodotto ottenuto per sospensione in
 acqua.
 
-39
+38
 
 55 % S
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
-Allegato 1, parte 28
+Parte 2
 
 Disposizioni generali
 I tipi di concime contrassegnati con l’asterisco (*) possono essere designati come concimi CE
@@ -4180,7 +4208,7 @@ Ossido di potassio
 solubile in acqua
 
 Finezza di macinazione secondo
-l’articolo 9
+l’articolo 9 lettera b
 
 Prodotto ottenuto per
 via chimica o per
@@ -4190,17 +4218,31 @@ miscela
 
 5 % P2O5
 5 % K2O
+611 Concime NPK
+
+totale 20 %
+3%N
+5 % P2O5
+5 % K2O
 totale 20 %
 
-8
+39
 
-40
+Azoto nelle forme
+d’azoto da 1 a 4 e da 6 a
+8 (art. 8)
+Fosfato con solubilità
+da 1 a 3, 8 e 9 (art. 9)
+Ossido di potassio
+solubile in acqua
 
-Aggiornato dal n. I dell'O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+Prodotto ottenuto per
+via chimica o per
+miscela
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi minerali composti
 
@@ -4240,32 +4282,7 @@ Disposizioni particolari
 
 7
 
-3%N
-
-Azoto nelle forme
-d’azoto da 1 a 4 e da 6 a
-9 (art. 8)
-Fosfato con solubilità
-da 1 a 3, 8 e 9 (art. 9)
-Ossido di potassio
-solubile in acqua
-
-611 Concime NPK
-
-5 % P2O5
-5 % K2O
-612 Concime NPK con
-crotonilidendiurea,
-isobutilidendiurea o
-ureaformaldeide*
-
-totale 20 %
 5%N
-5 % P2O5
-5 % K2O
-totale 20 %
-
-41
 
 Azoto nelle forme
 d’azoto da 1 a 4 e da 6 a
@@ -4274,10 +4291,6 @@ Fosfato con solubilità
 da 1 a 3, 8 e 9 (art. 9)
 Ossido di potassio
 solubile in acqua
-
-Prodotto ottenuto per
-via chimica o per
-miscela
 
 Almeno il 25 % dell’azoto deve
 essere presente nelle forme
@@ -4296,49 +4309,34 @@ acqua fredda e il tenore di
 azoto solubile in acqua
 calda.
 
-916.171.1
+612 Concime NPK con
+crotonilidendiurea,
+isobutilidendiurea o
+ureaformaldeide*
 
-Agricoltura
+5 % P2O5
+5 % K2O
 
-Concimi minerali composti
+620 Concime NPK,
+ricoperto o parzialmente ricoperto
 
-Allegato 1, parte 2
+totale 20 %
+3%N
+5 % P2O5
+5 % K2O
+totale 20 %
 
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano
-il tipo, forma e solubilità degli
-elementi nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
+621 Abrogato
+622 Concime NPK,
+con azoto ricoperto o
+parzialmente ricoperto
 
 3%N
+5 % P2O5
+5 % K2O
+totale 20 %
+
+40
 
 Azoto nelle forme
 d’azoto da 2 a 5 (art. 8)
@@ -4371,29 +4369,6 @@ e rivestimento
 dell’azoto con sostanze
 non dannose per la
 salute. La percentuale
-ricoperta non deve
-essere inferiore al 50 %
-rispettivamente al 25 %
-dell’azoto
-
-620 Concime NPK,
-ricoperto o parzialmente ricoperto
-
-5 % P2O5
-5 % K2O
-totale 20 %
-
-621 ...
-622 Concime NPK,
-con azoto ricoperto o
-parzialmente ricoperto
-
-3%N
-5 % P2O5
-5 % K2O
-totale 20 %
-
-42
 
 Per l’azoto ricoperto
 devono essere dichiarati i
@@ -4402,7 +4377,7 @@ da 2 a 5.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi minerali composti
 
@@ -4442,7 +4417,23 @@ Disposizioni particolari
 
 7
 
+630 Concime NPK,
+incapsulato o parzialmente incapsulato
+
 3%N
+5 % P2O5
+5 % K2O
+totale 20 %
+
+640 Soluzione di concime
+NPK*
+
+2%N
+3 % P2O5
+3 % K2O
+totale 15 %
+
+41
 
 Azoto nelle forme
 d’azoto da 2 a 5 (art. 8)
@@ -4451,6 +4442,20 @@ Fosfato con solubilità da
 Ossido di potassio
 solubile in acqua
 
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+
+Tenore massimo di biureto:
+N ureico × 0,026
+
+ricoperta non deve
+essere inferiore al 50 %
+rispettivamente al 25 %
+dell’azoto
 Prodotto ottenuto per
 via chimica o per
 miscela. Dissoluzione
@@ -4474,61 +4479,9 @@ unicamente in contenitori
 chiusi provvisti di indicazioni inerenti al campo
 d’applicazione.
 
-630 Concime NPK,
-incapsulato o parzialmente incapsulato
-
-5 % P2O5
-5 % K2O
-totale 20 %
-
-640 Soluzione di concime
-NPK*
-
-2%N
-3 % P2O5
-3 % K2O
-
-641 Soluzione di concime
-NPK con ureaformaldeide
-
-totale 15 %
-2%N
-3 % P2O5
-3 % K2O
-totale 15 %
-
-43
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato con solubilità 1
-(art. 9)
-Ossido di potassio
-solubile in acqua
-
-Tenore massimo di biureto:
-N ureico × 0,026
-
-Azoto nelle forme
-d’azoto da 1 a 4 e 7
-(art. 8)
-Fosfato solubile in
-acqua
-Ossido di potassio
-solubile in acqua
-
-Almeno il 25 % dell’azoto deve
-provenire dalla forma d’azoto 7.
-Tenore massimo di biureto:
-(N ureico + N dell’ureaformaldeide) × 0,026
-
-Prodotto ottenuto per
-via chimica per dissoluzione in acqua, sotto
-forma stabile a pressione atmosferica
-
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi minerali composti
 
@@ -4568,7 +4521,24 @@ Disposizioni particolari
 
 7
 
-3%N
+2%N
+
+Azoto nelle forme
+d’azoto da 1 a 4 e 7
+(art. 8)
+Fosfato solubile in
+acqua
+Ossido di potassio
+solubile in acqua
+
+Almeno il 25 % dell’azoto deve
+provenire dalla forma d’azoto 7.
+Tenore massimo di biureto:
+(N ureico + N dell’ureaformaldeide) × 0,026
+
+Prodotto ottenuto per
+via chimica per dissoluzione in acqua, sotto
+forma stabile a pressione atmosferica
 
 Azoto nelle forme
 d’azoto da 1 a 4 (art. 8)
@@ -4603,31 +4573,20 @@ sospensione in acqua,
 sotto forma stabile a
 pressione atmosferica
 
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato con solubilità 1
-(art. 9)
-Ossido di potassio
-solubile in acqua
-Ossido di magnesio
-totale
-Carbonato di calcio
+641 Soluzione di concime
+NPK con ureaformaldeide
 
-Tenore massimo di biureto:
-N ureico × 0,026.
-Indicazioni relative al tenore e
-altri requisiti all’articolo 9
-
-Prodotto ottenuto per
-sospensione in acqua,
-con aggiunta di carbonato di magnesio, sotto
-forma stabile a pressione atmosferica
+3 % P2O5
+3 % K2O
 
 650 Sospensione di
 concime NPK*
 
+totale 15 %
+3%N
 4 % P2O5
 4 % K2O
+
 651 Sospensione di
 concime NPK con
 ureaformaldeide
@@ -4636,25 +4595,13 @@ totale 20 %
 2%N
 3 % P2O5
 3 % K2O
-
-660 Sospensione di
-concime NPK con
-carbonato di
-magnesio
-
 totale 15 %
-3%N
-4 % P2O5
-4 % K2O
-2 % MgO
-10 % CaCO3
-totale 35 %
 
-44
+42
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi minerali composti
 
@@ -4697,12 +4644,32 @@ Disposizioni particolari
 3%N
 
 Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+Ossido di magnesio
+totale
+Carbonato di calcio
+
+Tenore massimo di biureto:
+N ureico × 0,026.
+Indicazioni relative al tenore e
+altri requisiti all’articolo 9
+
+Prodotto ottenuto per
+sospensione in acqua,
+con aggiunta di carbonato di magnesio, sotto
+forma stabile a pressione atmosferica
+
+Azoto nelle forme
 d’azoto da 1 a 5 (art. 8)
 Fosfato con solubilità
 da 1 a 8 (art. 9)
 
 Finezza di macinazione secondo
-l’articolo 9
+l’articolo 9 lettera b
 
 Prodotto ottenuto per
 via chimica e per
@@ -4725,58 +4692,47 @@ Prodotto ottenuto per
 via chimica o per
 miscela
 
+660 Sospensione di
+concime NPK con
+carbonato di
+magnesio
+
+4 % P2O5
+4 % K2O
+2 % MgO
+10 % CaCO3
+
 710 Concime NP
 *
 
-5 % P2O5
 711 Concime NP con
 crotonilidendiurea,
 isobutilidendiurea o
-ureaformaldeide*
+ureaformaldeide
+*
 720 Concime NP
 
-totale 18 %
+totale 35 %
 3%N
 5 % P2O5
 totale 18 %
-3%N
+5%N
 5 % P2O5
-
-725 Concime NP
-ricoperto o parzialmente ricoperto
-
 totale 18 %
 3%N
 5 % P2O5
 totale 18 %
 
-45
+43
 
 Azoto nelle forme
-d’azoto da 1 a 9 (art. 8)
+d’azoto da 1 a 8 (art. 8)
 Fosfato con solubilità da
 1 a 3 (art. 9)
 
 Prodotto ottenuto per
 via chimica o per
 miscela
-
-Azoto nelle forme
-d’azoto da 2 a 5 (art. 8)
-Fosfato con solubilità da
-1 a 3 (art. 9)
-
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento dei
-granelli con sostanze
-non dannose per la
-salute. La percentuale
-ricoperta non deve
-essere inferiore al
-50 %, rispettivamente
-al 25 % del prodotto
 
 Per la forma d’azoto 7
 devono essere dichiarati il
@@ -4787,7 +4743,7 @@ calda.
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi minerali composti
 
@@ -4834,10 +4790,17 @@ d’azoto da 2 a 5 (art. 8)
 Fosfato con solubilità da
 1 a 3 (art. 9)
 
+725 Concime NP
+ricoperto o parzialmente ricoperto
+
+5 % P2O5
+totale 18 %
+
 726 Concime NP
 con azoto ricoperto o
 parzialmente ricoperto
 
+3%N
 5 % P2O5
 totale 18 %
 
@@ -4845,17 +4808,16 @@ totale 18 %
 NP
 *
 
-731 Soluzione di concime
-NP con ureaformaldeide
-
 3%N
 5 % P2O5
 totale 18 %
-5%N
-5 % P2O5
-totale 18 %
 
-46
+44
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Fosfato con solubilità da
+1 a 3 (art. 9)
 
 Azoto nelle forme
 d’azoto da 1 a 4 (art. 8)
@@ -4865,16 +4827,17 @@ acqua
 Tenore massimo di biureto:
 N ureico × 0,026
 
-Azoto nelle forme
-d’azoto da 1 a 4 e 7
-(art. 8)
-Fosfato solubile in
-acqua
-
-Almeno il 60 % del tenore della
-forma d’azoto 7 deve risultare
-solubile in acqua calda
-
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del prodotto
 Prodotto ottenuto per
 via chimica o per
 miscela. Granulazione
@@ -4891,22 +4854,10 @@ via chimica e per
 dissoluzione in acqua,
 sotto forma stabile a
 pressione atmosferica
-Prodotto ottenuto per
-via chimica e per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
-Per la forma d’azoto 7
-devono essere dichiarati il
-tenore di azoto solubile in
-acqua fredda e il tenore di
-azoto solubile in acqua
-calda.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi minerali composti
 
@@ -4946,7 +4897,30 @@ Disposizioni particolari
 
 7
 
-3%N
+5%N
+
+Azoto nelle forme
+d’azoto da 1 a 4 e 7
+(art. 8)
+Fosfato solubile in
+acqua
+
+Almeno il 60 % del tenore della
+forma d’azoto 7 deve risultare
+solubile in acqua calda
+
+Prodotto ottenuto per
+via chimica e per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+Per la forma d’azoto 7
+devono essere dichiarati il
+tenore di azoto solubile in
+acqua fredda e il tenore di
+azoto solubile in acqua
+calda.
 
 Azoto nelle forme
 d’azoto da 1 a 4 (art. 8)
@@ -4962,6 +4936,9 @@ sospensione in acqua,
 sotto forma stabile a
 pressione atmosferica
 
+731 Soluzione di concime
+NP con ureaformaldeide
+
 740 Sospensione di
 concime NP
 *
@@ -4972,17 +4949,13 @@ concime NP
 5 % P2O5
 totale 18 %
 3%N
-5 % K2O
-
-751 Concime NK
-ricoperto o parzialmente ricoperto
-
+5 % P2O5
 totale 18 %
 3%N
 5 % K2O
 totale 18 %
 
-47
+45
 
 Azoto nelle forme
 d’azoto da 1 a 5 (art. 8)
@@ -4993,26 +4966,9 @@ Prodotto ottenuto per
 via chimica e per
 miscela
 
-Azoto nelle forme
-d’azoto da 2 a 5 (art. 8)
-Ossido di potassio
-solubile in acqua
-
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento dei
-granelli con sostanze
-non dannose per la
-salute. La percentuale
-ricoperta non deve
-essere inferiore al
-50 %, rispettivamente
-al 25 % del prodotto
-
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi minerali composti
 
@@ -5059,6 +5015,55 @@ d’azoto da 2 a 5 (art. 8)
 Ossido di potassio
 solubile in acqua
 
+751 Concime NK
+ricoperto o parzialmente ricoperto
+
+5 % K2O
+totale 18 %
+
+752 Concime NK
+con azoto ricoperto o
+parzialmente ricoperto
+
+3%N
+5 % K2O
+totale 18 %
+
+755 Soluzione di concime
+NK con crotonilidendiurea, isobutilidendiurea o ureaformaldeide
+*
+
+46
+
+5%N
+5 % K2O
+totale18 %
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8),
+ossido di potassio
+solubile in acqua
+
+Almeno il 60 % del tenore della
+forma d’azoto 7 deve risultare
+solubile in acqua calda
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del prodotto
 Prodotto ottenuto per
 via chimica o per
 miscela. Granulazione
@@ -5078,61 +5083,16 @@ devono essere dichiarati i
 tenori delle forme d’azoto
 da 2 a 5.
 
-752 Concime NK
-con azoto ricoperto o
-parzialmente ricoperto
-
-5 % K2O
-totale 18 %
-
-755 Soluzione di concime
-NK con crotonilidendiurea, isobutilidendiurea o ureaformaldeide
-*
-760 Concime NK contenente magnesio
-
-5%N
-5 % K2O
-totale18 %
-3%N
-5 % K2O
-2 % MgO
-totale 20 %
-
-48
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8),
-ossido di potassio
-solubile in acqua
-Azoto nelle forme
-d’azoto da 1 a 9 (art. 8)
-Ossido di potassio
-solubile in acqua
-Ossido di magnesio
-totale
-
-Almeno il 60 % del tenore della
-forma d’azoto 7 deve risultare
-solubile in acqua calda
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
 Per la forma d’azoto 7
 devono essere dichiarati il
 tenore di azoto solubile in
 acqua fredda e il tenore di
 azoto solubile in acqua
 calda.
-L’indicazione può riportare
-il tenore di calcio, valutato
-come CaO, se questo
-raggiunge almeno il 10 %.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi minerali composti
 
@@ -5173,6 +5133,51 @@ Disposizioni particolari
 7
 
 3%N
+
+Azoto nelle forme
+d’azoto da 1 a 8 (art. 8)
+Ossido di potassio
+solubile in acqua
+Ossido di magnesio
+totale
+
+Prodotto ottenuto per
+via chimica o per
+miscela
+
+L’indicazione può riportare
+il tenore di calcio, valutato
+come CaO, se questo
+raggiunge almeno il 10 %.
+
+760 Concime NK contenente magnesio
+
+5 % K2O
+2 % MgO
+
+770 Soluzione di concime
+NK
+*
+
+780 Soluzione di concime
+con ureaformaldeide
+
+totale 20 %
+3%N
+5 % K2O
+totale 15 %
+3%N
+5 % K2O
+
+810 Concime PK
+*
+
+totale 18 %
+5 % P2O5
+5 % K2O
+totale 18 %
+
+47
 
 Azoto nelle forme
 d’azoto da 1 a 4 (art. 8)
@@ -5203,53 +5208,17 @@ sospensione in acqua
 
 Fosfato con solubilità da Finezza di macinazione secondo
 1 a 8 (art. 9)
-l’articolo 9
+l’articolo 9 lettera b
 Ossido di potassio
 solubile in acqua
 
 Prodotto ottenuto per
 via chimica o per
 miscela
-
-Fosfato con solubilità
-da 1 a 10 (art. 9)
-Ossido di potassio
-solubile in acqua
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
-770 Soluzione di concime
-NK
-*
-
-780 Soluzione di concime
-con ureaformaldeide
-
-5 % K2O
-totale 15 %
-5%N
-5 % K2O
-
-810 Concime PK
-*
-
-820 Concime PK
-
-totale 18 %
-5 % P2O5
-5 % K2O
-totale 18 %
-5 % P2O5
-5 % K2O
-totale 18 %
-
-49
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi minerali composti
 
@@ -5289,51 +5258,21 @@ Disposizioni particolari
 
 7
 
-5% P2O5
+5 % P2O5
+
+Fosfato con solubilità
+da 1 a 10 (art. 9)
+Ossido di potassio
+solubile in acqua
+
+Prodotto ottenuto per
+via chimica o per
+miscela
 
 Fosfato con solubilità da
 1 a 10 (art. 9)
 Ossido di potassio
 solubile in acqua
-
-825 Concime PK,
-ricoperto o parzialmente ricoperto
-
-5% K2O
-totale 18%
-
-830 Concime PK con
-carbonato di calcio
-
-831 Concime PK con calce
-di convertitore o
-metallurgica
-
-10 % P2O5
-10 % K2O
-40 % CaCO3
-5 % P2O5
-5 % K2O
-10 % CaO
-P2O5 e K2O
-totale 18 %
-
-50
-
-Fosfato con solubilità 8
-(art. 9)
-Ossido di potassio
-solubile in acqua
-Carbonato di calcio
-Fosfato con solubilità
-5, 6 o 10 (art. 9)
-Ossido di potassio
-solubile in acqua
-Ossido di calcio
-
-Calce valutata come CaCO3
-
-Calce valutata come CaO
 
 Prodotto ottenuto per
 via chimica o per
@@ -5350,17 +5289,38 @@ Prodotto ottenuto per
 miscela, con aggiunta
 di carbonato di calcio,
 anche di alghe marine
-Prodotto ottenuto per
-miscela, con aggiunta
-di calce di convertitore
-o metallurgica, anche
-aggiunta di calce di
-convertitore con fosfato
-o metallurgica contenente fosfato
+
+820 Concime PK
+
+5 % K2O
+825 Concime PK,
+ricoperto o parzialmente ricoperto
+
+totale 18 %
+5% P2O5
+5% K2O
+totale 18%
+
+830 Concime PK con
+carbonato di calcio
+
+10 % P2O5
+10 % K2O
+40 % CaCO3
+
+48
+
+Fosfato con solubilità 8
+(art. 9)
+Ossido di potassio
+solubile in acqua
+Carbonato di calcio
+
+Calce valutata come CaCO3
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi minerali composti
 
@@ -5402,35 +5362,21 @@ Disposizioni particolari
 
 5 % P2O5
 
-Fosfato con solubilità 1
-(art. 9)
+Fosfato con solubilità
+5, 6 o 10 (art. 9)
 Ossido di potassio
 solubile in acqua
+Ossido di calcio
 
-840 Soluzione di concime
-PK
-*
-850 Sospensione di
-concime PK
-*
-851 Sospensione di
-concime PK con
-carbonato di
-magnesio
+Calce valutata come CaO
 
-5 % K2O
-totale 18 %
-5 % P2O5
-5 % K2O
-totale 18 %
-5 % P2O5
-5 % K2O
-2 % MgO
-10 % CaCO3
-totale 18 %
-
-51
-
+Prodotto ottenuto per
+miscela, con aggiunta
+di calce di convertitore
+o metallurgica, anche
+aggiunta di calce di
+convertitore con fosfato
+o metallurgica contenente fosfato
 Prodotto ottenuto per
 via chimica e per
 dissoluzione in acqua
@@ -5440,8 +5386,8 @@ da 1 a 3 (art. 9)
 Ossido di potassio
 solubile in acqua
 
-Indicazioni relative al tenore e
-altri requisiti secondo l’articolo 9
+Finezza di macinazione secondo
+l’articolo 9 lettera b
 
 Prodotto ottenuto per
 via chimica e per
@@ -5455,18 +5401,57 @@ Ossido di magnesio
 totale
 Carbonato di calcio
 
-Indicazioni relative al tenore e
-altri requisiti secondo l’articolo 9
+Finezza di macinazione secondo
+l’articolo 9 lettera b
 
 Prodotto ottenuto per
 via chimica e per
 sospensione in acqua
 
+831 Concime PK con calce
+di convertitore o
+metallurgica
+
+5 % K2O
+10 % CaO
+P2O5 e K2O
+totale 18 %
+
+840 Soluzione di concime
+PK
+*
+850 Sospensione di
+concime PK
+*
+851 Sospensione di
+concime PK con
+carbonato di
+magnesio
+
+5 % P2O5
+5 % K2O
+totale 18 %
+5 % P2O5
+5 % K2O
+totale 18 %
+5 % P2O5
+5 % K2O
+2 % MgO
+10 % CaCO3
+totale 18 %
+
+49
+
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+
 916.171.1
 
-Agricoltura
+Produzione agricola
 
-Allegato 1, parte 39
+Parte 3
 
 Concimi con obbligo di notifica
 Concimi organici e organo-minerali
@@ -5538,13 +5523,11 @@ solubile in acqua
 10 % SO
 Sostanza organica
 azotato con peptidi e
-14 % N
+14 % Nam
 Azoto legato organicaamminoacidi
 mente
 
-9
-
-52
+50
 
 Nel caso di aggiunta di
 fosfato minerale vanno
@@ -5553,12 +5536,10 @@ cui all’articolo 9.
 
 Se viene aggiunto azoto nelle
 forme di azoto da 6 a 8, esso
-deve costituire almeno ⅓
+deve costituire almeno il 25 %
 dell’azoto totale
 Azoto valutato come azoto
-totale
-
-Aggiornato dal n. I dell'O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+amino
 
 Peptidi e amminoacidi.
 Idrolisi delle proteine
@@ -5567,7 +5548,7 @@ essiccazione
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi organici e organo-minerali
 
@@ -5624,7 +5605,6 @@ potassico
 10 % SO
 3%No
 3 % P2O5 o
-3 % K2O
 
 922 Sospensione di
 concime organico
@@ -5650,7 +5630,7 @@ organico azotato con
 peptidi e amminoacidi
 
 10 % SO
-8%N
+8 % Nam
 
 Sostanza organica
 Azoto totale
@@ -5677,7 +5657,9 @@ solubile in acqua
 Sostanza organica
 Azoto legato organicamente
 
-53
+51
+
+3 % K2O
 
 Nel caso di aggiunta di
 fosfato minerale vanno
@@ -5689,7 +5671,7 @@ fosfato minerale vanno
 osservate le indicazioni di
 cui all’articolo 9.
 Azoto valutato come azoto
-totale
+amino
 
 Peptidi e amminoacidi.
 Idrolisi delle proteine
@@ -5697,7 +5679,7 @@ animali o vegetali
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi organici e organo-minerali
 
@@ -5745,7 +5727,7 @@ Azoto totale
 
 Azoto valutato come azoto
 totale. Tenore minimo di azoto
-amminico: 5 % N
+amminico: 5 % Nam
 
 Peptidi e amminoacidi.
 Idrolisi delle proteine
@@ -5753,6 +5735,11 @@ animali o vegetali, con
 aggiunta di cloruro
 d’ammonio o solfato
 d’ammonio
+
+925 Soluzione di concime
+organo-minerale
+azotato con peptidi e
+amminoacidi
 
 2.
 Concimi organici e organo-minerali composti
@@ -5777,8 +5764,8 @@ Azoto totale
 Fosfato totale
 2 % K2O
 Ossido di potassio
-totale 6 %
 solubile in acqua
+totale 6 %
 Sostanza organica
 942 Concime organico
 10 % SO
@@ -5790,17 +5777,12 @@ nutritivo princi- Ossido di potassio
 pale indicato; solubile in acqua
 totale 5 %
 
+52
+
 Se viene aggiunto azoto nelle
 forme di azoto da 6 a 8, esso
-deve costituire almeno ⅓
+deve costituire almeno il 25 %
 dell’azoto totale
-
-925 Soluzione di concime
-organo-minerale
-azotato con peptidi e
-amminoacidi
-
-54
 
 Nel caso di aggiunta di
 fosfato minerale vanno
@@ -5815,7 +5797,7 @@ prevalenza di».
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi organici e organo-minerali
 
@@ -5859,74 +5841,60 @@ Disposizioni particolari
 organo-minerale
 composto
 
-951 Concime organico
-NPK, NP, NK o PK
-
-952 Concime organominerale
-NPK, NP, NK o PK
-953 Soluzione di concime
+944 Soluzione di concime
 organico
-NPK, NP, NK o PK
-954 Soluzione di concime
-organo-minerale
-NPK, NP, NK o PK
 
-55
+945 Sospensione di concime organico
+
+946 Soluzione di concime
+organo-minerale
+
+53
 
 10 % SO
 Sostanza organica
 6 % per ogni Azoto totale
-elemento
-Fosfato totale
-nutritivo princi- Ossido di potassio
-pale indicato; solubile in acqua
+elemento nutri- Fosfato totale
+tivo principale Ossido di potassio
+indicato;
+solubile in acqua
 totale 10 %
 10 % SO
 Sostanza organica
-3%N
+1%N
 Azoto totale
-3 % P2O5
-Fosfato totale
-3 % K2O
-Ossido di potassio
-solubile in acqua
-10 % SO
-Sostanza organica
-3%N
-Azoto totale
-3 % P2O5
-Fosfato totale
-3 % K2O
-Ossido di potassio
-solubile in acqua
-Sostanza organica
-10 % SO
-Azoto totale
-3%N
-Fosfato totale
-3 % P2O5
-Ossido di potassio
-3 % K2O
-solubile in acqua
-10 % SO
-Sostanza organica
-3%N
-Azoto totale
-3 % P2O5
+1 % P2O5
 Fosfato solubile in
-3 % K2O
 acqua
+1 % K2O
 Ossido di potassio
 solubile in acqua
+totale 3 %
+Sostanza organica
+10 % SO
+Azoto totale
+1%N
+Fosfato totale
+1 % P2O5
+1 % K2O
+Ossido di potassio
+solubile in acqua
+totale 3 %
+10 % SO
+Sostanza organica
+2%N
+Azoto totale
+2 % P2O5
+Fosfato solubile in
+acqua
+2 % K2O
+Ossido di potassio
+solubile in acqua
+totale 6 %
 
 Se viene aggiunto azoto nelle
 forme di azoto da 6 a 8, esso
-deve costituire almeno ⅓
-dell’azoto totale
-
-Se viene aggiunto azoto nelle
-forme di azoto da 6 a 8, esso
-deve costituire almeno ⅓
+deve costituire almeno il 25 %
 dell’azoto totale
 
 Possibile denominazione
@@ -5936,9 +5904,148 @@ preceduto da «concime
 organo-minerale composto
 a prevalenza di».
 
+Se viene aggiunto azoto nelle
+forme di azoto da 6 a 8, esso
+deve costituire almeno il 25 %
+dell’azoto totale
+
+Nel caso di aggiunta di
+fosfato minerale vanno
+osservate le indicazioni di
+cui all’articolo 9.
+
 916.171.1
 
-Agricoltura
+Produzione agricola
+
+Concimi organici e organo-minerali
+
+Allegato 1, parte 3
+
+N.
+
+Denominazione del tipo
+
+Tenori minimi
+(percentuale in
+massa)
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Valutazione;
+altre prescrizioni
+
+Composizione;
+modo di preparazione
+
+Disposizioni particolari
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+10 % SO
+2%N
+2 % P2O5
+2 % K2O
+
+Sostanza organica
+Azoto totale
+Fosfato totale
+Ossido di potassio
+solubile in acqua
+
+Se viene aggiunto azoto nelle
+forme di azoto da 6 a 8, esso
+deve costituire almeno il 25 %
+dell’azoto totale
+
+947 Sospensione di concime organo-minerale
+
+951 Concime organico
+NPK, NP, NK o PK
+
+totale 6 %
+10 % SO
+3%N
+3 % P2O5
+3 % K2O
+
+952 Concime organominerale
+NPK, NP, NK o PK
+
+10 % SO
+3%N
+3 % P2O5
+3 % K2O
+
+953 Soluzione di concime
+organico
+NPK, NP, NK o PK
+
+10 % SO
+3%N
+3 % P2O5
+3 % K2O
+
+954 Soluzione di concime
+organo-minerale
+NPK, NP, NK o PK
+
+10 % SO
+3%N
+3 % P2O5
+3 % K2O
+
+54
+
+Sostanza organica
+Azoto totale
+Fosfato totale
+Ossido di potassio
+solubile in acqua
+Sostanza organica
+Azoto totale
+Fosfato totale
+Ossido di potassio
+solubile in acqua
+Sostanza organica
+Azoto totale
+Fosfato totale
+Ossido di potassio
+solubile in acqua
+Sostanza organica
+Azoto totale
+Fosfato solubile in
+acqua
+Ossido di potassio
+solubile in acqua
+
+Se viene aggiunto azoto nelle
+forme di azoto da 6 a 8, esso
+deve costituire almeno il 25 %
+dell’azoto totale
+
+Nel caso di aggiunta di
+fosfato minerale vanno
+osservate le indicazioni di
+cui all’articolo 9.
+
+916.171.1
+
+O DEFR sul libro dei concimi
 
 Concimi organici e organo-minerali
 
@@ -6037,11 +6144,11 @@ Fosfato totale
 Ossido di potassio
 solubile in acqua
 
-56
+55
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi organici e organo-minerali
 
@@ -6114,16 +6221,16 @@ Disgregazione del
 guano naturale con
 acidi
 
-57
+56
 
 Devono essere indicate la
 specie animale e la provenienza.
 
+O DEFR sul libro dei concimi
+
 916.171.1
 
-Agricoltura
-
-Allegato 1, parte 410
+Parte 4
 
 Concimi con obbligo di notifica
 I tipi di concime contrassegnati con l’asterisco (*) possono essere designati come concimi CE
@@ -6132,76 +6239,62 @@ Concimi con microelementi
 Per microelementi in forma complessa si intende il legame di un metallo in una delle seguenti forme di chelati o complessi:
 1. Agenti chelanti:
 Acidi o sali di sodio, potassio od ammonio di:
-EDTA
-HEEDTA
-DTPA
-EDDHA [o,o]
-EDDHA [o,p]
-EDDCHA
-EDDHMA [o,o]
-EDDHMA [o,p]
 EDDHSA
 
-Acido etilendiamminotetraacetico
-Acido idrossi-2-etilendiamminotriacetico
-Acido dietilentriammoniopentaacetico
-Acido etilendiammino-di (o-idrossifenilacetico)
-Acido etilendiammino-N-(o-idrossifenilacetico)
-Acido etilendiammino-di (5-carbossi-2-idrossifenil acetico)
-Acido etilendiammino-di (o-idrossi-o-metilfenilacetico)
-Acido etilendiammino-di (o-idrossi-p-metilfenilacetico)
 Acido etilendiammino-di (2-idrossi-5-sulfofenilacetico) e i suoi prodotti di condensazione
 
+IDHA
+HBED
 TMHBED1
 NTA1
 
+Acido iminodisuccinico
+Acido N,N’-di(2- idrossibenzil)etilendiammina-N,N’- diacetico
 Acido trimetilendiammino-N, N-bis-(O-idrossibenzil)-N, N-diacetico
 Acido nitrilotriacetico
 
 1
 
-Concimi CE.
-
-10
-
-Aggiornato dal n. I dell'O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
-
-58
-
-C10H16O8N2
-C10H18O7N2
-C14H23O10N3
-C18H20O6N2
-C18H20O6N2
-C20H20O10N2
-C20H24O6N2
-C20H24O6N2
 C18H20O12S2 + n*
 (C12H14O8N2S)
+C8H11O8N
+C20H24N2O6
 C21H26O6N2
 C6H9O6N
 
-916.171.1
-
-Ordinanza DEFR sul libro dei concimi
+Non per i concimi CE
 
 2. Agenti complessanti:
+Gli agenti complessanti seguenti sono autorizzati unicamente nei prodotti destinati all’irrigazione fertilizzante e/o all’applicazione fogliare, fatti
+salvi il lignosulfonato di zinco, il lignosulfonato di ferro, il lignosulfonato di rame e il lignosulfonato di manganese, che possono essere applicati
+direttamente al suolo.
+
+57
+
+916.171.1
+
+Produzione agricola
+
+Acidi o sali di sodio, potassio od ammonio di:
+LS
 HEDPA2
 Acido citrico2
 2
 
-59
+58
 
+Acido lignosolfonico
 Acido organofosforico (1-idrossietilden)difosforico
 
 Non per i concimi CE.
 
+–
 C2H8O7P2
 C6H8O2
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Esigenze per i singoli concimi
 Concimi con microelementi
@@ -6311,11 +6404,11 @@ fogliame
 0,001 % Mo
 0,002 % Zn
 
-60
+59
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi con microelementi
 
@@ -6388,11 +6481,11 @@ chimico secondo
 l’ordine stabilito nella
 colonna 2
 
-61
+60
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -6493,7 +6586,7 @@ Boro solubile in acqua
 
 Boro solubile in acqua
 
-62
+61
 
 Boro valutato come
 B solubile in acqua
@@ -6506,7 +6599,7 @@ Borato di sodio
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi con microelementi
 
@@ -6566,16 +6659,18 @@ Boro solubile in acqua
 Boro valutato come
 B solubile in acqua
 
-1070 Sospensione di
-concime borato
+1070 Concime borato in
+sospensione
 *
 
 2%B
 
+Boro totale
 Boro solubile in acqua
+se presente
 
 Boro valutato come
-B solubile in acqua
+B totale
 
 Prodotto ottenuto
 per azione di un
@@ -6590,45 +6685,42 @@ Prodotto ottenuto
 per sospensione in
 acqua di boro
 etanolammina, di
-borato di sodio o di
-acido borico
+borato di sodio, di
+borato di calcio e/o
+di acido borico
+
+5 % Co
+
+Cobalto solubile in
+acqua
+
+Cobalto valutato
+come Co solubile in
+acqua, almeno l’80 %
+del tenore dichiarato
+in forma chelata
 
 2.
 Concime al cobalto
 1110 Chelato di cobalto
 *
 
-2 % Co
+62
 
-Cobalto solubile in
-acqua
+Prodotto solubile
+nell’acqua ottenuto
+per combinazione
+chimica del cobalto
+con uno o più
+agenti chelanti
+autorizzati
 
-1120 Sale di cobalto
-*
-
-19 % Co
-
-Cobalto solubile in
-acqua
-
-Cobalto valutato
-Chelato di cobalto
-come Co solubile in
-acqua, almeno l’80 %
-del tenore dichiarato
-in forma chelata
-Sale di cobalto
-Cobalto valutato
-come Co solubile in
-acqua
-
-63
-
-L’anione del sale deve essere dichiarato.
+La denominazione deve contenere i
+nomi dei componenti presenti.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -6667,20 +6759,56 @@ Disposizioni particolari
 
 7
 
+Prodotto solubile in
+acqua contenente
+cobalto combinato
+chimicamente con
+un agente complessante autorizzato
+Sale di cobalto
+L’anione del sale deve essere dichiarato.
+
+1115 Complesso di cobalto
+*
+
+5 % Co
+
+Cobalto solubile in
+acqua
+Cobalto totale complessato
+
+Cobalto valutato
+come Co solubile in
+acqua, almeno l’80 %
+del tenore dichiarato
+in forma complessata
+
+1120 Sale di cobalto
+*
+
+19 % Co
+
+Cobalto solubile in
+acqua
+
+1130 Soluzione di concime
+al cobalto
+*
+
+2 % Co
+
 Cobalto solubile in
 acqua
 
 Cobalto valutato
 come Co solubile in
 acqua
-
-Prodotto ottenuto
-per dissoluzione in
-acqua di sale di
-cobalto o di un
-chelato di cobalto
-
-L’anione del sale deve essere dichiarato.
+Cobalto valutato
+come Co solubile in
+acqua; se un sale di
+Co è mescolato con
+un complesso di Co,
+la frazione complessata deve comprendere almeno il 40 % del
+Co solubile in acqua
 
 3.
 Concime a base di rame
@@ -6688,6 +6816,8 @@ Concime a base di rame
 5 % Cu
 di rame
 *
+
+63
 
 Rame
 
@@ -6698,19 +6828,12 @@ passaggio di almeno
 il 98 % al setaccio a
 maglia di 0,063 mm
 
-Il tenore di rame solubile in acqua
-può essere dichiarato se risulta pari
-ad almeno ¼ del rame totale. La
-composizione deve essere dichiarata
-secondo quanto specificato nella
-colonna 6.
+Prodotto ottenuto
+per dissoluzione in
+acqua di sale, di
+chelato o di complesso di cobalto
 
-1220 Chelato di rame
-*
-
-9 % Cu
-
-Rame solubile in acqua
+L’anione del sale deve essere dichiarato.
 
 Prodotto ottenuto
 miscelando sale di
@@ -6720,7 +6843,95 @@ rame o un chelato di
 rame, anche con
 l’aggiunta di un
 supporto non nocivo
-Chelato di rame
+
+Il tenore di rame solubile in acqua
+può essere dichiarato se risulta pari
+ad almeno ¼ del rame totale. La
+composizione deve essere dichiarata
+secondo quanto specificato nella
+colonna 6.
+
+916.171.1
+
+Produzione agricola
+
+Concimi con microelementi
+
+Allegato 1, parte 4
+
+N.
+
+Denominazione del tipo
+
+Tenori minimi
+(percentuale in massa)
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Valutazione;
+altre prescrizioni
+
+Composizione;
+modo di preparazione
+
+Disposizioni particolari
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Rame valutato come
+Cu solubile in acqua,
+almeno l’80 % del
+tenore dichiarato in
+forma chelata
+
+Prodotto solubile
+nell’acqua ottenuto
+per combinazione
+chimica del rame
+con uno o più
+agenti chelanti
+autorizzati
+Prodotto solubile in
+acqua contenente
+rame combinato
+chimicamente con
+un agente complessante autorizzato
+Sale di rame
+L’anione del sale deve essere dichiarato.
+Idrossido di rame
+
+1220 Chelato di rame
+*
+
+5 % Cu
+
+Rame solubile in acqua
+
+1225 Complesso di rame
+*
+
+5 % Cu
+
+Rame solubile in acqua
+Rame valutato come
+Rame totale complessato Cu solubile in acqua,
+almeno l’80 % del
+tenore dichiarato in
+forma complessata
 
 1230 Sale di rame
 *
@@ -6735,33 +6946,33 @@ Rame solubile in acqua
 
 Rame
 
+70 % Cu
+
+Rame
+
+1250 Ossido di rame
+*
+
+64
+
 Rame valutato come
-Cu solubile in acqua,
-almeno l’80 % del
-tenore dichiarato in
-forma chelata
-Rame valutato come Sale di rame
 Cu solubile in acqua
-Rame valutato come Idrossido di rame
+Rame valutato come
+tenore totale. Finezza
+di macinazione:
+passaggio di almeno
+il 98 % al setaccio a
+maglia di 0,063 mm
+Rame valutato come Ossido di rame
 tenore totale. Finezza
 di macinazione:
 passaggio di almeno
 il 98 % al setaccio a
 maglia di 0,063 mm
 
-1130 Soluzione di concime
-al cobalto
-*
-
-64
-
-2 % Co
-
-L’anione del sale deve essere dichiarato.
-
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -6799,20 +7010,6 @@ Disposizioni particolari
 6
 
 7
-
-1250 Ossido di rame
-*
-
-70 % Cu
-
-Rame
-
-Rame valutato come Ossido di rame
-tenore totale. Finezza
-di macinazione:
-passaggio di almeno
-il 98 % al setaccio a
-maglia di 0,063 mm
 
 1251 Ossicloruro di rame
 *
@@ -6821,55 +7018,59 @@ maglia di 0,063 mm
 
 Rame
 
-1252 Sospensione di
-ossicloruro di rame
+1252 Concime al rame in
+sospensione
 *
 
 17 % Cu
 
 Rame
+Rame solubile in acqua
+se presente
 
 1260 Soluzione di concime a
 base di rame
 *
 
-3 % Cu
+2 % Cu
 
 Rame solubile in acqua
 
-Rame valutato come
+Rame valutato come Ossicloruro di rame
 tenore totale. Finezza
 di macinazione:
 passaggio di almeno
 il 98 % al setaccio a
 maglia di 0,063 mm
-Rame valutato come
-tenore totale. Finezza
-di macinazione:
-passaggio di almeno
-il 98 % al setaccio a
-maglia di 0,063 mm
-Rame valutato come
-Cu solubile in acqua
+Rame valutato come Prodotto ottenuto
+per sospensione in
+tenore totale
+acqua di sale,
+d’ossido,
+d’idrossido, di
+chelato e/o di
+ossicloruro di rame
+Rame valutato come Prodotto ottenuto
+Cu solubile in acqua; per dissoluzione in
+acqua di sale, di
+se un sale di Cu è
+chelato o di commescolato con un
+plesso di rame
+complesso di Cu, la
+frazione complessata
+deve comprendere
+almeno il 40 % del
+Co solubile in acqua
 
 65
 
-Ossicloruro di rame
-
-Prodotto ottenuto
-per sospensione di
-ossicloruro di rame
-
-Prodotto ottenuto
-per dissoluzione in
-acqua di sale di
-rame o di un chelato di rame
+L’anione del sale deve essere dichiarato.
 
 L’anione del sale deve essere dichiarato.
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Concimi con microelementi
 
@@ -6908,6 +7109,12 @@ Disposizioni particolari
 
 7
 
+4.
+Concime a base di ferro
+1310 Chelato di ferro
+5 % Fe
+*
+
 Ferro solubile in acqua
 
 Ferro valutato come
@@ -6915,20 +7122,20 @@ Fe solubile in acqua,
 almeno l’80 % del
 tenore dichiarato in
 forma chelata
-Ferro valutato come
-Fe solubile in acqua
-Ferro valutato come
-Fe solubile in acqua
 
-Chelato di ferro
-
-4.
-Concime a base di ferro
-1310 Chelato di ferro
-5 % Fe
+1315 Complesso di ferro
 *
 
-Sale di ferro (Fe II)
+5 % Cu
+
+Ferro solubile in acqua
+Ferro totale complessato
+
+Ferro valutato come
+Cu solubile in acqua,
+almeno l’80 % del
+tenore dichiarato in
+forma complessata
 
 1320 Sale di ferro
 *
@@ -6944,53 +7151,42 @@ Ferro solubile in acqua
 
 Ferro solubile in acqua
 
-1340 Sospensione di
-concime a base
-di ferro
-
-5 % Fe
-
-Ferro
-
 Ferro valutato come
-tenore totale, almeno
-il 2 % Fe solubile in
-acqua
+Fe solubile in acqua
+Ferro valutato come
+Fe solubile in acqua;
+se un sale di Fe è
+mescolato con un
+complesso di Fe, la
+frazione complessata
+deve comprendere
+almeno il 40 % del Fe
+solubile in acqua
 
-Manganese solubile in
-acqua
-
-Manganese valutato
-Chelato di mangacome Mn solubile in nese
-acqua, almeno l’80 %
-del tenore dichiarato
-in forma chelata
-
-5.
-Concime a base di manganese
-1410 Chelato di manganese
-5 % Mn
-*
+Prodotto solubile
+nell’acqua ottenuto
+per combinazione
+chimica del ferro
+con uno o più
+agenti chelanti
+autorizzati
+Prodotto solubile in
+acqua contenente
+ferro combinato
+chimicamente con
+un agente complessante autorizzato
+Sale di ferro (Fe II) L’anione del sale deve essere
+dichiarato.
+L’anione del sale deve essere dichiaProdotto ottenuto
+per dissoluzione in rato.
+acqua di sale e/o di
+chelato o di complesso di ferro
 
 66
 
-L’anione del sale deve essere
-dichiarato.
-
-Prodotto ottenuto
-per dissoluzione in
-acqua di sale di
-ferro o di un chelato
-di ferro
-Prodotto ottenuto
-per reazione dei sali
-di ferro con acido
-fosforico
-.
-
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -7029,6 +7225,49 @@ Disposizioni particolari
 
 7
 
+Ferro
+
+Ferro valutato come
+tenore totale, almeno
+il 2 % Fe solubile in
+acqua
+
+Prodotto ottenuto
+per reazione dei sali
+di ferro con acido
+fosforico
+
+Manganese solubile in
+acqua
+
+Manganese valutato
+come Mn solubile in
+acqua, almeno l’80 %
+del tenore dichiarato
+in forma chelata
+
+1340 Sospensione di
+concime a base
+di ferro
+
+5 % Fe
+
+5.
+Concime a base di manganese
+1410 Chelato di manganese
+5 % Mn
+*
+
+1415 Complesso di manganese
+*
+
+5 % Mn
+
+Manganese solubile in
+acqua
+Manganese totale
+complessato
+
 1420 Concime a base di
 manganese
 *
@@ -7036,14 +7275,6 @@ manganese
 17 % Mn
 
 Manganese
-
-Manganese valutato
-come tenore totale
-
-Prodotto ottenuto
-miscelando sale di
-manganese e ossido
-di manganese
 
 1430 Sale di manganese
 *
@@ -7053,6 +7284,80 @@ di manganese
 Manganese solubile in
 acqua
 
+67
+
+Prodotto solubile
+nell’acqua ottenuto
+per combinazione
+chimica del manganese con uno o più
+agenti chelanti
+autorizzati
+Manganese valutato
+Prodotto solubile in
+come Mn solubile in acqua contenente
+acqua, almeno l’80 % manganese combidel tenore dichiarato nato chimicamente
+in forma complessata con un agente
+complessante
+autorizzato
+Manganese valutato
+Prodotto ottenuto
+come tenore totale
+miscelando sale di
+manganese e ossido
+di manganese
+Manganese valutato
+come Mn solubile in
+acqua
+
+.
+
+Il tenore di manganese solubile in
+acqua può essere dichiarato se risulta
+pari ad almeno ¼ del manganese
+totale.
+L’anione del sale deve essere dichiarato.
+
+916.171.1
+
+Produzione agricola
+
+Concimi con microelementi
+
+Allegato 1, parte 4
+
+N.
+
+Denominazione del tipo
+
+Tenori minimi
+(percentuale in massa)
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Valutazione;
+altre prescrizioni
+
+Composizione;
+modo di preparazione
+
+Disposizioni particolari
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
 1440 Ossido di manganese
 *
 
@@ -7060,18 +7365,17 @@ acqua
 
 Manganese
 
+Ossido di manganese
+
 1450 Soluzione di concime
 a base di manganese
 *
 
-3 % Mn
+2 % Mn
 
 Manganese solubile in
 acqua
 
-Manganese valutato
-come Mn solubile in
-acqua
 Manganese valutato
 come tenore totale.
 Finezza di macinazione: passaggio di
@@ -7082,11 +7386,18 @@ Manganese valutato
 come Mn solubile in
 acqua
 
-Il tenore di manganese solubile in
-acqua può essere dichiarato se risulta
-pari ad almeno ¼ del manganese
-totale.
-L’anione del sale deve essere dichiarato.
+1460 Concime al manganese
+in sospensione
+*
+
+17 % Mn
+
+Manganese
+Manganese solubile in
+acqua se presente
+
+Manganese valutato
+come tenore totale
 
 6.
 Concime a base di molibdeno
@@ -7098,29 +7409,46 @@ molibdeno
 Molibdeno solubile in
 acqua
 
-67
+Molibdeno valutato
+come Mo solubile in
+acqua
+
+1520 Molibdato di sodio
+*
+
+Molibdeno solubile in
+acqua
 
 Molibdeno valutato
 come Mo solubile in
 acqua
 
-Ossido di manganese
+68
+
+35 % Mo
 
 Prodotto ottenuto
 per dissoluzione in
-acqua di sale di
-manganese o di un
-chelato di manganese
+acqua di sale e/o di
+chelato o di complesso di manganese
+Prodotto ottenuto
+per sospensione in
+acqua di sale, di
+chelato e/o d’ossido
+di manganese
 Prodotto ottenuto
 miscelando molibdato di sodio e
 molibdato
 d’ammonio
+Molibdato di sodio
+
+L’anione del sale deve essere dichiarato.
 
 L’anione del sale deve essere dichiarato.
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -7159,16 +7487,6 @@ Disposizioni particolari
 
 7
 
-1520 Molibdato di sodio
-*
-
-35 % Mo
-
-Molibdeno solubile in
-acqua
-
-Molibdato di sodio
-
 1530 Molibdato d’ammonio
 *
 
@@ -7176,6 +7494,9 @@ Molibdato di sodio
 
 Molibdeno solubile in
 acqua
+
+Molibdato
+d’ammonio
 
 1540 Soluzione di concime a
 base di molibdeno
@@ -7192,64 +7513,67 @@ acqua
 Molibdeno valutato
 come Mo solubile in
 acqua
-Molibdeno valutato
-come Mo solubile in
-acqua
 
 7.
 Concime a base di zinco
 1610 Chelato di zinco
 5 % Zn
 *
-1620 Sale di zinco
-*
-1630 Ossido di zinco
-*
-
-68
 
 Zinco solubile in acqua
 
 Zinco valutato come
-tenore totale
+Zn solubile in acqua,
+almeno l’80 % del
+tenore dichiarato in
+forma chelata
+
+1615 Complesso di zinco
+*
+
+5 % Zn
+
+Zinco solubile in acqua
+Zinco valutato come
+Zinco totale complessato Zn solubile in acqua,
+almeno l’80 % del
+tenore dichiarato in
+forma complessata
+
+1620 Sale di zinco
+*
 
 15 % Zn
 
 Zinco solubile in acqua
 
-70 % Zn
-
-Zinco totale
+69
 
 Zinco valutato come
 tenore totale
-Zinco valutato come
-tenore totale
 
-Molibdato
-d’ammonio
 Prodotto ottenuto
 per dissoluzione in
 acqua di molibdato
-di sodio e molibdato d’ammonio
-Chelato di zinco.
-Almeno l’80 % del
-tenore dichiarato in
-forma chelata
+di sodio o molibdato d’ammonio
+Prodotto solubile
+nell’acqua ottenuto
+per combinazione
+chimica dello zinco
+con uno o più
+agenti chelanti
+autorizzati
+Prodotto solubile in
+acqua contenente
+zinco combinato
+chimicamente con
+un agente complessante autorizzato
 Sale di zinco
-Prodotto ottenuto
-per via chimica
-contenente come
-componente essenziale ossido di zinco
-
 L’anione del sale deve essere dichiarato.
-Il tenore di zinco solubile in acqua
-può essere dichiarato se risulta pari
-ad almeno ¼ del tenore totale.
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
 Concimi con microelementi
 
@@ -7287,6 +7611,16 @@ Disposizioni particolari
 6
 
 7
+
+1630 Ossido di zinco
+*
+
+70 % Zn
+
+Zinco totale
+
+Zinco valutato come
+tenore totale
 
 1640 Concime a base di
 zinco
@@ -7299,38 +7633,65 @@ Zinco totale
 Zinco valutato come
 tenore totale
 
-Il tenore di zinco solubile in acqua
-può essere dichiarato se risulta pari
-ad almeno ¼ del tenore totale.
-
 1650 Soluzione di concime a
 base di zinco
 *
 
-3 % Zn
+2 % Zn
 
 Zinco solubile in acqua
 
+1655 Concime al zinco in
+sospensione
+*
+
+20 % Zn
+
+Zinco totale
+Zinco solubile in acqua
+se presente
+
+Zinco valutato come
+Zn solubile in acqua;
+se un sale di Zn è
+mescolato con un
+complesso di Zn, la
+frazione complessata
+deve comprendere
+almeno il 40 % dello
+Zn solubile in acqua
 Zinco valutato come
 tenore totale
 
 Prodotto ottenuto
-miscelando sale di
+Il tenore di zinco solubile in acqua
+per via chimica
+può essere dichiarato se risulta pari
+contenente come
+ad almeno ¼ del tenore totale.
+componente essenziale ossido di zinco
+Prodotto ottenuto
+Il tenore di zinco solubile in acqua
+miscelando sale di può essere dichiarato se risulta pari
+ad almeno ¼ del tenore totale.
 zinco e ossido di
 zinco
+L’anione del sale deve essere dichiaProdotto ottenuto
+per dissoluzione in rato.
+acqua di sale e/o di
+chelato o di complesso di zinco
+
+70
+
 Prodotto ottenuto
-per dissoluzione in
-acqua di sale di
-zinco o di un
-chelato di zinco
-
-69
-
-L’anione del sale deve essere dichiarato.
+per sospensione in
+acqua di sale, di
+chelato e/o d’ossido
+di zinco
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concimi con microelementi
 
@@ -7369,17 +7730,16 @@ Disposizioni particolari
 
 7
 
-Microelementi
-valutati come tenore
+Microelemento
+valutato come tenore
 totale o come tenore
 solubile in acqua
 
-Prodotto ottenuto
-miscelando sali
-solubili in acqua o
-chelati, anche per
-dissoluzione in
-acqua
+Miscelazione o
+dissoluzione e/o
+sospensione di
+concimi della parte
+4 dell’allegato 1
 
 In base alla qualità il tipo di concime
 va designato come «miscela di
@@ -7406,26 +7766,26 @@ tipo di «miscela di
 a. esclusivamente in
 microelementi» (soluforma minerale
 zione di miscela di
-Boro
 0,2 % B
+Boro
 microelementi) va
-Cobalto
 0,02 % Co
+Cobalto
 completata con la
-Rame
 0,5 % Cu
-dicitura «con microFerro
-2%
+Rame
+dicitura «con micro2%
 Fe
+Ferro
 elementi» o con la
-Manganese
 0,5 % Mn
+Manganese
 preposizione «con»,
-Molibdeno
 0,02 % Mo, o
+Molibdeno
 seguita dai nomi dei
-Zinco
 0,5 % Zn
+Zinco
 microelementi presenti b. in forma chelata o
 e dal loro simbolo
 complessa
@@ -7441,16 +7801,16 @@ colonna 3
 0,1 % Mo
 0,1 % Zn
 totale minimo: in
-forma solida 5 %, in
-soluzione 2 %
+forma solida 5 %,
+in soluzione 2 %
 
-70
+71
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
-Allegato 1, parte 5
+Parte 5
 
 Ammendanti minerali senza obbligo di notifica e ammendanti organici nonché organo-minerali
 con obbligo di notifica
@@ -7468,9 +7828,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -7494,156 +7852,60 @@ Disposizioni particolari
 
 7
 
-Calce valutata come CaCO3.
-Finezza di macinazione:
-passaggio di almeno il
-97 % al setaccio a maglia di
-3,0 mm
-passaggio di almeno il 70 % al
-setaccio a maglia di 1,0 mm.
-Reattività valutata in base a
-trasformazione in acido
-cloridrico diluito: minimo
-30 %. Reattività con un tenore
-del 25 % MgCO3: minimo
-10 %
+Calcio totale
 
-Carbonato di calcio,
-anche carbonato di
-magnesio. Prodotto
-ottenuto dalla macinazione di roccia calcarea,
-roccia dolomitica o gesso,
-anche granulazione del
-prodotto macinato secondo le indicazioni della
-colonna 5
+Valore neutralizzante minimo:
+42
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+3,15 mm;
+80 % setaccio a maglia di
+1 mm;
+50 % setaccio a maglia di
+0,5 mm
+Valore neutralizzante
+minimo: 50
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
 
-Il concime può essere designato
-come «carbonato di magnesio»
-se il tenore di carbonato di
-magnesio, valutato come
-MgCO3, è di almeno il 15 % e
-se, congiuntamente al tenore di
-carbonato di calcio dichiarato, si
-raggiunge il tenore minimo di
-CaCO3 ed inoltre se il carbonato
-di magnesio viene dichiarato
-anche quale elemento nutritivo.
-Se nella preparazione viene
-aggiunta roccia dolomitica, il
-carbonato di magnesio può
-essere dichiarato soltanto se la
-roccia dolomitica impiegata ha
-una reattività di almeno il 10 %.
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare
+
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare
+
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
 1.
-Ammendanti minerali
-1710 Carbonato di calcio
-75 % CaCO3 Carbonato di calcio
-(carbonato di
-magnesio)
+Calce naturale
+1710 Calcare, qualità di base
+*
 
-71
-
-916.171.1
-
-Agricoltura
-
-Ammendanti
-
-Allegato 1, parte 5
-
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-Carbonato di calcio,
-torba. Prodotto ottenuto
-dalla macinazione di
-roccia calcarea, roccia
-dolomitica o gesso,
-aggiunta di torba, anche
-aggiunta di azotobatteri
-autorizzati
-
-Il concime può recare la dicitura
-«facilmente disgregabile» se la
-reattività raggiunge l’80 %.
-Il concime può essere designato
-anche come Calce AZ, qualora
-contenga 1000 cellule attive di
-azotobatteri per g, valutate in
-base alla loro crescita su agar. Il
-concime può recare la dicitura
-«facilmente disgregabile» se la
-reattività raggiunge l’80 %.
-
-1711 Carbonato di calcio con 65 % CaCO3 Carbonato di calcio
-aggiunta di torba
-
-1712 Carbonato di calcio
-di alghe marine
+1711 Calcare di prima
+qualità
+*
 
 72
 
-65 % CaCO3 Carbonato di calcio
-
-Calce valutata come CaCO3.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 2,5 mm
-passaggio di almeno il 50 % al
-setaccio a maglia di 0,8 mm.
-Reattività valutata in base a
-trasformazione in acido
-cloridrico diluito: minimo
-30 %
-Calce valutata come CaCO3;
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 2,0 mm,
-passaggio di almeno il 50 % al
-setaccio a maglia di 0,8 mm.
-Tenore massimo di NaCl: 3 %
-
-Carbonato di calcio.
-Prodotto ottenuto
-dall’essicazione e dalla
-macinazione di alghe
-marine
+Calcio totale
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -7657,9 +7919,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -7683,68 +7943,76 @@ Disposizioni particolari
 
 7
 
-Calce valutata come CaCO3.
-Fosfato valutato come P2O5
-solubile in acidi minerali,
-almeno il 55 % del tenore
-dichiarato di P2O5 solubile in
-acido formico al 2 %.
+Carbonato di calcio e
+carbonato di magnesio;
+prodotto ottenuto mediante triturazione di depositi
+naturali di calcare magnesifero
 
-Carbonato di calcio,
-fosfato tricalcico, anche
-carbonato di magnesio o
-solfato di magnesio.
-Prodotto ottenuto dalla
-macinazione di roccia
-calcarea, roccia dolomitica o gesso, con aggiunta
-di solfato di magnesio.
-Finezza di macinazione
-delle materie prime:
-passaggio di almeno il
-97 % al setaccio a maglia
-di 1,0 mm
-passaggio di almeno il
-70 % al setaccio a maglia
-di 0,315 mm.
-Aggiunta di fosfato
-naturale tenero con
-finezza di macinazione:
-passaggio di almeno il
-99 % al setaccio a maglia
-di 0,125 mm
-passaggio di almeno il
-90 % al setaccio a maglia
-di 0,063 mm.
-Anche granulazione del
-prodotto macinato
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
-Il concime può essere designato
-come «carbonato di magnesio
-con fosfato naturale tenero» se il
-tenore di carbonato di magnesio,
-valutato come MgCO3, è di
-almeno il 15 % e se, congiuntamente al tenore di carbonato di
-calcio dichiarato, si raggiunge il
-tenore minimo di CaCO3 ed
-inoltre se il carbonato di magnesio viene dichiarato anche quale
-elemento nutritivo.
+Carbonato di calcio e
+carbonato di magnesio;
+prodotto ottenuto mediante triturazione di depositi
+naturali di calcare magnesifero
 
-1713 Calce con fosfato
-naturale tenero (carbonato di magnesio con
-fosfato naturale tenero)
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
+1712 Calcare magnesifero,
+qualità di base
+*
+
+3 % MgO
+
+Calcio totale
+Ossido di magnesio
+
+1713 Calcare magnesifero
+di prima qualità
+*
+
+3 % MgO
+
+Calcio totale
+Ossido di magnesio
 
 73
 
-65 % CaCO3 Carbonato di calcio,
-3 % P2O5
-fosfatto solubile in
-acidi minerali,
-fosfato solubile in
-acido formico al 2 %
+2 mm;
+80 % setaccio a maglia di
+1 mm;
+50 % setaccio a maglia di
+0,315 mm;
+30 % setaccio a maglia di
+0,1 mm
+Valore neutralizzante
+minimo: 45
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+3,15 mm;
+80 % setaccio a maglia di
+1 mm;
+50 % setaccio a maglia di
+0,5 mm
+Valore neutralizzante
+minimo: 52
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+2 mm;
+80 % setaccio a maglia di
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -7758,9 +8026,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -7784,64 +8050,76 @@ Disposizioni particolari
 
 7
 
-Calce valutata come CaCO3.
-Fosfato valutato come P2O5
-solubile in citrato ammonico.
+Carbonato di calcio e
+carbonato di magnesio;
+prodotto ottenuto mediante triturazione di depositi
+naturali di dolomite
 
-Carbonato di calcio,
-fosfato calcico alcalino,
-fosfato bicalcico, anche
-carbonato di magnesio.
-Prodotto ottenuto dalla
-macinazione di roccia
-calcarea, roccia dolomitica o gesso.
-Finezza di macinazione
-delle materie prime:
-passaggio di almeno il
-97 % al setaccio a maglia
-di 1,0 mm
-passaggio di almeno il
-70 % al setaccio a maglia
-di 0,315 mm.
-Aggiunta di fosfati
-disgregati con finezza di
-macinazione:
-passaggio di almeno il
-96 % al setaccio a maglia
-di 0,63 mm
-passaggio di almeno il
-75 % al setaccio a maglia
-di 0,16 mm.
-Anche granulazione del
-prodotto macinato
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
-Il concime può essere designato
-come «carbonato di magnesio
-con fosfato naturale tenero» se il
-tenore di carbonato di magnesio,
-valutato come MgCO3, è di
-almeno il 15 % e se, congiuntamente al tenore di carbonato di
-calcio dichiarato, si raggiunge il
-tenore minimo di CaCO3 e se il
-carbonato di magnesio viene
-dichiarato anche quale elemento
-nutritivo. Vanno indicati i
-fosfati secondo quanto precisato
-nella colonna 6.
+Carbonato di calcio e
+carbonato di magnesio;
+prodotto ottenuto mediante triturazione di depositi
+naturali di dolomite
 
-1714 Carbonato di calcio con 65 % CaCO3 Carbonato di calcio,
-anidride fosforica
-fosfato (carbonato di
-5 % P2O5
-solubile in citrato
-magnesio con fosfato)
-ammonico
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
+1714 Calcare dolomitico,
+qualità di base
+*
+
+12 % MgO
+
+Calcio totale
+Ossido di magnesio
+
+1715 Calcare dolomitico
+di prima qualità
+*
+
+12 % MgO
+
+Calcio totale
+Ossido di magnesio
 
 74
 
+1 mm;
+50 % setaccio a maglia di
+0,315 mm;
+30 % setaccio a maglia di
+0,1 mm
+Valore neutralizzante
+minimo: 48
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+3,15 mm;
+80 % setaccio a maglia di
+1 mm;
+50 % setaccio a maglia di
+0,5 mm
+Valore neutralizzante
+minimo: 54
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+2 mm;
+80 % setaccio a maglia di
+1 mm;
+50 % setaccio a maglia di
+
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -7855,9 +8133,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -7881,70 +8157,86 @@ Disposizioni particolari
 
 7
 
-Carbonato di calcio,
-fosfato solubile in
-citrato ammonico,
-ossido di potassio
-solubile in acqua
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare di origine
+marina
 
-Calce valutata come CaCO3.
-Fosfato valutato come P2O5
-solubile in citrato ammonico.
-Potassio valutato come K2O
-solubile in acqua.
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
-Carbonato di calcio,
-fosfato calcico alcalino,
-fosfato bicalcico, solfato
-di potassio e cloruro di
-potassio, anche carbonato
-di magnesio o solfato di
-magnesio. Prodotto
-ottenuto dalla macinazione di roccia calcarea,
-roccia dolomitica o gesso.
-Finezza di macinazione
-delle materie prime:
-passaggio di almeno il
-97 % al setaccio a maglia
-di 1,0 mm
-passaggio di almeno il
-70 % al setaccio a maglia
-di 0,315 mm.
-Aggiunta di fosfati
-disgregati con finezza di
-macinazione:
-passaggio di almeno il
-96 % al setaccio a maglia
-di 0,63 mm
-passaggio di almeno il
-75 % al setaccio a maglia
-di 0,16 mm.
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare di origine
+marina
 
-Il concime può essere designato
-come «carbonato di magnesio
-con fosfato e potassio» se il
-tenore di carbonato di magnesio,
-valutato come MgCO3, è di
-almeno il 15 % e se, congiuntamente al tenore di carbonato di
-calcio dichiarato, si raggiunge il
-tenore minimo di CaCO3 ed
-inoltre se il carbonato di magnesio viene dichiarato anche quale
-elemento nutritivo. Vanno
-indicati i fosfati secondo quanto
-precisato nella colonna 6.
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
-1715 Carbonato di calcio con 50 % CaCO3
-fosfato e potassio
-3 % P2O5
-(carbonato di magnesio
-con fosfato e potassio)
-3 % K2O
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare fine
+
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
+1716 Calcare marino,
+qualità di base
+*
+
+Calcio totale
+
+1717 Calcare marino
+di prima qualità
+*
+
+Calcio totale
+
+1718 Calcare fine, qualità
+di base
+*
+
+Calcio totale
 
 75
 
+0,315 mm;
+30 % setaccio a maglia di
+0,1 mm
+Valore neutralizzante
+minimo: 30
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+3,15 mm;
+80 % setaccio a maglia di
+1 mm
+Valore neutralizzante
+minimo: 40
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+2 mm;
+80 % setaccio a maglia di
+1 mm
+Valore neutralizzante
+minimo: 42
+calcio valutato come Ca;
+finezza di macinazione dopo
+disintegrazione in acqua:
+90 % setaccio a maglia di
+
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -7958,9 +8250,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -7984,70 +8274,54 @@ Disposizioni particolari
 
 7
 
-Anche granulazione del
-prodotto macinato
-Carbonato di calcio,
-anche carbonato di
-magnesio. Prodotto
-ottenuto dalla macinazione di roccia calcarea,
-roccia dolomitica o gesso.
-Finezza di macinazione
-delle materie prime:
-passaggio di almeno il
-97 % al setaccio a maglia
-di 3,0 mm
-passaggio di almeno il
-70 % al setaccio a maglia
-di 1,0 mm.
-Aggiunta di solfato di
-calcio a vari gradi
-d’idratazione d’origine
-naturale od industriale.
-Anche granulazione del
-prodotto macinato
-secondo quanto precisato
-nella colonna 5
+Carbonato di calcio
+essenzialmente; prodotto
+ottenuto mediante triturazione di depositi naturali
+di calcare fine
 
-Il concime può essere designato
-come «carbonato di magnesio
-con zolfo» se il tenore di carbonato di magnesio, valutato come
-MgCO3, è di almeno il 15 % e
-se, congiuntamente al tenore di
-carbonato di calcio dichiarato, si
-raggiunge il tenore minimo di
-CaCO3 ed inoltre se il carbonato
-di magnesio viene dichiarato
-anche quale elemento nutritivo.
-Se nella preparazione viene
-aggiunta roccia dolomitica, il
-carbonato di magnesio può
-essere dichiarato soltanto se la
-roccia dolomitica impiegata ha
-una reattività di almeno il 10 %.
-Il concime può recare la dicitura
-«facilmente disgregabile» se la
-reattività raggiunge l’80 %.
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
 
-1716 Carbonato di calcio con 65 % CaCO3 Carbonato di calcio,
-zolfo (carbonato di
-2%S
-zolfo
-magnesio con zolfo)
+1719 Calcare fine di prima
+qualità
+*
 
 76
 
-Calce valutata come CaCO3.
-Reattività valutata in base a
-trasformazione in acido
-cloridrico diluito: minimo
-30 %. Reattività con un tenore
-del 25 % MgCO3: minimo
-10 %.
-Zolfo valutato come S.
+Calcio totale
+
+3,15 mm;
+70 % setaccio a maglia di
+2 mm
+40 % setaccio a maglia di
+0,315 mm
+reattività della frazione setaccio a maglia di 1-2 mm
+(mediante setacciatura allo
+stato secco) pari almeno al
+40 % in acido citrico;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+25 mm;
+30 % setaccio a maglia di
+2 mm
+Valore neutralizzante
+minimo: 42
+calcio valutato come Ca;
+finezza di macinazione dopo
+disintegrazione in acqua:
+97 % setaccio a maglia di
+3,15 mm;
+70 % setaccio a maglia di
+2 mm
+50 % setaccio a maglia di
+0,315 mm
+reattività della frazione setac-
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -8061,9 +8335,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8087,55 +8359,57 @@ Disposizioni particolari
 
 7
 
-65 % CaO
+Carbonato di calcio e/o
+carbonato di magnesio
+essenzialmente; prodotto
+ottenuto mediante triturazione e sospensione in
+acqua di depositi naturali
+di calcare, calcare magnesifero, calcare dolomitico
+o calcare fine
 
-Ossido di calcio
+Il tenore di ossido di magnesio
+deve essere dichiarata quando è
+≥ 3 %.
+La reattività con il metodo di
+determinazione utilizzato e i
+risultati dell’incubazione del
+suolo possono essere dichiarati.
 
-Calce valutata come CaO.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 6,3 mm.
-All’atto della prima messa in
-commercio, al massimo il 9 %
-di CaO può essere legato al
-CO2
-
-Ossido di calcio, anche
-ossido di magnesio.
-Prodotto ottenuto dalla
-calcinazione di roccia
-calcarea, di roccia dolomitica o di gesso
-
-Il concime può essere designato
-come «calce magnesiaca viva»
-se il tenore di ossido di magnesio, valutato come MgO, è di
-almeno il 15 % e se, congiuntamente al tenore di ossido di
-calcio dichiarato, si raggiunge il
-tenore minimo ed inoltre se il
-magnesio viene dichiarato anche
-quale elemento nutritivo. Il
-concime può essere designato
-come «calce viva granulata» o
-come «calce magnesiaca viva
-granulata» se rispetta i seguenti
-requisiti.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 6,3 mm, di
-cui al massimo il 5 % al setaccio
-a maglia di 0,4 mm.
-
-1720 Calce viva (calce viva
-granulata) (calce
-magnesiaca viva),
-(calce magnesiaca viva
-granulata)
+1720 Sospensione di
+carbonati
+*
 
 77
 
+Calcio totale
+
+cio a maglia di 1-2 mm
+(mediante stacciatura allo
+stato secco) pari almeno 65 %
+in acido citrico;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+25 mm;
+30 % setaccio a maglia di
+2 mm
+Valore neutralizzante
+minimo: 35
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+97 % setaccio a maglia di
+2 mm;
+80 % setaccio a maglia di
+1 mm
+0,315 % setaccio a maglia di
+1 mm
+30 % setaccio a maglia di
+0,1 mm
+
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -8149,9 +8423,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8175,64 +8447,60 @@ Disposizioni particolari
 
 7
 
-Ossido di calcio,
-zolfo
+Ossido di calcio essenzialmente; prodotto
+ottenuto mediante calcinazione di depositi
+naturali di calcare
 
-Calce valutata come CaO.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 6,3 mm.
-All’atto della prima messa in
-commercio, al massimo il 9 %
-di CaO può essere legato al
-CO2.
-Zolfo valutato come S
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-Ossido di calcio, anche
-ossido di magnesio.
-Prodotto ottenuto dalla
-calcinazione di roccia
-calcarea, di roccia dolomitica o di gesso. Aggiunta di solfato di calcio a
-vari gradi d’idratazione
-d’origine naturale od
-industriale
+Ossido di calcio essenzialmente; prodotto
+ottenuto mediante calcinazione di depositi
+naturali di calcare
 
-Il concime può essere designato
-come «calce magnesiaca viva
-con zolfo» se il tenore di ossido
-di magnesio, valutato come
-MgO, è di almeno il 15 % e se,
-congiuntamente al tenore di
-ossido di calcio dichiarato, si
-raggiunge il tenore minimo e se
-l’ossido di magnesio viene
-dichiarato anche quale elemento
-nutritivo.
-Il concime può essere designato
-come «calce viva granulata» o
-come «calce magnesiaca viva
-granulata», se rispetta i seguenti
-requisiti.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 6,3 mm, di
-cui al massimo il 5 % al setaccio
-a maglia di 0,4 mm.
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-1721 Calce viva con zolfo
-60 % CaO
-(calce viva granulata
-2%S
-con zolfo; calce magnesiaca viva con
-zolfo, calce magnesiaca
-viva granulata con
-zolfo)
+2.
+Varietà di calce contenenti ossidi e idrossidi di origine naturale
+1721 Calce viva, qualità
+Calcio totale
+Valore neutralizzante
+di base
+minimo: 75
+*
+calcio valutato come Ca;
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia
+di 4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
+1722 Calce viva di prima
+Calcio totale
+Valore neutralizzante
+qualità
+minimo: 85
+*
+calcio valutato come Ca;
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia di
+4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
 
 78
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -8246,9 +8514,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8272,71 +8538,71 @@ Disposizioni particolari
 
 7
 
-1722 Carbonato di calcio a
-pezzi (carbonato di
-magnesio a pezzi)
+Valore neutralizzante
+minimo: 80
+calcio valutato come Ca;
+magnesio valutato come MgO
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia di
+4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
+Valore neutralizzante
+minimo: 85
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia di
+4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
 
-65 % CaO
+Ossido di calcio e ossido
+di magnesio essenzialmente; ottenuto mediante
+calcinazione di depositi
+naturali di calcare magnesifero
 
-Ossido di calcio
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-1730 Calce spenta (calce
-magnesiaca spenta)
+Ossido di calcio e ossido
+di magnesio essenzialmente; ottenuto mediante
+calcinazione di depositi
+naturali di calcare magnesifero
 
-60 % CaO
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-Ossido di calcio
+1723 Calce viva magnesifera, qualità di base
+*
 
-Il concime può essere designato
-come «carbonato di magnesio a
-pezzi» se il tenore di ossido di
-magnesio, valutato come MgO,
-è di almeno il 15 % e se, congiuntamente al tenore di ossido
-di calcio dichiarato, si raggiunge
-il tenore minimo e se l’ossido di
-magnesio viene dichiarato anche
-quale elemento nutritivo.
-Calce valutata come CaO.
-Idrossido di calcio, anche Il concime può essere designato
-Finezza di macinazione:
-idrossido di magnesio.
-come «calce magnesiaca spenPassaggio di almeno il 97 % al Prodotto ottenuto per
-ta» se il tenore di ossido di
-setaccio a maglia di 4,0 mm,
-separazione ed idratazione magnesio, valutato come MgO,
-passaggio al setaccio di
-di roccia calcarea, di
-è di almeno il 15 % e se, conalmeno l’80 % al setaccio a
-roccia dolomitica o di
-giuntamente al tenore di ossido
-maglia di 2,0 mm.
-gesso
-di calcio dichiarato, si raggiunge
-All’atto della prima messa in
-il tenore minimo e se l’ossido di
-commercio, al massimo il 9 %
-magnesio viene dichiarato anche
-di CaO può essere legato al
-quale elemento nutritivo.
-CO2
+7 % MgO
+
+Calcio totale
+Ossido di magnesio
+
+1724 Calce viva magnesifera
+di prima qualità
+*
+
+7 % MgO
+
+Calcio totale
+Ossido di magnesio
 
 79
 
-Calce valutata come CaO.
-All’atto della prima messa in
-commercio, al massimo il 9 %
-di CaO può essere legato al
-CO2
-
-Ossido di calcio, anche
-ossido di magnesio.
-Prodotto ottenuto dalla
-calcinazione di roccia
-calcarea, di roccia dolomitica o di gesso
-
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -8350,9 +8616,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8376,78 +8640,72 @@ Disposizioni particolari
 
 7
 
-1731 Calce mescolata (calce
-magnesiaca mescolata)
+1725 Calce viva dolomitica,
+qualità di base
+*
 
-55 % CaO
+17 % MgO
 
-Ossido di calcio
+Calcio totale
+Ossido di magnesio
 
-Calce valutata come CaO,
-almeno ¼ del tenore dichiarato come ossido.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 4,0 mm,
-passaggio al setaccio di
-almeno il 50 % al setaccio a
-maglia di 0,8 mm
+Ossido di calcio e ossido
+di magnesio essenzialmente; ottenuto mediante
+calcinazione di depositi
+naturali di dolomite
 
-Il concime può essere designato
-come «calce magnesiaca mescolata» se il tenore di ossido di
-magnesio, valutato come MgO,
-è di almeno il 15 % e se, congiuntamente al tenore di ossido
-di calcio dichiarato, si raggiunge
-il tenore minimo e se l’ossido di
-magnesio viene dichiarato anche
-quale elemento nutritivo.
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-1740 Calce metallurgica
-(calce metallurgica
-granulata)
+1726 Calce viva dolomitica
+di prima qualità
+*
 
-42 % CaO
+17 % MgO
 
-Calciumoxid
+Calcio totale
+Ossido di magnesio
 
-Calce valutata come CaO.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 1,0 mm,
-passaggio di almeno l’80 % al
-setaccio a maglia di 0,315 mm
+Valore neutralizzante
+minimo: 85
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia di
+4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
+Valore neutralizzante
+minimo: 95
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato secco:
+fine: 97 % setaccio a maglia di
+4 mm;
+setacciata: 97 % setaccio a
+maglia di 8 mm;
+5 % setaccio a maglia di
+0,4 mm
 
-Carbonato di calcio,
-idrossido di calcio o
-ossido di calcio anche
-carbonato di magnesio,
-idrossido di magnesio o
-ossido di magnesio.
-Prodotto ottenuto per
-miscela di carbonato di
-calcio, calce viva o calce
-spenta oppure per calcinazione parziale di roccia
-calcarea o roccia dolomitica
-Silicati di calcio e magnesio. Prodotto ottenuto
-dalla macinazione di
-scorie di altiforni
+Ossido di calcio e ossido
+di magnesio essenzialmente; ottenuto mediante
+calcinazione di depositi
+naturali di dolomite
+
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
 80
 
-Il concime può essere designato
-come «calce metallurgica
-granulata» se le materia prime
-vengono macinate secondo
-quanto precisato nella colonna 5
-e se il concime rispetta i seguenti requisiti.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 3,15 mm,
-passaggio di almeno il 75 % al
-setaccio a maglia di 1,6 mm.
-
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -8461,9 +8719,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8487,50 +8743,90 @@ Disposizioni particolari
 
 7
 
-40 % CaO
-3 % P2O5
+Calcio totale
 
-Ossido di calcio,
-fosfato solubile in
-acidi minerali,
-fosfato solubile in
-acido formico al 2 %
+Valore neutralizzante
+minimo: 65
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+95 % setaccio a maglia di
+0,16 mm
+Valore neutralizzante
+minimo: 70
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+95 % setaccio a maglia di
+0,16 mm
+Valore neutralizzante
+minimo: 70
+calcio valutato come Ca,
+magnesio valutato come MgO;
+finezza di macinazione allo
+stato umido:
+95 % setaccio a maglia di
+0,16 mm
 
-Calcio valutato come CaO.
-Fosfato valutato come P2O5
-solubile in acidi minerali,
-almeno il 55 % del tenore
-dichiarato di P2O5 solubile in
-acido formico al 2 %
+Idrossido di calcio essenzialmente; ottenuto
+mediante calcinazione e
+spegnimento di depositi
+naturali di calcare
 
-Silicati di calcio e magnesio, fosfato tricalcico e
-fosfato calcico dalla calce
-metallurgica con finezza
-di macinazione:
-passaggio di almeno il
-99 % al setaccio a maglia
-di 0,125 mm,
-passaggio di almeno il
-90 % al setaccio a maglia
-di 0,063 mm.
-Aggiunta di fosfato
-naturale tenero con
-finezza di macinazione:
-passaggio di almeno il
-99 % al setaccio a maglia
-di 0,125 mm,
-passaggio di almeno il
-90 % al setaccio a maglia
-di 0,063 mm.
+Il magnesio totale puo essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
 
-1741 Calce metallurgica con
-fosfato naturale tenero
+Idrossido di calcio e
+idrossido di magnesio
+essenzialmente; ottenuto
+mediante calcinazione e
+spegnimento di depositi
+naturali di calcare magnesifero
+
+Il magnesio totale può essere
+dichiarato, così come i risultati
+dell’incubazione del suolo.
+
+1727 Calce viva idrata (calce
+spenta)
+*
+
+1728 Calce viva idrata
+magnesifera (calce
+spenta magnesifera)
+*
+
+5 % MgO
+
+Calcio totale
+Ossido di magnesio
+
+1729 Calce viva idrata
+dolomitica
+*
+
+12 % MgO
+
+Calcio totale
+Ossido di magnesio
 
 81
 
+Idrossido di calcio e
+Il magnesio totale può essere
+idrossido di magnesio
+dichiarato, così come i risultati
+essenzialmente; ottenuto
+dell’incubazione del suolo.
+mediante calcinazione e
+spegnimento di depositi
+naturali di calcare dolomitico
+
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -8544,9 +8840,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8570,85 +8864,83 @@ Disposizioni particolari
 
 7
 
-30 % CaO
-3 % P2O5
-3 % K2O
+Calcio totale
 
-Ossido di calcio,
-fosfato solubile in
-acido citrico al 2 % e
-in citrato ammonico
-alcalino, se preparato come specificato
-nella colonna 6
-lettera b anche
-fosfato solubile in
-acidi minerali e in
-acido formico al
-2 %,
-ossido di potassio
-solubile in acqua
+Valore neutralizzante
+minimo: 20
+calcio valutato come Ca;
+finezza di macinazione allo
+stato umido:
+95 % setaccio a maglia di
+0,16 mm
 
-Calce valutata come CaO.
-Finezza di macinazione della
-calce metallurgica usata:
-a) passaggio di almeno il
-97 % al setaccio a maglia
-di 1 mm,
-passaggio di almeno l’80 %
-al setaccio a maglia di
-0,315 mm;
-b) passaggio di almeno il
-97 % al setaccio a maglia
-di 3,15mm
-Fosfato valutato come P2O5
-solubile in acido citrico al 2 %
-e in citrato ammonico alcalino
-(Petermann). Se prodotto
-come specificato nella colonna 6 lettera b, fosfato valutato
-come P2O5 solubile in acidi
-minerali, di cui almeno il
-55 % del tenore dichiarato di
-P2O5 solubile in acido formico
-al 2 %.
-Potassio valutato come K2O
-solubile in acqua
+Idrossido di calcio e/o
+idrossido di magnesio
+essenzialmente; ottenuto
+mediante calcinazione,
+spegnimento e sospensione in acqua di depositi
+naturali di calcare, calcare
+magnesifero o calcare
+dolomitico
 
-Silicati di calcio e magnesio. Prodotto ottenuto
-dalle scorie di altiforni
-mediante:
-a) macinazione o
-b) setacciatura
-Aggiunta di fosfati
-disgregati (fosfato naturale tenero solo nella
-preparazione di cui alla
-lettera b)) e di cloruro di
-potassio o solfato di
-potassio, anche scorie
-potassiche
+Il tenore di ossido di magnesio
+deve essere dichiarata quando è
+≥ 3 %.
+I risultati dell’incubazione del
+suolo possono essere dichiarati.
 
-Il concime può essere designato
-come «calce metallurgica
-granulata» se le materie prime
-vengono macinate secondo
-quanto precisato nella colonna 6
-e se il concime rispetta i seguenti requisiti.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 3,15 mm,
-passaggio di almeno il 75 % al
-setaccio a maglia di 1,6 mm.
+Valore neutralizzante
+minimo: 20
 
-1742 Calce metallurgica con
-fosfato e potassio
-(calce metallurgica
-granulata con fosfato e
-potassio)
+Carbonato di calcio molto
+fine essenzialmente;
+ottenuto dalla produzione
+dello zucchero, ottenuto
+per carbonatazione
+esclusivamente di calce
+viva proveniente da fonti
+naturali
+Carbonato di calcio molto
+fine essenzialmente;
+ottenuto dalla produzione
+dello zucchero, ottenuto
+per carbonatazione
+esclusivamente di calce
+viva proveniente da fonti
+naturali
+
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
+1730 Sospensione di calce
+idrata
+*
+
+3.
+Varietà di calce ottenute da processi industriali
+1731 Calce da zuccherificio
+Calcio totale
+*
+
+1732 Sospensione di calce
+di zuccherificio
+*
 
 82
 
+Calcio totale
+
+Valore neutralizzante
+minimo: 15
+
+Il magnesio totale può essere
+dichiarato, così come la reattività con il metodo di determinazione utilizzato e i risultati
+dell’incubazione del suolo.
+
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -8662,9 +8954,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8688,67 +8978,63 @@ Disposizioni particolari
 
 7
 
-40 % CaO
+4.
 
-Ossido di calcio
+Calce mista
+Miscelazione, compattazione o granulazione dei
+tipi di concime 1710 a
+1740 della parte 5 del
+presente allegato con tipi
+di concime CE solido
+della parte 1 o 2 del
+presente allegato.
+Non sono consentite le
+miscele seguenti:
+- solfato ammonico o urea
+con calci contenenti ossidi
+o idrossidi,
+- miscelazione e successiva compattazione o
+granulazione di superfosfati semplice, concentrato o triplo con qualsiasi
+tipo della parte 5 del
+presente allegato
 
-Calce valutata come CaO.
-Finezza di macinazione:
-a) passaggio di almeno il
-97 % a setaccio a maglia
-di 1,0 mm,
-passaggio di almeno l’80 %
-al setaccio a maglia di
-0,315 mm;
-b) passaggio di almeno il
-97 % al setaccio a maglia
-di 3,15 mm
-passaggio di almeno il
-40 % al setaccio a maglia
-di 0,315 mm.
-Solubilità del calcio e del
-magnesio, valutata in base
-a trasformazione in acido
-cloridrico diluito: minimo
-30 %
-c) passaggio di almeno il
-97 % al setaccio a maglia
-di 2,0 mm
-passaggio di almeno il
-50 % al setaccio a maglia
-di 0,315 mm
+Il tenore di ossido di magnesio
+deve essere dichiarata quando è
+≥ 3 %,
+gli altri elementi nutrivi in base
+alle dichiarazioni di elementi
+nutritivi dei tipi singoli di
+concimi.
 
-Silicati e ossidi di calcio e
-magnesio, composti di
-ferro e manganese.
-Prodotto ottenuto
-mediante:
-a) macinazione di scorie
-di convertitore
-b) setacciatura di scorie
-dissolte di convertitore,
-o
-c) setacciatura di scorie
-dissolte di siviera provenienti dalla lavorazione dell’acciaio non
-legato, il cui tenore di
-silicato, valutato come
-SiO2, raggiunge il
-20 %
-
-Nel caso di preparazione secondo quanto precisato nella colonna 6 lettera b) deve essere
-indicata la materia prima con la
-dicitura «scorie setacciate di
-convertitore»; secondo la lettera
-c) con la dicitura «scorie di
-siviera».
-
-1743 Calce di convertitore
+5.
+Miscele di sostanze di calcinazione con altri tipi di concime CE
+1750 Miscela di (denominaCalcio totale
+Valore neutralizzante
+zione del tipo di
+minimo: 15
+concime della parte 5
+3 % N per le miscele contedel presente allegato) e
+nenti tipi di concime con un
+(denominazione del
+tenore minimo di N,
+tipo di concime CE
+3 % P2O5 per le miscele
+contenenti tipi di concime con
+solido della parte 1 o 2
+un tenore minimo di P2O5,
+del presente allegato)
+3 % K2O per le miscele
+*
+contenenti tipi di concime con
+un tenore minimo di K2O.
+Potassio valutato come K2O
+solubile in acqua
 
 83
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Ammendanti
 
@@ -8762,9 +9048,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -8788,361 +9072,8 @@ Disposizioni particolari
 
 7
 
-1744 Calce di convertitore
-con fosfato (calce di
-convertitore granulata
-con fosfato)
-
-35 % CaO
-3 % P2O5
-
-Ossido di calcio,
-fosfato solubile in
-acido citrico al 2 % e
-in citrato ammonico
-alcalino
-
-Calce valutata come CaO.
-Fosfato valutato come P2O5
-solubile in acido citrico al 2 %
-e in citrato ammonico alcalino
-(Petermann).
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 1,0 mm,
-passaggio di almeno l’80 % al
-setaccio a maglia di 0,315 mm
-
-Silicati e ossidi di calcio e
-magnesio, composti di
-ferro e manganese.
-Prodotto ottenuto da
-scorie di convertitore
-contenenti fosfato, anche
-aggiunta di fosfati disgregati
-
-1745 Calce di convertitore
-con fosfato e potassio
-(calce di convertitore
-granulata con fosfato e
-potassio)
-
-30 % CaO
-3 % P2O5
-
-Ossido di calcio,
-fosfato solubile in
-acido citrico al 2 % e
-in citrato ammonico
-alcalino, ossido di
-potassio solubile in
-acqua
-
-Calce valutata come CaO,
-fosfato valutato come P2O5
-solubile in acido citrico al 2 %
-e in citrato ammonico alcalino
-(Petermann).
-Potassio valutato come K2O
-solubile in acqua.
-Finezza di macinazione della
-calce di convertitore usata:
-a) passaggio di almeno
-il 97 % al setaccio a maglia
-di 1,0 mm,
-passaggio di almeno
-l’80 % al setaccio a maglia
-di 0,315 mm
-
-84
-
-3 % K2O
-
-Il concime può essere designato
-come «calce di convertitore
-granulata con fosfato» se le
-materie prime vengono macinate
-secondo quanto precisato nella
-colonna 5 e se il concime
-rispetta i seguenti requisiti.
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 2,0 mm,
-passaggio di almeno il 75 % a
-setaccio a maglia di 1,6 mm.
-Silicati e ossidi di calcio e Il concime può essere designato
-come «calce di convertitore
-magnesio, composti di
-granulata con fosfato e potasferro e manganese.
-sio» se le materie prime vengoAggiunta di fosfato
-no macinate secondo quanto
-disgregato e cloruro di
-potassio o solfato di
-precisato nella colonna 6 lettepotassio, anche scorie
-ra a) e se il concime rispetta i
-potassiche. Prodotto
-seguenti requisiti. Finezza di
-ottenuto da scorie di
-macinazione della componente
-convertitore contenenti
-«calce di convertitore con
-fosfato mediante:
-fosfato e potassio»:
-passaggio di almeno il 97 % al
-a) macinazione di scorie
-setaccio a maglia di 2,0 mm,
-di convertitore,
-passaggio di almeno il 75 % al
-b) setacciatura di scorie
-dissolte di convertitore, setaccio a maglia di 1,6 mm.
-o
-
-916.171.1
-
-Ordinanza DEFR sul libro dei concimi
-
-Ammendanti
-
-Allegato 1, parte 5
-
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-c) setacciatura di scorie
-dissolte di siviera provenienti dalla lavorazione dell’acciaio non
-legato
-
-Nel caso di preparazione secondo quanto precisato nella colonna 6 lettera b) deve essere
-indicata la materia prima con la
-dicitura «scorie setacciate di
-convertitore»; secondo la
-lettera c) con la dicitura «scorie
-di siviera».
-
-Ossido di calcio
-
-b) passaggio di almeno
-il 97 % al setaccio a maglia
-di 3,15 mm,
-passaggio di almeno il
-40 % al setaccio a maglia
-0,315 mm,
-Solubilità del calcio e del
-magnesio, valutata in base
-a trasformazione in acido
-cloridrico diluito: minimo
-30 %
-c) passaggio di almeno il
-97 % al setaccio a maglia
-di 2,0 mm
-passaggio di almeno il
-50 % al setaccio a maglia
-di 0,315 mm
-Calce valutata come CaO
-
-1750 Calce di escrementi di
-volatili
-
-85
-
-30 % CaO
-
-Idrossido di calcio, calce
-di escrementi di volatili.
-prodotto ottenuto da calce
-viva ed escrementi umidi
-di volatili
-
-916.171.1
-
-Agricoltura
-
-Ammendanti
-
-Allegato 1, parte 5
-
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-1751 Calce viva di potassio
-(calce magnesiaca viva
-di potassio)
-
-65 % CaO
-10 % K2O
-
-Ossido di calcio
-Ossido di potassio
-
-Calce valutata come CaO
-
-Ossido di calcio o idrossido di calcio, anche ossido
-di magnesio o idrossido di
-magnesio, solfato di
-potassio o carbonato di
-potassio. Prodotto ottenuto dalla calce viva e da
-scorie potassiche
-
-1752 Calce residuale
-
-30 % CaO
-
-Ossido di calcio
-
-Calce valutata come CaO;
-Finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 4 mm.
-Per carbonati di calcio o
-magnesio finezza di macinazione:
-passaggio di almeno il 97 % al
-setaccio a maglia di 3,0 mm,
-passaggio di almeno il 70 % al
-setaccio a maglia di 1,0 mm.
-
-Ossidi, idrossidi o carbonati di calcio o magnesio.
-Prodotto ottenuto da
-scorie ad azione basica
-della produzione industriale, anche dalla lavorazione di roccia calcarea
-o roccia dolomitica
-
-Il concime può essere designato
-come «calce magnesiaca viva di
-potassio» se il tenore di ossido
-di magnesio, valutato come
-MgO, è di almeno il 15 % e se,
-congiuntamente al tenore di
-ossido di calcio dichiarato, si
-raggiunge il tenore minimo di
-CaO ed inoltre se l’ossido di
-magnesio viene dichiarato anche
-quale elemento nutritivo.
-Va dichiarato il tipo di calce
-residuale.
-
-86
-
-916.171.1
-
-Ordinanza DEFR sul libro dei concimi
-
-Ammendanti
-
-Allegato 1, parte 5
-
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-Calce valutata come CaO
-
-Carbonato di calcio e altri
-composti di calcio e
-magnesio ad azione
-basica nonché componenti
-organiche. Prodotto
-ottenuto con aggiunta di
-calce e anidride carbonica
-al precipitato del succo di
-barbabietole da zucchero
-Prodotto ottenuto dalla
-frantumazione e dalla
-lavorazione di pietre
-
-1753 Calce carbonata
-
+6.
+Altre ammendanti minerali
 1760 Polvere di roccia
 (polvere di pietre,
 polvere di rocce primitive, polvere di quarzo,
@@ -9152,9 +9083,13 @@ polvere d’argilla)
 
 1771 Vermiculite
 
-87
+1772 Leca
 
-45 % CaCO3 Carbonato di calcio
+84
+
+Prodotto ottenuto dalla
+frantumazione e dalla
+lavorazione di pietre
 
 Prodotto ottenuto dalla
 frantumazione e dalla
@@ -9164,10 +9099,13 @@ riscaldamento in condizione di depressione
 Prodotto ottenuto dal
 rigonfiamento del minerale argilloso vermiculite a
 circa 1100 °C
+Prodotto ottenuto dal
+rigonfiamento di minerali
+argillosi a circa 1150 °C
 
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Ammendanti
 
@@ -9181,9 +9119,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-Componenti che determinano il tipo, forma e
-solubilità degli elementi
-nutritivi
+Componenti che determinano tipo, forma e solubilità degli elementi nutritivi
 
 Valutazione;
 altre prescrizioni
@@ -9207,13 +9143,7 @@ Disposizioni particolari
 
 7
 
-1772 Leca
-
-Prodotto ottenuto dal
-rigonfiamento di minerali
-argillosi a circa 1150 °C
-
-2.
+7.
 Ammendanti organici
 1810 Torba
 
@@ -9221,17 +9151,14 @@ Ammendanti organici
 
 Sostanza organica
 
-Sostanza organica valutata
-come perdita per calcinazione
+Tenore di ceneri non superiore
+al 10 %.
 
 1811 Torba orticola
 
 70 % SO
 
 Sostanza organica
-
-Sostanza organica valutata
-come perdita per calcinazione
 
 1820 Ammendanti organici
 
@@ -9243,19 +9170,6 @@ Al massimo il 3 % di una o
 più sostanze: azoto, fosfato,
 potassio o zolfo.
 
-3.
-Ammendanti organo-minerali
-1910 Ammendanti organo10 % SO
-minerali
-
-Sostanza organica
-
-Al massimo il 3 % di una o
-più sostanze: azoto, fosfato,
-potassio o zolfo.
-
-88
-
 Prodotto formatosi nelle
 torbiere partendo da
 residui vegetali ivi accumulati
@@ -9266,20 +9180,31 @@ Prodotto ottenuto dalla
 lavorazione di sostanze
 animali, microbiche o
 vegetali
+
+8.
+Ammendanti organo-minerali
+1910 Ammendanti organo10 % SO
+minerali
+
+Sostanza organica
+
+Al massimo il 3 % di una o
+più sostanze: azoto, fosfato,
+potassio o zolfo.
+
+85
+
 Prodotto ottenuto dalla
 lavorazione di sostanze
 animali, microbiche o
 vegetali e dalla miscelazione con componenti
 minerali
 
-Tenore di ceneri non superiore
-al 10 %.
-
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+Produzione agricola
 
-Allegato 1, parte 611
+Parte 6
 
 Concimi con obbligo di notifica
 Concimi aziendali e concimi ottenuti dal riciclaggio nonché altri prodotti
@@ -9321,16 +9246,7 @@ Disposizioni particolari
 
 7
 
-Trattati o no, la preparazione o l’impiego dei
-concimi aziendali deve
-garantire che non
-vengano propagati
-organismi indesiderati,
-come organismi patogeni o semi di neofite.
-Essiccazione e,
-all’occasione, condizionamento di letame o
-escrementi animali in
-granulati o cubetti
+Trattati o no
 
 Va indicata la specie animale
 da cui provengono i concimi
@@ -9339,15 +9255,15 @@ modo di preparazione.
 
 2010 Concimi aziendali
 
-Azoto totale
-Fosfato totale
-Potassio totale
-Sostanza organica
-Tenore di sostanza
-secca
-
 2011 Letame essiccato
 
+40 % SO
+
+Azoto totale
+Fosfato totale
+Potassio totale
+Sostanza organica
+Sostanza secca
 Azoto totale
 Fosfato totale
 Potassio totale
@@ -9355,24 +9271,32 @@ Sostanza organica
 Tenore di sostanza
 secca
 
-40 % SO
-2020 Fanghi di depurazione
+2020 Abrogato
+2030 Compost
 
-11
+86
 
-89
-
-Aggiornato dal n. I dell'O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
-
+Essiccazione e,
 Va indicata la specie animale
-da cui proviene il letame.
-
+all’occasione, condida cui proviene il letame.
+zionamento di letame o
+escrementi animali in
+granulati o cubetti
 Esigenze ai sensi
 dell’ORRPChim.(RS 814.81)
 
+Azoto totale
+Fosfato totale
+Ossido di potassio
+Calcio
+Magnesio
+Sostanza organica
+Sostanza secca
+Conduttività elettrica
+
 916.171.1
 
-Agricoltura
+O DEFR sul libro dei concimi
 
 Concime aziendale e concime ottenuto dal riciclaggio
 
@@ -9411,124 +9335,43 @@ Disposizioni particolari
 
 7
 
-3%N
-
-Azoto totale
-Fosfato totale
-Potassio totale
-Calcio
-Magnesio
-Sostanza organica
-Tenore di sostanza
-secca
-Conduttività elettrica
-Azoto totale
-Fosfato totale
-Potassio totale
-Calcio
-Magnesio
-Sostanza organica
-Tenore di sostanza
-secca
-Conduttività elettrica
-Azoto organico
-
-2030 Compost
-
-2040 Digestato, solido o
-liquido
-
-2060 Lana e polvere di lana
-
-2070 Additivo per concimi
-aziendali
-
-90
-
-La fabbricazione o
-l’impiego deve garantire che non vengano
-propagati organismi
-indesiderati, come
-organismi patogeni o
-semi di neofite.
-La fabbricazione o
-l’impiego deve garantire che non vengano
-propagati organismi
-indesiderati, come
-organismi patogeni o
-semi di neofite
-Azoto valutato come azoto
-organico
-
-Scarti ricchi di azoto
-provenienti dalla
-lavorazione della lana e
-dei relativi materiali
 Minerali, materiale
 contenente carbonio di
 origine animale,
 vegetale o microbica e
 loro miscele
 
-Va indicata la provenienza.
-Va dichiarato il tenore di
-azoto organico.
 Additivo per liquame e
 letame.
 
-916.171.1
+2040 Digestato, solido o
+liquido
 
-Ordinanza DEFR sul libro dei concimi
-
-Concime aziendale e concime ottenuto dal riciclaggio
-
-Allegato 1, parte 6
-
-N.
-
-Denominazione del tipo
-
-Tenori minimi
-(percentuale in
-massa)
-
-Componenti che determinano il tipo, forma e solubilità
-degli elementi nutritivi
-
-Valutazione;
-altre prescrizioni
-
-Composizione;
-modo di preparazione
-
-Disposizioni particolari
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
+2060 Abrogato
+2070 Additivo per concimi
+aziendali
 
 2080 Miscela dei prodotti
 2010, 2011 e
 2030–2070
 
-91
+87
+
+Azoto totale
+Fosfato totale
+Ossido di potassio
+Calcio
+Magnesio
+Sostanza organica
+Sostanza secca
+Conduttività elettrica
 
 Vanno indicate le componenti e le disposizioni
 speciali applicabili.
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Allegato 2
 (art. 15)
@@ -9586,7 +9429,7 @@ Urea-ammonio solfato
 Soluzione di concime azotato
 Soluzione di nitrato ammonico ed urea
 
-92
+88
 
 0,4
 0,4
@@ -9610,7 +9453,7 @@ Soluzione di nitrato ammonico ed urea
 
 916.171.1
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 Valori assoluti in
 percentuale in
@@ -9704,11 +9547,11 @@ Concimi binari
 Concimi ternari
 1,9
 
-93
+89
 
 916.171.1
 
-Agricoltura
+Produzione agricola
 
 Valori assoluti in
 percentuale in
@@ -9781,30 +9624,30 @@ K2O
 b. Scarto negativo rispetto al tenore dichiarato
 complessivamente al massimo
 
-94
+90
 
 0,2
 0,2
 0,2
 0,5
 
-Ordinanza DEFR sul libro dei concimi
+O DEFR sul libro dei concimi
 
 916.171.1
 Allegato 3
 (art. 17)
 
 Modifica del diritto vigente
-...12
+...21
 
-12
+21
 
 Le mod. possono essere consultate alla RU 2007 6311.
 
-95
+91
 
 916.171.1
 
-96
+92
 
-Agricoltura
+Produzione agricola

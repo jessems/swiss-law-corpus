@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/836"
 title: "Ordonnance du DEFR du 16 novembre 2007 sur la mise en circulation des engrais (Ordonnance sur le Livre des engrais, OLen)"
 short: "OLen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la mise en circulation des engrais
 916.171.1
 
 (Ordonnance sur le Livre des engrais, OLen)
-du 16 novembre 2007 (Etat le 1er janvier 2013)
+du 16 novembre 2007 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 4, al. 1, 7, al. 3, 14, al. 3, 19, al. 2, 21a, al. 3, 23, al. 6, et 32 de
@@ -40,12 +40,39 @@ Dérogations à l’annonce obligatoire
 
 1 Ne sont pas soumis à l’annonce obligatoire prévue à l’art. 19 de l’ordonnance du
 
-10 janvier 2001 sur les engrais les engrais et les amendements minéraux correspondant à un des types d’engrais figurant à l’annexe 1, parties 1, 2 et 5, ch. 1, ainsi que,
-les autres engrais désignés comme engrais CE à l’annexe 1.
+10 janvier 2001 sur les engrais les engrais minéraux et les amendements minéraux
+basiques correspondant à un des types d’engrais figurant à l’annexe 1, parties 1, 2 et
+5, ch.1 à 5, ni les autres engrais désignés comme engrais CE à l’annexe 1.3
 2 Les produits des installations de méthanisation et de compostage sont considérés
 
 comme annoncés si une copie de l’autorisation cantonale d’exploitation est fournie à
 l’Office fédéral de l’agriculture.
+3 Les engrais de ferme cédés directement par une exploitation pratiquant la garde
+
+d’animaux de rente à l’utilisateur final ou qui passent par un intermédiaire ne doivent pas être annoncés s’ils ont été saisis dans le système d’information selon
+l’art. 165f de la loi du 29 avril 1998 sur l’agriculture4.5
+
+RO 2007 6311
+1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
+RS 916.171
+3
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
+4
+RS 910.1
+5
+Introduit par le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4267).
+
+1
+
+916.171.1
+
+Production agricole
 
 Section 2
 
@@ -62,30 +89,12 @@ a.
 les engrais minéraux simples et composés ne peuvent contenir d’éléments
 fertilisants de provenance animale, végétale ou microbienne;
 
-RO 2007 6311
-1
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-2
-RS 916.171
-
-1
-
-916.171.1
-
-Agriculture
-
 b.
 
 dans les engrais et les amendements organiques et organo-minéraux, les
-matières carbonées de la substance organique doivent provenir de la préparation de matériel animal, végétal ou microbien. Peuvent également être ajoutés aux engrais organo-minéraux des oligo-éléments, du calcium, du magnésium, du sodium et du soufre;
+matières carbonées de la substance organique doivent provenir de la préparation de matériel animal, végétal ou microbien. Peuvent également être ajoutés aux engrais organo-minéraux des oligo-éléments, du calcium, du magnésium, du sodium et du soufre.
 
-c.
-
-la matière sèche des amendements ne peut contenir, au total, plus de 3 %
-d’une ou de plusieurs des substances suivantes: azote, phosphate, potasse ou
-soufre;
+c.6 ...
 
 Section 3
 
@@ -121,14 +130,22 @@ Indications du poids et du volume
 En plus des indications requises dans l’ordonnance du 10 janvier 2001 sur les engrais, les indications du poids et du volume ci-après doivent être portées sur tous les
 emballages, sur une étiquette fixée à ceux-ci ou, lors de livraisons en vrac, sur les
 documents d’accompagnement:
+a.
+
+6
 
 2
-
-a.
 
 pour les engrais solides, le poids net en kilogrammes; pour les engrais emballés ainsi que pour les engrais conditionnés en récipients fermés d’un
 contenu supérieur à 100 kg, il est également possible, en lieu et place du
 poids net, de déclarer le poids brut et la tare en kilogrammes;
+
+Abrogée par le ch. I de l’O du DEFR du 23 oct. 2013, avec effet au 1er janv. 2014
+(RO 2013 4267).
+
+916.171.1
+
+O sur le Livre des engrais
 
 b.
 
@@ -149,10 +166,6 @@ e.
 
 pour les engrais mélangés à base de tourbe, le volume en litres ou en mètres
 cubes.
-
-916.171.1
-
-O sur le Livre des engrais
 
 Art. 6
 
@@ -194,9 +207,6 @@ Cuivre
 Fer
 Manganèse
 Molybdène
-Zinc
-Silicium
-Matière organique
 
 N
 P
@@ -220,27 +230,41 @@ Cu
 Fe
 Mn
 Mo
+
+3
+
+916.171.1
+
+Production agricole
+
+Substances, micro-organismes
+
+Symboles
+
+Zinc
+Silicium
+Matière organique
+Matière sèche
+
 Zn
 Si
 MO
+MS. 7
 
 Art. 7
 
 Indication des oxydes
 
 Les macroéléments doivent être indiqués sous les formes suivantes:
+
+7
+
+4
+
 a.
 
 la teneur en azote total peut être garantie et indiquée uniquement sous forme
 élémentaire (N);
-
-3
-
-916.171.1
-
-4
-
-Agriculture
 
 b.
 
@@ -284,21 +308,6 @@ de chaux)
 Magnésium
 Magnésium
 Magnésium
-Oxyde de magnésium
-Oxyde de magnésium
-Oxyde de magnésium
-Carbonate de magnésium
-Carbonate de magnésium
-Carbonate de magnésium
-Sulfate de magnésium
-Sulfate de magnésium
-Sulfate de magnésium
-Sodium
-Oxyde de sodium
-Soufre
-Soufre
-Anhydride sulfurique
-Sulfate
 
 P
 P2O5
@@ -339,6 +348,48 @@ CaO
 Mg
 Mg
 Mg
+
+× 1,658
+× 3,472
+× 4,951
+
+MgO
+MgCO3
+MgSO4
+
+Mise à jour selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
+
+916.171.1
+
+O sur le Livre des engrais
+
+Art. 88
+
+Substances
+
+Symboles
+
+Facteur
+
+Résultat
+
+Oxyde de magnésium
+Oxyde de magnésium
+Oxyde de magnésium
+Carbonate de magnésium
+Carbonate de magnésium
+Carbonate de magnésium
+Sulfate de magnésium
+Sulfate de magnésium
+Sulfate de magnésium
+Sodium
+Oxyde de sodium
+Soufre
+Soufre
+Anhydride sulfurique
+Sulfate
+
 MgO
 MgO
 MgO
@@ -355,9 +406,6 @@ S
 SO3
 SO42-
 
-× 1,658
-× 3,472
-× 4,951
 × 0,603
 × 2,092
 × 2,985
@@ -374,9 +422,6 @@ SO42-
 × 0,400
 × 0,334
 
-MgO
-MgCO3
-MgSO4
 Mg
 MgCO3
 MgSO4
@@ -390,12 +435,6 @@ Na2O
 Na
 SO42SO32S
 S
-
-916.171.1
-
-O sur le Livre des engrais
-
-Art. 8
 
 Indication de l’azote
 
@@ -456,12 +495,25 @@ Azote organique
 
 NO ou Norg
 
-2 Sous réserve de dispositions spécifiques relatives aux engrais de ferme et de recy-
+10. Azote aminé
 
-clage, les teneurs inférieures à 1 % de certaines formes peuvent ne pas être indiquées. Si une forme d’azote parmi les formes 1 à 5 atteint au moins 1 % en poids,
-cette forme doit être garantie pour les engrais minéraux composés désignés comme
-engrais CE.
+Nam
+
+2 Si une forme d’azote parmi les formes 1 à 5 atteint au moins 1 % en poids, cette
+
+forme doit être garantie pour les engrais minéraux composés désignés comme engrais CE.
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
+
+5
+
+916.171.1
 Art. 9
+
+Production agricole
 
 Indication du phosphore
 
@@ -478,43 +530,44 @@ PA
 3. P2O5 et P solubles dans citrate d’ammoniaque neutre et l’eau PS/PA
 4. P2O5 solubles dans les acides minéraux, P2O5 et P exclusive- P
 ment solubles dans les acides minéraux
-5.
-
-P2O5 et P solubles dans le citrate d’ammoniaque alcalin (Petermann)
+5. P2O5 et P solubles dans le citrate d’ammoniaque alcalin (Pe- PAp
+termann)
+PCj
 6a. P2O5 et P solubles dans les acides minéraux dont une part
 d’au moins 75 % de cette teneur déclarée en P2O5 et P est
 soluble dans l’acide citrique à 2 %
 6b. P2O5 et P solubles dans l’acide citrique à 2 %
-7. P2O5 et P solubles dans les acides minéraux dont une part de
+PC
+7. P2O5 et P solubles dans les acides minéraux dont une part de PAj
 75 % au moins de cette teneur déclarée en P2O5 et P
 est soluble dans le citrate d’ammoniaque alcalin (Joulie)
-
-PAp
-PCj
-PC
-PAj
-
-5
-
-916.171.1
-
-Agriculture
-
-8.
-
-P2O5 et P solubles dans les acides minéraux dont une part
+PF
+8. P2O5 et P solubles dans les acides minéraux dont une part
 d’au moins 55 % de cette teneur déclarée en P2O5 et P
 est soluble dans l’acide formique à 2 %
+PF/PS
 9. P2O5 et P solubles dans les acides minéraux dont une part
 d’au moins 45 % de cette teneur déclarée en P2O5 et P est
 soluble dans l’acide formique à 2 % et une part d’au moins
 20 % de cette teneur déclarée en P2O5 et P est soluble dans
 l’eau
+PC/PAp
 10. P2O5 et P solubles dans l’acide citrique à 2 % et dans
 le citrate d’ammoniaque alcalin (Petermann)
+
 b.
 
-PC/PAp
+La finesse de mouture doit permettre les taux minimaux suivants de passage
+au tamis:
+
+Phosphate aluminocalcique
+Phosphate désagrégé
+Phosphate naturel partiellement solubilisé
+Scories de déphosphoration
+Phosphate naturel tendre
+c.
+
+6
 
 Passage
 au tamis %
@@ -537,24 +590,13 @@ maille en mm
 Les engrais minéraux composés contenant une part de phosphates désignés
 comme engrais CE doivent satisfaire aux exigences relatives aux indications
 de teneur et aux autres exigences ci-dessous:
+
+916.171.1
+
+O sur le Livre des engrais
+
 Engrais
 composés contenant
-
-6
-
-PF/PS
-
-La finesse de mouture doit permettre les taux minimaux suivants de passage
-au tamis:
-
-Phosphate aluminocalcique
-Phosphate désagrégé
-Phosphate naturel partiellement solubilisé
-Scories de déphosphoration
-Phosphate naturel tendre
-c.
-
-PF
 
 A ajouter à la
 dénomination
@@ -564,6 +606,11 @@ Mention
 de la solubilité
 (en vertu de
 la let. a)
+
+Teneur minimale Sont exclus:
+de la solubilité
+(en pourcentage
+de poids)
 
 a. moins de 2 %
 de P2O5I soluble dans l’eau
@@ -586,10 +633,46 @@ ou
 «avec phosphate
 naturel partiellement solubilisé»
 
-Teneur minimale Sont exclus:
-de la solubilité
-(en pourcentage
-de poids)
+2,5
+5
+2
+
+Phosphate alumi- «avec du phos- 1II
+phate aluminocalnocalcique t
+cique»
+
+2
+5III
+
+1, 3
+
+«avec du phos- 5
+phate désagrégé»
+6a ou 6b
+«avec des
+scories de
+déphosphoration»
+Phosphate
+«avec du phos- 8
+naturel tendre
+phate naturel
+tendre»
+«avec du phos- 9
+Phosphate
+naturel dont une phate naturel avec
+part est soluble une partie soluble
+dans l’eau
+dans l’eau»
+Phosphate
+désagrégé
+Scories de
+déphosphoration
+
+I
+II
+III
+
+Art. 10
 
 Scories de
 déphosphoration,
@@ -600,75 +683,11 @@ phosphate naturel
 partiellement
 solubilisé,
 phosphate naturel
-
-1, 3
-
-2,5
-5
-2
-
 Scories de
 déphosphoration,
 phosphate désagrégé,
 phosphate
 aluminocalcique
-
-916.171.1
-
-O sur le Livre des engrais
-
-Engrais
-composés contenant
-
-A ajouter à la
-dénomination
-du type:
-
-Mention
-de la solubilité
-(en vertu de
-la let. a)
-
-Phosphate alumi- «avec du phos- 1II
-nocalcique t
-phate aluminocalcique»
-
-Teneur minimale Sont exclus:
-de la solubilité
-(en pourcentage
-de poids)
-
-2
-5III
-
-Phosphate
-désagrégé
-Scories de
-déphosphoration
-
-«avec du phos- 5
-phate désagrégé»
-6a ou 6b
-«avec des
-scories de
-déphosphoration»
-Phosphate
-«avec du phos- 8
-phate naturel
-naturel tendre
-tendre»
-«avec du phos- 9
-Phosphate
-naturel dont une phate naturel avec
-part est soluble une partie soluble
-dans l’eau
-dans l’eau»
-I
-II
-III
-
-Art. 10
-
 Scories de
 déphosphoration,
 phosphate désagrégé, phosphate
@@ -698,6 +717,12 @@ Indication des éléments fertilisants secondaires et des autres constituants d�
 
 la teneur en calcium, en magnésium, en sodium et en soufre, pour autant que les
 teneurs minimales mentionnées ci-après soient atteintes:
+7
+
+916.171.1
+
+Production agricole
+
 a.
 
 dans les engrais minéraux: 2 % d’oxyde de calcium ou 1,4 % de calcium;
@@ -709,36 +734,11 @@ b.
 dans les engrais organiques ou organo-minéraux: 2 % d’oxyde de calcium ou
 1,4 % de calcium; 1 % d’oxyde de magnésium ou 0,6 % de magnésium;1,5 % d’oxyde de sodium ou 1,1 % de sodium; 2,5 % d’anhydride sulfurique ou 1 % de soufre.
 
-2 La teneur en chaux ou en carbonates ne peut être déclarée que si l’engrais contient
+2 Pour tous les amendements minéraux basiques, la valeur neutralisante et la teneur
 
-du Ca ou du Mg comme substances à effet basique. Dans ce cas, l’indication se fera
-sous forme de CaCO3 ou MgCO3. En plus de la teneur en carbonates, on peut indiquer les teneurs correspondantes sous forme élémentaire ou sous forme oxydée.
-Pour la conversion, les facteurs mentionnés à l’art. 7 sont applicables.
-
-7
-
-916.171.1
-
-Agriculture
-
-3 Pour les types d’engrais des amendements minéraux portant les numéros 1710 à
-
-1753, la teneur en magnésium ne peut être déclarée que si elle représente au moins:
-a.
-
-5 % comme carbonate de magnésium pour le carbonate de calcium et le carbonate de calcium contenant du phosphate naturel tendre;
-
-b.
-
-5 % comme oxyde de magnésium pour la chaux vive, la chaux concassée, la
-chaux éteinte, la chaux mélangée, la chaux résiduelle, le fumier chaulé et la
-chaux vive de potasse;
-
-c.
-
-3 % comme oxyde de magnésium pour la chaux industrielle métallurgique et
-de convertisseur.
-
+en calcium doivent être déclarées, ainsi que la teneur en oxyde de magnésium lorsqu’elle est supérieure ou égale à 3 %. Les teneurs correspondantes en magnésium,
+oxyde de calcium et carbonates peuvent être indiquées en sus.9
+3 ... 10
 4 La matière organique (MO) est mesurée par la «perte au feu». Les matières pre-
 
 mières de la matière organique doivent être indiquées; pour les engrais de ferme, le
@@ -779,19 +779,26 @@ mélange» après la dénomination du type d’engrais.
 indication quant à la façon appropriée de les stocker, en particulier pour ce qui est de
 la température de stockage, de la prévention des accidents et de la pollution des
 eaux.
-5 Si des oligo-éléments sont déclarés, la dénomination sera complétée par l’indica-
-
-tion «avec oligo-éléments» ou par l’indication «avec» suivie de la dénomination des
-oligo-éléments et de leur symbole chimique.
-6 Pour les engrais à oligo-éléments contenant plus d’un oligo-élément, la dénomination du type d’engrais «mélange d’oligo-éléments» sera suivie de la dénomination et
-du symbole chimique des oligo-éléments.
+9
+10
 
 8
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
+Abrogé par le ch. I de l’O du DEFR du 23 oct. 2013, avec effet au 1er janv. 2014
+(RO 2013 4267).
 
 O sur le Livre des engrais
 
 916.171.1
 
+5 Si des oligo-éléments sont déclarés, la dénomination sera complétée par l’indica-
+
+tion «avec oligo-éléments» ou par l’indication «avec» suivie de la dénomination des
+oligo-éléments ou de leur symbole chimique.11
+6 Pour les engrais à oligo-éléments contenant plus d’un oligo-élément, la dénomination du type d’engrais «mélange d’oligo-éléments» sera suivie de la dénomination et
+du symbole chimique des oligo-éléments.
 7 Pour les engrais à oligo-éléments, il faut donner les indications suivantes:
 
 a.
@@ -831,15 +838,22 @@ influant sur la biologie du sol.
 
 additifs aux engrais ou comme agents de compostage, le type d’engrais doit être
 indiqué.
-10 En ce qui concerne les amendements minéraux, les teneurs minimales et les
-teneurs déclarées en Ca et Mg sont aussi applicables, compte tenu des dispositions
-figurant dans la colonne 6 de l’annexe 1, partie 5, lorsque l’engrais contient une part
-de MgO au lieu d’une part de CaO, ou une part de MgCO3 au lieu d’une part de
-CaCO3. Sous réserve d’autres exigences prévues à l’art. 10, al. 3, une teneur en
-carbonate de magnésium, évalué comme MgCO3, peut être mentionnée lorsqu’elle
-représente 5 % au moins.
+10 ... 12
 
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
+Abrogé par le ch. I de l’O du DEFR du 23 oct. 2013, avec effet au 1er janv. 2014
+(RO 2013 4267).
+
+9
+
+916.171.1
 Art. 12
+
+Production agricole
 
 Indications supplémentaires
 
@@ -854,12 +868,6 @@ la dénomination usuelle du marché;
 b.
 
 une marque déposée;
-
-9
-
-916.171.1
-
-Agriculture
 
 c.
 
@@ -914,55 +922,18 @@ minéral n’excède pas 0,2 %.
 
 Section 4
 
-Interdiction d’utilisation
+...
 
-Art. 13
-Les engrais contenant ou consistant en les sous-produits animaux suivants ne peuvent être utilisés sauf s’ils sont autorisés selon l’art. 2, al. 2, let. b, de l’ordonnance
-du 10 janvier 2001 sur les engrais:
+Art. 1313
+
+13
 
 10
 
-a.
-
-farine de sang et autres produits sanguins;
-
-b.
-
-gélatine issue de déchets de ruminants;
-
-c.
-
-farine de viande et farine de viande et d’os;
-
-d.
-
-farine de cretons et tourteaux de cretons;
-
-e.
-
-farine d’os dégraissés;
-
-f.
-
-graisse extraite de parties de la carcasse impropres à la consommation;
-
-g.
-
-farine de cornes et farine d’onglons;
-
-h.
-
-déchets solides et boues d’abattoir;
+Abrogé par le ch. I de l’O du DEFR du 23 oct. 2013, avec effet au 1er janv. 2014
+(RO 2013 4267).
 
 O sur le Livre des engrais
-
-i.
-
-produits fabriqués à partir des produits énumérés aux let. a à h;
-
-j.
-
-déchets des produits énumérés aux let. a à i.
 
 916.171.1
 
@@ -975,14 +946,11 @@ Prescriptions relatives au prélèvement d’échantillons et aux analyses
 
 1 Pour les engrais minéraux et les engrais à oligo-éléments, les prescriptions relati-
 
-ves au prélèvement d’échantillons et aux analyses s’alignent sur le Règlement (CE)
-no 2003/2003 du Parlement européen et du Conseil du 13 octobre 2000 relatif aux
-engrais3 ainsi que sur le Règlement (CE) no 162/2007 de la Commission du
-19 février 2007 modifiant le règlement (CE) no 2003/2003 du Parlement européen et
-du Conseil relatif aux engrais en vue d’adapter ses annexes I et IV au progrès technique4. D’autres prescriptions relatives au prélèvement d’échantillons et aux analyses peuvent également être appliquées, si elles donnent des résultats équivalents.
-Pour tous les autres engrais, on peut appliquer les méthodes donnant les mêmes
-résultats que lors de l’application des méthodes de référence de la Station fédérale de
-recherche Agroscope Reckenholz-Tänikon .
+ves au prélèvement d’échantillons et aux analyses s’alignent sur le règlement (CE)
+no 2003/200314. D’autres prescriptions relatives au prélèvement d’échantillons et
+aux analyses peuvent également être appliquées, si elles donnent des résultats équivalents. Pour tous les autres engrais, on peut appliquer les méthodes donnant les
+mêmes résultats que lors de l’application des méthodes de référence de la Station
+fédérale de recherche Agroscope Reckenholz-Tänikon.15
 2 Pour les engrais mis en circulation sous forme de granulés et dont le matériel de
 
 base est soumis à une finesse de mouture, celle-ci est établie sur la base de la dissolution des granulés sous l’influence de l’humidité.
@@ -1005,56 +973,70 @@ Art. 16
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+14
+
+15
+16
+17
+
 1.
 
-3
-4
-5
-
 l’ordonnance du DFE du 28 février 2001 sur la mise en circulation des
-engrais (ordonnance sur le Livre des engrais DFE)5;
+engrais (ordonnance sur le Livre des engrais DFE)16;
 
-JO L 304 du 21.11.2003, p. 1
-JO L 51 du 20.02.07, p. 7
+2.
+
+l’ordonnance de l’OFAG et de l’OFSP du 1er mars 2001 sur la liste des types
+d’engrais importables (Liste d’engrais commune OFAG-OFSP)17.
+
+R (CE) no 2003/2003 du Parlement européen et du Conseil du 13 oct. 2003 relatif aux
+engrais, JO L 304 du 21.11.2003, p. 1; modifié par le R (CE) no 162/2007 de la Commission du 19 févr. 2007, JO L 51 du 20.2.2007, p. 7; le R (CE) no 1107/2008 de la Commission du 7 nov. 2008, JO L 299 du 8.11.2008, p. 13; le règlement (CE) no 1020/2009 de la
+Commission du 28 oct. 2009, JO L 282 du 29.10.2009, p. 7; le R (UE) no 137/2011 de la
+Commission du 16 févr. 2011, JO L 43 du 17.2.2011, p. 1; le R (UE) no 223/2012 de la
+Commission du 14 mars 2012, JO L 75 du 15.3.2012, p. 12; le R (UE) no 463/2013 de la
+Commission du 17 mai 2013, JO L 134 du 18.5.2013, p. 1.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
 [RO 2001 722]
+[RO 2001 996]
 
 11
 
 916.171.1
-2.
-
 Art. 17
 
-Agriculture
+Production agricole
 
-l’ordonnance de l’OFAG et de l’OFSP du 1er mars 2001 sur la liste des types
-d’engrais importables (Liste d’engrais commune OFAG-OFSP)6.
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 3.
-Art. 18
+Art. 1818
 
-Dispositions transitoires
+Disposition transitoire
 
-Les engrais étiquetés selon le droit en vigueur peuvent être mis en circulation jusqu’au 31 décembre 2010.
+Les engrais dénommés et étiquetés selon le droit en vigueur peuvent être mis en
+circulation jusqu’au 31 décembre 2015.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-6
+18
 
 12
 
-[RO 2001 996]
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4267).
 
 916.171.1
 
 O sur le Livre des engrais
 
-Annexe 1, partie 17
-(art. 1 à 12)
+Annexe 119
+(art. 1, 2, al. 1, 3, 10, al. 5, 11, al. 7, let. a, 12, al. 1, let. c et d)
+partie 1
 
 Liste des engrais
 Disposition générale
@@ -1123,15 +1105,16 @@ Engrais azotés
 chaux)
 *
 
-7
+19
 
 13
 
-Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5847).
+Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008 (RO 2008 5847) et le ch. II de l’O du DEFR du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4267).
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -1388,7 +1371,7 @@ en poids après deux cycles thermiques à une température de 25 à 50° C;
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -1433,7 +1416,7 @@ b.
 d’ammoniaque
 *
 
-25 % N
+19.7 % N
 
 142 Sulfonitrate
 20 % N
@@ -1453,14 +1436,15 @@ au tamis de 0,5 mm;
 e. chlore: la teneur en chlore de l’engrais peut être au plus de 0,02 % en poids;
 f. métaux lourds: l’engrais ne doit d’aucune manière contenir des métaux lourds ajoutés intentionnellement;
 g. la teneur en cuivre ne doit pas dépasser 10 mg/kg.
-Nitrate d’ammonium,
 Azote total, azote
-Azote évalué comme azote
-sulfate d’ammonium
+Azote évalué comme azote total; Sulfate d’ammonium,
 ammoniacal, azote
-ammoniacal et azote nitrique;
+teneur maximale en azote
+éventuellement 15 % de
 nitrique
-teneur minimale en azote nitrique: 5 % N.
+nitrique lors de l’ajout de nitrate nitrate de calcium au
+de calcium: 5 % N
+maximum
 Nitrate d’ammonium,
 Azote total
 Azote évalué comme azote
@@ -1520,15 +1504,14 @@ Dispositions particulières
 
 7
 
-143 Sulfonitrate
+143 Nitrate d’ammonium,
 18 % N
-d’ammonium,
 enrobé ou partiellement
 enrobé
 
-Azote total
-azote ammoniacal
-azote nitrique
+Azote total, azote
+ammoniacal, azote
+nitrique
 
 Azote évalué comme azote
 ammoniacal et azote nitrique;
@@ -1554,7 +1537,8 @@ teneur minimale en azote nitrique: 6 % N; magnésium évalué
 en oxyde de magnésium total
 
 Nitrate d’ammonium,
-sulfate d’ammonium
+carbonate et sulfate de
+calcium et magnésium
 dont respectivement au
 moins 50 % (produit
 enrobé) ou 25 %
@@ -1597,7 +1581,7 @@ doit être déclarée.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -1645,29 +1629,28 @@ oxyde de magnésium
 soluble dans l’eau,
 sodium soluble dans
 l’eau
+Azote total,
+azote uréique
 
 Azote évalué comme azote total,
 azote ammoniacal et azote
 nitrique; magnésium sous forme
 de sels solubles dans l’eau,
-exprimé en oxyde de
-magnésium; sodium sous forme
-de sels solubles, exprimé en
-sodium
+exprimé en oxyde de magnésium; sodium sous forme de sels
+solubles, exprimé en sodium
 Azote évalué comme azote total,
 exprimé en azote uréique; teneur
 maximale en biuret: 1,2 %
 Azote évalué comme azote total,
-teneur minimale en azote uréique: 4 % N, azote ammoniacal:
-4 % N; teneur maximale en
-biuret: 0,9 %; soufre évalué
-comme S (5 %) ou SO3
+teneur minimale en azote ammoniacal: 4 % N; teneur maximale en biuret: 0,9 %; soufre
+évalué comme S (5 %) ou SO3
 Azote évalué comme azote total;
 teneur minimale en azote ammoniacal: 4 % N; teneur maximale en biuret: 0,9 %; chaux
 évaluée comme CaCO3, soufre
 évalué comme S (5 %) ou SO3
 
-Nitrate d’ammonium,
+Sulfate d’ammonium,
+nitrate d’ammonium,
 sulfate de magnésium,
 sels de sodium
 
@@ -1677,42 +1660,40 @@ sodium
 
 5 % MgO
 6 % Na
+
 160 Urée
 *
 
 44 % N
 
-Azote total,
-azote uréique
-
-161 Sulfate d’ammoniaqueurée
+161 Urée-Sulfate
+d’ammoniaque
+*
 
 30 % N
 
-Azote total,
-azote uréique,
-azote ammoniacal,
-soufre soluble dans
-l’eau
-
-12 % SO3
 162 Sulfate d’ammoniaqueurée avec calcaire
 d’algues marines
 
 18
 
+Azote total,
+azote uréique,
+azote ammoniacal,
+anhydride sulfurique
+12 % SO3
+soluble dans l’eau
 Azote total, azote
+20 % N
 uréique, azote ammoniacal;
 8 % CaCO3 carbonate de calcium
 12 % SO3
-Soufre soluble dans
-l’eau
-
-20 % N
+anhydride sulfurique
+soluble dans l’eau
 
 Carbamide
 Carbamide,
-sulfate d’ammonium
+sulfate d’ammoniaque
 
 Carbamide,
 sulfate d’ammonium,
@@ -1839,7 +1820,7 @@ atteint 1 %.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2051,7 +2032,7 @@ Azote de l’urée formaldéhyde.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2157,6 +2138,8 @@ Azote de l’urée formaldéhyde. Azote de l’urée formaldéhyde soluble dans 
 froide. Azote de l’urée formaldéhyde uniquement
 soluble dans l’eau chaude.
 
+180 Abrogé
+
 22
 
 916.171.1
@@ -2200,44 +2183,6 @@ Dispositions particulières
 
 7
 
-180 Sulfate d’ammoniaqueurée
-
-30 % N
-
-Azote total, azote
-uréique, azote ammoniacal, soufre soluble
-dans l’eau
-
-Carbamide,
-sulfate d’ammonium
-
-181 Solution de nitrate de
-calcium
-*
-
-8%N
-
-Azote évalué comme azote
-ammoniacal et uréique: au moins
-4 % azote ammoniacal; teneur
-maximale en biuret: 0,9 %;
-soufre évalué comme S (12 %)
-ou SO3
-Azote évalué comme azote total;
-teneur maximale en azote
-ammoniacal: 1 % N, calcium
-évalué comme CaO soluble dans
-l’eau
-
-23
-
-30 % SO3
-
-Azote total
-
-Dissolution de nitrate
-de calcium dans l’eau
-
 Les teneurs en azote nitrique
 et ammoniacal peuvent être
 déclarées; il peut être fait
@@ -2256,10 +2201,49 @@ Oxyde de calcium soluble
 dans l’eau seulement pour
 une parmi les utilisations
 mentionnées ci-dessus.
+La mention des teneurs peut
+indiquer une teneur en calcium, évaluée comme Ca,
+lorsque celle-ci est de 10 %
+au moins.
+
+181 Solution de nitrate de
+calcium
+*
+
+8%N
+
+Azote total
+
+Azote évalué comme azote total;
+teneur maximale en azote
+ammoniacal: 1 % N, calcium
+évalué comme CaO soluble dans
+l’eau
+
+Dissolution de nitrate
+de calcium dans l’eau
+
+182 Solution de nitrate de
+calcium et d’urée
+
+10 % N
+
+Azote total, azote
+uréique, azote nitrique
+
+Azote évalué comme azote total
+ou comme azote uréique et
+nitrique
+
+Carbamide, nitrate de
+calcium, également
+chlorure de calcium
+
+23
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2298,22 +2282,6 @@ Dispositions particulières
 
 7
 
-182 Solution de nitrate de
-calcium et d’urée
-
-10 % N
-
-Azote total, azote
-uréique, azote nitrique
-
-Azote évalué comme azote total
-ou comme azote uréique et
-nitrique
-
-Carbamide, nitrate de
-calcium, également
-chlorure de calcium
-
 183 Suspension de nitrate
 de calcium et d’urée
 
@@ -2323,6 +2291,11 @@ Azote total, azote
 uréique, azote nitrique
 
 Carbamide, nitrate
+
+La mention des teneurs peut
+indiquer une teneur en calcium, évaluée comme Ca,
+lorsque celle-ci est de 10 %
+au moins.
 
 184 Solution d’engrais
 azotée
@@ -2357,22 +2330,11 @@ azote uréique, environ la moitié
 de l’azote total déclaré; teneur
 maximale en biuret: 0,5 %
 
-La mention des teneurs peut
-indiquer une teneur en calcium, évaluée comme Ca,
-lorsque celle-ci est de 10 %
-au moins.
-La mention des teneurs peut
-indiquer une teneur en calcium, évaluée comme Ca,
-lorsque celle-ci est de 10 %
-au moins.
-
 186 Solution de nitrate de
 potasse
 
 9%N
 4 % K20
-
-24
 
 Azote nitrique
 oxyde de potassium
@@ -2381,6 +2343,25 @@ soluble dans l’eau
 Azote évalué comme azote
 nitrique; potassium évalué
 comme K2O soluble dans l’eau
+
+187 Solution de nitrate de
+magnésium
+*
+
+6%N
+9 % MgO
+
+Azote nitrique
+oxyde de magnésium
+total
+
+Azote évalué comme azote
+nitrique; magnésium évalué
+comme oxyde de magnésium
+soluble dans l’eau;
+pH minimal: 4
+
+24
 
 Produit stable à la
 pression atmosphérique,
@@ -2394,6 +2375,9 @@ Produit obtenu par le
 mélange de nitrate de
 potassium et d’acide
 nitrique
+Nitrate de magnésium;
+produit obtenu par voie
+chimique ou par dissolution dans l’eau
 
 L’engrais ne peut être mis en
 circulation que dans des
@@ -2442,34 +2426,17 @@ Dispositions particulières
 
 7
 
-Azote évalué comme azote
-nitrique; magnésium évalué
-comme oxyde de magnésium
-soluble dans l’eau;
-pH minimal: 4
-Azote évalué comme azote
-ammoniacal
-
-Nitrate de magnésium;
-produit obtenu par voie
-chimique ou par dissolution dans l’eau
-
-187 Solution de nitrate de
-magnésium
-*
-
-6%N
-9 % MgO
-
-Azote nitrique
-oxyde de magnésium
-total
-
 188 Eau ammoniacale
 
 10 % N
 
 Azote ammoniacal
+
+Azote évalué comme azote
+ammoniacal
+
+Eau contenant de
+l’ammoniaque
 
 189 Gaz d’ammoniac
 
@@ -2477,13 +2444,9 @@ Azote ammoniacal
 
 Azote ammoniacal
 
-25
-
 Azote évalué comme azote
 ammoniacal
 
-Eau contenant de
-l’ammoniaque
 Ammoniac
 
 L’engrais doit porter une
@@ -2495,9 +2458,18 @@ indication signalant qu’il ne
 se prête pas à une fumure en
 surface.
 
+2.
+
+25
+
+Engrais phosphatés
+Disposition générale
+Dans la mesure où la colonne 5 indique une finesse de mouture, les granulés des engrais conditionnés sous cette forme doivent se décomposer sous l’influence
+de l’humidité
+
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2528,32 +2500,45 @@ Dispositions particulières
 
 3
 
+4
+
 5
 
 6
 
 7
 
-2.
-
-4
-
-Engrais phosphatés
-Disposition générale
-Dans la mesure où la colonne 5 indique une finesse de mouture, les granulés des engrais conditionnés sous cette forme doivent se décomposer sous l’influence
-de l’humidité
-210 Scories de déphospho- 10 % P2O5 Phosphate soluble dans Phosphate évalué comme P2O5
-Silicophosphates de
-ration:
-l’acide citrique à 2 %
-soluble dans les acides minéraux calcium; traitement des
-scories contenant des
+210 Scories de déphosphoration:
 – phosphate Thomas
-12 % P2O5 au total dont au
 – scories Thomas
-moins 75 % de la teneur déclarée phosphates issus de la
 *
-en P2O5 est soluble dans l’acide fabrication de l’acier
+
+12 % P2O5
+
+Phosphate soluble dans
+l’acide citrique à 2 %
+
+Silicophosphates de
+calcium; traitement des
+scories contenant des
+phosphates issus de la
+fabrication de l’acier
+
+220 Superphosphate unique
+*
+
+16 % P2O5
+
+Phosphate soluble dans
+le citrate d’ammonium
+neutre, phosphate
+soluble dans l’eau
+
+Phosphate évalué comme P2O5
+soluble dans les acides minéraux
+12 % P2O5 au total dont au
+moins 75 % de la teneur déclarée
+en P2O5 est soluble dans l’acide
 citrique à 2 % ou
 10 % P2O5 au total évalué
 comme P2O5 soluble dans
@@ -2565,8 +2550,20 @@ tamis à ouverture de maille de
 passage d’au moins 75 % au
 tamis à ouverture de maille de
 0,16 mm
+Phosphate évalué comme P2O5
+soluble dans le citrate
+d’ammonium neutre dont au
+moins 93 % de la teneur déclarée
+en P2O5 est soluble dans l’eau
+Prise d’essai: 1 g
 
 26
+
+Phosphate monocalcique et sulfate de
+calcium; désagrégation
+du phosphate naturel
+moulu par de l’acide
+sulfurique
 
 916.171.1
 
@@ -2609,22 +2606,6 @@ Dispositions particulières
 
 7
 
-220 Superphosphate unique
-*
-
-16 % P2O5
-
-Phosphate soluble dans
-le citrate d’ammonium
-neutre, phosphate
-soluble dans l’eau
-
-Phosphate monocalcique et sulfate de
-calcium; désagrégation
-du phosphate naturel
-moulu par de l’acide
-sulfurique
-
 221 Superphosphate
 concentré
 *
@@ -2642,12 +2623,6 @@ d’ammonium neutre dont au
 moins 93 % de la teneur déclarée
 en P2O5 est soluble dans l’eau
 Prise d’essai: 1 g
-Phosphate évalué comme P2O5
-soluble dans le citrate
-d’ammonium neutre dont au
-moins 93 % de la teneur déclarée
-en P2O5 est soluble dans l’eau
-Prise d’essai: 1 g
 
 222 Superphosphate triple
 *
@@ -2659,6 +2634,17 @@ le citrate d’ammonium
 neutre, phosphate
 soluble dans l’eau
 
+230 Phosphate naturel
+partiellement solubilisé
+*
+
+20 % P2O5
+
+Phosphate soluble dans
+les acides minéraux,
+phosphate soluble dans
+l’eau
+
 27
 
 Phosphate monocalcique, et sulfate de
@@ -2668,18 +2654,31 @@ moulu par de l’acide
 sulfurique et de l’acide
 phosphorique
 Phosphate évalué comme P2O5
-Phosphate monocalcisoluble dans le citrate
-que; désagrégation du
+Phosphate monocalcique; désagrégation du
+soluble dans le citrate
 phosphate naturel
 d’ammonium neutre dont au
 moins 85 % de la teneur déclarée moulu par de l’acide
 phosphorique
 en P2O5 est soluble dans l’eau.
 Prise d’essai: 3 g
+Phosphate évalué comme P2O5
+Phosphate monocalcisoluble dans les acides minéraux que, phosphate tricalcidont 40 % de la teneur déclarée
+que, sulfate de calcium;
+en P2O5 est soluble dans l’eau;
+désagrégation partielle
+finesse de mouture:
+du phosphate naturel
+98 % au tamis à ouverture de
+moulu par de l’acide
+maille de 0,63 mm
+sulfurique ou phospho90 % au tamis à ouverture de
+rique
+maille de 0,16 mm
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2718,26 +2717,10 @@ Dispositions particulières
 
 7
 
-230 Phosphate naturel
-partiellement solubilisé
-*
-
-20 % P2O5
-
-Phosphate soluble dans
-les acides minéraux,
-phosphate soluble dans
-l’eau
-
-Phosphate monocalcique, phosphate tricalcique, sulfate de calcium;
-désagrégation partielle
-du phosphate naturel
-moulu par de l’acide
-sulfurique ou phosphorique
-
 231 Phosphate naturel
 partiellement solubilisé
 avec magnésium
+*
 
 16 % P2O5
 
@@ -2745,41 +2728,28 @@ Phosphate soluble dans
 les acides minéraux,
 phosphate soluble dans
 l’eau,
-
-6 % MgO
-
+Oxyde de magnésium
+total,
 oxyde de magnésium
-total
+soluble dans l’eau
 
-Phosphate évalué comme P2O5
-soluble dans les acides minéraux
-dont 40 % de la teneur déclarée
-en P2O5 est soluble dans l’eau;
-finesse de mouture:
-98 % au tamis à ouverture de
-maille de 0,63 mm
-90 % au tamis à ouverture de
-maille de 0,16 mm
+240 Phosphate précipité
+bicalcique dihydraté
+*
+
+38 % P2O5
+
 Phosphate évalué comme P2O5,
 soluble dans les acides minéraux
 dont au moins 40 % de la teneur
 déclarée en P2O5 est soluble
 dans l’eau;
 Magnésium évalué comme
-magnésium total
-
-38 % P2O5
-
-Phosphate soluble dans
-le citrate d’ammonium
-alcalin
-
-240 Phosphate précipité
-bicalcique dihydraté
-*
-
-28
-
+magnésium total et soluble dans
+l’eau
+finesse de mouture: 90 % au
+tamis de 0.16 mm;
+98 % au tamis de 0.63 mm
 Phosphate évalué comme P2O5
 soluble dans l’acide citrique
 alcalin;
@@ -2789,16 +2759,26 @@ tamis à ouverture de maille de
 90 % au tamis à ouverture de
 maille de 0,16 mm
 
-Phosphate monocalcique, phosphate tricalcique, sulfate de calcium;
-désagrégation partielle
+Phosphate monocalcique, phosphate tricalcique, sulfate de calcium,
+sulfate de magnésium;
+solubilisation partielle
 du phosphate naturel
 moulu par de l’acide
 sulfurique ou phosphorique, avec adjonction
-de sulfate de magnésium
+de sulfate ou d’oxyde
+de magnésium
 Phosphate bicalcique
 dihydraté; précipitation
 de l’acide phosphorique
 solubilisé des phosphates minéraux ou d’os
+
+28
+
+6 % MgO
+
+Phosphate soluble dans
+le citrate d’ammonium
+alcalin
 
 916.171.1
 
@@ -2858,8 +2838,7 @@ finesse de mouture:
 98 % au tamis à ouverture de
 maille de 0,63 mm;
 90 % au tamis à ouverture de
-maille de
-0,16 mm
+maille de 0,16 mm
 Phosphate évalué comme P2O5
 soluble dans le citrate
 d’ammonium alcalin;
@@ -2927,7 +2906,7 @@ sulfurique
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -2975,8 +2954,7 @@ Phosphate soluble dans
 les acides minéraux,
 phosphate soluble dans
 les citrates
-d’ammonium alcalin,
-phosphate
+d’ammonium alcalin
 
 Phosphate
 d’aluminium, phosphate
@@ -3022,8 +3000,8 @@ produit obtenu par
 mouture du phosphate
 naturel tendre
 
-Le passage au tamis à ouverture de maille du 0,063 mm
-doit être indiqué.
+Le passage au tamis à ouverture de maille du 0,16 mm
+doit être indiqué
 
 916.171.1
 
@@ -3075,7 +3053,7 @@ tendre
 Phosphate soluble dans
 les acides minéraux,
 phosphate soluble dans
-l’acide formique
+l’acide formique à 2 %
 
 Phosphate tricalcique,
 carbonate de calcium;
@@ -3083,8 +3061,8 @@ produit obtenu par
 mouture du phosphate
 naturel tendre
 
-Le passage au tamis à ouverture de maille de 0,063 mm
-doit être indiqué.
+Le passage au tamis à ouverture de maille de 0,63 mm
+doit être indiqué
 
 272 Phosphate naturel
 tendre avec magnésium
@@ -3133,7 +3111,7 @@ magnésium
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -3296,7 +3274,7 @@ l’acide formique à 2 %;
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -3518,14 +3496,13 @@ Engrais potassiques
 
 5 % MgO
 
-La teneur en magnésium
-soluble dans l’eau peut être
-déclarée lorsqu’elle est de
-5 % de Mg au moins.
+La teneur en oxyde de magnésium soluble dans l’eau
+peut être déclarée lorsqu’elle
+est de 5 % de MgO au moins
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -3754,8 +3731,7 @@ Cl
 Sels de potasse, vinasse; produits à partir des
 résidus de la fabrication
 d’alcool et de levure à
-base de
-mélasse
+base de mélasse
 
 37
 
@@ -3772,7 +3748,7 @@ domaine d’application.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -3810,7 +3786,7 @@ Dispositions particulières
 7
 
 Calcium évalué comme CaO;
-Soufre évalué comme S (12 %)
+soufre évalué comme S (14 %)
 ou SO3;
 finesse de mouture:
 99 % au tamis à ouverture de
@@ -3828,18 +3804,15 @@ d’hydratation, de
 provenances naturelle
 ou industrielle
 
-La teneur en calcium peut être
-déclarée.
-
 4
 
 4.
 Engrais contenant du calcium, du magnésium et du soufre
+Oxyde de calcium
 405 Sulfate de calcium
 25 % CaO
-Oxyde de calcium
-*
 anhydride sulfurique
+*
 35 % SO3
 
 410 Chlorure de calcium
@@ -3851,7 +3824,7 @@ Calcium
 411 Solution de chlorure de
 calcium
 *
-420 Sulfate de magnésium
+412 Formiate de calcium
 *
 
 12 % CaO
@@ -3859,54 +3832,47 @@ calcium
 Oxyde de calcium
 soluble dans l’eau
 
-15 % MgO
-
-Oxyde de magnésium
-soluble dans l’eau;
-anhydride sulfurique
-soluble dans l’eau
-Oxyde de magnésium
-soluble dans l’eau;
-anhydride sulfurique
-soluble dans l’eau
-
-421 Solution de sulfate de
-magnésium
+413 Fluide de formiate de
+calcium
 *
 
 38
 
-28 % SO3
-5 % MgO
-10 % SO3
+33.6 % CaO Oxyde de calcium
+soluble dans l’eau
+56 % forFormiate
+miate
 
-Magnésium évalué comme MgO
-soluble dans l’eau;
-soufre évalué comme S ou
-SO3soluble dans l’eau
-Magnésium évalué comme
-oxyde de magnésium soluble
-dans l’eau; soufre évalué comme
-S (4 %) ou SO3soluble dans
-l’eau
+Calcium évalué comme CaO
+soluble dans l’eau
+
+21 % CaO
+
+Calcium évalué comme CaO
+soluble dans l’eau
+
+35 % formiate
+
+Oxyde de calcium
+soluble dans l’eau
+Formiate
 
 Chlorure de calcium
 Chlorure de calcium
-Sulfate de magnésium
-(x 7 H2O)
-Sulfate de magnésium
-(x 7 H2O)
-Dissolution de sulfate
-de magnésium dans
-l’eau
+Produit obtenu par voie
+chimique contenant du
+formiate de calcium
+comme composant
+principal
+Produit obtenu par voie
+chimique contenant du
+formiate de calcium
+comme composant
+principal
 
 Une indication relative à la
 pulvérisation sur les plantes
 est possible
-La teneur en soufre ou anhydride sulfurique peut être
-déclarée.
-La teneur en soufre ou anhydride sulfurique peut être
-déclarée.
 
 916.171.1
 
@@ -3948,6 +3914,74 @@ Dispositions particulières
 6
 
 7
+
+15 % MgO
+
+Oxyde de magnésium
+soluble dans l’eau;
+anhydride sulfurique
+soluble dans l’eau
+
+Magnésium évalué comme MgO
+soluble dans l’eau;
+soufre évalué comme S (11 %)
+ou SO3soluble dans l’eau
+
+Sulfate de magnésium
+(x 7 H2O)
+
+La teneur en soufre ou anhydride sulfurique peut être
+déclarée.
+Les oligo-éléments doivent
+être correctement déclarés
+
+Magnésium évalué comme
+oxyde de magnésium soluble
+dans l’eau; soufre évalué comme
+S (4 %) ou SO3soluble dans
+l’eau
+Magnésium évalué comme
+oxyde de magnésium total;
+finesse de mouture:
+99 % au tamis à ouverture de
+maille de 0,063 mm
+Magnésium évalué comme
+oxyde de magnésium total;
+finesse de mouture:
+99 % au tamis à ouverture de
+maille de 0,063 mm
+
+Sulfate de magnésium
+La teneur en soufre ou anhy(x 7 H2O)
+dride sulfurique peut être
+Dissolution de sulfate
+déclarée.
+de magnésium dans
+l’eau
+Produit obtenu par voie
+chimique, contenant de
+l’hydroxyde de magnésium comme composant
+principal
+Hydroxyde de magnésium
+
+420 Sulfate de magnésium
+*
+
+421 Solution de sulfate de
+magnésium
+*
+
+28 % SO3
+
+Avec oligoéléments:
+10 % MgO
+17 % SO3
+Oxyde de magnésium
+5 % MgO
+soluble dans l’eau;
+anhydride sulfurique
+10 % SO3
+soluble dans l’eau
 
 422 Hydroxyde de magnésium
 *
@@ -3966,69 +4000,11 @@ d’hydroxyde de magnésium
 Oxyde de magnésium
 total
 
-Produit obtenu par voie
-chimique, contenant de
-l’hydroxyde de magnésium comme composant
-principal
-Hydroxyde de magnésium
-
-424 Farine rocheuse de
-magnésium
-
-20 % MgO
-
-Oxyde de magnésium
-
-425 Kiesérite
-*
-
-24 % MgO
-
-Oxyde de magnésium
-soluble dans l’eau;
-anhydride sulfurique
-soluble dans l’eau
-
-Magnésium évalué comme
-oxyde de magnésium total;
-finesse de mouture:
-99 % au tamis à ouverture de
-maille de 0,063 mm
-Magnésium évalué comme
-oxyde de magnésium total;
-finesse de mouture:
-99 % au tamis à ouverture de
-maille de 0,063 mm
-Magnésium évalué comme
-oxyde de magnésium total;
-finesse de mouture:
-97 % au tamis à ouverture de
-maille de 0,2 mm;
-65 % au tamis à ouverture de
-maille de 0,032 mm
-Magnésium évalué comme MgO
-soluble dans l’eau;
-soufre évalué comme S (18 %)
-ou SO3soluble dans l’eau
-
 39
-
-45 % SO3
-
-Silicates de magnésium;
-traitement mécanique
-de roche contenant du
-magnésium et granulation du produit moulu
-selon la mouture prévue
-à la colonne 5
-Sulfate de magnésium
-La teneur en soufre peut être
-monohydraté
-déclarée.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -4067,25 +4043,81 @@ Dispositions particulières
 
 7
 
+424 Farine rocheuse de
+magnésium
+
+20 % MgO
+
+Oxyde de magnésium
+total
+
+425 Kiesérite
+*
+
+24 % MgO
+
+Silicates de magnésium;
+traitement mécanique
+de roche contenant du
+magnésium et granulation du produit moulu
+selon la mouture prévue
+à la colonne 5
+Sulfate de magnésium
+La teneur en soufre peut être
+monohydraté
+déclarée.
+
+426 Kiesérite avec potassium et carbonate de
+magnésium
+
+8 % MgO
+
+Oxyde de magnésium
+soluble dans l’eau;
+anhydride sulfurique
+soluble dans l’eau
 Oxyde de magnésium
 total;
 oxyde de potassium
 soluble dans l’eau
 
+Magnésium évalué comme
+oxyde de magnésium total;
+finesse de mouture:
+97 % au tamis à ouverture de
+maille de 0,2 mm;
+65 % au tamis à ouverture de
+maille de 0,032 mm
 Magnésium évalué comme MgO
-total soluble dans l’eau; au
-moins 60 % de la t teneur
+soluble dans l’eau;
+soufre évalué comme S (18 %)
+ou SO3soluble dans l’eau
+Magnésium évalué comme MgO
+total; au moins 60 % de la teneur
 déclarée de MgO doit être
-soluble dans l’eau; Potassium
+soluble dans l’eau; potassium
 évalué comme K2O soluble dans
 l’eau;
 teneur maximale en chlore: 3 %
 Cl
 Magnésium évalué comme MgO
-total soluble dans l’eau;
-au moins 60 % de la teneur
+total; au moins 60 % de la teneur
 déclarée de MgO doit être
 soluble dans l’eau
+
+45 % SO3
+
+6 % K2O
+20 % au total
+
+427 Kiesérite avec carbonate de magnésium
+
+40
+
+20 % MgO
+
+Oxyde de magnésium
+total
 
 Sulfate de magnésium
 monohydraté;
@@ -4094,70 +4126,10 @@ magnésium obtenu à
 partir de calcaire
 magnésien; sulfate de
 potassium
-
-426 Kiesérite avec potassium et carbonate de
-magnésium
-
-8 % MgO
-6 % K2O
-20 % au total
-
-427 Kiesérite avec carbonate de magnésium
-
-20 % MgO
-
-Oxyde de magnésium
-total
-
-430 Solution de chlorure de
-magnésium
-*
-431 Suspension d’engrais
-magnésiens
-
-13 % MgO
-
-Oxyde de magnésium
-soluble dans l’eau
-
-Magnésium évalué comme MgO
-soluble dans l’eau;
-
-15 % MgO
-
-Oxyde de magnésium
-soluble dans l’eau
-
-Magnésium évalué comme
-oxyde de magnésium total
-
-70 % MgO
-
-Oxyde de magnésium
-total
-
-Magnésium évalué comme
-oxyde de magnésium total;
-finesse de mouture:
-97 % au tamis à ouverture de
-maille de 4,0 mm
-
-432 Engrais magnésien
-concentré
-
-40
-
 Sulfate de magnésium
 monohydraté;
-carbonate de
-magnésium obtenu à
-partir de calcaire
-magnésien
-Chlorure de magnésium, également chlorure de calcium
-Oxyde et hydroxyde de
-magnésium ou sels de
-magnésium
-Oxyde de magnésium
+carbonate de magnésium obtenu à partir de
+calcaire magnésien
 
 916.171.1
 
@@ -4200,10 +4172,40 @@ Dispositions particulières
 
 7
 
-Soufre évalué comme S ou
-SO3total (245 %)
-Soufre évalué comme S ou
-SO3total (200 %)
+430 Solution de chlorure de
+magnésium
+*
+
+13 % MgO
+
+Oxyde de magnésium
+soluble dans l’eau
+
+Chlorure de magnésium, également
+chlorure de calcium
+
+431 Suspension d’engrais
+magnésiens
+
+15 % MgO
+
+Oxyde de magnésium
+soluble dans l’eau
+
+Magnésium évalué comme MgO
+soluble dans l’eau;
+teneur maximale en oxyde de
+calcium: 3 % CaO
+Magnésium évalué comme
+oxyde de magnésium total
+
+432 Engrais magnésien
+concentré
+
+70 % MgO
+
+Oxyde de magnésium
+total
 
 440 Soufre élémentaire
 *
@@ -4217,17 +4219,22 @@ Soufre
 
 Soufre
 
-442 Engrais magnésien
-sulfurique
-
-15 % SO3
-6 % MgO
-
-Anhydride sulfurique;
-oxyde de magnésium
-total
-
 41
+
+Magnésium évalué comme
+oxyde de magnésium total;
+finesse de mouture:
+97 % au tamis à ouverture de
+maille de 4,0 mm
+Soufre évalué comme S ou
+SO3total (245 %)
+Soufre évalué comme S ou
+SO3total (200 %)
+
+Oxyde et hydroxyde de
+magnésium ou sels de
+magnésium
+Oxyde de magnésium
 
 Soufre minéral ou de
 provenance industrielle
@@ -4238,28 +4245,10 @@ substances auxiliaires
 dans la formulation à
 des doses inoffensives
 pour la santé
-Soufre évalué comme S (6 %) ou Sulfates, hydroxydes,
-SO3; magnésium évalué comme carbonates ou oxydes
-oxyde de magnésium total;
-de calcium ou de
-finesse de mouture:
-magnésium de prove97 % au tamis à ouverture de
-nances naturelle ou
-maille de 4,0 mm
-industrielle; granulation
-du produit moulu selon
-la mouture prévue à la
-colonne 5
-
-Dans la déclaration des
-teneurs, une teneur en oxyde
-de calcium peut être déclarée
-lorsqu’elle est de 2 % au
-moins évaluée comme CaO.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux simples
 
@@ -4298,6 +4287,31 @@ Dispositions particulières
 
 7
 
+442 Engrais magnésien
+sulfurique
+
+15 % SO3
+6 % MgO
+
+Anhydride sulfurique;
+oxyde de magnésium
+total
+
+Soufre évalué comme S (6 %) ou
+SO3; magnésium évalué comme
+oxyde de magnésium total;
+finesse de mouture:
+97 % au tamis à ouverture de
+maille de 4,0 mm
+
+Dans la déclaration des
+teneurs, une teneur en oxyde
+de calcium peut être déclarée
+lorsqu’elle est de 2 % au
+moins évaluée comme CaO.
+
+445 Soufre en suspension
+
 55 % S
 
 Soufre
@@ -4305,6 +4319,14 @@ Soufre
 Soufre évalué comme S ou
 SO3total (137 %);
 
+Sulfates, hydroxydes,
+carbonates ou oxydes
+de calcium ou de
+magnésium de provenances naturelle ou
+industrielle; granulation
+du produit moulu selon
+la mouture prévue à la
+colonne 5
 Produit naturel ou
 industriel, moulu plus
 ou moins finement,
@@ -4316,15 +4338,14 @@ pour la santé, produit
 obtenu par suspension
 dans l’eau
 
-445 Soufre en suspension
-
 42
 
 916.171.1
 
 O sur le Livre des engrais
 
-Annexe 1, partie 28
+Annexe 1,
+partie 2
 
 Disposition générale
 Les types d’engrais marqués d’un astérisque (*) peuvent être désignés comme engrais CE.
@@ -4380,7 +4401,7 @@ Oxyde de potassium soluble
 dans l’eau
 
 Finesse de mouture selon
-art. 6, al. 5
+art. 9, let. b
 
 Produit obtenu par voie
 chimique ou par
@@ -4391,17 +4412,32 @@ mélange
 
 5 % P2O5
 5 % K2O
-total 20 %
 
-8
+611 Engrais NPK
+
+total 20 %
+3%N
+5 % P2O5
+5 % K2O
+total 20 %
 
 43
 
-Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5847).
+Azote sous formes 1 à 4 et
+aussi 6 à 8 (art. 8)
+Phosphate présentant les
+solubilités 1 à 3 ainsi que 8 et
+9 (art. 9)
+Oxyde de potassium soluble
+dans l’eau
+
+Produit obtenu par voie
+chimique ou par
+mélange
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais minéraux composés
 
@@ -4441,34 +4477,6 @@ Dispositions particulières
 
 7
 
-3%N
-
-Azote sous formes 6 à 9,
-aussi en plus des formes 1 à 5
-(art. 8)
-Phosphate présentant les
-solubilités 1 à 3 ainsi que 8 et
-9 (art. 9)
-Oxyde de potassium soluble
-dans l’eau
-
-611 Engrais NPK
-
-5 % P2O5
-5 % K2O
-total 20 %
-612 Engrais NPK contenant 5 % N
-(selon le cas) de la
-crotonylidène diurée ou 5 % P2O5
-de l’isobutylidène
-diurée ou de l’urée
-5 % K2O
-formaldéhyde
-*
-total 20 %
-
-44
-
 Azote sous formes 1 à 4 et 6
 à 8 (art. 8)
 Phosphate présentant les
@@ -4476,10 +4484,6 @@ solubilités 1 à 3 ainsi que 8 et
 9 (art. 9)
 Oxyde de potassium soluble
 dans l’eau
-
-Produit obtenu par voie
-chimique ou par
-mélange
 
 25 % au moins de l’azote doit
 provenir des formes 6 à 8.
@@ -4497,46 +4501,15 @@ seulement soluble dans
 l’eau chaude doit être
 déclarée
 
-916.171.1
-
-O sur le Livre des engrais
-
-Engrais minéraux composés
-
-Annexe 1, partie 2
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités des
-(en pourcentages éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition; mode
-d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
+612 Engrais NPK contenant 5 % N
+(selon le cas) de la
+crotonylidène diurée ou 5 % P2O5
+de l’isobutylidène
+diurée ou de l’urée
+5 % K2O
+formaldéhyde
+*
+total 20 %
 620 Engrais NPK,
 3%N
 enrobé ou partiellement
@@ -4545,9 +4518,9 @@ enrobé
 5 % K2O
 total 20 %
 
-45
+621 Abrogé
 
-4
+44
 
 Azote sous formes 2 à 5
 (art. 8)
@@ -4572,7 +4545,7 @@ doivent être enrobés
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais minéraux composés
 
@@ -4647,11 +4620,11 @@ partiellement enrobé
 5 % K2O
 total 20 %
 
-46
+45
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais minéraux composés
 
@@ -4740,7 +4713,7 @@ NPK
 3 % K2O
 total 15 %
 
-47
+46
 
 Azote sous formes 1 à 4
 (art. 8)
@@ -4755,7 +4728,7 @@ teneur en azote uréique ×
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais minéraux composés
 
@@ -4823,16 +4796,16 @@ Oxyde de potassium soluble
 dans l’eau
 
 Teneur maximale en biuret:
-teneur en azote uréique ×
-0,026
+teneur en azote
+uréique × 0,026
 
 Produit obtenu par voie
-chimique ou par suspension dans l’eau,
+chimique ou par suspension dans l’eau
 
 Azote sous formes 1 à 4 et 7
 (art. 8)
 Phosphate présentant les
-solubilités 1, 3, 8 et 9 (art. 9)
+solubilités 1 à 3, 8 et 9 (art. 9)
 Oxyde de potassium soluble
 dans l’eau
 
@@ -4844,7 +4817,9 @@ azote formaldéhyde urée) ×
 0,026
 
 Produit obtenu par voie
-chimique ou par suspension dans l’eau,
+chimique ou par suspension dans l’eau et
+stable à la pression
+atmosphérique
 
 641 Solution d’engrais
 NPK avec formaldéhyde urée
@@ -4870,17 +4845,11 @@ total 20 %
 3 % K2O
 total 15 %
 
-48
-
-L’engrais peut être
-désigné par la mention
-«pauvre en biuret»,
-lorsque la teneur en biuret
-n’excède pas 0,2 %.
+47
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais minéraux composés
 
@@ -4920,17 +4889,15 @@ Dispositions particulières
 
 Teneur maximale en biuret:
 teneur en azote uréique ×
-0,026.
-Indications de poids et autres
-exigences sous art. 6, al. 5
+0,026
 
 Produit obtenu par
 suspension dans l’eau;
 incorporation de calcaire magnésien, stable à
 la pression atmosphérique
 
-Finesse de mouture selon art.
-6, al. 5
+Finesse de mouture selon
+art. 9, let. b
 
 Produit obtenu par voie
 chimique ou par mélange
@@ -4939,23 +4906,17 @@ chimique ou par mélange
 provenir des formes 6 à 8.
 Pour la forme d’azote 7, 60 %
 au moins doivent être solubles
-dans l’eau chaude.
+dans l’eau chaude
 
 Produit obtenu par voie
 chimique ou par mélange
 
-660 Suspension d’engrais
-avec calcaire magnésien
-
-710 Engrais NP
-*
-
-3%N
+4
 
 Azote sous formes 1 à 4
 (art. 8)
-4 % P2O5
 Phosphate présentant la
+4 % P2O5
 solubilité 1 (art. 9)
 4 % K2O
 Oxyde de potassium soluble
@@ -4964,125 +4925,52 @@ dans l’eau
 Oxyde de magnésium total
 10 % CaCO3 Carbonate de calcium
 total 35 %
-Azote sous formes 1 à 5
+Azote sous les formes 1 à 5
+710 Engrais NP
 3%N
 (art. 8)
+*
 Phosphate présentant les
 5 % P2O5
-solubilités 1 à 8
-(art. 9)
-
+solubilités 1 à 8 (art. 9)
 total 18 %
+Azote sous les formes 1 à 4 et
 711 Engrais NP contant
 5%N
-(selon le caas) de la
+6 à 8 (art. 8)
+(selon le cas) de la
+Phosphate présentant les
 crotonylidène diurée ou 5 % P2O5
+solubilités 1 à 3 (art. 9)
 de l’isobutylidène
 diurée ou de l’urée
 total 18 %
 formaldéhyde
 *
-
-49
-
-4
-
-Azote sous les formes 1 à 4 et
-6 à 8 (art. 8)
+Azote sous formes 1 à 8
+720 Engrais NP
+3%N
+(art. 8)
 Phosphate présentant les
+5 % P2O5
 solubilités 1 à 3 (art. 9)
+total 18 %
+660 Suspension d’engrais
+avec calcaire magnésien
+
+48
+
+3%N
+
+Produit obtenu par voie
+chimique ou par mélange
 
 Pour la forme d’azote 7,
 la teneur en azote soluble
 dans l’eau froide ou
 seulement soluble dans
 l’eau chaude doit être
-déclarée.
-
-916.171.1
-
-Agriculture
-
-Engrais minéraux composés
-
-Annexe 1, partie 2
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités des
-(en pourcentages éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition; mode
-d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-3%N
-
-Azote sous formes 1 à 9
-(art. 8)
-Phosphate présentant les
-solubilités 1 à 3 (art. 9)
-
-Produit obtenu par voie
-chimique ou par mélange
-
-Azote sous formes 2 à 5
-(art. 8)
-Phosphate présentant les
-solubilités 1 à 3 (art. 9)
-
-Produit obtenu par voie
-chimique ou par
-mélange;
-conditionnement en
-granulés ou enrobage
-des granulés dans une
-substance d’enrobage
-ne présentant pas de
-danger pour la santé;
-respectivement 50 %
-(produit enrobé) ou
-25 % (produit partiellement enrobé) au
-moins des granulés
-doivent être enrobés
-
-720 Engrais NP
-
-5 % P2O5
-total 18 %
-725 Engrais NP,
-3%N
-enrobé ou partiellement
-enrobé
-5 % P2O5
-total 18 %
-
-50
+déclarée
 
 916.171.1
 
@@ -5118,6 +5006,77 @@ Dispositions particulières
 
 3
 
+5
+
+6
+
+7
+
+725 Engrais NP,
+3%N
+enrobé ou partiellement
+enrobé
+5 % P2O5
+total 18 %
+
+49
+
+4
+
+Azote sous formes 2 à 5
+(art. 8)
+Phosphate présentant les
+solubilités 1 à 3 (art. 9)
+
+Produit obtenu par voie
+chimique ou par
+mélange;
+conditionnement en
+granulés ou enrobage
+des granulés dans une
+substance d’enrobage
+ne présentant pas de
+danger pour la santé;
+respectivement 50 %
+(produit enrobé) ou
+25 % (produit partiellement enrobé) au
+moins des granulés
+doivent être enrobés
+
+916.171.1
+
+Production agricole
+
+Engrais minéraux composés
+
+Annexe 1, partie 2
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants déterminant
+minimales
+le type, formes et solubilités des
+(en pourcentages éléments fertilisants
+de poids)
+
+Indications concernant l’évaluation
+des éléments fertilisants; autres
+exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
 4
 
 5
@@ -5128,7 +5087,7 @@ Dispositions particulières
 
 3%N
 
-Azote sous formes 1 à 9
+Azote sous les formes 2 à 5
 (art. 8)
 Phosphate présentant les
 solubilités 1 à 3 (art. 9)
@@ -5154,7 +5113,7 @@ total 18 %
 5 % P2O5
 total 18 %
 
-51
+50
 
 Azote sous formes 1 à 4
 (art. 8)
@@ -5173,7 +5132,8 @@ dans l’eau chaude
 solubilités 1 à 3 (art. 9)
 
 Produit obtenu par voie
-chimique ou par mélange;
+chimique ou par
+mélange;
 conditionnement en
 granulés ou enrobage
 des granulés dans une
@@ -5201,7 +5161,7 @@ déclarée.
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais minéraux composés
 
@@ -5269,19 +5229,20 @@ total 18 %
 5 % K2O
 total 18 %
 
-52
+51
 
 Azote sous formes 1 à 5
-(art. 9)
+(art. 8)
 Oxyde de potassium soluble
 dans l’eau
 
 Produit obtenu par voie
-chimique ou par mélange
+chimique ou par
+mélange
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais minéraux composés
 
@@ -5343,7 +5304,7 @@ enrobé
 5 % K2O
 total 18 %
 
-53
+52
 
 4
 
@@ -5354,7 +5315,7 @@ dans l’eau
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais minéraux composés
 
@@ -5439,7 +5400,7 @@ total 18 %
 formaldéhyde
 *
 
-54
+53
 
 Azote sous les formes 1 à 4 et Pour la forme d’azote 7, 60 %
 6 à 8 (art. 8)
@@ -5454,6 +5415,142 @@ dans l’eau froide ou
 seulement soluble dans
 l’eau chaude doit être
 déclarée.
+
+916.171.1
+
+Production agricole
+
+Engrais minéraux composés
+
+Annexe 1, partie 2
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants déterminant
+minimales
+le type, formes et solubilités des
+(en pourcentages éléments fertilisants
+de poids)
+
+Indications concernant l’évaluation
+des éléments fertilisants; autres
+exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+3%N
+
+Azote sous formes 1 à 8
+(art. 8)
+Oxyde de potassium soluble
+dans l’eau
+Oxyde de magnésium total
+
+Produit obtenu par voie
+chimique ou par mélange
+
+La mention des teneurs
+peut indiquer une teneur
+en calcium, évalué
+comme CaO, lorsque
+celle-ci est de 10 % au
+moins
+
+760 Engrais NK avec
+magnésium
+
+770 Solution d’engrais NK
+*
+
+780 Solution d’engrais NK
+avec formaldéhyde
+urée
+
+810 Engrais PK
+*
+
+820 Engrais PK
+
+5 % K2O
+2 % MgO
+total 20 %
+3%N
+5 % K2O
+total 15 %
+3%N
+5 % K2O
+total 18 %
+5 % P2O5
+5 % K2O
+total 18 %
+5 % P2O5
+5 % K2O
+total 18 %
+
+54
+
+Azote sous formes 1 à 4
+(art. 8)
+Oxyde de potassium soluble
+dans l’eau
+
+Teneur maximale en biuret:
+teneur en azote uréique ×
+0,026
+
+Azote sous formes 1 à 4 et 7
+(art. 8)
+Oxyde de potassium soluble
+dans l’eau
+
+Teneur maximale en biuret:
+teneur en (azote uréique +
+azote formaldéhyde urée) ×
+0,026
+
+Phosphate présentant les
+solubilités 1 à 8 (art. 9)
+Oxyde de potassium soluble
+dans l’eau
+
+Finesse de mouture selon
+art. 9, let. b
+
+Phosphate présentant les
+solubilités 1 à 10 (art. 9)
+Oxyde de potassium soluble
+dans l’eau
+
+Produit obtenu par voie
+chimique ou par dissolution dans l’eau, stable
+à la pression atmosphérique
+Produit obtenu par voie
+chimique ou par suspension dans l’eau
+
+Produit obtenu par voie
+chimique ou par mélange
+Produit obtenu par voie
+chimique ou par mélange
 
 916.171.1
 
@@ -5489,169 +5586,42 @@ Dispositions particulières
 
 3
 
-4
-
 5
 
 6
 
 7
 
-3%N
-
-Azote sous formes 1 à 9
-(art. 8)
-Oxyde de potassium soluble
-dans l’eau
-Oxyde de magnésium total
-
-Produit obtenu par voie
-chimique ou par mélange
-
-La mention des teneurs
-peut indiquer une teneur
-en calcium, évalué
-comme CaO, lorsque
-celle-ci est de 10 % au
-moins.
-
-760 Engrais NK avec
-magnésium
-
-770 Solution d’engrais NK
-*
-
-780 Solution d’engrais NK
-avec formaldéhyde
-urée
-
-810 Engrais PK
-*
-
-5 % K2O
-2 % MgO
-total 20 %
-3%N
-5 % K2O
-total 15 %
-3%N
-5 % K2O
-total 18 %
-5 % P2O5
-5 % K2O
-total 18 %
-
-55
-
-Azote sous formes 1 à 4
-(art. 8)
-Oxyde de potassium soluble
-dans l’eau
-
-Teneur maximale en biuret:
-teneur en azote uréique ×
-0,026
-
-Produit obtenu par voie
-chimique ou par dissolution dans l’eau, stable
-à la pression atmosphérique
-
-Azote sous formes 1 à 4 et 7
-(art. 8)
-Oxyde de potassium soluble
-dans l’eau
-
-Teneur maximale en biuret:
-teneur en (azote uréique +
-azote formaldéhyde urée) ×
-0,026
-
-Produit obtenu par voie
-chimique ou par suspension dans l’eau
-
-Phosphate présentant les
-solubilités 1 à 8 (art. 9)
-Oxyde de potassium soluble
-dans l’eau
-
-Finesse de mouture selon
-art. 6, al. 5
-
-Produit obtenu par voie
-chimique ou par mélange
-
-916.171.1
-
-Agriculture
-
-Engrais minéraux composés
-
-Annexe 1, partie 2
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités des
-(en pourcentages éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition; mode
-d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
-820 Engrais PK
-
-4
-
-5 % P2O5
-5 % K2O
-
-total 18 %
 825 Engrais PK,
 5 % P2O5
 enrobé ou partiellement
-5 % K2O
 enrobé
+5 % K2O
 total 18 %
 
 830 Engrais PK avec du
 carbonate de calcium
 
-56
+55
+
+4
 
 Phosphate présentant les
 solubilités 1 à 10 (art. 9)
 Oxyde de potassium soluble
 dans l’eau
 
-Produit obtenu par voie
-chimique ou par mélange
-
-Phosphate présentant les
-solubilités 1 à 10 (art. 9)
+Phosphate présentant la
+solubilité 8 (art. 9)
 Oxyde de potassium soluble
+10 % K2O
 dans l’eau
+40 % CaCO3 Carbonate de calcium
+
+10 % P2O5
+
+Chaux évaluée comme
+CaCO3
 
 Produit obtenu par voie
 chimique ou par mélange;
@@ -5672,21 +5642,9 @@ mélange, incorporation
 de carbonate de calcium, également à partir
 d’algues marines
 
-Phosphate présentant la
-solubilité 8 (art. 9)
-Oxyde de potassium soluble
-10 % K2O
-dans l’eau
-40 % CaCO3 Carbonate de calcium
-
-10 % P2O5
-
-Chaux évaluée comme
-CaCO3
-
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais minéraux composés
 
@@ -5747,7 +5705,7 @@ Produit obtenu par voie
 chimique ou par dissolution dans de l’eau
 
 Finesse de mouture selon
-art. 6, al. 5
+art. 9, let. b
 
 Produit obtenu par voie
 chimique ou par dissolution dans de l’eau
@@ -5776,7 +5734,7 @@ total 18 %
 5 % K2O
 total 18 %
 
-57
+56
 
 Phosphate présentant la
 solubilité 1 (art. 9)
@@ -5789,7 +5747,7 @@ dans l’eau
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais minéraux composés
 
@@ -5828,7 +5786,7 @@ Dispositions particulières
 7
 
 Finesse de mouture selon
-art. 6, al. 5
+art. 9, let. b
 
 Produit obtenu par voie
 chimique ou par dissolution dans de l’eau
@@ -5837,7 +5795,7 @@ chimique ou par dissolution dans de l’eau
 PK avec carbonate de
 calcium et de magnésium
 
-58
+57
 
 4
 
@@ -5848,16 +5806,17 @@ solubilités 1 à 3 (art. 9)
 5 % K2O
 Oxyde de potassium soluble
 dans l’eau
-Oxyde de magnésium total
 2 % MgO
+Oxyde de magnésium total
 10 % CaCO3 Carbonate de calcium
 total 18 %
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
-Annexe 1, partie 39
+Annexe 1,
+partie 3
 
 Engrais soumis à l’annonce obligatoire
 Engrais organiques et organo-minéraux
@@ -5867,17 +5826,12 @@ No
 
 Dénomination du type
 
-Annexe 1, partie 3
-Teneurs
-minimales (en
-pourcentages de
-poids)
-
 1
 
 2
 
-3
+Annexe 1, partie 3
+Teneurs
 
 Composants déterminant
 le type, formes et solubilités
@@ -5891,6 +5845,8 @@ d’obtention
 
 Dispositions particulières
 
+3
+
 4
 
 5
@@ -5899,51 +5855,64 @@ Dispositions particulières
 
 7
 
+minimales (en
+pourcentages de
+poids)
+
 1.
 Engrais organiques et organo-minéraux simples
+Matière organique
 10 % MO
-910 Engrais azoté, phosMatière organique
-phatique ou potassique
-3 % N ou
+910 Engrais azoté, phosphatique ou potassique
 Azote total
+3 % N ou
 organique
-3 % P2O5
 Phosphate total
+3 % P2O5
 ou
 Oxyde de potassium
 3 % K2O
 soluble dans l’eau
-10 % MO
 911 Engrais azoté, phosMatière organique
+10 % MO
+Azote total
 phatique ou potassique
 3 % N ou
-Azote total
+Phosphate total
 organo-minéral
 3 % P2O5
-Phosphate total
 ou
 Oxyde de potassium
 3 % K2O
 soluble dans l’eau
+915 Engrais azoté organi10 % MO
+Matière organique
+que avec peptides et
+14 % Nam
+Azote aminé
+acides aminés
 
-9
-
-59
+58
 
 Lors de l’adjonction d’azote sous
 les formes 6 à 8, celles-ci doivent
-représenter 1/3 de l’azote total.
+représenter ¼ de l’azote total
 
-Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5847).
+Azote évalué comme azote
+aminé
 
 Lors de l’adjonction de
 phosphate minéral, les
-indications visées à l’art. 6,
-al. 5, doivent être respectées.
+indications visées à l’art. 9
+doivent être respectées
+Peptides et acides
+aminés; hydrolyse des
+protéines animales,
+séchage
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais organiques et organo-minéraux
 No
@@ -5976,27 +5945,6 @@ Dispositions particulières
 
 7
 
-915 Engrais azoté organique avec peptides et
-acides aminés
-
-10 % MO
-14 % N
-
-Matière organique
-Azote fixé
-organiquement
-
-Azote évalué comme azote total
-
-Peptides et acides
-aminés; hydrolyse des
-protéines animales,
-séchage
-
-920 Solution d’engrais
-azotée, phosphatique
-ou potassique organique
-
 10 % MO
 3 % N ou
 3 % P2O5
@@ -6015,6 +5963,11 @@ Matière organique
 Azote total
 Phosphate soluble dans
 l’eau
+Oxyde de potassium
+soluble dans l’eau
+Matière organique
+Azote total
+Phosphate total
 
 pourcentages de
 poids)
@@ -6022,6 +5975,10 @@ poids)
 1
 
 2
+
+920 Solution d’engrais
+azotée, phosphatique
+ou potassique organique
 
 921 Solution d’engrais
 azotée, phosphatique
@@ -6036,7 +5993,17 @@ ou
 922 Engrais azoté, phosphatique ou potassique
 organique en suspension
 
-60
+10 % MO
+3 % N ou
+3 % P2O5
+ou
+3 % K2O
+
+923 Engrais azoté, phosphatique ou potassique
+organo-minéral en
+suspension
+
+59
 
 10 % MO
 3 % N ou
@@ -6054,12 +6021,17 @@ soluble dans l’eau
 
 Lors de l’adjonction de
 phosphate minéral, les
+indications visées à l’art. 9
+doivent être respectées
+
+Lors de l’adjonction de
+phosphate minéral, les
 indications visées à l’art. 6,
-al. 5, doivent être respectées.
+al. 5, doivent être respectées
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais organiques et organo-minéraux
 No
@@ -6093,14 +6065,34 @@ Dispositions particulières
 7
 
 10 % MO
-3 % N ou
-3 % P2O5
-ou
-3 % K2O
+8 % Nam
+
+Matière organique
+Azote aminé
+
+Azote évalué comme azote
+aminé
+
+10 % MO
+8%N
 
 Matière organique
 Azote total
-Phosphate total
+
+Azote évalué comme azote total,
+teneur minimale en azote aminé
+5 % Nam
+
+Peptides et acides
+aminés; hydrolyse des
+protéines animales ou
+végétales
+Peptides et acides
+aminés; hydrolyse des
+protéines animales ou
+végétales avec adjonction de chlorure
+d’ammonium ou de
+sulfate d’ammonium
 
 pourcentages de
 poids)
@@ -6109,37 +6101,14 @@ poids)
 
 2
 
-923 Engrais azotée, phosphatique ou potassique
-organo-minérale en
-suspension
-
-10 % MO
 924 Solution d’engrais
 azotée organique avec
-8%N
 peptides et acides
 aminés
 925 Solution d’engrais
-10 % MO
-azotée organo-minérale
-8%N
-avec peptides et acides
+azoté organique avec
+peptides et acides
 aminés
-
-Oxyde de potassium
-soluble dans l’eau
-Matière organique
-Azote fixé
-organiquement
-
-Azote évalué comme azote total
-
-Matière organique
-Azote fixé organiquement
-
-Azote évalué comme azote total,
-teneur minimale en azote aminé
-5%N
 
 2.
 Engrais organiques et organo-minéraux composés
@@ -6154,128 +6123,27 @@ Oxyde de potassium
 1 % K2O
 soluble dans l’eau
 total 3 %
-
-61
-
-En cas d’adjonction de
-phosphate minéral, les
-indications visées à l’art. 9,
-doivent être respectées.
-Peptides et acides
-aminés; hydrolyse des
-protéines animales ou
-végétales
-Peptides et acides
-aminés; hydrolyse des
-protéines animales ou
-végétales avec adjonction de chlorure
-d’ammonium ou de
-sulfate d’ammonium
-
-916.171.1
-
-Agriculture
-
-Engrais organiques et organo-minéraux
-No
-
-Dénomination du type
-
-Annexe 1, partie 3
-Teneurs
-minimales (en
-pourcentages de
-poids)
-
-1
-
-2
-
-3
-
 941 Engrais organo-minéral 10 % MO
-2%N
-2 % P2O5
-2 % K2O
-942 Engrais organique
-composé
-
-Composants déterminant
-le type, formes et solubilités
-des éléments fertilisants
-
-Evaluation;
-autres exigences
-
-Composition; mode
-d’obtention
-
-Dispositions particulières
-
-4
-
-5
-
-6
-
-7
-
 Matière organique
+2%N
 Azote total
+2 % P2O5
 Phosphate total
+2 % K2O
 Oxyde de potassium
 soluble dans l’eau
-
-Len cas d’adjonction d’azote sous
-les formes 6 à 8, celles-ci doivent
-représenter ⅓ de l’azote total
-
-total 6 %
-Matière organique
-10 % MO
-3 % de chaque Azote total
-élément
-Phosphate total
-fertilisant
-majeur allé- Oxyde de potassium
-soluble dans l’eau
-gué;
 total 6 %
 
-943 Engrais organo-minéral 10 % MO
-Matière organique
-composé
-6 % de chaque Azote total
-élément
-Phosphate total
-fertilisant
-majeur allé- Oxyde de potassium
-soluble dans l’eau
-gué;
-total 10 %
-
-62
+60
 
 Lors de l’adjonction d’azote sous
 les formes 6 à 8, celles-ci doivent
-représenter 1/3 de l’azote total.
+représenter ¼ de l’azote total
 
-En cas d’adjonction de
+Lors de l’adjonction de
 phosphate minéral, les
-indications visées à l’art. 9,
-doivent être respectées.
-Il est également possible
-d’utiliser comme dénomination du type d’engrais
-«engrais minéral composé à
-dominante, suivie de
-l’indication du ou des
-éléments fertilisants majeurs»
-Il est également possible
-d’utiliser comme dénomination du type d’engrais
-«engrais minéral composé à
-dominante, suivie de
-l’indication du ou des
-éléments fertilisants majeurs»
+indications visées à l’art. 9
+doivent être respectées
 
 916.171.1
 
@@ -6313,25 +6181,116 @@ Dispositions particulières
 7
 
 10 % MO
-3%N
-3 % P2O5
-3 % K2O
+3 % de
+chaque élément fertilisant majeur
+allégué;
+total 5 %
 
 Matière organique
 Azote total
 Phosphate total
 Oxyde de potassium
 soluble dans l’eau
+
+943 Engrais organo-minéral 10 % MO
+composé
+6 % de
+chaque élément fertilisant majeur
+allégué;
+total 10 %
+
 Matière organique
 Azote total
 Phosphate total
 Oxyde de potassium
 soluble dans l’eau
+
+944 Solution d’engrais
+organique
+
 Matière organique
 Azote total
-Phosphate total
+Phosphate soluble dans
+l’eau
 Oxyde de potassium
 soluble dans l’eau
+
+pourcentages de
+poids)
+
+1
+
+2
+
+942 Engrais organique
+composé
+
+10 % MO
+1%N
+1 % P2O5
+1 % K2O
+total 3 %
+
+61
+
+Lors de l’adjonction d’azote sous
+les formes 6 à 8, celles-ci doivent
+représenter ¼ de l’azote total
+
+Il est également possible
+d’utiliser comme dénomination du type d’engrais
+«engrais organique composé
+à dominante, suivie de
+l’indication du ou des
+éléments fertilisants
+majeurs»
+Il est également possible
+d’utiliser comme dénomination du type d’engrais
+«engrais organo-minéral
+composé à dominante, suivie
+de l’indication du ou des
+éléments fertilisants majeurs»
+
+916.171.1
+
+Production agricole
+
+Engrais organiques et organo-minéraux
+No
+
+Dénomination du type
+
+Annexe 1, partie 3
+Teneurs
+minimales (en
+
+Composants déterminant
+le type, formes et solubilités
+des éléments fertilisants
+
+Evaluation;
+autres exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+3
+
+4
+
+5
+
+6
+
+7
+
+10 % MO
+1%N
+1 % P2O5
+1 % K2O
+
 Matière organique
 Azote total
 Phosphate total
@@ -6345,8 +6304,92 @@ poids)
 
 2
 
+945 Engrais organique en
+suspension
+
+946 Solution d’engrais
+organo-minérale
+
+total 3 %
+10 % MO
+2%N
+2 % P2O5
+2 % K2O
+
+total 6 %
+947 Engrais organo-minéral 10 % MO
+en suspension
+2%N
+2 % P2O5
+2 % K2O
 951 Engrais organique
 NPK, NP, NK ou PK
+
+62
+
+total 6 %
+10 % MO
+3%N
+3 % P2O5
+3 % K2O
+
+Matière organique
+Azote total
+Phosphate soluble dans
+l’eau
+Oxyde de potassium
+soluble dans l’eau
+
+Lors de l’adjonction d’azote sous
+les formes 6 à 8, celles-ci doivent
+représenter 1/4 de l’azote total.
+
+Lors de l’adjonction de
+phosphate minéral, les
+indications visées à l’art. 9
+doivent être respectées
+
+Matière organique
+Azote total
+Phosphate total
+Oxyde de potassium
+soluble dans l’eau
+
+Lors de l’adjonction d’azote sous
+les formes 6 à 8, celles-ci doivent
+représenter 1/4 de l’azote total.
+
+Lors de l’adjonction de
+phosphate minéral, les
+indications visées à l’art. 9
+doivent être respectées
+
+Matière organique
+Azote total
+Phosphate total
+Oxyde de potassium
+soluble dans l’eau
+
+916.171.1
+
+O sur le Livre des engrais
+
+Engrais organiques et organo-minéraux
+No
+
+Dénomination du type
+
+Annexe 1, partie 3
+Teneurs
+minimales (en
+pourcentages de
+poids)
+
+1
+
+2
+
+3
 
 952 Engrais organo-minéral 10 % MO
 NPK, NP, NK ou PK
@@ -6371,20 +6414,16 @@ NP, NK ou PK
 3 % P2O5
 3 % K2O
 
+955 Engrais organique
+NPK, NP, NK ou PK
+en suspension
+
 63
 
-916.171.1
-
-Agriculture
-
-Engrais organiques et organo-minéraux
-No
-
-Dénomination du type
-
-Annexe 1, partie 3
-Teneurs
-minimales (en
+10 % MO
+3%N
+3 % P2O5
+3 % K2O
 
 Composants déterminant
 le type, formes et solubilités
@@ -6398,8 +6437,6 @@ d’obtention
 
 Dispositions particulières
 
-3
-
 4
 
 5
@@ -6408,11 +6445,6 @@ Dispositions particulières
 
 7
 
-10 % MO
-3%N
-3 % P2O5
-3 % K2O
-
 Matière organique
 Azote total
 Phosphate total
@@ -6420,29 +6452,38 @@ Oxyde de potassium
 soluble dans l’eau
 Matière organique
 Azote total
-Phosphate total
+Phosphate soluble dans
+l’eau
 Oxyde de potassium
 soluble dans l’eau
-Matière organique;
+Matière organique
+Azote total
+Phosphate soluble dans
+l’eau
+Oxyde de potassium
+soluble dans l’eau
+Matière organique
 Azote total
 Phosphate total
 Oxyde de potassium
 soluble dans l’eau
 
-Matière organique évaluée
-comme perte au feu;
-azote évalué comme azote total,
-au moins 30 % de l’azote indiqué
-doit être lié organiquement;
-phosphate évalué comme P2O5
-total; potasse évaluée comme
-K2O soluble dans l’eau
+Lors de l’adjonction d’azote sous
+les formes 6 à 8, celles-ci doivent
+représenter 1/4 de l’azote total.
 
-Traitement du lisier par
-déshydratation et
-séchage, avec adjonction d’engrais minéraux, également lignine
-ou poudre de roche
+916.171.1
 
+Production agricole
+
+Engrais organiques et organo-minéraux
+No
+
+Dénomination du type
+
+Annexe 1, partie 3
+Teneurs
+minimales (en
 pourcentages de
 poids)
 
@@ -6450,9 +6491,7 @@ poids)
 
 2
 
-955 Engrais organique
-NPK, NP, NK ou PK
-en suspension
+3
 
 956 Engrais organo-minéral 10 % MO
 NPK, NP, NK ou PK
@@ -6463,6 +6502,8 @@ en suspension
 970 Engrais mélangé à base
 de tourbe avec adjonction d’un ou de plusieurs éléments fertilisants majeurs (azote,
 phosphore ou potassium)
+980 Guano d’oiseaux
+(guano véritable)
 
 30 % MO
 1 % de
@@ -6471,59 +6512,16 @@ chaque
 fertilisant
 majeur
 incorporé
-
-980 Guano d’oiseaux
-(guano véritable)
-
 6%N
 12 % P2O5
 2 % K2O
 
-64
-
-Azote total;
-phosphate total;
-potasse totale
-
-Produit moulu à base
-d’excréments séchés
-naturellement,
-d’oiseaux mangeant
-des poissons et év. de
-cadavres isolés
-d’oiseaux
-
-La provenance doit être
-déclarée (par ex. guano du
-Pérou).
-
-916.171.1
-
-O sur le Livre des engrais
-
-Engrais organiques et organo-minéraux
-No
-
-Dénomination du type
-
-Annexe 1, partie 3
-Teneurs
-minimales (en
-pourcentages de
-poids)
-
-1
-
-2
-
 981 Guano désagrégé
-
-65
-
-3
 
 7%N
 9 % P2O5
+
+64
 
 Composants déterminant
 le type, formes et solubilités
@@ -6545,20 +6543,58 @@ Dispositions particulières
 
 7
 
-Guano naturel désagrégé par des acides
+Matière organique évaluée
+comme perte au feu;
+azote évalué comme azote total
+sans considérer l’azote de la
+tourbe; phosphate évalué comme
+P2O5 total; potasse évaluée
+comme K2O soluble dans l’eau
 
-Le matériel de base doit être
-déclaré.
+Traitement de tourbe
+avec adjonction
+d’engrais minéraux
+
+Matière organique
+Azote total
+Phosphate total
+Oxyde de potassium
+soluble dans l’eau
+Matière organique;
+Azote total
+Phosphate total
+Oxyde de potassium
+soluble dans l’eau
+Azote total;
+phosphate total;
+potasse totale
 
 Azote total;
 phosphate soluble dans
 l’eau
 
+Produit moulu à base
+d’excréments séchés
+naturellement,
+d’oiseaux mangeant
+des poissons et év. de
+cadavres isolés
+d’oiseaux
+Guano naturel désagrégé par des acides
+
+La provenance doit être
+déclarée (par ex. guano du
+Pérou).
+
+Le matériel de base doit être
+déclaré.
+
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
-Annexe 1, partie 410
+Annexe 1,
+partie 4
 
 Dispositions générales
 Les types d’engrais marqués d’un astérisque (*) peuvent être désignés comme engrais CE.
@@ -6566,72 +6602,61 @@ Les types d’engrais marqués d’un astérisque (*) peuvent être désignés c
 Engrais avec oligo-éléments fertilisants
 Par oligo-éléments fertilisants composés, on entend des composés dans lesquels le métal est présent sous l’une des formes de chélation ou formation de complexes suivantes.
 1. Chélateurs:
-Acide ou sels de sodium, potassium ou ammonium de:
-EDTA
-HEEDTA
-DTPA
-EDDHA [o,o]
-EDDHA [o,p]
-EDDCHA
-EDDHMA[o,o]
-EDDHMA [o,p]
+Acide ou sels de sodium, de potassium ou d’ammonium de:
 EDDHSA
+
+N, N’-di [(2-hydroxy-5-sulfophényl) acétate] et ses produits de condensation
+
+IDHA
+HBED
 TMHBED1
 NTA1
 
-Ethylènediaminetétraacétate
-C10H16O8N2
-2-hydroxyéthyléthylènediaminetriacétate
-C10H18O7N2
-Diéthylènetriaminepentaacétate
-C14H23O10N3
-Ethylènediamine-N, N’-di [(ortho-hydroxyphényl) acétate]
-C18H20O6N2
-Ethylènediamine-N-[(ortho-hydroxyphényl) acétate]- N’-[(para-hydroxyphényl) acétate]
-C18H20O6N2
-Ethylènediamine-N, N’-di [(5-carboxy-2-hydroxyphényl) acétate]
-C20H20O10N2
-Ethylènediamine-N, N’-di [(ortho-hydroxyméthylphényl) acétate]
-C20H24O6N2
-Ethylènediamine-N-[(ortho-hydroxy-méthylphényl) acétate]- N’-[(para-hydroxy-méthylphényl) acétate] C20H24O6N2
-N, N’-di [(2-hydroxy-5-sulfophényl) acétate] et ses produits de condensation
-C18H20O12S2 + n*
-(C12H14O8N2S)
+Acide iminodisuccinique
+N, N’-di(2-hydroxybenzyl)-éthylènediamine-N, N’diacétate
 Acide triméthylène diamino-N, N-bis-(O-hydroxybenzyl)-N, N-diacétique
-C21H26O6N2
 Acide nitrilotriacétique
-C6H9O6N
 
 1
 
-concerne les engrais CE
+65
 
-10
+ne concerne pas les engrais CE
 
-Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5847).
-
-66
+C18H20O12S2 + n*
+(C12H14O8N2S)
+C8H11O8N
+C20H24N2O6
+C21H26O6N2
+C6H9O6N
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 2. Autres formateurs de complexes:
+Les agents complexants suivants ne sont autorisés que dans des produits destinés à la fertigation et/ou à l’application foliaire, à l’exception du
+lignosulfonate de zinc, du lignosulfonate de fer, du lignosulfonate de cuivre et du lignosulfonate de manganèse, qui peuvent être appliqués directement au sol.
+Acide ou sels de sodium, de potassium ou d’ammonium de:
+LS
 HEDPA2
 Acide citrique2
 2
 
-67
+66
 
+Acide Lignosulfonique
 acide organophosphorique (acide 1-hydroxy-éthylidène-1, 1-diphosphorique)
 
 ne concerne pas les engrais CE
 
+–
 C2H8O7P2
+C6H8O7
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Exigences concernant les divers types d’engrais
 Engrais avec oligo-éléments fertilisants
@@ -6698,8 +6723,7 @@ l’eau.
 
 Engrais minéraux simples et composés
 Adjonction d’oligo-éléments aux engrais des types mentionnés dans les parties 1 et 2
-1010 Dénomination du type
-a. Terres ouvertes et
+1010 Dénomination du type a. Terres ouvertes et
 Oligo-éléments évalués
 d’engrais concerné,
 surfaces herbagères
@@ -6736,11 +6760,11 @@ application foliaire
 0,001 % Mo
 0,002 % Zn
 
-68
+67
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais avec oligo-éléments fertilisants
 
@@ -6783,8 +6807,7 @@ Dispositions particulières
 
 Engrais organiques et engrais organo-minéraux
 Adjonction d’oligo-éléments fertilisants aux engrais des types mentionnés dans la partie 3
-1011 Dénomination du type
-0,01 % B
+1011 Dénomination du type 0,01 % B
 Oligo-éléments évalués
 d’engrais, sauf pour les 0,01 % Cu
 comme teneur totale
@@ -6801,8 +6824,7 @@ ou «avec» et la dénomination des oligoéléments ou leur
 symbole chimique dans
 le même ordre que la
 colonne 2
-1012 Dénomination du type
-0,01 % B
+1012 Dénomination du type 0,01 % B
 Oligo-éléments évalués
 d’engrais mélangé à
 0,01 % Fe, ou
@@ -6815,7 +6837,7 @@ symbole chimique dans
 le même ordre que la
 colonne 2
 
-69
+68
 
 Comme dans les
 articles correspondants: adjonction
@@ -6829,7 +6851,7 @@ fertilisants
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais avec oligo-éléments fertilisants
 
@@ -6913,6 +6935,12 @@ soluble dans l’eau
 Bore évalué comme B
 soluble dans l’eau
 
+1060 Engrais boraté en
+solution
+*
+
+2%B
+
 Bore soluble dans
 l’eau
 
@@ -6921,14 +6949,9 @@ soluble dans l’eau
 
 Engrais à oligo-éléments fertilisants
 
-1060 Engrais boraté en
-solution
-*
-
-70
+69
 
 14 % B
-2%B
 
 Issus de la réaction
 de l’acide borique
@@ -6945,6 +6968,125 @@ d’acide borique
 
 916.171.1
 
+Production agricole
+
+Engrais avec oligo-éléments fertilisants
+
+Annexe 1, partie 4
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants détermiminimales
+nant, le type, formes et
+(en pourcentages de poids) solubilités des éléments
+fertilisants
+
+Indications concernant
+l’évaluation des éléments
+fertilisants; autres exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Bore total
+Bore soluble dans
+l’eau si présent
+
+Bore évalué comme B
+total
+
+Suspension d’acide
+borique, de borate
+de sodium, de
+borate de calcium
+et/ou de boréthanolamine dans l’eau
+
+La dénomination doit comporter le
+nom des composants présents
+
+Cobalt soluble dans
+l’eau
+
+Cobalt évalué comme Co
+soluble dans l’eau; au
+moins 80 % de la teneur
+déclarée en Co sous forme
+de chélate
+
+Produit soluble
+dans l’eau contenant du cobalt
+combiné chimiquement avec
+un/des chélateur(s)
+Produit soluble
+dans l’eau contenant du cobalt
+combiné chimiquement avec un
+agent complexant
+autorisé
+Sel de cobalt
+
+1070 Suspension d’engrais
+boraté
+*
+
+2%B
+
+2.
+Engrais contenant du cobalt
+1110 Chélate de cobalt
+5 % Co
+*
+
+1115 Complexe de cobalt
+*
+
+5 % Co
+
+Cobalt soluble dans
+l’eau
+Cobalt total complexé
+
+Cobalt évalué comme Co
+soluble dans l’eau; au
+moins 80 % de la teneur
+déclarée sous forme
+complexée
+
+1120 Sel de cobalt
+*
+
+19 % Co
+
+Cobalt soluble dans
+l’eau
+
+Cobalt évalué comme Co
+soluble dans l’eau
+
+70
+
+L’anion du sel doit être déclaré.
+
+916.171.1
+
 O sur le Livre des engrais
 
 Engrais avec oligo-éléments fertilisants
@@ -6984,111 +7126,24 @@ Dispositions particulières
 
 7
 
-Bore soluble dans
-l’eau
-
-Bore évalué comme B
-soluble dans l’eau
-
-Suspension de
-boréthanolamine,
-de borate de
-sodium ou d’acide
-borique dans l’eau
-
 Cobalt soluble dans
 l’eau
 
 Cobalt évalué comme Co
-soluble dans l’eau; au
-moins 80 % de la teneur
-déclarée en Co sous forme
-de chélate
-Cobalt évalué comme Co
-soluble dans l’eau
-Cobalt évalué comme Co
-soluble dans l’eau
-
-Chélate de cobalt
-
-1070 Engrais boraté en
-suspension
-*
-
-2%B
-
-2.
-Engrais contenant du cobalt
-1110 Chélate de cobalt
-2 % Co
-*
-
-1120 Sel de cobalt
-*
-1130 Solution d’engrais au
-cobalt
-*
-
-71
-
-19 % Co
-2 % Co
-
-Cobalt soluble dans
+soluble dans l’eau; si un
+sel de Co est mélangé
+avec un complexe de Co,
+la fraction complexée doit
+au moins représenter
+40 % du Co soluble dans
 l’eau
-Cobalt soluble dans
-l’eau
-
-Sel de cobalt
-
-L’anion du sel doit être déclaré.
 
 Dissolution dans
-L’anion du sel doit être déclaré.
-l’eau de sel de
-cobalt ou de sel ou
-de chélate de cobalt
+l’eau de sel, de
+chélate ou de
+complexe de cobalt
 
-916.171.1
-
-Agriculture
-
-Engrais avec oligo-éléments fertilisants
-
-Annexe 1, partie 4
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants détermiminimales
-nant, le type, formes et
-(en pourcentages de poids) solubilités des éléments
-fertilisants
-
-Indications concernant
-l’évaluation des éléments
-fertilisants; autres exigences
-
-Composition; mode
-d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
+L’anion du sel doit être déclaré
 
 Cuivre
 
@@ -7098,20 +7153,11 @@ finesse de mouture:
 98 % passant au tamis de
 0,063 mm
 
-Mélange de sel de
-cuivre, oxyde de
-cuivre, hydroxyde
-de cuivre ou
-chélate de cuivre,
-également adjonction de substance
-de support irréprochable
-Chélate de cuivre
+1130 Solution d’engrais à
+base de cobalt
+*
 
-La teneur en cuivre soluble dans
-l’eau peut être déclarée lorsqu’elle
-représente un quart au moins de la
-teneur totale. La composition selon
-la colonne 6 doit être déclarée.
+2 % Co
 
 3.
 Engrais contenant du cuivre
@@ -7123,45 +7169,35 @@ cuivre
 1220 Chélate de cuivre
 *
 
-9 % Cu
+71
 
-1230 Sel de cuivre
-*
+5 % Cu
 
-20 % Cu
-
-1240 Hydroxyde de cuivre
-*
-
-45 % Cu
-
-72
-
-Cuivre soluble dans Cuivre évalué comme Cu
+Mélange de sel de
+cuivre, oxyde de
+cuivre, hydroxyde
+de cuivre ou
+chélate de cuivre,
+également adjonction de substance
+de support irréprochable
+Cuivre soluble dans Cuivre évalué comme Cu Produit soluble
 l’eau
 soluble dans l’eau; au
-moins 80 % de la teneur
-déclarée en Cu sous forme
-de chélate
-Cuivre soluble dans Cuivre évalué comme Cu Sel de cuivre
-l’eau
-soluble dans l’eau
-Cuivre
+dans l’eau contemoins 80 % de la teneur
+nant du cuivre
+déclarée en Cu sous forme combiné chimide chélate
+quement avec
+un/des chélateur(s)
 
-Cuivre évalué comme
-teneur totale;
-finesse de mouture:
-98 % passant au tamis de
-0,063 mm
-
-Hydroxyde de
-cuivre
-
-L’anion du sel doit être déclaré.
+La teneur en cuivre soluble dans
+l’eau peut être déclarée lorsqu’elle
+représente un quart au moins de la
+teneur totale. La composition selon
+la colonne 6 doit être déclarée.
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Engrais avec oligo-éléments fertilisants
 
@@ -7199,6 +7235,49 @@ Dispositions particulières
 6
 
 7
+
+Produit soluble
+dans l’eau contenant du cuivre
+combiné chimiquement avec un
+agent complexant
+autorisé
+Sel de cuivre
+
+L’anion du sel doit être déclaré.
+
+1225 Complexe de cuivre
+*
+
+5 % Cu
+
+Cuivre soluble dans
+l’eau
+Cuivre total complexé
+
+Cuivre évalué comme Cu
+soluble dans l’eau; la
+fraction complexée doit
+au moins représenter
+80 % du Cu soluble dans
+l’eau
+
+1230 Sel de cuivre
+*
+
+20 % Cu
+
+Cuivre soluble dans
+l’eau
+
+Cuivre évalué comme Cu
+soluble dans l’eau
+
+1240 Hydroxyde de cuivre
+*
+
+45 % Cu
+
+Cuivre
 
 1250 Oxyde de cuivre
 *
@@ -7213,73 +7292,37 @@ cuivre
 
 50 % Cu
 
-1252 Oxychlorure de cuivre
-en suspension
-*
+Cuivre
 
-17 % Cu
+Cuivre évalué comme
+teneur totale;
+finesse de mouture:
+98 % passant au tamis de
+0,063 mm
+Cuivre évalué comme
+teneur totale;
+finesse de mouture:
+98 % passant au tamis de
+0,063 mm
+Cuivre évalué comme
+teneur totale;
+finesse de mouture:
+98 % passant au tamis de
+0,063 mm
 
-1260 Solution d’engrais au
+72
+
+Hydroxyde de
 cuivre
-*
-
-3 % Cu
-
-4.
-Engrais contenant du fer
-1310 Chélate de fer
-5 % Fe
-*
-
-73
-
-Cuivre évalué comme
-teneur totale;
-finesse de mouture:
-98 % passant au tamis de
-0,063 mm
-Cuivre
-Cuivre évalué comme
-teneur totale;
-finesse de mouture:
-98 % passant au tamis de
-0,063 mm
-Cuivre
-Cuivre évalué comme
-teneur totale;
-finesse de mouture:
-98 % passant au tamis de
-0,063 mm
-Cuivre soluble dans Cuivre évalué comme Cu
-l’eau
-soluble dans l’eau
 
 Oxyde de cuivre
-
-Fer soluble dans
-l’eau
-
-Chélate de fer
-
-Fer évalué comme Fe
-soluble dans l’eau; au
-moins 80 % de la teneur
-déclarée en Fe sous forme
-de chélate
 
 Oxychloride de
 cuivre
 
-Mise en suspension
-d’oxychloride de
-cuivre
-Dissolution de sel
-ou de chélate de
-cuivre dans l’eau
-
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Engrais avec oligo-éléments fertilisants
 
@@ -7318,6 +7361,140 @@ Dispositions particulières
 
 7
 
+1252 Suspension d’engrais à
+base de cuivre
+*
+
+17 % Cu
+
+Cuivre
+Cuivre soluble dans
+l’eau si présent
+
+Cuivre évalué comme
+teneur totale
+
+L’anion du sel doit être déclaré
+
+1260 Solution d’engrais à
+base de cuivre
+*
+
+2 % Cu
+
+Cuivre soluble dans Cuivre évalué comme Cu
+l’eau
+soluble dans l’eau;
+si un sel de Cu est mélangé avec un complexe de
+Cu, la fraction complexée
+doit au moins représenter
+40 % du Cu soluble dans
+l’eau
+
+Mise en suspension
+de sel, d’oxyde,
+d’hydroxyde, de
+chélate et/ou
+d’oxychloride de
+cuivre
+Dissolution de sel
+et/ou de chélate ou
+de complexe de
+cuivre dans l’eau
+
+4.
+Engrais contenant du fer
+1310 Chélate de fer
+5 % Fe
+*
+
+73
+
+Fer soluble dans
+l’eau
+
+Fer évalué comme Fe
+soluble dans l’eau; au
+moins 80 % de la teneur
+déclarée en Fe sous forme
+de chélate
+
+Produit soluble
+dans l’eau contenant du fer combiné chimiquement
+avec un/des chélateur(s)
+
+L’anion du sel doit être déclaré
+
+916.171.1
+
+Production agricole
+
+Engrais avec oligo-éléments fertilisants
+
+Annexe 1, partie 4
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants détermiminimales
+nant, le type, formes et
+(en pourcentages de poids) solubilités des éléments
+fertilisants
+
+Indications concernant
+l’évaluation des éléments
+fertilisants; autres exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Produit soluble
+dans l’eau contenant du fer combiné chimiquement
+avec un agent
+complexant autorisé
+Sel ferreux (fer II)
+
+L’anion du sel doit être déclaré.
+
+1315 Complexe de fer
+*
+
+5 % Fe
+
+Fer soluble dans
+l’eau
+Fer total complexé
+
+Fer évalué comme Fe
+soluble dans l’eau; la
+fraction complexée doit
+être au moins de 80 % du
+Fe soluble dans l’eau
+
+1320 Sel de fer
+*
+1330 Solution d’engrais
+à base de fer
+*
+
 12 % Fe
 
 Fer soluble dans
@@ -7325,21 +7502,82 @@ l’eau
 Fer soluble dans
 l’eau
 
+1340 Suspension d’engrais à
+base de fer
+
+5 % Fe
+
 Fer évalué comme Fe
 soluble dans l’eau
 Fer évalué comme Fe
-soluble dans l’eau
-
-Sel ferreux (fer II)
-
-L’anion du sel doit être déclaré.
-
-Fer
-
+soluble dans l’eau;
+si un sel de Fe est mélangé avec un complexe de
+Fe, la fraction complexée
+doit au moins représenter
+40 % du Fe soluble dans
+l’eau
 Fer évalué comme teneur
 totale, au moins
 2 % du fer soluble dans
 l’eau
+
+74
+
+2 % Fe
+
+Fer
+
+Dissolution de sel
+et/ou de chélate ou
+de complexe de fer
+dans l’eau
+
+Transformation de
+sels de fer par
+l’acide phosphorique
+
+L’anion du sel doit être déclaré
+
+916.171.1
+
+O sur le Livre des engrais
+
+Engrais avec oligo-éléments fertilisants
+
+Annexe 1, partie 4
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants détermiminimales
+nant, le type, formes et
+(en pourcentages de poids) solubilités des éléments
+fertilisants
+
+Indications concernant
+l’évaluation des éléments
+fertilisants; autres exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
 
 Manganèse soluble
 dans l’eau
@@ -7349,25 +7587,22 @@ Mn soluble dans l’eau; au
 moins 80 % de la teneur
 déclarée en Mn sous
 forme de chélate
-Manganèse évalué comme
-teneur totale
-
-1320 Sel de fer
-*
-1330 Solution d’engrais à
-base de fer
-*
-1340 Suspension d’engrais à
-base de fer
-
-2 % Fe
-5 % Fe
 
 5.
 Engrais contenant du manganèse
 1410 Chélate de manganèse
 5 % Mn
 *
+
+1415 Complexe de manganèse
+*
+
+5 % Mn
+
+Manganèse soluble
+dans l’eau
+Manganèse total
+complexé
 
 1420 Engrais à base de
 manganèse
@@ -7385,32 +7620,164 @@ Manganèse
 Manganèse soluble
 dans l’eau
 
-74
+1440 Oxyde de manganèse
+*
 
+40 % Mn
+
+Manganèse
+
+75
+
+Produit soluble
+dans l’eau contenant du manganèse
+combiné chimiquement avec
+un/des chélateur(s)
+Manganèse évalué comme Produit soluble
+Mn soluble dans l’eau; la dans l’eau contefraction complexée doit
+nant du manganèse
+au moins représenter
+combiné chimi80 % du Mn soluble dans quement avec un
+l’eau
+agent complexant
+autorisé
+Manganèse évalué comme Mélange de sel et
+teneur totale
+d’oxyde de
+manganèse
 Manganèse évalué comme
 manganèse soluble dans
 l’eau
-
-Dissolution de sel
-ou de chélate de fer
-dans l’eau
-Transformation de
-sels de fer par
-l’acide phosphorique
-Chélate de
+Manganèse évalué comme Oxyde de
+teneur totale;
 manganèse
-
-Le chélateur et la teneur sous forme
-de chélate doivent être déclarés.
-
-Mélange de sel et
-d’oxyde de
-manganèse
+finesse de mouture:
+80 % passant au tamis de
+0,063 mm
 
 La teneur en manganèse soluble
 dans l’eau peut être déclarée lorsqu’elle compte pour le quart au
 moins de la teneur totale.
 L’anion du sel doit être déclaré.
+
+916.171.1
+
+Production agricole
+
+Engrais avec oligo-éléments fertilisants
+
+Annexe 1, partie 4
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants détermiminimales
+nant, le type, formes et
+(en pourcentages de poids) solubilités des éléments
+fertilisants
+
+Indications concernant
+l’évaluation des éléments
+fertilisants; autres exigences
+
+Composition; mode
+d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Manganèse évalué comme
+Mn soluble dans l’eau;
+si un sel de Mn est mélangé avec un complexe
+de Mn, la fraction complexée doit au moins
+représenter 40 % du Mn
+soluble dans l’eau
+Manganèse évalué comme
+teneur totale
+
+Dissolution de sel
+et/ou de chélate ou
+de complexe de
+manganèse dans
+l’eau
+
+L’anion du sel doit être déclaré
+
+Mise en suspension
+de sel, de chélate
+et/ou d’oxyde de
+manganèse dans
+l’eau
+
+L’anion du sel doit être déclaré
+
+1450 Solution d’engrais à
+base de manganèse
+*
+
+2 % Mn
+
+Manganèse soluble
+dans l’eau
+
+1460 Suspension d’engrais à
+base de manganèse
+*
+
+17 % Mn
+
+Manganèse
+Manganèse soluble
+dans l’eau si
+présent
+
+6.
+Engrais contenant du molybdène
+1510 Engrais à base de
+35 % Mo
+molybdène
+*
+1520 Molybdate de sodium
+35 % Mo
+*
+1530 Molybdate
+50 % Mo
+d’ammonium
+*
+
+76
+
+Molybdène soluble
+dans l’eau
+Molybdène soluble
+dans l’eau
+Molybdène soluble
+dans l’eau
+
+Molybdène évalué comme Mélange de molyMo soluble dans l’eau
+bdate de sodium et
+d’ammonium
+Molybdène évalué comme Molybdate de
+Mo soluble dans l’eau
+sodium
+Molybdène évalué comme Molybdate
+Mo soluble dans l’eau
+d’ammonium
 
 916.171.1
 
@@ -7453,104 +7820,94 @@ Dispositions particulières
 
 7
 
-1440 Oxyde de manganèse
-*
-
-40 % Mn
-
-Manganèse
-
-Oxyde de
-manganèse
-
-1450 Engrais en solution à
-base de manganèse
-*
-
-3 % Mn
-
-Manganèse soluble
-dans l’eau
-
-Manganèse évalué comme
-teneur totale;
-finesse de mouture:
-80 % passant au tamis de
-0,063 mm
-Manganèse évalué comme
-manganèse soluble dans
-l’eau
-
-Molybdène évalué comme
-molybdène soluble dans
-l’eau
-Molybdène évalué comme
-molybdène soluble dans
-l’eau
-Molybdène évalué comme
-molybdène soluble dans
-l’eau
-Molybdène évalué comme
-molybdène soluble dans
-l’eau
-
-Mélange de molybdate de sodium
-et d’ammonium
-Molybdate de
-sodium
-
-6.
-Engrais contenant du molybdène
-1510 Engrais à base de
-35 % Mo
-molybdène
-*
-1520 Molybdate de sodium
-35 % Mo
-*
-1530 Molybdate
-d’ammonium
-*
-1540 Engrais en solution au
-molybdène
-*
-
-75
-
-Molybdène soluble
-dans l’eau
 Molybdène soluble
 dans l’eau
 
-50 % Mo
+Molybdène évalué comme Dissolution de
+Mo soluble dans l’eau
+molybdate de
+sodium ou d’ammonium dans l’eau
 
-Molybdène soluble
-dans l’eau
+Zinc soluble dans
+l’eau
+
+Zinc évalué comme Zn
+soluble dans l’eau; au
+moins 80 % de la teneur
+déclarée en Zn sous forme
+de chélate
+
+1540 Engrais en solution
+au molybdène
+*
 
 3 % Mo
 
-Molybdène soluble
-dans l’eau
+7.
+Engrais contenant du zinc
+1610 Chélate de zinc
+5 % Zn
+*
 
-Dissolution de sel
-de manganèse ou
-de chélate de
-manganèse dans
+1615 Complexe de zinc
+*
+
+5 % Zn
+
+Zinc soluble dans
+Zinc évalué comme Zn
+l’eau
+soluble dans l’eau; la
+Zinc total complexé fraction complexée doit
+au moins représenter
+80 % du Zn soluble dans
 l’eau
 
-Molybdate
-d’ammonium
-Dissolution de
-molybdate de
-sodium ou
-d’ammonium dans
+1620 Sel de zinc
+*
+1630 Oxyde de zinc
+*
+
+15 % Zn
+
+Zinc soluble dans
 l’eau
+Zinc total
+
+77
+
+70 % Zn
+
+Zinc évalué comme
+teneur totale
+Zinc évalué comme
+teneur totale
+
+Produit soluble
+dans l’eau contenant du zinc
+combiné chimiquement avec
+un/des chélateur(s)
+Produit soluble
+dans l’eau contenant du zinc
+combiné chimiquement avec un
+agent complexant
+autorisé
+Sel de zinc
+Produit obtenu par
+voie chimique, qui
+contient de l’oxyde
+de zinc comme
+composant principal.
 
 L’anion du sel doit être déclaré.
+La teneur en zinc soluble dans l’eau
+peut être déclarée lorsqu’elle compte
+pour un quart au moins de la teneur
+totale.
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Engrais avec oligo-éléments fertilisants
 
@@ -7589,32 +7946,6 @@ Dispositions particulières
 
 7
 
-Zinc soluble dans
-l’eau
-
-Zinc évalué comme
-teneur totale
-
-Zinc évalué comme
-teneur totale
-Zinc évalué comme
-teneur totale
-
-L’anion du sel doit être déclaré.
-
-70 % Zn
-
-Zinc soluble dans
-l’eau
-Zinc total
-
-Chélate de zinc; au
-moins 80 % de la
-teneur déclarée en
-Zn sous forme de
-chélate
-Sel de zinc
-
 1640 Engrais à base de zinc
 *
 
@@ -7625,55 +7956,58 @@ Zinc total
 Zinc évalué comme
 teneur totale
 
-1650 Engrais en solution à
-base de zinc
+Mélange de sel de
+zinc et d’oxyde de
+zinc
+
+1650 Solution d’engrais
+à base de zinc
 *
 
-3 % Zn
+2 % Zn
 
 Zinc soluble dans
 l’eau
 
-Zinc évalué comme zinc
-soluble dans l’eau
-
-7.
-Engrais contenant du zinc
-1610 Chélate de zinc
-5 % Zn
-*
-
-1620 Sel de zinc
-*
-1630 Oxyde de zinc
-*
-
-76
-
-15 % Zn
-
-Produit obtenu par
-voie chimique, qui
-contient de l’oxyde
-de zinc comme
-composant principal.
-Mélange de sel de
-zinc et d’oxyde de
-zinc
 Dissolution de sel
-de zinc et de
-chélate de zinc
+et/ou de chélate ou
+de complexe zinc
 dans l’eau
 
+1655 Suspension d’engrais
+à base de zinc
+*
+
+20 % Zn
+
+Zinc total
+Zinc soluble dans
+l’eau si présent
+
+Zinc évalué comme zinc
+soluble dans l’eau;
+si un sel de Zn est mélangé avec un complexe de
+Zn, la fraction complexée
+doit au moins représenter
+40 % du Zn soluble dans
+l’eau
+Zinc évalué comme
+teneur totale
+
 La teneur en zinc soluble dans l’eau
 peut être déclarée lorsqu’elle compte
 pour un quart au moins de la teneur
 totale.
-La teneur en zinc soluble dans l’eau
-peut être déclarée lorsqu’elle compte
-pour un quart au moins de la teneur
-totale.
-L’anion du sel doit être déclaré.
+L’anion du sel doit être déclaré
+
+78
+
+Mise en suspension
+de sel, de chélate
+et/ou d’oxyde de
+zinc dans l’eau
+
+L’anion du sel doit être déclaré
 
 916.171.1
 
@@ -7719,30 +8053,30 @@ comme teneur totale ou
 comme teneur soluble
 dans l’eau
 
-Mélange de sels
-solubles dans l’eau
-ou de chélate,
-également soluble
-dans l’eau
+Mélange ou dissolution et/ou suspension d’engrais de la
+partie 4 de l’annexe
+1
 
 Selon ses propriétés, le type
 d’engrais doit être désigné comme
-«Mélange d’oligo-éléments» ou
-comme «Mélange d’oligo-éléments
-en solution»; l’engrais doit contenir
-au moins deux des oligo-éléments
-mentionnés dans la colonne 3; les
-teneurs sous forme de chélate et les
-chélateurs doivent être déclarés; lors
-de la déclaration des teneurs, il
-convient d’indiquer:
-a. pour les éléments nutritifs pas
+«engrais à base d’oligo-éléments
+mélangé» ou comme «solution
+d’engrais à base d’oligo-éléments
+mélangés»; l’engrais doit contenir au
+moins deux des oligo-éléments
+mentionnés dans la colonne 3;
+les teneurs sous forme de chélate ou
+de complexe, ainsi que les chélateurs
+ou complexants doivent être déclarés; lors de la déclaration des teneurs, il convient d’indiquer:
+a. pour les éléments fertilisants pas
 entièrement solubles dans l’eau,
 la teneur totale et, si la moitié au
 moins de la teneur totale est soluble dans l’eau, la teneur soluble
 dans l’eau;
-b. pour les éléments nutritifs entièrement solubles dans l’eau, seulement la teneur soluble dans
-l’eau.
+b. pour les éléments fertilisants
+entièrement solubles dans l’eau,
+seulement la teneur soluble dans
+l’eau
 
 4
 
@@ -7753,52 +8087,65 @@ Engrais composés d’oligo-éléments
 fertilisants
 d’oligo-éléments en
 a. seulement sous
-solution), complété par
+solution), complétée
 forme minérale
-l’indication «avec» et
-0,2 % B
+par l’indication «avec»
+0,2 %
+B
 Bore
-la dénomination des
-0,02 % Co
+et la dénomination des
+0,02 %
+Co
 Cobalt
 oligo-éléments ou leur
-0,5 % Cu
+0,5 %
+Cu
 Cuivre
 symbole chimique,
 2%
 Fe
 Fer
 dans l’ordre de la
-0,5 % Mn
+0,5 %
+Mn
 Manganèse
 colonne 3
-0,02 % Mo
+0,02 %
+Mo
 Molybdène
 *
-0,5 % Zn
+0,5 %
+Zn
 Zinc
 b. sous forme de
 chélate ou de complexe
-0,2 % B
-0,02 % Co
-0,1 % Cu
-0,3 % Fe
-0,1 % Mn
-0,1 % Zn
+0,2 %
+B
+0,02 %
+Co
+0,1 %
+Cu
+0,3 %
+Fe
+0,1 %
+Mn
+0,1 %
+Zn
 au total au moins:
 sous forme solide
 5 %, en solution 2 %
 
-77
+79
 
 916.171.1
 
-Agriculture
+Production agricole
 
-Annexe 1, partie 5
+Annexe 1,
+partie 5
 
-Amendements minéraux non soumis au régime de l’annonce et amendements organiques et
-organo-minéraux soumis au régime de l’annonce
+Amendements minéraux basiques, amendements minéraux non soumis au régime de l’annonce et amendements organiques
+et organo-minéraux soumis au régime de l’annonce
 Amendements minéraux et organiques
 Exigences concernant les divers types d’engrais
 Amendements
@@ -7837,251 +8184,40 @@ Dispositions particulières
 
 7
 
-Chaux évaluée comme
-CaCO3;
-finesse de mouture:
+Valeur neutralisante minimale: 42
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
 97 % passant au tamis de
-3,0 mm;
-70 % passant au tamis de
-1,0 mm;
-réactivité de 30 % au moins,
-évaluée après transformation
-en acide chlorhydrique dilué;
-réactivité de 10 % au moins à
-partir d’une teneur de 25 % de
-MgCO3; en cas de conditionnement en granulés:
-délitescence en milieu humide
+3,15 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,5 mm
 
-Carbonate de calcium, également
-carbonate de magnésium: produit obtenu
-par mouture de roche
-calcaire, de dolomie
-ou de craie, également par conditionnement en granulés
-de produit moulu et
-tamisé en vertu de la
-colonne 5
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de calcaire
 
-L’engrais peut être désigné
-comme «carbonate de magnésium» lorsque la teneur en carbonate de magnésium évalué comme
-MgCO3, est de 15 % au moins,
-que conjointement avec la teneur
-déclarée en carbonate de calcium,
-la teneur minimale est atteinte et
-que le carbonate de magnésium
-est déclaré en sus comme élément
-fertilisant; en cas d’addition de
-dolomie durant l’obtention, le
-carbonate de magnésium ne peut
-être déclaré que si la dolomie utilisée présente une réactivité de
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol.
 
 4
 
 1.
-Amendements minéraux
-1710 Carbonate de calcium
-75 % CaCO3 Carbonate de calcium
-(carbonate de magnésium)
-
-78
-
-916.171.1
-
-O sur le Livre des engrais
-
-Amendements
-
-Annexe 1, partie 5
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités
-(en pourcentages des éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition;
-mode d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
-4
-
-1711 Carbonate de calcium
-avec adjonction de
-tourbe
-
-65 % CaCO3 Carbonate de calcium
-
-1712 Calcaire d’algues
-marines
-
-65 % CaCO3 Carbonate de calcium
-
-79
-
-Chaux évaluée comme
-CaCO3;
-finesse de mouture:
-97 % passant au tamis de
-2,5 mm;
-50 % passant au tamis de
-0,8 mm;
-réactivité de 30 % au moins,
-évaluée après transformation
-en acide chlorhydrique dilué
-Chaux évaluée comme
-CaCO3;
-finesse de mouture:
-97 % passant au tamis de
-2,0 mm;
-50 % passant au tamis de
-0,8 mm;
-teneur maximale en NaCl:
-3%
-
-Carbonate de calcium, tourbe; produit
-obtenu par mouture
-de roche calcaire, de
-dolomie ou de craie,
-adjonction de tourbe,
-également adjonction
-d’azotobacter autorisés
-Carbonate de calcium; produit obtenu
-à partir d’algues
-marines, par dessiccation et mouture
-
-10 % au moins; l’engrais peut être
-caractérisé par la mention «facilement disponible» lorsque la
-réactivité est de 80 % au moins.
-L’engrais peut en plus être désigné comme carbonate de calcium
-AZ s’il contient au moins 1000
-cellules d’azotobacter efficaces
-par g, évaluées d’après leur
-croissance en boîte de gélose;
-l’engrais peut être caractérisé par
-la mention «facilement disponible» lorsque la réactivité est de
-80 % au moins.
-
-916.171.1
-
-Agriculture
-
-Amendements
-
-Annexe 1, partie 5
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités
-(en pourcentages des éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition;
-mode d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
-Chaux évaluée comme
-CaCO3, phosphate évalué
-comme P2O5 soluble dans les
-acides minéraux, 55 % au
-moins de la teneur déclarée en
-P2O5 est soluble dans l’acide
-formique à 2 %;
-en cas de conditionnement en
-granulés: délitescence en
-milieu humide
-
-Carbonate de calcium, phosphate
-tricalcique, également
-carbonate ou sulfate
-de magnésium;
-produit obtenu par
-mouture de roche
-calcaire, de dolomie
-ou de craie; également addition de
-sulfate de magnésium;
-finesse de mouture de
-la matière première;
-97 % passant au tamis
-de 1,0 mm;
-70 % passant au tamis
-de 0,315 mm;
-addition de phosphate
-naturel tendre présentant la finesse suivante:
-99 % passant au tamis
-de 0,125 mm;
-
-L’engrais peut être désigné
-comme «carbonate de magnésium
-contenant du phosphate naturel
-tendre» lorsque la teneur en
-carbonate de magnésium évalué
-comme MgCO3, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en carbonate de
-calcium, la teneur minimale en
-CaO3 est atteinte et que le carbonate de magnésium est déclaré en
-sus comme élément fertilisant.
-
-1713 Carbonate de calcium
-contenant du phosphate
-naturel tendre (carbonate de magnésium
-contenant du phosphate
-naturel tendre)
+Amendements minéraux basiques naturels
+1710 Amendement calcaire –
+Calcium total
+qualité standard
+*
 
 80
 
-4
-
-65 % CaCO3 Carbonate de calcium;
-P2O5; soluble dans les
-3 % P2O5
-acides minéraux;
-phosphate soluble dans
-l’acide formique à 2 %
-
 916.171.1
 
 O sur le Livre des engrais
@@ -8116,81 +8252,85 @@ Dispositions particulières
 
 3
 
+4
+
 5
 
 6
 
 7
 
-1714 Carbonate de calcium
-contenant du phosphate
-(carbonate de
-magnésium contenant
-du phosphate)
+Calcium total
+
+Valeur neutralisante minimale: 50
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+2 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,315 mm;
+30 % passant au tamis de
+0,1 mm
+Valeur neutralisante minimale: 45
+calcium évalué comme Ca,
+magnésium évalué comme
+MgO;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+3,15 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,5 mm
+
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de calcaire
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol.
+
+Carbonate de calcium
+et carbonate de
+magnésium; produit
+obtenu par mouture
+de dépôts naturels de
+calcaire magnésien
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol.
+
+1711 Amendement calcaire –
+haute qualité
+*
+
+1712 Amendement calcaire
+magnésien – qualité
+standard
+*
 
 81
 
-4
+3 % MgO
 
-65 % CaCO3 Carbonate de calcium;
-5 % P2O5
-phosphate soluble dans
-le citrate
-d’ammoniaque alcalin
-
-Chaux évaluée comme
-CaCO3; phosphate évalué
-comme P2O5 soluble dans le
-citrate d’ammoniaque alcalin;
-en cas de conditionnement en
-granulés: délitescence en
-milieu humide
-
-90 % passant au tamis
-de 0,063 mm; produit
-obtenu également par
-conditionnement en
-granulés du produit
-moulu
-Carbonate de
-calcium, phosphate
-de calcium alcalin,
-phosphate bicalcique,
-également carbonate
-de magnésium;
-produit obtenu par
-mouture de roche
-calcaire, de dolomie
-ou de craie;
-finesse de mouture de
-la matière première:
-97 % passant au tamis
-de 1,0 mm,
-70 % passant au tamis
-de 0,315 mm;
-addition de phosphates désagrégés
-présentant la finesse
-de mouture suivante:
-
-L’engrais peut être désigné
-comme «carbonate de magnésium
-contenant du phosphate naturel
-tendre» lorsque la teneur en
-carbonate de magnésium évalué
-comme MgCO3, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en carbonate de
-calcium, la teneur minimale en
-CaCO3 est atteinte et que le
-carbonate de magnésium est
-déclaré en sus comme élément
-fertilisant; les phosphates définis
-selon la colonne 6 doivent être
-déclarés.
+Calcium total
+Oxyde de magnésium
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -8222,81 +8362,87 @@ Dispositions particulières
 
 3
 
+4
+
 5
 
 6
 
 7
 
-1715 Carbonate de calcium
-contenant du phosphate
-et de la potasse (carbonate de magnésium
-contenant du phosphate
-et de la potasse)
+Valeur neutralisante minimale: 52
+calcium évalué comme Ca,
+magnésium évalué comme
+MgO;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+2 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,315 mm;
+30 % passant au tamis de
+0,1 mm
+Valeur neutralisante minimale: 48
+calcium évalué comme Ca,
+magnésium évalué comme
+MgO;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+3,15 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,5 mm
+
+Carbonate de calcium
+et carbonate de
+magnésium; produit
+obtenu par mouture
+de dépôts naturels de
+calcaire magnésien
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+Carbonate de calcium
+et carbonate de
+magnésium; produit
+obtenu par mouture
+de dépôts naturels de
+dolomie
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+1713 Amendement calcaire –
+haute qualité
+*
+
+3 % MgO
+
+Calcium total
+Oxyde de magnésium
+
+1714 Dolomie – qualité
+standard
+*
+
+12 % MgO
+
+Calcium total
+Oxyde de magnésium
 
 82
 
-4
-
-50 % CaCO3 Carbonate de calcium;
-3 % P2O5
-phosphate soluble dans
-3 % K2O
-le citrate
-d’ammoniaque alcalin
-oxyde de potassium
-soluble dans l’eau
-
-Chaux évaluée comme
-CaCO3; phosphate évalué
-comme P2O5 soluble dans les
-acides minéraux;
-potasse évaluée comme K2O
-soluble dans l’eau
-en cas de conditionnement en
-granulés: délitescence en
-milieu humide
-
-96 % passant au tamis
-de 0,63 mm,
-75 % passant au tamis
-de 0,16 mm;
-également conditionnement en granulés
-du produit moulu
-Carbonate de
-calcium, phosphate
-de calcium alcalin,
-phosphate bicalcique,
-sulfate de potassium,
-chlorure de potassium, également
-carbonate de magnésium ou sulfate de
-magnésium; produit
-obtenu par mouture
-de roche calcaire, de
-dolomie ou de craie;
-finesse de mouture de
-la matière première:
-97 % passant au tamis
-de 1,0 mm,
-70 % passant au tamis
-de 0,315 mm;
-
-L’engrais peut être désigné
-comme «carbonate de magnésium
-contenant du phosphate et de la
-potasse» lorsque la teneur en
-carbonate de magnésium évalué
-comme MgCO3, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en carbonate de
-calcium, la teneur minimale en
-CaCO3 est atteinte et que le
-carbonate de magnésium est
-déclaré en sus comme élément
-fertilisant;
-les phosphates définis selon la
-colonne 6 doivent être déclarés.
-
 916.171.1
 
 O sur le Livre des engrais
@@ -8331,86 +8477,83 @@ Dispositions particulières
 
 3
 
+4
+
 5
 
 6
 
 7
 
-addition de phosphates désagrégés
-présentant la finesse
-de mouture suivante:
-96 % passant au tamis
-de 0,63 mm,
-75 % passant au tamis
-de 0,16 mm;
-également conditionnement en granulés
-du produit moulu
-Carbonate de calcium, également
-carbonate de magnésium; produit obtenu
-par mouture de roche
-calcaire, de dolomie
-ou de craie;
-finesse de mouture de
-la matière première:
-97 % passant au tamis
-de 3,0 mm,
-70 % passant au tamis
-de 1,0 mm;
-addition de sulfate de
-calcium de divers
-degrés d’hydratation
-de provenances
+12 % MgO
 
-L’engrais peut être désigné
-comme «carbonate de magnésium
-contenant du soufre» lorsque la
-teneur en carbonate de magnésium
-évalué comme MgCO3 est de
-15 % au moins, que conjointement
-avec la teneur déclarée en carbonate de calcium, la teneur
-minimale en CaCO3 est atteinte et
-que le carbonate de magnésium
-est déclaré en sus comme élément
-fertilisant; si l’on ajoute de la
-dolomie lors de la fabrication, le
-carbonate de magnésium ne peut
-être déclaré que si la dolomie
-utilisée présente une réactivité
-d’au moins 10 %;
+Calcium total
+Oxyde de magnésium
 
-1716 Carbonate de calcium
-contenant du soufre
-(carbonate de
-magnésium contenant
-du soufre)
+Valeur neutralisante minimale: 54
+calcium évalué comme Ca,
+magnésium évalué comme
+MgO;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+2 mm;
+80 % passant au tamis de
+1 mm;
+50 % passant au tamis de
+0,315 mm;
+30 % passant au tamis de
+0,1 mm
+Valeur neutralisante minimale: 30
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+3,15 mm;
+80 % passant au tamis de
+1 mm
+
+Carbonate de calcium
+et carbonate de
+magnésium; produit
+obtenu par mouture
+de dépôts naturels de
+dolomie
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de calcaire
+d’origine marine
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+1715 Dolomie – haute
+qualité
+*
+
+1716 Amendement calcaire
+marin – qualité standard
+*
 
 83
 
-4
-
-65 % CaCO3 Carbonate de calcium;
-phosphate soluble dans
-2%S
-le citrate
-d’ammoniaque alcalin;
-soufre
-
-Chaux évaluée comme
-CaCO3;
-réactivité de 30 % au moins,
-évaluée après transformation
-en acide chlorhydrique dilué,
-de 10 % au moins à partir
-d’une teneur en MgCo3 de
-25 %; soufre évalué comme
-S; en cas de conditionnement
-en granulés: délitescence en
-milieu humide
+Calcium total
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -8442,71 +8585,44 @@ Dispositions particulières
 
 3
 
+4
+
 5
 
 6
 
 7
 
-naturelle ou industrielle; également
-conditionnement en
-granulés du produit
-moulu conformément
-à la finesse de
-mouture prévue à la
-colonne 5.
-Oxyde de calcium,
-aussi oxyde de
-magnésium; produit
-obtenu par calcination
-de roche calcaire, de
-dolomie ou de craie
+Calcium total
 
-l’engrais peut être caractérisé par
-la mention «facilement disponible» lorsque la réactivité est de
-80 % au moins.
+Valeur neutralisante minimale: 40
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
+97 % passant au tamis de
+2 mm;
+80 % passant au tamis de
+1 mm
 
-1720 Chaux vive (chaux vive 65 % CaO
-granulée) (chaux
-magnésienne vive),
-(chaux magnésienne
-vive granulée)
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de calcaire
+d’origine marine
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+1717 Amendement calcaire
+marin – haute qualité
+*
 
 84
 
-4
-
-Oxyde de calcium
-
-Chaux évaluée comme CaO;
-finesse de mouture:
-97 % passant au tamis de
-6,3 mm;
-à la première mise dans le
-commerce au plus
-9 % de CaO peuvent être liés
-au CO2
-
-L’engrais peut être désigné
-comme «chaux magnésienne
-vive» lorsque la teneur en oxyde
-de magnésium, évalué comme
-MgO, est de 15 % au moins, que
-conjointement avec la teneur
-déclarée en oxyde de calcium, la
-teneur minimale est atteinte et que
-le magnésium est déclaré en sus
-comme élément fertilisant;
-l’engrais peut être désigné comme
-«chaux vive, granulée» ou «chaux
-magnésienne vive, granulée»
-lorsqu’il satisfait aux conditions
-ci-après:
-finesse de mouture:
-97 % passant au tamis de 6,3 mm
-dont au plus 5 % passant au tamis
-de 0,4 mm.
-
 916.171.1
 
 O sur le Livre des engrais
@@ -8549,65 +8665,49 @@ Dispositions particulières
 
 7
 
-Oxyde de calcium;
+Calcium total
 
-Chaux évaluée comme CaO;
+Valeur neutralisante minimale: 42
+calcium évalué comme Ca;
+finesse de mouture: après
+désintégration dans l’eau:
+90 % passant au tamis de
+3,15 mm;
+70 % passant au tamis de
+2 mm;
+40 % passant au tamis de
+0,315 mm;
+réactivité de la fraction
+comprise entre 1 et 2 mm
+(après tamisage par voie
+sèche): au moins 40 % dans
+l’acide citrique;
 finesse de mouture:
 97 % passant au tamis de
-6,3 mm;
-à la première mise dans le
-commerce au plus
-9 % de CaO peuvent être liés
-au CO2; soufre évalué comme
-S
+25 mm;
+30 % passant au tamis de
+2 mm
 
-Oxyde de calcium,
-aussi oxyde de
-magnésium; produit
-obtenu par calcination
-de roche calcaire, de
-dolomie ou de craie;
-addition de sulfate de
-calcium dans divers
-degrés d’hydratation
-de provenances
-naturelle ou industrielle
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de craie
 
-L’engrais peut être désigné
-comme «chaux magnésienne vive
-avec soufre» lorsque la teneur en
-oxyde de magnésium, évalué
-comme MgO, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en oxyde de
-calcium, la teneur minimale est
-atteinte et que le magnésium est
-déclaré en sus comme élément
-fertilisant; l’engrais peut être
-désigné comme «chaux vive,
-granulée» ou «chaux magnésienne
-vive, granulée» lorsqu’il satisfait
-aux conditions ci-après:
-finesse de mouture:
-97 % passant au tamis de 6,3 mm
-dont au plus 5 % passant au tamis
-de 0,4 mm.
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
 
-1721 Chaux vive avec soufre 60 % CaO
-(chaux vive granulée,
-avec soufre, chaux
-magnésienne vive, avec
-soufre, chaux magnésienne vive granulée,
-2%S
-avec soufre)
+1718 Craie – qualité standard
+*
 
 85
 
-soufre
-
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -8647,74 +8747,46 @@ Dispositions particulières
 
 7
 
-1722 Chaux concassée
-(Chaux concassée de
-magnésium)
+Calcium total
 
-65 % CaO
-
-Oxyde de calcium
-
-Chaux évaluée comme CaO;
-à la première mise dans le
-commerce au plus
-9 % de CaO peuvent être liés
-au CO2
-
-Oxyde de calcium,
-aussi oxyde de
-magnésium; produit
-obtenu par calcination
-de roche calcaire, de
-dolomie ou de craie
-
-1730 Chaux éteinte (chaux
-magnésienne éteinte)
-
-60 % CaO
-
-Oxyde de calcium
-
-Chaux évaluée comme CaO;
-finesse de mouture:
+Valeur neutralisante minimale: 48
+calcium évalué comme Ca;
+finesse de mouture: après
+désintégration dans l’eau:
 97 % passant au tamis de
-4,0 mm,
-80 % passant au tamis de
-2,0 mm;
-lors de la première mise dans
-le commerce, au plus 9 % du
-CaO peuvent être liés au CO2
+3,15 mm;
+70 % passant au tamis de
+2 mm;
+50 % passant au tamis de
+0,315 mm;
+réactivité de la fraction
+comprise entre 1 et 2 mm
+(après tamisage par voie
+sèche): au moins 65 % dans
+l’acide citrique;
+finesse de mouture::
+97 % passant au tamis de
+25 mm;
+30 % passant au tamis de
+2 mm
+
+Carbonate de calcium
+essentiellement;
+produit obtenu par
+mouture de dépôts
+naturels de craie
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+1719 Craie – haute qualité
+*
 
 86
 
-L’engrais peut être désigné
-comme «Chaux concassée de
-magnésium» lorsque la teneur en
-oxyde de magnésium, évalué
-comme MgO, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en oxyde de
-calcium, la teneur minimale est
-atteinte et que le magnésium est
-déclaré en sus comme élément
-fertilisant.
-Hydroxyde de calL’engrais peut être désigné
-cium, aussi hydroxy- comme «chaux magnésienne
-de de magnésium;
-éteinte» lorsque la teneur en
-produits obtenu par
-oxyde de magnésium évalué
-séparation puis
-comme MgO, est de 15 % au
-hydratation de la
-moins, que conjointement avec la
-roche calcaire, de la
-teneur déclarée en oxyde de
-dolomie ou de la craie calcium, la teneur minimale est
-atteinte et que le magnésium est
-déclaré en sus comme élément
-fertilisant.
-
 916.171.1
 
 O sur le Livre des engrais
@@ -8757,86 +8829,73 @@ Dispositions particulières
 
 7
 
-1731 Chaux mélangée
-(chaux mélangée
-magnésienne)
+Calcium total
 
-55 % CaO
-
-Oxyde de calcium
-
-Chaux évaluée comme CaO;
-au moins un quart de la teneur
-déclarée en oxyde;
-finesse de mouture:
+Valeur neutralisante minimale: 35
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
 97 % passant au tamis de
-4,0 mm;
-50 % passant au tamis de
-0,8 mm
-
-L’engrais peut être désigné
-comme «chaux magnésienne
-mélangée» lorsque la teneur en
-oxyde de magnésium évalué
-comme MgO, est de 15 % au
-moins, que conjointement avec la
-teneur déclarée en oxyde de
-calcium, la teneur minimale est
-atteinte et que le magnésium est
-déclaré en sus comme élément
-fertilisant.
-
-1740 Chaux industrielle
-métallurgique (chaux
-métallurgique
-granulée)
-
-42 % CaO
-
-Oxyde de calcium
-
-Chaux évaluée comme CaO;
-finesse de mouture:
-97 % passant au tamis de
-1,0 mm,
+2 mm;
 80 % passant au tamis de
-0,315 mm
+1 mm;
+50 % passant au tamis de
+0,315 mm;
+30 % passant au tamis de
+0,1 mm
 
-Carbonate, hydroxyde
-ou oxyde de calcium,
-aussi carbonate,
-hydroxyde et oxyde
-de magnésium;
-produit à partir de
-chaux carbonatée, de
-chaux vive ou de
-chaux éteinte par le
-mélange ou la calcination partielle de
-roche calcaire ou de
-dolomie
-Silicates de calcium
-et de magnésium;
-produit obtenu par
-mouture des scories
-de hauts fourneaux
+Carbonate de calcium
+et/ou carbonate de
+magnésium essentiellement; produit
+obtenu par mouture et
+mise en suspension
+dans l’eau de dépôts
+naturels de calcaire,
+de calcaire magnésien, de dolomie ou
+de craie
+
+La teneur en oxyde de magnésium
+doit être déclarée lorsqu’elle est
+≥ 3 %.
+La réactivité avec la méthode de
+détermination utilisée et les
+résultats de la méthode par incubation du sol peuvent être déclarés
+
+Oxyde de calcium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de calcaire
+
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
+
+1720 Carbonate en suspension
+*
+
+2.
+Amendements minéraux basiques naturels contenant des oxydes ou des hydroxydes
+1721 Chaux vive – qualité
+Calcium total
+Valeur neutralisante minide base
+male: 75
+*
+calcium évalué comme Ca;
+finesse de mouture par voie
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
 
 87
 
-L’engrais peut être désigné
-comme «chaux métallurgique
-granulée» lorsque la matière
-première est moulue selon les
-indications définies à la colonne 5
-et que l’engrais satisfait aux
-conditions ci-après:
-finesse de mouture:
-97 % passant au tamis de 3,15 mm
-et 75 % passant au tamis de
-1,6 mm.
-
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -8876,49 +8935,67 @@ Dispositions particulières
 
 7
 
-40 % CaO
-3 % P2O5
+Calcium total
 
-Oxyde de calcium;
-phosphate soluble aux
-acides minéraux;
-phosphate soluble dans
-l’acide formique à 2 %
+Valeur neutralisante minimale: 85
+calcium évalué comme Ca;
+finesse de mouture par voie
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
+Valeur neutralisante minimale: 80
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voie
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
 
-Chaux évaluée comme CaO;
-phosphate évalué comme
-P2O5 soluble aux acides
-minéraux, au moins 55 % de
-la teneur déclarée en P2O5
-soluble dans l’acide formique
-à2%
+Oxyde de calcium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de calcaire
 
-Silicate de calcium et
-de magnésium;
-phosphate tricalcique,
-phosphate de calcium, carbonate de
-calcium issus de
-chaux industrielle
-métallurgique;
-finesse de mouture:
-99 % passant au tamis
-de 0,125 mm,
-90 % passant au tamis
-de 0,063 mm;
-addition de phosphate
-naturel tendre;
-finesse de mouture:
-99 % passant au tamis
-de 0,125 mm,
-90 % passant au tamis
-de 0,063 mm
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-1741 Chaux industrielle
-métallurgique avec
-phosphate naturel
-tendre
+Oxyde de calcium et
+oxyde de magnésium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de calcaire
+magnésien
+
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
+
+1722 Chaux vive – qualité
+supérieure
+*
+
+1723 Chaux magnésienne
+vive – qualité de base
+*
 
 88
+
+7 % MgO
+
+Calcium total
+Oxyde de magnésium
 
 916.171.1
 
@@ -8962,84 +9039,78 @@ Dispositions particulières
 
 7
 
-30 % CaO
-3 % P2O5
-3 % K2O
+Valeur neutralisante minimale: 85
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voir
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
+Valeur neutralisante minimale: 85
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voie
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
 
-Oxyde de calcium;
-phosphate soluble dans
-l’acide citrique à 2 % et
-dans le citrate
-d’ammonium alcalin;
-dans l’obtention selon
-la colonne 6, let. b),
-aussi phosphate soluble
-aux sels minéraux et
-phosphate soluble dans
-l’acide formique à 2 %;
-oxyde de potassium
-soluble dans l’eau
+Oxyde de calcium et
+oxyde de magnésium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de calcaire
+magnésien
 
-Chaux évaluée comme CaO;
-finesse de mouture du produit
-de base chaux industrielle
-métallurgique:
-a. 97 % passant au tamis de
-1,0 mm,
-80 % passant au tamis de
-0,315 mm
-b. 97 % passant au tamis de
-3,15mm
-Phosphate évalué comme
-P2O5 soluble dans l’acide
-citrique à 2 % et dans le
-citrate d’ammonium (Petermann); dans l’obtention selon
-la colonne 6, let. b, phosphate
-évalué comme P2O5 soluble
-aux acides minéraux; au
-moins 55 % de la teneur
-déclarée en P2O5 soluble dans
-l’acide formique à 2 %;
-potasse évaluée comme K2O
-soluble dans l’eau
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-Silicate de calcium et
-de magnésium issu de
-scories de hauts
-fourneaux par:
-a. mouture ou
-b. tamisage
-Addition de phosphates désagrégés (phosphate naturel tendre
-que pour l’obtention
-selon let. b) et de
-chlorure de potassium
-ou sulfate de potassium, aussi potasse
-résiduelle
+Oxyde de calcium et
+oxyde de magnésium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de dolomie
 
-L’engrais peut être désigné
-comme «chaux métallurgique
-granulée» lorsque la matière
-première est moulue selon les
-indications définies à la colonne 6
-et que l’engrais satisfait aux
-conditions ci-après:
-finesse de mouture:
-97 % passant au tamis de 3,15 mm
-et 75 % passant au tamis de
-1,6 mm.
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-1742 Chaux industrielle
-métallurgique avec
-phosphate et potasse
-(chaux métallurgique
-granulée avec
-phosphate et potasse)
+1724 Chaux magnésienne
+vive - qualité
+supérieure
+*
+
+7 % MgO
+
+Calcium total
+Oxyde de magnésium
+
+1725 Chaux dolomitique
+vive – qualité de base
+*
+
+17 % MgO
+
+Calcium total
+Oxyde de magnésium
 
 89
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -9079,55 +9150,64 @@ Dispositions particulières
 
 7
 
-40 % CaO
+17 % MgO
 
-Oxyde de calcium
+Calcium total
+Oxyde de magnésium
 
-Chaux évaluée comme CaO;
-finesse de mouture:
-a. 97 % passant au tamis de
-1,0 mm, de 80 % passant
-au tamis de 0,315 mm;
-b. 97 % passant au tamis de
-3,15 mm,
-40 % passant au tamis de
-0,315 mm;
-solubilité minimale de
-30 % du calcium et du magnésium évalués par transformation en acide chlorhydriqe dilué
-c. 97 % passant au tamis de
-2,0 mm, de 50 % passant
-au tamis de 0,315 mm
+Valeur neutralisante minimale: 95
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voie
+sèche:
+broyée: 97 % passant au tamis
+de 4 mm;
+calibrée: 97 % passant au
+tamis de 8 mm;
+5 % passant au tamis de
+0.4 mm
+Valeur neutralisante minimale: 65
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
+95 % passant au tamis de
+0.16 mm
 
-Silicates et oxydes de
-calcium et de magnésium, combinaisons
-de fer et de manganèse;
-a. mouture des
-scories de convertisseur,
-b. tamisage des
-scories de convertisseur désagrégées
-ou
-c. tamisage des
-crasses issues du
-traitement d’aciers
-sans alliage dont la
-teneur en silicate,
-évalué comme
-SiO2, est de 20 %
-au moins
+Oxyde de calcium et
+oxyde de magnésium
+essentiellement;
+produit obtenu par la
+calcination de dépôts
+naturels de dolomie
 
-Obligation de mentionner «scories
-tamisées de convertisseur» comme
-matière première en cas
-d’obtention en vertu de la
-colonne 6, let. b); obligation de
-mentionner crasses tamisées en
-cas d’obtention en vertu de la
-let. c.
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-1743 Chaux de convertisseur
+Hydroxyde de calcium essentiellement;
+produit obtenu par la
+calcination puis
+l’extinction de dépôts
+naturels de calcaire
+
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
+
+1726 Chaux dolomitique
+vive – qualité
+supérieure
+*
+
+1727 Chaux hydratée (chaux
+éteinte)
+*
 
 90
 
+Calcium total
+
 916.171.1
 
 O sur le Livre des engrais
@@ -9170,101 +9250,66 @@ Dispositions particulières
 
 7
 
-35 % CaO
-3 % P2O5
+Valeur neutralisante minimale: 70
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voie
+humide:
+95 % passant au tamis de
+0.16 mm
+Valeur neutralisante minimale: 70
+calcium évalué comme Ca,
+oxyde de magnésium évalué
+comme MgO;
+finesse de mouture par voie
+humide:
+95 % passant au tamis de
+0.16 mm
 
-Oxyde de calcium;
-phosphate soluble dans
-l’acide citrique à 2 % et
-dans le citrate
-d’ammonium alcalin
+Hydroxyde de calcium et hydroxyde de
+magnésium essentiellement; produit
+obtenu par la calcination puis l’extinction
+de dépôts naturels de
+calcaire magnésien
 
-Chaux évaluée comme CaO;
-phosphate évalué comme
-P2O5 soluble dans l’acide
-citrique à 2 % et dans le
-citrate d’ammonium (Petermann)
-finesse de mouture:
-97 % passant au tamis de
-1,0 mm, de 80 % passant au
-tamis de 0,315 mm
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-30 % CaO
-1745 convertisseur avec
-phosphate et potasse
-3 % P2O5
-(chaux de convertisseur
-avec phosphate et
-potasse granulée)
-3 % K2O
+Hydroxyde de calcium et hydroxyde de
+magnésium essentiellement; produit
+obtenu par la calcination puis l’extinction
+de dépôts naturels de
+dolomie
 
-Oxyde de calcium;
-phosphate soluble dans
-l’acide citrique à 2 % et
-dans le citrate
-d’ammonium alcalin;
-oxyde de potassium
-soluble dans l’eau.
+Le magnésium total peut être
+déclaré, ainsi que les résultats de
+la méthode par incubation du sol
 
-Chaux évaluée comme CaO;
-phosphate évalué comme
-P2O5 soluble dans l’acide
-citrique à 2 % et dans le
-citrate d’ammonium (Petermann); potasse évaluée
-comme K2O soluble dans
-l’eau;
-finesse de mouture du produit
-de base chaux de convertisseur:
+1728 Chaux magnésienne
+hydratée (chaux magnésienne éteinte)
+*
 
-L’engrais peut être désigné
-comme «chaux de convertisseur
-avec phosphate, granulée» lorsque
-la matière première est moulue
-selon les indications définies à la
-colonne 5 et que l’engrais satisfait
-aux conditions ci-après:
-finesse de mouture:
-97 % passant au tamis de 2,0 mm
-et 75 % passant au tamis de
-1,6 mm.
-Silicates et oxydes de L’engrais peut être désigné
-calcium et de magné- comme «chaux de convertisseur
-avec phosphate et potasse, granusium, combinaisons
-de fer et de manganè- lée» lorsque la matière première
-est moulue selon les indications
-se;
-addition de phosphate définies à la colonne 6, let. a) et
-que l’engrais satisfait aux
-désagrégé et de
-chlorure de potassium conditions ci-après:
-finesse de mouture du composant
-ou de sulfate de
-potassium, aussi
-«chaux de convertisseur avec
-potasse résiduelle;
-phosphate et potasse»:
-97 % passant au tamis de 2,0 mm,
-produit à partir de
-75 % au tamis de 1,6 mm; obligascories de convertisseur phosphatées par: tion de mentionner «scories
+5 % MgO
 
-1744 Chaux de convertisseur
-avec phosphate
-(Chaux de convertisseur avec phosphate
-granulée)
+Calcium total
+Oxyde de magnésium
+
+1729 Chaux dolomitique
+hydratée (chaux dolomitique éteinte)
+*
+
+12 % MgO
+
+Calcium total
+Oxyde de magnésium
 
 91
 
-Silicates et oxydes de
-calcium et de magnésium, combinaisons
-de fer et de manganèse;
-produit à partir de
-scories de convertisseur phosphatées,
-aussi addition de
-phosphate désagrégé
-
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -9304,51 +9349,59 @@ Dispositions particulières
 
 7
 
-a. mouture des
-scories de convertisseur,
-b. tamisage des
-scories de convertisseur désagrégées
-ou
-c. tamisage des
-crasses issues du
-traitement d’aciers
-sans alliage
+Calcium total
 
-tamisées de convertisseur» comme
-matière première en cas
-d’obtention en vertu de la colonne
-6, let. b); obligation de mentionner
-crasses tamisées en cas
-d’obtention en vertu de la let. c).
+Valeur neutralisante minimale: 20
+calcium évalué comme Ca;
+finesse de mouture par voie
+humide:
+95 % passant au tamis de
+0.16 mm
 
-Oxyde de calcium
+Essentiellement de
+l’hydroxyde de
+calcium et/ou hydroxyde de magnésium; produit obtenu
+par la calcination,
+l’extinction, puis la
+mise en suspension
+de dépôts naturels de
+calcaire, de calcaire
+magnésien ou de
+dolomie
 
-a. 97 % passant au tamis de
-1,0 mm, de 80 % passant
-au tamis de 0,315 mm;
-b. 97 % passant au tamis de
-3,15 mm,
-40 % passant au tamis de
-0,315 mm;
-solubilité minimale de
-30 % du calcium et du magnésium évalués par transformation en acide chlorhydriqe dilué;
-c. 97 % passant au tamis de
-2,0 mm, de 50 % passant
-au tamis de 0,315 mm
-Chaux évaluée comme CaO
+La teneur en oxyde de magnésium
+doit être déclarée lorsqu’elle est
+≥ 3 %.
+Les résultats de la méthode par
+incubation du sol peuvent être
+indiqués
 
-1750 Fumier de volaille
-chaulé
+Carbonate de calcium
+finement divisé;
+produit issu de la
+production du sucre
+obtenu par carbonatation exclusivement à
+partir de chaux vive
+d’origine naturelle
+
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
+
+1730 Chaux hydratée (chaux
+éteinte) en suspension
+*
+
+3.
+Amendements minéraux basiques issus de procédés industriels
+1731 Écume de sucrerie
+Calcium total
+Valeur neutralisante mini*
+male: 20
 
 92
-
-30 % CaO
-
-Hydroxyde de calcium; Fumier de
-volaille chaulé;
-produit à partir de
-chaux vive et de
-fientes humides
 
 916.171.1
 
@@ -9392,71 +9445,56 @@ Dispositions particulières
 
 7
 
-1751 Chaux vive de potasse
-(chaux vive de magnésium et de potasse)
+Calcium total
 
-65 % CaO
-10 % K2O
+Valeur neutralisante minimale: 15
 
-Oxyde de calcium
-Oxyde de potassium
+Carbonate de calcium
+finement divisé;
+produit issu de la
+production du sucre
+obtenu par carbonatation exclusivement à
+partir de chaux vive
+d’origine naturelle
 
-Chaux évaluée comme CaO
+Le magnésium total peut être
+déclaré, ainsi que la réactivité
+avec la méthode de détermination
+utilisée et les résultats de la
+méthode par incubation du sol
 
-Oxyde de calcium ou
-hydroxyde, aussi
-oxyde de magnésium
-ou hydroxyde, sulfate
-de potassium ou
-carbonate de
-potassium; à partir de
-chaux vive et de
-potasse résiduelle
+Valeur neutralisante
+teneur minimale en carbonates: 15 %,
+teneurs maximale en carbonates: 90 %
 
-1752 Chaux résiduelle
+Mélange des types
+d’engrais 1710 à
+1730
 
-30 % CaO
+La teneur en oxyde de magnésium
+doit être déclarée si MgO ≥ 3 %.
+Il convient d’ajouter « magnésien » à la dénomination du type si
+MgO ≥ 5 %.
+Les résultats de la méthode par
+incubation du sol peuvent être
+indiqués
 
-Oxyde de calcium
+1732 Écume de sucrerie en
+suspension
+*
 
-Chaux évaluée comme CaO;
-finesse de mouture:
-97 % passant au tamis de 4,0;
-pour les carbonates de
-calcium ou de magnésium,
-finesse de mouture:
-95 % passant au tamis de
-3,0 mm; et 70 % passant au
-tamis de 1,0 mm
-
-Oxyde, hydroxyde ou
-carbonate de calcium
-ou de magnésium;
-à partir de résidus
-basiques de la production industrielle,
-aussi du traitement de
-la roche calcaire ou
-de dolomie
-
-L’engrais peut être désigné
-comme «chaux vive de potasse et
-de magnésium» si la teneur en
-oxyde de magnésium, évalué
-comme MgO, est de 15 % au
-moins; que conjointement avec la
-teneur déclarée en oxyde de
-calcium, la teneur minimale est
-atteinte et que le magnésium est
-déclaré en sus comme élément
-fertilisant.
-Il convient d’indiquer les types de
-résidus calcaires.
+4.
+Amendements minéraux basiques mixtes
+1740 Amendement minéral
+Calcium total
+basique mixte
+*
 
 93
 
 916.171.1
 
-Agriculture
+Production agricole
 
 Amendements
 
@@ -9494,85 +9532,126 @@ Dispositions particulières
 
 7
 
-Chaux évaluée comme CaO
+Mélange, compactage
+ou réduction en
+granulés
+d’amendements
+minéraux basiques
+figurant dans la partie
+5 de cette annexe
+avec des types
+d’engrais CE solides
+de la partie 1 et 2.
+Les mélanges suivants sont interdits:
+- sulfate d’ammonium
+ou urée avec les
+amendements contenant des oxydes ou
+hydroxydes,
+-mélange, puis
+compactage ou
+réduction en granulés
+de superphosphates
+unique, concentré ou
+triple avec un amendement de la partie 5
+de cette annexe
 
-Carbonate de calcium
-et autres combinaisons basiques de
-calcium et de magnésium ainsi que composants organiques;
-par addition de chaux
-et de dioxyde de
-carbone issu de la
-précipitation de jus de
-betteraves sucrières
-crues
-Broyage et traitement
-de roche
+La teneur en oxyde de magnésium
+doit être déclarée si MgO ≥ 3 %,
+les autres éléments en fonction de
+ceux déclarés pour les différents
+types d’engrais
 
-1753 Chaux carbonatée
+4
 
+5.
+Mélanges d’amendements minéraux basiques avec d’autres type d’engrais CE
+1750 Mélange de (dénominaCalcium total
+Valeur neutralisante minimation de type d’engrais
+le: 15
+CE de la partie 5 de
+3 % N pour les mélanges avec
+cette annexe) avec
+types d’engrais à teneur
+(dénomination de type
+minimale en N,
+d’engrais CE solide de
+3 % P2O5 pour les mélanges
+avec types d’engrais à teneur
+la partie 1 ou 2 de cette
+minimale en P2O5,
+annexe)
+pour les mélanges avec types
+*
+d’engrais à teneur minimale
+en K2O.
+Potasse évaluée comme K2O
+soluble dans l’eau
+
+94
+
+916.171.1
+
+O sur le Livre des engrais
+
+Amendements
+
+Annexe 1, partie 5
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants déterminant
+minimales
+le type, formes et solubilités
+(en pourcentages des éléments fertilisants
+de poids)
+
+Indications concernant l’évaluation
+des éléments fertilisants; autres
+exigences
+
+Composition;
+mode d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+6.
+Autres Amendements minéraux
 1760 Poudre de roche
 (poudre de pierre,
 farine de roche primitive, poudre de quartz,
 poudre de basalte,
-poudre de d’argile)
+poudre d’argile)
 1770 Perlite
 
-94
+1771 Vermiculite
+
+95
 
 4
 
-45 % CaCO3 Carbonate de calcium
+Broyage et traitement
+de roche
 
 Produit obtenu par
 broyage et tamisage
 de matières premières
 volcaniques (rhyolithe), chauffage en
 conditions de dépression
-
-916.171.1
-
-O sur le Livre des engrais
-
-Amendements
-
-Annexe 1, partie 5
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités
-(en pourcentages des éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres
-exigences
-
-Composition;
-mode d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
-4
-
-1771 Vermiculite
-
 Produit obtenu par
 expansion de la
 vermiculite, un
@@ -9580,14 +9659,57 @@ minéral argileux, à
 une température
 avoisinant 1100
 degrés Celsius
-Produit obtenu par
-expansion de minéraux argileux à une
-température avoisinant 1150 degrés
-Celsius
+
+916.171.1
+
+Production agricole
+
+Amendements
+
+Annexe 1, partie 5
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants déterminant
+minimales
+le type, formes et solubilités
+(en pourcentages des éléments fertilisants
+de poids)
+
+Indications concernant l’évaluation
+des éléments fertilisants; autres
+exigences
+
+Composition;
+mode d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+4
 
 1772 Leca
 
-2.
+Produit obtenu par
+expansion de minéraux argileux, à une
+température avoisinant 1150 degrés
+Celsius
+
+7.
 Amendements organiques
 1810 Tourbe
 40 % MO
@@ -9607,26 +9729,25 @@ organique
 
 Matière organique
 
-95
+96
 
-Matière organique évaluée par Produit constitué dans Cendres, au plus 10 %.
-la perte au feu
+Au plus 3 % d’une ou de
+plusieurs des substances
+suivantes: azote, phosphate,
+potassium et soufre
+
+Produit constitué dans Cendres, au plus 10 %.
 les tourbières par
 l’accumulation de
 résidus végétaux
-Matière organique évaluée par Produit obtenu par
-la perte au feu
+Produit obtenu par
 dessiccation de la
 tourbe
-Traitement de matièAu plus 3 % d’une ou de
-res d’origine végétaplusieurs des substances
-le, animale ou microsuivantes: azote, phosphate,
-potassium et soufre
-bienne
+Traitement de matières d’origine végétale, animale ou microbienne
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Amendements
 
@@ -9677,18 +9798,19 @@ Traitement de matières d’origine végétale, animale ou microbienne et adjonc
 de composants
 minéraux
 
-3.
-Amendements organominéraux
+8.
+Amendements organo-minéraux
 1910 Amendement organo10 % MO
-minéraux
+minéral
 
-96
+97
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
-Annexe 1, partie 611
+Annexe 1,
+partie 6
 
 Engrais soumis à l’annonce obligatoire
 Engrais de ferme, engrais de recyclage et autres produits
@@ -9728,25 +9850,14 @@ Dispositions particulières
 
 7
 
-Traités ou non traités.
-La préparation ou
-l’utilisation des engrais
-de ferme doit empêcher
-la dissémination
-d’organismes indésirables tels les organismes
-pathogènes ou les
-semences de néophytes
-Séchage et, le cas
-échéant, conditionnement du fumier ou des
-déjections animales en
-granulés ou en bouchons (pellets)
-
 Indiquer l’espèce animale
 dont proviennent les engrais
 de ferme. Il y a lieu
 d’indiquer la forme sous
 laquelle les engrais de ferme
 se présentent (type de transformation).
+L’espèce animale produisant
+le fumier doit être indiquée.
 
 4
 
@@ -9756,7 +9867,9 @@ Azote total
 Phosphate total
 Potasse total
 Matière organique
-Substance sèche
+Matière sèche
+
+Traités ou non traités
 
 2011 Fumier séché
 
@@ -9766,110 +9879,15 @@ Potasse total
 Matière organique
 Substance sèche
 
+Séchage et, le cas
+échéant, conditionnement du fumier ou des
+déjections animales en
+granulés ou en bouchons (pellets)
+
 40 % MO
-2020 Boues d’épuration
-
-11
-
-97
-
-Mise à jour selon le ch. I de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5847).
-
-L’espèce animale produisant
-le fumier doit être indiquée.
-
-Exigences selon ORRChim
-(RS 814.81)
-
-916.171.1
-
-Agriculture
-
-Engrais de ferme, engrais de recyclage
-
-Annexe 1, partie 6
-
-No
-
-Dénomination du type
-
-Teneurs
-Composants déterminant
-minimales
-le type, formes et solubilités
-(en pourcentages des éléments fertilisants
-de poids)
-
-Indications concernant l’évaluation
-des éléments fertilisants; autres exigences
-
-Composition;
-mode d’obtention
-
-Dispositions particulières
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-3%N
-
-Azote total
-Phosphate total
-Potasse total
-Calcium
-Magnésium
-Matière organique
-Substance sèche
-Conductibilité électrique
-Azote total
-Phosphate total
-Potasse total
-Calcium
-Magnésium
-Matière organique
-Substance sèche
-Conductibilité électrique
-Azote organique
-
-2030 Compost
-
-2040 Digestats, solides ou
-liquides
-
-2060 Poussière de laine
+2020 Abrogé
 
 98
-
-La fabrication ou
-l’utilisation doit empêcher la dissémination
-d’organismes indésirables tels les organismes
-pathogènes ou les
-semences de néophytes
-La fabrication ou
-l’utilisation doit empêcher la dissémination
-d’organismes indésirables tels les organismes
-pathogènes ou les
-semences de néophytes
-Azote évalué comme azote
-organique
-
-Déchets riches en azote Il doit être fait mention de
-issus du traitement de
-l’origine; la teneur en azote
-la laine et de matières
-organique doit être déclarée.
-similaires
 
 916.171.1
 
@@ -9920,14 +9938,80 @@ matières
 Des agents à ajouter au purin
 ou au fumier.
 
+2030 Compost
+
+2040 Digestats, solides ou
+liquides
+
+2060 Abrogé
 2070 Agent à ajouter aux
 engrais de ferme
+
+99
+
+4
+
+Azote total
+Phosphate total
+Potasse total
+Calcium
+Magnésium
+Matière organique
+Matière sèche
+Conductibilité électrique
+Azote total
+Phosphate total
+Potasse total
+Calcium
+Magnésium
+Matière organique
+Matière sèche
+Conductibilité électrique
+
+916.171.1
+
+Production agricole
+
+Engrais de ferme, engrais de recyclage
+
+Annexe 1, partie 6
+
+No
+
+Dénomination du type
+
+Teneurs
+Composants déterminant
+minimales
+le type, formes et solubilités
+(en pourcentages des éléments fertilisants
+de poids)
+
+Indications concernant l’évaluation
+des éléments fertilisants; autres exigences
+
+Composition;
+mode d’obtention
+
+Dispositions particulières
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
 
 2080 Mélange des produits
 2010, 2011 et 2030 à
 2070
 
-99
+100
 
 4
 
@@ -9937,7 +10021,7 @@ les concernant.
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Annexe 2
 (art. 15)
@@ -10008,11 +10092,11 @@ Engrais azoté en suspension contenant de l’urée formaldéhyde 0,4
 Urée – sulfate d’ammoniaque
 0,5
 
-100
+101
 
 916.171.1
 
-O sur le Livre des engrais
+Production agricole
 
 Valeurs absolues
 en N, P2O5, K2O,
@@ -10110,11 +10194,11 @@ Engrais ternaires
 
 2.2
 
-101
+102
 
 916.171.1
 
-Agriculture
+O sur le Livre des engrais
 
 Valeurs absolues
 en N, P2O5, K2O,
@@ -10188,25 +10272,20 @@ K2O
 0,2
 b. Ecarts maximaux par rapport à la teneur déclarée globalement 0,5
 
-102
-
-O sur le Livre des engrais
-
-916.171.1
-Annexe 3
-(art. 17)
-
-Modification du droit en vigueur
-…12
-
-12
-
-La mod. peut être consultée au RO 2007 6311.
-
 103
 
 916.171.1
 
+Production agricole
+
+Annexe 3
+(art. 17)
+
+Modification du droit en vigueur
+…20
+
+20
+
 104
 
-Agriculture
+La mod. peut être consultée au RO 2007 6311.
