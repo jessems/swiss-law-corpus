@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/3/4"
-title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub"
+title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und unverschmutztem Aushub"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/3/4/versions/1022/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/3/4/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7337"
 format: "lexwork"
 ---
 
 VIII B/3/4
 
-Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und sauberem Aushub \*
+Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und unverschmutztem Aushub \*
 
-Vom 01.04.2003 (Stand 01.01.2007)
+Vom 01.04.2003 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 2 Abgabepflicht
 
-<sup>1</sup> Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
+<sup>1</sup> Die Abgabe ist vom Betreiber von Deponien und Rekultivierungen geschuldet, auf denen Inertstoffe und/oder unverschmutzter Aushub abgelagert werden. \*
 
 ###### Art. 3 Abgabesatz
 
@@ -58,6 +58,8 @@ SBE VIII/7 400
 | 21.03.2006 | 07.05.2006 | Art. 4a | eingefügt | SBE IX/7 389 |
 | 26.09.2006 | 01.01.2007 | Erlasstitel | geändert | SBE X/3 133 |
 | 26.09.2006 | 01.01.2007 | Art. 3 Abs. 1 | geändert | SBE X/3 133 |
+| 14.05.2013 | 01.01.2014 | Erlasstitel | geändert | SBE 2013 27 |
+| 14.05.2013 | 01.01.2014 | Art. 2 Abs. 1 | geändert | SBE 2013 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -65,6 +67,8 @@ SBE VIII/7 400
 |---|---|---|---|---|
 | Erlass | 01.04.2003 | 01.01.2004 | Erstfassung | SBE VIII/7 400 |
 | Erlasstitel | 26.09.2006 | 01.01.2007 | geändert | SBE X/3 133 |
+| Erlasstitel | 14.05.2013 | 01.01.2014 | geändert | SBE 2013 27 |
+| Art. 2 Abs. 1 | 14.05.2013 | 01.01.2014 | geändert | SBE 2013 27 |
 | Art. 3 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | SBE IX/1 17 |
 | Art. 3 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | SBE X/3 133 |
 | Art. 4a | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 389 |
