@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/172435/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -597,8 +597,8 @@ a) les équipements communaux, à l'exception des équipements visés à l’art
 b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
 c) les indemnités versées en application de l’article 30F.
 2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés.
-3 Le fonds de compensation verse à la caisse de l’Etat les montants qui, sans la taxation prévue à l’article 30J, auraient été perçus au titre de l’impôt sur les bénéfices et gains
-immobiliers.
+3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les
+bénéfices et gains immobiliers.(64)
 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
 Art. 30E (51) Avantage
 1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
@@ -655,8 +655,8 @@ Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
-correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
 
+correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
 Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
@@ -885,6 +885,7 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 61. n.t. : rectification selon 7C/1, B 2 05 (35A)
 62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2)
 63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6)
+64. n.t. : 30D/3
 
 03.04.2009
 
@@ -916,6 +917,7 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 15.05.2012
 03.09.2012
 04.03.2013
+04.10.2013
 
 12.05.2012
 28.08.2013
@@ -923,5 +925,6 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 15.05.2012
 03.09.2012
 04.03.2013
+01.01.2014
 
 Modifications et commentaire :
