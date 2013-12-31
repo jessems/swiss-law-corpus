@@ -1,27 +1,27 @@
 ---
 jurisdiction: "SZ"
 number: "545.110"
-title: "Verordnung über die öffentlichen Ruhetage"
+title: "Ruhetagsgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/85095/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17255"
 format: "pdf-layout"
 ---
 
-# Verordnung über die öffentlichen Ruhetage[^1]
+# Ruhetagsgesetz[^1]
 
 (Vom 21. November 2001)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Bst. e der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 ###### § 1 Zweck
 
-Die Verordnung will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung sowie gemeinsame religiöse, soziale, kulturelle und sportliche Betätigungen ermöglichen.
+Das Gesetz will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung sowie gemeinsame religiöse, soziale, kulturelle und sportliche Betätigungen ermöglichen.
 
 ###### § 2 Geltungsbereich
 
@@ -32,7 +32,7 @@ Die Verordnung will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung so
 - 3. Feiertage: Neujahr, Dreikönige, St. Josef, Ostermontag, Pfingstmontag, Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Maria Empfängnis, und Stephanstag;
 - 4. die von der Gemeindeversammlung bezeichneten Feiertage.
 
-<sup>2</sup> Neujahr, St. Josef, Karfreitag, Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Allerheiligen und Weihnachten sind im Sinne des Arbeitsgesetzes[^3] den Sonntagen gleichgestellt
+<sup>2</sup> Neujahr, St. Josef, Karfreitag, Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Allerheiligen und Weihnachten sind im Sinne des Arbeitsgesetzes[^2] den Sonntagen gleichgestellt
 
 ###### § 3 Sonntags- und Feiertagsruhe
 
@@ -40,7 +40,7 @@ Die Verordnung will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung so
 
 <sup>2</sup> Ausgenommen sind:
 
-- 1. Betriebsarten, die gemäss Verordnung 2 zum Arbeitsgesetz[^4] vom Verbot der Sonntagsarbeit ausgenommen sind, oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
+- 1. Betriebsarten, die gemäss Verordnung 2 zum Arbeitsgesetz[^3] vom Verbot der Sonntagsarbeit ausgenommen sind, oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
 - 2. Personenbeförderungen und dringende Warentransporte;
 - 3. Unaufschiebbare Arbeiten in Gärtnerei- und Landwirtschaftsbetrieben sowie in der Tierhaltung;
 - 4. Traditionelle Märkte und Umzüge;
@@ -73,11 +73,11 @@ An hohen Feiertagen sind überdies untersagt:
 
 ###### § 6 Vollzug
 
-Der Regierungsrat erlässt Ausführungsbestimmungen und übt die Aufsicht über den Vollzug dieser Verordnung aus.
+Der Regierungsrat erlässt Ausführungsbestimmungen und übt die Aufsicht über den Vollzug dieses Gesetzes aus.
 
-###### § 7 Strafbestimmung
+###### § 7[^4] Strafbestimmung
 
-<sup>1</sup> Mit Haft oder Busse bis Fr. 50 000.--, bei Gewinnsucht mit Busse bis Fr. 200 000.-- wird bestraft,
+<sup>1</sup> Mit Busse bis Fr. 50 000.--, bei Gewinnsucht mit Busse bis Fr. 200 000.-- wird bestraft,
 
 - a) wer die dem Sonn- oder Feiertag angemessene Ruhe und Würde ernstlich stört (§ 3);
 - b) wer den Bestimmungen zum Schutz der hohen Feiertage zuwiderhandelt (§ 4);
@@ -95,19 +95,20 @@ Der Regierungsrat erlässt Ausführungsbestimmungen und übt die Aufsicht über 
 
 <sup>2</sup> Am Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischen Bettag, Allerheiligen und Weihnachten müssen sie geschlossen bleiben.
 
-###### § 9 Referendum und Inkrafttreten
+###### § 9[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: Abl 2001 1904.
-[^2]: SRSZ 100.000.
-[^3]: SR 822.11.
-[^4]: SR 822.112.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl 2001 1904 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 822.11.
+[^3]: SR 822.112.
+[^4]: Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
 [^5]: SR 311.0.
 [^6]: GS 17-301.
 [^7]: SRSZ 542.110.
-[^8]: 1. Januar 2002 (Abl 2002 54).
+[^8]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^9]: 1. Januar 2002 (Abl 2002 54); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
