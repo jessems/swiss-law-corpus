@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/90023/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 des Staatspersonals
-vom 9. Dezember 2003 (Stand 1. Januar 2013)
+vom 9. Dezember 2003 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 1.1. Geltungsbereich
@@ -101,8 +101,8 @@ vom Volk und vom Grossen Rat auf Amtsdauer gewählten Personen.
 § 7
 Ämter, Anstalten und Gerichte
 1 Ämter, Anstalten und Gerichte stellen alle nicht vom Regierungsrat, den Departementen oder der Staatskanzlei anzustellenden Mitarbeiterinnen und Mitarbeiter an.
-Sie sind für die Regelung aller übrigen mit dem Dienstverhältnis dieser Personen
-zusammenhängenden Geschäftsfälle zuständig, insbesondere auch für die Beendigung des Dienstverhältnisses.
+Sie sind für die Regelung aller übrigen mit dem Dienstverhältnis dieser Personen zusammenhängenden Geschäftsfälle zuständig, insbesondere auch für die Beendigung
+des Dienstverhältnisses.
 2 Eine Delegation dieser Kompetenz ist nur mit schriftlicher Zustimmung des Departementes oder der Staatskanzlei zulässig.
 3 Diese Kompetenzen gelten unter Beachtung der finanziellen Vorgaben, des Leistungsauftrages und des Stellenplanes.
 
@@ -129,8 +129,8 @@ oder persönlich wahr.
 vor Änderungen personalrechtlicher Bestimmungen frühzeitig informiert und zur
 Vernehmlassung eingeladen.
 3 Die dem Dachverband nicht angeschlossenen Personalverbände werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre Mitglieder in wesentlichen
-Bereichen betreffen, zur Vernehmlassung eingeladen, sofern diese Verbände eine eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen
-Personals vertreten.
+Bereichen betreffen, zur Vernehmlassung eingeladen, sofern diese Verbände eine
+eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen Personals vertreten.
 4 Für den Einbezug der Personalverbände ist das Departement für Finanzen und Soziales zuständig.
 § 10
 Personalkommission
@@ -255,10 +255,8 @@ Kündigungsfristen und -termine im Allgemeinen
 2 Unter Vorbehalt abweichender Regelungen kann ein Anstellungs- oder Praktikumsverhältnis nach Ablauf der Probezeit beidseitig auf das Ende eines Monats unter Einhaltung folgender Fristen aufgelöst werden:
 1.
 1 Monat im 1. Dienstjahr;
-2.
-2 Monate vom 2. bis 9. Dienstjahr;
-3.
-3 Monate ab dem 10. Dienstjahr.
+2. * 3 Monate ab dem 2. Dienstjahr.
+3. * …
 § 20
 Kündigungsfristen und -termine im Besonderen
 1 Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung richtet sich die
@@ -433,15 +431,15 @@ wurden.
 § 31
 Altersrücktritt
 1 Der altersmässige Rücktritt der Mitarbeiterinnen und Mitarbeiter kann zwischen
-dem vollendeten 60. und dem vollendeten 65. Altersjahr erfolgen.
+dem vollendeten 58. und dem vollendeten 65. Altersjahr erfolgen. *
 2 Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung gewählt werden.
 3 Beim altersmässigen Rücktritt gelten die Kündigungsfristen und die Formvorschriften für Kündigungen analog.
 § 32
 Beendigung altershalber
 1 Das Dienstverhältnis endet auf Ende des Monats, in welchem die Mitarbeiterin
 oder der Mitarbeiter das 65. Altersjahr vollendet.
-2 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des Kantons liegt. Es
-ist ein neues, befristetes Dienstverhältnis zu begründen, wobei keine Probezeit angesetzt wird.
+2 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des Kantons liegt. Das
+Dienstverhältnis ist in diesen Fällen in ein befristetes Dienstverhältnis umzuwandeln, wobei keine Probezeit angesetzt wird. *
 3 Vom Regierungsrat auf Amtsdauer gewählte Mitarbeiterinnen und Mitarbeiter werden in der Regel bis auf Ende des Monats wiedergewählt, in welchem sie das 65. Altersjahr vollenden.
 
 11
@@ -495,9 +493,8 @@ Vorwürfen nachzugehen und geeignete Massnahmen in die Wege zu leiten. Es besteh
 § 36
 Rechtliche Unterstützung
 1 Wird eine Mitarbeiterin oder ein Mitarbeiter im Zusammenhang mit der Erfüllung
-der Aufgaben auf dem Rechtsweg belangt oder erweist sich in diesem Zusammenhang die Beschreitung des Rechtsweges zur Wahrung der Rechte als notwendig und
-angemessen, so gewährt das Departement in der Regel durch Beizug einer juristischen Sachbearbeiterin oder eines juristischen Sachbearbeiters sowie in begründeten
-Fällen durch Kostenübernahme einer anwaltlichen Vertretung für das erstinstanzliche Verfahren Rechtsschutz. Es kann den Rechtsschutz auch in nachfolgenden Verfahren gewähren. *
+der Aufgaben auf dem Rechtsweg belangt oder erweist sich in diesem Zusammenhang die Beschreitung des Rechtsweges zur Wahrung der Rechte als notwendig
+und angemessen, so gewährt das Departement in der Regel durch Beizug einer juristischen Sachbearbeiterin oder eines juristischen Sachbearbeiters sowie in begründeten Fällen durch Kostenübernahme einer anwaltlichen Vertretung für das erstinstanzliche Verfahren Rechtsschutz. Es kann den Rechtsschutz auch in nachfolgen den Verfahren gewähren. *
 2 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die Mitarbeiterin oder der Mitarbeiter eine schwerwiegende und offenkundige Pflichtverletzung
 begangen hat. Er kann entfallen, wenn der Kanton Gegenpartei ist.
 3 Der Regierungsrat kann eine Kostenrückerstattung verfügen, wenn das Verfahren
@@ -560,7 +557,9 @@ Mitarbeiter einen persönlichen Prämienanteil zu leisten.
 § 42
 Ferienanspruch
 1 Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu:
-1. * 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr;
+1. * 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr. Vorbehalten bleibt die Verwendung von fünf Ferientagen
+innerhalb der Ausbildungszeit für das obligatorische Lehrlingslager oder für
+gleichwertige Veranstaltungen gemäss den Richtlinien des Personalamtes;
 2. * 27 Arbeitstage bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr
 vollendet wird;
 3. * 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet
@@ -574,7 +573,6 @@ wird.
 Ferienbezug
 1 Ferien werden von der vorgesetzten Person unter Berücksichtigung der betrieblichen Gegebenheiten und in Absprache mit der Mitarbeiterin oder dem Mitarbeiter
 festgelegt.
-
 1)
 2)
 
@@ -833,7 +831,9 @@ Pflichtzeit
 1.2. Fr. 5 001.- bis Fr. 15 000.12 Monate
 1.3. Fr. 15 001.- bis Fr. 30 000.24 Monate
 1.4. über Fr. 30 000.36 Monate
-3 Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Absatz 2. Die Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der Grundbesoldung und allfälliger Funktionszulagen.
+3 Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Absatz 2. Die
+Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der
+Grundbesoldung und allfälliger Funktionszulagen.
 4 Die Pflichtzeit wird durch unbezahlte Urlaube von über 30 Tagen unterbrochen. *
 5 Parallel laufende Pflichtzeiten sind nicht zulässig. Wird bei einer bestehenden
 Pflichtzeit eine weitere Kostenbeteiligung des Kantons beansprucht, beginnt die
@@ -1019,7 +1019,8 @@ die Zeit zwischen 06.30 und 19.00 Uhr gilt als Tagesrahmen, innerhalb welchem di
 die Ansprechzeiten sind jeweils von Montag bis Freitag von 8.00 bis
 11.30 Uhr und von 13.30 bis 17.00 Uhr zu gewährleisten;
 4.
-bei einer Arbeitsleistung von mehr als sechs Stunden ist eine nicht zur Ar beitszeit zu rechnende Pause von mindestens 30 Minuten einzuhalten;
+bei einer Arbeitsleistung von mehr als sechs Stunden ist eine nicht zur
+Arbeitszeit zu rechnende Pause von mindestens 30 Minuten einzuhalten;
 5.
 für weitere Pausen können pro Halbtag höchstens 15 Minuten an die Arbeitszeit angerechnet werden.
 3 Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten und Gerichte können in begründeten Fällen für einzelne Betriebe oder Mitarbeiterinnen und Mitarbeiter Ausnahmen von den Regeln in Absatz 2 vorsehen.
@@ -1068,6 +1069,7 @@ Informationspflicht
 1 Die Ausübung von Nebenbeschäftigungen und die Übernahme öffentlicher Ämter
 ist zulässig, wenn sie die dienstliche Aufgabenerfüllung nicht beeinträchtigen, mit
 dem Dienstverhältnis vereinbar sind und keine Interessenkollisionen zur Folge haben.
+1bis Der maximale Beschäftigungsgrad aller entgeltlichen Haupt- und Nebenbeschäftigungen darf 110 % nicht übersteigen. In begründeten Fällen können zeitlich beschränkte Ausnahmen bewilligt werden. *
 2 Mitarbeiterinnen und Mitarbeiter haben ihre vorgesetzte Stelle zu informieren, bevor sie ein öffentliches Amt übernehmen oder eine Nebenbeschäftigung aufnehmen.
 Vorbehalten bleiben Ämter mit Amtszwang.
 
@@ -1217,11 +1219,10 @@ dieser Verordnung als solche weiter geführt.
 3
 
 § 88a * Übergangsrecht
-1 Sperrfristen nach § 25 Absatz 4, die vor dem 31. Januar 2006 eingetreten sind,
-richten sich nach bisherigem Recht.
-2 Mitarbeiterinnen und Mitarbeiter mit Mehrfachanstellungen, die über dem Maximum gemäss § 4a dieser Verordnung liegen, haben eine Reduktion auf das zulässige
-Mass in der Regel per 31. Juli 2006 zu veranlassen. Kommen sie dieser Verpflichtung nicht nach, kann der Kanton die Kündigung einer Teilbeschäftigung mit einer
-Kündigungsfrist von einem Monat aussprechen.
+1 Für Dienstverhältnisse, die beim Inkrafttreten der vorliegenden Verordnung bereits
+gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht. *
+2 Kündigungen, welche nach Inkrafttreten der vorliegenden Verordnung und vor
+dem 1. Juli 2014 ausgesprochen werden, richten sich nach bisherigem Recht. *
 § 89
 Inkraftsetzung
 1 Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
@@ -1238,13 +1239,18 @@ Element
 § 6 Abs. 1
 § 8 Abs. 2
 § 17 Abs. 1, 4.
+§ 19 Abs. 2, 2.
+§ 19 Abs. 2, 3.
 § 25 Abs. 4
 § 27 Abs. 1, 1.
 § 27 Abs. 2
 Titel 4.6.
 § 30
+§ 31 Abs. 1
+§ 32 Abs. 2
 § 35 Abs. 1
 § 36 Abs. 1
+§ 42 Abs. 1, 1.
 § 42 Abs. 1, 1.
 § 42 Abs. 1, 2.
 § 42 Abs. 1, 3.
@@ -1259,8 +1265,11 @@ Titel 4.6.
 § 64a
 § 65 Abs. 1
 § 65a
+§ 74 Abs. 1bis
 § 87
 § 88a
+§ 88a Abs. 1
+§ 88a Abs. 2
 
 32
 
@@ -1269,14 +1278,19 @@ Beschluss
 23.11.2010
 25.09.2012
 23.11.2010
+19.11.2013
+19.11.2013
 16.01.2006
 27.11.2007
 27.11.2007
 16.01.2006
 16.01.2006
+19.11.2013
+19.11.2013
 27.11.2007
 25.09.2012
 27.11.2007
+19.11.2013
 27.11.2007
 27.11.2007
 27.11.2007
@@ -1290,22 +1304,30 @@ Beschluss
 13.12.2011
 25.09.2012
 25.09.2012
+19.11.2013
 27.11.2007
 16.01.2006
+19.11.2013
+19.11.2013
 
 Inkrafttreten
 01.01.2006
 01.01.2011
 01.01.2013
 01.01.2011
+01.01.2014
+01.01.2014
 01.01.2006
 01.01.2008
 01.01.2008
 01.01.2006
 01.01.2006
+01.01.2014
+01.01.2014
 01.01.2008
 01.01.2013
 01.01.2008
+01.01.2014
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1319,14 +1341,19 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2013
+01.01.2014
 01.01.2008
 01.01.2006
+01.01.2014
+01.01.2014
 
 Änderung
 eingefügt
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1340,6 +1367,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1348,22 +1378,30 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 Amtsblatt
 ABl. 3/2006
 ABl. 47/2010
 ABl. 40/2012
 ABl. 47/2010
+ABl. 47/2013
+ABl. 47/2013
 ABl. 3/2006
 ABl. 48/2007
 ABl. 48/2007
 ABl. 3/2006
 ABl. 3/2006
+ABl. 47/2013
+ABl. 47/2013
 ABl. 48/2007
 ABl. 40/2012
 ABl. 48/2007
+ABl. 47/2013
 ABl. 48/2007
 ABl. 48/2007
 ABl. 48/2007
@@ -1377,5 +1415,8 @@ ABl. 48/2007
 ABl. 51/2011
 ABl. 40/2012
 ABl. 40/2012
+ABl. 47/2013
 ABl. 48/2007
 ABl. 3/2006
+ABl. 47/2013
+ABl. 47/2013
