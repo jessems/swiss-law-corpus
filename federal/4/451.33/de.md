@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Verordnung vom 7. September 1994 über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung)"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20100201-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nationaler Bedeutung
 451.33
 
 (Flachmoorverordnung)
-vom 7. September 1994 (Stand am 1. Februar 2010)
+vom 7. September 1994 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -61,8 +61,7 @@ SR 451
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 4
-Fassung gemäss Ziff. I 3 der V vom 15. Jan. 2003 über die Änderung der
-Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG
+Fassung gemäss Ziff. I 3 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG, in Kraft seit 1. Febr. 2003
 (AS 2003 249).
 
 1
@@ -99,9 +98,8 @@ Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne
 der Raumplanungsgesetzgebung regeln, mit dieser Verordnung übereinstimmen;
 
 b.5 keine Bauten und Anlagen errichtet und keine Bodenveränderungen vorgenommen werden, insbesondere durch Entwässerungen, das Pflügen sowie
-das Ausbringen von Stoffen oder Zubereitungen im Sinne der Chemikalienverordnung vom 18. Mai 20056 oder von Biozidprodukten im Sinne der
-Biozidprodukteverordnung vom 18. Mai 20057; ausgenommen sind, unter
-Vorbehalt der Buchstaben d und e, Bauten, Anlagen und Bodenveränderungen, die der Aufrechterhaltung des Schutzziels dienen;
+das Ausbringen von Stoffen oder Zubereitungen im Sinne der Chemikalienverordnung vom 18. Mai 20056 oder von Biozidprodukten im Sinne der Biozidprodukteverordnung vom 18. Mai 20057; ausgenommen sind, unter Vorbehalt der Buchstaben d und e, Bauten, Anlagen und Bodenveränderungen,
+die der Aufrechterhaltung des Schutzziels dienen;
 
 5
 
@@ -118,8 +116,7 @@ das Schutzziel nicht zusätzlich beeinträchtigen;
 d.
 
 zur Aufrechterhaltung der bisherigen landwirtschaftlichen Nutzung nur solche Bauten und Anlagen errichtet, unterhalten und erneuert und nur solche
-Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht
-widersprechen;
+Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht widersprechen;
 
 Fassung gemäss Ziff. II 3 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
@@ -141,12 +138,11 @@ wurden;
 f.
 
 die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der
-Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht
-haben, rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz
-vom 22. Juni 19798 entsprechen, rechtskräftig bewilligt worden sind; ist eine
+Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht haben, rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen
+und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom
+22. Juni 19798 entsprechen, rechtskräftig bewilligt worden sind; ist eine
 Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich oder für die
-Erreichung des Schutzziels unverhältnismässig, so ist für angemessenen
-Ersatz oder Ausgleich zu sorgen;
+Erreichung des Schutzziels unverhältnismässig, so ist für angemessenen Ersatz oder Ausgleich zu sorgen;
 
 g.
 
@@ -159,8 +155,7 @@ die forstliche Bewirtschaftung mit dem Schutzziel in Einklang steht;
 
 i.
 
-die Verbuschung bei jeder sich bietenden Gelegenheit verhindert und die
-typische Moorvegetation erhalten werden;
+die Verbuschung bei jeder sich bietenden Gelegenheit verhindert und die typische Moorvegetation erhalten werden;
 
 k.
 
@@ -242,34 +237,33 @@ dieser Verordnung.
 
 dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
 16. Januar 199110 über den Natur- und Heimatschutz (NHV).11
-3 Umfassen Objekte nach dieser Verordnung Flächen, die nach Artikel 4 der Direkt-
+3 Umfassen Objekte nach dieser Verordnung Flächen, für die nach den Artikeln
 
-zahlungsverordnung vom 7. Dezember 199812 beitragsberechtigt sind, so werden für
-diese Flächen anstelle der Unterhaltsbeiträge nach den Artikeln 18 und 19 NHV
-Beiträge nach Artikel 3 Absatz 3 der Öko-Qualitätsverordnung vom 4. April 200113
-gewährt.14
+55–62 der Direktzahlungsverordnung vom 23. Oktober 201312 beitragsberechtigt
+sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege
+nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung
+gewährt.13
 
 10
 11
 12
 13
-14
 
 4
 
 SR 451.1
 Fassung gemäss Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
-seit 1. Febr. 2010 (SR 451.37).
+seit 1. Febr. 2010 (AS 2010 283).
 SR 910.13
-SR 910.14
-Eingefügt durch Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
-seit 1. Febr. 2010 (SR 451.37).
+Eingefügt durch Art. 18 Ziff. 1 der Trockenwiesenverordnung vom 13. Jan. 2010
+(AS 2010 283). Fassung gemäss Anhang 9 Ziff. 4 der Direktzahlungsverordnung vom
+23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 Flachmoorverordnung
 
 451.33
 
-Art. 1215
+Art. 1214
 Art. 13
 
 Inkrafttreten
@@ -281,11 +275,11 @@ Verordnung tritt mit Ausnahme von Artikel 5 Absatz 2 Buchstabe f am
 
 2 Artikel 5 Absatz 2 Buchstabe f tritt auf den Zeitpunkt des Inkrafttretens der Ände-
 
-rung des NHG16 (gemäss Botschaft vom 26. Juni 199117) in Kraft.
+rung des NHG15 (gemäss Botschaft vom 26. Juni 199116) in Kraft.
 
+14
 15
 16
-17
 
 Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
 (AS 2004 1799).
@@ -298,7 +292,7 @@ BBl 1991 III 1121
 
 Natur- und Heimatschutz
 
-Anhang 118
+Anhang 117
 (Art. 1)
 
 Liste der Flachmoore von nationaler Bedeutung
@@ -344,7 +338,7 @@ Kanton Zürich
 Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
-18
+17
 
 6
 
@@ -484,7 +478,7 @@ Nr. Lokalität
 862 Langenmoos
 865 Schachen
 868 Moos Schönenhof
-19
+18
 
 Gemeinde(n)
 
@@ -507,7 +501,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal19
+Turbenthal18
 Gossau
 Bäretswil
 Bäretswil
@@ -633,8 +627,8 @@ Nr. Lokalität
 2207 Hüttenriet
 2209 Näppenacher
 2210 Hofhalden
+19
 20
-21
 
 8
 
@@ -653,13 +647,13 @@ Schönenberg, Wädenswil
 Schönenberg
 Schönenberg
 Schönenberg
-Hütten20
+Hütten19
 Höri, Neerach, Niederglatt
 Kleinandelfingen
 Ossingen
 Ossingen
 Truttikon
-Waltalingen21
+Waltalingen20
 Hettlingen
 Hettlingen
 Dägerlen, Dinhard
@@ -766,9 +760,9 @@ Aufnahme Revisionen
 Seegräben, Pfäffikon
 Seegräben, Wetzikon,
 Pfäffikon
-Richterswil22
+Richterswil21
 Schönenberg
-Maschwanden23
+Maschwanden22
 Kappel am Albis
 Hausen am Albis, Rifferswil
 
@@ -853,8 +847,8 @@ Gsteig
 Gsteig
 1620 Tschärzis
 Gsteig
+21
 22
-23
 
 1996
 
@@ -952,14 +946,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Ins24
+Gampelen, Ins23
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach25
+2486 Wilermoos/Fräschelsweiher Kallnach24
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -988,8 +982,8 @@ Zweisimmen
 3040 Fäng/Hinder der Egg/Göüch Saanen
 3046 Lerchmatt/Schmittmoos
 Thierachern
+23
 24
-25
 
 10
 
@@ -1151,7 +1145,7 @@ Guggisberg
 3135 Stierenmoos/Im lätzen Hengst Rüschegg
 3360 Schönisei/Harzisboden
 Habkern, Oberried
-am Brienzersee26
+am Brienzersee25
 3457 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1172,7 +1166,7 @@ Habkern
 3474 Hintere und Vordere Nollen Habkern
 3476 Moor zwischen Lombachalp Habkern
 und Teufen
-26
+25
 
 Aufnahme Revisionen
 
@@ -1553,13 +1547,13 @@ Sattelpass
 3328 Wasserfallenegg/Grön
 3352 Müseren
 3353 Südlich Ober Saffertberg
+26
 27
 28
 29
 30
 31
 32
-33
 
 14
 
@@ -1576,13 +1570,13 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg27
+Kriens, Schwarzenberg26
 Schwarzenberg
 Schwarzenberg
 Kriens
 Horw
-Entlebuch28
-Udligenswil29
+Entlebuch27
+Udligenswil28
 Escholzmatt, Flühli
 Flühli
 Flühli
@@ -1590,8 +1584,8 @@ Flühli
 Flühli
 Flühli
 Flühli
+Entlebuch29
 Entlebuch30
-Entlebuch31
 Flühli
 Flühli
 Flühli
@@ -1599,10 +1593,10 @@ Flühli
 Flühli
 Flühli
 Flühli
+Flühli
+Flühli31
 Flühli
 Flühli32
-Flühli
-Flühli33
 
 1994
 1994
@@ -1718,7 +1712,7 @@ Aufnahme Revisionen
 Flühli
 Flühli
 Flühli
-Flühli34
+Flühli33
 Marbach
 Entlebuch
 
@@ -1759,7 +1753,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch35
+Entlebuch34
 Marbach
 Marbach
 Marbach
@@ -1797,7 +1791,7 @@ Schwarzenberg
 1994
 1994
 
-Andermatt36
+Andermatt35
 
 1998
 
@@ -1805,8 +1799,8 @@ Andermatt36
 
 Kanton Uri
 1643 Oberalppass
+33
 34
-35
 
 Das Objekt liegt in den Gemeinden Flühli LU/Habkern, Oberried am Brienzersee BE.
 Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
@@ -1876,13 +1870,13 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau37
+Wollerau36
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
-Schübelbach, Reichenburg38
+Schübelbach, Reichenburg37
 Schübelbach
 Innerthal
 
@@ -1909,7 +1903,7 @@ Innerthal
 Innerthal
 Muotathal
 Tuggen
-Innerthal39
+Innerthal38
 Wangen
 
 1996
@@ -1946,10 +1940,10 @@ Hinter Gwürz
 1832 Rüschenzopf
 1838 Scheidegg
 1844 Nuoler Ried
+35
 36
 37
 38
-39
 
 16
 
@@ -1995,9 +1989,9 @@ Nr. Lokalität
 
 Gemeinde(n)
 
-Rothenthurm40
+Rothenthurm39
 Feusisberg
-Wollerau41
+Wollerau40
 Feusisberg, Wollerau
 Einsiedeln
 Einsiedeln
@@ -2035,7 +2029,7 @@ Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
 3002 Weiherried
-Küssnacht am Rigi42
+Küssnacht am Rigi41
 3017 Langerli/Riedhütte/Rohrboden Lauerz
 3020 Schornen
 Schwyz
@@ -2055,9 +2049,9 @@ Alpthal
 Einsiedeln, Unteriberg
 3163 Euthal
 Einsiedeln
+39
 40
 41
-42
 
 Aufnahme Revisionen
 
@@ -2310,10 +2304,10 @@ Nr. Lokalität
 3300 Totmoos
 3301 Emmen
 3304 Alpoglen
+42
 43
 44
 45
-46
 
 Gemeinde(n)
 
@@ -2327,7 +2321,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach43
+Alpnach42
 Alpnach
 Alpnach
 Alpnach
@@ -2350,12 +2344,12 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
+Sarnen43
 Sarnen44
-Sarnen45
 Giswil, Sarnen
 Giswil, Sarnen
 Giswil
-Giswil46
+Giswil45
 Giswil
 Giswil
 
@@ -2441,7 +2435,7 @@ Gemeinde(n)
 
 Aufnahme Revisionen
 
-Giswil47
+Giswil46
 
 1996
 
@@ -2458,7 +2452,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach48
+Alpnach47
 
 1996
 1996
@@ -2485,7 +2479,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil49
+Hergiswil48
 Hergiswil
 Stansstad
 Dallenwil
@@ -2510,9 +2504,9 @@ Dallenwil
 1994
 
 Mollis
-Bilten50
+Bilten49
 Bilten
-Oberurnen51
+Oberurnen50
 
 1994
 1998
@@ -2541,11 +2535,11 @@ Kanton Glarus
 1550 Lachen
 1834 Niderriet
 1838 Scheidegg
+46
 47
 48
 49
 50
-51
 
 20
 
@@ -2618,8 +2612,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri52
-Cham, Hünenberg53
+Oberägeri51
+Cham, Hünenberg52
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -2700,8 +2694,8 @@ Kanton Zug
 2849 Erlenried
 2851 Walchwiler Oberallmig
 2853 Rainli
+51
 52
-53
 
 Das Objekt liegt in den Gemeinden Oberägeri ZG/Rothenthurm SZ.
 Das Objekt liegt in den Gemeinden Cham, Hünenberg ZG/Maschwanden ZH.
@@ -2771,7 +2765,7 @@ Oberägeri
 
 645 Grèves du lac
 
-Delley54
+Delley53
 
 1994
 
@@ -2797,9 +2791,9 @@ Untertierliberg
 1292 Grattavache
 1393 La Tourbière d’Echarlens
 
-Gletterens, Portalban55
+Gletterens, Portalban54
 Autavaux
-Forel56
+Forel55
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -2807,7 +2801,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres57
+Cheyres56
 Corjolens, Noréaz
 Düdingen
 Düdingen
@@ -2843,10 +2837,10 @@ Echarlens
 
 Kanton Freiburg
 
+53
 54
 55
 56
-57
 
 22
 
@@ -2890,15 +2884,15 @@ Gemeinde(n)
 Aufnahme Revisionen
 
 Châtel-Saint-Denis
-Saint-Martin58
+Saint-Martin57
 Semsales
 Enney
 Charmey
-Charmey59
+Charmey58
 Gruyères
 Cerniat
 Plaffeien
-Fräschels60
+Fräschels59
 Galmiz
 Châtel-Saint-Denis
 Semsales
@@ -2927,12 +2921,12 @@ Ramsen
 1994
 1994
 
-Gais61
+Gais60
 Gais
 Gais
 Gais
 Urnäsch
-Hundwil62
+Hundwil61
 Urnäsch
 Urnäsch
 
@@ -2969,11 +2963,11 @@ Kanton Appenzell A.-Rh.
 880 Egg
 885 Moor nordwestlich
 Gisleren/Schönauwald
+57
 58
 59
 60
 61
-62
 
 1996
 1996
@@ -3023,14 +3017,14 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch63
+Hundwil, Urnäsch62
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte64
+Appenzell, Rüte63
 Gonten
 Gonten
 Gonten
@@ -3041,7 +3035,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende65
+Schwende64
 Schwende
 
 1996
@@ -3122,9 +3116,9 @@ Kanton St. Gallen
 171 Unter Hüttenbüel
 174 Usser Wald
 175 Meilacher
+62
 63
 64
-65
 
 24
 
@@ -3191,7 +3185,7 @@ Kaltbrunner Riet
 563 Grossriet
 568 Malunriet
 570 Sabrens
-66
+65
 
 Gemeinde(n)
 
@@ -3222,7 +3216,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen66
+Bronschhofen65
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3353,7 +3347,7 @@ Ampferenbödeli
 942 Palfris
 1830 Vorder Benkner Riet
 1833 Gastermatt
-67
+66
 
 26
 
@@ -3420,7 +3414,7 @@ Krummenau
 1996
 1994
 
-Krummenau67
+Krummenau66
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -3824,7 +3818,7 @@ Mesocco
 1640 Bosch de San Remo
 Mesocco
 1643 Oberalppass
-Tujetsch68
+Tujetsch67
 1644 Tgatlems
 Tujetsch
 1645 Plaun Pardatsch/Crest Darvun Tujetsch
@@ -3850,15 +3844,15 @@ Obersaxen
 1704 Stavels Veders
 Medel (Lucmagn)
 1715 Crap la Crusch
-Vrin69
+Vrin68
 1946 Alp Sura
 Innerferrera
 1954 Gletti/Hubelboda
 Avers
 1956 Plattner Berga
 Avers
+67
 68
-69
 
 Aufnahme Revisionen
 
@@ -4138,9 +4132,9 @@ Boniswil, Seengen
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau70
+Wuppenau69
 Aadorf
-Bichelsee71
+Bichelsee70
 Fischingen
 
 1994
@@ -4195,8 +4189,8 @@ Kanton Thurgau
 210 Hagelriet
 211 Bichelsee
 212 Awiler Riet
+69
 70
-71
 
 Das Objekt liegt in den Gemeinden Wuppenau TG/Bronschhofen SG.
 Das Objekt liegt in den Gemeinden Bichelsee TG/Turbenthal ZH.
@@ -4250,7 +4244,7 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn72
+Oberneunforn71
 Egnach, Salmsach
 
 1994
@@ -4272,7 +4266,7 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila73
+Aquila72
 Locarno
 Gudo
 Sementina
@@ -4343,8 +4337,8 @@ Kanton Tessin
 2330 Barbescio
 2331 Stagno Piano di Arbigo 2
 2333 Delta della Maggia
+71
 72
-73
 
 32
 
@@ -4553,12 +4547,12 @@ Nr. Lokalität
 1489 Creux du Croue
 1495 Cua Boussan
 1496 Marais de Bercher
+73
 74
 75
 76
 77
 78
-79
 
 34
 
@@ -4567,15 +4561,15 @@ Natur- und Heimatschutz
 Gemeinde(n)
 
 Chabrey, Champmartin,
-Cudrefin74
+Cudrefin73
+Chevroux74
 Chevroux75
-Chevroux76
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand77
+Yvonand76
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -4586,10 +4580,10 @@ Noville
 Noville
 Noville
 Noville
-La Rogivue78
+La Rogivue77
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont79
+Rougemont78
 Rougemont
 Rougemont
 Château-d’Oex, Rougemont
@@ -4860,7 +4854,7 @@ La Chaux-de-Fonds
 La Brévine
 Les Verrières
 Les Ponts-de-Martel
-Marin-Epagnier80
+Marin-Epagnier79
 
 2007
 2007
@@ -4926,7 +4920,7 @@ Kanton Jura
 1310 Le Droit
 3901 En Pratchie
 
-80
+79
 
 36
 
@@ -4941,12 +4935,12 @@ Das Objekt liegt in den Gemeinden Marin-Epagnier NE/Gampelen, Ins BE.
 
 Flachmoorverordnung
 
-Anhang 281
+Anhang 280
 (Art. 2)
 
 Umschreibung der Flachmoore von nationaler Bedeutung
 
-81
+80
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
 (siehe AS 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Nach Art. 2 Abs. 2
@@ -4958,9 +4952,9 @@ kann er jederzeit beim Bundesamt für Umwelt und bei den Kantonen eingesehen wer
 
 Natur- und Heimatschutz
 
-Anhang 382
+Anhang 381
 
-82
+81
 
 38
 
