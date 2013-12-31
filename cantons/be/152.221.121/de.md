@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/127520/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/127535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -162,7 +162,11 @@ Kantonale Kommission für die Integration der ausländischen Bevölkerung, [Eing
 
 p
 
-Familienkonferenz. [Eingefügt am 1. 6. 2011]
+Familienkonferenz, [Eingefügt am 1. 6. 2011]
+
+q
+
+Übergangsrat der Universitären Psychiatrischen Dienste Bern. [Eingefügt am 18. 12. 2013]
 
 2 Der Regierungsrat und die Gesundheits- und Fürsorgedirektion können weitere nicht ständige beratende Kommissionen
 
@@ -205,9 +209,9 @@ weitere, die Organisation der Direktion betreffende Fragen.
 Generalsekretärin oder des Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der
 Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der gleichgestellten Organisationseinheiten. [Fassung vom 22. 11. 2006
 Art. 6
+
 Generalsekretärin oder Generalsekretär,
 Vorsteherinnen und Vorsteher
-
 1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der
 
 Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion
@@ -337,7 +341,8 @@ c
 d
 
 ist zuständig für die Vorbereitung und Umsetzung der Eigentümerstrategie gemäss Artikel 94 und 95 der
-Spitalversorgungsverordnung vom 30. November 2005 (SpVV [BSG 812.112]), [Fassung vom 30. 11. 2005]
+Spitalversorgungsverordnung vom 30. November 2005 (SpVV) [Aufgehoben durch Spitalversorgungsverordnung vom 23. 10.
+2013, BSG 812.112], [Fassung vom 30. 11. 2005]
 
 e
 
@@ -794,11 +799,10 @@ Leitungsfunktionen und Verantwortlichkeitsbereiche in den kantonalen Psychiatrie
 
 Geschäftsreglementen, welche durch die Gesundheits- und Fürsorgedirektorin oder den Gesundheits- und Fürsorgedirektor zu
 genehmigen sind.
+4 Vorbehalten bleiben die Vorschriften der Verordnung vom 18. Dezember 2013 über den Übergangsrat der Universitären
 
-4 Vorbehalten bleiben abweichende Bestimmungen der Universitätsgesetzgebung, soweit den kantonalen Psychiatrieinstitutionen
-
-[Fassung vom 19. 12. 2007] universitäre Aufgaben übertragen sind.
-
+Psychiatrischen Dienste Bern [BSG 812.51] sowie abweichende Bestimmungen der Universitätsgesetzgebung, soweit den
+kantonalen Psychiatrieinstitutionen universitäre Aufgaben übertragen sind. [Fassung vom 18. 12. 2013]
 Art. 18
 ... [Aufgehoben am 26. 10. 2005]
 Art. 19
@@ -849,7 +853,6 @@ drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und sozialpäda
 
 6. Schlussbestimmungen
 Art. 21
-
 Aufhebung eines Erlasses
 Die Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion vom 18. Oktober 1995 wird
 aufgehoben.
@@ -871,6 +874,7 @@ BAG 01–1, in Kraft am 1. 2. 2001 bzw. am 1. 1. 2002 (Artikel 16 Absatz 2 Buchs
 Änderungen
 24.10.2001 V
 BAG 01–76, in Kraft am 1. 1. 2002
+
 3.7.2002 V
 BAG 02–49, in Kraft am 1. 8. 2002
 23.10.2002 V
@@ -878,7 +882,6 @@ BAG 02–75, in Kraft am 1. 1. 2003
 3.12.2003 V
 BAG 04–1, in Kraft am 1. 1. 2004
 3.8.2005 V
-
 BAG 05–71, in Kraft am 1. 7. 2005
 26.10.2005 V
 BAG 05–123, in Kraft am 1. 1. 2006
@@ -898,3 +901,5 @@ BAG 11–56, in Kraft am 1. 7. 2011
 Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraft am 1. 1. 2012
 24.10.2012 V
 über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+18.12.2013 V
+über den Übergangsrat der Universitären Psychiatrischen Dienste Bern, BAG 14–16 (Art. 6), in Kraft am 1. 1. 2014
