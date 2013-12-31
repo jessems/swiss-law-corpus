@@ -1,24 +1,20 @@
 ---
 jurisdiction: "SZ"
 number: "623.111"
-title: "Vollzugsverordnung zur Verordnung über die Mittelschulen"
+title: "Mittelschulverordnung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/82794/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf"
 ---
 
 623.111
-Vollzugsverordnung zur Verordnung über die Mittelschulen
-
-1
-
+Mittelschulverordnung (MSV) 1
 (Vom 11. August 2009)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 25 Abs. 2 der Verordnung über die Mittelschulen vom 20. Mai
-2009 (MSV),2
+gestützt auf § 25 Abs. 2 des Mittelschulgesetzes vom 20. Mai 2009 (MSG), 2
 
 beschliesst:
 
@@ -63,7 +59,8 @@ Rahmenkonzept
 
 Der Regierungsrat erlässt auf Antrag des Erziehungsrats ein Rahmenkonzept zur
 Qualitätssicherung und Qualitätsentwicklung.
-SRSZ 1.2.2010
+
+SRSZ 1.1.2015
 
 1
 
@@ -72,16 +69,17 @@ SRSZ 1.2.2010
 
 Zuständigkeiten
 
-1
 Der Erziehungsrat ist für den Vollzug und die Umsetzung der Qualitätssicherung und Qualitätsentwicklung innerhalb des Rahmenkonzepts zuständig. Er
 erlässt nähere Weisungen und übt die Aufsicht aus.
 2
 Die Mittelschulen setzen die Qualitätskonzepte gemäss Vorgaben des Erziehungsrats um.
+1
 
 §7
 
 Formen der Evaluation
 
+1
 Die Qualitätssicherung und Qualitätsentwicklung der Mittelschulen umfassen
 interne und externe Evaluationen.
 2
@@ -91,14 +89,12 @@ Die externe Evaluation wird in Form von Fremdevaluationen im Auftrag des
 Erziehungsrats durch eine anerkannte Fachstelle durchgeführt.
 4
 Die Kosten für externe Evaluationen trägt der Kanton.
-1
 
 III. Schulgelder, Gebühren
 §8
 
 Schulgeld und Kursgebühren
 
-1
 Das Schulgeld für den Regelunterricht an den kantonalen Mittelschulen beträgt
 für
 a) Schülerinnen und Schüler mit Wohnsitz im Kanton Schwyz Fr. 500.-- pro
@@ -118,6 +114,7 @@ b) Freifächer (eine bis drei Lektionen)
 Fr. 50.-- bis Fr. 200.--,
 c) Spezialunterrichtsangebote
 je nach Aufwand.
+1
 
 §9
 
@@ -140,10 +137,10 @@ des Bildungsdepartements.
 2
 
 623.111
+3
 Die Gebühr für eine ausserordentliche Aufnahmeprüfung oder für den Aufwand,
 der entsteht, wenn sich jemand während der Aufnahmeprüfung zurückzieht oder
 nach derselben auf den Mittelschuleintritt verzichtet, beträgt Fr. 100.--.
-3
 
 IV. Übergangs- und Schlussbestimmungen
 § 10
@@ -158,24 +155,26 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über
 den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom
-1. Oktober 19733 aufgehoben.
+1. Oktober 1973 3 aufgehoben.
 § 12
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.
+Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft. 4
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
 
-GS 22-73.
+GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 623.110.
 3
 GS 16-339.
-2
+4
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
