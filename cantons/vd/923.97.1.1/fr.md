@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "923.97.1.1"
 title: "RÈGLEMENT sur l'exercice de la pêche dans le lac de Morat en 2013, 2014 et 2015"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/96267/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/96272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18986"
 format: "pdf"
 ---
 
-Adopté le 08.08.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2013 (en vigueur)
+Adopté le 08.08.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 sur l'exercice de la pêche dans le lac de Morat en 2013, 2014 et 2015
@@ -267,29 +267,20 @@ des poissons dont le statut de menace est 1, 2, 3 ou 4 selon l'annexe 1 ;
 des œufs de poissons et de batraciens.
 
 Art. 17
-Hameçons munis d'un ardillon
+Hameçons munis d'un ardillon1
 1
-L'utilisation d'hameçons munis d'un ardillon est interdite.
+L'utilisation d'hameçons munis d'un ardillon est permise uniquement aux pêcheurs professionnels et aux pêcheurs de loisir
+titulaires d'une attestation de compétence.
 2
 
-Toutefois, les pêcheurs professionnels et les pêcheurs de loisir titulaires d'une attestation de compétence (SaNa) peuvent
-utiliser des hameçons munis d'ardillon pour :
-–
-–
-–
-–
-
-la pêche à la gambe ;
-la pêche à la ligne traînante ;
-la pêche au poisson d'appât vivant ;
-la pêche au torchon, sous condition que cet engin soit surveillé de près par le pêcheur.
+…
 
 3
 
-De plus, les pêcheurs professionnels titulaires d'un permis A ou B peuvent utiliser des hameçons munis d'un ardillon pour
-la pêche au fil dormant et au fil flottant.
+…
+
 Art. 18
-Gambe servant à capturer la perche et le corégone
+Gambe servant à capturer la perche et le corégone (palée)1
 1
 Une seule gambe peut être utilisée, aux conditions suivantes :
 a.
@@ -298,7 +289,8 @@ c.
 d.
 e.
 
-son usage est interdit du 15 avril au 31 mai et du 15 octobre au 31 décembre ;
+son usage est interdit pour la pêche de la perche du 15 avril au 31 mai et pour la pêche du corégone (palée)
+du 15 octobre au 31 décembre ;
 elle ne peut être utilisée qu'avec 5 hameçons simples au maximum ;
 son usage est interdit à partir d'une embarcation mue volontairement et il est interdit d'attacher l'embarcation à
 une boille ou à un engin de pêche ou de s'en approcher à moins de 50 mètres ;
@@ -322,10 +314,6 @@ L'usage de la ligne traînante est interdit du 1er novembre à la fin de la pér
 
 Les pêcheurs à la traîne sont autorisés à avoir sur leur embarcation des lignes de rechange non montées d'appâts.
 
-923.97.1.1
-
-R. pêche dans le lac de Morat
-
 5
 
 Conformément à l'article 53, alinéa 2 de l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les eaux suisses
@@ -333,6 +321,10 @@ Conformément à l'article 53, alinéa 2 de l'ordonnance fédérale du 8 novembr
 avec une embarcation portant la signalisation prescrite, cela dans le cadre de la pratique de la pêche à la traîne uniquement.
 La vitesse maximale est limitée à 10 km/h.
 A
+
+923.97.1.1
+
+R. pêche dans le lac de Morat
 
 Art. 20
 Autres lignes
@@ -417,28 +409,14 @@ Truite
 Période de protection
 selon alinéa 2
 
-Longueur minimale
-45 cm
-
 Corégone
-Brochet
-Silure
-Perche
-
 du 15 octobre au 31 décembre
+Brochet
 du 15 mars au 15 avril
+Silure
 du 15 mai au 15 juin
+Perche
 du 15 avril au 31 mai
-
-30 cm
-45 cm
-50 cm
-15 cm
-
-923.97.1.1
-
-Conventions (pêche)
-
 Anguille
 -Bouvière
 toute l'année
@@ -447,8 +425,18 @@ du 15 avril au 31 mai
 2
 La période de protection de la truite est fixée comme il suit :
 
+Longueur minimale
+45 cm
+30 cm
+45 cm
+50 cm
+15 cm
 50 cm
 ---
+
+Conventions (pêche)
+
+923.97.1.1
 
 Premier jour de protection Dernier jour de protection Jour supplémentaire d'interdiction de pêche
 1er janvier 2013
@@ -544,19 +532,18 @@ permis, ne peut capturer plus de 70 perches par jour et 1500 perches par année 
 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant un mode de pêche non soumis au régime des
 permis, ne peut capturer par jour plus de :
 –
+–
+–
+–
 
 5 brochets,
-
-923.97.1.1
-–
-–
-–
-
-R. pêche dans le lac de Morat
-
 8 sandres,
 10 corégones,
 2 truites.
+
+923.97.1.1
+
+R. pêche dans le lac de Morat
 
 3
 
@@ -945,15 +932,18 @@ mailles fermées (m)
 
 3
 
-923.97.1.1
+en vigueur
+Etat au 01.01.2014
 
 Tableau des modifications ( Rpêche-Morat )
 
-en vigueur
-Etat au 01.01.2013
+923.97.1.1
 
 Règlement sur l'exercice de la pêche dans le lac de Morat en 2013,
 2014 et 2015 (Rpêche-Morat )
+
+923.97.1.1-01
+
 du 08.08.2012
 
 (RA/FAO 26.10.2012)
@@ -961,6 +951,44 @@ du 08.08.2012
 ev le 01.01.2013
 
 (RA/FAO 26.10.2012)
+
+modif. en
+
+(RA/FAO 18.02.2014)
+
+ev le 01.01.2014
+
+(RA/FAO 18.02.2014)
+
+bloc le 23.01.2014
+Actes liés
+Art.
+17
+
+Alinéa(s)
+1
+
+17
+18
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2-3
+
+Abrogation
+
+historique
+
+1a
+
+Modification
+
+historique
 
 923.97.1.1
 
