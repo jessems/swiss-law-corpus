@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/103566/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/103572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -76,33 +76,33 @@ Berne [Teneur du 26. 10. 2011]
 1 Pour les personnes séjournant en permanence ou pour une longue durée dans un foyer ou dans un
 
 hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne (art. 2, lit.
-a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants: [Teneur du 17. 10.
-2012]
+a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants: [Teneur du 4. 12.
+2013]
 
 CHF
 a
 
 Degré de soins 0
 
-161.50
+151.35
 
 b
 
 Degré de soins 1
 
-162.80
+152.75
 
 c
 
 Degré de soins 2
 
-174.65
+164.60
 
 d
 
 Degré de soins 3 à 12
 
-183.10
+172.95
 
 2 Les soins requis sont attribués au moyen du système d'évaluation BESA (Bewohnerinnen-Einstufungs-
 
@@ -219,7 +219,7 @@ Soins dentaires
 1 Seuls sont remboursés les frais des médecins-dentistes qui détiennent une autorisation cantonale de
 
 pratiquer à titre indépendant délivrée par le canton dans lequel ils exercent leur profession.
-2 Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance- invalidité (tarif AA/AM/AI) [A
+2 Le tarif de l'assurance-accidents, de l'assurance militaire et de l'assurance- invalidité (tarif AA/AM/AI) [A
 
 commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002 Lucerne] pour le
 
@@ -227,7 +227,8 @@ remboursement des honoraires des prestations dentaires et le tarif AA/AM/AI pour
 travaux de technique dentaire sont déterminants.
 3 Si le coût du traitement dentaire (frais de laboratoire inclus) risque, selon toute vraisemblance, de
 
-dépasser 3000 francs, un devis conforme aux positions du tarif AA/AM/AI doit être établi.
+dépasser 1500 francs [Teneur du 4. 12. 2013] , un devis conforme aux positions du tarif AA/AM/AI doit être
+établi.
 Art. 15
 Aide, soins et tâches d’assistance à domicile
 1. Soins à domicile
@@ -904,3 +905,6 @@ Les personnes qui se sont vu établir pour l'année 2012 une facture pour l'aide
 d'assistance dont elles ont bénéficié à domicile ne doivent pas remplir les conditions prévues à
 l'article 16, alinéa 2, lettre a Oi LPC pour avoir droit au remboursement de ces prestations si elles
 sont facturées entre le 1er janvier 2013 et le 31 décembre 2014.
+
+4.12.2013 Oi
+ROB 14–9; en vigueur dès le 1. 1. 2014

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/103566/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/103572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -72,32 +72,32 @@ Art. 3 [Fassung vom 26. 10. 2011]
 1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste
 
 des Kantons Bern leben (Art. 2 Bst. a), werden als Ausgaben folgende täglichen Höchstbeträge anerkannt:
-[Fassung vom 17. 10. 2012]
+[Absatz 1 Fassung vom 4. 12. 2013]
 
 CHF
 a
 
 Pflegestufe 0
 
-161.50
+161.35
 
 b
 
 Pflegestufe 1
 
-162.80
+162.70
 
 c
 
 Pflegestufe 2
 
-174.65
+174.35
 
 d
 
 Pflegestufe 3 bis 12
 
-183.10
+182.95
 
 2 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und
 
@@ -216,10 +216,11 @@ zur selbstständigen Berufsausübung des Kantons verfügen, in dem sie ihre Tät
 beziehen bei: Zentralstelle für Medizinaltarife UVG, Postfach 4358, 6002 Luzern] über die Honorierung
 
 zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-3 Sind die Kosten der Zahnbehandlung (inklusive Labor) voraussichtlich höher als 3000 Franken, ist vor
+3 Sind die Kosten der Zahnbehandlung (inklusive Labor) voraussichtlich höher als 1500 Franken [Fassung
 
-der Behandlung ein Kostenvoranschlag entsprechend den Tarifpositionen des UV/MV/IV-Tarifs
-einzureichen.
+vom 4. 12. 2013], ist vor der Behandlung ein Kostenvoranschlag entsprechend den Tarifpositionen des
+
+UV/MV/IV-Tarifs einzureichen.
 Art. 15
 Hilfe, Pflege und Betreuung zu Hause
 1. Pflege zu Hause
@@ -878,3 +879,6 @@ Dezember 2012 erfolgt ist, richtet sich nach dem bisherigen Artikel 16 EV ELG.
 erfolgt ist, müssen für die Vergütung der Hilfe und Betreuung zu Hause, für die die
 Rechnungsstellung zwischen dem 1. Januar 2013 und dem 31. Dezember 2014 erfolgt, die
 Voraussetzung nach Artikel 16 Absatz 2 Buchstabe a EV ELG nicht erfüllen.
+4.12.2013 EV
+BAG 14–9, in Kraft am 1. 1. 2014 [Die Genehmigung durch das zuständige eidgenössische Departement liegt
+noch nicht vor.]
