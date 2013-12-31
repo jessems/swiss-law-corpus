@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.13"
 title: "Beschluss über den Vollzug von Strafen in Form der Halbgefangenschaft"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/18642/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4351"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 25. September 2008
 
 über den Vollzug von Strafen in Form der
 Halbgefangenschaft
-
 Die
 lateinische
 Konferenz
@@ -82,14 +81,15 @@ Die Voraussetzungen für den Vollzug in Form der Halbgefangenschaft sind
 in den Artikeln 77b und 79 StGB geregelt.
 Art. 2
 1 Während des Vollzugs der Halbgefangenschaft verrichtet die gefangene
-Person weiterhin ihre Tätigkeit oder Arbeit ausserhalb der Anstalt und
-verbringt die Ruhe- und Freizeit in der Anstalt.
-2 Während den ersten beiden Monaten des Strafvollzugs verbringt jede
-gefangene Person in der Regel jede Woche, grundsätzlich am Wochenende,
-mindestens 24 Stunden ununterbrochen in der Anstalt. Ab dem dritten
-Monat gelangen die Urlaubsregelungen zur Anwendung.
-3 Während ihrer arbeitsfreien Zeit und ihrer Ferien bleiben die gefangenen
-Personen in der Regel in der Anstalt.
+Person weiterhin ihre Tätigkeit oder Arbeit ausserhalb der Anstalt zu den
+Bedingungen, die von der Anstalt nach Artikel 11 Abs. 5 des Reglements
+über die Gewährung von Ausgangsbewilligungen für erwachsene und junge
+erwachsene Verurteilte festgelegt werden.
+2 Sie verbringt die Ruhe- und Freizeit in der Anstalt.
+3 Während ihrer arbeitsfreien Zeit und ihrer Ferien bleibt sie in der Regel in
+
+der Anstalt. Artikel 9 bleibt vorbehalten.
+
 Art. 3
 Die Anstalt muss in der Lage sein, eine zusätzliche, namentlich soziale
 Betreuung zu gewährleisten.
@@ -103,6 +103,7 @@ Strafvollzug, Halbgefangenschaft – B
 II. Vollzugsbedingungen
 Art. 4
 1 Nach ihrer Vorladung durch die Vollzugsbehörde muss die verurteilte
+
 Person innert 30 Tagen die Belege vorlegen, die sie zum Vollzug der
 Freiheitsstrafe in Form der Halbgefangenschaft berechtigen (Beweis für
 eine unselbstständig- oder selbstständigerwerbende berufliche Tätigkeit
@@ -130,10 +131,8 @@ Zuständigkeit der Anstaltsleitung oder einer anderen Behörde übertragen.
 III. Allgemeine Bestimmungen
 Art. 8
 1 In der Regel nehmen die gefangenen Personen an den Arbeitstagen ihre
-
 Mahlzeiten, mit Ausnahme des Frühstücks, ausserhalb der Anstalt ein.
 2 Die Kosten für diese Verpflegung und die Kosten für den Transport ab der
-
 Anstalt gehen zu Lasten der gefangenen Personen.
 
 3
@@ -143,13 +142,14 @@ Strafvollzug, Halbgefangenschaft – B
 342.13
 
 Art. 9
-Der gefangenen Person können Ausgangsbewilligungen nach dem
-Reglement vom 25. September 2008 über die Erteilung von
-Ausgangsbewilligungen an verurteilte Erwachsene und junge Erwachsene
-gewährt werden; dessen Bestimmungen gelten sinngemäss.
+Der gefangenen Person können gemäss dem Reglement über die
+Gewährung von Ausgangsbewilligungen an erwachsene und junge
+erwachsene Verurteilte Ausgangsbewilligungen gewährt werden; dieses
+Reglement gilt sinngemäss.
 IV. Beteiligung an den Vollzugskosten
 Art. 10
 1 Die im Genuss dieses Vollzugsregimes stehende Person, die einen Lohn
+
 oder eine Entschädigung erhält, muss sich an den Kosten des Strafvollzugs
 beteiligen.
 2 Der Betrag dieser Beteiligung wurde von der Konferenz per 1. Januar
@@ -164,7 +164,7 @@ den Vollzugskosten senken. Die gefangene Person muss spätestens am 10.
 eines Monats ein begründetes Gesuch für den folgenden Monat einreichen.
 V. Vollzugsort
 Art. 11
-Die Halbgefangenschaft wird in einer offenen Anstalt oder in einer
+1 Die Halbgefangenschaft wird in einer offenen Anstalt oder in einer
 offenen Abteilung einer geschlossenen Anstalt vollzogen.
 2 Die Anstalt kann von einem von der Konferenz ermächtigten privaten
 Betreiber geführt werden.
@@ -176,7 +176,6 @@ wurde.
 4 Frauen und Männer, die Strafen in Halbgefangenschaft verbüssen, können
 in derselben Anstalt, jedoch in getrennten Abteilungen untergebracht
 werden; gewisse Räume können gemeinsam benützt werden.
-1
 
 4
 
@@ -187,6 +186,7 @@ Strafvollzug, Halbgefangenschaft – B
 VI. Änderungen im Halbgefangenschaftsregime
 Art. 12
 1 Die Halbgefangenschaft wird von der Vollzugsbehörde unterbrochen und
+
 der weitere Strafvollzug erfolgt im ordentlichen Vollzugsregime, wenn die
 gefangene Person:
 a) bei Antritt der Strafe oder während ihres Vollzugs die festgesetzten
@@ -236,12 +236,12 @@ Nichtpartnerkantonen angeordnet oder genehmigt werden. Vorbehalten
 bleibt die Übertragung der Zuständigkeit an die Behörde eines anderen
 Kantons.
 Art. 17
-1
-
 Die Empfehlung Nr. 4 vom 27. Oktober 2006 über den Vollzug von
 Strafen in Form der Halbgefangenschaft wird aufgehoben.
 2 Die Konferenz lädt die Regierungen der lateinischen Schweiz ein, ihre
 kantonalen Regelungen über die Halbgefangenschaft anzupassen.
+1
+
 3 Dieser Beschluss tritt am 1. November 2008 in Kraft.
 4 Er wird auf der Internetseite der Konferenz veröffentlicht.
 
