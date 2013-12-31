@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts (Richterverordnung)"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20120401-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ Verordnung der Bundesversammlung
 
 173.711.2
 
-über das Arbeitsverhältnis und die Besoldung
-der Richter und Richterinnen des Bundesstrafgerichts
-und des Bundesverwaltungsgerichts sowie der hauptamtlichen Richter
-und Richterinnen des Bundespatentgerichts
+über das Arbeitsverhältnis und die Besoldung der Richter und
+Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter
+und Richterinnen des Bundesstrafgerichts und der hauptamtlichen
+Richter und Richterinnen des Bundespatentgerichts
 (Richterverordnung)1
-vom 13. Dezember 2002 (Stand am 1. April 2012)
+vom 13. Dezember 2002 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 46 Absatz 3 des Strafbehördenorganisationsgesetzes
@@ -32,18 +32,15 @@ beschliesst:
 
 1. Abschnitt: Gegenstand
 Art. 19
-
-Gegenstand
-
 Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der Richter und
-Richterinnen des Bundesstrafgerichts und des Bundesverwaltungsgerichts sowie das
-Arbeitsverhältnis und die Besoldung der hauptamtlichen Richter und Richterinnen
-des Bundespatentgerichts.
+Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des
+Bundespatentgerichts.
 
 AS 2003 2159
 1
-Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
-1. März 2010 (AS 2010 529; BBl 2008 455).
+Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und
+Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in
+Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 2951 2965).
 2
 SR 173.71
 3
@@ -61,8 +58,9 @@ BBl 2002 5903
 Bereinigt gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010
 (AS 2010 1213; BBl 2010 1707 1719).
 9
-Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
-1. März 2010 (AS 2010 529; BBl 2008 455).
+Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und
+Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in
+Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 2951 2965).
 
 1
 
@@ -114,7 +112,7 @@ Bundespersonalverordnung vom 3. Juli 200111 (BPV) eingereiht.
 auf das Alter des Richters oder der Richterin ab. Sie berücksichtigt ausserdem angemessen die Ausbildung und die Berufs- und Lebenserfahrung des Richters oder
 der Richterin sowie die Lage auf dem Arbeitsmarkt. Der Anfangslohn entspricht
 mindestens 70 Prozent des Höchstbetrags der Lohnklasse 33 nach Artikel 36 der
-BPV. 12 13
+BPV.12 13
 
 10
 11

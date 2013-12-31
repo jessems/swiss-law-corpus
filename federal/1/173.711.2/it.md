@@ -4,19 +4,20 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20120401-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.711.2
 Ordinanza dell’Assemblea federale
-concernente i rapporti di lavoro e la retribuzione dei
-giudicidel Tribunale penale federale, dei giudici del
-Tribunale amministrativo federale e dei giudici ordinari del
-Tribunale federale dei brevetti
+
+173.711.2
+
+concernente i rapporti di lavoro e la retribuzione dei giudici del
+Tribunale amministrativo federale, dei giudici ordinari del Tribunale
+penale federale e dei giudici ordinari del Tribunale federale dei brevetti
 (Ordinanza sui giudici)1
-del 13 dicembre 2002 (Stato 1° aprile 2012)
+del 13 dicembre 2002 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 46 capoverso 3 della legge del 19 marzo 20102 sull’organizzazione
@@ -32,17 +33,15 @@ decreta:
 
 Sezione 1: Oggetto
 Art. 19
-
-Oggetto
-
 La presente ordinanza disciplina i rapporti di lavoro e la retribuzione dei giudici del
-Tribunale penale federale, dei giudici del Tribunale amministrativo federale e dei
-giudici ordinari del Tribunale federale dei brevetti.
+Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale
+e dei giudici ordinari del Tribunale federale dei brevetti.
 
 RU 2003 2159
 1
-Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
-brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
+Nuovo testo giusta l’art. 2 n. 2 dell’O dell’AF del 13 dic. 2013 sulle diarie e le indennità
+dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014
+(RU 2013 5379; FF 2013 2501 2515).
 2
 RS 173.71
 3
@@ -60,8 +59,9 @@ FF 2002 5273
 Aggiornato dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
 9
-Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
-brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
+Nuovo testo giusta l’art. 2 n. 2 dell’O dell’AF del 13 dic. 2013 sulle diarie e le indennità
+dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014
+(RU 2013 5379; FF 2013 2501 2515).
 
 1
 
@@ -124,14 +124,14 @@ luglio 2001 sul personale federale.12 13
 Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
 brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
 RS 172.220.111.3
-Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal
-1° apr. 2012 (RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr.
+2012 (RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
 
-Ordinanza sui giudici
-
 173.711.2
+
+O sui giudici
 
 3 Il 1° gennaio di ogni anno lo stipendio aumenta del 3 per cento dell’importo mas-
 
@@ -196,8 +196,8 @@ Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2
 (RU 2006 4217; FF 2006 2021).
 Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 12 cpv.
-2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Di detta mod. è stato
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 12
+cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Di detta mod. è
 tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
@@ -265,11 +265,11 @@ Introdotto dal n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 
 Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1461; FF 2011 7975 7993).
 
-Ordinanza sui giudici
+173.711.2
+
+O sui giudici
 
 Art. 11
-
-173.711.2
 
 Vacanze
 
