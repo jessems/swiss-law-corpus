@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/698/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/1909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatikmittelschule
 
 (V IMS)
 
-Vom 19.05.2010 (Stand 01.08.2010)
+Vom 19.05.2010 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -36,6 +36,14 @@ beschliesst:
 <sup>2</sup> Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
 <sup>3</sup> Die Fachlehrpersonen nehmen die Beurteilungen vor.
+
+###### § 2a \* Nachteilsausgleich
+
+<sup>1</sup> Schülerinnen und Schüler mit Behinderungen, bei denen die damit verbundenen Funktionsstörungen ärztlich beziehungsweise fachpsychologisch nachgewiesen sind, haben Anspruch auf einen angemessenen Nachteilsausgleich.
+
+<sup>2</sup> Die betreffenden Nachweise sind rechtzeitig vor Inanspruchnahme des Nachteilsausgleichs im Hinblick auf Promotionsentscheide und Prüfungen zu erbringen.
+
+<sup>3</sup> Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet im Rahmen von § 2 die Schulleitung.
 
 # 2. Promotionsentscheide und Zwischenbeurteilung
 
@@ -245,12 +253,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.05.2010 | 01.08.2010 | Erlass | Erstfassung | 2010 S. 181 |
+| 25.09.2013 | 01.01.2014 | § 2a | eingefügt | 2013/7-16 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 181 |
+| § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
