@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "501.100"
-title: "Ausführungsreglement zum Gesetz über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen"
+title: "Verordnung über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95166/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18834"
 format: "pdf"
 ---
@@ -12,877 +12,832 @@ format: "pdf"
 501.100
 -1-
 
-Ausführungsreglement
-zum Gesetz über die Organisation im Falle von
-Katastrophen und ausserordentlichen Lagen
-vom 4. November 1992
+Verordnung über den Bevölkerungsschutz und die
+Bewältigung von besonderen und
+ausserordentlichen Lagen (VBBAL)
+vom 18. Dezember 2013
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 31 des Gesetzes vom 2. Oktober 1991 über die
-Organisation im Falle von Katastrophen und ausserordentlichen Lagen
-(GOKAL);
-auf Antrag des Justiz-, Polizei- und Militärdepartementes,
-beschliesst:
+eingesehen den Artikel 57 der Kantonsverfassung;
+eingesehen den Artikel 89 des Gesetzes über die Organisation der Räte und
+die Beziehungen zwischen den Gewalten vom 28 März 1996 (GORBG);
+eingesehen das Gesetz über den Bevölkerungsschutz und die Bewältigung von
+besonderen und ausserordentlichen Lagen vom 15. Februar 2013;
+auf Antrag des Departements für Bildung und Sicherheit,
+verordnet:
 
 1. Kapitel:
 
 Allgemeine Bestimmungen
 
-I. Befugnisse und Zuständigkeiten
 Art. 1
-Staatsrat und Departement (Art. 1 und 3 GOKAL)
-1
-Der Staatsrat, durch das Justiz-, Polizei- und Militärdepartement
-(nachstehend «Departement»), leitet die Organisation, die Koordination, die
-Vorbereitung und den Vollzug der vom Gesetz vorgesehenen Massnahmen
-2
-Vorbehalten bleiben die Befugnisse der in der speziellen Gesetzgebung,
-insbesondere auf dem Gebiet betreffend der Verhütung von Katastrophen,
-bezeichneten Behörden.
+Zweck
+In dieser Verordnung sollen die Bestimmungen des Gesetzes über den
+Bevölkerungsschutz und die Bewältigung von besonderen und
+ausserordentlichen Lagen ausgeführt und ergänzt werden (nachstehend: das
+Gesetz).
 Art. 2
-Ausführung der Aufgaben (Art. 23 GOKAL)
-1
-Sofern die Gesetzgebung keine anderen Zuständigkeiten vorsieht, erledigt
-das Departement die vorgenannten Aufgaben durch die kantonale
-Militärverwaltung und deren Amt für Gesamtverteidigung (nachstehend
-«Kantonales Amt»). Die kantonale Militärverwaltung gewährleistet die
-Aufsicht über die Vorbereitungen auf diesem Gebiet.
-2
-Zur Erledigung spezifischer Aufgaben verfügt das Departement ebenfalls
-über die Katastrophenzelle (KAZE).
-3
-Die Koordination der Aufgaben der verschiedenen Instanzen wird durch die
-kantonale Militärverwaltung gemäss den Weisungen des Departementes
-sichergestellt.
-
-II. Führungsgrundsätze
+Glossar
+Im Glossar im Anhang werden die spezifischen Begriffe des Bereichs des
+Bevölkerungsschutzes und der Bewältigung von besonderen und
+ausserordentlichen Lagen erläutert.
 Art. 3
-Hauptgrundsätze (Art. 2 und 5 GOKAL)
+Einsatzgrundsätze
+Die Massnahmen, die in einer besonderen und in einer ausserordentlichen
+Lage ergriffen werden müssen, werden nach den Grundsätzen der
+Subsidiarität, der Solidarität und der Verhältnismässigkeit vorbereitet und
+durchgeführt.
+Art. 4
+Aufrechterhaltung der Verwaltungstätigkeit
 1
-Die Vorbereitung und der Vollzug der für den Katastrophenfall und für
-ausserordentliche Lagen zu treffenden Massnahmen müssen nach den
-Grundsätzen der Subsidiarität, der Solidarität und der Verhältnismässigkeit
-erfolgen.
+Die Kantons- und die Gemeindebehörden stellen in besonderen und
+ausserordentlichen Lagen einen minimalen öffentlichen Dienst sicher.
+2
+Sie stellen eine Prioritätenordnung auf für die Verwaltungstätigkeiten, die
+sichergestellt werden müssen.
+3
+Sie wirken an der Vorbereitung und an der Durchführung dieser Tätigkeiten
+mit.
 
 501.100
--2Der Grundsatz der Subsidiarität ist vorrangig und bedeutet, dass die
-Verantwortung für die Massnahmen in erster Linie den Behörden der
-betroffenen Gemeinde zukommt.
-3
-Die Gemeinde oder der Gemeindeverband setzen in erster Linie ihre eigenen
-Mittel ein. Die Hilfe der Nachbargemeinden, des Bezirkes, des Kantons oder
-des Bundes (Armee) erfolgt erst, wenn sich die Mittel der Gemeinde als nicht
-ausreichend oder als ungeeignet erweisen.
-4
-Soweit es die Schwere des Ereignisses oder die Entwicklung der Lage
-rechtfertigen, orientiert der Staatsrat über seine Absichten und erteilt den
-Bezirks- und Gemeindebehörden seine Weisungen.
-2
-
-Art. 4
-Staffelung des Einsatzes (Art. 13 und 14 GOKAL)
-1
-Unter Wahrung der Hauptgrundsätze erfolgt der Einsatz vorab über die
-bestehenden Personenrettungs- und Hilfeorganisationen, die Polizeidienste,
-die Feuerwehr, die Organisationen für den Umweltschutz oder über den
-Zivilschutz.
-2
-Die vom Ereignis betroffene Gemeinde übernimmt so rasch wie möglich die
-Führung und setzt ihre eigenen Mittel ein. Sie orientiert die Behörden des
-Bezirkes und des Kantons und stellt die Verbindung mit deren
-Führungsorganen sicher.
-Art. 5
-Notstandslage (Art. 4 GOKAL)
-1
-Die Notstandslage kann verfügt werden:
-a) im Katastrophenfall, d. h. bei unmittelbarer Lebensbedrohung oder bei
-einem plötzlich auftretenden Schadenereignis natürlichen, technischen
-oder kriminellen Ursprungs;
-b) in ausserordentlicher Lage, der eine politisch-militärische Bedrohung oder
-eine ungesetzliche Aktion zugrunde liegt und welche die Sicherheit der
-Bevölkerung oder des Staates gefährdet.
-2
-Der Beschluss, mit welchem die Notstandslage verfügt wird, bestimmt das
-Gebiet sowie die Dauer der Gültigkeit. Er legt die damit verbundenen
-ausserordentlichen Pflichten genau fest. Er tritt erst nach erfolgter Publikation
-in Kraft. Im Notfall kann diese mündlich erfolgen und danach schriftlich
-bestätigt werden.
-3
-Die Notstandslage wird, sobald es die Umstände erlauben, aufgehoben. Die
-Aufhebung kann bezüglich Gebiet, Zeit und Massnahmen gegebenenfalls
-auch gestaffelt erfolgen.
+-2-
 
 2. Kapitel:
 
-Führungsorganisation
+Zuständige Behörden
 
-I. Stufe Kanton
+Art. 5
+Vorbereitungs- und Koordinationsmassnahmen
+1
+Das Departement, dem die Sicherheit unterstellt ist, koordiniert die
+Vorbereitung, die Planung, die Ausbildung und die Tätigkeiten, so dass die
+Einsatzmittel, die Infrastrukturen und deren Anlagen optimal eingesetzt
+werden können.
+2
+Es übt diese Zuständigkeiten über die Dienststelle für zivile Sicherheit und
+Militär (nachstehend: die Dienststelle) und das Koordinationsorgan aus.
 Art. 6
-Ziviler Führungsstab (ZFS) (Art. 6 und 7 GOKAL)
+Koordinationsorgan
 1
-Der ZFS ist gemäss einem vom Staatsrat genehmigten Organigramm
-strukturiert. Er setzt sich aus kantonalen Beamten, Fachkräften sowie dem
-notwendigen Betriebspersonal zusammen.
-
-501.100
--3Die Mitglieder des ZFS sind für eine Periode von vier Jahren oder einen Teil
-davon gewählt. Allenfalls notwendige Gesuche um Dispensation vom aktiven
-Dienst oder um Zurverfügungstellung von Personal des Zivilschutzes werden
-vom kantonalen Amt eingereicht.
-3
-Das Departement erstellt die Pflichtenhefte und die Weisungen bezüglich des
-Einsatzes, der Arbeit und des Betriebes.
-4
-Der ZFS kann vom Departement oder von der kantonalen Militärverwaltung
-als Konsultativorgan und zur Beurteilung von Organisations-, Koordinationsund Ausbildungsproblemen eingesetzt werden.
+Das Koordinationsorgan, das der Dienststelle zur Verfügung steht, ist das
+Kantonale Amt für Bevölkerungsschutz (nachstehend: KABS). Dieses ist als
+ständiges Verwaltungsorgan in das Kantonale Führungsorgan (nachstehend:
+KFO) integriert.
 2
-
-Art. 7 1
+Das KABS unterstützt die betreffenden Departemente des Staates, die
+Gemeinden und die öffentlichen und privaten Organisationen bei der
+Durchführung der Vorbereitungsmassnahmen.
+Art. 7
+Versorgung
 1
-
-Katastrophenzelle (KAZE)
-
-Die KAZE besteht aus dem Kommandanten der Kantonspolizei, dem Chef
-der Dienststelle für zivile Sicherheit und Militär, dem Chef der Dienststelle
-für Strassen- und Flussbau, dem Chef der Dienststelle Umweltschutz, dem
-Chef der Dienststelle für Gesundheitswesen, dem Informationschef des
-Staates Wallis, einem Vertreter der Kommission Naturgefahren, dem Chef des
-kantonalen Amtes und dem Stellvertreter des Chefs des ZFS. Sie kann in
-Untergruppen gegliedert werden. Mit Zustimmung des betroffenen
-Departementsvorstehers können weitere Fachkräfte beigezogen werden.
+Das Departement, dem die Volkswirtschaft unterstellt ist, wird mit den
+Massnahmen beauftragt, mit denen die Versorgung des Kantons mit
+lebenswichtigen Gütern und Dienstleistungen sichergestellt werden kann.
 2
-Die KAZE hat in ihrer Eigenschaft als permanentes Element des ZFS
-folgende Aufgaben:
-a) Beurteilung der möglichen Bedrohungen durch Katastrophen natürlichen,
-technischen oder menschlichen Ursprungs und Beratung der Behörden und
-Organisationen bezüglich Verhütung und Sicherheit im Zustand erhöhter
-Gefahr. Diese Tätigkeit erfolgt in Zusammenarbeit mit den zuständigen
-kantonalen Dienststellen, den Bezirks- und Gemeindebehörden sowie mit
-den Unternehmungen;
-b) Planung der vorbehaltenen Entschlüsse, Vorbereitung und Anordnung der
-Sofortmassnahmen in Zusammenarbeit mit den zuständigen kantonalen
-Ämtern, den Bezirks- und Gemeindebehörden sowie mit den
-Unternehmungen;
-c) Anordnung der dringlich zu treffenden Massnahmen im Katastrophenfall
-und in ausserordentlichen Lagen, insbesondere:
-- Warnung der Behörden und deren Führungsorgane bei unmittelbarer
-Störfall- oder Katastrophengefahr;
-- Alarmierung sowie Ergreifen der dringlichen Massnahmen zur
-Sicherstellung des Schutzes von Personen, lebenswichtigen Gütern und
-der Kulturgüter;
-- Sicherstellung der Verbindung zwischen den Einsatzleitern auf den
-Schadenplätzen, dem Kommando Kantonspolizei und dem Chef ZFS;
-- Vorschlag zusätzlicher Schutz- und Hilfemassnahmen an den Chef ZFS.
-- Anordnung der Evakuierung von Personen aus den Gefahrenzonen.
-d) Orientierung und/oder Alarmierung des Chefs ZFS und der Behörden.
-3
-Zur Erledigung der erwähnten Aufgaben verfügt die KAZE über die Sektion
-Planung und die Einsatzzentrale der Kantonspolizei.
-4
-Die Pikettstellung oder Einsetzung der KAZE wird durch den
-Kommandanten der Kantonspolizei oder auf Antrag eines ihrer Mitglieder
-angeordnet.
-
-501.100
--4Art. 8
-Technische Führungsorgane (Art. 9 und 18 GOKAL)
-1
-Die im Gesetz erwähnten koordinierten Dienste sind mit technischen
-Führungsorganen dotiert. Letztere werden durch die Dienstchefs des ZFS
-geleitet, welche im Einvernehmen mit dem Chef ZFS die Zusammensetzung
-festlegen.
-2
-Der Staatsrat entscheidet über den Vollzug der vom Bund erarbeiteten
-Konzepte.
-
-II. Stufe Bezirk
-Art. 9
-Bezirks-Führungsstab (Art. 10 GOKAL)
-1
-Jeder Bezirk bildet einen Führungsstab, bestehend aus dem Stabschef und
-maximal zehn Spezialisten sowie dem notwendigen Betriebspersonal. Die
-Strukturierung orientiert sich am beiliegenden Organigramm (Beilage 1).
-2
-Im Notfall stellt der Regierungsstatthalter die Verbindung mit dem Staatsrat
-und dessen ZFS (KAZE) sowie mit den Gemeinden in seinem
-Zuständigkeitsgebiet sicher. Er stellt die Koordination innerhalb der
-Gemeinden und der Bezirke sicher.
-3
-In Zusammenarbeit mit dem kantonalen Amt erstellt der
-Regierungsstatthalter die Pflichtenhefte und die Weisungen bezüglich der
-Arbeit, des Einsatzes und des Betriebes.
-
-III. Stufe Gemeinde
-Art. 10
-Kommunaler Führungsstab (Art. 3 und 11 GOKAL)
-1
-Gemeinden mit über 5000 Einwohnern sind zur Bildung eines vollständigen
-Führungsstabes verpflichtet, welcher den Gemeinderat bei der Vorbereitung
-und beim Vollzug der Schutz-, Rettungs- und Betreuungsmassnahmen
-unterstützt.
-2
-Gemeinden unter 5000 Einwohnern bilden, unter Berücksichtigung der
-geographischen Verhältnisse und der spezifischen Bedürfnisse in
-Friedenszeiten und im Aktivdienst, reduzierte Führungsstäbe.
-3
-Die Organisation und die Bestände der Gemeindeführungsstäbe richten sich
-nach den möglichen Gefahren und den besonderen Bedürfnissen. Die
-Strukturierungen orientieren sich am beiliegenden Organigramm (Beilage 2)
-und werden gemäss Empfehlungen des kantonalen Amtes festgelegt.
-Art. 11
-Interkommunaler Führungsstab (Art. 12 GOKAL)
-1
-Aus Gründen der Wirtschaftlichkeit und der Rationalisierung ist der
-Zusammenschluss von Gemeinden im Rahmen der Möglichkeiten
-anzustreben.
-2
-Der Führungsstab wird unter Berücksichtigung der lokalen Bedingungen und
-der besonderen Bedürfnisse in Friedenszeiten und im Aktivdienst organisiert.
-3
-Ein vollständiger Führungsstab wird gebildet, wenn dies von den
-geographischen Verhältnissen oder der Einwohnerzahl her gerechtfertigt ist.
-
-501.100
--5Die Bedingungen für den Zusammenschluss werden von den betroffenen
-Gemeindebehörden festgelegt. Die Vereinbarung regelt insbesondere die
-Organisation, die Zusammensetzung und Ernennung der Mitglieder des
-interkommunalen Führungsstabes und die Verteilung der finanziellen Lasten.
-5
-Das Departement und der betroffene Regierungsstatthalter müssen über die
-Vereinbarung orientiert werden.
-4
-
-4. Einsatzleiter
-Art. 12
-Zuständigkeiten und Wahl (Art. 6 GOKAL)
-1
-Der Einsatzleiter leitet den Einsatz im Schadengebiet. Er setzt die auf
-Gemeindegebiet oder in einem bestimmten Sektor (Schadenplatz) benötigten
-Mittel ein. Der Einsatz kann auch für besondere Aufgaben erfolgen.
-2
-Die Einsatzleiter werden aufgrund ihrer Fähigkeiten und ihrer
-Führungserfahrung bestimmt.
-Art. 13
-
-Zusammenarbeit zwischen Stabschef und Einsatzleiter(Art. 6
-GOKAL)
-1
-Die Chefs der Führungsstäbe auf allen Ebenen arbeiten eng mit den
-Einsatzleitern zusammen. Sie entlasten diese soweit wie möglich von
-Sonderaufgaben wie der Information, der Betreuung von Flüchtlingen und
-Obdachlosen, der Logistik sowie von der Verbindung mit dem Kanton, dem
-Bezirk, den Nachbargemeinden und den mit der militärischen Hilfeleistung
-beauftragten Kommandanten. Die Ämterkumulierung muss die Ausnahme
-bilden.
-2
-Im aktiven Dienst übernimmt in der Regel der Ortschef die Funktion des
-Einsatzleiters auf Gemeindegebiet.
+Es übt seine Zuständigkeiten über die Dienststelle für Industrie, Handel und
+Arbeit aus.
 
 3. Kapitel:
 
-Mittel und Massnahmen
+Zwingende Präventionsmassnahmen
 
-I. Grundsätze des Einsatzes
-Art. 14
-
-Koordination und Technische Führungsorgane(Art. 4 und 18
-GOKAL)
+Art. 8
+Zuständige Behörden
+Ermächtigt, zwingende Präventionsmassnahmen anzuordnen, sind:
+a) das KFO;
+b) die Gemeinderäte, es sei denn, diese hätten ihrem Führungsorgan für diese
+Aufgabe eine ausdrückliche Delegation erteilt.
+Art. 9
+Verfahren
 1
-Die zivilen und militärischen Massnahmen und Mittel werden der
-besonderen Gesetzgebung entsprechend und unter grösstmöglicher Wahrung
-der hierarchischen Stufen sowie der betreffenden Einsatzbedingungen
-koordiniert und ausgeglichen eingesetzt.
+Die zuständige Behörde stellt den Betroffenen bei der Durchführung der
+zwingenden Präventionsmassnahme die Verfügung zu.
 2
-Alle Verwaltungsorgane des Kantons und der Gemeinden sowie die
-öffentlichen Dienste, die Unternehmungen und privaten Verbände tragen zu
-einem optimalen Einsatz der verschiedenen zivilen und militärischen Mittel
-bei.
+Im Notfall, wenn die Verfügung nicht im Besitz des Ausführungsorgans ist,
+werden die Betroffenen über den Grund und den Zweck der zwingenden
+Präventionsmassnahme in Kenntnis gesetzt. Diese, die beispielsweise in
+einem Evakuationsbefehl bestehen kann, kann über die üblichen
+Informationskanäle verbreitet werden (Verfahren "Information Catastrophe
+Alarme Radio Organisation", nachstehend: ICARO).
 3
-Im Rahmen der Sonderbestimmungen für gewisse koordinierte Dienste
-stellen die Dienstchefs und Fachkräfte des ZFS die Koordination und den
-Einsatz der Mittel sicher. Unter Vorbehalt der Anordnungen des Bundes
-entscheidet der Staatsrat im Falle von Unstimmigkeiten zwischen zivilen und
-militärischen Verantwortlichen.
-
-501.100
--6Art. 15
-Gesuch um zusätzliche Mittel (Art. 13 GOKAL)
-1
-Die Gesuche für den Einsatz von zusätzlichen Mitteln sind an den
-Bezirks-Führungsstab zu richten, welcher diese nötigenfalls an den ZFS
-weiterleitet.
-2
-Wenn diese Führungsorgane nicht im Einsatz sind, werden die Gesuche nach
-folgenden Bestimmungen eingereicht:
-a) für die herkömmlichen Mittel und diejenigen des Bundes, namentlich der
-Armee, über das Departement;
-b) für Fachmittel und Fachkräfte direkt an die betreffende Dienststelle oder
-an die Chemiestützpunktfeuer wehren.
-3
-Die Gesuche können ebenfalls an die KAZE gerichtet werden, welche
-verpflichtet ist, diese gemäss Alinea 2 weiterzuleiten.
-Art. 16
-Militärische Hilfe (Art. 14 GOKAL)
-1
-Unter Vorbehalt der Gewährung einer Spontanhilfe und im Rahmen der
-Möglichkeiten werden militärische Formationen oder andere geeignete Mittel
-(Fachkräfte und Material) den zivilen Behörden zur direkten Zusammenarbeit
-zur Verfügung gestellt.
-2
-Die zivilen Behörden oder das von ihnen bezeichnete Organ erteilen den
-Truppenkommandanten ihren Auftrag und legen Ort und Dringlichkeit des
-Einsatzes fest.
-
-II. Requisitionsrecht und Aufhebung der Bewilligungsverfahren
-Art. 17
-Requisitionsorgane (Art. 15 GOKAL)
-Innerhalb ihrer Abschnittsgrenzen sind die Stabschefs und Einsatzleiter aller
-Stufen beauftragt, die von den zuständigen politischen Behörden verfügten
-Requisitionen durchzuführen.
-Art. 18
-Verfahren (Art. 15 GOKAL)
-1
-Bevor Requisitionen durchgeführt werden, hören sich die Requisitionsorgane
-im Rahmen des Möglichen an, um so die lokale Koordination sicherzustellen.
-Den Bedürfnissen der verschiedenen Requisitionsberechtigten ist sorgfältig
-Rechnung zu tragen. Mit den Eigentümern und Besitzern der zur Verfügung
-stehenden Güter ist vorgängig eine Einigung anzustreben.
-2
-Das Requisitionsorgan erteilt den Requisitionsbefehl in schriftlicher Form;
-im Notfall wird er den Eigentümern und Besitzern mündlich eröffnet. Der
-Requisitionsbefehl kann an die Gemeindebehörden gerichtet werden, welche
-alsdann die Zurverfügungstellung sicherstellen müssen.
-3
-Das Requisitionsorgan stellt einen Gutschein in zwei Exemplaren aus. Dieser
-muss den Namen und die Adresse des Eigentümers bzw. Besitzers, die genaue
-Bezeichnung der Requisitionssachen sowie Ort und Datum der Requisition
-enthalten. Das Original ist dem Eigentümer bzw. Besitzer als Eigentums- oder
-Besitzbestätigung auszuhändigen. Die Kopie geht an den administrativen
-Dienst des Requisitionsorgans, welches die Entschädigung und die Rückgabe
-der Sachen sicherstellt, nachdem diese nicht mehr benötigt werden.
-
-501.100
--7Art. 19
-Ausnahmen (Art. 15 GOKAL)
-Von der Requisition ausgeschlossen sind:
-a) Sachen im Besitze von diplomatischen Missionen, konsularischen Posten
-oder internationalen Organisationen, von diplomatischen Vertretern und
-gleichgestellten Personen, ausländischen Konsularbeamten oder leitenden
-und höheren Beamten internationaler Organisationen sowie deren
-Familienangehörigen;
-b) Sachen von grossem Wert, wenn andere, dem gleichen Zweck dienende
-Sachen vorhanden sind;
-c) Kulturgüter im Sinne der Haager Abkommen vom 14. Mai 1954 für den
-Schutz von Kulturgut bei bewaffneten Konflikten.
-Art. 20
-Entschädigung (Art. 15 GOKAL)
-1
-Mit Ausnahme von Grund und Boden, bei dem nur der Minderwert oder
-Ersatz entschädigt wird, geben alle requirierten Sachen Anrecht auf eine
-Tagesentschädigung; Übernahme- und Rückgabetag werden angerechnet.
-2
-Schäden, die während der Requisition auftreten, oder der totale Verlust der
-Sache (Konsumation) geben Anrecht auf eine Minderwertentschädigung oder
-auf den Ersatzwert. Die Entschädigung wird gemäss den requirierten Sachen
-oder bei deren Fehlen aufgrund des Requisitionsgutscheines festgelegt.
-3
-Die vorgenannten Entschädigungen werden nach den auf Bundesebene
-angewandten Normen berechnet.
-4
-Im Streitfall werden die Schatzungswerte und die Minderwerte durch eine
-Schatzungskommission von zwei Mitgliedern festgelegt. Diese werden
-aufgrund ihrer Sonderkenntnisse, insbesondere unter den amtlichen
-Schatzungsexperten ernannt. Die Experten werden von Fall zu Fall und
-ortsbezogen von der Requisitionsbehörde bestimmt, grundsätzlich aufgrund
-der vom Departement erstellten Expertenlisten.
-5
-Die Entscheide der Expertenkommissionen können Gegenstand einer
-Verwaltungsgerichtsbeschwerde an das Kantonsgericht sein.
-Art. 21
-Pflichten der Requisitionsberechtigten (Art. 15 GOKAL)
-Für die Dauer der Requisition stellt der Kanton oder die begünstigte
-Gemeinde den Unterhalt und die Reparatur der requirierten Sachen wie auch
-die Unterkunft, die Fütterung und die ärztliche Behandlung der Tiere sicher.
-Art. 22
-Nicht sichtbare Schäden und Mängel (Art. 15 GOKAL)
-1
-Die nicht sichtbaren Schäden und Mängel, welche nach Ansicht des
-Eigentümers oder Besitzers auf die Requisition zurückzuführen sind, müssen
-dem Requisitionsorgan innerhalb von zehn Tagen nach Feststellung derselben
-gemeldet werden.
-2
-Der Anspruch auf Reparatur besteht während sechs Monaten ab
-Rückgabedatum, es sei den der Halter beweise, dass der Schaden nicht
-innerhalb dieser Frist festgestellt werden konnte. Die absolute Verjährung
-erfolgt zwei Jahre nach Rückgabe.
-
-501.100
--8Art. 23
-Auszahlung der Entschädigungen (Art. 15 GOKAL)
-1
-Die Tagesentschädigungen werden am Ende eines jeden Monats überwiesen.
-Im Falle einer Verwaltungsgerichtsbeschwerde gelten diese Überweisungen
-als Anzahlung.
-2
-Die Zahlung von Minderwerts- oder Ersatzentschädigungen erfolgt innerhalb
-von 30 Tagen ab Inkrafttreten der Abschatzung.
-3
-Auf Minderwerts- oder Ersatzentschädigungen ist ab dem Zeitpunkt der
-Rückgabe oder des Verlustes der Sache ein Verzugszins geschuldet. Der
-Zinsansatz wird im Obligationsrecht festgelegt.
-Art. 24
-Aufhebung des Verfahrens (Art. 16 GOKAL)
-Die aufgrund einer Aufhebung des Bewilligungsverfahrens eventuell
-geschuldete Entschädigung erfolgt nach den für die Requisition gültigen
-Normen.
-
-III. Führungsanlagen
-Art. 25
-Bauten und Ausrüstung (Art. 17 GOKAL)
-Sofern die Gemeinden nicht bereits über die notwendigen geschützten
-Lokalitäten verfügen, planen sie ihre Platz- und Ausrüstungsbedürfnisse wie
-auch diejenigen der Bezirke in den zukünftigen Bauten des Zivilschutzes.
-Art. 26 2
-
-Subventionierung (Art. 25 GOKAL)
-
-1
-
-Die Subventionsgesuche für Schutzräume sind an das Departement zu
-richten.
-2
-Aufgehoben
+Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986
+gilt ausserdem für die Einsätze der Kantonspolizei.
 
 4. Kapitel:
 
-Koordinierte Dienste
-
-Art. 27
-Koordinierter Sanitätsdienst (Art. 20 GOKAL)
-1
-Der Begriff «Patient» umfasst alle Verwundeten und Kranken, Militär- und
-Zivilpersonen, beiderlei Geschlechts, jeden Alters und aller Nationalitäten.
-2
-Im Koordinierten Sanitätsdienst arbeiten zusammen:
-a) das öffentliche Gesundheitswesen des Bundes, der Kantone und der
-Gemeinden;
-b) der Sanitätsdienst der Zivilschutzorganisation;
-c) die privaten Organisationen sowie das freiwillige Hilfspersonal;
-d) der Armeesanitätsdienst.
-3
-Die Organisation des Sanitätsdispositivs sowie der Bau und der Betrieb der
-geschützten Operationsstellen, der Sanitätshilfsstellen und der Sanitätsposten
-sind in den kantonalen Ausführungsbestimmungen zur Bundesgesetzgebung
-über den Zivilschutz und Schutzräume festgehalten.
-Art. 28
-Koordinierter AC-Schutzdienst (Art. 21 GOKAL)
-1
-Der Atom- und Chemie-Schutzdienst koordiniert die Vorbereitung und den
-Einsatz der Massnahmen auf diesem Gebiet auf Kantons-, Bezirks- und
-Gemeindeebene gegebenenfalls mit den Fachleuten der Armee, des
+Kantonales Führungsorgan (KFO)
 
 501.100
--9Zivilschutzes und der Unternehmungen entsprechend den Weisungen der
-Fachorgane des Bundes (Nationale Alarmzentrale, Leitender Ausschuss
-Radioaktivität - Eidgenössische Kommission für AC-Schutz).
+-3-
+
+1. Abschnitt:
+
+Organisation
+
+Art. 10
+Grundsätze
+1
+Das KFO hängt administrativ vom Departement, das für die Sicherheit
+zuständig ist, ab.
 2
-Im Falle eines Atom-, Biologie- oder Chemieereignisses wird der
-AC-Schutzdienst mit Elementen des Sanitäts- und des Veterinärdienstes zur
-Koordination der Messung und Alarmierung, zur Erarbeitung von
-Verhaltensregeln sowie der Schutz-, Rettungs-, Behandlungs- und
-Entgiftungsmassnahmen verstärkt. In Zusammenarbeit mit der Dienststelle für
-Umweltschutz und unter Sicherstellung einer raschen Einsatzmöglichkeit der
-öffentlichen, privaten und militärischen Labors erfolgt die entsprechende
-Planung bereits in Friedenszeiten.
-Art. 29
-Übrige Koordinierte Dienste (Art. 22 GOKAL)
-Der Staatsrat erlässt die Richtlinien betreffend die übrigen in Artikel 18
-GOKAL aufgeführten Koordinierten Dienste und legt den Raum und die
-Dauer des Einsatzes fest.
+Das KFO wird vom Chef der Dienststelle für zivile Sicherheit und Militär
+geleitet.
+3
+Ihm gehören Mitarbeiter der Kantonsverwaltung und deren Anstalten sowie
+Fachleute und das nötige Betriebspersonal an.
+4
+Die Mitglieder des KFO werden vom Staatsrat für eine Amtsperiode ernannt.
+Ihre Zugehörigkeit endet grundsätzlich mit dem Dienstverhältnis. Auf
+ausdrückliches Gesuch, das sich auf wichtige Gründe stützt, können sie auf
+Jahresende mit einer Kündigungsfrist von 6 Monaten vorzeitig entlassen
+werden.
+5
+Das KFO setzt sich aus folgenden Grundbereichen zusammen, denen
+folgende Fachzellen angehören:
+a) Adjutantur (ständiges Verwaltungsorgan);
+b) rechtliche und finanzielle Angelegenheiten und Personalverwaltung;
+c) Leitung der Information und der Kommunikation;
+d) Leitung des Nachrichtendienstes;
+e) Leitung der Operationen (Zellen: Polizei, Rettung und Unterstützung,
+Gesundheitswesen);
+f) Leitung der Logistik (Zellen: Logistik und wirtschaftliche Versorgung,
+technische Dienste);
+g) territoriale Koordination;
+h) Führungshilfe (Zellen: Übermittlung, nukleare, biologische und chemische
+Bedrohung, wissenschaftliche Krisenzelle für Naturgefahren (nachstehend
+CERISE));
+6
+Der Chef des KFO kann die Organisation des Stabs der Lage anpassen.
+Art. 11
+Verfügbarkeit
+1
+Jedes Mitglied des KFO stellt abwechselnd mit seinem Stellvertreter sicher,
+dass es jederzeit verfügbar und erreichbar ist.
+2
+Der Vorsteher des Departements, dem die Sicherheit unterstellt ist,
+(nachstehend: der Departementsvorsteher) genehmigt die organisatorischen
+und technischen Bestimmungen, die das KFO ergreift, um dafür zu sorgen,
+dass es jederzeit erreichbar ist.
+
+2. Abschnitt:
+
+Aufgaben
+
+Art. 12
+Vorbereitung und Führung
+Das KFO:
+a) erstellt die nötigen Notfallplanungen auf der Grundlage der bekannten
+Gefahren;
+b) stellt die Führung auf Kantonsebene sicher und setzt die im Kanton
+verfügbaren Mittel, einschliesslich der vertraglich garantierten privaten
+Mittel, und die zusätzlichen Mittel des Bundes und der Kantone auf dem
+ganzen Kantonsgebiet ein;
+
+501.100
+-4c) ordnet die angemessenen Notfallmassnahmen an;
+d) übernimmt die Führung auf Gemeindeebene, wenn diese schwach ist;
+e) stellt eine Verbindung mit den geschädigten Gemeinden sicher;
+f) beantragt dem Staatsrat oder im Fall einer Delegation dem
+Departementsvorsteher,
+interkantonale,
+eidgenössische
+oder
+grenzüberschreitende Hilfe in Anspruch zu nehmen;
+g) sorgt für die Versorgung der kritischen Infrastrukturen mit Hilfsenergie.
+Art. 13
+Information
+1
+Das KFO:
+a) stellt in Zusammenarbeit mit dem Bund, den Kantonen, den betreffenden
+Departementen und der Gemeinden die Koordination und die Verbreitung
+der Information der Bevölkerung sicher;
+b) es ordnet für die Ereignisse, für deren Bewältigung es zuständig ist, den
+Alarm an, um der Bevölkerung Verhaltensanweisungen zu geben;
+c) teilt nach jeder Alarmierung und jeder Verbreitung von
+Verhaltensanweisungen in Zusammenarbeit mit der kantonalen Zentrale
+das Ende, die Verringerung oder die Aufhebung der Gefahr mit;
+d) leitet die Kommunikation mit den zuständigen Dienststellen des Staates;
+e) informiert regelmässig den Staatsrat oder im Fall einer Delegation den
+Departementsvorsteher über die Entwicklung der Lage und die getroffenen
+Massnahmen.
+2
+Die Bestimmungen der Strafprozessordnung (StPO) über die Information der
+Öffentlichkeit und der Behörden bleiben vorbehalten.
+Art. 14
+Bericht an den Staatsrat
+Das KFO erstellt nach einer besonderen oder ausserordentlichen Lage einen
+schriftlichen Bericht an den Staatsrat über seine Tätigkeiten und über die zu
+treffenden Korrekturmassnahmen.
 
 5. Kapitel:
 
-Besondere Bestimmungen
+Gemeindeführungsstab und Regionaler
+Führungsstab (nachstehend GFS und RFS)
 
-I. Sicherstellung der Führung und des Einsatzes
+Art. 15
+Organisationsgrundsätze
+1
+Der GFS und der RFS umfassen vor allem folgende Zellen:
+a) Auskünfte (Verfolgen der Lage);
+b) Adjutantur und Kanzlei;
+c) Information;
+d) Chef Einsatz;
+e) Ordnung und Sicherheit;
+f) Rettung und Unterstützung;
+g) Gesundheitswesen und Hilfe;
+h) technische Dienste;
+i) Logistik;
+j) Naturgefahren.
+2
+Der GFS oder der RFS wird von einem Stabschef geführt.
+Art. 16
+Vorbereitung und Führung
+Der GFS oder der RFS:
+
+501.100
+-5a) erstellt mit der Unterstützung des KABS die nötigen Notfallplanungen je
+nach den bekannten Gefahren auf seinem Gebiet, namentlich die Planung
+des Einsatzes der mobilen Alarmmittel. Eine Kopie der Planungen wird
+dem KABS übermittelt;
+b) stellt die Führung auf Gemeindeebene sicher, setzt seine Mittel und die
+vertraglich garantierten Mittel ein. Die kantonalen Sanitätsmittel können
+bei der Sanitätsalarm- und -einsatzzentrale 144 angefordert werden;
+c) fordert bei den Nachbargemeinden zusätzliche Mittel an;
+d) fordert beim KFO zusätzliche Mittel und dessen Unterstützung an;
+e) erstellt den Stand der Lage und ergreift die nötigen Massnahmen, damit
+die Bevölkerung die dringend nötigen Bedürfnisse decken kann und über
+angemessene Lebensgrundlagen verfügt.
+Art. 17
+Information
+1
+Der GFS oder der RFS:
+a) stellt die Verbreitung der Information an die Öffentlichkeit sicher und
+kann sich von der Kantonspolizei unterstützen lassen;
+b) ordnet für die Ereignisse, für die er zuständig ist, den Alarm für die
+Verbreitung von Verhaltensanweisungen (ICARO) an;
+c) informiert das KFO regelmässig über die Entwicklung der Lage und die
+ergriffenen Massnahmen.
+2
+Die Bestimmungen der Strafprozessordnung (StPO) über die Information der
+Öffentlichkeit und der Behörden bleiben vorbehalten.
+Art. 18
+18 Einsatzleiter
+1
+Der Einsatzleiter ist im GFS oder RFS integriert, sobald diese aufgeboten
+werden.
+2
+In besonderen und ausserordentlichen Lagen wird seine Rolle vom internen
+Reglement des Führungsorgans bestimmt.
+3
+Falls der Einsatzleiter nicht gleichzeitig als Stabschef amtet, ist er diesem
+unterstellt.
+4
+In ordentlichen Lagen stellt der Einsatzleiter je nach Art des Ereignisses die
+Führung gemäss den auf Kantonsebene vorgegebenen Standards sicher. Diese
+Standards werden in enger Zusammenarbeit mit den Partnern erarbeitet, die
+vom Ersteinsatz betroffen werden. Diese werden gemäss den internen
+Ausbildungskonzepten ihrer Organisation instruiert.
+5
+Auf Ersuchen des Einsatzleiters setzt die kantonale Zentrale oder die
+Sanitätsalarm- und -einsatzzentrale 144 die nötigen Mittel für den Ersteinsatz
+ein.
+6
+Ausserdem fallen die Anordnungen, die in einer normalen Lage getroffen
+werden müssen, unter die Gesetzgebung über die Partner des
+Bevölkerungsschutzes.
+Art. 19
+Gemeindereglement
+Das Gemeindereglement legt namentlich folgende Punkte fest:
+a) die Detailorganisation und regelt auf der Grundlage der oben
+festgehaltenen Grundsätze die Aufgaben des GFS oder des RFS genau;
+b) die Aufgaben des Stabschefs und dessen finanziellen Kompetenzen;
+
+501.100
+-6c) die Aufgaben des Einsatzleiters;
+d) die Entschädigung und die Versicherungsdeckung der Mitglieder;
+e) das Aufsichtsorgan.
+
+6. Kapitel:
+
+Mittel
+
+Art. 20
+Anforderung
+Die Nachbargemeinden, der Kanton und der Bund helfen nur auf Ersuchen
+des vom Ereignis betroffenen Gemeinwesens und wenn es sich abzeichnet,
+dass die Gemeindemittel nicht ausreichen oder nicht angemessen sind.
+Art. 21
+Mobilmachung und Einsatz der Führungsorgane
+1
+Jedes Führungsorgan stellt die Mobilmachung mit Hilfe des kantonalen
+Alarmsystems sicher.
+2
+Die Gemeinden führen in Zusammenarbeit mit dem KABS eine Liste der
+Unternehmen nach, die in ihrem Kompetenzbereich zusätzliche Mittel zur
+Verfügung stellen könnten und die sie zu Hilfe nehmen könnten, wenn die
+eigenen Mittel erschöpft sind.
+3
+Es wird auf Gemeinde- und Kantonsebene ein Verzeichnis der Fahrzeuge,
+Tiefbaumaschinen, Materialien, Räumlichkeiten und weiterer Güter erstellt,
+die in besonderen und ausserordentlichen Lagen wahrscheinlich gebraucht
+werden.
+4
+Der Staat stellt den Gemeinden, den Führungsorganen und den Partnern des
+Bevölkerungsschutzes eine Informatikplattform zur Verfügung, mit der die
+Planung nach Absatz 1, 2 und 3 rationell und zentral verwaltet werden kann.
+Art. 22
+Private Güter
+1
+Der Zugriff zu unbedingt nötigen privaten Gütern muss in erster Linie
+vertraglich sichergestellt werden.
+2
+Fehlt eine Einigung über die Entschädigung, so gelten die Bestimmungen des
+Gesetzes über die Requisition.
+Art. 23
+Kommunikationsmittel
+1
+Die Kantonspolizei wird mit dem Betrieb, der Überwachung und dem
+Unterhalt der Funkkommunikationsnetze (Polycom) beauftragt.
+2
+Gemäss den Modalitäten, die vom Staatsrat und den interessierten Parteien
+vertraglich vereinbart wurden, stellt der Staat den Führungs- und
+Alarmorganen
+sowie
+den
+Partnerorganisationen
+sein
+Telekommunikationssystem zur Verfügung.
+Art. 24
+Führungseinrichtungen
+1
+Um die Führung unter allen Umständen sicherzustellen, werden
+angemessene Räumlichkeiten und zuverlässige Telematikmittel, die mit jenen
+der verschiedenen Partner des Kantons, der Gemeinden und des Bundes
+kompatibel sind, eingerichtet.
+2
+Der Staatsrat stellt auf kantonaler Ebene die nötigen Räumlichkeiten und
+Einrichtungen für die Führung zur Verfügung.
+
+501.100
+-7Die örtlichen Behörden stellen die nötigen Räumlichkeiten und
+Einrichtungen für die Führung durch einen Gemeinde- oder regionalen Stab
+zur Verfügung.
+4
+Diese müssen Sicherheits- und Dauerbetriebskriterien entsprechen, bei denen
+die anerkannten Gefahren im Kanton berücksichtigt werden.
+5
+Die Zivilschutzbauten werden den GFS und den RFS zur Verfügung gestellt,
+Bundesrecht bleibt vorbehalten.
+3
+
+7. Kapitel:
+
+Warnungs- und Alarmorgan
+
+Art. 25
+Kantonales Warnungs- und Alarmorgan
+Das Kantonale Organ umfasst, für die Entgegennahme der Notrufe 112, 117
+und 118 sowie für die Auslösung der Warnung und des Alarms die kantonale
+Warnungs- und Alarmzentrale (nachstehend: die kantonale Zentrale) und für
+die Entgegennahme der Notrufe 144 eine Einsatz- und Alarmzentrale.
+Art. 26
+Organisation der kantonalen Zentrale
+1
+Die administrative und operationelle Leitung der kantonalen Zentrale wird
+von der Kantonspolizei sichergestellt, zu der sie gehört.
+2
+Das Personal der kantonalen Zentrale besteht aus Telefonisten, die
+Spezialisten auf den Gebieten der Polizei und der Feuerwehr sind.
+3
+Das Personal der kantonalen Zentrale hat genügend Mitglieder, dass jeden
+Tag im Jahr ein 24-Stundenbetrieb sichergestellt werden kann.
+4
+Ausserdem werden die Organisation und die Verwaltung der kantonalen
+Zentrale in internen Weisungen der Kantonspolizei geregelt.
+Art. 27
+Aufgaben der kantonalen Zentrale
+1
+Die kantonale Zentrale hat namentlich folgende Aufgaben:
+a) Sie gewährleistet die Beständigkeit der Verbindungen, der Formationen
+für den Ersteinsatz, des Kantonalen Führungsorgans und der Notfallrufe
+112-117-118;
+b) Sie alarmiert modular das KFO, die GFS und die RFS, je nach Art und
+Umfang des Ereignisses und gemäss den vorher festgelegten
+Ausführungsverfahren;
+c) Sie löst die Alarmeinrichtungen aus;
+d) Sie stellt die Übertragung der Verhaltensanweisungen über das
+ICARO-System sicher;
+e) Sie stellt die Kontrolle der Warnungen und Alarme, die von den
+Führungsorganen angeordnet wurden, sicher;
+f) Sie gewährleistet, dass bei besonderen und aussergewöhnlichen Lagen die
+Informationen an das KFO übertragen werden, und stellt die Kontrolle
+sicher;
+g) Sie überwacht das Strassennetz mit angemessenen technischen Mitteln;
+h) Sie übermittelt den Führungsorganen des Kantons die Warnungen und
+Alarme, die von der nationalen Alarmzentrale (nachstehend: NAZ) und
+von den Organen, die für Phänomene im Zusammenhang mit
+Naturgefahren verantwortlich sind, verbreitet werden.
+
+501.100
+-8Die kantonale Zentrale arbeitet gemäss der geltenden Bundesgesetzgebung
+mit der NAZ, den öffentlichen oder privaten interkantonalen und
+grenzüberschreitenden Zentralen zusammen.
+2
+
+Art. 28
+Koordination
+1
+In besonderen und ausserordentlichen Lagen müssen sich die kantonale
+Zentrale und die Einsatz- und Alarmzentrale 144 absprechen und ihr
+Vorgehen koordinieren.
+2
+Die Organisation, die Aufgaben und die Verwaltung der Sanitätsalarm- und
+-einsatzzentrale werden im Gesetz über die Organisation des Rettungswesens
+(GOR) geregelt und gehören nicht zu dieser Verordnung.
+
+8. Kapitel:
+
+Warnung und Alarm
+
+Art. 29
+Vorbereitung des Alarms
+1
+Die Vorbereitung des Alarms umfasst:
+a) die Vorbereitung und die Inbetriebnahme der Alarmierungsmittel;
+b) die Garantie, dass der über Funk an die Alarmierungsposten übermittelte
+Alarmbefehl empfangen wurde;
+c) die Vorbereitung des Einsatzes des Alarmierungspersonals;
+d) die Ausarbeitung und die Vorbereitung von Verhaltensanweisungen.
+2
+Das KABS legt in einer Richtlinie die Grundsätze fest, die die Ausarbeitung
+der Verhaltensanweisungen regeln.
 Art. 30
-Sicherstellung der Verwaltungstätigkeit (Art. 2 und 23 GOKAL)
+Wasseralarmdispositiv
 1
-Die Kantons-, Bezirks- und Gemeindebehörden legen für Notstandslagen,
-insbesondere für den Aktivdienst, die Prioritäten bezüglich Aufrechterhaltung
-der Verwaltungstätigkeiten fest.
+Bei einem Ereignis, das im Abflussgebiet einer Stauanlage eine
+Überschwemmung auslösen könnte, ist der Betreiber der Anlage für die
+Warnung oder die Alarmierung zuständig.
 2
-Die Verfügbarkeit des unentbehrlichen Personals zur Aufrechterhaltung der
-lebensnotwendigen Tätigkeiten wird in Zusammenarbeit mit dem kantonalen
-Amt sichergestellt.
+Dieser übermittelt die Ankündigung der Warnung oder des Alarms
+unmittelbar der:
+- NAZ;
+- kantonalen Zentrale.
 3
-Die Beamten des Kantons und der Gemeinden sind verpflichtet, bestmöglich
-an der Vorbereitung, bei der Führung und im Einsatz mitzuwirken. Diese
-Pflicht
-ist
-integrierter
-Bestandteil
-des
-öffentlichrechtlichen
-Dienstverhältnisses.
+Ausserdem gilt das Bundesgesetz vom 1. Oktober 2010 über die Stauanlagen
+(StAG).
+4
+Die Gemeindebehörden sind auf ihrem Gebiet mit der Unterstützung des
+KABS verantwortlich, den Evakuationsplan bei Wasseralarm zu erstellen und
+nachzuführen und die Bevölkerung darüber zu informieren.
 Art. 31
-Personal (Art. 24 GOKAL)
+Dispositiv für allgemeinen Alarm
 1
-Diese Ämter werden in erster Linie von den Bediensteten der öffentlichen
-Hand wahrgenommen. Nötigenfalls wird dieses Personal verstärkt durch vom
-Zivilschutz zur Verfügung gestellte Fachleute und Hilfskräfte oder durch
-ausserhalb der Verwaltung angeworbene Freiwillige, welche nicht
-militärdienstpflichtig sind oder zumindest über eine Dispensation vom
-Aktivdienst verfügen.
+Die Gemeinden stellen den Unterhalt ihres mobilen Alarmierungssystems
+sicher.
 2
-Der Staatsrat, die Regierungsstatthalter und die Gemeindepräsidenten
-erfassen, soweit wie möglich in Zusammenarbeit mit den betreffenden
-Verbänden, die Personen, welche ausnahmsweise in Notstandslagen zur
-Mitarbeit verpflichtet werden könnten.
+Die Dienststelle achtet darauf, dass die Gemeinden ihren Verpflichtungen
+nachkommen.
 
 501.100
-- 10 Art. 32
-Material (Art. 3 und 23 GOKAL)
+-9-
+
+9. Kapitel:
+
+Ausbildung
+
+Art. 32
+Kantonales Ausbildungskonzept
 1
-Die Fahrzeuge, Baumaschinen, Materialien, Lokalitäten und andere Sachen,
-welche im Katastrophenfall zum Einsatz kommen dürften, sind auf Gemeindeund Kantonsebene zu erfassen.
+Das KABS stellt ein allgemeines Ausbildungskonzept auf, um eine stärkere
+Koordination zwischen Partnern des Bevölkerungsschutzes sicherzustellen.
 2
-Der Rückgriff auf unerlässliche Privatgüter muss primär auf Vertragsbasis
-sichergestellt werden. Bei Uneinigkeiten bezüglich Entschädigung werden die
-für die Requisition festgelegten Ansätze angewandt.
-
-II. Ausbildung
-Art. 33 1
-
-Allgemeines (Art. 2 GOKAL)
-
+Das Ausbildungs- und Stabsübungsprogramm und die jährliche Agenda
+werden vom KABS erstellt und den betreffenden Personen und Dienststellen
+abgegeben.
+Art. 33
+Ausbildung des KFO
 1
-
-Die in Führungsstäben eingeteilten oder als Einsatzleiter vorgesehenen
-Personen müssen eine allgemeine Grundausbildung und eine ihrer Funktion
-entsprechende technische Ausbildung erhalten.
+Die Kader des KFO machen von Zeit zu Zeit eine Ausbildung.
 2
-Mit der allgemeinen Ausbildung werden das Grundwissen bezüglich
-Hilfeleistung im Katastrophenfall und in ausserordentlichen Lagen sowie die
-Technik der Stabsarbeit vermittelt.
+Das KABS organisiert die nötigen kantonalen Kurse für die
+Grundausbildung und die technische Ausbildung der Mitglieder des KFO.
 3
-Die technische Ausbildung ist besonders auf die im Stab eingeteilten
-Personen ausgerichtet und dient der fachlichen Aus- und Weiterbildung für
-Notstandslagen.
+Der Chef des KFO kann das ganze Führungsorgan oder einen Teil davon zu
+Ausbildungskursen, Übungen und Rapporten einberufen.
 4
-Die Mitglieder sämtlicher Stäbe können zum Einsatz, zu Ausbildungskursen,
-zu Übungen und zu Stabsrapporten aufgeboten werden und sind gehalten,
-daran teilzunehmen. Bei unentschuldigtem Fernbleiben oder Fehlen einer
-vorgängigen Dispensation, kann die betroffene Person aufgrund von Artikel
-28, Absatz 3 des Gesetzes über die Organisation im Falle von Katastrophen
-und ausserordentlichen Lagen gebüsst werden.
+Die Dienststellen des Staates müssen die Mitglieder des KFO dafür
+freistellen.
 Art. 34
-
-Allgemeine Ausbildung auf Stufe Kanton und Bezirk(Art. 23
-GOKAL)
+Ausbildung der GFS und der RFS
 1
-Die Dienstchefs und das Kader des ZFS sowie die Stabschefs der
-Bezirksführungsstäbe und deren Stellvertreter besuchen grundsätzlich die vom
-Bund organisierten notwendigen Kurse.
+Die Angehörigen der Führungsstäbe erhalten eine allgemeine Ausbildung
+und die technische Ausbildung, die es für ihre Funktion braucht.
 2
-Das Departement, durch das kantonale Amt, organisiert die notwendigen
-Kurse für die Grundausbildung der übrigen Mitglieder der vorerwähnten
-Stäbe.
+Das KABS organisiert kantonale Kurse für die Mitglieder der GFS und der
+RFS. Es legt in Zusammenarbeit mit den Gemeinden fest, welche Übungen
+die Stäbe machen müssen.
 3
-Der Stabschef des ZFS und die Stabschefs der Bezirksführungsstäbe können
-ihre Stäbe oder Teile davon zu Stabsrapporten aufbieten.
-4
-Die Dauer der in den Absätzen 2 und 3 festgelegten Ausbildung ist
-grundsätzlich auf einen Tag pro Jahr beschränkt. Das Departement entscheidet
-über eine allfällige Verlängerung.
-Art. 35 1
+Die Gemeindebehörden vergewissern sich, dass die Angehörigen ihrer
+Führungsorgane das angemessene Ausbildungsniveau haben.
+Art. 35
+
+Überwachung und Kontrolle des Standes der Vorbereitung und
+der Planung
 1
-
-Allgemeine Ausbildung auf Stufe Gemeinde (Art. 23 GOKAL)
-
-Die Gemeindebehörden sind für die Ausbildung ihrer Führungs- und
-Einsatzorganisationen verantwortlich. Im Rahmen seiner Möglichkeiten
-unterstützt das kantonale Amt diese Ausbildung in Zusammenarbeit mit dem
-Zivilschutz.
+Das KABS wird beauftragt, periodisch zuhanden der Gemeinderäte die
+Qualität und den Vorbereitungsstand der Gemeindeführungsstäbe und der
+regionalen Führungsstäbe zu überprüfen.
+2
+Falls der Vorbereitungsstand als ungenügend erachtet werden sollte, kann die
+Dienststelle im Einvernehmen mit den zuständigen Gemeindebehörden die
+betreffenden Führungsorgane zwingen, Korrekturmassnahmen in den
+Bereichen der Ausbildung, der Infrastrukturen, der organisatorischen
+Planungen und der Übungen zu ergreifen.
+3
+Die Dienststelle gibt den betreffenden Stäben eine vernünftige Frist, um die
+geforderten Massnahmen zu ergreifen. Nach Ablauf der Frist kann sie auf
+Kosten der säumigen Gemeinden die nötigen Korrekturmassnahmen
+anordnen.
 
 501.100
-- 11 Das Departement, durch das kantonale Amt, organisiert eintägige
-Grundausbildungskurse für Mitglieder der kommunalen Führungsstäbe.
-2
+- 10 -
 
-Art. 36 1
-
-Technische Ausbildung auf allen Stufen (Art. 23 GOKAL)
-
+10. Kapitel: Requistionsanspruch
+Art. 36
+Requisitionsorgane
 1
-
-Die auf einen Tag beschränkte technische Ausbildung wird durch die
-Dienstchefs des ZFS geleitet.
+Das Requisitionsorgan wird beauftragt, die von den zuständigen Behörden
+angeordneten Requisitionen auszuführen.
 2
-Das kantonale Amt organisiert diese Ausbildung und unterstützt die
-Dienstchefs in der Leitung der Kurse.
-3
-Gewisse Spezialisten, namentlich diejenigen des AC-Schutzdienstes, der
-Information, des Nachrichtendienstes, der Übermittlung oder des
-koordinierten Sanitätsdienstes können zu den vom Bund oder vom Kanton
-organisierten technischen Kursen aufgeboten werden.
+Requisitionsorgan ist:
+a) der Vorsteher des KFO bei einer Verfügung des Staatsrates;
+b) der Vorsteher des GFS oder des RFS bei einer Verfügung des
+Präsidenten der betreffenden Gemeinde.
 Art. 37
-Übungen auf allen Stufen (Art. 23 GOKAL)
+Verfahren
 1
-Der ZFS sowie die vom Staatsrat bezeichneten Bezirks- und
-Gemeindeführungsstäbe nehmen an den im Einvernehmen mit der
-Zentralstelle für Gesamtverteidigung und den zuständigen militärischen
-Kommandanten organisierten Gesamtverteidigungsübungen teil.
+Wenn mehrere Organe betroffen sind, sprechen sie sich vor einer Requisition
+soweit möglich ab, damit die Koordination auf regionaler oder kantonaler
+Ebene sichergestellt wird, und berücksichtigen die Bedürfnisse der
+verschiedenen Berechtigten angemessen. Kommt es zu keiner Einigung, so
+entscheidet der Vorsteher des KFO. Mit den Eigentümern oder Haltern der
+verfügbaren Güter wird zuerst ein Einverständnis gesucht.
 2
-Die Teilnahme der vorerwähnten Führungsorgane oder Teilen davon an
-militärischen Übungen ist nur mit dem Einverständnis des Staatsrates
-möglich.
+Das Requisitionsorgan stellt einen schriftlichen Requisitionsbefehl aus.
 3
-Für die Übungen der koordinierten Dienste legt das kantonale Amt,
-vorausgesetzt das Einverständnis des Departementes, die teilnehmenden
-Elemente der vorerwähnten Führungsorgane und die entsprechenden
-Einsatzmittel fest.
-4
-Im Einverständnis mit dem Departement und den betroffenen Gemeinden
-können die Regierungsstatthalter Stabs- oder Einsatzübungen durchführen.
+Das Requisitionsorgan erstellt einen Gutschein in zwei Exemplaren, darauf
+stehen Namen und Adresse des Eigentümers oder des Halters, die genaue
+Beschreibung der requirierten Güter und Ort und Datum der Requisition. Das
+Original wird dem Eigentümer oder Halter als Eigentums- oder
+Besitznachweis abgegeben. Die Kopie geht an den Verwaltungsdienst des
+Requisitionsorgans, das die Entschädigung und die Rückgabe sicherstellt,
+sobald das Gut nicht mehr gebraucht wird.
 Art. 38
-Planung (Art. 23 GOKAL)
-1
-Das Programm für Kurse und Übungen sowie das Jahresprogramm werden
-durch das kantonale Amt erstellt und jeweils im September des Vorjahres den
-betroffenen Personen und Ämtern zugestellt.
-2
-Mit Ausnahme der von Bund und Zivilschutz organisierten Ausbildung soll
-die Dauer der Ausbildung pro Jahr grundsätzlich zwei Tage nicht
-überschreiten.
+Ausnahmen
+Nicht requiriert werden können:
+a) Güter im Besitz von diplomatischen Missionen, konsularischen Stellen
+und internationalen Organisationen, von diplomatischen Vertretern und
+ihnen gleichgestellten Personen;
+b) sehr wertvolle Güter, wenn andere für den angestrebten Zweck verfügbar
+sind;
+c) Kulturgüter im Sinn des Haager Abkommens über den Schutz von
+Kulturgütern bei bewaffneten Konflikten vom 14. Mai 1954.
 Art. 39
-Zusammenarbeit mit dem kantonalen Amt (Art. 23 GOKAL)
+Entschädigung
 1
-Die Dienstchefs des ZFS und deren Stellvertreter, die Mitglieder der KAZE
-und die Instruktoren des Zivilschutzes und der Feuerwehr können als
-Klassenlehrer oder Instruktoren zu den vom kantonalen Amt organisierten
-Kursen einberufen werden.
+Jeder requirierte Gegenstand gibt Anspruch auf eine Entschädigung pro Tag,
+einschliesslich des Abgabe- und des Rückgabetags; eine Ausnahme bilden
+Grundstücke, bei denen nur Anspruch auf Entschädigung des Minderwerts
+und des Ersatzwerts besteht.
 2
-Die Anforderung von militärischen oder zivilen Experten liegt in der
-Kompetenz des Departementsvorstehers.
+Die Schäden, die während der Requisition aufgetreten sind, oder der
+Totalverlust des Gegenstands (Verbrauch) geben Anrecht auf eine
+Entschädigung des Minderwerts oder auf den Ersatzwert. Die Entschädigung
+wird in Anbetracht der requirierten Güter oder, wenn das nicht möglich ist,
+aufgrund des Gutscheins, der vom Anspruchsberechtigten erstellt wurde,
+festgelegt.
 
-III. Administrative Anordnungen
+501.100
+- 11 Die oben erwähnten Entschädigungen werden gemäss den Empfehlungen der
+Spezialkommission, die im Gesetz geschaffen wird, berechnet.
+3
+
+Art. 40
+Schätzungsexperten
+1
+Kommt keine Einigung zustande, so werden die Schätzwerte und die
+Minderwerte von Expertenkommissionen mit zwei Mitgliedern festgehalten;
+diese werden aufgrund ihrer besonderen Kenntnisse gewählt, namentlich die
+Experten, die für Enteignungen im öffentlichen Interesse bezeichnet werden.
+2
+Die Experten werden fallweise von der örtlich zuständigen
+Requisitionsbehörde grundsätzlich aus Expertenlisten, die von der
+Kommission zur Verwaltung des Hilfsfonds (nachstehend KVH) erstellt wird,
+bezeichnet.
+3
+Die
+Entscheide
+der
+Expertenkommission
+können
+mit
+einer
+Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
+Art. 41
+Pflichten des Anspruchsberechtigten
+Der Kanton oder die anspruchsberechtigte Gemeinde stellen den Unterhalt
+und die Reparatur der requirierten Güter sowie die Unterbringung, die
+Fütterung und die veterinärmedizinische Behandlung der Tiere sicher.
+Art. 42
+Nicht offensichtliche Schäden
+1
+Nicht offensichtliche Schäden und Defekte, die die Eigentümer oder Halter
+der Requisition zuschreiben, müssen dem Requisitionsorgan innert zehn
+Tagen nach der Feststellung gemeldet werden.
+2
+Der Reparationsanspruch verfällt innert sechs Monaten nach dem
+Rückgabetag, ausser wenn der Halter beweist, dass er die Schäden in dieser
+Frist nicht erkennen konnte. Die absolute Verjährung tritt zwei Jahre nach der
+Rückgabe ein.
+Art. 43
+Zahlung der Entschädigungen
+1
+Die Taggelder werden jeweils am Monatsende überwiesen. Diese
+Überweisungen stellen im Fall einer Verwaltungsgerichtsbeschwerde
+Akontozahlungen dar.
+2
+Entschädigungen für Minderwert oder Ersatzwert werden innert 30 Tagen
+nach Inkrafttreten des Schätzungsentscheids bezahlt.
+3
+Ab der Rückgabe oder des Verlusts des requirierten Guts wird ein
+Verzugszins auf der Entschädigung für Minderwert oder Ersatzwert
+geschuldet. Der Zinssatz wird im Obligationenrecht festgelegt.
+Art. 44
+Aussetzung der Bewilligungsverfahren
+Die Entschädigung, die allenfalls aufgrund einer Aussetzung der
+Bewilligungsverfahren geschuldet wird, erfolgt gemäss den geltenden
+Vorschriften für die Requisition.
 
 501.100
 - 12 -
 
-a. Entschädigung auf Kantons- und Bezirksebene
-Art. 40
-
-Entschädigung für Mahlzeiten, Übernachten und zusätzliche
-Auslagen (Art. 24 und 25 GOKAL)
-1
-Wahrend der Teilnahme an Kursen, Seminarien, Rapporten oder Übungen
-sowie anlässlich der Vorbereitung und Leitung dieser Ausbildung werden die
-Direktoren, Experten, Ausbildner und Teilnehmer, die nicht im Zivilschutz
-eingeteilt sind, gemäss dem Reglement betreffend Entschädigungen für
-Dienstreisen entschädigt.
-2
-Im Zivilschutz eingeteilte Personen, welche dem ZFS oder den
-Bezirksführungsstäben zur Verfügung gestellt sind, verbleiben in den Rechten
-und Pflichten des Zivilschutzes. Sie werden gemäss den einschlägigen
-Verwaltungsvorschriften besoldet, verpflegt und einquartiert.
-3
-Sofern die Stabsausbildung im Kommandoposten oder in einem
-Zivilschutzzentrum durchgeführt wird, können Unterkunft und Verpflegung
-gesamthaft vom kantonalen Amt übernommen werden. Die Reisekosten vom
-Wohnort zum ausserordentlichen Arbeitsort werden gemäss Absatz 1
-entschädigt.
-Art. 41
-Lohnausfallentschädigung (Art. 24 GOKAL)
-1
-Personen, die nicht Lohnempfänger des Staates sind und die nicht in den
-Genuss der Leistungen des Zivilschutzes kommen, haben Anspruch auf eine
-Pauschalentschädigung für Lohnausfall. Diese erfolgt gemäss der
-Gesetzgebung zum Schutz gegen Feuer und Naturelemente.
-2
-In gewissen begründeten Ausnahmefällen kann der Staatsrat eine höhere
-Entschädigung bewilligen.
-Art. 42
-
-Ausserordentliche Entschädigungen im Einsatzfall(Art. 24 und 25
-GOKAL)
-1
-Wenn der ZFS oder die Führungsstäbe der Bezirke zur Bewältigung einer
-Katastrophe oder einer ausserordentlichen Lage aufgeboten werden, erfolgt
-die Entschädigung des eingesetzten Personals entsprechend den
-vorangehenden Bestimmungen (Art. 40 und 41).
-2
-Ausserordentliche Entschädigungen für Nacht- und Pikettdienst sowie Dienst
-an Samstagen, Sonntagen, Fest- und Feiertagen werden gemäss den für die
-Mitglieder der Kantonspolizei gültigen Richtlinien entrichtet.
-3
-Die übrigen Verwaltungsausgaben für die Vorbereitung und den Einsatz der
-Schutz-, Rettungs- und Betreuungsmassnahmen werden von den betreffenden
-Dienststellen im Rahmen der üblichen Verwaltungskompetenzen
-übernommen.
-
-b. Entschädigung auf Gemeindeebene
-Art. 43
-
-Entschädigung für die Vorbereitung und den Einsatz(Art. 24 und
-25 GOKAL)
-Die Gemeinden entschädigen das Personal ihrer Führungsstäbe entsprechend
-den auf Stufe Kanton gültigen Bestimmungen.
-
-501.100
-- 13 -
-
-c. Übrige Anordnungen
-Art. 44
-
-Behandlung der in ausserordentlichen Lagen zurMitarbeit
-verpflichteten Personen(Art. 20, Abs. 3 und Art. 24, Abs. 4
-GOKAL)
-Die Entschädigung für Personen, welche in Notstandslagen bei einem Einsatz
-zur Mitarbeit verpflichtet werden, entspricht derjenigen der zivilen Hilfskräfte
-der Feuerwehr.
+11. Kapitel: Kommission zur Verwaltung des Hilfsfonds
 Art. 45
-Versicherung (Art. 24 GOKAL)
+Zusammensetzung
 1
-Die in zivilen Führungsstäben oder in Einsatzformationen auf Kantons- und
-Bezirksebene eingesetzten Personen werden für die Dauer ihres Einsatzes
-vom Staat gegen Krankheit und Unfall versichert.
+Der Staatsrat ernennt auf Antrag des Departements, dem die Finanzen
+unterstellt sind, für eine Amtsperiode die KVH.
 2
-Die Gemeinden unterliegen gegenüber dem Personal in ihrem
-Zuständigkeitsbereich denselben Verpflichtungen.
-Art. 46
-Haftpflicht (Art. 24 GOKAL)
-1
-Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und
-ihrer Amtsträger findet Anwendung auf die Mitglieder der Führungsstäbe und
-Einsatzformationen des Kantons, der Bezirke und der Gemeinden.
-2
-Der Abschluss der Haftpflichtversicherung obliegt dem Kanton, bzw. den
-Gemeinden.
-Art. 47
-Beendigung des Dienstverhältnisses (Art. 24 GOKAL)
-1
-Ohne freiwillige Verlängerung erfolgt die Entlassung aus einer Stabsfunktion
-gleichzeitig mit der Beendigung des Dienstverhältnisses als Beamter oder bei
-Entlassung aus der Dienstpflicht beim Zivilschutz. Die Entlassung aus einem
-Führungsstab wird in begründeten Fällen auf ausdrückliches Gesuch hin und
-unter Einhaltung einer Ankündigungsfrist von sechs Monaten auf Ende eines
-Kalenderjahres bewilligt.
-2
-In begründeten Fällen, insbesondere bei Unfähigkeit oder Unehrenhaftigkeit,
-kann ein Stabsmitglied ausgeschlossen werden.
-
-IV. Geheimhaltung und Behandlung von klassifizierten
-Informationen
-Art. 48
-
-Amtsgeheimnis und Pflicht zur Amtsverschwiegenheit(Art. 27
-GOKAL)
-1
-Wer mit der Vorbereitung von Massnahmen und deren Vollzug im Falle von
-Katastrophen und ausserordentlichen Lagen beauftragt ist, unterliegt dem
-Amtsgeheimnis oder der Pflicht zur Verschwiegenheit und der Zurückhaltung.
-Diese Verpflichtung bezieht sich auf alle Informationen, insbesondere auf die
-Entwicklung der Lage, auf die Massnahmen und auf die Infrastruktur, welche
-zur Bewältigung einer Notstandslage bestimmt sind.
-2
-Die Information der Öffentlichkeit und der Massenmedien sind
-ausschliesslich im Kompetenzbereich der zuständigen Behörden und deren
-Informationsdiensten.
-
-501.100
-- 14 Art. 49
-Bundesrecht (Art. 27 GOKAL)
-1
-Gegenüber militärischen Informationen sind die zivilen Führungs- und
-Einsatzorgane an die Bestimmungen betreffend den Schutz militärischer
-Informationen gebunden.
-2
-Für öffentlich-rechtliche Aufgaben, welche ausdrücklich in einem
-Bundesgesetz vorgeschrieben sind, erfolgt die Klassifizierung und
-Behandlung von Informationen der zivilen Bundesverwaltung nach
-Bundesrecht.
-Art. 50
-Klassifizierung (Art. 27 GOKAL)
-1
-Informationen, die eine besondere Schutzwürdigkeit aufweisen, sind der
-Klassifizierung unterworfen. Diese beinhaltet die Beurteilung des
-Dokumentes auf die Schutzwürdigkeit hin und die formell richtige
-Kennzeichnung desselben.
-2
-Die Klassifizierung wie GEHEIM oder VERTRAULICH sowie die
-Änderung einer Klassifizierung werden vom Herausgeber des Dokumentes
-festgelegt, grundsätzlich vom Stabschef.
-Art. 51
-Behandlung (Art. 27 GOKAL)
-1
-Klassifizierte Informationen dürfen Nichtberechtigten nicht zugänglich sein.
-Unter Vorbehalt der Bewilligung durch den Herausgeber ist das Kopieren von
-Dokumenten oder Teilen davon untersagt.
-2
-Geheime Unterlagen werden numeriert. Sie sind einer Kontrolle
-(Registrierung) unterworfen und werden unter Verschluss aufbewahrt. Die
-Übernahme derselben wird vom Empfänger mit einer mit Datum und
-Unterschrift versehenen Empfangsbestätigung quittiert.
+Der Kommission gehören 8 bis 10 Mitglieder an, namentlich:
+- ein Vertreter der kantonalen Finanzverwaltung, der den Vorsitz hat;
+- ein Vertreter des kantonalen Finanzinspektorats;
+- ein Vertreter des Rechtsdiensts der Finanzen;
+- ein Vertreter des Departements für Verkehr, Bau und Umwelt;
+- der Delegierte für Finanzen und Gemeindereformen;
+- die Verantwortlichen für das Controlling bei den Departementen, denen
+die Finanzen und die Sicherheit unterstellt sind;
+- der Verantwortliche der Zelle "Finanzen" beim KFO.
 3
-Vertrauliche Dokumente dürfen nur Personen zugänglich sein, welche für die
-Erfüllung ihres Auftrages auf die Information angewiesen sind. Sie werden
-unter Verschluss aufbewahrt.
-Art. 52
-
-Aktenvernichtung und Verlust von Informationen(Art. 27
-GOKAL)
+Der Rechtsdienst der Finanzen stellt die rechtliche und administrative
+Unterstützung der Kommission sicher.
+Art. 46
+Funktionsweise und Aufgaben
 1
-Dokumente, deren Klassifizierung überholt ist, werden vernichtet oder vom
-Herausgeber zurückgezogen.
+Die Kommission organisiert sich selbst.
 2
-Bei Verlust oder unbefugter Kenntnisnahme von klassifizierten
-Informationen, oder bereits auf entsprechenden Verdacht hin, muss der direkte
-Vorgesetzte oder der Herausgeber unverzüglich benachrichtigt werden. Das
-Verwaltungs- oder Strafverfahren bleiben vorbehalten.
+Sie legt die Voraussetzung für die Hilfe, die Bestimmung der
+berücksichtigten Kosten und ihre Aufteilung auf mehrere Gemeinden und den
+Kanton fest.
+3
+Sie regelt präventiv die Entschädigungen, unter anderem im Bereich der
+Requisition und für den Einsatz von besonderen Mitteln wie den Transport
+oder den Helikoptertransport.
+Art. 47
+Entschädigung der externen Berater
+Die Berater von ausserhalb der Kantonsverwaltung werden für ihre
+Anwesenheit und ihre Fahrtkosten gemäss den Bestimmungen des Staatsrates
+über die den dazu ernannten Mitgliedern der Verwaltungs- und beratenden
+Kommissionen auszurichtenden Entschädigungen sowie die Vergütung von
+Expertenarbeiten entschädigt.
 
-6. Kapitel:
+12. Kapitel: Entschädigung der Mitglieder des Führungsorgans
+1. Abschnitt:
 
-Übergangs- und Schlussbestimmungen
+Entschädigung des KFO
 
-Art. 53
-Aufhebung bestehenden Rechtes (Art. 31 GOKAL)
-Alle im Gegensatz zu diesem Reglement stehenden Bestimmungen werden ab
-Inkraftsetzung desselben aufgehoben.
+Art. 48
+Entschädigungen für Essen, Unterkunft und zusätzliche Ausgaben
+1
+Bei der Teilnahme an Kursen, Seminaren, Rapporten und Übungen werden
+die Mitglieder des KFO gemäss dem Reglement über die
+Reiseentschädigungen der Kantonsverwaltung entschädigt.
+2
+Zivilschutzangehörige, die dem KFO zur Verfügung gestellt werden, werden
+gemäss den einschlägigen Vorschriften des Bundes und des Kantons
+entschädigt.
 
 501.100
-- 15 Art. 54
-Inkrafttreten (Art. 31 und 32 GOKAL)
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht und wird
-gleichzeitig mit dem Gesetz vom 2. Oktober 1991 über die Organisation im
-Falle von Katastrophen und ausserordentlichen Lagen in Kraft treten.
-So beschlossen im Staatsrate zu Sitten, den 4. November 1992.
-Der Präsident des Staatsrates: Hans Wyer
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-AR zum über die Organisation im Falle von
-Katastrophen und ausserordentlichen
-Lagen vom 4. November 1992.
+- 13 Art. 49
+Erwerbsersatz
 1
-Änderung vom 22. Dezember 1999: n.W.:
-Art. 7, 33, 35, 36.
+Personen, die kein Gehalt vom Staat erhalten oder nicht in den Genuss von
+Leistungen des Zivilschutzes kommen, haben Anrecht auf einen pauschalen
+Erwerbsersatz gemäss der Gesetzgebung zum Schutz gegen Feuer und
+Naturgefahren.
 2
-Änderung vom 11. Februar 2005: a.: Art. 26
-Abs. 2
-a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
+In gewissen ausserordentlichen gut begründeten Ausnahmefällen kann der
+Staatsrat einen höheren Betrag gewähren.
+Art. 50
+Entschädigungen bei einem Einsatz
+1
+Wenn das KFO in Betrieb genommen wird, um eine besondere oder
+ausserordentliche Lage zu bewältigen, wird das Personal gemäss den
+vorhergehenden Bestimmungen entschädigt.
+2
+Besondere Entschädigungen für Nachtdienst, Pikettdienst sowie Dienst an
+Samstagen, Sonntagen, Fest- und Feiertagen werden gemäss den für die
+Angehörigen des Korps der Kantonspolizei geltenden Normen ausgerichtet.
+3
+Weitere Verwaltungsausgaben für die Vorbereitung und den Vollzug der
+Schutz-, Erste-Hilfe- und Unterstützungsmassnahmen werden im Rahmen der
+normalen Zuständigkeitsordnung von den betreffenden Dienststellen getragen.
+Art. 51
+Pauschalentschädigungen
+1
+Der Chef des KFO und die Mitglieder des KFO sowie ihre Stellvertreter
+werden für die Verantwortung, die das Ausüben ihrer Funktion mit sich
+bringt, und für die ständige Verfügbarkeit gemäss Artikel 12 dieser
+Verordnung entschädigt.
+2
+Der Betrag dieser Entschädigungen wird auf Antrag des Vorstehers des KFO
+pauschal mit einem Entscheid des Staatsrates festgelegt.
+3
+Für die Mitglieder des KFO, die der Kantonsverwaltung angehören, werden
+die Arbeitsstunden, die sie im Einsatz beim KFO geleistet haben und die sie
+bei ihrer eigentlichen Funktion nicht kompensieren können, zu einem Satz,
+der ihrem Gehalt entspricht vergütet. Die Bestimmungen über die
+Überstunden gelten nicht.
+
+2. Abschnitt:
+
+Entschädigung der Führungsorgane der
+Gemeinden
+
+Art. 52
+Entschädigung für Vorbereitung und Einsatz
+1
+Die Gemeinden entschädigen das Personal ihrer Führungsstäbe aufgrund
+ihres einschlägigen Reglements.
+2
+Die Zivilschutzangehörigen, die den GFS und RFS zur Verfügung gestellt
+werden, erhalten Sold, Essen und Unterkunft gemäss den einschlägigen
+Vorschriften des Bundes und des Kantons.
+
+501.100
+- 14 -
+
+13. Kapitel: Schlussbestimmungen
+Art. 53
+Änderung bisherigen Rechts
+Der Beschluss betreffend die Anwendung der Bundesverordnung über den
+Schutz vor Störfällen vom 2. Juni 1992 (SR/VS 814.101) wird wie folgt
+geändert:
+Art. 1 Ziff. 4
+4. das kantonale Führungsorgan (KFO).
+Art. 5
+1
+Das kantonale Warnungs- und Alarmorgan wird mit den in den Artikeln 12
+und 13 StFV vorgesehenen Aufgaben betraut.
+2
+Die Führungsorgane stellen die allgemeine Koordination, den Einsatz und
+die dringenden Massnahmen im Sinn des Gesetzes über den
+Bevölkerungsschutz und die Bewältigung von besonderen und
+ausserordentlichen Lagen vom 15. Februar 2013 sicher.
+Art. 54
+Aufhebung bisherigen Rechts
+Aufgehoben werden alle Bestimmungen, die dieser Verordnung
+widersprechen, namentlich das Ausführungsreglement zum Gesetz über die
+Organisation im Falle von Katastrophen und ausserordentlichen Lagen vom 4.
+November 1992.
+Art. 55
+Inkrafttreten
+Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt gleichzeitig mit
+dem Gesetz über den Bevölkerungsschutz und die Bewältigung von
+besonderen und ausserordentlichen Lagen vom 15. Februar 2013 in Kraft.
+So verordnet im Staatsrat zu Sitten, den 18. Dezember 2013.
+Der Präsident des Staatsrates: Maurice Tornay
+Der Staatskanzler: Philipp Spörri
+
+Titel und Änderungen
+Verordnung über den Bevölkerungsschutz
+und die Bewältigung von besonderen und
+ausserordentlichen Lagen (VBBAL) vom 18.
+Dezember 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-GS/VS 1992, 487
+Abl. Nr. 9/2013,
+Abl. Nr. 52/2013
 
 Inkrafftreten
-1.1.1993
-
-GS/VS 2000, 201
-
-14.1.2000
-
-Abl. Nr. 10/2005
-
-1.1.2006
+01.01.14
