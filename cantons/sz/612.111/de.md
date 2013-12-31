@@ -1,20 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "612.111"
-title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
+title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/82769/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf"
 ---
 
 612.111
-Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule 1
+Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
+(PVL) 1
 (Vom 10. Dezember 2002)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 54 Abs. 3 der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 26. Juni 2002, 2
+gestützt auf § 54 Abs. 3 des Personal- und Besoldungsgesetzes für die Lehrpersonen an der Volksschule, 2
 
 beschliesst:
 
@@ -264,7 +265,7 @@ die nächste ganze Zahl aufgerundet.
 Einreihung der Lehrkräfte an der Sekundarstufe I
 
 Die Schulträger reihen die Lehrkräfte an der Sekundarstufe I bei der Anstellung
-in eine Lohnklasse (§ 35 Abs. 1 der Verordnung) ein. Massgebend für die Einreihung sind die Richtpositionen im Anhang dieses Erlasses.
+in eine Lohnklasse (§ 35 Abs. 1 des Gesetzes) ein. Massgebend für die Einreihung sind die Richtpositionen im Anhang dieses Erlasses.
 2
 Bei einer dauerhaften Änderung der Funktion einer Lehrperson nimmt der
 Schulträger eine neue Einreihung vor.
@@ -278,13 +279,12 @@ a) ohne anerkannten Ausbildungsabschluss
 Stellvertretende Lehrpersonen ohne anerkannten Ausbildungsabschluss beziehen eine Besoldung, die nach einem Lektionenansatz berechnet wird.
 2
 Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) des
-Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 der Verordnung
-zuzüglich Sozialzulagen.
+Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen.
 3
 Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 4
 Langzeitstellvertretungen von über sechs Monaten können im Monatslohn
-entschädigt werden. Der Monatslohn beträgt 1/12 des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 der Verordnung zuzüglich Sozialzulagen. Alle
+entschädigt werden. Der Monatslohn beträgt 1/12 des Lohnminimums der jeweiligen Schulart gemäss § 35 Abs. 1 des Gesetzes zuzüglich Sozialzulagen. Alle
 finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie
 die Feiertagsentschädigungen - sind damit abgegolten.
 1
@@ -297,7 +297,7 @@ Stellvertretende Lehrpersonen, die einen anerkannten Ausbildungsabschluss
 oder eine definitive Lehrbewilligung besitzen, beziehen eine Besoldung, die
 nach einem Lektionenansatz berechnet wird.
 2
-Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung
+Der Lektionenansatz entspricht der Besoldung für eine Lektion (1/1131) gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes
 zuzüglich Sozialzulagen.
 3
 Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
@@ -309,7 +309,8 @@ SRSZ 1.2.2014
 
 612.111
 Langzeitstellvertretungen von über sechs Monaten können im Monatslohn
-gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des
+gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes
+entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des
 Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere
 der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind
 damit abgegolten.
@@ -339,10 +340,10 @@ Besoldung der Lehrpersonen mit Lehrbewilligung
 
 Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet,
 sofern sie nicht ein gleichwertiges ausländisches Diplom vorweisen oder unter
-§ 18 fallen. Nach Erteilung einer definitiven Lehrbewilligung erfolgt die Besoldung gemäss der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung.
+§ 18 fallen. Nach Erteilung einer definitiven Lehrbewilligung erfolgt die Besoldung gemäss der jeweiligen Schulart nach § 35 Abs. 1 des Gesetzes.
 2
 Die Besoldung von Lehrpersonen mit einer definitiven Lehrbewilligung aufgrund der Nachqualifikation im Bereich integrative Förderung und Kleinklasse
-entspricht dem Mittel zwischen Primarstufenbesoldung und Besoldung Sonderpädagogik gemäss § 35 Abs. 1 der Verordnung.
+entspricht dem Mittel zwischen Primarstufenbesoldung und Besoldung Sonderpädagogik gemäss § 35 Abs. 1 des Gesetzes.
 1
 
 § 20
@@ -388,7 +389,7 @@ Zusatzlektionen
 
 Die Entschädigung pro Zusatzlektion, die über das Vollpensum hinaus erteilt
 wird, entspricht der Besoldung für eine Lektion gemäss Jahresbesoldung nach
-§ 35 Abs. 1 der Verordnung ohne Sozialzulagen.
+§ 35 Abs. 1 des Gesetzes ohne Sozialzulagen.
 2
 Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
 1
@@ -411,6 +412,7 @@ massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 Familienzulage
 a) Voraussetzungen
 
+1
 Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens
 ein 20 Prozent-Pensum während eines Semesters unterrichtet und eine der
 folgenden Voraussetzungen erfüllt:
@@ -421,7 +423,6 @@ Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem
 Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge
 voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr
 betragen.
-1
 
 SRSZ 1.2.2014
 
@@ -554,12 +555,11 @@ Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezog
 werden.
 4
 Der Erwerbsersatz fällt dem Schulträger zu. § 39 Abs. 1 Satz 2 und Abs. 2 der
-Vollzugsverordnung zur Personal- und Besoldungsverordnung (SRSZ 145.111)
-gelten sinngemäss.
+Vollzugsverordnung zum Personalgesetz 20 gelten sinngemäss.
 3
 
 VI. Dienstabwesenheit
-§ 33 20
+§ 33 21
 
 Begriffe
 
@@ -627,13 +627,13 @@ VII. Schlussbestimmungen
 
 Aufhebung und Änderung bisherigen Rechts
 
-1
 Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften
 über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom
-25. Februar 1969 21 aufgehoben.
+25. Februar 1969 22 aufgehoben.
 2
 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die
-Volksschulen (Volksschul-Statut) vom 18. Februar 1974 22 wird wie folgt geändert:
+Volksschulen (Volksschul-Statut) vom 18. Februar 1974 23 wird wie folgt geändert:
+1
 
 §3
 Administratives Schuljahr
@@ -673,12 +673,12 @@ Inkrafttreten
 1
 Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21
 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr
-2003/2004 (1. August 2003) in Kraft. 23
+2003/2004 (1. August 2003) in Kraft. 24
 2
 Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 
-Anhang 24: Umschreibung der Richtpositionen
+Anhang 25: Umschreibung der Richtpositionen
 A. Richtpositionen zur Lohnklasse 1
 
 Funktion:
@@ -714,10 +714,10 @@ Lehramt
 − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
 Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
 in der Real- und/oder Werkschule vorweisen.
+
 12
 
 612.111
-
 C. Richtpositionen zur Lohnklasse 3
 
 Funktion:
@@ -739,8 +739,9 @@ in der Sekundarschule vorweisen.
 GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004
 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom
 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007
-(GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41) und vom 26.
-März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e).
+(GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März
+2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 612.110.
 3
@@ -776,28 +777,30 @@ Fassung vom 4. Dezember 2007.
 18
 Neu eingefügt am 4. Dezember 2007.
 19
-Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember
-2006.
+Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 17. Dezember
+2013.
 20
-Bst. g in der Fassung vom 26. März 2013.
+SRSZ 145.111.
 21
-GS 15-591.
+Bst. g in der Fassung vom 26. März 2013.
 22
-SRSZ 611.211.
+GS 15-591.
 23
-Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember
-2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9.
+SRSZ 611.211.
 SRSZ 1.2.2014
 
 13
 
 612.111
+24
+Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember
+2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9.
 August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006
 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008
 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013
-am 1. Januar 2013 (Abl 2013 812) und vom 26. Juni 2012 am 1. August 2013 (Abl 2012
-1623).
-24
+am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623)
+und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974).
+25
 Fassung vom 26. Juni 2012.
 
 14
