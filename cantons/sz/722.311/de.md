@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.311"
 title: "Verordnung betreffend die Moorlandschaft Rothenthurm"
 lang: "de"
-version: "2011-02-15"
-source: "https://www.lexfind.ch/tolv/81939/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16625"
 format: "pdf"
 ---
@@ -16,15 +16,15 @@ Verordnung betreffend die Moorlandschaft Rothenthurm
 
 (Vom 6. September 2007)
 
-Das Umweltdepartement des Kantons Schwyz,2
-gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987,3 auf § 13
-der Strassenverordnung vom 15. September 1999,4 auf § 7 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992,5 auf Art. 18a Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 19666 sowie auf die Bundesverordnungen über den
+Das Umweltdepartement des Kantons Schwyz, 2
+gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987, 3 auf § 13
+der Strassenverordnung vom 15. September 1999, 4 auf § 7 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992, 5 auf Art. 18a Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966 6 sowie auf die Bundesverordnungen über den
 Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung) vom
-28. Oktober 1992,7 über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991,8 über den
+28. Oktober 1992, 7 über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991, 8 über den
 Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom
-7. September 19949 und über den Schutz von Moorlandschaften von besonderer
+7. September 1994 9 und über den Schutz von Moorlandschaften von besonderer
 Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom
-1. Mai 1996,10
+1. Mai 1996, 10
 
 verordnet:
 I. Zweck und Geltungsbereich
@@ -53,7 +53,7 @@ d) die Besucher gelenkt und über den Schutz der Moore und der Moorlandschaft in
 Zoneneinteilung und Geltungsbereich
 
 Das Gebiet wird in folgende Zonen unterteilt:
-Empfindlichkeitsstufe12
+Empfindlichkeitsstufe 12
 
 a)
 b)
@@ -67,7 +67,7 @@ Strassenkorridor C
 Waldzone D
 Zone öffentlicher Bauten und Anlagen E
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 II
 II
@@ -91,7 +91,6 @@ II. Allgemeine Bestimmungen
 
 Grundsatz
 
-1
 Im Schutzgebiet sind alle Vorkehrungen gestattet, die den Schutzzielen nicht
 entgegenstehen.
 2
@@ -99,6 +98,7 @@ Die bisherige land- und forstwirtschaftliche Nutzung und die dafür nötige Infr
 3
 Zwischen dem zuständigen Departement sowie einzelnen Grundeigentümern
 und Bewirtschaftern können im Rahmen der Schutzziele von den Schutzvorschriften abweichende Vereinbarungen getroffen werden.
+1
 
 § 4 13
 
@@ -121,7 +121,7 @@ im Wald, im Hofraum und in den bestehenden Gärten.
 Das Befahren der im Nutzungsplan mit einem Fahrverbot gekennzeichneten Strassen mit Motorfahrzeugen aller Art ist verboten. Vom Verbot ausgenommen sind Fahrten, die für die Bewirtschaftung sowie für den Unterhaltsdienst
 öffentlicher oder privater Versorgungswerke notwendig sind. Die Fahrverbote
 werden mit dem Signal «Verbot für Motorwagen, Motorräder und Motorfahrräder»
-(Signal 2.1414) an den im Nutzungsplan bezeichneten Standorten angezeigt und
+(Signal 2.14 14) an den im Nutzungsplan bezeichneten Standorten angezeigt und
 mit der Zusatztafel «Land- und Forstwirtschaftsverkehr gestattet» versehen.
 3
 Die im Nutzungsplan bezeichneten Radwege sind für Radfahrer besonders
@@ -151,7 +151,6 @@ und über das im Gebiet erwünschte Verhalten zu informieren.
 
 Langlaufsport
 
-1
 Das Ausüben des Langlaufsports ist bei geschlossener Schneedecke gestattet.
 Das maschinelle Präparieren der Loipen erfolgt nach Rücksprache mit dem
 zuständigen Departement. Der Einsatz von Schneeverfestigungsmitteln ist untersagt.
@@ -161,12 +160,12 @@ den Organisatoren abzusprechen.
 3
 Die Organisatoren sind verpflichtet, Loipenmarkierungen, Hilfsbrücken und
 Abfälle am Saisonende, in der Regel bis zum 15. März zu beseitigen.
+1
 
 §7
 
 Bauten und Anlagen
 
-1
 Das Errichten, Ändern und Erneuern von Bauten und Anlagen, die Vornahme
 von Bodenveränderungen sowie Nutzungsänderungen von bestehenden Bauten
 und Anlagen sind nur zulässig, wenn sie den Schutzzielen nicht widersprechen.
@@ -176,6 +175,7 @@ Neue Bauten und Anlagen sind in Gestaltung und Materialisierung der traditionell
 3
 Im Übrigen gelten die Planungs- und Bauvorschriften von Bund, Kanton und
 Gemeinde.
+1
 
 § 8 15
 
@@ -193,7 +193,7 @@ Elementen;
 c) das Anlegen von neuen Äckern, mehrjährigen Kulturen oder Gärten;
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -220,6 +220,7 @@ Gewässerrenaturierung
 
 Gewässerrenaturierungen werden in allen Zonen gefördert.
 Namentlich an den im Nutzungsplan bezeichneten Stellen soll die Fischgängigkeit der Gewässer wiederhergestellt werden.
+
 1
 2
 
@@ -255,7 +256,6 @@ Grundeigentümern und Bewirtschaftern vertraglich geregelt.
 
 b) Bauten und Anlagen
 
-1
 Das Errichten und Ändern von Bauten und Anlagen sowie Bodenveränderungen
 sind unter Vorbehalt von Abs. 2 verboten. Unterhalt und Erneuerung bestehender Bauten und Anlagen sind gestattet, sofern sie die Schutzziele nicht zusätzlich beeinträchtigen.
 2
@@ -266,12 +266,12 @@ b) Anlagen zur Hochmoorregeneration in den im Nutzungsplan bezeichneten
 Bereichen;
 c) Anlagen, die der Lenkung und der Information der Besucher sowie einer
 geordneten Benutzung des Gebietes dienen, an den im Nutzungsplan bezeichneten Orten.
+1
 
 § 13
 
 c) Betreten
 
-1
 Die Zone A darf vom 16. März bis zum 10. November nur auf den markierten,
 im Nutzungsplan speziell bezeichneten Wegen betreten werden. Vorbehalten
 bleiben die besonderen Vorschriften für saisonal gesperrte Wege gemäss Nutzungsplan.
@@ -283,13 +283,13 @@ b) Jäger für die Ausübung der Patentjagd nach Massgabe der Jagdvorschriften;
 c) Fischer zur Ausübung der Patentfischerei nach Massgabe der Fischereivorschriften, ausgenommen in den fischereilichen Schongebieten;
 d) die Wildhut und Forstorgane sowie weitere vom zuständigen Departement
 bezeichnete Aufsichtsorganen.
+1
 
 § 14
 
 Landschaftsschutzzone B
 a) Zweck und Nutzungsvorschriften
 
-1
 Die Landschaftsschutzzone B bezweckt die Erhaltung des Landschaftsbildes
 (inkl. der traditionell genutzten Wölbäcker) und die Vermeidung störender Einwirkungen auf die Naturschutzzone A. Die Extensivierungsflächen dienen der
 Erhaltung und Förderung langjähriger Wiesen mit Arten von Mooren, Trockenstandorten und extensiv genutzten Auenrandbereichen sowie der Biotopvernetzung.
@@ -302,8 +302,9 @@ Nutzungsvorschriften:
 a) Verbot der Anwendung von chemischen Pflanzenschutzmitteln, ausgenommen in den seit vor 1985 bestehenden Pflanzgärten (Wölbäcker);
 b) Ausschliessliche Verwendung von Mist als Dünger;
 c) Weideverbot, mit Ausnahme der ab 1. September gestatteten Herbstweide.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
 
@@ -317,7 +318,7 @@ Nutzungsextensivierungen vereinbaren. Solche Extensivierungen werden mit
 Beiträgen gefördert.
 2
 Extensivierungen ausserhalb dieser Flächen werden mit Beiträgen gefördert,
-wenn sie im Rahmen eines Vernetzungsprojektes nach der Öko-Qualitätsverordnung des Bundes16 erfolgen.
+wenn sie im Rahmen eines Vernetzungsprojektes nach der Öko-Qualitätsverordnung des Bundes 16 erfolgen.
 3
 Wird ein freiwilliger Extensivierungsvertrag aufgelöst, so darf die ursprüngliche
 Nutzung wieder aufgenommen werden. Die ursprüngliche Nutzung ist im Vertrag
@@ -349,18 +350,17 @@ Im Übrigen bleibt die Waldgesetzgebung vorbehalten.
 
 Zone öffentlicher Bauten und Anlagen E
 
-1
 In der Zone öffentlicher Bauten und Anlagen E sind alle Vorkehren zulässig,
 die für den Unterhalt der ausserhalb der Moorlandschaft angrenzenden Schulanlage notwendig sind und den Schutzzielen nicht widersprechen.
 2
 Insbesondere unzulässig sind Vorkehren, welche die angrenzende alte Letzi
 beeinträchtigen.
+1
 
 § 18
 
 Pufferzonen
 
-1
 An den im Nutzungsplan bezeichneten Stellen sind ökologisch ausreichende
 Pufferzonen auszuscheiden.
 2
@@ -368,6 +368,7 @@ Das zuständige Departement regelt Ausscheidung und Nutzung der Pufferzonen mit 
 3
 Besteht Uneinigkeit bezüglich der ökologisch ausreichenden Pufferzonen, so
 ermittelt sie das zuständige Departement aufgrund standardisierter Vegetationserhebungen oder Bodenprobenuntersuchungen.
+1
 
 6
 
@@ -377,7 +378,6 @@ IV. Verträge
 
 Bewirtschaftungs- und Abgeltungsverträge
 
-1
 In Berücksichtigung der Schutzziele und der anwendbaren Bestimmungen
 kann mit den Grundeigentümern und Bewirtschaftern ein Bewirtschaftungs- oder
 Abgeltungsvertrag abgeschlossen werden.
@@ -385,6 +385,7 @@ Abgeltungsvertrag abgeschlossen werden.
 Kommt kein Vertrag zustande, so verfügt das zuständige Departement. Davon
 ausgenommen sind Verträge über freiwillige Extensivierungen gemäss § 15
 Abs. 1.
+1
 
 § 20
 
@@ -424,7 +425,7 @@ Das zuständige Departement kann dem Pflichtigen eine angemessene Frist
 ansetzen und nach deren unbenütztem Ablauf die nötigen Arbeiten zur Behebung des vorschriftswidrigen Zustandes durch einen Dritten auf Kosten des
 Pflichtigen vornehmen lassen.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
@@ -435,14 +436,13 @@ Ausnahmen
 
 Das zuständige Departement kann Ausnahmen von dieser Verordnung und der
 gestützt darauf erlassenen Bestimmungen bewilligen, wenn dadurch der Schutzzweck der Verordnung nicht beeinträchtigt wird oder es der Schutz vor Naturgefahren erfordert.
-§ 25
+§ 25 18
 
 Rechtsschutz
 
 Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können
-nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni
-197413 angefochten werden.
-§ 26 18
+nach Massgabedes Verwaltungsrechtspflegegesetzes vom 6. Juni 1974 angefochten werden.
+§ 26 19
 
 Strafbestimmungen
 
@@ -454,15 +454,16 @@ c) die in §§ 4, 8, 9, 11, 14 und 17a erlassenen Schutzvorschriften verletzt.
 
 Modellflugplatz
 
-1
 Spätestens drei Jahre nach Inkrafttreten dieser Verordnung darf der bestehende Modellflugplatz im Wolfschachen nicht mehr betrieben werden. Diese Frist
 kann nicht erstreckt werden.
 2
 Innert fünf Jahren nach Inkrafttreten dieser Verordnung müssen die bestehende Flugplatzanlage (inkl. Parkplätze) zurückgebaut und die baulichen Massnahmen zur Regeneration der betroffenen Hochmoorflächen ausgeführt worden sein.
 3
-Bis zum Zeitpunkt der Betriebseinstellung darf der Modellflugplatz im Wolfschachen mit folgenden Einschränkungen betrieben werden:
+Bis zum Zeitpunkt der Betriebseinstellung darf der Modellflugplatz im
+Wolfschachen mit folgenden Einschränkungen betrieben werden:
 a) die Durchführung von Veranstaltungen ist verboten;
 b) es sind nur lärmarme Modellflugzeuge zugelassen.
+1
 
 § 28
 
@@ -503,12 +504,14 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung
 aufgenommen.
 2
-Sie wird rückwirkend auf den 1. September 200719 in Kraft gesetzt.
+Sie wird rückwirkend auf den 1. September 2007 20 in Kraft gesetzt.
 1
 
 1
 
-GS 21-142 mit Änderung vom 9. Februar 2011 (GS 23-1).
+GS 21-142 mit Änderungen vom 9. Februar 2011 (GS 23-1) und vom 17. Dezember 2013
+(RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Ingress in der Fassung vom 9. Februar 2011.
 3
 SRSZ 400.100.
@@ -546,20 +549,20 @@ SRSZ 234.110.
 GS 17-767.
 15
 GS 19-37.
-17
-Neu eingefügt am 9. Februar 2011.
-2
-
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 9
 
 722.311
-18
+17
 
-Bst. c in der Fassung vom 9. Februar 2011.
-Abl 2007 1623. Änderung vom 9. Februar 2011 ist am 15. Februar 2011 (Abl 2011 278) in
-Kraft getreten.
+Neu eingefügt am 9. Februar 2011.
+Fassung vom 17. Dezember 2013.
 19
+Bst. c in der Fassung vom 9. Februar 2011.
+20
+Abl 2007 1623; Änderungen vom 9. Februar 2011 am 15. Februar 2011 (Abl 2011 278) und
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+18
 
 10
