@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/78847/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/78848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das kantonale Strafrecht
 und die Einführung des Schweizerischen
 Strafgesetzbuches
-Vom 14. September 1941 (Stand 1. Januar 2011)
+Vom 14. September 1941 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 335 und 391 des Schweizerischen Strafgesetzbuches
@@ -115,7 +115,7 @@ wird mit Haft oder Busse bestraft.
 Feldfrevel
 1
 Wer nicht eingesammelte Feld- oder Gartenfrüchte oder Futter im Wert
-von nicht mehr als 10 Franken entwendet, wird auf Antrag mit Busse bestraft.
+von nicht mehr als 10 Franken entwendet, wird auf Antrag mit Busse be straft.
 2
 Übersteigt der Wert der entwendeten Früchte oder des Futters den Betrag von 10 Franken, so wird die Tat nach den Bestimmungen über Dieb stahl oder Entwendung bestraft.
 3
@@ -137,6 +137,12 @@ wer in Jugendvorstellungen nicht kontrollierte Filme oder Filmstücke zur
 Schau stellt,
 4
 wird, wenn nicht Artikel 197 StGB zutrifft, mit Haft oder Busse bestraft.*
+§ 12bis* Abgabe alkoholischer Getränke an Minderjährige
+1
+Wer einer Person unter 18 Jahren gebrannte Wasser oder Alcopops abgibt, ohne die elterliche Obhut innezuhaben, wird mit Busse bestraft.
+2
+Wer einer Person unter 16 Jahren alkoholische Getränke abgibt, ohne die
+elterliche Obhut innezuhaben, wird mit Busse bestraft.
 1.2.4. Gemeingefährliche Übertretungen
 § 13
 Gefährdung durch verbotenes Schiessen
@@ -146,6 +152,9 @@ bestraft.
 § 14
 1
 Wer unberechtigterweise Schusswaffen, scharfe Munition oder gefährliche Sprengstoffe an Kinder und Jugendliche unter 19 Jahren, an Geisteskranke oder Bevormundete abgibt, wird mit Haft oder Busse bestraft.
+3
+
+311.1
 § 15
 Gefährdung durch Ausführung von Bauarbeiten
 1
@@ -154,14 +163,10 @@ wie Warnungszeichen bei Dachreparaturen und dergleichen, nicht anbringt und dadu
 2
 wer Gas-, Wasser- und Elektrizitätseinrichtungen fehlerhaft und nicht vorschriftsgemäss ausführt und dadurch Personen gefährdet,
 3
-
-311.1
 wird mit Haft oder Busse bestraft.
+4
 Die Änderung der fehlerhaften Einrichtung auf Kosten des Schuldigen
 kann im Urteil angeordnet werden.
-3
-4
-
 § 16
 
 Gefährdung durch Nichtbeseitigen von Einrichtungen, Offenlassen von Gruben u. dgl.
@@ -175,8 +180,9 @@ wird mit Haft oder Busse bestraft.
 § 18
 Störung des Verkehrs
 1
-Wer das freie und sichere Befahren oder Begehen der öffentlichen Strassen und Wege gefährdet, insbesondere durch Aufstellen, Verlegen oder
-Liegenlassen von Gegenständen, wird mit Haft oder Busse bestraft.
+Wer das freie und sichere Befahren oder Begehen der öffentlichen
+Strassen und Wege gefährdet, insbesondere durch Aufstellen, Verlegen
+oder Liegenlassen von Gegenständen, wird mit Haft oder Busse bestraft.
 § 19
 Vernachlässigung eines Geisteskranken
 1
@@ -200,16 +206,18 @@ wird mit Haft oder Busse bestraft.
 § 21
 Unerlaubte Selbsthilfe
 1
-Wer sein vermeintliches oder wirkliches Recht, wenn es bestritten ist, eigenmächtig und mit Umgehung amtlicher Hilfe geltend macht, ist mit Haft
-oder Busse zu bestrafen. Die Bestrafung findet nur auf Antrag des Verletzten statt.
-
+Wer sein vermeintliches oder wirkliches Recht, wenn es bestritten ist,
+eigenmächtig und mit Umgehung amtlicher Hilfe geltend macht, ist mit
+Haft oder Busse zu bestrafen. Die Bestrafung findet nur auf Antrag des
+Verletzten statt.
 4
 
 311.1
 § 21bis* Vermummungsverbot
 1
 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen
-und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Ausgenommen sind Umzüge und Versammlungen, bei welchen das traditionelle Maskieren des Gesichtes den eigentlichen Zweck der Veranstaltung darstellt.
+und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Ausgenommen sind Umzüge und Versammlungen, bei welchen das traditionelle Maskieren des Gesichtes den
+eigentlichen Zweck der Veranstaltung darstellt.
 2
 Ausnahmen können bewilligt werden, wenn berechtigte Gründe geltend
 gemacht werden, sich unkenntlich zu machen.
@@ -351,15 +359,10 @@ oder Busse bestraft.
 
 …
 
-§ 35
-Verbotene Kollekten
-1
-Wer ohne polizeiliche Bewilligung eine Sammlung von Geld oder andern
-Beiträgen oder von Unterschriften hierzu von Haus zu Haus veranstaltet,
-wird mit Busse bestraft.
-2
-Das gesammelte Geld und die Unterschriftenbogen können konfisziert
-werden.
+§ 35*
+
+…
+
 1.2.7. Übertretung der Fiskalhoheit
 § 36*
 
@@ -382,15 +385,18 @@ Der Regierungsrat ist in folgenden im Strafgesetzbuch vorgesehenen
 Fällen zuständig:
 a)*
 …
+b)* Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35,
+36 und 106 StGB);
+c)*
+…
+d)* …
 7
 
 311.1
-b)*
+e)*
+f)*
+g)*
 
-Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35,
-36 und 106 StGB);
-…
-…
 …
 …
 Verfügung über Geldstrafen, Bussen und Einziehungen (Art. 374
@@ -402,11 +408,6 @@ Abs. 1 StGB);
 Bezeichnung des Facharztes zur Entgegennahme der Anzeige nach
 Artikel 120 StGB.
 
-c)*
-d)*
-e)*
-f)*
-g)*
 h)*
 i)*
 j)*
@@ -959,12 +960,16 @@ Inkrafttreten
 16.05.2006
 15.05.2007
 10.03.2010
+27.08.2013
+27.08.2013
 
 01.01.2007
 01.01.2007
 01.01.2007
 01.10.2007
 01.01.2011
+01.01.2014
+01.01.2014
 
 Element
 § 39 Abs. 1a),
@@ -1001,6 +1006,8 @@ g)
 § 40 Abs. 5
 § 21bis
 § 44
+§ 12bis
+§ 35
 
 Änderung
 aufgehoben
@@ -1054,8 +1061,11 @@ geändert
 geändert
 eingefügt
 totalrevidiert
+eingefügt
+aufgehoben
 
--
+GS 2013, 36
+GS 2013, 36
 
 13
 
@@ -1068,6 +1078,7 @@ Ingress
 § 4 Abs. 2
 § 11
 § 12 Abs. 4
+§ 12bis
 § 17
 § 21bis
 § 23 Abs. 4
@@ -1078,6 +1089,7 @@ Ingress
 § 30bis
 § 30ter
 § 34
+§ 35
 § 36
 § 37
 § 38
@@ -1109,8 +1121,6 @@ k)
 § 44
 § 45
 § 46
-§ 47
-§ 48
 
 14
 
@@ -1121,6 +1131,7 @@ Beschluss
 07.02.1999
 19.12.1958
 16.05.2006
+27.08.2013
 19.12.1958
 15.05.2007
 16.05.2006
@@ -1131,6 +1142,7 @@ Beschluss
 06.06.1971
 16.03.2004
 16.02.1992
+27.08.2013
 07.12.1969
 13.03.1977
 13.03.1977
@@ -1143,6 +1155,7 @@ Inkrafttreten
 01.08.1999
 01.01.1963
 01.01.2007
+01.01.2014
 01.01.1963
 01.10.2007
 01.01.2007
@@ -1153,6 +1166,7 @@ Inkrafttreten
 01.07.1971
 31.08.2004
 01.07.1992
+01.01.2014
 01.01.1970
 01.05.1977
 01.05.1977
@@ -1165,6 +1179,7 @@ totalrevidiert
 geändert
 aufgehoben
 geändert
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -1179,8 +1194,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 
 GS Fundstelle
+GS 2013, 36
+GS 2013, 36
 -
 
 16.05.2006
@@ -1257,8 +1275,6 @@ aufgehoben
 10.03.2010
 13.03.1977
 13.03.1977
-13.03.1977
-13.03.1977
 
 01.01.2007
 01.01.2007
@@ -1269,8 +1285,6 @@ aufgehoben
 01.01.2011
 01.05.1977
 01.05.1977
-01.05.1977
-01.05.1977
 
 totalrevidiert
 geändert
@@ -1279,8 +1293,6 @@ geändert
 aufgehoben
 aufgehoben
 totalrevidiert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1288,6 +1300,8 @@ aufgehoben
 
 311.1
 Element
+§ 47
+§ 48
 § 49
 § 50
 § 51
@@ -1332,6 +1346,8 @@ Beschluss
 13.03.1977
 13.03.1977
 13.03.1977
+13.03.1977
+13.03.1977
 07.06.1970
 07.06.1970
 07.06.1970
@@ -1368,6 +1384,8 @@ Inkrafttreten
 01.05.1977
 01.05.1977
 01.05.1977
+01.05.1977
+01.05.1977
 01.01.1971
 01.01.1971
 01.01.1971
@@ -1396,6 +1414,8 @@ Inkrafttreten
 01.01.1971
 
 Änderung
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
