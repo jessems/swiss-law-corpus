@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77940/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/77944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über den Kantonsstrassenplan
-vom 28. September 1987 (Stand 1. Januar 2013)
+vom 28. September 1987 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
@@ -51,7 +51,8 @@ Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.
 nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs und
 der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–40
 (sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezem ber 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag vom
-16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018.
+16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018;
+X. Nachtrag vom 24. November 2014, nGS 2015-014.
 sGS 732.1.
 
 nGS 23–41
