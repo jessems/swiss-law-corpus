@@ -5,176 +5,99 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA)"
 short: "VLKA"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20140101/de/xml/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20140101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Lebensmittelkontrolle in der Armee
-
 817.45
+
+Verordnung <br>über die Lebensmittelkontrolle in der Armee
 
 (VLKA)
-vom 8. Dezember 1997 (Stand am 1. Januar 2012)
+
+vom 8. Dezember 1997 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 35 und 37 des Lebensmittelgesetzes vom 9. Oktober 19921
-(LMG),
+
+gestützt auf die Artikel 35 und 37 des Lebensmittelgesetzes vom 9. Oktober 1992[^1] (LMG),
+
 verordnet:
-Art. 1
 
-Amtliche Lebensmittelkontrolle
+###### Art. 1 Amtliche Lebensmittelkontrolle
 
-Für die amtliche Lebensmittelkontrolle in ortsfesten Anlagen, insbesondere in Kasernen, Truppenunterkünften und an anderen von der Armee genutzten Standorten
-mit dauerhaft eingerichteten Küchen, sowie in Lagerräumen der Militärverwaltung
-sind die kantonalen Vollzugsbehörden zuständig.
-Art. 2
+Für die amtliche Lebensmittelkontrolle in ortsfesten Anlagen, insbesondere in Kasernen, Truppenunterkünften und an anderen von der Armee genutzten Standorten mit dauerhaft eingerichteten Küchen, sowie in Lagerräumen der Militärverwaltung sind die kantonalen Vollzugsbehörden zuständig.
 
-Kontrolle bei Schlachtungen
+###### Art. 2 Kontrolle bei Schlachtungen
 
-1 Wird in bewilligten Schlachtanlagen im Sinne von Artikel 16 Absatz 1 LMG ein
+<sup>1</sup> Wird in bewilligten Schlachtanlagen im Sinne von Artikel 16 Absatz 1 LMG ein Metzgerzug eingesetzt, kann die zuständige kantonale Behörde die Verantwortung für die Schlachttier- und Fleischuntersuchung für die Dauer des Truppeneinsatzes oder Teilen davon dem Veterinäroffizier übertragen.
 
-Metzgerzug eingesetzt, kann die zuständige kantonale Behörde die Verantwortung
-für die Schlachttier- und Fleischuntersuchung für die Dauer des Truppeneinsatzes
-oder Teilen davon dem Veterinäroffizier übertragen.
-2 …2
-3 Der Veterinäroffizier muss in jedem Fall die Anforderungen der Verordnung vom
+<sup>2</sup> …[^2]
 
-16. November 20113 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen erfüllen oder sich über die erforderlichen Fachkenntnisse
-ausweisen können.4
-4 …5
+<sup>3</sup> Der Veterinäroffizier muss in jedem Fall die Anforderungen der Verordnung vom 16. November 2011[^3] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen erfüllen oder sich über die erforderlichen Fachkenntnisse ausweisen können.[^4]
 
-AS 1998 236
-1
-SR 817.0
-2
-Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
-3
-SR 916.402
-4
-Fassung gemäss Anhang 2 Ziff. II 5 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-5
-Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
+<sup>4</sup> …[^5]
 
-1
+###### Art. 3 Selbstkontrolle
 
-817.45
-Art. 3
+<sup>1</sup> Die Armee sorgt für die Selbstkontrolle.
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+<sup>2</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) regelt die Selbstkontrolle in einer Verordnung.
 
-Selbstkontrolle
+<sup>3</sup> Über den Vollzug der Selbstkontrolle erstellt der Veterinärdienst der Armee (Vet D A) jährlich einen Bericht zuhanden des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV).[^6]
 
-1 Die Armee sorgt für die Selbstkontrolle.
-2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+###### Art. 4 Laboruntersuchungen
 
-(VBS) regelt die Selbstkontrolle in einer Verordnung.
-3 Über
+<sup>1</sup> Der Vet D A bezeichnet Laboratorien, welche Proben für die Selbstkontrolle untersuchen.
 
-den Vollzug der Selbstkontrolle erstellt der Veterinärdienst der Armee
-(Vet D A) jährlich einen Bericht zuhanden des Bundesamtes für Gesundheit (BAG)
-und des Bundesamtes für Veterinärwesen (BVET).
-Art. 4
+<sup>2</sup> Der Vet D A kann ein eigenes Labor betreiben.
 
-Laboruntersuchungen
+###### Art. 5 Meldung der Belegungsorte und Belegungsdaten
 
-1 Der Vet D A bezeichnet Laboratorien, welche Proben für die Selbstkontrolle unter-
+<sup>1</sup> Der Vet D A erstellt eine Liste, welche die bekannten Belegungsorte und Belegungsdaten, die Eigentümer der von Truppe und Militärverwaltung im folgenden Jahr belegten Küchen und Lagerräume in nicht klassifizierten Anlagen sowie die im folgenden Jahr benutzten Schlachthöfe in nicht klassifizierten Anlagen aufführt, und stellt diese Liste jeweils per Ende November dem BLV und den kantonalen Vollzugsorganen zu.[^7]
 
-suchen.
-2 Der Vet D A kann ein eigenes Labor betreiben.
+<sup>2</sup> …[^8]
 
-Art. 5
+<sup>3</sup> Der Vet D A erteilt Auskünfte an die kantonalen Vollzugsorgane betreffend Belegungsorte und Belegungsdaten.
 
-Meldung der Belegungsorte und Belegungsdaten
+###### Art. 6 Lebensmittelkontrolle in militärischen Anlagen mit beschränktem Zutritt
 
-1 Der Vet D A erstellt eine Liste, welche die bekannten Belegungsorte und Bele-
+<sup>1</sup> Für Lebensmittelkontrollen in militärischen Anlagen mit beschränktem Zutritt bezeichnen die Kantone eine oder mehrere Personen. Diese werden vom VBS nach der Verordnung vom 15. April 1992[^9] über die Sicherheitsüberprüfung in der Bundesverwaltung sicherheitsmässig überprüft.
 
-gungsdaten sowie die Eigentümer der von Truppe und Militärverwaltung im folgenden Jahr belegten Küchen und Lagerräume in nicht klassifizierten Anlagen aufführt,
-und stellt diese Liste jeweils per Ende November dem BAG und den kantonalen
-Vollzugsorganen zu.
-2 Der Vet D A erstellt eine Liste, welche die bekannten Belegungsorte und Belegungsdaten sowie die Eigentümer der von Truppe und Militärverwaltung im folgenden Jahr benutzten Schlachthöfe in nicht klassifizierten Anlagen aufführt, und stellt
-diese Liste jeweils per Ende November dem BVET und den kantonalen Vollzugsorganen zu.
-3 Der Vet D A erteilt Auskünfte an die kantonalen Vollzugsorgane betreffend Bele-
+<sup>2</sup> Den sicherheitsmässig überprüften Personen wird die Bewilligung zum Betreten militärischer Anlagen nach der Anlageschutzverordnung vom 2. Mai 1990[^10] erteilt.
 
-gungsorte und Belegungsdaten.
-Art. 6
+###### Art. 7 Massnahmen
 
-Lebensmittelkontrolle in militärischen Anlagen
-mit beschränktem Zutritt
+<sup>1</sup> Massnahmen im Sinne der Artikel 28–31 LMG ordnen die kantonalen Vollzugsbehörden an.
 
-1 Für
+<sup>2</sup>
 
-Lebensmittelkontrollen in militärischen Anlagen mit beschränktem Zutritt
-bezeichnen die Kantone eine oder mehrere Personen. Diese werden vom VBS nach
-der Verordnung vom 15. April 19926 über die Sicherheitsüberprüfung in der Bundesverwaltung sicherheitsmässig überprüft.
+Liegt die Ursache für eine zu verfügende Massnahme im Zuständigkeitsbereich der Schweizerischen Eidgenossenschaft beziehungsweise der Armee, so ist Verfügungsadressat:
 
-2 Den sicherheitsmässig überprüften Personen wird die Bewilligung zum Betreten
+- a. die schweizerische Eidgenossenschaft, vertreten durch den Vet D A, bei Massnahmen nach den Artikeln 28–30 LMG. Eine Kopie der Verfügung ist dem zuständigen Truppen- oder Waffenplatzkommandanten auszuhändigen;
+- b. der zuständige Truppen- oder Waffenplatzkommandant bei Verwarnungen nach Artikel 31 Absatz 2 LMG.
 
-militärischer Anlagen nach der Anlageschutzverordnung vom 2. Mai 19907 erteilt.
+<sup>3</sup> Über das Ergebnis der Lebensmittelkontrolle und über angeordnete Massnahmen nach den Artikeln 28–31 LMG informieren die kantonalen Vollzugsbehörden das BLV sowie den Vet D A.[^11]
 
-6
-7
+###### Art. 8[^12]
 
-2
-
-[AS 1992 1022, 1996 150. AS 1999 655 Art. 23 Bst. a]
-SR 510.518.1
-
-Lebensmittelkontrolle in der Armee
-
-Art. 7
-
-817.45
-
-Massnahmen
-
-1 Massnahmen im Sinne der Artikel 28–31 LMG ordnen die kantonalen Vollzugs-
-
-behörden an.
-2 Liegt die Ursache für eine zu verfügende Massnahme im Zuständigkeitsbereich der
-
-Schweizerischen Eidgenossenschaft beziehungsweise der Armee, so ist Verfügungsadressat:
-a.
-
-die schweizerische Eidgenossenschaft, vertreten durch den Vet D A, bei
-Massnahmen nach den Artikeln 28–30 LMG. Eine Kopie der Verfügung ist
-dem zuständigen Truppen- oder Waffenplatzkommandanten auszuhändigen;
-
-b.
-
-der zuständige Truppen- oder Waffenplatzkommandant bei Verwarnungen
-nach Artikel 31 Absatz 2 LMG.
-
-3 Über das Ergebnis der Lebensmittelkontrolle und über angeordnete Massnahmen
-
-nach den Artikeln 28–31 LMG informieren die kantonalen Vollzugsbehörden das
-zuständige Bundesamt nach Artikel 5 Absätze 1 und 2 sowie den Vet D A.
-Art. 88
-Art. 9
-
-Vollzug
+###### Art. 9 Vollzug
 
 Das VBS vollzieht diese Verordnung, soweit sie nicht den Vollzug durch die Kantone vorsieht.
-Art. 10
 
-Inkrafttreten
+###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-8
-
-Aufgehoben durch Ziff. IV 36 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-3
-
-817.45
-
-4
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+[^1]: SR 817.0
+[^2]: Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
+[^3]: SR 916.402
+[^4]: Fassung gemäss Anhang 2 Ziff. II 5 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^5]: Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
+[^6]: Fassung gemäss Ziff. I 9 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^7]: Fassung gemäss Ziff. I 9 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^8]: Aufgehoben durch Ziff. I 9 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), mit Wirkung seit 1. Jan. 2014 (AS 2013 3041).
+[^9]: [AS 1992 1022, 1996 150. AS 1999 655 Art. 23 Bst. a]
+[^10]: SR 510.518.1
+[^11]: Fassung gemäss Ziff. I 9 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^12]: Aufgehoben durch Ziff. IV 36 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
