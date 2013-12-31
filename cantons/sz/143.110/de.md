@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "143.110"
-title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
+title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/82916/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16795"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^1]
+# Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz, RVOG)[^1]
 
 (Vom 27. November 1986)
 
@@ -247,17 +247,17 @@ Es bestehen folgende Departemente:
 
 ###### § 30 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^9] wird mit Inkrafttreten dieser Verordnung aufgehoben.
+Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^9] wird mit Inkrafttreten dieses Erlasses aufgehoben.
 
-###### § 31 Inkrafttreten
+###### § 31[^10] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird gemäss § 31 Abs. 1 der Kantonsverfassung dem fakultativen Referendum unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a), vom 28. März 2007 (Departementsreform, GS 21-116) und vom 20. Mai 2009 (MSV, GS 22-66e).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a), vom 28. März 2007 (Departementsreform, GS 21-116), vom 20. Mai 2009 (MSV, GS 22-66e) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Abs. 1 Bst. d neu eingefügt am 28. März 2007; bisherige Bst. d-f werden zu Bst. e-g.
 [^3]: Abs. 3 neu eingefügt am 16. September 1998.
 [^4]: Neu eingefügt am 28. März 2007.
@@ -266,4 +266,5 @@ Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 19
 [^7]: Abs. 2 in der Fassung vom 20. Mai 2009.
 [^8]: Abs. 2 in der Fassung vom 29. Januar 1992.
 [^9]: GS 15-477, 16-242.
-[^10]: 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung NFA) am 1. Januar 2008 (Abl 2007 2398), vom 28. März 2007 (Departementsreform) am 1. Juli 2008 (Abl. 2007 614) und vom 20. Mai 2009 am 1. August 2009 (Abl 2009 1842) in Kraft getreten.
+[^10]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^11]: 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung NFA) am 1. Januar 2008 (Abl 2007 2398), vom 28. März 2007 (Departementsreform) am 1. Juli 2008 (Abl. 2007 614), vom 20. Mai 2009 am 1. August 2009 (Abl 2009 1842) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
