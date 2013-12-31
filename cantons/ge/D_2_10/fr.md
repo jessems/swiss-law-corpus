@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 10"
 title: "Loi sur la caisse publique de prêts sur gages"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178357/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31697"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ La caisse publique de prêts sur gages (ci-après : la caisse), créée par la l
 l’Etat.
 Art. 2 Financement
 Les fonds destinés à subvenir aux opérations de la caisse sont fournis par :
-a) les avances faites par les pouvoirs publics;
+a) les conventions de trésorerie conclues avec la trésorerie générale de l'Etat de Genève; (4)
 b) les dons;
 c) les emprunts que la caisse peut contracter auprès d’établissements financiers jusqu’à concurrence de la somme totale approuvée par le Conseil d’Etat. L’Etat garantit le
 remboursement du capital et le paiement des intérêts de ces emprunts.
@@ -151,12 +151,15 @@ Entrée en vigueur
 17.11.2006
 28.11.2010
 11.10.2012
+04.10.2013
 
 27.01.2007
 01.01.2011
 01.01.2013
+01.01.2014
 
 Modifications :
 1. n.t. : 20
 2. n.t. : 7/1
 3. n.t. : 7/1
+4. n.t. : 2/a
