@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2013"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27275/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung
-vom 6. November 2012
+vom 21. November 2013
 
-über den Bezug der Steuerforderungen für das Jahr 2013
+über den Bezug der Steuerforderungen für das Jahr 2014
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
 direkten Kantonssteuern (DStG);
@@ -32,7 +32,7 @@ Quellensteuer sowie für die Bussen. Zudem erlässt sie die Bedingungen,
 unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder
 zur Vermeidung unnötiger Umtriebe verzichtet wird.
 Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2013 festzusetzen.
+2014 festzusetzen.
 
 verordnet:
 Art. 1
@@ -48,7 +48,7 @@ Akontozahlungen gutgeschrieben wird, beträgt 0,2 %.
 Verfalltage angewandt.
 1
 
-Bezug der Steuerforderungen für das Jahr 2013 – V
+Bezug der Steuerforderungen für das Jahr 2014 – V
 
 631.131
 
@@ -59,7 +59,6 @@ voraussichtliche Vergütungszins, der der steuerpflichtigen Person bei
 Bezahlung des Gesamtbetrages der Akontozahlungen in einer einzigen
 Überweisung angeboten wird, mit einem provisorischen Satz berechnet.
 Die Berichtigung erfolgt bei der Schlussabrechnung.
-
 Art. 3
 
 Vergütungszins für zu viel bezahlte Beträge
@@ -104,7 +103,7 @@ zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10
 
 2
 
-Bezug der Steuerforderungen für das Jahr 2013 – V
+Bezug der Steuerforderungen für das Jahr 2014 – V
 
 631.131
 
@@ -118,6 +117,6 @@ Art. 7
 
 Schlussbestimmung
 
-Diese Verordnung gilt für das Kalenderjahr 2013.
+Diese Verordnung gilt für das Kalenderjahr 2014.
 
 3
