@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.1"
 title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://zh.odat.ch/cc/704.1-078.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/704.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23909"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -325,7 +325,7 @@ Der Regierungsrat legt einen Zeitplan fest für
 [^4]: SR 510.62.
 [^5]: SR 510.620.
 [^6]: LS 170.4.
-[^7]: Noch nicht in Kraft.
+[^7]: Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
 [^8]: SR 211.432.2.
 [^9]: LS 230.
 [^10]: Text siehe OS 67, 330.
