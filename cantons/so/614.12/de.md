@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80517/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/80519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.12
 Vollzugsverordnung zum Gesetz über die
 Staats- und Gemeindesteuern1)
-Vom 28. Januar 1986 (Stand 1. Januar 2013)
+Vom 28. Januar 1986 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die
@@ -66,7 +66,8 @@ Wirtschaftliche Zugehörigkeit §§ 9 und 85
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen
 sowie Bau- und Montagestellen von mindestens 12 Monaten Dauer.*
 2
-Als dingliche und diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte an solothurnischen Grundstücken gelten insbesondere Grunddienstbarkeiten (Art. 730ff. ZGB1)), Nutzniessung (Art. 745 ff. ZGB), Wohnrecht (Art. 776–778 ZGB) und Baurecht (Art. 779 ff. ZGB).
+Als dingliche und diesen wirtschaftlich gleichzuachtende persönliche Nutzungsrechte an solothurnischen Grundstücken gelten insbesondere Grunddienstbarkeiten (Art. 730ff. ZGB1)), Nutzniessung (Art. 745 ff. ZGB),
+Wohnrecht (Art. 776–778 ZGB) und Baurecht (Art. 779 ff. ZGB).
 § 3bis*
 § 4*
 
@@ -89,8 +90,7 @@ Vermögen der Kinder je zur Hälfte zugerechnet.*
 § 6
 Erbengemeinschaften § 15 Abs. 2
 1
-Wird eine Erbengemeinschaft als Ganzes besteuert, so ist auf ihr Einkommen § 44 Absatz 1 des Gesetzes (Tarif A) anzuwenden. Satzbestimmend für
-Einkommen und Vermögen sind ausschliesslich die Steuerfaktoren der Erbschaft.
+Wird eine Erbengemeinschaft als Ganzes besteuert, so ist auf ihr Einkommen § 44 Absatz 1 des Gesetzes anzuwenden. Satzbestimmend für Einkommen und Vermögen sind ausschliesslich die Steuerfaktoren der Erbschaft.*
 § 7*
 Mithaftung der Ehegatten § 19 Abs. 1
 1
@@ -101,8 +101,7 @@ die Zeit der gemeinsamen Veranlagung.
 Selbständige Erwerbstätigkeit; ordnungsgemässe Buchhaltung
 § 23
 1
-Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften. Besteht im Kanton lediglich eine Steuerpflicht nach § 9 Buchstabe c des Gesetzes, so unterliegen
-Gewinne aus dem Handel mit Grundstücken der Grundstückgewinnsteuer.
+Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften.*
 
 1)
 
@@ -111,7 +110,8 @@ Gewinne aus dem Handel mit Grundstücken der Grundstückgewinnsteuer.
 SR 210.
 
 614.12
-Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Auf bewahrung und der Edition nach den Bestimmungen des Obligationenrechts2) (Artikel 957 und 963 Absatz 2).*
+Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Auf bewahrung und der Verfügbarkeit der Geschäftsbücher nach den Bestimmungen des Obligationenrechts1) (Artikel 957 ff.) und der Verordnung
+über die Führung und Aufbewahrung der Geschäftsbücher2).*
 2
 
 § 9*
@@ -164,10 +164,11 @@ der Liquidation erbringt und die den einbezahlten Nennwert der Beteiligung sowie
 1
 Naturalgewinne aus Lotterien und ähnlichen Veranstaltungen sind nur
 steuerbar, wenn ihr Verkehrswert 2000 Franken übersteigt.
-
+1)
 2)
 
 SR 220.
+SR 221.431.
 
 3
 
@@ -411,6 +412,9 @@ Bei grundlegender Veränderung der für die Bewertung massgebenden
 Verhältnisse wie Kapitalerhöhungen und –herabsetzungen, Änderungen
 der Kapitalstruktur, Neugründungen und Umstrukturierungen sowie Verkauf der Gesellschaft erfolgt die Besteuerung immer zum Verkehrswert am
 Ende der Steuerperiode.*
+1quater
+Auf dem Verkehrswert von gesperrten Mitarbeiterbeteiligungen, die
+im Zeitpunkt des Erwerbs als Einkommen besteuert werden, wird ein Einschlag von 30 % gewährt. Er kann nicht kumuliert werden mit anderen Abzügen für vermögensrechtliche Beschränkungen.*
 2
 Der Verkehrswert von Forderungen ist der Nominalwert, wenn die Verlustwahrscheinlichkeit nicht eine niedrigere Bewertung rechtfertigt.
 3
@@ -440,19 +444,18 @@ Die Personalsteuer ist im vollen Betrag geschuldet, auch wenn die Steuerpflicht 
 Ist eine Person in einem Kalenderjahr mehrmals unterjährig steuerpflichtig, schuldet sie insgesamt nur eine Personalsteuer.*
 3
 Die selbständige Besteuerung für Grundstückgewinn (§ 52 Abs. 2 des Gesetzes) begründet keine Steuerpflicht für die Personalsteuer.
+8
+
+614.12
 § 38
 Kalenderjahr §§ 77 Abs. 3, 179 Abs. 2, 183 Abs. 1*
 1
 Für die Steuerberechnung pro rata temporis und für die Berechnung von
 Vergütungs-, Verzugs- und Rückerstattungszins werden der Monat zu 30
 Tagen und das Jahr zu 360 Tagen gerechnet.*
-8
-
-614.12
+2
 Der Entscheid über die Steuerberechnung pro rata temporis wird von der
 Veranlagungsbehörde im Verfahren nach §§ 140ff. des Gesetzes getroffen.
-2
-
 § 39
 Bemessung des Einkommens im allgemeinen § 75
 1
@@ -491,16 +494,19 @@ Sammelaktionen, Ertragsüberschüsse aus einmaligen oder nicht regelmässig durc
 Vereine mit ideeller Zwecksetzung können steuerfreie Rücklagen bilden
 für die Durchführung und den Besuch von Grossanlässen, für grössere Anschaffungen wie Vereinslokale, Uniformen, Instrumente oder Sportgeräte.
 Führen sie einen Geschäftsbetrieb, ist dafür § 35 Absatz 3 des Gesetzes an wendbar.
-4
-Die Rücklagen sind offen auszuweisen und zu begründen. Sie sind in der
-Regel innert zwei Jahren zweckgebunden zu verwenden oder erfolgswirksam aufzulösen. In begründeten Fällen kann die Frist höchstens auf fünf
-Jahre erstreckt werden.
-§ 42*
 
-…
 9
 
 614.12
+Die Rücklagen sind offen auszuweisen und zu begründen. Sie sind in der
+Regel innert zwei Jahren zweckgebunden zu verwenden oder erfolgswirksam aufzulösen. In begründeten Fällen kann die Frist höchstens auf fünf
+Jahre erstreckt werden.
+4
+
+§ 42*
+
+…
+
 § 43
 Gesellschaften mit Beteiligungen § 98
 1
@@ -533,13 +539,6 @@ der Nachweis offen, dass sie die Voraussetzungen für die Besteuerung
 nach § 99 des Gesetzes aufgrund des Verkehrswertes der Beteiligungen erfüllt; in diesem Fall sind sämtliche Aktiven zu Verkehrswerten einzusetzen.
 Bei der Ermittlung des Verhältnisses können indirekte Abschreibungen und
 passivierte Wertberichtigungen mit den entsprechenden Aktiven verrechnet werden, ebenso Aktiv- und Passivdarlehen innerhalb des Konzerns.
-4
-Machen die Beteiligungen oder die Erträge aus Beteiligungen während
-mehr als zwei Jahren nicht mindestens zwei Drittel der Aktiven oder Erträge aus, besteht für diese Zeit kein Anspruch auf Besteuerung als Holdinggesellschaft. Die Frist kann in begründeten Fällen auf höchstens vier Jahre
-erstreckt werden.*
-5
-Holdinggesellschaften sind in der Schweiz neben dem Halten von Beteiligungen nur Tätigkeiten zur Verwaltung des eigenen Vermögens sowie
-Konzernleitungsfunktionen gestattet.
 
 1)
 
@@ -548,13 +547,20 @@ Konzernleitungsfunktionen gestattet.
 SR 220; OR.
 
 614.12
+Machen die Beteiligungen oder die Erträge aus Beteiligungen während
+mehr als zwei Jahren nicht mindestens zwei Drittel der Aktiven oder Erträge aus, besteht für diese Zeit kein Anspruch auf Besteuerung als Holdinggesellschaft. Die Frist kann in begründeten Fällen auf höchstens vier Jahre
+erstreckt werden.*
+5
+Holdinggesellschaften sind in der Schweiz neben dem Halten von Beteiligungen nur Tätigkeiten zur Verwaltung des eigenen Vermögens sowie
+Konzernleitungsfunktionen gestattet.
+6
 Holdinggesellschaften mit Liegenschaften haben für diese eine separate
 Rechnung zu führen. Den Liegenschaftserträgen können alle direkt auf die
 Liegenschaften entfallenden Aufwendungen sowie die anteiligen Schuldzinsen bis zu einer üblichen hypothekarischen Belehnung belastet werden.
 7
 Verluste aus dem gewinnsteuerfreien Bereich können nicht mit steuerbaren Liegenschaftserträgen verrechnet werden. Ebenso können diese Verluste nicht vorgetragen und nicht verrechnet werden, wenn die Holdinggesellschaft die Voraussetzungen nach § 99 des Gesetzes nicht mehr erfüllt
 und wieder ordentlich besteuert wird.
-6
+4
 
 § 44* Domizil- und Verwaltungsgesellschaften § 100
 1
@@ -583,28 +589,28 @@ gleich.
 Für die Berechnung des verdeckten Eigenkapitals wird in der Regel von
 dem für die Gewinnsteuer massgeblichen Wert der Aktiven ausgegangen.
 Weist die Steuerpflichtige höhere Verkehrswerte nach, werden diese berücksichtigt.
-3
-Bei Genossenschaften, die als Träger des gemeinnützigen Wohnungsbaus
-im Sinne von Artikel 51 des Wohnbau- und Eigentumsförderungsgesetzes 2)
-anerkannt sind, wird kein verdecktes Eigenkapital aufgerechnet.
-§ 46* Mehrere Geschäftsabschlüsse § 111
-1
-Erstellt eine juristische Person infolge Verlegung des Bilanzstichtages in
-einem Kalenderjahr zwei Jahresabschlüsse, werden die Ergebnisse der beiden Geschäftsjahre zusammengerechnet und gemeinsam veranlagt.
+
 1)
-2)
 
 SR 220.
-SR 843.
 
 11
 
 614.12
+Bei Genossenschaften, die als Träger des gemeinnützigen Wohnungsbaus
+im Sinne von Artikel 51 des Wohnbau- und Eigentumsförderungsgesetzes 2)
+anerkannt sind, wird kein verdecktes Eigenkapital aufgerechnet.
+3
+
+§ 46* Mehrere Geschäftsabschlüsse § 111
+1
+Erstellt eine juristische Person infolge Verlegung des Bilanzstichtages in
+einem Kalenderjahr zwei Jahresabschlüsse, werden die Ergebnisse der beiden Geschäftsjahre zusammengerechnet und gemeinsam veranlagt.
+2
 …*
+3
 Ist die Veranlagung aufgrund des ersten Abschlusses bereits erfolgt, wird
 diese durch die Veranlagung aufgrund der beiden Geschäftsjahre ersetzt.
-2
-3
 
 1.4. Behörden und Verfahren
 § 47*
@@ -614,7 +620,7 @@ diese durch die Veranlagung aufgrund der beiden Geschäftsjahre ersetzt.
 § 48
 Staatssteuerregisterführer § 124
 1
-Das Kantonale Steueramt1) erstellt ein Pflichtenheft für den Staatssteuerregisterführer.
+Das Kantonale Steueramt3) erstellt ein Pflichtenheft für den Staatssteuerregisterführer.
 2
 Der Staatssteuerregisterführer ist den Steuerpflichtigen während der Eingabefrist bei der Ermittlung der Steuerfaktoren behilflich.
 3
@@ -635,6 +641,16 @@ Als Vertreter eines Steuerpflichtigen mit Wohnsitz oder Sitz im Ausland
 kann eine natürliche oder juristische Person mit Wohnsitz oder Sitz in der
 Schweiz bezeichnet werden, die zum Empfang aller Mitteilungen, Verfügungen und Entscheide in Steuersachen ermächtigt ist. Wird auf Aufforderung hin kein solcher Zustellungsbevollmächtigter bezeichnet, so können
 Mitteilungen, Verfügungen und Entscheide durch Publikation im Amtsblatt rechtswirksam eröffnet werden.
+
+2)
+3)
+
+12
+
+SR 843.
+Im ganzen Erlasse neue Bezeichnung vom 22. August 2000.
+
+614.12
 § 51
 Steuererklärung § 140 Abs. 1
 1
@@ -649,14 +665,6 @@ Steueramt bezogen werden.
 3
 Die Steuererklärung ist beim Kantonalen Steueramt beziehungsweise bei
 der von ihm bezeichneten Dienststelle einzureichen. Provisorische Steuererklärungen gelten nicht als ordnungsgemäss.*
-
-1)
-
-12
-
-Im ganzen Erlasse neue Bezeichnung vom 22. August 2000.
-
-614.12
 § 52* Frist zur Einreichung der Steuererklärung § 140 Abs. 2
 1
 Die Frist zum Einreichen der Steuererklärung beträgt in der Regel für natürliche Personen 30 Tage und für juristische Personen 90 Tage. Auf schriftliches und begründetes Gesuch kann das Kantonale Steueramt beziehungsweise die von ihm bezeichnete Dienststelle die Frist angemessen erstrecken.*
@@ -702,6 +710,9 @@ Zu bescheinigen sind Einlagen, Prämien und Beiträge sowie Leistungen
 aufgrund von Vorsorgeverhältnissen bei Einrichtungen der beruflichen
 Vorsorge sowie aufgrund von anerkannten Formen der gebundenen
 Selbstvorsorge.
+13
+
+614.12
 § 56
 Veranlagungsort § 146
 1
@@ -709,10 +720,6 @@ Bei bloss wirtschaftlicher Zugehörigkeit zum Kanton mit steuerbaren
 Werten in mehreren solothurnischen Gemeinden wird zur Bestimmung des
 grösseren Teils der steuerbaren Werte auf den Vermögenssteuerwert der
 Aktiven abgestellt.
-
-13
-
-614.12
 § 57
 
 Kosten von Untersuchungsmassnahmen im Einspracheverfahren
@@ -758,9 +765,6 @@ e)
 die effektiven Auslagen für Büromiete und für Reinigung der gemieteten Räume;
 f)*
 die Kosten der Informatik, die vom Amt für Informatik und Organisation in Rechnung gestellt werden;
-g)
-die Kosten des Rekursverfahrens nach Abzug der eingegangenen
-Gebühren.
 
 1)
 2)
@@ -771,7 +775,13 @@ BGS 615.11.
 BGS 615.11.
 
 614.12
-Soweit diese Kosten Arbeiten betreffen, die nicht in unmittelbarem Zusammenhang mit der Veranlagung der direkten Staatssteuer stehen (wie
+g)
+
+die Kosten des Rekursverfahrens nach Abzug der eingegangenen
+Gebühren.
+3
+Soweit diese Kosten Arbeiten betreffen, die nicht in unmittelbarem
+Zusammenhang mit der Veranlagung der direkten Staatssteuer stehen (wie
 Finanzausgleich, Verrechnungssteuer, Meldungen an die AHV-Ausgleichskassen und an die Wehrpflichtersatzverwaltung 1), Veranlagung und Bezug
 von kantonalen Nebensteuern oder von eidgenössischen Steuern, Arbeitsbeschaffungsreserven, Steuererlass, Abschreibung und Rückerstattung von
 Steuerbeträgen, Spezialsteuern usw.), sind sie verhältnismässig zu kürzen.
@@ -780,7 +790,6 @@ Mit Ausnahme der Entschädigungen an die Staatssteuerregisterführer
 wird der Kostenanteil der Einwohnergemeinden unter Berücksichtigung
 der Zahl der Steuerpflichtigen und der Steuerkraft nach einem vom Finanzdepartement aufzustellenden Schlüssel unter die Einwohnergemeinden
 verteilt.*
-3
 
 2. Die Nebensteuern des Staates
 2.1. Die Handänderungssteuer
@@ -810,7 +819,6 @@ Verfahren § 213
 1
 Liegt der verschriebene Preis unter dem Verkehrswert (§ 210 des Gesetzes) oder unter dem Ertragswert (§ 211 des Gesetzes), so stellt die Amtschreiberei dem Kantonalen Steueramt einen begründeten Antrag zur
 Festsetzung des Abgabewertes.
-
 1)
 
 Verwaltungsbezeichnung Fassung vom 23. September 2003.
@@ -934,7 +942,11 @@ Nicht publiziert.
 614.12
 4.
 
-RRB vom 12. September 1919, Berechnung der Handänderungsgebühr bei Teilungen von gemeinschaftlichem Eigentum5);
+RRB vom 12. September 1919, Berechnung der Handänderungsgebühr
+bei Teilungen
+von
+gemeinschaftlichem
+Eigentum5);
 5.
 RRB vom 27. Dezember 1926, Handänderungsgebühren-Praxis
 bei Gesamthandverhältnissen2);
@@ -945,7 +957,8 @@ Teilungsverträgen3);
 RRB vom 15. Februar 1927, Feststellung des Deckungsbetrages
 bei Zwangsverwertung von Liegenschaften4).
 8.
-RRB vom 19. Dezember 1919, Anwendung der reduzierten Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler
+RRB vom 19. Dezember 1919, Anwendung der reduzierten
+Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler
 oder allgemein schweizerischer kirchlicher, wohltätiger oder
 gemeinnütziger Institutionen5);
 9.
@@ -1491,14 +1504,26 @@ Element
 28.09.2010
 22.08.2011
 03.09.2012
+26.08.2013
+26.08.2013
+26.08.2013
+26.08.2013
 
 01.01.2011
 01.01.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 § 71 Abs. 1bis
 § 52 Abs. 3
 § 2 Abs. 1
+§ 6 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 34 Abs. 1quater
 
 22
 
@@ -1512,10 +1537,18 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2011, 39
 GS 2012, 55
+GS 2013, 33
+GS 2013, 33
+GS 2013, 33
+GS 2013, 33
 
 614.12
 * Änderungstabelle - Nach Artikel
@@ -1548,7 +1581,10 @@ Inkrafttreten
 
 § 5 Abs. 1
 § 5 Abs. 3
+§ 6 Abs. 1
 §7
+§ 8 Abs. 1
+§ 8 Abs. 2
 § 8 Abs. 2
 §9
 § 9bis
@@ -1578,8 +1614,11 @@ Inkrafttreten
 
 22.08.2000
 28.09.2010
+26.08.2013
 10.01.1995
+26.08.2013
 22.08.2000
+26.08.2013
 28.09.2010
 22.08.2000
 20.09.2005
@@ -1608,8 +1647,11 @@ Inkrafttreten
 
 01.01.2001
 01.01.2011
+01.01.2014
 01.01.1995
+01.01.2014
 01.01.2001
+01.01.2014
 01.01.2011
 01.01.2001
 01.01.2006
@@ -1645,9 +1687,6 @@ Inkrafttreten
 § 28
 § 30
 § 32 Abs. 1
-§ 32 Abs. 2bis
-§ 32 Abs. 3
-§ 32 Abs. 4
 
 10.01.1995
 10.01.1995
@@ -1658,9 +1697,6 @@ Inkrafttreten
 29.10.2007
 23.09.2003
 11.01.2005
-28.09.2010
-23.09.2003
-23.11.1999
 
 01.01.1995
 01.01.1995
@@ -1671,9 +1707,6 @@ Inkrafttreten
 01.01.2008
 01.01.2004
 01.01.2006
-01.01.2011
-01.01.2004
-01.01.2000
 
 Änderung
 totalrevidiert
@@ -1686,7 +1719,10 @@ Sachüberschrift
 geändert
 aufgehoben
 eingefügt
+geändert
 totalrevidiert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -1723,32 +1759,42 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 aufgehoben
-eingefügt
-aufgehoben
-geändert
 
 GS Fundstelle
 GS 2012, 55
+GS 2013, 33
+GS 2013, 33
+GS 2013, 33
 -
 
 23
 
 614.12
 Element
+§ 32 Abs. 2bis
+§ 32 Abs. 3
+§ 32 Abs. 4
 § 32 Abs. 6
 § 34
 
 Beschluss
+28.09.2010
+23.09.2003
+23.11.1999
 10.07.1990
 28.09.2010
 
 Inkrafttreten
+01.01.2011
+01.01.2004
+01.01.2000
 01.01.1991
 01.01.2011
 
 § 34 Abs. 1
 § 34 Abs. 1bis
 § 34 Abs. 1ter
+§ 34 Abs. 1quater
 § 34 Abs. 3
 § 34 Abs. 4
 § 36
@@ -1760,6 +1806,7 @@ Inkrafttreten
 29.10.2007
 23.09.2003
 23.09.2003
+26.08.2013
 10.01.1995
 22.08.2000
 29.10.2007
@@ -1771,6 +1818,7 @@ Inkrafttreten
 01.01.2008
 01.01.2004
 01.01.2004
+01.01.2014
 01.01.1995
 01.01.2001
 01.01.2008
@@ -1876,38 +1924,30 @@ Inkrafttreten
 § 61 Abs. 2, f)
 § 61 Abs. 4
 § 63
-§ 63bis
-§ 66
-§ 69 Abs. 2
-§ 70
 
 22.08.2000
 10.01.1995
 10.01.1995
 20.09.2005
-28.09.2010
-10.01.1995
-22.08.2000
-22.08.2000
 
 01.01.2001
 01.01.1995
 01.01.1995
 01.01.2006
-01.01.2011
-01.01.1995
-01.01.2001
-01.01.2001
 
 24
 
 Änderung
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 Sachüberschrift
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 totalrevidiert
@@ -1949,25 +1989,34 @@ Sachüberschrift
 geändert
 geändert
 geändert
-geändert
-totalrevidiert
-eingefügt
-aufgehoben
 geändert
 totalrevidiert
 
 GS Fundstelle
+GS 2013, 33
 GS 2011, 39
 -
 
 614.12
 Element
+§ 63bis
+§ 66
+§ 69 Abs. 2
+§ 70
 § 71
 
 Beschluss
 28.09.2010
+10.01.1995
+22.08.2000
+22.08.2000
+28.09.2010
 
 Inkrafttreten
+01.01.2011
+01.01.1995
+01.01.2001
+01.01.2001
 01.01.2011
 
 § 71 Abs. 1
@@ -1995,6 +2044,10 @@ Inkrafttreten
 01.01.2001
 
 Änderung
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
 Sachüberschrift
 geändert
 aufgehoben
