@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133693/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/133695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ a. als Arbeitstage die Arbeitstage der massgebenden 5-, 5½- oder 6Tage-Woche,
 b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
 tatsächliche Kalendermonate.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 1
 
@@ -136,7 +136,7 @@ Pfarrer und Angestellte ungeachtet der Zahl der Arbeitsverhältnisse Eintrittsda
 ein fiktives Eintrittsdatum festgesetzt. Dieses bezeichnet den Zeitpunkt (§ 25 PVO)
 des Beginns der ersten, für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 3
 
@@ -149,7 +149,9 @@ Dienst einer Kirchgemeinde oder der Landeskirche angepasst, ebenso
 bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer
 im Einzelfall insgesamt drei Monate übersteigt, wobei nur die diese
 Dauer übersteigende Zeit berücksichtigt wird.
-3 Die Anstellungsinstanz berechnet das fiktive Eintrittsdatum.
+3 Die Dauer der einzelnen anrechenbaren Arbeitsverhältnisse wird
+auf den Tag genau berechnet.12
+4 Die Anstellungsinstanz berechnet das fiktive Eintrittsdatum.
 Weisen Pfarrerinnen, Pfarrer und Angestellte gleichzeitig mehrere Arbeitsverhältnisse bei Kirchgemeinden oder der Landeskirche auf, so ist
 diejenige Anstellungsinstanz zuständig, die das erste Arbeitsverhältnis
 begründete.
@@ -187,20 +189,16 @@ e. Angestellte gemäss § 2 Abs. 2 PVO und § 195.
 und für Spezialfunktionen zulässig, zu deren Besetzung zwingend von
 der Personalverordnung und von dieser Verordnung abgewichen werden muss.
 
-Weiterbeschäftigung
-a. Grundsatz
-
-§ 15. 1 Die Anstellungsinstanz kann, sofern die Bestimmungen
-der zuständigen Einrichtung der beruflichen Vorsorge dies nicht ausschliessen, ausnahmsweise die Weiterbeschäftigung von Pfarrerinnen,
-Pfarrern und Angestellten über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b
-PVO hinaus bewilligen, wenn
-
 4
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+§ 15. 1 Die Anstellungsinstanz kann, sofern die Bestimmungen Weiterder zuständigen Einrichtung der beruflichen Vorsorge dies nicht aus- beschäftigung
+schliessen, ausnahmsweise die Weiterbeschäftigung von Pfarrerinnen, a. Grundsatz
+Pfarrern und Angestellten über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b
+PVO hinaus bewilligen, wenn
 a. die Nachfolge in der betreffenden Arbeitsstelle noch nicht geregelt
 ist,
 b. die Aufhebung der betreffenden Arbeitsstelle absehbar ist,
@@ -214,10 +212,7 @@ bis Ende des Monats, in dem Pfarrerinnen, Pfarrer und Angestellte das
 werden nicht angerechnet. § 25 PVO findet keine Anwendung.
 3 Der Lohn darf den von derselben Anstellungsinstanz vor der
 Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b PVO ausgerichteten Lohn nicht
-übersteigen. Er wird in der Regel unter Beibehaltung der Lohnklasse
-höchstens in der obersten Stufe des unteren Bereichs festgesetzt, bei
-Pfarrerinnen und Pfarrern höchstens in der Stufe 15 der Lohnklassen
-gemäss § 43.
+übersteigen.13
 4 Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit
 wird der Lohn während eines Monats weiter ausgerichtet. Bei Unfall
 gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung10.
@@ -233,10 +228,7 @@ B. Beendigung
 zurücktreten wollen, reichen ihr Gesuch um Entlassung aus dem Amt dem Pfarramt
 dem Kirchenrat mindestens drei Monate vorher ein. Sie stellen der
 Kirchenpflege gleichzeitig eine Kopie ihres Gesuchs zu.
-2 Der Kirchenrat entscheidet über den Zeitpunkt der Entlassung
-aus dem Amt und regelt die Stellvertretung.
-
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 5
 
@@ -244,6 +236,8 @@ aus dem Amt und regelt die Stellvertretung.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+2 Der Kirchenrat entscheidet über den Zeitpunkt der Entlassung
+aus dem Amt und regelt die Stellvertretung.
 3 Bei einer Entlassung aus dem Amt gemäss Art. 132 Abs. 2 der
 Kirchenordnung zeigt der Kirchenrat dies den Pfarrerinnen und Pfarrern sowie der Kirchenpflege mindestens neun Monate im Voraus an.
 In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer teilen dem
@@ -288,7 +282,6 @@ d. Begleitangebote
 betroffenen Pfarrerinnen, Pfarrern und Angestellten Beratungsangebote. Sie kann zudem im Einzelfall für Unterstützungsmassnahmen,
 insbesondere für Aus- oder Weiterbildungen oder psychologische Beratungen, Beiträge bis Fr. 10 000 im Einzelfall sprechen.
 2 Soweit die Kosten für Massnahmen gemäss Abs. 1 Fr. 5000 übersteigen, werden sie zur Hälfte von einer allfälligen Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
-
 6
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
@@ -344,7 +337,7 @@ und Verhalten sowie der Überprüfung der Arbeitssituation und der a. Zweck und
 Zielvereinbarung. Die vorgesetzte Stelle erhält von den Angestellten Gegenstand
 Rückmeldungen zu ihrem Führungsverhalten.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 7
 
@@ -419,7 +412,7 @@ PVO)
 rung und die Arbeitsergebnisse sowie die Zielerreichung und Zielvereinbarung.
 2 Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern
 führt die Präsidentin oder der Präsident der Kirchenpflege die Standortbestimmung durch.
-3 Eine Standortbestimmung findet jährlich statt.
+3 Eine Standortbestimmung findet alle zwei Jahre statt.13
 4 Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern
 nimmt einmal pro Amtsdauer neben der Präsidentin oder dem Präsidenten der Kirchenpflege und der Pfarrerin oder dem Pfarrer die
 Dekanin oder der Dekan an der Standortbestimmung teil. Auf Wunsch
@@ -429,7 +422,7 @@ der jährlichen Standortbestimmung teilnehmen.
 Personalakten der Kirchenpflege. Die Pfarrerin oder der Pfarrer erhalten eine Kopie, die Dekanin oder der Dekan, sofern sie oder er am
 Gespräch teilgenommen hat.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 9
 
@@ -508,7 +501,7 @@ medizinischen Daten, die zwischen ihr, der Pfarrerin, dem Pfarrer, der
 Angestellten oder dem Angestellten, der Vertrauensärztin oder dem
 Vertrauensarzt und den zuständigen Versicherungen ausgetauscht werden können.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 11
 
@@ -593,7 +586,7 @@ organisatorische und technische Massnahmen zu unterbinden.
 4 Bei begründetem Verdacht auf missbräuchliche private Nutzungen können Kontrollen durchgeführt werden. Diese sind vorab anzukündigen.
 5 Vorbehalten bleiben §§ 180–188.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 13
 
@@ -652,9 +645,9 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
-§ 44. 1 Die Anstellungsinstanz setzt den Anfangslohn in der Regel Anfangslohn
+§ 44. 1 Die Anstellungsinstanz setzt den Anfangslohn im unteren Anfangslohn
 (§ 63 Abs. 1
-im unteren Bereich einer Lohnklasse fest.
+oder mittleren Bereich einer Lohnklasse fest.13
 PVO)
 2 Ausnahmen sind insbesondere möglich,
 a. wenn Pfarrerinnen, Pfarrer oder Angestellte für die betreffende
@@ -685,7 +678,7 @@ personen und überschreitet diese ein übliches Mass, so begründet die hörigen
 Drittpersonen
 Anstellungsinstanz mit diesen ein eigenes Anstellungsverhältnis.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 15
 
@@ -706,7 +699,8 @@ b. Umfang
 § 50. 1 Die Anstellungsinstanz legt im Rahmen des Budgets den
 prozentualen Anteil der Lohnsumme für individuelle Lohnerhöhungen
 fest.
-2 Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst eine oder zwei Stufen.
+2 Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst
+höchstens drei Stufen.13
 
 c. Zusatzklasse
 
@@ -717,6 +711,14 @@ nicht mehr als ein Jahr zurückliegt.
 Lohn 1,2% des Minimums der Zusatzklasse addiert. Der neue Lohn
 wird in der Stufe oberhalb dieses Betrags festgesetzt.
 3 Eine individuelle Lohnerhöhung innerhalb der Zusatzklasse umfasst höchstens eine Stufe.
+
+d. Stellenneubewertung
+
+§ 51 a.12 1 Bei der Neubewertung einer Stelle wird der Lohn der
+oder des betreffenden Angestellten neu festgesetzt.
+2 Zum bisherigen Lohn werden 1,2% des Minimums der neuen
+Lohnklasse addiert. Der neue Lohn wird bis zu vier Stufen oberhalb
+dieses Betrags festgesetzt.
 
 Pfarrerinnen
 und Pfarrer
@@ -735,18 +737,15 @@ und der 1. Juli.
 2 Individuelle Lohnerhöhungen gemäss § 63 Abs. 3 PVO sind auf
 Beginn jedes Monats zulässig.
 
-C. Lohnzahlung
-Teilzeitbeschäftigte
-
-§ 54. Pfarrerinnen, Pfarrer und Angestellte mit einem teilzeitlichen
-Pensum werden entsprechend ihrem Beschäftigungsgrad entlöhnt.
-
 16
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+C. Lohnzahlung
+§ 54. Pfarrerinnen, Pfarrer und Angestellte mit einem teilzeitlichen Teilzeitbeschäftigte
+Pensum werden entsprechend ihrem Beschäftigungsgrad entlöhnt.
 § 55. 1 Die Lohnzahlung an Angestellte im katechetischen Dienst Katechetinnen
 und Katecheten
 erfolgt auf der Grundlage von Jahreslektionen.
@@ -754,9 +753,9 @@ erfolgt auf der Grundlage von Jahreslektionen.
 Bei der Beendigung des Anstellungsverhältnisses auf Ende eines Unterrichtsjahres wird der Lohn bis 31. Juli ausgerichtet.
 3 Bei Begründung oder Auflösung des Anstellungsverhältnisses im
 Verlauf des Unterrichtsjahres beginnt oder endet dieses mit dem ersten oder letzten Unterrichtstag.
-§ 56. 1 Der Lohn wird in der Regel am 25. Tag des Kalender- Auszahlung
+§ 56. 1 Der Lohn wird monatlich in der Regel am 25. Tag des Auszahlung
 (§ 59 Abs. 2
-monats ausbezahlt.
+Kalendermonats ausbezahlt.13
 PVO)
 2 Bei einer Anstellung im Stundenlohn erfolgt die Auszahlung der
 a. Im
@@ -778,21 +777,23 @@ vom ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eine
 Dezember ausgerichtet. Die Anstellungsinstanz kann stattdessen den a. Auszahlung
 13. Monatslohn in einem früheren Zeitpunkt oder je zur Hälfte Mitte
 und Ende Jahr ausrichten.
-§ 59. Kein Anspruch auf den 13. Monatslohn besteht auf:
-b. Ausnahmen
-a. Entschädigungen und weitere Vergütungen gemäss dem Reglement vom Anspruch
-über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen4,
-b. Zulagen gemäss §§ 63–65,
-c. Ersatz von dienstlichen Auslagen,
-e. Vergütungen für Bereitschaftsdienst.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 17
 
 181.401
+b. Ausnahmen
+vom Anspruch
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+§ 59. Kein Anspruch auf den 13. Monatslohn besteht auf:
+a. Entschädigungen und weitere Vergütungen gemäss dem Reglement
+über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen4,
+b. Zulagen gemäss §§ 63–65,
+c. Ersatz von dienstlichen Auslagen,
+e. Vergütungen für Bereitschaftsdienst.
 
 D. Dienstaltersgeschenk
 Bemessung
@@ -819,26 +820,12 @@ werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Die
 Anstellungsinstanz kann den Aufschub um höchstens ein weiteres Jahr
 bewilligen.
 3 Die Dienstzeit während des Urlaubs wird angerechnet. Der Versicherungsschutz bleibt aufrechterhalten.
-
-E. Zulagen
-Teuerungszulage
-(§ 70 PVO)
-
-§ 62. 1 Die Teuerungszulage wird ausgerichtet auf
-a. Jahreslöhnen oder Teilen davon,
-b. ständigen, wiederkehrenden Funktionszulagen gemäss § 72 PVO.
-2 Vorbehalten bleiben die Löhne und Entschädigungen bei besonderen Arbeitsverhältnissen gemäss § 2 PVO und Arbeitsverhältnissen,
-bei denen der Lohn oder die Entschädigung durch besondere Vereinbarung geregelt ist.
-3 Die Teuerungszulage wird in den Jahreslohn eingebaut. Der Kirchenrat passt die Beträge der einzelnen Lohnklassen und Stufen gemäss
-Anhang zur Personalverordnung sowie Anhängen 2 und 3 zu dieser
-Verordnung entsprechend an.
-
-Familienzulage
-(§ 71 PVO)
-
-§ 63. 1 Der Anspruch auf Familienzulagen richtet sich nach § 71
-PVO sowie den massgebenden Bestimmungen des Bundesrechts und
-des kantonalen Rechts.
+4 Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der
+Kirchenordnung sowie Angestellten im katechetischen Dienst kann
+ein Dienstaltersgeschenk ausnahmsweise ausbezahlt werden, wenn ein
+Bezug als bezahlter Urlaub aus amtlichen, dienstlichen oder triftigen
+persönlichen Gründen nicht möglich ist und die Auszahlung im Interesse der Anstellungsinstanz sowie der betreffenden Kirchgemeinde
+liegt.12
 
 18
 
@@ -846,9 +833,22 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+E. Zulagen
+§ 62. 1 Die Teuerungszulage wird ausgerichtet auf
+Teuerungszulage
+(§ 70 PVO)
+a. Jahreslöhnen oder Teilen davon,
+b. ständigen, wiederkehrenden Funktionszulagen gemäss § 72 PVO.
+2 Vorbehalten bleiben die Löhne und Entschädigungen bei besonderen Arbeitsverhältnissen gemäss § 2 PVO und Arbeitsverhältnissen,
+bei denen der Lohn oder die Entschädigung durch besondere Vereinbarung geregelt ist.
+3 Die Teuerungszulage wird in den Jahreslohn eingebaut. Der Kirchenrat passt die Beträge der einzelnen Lohnklassen und Stufen gemäss
+Anhang zur Personalverordnung sowie Anhängen 2 und 3 zu dieser
+Verordnung entsprechend an.
+§ 63. 1 Der Anspruch auf Familienzulagen richtet sich nach § 71 Familienzulage
+PVO sowie den massgebenden Bestimmungen des Bundesrechts und (§ 71 PVO)
+des kantonalen Rechts.
 2 Die Familienzulage wird bei Dienstaussetzung wegen Krankheit
 oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung von Taggeldleistungen unter die Mindesthöhe gemäss Bundesrecht und kantonalem Recht fällt.
-
 § 64. 1 Eine Funktionszulage gemäss § 72 PVO kann insbeson- Funktionszulagen
 dere Pfarrerinnen, Pfarrern und Angestellten gewährt werden,
 (§ 72 PVO)
@@ -864,27 +864,33 @@ Pfarrerinnen, Pfarrern und Angestellten anstelle von einmaligen Zula- und Leistu
 Umsatzbeteiligung belohnen.
 2 Sie kann Zulagen im Sinn von § 73 PVO nur im Rahmen der
 bewilligten Kredite gewähren.
-§ 66. Funktionszulagen, Einmalzulagen und Leistungsprämien Termine
+
+1. 1. 14 - 83
+
+19
+
+181.401
+Termine
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+§ 66. Funktionszulagen, Einmalzulagen und Leistungsprämien
 sind nicht an die Termine für individuelle Lohnerhöhungen gemäss
 § 53 Abs. 1 gebunden.
 
 4. Abschnitt: Ersatz von dienstlichen Auslagen und Sachschaden
 A. Dienstliche Auslagen
-§ 67. Als dienstliche Auslagen gelten Auslagen, die Pfarrerinnen, Begriff
+Begriff
+
+§ 67. Als dienstliche Auslagen gelten Auslagen, die Pfarrerinnen,
 Pfarrern und Angestellten in Ausübung der amtlichen oder dienstlichen
 Tätigkeit am Arbeitsort oder auf Dienstreisen entstehen.
-§ 68. 1 Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, Grundsatz
+
+Grundsatz
+
+§ 68. 1 Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet,
 ihre dienstlichen Auslagen möglichst tief zu halten. Aufwendungen, die
 für die Ausübung der amtlichen oder dienstlichen Tätigkeit nicht notwendig sind, tragen sie selber.
-
-1. 1. 12 - 75
-
-19
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
 2 Dienstliche Auslagen werden nach Ereignis und gegen Beleg abgerechnet und vergütet. Die gemäss § 76 Abs. 1 zuständige Behörde
 kann Pauschalen festlegen, insbesondere für regelmässig anfallende
 dienstliche Auslagen.
@@ -912,6 +918,13 @@ Verkehr
 § 70. 1 Für Dienstreisen mit öffentlichen Verkehrsmitteln können
 im Bereich des Zürcher Verkehrsverbundes Billette zweiter Klasse,
 ausserhalb des Verbundgebietes solche erster Klasse verrechnet werden.
+
+20
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 2 Die gemäss § 76 Abs. 1 zuständige Behörde kann an das HalbtaxAbonnement oder ein privates Strecken-, Verbund- oder Generalabonnement Beiträge gewähren oder solche Abonnemente zur Verfügung stellen.
 3 In den Fällen von Abs. 1 werden für Dienstreisen innerhalb der
 Schweiz Billette zur halben Taxe vergütet, wenn
@@ -921,20 +934,11 @@ b. ein nicht kostendeckender Beitrag an ein privates Strecken-, Verbund- oder Ge
 4 Die Kosten für die Benützung eines Taxis werden nur in begründeten Fällen vergütet, insbesondere wenn kein Angebot öffentlicher
 Verkehrsmittel besteht.
 
-c. Flugzeuge
-
-§ 71. 1 Bei Benützung von Flugzeugen sind die günstigsten Flugverbindungen zu wählen.
-
-20
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
+§ 71. 1 Bei Benützung von Flugzeugen sind die günstigsten Flug- c. Flugzeuge
+verbindungen zu wählen.
 2 Es werden die Reisekosten der günstigsten Kategorie entschädigt.
 In begründeten Fällen können ausnahmsweise die Reisekosten einer
 höheren Kategorie vergütet werden.
-
 § 72. 1 Die Kosten für den Gebrauch eines privaten Fahrzeugs d. Private
 werden vergütet, wenn durch dessen Benützung eine wesentliche Zeit- Fahrzeuge
 oder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung
@@ -949,25 +953,29 @@ nur die zusätzlich zum normalen Arbeitsweg zurückgelegten Kilometer vergütet.
 § 73. 1 Die gemäss § 76 Abs. 1 zuständige Behörde kann Pfarre- Verpflegungsrinnen, Pfarrern und Angestellten Beiträge an die auswärtige Mittags- kosten
 verpflegung ausrichten, insbesondere durch die vergünstigte Abgabe
 von Lunch-Checks.
-2 Auslagen für die auswärtige Verpflegung im Zusammenhang mit
-amtlichen oder dienstlichen Tätigkeiten werden vergütet, wenn die
-Verpflegungsart nicht gewählt werden kann.
-3 Pfarrerinnen, Pfarrer und Angestellte können im amtlichen oder
-dienstlichen Interesse Drittpersonen einladen. Sie dokumentieren zuhanden der gemäss § 76 Abs. 1 zuständigen Behörde Art und Teilnehmende des Anlasses sowie das amtliche oder dienstliche Interesse an
-der Einladung.
-§ 74. 1 Für Übernachtungskosten werden in der Regel die Ansätze Übernachtungsfür Hotels mittlerer Preislage vergütet. Aufgrund örtlicher Gegeben- kosten
-heiten können ausnahmsweise die Kosten einer höheren Preiskategorie
-entschädigt werden.
-2 Vergütet werden die tatsächlichen Hotelkosten einschliesslich
-Frühstück, aber ohne Privatauslagen.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 21
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+2 Auslagen für die auswärtige Verpflegung im Zusammenhang mit
+amtlichen oder dienstlichen Tätigkeiten werden vergütet, wenn die
+Verpflegungsart nicht gewählt werden kann.
+3 Pfarrerinnen, Pfarrer und Angestellte können im amtlichen oder
+dienstlichen Interesse Drittpersonen einladen. Sie dokumentieren zuhanden der gemäss § 76 Abs. 1 zuständigen Behörde Art und Teilnehmende des Anlasses sowie das amtliche oder dienstliche Interesse an
+der Einladung.
+
+Übernachtungskosten
+
+§ 74. 1 Für Übernachtungskosten werden in der Regel die Ansätze
+für Hotels mittlerer Preislage vergütet. Aufgrund örtlicher Gegebenheiten können ausnahmsweise die Kosten einer höheren Preiskategorie
+entschädigt werden.
+2 Vergütet werden die tatsächlichen Hotelkosten einschliesslich
+Frühstück, aber ohne Privatauslagen.
 
 Benützung
 von privaten
@@ -996,6 +1004,13 @@ Abrechnung
 § 77. 1 Pfarrerinnen, Pfarrer und Angestellte reichen der gemäss
 § 76 Abs. 1 zuständigen Behörde in der Regel quartalsweise eine Abrechnung über dienstliche Auslagen ein, sofern keine Pauschalen gemäss
 § 68 Abs. 2 geleistet werden.
+
+22
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 2 Die Abrechnung beinhaltet neben den Belegen insbesondere Angaben über:
 a. Ort und Zweck des auswärtigen Aufenthalts,
 b. Dauer der Dienstreise,
@@ -1005,12 +1020,6 @@ e. Übernachtungskosten,
 f. weitere Auslagen.
 3 Die gemäss § 76 Abs. 1 zuständige Behörde legt den Zeitpunkt
 der Einreichung der Abrechnungen gemäss Abs. 1 und die Zuständigkeit für die Kontrolle dieser Abrechnungen fest.
-
-22
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
 
 B. Sachschaden
 § 78. 1 Kirchgemeinden und Landeskirche können Sachschäden, Grundsatz
@@ -1034,24 +1043,32 @@ und Pfarrer
 Arbeitstage einer Ferienwoche.
 in einer Kirchgemeinde
 
-§ 82. Die Angestellte im katechetischen Dienst beziehen ihre b. Katechetinnen
-Ferien während der örtlichen Schulferien. §§ 83–90 sind nicht anwend- und Katecheten
-bar.
-§ 83. Der Ferienanspruch besteht bei einem teilzeitlichen Pensum c. Teilzeitliches
-anteilmässig. Berechnet er sich nach Arbeitstagen, so wird er auf halbe Pensum
-Tage aufgerundet.
-§ 84. 1 Im Eintritts- und Austrittsjahr werden die Ferien im Ver- d. Eintritts- und
-hältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalender- Austrittsjahr
-jahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet.
-2 Die Anstellungsinstanz kann zu viel bezogene Ferientage im Austrittsjahr mit dem Lohn verrechnen oder eine Lohnrückforderung geltend machen.
-
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 23
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+b. Katechetinnen
+und Katecheten
+
+§ 82. Die Angestellte im katechetischen Dienst beziehen ihre
+Ferien während der örtlichen Schulferien. §§ 83–90 sind nicht anwendbar.
+
+c. Teilzeitliches
+Pensum
+
+§ 83. Der Ferienanspruch besteht bei einem teilzeitlichen Pensum
+anteilmässig. Berechnet er sich nach Arbeitstagen, so wird er auf halbe
+Tage aufgerundet.
+
+d. Eintritts- und
+Austrittsjahr
+
+§ 84. 1 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet.
+2 Die Anstellungsinstanz kann zu viel bezogene Ferientage im Austrittsjahr mit dem Lohn verrechnen oder eine Lohnrückforderung geltend machen.
 
 e. Kürzung
 
@@ -1078,7 +1095,16 @@ a. Grundsatz
 
 § 87. 1 Die Anstellungsinstanz und bei in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrern die Kirchenpflege bestimmen den Zeitpunkt der Ferien. Sie berücksichtigen dabei die Wünsche der Pfarrerinnen, Pfarrer und Angestellten so weit, als dies mit den Interessen
 der Kirchgemeinde beziehungsweise der Landeskirche vereinbar ist.
-2 Die Ferien sind so zu beziehen, dass
+
+24
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
+2
+
+Die Ferien sind so zu beziehen, dass
 a. grundsätzlich zwei Ferienwochen pro Jahr zusammenhängen und
 auf das laufende Kalenderjahr fallen,
 b. sich Pfarrerinnen und Pfarrer beziehungsweise Angestellte so weit
@@ -1091,13 +1117,6 @@ höchstens drei Ferienwochen auf das folgende Kalenderjahr übertragen werden. W
 Vorbezug von Ferien bedürfen bei in einer Kirchgemeinde tätigen
 Pfarrerinnen und Pfarrern der Bewilligung der Kirchenpflege und im
 Übrigen der Anstellungsinstanz.
-
-24
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 § 88. 1 In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer b. Pfarrerinnen
 sorgen in Absprache mit der Präsidentin oder dem Präsidenten der und Pfarrer
 Kirchenpflege für eine Stellvertretung während ihrer Ferien. Sie bedienen sich nach Möglichkeit der kollegialen Absprache mit anderen Pfarrerinnen und Pfarrern. In Kirchgemeinden mit mehreren Pfarrstellen
@@ -1120,8 +1139,17 @@ Sonntage handelt.
 Ferien gerechnet, wenn sie durch ein ärztliches Zeugnis belegt sind,
 das bestätigt, dass die Fähigkeit zum Bezug der Ferien beeinträchtigt
 war.
-§ 90. 1 Nicht bezogene Ferien werden nicht ausbezahlt. Ausgenom- Abgeltung
-men bleiben
+
+1. 1. 14 - 83
+
+25
+
+181.401
+Abgeltung
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+§ 90. 1 Nicht bezogene Ferien werden nicht ausbezahlt. Ausgenommen bleiben
 a. der Ferienanspruch im Austrittsjahr, wenn das Arbeitsverhältnis
 unter Wahrung der massgebenden gesetzlichen oder vereinbarten
 Frist aufgelöst wurde, die Ferien jedoch aus amtlichen, dienstlichen
@@ -1130,14 +1158,6 @@ bezogen werden konnten,
 b. Ferien, die beim Tod der anspruchsberechtigten Person noch nicht
 bezogen sind.
 2 Die Auszahlung von Ferien bedarf der Bewilligung der Anstellungsinstanz.
-
-1. 1. 12 - 75
-
-25
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 B. Urlaub
 Grundsatz
@@ -1157,21 +1177,36 @@ a. Familiäre
 Ereignisse
 
 § 92. 1 Für familiäre Ereignisse wird wie folgt Urlaub gewährt:
-a. eigene Hochzeit oder Eintragung der eigenen Partnerschaft drei
+eigene Hochzeit oder Eintragung der eigenen Partnerschaft drei
 Arbeitstage,
-b. Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes,
+Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes,
 von Geschwistern, Vater oder Mutter ein Arbeitstag,
-c. Geburt eines Kindes für den Vater im 1. Lebensjahr des Kindes
+Geburt eines Kindes für den Vater im 1. Lebensjahr des Kindes
 zehn Arbeitstage,
-d. Aufnahme eines Kindes in ein dauerhaftes Pflegeverhältnis in den
+Aufnahme eines Kindes in ein dauerhaftes Pflegeverhältnis in den
 ersten zwei Monaten seit Aufnahme des Kindes fünf Arbeitstage,
-e. Krankheit oder Unfall in der Familie,
+Krankheit oder Unfall in der Familie,
 1. wenn andere Hilfe fehlt, die notwendige Zeit, höchstens aber
 zwei Arbeitstage pro Ereignis,
 2. bei Familien mit eigenen Kleinkindern oder Kindern im schulpflichtigen Alter die notwendige Zeit, höchstens aber fünf Arbeitstage pro Ereignis,
 3. wenn ein Familienmitglied im Sterben liegt, die notwendige Zeit,
 höchstens aber zwei Arbeitstage,
-f. Tod der Ehegattin oder des Ehegatten, eines Kindes oder der
+
+a.
+b.
+c.
+d.
+e.
+
+26
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
+f.
+
+Tod der Ehegattin oder des Ehegatten, eines Kindes oder der
 Eltern drei Arbeitstage,
 g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen
 und Geschwistern die notwendige Zeit, höchstens aber zwei Arbeitstage,
@@ -1181,18 +1216,10 @@ notwendige Zeit, höchstens aber ein Arbeitstag,
 i. Tod anderer Verwandter oder Dritter die notwendige Zeit zur Teilnahme an der Beerdigung, höchstens aber ein Arbeitstag.
 2 Zur Familie gemäss Abs. 1 werden diejenigen Personen gezählt,
 die zueinander in einem Verhältnis nach Abs. 3 stehen.
-
-26
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 3 Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern,
 Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse sowie für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners und der Lebenspartnerin oder des Lebenspartners,
 solche im Zusammenhang mit der Ehegattin beziehungsweise dem Ehegatten auch für die eingetragene Partnerin oder den eingetragenen
 Partner und die Lebenspartnerin oder den Lebenspartner.
-
 § 93. 1 Für persönliche Angelegenheiten wird wie folgt Urlaub b. Persönliche
 Angelegengewährt:
 heiten
@@ -1213,16 +1240,8 @@ Arbeitstage.
 Zeit gewährt, für die Teilnahme als Delegierte oder Delegierter an
 gesamtschweizerischen Tagungen der betreffenden Organisation die
 notwendige Zeit, pro Kalenderjahr aber höchstens drei Arbeitstage.
-§ 95. 1 Für die Teilnahme an Feuerwehrübungen und Kaderkur- d. Feuerwehr
-sen wird die notwendige Zeit gewährt, pro Kalenderjahr aber höchstens 20 Arbeitstage.
-2 Für Einsätze in Ernstfällen sowie Instruktorinnen und Instruktoren wird die notwendige Zeit gewährt.
-§ 96. 1 Für die leitende, betreuende oder beratende Tätigkeit im e. Verschiedene
-Rahmen ausserschulischer Jugendarbeit in der Landeskirche, in einer Tätigkeiten
-Kirchgemeinde oder in einer kulturellen oder sozialen Organisation
-sowie in Jugend- und Sportkursen, einschliesslich der hierfür notwendigen Aus- und Weiterbildung, wird die notwendige Zeit gewährt, pro
-Kalenderjahr insgesamt aber höchstens fünf Arbeitstage.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 27
 
@@ -1230,6 +1249,19 @@ Kalenderjahr insgesamt aber höchstens fünf Arbeitstage.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+d. Feuerwehr
+
+§ 95. 1 Für die Teilnahme an Feuerwehrübungen und Kaderkursen wird die notwendige Zeit gewährt, pro Kalenderjahr aber höchstens 20 Arbeitstage.
+2 Für Einsätze in Ernstfällen sowie Instruktorinnen und Instruktoren wird die notwendige Zeit gewährt.
+
+e. Verschiedene
+Tätigkeiten
+
+§ 96. 1 Für die leitende, betreuende oder beratende Tätigkeit im
+Rahmen ausserschulischer Jugendarbeit in der Landeskirche, in einer
+Kirchgemeinde oder in einer kulturellen oder sozialen Organisation
+sowie in Jugend- und Sportkursen, einschliesslich der hierfür notwendigen Aus- und Weiterbildung, wird die notwendige Zeit gewährt, pro
+Kalenderjahr insgesamt aber höchstens fünf Arbeitstage.
 2 Funktionärinnen und Funktionären an kirchlichen, kulturellen
 oder sportlichen Anlässen mit kantonaler, eidgenössischer oder internationaler Bedeutung wird die notwendige Zeit gewährt, pro Kalenderjahr aber höchstens zwei Arbeitstage. Für Teilnehmende an solchen
 Anlässen wird die notwendige Zeit bewilligt, pro Kalenderjahr höchstens aber ein Arbeitstag.
@@ -1263,24 +1295,20 @@ Fälle
 § 100. Im Übrigen kann im erforderlichen Umfang Urlaub für weitere Ereignisse und Fälle gewährt werden, insbesondere für die Erholung im Anschluss an eine schwere Krankheit oder einen Unfall sowie
 für die Durchführung besonderer Projekte und Studien.
 
-Unbezahlter
-Urlaub
-
-§ 101. Unbezahlter Urlaub kann gewährt werden, wenn die amtlichen oder dienstlichen Verhältnisse es gestatten.
-
-Zuständigkeit
-
-§ 102. 1 Die Anstellungsinstanz ist zuständig für die Gewährung
-von Urlaub. Sie berücksichtigt dabei die Anliegen von Pfarrerinnen,
-Pfarrern und Angestellten.
-2 Der Kirchenrat nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern vorgängig Rücksprache mit der Kirchenpflege.
-3 In den Fällen von §§ 92–96 ist die Kirchenpflege zuständig.
-
 28
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
+
+§ 101. Unbezahlter Urlaub kann gewährt werden, wenn die amt- Unbezahlter
+Urlaub
+lichen oder dienstlichen Verhältnisse es gestatten.
+§ 102. 1 Die Anstellungsinstanz ist zuständig für die Gewährung Zuständigkeit
+von Urlaub. Sie berücksichtigt dabei die Anliegen von Pfarrerinnen,
+Pfarrern und Angestellten.
+2 Der Kirchenrat nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern vorgängig Rücksprache mit der Kirchenpflege.
+3 In den Fällen von §§ 92–96 ist die Kirchenpflege zuständig.
 
 C. Abordnung
 § 103. 1 Als Abordnung gilt jede Delegation im amtlichen oder Begriff
@@ -1301,21 +1329,25 @@ zwei Wochen vor der Niederkunft angetreten oder mussten sie ihre
 Tätigkeit wegen schwangerschaftsbedingter Beschwerden während der
 letzten zwei Wochen vor der Niederkunft niederlegen, so wird diese
 Zeit an den Mutterschaftsurlaub angerechnet.
-3 Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
-Gesuch der Pfarrerin oder der Angestellten herabgesetzt werden, soweit
-die amtlichen oder dienstlichen Verhältnisse es zulassen. Gewählte Pfarrerinnen treten von ihrem Amt zurück. Sie können auf das reduzierte
-Pensum neu gewählt oder vom Kirchenrat als Stellvertreterin abgeordnet werden.
-§ 105. Pfarrer und Angestellte haben im ersten Lebensjahr des VaterschaftsKindes Anspruch auf einen Monat unbezahlten Urlaub. Beim Fest- urlaub
-legen des Zeitpunkts und der Aufteilung des unbezahlten Urlaubs ist
-auf die amtlichen oder dienstlichen Verhältnisse Rücksicht zu nehmen.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 29
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+3 Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
+Gesuch der Pfarrerin oder der Angestellten herabgesetzt werden, soweit
+die amtlichen oder dienstlichen Verhältnisse es zulassen. Gewählte Pfarrerinnen treten von ihrem Amt zurück. Sie können auf das reduzierte
+Pensum neu gewählt oder vom Kirchenrat als Stellvertreterin abgeordnet werden.
+
+Vaterschaftsurlaub
+
+§ 105. Pfarrer und Angestellte haben im ersten Lebensjahr des
+Kindes Anspruch auf einen Monat unbezahlten Urlaub. Beim Festlegen des Zeitpunkts und der Aufteilung des unbezahlten Urlaubs ist
+auf die amtlichen oder dienstlichen Verhältnisse Rücksicht zu nehmen.
 
 Kündigungsschutz
 
@@ -1355,21 +1387,17 @@ Begriff
 gelten der vereinbarte Lohn gemäss § 56 Abs. 1 PVO zuzüglich der
 ständigen Zulagen mit Lohncharakter.
 
-A. Krankheit und Unfall
-Meldung,
-Arztzeugnis
-
-§ 111. 1 Können Pfarrerinnen, Pfarrer und Angestellte wegen
-Krankheit oder Unfalls ihre amtliche oder dienstliche Tätigkeit nicht
-uneingeschränkt ausüben, so melden sie dies der Anstellungsinstanz so
-rasch als möglich.
-
 30
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+A. Krankheit und Unfall
+§ 111. 1 Können Pfarrerinnen, Pfarrer und Angestellte wegen Meldung,
+Krankheit oder Unfalls ihre amtliche oder dienstliche Tätigkeit nicht Arztzeugnis
+uneingeschränkt ausüben, so melden sie dies der Anstellungsinstanz so
+rasch als möglich.
 2 Dauert die volle oder teilweise Dienstaussetzung länger als eine
 Woche, so reichen Pfarrerinnen, Pfarrer und Angestellte der Anstellungsinstanz binnen angemessener Frist oder auf erstes Verlangen
 hin ein ärztliches Zeugnis ein. Die Anstellungsinstanz kann auch für
@@ -1379,7 +1407,6 @@ Monat, so reichen Pfarrerinnen, Pfarrer und Angestellte jeweils zu
 Beginn der folgenden Monate oder gemäss besonderer Weisung der
 Anstellungsinstanz weitere ärztliche Zeugnisse ein.
 4 In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer informieren gleichzeitig die Kirchenpflege, Pfarrerinnen und Pfarrer in Institutionen sowie Angestellte die vorgesetzte Stelle.
-
 § 112. 1 Die Anstellungsinstanz hält Kontakt mit erkrankten oder Fallbegleitung
 (§ 38 PVO)
 verunfallten Pfarrerinnen, Pfarrern und Angestellten.
@@ -1394,6 +1421,15 @@ grosse Komplexität sowie ein hoher Koordinationsbedarf, wird gesundheitlich bee
 der Regel eine Fallbegleitung angeboten.
 2 Unterstützungshandlungen im Rahmen einer Fallbegleitung bedürfen der ausdrücklichen Einwilligung durch die Pfarrerin, den Pfarrer,
 die Angestellte oder den Angestellten.
+
+1. 1. 14 - 83
+
+31
+
+181.401
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
 3 Eine Fallbegleitung wird nicht angeboten oder eine bestehende
 Fallbegleitung wird abgebrochen, wenn
 a. die gesundheitliche Beeinträchtigung oder die Diagnose eine Wiedereingliederung aus medizinischer Sicht nicht mehr zulässt,
@@ -1401,13 +1437,6 @@ b. die Lohnfortzahlung gemäss § 58 Abs. 1 PVO sowie §§ 115 und 116
 eingestellt worden ist,
 c. eine Hauptbeschäftigung bei einem oder mehreren anderen Arbeitgebenden besteht,
 d. insgesamt ein Beschäftigungsgrad von weniger als 25% besteht.
-1. 1. 12 - 75
-
-31
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 c. Begleitperson
 
@@ -1432,15 +1461,24 @@ Lohnfortzahlung
 PVO)
 a. Grundsatz
 
-§ 115. Dienstaussetzungen wegen Krankheit oder wegen Unfalls
+§ 115. 1 Dienstaussetzungen wegen Krankheit oder wegen Unfalls
 im Sinn des Bundesgesetzes über die Unfallversicherung10 werden hinsichtlich der Lohnzahlung gleich behandelt.
+2 Während der Dauer einer Dienstaussetzung wegen Krankheit
+oder wegen Unfalls bleibt der versicherte Lohn unabhängig vom Grad
+der Arbeitsfähigkeit der erkrankten oder verunfallten Person und von
+einer Lohnkürzung gemäss § 117 unverändert. Vorbehalten bleiben
+eine Änderung des Pensums der betreffenden Stelle, individuelle Lohnerhöhungen und Anpassungen des versicherten Lohns aufgrund der
+massgebenden Bestimmungen des Bundesrechts.12
 
-b. Wiederholte
-Dienstaussetzung, Teilarbeitsfähigkeit
+32
 
-§ 116. 1 Sofern Pfarrerinnen, Pfarrer und Angestellte während
-sechs zusammenhängender Monate wieder ihr volles Pensum geleistet
-haben, werden frühere Dienstaussetzungen wegen Krankheit oder
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
+§ 116. 1 Sofern Pfarrerinnen, Pfarrer und Angestellte während b. Wiederholte
+sechs zusammenhängender Monate wieder ihr volles Pensum geleistet DienstausTeilhaben, werden frühere Dienstaussetzungen wegen Krankheit oder setzung,
+arbeitsfähigkeit
 Unfalls bei einer erneuten Dienstaussetzung für die Lohnfortzahlung
 nicht berücksichtigt.
 2 Dienstaussetzungen, die weniger als sechs Monate auseinanderliegen, werden gesamthaft angerechnet, in der Regel jedoch längstens
@@ -1449,13 +1487,6 @@ bis 18 Monate vor der neuen Dienstaussetzung zurück.
 der Lohnfortzahlung bei Krankheit oder Unfall wieder vollständig
 arbeitsfähig waren, erneut teilweise arbeitsunfähig, so wird ihnen der
 volle Lohn während längstens dreier Monate weiter ausgerichtet.
-
-32
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 § 117. 1 Die Anstellungsinstanz kann den Lohn kürzen, wenn c. Kürzung
 Pfarrerinnen, Pfarrer und Angestellte
 a. einen Unfall oder eine Krankheit absichtlich oder grobfahrlässig
@@ -1474,8 +1505,20 @@ Lohn übersteigen, werden sie den Pfarrerinnen, Pfarrern und Angestellten ausbez
 2 Taggelder der Invalidenversicherung und der Militärversicherung
 während Dienstaussetzungen wegen Krankheit und Unfalls werden
 auf den Lohn angerechnet.
-§ 119. 1 Wird wegen Krankheit oder Unfalls eine Rente der obli- b. Renten
-gatorischen Unfallversicherung, der Invalidenversicherung oder der
+3 Bezieht die erkrankte oder verunfallte Person gemäss § 58 Abs. 2
+PVO Taggelder der Krankentaggeldversicherung oder der obligatorischen Unfallversicherung, so wird der Lohn für die Dauer des Taggeldbezugs auf 80% des bisherigen Lohns festgesetzt.12
+
+1. 1. 14 - 83
+
+33
+
+181.401
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+b. Renten
+
+§ 119. 1 Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der
 Militärversicherung zugesprochen, so ist die Anstellungsinstanz berechtigt, den Lohn, den sie trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet hat, bis zum Betrag der für den entsprechenden
 Zeitraum nachzuzahlenden Rente bei der betreffenden Versicherung
 zurückzufordern.
@@ -1487,14 +1530,6 @@ mit der Anstellungsinstanz zugesprochen, so entscheidet diese im Rahmen der Begr
 der Rente.
 4 Die Rente wird nicht angerechnet, soweit ihr Grund, namentlich
 eine herabgesetzte Leistungsfähigkeit, oder die Notwendigkeit häufiger Arzt- oder Therapiebesuche bei der Festsetzung des Lohns berücksichtigt wurde oder sich nicht auf das Arbeitsverhältnis auswirkt.
-
-1. 1. 12 - 75
-
-33
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 Ansprüche
 gegenüber
@@ -1525,31 +1560,6 @@ der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen
 Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 2 Vom dreizehnten Monat der Arbeitsunfähigkeit an wird der Lohn
 bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
-3 Im Umfang der Leistungen gemäss Abs. 1 und 2 gehen Ansprüche
-der Pfarrerinnen, Pfarrer und Angestellten gegen haftpflichtige Dritte
-auf die Anstellungsinstanz über.
-
-b. Invalidität
-und Tod
-
-§ 123. 1 Übersteigt der Bruttolohn den Höchstbetrag des in der
-obligatorischen Unfallversicherung versicherten Verdienstes, so kann
-die Anstellungsinstanz die von der obligatorischen Unfallversicherung
-festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht
-versicherten Lohn ausrichten.
-2 Komplementärrenten von Einrichtungen der beruflichen Vorsorge
-werden auf die Leistungen gemäss Abs. 1 angerechnet.
-
-c. Nicht
-obligatorisch
-Versicherte
-
-§ 124. Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht
-nach dem Bundesgesetz über die Unfallversicherung10 versichert sind,
-im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufsunfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem
-Bundesgesetz über die Unfallversicherung, wenn die amtliche oder
-dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert
-ist.
 
 34
 
@@ -1557,6 +1567,24 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+3 Im Umfang der Leistungen gemäss Abs. 1 und 2 gehen Ansprüche
+der Pfarrerinnen, Pfarrer und Angestellten gegen haftpflichtige Dritte
+auf die Anstellungsinstanz über.
+
+§ 123. 1 Übersteigt der Bruttolohn den Höchstbetrag des in der b. Invalidität
+obligatorischen Unfallversicherung versicherten Verdienstes, so kann und Tod
+die Anstellungsinstanz die von der obligatorischen Unfallversicherung
+festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht
+versicherten Lohn ausrichten.
+2 Komplementärrenten von Einrichtungen der beruflichen Vorsorge
+werden auf die Leistungen gemäss Abs. 1 angerechnet.
+§ 124. Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht c. Nicht
+nach dem Bundesgesetz über die Unfallversicherung10 versichert sind, obligatorisch
+im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufs- Versicherte
+unfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem
+Bundesgesetz über die Unfallversicherung, wenn die amtliche oder
+dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert
+ist.
 § 125. 1 Der Anstellungsinstanz obliegen namentlich:
 Krankena. Betreuung von Krankentaggeld- und Unfallversicherungen, ins- taggeldund Unfallbesondere der Verkehr mit den Versicherungen,
 versicherung
@@ -1571,21 +1599,8 @@ versichern.
 3 Pfarrerinnen, Pfarrer und Angestellte tragen die Prämien der
 Nichtberufsunfallversicherung und einer Versicherung gemäss Abs. 2
 zur Hälfte.
-4 Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und
-Angestellte eine Krankentaggeldversicherung mit einer Leistungsdauer
-von 730 Tagen, einem Taggeld von 80% des versicherten Lohns und
-einer Wartefrist von mindestens 30 und längstens 90 Tagen ab. Sie legen
-die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen § 100 Abs. 2 PVO fest.
 
-B. Leistungen im Todesfall
-§ 126. 1 Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
-ausgerichtet. Hinterbliebenen von Pfarrerinnen, Pfarrern und Angestellten wird der Lohn auch für die beiden darauf folgenden Monate
-weiter ausgerichtet. Hätte ein befristetes Anstellungsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum
-Zeitpunkt der vorgesehenen Beendigung.
-2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf
-Ausrichtung eines Dienstaltersgeschenks.
-
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 35
 
@@ -1593,6 +1608,22 @@ Ausrichtung eines Dienstaltersgeschenks.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+4 Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und
+Angestellte, die nach dem Bundesgesetz über die Unfallversicherung
+gegen Nichtberufsunfälle versichert sind, eine Krankentaggeldversicherung mit einer Leistungsdauer von 730 Tagen, einem Taggeld von 80%
+des versicherten Lohns und einer Wartefrist von mindestens 30 und
+längstens 90 Tagen ab. Sie legen die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen
+§ 100 Abs. 2 PVO fest.13
+
+B. Leistungen im Todesfall
+Bemessung
+
+§ 126. 1 Im Todesfall wird der Lohn für den Sterbemonat weiter
+ausgerichtet. Hinterbliebenen von Pfarrerinnen, Pfarrern und Angestellten wird der Lohn auch für die beiden darauf folgenden Monate
+weiter ausgerichtet. Hätte ein befristetes Anstellungsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum
+Zeitpunkt der vorgesehenen Beendigung.
+2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf
+Ausrichtung eines Dienstaltersgeschenks.
 3 Die Anstellungsinstanz kann im Einzelfall für Hinterbliebene von
 Pfarrerinnen, Pfarrern und Angestellten, die keiner Einrichtung der
 beruflichen Vorsorge angehört haben, sowie in anderen besonderen
@@ -1606,6 +1637,13 @@ c. die überlebende eingetragene Partnerin oder der überlebende eingetragene Pa
 d. die Partnerin oder der Partner einer eheähnlichen Lebensgemeinschaft der verstorbenen Person, auch unter Personen gleichen Geschlechts, wenn folgende Bedingungen kumulativ erfüllt sind:
 1. beide Partner sind weder verheiratet, noch führen sie eine eingetragene Partnerschaft, noch besteht zwischen ihnen eine nahe
 Verwandtschaft,
+
+36
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 2. die Lebensgemeinschaft mit gemeinsamem Haushalt hat im
 Zeitpunkt des Todesfalls nachweisbar mindestens fünf Jahre
 ununterbrochen bestanden,
@@ -1616,12 +1654,6 @@ verstorbene Person unentgeltlich zu dauernder Pflege und Erziehung aufgenommen h
 1. das 20. Altersjahr noch nicht vollendet haben,
 2. das 25. Altersjahr noch nicht vollendet haben und in der Ausbildung oder wegen körperlicher oder geistiger Gebrechen bis
 zu höchstens einem Drittel erwerbsfähig sind.
-
-36
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
 
 7. Abschnitt: Militär-, Bevölkerungsschutz- und Zivildienst
 § 127. 1 Pfarrerinnen, Pfarrer und Angestellte erhalten während Obligatorischer
@@ -1643,21 +1675,24 @@ oder dienstlichen Verhältnisse solche Dienstleistungen zulassen.
 § 129. 1 Pfarrerinnen, Pfarrer und Angestellte melden bevorste- Meldepflicht,
 hende Militär-, Bevölkerungsschutz-, Rotkreuz- und Zivildienstleistun- Dienstverschiebung
 gen so früh als möglich der Anstellungsinstanz.
-2 Beeinträchtigt die Dienstleistung die Erfüllung des amtlichen oder
-dienstlichen Auftrags erheblich, so haben Pfarrerinnen, Pfarrer und
-Angestellte auf Wunsch der Anstellungsinstanz ein Gesuch um Verschiebung des Dienstes einzureichen.
-§ 130. 1 Die nach den Bestimmungen über den Erwerbsersatz aus- Erwerbsersatz
-gerichtete Entschädigung steht der Anstellungsinstanz zu. Ist der Lohnanspruch von Pfarrerinnen, Pfarrern und Angestellten niedriger als die
-Entschädigung, so wird ihnen der Betrag der Entschädigung ausbezahlt.
-2 Pfarrerinnen, Pfarrer und Angestellte übergeben der Anstellungsinstanz die zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 37
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+2 Beeinträchtigt die Dienstleistung die Erfüllung des amtlichen oder
+dienstlichen Auftrags erheblich, so haben Pfarrerinnen, Pfarrer und
+Angestellte auf Wunsch der Anstellungsinstanz ein Gesuch um Verschiebung des Dienstes einzureichen.
+
+Erwerbsersatz
+
+§ 130. 1 Die nach den Bestimmungen über den Erwerbsersatz ausgerichtete Entschädigung steht der Anstellungsinstanz zu. Ist der Lohnanspruch von Pfarrerinnen, Pfarrern und Angestellten niedriger als die
+Entschädigung, so wird ihnen der Betrag der Entschädigung ausbezahlt.
+2 Pfarrerinnen, Pfarrer und Angestellte übergeben der Anstellungsinstanz die zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
 
 8. Abschnitt: Arbeitszeit
 A. Pfarrerinnen und Pfarrer
@@ -1688,6 +1723,13 @@ Feiertag gelegt werden dürfen,
 c. einen Freisonntag unmittelbar nach der Leistung obligatorischen
 Militär- und Bevölkerungsschutzdienstes, sofern der Dienst ununterbrochen mindestens fünf Tage dauert und erst am vorangehenden
 Freitag endet,
+
+38
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 d. einen Freisonntag unmittelbar nach der Leitung eines Lagers oder
 einer vergleichbaren Veranstaltung im Rahmen der religionspädagogischen Module, sofern diese ununterbrochen mindestens fünf Tage
 dauern und erst am vorangehenden Freitag enden.
@@ -1696,13 +1738,6 @@ Anspruch auf einen Freisonntag bei einer Dienstleistung als Armeeseelsorger von 
 zehn und mehr Tagen pro Kalenderjahr.
 3 Die Kirchenpflege kann weitere Freisonntage gewähren. Der Kirchenrat erlässt Richtlinien.
 4 Die Kosten der Stellvertretung an Freisonntagen trägt die Kirchgemeinde. Vorbehalten bleibt § 88 Abs. 3.
-
-38
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 § 133. Für Arbeitszeit, die über die zeitliche Beanspruchung ge- c. Ausgleich
 mäss § 131 Abs. 2 hinaus geleistet wird, besteht kein Anspruch auf
 Zeitausgleich oder Vergütung.
@@ -1720,21 +1755,22 @@ Freitage in Absprache mit der Anstellungsinstanz fest.
 fallenden Ruhetage gemäss § 135 Abs. 1 in Abzug gebracht.
 5 Einsätze während des Bereitschaftsdienstes gelten als Arbeitszeit.
 6 Die tägliche Sollzeit gemäss § 140 Abs. 2 darf 9 Stunden 36 Minuten nicht überschreiten. Im Übrigen sind §§ 140–146 und 150 anwendbar.
-§ 135. 1 Trifft der Kirchenrat in besonderen Fällen keine abwei- Ruhetage
-chende Regelung, so gelten Neujahrstag, Berchtoldstag, Ostermontag,
+
+1. 1. 14 - 83
+
+39
+
+181.401
+Ruhetage
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+§ 135. 1 Trifft der Kirchenrat in besonderen Fällen keine abweichende Regelung, so gelten Neujahrstag, Berchtoldstag, Ostermontag,
 1. Mai, Pfingstmontag, 1. August und zweiter Weihnachtstag sowie weitere Tage nach örtlichem Gebrauch als zusätzliche ganze oder halbe
 Ruhetage, soweit diese Tage nicht auf einen Sonntag oder einen kirchlichen Feiertag fallen, an dem gemäss Art. 53 der Kirchenordnung
 Gottesdienst zu halten ist.
 2 Zusätzliche ganze oder halbe Ruhetage, die auf einen Samstag
 oder Sonntag sowie bei Pfarrerinnen und Pfarrern mit einem teilzeitlichen Pensum auf einen Tag ausserhalb der abgesprochenen Arbeitstage fallen, werden nicht nachgewährt.
-
-1. 1. 12 - 75
-
-39
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 B. Angestellte
 Grundsätze
@@ -1758,6 +1794,12 @@ und Katecheten
 richtet sich nach der ordnungsgemässen Erfüllung der Unterrichtsverpflichtung im Rahmen der religionspädagogischen Module, nach den
 weiteren Berufspflichten sowie nach der obligatorischen und freiwilligen Fort- und Weiterbildung.
 2 Die Unterrichtsverpflichtung für ein volles Pensum umfasst 28 Wochenlektionen. Eine Lektion dauert 45 Minuten.
+40
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 3 Die Unterrichtsvorbereitung, die Zusammenarbeit in der Kirchgemeinde, mit den Eltern und anderen Erziehungsberechtigten sowie
 mit der Kirchenpflege und die Erledigung administrativer Arbeiten
 finden unabhängig vom Pensum in der unterrichtsfreien Zeit statt und
@@ -1765,12 +1807,6 @@ bilden Bestandteile der Lektionen gemäss Abs. 2.
 4 Die Fort- und Weiterbildung ausserhalb der Unterrichtszeit im
 Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
 5 §§ 136, 139 Abs. 2–4 und 140–151 sind nicht anwendbar.
-
-40
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
 
 § 138. 1 Sofern der Kirchenrat in besonderen Fällen keine abwei- Ruhetage
 chende Regelung trifft, gelten neben den Samstagen und Sonntagen a. Grundsatz
@@ -1793,15 +1829,7 @@ freier Tag zu gewähren. Ausserhalb ihrer Ferien haben sie im Kalenderjahr Anspr
 Feiertag gelegt werden dürfen. Die Anstellungsinstanz kann zusätzliche Freisonntage gewähren.
 5 Die Kosten der Stellvertretung an Freisonntagen gemäss Abs. 4
 trägt die Anstellungsinstanz.
-§ 140. 1 Als Tagesrahmen, innerhalb dessen die Arbeitsleistung Tagesrahmen,
-Sollzeit, Regelzu erbringen ist, gilt die Zeit zwischen 6.00 und 22.00 Uhr.
-arbeitszeit
-2 Sollzeit ist diejenige Arbeitszeit, die gemäss den Bestimmungen
-über die wöchentliche Arbeitszeit und gemäss dem individuellen
-Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche Sollzeit dient zur Berechnung des Arbeitszeitsaldos und darf
-8 Stunden 24 Minuten nicht überschreiten.
-3 Als Regelarbeitszeit gilt die für den Regelfall vereinbarte Aufteilung der wöchentlichen Arbeitszeit.
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 41
 
@@ -1809,6 +1837,16 @@ Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche Soll
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+Tagesrahmen,
+Sollzeit, Regelarbeitszeit
+
+§ 140. 1 Als Tagesrahmen, innerhalb dessen die Arbeitsleistung
+zu erbringen ist, gilt die Zeit zwischen 6.00 und 22.00 Uhr.
+2 Sollzeit ist diejenige Arbeitszeit, die gemäss den Bestimmungen
+über die wöchentliche Arbeitszeit und gemäss dem individuellen
+Beschäftigungsgrad im Durchschnitt pro Woche zu leisten ist. Die tägliche Sollzeit dient zur Berechnung des Arbeitszeitsaldos und darf
+8 Stunden 24 Minuten nicht überschreiten.
+3 Als Regelarbeitszeit gilt die für den Regelfall vereinbarte Aufteilung der wöchentlichen Arbeitszeit.
 4 Die Regelarbeitszeit wird innerhalb des Tagesrahmens unter
 Berücksichtigung der dienstlichen und persönlichen Verhältnisse vereinbart. Die Vereinbarung kann sich auf die tägliche Sollzeit beschränken oder durch feste zeitliche Einteilungen ergänzt werden.
 
@@ -1844,27 +1882,20 @@ Sonntagen und kirchlichen Feiertagen leisten, erfolgt für die an solchen Tagen 
 eine Anrechnung. Die Anstellungsinstanz bezeichnet die betreffenden
 Dienste.
 
-c. Bezahlter
-Urlaub
-
-§ 144. Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsächliche Abwesenheit, höchstens aber die vereinbarte Regelarbeitszeit als
-Arbeitszeit gutgeschrieben. Der bezahlte Urlaub darf den Arbeitszeitsaldo nicht erhöhen.
-
-d. Ausgleich
-
-§ 145. 1 Ein positiver Arbeitszeitsaldo kann stundenweise oder
-durch den Bezug von ganzen und halben Tagen ausgeglichen werden.
-2 Pro Kalenderjahr dürfen insgesamt höchstens 15 ganze Arbeitstage ausgeglichen werden. Der Ausgleichsanspruch besteht bei einem
-teilzeitlichen Pensum anteilmässig.
-
 42
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+§ 144. Bei bezahltem Urlaub gemäss §§ 92–100 wird die tatsäch- c. Bezahlter
+liche Abwesenheit, höchstens aber die vereinbarte Regelarbeitszeit als Urlaub
+Arbeitszeit gutgeschrieben. Der bezahlte Urlaub darf den Arbeitszeitsaldo nicht erhöhen.
+§ 145. 1 Ein positiver Arbeitszeitsaldo kann stundenweise oder d. Ausgleich
+durch den Bezug von ganzen und halben Tagen ausgeglichen werden.
+2 Pro Kalenderjahr dürfen insgesamt höchstens 15 ganze Arbeitstage ausgeglichen werden. Der Ausgleichsanspruch besteht bei einem
+teilzeitlichen Pensum anteilmässig.
 3 Die Anstellungsinstanz kann einen höheren Kompensationsrahmen vorsehen oder diesen nach Massgabe der dienstlichen Verhältnisse einschränken.
-
 § 146. 1 Der Arbeitszeitsaldo ist nach Möglichkeit innerhalb des e. Übertragung,
 Kalenderjahres auszugleichen. Mit dem Jahreswechsel darf ein positi- Ausgleich und
 ver oder negativer Arbeitszeitsaldo im Umfang der Sollzeit von höchs- Vergütung
@@ -1887,15 +1918,8 @@ genehmigen.
 3 Bei Angestellten ab Lohnklasse 15 wird nach Massgabe von Abs. 1
 und 2 geleistete Arbeitszeit im Rahmen des Arbeitszeitsaldos gemäss
 §§ 142 und 143 berücksichtigt.
-§ 148. 1 Überstunden sind durch Gewährung entsprechender Frei- b. Ausgleich
-zeit nach Möglichkeit innerhalb dreier Monate nach ihrer Entstehung
-auszugleichen. Ausserhalb des Tagesrahmens gemäss § 140 Abs. 1 geleistete Überstunden sind so rasch als möglich auszugleichen.
-2 Ist ein Zeitausgleich aufgrund der dienstlichen Verhältnisse nicht
-möglich, werden Überstunden ausnahmsweise vergütet.
-§ 149. 1 Angestellten bis Lohnklasse 11 wird für Überstunden bei c. Zuschlag und
-Zeitausgleich ein Zeitzuschlag und bei Barvergütung ein Geldzuschlag Vergütung
-von 25% gewährt.
-1. 1. 12 - 75
+
+1. 1. 14 - 83
 
 43
 
@@ -1903,6 +1927,19 @@ von 25% gewährt.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+b. Ausgleich
+
+§ 148. 1 Überstunden sind durch Gewährung entsprechender Freizeit nach Möglichkeit innerhalb dreier Monate nach ihrer Entstehung
+auszugleichen. Ausserhalb des Tagesrahmens gemäss § 140 Abs. 1 geleistete Überstunden sind so rasch als möglich auszugleichen.
+2 Ist ein Zeitausgleich aufgrund der dienstlichen Verhältnisse nicht
+möglich, werden Überstunden ausnahmsweise vergütet.
+
+c. Zuschlag und
+Vergütung
+
+§ 149. 1 Angestellten bis Lohnklasse 11 wird für Überstunden bei
+Zeitausgleich ein Zeitzuschlag und bei Barvergütung ein Geldzuschlag
+von 25% gewährt.
 2 Der massgebende Stundenansatz für die Vergütung beträgt bei
 einer wöchentlichen Arbeitszeit von 42 Stunden 1앛2184 des Jahreslohns.
 3 Pro Kalenderjahr werden höchstens 120 Überstunden vergütet.
@@ -1933,19 +1970,17 @@ Im Übrigen werden sie auf den Arbeitszeitsaldo angerechnet.
 des Arbeitsortes eine Entschädigung ausrichten. Der Kirchenrat erlässt
 Empfehlungen über deren Höhe.
 
-Öffnungszeiten
-
-§ 152. 1 Die Kirchenpflegen regeln die Öffnungszeiten der Dienste
-der Kirchgemeinde, der Kirchenrat jene der Gesamtkirchlichen Dienste.
-2 Die Kirchenpflegen und der Kirchenrat können die Dienste der
-Kirchgemeinde beziehungsweise die Gesamtkirchlichen Dienste während allgemeinen Festtagspausen, insbesondere über Weihnacht und
-Neujahr, oder in Ferienzeiten ganz oder teilweise schliessen. Die während solchen Schliessungen ausfallende Arbeitszeit unterliegt grundsätzlich dem Zeitausgleich.
-
 44
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
+
+§ 152. 1 Die Kirchenpflegen regeln die Öffnungszeiten der Dienste Öffnungszeiten
+der Kirchgemeinde, der Kirchenrat jene der Gesamtkirchlichen Dienste.
+2 Die Kirchenpflegen und der Kirchenrat können die Dienste der
+Kirchgemeinde beziehungsweise die Gesamtkirchlichen Dienste während allgemeinen Festtagspausen, insbesondere über Weihnacht und
+Neujahr, oder in Ferienzeiten ganz oder teilweise schliessen. Die während solchen Schliessungen ausfallende Arbeitszeit unterliegt grundsätzlich dem Zeitausgleich.
 
 9. Abschnitt: Fort- und Weiterbildung
 A. Allgemeine Bestimmungen
@@ -1970,21 +2005,25 @@ tätigen Pfarrerinnen und Pfarrern der Kirchenpflege bei Bedarf vorgängig Geleg
 3 Fort- und Weiterbildungen werden in der Regel zwischen der
 Anstellungsinstanz sowie den Pfarrerinnen, Pfarrern und Angestellten
 vorgängig abgesprochen und schriftlich festgehalten.
-§ 156. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Verpflichtung,
-Angestellte zur Fort- oder Weiterbildung verpflichten sowie deren Art Nachweis
-und Weise bestimmen. Der Kirchenrat kann den Besuch bestimmter
-Fort- und Weiterbildungsveranstaltungen für Pfarrerinnen und Pfarrer
-sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst als verbindlich erklären.
-2 Der Nachweis der besuchten Fort- und Weiterbildungen obliegt
-den Pfarrerinnen, Pfarrern und Angestellten.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 45
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+Verpflichtung,
+Nachweis
+
+§ 156. 1 Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und
+Angestellte zur Fort- oder Weiterbildung verpflichten sowie deren Art
+und Weise bestimmen. Der Kirchenrat kann den Besuch bestimmter
+Fort- und Weiterbildungsveranstaltungen für Pfarrerinnen und Pfarrer
+sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst als verbindlich erklären.
+2 Der Nachweis der besuchten Fort- und Weiterbildungen obliegt
+den Pfarrerinnen, Pfarrern und Angestellten.
 
 Zeitpunkt und
 Stellvertretung
@@ -2016,6 +2055,13 @@ b. Ansätze
 
 § 159. 1 Der Kirchenrat erlässt Richtlinien über die Beteiligung
 der Anstellungsinstanz an den Kosten von Fort- und Weiterbildungen.
+
+46
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 2 Die Richtlinien gemäss Abs. 1 regeln insbesondere Tagesansätze
 und Höchstsummen sowie weitere Voraussetzungen einer Kostenbeteiligung der Anstellungsinstanz sowie die von Pfarrerinnen, Pfarrern und
 Angestellten zu erbringenden Eigenleistungen. Sie berücksichtigen die
@@ -2026,12 +2072,6 @@ ganz oder teilweise im Interesse der Anstellungsinstanz liegt.
 Kurskosten. Ein Kurstag entspricht 1앛260 des Jahreslohns.
 4 Die Anstellungsinstanz beteiligt sich gemäss Abs. 2 an den Kosten
 einer Fort- oder Weiterbildung.
-
-46
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
 
 § 160. 1 Beteiligt sich die Anstellungsinstanz an den Kosten einer c. Rückzahlung
 Weiterbildung, die mindestens fünf Tage dauert, so sind Pfarrerinnen,
@@ -2054,7 +2094,17 @@ a. Beginn
 2 Für Pfarrerinnen, Pfarrer und Angestellte, die bereits während
 ihrer Ausbildung bei einer Kirchgemeinde oder der Landeskirche tätig
 sind, entsteht der Anspruch gemäss Abs. 1 ab Beginn des ersten Kalenderjahres nach Abschluss der Ausbildung. Vorbehalten bleibt die Weiterbildung in den ersten Amtsjahren für Pfarrerinnen und Pfarrer.
-§ 163. 1 Pfarrerinnen, Pfarrer und Angestellte sind berechtigt, sich b. Umfang
+
+1. 1. 14 - 83
+
+47
+
+181.401
+b. Umfang
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+§ 163. 1 Pfarrerinnen, Pfarrer und Angestellte sind berechtigt, sich
 innerhalb von jeweils zwei Kalenderjahren während insgesamt 84 Stunden oder zehn Arbeitstagen der Fort- oder Weiterbildung zu widmen.
 Dieser Anspruch ist nicht auf die Folgejahre übertragbar.
 2 Bei Pfarrerinnen, Pfarrern und Angestellten mit einem teilzeitlichen Pensum besteht der Anspruch gemäss Abs. 1 entsprechend ihrem
@@ -2062,15 +2112,6 @@ Beschäftigungsgrad.
 3 Die Fort- oder Weiterbildung gemäss Abs. 1 gilt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern als zeitliche Beanspruchung gemäss § 131 Abs. 2, bei Pfarrerinnen und Pfarrern in Institutionen als Arbeitszeit gemäss § 134 Abs. 2 und bei Angestellten als
 Arbeitszeit gemäss § 136 Abs. 1. Vorbehalten bleibt für Angestellte im
 katechetischen Dienst § 137 Abs. 4.
-
-1. 1. 12 - 75
-
-47
-
-181.401
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
 4 Pfarrerinnen und Pfarrer sowie Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst haben sich alle vier
 Jahre über den Besuch von Fort- und Weiterbildungen auszuweisen,
 die insgesamt mindestens 32 Stunden oder fünf Kurstage umfassen. Sie
@@ -2101,12 +2142,6 @@ a. ein Plan vorliegt, aus dem sich die Inhalte und der zeitliche Ablauf
 des Weiterbildungsurlaubs ergeben,
 b. die Inhalte des Weiterbildungsurlaubs sich auf die Handlungsfelder
 gemäss Art. 29 Abs. 1 der Kirchenordnung beziehen,
-c. die Erfüllung der Fort- und Weiterbildungspflicht gemäss § 163
-Abs. 4 nachgewiesen ist,
-d. das Einverständnis der Kirchenpflege zum beantragten Zeitpunkt
-des Weiterbildungsurlaubs vorliegt.
-3 Der Kirchenrat legt den Zeitpunkt des Weiterbildungsurlaubs in
-Absprache mit der gesuchstellenden Pfarrerin oder dem gesuchstellenden Pfarrer fest. Er nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern bei Bedarf vorgängig Rücksprache mit der Kirchenpflege.
 
 48
 
@@ -2114,6 +2149,12 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+c. die Erfüllung der Fort- und Weiterbildungspflicht gemäss § 163
+Abs. 4 nachgewiesen ist,
+d. das Einverständnis der Kirchenpflege zum beantragten Zeitpunkt
+des Weiterbildungsurlaubs vorliegt.
+3 Der Kirchenrat legt den Zeitpunkt des Weiterbildungsurlaubs in
+Absprache mit der gesuchstellenden Pfarrerin oder dem gesuchstellenden Pfarrer fest. Er nimmt bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern bei Bedarf vorgängig Rücksprache mit der Kirchenpflege.
 § 165. 1 Die Kirchenpflege kann Angestellten im kirchenmusika- Kirchenlischen und diakonischen Dienst auf Gesuch hin einen bezahlten Wei- musikerinnen
 und Kirchenterbildungsurlaub von höchstens zwei Monaten gewähren, wenn sie
 musiker, Soziala. während zwölf Jahren im kirchenmusikalischen oder diakonischen diakoninnen
@@ -2141,15 +2182,8 @@ b. bisher keinen Weiterbildungsurlaub bei einer Mitgliedskirche des
 Schweizerischen Evangelischen Kirchenbunds bezogen haben.
 2 §§ 164 Abs. 2 lit. a und b sowie 165 Abs. 2 und 4 gelten in gleicher
 Weise.
-§ 167. 1 Auf die Gewährung eines Weiterbildungsurlaubs gemäss Gemeinsame
-Bestimmungen
-§§ 80 und 81 PVO besteht kein Anspruch.
-2 Ein Gesuch um Gewährung eines Weiterbildungsurlaubs ist mindestens sechs Monate vor dessen Beginn einzureichen:
-a. von Pfarrerinnen und Pfarrern sowie Angestellten der Gesamtkirchlichen Dienste dem Kirchenrat,
-b. von Angestellten im kirchenmusikalischen und diakonischen Dienst
-der Kirchenpflege.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 49
 
@@ -2157,10 +2191,17 @@ der Kirchenpflege.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
-3
+Gemeinsame
+Bestimmungen
 
-§§ 155 und 156 Abs. 1 gelten sinngemäss.
-Der Kirchenrat bezeichnet Fachpersonen, die Pfarrerinnen, Pfarrer und Angestellte bei der Planung und Durchführung des Weiterbildungsurlaubs begleiten. Die Fachpersonen begutachten Plan und
+§ 167. 1 Auf die Gewährung eines Weiterbildungsurlaubs gemäss
+§§ 80 und 81 PVO besteht kein Anspruch.
+2 Ein Gesuch um Gewährung eines Weiterbildungsurlaubs ist mindestens sechs Monate vor dessen Beginn einzureichen:
+a. von Pfarrerinnen und Pfarrern sowie Angestellten der Gesamtkirchlichen Dienste dem Kirchenrat,
+b. von Angestellten im kirchenmusikalischen und diakonischen Dienst
+der Kirchenpflege.
+3 §§ 155 und 156 Abs. 1 gelten sinngemäss.
+4 Der Kirchenrat bezeichnet Fachpersonen, die Pfarrerinnen, Pfarrer und Angestellte bei der Planung und Durchführung des Weiterbildungsurlaubs begleiten. Die Fachpersonen begutachten Plan und
 Inhalte eines Weiterbildungsurlaubs zuhanden des Kirchenrates beziehungsweise der Kirchenpflege.
 5 Ein Weiterbildungsurlaub beginnt unter Vorbehalt des tageweisen
 Bezugs gemäss § 165 Abs. 4 am ersten Tag eines Monats.
@@ -2169,10 +2210,10 @@ der Stellvertretung.
 7 Während des Weiterbildungsurlaubs wird die Lohnzahlung weitergeführt. Pfarrerinnen, Pfarrern und Angestellten bleiben Rechte
 und Pflichten in Bezug auf das Pfarrhaus, die Pfarrwohnung oder die
 Dienstwohnung gewahrt.
-8 Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen. Sie
-reichen den Bericht der Anstellungsinstanz binnen eines Monats nach
-Abschluss des Weiterbildungsurlaubs ein.
-4
+8 Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der
+Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen.
+Sie reichen den Bericht der Anstellungsinstanz und der Fachperson
+gemäss Abs. 4 binnen eines Monats nach Abschluss des Weiterbildungsurlaubs ein.13
 
 Kosten und
 Spesen
@@ -2181,20 +2222,17 @@ Spesen
 Weiterbildungsurlaub anfallenden Kurskosten und Spesen. Ausgenommen sind die Kosten und Spesen von Fort- und Weiterbildungen gemäss
 § 156 Abs. 1, die im Rahmen des Weiterbildungsurlaubs erfolgen.
 
-C. Verfahren
-Ergänzende
-Bestimmungen
-
-§ 169. Der Kirchenrat regelt unter Vorbehalt von §§ 155–167 die
-Einzelheiten, insbesondere in Bezug auf die Bewilligung von Fort- und
-Weiterbildungen, die Beteiligung an den Kosten und deren Rückzahlung, den Nachweis besuchter Fort- und Weiterbildungen sowie die
-Gewährung und die Durchführung von Weiterbildungsurlauben.
-
 50
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
+
+C. Verfahren
+§ 169. Der Kirchenrat regelt unter Vorbehalt von §§ 155–167 die Ergänzende
+Einzelheiten, insbesondere in Bezug auf die Bewilligung von Fort- und Bestimmungen
+Weiterbildungen, die Beteiligung an den Kosten und deren Rückzahlung, den Nachweis besuchter Fort- und Weiterbildungen sowie die
+Gewährung und die Durchführung von Weiterbildungsurlauben.
 
 10. Abschnitt: Weitere Rechte und Pflichten
 A. Rechte
@@ -2222,20 +2260,21 @@ a. den Angehörigen auf deren Verlangen beim Tod der berechtigten
 Person,
 b. der bisher berechtigten Person bei Nichtwiederwahl oder Auflösung
 des Arbeitsverhältnisses im Interesse der Kirchgemeinde.
-3 Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen
-durch ihre Angestellten. Der Kirchenrat erlässt Bestimmungen über
-die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer
-Kirchgemeinde tätige Pfarrerinnen und Pfarrer. Soweit Kirchenpflegen und Kirchenrat keine Regelung treffen, sind die Bestimmungen
-des «Zürcher Mietvertrages» einschliesslich der Allgemeinen Bedingungen und der Zusatzvereinbarung zum Mietvertrag über ein Einfamilienhaus sowie die Bestimmungen des Obligationenrechts7 über
-die Miete anwendbar.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 51
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+3 Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen
+durch ihre Angestellten. Der Kirchenrat erlässt Bestimmungen über
+die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer
+Kirchgemeinde tätige Pfarrerinnen und Pfarrer. Soweit Kirchenpflegen und Kirchenrat keine Regelung treffen, sind die Bestimmungen
+des «Zürcher Mietvertrages» einschliesslich der Allgemeinen Bedingungen und der Zusatzvereinbarung zum Mietvertrag über ein Einfamilienhaus sowie die Bestimmungen des Obligationenrechts7 über
+die Miete anwendbar.
 
 Betriebliches
 Vorschlagswesen
@@ -2268,28 +2307,23 @@ einem halben Tag pro Woche.
 Ausnahme von Spesenentschädigungen in einem angemessenen Verhältnis zur aufgewendeten Arbeitszeit der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 Die Anstellungsinstanz setzt den abzuliefernden Betrag fest.
 
-Öffentliche
-Ämter
-(§ 96 PVO)
-
-§ 175. 1 Fällt die Ausübung eines öffentlichen Amtes in die Regelarbeitszeit, so kann dafür Arbeitszeit bis zu höchstens einem halben Tag
-pro Woche beansprucht werden. In diesem Umfang besteht keine Pflicht
-zum Ausgleich beanspruchter Arbeitszeit. Die Anstellungsinstanz legt
-die Arbeitszeit, die beansprucht werden darf, mit Pfarrerinnen, Pfarrern
-und Angestellten im Einzelnen fest.
-
 52
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+§ 175. 1 Fällt die Ausübung eines öffentlichen Amtes in die Regel- Öffentliche
+arbeitszeit, so kann dafür Arbeitszeit bis zu höchstens einem halben Tag Ämter
+pro Woche beansprucht werden. In diesem Umfang besteht keine Pflicht (§ 96 PVO)
+zum Ausgleich beanspruchter Arbeitszeit. Die Anstellungsinstanz legt
+die Arbeitszeit, die beansprucht werden darf, mit Pfarrerinnen, Pfarrern
+und Angestellten im Einzelnen fest.
 2 Einkünfte aus einem öffentlichen Amt, dessen Ausübung gemäss
 § 96 Abs. 1 und 3 PVO einer Bewilligung bedarf, sind mit Ausnahme
 von Spesenentschädigungen in einem angemessenen Verhältnis zur
 aufgewendeten Arbeitszeit der Anstellungsinstanz abzuliefern, ausser
 wenn die beanspruchte Arbeitszeit ausgeglichen wird. Die Anstellungsinstanz setzt den abzuliefernden Betrag fest.
-
 § 176. Als begründete Fälle für die Anordnung einer vertrauens- Vertrauensärztliche
 ärztlichen Untersuchung gelten insbesondere:
 Untersuchung
@@ -2312,20 +2346,21 @@ Fotokopien
 2 Fotokopien für private Zwecke sind zu vergüten.
 3 Die Anstellungsinstanz setzt die zu leistenden Vergütungen fest
 und regelt deren Einzug.
-§ 179. 1 Pfarrerinnen, Pfarrer und Angestellte, die für das Par- Parkplätze
-kieren ihres privaten Motorfahrzeuges einen Platz innerhalb einer Liegenschaft der Kirchgemeinde oder der Landeskirche benützen, entrichten dafür in der Regel eine Gebühr. Ausgenommen ist das kurzzeitige
-Parkieren im Zusammenhang mit amtlichen oder dienstlichen Tätigkeiten.
-2 Die Kirchenpflege bei Liegenschaften der Kirchgemeinde und
-der Kirchenrat bei Liegenschaften der Landeskirche setzen die Gebühr
-fest und regeln deren Einzug.
-1. 1. 12 - 75
+
+1. 1. 14 - 83
 
 53
 
 181.401
+Parkplätze
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+§ 179. 1 Pfarrerinnen, Pfarrer und Angestellte, die für das Parkieren ihres privaten Motorfahrzeuges einen Platz innerhalb einer Liegenschaft der Kirchgemeinde oder der Landeskirche benützen, entrichten dafür in der Regel eine Gebühr. Ausgenommen ist das kurzzeitige
+Parkieren im Zusammenhang mit amtlichen oder dienstlichen Tätigkeiten.
+2 Die Kirchenpflege bei Liegenschaften der Kirchgemeinde und
+der Kirchenrat bei Liegenschaften der Landeskirche setzen die Gebühr
+fest und regeln deren Einzug.
 3 Vorbehalten bleibt eine abweichende Regelung der Anstellungsinstanz für Parkplätze in Zusammenhang mit Pfarrhaus, Pfarrwohnung
 und Dienstwohnung.
 
@@ -2347,14 +2382,6 @@ entscheidet:
 a. die Anstellungsinstanz gegenüber Pfarrerinnen, Pfarrern und Angestellten, soweit diese die technische Infrastruktur der Anstellungsinstanz nutzen,
 b. die Kirchenpflege gegenüber in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern, soweit diese die technische Infrastruktur
 der Kirchgemeinde nutzen,
-c. die betreffende Institution gegenüber Pfarrerinnen und Pfarrern in
-Institutionen, soweit diese die technische Infrastruktur der Institution nutzen.
-
-Private Nutzung
-
-§ 181. 1 Nutzen Pfarrerinnen und Pfarrer in Institutionen sowie
-Angestellte Internet, E-Mail und elektronische Kommunikationsplattformen während der Arbeitszeit für private Zwecke, so beschränken
-sie sich dabei auf ein Minimum und halten sich kurz.
 
 54
 
@@ -2362,6 +2389,11 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+c. die betreffende Institution gegenüber Pfarrerinnen und Pfarrern in
+Institutionen, soweit diese die technische Infrastruktur der Institution nutzen.
+§ 181. 1 Nutzen Pfarrerinnen und Pfarrer in Institutionen sowie Private Nutzung
+Angestellte Internet, E-Mail und elektronische Kommunikationsplattformen während der Arbeitszeit für private Zwecke, so beschränken
+sie sich dabei auf ein Minimum und halten sich kurz.
 2 Pfarrerinnen, Pfarrern und Angestellten ist zu privaten Zwecken
 untersagt:
 a. das Ablegen von amtlichen oder dienstlichen E-Mails im Internet
@@ -2371,7 +2403,6 @@ c. das Herunterladen oder Installieren von Spielen sowie von Audiound Videodatei
 3 Abs. 2 lit. b und c gilt für in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer, für Pfarrerinnen und Pfarrer in Institutionen sowie
 Angestellte, soweit sie die technische Infrastruktur der Kirchgemeinde,
 der betreffenden Institution oder der Anstellungsinstanz nutzen.
-
 § 182. 1 Die Anstellungsinstanzen können ergänzende Bestimmun- Ergänzende
 gen erlassen und die private Nutzung von Internet, E-Mail und elekt- Bestimmungen
 ronischen Kommunikationsplattformen weiter einschränken.
@@ -2388,14 +2419,7 @@ E-Mail und elektronischen Kommunikationsplattformen zur Kenntnis
 genommen haben.
 2 Die Bestätigung wird im Personaldossier abgelegt.
 
-B. Missbrauch
-§ 184. 1 Die Anstellungsinstanz kann Berichte erstellen lassen, die Anonyme
-Berichte
-Aufschluss geben über:
-a. die angewählten Internetadressen und elektronischen Kommunikationsplattformen,
-b. soweit möglich den Zeitpunkt und die Anzahl der Zugriffe sowie
-die übertragenen Datenmengen.
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 55
 
@@ -2403,6 +2427,15 @@ die übertragenen Datenmengen.
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+B. Missbrauch
+Anonyme
+Berichte
+
+§ 184. 1 Die Anstellungsinstanz kann Berichte erstellen lassen, die
+Aufschluss geben über:
+a. die angewählten Internetadressen und elektronischen Kommunikationsplattformen,
+b. soweit möglich den Zeitpunkt und die Anzahl der Zugriffe sowie
+die übertragenen Datenmengen.
 2 Die Berichte dürfen keine Rückschlüsse auf einzelne Pfarrerinnen, Pfarrer und Angestellte oder einzelne Arbeitsplätze zulassen.
 
 Personenbezogene
@@ -2438,18 +2471,16 @@ eine Administrativuntersuchung durchgeführt wird. Sie teilt diesen
 ihren Entscheid mit.
 2 Verzichtet die Anstellungsinstanz auf eine Administrativuntersuchung, so vernichtet sie die personenbezogenen Berichte.
 
-Zuständigkeit
-des Kirchenrates
-
-§ 188. Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern sowie bei Pfarrerinnen und Pfarrern in Institutionen, welche die
-technische Infrastruktur der Kirchgemeinde beziehungsweise der Institution nutzen, nimmt der Kirchenrat die Befugnisse gemäss §§ 184–
-187 wahr. Er wird von sich aus oder aufgrund eines Gesuchs der betreffenden Kirchenpflege beziehungsweise Institution tätig.
-
 56
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
+
+§ 188. Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfar- Zuständigkeit
+rern sowie bei Pfarrerinnen und Pfarrern in Institutionen, welche die des Kirchentechnische Infrastruktur der Kirchgemeinde beziehungsweise der Ins- rates
+titution nutzen, nimmt der Kirchenrat die Befugnisse gemäss §§ 184–
+187 wahr. Er wird von sich aus oder aufgrund eines Gesuchs der betreffenden Kirchenpflege beziehungsweise Institution tätig.
 
 12. Abschnitt: Vollzug des Personalrechts
 § 189. Dem Kirchenrat obliegen in Bezug auf den Vollzug des Einheitliche
@@ -2472,23 +2503,25 @@ Pfarrer und Angestellten in personellen Angelegenheiten.
 § 190. Der Kirchenrat kann die Lohnadministration für andere LohnAnstellungsinstanzen übernehmen. Er setzt die von diesen zu leis- administration
 tende Entschädigung fest.
 
-13. Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
-A. Angestellte in den Gemeindediensten
-§ 191. 1 Der Kirchenrat bestimmt für die Angestellten, die in den Aufgaben und
-Diensten gemäss Art. 135–139 der Kirchenordnung tätig sind, die Auf- Anforderungen
-gaben. Er legt die für die Ausübung dieser Dienste nötigen Anfor- (§ 13 PVO)
-derungen fest, welche die Angestellten in fachlicher und persönlicher
-Hinsicht zu erfüllen haben.
-2 Er bezeichnet die Ausbildungen, welche die Angestellten als Voraussetzung für die Zulassung zum kirchenmusikalischen, diakonischen
-und katechetischen Dienst sowie zum Dienst im Sekretariat einer Kirchgemeinde, als Sigristin oder Sigrist sowie als Hauswartin oder Hauswart vorzuweisen haben.
-
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 57
 
 181.401
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+13. Abschnitt: Besondere Bestimmungen für einzelne Personalgruppen
+A. Angestellte in den Gemeindediensten
+Aufgaben und
+Anforderungen
+(§ 13 PVO)
+
+§ 191. 1 Der Kirchenrat bestimmt für die Angestellten, die in den
+Diensten gemäss Art. 135–139 der Kirchenordnung tätig sind, die Aufgaben. Er legt die für die Ausübung dieser Dienste nötigen Anforderungen fest, welche die Angestellten in fachlicher und persönlicher
+Hinsicht zu erfüllen haben.
+2 Er bezeichnet die Ausbildungen, welche die Angestellten als Voraussetzung für die Zulassung zum kirchenmusikalischen, diakonischen
+und katechetischen Dienst sowie zum Dienst im Sekretariat einer Kirchgemeinde, als Sigristin oder Sigrist sowie als Hauswartin oder Hauswart vorzuweisen haben.
 
 B. Besondere Anstellungsverhältnisse
 Aushilfen
@@ -2519,27 +2552,23 @@ Gastwirtschaftsbetriebe
 § 195. Kirchgemeinden, die über einen Gastwirtschaftsbetrieb verfügen, können die im Gastwirtschaftsbereich tätigen Angestellten
 hinsichtlich Beginn und Beendigung des Arbeitsverhältnisses, Lohn,
 Arbeitszeit und Freizeit den Bestimmungen des Landes-Gesamtarbeitsvertrages für das Gastgewerbe unterstellen.
-
-14. Abschnitt: Übergangs- und Schlussbestimmungen
-Anpassungen
-a. Bestehende
-Arbeitsverhältnisse
-
-§ 196. 1 Die Anstellungsinstanzen ersetzen bestehende Arbeitsverträge durch Anstellungsverfügungen und -beschlüsse gemäss § 18
-PVO. Vorbehalten bleibt § 14.
-2 Sie passen bestehende Anstellungsverfügungen und -beschlüsse
-an die Personalverordnung und diese Verordnung an.
-3 Die Anpassungen gemäss Abs. 1 und 2 haben binnen eines Jahres
-ab Inkrafttreten dieser Verordnung zu erfolgen. Für die Anpassung
-der Löhne an die Personalverordnung und diese Verordnung gilt die
-nämliche Frist. Vorbehalten bleiben §§ 107 Abs. 2 und 108 PVO.
-
 58
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 181.401
 
+14. Abschnitt: Übergangs- und Schlussbestimmungen
+§ 196. 1 Die Anstellungsinstanzen ersetzen bestehende Arbeits- Anpassungen
+verträge durch Anstellungsverfügungen und -beschlüsse gemäss § 18 a. Bestehende
+ArbeitsverhältPVO. Vorbehalten bleibt § 14.
+nisse
+2 Sie passen bestehende Anstellungsverfügungen und -beschlüsse
+an die Personalverordnung und diese Verordnung an.
+3 Die Anpassungen gemäss Abs. 1 und 2 haben binnen eines Jahres
+ab Inkrafttreten dieser Verordnung zu erfolgen. Für die Anpassung
+der Löhne an die Personalverordnung und diese Verordnung gilt die
+nämliche Frist. Vorbehalten bleiben §§ 107 Abs. 2 und 108 PVO.
 § 197. Die Anstellungsinstanzen passen bestehende Personal- b. Personalakten und Personaldossiers binnen dreier Jahre ab Inkrafttreten dieser dossiers
 Verordnung an die Bestimmungen gemäss §§ 32 und 33 an.
 § 198. Mit dem Inkrafttreten dieser Verordnung werden aufge- Aufhebung bisherigen Rechts
@@ -2559,11 +2588,21 @@ f. Richtlinien, Weisungen und Beschlüsse des Kirchenrates, der Kirchgemeinden u
 vom 26. Juni 20026,
 b. § 41 der Verordnung über die religionspädagogischen Angebote
 vom 30. Januar 20083.
-§ 200. Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+1. 1. 14 - 83
+
+59
+
+181.401
+§ 200.
 
 Inkrafttreten
 
 1
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 OS 66, 680; Begründung siehe ABl 2011, 2129.
 LS 181.10.
@@ -2576,15 +2615,17 @@ LS 181.10.
 9 SR 822.11; Art. 35 ff.
 10 SR 832.20.
 11 SR 834.1.
+12 Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
+Kraft seit 1. Januar 2014.
+13 Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
+Kraft seit 1. Januar 2014.
 2
 
-1. 1. 12 - 75
-
-59
-
-181.401
+60
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
 
 Anhang 1: Einreihungsplan
 Klasse 1
@@ -2621,17 +2662,20 @@ Sekretär/in
 Sigrist/in
 Sigrist/in mbA
 
-60
+1. 1. 14 - 83
 
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
+61
 
 181.401
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
 Klasse 7
 Betriebsangestellte/r mbA
 Chorleiter/in
 Hauswart/in
 Hauswart/in mbA
+Mitarbeiter/in Diakonie12
 Mitarbeiter/in Katechetik
 Organist/in
 Sachbearbeiter/in
@@ -2643,6 +2687,7 @@ Betriebsangestellte/r mbA
 Chorleiter/in
 Hauswart/in mbA
 Katechet/in in Ausbildung
+Mitarbeiter/in Diakonie12
 Mitarbeiter/in Katechetik
 Organist/in
 Sachbearbeiter/in
@@ -2658,39 +2703,40 @@ Polygraf/in
 Sachbearbeiter/in
 Sozialarbeiter/in HF
 Sozialdiakon/in HF
-Klasse 10
-Administrative/r Leiter/in
-Chorleiter/in mbA
-Erwachsenenbildner/in HF
-Katechet/in
-Organist/in mbA
-Polygraf/in
-Sekretariatsleiter/in
-Sozialarbeiter/in HF
 
-1. 1. 12 - 75
-
-61
-
-181.401
+62
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
+181.401
+
+Klasse 1013
+Administrative/r Leiter/in
+Chorleiter/in
+Erwachsenenbildner/in HF
+Katechet/in
+Organist/in
+Polygraf/in
+Sekretariatsleiter/in
+Sozialarbeiter/in HF
 Sozialdiakon/in FH
 Sozialdiakon/in HF
 Stabsmitarbeiter/in
 Klasse 11
 Administrative/r Leiter/in
 Betriebsleiter/in
+Chorleiter/in12
 Chorleiter/in mbA
 Erwachsenenbildner/in FH
 Katechet/in
 Kirchgemeindeverwalter/in
+Organist/in12
 Organist/in mbA
 Polygraf/in mbA
 Sekretariatsleiter/in
 Sozialarbeiter/in FH
 Sozialdiakon/in FH
+Sozialdiakon/in HF12
 Stabsmitarbeiter/in
 Klasse 12
 Betriebsleiter/in
@@ -2705,6 +2751,15 @@ Sozialarbeiter/in FH
 Sozialdiakon/in FH
 Sozialdiakon/in mbA
 Stabsmitarbeiter/in
+
+1. 1. 14 - 83
+
+63
+
+181.401
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
 Klasse 13
 Betriebsleiter/in
 Chorleiter/in mbA
@@ -2714,13 +2769,6 @@ Organist/in mbA
 Sozialarbeiter/in mbA
 Sozialdiakon/in mbA
 Stabsmitarbeiter/in
-
-62
-
-VVO zur Personalverordnung der Evang.-ref. Landeskirche
-
-181.401
-
 Klasse 14
 Betriebsleiter/in mbA
 Erwachsenenbildner/in mbA
@@ -2750,6 +2798,13 @@ Bereichsleiter/in
 Gemeindepfarrer/in
 Geschäftsleiter/in
 Pfarrer/in in Institutionen
+
+64
+
+VVO zur Personalverordnung der Evang.-ref. Landeskirche
+
+181.401
+
 Klasse 18
 Abteilungsleiter/in
 Geschäftsleiter/in
@@ -2758,9 +2813,10 @@ Kirchenratsschreiber/in
 Mitglied des Kirchenrates
 Klasse 21
 Kirchenratspräsident/in
-1. 1. 12 - 75
 
-63
+1. 1. 14 - 83
+
+65
 
 181.401
 
@@ -3633,7 +3689,7 @@ AS
 
 73 482
 
-64
+66
 
 94 736 100 083 106 007
 
@@ -3946,9 +4002,9 @@ AS
 
 93 601 100 067 107 078 113 897 122 087 130 907 140 382 150 544
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
-65
+67
 
 181.401
 
@@ -4132,4 +4188,4 @@ LK
 118 098
 116 698
 
-66
+68
