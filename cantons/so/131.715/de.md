@@ -1,18 +1,18 @@
 ---
 jurisdiction: "SO"
 number: "131.715"
-title: "Steuerungsgrössen im direkten Finanzausgleich für das Jahr 2013"
+title: "Steuerungsgrössen im direkten Finanzausgleich für das Jahr 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/79385/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/79387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15990"
 format: "pdf"
 ---
 
 131.715
 Steuerungsgrössen im direkten
-Finanzausgleich für das Jahr 2013
-Vom 4. September 2012 (Stand 1. Januar 2013)
+Finanzausgleich für das Jahr 2014*
+Vom 4. September 2012 (Stand 1. Januar 2014)
 
 gestützt auf die §§ 5, 12, 14, 16, 17, 35 und 77 des Finanzausgleichsgeset zes vom 2. Dezember 1984 1)nach Kenntnisnahme von Bericht und Antrag
 des Regierungsrates vom 14. Juli 19872)
@@ -26,11 +26,10 @@ die Städte beträgt 0.35 und jenes (g_2S) des Steuerkraftindexes 0.65;
 b)
 Der Grenzindex (GI), errechnet aus dem Steuerbedarfsindex von 135
 und dem Steuerkraftindex von 100, liegt bei 111 Indexpunkten;
-c)
-Die maximale Entlastung erfolgt von 345 (FI_max) auf 199,712
+c)*
+Die maximale Entlastung erfolgt von 345 (FI_max) auf 198,338
 (FIO_max) Indexpunkte;
-d)
-Die maximale Belastung erfolgt von 106 (FI_min) auf 106,333
+d)* Die maximale Belastung erfolgt von 106 (FI_min) auf 106,347
 (FIU_min) Indexpunkte;
 e)
 Der Verstärkungsfaktor (v) beträgt 1.10;
@@ -61,3 +60,61 @@ KRV 1987, S. 934.
 GS 2012, 58
 
 1
+
+131.715
+* Änderungstabelle - Nach Beschluss
+Beschluss
+28.08.2013
+28.08.2013
+28.08.2013
+
+2
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlasstitel
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
+
+Änderung
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013, 38
+GS 2013, 38
+GS 2013, 38
+
+131.715
+* Änderungstabelle - Nach Artikel
+Element
+Erlasstitel
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
+
+Beschluss
+28.08.2013
+28.08.2013
+28.08.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013, 38
+GS 2013, 38
+GS 2013, 38
+
+3
