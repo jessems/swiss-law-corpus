@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/177272/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/177273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -47,15 +47,16 @@ Art. 11(173)
 Chapitre I(26) Centimes additionnels communaux
 Art. 11A(138) Part privilégiée : échelle des taux
 Le taux de la part privilégiée est déterminé en fonction de l’échelle suivante :
-Indice de capacité financière
-
+Indice de capacité
+Part
+Indice de capacité
+Part
+financière
+privilégiée
+financière
+privilégiée
 150 points et plus
 
-Part
-Indice de capacité financière
-Part
-privilégiée
-privilégiée
 20%
 
 moins de
@@ -291,49 +292,49 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(231) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2013 :
+Art. 11C(234) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2014 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-78%
+73%
 
 2. Anières
 
 26% 25. Hermance
 
-48%
+46%
 
 3. Avully
 
 80% 26. Jussy
 
-57%
+52%
 
 4. Avusy
 
 80% 27. Laconnex
 
-71%
+67%
 
 5. Bardonnex
 
 75% 28. Lancy
 
-58%
+56%
 
 6. Bellevue
 
-54% 29. Meinier
+50% 29. Meinier
 
-61%
+68%
 
 7. Bernex
 
 80% 30. Meyrin
 
-31%
+32%
 
 8. Carouge
 
@@ -343,7 +344,7 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 9. Cartigny
 
-62% 32. Perly-Certoux
+65% 32. Perly-Certoux
 
 57%
 
@@ -351,27 +352,27 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 27% 33. Plan-les-Ouates
 
-26%
+21%
 
 11. Chancy
 
 80% 34. Pregny-Chambésy 20%
 
-12. Chêne-Bougeries 27% 35. Presinge
+12. Chêne-Bougeries 26% 35. Presinge
 
-46%
+41%
 
 13. Chêne-Bourg
 
-70% 36. Puplinge
+69% 36. Puplinge
 
-78%
+77%
 
 14. Choulex
 
-55% 37. Russin
+57% 37. Russin
 
-73%
+68%
 
 15. Collex-Bossy
 
@@ -379,7 +380,7 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 27%
 
-16. Collonge-Bellerive 25% 39. Soral
+16. Collonge-Bellerive 20% 39. Soral
 
 80%
 
@@ -387,23 +388,23 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-55%
+52%
 
 18. Confignon
 
 78% 41. Troinex
 
-50%
+62%
 
 19. Corsier
 
-29% 42. Vandœuvres
+28% 42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-76% 43. Vernier
+79% 43. Vernier
 
 80%
 
@@ -417,26 +418,29 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-38%
+40%
 
-23. Grand-Saconnex 48%
+23. Grand-Saconnex 45%
 
-Art. 12(231) Péréquation centimes additionnels 2013
-Le nombre de centimes additionnels à percevoir en 2013 au profit du fonds de péréquation financière intercommunale est de 44,0. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(234) Péréquation centimes additionnels 2014
+Le nombre de centimes additionnels à percevoir en 2014 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
 Art. 12A(26) Coefficients applicables au chiffre des affaires
 1 Les coefficients sur le chiffre des affaires sont les suivants :
 N°
-1.
 
 Groupes professionnels
-a) location de locaux meublés, sous-location et affermage de locaux (meublés et non meublés)
+
+1.
+
+a) location de locaux meublés, sous-location et affermage de locaux
+(meublés et non meublés)
 b) (203)
 
-Chiffre des affaires (‰)
-
+Chiffre des
+affaires (‰)
 4,9(221)
 
 c) location, sous-location et affermage d’emplacements publicitaires
@@ -453,21 +457,22 @@ b) s/chiffre d’affaires
 
 0,1(227)
 
-4. (213)
-5. Agences de presse
-
-1,0(221)
-
-6. (213)
 7. Appareils et fournitures médicales
-8. Architectes et géomètres
-9. Armuriers, articles de chasse et de pêche
-10. Artistes, journalistes, écrivains
 
 1,0(227)
-2,3(221)
-0,4(221)
-0,7(221)
+
+8. Architectes et géomètres
+
+2,9(235)
+
+4. (213)
+5. (235)
+6. (213)
+
+9. (235)
+10. Journalistes et écrivains
+
+0,2(235)
 
 11. Assurances
 agents, experts en sinistre :
@@ -481,32 +486,32 @@ b) s/primes brutes d’assurance et autres produits
 1,5(221)
 
 c) (221)
-12. Automobiles
-a) exploitation de garages, importateurs et distributeurs, accessoires, équipements électriques et pièces détachées 0,3(221)
+12. Véhicules
+a) exploitation de garages, importation et distribution, accessoires,
+équipements électriques et pièces détachées
 b) parkings
 
-6,0(207)
+0,2
+6,0(235)
 
 13. (221)
 14. Avocats, huissiers, notaires et conseillers juridiques
 
 6,0(213)
 
-15. Banques, sociétés financières et gérants de fortunes
+15. Banques, sociétés financières, gérants de fortune, bureaux de change et
+intermédiaires financiers
 a) s/intérêts actifs
 
-1,6(221)
+1,6
 
 b) s/commissions et autres produits
-
-6,0(213)
-
 16. Bars, dancings et discothèques
-17. Bateaux, matériel lacustre et chantiers navals
 
-1,1(221)
-0,3(227)
+6,0(235)
+0,6(235)
 
+17. (235)
 18. (221)
 19. (142)
 20. Blanchisseries, teintureries et salons-lavoirs
@@ -529,15 +534,15 @@ a) de personnel fixe et temporaire
 
 b) (207)
 c) gain sur transfert de personnes physiques
-28. Bureaux de change
-29. Cafés, restaurants
 
 5,5(197)
-4,0(210)
-0,6(221)
+
+28. (235)
+29. Cafés, restaurants
+
+0,8(235)
 
 30. (213)
-
 31. Transports locaux
 a) camionnages, déménagements
 
@@ -563,45 +568,61 @@ c) ambulances
 35. (108)
 36. (108)
 37. Chauffage et climatisation
+
+0,8(235)
+
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
 
-0,5(221)
-1,2(221)
+1,9(235)
 
 39. Chenils, pensions pour animaux, zoos
+
+0,6(235)
+
 40. Laboratoires d’analyses
 
-1,2(221)
 1,9(227)
 
 41. (124)
 42. Cinémas
-43. Cliniques
-44. Combustibles solides et liquides, esssence (détail)
 
 2,1(227)
-1,8(221)
-0,1(221)
 
-45. (213)
+43. Cliniques
+
+2,1(235)
+
+44. Combustibles solides et liquides, énergie (détail)
+
+0,1(235)
+
+45. Produits pétroliers et autres énergies : importateurs, grossistes et réseaux de
+distribution
+
+0,3(235)
+
 46. Comptables et fiduciaires
-47. Commissaires-priseurs
 
 1,8(227)
-4,8(221)
+
+47. Commissaires-priseurs
+
+6,0(235)
 
 48. (108)
 49. Coutelleries, articles de ménage
-50. Couvreurs
-51. Cuirs et peaux (fabrication d’articles et vente en gros)
-52. Cycles et motos
-53. Travaux de secrétariat, traductions et bureaux d'adresses
 
 0,3(207)
-0,4(221)
-0,4(221)
-0,6(227)
-1,2(232)
+
+50. (235)
+51. Artisanat : bois, poterie, céramique, etc.
+
+0,6(235)
+
+52. (235)
+53. Travaux de secrétariat, traductions et bureaux d'adresses
+
+1,6(235)
 
 54. (108)
 55. Produits exotiques et matières premières (commerces de gros)
@@ -613,16 +634,20 @@ c) ambulances
 58. (221)
 59. Droits d’auteur
 
-1,2(221)
+0,6(235)
 
 60. (108)
 61. Ecoles privées
+
+0,9(235)
+
 62. Editions, livres, journaux (fabrication et vente)
+
+0,5(221)
+
 63. Electricité
 a) installation et détail, appareils électroménagers
 
-0,8(221)
-0,5(221)
 0,7(221)
 
 b) fabrication et gros
@@ -633,13 +658,12 @@ c) centrales de production
 
 1,7(183)
 
-64. Entrepreneurs
-a) génie civil, maçonnerie, carrelage, gypserie-peinture
-b) entreprise générale
+64. Entrepreneurs : entreprise générale, génie civil, maçonnerie, carrelage, gypseriepeinture
+
+0,6(235)
+
 65. Entreprises de garde et de police
 
-0,5(221)
-0,2(221)
 0,5(221)
 
 66. Produits alimentaires
@@ -652,17 +676,23 @@ b) vente en gros
 0,6(221)
 
 67. (221)
-68. Ferblanterie et installations sanitaires
+68. Ferblanterie, installations sanitaires et couvreurs
 a) détail et installation
 b) gros
+
+0,8
+1,7(235)
+
 69. Films (producteurs et distributeurs)
+
+0,7(235)
+
 70. Fleuristes (fleurs naturelles et artificielles)
+
+0,4(221)
+
 71. Fourrures
 
-0,5(221)
-1,6(213)
-1,4(221)
-0,4(221)
 0,5(221)
 
 72. (213)
@@ -671,96 +701,145 @@ b) gros
 75. (108)
 76. Habillement
 a) détail
-b) fabrication et gros
 
 2,1(221)
+
+b) fabrication et gros
+
 0,7(221)
 
-77. (221)
 78. Horlogerie, bijouterie, orfèvrerie (détail)
-79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
-80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 
 1,2(221)
+
+79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
+
 1,7(221)
+
+80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
+
 0,4(227)
 
 81. Hôtels
 
 1,6(221)
 
+77. (221)
+
 82. (213)
 83. (213)
 84. (133)
 85. Imprimerie, arts graphiques et divers
-86. Industries métallurgiques
-87. Ingénieurs, agents de brevets, bureaux techniques et géologues
 
 0,6(221)
+
+86. Industries métallurgiques
+
 0,6(225)
+
+87. Ingénieurs, agents de brevets, bureaux techniques et géologues
+
 1,2(232)
 
 88. (114)
 89. Instituts d'éducation physique, fitness
-90. Jeux automatiques, salons de jeux
-91. Jouets, articles de bazars
 
 1,4(232)
+
+90. Jeux automatiques, salons de jeux
+
 0,4(232)
+
+91. Jouets, articles de bazars
+
 1,0(225)
 
 92. (213)
 93. Location de matériels divers
-94. Matériel de bureau et informatique (vente, location et entretien)
-95. Magasins d’assortiments et grands magasins
-96. Marbriers, tailleurs de pierre
-97.
-
-Prestations de services en matière informatique (conseil, analyse et programmation)
-
-98. Matériaux de construction (fabriques et vente en gros)
-99. Techniciens-dentistes, prothèses dentaires
-100. Médecins et professions assimilées
-101. Meubles (fabrication et vente)
-102. Meubles et objets d’occasion, entreprises de récupération
-103. Minoteries
-104. Musique (magasins spécialisés et production)
-105. Nettoyage, imprégnation de sols et désinfection
 
 1,8(225)
+
+94. Matériel de bureau et informatique (vente, location et entretien)
+
 0,3(232)
+
+95. Magasins d’assortiments et grands magasins
+
 0,7(225)
+
+96. Marbriers, tailleurs de pierre
+
 0,6(225)
+
+97. Prestations de services en matière informatique (conseil, analyse et
+programmation)
+
 1,2(225)
+
+98. Matériaux de construction (fabriques et vente en gros)
+
 0,9(232)
+
+99. Techniciens-dentistes, prothèses dentaires
+
 2,0(225)
+
+100. Médecins et professions assimilées
+
 5,8(225)
+
+101. Meubles (fabrication et vente)
+
 0,7(225)
+
+102. Meubles et objets d’occasion, entreprises de récupération
+
 0,7(232)
+
+103. Minoteries
+
 0,8(205)
+
+104. Musique (magasins spécialisés et production)
+
 1,0(225)
+
+105. Nettoyage, imprégnation de sols et désinfection
+
 0,9(232)
 
 106. (108)
 107. Casinos
-108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
+
+108. Antiquaires, galeries de tableaux et d’objets d’art
+
 0,9(232)
 
 109. (213)
 110. Vente d’animaux et produits y relatifs
-111. Opticiens, acousticiens
-112. Optique (fabriques et commerce de gros)
-113. Outillage, fournitures industrielles et peintures, quincailleries
-114. Papeteries
-115. Papiers et cartonnage (fabriques et commerce de gros)
 
 0,3(225)
+
+111. Opticiens, acousticiens
+
 1,3(225)
+
+112. Optique (fabriques et commerce de gros)
+
 1,4(225)
+
+113. Outillage, fournitures industrielles et peintures, quincailleries
+
 0,8(225)
+
+114. Papeteries
+
 0,6(186)
+
+115. Papiers et cartonnage (fabriques et commerce de gros)
+
 0,9(225)
 
 116. (114)
@@ -776,19 +855,19 @@ Prestations de services en matière informatique (conseil, analyse et programmat
 
 121. (114)
 122. Pharmacies
-123.
-
-124. Photographes et laboratoires de développement
-125. Pierres précieuses, pierres artificielles et industrielles (en gros)
-126. (225)
 
 0,7(232)
 
-(225)
+123. (225)
+124. Photographes et laboratoires de développement
 
 1,7(225)
+
+125. Pierres précieuses, pierres artificielles et industrielles (en gros)
+
 0,4(225)
 
+126. (225)
 127. (213)
 128. Pompes funèbres
 
@@ -796,12 +875,12 @@ Prestations de services en matière informatique (conseil, analyse et programmat
 
 129. (213)
 130. (213)
-131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et grossistes)
-132. Produits pétroliers : importateurs, grossistes et réseaux de distribution
+131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et
+grossistes)
 
 1,7(225)
-0,3(225)
 
+132. (235)
 133. (133)
 134. Professions paramédicales
 a) physiothérapeutes
@@ -813,62 +892,89 @@ b) autres
 2,1(225)
 
 135. Psychologues et professions assimilées
-136. Publicité
-a) agences de publicité, communication et conception
-b) entreprises de publicité et d’affichage s/chiffres d’affaires
 
 5,0(225)
+
+136. Publicité
+a) agences de publicité, communication et conception
+
 0,7(232)
+
+b) entreprises de publicité et d’affichage s/chiffres d’affaires
+
 1,0(232)
 
 c) (225)
 137. (114)
 138. Appareils et supports audio et visuels
-139. Ramoneurs
-140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
 0,4(232)
+
+139. Ramoneurs
+
 4,1(225)
+
+140. Régies et agences immobilières (s/commissions de régie et honoraires)
+
 1,1(225)
 
 141. (108)
 142. (114)
-143. Renseignements, conseils commerciaux
-et autres services
-144. Achats et ventes à l’étranger
-145. Sables et graviers (en gros)
-146. Salons de coiffure, instituts de beauté et de bien-être
-147. Serrureries et constructions métalliques
-148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
+143. Renseignements, conseils commerciaux et autres services
 
 1,6(216)
+
+144. Achats et ventes à l’étranger
+
 0,2(225)
+
+145. Sables et graviers (en gros)
+
 1,7(232)
+
+146. Salons de coiffure, instituts de beauté et de bien-être
+
 0,5(225)
+
+147. Serrureries et constructions métalliques
+
 0,8(232)
+
+148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
+
 3,0(232)
 
 149. (155)
 150.
 
 a) sociétés de service, bureaux de liaison
-b) société de base
-
-151. Sport (articles de sport)
 
 3,0(216)
+
+b) société de base
+
 2,0(180)
-0,4(225)
+
+151. Articles de sport, de chasse et de pêche, armuriers
+
+0,4(235)
 
 152. (114)
 153. Tabac (grossistes et manufactures)
-154. Kiosques, tabacs-journaux
-155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de revêtements de sols
-156. Tapis
 
 0,5(225)
+
+154. Kiosques, tabacs-journaux
+
 0,6(225)
+
+155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de
+revêtements de sols
+
 0,7(216)
+
+156. Tapis
+
 2,9(225)
 
 157. Téléphonie : fixe, mobile et connexion Internet
@@ -887,13 +993,19 @@ b) s/commissions et honoraires
 
 161. (108)
 162. Transports aériens
-163. Transports internationaux, transitaires et déclarants en douane
-164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
-165. Treillageurs, stores et clôtures
 
 0,8(232)
+
+163. Transports internationaux, transitaires et déclarants en douane
+
 1,0(232)
+
+164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
+
 0,6(225)
+
+165. Treillageurs, stores et clôtures
+
 0,4(232)
 
 166. (108)
@@ -911,6 +1023,7 @@ production, cette part est taxée au taux des ventes au détail si un tel taux e
 5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (108)
 6 Les intérêts des placements effectués par les entreprises qui n’ont pas une vocation financière sont imposés selon le coefficient applicable aux « intérêts actifs ». (164)
 Art. 12B(119) Intensité de rendement
+
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes suivants sont appliqués :
 a) les charges fiscales directes et indirectes, les charges financières, sauf celles des entreprises à caractère financier, les amortissements et la constitution de provisions non
 justifiés par l’usage commercial, ne sont pas des charges retenues pour la détermination du résultat net d’exploitation;(216)
@@ -984,6 +1097,7 @@ la délivrance du signe distinctif.
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
 Le département de la sécurité (229), soit pour lui l’office cantonal des véhicules (233), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
+
 remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
@@ -1047,7 +1161,6 @@ Tout changement apporté à un bateau de nature à entraîner une modification d
 Art. 45A(218)
 
 Chapitre IV(125)
-
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1057,6 +1170,7 @@ de sûreté contre l’incendie, est fixé à 0,05‰; soit 5 centimes par mille
 
 Chapitre VI Dispositions finales et transitoires
 Art. 59 Clause abrogatoire
+
 Sont abrogés les arrêtés et règlements suivants dont le texte est incorporé dans le présent règlement :
 1° règlement concernant la taxe imposée aux personnes domiciliées à l’étranger et travaillant sur le territoire genevois, du 22 novembre 1955;
 2° arrêté concernant la taxe imposée aux personnes domiciliées à l’étranger, autres que les frontaliers, et travaillant temporairement sur territoire genevois, du 21 octobre 1947;
@@ -1638,9 +1752,15 @@ a. : 12A/1 (n° : 123, 126, 136c)
 232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94, 98, 102, 105, 108, 122, 136a, 136b, 138, 145, 147, 148, 162, 163, 165);
 a. : 12A/1 (n° : 119)
 233. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 32/7b, 36/2, 40, 45)
+234. n.t. : 11C, 12
+235. n. : 12A/1 (n° : 45);
+n.t. : 12A/1 (n° : 8, 10, 12, 15, 16, 29, 37, 38, 39, 43, 44, 47, 51, 53, 59, 61, 64, 68, 69, 151);
+a. : 12A/1 (n° : 5, 9, 17, 28, 50, 52, 132)
 
 03.09.2012 03.09.2012
 07.11.2012 14.11.2012
 28.11.2012 01.01.2013
 19.12.2012 01.01.2013
 04.03.2013 04.03.2013
+04.12.2013 01.01.2014
+18.12.2013 01.01.2014
