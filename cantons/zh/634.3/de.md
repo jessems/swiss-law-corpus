@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.3"
 title: "Verordnung über die Durchführung der pauschalen Steueranrechnung"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/634.3-070.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/634.3-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22417"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Der Antrag auf Steueranrechnung ist bei der Steuerverwaltung desjenigen Kantons 
 
 <sup>1</sup> Der Entscheid über die pauschale Steueranrechnung kann mit den gleichen Rechtsmitteln angefochten werden wie der Entscheid über die Rückerstattung der eidgenössischen Verrechnungssteuer durch den Kanton.
 
-<sup>2</sup> Über Einsprachen entscheidet das kantonale Steueramt, über Beschwerden die kantonalen Steuerrekurskommissionen.[^3]
+<sup>2</sup> Über Einsprachen entscheidet das kantonale Steueramt, über Beschwerden das Steuerrekursgericht.[^4]
 
 ###### § 4a[^3] Berechnung des Maximalbetrags
 
@@ -82,3 +82,4 @@ Diese Verordnung tritt am 1. Januar 1968 in Kraft.
 [^1]: OS 42, 845 und GS IV, 442. Vom Regierungsrat erlassen.
 [^2]: Fassung gemäss RRB vom 13. Juni 2001 (OS 56, 611). In Kraft seit 1. Januar 2001.
 [^3]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 473; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^4]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 386; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
