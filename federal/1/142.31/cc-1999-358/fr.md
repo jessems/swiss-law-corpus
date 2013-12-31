@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 1er juillet 2013)
+du 26 juin 1998 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,2
@@ -126,10 +126,10 @@ administrative7 (loi fédérale sur la procédure administrative), par la loi du
 2
 
 RS 0.142.30
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 172.021
 RS 173.32
@@ -137,7 +137,7 @@ RS 173.110
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Chapitre 2
 Section 1
@@ -278,7 +278,7 @@ Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv.
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 12
 
@@ -334,10 +334,10 @@ où il dépose une demande d’asile et celui où il quitte la Suisse suite à u
 
 18
 
-Introduit par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF
-(RO 2006 2197 1069; FF 2001 4000). Abrogé par le ch. I de la LF du 28 sept. 2012
-(mod. urgentes de la loi sur l’asile), avec effet au 29 sept. 2012 jusqu’au 28 sept. 2015.
-Voir aussi la disp. trans. de cette mod. à la fin du texte.
+Introduit par le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF (RO 2006 2197
+1069; FF 2001 4000). Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la
+LF sur l’asile), avec effet au 29 sept. 2012 jusqu’au 28 sept. 2015. Voir aussi la disp.
+trans. de cette mod. à la fin du texte.
 RS 172.021
 Introduit par l’art. 2 ch. 2 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
 de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
@@ -416,13 +416,13 @@ féries ne s’applique pas à la procédure d’asile.
 
 6
 
-Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 172.021
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 2 Le Conseil fédéral édicte des dispositions complémentaires concernant la procé-
 
@@ -545,21 +545,21 @@ Art. 2029
 8
 
 Voir aussi la disp. trans. de la mod. du 28 sept. 2012 à la fin du texte.
-Nouvelle teneur selon ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile),
+Nouvelle teneur selon ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile),
 en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
-Abrogé par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), avec
+Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
 effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735).
-Abrogé par le ch. I et III de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile),
+Abrogé par le ch. I et III de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile),
 avec effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011
 6735). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 2130
 
@@ -707,7 +707,7 @@ au 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Section 3
 
@@ -759,17 +759,17 @@ mandatés sont soumis à l’obligation de garder le secret au même titre que l
 
 Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
 
@@ -853,7 +853,7 @@ ou un délit commis en Suisse, ou
 c.
 
 dont l’exécution du renvoi est imminente.48
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
 Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
@@ -861,7 +861,7 @@ budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633; FF 2003 509
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 28
 
@@ -971,16 +971,10 @@ c.
 
 s’est rendu coupable d’une autre violation grave de son obligation de collaborer;
 
-d.
-
-…54
-
-e.55
-
-a déjà fait l’objet d’une procédure d’asile en Suisse qui s’est terminée par
+d.54 …
+e.55 a déjà fait l’objet d’une procédure d’asile en Suisse qui s’est terminée par
 une décision négative ou est rentré dans son Etat d’origine ou de provenance
 alors que la procédure était en suspens, à moins que des faits propres à motiver la qualité de réfugié ou déterminants pour l’octroi de la protection provisoire se soient produits dans l’intervalle;
-
 f.56 a déjà fait l’objet, dans un Etat membre de l’Union européenne (UE) ou de
 l’Espace économique européen (EEE), d’une procédure d’asile qui a débouché sur une décision négative, à moins que l’audition ne révèle des indices
 donnant lieu de penser que des faits propres à motiver la qualité de réfugié
@@ -1006,7 +1000,7 @@ FF 2003 5091).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 3 L’al. 2, let. a, n’est pas applicable dans les cas suivants:
 
@@ -1165,7 +1159,7 @@ FF 2007 7449).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 b.
 
@@ -1302,7 +1296,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 43
 
@@ -1461,7 +1455,7 @@ FF 2009 8043).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 46
 
@@ -1586,13 +1580,13 @@ Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2007
 (RO 2006 4745; FF 2002 6359).
 Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008 (RO 2006 4745,
 2007 5573; FF 2002 6359).
-Abrogé par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), avec
+Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
 effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735).
 Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 54
 
@@ -1716,7 +1710,7 @@ RS 311.0
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Section 4
 
@@ -1787,7 +1781,7 @@ de la Suisse ou s’il a porté gravement atteinte à l’ordre public. L’art.
 101
 
 RS 0.142.30
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 concernant les mesures de lutte
 contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035;
 FF 2011 2045).
@@ -1862,13 +1856,13 @@ conformément à l’art. 26, celles qui appartiennent à un groupe de personnes
 
 26
 
-Abrogé par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), avec
-effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735).
-Voir aussi la disp. trans. de cette mod. à la fin du texte.
+Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
+effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735). Voir
+aussi la disp. trans. de cette mod. à la fin du texte.
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 ger et celles qui peuvent bénéficier de la protection provisoire en Suisse.105 L’octroi
 de la protection provisoire ne peut pas être attaqué.
@@ -1918,7 +1912,7 @@ soire.
 105
 106
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 concernant les mesures de lutte
 contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035;
 FF 2011 2045).
@@ -1988,7 +1982,7 @@ Nouvelle teneur de la phrase selon le ch. II 1 de l’annexe à la LF du 16 déc
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Section 4
 
@@ -2128,7 +2122,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 81120
 
@@ -2222,6 +2216,11 @@ Limitations des prestations d’aide sociale124
 1 Les services compétents peuvent refuser d’allouer tout ou partie des prestations
 
 d’aide sociale, les réduire ou les supprimer si le bénéficiaire:
+
+124
+
+32
+
 a.
 
 les a obtenues ou a cherché à les obtenir en faisant des déclarations inexactes
@@ -2254,22 +2253,17 @@ g.
 ne se conforme pas aux ordres du service compétent, bien que celui-ci l’ait
 menacé de supprimer les prestations d’aide sociale.
 
-2 Les prestations d’aide sociale perçues indûment doivent être intégralement rem-
-
-boursées. Le montant à rembourser peut être déduit des prestations d’aide sociale à
-
-124
-
-32
-
 Nouveau terme selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359. Il a été tenu compte de cette mod. dans tout le
-texte.
+(RO 2006 4745, 2007 5573; FF 2002 6359). Il a été tenu compte de cette mod. dans tout
+le texte.
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
+2 Les prestations d’aide sociale perçues indûment doivent être intégralement rem-
+
+boursées. Le montant à rembourser peut être déduit des prestations d’aide sociale à
 venir. Le canton fait valoir le droit au remboursement. L’art. 85, al. 3, est applicable.125
 Art. 83a126
 
@@ -2307,7 +2301,6 @@ naissance de ce droit. Ces créances ne portent pas intérêt.131
 4 Le Conseil fédéral règle les modalités et définit les dérogations à l’obligation de
 
 rembourser les frais.132
-
 125
 126
 127
@@ -2382,7 +2375,7 @@ l’aide sociale;
 
 b.
 
-ne parviennent pas à prouver l’origine des valeurs, ou
+ne parviennent pas à prouver l’origine des valeurs; ou
 
 c.
 
@@ -2410,7 +2403,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Chapitre 6
 
@@ -2509,19 +2502,16 @@ forfaitaire pour les frais de sécurité.139
 3 Elle peut verser des subventions à des institutions qui prennent en charge des per-
 
 sonnes traumatisées séjournant en Suisse sur la base de la présente loi.
-4 Elle peut octroyer des contributions destinées à favoriser l’intégration sociale,
-
-professionnelle et culturelle des réfugiés, des personnes à protéger titulaires d’une
-autorisation de séjour et des personnes admises provisoirement; en règle générale,
-ces contributions ne sont versées que si les cantons, les communes ou des tiers
-participent aux coûts de manière appropriée. La coordination et le financement des
-activités liées à ces projets peuvent être confiés à des tiers dans le cadre d’un mandat
-de prestations.140
+4 …140
 4bis La Confédération peut octroyer des contributions destinées à la réalisation de
 programmes d’occupation en faveur de personnes séjournant dans des centres
 d’enregistrement de la Confédération ou dans un centre spécifique visé à l’art. 26,
 al. 1bis. A cet effet, elle conclut des conventions de prestations avec les cantons et les
 communes dans lesquels se trouvent ces centres ou avec des tiers mandatés.141
+5 …142
+6 Elle rembourse aux cantons les frais de personnel qu’ils encourent lors de la prépa-
+
+ration des décisions visée à l’art. 31.
 
 137
 138
@@ -2530,29 +2520,29 @@ communes dans lesquels se trouvent ces centres ou avec des tiers mandatés.141
 140
 141
 
+142
+
 36
 
 Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er janv. 2014 (RO 2013 4375,
+5357; FF 2010 4035, 2011 6735).
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
-5 …142
-6 Elle rembourse aux cantons les frais de personnel qu’ils encourent lors de la prépa-
-
-ration des décisions visée à l’art. 31.
 7 Elle peut, dans le cadre de la collaboration internationale visée à l’art. 113, verser
 
 des subventions à des organismes qui développent des projets de portée internationale ou à des organisations internationales.
@@ -2603,21 +2593,6 @@ d.
 l’octroi, selon le cas, d’une aide financière destinée à faciliter l’intégration
 des intéressés ou à leur procurer, durant une période limitée des soins médicaux dans leur Etat d’origine ou de provenance ou dans un Etat tiers.
 
-142
-
-Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
-143 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-144 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-
-37
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
 2 Les
 
 programmes à l’étranger peuvent également viser à prévenir la migration
@@ -2628,6 +2603,19 @@ en Suisse.
 3 Dans le cadre de l’aide au retour, la Confédération peut collaborer avec des orga-
 
 nisations internationales et instituer un bureau de coordination.
+143
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+144 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+37
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
 4 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
 
 décompte des contributions.
@@ -2663,17 +2651,6 @@ leurs dépenses et à leurs recettes dans le domaine de l’asile.
 exercent leur surveillance sur la gestion financière conformément aux dispositions
 applicables. Ils déterminent la marche à suivre, coordonnent leurs activités et échangent les informations qu’ils détiennent.
 
-145
-
-38
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-
-142.31
-
-Loi sur l’asile
-
 Chapitre 7
 Section 1
 
@@ -2684,12 +2661,34 @@ Art. 96147
 
 Traitement de données personnelles
 
-Dans la mesure où l’accomplissement de leur mandat légal l’exige, l’office, les
+1 Dans la mesure où l’accomplissement de leur mandat légal l’exige, l’office, les
+
 autorités de recours et les organisations privées chargées de tâches en vertu de la
 présente loi peuvent traiter ou faire traiter des données personnelles relatives à un
 requérant ou à une personne à protéger et à leurs proches, y compris des données
+
+145
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+146 Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
+depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+147 Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
+en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+
+38
+
+142.31
+
+Asile. LF
+
 sensibles ou des profils de la personnalité, tels qu’ils sont définis à l’art. 3, let. c et d,
 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)148.
+2 Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées par les autorités visées à l’al. 1 conformément aux art. 11 et 12 de la loi du
+17 juin 2005 sur le travail au noir149.150
+
 Art. 97
 
 Communication de données personnelles à l’Etat d’origine
@@ -2699,25 +2698,16 @@ ou de provenance
 
 personnelles relatives à un requérant, un réfugié reconnu ou une personne à protéger
 lorsque cette communication mettrait en danger l’intéressé ou ses proches. De même, il est interdit de divulguer des informations se rapportant à une demande
-d’asile.149
+d’asile.151
 2 L’autorité chargée d’organiser le départ de la personne concernée peut prendre
 
 contact avec son Etat d’origine ou de provenance afin de se procurer les documents
 de voyage nécessaires à l’exécution du renvoi si la qualité de réfugié n’a pas été
-reconnue en première instance.150
+reconnue en première instance.152
 3 En vue de l’exécution du renvoi dans l’Etat d’origine ou de provenance, l’autorité
 
 chargée d’organiser le départ peut communiquer aux autorités étrangères les données
 suivantes:
-
-146
-
-147
-
-148
-149
-150
-
 a.
 
 données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’Etat d’origine ou de
@@ -2730,24 +2720,6 @@ indications relatives au passeport ou à d’autres pièces d’identité;
 c.
 
 empreintes digitales, photographies et autres données biométriques éventuelles;
-
-Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
-depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
-en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-RS 235.1
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745; FF 2002 6359).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745; FF 2002 6359).
-
-39
-
-142.31
-
-Droit de cité. Etablissement. Séjour
 
 d.
 
@@ -2764,16 +2736,33 @@ f.
 toute autre donnée nécessaire pour garantir l’entrée de la personne concernée
 dans l’Etat de destination et pour assurer la sécurité des agents d’escorte;
 
+148
+149
+150
+
+RS 235.1
+RS 822.41
+Introduit par le ch. 2 de l’annexe à la LF du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+151 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745; FF 2002 6359).
+152 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745; FF 2002 6359).
+
+39
+
+142.31
 g.
+
+Art. 98
+
+Droit de cité. Etablissement. Séjour
 
 indications sur des procédures pénales pour autant que, dans le cas d’espèce,
 la procédure de réadmission et le maintien de la sécurité et de l’ordre publics
 dans l’Etat d’origine l’exigent et qu’il n’en découle aucun danger pour la
 personne concernée; l’art. 2 de la loi du 20 mars 1981 sur l’entraide pénale
-internationale151 est applicable par analogie.152
-
-Art. 98
-
+internationale153 est applicable par analogie.154
 Communication de données personnelles à des Etats tiers
 et à des organisations internationales
 
@@ -2785,10 +2774,8 @@ ou l’organisation internationale en question garantisse une protection équiva
 des données transmises.
 2 Les données personnelles suivantes peuvent être communiquées:
 
-151
-152
-
-40
+153
+154
 
 a.
 
@@ -2827,20 +2814,24 @@ h.
 
 indications relatives aux autorisations de résidence et aux visas accordés;
 
-RS 351.1
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-
-142.31
-
-Loi sur l’asile
-
 i.
 
 indications relatives à une demande d’asile (lieu et date du dépôt, état de la
-procédure, indications sommaires sur la teneur d’une éventuelle décision).153
+procédure, indications sommaires sur la teneur d’une éventuelle décision).155
 
-Art. 98a154
+RS 351.1
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+155 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 5599 2007 5573, 2007 5573; FF 2006 7351).
+
+40
+
+142.31
+
+Asile. LF
+
+Art. 98a156
 
 Coopération avec les autorités de poursuite
 
@@ -2848,7 +2839,7 @@ L’office ou le Tribunal administratif fédéral transmet aux autorités de pou
 pénale compétentes les informations et les moyens de preuve concernant le requérant fortement soupçonné d’avoir enfreint le droit international public, notamment
 en commettant un crime contre la paix, un crime de guerre ou un crime contre
 l’humanité, en participant à un génocide ou en pratiquant la torture.
-Art. 98b155
+Art. 98b157
 
 Données biométriques
 
@@ -2859,7 +2850,7 @@ d’asile ou d’une personne à protéger afin d’établir son identité.
 
 peut déléguer à des tiers le traitement de données biométriques. Il
 s’assure que les tiers mandatés respectent les dispositions applicables en matière de
-protection des données et de sécurité informatique.156
+protection des données et de sécurité informatique.158
 
 2 Le Conseil fédéral fixe les données biométriques qui peuvent être relevées et en
 
@@ -2871,30 +2862,33 @@ Empreintes digitales et photographies
 1 Il sera pris les empreintes digitales de tous les doigts et des photographies de
 
 chaque requérant d’asile ou personne à protéger. Le Conseil fédéral peut prévoir des
-exceptions pour les mineurs de moins de 14 ans.157
+exceptions pour les mineurs de moins de 14 ans.159
 2 Les empreintes digitales et les photographies sont enregistrées dans une banque de
 
 données gérée par l’Office fédéral de la police et l’office, sans mention des données
-personnelles de l’intéressé.158
+personnelles de l’intéressé.160
 3 Les empreintes digitales relevées sont comparées avec celles qui ont été enregis-
 
-trées par l’Office fédéral de la police.159
-153
-154
+trées par l’Office fédéral de la police.161
+4 Si l’Office fédéral de la police constate que de nouvelles empreintes digitales
+concordent avec des empreintes précédemment enregistrées, il en informe l’office et
+les autorités de police cantonale concernées, ainsi que le Corps des gardes-frontière
+en mentionnant les données personnelles de l’intéressé (nom, prénom, noms
+d’emprunt, date de naissance, sexe, numéro de référence, numéro personnel, natio-
 
-155
 156
 
 157
-
 158
+
 159
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 5599 2007 5573, 2007 5573; FF 2006 7351).
+160
+161
+
 Introduit par le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant l’adaptation
-d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF, en vigueur
-depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. 1 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
@@ -2914,13 +2908,9 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 
 Droit de cité. Etablissement. Séjour
 
-4 Si l’Office fédéral de la police constate que de nouvelles empreintes digitales
-concordent avec des empreintes précédemment enregistrées, il en informe l’office et
-les autorités de police cantonale concernées, ainsi que le Corps des gardes-frontière
-en mentionnant les données personnelles de l’intéressé (nom, prénom, noms
-d’emprunt, date de naissance, sexe, numéro de référence, numéro personnel, nationalité, numéro de contrôle du processus et canton auquel il a été attribué). S’il s’agit
+nalité, numéro de contrôle du processus et canton auquel il a été attribué). S’il s’agit
 de données saisies par la police, il indique en outre, sous forme codée, la date, le lieu
-et le motif de l’examen dactyloscopique.160
+et le motif de l’examen dactyloscopique.162
 5 L’office utilise ces données afin de:
 
 a.
@@ -2947,7 +2937,7 @@ faciliter l’assistance administrative entre l’office et les autorités de po
 6 Il est interdit de communiquer à l’étranger les données personnelles transmises en
 
 vertu de l’al. 4 sans l’accord du maître du fichier. L’art. 6, al. 1, de la loi fédérale du
-19 juin 1992 sur la protection des données161 s’applique par analogie.
+19 juin 1992 sur la protection des données163 s’applique par analogie.
 7 Les données sont détruites:
 
 a.
@@ -2958,9 +2948,9 @@ b.
 
 dix ans au plus tard après le rejet passé en force, après le retrait ou le classement d’une demande d’asile ou après une décision de non-entrée en matière;
 
-c.162 pour les personnes à protéger, dix ans au plus tard après la levée de la protection provisoire.
+c.164 pour les personnes à protéger, dix ans au plus tard après la levée de la protection provisoire.
 
-Section 1a163
+Section 1a165
 Système d’information destiné aux centres d’enregistrement et
 de procédure et aux logements dans les aéroports
 Art. 99a
@@ -2970,14 +2960,20 @@ Principes
 1 L’office exploite un système d’information destiné aux centres d’enregistrement et
 
 de procédure et aux logements dans les aéroports (MIDES).
-160
+2 Le MIDES sert:
+
+a.
+
+162
+
+à traiter des données personnelles relatives aux requérants d’asile et aux personnes à protéger, y compris des données sensibles et des profils de la per-
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-161 RS 235.1
-162 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+163 RS 235.1
+164 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-163 Introduite par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+165 Introduite par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
 conseillers en matière de documents, système d’information MIDES), en vigueur depuis
 le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
 
@@ -2985,15 +2981,10 @@ le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
-2 Le MIDES sert:
-
-a.
-
-à traiter des données personnelles relatives aux requérants d’asile et aux personnes à protéger, y compris des données sensibles et des profils de la personnalité, tels qu’ils sont définis à l’art. 3, let. c et d, de la loi fédérale du
-19 juin 1992 sur la protection des données164;
-
+sonnalité, tels qu’ils sont définis à l’art. 3, let. c et d, de la loi fédérale du
+19 juin 1992 sur la protection des données166;
 b.
 
 à contrôler les affaires, à mener la procédure d’asile, planifier et organiser le
@@ -3062,8 +3053,14 @@ MIDES les données personnelles au sens de l’art. 99a, al. 3, let. a, c et d.
 2 Il veille à ce que les tiers mandatés respectent les prescriptions applicables en
 
 matière de protection des données et de sécurité informatique.
+Art. 99d
 
-164
+Surveillance et exécution
+
+1 L’office est responsable de la sécurité du MIDES et de la légalité du traitement des
+
+données personnelles.
+166
 
 RS 235.1
 
@@ -3073,13 +3070,6 @@ RS 235.1
 
 Droit de cité. Etablissement. Séjour
 
-Art. 99d
-
-Surveillance et exécution
-
-1 L’office est responsable de la sécurité du MIDES et de la légalité du traitement des
-
-données personnelles.
 2 Le Conseil fédéral règle:
 
 a.
@@ -3109,11 +3099,11 @@ l’archivage et la destruction des données à l’échéance de la durée de c
 
 Section 1b
 
-Autres systèmes d’information165
+Autres systèmes d’information167
 
-Art. 100166
+Art. 100168
 
-Système d’information des autorités de recours167
+Système d’information des autorités de recours169
 
 1 Les autorités de recours gèrent un système d’information permettant d’enregistrer
 
@@ -3124,27 +3114,8 @@ pour autant que l’accomplissement des tâches prévues par la loi en dépende.
 2bis Les données incorrectes doivent être corrigées d’office. La personne qui est à
 
 l’origine de ces erreurs parce qu’elle a manqué à son obligation de collaborer peut se
-voir imputer les frais découlant de la correction.168
-
-165
-
-Introduit par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
-conseillers en matière de documents, système d’information MIDES), en vigueur depuis
-le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-166 Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
-d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
-29 mai 2006 (RO 2006 1931; FF 2002 4367).
-167 Nouvelle teneur selon l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières, conseillers en matière de documents, système d’information MIDES), en vigueur depuis le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-168 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
-
-44
-
-142.31
-
-Loi sur l’asile
-
-Art. 101169
+voir imputer les frais découlant de la correction.170
+Art. 101171
 
 Système de gestion électronique des dossiers personnels et
 de la documentation
@@ -3152,6 +3123,37 @@ de la documentation
 L’office peut exploiter, en coopération avec les autorités fédérales de recours et les
 autorités cantonales compétentes, un système de gestion électronique des dossiers
 personnels et de la documentation.
+
+167
+
+168
+
+169
+
+170
+171
+
+44
+
+Introduit par l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+conseillers en matière de documents, système d’information MIDES), en vigueur depuis
+le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
+Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
+d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
+29 mai 2006 (RO 2006 1931; FF 2002 4367).
+Nouvelle teneur selon l’annexe à la LF du 18 juin 2010 (Contrôle automatisé aux
+frontières, conseillers en matière de documents, système d’information MIDES), en
+vigueur depuis le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
+d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
+29 mai 2006 (RO 2006 1931; FF 2002 4367).
+
+142.31
+
+Asile. LF
+
 Art. 102
 
 Système d’information et de documentation
@@ -3162,11 +3164,11 @@ me d’information et de documentation automatisé. Ce système contient des inf
 les tâches de l’office et du Tribunal administratif fédéral. Si nécessaire, les données
 personnelles figurant dans les textes peuvent également être saisies, notamment les
 renseignements sur l’identité d’une personne, les données sensibles et les profils de
-la personnalité.170
+la personnalité.172
 2 Seuls les collaborateurs de l’office et du Tribunal administratif fédéral ont accès
 
 aux banques de données qui contiennent des données sensibles et des profils de la
-personnalité.171
+personnalité.173
 3 L’accès, par une procédure d’appel, aux banques de données qui contiennent sur-
 
 tout des informations techniques provenant de sources publiques peut être accordé,
@@ -3174,7 +3176,7 @@ sur demande, à des utilisateurs externes.
 4 Le Conseil fédéral règle les modalités, notamment l’accès au système et la protec-
 
 tion des données personnelles qui y sont enregistrées.
-Art. 102a172
+Art. 102a174
 
 Statistiques sur les bénéficiaires de l’aide sociale
 
@@ -3183,16 +3185,13 @@ la statistique lui transmet régulièrement des données anonymes et agrégées 
 aux personnes soumises à la législation sur l’asile qui touchent des prestations d’aide
 sociale.
 
-169
+172
 
-Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
-d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
-29 mai 2006 (RO 2006 1931; FF 2002 4367).
-170 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-171 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+173 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-172 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+174 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 45
@@ -3201,13 +3200,13 @@ depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Droit de cité. Etablissement. Séjour
 
-Section 2173
+Section 2175
 Traitement de données dans le cadre des accords d’association à Dublin
 Art. 102abis
 
 Eurodac
 
-1 Dans le cadre de l’application des accords d’association à Dublin174, l’office est
+1 Dans le cadre de l’application des accords d’association à Dublin176, l’office est
 
 responsable de l’échange de données avec l’unité centrale du système Eurodac.
 2 Il transmet les données suivantes à l’unité centrale:
@@ -3252,26 +3251,22 @@ La communication de données personnelles aux autorités compétentes des Etats 
 par un des accords d’association à Dublin est assimilée à une communication entre
 organes fédéraux.
 
-173
+175
 
 Introduite par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-174 Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif
-aux critères et aux mécanismes permettant de déterminer l’Etat responsable de l’examen
-d’une demande d’asile introduite dans un Etat membre ou en Suisse (RS 0.142.392.68);
-Prot. du 28 fév. 2008 à l’ac. d’association à Dublin portant sur la participation du
-Danemark à cet accord (RS 0.142.393.141); Ac. du 17 déc. 2004 entre la Confédération
-suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre,
-l’application et le développement de l’acquis de Schengen et sur les critères et les
-mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
+176 Ac. du 26 oct. 2004 entre la Suisse et la CE européenne relatif aux critères et aux mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile
+introduite dans un Etat membre ou en Suisse (RS 0.142.392.68); Prot. du 28 fév. 2008 à
+l’Ac. d’association à Dublin portant sur la participation du Danemark à cet Ac.
+(RS 0.142.393.141); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la
+mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32).
 
 46
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Art. 102c
 
@@ -3306,27 +3301,27 @@ l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas
 4 Le Conseil fédéral fixe l’étendue des garanties à fournir et les modalités selon
 
 lesquelles elles doivent être fournies.
-Art. 102d175
+Art. 102d177
 Art. 102e
 
 Droit d’accès
 
 Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection
-des données.176 En outre, le maître du fichier fournit les informations dont il dispose
+des données.178 En outre, le maître du fichier fournit les informations dont il dispose
 concernant l’origine des données.
-Art. 102f et 102g177
+Art. 102f et 102g179
 
-175
+177
 
 Abrogé par le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
 cadre de la coopération policière et judiciaire en matière pénale, avec effet au
 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-176 Nouvelle teneur selon le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la
+178 Nouvelle teneur selon le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la
 décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
 traitées dans le cadre de la coopération policière et judiciaire en matière pénale,
 en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-177 Abrogés par le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+179 Abrogés par le ch. 2 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
 cadre de la coopération policière et judiciaire en matière pénale, avec effet au
 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
@@ -3356,14 +3351,14 @@ Section 2
 
 Procédure de recours au niveau fédéral
 
-Art. 104178
-Art. 105179
+Art. 104180
+Art. 105181
 
 Recours contre les décisions de l’office
 
 Le recours contre les décisions de l’office est régi par la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral180.
-Art. 106181
+Tribunal administratif fédéral182.
+Art. 106183
 
 Motifs de recours
 
@@ -3390,35 +3385,35 @@ Décisions incidentes susceptibles de recours
 
 1 Les décisions incidentes prises en application de l’art. 10, al. 1 à 3, et des art. 18
 
-à 48 de la présente loi, ainsi que de l’art. 71 LEtr182, ne peuvent être contestées que
-
-178
-179
+à 48 de la présente loi, ainsi que de l’art. 71 LEtr184, ne peuvent être contestées que
 
 180
 181
 
 182
+183
+
+184
 
 48
 
-Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 RS 173.32
 Nouvelle teneur selon le ch. I 2 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
 RS 142.20
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 dans le cadre d’un recours contre la décision finale. Le recours contre les décisions
-prises en application de l’art. 27, al. 3, est réservé.183
+prises en application de l’art. 27, al. 3, est réservé.185
 2 Peuvent en outre être contestées par la voie d’un recours distinct si elles risquent
 
 d’entraîner un préjudice irréparable:
@@ -3431,9 +3426,9 @@ b.
 les décisions qui entraînent une suspension de la procédure, à l’exception des
 décisions prévues à l’art. 69, al. 3.
 
-3 …184
+3 …186
 
-Art. 107a185
+Art. 107a187
 
 Procédure selon Dublin
 
@@ -3444,7 +3439,7 @@ suspensif. Le requérant d’asile peut demander l’octroi de l’effet suspens
 délai de recours. Le Tribunal administratif fédéral statue dans les cinq jours suivant
 le dépôt de la demande. Lorsque l’effet suspensif n’est pas accordé dans ce délai, le
 renvoi peut être exécuté.
-Art. 108186
+Art. 108188
 
 Délais de recours
 
@@ -3454,7 +3449,7 @@ Délais de recours
 2 Le délai de recours contre les décisions de non-entrée en matière et contre les
 
 décisions visées à l’art. 23, al. 1, et à l’art. 40 en relation avec l’art. 6a, al. 2, let. a,
-est de cinq jours ouvrables.187
+est de cinq jours ouvrables.189
 3 Le refus de l’entrée en Suisse prononcé en vertu de l’art. 22, al. 2, peut faire l’objet
 
 d’un recours tant que la décision prise en vertu de l’art. 23, al. 1, n’a pas été notifiée.
@@ -3462,12 +3457,12 @@ d’un recours tant que la décision prise en vertu de l’art. 23, al. 1, n’a
 
 l’aéroport ou d’un autre lieu approprié conformément à l’art. 22, al. 3 et 4, et de la
 
-183
-184
 185
-
 186
 187
+
+188
+189
 
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
 en vigueur depuis le 1er janv. 2008 (RO 2007 5437, 2008 5405; FF 2002 3469).
@@ -3481,7 +3476,7 @@ concernant la reprise de la directive CE sur le retour (directive 2008/115/CE), 
 depuis le 1er janv. 2011 (RO 2010 5925; FF 2009 8043).
 Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur
 l’asile), en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359;
 FF 2010 4035, 2011 6735).
 
@@ -3491,20 +3486,20 @@ FF 2010 4035, 2011 6735).
 
 Droit de cité. Etablissement. Séjour
 
-détention prononcée en vertu de l’art. 76, al. 1, let. b, ch. 5, LEtr188 peut être demandé en tout temps au moyen d’un recours.
+détention prononcée en vertu de l’art. 76, al. 1, let. b, ch. 5, LEtr190 peut être demandé en tout temps au moyen d’un recours.
 5 Toute pièce transmise par télécopie est considérée comme ayant été valablement
 
 déposée si elle parvient au Tribunal administratif fédéral dans les délais et que
 l’original signé lui parvient conformément aux règles prévues à l’art. 52, al. 2 et 3,
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative189.190
-Art. 108a191
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative191.192
+Art. 108a193
 
 Coordination avec la procédure d’extradition
 
 Lorsque le requérant fait l’objet d’une demande d’extradition au sens de la loi du
-20 mars 1981 sur l’entraide pénale internationale192, les autorités de recours prennent en considération le dossier relatif à la procédure d’extradition pour statuer sur le
+20 mars 1981 sur l’entraide pénale internationale194, les autorités de recours prennent en considération le dossier relatif à la procédure d’extradition pour statuer sur le
 recours en matière d’asile.
-Art. 109193
+Art. 109195
 
 Délais de traitement des recours
 
@@ -3512,7 +3507,7 @@ Délais de traitement des recours
 
 jours ouvrables sur les recours déposés contre les décisions de non-entrée en matière
 et contre les décisions visées à l’art. 23, al. 1, et à l’art. 40 en relation avec l’art. 6a,
-al. 2, let. a.194
+al. 2, let. a.196
 2 S’il est renoncé à un échange d’écritures et qu’il n’est pas nécessaire de procéder à
 
 d’autres actes de procédure, le Tribunal administratif fédéral statue dans les cinq
@@ -3520,52 +3515,52 @@ jours ouvrables sur les recours déposés contre des décisions prises en vertu 
 art. 23, al. 1, et 32 à 35a.
 3 Le Tribunal administratif fédéral statue sans délai, et en règle générale sur dossier,
 sur les recours contre les décisions prises en vertu de l’art. 22, al. 2 à 4, et en vertu
-de l’art. 76, al. 1, let. b, ch. 5, LEtr195.
+de l’art. 76, al. 1, let. b, ch. 5, LEtr197.
 4 Le Tribunal administratif fédéral statue en règle générale dans les deux mois sur
 
 les recours déposés contre des décisions matérielles lorsque d’autres investigations
 au sens de l’art. 41 sont nécessaires.
 
-188
-189
 190
-
 191
-
 192
+
 193
 
 194
-
 195
+
+196
+
+197
 
 50
 
 RS 142.20
 RS 172.021
 Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+l’adaptation d’actes législatifs aux dips. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
 budgétaire 2003 (RO 2004 1633; FF 2003 5091). Nouvelle teneur selon le ch. I 1 de la
 LF du 1er oct. 2010 sur la coordination entre la procédure d’asile et la procédure
 d’extradition, en vigueur depuis le 1er avril 2011 (RO 2011 925; FF 2010 1333).
 RS 351.1
 Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur
 l’asile), en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359;
 FF 2010 4035, 2011 6735).
 RS 142.20
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 5 Le Tribunal administratif fédéral statue avec une diligence particulière lorsque le
 
-requérant est détenu aux fins d’extradition. 196
+requérant est détenu aux fins d’extradition. 198
 Art. 110
 
 Délais de procédure
@@ -3573,7 +3568,7 @@ Délais de procédure
 1 Le délai supplémentaire accordé pour régulariser un recours est de sept jours; il est
 
 de trois jours pour le recours déposé contre une décision de non-entrée en matière ou
-contre une décision rendue en vertu de l’art. 23, al. 1.197
+contre une décision rendue en vertu de l’art. 23, al. 1.199
 2 Le délai imparti pour fournir des moyens de preuve est de sept jours si ces moyens
 
 sont en Suisse et de 30 jours s’ils sont à l’étranger. Les expertises doivent être fournies dans un délai de 30 jours.
@@ -3588,22 +3583,22 @@ le refus de l’entrée en Suisse et l’assignation d’un lieu de séjour dans
 
 b.
 
-la mise en détention conformément à l’art. 76, al. 1, let. b, ch. 5, LEtr198.199
+la mise en détention conformément à l’art. 76, al. 1, let. b, ch. 5, LEtr200.201
 
-Art. 111200
+Art. 111202
 
 Compétences du juge unique
 
 Un juge unique statue dans les cas suivants:
 
-196
-
-197
 198
-199
 
+199
 200
 201
+
+202
+203
 
 a.
 
@@ -3620,7 +3615,7 @@ d’un lieu de séjour à l’aéroport;
 
 d.
 
-mise en détention au sens de l’art. 76, al. 1, let. b, ch. 5, LEtr201;
+mise en détention au sens de l’art. 76, al. 1, let. b, ch. 5, LEtr203;
 
 e.
 
@@ -3628,14 +3623,14 @@ recours manifestement fondés ou infondés, à condition qu’un second juge
 donne son accord.
 
 Introduit par le ch. I 1 de la LF du 1er oct. 2010 sur la coordination entre la procédure
-d’asile et la procédure d’extradition, en vigueur depuis le 1er avril 2011
-(RO 2011 925; FF 2010 1333).
+d’asile et la procédure d’extradition, en vigueur depuis le 1er avril 2011 (RO 2011 925;
+FF 2010 1333).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 FF 2005 6885
 Nouvelle teneur selon le ch. I 3 et II de l’O de l’Ass. fed. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 RS 142.20
@@ -3643,24 +3638,24 @@ RS 142.20
 51
 
 142.31
-Art. 111a202
+Art. 111a204
 
 Droit de cité. Etablissement. Séjour
 
 Procédure et décision
 
-1 Le Tribunal administratif fédéral peut renoncer à un échange d’écritures.203
+1 Le Tribunal administratif fédéral peut renoncer à un échange d’écritures.205
 2 Le prononcé sur recours au sens de l’art. 111 n’est motivé que sommairement.
 
-Art. 112204
+Art. 112206
 
 Effets d’une voie de droit extraordinaire
 
 Le recours à des voies et à des moyens de droit extraordinaires ne suspend pas
 l’exécution du renvoi à moins que l’autorité compétente pour le traitement de la
 demande n’en décide autrement.
-Art. 112a205
-Art. 112b206
+Art. 112a207
+Art. 112b208
 
 Procédure d’asile dans le cadre de phases de test
 
@@ -3671,7 +3666,7 @@ d’une modification de loi en raison de mesures organisationnelles et technique
 complexes.
 2 Le Conseil fédéral règle les modalités des phases de test par voie d’ordonnance. Ce
 
-faisant, il peut déroger à la présente loi et à la LEtr207 pour ce qui a trait à
+faisant, il peut déroger à la présente loi et à la LEtr209 pour ce qui a trait à
 l’aménagement de la procédure d’asile de première instance et de la procédure de
 renvoi, ainsi qu’aux questions financières y afférentes.
 3 Durant les phases de test, le Conseil fédéral peut raccourcir le délai de recours de
@@ -3680,34 +3675,33 @@ renvoi, ainsi qu’aux questions financières y afférentes.
 4 Toutes les dispositions légales auxquelles il est dérogé figurent dans l’ordonnance.
 5 La durée des phases de test est de deux ans au plus.
 
-202
-203
-
 204
 205
-206
 
+206
 207
+208
+
+209
 
 52
 
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le TF et de la loi sur le TAF,
-en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
-2007 5573; FF 2002 6359).
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Pas encore en vigueur.
-Introduit par le ch. I de la LF du 28 sept. 2012 (mod. urgentes de la loi sur l’asile), en
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
 vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
 2011 6735).
 RS 142.20
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Chapitre 9
 
@@ -3730,13 +3724,13 @@ aux réfugiés.
 
 Chapitre 10 Dispositions pénales
 Section 1
-Dispositions pénales concernant le chap. 5, section 2208
-Art. 115209
+Dispositions pénales concernant le chap. 5, section 2210
+Art. 115211
 
 Délits
 
 Est puni d’une peine pécuniaire de 180 jours-amende au plus, pour autant qu’il ne
-s’agisse pas d’un crime ou d’un délit pour lequel le code pénal210 prévoit une peine
+s’agisse pas d’un crime ou d’un délit pour lequel le code pénal212 prévoit une peine
 plus sévère, quiconque:
 a.
 
@@ -3767,19 +3761,19 @@ b.
 
 se sera opposé à un contrôle ordonné par l’autorité compétente ou l’aura empêché de toute autre manière.
 
-208
+210
 
 Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-209 Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+211 Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-210 RS 311.0
+212 RS 311.0
 
 53
 
 142.31
-Art. 116a211
+Art. 116a213
 
 Droit de cité. Etablissement. Séjour
 
@@ -3798,9 +3792,9 @@ Délits et contraventions commis dans une entreprise
 
 Les délits et les contraventions commis dans la gestion d’une personne morale,
 d’une société de personnes ou d’une entreprise individuelle, ou encore dans la gestion d’une collectivité ou institution de droit public, sont régis par les art. 6 et 7 de la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif212.
+loi fédérale du 22 mars 1974 sur le droit pénal administratif214.
 
-Section 2213 Dispositions pénales concernant le chap. 7, section 2
+Section 2215 Dispositions pénales concernant le chap. 7, section 2
 Art. 117a
 
 Traitement illicite de données personnelles
@@ -3812,21 +3806,21 @@ Etat auquel s’appliquent les accords d’association à Dublin.
 
 Section 3
 
-Poursuite pénale214
+Poursuite pénale216
 
 Art. 118
 
-…215
+…217
 
 La poursuite pénale incombe aux cantons.
 
-211
-212
 213
-
 214
-
 215
+
+216
+
+217
 
 54
 
@@ -3845,7 +3839,7 @@ au 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
 
 142.31
 
-Loi sur l’asile
+Asile. LF
 
 Chapitre 11 Dispositions finales
 Art. 119
@@ -3860,12 +3854,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-la loi du 5 octobre 1979 sur l’asile216;
+la loi du 5 octobre 1979 sur l’asile218;
 
 b.
 
 l’arrêté fédéral du 16 décembre 1994 sur les mesures d’économie dans le
-domaine de l’asile et des étrangers217.
+domaine de l’asile et des étrangers219.
 
 Art. 121
 
@@ -3884,7 +3878,7 @@ L’al. 2 est réservé.
 4 Dès l’entrée en vigueur de la présente loi, les étrangers admis provisoirement en
 
 groupe en vertu de l’actuel art. 14a, al. 5, de la loi fédérale du 26 mars 1931 sur le
-séjour et l’établissement des étrangers218 sont soumis aux dispositions du chapitre 4.
+séjour et l’établissement des étrangers220 sont soumis aux dispositions du chapitre 4.
 La durée du séjour des personnes admises provisoirement en groupe est prise en
 compte pour le calcul des délais prévus à l’art. 74, al. 2 et 3.
 5 Le versement de prestations d’assistance à des réfugiés détenteurs d’une autorisa-
@@ -3892,13 +3886,12 @@ compte pour le calcul des délais prévus à l’art. 74, al. 2 et 3.
 tion de séjour est régi par le droit en vigueur pendant deux ans à compter de l’entrée
 en vigueur de la présente loi.
 
-216
+218
 
-[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1,
-1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394,
-1998 1582]
-217 [RO 1994 2876]
-218 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
+2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582]
+219 [RO 1994 2876]
+220 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2262 annexe ch. 1 2253 , 2000 1891 ch. IV 2,
 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633
 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197
@@ -3912,9 +3905,9 @@ annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers, LEtr
 
 Droit de cité. Etablissement. Séjour
 
-Art. 122219
+Art. 122221
 
-Relation avec l’arrêté fédéral du 26 juin 1998220 sur les mesures
+Relation avec l’arrêté fédéral du 26 juin 1998222 sur les mesures
 d’urgence dans le domaine de l’asile et des étrangers
 
 Si une demande de référendum est déposée contre l’arrêté fédéral du 26 juin 1998
@@ -3938,13 +3931,13 @@ d.
 
 art. 32, al. 2, let. b (non-entrée en matière en cas de tromperie sur l’identité);
 dans ce cas, la teneur de l’art. 16, al. 1, let. b, dans la version du ch. I de
-l’arrêté fédéral du 22 juin 1990221 sur la procédure d’asile sera incorporée à
+l’arrêté fédéral du 22 juin 1990223 sur la procédure d’asile sera incorporée à
 la place de la disposition biffée de l’art. 32, al. 2, let. b;
 
 e.
 
 art. 45, al. 2 (exécution immédiate en cas de décision de non-entrée en matière); dans ce cas, la teneur de l’art. 17a, al. 2, dans la version du ch. II de la
-loi fédérale du 18 mars 1994222 sur les mesures de contrainte en matière de
+loi fédérale du 18 mars 1994224 sur les mesures de contrainte en matière de
 droit des étrangers sera incorporée à la place de la disposition biffée de
 l’art. 45, al. 2, après adaptation des renvois aux articles.
 
@@ -3955,33 +3948,33 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1999223
+Date de l’entrée en vigueur: 1er octobre 1999225
 
-219
-220
+221
+222
 
 Sans objet (voir RO 1998 1582 ch. III).
 RO 1998 1582. En raison de l’adoption de cet AF en votation populaire du 13 juin 1999,
 l’art. 122 est sans objet.
-221 RO 1990 938
-222 RO 1995 146 151
-223 ACF du 11 août 1999
+223 RO 1990 938
+224 RO 1995 146 151
+225 ACF du 11 août 1999
 
 56
 
-Loi sur l’asile
+Asile. LF
 
 142.31
 
 Dispositions transitoires relatives à la modification du
-19 décembre 2003224
+19 décembre 2003226
 1 Le délai de traitement des demandes d’asile déposées avant l’entrée en vigueur de
 
 la présente modification est régi par l’art. 37 de l’ancien droit.
 2 Le délai de recours contre une décision de non-entrée en matière rendue en pre-
 
 mière instance en vertu des art. 32 à 34 avant l’entrée en vigueur de la présente
-modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative225.
+modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative227.
 3 Le délai de traitement des recours déposés avant l’entrée en vigueur de la présente
 
 modification contre des décisions de non-entrée en matière prises en vertu des art. 32
@@ -3994,13 +3987,13 @@ al. 1, pendant neuf mois au maximum à compter de l’entrée en vigueur de la p
 renvoi jusqu’à l’entrée en vigueur de la présente modification.
 
 Dispositions transitoires relatives à la modification du
-16 décembre 2005226
+16 décembre 2005228
 1 Les procédures pendantes à l’entrée en vigueur de la modification de la présente loi
 
 sont régies par le nouveau droit.
 2 Si une raison de procéder au décompte final en vertu de l’art. 87 de la présente loi
 
-dans sa version du 26 juin 1998227 apparaît avant l’entrée en vigueur de la présente
+dans sa version du 26 juin 1998229 apparaît avant l’entrée en vigueur de la présente
 modification de loi, le décompte et la liquidation du compte seront effectués selon
 l’ancien droit.
 3 S’agissant de personnes qui exerçaient une activité lucrative avant l’entrée en
@@ -4015,15 +4008,15 @@ la saisie des valeurs patrimoniales.
 devenue exécutoire avant l’entrée en vigueur de la présente modification, la Confédération verse aux cantons une somme forfaitaire unique de 15 000 francs, pour
 autant qu’elles n’aient pas encore quitté le territoire suisse.
 
-224
-225
 226
+227
+228
 
 RO 2004 1633; FF 2003 5091
 RS 172.021
 RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
-al. 2 à 4 en vigueur depuis le 1er janv, 2008.
-227 RO 1999 2262
+al. 2 à 4 en vigueur depuis le 1er janv. 2008.
+229 RO 1999 2262
 
 57
 
@@ -4031,39 +4024,39 @@ al. 2 à 4 en vigueur depuis le 1er janv, 2008.
 
 Droit de cité. Etablissement. Séjour
 
-Disposition transitoire de la modification du 28 septembre 2012228
+Disposition transitoire de la modification du 28 septembre 2012230
 Les demandes d’asile qui ont été déposées à l’étranger avant l’entrée en vigueur de
 la modification du 28 septembre 2012 de la présente loi sont soumises aux art. 12,
 19, 20, 41, al. 2, 52 et 68 dans leur ancienne teneur.
 
-228
+230
 
 58
 
 RO 2012 5359; FF 2010 4035, 2011 6735
 
-Loi sur l’asile
+Asile. LF
 
 142.31
-Annexe 1229
+Annexe 1231
 (art. 21, al. 3)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-229
-
-230
 231
+
 232
 233
+234
+235
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)230;
+Etat membre ou en Suisse (AAD)232;
 
 b.
 
@@ -4071,21 +4064,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège231;
+d’asile introduite en Suisse, en Islande ou en Norvège233;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse232;
+présentée dans un Etat membre ou en Suisse234;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse233.
+Membre ou en Suisse235.
 
 Introduite par le ch. 1 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -4101,12 +4094,12 @@ RS 0.142.395.141
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 2234
+Annexe 2236
 
-Modification du droit en vigueur235
+Modification du droit en vigueur237
 
-234
-235
+236
+237
 
 60
 
