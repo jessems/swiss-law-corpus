@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.600"
 title: "Gesetz über das E-Government"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/85976/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17491"
 format: "pdf-layout"
 ---
@@ -158,14 +158,15 @@ Der Kanton ist zuständig für den Betrieb von E-Government-Lösungen. Er kann d
 
 Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen Vollzugsvorschriften.
 
-###### § 17 Volksabstimmung, Inkrafttreten
+###### § 17[^3] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^3] § 13 Abs. 2 tritt ein Jahr danach in Kraft.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4] § 13 Abs. 2 tritt ein Jahr danach in Kraft.
 
-[^1]: GS 22-71.
+[^1]: GS 22-71 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 27. September 2009 mit 22 434 Ja gegen 12 121 Nein (Abl 2009 2244).
-[^3]: 1. Januar 2010 (Abl 2009 2546); § 13 Abs. 2 am 1. Januar 2011.
+[^3]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^4]: 1. Januar 2010 (Abl 2009 2546); § 13 Abs. 2 am 1. Januar 2011; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
