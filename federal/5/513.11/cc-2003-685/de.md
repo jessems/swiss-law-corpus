@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2013)
+vom 26. November 2003 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 60 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
-3. Februar 19951 (MG),2
-und auf die Artikel 6 Absatz 2, 9 Absatz 1 und 13 Absatz 1 der Verordnung der
-Bundesversammlung vom 4. Oktober 20023 über die Organisation der Armee,
+gestützt auf die Artikel 60 Absatz 3 und 150 Absatz 1 des Militärgesetzes
+vom 3. Februar 19951 (MG),
+und auf die Artikel 9 Absatz 1 und 13 Absatz 1 der Verordnung der
+Bundesversammlung vom 4. Oktober 20022 über die Organisation der Armee,3
 verordnet:
 Art. 14
 
@@ -66,10 +66,10 @@ AS 2003 4731
 1
 SR 510.10
 2
-Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6101).
-3
 SR 513.1
+3
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4465).
 4
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6101).
@@ -90,14 +90,8 @@ Nicht in Formationen eingeteilte Angehörige der Armee
 1 Zu den nicht in Formationen eingeteilten Angehörigen der Armee nach Artikel 60
 
 MG gehören:
-a.
-
-…6
-
-b.7
-
-Zugewiesene nach Artikel 6 MG;
-
+a.6 …
+b.7 Zugewiesene nach Artikel 6 MG;
 c.
 
 Auslandurlauber: Militärdienstpflichtige, die sich im bewilligten Auslandurlaub befinden;
@@ -156,11 +150,11 @@ SR 512.21
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6195).
 
-513.11
-
-Verordnung
+Organisation der Armee. V
 
 c.
+
+513.11
 
 die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
 Armee oder zur Reserve.
@@ -244,7 +238,7 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 513.11
 
-Verordnung
+Organisation der Armee. V
 
 Anhang16
 (Art. 4 Abs. 1)
@@ -253,7 +247,7 @@ Anhang16
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe
 AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101,
-2011 6195, 2012 6985).
+2011 6195, 2012 6985, 2013 4465).
 
 5
 
