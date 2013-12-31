@@ -1,33 +1,33 @@
 ---
 jurisdiction: "SZ"
 number: "140.310"
-title: "Verordnung über die Gleichstellung von Frau und Mann"
+title: "Kantonales Gleichstellungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84566/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17133"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Gleichstellung von Frau und Mann[^1]
+# Kantonales Gleichstellungsgesetz (KGIG)[^1]
 
 (Vom 8. Mai 1996)
 
 Der Kantonsrat des Kantons Schwyz,[^2]
 
-in Ausführung des Bundesgesetzes über die Gleichstellung von Frau und Mann (GIG) vom 24. März 1995,[^3] gestützt auf Art. 4 Abs. 2 BV sowie auf § 40 Buchstabe h der Kantonsverfassung,[^4] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über die Gleichstellung von Frau und Mann (GIG) vom 24. März 1995,[^3] gestützt auf Art. 4 Abs. 2 BV, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 # I. Allgemeines
 
-###### § 1[^5] Zweck
+###### § 1[^4] Zweck
 
-Diese Verordnung regelt die Organisation und das Verfahren für die Ausführung des Bundesgesetzes über die Gleichstellung von Frau und Mann und sieht weitere Massnahmen zur Förderung der tatsächlichen Gleichstellung von Frau und Mann vor.
+Dieses Gesetz regelt die Organisation und das Verfahren für die Ausführung des Bundesgesetzes über die Gleichstellung von Frau und Mann und sieht weitere Massnahmen zur Förderung der tatsächlichen Gleichstellung von Frau und Mann vor.
 
-###### § 2[^6] Geltungsbereich
+###### § 2[^5] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung ist anwendbar auf privatrechtliche und öffentlich-rechtliche Arbeitsverhältnisse.
+<sup>1</sup> Dieses Gesetz ist anwendbar auf privatrechtliche und öffentlich-rechtliche Arbeitsverhältnisse.
 
 <sup>2</sup> Sie ordnet die Bestellung, die Aufgaben und Organisation der Kantonalen Kommission für die Gleichstellung von Frau und Mann.
 
@@ -41,7 +41,7 @@ Diese Verordnung regelt die Organisation und das Verfahren für die Ausführung 
 
 <sup>3</sup> Vorbehalten bleibt die Zuständigkeit gesamtarbeitsvertraglich eingesetzter Schlichtungsstellen.
 
-###### § 4[^7] Wahl
+###### § 4[^6] Wahl
 
 <sup>1</sup> Der Regierungsrat wählt für eine vierjährige Amtsdauer die Schlichtungsstelle. Ihre Zusammensetzung richtet sich nach der Schweizerischen Zivilprozessordnung.
 
@@ -53,7 +53,7 @@ Diese Verordnung regelt die Organisation und das Verfahren für die Ausführung 
 
 <sup>2</sup> Sie führt Schlichtungsverhandlungen sowohl im Zusammenhang mit privatrechtlichen als auch öffentlich-rechtlichen Arbeitsverhältnissen durch.
 
-###### § 6[^8] Verfahren
+###### § 6[^7] Verfahren
 
 <sup>1</sup> Vor Einreichung einer gerichtlichen Klage oder einer Beschwerde ist ein Schlichtungsverfahren durchzuführen.
 
@@ -67,7 +67,7 @@ Die Schlichtungsstelle steht unter der Aufsicht des Regierungsrates.
 
 # III. Gerichtliche Verfahren
 
-###### § 8[^9] Privatrechtliche Arbeitsverhältnisse
+###### § 8[^8] Privatrechtliche Arbeitsverhältnisse
 
 Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten Verfahren nach der Schweizerischen Zivilprozessordnung beurteilt.
 
@@ -75,7 +75,7 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 <sup>1</sup> Die Verwaltungsbehörden und die Gerichte des Kantons und der Bezirke befinden mittels Verfügungen über die Unterlassung, die Beseitigung und die Feststellung von Diskriminierungen im Erwerbsleben.
 
-<sup>2</sup> Für den Erlass dieser Verfügungen ist die Verordnung über die Verwaltungsrechtspflege[^10] anwendbar.
+<sup>2</sup> Für den Erlass dieser Verfügungen ist das Verwaltungsrechtspflegegesetz[^9] anwendbar.
 
 ###### § 10 Verwaltungsrechtspflege
 
@@ -85,7 +85,7 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 <sup>3</sup> Kommt keine Einigung zustande, ist innert 20 Tagen seit Eröffnung der Schlichtungsbescheinigung Beschwerde einzureichen.
 
-# IV. Gleichstellungskommission[^11]
+# IV. Gleichstellungskommission[^10]
 
 ###### § 11 Wahl
 
@@ -133,27 +133,26 @@ Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten V
 
 Die Kommission kann mit Förderungsbeiträgen Programme und Tätigkeiten unterstützen, die neuartig sind und vom Bund nicht unterstützt werden.
 
-# V. Schlussbestimmungen[^12]
+# V. Schlussbestimmungen[^11]
 
-###### § 17[^13] Referendum, Inkrafttreten
+###### § 17[^12] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 19-116 mit Änderungen vom 10. September 1997 (GS 19-208) und vom 18. November 2009 (Justizverordnung, GS 22-82m).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-116 mit Änderungen vom 10. September 1997 (GS 19-208), vom 18. November 2009 (Justizverordnung, GS 22-82m) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Fassung vom 10. September 1997.
 [^3]: BbI 1995 S. 382 ff.
-[^4]: SRSZ 100.000.
-[^5]: Fassung vom 10. September 1997.
-[^6]: Abs. 2 neu eingefügt am 10. September 1997.
-[^7]: Abs. 1 in der Fassung vom 18. November 2009.
-[^8]: Abs. 2 in der Fassung vom 18. November 2009.
-[^9]: Fassung vom 18. November 2009.
-[^10]: SRSZ 234.110.
-[^11]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
-[^12]: Fassung vom 10. September 1997.
-[^13]: Bisheriger § 12 in der Nummerierung vom 10. September 1997.
-[^14]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900). Inkrafttreten der Änderungen vom 10. September 1997 am 1. Januar 1998 (Abl 1997 1640) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
+[^4]: Fassung vom 10. September 1997.
+[^5]: Abs. 2 neu eingefügt am 10. September 1997.
+[^6]: Abs. 1 in der Fassung vom 18. November 2009.
+[^7]: Abs. 2 in der Fassung vom 18. November 2009.
+[^8]: Fassung vom 18. November 2009.
+[^9]: SRSZ 234.110.
+[^10]: Abschnitt IV., §§ 11 bis 16, neu eingefügt am 10. September 1997.
+[^11]: Fassung vom 10. September 1997.
+[^12]: Bisheriger § 12 in der Nummerierung vom 10. September 1997; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^13]: Am 1. Juli 1996 in Kraft getreten (AbI 1996 900). Inkrafttreten der Änderungen vom 10. September 1997 am 1. Januar 1998 (Abl 1997 1640), vom 18. November 2009 am 1. Ja-nuar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974.
