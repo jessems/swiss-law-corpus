@@ -3,690 +3,464 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14262/de"
+version: "2014-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/1289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 850.15
 
-Verordnung
-über die Kinder- und Jugendhilfe
-Vom 5. September 2006
+Verordnung<br>über die Kinder- und Jugendhilfe
 
-GS 35.0971
+Vom 03.12.2013 (Stand 01.01.2014)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung 1 sowie gestützt § 28a Absatz 2 des Sozialhilfegesetzes
-(SHG) vom 21. Juni 2001 2 , beschliesst:
-§1
-Regelungsbereich
-Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes 3 im Bereich der
-Hilfe an Kinder und Jugendliche in W ohnheimen und in Pflegefamilien.
-2
-Sie regelt
-a. die Anerkennung von Wohnheimen und von Pflegefamilien,
-b. die Beiträge an die Kosten von Kindern und Jugendlichen in W ohnheimen
-und in Pflegefamilien,
-c. die Kostenbeteiligung der Unterhaltspflichtigen.
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-1
+gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1] sowie § 28a des Gesetzes vom 21. Juni 2001[^2] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG),
 
-A.
-I.
+beschliesst:
 
-Anerkennung von Wohnheimen
-Innerkantonal
+###### § 1 Regelungsbereich
 
-§2
-Anerkennung
-W ohnheime im Kanton können anerkannt werden, wenn
-a. sie eine Einrichtung der stationären Jugendhilfe sind,
-b. sie überwiegend Minderjährige zur Betreuung aufnehmen,
-c. sie im Besitze einer Betriebsbewilligung sind,
-d. sie ihre Betriebsrechungen offenlegen, eine Kostenrechnung führen und
-einen wirtschaftlichen Betrieb gewährleisten können,
-e. ihr Platzangebot und ihr Konzept einem ausgewiesenem qualitativen und
-quantitativen Bedarf des Kantons oder einer Region entsprechen.
-1
-2
-3
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes im Bereich der Hilfe an Kinder und Jugendliche in Wohnheimen und in Pflegefamilien.
 
-GS 29.276, SGS 100
-GS 34.143, SGS 850
-GS 34.143, SGS 850
+<sup>2</sup> Sie regelt
 
-90 - 1.1.2013
+- a. die Anerkennung von Wohnheimen und von Pflegefamilien;
+- b. die Beiträge an die Kosten von Kindern und Jugendlichen in Wohnheimen und in Pflegefamilien;
+- c. die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 Sozialhilfegesetz weiterhin Anspruch auf Beiträge haben.
 
-2
+# 1 Anerkennung von Wohnheimen
 
-850.15
+# 1.1 Innerkantonal
 
-§3
-Entscheid
-1
-Das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt) entscheidet
-über die Anerkennungsgesuche.1
-2
-Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission "Gemeinsame Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt und Basel-Landschaft" einzuholen.
-3
-Das Amt unterstellt anerkannte W ohnheime, welche die Voraussetzungen der
-Interkantonalen Vereinbarung vom 13. Dezember 2002 2 für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.3
-§4
-Leistungsvereinbarungen
-1
-Der Kanton und die anerkannten W ohnheime regeln die gegenseitigen Leistungen in einer Leistungsvereinbarung.
-2
-Das Amt ist für den Abschluss der Leistungsvereinbarung zuständig.4
+###### § 2 Anerkennung
 
-II.
+<sup>1</sup> Wohnheime im Kanton können anerkannt werden, wenn
 
-Ausserkantonal
+- a. sie eine Einrichtung der stationären Jugendhilfe sind;
+- b. sie überwiegend Minderjährige zur Betreuung aufnehmen;
+- c. sie im Besitze einer Betriebsbewilligung sind,
+- d. sie ihre Betriebsrechungen offenlegen, eine Kostenrechnung führen und einen wirtschaftlichen Betrieb gewährleisten können;
+- e. ihr Platzangebot und ihr Konzept einem ausgewiesenem qualitativen und quantitativen Bedarf des Kantons oder einer Region entsprechen;
+- f. sich ihr Bestand und die Qualifikation ihres Personals nach dem Betreuungsbedarf der Kinder und Jugendlichen richten.
 
-§5
-Anerkennung aufgrund interkantonalen Rechts
-1
-Der Kanton anerkennt in der Regel ausserkantonale Wohnheime für Kinder und
-Jugendliche, wenn sie der Standortkanton der Vereinbarung für soziale Einrichtungen unterstellt hat.
-2
-In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
-§6
-Weitere Anerkennung
-1
-Der Kanton kann ausserkantonale W ohnheime für Kinder und Jugendliche, die
-nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen,
-wenn
-a. sie vom Bundesamt für Justiz Betriebsbeiträge erhalten, oder wenn
-b. ...5
-c. sie den Nachweis spezifischer-sozialpädagogischer Betreuungsarbeit erbringen.
-2
+###### § 3 Entscheid
 
-Im Falle von Absatz 1 Buchstabe c müssen sie im Besitze einer Betriebsbewilligung des Standortkantons sein und müssen ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen sowie einen wirtschaftlichen Betrieb gewährleisten können.
-3
-Das Amt entscheidet über die Anerkennung.6
-1
-2
-3
-4
-5
-6
+<sup>1</sup> Das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt) entscheidet über die Anerkennungsgesuche.
 
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-GS 35.726, SGS 855.2
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Aufgehoben am 18. Oktober 2011 (GS 37.657), mit Wirkung ab 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
+<sup>2</sup> Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission «Gemeinsame Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt und Basel-Landschaft» einzuholen.
 
-90 - 1.1.2013
+<sup>3</sup> Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^3] für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
 
-3
+###### § 4 Leistungsvereinbarungen
 
-850.15
+<sup>1</sup> Der Kanton und die anerkannten Wohnheime regeln die gegenseitigen Leistungen in einer Leistungsvereinbarung.
 
-4
+<sup>2</sup> Das Amt ist für den Abschluss der Leistungsvereinbarung zuständig.
 
-Der Kanton und die anerkannten ausserkantonalen W ohnheime regeln die
-gegenseitigen Leistungen in einer Leistungsvereinbarung. Das Amt ist für den
-Abschluss der Leistungsvereinbarung zuständig.1
+###### § 5 Reglemente
 
-III.
+<sup>1</sup> Das Amt kann zur einheitlichen Ausgestaltung der Leistungserbringung im Rahmen von Leistungsvereinbarungen inklusive Infrastruktur Reglemente erlassen.
 
-Individuell
+# 1.2 Ausserkantonal
 
-§7
-Individuelle Anerkennung
-1
-Der Kanton kann ein inländisches Heim auf Antrag der anordnenden oder
-indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes
-oder Jugendlichen anerkennen.
-2
-Das Amt entscheidet über die Anerkennung.2
+###### § 6 Anerkennung aufgrund interkantonalen Rechts
 
-B.
+<sup>1</sup> Der Kanton anerkennt in der Regel ausserkantonale Wohnheime für Kinder und Jugendliche, wenn sie der Standortkanton der Vereinbarung für soziale Einrichtungen unterstellt hat.
 
-Anerkennung von Pflegefamilien
+<sup>2</sup> In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
 
-§8
-Anerkennung (§ 30 Abs. 2 SHG)
-1
-Pflegefamilien, die ein Kind, welches das 18. Altersjahr noch nicht vollendet
-hat, zur Familienpflege im Sinne von Artikel 4 Absatz 1 der Verordnung 3 über die
-Aufnahme von Kindern zur Pflege und Adoption aufnehmen, können anerkannt
-werden.
-2
-Die Anerkennung wird wie folgt abgestuft:
-a. Pflegefamilie,
-b. Fachpflegefamilie,
-c. Pflegefamilie für Sofortaufnahmen.
-§9
-Anerkennung als Pflegefamilie
-1
-Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden,
-a. wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes ist,
-oder
-b. wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das fragliche Pflegekinderverhältnis keine Bewilligung vorsieht.
-2
+###### § 7 Weitere Anerkennung
 
-Die Anerkennung setzt einen schriftlichen Pflegevertrag zwischen den Pflegeeltern und der gesetzlichen Vertretung des Pflegekindes voraus.
-3
-Der Pflegevertrag muss mindestens regeln:
+<sup>1</sup> Der Kanton kann ausserkantonale Wohnheime für Kinder und Jugendliche, die nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen, wenn
 
-1
-2
-3
+- a. sie vom Bundesamt für Justiz Betriebsbeiträge erhalten, oder wenn
+- b. sie den Nachweis spezifischer-sozialpädagogischer Betreuungsarbeit erbringen.
 
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-SR 211.222.338
+<sup>2</sup> Im Falle von Absatz 1 Buchstabe b müssen sie im Besitze einer Betriebsbewilligung des Standortkantons sein, ihre Betriebsrechnung offenlegen, eine Kostenrechnung führen, einen Bestand und eine Qualifikation ihres Personals entsprechend dem Betreuungsbedarf der Kinder und Jugendlichen aufweisen sowie einen wirtschaftlichen Betrieb gewährleisten können.
 
-90 - 1.1.2013
+<sup>3</sup> Das Amt entscheidet über die Anerkennung.
 
-4
+<sup>4</sup> Der Kanton und die anerkannten ausserkantonalen Wohnheime regeln die gegenseitigen Leistungen in einer Leistungsvereinbarung. Das Amt ist für den Abschluss der Leistungsvereinbarung zuständig.
 
-850.15
+# 1.3 Individuell
 
-a. den Zeitpunkt des Beginns des Pflegekinderverhältnisses;
-b. das Pflegegeld, welches nicht höher ist als der maximale kantonale Beitrag;
-c. die Kostenträgerschaften für alle finanziellen Aufwendungen für das Pflegekind wie Kleider, Schulauslagen, Versicherungsprämien usw.;
-d. den Kontakt mit der Schule oder mit der Arbeitgeberin oder dem Arbeitgeber;
-e. die Aufenthalte bei den Eltern.
-§ 10
-Anerkennung als Fachpflegefamilie
-Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie die besondere
-Fachlichkeit, eine entsprechende Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann.
-§ 11
-Anerkennung als Pflegefamilie für Sofortaufnahmen
-1
-Eine Familie kann als Pflegefamilie für Sofortaufnahmen anerkannt werden,
-wenn sie fachlich geeignet ist, sich kontinuierlich fortbildet und sich verpflichtet,
-ein Kind in Krisensituationen unverzüglich für eine Zeit von höchstens 90 Tagen
-bei sich aufzunehmen.
-2
-Die Anerkennung ist für die Dauer der Verpflichtung gemäss Absatz 1 befristet.
-§ 12
-Entscheid
-1
-Das Amt entscheidet über Anerkennungsgesuche.1
-2
-Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
-werden.
+###### § 8 Anerkennung im Einzelfall
 
-C.
-I.
+<sup>1</sup> Der Kanton kann ein inländisches Heim auf Antrag der Kindesschutzbehörde oder der indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes oder Jugendlichen anerkennen.
 
-Beiträge an Unterbringungen
-In Wohnheimen
+<sup>2</sup> Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Absatz 1 Buchstabe b und Absatz 2 erfüllt sind.
 
-§ 13
-Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
-1
-Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie
-an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem
-W ohnsitz im Kanton in anerkannten, inländischen oder benachbarten ausländischen W ohnheimen, sofern die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder kindesschutzrechtlich angeordnet ist.2
-2
-Er gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und
-Jugendlichen in dezentralen, sozialpädagogischen Zusatzangeboten anerkannter Heime, sofern die Angebote gemäss den Regelungen des Bundesamtes für
-Justiz als beitragsberechtigt anerkannt sind.
-1
-2
+<sup>3</sup> Die Kindesschutzbehörde oder die indizierende Stelle muss den Nachweis erbringen, dass kein geeigneter Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird.
 
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
+<sup>4</sup> Das Amt entscheidet über die Anerkennung.
 
-90 - 1.1.2013
+# 2 Anerkennung von Pflegefamilien
 
-5
+###### § 9 Anerkennung (§ 30 Abs. 2 SHG)
 
-850.15
+<sup>1</sup> Pflegefamilien, die Minderjährige im Sinne von Artikel 4 Absatz 1 und 2 der Verordnung vom 19. Oktober 1977[^4] über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
 
-§ 14
-Gesuch
-Die indizierende Stelle oder die anordnende Behörde stellt für die Unterhaltspflichtigen das Beitragsgesuch. Die indizierende Stelle muss dazu unterschriftlich bevollmächtigt sein.
-2
-Das Gesuch ist vor dem Heimeintritt dem Amt einzureichen. In Notfällen kann
-das Gesuch unmittelbar nach dem Heimeintritt eingereicht werden.1
+<sup>2</sup> Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren Haushalt aufnehmen.
 
-1
+<sup>3</sup> Die Anerkennung wird wie folgt abgestuft:
 
-§ 15
-Ausrichtung
-Der Beitrag wird an das W ohnheim ausgerichtet.
+- a. Pflegefamilie,
+- b. Fachpflegefamilie,
+- c. Pflegefamilie für Kriseninterventionen.
 
-II.
+###### § 10 Anerkennung als Pflegefamilie
 
-In anerkannten Pflegefamilien
+<sup>1</sup> Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden,
 
-§ 16
-Beiträge (§ 28 Abs. 1 Buchst. b, § 28 Abs. 2 SHG)
-1
-Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von
-Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien für
-Sofortaufnahmen, sofern die Aufnahme fachlich indiziert oder jugendstrafrechtlich oder kindesschutzrechtlich angeordnet ist.2
-2
-Der Beitrag für die Aufnahme durch eine anerkannte Pflegefamilie entspricht
+- a. wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006[^5] über die Einführung des Zivilgesetzbuches (EG ZGB) ist, oder
+- b. wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das fragliche Pflegekinderverhältnis keine Bewilligung vorsieht, oder
+- c. wenn sie eine Minderjährige oder einen Minderjährigen, die oder der nicht bereits untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege aufnimmt.
+
+<sup>2</sup> Die Anerkennung setzt einen schriftlichen Pflegevertrag zwischen den Pflegeeltern und der gesetzlichen Vertretung des Pflegekindes voraus.
+
+<sup>3</sup> Der Pflegevertrag muss mindestens regeln
+
+- a. den Zeitpunkt des Beginns des Pflegekinderverhältnisses;
+- b. das Pflegegeld, welches nicht höher ist als der maximale kantonale Beitrag;
+- c. die Kostenträgerschaften für alle finanziellen Aufwendungen für das Pflegekind wie Kleider, Schulauslagen, Versicherungsprämien usw.;
+- d. den Kontakt mit der Schule oder mit der Arbeitgeberin oder dem Arbeitgeber;
+- e. die Aufenthalte bei den Eltern.
+
+###### § 11 Anerkennung als Fachpflegefamilie
+
+<sup>1</sup> Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie die besondere Fachlichkeit, eine entsprechende Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann.
+
+###### § 12 Anerkennung als Pflegefamilie für Kriseninterventionen
+
+<sup>1</sup> Eine Familie kann als Pflegefamilie für Kriseninterventionen anerkannt werden, wenn sie:
+
+- a. im Besitz einer Bewilligung des Angebots zur entgeltlichen Aufnahme bis zu 3 Monaten gemäss § 76 Absatz 2 EG ZGB ist;
+- b. fachlich geeignet ist;
+- c. sich kontinuierlich fortbildet;
+- d. mit einem Pflegefamiliendienst zusammenarbeitet und
+- e. sich verpflichtet, bei Bedarf ein Kind in einer Krisensituation unverzüglich für eine Zeit von höchstens 90 Tagen bei sich aufzunehmen und bei einem voraussichtlichen Pflegeverhältnis von mehr als 2 Wochen einen Pflegevertrag gemäss § 10 Absätze 2 und 3 abzuschliessen.
+
+<sup>2</sup> Die Anerkennung ist auf maximal 2 Jahre befristet.
+
+###### § 13 Entscheid
+
+<sup>1</sup> Das Amt entscheidet über Anerkennungsgesuche.
+
+<sup>2</sup> Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden werden.
+
+# 3 Beiträge an Unterbringungen
+
+# 3.1 In Wohnheimen
+
+###### § 14 Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
+
+<sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
+
+<sup>2</sup> Beiträge an ausserkantonale Unterbringungen werden nur ausgerichtet, wenn der Nachweis erbracht ist, dass innerkantonal kein geeigneter Platz in einem anerkannten Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird.
+
+<sup>3</sup> Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
+
+<sup>4</sup> Er gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in dezentralen, sozialpädagogischen Zusatzangeboten anerkannter Heime, sofern die Angebote gemäss den Regelungen des Bundesamtes für Justiz als beitragsberechtigt anerkannt sind.
+
+###### § 15 Gesuch
+
+<sup>1</sup> Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen ohne Unterhaltspflichtige mit einem Einkommen sowie für die jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die indizierende Stelle muss dazu schriftlich bevollmächtigt sein.
+
+<sup>2</sup> Das Gesuch ist dem Amt zusammen mit der Berechnung der Kostenbeteiligung inklusive der relevanten Nachweise zu Einkommen und Vermögen vor dem Heimeintritt einzureichen. Bei Kriseninterventionen kann das Gesuch unmittelbar nach dem Heimeintritt eingereicht werden.
+
+###### § 16 Ausrichtung
+
+<sup>1</sup> Der Beitrag wird an das Wohnheim ausgerichtet.
+
+# 3.2 In anerkannten Pflegefamilien
+
+###### § 17 Beiträge (§ 28 Abs. 1 Buchst. b, § 28 Abs. 2 SHG)
+
+<sup>1</sup> Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien für Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
+
+<sup>2</sup> Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens
+
+- a. bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat,
+- b. bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat,
+- c. bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52 für ein Pflegekind pro Tag.
+
+<sup>3</sup> Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht
+
 dem vereinbarten Pflegegeld, beträgt jedoch höchstens
-a. bei W ochenpflege 1'200 Fr. für ein Pflegekind pro Monat,
-b. bei Dauerpflege 1'600 Fr. für ein Pflegekind pro Monat.
-3
-
-Der Beitrag für die Aufnahme durch eine anerkannte Fachpflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens
-a. bei W ochenpflege 1'920 Fr. für ein Pflegekind pro Monat,
-b. bei Dauerpflege 2'400 Fr. für ein Pflegekind pro Monat.
-4
-
-Beziehen die Pflegefamilien gemäss den Absätzen 2 und 3 die Kinderzulage,
-werden die Beiträge um diese gekürzt.
-5
-Der Beitrag an die Sofortaufnahme durch eine anerkannte Pflegefamilie für
-Sofortaufnahmen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens 90 Fr. für ein Pflegekind pro Tag. Er wird höchstens während 90 Tagen
-ausgerichtet.
-6
-Werden für ein Pflegekind Hilflosenentschädigung, Intensivpflegezuschlag oder
-Kostgeldbeitrag als zweckgerichtete Sozialversicherungsleistungen ausgerichtet,
-werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie über das
-vereinbarte Pflegegeld hinaus an die Pflegeeltern weiter geleitet.3
-1
-2
-3
-
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-Ergänzung vom 19. Dezember 2006 (GS 35.1133), in Kraft seit 1. Januar 2007.
-
-90 - 1.1.2013
-
-6
-
-850.15
-
-§ 17
-Wochenpflege, Dauerpflege
-Als W ochenpflege gilt die Aufnahme während der W oche sowie während
-höchstens einem W ochenende pro Kalendermonat.
-2
-Als Dauerpflege gilt jede längere Aufnahme als diejenige gemäss Absatz 1.
-
-1
-
-§ 18
-Gesuch
-Die indizierende Stelle oder die anordnende Behörde stellt für die Unterhaltspflichtigen das Beitragsgesuch. Die indizierende Stelle muss dazu unterschriftlich bevollmächtigt sein.
-2
-Das Gesuch ist vor dem Beginn des Aufenthaltes in der Pflegefamilie dem Amt
-einzureichen. In Notfällen kann das Gesuch unmittelbar nach dem Beginn
-eingereicht werden.1
-
-1
-
-§ 19
-Ausrichtung
-Der Beitrag wird monatlich an die Pflegeeltern ausgerichtet.
-
-III.
-
-Gemeinsame Bestimmungen
-
-§ 20
-Beiträge für Volljährige (§ 28 Abs. 2 SHG)2
-Als wichtige Gründe für die Beitragsgewährung über den Zeitpunkt der Volljährigkeit hinaus gelten insbesondere:3
-a. der bevorstehende Abschluss einer schulischen Ausbildung,
-b. der bevorstehende Abschluss einer beruflichen Ausbildung,
-c. das bevorstehende Ende einer strafrechtlichen Massnahme.
-§ 214
-Beitragsverfügung
-1
-Das Amt verfügt die Beiträge.
-2
-Es stützt sich inhaltlich auf die Indikation oder die kindesschutzrechtliche oder
-jugendstrafrechtliche Anordnung ab.5
-§ 22
-Indikation (§ 28 Abs. 2 SHG)
-Zur Indikation sind ermächtigt:
-a. die Sozialdienste der Gemeinden,
-b. die Amtsvormundschaftsstellen,
-c. die Beratungsstelle für Behinderte der Stiftung Mosaik,
-1
-2
-3
-4
-5
-
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-
-90 - 1.1.2013
-
-7
-
-850.15
-
-d. die Sozialberatung der Birmann-Stiftung,
-e. der Kinder- und Jugendpsychiatrische Dienst im Falle einer kinder- und
-jugendpsychiatrischen Indikation;
-f. der Schulpsychologische Dienst im Falle einer sonderschulischen Indikation;
-g.1 das Amt im Falle tageweiser Aufenthalte behinderter Kinder und Jugendlicher
-zur Entlastung der Eltern.
-§ 23
-
-Kindesschutzrechtliche und jugendstrafrechtliche
-Anordnungen (§ 28 Abs. 2 SHG)2
-1 3
-Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
-a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB 4 gegenüber
-Minderjährigen angeordneten Unterbringungen,
-b. die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel
-428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz
-1 ZGB gegenüber bevormundeten Minderjährigen angeordneten Unterbringungen,
-c. die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber
-Minderjährigen angeordneten Unterbringungen.
-2
-Jugendstrafrechtliche Anordnungen im Sinne dieser Verordnung sind die
-stationären Beobachtungs- und Erziehungsmassnahmen, welche die gemäss
-kantonalem Jugendstrafverfahrensgesetz zuständige Behörde gestützt auf die
-Artikel 5, 9 und 15 des Jugendstrafgesetzes (JStG ) gegenüber Jugendlichen
-anordnet.5
-
-D.
-I.
-
-Kostenbeteiligung der Unterhaltspflichtigen
-Allgemeine Bestimmungen
-
-§ 24
-Grundsätze (§ 28a Abs. 1 und 2 SHG)
-1
-Die Unterhaltspflichtigen sowie die volljährigen Jugendlichen haben sich nach
-Massgabe ihrer finanziellen Leistungskraft sowie mit zweckgerichteten Sozialversicherungsleistungen an den Beiträgen gemäss den §§ 13 und 16 zu beteiligen.6
-2
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft ist unabhängig
-von der Anzahl untergebrachter Kinder oder Jugendlicher einer unterhaltspflichtigen Person.
-1
-2
-3
-4
-5
-6
-
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-SR 210
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-
-90 - 1.1.2013
-
-8
-3
-
-850.15
-Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
-
-§ 25
-Kostenbeteiligung nach Monaten
-Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten bleibt
-§ 26.
-2
-Sie entfällt für den betreffenden Kalendermonat, wenn sich ein Kind oder
-Jugendlicher bei längerfristigem Aufenthalt weniger als 10 aufeinander folgende
-Tage eines Kalendermonats im W ohnheim oder in der Pflegefamilie aufhält.
-1
-
-§ 26
-Kostenbeteiligung nach Tagen
-Die Kostenbeteiligung wird nach Tagen erhoben:
-a. bei voraussehbarem Heimaufenthalt bis zu 90 Tagen;
-b. bei Aufenthalten in Heimen, an welche die eidgenössische Invalidenversicherung Betriebsbeiträge ausrichtet;
-c. bei Aufenthalt in einer Pflegefamilie für Sofortaufnahmen.
-
-1
-
-2
-
-Die beteiligungspflichtigen Tage
-a. beginnen in den Fällen von Absatz 1 Buchstaben a und c am Eintrittstag und
-enden mit dem Austrittstag,
-b. richten sich im Falle von Absatz 1 Buchstabe b nach den Bestimmungen des
-Bundesamtes für Sozialversicherung.
-§ 27
-Verfügung
-Die indizierende Stelle und die anordnende Behörde klären den Sachverhalt für
-die Verfügung der Kostenbeteiligung ab.
-2
-Das Amt verfügt die Kostenbeteiligungen und zieht sie bei den Unterhaltspflichtigen bzw. bei den volljährigen Jugendlichen ein.1
-3
-Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.2
-
-1
-
-II.
-
-Finanzielle Leistungskraft
-
-§ 28
-
-Kostenbeteiligung bei gemeinsamem Haushalt (§ 28a Abs. 2
-SHG)
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für gemeinsam Unterhaltspflichtige, die in gemeinsamem Haushalt leben, mit einem
-massgebenden Jahreseinkommen
-a. über 100'000 Fr. 13,5% desselben pro rata, jedoch höchstens 1'250 Fr pro
-Monat oder 42 Fr. pro Tag,
-b. über 95'000 Fr. bis 100'000 Fr. 12,5% desselben pro rata,
-1
-2
-
-Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
-Fassung vom 18. Oktober 2011 (GS 37.657), in Kraft seit 1. Januar 2012.
-
-90 - 1.1.2013
-
-9
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-
-850.15
-über 90'000 Fr. bis 95'000 Fr. 11,5% desselben pro rata,
-über 85'000 Fr. bis 90'000 Fr. 10,5% desselben pro rata,
-über 80'000 Fr. bis 85'000 Fr. 9,5% desselben pro rata,
-über 75'000 Fr. bis 80'000 Fr. 8,5% desselben pro rata,
-über 70'000 Fr. bis 75'000 Fr. 7,5% desselben pro rata,
-über 65'000 Fr. bis 70'000 Fr. 6,5% desselben pro rata,
-über 60'000 Fr. bis 65'000 Fr. 5,5% desselben pro rata,
-über 55'000 Fr. bis 60'000 Fr. 4,5% desselben pro rata,
-bis 55'000 Fr. null.
-
-§ 29
-Kostenbeteiligung in den übrigen Fällen (§ 28a Abs. 2 SHG)
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
-übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen
-a. über 85'000 Fr. 16% desselben pro rata, jedoch höchstens 1'250 Fr pro
-Monat oder 42 Fr. pro Tag,
-b. über 80'000 Fr. bis 85'000 Fr. 15% desselben pro rata,
-c. über 75'000 Fr. bis 80'000 Fr. 14% desselben pro rata,
-d. über 70'000 Fr. bis 75'000 Fr. 13% desselben pro rata,
-e. über 65'000 Fr. bis 70'000 Fr. 12% desselben pro rata,
-f. über 60'000 Fr. bis 65'000 Fr. 11% desselben pro rata,
-g. über 55'000 Fr. bis 60'000 Fr. 10% desselben pro rata,
-h. über 50'000 Fr. bis 55'000 Fr. 9% desselben pro rata,
-i. über 45'000 Fr. bis 50'000 Fr. 8% desselben pro rata,
-j. über 40'000 Fr. bis 45'000 Fr. 7% desselben pro rata,
-k. über 35'000 Fr. bis 40'000 Fr. 6% desselben pro rata,
-l. bis 35'000 Fr. null.
-§ 30
-Spezielle Kostenbeteiligung
-1
-Bei tageweisen Aufenthalten behinderter Kinder und Jugendlicher zur Entlastung der Eltern beträgt die Kostenbeteiligung 20 Fr. pro Tag.
-2
-In Härtefällen ist die Kostenbeteiligung angemessen zu reduzieren.
-§ 31
-Massgebendes Jahreseinkommen
-Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen
-Kalenderjahr erzielten Gesamteinkommen beider unterhaltspflichtiger Personen
-im Falle von § 28 oder der unterhaltspflichtigen Person im Falle von § 29.
-2
-Das Gesamteinkommen besteht aus:
-a. Erwerbseinkommen, abzüglich der AHV-, ALV-, Pensionskassen- und NBUBeiträge;
-b. Kinder- und Familienzulagen;
-
-1
-
-90 - 1.1.2013
-
-10
-c.
-d.
-e.
-f.
-g.
-
-850.15
-Renten der AHV, der IV und anderer Sozialversicherungen;
-Leistungen der privaten und beruflichen Vorsorge;
-Einkünften aus Vermögen
-Unterhaltsbeiträgen;
-Ersatzeinkünften der Sozialversicherungen.
-
-3
-
-Vom Gesamteinkommen werden für jedes Kind 4'800 Fr. abgezogen, falls es
-nicht in einem Heim oder in einer Pflegefamilie untergebracht ist und für dessen
-Aufenthalt im eigenen Haushalt Unterhalt geleistet wird oder für das ausserhalb
-des eigenen Haushaltes Unterhalt von mehr als 2'400 Fr. pro Jahr geleistet wird.1
-4
-Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, richtet
-sich das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen
-im ersten Kalendermonat nach Eintritt der Veränderung.
-
-III.
-
-Sozialversicherungsleistungen
-
-§ 32
-Definition und Höhe (§ 28a Abs. 2 SHG)
-1
-Als zweckgerichtete Sozialversicherungsleistungen gelten diejenigen, die für
-die Unterbringung von Kindern und Jugendlichen in einem Heim oder in einer
-Pflegefamilie ausgerichtet werden.
-2
-Die Kostenbeteilligung beträgt:
-a. 70% der jährlichen Ergänzungsleistung,
-b. 100% der Hilflosenentschädigung mit dem Intensivpflegezuschlag und dem
-Kostgeldbeitrag pro Aufenthaltstag im Heim oder in der Pflegefamilie.
-
-E.
-
-Schlussbestimmungen
-
-§ 33
-Änderung der Heimverordnung
-Die Verordnung vom 25. September 20012 über die Bewilligung und Beaufsichtigung von Heimen (Heimverordnung) wird wie folgt geändert: ...3
-§ 34
-Änderung der Sozialhilfeverordnung
-Die Sozialhilfeverordnung vom 25. September 2001 4 wird wie folgt geändert: ...5
-
-1
-2
-3
-4
-5
-
-Fassung vom 19. Dezember 2006 (GS 35.1133), in Kraft seit 1. Januar 2007.
-GS 34.278, SGS 850.14
-GS 35.980
-GS 34.262, SGS 850.11
-GS 35.981
-
-90 - 1.1.2013
-
-11
-
-850.15
-
-§ 35
-Änderung der Straf- und Massnahmenvollzugsverordnung
-Die Verordnung vom 15. Januar 2002 1 über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert:
-...2
-§ 36
-Änderung der Alkohol- und Drogentherapieverordnung
-Die Verordnung vom 25. September 2001 3 über die Alkohol- und Drogentherapien (ADV) wird wie folgt geändert: ...4
-§ 37
-Änderung der Behindertenverordnung
-Die Verordnung vom 25. September 2001 5 über die Behindertenhilfe wird wie
-folgt geändert: ...6
-§ 38
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die Regierungsratsverordnung vom 22. November 1983 7 über das Verfahren
-zur Anerkennung als Fachstelle im Pflegekinderwesen,
-b. die Verordnung vom 25. September 2001 8 über die Kinder- und Jugendhilfe.
-§ 39
-In-Kraft-Treten
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
-1
-2
-3
-4
-5
-6
-7
-8
-
-GS 34.399, SGS 261.31
-GS 35.981
-GS 34.284, SGS 901.41
-GS 35.982
-GS 34.295, SGS 850.16
-GS 35.982
-GS 28.401, SGS 853.11
-GS 34.289, SGS 850.15
-
-90 - 1.1.2013
-
-12
-
-850.15
-
-Erlasstitel
-
-Verordnung
-über die Kinder- und Jugendhilfe
-
-SGS-Nr.
-
-850.15
-
-GS-Nr.
-
-35.0971
-
-Erlass-Datum
-
-5. September 2006
-
-In Kraft seit
-
-1. Januar 2007
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2013
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-90 - 1.1.2013
+
+- a. bei Wochenpflege CHF 2'030 für ein Pflegekind pro Monat,
+- b. bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat,
+- c. bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85 für ein Pflegekind pro Tag.
+
+<sup>4</sup> In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den Höchstbeträgen gemäss Absätzen 2 und 3 abgewichen werden.
+
+<sup>5</sup> Bei Wochenpflege und Dauerpflege wird der Beitrag unabhängig vom Eintritts- und Austrittsdatum für den ganzen Eintritts- und Austrittsmonat ausgerichtet.
+
+<sup>6</sup> Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens während 90 Tagen ausgerichtet.
+
+<sup>7</sup> Die Beträge gemäss Absätze 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für Unterkunft, Verpflegung und Kleidung von CHF 1070 pro Monat bei Dauerpflege und Wochenpflege bzw. CHF 35.70 pro Tag bei Kriseninterventionen und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege.
+
+<sup>8</sup> Hat ein Pflegekind Anspruch auf Hilflosenentschädigung bzw. Intensivpflegezuschlag, werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie zusätzlich an die Pflegefamilie ausgerichtet.
+
+###### § 18 AHV-rechtlicher Arbeitgeber
+
+<sup>1</sup> Sind die Beiträge an die Aufenthalts- und Betreuungskosten kleiner als die pauschalierten Auslagen gemäss § 17 liegt kein Erwerbseinkommen vor.
+
+<sup>2</sup> Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
+
+<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sowie die Entschädigungen sind in der Verordnung vom 12. März 2013[^6] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen.
+
+<sup>4</sup> Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
+
+###### § 19 Wochenpflege, Dauerpflege
+
+<sup>1</sup> Als Wochenpflege gilt die Aufnahme während der Woche sowie während höchstens 1 Wochenende pro Kalendermonat.
+
+<sup>2</sup> Als Dauerpflege gilt jede längere Aufnahme als diejenige gemäss Absatz 1.
+
+###### § 20 Gesuch
+
+<sup>1</sup> Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen ohne Unterhaltspflichtige mit einem Einkommen sowie für die jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die indizierende Stelle muss dazu unterschriftlich bevollmächtigt sein.
+
+<sup>2</sup> Das Gesuch ist dem Amt zusammen mit der Berechnung der Kostenbeteiligung inklusive der relevanten Nachweise zu Einkommen und Vermögen vor dem Beginn des Aufenthaltes in der Pflegefamilie einzureichen. Bei Kriseninterventionen kann das Gesuch unmittelbar nach dem Beginn eingereicht werden.
+
+###### § 21 Ausrichtung
+
+<sup>1</sup> Der Beitrag wird monatlich an die Pflegeeltern ausgerichtet.
+
+###### § 22 Administration und Auszahlung der Beiträge
+
+<sup>1</sup> Die Administration und die Auszahlung der Beiträge erfolgt:
+
+- a. bei sozialversicherungsrechtlich als unselbständige Erwerbstätigkeit qualifizierten Pflegeverhältnissen durch das Dienstleistungszentrum der FKD;
+- b. bei sozialversicherungsrechtlich als selbständige Erwerbstätigkeit qualifizierten Pflegeverhältnissen sowie bei anerkannten Pflegefamilien, die bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung angestellt sind, durch das Amt.
+
+# 3.3 Gemeinsame Bestimmungen
+
+###### § 23 Beiträge für junge Erwachsene (§ 28 Absatz 3 SHG)
+
+<sup>1</sup> Als wichtige Gründe für die Beitragsgewährung über den Zeitpunkt der Volljährigkeit hinaus gelten insbesondere:
+
+- a. der bevorstehende Abschluss einer schulischen Ausbildung,
+- b. der bevorstehende Abschluss einer beruflichen Ausbildung.
+
+###### § 24 Beitragsverfügung
+
+<sup>1</sup> Das Amt prüft die Gesuche gemäss §§ 15 und 20, bei Gesuchen durch die indizierende Stelle zudem die fachliche Indikation, und verfügt die Beiträge.
+
+<sup>2</sup> Es stützt sich inhaltlich auf die Indikation oder die kindesschutzrechtliche Anordnung ab.
+
+<sup>3</sup> Beiträge können grundsätzlich erst ab dem Zeitpunkt der Beitragsverfügung geltend gemacht werden. Ausgenommen sind Kriseninterventionen.
+
+###### § 25 Indizierende Stellen (§ 28 Abs. 2 SHG)
+
+<sup>1</sup> Zur Indikation ermächtigte Stellen sind:
+
+- a. die Sozialdienste der Gemeinden;
+- b. die Beratungsstelle der Stiftung Mosaik;
+- c. die Sozialberatung der Birmann-Stiftung;
+- d. die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
+- e. der Schulpsychologische Dienst im Falle einer sonderschulischen Indikation;
+- f. das Amt für tageweise Aufenthalte behinderter Kinder und Jugendlichen zur Entlastung der Erziehungsberechtigten, auf Antrag derselben.
+
+###### § 26 Fachliche Indikation (§ 28 Abs. 2 SHG)
+
+<sup>1</sup> Die fachliche Indikation umfasst insbesondere:
+
+- a. die anspruchsbegründende Situation,
+- b. den erzieherischen Bedarf,
+- c. die bisherigen Unterstützungsmassnahmen,
+- d. die geeigneten Unterstützungsmassnahmen,
+- e. die notwendigen Leistungen.
+
+<sup>2</sup> Eine fachliche Indikation für eine Unterbringung ist dann gegeben, wenn der Nachweis erbracht wird, dass keine mildere Massnahme möglich ist.
+
+###### § 27 Kindesschutzrechtliche Anordnungen (§ 28 Abs. 2 SHG)
+
+<sup>1</sup> Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
+
+- a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB4 gegenüber Minderjährigen angeordneten Unterbringungen,
+- b. die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel 428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
+- c. die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber Minderjährigen angeordneten Unterbringungen.
+
+# 4 Kostenbeteiligung
+
+# 4.1 Allgemeine Bestimmungen
+
+###### § 28 Grundsätze (§ 28a Abs. 1 und 2 SHG)
+
+<sup>1</sup> Die Unterhaltspflichtigen, die Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie die jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, haben sich nach Massgabe ihrer finanziellen Leistungskraft an den Beiträgen gemäss den §§ 14 und 17 zu beteiligen.
+
+<sup>2</sup> Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft ist unabhängig von der Anzahl untergebrachter Kinder oder Jugendlicher einer unterhaltspflichtigen Person.
+
+<sup>3</sup> Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
+
+<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^7] an der Deckung der Kosten der stationären Unterbringung.
+
+###### § 29 Kostenbeteiligung nach Monaten
+
+<sup>1</sup> Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten bleiben §§ 30 und 36.
+
+<sup>2</sup> Sie entfällt für den betreffenden Kalendermonat, wenn sich ein Kind oder eine Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalendermonats im Wohnheim oder in der Pflegefamilie aufhält.
+
+<sup>3</sup> Ist ein Kind oder eine Jugendliche bzw. ein Jugendlicher zur Wochenpflege oder im gleichen Umfang im Heim untergebracht, reduziert sich die Kostenbeteiligung um 20%.
+
+###### § 30 Kostenbeteiligung nach Tagen
+
+<sup>1</sup> Bei Aufenthalt in einer Pflegefamilie für Kriseninterventionen sowie bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege wird die Kostenbeteiligung nach Tagen erhoben.
+
+<sup>2</sup> Die beteiligungspflichtigen Tage beginnen am Eintrittstag und enden am Austrittstag.
+
+###### § 31 Verfügung
+
+<sup>1</sup> Die indizierende Stelle bzw. die Kindesschutzbehörde klären den Sachverhalt für die Verfügung der Kostenbeteiligung ab.
+
+<sup>2</sup> Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung ein.
+
+<sup>3</sup> Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.
+
+# 4.2 Finanzielle Leistungskraft
+
+###### § 32 Kostenbeteiligung bei gemeinsamem Haushalt (§ 28a Abs. 2 SHG)
+
+<sup>1</sup> Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für gemeinsam Unterhaltspflichtige, die in gemeinsamem Haushalt leben, mit einem massgebenden Jahreseinkommen
+
+- a. über CHF 100'000 13,5% desselben pro rata, jedoch höchstens CHF 2'500 pro Monat,
+- b. über CHF 95'000 bis CHF 100'000 12,5% desselben pro rata,
+- c. über CHF 90'000 bis CHF 95'000 11,5% desselben pro rata,
+- d. über CHF 85'000 bis CHF 90'000 10,5% desselben pro rata,
+- e. über CHF 80'000 bis CHF 85'000 9,5% desselben pro rata,
+- f. über CHF 75'000 bis CHF 80'000 8,5% desselben pro rata,
+- g. über CHF 70'000 bis CHF 75'000 7,5% desselben pro rata,
+- h. über CHF 65'000 bis CHF 70'000 6,5% desselben pro rata,
+- i. über CHF 60'000 bis CHF 65'000 5,5% desselben pro rata,
+- j. über CHF 55'000 bis CHF 60'000 4,5% desselben pro rata,
+- k. bis CHF 55'000 null.
+
+###### § 33 Kostenbeteiligung der übrigen Unterhaltspflichtigen
+
+<sup>1</sup> Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen
+
+- a. über CHF 95'000 15% desselben pro rata, jedoch höchstens CHF 2'500 pro Monat,
+- b. über CHF 90'000 bis CHF 95'000 14% desselben pro rata,
+- c. über CHF 85'000 bis CHF 90'000 13% desselben pro rata,
+- d. über CHF 80'000 bis CHF 85'000 12% desselben pro rata,
+- e. über CHF 75'000 bis CHF 80'000 11% desselben pro rata,
+- f. über CHF 70'000 bis CHF 75'000 10% desselben pro rata,
+- g. über CHF 65'000 bis CHF 70'000 9% desselben pro rata,
+- h. über CHF 60'000 bis CHF 65'000 8% desselben pro rata,
+- i. über CHF 55'000 bis CHF 60'000 7% desselben pro rata,
+- j. über CHF 50'000 bis CHF 55'000 6% desselben pro rata,
+- k. über CHF 45'000 bis CHF 50'000 5% desselben pro rata,
+- l. über CHF 40'000 bis CHF 45'000 4% desselben pro rata,
+- m. bis CHF 40'000 null.
+
+###### § 34 Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1<sup>bis</sup> SHG)
+
+<sup>1</sup> Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für Minderjährige ohne Unterhaltspflichtige, die ein eigenes Einkommen erzielen bzw. Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, mit einem massgebenden Jahreseinkommen
+
+- a. über CHF 35'000 60% desselben pro rata, jedoch höchstens CHF 2'500 pro Monat;
+- b. über CHF 30'000 bis CHF 35'000 55% desselben pro rata;
+- c. über CHF 25'000 bis CHF 30'000 45% desselben pro rata;
+- d. über CHF 20'000 bis CHF 25'000 35% desselben pro rata;
+- e. über CHF 15'000 bis CHF 20'000 25% desselben pro rata;
+- f. über CHF 10'000 bis CHF 15'000 15% desselben pro rata;
+- g. über CHF 9'000 bis CHF 10'000 5% desselben pro rata;
+- h. bis CHF 9'000 null.
+
+###### § 35 Kostenbeteiligung der Minderjährigen, deren Einkommen, Unterhaltsbeiträge bzw. Verwandtenunterstützung nicht den Unterhaltspflichtigen zukommen
+
+<sup>1</sup> Kommen Einkommen, vorbehältlich dem Einkommen aus Erwebstätigkeit, Unterhaltsbeiträge bzw. Verwandtenunterstützung einer oder eines untergebrachten Minderjährigen nicht den Unterhaltspflichtigen zu, wird sowohl die Kostenbeteiligung der oder des untergebrachten Minderjährigen gemäss § 34 wie auch die Kostenbeteiligung der Unterhaltspflichtigen gemäss § 32 oder § 33 ermittelt.
+
+<sup>2</sup> Die Kostenbeteiligung beträgt für die oder den untergebrachten Minderjährigen den errechneten Betrag gemäss § 34.
+
+<sup>3</sup> Die Kostenbeteiligung beträgt für die Unterhaltspflichtigen die Differenz zwischen der Kostenbeteiligung der oder des untergebrachten Minderjährigen und der berechneten Kostenbeteiligung gemäss § 32 oder § 33, sofern die errechnete Kostenbeteiligung gemäss § 32 oder § 33 höher ist als die Kostenbeteiligung gemäss § 34.
+
+###### § 36 Spezielle Kostenbeteiligung
+
+<sup>1</sup> Bei tageweisen Aufenthalten behinderter Kinder und Jugendlicher zur Entlastung der Erziehungsberechtigten beträgt die Kostenbeteiligung CHF 25 pro Tag.
+
+<sup>2</sup> In Härtefällen ist die Kostenbeteiligung angemessen zu reduzieren.
+
+###### § 37 Massgebendes Jahreseinkommen
+
+<sup>1</sup> Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen Kalenderjahr erzielten Gesamteinkommen:
+
+- a. beider unterhaltspflichtiger Personen sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 32;
+- b. der unterhaltspflichtigen Person sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 33;
+- c. der bzw. des jungen Erwachsenen, die oder der gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge hat, oder der bzw. des Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 34.
+
+<sup>2</sup> Das Gesamteinkommen besteht aus:
+
+- a. Erwerbseinkommen, abzüglich der AHV-, ALV-, Pensionskassen-, NBU- und Krankentaggeld- Beiträge;
+- b. Familienzulagen;
+- c. Renten der AHV, der IV und anderer Sozialversicherungen;
+- d. Leistungen der privaten und beruflichen Vorsorge;
+- e. Einkünften aus Vermögen;
+- f. Unterhaltsbeiträgen;
+- g. Ersatzeinkünften der Sozialversicherungen;
+- h. weiteren Einkünften.
+
+<sup>3</sup> Vom Gesamteinkommen werden abgezogen:
+
+- a. für jede Minderjährige bzw. jeden Minderjährigen oder jede junge Erwachsene bzw. jeden jungen Erwachsenen, die oder der zu einem Steuerabzug berechtigt, CHF 5'000;
+- b. die durch eine Kindesschutzbehörde genehmigten oder durch ein Gericht verfügten oder genehmigten Unterhaltsbeiträge;
+- c. für jedes im gemeinsamen Haushalt lebende Kind die für eine Tagesbetreuung aufgebrachten jährlichen Kosten;
+- d. die abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingten Kosten gemäss Staatssteuerverfügung.
+
+<sup>4</sup> Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen im 1. Kalendermonat nach Eintritt der Veränderung.
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### § 38 Übergangsbestimmungen
+
+<sup>1</sup> Die Bestimmungen der §§ 28 - 37 gelten bei bestehenden Unterbringungen erst ab Erlass einer neuen Verfügung.
+
+<sup>2</sup> Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
+
+<sup>3</sup> Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^8] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
+
+###### § 39 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 15. Januar 2002 über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^9][^10]
+
+<sup>2</sup> Die Verordnung vom 12. März 2013 über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^11][^12]
+
+###### § 40 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 5. September 2006[^13] über die Kinder- und Jugendhilfe wird aufgehoben.
+
+###### § 41 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+GS 38.0318
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 03.12.2013 | 01.01.2014 | Erlass | Erstfassung | GS 38.0318 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | GS 38.0318 |
+
+[^1]: SGS 100, GS 29.276
+[^2]: SGS 850, GS 34.0143
+[^3]: SGS 855.2, GS 35.0726
+[^4]: SR 211.222.338
+[^5]: SGS 211, GS 36.0153
+[^6]: SGS 153.18, GS 38.0081
+[^7]: SGS 850.19, GS 36.0303
+[^8]: SGS 850.15, GS 35.971
+[^9]: SGS 261.31, GS 34.0399
+[^10]: GS 38.330
+[^11]: SGS 153.18, GS 38.0081
+[^12]: GS 38.331
+[^13]: GS 35.971, SGS 850.15
