@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/118612/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/118616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -84,7 +84,8 @@ Umschreibung der evangelisch-reformierten Kirchgemeinden
 1.1 Verwaltungskreis Berner Jura
 Kirchgemeinden
 
-Einwohnergemeinden/Gemischte Gemeinden
+Einwohnergemeinden/Gemischte
+Gemeinden
 
 Bévilard
 
@@ -108,12 +109,7 @@ Court
 Court
 Sorvilier
 
-Diesse
-
-Diesse
-Lamboing
-Prêles
-
+Diesse [Fassung vom 6. 11. 2013] Plateau de Diesse
 Grandval
 
 Corcelles (BE)
@@ -135,9 +131,9 @@ Belprahon
 Moutier
 Perrefitte
 Roches (BE)
-
 Schelten
 Seehof
+
 Nods
 
 Nods
@@ -146,21 +142,24 @@ Reconvilier
 
 Loveresse
 Reconvilier
-Saicourt (ohne Le Fuet und Bellelay)
+Saicourt (ohne Le Fuet und
+Bellelay)
 Saules (BE)
 
 Renan (BE)
 
 Renan (BE)
 
-Rondchâtel
+Rondchâtel [Fassung vom 6. 11.
 
 La Heutte
+
+2013]
+
 Orvin
 Péry
-Plagne
 Romont (BE)
-Vauffelin
+Sauge
 
 Saint-Imier
 
@@ -220,9 +219,9 @@ Aegerten
 Brügg
 Jens (Verwaltungskreis Seeland)
 Merzligen (Verwaltungskreis Seeland)
-
 Schwadernau
 Studen (Verwaltungskreis Seeland)
+
 Worben (Verwaltungskreis Seeland)
 Gottstatt
 
@@ -258,7 +257,8 @@ Sutz-Lattrigen
 2.2 Verwaltungskreis Seeland
 Kirchgemeinden
 
-Einwohnergemeinden/Gemischte Gemeinden
+Einwohnergemeinden/Gemischte
+Gemeinden
 
 Aarberg
 
@@ -277,10 +277,11 @@ Büren a.A. und Meienried
 Büren an der Aare
 Meienried
 
-Diessbach
+Diessbach [Fassung vom 6. 11.
+2013]
 
 Büetigen
-Ortschaft Busswil bei Büren der
+Ortschaft Busswil (BE) der
 Einwohnergemeinde Lyss
 Diessbach bei Büren
 Dotzigen
@@ -295,6 +296,12 @@ Gampelen-Gals
 Gals
 Gampelen
 
+Grossaffoltern [Fassung vom 6.
+
+Grossaffoltern
+
+11. 2013]
+
 Ins
 
 Brüttelen
@@ -302,10 +309,11 @@ Ins
 Müntschemier
 Treiten
 
-Kallnach-Niederried
+Kallnach-Niederried [Fassung
 
 Kallnach
-Niederried bei Kallnach
+
+vom 6. 11. 2013]
 
 Kappelen-Werdt
 
@@ -315,24 +323,26 @@ Leuzigen
 
 Leuzigen
 
-Lyss
+Lyss [Fassung vom 6. 11. 2013]
 
-Lyss (ohne Ortschaft Busswil)
+Lyss (ohne Ortschaft Busswil BE)
 
 Oberwil bei Büren
 
-Oberwil bei Büren (ferner die solothurnischen
-Gemeinden Schnottwil, Biezwil, Lüterswil,
+Oberwil bei Büren (ferner die
+solothurnischen Gemeinden
+Schnottwil, Biezwil, Lüterswil,
 Gossliwil und Bibern)
 
 Radelfingen
 
 Radelfingen
 
-Rapperswil-Bangerten
+Rapperswil-Bangerten [Fassung Bangerten
+vom 6. 11. 2013]
 
-Bangerten
-Rapperswil (BE)
+Rapperswil (BE) (ohne Ortschaft
+Ruppoldsried)
 
 Rüti bei Büren
 
@@ -407,8 +417,8 @@ Hermiswil
 Herzogenbuchsee
 Inkwil
 Niederönz
-Ochlenberg
 
+Ochlenberg
 Thörigen
 Langenthal
 
@@ -600,9 +610,10 @@ Signau
 
 Kirchgemeinde Sumiswald
 umfasst die Einwohnergemeinde Sumiswald ausgenommen den zur Kirchgemeinde Wasen gehörenden
-Teil. Die Grenze gegenüber der Kirchgemeinde Wasen zieht sich von der Gemeindegrenze SumiswaldDürrenroth an der nördlichen Ecke des Grundstückes Grundbuchblatt Sumiswald 766 ausschliesslich den
-Grundstückgrenzen entlang bis an die Gemeindegrenze Sumiswald-Trachselwald. Folgende Grundstücke
+Teil. Die Grenze gegenüber der Kirchgemeinde Wasen zieht sich von der Gemeindegrenze Sumiswald-
 
+Dürrenroth an der nördlichen Ecke des Grundstückes Grundbuchblatt Sumiswald 766 ausschliesslich den
+Grundstückgrenzen entlang bis an die Gemeindegrenze Sumiswald-Trachselwald. Folgende Grundstücke
 Grundbuchblätter Sumiswald gehören zur Kirchgemeinde Wasen: 766, 63, 522, 466, 485, 531, 137, 727,
 232, 62, 218, 135, 772, 610, 676, 316, 669, 670, 597, 330, 394, 230, 537, 284, 1041, 664, 286, 890 und
 231.
@@ -677,8 +688,8 @@ Gemeindegrenze der Stadt Bern folgend und einschliessend Hohliebe, Hinterer Rehh
 Stägenwald, Matzenriedwald, Brucheren, Osthang Hollerengraben, Chline Forst und Riedbach, erreicht
 sie Grabenmatt, südlich des Grenzsteins Nr. 10 an der Gemeindegrenze Frauenkappelen. Dann verläuft
 sie südwärts zum Gäbelbach und folgt diesem in östlicher Richtung bis Punkt 519 sowie dem östlichen
-Waldrand Unterholz nach Süden bis zur Bahnlinie Bern–Neuenburg.
 
+Waldrand Unterholz nach Süden bis zur Bahnlinie Bern–Neuenburg.
 c Paroisse de l'Eglise française réformée de Berne
 Diese umfasst das Gebiet der Verwaltungskreise Bern-Mittelland, Oberaargau sowie vom
 Verwaltungskreis Emmental die Kirchgemeinden Bätterkinden, Burgdorf, Dürrenroth, Hasle bei Burgdorf,
@@ -729,9 +740,9 @@ hindurch, in nordwestlicher Richtung quer über die Haldenstrasse und nordöstli
 Jurastrasse vorbei zu einem Punkt etwa 200 m oberhalb des Stauwehrs und von da dem Aareufer entlang
 flussabwärts bis zur Gemeindegrenze Bern/ lttigen.
 h Kirchgemeinde Matthäus Bern und Bremgarten
+
 Diese umfasst von der Einwohnergemeinde Bern das Gebiet nördlich der Studerstrasse mit beidseitiger
 gradliniger Verlängerung bis zur Aare, die ganze Engehalbinsel und die Siedlung stadtwärts der Aare bei
-
 der Neubrücke. Sie erstreckt sich ferner über das Gebiet der Einwohnergemeinde Bremgarten.
 i Kirchgemeinde Münster
 Diese umfasst von der Einwohnergemeinde Bern die Altstadt sowie das Kirchenfeldquartier mit folgenden
@@ -787,27 +798,34 @@ Marchen der geraden Hausnummern (nordöstlich) folgend bis Ensingerstrasse Nr. 1
 quer über die Muristrasse, südöstlich der Liegenschaft Muristrasse Nr. 21, Längsachse des Egelsees,
 durch die Wysslochsenke, südlich der Häusergruppe bestehend aus den Liegenschaften
 Schosshaldenstrasse 92, 92a und 92b vorbei bis Melchenbühlweg Höhe Eingang der Waisenhäuser,
+
 durch das Teilstück Melchenbühlweg und der südlichen Marche der Waisenhausliegenschaft entlang bis
 zum Rand des Schosshaldenholzes
-
 Kirchgemeinden
 
-Einwohnergemeinden/Gemischte Gemeinden
+Einwohnergemeinden/Gemischte
+Gemeinden
 
-Bernisch und freiburgisch Ferenbalm
+Bernisch und freiburgisch
+Ferenbalm
 
-Ferenbalm (ferner die freiburgischen
-Einwohnergemeinden Agriswil, Ried [teilweise],
-Büchslen, Gempenach, Ulmiz sowie Wallenbuch
-der Einwohnergemeinde Gurmels)
+Ferenbalm (ferner die
+freiburgischen
+Einwohnergemeinden Agriswil,
+Ried [teilweise], Büchslen,
+Gempenach, Ulmiz sowie
+Wallenbuch der
+Einwohnergemeinde Gurmels)
 
-Bernisch und freiburgisch Kerzers
+Bernisch und freiburgisch
+Kerzers
 
 Golaten
 Gurbrü
-Wileroltigen (zur bernisch-freiburgischen
-Kirchgemeinde Kerzers gehören ferner die
-freiburgischen Einwohnergemeinden Fräschels
+Wileroltigen (zur bernischfreiburgischen Kirchgemeinde
+Kerzers gehören ferner die
+freiburgischen
+Einwohnergemeinden Fräschels
 und Kerzers)
 
 Belp, Belpberg und Toffen
@@ -815,19 +833,26 @@ Belp, Belpberg und Toffen
 Belp
 Toffen
 
-Bernisch Messen
-
-Etzelkofen
-Mülchi
-Ruppoldsried (Verwaltungskreis Seeland)
-Scheunen, Verwaltungskreis Bern-Mittelland
-(ohne Oberscheunen), (zur bernischsolothurnischen Kirchgemeinde Messen gehören
-ferner die solothurnischen Gemeinden Messen,
-Brunnental, Balm bei Messen, Oberramsern und
-Gächliwil)
+Bernisch Messen [Fassung vom
+13. 11. 2013]
 
 Biglen
 
+Ortschaften Etzelkofen und
+Mülchi der Einwohnergemeinde
+Fraubrunnen Ortschaft
+Ruppoldsried der
+Einwohnergemeinde Rapperswil
+BE
+Ortschaft Scheunen der
+Einwohnergemeinde Jegenstorf
+(ohne Oberscheunen)
+(zur bernisch-solothurnischen
+Kirchgemeinde Messen gehören
+ferner die solothurnischen
+Gemeinden Messen, Brunnental,
+Balm bei Messen, Oberramsern
+und Gächliwil)
 Arni
 Biglen
 Landiswil
@@ -844,11 +869,12 @@ Gerzensee
 
 Gerzensee
 
-Grafenried [Fassung vom 11. 3. 2013]
+Grafenried [Fassung vom 6. 11.
+2013]
 
-Fraubrunnen
-Grafenried
-Zauggenried
+Fraubrunnen (ohne Ortschaften
+Etzelkofen, Mülchi, Büren zum
+Hof, Limpach und Schalunen)
 
 Grosshöchstetten
 
@@ -862,13 +888,15 @@ Guggisberg
 
 Guggisberg
 
-Jegenstorf-Urtenen
+Jegenstorf-Urtenen [Fassung
+vom 13. 11. 2013]
 
 Iffwil
 Jegenstorf
 Mattstetten
-Münchringen
-von Scheunen nur der Weiler Oberscheunen
+von der Ortschaft Scheunen der
+Einwohnergemeinde Jegenstorf
+nur der Weiler Oberscheunen
 Urtenen-Schönbühl
 Zuzwil BE
 
@@ -880,15 +908,16 @@ Kehrsatz
 
 Kehrsatz
 
-Kirchdorf
+Kirchdorf [Fassung vom 6. 11.
 
 Gelterfingen
-Jaberg
-Kienersrüti (Verwaltungskreis Thun)
+
+2013]
+
 Kirchdorf (BE)
 Mühledorf (BE)
 Noflen
-Uttigen (Verwaltungskreis Thun)
+Uttigen
 
 Kirchlindach
 
@@ -909,11 +938,12 @@ Laupen
 Kriechenwil
 Laupen
 
-Limpach
+Limpach [Fassung vom 6. 11.
+2013]
 
-Büren zum Hof
-Limpach
-Schalunen
+Ortschaften Büren zum Hof,
+Limpach und Schalunen der
+Einwohnergemeinde Fraubrunnen
 
 Linden
 
@@ -935,18 +965,22 @@ Moosseedorf
 Münchenbuchsee
 Wiggiswil
 
-Münchenwiler-Clavaleyres, Bernisch Murten
+Münchenwiler-Clavaleyres,
+Bernisch Murten
 
 Clavaleyres
+
+Münsingen [Fassung vom 6. 11.
+
+Allmendingen
+
+2013]
+
 Münchenwiler
 
 Münsingen
-
-Allmendingen
-Münsingen
 Rubigen
 Tägertschi
-Trimstein
 
 Muri-Gümligen
 
@@ -960,12 +994,10 @@ Oberbalm
 
 Oberbalm
 
-Oberdiessbach
+Oberdiessbach [Fassung vom 6. Brenzikofen
+11. 2013]
 
-Bleiken bei Oberdiessbach
-Brenzikofen
 Freimettigen
-
 Herbligen
 Oberdiessbach
 Ostermundigen
@@ -999,7 +1031,8 @@ Stettlen
 
 Thurnen
 
-Burgistein (Verwaltungskreis Thun)
+Burgistein (Verwaltungskreis
+Thun)
 Kaufdorf
 Kirchenthurnen
 Lohnstorf
@@ -1041,29 +1074,35 @@ Zollikofen
 5.1 Verwaltungskreis Thun
 Kirchgemeinden
 
-Einwohnergemeinden/Gemischte Gemeinden
+Einwohnergemeinden/Gemischte
+Gemeinden
 
-Amsoldingen
+Amsoldingen [Fassung vom 6. 11. Amsoldingen
+2013]
 
-Amsoldingen
-Höfen
+Ortschaft Höfen der
+Einwohnergemeinde StockenHöfen
 Längenbühl
 Zwieselberg
 
 Blumenstein
 
 Blumenstein
-Pohlern
 
+Pohlern
 Buchen
 
 Homberg
-
-Horrenbach-Buchen (ohne den Bezirk InnerHorrenbach, östlich des Hutgrabens, der zur
-Kirchgemeinde Schwarzenegg gehört) Dagegen
-gehört ferner zur Kirchgemeinde Buchen von der
-Einwohnergemeinde Sigriswil die Ortschaft Reust
+Horrenbach-Buchen (ohne den
+Bezirk Inner-Horrenbach, östlich
+des Hutgrabens, der zur
+Kirchgemeinde Schwarzenegg
+gehört) Dagegen gehört ferner zur
+Kirchgemeinde Buchen von der
+Einwohnergemeinde Sigriswil die
+Ortschaft Reust
 Teuffenthal (BE)
+
 Buchholterberg
 
 Buchholterberg
@@ -1084,10 +1123,12 @@ Heiligenschwendi
 Hilterfingen
 Oberhofen am Thunersee
 
-Reutigen
+Reutigen [Fassung vom 6. 11.
+2013]
 
-Niederstocken
-Oberstocken
+Ortschaften Niederstocken und
+Oberstocken der
+Einwohnergemeinde StockenHöfen
 Reutigen
 
 Schwarzenegg
@@ -1095,14 +1136,15 @@ Schwarzenegg
 Eriz
 Oberlangenegg
 Unterlangenegg
-Inner-Horrenbach östlich des Hutgrabens (zur
-Einwohnergemeinde Horrenbach-Buchen
-gehörend)
+Inner-Horrenbach östlich des
+Hutgrabens (zur
+Einwohnergemeinde HorrenbachBuchen gehörend)
 
 Sigriswil
 
-Sigriswil (ohne die Ortschaft Reust, die der
-Kirchgemeinde Buchen zugeteilt ist)
+Sigriswil (ohne die Ortschaft
+Reust, die der Kirchgemeinde
+Buchen zugeteilt ist)
 
 Steffisburg
 
@@ -1120,13 +1162,13 @@ Kirchgemeinden:
 a Kirchgemeinde Thun-Stadt
 Diese umfasst den Stadtkern mit den Aussenquartieren Seefeld, Hohmad, Schönau, Westquartier, Hübeli,
 Lauenen, Blümlimatt, Hofstetten und Ried, angrenzend an die Kirchgemeinden Thun-Strättligen, ThunLerchenfeld, Thun-Goldiwil-Schwendibach sowie an die Einwohnergemeinden Steffisburg und Hilterfingen.
+
 b Kirchgemeinde Thun-Strättligen
 Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie
 Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und
 Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz,
 Schoren und Gwatt, angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und ThunLerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg, Amsoldingen und Thierachern.
 c Kirchgemeinde Lerchenfeld
-
 Diese umfasst das Quartier Lerchenfeld, abgetrennt durch Kleine Allmend und Thuner Allmend,
 angrenzend an den Aarelauf, an die Kirchgemeinden Thun-Stadt und Thun-Strättligen sowie an die
 Einwohnergemeinden Thierachern und Uetendorf.
@@ -1253,9 +1295,10 @@ Hofstetten bei Brienz
 Oberried am Brienzersee
 Schwanden bei Brienz
 
-Gadmen
+Gadmen [Fassung vom 6. 11. 2013]
 
-Gadmen
+Ortschaft Gadmen der Einwohnergemeinde
+Innertkirchen
 
 Grindelwald
 
@@ -1281,9 +1324,9 @@ Habkern
 
 Habkern
 
-Innertkirchen
+Innertkirchen [Fassung vom 6. 11. 2013]
 
-Innertkirchen
+Innertkirchen (ohne Ortschaft Gadmen)
 
 Lauterbrunnen
 
@@ -1306,12 +1349,16 @@ Niederried bei Interlaken
 Ringgenberg (BE)
 
 Unterseen
+
+Unterseen
+
 Anhang 2
 6.6.2012 GRB
 BAG 12–88, in Kraft am 1. 1. 2013
 Änderungen
 11.3.2013 GRB
-
-Unterseen
-
 BAG 13–37, in Kraft am 1. 6. 2013
+6.11.2013 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 13–97 (II.), in Kraft am 1. 1. 2014
+13.11.2013 G
+über die politischen Rechte, BAG 13–100 (II.), in Kraft am 1. 1. 2014
