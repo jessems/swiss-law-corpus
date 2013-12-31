@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "381.111"
 title: "Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82535/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16737"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten 1
 (Vom 12. August 1998)
 
-Der Regierungsrat des Kantons Schwyz,2
-gestützt auf § 46 der Kantonsverfassung vom 23. Oktober 18983 und § 13 des
-Gesetzes über die Sozialhilfe vom 18. Mai 1983,4 in Ausführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom
-23. März 20075 sowie der Verordnung über die Hilfe an Opfer von Straftaten
-(Opferhilfeverordnung, OHV) vom 27. Februar 2008,6
+Der Regierungsrat des Kantons Schwyz, 2
+gestützt auf § 13 des Gesetzes über die Sozialhilfe vom 18. Mai 1983, 3 in
+Ausführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007 4 sowie der Verordnung über die Hilfe an
+Opfer von Straftaten (Opferhilfeverordnung, OHV) vom 27. Februar 2008, 5
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§17
+§16
 
 Geltungsbereich
 
@@ -33,9 +32,9 @@ längerfristige Hilfe sowie Entschädigung und Genugtuung. Die Empfehlungen
 der schweizerischen Verbindungsstellen-Konferenz OHG (SVK-OHG) sowie der
 Leitfaden Opferhilfe Kanton Schwyz haben wegleitenden Charakter.
 3
-Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung.8
+Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung. 7
 
-§29
+§28
 
 Zuständigkeit; Regierungsrat
 
@@ -51,7 +50,7 @@ c) Entschädigung und/oder Genugtuung von über Fr. 10 000.-- im Einzelfall
 zuzusprechen (Art. 19 und 22 OHG).
 1
 
-§ 3 10
+§39
 
 Departement des Innern
 
@@ -60,7 +59,8 @@ a) Vorschuss zu gewähren und dessen Rückerstattung zu verfügen (Art. 21
 OHG, Art. 7 OHV),
 b) Ausbildungs- und Finanzhilfe des Bundes geltend zu machen (Art. 31 und
 32 Abs. 1 OHG),
-SRSZ 1.2.2011
+
+SRSZ 1.1.2015
 
 1
 
@@ -68,11 +68,10 @@ SRSZ 1.2.2011
 c) Entschädigung und/oder Genugtuung bis zum Betrag von Fr. 10 000.-- im
 Einzelfall zuzusprechen (Art. 19 und 22 OHG),
 d) unrechtmässig bezogene Leistungen durch Verfügung zurückzufordern.
-§ 4 11
+§ 4 10
 
 Amt für Gesundheit und Soziales
 
-1
 Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig
 erklären, ist das Amt für Gesundheit und Soziales zuständig.
 2
@@ -88,12 +87,12 @@ Verfügung oder im Strafverfahren geltend zu machen und durchzusetzen
 e) Abgeltungen für Leistungen an Personen mit Wohnsitz in einem anderen
 Kanton geltend zu machen (Art. 18 OHG),
 f) die direkte Aufsicht über die Beratungsstellen auszuüben.
+1
 
-§ 5 12
+§ 5 11
 
 Beratungsstellen
 
-1
 Die Beratungsstellen erfüllen die im Opferhilfegesetz und in der Verordnung
 genannten Aufgaben (Art. 12 - 14 OHG). Sie sind zur Beratung und Hilfeleistung verpflichtet (Art. 12 Abs. 2 OHG).
 2
@@ -105,26 +104,26 @@ zugunsten von Personen mit Wohnsitz in einem anderen Kanton.
 4
 Die Beratungsstellen erstatten dem Departement des Innern Bericht über ihre
 Tätigkeit.
+1
 
-§ 6 13
+§ 6 12
 
 Verfahren und Rechtsschutz
 
-1
 Das Verfahren richtet sich, soweit es nicht im Opferhilfegesetz geregelt ist,
-nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege.14
+nach den Bestimmungen des Verwaltungsrechtspflegegesetzes. 13
 2
 Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen der zuständigen Stellen gemäss dieser Verordnung.
+1
 
-II. Hilfeleistung 15
-§ 7 16
+II. Hilfeleistung 14
+§ 7 15
 
 Hilfeleistung
 
+1
 Die Hilfeleistung umfasst die persönliche Beratung, Leistung und Vermittlung
 von Soforthilfe und von längerfristiger Hilfe (Art. 12 – 14 OHG).
-
-1
 
 2
 
@@ -137,13 +136,13 @@ Können sich die Beratungsstelle und das Opfer über Art, Umfang oder Weiterfüh
 gemäss Absatz 2.
 2
 
-§ 8 17
+§ 8 16
 
 Soforthilfe
 
 Den Beratungsstellen steht für Soforthilfe Dritter ein Betrag bis zu Fr. 5 000.-pro Fall zur Verfügung. Über weitergehende Soforthilfe entscheidet das Amt für
 Gesundheit und Soziales.
-§ 9 18
+§ 9 17
 
 Längerfristige Hilfe
 
@@ -157,7 +156,7 @@ Gesundheit und Soziales zuvor Kostengutsprache erteilt hat.
 1
 
 III. Entschädigung und Genugtuung
-§ 10 19
+§ 10 18
 
 Gesuchsverfahren
 
@@ -174,7 +173,7 @@ und gerichtliche Akten einzusehen. Ebenso steht ihm das Recht auf Einsicht in
 die Steuerakten zu.
 1
 
-§ 11 20
+§ 11 19
 
 Fristen
 
@@ -187,7 +186,7 @@ Eingang der vollständigen und für den Entscheid erforderlichen Unterlagen zu
 entscheiden.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -196,7 +195,6 @@ SRSZ 1.2.2011
 
 Rückerstattung
 
-1
 Das Departement des Innern verfügt die Rückerstattung, wenn Leistungen
 unrechtmässig bezogen wurden.
 2
@@ -206,6 +204,7 @@ für den Rückerstattungspflichtigen eine grosse Härte bewirken würde.
 Der Anspruch auf Rückerstattung erlischt, wenn er nicht innert zwei Jahren
 seit Kenntnis des Rückforderungstatbestandes geltend gemacht wird, spätestens
 aber fünf Jahre nach der einzelnen Auszahlung.
+1
 
 IV. Schlussbestimmungen
 § 13
@@ -218,13 +217,13 @@ Bundes gedeckt werden.
 
 Übergangsbestimmungen
 
-Die Weisungen und Empfehlungen des Regierungsrates über die Opferhilfe
-vom 22. Dezember 1992 werden mit Inkrafttreten dieser Verordnung aufgehoben.
+Die Weisungen und Empfehlungen des Regierungsrates über die Opferhilfe vom
+22. Dezember 1992 werden mit Inkrafttreten dieser Verordnung aufgehoben.
 2
 Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach dieser Verordnung beurteilt.
 1
 
-§ 14a 21
+§ 14a 20
 
 Übergangsbestimmung zur Änderung vom 10. Dezember 2008
 
@@ -233,68 +232,73 @@ Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach der neuen Zuständi
 
 Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1999 in Kraft.22
+Sie tritt am 1. Januar 1999 in Kraft. 21
+1
 
 1
-GS 19-312 mit Änderungen vom 10. Dezember 2008 (GS 22-51) und vom 7. Dezember 2010
-(Anpassung StPO und JV).
+
+GS 19-312 mit Änderungen vom 10. Dezember 2008 (GS 22-51), vom 7. Dezember 2010
+(Anpassung StPO und JV) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-Ingress in der Fassung vom 10. Dezember 2008.
+Ingress in der Fassung vom 17. Dezember 2013.
 3
-SRSZ 100.000.
-4
 SRSZ 380.100.
+4
 5
-SR 312.5.
 6
+
+SR 312.5.
 SR 312.51.
-7
+
 Abs. 2 in der Fassung vom 10. Dezember 2008 und Abs. 3 in der Fassung vom 7. Dezember
 2010.
-8
+7
 SR 312.
-
+8
+Abs. 2 Bst. a und c in der Fassung vom 10. Dezember 2008.
 4
 
 381.111
 9
 
-Abs. 2 Bst. a und c in der Fassung vom 10. Dezember 2008.
 Bst. a, b und c in der Fassung vom 10. Dezember 2008.
-11
 Abs. 2 Bst. c und d in der Fassung vom und Bst. e und f neu eingefügt am 10. Dezember
 2008.
-12
+11
 Abs. 1 und 3 (neu) in der Fassung vom 10. Dezember 2008. Der bisherige Abs. 3 wird neu zu
 Abs. 4.
-13
+12
 Abs. 1 in der Fassung vom 10. Dezember 2008.
-14
-SRSZ 234.110.
-15
-Fassung vom 10. Dezember 2008.
-16
-Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
-17
-Fassung vom 10. Dezember 2008.
-18
-Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
-19
-Abs. 1 in der Fassung vom 10. Dezember 2008 und Abs. 3 in der Fassung vom 7. Dezember
-2010.
-20
-Abs. 1 in der Fassung vom 10. Dezember 2008.
-21
-Neu eingefügt am 10. Dezember 2008.
-22
-Änderungen vom 10. Dezember 2008 sind am 1. Januar 2009 (Abl 2008 2631) und vom 7.
-Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
 10
 
-SRSZ 1.2.2011
+13
+14
+15
+16
+
+SRSZ 234.110.
+Fassung vom 10. Dezember 2008.
+Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
+Fassung vom 10. Dezember 2008.
+
+17
+
+Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
+Abs. 1 in der Fassung vom 10. Dezember 2008 und Abs. 3 in der Fassung vom 7. Dezember
+2010.
+19
+Abs. 1 in der Fassung vom 10. Dezember 2008.
+20
+Neu eingefügt am 10. Dezember 2008.
+21
+Änderungen vom 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2631), vom 7. Dezember
+2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) in Kraft getreten.
+18
+
+SRSZ 1.1.2015
 
 5
