@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2012-07-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/2226/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
 
 RiE 411.600
 
-Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulordnung).
+Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
-Vom 25. März 2009 (Stand 9. Juli 2012)
+(Schulordnung)
+
+Vom 25. März 2009 (Stand 1. Januar 2014)
 
 Der Einwohnerrat Riehen
 
@@ -190,19 +192,25 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 21 Jährliche Gesamtarbeitszeit
 
-<sup>1</sup> Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht jener der übrigen Mitarbeiterinnen und Mitarbeiter der Gemeindeverwaltung.
+<sup>1</sup> Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht jener der vom Kanton angestellten Lehrpersonen. \*
 
 <sup>2</sup> Der Gemeinderat regelt die Einzelheiten der Arbeitszeit der Lehrpersonen in einem Reglement.
 
-###### § 22 Ferien
+###### § 22 \* Ferien
 
-<sup>1</sup> Lehrpersonen haben Anspruch auf Ferien gemäss § 13 der Personalordnung.
+<sup>1</sup> Lehrpersonen haben folgende Ferienansprüche:
 
-<sup>2</sup> Die Ferien sind während den Schulferien zu beziehen. Der Gemeinderat kann Ausnahmen von dieser Regelung in einem Reglement festlegen.
+- a) bis zum 49. Altersjahr: 25 Tage;
+- b) vom 50. bis 59. Altersjahr: 28 Tage;
+- c) ab dem 60. Altersjahr: 32 Tage.
+
+<sup>2</sup> Darin enthalten ist jeweils der Bezug eines Ferientags für den schulfreien Freitag nach Auffahrt.
+
+<sup>3</sup> Vom Ferienanspruch sind jeweils 4 Wochen in den Schulferien zu beziehen. Der Gemeinderat regelt den Bezug der restlichen Ferientage sowie weitere Ausnahmen in einem Reglement.
 
 ###### § 23 Altersentlastung
 
-<sup>1</sup> Anstelle des zusätzlichen Ferienanspruchs gemäss § 13 Abs. 2 und 3 der Personalordnung haben Lehrpersonen Anspruch auf eine Altersentlastung. Danach reduziert sich im Schuljahr, welches der Vollendung des 55. Altersjahres folgt, die Anzahl der Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt:
+<sup>1</sup> Ab dem Schuljahr, welches der Vollendung des 55. Altersjahres folgt, reduziert sich die Anzahl Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt: \*
 
 - a) bei Kindergartenlehrpersonen von 32 auf 30 Lektionen;
 - b) bei Lehrpersonen der Primarschule von 28 auf 26 Lektionen.
@@ -540,6 +548,9 @@ KB 01.04.2009
 | 30.05.2012 | 09.07.2012 | § 30 Abs. 2, lit. e) | geändert | - |
 | 30.05.2012 | 09.07.2012 | Titel (VIII.)3<sup>bis</sup>. | eingefügt | - |
 | 30.05.2012 | 09.07.2012 | § 45n | eingefügt | - |
+| 25.09.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | - |
+| 25.09.2013 | 01.01.2014 | § 22 | totalrevidiert | - |
+| 25.09.2013 | 01.01.2014 | § 23 Abs. 1 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -553,6 +564,9 @@ KB 01.04.2009
 | § 8 Abs. 3 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 8 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
+| § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
+| § 23 Abs. 1 | 25.09.2013 | 01.01.2014 | eingefügt | - |
 | § 27 Abs. 2<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 27 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 27 Abs. 5 | 30.05.2012 | 09.07.2012 | geändert | - |
