@@ -4,8 +4,8 @@ sr: "748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/112"
 title: "Ordonnance du 17 février 2010 concernant les vols d'essai dans le cadre du projet «Solar Impulse»"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/112/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-112-20100401-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/112/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-112-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant les vols d’essai dans le cadre du projet
 
 748.111.2
 
-du 17 février 2010 (Etat le 1er avril 2010)
+du 17 février 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 12, al. 1, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)1,
@@ -79,7 +79,16 @@ Aviation
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er avril 2010 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er avril 2010 et a effet jusqu’au
+
 31 décembre 2013.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2016.3
+
+3
 
 2
+
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur du 1er janv. 2014
+(RO 2013 4513).
