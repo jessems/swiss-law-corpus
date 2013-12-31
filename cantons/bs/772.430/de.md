@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "772.430"
-title: "Gebührentarif der Industriellen Werke Basel für die elektrische Energie"
+title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/14641/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/14647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ Elektrische Energie: Gebührentarif
 
 772.430
 
-Gebührentarif der Industriellen Werke Basel für die
+Gebührentarif der IWB Industrielle Werke Basel für die
 elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2012)
+Vom 4. Juli 2011 (Stand 1. Januar 2014)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
-gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes
-über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
-2009 2),
+gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
+die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
 beschliesst:
 
 I. Allgemeines
@@ -37,9 +36,8 @@ Grundsätze der Tarifgestaltung
 Die Tarife für den Bezug von elektrischer Energie beinhalten keine
 Netznutzungsentgelte. Die Tarife für die Netznutzung sind in den Gebührentarifen betreffend Netznutzungsentgelte geregelt.
 2
-Die Tarife für den Bezug elektrischer Energie bestehen entweder
-aus Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten
-Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
+Die Tarife für den Bezug elektrischer Energie bestehen entweder aus
+Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
 1
 
 § 3.
@@ -93,44 +91,48 @@ die elektrische Energie in unterschiedlicher ökologischer Qualität an.
 Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
 2
 Machen die Endverbraucherinnen und Endverbraucher von der
-Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB’Strom.
+Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB'Strom classic. 3)
 3
 Mehrerlöse aus den ökologischen Produkten werden in einen eigens
-durch die IWB geführten, zweckgebundenen Fonds eingebracht.
-Über den Fonds und die Verwendung der darin befindlichen Gelder
-wird in einem jährlichen Rechenschaftsbericht als Ergänzung zum
-Jahresbericht informiert.
+durch die IWB geführten, zweckgebundenen Fonds eingebracht. Über
+den Fonds und die Verwendung der darin befindlichen Gelder wird in
+einem jährlichen Rechenschaftsbericht als Ergänzung zum Jahresbericht informiert.
 4
-Segmentkriterien:
+Segmentkriterien IWB'Strom classic: 4)
 1
 
 Segmentname
 
-Segmentkriterium
+Kriterium
 
-IWB'Strom small
+small
 
-Jahresverbrauch <100'000 kWh
-pro Verbrauchsstätte
+Jahresverbrauch pro Verbrauchsstätte: 0 MWh bis <13 MWh
 
-IWB’Strom medium
+small plus
 
-Jahresverbrauch ≥100'000 kWh
-bis <1 GWh pro Verbrauchsstätte
+Jahresverbrauch pro Verbrauchsstätte: ≥13 MWh bis <50 MWh
 
-IWB’Strom big
+medium
 
-Jahresverbrauch ≥1 GWh bis <10
-GWh pro Verbrauchsstätte
+Jahresverbrauch pro Verbrauchsstätte: ≥50 MWh bis <100 MWh
 
-IWB'Strom plus
+medium plus
 
-Jahresverbrauch ≥10 GWh pro
-Verbrauchsstätte
+Jahresverbrauch pro Verbrauchsstätte: ≥100 MWh bis <1 GWh
 
-Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der
-Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
-5
+big
+
+Jahresverbrauch pro Verbrauchsstätte: ≥1 GWh bis <10 GWh
+
+§ 6 Abs. 2 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
+1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+4)
+§ 6 Abs. 4 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
+1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+3)
 
 2
 
@@ -138,6 +140,16 @@ Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 
 Elektrische Energie: Gebührentarif
 
+Segmentname
+
+Kriterium
+
+big plus
+
+Jahresverbrauch pro Verbrauchsstätte: ≥10 GWh
+
+Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
+6
 Wechselt die Verbrauchsstätte den Vertragspartner, so übernimmt
 der neue Vertragspartner den Segmenttarif des Vorgängers bis zur
 nächsten Jahresverbrauchsanalyse und der entsprechenden Segmentzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung mit
@@ -145,73 +157,119 @@ der Segmentzuteilung kann eine Zuteilung in das richtige Segment
 unabhängig der Jahresverbrauchsanalyse erfolgen.
 7
 Verbrauchsstätten von Baustellen und temporären Anlagen werden
-dem Segment IWB’Strom small zugewiesen.
+dem Segment small zugewiesen. 5)
 8
 Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
-6
+5
 
-§ 7.
-1
+§ 7. 6)
 
 Tarife
 
 Der Einfachtarif beträgt:
+
+1
+
 Einfachtarif
-IWB’Strom small
-
-9,20 Rp./kWh
-
-IWB’Strom medium
-
-8,40 Rp./kWh
-
-IWB’Strom big
+small
 
 8,15 Rp./kWh
 
-IWB'Strom plus
+small plus
+
+6,95 Rp./kWh
+
+medium
+
+6,90 Rp./kWh
+
+medium plus
+
+6,60 Rp./kWh
+
+big
 
 -
 
-§ 8.
+big plus
+
+-
+
+§ 8. 7)
+Der Doppeltarif beträgt:
+
 1
 
-Der Doppeltarif beträgt:
 Normaltarif
 
 Spartarif
 
-IWB’Strom small
-
-10,00 Rp./kWh
-
-6,00 Rp./kWh
-
-IWB’Strom medium
-
-9,25 Rp./kWh
-
-5,50 Rp./kWh
-
-IWB’Strom big
+small
 
 9,00 Rp./kWh
 
-5,50 Rp./kWh
+7,35 Rp./kWh
 
-IWB'Strom plus
+small plus
 
-8,70 Rp./kWh
+7,80 Rp./kWh
 
-5,50 Rp./kWh
+6,10 Rp./kWh
+
+§ 6 Abs. 7 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
+1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+6)
+§ 7 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1. 1.
+2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+7)
+§ 8 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1. 1.
+2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+5)
+
+3
+
+772.430
+
+Energie- und Wasserversorgung
+
+Normaltarif
+
+Spartarif
+
+medium
+
+7,75 Rp./kWh
+
+6,05 Rp./kWh
+
+medium plus
+
+7,45 Rp./kWh
+
+5,80 Rp./kWh
+
+big
+
+7,40 Rp./kWh
+
+5,75 Rp./kWh
+
+big plus
+
+7,30 Rp./kWh
+
+5,60 Rp./kWh
 
 § 9.
 
 Pauschale
 
 Kann der Energieverbrauch aufgrund der fehlenden Messeinrichtung nicht ermittelt werden (§ 25 der Ausführungsbestimmungen der
-IWB Industrielle Werke Basel betreffend Netznutzungsentgelte),
-können die IWB mit der Endverbraucherin resp. dem Endverbraucher eine Pauschale vereinbaren.
+IWB Industrielle Werke Basel betreffend Netznutzungsentgelte), können die IWB mit der Endverbraucherin resp. dem Endverbraucher
+eine Pauschale vereinbaren.
 1
 
 § 10.
@@ -221,16 +279,9 @@ Verträge
 Die IWB können mit Endverbraucherinnen und Endverbrauchern
 mit einem Jahresverbrauch ≥100 MWh je Verbrauchsstätte oder mit
 einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträge abschliessen. Die Preise für Energielieferungen orientieren sich an den Tarifen von § 7 und § 8 dieses Gebührentarifs.
-1
-
-3
-
-772.430
 2
-
-Energie- und Wasserversorgung
-
 Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
+1
 
 B. Kunden mit eingefordertem Netzzugang
 § 11.
@@ -255,7 +306,13 @@ nachkommt.
 Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
 1
 
+4
+
+Elektrische Energie: Gebührentarif
+
 § 13.
+
+772.430
 
 Tarif
 
@@ -277,14 +334,26 @@ nach dem 1. Januar 2012, welcher mit den in dieser Verordnung festgelegten Tarif
 1
 
 Schlussbestimmung
+Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010 aufgehoben.
 
-4
+5
 
 Elektrische Energie: Gebührentarif
 
+Anhang
+
 772.430
 
-Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010
-aufgehoben.
+Anhang
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom
+12. 7. 2013 (wirksam seit 1. 1. 2014) betreffend § 6 Abs. 2, 4 und 7,
+§§ 7 und 8:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
+dieser Änderung getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2014, der zu
+den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
+Anteil nach dem 1. Januar 2014, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
 
-5
+1
