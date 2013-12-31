@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/412.103-078.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/412.103-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,11 +18,9 @@ Der Regierungsrat beschliesst:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 1 Gegenstand und Geltungsbereich
+###### § 1[^3] Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^3] über die sonderpädagogischen Massnahmen.
-
-<sup>2</sup> Auf Spitalschulen ist sie nur anwendbar, soweit für diese keine abweichenden Bestimmungen gelten.
+Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^4] über die sonderpädagogischen Massnahmen.
 
 ###### § 2 Besondere pädagogische Bedürfnisse
 
@@ -50,7 +48,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>1</sup> Integrative Förderung ist die zusätzliche Unterstützung von Schülerinnen und Schülern in der Regelklasse durch eine Förderlehrperson.
 
-<sup>2</sup> Die Förderlehrperson setzt in Absprache mit der Regellehrperson einen Teil ihres Pensums für den gemeinsamen Unterricht ein. Bei Uneinigkeit entscheidet die Schulleitung über den Umfang des gemeinsamen Unterrichts.[^4]
+<sup>2</sup> Die Förderlehrperson setzt in Absprache mit der Regellehrperson einen Teil ihres Pensums für den gemeinsamen Unterricht ein. Bei Uneinigkeit entscheidet die Schulleitung über den Umfang des gemeinsamen Unterrichts.[^5]
 
 <sup>3</sup> Die Regel- und die Förderlehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und über die Beurteilung ab.
 
@@ -65,22 +63,22 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Regellehrperson trägt die Verantwortung im Sinne von § 26 Abs. 1 VSG.
 
-###### § 8[^4] Mindestangebot
+###### § 8[^5] Mindestangebot
 
-<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen und Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^5] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
+<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen und Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^6] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
 
 - a. 0,4 auf der Kindergartenstufe,
 - b. 0,5 auf der Primarstufe.
 
 <sup>2</sup> Auf der Sekundarstufe legen die Gemeinden Art und Umfang der Integrativen Förderung fest.
 
-<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^6]
+<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^7]
 
 ## B. Therapien
 
 ###### § 9 Arten
 
-<sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^3] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
+<sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^4] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
 
 <sup>2</sup> Als Therapien gelten auch die audiopädagogischen Angebote.
 
@@ -175,18 +173,18 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 21 Bewilligung
 
-<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^6]
+<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^7]
 
 <sup>2</sup> Diese wird erteilt, wenn
 
-- a. [^6] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+- a. [^7] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
 - b. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung verfügt,
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^7] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^8] Anwendung.
 
-###### § 22[^8] Integrierte Sonderschulung
+###### § 22[^9] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -196,7 +194,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>4</sup> Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen. Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in Zusammenarbeit mit der Regelschule.
 
-<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^6]
+<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^7]
 
 ###### § 23 Einzelunterricht
 
@@ -210,7 +208,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Die Prüfung einer sonderpädagogischen Massnahme setzt eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
 
-<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^6]
+<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^7]
 
 ###### § 25 Abklärung
 
@@ -228,7 +226,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
 
-<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^6]
+<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^7]
 
 ###### § 26 Entscheidung
 
@@ -248,7 +246,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^8]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^9]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -286,7 +284,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^9] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^10] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -295,10 +293,11 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 [^1]: Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In Kraft seit 1. Februar 2010.
 [^2]: OS 62, 305; Begründung siehe ABl 2007, 1407.
-[^3]: LS 412.100.
-[^4]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
-[^5]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^6]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^7]: LS 412.101.
-[^8]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^9]: LS 412.100.2.
+[^3]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 515; ABl 2013-09-06). In Kraft seit 1. Januar 2014.
+[^4]: LS 412.100.
+[^5]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
+[^6]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^8]: LS 412.101.
+[^9]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^10]: LS 412.100.2.
