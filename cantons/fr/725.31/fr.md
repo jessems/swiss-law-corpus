@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30134/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/30137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -63,6 +63,7 @@ b) Procédure
 2 Les données relevées lors de l’identification doivent être notifiées à la
 
 banque de données par le ou la vétérinaire dans les dix jours.
+
 Art. 4
 
 Enregistrement
@@ -216,6 +217,7 @@ soit annoncée ;
 b) que les chiens disposent d’une surface minimale ;
 c) que les chiens soient promenés quotidiennement.
 2 Le non-respect des charges et des exigences peut entraîner le retrait de
+
 l’autorisation. Les mesures prévues à l’article 27 LDCh demeurent
 réservées.
 3 En outre, le Service ne délivre pas l’autorisation aussi longtemps que
@@ -252,7 +254,6 @@ d’exigences doit en demander la confirmation au plus tard un an après sa
 délivrance.
 2 Le Service procède à une enquête. Sur le vu du résultat de celle-ci, il
 peut :
-
 a) délivrer une autorisation non assortie de charges ou d’exigences ;
 b) demander à ce que la personne se présente à nouveau à un test de
 conductibilité ;
@@ -547,7 +548,6 @@ Souillures (art. 37 LDCh)
 ne souille pas le domaine public et privé d’autrui.
 2 A défaut, elle prendra toutes les mesures utiles pour rendre l’endroit
 propre.
-
 11
 
 Détention des chiens – R
@@ -608,7 +608,7 @@ Art. 52
 Montant de l’impôt (art. 45 al. 1 LDCh)
 
 Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
-territoire du canton s’acquitte d’un impôt annuel de 70 francs par animal.
+territoire du canton s’acquitte d’un impôt annuel de 100 francs par animal.
 Ce montant est payable dans les trente jours à compter de la facturation.
 2 L’impôt dû par les commerçants et commerçantes au bénéfice d’une
 patente est calculé conformément à l’article 59.
