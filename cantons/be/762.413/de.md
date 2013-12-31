@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/131128/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/131137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -191,183 +191,187 @@ RVK Bern- Mittelland]
 
 14. Büren an der Aare
 
-72. Plagne
+72. … [Aufgehoben am 6. 11. 2013]
 
 15. ... [Aufgehoben am 22. 12. 2010]
 
-73. Pontenet
+72a. Plateau de Diesse [Eingefügt am 6. 11. 2013]
 
 16. Champoz
 
-74. Port
+73. Pontenet
 
 17. Châtelat
 
-75. Prêles
+74. Port
 
 18. Corcelles (BE)
 
-76. Radelfingen
+75. … [Aufgehoben am 6. 11. 2013]
 
 19. Corgémont
+
+76. Radelfingen
+
+20. Cormoret
 
 77. Rapperswil (BE) (spätestens ab 1.1.2010)
 [bisher: RVK Bern- Mittelland]
 
-20. Cormoret
+21. Cortébert
 
 78. Rebévelier
 
-21. Cortébert
+22. Court
 
 79. Reconvilier
 
-22. Court
+23. Courtelary
 
 80. Renan (BE)
 
-23. Courtelary
+24. Crémines
 
 81. Roches (BE)
 
-24. Crémines
+25. Diessbach bei Büren
 
 82. Romont (BE)
 
-25. Diessbach bei Büren
+26. … [Aufgehoben am 6. 11. 2013]
 
 83. ... [Aufgehoben am 7. 11. 2012]
 
-26. Diesse
+27. Dotzigen
 
 84. Rüti bei Büren
 
-27. Dotzigen
+28. Epsach
 
 85. Safnern
 
-28. Epsach
+29. Erlach
 
 86. Saicourt
 
-29. Erlach
-
-87. Saules (BE)
-
 30. Eschert
 
-88. Schelten
+86a. Sauge [Eingefügt am 6. 11. 2013]
 
 31. Evilard (Leubringen)
 
-89. Scheuren
+87. Saules (BE)
 
 32. Finsterhennen
+
+88. Schelten
+
+33. Gals
+
+89. Scheuren
+
+34. Gampelen
 
 90. Schüpfen (spätestens ab 1.1.2010) [bisher:
 RVK Bern- Mittelland]
 
-33. Gals
+35. Grandval
 
 91. Schwadernau
 
-34. Gampelen
+36. Grossaffoltern
 
 92. Seedorf (BE)
 
-35. Grandval
+37. Hagneck
 
 93. Seehof
 
-36. Grossaffoltern
+38. Hermrigen
 
 94. Siselen
 
-37. Hagneck
+39. Ins
 
 95. Sonceboz-Sombeval
 
-38. Hermrigen
+40. Ipsach
 
 96. Sonvilier
 
-39. Ins
+41. Jens
 
 97. Sornetan
 
-40. Ipsach
+42. Kallnach
 
 98. Sorvilier
 
-41. Jens
+43. Kappelen
 
 99. Souboz
 
-42. Kallnach
+44. La Ferrière
 
 100. St-Imier
 
-43. Kappelen
+45. La Heutte
 
 101. Studen (BE)
 
-44. La Ferrière
+46. La Neuveville
 
 102. Sutz-Lattrigen
 
-45. La Heutte
+47. … [Aufgehoben am 6. 11. 2013]
 
 103. Täuffelen
 
-46. La Neuveville
+48. Lengnau (BE)
 
 104. Tavannes
 
-47. Lamboing
+49. Leuzigen
 
 105. Tramelan
 
-48. Lengnau (BE)
+50. Ligerz
 
 106. Treiten
 
-49. Leuzigen
+51. Loveresse
 
 107. Tschugg
 
-50. Ligerz
+52. Lüscherz
 
 108. ... [Aufgehoben am 11. 11. 2009]
 
-51. Loveresse
+53. Lyss
 
 109. Twann-Tüscherz [Fassung vom 11. 11. 2009]
 
-52. Lüscherz
-
-110. Vauffelin
-
-53. Lyss
-
-111. Villeret
-
 54. Malleray
 
-112. Vinelz
+110. … [Aufgehoben am 6. 11. 2013]
 
 55. Meienried
 
-113. Walperswil
+111. Villeret
 
 56. Meinisberg
 
-114. Wengi bei Büren
+112. Vinelz
 
 57. Merzligen
 
-115. Worben
+113. Walperswil
 
 58. Monible
+
+114. Wengi bei Büren
+115. Worben
+
 2. Regionale Verkehrskonferenz Oberaargau (RVK 2) / Regionalkonferenz Oberaargau
 Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 1. Aarwangen
@@ -509,8 +513,7 @@ RVK Bern- Mittelland]
 
 39. Oberburg
 
-8. Bleiken bei Oberdiessbach (bis spätestens
-31.12.2009)
+8. … [Aufgehoben am 6. 11. 2013]
 
 40. Oberdiessbach (bis spätestens 31.12.2009)
 
@@ -652,7 +655,7 @@ Emmental]
 
 10. ... [Aufgehoben am 14. 12. 2011]
 
-64. Mülchi
+64. … [Aufgehoben am 6. 11. 2013]
 
 11. Bern
 
@@ -660,10 +663,9 @@ Emmental]
 
 12. Biglen (spätestens ab 1.1.2010) [bisher: RVK 66. Münchenwiler
 Emmental]
-13. Bleiken bei Oberdiessbach (spätestens ab
-1.1.2010) [bisher: RVK Emmental]
+13. … [Aufgehoben am 6. 11. 2013]
 
-67. Münchringen
+67. … [Aufgehoben am 13. 11. 2013]
 
 14. Bolligen
 
@@ -681,7 +683,7 @@ Emmental]
 17. Brenzikofen (spätestens ab 1.1.2010) [bisher: 71. Niederhünigen (spätestens ab 1.1.2010)
 RVK Emmental]
 [bisher: RVK Emmental]
-18. Büren zum Hof
+18. … [Aufgehoben am 6. 11. 2013]
 
 72. Niedermuhlern
 
@@ -699,7 +701,7 @@ Oberland West)
 75. Oberdiessbach (spätestens ab 1.1.2010)
 [bisher: RVK Emmental]
 
-22. Etzelkofen
+22. … [Aufgehoben am 6. 11. 2013]
 
 76. Oberhünigen (spätestens ab 1.1.2010)
 [bisher: RVK Emmental]
@@ -731,7 +733,7 @@ RVK Emmental]
 
 83. Rüeggisberg
 
-30. Grafenried
+30. … [Aufgehoben am 6. 11. 2013]
 
 84. Rümligen
 
@@ -746,12 +748,12 @@ RVK Emmental]
 
 33. Gurbrü
 
-87. Schalunen
+87. … [Aufgehoben am 6. 11. 2013]
 
 34. Häutligen (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
 
-88. Scheunen
+88. … [Aufgehoben am 13. 11. 2013]
 
 35. Herbligen (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
@@ -825,14 +827,14 @@ RVK Emmental]
 52. Landiswil (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
 
-105. Zauggenried
+105. … [Aufgehoben am 6. 11. 2013]
 
 53. Laupen
 
 106. Zäziwil (spätestens ab 1.1.2010) [bisher:
 RVK Emmental]
 
-54. Limpach
+54. … [Aufgehoben am 6. 11. 2013]
 
 107. Zollikofen
 108. Zuzwil (BE)
@@ -841,7 +843,7 @@ RVK Emmental]
 Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West
 1. Adelboden
 
-30. Niederstocken
+30. … [Aufgehoben am 6. 11. 2013]
 
 2. Aeschi bei Spiez
 
@@ -857,7 +859,7 @@ Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West
 
 5. Boltigen
 
-34. Oberstocken
+34. … [Aufgehoben am 6. 11. 2013]
 
 6. Buchholterberg
 
@@ -905,53 +907,56 @@ Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West
 
 17. Heiligenschwendi
 
-46. Teuffenthal (BE)
+45a. Stocken-Höfen [Eingefügt am 6. 11. 2013]
 
 18. Heimberg
 
-47. Thierachern
+46. Teuffenthal (BE)
 
 19. Hilterfingen
 
+47. Thierachern
+
+20. … [Aufgehoben am 6. 11. 2013]
+
 48. Thun
-
-20. Höfen
-
-49. Uebeschi
 
 21. Homberg
 
-50. Uetendorf
+49. Uebeschi
 
 22. Horrenbach-Buchen
 
-51. Unterlangenegg
+50. Uetendorf
 
 23. Kandergrund
 
-52. Uttigen
+51. Unterlangenegg
 
 24. Kandersteg
 
+52. Uttigen
+
+25. … [Aufgehoben am 6. 11. 2013]
+
 53. Wachseldorn
-
-25. Kienersrüti
-
-54. Wattenwil
 
 26. Krattigen
 
-55. Wimmis
+54. Wattenwil
 
 27. Lauenen
 
-56. Zweisimmen
+55. Wimmis
 
 28. Lenk
 
-57. Zwieselberg
+56. Zweisimmen
 
 29. Lohnstorf (bis spätestens 31.12.2009)
+
+57. Zwieselberg
+
 6. Regionale Verkehrskonferenz Oberland Ost (RVK 6) / Regionalkonferenz Oberland Ost
 Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost
 1. Beatenberg
@@ -974,7 +979,7 @@ Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost
 
 20. Matten bei Interlaken
 
-6. Gadmen
+6. … [Aufgehoben am 6. 11. 2013]
 
 21. Meiringen
 
@@ -1028,3 +1033,7 @@ Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
 7.11.2012 V
 über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
+6.11.2013 V
+über die Regionalkonferenzen, BAG 13–98 (II.), in Kraft am 1. 1. 2014
+13.11.2013 V
+über die Regionalkonferenzen, BAG 13–101 (II.), in Kraft am 1. 1. 2014

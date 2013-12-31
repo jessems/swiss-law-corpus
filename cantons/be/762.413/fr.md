@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/131128/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/131137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -115,7 +115,7 @@ Annexe
 aux articles 2, 5, 6 et 7
 Rattachement des communes aux conférences régionales des transports et aux conférences
 régionales
-1. Conférence régionale des transports de Biel/Bienne- Seeland-Jura bernois- (CRT 1)/Conférence
+1. Conférence régionale des transports de Biel/Bienne-Seeland-Jura bernois (CRT 1)/Conférence
 régionale de Biel/Bienne-Seeland-Jura bernois
 Communes de la CRT 1/ Conférence régionale de Biel/Bienne- Seeland-Jura bernois
 1. Aarberg
@@ -173,183 +173,187 @@ Communes de la CRT 1/ Conférence régionale de Biel/Bienne- Seeland-Jura bernoi
 
 14. Büren an der Aare
 
-72. Plagne
+72. ... [Abrogé le 6. 11. 2013]
 
 15. ... [Abrogé le 22. 12. 2010]
 
-73. Pontenet
+72a. Plateau de Diesse [Introduit le 6. 11. 2013]
 
 16. Champoz
 
-74. Port
+73. Pontenet
 
 17. Châtelat
 
-75. Prêles
+74. Port
 
 18. Corcelles (BE)
 
-76. Radelfingen
+75. ... [Abrogé le 6. 11. 2013]
 
 19. Corgémont
 
-Rapperswil (BE) (au plus tard dès le 1.1.2010)
-[auparavant: CRT Berne-Mittelland]
+76. Radelfingen
 
 20. Cormoret
 
-78. Rebévelier
+77. Rapperswil (BE) (au plus tard dès le 1.1.2010)
+[auparavant: CRT Berne-Mittelland]
 
 21. Cortébert
 
-79. Reconvilier
+78. Rebévelier
 
 22. Court
 
-80. Renan (BE)
+79. Reconvilier
 
 23. Courtelary
 
-81. Roches (BE)
+80. Renan (BE)
 
 24. Crémines
 
-82. Romont (BE)
+81. Roches (BE)
 
 25. Diessbach bei Büren
 
+82. Romont (BE)
+
+26. ... [Abrogé le 6. 11. 2013]
+
 83. ... [Abrogé le 7. 11. 2012]
-
-26. Diesse
-
-84. Rüti bei Büren
 
 27. Dotzigen
 
-85. Safnern
+84. Rüti bei Büren
 
 28. Epsach
 
-86. Saicourt
+85. Safnern
 
 29. Erlach
 
-87. Saules (BE)
+86. Saicourt
 
 30. Eschert
 
-88. Schelten
+86a. Sauge [Introduit le 6. 11. 2013]
 
 31. Evilard
 
-89. Scheuren
+87. Saules (BE)
 
 32. Finsterhennen
 
-Schüpfen (au plus tard dès le 1.1.2010)
-[auparavant: CRT Berne-Mittelland]
+88. Schelten
 
 33. Gals
 
-91. Schwadernau
+89. Scheuren
 
 34. Gampelen
 
-92. Seedorf (BE)
+90. Schüpfen (au plus tard dès le 1.1.2010)
+[auparavant: CRT Berne-Mittelland]
 
 35. Grandval
 
-93. Seehof
+91. Schwadernau
 
 36. Grossaffoltern
 
-94. Siselen
+92. Seedorf (BE)
 
 37. Hagneck
 
-95. Sonceboz-Sombeval
+93. Seehof
 
 38. Hermrigen
 
-96. Sonvilier
+94. Siselen
 
 39. Ins (Anet)
 
-97. Sornetan
+95. Sonceboz-Sombeval
 
 40. Ipsach
 
-98. Sorvilier
+96. Sonvilier
 
 41. Jens
 
-99. Souboz
+97. Sornetan
 
 42. Kallnach
 
-100. St-Imier
+98. Sorvilier
 
 43. Kappelen
 
-101. Studen (BE)
+99. Souboz
 
 44. La Ferrière
 
-102. Sutz-Lattrigen
+100. St-Imier
 
 45. La Heutte
 
-103. Täuffelen
+101. Studen (BE)
 
 46. La Neuveville
 
-104. Tavannes
+102. Sutz-Lattrigen
 
-47. Lamboing
+47. ... [Abrogé le 6. 11. 2013]
 
-105. Tramelan
+103. Täuffelen
 
 48. Lengnau (BE)
 
-106. Treiten
+104. Tavannes
 
 49. Leuzigen
 
-107. Tschugg
+105. Tramelan
 
 50. Ligerz
 
-108. ... [Abrogé le 11. 11. 2009]
+106. Treiten
 
 51. Loveresse
 
-109. Twann-Tüscherz [Teneur du 11. 11. 2009]
+107. Tschugg
 
 52. Lüscherz
 
-110. Vauffelin
+108. ... [Abrogé le 11. 11. 2009]
 
 53. Lyss
 
-111. Villeret
+109. Twann-Tüscherz [Teneur du 11. 11. 2009]
 
 54. Malleray
 
-112. Vinelz
+110. ... [Abrogé le 6. 11. 2013]
 
 55. Meienried
 
-113. Walperswil
+111. Villeret
 
 56. Meinisberg
 
-114. Wengi bei Büren
+112. Vinelz
 
 57. Merzligen
 
-115. Worben
+113. Walperswil
 
 58. Monible
+
+114. Wengi bei Büren
+115. Worben
+
 2. Conférence régionale des transports de la Haute-Argovie (CRT 2)/Conférence régionale de la
 Haute-Argovie
 Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
@@ -490,8 +494,7 @@ Communes de la CRT 3/ Conférence régionale de l'Emmental
 
 39. Oberburg
 
-8. Bleiken bei Oberdiessbach (au plus tard
-jusqu'au 31.12.2009)
+8. ... [Abrogé le 6. 11. 2013]
 
 40. Oberdiessbach (au plus tard jusqu'au
 31.12.2009)
@@ -640,7 +643,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 
 10. ... [Abrogé le 14. 12. 2011]
 
-64. Mülchi
+64. ... [Abrogé le 6. 11. 2013]
 
 11. Bern
 
@@ -651,10 +654,9 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 
 66. Münchenwiler
 
-13. Bleiken bei Oberdiessbach (au plus tard dès
-le 1.1.2010) [auparavant: CRT Emmental]
+13. ... [Abrogé le 6. 11. 2013]
 
-67. Münchringen
+67. ... [Abrogé le 13. 11. 2013]
 
 14. Bolligen
 
@@ -675,7 +677,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 71. Niederhünigen (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-18. Büren zum Hof
+18. ... [Abrogé le 6. 11. 2013]
 
 72. Niedermuhlern
 
@@ -693,7 +695,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 75. Oberdiessbach (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-22. Etzelkofen
+22. ... [Abrogé le 6. 11. 2013]
 
 76. Oberhünigen (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
@@ -729,7 +731,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 83. Rüeggisberg
 
-30. Grafenried
+30. ... [Abrogé le 6. 11. 2013]
 
 84. Rümligen
 
@@ -744,12 +746,12 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 33. Gurbrü
 
-87. Schalunen
+87. ... [Abrogé le 6. 11. 2013]
 
 34. Häutligen (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
 
-88. Scheunen
+88. ... [Abrogé le 13. 11. 2013]
 
 35. Herbligen (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
@@ -809,7 +811,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 50. Krauchthal (au plus tard jusqu'au 31.12.2009) 104. Worb
 51. Kriechenwil
 
-105. Zauggenried
+105. ... [Abrogé le 6. 11. 2013]
 
 52. Landiswil (au plus tard dès le 1.1.2010)
 [auparavant: CRT Emmental]
@@ -821,16 +823,17 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 107. Zollikofen
 
-54. Limpach
+54. ... [Abrogé le 6. 11. 2013]
 
 108. Zuzwil (BE)
 
 5. Conférence régionale des transports de l'Oberland occidental (CRT 5)/Conférence régionale de
+
 Thoune- Oberland occidental
 Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 1. Adelboden
 
-30. Niederstocken
+30. ... [Abrogé le 6. 11. 2013]
 
 2. Aeschi bei Spiez
 
@@ -846,7 +849,7 @@ Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 
 5. Boltigen
 
-34. Oberstocken
+34. ... [Abrogé le 6. 11. 2013]
 
 6. Buchholterberg
 
@@ -894,53 +897,56 @@ Communes de la CRT 5/ Conférence régionale de Thoune-Oberland occidental
 
 17. Heiligenschwendi
 
-46. Teuffenthal (BE)
+45a. Stocken-Höfen [Introduit le 6. 11. 2013]
 
 18. Heimberg
 
-47. Thierachern
+46. Teuffenthal (BE)
 
 19. Hilterfingen
 
+47. Thierachern
+
+20. ... [Abrogé le 6. 11. 2013]
+
 48. Thoune
-
-20. Höfen
-
-49. Uebeschi
 
 21. Homberg
 
-50. Uetendorf
+49. Uebeschi
 
 22. Horrenbach-Buchen
 
-51. Unterlangenegg
+50. Uetendorf
 
 23. Kandergrund
 
-52. Uttigen
+51. Unterlangenegg
 
 24. Kandersteg
 
+52. Uttigen
+
+25. ... [Abrogé le 6. 11. 2013]
+
 53. Wachseldorn
-
-25. Kienersrüti
-
-54. Wattenwil
 
 26. Krattigen
 
-55. Wimmis
+54. Wattenwil
 
 27. Lauenen
 
-56. Zweisimmen
+55. Wimmis
 
 28. Lenk
 
-57. Zwieselberg
+56. Zweisimmen
 
 29. Lohnstorf (au plus tard jusqu'au 31.12.2009)
+
+57. Zwieselberg
+
 6. Conférence régionale des transports de l'Oberland oriental (CRT 6)/Conférence régionale de
 l'Oberland oriental
 Communes de la CRT 6/ Conférence régionale de l'Oberland oriental
@@ -964,7 +970,7 @@ Communes de la CRT 6/ Conférence régionale de l'Oberland oriental
 
 20. Matten bei Interlaken
 
-6. Gadmen
+6. ... [Abrogé le 6. 11. 2013]
 
 21. Meiringen
 
@@ -1019,3 +1025,7 @@ ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
 7.11.2012 O
 ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
+6.11.2013 O
+ROB 13–98 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
+13.11.2013 O
+ROB 13–101 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
