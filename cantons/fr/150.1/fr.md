@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27380/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -157,10 +157,12 @@ c) la proportionnalité ;
 d) la bonne foi ;
 e) l’interdiction de l’arbitraire.
 3 Elle est tenue de statuer dans un délai raisonnable et de s’abstenir de tout
+
 excès de formalisme.
 4 Elle donne à l'enfant, dans toute procédure l'intéressant, la possibilité
 d'être entendu personnellement ou, subsidiairement, par l'intermédiaire d'un
 représentant. Au besoin, l'audition est confiée à un organisme approprié.
+
 Art. 9
 Pouvoir d’appréciation
 L’autorité exerce son pouvoir d’appréciation en se fondant sur des critères
@@ -444,11 +446,8 @@ requis.
 2
 
 Art. 30
-
 Suspension
-
 1 Les délais fixés en jours ou en mois par la loi ou par l’autorité ne courent
-
 pas :
 
 9
@@ -1282,8 +1281,12 @@ commandée par la prise en considération des intérêts d’une partie adverse,
 2 Lorsque l’autorité envisage de modifier la décision au détriment d’une
 partie, elle doit l’en informer préalablement, lui indiquer les raisons qui
 peuvent justifier une aggravation et lui impartir un délai pour s’exprimer.
-Art. 96a Examen restreint
+Art. 96a
+
+Examen restreint
+
 1 L’autorité de recours examine avec retenue les décisions d’une autorité à
+
 laquelle la législation accorde une large marge d’appréciation.
 2 Tel est le cas en particulier des décisions relatives à :
 
@@ -1608,15 +1611,10 @@ coûteuse.
 au fond ne l’est pas en elle-même. L’article 88 al. 2, 2e phr., est réservé.
 CHAPITRE 2
 Action de droit administratif
-Art. 121
-
-Cas
-
+Art. 121 Cas
 1 L’action de droit administratif est ouverte dans les cas de contestations
-
 relatives à des prétentions de droit public au sujet desquelles l’autorité
 administrative n’a pas la compétence de prendre une décision.
-
 2 Ces prétentions peuvent concerner en particulier :
 
 a) des indemnités non contractuelles, notamment celles qui sont afférentes
@@ -1920,6 +1918,12 @@ dix ans dès la clôture de la procédure.
 4 Le service chargé des relations avec le Pouvoir judiciaire est compétent
 pour demander le remboursement des indemnités fixées par les autorités de
 l'article 2 let. a et les autorités de la juridiction administrative.
+5 Afin de pouvoir contrôler périodiquement si les conditions d’un tel
+remboursement sont remplies, le service chargé des relations avec le
+Pouvoir judiciaire peut accéder, par voie d’appel, aux données du service
+cantonal chargé des impôts directs et aux données des offices de poursuite,
+sous réserve de l’observation des règles découlant de la protection des
+données. Le Conseil d’Etat en fixe les modalités par voie de règlement.
 1) Actuellement : Service de la justice.
 
 Art. 145c Voies de droit
@@ -1950,22 +1954,20 @@ b) le tarif des indemnités de partie ;
 c) le tarif des indemnités allouées aux défenseurs désignés.
 2 Les tarifs des frais de procédure en première instance sont édictés
 conformément à la législation spéciale.
-Art. 148 Voie de droit
-1 La fixation du montant des frais de procédure, de l’indemnité de partie ou
-de l’indemnité allouée au défenseur désigné peut faire l’objet d’une
-réclamation auprès de l’autorité qui a statué, lorsque seule cette partie de la
-décision est contestée.
 38
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
+Art. 148 Voie de droit
+1 La fixation du montant des frais de procédure, de l’indemnité de partie ou
+de l’indemnité allouée au défenseur désigné peut faire l’objet d’une
+réclamation auprès de l’autorité qui a statué, lorsque seule cette partie de la
+décision est contestée.
 2 Lorsque la décision sur réclamation émane d’une autorité qui ne statue
-
 pas en dernière instance cantonale, elle peut être attaquée auprès de
 l’autorité de recours compétente sur le fond.
-
 TITRE V
 Dispositions finales
 Art. 149
