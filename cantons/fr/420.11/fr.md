@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/22805/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/22806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 23 mars 2010
 
 sur la formation professionnelle (RFP)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 13 décembre 2007 sur la formation professionnelle (LFP) ;
 Sur la proposition de la Direction de l’économie et de l’emploi,
@@ -23,8 +22,11 @@ Arrête :
 CHAPITRE PREMIER
 Organisation
 Art. 1
+
 Compétences du Service (art. 2 al. 2 let. e, 4, 5 et 6 LFP)
+
 1 Le Service de la formation professionnelle (ci-après : le Service) peut
+
 émettre des directives et des recommandations portant sur l’application des
 dispositions légales ou sur l’organisation interne des unités administratives
 et entités compétentes en matière de formation professionnelle.
@@ -55,6 +57,7 @@ Formation professionnelle – R
 2 La Commission cantonale désigne parmi ses membres une personne à la
 
 vice-présidence.
+
 3 Le ou la chef-fe du Service est membre de la Commission cantonale.
 
 Art. 3
@@ -62,10 +65,12 @@ Art. 3
 b) Organisation et convocation (art. 8 LFP)
 
 1 La Commission cantonale se réunit au moins deux fois par an.
-2
 
 Elle peut en outre être convoquée à la demande du Service ou si la
 majorité des membres le requiert.
+
+2
+
 Art. 4
 
 c) Recommandations sur le salaire des personnes en formation
@@ -100,11 +105,11 @@ Art. 7
 
 c) Offre de cours (art. 13 LFP)
 
-1
-
 Le Service prend toutes les mesures pour offrir, dans le canton,
 l’enseignement obligatoire pour les formations reconnues ainsi que pour la
 maturité professionnelle fédérale après l’apprentissage.
+1
+
 2
 
 Formation professionnelle – R
@@ -130,20 +135,15 @@ c) le caractère innovant de la formation ;
 d) les synergies avec les autres responsables et partenaires de la formation
 professionnelle.
 Art. 8
-
 d) Engagement (art. 36 et 37 LFP)
-
 1 Les directeurs et directrices des centres de formation professionnelle sont
-
 engagés sur le préavis du Service.
-Les membres du corps enseignant sont engagés sur la proposition du
+2 Les membres du corps enseignant sont engagés sur la proposition du
 directeur ou de la directrice du centre de formation professionnelle
 concerné et sur le préavis du Service.
 3 Les membres du corps enseignant engagés pour une durée déterminée le
 sont par le directeur ou la directrice du centre de formation professionnelle
 concerné, avec l’accord du Service.
-2
-
 Art. 9
 
 e) Cours de formation continue
@@ -153,26 +153,20 @@ habilités à déclarer obligatoires des cours de formation continue organisés 
 l’intention du corps enseignant.
 Art. 10
 f) Cursus de formation – conditions (art. 14 LFP)
-Le suivi de la formation initiale prise en charge par l’Etat peut faire
+1 Le suivi de la formation initiale prise en charge par l’Etat peut faire
 l’objet de conditions fixées postérieurement à l’admission de la personne en
 formation, afin que soit assuré le bon déroulement du cursus de formation.
 2 Une directive du Service prévoit ces conditions, qui sont fixées au cas par
 cas, selon la situation et les besoins de la personne en formation.
-1
-
 3
 
 Formation professionnelle – R
 
-Art. 11
-
 420.11
 
+Art. 11
 g) Encadrement des personnes en formation (art. 14 let. c LFP)
-
-1
-
-Les centres de formation professionnelle assurent un encadrement
+1 Les centres de formation professionnelle assurent un encadrement
 suffisant en faveur des personnes qui rencontrent des difficultés dans leur
 formation.
 2 Un encadrement suffisant implique toutes les mesures nécessaires et
@@ -188,13 +182,10 @@ Conférence) sont désignées par ses membres.
 2 Le président ou la présidente de la Conférence transmet au Service, pour
 information, le procès-verbal de chaque séance.
 3 La Conférence dispose d’un secrétariat.
+
 Art. 13
-
 b) Harmonisation
-
-1
-
-Les centres de formation professionnelle prennent des mesures pour
+1 Les centres de formation professionnelle prennent des mesures pour
 appliquer les directives prévues à l’article 1 al. 1, lesquelles sont
 approuvées par le Service.
 2 La Conférence s’assure que ces mesures sont harmonisées et appliquées
@@ -207,8 +198,6 @@ Art. 14
 
 Obligations de la personne en formation (art. 19 LFP)
 
-1
-
 Le respect, la courtoisie et l’esprit de solidarité doivent présider aux
 relations entre toutes les personnes en formation et dans leurs rapports avec
 l’ensemble des responsables et des partenaires de la formation
@@ -217,20 +206,17 @@ professionnelle.
 directives et autres chartes établis dans le cadre de la formation.
 3 En cas de difficulté dans le déroulement de la formation, les personnes en
 formation doivent en informer sans tarder les instances compétentes.
+1
 
 4
 
 Formation professionnelle – R
 
-Art. 15
-
 420.11
 
+Art. 15
 Prise en charge des coûts et fournitures
-
-1
-
-Les taxes de cours, au sens de l’article 65, doivent couvrir les frais
+1 Les taxes de cours, au sens de l’article 65, doivent couvrir les frais
 effectifs de la formation tels que notamment les photocopies, les agendas
 scolaires, la participation aux coûts du matériel scolaire et les journées
 sportives.
@@ -250,15 +236,11 @@ Préparation (art. 22 LFP)
 
 les mesures préparant à la formation professionnelle initiale.
 2 Il est compétent pour définir la structure de l’offre ainsi que le contenu et
-
 les exigences des voies de formation préparatoires, en coordination avec les
 autres acteurs concernés.
 Art. 17
-
 Aide financière (art. 23 al. 3 LFP)
-
 1 Un montant de 2000 francs par cycle complet de formation est alloué aux
-
 prestataires de la formation à la pratique professionnelle qui ont conclu un
 contrat d’apprentissage avec des personnes en difficulté majeure ou
 handicapées.
@@ -277,14 +259,11 @@ psychopédagogique au sein de l’entreprise.
 
 Formation professionnelle – R
 
-Art. 18
-
 420.11
 
+Art. 18
 Echange d’informations (art. 24 LFP)
-
 1 La personne en formation, le prestataire de la formation à la pratique
-
 professionnelle et les autres personnes intervenant dans la formation et
 l’encadrement échangent les informations relatives au déroulement de la
 formation.
@@ -309,12 +288,12 @@ b) Préavis de la commission d’apprentissage (art. 25 al. 1 LFP)
 
 d’apprentissage concernée.
 2 Celle-ci examine le dossier et vérifie si le requérant ou la requérante
-
 dispose des infrastructures et du personnel nécessaires conformément aux
 ordonnances sur la formation.
 3 Elle donne son préavis en le mentionnant sur la formule de requête, à bref
 délai.
 4 Si son préavis est négatif, elle doit le motiver.
+
 Art. 21
 
 c) Octroi (art. 25 LFP)
@@ -333,14 +312,11 @@ personne de terminer sa formation.
 
 Formation professionnelle – R
 
-Art. 22
-
 420.11
 
+Art. 22
 d) Retrait (art. 26 LFP)
-
 1 Lorsque le Service a connaissance d’un manquement à une ou plusieurs
-
 des exigences posées en matière d’autorisation de former, il peut :
 a) procéder à une évaluation de la situation en collaboration avec la
 commission d’apprentissage concernée ;
@@ -381,15 +357,11 @@ Service fait foi.
 
 Formation professionnelle – R
 
-Art. 24
-
 420.11
 
+Art. 24
 b) Approbation
-
-1
-
-Lorsque les exigences légales sont remplies, le Service approuve le
+1 Lorsque les exigences légales sont remplies, le Service approuve le
 contrat sur la base du préavis donné à bref délai par la commission
 d’apprentissage concernée.
 2 Si son préavis est négatif, elle doit le motiver.
@@ -398,6 +370,7 @@ prestataire de la formation à la pratique professionnelle afin qu’il procède
 aux modifications et compléments nécessaires.
 4 Lorsque le contrat d’apprentissage est approuvé, un exemplaire est
 transmis à chaque partie au contrat et, le cas échéant, au représentant légal.
+
 Art. 25
 
 c) Modification du contrat
@@ -412,18 +385,14 @@ formation à la pratique professionnelle, de la personne en formation ou de
 son représentant légal.
 Art. 26
 Contrat d’apprentissage plein-temps
-Les dispositions du droit fédéral sont applicables par analogie aux
+1 Les dispositions du droit fédéral sont applicables par analogie aux
 contrats d’apprentissage établis pour une formation en école de métiers ou
 en école stages.
 2 Avant son expiration, le temps d’essai peut être prolongé jusqu’à six
 mois, soit jusqu’à l’obtention des notes semestrielles.
-1
-
 Art. 27
 
 Formation des formateurs et formatrices (art. 30 LFP)
-
-1
 
 Le formateur ou la formatrice doit suivre au moins 90 % des cours
 dispensés lors de la formation pour que l’attestation y relative puisse lui
@@ -432,6 +401,8 @@ dispensés lors de la formation pour que l’attestation y relative puisse lui
 base du droit fédéral.
 3 Le matériel didactique est à la charge du formateur ou de la formatrice en
 formation ou, le cas échéant, de son employeur.
+1
+
 Art. 28
 
 Dispense d’enseignement
@@ -447,16 +418,16 @@ Formation professionnelle – R
 420.11
 
 2 Le Service tient compte notamment des acquis au sens du droit fédéral.
-3
-
-Il peut consulter au préalable l’école professionnelle, voire les
+3 Il peut consulter au préalable l’école professionnelle, voire les
 commissions concernées.
+
 Art. 29
 
 Sanctions disciplinaires aux personnes en formation (art. 33 LFP)
 a) Compétence du corps enseignant
 Le corps enseignant est compétent pour prononcer les sanctions
 disciplinaires suivantes :
+
 a) l’avertissement ;
 b) l’observation écrite ;
 c) l’avis à la direction de l’école.
@@ -477,13 +448,10 @@ représentant légal ;
 c) la suspension des cours jusqu’à trois semaines, assortie de l’avis
 mentionné sous la lettre b.
 3 Elle en informe dans tous les cas le Service.
+
 Art. 31
-
 c) Compétence du Service
-
-1
-
-Le Service est compétent pour prononcer les sanctions disciplinaires
+1 Le Service est compétent pour prononcer les sanctions disciplinaires
 suivantes :
 a) la menace d’exclusion ;
 b) l’exclusion avec révocation de l’approbation du contrat d’apprentissage.
@@ -506,13 +474,10 @@ Formation professionnelle – R
 2 Le montant de l’amende prévue à l’article 30 al. 2 let. a est fixé sur la
 
 base notamment de la durée de l’absence et de l’éventuelle récidive.
+
 Art. 33
-
 e) Procédure
-
-1
-
-Dans le cas des sanctions prévues aux articles 30 et 31, l’autorité
+1 Dans le cas des sanctions prévues aux articles 30 et 31, l’autorité
 disciplinaire établit les faits et administre les preuves pertinentes ; elle
 donne à la personne en formation l’occasion de se prononcer et elle entend,
 s’il y a lieu, le représentant légal ainsi que le prestataire de la formation à la
@@ -526,11 +491,8 @@ l’objet d’une réclamation auprès de la direction de cette école.
 4 Les autres sanctions peuvent faire l’objet d’un recours, conformément à la
 procédure ordinaire.
 Art. 34
-
 f) Fonds cantonal de formation professionnelle initiale
-
 1 Le Service gère un fonds cantonal de formation professionnelle initiale,
-
 constitué principalement du produit des amendes payées par les personnes
 en formation.
 2 En principe, le produit de ce fonds est destiné aux personnes en formation
@@ -538,22 +500,17 @@ selon les directives édictées par le Service, notamment pour les visites
 culturelles, les voyages d’études et l’aide aux personnes en formation dans
 le besoin.
 3 La surveillance du fonds est confiée à l’Administration des finances.
+
 Art. 35
-
 Médiation (art. 34 LFP)
-
 1 La Conférence met en place, pour chaque école professionnelle, école de
-
 métiers et école stages, un organe de médiation scolaire qu’elle coordonne
 et gère et dont elle est responsable.
 2 Le règlement des organes de médiation est approuvé par le Service, sur la
 proposition de la Conférence.
 Art. 36
-
 Prévention (art. 35 LFP)
-
 1 Chaque école professionnelle, école de métiers ou école stages prend des
-
 mesures en vue de la prévention des accidents au travail, conformément à la
 législation.
 
@@ -562,8 +519,6 @@ législation.
 Formation professionnelle – R
 
 420.11
-
-2
 
 Les écoles qui disposent de laboratoires, d’ateliers ou de locaux
 spécifiques pour la formation pratique mettent en place un système de
@@ -574,6 +529,8 @@ obligatoires de prévention des accidents au travail.
 4 Ces cours sont en principe dispensés durant les heures de l’enseignement
 obligatoire mais peuvent l’être, exceptionnellement et pour des raisons
 d’organisation, en dehors de ces heures.
+2
+
 Art. 37
 
 Indemnité de déplacement (art. 39 LFP)
@@ -592,6 +549,7 @@ l’enseignement par rapport au canton de Fribourg.
 l’indemnité, sauf si elles suivent :
 a) une formation en école stages ;
 b) une formation plein-temps en école de métiers ;
+
 c) une formation aboutissant à une maturité fédérale professionnelle.
 Art. 38
 
@@ -601,7 +559,6 @@ b) Requête d’indemnité
 
 dûment complétée.
 2 Celle-ci doit être remise au Service avant le 15 novembre de chaque année
-
 ou le jour ouvrable suivant cette date.
 3 A défaut de remise dans le délai, le droit à l’indemnité est caduc.
 
@@ -615,26 +572,19 @@ conclure avec les tiers.
 
 Formation professionnelle – R
 
-Art. 40
-
 420.11
 
+Art. 40
 b) Fréquentation (art. 42 LFP)
-
-1
-
-Les personnes en formation qui suivent l’enseignement obligatoire à
+1 Les personnes en formation qui suivent l’enseignement obligatoire à
 l’extérieur du canton dans le cadre d’accords intercantonaux sont tenues de
 participer aux cours interentreprises offerts dans le canton de Fribourg.
 2 Les écoles professionnelles et les organisations du monde du travail
 veillent à coordonner les cours interentreprises et leur planification avec les
 cours dispensés dans le cadre de l’enseignement obligatoire.
 Art. 41
-
 Difficultés au cours d’un cycle de formation (art. 44 LFP)
-
 1 Si des difficultés surgissent au cours d’un cycle de formation, les parties
-
 contractantes sont invitées à régler entre elles le différend et à en informer
 sans tarder le Service si la poursuite de la formation est compromise.
 2 En fonction de la nature des difficultés, les parties contractantes sont
@@ -656,15 +606,15 @@ des cours interentreprises, sous réserve des aspects financiers.
 3 Par analogie aux commissions d’apprentissage, des commissions d’école,
 régies par un règlement de maison, peuvent être instituées pour les centres
 de formation professionnelle.
+
 Art. 43
 b) Constitution
-La Commission cantonale nomme les membres des commissions
+1 La Commission cantonale nomme les membres des commissions
 d’apprentissage en tenant compte du nombre de personnes en formation
 dans le champ professionnel concerné.
 2 Les membres des commissions d’apprentissage sont nommés pour une
 année, et leur mandat est renouvelable tacitement d’année en année, sauf
 annonce préalable.
-1
 
 12
 
@@ -685,13 +635,11 @@ doit être immédiatement annoncé au Service qui en informe la Commission
 cantonale.
 Art. 45
 d) Limite temporelle à la qualité de membre
-La perte de la qualité de membre d’une commission d’apprentissage
+1 La perte de la qualité de membre d’une commission d’apprentissage
 intervient deux ans après la fin de l’activité dans le champ professionnel
 concerné.
 2 La Commission cantonale est habilitée à accorder une dérogation dans des
 cas exceptionnels.
-1
-
 Art. 46
 
 e) Diligence
@@ -714,9 +662,7 @@ d’apprentissage.
 2 Les indemnités sont partagées entre les membres en fonction des
 prestations et des frais.
 Art. 48
-
 g) Comptes
-
 A la fin de l’exercice annuel, mais au plus tard le 31 mars de chaque année,
 les commissions d’apprentissage remettent au Service, pour vérification, les
 comptes approuvés du dernier exercice.
@@ -730,8 +676,11 @@ Formation professionnelle – R
 CHAPITRE 4
 Procédures de qualification, certificats et titres
 Art. 49
+
 Organisation (art. 51 LFP)
+
 1 Le Service est chargé de l’organisation des procédures de qualification et,
+
 à ce titre :
 a) il détermine la période des procédures de qualification, sous réserve de
 celles qui sont fixées sur le plan national ;
@@ -743,12 +692,8 @@ communique aux personnes concernées.
 compétent pour décider de l’organisation de procédures de qualification
 complémentaires ou de rattrapage.
 Art. 50
-
 Examens partiels (art. 51 LFP)
-
-1
-
-Si, dans le cadre d’un examen partiel tenu lors d’une procédure de
+1 Si, dans le cadre d’un examen partiel tenu lors d’une procédure de
 qualification, une note est éliminatoire, celle-ci doit être notifiée à la
 personne en formation et peut faire l’objet d’une réclamation.
 2 Si la note n’est pas éliminatoire, elle est communiquée à titre
@@ -771,22 +716,18 @@ lesquelles ils ont passé un contrat d’apprentissage.
 
 14
 
+420.11
+
 Formation professionnelle – R
 
 Art. 52
-
-420.11
-
 b) Autres candidatures
-
-1
-
-Les personnes en formation qui ne sont pas au bénéfice d’un contrat
+1 Les personnes en formation qui ne sont pas au bénéfice d’un contrat
 d’apprentissage, y compris les répétants et répétantes, ainsi que les
 personnes sans formation professionnelle au sens du droit fédéral doivent
 présenter une demande d’admission aux procédures de qualification au
 moyen des formules délivrées par le Service.
-2 La demande doit être adressée au Service avant le 1er septembre de
+2 La demande doit être adressée au Service avant le 1 er septembre de
 l’année précédant la session d’examen, sous réserve de dérogations
 accordées par le Service.
 3 Elle doit être accompagnée d’une pièce d’identité et, le cas échéant, des
@@ -814,16 +755,23 @@ Art. 54
 
 b) Mesures en cas de résultats insuffisants
 
-1
-
 Si les évaluations intermédiaires révèlent un niveau de formation
 insuffisant de la personne en formation ou que les progrès de cette dernière
 ne sont pas significatifs, l’école concernée, après les avoir consultées,
 propose aux parties contractantes et en particulier à la personne en
 formation les mesures suivantes :
+
+1
+
 a) promotion provisoire et conditionnelle ;
-b) répétition de l’année scolaire, avec prolongation du contrat
+b) répétition de l’année scolaire, avec
 d’apprentissage ;
+
+prolongation
+
+du
+
+contrat
 
 15
 
@@ -840,15 +788,13 @@ informent le Service, à bref délai.
 déterminent pas dans le délai qui leur a été imparti à cet effet, le Service
 peut mettre fin au contrat d’apprentissage en révoquant son approbation.
 Art. 55
-
 Experts et expertes (art. 51 LFP)
-
 1 Le Service désigne les experts et expertes des procédures de qualification,
-
 sur la proposition des associations professionnelles, des commissions de
 qualification, des commissions d’apprentissage et des écoles
 professionnelles.
 2 Les experts et expertes perçoivent une indemnité.
+
 Art. 56
 
 Commissions de qualification (art. 52 LFP)
@@ -856,6 +802,7 @@ Commissions de qualification (art. 52 LFP)
 1 Les membres des commissions de qualification sont désignés parmi les
 
 experts et expertes.
+
 2 Chaque commission désigne sa présidence et sa vice-présidence.
 3 La personne qui occupe la présidence est chef expert ou cheffe experte
 
@@ -866,8 +813,6 @@ Art. 57
 
 Prise en compte des acquis (art. 57 LFP)
 
-1
-
 La prise en compte des acquis, en particulier la procédure, se fait
 conformément aux recommandations de la Confédération.
 2 Le Service veille à proposer, en accord avec les organisations du monde
@@ -876,12 +821,11 @@ procédure de qualification qui se fonde sur les bilans de compétences
 établis en fonction des exigences des ordonnances fédérales.
 3 Le cas échéant, il coordonne les offres de formation complémentaire et les
 procédures de qualification avec les cantons.
+1
+
 Art. 58
-
 Fraude (art. 51 LFP)
-
 1 En cas de constatation de fraude ou de plagiat lors d’une procédure de
-
 qualification, la personne chargée de la surveillance ou de la correction de
 16
 
@@ -900,6 +844,7 @@ Indications sur les titres (art. 61 LFP)
 1 Les éléments et les rubriques mentionnés dans les documents nationaux
 
 uniformisés figurent sur les certificats et les titres délivrés.
+
 2 A l’exception des données de l’entreprise formatrice, ces éléments et ces
 
 rubriques sont également indiqués sur les bulletins de notes.
@@ -909,14 +854,15 @@ Art. 60
 
 Forfaits versés (art. 71 LFP)
 a) Prestataires des cours interentreprises
-1 Le financement des cours interentreprises ne peut excéder le plafond
-déterminé par les accords intercantonaux.
+1 Le financement des cours interentreprises ne peut excéder 90 % du
+plafond déterminé par les accords intercantonaux.
 2 Le nombre de jours de cours interentreprises subventionnés ne peut pas
 dépasser le nombre de jours de cours fixés dans les ordonnances fédérales
 sur la formation.
+
 Art. 61
 b) Autres prestataires
-1 Les forfaits versés dans le cadre du financement de la formation
+Les forfaits versés dans le cadre du financement de la formation
 professionnelle ne peuvent excéder le plafond déterminé par les accords
 intercantonaux.
 2 A défaut d’accords intercantonaux ou de prescriptions fédérales, les
@@ -925,6 +871,8 @@ En cas de motifs fondés, ils peuvent atteindre exceptionnellement jusqu’à
 80 % des coûts.
 3 En principe, les projets peuvent être soutenus jusqu’à quatre ans au plus.
 En cas de motifs fondés, une prolongation est toutefois possible.
+1
+
 Art. 62
 
 Dépenses à la charge des communes (art. 66 al. 1 let. b et c
@@ -946,21 +894,15 @@ dans laquelle l’entreprise formatrice est située ou, dans le cas d’un rése
 d’entreprises formatrices, la commune est celle dans laquelle l’entreprise
 principale est située.
 Art. 63
-
 Taux de la contribution patronale (art. 68 LFP)
-
 Le taux de la contribution patronale se monte à 0,4 ‰ des salaires soumis à
 contribution pour les allocations familiales.
 Art. 64
-
 Encaissement (art. 70 let. c LFP)
-
 Le Service procède annuellement à l’encaissement des contributions
 communales et patronales.
 Art. 65
-
 Taxes, écolages, amendes et indemnités
-
 Les tarifs des taxes, des écolages, des amendes et des indemnités octroyées
 font l’objet d’une ordonnance du Conseil d’Etat.
 CHAPITRE 6
@@ -974,7 +916,9 @@ de l’entrée en vigueur du présent règlement, à moins que les nouvelles
 dispositions ne soient plus favorables aux personnes directement
 concernées.
 Art. 67
+
 Abrogations
+
 Sont abrogés :
 a) le règlement du 23 août 1988 d’exécution de la loi d’application de la
 loi fédérale sur la formation professionnelle (RSF 420.11) ;
@@ -990,19 +934,15 @@ formation professionnelle (RSF 420.17).
 
 Formation professionnelle – R
 
-Art. 68
-
 420.11
 
+Art. 68
 Modification
-
 Le règlement du 6 juillet 2004 du Centre de perfectionnement et
 d’informatique (RCPI) (RSF 423.31) est modifié comme il suit :
 …
 Art. 69
-
 Entrée en vigueur
-
 Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
 2010.
 
