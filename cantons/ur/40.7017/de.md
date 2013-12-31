@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.7017"
 title: "REGLEMENT über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/90374/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18200"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 40.7017
 REGLEMENT
 über die Umweltverträglichkeitsprüfung (UVPR)
-(vom 10. Juli 2007 1 ; Stand am 1. Oktober 2013)
+(vom 10. Juli 2007 1 ; Stand am 1. Januar 2014)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 10a ff. des Bundesgesetzes vom 7. Oktober 1983 über
@@ -155,20 +155,27 @@ Verkehr
 
 Strassenverkehr
 
-11.2
+11.2 14
 
-*) Hauptstrassen, die mit Bundeshilfe ausgebaut werden
-
-11.3
-
-andere Hochleistungs- und
+*) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art.
+12 des Treibstoffzollgesetzes
+vom 22. März 1985 15 )
+Andere Hochleistungs- und
 Hauptverkehrsstrassen (HLS
 und HVS)
+
+Plangenehmigungsverfahren
+(nach Artikel 30 Strassengesetz
+- RB 50.1111)
 
 11.4
 
 Parkhäuser und -plätze für mehr
 als 500 Motorwagen
+
+Baubewilligungsverfahren
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 13
 
@@ -177,23 +184,11 @@ Schifffahrt
 13.2
 
 Industriehafen mit ortsfesten
-Lade- und Entlade-Einrichtungen
+Lade- und EntladeEinrichtungen
 
-13.3
-
-Bootshafen mit mehr als 100
-Bootsplätzen in Seen oder mehr
-als 50 Bootsplätzen in Fliessgewässern
+11.3 16
 
 Massgebliches Verfahren 13
-
-Plangenehmigungsverfahren
-(nach Artikel 15 Strassenbaugesetz des Kantons Uri - RB
-50.1111)
-
-Baubewilligungsverfahren
-(Artikel 102 Planungs- und
-Baugesetz - RB 40.1111)
 
 Baubewilligungsverfahren
 (Artikel 102 Planungs- und
@@ -211,10 +206,24 @@ Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massge
 13
 Das in dieser Spalte erwähnte kantonale Verfahren gilt für alle Vorhaben bis zum
 nächsten Trennstrich, soweit nichts anderes bestimmt ist.
+14
+Fassung gemäss RRB vom 3. September 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 20. September 2013).
+15
+SR 725.116.2
+16
+Fassung gemäss RRB vom 3. September 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 20. September 2013).
 
 4
 
 40.7017
+13.3
+
+Bootshafen mit mehr als 100
+Bootsplätzen in Seen oder mehr
+als 50 Bootsplätzen in Fliessgewässern
+
 2
 
 Energie
@@ -241,18 +250,20 @@ als 5 000 t Substrat (Frischsubstanz) pro Jahr
 
 21.3
 
-*) Speicher- und Laufwerke sowie Pumpspeicherwerke mit einer installierten Leistung von
+*) Speicher- und Laufwerke sowie Pumpspeicherwerke mit
+einer installierten Leistung von
 mehr als 3 MW
 
-Mehrstufige UVP 2. Stufe 14 :
+Mehrstufige UVP 2. Stufe 17 :
 Baubewilligungsverfahren
 (Artikel 102 Planungs- und
 Baugesetz - RB 40.1111)
 
 21.4
 
-Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von Grundwasser) mit mehr
-als 5 MWth
+Anlagen zur Nutzung der Erdwärme (einschliesslich der
+Wärme von Grundwasser) mit
+mehr als 5 MWth
 
 Konzessionsverfahren
 (Artikel 40 Gewässernutzungsgesetz - RB 40.4101)
@@ -265,11 +276,6 @@ Baubewilligungsverfahren
 (Artikel 102 Planungs- und
 Baugesetz - RB 40.1111)
 
-21.7
-
-Anlagen zur Gewinnung von
-Erdöl, Erdgas oder Kohle
-
 Plangenehmigungsverfahren
 (Artikel 7 Arbeitsgesetz - SR
 822.11); falls kein Plangenehmigungsverfahren durchgeführt
@@ -278,24 +284,28 @@ Baubewilligungsverfahren
 (Artikel 102 Planungs- und
 Baugesetz - RB 40.1111)
 
-21.8
-
-Anlagen zur Nutzung der Windenergie mit einer installierten
-Leistung von mehr als 5 MW
 ___________
-
-14
+17
 
 Die 1. Stufe richtet sich nach dem Bundesrecht.
 
 5
 
 40.7017
+21.7
+
+Anlagen zur Gewinnung von
+Erdöl, Erdgas oder Kohle
+
+21.8
+
 21.9
 
-Fotovoltaikanlagen mit einer installierten Leistung von mehr als
-5 MW, die nicht an Gebäuden
-angebracht sind
+Anlagen zur Nutzung der Windenergie mit einer installierten
+Leistung von mehr als 5 MW
+Fotovoltaikanlagen mit einer
+installierten Leistung von mehr
+als 5 MW, die nicht an Gebäuden angebracht sind
 
 22
 
@@ -336,7 +346,6 @@ Bewilligungsverfahren
 Ausbeutung von Kies, Sand und
 anderem Material aus Gewässern von mehr als 50 000 m3 pro
 Jahr (ohne einmalige Entnahme
-aus Gründen der Hochwassersicherheit)
 
 Konzessionsverfahren
 (Artikel 4 Verordnung über die
@@ -352,6 +361,7 @@ Plangenehmigungsverfahren
 (Artikel 12 Wasserbaugesetz RB 40.1211)
 
 40.7017
+aus Gründen der Hochwassersicherheit)
 4
 
 Entsorgung
@@ -407,11 +417,6 @@ Geländekammern oder für den
 Zusammenschluss von
 Schneesportgebieten
 
-60.3
-
-Terrainveränderungen von mehr
-als 5 000 m2 für Schneesportanlagen
-
 Deponiebewilligungsverfahren
 (Artikel 30e USG - SR 814.01)
 
@@ -425,6 +430,11 @@ Baugesetz – RB 40.1111)
 7
 
 40.7017
+60.3
+
+Terrainveränderungen von mehr
+als 5 000 m2 für Schneesportanlagen
+
 60.4
 
 Beschneiungsanlagen, sofern
@@ -438,9 +448,10 @@ Sportstadien mit ortsfesten Tribünenanlagen für mehr als
 
 60.6
 
-Vergnügungsparks mit einer Fläche von mehr als 75 000 m2 oder
-für eine Kapazität von mehr als
-4 000 Besuchern pro Tag
+Vergnügungsparks mit einer
+Fläche von mehr als 75 000 m2
+oder für eine Kapazität von mehr
+als 4 000 Besuchern pro Tag
 
 60.7
 
@@ -472,12 +483,6 @@ Buntmetallwerke
 Anlagen zur Aufbereitung und
 Verhüttung von Schrott und Altmetallen
 
-70.5
-
-Anlagen mit mehr als 5 000 m2
-Betriebsfläche oder einer Produktionskapazität von mehr als
-1 000 t pro Jahr zur Synthese
-
 8
 
 Plangenehmigungsverfahren
@@ -488,7 +493,13 @@ Baubewilligungsverfahren
 Baugesetz - RB 40.1111)
 
 40.7017
+70.5
+
+Anlagen mit mehr als 5 000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+1 000 t pro Jahr zur Synthese
 von chemischen Produkten
+
 70.5a
 
 Anlagen mit einer ProduktionsKapazität von mehr als 100 t pro
@@ -527,16 +538,16 @@ Glashütten mit einer Produktionskapazität von mehr als
 
 70.12
 
-Zellstoff- (Zellulose-) Fabriken mit
-einer Produktionskapazität von
-mehr als 50 000 t im Jahr
-
-70.14
-
-Spanplattenwerke
+Zellstoff- (Zellulose-) Fabriken
 9
 
 40.7017
+mit einer Produktionskapazität
+von mehr als 50 000 t im Jahr
+70.14
+
+Spanplattenwerke
+
 8
 
 Andere Anlagen
@@ -554,8 +565,7 @@ als 400 ha
 
 80.2
 
-Forstliche Erschliessungsprojekte
-von mehr als 400 ha
+Forstliche Erschliessungsprojekte von mehr als 400 ha
 
 80.3
 
@@ -571,16 +581,10 @@ Gesamtkapazität des Betriebs
 Alpställe. Raufutter verzehrende
 Tiere zählen nur mit dem halben
 GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV vom 7. Dezember
-1998 15
-
-80.5
-
-Einkaufszentren und Fachmärkte
-mit einer Verkaufsfläche von
-mehr als 7 500 m2
+1998 18
 
 ___________
-15
+18
 
 SR 910.91
 
@@ -591,24 +595,30 @@ Baubewilligungsverfahren
 Baugesetz - RB 40.1111)
 
 40.7017
+80.5
+
+Einkaufszentren und Fachmärkte
+mit einer Verkaufsfläche von
+mehr als 7 500 m2
+
 80.6
-
-80.7
-
-80.8
 
 Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche
 von mehr als 20 000 m2 oder
 einem Lagervolumen von mehr
 als 120 000 m3
-Ortsfeste Funkanlagen 16 (nur
+Ortsfeste Funkanlagen 19 (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Senderleistung
+
+80.7
+
+80.8
+
 Betriebe, in denen mit gentechnisch veränderten, pathogenen
-oder gebietsfremden Organismen
-eine Tätigkeit der Klassen 3 oder
-4 nach der Einschliessungsverordnung vom 9. Mai 2012 17
-durchgeführt werden soll
+oder gebietsfremden Organismen eine Tätigkeit der Klassen 3
+oder 4 nach der Einschliessungsverordnung vom 9. Mai
+2012 20 durchgeführt werden soll
 
 Plangenehmigungsverfahren
 (Artikel 7 Arbeitsgesetz - SR
@@ -619,10 +629,10 @@ Baubewilligungsverfahren
 Baugesetz - RB 40.1111)
 
 ___________
-16
+19
 
 Für die Begriffsbestimmung vergleiche Art. 2 der Vo vom 14. Juni 2002 über Fernmeldeanlagen (SR 784.101.2).
-17
+20
 814.912
 
 11
