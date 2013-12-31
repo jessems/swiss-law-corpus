@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/103916/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/103926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation der Staatsverwaltung
 (Organisationsgesetz)
-Vom 29. Oktober 1998 (Stand 1. September 2011)
+Vom 29. Oktober 1998 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -42,7 +42,8 @@ Alle Entscheide gehen vom Regierungsrat aus. Er entscheidet als Kollegium. Vorbe
 die Kompetenzdelegation.
 4
 Im Regierungsrat führt der Landammann oder die Frau Landammann den
-Vorsitz. Die Stellvertretung obliegt dem Statthalter oder der Frau Statthalter, bei Verhinderung dem amtsältesten Mitglied.
+Vorsitz. Die Stellvertretung obliegt dem Statthalter oder der Frau Statthalter,
+bei Verhinderung dem amtsältesten Mitglied.
 
 1)
 
@@ -72,7 +73,8 @@ Gesundheitsdirektion
 7.
 Finanzdirektion
 2
-Den Direktionen obliegen in ihrem Geschäftsbereich die Vollzugsaufgaben nach Massgabe des Gesetzes.
+Den Direktionen obliegen in ihrem Geschäftsbereich die Vollzugsaufgaben
+nach Massgabe des Gesetzes.
 3
 Jede Direktion steht unter der Leitung und der Aufsicht eines Mitglieds
 des Regierungsrats als Direktionsvorsteher oder Direktionsvorsteherin. Der
@@ -86,19 +88,23 @@ zu den einzelnen Direktionen.
 6
 Die Direktionssekretariate werden jeweils von einer Generalsekretärin
 oder einem Generalsekretär geleitet. Diese erfüllen primär Stabs-, Planungs-, Koordinations- und Beratungsfunktionen. *
+7
+Die Direktionsvorsteherin oder der Direktionsvorsteher orientiert die Generalsekretärin bzw. den Generalsekretär laufend über die wichtigsten Geschäfte der Direktion. Bei Ausfall der Direktionsvorsteherin oder des Direktionsvorstehers ist die Generalsekretärin bzw. der Generalsekretär verpflichtet, dem stellvertretenden Mitglied des Regierungsrats unverzüglich die nötigen Informationen weiterzugeben. *
 § 4
 Staatskanzlei
 1
 Die Staatskanzlei steht unter der Leitung des Landschreibers / der Landschreiberin und unter der direkten Aufsicht des Landammanns / der Frau
 Landammann. Der Regierungsrat kann die Leitung der Staatskanzlei einer
 anderen Mitarbeiterin bzw. einem anderen Mitarbeiter übertragen. *
-2
-Die Vertretung von Geschäften aus dem Zuständigkeitsbereich der Staatskanzlei im Regierungsrat, im Kantonsrat sowie in den Kommissionen obliegt dem Landammann / der Frau Landammann.
 
 2
 
 153.1
-§ 4bis * Stellvertretung des Landschreibers / der Landschreiberin
+2
+
+Die Vertretung von Geschäften aus dem Zuständigkeitsbereich der Staatskanzlei im Regierungsrat, im Kantonsrat sowie in den Kommissionen obliegt dem Landammann / der Frau Landammann.
+§ 4bis *
+Stellvertretung des Landschreibers / der Landschreiberin
 1
 Der Regierungsrat stellt im Einvernehmen mit dem Büro des Kantonsrates
 einen stellvertretenden Landschreiber / eine stellvertretende Landschreiberin an.
@@ -131,15 +137,14 @@ Kompetenzdelegation
 1
 Der Regierungsrat ist ermächtigt, seine Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen an die
 Direktionen oder die Staatskanzlei zu delegieren. Die Delegation der verwaltungsinternen Rechtsprechung ist ausgeschlossen.
-2
-Die Direktionen und die Staatskanzlei sind ermächtigt, die ihnen kraft Gesetz oder Delegation zustehenden Kompetenzen an die ihnen direkt unterstellten Ämter, Abteilungen oder an einzelne Mitarbeiterinnen und Mitarbeiter zu delegieren, jedoch ohne Ermächtigung zur Subdelegation. *
 3
 
 153.1
+2
+
+Die Direktionen und die Staatskanzlei sind ermächtigt, die ihnen kraft Gesetz oder Delegation zustehenden Kompetenzen an die ihnen direkt unterstellten Ämter, Abteilungen oder an einzelne Mitarbeiterinnen und Mitarbeiter zu delegieren, jedoch ohne Ermächtigung zur Subdelegation. *
 3
-
 ... *
-
 § 7
 Steuerung der Verwaltungstätigkeit
 1
@@ -171,12 +176,13 @@ legt der Regierungsrat bis Ende Februar des Budgetjahres einen revidierten
 Leistungsauftrag samt entsprechendem Globalbudget vor. Ändert der
 Kantonsrat das Globalbudget, so kann der Regierungsrat bis Ende Februar
 des Budgetjahres einen revidierten Leistungsauftrag unterbreiten. *
-7
-Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die Erfüllung der Leistungsaufträge. Die Ämter erstatten ihren Direktionen periodisch Bericht. *
 
 4
 
 153.1
+7
+
+Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die Erfüllung der Leistungsaufträge. Die Ämter erstatten ihren Direktionen periodisch Bericht. *
 § 8
 Inkrafttreten
 1
@@ -223,6 +229,7 @@ Beschluss
 06.05.2010
 06.05.2010
 06.05.2010
+26.09.2013
 
 6
 
@@ -250,6 +257,7 @@ Inkrafttreten
 01.09.2011
 01.09.2011
 01.09.2011
+01.01.2014
 
 Element
 Erlass
@@ -275,6 +283,7 @@ Erlass
 § 7 Abs. 5
 § 7 Abs. 6
 § 7 Abs. 7
+§ 3 Abs. 7
 
 Änderung
 Erstfassung
@@ -292,6 +301,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -325,6 +335,7 @@ GS 30, 735
 GS 30, 735
 GS 30, 735
 GS 30, 735
+GS 2013/078
 
 153.1
 
@@ -332,6 +343,7 @@ GS 30, 735
 Element
 Erlass
 § 3 Abs. 6
+§ 3 Abs. 7
 § 4 Abs. 1
 § 4bis
 § 6 Abs. 2
@@ -357,6 +369,7 @@ Erlass
 Beschluss
 29.10.1998
 28.08.2008
+26.09.2013
 26.08.2004
 24.09.2009
 26.08.2004
@@ -382,6 +395,7 @@ Beschluss
 Inkrafttreten
 01.01.1999
 01.01.2009
+01.01.2014
 06.11.2004
 05.12.2009
 06.11.2004
@@ -407,6 +421,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 totalrevidiert
 geändert
@@ -432,6 +447,7 @@ eingefügt
 GS Fundstelle
 GS 26, 239
 GS 29, 933
+GS 2013/078
 GS 28, 195
 GS 30, 333
 GS 28, 195
