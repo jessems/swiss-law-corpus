@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "11.3.1.3"
-title: "Decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014"
+title: "Decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di Carì, Bosco Gurin, Campo Blenio e Nara per le stagioni invernali dal 2014/2015 al 2016/2017"
 lang: "it"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/129745/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129748/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23082"
 format: "pdf"
 ---
@@ -12,35 +12,54 @@ format: "pdf"
 11.3.1.3
 Decreto legislativo
 concernente lo stanziamento di un credito complessivo
-di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura
-dei costi di manutenzione ordinaria degli impianti di risalita di alcune
-stazioni turistiche per le stagioni invernali dal 2009 al 2014
-(del 22 settembre 2009)
+di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura
+dei costi di manutenzione ordinaria degli impianti di risalita di Carì,
+Bosco Gurin, Campo Blenio e Nara per le stagioni invernali
+dal 2014/2015 al 2016/2017
+(del 6 maggio 2014)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 10 luglio 2009 n. 6250 del Consiglio di Stato,
+–
+–
+
+visto il messaggio 5 febbraio 2014 n. 6907 del Consiglio di Stato,
+visto il rapporto 29 aprile 2014 n. 6907R della Commissione della gestione e delle finanze,
 decreta:
+
 Art. 1
-È stanziato un credito complessivo a fondo perso di fr. 4’500’000.-- per il periodo 20092014 a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita sostenuti
-dalle società o dagli enti proprietari e/o gestori di detti impianti nelle stazioni turistiche di Airolo,
-Bosco Gurin, Carì, Nara e Campo Blenio.
+È stanziato un credito complessivo di fr. 1’617’000.– quale contributo a fondo perso a
+parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di Carì, Bosco Gurin,
+Campo Blenio e Nara per le stagioni invernali dal 2014/2015 al 2016/2017.
 Art. 2
 Il credito, di cui all’art. 1, è iscritto al conto di gestione corrente del Dipartimento delle
-finanze e dell’economia, Sezione della promozione economica.
-1La suddivisione del credito annuo in singoli contributi è delegata al Consiglio di Stato.
+finanze e dell’economia, Ufficio dell’amministrazione e del controlling.
+1I crediti per il triennio oggetto del presente decreto, sono ripartiti tra i diversi impianti di
 Art. 3
+risalita nella maniera seguente:
+–
+Carì: massimo 351’000 franchi per il triennio oggetto del presente decreto;
+–
+Bosco Gurin: massimo 540’000 franchi per il triennio oggetto del presente decreto;
+–
+Campo Blenio: massimo 234’000 franchi per il triennio oggetto del presente decreto;
+–
+Nara: massimo 492’000 franchi per il triennio oggetto del presente decreto.
 2Il Consiglio di Stato fisserà, mediante decreto esecutivo, i criteri per la determinazione e
 l’attribuzione dei sussidi.
 
 Art. 4
-
-Il singolo contributo non può superare il 90% dei costi a consuntivo.
-
+Il Consiglio di Stato istituisce entro il 30 giugno 2014 un gruppo di lavoro, composto da
+rappresentanti dell’autorità cantonale, dagli enti locali interessati, dall’Ente per il turismo cantonale,
+dagli enti turistici locali e dai nuovi enti regionali di sviluppo, incaricato di proporre entro il 31
+dicembre 2015 un piano di lavoro e una strategia complessiva coordinata per gli impianti sussidiati
+dal Cantone nella quale viene definita anche la sostenibilità finanziaria, da indirizzare al Consiglio
+di Stato e al Gran Consiglio. Il gruppo di lavoro, oltre a elaborare una strategia a medio termine
+per gli impianti di risalita, deve anche esprimere una visione integrata e sostenibile dello sviluppo
+nelle regioni periferiche e indicare gli sforzi concreti per rendere attrattiva la montagna.
 Art. 5
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-vigore, con effetto retroattivo al 1° luglio 2009.
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo
+è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra retroattivamente in
+vigore il 1° gennaio 2014.
+Esso decade con l’esaurimento del credito o al più tardi entro il 30 giugno 2017.
 
-Pubblicato nel BU 2009, 490.
-
-1
+Pubblicato nel BU 2014, 320.
