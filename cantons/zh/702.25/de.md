@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.25"
 title: "Verordnung über Bewirtschaftungsbeiträge für Naturschutzleistungen"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/123807/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/123811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22268"
 format: "pdf"
 ---
@@ -16,27 +16,35 @@ V über Bewirtschaftungsbeiträge für Naturschutzleistungen
 Verordnung
 über Bewirtschaftungsbeiträge
 für Naturschutzleistungen
-(vom 3. April 2002)1
+(vom 14. Mai 2014)1, 2
 Der Regierungsrat beschliesst:
+§ 1. Diese Verordnung regelt:
+Gegenstand
+a. die Zuständigkeit für die Festlegung der kantonalen Anforderungen an die botanische Qualität und die Vernetzung gemäss Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)3,
+b. die Ausrichtung von Beiträgen für die Bewirtschaftung von Naturschutzobjekten mit überkommunaler Bedeutung und von ökologischen Ausgleichsflächen.
+§ 2. Das Amt für Landschaft und Natur (ALN) legt die kantona- Zuständigkeit
+len Anforderungen an die Qualitätsstufe II (QII) und die Vernetzung
+von Biodiversitätsförderflächen fest.
+§ 3. 1 Das ALN richtet Beiträge für die Bewirtschaftung von Naturschutzgebiete
+Naturschutzgebieten von überkommunaler Bedeutung aus.
+2 Die Beiträge für Naturschutz- und Regenerationszonen werden a. Voraussetzungen
+ausgerichtet, wenn
+a. der Einsatz von Maschinen nicht zu Land- oder Werkschäden
+führt,
+b. die Flächen gemäss Pflegeplan gepflegt werden und insbesondere
+die vorgeschriebene Anzahl Nutzungen durchgeführt wird,
+c. in der Regel 5–10% jeder Fläche pro Schnitt als Nutzungsbrache
+stehen bleiben,
+d. beim ersten Schnitt das Schnittgut auf der Fläche getrocknet wird,
+wobei bei Streue- und Regenerationsflächen Ausnahmen zulässig
+sind,
+e. das Schnittgut in der Regel innert zweier Wochen sauber zusammengenommen und abgeführt wird,
+f. die Flächen von Hand oder mit Messerbalken gemäht werden,
+g. keine Laubbläser verwendet werden,
+h. der übliche landwirtschaftliche Unterhalt vorgenommen wird.
+3 Die Beiträge werden nur in dem Jahr ausbezahlt, in dem die geforderte Leistung erbracht wird.
 
-I. Gegenstand
-§ 1. 1 Diese Verordnung regelt die Zuständigkeit für die Festlegung
-der kantonalen Anforderungen an die biologische Qualität und die
-Vernetzung gemäss Öko-Qualitätsverordnung des Bundes (ÖQV)3.5
-2 Sie regelt die Ausrichtung staatlicher Beiträge für die Bewirtschaftung von Naturschutzobjekten mit überkommunaler Bedeutung
-und von ökologischen Ausgleichsflächen.
-
-II. Zuständigkeit5
-§ 2.5 Das Amt für Landschaft und Natur legt im Einvernehmen Kantonale
-mit dem Bundesamt für Landwirtschaft die kantonalen Anforderun- Anforderungen
-gen an die biologische Qualität und die Vernetzung von ökologischen gemäss ÖQV
-Ausgleichsflächen fest.
-§ 3.5 1 Das Amt für Landschaft und Natur legt die Höhe der Öko- Öko-Qualitätsbeiträge
-Qualitätsbeiträge fest.
-2 In der Regel werden die Höchstansätze der ÖQV3 übernommen.
-§ 4.6
-
-1. 1. 09 - 63
+1. 7. 15 - 89
 
 1
 
@@ -44,215 +52,74 @@ Qualitätsbeiträge fest.
 
 V über Bewirtschaftungsbeiträge für Naturschutzleistungen
 
-III. Kantonale Bewirtschaftungsbeiträge
-Naturschutzgebiete
-a. Beitragshöhe
-
-§ 5.5 Für die Bewirtschaftung von Naturschutzgebieten von überkommunaler Bedeutung richtet der Kanton folgende Beiträge aus:
-Zone
-
-Nr. Nutzung bisher
-
-Nutzung neu
-
-Naturschutzzone I
-
-01 Streu-/Magerwiese Streu-/Magerwiese
-02 Weide ungedüngt
-Weide ungedüngt
-
-Fr./Are
-
-191/2/3
-61/2
-
-Regenerationszone IR 11 Ackerbau
-12 Dauerwiese
-13 Weide gedüngt
-14 Weide ungedüngt
-15 Ackerbau
-16 Dauerwiese
-17 Weide gedüngt
-
-Streu-/Magerwiese
-Streu-/Magerwiese
-Streu-/Magerwiese
-Streu-/Magerwiese
-artenreiche Weide
-artenreiche Weide
-artenreiche Weide
-
-451/2
-351/2
-251/2
-191/2
-251/2
-201/2
-141/2
-
-Umgebungszone II A
-
-21 Ackerbau
-22 Dauerwiese
-23 Weide gedüngt
-
-ungedüngte Wiese
-ungedüngte Wiese
-ungedüngte Wiese
-
-321/2/5
-221/2/5
-151/2/5
-
-Umgebungszone II B
-
-31 Ackerbau
-32 Dauerwiese
-33 Weide
-
-Wiese/Weide
-Wiese/Weide
-Wiese/Weide
-
-10
-5
-0
-
-Umgebungszone II C
-
-41 Ackerbau
-42 Dauerwiese
-43 Weide
-
-Wiese/Weide
-Wiese/Weide
-Wiese/Weide
-
-10
-0
-0
-
-Umgebungszone II D
-
-51 Ackerbau
-52 Dauerwiese
-53 Weide
-54 Ackerbau
-55 Dauerwiese
-56 Weide
-57 Ackerbau
-58 Dauerwiese
-59 Weide
-
-Wiese/Weide
-Wiese/Weide
-Wiese/Weide
-wenig intensive Wiese
-wenig intensive Wiese
-wenig intensive Wiese
-Weide ungedüngt
-Weide ungedüngt
-Weide ungedüngt
-
-174
-74
-04
-251/2
-151/2
-81/2
-251/2
-151/2
-81/2
-
-1
-
-Zuschlag für biologische Qualität.
-Vernetzungszuschläge.
-3 Zuschlag bei erschwerten Bewirtschaftungsbedingungen.
-4 Zuschlag: Fr. 5, wenn höchstens 30 kg/ha verfügbarer Stickstoff pro Jahr ausgebracht wird.
-5 Abzug: Fr. 7 bei Beweidung.
-2
-
-2
-
-V über Bewirtschaftungsbeiträge für Naturschutzleistungen
-
-702.25
-
-§ 6. Die Beiträge für die Naturschutzzone I und die Regenera- b. Voraustionszone IR werden unter folgenden Voraussetzungen ausgerichtet: setzungen
-a. Die Naturschutzflächen werden gemäss Pflegeplan nachhaltig
-gepflegt.
-b. Entwässerungsgräben werden gemäss Pflegeplan ausgemäht.
-c. 5–10% der Fläche werden als einjährige Nutzungsbrache stehen
-gelassen.
-§ 7. Hat eine Unterschutzstellung Umstellungen in der Betriebs- c. Sonderfälle
-struktur zur Folge, die zu wesentlichen Mehraufwendungen oder
-finanziellen Einbussen führen, können Beiträge ausgerichtet werden,
-die von den vorstehenden Bestimmungen abweichen.
-§ 8. 1 Die Beiträge für die Regenerationszone IR und die Um- d. Befristung
-gebungszonen II sind auf 20 Jahre befristet.
-2 Nach Ablauf dieser Frist werden nur noch die Beiträge für die
-extensivste bisherige Nutzung der entsprechenden Zone ausgerichtet.5
-§ 9. Beiträge können ausgerichtet werden für ökologische Aus- Ökologische
-Ausgleichsgleichsflächen gemäss Art. 44 ff. DZV2
-flächen
-a. in Moorlandschaften von nationaler Bedeutung,
-a. Beitragsb. in Gebieten gemäss Bundesinventar der Landschaften und Natur- berechtigte
-Flächen
-denkmäler von nationaler Bedeutung (BLN),
-c. in kantonalen Landschaftsschutzgebieten,
-d. in kantonalen Artenhilfsprogrammen.
-§ 10. Die Beitragshöhe beträgt:
+§ 4. 1 Die Höhe der Beiträge berechnet sich nach dem Anhang.
+2 Die Entschädigung für den Ertragsausfall ist auf 20 Jahre befristet.
 
 b. Beitragshöhe
 
-Nutzung bisher
+c. Sonderfälle
 
-Nutzung neu / Auflagen
+§ 5. Die Beiträge gemäss § 4 können erhöht werden, wenn
+a. die Unterschutzstellung Umstellungen in der Betriebsstruktur zur
+Folge hat, die zu wesentlichen Mehraufwendungen oder finanziellen Einbussen führen,
+b. die Bewirtschafterin oder der Bewirtschafter nachweist, dass die
+Bewirtschaftung aller Naturschutzflächen des Betriebes nicht kostendeckend erfolgen kann.
 
-Fr./Are
+Obstgärten
+a. Voraussetzungen
 
-Ackerland
+§ 6. 1 Das ALN kann für Obstgärten von überkommunaler Bedeutung Beiträge ausrichten, wenn
+a. die Voraussetzungen nach Art 58, 59 und Anhang 4 Ziff. 12 DZV3
+eingehalten werden,
+b. die Bäume während der Vertragsdauer erhalten, ersetzt und gepflegt
+werden,
+c. eine jährliche Feuerbrandkontrolle durchgeführt wird,
+d. die Pflegerichtlinien des ALN eingehalten werden.
+2 Grössere Neupflanzungen sind nur mit Zustimmung des ALN
+beitragsberechtigt.
 
-Extensiv genutzte Wiese
+b. Beitragshöhe
 
-201/2
+§ 7. 1 Die Beiträge für Obstgärten richten sich nach der Direktzahlungsverordnung.
+2 Zusätzlich zu diesem Beitrag kann Fr. 10 pro Baum ausgerichtet
+werden, für Obstgärten
+a. mit mehr als 150 Bäumen in der Ackerbauzone und der erweiterten Übergangszone,
+b. mit mehr als 300 Bäumen in den übrigen landwirtschaftlichen Zonen.
 
-Magerwiesen und
-nährstoffarme
-Fromentalwiesen
+Besondere
+Biotoptypen
+und Arten
 
-Extensiv genutzte Wiese:
-– keine Herbstweide
-– differenzierter Schnittzeitpunkt
+§ 8. Das ALN kann für die Förderung von besonderen Biotoptypen und Arten mit hohem Naturschutzwert einen zusätzlichen Beitrag ausrichten. Dieser kann auch für Biotoptypen und Arten ausserhalb der landwirtschaftlichen Nutzfläche geleistet werden.
 
-151/2
+Vereinbarung
 
-Wiesland mit
-Rückführungspotenzial
+§ 9. 1 Das ALN schliesst mit der Bewirtschafterin oder dem Bewirtschafter eine schriftliche Vereinbarung über die Beiträge nach §§ 6
+und 8 ab.
+2 Die Vereinbarung kann weitere Auflagen über die Bewirtschaftung enthalten.
 
-Extensiv genutzte Wiese:
-– keine Herbstweide
-– differenzierter Schnittzeitpunkt
+2
 
-101/2
+V über Bewirtschaftungsbeiträge für Naturschutzleistungen
 
-Weide ungedüngt
+702.25
 
-Extensiv genutzte Weide
+§ 10. 1 Die Beiträge werden der Bewirtschafterin oder dem Be- Beitragsempfänger
+wirtschafter ausgerichtet.
+2 Die Bewirtschafterin oder der Bewirtschafter einigt sich vor Vertragsabschluss mit der Eigentümerin oder dem Eigentümer über die
+beitragsauslösende Bewirtschaftung.
+§ 11. Das ALN kann bei rechts- oder vereinbarungswidriger Be- Vertragswirtschaftung den Vertrag vorzeitig auflösen und die Beiträge sinn- auflösung,
+Beitragskürzung
+gemäss nach Art. 105 DZV3 kürzen oder verweigern.
 
-42
+1
 
-Ackerland
+OS 70, 152; Begründung siehe ABl 2014-05-23.
+Inkrafttreten: 1. Januar 2014 (ABl 2015-05-29).
+3 SR 910.13.
+2
 
-Buntbrache:
-– wenn möglich 6 Jahre am gleichen Ort
-– Breite: 5–10 m, Fläche: höchstens 0,5 ha
-– nicht direkt an Weg anstossend
-
-352
-
-1. 1. 09 - 63
+1. 7. 15 - 89
 
 3
 
@@ -260,152 +127,149 @@ Buntbrache:
 
 V über Bewirtschaftungsbeiträge für Naturschutzleistungen
 
-Nutzung bisher
+Anhang: Berechnung der Beitragshöhe gemäss § 4
+Natur- Nutzung
+schutz- bisher
+zone
 
-Nutzung neu / Auflagen
+Nutzung
+neu
 
-Fr./Are
+Beitrag/Are
 
-Ackerland
+I
+I
+I
+I
 
-Hecken, Feld-, Ufergehölz einschl. Krautsaum
+extensiv Wiese
+Streu
+extensiv Weide
+extensiv Weide mit
+Ausnahmebewilligung
 
-451/2
+QI + QII + Z1 + VZ2
+QI + QII + Z1 + VZ2
+QI + QII + Z1 + VZ2
 
-Wiesland
+extensiv
+extensiv
+extensiv
+extensiv
 
-Hecken, Feld-, Ufergehölz einschl. Krautsaum
+QI + Z1
 
-351/2
+IR
+IR
+IR
 
-Übrige Flächen
+intensiv
+mittel intensiv
+wenig intensiv
 
-Hecken, Feld-, Ufergehölz einschl. Krautsaum
+extensiv Wiese/Streu
+extensiv Wiese/Streu
+extensiv Wiese/Streu
 
-201/2
+QI + QII + Z1 + VZ2 + Fr. 203
+QI + QII + Z1 + VZ2 + Fr. 153
+QI + QII + Z1 + VZ2 + Fr. 53
 
-Ackerland
+IIA
+IIA
+IIA
 
-Rotationsbrachen
+intensiv
+mittel intensiv
+wenig intensiv
 
-252
+extensiv Wiese
+extensiv Wiese
+extensiv Wiese
 
-Ackerland
+QI + QII4 + Z1 + VZ2 + Fr. 203
+QI + QII4 + Z1 + VZ2 + Fr. 153
+QI + QII4 + Z1 + VZ2 + Fr. 53
 
-Ackerschonstreifen
+IIB
+IIB
+IIB
 
-152
+intensiv
+mittel intensiv
+wenig intensiv
 
-Standortgerechte
-Standortgerechte Einzelbäume und Alleen
-Einzelbäume und Alleen
+Dauerwiese
+Dauerwiese
+Dauerwiese
 
-02
+Fr. 103
+Fr. 53
+Fr. 0
+
+IIC
+IIC
+IIC
+
+intensiv
+mittel intensiv
+wenig intensiv
+
+Dauerwiese
+Dauerwiese
+Dauerwiese
+
+Fr. 103
+Fr. 0
+Fr. 0
+
+IID
+IID
+IID
+IID
+IID
+IID
+IID
+IID
+IID
+
+intensiv
+mittel intensiv
+wenig intensiv
+intensiv
+mittel intensiv
+wenig intensiv
+intensiv
+mittel intensiv
+wenig intensiv
+
+extensiv Wiese
+extensiv Wiese
+extensiv Wiese
+extensiv Weide
+extensiv Weide
+extensiv Weide
+wenig intensiv Wiese
+wenig intensiv Wiese
+wenig intensiv Wiese
+
+QI + QII4 + Z1 + VZ2 + Fr. 203
+QI + QII4 + Z1 + VZ2 + Fr. 153
+QI + QII4 + Z1 + VZ2 + Fr. 53
+QI + QII4 + Z1 + VZ2 + Fr. 203
+QI + QII4 + Z1 + VZ2 + Fr. 153
+QI + QII4 + Z1 + VZ2 + Fr. 53
+QI + QII4 + Z1 + VZ2 + Fr. 203
+QI + QII4 + Z1 + VZ2 + Fr. 153
+QI + QII4 + Z1 + VZ2 + Fr. 53
 
 1
-2
 
-Zuschlag für biologische Qualität.5
-Vernetzungszuschlag.5
-
-c. Vereinbarung
-
-§ 11. 1 Die Beiträge werden auf Grund einer schriftlichen Vereinbarung zwischen der Bewirtschafterin oder dem Bewirtschafter und
-dem Amt für Landschaft und Natur ausgerichtet.
-2 Die Vereinbarung kann weitere Auflagen über die Bewirtschaftung enthalten.
-
-Obstgärten
-a. Voraussetzungen
-
-§ 12. Für Obstgärten von überkommunaler Bedeutung können
-unter folgenden Voraussetzungen Beiträge ausgerichtet werden:
-a. Einhaltung der Voraussetzungen nach Art. 54 Abs. 1–3 DZV2,
-b. Erhaltung, Ersatz und Pflege der Bäume während der Vertragsdauer,
-c. Erhaltung des bestehenden Totholzes,
-d. Verpflichtung zur jährlichen Feuerbrandkontrolle sowie
-e. Einhaltung der Pflegerichtlinien der Baudirektion4.
-§ 13. Die Beitragshöhe beträgt:
-
-b. Beitragshöhe
-
-Fr./Baum
-
-Für Obstgärten mit mehr als 150 Bäumen in der Ackerbauzone
-und der erweiterten Übergangszone oder Obstgärten
-mit mehr als 300 Bäumen in den übrigen landwirtschaftlichen Zonen
-
-351/2/3
-
-Für Obstgärten von überkommunaler Bedeutung (mehr als 80 Bäume)
-oder in einem BLN-Objekt, einer Moorlandschaft von nationaler
-Bedeutung oder in einem kantonalen Landschaftsschutzgebiet liegend
-
-151/2/3
-
-1
-
-Zuschlag für biologische Qualität.5
-Vernetzungszuschlag.5
-3 Zuschlag: Fr. 5/Baum, wenn keine Pflanzenschutzmittel verwendet werden.
-2
+Der Zuschlag (Z) beträgt Fr. 2/Are. In Schutzgebieten von nationaler Bedeutung wird er ab 2016
+durch QIII ersetzt.
+2 Der Vernetzungszuschlag (VZ) wird nur an Direktzahlungsberechtigte ausgerichtet. Er wird nur ausgerichtet, wenn der Schutz der überkommunalen Naturschutzgebiete, einschliesslich Pufferzonen,
+auf der Betriebsfläche umgesetzt ist. In der Zone I und IR wird der VZ auch ausserhalb von Vernetzungsprojekten ausgerichtet.
+3 Ertragsausfallanteil.
+4 Wenn die Anforderungen gemäss DZV erfüllt sind.
 
 4
-
-V über Bewirtschaftungsbeiträge für Naturschutzleistungen
-
-702.25
-
-§ 14. 1 Die Beiträge werden auf Grund einer schriftlichen Verein- c. Vereinbarung
-barung zwischen der Bewirtschafterin oder dem Bewirtschafter und
-dem Amt für Landschaft und Natur ausgerichtet.
-2 Die Vereinbarung kann weitere Auflagen über die Bewirtschaftung enthalten.
-§ 15. Für die Förderung von Arten und Biotoptypen mit einem Förderung
-besonders hohen kantonalen Naturschutzwert kann ein zusätzlicher seltener Arten
-Beitrag ausgerichtet werden.
-§ 16. 1 Die Beiträge werden der Bewirtschafterin oder dem Be- Beitragsempfänger
-wirtschafter ausgerichtet.
-2 Die Bewirtschafterin oder der Bewirtschafter setzt sich vor Vertragsabschluss mit der Eigentümerin oder dem Eigentümer über die
-beitragsauslösende Bewirtschaftung ins Einvernehmen.
-§ 17. 1 Bei rechts- oder vereinbarungswidriger Bewirtschaftung Vertragskann das Amt für Landschaft und Natur den Vertrag vorzeitig auf- auflösung,
-Beitragslösen.
-rückerstattung
-2 Hat die mangelhafte Bewirtschaftung keine negative Dauerwirkungen, können die Beiträge für das entsprechende Beitragsjahr
-verweigert und jene des vergangenen Jahres zurückgefordert werden.
-3 Hat die mangelhafte Bewirtschaftung negative Dauerwirkungen
-oder löst der Bewirtschafter oder die Bewirtschafterin den Vertrag aus
-eigenem Verschulden vorzeitig auf, werden zusätzlich zum Beitragsausschluss für das entsprechende Beitragsjahr die bereits ausgerichteten Beiträge für höchstens drei Jahre zurückgefordert.
-
-IV. Schlussbestimmungen
-§ 18. Es werden aufgehoben:
-Aufhebung
-a. Die Verordnung über die Bewirtschaftung für Magerwiesen und bisherigen
-Rechts
-Hecken vom 14. März 1990.
-b. Der Beschluss des Regierungsrates über Beiträge für Naturschutzgebiete und Obstgärten vom 14. März 1990.
-
-1. 1. 09 - 63
-
-5
-
-702.25
-
-V über Bewirtschaftungsbeiträge für Naturschutzleistungen
-
-§ 19. Diese Verordnung tritt am 1. Mai 2002 in Kraft.
-
-Inkrafttreten
-
-1
-
-OS 57, 160.
-SR 910.13.
-3 SR 910.14.
-4 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
-5 Fassung gemäss RRB vom 17. September 2008 (OS 63, 531; ABl 2008, 1566).
-In Kraft seit 1. Oktober 2008.
-6 Aufgehoben durch RRB vom 17. September 2008 (OS 63, 531; ABl 2008,
-1566). In Kraft seit 1. Oktober 2008.
-2
-
-6
