@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.713"
 title: "Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67252/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/67253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13104"
 format: "pdf"
 ---
@@ -13,33 +13,45 @@ format: "pdf"
 Regierungsratsbeschluss
 zum Vertrag über den Taxpunktwert zu TARMED
 für das Kantonsspital
-vom 6. März 2007 (Stand 1. Januar 2013)
+vom 6. März 2007 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes über die Kranken versicherung (KVG) vom 18. März 19941),
+gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941),
 beschliesst:
 Art. 1
 
-Genehmigung des Tarifvertrags
+Genehmigung des Tarifvertrags santésuisse *
 
 1
 
-Der Vertrag über den Taxpunktwert zu TARMED zwischen den
-Kantonsspitälern Uri, Nidwalden und Obwalden (UNO-Spitäler) und
-santésuisse vom 16. Januar 2007 mit einem Taxpunktwert von Fr. 0.87
-wird mit Gültigkeit ab 1. Januar 2007 genehmigt.
+Der Vertrag über den Taxpunktwert zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden und santésuisse vom 16. Januar
+2007 wird mit Gültigkeit ab 1. Januar 2007 genehmigt. *
 2
 
-Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwi schen den Kantonsspitälern Uri, Nidwalden und Obwalden (UNO-Spitäler)
-und santésuisse, Helsana, Sanitas, KPT, Assura und SUPRA mit einem
-Taxpunktwert von Fr. 0.86 für die zwischen dem 1. Januar 2013 und dem
-31. Dezember 2013 erbrachten ambulanten Leistungen wird genehmigt. *
+Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden und santésuisse, mit einem Taxpunktwert von Fr. 0.86 für die zwischen dem 1. Januar
+2014 und dem 31. Dezember 2014 erbrachten ambulanten Leistungen
+wird genehmigt. *
+Art. 1a *
+
+Genehmigung des Tarifvertrags HSK
+
+1
+
+Der Vertrag zwischen Helsana, Sanitas und KPT und den Kantonsspitälern Uri, Nidwalden und Obwalden betreffend Taxpunktwert TARMED
+Spital vom 22. April 2014 wird genehmigt.
 Art. 2
 1
 
+1)
+
 Einsichtnahme
 
-Der Tarifvertrag kann bei der Staatskanzlei eingesehen werden.
+Die Tarifverträge können bei der Staatskanzlei eingesehen werden. *
 
+SR 832.10
+
+OGS 2007, 12
+
+851.713
 Art. 3
 
 Aufhebung bisherigen Rechts
@@ -48,16 +60,6 @@ Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu
 TARMED für das Kantonsspital vom 31. Januar 20062) wird aufgehoben.
-
-1)
-2)
-
-SR 832.10
-OGS 2006, 10
-
-OGS 2007, 12
-
-851.713
 Art. 4
 1
 
@@ -91,12 +93,16 @@ geändert durch
 - Nachtrag vom 26. Juni 2012, in Kraft rückwirkend seit 1. Januar 2012
 (OGS 2012, 50),
 - Nachtrag vom 20. August 2013, in Kraft rückwirkend seit 1. Januar 2013
-(OGS 2013, 41)
+(OGS 2013, 41),
+- Nachtrag vom 16. Dezember 2014, in Kraft rückwirkend seit 1. Januar
+2014 (OGS 2014, 62)
 
+2)
 3)
 
 2
 
+OGS 2006, 10
 SR 173.32
 
 851.713
@@ -120,6 +126,11 @@ Fundstelle
 28.02.2012
 26.06.2012
 20.08.2013
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 01.01.2007
 01.01.2008
@@ -129,6 +140,11 @@ Fundstelle
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Erlass
 Art. 1 Abs. 2
@@ -138,6 +154,11 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1a
+Art. 2 Abs. 1
 
 Erstfassung
 geändert
@@ -146,6 +167,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 
 OGS 2007, 12
@@ -156,6 +182,11 @@ OGS 2011, 7
 OGS 2012, 14
 OGS 2012, 50
 OGS 2013, 41
+OGS 2014, 62
+OGS 2014, 62
+OGS 2014, 62
+OGS 2014, 62
+OGS 2014, 62
 
 3
 
@@ -173,6 +204,8 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
@@ -180,8 +213,13 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 1a
+Art. 2 Abs. 1
 
 06.03.2007
+16.12.2014
+16.12.2014
 18.12.2007
 14.10.2008
 02.03.2010
@@ -189,8 +227,13 @@ Art. 1 Abs. 2
 28.02.2012
 26.06.2012
 20.08.2013
+16.12.2014
+16.12.2014
+16.12.2014
 
 01.01.2007
+01.01.2014
+01.01.2014
 01.01.2008
 01.01.2009
 01.01.2010
@@ -198,17 +241,27 @@ Art. 1 Abs. 2
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
 
 Erstfassung
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
 OGS 2007, 12
+OGS 2014, 62
+OGS 2014, 62
 OGS 2007, 89
 OGS 2008, 78
 OGS 2010, 11
@@ -216,5 +269,8 @@ OGS 2011, 7
 OGS 2012, 14
 OGS 2012, 50
 OGS 2013, 41
+OGS 2014, 62
+OGS 2014, 62
+OGS 2014, 62
 
 4
