@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.420/versions/2674/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.420/versions/2676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie[^1]
 
-Vom 4. Juli 2011 (Stand 1. Januar 2013)
+Vom 4. Juli 2011 (Stand 1. Januar 2014)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -85,10 +85,10 @@ beschliesst:
 
 - a) Netzebene 3
 - b) Netzebene 5
-- c) Netzebene 7 (mit Leistungsmessung und Absicherung >=300 A)
-- d) Netzebene 7 (mit Leistungsmessung und Absicherung <300 A und >100 A)
-- e) Netzebene 7 (ohne Leistungsmessung und Absicherung <100 A Zone 1)
-- f) Netzebene 7 (ohne Leistungsmessung und Absicherung <100 A Zone 2)
+- c) Netzebene 7 (mit Leistungsmessung Zone 2)
+- d) Netzebene 7 (mit Leistungsmessung Zone 1)
+- e) Netzebene 7 (ohne Leistungsmessung)
+- f) …
 
 <sup>3</sup> Kosten für Systemdienstleistungen an die Swissgrid: \*
 
@@ -104,7 +104,7 @@ beschliesst:
 
 ###### § 10 \* Einfachtarif
 
-<sup>1</sup> Der Einfachtarif beträgt 10.30 Rp./kWh
+<sup>1</sup> Der Einfachtarif beträgt 11.00 Rp./kWh
 
 ###### § 11 \* Doppeltarif
 
@@ -163,7 +163,7 @@ beschliesst:
 
 ###### § 22 \* Einfachtarif
 
-<sup>1</sup> Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 10.30 Rp./kWh.
+<sup>1</sup> Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 11.00 Rp./kWh.
 
 ###### § 23 Minimalentgelt
 
@@ -198,7 +198,7 @@ beschliesst:
 
 ###### § 28 \* Leistungstarif
 
-<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 4.30 CHF/kW verrechnet.
+<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 5.00 CHF/kW verrechnet.
 
 ###### § 29 Minimalentgelt
 
@@ -219,7 +219,7 @@ beschliesst:
 
 ###### § 32 \* Leistungstarif
 
-<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 2.80 CHF/kW verrechnet.
+<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 3.20 CHF/kW verrechnet.
 
 ###### § 33 Minimalentgelt
 
@@ -245,7 +245,7 @@ KB 03.09.2011
 
 # Anhänge
 
-- [Anhang 772.420: Anhang](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/530)
+- [Anhang 772.420: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/568)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -253,24 +253,25 @@ KB 03.09.2011
 |---|---|---|---|---|
 | 04.07.2011 | 01.01.2012 | Erlass | Erstfassung | KB 03.09.2011 |
 | 20.06.2012 | 01.01.2013 | § 2 Abs. 7 | geändert | - |
-| 20.06.2012 | 01.01.2013 | § 8 Abs. 2 | geändert | - |
-| 20.06.2012 | 01.01.2013 | § 8 Abs. 3 | geändert | - |
-| 20.06.2012 | 01.01.2013 | § 10 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 11 | totalrevidiert | - |
 | 20.06.2012 | 01.01.2013 | Titel 1. | aufgehoben | - |
 | 20.06.2012 | 01.01.2013 | § 13 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 14 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 15 | totalrevidiert | - |
 | 20.06.2012 | 01.01.2013 | Titel 2. | aufgehoben | - |
 | 20.06.2012 | 01.01.2013 | § 17 | aufgehoben | - |
 | 20.06.2012 | 01.01.2013 | § 18 | aufgehoben | - |
 | 20.06.2012 | 01.01.2013 | § 19 | aufgehoben | - |
 | 20.06.2012 | 01.01.2013 | § 20 | aufgehoben | - |
-| 20.06.2012 | 01.01.2013 | § 22 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 27 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 28 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 31 | totalrevidiert | - |
-| 20.06.2012 | 01.01.2013 | § 32 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 8 Abs. 2 | geändert | - |
+| 12.07.2013 | 01.01.2014 | § 8 Abs. 3 | geändert | - |
+| 12.07.2013 | 01.01.2014 | § 10 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 11 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 14 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 15 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 22 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 27 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 28 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 31 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 32 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | Anhang 772.420 | Name und Inhalt geändert | KB 24.08.2013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -278,24 +279,25 @@ KB 03.09.2011
 |---|---|---|---|---|
 | Erlass | 04.07.2011 | 01.01.2012 | Erstfassung | KB 03.09.2011 |
 | § 2 Abs. 7 | 20.06.2012 | 01.01.2013 | geändert | - |
-| § 8 Abs. 2 | 20.06.2012 | 01.01.2013 | geändert | - |
-| § 8 Abs. 3 | 20.06.2012 | 01.01.2013 | geändert | - |
-| § 10 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 11 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
+| § 8 Abs. 2 | 12.07.2013 | 01.01.2014 | geändert | - |
+| § 8 Abs. 3 | 12.07.2013 | 01.01.2014 | geändert | - |
+| § 10 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 11 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
 | Titel 1. | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 13 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 14 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 15 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
+| § 14 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 15 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
 | Titel 2. | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 17 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 18 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 19 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 20 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
-| § 22 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 27 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 28 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 31 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 32 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
+| § 22 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 27 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 28 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 31 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 32 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| Anhang 772.420 | 12.07.2013 | 01.01.2014 | Name und Inhalt geändert | KB 24.08.2013 |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 8. 2011.
 [^2]: SG 772.300
