@@ -3,135 +3,95 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/58752/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/2220/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 834
-Vollzugsverordnung
-zur eidgenössischen Chemikaliengesetzgebung
-vom 28. April 2009* (Stand 1. Februar 2011)
+834
+
+Vollzugsverordnung<br>zur eidgenössischen Chemikaliengesetzgebung
+
+vom 28.04.2009 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen
-und Zubereitungen (Chemikaliengesetz) vom 15. Dezember 2000 1 und § 1 Absatz 2 des
-Organisationsgesetzes vom 13. März 19952,
+
+gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz) vom 15. Dezember 2000[^1] und § 1 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^2],
+
 auf Antrag des Gesundheits- und Sozialdepartementes,
+
 beschliesst:
 
-I. Zuständigkeiten
-§1
+# 1 Zuständigkeiten
 
-Grundsatz
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen3 ist zuständig für den Vollzug der Chemikaliengesetzgebung des Bundes (Chemikaliengesetzgebung), soweit nicht
-diese Verordnung oder ein anderer Erlass eine andere Behörde als zuständig bezeichnet.
+###### § 1 Grundsatz
 
-1
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^3] ist zuständig für den Vollzug der Chemikaliengesetzgebung des Bundes (Chemikaliengesetzgebung), soweit nicht diese Verordnung oder ein anderer Erlass eine andere Behörde als zuständig bezeichnet.
 
-2
+<sup>2</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz führt eine kantonale Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden, nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
 
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen führt eine kantonale Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden,
-nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
+###### § 2 Dienststelle Wirtschaft und Arbeit
 
-* G 2009 125
-1
-SR 813.1
-2
-SRL Nr. 20
-3
-Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
-den §§ 1, 2 sowie 4–6 die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt.
+<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
 
-2
+<sup>2</sup> Die Dienststelle Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit.
 
-Nr. 834
+###### § 3 Informationsaustausch
 
-§2
+<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005[^4] sinngemäss.
 
-Dienststelle Wirtschaft und Arbeit
-Die Dienststelle Wirtschaft und Arbeit vollzieht die Chemikaliengesetzgebung, soweit
-diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
-1
+# 2 Schutzmassnahmen
 
-2
+###### § 4 Unschädlichmachung
 
-Die Dienststelle Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und
-Veterinärwesen koordinieren ihre Arbeit.
+<sup>1</sup> Die Unschädlichmachung von gefährlichen Stoffen und Zubereitungen ist grundsätzlich Sache des Besitzers oder der Besitzerin.
 
-§3
+<sup>2</sup> Im Kleinverkauf bezogene gefährliche Stoffe und Zubereitungen können dem Abgeber oder der Abgeberin zurückgegeben werden.
 
-Informationsaustausch
-Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden
-stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit
-es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005 4 sinngemäss.
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für gefährliche Stoffe und Zubereitungen aus Haushaltungen, zu deren Unschädlichmachung der Besitzer oder die Besitzerin nicht imstande ist. Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie für die Unschädlichmachung der gefährlichen Stoffe und Zubereitungen.
 
-II. Schutzmassnahmen
-§4
+###### § 5 Wohngifte
 
-Unschädlichmachung
-Die Unschädlichmachung von gefährlichen Stoffen und Zubereitungen ist grundsätzlich Sache des Besitzers oder der Besitzerin.
-1
+<sup>1</sup> Bei Verdacht auf gesundheitliche Gefahren kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz subsidiär zu den Gemeinden Wohngiftberatungen und ‑untersuchungen durchführen.
 
-2
+<sup>2</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordiniert alle Aktivitäten in Asbestfragen.
 
-Im Kleinverkauf bezogene gefährliche Stoffe und Zubereitungen können dem Abgeber
-oder der Abgeberin zurückgegeben werden.
-3
+# 3 Gebühren
 
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen bezeichnet Annahmestellen
-für gefährliche Stoffe und Zubereitungen aus Haushaltungen, zu deren Unschädlichmachung der Besitzer oder die Besitzerin nicht imstande ist. Die Dienststelle Lebensmittelkontrolle und Veterinärwesen sorgt in Zusammenarbeit mit der Dienststelle Umwelt und
-Energie für die Unschädlichmachung der gefährlichen Stoffe und Zubereitungen.
+###### § 6
 
-§5
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann für Tätigkeiten aus dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
 
-Wohngifte
-Bei Verdacht auf gesundheitliche Gefahren kann die Dienststelle Lebensmittelkontrolle
-und Veterinärwesen subsidiär zu den Gemeinden Wohngiftberatungen und
--untersuchungen durchführen.
-1
+<sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^5].
 
-2
+# 4 Schlussbestimmungen
 
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen koordiniert alle Aktivitäten
-in Asbestfragen.
-4
+###### § 7 Aufhebung eines Erlasses
 
-SR 813.11
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^6] wird aufgehoben.
 
-Nr. 834
+###### § 8 Inkrafttreten
 
-III. Gebühren
-§6
-1
+<sup>1</sup> Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen kann für Tätigkeiten aus
-dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
-2
-Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 19825.
+G 2009 125
 
-IV. Schlussbestimmungen
-§7
+# Änderungstabelle - nach Paragraf
 
-Aufhebung eines Erlasses
-Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom
-18. Juni 19736 wird aufgehoben.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 125 |
 
-§8
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 125 |
 
-Luzern, 28. April 2009
-Im Namen des Regierungsrates
-Der Präsident: Max Pfister
-Der Staatsschreiber: Markus Hodel
-
-5
-6
-
-SRL Nr. 681
-V XVIII 675 (SRL Nr. 834)
-
-3
+[^1]: SR 813.1
+[^2]: SRL Nr. 20
+[^3]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+[^4]: SR 813.11
+[^5]: SRL Nr. 681
+[^6]: V XVIII 675 (SRL Nr. 834)
