@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "661.111"
-title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
+title: "Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83192/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge[^1]
+# Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge[^1]
 
 (Vom 30. April 2003)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 22 der Verordnung über Ausbildungsbeiträge vom 29. Mai 2002,[^2]
+gestützt auf § 22 des Gesetzes über Ausbildungsbeiträge vom 29. Mai 2002,[^2]
 
 beschliesst:
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Beitragsberechtigte Vorbildungen
 
-Vorbildungen, die nach Erfüllung der Schulpflicht absolviert werden, sind stipendienberechtigt, wenn sie als Vorbereitung auf eine Erstausbildung nach § 2 Absatz 1 und 2 der Verordnung gelten. Dazu zählen insbesondere:
+Vorbildungen, die nach Erfüllung der Schulpflicht absolviert werden, sind stipendienberechtigt, wenn sie als Vorbereitung auf eine Erstausbildung nach § 2 Absatz 1 und 2 des Gesetzes gelten. Dazu zählen insbesondere:
 
 - a) Berufsvorbereitungsschulen wie 10. Schuljahr, Berufseinführungsjahr, Werkjahr;
 - b) Ausbildungen, die Voraussetzung für den Besuch von Berufsausbildungen sind wie Handels- und Diplommittelschulen, Vorschulen für medizinische, soziale und künstlerische Ausbildungen;
@@ -39,7 +39,7 @@ Vorbildungen, die nach Erfüllung der Schulpflicht absolviert werden, sind stipe
 
 ###### § 3 Beitragsberechtigte Weiterbildungen
 
-Zu den Weiterbildungen gemäss § 2 Abs. 4 der Verordnung, die Anspruch auf den Bezug von Studiendarlehen begründen, zählen insbesondere:
+Zu den Weiterbildungen gemäss § 2 Abs. 4 des Gesetzes, die Anspruch auf den Bezug von Studiendarlehen begründen, zählen insbesondere:
 
 - a) von Berufsverbänden oder vom Bund anerkannte Ausbildungsgänge für Verbandsprüfungen, Berufsprüfungen und Höhere Fachprüfungen;
 - b) Ausbildungsgänge an Fachschulen und Höhere Fachschulen, die zu einem anerkannten Abschluss führen;
@@ -59,7 +59,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 <sup>2</sup> Der zumutbare Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens nach Massgabe von Anhang 1 ermittelt.
 
-<sup>3</sup> Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 der Verordnung, wird der ermittelte zumutbare Elternbeitrag gleichmässig auf die einzelnen Ausbildungen verteilt.
+<sup>3</sup> Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 des Gesetzes, wird der ermittelte zumutbare Elternbeitrag gleichmässig auf die einzelnen Ausbildungen verteilt.
 
 <sup>4</sup> Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen zusammengerechnet und das Vermögen beider Elternteile berücksichtigt.
 
@@ -75,7 +75,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 <sup>3</sup> Vom Reineinkommen abgerechnet werden:
 
 - a) Fr. 4 000.-- für jedes Kind, zu dessen Unterhalt die Eltern verpflichtet sind;
-- b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a der Verordnung erfüllt sind;
+- b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a des Gesetzes erfüllt sind;
 - c) Fr. 30 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
 
 ###### § 7 b) Beitrag der auszubildenden Person – aa) Allgemeines
@@ -196,7 +196,7 @@ Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
 
 <sup>3</sup> Bei verspäteter Rückzahlung ist ein Verzugszins in der Höhe des Zinssatzes einer ersten Hypothek der Schwyzer Kantonalbank, mindestens aber von fünf Prozent zu entrichten.
 
-<sup>4</sup> Das Amt für Berufsbildung entscheidet über Erleichterungen der Rückzahlung, der Regierungsrat über den Verzicht auf die Verzinsung oder Rückzahlung von Darlehen gemäss § 14 Abs. 3 der Verordnung.
+<sup>4</sup> Das Amt für Berufsbildung entscheidet über Erleichterungen der Rückzahlung, der Regierungsrat über den Verzicht auf die Verzinsung oder Rückzahlung von Darlehen gemäss § 14 Abs. 3 des Gesetzes.
 
 # III. Verfahren
 
@@ -258,7 +258,7 @@ Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^
 
 Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 800.--.
 
-[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS 21-143), vom 11. März 2008 (GS 22-2) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63i).
+[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS 21-143), vom 11. März 2008 (GS 22-2), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63i) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 661.110.
 [^3]: Abs. 1 und Abs. 3 Bst. c in der Fassung vom 11. September 2007.
 [^4]: Abs. Bst. b in der Fassung vom 11. September 2007.
@@ -268,4 +268,4 @@ Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare Elter
 [^8]: Abs. 2 in der Fassung vom 18. Dezember 2012.
 [^9]: Fassung vom 11. März 2008.
 [^10]: GS 17-607.
-[^11]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117), vom 11. September 2007 am 21. September 2007 (Abl 2007 1706), vom 11. März 2008 am 20. März 2008 (Abl 2008 657) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
+[^11]: Abl 2003 737; Änderungen vom 29. Juni 2004 am 1. Juli 2004 (Abl 2004 1117), vom 11. September 2007 am 21. September 2007 (Abl 2007 1706), vom 11. März 2008 am 20. März 2008 (Abl 2008 657), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
