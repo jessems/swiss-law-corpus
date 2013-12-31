@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)"
 short: "PAVO"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 211.222.338
 
 (Pflegekinderverordnung, PAVO)1
-vom 19. Oktober 1977 (Stand am 1. Januar 2013)
+vom 19. Oktober 1977 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 316 Absatz 2 des Zivilgesetzbuches2 (ZGB)
@@ -92,7 +92,8 @@ der Ausübung der Aufsicht ist vorrangig das Kindeswohl zu berücksichtigen.
 oder in einem Heim betreut wird:
 a.
 
-über seine Rechte, insbesondere Verfahrensrechte, entsprechend seinem Alter aufgeklärt wird;
+über seine Rechte, insbesondere Verfahrensrechte, entsprechend seinem
+Alter aufgeklärt wird;
 
 b.
 
@@ -494,13 +495,19 @@ d.
 dürfen erst aufgenommen werden, wenn die Bewilligung erteilt
 
 worden ist.
+4 Für Heime, die Dienstleistungen in der Familienpflege anbieten, gelten zusätzlich
+
+die Artikel 20a–20f.33
 
 31
 32
+33
 
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 5801).
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 5801).
+Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5801).
 
 7
@@ -591,7 +598,7 @@ verbunden werden.
 
 Aufnahme von Kindern zur Pflege und zur Adoption
 
-Art. 16a33
+Art. 16a34
 
 211.222.338
 
@@ -669,7 +676,7 @@ oder die Sicherheit der Minderjährigen betreffen, insbesondere schwere Krankhei
 weiterhin gewährleistet ist; sie ist gegebenenfalls zu ändern und mit neuen Auflagen
 und Bedingungen zu verbinden.
 
-33
+34
 
 Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5801).
@@ -708,24 +715,222 @@ sondere Vorschriften erlassen.
 
 ungenügend, so entzieht die Behörde die Bewilligung. Sie trifft rechtzeitig die zur
 Schliessung des Heims erforderlichen Anordnungen und unterstützt nötigenfalls die
-Unterbringung der Minderjährigen; liegt Gefahr im Verzug, so verfügt sie unverzüglich die notwendigen Massnahmen.34
+Unterbringung der Minderjährigen; liegt Gefahr im Verzug, so verfügt sie unverzüglich die notwendigen Massnahmen.35
+
+4a. Abschnitt:36 Dienstleistungsangebote in der Familienpflege
+Art. 20a
+
+Meldepflicht
+
+Gegenüber der zentralen kantonalen Behörde meldepflichtig und deren Aufsicht
+unterstellt ist, wer entgeltlich oder unentgeltlich Dienstleistungen in der Familienpflege anbietet (Anbieterin oder Anbieter), insbesondere:
+a.
+
+Pflegeplätze für Minderjährige in Pflegefamilien vermittelt;
+
+b.
+
+das Pflegeverhältnis sozialpädagogisch begleitet;
+
+c.
+
+Pflegeeltern aus- und weiterbildet; oder
+
+d.
+
+Beratungen und Therapien für Pflegekinder durchführt.
+
+Art. 20b
+
+Meldung
+
+1 Der Meldung der Anbieterin oder des Anbieters muss mindestens folgende Anga-
+
+ben und Belege enthalten:
+35
+36
+
+10
+
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5801).
+Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2014
+(AS 2012 5801).
+
+Aufnahme von Kindern zur Pflege und zur Adoption
+
+211.222.338
+
+a.
+
+Zweck und rechtliche Form sowie, wenn es sich um eine juristische Person
+handelt, Statuten und Organe;
+
+b.
+
+Personalien und berufliche Qualifikationen der mit den Dienstleistungen
+betrauten Personen;
+
+c.
+
+Strafregisterauszug der geschäftsführenden Personen und deren Erklärung,
+wonach die mit den Dienstleistungen betrauten Personen bei Stellenantritt
+sowie während der Dauer des Anstellungsverhältnisses jährlich entsprechend
+überprüft werden;
+
+d.
+
+Konzept zu den angebotenen Dienstleistungen; im Konzept ist insbesondere
+darzulegen, ob genügend personelle und finanzielle Mittel für die Dienstleistungen vorhanden sind;
+
+e.
+
+detaillierte Angaben zu den Tarifen für die angebotenen Dienstleistungen.
+
+2 Die Meldung ist innerhalb dreier Monate nach Aufnahme der Tätigkeit zu machen.
+
+Art. 20c
+
+Änderung der Verhältnisse
+
+1 Die Anbieterinnen und Anbieter müssen wesentliche Änderungen der Tätigkeit,
+
+insbesondere solche, die Gegenstand der Meldepflicht waren, der Behörde unverzüglich und unaufgefordert melden.
+2 Zu melden sind insbesondere:
+
+a.
+
+wesentliche Änderungen der Statuten, der Organisation, der Tätigkeit und
+des Konzepts;
+
+b.
+
+Wechsel der geschäftsführenden Personen;
+
+c.
+
+die Erweiterung, Verlegung oder Einstellung der Tätigkeit.
+
+Art. 20d
+
+Führen von Verzeichnissen
+
+1 Die Anbieterinnen und Anbieter müssen Verzeichnisse führen über:
+
+a.
+
+die Pflegefamilien, mit denen sie zusammenarbeiten und bei denen sie Pflegeplätze vermitteln;
+
+b.
+
+die Kinder, für die sie Pflegeplätze vermittelt haben.
+
+2 Die Verzeichnisse müssen mindestens folgende Angaben enthalten:
+
+a.
+
+Personalien der Pflegeeltern;
+
+b.
+
+Personalien des Kindes;
+
+c.
+
+Personalien der Eltern des Kindes;
+
+d.
+
+Datum der Platzierung, einer allfälligen Um- oder Rückplatzierung sowie
+der Beendigung der Fremdplatzierung.
+
+3 Umfasst die Tätigkeit auch Dienstleistungen nach Artikel 20a Buchstaben b–d, so
+müssen die Verzeichnisse zusätzlich folgende Angaben enthalten:
+
+a.
+
+ärztliche Feststellungen und Anordnungen, die im Zusammenhang mit dem
+Pflegeplatz oder der Betreuungssituation stehen;
+11
+
+211.222.338
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+b.
+
+besondere Vorkommnisse;
+
+c.
+
+Entscheidungen, die einen wesentlichen Einfluss auf das Leben der betreuten
+Kinder haben, sowie deren Meinung zu diesen Entscheidungen.
+
+4 Die Verzeichnisse sind der Behörde jährlich zuzustellen.
+5 Die Behörde kann zusätzliche Unterlagen und Auskünfte verlangen.
+
+Art. 20e
+
+Aufsicht
+
+1 Die
+
+Behörde prüft jährlich die Verzeichnisse der Anbieterinnen und Anbieter
+sowie allfällige weitere verlangte Unterlagen. Sie führt Protokoll über die Aufsichtstätigkeit.
+
+2 Sie bildet sich auf geeignete Weise, insbesondere durch Augenschein, Bespre-
+
+chungen und Erkundigungen, ein Urteil über die ausgeübte Tätigkeit.
+Art. 20f
+
+Aufsichtsmassnahmen
+
+1 Stellt die Behörde im Rahmen ihrer Aufsicht Mängel bei der Ausübung der Tätig-
+
+keit fest, die das Wohl der platzierten Kinder gefährden können, so ordnet sie geeignete Massnahmen zur Behebung der Mängel an.
+2 Trägt die Anbieterin oder der Anbieter den Anordnungen der Behörde nicht Rech-
+
+nung und ist dadurch das Wohl der platzierten Kinder gefährdet, so kann die Behörde die Ausübung der Tätigkeit vorübergehend untersagen.
+3 Diese Massnahme gilt, solange die Anbieterin oder der Anbieter gegenüber der
+
+Behörde nicht darlegen kann, dass die festgestellten Mängel behoben sind.
+4 Untersagt die Behörde die Ausübung der Tätigkeit, so informiert sie:
+
+a.
+
+die Pflegefamilien, die mit der Anbieterin oder dem Anbieter zusammengearbeitet haben;
+
+b.
+
+die betroffenen Kindesschutzbehörden oder, wenn das Kind nicht auf
+behördliche Anordnung hin platziert wurde, die Inhaberin oder den Inhaber
+der elterlichen Sorge oder der elterlichen Obhut; und
+
+c.
+
+die übrigen kantonalen Aufsichtsbehörden.
 
 5. Abschnitt: Verfahren
 Art. 21
 
 Aktenführung
 
-1 Die Behörde führt Akten:35
-
-34
-35
-
-10
+1 Die Behörde führt Akten:37
 
 a.
 
+37
+
+12
+
 über die Kinder in Familienpflege, mit folgenden Angaben: Personalien des
 Kindes und der Pflegeeltern, Beginn und Ende des Pflegeverhältnisses, Ergebnisse der Besuche und allfällige Massnahmen;
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5801).
+
+Aufnahme von Kindern zur Pflege und zur Adoption
+
+211.222.338
 
 b.
 
@@ -735,22 +940,13 @@ c.
 
 über die Heime mit folgenden Angaben: Personalien des Leiters, gegebenenfalls der Träger, Zahl der Minderjährigen, Ergebnisse der Besuche und allfällige Massnahmen;
 
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5801).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5801).
-
-Aufnahme von Kindern zur Pflege und zur Adoption
-
-211.222.338
-
-d.36 über die Anbieterinnen und Anbieter von Dienstleistungen in der Familienpflege, mit folgenden Angaben: Personalien der geschäftsführenden Personen; Personalien der Pflegeeltern, mit denen eine Zusammenarbeit besteht;
+d.38 über die Anbieterinnen und Anbieter von Dienstleistungen in der Familienpflege, mit folgenden Angaben: Personalien der geschäftsführenden Personen; Personalien der Pflegeeltern, mit denen eine Zusammenarbeit besteht;
 Personalien der Kinder, für die Pflegeplätze vermittelt oder die platziert
 wurden; Ergebnisse der Aufsichtstätigkeit und allfällige Massnahmen.
-2 Das kantonale Recht kann die Erhebung weiterer Daten vorsehen.37
+2 Das kantonale Recht kann die Erhebung weiterer Daten vorsehen.39
 3 Das Eidgenössische Justiz- und Polizeidepartement kann statistische Erhebungen
 
-über die Pflegekinder anordnen und die nötigen Bestimmungen erlassen; das Bundesamt für Statistik führt die Erhebungen durch.38
+über die Pflegekinder anordnen und die nötigen Bestimmungen erlassen; das Bundesamt für Statistik führt die Erhebungen durch.40
 Art. 22
 
 Schweigepflicht
@@ -762,7 +958,7 @@ Mitteilung
 
 1 Die Einwohnerkontrolle der Gemeinde meldet der Behörde neu zugezogene Min-
 
-derjährige, die nicht bei ihren Eltern wohnen.39
+derjährige, die nicht bei ihren Eltern wohnen.41
 2 Erfährt die Behörde, dass ein Kind auswärts in einer Pflegefamilie untergebracht
 
 wird, so benachrichtigt sie die dort zuständige Behörde; das gilt sinngemäss, wenn
@@ -780,15 +976,11 @@ Unentgeltlichkeit
 1 Die Behörde darf für die Aufsicht über Familien- und Tagespflegeverhältnisse nur
 
 Gebühren erheben, wenn ein Pflegeplatz zu wiederholten oder schweren Beanstandungen Anlass gibt.
-2 Auslagen, die der Behörde zusätzlich anfallen, wie Kosten für Arbeiten von Drit-
 
-ten, dürfen den Gesuchstellern belastet werden.40
-
-36
-37
 38
 39
 40
+41
 
 Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5801).
@@ -796,25 +988,28 @@ Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 
 Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5801).
-Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 
-11
+13
 
 211.222.338
-Art. 26
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Sanktionen41
+2 Auslagen, die der Behörde zusätzlich anfallen, wie Kosten für Arbeiten von Drit-
+
+ten, dürfen den Gesuchstellern belastet werden.42
+Art. 26
+
+Sanktionen43
 
 1 Wer die Pflichten, die sich aus dieser Verordnung oder aus einer gestützt darauf
 
 erlassenen Verfügung ergeben, vorsätzlich oder fahrlässig verletzt, wird von der
-Behörde mit einer Ordnungsbusse bis zu 1000 Franken belegt.42
+Behörde mit einer Ordnungsbusse bis zu 1000 Franken belegt.44
 2 Wird eine Ordnungsbusse ausgesprochen, so kann die Behörde für die vorsätzliche
 
 Wiederholung Bestrafung mit Busse wegen Ungehorsams gegen eine amtliche
-Verfügung nach Artikel 292 des Strafgesetzbuches43 androhen.44
+Verfügung nach Artikel 292 des Strafgesetzbuches45 androhen.46
 3 Behörden oder Beamte, die in ihrer dienstlichen Tätigkeit eine Widerhandlung ge-
 
 gen Bestimmungen dieser Verordnung wahrnehmen oder davon Kenntnis erhalten,
@@ -826,7 +1021,7 @@ Beschwerdeverfahren
 1 Verfügungen,
 
 welche die Kindesschutzbehörde gestützt auf diese Verordnung
-erlässt, unterliegen der Beschwerde an das zuständige Gericht (Art. 450 ZGB).45
+erlässt, unterliegen der Beschwerde an das zuständige Gericht (Art. 450 ZGB).47
 
 2 Sind andere Stellen mit den Befugnissen der Behörde betraut, so richtet sich die
 
@@ -845,23 +1040,16 @@ sie sind, soweit nötig, bis zum 31. Dezember 1978 dem neuen Recht anzupassen.
 3 Für Pflegeverhältnisse, die nach dem bisherigen Recht keiner Bewilligungspflicht
 unterlagen, für die aber das neue Recht eine Bewilligung verlangt, ist das Bewilligungsgesuch bis zum 30. Juni 1978 einzureichen; das gilt sinngemäss für Meldungen, die das neue Recht vorschreibt.
 
-Art. 29
-
-Aufhebung kantonalen Rechts
-
-1 Mit dem Inkrafttreten dieser Verordnung sind die kantonalen Bestimmungen über
-
-den Schutz von Minderjährigen, die ausserhalb des Elternhauses leben, aufgehoben,
-soweit nicht bundesrechtlich etwas anderes vorgesehen ist (Art. 51 SchlT ZGB).
-
-41
 42
 43
 44
 45
+46
+47
 
-12
+14
 
+Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 SR 311.0
@@ -872,14 +1060,22 @@ Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 
 Aufnahme von Kindern zur Pflege und zur Adoption
 
+Art. 29
+
 211.222.338
 
+Aufhebung kantonalen Rechts
+
+1 Mit dem Inkrafttreten dieser Verordnung sind die kantonalen Bestimmungen über
+
+den Schutz von Minderjährigen, die ausserhalb des Elternhauses leben, aufgehoben,
+soweit nicht bundesrechtlich etwas anderes vorgesehen ist (Art. 51 SchlT ZGB).
 2 Bestehende
 
 kantonale Bestimmungen über die Organisation des Schutzes von
 Minderjährigen, die ausserhalb des Elternhauses leben, bleiben in Kraft, solange die
 Kantone nichts anderes bestimmen.
-Art. 29a46
+Art. 29a48
 
 Übergangsbestimmung zur Änderung vom 10. Oktober 2012
 
@@ -900,15 +1096,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
-46
+48
 
 Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5801).
 
-13
+15
 
 211.222.338
 
-14
+16
 
 Ergänzungs- und Ausführungserlasse zum ZGB
