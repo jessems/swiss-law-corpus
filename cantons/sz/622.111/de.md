@@ -1,23 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "622.111"
-title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
+title: "Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/85227/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf"
 ---
 
 622.111
-Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und
+Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und
 Weiterbildung 1
 (Vom 31. Oktober 2006)
-
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 4 Absatz 2 der Verordnung über Berufsbildung, Berufsberatung
-und Weiterbildung vom 17. Mai 2006 (VBBW),2
-
+gestützt auf § 4 Abs. 2 des Gesetzes über die Berufsbildung, Berufsberatung
+und Weiterbildung vom 17. Mai 2006,2
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -32,6 +30,7 @@ Das Bildungsdepartement ist das zuständige Departement und übt die Aufsicht
 Amt für Berufsbildung
 
 1
+
 Das Amt für Berufsbildung ist für den Vollzug der Vorschriften über die Berufsbildung und die Weiterbildung zuständig.
 2
 Es begleitet, berät und beaufsichtigt insbesondere die Bildung in der beruflichen Praxis und den überbetrieblichen Kursen. Die Aufsicht wird wahrgenommen durch:
@@ -45,18 +44,18 @@ Das Amt für Berufsbildung kann Fachpersonen aus der beruflichen Praxis
 beiziehen.
 4
 Dem Amt für Berufsbildung und den Fachpersonen sind der Zutritt zum Lehrbetrieb sowie die Einsicht in die Akten zu gewähren, soweit diese im Zusammenhang mit dem Lehrverhältnis stehen. Dies gilt auch für Betriebe ohne Ausbildungsbewilligung, in denen nicht bewilligte Lehrverhältnisse vermutet werden.
-
 §3
 
 Amt für Berufs- und Studienberatung
 
 1
+
 Das Amt für Berufs- und Studienberatung ist für die Berufs-, Studien- und
 Laufbahnberatung im Kanton zuständig.
 2
 Es führt regionale Beratungs- und Informationszentren (BIZ).
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -78,6 +77,7 @@ d) Bereitstellung von Informationsmitteln.
 Zusammenarbeit
 
 1
+
 Das Amt für Berufs- und Studienberatung unterstützt die Lehrkräfte der Sekundarstufen I und II in der Berufs- und Studienwahlvorbereitung der Lernenden.
 2
 Es arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit
@@ -85,16 +85,16 @@ Bildungsinstitutionen aller Stufen zusammen.
 3
 Es stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden ab sowie mit Massnahmen, die von anderen Behörden und Institutionen im
 Bereich der beruflichen Integration getragen werden.
-
-§6
+§64
 
 Grundangebot
 
 1
+
 Zum Grundangebot der Berufs-, Studien- und Laufbahnberatung gehören:
 a) Unterstützung der Schulen im Bereich der Berufs- und Ausbildungswahlvorbereitung;
 b) Beratung bei der ersten Berufswahl und bei Studienwahlfragen;
-c) Beratung und Information bei der Laufbahngestaltung und der Weiterbildungsplanung;
+c) Beratung und Information bei der Laufbahngestaltung und der Weiterbildungsplanung für Personen bis zum erfüllten 25. Altersjahr;
 d) Bereitstellung und Bearbeitung von Medien zur Information über Berufe,
 über Studien- und über Weiterbildungsmöglichkeiten;
 e) Führung von Zentren mit Informationsangeboten über alle Bildungsstufen,
@@ -104,21 +104,23 @@ Berufs- und Studienwahlprozesse zu begleiten.
 2
 Die Berufs- und Studienberatung kann beim Aufnahmeverfahren und für die
 Durchführung der Brückenangebote beigezogen werden.
-
 §7
 
 Erweitertes Angebot
 
 Das erweiterte Angebot umfasst Leistungen im Bereich der Berufs- und Studienwahl, der Laufbahngestaltung, der Qualifikationsnachweise und der Neuorientierung, die über das Grundangebot hinausgehen und von besonderem öffentlichem Interesse sind.
+
 2
 
 622.111
 III. Berufliche Grundbildung
 
 1. Vorbereitung auf die berufliche Grundbildung
-§84
+§85
 
 Brückenangebote
+
+1
 
 Die Angebote zur Vorbereitung auf die berufliche Grundbildung werden an den
 Berufsfachschulen geführt. Sie dauern höchstens ein Jahr. Es besteht kein
@@ -132,7 +134,6 @@ Anbieter von Brückenangeboten. Es kann ausnahmsweise, insbesondere zur
 Integration fremdsprachiger Lernender, den Besuch eines zweiten Brückenangebots bewilligen.
 4
 Der Regierungsrat erlässt über die Brückenangebote ein Reglement.
-1
 
 2. Betrieblich organisierte Grundbildung
 §9
@@ -140,13 +141,13 @@ Der Regierungsrat erlässt über die Brückenangebote ein Reglement.
 Zulassung und Beginn
 
 1
+
 Zur Grundbildung wird zugelassen, wer die obligatorische Schulpflicht erfüllt
 und das 15. Altersjahr vollendet hat.
 2
 Die Grundbildung beginnt frühestens am 15. Juli und spätestens bei der Unterrichtsaufnahme der Berufsfachschule.
 3
 Das Amt für Berufsbildung entscheidet über Ausnahmen.
-
 § 10
 
 Lehrvertrag
@@ -157,6 +158,8 @@ Genehmigung einzureichen.
 
 Bildungsbewilligungen
 
+1
+
 Das Amt für Berufsbildung erteilt auf Gesuch hin die Bildungsbewilligung,
 sofern der gesuchstellende Betrieb die gesetzlichen Vorgaben erfüllt. Die Bildungsbewilligung kann mit Auflagen versehen werden.
 2
@@ -166,9 +169,8 @@ Lernenden gewährleistet ist.
 3
 Sind bei einem Bewilligungsentzug laufende Lehrverhältnisse betroffen, ist das
 Amt für Berufsbildung bei der Suche nach einem neuen Lehrbetrieb behilflich.
-1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -178,23 +180,23 @@ SRSZ 1.2.2011
 Bildungsdauer, Überschreitung der Höchstzahl von Lernenden
 
 1
+
 Die Bildungsdauer richtet sich nach den Bundesvorschriften. Das Amt für
 Berufsbildung kann auf Antrag der Vertragsparteien und im Einverständnis der
 übrigen Bildungspartner eine Verkürzung oder Verlängerung der Lehrzeit bewilligen.
 2
 In begründeten Fällen kann es die Überschreitung der Höchstzahl der Lernenden pro Lehrbetrieb bewilligen.
-
 § 13
 
 Fachkundige individuelle Begleitung
 
 1
+
 Ist der Bildungserfolg von Lernenden in der zweijährigen beruflichen Grundbildung gefährdet oder der Übertritt in eine drei- oder vierjährige Grundbildung
 möglich, entscheidet das Amt für Berufsbildung auf Antrag einer Vertragspartei
 oder eines Bildungsanbieters über eine befristete Begleitung durch eine Fachperson.
 2
 Für die Einsetzung einer Begleitung ist die Zustimmung der oder des Lernenden erforderlich. Die Begleitung umfasst in der Regel sämtliche bildungsrelevanten Aspekte.
-
 § 14
 
 Qualitätsentwicklung
@@ -213,32 +215,31 @@ a) bei fehlendem Lehrstellenangebot in bestimmten Berufen, sofern ein erhebliche
 b) bei fehlendem Lehrstellenangebot für Personen mit erschwerten Einstiegsbedingungen auf dem Lehrstellenmarkt;
 c) bei Berufen mit einem überwiegenden Anteil an theoretischer Ausbildung.
 § 16
+1
 
 Handels- und Fachmittelschulen
 
-1
 Handels- und Fachmittelschulen im Sinne von § 22 VBBW vermitteln den
 Lernenden in Zusammenarbeit mit den Organisationen der Arbeitswelt die Bildung in beruflicher Praxis, die schulische Bildung sowie die Bildungsinhalte der
 überbetrieblichen Kurse.
 2
 Führt der Besuch der Handels- oder Fachmittelschule zu einem Berufsabschluss im Sinne des Berufsbildungsgesetzes, finden die Vorschriften für die
 betrieblich organisierte Berufsbildung sinngemäss Anwendung.
-
-4
-
-622.111
+3
 Die Gesamtverantwortung für die Ausbildung liegt bei der Schule. Sie sorgt für
 ausreichend geeignete Praktikumsplätze.
 4
 Die Lernenden und die Schule schliessen mit den Praktikumsbetrieben Verträge ab. Der Praktikumsvertrag zwischen dem Praktikumsbetrieb und der lernenden Person ist dem Amt für Berufsbildung zur Genehmigung vorzulegen.
-3
+4
 
+622.111
 4. Überbetriebliche Kurse
 § 17
 
 Zusammenarbeit
 
 1
+
 Das Amt für Berufsbildung und die Berufsfachschulen arbeiten mit den Trägerschaften der überbetrieblichen Kurse zusammen und unterstützen diese bei der
 Durchführung der Kurse.
 2
@@ -248,7 +249,6 @@ Entschädigung zur Verfügung gestellt werden. Die Kommission für Berufsfachsch
 Wird in einem Beruf von den Organisationen der Arbeitswelt im Kanton kein
 Angebot bereitgestellt, setzt das Amt für Berufsbildung eine Kurskommission ein
 oder weist Lernende ausserkantonalen Kursen zu.
-
 § 18
 
 Aufsicht
@@ -262,11 +262,12 @@ zu gewähren und die notwendigen Auskünfte zu erteilen.
 
 IV. Berufsfachschulen
 1. Organisation
-§ 19 5
+§ 19 6
 
 Kommission für Berufsfachschulen
 
 1
+
 Die Kommission für Berufsfachschulen setzt sich zusammen aus:
 a) der Vorsteherin oder dem Vorsteher des Bildungsdepartements;
 b) der Vorsteherin oder dem Vorsteher des Amtes für Berufsbildung;
@@ -277,12 +278,7 @@ e) je einer Vertreterin oder einem Vertreter des kantonalen Gewerbeverbandes
 sowie des Handels- und Industrievereins;
 f) einer Vertreterin oder einem Vertreter der Lehrerschaft der kantonalen Berufsfachschulen.
 Nach Bedarf können weitere Personen beratend beigezogen werden.
-
-SRSZ 1.2.2011
-
-5
-
-622.111
+2
 Die Vorsteherin oder der Vorsteher des Departements präsidiert die Kommission. Das Amt für Berufsbildung führt das Sekretariat der Kommission. Im Übrigen konstituiert sich die Kommission selbst.
 3
 Zu den Aufgaben und Kompetenzen der Kommission gemäss § 7 Abs. 4 VBBW
@@ -290,9 +286,13 @@ gehören im Weiteren:
 a) Genehmigung der Pflichtenhefte der Schulleitungsmitglieder;
 b) Festlegung der Rahmenbedingungen für die Benützung der Infrastruktur der
 Berufsfachschulen durch Dritte.
-2
 
-§ 20
+SRSZ 1.1.2015
+
+5
+
+622.111
+§ 20 7
 
 Schulleitung
 
@@ -300,9 +300,9 @@ Schulleitung
 Die Schulleitung erfüllt die Aufgaben gemäss § 8 Abs. 2 VBBW. Die Aufgaben
 und Kompetenzen der Schulleitungsmitglieder sind in Pflichtenheften geregelt.
 2
-Sie stellt die Qualitätsentwicklung mit einem anerkannten System sicher.
-Dieses legt die interne Schulorganisation sowie Gefässe für die Information und
-Mitsprache der Lehrkräfte und Lernenden fest.
+Sie stellt die Qualitätsentwicklung mit einem anerkannten System in einen
+bundesrechtlich gebotenen Mindestumfang sicher. Dieses legt die interne
+Schulorganisation sowie Gefässe für die Information und Mitsprache der Lehrkräfte und Lernenden fest.
 3
 Die Gesamtverantwortung liegt bei der Rektorin oder beim Rektor. Sie oder er
 entscheidet in allen Fragen, die nicht einem andern Organ vorbehalten sind.
@@ -311,6 +311,8 @@ entscheidet in allen Fragen, die nicht einem andern Organ vorbehalten sind.
 
 Konferenz der Rektorinnen und Rektoren
 
+1
+
 Die Rektorinnen oder Rektoren der Berufsfachschulen und die Vorsteherin oder
 der Vorsteher des Amtes für Berufsbildung bilden die Rektorenkonferenz.
 2
@@ -318,14 +320,13 @@ Sie koordiniert unter den Berufsfachschulen und ist beratendes Organ für die
 vorgesetzten Stellen und Organisationen der Arbeitswelt.
 3
 Sie konstituiert sich selbst.
-1
-
 2. Schulbetrieb
 § 22
 
 Zuweisung
 
 1
+
 Die Kommission für Berufsfachschulen legt auf Antrag des Amtes für Berufsbildung und nach Rücksprache mit den Berufsfachschulen die Schulorte für die
 einzelnen Berufe fest.
 2
@@ -333,22 +334,17 @@ Die Zuweisung der Lernenden an die Berufsfachschulen erfolgt durch das Amt
 für Berufsbildung. Lernende, für deren Berufe im Kanton kein Unterricht angeboten wird, weist es ausserkantonalen Berufsfachschulen zu.
 3
 Über die Aufnahme ausserkantonaler Lernender an Schwyzer Berufsfachschulen entscheidet das Amt für Berufsbildung nach Rücksprache mit der Berufsfachschule.
-
 § 23
 
 Obligatorischer Unterricht
 
-Die Lernenden haben den Unterricht an der Berufsfachschule gemäss Stundenplan zu besuchen.
 1
 
-6
-
-622.111
+Die Lernenden haben den Unterricht an der Berufsfachschule gemäss Stundenplan zu besuchen.
+2
 Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Die Interessen der Lehrbetriebe sind dabei
 zu berücksichtigen.
-2
-
-§ 24 6
+§ 24 8
 
 Beurteilung
 
@@ -361,20 +357,25 @@ Urlaub und Dispensationen
 Die Schulleitung kann auf begründetes Gesuch hin und mit dem Einverständnis
 des Lehrbetriebs Lernenden Urlaub erteilen oder sie vom Besuch einzelner
 Lektionen dispensieren.
+6
+
+622.111
 3. Angebote
 § 26
 
 Grundangebote
 
 1
+
 Die Angebote der Berufsfachschulen richten sich nach dem jeweiligen
 Leistungsauftrag und den entsprechenden Bundesvorschriften.
 2
 Die Schullehrpläne sind für die Lehrkräfte und Lernenden verbindlich.
-
 § 27
 
 Förderung von Lernenden
+
+1
 
 Die Berufsfachschulen fördern mit Freikursen und andern Angeboten Lernende
 mit besonderen schulischen Fähigkeiten oder hoher Leistungsbereitschaft.
@@ -387,7 +388,6 @@ nicht einigen, entscheidet das Amt für Berufsbildung.
 4
 Förderangebote der Berufsfachschulen sind für Lernende in der Grundbildung
 unentgeltlich.
-1
 
 V. Höhere Berufsbildung
 § 28
@@ -395,18 +395,13 @@ V. Höhere Berufsbildung
 Höhere Fachschulen
 
 1
+
 Höhere Fachschulen im Kanton werden gefördert, wenn
 a) das Angebot die Mindestanforderungen gemäss Bundesvorgaben erfüllt und
 der Abschluss eidgenössisch anerkannt ist;
 b) eine Nachfrage ausgewiesen ist und einem Bedarf des Arbeitsmarktes entspricht;
 c) das Bedürfnis nicht bereits durch ein bestehendes gleiches oder ähnliches,
 auch ausserkantonales Angebot abgedeckt ist;
-
-SRSZ 1.2.2011
-
-7
-
-622.111
 d) das Angebot einen längerfristigen Nutzen sowohl für Lernende als auch für
 den Arbeitsmarkt aufweist.
 2
@@ -421,19 +416,27 @@ mit Beiträgen gemäss interkantonaler Abkommen.
 
 Berufs- und höhere Fachprüfungen
 
-Berufsverbände sowie kantonale Berufsfachschulen können Vorbereitungskurse
-für eidgenössische Berufs- und höhere Fachprüfungen anbieten.
-2
-Der Kanton fördert die Vorbereitungskurse durch Information, Koordination und
-Beiträge.
 1
 
+Berufsverbände sowie kantonale Berufsfachschulen können Vorbereitungskurse
+für eidgenössische Berufs- und höhere Fachprüfungen anbieten.
+Der Kanton fördert die Vorbereitungskurse durch Information, Koordination und
+Beiträge.
+
+2
+
+SRSZ 1.1.2015
+
+7
+
+622.111
 VI. Weiterbildung
 § 30
 
 Förderung
 
 1
+
 Vom Kanton gefördert werden insbesondere:
 a) Angebote für situationsbedingt benachteiligte Bevölkerungsgruppen;
 b) Angebote für die Unterstützung von Personen, die von tief greifenden wirtschaftlichen und technologischen Veränderungen betroffen sind;
@@ -447,7 +450,6 @@ h) die Einführung von einheitlichen Qualitätssystemen.
 2
 Das Amt für Berufsbildung entscheidet über die Ausrichtung von Beiträgen an
 Dritte. Die Beitragsleistungen können von der Erfüllung anerkannter Qualitätsstandards abhängig gemacht werden.
-
 § 31
 
 Qualität in der Weiterbildung
@@ -456,15 +458,13 @@ Das Departement kann Massnahmen zur qualitativen Entwicklung der Weiterbildung e
 a) Förderung der Ausbildung von Personen, die in der Weiterbildung tätig sind;
 b) Information, Dokumentation, Beratung und Koordination;
 c) Unterstützung von Evaluationen und Erhebungen.
-8
 
-622.111
 VII. Bildungsangebote für ausländische Lernende
 § 32
+1
 
 Private Angebote für ausländische Lernende
 
-1
 Private Bildungsanbieter, welche ausländische Lernende aufnehmen und Bildungsgänge im Bereich der beruflichen Aus- und Weiterbildung anbieten, unterstehen der Aufsicht des Amtes für Berufsbildung. Dieses kann Dritte mit der
 Aufsicht beauftragen.
 2
@@ -476,10 +476,15 @@ Mängeln und Verstössen gegen die Auflagen kann es entsprechende Massnahmen ver
 4
 Die Kosten des Aufsichtsverfahrens hat der Anbieter zu tragen.
 
+8
+
+622.111
 VIII. Bildung von Bildungsverantwortlichen
 § 33
 
 Obligatorische Kurse für Berufsbildnerinnen und Berufsbildner
+
+1
 
 Das Amt für Berufsbildung sorgt in Zusammenarbeit mit den Organisationen
 der Arbeitswelt für die Durchführung der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner.
@@ -490,35 +495,30 @@ Das Departement kann die Durchführung von Kursen für Berufsbildnerinnen
 und Berufsbildner Dritten übertragen. Diese haben die nach Abzug der Subventionen und der Beiträge der Teilnehmenden verbleibenden Kosten zu tragen.
 4
 Den Teilnehmenden von kantonalen oder in kantonalem Auftrag durchgeführten Kursen stellt das Amt für Berufsbildung einen Kursausweis aus.
-1
-
 § 34
 
 Anerkennung gleichwertiger Kurse
 
 1
+
 Das Amt für Berufsbildung kann Kurse für Berufsbildnerinnen und Berufsbildner privater Veranstalter anerkennen, sofern diese den Mindestanforderungen
 des Bundes entsprechen.
 2
 Es kann anerkannte Kurse durch Kontrollbesuche überprüfen und Einblick in
 die Kursunterlagen verlangen.
-
 § 35
 
 Weiterbildungskurse
 
 Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können vom Amt für Berufsbildung oder von Dritten durchgeführt werden.
-SRSZ 1.2.2011
 
-9
-
-622.111
 IX. Qualifikationsverfahren
 § 36
 
 Kommission für Qualifikationsverfahren
 
 1
+
 Die Kommission für Qualifikationsverfahren setzt sich zusammen aus:
 a) sechs Vertreterinnen oder Vertretern der Organisationen der Arbeitswelt,
 wobei die Berufsgruppen mit den meisten Lernenden vertreten sind;
@@ -530,16 +530,22 @@ Nach Bedarf können weitere Personen beratend beigezogen werden.
 2
 Die Vorsteherin oder der Vorsteher des Amtes für Berufsbildung präsidiert die
 Kommission. Das Amt führt das Sekretariat der Kommission. Im Übrigen konstituiert sich die Kommission selbst.
-
 § 37
 
 Übrige Qualifikationsverfahren
 
 Die Qualifikationsverfahren an Handels- und Fachmittelschulen für Lehrgänge
 gemäss § 16 sowie an höheren Fachschulen richten sich nach den entsprechenden eidgenössischen und kantonalen Bestimmungen. Sie unterstehen der Aufsicht der Kommission für Qualifikationsverfahren.
+SRSZ 1.1.2015
+
+9
+
+622.111
 § 38
 
 Anrechnung von Lernleistungen
+
+1
 
 Das Amt für Berufsbildung entscheidet in Zusammenarbeit mit den Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und
 die Zulassung zu den Qualifikationsverfahren.
@@ -549,21 +555,17 @@ aus, wenn
 a) die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxis erworbenen Fähigkeiten dokumentiert sind (Selbstevaluation)
 und
 b) die Kompetenzen durch die zuständige Stelle anerkannt sind (Fremdevaluation).
-1
-
 § 39
 
 Nachholbildung
 
 1
+
 Das Amt für Berufsbildung sorgt in Zusammenarbeit mit den Berufsfachschulen und andern Kantonen für ein genügendes Angebot in der Nachholbildung.
 2
 Es prüft die mitgebrachten Voraussetzungen der Lernenden und legt die noch
 zu erbringenden Leistungen fest.
 
-10
-
-622.111
 X. Finanzen
 1. Beiträge
 § 40
@@ -571,6 +573,7 @@ X. Finanzen
 Grundsatz
 
 1
+
 Die Höhe der kantonalen Beiträge richtet sich grundsätzlich nach den vom
 Regierungsrat abgeschlossenen interkantonalen Vereinbarungen.
 Dies sind insbesondere:
@@ -583,12 +586,11 @@ Wo Vereinbarungen fehlen, legt der Regierungsrat die Beiträge fest.
 Das Amt für Berufsbildung ist für die Kostengutsprachen gegenüber den Anbietern und Kantonen zuständig. Im Einzelfall kann es Gutsprachen für neue oder
 noch nicht in den Abkommen aufgeführte Ausbildungsgänge bewilligen, sofern
 diese im Rahmen der Vereinbarungen liegen.
-
 § 41
+1
 
 Private Anbieter mit Leistungsaufträgen
 
-1
 Private Anbieter im Kanton Schwyz, die mit Bewilligung Angebote der beruflichen Grundbildung oder der höheren Berufsbildung führen, erhalten Pauschalbeiträge.
 2
 Als Basis für die Bemessung der Beiträge gelten die Ansätze der interkantonalen Vereinbarungen für gleichwertige ausserkantonale Angebote. Dazu kommt
@@ -596,11 +598,15 @@ ein Standortbeitrag von maximal 20 % des Basisbeitrags.
 3
 Der Regierungsrat legt die Pauschale im Einzelfall fest.
 
+10
+
+622.111
 § 42
 
 Private Anbieter ohne Leistungsaufträge
 
 1
+
 Projekte, für die ein Anbieter Beiträge des Kantons beantragt, müssen vor
 Beginn der Leistungserbringung beim Amt für Berufsbildung eingereicht werden.
 2
@@ -610,27 +616,20 @@ Sach- und Dienstleistungskosten, Raumkosten sowie kalkulatorische Zinsen und
 Rückstellungen anerkannt.
 3
 Der Kanton kann dem Anbieter Pauschalbeiträge gemäss § 41 Abs. 2 ausrichten.
-
 § 43
 
 Überbetriebliche Kurse
+
+1
 
 Die Pauschalbeiträge werden nach den Ansätzen der interkantonalen Vereinbarungen ausgerichtet. Sie richten sich nach dem effektiven Aufwand und der
 jeweiligen Berufsausbildung.
 2
 Investitions- und Infrastrukturkosten sind in den Pauschalen eingeschlossen.
-1
-
-SRSZ 1.2.2011
-
-11
-
-622.111
+3
 Pauschalen werden in der Regel nur für die in der Bildungsverordnung des
 Bundes vorgeschriebene Anzahl Lektionen ausgerichtet. Das Amt für Berufsbildung kann Ausnahmen, insbesondere bei Ausbildungsmodellen mit Basisjahren,
 bewilligen.
-3
-
 § 44
 
 Projekte
@@ -648,12 +647,12 @@ c) im Projekt eine wirkungsorientierte Erfolgskontrolle sichergestellt ist.
 Berufs-, Studien- und Laufbahnberatung
 
 1
+
 Die Gebühren für die Dienstleistungen im erweiterten Angebot decken die
 direkten Kosten.
 2
 Im Übrigen gilt der kantonale Gebührentarif.
-
-§ 46 7
+§ 46 9
 
 Berufsfachschulen
 
@@ -666,12 +665,18 @@ Der Regierungsrat legt die Höhe der Schulgelder nach Anhörung der Kommission f
 3
 Die Berufsfachschulen stellen Dritten für die Benützung der Infrastruktur verursachergerechte Kosten in Rechnung.
 
+SRSZ 1.1.2015
+
+11
+
+622.111
 3. Kosten
 § 47
 
 Ausbildung der Berufsbildnerinnen und Berufsbildner
 
 1
+
 Der Kanton trägt die Kosten der obligatorischen Kurse gemäss Artikel 45 BBG,
 soweit sie nicht durch Beiträge der Teilnehmenden und des Bundes gedeckt
 sind.
@@ -679,15 +684,12 @@ sind.
 Er kann freiwillige Kurse unterstützen.
 3
 Die Beiträge der Teilnehmenden legt der Regierungsrat fest.
-
-12
-
-622.111
 § 48
 
 Lehrabschlussprüfungen
 
 1
+
 Die Lehrbetriebe übernehmen die Kosten für die Infrastrukturbenützung, das
 Werkzeug und das Prüfungsmaterial.
 2
@@ -696,7 +698,6 @@ allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Be
 3
 Für unbegründetes Fernbleiben oder Zurücktreten von einer Prüfung zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufsmaturitätszeugnisses haben Lernende
 eine Gebühr von Fr. 200.-- zu entrichten. Die Gebühr wird vom Amt für Berufsbildung erhoben.
-
 § 49
 
 Anerkennungs- und Validierungsverfahren
@@ -706,8 +707,8 @@ Das Anerkennungs- und Validierungsverfahren, das zum eidgenössischen Fähigkeit
 mit Ausnahme der Materialkosten unentgeltlich. Die übrigen Kandidatinnen und
 Kandidaten übernehmen sämtliche Kosten.
 2
-Werden die Validierungsverfahren von Dritten durchgeführt, wird ein Pauschalbeitrag an die Kosten ausgerichtet. Dieser ist kostendeckend und nicht höher als
-die vom Kanton erbrachten Leistungen.
+Werden die Validierungsverfahren von Dritten durchgeführt, wird ein Pauschalbeitrag an die Kosten ausgerichtet. Dieser ist kostendeckend und nicht
+höher als die vom Kanton erbrachten Leistungen.
 
 XI. Übergangs- und Schlussbestimmungen
 § 50
@@ -716,54 +717,65 @@ Kommissionsmitgliedschaft
 
 Die Rektorinnen oder Rektoren sowie die Lehrbetriebsvertretungen der kaufmännischen Berufsschulen nehmen mit Inkrafttreten dieser Verordnung Einsitz in
 der Kommission für Berufsfachschulen, auch wenn der Kanton zu diesem Zeitpunkt die Trägerschaft dieser Schulen noch nicht übernommen hat.
+
+12
+
+622.111
 § 51
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar
-1984;8
-b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;9
+1984;10
+b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;11
 c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom
-29. Oktober 2002.10
-SRSZ 1.2.2011
-
-13
-
-622.111
+29. Oktober 2002.12
 § 52
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. Januar 2007 in Kraft.11
-Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
+
+Dieser Beschluss tritt am 1. Januar 2007 in Kraft.13
+Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 2
 
 1
-GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y)
-und vom 23. Juni 2009 (GS 22-69).
+
+GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y),
+vom 23. Juni 2009 (GS 22-69), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017,
+GS 23-90c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
 2
-GS 21-66.
+SRSZ 622.110.
 3
 Fassung vom 17. Juni 2008.
 4
-Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
+Abs. 1 Bst. c in der Fassung vom 29. Oktober 2013.
 5
-Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
+Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
 6
-Fassung vom 23. Juni 2009.
+Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 7
-Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+Abs. 2 in der Fassung vom 29. Oktober 2013.
 8
-GS 17-471.
+Fassung vom 23. Juni 2009.
 9
-GS 15-793.
+Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 10
-GS 20-332.
+GS 17-471.
 11
-Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom
-27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 am 1. August 2009
-[§ 46 Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464) in Kraft getreten.
+GS 15-793.
+12
+GS 20-332.
+13
+Abl 2006 1942; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 27.
+Mai 2008 am 1. August 2008 (Abl 2008 1160), vom 23. Juni 2009 am 1. August 2009 [§ 46
+Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464), vom 29. Oktober 2013 am 1.
+Januar 2014 (Abl 2013 2563) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
-14
+SRSZ 1.1.2015
+
+13
