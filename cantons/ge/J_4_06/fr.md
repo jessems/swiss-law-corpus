@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/178923/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -58,7 +58,8 @@ k) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donati
 partenaires enregistrés, au sens des articles 8, alinéa 2, et 27, lettre d, LIPP;(1)
 l) les subsides de fonds publics ou privés et les secours d'institutions de bienfaisance au sens de l'article 27, lettre e, LIPP; (1)
 m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille au sens de l'article 27, lettre f, LIPP; (1)
-n) les prestations de l'assurance militaire ainsi que la solde et l'indemnité de fonction du service de protection civile au sens de l'article 27, lettre g, LIPP; (1)
+n) les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des
+personnes astreintes au service civil, au sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre m, LIPP;(6)
 o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP; (1)
 p) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité au sens de l'article 27,
 lettre i, LIPP, ainsi que les revenus perçus au titre des prestations cantonales complémentaires familiales;(3)
@@ -95,8 +96,8 @@ Art. 7 Déductions sur la fortune prises en compte
 Les déductions sur la fortune suivantes sont prises en compte dans le calcul du revenu déterminant (art. 56 LIPP) : (1)
 a) (1)
 b) les dettes chirographaires et hypothécaires;
-c) les passifs et découverts commerciaux.
 
+c) les passifs et découverts commerciaux.
 Art. 8 Calcul du revenu déterminant
 Le revenu déterminant le droit aux prestations sociales cantonales est égal au revenu calculé en application des articles 4 et 5 de la présente loi, augmenté d'un quinzième de la fortune
 calculée en application des articles 6 et 7 de la présente loi.
@@ -118,9 +119,9 @@ hiérarchie.
 3 Si une prestation demandée est obtenue, il en est tenu compte dans le revenu servant de base de calcul pour la prestation suivante.
 Art. 12 Définitions
 Au sens de la présente loi, les termes ci-après ont la signification suivante :
-a) prestations catégorielles : il s'agit de prestations qui visent à soutenir les bénéficiaires dans un segment particulier de dépenses. Elles consistent en un transfert monétaire en
+a) prestations catégorielles :il s'agit de prestations qui visent à soutenir les bénéficiaires dans un segment particulier de dépenses. Elles consistent en un transfert monétaire en
 direction du bénéficiaire ou d'un tiers;
-b) prestations de comblement : il s'agit de prestations qui visent à garantir des conditions de vie digne. Elles sont subsidiaires à toute autre forme d'aide et consistent en un
+b) prestations de comblement :il s'agit de prestations qui visent à garantir des conditions de vie digne. Elles sont subsidiaires à toute autre forme d'aide et consistent en un
 transfert monétaire en direction du bénéficiaire;
 c) prestations tarifaires : il s'agit de prestations en nature qui sont accordées sous condition de revenu ainsi que de prestations dont les tarifs dépendent du revenu ou pour
 lesquelles des rabais sont accordés en fonction du revenu.
@@ -177,11 +178,13 @@ Entrée en vigueur
 11.02.2011
 18.03.2011
 03.06.2013
+29.08.2013
 
 01.06.2012
 01.11.2012
 01.01.2012
 03.06.2013
+01.01.2014
 
 Modifications :
 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s;
@@ -191,3 +194,4 @@ a. : 7/a
 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p
 4. n.t. : 13/2
 5. n.t. : rectification selon 7C/1, B 2 05 (13/2)
+6. n.t. : 4/n
