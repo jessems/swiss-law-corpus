@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Verordnung vom 28. September 2007 über die Zulassung von Fahrlehrern und Fahrlehrerinnen und ihre Berufsausübung (Fahrlehrerverordnung, FV)"
 short: "FV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Fahrlehrerinnen und ihre Berufsausübung
 741.522
 
 (Fahrlehrerverordnung, FV)
-vom 28. September 2007 (Stand am 1. Januar 2010)
+vom 28. September 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3, 25 Absatz 2 Buchstabe c, 103 Absatz 1 und
@@ -73,10 +73,11 @@ und Fahrschülerinnen im Hinblick auf den Erwerb eines Führerausweises
 oder der Bewilligung zum berufsmässigen Personentransport nach Artikel 25 der Verkehrszulassungsverordnung vom 27. Oktober 19762 (VZV)
 einschliesslich Unterricht mit Hilfe von Fahrsimulatoren;
 
-f.
+f.3
 
 Ausbildungspraktikum: die in den Modulen B7, A7 und C7 von Anhang 1
-beschriebene Ausbildung von Fahrschülern und Fahrschülerinnen durch angehende Fahrlehrer und Fahrlehrerinnen unter Aufsicht der Berufsschule.
+beschriebene Ausbildung von Fahrschülern und Fahrschülerinnen durch angehende Fahrlehrer und Fahrlehrerinnen unter Aufsicht der anerkannten
+Modulanbieter.
 
 2. Abschnitt: Fahrlehrerbewilligung
 Art. 3
@@ -121,6 +122,7 @@ Es werden folgende Kategorien von Fahrlehrerbewilligungen erteilt:
 
 2
 3
+4
 
 2
 
@@ -137,9 +139,11 @@ Kategorie B
 Motorfahrzeuge und Fahrzeugkombinationen der Kategorien
 B und BE, der Unterkategorie B1 sowie der Spezialkategorie
 F; Ausbildung für die Bewilligung zum berufsmässigen
-Personentransport nach Artikel 25 VZV3 mit diesen Fahrzeugen;
+Personentransport nach Artikel 25 VZV4 mit diesen Fahrzeugen;
 
 SR 741.51
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
 SR 741.51
 
 741.522
@@ -160,11 +164,8 @@ Voraussetzungen
 
 1 Die Fahrlehrerbewilligung der Kategorie B wird Personen erteilt, die:
 
-a.
-
-den eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» besitzen, wenn
-dieser die Kompetenzen nach Anhang 1 Ziffer 1 abdeckt;
-
+a.5 den eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» (Modulabschluss B) besitzen, wenn dieser die Kompetenzen nach Anhang 1 Ziffer 1
+abdeckt;
 b.
 
 den unbefristeten Führerausweis der Kategorie B besitzen und während den
@@ -174,7 +175,7 @@ verkehrsgefährdende Verletzung von Verkehrsvorschriften begangen zu haben;
 c.
 
 die Bewilligung zum berufsmässigen Personentransport nach Artikel 25
-VZV4 besitzen; und
+VZV6 besitzen; und
 
 d.
 
@@ -186,26 +187,41 @@ a.
 
 die Fahrlehrerbewilligung der Kategorie B besitzen; und
 
-b.
-
-die Zusatzqualifikation «Motorradfahrlehrer/in» (Modulabschluss A) im
-Rahmen des eidgenössischen Fachausweises «Fahrlehrer/Fahrlehrerin» erworben haben, wenn die Zusatzqualifikation die Kompetenzen nach Anhang 1 Ziffer 2 abdeckt.
-
+b.7 den eidgenössischen Fachausweis «Motorradfahrlehrer/Motorradfahrlehrerin» (Modulabschluss A) besitzen, wenn dieser die Kompetenzen nach Anhang 1 Ziffer 2 abdeckt.
 3 Die Fahrlehrerbewilligung der Kategorie C wird Personen erteilt, die:
 
 a.
 
 die Fahrlehrerbewilligung der Kategorie B besitzen; und
 
-b.
+b.8
 
-die Zusatzqualifikation «Lastwagenfahrlehrer/in» (Modulabschluss C) im
-Rahmen des eidgenössischen Fachausweises «Fahrlehrer/Fahrlehrerin» erworben haben, wenn die Zusatzqualifikation die Kompetenzen nach Anhang 1 Ziffer 3 abdeckt.
+den eidgenössischen Fachausweis «Lastwagenfahrlehrer/Lastwagenfahrlehrerin» (Modulabschluss C) besitzen, wenn dieser die Kompetenzen nach
+Anhang 1 Ziffer 3 abdeckt.
 
 4 Wer Fahrunterricht mit Fahrzeugkombinationen durchführen will, muss den ent-
 
 sprechenden Führerausweis besitzen.
+
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+SR 741.51
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+
+3
+
+741.522
 Art. 6
+
+Strassenverkehr
 
 Erteilung der Fahrlehrerbewilligung
 
@@ -214,40 +230,28 @@ Erteilung der Fahrlehrerbewilligung
 
 gen Kanton erteilt, in dem sie vorwiegend tätig sind.
 3 Die Fahrlehrerbewilligung ist unbefristet und gilt für die ganze Schweiz.
-
-4
-
-SR 741.51
-
-3
-
-741.522
-
-Strassenverkehr
-
 4 Die Fahrlehrerbewilligung wird im Führerausweis eingetragen.
 
-Art. 7
+Art. 79
 
-Eidgenössischer Fachausweis «Fahrlehrer/Fahrlehrerin» und
-Zusatzqualifikationen
+Eidgenössische Fachausweise
 
-1 Die für den eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» verantwort-
+1 Die für die eidgenössischen Fachausweise «Fahrlehrer/Fahrlehrerin», «Motorrad-
 
-liche Organisation der Arbeitswelt stellt sicher, dass die Lernenden in die Lage
-versetzt werden, einen qualitativ hoch stehenden Fahrunterricht zu erteilen.
-2 Die
+fahrlehrer/Motorradfahrlehrerin» und «Lastwagenfahrlehrer/Lastwagenfahrlehrerin»
+verantwortliche Organisation der Arbeitswelt stellt sicher, dass die Lernenden in die
+Lage versetzt werden, einen qualitativ hoch stehenden Fahrunterricht zu erteilen.
+2 Die Modul- und Anbieteridentifikationen sowie der Rahmenlehrplan der Berufs-
 
-Modul- und Anbieteridentifikationen sowie der Rahmenlehrplan der Berufsausbildung zum eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» und der
-Modulabschlüsse A und C bedürfen der Genehmigung durch das Bundesamt für
-Strassen (ASTRA).
+ausbildungen zu den eidgenössischen Fachausweisen bedürfen der Genehmigung
+durch das Bundesamt für Strassen (ASTRA).
 
 3. Abschnitt: Berufsausübung
 Art. 8
 
 Voraussetzung zur Berufsausübung
 
-Wer als Fahrlehrer oder Fahrlehrerin tätig ist, muss jederzeit im Besitz der Bewilligung zum berufsmässigen Personentransport nach Artikel 25 VZV5 sein.
+Wer als Fahrlehrer oder Fahrlehrerin tätig ist, muss jederzeit im Besitz der Bewilligung zum berufsmässigen Personentransport nach Artikel 25 VZV10 sein.
 Art. 9
 
 Meldepflicht bei Aufnahme und Aufgabe der beruflichen Tätigkeit
@@ -262,10 +266,26 @@ Fahrschulfahrzeuge
 1 Von Fahrlehrern und Fahrlehrerinnen im praktischen Fahrunterricht eingesetzte
 
 Fahrzeuge müssen den Anforderungen an Prüfungsfahrzeuge (Anhang 12 Ziff. V
-VZV6) genügen.
+VZV11) genügen.
 2 In Fahrschulfahrzeugen der Kategorie B müssen dem Fahrlehrer oder der Fahrleh-
 
 rerin dieselben fussbetätigten Vorrichtungen zur Verfügung stehen wie dem Fahrschüler oder der Fahrschülerin, in Fahrschulfahrzeugen der Kategorien C und D
+
+9
+10
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+SR 741.51
+SR 741.51
+
+Fahrlehrerverordnung
+
+741.522
+
 sowie der Unterkategorien C1 und D1 ein zweites Brems- und Kupplungspedal.
 Ausgenommen sind jeweils Ersatzfahrzeuge.
 3 Absatz 2 gilt nicht für den Fahrunterricht auf Fahrzeugen, die den Behinderungen
@@ -276,18 +296,6 @@ oder die Fahrlehrerin leicht erreichbare abstufbare Feststellbremse ist ausreich
 4 Fahrschulfahrzeuge müssen mit zusätzlichen Rückspiegeln ausgerüstet sein, die
 
 dem Fahrlehrer oder der Fahrlehrerin möglichst denselben Blickwinkel bieten wie
-5
-6
-
-4
-
-SR 741.51
-SR 741.51
-
-Fahrlehrerverordnung
-
-741.522
-
 dem Fahrschüler oder der Fahrschülerin. Davon ausgenommen sind Rampen- und
 Frontspiegel.
 5 Bei
@@ -337,6 +345,12 @@ Kontrollmittel
 1 Zur Kontrolle der Einhaltung der Arbeits- und Unterrichtszeit müssen die Fahr-
 
 lehrer und Fahrlehrerinnen folgende Kontrollmittel führen:
+5
+
+741.522
+
+Strassenverkehr
+
 a.
 
 eine Ausbildungskarte zu jedem Fahrschüler und zu jeder Fahrschülerin,
@@ -350,12 +364,7 @@ ein Wochenblatt, das über die pro Wochentag und pro Woche erteilten praktischen
 
 2 Die Kontrollmittel sind laufend nachzuführen und aktuell zu halten.
 
-5
-
-741.522
 Art. 16
-
-Strassenverkehr
 
 Pflichten der Inhaber und Inhaberinnen von Fahrschulen
 
@@ -391,58 +400,19 @@ den Fahrlehrern und Fahrlehrerinnen die Ausbildungskarten sowie die Wochenblätt
 dig einsetzen, bewahren die Dokumente nach Absatz 1 Buchstabe b an ihrem Sitz
 auf. Die Dokumente sind der kantonalen Behörde auf Verlangen am Sitz der Fahrschule oder der Zweigniederlassung vorzulegen.
 
-4. Abschnitt: Alkoholverbot und Kontrolle
-Art. 17
+4. Abschnitt: …
+Art. 17–2112
 
-Alkoholverbot
-
-Fahrlehrer und Fahrlehrerinnen dürfen ihre berufliche Tätigkeit nicht ausüben, wenn
-sie eine Blutalkoholkonzentration von 0,10 Promille oder mehr aufweisen oder eine
-Alkoholmenge im Körper haben, die zu einer solchen Blutalkoholkonzentration
-führt.
-Art. 18
-
-Verfahren
-
-Für die Feststellung der Missachtung des Alkoholverbotes gelten unter Vorbehalt
-der Artikel 19–21 dieser Verordnung die Artikel 10–17 der Strassenverkehrskontrollverordnung vom 28. März 20077.
-Art. 19
-
-Anerkennung des Ergebnisses der Atem-Alkoholprobe
-
-Die Missachtung des Alkoholverbotes gilt als festgestellt, wenn der tiefere Wert der
-beiden Atem-Alkoholmessungen einer Blutalkoholkonzentration von 0,10 Promille
-und mehr, aber weniger als 0,80 entspricht und der Fahrlehrer oder die Fahrlehrerin
-diesen Wert anerkennt.
-7
+12
 
 6
 
-SR 741.013
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4705).
 
 Fahrlehrerverordnung
 
-Art. 20
-
 741.522
-
-Blutuntersuchung
-
-Eine Blutuntersuchung ist anzuordnen, wenn der tiefere Wert der beiden AtemAlkoholmessungen einer Blutalkoholkonzentration von 0,10 Promille und mehr,
-aber weniger als 0,80 entspricht und der Fahrlehrer oder die Fahrlehrerin das Ergebnis der Messungen nicht anerkennt.
-Art. 21
-
-Meldungen an die zuständige Behörde
-
-Der für die Erteilung und den Entzug der Fahrlehrerbewilligung zuständigen Behörde sind zu melden:
-a.
-
-von der Polizei: das anerkannte Ergebnis der Atem-Alkoholprobe;
-
-b.
-
-von der für die Anordnung der Blutuntersuchung zuständigen Behörde: das
-Ergebnis der Blutuntersuchung.
 
 5. Abschnitt: Weiterbildung
 Art. 22
@@ -485,18 +455,14 @@ haben sich zusätzlich während mindestens zwei Tagen zu sieben Stunden je Kateg
 
 über den Besuch jedes Weiterbildungskurses abzugeben. Diese Bestätigung darf nur
 Personen ausgestellt werden, die den ganzen Kurs besucht haben.
-Art. 23
+Art. 2313
 
 Bewilligung für die Durchführung von Weiterbildungskursen
 
 Die Durchführung von Weiterbildungskursen für Fahrlehrer und Fahrlehrerinnen
-bedarf einer Bewilligung. Die Bewilligung erteilt der Kanton, in dem der Kursveranstalter seinen Sitz hat, im Einvernehmen mit der für den eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» zuständigen Organisation der Arbeitswelt.
-
-7
-
-741.522
-
-Strassenverkehr
+bedarf einer Bewilligung. Die Bewilligung erteilt der Kanton, in dem der Kursveranstalter seinen Sitz hat, im Einvernehmen mit der für die eidgenössischen Fachausweise «Fahrlehrer/Fahrlehrerin», «Motorradfahrlehrer/Motorradfahrlehrerin»
+und «Lastwagenfahrlehrer/Lastwagenfahrlehrerin» zuständigen Organisation der
+Arbeitswelt.
 
 6. Abschnitt: Aufsicht, Massnahmen und Strafbestimmungen
 Art. 24
@@ -509,12 +475,25 @@ Fahrlehrerinnen im praktischen und theoretischen Unterricht sowie ihre Einrichtu
 2 Die Kantone beaufsichtigen die Erfüllung der Weiterbildungspflicht der bei ihnen
 
 gemeldeten Fahrlehrer und Fahrlehrerinnen, die Veranstalter von Weiterbildungskursen sowie die Durchführung der Kurse.
+
+13
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+
+7
+
+741.522
+
+Strassenverkehr
+
 3 Die Kantone, bei denen die Fahrlehrer und Fahrlehrerinnen gemeldet sind, erstat-
 
 ten gegebenenfalls Meldung an den Wohnsitzkanton der Fahrlehrer und Fahrlehrerinnen.
 4 Die Kantone können die Tätigkeiten nach den Absätzen 1 und 2 und nach Arti-
 
-kel 25 an Dritte, insbesondere an die für den eidgenössischen Fachausweis «Fahrlehrer/Fahrlehrerin» zuständige Organisation der Arbeitswelt, delegieren.
+kel 25 an Dritte, insbesondere an die für die eidgenössischen Fachausweise «Fahrlehrer/Fahrlehrerin», «Motorradfahrlehrer/Motorradfahrlehrerin» und «Lastwagenfahrlehrer/Lastwagenfahrlehrerin» zuständige Organisation der Arbeitswelt,
+delegieren.14
 Art. 25
 
 Kontrollprüfung
@@ -539,13 +518,15 @@ im Wiederholungsfall einen Entzug der Fahrlehrerbewilligung, bis die Weiterbildu
 
 2 Beachtet ein Fahrlehrer oder eine Fahrlehrerin das Alkoholverbot, die Vorschriften
 
-über die Berufsausübung (Art. 8–16) oder über die Fahrausbildung gemäss VZV8
+über die Berufsausübung (Art. 8–16) oder über die Fahrausbildung gemäss VZV15
 nicht, so verfügt die kantonale Behörde:
+
+14
+15
+
+8
+
 a.
-
-8
-
-8
 
 eine Verwarnung:
 1. in leichten Fällen,
@@ -553,13 +534,7 @@ eine Verwarnung:
 als 0,50 Promille aufweist oder eine Alkoholmenge im Körper hat, die
 zu einer solchen Blutalkoholkonzentration führt;
 
-SR 741.51
-
-Fahrlehrerverordnung
-
 b.
-
-741.522
 
 einen befristeten Entzug der Fahrlehrerbewilligung:
 1. in schweren Fällen,
@@ -568,7 +543,15 @@ einen befristeten Entzug der Fahrlehrerbewilligung:
 aufweist oder eine Alkoholmenge im Körper hat, die zu einer solchen
 Blutalkoholkonzentration führt.
 
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+SR 741.51
+
+Fahrlehrerverordnung
+
 Art. 27
+
+741.522
 
 Unbefristeter Entzug der Fahrlehrerbewilligung
 
@@ -576,7 +559,8 @@ Die Fahrlehrerbewilligung ist für eine unbefristete Dauer zu entziehen, wenn:
 a.
 
 der Fahrlehrer oder die Fahrlehrerin nicht mehr im Besitz der Bewilligung
-zum berufsmässigen Personentransport nach Artikel 25 VZV9 ist oder die sichere Durchführung der Lernfahrten aus anderen Gründen nicht mehr gewährleistet ist; je nach Befund kann die Fahrlehrerbewilligung auf einzelne
+zum berufsmässigen Personentransport nach Artikel 25 VZV16 ist oder die
+sichere Durchführung der Lernfahrten aus anderen Gründen nicht mehr gewährleistet ist; je nach Befund kann die Fahrlehrerbewilligung auf einzelne
 Kategorien oder auf die Erteilung von theoretischem Fahrunterricht beschränkt werden;
 
 b.
@@ -609,24 +593,14 @@ Strafbestimmungen
 
 1 Mit Busse bestraft wird, wer:
 
-9
+a.17 die Bestimmungen über die Arbeits- und die praktische Unterrichtszeit missachtet;
 
-a.
-
-die Bestimmungen über die Arbeits- und die praktische Unterrichtszeit oder
-das Alkoholverbot missachtet;
+16
+17
 
 b.
 
 die vorgeschriebenen Kontrollmittel nicht führt oder die Kontrollen behindert;
-
-SR 741.51
-
-9
-
-741.522
-
-Strassenverkehr
 
 c.
 
@@ -644,6 +618,16 @@ f.
 
 trotz Entzug des Führerausweises praktischen Fahrunterricht erteilt oder
 Ausbildungspraktikanten und -praktikantinnen begleitet.
+
+SR 741.51
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+
+9
+
+741.522
+
+Strassenverkehr
 
 2 Mit Busse bestraft wird der Inhaber oder die Inhaberin einer Fahrschule mit ange-
 
@@ -668,7 +652,7 @@ Art. 31
 die Fahrlehrerbewilligung bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung im Führerausweis im Kreditkartenformat eintragen lassen bzw. einen Führerausweis im Kreditkartenformat beantragen. Dabei wird für die bisherige Kategorie I
 die Kategorie B, für die bisherige Kategorie II die Kategorie C und für die bisherige
 Kategorie IV die Kategorie A prüfungsfrei und ohne weitere Ausbildung erteilt.
-Zudem ist die Bewilligung für den berufsmässigen Personentransport nach Artikel 25 VZV10 zu erteilen und im Führerausweis einzutragen. Vorhandene Beschränkungen (z. B. auf Erteilung von Fahrunterricht ohne Verkehrskundeunterricht) und
+Zudem ist die Bewilligung für den berufsmässigen Personentransport nach Artikel 25 VZV18 zu erteilen und im Führerausweis einzutragen. Vorhandene Beschränkungen (z. B. auf Erteilung von Fahrunterricht ohne Verkehrskundeunterricht) und
 Berechtigungen bleiben bestehen.
 2 Inhaber und Inhaberinnen der bisherigen Kategorie III behalten ihre Berechtigung
 
@@ -678,7 +662,14 @@ und sind von der Umtauschpflicht befreit. Der Wohnsitzkanton legt die Weiterbild
 Inkrafttreten dieser Verordnung abgeschlossen werden. Wer die Ausbildung nach
 bisherigem Recht absolvieren will, muss bis zum Inkrafttreten dieser Verordnung
 die Vorprüfung bestanden haben. Bewerber und Bewerberinnen, die keine Vorprüfung ablegen müssen, müssen sich bis zu diesem Zeitpunkt bei der Zulassungsbehörde angemeldet haben.
-10
+4 Für Personen, die die Ausbildung nach bisherigem Recht absolvieren wollen, gilt
+
+hinsichtlich Ausbildung und Prüfung Anhang 2 dieser Verordnung.
+5 Fahrschulfahrzeuge, welche die neuen Anforderungen nach Artikel 10 nicht erfül-
+
+len, müssen bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung entsprechend umgerüstet werden.
+
+18
 
 10
 
@@ -686,15 +677,9 @@ SR 741.51
 
 Fahrlehrerverordnung
 
-741.522
-
-4 Für Personen, die die Ausbildung nach bisherigem Recht absolvieren wollen, gilt
-
-hinsichtlich Ausbildung und Prüfung Anhang 2 dieser Verordnung.
-5 Fahrschulfahrzeuge, welche die neuen Anforderungen nach Artikel 10 nicht erfül-
-
-len, müssen bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung entsprechend umgerüstet werden.
 Art. 32
+
+741.522
 
 Inkrafttreten
 
@@ -707,10 +692,10 @@ Inkrafttreten
 
 Strassenverkehr
 
-Anhang 1
+Anhang 119
 (Art. 5)
 
-1. Fachausweis «Fahrlehrer/in»:
+1. Fachausweis «Fahrlehrer/Fahrlehrerin»:
 erforderliche Kompetenzen für den Modulabschluss B
 Modul B1
 
@@ -734,7 +719,7 @@ und Lernenden zu gestalten.
 
 Modul B3
 
-Rechtliche Grundlagen
+Rechtliche Grundlagen;
 Lernveranstaltungen
 planen und durchführen
 
@@ -744,49 +729,54 @@ planen, durchführen und evaluieren.
 Modul B4
 
 Automobiltechnik und
-Physik
+Physik;
 Ausbildungsplanung
 
 Die Lernenden sind fähig, auf der Basis der
 vermittelten theoretischen Grundlagen der
-Automobiltechnik Ausbildungsabläufe zu
-planen und diese erworbenen Fähigkeiten
-auf die gesamte Ausbildungsplanung zu
-übertragen.
+Automobiltechnik und der Fahrphysik
+Lernsequenzen zu planen und durchzuführen sowie diese erworbenen Fähigkeiten auf
+die gesamte Ausbildungsplanung zu übertragen.
 
 Modul B5
 
 Verkehrssinnbildung
 
 Die Lernenden können die Elemente der
-Verkehrssinnbildung überzeugend vermitteln und diesbezügliche Einstellungen
-und Haltungen bei Fahrschülern und Fahrschülerinnen entwickeln und festigen.
+Verkehrssinnbildung überzeugend vermitteln und diesbezügliche Einstellungen und
+Haltungen bei Fahrschülern und Fahrschülerinnen entwickeln und festigen.
 
 Modul B6
 
-Verhalten im Verkehr –
+Verhalten im Verkehr;
 Ausbildungsplanung
 für den praktischen
 Fahrunterricht
 
 Die Lernenden können sich unter Einbezug
 der aktuellen Verkehrsregeln und der Verkehrskunde in der heutigen Mobilität vorbildlich verhalten und stellen dadurch eine
-diesbezügliche Wirkung auf die Auszubildenden sicher. Sie sind fähig, Ausbildungssequenzen der praktischen Fahrausbildung entsprechend zu planen.
+diesbezügliche Wirkung auf die Auszubildenden sicher. Sie sind fähig, Ausbildungssequenzen der praktischen Fahrausbildung
+entsprechend zu planen.
+
+19
+
+12
+
+Fassung gemäss Ziff. II der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4705).
+
+741.522
+
+Fahrlehrerverordnung
 
 Modul B7
 
 Ausbildungspraktikum
 
 Die Lernenden sind in der Lage, unter
-Aufsicht der Berufsschule fünf Fahrschüler
-oder Fahrschülerinnen vollumfänglich und
-prüfungsreif auszubilden.
-
-12
-
-741.522
-
-Fahrlehrerverordnung
+Aufsicht der anerkannten Modulanbieter
+fünf Fahrschüler oder Fahrschülerinnen
+vollumfänglich und prüfungsreif auszubilden.
 
 Modul B8
 
@@ -802,12 +792,12 @@ sicher, partnerschaftlich, umweltbewusst
 und verantwortungsvoll im Strassenverkehr
 bewegen.
 
-2. Zusatzqualifikation «Motorradfahrlehrer/in»:
+2. Fachausweis «Motorradfahrlehrer/Motorradfahrlehrerin»:
 erforderliche Kompetenzen für den Modulabschluss A
 Modul A4
 
 Motorradtechnik und
-Physik
+Physik;
 Ausbildungsplanung
 
 Die Lernenden sind fähig, auf der Basis
@@ -818,21 +808,24 @@ Modul A6
 
 Verkehrssinnbildung
 und Verhalten im
-Verkehr – Ausbildungsplanung für den praktischen Fahrunterricht
+Verkehr;
+Ausbildungsplanung
+für den praktischen
+Fahrunterricht
 
 Die Lernenden können sich unter Einbezug
 der aktuellen Verkehrsregeln und der Verkehrskunde in der heutigen Mobilität vorbildlich verhalten und stellen dadurch eine
-diesbezügliche Wirkung auf die Auszubildenden sicher. Sie können Ausbildungssequenzen unter Berücksichtigung
-der Eigenheiten der Motorräder im Strassenverkehr entsprechend planen.
+diesbezügliche Wirkung auf die Auszubildenden sicher. Sie können Ausbildungssequenzen unter Berücksichtigung der Eigenheiten der Motorräder im Strassenverkehr
+entsprechend planen.
 
 Modul A7
 
 Ausbildungspraktikum
 
 Die Lernenden sind in der Lage, unter
-Aufsicht der Berufsschule drei Fahrschüler
-oder Fahrschülerinnen vollumfänglich und
-prüfungsreif auszubilden.
+Aufsicht der anerkannten Modulanbieter
+drei Fahrschüler oder Fahrschülerinnen
+vollumfänglich und prüfungsreif auszubilden.
 
 Modul A8
 
@@ -843,19 +836,9 @@ Fahrlehrer-/Fahrlehrerinnen-Kompetenz
 
 Die Fahrlehrer und Fahrlehrerinnen sind
 fähig, Fahrschüler und Fahrschülerinnen so
-auszubilden, dass sich diese mit Motorrädern regelkonform, sicher, partnerschaftlich, umweltbewusst und verantwortungsvoll im Strassenverkehr bewegen.
-
-3. Zusatzqualifikation «Lastwagenfahrlehrer/in»:
-erforderliche Kompetenzen für den Modulabschluss C
-Modul C3
-
-Rechtliche Grundlagen
-Lernveranstaltungen
-planen und durchführen
-
-Die Lernenden können eine Lernveranstaltung im Bereich Strassenverkehrsrecht, bezogen auf schwere Motorfahrzeuge
-und deren Anhänger, planen, durchführen
-und evaluieren.
+auszubilden, dass sich diese mit Motorrädern regelkonform, sicher, partnerschaftlich,
+umweltbewusst und verantwortungsvoll im
+Strassenverkehr bewegen.
 
 13
 
@@ -863,11 +846,25 @@ und evaluieren.
 
 Strassenverkehr
 
+3. Fachausweis «Lastwagenfahrlehrer/Lastwagenfahrlehrerin»:
+erforderliche Kompetenzen für den Modulabschluss C
+Modul C3
+
+Rechtliche Grundlagen;
+Lernveranstaltungen
+planen und durchführen
+
+Die Lernenden können eine Lernveranstaltung im Bereich Strassenverkehrsrecht,
+bezogen auf schwere Motorfahrzeuge und
+deren Anhänger, planen, durchführen und
+evaluieren.
+
 Modul C4
 
 Nutzfahrzeugtechnik,
 Fahrphysik und
-Ladung – Ausbildungsplanung
+Ladung;
+Ausbildungsplanung
 
 Die Lernenden sind fähig, auf der Basis
 theoretischer und praktischer Grundlagen
@@ -878,22 +875,26 @@ Modul C6
 
 Verkehrssinnbildung
 und Verhalten im
-Verkehr – Ausbildungsplanung für den praktischen Fahrunterricht
+Verkehr;
+Ausbildungsplanung
+für den praktischen
+Fahrunterricht
 
 Die Lernenden können sich unter Einbezug
 der aktuellen Verkehrsregeln und der
 Verkehrskunde sowie der Besonderheiten
 der schweren Fahrzeuge im Verkehr vorbildlich verhalten und stellen dadurch eine
-diesbezügliche Wirkung auf die Auszubildenden sicher. Sie sind fähig, Ausbildungssequenzen der praktischen Fahrausbildung entsprechend zu planen.
+diesbezügliche Wirkung auf die Auszubildenden sicher. Sie sind fähig, Ausbildungssequenzen der praktischen Fahrausbildung
+entsprechend zu planen.
 
 Modul C7
 
 Ausbildungspraktikum
 
 Die Lernenden sind in der Lage, unter
-Aufsicht der Berufsschule drei Fahrschüler
-oder Fahrschülerinnen vollumfänglich und
-prüfungsreif auszubilden.
+Aufsicht der anerkannten Modulanbieter
+drei Fahrschüler oder Fahrschülerinnen
+vollumfänglich und prüfungsreif auszubilden.
 
 Modul C8
 
@@ -913,9 +914,9 @@ Strassenverkehr bewegen.
 Fahrlehrerverordnung
 
 741.522
-Anhang 211
+Anhang 220
 
-11
+20
 
 Gültig bis zum 31. Dez. 2009 (siehe Art. 32 Abs. 2 hiervor).
 
