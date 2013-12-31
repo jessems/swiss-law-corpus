@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "321.100"
 title: "Gesetz über die Schwyzer Kantonalbank"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83641/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16936"
 format: "pdf-layout"
 ---
@@ -189,7 +189,7 @@ Der Kantonsrat übt die Oberaufsicht über die Kantonalbank aus. Ihm stehen folg
 
 ###### § 22 Kantonsrätliche Aufsichtskommission
 
-<sup>1</sup> Die kantonsrätliche Aufsichtskommission besteht aus fünf Mitgliedern, die auf eine Amtsdauer von vier Jahren gewählt werden. In Bezug auf die Wählbarkeit sind die in § 10 genannten Ausschlussgründe mit Ausnahme der Zugehörigkeit zum Kantonsrat anwendbar.
+<sup>1</sup> Die kantonsrätliche Aufsichtskommission besteht aus fünf Mitgliedern, die auf eine Amtsdauer von vier Jahren gewählt werden. In Bezug auf die Wählbarkeit sind die in § 11 genannten Ausschlussgründe mit Ausnahme der Zugehörigkeit zum Kantonsrat anwendbar.
 
 <sup>2</sup> Die Kommission nimmt Kenntnis von den Berichten der Revisionsstelle an die Eidgenössische Finanzmarktaufsicht und an den Kantonsrat. Sie behandelt diese Berichte sowie den Jahresbericht und die Jahresrechnung. Sie kann dazu von den Bankorganen die erforderlichen Auskünfte verlangen und der Revisionsstelle besondere Prüfungsaufträge erteilen.
 
@@ -218,15 +218,17 @@ Der ausgewiesene Jahresgewinn ist nach Berücksichtigung eines angemessenen Gewi
 
 Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die Schwyzer Kantonalbank vom 26. März 1980,[^3] die Vollzugsverordnung zum Gesetz über die Schwyzer Kantonalbank vom 23. Oktober 1996[^4] sowie alle weiteren ihm widersprechenden Bestimmungen aufgehoben.
 
-###### § 26 Volksabstimmung, Veröffentlichung und Inkrafttreten
+###### § 26[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2011 in Kraft.
+<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2011 in Kraft.[^6] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: SRSZ 321.100.
+[^1]: GS 22-95 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 26. September 2010 mit 26 023 Ja gegen 3611 Nein (Abl 2010 2147).
 [^3]: GS 17-242.
 [^4]: GS 19-155.
+[^5]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^6]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
