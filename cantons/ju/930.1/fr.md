@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "930.1"
 title: "Loi sur les activités économiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/48312/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/48315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9103"
 format: "pdf"
 ---
@@ -38,9 +38,8 @@ temporaire, notamment toutes les entreprises de l'industrie, de l'artisanat et
 du commerce, les professions libérales et toutes les autres entreprises se
 livrant à la prestation de services, ainsi qu'aux activités économiques de
 communes ou d'autres corporations de droit public.
-2
+2 Demeurent réservés le droit fédéral et le droit cantonal réglant certaines
 
-Demeurent réservés le droit fédéral et le droit cantonal réglant certaines
 activités économiques, telles que l'exercice du barreau, du notariat, de l'art
 médical, dentaire et vétérinaire, la pharmacie, la droguerie, l'hôtellerie, le
 commerce des boissons alcooliques et des médicaments, ainsi que les
@@ -49,9 +48,8 @@ supplétif, dans la mesure où les lois précitées ne contiennent pas une
 réglementation exhaustive. Demeurent réservées toutes les activités
 économiques qui sont expressément libérées de l'assujettissement à la
 présente loi.
-3
+3 Les exploitations agricoles et sylvicoles du secteur primaire tombent sous
 
-Les exploitations agricoles et sylvicoles du secteur primaire tombent sous
 le coup de la présente loi. Le Gouvernement définit les limites de cet
 assujettissement, énumère les dispositions applicables et peut édicter des
 prescriptions spéciales. La législation en matière agricole demeure réservée.
@@ -82,31 +80,27 @@ dehors de locaux industriels.
 Demeurent réservées les prescriptions en matière d'enseignes et de
 réclames sur la voie publique ainsi que celles relatives à la signalisation
 routière.
-
 TITRE DEUXIEME : Activités économiques soumises à autorisation et
 procédure d'autorisation
 Principe
 
 Art. 5 1 Une autorisation est nécessaire pour exercer les activités visées à
 l’article 2 lorsque, pour la protection
-de l'ordre public, de la sécurité, de la morale, de la tranquillité ou de
+ de l'ordre public, de la sécurité, de la morale, de la tranquillité ou de
 l'hygiène publique,
-de la santé des personnes employées dans l'entreprise ou de la clientèle,
-de la propriété de tiers,
-du public contre les agissements déloyaux en affaires,
+ de la santé des personnes employées dans l'entreprise ou de la clientèle,
+ de la propriété de tiers,
+ du public contre les agissements déloyaux en affaires,
 des aptitudes et des capacités particulières sont requises de l'exploitant, des
 installations spéciales sont nécessaires ou une activité économique ne peut
 être exploitée en certains endroits qu'avec le consentement des autorités.
 Les prescriptions spéciales des communes en matière d'emplacements
 autorisés demeurent réservées.
-2
+2 Pour les mêmes raisons, des exigences peuvent également être formulées
 
-Pour les mêmes raisons, des exigences peuvent également être formulées
 quant aux aptitudes et aux capacités des employés d'une entreprise
 soumise à autorisation.
-3
-
-La loi énumère les diverses activités économiques soumises à autorisation.
+3 La loi énumère les diverses activités économiques soumises à autorisation.
 
 2
 
@@ -117,10 +111,15 @@ Activités
 soumises à
 autorisation
 
+Art. 6 Sont soumises à une autorisation :
+
 Personnes
 morales
 
-Art. 6 Sont soumises à une autorisation :
+Art. 7 1 Pour les personnes morales, l'autorisation est délivrée au chef
+d'exploitation qui est directement responsable de l'observation des
+prescriptions de police du commerce.
+
 a)
 
 les activités soumises à autorisation au sens de la loi fédérale du 23
@@ -135,13 +134,13 @@ d)
 les activités soumises à autorisation au sens de la loi fédérale du 20
 juin 1997 sur les armes, les accessoires d'armes et les munitions6);
 e)17) les activités de prêteurs sur gages au sens des articles 907 et suivants
-du Code civil suisse18).
-Art. 7 1 Pour les personnes morales, l'autorisation est délivrée au chef
-d'exploitation qui est directement responsable de l'observation des
-prescriptions de police du commerce.
-2
+du Code civil suisse18);
+f)21) les activités soumises à autorisation au sens de la loi fédérale du
+17 décembre 2010 sur les guides de montagne et les organisateurs
+d'autres activités à risque22).
 
-Si l'autorisation ne dépend pas de conditions personnelles, elle est délivrée
+2 Si l'autorisation ne dépend pas de conditions personnelles, elle est délivrée
+
 à la personne morale.
 Procédure
 
@@ -168,33 +167,31 @@ l'étranger ou s'y rendant7).
 La Police cantonale octroie les autorisations de pratiquer le commerce
 itinérant aux personnes domiciliées à l'étranger ainsi que les autorisations
 au sens de la loi fédérale sur les armes6).
+
+3
+
+930.1
 4
 
 Le Gouvernement peut déléguer, par voie d'ordonnance, à une autre
 autorité la compétence d'octroyer des autorisations au sens du présent
 article.
-3
-
-930.1
-
 Constructions
 
 Art. 10 1 Les prescriptions en matière d'octroi de permis de construire sont
 réservées lorsqu'une autorisation est exigée pour l'aménagement, la
 modification ou l'utilisation d'une construction relative à une activité soumise
 à autorisation en vertu de la présente loi.
-2
+2 Dans le cadre de la procédure coordonnée en matière d’octroi du permis
 
-Dans le cadre de la procédure coordonnée en matière d’octroi du permis
 de construire conformément à la loi sur les constructions et l’aménagement
 du territoire8), le Service des arts et métiers et du travail formule ses
 remarques en matière de protection des travailleurs; il délivre les
 autorisations spéciales.
-3
-
 L’autorisation au sens de la présente loi fait partie intégrante de la
 procédure coordonnée au sens de la législation en matière de constructions
 et d'aménagement du territoire.
+3
 
 Teneur de
 l'autorisation
@@ -202,29 +199,28 @@ l'autorisation
 Art. 11 1 L'autorisation est établie au nom du requérant; elle est incessible.
 Elle désigne l'activité économique autorisée, ainsi que l'emplacement et le
 genre des installations prescrites.
-2
+2 L'autorisation est délivrée pour une durée indéterminée, à moins que la loi
 
-L'autorisation est délivrée pour une durée indéterminée, à moins que la loi
 ou une ordonnance n'en disposent autrement.
-3
+3 L'autorisation peut soumettre l'exercice d'une activité à certaines conditions
 
-L'autorisation peut soumettre l'exercice d'une activité à certaines conditions
 et charges. Celles-ci ne portent que sur les exigences mentionnées à
 l’article 5.
+4 Le Gouvernement édicte les autres prescriptions relatives au contenu des
 
-4
-
-Le Gouvernement édicte les autres prescriptions relatives au contenu des
 autorisations.
 Révocation et
 modification
 
 Art. 12 1 L'autorité compétente pour délivrer l'autorisation peut la révoquer
 lorsqu'il s'avère après coup que les conditions d'octroi n'étaient pas réunies.
-2
+2 Elle peut la modifier aux conditions de l'article 90 du Code de procédure
 
-Elle peut la modifier aux conditions de l'article 90 du Code de procédure
 administrative9).
+
+4
+
+930.1
 
 Expiration
 
@@ -232,10 +228,6 @@ Art. 13 L'autorisation expire par la cessation de l'activité autorisée ou son
 aliénation, à l'échéance du délai éventuel d'autorisation ou à la mort du
 détenteur. S'il s'agit de personnes morales, elle arrive à expiration lors de
 leur dissolution ou de leur fusion.
-
-4
-
-930.1
 
 Retrait
 
@@ -252,33 +244,31 @@ Art. 15 1 Les jours et les heures d’ouverture admis des magasins du
 commerce de détail, des kiosques, des dépôts de marchandises et des
 stations-service sont les suivants sur le territoire du canton :
 a) pour les magasins et les dépôts de marchandises :
-de 06h00 à 18h30 du lundi au vendredi;
-de 06h00 à 17h00 le samedi;
-le dimanche, les jours fériés officiels ainsi que le 26 décembre, seuls
+ de 06h00 à 18h30 du lundi au vendredi;
+ de 06h00 à 17h00 le samedi;
+ le dimanche, les jours fériés officiels ainsi que le 26 décembre, seuls
 peuvent ouvrir :
-de 06h00 à 19h00, les magasins et les dépôts de marchandises
+ de 06h00 à 19h00, les magasins et les dépôts de marchandises
 qui emploient exclusivement du personnel familial (art. 4 de la loi
 fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat
 et le commerce (Loi sur le travail)10));
-de 06h00 à 19h00, les magasins de fleurs, boulangeries,
+ de 06h00 à 19h00, les magasins de fleurs, boulangeries,
 pâtisseries et confiseries;
-les pharmacies qui assurent la permanence du service d'urgence,
+ les pharmacies qui assurent la permanence du service d'urgence,
 pendant la durée de ce service;
-une vente en soirée le jeudi ou le vendredi, au choix de la commune,
+ une vente en soirée le jeudi ou le vendredi, au choix de la commune,
 jusqu’à 21h00;
-pour la période du 14 au 23 décembre, cinq ouvertures nocturnes
+ pour la période du 14 au 23 décembre, cinq ouvertures nocturnes
 jusqu'à 21 heures au plus, au choix de la commune.
 b) pour les stations-service répondant aux critères mentionnés à l’article
 26, alinéa 4, de l’ordonnance fédérale du 2 mai 2000 relative à la loi sur
-le travail (OLT 2)11) et dont la surface de vente n’excède pas 120 m2,
+le travail (OLT 2)11) et dont la surface de vente n’excède pas 120 m 2,
 ainsi que pour les kiosques :
-de 06h00 à 22h00 tous les jours.
+ de 06h00 à 22h00 tous les jours.
 c)19) pour les laiteries qui réceptionnent le lait du producteur et le vendent frais
 et non conditionné, et uniquement pour la vente de celui-ci :
 – tous les jours de la semaine, durant les heures de réception du lait.
-2
-
-Les 24 et 31 décembre sont assimilés à des samedis.
+2 Les 24 et 31 décembre sont assimilés à des samedis.
 
 5
 
@@ -292,9 +282,8 @@ extraordinaire et unique tel qu'anniversaire important du commerce
 concerné. La vente en soirée ne peut avoir lieu qu'en semaine (lundi à
 vendredi). La demande doit parvenir au plus tard 30 jours avant la date de
 l'événement.19)
-3
+3 Les prescriptions fédérales régissant notamment la durée du travail et du
 
-Les prescriptions fédérales régissant notamment la durée du travail et du
 repos demeurent réservées.
 TITRE QUATRIEME : Expositions
 Principes
@@ -307,18 +296,16 @@ lieu précis et pour une durée limitée.
 L'organisation d'expositions, de comptoirs et de salons dans un but
 commercial est subordonnée à l'obtention d'une autorisation préalable
 délivrée par l'autorité communale compétente du lieu de la manifestation.
+3 A des fins d'exposition, tout commerce peut ouvrir ses portes trois week-
 
-3
-
-A des fins d'exposition, tout commerce peut ouvrir ses portes trois weekends par année sur la base d'une décision rendue par l'autorité communale
+ends par année sur la base d'une décision rendue par l'autorité communale
 compétente. Celle-ci fixe l'horaire de l'exposition.20)
 Demande
 
 Art. 17 1 La demande d'autorisation est présentée à l'autorité communale
 compétente 30 jours au moins avant le début de la manifestation.
-2
+2 L'autorité communale peut percevoir un émolument lorsqu'elle rend une
 
-L'autorité communale peut percevoir un émolument lorsqu'elle rend une
 décision accordant ou refusant l'autorisation.
 Exceptions
 
@@ -360,13 +347,11 @@ Réserve
 
 Art. 23 1 Les prescriptions fédérales concernant le commerce itinérant et la
 durée du travail et du repos sont réservées.
-2
+2 Les prescriptions cantonales sur les jours fériés et le repos dominical le
 
-Les prescriptions cantonales sur les jours fériés et le repos dominical le
 sont également.
-3
+3 Les installations et les locaux doivent être conformes aux prescriptions de
 
-Les installations et les locaux doivent être conformes aux prescriptions de
 police des constructions, du feu et des denrées alimentaires, ainsi qu'aux
 normes d'hygiène.
 Surveillance
@@ -386,9 +371,8 @@ surveillance.
 
 S'agissant des foires, brocantes et marchés occasionnels, aucune
 publication au Journal officiel n'est nécessaire.
-3
+3 S'agissant des foires, brocantes et marchés à caractère répétitif (annuels,
 
-S'agissant des foires, brocantes et marchés à caractère répétitif (annuels,
 mensuels, hebdomadaires), la commune publie la requête une seule fois
 dans le Journal officiel en fixant un délai convenable d'opposition.
 Dispositions
@@ -410,13 +394,10 @@ de la police des marchés et les organes qui en sont chargés.
 Il n'est perçu d'autres émoluments que ceux prélevés pour l'usage du
 domaine public, sous réserve d'intervention de la police sanitaire, de la
 police routière ou de celle du feu.
+3 La vente de marchandises sur un fonds privé ne peut être limitée que pour
 
-3
-
-La vente de marchandises sur un fonds privé ne peut être limitée que pour
 des raisons de police sanitaire, de police du feu, de circulation et de
 voisinage; elle n'est pas soumise à émoluments.
-
 Marchandises
 restreintes ou
 exclues
@@ -430,7 +411,6 @@ La vente de viande et de champignons est soumise aux prescriptions
 spéciales de la police sanitaire; celle du gibier, de la volaille et du poisson
 est réglée par les prescriptions sur la chasse et la pêche.
 TITRE SIXIEME : Paris et jeux
-
 Appareils de jeu
 
 Art. 29 Sont interdits les automates et tous autres appareils grâce auxquels,
@@ -445,11 +425,9 @@ Art. 30 1 Pour l'organisation et le courtage de paris au totalisateur, à
 l'occasion de courses de chevaux, régates, rencontres de football et autres
 manifestations sportives, il est nécessaire de requérir une autorisation.
 Celle-ci n'est valable que pour une seule manifestation.
-2
+2 Le Gouvernement édicte les prescriptions relatives aux conditions à remplir
 
-Le Gouvernement édicte les prescriptions relatives aux conditions à remplir
 pour l'obtention de l'autorisation.
-
 3
 
 Le montant de l'émolument dû pour une autorisation est fixé dans un
@@ -485,15 +463,13 @@ l'autorisation. En cas d'inobservation du délai précité, elle prend les mesur
 qui s'imposent aux frais de l'intéressé ou lui retire l'autorisation. Les
 prescriptions en matière d'octroi des permis de construire sont applicables
 par analogie.
-2
+2 L'autorité de surveillance peut exiger la production des livres dans les cas
 
-L'autorité de surveillance peut exiger la production des livres dans les cas
 où la tenue de ceux-ci est prescrite en vertu de la présente loi et de ses
 dispositions d'exécution, ainsi que du droit fédéral. S'il s'avère qu'ils sont
 tenus d'une manière insuffisante, elle donne les instructions nécessaires.
-3
+3 Si l'exercice d'une activité économique soumise à autorisation implique la
 
-Si l'exercice d'une activité économique soumise à autorisation implique la
 menace d'intérêts protégés par l’article 5, alinéa 1, ou si l'exploitant commet
 de graves infractions aux prescriptions de la présente loi, l'autorité de
 surveillance peut prononcer la suspension provisoire et avec effet immédiat
@@ -503,7 +479,6 @@ rétablir une situation conforme à la loi.
 
 L'autorité de surveillance peut assortir ses décisions de la menace de
 peine prévue à l'article 292 du Code pénal suisse13).
-
 Secret de
 fonction
 
@@ -540,14 +515,12 @@ l’autorisation, un éventuel montant d'émolument éludé est dû.
 
 Procédure
 
-1
+1 Les dispositions du Code de procédure administrative 9)
 Art. 37
-Les dispositions du Code de procédure administrative9)
 s'appliquent aux oppositions et aux recours formés contre les décisions
 rendues à teneur de la présente loi ou de ses ordonnances d'exécution.
-2
+2 Lorsque ces décisions sont rendues dans le cadre d'une procédure d'octroi
 
-Lorsque ces décisions sont rendues dans le cadre d'une procédure d'octroi
 du permis de construire, elles peuvent faire l'objet d'une opposition et d'un
 recours conformément à la loi sur les constructions et l'aménagement du
 territoire8).
@@ -595,9 +568,8 @@ Art. 44 1 Les autorisations délivrées en vertu d'actes législatifs abrogés p
 la présente loi demeurent en vigueur pour la durée de validité prévue dans
 l'autorisation. La présente loi est applicable pour la révocation et le retrait de
 telles autorisations.
-2
+2 Le droit communal ne peut déroger aux heures d'ouverture des magasins
 
-Le droit communal ne peut déroger aux heures d'ouverture des magasins
 au sens de la présente loi.
 Ordonnance
 d'exécution
@@ -617,7 +589,7 @@ Art. 47 La présente loi est soumise au référendum facultatif.
 Entrée en
 vigueur
 
-Art. 48 Le Gouvernement fixe la date d'entrée en vigueur15) de la présente
+Art. 48 Le Gouvernement fixe la date d'entrée en vigueur 15) de la présente
 loi.
 Delémont, le 26 septembre 2007
 
@@ -634,46 +606,30 @@ Le secrétaire : Jean-Claude Montavon
 
 RSJU 101
 RS 101
-3)
-RS 943.1
-4)
-RS 221.214.1
-5)
-RS 220
-6)
-RS 514.54
-7)
-RS 221.218.2
-8)
-RSJU 701.1
-9)
-RSJU 175.1
-10)
-RS 822.11
-11)
-RS 822.112
-12)
-RSJU 176.21
-13)
-RS 311.0
-14)
-RSJU 271.1
-15)
-1er août 2008
-16)
-Abrogé par l'article 17, chiffre 7, de la loi d'introduction du Code de procédure civile
+3) RS 943.1
+4) RS 221.214.1
+5) RS 220
+6) RS 514.54
+7) RS 221.218.2
+8) RSJU 701.1
+9) RSJU 175.1
+10) RS 822.11
+11) RS 822.112
+12) RSJU 176.21
+13) RS 311.0
+14) RSJU 271.1
+15) 1er août 2008
+16) Abrogé par l'article 17, chiffre 7, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011(RSJU 271.1)
-17)
-Introduite par le ch. XVI de la loi du 29 février 2012 portant adaptation du droit cantonal
+17) Introduite par le ch. XVI de la loi du 29 février 2012 portant adaptation du droit cantonal
 à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin
 2012
-18)
-RS 210
-19)
-Introduit(e) par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août 2013
-20)
-Nouvelle teneur selon le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août
+18) RS 210
+19) Introduit(e) par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1 er août 2013
+20) Nouvelle teneur selon le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août
 2013
+21) Introduite par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1 er janvier 2014
+22) RS 935.91
 2)
 
 12
