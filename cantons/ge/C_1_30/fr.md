@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169694/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/169695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -147,10 +147,7 @@ Art. 21 Convention d’objectifs
 critères permettant de déterminer si ces objectifs ont été atteints. Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25.
 2 Ces éléments sont consignés dans une convention d’objectifs quadriennale qui comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son
 fonctionnement, les subventions d'investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat.
-3 La convention d’objectifs est soumise à la ratification du Grand Conseil sous forme de loi; celle-ci fixe pour la durée de la convention les montants inscrits à titre d’indemnités dans les
-budgets qui font l’objet de la loi annuelle sur les dépenses et les recettes. La loi ratifiant la convention d’objectifs constitue une loi spécifique au sens de l’article 25, alinéa 2, de la loi
-sur les indemnités et les aides financières, du 15 décembre 2005.
-4 En cas de changement important en cours de période, l’Etat et l’université conviennent d’un avenant selon la procédure des alinéas 2 et 3 ci-dessus.
+3 La convention d'objectifs et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et les aides financières, du 15 décembre 2005. (3)
 Art. 22 Immeubles et équipements
 L’université assume l’entretien des immeubles et équipements dont elle est propriétaire ou locataire, ou que l’Etat met à sa disposition, dans une perspective de développement durable.
 Art. 23 Planification et gestion
@@ -161,8 +158,10 @@ Conseil d’Etat. Le service d’audit interne est rattaché administrativement 
 4 Elle établit et publie en particulier les documents suivants, qui sont transmis pour information au Grand Conseil par l’intermédiaire du Conseil d’Etat :
 a) un plan stratégique à long terme, périodiquement actualisé;
 b) une évaluation extérieure périodique du plan stratégique à long terme et de la réalisation de la convention d’objectifs quadriennale;
-c) un budget inscrit dans un plan financier pluriannuel;
-d) un rapport annuel de gestion comprenant les comptes de l’exercice écoulé et le bilan financier ainsi que des informations sur la mise en œuvre de la convention d’objectifs.
+c) un budget inscrit dans un plan financier pluriannuel.
+5 Elle établit et remet au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation :
+a) les états financiers de l'année écoulée;
+b) le rapport de gestion de l'année écoulée, comprenant notamment des informations sur la mise en œuvre de la convention d'objectifs. (3)
 Art. 24 Modalités de la gestion financière
 1 L’université établit un règlement sur les finances de l’université approuvé par le Conseil d’Etat et conforme aux dispositions cantonales et fédérales sur la gestion administrative et
 financière applicables aux universités. La comptabilité englobe l’entier des fonds dont l’université dispose, y compris ceux mis à disposition de membres du personnel par des tiers. Les
@@ -270,8 +269,8 @@ Art. 32 Attributions
 de la politique universitaire et le fonctionnement de l’université.
 2 L’assemblée de l’université :
 a) désigne la rectrice ou le recteur proposé à la nomination par le Conseil d’Etat;
-
 b) peut proposer au Conseil d’Etat, 12 mois au moins avant son échéance, le renouvellement du mandat de la rectrice ou du recteur.
+
 3 Sur proposition du rectorat, l’assemblée de l’université :
 a) adopte le statut, en vue de l’approbation du Conseil d’Etat;
 b) donne son préavis sur le plan stratégique à long terme avant son adoption par le rectorat;
@@ -361,6 +360,7 @@ Art. 39 Faculté autonome de théologie protestante
 La loi concernant la fondation de la faculté autonome de théologie protestante, du 2 novembre 1927, est réservée.
 
 Section 8 Compétences réservées au Conseil d’Etat
+
 Art. 40 Attributions
 1 Le Conseil d’Etat nomme :
 a) la rectrice ou le recteur;
@@ -437,11 +437,14 @@ Entrée en vigueur
 
 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
+3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d
 
 31.08.2010
 01.01.2011
+04.10.2013
 
 31.08.2010
 01.01.2011
+01.01.2014
 
 Modifications :
