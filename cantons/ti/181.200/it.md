@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.200"
 title: "Legge sulla municipalizzazione dei servizi pubblici"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105755/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/105756/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20171"
 format: "pdf"
 ---
@@ -74,8 +74,6 @@ L’assemblea, rispettivamente il Consiglio comunale:
 
 Art. introdotto dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284.
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 638.
-
-1
 
 a)
 
@@ -155,8 +153,6 @@ Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982,13.
 Art. modificato dal DL 16.12.1991; in vigore dal 1. 3.1992 - BU 1992, 63.
 4
 
-2
-
 allestisce i regolamenti da sottoporre per l’approvazione al Consiglio comunale e approva le
 6
 tariffe.
@@ -235,8 +231,6 @@ Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; preced
 Art. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
 7
 
-3
-
 2. Le attribuzioni del Direttore saranno determinate dal regolamento o dal contratto di nomina.
 CAPO VIII
 Degli impiegati
@@ -310,8 +304,6 @@ Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modifica: BU
 1975, 97.
 
-4
-
 f)
 
 determinare le multe in caso di contravvenzione e le condizioni di revoca della concessione in
@@ -351,12 +343,14 @@ pubbliche o private, con o senza trasferimento di proprietà degli impianti.
 L’indennità così determinata potrà essere corretta qualora si verificassero rilevanti divergenze con
 le risultanze contabili. Dal valore così determinato sono infine deducibili i contributi di terzi per
 allacciamento.
-5Il riscatto della rete di distribuzione di energia elettrica potrà avvenire solo previo esame e
+4bisIl riscatto può essere chiesto quando sia trascorso un terzo della durata complessiva della
 18
-consenso del Consiglio di Stato, che dovrà determinarsi sulla modifica del comprensorio di rete.
+concessione, e sarà preceduto dal preavviso di due anni.
+5Il riscatto della rete di distribuzione di energia elettrica potrà avvenire solo previo esame e
 19
-6...
-20
+consenso del Consiglio di Stato, che dovrà determinarsi sulla modifica del comprensorio di rete.
+6...20
+21
 
 Art. 39
 I Comuni o Consorzi che fanno luogo al riscatto si intendono sostituiti nei contratti, oneri
@@ -365,22 +359,16 @@ il personale addetto al servizio stesso, purché i contratti siano stati stipula
 regolarmente assunto prima della denuncia del riscatto.
 Degli oneri e diritti derivanti da detti contratti sarà tenuto calcolo nella determinazione
 dell’indennità di riscatto.
-21
+22
 
 CAPITOLO XI
 Contestazioni e procedura
-22
+23
 
 Art. 40
 Le contestazioni tra utenti e azienda municipalizzata o concessionaria sono decise in
 via di reclamo dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al
 Tribunale amministrativo.
-23
-
-Art. 41
-Le contestazioni tra Comune e azienda concessionaria sono decise in via di reclamo
-dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
-amministrativo.
 
 15
 
@@ -392,39 +380,43 @@ Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 Art. modificato dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284; precedente modifica: BU
 1982, 13.
 18
-Cpv. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
+Cpv. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 19
-Cpv. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
+Cpv. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
 20
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Cpv. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
 21
-Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-22
-Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
-23
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-
-5
+22
+Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+23
+Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
 
 24
+
+Art. 41
+Le contestazioni tra Comune e azienda concessionaria sono decise in via di reclamo
+dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
+amministrativo.
+25
 
 Art. 42
 Per il resto sono applicabili le norme della legge di procedura per le cause
 amministrative.
-25
+26
 
 Art. 43
 L’indennità di riscatto è stabilita, giusta le norme di cui all’art. 38 di questa legge, dal
 Tribunale delle espropriazioni, riservato il ricorso al Tribunale amministrativo ai sensi della legge di
 espropriazione.
 CAPITOLO XII
-26
+27
 
 1I concessionari di reti elettriche possono far uso del suolo pubblico per ogni loro
 Art. 44
 necessità. I relativi interventi soggiacciono ad autorizzazione da parte del municipio.
 2Restano riservati eventuali permessi previsti da altre leggi.
-27
+28
 
 1Gli interventi dei concessionari di rete sono eseguiti a loro spese e secondo le regole
 Art. 45
@@ -435,7 +427,7 @@ altro.
 3La modifica delle linee o degli impianti del gestore, che dovesse essere richiesta dall’uso del
 suolo pubblico, dev’essere eseguita dal gestore a proprie spese. Resta riservata una diversa
 ripartizione per ragioni di equità.
-28
+29
 
 Art. 45a 1I proprietari e i gestori di rete sono responsabili di ogni danno cagionato dalla
 costruzione o dall’esercizio degli impianti elettrici.
@@ -443,13 +435,13 @@ costruzione o dall’esercizio degli impianti elettrici.
 assumono i costi di eventuali liti giudiziarie.
 Art. 45b
 
-29
+30
 
 ...
 
-30
-
 31
+
+32
 
 Art. 46
 La presente legge entra in vigore dopo trascorso il termine per l’esercizio del diritto di
@@ -463,21 +455,21 @@ Pubblicata nel BU 1908, 95
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 26
-Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
-1982, 13; BU 2009, 54.
+Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 27
 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
-1982, 13; BU 1998, 129; BU 2009, 54.
+1982, 13; BU 2009, 54.
 28
 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
-1982, 13; BU 2009, 54.
+1982, 13; BU 1998, 129; BU 2009, 54.
 29
+Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
+1982, 13; BU 2009, 54.
+30
 Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU 1999,
 284; BU 2009, 54.
-30
-Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 31
+Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+32
 Entrata in vigore: 21 febbraio 1908 - BU 1908, 95.
 25
-
-6
