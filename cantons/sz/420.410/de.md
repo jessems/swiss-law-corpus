@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "420.410"
-title: "Kantonale Verordnung zum Bundesgesetz über die Stromversorgung"
+title: "Einführungsgesetz zum Stromversorgungsgesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/86123/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17519"
 format: "pdf-layout"
 ---
 
-# Kantonale Verordnung zum Bundesgesetz über die Stromversorgung[^1]
+# Einführungsgesetz zum Stromversorgungsgesetz (EGzStromVG)[^1]
 
 (Vom 23. November 2011)
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Ausführung von Art. 30 Abs. 1 des Bundesgesetzes über die Stromversorgung vom 23. März 2007 (Stromversorgungsgesetz, StromVG)[^2], gestützt auf § 40 Bst. h der Kantonsverfassung[^3], nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung von Art. 30 Abs. 1 des Bundesgesetzes über die Stromversorgung vom 23. März 2007 (Stromversorgungsgesetz, StromVG)[^2], nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -82,13 +82,13 @@ Das Kantonsgebiet ist flächendeckend mit Netzgebieten für die Elektrizitätsve
 
 ###### § 7 Zuständigkeit
 
-Der Regierungsrat trifft die Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife im Sinne von Art. 14 Abs. 4 StromVG[^4]. Er hört vorgängig die betroffenen Kreise an.
+Der Regierungsrat trifft die Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife im Sinne von Art. 14 Abs. 4 StromVG[^3]. Er hört vorgängig die betroffenen Kreise an.
 
 # IV. Verfahrens-, Straf- und Schlussbestimmungen
 
 ###### § 8 Verfahrensbestimmungen
 
-Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege[^5].
+Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.[^4]
 
 ###### § 9 Strafbestimmungen
 
@@ -100,20 +100,17 @@ Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach
 
 <sup>4</sup> Das Verfahren richtet sich nach der Strafprozessordnung.
 
-###### § 10 Schlussbestimmungen
+###### § 10[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat ist mit dem Vollzug beauftragt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung[^6] unterstellt.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
-<sup>4</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
-
-[^1]: GS 23-19.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-19 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 734.7.
-[^3]: SRSZ 100.000.
-[^4]: SR 734.7.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 100.000.
-[^7]: In Kraft getreten am 1. Mai 2012 (Abl 2012 994).
+[^3]: SR 734.7.
+[^4]: SRSZ 234.110.
+[^5]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^6]: In Kraft getreten am 1. Mai 2012 (Abl 2012 994); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
