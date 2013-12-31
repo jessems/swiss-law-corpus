@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "215.111"
-title: "Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des Untergrundes"
+title: "Vollzugsverordnung zum Gesetz über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82184/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16673"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des Untergrundes[^1]
+# Vollzugsverordnung zum Gesetz über das Bergregal und die Nutzung des Untergrundes[^1]
 
 (Vom 30. Mai 2000)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 32 Abs. 2, 33 Abs. 3, 39 Abs. 3 und 46 der Verordnung über das Bergregal und die Nutzung des Untergrundes (VBNU),[^2]
+gestützt auf §§ 32 Abs. 2, 33 Abs. 3, 39 Abs. 3 und 46 des Gesetzes über das Bergregal und die Nutzung des Untergrundes vom 10. Februar 1999 (GBNU),[^2]
 
 beschliesst:
 
@@ -32,23 +32,23 @@ Diese Verordnung bestimmt die Zuständigkeiten der Behörden, legt den Ablauf un
 Der Regierungsrat:
 
 - a) übt die Oberaufsicht über die Verwaltung des Bergregals und des Untergrundes aus;
-- b) entscheidet über den Rückkauf einer Konzession (§ 20 VBNU);
-- c) erklärt, ob der Kanton das Heimfallsrecht (§ 21 VBNU) beanspruchen will.
+- b) entscheidet über den Rückkauf einer Konzession (§ 20 GBNU);
+- c) erklärt, ob der Kanton das Heimfallsrecht (§ 21 GBNU) beanspruchen will.
 
 ###### § 3[^3] Volkswirtschaftsdepartement
 
 Das Volkswirtschaftsdepartement:
 
-- a) erlässt kantonale Nutzungspläne (§ 31 VBNU);
-- b) erteilt die Rahmenkonzession (§ 35 VBNU).
+- a) erlässt kantonale Nutzungspläne (§ 31 GBNU);
+- b) erteilt die Rahmenkonzession (§ 35 GBNU).
 
 ###### § 4[^4] Amt für Raumentwicklung
 
 <sup>1</sup> Das Amt für Raumentwicklung:
 
 - a) erteilt die Konzession oder die Bewilligung für die Nutzung des Bergregals oder des Untergrundes;
-- b) erteilt das Enteignungsrecht (§ 11 VBNU);
-- c) ist Aufsichtsbehörde im Sinne von § 37 VBNU.
+- b) erteilt das Enteignungsrecht (§ 11 GBNU);
+- c) ist Aufsichtsbehörde im Sinne von § 37 GBNU.
 
 <sup>2</sup> Das Amt für Raumentwicklung ist im Übrigen in den weiteren Belangen zuständig, in denen nicht eine andere Instanz hiefür bezeichnet ist.
 
@@ -109,7 +109,7 @@ Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
 ###### § 10[^6] 3. Auflage und Publikation
 
-<sup>1</sup> Das Gesuch für die Nutzung des Bergregals oder des Untergrundes wird gleichzeitig und am gleichen Ort mit dem Nutzungsplanentwurf oder dem Baugesuch von der dafür zuständigen Behörde öffentlich aufgelegt. Die Auflagedauer richtet sich nach dem massgebenden Verfahren (§ 34 VBNU).
+<sup>1</sup> Das Gesuch für die Nutzung des Bergregals oder des Untergrundes wird gleichzeitig und am gleichen Ort mit dem Nutzungsplanentwurf oder dem Baugesuch von der dafür zuständigen Behörde öffentlich aufgelegt. Die Auflagedauer richtet sich nach dem massgebenden Verfahren (§ 34 GBNU).
 
 <sup>2</sup> Gleichzeitig mit der Publikation des Nutzungsplanentwurfes oder des Baugesuches wird die Auflage des Gesuchs für die Nutzung des Bergregals oder des Untergrundes gesondert im Amtsblatt publiziert. Diese Publikation muss auf die Einsprachemöglichkeit hinweisen und die zuständige Behörde bezeichnen, bei welcher eine allfällige Einsprache einzureichen ist.
 
@@ -119,7 +119,7 @@ Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
 <sup>1</sup> Gegen das Rahmenkonzessionsgesuch kann während der Auflagefrist bei der für den Erlass des Nutzungsplanes zuständigen Behörde Einsprache erhoben werden. Wird das Rahmenkonzessionsgesuch zusammen mit einem kantonalen Nutzungsplan aufgelegt, richtet sich die Einsprachebefugnis nach § 11 des Planungs- und Baugesetzes.[^8] Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des Planungs- und Baugesetzes.[^9]
 
-<sup>2</sup> Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege[^10] bei der für das massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche Einsprachen nach Massgabe der Schweizerischen Zivilprozessordnung[^11] beim zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
+<sup>2</sup> Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^10] bei der für das massgebende Verfahren zuständigen Behörde (§ 34 GBNU), privatrechtliche Einsprachen nach Massgabe der Schweizerischen Zivilprozessordnung[^11] beim zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
 
 <sup>3</sup> Die für die Erteilung der Rahmenkonzession, der Konzession oder der Bewilligung zuständige Behörde beurteilt öffentlich-rechtliche Einsprachen gegen das Gesuch für die Nutzung des Bergregals oder des Untergrundes, der Einzelrichter im summarischen Verfahren privatrechtliche Einsprachen gegen das Konzessions- oder Bewilligungsgesuch.
 
@@ -153,7 +153,7 @@ Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
 <sup>2</sup> Sämtliche Entscheide sind den Parteien gleichzeitig zuzustellen.
 
-<sup>3</sup> Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^17] Beschwerde erhoben werden.
+<sup>3</sup> Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^17] Beschwerde erhoben werden.
 
 ###### § 16 6. Publikation des Entscheides
 
@@ -182,10 +182,10 @@ Mit der Eröffnung ist die Erteilung der Rahmenkonzession oder der Konzession im
 
 <sup>3</sup> In der Konzession können zusätzlich folgende Punkte geregelt werden:
 
-- a) Wiederherstellungs- oder Sicherungsmassnahmen (§ 22 Abs. 2 VBNU);
-- b) Indexierung der wiederkehrenden Abgaben (§ 44 Abs. 2 VBNU);
-- c) Aufteilung der einmaligen Abgabe (§ 43 Abs. 2 VBNU);
-- d) Möglichkeit der periodischen Neufestsetzung der Ansätze für wiederkehrende Abgaben (§ 42 Abs. 3 VBNU).
+- a) Wiederherstellungs- oder Sicherungsmassnahmen (§ 22 Abs. 2 GBNU);
+- b) Indexierung der wiederkehrenden Abgaben (§ 44 Abs. 2 GBNU);
+- c) Aufteilung der einmaligen Abgabe (§ 43 Abs. 2 GBNU);
+- d) Möglichkeit der periodischen Neufestsetzung der Ansätze für wiederkehrende Abgaben (§ 42 Abs. 3 GBNU).
 
 ###### § 19 9. Bewilligung
 
@@ -201,7 +201,7 @@ Für die Festsetzung der Gebühren ist die Gebührenordnung für die Verwaltung 
 
 ###### § 21 2. Einmalige Abgabe
 
-Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43 Abs. 1 VBNU nach den Kriterien in § 42 VBNU fest.
+Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43 Abs. 1 GBNU nach den Kriterien in § 42 GBNU fest.
 
 ###### § 22 3. Wiederkehrende Abgabe
 
@@ -214,7 +214,7 @@ Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43
 | 4 % für die weiteren | 25 mio kW/h |
 | 5 % für die 125 mio kW/h übersteigende Jahresproduktion. |  |
 
-<sup>2</sup> Die Konzessionsbehörde legt die jährliche Konzessionsabgabe für die Nutzung von Kavernen und Stollen sowie andere Bauten und Anlagen im Rahmen von § 44 Abs. 2 VBNU nach den Kriterien in § 42 VBNU fest.
+<sup>2</sup> Die Konzessionsbehörde legt die jährliche Konzessionsabgabe für die Nutzung von Kavernen und Stollen sowie andere Bauten und Anlagen im Rahmen von § 44 Abs. 2 GBNU nach den Kriterien in § 42 GBNU fest.
 
 # V. Schluss- und Übergangsbestimmungen
 
@@ -230,7 +230,7 @@ Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-615 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19b) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131k).
+[^1]: GS 19-615 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19b), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131k) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 215.110.
 [^3]: Fassung vom 18. Juni 2008.
 [^4]: Fassung vom 18. Juni 2008.
@@ -249,4 +249,4 @@ Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43
 [^17]: SRSZ 234.110.
 [^18]: SRSZ 173.111.
 [^19]: Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
-[^20]: Abl 2000 851; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^20]: Abl 2000 851; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) in Kraft getreten.
