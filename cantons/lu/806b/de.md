@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806b"
 title: "Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/62053/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/62055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11726"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 806b
 Verordnung
 über die Ausübung der Akupunktur und anderer
 Methoden der Komplementärmedizin
-vom 16. Dezember 2008* (Stand 1. Dezember 2013)
+vom 16. Dezember 2008* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005 1,
@@ -45,18 +45,15 @@ SRL Nr. 800
 Nr. 806b
 
 2
-Einer Bewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen 3 bedarf,
-wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und
-gewerbsmässig ausüben will.
+Einer Bewilligung des Veterinärdienstes 3 bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
 
 §3
 
 Bewilligungsgesuch
+Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit beziehungsweise beim Veterinärdienst einzureichen. 4
 
 1
 
-Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit beziehungsweise bei der
-Dienststelle Lebensmittelkontrolle und Veterinärwesen einzureichen. 4
 2
 
 Dem Gesuch sind beizufügen:
@@ -66,38 +63,39 @@ b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des 
 c. die Unterlagen über eine genügende Berufshaftpflichtversicherung.
 Ausserdem ist die Praxisadresse anzugeben.
 3
-Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle
-und Veterinärwesen können weitere Unterlagen verlangen. 5
+
+Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst können weitere Unterlagen verlangen. 5
 
 §4
 
 Bewilligungsvoraussetzungen
-
-1
-
 Eine Bewilligung erhält, wer mindestens eine dreijährige Ausbildung in Akupunktur an
 Menschen oder Tieren mit einer Prüfung abgeschlossen hat.
+1
+
 2
+
 Ausbildung und Prüfung müssen sicherstellen, dass ein gutes Grundwissen, die Fähigkeit zur sorgfältigen Beratung und die notwendigen fachlichen Voraussetzungen für die
 Anwendung der Akupunktur vorliegen.
 3
+
 Die Ausbildung muss mindestens 1500 Stunden direkten Unterricht in Theorie und
 Praxis umfassen. Davon müssen für die Fächer Anatomie, Physiologie, Krankheitslehre
 und Hygiene mindestens 560 Stunden eingesetzt worden sein. Der Anteil der Akupunktur-Ausbildung muss mindestens 500 Stunden betragen. Die Mindestausbildung darf
 gesamthaft an höchstens drei Schulen erworben worden sein.
 4
-
 Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen
-vor, kann die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und Veterinärwesen ihn ganz oder teilweise an die Ausbildung anrechnen.
+vor, kann die Dienststelle Gesundheit beziehungsweise der Veterinärdienst ihn ganz
+oder teilweise an die Ausbildung anrechnen.
 
 2
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurden in
 den §§ 2, 4, 11 und 13 die Bezeichnungen «Kantonsarzt oder Kantonsärztin» und «Kantonsapotheker
 oder Kantonsapothekerin» durch «Dienststelle Gesundheit» ersetzt.
 3
-Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
-den §§ 2, 4, 11 und 13 die Bezeichnung «Kantonstierarzt oder Kantonstierärztin» durch «Dienststelle
-Lebensmittelkontrolle und Veterinärwesen» ersetzt.
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
+den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch
+«Veterinärdienst» ersetzt.
 4
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 5
@@ -261,8 +259,9 @@ Abgabe von Arzneimitteln
 1
 
 Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur
-Führung einer Privatapotheke der Dienststelle Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder
-tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
+Führung einer Privatapotheke der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen,
+die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und
+bei Hausbesuchen.
 2
 
 Die Bewilligung wird erteilt, wenn
@@ -278,6 +277,7 @@ der Komplementärmedizin abgegeben werden dürfen.
 Nr. 806b
 
 4
+
 Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen
 komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die
 angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und
@@ -285,6 +285,7 @@ angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und
 hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu
 erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und
 -verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
+
 5
 
 Für den Bewilligungsentzug, das Erlöschen der Bewilligung und die Publikation gelten
@@ -301,9 +302,8 @@ machen, mit der sie auf Tätigkeiten eines universitären Medizinalberufes oder 
 
 Berufsverbot
 
-Die Dienststelle Gesundheit beziehungsweise die Dienststelle Lebensmittelkontrolle und
-Veterinärwesen verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten,
-wenn diese Leib und Leben von Mensch oder Tier gefährden.
+Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von
+Mensch oder Tier gefährden.
 
 IV. Schlussbestimmungen
 § 14
