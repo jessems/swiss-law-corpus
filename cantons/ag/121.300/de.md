@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.300"
 title: "Gesetz über das Ortsbürgerrecht"
 lang: "de"
-version: "1994-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.300/versions/514/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.300/versions/1891/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Ortsbürgerrecht
 
 (OBüG)
 
-Vom 22.12.1992 (Stand 01.01.1994)
+Vom 22.12.1992 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -58,11 +58,13 @@ beschliesst:
 
 ###### § 8 Anwendung des Gesetzes über das Kantons- und Gemeindebürgerrecht
 
-<sup>1</sup> Die Bestimmungen des Gesetzes über das Kantons- und Gemeindebürgerrecht, die das Ehrenbürgerrecht, die Kinder und den Rechtsschutz betreffen gelten sinngemäss auch für das Ortsbürgerrecht.
+<sup>1</sup> Die Bestimmungen des Gesetzes über das Kantons- und das Gemeindebürgerrecht[^1], die das Ehrenbürgerrecht, die Kinder, die Bearbeitung und Bekanntgabe von Personendaten, die Begründungspflicht und den Rechtsschutz betreffen, gelten sinngemäss auch für das Ortsbürgerrecht. \*
+
+<sup>2</sup> Entscheide der Ortsbürgergemeindeversammlung über die Aufnahme in das Ortsbürgerrecht unterliegen keinem Referendum. \*
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind die §§ 21–25 des Gesetzes über das Bürgerrecht vom 29. Oktober 1940[^1] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind die §§ 21–25 des Gesetzes über das Bürgerrecht vom 29. Oktober 1940[^2] aufgehoben.
 
 ###### § 10 Publikation, Inkrafttreten
 
@@ -80,7 +82,7 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 6. Juni 1993.*
 
-*Inkrafttreten: 1. Januar 1994*[^2]
+*Inkrafttreten: 1. Januar 1994*[^3]
 
 Bd. 14 S. 514
 
@@ -89,12 +91,17 @@ Bd. 14 S. 514
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 22.12.1992 | 01.01.1994 | Erlass | Erstfassung | Bd. 14 S. 514 |
+| 12.03.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | 2013/7-04 |
+| 12.03.2013 | 01.01.2014 | § 8 Abs. 2 | eingefügt | 2013/7-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.12.1992 | 01.01.1994 | Erstfassung | Bd. 14 S. 514 |
+| § 8 Abs. 1 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-04 |
+| § 8 Abs. 2 | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-04 |
 
-[^1]: AGS Bd. 3 S. 40; Bd. 10 S. 202
-[^2]: RRB vom 8. Dezember 1993 (AGS Bd. 14 S. 516).
+[^1]: SAR 121.200
+[^2]: AGS Bd. 3 S. 40; Bd. 10 S. 202
+[^3]: RRB vom 8. Dezember 1993 (AGS Bd. 14 S. 516).
