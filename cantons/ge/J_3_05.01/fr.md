@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/176765/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/176766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -287,16 +287,27 @@ Art. 14(6) Versement des subsides aux assureurs
 4 L’assureur présente, avant le 31 mars de l’année suivante, le décompte annuel comprenant tous les subsides annoncés par le service jusqu’au 15 janvier de l’année suivante. (22)
 5 Le versement du solde des subsides aux assureurs n'est effectué par le service que si les subsides dont le remboursement est requis correspondent à ceux effectivement octroyés
 par le service. Dans le cas contraire, l'assureur restitue les subsides versés en trop.(22)
-Art. 14A(22) Annonces en matière de subsides
+Art. 14A(22) Données communiquées aux assureurs (24)
 1 Le service communique aux assureurs les informations concernant les bénéficiaires de subsides au moins une fois par mois.
 2 Dans le délai d’un mois à partir de cette annonce, l’assureur confirme au service l'enregistrement du subside ou les raisons pour lesquelles cet enregistrement n’est pas possible.
 3 Il communique dès que possible au service les changements importants concernant les assurés.
-Art. 14B(22) Données personnelles communiquées par les assureurs
-A la demande du service, l'assureur lui communique :
-a) l'effectif des nouveaux assurés;
-b) la liste des assurés dont la résiliation a été acceptée;
-c) l'effectif des assurés n'ayant pu changer d’assureur en raison du non-paiement des primes et des participations aux coûts;
-d) toute autre liste permettant au canton d'attribuer des subsides aux assurés.
+4 A la demande de l'assureur, le service communique une fois par année l'inventaire de ses décisions en matière de subsides. La communication intervient au cours du dernier trimestre
+et pour l'exercice en cours.(24)
+Art. 14B(24) Données personnelles communiquées par les assureurs
+1 Afin de pouvoir déterminer avec précision les rapports d’assurance et communiquer les subsides à l’assureur compétent en temps voulu, le service est autorisé à lui demander les
+données suivantes :
+a) l'effectif totaldes assurés;
+b) l’effectif des nouveaux assurés;
+c) la liste des assurés dont la résiliation a été acceptée;
+d) l’effectif des assurés pour lesquels la résiliation a été refusée;
+e) toute autre liste permettant au canton d'attribuer des subsides aux assurés.
+2 Les données transmises par les assureurs au service sont exclusivement utilisées aux fins visées à l’alinéa 1.
+3 Les données mentionnées à l’alinéa 1 sont communiquées au service en principe une fois par année dans le délai demandé.
+4 Lorsque l’affiliation de l’assuré n’est pas clairement connue, le service peut adresser une demande à l’ensemble des assureurs actifs dans le canton. L’assureur-maladie auprès
+duquel l’assuré est affilié doit fournir les renseignements demandés dans un délai maximum de 15 jours.
+Art. 14C(24) Communication des données
+Les données visées aux articles 14A et 14B, alinéas 1, lettre a, et 4, du présent règlement sont communiquées par le biais du réseau électronique prévu par la procédure uniforme mise
+en place dans le cadre de l’article 65, alinéa 2, de la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 
 Chapitre IV(7) Voies de droit et assistance juridique gratuite
 Art. 15(12) Procédure d'opposition
@@ -412,6 +423,10 @@ Entrée en vigueur
 
 01.11.2012
 
+27.11.2013
+
+01.01.2014
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -446,3 +461,4 @@ n.t. : 7/1, 8, 8A, 11A/1, 11A/2, 11A/5, 13/2, 14/1, 14/2;
 a. : 9
 23. n. : (d.: 11A-11B >> 11B-11C) 11A;
 n.t. : 8A/d, 11B (note)
+24. n. : 14A/4, 14C; n.t. : 14A (note), 14B
