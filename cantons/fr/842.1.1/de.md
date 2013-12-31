@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19431/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/19432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -169,9 +169,9 @@ Art. 11
 
 Hilfe an die Versicherten
 a) Voraussetzungen
-1 Die Versicherten in wirtschaftlich bescheidenen Verhältnissen können
-dem Gemeinderat ein Gesuch um Prämienverbilligung unterbreiten. Dieser
-leitet das Gesuch mit seiner Stellungnahme an die AHV-Kasse weiter.
+1 Die Versicherten in wirtschaftlich bescheidenen Verhältnissen können der
+AHV-Kasse ein Gesuch um Prämienverbilligung unterbreiten.
+
 3
 
 Krankenversicherung – G
@@ -181,23 +181,32 @@ Krankenversicherung – G
 Für unterhaltsberechtigte Personen wie Minderjährige, Lehrlinge und
 Studierende wird das Gesuch im Namen der Eltern oder des gesetzlichen
 Vertreters unterbreitet.
-3 Bei Personen, die in einer Gemeinschaft leben (Wohngemeinschaft,
-Ordensgemeinschaft usw.), werden das Einkommen und das Vermögen
-jedes Mitglieds der Gemeinschaft und gegebenenfalls das Einkommen und
-das Vermögen der Gemeinschaft berücksichtigt.
+
 2
 
+3…
+
+Die AHV-Kasse öffnet den Gemeinden und den betroffenen
+Kantonsbehörden über ein Abrufverfahren den Zugang zu den Daten der
+Bezüger von Prämienverbilligungen. Der Antrag muss dienstlich begründet
+sein, und bei der Bearbeitung der Personendaten müssen die Grundsätze der
+Gesetzgebung über den Datenschutz eingehalten werden.
+
+4
+
 Art. 12
-
 b) Anspruchsberechtigte
-
 Als Versicherte in wirtschaftlich bescheidenen Verhältnissen gelten
 Personen, deren anrechenbares Einkommen die vom Staatsrat festgesetzten
 Grenzen nicht erreicht.
 Art. 13
-c) Ausnahme
-Keinen Anspruch auf Prämienverbilligung haben Personen, deren BruttoEinkommen oder -Vermögenswerte die vom Staatsrat festgesetzten Beträge
-überschreiten.
+
+c) Ausnahmen
+
+Keinen Anspruch auf Prämienverbilligungen haben:
+a) Personen, deren Bruttoeinkommen oder deren Bruttovermögenswerte
+die vom Staatsrat festgesetzten Beträge überschreiten;
+b) Personen, die von Amtes wegen steuerlich veranlagt wurden.
 Art. 14
 d) Berechnung des Einkommens
 1 Das anrechenbare Einkommen, das Brutto-Einkommen und die BruttoVermögenswerte werden aufgrund der Kriterien berechnet, die sich aus der
@@ -213,20 +222,15 @@ c) Höhe der Prämienverbilligung
 
 1 Die Prämienverbilligung wird in Prozenten einer von den Versicherern im
 
-Durchschnitt erhobenen Prämie und nach einer vom Staatsrat festgelegten
-Abstufung berechnet. Sie darf nicht höher sein als 100 % der Nettoprämie
-der versicherten Person für die Grundversicherung.
-2 Die Bezüger von Ergänzungsleistungen zur AHV und IV haben Anspruch
-auf eine Prämienverbilligung in voller Höhe der Nettoprämie für die
-Grundversicherung.
+Durchschnitt erhobenen Prämie berechnet. Sie darf nicht höher sein als
+100 % der Nettoprämie der versicherten Person für die Grundversicherung.
+2 Der Staatsrat bestimmt den Durchschnitt der massgebenden Prämien für
+die Berechnung der Verbilligungen und legt deren Abstufung fest.
 Art. 16
 
 Entscheid und Zahlung
 
 1 Die AHV-Kasse entscheidet über die Prämienverbilligung.
-2 In Ergänzung zum Bundesrecht kann der Staatsrat die Einzelheiten der
-
-Zahlung der Prämienverbilligung an die Versicherer regeln.
 
 4
 
@@ -234,9 +238,13 @@ Krankenversicherung – G
 
 842.1.1
 
+2 In Ergänzung zum Bundesrecht kann der Staatsrat die Einzelheiten der
+
+Zahlung der Prämienverbilligung an die Versicherer regeln.
+
 Art. 17
 Beginn und Ende der Anspruchsberechtigung
-1 Der Staatsrat setzt Beginn und Ende des Anspruchs auf die
+Der Staatsrat setzt Beginn und Ende des Anspruchs auf die
 Prämienverbilligung fest.
 2 Der Staatsrat sorgt für die Information der Öffentlichkeit und ihre
 Koordination zwischen seinen Diensten und den Gemeinden.
@@ -245,6 +253,8 @@ Verzeichnis der Steuerpflichtigen zur Verfügung, die möglicherweise
 Anspruch auf eine Prämienverbilligung haben.
 4 Die AHV-Kasse schickt den möglichen Anspruchsberechtigten das
 Gesuchsformular für die Prämienverbilligung.
+1
+
 Art. 18
 
 Verwaltungskosten
@@ -265,19 +275,36 @@ werden. Die Verjährungsfrist beträgt fünf Jahre ab dem Datum der
 Überweisung.
 Art. 21
 Auskünfte
-1 Die Gemeinden und die Dienste der kantonalen Verwaltung erteilen die
-nötigen Informationen kostenlos.
+1 Die Versicherer, die Gemeinden und die Dienststellen der kantonalen
+Verwaltung erteilen die nötigen Informationen kostenlos. Bei der
+Bearbeitung der Personendaten und deren Übermittlung müssen die
+Grundsätze der Gesetzgebung über den Datenschutz, namentlich das
+Verhältnismässigkeitsprinzip, eingehalten werden.
 2 Die AHV-Kasse kann über ein Abrufverfahren bei der Kantonalen
 Steuerverwaltung die zur Berechnung des massgeblichen Einkommens
 erforderlichen Daten über die Einkommens- und Vermögensverhältnisse
 der Gesuchsteller einholen. Dabei müssen die Vorschriften aus der
 Gesetzgebung über den Datenschutz eingehalten werden.
-
 5
 
 Krankenversicherung – G
 
 842.1.1
+
+Das zuständige kantonale Organ für den Datenaustausch mit den
+Versicherern gemäss Artikel 65 Abs. 2 KVG ist die AHV-Kasse.
+4 Auf Verlangen der AHV-Kasse teilen die Versicherer ihr die Daten aller
+ihrer freiburgischen Versicherten (namentlich mit den Meldungen «Anfrage
+Versicherungsverhältnis»
+und
+«Versichertenbestand»)
+gemäss
+Bundesgesetzgebung mit. Die AHV-Kasse kann den Versicherern auf
+Anfrage ebenfalls den gesamten Verfügungsbestand (Meldung
+«Verfügungsbestand») übermitteln.
+5 Der Staatsrat setzt die Frist fest, innert der die Versicherer die
+Jahresrechnung für die Prämienverbilligungen vorlegen müssen.
+3
 
 3. KAPITEL
 Rechtsmittel
@@ -291,9 +318,7 @@ Sozialversicherungsrechts zuständig. Unter Vorbehalt der Bestimmungen
 des Bundesrechts richtet sich das Verfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
 Art. 23
-
 Schiedsgericht
-
 Das Schiedsgericht ist für die Streitigkeiten nach Artikel 89 des
 Bundesgesetzes über die Krankenversicherung und Artikel 57 des
 Bundesgesetzes über die Unfallversicherung zuständig. Seine Organisation
@@ -313,6 +338,13 @@ Art. 25
 b) der Gemeinden und der Sozialdienste
 
 …
+
+6
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 25a c) der Direktion
 Die Entscheide der Direktion gemäss den Artikeln 4 Abs. 4 und 25 Abs. 1
 dieses Gesetzes können mit Beschwerde beim Kantonsgericht angefochten
@@ -322,13 +354,6 @@ Art. 25b
 Beschwerdebefugnis der Gemeinden
 
 …
-
-6
-
-Krankenversicherung – G
-
-842.1.1
-
 4. KAPITEL
 Kantonales Schiedsgericht
 Art. 26
@@ -350,19 +375,32 @@ entscheidet der Präsident.
 4 Der Sitz des Schiedsgerichts ist derjenige des Kantonsgerichts.
 
 Art. 27
+
 Sekretariat
+
 Das Sekretariat des Schiedsgerichts wird von der Gerichtsschreiberei des
 Kantonsgerichts geführt.
 Art. 28
+
 Verfahren
-1 Das Schiedsgericht wird mit einer verwaltungsrechtlichen Klage
+
+Das Schiedsgericht wird mit einer verwaltungsrechtlichen Klage
 angerufen.
 2 Das Verfahren richtet sich, unter Vorbehalt der nachfolgenden
 Bestimmungen, nach dem Gesetz über die Verwaltungsrechtspflege.
+1
+
 Art. 29
 a) Schlichtungsbegehren
 1 Das Begehren samt den nötigen Schriftstücken ist in zwei Exemplaren bei
 der Gerichtsschreiberei des Kantonsgerichts einzureichen.
+
+7
+
+Krankenversicherung – G
+
+842.1.1
+
 2 Begehren und Antwort müssen enthalten:
 
 a) den Wortlauf des Begehrens;
@@ -372,21 +410,11 @@ c) die Beweismittel.
 
 einer Vereinbarung vorgesehenes Schlichtungsorgan unternommen worden
 ist.
-
-7
-
-Krankenversicherung – G
-
-842.1.1
-
 4 Der Präsident stellt der Gegenpartei sofort ein Exemplar des Begehrens zu
-
 und setzt ihr eine kurze Frist zur Einreichung der Antwort und der
 Schriftstücke, auf die sie sich stützen will.
 Art. 30
-
 b) Bezeichnung des Schiedsrichters
-
 Sobald der Austausch der Schriften abgeschlossen ist, fordert der
 Präsident die Parteien auf, ihre Schiedsrichter innert einer Verwirkungsfrist
 zu bezeichnen.
@@ -416,6 +444,12 @@ e) Verhandlung
 das Begehren unverzüglich.
 2 Das Verfahren muss einfach und rasch sein.
 
+8
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 34
 f) Urteil
 1 Wird das Urteil nicht auf der Stelle gefällt, so muss es innerhalb von 30
@@ -428,13 +462,7 @@ g) Säumnis
 
 Bleibt eine Partei oder bleiben beide Parteien aus, so instruiert das
 Schiedsgericht das Begehren.
-8
-
-Krankenversicherung – G
-
 Art. 36
-
-842.1.1
 
 h) Wiedereinsetzung
 
@@ -456,11 +484,15 @@ a) das Gesetz vom 11. Mai 1982 über die Krankenversicherung (SGF
 b) das Gesetz vom 28. November 1973 betreffend das Schiedsgericht in
 Sachen Kranken- und Unfallversicherung (SGF 842.1.8).
 Art. 39
-
 Inkrafttreten
-
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
 Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 19.3.1996).
 
 9
+
+Krankenversicherung – G
+
+842.1.1
+
+10
