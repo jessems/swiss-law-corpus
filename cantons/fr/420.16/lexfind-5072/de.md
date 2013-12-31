@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.16"
 title: "Verordnung über die Gebühren und Entschädigungen in der Berufsbildung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/22230/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/22232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5072"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ vom 2. Juli 2012
 
 über die Gebühren und Entschädigungen in der
 Berufsbildung (GEBV)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 22. Juni 2006 über die
 Beiträge an die Ausbildungskosten in der beruflichen Grundbildung
@@ -27,15 +28,12 @@ auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
 Art. 1
-
 Kursgebühren in der beruflichen Grundbildung
-
 1 Für den Besuch des Unterrichts im Rahmen der beruflichen Grundbildung
-
 werden folgende Kursgebühren verlangt:
-a) 275 Franken pro Schuljahr für Personen, die die Ausbildung in
+a) 375 Franken pro Schuljahr für Personen, die die Ausbildung in
 beruflicher Praxis vollzeitlich im schulischen System besuchen;
-b) 275
+b) 375
 Franken
 pro
 Schuljahr
@@ -44,24 +42,32 @@ Personen,
 die
 den
 Berufsmaturitätsunterricht vollzeitlich besuchen;
-c) 275 Franken für Personen, die den Berufsmaturitätsunterricht
+c) 375 Franken für Personen, die den Berufsmaturitätsunterricht
 berufsbegleitend besuchen. Der Betrag wird gleichmässig auf die
 Anzahl Schuljahre aufgeteilt;
-d) 130 Franken pro Schuljahr für jede wöchentliche Unterrichtseinheit für
+d) 150 Franken pro Schuljahr für jede wöchentliche Unterrichtseinheit für
 Personen, die die berufliche Grundbildung im Sinne der Artikel 31 und
 32 der Bundesverordnung vom 13. November 2003 über die
 Berufsbildung (BBV) besuchen, und für Personen, die ein Schuljahr
-ohne Lehrvertrag wiederholen.
-2 Beginnt die berufliche Grundbildung im Laufe des zweiten Semesters, so
-wird die Jahresgebühr um die Hälfte reduziert.
+ohne Lehrvertrag wiederholen;
+
 1
 
 Berufsbildung, Gebühren und Entschädigungen – V
 
 420.16
 
+e) 75 Franken pro Bildungsmodul mit einer Dauer von höchstens 20
+Unterrichtseinheiten für Personen, die den Berufsschulunterricht in
+modularer Form besuchen;
+f) 150 Franken pro Bildungsmodul mit einer Dauer von 21 bis 40
+Unterrichtseinheiten für Personen, die den Berufsschulunterricht in
+modularer Form besuchen;
+g) 4 Franken pro Unterrichtseinheit für alle besonderen Fälle, die unter
+den Buchstaben a bis f nicht vorgesehen sind.
+2 Beginnt die berufliche Grundbildung im Laufe des zweiten Semesters, so
+wird die Jahresgebühr um die Hälfte reduziert.
 3 Wird die berufliche Grundbildung abgebrochen, so wird die Kursgebühr
-
 nicht zurückerstattet.
 4 Personen, die zu einer schulischen Ausbildung im Kanton Freiburg ohne
 entsprechende Bewilligung ihres Wohnsitzkantons zugelassen werden, da
@@ -91,10 +97,17 @@ Art. 3
 Gebühr für die Ausbildung als Kostümschneiderin oder
 Kostümschneider
 Die Kursgebühr für die berufsorientierte Weiterbildung als
-Kostümschneiderin oder Kostümschneider beträgt 2200 Franken pro
-Bildungszyklus, beziehungsweise 275 Franken pro Modul, einschliesslich
+Kostümschneiderin oder Kostümschneider beträgt 3000 Franken pro
+Bildungszyklus, beziehungsweise 375 Franken pro Modul, einschliesslich
 des Qualifikationsverfahrens.
+
+2
+
+Berufsbildung, Gebühren und Entschädigungen – V
+
 Art. 4
+
+420.16
 
 Gebühren für die Qualifikationsverfahren
 
@@ -108,18 +121,12 @@ eines EFZ zur Berufsmaturitätsprüfung anmelden
 c) für Personen, die die Maturitätsprüfung oder die
 Lehrabschlussprüfung wiederholen und nicht mehr unter
 Lehrvertrag stehen
+Art. 5
 
 320.–
 250.–
+
 170.–
-
-2
-
-Berufsbildung, Gebühren und Entschädigungen – V
-
-Art. 5
-
-420.16
 
 Gebühren für Duplikate
 
@@ -128,22 +135,19 @@ Fr.
 
 a) Duplikat eines verliehenen Titels einschliesslich des
 Notenzeugnisses
-
-50.–
-
 b) Duplikat des Notenzeugnisses
 
+50.–
 30.–
 
 Art. 6
 
 Gebühren für die Ausbildung der Berufsbildnerinnen und
 Berufsbildner im Betrieb
-Die Gebühr für das didaktische Material zu den Kursen
+1 Die Gebühr für das didaktische Material zu den Kursen für
 Berufsbildnerinnen und Berufsbilder im Betrieb beträgt 150 Franken.
-
-für
-
+2 Die Gebühr wird nicht zurückerstattet, wenn die Anmeldung weniger als
+zehn Tage vor Kursbeginn annulliert wird.
 Art. 7
 
 Reisekostenentschädigung im Rahmen der beruflichen
@@ -158,129 +162,80 @@ Fr./Schuljahr
 
 a) Entschädigungen der Kategorie 1
 (Fahrdauer: bis 59 Minuten)
-–
-
-für einen Unterrichtstag pro Woche
+– für einen Unterrichtstag pro Woche
+– für eineinhalb bis zwei Unterrichtstage pro Woche
 
 470.–
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
 850.–
-
-– für drei bis fünf Unterrichtstage pro Woche
-b) Entschädigungen der Kategorie 2
-(Fahrdauer: von 60 bis 89 Minuten)
-
-1 225.–
-
-–
-
-für einen Unterrichtstag pro Woche
-
-485.–
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
-870.–
-
-– für drei bis fünf Unterrichtstage pro Woche
-c) Entschädigungen der Kategorie 3
-(Fahrdauer: von 90 bis 119 Minuten)
-
-1 260.–
-
-–
-
-für einen Unterrichtstag pro Woche
-
-525.–
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
-940.–
-
-–
-
-für drei bis fünf Unterrichtstage pro Woche
-
-1 360.–
 3
 
 Berufsbildung, Gebühren und Entschädigungen – V
 
 420.16
 
+– für drei bis fünf Unterrichtstage pro Woche
+1 225.–
+b) Entschädigungen der Kategorie 2
+(Fahrdauer: von 60 bis 89 Minuten)
+– für einen Unterrichtstag pro Woche
+485.–
+– für eineinhalb bis zwei Unterrichtstage pro Woche
+870.–
+– für drei bis fünf Unterrichtstage pro Woche
+1 260.–
+c) Entschädigungen der Kategorie 3
+(Fahrdauer: von 90 bis 119 Minuten)
+– für einen Unterrichtstag pro Woche
+525.–
+– für eineinhalb bis zwei Unterrichtstage pro Woche
+940.–
+– für drei bis fünf Unterrichtstage pro Woche
+1 360.–
 d) Entschädigungen der Kategorie 4
 (Fahrdauer: von 120 bis 149 Minuten)
-–
-
-für einen Unterrichtstag pro Woche
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
+– für einen Unterrichtstag pro Woche
+575.–
+– für eineinhalb bis zwei Unterrichtstage pro Woche
+1 030.–
 – für drei bis fünf Unterrichtstage pro Woche
+1 490.–
 e) Entschädigungen der Kategorie 5
 (Fahrdauer: ab 150 Minuten)
-–
-
-für einen Unterrichtstag pro Woche
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
+– für einen Unterrichtstag pro Woche
+600.–
+– für eineinhalb bis zwei Unterrichtstage pro Woche
+1 080.–
 – für drei bis fünf Unterrichtstage pro Woche
+1 560.–
 f) Ergänzende Entschädigung der Kategorie 5
 für Unterkunfts- und Verpflegungskosten
 (einschliesslich Frühstück und Abendessen):
-
-575.–
-1 030.–
-1 490.–
-
-600.–
-1 080.–
-1 560.–
-
-–
-
-für einen Unterrichtstag pro Woche
-
-–
-
-für eineinhalb bis zwei Unterrichtstage pro Woche
-
-1 000.–
-
+– für einen Unterrichtstag pro Woche
 400.–
-
-–
-
-für drei bis fünf Unterrichtstage pro Woche
-
+– für eineinhalb bis zwei Unterrichtstage pro Woche
+1 000.–
+– für drei bis fünf Unterrichtstage pro Woche
 1 400.–
-
 2 Die Pauschalentschädigung der Kategorie 1 für einen Unterrichtstag pro
-
-Woche gilt auch für lernende Detailhandelsassistentinnen
-Detailhandelsassistenten und Detailhandelsfachpersonen, die
+Woche gilt auch für lernende Detailhandelsassistentinnen und
+Detailhandelsassistenten und Detailhandelsfachpersonen, die die
 allgemeine Branchenkunde ausserhalb des Kantons besuchen.
+3 Das Amt für Berufsbildung (das Amt) kann die Höhe dieser
+Entschädigungen je nach finanziellen Möglichkeiten des Staats senken.
 
-und
-die
+4
+
+Berufsbildung, Gebühren und Entschädigungen – V
 
 Art. 8
+
+420.16
+
 Auszahlung und Modalitäten der Reisekostenentschädigung
-1 Die Reisekostenentschädigung wird der lernenden Person oder ihrer
+
+1
+
+Die Reisekostenentschädigung wird der lernenden Person oder ihrer
 gesetzlichen Vertreterin oder ihrem gesetzlichen Vertreter ausgezahlt, wenn
 folgende zwei Bedingungen erfüllt sind:
 a) Die lernende Person verfügt am 15. November des Bezugsjahres über
@@ -290,15 +245,7 @@ Lernende) oder Bst. e (minderjährige Lernende) BFSV im Kanton
 Freiburg wohnhaft.
 2 Wird der Lehrvertrag nach dem oben erwähnten Datum aufgelöst, so wird
 dennoch der gesamte jährliche Pauschalbetrag ausgezahlt.
-3 Das Amt für Berufsbildung (das Amt) stellt Weisungen über die
-Reisekostenentschädigungen auf.
-
-4
-
-Berufsbildung, Gebühren und Entschädigungen – V
-
-420.16
-
+3 Das Amt stellt Weisungen über die Reisekostenentschädigungen auf.
 Art. 9
 Entschädigungen für überbetriebliche Kurse
 1 Für die Entschädigungen für den Besuch der überbetrieblichen Kurse gilt
@@ -329,15 +276,22 @@ Weiterbildungskurse eine Entschädigung von höchstens 120 Franken pro
 Übernachtung ausgezahlt.
 Art. 11
 
-Entschädigung für die Leistungen der Expertinnen und
-Experten (Art. 55 ff. BBiR)
+Entschädigungen für die Leistungen der Expertinnen und
+Experten sowie der Kursleiterinnen und Kursleiter
 1 Die Leistungen der Expertinnen und Experten im Rahmen der
 Qualifikationsverfahren werden wie folgt entschädigt:
-a) 35 Franken pro Stunde bis höchstens 280 Franken pro Tag für
+a) 36 Franken pro Stunde bis höchstens 288 Franken pro Tag für
 Vorbereitungs-, Expertise- und Korrekturarbeiten;
-b) 17.50 Franken pro Stunde bis höchstens 140 Franken pro Tag für eine
+
+5
+
+Berufsbildung, Gebühren und Entschädigungen – V
+
+420.16
+
+b) 18 Franken pro Stunde bis höchstens 144 Franken pro Tag für eine
 Aufsichtstätigkeit;
-c) 35 Franken pro Stunde bis höchstens 280 Franken pro Tag für alle
+c) 36 Franken pro Stunde bis höchstens 288 Franken pro Tag für alle
 Tätigkeiten im Rahmen eines anderen Auftrags.
 2 Bei bestimmten Ausbildungen stellt das Amt eine Übersichtstabelle der
 Tarife für Vorbereitungs-, Expertise- und Korrekturarbeiten auf. Diese
@@ -348,13 +302,12 @@ Gesetzgebung über das Staatspersonal. Die Expertinnen und Experten, die
 gleichzeitig zum Lehrkörper gehören, haben keinen Anspruch auf diese
 Entschädigungen, wenn das Qualifikationsverfahren in ihre Unterrichtszeit
 fällt.
-
-5
-
-Berufsbildung, Gebühren und Entschädigungen – V
-
-420.16
-
+4 Eine Entschädigung von höchstens 120 Franken pro Übernachtung wird
+den Expertinnen und Experten ausgezahlt, die aus organisatorischen
+Gründen zwischen zwei Prüfungstagen nicht nach Hause gehen können.
+5 Eine Entschädigung von 120 Franken pro Lektion wird den Leiterinnen
+und Leitern von Kursen für Berufsbildnerinnen und Berufsbildner im
+Betrieb ausgezahlt.
 Art. 12
 
 Entschädigungen für den Besuch von berufsorientierten
@@ -381,15 +334,32 @@ Art. 13
 
 Entschädigung für die Leistungen der
 Lehraufsichtskommissionen (Art. 47 BBiR)
-Die Leistungen der Lehraufsichtskommissionen und ihrer Mitglieder
-werden wie folgt entschädigt:
-a) 60 Franken pro Stellungnahme zur Erteilung einer Bildungsbewilligung
-und für die Aufgaben, die damit verbunden sind;
-b) 120 Franken pro Stellungnahme zur Genehmigung von Lehrverträgen
-und für die Aufgaben, die damit verbunden sind;
-c) 60 Franken für jedes betroffene Kommissionsmitglied pro
-Kommissionssitzung oder pro Besuch der Lehrvertragsparteien im
-Auftrag des Amts.
+1 Die Leistungen der Lehraufsichtskommissionen werden gestützt auf die
+Statistik der Lernenden mit Lehrvertrag am 15. November des laufenden
+Jahres wie folgt entschädigt:
+
+6
+
+Berufsbildung, Gebühren und Entschädigungen – V
+
+420.16
+
+a) 180 Franken pro lernende Person für Lehraufsichtskommissionen, die
+mindestens 85 % aller Lernenden im betreffenden Beruf im ersten
+Lehrjahr besuchen;
+b) 100 Franken pro lernende Person für Lehraufsichtskommissionen, die
+51 bis 84 % aller Lernenden im betreffenden Beruf im ersten Lehrjahr
+besuchen;
+c) 50 Franken pro lernende Person für Lehraufsichtskommissionen, die 0
+bis 50 % aller Lernenden im betreffenden Beruf im ersten Lehrjahr
+besuchen.
+2 Jedes Mitglied einer Lehraufsichtskommission hat Anspruch auf eine
+Entschädigung von:
+a) 60 Franken pro Kommissionssitzung im Auftrag des Amts;
+b) 60 Franken pro Besuch, der im Rahmen des Verfahrens zur Erteilung
+einer Bildungsbewilligung im Auftrag des Amts durchgeführt wird;
+c) 36 Franken pro Stunde, höchstens aber 288 Franken pro Tag für alle
+besonderen Aufträge, die im Stundentarif entschädigt werden müssen.
 Art. 14
 
 Rückerstattung und Überprüfung der Gebühren und
@@ -399,26 +369,17 @@ und anderslautende Bestimmungen dieses Reglements bleiben vorbehalten.
 2 Die Höhe der Gebühren und Entschädigungen werden namentlich im
 Rahmen der Voranschlagsverfahren periodisch überprüft.
 Art. 15
+
 Sozialversicherungsbeiträge
-Auf
-den
-Entschädigungen
-nach
-Artikel
-12
-werden
+
+Auf den Entschädigungen nach Artikel 11 Abs. 1, 2 und 5 werden
 Sozialversicherungsbeiträge erhoben, ausser bei Personen, die im
 betreffenden Beruf von der Ausgleichskasse als Selbstständigerwerbende
 eingestuft werden.
-
-6
-
-Berufsbildung, Gebühren und Entschädigungen – V
-
-420.16
-
 Art. 16
+
 Aufhebung bisherigen Rechts
+
 Die Verordnung vom 15. März 2004 über die Schulgelder und
 Ausbildungskosten in der Berufslehre (SGF 420.15) wird aufgehoben.
 Art. 17
