@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.1"
 title: "Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/634.1-070.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/634.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22094"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,7 +22,7 @@ Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundesst
 
 <sup>2</sup> Im Kalenderjahr 1999 ist eine nach Art. 40 und 42 ff. DBG[^2] ausgefüllte Steuererklärung einzureichen. Es finden jedoch die Abzüge und Tarife nach Art. 208 ff. DBG[^2] Anwendung.
 
-<sup>3</sup> Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG[^2] werden von den für die Steuerperioden 1999 und 2000 zu Grunde gelegten steuerbaren Einkommen abgezogen.
+<sup>3</sup> Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG[^2] werden von den für die Steuerperioden 1999 und 2000 zugrunde gelegten steuerbaren Einkommen abgezogen.
 
 # B. Behörden
 
@@ -38,12 +38,12 @@ Der Vollzug des Bundesgesetzes über die direkte Bundessteuer wird den folgenden
 
 - a. dem Steueramt und seinen Fachstäben, Divisionen und Dienstabteilungen,
 - b. den Gemeindesteuerämtern,
-- c. den Steuerrekurskommissionen,
+- c. [^4] dem Steuerrekursgericht,
 - d. dem Verwaltungsgericht.
 
-###### § 4[^3] Organisation und Verfahren
+###### § 4[^4] Organisation und Verfahren
 
-Soweit Organisation und Verfahren nicht bundesrechtlich geregelt sind, sind die Bestimmungen des kantonalen Rechts über die Organisation des Steueramtes, der Gemeindesteuerämter, der Steuerrekurskommissionen und des Verwaltungsgerichts sowie über das Verfahren vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
+Soweit Organisation und Verfahren nicht bundesrechtlich geregelt sind, sind die Bestimmungen des kantonalen Rechts über die Organisation des Steueramtes, der Gemeindesteuerämter, des Steuerrekursgerichts und des Verwaltungsgerichts sowie über das Verfahren vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
 
 ## II. Steueramt
 
@@ -56,7 +56,7 @@ Soweit Organisation und Verfahren nicht bundesrechtlich geregelt sind, sind die 
 - c. der Erlass der für die Durchführung der Steuer erforderlichen Anweisungen,
 - d. die Orientierung der Steuerbehörden über Gesetzgebung und Rechtsprechung zur direkten Bundessteuer.
 
-<sup>2</sup> Die Geschäftsleitung kann Aufgaben auf die Fachstäbe und die Dienstabteilung Inspektorat übertragen.[^4]
+<sup>2</sup> Die Geschäftsleitung kann Aufgaben auf die Fachstäbe und die Dienstabteilung Inspektorat übertragen.[^5]
 
 ###### § 6 Dienstabteilung Bundessteuer
 
@@ -64,33 +64,33 @@ Der Dienstabteilung Bundessteuer[^3] kommen zu:
 
 - a. die Mitwirkung bei der Veranlagung nach Massgabe der Vorschriften dieser Verordnung,
 - b. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG[^2]),
-- c. [^5]
-- d. [^3] die Erhebung von Beschwerden gegen Veranlagungsverfügungen und Einspracheentscheide bei den Steuerrekurskommissionen (Art. 141 Abs. 1 DBG[^2]),
+- c. [^6]
+- d. [^4] die Erhebung von Beschwerden gegen Veranlagungsverfügungen und Einspracheentscheide beim Steuerrekursgericht (Art. 141 Abs. 1 DBG[^2]),
 - e. der gesamte Steuerbezug (Art. 160 ff. DBG[^2]),
 - f. die Durchführung des Steuererklärungsverfahrens und die Veranlagung der Steuer für natürliche Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG[^2]),
 - g. die Durchführung des Steuererklärungsverfahrens für die direkte Bundessteuer und ab Kalenderjahr 2000 auch für die Staats- und Gemeindesteuern bei juristischen Personen,
 - h. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG[^2]),
 - i. die Antragstellung im Steuererlassverfahren an die Eidgenössische Erlasskommission und die Vertretung des Kantons in dieser Kommission, einschliesslich der Vertretung in Quellensteuerfällen (Art. 102 Abs. 4 und 167 DBG[^2]),
-- j. [^6] der Entscheid über den Erlass von Steuerbeträgen bis zu der vom Eidgenössischen Finanzdepartement festgesetzten Höhe,
+- j. [^7] der Entscheid über den Erlass von Steuerbeträgen bis zu der vom Eidgenössischen Finanzdepartement festgesetzten Höhe,
 - k. der Entscheid über die Rückforderung von bezahlten Steuern (Art. 168 Abs. 3 DBG[^2]),
 - l. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und Art. 173 DBG[^2]),
 - m. der Entscheid über die Löschung im Handelsregister (Art. 171 DBG[^2]),
 - n. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG[^2]),
 - o. die Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten (Art. 174 DBG[^2]),
-- p. die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 QStV[^7]),
+- p. die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 QStV[^8]),
 - q. die Abrechnung mit dem Bund (Art. 196 DBG[^2]),
 - r. die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG[^2]),
-- s. [^6] die Vertretung des Staates in diesen Verfahren vor Gericht und die Ergreifung von Rechtsmitteln, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
+- s. [^7] die Vertretung des Staates in diesen Verfahren vor Gericht und die Ergreifung von Rechtsmitteln, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
 
 ###### § 7[^3] Divisionen und Dienstabteilung Inventarkontrolle/ Erbschaftssteuer
 
 Den Divisionen und der Dienstabteilung Inventarkontrolle/ Erbschaftssteuer kommen zu:
 
-- a. [^6] die Veranlagung der direkten Bundessteuer von natürlichen und juristischen Personen (Art. 131 Abs. 1 DBG[^2]),
-- b. [^6] die Veranlagung der direkten Bundessteuer von kollektiven Kapitalanlagen und ausländischen Personengesamtheiten ohne juristische Persönlichkeit (Art. 49 Abs. 2 und 3 DBG[^2]),
+- a. [^7] die Veranlagung der direkten Bundessteuer von natürlichen und juristischen Personen (Art. 131 Abs. 1 DBG[^2]),
+- b. [^7] die Veranlagung der direkten Bundessteuer von kollektiven Kapitalanlagen und ausländischen Personengesamtheiten ohne juristische Persönlichkeit (Art. 49 Abs. 2 und 3 DBG[^2]),
 - c. die Einleitung der Veranlagung, wenn Verjährung droht (Art. 120 Abs. 3 lit. a DBG[^2]),
 - d. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG[^2]),
-- e. die Vertretung des Staates im Beschwerdeverfahren vor den Steuerrekurskommissionen.
+- e. [^4] die Vertretung des Staates im Beschwerdeverfahren vor dem Steuerrekursgericht.
 
 ###### § 8 Dienstabteilung Spezialdienste
 
@@ -106,7 +106,7 @@ Der Dienstabteilung Spezialdienste[^3] kommen zu:
 Der Dienstabteilung Recht kommen zu:
 
 - a. der Entscheid über Steuerbefreiungen (Art. 56 DBG[^2]) und die Vertretung des Staates in diesen Verfahren vor Gerichten sowie die Ergreifung von Rechtsmitteln,
-- b. [^6] die Erhebung von Beschwerden gegen Beschwerdeentscheide der Steuerrekurskommissionen beim Verwaltungsgericht (Art. 145 Abs. 2 in Verbindung mit Art. 141 Abs. 1 DBG[^2]) und von Beschwerden beim Bundesgericht (Art. 146 DBG[^2]),
+- b. [^4] die Erhebung von Beschwerden gegen Beschwerdeentscheide des Steuerrekursgerichts beim Verwaltungsgericht (Art. 145 Abs. 2 in Verbindung mit Art. 141 Abs. 1 DBG[^2]) und von Beschwerden beim Bundesgericht (Art. 146 DBG[^2]),
 - c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
 
 ###### § 10 Dienstabteilung Quellensteuer
@@ -114,21 +114,21 @@ Der Dienstabteilung Recht kommen zu:
 Der Dienstabteilung Quellensteuer[^3] kommen zu:
 
 - a. der Bezug der Quellensteuern für natürliche und juristische Personen,
-- b. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I[^8] und II[^9],
+- b. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I[^9] und II[^10],
 - c. die Vertretung des Kantons bei der Festsetzung der Ansätze für die Quellenbesteuerung natürlicher Personen (Art. 85 Abs. 2 DBG[^2]),
 - d. der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und 100 Abs. 2 DBG[^2]),
 - e. die Vertretung des Kantons bei der Festlegung von Bezugsminima bei der Erhebung der Quellensteuer von Künstlern, Sportlern und Referenten (Art. 92 Abs. 5 DBG[^2]),
 - f. die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG[^2]),
 - g. die Antragstellung im Steuererlassverfahren an die Eidgenössische Erlasskommission (Art. 102 Abs. 4 DBG[^2]),
-- h. [^6] der Entscheid über den Erlass von Quellensteuern bis zu der vom Eidgenössischen Finanzdepartement festgesetzten Höhe.
+- h. [^7] der Entscheid über den Erlass von Quellensteuern bis zu der vom Eidgenössischen Finanzdepartement festgesetzten Höhe.
 
-###### § 11[^6] Übrige Dienstabteilungen
+###### § 11[^7] Übrige Dienstabteilungen
 
-Die Dienstabteilungen Wertschriften und Logistik sowie die Gruppe Inspektorat stehen der Dienstabteilung Bundessteuer und den Divisionen einschliesslich der Dienstabteilung Inventarkontrolle/Erbschaftssteuer im Rahmen ihrer Aufgaben und Befugnisse auch für die Belange der direkten Bundessteuer zur Verfügung.
+Die Dienstabteilungen Wertschriften und Logistik sowie die Gruppe Inspektorat stehen der Dienstabteilung Bundessteuer und den Divisionen einschliesslich der Dienstabteilung Inventarkontrolle/ Erbschaftssteuer im Rahmen ihrer Aufgaben und Befugnisse auch für die Belange der direkten Bundessteuer zur Verfügung.
 
 ## III. Gemeinden
 
-###### § 12[^6] Zuständigkeit
+###### § 12[^7] Zuständigkeit
 
 Den Gemeindesteuerämtern kommen zu:
 
@@ -139,21 +139,21 @@ Den Gemeindesteuerämtern kommen zu:
 - e. die Meldung von Mutationen gemäss Weisungen des Steueramtes,
 - f. die Mitwirkung beim Steuerbezug nach den besonderen Weisungen der Dienstabteilung Bundessteuer[^3],
 - g. die Aufnahme des Steuerinventars und die Siegelung beim Tode von Steuerpflichtigen (Art. 159 Abs. 1 DBG[^2]),
-- h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I[^8] und II[^9].
+- h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I[^9] und II[^10].
 
 ## IV. Rechtsmittelinstanzen[^3]
 
-###### § 13[^3] Steuerrekurskommissionen
+###### § 13[^4] Steuerrekursgericht
 
-<sup>1</sup> Die Steuerrekurskommissionen sind erste Beschwerdeinstanz.
+<sup>1</sup> Das Steuerrekursgericht ist erste Beschwerdeinstanz.
 
-<sup>2</sup> Ausgenommen sind Beschwerden gegen Entscheide über Nachsteuern und Bussen sowie Steuererlass.[^6]
+<sup>2</sup> Ausgenommen sind Beschwerden gegen Entscheide über Nachsteuern und Bussen, Sicherstellung sowie Steuererlass.
 
 ###### § 14[^3] Verwaltungsgericht
 
 <sup>1</sup> Das Verwaltungsgericht ist zweite Beschwerdeinstanz.
 
-<sup>2</sup> Für Beschwerden gegen Entscheide über Nachsteuern und Bussen sowie Steuererlass ist allein das Verwaltungsgericht zuständig.[^6]
+<sup>2</sup> Für Beschwerden gegen Entscheide über Nachsteuern und Bussen, Sicherstellung sowie Steuererlass ist allein das Verwaltungsgericht zuständig.[^4]
 
 # C. Ordentliches Veranlagungsverfahren
 
@@ -189,19 +189,19 @@ Die Formulare für die Steuererklärungen werden zugestellt:
 
 ## III. Veranlagung
 
-###### § 20[^6] Eröffnung der Veranlagung
+###### § 20[^7] Eröffnung der Veranlagung
 
 Die Dienstabteilung Bundessteuer, die Division, die Dienstabteilung Inventarkontrolle/Erbschaftssteuer oder das Gemeindesteueramt eröffnet den Steuerpflichtigen das Ergebnis der Veranlagung (Steuerfaktoren, Steuersätze, Beteiligungsabzug und Steuerbeträge).
 
 ## IV. Einsprache
 
-###### § 21[^6] Verfahren und Register
+###### § 21[^7] Verfahren und Register
 
 <sup>1</sup> Einsprachen sind bei den Zentralen Diensten der Dienstabteilung Logistik einzureichen.
 
 <sup>2</sup> Die Zentralen Dienste führen das Register über die Einsprachen und übermitteln sie der zuständigen Division zur Prüfung und Entscheidung.
 
-<sup>3</sup> Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die Veranlagungsbehörde zur Überzeugung, eine solche sei zweckmässig, holt diese die erforderliche Zustimmung ein und übergibt die Sache an die Dienstabteilung Bundessteuer zur Weiterleitung an die Steuerrekurskommissionen (Art. 132 Abs. 2 DBG[^2]).
+<sup>3</sup> Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die Veranlagungsbehörde zur Überzeugung, eine solche sei zweckmässig, holt diese die erforderliche Zustimmung ein und übergibt die Sache an die Dienstabteilung Bundessteuer zur Weiterleitung an das Steuerrekursgericht (Art. 132 Abs. 2 DBG[^2]).[^4]
 
 ###### § 22[^3] Einspracheentscheid
 
@@ -209,9 +209,9 @@ Die Dienstabteilung Bundessteuer, die Division, die Dienstabteilung Inventarkont
 
 <sup>2</sup> Sie stellt der Eidgenössischen Steuerverwaltung eine weitere Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat (Art. 135 Abs. 2 DBG[^2]).
 
-# D.[^5]
+# D.[^6]
 
-§§ 23 und 24.[^5]
+§§ 23 und 24.[^6]
 
 # E. Quellensteuern
 
@@ -229,7 +229,7 @@ Die direkte Bundessteuer wird durch die Dienstabteilung Bundessteuer[^3] bezogen
 
 Die Dienstabteilung Bundessteuer[^3] gibt auf den Zeitpunkt der Fälligkeit der Steuer die allgemeinen Fälligkeits- und Zahlungstermine sowie die kantonalen Einzahlungsstellen öffentlich bekannt (Art. 163 Abs. 3 DBG[^2]).
 
-###### § 28[^6] Zahlstellen
+###### § 28[^7] Zahlstellen
 
 Zahlstellen sind die Zürcher Kantonalbank mit ihren Filialen und die Poststellen (Art. 163 Abs. 3 DBG[^2]).
 
@@ -255,7 +255,7 @@ Die Dienstabteilung Bundessteuer[^3] schliesst ihre Rechnung auf Jahresende ab.
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Durchführung der direkten Bundessteuer vom 25. Mai 1994 aufgehoben.
 
-###### § 33[^5]
+###### § 33[^6]
 
 ###### § 34 Inkrafttreten
 
@@ -269,14 +269,21 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 <sup>2</sup> Der zweistufige Instanzenzug gemäss §§ 13 Abs. 1 und 14 Abs. 1 gilt ab der Steuerperiode, die im Kalenderjahr 2001 endet. Für Beschwerden gegen Veranlagungen für frühere Steuerperioden sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz zuständig.
 
-<sup>3</sup> Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuer- und Bussenverfahren, die entweder die Steuerperioden ab 2001 oder sowohl solche als auch frühere Steuerperioden betreffen. Soweit Verfahren ausschliesslich Steuerperioden vor 2001 zu Grunde liegen, sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz zuständig.
+<sup>3</sup> Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuer- und Bussenverfahren, die entweder die Steuerperioden ab 2001 oder sowohl solche als auch frühere Steuerperioden betreffen. Soweit Verfahren ausschliesslich Steuerperioden vor 2001 zugrunde liegen, sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz zuständig.
+
+# Übergangsbestimmung zur Änderung vom 28. August 2013
+
+(OS 68, 381)
+
+Für Geschäfte betreffend Sicherstellung, die im Zeitpunkt des Inkrafttretens dieser Revision vor dem Steuerrekursgericht hängig sind, bleibt das Steuerrekursgericht zuständig.
 
 [^1]: OS 54, 808.
 [^2]: SR 642.11.
 [^3]: Fassung gemäss RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
-[^4]: Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
-[^5]: Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
-[^6]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 469; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^7]: SR 642.118.2.
-[^8]: LS 631.41.
-[^9]: LS 631.42.
+[^4]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 381; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^5]: Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
+[^6]: Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 170). In Kraft seit 1. Juli 2004.
+[^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 469; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^8]: SR 642.118.2.
+[^9]: LS 631.41.
+[^10]: LS 631.42.
