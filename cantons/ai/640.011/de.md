@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/2039/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/2042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 1
 
 640.011
@@ -55,8 +55,8 @@ usw. beträgt 6,0 % des Steuerwertes. In der Grundstückschatzung noch nicht ber
 
 Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz
 dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
-
-1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010 und 5. Februar 2013.
+1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010, 5. Februar 2013 und
+12. November 2013.
 2 Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 3 Neue Artikelnummerierung durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 4 Abgeändert (Abs. 2) durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
@@ -66,7 +66,7 @@ Mietwert
 (Art. 24 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
@@ -142,7 +142,7 @@ den für die direkte Bundessteuer massgebenden Pauschalansätzen bestimmt.
 Als notwendige Mehrkosten der Unterkunft gelten die ortsüblichen Mietkosten für
 ein Zimmer.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 3
 
 640.011
@@ -216,7 +216,7 @@ Abschreibungen
 lit. a und Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
@@ -262,7 +262,7 @@ des letzten Geschäftsjahres anerkannt.
 4. Für nicht realisierte Kursverluste auf Wertschriften und Fremdwährungen ist
 eine Wertberichtigung auf den Kurs per Bilanzstichtag zulässig.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 5
 
 5.
@@ -323,7 +323,7 @@ ohne Kurswert
 (Art. 42 Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
@@ -341,25 +341,25 @@ Art. 14
 
 Steuerbare Leistungen (Art. 81
 StG)
-
-Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-Art. 15
-
 Quellensteuerabzug; Tarifarten
 und Tarifgestaltung (Art. 82
 StG)
 
+Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Art. 152
 1
 
 Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
-a) ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
-b) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige sowie für
-ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige, die zusammen mit eigenen Kindern, die keine Einkommenssteuer entrichten, einen
-Haushalt führen;
-c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich in der Schweiz erwerbstätig sind;
-d) Steuerpflichtige mit geringfügigen Nebenerwerbseinkünften;
-e) Steuerpflichtige mit Ersatzeinkünften, die die Versicherungseinrichtung nicht
-nach Massgabe des versicherten Verdienstes ausrichtet oder die neben allfälligen Erwerbseinkünften ausgerichtet werden können.
+a) ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die nicht mit Kindern oder unterstützungsbedürftigen
+Personen im gleichen Haushalt zusammenleben;
+b) ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen
+im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei welchen nur ein Steuerpflichtiger erwerbstätig ist;
+d) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich erwerbstätig sind;
+e) Steuerpflichtige mit Nebenerwerbseinkommen; bei mehreren Erwerbstätigkeiten eines Steuerpflichtigen wird die am höchsten entschädigte nach dem gemäss lit. a bis d dieser Bestimmung geltenden Tarif bemessen;
+f) Steuerpflichtige mit Ersatzeinkünften, welche die Versicherungseinrichtung
+nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben
+allfälligen Erwerbseinkünften ausgerichtet werden können.
 2
 
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
@@ -374,20 +374,21 @@ werden, sofern das schriftliche Begehren mit Kostennachweis bis Ende März des
 auf die Fälligkeit der Leistung folgenden Kalenderjahres bei der Steuerverwaltung
 eingereicht wird. Zuviel bezahlte Steuern werden zinslos zurückbezahlt. Art. 147
 StG gilt sinngemäss.
-Art. 16
-Ergänzende ordentliche Veranlagung (Art. 84
-Abs. 1 StG)
+1 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert durch StKB vom 12. November 2013 (Abs. 1; Inkrafttreten: 1. Januar 2014).
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
+7
+
+640.011
+
+Art. 16
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine
 Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif
 berücksichtigt oder auf Begehren nachträglich gewährt werden.
 
-1 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-7
-
-640.011
+Ergänzende ordentliche Veranlagung (Art. 84
+Abs. 1 StG)
 
 Art. 17
 1
@@ -402,12 +403,14 @@ Künstler, Sportler, Referenten
 (Art. 86 Abs. 3
 und 4 StG)
 
-Art. 17bis1
+bis
+Art. 17 1
 1
 
 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten
 Mitarbeiteroptionen (Art. 20bis Abs. 3 StG) im Ausland wohnhaft sind, werden für
-den geldwerten Vorteil anteilsmässig nach Art. 20bis Abs. 4 StG steuerpflichtig.
+bis
+den geldwerten Vorteil anteilsmässig nach Art. 20 Abs. 4 StG steuerpflichtig.
 
 Empfänger von
 Mitarbeiterbeteiligungen
@@ -419,15 +422,13 @@ Art. 17ter2
 Arbeitgeber haben die Beschäftigung von Personen, die nach Art. 80 und 85 StG
 quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert acht Tagen ab
 Stellenantritt mittels dem hierfür vorgesehenen Formular zu melden
+Art. 183
+Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 3 % des abgelieferten Steuerbetrags.
 
 Meldepflicht der
 Arbeitgeber
 (Art. 92 Abs. 1
 StG)
-
-Art. 18
-Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 4 % des abgelieferten Steuerbetrages.
-
 Bezugsprovision
 (Art. 92 Abs. 3
 StG)
@@ -448,25 +449,33 @@ Aufgabengebieten, wie Steuerveranlagung, Steuerbezug, Verrechnungssteuer, allgem
 2
 
 Die kantonale Steuerverwaltung führt insbesondere:
-a) die notwendigen Register mit den Stammdaten aller Steuerpflichtigen und den
-übrigen für die Steuererhebung notwendigen Daten in Form von Karteien oder
-elektronischen Datenbanken;
-b) führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlagung;
-c) Listen über die veranlagten und offenen Fälle.
+
 1 Eingefügt durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
 2 Eingefügt durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011). Neue Artikelnummerierung
 durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
+3 Abgeändert durch StKB vom 12. November 2013 (Inkrafttreten: 1. Januar 2014).
 
 Steuerbehörde
 (Art. 120 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
+a)
+
+b)
+c)
+
 8
 
+die notwendigen Register mit den Stammdaten aller Steuerpflichtigen und den
+übrigen für die Steuererhebung notwendigen Daten in Form von Karteien oder
+elektronischen Datenbanken;
+führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlagung;
+Listen über die veranlagten und offenen Fälle.
 Art. 21
+
 Meldepflicht (Art.
 123 Abs. 2 und 3
 StG)
@@ -519,21 +528,25 @@ c) den Verzicht auf Inventaraufnahme.
 Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
 a) die Schlussrechnung, die der Vormund nach dem Tod einer bevormundeten
 Person erstellt;
-b) das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod eines
-Steuerpflichtigen aufgenommen wurde.
-Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
-Art. 25
-Inventargegenstand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 9
 
 640.011
 
+b)
+
+das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod eines
+Steuerpflichtigen aufgenommen wurde.
+Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
+Art. 25
 1
 
 In das Inventar wird das Vermögen des Erblassers, seines in rechtlich ungetrennter
 Ehe lebenden Ehegatten und der unter seiner elterlichen Sorge stehenden minderjährigen Kinder nach Bestand und Wert am Todestag aufgenommen.
+
+Inventargegenstand
+
 2
 
 Tatsachen, die für die Veranlagung von Bedeutung sind, werden festgestellt und
@@ -582,6 +595,15 @@ Art. 28
 
 Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
 damit zusammenhängenden Auskünfte zu erteilen.
+
+c) Auskunftsund Bescheinigungspflicht
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
+
+640.011
+
+10
+
 2
 
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen, kann der
@@ -589,16 +611,8 @@ Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 3
 
 Im Übrigen gelten Art. 136, 137 und 141 StG sinngemäss.
-
-c) Auskunftsund Bescheinigungspflicht
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.011
-
-10
-
 Art. 29
+
 Inventarbehörde
 
 1
@@ -629,7 +643,7 @@ Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar
 2001 in Kraft. Gleichzeitig wird der Standeskommissionsbeschluss vom 23. Dezember 1968 aufgehoben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
@@ -719,7 +733,7 @@ Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude u
 Land von Beginn an separat bilanziert werden. Auf dem Land können in diesem Fall
 steuerlich keine Abschreibungen vorgenommen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 640.011
 
