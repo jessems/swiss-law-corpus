@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "530.110"
-title: "Verordnung über die Schadenwehr"
+title: "Feuerschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83251/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Feuerschutz[^1]
+# Feuerschutzgesetz (FSG)[^1]
 
 (Vom 12. Dezember 2012)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -85,7 +85,7 @@ Sämtliche Personenbezeichnungen in diesem Erlass und in den dazugehörigen Voll
 
 <sup>1</sup> Der Entstehung von Bränden und Explosionen sowie der Ausbreitung von Flammen, Hitze und Rauch ist ausreichend vorzubeugen. Die Sicherheit von Personen und eine wirksame Brandbekämpfung müssen gewährleistet sein.
 
-<sup>2</sup> Bauten und Anlagen, einschliesslich Betriebseinrichtungen, sind nach den Vorschriften dieses Erlasses sowie nach den Brandschutzvorschriften, welche sich auf die Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998 (IVTH)[^3] abstützen, zu erstellen und zu unterhalten.
+<sup>2</sup> Bauten und Anlagen, einschliesslich Betriebseinrichtungen, sind nach den Vorschriften dieses Erlasses sowie nach den Brandschutzvorschriften, welche sich auf die Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998 (IVTH)[^2] abstützen, zu erstellen und zu unterhalten.
 
 ###### § 9 2. Unterhaltspflicht
 
@@ -107,7 +107,7 @@ Sämtliche Personenbezeichnungen in diesem Erlass und in den dazugehörigen Voll
 
 - a) die Erstellung und Änderung sowie die Umnutzung von Gebäuden oder Gebäudeteilen mit normaler Brandgefahr;
 - b) die Erstellung und Änderung von Feuerungsanlagen;
-- c) öffentliche Anlässe, die in Räumen oder Anlagen stattfinden, bei denen mit der gleichzeitigen Anwesenheit von mindestens 100 Personen zu rechnen ist und bei denen eine Anlassbewilligung nach dem Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 10. September 1997[^4] erforderlich ist.
+- c) öffentliche Anlässe, die in Räumen oder Anlagen stattfinden, bei denen mit der gleichzeitigen Anwesenheit von mindestens 100 Personen zu rechnen ist und bei denen eine Anlassbewilligung nach dem Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 10. September 1997[^3] erforderlich ist.
 
 <sup>2</sup> Einer Brandschutzbewilligung des zuständigen Amtes bedürfen die Erstellung und Änderung sowie die Umnutzung von Gebäuden oder Gebäudeteilen mit hoher Brandgefahr oder grosser Personengefährdung.
 
@@ -115,11 +115,11 @@ Sämtliche Personenbezeichnungen in diesem Erlass und in den dazugehörigen Voll
 
 ###### § 12 b) Verfahren
 
-<sup>1</sup> Die Brandschutzbewilligung wird mit der Baubewilligung erteilt, sofern darin nicht eine technische Bewilligung im Sinne von § 81 Abs. 3 des Planungs- und Baugesetzes vom 14. Mai 1987 (PBG)[^5] vorbehalten bleibt.
+<sup>1</sup> Die Brandschutzbewilligung wird mit der Baubewilligung erteilt, sofern darin nicht eine technische Bewilligung im Sinne von § 81 Abs. 3 des Planungs- und Baugesetzes vom 14. Mai 1987 (PBG)[^4] vorbehalten bleibt.
 
 <sup>2</sup> Besteht keine Baubewilligungspflicht, wird die Brandschutzbewilligung im jeweils anwendbaren Verfahren erteilt.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974.[^6]
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974.[^5]
 
 ###### § 13 5. Kontrolle – a) Zuständigkeit
 
@@ -429,9 +429,9 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 - f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 - g) die Feuerwehrpflicht verletzt (§ 25).
 
-<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^7] gilt die vorliegende Strafbestimmung nur subsidiär.
+<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^6] gilt die vorliegende Strafbestimmung nur subsidiär.
 
-<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^8]
+<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^7]
 
 ###### § 47 2. Übergangsbestimmungen
 
@@ -441,52 +441,52 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 
 ###### § 48 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^9] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^8] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Steuergesetz vom 9. Februar 2000[^10]
+- a) Steuergesetz vom 9. Februar 2000[^9]
 
 § 25 Bst. f
 
 (Der Einkommenssteuer sind nicht unterworfen:)
 
 - f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--, der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-- b) Verordnung über die Kantonspolizei vom 22. März 2000[^11]
+- b) Verordnung über die Kantonspolizei vom 22. März 2000[^10]
 
 § 19 Bst. b
 
 (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie):
 
 - b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
-- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^12]
+- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^11]
 
 | § 25 Überschrift, Abs. 1 und 3 | 1. Feuerwehr |
 |---|---|
 
 <sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^13]
+<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^12]
 
-###### § 49 4. Referendum, Vollzug, Inkrafttreten
+###### § 49[^13] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieser Erlass wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens.[^14]
 
-[^1]: GS 23-61.
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 311.410.1.
-[^4]: SRSZ 333.100.
-[^5]: SRSZ 400.100.
-[^6]: SRSZ 234.110.
-[^7]: SRSZ 400.100.
-[^8]: SR 312.0.
-[^9]: GS 18-381.
-[^10]: SRSZ 172.200.
-[^11]: SRSZ 520.110.
-[^12]: SRSZ 712.110.
-[^13]: SRSZ 512.100.
-[^14]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 311.410.1.
+[^3]: SRSZ 333.100.
+[^4]: SRSZ 400.100.
+[^5]: SRSZ 234.110.
+[^6]: SRSZ 400.100.
+[^7]: SR 312.0.
+[^8]: GS 18-381.
+[^9]: SRSZ 172.200.
+[^10]: SRSZ 520.110.
+[^11]: SRSZ 712.110.
+[^12]: SRSZ 512.100.
+[^13]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^14]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
