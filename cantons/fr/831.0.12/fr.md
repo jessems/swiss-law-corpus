@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18893/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -172,12 +172,9 @@ Art. 7
 1 Les suppléments d’intégration peuvent être accordés à plusieurs personnes
 
 vivant dans le même ménage.
-Le montant mensuel maximal résultant du cumul de suppléments
+2 Le montant mensuel maximal résultant du cumul de suppléments
 d’intégration et de franchises sur le revenu est fixé à 850 francs par
 ménage.
-
-2
-
 Art. 8
 Les frais complémentaires effectifs résultant d’une activité lucrative ou
 d’une activité non rémunérée doivent être pris en compte dans les dépenses
@@ -229,7 +226,7 @@ faisant partie du ménage sont pris en considération dans le calcul du budget
 de l’aide matérielle.
 Art. 14
 Ne sont pas considérés comme des prestations d’aide sociale, notamment :
-a) les primes à l’assurance-maladie obligatoire ;
+a) …
 b) les cotisations minimales AVS ;
 c) les impôts ;
 d) les dettes ;
@@ -244,13 +241,17 @@ Aide sociale, calcul de l'aide matérielle – O
 831.0.12
 
 Art. 15
-Les frais non couverts par l’assurance-maladie obligatoire, à savoir les
-participations aux coûts (quote-part), les franchises, les intérêts moratoires
-et les frais de poursuite, sont considérés comme des prestations d’aide
-sociale pour les personnes dans le besoin au sens de la LASoc.
+Les primes d’assurance-maladie obligatoire, déduction faite des réductions
+accordées par l’Etat, ainsi que les frais non couverts par la dite assurance, à
+savoir les participations aux coûts (quote-part), les franchises, les intérêts
+moratoires et les frais de poursuite, sont considérés comme des prestations
+d’aide sociale pour les personnes dans le besoin au sens de la LASoc.
 Art. 16
-1 Ne sont pas concernés par les normes de calcul de la présente
+Ne sont pas concernés par les normes de calcul de la présente
 ordonnance :
+
+1
+
 a) les demandeurs d’asile ;
 b) les personnes admises à titre provisoire ;
 c) les personnes à protéger sans autorisation de séjour ;
