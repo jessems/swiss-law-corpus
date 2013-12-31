@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180998/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -3299,8 +3299,8 @@ Die Steuerbehörde setzt die Steuerfaktoren und den Steuertarif Eröffnung
 fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare Reingewinn und das steuerbare Kapital. Wo
 die Minimalsteuer auf Grundstücken zur Anwendung kommt, bildet
 die Summe der Steuerwerte der Grundstücke den Steuerfaktor.
-2 Abweichungen von der Steuererklärung sind den Steuerpflichtigen oder den auf der Steuererklärung erwähnten Vertretern oder
-Vertreterinnen mit der Veranlagungsmitteilung innert angemessener Frist vor der Zustellung der Schlussrechnung bekannt zu geben. Die Schlussrechnung gilt als Eröffnung der Veranlagung.
+2 Abweichungen von der Steuererklärung gibt sie der steuerpflichtigen Person spätestens bei der Eröffnung der Veranlagungsverfügung bekannt. Die Schlussrechnung gilt als Veranlagungsverfü32)
+gung.
 3 Die Steuerbehörde kann die für die Veranlagung massgebenden
 Grundstückwerte vorgängig mit besonderer Verfügung eröffnen.
 Rechtskräftige Grundstückwerte sind für die Veranlagung der laufenden Steuerperiode verbindlich. Der Regierungsrat regelt das
@@ -3308,34 +3308,31 @@ Verfahren durch Verordnung.
 
 IV. Einsprache
 Art. 150
-Gegen die Schlussrechnung und die besondere Verfügung über Vorausdie Grundstückwerte können die Steuerpflichtigen innert 30 Tagen setzungen
+1 Gegen die Schlussrechnung und die besondere Verfügung über Vorausdie Grundstückwerte können die Steuerpflichtigen innert 30 Tagen setzungen
 nach Zustellung bei der Steuerbehörde schriftlich Einsprache erheben.
 2 Eine Veranlagung nach pflichtgemässem Ermessen (Art. 148
 Abs. 2) kann die steuerpflichtige Person nur wegen offensichtlicher
 Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss
 18)
 allfällige Beweismittel nennen.
-19)
-3
-…
-1
+3 … 19)
 
 Art. 151
-Die Frist beginnt mit dem auf die Eröffnung der Schlussrechnung Fristen
+1 Die Frist beginnt mit dem auf die Eröffnung der Schlussrechnung Fristen
 folgenden Tage. Sie gilt als eingehalten, wenn die Einsprache am
 letzten Tag der Frist bei der Steuerbehörde eingetroffen ist, der
 Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung im Ausland übergeben wurde. Fällt der letzte Tag
 auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag,
 so läuft die Frist am nächstfolgenden Werktag ab.
-2
-Eine unzuständige Amtsstelle überweist die bei ihr eingereichte
+2 Eine unzuständige Amtsstelle überweist die bei ihr eingereichte
 Einsprache ohne Verzug der zuständigen Steuerbehörde. Die Frist
 zur Einreichung der Einsprache gilt als eingehalten, wenn diese am
-1
+letzten Tag der Frist bei der unzuständigen Amtsstelle oder der
+Post übergeben wurde.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 71
 
@@ -3343,11 +3340,10 @@ Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
 
-letzten Tag der Frist bei der unzuständigen Amtsstelle oder der
-Post übergeben wurde.
 3 Auf verspätete Einsprachen wird nur eingetreten, wenn die steuerpflichtige Person nachweist, dass sie durch Militär- oder Zivildienst, Krankheit, Landesabwesenheit oder andere erhebliche
 Gründe an der rechtzeitigen Einreichung verhindert war und dass
 die Einsprache innert 30 Tagen nach Wegfall der Hinderungsgründe eingereicht wurde.
+
 Art. 152
 
 19)
@@ -3356,25 +3352,25 @@ Art. 153
 Befugnisse der
 Steuerbehörde
 
-1 Im Einspracheverfahren hat die Steuerbehörde die gleichen Befugnisse wie im Veranlagungsverfahren.
+Im Einspracheverfahren hat die Steuerbehörde die gleichen Befugnisse wie im Veranlagungsverfahren.
 2 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn
 nach den Umständen anzunehmen ist, dass die Veranlagung unrichtig war.
+1
 
 Art. 154
 Entscheid
 
-Die Steuerbehörde entscheidet gestützt auf die Untersuchung
+1 Die Steuerbehörde entscheidet gestützt auf die Untersuchung
 über die Einsprache. Sie kann alle Steuerfaktoren neu festsetzen
 und, nach Anhören der steuerpflichtigen Person, die Veranlagung
 18)
 auch zu deren Nachteil ändern.
-2 Ergibt sich, dass die Begehren der steuerpflichtigen Person berechtigt sind, und kommt zwischen der steuerpflichtigen und der
+2
+Ergibt sich, dass die Begehren der steuerpflichtigen Person berechtigt sind, und kommt zwischen der steuerpflichtigen und der
 veranlagenden Person eine Einigung zustande, so kann die kantonale Steuerverwaltung eine entsprechende Korrektur der Veranlagung vornehmen.
-3
-Kommt keine Einigung zustande, wird die Einsprache durch die
+3 Kommt keine Einigung zustande, wird die Einsprache durch die
 2)
 kantonale Steuerkommission entschieden.
-1
 
 Art. 155
 Kantonale
@@ -3382,13 +3378,13 @@ Steuerkommission
 
 72
 
-1
-Die kantonale Steuerkommission besteht aus dem Chef oder der
+1 Die kantonale Steuerkommission besteht aus dem Chef oder der
 Chefin der kantonalen Steuerverwaltung oder dessen Stellvertretung als Vorsitz und zwei vom Regierungsrat auf die ordentliche
 Amtsdauer gewählten verwaltungsunabhängigen Mitglieder oder
 deren Stellvertretung. Die kantonale Steuerkommission zieht einen
 Sekretär oder eine Sekretärin zur Protokollführung bei.
-2 Die kantonale Steuerkommission entscheidet über die Einsprachen der natürlichen und juristischen Personen.
+2
+Die kantonale Steuerkommission entscheidet über die Einsprachen der natürlichen und juristischen Personen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -4659,17 +4655,11 @@ Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1400).
 1. Januar 2013 (Amtsblatt 2011, S. 1669, Amtsblatt 2012, S. 382).
 31) Eingefügt durch G vom 5. Dezember 2011, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2011, S. 1669, Amtsblatt 2012, S. 382).
+32) Fassung gemäss G vom 1. Juli 2013, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2013, S. 956, S. 1870).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 99
-
-641.100
-
-100
-
-Gesetz über die direkten Steuern
-
-Schaffhauser Rechtsbuch 1997
