@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20130701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 812.21
 
 (Heilmittelgesetz, HMG)
-vom 15. Dezember 2000 (Stand am 1. Juli 2013)
+vom 15. Dezember 2000 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 der Bundesverfassung1,
@@ -142,9 +142,9 @@ Vertreiben: die entgeltliche oder unentgeltliche Übertragung oder Überlassung 
 
 SR 812.121
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 f.
 
@@ -271,9 +271,9 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 petenz der für die Herstellung verantwortlichen Person gemäss Artikel 25
 nach einer eigenen oder einer in der Fachliteratur veröffentlichten Formel
@@ -418,11 +418,11 @@ des Originalpräparates nach Absatz 1 für neue Indikationen, neue Verabreichung
 
 6
 
-Arzneimittel und Medizinprodukte
+812.21
+
+Heilmittelgesetz
 
 Art. 13
-
-812.21
 
 Im Ausland zugelassene Arzneimittel und Verfahren
 
@@ -557,9 +557,9 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 2 Das Institut bestimmt die Kategorien von Arzneimitteln, welche der behördlichen
 
@@ -713,9 +713,9 @@ werden.
 
 10
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 4. Abschnitt:
 Vertrieb, Verschreibung und Abgabe
@@ -865,11 +865,11 @@ zungen erfüllt sind.
 
 12
 
-Arzneimittel und Medizinprodukte
+812.21
+
+Heilmittelgesetz
 
 Art. 29
-
-812.21
 
 Anforderungen an den Grosshandel
 
@@ -1016,11 +1016,11 @@ Verfahren für die Erteilung dieser Bewilligung. Sie führen periodisch Betriebs
 
 14
 
-Arzneimittel und Medizinprodukte
+812.21
+
+Heilmittelgesetz
 
 Art. 35
-
-812.21
 
 Bewilligung für die Einzeleinfuhr
 
@@ -1184,9 +1184,9 @@ werden dürfen.
 
 16
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 7. Abschnitt: Besondere Bestimmungen für Tierarzneimittel
 Art. 42
@@ -1327,9 +1327,9 @@ vorsehen, dass sie nur auf ärztliche Verschreibung abgegeben werden dürfen;
 
 Heute: Staatssekretariat für Wirtschaft.
 
-Arzneimittel und Medizinprodukte
-
 812.21
+
+Heilmittelgesetz
 
 b.
 
@@ -1411,195 +1411,93 @@ publiziert. Der Bundesrat regelt die Einzelheiten und bestimmt insbesondere die
 Publikationssprachen.
 
 2. Abschnitt: Klinische Versuche
-Art. 53
+Art. 5318
 
 Grundsatz
 
-1 Jeder klinische Versuch mit Heilmitteln am Menschen muss nach den anerkannten
+Auf klinische Versuche mit Heilmitteln am Menschen ist zusätzlich zu den Vorschriften dieses Gesetzes das Humanforschungsgesetz vom 30. September 201119
+anwendbar.
+Art. 5420
 
-Regeln der Guten Praxis der klinischen Versuche durchgeführt werden.
-2 Der Bundesrat umschreibt die anerkannten Regeln der Guten Praxis der klinischen
+Bewilligungspflicht
 
-Versuche näher. Er regelt dabei insbesondere die Pflichten der Prüferin oder des
-Prüfers sowie die des Sponsors und erlässt Vorschriften über das Kontrollverfahren.
-Er berücksichtigt dabei international anerkannte Richtlinien und Normen.
-Art. 54
+1 Klinische Versuche mit Heilmitteln bedürfen vor ihrer Durchführung einer Bewil-
 
-Voraussetzungen und Meldepflicht
+ligung des Instituts.
+2 Ausgenommen von der Bewilligungspflicht sind klinische Versuche mit:
 
-1 Für die Durchführung klinischer Versuche müssen insbesondere folgende Voraus-
-
-setzungen erfüllt sein:
-a. Die Versuchspersonen haben aus freiem Willen schriftlich oder mit schriftlicher Bescheinigung ausdrücklich in den Versuch eingewilligt, nachdem sie
-insbesondere aufgeklärt worden sind über:
-1. die Art und den Zweck des Versuchs,
-2. sämtliche mit dem Versuch zusammenhängende Vorgänge und Untersuchungen,
-3. das Bestehen anderer Behandlungen,
-4. die voraussichtlichen Risiken, Unannehmlichkeiten und Vorteile,
-5. ihren Anspruch auf Entschädigung bei versuchsbedingten Schäden,
-6. ihr Recht, die Einwilligung jederzeit und ohne Beeinträchtigung ihrer
-therapeutischen Betreuung zu widerrufen.
-b.
-
-Es ist gewährleistet, dass die Versuchspersonen für allfällige Schäden, die
-sie im Rahmen eines Versuchs erlitten haben, vollumfänglich entschädigt
-werden.
-
-c.
-
-Die zuständige Ethikkommission befürwortet den Versuch.
-
-2 Der Bundesrat umschreibt die Anforderungen an die Einholung der Einwilligung
-
-der Versuchspersonen näher.
-
-20
-
-Arzneimittel und Medizinprodukte
-
-812.21
-
-3 Klinische Versuche sind vor der Durchführung dem Institut zu melden. Der Bun-
-
-desrat umschreibt die Meldepflicht näher. Er kann insbesondere:
 a.
 
-bestimmte Versuche oder Versuche mit bestimmten Heilmitteln von der
-Meldepflicht ausnehmen;
+zugelassenen Arzneimitteln, die im Rahmen der zugelassenen Anwendungsbedingungen verabreicht werden;
 
 b.
 
-klinische Versuche mit Tierheilmitteln am Tier ebenfalls der Meldepflicht
-unterstellen.
+konformen Medizinprodukten, die innerhalb der in der Konformitätsbewertung vorgesehenen Zweckbestimmung angewendet werden.
 
-4 Das Institut kann einen Versuch untersagen oder dessen Durchführung mit Auf-
+3 Der Bundesrat kann:
 
-lagen und Bedingungen verknüpfen, sofern die Voraussetzungen nach diesem Gesetz nicht erfüllt sind. Das Institut kann jederzeit mit einer Inspektion die Durchführung eines klinischen Versuchs kontrollieren.
-5 Der Bundesrat kann für bestimmte Versuche wie gentherapeutische Versuche oder
+a.
 
-für Versuche, die mit Versuchspersonen nach Artikel 55 durchgeführt werden und
-die diesen Versuchspersonen keinen unmittelbaren Nutzen bringen, an Stelle der
-Meldepflicht eine Bewilligungspflicht einführen.
-6 Der Abbruch oder Abschluss eines klinischen Versuchs ist dem Institut zu melden.
-7 Der Bundesrat kann Bestimmungen über die Veröffentlichung der gemeldeten und
+weitere Versuche von der Bewilligungspflicht ausnehmen oder dafür eine
+Meldepflicht vorsehen;
 
-bewilligten klinischen Versuche sowie deren Abbruch oder Abschluss erlassen.
-Art. 55
-
-Klinische Versuche an minderjährigen, unter umfassender
-Beistandschaft stehenden oder urteilsunfähigen Personen18
-
-1 Klinische Versuche mit Heilmitteln an minderjährigen Personen und an volljäh-
-
-rigen Personen, die unter umfassender Beistandschaft stehen oder urteilsunfähig
-sind, dürfen nur durchgeführt werden, wenn:19
-a.20 mit dem Versuch an volljährigen und urteilsfähigen Personen keine vergleichbaren Erkenntnisse erzielt werden können;
 b.
 
-die gesetzlichen Vertreterinnen und Vertreter der Versuchspersonen aufgeklärt worden sind und ihre Zustimmung erteilt haben;
+klinische Versuche mit Tierheilmitteln einer Bewilligungs- oder Meldepflicht unterstellen.
 
-c.21 die urteilsfähigen, aber minderjährigen oder unter umfassender Beistandschaft stehenden Personen eingewilligt haben;
-d.
-
-keine Anzeichen vorhanden sind, die erkennen lassen, dass sich urteilsunfähige Personen einer Teilnahme an einem Versuch widersetzen würden.
-
-2 Klinische Versuche, die den Versuchspersonen keinen unmittelbaren Nutzen brin-
-
-gen, dürfen ausnahmsweise an minderjährigen Personen und an volljährigen Perso-
+4 Im Rahmen des Bewilligungsverfahrens prüft das Institut, ob:
 
 18
 19
 20
-21
 
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+20
 
-21
+a.
+
+die Arzneimittel die Anforderungen der Guten Herstellungspraxis sowie diejenigen an die Arzneimittelsicherheit erfüllen; oder
+
+b.
+
+die Medizinprodukte die Anforderungen nach Artikel 45 erfüllen, die Produkterisiken im klinischen Versuch berücksichtigt werden sowie ob die Produkteangaben dem wissenschaftlichen Stand entsprechen und im Prüfplan
+korrekt abgebildet wurden.
+
+Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+SR 810.30
+Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-nen, die unter umfassender Beistandschaft stehen oder urteilsunfähig sind, durchgeführt werden, wenn zudem:22
+5 Es kann jederzeit mit einer Inspektion prüfen, ob die Durchführung des klinischen
+
+Versuchs den Anforderungen dieses Gesetzes sowie denjenigen des Humanforschungsgesetzes vom 30. September 201121 genügt.
+6 Der Bundesrat erlässt Vorschriften zum Verfahren. Er kann Änderungen an klini-
+
+schen Versuchen einer Bewilligungspflicht unterstellen.
+7 Er kann Melde- und Informationspflichten vorsehen, insbesondere bei:
+
 a.
 
-die Versuche über den Zustand, die Krankheit oder die Leiden der Versuchspersonen wichtige Erkenntnisse erwarten lassen, die den betroffenen Versuchspersonen, anderen Personen derselben Altersklasse oder Personen, die
-an der gleichen Krankheit leiden oder dieselben Merkmale aufweisen, langfristig einen Nutzen bringen;
+dem Abschluss oder Abbruch eines klinischen Versuchs;
 
 b.
 
-die Risiken und Unannehmlichkeiten, welche die Versuchspersonen auf sich
-nehmen müssen, geringfügig sind.
-
-Art. 56
-
-Klinische Versuche in medizinischen Notfallsituationen
-
-In medizinischen Notfallsituationen dürfen ausnahmsweise klinische Versuche
-durchgeführt werden, wenn:
-a.
-
-ein Verfahren vorgesehen ist, das von der zuständigen Ethikkommission genehmigt worden ist und innert nützlicher Frist erlaubt:
-1.23 die Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters minderjähriger, unter umfassender Beistandschaft stehender oder
-urteilsunfähiger Personen einzuholen,
-2. den Willen der Versuchspersonen, namentlich unter Einbezug der Ansicht der Angehörigen, abzuklären;
-
-b.
-
-keine Anzeichen vorhanden sind, die erkennen lassen, dass sich die Versuchspersonen einer Teilnahme an einem Versuch widersetzen würden;
+unerwünschten Ereignissen im Rahmen eines klinischen Versuchs;
 
 c.
 
-der Versuch über den Zustand, die Krankheit oder die Leiden der Versuchspersonen wichtige Erkenntnisse erwarten lässt, die den betroffenen
-Versuchspersonen oder Personen, die an der gleichen Krankheit leiden oder
-die gleichen Merkmale aufweisen, langfristig einen Nutzen bringen;
+dem Auftreten von Umständen während der Durchführung eines klinischen
+Versuchs, die sich auf die Sicherheit oder die Gesundheit der teilnehmenden
+Personen auswirken können.
 
-d.
+8 Beim Erlass von Vorschriften nach den Absätzen 4 und 5 beachtet der Bundesrat
 
-eine Ärztin oder ein Arzt, die oder der nicht am Versuch beteiligt ist, unter
-Wahrung der Interessen der Versuchsperson deren medizinische Betreuung
-sicherstellt.
-
-Art. 57
-
-Ethikkommissionen für klinische Versuche
-
-1 Die
-
-Ethikkommissionen für klinische Versuche (Ethikkommissionen) müssen
-anhand der anerkannten Regeln der Guten Praxis der klinischen Versuche den
-Schutz der Versuchspersonen gewährleisten. Insbesondere beurteilen sie die klinischen Versuche von einem ethischen Standpunkt aus und überprüfen deren wissenschaftliche Qualität unter Berücksichtigung der örtlichen Voraussetzungen.
-
-22
-23
-
-22
-
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 23 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-Arzneimittel und Medizinprodukte
-
-812.21
-
-2 Sie müssen unabhängig sein und die Erfahrung und die Fachkenntnis haben, um
-
-die ihr vorgelegten Versuche zu beurteilen.
-3 Der Bundesrat erlässt zusätzliche Vorschriften über die Ethikkommissionen. Er
-
-umschreibt insbesondere das Verfahren für die Ernennung der Mitglieder dieser
-Kommissionen und regelt deren Zusammensetzung, Aufgaben, Arbeitsweise, Finanzierung sowie das Aufsichtsverfahren.
-4 Die
-
-Kantone ernennen die nach Artikel 54 Absatz 1 Buchstabe c zuständigen
-Ethikkommissionen und überwachen deren Tätigkeiten.
-
-5 Das Institut veröffentlicht ein Verzeichnis der von den Kantonen bezeichneten
-
-Ethikkommissionen.
+anerkannte internationale Regelungen.
+Art. 55–5722
 
 3. Abschnitt: Marktüberwachung und Durchführung von Inspektionen
 Art. 58
@@ -1628,6 +1526,19 @@ erforderliche Unterstützung anfordern.
 die sie im Rahmen ihrer Überwachungstätigkeit nach Absatz 1 festgestellt haben.
 Das Institut trifft die erforderlichen Verwaltungsmassnahmen. Bei einer unmittelbaren und schwerwiegenden Gesundheitsgefährdung können auch Kantone die
 erforderlichen Verwaltungsmassnahmen treffen.
+21
+22
+
+SR 810.30
+Aufgehoben durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, mit
+Wirkung seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+
+21
+
+812.21
+
+Heilmittel
+
 Art. 59
 
 Meldepflicht, Meldesystem und Melderecht
@@ -1639,12 +1550,7 @@ a.
 
 auf das Heilmittel selbst, seine Anwendung oder auf unsachgemässe Kennzeichnung oder Gebrauchsanweisung zurückzuführen sind oder zurückgeführt werden könnten;
 
-23
-
-812.21
 b.
-
-Heilmittel
 
 die Gesundheit von Konsumentinnen und Konsumenten, Patientinnen und
 Patienten sowie Dritter und behandelter Tiere gefährden oder beeinträchtigen könnten.
@@ -1690,6 +1596,12 @@ bereich beiziehen oder damit beauftragen.
 
 zu Inspektionen nach Absatz 3 beiziehen oder mit solchen Inspektionen beauftragen.
 
+22
+
+812.21
+
+Heilmittelgesetz
+
 4. Abschnitt: Schweigepflicht und Datenbekanntgabe
 Art. 61
 
@@ -1697,14 +1609,7 @@ Schweigepflicht
 
 Die mit dem Vollzug dieses Gesetzes beauftragten Personen unterstehen der
 Schweigepflicht.
-
-24
-
-Arzneimittel und Medizinprodukte
-
 Art. 62
-
-812.21
 
 Vertraulichkeit von Daten
 
@@ -1759,7 +1664,12 @@ c.
 
 ausschliesslich Daten mitgeteilt werden, die für den Vollzug von Heilmittelvorschriften notwendig sind;
 
+23
+
+812.21
 d.
+
+Heilmittel
 
 keine Fabrikations- oder Geschäftsgeheimnisse offen gelegt werden, es sei
 denn, die Bekanntgabe von Daten sei zur Abwendung unmittelbar drohender
@@ -1769,12 +1679,6 @@ Gefahren für die Gesundheit erforderlich.
 
 lichen Daten an ausländische Behörden oder internationale Organisationen abschliessen, soweit es für den Vollzug dieses Gesetzes erforderlich ist.
 6 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
-
-25
-
-812.21
-
-Heilmittel
 
 5. Abschnitt: Gebühren
 Art. 65
@@ -1809,7 +1713,7 @@ Allgemeines
 Gesetzes erforderlich sind.
 2 Insbesondere kann es:
 
-26
+24
 
 a.
 
@@ -1822,6 +1726,10 @@ Bewilligungen und Zulassungen sistieren oder widerrufen;
 c.
 
 Betriebe schliessen;
+
+812.21
+
+Heilmittelgesetz
 
 d.
 
@@ -1837,11 +1745,7 @@ f.
 unzulässige Werbemittel beschlagnahmen, amtlich verwahren, vernichten
 sowie deren Verwendung verbieten und dieses Verbot auf Kosten der Verantwortlichen veröffentlichen;
 
-Arzneimittel und Medizinprodukte
-
 g.
-
-812.21
 
 die Werbung für ein bestimmtes Heilmittel bei schwerer oder wiederholter
 Widerhandlung gegen die Bestimmungen dieses Gesetzes über die Werbung
@@ -1883,6 +1787,12 @@ eine eigene Finanzierung und führt eine eigene Rechnung.
 4 Es kann für einzelne Aufgaben Private beiziehen.
 5 Es kann beratende Kommissionen sowie Expertinnen und Experten einsetzen.
 
+25
+
+812.21
+
+Heilmittel
+
 2. Abschnitt: Aufgaben und Leistungsauftrag
 Art. 69
 
@@ -1897,11 +1807,6 @@ gesetzlich übertragen werden;
 b.
 
 der Bundesrat im Rahmen des Leistungsauftrages zuweist.
-27
-
-812.21
-
-Heilmittel
 
 2 Es kann gegen Entgelt Dienstleistungen für Behörden und Private erbringen.
 3 Der Bundesrat kann das Institut beauftragen, bei der Vorbereitung der Erlasse auf
@@ -1940,21 +1845,31 @@ die Revisionsstelle.
 dentin oder den Präsidenten. Die Kantone haben für die Ernennung von maximal
 drei Mitgliedern ein Antragsrecht. Für das Honorar der Mitglieder des Institutsrates
 und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel
-6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 200024 sinngemäss.25
+6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 200023 sinngemäss.24
 3 Der Bundesrat ernennt die Direktorin oder den Direktor des Instituts nach Anhö-
 
 rung des Institutsrats und bezeichnet die Revisionsstelle.
+
+23
+24
+
+26
+
+SR 172.220.1
+Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
+(AS 2004 297; BBl 2002 7496 7514).
+
+812.21
+
+Heilmittelgesetz
+
 Art. 72
 
 Institutsrat
 
 Der Institutsrat:
-
-24
-25
-
-28
-
 a.
 
 bringt die Interessen des Instituts bei der Ausarbeitung von Leistungsauftrag
@@ -1969,17 +1884,7 @@ c.
 
 überwacht die Erfüllung von Leistungsauftrag und Leistungsvereinbarung;
 
-SR 172.220.1
-Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
-weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
-von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
-(AS 2004 297; BBl 2002 7496 7514).
-
-Arzneimittel und Medizinprodukte
-
 d.
-
-812.21
 
 beantragt dem Bundesrat die vom Bund für gemeinwirtschaftliche Leistungen des Instituts zu erbringenden Abgeltungen;
 
@@ -2048,6 +1953,12 @@ c.
 
 das richtige Funktionieren der Planungs-, Kontroll-, Steuerungs- und Berichtssysteme des Instituts.
 
+27
+
+812.21
+
+Heilmittel
+
 4. Abschnitt: Personal
 Art. 75
 
@@ -2055,23 +1966,13 @@ Anstellungsverhältnisse
 
 1 Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen kön-
 
-nen Verträge nach Obligationenrecht26 abgeschlossen werden.
+nen Verträge nach Obligationenrecht25 abgeschlossen werden.
 2 Der Bundesrat erlässt die erforderlichen Vorschriften. Er beachtet dabei die zur
 
 Aufgabenerfüllung notwendige Autonomie des Instituts. Für den Lohn der Angehörigen des geschäftsleitenden Kaders und weiteren Personals, das in vergleichbarer
-Weise entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Ver26
-
-SR 220
-
-29
-
-812.21
-
-Heilmittel
-
-tragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
-24. März 200027 sinngemäss.28
-Art. 7629
+Weise entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom
+24. März 200026 sinngemäss.27
+Art. 7628
 
 Pensionskasse
 
@@ -2108,6 +2009,28 @@ Rechnungswesen
 
 Voranschlag und Rechnung des Instituts sind unabhängig von Voranschlag und
 Rechnung des Bundes zu führen.
+
+25
+26
+27
+
+28
+
+28
+
+SR 220
+SR 172.220.1
+Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
+(AS 2004 297; BBl 2002 7496 7514).
+Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+
+812.21
+
+Heilmittelgesetz
+
 Art. 79
 
 Gewinn und Verlust
@@ -2124,27 +2047,8 @@ Art. 80
 
 Haftung
 
-Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195830 sinngemäss.
-27
-28
-
-29
-
-30
-
-SR 172.220.1
-Dritter Satz eingefügt durch Ziff. I 4 des BG vom 20. Juni 2003 über die Entlöhnung und
-weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
-von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004
-(AS 2004 297; BBl 2002 7496 7514).
-Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
-(AS 2013 1493; BBl 2011 6703).
-
-Arzneimittel und Medizinprodukte
-
+Das Institut haftet für seine Verbindlichkeiten. Im Übrigen gilt Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195829 sinngemäss.
 Art. 81
-
-812.21
 
 Steuerfreiheit
 
@@ -2190,16 +2094,41 @@ nicht ausdrücklich dem Bund übertragen sind.
 
 2 Die Kantone teilen dem Institut ihre das Heilmittelwesen betreffenden Erlasse mit.
 
+29
+
+SR 170.32
+
+29
+
+812.21
+
+Heilmittel
+
+3 Es ist zudem berechtigt, gegen Entscheide letzter kantonaler Instanzen, die in
+
+Anwendung des Humanforschungsgesetzes vom 30. September 201130 ergangen
+sind, Beschwerde zu führen (Art. 89 Abs. 2 Bst. a des Bundesgerichtsgesetzes vom
+17. Juni 200531).32
+
 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 Art. 84
 
-…31
+…33
 
 1 Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfah-
 
-ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196832 über
-das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200533 und
-dem Bundesgerichtsgesetz vom 17. Juni 200534.35
+ren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 196834 über
+das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 200535 und
+dem Bundesgerichtsgesetz vom 17. Juni 200536.37
+2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
+
+Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.38
+3 Es ist zudem berechtigt, gegen Entscheide letzter kantonaler Instanzen, die in
+
+Anwendung des Humanforschungsgesetzes vom 30. September 201139 ergangen
+sind, Beschwerde zu führen (Art. 89 Abs. 2 Bst. a des Bundesgerichtsgesetzes vom
+17. Juni 200540).41
+Art. 8542
 
 30
 31
@@ -2207,8 +2136,21 @@ dem Bundesgerichtsgesetz vom 17. Juni 200534.35
 33
 34
 35
+36
+37
+38
 
-SR 170.32
+39
+40
+41
+42
+
+30
+
+SR 810.30
+SR 173.110
+Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 172.021
@@ -2216,26 +2158,27 @@ SR 173.32
 SR 173.110
 Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-31
+Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+SR 810.30
+SR 173.110
+Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 812.21
 
-Heilmittel
+Heilmittelgesetz
 
-2 Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des
-
-Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.36
-Art. 8537
-
-8. Kapitel: Strafbestimmungen38
+8. Kapitel: Strafbestimmungen43
 Art. 86
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch39 oder dem
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch44 oder dem
 
-Betäubungsmittelgesetz vom 3. Oktober 195140 vorliegt, wird mit Gefängnis oder
+Betäubungsmittelgesetz vom 3. Oktober 195145 vorliegt, wird mit Gefängnis oder
 mit Busse bis zu 200 000 Franken bestraft, wer die Gesundheit von Menschen
 gefährdet, indem er oder sie vorsätzlich:
 a.
@@ -2273,36 +2216,16 @@ bis zu 500 000 Franken bestraft.
 3 Wer fahrlässig handelt, wird mit Gefängnis bis zu sechs Monaten oder mit Busse
 
 bis zu 100 000 Franken bestraft.
-
-36
-
-37
-38
-
-39
-40
-
-32
-
-Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-SR 311.0
-SR 812.121
-
-Arzneimittel und Medizinprodukte
-
 Art. 87
-
-812.21
 
 Übertretungen
 
 1 Mit Haft oder mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
+
+43
+
+44
+45
 
 a.
 
@@ -2321,10 +2244,22 @@ d.
 
 Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verletzt;
 
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+SR 311.0
+SR 812.121
+
+31
+
+812.21
+
+Heilmittel
+
 e.
 
 die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des
-Strafgesetzbuches41 verletzt sind;
+Strafgesetzbuches46 verletzt sind;
 
 f.
 
@@ -2353,34 +2288,37 @@ Anwendbarkeit anderer Strafandrohungen
 Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte
 Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im
-Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199542 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
+Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 199547 über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
 Art. 89
 
 Verwaltungsstrafrecht
 
 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) des Bundesgesetzes
-vom 22. März 197443 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
-41
-42
-43
-
-SR 311.0
-SR 946.51
-SR 313.0
-
-33
-
-812.21
+vom 22. März 197448 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 Art. 90
-
-Heilmittel
 
 Strafverfolgung
 
 1 Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut nach den
 
-Bestimmungen des Bundesgesetzes vom 22. März 197444 über das Verwaltungsstrafrecht geführt.
+Bestimmungen des Bundesgesetzes vom 22. März 197449 über das Verwaltungsstrafrecht geführt.
 2 Die Strafverfolgung im Vollzugsbereich der Kantone ist Sache der Kantone.
+
+46
+47
+48
+49
+
+32
+
+SR 311.0
+SR 946.51
+SR 313.0
+SR 313.0
+
+812.21
+
+Heilmittelgesetz
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Einführungs- und Übergangsbestimmungen
@@ -2424,35 +2362,37 @@ Hängige Verfahren
 
 1 Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor dem Bundesamt
 
-für Gesundheit, dem Bundesamt für Veterinärwesen, der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle
-der Heilmittel sowie vor den erstinstanzlichen kantonalen Verwaltungsbehörden
-44
-
-34
-
-SR 313.0
-
-Arzneimittel und Medizinprodukte
-
-812.21
-
-hängig sind, werden nach den Bestimmungen dieses Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
+für Gesundheit, dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen50,
+der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen
+Vereinigung für die Kontrolle der Heilmittel sowie vor den erstinstanzlichen kantonalen Verwaltungsbehörden hängig sind, werden nach den Bestimmungen dieses
+Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
 2 Verfahrenshandlungen, die von den bisher zuständigen Behörden in diesen Ver-
 
 fahren vorgenommen wurden, bleiben gültig, sofern sie nicht im Widerspruch zu
 den materiellen Bestimmungen dieses Gesetzes stehen.
+50
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+33
+
+812.21
+
+Heilmittel
+
 Art. 95
 
 Übergangsbestimmungen
 
 1 Registrierungen von Arzneimitteln des Bundesamtes für Gesundheit, des Bundes-
 
-amtes für Veterinärwesen und der Interkantonalen Kontrollstelle für Heilmittel
-behalten ihre Gültigkeit bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes.
-2 Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2013
+amtes für Lebensmittelsicherheit und Veterinärwesen und der Interkantonalen Kontrollstelle für Heilmittel behalten ihre Gültigkeit bis spätestens fünf Jahre nach
+Inkrafttreten dieses Gesetzes.
+2 Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2017
 
 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist
-vom Institut zugelassen werden.45 Vorbehalten bleiben:
+vom Institut zugelassen werden.51 Vorbehalten bleiben:
 a.
 
 der Widerruf einer Zulassung durch den Kanton;
@@ -2481,7 +2421,7 @@ Inkrafttreten dieses Gesetzes einstellen. Der Bundesrat kann bei Nachweis einer
 genügenden Aus- und Weiterbildung Ausnahmen vorsehen.
 7 Verwaltungsmassnahmen des Instituts nach Artikel 66 bleiben vorbehalten.
 
-Art. 95a46
+Art. 95a52
 
 Übergangsbestimmung zur Änderung vom 13. Juni 2008
 
@@ -2489,56 +2429,51 @@ Für Arzneimittel, die im Zeitpunkt des Inkrafttretens der Änderung vom 13. Jun
 zugelassen sind, beginnen die Fristen nach Artikel 16a Absatz 1 mit Datum des
 Inkrafttretens dieser Änderung zu laufen.
 
-45
-46
+2. Abschnitt: Referendum und Inkrafttreten
+Art. 96
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+51
+52
 
-Fassung gemäss Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4873; BBl 2007 2393).
+34
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4137; BBl 2013 3281 3289).
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010
 (AS 2008 4873, 2010 4027; BBl 2007 2393).
+
+Heilmittelgesetz
+
+812.21
+
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens:53 1. Januar 2002
+Artikel 71 und 72: 1. Oktober 2001
+
+53
+
+BRB vom 28. Sept. 2001.
 
 35
 
 812.21
 
-2. Abschnitt: Referendum und Inkrafttreten
-Art. 96
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens:47 1. Januar 2002
-Artikel 71 und 72: 1. Oktober 2001
-
-47
-
-36
-
-BRB vom 28. Sept. 2001.
-
 Heilmittel
 
-Arzneimittel und Medizinprodukte
-
-812.21
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Pharmakopöegesetz vom 6. Oktober 198948 wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 198954 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…49
+…55
 
-48
-49
+54
+55
+
+36
 
 [AS 1990 570]
 Die Änderungen können unter AS 2001 2790 konsultiert werden.
-
-37
-
-812.21
-
-38
-
-Heilmittel
