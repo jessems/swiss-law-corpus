@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "215.110"
-title: "Verordnung über das Bergregal und die Nutzung des Untergrundes"
+title: "Gesetz über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/85302/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17312"
 format: "pdf-layout"
 ---
 
-# Verordnung über das Bergregal und die Nutzung des Untergrundes[^1]
+# Gesetz über das Bergregal und die Nutzung des Untergrundes[^1]
 
 (Vom 10. Februar 1999)
 
@@ -21,15 +21,15 @@ beschliesst:
 
 # I. Gegenstand
 
-###### § 1 1. Geltungsbereich
+###### § 1[^3] 1. Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt das Bergregal und die Nutzung des Untergrundes.
+<sup>1</sup> Dieses Gesetz regelt das Bergregal und die Nutzung des Untergrundes.
 
 <sup>2</sup> Besondere Vorschriften des Bundes und des Kantons bleiben vorbehalten.
 
-###### § 2 2. Zweck
+###### § 2[^4] 2. Zweck
 
-Diese Verordnung bezweckt die wirtschaftliche und umweltschonende Nutzung der Bodenschätze und des Untergrundes.
+Dieses Gesetz bezweckt die wirtschaftliche und umweltschonende Nutzung der Bodenschätze und des Untergrundes.
 
 # II. Begriffe
 
@@ -74,7 +74,7 @@ Konzessionspflichtige Tätigkeiten sind insbesondere:
 - b) der Abbau von Gesteinsmaterial im Untergrund;
 - c) die Veränderung des Erdinnern, namentlich durch das Ausbrechen, Betreiben und Auffüllen von Stollen und Kavernen;
 - d) das Erstellen von Bauwerken und die Montage von festen Einrichtungen im Erdinnern;
-- e) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung 5 000 Kilowatt (kWth) oder mehr beträgt.
+- e) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung 5000 Kilowatt (kWth) oder mehr beträgt.
 
 ###### § 9 3. Bewilligungspflichtige Nutzungen
 
@@ -82,7 +82,7 @@ Bewilligungspflichtig sind folgende Nutzungen:
 
 - a) Vorbereitungsmassnahmen für eine Nutzung des Bergregals oder des Untergrundes, wie Probebohrungen, Grabungen und andere Bodenuntersuchungen;
 - b) die gewerbsmässige Nutzung von Höhlen, die unter der Hoheit des Staates stehen;
-- c) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung weniger als 5 000 Kilowatt (kWth) beträgt.
+- c) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung weniger als 5000 Kilowatt (kWth) beträgt.
 
 ###### § 10 4. Mehrere Bewerber
 
@@ -97,7 +97,7 @@ Bei mehreren Konzessionsgesuchen ist die Konzession jenem Bewerber zu erteilen, 
 
 <sup>2</sup> Der Grundeigentümer kann vom Konzessionär oder Bewilligungsnehmer die Übernahme des Grundstückes verlangen, wenn ihm die Nutzung des Bodens länger als drei Jahre entzogen wird, oder wenn der Boden zur bisherigen Bewirtschaftung dauernd unbrauchbar geworden ist.
 
-<sup>3</sup> Enteignungsverfügungen können nach Massgabe der Verordnung über die Verwaltungsrechtspflege mit Beschwerde an den Regierungsrat angefochten werden. Die Enteignung richtet sich im Übrigen nach der kantonalen Enteignungsgesetzgebung.
+<sup>3</sup> Enteignungsverfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde an den Regierungsrat angefochten werden. Die Enteignung richtet sich im Übrigen nach der kantonalen Enteignungsgesetzgebung.
 
 ###### § 12 6. Haftung
 
@@ -242,7 +242,7 @@ Für die Beendigung der Bewilligung gelten die §§ 18 bis 21 sinngemäss.
 
 <sup>1</sup> Der Regierungsrat oder das von ihm bezeichnete Departement ist befugt, für konzessionspflichtige Tätigkeiten im Sinne von § 8 Bst. a - c einen kantonalen Nutzungsplan mit den zugehörigen Vorschriften zu erlassen.
 
-<sup>2</sup> In Bezug auf Wirkung und Verfahren gelten die §§ 10 und 11 des Planungs- und Baugesetzes vom 14. Mai 1987[^3] sinngemäss.
+<sup>2</sup> In Bezug auf Wirkung und Verfahren gelten die §§ 10 und 11 des Planungs- und Baugesetzes vom 14. Mai 1987[^5] sinngemäss.
 
 ###### § 32 2. Gesuch
 
@@ -326,7 +326,7 @@ Für die Beendigung der Bewilligung gelten die §§ 18 bis 21 sinngemäss.
 
 ###### § 43 c) Einmalige Abgabe
 
-<sup>1</sup> Die einmalige Konzessionsabgabe für die Nutzung des Bergregals oder des Untergrundes beträgt Fr. 10 000.- bis Fr. 500 000.-.
+<sup>1</sup> Die einmalige Konzessionsabgabe für die Nutzung des Bergregals oder des Untergrundes beträgt Fr. 10 000.-- bis Fr. 500 000.--.
 
 <sup>2</sup> Mit Zustimmung der Konzessionsbehörde kann die Bezahlung der einmaligen Konzessionsabgabe auf höchstens fünf Jahre aufgeteilt werden. Die so gestundete Summe ist angemessen zu verzinsen.
 
@@ -338,9 +338,9 @@ Für die Beendigung der Bewilligung gelten die §§ 18 bis 21 sinngemäss.
 - b) zehn Prozent der Einnahmen oder des marktüblichen Entgeltes für die Ablagerung des Materials;
 - c) zwischen 1 und 5 Prozent des Marktwertes der dem Untergrund entzogenen Bruttoenergiemenge.
 
-<sup>2</sup> Für die übrigen konzessionspflichtigen Nutzungen des Untergrundes betragen die jährlich zu entrichtenden Konzessionsabgaben bei Kavernen und Stollen sowie anderen Bauten und Anlagen Fr. -.50 bis Fr. 4.- je Kubikmeter des nutzbaren Netto-Volumens der Anlage. Die Konzessionsbehörde kann in der Konzession die Indexierung dieses Abgabenansatzes vorsehen.
+<sup>2</sup> Für die übrigen konzessionspflichtigen Nutzungen des Untergrundes betragen die jährlich zu entrichtenden Konzessionsabgaben bei Kavernen und Stollen sowie anderen Bauten und Anlagen Fr. -.50 bis Fr. 4.-- je Kubikmeter des nutzbaren Netto-Volumens der Anlage. Die Konzessionsbehörde kann in der Konzession die Indexierung dieses Abgabenansatzes vorsehen.
 
-<sup>3</sup> Den jeweiligen Standortgemeinden steht ein Anteil von 30 % dieser Abgaben zu.
+<sup>3</sup> Den jeweiligen Standortgemeinden steht ein Anteil von 30% dieser Abgaben zu.
 
 ###### § 45 e) Fälligkeit
 
@@ -356,28 +356,32 @@ Der Regierungsrat ist mit dem Vollzug dieser Verordnung beauftragt und erlässt 
 
 ###### § 47 2. Änderung von Erlassen
 
-Die Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^4] wird wie folgt geändert:
+Die Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^6] wird wie folgt geändert:
 
 § 54 Buchstabe c wird aufgehoben.
 
-###### § 48 3. Übergangsbestimmung
+###### § 48[^7] 3. Übergangsbestimmung
 
-<sup>1</sup> Wer bei Inkrafttreten dieser Verordnung ohne Konzession oder Bewilligung das Bergregal oder den Untergrund nutzt, hat innert Jahresfrist um die erforderliche Konzession oder Bewilligung nachzusuchen.
+<sup>1</sup> Wer bei Inkrafttreten dieses Erlasses ohne Konzession oder Bewilligung das Bergregal oder den Untergrund nutzt, hat innert Jahresfrist um die erforderliche Konzession oder Bewilligung nachzusuchen.
 
 <sup>2</sup> Wird eine Konzession oder eine Bewilligung nicht erteilt, so kann der Kanton die Anlagen und Einrichtungen innert fünf Jahren gegen Entschädigung des Zeitwertes übernehmen.
 
-<sup>3</sup> Bestehende Konzessionen und Bewilligungen zur Nutzung des Bergregals oder des Untergrundes bleiben bestehen, unterstehen jedoch den Bestimmungen dieser Verordnung, soweit nicht wohlerworbene Rechte betroffen sind.
+<sup>3</sup> Bestehende Konzessionen und Bewilligungen zur Nutzung des Bergregals oder des Untergrundes bleiben bestehen, unterstehen jedoch den Bestimmungen dieses Gesetzes, soweit nicht wohlerworbene Rechte betroffen sind.
 
-###### § 49 4. Referendum, Inkrafttreten
+###### § 49[^8] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: Abl 1999 265.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl 1999 265 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80o) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 210.100.
-[^3]: SRSZ 400.100.
-[^4]: SRSZ 234.110.
-[^5]: In Kraft getreten am 1. Juli 2000 (Abl 2000 845).
+[^3]: Abs. 1 in der Fassung vom 25. September 2013.
+[^4]: Fassung vom 25. September 2013.
+[^5]: SRSZ 400.100.
+[^6]: SRSZ 234.110.
+[^7]: Abs. 1 und 3 in der Fassung vom 25. September 2013.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: 1. Juli 2000 (Abl 2000 845); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
