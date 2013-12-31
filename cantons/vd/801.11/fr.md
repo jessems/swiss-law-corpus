@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "801.11"
 title: "LOI sur l'Association vaudoise d'aide et de soins à domicile"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2265d5ff-11b7-4198-82d9-c0ed749c204f/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/33fc2e13-9cfc-4513-b73f-633ffc75f2bd/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18592"
 format: "portal-html"
 ---
@@ -182,7 +182,7 @@ décrète
 
 ###### Art. 18 Principe de financement[^2]
 
-<sup>1</sup> Les charges de l'AVASAD et des A/F sont couvertes, premièrement, par leurs ressources propres et, en second lieu, par moitié par l'Etat et les communes sous forme de prestations pécuniaires.
+<sup>1</sup> Les charges de l'AVASAD et des A/F sont couvertes, premièrement, par leurs ressources propres et, en second lieu, par les contributions de l'Etat et des communes.
 
 <sup>2</sup> Les subventions de l'Etat et des communes sont versées à l'AVASAD. Celle-ci redistribue la part dévolue aux A/F sur la base du budget définitif arrêté conformément à l'article 23.
 
@@ -198,17 +198,32 @@ décrète
 
 ###### Art. 20 Contribution de l'Etat et des communes[^3] – a) Principes généraux
 
-<sup>1</sup> La contribution de l'Etat et des communes est déterminée chaque année prospectivement sur la base des ressources propres de l'AVASAD et des A/F, des prestations à fournir et des ressources en personnel et en infrastructures nécessaires à cet égard, des programmes qui leur sont confiés, ainsi que de leur activité antérieure et de leurs perspectives de développement, au vu notamment de l'évolution des besoins de la population.
+<sup>1</sup> Les contributions de l'Etat et des communes sont déterminées chaque année prospectivement sur la base des ressources propres de l'AVASAD et des A/F, des prestations à fournir et des ressources en personnel et en infrastructures nécessaires à cet égard, des programmes qui leur sont confiés, ainsi que de leur activité antérieure et de leurs perspectives de développement, au vu notamment de l'évolution des besoins de la population.
 
-<sup>2</sup> Cette contribution est destinée, d'une part, à couvrir les frais de fonctionnement généraux de l'AVASAD et des A/F et, d'autre part, à réduire les coûts des prestations d'aide et de soins à domicile à charge des bénéficiaires en fonction de leurs ressources, conformément aux critères d'octroi et à la délégation de compétence conférée à l'AVASAD par la législation sur l'aide aux personnes recourant à l'action médico-sociale (LAPRAMS).
+<sup>2</sup> Les modalités de répartition des contributions respectives de l'Etat et des communes sont définies aux articles 20a et 20b ci-après.
 
-###### Art. 21 Répartition de la contribution des communes[^4]
+###### Art. 20a b) Contribution de l'Etat[^4]
+
+<sup>1</sup> L'Etat couvre seul :
+
+- a. les frais de fonctionnement généraux de l'AVASAD (coûts du siège) ;
+- b. le financement résiduel du coût des prestations relevant de l'assurance obligatoire des soins facturées conformément à la loi fédérale sur l'assurance-maladie et à ses dispositions d'application.
+
+<sup>2</sup> L'Etat finance également seul le coût des projets qu'il confie à l'AVASAD.
+
+###### Art. 20b c) Contribution de l'Etat et des communes[^5]
+
+<sup>1</sup> Les charges de l'AVASAD et des A/F non couvertes par les ressources propres selon l'article 19 et par la contribution de l'Etat selon l'article 20a sont réparties par moitié entre l'Etat et les communes.
+
+<sup>2</sup> Dès l'année 2016 et pour les années suivantes, le montant qui dépasse les charges non couvertes au sens de l'alinéa 1 ci-dessus par rapport au décompte de l'année 2015 est réparti à raison de deux tiers pour l'Etat et un tiers pour les communes.
+
+###### Art. 21 Répartition de la contribution des communes[^6]
 
 <sup>1</sup> La contribution de chaque commune est calculée d'après le chiffre de la population des communes tel qu'il est établi par le recensement annuel.
 
-###### Art. 22 Contribution de l'Etat[^5]
+###### Art. 22 Versement des contributions de l'Etat[^7]
 
-<sup>1</sup> La contribution de l'Etat est inscrite au budget du département. Elle fait chaque année l'objet d'une convention entre le département et l'AVASAD, qui porte notamment sur :
+<sup>1</sup> Les contributions de l'Etat sont inscrites au budget du département. Elles font chaque année l'objet d'une convention entre le département et l'AVASAD, qui porte notamment sur :
 
 - a. le montant des subventions allouées et les modalités de leur versement ;
 - b. les informations et les résultats attendus de la part de l'AVASAD et des A/F ;
@@ -216,7 +231,7 @@ décrète
 
 <sup>2</sup> Les dispositions de la loi sur les réseaux de soins en matière de répartition des ressources publiques et de soutien à des projets régionaux présentant un intérêt cantonal sont réservées.
 
-###### Art. 23 Cycle budgétaire[^6] – a) Budget
+###### Art. 23 Cycle budgétaire[^8] – a) Budget
 
 <sup>1</sup> Sur la base des informations transmises par le département et par les A/F, l'AVASAD établit un budget provisoire et le transmet au département. Ce budget détaille les charges et recettes de l'AVASAD elle-même, ainsi que des A/F.
 
@@ -246,9 +261,7 @@ décrète
 
 # Chapitre IV Dispositions transitoires et finales
 
-###### Art. 28 Disposition transitoire[^7]
-
-<sup>1</sup> Pendant les cinq ans suivants l'entrée en vigueur de la présente loi, l'Etat continue à assumer seul la subvention destinée à la prise en charge des coûts du "pilotage des services" du siège de l'AVASAD, à hauteur de 12 millions de francs. Cette subvention vient en déduction de la contribution due paritairement par l'Etat et les communes conformément aux articles 18 et 20. A l'échéance des cinq ans, l'Etat s'assure de la neutralité financière de la bascule des coûts du "pilotage des services" pour les communes.
+###### Art. 28 …[^9]
 
 ###### Art. 29 Abrogation
 
@@ -259,13 +272,15 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^2]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Art. 20a; entrée en vigueur au 01.01.2014; Introduction Art. 20b; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification Al. 1-2; entrée en vigueur au 01.01.2020)
-[^3]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014; Introduction Art. 20a; entrée en vigueur au 01.01.2014; Introduction Art. 20b; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Abrogation Al. 2; entrée en vigueur au 01.01.2020)
-[^4]: Historique: Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
-[^5]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20a; entrée en vigueur au 01.01.2014; Introduction Art. 20b; entrée en vigueur au 01.01.2014; Modification Al. t,1; entrée en vigueur au 01.01.2014)
-[^6]: Historique: Modif. 2 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.01.2020)
-[^7]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20a; entrée en vigueur au 01.01.2014; Introduction Art. 20b; entrée en vigueur au 01.01.2014; Abrogation Art. 28; entrée en vigueur au 01.01.2014)
-[^8]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^9]: Loi fédérale du 16.12.2005 sur l'agrément et la surveillance des réviseurs (RS 221.302)
-[^10]: Voir l'organigramme de l'Etat de Vaud
-[^11]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+[^2]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification Al. 1-2; entrée en vigueur au 01.01.2020)
+[^3]: Historique: Modif. 1 du 05.11.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Abrogation Al. 2; entrée en vigueur au 01.01.2020)
+[^4]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20a; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
+[^5]: Historique: Modif. 1 du 05.11.2013 (Introduction Art. 20b; entrée en vigueur au 01.01.2014) / Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
+[^6]: Historique: Modif. 2 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^7]: Historique: Modif. 1 du 05.11.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2014)
+[^8]: Historique: Modif. 2 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^9]: Historique: Modif. 1 du 05.11.2013 (Abrogation Art. 28; entrée en vigueur au 01.01.2014)
+[^10]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^11]: Loi fédérale du 16.12.2005 sur l'agrément et la surveillance des réviseurs (RS 221.302)
+[^12]: Voir l'organigramme de l'Etat de Vaud
+[^13]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
