@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2012-11-07"
-source: "https://www.lexfind.ch/tolv/172321/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -125,12 +125,14 @@ l’environnement et de tous dommages-intérêts éventuels.
 
 Chapitre VI Financement
 Art. 16 Etude et assainissements de peu d’importance
-1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au
-sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année.Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance,
-les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32b bis de la loi fédérale sur la protection de l'environnement,
-du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7
-octobre 1983, et 7A, al. 2, de la présente loi).(4)
-2 Il en informe régulièrement le Grand Conseil.
+1 A titre exceptionnel, si des circonstances particulières empêchent absolument le Conseil d'Etat de requérir un crédit supplémentaire, il peut engager les dépenses nécessaires à
+l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année et
+déposer ultérieurement au Grand Conseil un projet de loi l'autorisant. (8) Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu
+d'importance, les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32bbis de la loi fédérale sur la protection de
+l'environnement, du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de
+l’environnement, du 7 octobre 1983, et 7A, al. 2, de la présente loi).(4)
+2 Les dispositions relatives aux crédits urgents figurant dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, sont applicables. (8)
+3 Le Conseil d'Etat en informe immédiatement le Grand Conseil. (8)
 Art. 17 Crédit d'investissement
 Le Conseil d'Etat soumet à l'approbation du Grand Conseil, sous forme de projet de loi ouvrant un crédit d'investissement, le financement de projets d'assainissement dans lequel l'Etat
 est impliqué en qualité de perturbateur ou pour lesquels il entend se substituer à un perturbateur défaillant.
@@ -196,6 +198,7 @@ Entrée en vigueur
 26.09.2010
 01.01.2011
 13.10.2011
+04.10.2013
 
 27.01.2007
 01.01.2009
@@ -204,6 +207,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 07.11.2012
+01.01.2014
 
 Modifications :
 1. n.t. : 14/2; a. : 14/3, 14/4
@@ -213,3 +217,4 @@ Modifications :
 5. a. : 23
 6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22)
 7. n. : 14/3; n.t. : 14/2
+8. n. : 16/3; n.t. : 16/1 phr. 1, 16/2
