@@ -1,24 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "312.420"
-title: "Veterinärverordnung"
+title: "Veterinärgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/83931/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16997"
 format: "pdf"
 ---
 
 312.420
-Veterinärverordnung
+Veterinärgesetz (VetG)
 
 1
 
 (Vom 26. Oktober 2011)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Bst. e der Kantonsverfassung2 und Art. 8b ff. des Konkordats
-betreffend das Laboratorium der Urkantone3, nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf Art. 8b ff. des Konkordats betreffend das Laboratorium der Urkantone 2, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -26,7 +25,7 @@ I. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-Diese Verordnung regelt den Vollzug der Veterinärgesetzgebung.
+Dieses Gesetz regelt den Vollzug der Veterinärgesetzgebung.
 Vorbehalten bleiben die besonderen Vorschriften eidgenössischer, interkantonaler und kantonaler Erlasse, insbesondere des Konkordats betreffend das Laboratorium der Urkantone.
 3
 Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen
@@ -38,7 +37,6 @@ und Männer.
 
 Zusammenarbeit
 
-1
 Kanton, Bezirke und Gemeinden arbeiten untereinander sowie mit Organisationen und Privatpersonen zusammen.
 2
 Sie können zur Erbringung ihrer Leistungen mit anderen Kantonen, Bezirken,
@@ -47,6 +45,7 @@ andere Organisationen gründen.
 3
 Der Kanton pflegt die Zusammenarbeit mit anderen Kantonen, insbesondere
 im Rahmen des Konkordats betreffend das Laboratorium der Urkantone.
+1
 
 II. Organisation und Zuständigkeiten
 
@@ -64,7 +63,7 @@ b) bestimmt die Notschlachtlokale und die Betriebe, in denen Notschlachtungen du
 c) bezeichnet die Datenbank für die Registrierung der Hunde.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -75,7 +74,7 @@ Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft:
 a) ist die Registrierungsstelle für Betriebe und Tierhaltungen, für welche nach
-Bundesrecht eine Registrierungspflicht besteht, soweit diese Verordnung und
+Bundesrecht eine Registrierungspflicht besteht, soweit dieses Gesetz und
 die dazugehörenden Ausführungserlasse keine Ausnahmen vorsehen;
 b) koordiniert die Inspektionen auf Landwirtschaftsbetrieben;
 c) zieht die Tierhalterbeiträge ein.
@@ -160,7 +159,6 @@ B. Organe der Gemeinden
 
 Wasenmeister
 
-1
 Jede Gemeinde bestimmt für ihr Gebiet einen Wasenmeister. Mehrere Gemeinden können gemeinsam einen Wasenmeister bezeichnen.
 2
 Der Wasenmeister sorgt für die unschädliche Beseitigung der Tierköper und
@@ -168,6 +166,7 @@ Der Wasenmeister sorgt für die unschädliche Beseitigung der Tierköper und
 3
 Der Kantonstierarzt kann dem Wasenmeister weitere Aufgaben im Bereich der
 Seuchenüberwachung und -bekämpfung übertragen.
+1
 
 § 13
 
@@ -182,11 +181,11 @@ a) Anordnungen des Kantonstierarztes bekannt zu machen;
 b) die Einhaltung von Sperrmassnahmen zu überwachen;
 c) bei der Reinigung und Desinfektion von Personen, Tieren, Bauten und Anlagen mitzuwirken sowie im Rahmen ihrer Möglichkeiten das erforderliche Material und Hilfspersonal zur Verfügung zu stellen.
 3
-Die Gemeinden haben für eine angemessene Aus- und Weiterbildung der Wasenmeister und des Hilfspersonals zu sorgen, wobei der Kantonstierarzt Aus- und
-Weiterbildungskurse für obligatorisch erklären kann.
+Die Gemeinden haben für eine angemessene Aus- und Weiterbildung der
+Wasenmeister und des Hilfspersonals zu sorgen, wobei der Kantonstierarzt Ausund Weiterbildungskurse für obligatorisch erklären kann.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -198,42 +197,42 @@ A. Entschädigungen für Tierverluste
 
 Grundsatz
 
-1
 Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen werden
 nach der Bundesgesetzgebung und den nachfolgenden Bestimmungen geleistet.
 2
 Der Regierungsrat kann weitere Entschädigungsfälle sowie auch Beiträge an
 Bekämpfungsmassnahmen vorsehen.
+1
 
 § 15
 
 Schätzungs- und Entschädigungsverfahren
 
-1
 Der Kantonstierarzt schätzt die zu entschädigenden Tiere und legt den Schätzungswert sowie die Entschädigung fest.
 2
 Er kann Schätzungsexperten und in Spezialfällen Fachexperten beiziehen.
+1
 
 § 16
 
 Höhe der Entschädigung
 
-1
 Die Entschädigungen betragen bei auszurottenden Seuchen 90 Prozent und
 bei zu bekämpfenden Seuchen 80 Prozent des Schätzungswertes.
 2
 Der Verwertungserlös ist an die Entschädigung anzurechnen.
+1
 
 § 17
 
 Ausschluss oder Herabsetzung der Entschädigung
 
-1
 Es gelten die Ausschluss- und Herabsetzungsgründe gemäss Bundesgesetzgebung.
 2
 Der Regierungsrat kann weitere Ausschluss- und Herabsetzungsgründe festlegen.
 3
 Zu Unrecht entrichtete Entschädigungen können durch Verfügung zurückgefordert werden.
+1
 
 B. Tierverkehr
 § 18
@@ -254,11 +253,11 @@ Der Kantonstierarzt vollzieht die Vorschriften über die Registrierung und Kennz
 4
 
 312.420
+2
 Die Gemeinden und die Kantonspolizei erhalten Zugriff auf die Datenbank, in
 welcher Hunde registriert werden.
 3
 Sie überprüfen, ob die auf dem Gemeindegebiet gehaltenen Hunde gekennzeichnet und registriert sind. Sie melden nicht registrierte Hunde oder ausstehende Mutationen dem Kantonstierarzt.
-2
 
 § 20
 
@@ -281,12 +280,12 @@ D. Entsorgung von tierischen Nebenprodukten
 
 Gemeindesammelstellen
 
-1
 Jede Gemeinde betreibt eine Gemeindesammelstelle und ist für die Abfuhr
 tierischer Nebenprodukte in die regionalen Tierkörpersammelstellen verantwortlich.
 2
 Führt eine Gemeinde mit Bewilligung des Kantonstierarztes keine Gemeindesammelstelle, so kann gegen eine Pauschalentschädigung direkt die regionale
 Tierkörpersammelstelle benutzt werden.
+1
 
 § 23
 
@@ -307,7 +306,7 @@ Wasenplätze
 
 Jede Gemeinde sorgt für einen geeigneten Wasenplatz. Mehrere Gemeinden
 können gemeinsame Wasenplätze bezeichnen.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
 
@@ -317,12 +316,12 @@ IV. Lebensmittelsicherheit
 
 Notschlachtungen
 
-1
 Für die Schlachtung von kranken Nutztieren ist der Tierhalter verpflichtet, ein
 Notschlachtlokal oder einen Betrieb, der für Notschlachtungen zugelassen ist,
 aufzusuchen.
 2
 Die Träger der Notschlachtlokale regeln die Benützung und setzen die Gebühren fest.
+1
 
 V. Tierschutz
 § 26
@@ -333,9 +332,10 @@ Widerhandlungen gegen die Tierschutzgesetzgebung, die bei der amtlichen oder
 beruflichen Tätigkeit bekannt werden, sind dem Kantonstierarzt unverzüglich zu
 melden durch:
 a) Polizeiorgane;
-b) Vollzugsorgane nach dieser Verordnung und dem Gesetz über das Halten von
-Hunden4;
-c) Personen, die einen nach dieser Verordnung melde- oder bewilligungspflichtigen Beruf ausüben.
+b) Vollzugsorgane nach diesem Gesetz und dem Gesetz über das Halten von
+Hunden 3;
+c) Personen, die einen nach diesem Gesetz melde- oder bewilligungspflichtigen
+Beruf ausüben.
 § 27
 
 Massnahmen bei Hunden
@@ -351,14 +351,12 @@ VI. Tiergesundheitsberufe
 
 Allgemeines
 
-Die Bestimmungen der Gesundheitsverordnung5 und deren Ausführungserlasse
-gelten, soweit diese Verordnung nichts anderes vorsieht, sinngemäss auch für
-Tierärzte und die übrigen Tiergesundheitsberufe. Davon ausgenommen ist die
-Bestimmung über die Verschwiegenheit.
+1
+Die Bestimmungen des Gesundheitsgesetzes 4 und dessen Ausführungserlasse
+gelten, soweit dieses Gesetz nichts anderes vorsieht, sinngemäss auch für Tierärzte und die übrigen Tiergesundheitsberufe. Davon ausgenommen ist die Bestimmung über die Verschwiegenheit.
 2
 Bei der Bezeichnung der bewilligungspflichtigen Berufe berücksichtigt der
 Regierungsrat das Gefährdungspotenzial hinsichtlich Schutz der Tiere, Tiergesundheit und Lebensmittelsicherheit.
-1
 
 § 29
 
@@ -366,6 +364,7 @@ Tierärzte
 
 Tierärzte mit Berufsausübungsbewilligung im Kanton Schwyz haben sich an
 einem geregelten Notfalldienst zu beteiligen.
+
 1
 
 6
@@ -382,7 +381,6 @@ VII. Tierarzneimittel
 
 Detailhandelsbewilligung
 
-1
 Wer als Tierarzt in eigener fachlicher Verantwortung eine tierärztliche Privatapotheke führen will, braucht eine Detailhandelsbewilligung des Kantonstierarztes. Diese wird in der Regel zusammen mit der Berufsausübungsbewilligung
 erteilt.
 2
@@ -391,6 +389,7 @@ hin die fachtechnisch verantwortliche Person.
 3
 Er erteilt den Betreibern von Zoofachhandlungen und Imkereifachgeschäften
 Detailhandelsbewilligungen, wenn die gesetzlichen Voraussetzungen erfüllt sind.
+1
 
 § 31
 
@@ -412,19 +411,19 @@ VIII. Finanzierung
 Tierseuchenbekämpfung
 a) Kanton
 
-1
 Der Kanton trägt unter Vorbehalt der Bundesgesetzgebung und der nachfolgenden Bestimmungen die Kosten der Tierseuchenbekämpfung.
 2
 Der Regierungsrat bestimmt, in welchen Fällen und zu welchem Anteil die
 Kosten der Tierseuchenbekämpfung dem Tierhalter übertragen werden können.
 3
-Der Kanton leistet die in dieser Verordnung oder den dazugehörigen Vollzugsbestimmungen vorgesehenen Entschädigungen für Tierverluste und die anderen
+Der Kanton leistet die in diesem Gesetz oder den dazugehörigen Vollzugsbestimmungen vorgesehenen Entschädigungen für Tierverluste und die anderen
 Beiträge.
 4
 Er leistet keine Entschädigungen für Produktionsausfall sowie für Material- und
 Futterverluste infolge seuchenpolizeilicher Massnahmen.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
@@ -435,7 +434,7 @@ b) Gemeinden
 
 Die Gemeinden tragen:
 a) die Kosten in Zusammenhang mit den von ihnen zu erfüllenden Aufgaben
-oder zu erbringenden Leistungen gemäss dieser Verordnung oder den dazugehörenden Ausführungserlassen;
+oder zu erbringenden Leistungen gemäss diesem Gesetz oder den dazugehörenden Ausführungserlassen;
 b) die Entschädigung ihrer seuchenpolizeilichen Organe für den Besuch von
 freiwilligen Ausbildungs- und Weiterbildungskursen;
 c) die Entschädigung der Wasenmeister.
@@ -459,29 +458,29 @@ Die Anteile der Gemeinden richten sich nach deren Wohnbevölkerung.
 
 Notschlachtungen
 
-1
 Der Kanton und die Gemeinden, welche einem Notschlachtlokal zugeteilt sind,
 tragen nach Abzug von Beiträgen und Gebühren Dritter die Kosten von Bau,
 Betrieb und Unterhalt der Notschlachtlokale je zur Hälfte.
 2
 Die Anteile der Gemeinden richten sich nach deren Wohnbevölkerung.
+1
 
 § 37
 
 Findeltiere
 
 Der Kanton trägt die Kosten für die Unterbringung von Findeltieren im Rahmen
-des Konkordats betreffend das Laboratorium der Urkantone, sofern die Findeltiere einem Tierheim im Sinne der Bestimmungen von Art. 722ter ZGB6 anvertraut
+des Konkordats betreffend das Laboratorium der Urkantone, sofern die Findeltiere einem Tierheim im Sinne der Bestimmungen von Art. 722ter ZGB 5 anvertraut
 werden.
 § 38
 
 Kosten der Tierkörperbeseitigung im Seuchenfall
 
-1
 Der Kanton und die Gemeinden tragen die Kosten der Entsorgung in Tierkörperbeseitigungsanlagen sowie der Vorhaltekapazität für die Entsorgung in Seuchen- und Katastrophenfällen nach Abzug von Beiträgen und Gebühren je zur
 Hälfte.
 2
 Die Anteile der Gemeinden richten sich nach deren Wohnbevölkerung.
+1
 
 8
 
@@ -490,17 +489,16 @@ Die Anteile der Gemeinden richten sich nach deren Wohnbevölkerung.
 
 Gebühren für die Schlachttier- und Fleischuntersuchung
 
-1
 Für die Schlachttier- und Fleischuntersuchung werden Gebühren entsprechend
 der Gebührenordnung des Laboratoriums der Urkantone erhoben.
 2
 Die Gebühren werden den Schlachtbetrieben in Rechnung gestellt.
+1
 
 § 40
 
 Beiträge der Tierhalter
 
-1
 Tierhalter im Kanton Schwyz haben an die Aufwendungen des Kantons zur
 Bekämpfung von Tierseuchen einen vom Regierungsrat festzusetzenden Beitrag
 zu leisten.
@@ -508,18 +506,17 @@ zu leisten.
 Der Regierungsrat bestimmt, für welche Tierarten Beiträge zu entrichten sind.
 3
 Diese können mit den Direktzahlungen verrechnet werden.
+1
 
 IX. Verfahren, Rechtsschutz und Strafbestimmungen
 § 41
 
 Verwaltungsverfahren
 
-1
-Das Verwaltungsverfahren richtet sich nach den Bestimmungen der Verordnung
-über die Verwaltungsrechtspflege7, sofern nicht das Konkordat betreffend das
-Laboratorium der Urkantone anzuwenden ist.
+Das Verwaltungsverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 6, sofern nicht das Konkordat betreffend das Laboratorium der Urkantone anzuwenden ist.
 2
 Kontrollen erfolgen grundsätzlich in Anwesenheit des Tierhalters.
+1
 
 § 42
 
@@ -536,10 +533,10 @@ Im Übrigen gilt das kantonale Recht.
 Strafbestimmungen
 
 Mit Busse bis Fr. 20 000.-- wird bestraft:
-a) wer ohne Bewilligung eine nach dieser Verordnung oder den gestützt darauf
+a) wer ohne Bewilligung eine nach diesem Gesetz oder den gestützt darauf
 erlassenen Vollzugsbestimmungen bewilligungspflichtige Tätigkeit ausübt
 oder sich dafür empfiehlt;
-b) wer als Inhaber einer nach dieser Verordnung ausgestellten Bewilligung sein
+b) wer als Inhaber einer nach diesem Gesetz ausgestellten Bewilligung sein
 erlaubtes Tätigkeitsgebiet überschreitet;
 c) wer vorsätzlich gegenüber dem Kantonstierarzt unwahre Angaben macht, um
 eine Bewilligung zur Berufsausübung zu erhalten;
@@ -547,14 +544,14 @@ d) wer als Inhaber einer Berufsausübungsbewilligung seiner Sorgfalts-, Beistand
 e) wer ohne dazu berechtigt zu sein, buchführungspflichtige Medikamente
 anwendet oder abgibt;
 f) wer vorsätzlich oder fahrlässig Anordnungen von Veterinärorganen gemäss
-dieser Verordnung missachtet.
+diesem Gesetz missachtet.
 2
 Versuch und Gehilfenschaft sind strafbar.
 3
 Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung dienen, werden eingezogen.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 9
 
@@ -563,14 +560,14 @@ SRSZ 1.2.2012
 
 Verantwortlichkeit des Unternehmens
 
-1
 Wird in einem Unternehmen in Ausübung geschäftlicher Verrichtung im Rahmen des Unternehmenszwecks eine Übertretung begangen und kann diese Tat
 wegen mangelhafter Organisation des Unternehmens keiner bestimmten natürlichen Person zugerechnet werden, so wird die Übertretung dem Unternehmen
 zugerechnet.
 2
 In diesem Fall wird das Unternehmen mit Busse bis Fr. 100 000.-- bestraft.
 3
-Im Übrigen gelten die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches8.
+Im Übrigen gelten die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches 7.
+1
 
 § 45
 
@@ -585,10 +582,9 @@ X. Übergangs- und Schlussbestimmungen
 Vollzug
 
 1
-Der Regierungsrat erlässt die zum Vollzug dieser Verordnung erforderlichen
-Bestimmungen.
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 2
-Mit dem Inkrafttreten dieser Verordnung wird der Viehkassafonds aufgelöst und
+Mit dem Inkrafttreten dieses Erlasses wird der Viehkassafonds aufgelöst und
 der offene Saldo mit der Staatsrechnung verrechnet.
 
 § 47
@@ -596,18 +592,19 @@ der offene Saldo mit der Staatsrechnung verrechnet.
 Änderungen bisherigen Rechts
 
 Die nachstehend aufgeführten Erlasse werden wie folgt geändert:
-a) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 19899
+a) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989 8
 
 § 2 Abs. 2 Bst. e (neu) und f (neu)
 (1 Es [das Departement] ist zuständig für:)
 e) die Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten nach Anhörung des Kantonstierarztes;
-f) die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG10).
-b) Kantonale Fischereiverordnung vom 9. September 197611
+f) die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG 9).
+b) Kantonale Fischereiverordnung vom 9. September 1976 10
 
 § 5 Abs. 2 Bst. h (neu)
 (2 Sie [die Fischereiverwaltung] ist insbesondere zuständig für:)
 h) die Anordnung von fischereipolizeilichen Massnahmen bei Krebspest
-(Art. 289 Abs. 3 TSV12).
+(Art. 289 Abs. 3 TSV 11).
+
 10
 
 312.420
@@ -615,54 +612,56 @@ h) die Anordnung von fischereipolizeilichen Massnahmen bei Krebspest
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+Mit dem Inkrafttreten dieses Erlasses werden aufgehoben:
 a) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von
-Tierseuchen vom 28. November 199113;
-b) Kantonale Verordnung über die Fleischhygiene vom 29. Oktober 199714.
-§ 49
+Tierseuchen vom 28. November 1991 12;
+b) Kantonale Verordnung über die Fleischhygiene vom 29. Oktober 1997 13.
+§ 49 14
 
-Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.15
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 15
+1
 
 1
 
-GS 23-16.
-SRSZ 100.000.
-3
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+23-16 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
 SRSZ 581.220.1.
-4
+3
 SRSZ 546.100.
+4
+SRSZ 571.110.
 5
-Gesundheitsverordnung (GesV) vom 16. Oktober 2001, SRSZ 571.110.
-6
 SR 210.
-7
+6
 SRSZ 234.110.
-8
+7
 SR 311.0.
-9
+8
 SRSZ 761.110; GS 18-1.
-10
+9
 Tierseuchengesetz (TSG) vom 1. Juli 1966, SR 916.40.
-11
+10
 SRSZ 771.110; GS 22-62.
-12
+11
 Tierseuchenverordnung (TSV) vom 27. Juni 1995, SR 916.401.
-13
+12
 SRSZ 312.420; GS 18-212.
-14
+13
 SRSZ 582.311; GS 19-226.
+14
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
 15
-1. Januar 2012 (Abl 2011 2678).
-2
+1. Januar 2012 (Abl 2011 2678); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 11
