@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29222/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "pdf"
 ---
@@ -53,9 +53,9 @@ Beteiligung an den Kosten der Sonderheime – B
 Minderjährige, die in den vom Bundesamt für Sozialversicherung
 anerkannten Sonderschulen untergebracht sind, und für hilflose
 Minderjährige beträgt die Beteiligung:
-a) 13.50 Franken je Nacht für interne Pensionärinnen und Pensionäre;
+a) 16 Franken je Nacht für interne Pensionärinnen und Pensionäre;
 
-b) 6.50 Franken je Mahlzeit für externe Schülerinnen und Schüler;
+b) 8 Franken je Mahlzeit für externe Schülerinnen und Schüler;
 c) 18 Franken je Tag und 15 Franken je Nacht für invalide Minderjährige,
 die dem Heim für Kurzaufenthalte am Wochenende oder während der
 Ferien anvertraut werden, und für Minderjährige, die im Fall höherer
