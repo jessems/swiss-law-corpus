@@ -3,189 +3,137 @@ jurisdiction: "LU"
 number: "714a"
 title: "Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60659/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/714a/versions/2182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11479"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 714a
-Verordnung
-zum Schutze des Hangmoors im Gitzitobel,
-Gemeinde Schongau
-vom 4. Juli 1969* (Stand 1. Januar 2010)
+714a
+
+Verordnung<br>zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau
+
+vom 04.07.1969 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901, 2
+
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^1], \*
+
 beschliesst:
 
-I. Geschütztes Gebiet
-§ 13
+# 1 Geschütztes Gebiet
 
-Zweck
-Das Hangmoor Bachtalen mit angrenzendem Wald im Gitzitobel wird zur Sicherung der
-Landschaft vor Verunstaltung sowie zur Erhaltung des Pflanzenbestandes unter Schutz
-gestellt und zum Naturschutzreservat erklärt.
+###### § 1 \* Zweck
 
-§2
+<sup>1</sup> Das Hangmoor Bachtalen mit angrenzendem Wald im Gitzitobel wird zur Sicherung der Landschaft vor Verunstaltung sowie zur Erhaltung des Pflanzenbestandes unter Schutz gestellt und zum Naturschutzreservat erklärt.
 
-Schutzgebiet
-Das Schutzgebiet umfasst die Grundstücke Nrn. 1038, 1119 und 1120 mit Wiesen- und
-Waldfläche in der Gemeinde Schongau. 4
+###### § 2 Schutzgebiet
 
-1
+<sup>1</sup> Das Schutzgebiet umfasst die Grundstücke Nrn. 1038, 1119 und 1120 mit Wiesen- und Waldfläche in der Gemeinde Schongau. \*
 
-2
+<sup>2</sup> Das Schutzgebiet ist in einem Plan 1:1000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
 
-Das Schutzgebiet ist in einem Plan 1:1000 eingezeichnet, welcher Bestandteil dieser
-Verordnung ist.
+<sup>3</sup> Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Landwirtschaft und Wald[^2] zur Einsicht auf. \*
 
-* V XVII 727
-1
-SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 176).
-3
-Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
-4
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+# 2 Schutzvorschriften
 
-2
+###### § 3 \* Untersagte Massnahmen a. allgemein
 
-Nr. 714a
+<sup>1</sup> Im Schutzgebiet sind alle Massnahmen, welche dieses in seinem heutigen Zustand beeinträchtigen könnten, untersagt. Es dürfen keine Hoch- und Tiefbauten irgendwelcher Art errichtet, keine Masten, Freileitungen und festen Einfriedungen angelegt sowie keine Abgrabungen, Aufschüttungen, Bodenverbesserungen und anderen Veränderungen des Wasserhaushaltes vorgenommen werden. Die Waldwiese darf nicht aufgeforstet werden. Vorbehalten bleibt § 5 Abs. 3.
 
-3
-Der Plan liegt in der Gemeinde Schongau und in der Dienststelle Landwirtschaft und
-Wald5 zur Einsicht auf. 6
+###### § 4 \* b. im besondern
 
-II. Schutzvorschriften
-§ 37
+<sup>1</sup> Im besondern sind im Schutzgebiet verboten:
 
-Untersagte Massnahmen
-a. allgemein
-Im Schutzgebiet sind alle Massnahmen, welche dieses in seinem heutigen Zustand beeinträchtigen könnten, untersagt. Es dürfen keine Hoch- und Tiefbauten irgendwelcher
-Art errichtet, keine Masten, Freileitungen und festen Einfriedungen angelegt sowie keine Abgrabungen, Aufschüttungen, Bodenverbesserungen und anderen Veränderungen
-des Wasserhaushaltes vorgenommen werden. Die Waldwiese darf nicht aufgeforstet
-werden. Vorbehalten bleibt § 5 Abs. 3.
+- 1. das Pflücken von Blumen sowie das Ausgraben und Ausreissen von Pflanzen jeder Art;
+- 2. das Ablagern von Materialien jeder Art;
+- 3. das Aufstellen von Zelten und dergleichen;
+- 4. das Anzünden von Feuern;
+- 5. jede Düngung.
 
-§ 48
+###### § 5 \* Nutzung
 
-b. im besondern
-Im besondern sind im Schutzgebiet verboten:
-1. das Pflücken von Blumen sowie das Ausgraben und Ausreissen von Pflanzen jeder
-Art;
-2. das Ablagern von Materialien jeder Art;
-3. das Aufstellen von Zelten und dergleichen;
-4. das Anzünden von Feuern;
-5. jede Düngung.
+<sup>1</sup> Die landwirtschaftliche Nutzung ist auf den jährlichen Streuschnitt im Herbst beschränkt und gilt als Pflegemassnahme.
 
-§ 59
+<sup>2</sup> Die forstwirtschaftliche Nutzung bleibt im Rahmen des Schutzzweckes gewährleistet. Bäume und Gebüschgruppen ausserhalb des Waldgebietes dürfen nur mit Bewilligung der Dienststelle Landwirtschaft und Wald entfernt werden.
 
-Nutzung
+<sup>3</sup> Bewilligt werden können Anlagen für die land- und forstwirtschaftliche Nutzung und Pflege.
 
-1
+###### § 5a \* Ausnahmebewilligungen
 
-Die landwirtschaftliche Nutzung ist auf den jährlichen Streuschnitt im Herbst beschränkt und gilt als Pflegemassnahme.
-2
+<sup>1</sup> Ausnahmen von den Schutzvorschriften können bewilligt werden
 
-Die forstwirtschaftliche Nutzung bleibt im Rahmen des Schutzzweckes gewährleistet.
-Bäume und Gebüschgruppen ausserhalb des Waldgebietes dürfen nur mit Bewilligung
-der Dienststelle Landwirtschaft und Wald entfernt werden.
-3
+- a. im Interesse der Schutzziele oder
+- b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-Bewilligt werden können Anlagen für die land- und forstwirtschaftliche Nutzung und
-Pflege.
+<sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^3] (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^4].
 
-5
-Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
-den §§ 2, 5 und 5b die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-6
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-7
-Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
-8
-Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
-9
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+###### § 5b \* Zuständigkeit
 
-Nr. 714a
+<sup>1</sup> Zuständig ist
 
-3
+- a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raum und Wirtschaft[^5] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^6],
+- b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-§ 5a10
+###### § 6 \* Pflege
 
-Ausnahmebewilligungen
-Ausnahmen von den Schutzvorschriften können bewilligt werden
-a. im Interesse der Schutzziele oder
-b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
-werden.
-1
+<sup>1</sup> Die Pflege des Schutzgebietes obliegt dem Verein Pro Natura Luzern.
 
-2
+# 3 Straf- und Schlussbestimmungen \*
 
-Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom
-22. Juni 197911 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom
-7. März 198912.
+###### § 7 \* Strafbestimmungen
 
-§ 5b13
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. \*
 
-Zuständigkeit
-Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200114,
-b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4 und 5 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-§ 615
+###### § 8 Inkrafttreten
 
-Pflege
+<sup>1</sup> Die Verordnung tritt am 15. Juli 1969 in Kraft. Sie ist zu veröffentlichen.
 
-Die Pflege des Schutzgebietes obliegt dem Verein Pro Natura Luzern.
+V XVII 727
 
-III. Straf- und Schlussbestimmungen16
-§ 717
+# Änderungstabelle - nach Paragraf
 
-Strafbestimmungen
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
-bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist
-die Strafe Busse bis 40 000 Franken. 18
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.07.1969 | 15.07.1969 | Erstfassung | V XVII 727 |
+| Ingress | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 1 | 13.12.1976 | 01.01.1977 | geändert | G 1976 255 |
+| § 2 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 2 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 3 | 13.12.1976 | 01.01.1977 | geändert | G 1976 255 |
+| § 4 | 13.12.1976 | 01.01.1977 | geändert | G 1976 255 |
+| § 5 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 5a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
+| § 5b | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
+| § 6 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| Titel 3 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 7 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 7 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
 
-10
+# Änderungstabelle - nach Beschlussdatum
 
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-12
-SRL Nr. 735
-13
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-14
-SRL Nr. 736
-15
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-16
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-17
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-18
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-11
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.07.1969 | 15.07.1969 | Erlass | Erstfassung | V XVII 727 |
+| 13.12.1976 | 01.01.1977 | § 1 | geändert | G 1976 255 |
+| 13.12.1976 | 01.01.1977 | § 3 | geändert | G 1976 255 |
+| 13.12.1976 | 01.01.1977 | § 4 | geändert | G 1976 255 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 2 Abs. 1 | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 5 | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 5a | eingefügt | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 5b | eingefügt | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 6 | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | Titel 3 | geändert | G 2004 176 |
+| 23.03.2004 | 01.04.2004 | § 7 | geändert | G 2004 176 |
+| 12.12.2006 | 01.01.2007 | § 7 Abs. 1 | geändert | G 2006 451 |
+| 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
 
-4
-
-Nr. 714a
-
-2
-Wer gegen die Vorschriften in den §§ 3, 4 und 5 verstösst, wird gemäss § 53 Absatz 2
-des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken,
-in leichten Fällen bis zu 5000 Franken bestraft.
-
-§8
-
-Inkrafttreten
-Die Verordnung tritt am 15. Juli 1969 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 4. Juli 1969
-Im Namen des Regierungsrates
-Der Schultheiss: Rogger
-Der Staatsschreiber: Krieger
+[^1]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5 und 5b die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+[^3]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 735
+[^5]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^6]: SRL Nr. 736
