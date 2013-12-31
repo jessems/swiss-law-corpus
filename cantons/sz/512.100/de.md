@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "512.100"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82093/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16658"
 format: "pdf-layout"
 ---
@@ -91,7 +91,7 @@ Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die Zusammenarb
 
 ###### § 10[^5] c) Handlungsfähigkeit der Justizbehörden im Ausnahmefall
 
-<sup>1</sup> Genügt § 72 der Justizverordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
+<sup>1</sup> Genügt § 72 des Justizgesetzes für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
 
 <sup>2</sup> Kann das Kantonsgericht oder das Verwaltungsgericht seine Aufgaben nicht mehr erfüllen, ist der Kantonsrat oder dessen Ratsleitung ermächtigt, ausserordentliche Ersatzrichter zu ernennen und vorübergehend die weiteren Massnahmen zur Aufrechterhaltung der Rechtspflege zu treffen.
 
@@ -240,7 +240,7 @@ Die Partnerorganisationen tragen die Kosten für die Ausbildung und die Einsätz
 
 ###### § 27 Verfahren
 
-Das Verfahren für den Erlass von Verfügungen und Entscheiden nach diesem Gesetz sowie das Beschwerdeverfahren richten sich im Rahmen des Bundesrechts nach der Verordnung über die Verwaltungsrechtspflege.[^6]
+Das Verfahren für den Erlass von Verfügungen und Entscheiden nach diesem Gesetz sowie das Beschwerdeverfahren richten sich im Rahmen des Bundesrechts nach dem Verwaltungsrechtspflegegesetz.[^6]
 
 ###### § 28 Schadenersatzansprüche
 
@@ -273,19 +273,17 @@ Die Gerichtsordnung vom 10. Mai 1974[^9] wird wie folgt geändert:
 
 <sup>5</sup> Im Ausnahmefall kommt zusätzlich das Gesetz über den Bevölkerungsschutz und den Zivilschutz zur Anwendung.
 
-###### § 31 Änderung dieses Gesetzes
+###### § 31[^10]
 
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums abzuändern, sofern Änderungen des Bundesrechts dies erfordern.
+###### § 32[^11] Referendum, Publikation, Inkrafttreten
 
-###### § 32 Veröffentlichung, Inkrafttreten
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterstellt.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
-
-[^1]: GS 21-18 mit Änderung vom 18. November 2009 (JV, GS 22-82af).
+[^1]: GS 21-18 mit Änderungen vom 18. November 2009 (JV, GS 22-82af), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80am) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 5. Juni 2005 mit 38 566 Ja gegen 12 859 Nein (Abl 2005 916).
 [^3]: SR 520.1.
 [^4]: SR 520.3.
@@ -294,4 +292,6 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 [^7]: GS 19-177.
 [^8]: GS 16-53.
 [^9]: SRSZ 231.110.
-[^10]: 1. Januar 2006 (Abl 2005 2011). Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^10]: Aufgehoben am 25. September 2013.
+[^11]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: 1. Januar 2006 (Abl 2005 2011); Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
