@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "511.310"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Wehrpflichtersatz"
+title: "Einführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/83154/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16835"
 format: "pdf"
 ---
 
 511.310
-Kantonale Vollzugsverordnung zum Bundesgesetz über den Wehrpflichtersatz
+Einführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz
 
 1
 
@@ -20,7 +20,6 @@ Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 22 Abs. 4 des Bundesgesetzes über den Wehrpflichtersatz (WEPG), auf Antrag des Regierungsrates,
 
 beschliesst:
-
 I. Zuständigkeit
 §1
 
@@ -63,39 +62,48 @@ Bundes- oder die Kantonssteuer.
 Sie gewährt der Wehrpflichtersatzverwaltung bezüglich der Ersatzpflichtigen
 Einsicht in die Akten der direkten Bundessteuer und der Kantonssteuer und
 ermöglicht ihr den Zugriff auf alle für die Veranlagung und den Bezug des Wehrpflichtersatzes erforderlichen Daten.
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 1
 
 511.310
 II. Schlussbestimmungen
-§5
+§52
 
 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-2
-zum Bundesgesetz über den Militärpflichtersatz vom 4. Mai 1961 aufgehoben.
-§6
+Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung
+zum Bundesgesetz über den Militärpflichtersatz vom 4. Mai 19613 aufgehoben.
+§64
 
-Inkrafttreten
-
-1
-
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
-2
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Abl 2000 635.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.5
+
+1
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl
+2000 635 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80at) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
+Fassung vom 25. September 2013.
+3
+4
+
 GS 14-474.
-3
-In Kraft getreten am 1. Juli 2000 (Abl 2000 930).
-2
+
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+5
+In Kraft getreten am 1. Juli 2000 (Abl 2000 930); Änderungen vom 25. September 2013 am 1.
+Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
 2
