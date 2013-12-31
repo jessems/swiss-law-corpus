@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "612.50"
 title: "LOI sur l'assainissement financier au sens de l'article 165 de la Constitution du Canton de Vaud du 14 avril 2003"
 lang: "fr"
-version: "2010-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/65858288-dfb6-4fcd-8be9-233057360537/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/612.50?id=aeb20c71-8731-425c-bcd8-29649c2819e9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24241"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 27 avril 2010
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 165 de la Constitution du 14 avril 2003 du Canton de Vaud (Cst-VD)
+vu l'article 165 de la Constitution du 14 avril 2003 du Canton de Vaud (Cst-VD)[^1]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -29,15 +29,15 @@ décrète
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente loi a pour objet de concrétiser le mécanisme d'assainissement financier prévu par l'article 165 Cst-VD .
+<sup>1</sup> La présente loi a pour objet de concrétiser le mécanisme d'assainissement financier prévu par l'article 165 Cst-VD[^1] .
 
-###### Art. 2 Principe[^1]
+###### Art. 2 Principe[^2]
 
-<sup>1</sup> Lorsque le compte de fonctionnement de l'Etat présente un solde négatif avant amortissement des éléments du patrimoine administratif, les autorités cantonales prennent des mesures d'assainissement portant sur le montant dudit solde.
+<sup>1</sup> Lorsque le compte de résultat opérationnel de l'Etat présente un solde négatif avant amortissement des éléments du patrimoine administratif, les autorités cantonales prennent des mesures d'assainissement portant sur le montant dudit solde.
 
-###### Art. 3 Compte de fonctionnement[^2]
+###### Art. 3 Compte de résultat opérationnel[^3]
 
-<sup>1</sup> Le solde du compte de fonctionnement est établi conformément à la loi sur les finances.
+<sup>1</sup> Le solde du compte de résultat opérationnel est établi conformément à la loi sur les finances[^4] .
 
 ###### Art. 4 Mesures d'assainissement
 
@@ -68,9 +68,9 @@ décrète
 
 <sup>1</sup> Les projets de lois ou de décrets relatifs aux mesures d'assainissement sont présentés au Grand Conseil sous la forme d'un décret ordonnant la convocation des électeurs.
 
-<sup>2</sup> Ce décret indique, pour chaque projet de loi ou de décret, l'augmentation du coefficient au sens de l'article 2 de la loi sur les impôts directs cantonaux (LI)[^3] dont l'effet financier équivaut à la mesure proposée.
+<sup>2</sup> Ce décret indique, pour chaque projet de loi ou de décret, l'augmentation du coefficient au sens de l'article 2 de la loi sur les impôts directs cantonaux (LI)[^5] dont l'effet financier équivaut à la mesure proposée.
 
-<sup>3</sup> Le Grand Conseil se prononce à la fois sur les projets de lois ou de décrets, qu'il peut amender conformément à la loi sur le Grand Conseil[^4] , et sur les augmentations du coefficient au sens de l'article 2 LI d'effet équivalent.
+<sup>3</sup> Le Grand Conseil se prononce à la fois sur les projets de lois ou de décrets, qu'il peut amender conformément à la loi sur le Grand Conseil[^6] , et sur les augmentations du coefficient au sens de l'article 2 LI d'effet équivalent.
 
 <sup>4</sup> Il peut émettre des recommandations de vote.
 
@@ -80,7 +80,7 @@ décrète
 
 <sup>1</sup> Les lois et décrets relatifs aux mesures d'assainissement prises en vertu de la présente loi sont soumis au référendum obligatoire.
 
-<sup>2</sup> Pour chaque mesure d'assainissement, le vote oppose dans une question la loi ou le décret proposé à l'augmentation du coefficient au sens de l'article 2 LI[^3] dont l'effet financier équivaut à la mesure proposée.
+<sup>2</sup> Pour chaque mesure d'assainissement, le vote oppose dans une question la loi ou le décret proposé à l'augmentation du coefficient au sens de l'article 2 LI[^5] dont l'effet financier équivaut à la mesure proposée.
 
 <sup>3</sup> L'électeur doit obligatoirement choisir l'un des deux termes de l'alternative décrite à l'alinéa précédent. Il ne peut les choisir tous les deux ni n'en choisir aucun.
 
@@ -88,13 +88,13 @@ décrète
 
 <sup>5</sup> La proposition qui récolte le plus grand nombre de suffrages est acceptée. En cas d'égalité, la mesure d'assainissement est réputée acceptée.
 
-<sup>6</sup> Pour le surplus, la loi sur l'exercice des droits politiques est applicable aux scrutins organisés en vertu de la présente loi.
+<sup>6</sup> Pour le surplus, la loi sur l'exercice des droits politiques[^7] est applicable aux scrutins organisés en vertu de la présente loi.
 
 ###### Art. 9 Effets du scrutin
 
 <sup>1</sup> Les lois ou décrets adoptés en vote populaire entrent en vigueur le 1er janvier de l'année suivant le scrutin.
 
-<sup>2</sup> Les augmentations du coefficient au sens de l'article 2 LI[^3] acceptées en vote populaire sont reportées dans la loi annuelle d'impôt de l'année suivant le scrutin.
+<sup>2</sup> Les augmentations du coefficient au sens de l'article 2 LI[^5] acceptées en vote populaire sont reportées dans la loi annuelle d'impôt de l'année suivant le scrutin.
 
 # Chapitre III Disposition finale
 
@@ -102,10 +102,10 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2014)
-[^2]: Historique: Modif. 1 du 11.12.2012 (Modification Art. 3; entrée en vigueur au 01.01.2014)
-[^3]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^4]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^5]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-[^6]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^7]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^3]: Historique: Modif. 1 du 11.12.2012 (Modification Art. 3; entrée en vigueur au 01.01.2014)
+[^4]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^5]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^6]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^7]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
