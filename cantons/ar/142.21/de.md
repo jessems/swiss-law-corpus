@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/766/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.01.2013)
+vom 24.10.2005 (Stand 01.01.2014)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -367,17 +367,11 @@ beschliesst:
 
 ###### Art. 38 Personalvorsorge
 
-<sup>1</sup> Der Kanton führt nach den Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^14] unter dem Namen «Pensionskasse AR» eine selbständige Vorsorgeeinrichtung des öffentlichen Rechts.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Beitritt zur Pensionskasse ist für alle der beruflichen Vorsorge unterstehenden Angestellten des Kantons obligatorisch. Über Ausnahmen entscheidet der Regierungsrat.
+<sup>2</sup> Die der obligatorischen beruflichen Vorsorge unterstehenden Angestellten sind bei der Pensionskasse AR versichert. Über Ausnahmen entscheidet der Regierungsrat. \*
 
-<sup>3</sup> Der Pensionskasse können sich auch die Gemeinden des Kantons, öffentliche Körperschaften und Anstalten sowie private Institutionen und Unternehmungen von öffentlichem Interesse anschliessen.
-
-<sup>4</sup> Die Finanzierung der Pensionskasse beruht auf dem Beitragsprimat. Die Beiträge zur Finanzierung der Altersgutschriften und der Risikoversicherung tragen der Kanton resp. die übrigen Arbeitgeber sowie die jeweilig Versicherten je zur Hälfte. Der Kanton resp. die übrigen Arbeitgeber tragen die Verwaltungskosten.
-
-<sup>5</sup> Die Leistungen der Pensionskasse richten sich nach einem einheitlichen Versicherungsplan. Bei vorzeitiger Pensionierung berechnen sich die Rentenleistungen nach versicherungstechnischen Grundsätzen.
-
-<sup>6</sup> Das Nähere regelt die Verordnung über die Pensionskasse des Kantons Appenzell Ausserrhoden.
+<sup>3–6</sup> … \*
 
 ###### Art. 39 Leistungen bei vorzeitiger Pensionierung
 
@@ -395,7 +389,7 @@ beschliesst:
 
 ###### Art. 41 Lohnfortzahlung bei Unfall
 
-<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung[^15] gegen die Folgen von Berufs- und Nichtberufsunfällen versichert.
+<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung[^14] gegen die Folgen von Berufs- und Nichtberufsunfällen versichert.
 
 <sup>2</sup> Bei Arbeitsunfähigkeit infolge Unfall erhalten die Angestellten eine Lohnfortzahlung während 730 Kalendertagen pro Fall. Während der ersten 6 Monate beträgt die Lohnfortzahlung 100 % des Lohnes, im Anschluss daran 80 %.
 
@@ -403,7 +397,7 @@ beschliesst:
 
 ###### Art. 42 Lohnfortzahlung bei Mutterschaft
 
-<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs. 2 nach dem Erwerbsersatzgesetz[^16].
+<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs. 2 nach dem Erwerbsersatzgesetz[^15].
 
 <sup>2</sup> Die Lohnfortzahlung beträgt 100 % des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
 
@@ -411,7 +405,7 @@ beschliesst:
 
 ###### Art. 43 Lohnfortzahlung bei militärischen und ähnlichen Dienstleistungen
 
-<sup>1</sup> Bei militärischen und ähnlichen Dienstleistungen (insbesondere Zivildienst, Schutzdienst, Rotkreuzdienst) erhalten Angestellte während 3 Monaten pro Jahr eine Lohnfortzahlung in der Höhe von 100 % des Lohnes. Nach Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz[^17].
+<sup>1</sup> Bei militärischen und ähnlichen Dienstleistungen (insbesondere Zivildienst, Schutzdienst, Rotkreuzdienst) erhalten Angestellte während 3 Monaten pro Jahr eine Lohnfortzahlung in der Höhe von 100 % des Lohnes. Nach Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz[^16].
 
 ###### Art. 44 Weitere Regelungen zur Lohnfortzahlung
 
@@ -442,7 +436,7 @@ beschliesst:
 
 <sup>4</sup> Auch bei mehrmaliger Auszahlung entsteht kein Rechtsanspruch auf Ausrichtung einer Anerkennungsprämie.
 
-<sup>5</sup> Die Besoldungsverordnung[^18] regelt das Nähere.
+<sup>5</sup> Die Besoldungsverordnung[^17] regelt das Nähere.
 
 ###### Art. 47 Dienstaltersgeschenk
 
@@ -454,7 +448,7 @@ beschliesst:
 
 <sup>4</sup> Dienstaltersgeschenke werden nur an Angestellte in ungekündigter Stellung ausgerichtet.
 
-<sup>5</sup> Die Besoldungsverordnung[^19] regelt das Nähere.
+<sup>5</sup> Die Besoldungsverordnung[^18] regelt das Nähere.
 
 ###### Art. 48 Leistungen im Todesfall
 
@@ -511,7 +505,7 @@ beschliesst:
 
 ###### Art. 54 Urlaub – im Besonderen
 
-<sup>1</sup> Für ausserdienstliche Militär-, Sport- und Ausbildungskurse, wie namentlich Sporttage, Armeemeisterschaften, Gebirgskurse, Leiterkurse oder Jungschützenkurse kann der oder dem Angestellten unbezahlter Urlaub gewährt werden. Sofern das Erwerbsersatzgesetz[^20] für solche Kurse eine Entschädigung vorsieht, wird diese an die Angestellten weitergeleitet.
+<sup>1</sup> Für ausserdienstliche Militär-, Sport- und Ausbildungskurse, wie namentlich Sporttage, Armeemeisterschaften, Gebirgskurse, Leiterkurse oder Jungschützenkurse kann der oder dem Angestellten unbezahlter Urlaub gewährt werden. Sofern das Erwerbsersatzgesetz[^19] für solche Kurse eine Entschädigung vorsieht, wird diese an die Angestellten weitergeleitet.
 
 <sup>2</sup> Für längere internationale Einsätze kann Angestellten bezahlter Urlaub gewährt werden.
 
@@ -647,7 +641,7 @@ beschliesst:
 
 ###### Art. 68 Datenschutz
 
-<sup>1</sup> Die Bearbeitung von Daten richtet sich nach dem Datenschutzgesetz[^21].
+<sup>1</sup> Die Bearbeitung von Daten richtet sich nach dem Datenschutzgesetz[^20].
 
 <sup>2</sup> Bei einem Versicherungsverhältnis des Kantons mit privaten Versicherungsgesellschaften ist er befugt, die für die Bearbeitung der Versicherungsfälle erforderlichen Daten der Gesellschaft bekannt zu geben. Diese hat sicherzustellen, dass die Daten nicht zweckentfremdet werden.
 
@@ -684,23 +678,23 @@ beschliesst:
 
 <sup>3</sup> Verfügungen der übrigen Arbeitgeber können mit Rekurs beim Regierungsrat angefochten werden.
 
-<sup>4</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^22].
+<sup>4</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^21].
 
 <sup>5</sup> Beschwerde- und Rekursverfahren sind kostenlos. Bei missbräuchlichem Verhalten können der oder dem Angestellten die Kosten des Verfahrens ganz oder teilweise auferlegt werden.
 
 ###### Art. 71 Privatrechtliche Arbeitsverhältnisse
 
-<sup>1</sup> Der Rechtsschutz für privatrechtlich Angestellte richtet sich nach den Vorschriften des OR[^23] und des Gerichtsstandsgesetzes[^24].
+<sup>1</sup> Der Rechtsschutz für privatrechtlich Angestellte richtet sich nach den Vorschriften des OR[^22] und des Gerichtsstandsgesetzes[^23].
 
 ###### Art. 72 Gleichstellungsgesetz
 
-<sup>1</sup> Für Streitigkeiten im Anwendungsbereich des Gleichstellungsgesetzes[^25] richtet sich der Rechtsschutz für öffentlichrechtliche Arbeitsverhältnisse nach Art. 70 und für privatrechtliche Arbeitsverhältnisse nach Art. 71.
+<sup>1</sup> Für Streitigkeiten im Anwendungsbereich des Gleichstellungsgesetzes[^24] richtet sich der Rechtsschutz für öffentlichrechtliche Arbeitsverhältnisse nach Art. 70 und für privatrechtliche Arbeitsverhältnisse nach Art. 71.
 
 # (6.) 6. Abschnitt: Schluss- und Übergangsbestimmungen
 
 ###### Art. 73 Ausführungsvorschriften
 
-<sup>1</sup> Der Kantonsrat erlässt die Besoldungsverordnung[^26] sowie die Verordnung über die Pensionskasse des Kantons Appenzell Ausserrhoden[^27] und der Regierungsrat erlässt die übrigen Ausführungsvorschriften.
+<sup>1</sup> Der Kantonsrat erlässt die Besoldungsverordnung[^25] sowie die Verordnung über die Pensionskasse des Kantons Appenzell Ausserrhoden[^26] und der Regierungsrat erlässt die übrigen Ausführungsvorschriften.
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
@@ -708,23 +702,23 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) die Angestelltenverordnung vom 16. November 1992[^28];
-- b) die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen[^29];
-- c) die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern[^30];
-- d) die Verordnung vom 8. Januar 1991 über die Dienstverhältnisse des Betriebspersonals des kantonalen Tiefbauamtes[^31].
+- a) die Angestelltenverordnung vom 16. November 1992[^27];
+- b) die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen[^28];
+- c) die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern[^29];
+- d) die Verordnung vom 8. Januar 1991 über die Dienstverhältnisse des Betriebspersonals des kantonalen Tiefbauamtes[^30].
 
-<sup>3</sup> Geändert werden:[^32]
+<sup>3</sup> Geändert werden:[^31]
 
-- a) Gesetz vom 24. September 2000 über Schule und Bildung[^33];
-- b) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^34];
-- c) Polizeigesetz vom 13. Mai 2002[^35]
-- d) Verordnung vom 10. Dezember 2002 zum Polizeigesetz[^36];
-- e) Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates[^37];
-- f) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^38];
-- g) Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes AR[^39];
-- h) Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)[^40];
-- i) Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse[^41];
-- j) Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung[^42].
+- a) Gesetz vom 24. September 2000 über Schule und Bildung[^32];
+- b) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^33];
+- c) Polizeigesetz vom 13. Mai 2002[^34]
+- d) Verordnung vom 10. Dezember 2002 zum Polizeigesetz[^35];
+- e) Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates[^36];
+- f) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^37];
+- g) Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes AR[^38];
+- h) Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)[^39];
+- i) Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse[^40];
+- j) Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung[^41].
 
 ###### Art. 75 Neues Recht
 
@@ -738,7 +732,7 @@ beschliesst:
 
 ###### Art. 76 Übergangsbestimmung betreffend Besoldung
 
-<sup>1</sup> Die zuletzt bezogenen Löhne werden in die neuen Arbeitsverträge übernommen. Vorbehalten bleiben Lohnanpassungen infolge des Ausgleichs lohnrelevanter Änderungen aufgrund der Auswirkungen der Globalbilanz. Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung[^43] und deren Ausführungsvorschriften ausgerichtet.
+<sup>1</sup> Die zuletzt bezogenen Löhne werden in die neuen Arbeitsverträge übernommen. Vorbehalten bleiben Lohnanpassungen infolge des Ausgleichs lohnrelevanter Änderungen aufgrund der Auswirkungen der Globalbilanz. Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung[^42] und deren Ausführungsvorschriften ausgerichtet.
 
 ###### Art. 77 Übergangsbestimmung betreffend ordentliche und vorzeitige Pensionierung
 
@@ -749,13 +743,13 @@ beschliesst:
 
 <sup>2</sup> Eine vorzeitige Pensionierung ist mit Inkrafttreten dieses Gesetzes nur noch nach neuem Recht (Art. 20) möglich.
 
-<sup>3</sup> Für ordentliche und vorzeitige Pensionierungen, die vor Inkrafttreten dieses Gesetzes erfolgten, gilt bisheriges Recht bezüglich der Übergangsleistungen bis zum Pensionsalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung[^44]
+<sup>3</sup> Für ordentliche und vorzeitige Pensionierungen, die vor Inkrafttreten dieses Gesetzes erfolgten, gilt bisheriges Recht bezüglich der Übergangsleistungen bis zum Pensionsalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung[^43]
 
 ###### Art. 78 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^45]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^44]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^46]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^45]
 
 Lf. Nr. / Abl. 936
 
@@ -766,6 +760,12 @@ Lf. Nr. / Abl. 936
 | 24.10.2005 | 01.01.2008 | Erlass | Erstfassung | 936 |
 | 20.08.2007 | 01.01.2008 | Art. 48 Abs. 1, a<sup>bis</sup>) | eingefügt | 999 / 2007, S. 837 |
 | 04.06.2012 | 01.01.2013 | Art. 2 Abs. 1 | geändert | 1223 / 2012, S. 724 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 1 | aufgehoben | 1246 / 2013, S. 697 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 2 | geändert | 1246 / 2013, S. 697 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 3 | aufgehoben | 1246 / 2013, S. 697 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 4 | aufgehoben | 1246 / 2013, S. 697 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 5 | aufgehoben | 1246 / 2013, S. 697 |
+| 10.06.2013 | 01.01.2014 | Art. 38 Abs. 6 | aufgehoben | 1246 / 2013, S. 697 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -773,6 +773,12 @@ Lf. Nr. / Abl. 936
 |---|---|---|---|---|
 | Erlass | 24.10.2005 | 01.01.2008 | Erstfassung | 936 |
 | Art. 2 Abs. 1 | 04.06.2012 | 01.01.2013 | geändert | 1223 / 2012, S. 724 |
+| Art. 38 Abs. 1 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
+| Art. 38 Abs. 2 | 10.06.2013 | 01.01.2014 | geändert | 1246 / 2013, S. 697 |
+| Art. 38 Abs. 3 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
+| Art. 38 Abs. 4 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
+| Art. 38 Abs. 5 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
+| Art. 38 Abs. 6 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
 | Art. 48 Abs. 1, a<sup>bis</sup>) | 20.08.2007 | 01.01.2008 | eingefügt | 999 / 2007, S. 837 |
 
 [^1]: KV (bGS 111.1)
@@ -788,36 +794,35 @@ Lf. Nr. / Abl. 936
 [^11]: BVO (bGS 142.211)
 [^12]: bGS 822.41 (heute: Einführungsgesetz zum BG über die Familienzulagen (EG zum FamZG; bGS 822.41)
 [^13]: BVO (bGS 142.211)
-[^14]: BVG (SR 831.40)
-[^15]: UVG (SR 832.20)
+[^14]: UVG (SR 832.20)
+[^15]: EOG (SR 834.1)
 [^16]: EOG (SR 834.1)
-[^17]: EOG (SR 834.1)
+[^17]: BVO (bGS 142.211)
 [^18]: BVO (bGS 142.211)
-[^19]: BVO (bGS 142.211)
-[^20]: EOG (SR 834.1)
-[^21]: bGS 146.1
-[^22]: VRPG (bGS 143.1)
-[^23]: SR 220
-[^24]: GestG (SR 272)
-[^25]: GlG (SR 151.1)
-[^26]: BVO (bGS 142.211)
-[^27]: bGS 142.213
-[^28]: bGS 142.211 (lf. Nr. 749)
-[^29]: bGS 413.12 (lf. Nr. 764)
-[^30]: bGS 812.111.1 (lf. Nr. 654)
-[^31]: bGS 713.1 (lf. Nr. 355)
-[^32]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^33]: bGS 411.0
-[^34]: bGS 812.11
-[^35]: bGS 521.1
-[^36]: bGS 521.11
-[^37]: bGS 142.13
-[^38]: bGS 412.21
-[^39]: bGS 812.111
-[^40]: bGS 862.11
-[^41]: bGS 831.1
-[^42]: bGS 832.21
-[^43]: BVO (bGS 142.211)
-[^44]: AHVG (SR 831.10)
-[^45]: Die Referendumsfrist ist am 27. Dezember 2005 ungenützt abgelaufen (RRB vom 3. Januar 2006; Abl. 2006, S. 5).
-[^46]: 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
+[^19]: EOG (SR 834.1)
+[^20]: bGS 146.1
+[^21]: VRPG (bGS 143.1)
+[^22]: SR 220
+[^23]: GestG (SR 272)
+[^24]: GlG (SR 151.1)
+[^25]: BVO (bGS 142.211)
+[^26]: bGS 142.213
+[^27]: bGS 142.211 (lf. Nr. 749)
+[^28]: bGS 413.12 (lf. Nr. 764)
+[^29]: bGS 812.111.1 (lf. Nr. 654)
+[^30]: bGS 713.1 (lf. Nr. 355)
+[^31]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^32]: bGS 411.0
+[^33]: bGS 812.11
+[^34]: bGS 521.1
+[^35]: bGS 521.11
+[^36]: bGS 142.13
+[^37]: bGS 412.21
+[^38]: bGS 812.111
+[^39]: bGS 862.11
+[^40]: bGS 831.1
+[^41]: bGS 832.21
+[^42]: BVO (bGS 142.211)
+[^43]: AHVG (SR 831.10)
+[^44]: Die Referendumsfrist ist am 27. Dezember 2005 ungenützt abgelaufen (RRB vom 3. Januar 2006; Abl. 2006, S. 5).
+[^45]: 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
