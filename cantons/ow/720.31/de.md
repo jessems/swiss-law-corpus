@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.31"
 title: "Verordnung über die Strassenbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/720.31/versions/688/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.31/versions/769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13221"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Strassenbeiträge
 
 (Strassenbeitragsverordnung)
 
-vom 29.06.2007 (Stand 01.01.2008)
+vom 29.06.2007 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -112,17 +112,27 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bestimmt nach Anhören der Gemeinden den Zeitpunkt des Ausserkrafttretens.
 
+###### Art. 10a \* Kompensation des rückläufigen Kantonsanteils an der Mineralölsteuer
+
+<sup>1</sup> Zur Kompensation des rückläufigen Kantonsanteils an den nicht werkgebundenen Beiträgen aus dem Ertrag der Mineralölsteuer[^7] wird ab 1. Januar 2014 zusätzlich ein jährlicher Kantonsbeitrag von 1 Million Franken zur Verteilung an die beitragsberechtigten Körperschaften zur Verfügung gestellt.
+
+<sup>2</sup> Die Kompensationsleistung wird erbracht bis der Beschluss über das Ergänzungsnetz des Sachplanes Verkehr des Bundes rechtskräftig ist und die damit verbundene Vergrösserung des Hauptstrassennetzes im Kanton Obwalden mit der Aufklassierung der Panoramastrasse (Giswil – Sörenberg) umgesetzt ist, so dass sich die Kompensation in Folge der erwarteten Aufstockung des Mineralölsteueranteils durch das geänderte Verteilkriterium der Hauptstrassenlänge erübrigt.
+
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über Strassenbeiträge (Strassenbeitragsverordnung) vom 29. März 1996[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über Strassenbeiträge (Strassenbeitragsverordnung) vom 29. März 1996[^8] wird aufgehoben.
 
 ###### Art. 12 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^8]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9]
 
 **Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2007, 38, 50 und 83
+
+geändert durch:
+
+- Nachtrag vom 28. Juni 2013 in Kraft seit 1. Januar 2014 (OGS 2013, 33), Botschaft und Entwurf des Regierungsrats vom 6. Mai 2013, Sitzung des Kantonsrats vom 28. Juni 2013 (23.13.02)
 
 OGS 2007, 38
 
@@ -131,12 +141,14 @@ OGS 2007, 38
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.06.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 38 |
+| 28.06.2013 | 01.01.2014 | Art. 10a | eingefügt | OGS 2013, 33 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2007 | 01.01.2008 | Erstfassung | OGS 2007, 38 |
+| Art. 10a | 28.06.2013 | 01.01.2014 | eingefügt | OGS 2013, 33 |
 
 [^1]: GDB 720.3
 [^2]: GDB 771.1
@@ -144,5 +156,6 @@ OGS 2007, 38
 [^4]: GDB 720.3
 [^5]: SR 725.116.25
 [^6]: SR 725.116.25
-[^7]: OGS 1997, 10, OGS 2002, 56
-[^8]: Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 83)
+[^7]: SR 725.116.2
+[^8]: OGS 1997, 10, OGS 2002, 56
+[^9]: Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 83)
