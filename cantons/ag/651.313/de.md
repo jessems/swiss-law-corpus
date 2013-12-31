@@ -1,0 +1,85 @@
+---
+jurisdiction: "AG"
+number: "651.313"
+title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
+lang: "de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/6389/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
+format: "pdf"
+---
+
+651.313
+
+Verordnung
+über Vergütungs-, Ausgleichs- und Verzugszinsen
+(Zinsverordnung)
+Vom 6. November 2013 (Stand 1. Januar 2014)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
+15. Dezember 1998 1),
+beschliesst:
+§ 1
+1
+Die Zinssätze werden im Anhang dieser Verordnung festgelegt.
+2
+Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen
+erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze.
+§ 2
+1
+Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
+§ 3
+1
+Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
+§ 4
+1
+Für die periodisch geschuldeten Steuern der früheren Steuerjahre gilt das bisherige
+Recht.
+§ 5
+1
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+1)
+
+SAR 651.100
+
+* Änderungstabellen am Schluss des Erlasses
+AGS 2013/7-26
+
+1
+
+651.313
+Aarau, 6. November 2013
+
+Regierungsrat Aargau
+Landammann
+HÜRZELER
+Staatsschreiber
+GRÜNENFELDER
+
+2
+
+651.313
+Anhang 1 (Stand 1. Januar 2014)
+
+1
+
+Kalenderjahr
+
+Vergütungszins
+
+Ausgleichszins
+
+Verzugszins
+
+2014
+
+0.5 %
+
+0.5 %
+
+5%
+
+Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen (Zinsverordnung) vom 6. November 2013 (SAR 651.313) (AGS 2013/7-26)
+
+1
