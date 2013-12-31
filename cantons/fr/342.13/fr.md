@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.13"
 title: "Beschluss über den Vollzug von Strafen in Form der Halbgefangenschaft"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/18642/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4351"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Décision
 du 25 septembre 2008
 
 relative à l’exécution des peines sous la forme de la semidétention
-
 La Conférence latine des autorités cantonales compétentes en
 matière d’exécution des peines et des mesures
 Vu les articles 40, 41, 74, 75, 77b, 79, 372 al. 3, 379 et 380 du code pénal
@@ -70,18 +69,22 @@ Les conditions d’octroi de la semi-détention sont définies par les articles
 77b et 79 CPS.
 Art. 2
 1 Pendant l’exécution de la semi-détention, la personne détenue continue
+son activité ou son travail à l’extérieur de l’établissement aux conditions
+fixées par l’établissement conformément à l’article 11 al. 5 du règlement
+concernant l’octroi d’autorisations de sortie aux personnes condamnées
+adultes et jeunes adultes.
+2 Elle passe ses heures de loisirs et de repos dans l’établissement.
+3 Elle reste en principe dans l’établissement pendant notamment ses heures
+de congés professionnels ou ses vacances. L’article 9 est réservé.
 
-son activité ou son travail à l’extérieur de l’établissement et passe ses
-heures de loisirs et de repos dans l’établissement.
-2 En règle générale, la personne détenue passe chaque semaine au moins 24
-heures consécutives en détention, en principe en fin de semaine, pendant les
-deux premiers mois de la détention. Dès le troisième mois, les règles
-relatives aux congés sont applicables.
-3 Pendant notamment leurs heures de congés professionnels ou leurs
-vacances, les personnes détenues restent en principe dans l’établissement.
 Art. 3
 L’établissement doit être en mesure d’assurer une prise en charge
 complémentaire, notamment sociale.
+II. Conditions d’application
+Art. 4
+A la suite de sa convocation par l’autorité d’exécution, la personne
+condamnée doit présenter dans un délai de 30 jours les justificatifs
+1
 
 2
 
@@ -89,10 +92,6 @@ Exécution des peines, semi-détention – Décision
 
 342.13
 
-II. Conditions d’application
-Art. 4
-1 A la suite de sa convocation par l’autorité d’exécution, la personne
-condamnée doit présenter dans un délai de 30 jours les justificatifs
 nécessaires pour l’exécution de sa peine en semi-détention (preuve d’une
 activité professionnelle dépendante ou indépendante ou une attestation de
 formation avec l’indication du lieu de travail, respectivement de la
@@ -118,27 +117,26 @@ personne détenue exécute effectivement son activité ; elle peut déléguer sa
 compétence à la direction de l’établissement ou à une autre autorité.
 III. Dispositions générales
 Art. 8
-1
-
 En règle générale, durant les jours de travail, les personnes détenues
 prennent leurs repas à l’extérieur, à l’exception du petit déjeuner.
 2 Les frais de ces repas et ceux de transport depuis l’établissement sont à la
 charge des personnes détenues.
+1
 
+Art. 9
+La personne détenue peut bénéficier des autorisations de sortie
+conformément au règlement concernant l’octroi d’autorisations de sortie
+aux personnes condamnées adultes et jeunes adultes applicable par
+analogie.
 3
 
 Exécution des peines, semi-détention – Décision
 
 342.13
 
-Art. 9
-La personne détenue peut bénéficier des autorisations de sortie
-conformément au règlement du 25 septembre 2008 concernant l’octroi
-d’autorisations de sortie aux personnes condamnées adultes et jeunes
-adultes applicable par analogie.
 IV. Participation aux frais d’exécution
 Art. 10
-1 La personne qui bénéficie de ce régime ayant un salaire ou une
+La personne qui bénéficie de ce régime ayant un salaire ou une
 rémunération, doit payer une participation aux frais d’exécution de la peine.
 2 Le montant de cette participation a été fixé par la Conférence à 21 francs
 par jour de détention avec effet au 1er janvier 2007. La personne détenue
@@ -152,12 +150,13 @@ reconnue.
 diminuer la participation aux frais d’exécution. La personne détenue doit
 adresser une demande motivée au plus tard pour le dix d’un mois pour le
 mois suivant.
+1
+
 V. Lieux d’exécution
 Art. 11
 1 La semi-détention est exécutée dans un établissement ouvert ou dans une
-
 section ouverte d’un établissement fermé.
-L’établissement peut être géré par un exploitant privé autorisé par la
+2 L’établissement peut être géré par un exploitant privé autorisé par la
 Conférence.
 3 Un tel établissement doit garantir la prise en charge complémentaire
 nécessaire de la personne condamnée, le respect d’un plan d’exécution de la
@@ -166,7 +165,12 @@ l’autorité du lieu du siège dudit établissement.
 4 Des peines de semi-détention peuvent être exécutées par des hommes et
 des femmes dans le même établissement mais dans des sections séparées ;
 en revanche certains locaux peuvent être utilisés en commun.
-2
+
+VI. Modifications du régime de semi-détention
+Art. 12
+1 La semi-détention est interrompue par l’autorité d’exécution et la peine
+
+exécutée en régime ordinaire lorsque la personne détenue :
 
 4
 
@@ -174,10 +178,6 @@ Exécution des peines, semi-détention – Décision
 
 342.13
 
-VI. Modifications du régime de semi-détention
-Art. 12
-1 La semi-détention est interrompue par l’autorité d’exécution et la peine
-exécutée en régime ordinaire lorsque la personne détenue :
 a) ne respecte pas lors du commencement de la peine ou pendant
 l’exécution de la peine les conditions fixées (par ex. non-respect des
 horaires, consommation d’alcool ou de drogue) ;
@@ -204,17 +204,10 @@ l’établissement.
 Art. 15
 1 Les sanctions disciplinaires sont réservées.
 2 Si une enquête pénale est ouverte à l’encontre de la personne détenue,
-
 l’exécution de la semi-détention peut être suspendue ; la décision est prise
 par l’autorité de placement. En cas d’urgence, la décision peut être prise par
 la direction de l’établissement qui en informe sans délai l’autorité de
 placement qui doit statuer dans un délai maximal de 10 jours.
-
-5
-
-Exécution des peines, semi-détention – Décision
-
-342.13
 
 VII. Dispositions générales et finales
 Art. 16
@@ -222,11 +215,18 @@ Selon les circonstances particulières (notamment motifs de prise en charge,
 de sécurité, de discipline, de proximité du domicile ou du lieu du travail ou
 d’effectif des personnes détenues) et pour autant que les dispositions prises
 ne soient ni contraires au concordat ni en défaveur d’un canton ou d’un
+5
+
+Exécution des peines, semi-détention – Décision
+
+342.13
+
 établissement, des placements peuvent être effectués ou acceptés dans des
 établissements de cantons non partenaires. Est réservée la délégation de
 compétence à une autorité d’un autre canton.
 Art. 17
 1 La présente décision abroge la Recommandation No 4 du 27 octobre 2006
+
 relative à l’exécution des peines sous la forme de la semi-détention.
 2 La Conférence invite dès lors les gouvernements des cantons de la Suisse
 latine à adapter par la suite leurs réglementations cantonales relatives à la
