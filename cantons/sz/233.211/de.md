@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "233.211"
-title: "Vollzugsverordnung zur Kantonalen Ordnungsbussenverordnung"
+title: "Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85964/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17487"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Kantonalen Ordnungsbussenverordnung (KOBVV)[^1]
+# Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz (KOBV)[^1]
 
 (Vom 18. August 2009)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 Abs. 1 der Kantonsverfassung[^2] und § 2 der Kantonalen Ordnungsbussenverordnung vom 18. Februar 2009 (KOBV),[^3]
+gestützt auf § 2 des Kantonalen Ordnungsbussengesetzes vom 18. Februar 2009,[^2]
 
 beschliesst:
 
@@ -33,15 +33,15 @@ beschliesst:
 
 <sup>3</sup> Die zuständigen Ämter bezeichnen die einzelnen Funktionäre, welche zur Bussenerhebung befugt sind und statten sie mit amtlichen Ausweisen aus.
 
-###### § 2[^4] Sicherstellung
+###### § 2[^3] Sicherstellung
 
 <sup>1</sup> Kann die fehlbare Person, die über keinen schweizerischen Wohnsitz verfügt, die Ordnungsbusse nicht sofort bezahlen, hat sie für deren Entrichtung eine angemessene Sicherheit zu leisten.
 
-<sup>2</sup> Lehnt sie das Ordnungsbussenverfahren ab, stellt das Kontrollorgan nach den Bestimmungen der Schweizerischen Strafprozessordnung[^5] Gegenstände oder Vermögenswerte von ihr oder einer Drittperson für die Durchführung des ordentlichen Verfahrens vorläufig sicher.
+<sup>2</sup> Lehnt sie das Ordnungsbussenverfahren ab, stellt das Kontrollorgan nach den Bestimmungen der Schweizerischen Strafprozessordnung[^4] Gegenstände oder Vermögenswerte von ihr oder einer Drittperson für die Durchführung des ordentlichen Verfahrens vorläufig sicher.
 
-###### § 3 Ordnungsbusse und ordentliches Verfahren
+###### § 3[^5] Ordnungsbusse und ordentliches Verfahren
 
-Eine Ordnungsbusse gemäss Bussenkatalog kann auch im ordentlichen Verfahren ausgefällt werden. Die Voraussetzungen und das Verfahren richten sich im Übrigen nach der kantonalen Ordnungsbussenverordnung.
+Eine Ordnungsbusse gemäss Bussenkatalog kann auch im ordentlichen Verfahren ausgefällt werden. Die Voraussetzungen und das Verfahren richten sich im Übrigen nach dem kantonalen Ordnungsbussengesetz.
 
 ###### § 4 Durchführung und Aufsicht
 
@@ -59,9 +59,9 @@ Die durch die Kontrollorgane erhobenen Ordnungsbussen fallen in die Staatskasse.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-74 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m).
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 233.210.
-[^4]: Abs. 2 in der Fassung vom 7. Dezember 2010.
-[^5]: SR 312.
-[^6]: Abl 2009 1987. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^1]: GS 22-74 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 233.210.
+[^3]: Abs. 2 in der Fassung vom 7. Dezember 2010.
+[^4]: SR 312.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: Abl 2009 1987; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
