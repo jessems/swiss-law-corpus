@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "830"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2013-10-28"
-source: "https://www.lexfind.ch/tolv/58820/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/58821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11117"
 format: "pdf"
 ---
 
 Nr. 830
 Heilmittelverordnung
-vom 28. April 2009* (Stand 28. Oktober 2013)
+vom 28. April 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3,
@@ -256,15 +256,15 @@ Rezepte sind der überbringenden Person auf Verlangen zurückzugeben.
 2
 
 Auffällige oder missbräuchlich verwendete Rezepte sind der Dienststelle Gesundheit
-beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen 14 zuzustellen.
+beziehungsweise dem Veterinärdienst 14 zuzustellen.
 
 12
 
 SR 812.121.1
 SR 832.10
-Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
-den §§ 16, 17, 28 und 29 die Bezeichnung «Veterinärdienst» durch «Dienststelle Lebensmittelkontrolle
-und Veterinärwesen» ersetzt.
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563) wurde in
+den §§ 16, 17, 28 und 29 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen»
+durch «Veterinärdienst» ersetzt.
 13
 14
 
@@ -279,7 +279,7 @@ III. Detailhandelsgeschäfte
 Detailhandelsbewilligung
 
 Wer Arzneimittel der Abgabekategorien A bis D abgibt, benötigt im Sinn von Artikel 30
-Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
+Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes.
 
 § 18
 
@@ -340,6 +340,7 @@ d. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
 3
 
 Werden in der öffentlichen Apotheke Arzneimittel hergestellt, muss zusätzlich ein Herstellungsbereich vorhanden sein, der dem Publikum nicht direkt zugänglich ist.
+
 4
 Werden im Sortiment feuergefährliche Stoffe geführt, sind sie gemäss den feuerpolizeilichen Vorschriften aufzubewahren.
 5
@@ -422,7 +423,8 @@ von § 30 entspricht.
 
 2
 
-Tierärztinnen und -ärzte benötigen eine Betriebsbewilligung der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
+Tierärztinnen und -ärzte benötigen eine Betriebsbewilligung des Veterinärdienstes.
+
 3
 
 Die Betriebsbewilligung lautet auf den verantwortlichen Leiter oder die verantwortliche Leiterin der Privatapotheke. Sie ist nicht übertragbar und kann befristet werden.
@@ -435,24 +437,25 @@ Für die Anwesenheitspflicht gilt § 25 sinngemäss.
 Pläne
 
 Pläne für den Neubau oder den Umbau einer Privatapotheke sind der Dienststelle
-Gesundheit beziehungsweise der Dienststelle Lebensmittelkontrolle und Veterinärwesen
-zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht
-begonnen werden.
+Gesundheit beziehungsweise dem Veterinärdienst zur Genehmigung vorzulegen. Vor
+der Genehmigung darf mit der Ausführung nicht begonnen werden.
 
 § 30
-1
 
 Räume, Einrichtungen und Ausrüstung
 
+1
+
 Räume und Einrichtungen einer Privatapotheke müssen eine fachgerechte Lagerung,
 Überwachung und Abgabe der Arzneimittel gewährleisten.
+2
+
+Eine Privatapotheke muss folgende Räume von zweckmässiger Grösse und Einrichtungen aufweisen:
 
 Nr. 830
 
 9
 
-2
-Eine Privatapotheke muss folgende Räume von zweckmässiger Grösse und Einrichtungen aufweisen:
 a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu denen
 Unbefugte keinen Zugang haben,
 b. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel,
@@ -469,6 +472,7 @@ Wahlfreiheit beim Arzneimittelbezug
 
 Die Patientinnen und Patienten sowie die Tierhalterinnen und -halter können verlangen, dass sie die Arzneimittel in einer öffentlichen Apotheke, in einer Versandhandelsapotheke oder in einem anderen Detailhandelsgeschäft beziehen können.
 2
+
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat die Patientinnen und
 Patienten beziehungsweise die Tierhalterinnen und -halter über die Wahlfreiheit mit
 einem gut sichtbaren schriftlichen Hinweis in den Praxisräumlichkeiten und mit der entsprechenden Frage vor der Arzneimittelabgabe zu informieren. Das Gesundheits- und
@@ -484,30 +488,31 @@ Komplementärmedizin
 Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur
 und anderer Methoden der Komplementärmedizin.
 
-10
-
-Nr. 830
-
 5. Spitalapotheken und Apotheken in Heimen und
 anderen Institutionen
 § 33
 1
+
 Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für Spitalapotheken und
 Apotheken von Heimen und anderen Institutionen.
+
 2
 
 Im Übrigen gelten die §§ 20–22 und 25 sinngemäss.
+
+10
+
+Nr. 830
 
 6. Drogerien
 § 34
 
 Betriebsbewilligung
-
-1
-
 Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für eine Drogerie, wenn die
 Führung durch einen Drogisten oder eine Drogistin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Drogerie
 den Vorschriften von § 36 entspricht.
+1
+
 2
 
 Die Betriebsbewilligung lautet auf den verantwortlichen Drogisten oder die verantwortliche Drogistin. Sie ist nicht übertragbar und kann befristet werden.
@@ -522,40 +527,41 @@ Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begon
 § 36
 
 Räume, Einrichtungen und Ausrüstung
+
+1
+
 Eine Drogerie muss folgende Räume von zweckmässiger Grösse und Einrichtung aufweisen:
 a. eine Verkaufsgelegenheit,
 b. einen abschliessbaren Raum oder Schrank für die Lagerung von Chemikalien und
 Giften,
 c. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
-1
-
 2
 
 Werden in der Drogerie Arzneimittel hergestellt, muss zusätzlich ein Herstellungsbereich vorhanden sein, der dem Publikum nicht direkt zugänglich ist.
 3
 
 Werden im Sortiment feuergefährliche Stoffe geführt, sind sie gemäss den feuerpolizeilichen Vorschriften aufzubewahren.
+
 4
 
 Die Räume der Drogerie müssen in unmittelbarer Nähe zueinander liegen und gegen
 aussen und gegen andere Räume abgeschlossen sein.
-
-Nr. 830
-
-11
-
 5
 
 Arzneimittel, Chemikalien und Gifte sind von der übrigen Ware getrennt aufzubewahren. Arzneimittel der Abgabekategorie D dürfen nicht in der Selbstbedienung angeboten
 werden.
 
 6
+
 Die zum Betrieb einer Drogerie erforderlichen Einrichtungsgegenstände, wie Apparate,
 Behälter und Geräte, müssen in genügender Zahl und zweckmässiger Form vorhanden
 sein.
 
+Nr. 830
+
 § 37
 
+11
 Bezeichnung
 
 1
@@ -564,6 +570,7 @@ Jede Drogerie muss als Drogerie bezeichnet werden. Bezeichnungen wie Drugstore
 oder Medizinaldrogerie sind verboten. Die Bezeichnung Drogerie darf insbesondere auf
 Briefköpfen und Drucksachen nicht fehlen.
 2
+
 Der Name des Bewilligungsinhabers oder der Bewilligungsinhaberin muss an der Drogerie gut sichtbar angebracht sein.
 
 § 38
@@ -574,12 +581,12 @@ Anwesenheitspflicht
 
 Der verantwortliche Leiter oder die verantwortliche Leiterin einer Drogerie muss in der
 Regel während der Öffnungszeiten des Betriebs anwesend sein.
+
 2
 
 Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss
 § 20 der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vertreten
 lassen.
-
 3
 
 Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
@@ -594,25 +601,22 @@ sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe i
 § 40
 
 Abgabe aller nicht verschreibungspflichtigen Arzneimittel
-
 Die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten richtet sich nach § 58 Absätze 2a und 3 des
 Gesundheitsgesetzes.
-
-12
-
-Nr. 830
 
 IV. Schlussbestimmungen
 § 41
 
 Strafbestimmungen
-
 Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6 Absatz 1, 7, 8 Absätze 1 und
 2, 10–23, 25, 26, 27 Absatz 1, 28–31 und 33–38 übertritt oder bei deren Übertretung
 Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
+12
+
 § 42
 
+Nr. 830
 Bisherige Bewilligungen
 
 Die vor dem Inkrafttreten dieser Verordnungen erteilten Bewilligungen bleiben in Kraft,
@@ -625,9 +629,7 @@ Aufhebung eines Erlasses
 Die Heilmittelverordnung vom 17. Dezember 1985 16 wird aufgehoben.
 
 § 44
-
 Inkrafttreten
-
 Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 28. April 2009
