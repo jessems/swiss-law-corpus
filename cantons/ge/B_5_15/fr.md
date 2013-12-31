@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/175946/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/175947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -772,7 +772,7 @@ Rémunérations complémentaires
 
 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
-3 Dans la mesure du possible, les rémunérations complémentaires doivent être prévues au budget et, en tout cas, figurer au compte rendu financier de l’exercice écoulé.
+3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (41)
 Art. 10(2) Droit au traitement
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
@@ -875,8 +875,9 @@ allocations familiales, du 1er mars 1996.
 Art. 22(26) Prestations aux survivants
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale
 complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
-Art. 23(2) Traitement doublé lors de la mise à la retraite
-Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
+Art. 23(40) Traitement doublé lors de la mise à la retraite
+1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
+2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 Art. 23A(29) Cadres supérieurs
 Dès le 1 er janvier 2009 et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions, les cadres dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir
 une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 21,
@@ -938,8 +939,8 @@ ou de conserver la collaboration d’une professeure éminente ou d’un profess
 Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
 Art. 43(2) Règlements d’application
-Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 
+Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 Art. 44(2) Clause abrogatoire
 1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
@@ -1059,6 +1060,8 @@ vigueur
 18.03.2011
 23.06.2011
 14.09.2012
+03.10.2013
+04.10.2013
 
 25.08.2009
 01.06.2010
@@ -1070,13 +1073,15 @@ vigueur
 17.05.2011
 01.07.2011
 23.03.2013
+01.01.2014
+01.01.2014
 
 Modifications :
-1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
+1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32;
 n.t. : 1/1-2
 2. Restructuration de la loi en titres et renumérotation des articles de la loi;
 n. : (d. : 15 >> 25) 15, 38-41, 43-45;
-n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5-13), 14, ( d. : 16-27 >> 26-37) 16-24,
+n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5‑13), 14, ( d. : 16-27 >> 26-37) 16-24,
 (d. : 28 >> 42), ( d. : 32 >> 46)
 3. n.t. : 26
 4. n.t. : 2/1, 14/1
@@ -1123,3 +1128,5 @@ a. : 17/4, 19
 37. n.t. : 16/1
 38. n.t. : 24/1
 39. a. : 14A, 46/4
+40. n.t. : 23
+41. n.t. : 9/3
