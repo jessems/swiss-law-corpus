@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/991/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2013)
+Vom 21.03.2006 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -344,7 +344,7 @@ verordnet:
 - r. Heilmittel-, Betäubungsmittel- und Giftkontrolle,
 - s. Lebensmittelkontrolle,
 - t. Vollzug Krankenversicherungsgesetz,
-- u. Veterinärdienst (ohne Tierschutz für Landwirtschaft und Heimtiere).
+- u. \* Veterinärwesen.
 
 ###### Art. A1-3 Departement Bildung und Kultur
 
@@ -401,7 +401,7 @@ verordnet:
 - c. Regionalpolitik,
 - d. Europafragen,
 - e. Landwirtschaft einschliesslich Pflanzenschutz,
-- f. Tierschutz (Landwirtschaft und Heimtiere),
+- f. \* …
 - g. wirtschaftliche Landesversorgung,
 - h. Handelsregister,
 - i. Stiftungsaufsicht (klassische Stiftungen),
@@ -470,6 +470,7 @@ verordnet:
   -  Staatskasse
 - b. Hauptabteilung Personal und Organisation
   -  Lohnwesen und Personalsysteme
+  -  Anlauf- und Meldestelle (administrativ zugewiesen)
   -  Abteilung Informatik
 - c. Hauptabteilung Steuern
   -  Abteilung Einschätzung natürliche Personen
@@ -478,13 +479,14 @@ verordnet:
   -  Abteilung Spezialsteuern
   -  Abteilung Sekretariat und Steuerbezug
   -  Quellensteuer
+  -  Durchführungsstelle Prämienverbilligung
 - d. Hauptabteilung Gesundheit
   -  Gesundheitspolizei
   -  Gesundheitsversorgung
   -  Gesundheitsförderung
-  -  Prämienverbilligung
+  -  …
   -  Lebensmittelkontrolle
-  -  Veterinärdienst
+  -  Kantonstierärztlicher Dienst
 - e. Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 
 ###### Art. A2-3 \* Departement Bildung und Kultur
@@ -635,8 +637,8 @@ verordnet:
 - f. Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
   -  Gebäudeversicherung im Monopol
   -  Kulturschadenfonds
-  -  Sachversicherung
-  -  Brandschutz und Feuerwehr
+  -  Versicherung im Wettbewerb
+  -  Prävention und Intervention
 
 SBE IX/6 318
 
@@ -661,6 +663,14 @@ SBE IX/6 318
 | 10.01.2013 | 01.01.2013 | Art. A2-4 | totalrevidiert | SBE 2013 01 |
 | 10.01.2013 | 01.01.2013 | Art. A2-5 | totalrevidiert | SBE 2013 01 |
 | 10.01.2013 | 01.01.2013 | Art. A2-6 | totalrevidiert | SBE 2013 01 |
+| 17.09.2013 | 01.01.2014 | Art. A2-2 Abs. 1, b., 0.2. | eingefügt | SBE 2013 34 |
+| 17.09.2013 | 01.01.2014 | Art. A1-2 Abs. 1, u. | geändert | SBE 2013 35 |
+| 17.09.2013 | 01.01.2014 | Art. A1-5 Abs. 1, f. | aufgehoben | SBE 2013 35 |
+| 17.09.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.6. | geändert | SBE 2013 35 |
+| 05.11.2013 | 01.01.2014 | Art. A2-6 Abs. 1, f., 0.3. | geändert | SBE 2013 42 |
+| 05.11.2013 | 01.01.2014 | Art. A2-6 Abs. 1, f., 0.4. | geändert | SBE 2013 42 |
+| 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, c., 5.2. | eingefügt | SBE 2014 01 |
+| 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.4. | aufgehoben | SBE 2014 01 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -668,13 +678,19 @@ SBE IX/6 318
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/6 318 |
 | Art. A1-1 Abs. 1, n. | 25.01.2011 | 01.02.2011 | aufgehoben | SBE XII/1 8 |
+| Art. A1-2 Abs. 1, u. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A1-3 Abs. 1, a. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, c. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, d. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
+| Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A2-2 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-2 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-2 Abs. 1, b., 0.2. | 17.09.2013 | 01.01.2014 | eingefügt | SBE 2013 34 |
+| Art. A2-2 Abs. 1, c., 5.2. | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 01 |
+| Art. A2-2 Abs. 1, d., 0.4. | 23.12.2013 | 01.01.2014 | aufgehoben | SBE 2014 01 |
+| Art. A2-2 Abs. 1, d., 0.6. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A2-3 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-4 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 132 |
 | Art. A2-4 | 08.03.2011 | 01.06.2011 | totalrevidiert | SBE XII/1 74 |
@@ -683,6 +699,8 @@ SBE IX/6 318
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-6 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-6 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-6 Abs. 1, f., 0.3. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
+| Art. A2-6 Abs. 1, f., 0.4. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 
 [^1]: GS I A/1/1
 [^2]: GS II A/3/2
