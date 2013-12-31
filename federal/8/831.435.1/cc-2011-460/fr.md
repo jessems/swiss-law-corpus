@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordonnance du 22 juin 2011 sur la surveillance dans la prévoyance professionnelle (OPP 1)"
 short: "OPP 1"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20120101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la surveillance dans la prévoyance professionnelle
 (OPP 1)
-des 10 et 22 juin 2011 (Etat le 1er janvier 2012)
+des 10 et 22 juin 2011 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 64c, al. 3, et 65, al. 4, de la loi fédérale du 25 juin 1982 sur
@@ -26,7 +26,8 @@ Section 1
 Champ d’application
 
 Art. 1
-La présente ordonnance s’applique tant aux institutions de prévoyance qu’aux institutions servant à la prévoyance professionnelle.
+La présente ordonnance s’applique tant aux institutions de prévoyance qu’aux
+institutions servant à la prévoyance professionnelle.
 
 Section 2
 
@@ -36,12 +37,15 @@ Art. 2
 
 Autorités cantonales de surveillance
 
-1 Les autorités cantonales de surveillance prévues à l’art. 61 LPP sont des établisse-
+1 Les
 
-ments de droit public d’un ou de plusieurs cantons.
-2 Elles annoncent à la Commission de haute surveillance la formation ou la modifi-
+autorités cantonales de surveillance prévues à l’art. 61 LPP sont des
+établissements de droit public d’un ou de plusieurs cantons.
 
-cation d’une région de surveillance.
+2 Elles
+
+annoncent à la Commission de haute surveillance la formation ou la
+modification d’une région de surveillance.
 Art. 3
 
 Répertoire des institutions de prévoyance surveillées
@@ -57,7 +61,8 @@ le registre de la prévoyance professionnelle prévu par l’art. 48 LPP;
 
 b.
 
-la liste des institutions de prévoyance qui ne sont pas enregistrées et des institutions servant à la prévoyance professionnelle.
+la liste des institutions de prévoyance qui ne sont pas enregistrées et des
+institutions servant à la prévoyance professionnelle.
 
 3 Chaque inscription dans le répertoire comprend la dénomination et l’adresse de
 
@@ -82,16 +87,19 @@ Art. 4
 
 Changement à l’intérieur du répertoire
 
-1 L’institution de prévoyance enregistrée qui entend ne plus pratiquer que la pré-
+1 L’institution
 
-voyance surobligatoire demande à l’autorité de surveillance sa radiation du registre
-et son inscription dans la liste, et lui présente un rapport final. Tant que ce rapport
-n’a pas été approuvé, elle reste inscrite dans le registre.
+de prévoyance enregistrée qui entend ne plus pratiquer que la
+prévoyance surobligatoire demande à l’autorité de surveillance sa radiation du
+registre et son inscription dans la liste, et lui présente un rapport final. Tant que ce
+rapport n’a pas été approuvé, elle reste inscrite dans le registre.
+
 2 L’institution qui fait l’objet d’une liquidation ou qui transfère son siège dans un
 
-canton relevant d’une autre autorité de surveillance demande à l’autorité de surveillance sa radiation du répertoire et lui présente un rapport final. Tant que ce rapport
-n’a pas été approuvé, elle n’est pas radiée et reste soumise à la même autorité de
-surveillance.
+canton relevant d’une autre autorité de surveillance demande à l’autorité de
+surveillance sa radiation du répertoire et lui présente un rapport final. Tant que ce
+rapport n’a pas été approuvé, elle n’est pas radiée et reste soumise à la même
+autorité de surveillance.
 
 Section 3
 
@@ -101,12 +109,14 @@ Art. 5
 
 Indépendance des membres de la Commission de haute surveillance
 
-1 Les membres de la Commission de haute surveillance doivent satisfaire aux exi-
+1 Les
 
-gences suivantes en matière d’indépendance:
+membres de la Commission de haute surveillance doivent satisfaire aux
+exigences suivantes en matière d’indépendance:
 a.
 
-ne pas être employé ou mandataire du fonds de garantie, de l’institution supplétive ou d’une fondation de placement;
+ne pas être employé ou mandataire du fonds de garantie, de l’institution
+supplétive ou d’une fondation de placement;
 
 b.
 
@@ -122,7 +132,8 @@ dans la prévoyance professionnelle;
 
 d.
 
-ne pas être employé d’une autorité de surveillance, de l’administration fédérale ou d’une administration cantonale;
+ne pas être employé d’une autorité de surveillance, de l’administration
+fédérale ou d’une administration cantonale;
 
 e.
 
@@ -134,7 +145,8 @@ ne pas être juge en matière d’assurances sociales;
 
 g.
 
-ne pas être membre de la Commission fédérale de la prévoyance professionnelle.
+ne pas être membre de la Commission fédérale de la prévoyance
+professionnelle.
 
 2 Ils doivent se récuser lorsqu’ils se trouvent, dans un cas particulier, en conflit
 
@@ -150,9 +162,10 @@ Art. 6
 
 Coûts de la haute surveillance
 
-1 Les coûts de la Commission de haute surveillance et de son secrétariat se compo-
+1 Les
 
-sent:
+coûts de la Commission de haute surveillance et de son secrétariat se
+composent:
 a.
 
 des coûts générés par la surveillance du système et par la haute surveillance
@@ -287,6 +300,14 @@ professionnelle
 
 500– 1 000
 
+i.2
+
+habilitation de personnes et d’institutions selon l’art. 48f,
+al. 5, de l’ordonnance du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité3
+
+500– 5 000
+
 500–
 
 800
@@ -301,22 +322,28 @@ Emolument extraordinaire
 
 surveillance doit s’acquitter d’un émolument proportionné à l’ampleur des travaux,
 compris entre 2000 et 100 000 francs.
-2 Pour une révision ou un contrôle extraordinaire ou encore des investigations com-
+2 Pour
 
-plexes, le fonds de garantie, l’institution supplétive et les fondations de placement
-doivent s’acquitter d’un émolument proportionné à l’ampleur des travaux, compris
-entre 2000 et 100 000 francs.
+une révision ou un contrôle extraordinaire ou encore des investigations
+complexes, le fonds de garantie, l’institution supplétive et les fondations de
+placement doivent s’acquitter d’un émolument proportionné à l’ampleur des travaux,
+compris entre 2000 et 100 000 francs.
 Art. 11
 
 Ordonnance générale sur les émoluments
 
 A moins que la présente ordonnance prévoie des règles particulières, les dispositions
-de l’ordonnance générale du 8 septembre 2004 sur les émoluments2 s’appliquent.
+de l’ordonnance générale du 8 septembre 2004 sur les émoluments4 s’appliquent.
 
 2
+3
+4
 
 4
 
+Introduite par l’annexe à l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1349).
+RS 831.441.1
 RS 172.041.1
 
 Surveillance dans la prévoyance professionnelle
@@ -331,11 +358,14 @@ Art. 12
 Documents à soumettre à l’autorité de surveillance
 avant la création de l’institution
 
-1 Les institutions de prévoyance et les institutions qui servent à la prévoyance pro-
+1 Les
 
-fessionnelle soumettent à l’autorité de surveillance, préalablement à l’acte de fondation et à l’inscription au registre du commerce, les documents et pièces justificatives
-nécessaires pour prononcer la décision de prise en charge de la surveillance et, le cas
-échéant, pour l’enregistrement de la future institution.
+institutions de prévoyance et les institutions qui servent à la prévoyance
+professionnelle soumettent à l’autorité de surveillance, préalablement à l’acte de
+fondation et à l’inscription au registre du commerce, les documents et pièces
+justificatives nécessaires pour prononcer la décision de prise en charge de la
+surveillance et, le cas échéant, pour l’enregistrement de la future institution.
+
 2 Elles lui présentent en particulier les documents suivants:
 
 a.
@@ -369,7 +399,8 @@ matière de prévoyance professionnelle.
 et de la loyauté des responsables, les documents suivants:
 a.
 
-pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitæ signé, des références et un extrait du casier judiciaire;
+pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un
+curriculum vitæ signé, des références et un extrait du casier judiciaire;
 
 b.
 
@@ -384,12 +415,13 @@ Examen par l’autorité de surveillance
 
 1 L’autorité de surveillance examine si l’organisation prévue, la gestion ainsi que
 
-l’administration et le placement de la fortune sont conformes aux dispositions légales et réglementaires, et en particulier si la structure organisationnelle, les procédures
-et la répartition des tâches sont clairement et suffisamment réglées et si les art. 51b,
-al. 2, LPP et 48h de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité3 sont respectés.
+l’administration et le placement de la fortune sont conformes aux dispositions
+légales et réglementaires, et en particulier si la structure organisationnelle, les
+procédures et la répartition des tâches sont clairement et suffisamment réglées et si
+les art. 51b, al. 2, LPP et 48h de l’ordonnance du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité5 sont respectés.
 
-3
+5
 
 RS 831.441.1
 
@@ -403,9 +435,10 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 
 à ce que les prestations réglementaires et leur financement soient fondés sur un
 rapport de l’expert en matière de prévoyance professionnelle montrant que l’équilibre financier est assuré.
-3 Lorsqu’elle examine l’intégrité et la loyauté des responsables, elle prend notam-
+3 Lorsqu’elle
 
-ment en considération:
+examine l’intégrité et la loyauté des responsables, elle prend
+notamment en considération:
 a.
 
 les condamnations pénales dont l’inscription au Casier judiciaire suisse n’a
@@ -424,7 +457,8 @@ Art. 14
 Rapports après la création de l’institution
 
 L’autorité de surveillance peut exiger de l’institution de prévoyance qui commence
-son activité qu’elle présente au besoin des rapports d’activité à des échéances inférieures à un an.
+son activité qu’elle présente au besoin des rapports d’activité à des échéances
+inférieures à un an.
 
 Section 5
 Dispositions particulières applicables à la création d’institutions
@@ -483,7 +517,8 @@ Garantie, couverture
 de surveillance examine si, au moment de sa création, l’institution
 collective ou commune dispose d’une garantie incessible et irrévocable auprès d’une
 banque soumise à l’Autorité fédérale de surveillance des marchés financiers ou
-d’une couverture intégrale auprès d’une compagnie d’assurance soumise à la surveillance suisse ou liechtensteinoise.
+d’une couverture intégrale auprès d’une compagnie d’assurance soumise à la
+surveillance suisse ou liechtensteinoise.
 
 2 La garantie doit se monter au minimum à 500 000 francs et avoir été conclue pour
 
@@ -496,23 +531,29 @@ minimale sont déterminants pour le calcul de ce montant.
 ne pas être résiliable.
 4 La garantie ou la couverture est utilisée lorsque, avant son échéance, l’institution
 
-fait l’objet d’une procédure de liquidation et qu’il n’est pas exclu que les destinataires ou des tiers subissent un préjudice ou que le fonds de garantie doive fournir des
-prestations. La banque ou la compagnie d’assurance intervient à la première sommation écrite de payer. Seule l’autorité de surveillance compétente est habilitée à
-envoyer une sommation.
+fait l’objet d’une procédure de liquidation et qu’il n’est pas exclu que les
+destinataires ou des tiers subissent un préjudice ou que le fonds de garantie doive
+fournir des prestations. La banque ou la compagnie d’assurance intervient à la
+première sommation écrite de payer. Seule l’autorité de surveillance compétente est
+habilitée à envoyer une sommation.
 Art. 19
 
 Parité au sein de l’organe suprême
 
 Des élections paritaires sont organisées un an au plus tard après la décision de prise
-en charge de la surveillance pour constituer l’organe suprême de l’institution collective ou commune.
+en charge de la surveillance pour constituer l’organe suprême de l’institution
+collective ou commune.
 Art. 20
 
 Modification de l’activité
 
-1 Lorsque les activités d’une institution collective ou commune subissent des chan-
+1 Lorsque
 
-gements importants, l’organe suprême de l’institution l’annonce à l’autorité de
-surveillance. Cette dernière demande la preuve que ces activités pourront se poursuivre sur des bases solides.
+les activités d’une institution collective ou commune subissent des
+changements importants, l’organe suprême de l’institution l’annonce à l’autorité de
+surveillance. Cette dernière demande la preuve que ces activités pourront se
+poursuivre sur des bases solides.
+
 2 Constitue notamment un changement important une variation de 25 % du nombre
 
 d’affiliations ou du capital de couverture en l’espace de douze mois.
@@ -545,7 +586,8 @@ Art. 22
 
 Capital de dotation
 
-Lors de la constitution d’une nouvelle fondation, le capital de dotation doit se monter à 100 000 francs au moins.
+Lors de la constitution d’une nouvelle fondation, le capital de dotation doit se
+monter à 100 000 francs au moins.
 
 Section 7
 
@@ -558,18 +600,20 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des institutions de prévoyance professionnelle4;
+ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des
+institutions de prévoyance professionnelle6;
 
 2.
 
-ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle5, avec effet au
+ordonnance du 17 octobre 1984 instituant des émoluments pour la
+surveillance des institutions de prévoyance professionnelle7, avec effet au
 31 décembre 2014.
 
 Art. 24
 
 Modification du droit en vigueur
 
-...6
+...8
 Art. 25
 
 Dispositions transitoires
@@ -579,16 +623,16 @@ Dispositions transitoires
 de sa constitution en tant qu’établissement de droit public autonome doté de la
 personnalité juridique conformément à l’art. 61 LPP.
 
-4
-5
 6
+7
+8
 
 8
 
 [RO 1983 829, 1996 146 ch. I 10, 1998 1662 art. 28 1840, 2004 4279 annexe ch. 3 4653,
 2006 4705 ch. II 94]
 [RO 1984 1224, 2004 4279 annexe ch. 4 4653]
-La modification peut être consultée au RO 2011 3425.
+La mod. peut être consultée au RO 2011 3425.
 
 Surveillance dans la prévoyance professionnelle
 
@@ -596,8 +640,10 @@ Surveillance dans la prévoyance professionnelle
 
 2 L’ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance
 
-des institutions de prévoyance professionnelle7 reste applicable aux émoluments dus
-par les institutions placées sous la surveillance directe de l’OFAS tant que la surveillance de ces institutions n’a pas été transférée aux autorités cantonales de surveillance.
+des institutions de prévoyance professionnelle9 reste applicable aux émoluments dus
+par les institutions placées sous la surveillance directe de l’OFAS tant que la
+surveillance de ces institutions n’a pas été transférée aux autorités cantonales de
+surveillance.
 3 L’année du transfert, l’émolument annuel de surveillance prévu par l’ancien droit
 
 est dû pro rata temporis jusqu’à la date du transfert. L’OFAS fixe dans la décision
@@ -620,7 +666,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-7
+9
 
 [RO 1984 1224, 2004 4279 annexe ch. 4 4653]
 

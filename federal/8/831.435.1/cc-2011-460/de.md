@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1)"
 short: "BVV 1"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20120101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.435.1
 
 (BVV 1)
-vom 10. und 22. Juni 2011 (Stand am 1. Januar 2012)
+vom 10. und 22. Juni 2011 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 64c Absatz 3 und 65 Absatz 4 des Bundesgesetzes
@@ -285,6 +285,14 @@ Vorsorge
 
 500– 1 000
 
+i.2
+
+Befähigungserklärung für Personen und Institutionen nach
+Artikel 48f Absatz 5 der Verordnung vom 18. April 19843
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+500– 5 000
+
 500–
 
 800
@@ -307,7 +315,22 @@ Art. 11
 
 Allgemeine Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
+
+2
+3
+4
+
+4
+
+Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1349).
+SR 831.441.1
+SR 172.041.1
+
+Aufsicht in der beruflichen Vorsorge
+
+831.435.1
 
 4. Abschnitt:
 Bestimmungen über die Gründung von Einrichtungen
@@ -321,17 +344,6 @@ Vor der Gründung einzureichende Unterlagen
 chen Vorsorge dienen, müssen der Aufsichtsbehörde die notwendigen Unterlagen
 und Nachweise für den Erlass der Verfügung über die Aufsichtsübernahme und die
 allfällige Registrierung vor dem Gründungsakt und vor der Eintragung ins Handelsregister zur Prüfung einreichen.
-
-2
-
-4
-
-SR 172.041.1
-
-Aufsicht in der beruflichen Vorsorge
-
-831.435.1
-
 2 Sie müssen insbesondere folgende Unterlagen einreichen:
 
 a.
@@ -384,8 +396,19 @@ Prüfung durch die Aufsichtsbehörde
 
 die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische
 Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die
-Artikel 51b Absatz 2 BVG und 48h der Verordnung vom 18. April 19843 über die
+Artikel 51b Absatz 2 BVG und 48h der Verordnung vom 18. April 19845 über die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
+
+5
+
+SR 831.441.1
+
+5
+
+831.435.1
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 2 Bei der Prüfung der Vorsorgereglemente achtet sie insbesondere darauf, dass die
 
 reglementarischen Leistungen und deren Finanzierung sich auf eine Bestätigung des
@@ -394,9 +417,6 @@ das finanzielle Gleichgewicht gewährleistet ist.
 3 Bei der Prüfung der Integrität und Loyalität der Verantwortlichen berücksichtigt
 
 sie insbesondere:
-
-3
-
 a.
 
 strafrechtliche Verurteilungen, deren Eintrag im Schweizerischen Strafregister nicht entfernt ist;
@@ -408,14 +428,8 @@ bestehende Verlustscheine;
 c.
 
 hängige Gerichts- und Verwaltungsverfahren.
-SR 831.441.1
 
-5
-
-831.435.1
 Art. 14
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Berichterstattung nach der Gründung
 
@@ -460,7 +474,14 @@ Anfangsvermögen
 Die Aufsichtsbehörde prüft, ob die Sammel- oder Gemeinschaftseinrichtung über
 ein genügendes Anfangsvermögen verfügt. Das Anfangsvermögen ist genügend,
 wenn es die in den ersten zwei Jahren zu erwartenden Verwaltungs-, Organisationsund anderen Betriebskosten deckt.
+
+6
+
+Aufsicht in der beruflichen Vorsorge
+
 Art. 18
+
+831.435.1
 
 Garantie, Rückdeckung
 
@@ -474,13 +495,6 @@ Versicherung vorliegt.
 pflichtungsdauer von fünf Jahren abgeschlossen worden sein. Die Aufsichtsbehörde
 kann den Mindestbetrag auf höchstens 1 Million Franken erhöhen. Für die Festlegung des Betrags sind das zu erwartende Vorsorgekapital sowie die Anzahl der
 Anschlussverträge und deren Mindestvertragsdauer massgebend.
-
-6
-
-Aufsicht in der beruflichen Vorsorge
-
-831.435.1
-
 3 Die Rückdeckung muss unkündbar auf mindestens fünf Jahre festgelegt worden
 
 sein.
@@ -525,8 +539,12 @@ Business-Plan;
 b.
 
 erforderliche Prospekte.
+7
 
+831.435.1
 Art. 22
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Widmungsvermögen
 
@@ -539,27 +557,21 @@ Art. 23
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-7
-
-831.435.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 1.
 
-Verordnung vom 29. Juni 19834 über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
+Verordnung vom 29. Juni 19836 über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
 
 2.
 
-Verordnung vom 17. Oktober 19845 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am
+Verordnung vom 17. Oktober 19847 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am
 31. Dezember 2014.
 
 Art. 24
 
 Änderung bisherigen Rechts
 
-Die Handelsregisterverordnung vom 17. Oktober 20076 wird wie folgt geändert:
-…7
+Die Handelsregisterverordnung vom 17. Oktober 20078 wird wie folgt geändert:
+…9
 Art. 25
 
 Übergangsbestimmungen
@@ -570,7 +582,7 @@ Errichtung als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit 
 Artikel 61 BVG.
 2 Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV
 
-gilt die Verordnung vom 17. Oktober 19848 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese
+gilt die Verordnung vom 17. Oktober 198410 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese
 Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
 3 Im Jahr der Aufsichtsübergabe ist die jährliche Aufsichtsgebühr nach altem Recht
 
@@ -581,6 +593,26 @@ Rechnung.
 4 Bis zum Ende des Jahres, in dem die Aufsicht an die kantonalen Aufsichtsbehör-
 
 den übergeben wird, ist die Aufsichtsabgabe nach Artikel 7 durch das BSV geschuldet.
+
+6
+7
+8
+9
+10
+
+8
+
+[AS 1983 829, 1996 146 Ziff. I 10, 1998 1662 Art. 28 1840, 2004 4279 Anhang Ziff. 3
+4653, 2006 4705 Ziff. II 94]
+[AS 1984 1224, 2004 4279 Anhang Ziff. 4 4653]
+SR 221.411
+Die Änderung kann unter AS 2011 3425 konsultiert werden.
+AS 1984 1224, 2004 4279 4653
+
+Aufsicht in der beruflichen Vorsorge
+
+831.435.1
+
 5 Das BSV übergibt die Aufsicht über die Vorsorgeeinrichtung bis am 31. Dezember
 
 2014 der zuständigen kantonalen Aufsichtsbehörde; innerhalb dieser Frist legt es
@@ -592,17 +624,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-4
-5
-6
-7
-8
+9
 
-8
+831.435.1
 
-[AS 1983 829, 1996 146 Ziff. I 10, 1998 1662 Art. 28 1840, 2004 4279 Anhang Ziff. 3
-4653, 2006 4705 Ziff. II 94]
-[AS 1984 1224, 2004 4279 Anhang Ziff. 4 4653]
-SR 221.411
-Die Änderung kann unter AS 2011 3425 konsultiert werden.
-AS 1984 1224, 2004 4279 4653
+10
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
