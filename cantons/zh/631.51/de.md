@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.51"
 title: "Verordnung über die Organisation des kantonalen Steueramtes"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/631.51-064.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/631.51-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22800"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -93,7 +93,7 @@ Die Dienstabteilung Quellensteuer erfüllt folgende Aufgaben:
 - a. Vollzug der Bestimmungen über die Quellensteuern,
 - b. Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei den Quellensteuern,
 - c. Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
-- d. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Quellensteuern,
+- d. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern,
 - e. Prüfung und Genehmigung von Spesenreglementen.
 
 ###### § 9 d. Dienstabteilung Allgemeine Dienste
@@ -113,7 +113,7 @@ Die Divisionen Nord, Süd, Stadt Zürich, Bau, Dienstleistungen und Konsum erfü
 
 - a. Einschätzung der ihnen zugeteilten Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - b. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- c. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
+- c. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
 
 ###### § 11 b. Division Bücherrevision
 
@@ -122,7 +122,7 @@ Die Division Bücherrevision erfüllt folgende Aufgaben:
 - a. Durchführung von Buchprüfungen im Einschätzungsverfahren,
 - b. Einschätzung der von den Divisionen zugewiesenen Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - c. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- d. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
+- d. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer.
 
 ###### § 12 c. Dienstabteilung Wertschriften
 
@@ -142,7 +142,7 @@ Die Dienstabteilung Inventarkontrolle und Erbschaftssteuer erfüllt folgende Auf
 - b. Einschätzung von verstorbenen Steuerpflichtigen und deren Ehegatten sowie von Erbengemeinschaften für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 - c. Einschätzung der ergänzenden Vermögenssteuer bei mehreren Steuerpflichtigen,
 - d. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-- e. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
+- e. [^3] Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der direkten Bundessteuer und der Verrechnungssteuer,
 - f. Durchführung von Gemeindesteuerausscheidungen,
 - g. Entscheid über Einsprachen hinsichtlich der Gemeindesteuerausscheidungen,
 - h. Bezeichnung des Einschätzungsortes für die Staatssteuer in Streitfällen,
@@ -245,3 +245,4 @@ Diese Verordnung tritt am 1. Februar 2009 in Kraft.
 
 [^1]: OS 64, 16; Begründung siehe ABl 2009, 46.
 [^2]: LS 631.1.
+[^3]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
