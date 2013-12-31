@@ -3,155 +3,182 @@ jurisdiction: "FR"
 number: "211.5.11"
 title: "Verordnung über die Aufsicht über die Stiftungen"
 lang: "fr"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/20079/fr"
+version: "2014-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/211.5.11/versions/8438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4620"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.5.11
-Ordonnance
-du 20 décembre 2011
 
-concernant la surveillance des fondations
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 80 et suivants du code civil suisse du 10 décembre 1907
-(CC) ;
-Vu l’article 31 de la loi du 22 novembre 1911 d’application du code civil
-suisse pour le canton de Fribourg (LACC) ;
+Ordonnance concernant la surveillance des fondations
+
+(OSF)
+
+du 11.11.2013 (version entrée en vigueur le 01.01.2014)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu les articles 80 et suivants du code civil suisse du 10 décembre 1907;
+
+Vu l'article 9 de la loi du 10 février 2012 d'application du code civil (LACC);
+
+Vu l'article 130 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA);
+
+Vu la loi du 28 avril 1953 instituant une délégation de pouvoirs au Conseil d'Etat pour la fixation des taxes et émoluments;
+
 Sur la proposition de la Direction de la sécurité et de la justice,
 
-Arrête :
-Art. 1
-Autorité compétente
-1 La surveillance des fondations de droit privé et de droit public est exercée
-par le Service de la justice (ci-après : l’autorité de surveillance) (art. 84ss
-CC).
-2 L’autorité de surveillance est également compétente pour :
+Arrête:
 
-a) modifier l’organisation et le but des fondations (art. 85 et 86a CC) ;
-b) prononcer la dissolution d’une fondation et veiller à ce que la fortune
-restante soit affectée conformément aux dispositions statutaires y
-relatives (art. 88 et 89 CC).
-3 La surveillance des institutions de prévoyance et des institutions qui
-servent à la prévoyance, constituées sous forme de fondations (art. 89bis
-CC), est régie par la législation spéciale.
-Art. 2
+###### Art. 1 Autorité compétente
 
-Moyens de surveillance
-a) En général
-1 L’autorité de surveillance s’assure que les fondations sont administrées
-conformément à la loi ainsi qu’à leurs statuts et règlements.
-2 Elle dispose, à cet effet, notamment des moyens suivants :
+<sup>1</sup> La surveillance des fondations de droit privé est exercée par le Service de la justice (ci-après: l'Autorité de surveillance).
 
-a) examen des documents fournis conformément à l’article 3 ;
-b) contrôles occasionnels ;
-1
+<sup>2</sup> Les fondations de droit public sont, sauf disposition contraire de leur acte constitutif, également surveillées par l'Autorité de surveillance.
 
-Surveillance des fondations – O
+###### Art. 2 Domaines de surveillance
 
-211.5.11
+<sup>1</sup> L'Autorité de surveillance pourvoit à ce que les biens des fondations soient employés conformément à leur destination (art. 84 al. 2 CC[^1]).
 
-c) enquêtes et expertises comptables ;
-d) inspections.
-3 L’intervention de l’autorité de surveillance ne comprend ni approbation ni
-décharge de sa part. Elle ne dispense pas les organes de révision statutaires
-de leur examen de la comptabilité et de la gestion et ne libère aucun organe
-de la fondation de sa responsabilité.
-Art. 3
-b) Contrôle annuel
-1 Dans les six mois qui suivent la clôture des comptes annuels, le conseil de
-fondation doit faire parvenir à l’autorité de surveillance :
-a) le rapport annuel d’activité ;
-b) les comptes annuels, composés du bilan, du compte de profits et pertes
-et de l’annexe ;
-c) le rapport de l’organe de révision ou la formule de déclaration pour les
-fondations dispensées de l’obligation de nommer un organe de révision
-(art. 1 al. 3 de l’ordonnance du Conseil fédéral du 24 août 2005
-concernant l’organe de révision des fondations);
-d) le procès-verbal du conseil de fondation approuvant les comptes et la
-gestion.
-2 Si l’actif de la fondation consiste en une créance ou une participation à
-une société, le bilan et les comptes du débiteur de la créance ou de la
-société peuvent être requis.
-3 L’autorité de surveillance est en tout temps habilitée à exiger d’autres
-indications, rapports et documents ou à consulter ceux-ci au siège de la
-fondation.
-Art. 4
+<sup>2</sup> Elle est compétente pour modifier l'organisation et le but des fondations (art. 85 à 86b CC[^2]).
 
-Mesures administratives
+<sup>3</sup> Elle prononce la dissolution de la fondation dans les cas prévus par la loi (art. 57, 88 et 89 CC[^3]).
 
-1 L’autorité de surveillance peut en tout temps donner des directives aux
+###### Art. 3 Missions
 
-fondations.
+<sup>1</sup> Le contrôle de l'Autorité de surveillance porte sur:
 
-2 Elle peut prendre notamment les mesures suivantes :
+- a) le respect du droit par les organes de la fondation;
+- b) le respect des dispositions internes (acte de fondation, statuts, règlements) de la fondation;
+- c) l'usage approprié du pouvoir d'appréciation par les organes de la fondation.
 
-a) l’envoi de rappels ;
-b) l’envoi de sommations ou d’avertissements ;
-c) l’annulation ou la modification de décisions prises par les organes de la
-fondation ;
-d) la nomination d’un organe qui fait défaut ou d’un commissaire (art. 83d
-CC).
+###### Art. 4 Saisine de l'Autorité de surveillance
 
-2
+<sup>1</sup> L'Autorité de surveillance intervient d'office, sur plainte de tout intéressé ou sur dénonciation.
 
-211.5.11
+###### Art. 5 Moyens de surveillance – En général
 
-Surveillance des fondations – O
+<sup>1</sup> Pour l'exercice de ses compétences, l'Autorité de surveillance dispose notamment des moyens suivants:
 
-Art. 5
+- a) examen des documents remis conformément à l'article 6;
+- b) examen des règlements internes de la fondation;
+- c) émission de directives et de recommandations.
 
-Emoluments
+<sup>2</sup> L'intervention de l'Autorité de surveillance ne comprend ni approbation ni décharge de sa part. Elle ne dispense pas les organes de révision statutaires de leur examen de la comptabilité et de la gestion et ne libère aucun organe de la fondation de sa responsabilité.
 
-1 Les émoluments suivants sont perçus auprès de la fondation :
+###### Art. 6 Moyens de surveillance – Documents requis
 
-Fr.
+<sup>1</sup> Dans les six mois qui suivent la clôture des comptes annuels, l'organe suprême de la fondation fait parvenir à l'Autorité de surveillance:
 
-a) assujettissement de la fondation à la surveillance
-b) approbation de modifications d’actes de fondation
-et de statuts
+- a) le rapport annuel d'activité;
+- b) les comptes annuels, composés du bilan, du compte de résultat et de l'annexe, conformément aux articles 959 à 960e CO[^4];
+- c) le rapport de l'organe de révision ou, pour les fondations dispensées de l'obligation de désigner un organe de révision, les documents déterminés par l'Autorité de surveillance;
+- d) le procès-verbal du conseil de fondation approuvant les comptes et la gestion.
 
-200.– à 1000.–
-100.– à 3000.–
+<sup>2</sup> Si l'actif de la fondation consiste en une créance ou une participation à une société, le bilan et les comptes du débiteur de la créance ou de la société peuvent être requis.
 
-c) approbation des règlements et de leur modification
+<sup>3</sup> L'Autorité de surveillance est en tout temps habilitée à exiger d'autres renseignements, rapports et documents.
 
-100.– à 1000.–
+<sup>4</sup> Les organes de la fondation informent immédiatement l'Autorité de surveillance de tout événement qui peut influencer notablement l'appréciation de la situation de la fondation ou qui nécessite une intervention rapide.
 
-d) examen des comptes, des bilans et des rapports
-e) autres décisions (sommations, avertissements,
-dissolution, radiation, dispense de l’obligation
-de désigner un organe de révision, transfert
-de patrimoine, fusion, …)
+###### Art. 7 Mesures de surveillance
 
-100.– à 3000.–
+<sup>1</sup> L'Autorité de surveillance peut prendre notamment les mesures suivantes:
 
-50.– à 3000.–
+- a) rappeler à l'ordre, sommer et avertir les organes de la fondation;
+- b) ordonner des expertises;
+- c) annuler ou modifier les décisions des organes de la fondation;
+- d) faire procéder à l'exécution par équivalent;
+- e) suspendre ou révoquer les organes de la fondation;
+- f) pourvoir au remplacement d'un organe défaillant;
+- g) nommer un commissaire.
 
-2 Les débours (frais d’expertises, …) sont facturés en sus.
+<sup>2</sup> La fondation supporte les frais de ces mesures. Ces frais peuvent être mis à la charge des membres d'un organe ou de tiers s'ils ont causé l'intervention de l'Autorité de surveillance par leur faute, leur négligence ou leur action manifestement téméraire ou abusive.
 
-Art. 6
-Abrogation
-Le règlement du 1er décembre 1944 sur la surveillance des fondations de
-droit privé (RSF 211.5.11) est abrogé.
-Art. 7
+###### Art. 8 Emolument annuel de surveillance – Principe
 
-Modifications
-a) Désignation des unités administratives
-L’ordonnance du 9 juillet 2002 désignant les unités administratives des
-Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
-modifiée comme il suit :
-...
-Art. 8
-b) Emoluments administratifs
-Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est
-modifié comme il suit :
-...
-Art. 9
+<sup>1</sup> Les fondations surveillées sont soumises à un émolument annuel de surveillance.
 
-Entrée en vigueur
+<sup>2</sup> Cet émolument est perçu pour l'examen des rapports et comptes annuels des fondations.
 
-La présente ordonnance entre en vigueur le 1er janvier 2012.
+<sup>3</sup> L'assujettissement à l'émolument annuel de surveillance débute à la date de la décision de mise sous surveillance et prend fin à la date de l'entrée en force de la décision de dissolution. Si l'assujettissement ne débute pas ou ne prend pas fin en même temps que l'exercice comptable statutaire, l'émolument annuel de surveillance est dû pro rata temporis.
 
-3
+<sup>4</sup> Les fondations nouvellement constituées assujetties à surveillance en cours d'année civile ne sont pas soumises à l'émolument annuel pour leur première année civile incomplète.
+
+###### Art. 9 Emolument annuel de surveillance – Facturation
+
+<sup>1</sup> L'émolument de surveillance est calculé en fonction du total au bilan figurant dans les comptes de l'exercice précédent, selon le barème suivant:
+
+- a) jusqu'à 100'000:
+- b) jusqu'à 250'000:
+- c) jusqu'à 500'000:
+- d) jusqu'à 750'000:
+- e) jusqu'à 1'000'000:
+- f) jusqu'à 1'500'000:
+- g) jusqu'à 2'000'000:
+- h) jusqu'à 3'000'000:
+- i) jusqu'à 5'000'000:
+- j) jusqu'à 7'000'000:
+- k) jusqu'à 10'000'000:
+- l) jusqu'à 15'000'000:
+- m) jusqu'à 20'000'000:
+- n) jusqu'à 25'000'000:
+- o) jusqu'à 30'000'000:
+- p) jusqu'à 50'000'000:
+- q) jusqu'à 70'000'000:
+- r) jusqu'à 100'000'000:
+- s) au-delà de 100'000'000:
+
+<sup>2</sup> Chaque année, l'Autorité de surveillance envoie une facture à chaque fondation assujettie. L'émolument doit être acquitté dans les trente jours dès réception de la facture.
+
+###### Art. 10 Autres émoluments et débours – Principe
+
+<sup>1</sup> Les émoluments suivants sont perçus auprès des fondations pour des prestations de service:
+
+- a) assujettissement à surveillance:
+- b) approbation de modifications de statuts:
+- c) approbation des règlements et de leur modification:
+- d) autres décisions relevant du droit de la surveillance:
+
+<sup>2</sup> Les débours sont facturés en sus.
+
+###### Art. 11 Autres émoluments et débours – Facturation
+
+<sup>1</sup> Le montant des émoluments est fixé par opération en fonction de l'ampleur et de la complexité des travaux effectués.
+
+<sup>2</sup> Lorsque l'opération requiert une charge de travail extraordinaire ou se caractérise par des difficultés particulières, l'émolument peut être majoré de 100 % au plus en fonction du temps consacré.
+
+<sup>3</sup> L'émolument est exigible dans les trente jours dès réception de la facture.
+
+<sup>4</sup> L'Autorité de surveillance peut exceptionnellement réduire ou renoncer à percevoir un émolument ou des frais si des motifs particuliers importants le justifient.
+
+###### Art. 12 Abrogations
+
+<sup>1</sup> Sont abrogés:
+
+- a) l'ordonnance du 20 décembre 2011 concernant la surveillance des fondations (RSF 211.5.11);
+- b) l'arrêté du 1<sup>er</sup> mai 1990 concernant la constitution et l'organisation de la fondation de droit public cantonal «Bellevue» pour l'accueil de personnes handicapées psychiques et mentales (RSF 834.1.41).
+
+###### Art. 13 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
+
+2013_102
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.11.2013 | Acte | acte de base | 01.01.2014 | 2013_102 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.11.2013 | 01.01.2014 | 2013_102 |
+
+[^1]: RS 210
+[^2]: RS 210
+[^3]: RS 210
+[^4]: RS 220
