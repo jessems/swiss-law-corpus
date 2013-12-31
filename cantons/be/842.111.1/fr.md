@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/103225/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/103230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -243,7 +243,7 @@ personne),
 
 Art. 10
 Montants de la réduction des primes
-1. Principes [Teneur du 24 6. 2009]
+1. Principes [Teneur du 24. 6. 2009]
 1 Les primes ne peuvent être réduites que jusqu'à concurrence de leur montant total.
 2 Pour la période allant du 1er janvier au 30 juin, le montant de la réduction des primes dépend de la
 
@@ -272,10 +272,9 @@ cours, le montant de la réduction des primes dépend de la commune dans laquell
 5 Les communes sont attribuées aux régions de primes qui sont délimitées par l'Office fédéral de la santé
 
 publique en application de l'article 61, alinéa 2 LAMal. [Ancien alinéa 3]
-Art. 10a [Teneur du 12. 9. 2012]
+Art. 10a [Teneur du 30. 10. 2013]
 2. Adultes
-1 Les adultes bénéficient de réductions des primes correspondant aux montants mensuels suivants:
-
+Les adultes bénéficient de réductions des primes correspondant aux montants mensuels suivants:
 Revenu annuel
 Région de primes 1:
 déterminant (art. 9, al. 2) en CHF
@@ -299,7 +298,7 @@ b supérieur à 9 001
 francs mais ne dépassant
 pas 17 000 francs
 
-10.—
+130.—
 
 115.—
 
@@ -315,41 +314,18 @@ pas 25 000 francs
 d supérieur à 25 001
 67.—
 francs mais ne dépassant
-pas 35 000 francs
+pas 31 000 francs
 
 57.—
 
 52.—
-
-2 Les adultes avec enfants ou jeunes adultes réputés membres de la famille au sens de l'article 5
-
-bénéficient de réductions des primes correspondant aux montants mensuels suivants:
-Revenu annuel
-Région de primes 1:
-déterminant (art. 9, al. 2) en CHF
-
-Région de primes 2:
-en CHF
-
-Région de primes 3:
-en CHF
-
-asupérieur à 35 001
-20.—
-francs mais ne dépassant
-pas 38 000 francs
-
-15.—
-
-15.—
 
 Art. 10b [Teneur du 14. 9. 2011]
 3. Jeunes adultes non réputés membres de la famille de leurs parents [Teneur du 14. 9. 2011]
 1 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs parents au sens de l'article 5
 
 et ne sont pas en formation bénéficient de réductions des primes correspondant aux montants mensuels
-
-suivants: [Alinéa 1 selon teneur du 12. 9. 2012]
+suivants: [Teneur du 30. 10. 2013]
 Revenu annuel
 Région de primes 1:
 déterminant (art. 9, al. 2) en CHF
@@ -389,41 +365,13 @@ pas 25 000 francs
 d supérieur à 25 001
 62.—
 francs mais ne dépassant
-pas 35 000 francs
+pas 31 000 francs
 
 47.—
 
 42.—
 
-2 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs parents au sens de l'article 5
-
-bénéficient de réductions des primes correspondant aux montants mensuels suivants: [Alinéa 2 selon
-teneur du 12. 9. 2012]
-
-a
-
-s'ils ont des enfants réputés membres de leur famille au sens de l'article 5 et
-
-b
-
-que leur revenu familial déterminant est supérieur à 35 001 francs mais ne dépasse pas 38 000
-francs:
-
-Région de primes 1:
-en CHF
-
-Région de primes 2:
-en CHF
-
-Région de primes 3:
-en CHF
-
-20.—
-
-15.—
-
-10.—
-
+2 ... [Abrogé le 30. 10. 2013]
 3 Ils bénéficient d'une réduction des primes de 50 pour cent
 
 a
@@ -436,7 +384,7 @@ s'ils n'ont pas d'enfants réputés membres de leur famille au sens de l'article
 
 c
 
-que leur revenu déterminant ne dépasse pas 35 000 francs.
+que leur revenu déterminant ne dépasse pas 31 000 francs. [Teneur du 30. 10. 2013]
 
 4 Ils bénéficient d'une réduction des primes de 50 pour cent
 
@@ -450,7 +398,7 @@ s'ils ont des enfants réputés membres de leur famille au sens de l'article 5 e
 
 c
 
-que leur revenu familial déterminant ne dépasse pas 35 000 francs.
+que leur revenu familial déterminant ne dépasse pas 31 000 francs. [Teneur du 30. 10. 2013]
 
 5 La prime déterminante pour la réduction au sens des alinéas 3 et 4 est calculée sur la base de la prime
 
@@ -461,10 +409,8 @@ Art. 10c [Teneur du 14. 9. 2011]
 1 Les jeunes adultes qui sont réputés membres de la famille de leurs parents, au sens de l'article 5,
 
 bénéficient d'une réduction des primes de 50 pour cent si le revenu familial déterminant ne dépasse pas
-35 000 francs.
-2 Ils bénéficient d'une réduction des primes de 25 pour cent si le revenu familial déterminant est supérieur
-
-à 35 001 francs mais ne dépasse pas 38 000 francs. [Teneur du 12. 9. 2012]
+35 000 francs [Le montant correct est 31 000 francs; il sera corrigé par publication dans le ROB] .
+2 ... [Abrogé le 30. 10. 2013]
 3 La prime déterminante pour la réduction est calculée sur la base de la prime moyenne exigée des
 
 jeunes adultes l'année précédente par les 20 assureurs les moins chers dans la région dans laquelle le ou
@@ -473,19 +419,15 @@ Art. 10d [Introduit le 24. 6. 2009]
 5. Enfants
 1 Les enfants bénéficient d'une réduction des primes de 50 pour cent si le revenu déterminant de la
 
-famille ne dépasse pas 35 000 francs [Teneur du 14. 9. 2011] .
-
-2 Ils bénéficient d'une réduction des primes de 25 pour cent si le revenu familial déterminant est supérieur
-
-à 35 001 francs mais ne dépasse pas 38 000 francs. [Teneur du 12. 9. 2012]
+famille ne dépasse pas 31 000 francs [Teneur du 30. 10. 2013] .
+2 ... [Abrogé le 30. 10. 2013]
 3 La prime déterminante pour la réduction est calculée sur la base de la prime moyenne exigée des
 
 enfants l'année précédente par les 20 assureurs les moins chers dans la région dans laquelle l'enfant est
 domicilié au sens de l'article 10. [Introduit le 14. 9. 2011]
-Art. 10e [Teneur du 12. 9. 2012]
+Art. 10e [Teneur du 30. 10. 2013]
 6. Adultes résidant à l'étranger [Teneur du 14. 9. 2011]
-1 Les adultes qui résident à l'étranger et sont assurés obligatoirement dans l'assurance-maladie suisse
-
+Les adultes qui résident à l'étranger et sont assurés obligatoirement dans l'assurance-maladie suisse
 bénéficient de réductions des primes correspondant aux montants mensuels suivants:
 Revenu annuel déterminant (art. 9, al. 2)
 
@@ -499,32 +441,20 @@ a inférieur à 9 000 francs
 
 b supérieur à 9 001 francs mais ne dépassant pas 38 pour cent
 17 000 francs
+
 c supérieur à 17 001 francs mais ne dépassant
 pas 25 000 francs
 
 25,5 pour cent
 
 d supérieur à 25 001 francs mais ne dépassant
-pas 35 000 francs
+pas 31 000 francs
 
 13 pour cent
 
-2 Ils bénéficient d'une réduction de quatre pour cent du montant moyen de la prime dans le pays de
-
-résidence
-a
-
-s'ils ont des enfants réputés membres de la famille au sens de l'article 5 et
-
-b
-
-que le revenu familial déterminant est supérieur à 35 001 francs mais ne dépasse pas 38 000
-francs.
-
-Art. 10f [Introduit le 14. 9. 2011]
+Art. 10f [Teneur du 30. 10. 2013]
 7. Enfants et jeunes adultes résidant à l'étranger et réputés membres de la famille de leurs parents
-1 Les enfants et les jeunes adultes réputés membres de la famille de leurs parents au sens de l'article 5
-
+Les enfants et les jeunes adultes réputés membres de la famille de leurs parents au sens de l'article 5
 bénéficient d'une réduction de 50 pour cent du montant moyen de la prime dans le pays de résidence
 a
 
@@ -536,32 +466,15 @@ s'ils sont assurés obligatoirement dans l'assurance-maladie suisse et
 
 c
 
-que le revenu familial déterminant ne dépasse pas 35 000 francs.
-
-2 Ils bénéficient d'une réduction de 25 pour cent du montant moyen de la prime dans le pays de résidence
-
-[Teneur du 12. 9. 2012]
-
-a
-
-s'ils sont domiciliés à l'étranger;
-
-b
-
-s'ils sont assurés obligatoirement dans l'assurance-maladie suisse et
-
-c
-
-que le revenu familial déterminant est supérieur à 35 001 francs mais ne dépasse pas 38 000
-francs [Teneur du 12. 9. 2012] .
+que le revenu familial déterminant ne dépasse pas 31 000 francs.
 
 Art. 10g [Introduit le 14. 9. 2011]
 8. Jeunes adultes résidant à l'étranger et non réputés membres de la famille de leurs parents
 1 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs parents au sens de l'article 5,
 
 sont domiciliés à l'étranger, sont assurés obligatoirement dans l'assurance-maladie suisse et ne sont pas
-en formation bénéficient de réductions des primes correspondant aux montants mensuels suivants: [Alinéa
-1 selon teneur du 12. 9. 2012]
+en formation bénéficient de réductions des primes correspondant aux montants mensuels suivants:
+[Teneur du 30. 10. 2013]
 
 Revenu annuel déterminant (art. 9, al. 2)
 
@@ -581,24 +494,11 @@ pas 25 000 francs
 25,5 pour cent
 
 d supérieur à 25 001 francs mais ne dépassant
-pas 35 000 francs
+pas 31 000 francs
 
 13 pour cent
 
-2 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs parents au sens de l'article 5,
-
-sont domiciliés à l'étranger, sont assurés obligatoirement en Suisse et ne sont pas en formation,
-bénéficient d'une réduction mensuelle de quatre pour cent du montant moyen de la prime dans le pays de
-résidence [Teneur du 12. 9. 2012]
-a
-
-s'ils ont des enfants réputés membres de leur famille au sens de l'article 5 et
-
-b
-
-que le revenu familial déterminant est supérieur à 35 001 francs mais ne dépasse pas 38 000
-francs [Teneur du 12. 9. 2012] .
-
+2 ... [Abrogé le 30. 10. 2013]
 3 Ils bénéficient d'une réduction de 50 pour cent du montant moyen de la prime dans le pays de résidence
 
 a
@@ -611,7 +511,7 @@ s'ils n'ont pas d'enfants réputés membres de leur famille au sens de l'article
 
 c
 
-que leur revenu déterminant ne dépasse pas 35 000 francs.
+que leur revenu déterminant ne dépasse pas 31 000 francs. [Teneur du 30. 10. 2013]
 
 4 Ils bénéficient d'une réduction de 50 pour cent du montant moyen de la prime dans le pays de résidence
 
@@ -625,7 +525,7 @@ s'ils ont des enfants réputés membres de leur famille au sens de l'article 5 e
 
 c
 
-que le revenu familial déterminant ne dépasse pas 35 000 francs.
+que le revenu familial déterminant ne dépasse pas 31 000 francs. [Teneur du 30. 10. 2013]
 
 Art. 11
 Bénéficiaires de prestations sociales, d'allocations selon décret ou d'aides matérielles dans le cadre de la
@@ -660,10 +560,8 @@ de domicile actuelle. [Teneur du 14. 9. 2011]
 
 réduction des primes déjà versés pendant la période en question seront déduits des prestations
 complémentaires. [Teneur du 14. 9. 2011]
+4 ... [Abrogé le 30. 10. 2013]
 
-4 La réduction des primes est incluse dans le calcul de la prestation complémentaire et est versée avec
-
-cette dernière. [Ancien alinéa 3]
 Art. 13
 Constatation du droit
 1 Le droit à la réduction des primes est en règle générale constaté d'office. [Teneur du 14. 9. 2011]
@@ -755,7 +653,6 @@ Art. 15
 ... [Abrogé le 14. 9. 2011]
 Art. 16 [Teneur du 14. 9. 2011]
 Nouvelle définition du droit
-
 1 Une redéfinition du droit à la réduction des primes peut être demandée si
 
 a
@@ -803,21 +700,7 @@ lorsque la personne tenue de s'assurer n'a pas prouvé, malgré la sommation de 
 26. 10. 2011], qu'elle a conclu une assurance-maladie obligatoire.
 
 Art. 18
-Versement de la réduction des primes
-1 La réduction des primes est en principe versée à l'assureur.
-2 Si la réduction des primes ne peut pas être accordée par l'intermédiaire de l'assureur, son montant est
-
-versé directement à la personne assurée sur un compte bancaire ou postal que cette dernière aura
-désigné. Le versement a lieu chaque trimestre pour la période écoulée. [Teneur du 30. 8. 2006]
-3 Si la réduction des primes est versée directement à une famille, son montant est porté sur un compte
-
-bancaire ou postal commun dont les coordonnées ont été communiquées à l'OAS [Teneur du 26. 10. 2011] .
-Les adultes et les jeunes adultes peuvent demander un versement séparé. [Teneur du 14. 9. 2011]
-4 Pour les bénéficiaires de prestations sociales, la réduction des primes peut être versée au service
-
-compétent de la commune, qui les transmet directement à l'assureur. [Teneur du 17. 10. 2007]
-5 .... [Abrogé le 14. 9. 2011]
-
+... [Abrogé le 30. 10. 2013]
 Art. 18a [Introduit le 14. 9. 2011]
 Restitution des montants perçus au titre de la réduction des primes
 1 Il convient de tenir compte de la situation économique prévalant au moment de la décision en restitution
@@ -895,6 +778,7 @@ personnes physiques imposables dans le canton, qui sont nécessaires à la mise 
 des primes.
 
 Art. 21
+
 Caisse de compensation du canton de Berne (CCB)
 1 La Caisse de compensation du canton de Berne (CCB) met gratuitement à la disposition de l'OAS
 
@@ -976,13 +860,13 @@ Art. 22c [Introduit le 12. 9. 2012]
 L'organe de révision selon l'article 64a, alinéa 3 LAMal est en règle générale l'organe de révision externe
 de l'assureur-maladie conformément à l'article 86 OAMal. En cas de circonstances particulières, il est
 possible de désigner un autre organe de révision.
+
 V. Protection de la personnalité
 Art. 23
 Protection de la personnalité
 1 Afin de protéger les droits de la personnalité des personnes concernées, l'OAS [Teneur du 26. 10. 2011]
 
 exploite un système de gestion de la protection des données. [Teneur du 30. 8. 2006]
-
 2 Un organe de contrôle indépendant examine périodiquement la mise en œuvre de ce système et remet
 
 à la JCE un rapport sur les contrôles effectués.
@@ -1037,12 +921,12 @@ le chancelier: Nuspliger
 Appendice
 25.10.2000 O
 ROB 00–110; en vigueur dès le 1. 1. 2001 et le 1. 1. 2002
+
 Modifications
 24.10.2001 O
 ROB 01–82; en vigueur dès le 1. 1. 2002
 23.10.2002 O
 ROB 02–79; en vigueur dès le 1. 1. 2003
-
 29.10.2003 O
 ROB 03–105; en vigueur dès le 1. 1. 2004
 30.8.2006 O
@@ -1068,3 +952,5 @@ ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la
 en vigueur dès le 1. 1. 2012
 12.9.2012 O
 ROB 12–70; en vigueur dès le 1. 1. 2013
+30.10.2013 O
+ROB 13–96; en vigueur dès le 1. 1. 2014
