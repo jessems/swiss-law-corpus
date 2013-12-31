@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/761/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. Januar 2013)
+Vom 10. Juni 1991 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -22,6 +22,7 @@ gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühre
 beschliesst:
 § 1
 Medizinalpersonen
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 an Medizinalpersonen betragen:
 a)
@@ -54,8 +55,6 @@ Bewilligung zur Weiterführung der Apotheke
 nach dem Tode des Bewilligungsinhabers bis zu
 deren Liquidation oder Verkauf
 Fr. 250.–
-
-1
 
 1)
 
@@ -138,7 +137,6 @@ SAR 311.121
 301.151
 § 2
 Apotheken und Drogerien
-1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 im Zusammenhang mit der Führung von Apotheken und Drogerien sowie für Visitationen betragen:
 a) * Öffentliche Apotheken
@@ -178,16 +176,20 @@ Fr. 300.–
 3.
 Visitationen
 Fr. 250.– pro Stunde
-§ 2a * Kontrolle der Medikamentenabgabe
 1
+
+§ 2a * Kontrolle der Medikamentenabgabe
 Die Gebühr für die Überprüfung des Medikamentenabgabeverhaltens der freipraktizierenden Ärztinnen und Ärzte gemäss § 44 des Gesundheitsgesetzes (GesG) vom
 20. Januar 2009 1) beträgt nach Massgabe des Zeitaufwandes Fr. 500.– bis
 Fr. 1'500.–. *
 2
 Ergibt die Überprüfung keine Beanstandung, kann auf die Erhebung einer Gebühr
 verzichtet werden.
+1
+
 § 3
 Andere Berufe der Gesundheitspflege
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Berufsausübungsbewilligungen an andere Berufe der Gesundheitspflege betragen:
 a)
 Augenoptiker
@@ -214,9 +216,6 @@ Psychotherapeuten
 Fr. 250.–
 i) * Medizinische Masseure
 Fr. 200.–
-
-1
-
 1)
 
 SAR 301.100
@@ -241,8 +240,8 @@ Fr. 200.–
 Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
 .*
 3
-Die Gebühr für das Meldeverfahren gemäss den §§ 7 und 8 VBOB beträgt Fr.
-100.–. *
+Die Gebühr für das Meldeverfahren gemäss den §§ 7 und 8 VBOB beträgt
+Fr. 100.–. *
 4
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der kantonalen Gesundheitsgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde. *
 § 3a * Organisationen und Betriebe der Gesundheitspflege
@@ -273,8 +272,13 @@ Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der kanton
 3
 Bei Bewilligungen gemäss § 34 Abs. 2 VBOB kann die Gebühr entsprechend dem
 Aufwand reduziert werden. *
+
+4
+
+301.151
+
 § 4*
-Vollzug der Heilmittelgesetzgebung; klinische Versuche
+Vollzug der Heilmittelgesetzgebung *
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 gemäss den Bestimmungen der eidgenössischen Heilmittelgesetzgebung betragen:
 a) * …
@@ -289,13 +293,7 @@ Fr. 200.–
 c)
 Versandhandelsbewilligung für Arzneimittel
 Fr. 500.– bis Fr. 2'000.–
-1
-
-4
-
-301.151
 d)
-
 Bewilligung zur Abgabe von Tierarzneimitteln durch Tierärzte
 1.
 Erstmalige Erteilung
@@ -317,38 +315,23 @@ Fr. 200.–
 2
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der eidgenössischen Heilmittelgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde.
 3
-Die Gebühren für Bewilligungen für die Anwendung von Präparaten zu Versuchen
-am Menschen betragen nach Aufwand Fr. 200.– bis Fr. 1'000.–.
-§ 4a * Kantonale Ethikkommission; Forschungsuntersuchungen am Menschen
-Die Gebühren für die Beurteilung und Genehmigung von Forschungsuntersuchungen am Menschen durch die Kantonale Ethikkommission betragen:
-a)
-bei der Erstbegutachtung von Forschungsuntersuchungen
-Fr. 1'000.– bis 10'000.–
-b)
-bei Ergänzungen/Nachbegutachtungen von Forschungsuntersuchungen
-Fr. 200.– bis 2'000.–
-2
-Bei Forschungsuntersuchungen, die in einem vereinfachten Verfahren geprüft werden, können die Gebühren in angemessener Weise herabgesetzt werden.
-3
-Bei Forschungsuntersuchungen, die nicht von einem Sponsor unterstützt werden,
-können die Gebühren herabgesetzt oder ganz erlassen werden.
-4
-Ausserordentliche Auslagen, wie zusätzliche Expertisen, der Beizug von Fachpersonen etc., können zusätzlich belastet werden.
+…*
 1
+
+§ 4a *
+
+…
 
 § 5*
 In-vitro-Fertilisation
+1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 gemäss Art. 8 Abs. 1 des Bundesgesetzes über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom 18. Dezember 1998 1) beträgt Fr. 500.– bis Fr. 2'000.–.
-
-1
-
 § 6
 Spitäler
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 zur Eröffnung und zum Betrieb von Spitälern, Krankenheimen, Heilstätten und
 Heilbädern beträgt Fr. 1'000.– bis Fr. 5'000.–.
-
 1
 
 1)
@@ -360,7 +343,6 @@ SR 810.11
 301.151
 § 7
 Betäubungsmittel
-1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 im Zusammenhang mit der Herstellung und dem Verkehr mit Betäubungsmitteln
 sowie für Visitationen betragen: *
@@ -383,7 +365,10 @@ und psychotropen Stoffen verwendet werden, betragen Fr. 250.– pro Stunde. *
 3
 Die Gebühren für die Entsorgung von Betäubungsmitteln betragen nach Massgabe
 des Aufwandes Fr. 150.– pro Stunde. *
+1
+
 § 7a * Stationäre Einrichtungen im Sozialbereich
+1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
 Therapieeinrichtungen im Suchtmittelbereich beträgt Fr. 500.– bis Fr. 2'000.–.
 2
@@ -393,8 +378,6 @@ Fr. 5'000.–. *
 3
 Die Gebühr für Inspektionen von stationären Pflegeeinrichtungen beträgt Fr. 250.–
 bis Fr. 1'000.–. *
-1
-
 § 8*
 
 Lebensmittel; chemische Untersuchungen; Inspektionen; Ausfuhrbescheinigungen *
@@ -411,15 +394,13 @@ kann. *
 
 Die nach Aufwand zu bemessende Gebühr für besondere Dienstleistungen und
 Kontrollen im Sinne von Art. 45 Abs. 2 lit. d des Lebensmittelgesetzes (LMG) vom
-9. Oktober 1992 1) beziehungsweise von Art. 75 Abs. 3 der Lebensmittel- und
-Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005 2) richtet sich
-nach den geltenden kantonalen Lohnverrechnungsansätzen. Sie kann, sofern die
-Untersuchung im öffentlichen Interesse liegt, angemessen herabgesetzt oder erlassen
-werden. *
+9. Oktober 1992 1) beziehungsweise von Art. 75 Abs. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005 2) richtet sich nach
+den geltenden kantonalen Lohnverrechnungsansätzen. Sie kann, sofern die Untersuchung im öffentlichen Interesse liegt, angemessen herabgesetzt oder erlassen werden. *
 3
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–. *
 § 9*
 Vollzug Chemikaliengesetzgebung
+1
 Die Gebühren für besondere Dienstleistungen und Kontrollen beim Vollzug der
 Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 18. Mai 2005 3), der Verordnung zur Reduktion von
 Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
@@ -439,7 +420,6 @@ Kontrollen, die zu keinen Beanstandungen führen, begründen keine Gebührenpfli
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Anwendungsbewilligungen gemäss Art. 4 ChemRRV betragen Fr. 50.– bis Fr. 250.–.
 5
 Die Gebühren für die Bewilligung von Anlagen mit in der Luft stabilen Kältemitteln betragen Fr. 50.– bis Fr. 250.–.
-1
 
 1)
 2)
@@ -463,7 +443,6 @@ SR 741.622
 
 301.151
 § 10 * Schutz vor Störfällen
-1
 Die Gebühren für Überprüfungen und Beurteilungen von Projekten und Berichten,
 für Kontrollen von Anlagen und Betrieben sowie für besondere Dienstleistungen im
 Rahmen der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV)
@@ -475,37 +454,22 @@ Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.–
 erhöht werden.
 3
 Expertisen, die das Amt für Verbraucherschutz durch Dritte ausarbeiten lässt, werden zu den tatsächlichen Kosten zusätzlich in Rechnung gestellt. *
+1
+
 § 10a * Vollzug der Preisbekanntgabeverordnung
+1
 Für Beanstandungen beim Vollzug der Verordnung über die Bekanntgabe von
 Preisen (Preisbekanntgabeverordnung, PBV) vom 11. Dezember 1978 4) beträgt die
 Gebühr nach Massgabe des Aufwandes Fr. 50.– bis Fr. 3000.–.
-
-1
-
 § 11 * Tierhaltung und Tierschlachtung
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Plangenehmigungen und Betriebsbewilligungen für Schlachtanlagen betragen je nach Grösse der
 Anlage und Umfang der Schlachttätigkeit Fr. 200.– bis Fr. 2'000.–.
 2
 Die Gebühren für Kontrollen und Dienstleistungen nach Art. 45 Abs. 2 lit. c und d
 LMG im Bereich Tierhaltung und Tierschlachtung richten sich nach Aufwand und
 betragen Fr. 50.– bis Fr. 1'500.–. *
-1
-
-1)
-2)
-3)
-4)
-
-8
-
-SR 814.012
-SR 814.912
-AS 1999 2748; aufgehoben (AS 2008 4377)
-SR 942.211
-
-301.151
 3
-
 Die Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben
 durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
 a)
@@ -522,6 +486,20 @@ Fr. 3.70
 e)
 anderes Schlachtvieh
 Fr. 5.60
+
+1)
+2)
+3)
+4)
+
+8
+
+SR 814.012
+SR 814.912
+AS 1999 2748; aufgehoben (AS 2008 4377)
+SR 942.211
+
+301.151
 f)
 Hausgeflügel, Hauskaninchen je Tier
 Fr. 0.08
@@ -581,10 +559,6 @@ Bei Schlachttier- und Fleischuntersuchungen ausserhalb der ordentlichen Arbeitsz
 Die Gebühren für die Schlachttier- und Fleischuntersuchung, die ausserhalb der
 vereinbarten Termine stattfinden, richten sich nach Aufwand und betragen Fr. 150.–
 pro Stunde. *
-
-9
-
-301.151
 § 11a * Vollzug der Tierseuchengesetzgebung
 1
 Die Gebühren für Dienstleistungen zum Vollzug der Verordnung über die Ein-,
@@ -592,7 +566,16 @@ Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) vom 18. April 2007 1)
 betragen nach Massgabe des Zeitaufwandes Fr. 150.– pro Stunde.
 2
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–.
+
+1)
+
+SR 916.443.10
+
+9
+
+301.151
 3
+
 Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der Tierseuchenverordnung (TSV) vom 27. Juni 1995 betragen: *
 a)
 Bewilligung gemäss Art. 27 Abs. 1 TSV
@@ -628,17 +611,21 @@ Art. 59 Abs. 2 TSV nach Massgabe des verursachten
 Zeitaufwands
 Fr. 50.– bis Fr. 3'000.–
 4
-... 2)
+... 1)
 § 11b * Vollzug der Hundegesetzgebung
 1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung der Halteberechtigung betragen je nach Aufwand Fr. 100.– bis Fr. 150.–.
 2
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
-an Ausbildende der Erziehungskurse betragen je nach Aufwand Fr. 250.– bis Fr.
-750.–.
+an Ausbildende der Erziehungskurse betragen je nach Aufwand Fr. 250.– bis
+Fr. 750.–.
 3
 Die Gebühren für die Abklärungen gemäss § 9 Abs. 3 des Hundegesetzes (HuG)
-vom 15. März 2011 3) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
+vom 15. März 2011 2) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
+§ 12 * Projektgenehmigungen Schwimmbäder
+Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 3)
+betragen Fr. 200.– bis Fr. 800.–.
+1
 
 1)
 2)
@@ -646,16 +633,13 @@ vom 15. März 2011 3) richten sich nach Aufwand und betragen Fr. 150.– pro Stu
 
 10
 
-SR 916.443.10
 Befristet bis 31. Dezember 2010 (AGS 2010 S. 33)
 SAR 393.400
+SAR 325.211
 
 301.151
-§ 12 * Projektgenehmigungen Schwimmbäder
-1
-Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 1)
-betragen Fr. 200.– bis Fr. 800.–.
 § 13 * Projektgenehmigungen Zivilschutz
+1
 Für die Prüfung und Genehmigung von Schutzraumprojekten durch die Abteilung
 Militär und Bevölkerungsschutz wird eine nach der Grösse des Bauprojekts abgestufte Gebühr erhoben.
 2
@@ -691,29 +675,23 @@ nach Aufwand und betragen Fr. 200.– bis Fr. 2'500.–.
 4
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungsschutz über
 die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von Projektänderungen beträgt pro Baugesuch Fr. 225.–.
-1
-
 § 13a * Schutz vor Passivrauchen
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 als Raucherbetriebe gemäss der eidgenössischen Gesetzgebung zum Schutz vor
 Passivrauchen betragen nach Massgabe des Zeitaufwandes Fr. 150.– bis Fr. 1'000.–.
 2
 Die Gebühren für Kontrollen im Rahmen des Vollzugs der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen richten sich nach § 8 Abs. 1.
-1
-
 § 14
 Verzicht auf Gebühren
 1
 Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Gebühr
 verzichtet werden.
 
-1)
-
-SAR 325.211
-
 11
 
 301.151
+
 § 15
 Inkrafttreten
 1
@@ -1088,6 +1066,9 @@ Beschluss
 17.11.2010
 07.03.2012
 21.11.2012
+06.11.2013
+06.11.2013
+06.11.2013
 
 14
 
@@ -1116,6 +1097,9 @@ Inkrafttreten
 01.01.2011
 01.05.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1142,6 +1126,9 @@ Element
 § 11 Abs. 4, lit. i)
 § 11b
 § 7a Abs. 2
+§4
+§ 4 Abs. 3
+§ 4a
 
 Änderung
 geändert
@@ -1168,6 +1155,9 @@ geändert
 geändert
 eingefügt
 geändert
+Titel geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS2009 S. 442
@@ -1194,6 +1184,9 @@ AGS 2010/5-31
 AGS 2010/5-31
 AGS 2012/2-6
 AGS 2012/7-36
+AGS 2013/7-22
+AGS 2013/7-22
+AGS 2013/7-22
 
 301.151
 
@@ -1237,7 +1230,10 @@ Erlasstitel
 § 3a Abs. 2
 § 3a Abs. 3
 §4
+§4
 § 4 Abs. 1, lit. a)
+§ 4 Abs. 3
+§ 4a
 § 4a
 §5
 § 7 Abs. 1
@@ -1258,9 +1254,6 @@ Erlasstitel
 § 8 Abs. 2
 § 8 Abs. 3
 §9
-§ 9 Abs. 2
-§ 10
-§ 10 Abs. 1
 
 Beschluss
 28.08.2002
@@ -1301,8 +1294,11 @@ Beschluss
 11.11.2009
 11.11.2009
 04.07.2007
+06.11.2013
 11.11.2009
+06.11.2013
 04.08.2004
+06.11.2013
 11.11.2009
 08.03.1995
 04.07.2007
@@ -1322,9 +1318,6 @@ Beschluss
 04.07.2007
 04.07.2007
 23.11.2005
-04.07.2007
-20.11.1996
-04.07.2007
 
 Inkrafttreten
 01.01.2003
@@ -1365,8 +1358,11 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.09.2007
+01.01.2014
 01.01.2010
+01.01.2014
 01.09.2004
+01.01.2014
 01.01.2010
 01.04.1995
 01.09.2007
@@ -1386,9 +1382,6 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.01.2006
-01.09.2007
-01.01.1997
-01.09.2007
 
 Änderung
 geändert
@@ -1429,8 +1422,11 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+Titel geändert
+aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -1450,9 +1446,6 @@ geändert
 geändert
 eingefügt
 totalrevidiert
-geändert
-totalrevidiert
-geändert
 
 AGS Fundstelle
 AGS 2002 S. 294
@@ -1493,8 +1486,11 @@ AGS 2009 S. 442
 AGS 2009 S. 442
 AGS 2009 S. 442
 AGS 2007 S. 129
+AGS 2013/7-22
 AGS 2009 S. 465
+AGS 2013/7-22
 AGS 2004 S. 102
+AGS 2013/7-22
 AGS 2009 S. 412
 AGS 1995 S. 34
 AGS 2007 S. 129
@@ -1514,14 +1510,14 @@ AGS 2005 S. 747
 AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2005 S. 723
-AGS 2007 S. 129
-AGS 1996 S. 381
-AGS 2007 S. 129
 
 15
 
 301.151
 Element
+§ 9 Abs. 2
+§ 10
+§ 10 Abs. 1
 § 10 Abs. 3
 § 10a
 § 11
@@ -1550,6 +1546,9 @@ Element
 16
 
 Beschluss
+04.07.2007
+20.11.1996
+04.07.2007
 23.11.2005
 04.07.2007
 26.02.1997
@@ -1576,6 +1575,9 @@ Beschluss
 11.11.2009
 
 Inkrafttreten
+01.09.2007
+01.01.1997
+01.09.2007
 01.01.2006
 01.09.2007
 01.04.1997
@@ -1604,6 +1606,9 @@ Inkrafttreten
 Änderung
 geändert
 totalrevidiert
+geändert
+geändert
+totalrevidiert
 totalrevidiert
 geändert
 geändert
@@ -1628,6 +1633,9 @@ totalrevidiert
 eingefügt
 
 AGS Fundstelle
+AGS 2007 S. 129
+AGS 1996 S. 381
+AGS 2007 S. 129
 AGS 2005 S. 747
 AGS 2007 S. 129
 AGS 1997 S. 70
