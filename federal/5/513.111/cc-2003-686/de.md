@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Verordnung des VBS vom 28. November 2003 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 513.111
 
 (VOA-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2013)
+vom 28. November 2003 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 9 Absatz 2 der Verordnung der Bundesversammlung
@@ -37,10 +37,7 @@ a.
 
 die Bezeichnung und Nummer der Formation;
 
-b.
-
-…3
-
+b.3 …
 c.
 
 die Angabe über den Anteil der Bereitschaftsreserve pro Formation;
@@ -122,7 +119,7 @@ Eingefügt durch Ziff. I der V des VBS vom 5. Dez. 2011, in Kraft seit 1. Jan. 2
 2002 892 Art. 24 Abs. 2 Ziff. 2]
 In der AS nicht veröffentlicht.
 
-Verordnung des VBS
+Organisation der Armee. V des VBS
 
 513.111
 Anhänge 1 und 27
@@ -131,10 +128,12 @@ Anhang 38
 (Art. 3)
 
 7
+
 8
 
 Diese Anhänge und ihre Änd. werden in der AS nicht veröffentlicht (siehe AS 2004 5385,
-2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987).
+2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987,
+2013 4467).
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe
 AS 2004 5385, 2011 6197).
 
