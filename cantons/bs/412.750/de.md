@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2013-06-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/2640/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/2641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit
 
 (Sonderpädagogikverordnung; SPV)
 
-Vom 21. Dezember 2010 (Stand 23. Juni 2013)
+Vom 21. Dezember 2010 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 
@@ -263,7 +263,7 @@ beschliesst:
 
 ###### § 21 Verpflichtungen und Dispensationen
 
-<sup>1</sup> Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren.
+<sup>1</sup> Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist, oder im Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. \*
 
 # VI<sup>bis</sup>. Individuelle Lernziele \*
 
@@ -396,6 +396,7 @@ KB 29.12.2010
 | 18.06.2013 | 23.06.2013 | § 15 | totalrevidiert | - |
 | 18.06.2013 | 23.06.2013 | § 16 Abs. 3 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 17 | totalrevidiert | - |
+| 18.06.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 22 Abs. 2 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 24 Abs. 1 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 24 Abs. 2, lit. c) | geändert | - |
@@ -433,6 +434,7 @@ KB 29.12.2010
 | § 16 Abs. 3 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 17 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 20 Abs. 1 | 24.05.2011 | 15.08.2011 | geändert | - |
+| § 21 Abs. 1 | 18.06.2013 | 01.01.2014 | geändert | - |
 | Titel VI<sup>bis</sup>. | 24.05.2011 | 15.08.2011 | eingefügt | - |
 | § 21a | 24.05.2011 | 15.08.2011 | eingefügt | - |
 | § 22 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
