@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "215.110"
-title: "Verordnung über das Bergregal und die Nutzung des Untergrundes"
+title: "Gesetz über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/85302/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17312"
 format: "pdf"
 ---
 
 215.110
-Verordnung über das Bergregal und die Nutzung des Untergrundes
+Gesetz über das Bergregal und die Nutzung des Untergrundes
 
 1
 
@@ -19,26 +19,25 @@ Verordnung über das Bergregal und die Nutzung des Untergrundes
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates, gestützt auf § 72
 Abs. 3 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch vom
-2
-14. September 1978,
+14. September 1978,2
 
 beschliesst:
 I. Gegenstand
-§1
+§13
 1
 2
 
 1. Geltungsbereich
 
-Diese Verordnung regelt das Bergregal und die Nutzung des Untergrundes.
+Dieses Gesetz regelt das Bergregal und die Nutzung des Untergrundes.
 Besondere Vorschriften des Bundes und des Kantons bleiben vorbehalten.
 
-§2
+§24
 
 2. Zweck
 
-Diese Verordnung bezweckt die wirtschaftliche und umweltschonende Nutzung
-der Bodenschätze und des Untergrundes.
+Dieses Gesetz bezweckt die wirtschaftliche und umweltschonende Nutzung der
+Bodenschätze und des Untergrundes.
 II. Begriffe
 §3
 
@@ -67,7 +66,7 @@ Die Bodenschätze und der Untergrund stehen im Eigentum und unter der
 Hoheit des Kantons.
 2
 Nachgewiesene Privatrechte bleiben vorbehalten.
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 1
 
@@ -98,8 +97,8 @@ b) der Abbau von Gesteinsmaterial im Untergrund;
 c) die Veränderung des Erdinnern, namentlich durch das Ausbrechen, Betreiben und Auffüllen von Stollen und Kavernen;
 d) das Erstellen von Bauwerken und die Montage von festen Einrichtungen im
 Erdinnern;
-e) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung
-5 000 Kilowatt (kWth) oder mehr beträgt.
+e) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung 5000
+Kilowatt (kWth) oder mehr beträgt.
 §9
 
 3. Bewilligungspflichtige Nutzungen
@@ -108,12 +107,13 @@ Bewilligungspflichtig sind folgende Nutzungen:
 a) Vorbereitungsmassnahmen für eine Nutzung des Bergregals oder des Untergrundes, wie Probebohrungen, Grabungen und andere Bodenuntersuchungen;
 b) die gewerbsmässige Nutzung von Höhlen, die unter der Hoheit des Staates
 stehen;
-c) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung weniger als 5 000 Kilowatt (kWth) beträgt.
+c) der Entzug von Wärme aus dem Erdinnern, sofern die Wärmeleistung weniger als 5000 Kilowatt (kWth) beträgt.
 § 10
 
 4. Mehrere Bewerber
 
-Bei mehreren Konzessionsgesuchen ist die Konzession jenem Bewerber zu erteilen, dem bereits die Durchführung der Vorbereitungsmassnahmen bewilligt
+Bei mehreren Konzessionsgesuchen ist die Konzession jenem Bewerber zu
+erteilen, dem bereits die Durchführung der Vorbereitungsmassnahmen bewilligt
 worden ist, sofern er die übrigen gesetzlichen Voraussetzungen erfüllt.
 § 11
 1
@@ -125,7 +125,6 @@ Konzessionär oder Bewilligungsnehmer auf dessen Kosten das Enteignungsrecht
 erteilen für:
 a) den Erwerb der zum Bau und Betrieb von Bauten und Anlagen nötigen
 Grundstücke und dinglichen Rechte;
-
 2
 
 215.110
@@ -136,9 +135,7 @@ Der Grundeigentümer kann vom Konzessionär oder Bewilligungsnehmer die
 Übernahme des Grundstückes verlangen, wenn ihm die Nutzung des Bodens
 länger als drei Jahre entzogen wird, oder wenn der Boden zur bisherigen Bewirtschaftung dauernd unbrauchbar geworden ist.
 3
-Enteignungsverfügungen können nach Massgabe der Verordnung über die
-Verwaltungsrechtspflege mit Beschwerde an den Regierungsrat angefochten
-werden. Die Enteignung richtet sich im Übrigen nach der kantonalen Enteignungsgesetzgebung.
+Enteignungsverfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde an den Regierungsrat angefochten werden. Die Enteignung richtet sich im Übrigen nach der kantonalen Enteignungsgesetzgebung.
 § 12
 
 6. Haftung
@@ -165,6 +162,7 @@ erbracht hat.
 2
 Erweist sich im Laufe der Zeit die Haftpflichtversicherungssumme nicht mehr
 als angemessen, kann die Behörde jederzeit deren Erhöhung verlangen.
+
 V. Konzession
 § 14
 
@@ -178,14 +176,13 @@ b) die Finanzierung der Anlage, deren Betrieb sowie die Wiederherstellung,
 Rekultivierung und Nachsorge der Anlage sichergestellt ist;
 c) er eine angemessene Haftpflichtversicherung abschliesst.
 2
-Die Konzession darf nicht erteilt werden, wenn überwiegende öffentliche
-Interessen entgegenstehen.
+Die Konzession darf nicht erteilt werden, wenn überwiegende öffentliche Interessen entgegenstehen.
 3
 Sie ist namentlich zu verweigern, wenn mit der Konzession Rohstoffreserven
-oder die Umwelt in unverhältnismässiger Weise beeinträchtigt würden oder wenn
-die zweckmässige Nutzung der Bodenschätze oder des Untergrundes dadurch
-vereitelt oder gefährdet würde.
-SRSZ 31.1.2001
+oder die Umwelt in unverhältnismässiger Weise beeinträchtigt würden oder
+wenn die zweckmässige Nutzung der Bodenschätze oder des Untergrundes
+dadurch vereitelt oder gefährdet würde.
+SRSZ 1.1.2015
 
 3
 
@@ -242,7 +239,7 @@ Die Konzessionsbehörde kann die Konzession teilweise oder ganz widerrufen
 oder abändern, wenn
 a) die Konzession mit unwahren Angaben erschlichen wurde oder auf einem
 Irrtum der Konzessionsbehörde beruht;
-b) die Konzession an anderen wesentlichen Mängeln leidet, insbesondere,
+b) die Konzession an anderen wesentlichen Mängeln leidet, insbesondere,
 wenn sie gegen zwingendes Recht verstösst.
 2
 Die Konzession kann von der Konzessionsbehörde entzogen oder abgeändert
@@ -277,7 +274,8 @@ Das Verfahren richtet sich nach der kantonalen Enteignungsgesetzgebung.
 
 Nach Erlöschen der Konzession oder im Fall des Widerrufs oder Entzuges der
 Konzession kann der Kanton das Heimfallsrecht an der konzessionspflichtigen
-Anlage nebst Zugehör zu Gunsten eines neuen Konzessionärs oder für sich gegen angemessene, in der Konzession näher zu umschreibende Entschädigung
+Anlage nebst Zugehör zu Gunsten eines neuen Konzessionärs oder für sich
+gegen angemessene, in der Konzession näher zu umschreibende Entschädigung
 beanspruchen.
 2
 Im Fall des Erlöschens der Konzession durch Ablauf muss das Heimfallsrecht
@@ -318,7 +316,7 @@ VI. Bewilligung
 a) Allgemein
 
 Die Bewilligung wird erteilt, wenn die bewilligungspflichtige Nutzung einwandfrei und umweltverträglich erfolgt und ihr keine anderen überwiegenden öffentlichen Interessen entgegenstehen.
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 5
 
@@ -336,7 +334,8 @@ b) der Bewilligungsnehmer eine angemessene Haftpflichtversicherung abschliesst.
 
 c) Höhlen
 
-Die Bewilligung für die gewerbliche Nutzung von Höhlen wird erteilt, wenn zusätzlich zu den in § 24 umschriebenen Voraussetzungen
+Die Bewilligung für die gewerbliche Nutzung von Höhlen wird erteilt, wenn
+zusätzlich zu den in § 24 umschriebenen Voraussetzungen
 a) die Sicherheit der Benutzer gewährleistet ist;
 b) der Bewilligungsnehmer eine angemessene Haftpflichtversicherung abschliesst.
 § 27
@@ -388,8 +387,7 @@ Der Regierungsrat oder das von ihm bezeichnete Departement ist befugt, für
 konzessionspflichtige Tätigkeiten im Sinne von § 8 Bst. a - c einen kantonalen
 Nutzungsplan mit den zugehörigen Vorschriften zu erlassen.
 2
-In Bezug auf Wirkung und Verfahren gelten die §§ 10 und 11 des Planungs3
-und Baugesetzes vom 14. Mai 1987 sinngemäss.
+In Bezug auf Wirkung und Verfahren gelten die §§ 10 und 11 des Planungsund Baugesetzes vom 14. Mai 19875 sinngemäss.
 § 32
 
 2. Gesuch
@@ -449,15 +447,16 @@ VIII. Bau und Betrieb von Anlagen
 
 Anlagen sind nach dem jeweiligen Stand der Technik zu bauen, zu unterhalten
 und zu betreiben.
-
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 7
 
 215.110
 2
 
-Sie sind so zu erstellen, zu unterhalten und zu betreiben, dass sie weder Personen noch Sachen gefährden und namentlich die Vorschriften über den Umweltschutz einhalten.
+Sie sind so zu erstellen, zu unterhalten und zu betreiben, dass sie weder
+Personen noch Sachen gefährden und namentlich die Vorschriften über den
+Umweltschutz einhalten.
 § 37
 
 2. Aufsicht
@@ -476,7 +475,8 @@ Konzessionärs oder Bewilligungsnehmers Ersatzmassnahmen anordnen.
 
 1
 
-Der Betrieb einer Anlage darf nur aus wichtigen Gründen für längere Zeit unterbrochen oder aufgegeben werden.
+Der Betrieb einer Anlage darf nur aus wichtigen Gründen für längere Zeit
+unterbrochen oder aufgegeben werden.
 2
 Bei Aufgabe des Betriebs oder bei einem längeren Unterbruch von mehr als
 fünf Jahren wird der Verzicht auf die Konzession oder Bewilligung angenommen.
@@ -490,8 +490,7 @@ IX. Gebühren und Abgaben
 Der Kanton erhebt für die Übertragung des Rechts zur Nutzung des Bergregals
 oder des Untergrundes Gebühren und Abgaben.
 2
-Der Ersatz von Auslagen durch den Konzessionär oder den Bewilligungsnehmer
-ist in allen Fällen vorbehalten.
+Der Ersatz von Auslagen durch den Konzessionär oder den Bewilligungsnehmer ist in allen Fällen vorbehalten.
 3
 Der Regierungsrat bestimmt die Höhe der Gebühren und Abgaben nach den
 Grundsätzen dieser Verordnung.
@@ -528,7 +527,8 @@ b) Festlegung
 1
 
 Die Höhe der Abgaben wird unter Berücksichtigung der Bedeutung der Anlage,
-der zu erwartenden Ausbeutung oder Energiegewinnung sowie nach dem Interesse und der wirtschaftlichen Bedeutung der Nutzung für den Konzessionär festgelegt.
+der zu erwartenden Ausbeutung oder Energiegewinnung sowie nach dem Interesse und der wirtschaftlichen Bedeutung der Nutzung für den Konzessionär
+festgelegt.
 2
 Die Konzessionsbehörde kann die in dieser Verordnung festgelegten Ansätze
 für die Abgabe angemessen erhöhen, reduzieren oder ganz erlassen, sofern
@@ -545,7 +545,7 @@ c) Einmalige Abgabe
 1
 
 Die einmalige Konzessionsabgabe für die Nutzung des Bergregals oder des
-Untergrundes beträgt Fr. 10 000.- bis Fr. 500 000.-.
+Untergrundes beträgt Fr. 10 000.-- bis Fr. 500 000.--.
 2
 Mit Zustimmung der Konzessionsbehörde kann die Bezahlung der einmaligen
 Konzessionsabgabe auf höchstens fünf Jahre aufgeteilt werden. Die so gestundete Summe ist angemessen zu verzinsen.
@@ -566,9 +566,9 @@ Bruttoenergiemenge.
 2
 Für die übrigen konzessionspflichtigen Nutzungen des Untergrundes betragen
 die jährlich zu entrichtenden Konzessionsabgaben bei Kavernen und Stollen
-sowie anderen Bauten und Anlagen Fr. -.50 bis Fr. 4.- je Kubikmeter des nutzbaren Netto-Volumens der Anlage. Die Konzessionsbehörde kann in der Konzession die Indexierung dieses Abgabenansatzes vorsehen.
+sowie anderen Bauten und Anlagen Fr. -.50 bis Fr. 4.-- je Kubikmeter des nutzbaren Netto-Volumens der Anlage. Die Konzessionsbehörde kann in der Konzession die Indexierung dieses Abgabenansatzes vorsehen.
 3
-Den jeweiligen Standortgemeinden steht ein Anteil von 30 % dieser Abgaben
+Den jeweiligen Standortgemeinden steht ein Anteil von 30% dieser Abgaben
 zu.
 § 45
 
@@ -577,8 +577,7 @@ e) Fälligkeit
 1
 
 Der Konzessionär leistet die jährlich wiederkehrende Abgabe sowie die Produktionsabgabe am Ende jeden Kalenderjahres innert 30 Tagen.
-
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 9
 
@@ -597,20 +596,19 @@ die erforderlichen Ausführungsbestimmungen.
 § 47
 
 2. Änderung von Erlassen
-4
 
-Die Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 wird wie
+Die Verordnung über die Verwaltungsrechtspflege vom 6. Juni 19746 wird wie
 folgt geändert:
 
 § 54 Buchstabe c
 wird aufgehoben.
-§ 48
+§ 48 7
 
 3. Übergangsbestimmung
 
 1
 
-Wer bei Inkrafttreten dieser Verordnung ohne Konzession oder Bewilligung das
+Wer bei Inkrafttreten dieses Erlasses ohne Konzession oder Bewilligung das
 Bergregal oder den Untergrund nutzt, hat innert Jahresfrist um die erforderliche
 Konzession oder Bewilligung nachzusuchen.
 2
@@ -620,30 +618,59 @@ Zeitwertes übernehmen.
 3
 Bestehende Konzessionen und Bewilligungen zur Nutzung des Bergregals oder
 des Untergrundes bleiben bestehen, unterstehen jedoch den Bestimmungen
-dieser Verordnung, soweit nicht wohlerworbene Rechte betroffen sind.
-§ 49
+dieses Gesetzes, soweit nicht wohlerworbene Rechte betroffen sind.
+§ 49 8
 
-4. Referendum, Inkrafttreten
+4. Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum unterstellt.
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-5
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.9
 
 1
 
-Abl 1999 265.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl
+1999 265 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80o) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
+23-97).
+2
 SRSZ 210.100.
-3
-SRSZ 400.100.
-4
-SRSZ 234.110.
-5
-In Kraft getreten am 1. Juli 2000 (Abl 2000 845).
-2
 
 10
+
+215.110
+3
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+4
+
+Fassung vom 25. September 2013.
+
+5
+
+SRSZ 400.100.
+
+6
+
+SRSZ 234.110.
+
+7
+
+Abs. 1 und 3 in der Fassung vom 25. September 2013.
+
+8
+
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+9
+1. Juli 2000 (Abl 2000 845); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl
+2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
+
+11
