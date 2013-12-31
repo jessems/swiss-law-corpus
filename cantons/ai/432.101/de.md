@@ -1,239 +1,195 @@
 ---
 jurisdiction: "AI"
 number: "432.101"
-title: "Standeskommissionsbeschluss über das Landesarchiv"
+title: "Standeskommissionsbeschluss über den Umgang mit Schriftgut"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/187452/de"
+version: "2014-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/432.101/versions/1229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1290"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+432.101
 
-176
+Standeskommissionsbeschluss über den Umgang mit Schriftgut
 
-Standeskommissionsbeschluss
-über das Landesarchiv
-vom 27. Oktober 19921
+vom 17.12.2013 (Stand 01.01.2014)
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-l. Zweck
-Art. 1
-Dieser Standeskommissionsbeschluss regelt die endgültige Aufbewahrung von
-Schrift- und Bildgut.
 
-Zweck
+# I. Allgemeines
 
-II. Organisation
-Art. 2
-Das Landesarchiv ist eine Dienststelle der Ratskanzlei. Es wird durch den Landesarchivar geleitet.
+###### Art. 1 Zweck
 
-Organisation
+<sup>1</sup> Dieser Beschluss regelt den Umgang mit Schriftgut und die Archivierung.
 
-III. Bestände
-Art. 3
-1
+<sup>2</sup> Die Regelung bezweckt, die Nachvollziehbarkeit staatlichen Handelns zu gewährleisten, eine stetige Verwaltungsführung zu erleichtern und die Überlieferung des kulturellen Erbes, insbesondere des historischen Erbes des Kantons, nachhaltig zu sichern.
 
-Das Landesarchiv enthält das Schriftgut von dauerndem Wert, das aus Staatstätigkeit entstanden ist, von Institutionen, Organisationen, Firmen und Privatpersonen
-erworben oder ihm als Depositum anvertraut worden ist. Als Staatstätigkeit gilt auch
-die Tätigkeit von selbständigen Körperschaften, Anstalten und Stiftungen des kantonalen Rechts.
-2
+###### Art. 2 Begriffe
 
-Die wesentlichen Bestände sind:
-a) Gemeinsames Archiv beider Appenzell vor 1597 gemäss Ziff. 9 des Landteilungsbriefes;
-b) Archiv 1 des Kantons Appenzell I. Rh. 1597 bis 1873;
-c) Archiv 2 seit 1873: Archivalien der Behörden, der Verwaltungen des Kantons
-und des inneren Landesteiles einschliesslich der selbständigen Körperschaften,
-Anstalten und Stiftungen des kantonalen Rechts;
-1 Mit Revision vom 1. Juli 2003.
-2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
+<sup>1</sup> Als Schriftgut gelten Unterlagen, die im Rahmen der Staatstätigkeit erstellt oder in Erfüllung dieser Aufgabe verwendet werden, einschliesslich Fotos, Pläne, Tonaufnahmen und Filme.
 
-Bestände
+<sup>2</sup> Archivgut ist Schriftgut, das im Landesarchiv dauernd aufzubewahren ist.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+<sup>3</sup> Als Staatstätigkeit gilt die Arbeit der Zentralverwaltung einschliesslich des Gymnasiums und der Altersheime, der unselbständigen Anstalten des Kantons sowie der Organe, die im Auftrag des Kantons staatliche Aufgaben wahrnehmen.
 
-176
+<sup>4</sup> Für das Schriftgut der Gerichte gilt die Weisung der Gerichtspräsidenten.
 
-d)
-e)
-f)
-g)
-h)
-i)
-k)
+###### Art. 3 Umgang mit Schriftgut
 
-2
+<sup>1</sup> Das Schriftgut ist mit der gebotenen Sorgfalt zu behandeln und sachgerecht abzulegen. Die Akten sind so zu führen, dass sie vollständig und verlässlich sind. Die Nachvollziehbarkeit soll stets gewährleistet sein.
 
-Archiv der Gerichte;
-Archivalien privater Herkunft;
-Photosammlung;
-Graphicasammlung;
-Kunstsammlung;
-Plan- und Kartensammlung;
-Fahnensammlung.
-IV. Aufgaben des Landesarchivs
-Art. 4
+<sup>2</sup> Sind verschiedene Stellen mit dem gleichen Geschäft befasst, ist die federführende Stelle für die Sammlung des Schriftgutes verantwortlich. Im Zweifelsfall verständigen sie sich darüber, wer die Federführung hat.
 
-Aufgaben des
-Landesarchivs
+# II. Landesarchiv
 
-1
+###### Art. 4 Organisation
 
-Das Landesarchiv stellt die dokumentarische Überlieferung des Kantons sicher.
+<sup>1</sup> Das Landesarchiv ist eine Dienststelle der Ratskanzlei. Es steht unter der Leitung des Landesarchivars.
 
-2
+###### Art. 5 Aufgaben
 
-Es dient der Dokumentation von Behörden, Dienststellen und Öffentlichkeit.
+<sup>1</sup> Das Landesarchiv stellt die dauerhafte Überlieferung von Archivgut für die Bedürfnisse des Kantons und der Öffentlichkeit sicher.
 
-3
+<sup>2</sup> Im Rahmen dieses Auftrags obliegen ihm insbesondere folgende Aufgaben:
 
-Für das Schriftgut der Gerichte gelten die Weisungen der Gerichtspräsidenten.
-Art. 5
+- a) Beratung der Verwaltungsstellen beim Umgang mit dem Schriftgut und Unterstützung bei der Ablieferung;
+- b) Bewertung des Schriftguts und Entscheid über die Übernahme;
+- c) Gewährleistung der Nutzbarkeit des Archivgutes;
+- d) Förderung der Kenntnisse über das historische Archivgut;
+- e) Unterstützung und Mitwirkung bei der wissenschaftlichen Auswertung von Archivgut;
+- f) fachtechnische Zusammenarbeit mit anderen Archiven und Institutionen.
 
-Aktenbewertung,
-Ordnung und
-Erschliessung
+<sup>3</sup> Das Landesarchiv sorgt für die fachgerechte Aufbewahrung und Erschliessung des Archivgutes. Bei Archivgut, das nicht aus der Staatstätigkeit stammt, erfolgt in der Regel eine Erschliessung auf Bestandsebene.
 
-1
+###### Art. 6 Aufnahme von Schriftgut
 
-Das Landesarchiv ermittelt nach wissenschaftlichen Kriterien die Archivwürdigkeit
-des Schriftgutes.
-2
+<sup>1</sup> Das Landesarchiv dient in erster Linie der Archivierung von Schriftgut aus der Staatstätigkeit.
 
-Es ordnet das für erhaltenswürdig befundene Schriftgut nach dem Herkunftsprinzip
-ein und erschliesst es mittels Verzeichnissen und Registern.
-Art. 6
+<sup>2</sup> Die Körperschaften des kantonalen Rechts sind berechtigt, dem Landesarchiv Archivgut zu übergeben. Der Landesarchivar entscheidet über die Archivwürdigkeit der Ablieferungen.
 
-Aufbewahrung
-und Benutzbarkeit des Schriftgutes
+<sup>3</sup> Über die Übernahme von Archivgut Privater entscheidet der Landesarchivar. Sie wird in der Regel vertraglich geregelt.
 
-1
+###### Art. 7 Benutzung des Archivs
 
-Das Landesarchiv sorgt für die sichere Aufbewahrung, die Pflege, die Vollständigkeit und die Benutzbarkeit des ihm anvertrauten Schriftgutes.
-2
+<sup>1</sup> Das Landesarchiv steht der Öffentlichkeit im Rahmen der verfügbaren Leseplätze offen. Die Benutzung kann aus konservatorischen oder urheberrechtlichen Gründen mit besonderen Auflagen und Bedingungen verbunden werden.
 
-Besonders wertvolle oder gefährdete Archivalien sichert es durch Aufnahme auf
-Mikrofilm, Mikrofichen oder andere geeignete Informationsträger. Es bewahrt diese
-und allfällige Doppel räumlich getrennt von den Originalen auf.
-Art. 7
+<sup>2</sup> Wer wiederholt gegen die Benutzerordnung oder Weisungen des Landesarchivars verstösst, kann von der weiteren Archivbenutzung ausgeschlossen werden.
 
-Benutzung durch
-Behörden und
-Amtsstellen
+<sup>3</sup> Die Benutzung ist in der Regel unentgeltlich. Besondere Dienstleistungen können nach Massgabe des Aufwands in Rechnung gestellt werden.
 
-1
+###### Art. 8 Belegexemplar
 
-Das Landesarchiv berät die Behörden und Dienststellen in Fragen der geordneten
-Ablage und zweckmässigen Aufbewahrung des Schriftgutes.
-2
+<sup>1</sup> Wird Archivgut für eine Publikation verwendet, ist dem Landesarchiv unaufgefordert ein Belegexemplar abzuliefern.
 
-Auf Anfrage berät es auch die Bezirke, Gemeinden und Pfarreien.
-Art. 8
+###### Art. 9 Ausleihe von Archivgut
 
-Vernichtung von
-Schriftgut
+<sup>1</sup> Archivgut kann nicht ausgeliehen werden.
 
-1
+<sup>2</sup> Über begründete Ausnahmen zu konservatorischen, wissenschaftlichen oder Ausstellungszwecken entscheidet der Landesarchivar.
 
-Ohne Zustimmung des Landesarchivars darf kein Schriftgut vernichtet werden.
+# III. Archivierung
 
-2
+###### Art. 10 Anbietungspflicht
 
-Die Einzelheiten werden in einem besonderen Erlass geregelt.
+<sup>1</sup> Schriftgut, das für die Staatstätigkeit nur noch selten gebraucht wird, ist dem Landesarchiv zur Archivierung anzubieten, in der Regel spätestens nach 10 Jahren.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-3
+<sup>2</sup> Die Anmeldung der Ablieferung geschieht mittels Angebotsliste; sie kann elektronisch vorgenommen werden.
 
-176
+<sup>3</sup> Das Landesarchiv prüft die Liste und bereinigt sie. Die bereinigte Liste geht an die Verwaltungsstelle zurück. Die effektive Abgabe erfolgt gemäss dieser Liste.
 
-3
+###### Art. 11 Vorbereitung der Ablieferung
 
-Die Regelung betreffend die Handakten von Behördenmitgliedern bedarf der Genehmigung durch die Standeskommission.
-Art. 9
-Das Landesarchiv fördert die Kenntnis seiner Bestände und deren Bearbeitung. Es
-publiziert im Rahmen der bewilligten Kredite wichtige Quellen oder wertet sie in wissenschaftlichen Veröffentlichungen aus.
+<sup>1</sup> Die Vorbereitung der Ablieferung obliegt der Verwaltungsstelle und umfasst namentlich das Ausscheiden von nicht abzuliefernden Unterlagen und die korrekte Beschriftung der Behältnisse. Büro-, Bostitchklammern und Mäppchen müssen nicht entfernt werden.
 
-Förderung der
-wissenschaftlichen Forschung
+<sup>2</sup> Massgeblich für die Archivierung sind die Papierakten. Elektronische Dokumente, die für die Nachvollziehbarkeit oder Vollständigkeit eines Geschäfts wichtig sind, sind dem Schriftgut ausgedruckt beizulegen, sofern der Ausdruck mit vernünftigem Aufwand machbar ist.
 
-V. Benutzung
-Art. 10
-1
+###### Art. 12 Ablieferung
 
-Das Landesarchiv steht der Öffentlichkeit im Rahmen der verfügbaren Leseplätze
-zur Benutzung offen.
+<sup>1</sup> Dem Landesarchiv abzuliefern ist alles Schriftgut, das für die langfristige Beurteilung der Verwaltungsarbeit wichtig ist. Archivwürdig ist Schriftgut insbesondere dann, wenn es
 
-Allgemeiner Zugang
+- a) die Grundlagen der Verwaltungsarbeit und die politische Willensbildung betrifft (z.B. Protokolle, Beschlüsse, Projektbeschriebe);
+- b) die kantonale Gesetz- und Normgebung dokumentiert (z.B. Verordnungen samt Entwürfen und Berichten);
+- c) die Struktur der Organisation wiedergibt (z.B. Stellenplan, Pflichtenhefte);
+- d) die eigene Tätigkeit verdichtet wiedergibt (z.B. Jahresberichte);
+- e) besondere Vorkommnisse dokumentiert;
+- f) gesellschaftliche oder wissenschaftliche Bedeutung hat.
 
-2
+<sup>2</sup> Dem Landesarchiv in der Regel nicht abzuliefern sind:
 
-Die Standeskommission erlässt ein Benutzungsreglement.
-Art. 11
+- a) Sammlungen von Amtsdruckschriften des Bundes;
+- b) Sammlungen von Kreisschreiben eidgenössischer Amtsstellen;
+- c) Dubletten von Schriftstücken;
+- d) Unverbindliche Offerten, Lieferscheine, Informations- und Werbeschreiben;
+- e) Einladungen zu fremd organisierten Konferenzen;
+- f) Rechnungsbelege.
 
-1
+<sup>3</sup> Das Landesarchiv kann direkt mit Verwaltungsstellen abmachen oder bestimmen, welche Aktengruppen oder Aktentypen dem Landesarchiv nicht abzuliefern sind.
 
-Die dem Landesarchiv übergebenen staatlichen Archivalien sind während einer
-Sperrfrist von 50 Jahren seit der letzten Aufzeichnung eines Geschäftes für private
-Benutzer nicht zugänglich. Für Schriftgut, das besonders schützenswerte Personendaten enthält, gilt eine Sperrfrist von 90 Jahren.
+<sup>4</sup> Im Zweifelsfall entscheidet der Landesarchivar über die Archivwürdigkeit.
 
-Sperrfristen
+###### Art. 13 Nicht archivwürdiges Schriftgut
 
-2
+<sup>1</sup> Schriftgut, das nicht archivwürdig ist, kann von der abgebenden Stelle vernichtet werden, soweit es nicht aufgrund anderweitiger gesetzlicher Vorgaben für eine bestimmte Zeit aufbewahrt werden muss.
 
-Die Standeskommission kann die Erlaubnis zur Benutzung gesperrter Archivalien
-erteilen. Beim Entscheid sind öffentliche und schützenswerte private Interessen zu
-berücksichtigen.
-3
+<sup>2</sup> Die Lagerung von nicht abzulieferndem Schriftgut wird nicht im Landesarchiv vorgenommen. Der Landesarchivar kann Ausnahmen bewilligen.
 
-Behörden und Dienststellen dürfen Archivalien während der Sperrfrist zur Erfüllung
-ihrer gesetzlichen Aufgaben mit Zustimmung der abliefernden Behörde oder Dienststelle benutzen.
-4
+###### Art. 14 Schutzfristen
 
-Das Recht des Bundes bleibt vorbehalten.
-Art. 12
+<sup>1</sup> Für das Archivgut gilt eine Schutzfrist von 30 Jahren.
 
-1
+<sup>2</sup> Enthält es besonders schützenswerte Personendaten, gilt eine Schutzfrist von 90 Jahren.
 
-Wer Archivalien unsorgfältig behandelt oder sonst in schwerwiegender Weise gegen das Benutzungsreglement oder die Anordnungen des Landesarchivars verstösst, wird von der Benutzung ausgeschlossen.
+###### Art. 15 Einsicht
 
-Ausschluss von
-der Benutzung
+<sup>1</sup> In nicht geschütztes Archivgut kann Einsicht genommen werden.
 
-Art. 13
-1
+<sup>2</sup> Die Stelle, die Archivgut abgeliefert hat, kann dieses jederzeit einsehen. Es darf aber nicht verändert werden.
 
-Archivalien werden grundsätzlich nicht ausgeliehen.
+<sup>3</sup> Über die Einsicht Dritter in geschütztes Archivgut entscheidet der Landesarchivar, im Falle von besonders schützenswerten Personendaten die Standeskommission.
 
-2
+<sup>4</sup> Bei geschütztem Archivgut, das nicht aus Staatstätigkeit stammt, entscheidet das für das Schriftgut verantwortliche Exekutivorgan unter Abwägung der öffentlichen und privaten Interessen über die Einsichtnahme Dritter.
 
-Die Standeskommission kann Ausnahmen bewilligen, wenn die Ausleihe der wissenschaftlichen Forschung dient oder zur Ergänzung einer Ausstellung dient.
+<sup>5</sup> Über die Einsicht in noch nicht archiviertes Schriftgut entscheidet die Amtsleitung, im Falle von besonders schützenswerten Personendaten die Standeskommission. Vorbehalten bleibt die Einsicht aufgrund einer gesetzlichen Ermächtigung oder des Nachweises, dass die Daten für die Verwaltungstätigkeit gebraucht werden.
 
-Ausleihe
+###### Art. 16 Datenvermerk
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+<sup>1</sup> Bestreitet eine betroffene Person die Richtigkeit von Personendaten, kann sie verlangen, dass ein Bestreitungsvermerk angebracht wird. Das Archivgut darf nicht verändert werden.
 
-176
+# IV. Schlussbestimmungen
 
-4
+###### Art. 17 Übergang
 
-Art. 14
-Gebühren
+<sup>1</sup> Für Archive und Ablagen von Schriftgut aus der Staatstätigkeit, die bisher ausserhalb des Landesarchivs geführt wurden, kann der Landesarchivar das Notwendige für eine Überführung anordnen.
 
-Gebühren werden nach Gebührentarif erhoben.
-Art. 15
+<sup>2</sup> Bleiben sie in ihrer jetzigen Form bestehen, gilt der Standeskommissionsbeschluss sinngemäss. Der örtlich Verantwortliche für das Archiv oder die Ablage versieht die Rolle des Landesarchivars.
 
-Belegsexemplare
+<sup>3</sup> Für solche Archive und Ablagen kann der Landesarchivar Weisungen erteilen und insbesondere bestimmen, wie die Erschliessung des bestehenden oder künftigen Schriftgutes vorzunehmen ist.
 
-Werden Archivalien des Landsarchives für Publikationen benutzt, ist dem Landesarchiv ein Belegsexemplar abzuliefern.
-VI. Schlussbestimmung
-Art. 161
-Art. 17
+<sup>4</sup> Handelt es sich beim externen Archiv um ein Staatsarchiv, gelten die dortigen Archivierungs-, Benutzungs- und Zugangsregeln.
 
-Inkrafttreten
+###### Art. 18 Aufhebung bestehenden Rechts
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+<sup>1</sup> Der Standeskommissionsbeschluss über das Landesarchiv vom 27. Oktober 1992 wird aufgehoben.
 
-1 Aufgehoben durch StKB vom 1. Juli 2003.
+###### Art. 19 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2014 in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 17.12.2013 | 01.01.2014 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 17.12.2013 | 01.01.2014 | Erstfassung | - |
