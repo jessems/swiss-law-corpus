@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Fernmeldebereich
 784.106.12
 
 (Fernmeldegebührenverordnung UVEK)
-vom 7. Dezember 2007 (Stand am 1. Januar 2013)
+vom 7. Dezember 2007 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -461,18 +461,20 @@ Zuteilung von Adressierungselementen
 1 Die Verwaltungsgebühr für die Zuteilung eines Adressierungselementes beträgt
 
 420 Franken.22
-2 Für die Zuteilung einer Einzelnummer beträgt die Verwaltungsgebühr 60 Franken.
-3 Für die Zuteilung einer Kurznummer, mit Ausnahme der Codes für die freie Wahl
+2 Für die Zuteilung einer Einzelnummer beträgt die Verwaltungsgebühr 80 Fran-
 
-der Dienstanbieterin für nationale und internationale Verbindungen, berechnet sich
-die Verwaltungsgebühr nach Zeitaufwand.
+ken.23
+
 21
 22
+23
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
+Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4079).
 
 7
 
@@ -480,20 +482,24 @@ Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2
 
 Fernmeldeverkehr
 
+3 Für die Zuteilung einer Kurznummer, mit Ausnahme der Codes für die freie Wahl
+
+der Dienstanbieterin für nationale und internationale Verbindungen, berechnet sich
+die Verwaltungsgebühr nach Zeitaufwand.
 4 Erscheinen die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzu-
 
-teilung von Adressierungselementen im Sinne von Artikel 7 Absatz 2 der Verordnung vom 6. Oktober 199723 über die Adressierungselemente im Fernmeldebereich
-unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.24
+teilung von Adressierungselementen im Sinne von Artikel 7 Absatz 2 der Verordnung vom 6. Oktober 199724 über die Adressierungselemente im Fernmeldebereich
+unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.25
 5 Für die Zuteilung eines Rufzeichens für die Übertragung von Daten (Packet Radio)
-auf den Frequenzen des Jedermannsfunks Rufzeichens beträgt die Verwaltungsgebühr 35 Franken.25
+auf den Frequenzen des Jedermannsfunks Rufzeichens beträgt die Verwaltungsgebühr 35 Franken.26
 
 Art. 30
 
-Verwaltung von Adressierungselementen26
+Verwaltung von Adressierungselementen27
 
 1 Für die Verwaltung einer Kennzahl, eines Nummernblocks oder eines Zehntel-
 
-DNIC beträgt die Verwaltungsgebühr jährlich 200 Franken.27
+DNIC beträgt die Verwaltungsgebühr jährlich 200 Franken.28
 2 Für die Verwaltung von Einzelnummern beträgt die Verwaltungsgebühr:
 
 a.
@@ -501,33 +507,26 @@ a.
 jährlich 42 Franken pro Inhaberin und Rechnungsadresse ab dem Jahr nach
 der Zuteilung; und
 
-b.
+b.29 jährlich 12 Franken pro Einzelnummer.
+3 Für die Verwaltung einer Kurznummer beträgt die Verwaltungsgebühr pro Inhabe-
 
-jährlich 9 Franken pro Einzelnummer.
-
-3 Für die Verwaltung einer Kurznummer beträgt die Verwaltungsgebühr jährlich
-
-1500 Franken.
+rin jährlich 1500 Franken.30
 4 Für die Verwaltung von Kommunikationsparametern, ausgenommen ISPC und
 
 ICD, beträgt die Verwaltungsgebühr jährlich 100 Franken pro Kommunikationsparameter. Für einen ISPC beträgt die Verwaltungsgebühr jährlich 750 Franken. Für
 einen ICD wird keine Verwaltungsgebühr erhoben.
 5 Für die Verwaltung eines Rufzeichens für die Übertragung von Daten (Packet
 
-Radio) auf Frequenzen des Jedermannsfunks-Rufzeichens beträgt die Verwaltungsgebühr für fünf Jahre 25 Franken.28
-Art. 31
+Radio) auf Frequenzen des Jedermannsfunks-Rufzeichens beträgt die Verwaltungsgebühr für fünf Jahre 25 Franken.31
 
-Übertragung von Aufgaben der Verwaltung
-von Adressierungselementen
-
-Werden Aufgaben der Verwaltung von Adressierungselementen mittels einer Ausschreibung Dritten übertragen, so gilt Artikel 4 Absätze 1 und 2 sinngemäss.
-
-23
 24
 25
 26
 27
 28
+29
+30
+31
 
 8
 
@@ -540,12 +539,23 @@ Für Abkürzungen in diesem Artikel siehe Anhang der V vom 6. Okt. 1997 über di
 Adressierungselemente im Fernmeldebereich (SR 784.104).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5851).
+Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4079).
+Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4079).
 Eingefügt durch Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6585).
 
 Fernmeldegebührenverordnung UVEK
 
+Art. 31
+
 784.106.12
+
+Übertragung von Aufgaben der Verwaltung
+von Adressierungselementen
+
+Werden Aufgaben der Verwaltung von Adressierungselementen mittels einer Ausschreibung Dritten übertragen, so gilt Artikel 4 Absätze 1 und 2 sinngemäss.
 
 3. Kapitel: Schlussbestimmungen
 Art. 32
@@ -555,12 +565,12 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 a.
 
-Verordnung des UVEK vom 22. Dezember 199729 über Verwaltungsgebühren im Fernmeldebereich;
+Verordnung des UVEK vom 22. Dezember 199732 über Verwaltungsgebühren im Fernmeldebereich;
 
 b.
 
 Verordnung des Bundesamtes für Kommunikation vom 22. Dezember
-199730 über Gebühren im Fernmeldebereich.
+199733 über Gebühren im Fernmeldebereich.
 
 Art. 33
 
@@ -568,8 +578,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-29
-30
+32
+33
 
 [AS 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
