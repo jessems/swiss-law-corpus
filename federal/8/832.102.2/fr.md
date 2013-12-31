@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Ordonnance du DFI du 13 novembre 2012 sur l'échange de données relatif à la réduction des primes (OEDRP-DFI)"
 short: "OEDRP-DFI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’échange de données relatif à la réduction des primes
 (OEDRP-DFI)
-du 13 novembre 2012 (Etat le 1er janvier 2013)
+du 13 novembre 2012 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 106c, al. 2, et 106d, al. 2, de l’ordonnance du 27 juin 1995
@@ -125,8 +125,8 @@ l’art. 5, al. 1, les membres du réseau doivent respecter les prescriptions re
 structure et à la sémantique des données (format des communications), aux actions,
 réactions et options des membres du réseau (comportement) et aux bases techniques
 pour le raccordement au réseau (transmission des communications) définies dans le
-document «Concept Echange de données sur la réduction des primes», version 2.0
-du 9 juillet 20128 (procédure RP).
+document «Concept Echange de données sur la réduction des primes», version 2.2
+du 15 juillet 2013 (procédure RP)8.9
 2 Le ch. 3.2.4 de la procédure RP n’est pas applicable, à moins que le droit cantonal
 
 ne prévoie une restriction temporelle au sens de ce chiffre.
@@ -137,23 +137,27 @@ Données à communiquer
 1 Les membres du réseau communiquent les données nécessaires aux processus de
 
 communication visés à l’art. 5, al. 1; ces données sont définies dans la procédure RP.
-2 Ils peuvent communiquer des données complémentaires au sens du ch. 3.2.15 de la
 
-procédure RP si le droit cantonal le prévoit.
 8
+9
 
 2
 
 Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp
+Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4525).
 
-Echange de données relatif à la réduction des primes
+Echange de données relatif à la réduction des primes. O du DFI
 
 832.102.2
 
+2 Ils peuvent communiquer des données complémentaires au sens du ch. 3.2.15 de la
+
+procédure RP si le droit cantonal le prévoit.
 3 Les services cantonaux au sens de l’art. 106b, al. 1, OAMal ne sont pas autorisés à
 
 communiquer les variations du montant de la prestation complémentaire annuelle au
-sens de la LPC9 si elles n’influent pas sur le montant forfaitaire annuel pour
+sens de la LPC10 si elles n’influent pas sur le montant forfaitaire annuel pour
 l’assurance obligatoire des soins.
 Art. 8
 
@@ -164,7 +168,7 @@ Test des processus d’échange de données
 les processus visés à l’art. 5, al. 1, en utilisant les données visées à l’art. 7, al. 1.
 2 La procédure est définie dans le document «Concept de test et d’introduction
 
-Echange de données Réduction des primes», version 1.0 du 9 juillet 201210.
+Echange de données Réduction des primes», version 2.1 du 21 août 201311.12
 Art. 9
 
 Disposition transitoire
@@ -177,11 +181,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-9
 10
+11
+12
 
 RS 831.30
 Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp
+Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4525).
 
 3
 
