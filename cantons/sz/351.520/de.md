@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.520"
 title: "Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81712/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16578"
 format: "pdf"
 ---
@@ -27,7 +27,6 @@ Kalziumkarbid vom 28. Februar 1950,
 
 beschliesst:
 §1
-1
 Die bundesrätliche Verordnung über Azetylen, Sauerstoff und Kalziumkarbid
 vom 28. Februar 1950 findet Anwendung auf Karbidlager, Azetylenapparate,
 Azetylendissous-Verbrauchsanlagen und Sauerstoff-Verbrauchsanlagen in Verbindung mit Brenngasen in den Fabriken und in anderen dem Bundesgesetz
@@ -35,6 +34,7 @@ Azetylendissous-Verbrauchsanlagen und Sauerstoff-Verbrauchsanlagen in Verbindung
 2
 Auf solche Anlagen in Betrieben, die weder dem Fabrikgesetz noch dem Bundesgesetz über die Kranken- und Unfallversicherung unterstellt sind, findet die
 bundesrätliche Verordnung sinngemäss Anwendung.
+1
 
 §2
 Bewilligungsgesuche gemäss Art. 4 der bundesrätlichen Verordnung sind im
@@ -56,30 +56,31 @@ Das Nähere ordnet der Regierungsrat in einer Vereinbarung mit dem Schweizerisch
 
 §42
 Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten
-Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe der
-Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis
-Fr. 500.-- gebüsst.
+Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe des
+Justizgesetzes und der Schweizerischen Strafprozessordnung mit Busse bis Fr.
+500.-- gebüsst.
 §5
 Die kantonsrätliche Verordnung betreffend Herstellung und Verwendung des
 Azetylengases vom 7. August 1902 3 wird aufgehoben.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
 351.520
 §6
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.4
+Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft. 4
 §7
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 
 1
 
-GS 13-486 mit Änderung vom 18. November 2009 (JV, GS 22-82ac).
-Fassung vom 18. November 2009.
+GS 13-486 mit Änderungen vom 18. November 2009 (JV, GS 22-82ac) und vom 17. Dezember
+2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
+Fassung vom 17. Dezember 2013.
 3
 GS 4-182.
 4
-Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
-2
+Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 2
