@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.611"
 title: "Verordnung über das Archivwesen des Kantons Schwyz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84059/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17021"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 46, 48 und 53 der Kantonsverfassung,[^2] § 41 des Gesetzes über die Organisation der Gemeinden und Bezirke[^3] sowie § 10 Abs. 2 der Verordnung über den Datenschutz,[^4]
+gestützt auf § 41 Abs. 2 des Gemeindeorganisationsgesetzes[^2] und § 22 Abs. 2 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz,[^3]
 
 beschliesst:
 
@@ -86,13 +86,13 @@ Vorbehalten bleiben die entsprechenden bundesrechtlichen Regelungen.
 
 <sup>6</sup> Insbesondere kann die Sperrfrist für Unterlagen über Amtsträger oder Personen der Zeitgeschichte unter Berücksichtigung ihrer schutzwürdigen Belange verkürzt werden.
 
-###### § 8 Personendaten
+###### § 8[^4] Personendaten
 
 <sup>1</sup> Vor Ablauf der Sperrfrist dürfen Personendaten für wissenschaftliche, nicht personenbezogene Zwecke bearbeitet werden, wenn die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt, und die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
 
-<sup>2</sup> In Zweifels- und Konfliktfällen ist vor einem Entscheid durch die Archivverantwortlichen die Stellungnahme der Datenschutzkommission einzuholen.
+<sup>2</sup> In Zweifels- und Konfliktfällen ist vor einem Entscheid durch die Archivverantwortlichen die Stellungnahme des Datenschutzbeauftragten einzuholen.
 
-<sup>3</sup> Jede Person kann während der Sperrfrist ihre Rechte auf Einsichtnahme und Auskunft nach der Verordnung über den Datenschutz geltend machen.
+<sup>3</sup> Jede Person kann während der Sperrfrist ihre Rechte auf Einsichtnahme und Auskunft nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz[^5] geltend machen.
 
 <sup>4</sup> Personendaten, die nicht archivwürdig sind, müssen vernichtet werden, sobald sie nicht mehr benötigt werden.
 
@@ -137,7 +137,7 @@ Das Staatsarchiv hat:
 
 <sup>1</sup> Die Benützung des Staatsarchivs und seiner Bestände erfolgt grundsätzlich unentgeltlich.
 
-<sup>2</sup> Die Ausnahmen ergeben sich aus der Gebührenordnung für die Verwaltung und Rechtspflege im Kanton Schwyz vom 20. Januar 1975.[^5]
+<sup>2</sup> Die Ausnahmen ergeben sich aus der Gebührenordnung für die Verwaltung und Rechtspflege im Kanton Schwyz vom 20. Januar 1975.[^6]
 
 ###### § 13 Ausleihe des Archivgutes
 
@@ -241,29 +241,30 @@ Ist ein Bezirk, eine Gemeinde oder ein Zweckverband nicht willens oder in der La
 
 # VI. Rechtsschutz
 
-###### § 27[^6]
+###### § 27[^7]
 
-Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind die Rechtsmittel nach der Verordnung über die Verwaltungsrechtspflege[^7] bzw. der Justizverordnung[^8] zulässig.
+Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^8] bzw. dem Justizgesetz[^9] zulässig.
 
 # VII. Schlussbestimmungen
 
 ###### § 28
 
-Die Verordnung über das Staatsarchiv und die Archive der Bezirke und Gemeinden vom 27. November 1967[^9] und die Weisungen des Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12. Dezember 1978 werden aufgehoben.
+Die Verordnung über das Staatsarchiv und die Archive der Bezirke und Gemeinden vom 27. November 1967[^10] und die Weisungen des Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12. Dezember 1978 werden aufgehoben.
 
 ###### § 29
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft.[^10]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft.[^11]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-435 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131g).
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 152.100.
-[^4]: SRSZ 140.410.
-[^5]: SRSZ 173.111.
-[^6]: Fassung vom 7. Dezember 2010.
-[^7]: SRSZ 234.110.
-[^8]: SRSZ 231.110.
-[^9]: GS 15-458.
-[^10]: Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^1]: GS 18-435 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131g) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 152.100.
+[^3]: SRSZ 140.410.
+[^4]: Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^5]: SRSZ 140.410.
+[^6]: SRSZ 173.111.
+[^7]: Fassung vom 7. Dezember 2010.
+[^8]: SRSZ 234.110.
+[^9]: SRSZ 231.110.
+[^10]: GS 15-458.
+[^11]: Änderung vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)in Kraft getreten.
