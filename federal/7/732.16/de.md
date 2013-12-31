@@ -5,334 +5,199 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/793"
 title: "Verordnung vom 12. November 2008 über die Eidgenössische Kommission für nukleare Sicherheit (VKNS)"
 short: "VKNS"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/793/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-793-20090101-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/793/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2008-793-20140101-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Eidgenössische Kommission
-für nukleare Sicherheit
-
 732.16
+
+Verordnung <br>über die Eidgenössische Kommission für nukleare Sicherheit
 
 (VKNS)
-vom 12. November 2008 (Stand am 1. Januar 2009)
+
+vom 12. November 2008 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 71 Absatz 1 und 101 Absatz 1 des Kernenergiegesetzes
-vom 21. März 20031,
+
+gestützt auf die Artikel 71 Absatz 1 und 101 Absatz 1 des Kernenergiegesetzes vom 21. März 2003[^1],
+
 verordnet:
 
-1. Abschnitt: Stellung
-Art. 1
-Die Eidgenössische Kommission für nukleare Sicherheit (Kommission) ist eine
-ausserparlamentarische Kommission nach Artikel 57a Absatz 1 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19972.
+# 1. Abschnitt: Stellung
 
-2. Abschnitt: Tätigkeiten
-Art. 2
+###### Art. 1
 
-Verfolgen des Standes von Wissenschaft und Technik
-sowie der Forschung
+Die Eidgenössische Kommission für nukleare Sicherheit (Kommission) ist eine ausserparlamentarische Kommission nach Artikel 57*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2].
 
-1 Die Kommission verfolgt den Stand von Wissenschaft und Technik insbesondere
+# 2. Abschnitt: Tätigkeiten
 
-auf dem Gebiet der nuklearen Sicherheit.
-2 Sie kann Forschungsarbeiten in der Schweiz oder die Beteiligung schweizerischer
+###### Art. 2 Verfolgen des Standes von Wissenschaft und Technik sowie der Forschung
 
-Stellen an ausländischen oder internationalen Projekten empfehlen.
-Art. 3
+<sup>1</sup> Die Kommission verfolgt den Stand von Wissenschaft und Technik insbesondere auf dem Gebiet der nuklearen Sicherheit.
 
-Prüfung grundsätzlicher Fragen der nuklearen Sicherheit
+<sup>2</sup> Sie kann Forschungsarbeiten in der Schweiz oder die Beteiligung schweizerischer Stellen an ausländischen oder internationalen Projekten empfehlen.
 
-1 Die Kommission prüft grundsätzliche Fragen der nuklearen Sicherheit, insbeson-
+###### Art. 3 Prüfung grundsätzlicher Fragen der nuklearen Sicherheit
 
-dere in den Bereichen:
-a.
+<sup>1</sup>
 
-der technischen Sicherheit von Anlagen;
+Die Kommission prüft grundsätzliche Fragen der nuklearen Sicherheit, insbesondere in den Bereichen:
 
-b.
+- a. der technischen Sicherheit von Anlagen;
+- b. des Einflusses von Organisation und menschlichem Verhalten auf die nukleare Sicherheit;
+- c. der Entsorgung der radioaktiven Abfälle;
+- d. der Bewertung der nuklearen Sicherheit;
+- e. der Aufsicht über die Kernanlagen.
 
-des Einflusses von Organisation und menschlichem Verhalten auf die nukleare Sicherheit;
+<sup>2</sup> Sie kann Empfehlungen zur Erhöhung der nuklearen Sicherheit abgeben.
 
-c.
+<sup>3</sup> Sie kann auf Anfragen des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) zu spezifischen Sachverhalten Stellung nehmen.
 
-der Entsorgung der radioaktiven Abfälle;
+###### Art. 4 Mitwirkung beim Erlass von Vorschriften
 
-AS 2008 5741
-1
-SR 732.1
-2
-SR 172.010
+<sup>1</sup> Die Kommission wirkt bei der Erarbeitung von Gesetzen und Verordnungen im Bereich der nuklearen Sicherheit mit.
 
-1
+<sup>2</sup> Sie kann Stellung nehmen zu den Richtlinien der Aufsichtsbehörden gemäss Artikel 70 des Kernenergiegesetzes vom 21. März 2003.
 
-732.16
+<sup>3</sup> Sie kann empfehlen, Vorschriften für schweizerische Kernanlagen zu erlassen oder zu ändern.
 
-Kernenergie
+###### Art. 5 Stellungnahmen
 
-d.
+<sup>1</sup>
 
-der Bewertung der nuklearen Sicherheit;
+Die Kommission kann Stellung nehmen zu Gutachten betreffend:
 
-e.
+- a. Rahmenbewilligung;
+- b. Baubewilligung;
+- c. Betriebsbewilligung.
 
-der Aufsicht über die Kernanlagen.
+<sup>2</sup> Sie kann zu weiteren Gutachten der Aufsichtsbehörden Stellung nehmen.
 
-2 Sie kann Empfehlungen zur Erhöhung der nuklearen Sicherheit abgeben.
-3 Sie kann auf Anfragen des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI)
+<sup>3</sup> Sie spricht sich insbesondere darüber aus, ob die vorgesehenen Vorkehren zum Schutz von Mensch und Umwelt ausreichen.
 
-zu spezifischen Sachverhalten Stellung nehmen.
-Art. 4
+<sup>4</sup> Sie kann sich in ihren Stellungnahmen auf ausgewählte Punkte beschränken.
 
-Mitwirkung beim Erlass von Vorschriften
+###### Art. 6 Informationen
 
-1 Die Kommission wirkt bei der Erarbeitung von Gesetzen und Verordnungen im
+<sup>1</sup> Die Aufsichtsbehörden stellen der Kommission die zur Wahrnehmung ihrer Aufgaben nötigen Informationen zur Verfügung, insbesondere die Berichte gemäss den Anhängen 5 und 6 der Kernenergieverordnung vom 10. Dezember 2004[^3].
 
-Bereich der nuklearen Sicherheit mit.
-2 Sie kann Stellung nehmen zu den Richtlinien der Aufsichtsbehörden gemäss Arti-
+<sup>2</sup> Die Kommission kann Informationen direkt bei den Inhabern einer Bau- oder Betriebsbewilligung für Kernanlagen einholen, falls die Aufsichtsbehörden nicht selbst darüber verfügen.
 
-kel 70 des Kernenergiegesetzes vom 21. März 2003.
-3 Sie kann empfehlen, Vorschriften für schweizerische Kernanlagen zu erlassen oder
+# 3. Abschnitt: Organisation
 
-zu ändern.
-Art. 5
+###### Art. 7[^4] Zusammensetzung
 
-Stellungnahmen
+Die Kommission setzt sich zusammen aus Fachleuten aus den einschlägigen Gebieten der Wissenschaft und Technik.
 
-1 Die Kommission kann Stellung nehmen zu Gutachten betreffend:
+###### Art. 7a[^5] Unabhängigkeit
 
-a.
+<sup>1</sup> Die Kommission und ihre Mitglieder handeln weisungsungebunden.
 
-Rahmenbewilligung;
+<sup>2</sup> Die Mitglieder der Kommission üben ihr Amt persönlich und nicht als Vertreter einer Organisation oder Unternehmung aus. Stellvertretung ist ausgeschlossen.
 
-b.
+<sup>3</sup>
 
-Baubewilligung;
+Die Mitglieder der Kommission müssen unabhängige Sachverständige sein. Insbesondere dürfen die Mitglieder nicht in einem Anstellungs- oder Auftragsverhältnis stehen zu:
 
-c.
+- a. einer Behörde, die mit dem Vollzug des Kernenergiegesetzes vom 21. März 2003 befasst ist;
+- b. derjenigen Organisationseinheit einer Unternehmung, die eine Schweizer Kernanlage betreibt, es sei denn, bei der Anlage handelt es sich um eine Einrichtung der wissenschaftlichen Lehre und Forschung;
+- c. einer Organisation oder einer Behörde, die mit der Planung geologischer Tiefenlager befasst ist.
 
-Betriebsbewilligung.
+###### Art. 8 Ernennung
 
-2 Sie kann zu weiteren Gutachten der Aufsichtsbehörden Stellung nehmen.
-3 Sie spricht sich insbesondere darüber aus, ob die vorgesehenen Vorkehren zum
+<sup>1</sup> Der Bundesrat ernennt die Präsidentin oder den Präsidenten und die übrigen Mitglieder der Kommission auf Vorschlag des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK).
 
-Schutz von Mensch und Umwelt ausreichen.
-4 Sie kann sich in ihren Stellungnahmen auf ausgewählte Punkte beschränken.
+<sup>2</sup> Die Kommission kann dem UVEK Vorschläge für Ernennungen unterbreiten.
 
-Art. 6
+###### Art. 9 Temporäre Fachgruppen
 
-Informationen
+<sup>1</sup> Zur Behandlung besonderer Probleme kann die Kommission temporäre Fachgruppen einsetzen.
 
-1 Die Aufsichtsbehörden stellen der Kommission die zur Wahrnehmung ihrer Auf-
+<sup>2</sup> Die temporären Fachgruppen erarbeiten Entscheidungsunterlagen für die Kommission.
 
-gaben nötigen Informationen zur Verfügung, insbesondere die Berichte gemäss den
-Anhängen 5 und 6 der Kernenergieverordnung vom 10. Dezember 20043.
-2 Die Kommission kann Informationen direkt bei den Inhabern einer Bau- oder
-
-Betriebsbewilligung für Kernanlagen einholen, falls die Aufsichtsbehörden nicht
-selbst darüber verfügen.
-
-3
-
-2
-
-SR 732.11
-
-Eidgenössische Kommission für nukleare Sicherheit
-
-732.16
-
-3. Abschnitt: Organisation
-Art. 7
-
-Zusammensetzung und Unabhängigkeit
-
-1 Die
-
-Kommission setzt sich zusammen aus Fachleuten aus den einschlägigen
-Gebieten der Wissenschaft und Technik.
-
-2 In
-
-der Kommission müssen kernenergiefreundliche sowie kernenergiekritische
-Kreise vertreten sein.
-
-3 Personen, die in einem Abhängigkeitsverhältnis zu Kernanlagenbetreibern stehen,
-
-dürfen nicht die Mehrheit der Mitglieder ausmachen.
-4 Die Mitglieder üben ihr Amt persönlich und nicht als Vertreter einer Organisation
-
-oder Unternehmung aus. Sie sind an keine Instruktionen gebunden. Stellvertretung
-ist ausgeschlossen.
-Art. 8
-
-Ernennung
-
-1 Der Bundesrat ernennt die Präsidentin oder den Präsidenten und die übrigen Mit-
-
-glieder der Kommission auf Vorschlag des Eidgenössischen Departements für
-Umwelt, Verkehr, Energie und Kommunikation (UVEK).
-2 Die Kommission kann dem UVEK Vorschläge für Ernennungen unterbreiten.
-
-Art. 9
-
-Temporäre Fachgruppen
-
-1 Zur Behandlung besonderer Probleme kann die Kommission temporäre Fachgrup-
-
-pen einsetzen.
-2 Die temporären Fachgruppen erarbeiten Entscheidungsunterlagen für die Kommis-
-
-sion.
-Art. 10
-
-Expertinnen und Experten
+###### Art. 10 Expertinnen und Experten
 
 Die Kommission kann bei Bedarf nach Rücksprache mit dem Bundesamt für Energie (BFE) Expertinnen und Experten beiziehen.
-Art. 11
 
-Sekretariat
+###### Art. 11 Sekretariat
 
-1 Die Kommission verfügt über ein Fachsekretariat. Dieses ist administrativ dem
+<sup>1</sup> Die Kommission verfügt über ein Fachsekretariat. Dieses ist administrativ dem BFE zugeordnet.
 
-BFE zugeordnet.
-2 Die Mitarbeiterinnen und Mitarbeiter des Sekretariates nehmen nach Bedarf an den
+<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter des Sekretariates nehmen nach Bedarf an den Sitzungen der Kommission und der temporären Fachgruppen teil.
 
-Sitzungen der Kommission und der temporären Fachgruppen teil.
+# 4. Abschnitt: Geschäftsführung
 
-3
+###### Art. 12 Sitzungen
 
-732.16
+<sup>1</sup> Die Kommission wird nach Bedarf, jedoch mindestens sechsmal im Jahr, durch die Präsidentin oder den Präsidenten einberufen.
 
-Kernenergie
+<sup>2</sup> Die Kommission kann Mitarbeiterinnen und Mitarbeiter des ENSI zu ihren Sitzungen und den Sitzungen temporärer Fachgruppen einladen.
 
-4. Abschnitt: Geschäftsführung
-Art. 12
+###### Art. 13 Abstimmungen
 
-Sitzungen
+<sup>1</sup> Die Kommission ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind.
 
-1 Die Kommission wird nach Bedarf, jedoch mindestens sechsmal im Jahr, durch die
+<sup>2</sup> Die Kommission fasst ihre Beschlüsse mit dem einfachen Mehr der Stimmenden. Die Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie oder er den Stichentscheid.
 
-Präsidentin oder den Präsidenten einberufen.
-2 Die Kommission kann Mitarbeiterinnen und Mitarbeiter des ENSI zu ihren Sitzun-
+<sup>3</sup> Die Kommission kann Beschlüsse auf dem Korrespondenzweg fassen. Ein Beschluss ist zustande gekommen, wenn mindestens zwei Drittel der Mitglieder zustimmen. Der Beschluss wird an der nächsten Sitzung bekannt gegeben.
 
-gen und den Sitzungen temporärer Fachgruppen einladen.
-Art. 13
+###### Art. 14 Protokoll
 
-Abstimmungen
+Über die Verhandlungen der Kommission und der temporären Fachgruppen wird ein Protokoll geführt.
 
-1 Die Kommission ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder
+###### Art. 15 Berichte
 
-anwesend sind.
-2 Die Kommission fasst ihre Beschlüsse mit dem einfachen Mehr der Stimmenden.
+<sup>1</sup> Die Kommission erstellt zuhanden des UVEK bis zum 15. Dezember eines jeden Jahres die Arbeitsplanung für das folgende Jahr.
 
-Die Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie oder er
-den Stichentscheid.
-3 Die
+<sup>2</sup> Sie erstattet dem UVEK jährlich einen Tätigkeitsbericht. Dieser wird veröffentlicht.
 
-Kommission kann Beschlüsse auf dem Korrespondenzweg fassen. Ein
-Beschluss ist zustande gekommen, wenn mindestens zwei Drittel der Mitglieder
-zustimmen. Der Beschluss wird an der nächsten Sitzung bekannt gegeben.
-Art. 14
+<sup>3</sup> Weitere Berichte und Stellungnahmen werden in Absprache mit dem BFE veröffentlicht.
 
-Protokoll
+###### Art. 16 Ausstand
 
-Über die Verhandlungen der Kommission und der temporären Fachgruppen wird ein
-Protokoll geführt.
-Art. 15
+<sup>1</sup> Die Ausstandspflicht der Kommissionsmitglieder und der Expertinnen und Experten richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^6] über das Verwaltungsverfahren.
 
-Berichte
+<sup>2</sup> …[^7]
 
-1 Die Kommission erstellt zuhanden des UVEK bis zum 15. Dezember eines jeden
+###### Art. 17 Verschwiegenheit
 
-Jahres die Arbeitsplanung für das folgende Jahr.
-2 Sie erstattet dem UVEK jährlich einen Tätigkeitsbericht. Dieser wird veröffent-
+<sup>1</sup> Die Beratungen der Kommission sowie ihrer Ausschüsse und Fachgruppen sind nicht öffentlich. Die Beratungen und Unterlagen sind vertraulich, soweit die öffentlichen Interessen an deren Geheimhaltung überwiegen.
 
-licht.
-3 Weitere Berichte und Stellungnahmen werden in Absprache mit dem BFE ver-
+<sup>2</sup> Die Mitglieder und die übrigen an Sitzungen teilnehmenden Personen unterstehen den für die Angestellten des Bundes geltenden Vorschriften über die Amtsverschwiegenheit und die Zeugnispflicht.
 
-öffentlicht.
-Art. 16
+<sup>3</sup> Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches[^8] ist das UVEK.
 
-Ausstand
+<sup>4</sup> Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Mitglieder bestehen.
 
-1 Die Ausstandspflicht der Kommissionsmitglieder und der Expertinnen und Exper-
+###### Art. 18 Entschädigung
 
-ten richtet sich nach dem Bundesgesetz vom 20. Dezember 19684 über das Verwaltungsverfahren.
-2 Ein Ausstandsgrund im Sinne von Artikel 10 des Bundesgesetzes 20. Dezember
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 12. Dezember 1996[^9] über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen.
 
-1968 über das Verwaltungsverfahren liegt insbesondere dann vor, wenn das Kommissionsmitglied oder die Expertin oder der Experte:
+# 5. Abschnitt: Schlussbestimmungen
 
-4
+###### Art. 19 Aufhebung bisherigen Rechts
 
-4
+Die Verordnung vom 14. März 1983[^10] betreffend die Eidgenössische Kommission für die Sicherheit von Atomanlagen wird aufgehoben.
 
-SR 172.021
+###### Art. 19a[^11] Übergangsbestimmung
 
-Eidgenössische Kommission für nukleare Sicherheit
+<sup>1</sup> Anstellungs- oder Auftragsverhältnisse im Sinne von Artikel 7*a* Absatz 3, die bei Inkrafttreten dieser Änderung bereits bestehen, dürfen bis zum Ende der Amtsperiode 2012–2015 bestehen bleiben.
 
-732.16
+<sup>2</sup> Für Mitglieder in Anstellungs- oder Auftragsverhältnissen nach Absatz 1 gelten weiterhin die Ausstandsgründe nach dem bisherigen Artikel 16 Absatz 2.
 
-a.
-
-einer Organisation oder Unternehmung, die in der Sache Partei ist, angehört,
-an ihr teilhat oder sie vertritt;
-
-b.
-
-an Planung, Ausführung oder Betrieb der Anlage beteiligt ist, die Gegenstand der Untersuchung bildet.
-
-Art. 17
-
-Verschwiegenheit
-
-1 Die Beratungen der Kommission sowie ihrer Ausschüsse und Fachgruppen sind
-
-nicht öffentlich. Die Beratungen und Unterlagen sind vertraulich, soweit die öffentlichen Interessen an deren Geheimhaltung überwiegen.
-2 Die Mitglieder und die übrigen an Sitzungen teilnehmenden Personen unterstehen
-
-den für die Angestellten des Bundes geltenden Vorschriften über die Amtsverschwiegenheit und die Zeugnispflicht.
-3 Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches5 ist das
-UVEK.
-4 Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Mitglieder beste-
-
-hen.
-Art. 18
-
-Entschädigung
-
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung
-vom 12. Dezember 19966 über die Taggelder und Vergütungen der Mitglieder
-ausserparlamentarischer Kommissionen.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 14. März 19837 betreffend die Eidgenössische Kommission
-für die Sicherheit von Atomanlagen wird aufgehoben.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-5
-6
-7
-
-SR 311.0
-SR 172.311
-[AS 1983 278, 2005 601 Anhang 7 Ziff. 1]
-
-5
-
-732.16
-
-6
-
-Kernenergie
+[^1]: SR 732.1
+[^2]: SR 172.010
+[^3]: SR 732.11
+[^4]: Fassung gemäss Ziff. I der V vom 20. Nov. 2013 (Erhöhte Anforderungen an die Unabhängigkeit der Mitglieder), in Kraft seit 1. Jan. 2014 (AS 2013 4511).
+[^5]: Eingefügt durch Ziff. I der V vom 20. Nov. 2013 (Erhöhte Anforderungen an die Unabhängigkeit der Mitglieder), in Kraft seit 1. Jan. 2014 (AS 2013 4511).
+[^6]: SR 172.021
+[^7]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2013 (Erhöhte Anforderungen an die Unabhängigkeit der Mitglieder), in Kraft seit 1. Jan. 2014 (AS 2013 4511).
+[^8]: SR 311.0
+[^9]: SR 172.311
+[^10]: [AS 1983 278, 2005 601 Anhang 7 Ziff. 1]
+[^11]: Eingefügt durch Ziff. I der V vom 20. Nov. 2013 (Erhöhte Anforderungen an die Unabhängigkeit der Mitglieder), in Kraft seit 1. Jan. 2014 (AS 2013 4511).
