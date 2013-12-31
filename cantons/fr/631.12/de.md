@@ -1,35 +1,35 @@
 ---
 jurisdiction: "FR"
 number: "631.12"
-title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2013"
+title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180731/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/180734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32091"
 format: "pdf"
 ---
 
 631.12
 Gesetz
-vom 7. November 2012
+vom 13. November 2013
 
 über den Steuerfuss der direkten Kantonssteuern für die
-Steuerperiode 2013
+Steuerperiode 2014
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 2 des Gesetzes vom 6. Juni 2000 über die direkten
 Kantonssteuern (DStG);
-nach Einsicht in die Botschaft des Staatsrates vom 23. Oktober 2012;
+nach Einsicht in die Botschaft des Staatsrats vom 17. September 2013;
 auf Antrag dieser Behörde,
 
 beschliesst:
 Art. 1
 Der Steuerfuss der Kantonssteuern auf dem Einkommen und dem
-Vermögen der natürlichen Personen für die Steuerperiode 2013 beträgt
+Vermögen der natürlichen Personen für die Steuerperiode 2014 beträgt
 100 % der Steuersätze nach den Artikeln 37 Abs. 1 und 62 DStG.
-2 Der Steuerfuss der Quellensteuern für die Steuerperiode 2013 beträgt
+2 Der Steuerfuss der Quellensteuern für die Steuerperiode 2014 beträgt
 100 % der Steuersätze nach den Artikeln 81–84, 86 und 86a DStG.
 3 Der Steuerfuss der Gewinn- und Kapitalsteuern der juristischen Personen
-sowie der Minimalsteuer für die Steuerperiode 2013 beträgt 100 % der
+sowie der Minimalsteuer für die Steuerperiode 2014 beträgt 100 % der
 Steuersätze nach den Artikeln 110, 113, 114, 121, 122, 126 und 130 DStG.
 1
 
@@ -41,6 +41,6 @@ dem Finanzreferendum.
 
 2
 
-1) Datum des Inkrafttretens: 1. Januar 2013 (StRB 15.1.2013).
+1) Datum des Inkrafttretens : 1. Januar 2014 (StRB 14.1.2014).
 
 1
