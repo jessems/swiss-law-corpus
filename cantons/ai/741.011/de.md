@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2012"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2014"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/4136/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/4138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2012
-vom 29. November 2011
+für das Jahr 2014
+vom 22. Oktober 2013
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -59,7 +59,7 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 741.011
 
@@ -191,7 +191,7 @@ Fr.
 40.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 3
 
 741.011
@@ -346,7 +346,7 @@ Fr. 110.—
 Fr. 180.—
 Fr. 180.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 741.011
 
@@ -362,40 +362,56 @@ Spezialkategorien
 5.18 Basistheorie Gruppe
 5.19 Zusatztheorie
 5.20 Theorie für Spezialkategorien
+6.
+6.1
+
+6.2
+
+6.3
+6.4
+6.5
+6.6
+6.7
+6.8
+6.9
+
+6.10
+6.11
+6.12
+6.13
+6.14
+6.15
+
 Fahrzeugprüfungen
 Personenwagen
-6.1.1. Abnahme
-6.1.2. periodische Kontrolle
-6.2 Lieferwagen, Kleinbus
-6.3 Lastwagen, Gesellschaftswagen, Sattelschlepper
-6.4 Gewerbliche Traktoren, gewerbliche Motorkarren
-6.5 Motorfahrräder
-6.6 Kleinmotorräder
-6.7 Motorräder
-6.8 Landw. Traktoren
-6.9 Landw. Motorkarren
-6.10 Landw. Motoreinachser
-6.11 Arbeitskarren
+6.1.1. Periodische Fahrzeugprüfungen
+6.1.2. Nicht immatrikulierte Fahrzeuge
+6.1.3. Importfahrzeuge neu mit COC
+6.1.4. Importfahrzeuge gebraucht
+Lieferwagen, Kleinbus, leichte Motorwagen
+6.2.1. Neufahrzeuge
+6.2.2. Periodische Fahrzeugprüfungen
+6.2.3. Nicht immatrikulierte Fahrzeuge
+Lastwagen, Gesellschaftswagen, Sattelschlepper,
+schwere Motorwagen
+Motorfahrräder
+Motorräder, Kleinmotorräder, Klein- und dreirädrige
+Motorfahrzeuge
+Traktoren, Motorkarren
+Motoreinachser
+Arbeitskarren, Arbeitsmaschinen
 < 3.5 t
 > 3.5 t
-6.12 Arbeitsmaschinen
+Anhänger
+< 0.75 t
 < 3.5 t
 > 3.5 t
-6.13 Anhänger
-< 2.0 t
-< 3.5 t
-> 3.5 t
-6.14 Zuschlag für nichttypengeprüfte Fahrzeuge
-6.15 Technische Änderungen
-6.16 Anhängervorrichtung inkl. Eintrag in Fahrzeugausweis
-6.17 Felgenänderung mit asa-Prüfbericht
-6.18 Felgenänderung ohne Eintrag in Fahrzeugausweis
-6.19 Felgenänderung mit Eintrag in Fahrzeugausweis
-6.20 Zuschlag für Eiltermine
-6.21 Nachprüfungen nach Aufwand
-6.22 Zuschlag für aufwändige Prüfungen
-6.23 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
-6.24 Ausserordentliche Terminzuteilung resp. -verschiebung
+Technische Änderungen
+Zuschlag für Eiltermine
+Zuschlag für aufwändige Prüfungen
+Nachprüfungen nach Aufwand
+Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
+Ausserordentliche Terminzuteilung resp. -verschiebung
 
 Fr. 180.—
 Fr. 180.—
@@ -412,18 +428,22 @@ Fr.
 Fr.
 20.—
 
-6.
-6.1
-
+Fr.
+50.—
 Fr.
 60.—
 Fr.
-50.—
+60.—
+Fr. 120.—
 Fr.
+Fr.
+Fr.
+
+90.—
 50.—
+60.—
+
 Fr. 150.—
-Fr.
-50.—
 Fr.
 15.—
 Fr.
@@ -431,33 +451,17 @@ Fr.
 Fr.
 40.—
 Fr.
-40.—
-Fr.
-40.—
-Fr.
 30.—
 Fr.
 50.—
 Fr.
-75.—
-Fr.
-50.—
-Fr. 100.—
+90.—
 Fr.
 30.—
 Fr.
 40.—
 Fr. 150.—
-100 %
 Fr. 120.—/h
-Fr.
-40.—
-Fr.
-20.—
-Fr.
-40.—
-Fr.
-60.—
 100 %
 Fr. 120.—/h
 Fr. 120.—/h
@@ -466,17 +470,12 @@ Fr.
 Fr.
 10.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 5
 
 7.
 7.1
 7.2
-8.
-8.1
-8.2
-8.3
-8.4
 
 741.011
 
@@ -486,6 +485,13 @@ entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
 Mahngebühr
 Fr.
 20.—
+
+8.
+8.1
+8.2
+8.3
+8.4
+
 Spruchgebühren
 Anordnung von Administrativmassnahmen
 Fr. 50.— bis Fr. 500.—
@@ -498,21 +504,27 @@ oder Standeskommission
 Fr. 50.— bis Fr.2500.—
 
 9.
+9.1
+
 Übrige Bewilligungen
-9.1 Jahresabgabe zur Selbstabnahme
+Jahresabgabe zur Selbstabnahme
 von typgeprüften Fahrzeugen
+
+9.2
+9.3
+9.4
 
 leichte Motorwagen Fr. 600.—
 Motorräder
 Fr. 300.—
-9.2 Fahrlehrerbewilligung
+Fahrlehrerbewilligung
 Fr. 600.—
-9.3 Ausbildung von Lastwagenführerlehrlingen
+Ausbildung von Lastwagenführerlehrlingen
 Fr. 150.—
-9.4 Bescheinigungen aller Art
+Bescheinigungen aller Art
 Fr. 5.— bis Fr. 200.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 III. Inkrafttreten
-Dieser Beschluss tritt auf den 1. Januar 2012 in Kraft.
+Dieser Beschluss tritt auf den 1. Januar 2014 in Kraft.
