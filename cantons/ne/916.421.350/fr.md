@@ -1,25 +1,29 @@
 ---
 jurisdiction: "NE"
 number: "916.421.350"
-title: "Arrêté fixant les émoluments pour l’année 2013 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
+title: "Arrêté fixant les émoluments pour l’année 2014 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64379/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/64381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12338"
 format: "pdf"
 ---
 
 916.421.350
-20
+12
 novembre
-2013
+2014
 
 Arrêté
-fixant les émoluments pour l’année 2013 en matière de
+fixant les émoluments pour l’année 2014 en matière de
 lutte contre les épizooties et d’élimination des cadavres
 d’animaux
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
+Etat au
+er
+1 janvier 2014
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
 vu l’ordonnance concernant l’élimination des sous-produits animaux (OESPA),
 du 25 mai 20112);
@@ -35,20 +39,20 @@ Frais externes
 Article premier 1Les frais externes de la lutte contre les épizooties, au sens
 de l’article 10 du règlement relatif aux émoluments en matière de lutte contre
 les épizooties et d’élimination des cadavres d’animaux, du 14 juin 2006, ciaprès le règlement, déterminants pour le calcul des émoluments se montent à
-138.578 francs.
+118.709 francs.
 2
 
 Les frais externes d’élimination des cadavres, au sens de l’article 11 du
-règlement, déterminants pour le calcul des émoluments se montent à 117.435
+règlement, déterminants pour le calcul des émoluments se montent à 114.460
 francs.
 Nombre d’UGB
 
 Art. 2 1Le nombre d’UGB retenu pour le calcul des émoluments en matière de
-lutte contre les épizooties est de 27.047 (art. 13, let. c du règlement).
+lutte contre les épizooties est de 28.569 (art. 13, let. c du règlement).
 2
 
 Le nombre d’UGB retenu pour le calcul des émoluments en matière
-d’élimination de cadavres est de 26.504 (art. 13, let. c du règlement).
+d’élimination de cadavres est de 28.031 (art. 13, let. c du règlement).
 Taxe de base
 
 Art. 3 1La taxe de base au sens de l’article 14, alinéa 1, du règlement est de
@@ -62,14 +66,11 @@ Montant des
 1. Par UGB
 
 Art. 4 1Le montant annuel de l’émolument par UGB perçu en matière de lutte
-contre les épizooties est de 5 francs et 12 centimes.
-2
+contre les épizooties est de 4 francs 25.
 
-Le montant annuel de l’émolument perçu par UGB en matière d’élimination
-des cadavres est de 4 francs et 43 centimes.
 o
 
-FO 2013 N 47
+FO 2014 N 46
 1)
 RS 916.40
 2)
@@ -82,6 +83,10 @@ RSN 916.421.35
 1
 
 916.421.350
+2
+
+Le montant annuel de l’émolument perçu par UGB en matière d’élimination
+des cadavres est de 4 francs 08.
 2. Cas particuliers
 
 Art. 5 1L’émolument pour les poissons d’élevage s’élève à 3 francs par 100
@@ -90,19 +95,19 @@ kg de poissons.
 
 L’émolument spécial, y compris la taxe de base, prélevé conformément à
 l’article 15 du règlement est de:
-a) 105 francs pour les chevaux, les mulets et les bardots;
+a) 101 francs pour les chevaux, les mulets et les bardots;
 b) 54 francs pour les poulains, les ânes et les poneys.
 Abrogation
 
-Art. 6 L’arrêté fixant les émoluments pour l’année 2012 en matière de lutte
-contre les épizooties et d’élimination des cadavres, du 31 octobre 20125), est
+Art. 6 L’arrêté fixant les émoluments pour l’année 2013 en matière de lutte
+contre les épizooties et d’élimination des cadavres, du 20 novembre 20135), est
 abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 7 1Le présent règlement entre en vigueur avec effet rétroactif au
-1er janvier 2013.
+1er janvier 2014.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -112,4 +117,4 @@ neuchâteloise.
 
 2
 
-FO 2012 N° 44
+FO 2013 N° 47
