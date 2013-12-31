@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.111"
 title: "Verordnung über Abgeltungen und Bewirtschaftungsbeiträge"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/85002/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17228"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,[^3]
 
-gestützt auf § 23 Abs. 2 der Verordnung vom 24. September 1992 über den Biotopschutz und den ökologischen Ausgleich[^4] und der Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV),[^5]
+gestützt auf § 23 Abs. 2 des Gesetzes vom 24. September 1992 über den Biotop- und Artenschutz sowie den ökologischen Ausgleich[^4] und der Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV),[^5]
 
 beschliesst:
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Der Bewirtschaftungsbeitrag setzt sich aus einem Grundbeitrag und Bonusbeiträgen für zusätzlich erbrachte Leistungen zusammen. Gestützt auf die Nutzungsart, die Bewirtschaftungserschwernisse, die vereinbarten naturschützerischen Zusatzleistungen und die Zonen nach Landwirtschaftsrecht berechnet er sich wie folgt (Fr./Are/Jahr):
 
-| 1. Grundbeiträge Hügel- Ackerbauzone; Bergzone Sömmerungs-Übergangszonen zone 1 und 2 3 und 4 gebiet |
+| 1. Grundbeiträge Ackerbauzone; Hügel- Bergzone Bergzone Sömmerungs-Übergangszonen zone 1 und 2 3 und 4 gebiet |
 |---|
 | a) Mähnutzung (ohne Weide) 1.-- 2.-- 3.-- 9.-- 10.-- |
 | b) Weidenutzung 5.-- 5.-- 5.-- 3.-- 5.-- |
@@ -59,15 +59,19 @@ beschliesst:
 | 2. Bonusbeiträge für naturschützerische Zusatzleistungen |
 | a) Mahd mit Balkenmäher 1.-- |
 | b) Mahd mit Sense 2.-- |
-| c) Alternierendes Stehenlassen auf 10-20% der Fläche oder gestaffelter Schnitt gemäss Vertrag 1.-- |
-| d) Zusätzliche Mahd gemäss Vertrag (Problempflanzenbekämpfung) 5.-- |
+
+| c) Alternierendes Stehenlassen auf 10-20% der Fläche oder gestaffelter Schnitt gemäss Vertrag | 1.-- |
+|---|---|
+| d) Zusätzliche Mahd gemäss Vertrag (Problempflanzenbekämpfung) | 5.-- |
+
 | e) Pflegeschnitt auf beweideten Flächen, mit selektivem Stehenlassen von Einzelsträuchern und Einzelbäumen gemäss Vertrag 3.-- |
+|---|
 | f) Spätere Schnittzeitpunkte als gemäss DZV: mindestens 2 Wochen 1.-- mindestens 4 Wochen 2.-- |
 | g) Erstellung und Unterhalt von Abzäunungen Richtpreise im Anhang |
 
 - 3. Bonusbeiträge für Bewirtschaftungserschwernisse
 
-| a) Naturräumliche Erschwernisse (Verbuschung, Nässe, Hindernisse, |  |  |
+|  | a) Naturräumliche Erschwernisse (Verbuschung, Nässe, Hindernisse, |  |
 |---|---|---|
 | Steine, Unebenheiten): | leichte | -.50 |
 |  | mittlere | 1.-- |
@@ -140,29 +144,29 @@ Zu Unrecht bezogene Abgeltungen und Beiträge sind zurückzuerstatten.
 
 ###### § 11[^15] Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 
-<sup>1</sup> Die Regelungen dieser Verordnung gelten nach § 19 der Verordnung über den Biotopschutz und den ökologischen Ausgleich auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
+<sup>1</sup> Die Regelungen dieser Verordnung gelten nach § 19 des Gesetzes über den Biotopschutz und den ökologischen Ausgleich[^16] auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
 
 <sup>2</sup> Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafterinnen und Bewirtschafter, rechnet die Bundessubventionen ab und stellt der Gemeinde die Nettobeiträge gesamthaft in Rechnung.
 
-###### § 11a[^16] Bundesbeiträge an Gemeinden und Dritte
+###### § 11a[^17] Bundesbeiträge an Gemeinden und Dritte
 
 <sup>1</sup> Gemeinden sowie Organisationen und Privatpersonen haben ihre Gesuche für Bundesbeiträge an die kantonale Fachstelle Naturschutz zu richten.
 
 <sup>2</sup> Die jährlich wiederkehrenden Bundesbeiträge an die Pflege und Bewirtschaftung der kommunalen Schutzobjekte werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden nach Massgabe der beitragspflichtigen Vertragsflächen anteilsmässig an die Gemeinden weitergeleitet.
 
-<sup>3</sup> Die Bundesbeiträge für ausserordentliche, durch Gemeinden oder Dritte ausgeführte Schutz- und Pflegemassnahmen nach § 17 Verordnung über den Biotopschutz und den ökologischen Ausgleich werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden vollumfänglich an die betreffende Gemeinde oder an die betreffende Organisation oder Privatperson weitergeleitet.
+<sup>3</sup> Die Bundesbeiträge für ausserordentliche, durch Gemeinden oder Dritte ausgeführte Schutz- und Pflegemassnahmen nach § 17 des Gesetzes über den Biotopschutz und den ökologischen Ausgleich[^18] werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden vollumfänglich an die betreffende Gemeinde oder an die betreffende Organisation oder Privatperson weitergeleitet.
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 12[^17] Erstmalige Anwendung
+###### § 12[^19] Erstmalige Anwendung
 
 Die neuen Ansätze nach §§ 4f. gelten erstmals ab dem Bewirtschaftungsjahr 2009.
 
 ###### § 13 Verfahren
 
-Auf das Verfahren finden die Vorschriften der Verordnung über die Verwaltungsrechtspflege Anwendung.
+Auf das Verfahren finden die Vorschriften des Verwaltungsrechtspflegegesetzes Anwendung.
 
-###### § 14[^18] Vollzug
+###### § 14[^20] Vollzug
 
 Für den Vollzug dieser Verordnung wird das Umweltdepartement als zuständig erklärt.
 
@@ -170,42 +174,43 @@ Für den Vollzug dieser Verordnung wird das Umweltdepartement als zuständig erk
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^19]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^21]
 
-<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^20] aufgehoben.
+<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^22] aufgehoben.
 
-# Anhang[^21]
+# Anhang[^23]
 
 I. Richtpreise für die Berechnung von Abgeltungen für Ertragsausfälle
 
 Einkommensausfälle bei der Extensivierung von landwirtschaftlichen Flächen in Schutzzonen:
 
-Zone Bisherige Nutzung Künftige Nutzung Ertragseinbusse Fr./Are/Jahr
-
-| Talgebiet Ackerbau | Wiesen extensiv | 28.-- |
-|---|---|---|
-| Hügelzone | Streuflächen | 36.-- |
-| Wiesen intensiv | Wiesen extensiv Streuflächen 32.-- | 24.-- |
-| Wiesen wenig intensiv | Wiesen extensiv Streuflächen 18.-- extensiv Wiesen Streuflächen Streuflächen Nutzungsverzicht 4.-- | 10.-- 7.-- |
-
+| Zone | Bisherige Nutzung | Künftige Nutzung | Ertragseinbusse Fr./Are/Jahr |
+|---|---|---|---|
+| Talgebiet | Ackerbau | Wiesen extensiv | 28.-- |
+| Hügelzone |  | Streuflächen | 36.-- |
+|  | Wiesen intensiv | Wiesen extensiv Streuflächen | 24.-- 32.-- |
+|  | Wiesen wenig intensiv | Wiesen extensiv Streuflächen | 10.-- 18.-- |
+|  | Wiesen extensiv | Streuflächen | 7.-- |
+|  | Streuflächen | Nutzungsverzicht | 4.-- |
 | Bergzonen | Wiesen intensiv | Wiesen extensiv | 25.-- |
-|---|---|---|---|
-| 1 und 2 | Wiesen wenig intensiv | Streuflächen Wiesen extensiv Streuflächen 23.-- extensiv Wiesen Streuflächen 10.-- Streuflächen Nutzungsverzicht 3.-- | 36.-- 12.-- |
-
+| 1 und 2 |  | Streuflächen | 36.-- |
+|  | Wiesen wenig intensiv | Wiesen extensiv Streuflächen | 12.-- 23.-- |
+|  | Wiesen extensiv | Streuflächen | 10.-- |
+|  | Streuflächen | Nutzungsverzicht | 3.-- |
 | Bergzonen | Wiesen intensiv | Wiesen extensiv | 21.-- |
-|---|---|---|---|
-| 3 und 4 | Wiesen wenig intensiv | Streuflächen Wiesen extensiv Streuflächen 18.-- extensiv Wiesen Streuflächen Streuflächen Nutzungsverzicht 2.-- | 30.-- 9.-- 8.-- |
-
-| Sömmerungs- Wiesen intensiv | Wiesen extensiv | 17.-- |
-|---|---|---|
-| gebiet | Streuflächen | 24.-- |
-| Wiesen wenig intensiv | Wiesen extensiv Streuflächen 14.-- extensiv Wiesen Streuflächen Streuflächen Nutzungsverzicht 2.-- | 7.-- 3.-- |
+| 3 und 4 |  | Streuflächen | 30.-- |
+|  | Wiesen wenig intensiv | Wiesen extensiv Streuflächen | 9.-- 18.-- |
+|  | Wiesen extensiv | Streuflächen | 8.-- |
+|  | Streuflächen | Nutzungsverzicht | 2.-- |
+| Sömmerungs- | Wiesen intensiv | Wiesen extensiv | 17.-- |
+| gebiet |  | Streuflächen | 24.-- |
+|  | Wiesen wenig intensiv | Wiesen extensiv Streuflächen | 7.-- 14.-- |
+|  | Wiesen extensiv | Streuflächen | 3.-- |
+|  | Streuflächen | Nutzungsverzicht | 2.-- |
 
 II. Richtpreise für die Entschädigung naturschützerisch bedingter Abzäunungen
 
-Art der Abzäunung Neuerstellung Versetzen Zaununterhalt best. Zäune
-
-|  | Fr./m’ | Fr./m’ | Fr./m’/Jahr |
+| Art der Abzäunung | Neuerstellung Fr./m’ | Versetzen best. Zäune Fr./m’ | Zaununterhalt Fr./m’/Jahr |
 |---|---|---|---|
 | Zweireihiger Drahtzaun mit Holzpfosten | 8.-- | 4.-- | 1.50 |
 | Einreihiger Drahtzaun mit Holzpfosten | 6.-- | 3.-- | 1.50 |
@@ -213,7 +218,7 @@ Art der Abzäunung Neuerstellung Versetzen Zaununterhalt best. Zäune
 | Einreihiger Elektrodrahtzaun mit Kunststoffpfosten | 2.50 | 1.-- | 1.-- |
 | Zweireihiger Lattenzaun mit Holzpfosten und Brettern | 10.-- | 7.-- | 2.-- |
 
-[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20-226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d), vom 17. Juni 2008 (GS 22-22ae) und vom 30. Juni 2009 (GS 22-70).
+[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20-226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d), vom 17. Juni 2008 (GS 22-22ae), vom 30. Juni 2009 (GS 22-70) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Erlasstitel in der Fassung vom 4. Juni 2002.
 [^3]: Ingress in der Fassung vom 30. Juni 2009.
 [^4]: SRSZ 721.110.
@@ -227,10 +232,12 @@ Art der Abzäunung Neuerstellung Versetzen Zaununterhalt best. Zäune
 [^12]: Fassung vom 30. Juni 2009.
 [^13]: Fassung vom 30. Juni 2009.
 [^14]: Fassung vom 30. Juni 2009.
-[^15]: Abs. 2 in der Fassung vom 30. Juni 2009.
-[^16]: Neu eingefügt am 11. Dezember 2007.
-[^17]: Fassung vom 30. Juni 2009; Abs. 2 wird aufgehoben.
-[^18]: Fassung vom 17. Juni 2008.
-[^19]: In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 30. Juni 2009 am 1. Juli 2009 (Abl 2009 1471).
-[^20]: GS 17-550.
-[^21]: Neu eingefügt am 30. Juni 2009.
+[^15]: Abs. 2 in der Fassung vom 30. Juni 2009; Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^16]: SRSZ 721.110.
+[^17]: Neu eingefügt am 11. Dezember 2007; Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^18]: SRSZ 721.110.
+[^19]: Fassung vom 30. Juni 2009; Abs. 2 wird aufgehoben.
+[^20]: Fassung vom 17. Juni 2008.
+[^21]: In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 30. Juni 2009 am 1. Juli 2009 (Abl 2009 1471) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^22]: GS 17-550.
+[^23]: Neu eingefügt am 30. Juni 2009.
