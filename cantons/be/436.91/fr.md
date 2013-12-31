@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/113641/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -527,7 +527,8 @@ a
 
 b
 
-édicte les règlements qui concernent la Haute école pédagogique dans son ensemble;
+édicte les règlements concernant la Haute école pédagogique dans son ensemble, notamment
+dans les domaines des finances et de l'organisation; [Teneur du 3. 6. 2010]
 
 c
 
@@ -543,36 +544,34 @@ arrête la charte;
 
 f
 
-élabore avec la Direction de l'instruction publique les objectifs et les directives à l'intention du
-Conseil-exécutif;
+répond de l'accomplissement du mandat de prestations envers le Conseil-exécutif; [Teneur du 3.
+6. 2010]
 
 g
 
-arrête la stratégie de la Haute école pédagogique en fonction des objectifs et des directives du
-Conseil-exécutif;
+arrête la stratégie de la Haute école pédagogique en fonction du mandat de prestations du
+Conseil-exécutif; [Teneur du 3. 6. 2010]
 
 h
 
-conclut le contrat de prestations avec la Direction de l'instruction publique;
+arrête le plan pluriannuel de la Haute école pédagogique; [Teneur du 3. 6. 2010]
 
 i
 
-arrête le plan intégré «mission-financement» de la Haute école pédagogique dans le cadre des
-directives cantonales;
+arrête le rapport de gestion; [Teneur du 3. 6. 2010]
 
 k
 
-adopte le rapport de gestion à l'intention de la Direction de l'instruction publique;
+arrête les autres rapports visés à l'article 47; [Teneur du 3. 6. 2010]
 
 l
 
 statue sur la création, le regroupement et la suppression d'instituts; [Teneur du 3. 6. 2010]
 
-m répond du respect du budget envers la Direction de l'instruction publique;
+m ... [Abrogée le 3. 6. 2010]
 n
 
-adopte le rapport de mise en oeuvre du contrat de prestations à l'intention de la Direction de
-l'instruction publique;
+... [Abrogée le 3. 6. 2010]
 
 o
 
@@ -611,10 +610,10 @@ Art. 38
 Statut
 1 Le recteur ou la rectrice s’occupe de la direction opérationnelle de la Haute école pédagogique.
 2 Il ou elle répond de la gestion de l’école envers le conseil de l’école.
-
 3 Le directeur administratif ou la directrice administrative de la Haute école pédagogique lui est
 
 subordonnée.
+
 Art. 39
 Compétences
 1 Le recteur ou la rectrice
@@ -638,7 +637,7 @@ décide, sur proposition de la direction de l'école, de l'attribution des resso
 
 e
 
-gère les finances et la fortune de la Haute école pédagogique;
+gère les finances de la Haute école pédagogique; [Teneur du 3. 6. 2010]
 
 f
 
@@ -706,10 +705,10 @@ Position
 
 Art. 42
 Composition et désignation
-
 1 La commission de recours se compose de cinq personnes qui sont membres de la Haute école
 
 pédagogique.
+
 2 Le conseil de l’école désigne les membres ainsi que le président ou la présidente de la commission de
 
 recours.
@@ -728,60 +727,119 @@ Responsables d’instituts
 affaires concernant l’institut qui ne sont déléguées à aucun autre organe.
 3 Les statuts règlent les modalités de détail.
 
-5. Plan de développement, financement, rapports
+5. Plan de développement, pilotage et financement [Teneur du 3. 6. 2010]
 Art. 45
-Plan de développement
-1 Le plan de développement de la Haute école pédagogique relève à la fois de la compétence du canton
+Principe [Teneur du 3. 6. 2010]
+1 Le plan de développement, le pilotage et le financement relèvent à la fois de la compétence du canton
 
-et de celle de la Haute école pédagogique.
-2 Il fixe les objectifs prioritaires à moyen et à long terme et les domaines spécialisés dont il faut
+et de celle de la Haute école pédagogique. [Teneur du 3. 6. 2010]
+2 Les éventuelles consignes de la Confédération, les consignes des organes intercantonaux ainsi que les
 
-développer ou réduire l’importance.
-3 Il comprend
+prestations des institutions affiliées de formation du corps enseignant doivent être prises en compte.
+[Teneur du 3. 6. 2010]
+3 Le pilotage est effectué au moyen du mandat de prestations du Conseil-exécutif. [Teneur du 3. 6. 2010]
+4 ... [Abrogé le 3. 6. 2010]
+5 ... [Abrogé le 3. 6. 2010]
+
+Art. 46 [Teneur du 3. 6. 2010]
+Mandat de prestations du Conseil-exécutif
+1 Le Conseil-exécutif arrête périodiquement, en règle générale pour une durée de quatre ans, le mandat
+
+de prestations pour la Haute école pédagogique.
+2 Le mandat de prestations définit
 
 a
 
-les objectifs et les directives,
+les objectifs stratégiques de la Haute école pédagogique,
 
 b
 
-le contrat de prestations,
+l'étendue de l'enseignement,
 
 c
 
-le plan intégré «mission-financement» et la planification des capacités.
+les valeurs financières de référence concernant la fourniture des prestations, sous réserve
+d'approbation du budget par le Grand Conseil.
 
-4 Il est élaboré selon le principe de la planification continue.
-5 Il tient compte des prestations des institutions affiliées de formation du corps enseignant.
+3 Il tient compte des objectifs stratégiques fixés par le canton pour les autres champs d'activités publics,
 
-Art. 46
-Objectifs et directives, contrat de prestations
-1 Le Conseil-exécutif définit des objectifs et des directives.
-2 Sur la base des objectifs et des directives du Conseil-exécutif, la Direction de l’instruction publique
+notamment pour la promotion de l'économie.
+4 La Direction de l'instruction publique peut pour certains domaines, notamment en matière de formation
 
-conclut un contrat de prestations avec la Haute école pédagogique.
-Art. 47
+continue, de recherche et de développement, confier périodiquement un mandat de prestations explicitant
+celui du Conseil-exécutif.
+Art. 47 [Teneur du 3. 6. 2010]
 Rapports
-La Haute école pédagogique rédige à l’intention de la Direction de l’instruction publique son rapport de
-gestion annuel et périodiquement un rapport sur la mise en oeuvre du contrat de prestations.
-Art. 48
-Législation sur les finances
-Les finances de la Haute école pédagogique sont régies par la législation sur le pilotage des finances et
-des prestations, sauf dispositions particulières de la présente loi.
-Art. 49
+1 La Haute école pédagogique présente à la Direction de l'instruction publique
 
-Compte spécial
-1 La Haute école pédagogique tient un compte spécial.
-2 Le Grand Conseil déclare le plan intégré «mission-financement» obligatoire pour une ou plusieurs
+a
 
-années.
-3 Un gain ou une perte sont reportés sur l’exercice suivant.
+le rapport de gestion annuel (priorités de l'exercice, comptes annuels, rapport de l'organe de
+révision),
 
-Art. 50
-Compétences en matière d’autorisation de dépenses
-1 Le Conseil-exécutif octroie les moyens nécessaires à l’exploitation de la Haute école pédagogique.
-2 Il peut déléguer totalement ou partiellement cette compétence à la Haute école pédagogique.
-3 Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
+b
+
+périodiquement le rapport intermédiaire sur l'état d'exécution du mandat de prestations du
+Conseil-exécutif,
+
+c
+
+le rapport sur l'exécution du mandat de prestations au cours de l'année précédant la fin du
+mandat de prestations du Conseil-exécutif.
+
+2 Le rapport intermédiaire périodique sur l'état d'accomplissement du mandat de prestations du Conseil-
+
+exécutif n'est pas public.
+Art. 48 [Teneur du 3. 6. 2010]
+Controlling
+1 La Direction de l'instruction publique effectue le controlling.
+2 Elle évalue les rapports annuels et périodiques de la Haute école pédagogique et porte les résultats de
+
+cette évaluation à la connaissance du Conseil-exécutif.
+3 Elle présente un rapport à la Haute école pédagogique sur les résultats de l'évaluation et propose si
+
+nécessaire des mesures afin d'améliorer l'exécution du mandat. Les mesures relevant du droit de la
+surveillance sont réservées.
+Art. 49 [Teneur du 3. 6. 2010]
+Financement
+1 Le canton accorde une subvention à la Haute école pédagogique sur la base du mandat de prestations
+
+arrêté par le Conseil-exécutif. Cette subvention est une indemnité au sens de la législation sur les
+subventions cantonales.
+2 Avec la subvention cantonale, les prestations fournies par la Haute école pédagogique en matière
+
+d'enseignement, de recherche et de développement et de services sont indemnisées forfaitairement.
+3 La fixation du montant de la subvention cantonale pour l'exécution du mandat de prestations du Conseil-
+
+exécutif tient compte en particulier des grandeurs de comparaison intercantonales et de la situation
+financière générale de la Haute école pédagogique et du canton.
+4 La Haute école pédagogique cherche d'autres sources de financement.
+
+Art. 50 [Teneur du 3. 6. 2010]
+Reddition des comptes
+1 La reddition des comptes de la Haute école pédagogique répond à des standards établis.
+2 La Haute école pédagogique tient sa propre comptabilité.
+3 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
+
+Art. 50a [Introduit le 3. 6. 2010]
+Trésorerie
+Le canton peut gérer les ressources financières de la Haute école pédagogique.
+Art. 50b [Introduit le 3. 6. 2010]
+Examen et approbation des comptes
+1 Le Contrôle des finances du canton de Berne est l'organe de révision.
+2 Il examine les comptes de la Haute école pédagogique et évalue le risque financier pour le canton.
+3 Le Conseil-exécutif approuve les comptes de la Haute école pédagogique.
+
+Art. 50c [Introduit le 3. 6. 2010]
+Immeubles
+1 Le canton est propriétaire ou locataire des immeubles utilisés par la Haute école pédagogique.
+2 Il met en temps utile à la disposition de la Haute école pédagogique les immeubles dont elle a besoin.
+3 La Haute école pédagogique peut être propriétaire des immeubles qui lui ont été légués ou donnés.
+4 Dans le cadre de l'exécution de mandats de tiers, elle peut louer des immeubles pour une durée limitée
+
+à la charge des moyens correspondants.
+
+5 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 
 Art. 51
 Gestion des postes
@@ -829,7 +887,6 @@ dispensés à des tiers
 1 La Haute école pédagogique prélève des émoluments auprès des tiers à qui elle fournit des prestations
 
 de services ou dispense des cours de formation continue.
-
 2 Les émoluments pour les prestations de services fournies à des tiers et les cours de formation continue
 
 dispensés à des tiers couvrent l'ensemble des coûts.
@@ -872,37 +929,21 @@ de leurs taxes d’études, qu’ils versent en plus de celles-ci.
 
 taxe pour certaines catégories de personnel de la Haute école pédagogique.
 Art. 58
-Contributions de tiers
-1 Sont considérés comme contributions de tiers notamment
-
-a
-
-les recettes provenant de projets de recherche et de développement et des prestations de
-services,
-
-b
-
-les fonds alloués par des tiers,
-
-c
-
-les recettes provenant de droits de la propriété immatérielle acquis dans le cadre de
-l’engagement de collaborateurs ou de collaboratrices à la Haute école pédagogique.
-
-2 Les contributions de tiers font partie du patrimoine de la Haute école pédagogique, que celle-ci gère
-
-dans le cadre d’une comptabilité propre. Les frais liés à l’administration de ces contributions sont couverts
-en premier lieu par les intérêts qu’elles rapportent.
-Art. 59
+... [Abrogé le 3. 6. 2010]
+Art. 59 [Teneur du 3. 6. 2010]
 Legs et fondations non autonomes
-1 Les legs et les fondations non autonomes au sens de la loi du 26 mars 2002 sur le pilotage des finances
+1 Les legs et les fondations non autonomes sont des patrimoines de la Haute école pédagogique sans
 
-et des prestations (LFP) [RSB 620.0], dont bénéficie la Haute école pédagogique, font partie intégrante de
-son patrimoine.
-2 Il appartient au recteur ou à la rectrice d’accepter les legs et les fondations qui sont à l’avantage de la
+personnalité juridique que des particuliers lui ont cédés, volontairement et pour une affectation déterminée.
+2 Il appartient au recteur ou à la rectrice d'accepter ces legs et fondations.
+3 La Direction de l'instruction publique peut, sur proposition du recteur ou de la rectrice, joindre à d'autres
 
-Haute école pédagogique.
+legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les legs ou
+les fondations non autonomes qui n'ont plus d'objet ou dont le but ne peut plus être convenablement
+poursuivi.
+4 Elle peut, sur proposition du recteur ou de la rectrice, modifier ou compléter l'affectation de legs ou le but
 
+de fondations non autonomes lorsqu'il est impossible de procéder à une fusion conformément à l'alinéa 3.
 6. Autorités cantonales
 Art. 60 [Teneur du 3. 6. 2010]
 Grand Conseil
@@ -931,35 +972,36 @@ c
 
 d
 
-prend connaissance du rapport sur la mise en oeuvre du contrat de prestations de la Haute école
-pédagogique.
+arrête la subvention cantonale annuelle accordée à la Haute école pédagogique. [Teneur du 3. 6.
+2010]
 
-2 Il règle par voie d'ordonnance en particulier
+2 Il peut déléguer par voie d'ordonnance la compétence visée à l'alinéa 1, lettre d à la Direction de
+
+l'instruction publique. [Teneur du 3. 6. 2010]
+3 Il accomplit les autres tâches qui lui sont assignées par la législation sur la Haute école pédagogique.
+4 ... [Abrogé le 3. 6. 2010]
+
+Art. 61a [Introduit le 3. 6. 2010]
+Dispositions d'exécution
+1 Le Conseil-exécutif édicte les dispositions d'exécution.
+2 Il édicte notamment les dispositions concernant
 
 a
 
-le plan de développement, le financement et la comptabilité,
+le plan de développement, le pilotage et le financement,
 
 b
 
-les taxes et les émoluments,
+les principes applicables à l'assurance et au développement de la qualité,
 
 c
 
-la rétribution des membres du conseil de l'école,
+l'engagement et la prévoyance professionnelle des collaborateurs et collaboratrices,
 
 d
 
-l'admission et les restrictions d'admission,
+l'indemnisation des membres du conseil de l'école.
 
-e
-
-l'administration de la Haute école pédagogique.
-
-3 Il accomplit les autres tâches qui lui sont assignées par la législation sur la Haute école pédagogique.
-4 Il peut déléguer, en partie ou en totalité, à la Direction de l'instruction publique ou au conseil de la Haute
-
-école pédagogique, les compétences visées à l'alinéa 2, lettres a, b, d et e et à l'alinéa 3.
 Art. 62
 Direction de l'instruction publique
 1 La Direction de l'instruction publique exerce la surveillance directe sur la Haute école pédagogique. La
@@ -994,7 +1036,6 @@ autorité cantonale ou fédérale. [Ancien alinéa 2]
 7. Procédure, voies de droit, disposition pénale et droit disciplinaire
 Art. 63
 Procédure
-
 La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] est applicable
 si la présente loi ne fixe pas de dispositions particulières.
 Art. 64
@@ -1071,6 +1112,7 @@ de la Haute école pédagogique et de la Direction de l’instruction publique, 
 mise en oeuvre de l’accord sur les prestations et de son appréciation quant aux risques financiers pour le
 canton.
 Art. 71 [Teneur du 3. 6. 2010]
+
 Dispositions applicables
 1 Les dispositions des articles 25 à 27a et 30 à 31a sont applicables aux prestations convenues avec les
 
@@ -1124,7 +1166,6 @@ Transfert de droits et d’obligations
 Tous les droits dont jouissent le canton et l’Université de Berne et toutes les obligations qu’ils ont
 contractées pour leurs activités dans le domaine de la formation du corps enseignant jusqu’au 31 août
 2005 sont transférés à la Haute école pédagogique à partir du 1er septembre 2005.
-
 Art. 76
 Personnel
 1 Les rapports de service du personnel en exercice dans les institutions de formation du corps enseignant
@@ -1204,6 +1245,7 @@ Les actes législatifs suivants sont abrogés:
 2. loi du 17 avril 1966 sur la formation du personnel enseignant (RSB 430.210.1),
 3. décret du 17 novembre 1998 sur la durée des formations de base du personnel enseignant
 (DDFPE) (RSB 430.210.11),
+
 4. décret du 23 novembre 2000 sur la formation du personnel enseignant germanophone (DFPE)
 (RSB 430.210.13),
 5. décret du 4 février 1980 sur la formation du personnel enseignant secondaire de la partie de
@@ -1240,21 +1282,31 @@ Modifications
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 2.4.2008 L
-
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 3.6.2010 L
-ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010] et le
-1. 8. 2011
+ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010] , le 1.
+8. 2011 et le 1. 1. 2014
 ACE no 901/2011 (ROB 11–52)
 La modification de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP)
 arrêtée au chiffre II.2. de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme
 suit:
+
 1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
 Articles 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37, alinéa 1, lettre c, 39, alinéa 1, lettre k, 53, 54,
 55, 55a, 56, 60, 62, 66, 71.
 2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
 arrêté séparé.
+ACE no 1455 du 30.10.2013 (ROB 13–93)
+1. Toutes les dispositions de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise et de la
+loi du 8 septembre 2004 sur la Haute école pédagogique germanophone modifiées au chiffre II
+de la modification du 3 juin 2010 de la loi sur l'Université qui ne sont pas encore en vigueur
+entrent en vigueur le 1er janvier 2014.
+2. La date du passage de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone au nouveau mode de financement tel qu'il est prévu au chiffre 4 des dispositions
+transitoires est fixée au 1er janvier 2014.
+3. Les bilans d'ouverture de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone visés au chiffre 5 des dispositions transitoires seront arrêtés par le Conseilexécutif au printemps ou à l'été 2014.
 21.3.2012 L
 ROB 12–61 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2013

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/113641/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -516,7 +516,8 @@ erlässt das Statut,
 
 b
 
-erlässt die Reglemente, welche die Pädagogische Hochschule als Gesamtheit betreffen,
+erlässt die Reglemente über Bereiche, welche die Pädagogische Hochschule als Gesamtheit
+betreffen, insbesondere über die Finanzen und die Organisation, [Fassung vom 3. 6. 2010]
 
 c
 
@@ -532,37 +533,35 @@ beschliesst das Leitbild,
 
 f
 
-erarbeitet zusammen mit der Erziehungsdirektion die Ziele und Vorgaben zuhanden des
-Regierungsrates,
+ist gegenüber dem Regierungsrat für die Erfüllung des Leistungsauftrags verantwortlich,
+[Fassung vom 3. 6. 2010]
 
 g
 
-beschliesst auf Grund der Ziele und Vorgaben des Regierungsrates die Strategie der
-Pädagogischen Hochschule,
+beschliesst aufgrund des Leistungsauftrags des Regierungsrates die Strategie der
+Pädagogischen Hochschule, [Fassung vom 3. 6. 2010]
 
 h
 
-schliesst mit der Erziehungsdirektion die Leistungsvereinbarung ab,
+beschliesst den Mehrjahresplan der Pädagogischen Hochschule, [Fassung vom 3. 6. 2010]
 
 i
 
-beschliesst den Aufgaben- und Finanzplan der Pädagogischen Hochschule im Rahmen der
-kantonalen Vorgaben,
+beschliesst den Geschäftsbericht, [Fassung vom 3. 6. 2010]
 
 k
 
-verabschiedet den Geschäftsbericht zuhanden der Erziehungsdirektion,
+beschliesst die weiteren Berichte gemäss Artikel 47, [Fassung vom 3. 6. 2010]
 
 l
 
 entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten, [Fassung vom
 3. 6. 2010]
 
-m ist der Erziehungsdirektion gegenüber für die Einhaltung des Budgets verantwortlich,
+m ... [Aufgehoben am 3. 6. 2010]
 n
 
-verabschiedet den Bericht über die Umsetzung der Leistungsvereinbarung zuhanden der
-Erziehungsdirektion,
+... [Aufgehoben am 3. 6. 2010]
 
 o
 
@@ -607,7 +606,6 @@ Stellung
 vor.
 Art. 39
 Zuständigkeit
-
 1 Die Rektorin oder der Rektor
 
 a
@@ -628,7 +626,7 @@ beschliesst auf Antrag der Schulleitung über die Zuteilung der kantonalen Forsc
 
 e
 
-führt den Finanzhaushalt und verwaltet das Vermögen der Pädagogischen Hochschule,
+führt den Finanzhaushalt der Pädagogischen Hochschule, [Fassung vom 3. 6. 2010]
 
 f
 
@@ -702,7 +700,6 @@ Zusammensetzung und Wahl
 sind.
 2 Der Schulrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten der Rekurskommission.
 3 Die Amtsdauer beträgt zwei Jahre. Zweimalige Wiederwahl ist möglich.
-
 4 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 4.3 Institute
@@ -719,59 +716,128 @@ gegen aussen vertritt.
 allen Angelegenheiten, die das Institut betreffen und keinem andern Organ übertragen sind.
 3 Das Statut regelt das Nähere.
 
-5. Planung, Finanzierung, Berichterstattung
-Art. 45
-Hochschulplanung
-1 Die Hochschulplanung ist eine gemeinsame Aufgabe von Kanton und Pädagogischer Hochschule.
-2 Sie bestimmt die mittel- und langfristigen Schwerpunkte, Aufbau- und Abbaugebiete.
-3 Sie umfasst
+5. Planung, Steuerung und Finanzierung [Fassung vom 3. 6. 2010]
+Art. 45 [Fassung vom 3. 6. 2010]
+Grundsatz
+1 Die Planung, Steuerung und Finanzierung ist eine gemeinsame Aufgabe von Kanton und Pädagogischer
+
+Hochschule.
+2 Allfällige Vorgaben des Bundes, Vorgaben der interkantonalen Organe sowie die Leistungen der
+
+angegliederten Lehrerbildungsinstitutionen sind zu berücksichtigen.
+3 Die Steuerung erfolgt durch Leistungsauftrag des Regierungsrates.
+
+Art. 46 [Fassung vom 3. 6. 2010]
+Leistungsauftrag des Regierungsrates
+1 Der Regierungsrat beschliesst periodisch den Leistungsauftrag für die Pädagogische Hochschule. Der
+
+Leistungsauftrag wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
+2 Der Leistungsauftrag bestimmt
 
 a
 
-die Ziele und Vorgaben,
+die Ziele für die Pädagogische Hochschule,
 
 b
 
-die Leistungsvereinbarung,
+den Umfang des Lehrangebotes,
 
 c
 
-die Aufgaben-, Finanz- und Kapazitätsplanung.
+die finanziellen Eckwerte für die Leistungserbringung, unter Vorbehalt der Genehmigung des
+Voranschlags durch den Grossen Rat.
 
-4 Sie erfolgt nach dem Grundsatz der rollenden Planung.
-5 Bei der Hochschulplanung werden die Leistungen der angegliederten Lehrerbildungsinstitutionen
+3 Er berücksichtigt die strategischen Zielsetzungen des Kantons in den anderen öffentlichen
 
-berücksichtigt.
-Art. 46
-Ziele und Vorgaben, Leistungsvereinbarung
-1 Der Regierungsrat beschliesst Ziele und Vorgaben.
-2 Die Erziehungsdirektion schliesst auf Grund der Ziele und Vorgaben des Regierungsrates mit der
+Aufgabenbereichen, namentlich in der Wirtschaftsförderung.
+4 Die Erziehungsdirektion kann für bestimmte Bereiche, insbesondere für die Bereiche Weiterbildung
 
-Pädagogischen Hochschule die Leistungsvereinbarung ab.
-Art. 47
-Berichterstattung
-Die Pädagogische Hochschule erstellt zuhanden der Erziehungsdirektion jährlich den Geschäftsbericht
-und periodisch den Bericht über die Umsetzung der Leistungsvereinbarung.
-Art. 48
-Finanzrecht
-Für den Finanzhaushalt der Pädagogischen Hochschule gilt die Gesetzgebung über die Steuerung von
-Finanzen und Leistungen, soweit dieses Gesetz keine besonderen Vorschriften enthält.
-Art. 49
-Besondere Rechnung
-1 Die Pädagogische Hochschule führt eine Besondere Rechnung.
-2 Der Grosse Rat erklärt den Aufgaben- und Finanzplan für ein oder mehr Jahre für verbindlich.
-3 Gewinn oder Verlust werden auf das folgende Rechnungsjahr übertragen.
+sowie Forschung und Entwicklung, periodisch einen Leistungsauftrag erteilen, welcher denjenigen des
+Regierungsrats konkretisiert.
+Art. 47 [Fassung vom 3. 6. 2010]
+1 Die Pädagogische Hochschule legt der Erziehungsdirektion vor:
 
-Art. 50
-Ausgabenbefugnisse
-1 Der Regierungsrat bewilligt die für den Betrieb der Pädagogischen Hochschule notwendigen Mittel.
-2 Er kann diese Befugnis ganz oder teilweise der Pädagogischen Hochschule übertragen.
-3 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
+a
+
+jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung, Bericht der
+Revisionsstelle),
+
+b
+
+periodisch den Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags des
+Regierungsrates,
+
+c
+
+im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbericht über dessen
+Erfüllung.
+
+2 Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags ist nicht öffentlich.
+
+Art. 48 [Fassung vom 3. 6. 2010]
+Controlling
+
+1 Die Erziehungsdirektion führt das Controlling durch.
+2 Sie beurteilt die jährliche und periodische Berichterstattung der Pädagogischen Hochschule und bringt
+
+dem Regierungsrat die Ergebnisse der Beurteilung zur Kenntnis.
+3 Sie erstattet der Pädagogischen Hochschule Bericht über das Ergebnis der Beurteilung und schlägt
+
+gegebenenfalls Massnahmen zur Verbesserung der Auftragserfüllung vor. Aufsichtsrechtliche
+Massnahmen bleiben vorbehalten.
+Art. 49 [Fassung vom 3. 6. 2010]
+Finanzierung
+1 Der Kanton leistet der Pädagogischen Hochschule einen Beitrag auf der Grundlage des vom
+
+Regierungsrat beschlossenen Leistungsauftrags. Die Beiträge sind Abgeltungen im Sinne der
+Staatsbeitragsgesetzgebung.
+2 Mit dem Kantonsbeitrag wird die Leistungserbringung der Pädagogischen Hochschule in Lehre,
+
+Forschung und Entwicklung sowie Dienstleistung pauschal abgegolten.
+3 Bei der Festlegung des Kantonsbeitrags für die Erfüllung des Leistungsauftrags des Regierungsrates
+
+werden insbesondere die interkantonalen Vergleichsgrössen, die allgemeine Finanzsituation der
+Pädagogischen Hochschule sowie jene des Kantons berücksichtigt.
+4 Die Pädagogische Hochschule erschliesst weitere Finanzierungsquellen.
+
+Art. 50 [Fassung vom 3. 6. 2010]
+Rechnungslegung
+1 Die Rechnungslegung der Pädagogischen Hochschule richtet sich nach allgemein anerkannten
+
+Standards.
+2 Die Pädagogische Hochschule führt eine eigene Rechnung.
+3 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Art. 50a [Eingefügt am 3. 6. 2010]
+Tresorerie
+Die Verwaltung der finanziellen Mittel der Pädagogischen Hochschule kann durch den Kanton erfolgen.
+Art. 50b [Eingefügt am 3. 6. 2010]
+Prüfung und Genehmigung der Rechnung
+1 Die Finanzkontrolle des Kantons ist die Revisionsstelle.
+2 Sie prüft die Rechnung der Pädagogischen Hochschule und beurteilt das finanzielle Risiko für den
+
+Kanton.
+3 Der Regierungsrat genehmigt die Rechnung der Pädagogischen Hochschule.
+
+Art. 50c [Eingefügt am 3. 6. 2010]
+Liegenschaften
+1 Der Kanton ist Eigentümer oder Mieter der Liegenschaften, die durch die Pädagogische Hochschule
+
+benutzt werden.
+2 Er stellt die Liegenschaften rechtzeitig und bedürfnisgerecht zur Verfügung.
+3 Die Pädagogische Hochschule kann Eigentümerin von Liegenschaften sein, die ihr durch Legate oder
+
+Schenkungen übertragen worden sind.
+4 Sie kann für die Erfüllung von Aufträgen Dritter und zu Lasten der entsprechenden Mittel ein befristetes
+
+Mietverhältnis begründen.
+5 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Art. 51
 Stellenbewirtschaftung
 Die Pädagogische Hochschule bewirtschaftet die Stellen ihrer Mitarbeiterinnen und Mitarbeiter im
 Rahmen der verfügbaren Mittel nach eigenem System.
+
 Art. 52
 Hochschulvereinbarungen
 Der Regierungsrat schliesst mit anderen Kantonen Vereinbarungen über Hochschulbeiträge ab.
@@ -786,9 +852,7 @@ Vorbereitungskursen für Grundausbildungen Gebühren von den Studierenden.
 3 Die Studiengebühren für die Vorbereitungskurse decken höchstens 50 Prozent der gesamten Kosten.
 
 [Fassung vom 27. 3. 2007]
-4 Die Prüfungsgebühren betragen 150 bis 500 Franken. [Die Absätze 4 und 5 entsprechen den bisherigen
-
-Absätzen 3 und 4]
+4 Die Prüfungsgebühren betragen 150 bis 500 Franken. [Entspricht dem bisherigen Absatz 3]
 5 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der
 
 Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003 (FHV [BSG 439.21]) übernimmt,
@@ -821,7 +885,6 @@ gesamten Kosten.
 der Erziehungsdirektion oder dem Schulrat übertragen. [Fassung vom 3. 6. 2010]
 Art. 55a [Eingefügt am 3. 6. 2010]
 Auskultantengebühren
-
 1 Die Pädagogische Hochschule erhebt für Auskultantinnen und Auskultanten Gebühren. Die Gebühren
 
 betragen höchstens 150 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester.
@@ -839,6 +902,7 @@ oder Dritter.
 3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann einzelne Kategorien von
 
 Nachfragenden von der Gebührenpflicht ausschliessen. Er kann diese Befugnisse ganz oder teilweise der
+
 Erziehungsdirektion oder dem Schulrat übertragen. [Fassung vom 3. 6. 2010]
 Art. 57
 Abgabe für soziale und kulturelle Einrichtungen
@@ -853,34 +917,21 @@ Prozent der Studiengebühren.
 
 von Mitarbeiterinnen und Mitarbeitern reduzieren.
 Art. 58
-Drittmittel
-1 Als Drittmittel gelten namentlich
+... [Aufgehoben am 3. 6. 2010]
+Art. 59 [Fassung vom 3. 6. 2010]
+1 Legate und unselbstständige Stiftungen, die Private der Pädagogischen Hochschule freiwillig für einen
 
-a
+bestimmten Verwendungszweck übertragen, sind deren Vermögen ohne eigene Rechtspersönlichkeit.
+2 Die Rektorin oder der Rektor ist für die Annahme zuständig.
+3 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt oder nicht mehr sachgerecht
 
-die Erträge aus Forschungs- und Entwicklungsprojekten sowie aus Dienstleistungen,
+verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Rektorin oder des Rektors mit
+anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt
+werden.
+4 Die Erziehungsdirektion kann auf Antrag der Rektorin oder des Rektors in den Fällen von Absatz 3 die
 
-b
-
-die Beiträge von Dritten,
-
-c
-
-die Erträge aus der Verwertung von Immaterialgüterrechten, die im Rahmen der Anstellung von
-Mitarbeiterinnen oder Mitarbeitern an der Pädagogischen Hochschule entstanden sind.
-
-2 Drittmittel sind Vermögen der Pädagogischen Hochschule, die diese im Rahmen einer eigenen
-
-selbstständigen Rechnung bewirtschaftet. Die damit verbundenen Verwaltungsaufwendungen sind vorab
-aus den Zinserträgen der Drittmittel zu finanzieren.
-Art. 59
-Legate und unselbstständige Stiftungen
-1 Legate und unselbstständige Stiftungen im Sinne des Gesetzes vom 26. März 2002 über die Steuerung
-
-von Finanzen und Leistungen (FLG [BSG 620.0]), welche die Pädagogische Hochschule begünstigen,
-gehören zu deren Vermögen.
-2 Zuständig für die Annahme von begünstigenden Legaten und Stiftungen ist die Rektorin oder der Rektor.
-
+Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine
+Zusammenlegung nach Absatz 3 nicht möglich ist.
 6. Kantonale Behörden
 Art. 60 [Fassung vom 3. 6. 2010]
 Grosser Rat
@@ -888,10 +939,9 @@ Grosser Rat
 2 Er nimmt Kenntnis vom Geschäftsbericht der Pädagogischen Hochschule und erfüllt die weiteren
 
 Aufgaben, die ihm durch dieses Gesetz übertragen sind.
-3 Er entscheidet über die Angliederung von Lehrerbildungsinstitutionenmit privater Trägerschaft.
+3 Er entscheidet über die Angliederung von Lehrerbildungsinstitutionen mit privater Trägerschaft.
 
 Art. 61
-
 Regierungsrat
 1 Der Regierungsrat
 
@@ -910,37 +960,39 @@ c
 
 d
 
-nimmt den Bericht über die Umsetzung der Leistungsvereinbarung der Pädagogischen
-Hochschule zur Kenntnis.
+beschliesst den jährlichen Kantonsbeitrag an die Pädagogische Hochschule. [Fassung vom 3. 6.
+2010]
 
-2 Er regelt durch Verordnung insbesondere
+2 Er kann die Befugnis gemäss Absatz 1 Buchstabe d durch Verordnung an die Erziehungsdirektion
 
-a
-
-die Planung, Finanzierung und Rechnungsführung,
-
-b
-
-die Gebühren,
-
-c
-
-die Entschädigung der Mitglieder des Schulrates,
-
-d
-
-die Zulassung und die Zulassungsbeschränkungen,
-
-e
-
-die Verwaltung der Pädagogischen Hochschule.
-
+übertragen. [Fassung vom 3. 6. 2010]
 3 Er erfüllt die weiteren Aufgaben, die ihm durch die Gesetzgebung über die Pädagogische Hochschule
 
 übertragen sind.
-4 Er kann die Befugnisse nach Absatz 2 Buchstaben a, b, d und e sowie Absatz 3 ganz oder teilweise an
+4 ... [Aufgehoben am 3. 6. 2010]
 
-die Erziehungsdirektion oder den Schulrat der Pädagogischen Hochschule delegieren.
+Art. 61a [Eingefügt am 3. 6. 2010]
+
+Ausführungsbestimmungen
+1 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+2 Er erlässt insbesondere Bestimmungen über
+
+a
+
+die Planung, Steuerung und Finanzierung,
+
+b
+
+Grundzüge der Qualitätssicherung und -entwicklung,
+
+c
+
+die Anstellung und die berufliche Vorsorge der Mitarbeiterinnen und Mitarbeiter,
+
+d
+
+die Entschädigung der Mitglieder des Schulrats.
+
 Art. 62
 Erziehungsdirektion
 1 Die Erziehungsdirektion übt die direkte Aufsicht über die Pädagogische Hochschule aus. Die
@@ -986,7 +1038,6 @@ Beschwerde bei der Erziehungsdirektion erhoben werden.
 2 Gegen Verfügungen anderer Organe der Pädagogischen Hochschule, die in Anwendung dieses
 
 Gesetzes ergehen, kann Beschwerde bei der Rekurskommission der Pädagogischen Hochschule erhoben
-
 werden.
 3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
@@ -999,6 +1050,7 @@ Wer behauptet, Inhaberin oder Inhaber eines Diploms, eines Zertifikats oder eine
 Artikel 3 zu sein, ohne die erforderlichen Prüfungen bestanden zu haben, wird mit Busse bestraft.
 Art. 66 [Fassung vom 3. 6. 2010]
 Disziplinarrecht
+
 1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat durch Verordnung
 
 das Disziplinarrecht der Pädagogischen Hochschule.
@@ -1050,7 +1102,6 @@ mehrjährigen Vertrags geregelt.
 
 Pädagogischen Hochschule abgeschlossen.
 3 Er wird von der Erziehungsdirektion genehmigt.
-
 4 Die angegliederte Lehrerbildungsinstitution erstellt zuhanden der Pädagogischen Hochschule und der
 
 Erziehungsdirektion jährlich den Geschäftsbericht und periodisch den Bericht über die Umsetzung des
@@ -1064,6 +1115,7 @@ Bestimmungen der Artikel 25 bis 27a und 30 bis 31a. Die Bestimmungen der Artikel
 2 Folgende Erlasse und Vorgaben des Schulrates gelten für die vereinbarten Leistungen der
 
 angegliederten Lehrerbildungsinstitutionen:
+
 a
 
 Reglemente über Bereiche, welche die Pädagogische Hochschule als Gesamtheit betreffen,
@@ -1118,7 +1170,6 @@ Personal
 3 Die Pädagogische Hochschule strebt an, die in der Lehrerinnen- und Lehrerbildung bis 31. August 2005
 
 bestehenden Dienstverhältnisse zu übernehmen.
-
 Art. 77
 Regierungsrat
 1 Der Regierungsrat ernennt einen Gründungsschulrat sowie eine Gründungsrektorin oder einen
@@ -1183,10 +1234,8 @@ Universität, BSG 436.11; BAG 11–11]:
 5. Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum interkantonalen
 Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern,
 Jura und Neuenburg (HEP-BEJUNE [BSG 439.28]):
-
 Art. 82
 Aufhebung von Erlassen
-
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 9. Mai 1995 über die Lehrerinnen- und Lehrerbildung (LLBG) (BSG 430.210.1),
 2. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen (BSG 430.210.1),
@@ -1196,6 +1245,7 @@ Lehrerbildung (LLBDD) (BSG 430.210.11),
 (LLBD) (BSG 430.210.13),
 5. Dekret vom 4. Februar 1980 über die Ausbildung von Sekundarlehrern im deutschsprachigen Teil
 des Kantons Bern (BSG 430.213.111),
+
 6. Dekret vom 19. November 1969 über die Ausbildung von Sekundarlehrern und -lehrerinnen des
 französischsprachigen Kantonsteils (BSG 430.213.121),
 7. Grossratsbeschluss vom 14. August 1990 über die Grundsätze zur Gesamtkonzeption der
@@ -1232,10 +1282,9 @@ Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 3.6.2010 G
-über die Universität, BAG 11–11 (II.), in Kraft am 1. 2. 2011 bzw. 1. 8. 2011
+über die Universität, BAG 11–11 (II.), in Kraft am 1. 2. 2011, 1. 8. 2011 bzw. 1. 1. 2014
 
 RRB Nr. 901/2011 (BAG 11–52)
-
 Die mit Ziffer II. 2. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene Änderung des
 Gesetzes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG) tritt wie
 folgt in Kraft:
@@ -1244,3 +1293,14 @@ Artikel 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37 Absatz 1 Buchstabe c, 39 Absa
 53, 54, 55, 55a, 56, 60, 62, 66, 71.
 2. Die übrigen, nicht bereits in Kraft gesetzten geänderten Bestimmungen des PHG werden zu
 einem späteren Zeitpunkt mit separatem Beschluss in Kraft gesetzt.
+RRB Nr. 1455/2013 (BAG 13–93)
+
+1. Alle nicht in Kraft gesetzten Bestimmungen der mit Ziffer II der Änderung vom 3. Juni 2010 des
+Universitätsgesetzes beschlossenen Änderung des Gesetzes vom 8. September 2004 über die
+deutschsprachige Pädagogische Hochschule treten am 1. Januar 2014 in Kraft.
+2. Der Zeitpunkt des Übergangs zur neuen Finanzierung gemäss Ziffer 4 der
+Übergangsbestimmungen wird für die Berner Fachhochschule und die Pädagogische Hochschule
+auf den 1. Januar 2014 festgelegt.
+3. Die Eröffnungsbilanzen der Berner Fachhochschule und der Pädagogischen Hochschule gemäss
+Ziffer 5 der Übergangsbestimmungen werden vom Regierungsrat im Frühjahr/Sommer 2014
+beschlossen.
