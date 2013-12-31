@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130901-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. September 2013)
+vom 14. Juni 2002 (Stand am 1. Januar 2014)
 
-Das Bundesamt für Kommunikation,
+Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
 (FMG)
 und auf die Artikel 3, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 16a Absatz 3, 20a,
@@ -605,10 +605,10 @@ Satellitennavigationssysteme (RNSS)
 4
 4
 1
-9
+10
 13
 7
-18
+19
 11
 5
 6
@@ -621,8 +621,8 @@ Satellitennavigationssysteme (RNSS)
 3
 4
 3
-8
-10
+9
+11
 1
 
 28
@@ -636,8 +636,8 @@ BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
 BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339),
 Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
 (AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
-26. Nov. 2012 (AS 2012 6565) und Ziff. I der V des BAKOM vom 12. Aug. 2013, in
-Kraft seit 1. Sept. 2013 (AS 2013 2649).
+26. Nov. 2012 (AS 2012 6565), Ziff. I der V des BAKOM vom 12. Aug. 2013
+(AS 2013 2649) und vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4129).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -692,21 +692,21 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+9
 8
-7
-7
+8
 11
 9
 10
-5
-11
-16
+6
+12
+17
 11
 7
 6
 11
-8
-6
+9
+7
 8
 5
 3
