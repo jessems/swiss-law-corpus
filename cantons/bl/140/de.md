@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/13025/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/13031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "pdf"
 ---
@@ -14,56 +14,54 @@ format: "pdf"
 140
 
 Gesetz
-über die Organisation des Regierungsrates und der
-kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
-Vom 6. Juni 1983 1
-GS 28.436 – Vademekum dieses Erlasses
+über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
+Vom 6. Juni 1983 (Stand 1. Januar 2014)
 
-Der Landrat des Kantons Basel-Landschaft beschliesst:
-A.
+Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
-Der Regierungsrat
-
-I.
-
-Stellung und Aufgaben des Regierungsrates
-
-§1
+1 Der Regierungsrat
+1.1 Stellung und Aufgaben des Regierungsrates
+§ 1
 Stellung des Regierungsrates
+1
 Der Regierungsrat ist die leitende und die oberste vollziehende Behörde des
 Kantons.
 2
 Er ist eine Kollegialbehörde und besteht aus 5 Mitgliedern.
-
-1
-
-§2
+§ 2
 Aufgaben im allgemeinen
 1
 Der Regierungsrat erfüllt seine Aufgaben, indem er:
-a. seine Regierungstätigkeit ausübt,
-b. die kantonale Verwaltung leitet,
-c. wichtige Verwaltungshandlungen selbst vornimmt,
-d. in der Verwaltungsrechtspflege tätig ist,
-e. bei der Rechtsetzung des Bundes und des Kantons mitwirkt,
-f. für die Verbindung zwischen den Behörden und der Öffentlichkeit sorgt.
+a.
+seine Regierungstätigkeit ausübt,
+b.
+die kantonale Verwaltung leitet,
+c.
+wichtige Verwaltungshandlungen selbst vornimmt,
+d.
+in der Verwaltungsrechtspflege tätig ist,
+e.
+bei der Rechtsetzung des Bundes und des Kantons mitwirkt,
+f.
+für die Verbindung zwischen den Behörden und der Öffentlichkeit sorgt.
 2
-
-Er handelt dabei im Rahmen von Verfassung und Gesetz sowie unter W ahrung
-der Rechte des Volkes und des Landrates.
-§3
+Er handelt dabei im Rahmen von Verfassung und Gesetz sowie unter Wahrung der Rechte des Volkes und des Landrates.
+§ 3
 Regierungstätigkeit
 1
 Die Regierungstätigkeit im Sinne einer politischen Führungsaufgabe hat den
 Vorrang vor allen anderen Aufgaben des Regierungsrates.
 2
 Der Regierungsrat übt seine Regierungstätigkeit aus, indem er insbesondere:
-a. alle für den Kanton und die Region bedeutsamen Entwicklungen laufend beobachtet und rechtzeitig zweckmässige Vorkehren anordnet,
-1
+a.
+alle für den Kanton und die Region bedeutsamen Entwicklungen laufend
+beobachtet und rechtzeitig zweckmässige Vorkehren anordnet,
 
-In der Volksabstimmung vom 4. Dezember 1983 angenommen.
+1) In der Volksabstimmung vom 4. Dezember 1983 angenommen.
 
-90 - 1.1.2013
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
 
 2
 
@@ -73,9 +71,8 @@ b.
 
 die grundlegenden Ziele und Mittel des staatlichen Handelns in Richtlinien
 periodisch festlegt,
-die Regierungspolitik bestimmt, sie vor dem Parlament vertritt und für deren
-Verwirklichung sorgt,
-die ihm übertragenen W ahlen durchführt,
+die Regierungspolitik bestimmt, sie vor dem Parlament vertritt und für deren Verwirklichung sorgt,
+die ihm übertragenen Wahlen durchführt,
 die staatliche Tätigkeit auf der Regierungsebene koordiniert,
 den Kanton nach innen und aussen vertritt.
 
@@ -84,78 +81,78 @@ d.
 e.
 f.
 
-§4
+§ 4
 Leitung der kantonalen Verwaltung
 1
 Der Regierungsrat stellt die rechtmässige, zweckmässige und leistungsfähige
 Tätigkeit der gesamten kantonalen Verwaltung sicher.
 2
-Er sorgt für die Koordination auf allen Ebenen der kantonalen Verwaltung sowie
-zwischen dieser und anderen Trägern von Verwaltungsaufgaben.
+Er sorgt für die Koordination auf allen Ebenen der kantonalen Verwaltung sowie zwischen dieser und anderen Trägern von Verwaltungsaufgaben.
 3
 Er übt die regelmässige und systematische Aufsicht über die kantonale Verwaltung aus.
-§5
+§ 5
 Verwaltungshandlungen
+1
 Der Regierungsrat entscheidet über alle Geschäfte als Kollegialbehörde. Vorbehalten bleiben abweichende gesetzliche Bestimmungen.
 2
-Überdies kann der Landrat durch Verordnung den Regierungsrat ermächtigen,
-Geschäfte an eine Direktion zu delegieren.
-
-1
-
-§6
+Überdies kann der Landrat durch Verordnung den Regierungsrat ermächtigen, Geschäfte an eine Direktion zu delegieren.
+§ 6
 Rechtspflege
-Der Regierungsrat entscheidet über Beschwerden nach Massgabe der Gesetzgebung.
-§7
-Rechtsetzung
-Der Regierungsrat beteiligt sich an der Rechtsetzung, indem er insbesondere:
-a. das Verfahren zur Erarbeitung von Gesetzesentwürfen leitet,
-b. dem Landrat Verfassungsänderungen, Gesetze, Verordnungen und Beschlüsse vorschlägt,
-c. im Rahmen seiner Befugnisse eigene Verordnungen erlässt,
-d. die Vernehmlassungen an den Bund verfasst.
-§ 7a1
-Anhörung der Gemeinden
-Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen sind.
-
 1
+Der Regierungsrat entscheidet über Beschwerden nach Massgabe der Gesetzgebung.
+§ 7
+Rechtsetzung
+1
+Der Regierungsrat beteiligt sich an der Rechtsetzung, indem er insbesondere:
+a.
+das Verfahren zur Erarbeitung von Gesetzesentwürfen leitet,
+b.
+dem Landrat Verfassungsänderungen, Gesetze, Verordnungen und Beschlüsse vorschlägt,
+c.
+im Rahmen seiner Befugnisse eigene Verordnungen erlässt,
+d.
+die Vernehmlassungen an den Bund verfasst.
+§ 7a *
+Anhörung der Gemeinden
+1
+Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der
+Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen
+sind.
 
-Ergänzung vom 12. Juni 1995 (GS 32.285), in Kraft seit 1. Januar 1996.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
 
 3
 
 140
 
-§8
+§ 8
 Übertragung von Befugnissen an Dienststellen
+1
 Der Regierungsrat kann Befugnisse der Direktionen an ihre Dienststellen abtreten.
-
-II.
-
-Organisation des Regierungsrates
-
-§9
+1.2 Organisation des Regierungsrates
+§ 9
 Amtsperiode
-Die Mitglieder des Regierungsrates werden auf eine Dauer von 4 Jahren jeweils
-gleichzeitig mit den Mitgliedern des Landrates gewählt.
+1
+Die Mitglieder des Regierungsrates werden auf eine Dauer von 4 Jahren jeweils gleichzeitig mit den Mitgliedern des Landrates gewählt.
 § 10
 Verteilung der Direktionen
-Zu Beginn jeder Amtsperiode beschliesst der Regierungsrat über die Verteilung
-der Direktionen und benennt für jeden Direktionsvorsteher einen Stellvertreter.
+1
+Zu Beginn jeder Amtsperiode beschliesst der Regierungsrat über die Verteilung der Direktionen und benennt für jeden Direktionsvorsteher einen Stellvertreter.
 2
 Hat während der Amtsperiode eine Ersatzwahl stattgefunden, entscheidet der
 Regierungsrat erneut über die Verteilung der Direktionen.
 3
-Nach 8 Jahren hat in der Regel ein W echsel der Direktionen stattzufinden.
-1
-
+Nach 8 Jahren hat in der Regel ein Wechsel der Direktionen stattzufinden.
 § 11
 Präsidium
-Der Landrat wählt auf die Dauer eines Jahres den Präsidenten und den Vizepräsidenten des Regierungsrates.
+1
+Der Landrat wählt auf die Dauer eines Jahres den Präsidenten und den Vize präsidenten des Regierungsrates.
 § 12
 Regierungsratspräsident
 1
-Der Regierungsratspräsident leitet die Tätigkeit des Regierungsrates und vertritt
-ihn nach aussen.
+Der Regierungsratspräsident leitet die Tätigkeit des Regierungsrates und vertritt ihn nach aussen.
 2
 Er sorgt dafür, dass die Aufgaben des Regierungsrates rechtzeitig in Angriff
 genommen sowie zweckmässig und sachgerecht erledigt werden.
@@ -167,40 +164,39 @@ Stellvertretung des Regierungsratspräsidenten
 Der Vizepräsident ist der ordentliche Stellvertreter des Regierungsratspräsidenten.
 2
 In Abwesenheit oder bei Verhinderung des Präsidenten und des Vizepräsidenten amtet an ihrer Stelle das amtsälteste anwesende Mitglied des Regierungsrates.
-§ 14
-Mitgliedschaft in der Bundesversammlung
-1
-Der Bundesversammlung darf gleichzeitig nur ein Mitglied des Regierungsrates
-angehören. Ein in den Ständerat gewähltes Mitglied des Regierungsrates hat den
-Vorrang in der Ausübung des eidgenössischen Mandates.
-2
-Entfallen auf mehrere Mitglieder des Regierungsrates gleichzeitig Sitze im
-90 - 1.1.2013
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
 
 4
 
 140
 
-gleichen Rat der Bundesversammlung, so entscheidet das Los. Es wird vom Regierungsratspräsidenten in einer Regierungsratssitzung gezogen.
+§ 14
+Mitgliedschaft in der Bundesversammlung
+1
+Der Bundesversammlung darf gleichzeitig nur 1 Mitglied des Regierungsrates
+angehören. Ein in den Ständerat gewähltes Mitglied des Regierungsrates hat
+den Vorrang in der Ausübung des eidgenössischen Mandates.
+2
+Entfallen auf mehrere Mitglieder des Regierungsrates gleichzeitig Sitze im
+gleichen Rat der Bundesversammlung, so entscheidet das Los. Es wird vom
+Regierungsratspräsidenten in einer Regierungsratssitzung gezogen.
 § 15
 Amtssitz
+1
 Der Amtssitz des Regierungsrates ist Liestal.
-
-III.
-
-Geschäftsgang
-
+1.3 Geschäftsgang
 § 16
 Einberufung der Sitzungen
+1
 Der Regierungsrat tritt in der Regel einmal in der Woche zur ordentlichen Sitzung zusammen. In dringenden Fällen und bei wichtigen umfangreichen Vorlagen kann er sich zu ausserordentlichen Sitzungen versammeln.
 2
 Die Sitzungen werden auf Einladung des Präsidenten oder auf Verlangen von
 wenigstens 2 Mitgliedern einberufen.
 3
-...1
-
-1
-
+... *
 § 17
 Weitere Teilnehmer an den Sitzungen
 1
@@ -210,37 +206,41 @@ führen das Protokoll.
 Der Regierungsrat zieht Beamte und Angestellte bei, wenn er es zu seiner Information als angezeigt erachtet.
 § 18
 Beschlussfähigkeit
-Der Regierungsrat ist beschlussfähig, wenn wenigstens 3 Mitglieder anwesend
-sind.
+1
+Der Regierungsrat ist beschlussfähig, wenn wenigstens 3 Mitglieder anwesend sind.
 § 19
 Beschlussfassung
 1
-Der Regierungsrat entscheidet mit Stimmenmehrheit. Jedes Mitglied stimmt mit.
+Der Regierungsrat entscheidet mit Stimmenmehrheit. Jedes Mitglied stimmt
+mit.
 2
-Bei Abstimmungen und W ahlen gibt im Falle von Stimmengleichheit der Präsident den Stichentscheid.
-§ 20
-Zirkulationsbeschlüsse
-In Fällen von Dringlichkeit kann der Präsident anordnen, dass die Beschlüsse auf
-dem Zirkulationsweg gefasst werden. Jeder dieser Beschlüsse bedarf der Zustimmung von wenigstens 3 Mitgliedern des Regierungsrates.
-§ 21
-Präsidialverfügung
-1
-Ist in dringlichen Fällen das Verfahren des Zirkulationsbeschlusses aus zeitlichen Gründen nicht möglich, entscheidet der Regierungsratspräsident anstelle
-des Regierungsrates.
-1
+Bei Abstimmungen und Wahlen gibt im Falle von Stimmengleichheit der Präsident den Stichentscheid.
 
-Aufgehoben am 10. Februar 2011 (wg. GS 37.1165), mit Wirkung ab 1. Januar 2013.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
 
 5
 
 140
 
+§ 20
+Zirkulationsbeschlüsse
+1
+In Fällen von Dringlichkeit kann der Präsident anordnen, dass die Beschlüsse
+auf dem Zirkulationsweg gefasst werden. Jeder dieser Beschlüsse bedarf der
+Zustimmung von wenigstens 3 Mitgliedern des Regierungsrates.
+§ 21
+Präsidialverfügung
+1
+Ist in dringlichen Fällen das Verfahren des Zirkulationsbeschlusses aus zeitlichen Gründen nicht möglich, entscheidet der Regierungsratspräsident anstelle
+des Regierungsrates.
 2
-
 Seine Entscheide sind dem Regierungsrat nachträglich zur Genehmigung zu
 unterbreiten.
 § 22
 Protokoll
+1
 Das Protokoll hat eine genaue Bezeichnung aller in der Sitzung behandelten
 Geschäfte sowie die Beschlüsse und Verfügungen zu enthalten.
 § 23
@@ -248,14 +248,14 @@ Unterzeichnung und Veröffentlichung der Beschlüsse
 1
 Die Unterschriftsberechtigung wird vom Regierungsrat geregelt.
 2
-Verordnungen, wichtige Beschlüsse und W ahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
+Verordnungen, wichtige Beschlüsse und Wahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
 3
 Die Verordnungen sind überdies in die chronologische Gesetzessammlung
-(GS) aufzunehmen.1
+(GS) aufzunehmen. *
 § 24
 Geschäftsreglement
-Der Regierungsrat erlässt zur Regelung der Einzelheiten des Geschäftsganges
-ein Geschäftsreglement.
+1
+Der Regierungsrat erlässt zur Regelung der Einzelheiten des Geschäftsganges ein Geschäftsreglement.
 § 25
 Inkrafttreten der Erlasse
 1
@@ -265,36 +265,27 @@ Landrat nichts bestimmt worden, so wird er vom Regierungsrat festgesetzt.
 Der Zeitpunkt des Inkrafttretens soll in der Regel nicht früher als 8 Tage nach
 der Veröffentlichung angesetzt werden.
 
-B.
+* Änderungstabellen am Schluss des Erlasses
 
-Die Landeskanzlei und w eitere Stabsstellen des
-Regierungsrates
+GS 28.436
 
-I.
+140
 
-Die Landeskanzlei
+6
+2 Die Landeskanzlei und weitere Stabsstellen des Regierungsrates
+2.1 Die Landeskanzlei
 
 § 26
 Aufgaben
-Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des
-Landrates, die für ihre Bereiche die Aufgaben festlegen.
+1
+Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrates und
+des Landrates, die für ihre Bereiche die Aufgaben festlegen.
 § 27
 Leitung
-Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der
-zweite Landschreiber.
-
 1
-
-Ergänzung vom 21. November 1994 (GS 32.75), in Kraft seit 1. Juli 1995.
-
-90 - 1.1.2013
-
-6
-II.
-
-140
-Weitere Stabsstellen des Regierungsrates
-
+Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der
+2. Landschreiber.
+2.2 Weitere Stabsstellen des Regierungsrates
 § 28
 Besondere Stabsstellen
 1
@@ -304,18 +295,14 @@ derjenigen Direktion, die den engsten Sachbezug aufweist.
 Besondere Stabsstellen können dauernd oder auf Zeit bestellt werden. Sie informieren, beraten und unterstützen den Regierungsrat.
 § 29
 Aussenstehende Berater
+1
 Der Regierungsrat kann Sachkundige beiziehen, die nicht der kantonalen Verwaltung angehören.
 
-C.
-
-Die Direktionen
-
-I.
-
-Grundsätze der Organisation
-
+3 Die Direktionen
+3.1 Grundsätze der Organisation
 § 30
 Verteilung der Aufgaben
+1
 Die Aufgaben der gesamten Verwaltung werden, soweit sie nicht unmittelbar
 vom Regierungsrat oder von der Landeskanzlei wahrgenommen werden, auf 5
 Direktionen verteilt.
@@ -324,303 +311,753 @@ Die Aufgaben sind so zu verteilen, dass sowohl die Sachzusammenhänge gewahrt un
 3
 Eine Dienststelle soll nicht als Kontrollinstanz bei Aufgaben, die sie selbst
 ausgeführt hat, eingesetzt werden.
-4
-Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an
-kantonale Anstalten und Betriebe sowie an öffentlichrechtliche Einrichtungen
-oder Private.
-1
 
-§ 311
-Gliederung der Direktionen
-1
-Die Direktionen werden in Dienststellen gegliedert.
-2
-Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als
-zehn weitere Dienststellen.
-3
-Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden.
-§ 31a 2
-Unterstellungen
-Die Bereiche sowie die Dienststellen, die keinem Bereich zugeordnet sind, sind
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-1
-2
-
-Fassung vom 25. September 2008 (GS 36.874), in Kraft seit 1. Januar 2009.
-Ergänzung vom 25. September 2008 (GS 36.874), in Kraft seit 1. Januar 2009.
+GS 28.436
 
 7
 
 140
 
-der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt.
+4
+
+Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an
+kantonale Anstalten und Betriebe sowie an öffentlichrechtliche Einrichtungen
+oder Private.
+§ 31 *
+Gliederung der Direktionen
+1
+Die Direktionen werden in Dienststellen gegliedert.
 2
-Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin
-oder dem Bereichsleiter unmittelbar unterstellt.
-§ 321
+Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als
+10 weitere Dienststellen.
+3
+Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden.
+§ 31a * Unterstellungen
+1
+Die Bereiche sowie die Dienststellen, die keinem Bereich zugeordnet sind,
+sind der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt.
+2
+Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
+§ 32 *
 Zuständigkeiten
 1
 Der Landrat
-a. bezeichnet die Direktionen,
-b. bestimmt die Dienststellen,
-c. kann innerhalb einer Direktion auf Antrag des Regierungsrats in Kenntnis der
-zugeordneten Dienststellen Bereiche bestimmen.
+a.
+bezeichnet die Direktionen,
+b.
+bestimmt die Dienststellen,
+c.
+kann innerhalb einer Direktion auf Antrag des Regierungsrats in Kenntnis
+der zugeordneten Dienststellen Bereiche bestimmen.
 2
-
 Der Regierungsrat
-a. ordnet die Dienststellen zu,
-b. ordnet bei Direktionen mit Bereichsstruktur die Dienststellen den Bereichen
-zu.
+a.
+ordnet die Dienststellen zu,
+b.
+ordnet bei Direktionen mit Bereichsstruktur die Dienststellen den Bereichen zu.
 3
-Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet die Bereichsleiterinnen und die Bereichsleiter aus dem Kreis der Dienststellenleiterinnen und
-der Dienststellenleiter.
-
-II.
-
-Erfüllung der Aufgaben
-
+Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet die Bereichsleiterinnen und die Bereichsleiter aus dem Kreis der Dienststellenleiterinnen und der Dienststellenleiter.
+3.2 Erfüllung der Aufgaben
 § 33
 Aufgaben der Direktionen
+1
 Jeder Direktionsvorsteher ist für seinen Zuständigkeitsbereich im Rahmen der
 vom Regierungsrat beschlossenen Ziele für die Planung, Durchführung und
-Kontrolle aller Geschäfte sowie für die Koordination mit anderen Direktionen und
-der Landeskanzlei verantwortlich.
-§ 34
-Leitung
-1
-Jeder Vorgesetzte organisiert und leitet die ihm unterstellte Verwaltungseinheit
-nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen
-Verwaltungsführung und den vom Regierungsrat beschlossenen Zielen.
-2
-Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung.
+Kontrolle aller Geschäfte sowie für die Koordination mit anderen Direktionen
+und der Landeskanzlei verantwortlich.
 
-III.
+* Änderungstabellen am Schluss des Erlasses
 
-Stabsstellen der Direktionen
-
-§ 35
-Das Direktionssekretariat
-Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
-2
-Es können ihm auch andere als Stabsaufgaben übertragen werden.
-1
-
-1
-
-Fassung vom 25. September 2008 (GS 36.874), in Kraft seit 1. Januar 2009.
-
-90 - 1.1.2013
-
-8
+GS 28.436
 
 140
 
+8
+
+§ 34
+Leitung
+1
+Jeder Vorgesetzte organisiert und leitet die ihm unterstellte Verwaltungseinheit nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen Verwaltungsführung und den vom Regierungsrat beschlossenen Zielen.
+2
+Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung.
+3.3 Stabsstellen der Direktionen
+§ 35
+Das Direktionssekretariat
+1
+Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
+2
+Es können ihm auch andere als Stabsaufgaben übertragen werden.
 § 36
 Kommissionen
-Soweit ein zwingendes Bedürfnis besteht, können den Direktionen zur Beratung
-in Sachfragen und zur Unterstützung in der Rechtsetzung Kommissionen oder
-Arbeitsgruppen beigegeben werden.
+1
+Soweit ein zwingendes Bedürfnis besteht, können den Direktionen zur Beratung in Sachfragen und zur Unterstützung in der Rechtsetzung Kommissionen
+oder Arbeitsgruppen beigegeben werden.
 2
 Die Kommissionen werden vom Regierungsrat auf Amtsperiode gewählt.
 3
 Die Arbeitsgruppen werden für die Dauer des Auftrages vom Regierungsrat
 oder von einer Direktion bestellt.
-
-1
-
-IV.
-
-Zusammenarbeit in der kantonalen Verwaltung
-
+3.4 Zusammenarbeit in der kantonalen Verwaltung
 § 37
 Mitberichtsverfahren
-Berührt ein Geschäft den Bereich mehrerer Direktionen, muss die federführende
-Direktion vor der Beschlussfassung die Stellungnahmen der beteiligten Direktionen einholen.
+1
+Berührt ein Geschäft den Bereich mehrerer Direktionen, muss die federführende Direktion vor der Beschlussfassung die Stellungnahmen der beteiligten
+Direktionen einholen.
 § 38
 Koordinierende Stellen
-Für die Behandlung koordinationsbedürftiger Geschäfte kann der Regierungsrat,
-dauernd oder auf Zeit, Dienststellen einsetzen oder andere koordinierende
+1
+Für die Behandlung koordinationsbedürftiger Geschäfte kann der Regierungsrat, dauernd oder auf Zeit, Dienststellen einsetzen oder andere koordinierende
 Einrichtungen schaffen, wie insbesondere regelmässige Konferenzen von
 Dienststellen verschiedener Direktionen. In solche Koordinationsstellen können
-auch aussenstehende Sachverständige berufen werden.
+auch aussenstehende Sachverständige berufen werden. *
 
-D.
+4 *
+4.1
 
-Die Bezirksverw altung
+*
 
-I.
+§ 39 *
 
-Die Einteilung des Kantons
+…
 
-§ 391
-Die Verwaltungsbezirke
-Das Kantonsgebiet ist in 5 Verwaltungsbezirke eingeteilt, nämlich in die nach
-ihren Hauptorten benannten Bezirke Arlesheim, Laufen, Liestal, Sissach und
-W aldenburg.
-§ 40
-Amtssitz
-1
-Der Sitz der Bezirksverwaltung befindet sich am Bezirkshauptort.
-2
-Der Regierungsrat kann Teile der Bezirksverwaltung an andere Orte verlegen.
-§ 412
-1
-...3
-1
-2
-3
+* Änderungstabellen am Schluss des Erlasses
 
-Organisation im Einzelnen
+GS 28.436
 
-Fassung vom 19. Oktober 1989 (GS 31.485), in Kraft seit 1. Januar 1994.
-Fassung vom 22. Februar 2001 (GS 34.183), in Kraft seit 1. April 2002.
-Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
+140
 
 9
-2
+§ 40 *
 
-140
-Der Regierungsrat regelt die Organisation der Bezirksschreibereien.
+…
 
-II.1
-§§ 42 - 442
+§ 41 *
 
-III.
+…
 
-Die Bezirksschreibereien
+§ 42 *
 
-§ 45
-Der Kanton ist in die 6 Bezirksschreibereibezirke Arlesheim, Binningen, Laufen,
-Liestal, Sissach und W aldenburg eingeteilt.3
-2
-...4
-3
-Der Landrat bestimmt über die Zuteilung der Gemeinden zu den einzelnen
-Bezirken.
-1
+…
 
-§ 46
-Fähigkeitsausweis
-W ahlvoraussetzung für den Bezirksschreiber, den Bezirksschreiber-Stellvertreter
-und die Urkundsbeamten der Bezirksschreibereien ist der Fähigkeitsausweis zur
-Vornahme öffentlicher Beurkundungen.
-§ 47
-Zuständigkeiten
-Die Bezirksschreibereien besorgen die Notariatsgeschäfte, die Grundbuchführung und die von der Gesetzgebung der kantonalen Verwaltung übertragenen
-Amtshandlungen im Erbschaftswesen. Jede Bezirksschreiberei ist ferner Betreibungs- und Konkursamt.
-2
-Die Zuständigkeit der Bezirksschreiberei erstreckt sich nur auf die im betreffenden Bezirk zu besorgenden Geschäfte.
+§ 43 *
 
-1
+…
 
-E.
+§ 44 *
 
-Schlussbestimmungen
+…
 
+4.3
+
+*
+
+§ 45 *
+
+…
+
+§ 46 *
+
+…
+
+§ 47 *
+
+…
+
+5 Schlussbestimmungen
 § 48
 Verordnungskompetenz
-Der Landrat erlässt die in diesem Gesetz erwähnten Ausführungsbestimmungen.
-Die übrigen Vollzugsbestimmungen erlässt der Regierungsrat.
-§ 495
 1
-2
-3
-4
-5
+Der Landrat erlässt die in diesem Gesetz erwähnten Ausführungsbestimmungen. Die übrigen Vollzugsbestimmungen erlässt der Regierungsrat.
+§ 49 *
 
-Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
-Aufgehoben am 12. März 2009 (GS 37.96), mit Wirkung ab 1. Januar 2011.
-Fassung vom 19. Oktober 1989 (GS 31.486), in Kraft seit 1. Januar 1994.
-Aufgehoben am 26. Juni 1997 (GS 32.929), mit Wirkung ab 1. Januar 1998.
-Aufgehoben am 21. November 1995 (GS 32.75), mit Wirkung ab 1. Juli 1995.
-
-90 - 1.1.2013
-
-10
-
-140
+…
 
 § 50
 Änderung des Organisationsgesetzes
-Das Gesetz vom 28. April 19581 über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
-der Bezirke (Organisationsgesetz) wird wie folgt geändert: ...2
+1
+Das Gesetz vom 28. April 19581) über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons
+und der Bezirke (Organisationsgesetz) wird wie folgt geändert: ...2)
 § 51
 Änderung des Bürgerrechtsgesetzes
-Das Gesetz vom 3. Juni 1965 3 betreffend Erwerb und Verlust des Gemeinde- und
-des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ...4
+1
+Das Gesetz vom 3. Juni 19653) betreffend Erwerb und Verlust des Gemeindeund des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ... 4)
+1)
+2)
+3)
+4)
+
+GS 21.303
+GS 28.444
+GS 23.174
+GS 28.444
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+140
+
+10
+
 § 52
 Änderung des Gemeindegesetzes
-Das Gesetz vom 28. Mai 1970 5 über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...6
+1
+Das Gesetz vom 28. Mai 19701) über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...2)
 § 53
 Änderung des Beamtengesetzes
-Das Gesetz vom 5. Juni 1978 7 über den öffentlichen Dienst (Beamtengesetz)
-wird wie folgt geändert: ...8
+1
+Das Gesetz vom 5. Juni 1978 3) über den öffentlichen Dienst (Beamtengesetz)
+wird wie folgt geändert: ...4)
 § 54
 Änderung des Ladenschlussgesetzes
-Das Ladenschlussgesetz vom 6. September 1976 9 wird wie folgt geändert: ...10
+1
+Das Ladenschlussgesetz vom 6. September 1976 5) wird wie folgt geändert: ...6)
 § 55
 Änderung des Gesundheitsgesetzes
-Das Gesetz vom 10. Dezember 1973 11 über das Gesundheitswesen wird wie
-folgt geändert: ...12
+1
+Das Gesetz vom 10. Dezember 19737) über das Gesundheitswesen wird wie
+folgt geändert: ...8)
 § 56
 Änderung des Einführungsgesetzes zum ZGB
-Das Gesetz vom 30. Mai 191113 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches wird wie folgt geändert: ...14
+1
+Das Gesetz vom 30. Mai 1911 9) betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: ... 10)
 § 57
 Änderung des Gerichtsverfassungsgesetzes
-Das Gesetz vom 30. Oktober 1941 15 betreffend die Organisation der richterlichen
-Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...16
-1 GS 21.303
-2 GS 28.444
-3 GS 23.174
-4 GS 28.444
-5 GS 24.293
-6 GS 28.444
-7 GS 26.784
-8 GS 28.445
-9 GS 26.235
-10 GS 28.445
-11 GS 25.379
-12 GS 28.445
-13 GS 16.104
-14 GS 28.446
-15 GS 18.672
-16 GS 28.447
+1
+Das Gesetz vom 30. Oktober 1941 11) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ... 12)
+§ 58
+Änderung des Einführungsgesetzes zum StGB
+1
+Im Gesetz vom 30. Oktober 194113) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird das Wort «Untersuchungsbeamter», durch
+«Statthalter» ersetzt.
+§ 59
+
+Änderung der Strafprozessordnung
+
+1) GS 24.293
+2) GS 28.444
+3) GS 26.784
+4) GS 28.445
+5) GS 26.235
+6) GS 28.445
+7) GS 25.379
+8) GS 28.445
+9) GS 16.104
+10) GS 28.446
+11) GS 18.672
+12) GS 28.447
+13) GS 18.592
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
 
 11
 
 140
 
-§ 58
-Änderung des Einführungsgesetzes zum StGB
-Im Gesetz vom 30. Oktober 1941 1 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird das W ort "Untersuchungsbeamter", durch "Statthalter" ersetzt.
-§ 59
-Änderung der Strafprozessordnung
-Im Gesetz vom 30. Oktober 1941 2 betreffend die Strafprozessordnung (StPO)
-wird das W ort "Untersuchungsbeamter" durch "Statthalter" ersetzt.
+Im Gesetz vom 30. Oktober 1941 1) betreffend die Strafprozessordnung (StPO)
+wird das Wort «Untersuchungsbeamter» durch «Statthalter» ersetzt.
+1
+
 § 60
 Aufhebung bisherigen Rechts
-Das Gesetz vom 2. März 1865 3 über die Militärorganisation des Kantons BaselLandschaft wird aufgehoben.
+1
+Das Gesetz vom 2. März 1865 2) über die Militärorganisation des Kantons Basel-Landschaft wird aufgehoben.
 § 61
 Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten 4 dieses Gesetzes.
-
 1
-2
-3
-4
+Der Regierungsrat beschliesst das Inkrafttreten3) dieses Gesetzes.
 
-GS 18.592
-GS 18.609
-GS 8.585
-Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
+1) GS 18.609
+2) GS 8.585
+3) Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
-90 - 1.1.2013
+* Änderungstabellen am Schluss des Erlasses
 
-Vademekum
+GS 28.436
+
+140
+
+12
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.06.1983
+
+01.01.1984
+
+Erlass
+
+Erstfassung
+
+GS 28.436
+
+21.11.1994
+
+01.07.1995
+
+§ 23 Abs. 3
+
+eingefügt
+
+GS 32.75
+
+12.06.1995
+
+01.01.1996
+
+§ 7a
+
+eingefügt
+
+GS 32.285
+
+21.11.1995
+
+01.07.1995
+
+§ 49
+
+aufgehoben
+
+GS 32.75
+
+25.09.2008
+
+01.01.2009
+
+§ 31
+
+totalrevidiert
+
+GS 36.874
+
+25.09.2008
+
+01.01.2009
+
+§ 31a
+
+eingefügt
+
+GS 36.874
+
+25.09.2008
+
+01.01.2009
+
+§ 32
+
+totalrevidiert
+
+GS 36.874
+
+12.03.2009
+
+01.01.2011
+
+§ 42
+
+aufgehoben
+
+GS 37.96
+
+12.03.2009
+
+01.01.2011
+
+§ 43
+
+aufgehoben
+
+GS 37.96
+
+12.03.2009
+
+01.01.2011
+
+§ 44
+
+aufgehoben
+
+GS 37.96
+
+10.02.2011
+
+01.01.2013
+
+§ 16 Abs. 3
+
+aufgehoben
+
+wg. GS 37.1165
+
+22.03.2012
+
+01.01.2014
+
+§ 38 Abs. 1
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 38 Abs. 1
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+Titel 4
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+Titel 4.1
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 39
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 40
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 41
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+Titel 4.3
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 45
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 46
+
+aufgehoben
+
+GS 37.1080
+
+22.03.2012
+
+01.01.2014
+
+§ 47
+
+aufgehoben
+
+GS 37.1080
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+140
+
+13
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+06.06.1983
+
+01.01.1984
+
+Erstfassung
+
+GS 28.436
+
+§ 7a
+
+12.06.1995
+
+01.01.1996
+
+eingefügt
+
+GS 32.285
+
+§ 16 Abs. 3
+
+10.02.2011
+
+01.01.2013
+
+aufgehoben
+
+wg. GS 37.1165
+
+§ 23 Abs. 3
+
+21.11.1994
+
+01.07.1995
+
+eingefügt
+
+GS 32.75
+
+§ 31
+
+25.09.2008
+
+01.01.2009
+
+totalrevidiert
+
+GS 36.874
+
+§ 31a
+
+25.09.2008
+
+01.01.2009
+
+eingefügt
+
+GS 36.874
+
+§ 32
+
+25.09.2008
+
+01.01.2009
+
+totalrevidiert
+
+GS 36.874
+
+§ 38 Abs. 1
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 38 Abs. 1
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+Titel 4
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+Titel 4.1
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 39
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 40
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 41
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 42
+
+12.03.2009
+
+01.01.2011
+
+aufgehoben
+
+GS 37.96
+
+§ 43
+
+12.03.2009
+
+01.01.2011
+
+aufgehoben
+
+GS 37.96
+
+§ 44
+
+12.03.2009
+
+01.01.2011
+
+aufgehoben
+
+GS 37.96
+
+Titel 4.3
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 45
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 46
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 47
+
+22.03.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.1080
+
+§ 49
+
+21.11.1995
+
+01.07.1995
+
+aufgehoben
+
+GS 32.75
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
 Erlasstitel
 
 Gesetz über die Organisation des Regierungsrates und der
@@ -651,6 +1088,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.03.2012
+
+37.1080
+
+01.01.2014
+
+wg. Entlastungspaket 12/15
 
 10.02.2011
 
