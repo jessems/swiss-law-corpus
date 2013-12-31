@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/2089/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/2094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 1
 
 170.010
@@ -54,13 +54,13 @@ Amtliches Material ist, soweit es nicht dem Nachfolger zur Weiterführung des Am
 oder auf deren Anweisung zu vernichten.
 
 1 Mit Revisionen vom 23. Juni 2003, 25. Oktober 2004, 20. Oktober 2008, 5. Dezember 2011,
-22. Oktober 2012 und 3. Dezember 2012.
+22. Oktober 2012, 3. Dezember 2012, 24. Juni 2013 und 2. Dezember 2013.
 2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
 3 Eingefügt (Abs. 3) durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
 
 Amtsgeheimnis
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 170.010
 
@@ -86,14 +86,12 @@ Behördenmitglieder zivilrechtlich nach den Bestimmungen des Obligationenrechts.
 Art. 61
 Entschädigung
 
-1
-
 Die nachfolgend aufgeführten Behördenmitglieder beziehen folgende feste Entschädigungen:
 1.
 
 2.
 
-der Standeskommission
+Der Standeskommission
 Mitglieder der Standeskommission
 Zulage regierender Landammann*
 
@@ -118,46 +116,43 @@ Fr.
 Fr.
 Fr.
 
-5'500.—
+18'000.—
 3'100.—
 1'600.—
 550.—
 5'300.—
 1'200.—
 
-2
-
-Die Mitglieder der Standeskommission können sich mit der festen Entschädigung
-nach Abs. 1 Ziff. 1 dieses Artikels der kantonalen Versicherungskasse anschliessen. Die Arbeitgeberbeiträge betragen 10.5% (9.5% + 1%) des versicherten Lohnes. Für Mitglieder der Standeskommission, die sich nicht der kantonalen Versicherungskasse anschliessen, werden 10.5% des versicherten Lohnes auf ein Freizügigkeitskonto oder eine andere Personalvorsorgeeinrichtung überwiesen.
-
-1Abgeändert (Abs. 1 Ziff. 2.) durch GrRB vom 23. Juni 2003. Abgeändert (Abs. 1 Ziff. 1.) durch GrRB
-vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert durch GrRB vom 20. Oktober
-2008 (Inkrafttreten: 1. Januar 2009). Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten:
-1. Januar 2012). Abgeändert durch GrRB vom 22. Oktober 2012 (Abs. 1 Ziff. 2) und 3. Dezember
-2012 (Abs. 1 Ziff. 1; Inkrafttreten: 1. Januar 2013).
-*Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-3
-
-170.010
-
-Art. 6a1
-1
-
-Die Mitglieder der Standeskommission erhalten für ihre amtlichen Tätigkeiten anstelle von Sitzungsgeldern eine pauschale Entschädigung von Fr. 7'000.-- pro Jahr.
-Der regierende Landammann erhält zusätzlich Fr. 2'000.-- pro Jahr.
-2
-
-Die Mitglieder der Standeskommission erhalten für Spesen im Zusammenhang mit
-amtlichen Tätigkeiten innerhalb der Kantone Appenzell I.Rh., Appenzell A.Rh. und
-St.Gallen eine pauschale Entschädigung pro Jahr von Fr. 5'000.--. Mitglieder aus
-Oberegg erhalten zusätzlich Fr. 5'000.--. Der regierende Landammann erhält überdies Fr. 1'000.--.
-
+Art. 6a2
 Sitzungsgelder
 und Spesen
 Standeskommission
 
+1
+
+Die Mitglieder der Standeskommission erhalten für ihre amtlichen Tätigkeiten anstelle von Sitzungsgeldern eine pauschale Entschädigung von Fr. 7'000.— pro Jahr.
+Der regierende Landammann erhält zusätzlich Fr. 2'000.— pro Jahr.
+2
+
+Die Mitglieder der Standeskommission erhalten für Spesen im Zusammenhang mit
+amtlichen Tätigkeiten innerhalb der Kantone Appenzell I.Rh., Appenzell A.Rh. und
+1Abgeändert (Abs. 1 Ziff. 2.) durch GrRB vom 23. Juni 2003. Abgeändert (Abs. 1 Ziff. 1.) durch GrRB
+vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert durch GrRB vom 20. Oktober
+2008 (Inkrafttreten: 1. Januar 2009). Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten:
+1. Januar 2012). Abgeändert durch GrRB vom 22. Oktober 2012 (Abs. 1 Ziff. 2) und 3. Dezember
+2012 (Abs. 1 Ziff. 1; Inkrafttreten: 1. Januar 2013). Aufgehoben (Abs. 2) durch Verordnung über die
+Kantonale Versicherungskasse vom 24. Juni 2013 (Inkrafttreten: 1. Januar 2014). Abgeändert durch
+GrRB vom 2. Dezember 2013 (Abs. 1 Ziff. 2; Inkrafttreten: 1. Januar 2014).
+*Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+2 Eingefügt durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – August 2014
+3
+
+170.010
+
+St.Gallen eine pauschale Entschädigung pro Jahr von Fr. 5'000.—. Mitglieder aus
+Oberegg erhalten zusätzlich Fr. 5'000.—. Der regierende Landammann erhält überdies Fr. 1'000.—.
 3
 
 Spesen im Zusammenhang mit amtlichen Tätigkeiten ausserhalb des genannten
@@ -165,12 +160,15 @@ Gebiets werden separat abgerechnet.
 4
 
 Die Entschädigung für besondere Beanspruchungen richtet sich nach Art. 8 Abs. 4.
-Art. 72
+Art. 71
 
 1
 
 Austretenden Mitgliedern der Standeskommission wird eine jährliche Austrittsentschädigung von höchstens der Hälfte der zuletzt bezogenen Entschädigung als Mitglied der Standeskommission - ohne Pauschalen, Zulagen, Verwaltungsratshonorare und dergleichen - ausgerichtet. Der Anspruch ist auf die Anzahl Jahre der
 Zugehörigkeit zur Standeskommission, längstens aber bis zur Erreichung des AHVAlters, begrenzt.
+
+Austrittsentschädigung Standeskommission
+
 2
 
 Sofern das gesamte jährliche Brutto-Erwerbseinkommen nach dem Austritt aus der
@@ -187,28 +185,28 @@ stellen. Die Einstufung erfolgt durch den Säckelmeister bzw. für den Säckelme
 4
 
 Die Auszahlung erfolgt in zwölf gleichen Monatsbeträgen.
-
-1 Eingefügt durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
-2Eingefügt durch GrRB vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 2008 (Inkrafttreten: 1. Januar 2009). Abgeändert (Abs. 1)
-durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
-
-Austrittsentschädigung Standeskommission
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-170.010
-
-4
-
-Art. 81
-Sitzungsgeld
+Art. 82
 
 1
 
 Mitglieder des Grossen Rates, der Gerichte und der kantonalen Kommissionen
 erhalten für amtliche Tätigkeiten wie Sitzungen, Besprechungen, Delegationen und
-Bereisungen ein Sitzungsgeld von Fr. 80.-- für den halben und Fr. 160.-- für den
-ganzen Tag. Die Präsidenten erhalten einen Zuschlag von Fr. 20.-- pro Halbtag. Die
+Bereisungen ein Sitzungsgeld von Fr. 100.— für den halben und Fr. 200.— für den
+ganzen Tag. Das Präsidium erhält einen Zuschlag von Fr. 20.— pro Halbtag. Die
+1Eingefügt durch GrRB vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 2008 (Inkrafttreten: 1. Januar 2009). Abgeändert (Abs. 1)
+durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert durch GrRB vom 23. Juni 2003 (Abs. 1; Inkrafttreten: 1. Januar 2009). Neue Artikelnummerierung und Abs. 5 aufgehoben durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar
+2009). Abgeändert durch GrRB vom 5. Dezember 2011 (Abs. 3; Inkrafttreten: 1. Januar 2012). Abgeändert (Abs. 1) durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
+durch GrRB vom 2. Dezember 2013 (Abs. 1; Inkrafttreten: 1. Januar 2014).
+
+Sitzungsgeld
+
+Gesetzessammlung Appenzell I. Rh. – August 2014
+
+170.010
+
+4
+
 Standeskommission regelt das Nähere.
 2
 
@@ -223,7 +221,7 @@ nach Abs. 2 angemessen erhöhen.
 
 Besondere Beanspruchung von Behördemitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der Säckelmeister selbst, obliegt das
 Visumsrecht dem regierenden Landammann.
-Art. 92
+Art. 91
 Ergänzende Regelungen
 
 1
@@ -234,13 +232,11 @@ Weitere Entschädigungen werden durch die Standeskommission geregelt.
 
 Sie kann für Kommission, für die sie Wahlorgan ist, die Entschädigungen näher
 regeln.
-Art. 103
+Art. 102
 
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Abgeändert durch GrRB vom 23. Juni 2003 (Abs. 1; Inkrafttreten: 1. Januar 2009). Neue Artikelnummerierung und Abs. 5 aufgehoben durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar
-2009). Abgeändert durch GrRB vom 5. Dezember 2011 (ABs. 3; Inkrafttreten: 1. Januar 2012). Abgeändert (Abs. 1) durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
-2 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009). Eingefügt (Abs. 2) durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
-3 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009).
+1 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009). Eingefügt (Abs. 2) durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+2 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009).
