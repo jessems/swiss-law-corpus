@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62128/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/62130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -741,7 +741,7 @@ mesure qui a donné des résultats positifs, avec les éventuelles adaptations
 nécessaires. A défaut d'évaluation positive, la mesure est abandonnée.
 Conditions
 
-Art. 45 1Le Conseil d'Etat peut faire dépendre de conditions l'octroi des
+Art. 4516) 1Le Conseil d'Etat peut faire dépendre de conditions l'octroi des
 mesures d'intégration professionnelle.
 2
 
@@ -749,8 +749,9 @@ Il peut notamment tenir compte de l'âge, de la situation personnelle et
 familiale, du comportement et du niveau de ressources des requérants.
 3
 
-Il règle l'organisation et la procédure.
-
+La loi sur l’harmonisation et la coordination des prestations sociales
+(LHaCoPS), du 23 février 200517), s’applique notamment à la procédure, à
+l’instruction et à l’échange d’informations.
 Registre
 
 Art. 46 Le service de l'emploi tient un registre des requérants et des
@@ -766,14 +767,21 @@ de réinsertion ou à déterminer le droit des intéressés aux prestations, les
 dossiers et les informations relatifs aux bénéficiaires des mesures d'intégration
 professionnelle peuvent être transmis aux autorités de la formation, de
 l'orientation professionnelle, des assurances sociales, de l'action sociale et à
+16)
+17)
+
+10
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+RSN 831.4
+
+813.10
 d'autres institutions importantes pour l'intégration des bénéficiaires pour autant
 que:
 a) l'intéressé sollicite ou reçoit des prestations de l'organe concerné et donne
 son accord;
-
-10
-
-813.10
 b) les informations et documents échangés sont limités au besoin du
 traitement du cas d'espèce; et
 c) l'organe concerné accorde la réciprocité.
@@ -783,11 +791,10 @@ Dans des cas fondés et pour autant qu'aucun intérêt public ou privé ne s'y
 oppose, l'échange d'information au sens de l'alinéa 1 peut se faire sans
 l'accord de l'intéressé. Celui-ci est alors informé subséquemment de l'échange
 d'information et de son contenu.
-Autres dispositions Art. 48
+Autres dispositions Art. 48 Les articles 39, alinéas 2 et 3, 40 et 41 relatifs à l'organisation des
 applicables
-
-Les articles 39, alinéas 2 et 3, 40 et 41 relatifs à l'organisation des
 mesures du marché du travail sont applicables par analogie à l'organisation
+
 des mesures cantonales d'intégration professionnelle.
 
 Section 8: Surveillance des sociétés de placement privé et de location
@@ -839,7 +846,7 @@ déclarent pas leur salaire à ces autorités.
 813.10
 Contrôles
 
-Art. 5116) 1Le service de l'emploi effectue les contrôles nécessaires et
+Art. 5118) 1Le service de l'emploi effectue les contrôles nécessaires et
 constate les infractions en relation avec le travail illicite.
 2
 
@@ -854,7 +861,7 @@ service de l'emploi
 chargés des
 contrôles
 
-Art. 5217) 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
+Art. 5219) 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
 l'emploi chargés du contrôle au sens de l'article 51 ont qualité d'agents de la
 police judiciaire.
 2
@@ -868,7 +875,7 @@ Abrogé
 Communication et
 dénonciation
 
-Art. 5318) 1Les infractions en lien avec le travail illicite constatées par d'autres
+Art. 5320) 1Les infractions en lien avec le travail illicite constatées par d'autres
 services de l'administration ou d'autres institutions compétentes sont
 communiquées au service de l'emploi lorsqu'elles peuvent révéler d'autres
 formes de travail illicite.
@@ -923,17 +930,17 @@ commissions paritaires et celles du service de l'emploi.
 Il accorde une carte de légitimation aux personnes chargées du contrôle par
 les commissions paritaires.
 
-16)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 18)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-17)
+20)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+19)
 
 12
 
@@ -962,7 +969,7 @@ est alors informée du résultat de ces contrôles.
 
 Base de données
 
-Art. 5719) 1Le service de l'emploi tient un registre des dénonciations reçues
+Art. 5721) 1Le service de l'emploi tient un registre des dénonciations reçues
 conformément à l'article 53, des contrôles effectués ainsi que des infractions et
 des personnes dénoncées au ministère public. Il y enregistre également les
 jugements prononcés par les instances judiciaires.
@@ -1011,7 +1018,7 @@ conformes aux usages de la profession et de la région.
 Il s'appuie au besoin sur les avis de la commission d'experts prévue à l'article
 14. Il peut également consulter les commissions paritaires constituées ou
 d'autres autorités compétentes en matière de marché du travail.
-19)
+21)
 
 er
 
@@ -1045,7 +1052,7 @@ sont prioritairement couvertes par les contributions prévues par les législati
 fédérales.
 
 Exécution de la
-Art. 6320) 1La participation financière du canton prévue par la LACI à
+Art. 6322) 1La participation financière du canton prévue par la LACI à
 LACI et des
 l'exécution, aux mesures et, cas échéant, aux indemnités de l'assurancemesures
 chômage, ainsi que les dépenses entraînées par les mesures cantonales
@@ -1098,7 +1105,7 @@ d'Etat détermine le financement des commissions qu'il a nommées en
 application de la présente loi ainsi que le mode d'indemnisation de leurs
 membres.
 
-20)
+22)
 
 14
 
@@ -1165,7 +1172,7 @@ Voies de droit en
 matière
 d'assurancechômage
 
-Art. 7321) 1Sous réserve des dérogations prévues par la LACI, les décisions
+Art. 7323) 1Sous réserve des dérogations prévues par la LACI, les décisions
 en matière d'assurance-chômage rendues par le service de l'emploi, la
 CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
 opposition écrite dans les 30 jours dès leur notification.
@@ -1179,7 +1186,7 @@ Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
 peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
 du Tribunal cantonal; il en est de même pour les décisions incidentes.
 
-21)
+23)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 28 mai 2008 (FO 2008 N° 29) et
 er
@@ -1191,12 +1198,12 @@ L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 4
 
 La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 197922), s'appliquent pour le surplus.
+27 juin 197924), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
 
-Art. 7423) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
+Art. 7425) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
 que les décisions du service des migrations, peuvent faire l'objet d'un recours
 auprès du département, puis auprès du Tribunal cantonal.
 2
@@ -1213,7 +1220,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 7524) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7526) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1246,19 +1253,19 @@ personnellement de cette infraction.
 
 CHAPITRE 8
 Dispositions finales
-Art. 76 à 7725)
-22)
+Art. 76 à 7727)
+24)
 
 RSN 152.130
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 2 novembre 2010 (FO 2010 N°
 er
 45) avec effet au 1 janvier 2011
-24)
+26)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-25)
+27)
 er
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-23)
+25)
 
 16
 
@@ -1266,16 +1273,16 @@ Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199626);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199628);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200027);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193928);
+24 octobre 200029);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193930);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199229);
+victimes du chômage, du 25 mars 199231);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196930).
+collective de travail du 28 septembre 1956, du 15 avril 196932).
 
 Référendum et
 entrée en vigueur
@@ -1297,17 +1304,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-26)
+28)
 
 FO 1996 N° 75
 FO 2000 N° 84
-28)
-RLN I 734
-29)
-RLN XVI 394
 30)
+RLN I 734
+31)
+RLN XVI 394
+32)
 RLN IV 251
-27)
+29)
 
 17
 
@@ -1373,7 +1380,7 @@ Sociétés de location de services .........................
 Observation du marché de l'emploi
 Observation en général .......................................
 Orientation du placement et des mesures
-actives .................................................................
+actives ................................................................
 Salaires et conditions de travail ...........................
 Répertoire des conventions collectives et des
 
@@ -1452,7 +1459,7 @@ Organismes ........................................................
 38
 
 Mesures du marché du travail
-Organisation ........................................................
+Organisation .......................................................
 Délégation ...........................................................
 Contrôles et qualité .............................................
 
@@ -1488,7 +1495,7 @@ Lutte contre le travail illicite
 Prévention et lutte contre le travail illicite .............
 Contrôles ............................................................
 Collaborateurs du service de l'emploi chargés
-des contrôles .......................................................
+des contrôles ......................................................
 Dénonciation et transaction .................................
 Collaboration avec les instances judiciaires et
 les autres instances compétentes .......................
@@ -1527,6 +1534,12 @@ a) répartition entre l'Etat et les communes ..........
 19
 
 813.10
+
+CHAPITRE 6
+
+CHAPITRE 7
+CHAPITRE 8
+
 b) part de l'Etat ....................................................
 c) part des communes .........................................
 Communes .........................................................
@@ -1537,10 +1550,15 @@ Frais de contrôle .................................................
 Budget de l'Etat ...................................................
 Subventions ........................................................
 
-CHAPITRE 6
-
-CHAPITRE 7
-CHAPITRE 8
+64
+65
+66
+67
+68
+69
+70
+71
+72
 
 Voies de droit et exécution
 Voies de droit en matière d'assurance-chômage .
@@ -1555,23 +1573,13 @@ Dispositions pénales ...........................................
 75
 
 Dispositions finales
-Modification de lois ..............................................
+Modification de lois .............................................
 Abrogé ................................................................
 Abrogé ................................................................
 Abrogation ..........................................................
 Référendum et entrée en vigueur ........................
 
 20
-
-64
-65
-66
-67
-68
-69
-70
-71
-72
 
 76
 77
