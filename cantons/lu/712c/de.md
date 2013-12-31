@@ -3,490 +3,288 @@ jurisdiction: "LU"
 number: "712c"
 title: "Verordnung zum Schutz der Moore"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/60778/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/712c/versions/2372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11501"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 712c
-Verordnung
-zum Schutz der Moore
-vom 2. November 1999* (Stand 1. Januar 2013)
+712c
+
+Verordnung<br>zum Schutz der Moore
+
+vom 02.11.1999 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 1990 1,
+
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^1],
+
 auf Antrag des Justizdepartementes,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Schutzziel
+###### § 1 Schutzziel
 
-1
+<sup>1</sup> Diese Verordnung hat zum Zweck
 
-Diese Verordnung hat zum Zweck
-a. die Moore und ihre Umgebung ungeschmälert zu erhalten und zu pflegen und
-b. die Regeneration beeinträchtigter Moore zu fördern.
-2
-
-Dadurch sollen besonders die standortheimische Pflanzen- und Tierwelt und ihre ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten
-der Moore erhalten werden.
-
-3
-
-Daneben sollen speziell die Rauhfusshühner und die Amphibien geschützt werden.
-
-§2
-
-Geschützte Gebiete
-
-1
+- a. die Moore und ihre Umgebung ungeschmälert zu erhalten und zu pflegen und
+- b. die Regeneration beeinträchtigter Moore zu fördern.
 
-Geschützt werden alle Moore, die von nationaler 2 oder von regionaler 3 Bedeutung
-sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M3, M5–M19 und
-* G 1999 309
-1
-SRL Nr. 709a
-2
-Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
-3
-Die Inventare über die Moore von regionaler Bedeutung liegen auf den Kanzleien der betroffenen Gemeinden und bei der Dienststelle Landwirtschaft und Wald auf.
+<sup>2</sup> Dadurch sollen besonders die standortheimische Pflanzen- und Tierwelt und ihre ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten der Moore erhalten werden.
 
-2
+<sup>3</sup> Daneben sollen speziell die Rauhfusshühner und die Amphibien geschützt werden.
 
-Nr. 712c
+###### § 2 Geschützte Gebiete
 
-M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab
-1:2500 vom 30. April 2004, im Schutzplan M20 im Massstab 1:5000 vom 27. Januar
-2012 sowie im Schutzplan M4 im Massstab 1:2000 vom 26. August 2008 eingezeichnet. 4
-2
+<sup>1</sup> Geschützt werden alle Moore, die von nationaler[^2] oder von regionaler[^3] Bedeutung sind. Ebenfalls unter Schutz stehen die Flächen, die an solche Moore grenzen (Pufferzonen). Diese Moore und Pufferzonen sind in den Schutzplänen M1–M3, M5–M19 und M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab 1:2500 vom 30. April 2004, im Schutzplan M20 im Massstab 1:5000 vom 27. Januar 2012 sowie im Schutzplan M4 im Massstab 1:2000 vom 26. August 2008 eingezeichnet.[^4] \*
 
-Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
-3
-Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden
-Ballwil, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Hohenrain, Root und
-Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden,
-und in der Dienststelle Landwirtschaft und Wald 5 zur Einsicht auf. 6
+<sup>2</sup> Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
-§3
+<sup>3</sup> Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden Ballwil, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Hohenrain, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und in der Dienststelle Landwirtschaft und Wald[^5] zur Einsicht auf. \*
 
-Zoneneinteilung
-Die geschützten Gebiete werden in folgende Zonen eingeteilt:
-a. Zone ohne Bewirtschaftung,
-b. Zone Mahd,
-c. Zone Weid,
-d. Zone mit leichter Düngung und
-e. Zone mit naturgemässer Waldbewirtschaftung.
+###### § 3 Zoneneinteilung
 
-1
+<sup>1</sup> Die geschützten Gebiete werden in folgende Zonen eingeteilt:
 
-2
-Die in den Plänen schraffierten Flächen stellen Pufferzonen zu den Moorbiotopen oder
-den Amphibienlaichgebieten dar.
-3
+- a. Zone ohne Bewirtschaftung,
+- b. Zone Mahd,
+- c. Zone Weid,
+- d. Zone mit leichter Düngung und
+- e. Zone mit naturgemässer Waldbewirtschaftung.
 
-Die in den Plänen schwarz umrandeten Flächen sind Schutzzonen für die Rauhfusshühner.
+<sup>2</sup> Die in den Plänen schraffierten Flächen stellen Pufferzonen zu den Moorbiotopen oder den Amphibienlaichgebieten dar.
 
-II. Schutzbestimmungen
-1. Allgemeine Nutzungsbeschränkungen
-§4
+<sup>3</sup> Die in den Plänen schwarz umrandeten Flächen sind Schutzzonen für die Rauhfusshühner.
 
-Grundsätze
+# 2 Schutzbestimmungen
 
-1
+## 2.1 Allgemeine Nutzungsbeschränkungen
 
-In allen Zonen sind Vorkehrungen und Nutzungen untersagt, die dem Schutzziel dieser
-Verordnung zuwiderlaufen.
+###### § 4 Grundsätze
 
-4
-Fassung gemäss Änderung vom 27. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 62). Ausgenommen ist das Grundstück Nr. 648, GB Root (Schutzplan M20), für welches die Änderung am 1. Dezember 2014 in Kraft tritt.
-5
-Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
-den §§ 2, 5, 11 und 16–18 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle
-Landwirtschaft und Wald» ersetzt.
-6
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
+<sup>1</sup> In allen Zonen sind Vorkehrungen und Nutzungen untersagt, die dem Schutzziel dieser Verordnung zuwiderlaufen.
 
-Nr. 712c
+<sup>2</sup> Insbesondere ist es verboten
 
-3
+- a. Bauten und Anlagen zu errichten, namentlich
+  -  Hoch- und Tiefbauten,
+  -  Einrichtungen für den Gartenbau,
+  -  Bodenbefestigungen,
+  -  Ufersicherungen,
+  -  Masten,
+  -  Freileitungen,
+  -  Installationen und Leitungen für Beschneiungsanlagen,
+  -  Reklame-, Sport- und Freizeiteinrichtungen,
+  -  Feuer- und Cheminéeanlagen,
+  -  Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune),
+  -  Wohnwagen und Zelte;
+- b. Terrain- und Bodenveränderungen vorzunehmen, namentlich
+  -  Torf und Lehm zu stechen,
+  -  Ablagerungen, Aufschüttungen und Abgrabungen vorzunehmen,
+  -  zu entwässern oder andere Massnahmen zu treffen, die den Wasserhaushalt verändern,
+  -  Böden zu pflügen oder anderweitig zu bearbeiten,
+  -  Pflanzenbestände ganz oder teilweise zu roden oder anderweitig zum Absterben zu bringen,
+  -  Stoffe oder Erzeugnisse im Sinn der Stoffverordnung vom 9. Juni 1986[^6] auszubringen, soweit nicht eine leichte Düngung nach § 9 gestattet ist,
+  -  Gartenbau zu betreiben.
 
-2
-Insbesondere ist es verboten
-a. Bauten und Anlagen zu errichten, namentlich
-1. Hoch- und Tiefbauten,
-2. Einrichtungen für den Gartenbau,
-3. Bodenbefestigungen,
-4. Ufersicherungen,
-5. Masten,
-6. Freileitungen,
-7. Installationen und Leitungen für Beschneiungsanlagen,
-8. Reklame-, Sport- und Freizeiteinrichtungen,
-9. Feuer- und Cheminéeanlagen,
-10. Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune),
-11. Wohnwagen und Zelte;
-b. Terrain- und Bodenveränderungen vorzunehmen, namentlich
-1. Torf und Lehm zu stechen,
-2. Ablagerungen, Aufschüttungen und Abgrabungen vorzunehmen,
-3. zu entwässern oder andere Massnahmen zu treffen, die den Wasserhaushalt verändern,
-4. Böden zu pflügen oder anderweitig zu bearbeiten,
-5. Pflanzenbestände ganz oder teilweise zu roden oder anderweitig zum Absterben
-zu bringen,
-6. Stoffe oder Erzeugnisse im Sinn der Stoffverordnung vom 9. Juni 1986 7 auszubringen, soweit nicht eine leichte Düngung nach § 9 gestattet ist,
-7. Gartenbau zu betreiben.
+###### § 5 Pflege und Bewirtschaftung
 
-§5
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die geschützten Flächen.
 
-Pflege und Bewirtschaftung
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
-1
+<sup>3</sup> Ist der Schutz wegen besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die Vereinbarungen anzupassen.
 
-Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die geschützten Flächen.
-2
+<sup>4</sup> Die Dienststelle Landwirtschaft und Wald orientiert die Grundeigentümerinnen und Grundeigentümer über die Vereinbarungen und deren Änderungen.
 
-Die Dienststelle Landwirtschaft und Wald kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+<sup>5</sup> Wird die Pflege oder die Bewirtschaftung der geschützten Flächen vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
-3
+<sup>6</sup> Die Grundeigentümerinnen und Grundeigentümer müssen die nach § 28 Absatz 3 des Gesetzes über den Natur- und Landschaftsschutz[^7] erforderlichen Massnahmen dulden.
 
-Ist der Schutz wegen besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die Vereinbarungen anzupassen.
-4
+## 2.2 Nutzungsbeschränkungen für die einzelnen Zonen
 
-Die Dienststelle Landwirtschaft und Wald orientiert die Grundeigentümerinnen und
-Grundeigentümer über die Vereinbarungen und deren Änderungen.
-5
+###### § 6 Zone ohne Bewirtschaftung
 
-Wird die Pflege oder die Bewirtschaftung der geschützten Flächen vernachlässigt, kann
-der Kanton Ersatzmassnahmen treffen.
-6
-Die Grundeigentümerinnen und Grundeigentümer müssen die nach § 28 Absatz 3 des
-Gesetzes über den Natur- und Landschaftsschutz 8 erforderlichen Massnahmen dulden.
-7
-8
+<sup>1</sup> In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB[^8] und alle Sportaktivitäten und dergleichen verboten.
 
-SR 814.013
-SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>2</sup> In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen) ist die Aneignung wildwachsender Beeren, Pilze und dergleichen im Sinn von Artikel 699 ZGB verboten.
 
-4
+<sup>3</sup> Die Zone ohne Bewirtschaftung darf nur auf den bestehenden Strassen und Wegen befahren werden. Ausnahmen sind erlaubt für besondere Pflegemassnahmen.
 
-Nr. 712c
+###### § 7 Zone Mahd
 
-2. Nutzungsbeschränkungen für die einzelnen Zonen
-§6
+<sup>1</sup> In der Zone Mahd sind alle landwirtschaftlichen Nutzungen untersagt ausser das Mähen.
 
-Zone ohne Bewirtschaftung
-In der Zone ohne Bewirtschaftung sind alle Nutzungen land- und forstwirtschaftlicher
-Art, alle Erholungsaktivitäten unter Vorbehalt von Artikel 699 ZGB 9 und alle Sportaktivitäten und dergleichen verboten.
-1
+###### § 8 Zone Weid
 
-2
-In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen) ist
-die Aneignung wildwachsender Beeren, Pilze und dergleichen im Sinn von Artikel 699
-ZGB verboten.
-3
+<sup>1</sup> In der Zone Weid sind alle landwirtschaftlichen Nutzungen untersagt ausser
 
-Die Zone ohne Bewirtschaftung darf nur auf den bestehenden Strassen und Wegen befahren werden. Ausnahmen sind erlaubt für besondere Pflegemassnahmen.
+- a. das Weiden von Rindvieh und
+- b. das Mähen.
 
-§7
+###### § 9 Zone mit leichter Düngung
 
-Zone Mahd
+<sup>1</sup> In der Zone mit leichter Düngung sind alle landwirtschaftlichen Nutzungen untersagt ausser
 
-In der Zone Mahd sind alle landwirtschaftlichen Nutzungen untersagt ausser das Mähen.
+- a. leichtes Düngen,
+- b. das Weiden von Rindvieh und
+- c. das Mähen.
 
-§8
+###### § 10 Zone mit naturgemässer Waldbewirtschaftung
 
-Zone Weid
-In der Zone Weid sind alle landwirtschaftlichen Nutzungen untersagt ausser
-a. das Weiden von Rindvieh und
-b. das Mähen.
+<sup>1</sup> In der Zone mit naturgemässer Waldbewirtschaftung sind die landwirtschaftliche Nutzung sowie organisierte Erholungs- und Sportaktivitäten und dergleichen verboten.
 
-§9
+<sup>2</sup> In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen) sind Erholungsaktivitäten inklusive die Aneignung wildwachsender Beeren, Pilze und dergleichen im Sinn von Artikel 699 ZGB sowie Sportaktivitäten und dergleichen verboten.
 
-Zone mit leichter Düngung
-In der Zone mit leichter Düngung sind alle landwirtschaftlichen Nutzungen untersagt
-ausser
-a. leichtes Düngen,
-b. das Weiden von Rindvieh und
-c. das Mähen.
+<sup>3</sup> Die Zone mit naturgemässer Waldbewirtschaftung darf ausserhalb bestehender Strassen und Wege nur für die naturgemässe Waldbewirtschaftung befahren werden.
 
-§ 10
+<sup>4</sup> Die Massnahmen für die naturgemässe Waldbewirtschaftung werden in Absprache mit dem Bewirtschafter oder der Bewirtschafterin von der Dienststelle Landwirtschaft und Wald fallweise festgelegt. \*
 
-Zone mit naturgemässer Waldbewirtschaftung
+## 2.3 Pflege der Zonen
 
-1
+###### § 11 Mähen
 
-In der Zone mit naturgemässer Waldbewirtschaftung sind die landwirtschaftliche Nutzung sowie organisierte Erholungs- und Sportaktivitäten und dergleichen verboten.
-2
+<sup>1</sup> In der Zone Mahd und in der Zone mit leichter Düngung (ohne Pufferzonen) ist die Vegetation einmal pro Jahr zu schneiden.
 
-In den Schutzzonen für Rauhfusshühner (in den Plänen schwarz umrandete Flächen)
-sind Erholungsaktivitäten inklusive die Aneignung wildwachsender Beeren, Pilze und
-dergleichen im Sinn von Artikel 699 ZGB sowie Sportaktivitäten und dergleichen verboten.
-3
-Die Zone mit naturgemässer Waldbewirtschaftung darf ausserhalb bestehender Strassen und Wege nur für die naturgemässe Waldbewirtschaftung befahren werden.
+<sup>2</sup> Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittzeitpunkte oder -intervalle.
 
-9
+<sup>3</sup> Ist nichts vereinbart, darf der früheste Schnitt gemacht werden:
 
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+| Gebiet oder Zone nach Landwirtschaftlicher Zonenverordnung[^9] | Zone Mahd | Zone mit leichter Düngung |
+|---|---|---|
+| Talgebiet | 15. September | 1. Juli |
+| Bergzone I und II | 1. September | 15. Juli |
+| Bergzone III und IV | 15. August | 15. Juli |
+| Sömmerungsgebiet | 15. August | 15. Juli |
 
-Nr. 712c
+<sup>4</sup> Das Schnittgut ist wegzuführen, im Talgebiet spätestens bis 15. Februar, im Berggebiet spätestens bis 15. April.
 
-5
+<sup>5</sup> Für Pflegeschnitte in der Zone Weid gelten die Absätze 1–4 sinngemäss.
 
-4
+###### § 12 Beweiden
 
-Die Massnahmen für die naturgemässe Waldbewirtschaftung werden in Absprache mit
-dem Bewirtschafter oder der Bewirtschafterin von der Dienststelle Landwirtschaft und
-Wald fallweise festgelegt. 10
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter wählen eine Bestossung, die dem Standort und der Ertragsfähigkeit der Weideflächen angepasst ist. Sie sorgen dafür, dass durch das Weiden keine Trittschäden entstehen. Die Bestossung ist wenn nötig anzupassen.
 
-3. Pflege der Zonen
-§ 11
+<sup>2</sup> Grenzen die Zone ohne Bewirtschaftung oder die Zone mit naturgemässer Waldbewirtschaftung an Weideland, sind sie in der Regel abzuzäunen. Dasselbe gilt für die Zone Mahd (ohne Pufferzonen), wenn Trittschäden entstehen können.
 
-Mähen
-In der Zone Mahd und in der Zone mit leichter Düngung (ohne Pufferzonen) ist die
-Vegetation einmal pro Jahr zu schneiden.
+<sup>3</sup> In den Pufferzonen dürfen alle Weidtierarten weiden, wenn dadurch die Schutzzonen nicht beeinträchtigt werden.
 
-1
+###### § 13 Düngen
 
-2
+<sup>1</sup> In der Zone mit leichter Düngung kann alle zwei Jahre gut verrotteter Mist ausgeführt werden. Abweichungen sind durch Pflege- und Bewirtschaftungsvereinbarungen oder durch Verfügung festzulegen.
 
-Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und
-Wald, gelten die darin festgelegten Schnittzeitpunkte oder -intervalle.
-3
+###### § 14 Holztransporte
 
-Ist nichts vereinbart, darf der früheste Schnitt gemacht werden:
-Gebiet oder Zone nach
+<sup>1</sup> Holztransporte über Land, das in der Zone ohne Bewirtschaftung oder in der Zone mit naturgemässer Waldbewirtschaftung liegt, sind mit der Dienststelle Landwirtschaft und Wald abzusprechen. \*
 
-Zone Mahd
+<sup>2</sup> Holztransporte über Land, das in der Zone Mahd, in der Zone Weid oder in der Zone mit leichter Düngung liegt oder zu den Pufferzonen gehört, sind mit aller Sorgfalt durchzuführen, damit die Schutzziele nicht beeinträchtigt werden. Besonders sind Schäden an der Vegetation zu vermeiden.
 
-Landwirtschaftlicher Zonenverordnung 11
+<sup>3</sup> Die Holztransporte sind bei günstiger Witterung durchzuführen, namentlich bei gefrorenem Boden, genügend Schnee oder, in höheren Lagen, in trockeneren Perioden. Wenn nötig sind Spezialfahrzeuge zu verwenden.
 
-Talgebiet
-Bergzone I und II
-Bergzone III und IV
-Sömmerungsgebiet
+<sup>4</sup> Allfällige Schäden sind umgehend zu beheben.
 
-Zone mit leichter
-Düngung
+## 2.4 Beiträge
 
-15. September
-1. September
-15. August
-15. August
+###### § 15 Pflegebeiträge und Abgeltung von Mindererträgen
 
-1. Juli
-15. Juli
-15. Juli
-15. Juli
+<sup>1</sup> Die Beiträge an die Aufwendungen für die Pflege und die Abgeltung von Mindererträgen aufgrund von Schutzmassnahmen nach dieser Verordnung richten sich nach den Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz und dessen Verordnung[^10].
 
-4
+## 2.5 Ausnahmebewilligungen
 
-Das Schnittgut ist wegzuführen, im Talgebiet spätestens bis 15. Februar, im Berggebiet
-spätestens bis 15. April.
-5
+###### § 16 Voraussetzungen
 
-Für Pflegeschnitte in der Zone Weid gelten die Absätze 1–4 sinngemäss.
+<sup>1</sup> Ausnahmen von den Bestimmungen der §§ 4–14 können bewilligt werden, wenn
 
-§ 12
+- a. sie dem Schutz der Moore oder der Amphibienlaichgebiete dienen oder
+- b. ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht beeinträchtigt werden.
 
-Beweiden
-Die Bewirtschafterinnen und Bewirtschafter wählen eine Bestossung, die dem Standort
-und der Ertragsfähigkeit der Weideflächen angepasst ist. Sie sorgen dafür, dass durch
-das Weiden keine Trittschäden entstehen. Die Bestossung ist wenn nötig anzupassen.
-1
+<sup>2</sup> Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999[^11], die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979[^12] und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^13]. \*
 
-2
-Grenzen die Zone ohne Bewirtschaftung oder die Zone mit naturgemässer Waldbewirtschaftung an Weideland, sind sie in der Regel abzuzäunen. Dasselbe gilt für die Zone
-Mahd (ohne Pufferzonen), wenn Trittschäden entstehen können.
-3
+<sup>3</sup> Die Dienststelle Landwirtschaft und Wald kann Massnahmen verfügen, die von den Vorschriften dieser Verordnung abweichen, wenn der Schutz der Moore oder der Amphibienlaichgebiete dies erfordert.
 
-In den Pufferzonen dürfen alle Weidtierarten weiden, wenn dadurch die Schutzzonen
-nicht beeinträchtigt werden.
+###### § 17 Zuständigkeit
 
-10
-11
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft[^14] ist für Ausnahmebewilligungen nach den Artikeln 24 ff. RPG zuständig. \*
 
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-SR 912.1
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald ist für die anderen Ausnahmebewilligungen zuständig.
 
-6
+###### § 18 Anhörung
 
-Nr. 712c
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald ist bei den Bewilligungsverfahren, welche die Erstellung oder die Veränderung von Bauten und Anlagen zum Gegenstand haben, anzuhören.
 
-§ 13
+<sup>2</sup> ... \*
 
-Düngen
+# 3 Schlussbestimmungen
 
-In der Zone mit leichter Düngung kann alle zwei Jahre gut verrotteter Mist ausgeführt
-werden. Abweichungen sind durch Pflege- und Bewirtschaftungsvereinbarungen oder
-durch Verfügung festzulegen.
+###### § 19 Wiederherstellung des ursprünglichen Zustandes
 
-§ 14
+<sup>1</sup> Bauten, Anlagen und Bodenveränderungen nach § 4, die nach dem 1. Juni 1983 in Moorbiotopen von nationaler Bedeutung[^15] erstellt oder vorgenommen wurden, müssen abgebrochen oder rückgängig gemacht werden, wenn sie den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz entsprechen, rechtskräftig bewilligt worden sind.
 
-Holztransporte
+<sup>2</sup> Der ursprüngliche Zustand ist wieder herzustellen.
 
-1
+<sup>3</sup> Ist die Wiederherstellung des ursprünglichen Zustandes nicht möglich oder für die Erreichung des Schutzziels unverhältnismässig, ist für angemessenen Ersatz oder Ausgleich zu sorgen.
 
-Holztransporte über Land, das in der Zone ohne Bewirtschaftung oder in der Zone mit
-naturgemässer Waldbewirtschaftung liegt, sind mit der Dienststelle Landwirtschaft und
-Wald abzusprechen. 12
-2
+<sup>4</sup> Die Kosten der Wiederherstellung des ursprünglichen Zustandes, des Ersatzes oder des Ausgleichs gehen zulasten der Personen, welche die Bauten, Anlagen und Bodenveränderungen ausgeführt oder verursacht haben.
 
-Holztransporte über Land, das in der Zone Mahd, in der Zone Weid oder in der Zone
-mit leichter Düngung liegt oder zu den Pufferzonen gehört, sind mit aller Sorgfalt
-durchzuführen, damit die Schutzziele nicht beeinträchtigt werden. Besonders sind Schäden an der Vegetation zu vermeiden.
-3
+###### § 20 Strafbestimmungen
 
-Die Holztransporte sind bei günstiger Witterung durchzuführen, namentlich bei gefrorenem Boden, genügend Schnee oder, in höheren Lagen, in trockeneren Perioden. Wenn
-nötig sind Spezialfahrzeuge zu verwenden.
-4
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. \*
 
-Allfällige Schäden sind umgehend zu beheben.
+<sup>2</sup> Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
 
-4. Beiträge
-§ 15
+###### § 21 Aufhebung eines Erlasses
 
-Pflegebeiträge und Abgeltung von Mindererträgen
-Die Beiträge an die Aufwendungen für die Pflege und die Abgeltung von Mindererträgen aufgrund von Schutzmassnahmen nach dieser Verordnung richten sich nach den Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz und dessen Verordnung 13.
+<sup>1</sup> Die Verordnung zum Schutz der Moore Mettilimoos, Nesslebrunnebode, Geuggelhusemoos und Fuchseremoos in Finsterwald, Gemeinde Entlebuch, vom 20. Oktober 1989[^16] wird aufgehoben.
 
-5. Ausnahmebewilligungen
-§ 16
+###### § 22 Inkrafttreten
 
-Voraussetzungen
+<sup>1</sup> Die Verordnung tritt am 1. Dezember 1999 in Kraft. Sie ist zu veröffentlichen.
 
-1
+G 1999 309
 
-Ausnahmen von den Bestimmungen der §§ 4–14 können bewilligt werden, wenn
-a. sie dem Schutz der Moore oder der Amphibienlaichgebiete dienen oder
-b. ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften
-nicht zumutbar ist; die Schutzziele dürfen nicht beeinträchtigt werden.
+# Änderungstabelle - nach Paragraf
 
-12
-13
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 02.11.1999 | 01.12.1999 | Erstfassung | G 1999 309 |
+| § 2 Abs. 1 | 27.01.2012 | 01.03.2012 | geändert | G 2012 62 |
+| § 2 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 10 Abs. 4 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
+| § 14 Abs. 1 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
+| § 16 Abs. 2 | 27.11.2001 | 01.01.2002 | geändert | G 2001 385 |
+| § 17 Abs. 1 | 27.11.2001 | 01.01.2002 | geändert | G 2001 385 |
+| § 18 Abs. 2 | 18.12.2009 | 01.01.2010 | aufgehoben | G 2009 470 |
+| § 20 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
 
-Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470).
-SRL Nr. 710
+# Änderungstabelle - nach Beschlussdatum
 
-Nr. 712c
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 02.11.1999 | 01.12.1999 | Erlass | Erstfassung | G 1999 309 |
+| 27.11.2001 | 01.01.2002 | § 16 Abs. 2 | geändert | G 2001 385 |
+| 27.11.2001 | 01.01.2002 | § 17 Abs. 1 | geändert | G 2001 385 |
+| 12.12.2006 | 01.01.2007 | § 20 Abs. 1 | geändert | G 2006 451 |
+| 18.12.2009 | 01.01.2010 | § 10 Abs. 4 | geändert | G 2009 470 |
+| 18.12.2009 | 01.01.2010 | § 14 Abs. 1 | geändert | G 2009 470 |
+| 18.12.2009 | 01.01.2010 | § 18 Abs. 2 | aufgehoben | G 2009 470 |
+| 27.01.2012 | 01.03.2012 | § 2 Abs. 1 | geändert | G 2012 62 |
+| 04.12.2012 | 01.01.2013 | § 2 Abs. 3 | geändert | G 2012 349 |
 
-7
-
-2
-Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April
-1999 14, die Artikel 24 ff. des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 15 und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 16. 17
-3
-Die Dienststelle Landwirtschaft und Wald kann Massnahmen verfügen, die von den
-Vorschriften dieser Verordnung abweichen, wenn der Schutz der Moore oder der Amphibienlaichgebiete dies erfordert.
-
-§ 17
-
-Zuständigkeit
-
-1
-
-Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 18 ist für
-Ausnahmebewilligungen nach den Artikeln 24 ff. RPG zuständig. 19
-2
-
-Die Dienststelle Landwirtschaft und Wald ist für die anderen Ausnahmebewilligungen
-zuständig.
-
-§ 18
-
-Anhörung
-
-1
-
-Die Dienststelle Landwirtschaft und Wald ist bei den Bewilligungsverfahren, welche
-die Erstellung oder die Veränderung von Bauten und Anlagen zum Gegenstand haben,
-anzuhören.
-2
-
-... 20
-
-III. Schlussbestimmungen
-§ 19
-
-Wiederherstellung des ursprünglichen Zustandes
-Bauten, Anlagen und Bodenveränderungen nach § 4, die nach dem 1. Juni 1983 in
-Moorbiotopen von nationaler Bedeutung 21 erstellt oder vorgenommen wurden, müssen
-abgebrochen oder rückgängig gemacht werden, wenn sie den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz entsprechen,
-rechtskräftig bewilligt worden sind.
-1
-
-14
-
-SR 101
-SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 735
-17
-Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem
-1. Januar 2002 (G 2001 385).
-18
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
-19
-Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem
-1. Januar 2002 (G 2001 385).
-20
-Aufgehoben durch Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 470).
-21
-Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
-15
-16
-
-8
-2
-
-Nr. 712c
-Der ursprüngliche Zustand ist wieder herzustellen.
-
-3
-
-Ist die Wiederherstellung des ursprünglichen Zustandes nicht möglich oder für die Erreichung des Schutzziels unverhältnismässig, ist für angemessenen Ersatz oder Ausgleich zu sorgen.
-4
-
-Die Kosten der Wiederherstellung des ursprünglichen Zustandes, des Ersatzes oder des
-Ausgleichs gehen zulasten der Personen, welche die Bauten, Anlagen und Bodenveränderungen ausgeführt oder verursacht haben.
-
-§ 20
-
-Strafbestimmungen
-
-1
-
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen
-oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000
-Franken. 22
-
-2
-
-Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19
-verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird
-gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse
-bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
-
-§ 21
-
-Aufhebung eines Erlasses
-
-Die Verordnung zum Schutz der Moore Mettilimoos, Nesslebrunnebode, Geuggelhusemoos und Fuchseremoos in Finsterwald, Gemeinde Entlebuch, vom 20. Oktober 1989 23
-wird aufgehoben.
-
-§ 22
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Dezember 1999 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 2. November 1999
-Im Namen des Regierungsrates
-Der Schultheiss: Kurt Meyer
-Der Staatsschreiber: Viktor Baumeler
-
-22
-23
-
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-G 1989 332 (SRL Nr. 712c)
+[^1]: SRL Nr. 709a
+[^2]: Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+[^3]: Die Inventare über die Moore von regionaler Bedeutung liegen auf den Kanzleien der betroffenen Gemeinden und bei der Dienststelle Landwirtschaft und Wald auf.
+[^4]: Die Änderung vom 27. Januar 2012 tritt für das Grundstück Nr. 648, GB Root (Schutzplan M20) am 1. Dezember 2014 in Kraft.
+[^5]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5, 11 und 16–18 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+[^6]: SR 814.013
+[^7]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^9]: SR 912.1
+[^10]: SRL Nr. 710
+[^11]: SR 101
+[^12]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^13]: SRL Nr. 735
+[^14]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^15]: Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+[^16]: G 1989 332 (SRL Nr. 712c)
