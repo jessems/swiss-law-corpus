@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/174787/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/174788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ c) il veille à l’organisation adéquate des services d’administration gén�
 d) il détermine les attributions du directeur général et des cadres supérieurs;
 e) il adopte chaque année :
 1° le budget d’exploitation et le budget d’investissement,
-2° les comptes de clôture, soit bilan et compte de profits et pertes,
-3° le rapport de gestion qui sera présenté au Grand Conseil,
+2° les états financiers,(12)
+3° le rapport de gestion, (12)
 4° le rapport de la commission consultative pour la lutte contre les nuisances dues au trafic aérien et le transmet au Conseil d’Etat;
 f) il se prononce sur le rapport annuel de l’organe de contrôle;
 g) il fixe, sous réserve des compétences de l’autorité fédérale, les tarifs, émoluments et redevances aéroportuaires;
@@ -193,8 +193,8 @@ Chapitre IV Commission consultative pour la lutte contre les nuisances dues au t
 Art. 22 Principe
 Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : la commission consultative).
 Art. 23 Buts en général
-1 La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines, les associations de
 
+1 La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines, les associations de
 protection de l’environnement et les utilisateurs, soit en particulier les compagnies aériennes.
 2 Elle veille à ce que l’établissement tienne compte, dans son activité, des objectifs de protection de l’environnement conformément à l’article 2, alinéa 2.
 3 Elle donne son avis sur le bilan écologique de l’aéroport.
@@ -263,9 +263,11 @@ nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(6)
 Art. 37 Réserve générale
 1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l’article 36, est attribué à la réserve générale de l’établissement.
 2 Le bénéfice de l’établissement après attribution prévue à l’alinéa 1 est versé à l’Etat.
-Art. 38(7) Compétences du Conseil d’Etat
-Les budgets, approuvés par le conseil d'administration, sont transmis au Conseil d'Etat, avant le 15 décembre de chaque année. Les comptes rendus le sont avant le 31 mars suivant
-l'exercice clôturé. Ces documents sont accompagnés de rapports explicatifs. Le Conseil d'Etat se prononce sur ces documents dans les deux mois après réception.
+Art. 38(12) Compétences du Conseil d’Etat
+1 Les budgets d'exploitation et d'investissement adoptés par le conseil d'administration sont transmis au Conseil d'Etat, avant le 15 décembre de chaque année, pour approbation. Ils
+sont accompagnés de rapports explicatifs.
+2 Les états financiers ainsi que le rapport de gestion annuel sont remis au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet
+de loi relatif à leur approbation.
 
 Chapitre VII Dissolution
 Art. 39 Liquidation des biens
@@ -274,7 +276,6 @@ Art. 39 Liquidation des biens
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 40(6)
-
 Art. 41 Transfert du personnel
 Droits acquis du personnel
 
@@ -314,6 +315,7 @@ Entrée en vigueur
 06.09.2011
 03.09.2012
 14.09.2012
+04.10.2013
 
 25.06.1994
 07.02.1997
@@ -326,6 +328,7 @@ Entrée en vigueur
 06.09.2011
 03.09.2012
 23.03.2013
+01.01.2014
 
 Modifications :
 1. n.t. : dénomination du département (25/1c)
@@ -339,3 +342,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (25/1d)
 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c)
 11. a. : 41/3
+12. n.t. : 13/2e 2°, 13/2e 3°, 38
