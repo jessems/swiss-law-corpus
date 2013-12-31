@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.3"
 title: "Verordnung über die Durchführung der pauschalen Steueranrechnung"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/124975/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/124977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22417"
 format: "pdf"
 ---
@@ -26,15 +26,15 @@ durchgeführt.
 § 2.2 Der Antrag auf Steueranrechnung ist bei der Steuerverwal- Antrag
 tung desjenigen Kantons einzureichen, in dem der Antragsteller am auf SteuerEnde der Steuerperiode, in der die Erträgnisse fällig wurden, ansässig anrechnung
 war.
-§ 3. 1 Über die im Kanton Zürich eingereichten Anträge entschei- Entscheid
-det das kantonale Steueramt.3
+§ 3. 1 Über die im Kanton Zürich eingereichten Anträge ent- Entscheid
+scheidet das kantonale Steueramt.3
 2 Bei gänzlicher oder teilweiser Abweisung des Antrages ist der
 Entscheid kurz zu begründen.
 § 4. 1 Der Entscheid über die pauschale Steueranrechnung kann Rechtsmittel
 mit den gleichen Rechtsmitteln angefochten werden wie der Entscheid und Rechtsüber die Rückerstattung der eidgenössischen Verrechnungssteuer durch mittelinstanzen
 den Kanton.
 2 Über Einsprachen entscheidet das kantonale Steueramt, über
-Beschwerden die kantonalen Steuerrekurskommissionen.3
+Beschwerden das Steuerrekursgericht.4
 § 4 a.3 1 Der Maximalbetrag für die pauschale Steueranrechnung Berechnung des
 Maximalbetrags
 wird berechnet:
@@ -44,7 +44,7 @@ b. bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften nach M
 Grundtarif, Verheiratetentarif und Elterntarif) fest. Sie berücksichtigt
 dabei die durchschnittliche kantonale und kommunale Steuerbelastung, unter Ausschluss der Kirchensteuer und mit Einschluss der Bundessteuer.
 
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 1
 
@@ -94,10 +94,17 @@ Abrechnung
 2 Die Aufteilung des Anteils der Gemeinde, in der der Antragsteller ansässig ist, auf die einzelnen Gemeindegüter soll vom Gemeindesteueramt aufgrund der Sollbeträge der vorläufigen Abrechnung über
 die Gemeindesteuern vorgenommen werden.2
 
+2
+
+V über die Durchführung der pauschalen Steueranrechnung
+
+634.3
+
 III. Schlussbestimmungen
 § 10. Diese Verordnung tritt am 1. Januar 1968 in Kraft.
 
 Inkrafttreten
+
 1
 
 OS 42, 845 und GS IV, 442. Vom Regierungsrat erlassen.
@@ -105,6 +112,10 @@ Fassung gemäss RRB vom 13. Juni 2001 (OS 56, 611). In Kraft seit 1. Januar
 2001.
 3 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 473; ABl 2010, 1481). In Kraft
 seit 1. August 2010.
+4 Fassung gemäss RRB vom 28. August 2013 (OS 68, 386; ABl 2013-09-13). In
+Kraft seit 1. Januar 2014.
 2
 
-2
+1. 1. 14 - 83
+
+3
