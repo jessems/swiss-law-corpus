@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "511.310"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Wehrpflichtersatz"
+title: "Einführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/83154/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16835"
 format: "pdf-layout"
 ---
 
-# Kantonale Vollzugsverordnung zum Bundesgesetz über den Wehrpflichtersatz[^1]
+# Einführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz[^1]
 
 (Vom 19. April 2000)
 
@@ -49,18 +49,20 @@ Das Verwaltungsgericht ist Rekurskommission im Sinne von Art. 22 Abs. 3 WPEG.
 
 # II. Schlussbestimmungen
 
-###### § 5 Aufhebung eines Erlasses
+###### § 5[^2] Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Militärpflichtersatz vom 4. Mai 1961[^2] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Militärpflichtersatz vom 4. Mai 1961[^3] aufgehoben.
 
-###### § 6 Inkrafttreten
+###### § 6[^4] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^3]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
-[^1]: Abl 2000 635.
-[^2]: GS 14-474.
-[^3]: In Kraft getreten am 1. Juli 2000 (Abl 2000 930).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl 2000 635 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80at) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 25. September 2013.
+[^3]: GS 14-474.
+[^4]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^5]: In Kraft getreten am 1. Juli 2000 (Abl 2000 930); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
