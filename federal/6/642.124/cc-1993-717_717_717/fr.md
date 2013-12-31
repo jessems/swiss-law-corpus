@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 1er janvier 2013)
+du 10 décembre 1992 (Etat le 1er janvier 2014)
 
 Le Département fédéral des finances,
 vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990
@@ -142,7 +142,7 @@ Impôt fédéral direct. Echéance et intérêts
 
 Annexe4
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2013, les taux applicables à
+Le tableau5 ci-dessous indique, pour l’année civile 2014, les taux applicables à
 l’intérêt moratoire (art. 3, al. 2), à l’intérêt rémunératoire (art. 4, al. 3) et à l’intérêt
 sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
@@ -155,22 +155,23 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2013
-20126
-20117
-20108
-20099
-200810
-200711
-200612
-200513
-200414
-200315
-200216
-200117
+2014
+20136
+20127
+20118
+20109
+200910
+200811
+200712
+200613
+200514
+200415
+200316
+200217
 
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
@@ -181,8 +182,8 @@ sur paiements préalables
 3,5
 4,0
 4,0
-4,5
 
+0,25
 0,25
 1,0
 1,0
@@ -195,7 +196,6 @@ sur paiements préalables
 1,0
 1,5
 1,5
-2,0
 
 4
 5
@@ -212,10 +212,11 @@ sur paiements préalables
 16
 17
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 21 sept. 2012, en vigueur depuis
-le 1er janv. 2013 (RO 2012 5425).
-Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 sept. 2013, en vigueur depuis
+le 1er janv. 2014 (RO 2013 3507).
+Pour mémoire, le tableau contient également les taux d’intérêts fixés antérieurement
 et auxquels on a encore souvent recours.
+Mod. du 21 sept. 2012, RO 2012 5425
 Mod. du 29 sept. 2011, RO 2011 4545
 Mod. du 23 nov. 2010, RO 2010 5189
 Mod. du 22 sept. 2009, RO 2009 5397
@@ -227,7 +228,6 @@ Mod. du 2 nov. 2004, RO 2004 4621
 Mod. du 19 nov. 2003, RO 2003 4287
 Mod. du 19 nov. 2002, RO 2002 4055
 Mod. du 28 nov. 2001, RO 2001 3088
-Mod. du 27 nov. 2000, RO 2000 2862
 
 3
 
