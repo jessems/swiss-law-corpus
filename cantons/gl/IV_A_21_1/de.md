@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2011-11-17"
-source: "https://www.lexfind.ch/tolv/33014/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/33015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 17. November 2011)
+Vom 24. Januar 1991 (Stand 1. Januar 2014)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -362,7 +362,8 @@ Bedeutung
 1
 
 Das Abendmahl ist ein von Jesus Christus eingesetztes Zeichen, das uns
-sein Sterben am Kreuz, seine Gegenwart und die von ihm gestiftete Gemeinschaft sinnenfällig nahebringt.
+sein Sterben am Kreuz, seine Gegenwart und die von ihm gestiftete
+Gemeinschaft sinnenfällig nahebringt.
 Art. 34
 1
 
@@ -416,7 +417,8 @@ Anderer Rahmen
 1
 
 Abendmahlsfeiern sind auch möglich ausserhalb des Gemeindegottesdienstes, zum Beispiel an einer Tagung, im häuslichen Kreis, bei kranken
-oder invaliden Menschen oder innerhalb einer Agape, das heisst einer Gemeindemahlzeit.
+oder invaliden Menschen oder innerhalb einer Agape, das heisst einer
+Gemeindemahlzeit.
 2
 Ausschlaggebend für den Abendmahlscharakter ist die Zitierung des neutestamentlichen Einsetzungsberichtes mit den dazugehörigen Einsetzungsworten.
 1.1.2.3. Trauung
@@ -452,7 +454,8 @@ Verpflichtung des Pfarrers oder der Pfarrerin
 
 Der Pfarrer oder die Pfarrerin ist gehalten, Trauungen ihrer Gemeindeglieder nach Möglichkeit auch auswärts zu übernehmen.
 2
-Wohnen weder das Hochzeitspaar noch dessen Eltern in der Kirchgemeinde des Pfarrers oder der Pfarrerin, so steht es diesen frei, ob sie die Trau ung übernehmen wollen.
+Wohnen weder das Hochzeitspaar noch dessen Eltern in der Kirchgemeinde des Pfarrers oder der Pfarrerin, so steht es diesen frei, ob sie die Trauung
+übernehmen wollen.
 7
 
 IV A/21/1
@@ -933,7 +936,8 @@ werden.
 2
 Gemeinden können sich zur Erfüllung dieser Aufgabe zusammenschliessen.
 3
-Auf kantonaler Ebene werden insbesondere Angebote im Rahmen der Arbeitsgemeinschaft für Kirchliche Schulung (AKS) gemacht.
+Auf kantonaler Ebene werden insbesondere Angebote im Rahmen der
+Arbeitsgemeinschaft für Kirchliche Schulung (AKS) gemacht.
 
 1.3. Auftrag zu dienendem Handeln
 1.3.1. Seelsorge und Diakonie
@@ -971,8 +975,8 @@ Träger
 
 Jedes einzelne Gemeindeglied trägt mit an der Verantwortung für die Erhaltung und den Aufbau sozialer Netze zur gegenseitigen Hilfe.
 2
-Für Seelsorge und Diakonie setzt die Gemeinde speziell geeignete Gemeindeglieder ein, in der Regel Personen mit theologischer, Sozialarbeiter-,
-Gemeindehelfer- oder diakonischer Ausbildung.
+Für Seelsorge und Diakonie setzt die Gemeinde speziell geeignete
+Gemeindeglieder ein, in der Regel Personen mit theologischer, Sozialarbeiter-, Gemeindehelfer- oder diakonischer Ausbildung.
 3
 Sie ermöglicht ihnen Aus- und Weiterbildung.
 
@@ -986,7 +990,8 @@ Initiative und Zusammenarbeit
 1
 
 Wo seelische, materielle oder soziale Probleme die personellen oder fachlichen Hilfsmöglichkeiten der Kirchgemeinde übersteigen, beteiligt sie sich an
-Projekten zum Aufbau regionaler oder kantonaler Hilfsangebote, oder sie arbeitet mit anderen Institutionen zusammen, die bereits Hilfe anbieten.
+Projekten zum Aufbau regionaler oder kantonaler Hilfsangebote, oder sie
+arbeitet mit anderen Institutionen zusammen, die bereits Hilfe anbieten.
 Art. 92
 
 Ausbildung und Weiterbildung
@@ -1068,7 +1073,7 @@ auseinander.
 Sie setzt sich dort ein, wo Recht und Gerechtigkeit gefährdet sind oder
 missachtet werden.
 3
-Sie unterstützt und fördert die Bildung von Institutionen, die sich benach teiligter Menschen annehmen.
+Sie unterstützt und fördert die Bildung von Institutionen, die sich benachteiligter Menschen annehmen.
 Art. 100
 
 Ökumene
@@ -1148,7 +1153,7 @@ Für die Zugehörigkeit von Evangelisch-Reformierten in Grenzgemeinden
 beidseits der Kantonsgrenze zu einer Kirchgemeinde des jeweils anderen
 Kantons gelten die bisherigen Verträge oder das bisherige Gewohnheitsrecht.
 2
-Neue Verträge kann der örtliche Kirchenrat unter Vorbehalt der Genehmigung durch die Synode abschliessen.
+Neue Verträge kann der örtliche Kirchenrat unter Vorbehalt der Genehmi gung durch die Synode abschliessen.
 3
 Die Zugehörigen sind unter Vorbehalt anderslautender Verträge in den
 Rechten und Pflichten den übrigen Mitgliedern der Kirchgemeinde gleichgestellt.
@@ -1381,9 +1386,10 @@ Jahresrechnung und Budget
 
 1
 
-Der Kirchenrat legt alljährlich der Kirchgemeindeversammlung Jahresrechnung und Budget zur Genehmigung vor.
+Der Kirchenrat legt alljährlich der Kirchgemeindeversammlung Jahresrechnung und Budget zur Genehmigung vor. Diese richten sich nach dem einheitlichen Kontoplan der Landeskirche gemäss Artikel 217 Absatz 3 Buchstabe e1. *
 2
-Die Kirchgemeinden sind gehalten, auch Steuerbeträge für Werke der inneren und äusseren Mission und für die Entwicklungszusammenarbeit zur Verfügung zu stellen.
+Die Kirchgemeinden sind gehalten, auch Steuerbeträge für Werke der Diakonie, Mission und für die Entwicklungszusammenarbeit zur Verfügung zu
+stellen. *
 1.5.2. Erstellung und Unterhalt der kircheneigenen Gebäude
 Art. 125
 
@@ -1434,7 +1440,6 @@ Mietvertrag
 
 Der Kirchenrat regelt in einem Vertrag Miete und Nebenkosten für die von
 kirchlichen Mitarbeitern und Mitarbeiterinnen benutzten kircheneigenen Gebäude.
-
 22
 
 IV A/21/1
@@ -1493,7 +1498,8 @@ Verwaltung
 
 1
 
-Der Kirchenrat regelt die ordnungsgemässe Verwaltung der eingegangenen Spendengelder.
+Der Kirchenrat regelt die ordnungsgemässe Verwaltung der eingegangenen
+Spendengelder.
 2
 Die eingegangenen Beträge werden möglichst bald ihrer Zweckbestimmung zugeführt.
 3
@@ -1602,8 +1608,9 @@ Stellung
 Der Kirchenrat ist die leitende, vollziehende und verwaltende Behörde der
 Kirchgemeinde.
 2
-Der Kirchenrat unterstützt die Verkündigung des Evangeliums und ist gemeinsam mit den ordinierten Amtspersonen verantwortlich für das Leben in
-der Kirchgemeinde. *
+Der Kirchenrat unterstützt die Verkündigung des Evangeliums und ist
+gemeinsam mit den ordinierten Amtspersonen verantwortlich für das Leben
+in der Kirchgemeinde. *
 Art. 143a * Behördenweiterbildung
 1
 
@@ -1674,7 +1681,7 @@ Wahlvorschriften und Konstituierung
 
 Für die Wahl der Kirchenräte und Kirchenrätinnen gelten die Bestimmungen des staatlichen Rechts.
 2
-Der Präsident oder die Präsidentin sowie der Verwalter oder die Verwalte rin werden direkt in ihre Ämter gewählt.
+Der Präsident oder die Präsidentin sowie der Verwalter oder die Verwalterin werden direkt in ihre Ämter gewählt.
 3
 Im Übrigen konstituiert sich der Kirchenrat selber, wobei der Verwalter
 oder die Verwalterin nicht gleichzeitig als Vizepräsident oder Vizepräsidentin
@@ -1851,8 +1858,8 @@ Ferienanspruch
 
 1
 
-Angestellte der Kirchgemeinde haben bis zum zurückgelegten 40. Altersjahr Anrecht auf vier Wochen, vom 41. Altersjahr an auf fünf und vom 61. Altersjahr an auf sechs Wochen Ferien pro Jahr. Die Ferien sind in der Regel
-während der Schulferien zu beziehen.
+Angestellte der Kirchgemeinde haben bis zum zurückgelegten 60. Altersjahr Anrecht auf fünf Wochen und vom 61. Altersjahr an auf sechs Wochen
+Ferien pro Jahr. Die Ferien sind in der Regel während der Schulferien zu beziehen. *
 Art. 160
 
 Entschädigung bei Krankheit oder Unfall
@@ -1892,8 +1899,10 @@ Gottesdienst und kirchliche Handlungen. Zusätzlich zur eigenen Verkündigungst�
 Die Gestaltung des Jugendgottesdienstes und die Vorbereitung der
 Sonntagsschule gehören mit in diesen Aufgabenbereich.
 b.
-Seelsorge und Diakonie. Diese gehören zur Aufgabe der ganzen Gemeinde. Als speziell ausgebildete Fachperson ist der Pfarrer oder die
-Pfarrerin angehalten, über die eigenen Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste einzuführen und sie in ihrer Arbeit zu begleiten.
+Seelsorge und Diakonie. Diese gehören zur Aufgabe der ganzen
+Gemeinde. Als speziell ausgebildete Fachperson ist der Pfarrer oder
+die Pfarrerin angehalten, über die eigenen Tätigkeiten hinaus Gemeindeglieder und Gruppen in diese Dienste einzuführen und sie in ihrer
+Arbeit zu begleiten.
 c.
 Gemeindeaufbau. Durch das Engagement in Jugendarbeit und Erwachsenenbildung, durch die Betreuung der Mitarbeiterinnen und Mitarbeiter sowie die Animation von Gruppen und Projekten trägt der
 Pfarrer oder die Pfarrerin zum Aufbau einer mündigen Kirchgemeinde
@@ -1942,7 +1951,8 @@ Erfüllung der Aufgaben, Freisonntage, Kanzeltausch
 1
 
 Gemeindepfarrer und Gemeindepfarrerinnen fördern in Zusammenarbeit
-mit dem örtlichen Kirchenrat die aktive und selbstständige Mitarbeit von Gemeindegliedern.
+mit dem örtlichen Kirchenrat die aktive und selbstständige Mitarbeit von
+Gemeindegliedern.
 2
 Sie können in ihren Aufgaben durch speziell geeignete Gemeindeglieder
 entlastet werden.
@@ -2188,8 +2198,8 @@ Art. 184a * Weiterbildung
 1
 
 Sozial-diakonische Mitarbeiterinnen und Mitarbeiter sowie Katechetinnen
-und Katecheten sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung. Bei einem 100-ProzentPensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage
-pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
+und Katecheten sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf so genannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe
+Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
 2
 Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über
 den Besuch vertiefter Weiterbildung oder Langzeitweiterbildung befinden.
@@ -2471,35 +2481,24 @@ Zweck der Kasse
 
 Die Kasse der Evangelisch-Reformierten Landeskirche dient folgenden
 Zwecken:
-a.
-Gewährleistung der gesamtkirchlichen Dienste;
+a. * Gewährleistung der gesamtkirchlichen Aufgaben, den regionalen
+Diensten und ständigen Aufträgen;
 b. * Unterstützung der Aufgaben der Kirchgemeinden durch einen Finanzausgleich unter den Kirchgemeinden;
 c. * ……
+c1. * Verwaltung der Reformierten Landeskirche des Kantons Glarus;
 d.
 Unterstützung der Weiterbildung von kirchlichen Mitarbeitern und Mitarbeiterinnen;
-e.
-Leistung von Pflichtbeiträgen an
-1.
-den Schweizerischen Evangelischen Kirchenbund, dessen Institutionen und Hilfswerke und die von der Kirchenbundsversammlung beschlossenen besonderen Ausgaben,
-2.
-den Evangelischen Mediendienst,
-3.
-den Verein zur Herausgabe des Gesangbuches der evangelisch-reformierten Kirchen der deutschsprachigen Schweiz,
-4.
-das Konkordat betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst;
-f.
-Leistung von Beiträgen an
-1.
-die von der Deutschschweizerischen Kirchenkonferenz empfohlenen Unterstützungen,
-2.
-weitere Institutionen, denen die Landeskirche als Mitglied angehört;
+e. * Leistung von Pflichtbeiträgen gemäss den Beschlüssen der Synode;
+1. * ……
+2. * ……
+3. * ……
+4. * ……
+f. * Leistung von Beiträgen gemäss den Beschlüssen des kantonalen Kirchenrates;
+1. * ……
+2. * ……
 g.
 Finanzierung weiterer von der Synode oder vom kantonalen Kirchenrat
 beschlossener einmaliger oder wiederkehrender Ausgaben.
-
-41
-
-IV A/21/1
 Art. 204
 
 Einnahmen
@@ -2507,76 +2506,64 @@ Einnahmen
 1
 
 Die Einnahmen der Kasse der Evangelisch-Reformierten Landeskirche bestehen aus
-a.
-Abgaben der Kirchgemeinden zum Finanzausgleich gemäss dem Gesetz über das Steuerwesen des Kantons Glarus;
+a. * den von der Synode beschlossenen Abgaben;
 b.
 den von der Synode beschlossenen Steuerbeiträgen der Kirchgemeinden;
+41
+
+IV A/21/1
 c.
-den Zinsen des Vermögens der Evangelisch-Reformierten Landeskirche;
 d.
+
+den Zinsen des Vermögens der Evangelisch-Reformierten Landeskirche;
 Schenkungen und Vermächtnissen.
+
 Art. 205
 
 Bezahlung der Gemeindebeiträge
 
 1
 
-Die Steuerbeiträge der Kirchgemeinden gemäss vorgängigem Artikel Buchstabe b werden jeweils von der Synode in Prozenten der einfachen Steuer
-gemäss dem Gesetz über das Steuerwesen des Kantons Glarus beschlossen.
+Die Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b
+werden jeweils von der Synode in Prozenten der einfachen Steuer gemäss
+der Steuergesetzgebung des Kantons Glarus beschlossen. *
 2
-Die Beiträge gemäss Buchstaben a und b des vorgängigen Artikels sind
-bis spätestens Ende März der Kasse der Evangelisch-Reformierten Landeskirche zu überweisen.
-Art. 206
-
-Verwendung der Abgaben zum Finanzausgleich
-
-1
-
-Die Abgaben der Kirchgemeinden gemäss Artikel 204 Buchstabe a dienen
-dem Finanzausgleich unter den Kirchgemeinden. Darunter fallen:
-a. * Ausgleichszahlungen an Kirchgemeinden mit unterdurchschnittlicher
-Steuerkraft;
-b.
-Finanzierung von Diensten im regionalen Bereich;
-c. * ……
-d.
-Mitfinanzierung der Weiterbildung der kirchlichen Angestellten und
-freiwilliger Mitarbeiter und Mitarbeiterinnen;
-e.
-Äufnung eines Ausgleichsfonds zum Zweck der Subventionierung von
-Bauvorhaben der Kirchgemeinden.
-f. * Auszahlung eines Beitrags an die Kirchgemeinde Braunwald aufgrund
-der Weitläufigkeit und Autofreiheit von Braunwald.
-2
-Die Berechnung der Ausgleichszahlungen gemäss Absatz 1 Buchstabe a
-wird in einer Verordnung von der Synode festgelegt. *
-Art. 207
-
-Verwendung der übrigen Einnahmen
-
-1
-
-Die übrigen Einnahmen der Landeskirche sind bestimmt für gesamtkirchliche Aufgaben und für die Verwaltung der Landeskirche.
+Diese Beiträge sind bis spätestens Ende März der Kasse der EvangelischReformierten Landeskirche zu überweisen. *
+Art. 206 * ……
+Art. 207 * ……
 Art. 208 * ……
+Art. 208a * Sonderrechnung Finanzausgleich
+1
 
-42
-
-IV A/21/1
+Die Evangelisch-Reformierte Landeskirche unterhält eine Sonderrechnung
+Finanzausgleich für folgende Zwecke:
+a.
+Steuerkraftausgleich unter den Kirchgemeinden;
+b.
+Beiträge an Gemeinde-Reorganisationen;
+c.
+Beiträge für besondere Lasten der Kirchgemeinden.
+2
+Diese Sonderrechnung Finanzausgleich wird gespiesen durch Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b.
+3
+Die Bedingungen für einen Anspruch aus der Sonderrechnung Finanzausgleich sind in einer Verordnung der Synode festgelegt.
 Art. 209
+1
 
 Baufonds
-
-1
 
 Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum
 Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden und der
 Landeskirche. *
 2
-Dieser Fonds wird gespiesen durch Beiträge aus dem Finanzausgleich gemäss Artikel 206 Absatz 1 Buchstabe e und nach Bedarf durch Steuerbeiträge der Kirchgemeinden gemäss Beschluss der Synode.
+Dieser Fonds wird gespiesen durch Beiträge gemäss Artikel 204 Buchstabe b. *
 3
 Die Bedingungen für Zahlungen aus dem Fonds sind in einer Verordnung
 festgelegt.
 
+42
+
+IV A/21/1
 2.2. Organe der Evangelisch-Reformierten Landeskirche
 2.2.1. Aktivbürgerschaft
 Art. 210
@@ -2613,10 +2600,7 @@ b.
 Zweite Verteilung: Die Zahl der evangelischen Wohnbevölkerung der
 verbleibenden Kirchgemeinden wird durch die Zahl der noch nicht zugeteilten Sitze geteilt. Das auf die nächste ganze Zahl aufgerundete
 Ergebnis ist für die zweite Verteilung massgebend. Jede Kirchgemeinde erhält nun soviele Sitze, als die neue Verteilungszahl in ihrer Mitgliederzahl enthalten ist.
-
-43
-
-IV A/21/1
+c.
 Restverteilung: Die restlichen Sitze werden auf die Kirchgemeinden mit
 den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Kirchgemeinden die gleiche Restzahl, so wird der letzte Sitz derjenigen
 Kirchgemeinde zugeteilt, die nach der Teilung ihrer Mitgliederzahl
@@ -2624,8 +2608,10 @@ durch die für die erste Verteilung massgebende Zahl den grössten
 Rest aufwies.
 2
 Für die Verteilung ist das amtlich veröffentlichte Ergebnis der letzten Volkszählung massgebend. Der kantonale Kirchenrat stellt nach jeder Volkszählung die Sitzverteilung fest.
-c.
 
+43
+
+IV A/21/1
 Art. 213
 
 Reglement
@@ -2651,9 +2637,10 @@ Hinweis
 
 Für die Zusammensetzung und Konstituierung des kantonalen Kirchenrates sind die Artikel 48 und 49 der Kirchenverfassung massgebend.
 Art. 216
-1
 
 Wahlkompetenz
+
+1
 
 Aufgrund der in Artikel 50 der Kirchenverfassung genannten Aufgaben ist
 der kantonale Kirchenrat insbesondere für folgende Wahlen zuständig:
@@ -2669,24 +2656,24 @@ Wahl des oder der Abgeordneten in die Theologische Konkordatsprüfungsbehörde;
 e.
 Wahl des Arbeitgebervertreters oder der Arbeitgebervertreterin und eines Stellvertreters oder einer Stellvertreterin in den Stiftungsrat der
 Pensionskasse PERKOS;
-44
-
-IV A/21/1
+f.
 Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist;
 g.
 Wahl der Angestellten auf dem Sekretariat;
 h. * Wahl von Vertrauenspersonen für den Bereich zum Schutz der persönlichen Integrität.
-f.
-
 Art. 217
+1
 
 Pflichten und Befugnisse
 
-1
-
 Der kantonale Kirchenrat ist die leitende und vollziehende Behörde der
 Evangelisch-Reformierten Landeskirche.
+
+44
+
+IV A/21/1
 2
+
 Er führt die Verwaltung der Landeskirche. Zu seinen Aufgaben gehört es,
 das kirchliche Handeln zu planen und zu koordinieren, Initiativen zu ergrei fen sowie die Landeskirche nach innen und aussen zu vertreten.
 3
@@ -2701,6 +2688,8 @@ Pflichtenheften für die von ihm gewählten Amtsinhaber und Amtsinhaberinnen;
 d.
 Anordnung und Empfehlung von Kollekten;
 e. * ……
+e1. * Erlass eines einheitlichen Kontoplanes für die Kirchgemeinden und die
+Kantonalkirche mit entsprechenden Ausführungsbestimmungen;
 f.
 periodische Besuche von Kirchgemeinden;
 g.
@@ -2720,10 +2709,6 @@ n. * Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen
 zur Anstellung;
 o.
 Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
-
-45
-
-IV A/21/1
 Art. 218
 
 Ausgabenkompetenz
@@ -2738,18 +2723,23 @@ Art. 218a * Regelung der Weiterbildung
 Der kantonale Kirchenrat erlässt ein Reglement, das weitere Bestimmungen über die Weiterbildung enthält, insbesondere über:
 a.
 die Ziele und Inhalte, denen Weiterbildungsangebote zu genügen haben;
+45
+
+IV A/21/1
 b.
-die Berichterstattung nach Abschluss der Weiterbildung;
 c.
-die Rückerstattungspflicht im Falle vorzeitigen Verlassens der Stelle;
 d.
-die Regelung der Stellvertretung während Weiterbildungsveranstaltungen sowie die Anforderungen an die Stellvertreterinnen und Stellvertreter;
 e.
-die Regelung der Kostenteilung zwischen Kirchgemeinde und Landeskirche sowie der Kostenbeteiligung der Weiterbildungsberechtigten;
 f.
-Supervision und Coaching;
 g.
+
+die Berichterstattung nach Abschluss der Weiterbildung;
+die Rückerstattungspflicht im Falle vorzeitigen Verlassens der Stelle;
+die Regelung der Stellvertretung während Weiterbildungsveranstaltungen sowie die Anforderungen an die Stellvertreterinnen und Stellvertreter;
+die Regelung der Kostenteilung zwischen Kirchgemeinde und Landeskirche sowie der Kostenbeteiligung der Weiterbildungsberechtigten;
+Supervision und Coaching;
 Weiterbildung bei Teilzeitanstellungen.
+
 Art. 218b * Verhaltensgrundsätze
 1
 
@@ -2765,30 +2755,29 @@ Hinweis
 Für die Wahl in das Dekanat und für seinen Aufgabenbereich gelten die Artikel 27 und 28 der Kirchenverfassung.
 2.2.5. Pfarrkonvent
 Art. 220
-1
 
 Hinweis
+
+1
 
 Die Mitgliedschaft im Pfarrkonvent und sein Aufgabenbereich richten sich
 nach Artikel 26 der Kirchenverfassung. Ordinierte Theologen und Theologinnen in einem anderen Dienst der Evangelisch-Reformierten Landeskirche als
 im Gemeindepfarramt sind ebenfalls stimmberechtigte Mitglieder des Pfarrkonvents.
-
-46
-
-IV A/21/1
 Art. 221
+1
 
 Zusätzliche Bestimmungen
 
-1
-
 Der Pfarrkonvent versammelt sich mindestens viermal im Jahr.
+2
 Die Teilnahme am Pfarrkonvent ist für Pfarrer und Pfarrerinnen sowie deren
 Vertreter und Vertreterinnen obligatorisch.
 3
 Der Pfarrkonvent wählt den Arbeitnehmervertreter oder die Arbeitnehmervertreterin und einen Stellvertreter oder eine Stellvertreterin in den Stiftungsrat der Pensionskasse PERKOS sowie die Verwaltungskommission der «Stiftung für Söhne evangelischer Pfarrer im Kanton Glarus».
-2
 
+46
+
+IV A/21/1
 2.2.6. Stiftungsräte
 Art. 222
 
@@ -2821,9 +2810,6 @@ Hinweis
 Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss Kirchenverfassung Artikel 54 und 55. Es ist ihr von seiten der Exekutive jede Erleichterung
 zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterlagen.
 
-47
-
-IV A/21/1
 2.3. Beauftragte der Landeskirche
 2.3.1. Allgemeine Bestimmung
 Art. 225
@@ -2843,6 +2829,9 @@ Voraussetzung
 
 Aufgrund einer speziellen Ausbildung können Pfarrer und Pfarrerinnen oder
 Laien in regionale Dienste gewählt werden.
+47
+
+IV A/21/1
 Art. 227
 
 Umfang
@@ -2868,16 +2857,13 @@ Dienste bestimmt die Synode. Die organisatorischen und rechtlichen Fragen
 werden in einer Verordnung geregelt.
 2.3.3. Ständige Aufträge
 Art. 231
-1
 
 Grundsatz
 
+1
+
 In Form eines ständigen Auftrags geschehen notwendige Dienste, die nicht
 im Rahmen eines regionalen Dienstes geregelt sind.
-
-48
-
-IV A/21/1
 Art. 232 * Beschreibung
 1
 
@@ -2895,6 +2881,10 @@ kirchlichen Zeitschrift.
 2
 Ein allfälliges Defizit trotz Festsetzung eines Richtpreises wird von der
 Kantonalkirche getragen.
+
+48
+
+IV A/21/1
 Art. 235 * Beauftragungen
 1
 
@@ -2927,9 +2917,6 @@ Die Bestellung des Sekretariats fällt innerhalb des von der Synode bestimmten U
 Die Wahl des Sekretariatsleiters oder der Sekretariatsleiterin im Hauptamt
 erfolgt durch den kantonalen Kirchenrat. *
 
-49
-
-IV A/21/1
 3. Schlussbestimmung
 Art. 239
 
@@ -2938,12 +2925,12 @@ Inkrafttreten
 1
 
 Diese Kirchenordnung tritt mit der Genehmigung durch die Synode und
-nach unbenütztem Ablauf der Referendumsfrist, beziehungsweise nach Gutheissung durch die Aktivbürgerschaft, in Kraft. Sie ersetzt die Kirchenordnung von 1950. Mit ihrem Inkrafttreten werden alle dazu in Widerspruch stehenden kirchlichen Erlasse aufgehoben.
+nach unbenütztem Ablauf der Referendumsfrist, beziehungsweise nach Gutheissung durch die Aktivbürgerschaft, in Kraft. Sie ersetzt die Kirchenordnung von 1950. Mit ihrem Inkrafttreten werden alle dazu in Widerspruch ste henden kirchlichen Erlasse aufgehoben.
 
 Übergangsbestimmung zu dem an der Herbst-Synode 2011 beschlossenen
 Unterrichtskonzept: Einführung Schuljahr 2012/2013; gültig für in die 1. Klasse Eintretende; Unterrichtsbeginn Basisstufe im 3. Jahr.
 
-50
+49
 
 IV A/21/1
 
@@ -3328,7 +3315,7 @@ geändert
 
 -
 
-51
+50
 
 IV A/21/1
 Beschluss
@@ -3751,7 +3738,7 @@ geändert
 
 SBE 2013 31
 
-52
+51
 
 IV A/21/1
 Beschluss
@@ -3884,7 +3871,217 @@ geändert
 
 SBE 2013 31
 
-53
+30.05.2013
+
+01.01.2014
+
+Art. 124 Abs. 1
+
+geändert
+
+SBE 2014 59
+
+30.05.2013
+
+01.01.2014
+
+Art. 124 Abs. 2
+
+geändert
+
+SBE 2014 59
+
+30.05.2013
+
+01.01.2014
+
+Art. 217 Abs. 3, e1.
+
+eingefügt
+
+SBE 2014 59
+
+14.11.2013
+
+01.01.2014
+
+Art. 159 Abs. 1
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, a.
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, c1.
+
+eingefügt
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, e.
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, e., 1.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, e., 2.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, e., 3.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, e., 4.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, f.
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, f., 1.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 203 Abs. 1, f., 2.
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 204 Abs. 1, a.
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 205 Abs. 1
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 205 Abs. 2
+
+geändert
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 206
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 207
+
+aufgehoben
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 208a
+
+eingefügt
+
+SBE 2014 60
+
+14.11.2013
+
+01.01.2014
+
+Art. 209 Abs. 2
+
+geändert
+
+SBE 2014 60
+
+52
 
 IV A/21/1
 
@@ -4219,6 +4416,26 @@ aufgehoben
 
 -
 
+Art. 124 Abs. 1
+
+30.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 59
+
+Art. 124 Abs. 2
+
+30.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 59
+
 Art. 136 Abs. 3
 
 12.11.2009
@@ -4249,6 +4466,19 @@ eingefügt
 
 -
 
+53
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 143 Abs. 2
 
 12.11.2009
@@ -4268,19 +4498,6 @@ Art. 143a
 eingefügt
 
 -
-
-54
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 144 Abs. 2, g.
 
@@ -4341,6 +4558,16 @@ Art. 158
 totalrevidiert
 
 -
+
+Art. 159 Abs. 1
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
 
 Art. 161 Abs. 1
 
@@ -4572,6 +4799,16 @@ eingefügt
 
 -
 
+Art. 203 Abs. 1, a.
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
 Art. 203 Abs. 1, b.
 
 11.11.2004
@@ -4591,6 +4828,149 @@ Art. 203 Abs. 1, c.
 aufgehoben
 
 -
+
+Art. 203 Abs. 1, c1.
+
+14.11.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2014 60
+
+Art. 203 Abs. 1, e.
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
+Art. 203 Abs. 1, e., 1.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+Art. 203 Abs. 1, e., 2.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+Art. 203 Abs. 1, e., 3.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+Art. 203 Abs. 1, e., 4.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+54
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 203 Abs. 1, f.
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
+Art. 203 Abs. 1, f., 1.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+Art. 203 Abs. 1, f., 2.
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
+Art. 204 Abs. 1, a.
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
+Art. 205 Abs. 1
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
+Art. 205 Abs. 2
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
+
+Art. 206
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
 
 Art. 206 Abs. 1, a.
 
@@ -4632,6 +5012,16 @@ eingefügt
 
 -
 
+Art. 207
+
+14.11.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 60
+
 Art. 208
 
 11.11.2004
@@ -4642,6 +5032,16 @@ aufgehoben
 
 -
 
+Art. 208a
+
+14.11.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2014 60
+
 Art. 209 Abs. 1
 
 31.05.2007
@@ -4651,6 +5051,16 @@ Art. 209 Abs. 1
 geändert
 
 -
+
+Art. 209 Abs. 2
+
+14.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2014 60
 
 Art. 216 Abs. 1, a.
 
@@ -4682,6 +5092,16 @@ aufgehoben
 
 -
 
+Art. 217 Abs. 3, e1.
+
+30.05.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2014 59
+
 Art. 217 Abs. 3, h.
 
 25.05.2000
@@ -4691,19 +5111,6 @@ Art. 217 Abs. 3, h.
 geändert
 
 -
-
-55
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 217 Abs. 3, n.
 
@@ -4825,4 +5232,4 @@ geändert
 
 -
 
-56
+55
