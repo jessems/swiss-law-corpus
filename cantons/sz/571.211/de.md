@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.211"
 title: "Kantonale Vollziehungsverordnung zum Epidemiengesetz und zum Tuberkulosegesetz"
 lang: "de"
-version: "1984-04-27"
-source: "https://www.lexfind.ch/tolv/82148/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16667"
 format: "pdf-layout"
 ---
@@ -113,26 +113,27 @@ Der Kanton kann an die Kurkosten tuberkulosekranker Patienten Beiträge ausricht
 
 # IV. Rechtspflege
 
-###### § 14 Rechtsmittel
+###### § 14[^5] Rechtsmittel
 
-Gegen Verfügungen und Anordnungen der mit dem Vollzug dieser Verordnung betrauten Organe kann gemäss der kantonalen Verordnung über die Verwaltungsrechtspflege Beschwerde geführt werden.
+Gegen Verfügungen und Anordnungen der mit dem Vollzug dieser Verordnung betrauten Organe kann gemäss dem Verwaltungsrechtspflegegesetz Beschwerde geführt werden.
 
 # V. Schlussbestimmungen
 
 ###### § 15 Aufhebung früherer Erlasse
 
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden die kantonalen Vollziehungsverordnungen zum Bundesgesetz betreffend Massnahmen gegen gemeingefährliche Epidemien, vom 31. Juli 1889,[^5] und zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose, vom 14. Februar 1933,[^6] sowie das Reglement vom 27. Februar 1957 über die Ausrichtung von Kantonsbeiträgen an die Kurkosten tuberkulosekranker Personen[^7] aufgehoben.
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden die kantonalen Vollziehungsverordnungen zum Bundesgesetz betreffend Massnahmen gegen gemeingefährliche Epidemien, vom 31. Juli 1889,[^6] und zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose, vom 14. Februar 1933,[^7] sowie das Reglement vom 27. Februar 1957 über die Ausrichtung von Kantonsbeiträgen an die Kurkosten tuberkulosekranker Personen[^8] aufgehoben.
 
 ###### § 16 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt nach der Genehmigung des Bundesrates[^8] mit der Veröffentlichung im Amtsblatt[^9] in Kraft. Sie wird in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt nach der Genehmigung des Bundesrates[^9] mit der Veröffentlichung im Amtsblatt in Kraft. Sie wird in die Gesetzsammlung aufgenommen.[^10]
 
-[^1]: GS 17-486.
+[^1]: GS 17-486 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 818.101
 [^3]: SR 818.102.
 [^4]: SRSZ 571.110.
-[^5]: RGS II 699.
-[^6]: GS 11-129.
-[^7]: GS 13-797.
-[^8]: Vom Bundesrat am 6. März 1984 genehmigt.
-[^9]: 27. April 1984.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: RGS II 699.
+[^7]: GS 11-129.
+[^8]: GS 13-797.
+[^9]: Vom Bundesrat am 6. März 1984 genehmigt.
+[^10]: 27. April 1984; Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
