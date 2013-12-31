@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177471/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/177472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31607"
 format: "pdf"
 ---
@@ -23,20 +23,8 @@ du 19 janvier 1995
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-Titre I(8) Système de contrôle interne (système qualité)
-Art. 1 (8) But
-1 Les entités visées à l'article 11 de la présente loi (ci-après : entités) mettent en place un système de contrôle interne adapté à leurs missions et à leur structure, dans le but d’appliquer
-les principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. Le système de contrôle interne est
-complété par un contrôle transversal des flux financiers et de la gestion des ressources humaines.
-2 Le pouvoir judiciaire s'inspire des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui lui sont applicables. (11)
-3 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables. (11)
-Art. 2 (8) Définition
-1 Le système de contrôle interne est un ensemble cohérent de règles d’organisation et de fonctionnement et de normes de qualité qui ont pour but d’optimiser le service au public, la
-qualité des prestations et la gestion des entités et de minimiser les risques économiques et financiers inhérents à l’activité de celles-ci.
-2 La mise en place et la maintenance du système de contrôle interne incombe à la direction des entités et au département des finances, en ce qui concerne le contrôle transversal.
-3 Le système de contrôle interne est mis en place sans délai et sera opérationnel dans toutes les entités au plus tard le 1 er janvier 2007.(9)
-Art. 3 (8) Certification
-Toute entité est encouragée à soumettre son système de contrôle interne à une autorité de certification désignée par le Conseil d’Etat.
+Titre I(15)
+[Art. 1, 2, 3] (15)
 
 Titre II(8) Surveillance de la gestion administrative et financière de l’Etat
 Chapitre I(8) Organe de surveillance
@@ -89,7 +77,6 @@ Chapitre II(8) Critères et principes applicables à l'exercice de la surveillan
 Art. 9 (8) Critères et principes
 L'inspection effectue ses contrôles selon les critères de la légalité, de la régularité et de la rentabilité, ainsi que selon les principes généraux de la révision et de l’audit.
 Art. 10(8) Normes applicables
-
 L'inspection applique, notamment :
 a) les normes d'audit de la Chambre fiduciaire suisse;
 b) les International Standards on Auditing (ISA) éditées par l'IFAC (Fédération internationale des experts comptables);
@@ -104,6 +91,7 @@ d) auprès des institutions cantonales de droit public;
 e) auprès des institutions privées dans lesquelles l'Etat possède une participation financière majoritaire ou une représentation majoritaire au sein des organes supérieurs de
 l'institution;
 f) auprès de tout organisme privé bénéficiant d'une subvention au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
+
 Art. 12(8) Compétences
 L'inspection est notamment compétente pour :
 a) la révision des comptes;
@@ -175,7 +163,6 @@ au Conseil d’Etat.
 Art. 21(8) Rapports transmis à l'inspection
 La commission des finances et la commission de contrôle de gestion, le Conseil d'Etat, les départements et les entités soumises à l'inspection lui transmettent systématiquement tous
 les rapports effectués à leur demande par des experts ou fiduciaires indépendants.
-
 Art. 22(8) Mesures correctives et autorités de recours
 1 Les mesures correctives relevant de la tenue des comptes et de l’adéquation du système de contrôle interne aux missions et à la structure de chaque entité sont obligatoires.
 2 Le délai de mise en œuvre est fixé par l'inspection après consultation du département auquel ou de l’autorité à laquelle l’entité contrôlée est rattachée.
@@ -189,6 +176,7 @@ l'inspection.
 2 Le Conseil d’Etat peut dispenser l'inspection d’intervenir simultanément dans ces cas. Il appartient néanmoins à cette dernière de prendre connaissance des rapports établis par les
 mandataires externes et de formuler toutes observations qu’elle juge nécessaires à ce sujet. L'inspection procède à des contrôles complémentaires si elle l’estime nécessaire.
 3 Si les mandataires externes constatent des défauts, des erreurs ou des lacunes dans la gestion des entités contrôlées, ils doivent en saisir sans délai l'inspection et l’autorité qui a
+
 donné le mandat. L'article 8, alinéas 4 et 5, est applicable. L’autorité supérieure habilitée, au sens de l’article 320, chiffre 2, du code pénal, à lever le secret de fonction est le Conseil
 d’Etat.
 Art. 24(8) Missions accomplies par le Grand Conseil ou confiées à des tiers
@@ -257,7 +245,6 @@ commission des finances. Il est rééligible une fois.
 Art. 34(8) Secrétariat
 1 La commission d’évaluation dispose des services d’un secrétaire permanent, qualifié dans les domaines de l’audit et de l’évaluation des politiques, qui dépend administrativement du
 département des finances.
-
 2 Le secrétaire de la commission d’évaluation a le statut d’agent spécialisé.
 Art. 35(13)
 Art. 36(8) Secret
@@ -269,6 +256,7 @@ Les membres de la commission d’évaluation doivent se désister lorsque l’ex
 ou de l’entreprise dans laquelle ils travaillent ou exercent une fonction de direction ou d’administration.
 Art. 38(8) Experts
 1 La commission d’évaluation peut s’entourer de l’avis d’experts si elle juge nécessaire leur intervention pour l’exécution d’un mandat d’évaluation.
+
 2 Dans ce cas, elle établit un budget qu’elle soumet à l’approbation du Conseil d’Etat.
 Art. 39(8) Auditions
 1 La commission d’évaluation établit la liste des personnes qu’elle souhaite auditionner dans le cadre de l’exécution d’un mandat. Elle adresse cette liste au conseiller d’Etat concerné,
@@ -345,6 +333,7 @@ Entrée en vigueur
 29.01.2010
 02.07.2010
 31.08.2010
+04.10.2013
 
 16.05.2006
 02.09.2008
@@ -352,6 +341,7 @@ Entrée en vigueur
 30.03.2010
 31.08.2010
 31.08.2010
+01.01.2014
 
 Modifications :
 1. n. : 5/e
@@ -374,3 +364,4 @@ n.t. : chap. I à IV, art. 1 à 33
 12. n.t. : 28/3
 13. n.t. : 32, 42/1; a. : 35
 14. n.t. : rectification selon 7C/1, B 2 05 (7/4)
+15. a. : titre I, 1, 2, 3
