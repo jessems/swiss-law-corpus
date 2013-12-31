@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Verordnung vom 4. April 2007 über die Bearbeitung von Personendaten in der Eidgenössischen Zollverwaltung (Datenbearbeitungsverordnung für die EZV)"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20131001-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in der Eidgenössischen Zollverwaltung
 631.061
 
 (Datenbearbeitungsverordnung für die EZV)1
-vom 4. April 2007 (Stand am 1. Oktober 2013)
+vom 4. April 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes
@@ -414,8 +414,7 @@ sowie der Kunden im gemeinsamen Versandverfahren;
 
 2.
 
-Daten über die finanziellen Bewegungen im Zusammenhang mit der Erhebung und Bewirtschaftung von Einnahmen, Ausgaben und geleisteten
-Sicherheiten.
+Daten über die finanziellen Bewegungen im Zusammenhang mit der Erhebung und Bewirtschaftung von Einnahmen, Ausgaben und geleisteten Sicherheiten.
 
 3. Zuständigkeit und Organisation
 Die OZD, Sektion Finanzen und Rechnungswesen, führt die Informationssysteme.
@@ -423,8 +422,7 @@ Die OZD, Sektion Finanzen und Rechnungswesen, führt die Informationssysteme.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Finanzen und
 Rechnungswesen, haben Zugriff auf die Daten und dürfen sie bearbeiten.
 5. Aufbewahrungsfrist
-Die in den Informationssystemen enthaltenen Daten werden nach zehn Jahren
-gelöscht.
+Die in den Informationssystemen enthaltenen Daten werden nach zehn Jahren gelöscht.
 
 10
 11
@@ -738,8 +736,7 @@ ZG im Abrufverfahren Zugriff auf die Daten.
 a.
 
 Die zuständigen Mitarbeiterinnen und Mitarbeiter des GWK und die für die
-Meldungen zuständigen Spezialistinnen und Spezialisten der Zollstellen
-haben Zugriff auf die Daten und dürfen sie bearbeiten.
+Meldungen zuständigen Spezialistinnen und Spezialisten der Zollstellen haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 b.
 
@@ -1027,8 +1024,7 @@ Bedürfnissen die Informationssysteme führen.
 4. Zugriff und Bearbeitung
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, der Zollkreisdirektionen und der Zollstellen haben Zugriff auf die Daten der eigenen
-Informationssysteme und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, der Zollkreisdirektionen und der Zollstellen haben Zugriff auf die Daten der eigenen Informationssysteme und dürfen sie bearbeiten.
 
 2.
 
@@ -1041,8 +1037,7 @@ Den zuständigen Mitarbeiterinnen und Mitarbeitern der vorgesetzten und
 unterstellten Stellen kann Zugriff auf die Daten gewährt werden.
 
 5. Aufbewahrungsfrist
-Die in den Informationssystemen enthaltenen Daten werden nach zehn Jahren
-gelöscht.
+Die in den Informationssystemen enthaltenen Daten werden nach zehn Jahren gelöscht.
 
 20
 
@@ -2211,8 +2206,8 @@ Ausländische Unternehmen mit steuerbarem Inlandumsatz
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe g ZG der
-Identifizierung von ausländischen Unternehmen, die mehr als 75 000 Franken
-Inlandumsatz erzielen, damit die OZD, Sektion Mehrwertsteuer, diese der Eidgenössischen Steuerverwaltung, Hauptabteilung Mehrwertsteuer, im Rahmen der Amtshilfe gestützt auf Artikel 54 Absatz 5 MWSTG weitermelden kann.
+Identifizierung von ausländischen Unternehmen, die mehr als 75 000 Franken Inlandumsatz erzielen, damit die OZD, Sektion Mehrwertsteuer, diese der Eidgenössischen Steuerverwaltung, Hauptabteilung Mehrwertsteuer, im Rahmen der Amtshilfe
+gestützt auf Artikel 54 Absatz 5 MWSTG weitermelden kann.
 2. Inhalt
 Das Informationssystem darf folgende Daten enthalten:
 1.
@@ -2311,8 +2306,7 @@ Zollordnung im Allgemeinen
 2.
 
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Sektion Untersuchung
-der Zollkreisdirektionen sowie der Lagezentren der Grenzwachtregionen
-haben:
+der Zollkreisdirektionen sowie der Lagezentren der Grenzwachtregionen haben:
 a. Zugriff auf die Daten des eigenen Informationssystems sowie des Informationssystems der Abteilung Strafsachen der OZD und der Sektion
 Operationen des Kommandos GWK und dürfen die Daten bearbeiten;
 b. Zugriff auf die Daten des allfälligen Informationssystems der Sektion
@@ -2364,8 +2358,7 @@ Suchbegriffe, Tarifnummern, statistische Schlüssel;
 
 5.
 
-bewilligte Veredelungsverkehre (Veredelungsarten, Veredelungsländer,
-Bewilligungsnummern, Waren und Mengen, Bemerkungen zu den Bewilligungen);
+bewilligte Veredelungsverkehre (Veredelungsarten, Veredelungsländer, Bewilligungsnummern, Waren und Mengen, Bemerkungen zu den Bewilligungen);
 
 6.
 
@@ -2461,8 +2454,7 @@ Die OZD, Sektion Ursprung und Textilien, führt das Informationssystem.
 
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion
-Ursprung und Textilien, haben Zugriff auf die Daten und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Ursprung und Textilien, haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
@@ -2471,8 +2463,7 @@ Veranlagung der Zollkreisdirektionen haben Zugriff auf die Daten und dürfen sie
 
 3.
 
-Im Internet können Personalien, Adresse und Bewilligungsnummer des
-ermächtigten Ausführers veröffentlicht werden.
+Im Internet können Personalien, Adresse und Bewilligungsnummer des ermächtigten Ausführers veröffentlicht werden.
 
 Fassung gemäss Anhang Ziff. 3 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 4377).
 SR 946.201.2
@@ -2943,8 +2934,7 @@ Die OZD, Dienst Rückerstattungen, führt das Informationssystem.
 4. Zugriff und Bearbeitung
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Dienst Rückerstattungen, sowie der Sektion Datenbearbeitung haben Zugriff auf die
-Daten und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Dienst Rückerstattungen, sowie der Sektion Datenbearbeitung haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
@@ -2973,7 +2963,7 @@ Anhang A 45a88
 Nachweis der positiven ökologischen Gesamtbilanz und
 der sozial annehmbaren Produktionsbedingungen
 für Treibstoffe aus erneuerbaren Rohstoffen
-(Art. 12b Abs. 2 Bst. b des Mineralölsteuergesetzes von 21. Juni 199689, Art. 19c
+(Art. 12b Abs. 3 Bst. b des Mineralölsteuergesetzes vom 21. Juni 199689; Art. 19c
 und 19d der Mineralölsteuerverordnung vom 20. Nov. 199690)
 1. Zweck
 Das Informationssystem dient der Verwaltung der Nachweise der positiven ökologischen Gesamtbilanz und der sozial annehmbaren Produktionsbedingungen für Treibstoffe aus erneuerbaren Rohstoffen.
@@ -3003,8 +2993,7 @@ Datum der Annahme des Nachweises der positiven ökologischen Gesamtbilanz;
 
 6.
 
-Datum der Annahme der Unterlagen, die glaubhaft machen, dass die Mindestanforderungen an die sozial annehmbaren Produktionsbedingungen
-erfüllt sind;
+Datum der Annahme der Unterlagen, die glaubhaft machen, dass die Mindestanforderungen an die sozial annehmbaren Produktionsbedingungen erfüllt sind;
 
 7.
 
@@ -3024,8 +3013,8 @@ Die OZD, Sektion Mineralölsteuer, führt das Informationssystem.
 
 58
 
-Eingefügt durch Ziff. III 2 der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 583).
+Eingefügt durch Ziff. III 2 der V vom 30. Jan. 2008 (AS 2008 583). Bereinigt gemäss
+Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3835).
 SR 641.61
 SR 641.611
 
@@ -3047,10 +3036,104 @@ Die Betriebsprüferinnen und Betriebsprüfer haben Zugriff auf die Daten.
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten der Ziffern 2.1–2.7.
 
-5. Aufbewahrungsfrist
-Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
+5. Datenbekanntgabe an das Bundesamt für Energie
+Die EZV meldet die Daten nach Ziffer 2 regelmässig dem Bundesamt für Energie.
+6. Aufbewahrungsfrist
+Die im Informationssystem enthaltenen Daten werden nach zehn Jahren vernichtet.
 
 59
+
+631.061
+
+Zollordnung im Allgemeinen
+
+Anhang A 45b91
+
+Treibstoffe aus erneuerbaren Rohstoffen zur Stromerzeugung
+(Art. 12b Abs. 3 Bst. b, 27 und 29 des Mineralölsteuergesetzes vom 21. Juni 199692; Art. 19c,
+19d, 68 und 71 der Mineralölsteuerverordnung vom 20. Nov. 199693; Art. 7a des Energiegesetzes vom 26. Juni 199894; Anhang 1.5 Ziffer 6.4 der Energieverordnung vom 7. Dez. 199895
+sowie Ziffer 6.4 der Richtlinie vom 1. Jan. 201496 «Kostendeckende Einspeisevergütung,
+Art. 7a EnG, Biomasse Anhang 1.5 EnV»)
+
+1. Zweck
+Das Informationssystem dient der Aufsicht inländischer Betriebe, die Treibstoffe aus
+erneuerbaren Rohstoffen herstellen und mit den hergestellten Treibstoffen Strom
+erzeugen.
+2. Inhalt
+Das Informationssystem darf folgende Daten enthalten:
+
+91
+92
+93
+94
+95
+96
+
+60
+
+1.
+
+Personalien und Adressen von natürlichen oder juristischen Personen und
+Personenvereinigungen, die Treibstoffe aus erneuerbaren Rohstoffen herstellen und mit den hergestellten Treibstoffen Strom erzeugen;
+
+2.
+
+Warenbezeichnung, Tarifnummer und statistischer Schlüssel;
+
+3.
+
+Angaben über die Herkunft der Rohstoffe und die Herstellung der Waren
+sowie über die Hersteller bzw. die Lieferanten der Waren;
+
+4.
+
+Informationen über das Herstellungsverfahren und den Betrieb;
+
+5.
+
+bei Gewährung einer Steuererleichterung nach Art. 19a Abs. 1 der Mineralölsteuerverordnung:
+a. Nachweisnummer,
+b. Datum der Annahme des Nachweises der positiven ökologischen Gesamtbilanz,
+c. Datum der Annahme der Unterlagen, die glaubhaft machen, dass die
+Mindestanforderungen an die sozial annehmbaren Produktionsbedingungen erfüllt sind,
+d. Ablaufdatum der Nachweise;
+
+6.
+
+Nummer und Datum der letzten Kontrolle; Ergebnis; Vermerk für eine
+Nachkontrolle.
+
+Eingefügt durch Ziff. II der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3835).
+SR 641.61
+SR 641.611
+SR 730.0
+SR 730.01
+Die «Richtlinie kostenlose Einspeisevergütung, Art. 7a EnG, Biomasse Anhang 1.5 EnV»
+kann im Internet beim Bundesamt für Energie unter www.bfe.admin.ch > Themen >
+Stromversorgung > Strom aus erneuerbaren Energien > Kostendeckende Einspeisevergütung > Dokumente zum Thema > Richtlinien kostenlos abgerufen werden.
+
+Datenbearbeitungsverordnung für die EZV
+
+631.061
+
+3. Zuständigkeit und Organisation
+Die OZD, Sektion Mineralölsteuer, führt das Informationssystem.
+4. Zugriff und Bearbeitung
+1.
+
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mineralölsteuer, haben Zugriff auf die Daten und dürfen sie bearbeiten.
+
+2.
+
+Die Betriebsprüferinnen und Betriebsprüfer haben Zugriff auf die Daten.
+
+5. Datenbekanntgabe an das Bundesamt für Energie
+Die EZV meldet die Daten nach Ziffer 2 regelmässig dem Bundesamt für Energie.
+6. Aufbewahrungsfrist
+Die im Informationssystem enthaltenen Daten werden nach zehn Jahren vernichtet.
+
+61
 
 631.061
 
@@ -3059,8 +3142,8 @@ Zollordnung im Allgemeinen
 Anhang A 46
 
 Gesuchstellerdatei Ausfuhrbeiträge und Veredelungsverkehr
-(Art. 12 ZG i.V.m. dem BG vom 13. Dez. 197491 über die Ein- und Ausfuhr von Erzeugnissen
-aus Landwirtschaftsprodukten und der Ausfuhrbeitragsverordnung vom 22. Dez. 200492)
+(Art. 12 ZG i.V.m. dem BG vom 13. Dez. 197497 über die Ein- und Ausfuhr von Erzeugnissen
+aus Landwirtschaftsprodukten und der Ausfuhrbeitragsverordnung vom 22. Dez. 200498)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a, b und
@@ -3084,10 +3167,10 @@ das Informationssystem.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Zollbegünstigungen, Ausfuhrbeiträge, Veredelungsverkehr, haben Zugriff auf die Daten und
 dürfen sie bearbeiten.
 
-91
-92
+97
+98
 
-60
+62
 
 SR 632.111.72
 [AS 2005 533, 2006 867 Anhang Ziff. 1, 2007 1469 Anhang 4 Ziff. 16, 2011 3331
@@ -3101,7 +3184,7 @@ Anhang A 47
 
 Verwendungsverpflichtungen für Zollerleichterungen
 nach Verwendung
-(Art. 14 ZG; Art. 51 ZV93)
+(Art. 14 ZG; Art. 51 ZV99)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und b
@@ -3147,24 +3230,23 @@ auf die Daten.
 5. Aufbewahrungsfrist
 Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
 
-93
+99
 
 SR 631.01
 
-61
+63
 
 631.061
 
 Zollordnung im Allgemeinen
 
-Anhang A 4894
+Anhang A 48100
 
 Zugelassene Wirtschaftsbeteiligte
 («Authorised Economic Operators», AEO)
-(Art. 2 Abs. 2 ZG in Ausführung von Art. 11 und Anhang II des Abk. vom 25. Juni 200995
+(Art. 2 Abs. 2 ZG in Ausführung von Art. 11 und Anhang II des Abk. vom 25. Juni 2009101
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die
-Erleichterung der Kontrollen und Formalitäten im Güterverkehr und über zollrechtliche
-Sicherheitsmassnahmen; Art. 112a–112q ZV96)
+Erleichterung der Kontrollen und Formalitäten im Güterverkehr und über zollrechtliche Sicherheitsmassnahmen; Art. 112a–112q ZV102)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und b
@@ -3215,16 +3297,14 @@ Prüfung ihres Antrags erhalten hat;
 3. Zuständigkeit und Organisation
 Die OZD und die Zollkreisdirektionen führen das Informationssystem.
 
-94
-95
-96
-
-62
+100
 
 Eingefügt durch Ziff. III der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
-SR 0.631.242.05
-SR 631.01
+101 SR 0.631.242.05
+102 SR 631.01
+
+64
 
 Datenbearbeitungsverordnung für die EZV
 
@@ -3246,7 +3326,7 @@ c. die Behörde, welche die Verfügung erlassen hat (Ziff. 2 Punkt 8).
 5. Austausch von Daten mit der Europäischen Gemeinschaft
 Die EZV und die Europäische Kommission tauschen die Daten nach Ziffer 2 Punkte 1–5, 7 und 8 regelmässig aus.
 
-63
+65
 
 631.061
 
@@ -3256,7 +3336,7 @@ Anhang B 1
 
 Grenzübertrittsbewilligungen ausserhalb
 zugelassener Grenzübertrittsstellen
-(Art. 22 ZG; Art. 6 der Schwerverkehrsabgabeverordnung vom 6. März 200097)
+(Art. 22 ZG; Art. 6 der Schwerverkehrsabgabeverordnung vom 6. März 2000103)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a, b und
@@ -3284,9 +3364,9 @@ Angaben über Zollstrassen.
 Jede Zollkreisdirektion, Sektion Betrieb, und jede Zollstelle dürfen ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-97
+103
 
-64
+66
 
 1.
 
@@ -3315,8 +3395,8 @@ Datenbearbeitungsverordnung für die EZV
 Anhang B 2
 
 Zollveranlagung von Fahrzeugen
-(Art. 14–24 des Automobilsteuergesetzes vom 21. Juni 199698; Art. 21–31 ZG; Art. 14–18
-ZV99)
+(Art. 14–24 des Automobilsteuergesetzes vom 21. Juni 1996104; Art. 21–31 ZG; Art. 14–18
+ZV105)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -3355,13 +3435,12 @@ führen. Die oben erwähnten Angaben dürfen auf einzelne Informationssysteme
 aufgeteilt werden.
 4. Zugriff und Bearbeitung
 
-98
-99
+104
+105
 
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion
-haben Zugriff auf die Daten und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
@@ -3370,7 +3449,7 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollstellen des Zollkreise
 SR 641.51
 SR 631.01
 
-65
+67
 
 631.061
 
@@ -3379,9 +3458,9 @@ Zollordnung im Allgemeinen
 Anhang B 3
 
 Grenz- und Durchgangsverkehr
-(Schweizerisch-deutsches Abk. vom 5. Febr. 1958100 über den Grenz- und Durchgangsverkehr; Schweizerisch-österreichisches Abk. vom 30. April 1947101 über den Grenzverkehr;
-Übereink. vom 31. Jan. 1938102 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen; Abk. vom 2. Juli
-1953103 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr)
+(Schweizerisch-deutsches Abk. vom 5. Febr. 1958106 über den Grenz- und Durchgangsverkehr; Schweizerisch-österreichisches Abk. vom 30. April 1947107 über den Grenzverkehr;
+Übereink. vom 31. Jan. 1938108 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen; Abk. vom 2. Juli
+1953109 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -3409,18 +3488,17 @@ Jede Zollkreisdirektion, Sektion Tarif und Veranlagung (Zollkreisdirektion Genf:
 Sektion Betrieb), darf ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-100
-101
-102
-103
+106
+107
+108
+109
 
-66
+68
 
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion
-sowie des Kommandos der Grenzwachtregion haben Zugriff auf die Daten
-und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion sowie des Kommandos der Grenzwachtregion haben Zugriff auf die Daten und
+dürfen sie bearbeiten.
 
 2.
 
@@ -3461,7 +3539,7 @@ Die Zollkreisdirektion Genf, Sektion Tarif und Veranlagung, darf das Information
 4. Zugriff und Bearbeitung
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Sektion Tarif und Veranlagung haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
-67
+69
 
 631.061
 
@@ -3470,9 +3548,9 @@ Zollordnung im Allgemeinen
 Anhang B 5
 
 Landwirtschaftlicher Bewirtschaftungsverkehr
-(Schweizerisch–deutsches Abk. vom 5. Febr. 1958104 über den Grenz- und Durchgangsverkehr; Schweizerisch–österreichisches Abk. vom 30. April 1947105 über den Grenzverkehr;
-Überein. vom 31. Jan. 1938106 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen; Abk. vom 2. Juli
-1953107 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr)
+(Schweizerisch–deutsches Abk. vom 5. Febr. 1958110 über den Grenz- und Durchgangsverkehr; Schweizerisch–österreichisches Abk. vom 30. April 1947111 über den Grenzverkehr;
+Überein. vom 31. Jan. 1938112 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen; Abk. vom 2. Juli
+1953113 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -3498,17 +3576,16 @@ Jede Zollkreisdirektion, Sektion Tarif und Veranlagung (Zollkreisdirektion Genf:
 Sektion Betrieb), darf ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-104
-105
-106
-107
+110
+111
+112
+113
 
-68
+70
 
 1.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion
-haben Zugriff auf die Daten und dürfen sie bearbeiten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
@@ -3525,10 +3602,10 @@ Datenbearbeitungsverordnung für die EZV
 Anhang B 6
 
 Ursprungsnachprüfungen
-(V vom 28. Mai 1997108 über die Ausstellung von Ursprungsnachweisen; die Abk. nach
-Anhang 1 der V vom 27. Juni 1995109 über die Zollansätze für Waren im Verkehr mit Staaten,
+(V vom 28. Mai 1997114 über die Ausstellung von Ursprungsnachweisen; die Abk. nach
+Anhang 1 der V vom 27. Juni 1995115 über die Zollansätze für Waren im Verkehr mit Staaten,
 mit denen Freihandelsabkommen bestehen [ausgenommen EG und EFTA]; die Abk. nach
-Artikel 1 der Freihandelsverordnung vom 8. März 2002110)
+Artikel 1 der Freihandelsverordnung vom 8. März 2002116)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und d
@@ -3571,20 +3648,20 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion haben Z
 a. auf die Daten des eigenen Informationssystems und dürfen sie bearbeiten;
 b. auf die Daten der Informationssysteme der Zollstellen des Zollkreises.
 
-108 [AS 1997 1382, 2005 2289, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833 Anhang
+114 [AS 1997 1382, 2005 2289, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833 Anhang
 Ziff. 2. AS 2012 3477 Art. 21 Abs. 1]. Siehe heute: die V vom 23. Mai 2012 über das
 Ausstellen von Ursprungsnachweisen (SR 946.32).
-109 SR 632.319
-110 [AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995
+115 SR 632.319
+116 [AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995
 Anhang 4 Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417. AS 2008 3519 Art. 7].
 Siehe heute: die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0).
 
-69
+71
 
 631.061
 2.
 
-70
+72
 
 Zollordnung im Allgemeinen
 
@@ -3601,7 +3678,7 @@ Anhang B 7
 
 Verzeichnis der von der Sektion Untersuchung
 der Zollkreisdirektionen geführten Strafuntersuchungen
-(Art. 128 ZG i.V.m. Art. 32–72 des BG vom 22. März 1974111 über das Verwaltungsstrafrecht)
+(Art. 128 ZG i.V.m. Art. 32–72 des BG vom 22. März 1974117 über das Verwaltungsstrafrecht)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben b und c
@@ -3660,11 +3737,11 @@ Zugriff auf die Daten.
 5. Aufbewahrung
 Die im Informationssystem enthaltenen Daten werden nach zwei Jahren gelöscht.
 
-111
+117
 
 SR 313.0
 
-71
+73
 
 631.061
 
@@ -3674,8 +3751,8 @@ Anhang B 8
 
 Einfuhr von Erzeugnissen der Freizonen Hochsavoyens
 und der Landschaft Gex
-(Schiedsspruch vom 1. Dez. 1933112 betreffend die Einfuhr der Erzeugnisse der Freizonen
-Hochsavoyens und der Landschaft Gex in die Schweiz; Art. 6 des R vom 1. Dez. 1933113 für
+(Schiedsspruch vom 1. Dez. 1933118 betreffend die Einfuhr der Erzeugnisse der Freizonen
+Hochsavoyens und der Landschaft Gex in die Schweiz; Art. 6 des R vom 1. Dez. 1933119 für
 die Einfuhr der Erzeugnisse der Freizonen in die Schweiz)
 
 1. Zweck
@@ -3703,10 +3780,10 @@ festgelegte Kaution.
 Die Zollkreisdirektion Genf, Sektion Betrieb, darf das Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-112
-113
+118
+119
 
-72
+74
 
 1.
 
@@ -3727,7 +3804,7 @@ Datenbearbeitungsverordnung für die EZV
 Anhang C 1
 
 Reporting, Risikoanalyse und Statistik auf Stufe Zollstelle
-(Art. 21–31 ZG; Art. 75–83 ZV114)
+(Art. 21–31 ZG; Art. 75–83 ZV120)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a–c und
@@ -3746,8 +3823,7 @@ Angaben pro Unternehmen über Zollveranlagungen, Beschauen, Berichtigungen, Nach
 
 3.
 
-Personalien, Adressen, Branche usw. der Absender und Empfänger von
-Waren (auch im Postverkehr);
+Personalien, Adressen, Branche usw. der Absender und Empfänger von Waren (auch im Postverkehr);
 
 4.
 
@@ -3762,7 +3838,7 @@ Jede Zollstelle darf ein Informationssystem führen. Sie kann die gesammelten Da
 auch auf drei Informationssysteme verteilen (Reporting, Risikoanalyse und Statistik).
 4. Zugriff und Bearbeitung
 
-114
+120
 
 1.
 
@@ -3776,7 +3852,7 @@ Daten.
 
 SR 631.01
 
-73
+75
 
 631.061
 
@@ -3785,7 +3861,7 @@ Zollordnung im Allgemeinen
 Anhang C 2
 
 Informatiksysteme Röntgenanlagen
-(Art. 21–31 ZG; Art. 75–83 ZV115)
+(Art. 21–31 ZG; Art. 75–83 ZV121)
 
 1. Zweck
 Die Informationssysteme dienen gestützt auf Artikel 110 Absatz 2 Buchstaben a–c
@@ -3821,9 +3897,9 @@ Angaben über Ein- und Ausfuhr von Risikowaren.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollstellen führen die Informationssysteme.
 4. Zugriff und Bearbeitung
 
-115
+121
 
-74
+76
 
 1.
 
@@ -3843,7 +3919,7 @@ Datenbearbeitungsverordnung für die EZV
 Anhang C 3
 
 Zulassungsbescheinigungen für Carnets TIR
-(Zollabkommen vom 14. Nov. 1975116 über den internationalen Warentransport mit Carnets
+(Zollabkommen vom 14. Nov. 1975122 über den internationalen Warentransport mit Carnets
 TIR)
 
 1. Zweck
@@ -3882,11 +3958,11 @@ Jede Zollstelle darf ein Informationssystem führen.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollstelle haben Zugriff auf
 die Daten und dürfen sie bearbeiten.
 
-116
+122
 
 SR 0.631.252.512
 
-75
+77
 
 631.061
 
@@ -3895,7 +3971,7 @@ Zollordnung im Allgemeinen
 Anhang C 4
 
 Zollanmeldungen auf Flugplätzen
-(Art. 151 ZV117)
+(Art. 151 ZV123)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a, b
@@ -3925,15 +4001,14 @@ Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der übergeordneten Zollkreisdirektion und des betreffenden Kommandos der Grenzwachtregion
-haben Zugriff auf die Daten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der übergeordneten Zollkreisdirektion und des betreffenden Kommandos der Grenzwachtregion haben Zugriff auf die Daten.
 
 5. Aufbewahrungsfrist
 Die Passagierlisten werden nach 72 Stunden gelöscht (Art. 151 Abs. 4 ZV).
 
-117
+123
 
-76
+78
 
 SR 631.01
 
@@ -3943,7 +4018,7 @@ Datenbearbeitungsverordnung für die EZV
 Anhang C 5
 
 Flugplanauswertung auf Flugplätzen
-(Art. 151 ZV118)
+(Art. 151 ZV124)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a, b und
@@ -3963,7 +4038,7 @@ Aufzeichnungen über Kontrollen und deren Resultate.
 Die zuständige Zollstelle darf ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-118
+124
 
 1.
 
@@ -3972,12 +4047,11 @@ Zugriff auf die Daten und dürfen sie bearbeiten.
 
 2.
 
-Die zuständigen Mitarbeiterinnen und Mitarbeiter der übergeordneten Zollkreisdirektion und des betreffenden Kommandos der Grenzwachtregion
-haben Zugriff auf die Daten.
+Die zuständigen Mitarbeiterinnen und Mitarbeiter der übergeordneten Zollkreisdirektion und des betreffenden Kommandos der Grenzwachtregion haben Zugriff auf die Daten.
 
 SR 631.01
 
-77
+79
 
 631.061
 
@@ -3988,7 +4062,7 @@ Anhang C 6
 Kontrolle schweizerischer und ausländischer
 Luftfahrzeuge, die auf schweizerischen Flugplätzen
 stationiert sind
-(Art. 138–144 ZV119)
+(Art. 138–144 ZV125)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und b
@@ -4020,9 +4094,9 @@ Aufzeichnungen über Kontrollen und deren Resultate.
 Die für die einzelnen Flugplätze zuständigen Zollstellen dürfen ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-119
+125
 
-78
+80
 
 1.
 
@@ -4045,11 +4119,11 @@ Anhang C 7
 Grenzübertrittsbewilligungen ausserhalb zugelassener
 Grenzübertrittsstellen oder ausserhalb der Öffnungszeiten
 der Zollstelle
-(Art. 6 des Abk. vom 21. Mai 1970120 zwischen dem Schweizerischen Bundesrat und der
+(Art. 6 des Abk. vom 21. Mai 1970126 zwischen dem Schweizerischen Bundesrat und der
 Regierung der Bundesrepublik Deutschland über den Grenzübertritt von Personen im kleinen
-Grenzverkehr; Art. 2 des Abk. vom 13. Juni 1973121 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Grenzübertritt von Personen im Kleinen
-Grenzverkehr; Art. 2 des Abk. vom 1. Aug. 1946122 zwischen der Schweiz und Frankreich
-betreffend den Grenzverkehr; Art. 1 des Abk. vom 2. Juli 1953123 zwischen der Schweiz und
+Grenzverkehr; Art. 2 des Abk. vom 13. Juni 1973127 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Grenzübertritt von Personen im Kleinen
+Grenzverkehr; Art. 2 des Abk. vom 1. Aug. 1946128 zwischen der Schweiz und Frankreich
+betreffend den Grenzverkehr; Art. 1 des Abk. vom 2. Juli 1953129 zwischen der Schweiz und
 Italien betreffend den Grenz- und Weideverkehr)
 
 1. Zweck
@@ -4088,10 +4162,10 @@ Jede Zollstelle darf ein Informationssystem führen. Wo dies zweckmässig ist, w
 das System von der vorgesetzten Kreisdirektion geführt.
 4. Zugriff und Bearbeitung
 
-120
-121
-122
-123
+126
+127
+128
+129
 
 1.
 
@@ -4109,7 +4183,7 @@ SR 0.631.256.916.33
 SR 0.631.256.934.91
 SR 0.631.256.945.41
 
-79
+81
 
 631.061
 
@@ -4118,7 +4192,7 @@ Zollordnung im Allgemeinen
 Anhang C 8
 
 Verzeichnis der Übersiedlungsgüter
-(Art. 14 ZV124)
+(Art. 14 ZV130)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -4143,9 +4217,9 @@ Jede Zollstelle darf ein Informationssystem führen.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollstelle haben Zugriff auf
 die Daten und dürfen sie bearbeiten.
 
-124
+130
 
-80
+82
 
 SR 631.01
 
@@ -4155,7 +4229,7 @@ Datenbearbeitungsverordnung für die EZV
 Anhang C 9
 
 Körperliche Durchsuchung und Durchsuchung von Fahrzeugen
-(Art. 36, 100 und 102 ZG; Art. 222 und 225 ZV125)
+(Art. 36, 100 und 102 ZG; Art. 222 und 225 ZV131)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und h
@@ -4199,20 +4273,20 @@ und der Kommandos der Grenzwachtregionen haben Zugriff auf die Daten.
 5. Aufbewahrungsfrist
 Die im Informationssystem enthaltenen Daten werden nach zwei Jahren gelöscht.
 
-125
+131
 
 SR 631.01
 
-81
+83
 
 631.061
 
 Zollordnung im Allgemeinen
 
-Anhang C 10126
+Anhang C 10132
 
 Artenschutz
-(Art. 95 ZG i.V.m. Art. 28, 34–38, 40 und 41 der V vom 4. Sept. 2013127 über den Verkehr mit
+(Art. 95 ZG i.V.m. Art. 28, 34–38, 40 und 41 der V vom 4. Sept. 2013133 über den Verkehr mit
 Tieren und Pflanzen geschützter Arten)
 
 1. Zweck
@@ -4223,8 +4297,7 @@ der Kontrolle der hängigen Fälle;
 
 2.
 
-der Auflistung der an das Bundesamt für Veterinärwesen abgelieferten
-Artenschutzgegenstände.
+der Auflistung der an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen134 abgelieferten Artenschutzgegenstände.
 
 2. Inhalt
 Das Informationssystem darf folgende Daten enthalten:
@@ -4238,14 +4311,14 @@ Art und Stückzahl der beschlagnahmten Artenschutzgegenstände;
 
 3.
 
-einen allfälligen Vermerk über die Ablieferung an das Bundesamt für Veterinärwesen.
+einen allfälligen Vermerk über die Ablieferung an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen.
 
 3. Zuständigkeit und Organisation
 Die Zollstellen Zürich-Flughafen, Genf-Flughafen und Basel-Mülhausen-Flughafen
 dürfen ein Informationssystem betreiben.
 4. Zugriff und Bearbeitung
 
-126
+132
 
 1.
 
@@ -4259,9 +4332,11 @@ der übergeordneten Zollkreisdirektion haben Zugriff auf die Daten.
 
 Bereinigt gemäss Anhang Ziff. II 2 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
 und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-127 SR 453.0
+133 SR 453.0
+134 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
-82
+84
 
 Datenbearbeitungsverordnung für die EZV
 
@@ -4269,7 +4344,7 @@ Datenbearbeitungsverordnung für die EZV
 Anhang C 11
 
 LSVA-Adressliste
-(Art. 5 des Schwerverkehrsabgabegesetzes vom 19. Dez. 1997128)
+(Art. 5 des Schwerverkehrsabgabegesetzes vom 19. Dez. 1997135)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -4288,7 +4363,7 @@ Personalien und Geschäftsadresse der Kontaktperson.
 Jede Zollstelle darf ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-128
+135
 
 1.
 
@@ -4302,7 +4377,7 @@ der übergeordneten Zollkreisdirektion haben Zugriff auf die Daten.
 
 SR 641.81
 
-83
+85
 
 631.061
 
@@ -4314,7 +4389,7 @@ Erhebung der Steuer auf dem Entgelt für den Gebrauch
 eingeführter Gegenstände, die nach dem Zollverfahren
 der vorübergehenden Verwendung für Ausstellungen
 oder Kongresse veranlagt wurden
-(Art. 76 Abs. 1 Bst. g und 82 MWSTG129)
+(Art. 76 Abs. 1 Bst. g und 82 MWSTG136)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und g
@@ -4354,9 +4429,9 @@ Informationssystem.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der jeweiligen Zollstelle haben
 Zugriff auf die Daten und dürfen sie bearbeiten.
 
-129
+136
 
-84
+86
 
 [AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
 Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
