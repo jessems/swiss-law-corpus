@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/85404/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17365"
 format: "pdf"
 ---
@@ -37,7 +37,6 @@ e) die Zuständigkeiten und das Verfahren.
 
 2. Mitwirkung und Amtshilfe
 
-1
 Wer nach diesem Gesetz um Prämienverbilligung ersucht, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu
 gewähren und Änderungen der massgebenden Verhältnisse umgehend zu melden.
 2
@@ -47,6 +46,7 @@ um Befreiung von der Versicherungspflicht einreichen, unterstehen der Mitwirkung
 Die Krankenversicherer, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden, sind verpflichtet, den zuständigen Organen
 kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können den zuständigen Organen elektronisch zur Verfügung gestellt werden oder von diesen beim
 Dateninhabenden abgerufen werden.
+1
 
 § 2a 8
 
@@ -57,7 +57,7 @@ Die Krankenversicherer übermitteln der Durchführungsstelle den Versichertenbes
 Es können dafür auch elektronische Abfragesysteme verwendet werden.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -66,7 +66,6 @@ SRSZ 1.2.2013
 
 4. Schweigepflicht
 
-1
 Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit
 verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen sie dem Steuergeheimnis.
 2
@@ -74,6 +73,7 @@ Die kantonale Durchführungsstelle ist befugt, den Steuerbehörden Auskunft
 über die ausbezahlten Prämienverbilligungen zu erteilen.
 3
 Der Regierungsrat kann das Verfahren zwischen den Amtsstellen festlegen.
+1
 
 II. Obligatorium der Krankenpflegeversicherung
 §4
@@ -106,7 +106,6 @@ Der Regierungsrat regelt die Anspruchsberechtigung in Sonderfällen.
 2. Berechnung
 a) Grundsatz
 
-1
 Berechtigte Personen erhalten Prämienverbilligung, wenn deren Richtprämie
 einen bestimmten Prozentsatz des anrechenbaren Einkommens (Selbstbehalt)
 übersteigt.
@@ -114,6 +113,7 @@ einen bestimmten Prozentsatz des anrechenbaren Einkommens (Selbstbehalt)
 Für untere und mittlere Einkommen werden die Richtprämien für Kinder bis
 zum 18. Altersjahr und junge Erwachsene in Ausbildung zwischen dem 18. und
 25. Altersjahr um mindestens die Hälfte verbilligt.
+1
 
 2
 
@@ -135,7 +135,6 @@ Vermögensfreibetrag für junge Erwachsene in Ausbildung je 15 000 Franken.
 
 c) Datengrundlagen
 
-1
 Die wirtschaftlichen Verhältnisse bestimmen sich nach dem anrechenbaren
 Einkommen der jüngsten rechtskräftigen Steuerveranlagung, welche am 1. April
 des dem Anspruchsjahr vorangehenden Jahres im Kanton vorliegt.
@@ -143,6 +142,7 @@ des dem Anspruchsjahr vorangehenden Jahres im Kanton vorliegt.
 Fehlen Steuerwerte, so ist auf die aktuellen wirtschaftlichen Verhältnisse abzustellen.
 3
 Der Regierungsrat regelt die Ausnahmen und Einzelheiten durch Verordnung.
+1
 
 § 9 16
 
@@ -156,18 +156,17 @@ Berechnung der Ergänzungsleistungen 17.
 
 e) Höhe der Prämienverbilligung
 
-1
 Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Richtprämie und dem Selbstbehalt.
 2
 Deckt der Betrag der Prämienverbilligung gemäss Abs. 1 den Mindestanspruch
 von Kindern und jugendlichen Erwachsenen nach § 6 Abs. 2 nicht, so wird die
 Prämienverbilligung bis zum Mindestanspruch erhöht.
+1
 
 § 11
 
 3. Gemeinsamer Anspruch
 
-1
 Gemeinsam besteuerte Personen haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach berechtigten Personen aufgeteilt wird.
 2
 Junge Erwachsene zwischen dem 18. und 25. Altersjahr in Ausbildung haben
@@ -179,8 +178,9 @@ In Bezug auf die eingetragene Partnerschaft sind die Bestimmungen von Art.
 4
 Der Regierungsrat regelt die Einzelheiten und die Anspruchsberechtigung in
 Sonderfällen.
+1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -189,13 +189,13 @@ SRSZ 1.2.2013
 
 4. Massgebende Verhältnisse
 
-1
 Der Anspruch auf Prämienverbilligung beurteilt sich nach den persönlichen
 Verhältnissen am 1. April des dem Anspruchsjahr vorangehenden Jahres.
 2
 Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind.
 3
 Der Regierungsrat regelt die Ausnahmen zu Abs. 1.
+1
 
 IV. Nichtbezahlen von Prämien und Kostenbeteiligungen
 § 12a
@@ -228,13 +228,13 @@ V. Finanzierung der Prämienverbilligung
 
 Bundes- und Kantonsbeiträge
 
-1
 Die Prämienverbilligung wird finanziert durch:
 a) Bundesbeiträge;
 b) Kantonsbeiträge.
 2
 Die Kantonsbeiträge werden zu zwei Fünfteln von den Gemeinden nach ihrer
 Einwohnerzahl getragen.
+1
 
 VI. Organisation und Zuständigkeiten
 § 14 19
@@ -253,6 +253,7 @@ Er regelt insbesondere:
 a) Die Frist zur Gesuchseinreichung und deren Ausnahmen (§ 17 Abs. 1).;
 b) Die einem Verlustschein gleichzusetzenden Rechtstitel (Art. 105i KVV);
 c) Die Termine für die verschiedenen Datenmeldungen von und zu den Versicherern und die Lieferung der Jahresrechnung (§ 106b Abs. 3 KVV);
+
 3
 
 § 15
@@ -287,12 +288,12 @@ VII. Anmeldung, Auszahlung und Rückforderung 21
 
 1. Geltendmachung
 
-1
 Wer Prämienverbilligung beansprucht, hat bei der Durchführungsstelle innert
 der vom Regierungsrat festgelegten Frist ein Gesuch einzureichen.
 2
 Die Frist kann bei unverschuldeter Verhinderung wieder hergestellt werden.
 Ansprüche, die nach Ablauf der Frist geltend gemacht werden, sind verwirkt.
+1
 
 § 18 22
 
@@ -308,11 +309,12 @@ Beiträge von gesamthaft weniger als 50 Franken im Jahr werden nicht ausbezahlt 
 
 3. Rückforderung
 
-1
 Leistungen nach diesem Gesetz, die zu Unrecht ausgerichtet wurden, sind bei
 den versicherten Personen zurückzufordern.
 
-SRSZ 1.2.2013
+1
+
+SRSZ 1.1.2015
 
 5
 
@@ -331,11 +333,11 @@ der Unrechtmässigkeit, spätestens aber zehn Jahre nach der Auszahlung.
 
 4. Erlass der Rückforderung
 
-1
 Die Rückforderung kann erlassen werden, wenn die rückerstattungspflichtige
 Person gutgläubig gehandelt hat und gleichzeitig eine grosse Härte vorliegt.
 2
 Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts 24 sind anwendbar.
+1
 
 § 21
 
@@ -355,14 +357,12 @@ VIII. Rechtspflege 25
 
 1. Rechtspflege
 
-1
-Gegen Verfügungen nach diesem Gesetz kann gemäss der Verordnung über die
-Verwaltungsrechtspflege 26 innert 30 Tagen beim Verwaltungsgericht Beschwerde
-erhoben werden.
+Gegen Verfügungen nach diesem Gesetz kann gemäss Verwaltungsrechtspflegegesetz 26 innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 2
 Gegen Verfügungen über die Zuweisung oder Befreiung von der KrankenpflegeGrundversicherung muss bei der verfügenden Stelle zuerst Einsprache gemäss
 dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts 27
 erhoben werden.
+1
 
 § 24 28
 
@@ -371,7 +371,6 @@ erhoben werden.
 Das Verwaltungsgericht ist das kantonale Versicherungsgericht.
 Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen
 zur sozialen Krankenversicherung zuständig.
-
 1
 2
 
@@ -390,14 +389,7 @@ Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,
 1
 
 § 26 31
-
-2. Abänderung dieses Gesetzes
-
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
-Referendums den jeweiligen Änderungen des Bundesrechts, insbesondere der
-Bundesgesetze über die Krankenversicherung (KVG) vom 18. März 1994 sowie
-über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 32 anzupassen.
-§ 26a 33
+§ 26a 32
 
 3. Übergangsbestimmungen
 
@@ -411,27 +403,28 @@ Auszahlungen des Pauschalbetrages für die obligatorische Krankenpflegeversicher
 erstmals per 1. Januar 2014 vorgenommen.
 1
 
-§ 27 34
+§ 27 33
 
 4. Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung
 in der Krankenpflegeversicherung vom 6. September 1995 aufgehoben.
-§ 28 35
+§ 28 34
 
-5. Volksabstimmung, Inkrafttreten
+5. Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlich und in die Gesetzsammlung aufgenommen.
-3
-Es tritt am 1. Januar 2008 in Kraft. 36
 1
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Es tritt am 1. Januar 2008 in Kraft. 35 Der Regierungsrat wird mit dem Vollzug
+beauftragt.
 
 1
 
-GS 21-145 mit Änderung vom 18. November 2009 (JV, GS 22-82ad) und mit Änderungen vom
-28. März 2012 (GS 23-30).
+GS 21-145 mit Änderungen vom 18. November 2009 (JV, GS 22-82ad), vom 28. März 2012
+(GS 23-30), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 2380ae) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Erlasstitel in der Fassung vom 28. März 2012.
 3
@@ -440,18 +433,18 @@ Nein (Abl 2007 2187); Änderungen vom 28. März 2012 in der Volksabstimmung vom 
 2012 mit 30 626 Ja gegen 9545 Nein (Abl 2012 1461).
 4
 SR 832.10.
-SRSZ 1.2.2013
+5
+Bst. c neu eingefügt am 28. März 2012 (bisherige Bst. c und d werden zu Bst. d und e).
+6
+Abs. 3 in der Fassung vom 28. März 2012.
+SRSZ 1.1.2015
 
 7
 
 361.100
-5
-
-Bst. c neu eingefügt am 28. März 2012 (bisherige Bst. c und d werden zu Bst. d und e).
-Abs. 3 in der Fassung vom 28. März 2012.
 7
+
 SR 830.1.
-8
 Neu eingefügt am 28. März 2012.
 9
 SR 832.102.
@@ -498,18 +491,17 @@ Abs. 2 in der Fassung vom 18. November 2009.
 30
 SR 311.0.
 31
-Fassung vom 28. März 2012.
+Aufgehoben am 25. September 2013.
 32
-SR 831.30.
-33
 Neu eingefügt am 28. März 2012.
+33
+Überschrift in der Fassung vom 28. März 2012.
 34
-Überschrift in der Fassung vom 28. März 2012.
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
 35
-Überschrift in der Fassung vom 28. März 2012.
-36
-Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 28. März
-2012 am 1. Januar 2013 (Abl 2012 936) in Kraft getreten.
-6
+Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 28. März
+2012 am 1. Januar 2013 (Abl 2012 936), vom 25. September 2013 am 1. Januar 2014 (Abl
+2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+8
 
 8
