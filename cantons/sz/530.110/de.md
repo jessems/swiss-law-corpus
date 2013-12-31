@@ -1,24 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "530.110"
-title: "Verordnung über die Schadenwehr"
+title: "Feuerschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83251/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf"
 ---
 
 530.110
-Verordnung über den Feuerschutz
+Feuerschutzgesetz (FSG)
 
 1
 
 (Vom 12. Dezember 2012)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe e der Kantonsverfassung, 2 nach Einsicht in Bericht
-und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -40,27 +39,27 @@ II. Zuständigkeiten
 
 1. Gemeinden
 
-1
 Der Feuerschutz obliegt den Gemeinden, soweit weder Bundesrecht noch
 kantonales Recht ein anderes Organ für zuständig erklären.
 2
 Die Gemeinden setzen im Bereich des vorbeugenden Brandschutzes einen
 eigenen oder gemeinsamen Brandschutzexperten ein.
+1
 
 §4
 
 2. Kanton
 a) Regierungsrat
 
-1
 Dem Regierungsrat obliegt die Oberaufsicht über sämtliche Bereiche des Feuerschutzes.
 2
 Er erfüllt die ihm in diesem Erlass übertragenen Aufgaben und erlässt namentlich in den folgenden Bereichen die erforderlichen Ausführungsbestimmungen:
 a) Anforderungen an kommunale Brandschutzexperten;
 b) Pflichten zur Reinigung und Wartung der Feuerungsanlagen;
 c) Bemessung der Kantonsbeiträge.
+1
 
-1.2.2013
+SRSZ 1.2.2014
 
 1
 
@@ -117,17 +116,19 @@ IV. Vorbeugender Brandschutz
 
 1. Allgemeine Sorgfaltspflicht
 
-1
 Der Entstehung von Bränden und Explosionen sowie der Ausbreitung von
 Flammen, Hitze und Rauch ist ausreichend vorzubeugen. Die Sicherheit von
 Personen und eine wirksame Brandbekämpfung müssen gewährleistet sein.
+
+1
 
 2
 
 530.110
 Bauten und Anlagen, einschliesslich Betriebseinrichtungen, sind nach den
 Vorschriften dieses Erlasses sowie nach den Brandschutzvorschriften, welche
-sich auf die Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998 (IVTH) 3 abstützen, zu erstellen und zu unterhalten.
+sich auf die Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998 (IVTH) 2 abstützen, zu erstellen und zu unterhalten.
+
 2
 
 §9
@@ -143,7 +144,6 @@ Die Feuerungsanlagen sind periodisch zu reinigen und zu warten.
 
 3. Betrieblicher Brandschutz
 
-1
 Die Eigentümer und die Nutzerschaft von Bauten und Anlagen haben die notwendigen organisatorischen und personellen Massnahmen zur Gewährleistung
 der Brandsicherheit zu treffen.
 2
@@ -151,19 +151,19 @@ Das zuständige Amt kann im Einzelfall für grössere Betriebe Massnahmen wie
 Sicherheitsbeauftragte, Löschgruppen, Evakuationsgruppen und Betriebsfeuerwehren vorschreiben.
 3
 Es fördert die Aus- und Weiterbildung der Sicherheitsbeauftragten von Betrieben sowie öffentlichen Gebäuden und Anstalten.
+1
 
 § 11
 
 4. Brandschutzbewilligungspflicht
 a) Zuständigkeit
 
-1
 Einer Brandschutzbewilligung der Gemeinde bedürfen:
 a) die Erstellung und Änderung sowie die Umnutzung von Gebäuden oder Gebäudeteilen mit normaler Brandgefahr;
 b) die Erstellung und Änderung von Feuerungsanlagen;
 c) öffentliche Anlässe, die in Räumen oder Anlagen stattfinden, bei denen mit
 der gleichzeitigen Anwesenheit von mindestens 100 Personen zu rechnen ist
-und bei denen eine Anlassbewilligung nach dem Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 10. September 1997 4
+und bei denen eine Anlassbewilligung nach dem Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 10. September 1997 3
 erforderlich ist.
 2
 Einer Brandschutzbewilligung des zuständigen Amtes bedürfen die Erstellung
@@ -172,25 +172,25 @@ hoher Brandgefahr oder grosser Personengefährdung.
 3
 Der Regierungsrat bezeichnet die Gebäude und Gebäudeteile mit normaler und
 hoher Brandgefahr sowie grosser Personengefährdung.
+1
 
 § 12
 
 b) Verfahren
 
-1
 Die Brandschutzbewilligung wird mit der Baubewilligung erteilt, sofern darin
 nicht eine technische Bewilligung im Sinne von § 81 Abs. 3 des Planungs- und
-Baugesetzes vom 14. Mai 1987 (PBG) 5 vorbehalten bleibt.
+Baugesetzes vom 14. Mai 1987 (PBG) 4 vorbehalten bleibt.
+1
 
-1.2.2013
+SRSZ 1.2.2014
 
 3
 
 Besteht keine Baubewilligungspflicht, wird die Brandschutzbewilligung im
 jeweils anwendbaren Verfahren erteilt.
 3
-Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung
-über die Verwaltungsrechtspflege vom 6. Juni 1974. 6
+Im Übrigen richtet sich das Verfahren nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974. 5
 2
 
 § 13
@@ -198,13 +198,13 @@ Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung
 5. Kontrolle
 a) Zuständigkeit
 
-1
 Die Gemeinde und das zuständige Amt sind dafür besorgt, dass in ihrem Zuständigkeitsbereich die Einhaltung der Brandschutzvorschriften und die Erfüllung der Unterhaltspflicht kontrolliert werden.
 2
 Sie können für technische Kontrollen externe Fachleute beiziehen.
 3
 Das zuständige Amt kann Kontrollaufgaben an die Gemeinde übertragen, wenn
 organisatorische Vorteile dies rechtfertigen.
+1
 
 § 14
 
@@ -231,7 +231,6 @@ A. Gemeindefeuerwehren
 
 1. Grundsatz
 
-1
 Die Gemeinden sind verpflichtet, Feuerwehren zu organisieren, auszurüsten
 und aufrechtzuerhalten.
 2
@@ -239,6 +238,7 @@ Organisation und Ausrüstung richten sich nach den Mindestvorgaben des Kantons.
 3
 Das zuständige Amt inspiziert die Führung, Einsatzfähigkeit, Ausbildung und
 Ausrüstung der Feuerwehren und Brandschutzorgane.
+1
 
 4
 
@@ -248,7 +248,6 @@ Ausrüstung der Feuerwehren und Brandschutzorgane.
 2. Aufgaben
 a) Hilfeleistungen
 
-1
 Die Feuerwehr leistet Hilfe bei Rettungen, Brandfällen, Explosionen, Katastrophen, Elementarereignissen, Öl- und Wasserschäden sowie bei Ereignissen, die
 einen technischen Einsatz erfordern oder welche die Umwelt gefährden oder
 schädigen.
@@ -257,6 +256,7 @@ Sie führt die Sofortmassnahmen bei Chemie- und Strahlenwehreinsätzen
 durch.
 3
 Sie hat auf Verlangen in anderen Gemeinden Hilfe zu leisten.
+1
 
 § 17
 
@@ -282,6 +282,7 @@ Die Gemeinden können der Feuerwehr den Seerettungsdienst und das sanitätsdiens
 
 3. Beanspruchung von Sachen
 
+1
 Die Feuerwehr ist berechtigt, zu Übungs- und Einsatzzwecken öffentliche und
 private Grundstücke zu benützen und geeignete Lokale zur Unterbringung geretteter Personen, Tiere und Sachen in Anspruch zu nehmen.
 2
@@ -289,7 +290,6 @@ Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen und sie
 sind durch die Einsatz- bzw. Übungsleitung zeitgerecht zu informieren.
 3
 Die Gemeinde bzw. der Betrieb haben dem Berechtigten den Schaden zu ersetzen, der ihm aus der Beanspruchung seiner Sache durch die Feuerwehr erwächst.
-1
 
 § 20
 
@@ -302,7 +302,7 @@ Das zuständige Amt überwacht den Ausbau einer effizienten Löschwasserversorgu
 1
 2
 
-1.2.2013
+SRSZ 1.2.2014
 
 5
 
@@ -322,7 +322,6 @@ Aufwand verursachen würde, sorgen die Gemeinden im Rahmen der Verhältnismässi
 
 c) Duldungs- und Mitwirkungspflicht
 
-1
 Die Grundeigentümer haben die Erstellung, den Unterhalt und die Benützung
 der erforderlichen Wasserbezugsorte für die Feuerwehr, wie Hydranten oder
 Löschwasserreserven, entschädigungslos zu dulden.
@@ -332,13 +331,13 @@ oder entschädigt.
 3
 Die Wasserversorgungswerke stellen dem zuständigen Amt die Standortdaten
 der Hydranten kostenlos zur Verfügung.
+1
 
 § 23
 
 5. Kostentragung
 a) bei Hilfeleistungen
 
-1
 Hilfeleistungen der Feuerwehr sowie unter Feuerwehren sind unter Vorbehalt
 der nachfolgenden Ausnahmen und abweichender Bestimmungen unentgeltlich:
 a) der Verursacher trägt die effektiv anfallenden Kosten, wenn er das Ereignis
@@ -351,6 +350,7 @@ a) Einsätzen der Öl-, Chemie- und Strahlenwehr;
 b) Hilfeleistungen bei Ereignissen, die einen technischen Einsatz erfordern.
 3
 Nicht gedeckte Kosten trägt unter Vorbehalt von § 30 Abs. 2 die Einsatzgemeinde.
+1
 
 § 24
 
@@ -375,6 +375,7 @@ a) Grundsatz
 Männer und Frauen sind in der Wohnsitzgemeinde feuerwehrpflichtig.
 Die Feuerwehrpflicht beginnt am 1. Januar des 20. Altersjahres und endet am
 31. Dezember des 52. Altersjahres.
+
 1
 2
 
@@ -428,7 +429,7 @@ j) Finanzierung der Feuerwehr.
 Das Reglement bedarf der Genehmigung des Regierungsrates.
 1
 
-1.2.2013
+SRSZ 1.2.2014
 
 7
 
@@ -437,7 +438,6 @@ B. Betriebsfeuerwehren
 
 Aufgaben
 
-1
 Den Betriebsfeuerwehren obliegen in ihrem Betriebsareal dieselben Aufgaben
 wie den Gemeindefeuerwehren. Sie können von den Gemeindefeuerwehren für
 Hilfeleistungen beigezogen werden und unterstehen bei den gemeinsamen Einsätzen deren Kommando.
@@ -446,13 +446,13 @@ Die Betriebe müssen die vom zuständigen Amt vorgeschriebenen Einrichtungen, Au
 3
 Die Träger der Betriebsfeuerwehren erlassen ein Betriebs-Feuerwehrreglement,
 das die Anforderungen von § 28 zu erfüllen hat.
+1
 
 C. Stützpunktfeuerwehren
 § 30
 
 1. Grundsatz
 
-1
 Der Regierungsrat bestimmt Gemeindefeuerwehren als Stützpunktfeuerwehren,
 die eingesetzt werden:
 a) zur wirksamen Bekämpfung von grossen Bränden;
@@ -461,6 +461,7 @@ c) zur Erfüllung besonderer Aufgaben, namentlich zur Bewältigung von Unfällen
 2
 Der Kanton trägt die Kosten der besonderen Ausbildung und Ausrüstung der
 Stützpunktfeuerwehren und entschädigt anteilsmässig ihre Betriebskosten.
+1
 
 § 31
 
@@ -516,7 +517,6 @@ E. Ausbildung
 
 1. Zuständigkeiten
 
-1
 Für die Ausbildung der Angehörigen der Feuerwehr, der Feuerwehrspezialisten,
 -kader, -instruktoren, -fachinstruktoren und der Fachorgane ist das zuständige
 Amt verantwortlich.
@@ -529,6 +529,7 @@ verantwortlich.
 Das zuständige Amt führt insbesondere für Feuerwehr- und Fachinstruktoren
 Instruktions- und Weiterbildungskurse durch, welche von ihm als obligatorisch
 erklärt werden können.
+1
 
 § 36
 
@@ -543,12 +544,11 @@ Die Ernennung und Beförderung von Feuerwehrspezialisten, -kader, -instruktoren 
 Die Ernennung und Beförderung der Feuerwehrinstruktoren und -fachinstruktoren erfolgen durch das zuständige Amt. Die übrigen Ernennungen und
 Beförderungen sind Sache der Gemeinden und Betriebe.
 
-1.2.2013
+SRSZ 1.2.2014
 
 9
 
 F. Alarmierung
-
 § 37
 
 Alarmzentrale
@@ -656,7 +656,6 @@ die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherunge
 
 6. Kantonsbeiträge
 
-1
 Der Kanton richtet den Gemeinden und Betrieben mit einer Betriebsfeuerwehr
 Beiträge aus an:
 a) den Neubau und die Erweiterung von Feuerwehrlokalen;
@@ -670,8 +669,9 @@ die Zusammenarbeit der Feuerwehren.
 Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25% und
 können bis auf 50% erhöht werden, wenn ein Objekt oder eine Beschaffung
 einem regionalen Nutzen dient.
+1
 
-1.2.2013
+SRSZ 1.2.2014
 
 11
 
@@ -695,18 +695,17 @@ f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 g) die Feuerwehrpflicht verletzt (§ 25).
 2
 Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach
-dem Planungs- und Baugesetz vom 14. Mai 1987, 7 gilt die vorliegende Strafbestimmung nur subsidiär.
+dem Planungs- und Baugesetz vom 14. Mai 1987, 6 gilt die vorliegende Strafbestimmung nur subsidiär.
 3
 Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das
 Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom
-5. Oktober 2007. 8
+5. Oktober 2007. 7
 1
 
 § 47
 
 2. Übergangsbestimmungen
 
-1
 Bestehende Bauten, Anlagen und Einrichtungen, die vor Inkrafttreten dieses
 Erlasses erstellt wurden, sind in dem Umfang den Brandschutzvorschriften
 anzupassen, als es für eine angemessene Verminderung der Brandgefahr notwendig ist.
@@ -714,17 +713,18 @@ anzupassen, als es für eine angemessene Verminderung der Brandgefahr notwendig 
 Werden bestehende Bauten und Anlagen baulich oder betrieblich verändert,
 erweitert oder umgenutzt, sind sie verhältnismässig den Brandschutzvorschriften
 anzupassen.
+1
 
 § 48
 
 3. Aufhebung und Änderung von Erlassen
 
-Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 9 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 8 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
-a) Steuergesetz vom 9. Februar 2000 10
+a) Steuergesetz vom 9. Februar 2000 9
 
 § 25 Bst. f
 (Der Einkommenssteuer sind nicht unterworfen:)
@@ -734,7 +734,7 @@ a) Steuergesetz vom 9. Februar 2000 10
 
 f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--,
 der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-b) Verordnung über die Kantonspolizei vom 22. März 2000 11
+b) Verordnung über die Kantonspolizei vom 22. März 2000 10
 
 § 19 Bst. b
 (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen
@@ -743,7 +743,7 @@ b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und
 Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste,
 behindern;
 c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer
-vom 19. April 2000 12
+vom 19. April 2000 11
 
 § 25 Überschrift, Abs. 1 und 3
 
@@ -754,49 +754,51 @@ Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilf
 3
 Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012
 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom
-16. März 2005. 13
+16. März 2005. 12
 
-§ 49
+§ 49 13
 
-4. Referendum, Vollzug, Inkrafttreten
+4. Referendum, Publikation, Inkrafttreten
 
-Dieser Erlass wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Er wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens. 14
 1
 
 1
 
-GS 23-61.
-SRSZ 100.000.
-3
-SRSZ 311.410.1.
-4
-SRSZ 333.100.
-5
-SRSZ 400.100.
-6
-SRSZ 234.110.
-7
-SRSZ 400.100.
-8
-SR 312.0.
-9
-GS 18-381.
-10
-SRSZ 172.200.
-11
-SRSZ 520.110.
-12
-SRSZ 712.110.
-13
-SRSZ 512.100.
-14
-Am 1. Januar 2013 in Kraft getreten (Abl 2013 813).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
 2
-
-1.2.2013
+SRSZ 311.410.1.
+3
+SRSZ 333.100.
+4
+SRSZ 400.100.
+5
+SRSZ 234.110.
+6
+SRSZ 400.100.
+7
+SR 312.0.
+8
+GS 18-381.
+9
+SRSZ 172.200.
+10
+SRSZ 520.110.
+11
+SRSZ 712.110.
+12
+SRSZ 512.100.
+13
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+14
+Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013
+am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+SRSZ 1.2.2014
 
 13
