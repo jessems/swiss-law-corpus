@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3736/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/3737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 1
 
 450.010
@@ -50,7 +50,7 @@ Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenen
 pädagogischer Wert, Lage und Verteilung.
 
 1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003,
-23. Oktober 2006, 5. Dezember 2011 und 22. Oktober 2012.
+23. Oktober 2006, 5. Dezember 2011, 22. Oktober 2012 und 23. Juni 2014.
 2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006. Ingress abgeändert durch
 Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 3 Abgeändert (Abs. 2) durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
@@ -58,13 +58,13 @@ Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
 Schutzmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
 2
 
-Art. 3
+Art. 31
 Aufgaben von
 Kanton und
 Bezirken
@@ -72,7 +72,9 @@ Bezirken
 1
 
 Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte
-des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung.
+des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen und
+Fachkommissionen übernehmen die Beratung und stellen geeignete Unterlagen zur
+Verfügung.
 2
 
 Der Kanton und die Bezirke arbeiten nach Möglichkeit mit den örtlichen privaten
@@ -82,22 +84,23 @@ Organisationen des Natur- und Heimatschutzes zusammen.
 Sie können die Wiederherstellung oder Neuschaffung naturnaher und artenreicher
 Lebensräume unterstützen.
 II. Landschaftsschutzzonen
-Art. 4
-Begriff
+Art. 42
+Grundregelung
 
-Besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften oder Landschaftsteile werden Landschaftsschutzzonen zugewiesen.
+Der Erlass von Landschaftsschutzzonen richtet sich nach der Baugesetzgebung.
 Art. 5
 
 Schutzziel
 
 Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und der dieses prägenden Elemente.
-Art. 61
+Art. 63
 
 Rechtswirkung
 
 1
 
-Die Landschaftsschutzzone ist eine überlagernde Zone. Die grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone.
+Die grundsätzliche Zuständigkeit von Bauten und Anlagen richtet sich nach den
+Bestimmungen für die jeweilige Grundnutzungszone.
 2
 
 Nicht zulässig sind Materialentnahmestellen wie Kies- und Sandgruben, Steinbrüche und Kieswaschanlagen, Deponien und dergleichen sowie damit verbundene
@@ -108,14 +111,17 @@ Zulässige Bauten, Anlagen und landschaftsverändernde Massnahmen haben erhöhte
 Landschaftsbild zu genügen, Verkleidung der Fassaden, die Bedachung, die Fenstereinteilung und die Umgebungsgestaltung sind nach der herkömmlichen Bauart zu
 richten. Das Landschaftsbild prägende Hecken und Baumgruppen sind zu erhalten.
 III. Ortsbildschutzzonen
-Art. 7
-Begriff
+Art. 74
+Erlass von Ortsbildschutzzonen
 
-Besonders schöne und historisch bedeutsame Gebäude, Freiräume, Gebäudegruppen, Strassenzüge, Siedlungsteile oder Siedlungen werden Ortsbildschutzzonen zugewiesen.
+Der Erlass von Ortsbildschutzzonen richtet sich nach der Baugesetzgebung.
 
-1 Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014)
+2 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014)
+3 Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+4 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 3
 
 450.010
@@ -123,18 +129,17 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2013
 Art. 81
 1
 
-Die Ortsbildschutzzone ist eine überlagernde Zone.
+Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und
+Schutzbereichen mit abgestuften Schutzbestimmungen festgelegt werden. Hierfür
+ist ein Reglement zu erlassen.
 
-Rechtswirkung
+Schutzkategorien
+und -bereiche
 
 2
 
-Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und
-Schutzbereichen mit abgestuften Schutzbestimmungen, welche in einem Reglement aufzuführen sind, festgelegt werden.
-3
-
-Einzelverfügungen sind als öffentlich-rechtliche Eigentumsbeschränkungen im
-Grundbuch anzumerken.
+Einzelverfügungen sind als öffentlich-rechtliche Eigentumsbeschränkung im
+Grundbuch anzumerken
 IV. Naturschutzzonen
 Art. 92
 1
@@ -172,7 +177,8 @@ c) das Beseitigen von Schilf, Hecken, Feld- und Ufergehölzen;
 d) das Aufforsten;
 e) das Ausbringen von Giftstoffen;
 f) das Umpflügen;
-1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006. Abgeändert durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006. Abgeändert durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013). Neue Fassung durch GrRB vom 23. Juni
+(Inkrafttreten: 1. Januar 2014).
 2 Abgeändert (Abs. 2 lit. a und Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006 und vom 5. Dezember
 2011.
 3 Aufgehoben (Abs. 4) durch GrRB vom 18. Juni 1990. Abgeändert (Abs. 1 lit. a) durch GrRB vom
@@ -181,7 +187,7 @@ f) das Umpflügen;
 Rechtswirkung
 im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
@@ -248,7 +254,7 @@ Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
 
 1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 5
 
 450.010
@@ -310,7 +316,7 @@ Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Wei
 
 Artenverzeichnisse
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
@@ -388,7 +394,7 @@ Pilze sind schonend von Hand zu pflücken.
 1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 2 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 7
 
 450.010
@@ -450,7 +456,7 @@ Fundstellen von Mineralien, Weiher;
 Schutzziele und
 Begriffe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
@@ -508,7 +514,7 @@ teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckände
 1 Neue Fassung durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 9
 
 450.010
@@ -556,31 +562,42 @@ Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten
 können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen,
 die in Struktur und Farbe verbindlich sind.
 Art. 374
-Art. 38
-Die Standeskommission wählt eine Denkmalpflegekommission von mindestens drei
-Mitgliedern und bestimmt deren Aufgabenbereiche.
+Die Zuständigkeit und die Aufgaben der Fachkommission Heimatschutz richten sich
+nach der Baugesetzgebung.
 
 1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom
 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 3 Abgeändert (Abs. 1 und 2) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
-4 Aufgehoben durch GrRB vom 24. November 2003.
+4 Aufgehoben durch GrRB vom 24. November 2003. Eingefügt durch GrRG vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 
-Denkmalpflegekommission
+Fachkommission
+Heimatschutz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
 10
 
-Art. 391
+Art. 381
+Fachkommission
+Denkmalpflege
+
+1
+
+Die Standeskommission wählt eine Fachkommission Denkmalpflege mit mindestens drei Mitgliedern und bestimmt deren Aufgabenbereiche.
+2
+
+Die Kommission ist dem Erziehungsdepartement angegliedert.
+Art. 392
+
 Fachstellen
 
-Die kantonale Fachstelle für Landschafts- und Naturschutz ist das Oberforstamt,
-diejenige für Heimatschutz sowie Denkmalpflege das Kulturamt.
+Die kantonale Fachstelle für Natur- und Landschaftsschutz ist dem Land- und
+Forstwirtschaftsdepartement angegliedert, die Fachstelle Denkmalpflege dem Erziehungsdepartement.
 IX. Beiträge der öffentlichen Hand
-Art. 402
+Art. 403
 
 Grundsatz
 
@@ -593,81 +610,48 @@ An die Renovation von registrierten Kulturobjekten leisten der Kanton und die Be
 3
 
 Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern diese mit erheblichen Kosten verbunden sind.
-Art. 413
-Beiträge an Naturschutzzonen
+4
+
+Der Kanton kann einen Fonds einrichten und unterhalten.
+Art. 414
+
+Naturschutzgebiet
 
 1
 
-Als Abgeltung für die mit der Unterschutzstellung verbundenen Bewirtschaftungsauflagen und Pflegemassnahmen nach Art. 9 bis 14 werden jährliche Beiträge geleistet. Die Auszahlung erfolgt je hälftig an den Grundeigentümer und den Bewirtschafter.
+Als Abgeltung für die mit der Unterschutzstellung verbundenen Bewirtschaftungsauflagen und Pflegemassnahmen nach Art. 9 bis 14 werden jährlich Beiträge geleistet.
 2
 
-Pro Hektare wird bezahlt:
-mit Vertrag,
-in Franken
-nationale regionale
-Objekte
-Objekte
-
-Gebiete, die nicht bewirtschaftet werden, sowie
-Naturschutzzonen und Weiden in Gemeinalpen
-Übrige Weiden und Pufferzonen
-Magerwiesen und im Rahmen von Einzelvereinbarungen der Futterfläche zuzurechnende Riedwiesen
-und Trockenstandorte
-Feuchtgebiete, Trockenstandorte und Riedwiesen
-
-ohne Vertrag,
-in Franken
-nationale regionale
-Objekte
-Objekte
-
-275
-550
-
-120
-240
-
-110
-220
-
-60
-120
-
-1'200
-2'800
-
-500
-1'200
-
-430
-1'050
-
-250
-600
-
-3
-
-Allfällige Bundesbeiträge sind in diesen Ansätzen enthalten und können nicht zusätzlich geltend gemacht werden.
-
-1 Abgeändert durch GrRB vom 11. September 2000.
-2 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-3 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
-abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006. Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-11
-
-450.010
-
-Art. 41bis1
-Die Beitragszahlungen gemäss Art. 41 dieser Verordnung erfolgen, wenn:
-a) der Bezirk die Einhaltung der geltenden Schutzvorschriften überprüft hat und
-deren Einhaltung feststeht;
-b) der zwischen den Vertragsparteien vereinbarte Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt.
+Die Beiträge richten sich nach dem Anhang.
+Art. 41bis5
 
 Auszahlungsvoraussetzungen
 
-Art. 422
+Die Beitragszahlungen gemäss Art. 41 dieser Verordnung erfolgen, wenn:
+
+1 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+2 Abgeändert durch GrRB vom 11. September 2000. Neue Fassung durch GrRB vom 23. Juni 2014
+(Inkrafttreten: 1. Januar 2014).
+3 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012). Angefügt (Abs. 4)
+durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+4 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
+abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006. Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012). Neue
+Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+5 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
+11
+
+a)
+b)
+
+450.010
+
+der Bezirk die Einhaltung der geltenden Schutzvorschriften überprüft hat und
+deren Einhaltung feststeht;
+der zwischen den Vertragsparteien vereinbarte Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt.
+Art. 421
+
 1
 
 Der Kanton und der Bezirk der gelegenen Sache übernehmen je zur Hälfte den zur
@@ -681,7 +665,7 @@ Beiträge an Kulturobjekte
 Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
-Art. 433
+Art. 432
 1
 
 Beiträge im Sinne von Art. 40 Abs. 3 dieser Verordnung können insbesondere an
@@ -689,6 +673,9 @@ folgende Massnahmen gesprochen werden:
 a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert
 sind;
 b) Schutz und Pflege von registrierten Naturobjekten.
+
+Beiträge an andere Massnahmen
+
 2
 
 Die Beiträge betragen
@@ -706,27 +693,23 @@ Beitragsgesuche sind frühzeitig vor Inangriffnahme der Arbeiten, in Fällen, wo
 Baubewilligung erforderlich ist, spätestens mit der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
+X. Schluss- und Übergangsbestimmungen
+Art. 443
+Ausnahmen
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 1) durch GrRB vom 5. Dezember 2011.
+3 Abgeändert durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom 22. Oktober
+2012 (Inkrafttreten: 1. Januar 2013).
 
-1 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
-3 Abgeändert (Abs. 1) durch GrRB vom 5. Dezember 2011.
-
-Beiträge an andere Massnahmen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
 12
 
-X. Schluss- und Übergangsbestimmungen
-Art. 441
-Ausnahmen
-
 Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch
 nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
-Art. 452
-
+Art. 451
 Widerhandlungen und
 Rechtsmittel
 
@@ -740,7 +723,7 @@ Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten Sach
 deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist. Die Kosten
 trägt der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die
 Wiederherstellungskosten.
-Art. 463
+Art. 462
 
 Übergangsbestimmungen
 
@@ -757,27 +740,25 @@ Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 57 BauG.
 
 Die Schutzzonen und die registrierten Einzelobjekte können in einem separaten
 Schutzzonenplan dargestellt werden.
-Art. 474
+Art. 473
 Art. 48
 Inkrafttreten
 
 Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 
-1 Abgeändert durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom 22. Oktober
-2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) und aufgehoben
+1 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) und aufgehoben
 (Abs. 3) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
-3 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom
+2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom
 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
-4 Aufgehoben durch GrRB vom 23. Oktober 2006.
+3 Aufgehoben durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
 
 13
 
-Anhang
+Anhang l
 Artenschutz-Listen (*unter eidgenössischem Schutz)
 Liste der geschützten Tiere (Nicht aufgeführt sind die in den Jagdgesetzen und Verordnungen des Bundes und des Kantons aufgeführten, nicht jagdbaren Säugetiere und Vögel. Sie sind ebenfalls geschützt.)
 Wirbeltiere
@@ -857,9 +838,11 @@ Orchidaceae
 22 Leberbalsam
 Erinus alpinus
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
+
+14
 
 23 Leimkraut, stengelloses
 24 Lungenenzian
@@ -883,8 +866,6 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2013
 42
 43 Wintergrün, alle Arten
 44 Zwergbirke
-
-14
 
 Silene acaulis
 Gentiana Pneumo-nanthe
@@ -931,12 +912,190 @@ Primula Farinosa
 llex Aquifolium
 Caltha palustris
 Trollius europaeus
+
 Eriophorum vaginatum
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-15
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
 
 450.010
+
+15
+
+Anhang ll1
+Naturschutzbeiträge
+Pro Hektare und Jahr wird bezahlt:
+
+55
+
+130
+
+130
+
+30
+
+0
+
+50
+
+0
+
+Weiden im Sömmerungsgebiet
+
+115
+
+115
+
+110
+
+260
+
+55
+
+0
+
+105
+
+0
+
+übrige Weiden
+
+0
+
+115
+
+0
+
+260
+
+0
+
+0
+
+0
+
+0
+
+Pufferzonen
+
+115
+
+115
+
+260
+
+260
+
+55
+
+0
+
+105
+
+0
+
+Magerwiesen und im Rahmen von
+Einzelvereinbarungen der Futterfläche zuzurechnende Riedwiesen
+und Trockenstandorte
+
+240
+
+240
+
+570
+
+570
+
+120
+
+0
+
+200
+
+0
+
+Feuchtgebiete, Trockenstandorte
+und Riedwiesen
+
+70
+
+570
+
+830
+
+1‘330
+
+0
+
+0
+
+0
+
+0
+
+Feuchtgebiete, Trockenstandorte
+und Riedwiesen im Sömmerungsgebiet
+
+570
+
+570
+
+1‘180
+
+1‘330
+
+285
+
+0
+
+500
+
+0
+
+1 Angefügt durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+
+Bewirtschafter
+
+55
+
+Bewirtschafter
+
+Gebiete, die nicht bewirtschaftet
+werden, sowie Naturschutzzonen
+und Weiden in Gemeinalpen
+
+Bewirtschafter
+
+Grundeigentümer
+
+nationale
+Objekte
+
+Grundeigentümer
+
+regionale
+Objekte
+
+Bewirtschafter
+
+nationale
+Objekte
+
+Grundeigentümer
+
+regionale
+Objekte
+
+ohne Vertrag (in Franken)
+
+Grundeigentümer
+
+mit Vertrag (in Franken)
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
+
+450.010
+
+16
 
 Inhaltsverzeichnis
 Seite
@@ -1082,11 +1241,10 @@ Beschlagnahmung
 7
 7
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Juni 2014
+17
 
 450.010
-
-16
 
 VII. Objektschutz
 Art.
@@ -1175,7 +1333,7 @@ Widerhandlungen und Rechtsmittel
 Übergangsbestimmungen
 Aufhebung bisherigen Rechts
 Inkrafttreten
-Anhang
+Anhänge
 
 11
 11
