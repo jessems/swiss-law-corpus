@@ -1,0 +1,60 @@
+---
+jurisdiction: "GL"
+number: "IX D/633/8"
+title: "Weisung über die Entsorgungsbeiträge für Nutztierhalter"
+lang: "de"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/8/versions/1403/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7648"
+format: "lexwork"
+---
+
+IX D/633/8
+
+Weisung über die Entsorgungsbeiträge für Nutztierhalter
+
+(Entsorgungsbeitragsweisung)
+
+Vom 24.04.2014 (Stand 01.01.2014)
+
+Der Kantonstierarzt,
+
+gestützt auf die Artikel 12 und 13 der Verordnung zum Tierschutz- und Tierseuchengesetz[^1],
+
+bestimmt:
+
+###### Art. 1 Entsorgungsbeitrag
+
+<sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier an die Entsorgungskosten gemäss Artikel 12 der Verordnung zum Tierschutz- und Tierseuchengesetz zu entrichten:
+
+- a. Pferd, Maulesel, Maultier
+- b. Pony, Kleinpferd, Esel
+- c. Rindvieh älter als 120 Tage
+- d. Schwein (ohne Saugferkel)
+- e. Schaf oder Ziege älter als sechs Monate
+- f. Hirsch, Lama, Alpaka
+- g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren
+- h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren
+
+###### Art. 2 Einzug
+
+<sup>1</sup> Die Entsorgungsbeiträge werden zusammen mit der Viehsteuer eingezogen. Artikel 2 der Verordnung über die Viehsteuer[^2] gilt sinngemäss.
+
+<sup>2</sup> Bezahlt der Tierhalter die Viehsteuern nicht, werden ihm die gesamten Entsorgungskosten für Tierkadaver auferlegt.
+
+SBE 2014 12
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 24.04.2014 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 12 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.04.2014 | 01.01.2014 | Erstfassung | SBE 2014 12 |
+
+[^1]: GS IX D/633/2
+[^2]: GS IX D/633/5
