@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/171413/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/171414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -108,10 +108,11 @@ cantonale.
 Art. 8A (7) Police cantonale
 1 La police cantonale est, sauf disposition contraire du présent règlement, l'autorité cantonale compétente au sens de la législation fédérale sur les substances explosibles.
 2 Elle est notamment compétente pour :
-a) statuer en matière de délivrance de permis d'acquisition d'explosifs, de moyens d'allumage, d'engins pyrotechniques et de pièces d'artifice;
-b) statuer en matière de délivrance d'autorisations de vente de pièces d'artifice;
-c) assurer la surveillance et le contrôle des commerces de substances explosibles;
-d) ordonner la mise sous séquestre de substances explosibles sous réserve des compétences des autorités pénales.
+a) statuer en matière de délivrance de permis d'acquisition d'explosifs et de moyens d'allumage;
+b) statuer en matière de délivrance de permis d'acquisition et d'autorisation de mise à feu d'engins pyrotechniques;
+c) statuer en matière de délivrance d'autorisation de vente de pièces d'artifice;
+d) assurer la surveillance et le contrôle du commerce de substances explosibles;
+e) ordonner la mise sous séquestre de substances explosibles sous réserve des compétences des autorités pénales. (10)
 Art. 8B (7) Importation de pièces d'artifice
 Peuvent être importés sans autorisation dans le trafic touristique les pièces d'artifice des catégories 1 à 3 jusqu'à un poids total brut de 2,5 kilogrammes, à l'exception des pièces
 d'artifice détonant au sol.
@@ -178,22 +179,25 @@ b) permis d'acquisition
 
 5 à 50 F (5)
 
-c) autorisations exceptionnelles délivrées en application des articles 5 et 11
+c) autorisations de mise à feu
 
-20 à 50 F (5)
+20 à 500 F (10)
 
-d) contrôles spéciaux effectués notamment en raison d’infraction aux prescriptions ou nécessités par le comportement du titulaire d’une autorisation
+d) autorisations exceptionnelles délivrées en application des articles 5 et 11
 
-50 à 200 F
+20 à 50 F (10)
 
-e) autorisations exceptionnelles délivrées en application de l'article 12, à l'exception des fêtes nationales ou commémoratives
+e) contrôles spéciaux effectués notamment en raison d’infraction aux prescriptions ou nécessités par le comportement du titulaire d’une autorisation
 
-100 à 500 F (5)
+50 à 200 F (10)
 
-Titre III(3)
+f) autorisations exceptionnelles délivrées en application de l'article 12, à l'exception des fêtes nationales ou commémoratives
+
+100 à 500 F (10)
+
 [Art. 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] (3)
 
-Titre IV Dispositions finales
+Titre III(10) Dispositions finales
 Chapitre I(3) Dispositions pénales
 Art. 40(3)
 Art. 41(3) Dispositions pénales
@@ -245,9 +249,11 @@ Entrée en vigueur
 
 03.09.2012
 04.03.2013
+18.12.2013
 
 03.09.2012
 04.03.2013
+01.01.2014
 
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
@@ -264,3 +270,6 @@ n.t. : 7, 8, 9/1, 9/3 phr. 1, 9/8, 10 (note), 10/1, 11, 12, 13, 14, 15;
 a. : 4°cons.
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/4)
 9. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+10. n. : (d. : 16/c-e >> 16/d-f) 16/c;
+n.t. : 8A/2;
+a. : titre III (d. : titre IV >> titre III)
