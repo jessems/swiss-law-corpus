@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/38180/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/38182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
 
 II A/6/2
 Personalverordnung
-Vom 12. Dezember 2006 (Stand 1. April 2013)
+Vom 12. Dezember 2006 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 10, 19, 20, 24, 29 und 56 des Personalgesetzes vom
@@ -612,11 +612,86 @@ Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeitergespräch f
 beantragt wird.
 2
 
-8. Aus- und Weiterbildung, Personalentwicklung
-Art. 37
+7a. Konflikte am Arbeitsplatz und Missstände in der Verwaltung *
+Art. 36a * Anlauf- und Meldestelle
 1
 
+Die interne und unabhängige Anlauf- und Meldestelle dient der Lösung von
+Konflikten am Arbeitsplatz und der Entgegennahme von Meldungen über
+Missstände in der Verwaltung.
+2
+Sie ist an keine Weisungen der Verwaltung gebunden. Administrativ ist sie
+dem Departement Finanzen und Gesundheit zugeordnet.
+3
+Sie erfüllt ihre Funktionen namentlich durch Beratung und Abgabe von
+Empfehlungen. Nicht in ihren Zuständigkeitsbereich fällt die Vornahme von
+tatsächlichen Abklärungen in der Verwaltung.
+4
+Die Aufgaben werden auf der Grundlage einer Leistungsvereinbarung von
+einer durch den Regierungsrat bezeichneten Person wahrgenommen, die
+nicht in einem Anstellungsverhältnis zum Kanton steht. Sie führt die Mandate persönlich; vorbehalten bleibt die vom Regierungsrat bezeichnete Stellvertretung. Sie untersteht dem Amtsgeheimnis gemäss Artikel 320 des
+Schweizerischen Strafgesetzbuches.
+10
+
+II A/6/2
+5
+
+Die Anlauf- und Meldestelle erstattet dem Regierungsrat unter Berücksich tigung der Vertraulichkeit jährlich Bericht über ihre Tätigkeit.
+Art. 36b * Unterbreitung von Konflikten am Arbeitsplatz (Anlaufstelle)
+1
+
+Die Mitarbeitenden können sich bei Konflikten an die Arbeitgeberin oder
+den Arbeitgeber wenden und diese oder diesen um gütliche Erledigung ersuchen; erste Instanz ist die den Konfliktbetroffenen unmittelbar vorgesetzte
+Stelle. Sie können eine Vertrauensperson aus der Verwaltung beiziehen, die
+sie an die betreffenden Besprechungen begleitet.
+2
+Bei schwerwiegenden Konflikten, wie sexuelle Belästigung oder Mobbing,
+sowie bei Streitigkeiten aus dem Arbeitsverhältnis, in denen die Arbeitgeberin oder der Arbeitgeber weder eine personalrechtliche Massnahme angeordnet noch eine Kündigung ausgesprochen hat, können die Mitarbeitenden
+an die Anlaufstelle gelangen.
+3
+Die Anlauf-Stelle nimmt die Meldungen entgegen und berät die Mitarbeitenden bei der Wahl möglicher Schritte. Die Meldungen bleiben vertraulich.
+Vorbehalten bleibt die Weiterbehandlung einer Meldung gemäss dem nachfolgenden Absatz.
+4
+Bei kleineren Konflikten verweist die Anlaufstelle die Mitarbeitenden auf die
+Möglichkeit der Unterbreitung gemäss Absatz 1. In den übrigen Fällen würdigt sie auf Wunsch des oder der Mitarbeitenden die Meldung zuhanden der
+personalrechtlich zuständigen Stelle und begleitet sie oder ihn beim weiteren Vorgehen.
+Art. 36c * Meldung von Missständen in der Verwaltung (Meldestelle)
+1
+
+Die Mitarbeitenden können Missstände in der Verwaltung der Meldestelle
+melden, wenn
+a.
+sie im Rahmen ihrer Amtstätigkeit von den Missständen Kenntnis erlangt oder begründeten diesbezüglichen Verdacht geschöpft haben
+und
+b.
+die vorgesetzten Stellen als Ansprechstellen nicht zumutbar sind oder
+auf entsprechende Meldungen nicht angemessen reagiert haben.
+2
+Ein Missstand liegt namentlich vor, wenn im Rahmen der Amtsausübung
+gesetzliche Vorgaben systematisch missachtet, in unberechtigter Weise private Interessen verfolgt oder vorgeschriebene Sicherheits- oder Kontrollmechanismen nicht eingehalten werden.
+3
+Die Meldestelle behandelt die Meldungen vertraulich. Sie gibt den Namen
+der meldenden Person ohne deren Einverständnis nicht bekannt. Vorbehalten bleibt die Bekanntgabe zuhanden der vorgesetzten Stelle bei offensichtlich missbräuchlichen Meldungen.
+
+11
+
+II A/6/2
+4
+
+Die Meldestelle würdigt die Meldung zuhanden der zuständigen Stellen,
+wenn ihr eine Abklärung als nötig erscheint. Auf Wunsch der zuständigen
+Stellen begleitet sie die weiteren Abklärungen beratend. Sie informiert Mitarbeitende, welche eine namentlich bezeichnete Meldung erstattet haben,
+darüber, ob sie diese zur Abklärung an die zuständigen Stellen weiter geleitet hat.
+5
+Meldungen ziehen auch dann keinerlei Sanktionen nach sich, wenn sich
+die gemeldeten Missstände nicht bestätigen. Vorbehalten bleiben offensichtlich missbräuchliche Meldungen.
+
+8. Aus- und Weiterbildung, Personalentwicklung
+Art. 37
+
 Förderung der Aus- und Weiterbildung
+
+1
 
 Die Aus- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter und des
 Lernpersonals wird gefördert.
@@ -630,10 +705,6 @@ bedarf der Bewilligung durch die vorgesetzte Stelle.
 Bei Besuch von Weiterbildungsveranstaltungen, die auch im Interesse des
 Arbeitgebers sind, wird die effektiv benötigte Zeit (im Maximum 8,4 Stunden
 pro Tag) als Arbeitszeit angerechnet.
-
-10
-
-II A/6/2
 Art. 38
 
 Kostenübernahme
@@ -677,7 +748,12 @@ bis zu 50%
 unbezahlter Urlaub
 
 Es können nur effektiv angefallene Kosten verrechnet werden.
+
+12
+
+II A/6/2
 4
+
 Allfällige Kosten für Reise, Verpflegung und Unterkunft sind der Linie, die
 Kurskosten dem Personaldienst in Rechnung zu stellen.
 Art. 39
@@ -712,11 +788,7 @@ Arbeitnehmers aufgelöst, besteht eine Rückzahlungspflicht.
 Der rückzahlbare Betrag entspricht den Leistungen des Arbeitgebers (ohne
 Lohnanteil für die entgangene Arbeitszeit) und wird unter Berücksichtigung
 der Verpflichtungsdauer anteilsmässig reduziert.
-11
-
-II A/6/2
 3
-
 Wird die Weiterbildungsveranstaltung abgebrochen oder nicht erfolgreich
 abgeschlossen, kann der Arbeitgeber die geleisteten Kosten zurückfordern,
 sofern keine stichhaltigen Gründe vorliegen.
@@ -740,7 +812,12 @@ Kündigungsfristen und -termine
 Ein befristetes Arbeitsverhältnis kann vorzeitig auf jedes Monatsende, unter Einhaltung einer einmonatigen Kündigungsfrist, beendet werden, soweit
 im Arbeitsvertrag nicht vereinbart worden ist, dass es vor Ablauf der Dauer
 nur aus wichtigen Gründen fristlos gekündigt werden kann.
+
+13
+
+II A/6/2
 2
+
 Bei Invalidität endet das Arbeitsverhältnis ohne Kündigung im Ausmass in
 dem die Voraussetzungen für eine Invalidenrente (Rentenverfügung) erfüllt
 sind.
@@ -758,9 +835,10 @@ Zwischenzeugnis verlangt werden.
 
 10. Übergangs- und Schlussbestimmungen
 Art. 45
-1
 
 Aufhebung bisherigen Rechts
+
+1
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a.
@@ -775,13 +853,8 @@ das Reglement vom 21. Februar 1994 über die Entschädigung von
 Überstundenarbeit;
 e.
 das Reglement vom 14. November 1989 über die dienstliche Benützung privater Motorfahrzeuge;
-12
-
-II A/6/2
 f.
-
 das Reglement vom 14. November 1989 über die Anstellungsbedingungen der von den Direktionsvorstehern direkt angestellten Mitarbeiter.
-
 Art. 46
 1
 
@@ -789,7 +862,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-13
+14
 
 II A/6/2
 
@@ -944,7 +1017,47 @@ aufgehoben
 
 SBE 2013 10
 
-14
+17.09.2013
+
+01.01.2014
+
+Titel 7a.
+
+eingefügt
+
+SBE 2013 34
+
+17.09.2013
+
+01.01.2014
+
+Art. 36a
+
+eingefügt
+
+SBE 2013 34
+
+17.09.2013
+
+01.01.2014
+
+Art. 36b
+
+eingefügt
+
+SBE 2013 34
+
+17.09.2013
+
+01.01.2014
+
+Art. 36c
+
+eingefügt
+
+SBE 2013 34
+
+15
 
 II A/6/2
 
@@ -1089,6 +1202,46 @@ geändert
 
 SBE XII/5
 
+Titel 7a.
+
+17.09.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 34
+
+Art. 36a
+
+17.09.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 34
+
+Art. 36b
+
+17.09.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 34
+
+Art. 36c
+
+17.09.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 34
+
 Art. 39 Abs. 1
 
 28.08.2012
@@ -1099,4 +1252,4 @@ geändert
 
 SBE XII/5
 
-15
+16
