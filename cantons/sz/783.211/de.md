@@ -3,24 +3,21 @@ jurisdiction: "SZ"
 number: "783.211"
 title: "Verordnung über Seilbahnen und Skilifte"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/82472/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/188273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16725"
 format: "pdf"
 ---
 
 783.211
-Verordnung über Seilbahnen und Skilifte
-
-1
-
+Verordnung über Seilbahnen und Skilifte 1
 (Vom 23. Oktober 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-in Ausführung von § 3 des Kantonsratsbeschlusses über den Beitritt des Kantons Schwyz zum Konkordat über die nicht eidgenössisch konzessionierten
-Luftseilbahnen und Skilifte vom 15. Dezember 1953 (Konkordat) 2 sowie von
-Art. 4 Abs. 4 der Verordnung über Seilbahnen und Personenbeförderung vom
-21. Dezember 2006 (SebV) 3 ,
+in Ausführung von § 3 des Kantonsratsbeschlusses über den Beitritt des Kantons
+Schwyz zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 15. Dezember 1953 (Konkordat) 2 sowie von Art. 4
+Abs. 4 der Verordnung über Seilbahnen und Personenbeförderung vom
+21. Dezember 2006 (SebV) 3,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -28,7 +25,8 @@ I. Allgemeine Bestimmungen
 
 Gegenstand
 
-Diese Verordnung regelt die Zuständigkeiten und das Verfahren bei der Bewilligung und Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen, Skilifte und Schrägaufzüge im Sinne der Seilbahngesetzgebung des Bundes und des
+Diese Verordnung regelt die Zuständigkeiten und das Verfahren bei der Bewilligung und Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen, Skilifte
+und Schrägaufzüge im Sinne der Seilbahngesetzgebung des Bundes und des
 Konkordats.
 2
 Vorbehalten bleiben die Vorschriften des Reglements der Konkordatskonferenz
@@ -68,16 +66,16 @@ diese Anlagen.
 
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
 783.211
-2
 Dem Baudepartement obliegt die Aufsicht über die Kleinskilifte (mobile Anlagen), Förderbänder und Schrägaufzüge und es ist zuständig für die Betriebsbewilligung für diese Anlagen.
 3
-Die Zuständigkeiten der Baubewilligungsbehörden richten sich nach dem
-Planungs- und Baugesetz vom 14. Mai 1987 (PBG). 5
+Die Zuständigkeiten der Baubewilligungsbehörden richten sich nach dem Planungs- und Baugesetz vom 14. Mai 1987 (PBG). 5
+2
+
 III. Baubewilligung
 §5
 
@@ -155,7 +153,6 @@ innert 30 Tagen zu genehmigen.
 
 Betreiberwechsel
 
-1
 Ein geplanter Betreiberwechsel muss der Fachstelle schriftlich mitgeteilt werden.
 2
 Die Fachstelle prüft unter Berücksichtigung von § 7, ob die Betriebsbewilligung auf den neuen Betreiber übertragen werden kann.
@@ -163,6 +160,7 @@ Die Fachstelle prüft unter Berücksichtigung von § 7, ob die Betriebsbewilligu
 Mit der Bewilligungsübertragung gehen sämtliche Rechte und Pflichten nach
 dieser Verordnung und dem Reglement für die bestehende Anlage auf den neuen
 Betreiber über.
+1
 
 V. Sicherheit
 § 12
@@ -197,7 +195,7 @@ welchen diese an den Betreiber weiterleitet.
 1
 2
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -218,14 +216,16 @@ VI. Besondere Bestimmungen
 
 Gebühren
 
-Die Erhebung von Gebühren für den Erlass von Verfügungen, welche sich aus
-der Anwendung dieser Verordnung ergeben, richtet sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz. 6
-§ 17
+Die Erhebung von Gebühren für den Erlass von Verfügungen, welche sich aus der
+Anwendung dieser Verordnung ergeben, richtet sich nach der Gebührenordnung
+für die Verwaltung und die Rechtspflege im Kanton Schwyz. 6
+§ 17 7
 
 Rechtsschutz
 
 Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden,
-gelten die Rechtsmittel nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974. 7
+gelten die Rechtsmittel nach Massgabe des Verwaltungsrechtspflegegesetzes
+vom 6. Juni 1974. 8
 2
 Vorbehalten bleiben die Rechtsmittel nach dem Planungs- und Baugesetz.
 1
@@ -234,35 +234,36 @@ Vorbehalten bleiben die Rechtsmittel nach dem Planungs- und Baugesetz.
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Bau und
-Betrieb von Luftseilbahnen vom 29. September 1934 8 aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Bau und Betrieb von Luftseilbahnen vom 29. September 1934 9 aufgehoben.
 § 19
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. November 2012 in Kraft.
+Diese Verordnung tritt am 1. November 2012 in Kraft. 10
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
-
 1
 2
 
 1
 
-GS 23-56.
+GS 23-55 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
 SRSZ 783.110.
 3
 SR 743.011.
 4
-GS 13-671 mit Änderungen vom 16. November 1991, vom 5. Dezember 1995, vom
-11. November 1999 und vom 2. November 2006.
+GS 13-671 mit Änderungen vom 16. November 1991, vom 5. Dezember 1995, vom 11. November 1999 und vom 2. November 2006.
 5
 SRSZ 400.100.
 6
 SRSZ 173.111.
 7
-SRSZ 234.110.
+Abs. 1 in der Fassung vom 17. Dezember 2013.
 8
+SRSZ 234.110.
+9
 GS 11-268.
-2
-
+10
+Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 4
