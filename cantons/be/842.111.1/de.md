@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/103225/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/103230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Kantonale Krankenversicherungsverordnung (KKVV)
 Der Regierungsrat des Kantons Bern
-gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken, Unfall- und die Militärversicherung [BSG 842.11] (EG KUMV)
+gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken, Unfall- und die Militärversicherung (EG KUMV) [BSG 842.11],
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 I. Gegenstand
@@ -267,10 +267,9 @@ richtet sich die Höhe der Prämienverbilligung nach der Zuzugsgemeinde.
 5 Die Gemeinden werden den Prämienregionen zugeteilt, die vom Bundesamt für Gesundheit gestützt auf
 
 Artikel 61 Absatz 2 KVG festgelegt werden.
-Art. 10a [Fassung vom 12. 9. 2012]
+Art. 10a [Fassung vom 30. 10. 2013]
 2. Erwachsene
-1 Erwachsene erhalten monatlich folgende Prämienverbilligungen:
-
+Erwachsene erhalten monatlich folgende Prämienverbilligungen:
 Massgebendes
 jährliches Einkommen
 (Art. 9 Abs. 2)
@@ -292,7 +291,7 @@ a unter 9000 Franken
 
 160.–
 
-bzwischen 9001 und 17 150.–
+b zwischen 9001 und 17 150.–
 000 Franken
 
 130.–
@@ -309,7 +308,7 @@ c zwischen 17 001 und
 82.–
 
 d zwischen 25 001 und
-35 000 Franken
+31 000 Franken
 
 67.–
 
@@ -317,34 +316,11 @@ d zwischen 25 001 und
 
 52.–
 
-2 Erwachsene mit nach Artikel 5 zur Familie zählenden jungen Erwachsenen oder Kindern erhalten
-
-monatlich folgende Prämienverbilligungen:
-Massgebendes
-jährliches Einkommen
-(Art. 9 Abs. 2)
-
-Prämienregion 1:
-in CHF
-
-zwischen 35 001 und 38 20.–
-000 Franken
-
-Prämienregion 2:
-in CHF
-
-Prämienregion 3:
-in CHF
-
-15.–
-
-15.–
-
 Art. 10b [Fassung vom 12. 9. 2012]
 3. Junge Erwachsene, die nicht zur Familie ihrer Eltern zählen
 1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen und die sich nicht in
 
-Ausbildung befinden, erhalten monatlich folgende Prämienverbilligungen:
+Ausbildung befinden, erhalten monatlich folgende Prämienverbilligungen: [Fassung vom 30. 10. 2013]
 Massgebendes
 jährliches Einkommen
 (Art. 9 Abs. 2)
@@ -366,10 +342,8 @@ a unter 9000 Franken
 
 120.–
 
-bzwischen 9001 und17
+b zwischen 9001 und 17 125.–
 000 Franken
-
-125.–
 
 105.–
 
@@ -385,7 +359,7 @@ c zwischen 17 001 und
 67.–
 
 d zwischen 25 001 und
-35 000 Franken
+31 000 Franken
 
 62.–
 
@@ -393,32 +367,9 @@ d zwischen 25 001 und
 
 42.–
 
-2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, erhalten monatlich die
-
-nachfolgend aufgeführten Prämienverbilligungen gewährt, wenn
-
-a
-
-sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
-
-b
-
-ihr massgebendes Familieneinkommen zwischen 35 001 und 38 000 Franken liegt:
-Prämienregion 1:
-in CHF
-
-Prämienregion 2:
-in CHF
-
-Prämienregion 3:
-in CHF
-
-20.–
-
-15.–
-
-10.–
-
+[Fassung vom 30. 10.
+2013]
+2 … [Aufgehoben am 30. 10. 2013]
 3 Sie erhalten 50 Prozent der Prämie verbilligt, wenn
 
 a
@@ -431,7 +382,7 @@ sie keine eigenen, nach Artikel 5 zur Familie zählende Kinder haben und
 
 c
 
-ihr massgebendes Einkommen 35 000 Franken nicht übersteigt.
+ihr massgebendes Einkommen 31 000 Franken [Fassung vom 30. 10. 2013] nicht übersteigt.
 
 4 Sie erhalten 50 Prozent der Prämie verbilligt, wenn
 
@@ -445,7 +396,8 @@ sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 
 c
 
-ihr massgebendes Familieneinkommen 35 000 Franken nicht übersteigt.
+ihr massgebendes Familieneinkommen 31 000 Franken [Fassung vom 30. 10. 2013] nicht
+übersteigt.
 
 5 Massgebende Prämie für die Verbilligung nach Absatz 3 und 4 ist die durchschnittliche Vorjahresprämie
 
@@ -455,10 +407,9 @@ Art. 10c [Fassung vom 14. 9. 2011]
 4. Junge Erwachsene, die zur Familie ihrer Eltern zählen
 1 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie 50 Prozent der Prämie
 
-verbilligt, wenn das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
-2 Sie erhalten 25 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
-
-001 und 38 000 Franken liegt. [Fassung vom 12. 9. 2012]
+verbilligt, wenn das massgebende Familieneinkommen 35 000 Franken [Korrekt ist 31 000 Franken; wird in
+der BAG berichtigt] nicht übersteigt.
+2 … [Aufgehoben am 30. 10. 2013]
 3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge
 
 Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge
@@ -467,29 +418,29 @@ Art. 10d [Eingefügt am 24. 6. 2009]
 5. Kinder
 1 Kinder erhalten 50 Prozent der Prämie verbilligt, wenn das massgebende jährliche Familieneinkommen
 
-35 000 [Fassung vom 14. 9. 2011] nicht übersteigt.
-2 Sie erhalten 25 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
-
-001 und 38 000 Franken liegt. [Fassung vom 12. 9. 2012]
+31 000 Franken [Fassung vom 30. 10. 2013] nicht übersteigt.
+2 … [Aufgehoben am 30. 10. 2013]
 3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für Kinder der 20
 
 günstigsten Krankenversicherer der Region, in welcher das Kind den Wohnsitz nach Artikel 10 hat.
 [Eingefügt am 14. 9. 2011]
 
-Art. 10e [Fassung vom 12. 9. 2012]
+Art. 10e [Fassung vom 30. 10. 2013]
 6. Erwachsene mit Wohnsitz im Ausland
-1 Erwachsene, die ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind,
-
+Erwachsene, die ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind,
 erhalten monatlich folgende Prämienverbilligungen:
-Massgebendes jährliches Einkommen (Art. 9 Abs. Höhe der Prämienverbilligung (Anteil an der
-2)
-Durchschnittsprämie des jeweiligen
+Massgebendes jährliches Einkommen
+(Art. 9 Abs. 2)
+
+Höhe der Prämienverbilligung
+(Anteil an der Durchschnittsprämie des jeweiligen
 Wohnsitzstaates)
+
 a unter 9000 Franken
 
 50 Prozent
 
-bzwischen 9001 und 17 000 Franken
+b zwischen 9001 und 17 000 Franken
 
 38 Prozent
 
@@ -497,24 +448,13 @@ c zwischen 17 001 und 25 000 Franken
 
 25,5 Prozent
 
-d zwischen 25 001 und 35 000 Franken
+d zwischen 25 001 und 31 000 Franken
 
 13 Prozent
 
-2 Sie erhalten vier Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
-
-a
-
-sie Kinder haben, die nach Artikel 5 zur Familie zählen und
-
-b
-
-das massgebende Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
-
-Art. 10f [Eingefügt am 14. 9. 2011]
+Art. 10f [Fassung vom 30. 10. 2013]
 7. Kinder und junge Erwachsene mit Wohnsitz im Ausland, die zur Familie ihrer Eltern zählen
-1 Kinder und junge Erwachsene, die nach Artikel 5 zur Familie ihrer Eltern zählen, erhalten 50 Prozent der
-
+Kinder und junge Erwachsene, die nach Artikel 5 zur Familie ihrer Eltern zählen, erhalten 50 Prozent der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 a
 
@@ -526,62 +466,36 @@ sie in der Schweiz versicherungspflichtig sind und
 
 c
 
-das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
-
-2 Sie erhalten 25 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
-
-[Fassung vom 12. 9. 2012]
-
-a
-
-sie ihren Wohnsitz im Ausland haben,
-
-b
-
-sie in der Schweiz versicherungspflichtig sind und
-
-c
-
-das massgebende Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
+das massgebende Familieneinkommen 31 000 Franken nicht übersteigt.
 
 Art. 10g [Fassung vom 12. 9. 2012]
 8. Junge Erwachsene mit Wohnsitz im Ausland, die nicht zur Familie ihrer Eltern zählen
 1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, die ihren Wohnsitz im
 
 Ausland haben, in der Schweiz versicherungspflichtig sind und sich nicht in Ausbildung befinden, erhalten
-monatlich folgende Prämienverbilligungen:
-Massgebendes jährliches Einkommen (Art. 9 Abs. Höhe der Prämienverbilligung (Anteil an der
-2)
-Durchschnittsprämie des jeweiligen
+monatlich folgende Prämienverbilligungen: [Fassung vom 30. 10. 2013]
+Massgebendes jährliches Einkommen
+(Art. 9 Abs. 2)
+
+Höhe der Prämienverbilligung
+(Anteil an der Durchschnittsprämie des jeweiligen
 Wohnsitzstaates)
+
 a unter 9000 Franken
 
 50 Prozent
 
-bzwischen 9001 und 17 000 Franken
+b zwischen 9001 und 17 000 Franken
 
 38 Prozent
 
-czwischen 17 001 und 25 000 Franken
+c zwischen 17 001 und 25 000 Franken
 
 25,5 Prozent
 
-d zwischen 25 001 und 35 000 Franken
-
-13 Prozent
-
-2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, ihren Wohnsitz im Ausland
-
-haben und in der Schweiz versicherungspflichtig sind, erhalten monatlich vier Prozent der
-Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
-a
-
-sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
-
-b
-
-ihr massgebendes Familieneinkommen zwischen 35 001 und 38 000 Franken liegt.
-
+d zwischen 25 001 und 31 000 Franken [Fassung 13 Prozent
+vom 30. 10. 2013]
+2 … [Aufgehoben am 30. 10. 2013]
 3 Sie erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
 a
@@ -594,7 +508,7 @@ sie keine eigenen, nach Artikel 5 zur Familie zählende Kinder haben und
 
 c
 
-ihr massgebendes Einkommen 35 000 Franken nicht übersteigt.
+ihr massgebendes Einkommen 31 000 Franken [Fassung vom 30. 10. 2013] nicht übersteigt.
 
 4 Sie erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
@@ -608,11 +522,11 @@ sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 
 c
 
-ihr massgebendes Familieneinkommen 35 000 Franken nicht übersteigt.
+ihr massgebendes Familieneinkommen 31 000 Franken [Fassung vom 30. 10. 2013] nicht
+übersteigt.
 
 Art. 11
 Personen, die Sozialhilfeleistungen, Zuschüsse nach Dekret oder Unterstützungen im Rahmen der
-
 Jugendstrafrechtspflege beziehen [Fassung vom 14. 9. 2011]
 1 Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem Dekret vom 16. Februar 1971
 
@@ -642,12 +556,11 @@ Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. [Fa
 
 Zeitraum bereits ausgerichteten Prämienverbilligungen mit den Ergänzungsleistungen verrechnet.
 [Fassung vom 14. 9. 2011]
-4 Die Verbilligung wird in die Ergänzungsleistung eingerechnet und mit dieser ausgerichtet. [Entspricht
-
-dem bisherigen Absatz 3]
+4 ... [Aufgehoben am 30. 10. 2013]
 
 Art. 13
 Feststellen des Anspruchs
+
 1 Der Anspruch auf Prämienverbilligung wird in der Regel von Amtes wegen festgestellt. [Fassung vom 14.
 
 9. 2011]
@@ -785,23 +698,7 @@ die versicherungspflichtige Person trotz Aufforderung des ASV [Fassung vom 26. 1
 nachweist, dass sie eine obligatorische Krankenpflegeversicherung abgeschlossen hat.
 
 Art. 18
-Ausrichten der Prämienverbilligung
-1 Die Prämienverbilligung wird grundsätzlich dem Versicherer ausgerichtet.
-2 Ist die Ausrichtung der Prämienverbilligung über den Versicherer nicht möglich, kann die Verbilligung
-
-direkt an die versicherte Person auf ein von ihr zu bezeichnendes Bank- oder Postkonto [Fassung vom 14.
-9. 2011] überwiesen werden. Die Verbilligung wird dann vierteljährlich und rückwirkend ausgerichtet.
-[Fassung vom 30. 8. 2006]
-3 Wird die Prämienverbilligung einer Familie direkt ausgerichtet, so wird sie ihr auf ein dem ASV [Fassung
-
-vom 26. 10. 2011] gemeldetes gemeinsames Bank- oder Postkonto überwiesen. Erwachsene und junge
-Erwachsene können für sich eine getrennte Auszahlung verlangen. [Fassung vom 14. 9. 2011]
-4 Bei Bezügerinnen und Bezügern von Leistungen der Sozialhilfe können die Prämienverbilligungsbeträge
-
-der zuständigen Stelle der Gemeinde überwiesen werden. Diese richtet sie direkt dem Krankenversicherer
-aus. [Fassung vom 17. 10. 2007]
-5 ... [Aufgehoben am 14. 9. 2011]
-
+… [Aufgehoben am 30. 10. 2013]
 Art. 18a [Eingefügt am 14. 9. 2011]
 Rückerstattung der Prämienverbilligung
 1 Massgebend für die Beurteilung, ob die Rückerstattung von ungerechtfertigt bezogenen
@@ -841,6 +738,7 @@ Verfügung.
 2 Sie haben dem ASV [Fassung vom 26. 10. 2011] innerhalb einer Woche, seitdem sie davon Kenntnis
 
 erhalten haben, jede wesentliche Änderung in den für die Prämienverbilligung massgebenden
+
 Verhältnissen und Daten von Personen, die Leistungen der Sozialhilfe beziehen, zu melden.
 3 Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und dem ASV [Fassung vom 26.
 
@@ -858,7 +756,6 @@ zu überprüfen und allfällige Korrekturen innerhalb der vom ASV [Fassung vom 2
 zu melden. Gleichzeitig haben sie dem ASV [Fassung vom 26. 10. 2011] zu bestätigen, dass die
 Gewährung der Prämienverbilligung an die betreffenden Personen rechtmässig erfolgt ist.
 Art. 19b [Fassung vom 14. 9. 2011]
-
 3. Weisungen
 Das ASV [Fassung vom 26. 10. 2011] kann den zuständigen Stellen der Gemeinden bezüglich der
 Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen
@@ -905,6 +802,7 @@ Name, Vorname, Adresse, Versichertennummer, Datum des Versicherungsbeginns und d
 3 Sie sind verpflichtet, dem ASV im Rahmen des Datenaustauschs nach Artikel 65 Absatz 2 KVG
 
 folgende Daten mitzuteilen: [Fassung vom 12. 9. 2012]
+
 a
 
 die Daten nach Artikel 105g KVV,
@@ -935,7 +833,6 @@ versichert ist oder war. Das ASV kann eine solche Anfrage an alle Versicherer gl
 
 Art. 22a [Eingefügt am 12. 9. 2012]
 2. Jahresrechnung
-
 Die Krankenversicherer haben dem ASV die Jahresrechnung nach Artikel 106c Absatz 3 KVV bis zum 31.
 März des Folgejahres einzureichen.
 Art. 22b [Eingefügt am 12. 9. 2012]
@@ -1038,6 +935,7 @@ BAG 09–72, in Kraft am 1. 1. 2010
 14.9.2011 V
 BAG 11–106, in Kraft am 1. 1. 2012
 Übergangsbestimmungen
+
 1. Für den Zeitraum vom 1. Januar 2012 bis zum 30. Juni 2012 richtet sich die Höhe der
 Prämienverbilligung nach derjenigen Gemeinde, in der die anspruchsberechtigte Person am 1.
 September 2011 ihren Wohnsitz hatte.
@@ -1051,3 +949,5 @@ Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern wohnhaft waren.
 BAG 11–129, in Kraft am 1. 1. 2012
 12.9.2012 V
 BAG 12–70, in Kraft am 1. 1. 2013
+30.10.2013 V
+BAG 13–96, in Kraft am 1. 1. 2014
