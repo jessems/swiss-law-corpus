@@ -1,254 +1,180 @@
 ---
 jurisdiction: "GL"
 number: "IV D/1/3"
-title: "Reglement über die Aufteilung der Sport-Toto-Gelder"
+title: "Sportfondsverordnung"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/33694/de"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20D/1/3/versions/1303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6857"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV D/1/3
-Reglement über die Verteilung der Mittel aus dem
-Sportfonds *
-Vom 9. Juni 1975 (Stand 1. Juli 2006)
+
+Sportfondsverordnung
+
+Vom 03.12.2013 (Stand 01.01.2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 7 Absatz 2 des Gesetzes über die Förderung von Turnen
-und Sport1) und Artikel 5 Absatz 2 Buchstabe e der landrätlichen Verordnung2) hiezu,
-beschliesst:
-Art. 1 *
-1
-
-Die dem Sportfonds zugewiesenen Mittel werden alljährlich vom Regierungsrat für folgende Zwecke verwendet:
-a.
-Sportanlagen (Errichtung, Überholung, Verbesserung oder Erweiterung
-bestehender Anlagen, Anschaffung von Geräten und Einrichtung für
-den Betrieb von Sportanlagen);
-b.
-zur Unterstützung kantonaler und regionaler Turn- und Sportorganisationen sowie Körperschaften mit ähnlicher Zielsetzung;
-c.
-zur Unterstützung von besonders bedeutenden Sportanlässen und
-Wettkämpfen.
-Art. 2
-1
 
-Gesuche um Beiträge für Sportanlagen sind vor Anschaffung der entsprechenden Geräte oder Einrichtung bzw. vor Inangriffnahme der Bauten unter
-Beilage der Baupläne, des Baubeschriebes, des detaillierten Kostenvoranschlages und des Finanzierungsplanes (allfällige Leistungen Dritter sind detailliert aufzuführen) zuhanden der Kommission «Jugend und Sport» der
-Fachstelle Sport einzureichen. *
-2
-Über die Höhe der Beiträge entscheidet der Regierungsrat auf Antrag der
-Kommission «Jugend und Sport».
-3
-Auf nachträglich eingereichte Gesuche wird nicht mehr eingetreten.
-4
-Nicht beitragsberechtigt sind Aufwendungen, die unter einem andern Titel
-subventioniert werden.
-5
-Die Beiträge kommen erst nach Einreichung der mit den Belegen versehenen Schlussabrechnung zur Auszahlung. *
-6
-Zu Unrecht bezogene Beiträge können zurückverlangt werden.
+gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus sowie die Artikel 23 Absatz 2, 24 Absatz 2, 25 Absatz 1, 29 und 32 des Einführungsgesetzes zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten sowie Artikel 7 Absatz 2 des Gesetzes über die Förderung von Turnen und Sport sowie Artikel 5 Absatz 2 Buchstabe e der Verordnung zum Gesetz über die Förderung von Turnen und Sport,
 
-1)
-2)
+verordnet:
 
-GS IV D/1/1
-GS IV D/1/2
+# 1. Allgemeines
 
-N 39 2914
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt die Zusicherung und Gewährung von Beiträgen aus dem Sportfonds.
 
-IV D/1/3
-Art. 3
-1
+###### Art. 2 Begriffe
 
-Der Regierungsrat legt auf Antrag der Kommission «Jugend und Sport» alljährlich Beiträge zur Unterstützung kantonaler und regionaler Turn- und
-Sportorganisationen sowie Körperschaften mit ähnlicher Zielsetzung fest.
-2
-Beitragsberechtigt sind nur jene Organisationen, die sich über eine bestimmte sportliche Aktivität ausweisen können.
-3
-Die Beitragsgesuche sind auf einem speziellen Formular jeweils bis zum
-31. Mai an das Turn- und Sportamt zuhanden der Kommission «Jugend und
-Sport» zu richten. Gleichzeitig haben die gesuchstellenden Organisationen
-eine detaillierte Abrechnung mit Belegen über die Verwendung des im Vorjahr bezogenen Beitrages einzureichen.
-4
-Werden Abrechnungen nicht vorschriftsgemäss eingereicht, kann für die
-betreffende Organisation der Beitrag ganz oder teilweise gestrichen werden.
-Zu Unrecht bezogene Beiträge können zurückverlangt werden.
-Art. 4
-1
+<sup>1</sup> Unter Sport-Toto-Gelder gemäss Artikel 7 Absatz 2 des Gesetzes über die Förderung von Turnen und Sport und Artikel 5 Absatz 2 Buchstabe e der Verordnung zum Gesetz über die Förderung von Turnen und Sport ist der Sportfonds zu verstehen.
 
-An Sportanlässe und Wettkämpfe werden nur Beiträge ausgerichtet, wenn
-es sich um Anlässe von besonderer Bedeutung handelt. Über die Höhe der
-Beiträge entscheidet der Regierungsrat auf Antrag der Kommission «Jugend
-und Sport».
-2
-Für Anlässe, deren Zweck die Förderung des Fremdenverkehrs ist, werden
-keine Beiträge ausgerichtet.
-Art. 5 *
-1
+<sup>2</sup> Als Glarner Sportlerin oder Sportler gelten Personen, die im Kanton Glarus Wohnsitz haben oder einer Sportvereinigung mit Sitz im Kanton Glarus angehören.
 
-Es besteht kein Rechtsanspruch auf Beiträge aus dem Sportfonds.
+###### Art. 3 Zuständiges Departement
 
-Art. 6 *
+<sup>1</sup> Das Departement Bildung und Kultur (Departement) ist das zuständige Departement. Ergibt sich aus der Gesetzgebung keine andere Zuständigkeit, nimmt das Departement die sich im Zusammenhang mit der Verwendung des Sportfonds ergebenden Aufgaben wahr.
 
-……
+###### Art. 4 Verteilinstanzen
 
-Art. 7
-1
+<sup>1</sup> Die Kommission Jugend und Sport beschliesst bis zum Betrag von 10‘000 Franken pro Gesuch selbstständig; auf diese Weise dürfen jährlich höchstens 50 Prozent der Sportfonds-Gelder verteilt werden. Für die Zusicherung und Gewährung weiterer Beiträge liegt die Zuständigkeit beim Regierungsrat.
 
-Dieses Reglement tritt am 1. Juli 1975 in Kraft.
+###### Art. 5 Speisung
 
-2
+<sup>1</sup> Dem Sportfonds werden jährlich 20 Prozent der dem Kanton aus den durch die Swisslos Interkantonale Landeslotterie ausgegebenen bzw. durchgeführten Grosslotterien und Wetten zufliessenden Gelder zugewiesen.
 
-IV D/1/3
+###### Art. 6 Beitragsformen
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Die Beiträge erfolgen in Form von direkten Geldzahlungen, als begrenzte Defizitgarantien oder werden im Rahmen von Leistungsvereinbarungen gewährt. Die Beitragsgewährung erfolgt nur auf Gesuch hin.
 
-Inkrafttreten
+###### Art. 7 Auflagen, Verfall
 
-Element
+<sup>1</sup> Die Beiträge können mit Auflagen und Bedingungen verbunden werden. Zusicherungen sind grundsätzlich befristet.
 
-Änderung
+# 2. Begünstigungen
 
-SBE Fundstelle
+###### Art. 8 Sportanlagen, Sportmaterial
 
-06.07.2006
+<sup>1</sup> An die Kosten der Sportinfrastruktur (Bau und Sanierung von Anlagen, Anschaffung von Material) können Beiträge ausgerichtet werden.
 
-01.07.2006
+<sup>2</sup> Gesuche sind frühzeitig vor der Anschaffung bzw. vor Arbeitsbeginn einzureichen, nachträglich gestellte Gesuche werden nicht berücksichtigt.
 
-Erlasstitel
+<sup>3</sup> Bauplan, Baubeschrieb, Kostenvoranschlag und Finanzierungsplan sowie alle weiteren sachdienlichen Unterlagen sind den Gesuchen beizulegen.
 
-geändert
+<sup>4</sup> Die Höhe der Beiträge wird grundsätzlich als Anteil der Gesamtkosten berechnet. Der Beitragssatz beträgt maximal 30 Prozent. Dieser wird bei grösseren Anlagen angemessen reduziert.
 
-SBE X/3 132
+<sup>5</sup> Bei Gesamtkosten über 1 Million Franken werden anstelle der Prozentsätze gemäss Abs. 4 geringere Pauschalbeträge gewährt.
 
-06.07.2006
+<sup>6</sup> Die Auszahlung der Beiträge erfolgt grundsätzlich erst nach Einreichung der Schlussabrechnung.
 
-01.07.2006
+###### Art. 9 Organisationen
 
-Art. 1
+<sup>1</sup> Kantonale und interkantonale Turn- und Sportorganisationen erhalten bei ausgewiesener Aktivität jährliche Betriebsbeiträge.
 
-totalrevidiert
+<sup>2</sup> Berechtigt sind insbesondere die vom Verein Swiss Olympic und vom Swiss Paralympic Committee anerkannten Sportarten.
 
-SBE X/3 132
+<sup>3</sup> Mit dem Gesuch ist die Jahresrechnung einzureichen, wird dies unterlassen, kann der Beitrag gekürzt oder gestrichen werden.
 
-06.07.2006
+<sup>4</sup> Die Betriebsbeiträge setzen sich aus einem Grundbetrag pro kantonaler Organisation und einem variablen Betrag zusammen, der folgende Faktoren gewichtet:
 
-01.07.2006
+- a. Mitgliederzahl (bzw. Anzahl Glarner Mitglieder bei interkantonalen Verbänden);
+- b. Engagement in der Jugendarbeit und im Behindertensport;
+- c. Aufwand für die Sportart;
+- d. Vermögen des Vereins.
 
-Art. 2 Abs. 1
+<sup>5</sup> Für Kurswesen, Veranstaltungen, Wettkämpfe sowie weitere Massnahmen zur Förderung des Sports werden zusätzlich separate Beiträge ausgerichtet.
 
-geändert
+<sup>6</sup> Die Gesuche sind rechtzeitig vor dem Anlass schriftlich einzureichen, nachträglich gestellte Gesuche werden nicht berücksichtigt.
 
-SBE X/3 132
+<sup>7</sup> Die Auszahlung der Beiträge erfolgt grundsätzlich erst nach Einreichung der Schlussabrechnung.
 
-06.07.2006
+###### Art. 10 Teilnahme an Nachwuchsmeisterschaften
 
-01.07.2006
+<sup>1</sup> Glarner Sportlerinnen und Sportler erhalten für die Teilnahme an Nachwuchsmeisterschaften in von der Fachstelle Sport anerkannten Sportarten Förderbeiträge.
 
-Art. 2 Abs. 5
+<sup>2</sup> Während einer laufenden Saison ist die Teilnahme sowohl an der Nachwuchs- als auch an der Elitemeisterschaft beitragsberechtigt.
 
-geändert
+<sup>3</sup> Die Gesuche sind der Kommission Jugend und Sport vor der Meisterschaft von den Vereinen für alle berechtigten Mitglieder gemeinsam schriftlich mittels Formular einzureichen.
 
-SBE X/3 132
+###### Art. 11 Teilnahme an Olympischen Spielen
 
-06.07.2006
+<sup>1</sup> Glarner Sportlerinnen und Sportler erhalten für die Teilnahme an Olympischen Spielen oder an Paralympics Förderbeiträge.
 
-01.07.2006
+<sup>2</sup> Teams einer Sportvereinigung mit Sitz im Kanton Glarus erhalten ebenso Förderbeiträge für die Teilnahme an Olympischen Spielen oder an Paralympics.
 
-Art. 5
+###### Art. 12 Erfolgsbeiträge
 
-totalrevidiert
+<sup>1</sup> Glarner Sportlerinnen und Sportler, denen aufgrund sportlicher Erfolge die Swiss Olympic Card ausgestellt wurde, erhalten Förderbeiträge.
 
-SBE X/3 132
+<sup>2</sup> An Glarner Sportlerinnen und Sportler können weitere Erfolgsbeiträge, insbesondere für Medaillengewinne, vergeben werden.
 
-06.07.2006
+<sup>3</sup> Erfolgsbeiträge können auch an Teams einer Sportvereinigung mit Sitz im Kanton Glarus vergeben werden.
 
-01.07.2006
+# 3. Leistungsvereinbarungen
 
-Art. 6
+###### Art. 13 Inhalt, Form
 
-aufgehoben
+<sup>1</sup> Über namhafte und wiederkehrende Unterstützungsbeiträge an Organisationen und Institutionen wird mit den Begünstigten eine Leistungsvereinbarung abgeschlossen.
 
-SBE X/3 132
+<sup>2</sup> Diese erfolgt in Form eines verwaltungsrechtlichen Vertrags unter Vorbehalt genügender Mittel mit dem Kanton als Vertragspartner, ist auf maximal vier Jahre befristet und bedarf unabhängig von der jährlichen Beitragshöhe der Genehmigung durch den Regierungsrat.
 
-3
+<sup>3</sup> Die Leistungsvereinbarung umschreibt insbesondere Art, Umfang und Qualität der zu erbringenden Leistungen und trifft Vorkehren im Hinblick auf den Ablauf.
 
-IV D/1/3
+###### Art. 14 Kontrolle, Sanktionen, Rechtsschutz
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>1</sup> Von den durch die Leistungsvereinbarungen Begünstigten sind Rechenschaftsberichte einzureichen. Es erfolgen keine regelmässigen Überprüfungen der Verwendung der Beiträge durch die ausrichtenden Stellen.
 
-Beschluss
+<sup>2</sup> Verletzungen von Auflagen und Bedingungen der Leistungsvereinbarung sowie von Auskunftspflichten werden sinngemäss nach Artikel 15 f. sanktioniert.
 
-Inkrafttreten
+<sup>3</sup> Bei Streitigkeiten aus Leistungsvereinbarungen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 
-Änderung
+# 4. Sanktionen
 
-SBE Fundstelle
+###### Art. 15 Zweckentfremdung, Veräusserung
 
-Erlasstitel
+<sup>1</sup> Wird ein Objekt seinem Zweck entfremdet oder veräussert, ist die Unterstützung zurückzuerstatten. Es kann ein Zins von jährlich 5 Prozent seit der Auszahlung erhoben werden.
 
-06.07.2006
+<sup>2</sup> Die Rückforderung bemisst sich nach dem Verhältnis zwischen der bestimmungsgemässen und der tatsächlichen Verwendungsdauer. In Härtefällen kann die Rückforderung ermässigt werden.
 
-01.07.2006
+<sup>3</sup> Im Falle von Veräusserungen kann ganz oder teilweise auf die Rückforderung verzichtet werden, wenn die Erwerberin oder der Erwerber die Voraussetzungen für die Unterstützung erfüllt und die Verpflichtungen übernimmt.
 
-geändert
+<sup>4</sup> Die Begünstigten müssen Zweckentfremdungen und Veräusserungen unverzüglich melden.
 
-SBE X/3 132
+###### Art. 16 Verletzung der Auskunftspflichten etc.
 
-Art. 1
+<sup>1</sup> Werden weitere Pflichten verletzt, wie diejenige zur Erteilung wahrheitsgetreuer Auskunft, insbesondere im Rahmen der Gesuchstellung, können Beiträge verweigert oder erbrachte Leistungen samt Zins von jährlich 5 Prozent zurückgefordert werden.
 
-06.07.2006
+<sup>2</sup> Die fehlbaren natürliche Personen oder von ihnen vertretene juristische Personen können sodann für eine Dauer bis zu zwei Jahren von Unterstützungsleistungen aus dem Sportfonds ausgeschlossen werden.
 
-01.07.2006
+###### Art. 17 Rechtsschutz
 
-totalrevidiert
+<sup>1</sup> Der Rechtsschutz bei Verfügungen betreffend die Rückerstattung von Beiträgen richtet sich nach dem Verwaltungsrechtpflegegesetz.
 
-SBE X/3 132
+# 5. Richtlinien
 
-Art. 2 Abs. 1
+###### Art. 18
 
-06.07.2006
+<sup>1</sup> Das Departement Bildung und Kultur regelt, soweit erforderlich, die weiteren Einzelheiten in Richtlinien, insbesondere hinsichtlich
 
-01.07.2006
+- a. Verfahren für die Gesuchstellung (Form, Beilagen, Termine etc.);
+- b. Inhalt der Verteilkriterien;
+- c. Beitragstabellen;
+- d. Auszahlungsarten.
 
-geändert
+<sup>2</sup> Die erlassenen Richtlinien sind dem Publikum in geeigneter Form zugänglich zu machen.
 
-SBE X/3 132
+SBE 2013 50
 
-Art. 2 Abs. 5
+# Änderungstabelle - Nach Beschluss
 
-06.07.2006
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 03.12.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 50 |
 
-01.07.2006
+# Änderungstabelle - Nach Artikel
 
-geändert
-
-SBE X/3 132
-
-Art. 5
-
-06.07.2006
-
-01.07.2006
-
-totalrevidiert
-
-SBE X/3 132
-
-Art. 6
-
-06.07.2006
-
-01.07.2006
-
-aufgehoben
-
-SBE X/3 132
-
-4
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | SBE 2013 50 |
