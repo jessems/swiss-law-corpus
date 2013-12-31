@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les déclarations de médecin et de laboratoire1
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 1er novembre 2012)
+du 13 janvier 1999 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration2,
@@ -78,15 +78,13 @@ La présente ordonnance entre en vigueur le 1er mars 1999.
 
 2
 
+Déclarations de médecin et de laboratoire. O du DFI
+
 818.141.11
-
-Déclarations de médecin et de laboratoire
-
 Annexe 14
 (art. 1)
 
 Déclarations permettant d’identifier les personnes
-(état janvier 2011)
 Liste des déclarations pour lesquelles les médecins et les laboratoires sont tenus de
 toujours fournir des données permettant d’identifier la personne en cause (nom et
 prénom de la personne).
@@ -105,10 +103,12 @@ botulinum-Toxin
 
 – Diphtérie
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae et autres
+corynébactéries produisant de la toxine
+(C. ulcerans, C. pseudotuberculosis)
 
-– Fièvres hémorragiques virales/fièvre
-jaune
+– Fièvres hémorragiques virales/
+fièvre jaune
 
 – Virus des fièvres hémorragiques/
 virus de la fièvre jaune
@@ -143,8 +143,8 @@ virus de la fièvre jaune
 
 – Virus de la rougeole
 
-– SRAS (Syndrome Respiratoire Aigu
-Sévère)
+– SRAS (Syndrome Respiratoire
+Aigu Sévère)
 
 – SRAS-Coronavirus
 
@@ -160,11 +160,15 @@ tuberculosis
 – Variole (Variola/Vaccinia)
 
 – Virus de la variole (Variola/Vaccinia)
+– Escherichia coli entérohémorragique,
+EHEC, VTEC ou STEC
+– Legionella
+– Listeria monocytogenes
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5515).
+Nouvelle teneur selon le ch. I de l’O du DFI du 29 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3847).
 
 3
 
@@ -176,7 +180,6 @@ Lutte contre les maladies
 
 Déclaration de laboratoire
 
-– Legionella
 – Salmonella
 – Trichinella spiralis
 – Virus de l’hépatite A
@@ -190,15 +193,15 @@ a
 
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
-Déclarations de médecin et de laboratoire
+Déclarations de médecin et de laboratoire. O du DFI
 
 818.141.11
 Annexe 25
 (art. 2)
 
 Déclaration initiale du médecin
-(état janvier 2011)
-Liste des observations que les médecins travaillant dans les hôpitaux doivent déclarer spontanément aux médecins cantonaux.
+Liste A des observations que les médecins travaillant dans les hôpitaux doivent
+déclarer spontanément aux médecins cantonaux.
 Observation
 
 Critères de déclaration et compléments nécessaires
@@ -257,8 +260,8 @@ d’un collègue avec titre FMH de spécialiste en infectiologie (ou en médecin
 médecine de voyages)
 sans Influenza A(H1N1), apparu pour la première fois en avril 2009
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5515).
+Nouvelle teneur selon le ch. I de l’O du DFI du 29 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3847).
 
 5
 
@@ -266,16 +269,16 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depui
 
 Lutte contre les maladies
 
-Liste des observations que les médecins doivent déclarer de leur propre initiative aux
-médecins cantonaux.
+Liste B des observations que les médecins doivent déclarer de leur propre initiative
+aux médecins cantonaux.
 Observation
 
 Critères de déclaration et compléments nécessaires
 
-A déclarer dans le délai d’un jour
+1. A déclarer dans le délai d’un jour
 Diphtérie
 
-administration d’antitoxine
+suspicion clinique de diphtérie respiratoire
 
 Fièvre jaune ou autres
 virus des fièvres
@@ -318,7 +321,7 @@ Tularémie
 
 suspicion clinique
 
-A déclarer dans le délai d’une semaine
+2. A déclarer dans le délai d’une semaine
 Maladie de
 Creutzfeldt-Jakob
 
@@ -342,21 +345,19 @@ du complexe M. tuberculosis (ne pas déclarer chimiothérapie préventive ou tes
 
 6
 
+Déclarations de médecin et de laboratoire. O du DFI
+
 818.141.11
-
-Déclarations de médecin et de laboratoire
-
 Annexe 36
 (art. 3)
 
 Déclaration de laboratoire
-(état janvier 2011)
 Liste des observations que les laboratoires doivent déclarer spontanément aux médecins cantonaux et à l’OFSP.
 Méthodea
 
 Commentaire et compléments nécessaires
 
-A déclarer dans les deux heures; par téléphone
+1. A déclarer dans les deux heures; par téléphone
 B. anthracis
 
 C G A
@@ -434,9 +435,8 @@ date du prélèvement, matériel
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010 (RO 2010 5515). Mise à
-jour selon le ch. I de l’O du DFI du 22 oct. 2012, en vigueur depuis le 1er nov. 2012
-(RO 2012 5827).
+Nouvelle teneur selon le ch. I de l’O du DFI du 29 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3847).
 
 7
 
@@ -448,18 +448,21 @@ Méthodea
 
 Commentaire et compléments nécessaires
 
-A déclarer dans le délai d’un jour
-C. diphtheriae
-
-C
+2. A déclarer dans le délai d’un jour
+C. diphtheriae et
+C G
+autres corynébactéries
+(C. ulcerans,
+C. pseudotuberculosis)
 
 date du prélèvement, matériel, méthode,
-type, mise en évidence de la toxine
+espèces, type, mise en évidence de la toxine
 
-EHEC, vérotoxine
-pos.
-
-C G
+Escherichia coli
+C G A
+entérohémorragique
+EHEC, VTEC ou
+STEC
 
 date du prélèvement, méthode, sérotype,
 type de toxine
@@ -477,11 +480,6 @@ F. tularensis
 
 C G
 
-S
-
-date du prélèvement, matériel, méthode
-sérologique, résultat
-
 L. monocytogenes
 
 C
@@ -490,6 +488,16 @@ N. meningitidis
 
 C G
 
+V. cholerae
+
+C
+
+S
+
+date du prélèvement, matériel, méthode
+sérologique, résultat
+date du prélèvement, matériel
+
 M
 
 seulement du matériel normalement stérile,
@@ -497,12 +505,8 @@ diplocoques à Gram négatif dans le liquor;
 date du prélèvement, matériel, groupe
 sérologique
 
-V. cholerae
-
-C
-
-Virus de la fièvre
 C G
+Virus de la fièvre
 jaune ou autres virus
 des fièvres hémorragiques non mentionnées ci-dessus
 
@@ -525,13 +529,17 @@ Virus de la rage
 
 C
 
-Virus de la rougeole C G A S
+Virus de la rougeole C G A
+
+S
 
 date du prélèvement, matériel, méthode
 sérologique (IgM, augmentation du titre 
 4, séroconversion)
 
 Virus de la rubéole
+
+S
 
 date du prélèvement, matériel, méthode
 sérologique (IgM, augmentation
@@ -543,19 +551,15 @@ le nouveau-né)
 
 C G
 
-date du prélèvement, matériel
-
-S
-
-818.141.11
-
-Déclarations de médecin et de laboratoire
+Déclarations de médecin et de laboratoire. O du DFI
 
 Méthodea
 
+818.141.11
+
 Commentaire et compléments nécessaires
 
-A déclarer dans le délai d’une semaine
+3. A déclarer dans le délai d’une semaine
 Brucella
 
 C
@@ -670,20 +674,19 @@ Lutte contre les maladies
 Méthodea
 
 Trichinella spiralis
-
 VIH
 
 Commentaire et compléments nécessaires
 
 MS
+C G A
 
-C G A S
+S
 
 date du prélèvement, matériel
-
 Laboratoires de confirmation: selon le
 concept de test VIH (Bull. OFSP 2006;
-n° 51: 1022–1035), groupe, type. Envoi des
+no 51: 1022–1035), groupe, type. Envoi des
 formulaires supplémentaires à la déclaration
 complémentaire HIV/sida aux médecins
 traitants
@@ -702,11 +705,13 @@ sang
 
 Virus du
 chikungunya
+
+C G
+
 Virus de
 l’encéphalite
 à tiques
-
-C G
+Virus de l’hépatite A
 
 S
 
@@ -717,20 +722,24 @@ S
 date du prélèvement, méthode, résultat,
 IgM, augmentation du titre  4, séroconversion
 
-Virus de l’hépatite A
-
 S
+
+IgM anti-HA; date du prélèvement
 
 Virus de l’hépatite B
 
-G A S
+G A
+
+S
 
 antigène HBs et/ou IgM anti-HBc et/ou
 PCR; date du prélèvement
 
 Virus de l’hépatite C
 
-G A S
+G A
+
+S
 
 anti-VHC avec test de confirmation positif
 et/ou PCR et/ou antigène core; date du
@@ -741,7 +750,9 @@ Virus Influenza
 saisonniers, non
 pandémiques)
 
-C G A S
+C G A
+
+S
 
 résultats positifs (à l’exclusion d’un test
 rapide antigène): date du prélèvement,
@@ -749,16 +760,12 @@ matériel, type/sous-type;
 
 10
 
-IgM anti-HA; date du prélèvement
-
 résultats négatifs des tests d’influenza non
 spécifiques aux sous-types: nombre total
 des tests par semaine (à l’exclusion d’un
 test rapide antigène)
 
-818.141.11
-
-Déclarations de médecin et de laboratoire
+Déclarations de médecin et de laboratoire. O du DFI
 
 Méthodea
 
@@ -768,6 +775,8 @@ a
 b
 
 G
+
+818.141.11
 
 Commentaire et compléments nécessaires
 
@@ -791,13 +800,12 @@ Annexe 47
 (art. 4)
 
 Déclarations complémentaires des médecins
-(état janvier 2011)
 Liste des déclarations complémentaires que les médecins cantonaux demandenta.
 Après déclaration initiale
 
 Après déclaration du laboratoire
 
-Dans le délai d’un jour
+1. Dans le délai d’un jour
 – Botulisme
 
 – Clostridium botulinum, Clostridium
@@ -809,10 +817,12 @@ botulinum-Toxin
 
 – Diphtérie
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae et autres
+corynébactéries produisant de la toxine
+(C. ulcerans, C. pseudotuberculosis)
 
-– Fièvres hémorragiques virales/fièvre
-jaune
+– Fièvres hémorragiques virales/
+fièvre jaune
 
 – Virus des fièvres hémorragiques/virus
 de la fièvre jaune
@@ -857,7 +867,8 @@ Aigu Sévère)
 – Variole (Variola/Vaccinia)
 
 – Virus de la variole (Variola/Vaccinia)
-– EHEC, vérotoxine pos.
+– Escherichia coli entérohémorragique,
+EHEC, VTEC ou STEC
 – Vibrio cholerae
 – Virus de la rubéole
 
@@ -865,22 +876,19 @@ Aigu Sévère)
 
 12
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 16 nov. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5515).
+Nouvelle teneur selon le ch. I de l’O du DFI du 29 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3847).
 
-818.141.11
-
-Déclarations de médecin et de laboratoire
+Déclarations de médecin et de laboratoire. O du DFI
 
 Après déclaration initiale
 
+818.141.11
+
 Après déclaration du laboratoire
 
-Dans le délai d’une semaine
-– Epiglottite
-
+2. Dans le délai d’une semaine
 – Haemophilus influenzae
-
 – Maladie de Creutzfeldt-Jakob
 
 – Prions
