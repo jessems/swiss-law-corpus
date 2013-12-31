@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Ordinanza del 18 agosto 2010 sull'allerta, l'allarme e la rete radio nazionale di sicurezza (Ordinanza sull'allarme e sulla rete radio di sicurezza, OARS)"
 short: "OARS"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20110101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allerta e l’allarme
 520.12
 
 (Ordinanza sull’allarme, OAll)
-del 18 agosto 2010 (Stato 1° gennaio 2011)
+del 18 agosto 2010 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
@@ -125,6 +125,9 @@ di comportamento
 
 cantonale competente o, in casi di massima urgenza, autonomamente, la CENAL
 incarica:
+
+2
+
 a.
 
 gli organi designati dal Cantone di attivare l’allarme generale;
@@ -134,16 +137,13 @@ b.
 la Società svizzera di radiotelevisione e le altre emittenti radiofoniche nazionali, regionali e locali di diffondere informazioni sull’allarme e istruzioni di
 comportamento via radio.
 
+520.12
+
+O sull’allarme
+
 2 In caso di pericoli circoscritti, gli incarichi relativi all’allarme e alla diffusione
 
 delle istruzioni di comportamento vengono assegnati come segue:
-
-2
-
-Ordinanza sull’allarme
-
-520.12
-
 a.
 
 in tempo di pace, secondo le prescrizioni del Cantone;
@@ -203,6 +203,12 @@ b.
 piene, movimenti di masse geologiche e incendi boschivi: Ufficio federale
 dell’ambiente (UFAM);
 
+3
+
+520.12
+
+Protezione della popolazione e protezione civile
+
 c.
 
 valanghe: Istituto federale per lo studio della neve e delle valanghe (SNV)
@@ -211,12 +217,6 @@ dell’Istituto federale di ricerca per la foresta, la neve e il paesaggio (FNP)
 d.
 
 terremoti: Servizio sismologico svizzero (SSS).
-
-3
-
-520.12
-
-Protezione della popolazione e protezione civile
 
 2 Se un evento pericoloso compete a più organi specializzati, questi designano di
 
@@ -249,9 +249,9 @@ Art. 10
 
 Scala dei livelli d’allerta
 
-1 Per l’allerta in caso di pericoli naturali gli organi specializzati della Confedera-
+1 Per i comunicati d’allerta in caso di pericoli naturali gli organi specializzati della
 
-zione impiegano la seguente scala:
+Confederazione impiegano la seguente scala:
 Livello 1
 
 pericolo nullo o debole
@@ -266,11 +266,11 @@ pericolo marcato
 
 Livello 4
 
-pericolo elevato
+pericolo forte
 
 Livello 5
 
-pericolo molto elevato
+pericolo molto forte.2
 
 2 Gli organi specializzati della Confederazione fissano, d’intesa con gli organi can-
 
@@ -280,6 +280,17 @@ essi si basano fondamentalmente sull’intensità degli eventi naturali.
 3 Il SSS applica alle notifiche di terremoto una scala analoga, basata sull’intensità
 
 del terremoto.
+
+2
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+
+520.12
+
+O sull’allarme
 
 Sezione 4:
 Disposizioni particolari per i pericoli derivanti da impianti nucleari
@@ -291,13 +302,6 @@ Incidenti in impianti nucleari
 1 I gestori di impianti nucleari sono responsabili di riconoscere ed annunciare per
 
 tempo il raggiungimento dei criteri d’allerta e d’allarme.
-
-4
-
-Ordinanza sull’allarme
-
-520.12
-
 2 Essi annunciano senza indugio il raggiungimento dei criteri ai seguenti organi:
 
 a.
@@ -329,13 +333,17 @@ a.
 
 organo competente del Cantone di ubicazione;
 
-b.
+b.3
 
-CENAL;
+...
 
 c.
 
 Ufficio federale dell’energia.
+
+3 L’organo competente del Cantone di ubicazione e l’Ufficio federale dell’energia
+
+informano tempestivamente la CENAL.4
 
 Sezione 5: Segnali d’allarme
 Art. 13
@@ -350,6 +358,18 @@ Si tratta di un suono continuo e modulato tra le frequenze seguenti:
 2 Le sirene fisse emettono il segnale d’allarme generale per la durata di un minuto e
 
 lo ripetono una seconda volta nei cinque minuti successivi.
+3
+4
+
+Abrogata dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+
+5
+
+520.12
+
+Protezione della popolazione e protezione civile
+
 3 Il segnale d’allarme generale esorta la popolazione ad ascoltare la radio e a seguire
 
 le istruzioni di comportamento diramate.
@@ -366,12 +386,6 @@ durano 20 secondi ciascuno e si succedono ad intervalli di 10 secondi:
 popolazione residente nella zona raggiunta nel giro di due ore dal fronte dell’onda di
 piena (zona contigua) è avvertita con il segnale d’allarme acqua dopo il segnale
 d’allarme generale.
-5
-
-520.12
-
-Protezione della popolazione e protezione civile
-
 3 Nei casi di massima urgenza, la popolazione residente nella zona contigua è avver-
 
 tita solo con il segnale d’allarme acqua, che viene ripetuto una seconda volta nei
@@ -394,24 +408,55 @@ Confederazione
 
 sport emana, d’intesa con il Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni, le prescrizioni sul comportamento che la popolazione deve adottare in caso d’allarme.
-2 L’Ufficio federale della protezione della popolazione definisce i requisiti che i
+2 L’Ufficio federale della protezione della popolazione svolge i compiti seguenti:
 
-sistemi tecnici d’allarme devono soddisfare. Rilascia i certificati d’omologazione per
-i sistemi tecnici e stabilisce i mezzi per la diffusione di allerte, allarmi e istruzioni di
-comportamento.
+a.
+
+definisce i requisiti che devono soddisfare i sistemi tecnici per dare l’allarme
+alla popolazione e, ad eccezione delle sirene, li mette a disposizione;
+
+b.
+
+garantisce la manutenzione e la prontezza operativa permanente delle componenti centrali dei sistemi tecnici per dare l’allarme alla popolazione;
+
+c.
+
+rilascia le omologazioni per le sirene e stabilisce i mezzi per la diffusione di
+comunicati d’allerta e istruzioni di comportamento.5
+
 3 Emana istruzioni sullo svolgimento di prove delle sirene e dei sistemi d’allarme.
+
+5
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+
+520.12
+
+O sull’allarme
 
 Art. 17
 
 Cantoni
 
 1 I Cantoni provvedono alla pianificazione dell’allarme.
-2 Essi
+2 Essi mettono a disposizione secondo le prescrizioni federali:
 
-mettono a disposizione i sistemi tecnici per dare l’allerta alle autorità e
-l’allarme alla popolazione secondo le prescrizioni federali ed effettuano controlli
-periodici per garantire la prontezza d’impiego dei sistemi.
+a.
 
+i sistemi tecnici per allertare le autorità;
+
+b.
+
+le sirene.6
+
+2bis Garantiscono la manutenzione e, grazie a controlli periodici, la prontezza operativa permanente dei sistemi tecnici per allertare le autorità, delle componenti
+decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e delle sirene.7
+2ter Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e
+
+provvedono alla loro manutenzione.8
 3 Definiscono le misure da adottare per allertare le autorità e allarmare la popola-
 
 zione in tempo utile.
@@ -424,18 +469,7 @@ possano essere attivate, in blocco e nei singoli settori della zona 2, tramite i
 6 Informano la popolazione che risiede nella regione a rischio d’inondazione (zona
 
 contigua e zona discosta) presso gli impianti d’accumulazione sul comportamento da
-adottare in caso di pericolo tramite promemoria e bollettini.2
-2
-
-6
-
-Nuovo testo giusta l'art. 20 n. 2 dell'O del 20 ott. 2010 sulla protezione d’emergenza, in
-vigore dal 1° gen. 2011 (RU 2010 5191).
-
-Ordinanza sull’allarme
-
-520.12
-
+adottare in caso di pericolo tramite promemoria e bollettini.9
 7 Disciplinano l’impiego di personale addetto all’allarme per assistere i gestori di
 
 impianti di accumulazione.
@@ -456,6 +490,12 @@ Gestori di impianti nucleari
 1 I gestori di impianti nucleari definiscono in un regolamento d’emergenza i seguenti
 
 punti:
+
+6
+7
+8
+9
+
 a.
 
 i criteri tecnici per dare l’allerta e l’allarme;
@@ -464,7 +504,19 @@ b.
 
 le competenze in seno alla propria organizzazione;
 
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+Nuovo testo giusta l’art. 20 n. 2 dell’O del 20 ott. 2010 sulla protezione d’emergenza, in
+vigore dal 1° gen. 2011 (RU 2010 5191).
+
+7
+
+520.12
 c.
+
+Protezione della popolazione e protezione civile
 
 i canali di comunicazione con l’esterno.
 
@@ -474,9 +526,9 @@ Art. 20
 
 Gestori di impianti d’accumulazione
 
-1 I gestori di impianti d’accumulazione definiscono in un regolamento d’emergenza i
+1 I gestori di impianti d’accumulazione definiscono in un regolamento d’emergenza
 
-seguenti punti:
+in particolare i punti seguenti:10
 a.
 
 i criteri tecnici per dare l’allerta e l’allarme;
@@ -494,26 +546,56 @@ i canali di comunicazione con l’esterno.
 gia.
 3 I gestori di impianti d’accumulazione garantiscono la manutenzione e la prontezza
 
-d’impiego permanente del loro dispositivo d’allarme acqua.
+operativa permanente delle componenti decentralizzate del loro dispositivo d’allarme acqua.11
+4 Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e provvedono alla loro manutenzione.12
 
 Sezione 7: Assunzione dei costi
-Art. 21
-1 La Confederazione si assume i costi per la progettazione, l’acquisto, l’installazione
+Art. 2113
+1 La Confederazione si assume i costi per:
 
-e il rimodernamento dei sistemi per dare l’allarme alla popolazione.
-2 I Cantoni e i Comuni si assumono i costi per l’esercizio e la manutenzione dei
+a.
 
-sistemi per dare l’allarme alla popolazione.
+la progettazione, il materiale, l’installazione, il rimodernamento e lo smantellamento dei sistemi tecnici per dare l’allarme alla popolazione;
 
-7
+b.
+
+l’esercizio e la manutenzione delle componenti centrali dei sistemi tecnici
+per dare l’allarme alla popolazione.
+
+2 I Cantoni e i Comuni si assumono i costi di esercizio e di manutenzione delle
+
+componenti decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e
+delle sirene. Essi possono trasmettere parte dei costi per l’esercizio e la manutenzione delle sirene combinate e delle rispettive componenti decentralizzate ai gestori
+degli impianti d’accumulazione.
+3 I gestori di impianti di accumulazione si assumono i costi per l’esercizio e la
+
+manutenzione delle componenti decentralizzate dei sistemi d’allarme acqua nonché
+per la realizzazione e il rimodernamento delle costruzioni.
+10
+11
+12
+13
+
+8
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
 
 520.12
 
-Protezione della popolazione e protezione civile
+O sull’allarme
 
-3 I gestori di impianti di accumulazione si assumono i costi per l’esercizio e la
+4 L’UFPP compensa periodicamente i costi di esercizio e di manutenzione delle
 
-manutenzione dei sistemi d’allarme acqua nonché per la realizzazione e il rimodernamento delle costruzioni.
+componenti decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione di
+cui al capoverso 2 e del sistema di allarme acqua di cui al capoverso 3. Esso determina gli importi e li fattura ai Cantoni. Gli importi possono essere fissati a titolo
+forfettario. Essi vengono adeguati regolarmente, in particolare all’indice nazionale
+dei prezzi al consumo o a nuove esigenze di carattere tecnico.
 
 Sezione 8: Oneri sulla proprietà e responsabilità
 Art. 22
@@ -531,8 +613,8 @@ Art. 23
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 5 dicembre 20033 sull’allarme è abrogata.
-2 ...4
+1 L’ordinanza del 5 dicembre 200314 sull’allarme è abrogata.
+2 ...15
 
 Art. 24
 
@@ -546,10 +628,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-3
-4
-
-8
+14
+15
 
 [RU 2003 5165, 2008 5747 all. n. 10]
-La modifica può essere consultata alla RU 2010 5179.
+La mod. può essere consultata alla RU 2010 5179.
+
+9
+
+520.12
+
+10
+
+Protezione della popolazione e protezione civile

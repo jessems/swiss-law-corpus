@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Ordonnance du 18 août 2010 sur l'alerte, l'alarme et le réseau radio national de sécurité (Ordonnance sur l'alarme et le réseau radio de sécurité, OAlRRS)"
 short: "OAIRRS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20110101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’alerte et l’alarme
 520.12
 
 (Ordonnance sur l’alarme, OAL)
-du 18 août 2010 (Etat le 1er janvier 2011)
+du 18 août 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -154,9 +154,9 @@ b.
 
 en cas de conflit armé, par les organes civils de conduite compétents.
 
-Ordonnance sur l'alarme
-
 520.12
+
+O sur l’alarme
 
 3 S’il se produit, en un laps de temps de moins d’une heure, une fuite de substances
 
@@ -261,23 +261,23 @@ Echelle des dangers
 lisés de la Confédération appliquent l’échelle des dangers suivante:
 Niveau 1
 
-aucun danger ou danger minime
+aucun danger ou faible danger
 
 Niveau 2
 
-danger modéré
+danger limité
 
 Niveau 3
 
-danger important
+danger marqué
 
 Niveau 4
 
-danger élevé
+danger fort
 
 Niveau 5
 
-danger extrême
+danger très fort 2
 
 2 Pour les dangers naturels qui relèvent de leur compétence, les organes spécialisés
 
@@ -299,10 +299,16 @@ que les critères d’alerte et d’alarme sont remplis et de communiquer ce fai
 2 Les exploitants d’installations nucléaires informent sans délai les organes suivants
 
 après avoir constaté que les critères d’alerte et d’alarme sont remplis:
+2
 
 4
 
-Ordonnance sur l'alarme
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+
+520.12
+
+O sur l’alarme
 
 a.
 
@@ -315,8 +321,6 @@ la CENAL;
 c.
 
 l’organe compétent du canton où est située l’installation.
-
-520.12
 
 3 La CENAL alerte les organes compétents de la Confédération et des cantons.
 
@@ -336,13 +340,14 @@ a.
 
 à l’organe compétent du canton où est situé l’ouvrage;
 
-b.
-
-à la CENAL;
-
+b.3 …
 c.
 
 à l’Office fédéral de l’énergie.
+
+3 L’organe compétent du canton où est situé l’ouvrage et l’Office fédéral de l’éner-
+
+gie préviennent sans délai la CENAL.4
 
 Section 5
 
@@ -363,6 +368,20 @@ Elle est répétée une fois dans les cinq minutes qui suivent.
 3 Lorsque retentit l’alarme générale, la population est invitée à allumer la radio pour
 
 écouter les consignes de comportement.
+
+3
+4
+
+Abrogée par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+
+5
+
+520.12
+
+Protection de la population et protection civile
+
 Art. 14
 
 Alarme-eau
@@ -375,12 +394,6 @@ des intervalles de dix secondes sur la fréquence suivante:
 
 habitant la zone qui peut être inondée dans les deux heures (zone rapprochée) est
 avertie au moyen de l’alarme-eau, qui fait suite à l’alarme générale.
-5
-
-520.12
-
-Protection de la population et protection civile
-
 3 En cas de grande urgence, la population habitant la zone rapprochée est avertie
 
 uniquement par l’alarme-eau. Le cas échéant, celle-ci est répétée une fois dans les
@@ -406,22 +419,60 @@ Confédération
 
 sports édicte des prescriptions sur le comportement que la population doit adopter en
 cas d’alarme, en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
-2 L’Office fédéral de la protection de la population fixe les exigences techniques
+2 L’Office fédéral de la protection de la population s’acquitte des tâches suivantes:
 
-auxquelles doivent répondre les systèmes de transmission de l’alarme à la population. Il autorise ceux-ci et définit les moyens utilisés pour la diffusion de l’alerte et
-des consignes de comportement.
+a.
+
+il fixe les exigences relatives aux systèmes techniques de transmission de
+l’alarme à la population et met ceux-ci à disposition à l’exception des sirènes;
+
+b.
+
+il veille à l’entretien et à la disponibilité opérationnelle permanente des
+composants centraux des systèmes techniques de transmission de l’alarme à
+la population;
+
+c.
+
+il procède à l’homologation des sirènes et définit les moyens utilisés pour
+diffuser l’alerte et les consignes de comportement.5
+
 3 Il édicte des directives relatives à l’exécution des tests de sirènes et du système de
 
 transmission de l’alarme.
+
+5
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+
+520.12
+
+O sur l’alarme
+
 Art. 17
 
 Cantons
 
 1 Les cantons sont responsables de la planification de l’alarme.
-2 Ils mettent à disposition les équipements techniques destinés à alerter les autorités
+2 Conformément aux prescriptions fédérales, ils mettent à disposition:
 
-et à transmettre l’alarme à la population conformément aux prescriptions fédérales et
-veillent à leur disponibilité opérationnelle par des contrôles périodiques.
+a.
+
+les systèmes techniques destinés à alerter les autorités;
+
+b.
+
+les sirènes.6
+
+2bis Ils veillent à l’entretien et, par des contrôles périodiques, à la disponibilité opérationnelle permanente des systèmes techniques destinés à alerter les autorités, des
+composants décentralisés des systèmes techniques de transmission de l’alarme à la
+population et des sirènes.7
+2ter Ils mettent à disposition les systèmes externes de production d’électricité de
+
+secours nécessaires et se chargent de leur entretien.8
 3 Ils définissent les mesures à prendre pour que l’alerte soit transmise à temps aux
 
 autorités et l’alarme à la population.
@@ -435,18 +486,7 @@ secteur à partir d’une commande centrale.
 6 Ils informent à titre préventif la population résidant dans la zone d’inondation
 
 (zone rapprochée et zone éloignée) d’ouvrages d’accumulation sur le comportement
-à adopter en cas de danger, au moyen d’aide-mémoire et de feuilles d’information.2
-2
-
-6
-
-Nouvelle teneur selon l'art. 20 ch. 2 de l'O du 20 oct. 2010 sur la protection d'urgence, en
-vigueur depuis le 1er janv. 2011 (RO 2010 5191).
-
-Ordonnance sur l'alarme
-
-520.12
-
+à adopter en cas de danger, au moyen d’aide-mémoire et de feuilles d’information.9
 7 Ils règlent l’affectation de personnel d’alarme au renfort des exploitants d’ouvrages
 
 d’accumulation.
@@ -467,8 +507,26 @@ Exploitants d’installations nucléaires
 1 Les exploitants d’installations nucléaires fixent dans un règlement d’urgence:
 
 a.
+6
+7
+8
+9
 
 les critères techniques de déclenchement de l’alerte et de l’alarme;
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Nouvelle teneur selon l'art. 20 ch. 2 de l'O du 20 oct. 2010 sur la protection d'urgence, en
+vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+
+7
+
+520.12
+
+Protection de la population et protection civile
 
 b.
 
@@ -484,8 +542,9 @@ Art. 20
 
 Exploitants d’ouvrages d’accumulation
 
-1 Les exploitants d’ouvrages d’accumulation fixent dans un règlement d’urgence:
+1 Les exploitants d’ouvrages d’accumulation fixent dans un règlement d’urgence,
 
+notamment:10
 a.
 
 les critères techniques de déclenchement de l’alerte et de l’alarme;
@@ -499,36 +558,69 @@ c.
 les canaux de communication avec les organes externes.
 
 2 Le règlement d’urgence est soumis à l’approbation de l’Office fédéral de l’énergie.
-3 Les exploitants d’ouvrages d’accumulation veillent à la disponibilité opérationnelle
+3 Les exploitants d’ouvrages d’accumulation veillent à l’entretien et à la disponibi-
 
-permanente et à l’entretien de leur dispositif d’alarme-eau.
+lité opérationnelle permanente des composants décentralisés du dispositif d’alarmeeau.11
+4 Ils
+
+mettent à disposition les systèmes externes de production d’électricité de
+secours nécessaires et se chargent de leur entretien.12
 
 Section 7
 
 Prise en charge des coûts
 
-Art. 21
-1 La Confédération prend en charge les frais de projet, d’acquisition du matériel,
+Art. 2113
+1 La Confédération prend à sa charge:
 
-d’installation et de remplacement des systèmes de transmission de l’alarme à la
-population.
-2 Les
+a.
 
-cantons et les communes prennent en charge les frais d’exploitation et
-d’entretien des systèmes de transmission de l’alarme à la population.
+les frais de projet, d’acquisition de matériel, d’installation, de remplacement
+et de démontage des systèmes techniques de transmission de l’alarme à la
+population;
 
-3 Les exploitants d’ouvrages d’accumulation prennent en charge les frais d’exploi-
+b.
 
-tation et d’entretien du système de l’alarme-eau et les frais de réalisation et de
-modernisation des constructions.
+les frais de fonctionnement et d’entretien des composants centraux des systèmes techniques de transmission de l’alarme à la population.
 
-7
+2 Les cantons et les communes prennent à leur charge les frais de fonctionnement et
+
+d’entretien des composants décentralisés des systèmes techniques de transmission de
+l’alarme à la population de même que ceux des sirènes. Ils peuvent reporter proportionnellement les frais de fonctionnement et d’entretien des sirènes combinées et de
+leurs composants décentralisés sur les exploitants d’ouvrages d’accumulation.
+
+10
+11
+12
+13
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
 
 520.12
 
-Section 8
+O sur l’alarme
 
-Protection de la population et protection civile
+3 Les exploitants d’ouvrages d’accumulation prennent à leur charge les frais de
+
+fonctionnement et d’entretien des composants décentralisés du dispositif d’alarmeeau et les frais de réalisation et de modernisation des constructions.
+4 L’OFPP assure le règlement périodique des frais de fonctionnement et d’entretien
+
+des composants décentralisés des systèmes techniques de transmission de l’alarme à
+la population visés à l’al. 2 et du dispositif d’alarme-eau visé à l’al. 3. Il fixe les
+montants et les facture aux cantons. Ces montants peuvent être définis de manière
+forfaitaire. Ils sont adaptés régulièrement, notamment à l’indice suisse des prix à la
+consommation ou en fonction de nouvelles exigences techniques.
+
+Section 8
 
 Mise à disposition de la propriété et responsabilité
 
@@ -550,8 +642,8 @@ Art. 23
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 5 décembre 2003 sur l’alarme3 est abrogée.
-2 ...4
+1 L’ordonnance du 5 décembre 2003 sur l’alarme14 est abrogée.
+2 ...15
 
 Art. 24
 
@@ -566,10 +658,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
-3
-4
-
-8
+14
+15
 
 [RO 2003 5165, 2008 5747 annexe ch. 10].
-La modification peut être consultée au RO 2010 5179.
+La mod. peut être consultée au RO 2010 5179.
+
+9
+
+520.12
+
+10
+
+Protection de la population et protection civile
