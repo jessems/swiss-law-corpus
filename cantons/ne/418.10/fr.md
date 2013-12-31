@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/55978/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/55980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les aides à la formation (LAF)
 
 Etat au
 er
-1 juillet 2013
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
@@ -493,6 +493,25 @@ Conseil d'Etat, puis, dans le même délai, auprès du Tribunal cantonal.
 
 La procédure est régie par la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 19793).
+Contraventions
+
+Art. 30a4)
+
+1
+
+Celui qui, intentionnellement ou par négligence:
+
+a) aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en
+vue d'obtenir ou de faire obtenir à un tiers une aide;
+b) aura omis, alors qu'il était au bénéfice d'une telle aide, de signaler à
+l'autorité un changement de situation pouvant entraîner la modification de
+l'aide;
+c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions
+d'exécution;
+sera passible de l'amende jusqu'à 40.000 francs.
+2
+
+La tentative et la complicité sont punissables.
 
 CHAPITRE 6
 Obligations du requérant et de l'autorité compétente
@@ -511,6 +530,43 @@ financière du bénéficiaire et de sa famille.
 
 Il fournit également, à la demande de l'autorité compétente, qui en fixe le
 genre, l'étendue et la fréquence, un rapport d'études périodique.
+Contrôles
+
+Art. 31a5) 1L’autorité compétente peut charger le service désigné par le
+Conseil d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des
+
+3)
+4)
+5)
+
+RSN 152.130
+er
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+er
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+
+7
+
+418.10
+aides à la formation, sur la conformité de l'utilisation de celles-ci ou sur les
+conditions d’un remboursement des aides fournies au sens de la présente loi.
+2
+
+L’autorité et le service chargé des contrôles procèdent à des échanges
+d'informations relatifs aux dossiers concernés.
+3
+
+Les résultats des contrôles sont consignés dans un rapport que le service
+chargé des contrôles remet à l’autorité ayant requis l'inspection.
+4
+
+Dans l'exercice de leurs fonctions, les collaboratrices et collaborateurs du
+service chargé des contrôles ont qualité d'agentes et agents de la police
+judiciaire.
+5
+
+Le Conseil d'Etat arrête les conditions et les modalités d'exécution des
+contrôles.
 Devoir de réserve
 et de discrétion
 
@@ -530,13 +586,6 @@ lors de séances officielles ouvertes au public.
 
 Demeurent réservées les communications prévues par la loi.
 
-3)
-
-RSN 152.130
-
-7
-
-418.10
 CHAPITRE 7
 Refus, suspension, non renouvellement ou restitution de l'aide à la
 formation et prescription
@@ -565,6 +614,9 @@ un délai de cinq ans après le dernier versement.
 Il est renoncé à la restitution en tout ou partie lorsque l'intéressé était de
 bonne foi et que cette mesure le mettrait dans une situation difficile.
 
+8
+
+418.10
 TITRE III
 Dispositions financières
 Financement
@@ -595,26 +647,16 @@ Abrogation
 et modification du
 droit en vigueur
 
-Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19944),
+Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19946),
 est abrogée.
 2
 
 Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
 les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la
-formation et le perfectionnement professionnels, du 17 août 19995), et le terme
+formation et le perfectionnement professionnels, du 17 août 19997), et le terme
 "loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b, 4,
-
-4)
-5)
-
-8
-
-FO 1994 N° 12
-RSN 414.111
-
-418.10
 alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de la
-formation professionnelle, du 3 février 19936).
+formation professionnelle, du 3 février 19938).
 Entrée en vigueur
 
 Art. 39
@@ -632,7 +674,11 @@ Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
 L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
 
 6)
+7)
+8)
 
+FO 1994 N° 12
+RSN 414.111
 RSN 418.11
 
 9
