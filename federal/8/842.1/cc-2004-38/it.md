@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordinanza del 26 novembre 2003 concernente la promozione di alloggi a pigioni e prezzi moderati (Ordinanza sulla promozione dell'alloggio, OPrA)"
 short: "OPrA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e prezzi moderati
 842.1
 
 (Ordinanza sulla promozione dell’alloggio, OPrA)
-del 26 novembre 2003 (Stato 1° gennaio 2013)
+del 26 novembre 2003 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46 capoverso 1 della legge federale del 21 marzo 20031 che
@@ -55,6 +55,9 @@ acquisizione.
 spese per gli indennizzi, per i lavori di pianificazione e per il finanziamento prima
 dell’inizio dei lavori di costruzione, nonché le spese di urbanizzazione primaria,
 inclusi i contributi di urbanizzazione a Comuni e corporazioni.
+3 Costo della costruzione: il costo dei lavori di preparazione, degli edifici, dei lavori
+di sistemazione esterna, dei lavori di urbanizzazione, nonché le spese accessorie
+legate alla costruzione.
 
 RU 2004 551
 1
@@ -66,9 +69,6 @@ RS 842
 
 Condizioni d'abitazione
 
-3 Costo della costruzione: il costo dei lavori di preparazione, degli edifici, dei lavori
-di sistemazione esterna, dei lavori di urbanizzazione, nonché le spese accessorie
-legate alla costruzione.
 4 Costo di acquisizione: il prezzo di acquisto, più le spese di notariato, le spese di
 
 iscrizione nel registro fondiario e l’imposta sul trapasso di proprietà.
@@ -126,7 +126,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 Art. 8
 
@@ -277,7 +277,7 @@ essere ancora rimborsato.
 
 RS 220
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 Art. 16
 
@@ -417,7 +417,7 @@ occupanti.
 
 RS 220
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 Art. 24
 
@@ -564,7 +564,7 @@ mutuo.
 
 RS 220
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 Art. 33
 
@@ -701,7 +701,7 @@ Nuovo testo giusto il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 200
 RS 220
 Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 842.1
 
@@ -758,19 +758,20 @@ sizione delle organizzazioni mantello mezzi finanziari per alimentare un fondo.
 2 Grazie a questo fondo, le organizzazioni mantello accordano ai committenti della
 
 costruzione di utilità pubblica mutui a titolo di aiuti al finanziamento residuo legati
-all’oggetto. I rimborsi dei mutui rifluiscono nel fondo e possono essere utilizzati per
-accordare altri mutui.
+all’oggetto o a titolo di aiuti al finanziamento per l’acquisizione dei terreni in vista
+della costruzione di alloggi a pigioni e prezzi moderati. I rimborsi dei mutui rifluiscono nel fondo e possono essere utilizzati per accordare altri mutui.16
 3 Le organizzazioni mantello devono gestire questo fondo separatamente. I mezzi
 finanziari devono essere investiti tramite un istituto bancario e fruttare interessi o
 essere investiti in obbligazioni a debole rischio. Eccezionalmente, investimenti a
-breve termine garantiti da un pegno immobiliare sono permessi presso committenti
-della costruzione di utilità pubblica.
 
 14
 15
+16
 
 RS 220
 RS 220
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3557).
 
 11
 
@@ -778,6 +779,8 @@ RS 220
 
 Condizioni d'abitazione
 
+breve termine garantiti da un pegno immobiliare sono permessi presso committenti
+della costruzione di utilità pubblica.
 4 L’Ufficio
 
 federale e le organizzazioni mantello disciplinano nell’ambito di
@@ -786,7 +789,7 @@ delle organizzazioni mantello, nonché le modalità da rispettare per i mutui da
 
 5 Il fondo della Fondazione svizzera per la promozione della proprietà d’abitazioni è
 
-mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197416
+mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197417
 che promuove la costruzione di abitazioni e l’accesso alla loro proprietà (LCAP).
 Art. 44
 
@@ -834,13 +837,13 @@ Messa a disposizione e pubblicazione dei risultati della ricerca
 1 L’Ufficio federale provvede affinché i risultati della ricerca siano accessibili a tutti.
 2 Esso decide circa la pubblicazione dei risultati della ricerca.
 
-16
+17
 
 12
 
 RS 843
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 842.1
 
@@ -981,7 +984,7 @@ consolidato.
 
 14
 
-Ordinanza sulla promozione dell’alloggio
+O sulla promozione dell’alloggio
 
 842.1
 
@@ -1042,7 +1045,7 @@ alloggi che hanno beneficiato di mutui conformemente al decreto federale del 7
 
 Condizioni d'abitazione
 
-ottobre 194717 inteso a promuovere la costruzione di alloggi per il personale della
+ottobre 194718 inteso a promuovere la costruzione di alloggi per il personale della
 Confederazione. Disciplina segnatamente la determinazione e il controllo delle
 pigioni.
 2 Per mantenere la destinazione dei terreni oggetto dell’aiuto federale, il divieto di
@@ -1065,30 +1068,30 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza (1) del 22 febbraio 196618 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+Ordinanza (1) del 22 febbraio 196619 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 2.
 
-Ordinanza (2) del 22 febbraio 196619 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+Ordinanza (2) del 22 febbraio 196620 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 3.
 
-Ordinanza del 24 gennaio 199220 concernente i limiti di reddito e di sostanza
+Ordinanza del 24 gennaio 199221 concernente i limiti di reddito e di sostanza
 per abitazioni a pigioni ridotte;
 
 4.
 
-Ordinanza del 18 febbraio 197621 concernente i limiti del costo lordo per la
+Ordinanza del 18 febbraio 197622 concernente i limiti del costo lordo per la
 riduzione delle pigioni;
 
 5.
 
-Ordinanza del 20 novembre 199122 concernente la determinazione della
+Ordinanza del 20 novembre 199123 concernente la determinazione della
 pigione di abitazioni oggetto dell’aiuto federale;
 
 6.
 
-Ordinanza d’esecuzione III del 16 settembre 197023 della legge federale per
+Ordinanza d’esecuzione III del 16 settembre 197024 della legge federale per
 promuovere la costruzione di abitazioni (Aiuto per l’urbanizzazione).
 
 Art. 62
@@ -1096,13 +1099,13 @@ Art. 62
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
-17
 18
 19
 20
 21
 22
 23
+24
 
 16
 
