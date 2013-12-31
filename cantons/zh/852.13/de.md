@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe und die Kleinkinderbetreuungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133928/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/133930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ b. uneinbringliche Vollstreckungskosten.
 Kostenvorschuss verlangen.
 3 Verfahrensentschädigungen stehen der Jugendhilfestelle zu.
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 1
 
@@ -135,7 +135,7 @@ Einkommens2 Kommt sie dieser Pflicht innert der von der Jugendhilfestelle angean
 setzten Frist nicht nach, wird auf ihr Gesuch nicht eingetreten, oder die
 finanziellen Leistungen werden eingestellt.
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 3
 
@@ -146,11 +146,11 @@ Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 Anspruch
 a. Grundsatz
 
-§ 13. Ein Anspruch auf finanzielle Leistungen besteht, wenn
-a. der Gesamtbetrag der anrechenbaren Vermögen der massgebenden Personen kleiner ist als die Vermögensgrenze gemäss § 19 und
-b. die anerkannten Lebenskosten gemäss § 20 höher sind als der
-Gesamtbetrag der anrechenbaren Einnahmen der massgebenden
-Personen gemäss §§ 21–24.
+§ 13.9 Ein Anspruch auf finanzielle Leistungen besteht, wenn
+a. der Gesamtbetrag der anrechenbaren Vermögen der massgebenden Personen kleiner ist als die Vermögensgrenzen gemäss §§ 19
+und 19 a und
+b. die anerkannten Lebenskosten gemäss §§ 20 und 20 a höher sind
+als der Gesamtbetrag der anrechenbaren Einnahmen der massgebenden Personen gemäss §§ 21–24.
 
 b. Höhe
 
@@ -209,32 +209,31 @@ selben Haushalt leben, ab der Geburt eines gemeinsamen Kindes,
 d. Kinder und Enkelkinder der Personen gemäss lit. b und c.
 § 19. 1 Die Vermögensgrenze beträgt:
 Vermögensa. Fr. 120 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c grenzen
-oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend
-ist,
-b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+a. Alimenteneine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+bevorschussung
+und Überb. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+brückungshilfe
 c. Fr. 75 000 in den übrigen Fällen.
 2 Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind
 und Enkelkind gemäss § 18 Abs. 3.
-a.
+9
 
-b.
-c.
-a.
-b.
-
+§ 19 a.8 1 Die Vermögensgrenze beträgt:
+b. Kleinkindera. Fr. 102 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 2 eine betreuungsbeiträge
+Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+b. Fr. 63 750 in den übrigen Fällen.
 § 20. 1 Die anerkannten Lebenskosten betragen:
 Anerkannte
-Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 Lebenskosten
-lit. c oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
-Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-Fr. 41 500 pro Jahr in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
-Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind
-gemäss § 18 Abs. 3,
-Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind
-gemäss § 18 Abs. 3,
+a. Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Lebenskosten
+AlimentenAbs. 1 lit. c eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend a.
+bevorschussung
+ist,
+und Überbrückungshilfe
+b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+c. Fr. 41 500 pro Jahr in den übrigen Fällen.
+9
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 5
 
@@ -242,14 +241,37 @@ gemäss § 18 Abs. 3,
 
 Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 
+2
+
+Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
+a. Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind
+gemäss § 18 Abs. 3,
+b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind
+gemäss § 18 Abs. 3,
 c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18
 Abs. 3.
+b. Kleinkinderbetreuungsbeiträge
+
+a.
+b.
+a.
+b.
+c.
+
 Anrechenbare
 Einnahmen
 a. Erwerbseinnahmen
 
-b. Übrige
-Einnahmen
+§ 20 a.8 1 Die anerkannten Lebenskosten betragen:
+Fr. 45 600 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18
+Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+Fr. 33 200 pro Jahr in den übrigen Fällen.
+2 Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
+Fr. 9500 pro Jahr für das erste und zweite Kind oder Enkelkind
+gemäss § 18 Abs. 3,
+Fr. 6700 pro Jahr für das dritte und vierte Kind oder Enkelkind
+gemäss § 18 Abs. 3,
+Fr. 3900 für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 3.
 
 § 21. 1 Als Erwerbseinnahmen der massgebenden Personen gelten
 sämtliche nach kantonalem Recht steuerbaren Einkünfte aus unselbstständiger und selbstständiger Erwerbstätigkeit, abzüglich folgender
@@ -267,36 +289,28 @@ durch Drittpersonen gemäss kantonalem Steuerrecht.
 berücksichtigt.
 4 Die Erwerbseinnahmen werden bei Gesuchen um Beiträge an die
 Betreuung von Kleinkindern voll, in den übrigen Fällen zu zwei Dritteln angerechnet.
-a.
-b.
-c.
-
-d.
-e.
-
-f.
-g.
 
 6
-
-§ 22. 1 Als übrige Einnahmen gelten:
-Familienzulagen,
-Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen
-Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
-Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
-gemäss kantonalem Recht steuerbare Erträge aus beweglichem
-Vermögen,
-gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem
-Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5
-des Steuergesetzes vom 8. Juni 1997 (StG)4 und der geleisteten Hypothekarzinsen,
-familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder
-beantragt noch zugesprochen wurde,
-Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
 
 Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 
 852.13
 
+§ 22. 1 Als übrige Einnahmen gelten:
+b. Übrige
+Einnahmen
+a. Familienzulagen,
+b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen
+Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
+c. Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
+d. gemäss kantonalem Recht steuerbare Erträge aus beweglichem
+Vermögen,
+e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem
+Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5
+des Steuergesetzes vom 8. Juni 1997 (StG)4 und der geleisteten Hypothekarzinsen,
+f. familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder
+beantragt noch zugesprochen wurde,
+g. Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
 h. weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
 2 Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach
 Art. 285 Abs. 2bis ZGB6 vermindert.
@@ -304,15 +318,28 @@ Art. 285 Abs. 2bis ZGB6 vermindert.
 a. familienrechtliche Unterhaltsbeiträge, auf deren Bevorschussung
 ein Anspruch besteht,
 b. Überbrückungshilfe, auf die ein Anspruch besteht.
-§ 23. 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren c. VermögensVermögens, soweit das Vermögen die folgenden Beträge überschrei- verzehr
+§ 23.9 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren c. VermögensVermögens, soweit das Vermögen die folgenden Beträge überschrei- verzehr
 tet:
-a. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1
-lit. c oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
-b. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-c. Fr. 37 500 in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 erhöht sich um Fr. 15 000 für jedes Kind
-oder Enkelkind gemäss § 18 Abs. 3.
-§ 24. 1 Von den anrechenbaren Einnahmen werden abgezogen: d. Abzüge
+a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+b. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1
+lit. c eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+c. Fr. 37 500 in den übrigen Fällen gemäss § 18 Abs. 1,
+d. Fr. 31 875, wenn bei einem Elternteil gemäss § 18 Abs. 2 keine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+e. Fr. 51 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 2
+eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist.
+2 Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für
+jedes Kind oder Enkelkind gemäss § 18 Abs. 3.
+1. 4. 14 - 84
+
+7
+
+852.13
+
+Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
+
+d. Abzüge
+
+§ 24. 1 Von den anrechenbaren Einnahmen werden abgezogen:
 a. Unterhaltsbeiträge, welche die massgebende Person aufgrund eines
 rechtskräftigen Unterhaltstitels für den geschiedenen, gerichtlich
 oder tatsächlich getrennt lebenden Ehegatten bzw. die eingetragene Partnerin oder den eingetragenen Partner bezahlt,
@@ -324,14 +351,6 @@ ausserhalb der eigenen Familie.
 2 Gelten massgebende Personen gemäss der Gesetzgebung des Bundes zur AHV/IV als nichterwerbstätig, werden bezahlte Beiträge an
 die AHV/IV, die Arbeitslosenversicherung, die Erwerbsersatzordnung
 und die obligatorische Unfallversicherung abgezogen.
-
-1. 1. 13 - 79
-
-7
-
-852.13
-
-Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 
 Anrechenbares
 Vermögen
@@ -348,8 +367,8 @@ Summe der Beträge gemäss Abs. 1 berücksichtigt.
 
 Teuerungsausgleich
 
-§ 26. 1 Die Bildungsdirektion passt die Beträge gemäss §§ 19, 20
-und 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.
+§ 26. 1 Die Bildungsdirektion passt die Beträge gemäss §§ 19–20 a
+und § 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.9
 2 Die Anpassung an die Teuerung erfolgt nach dem Stand des Landesindexes der Konsumentenpreise. Massgebend ist der Indexstand
 Ende November des Vorjahres.
 3 Die angepassten Beträge werden auf die nächsten Fr. 100 aufgerundet.
@@ -363,6 +382,13 @@ a. Sie prüft die Voraussetzungen für den Bezug von Leistungen gemäss
 b. Sie ermittelt die Höhe der Leistungen.
 c. Sie stellt den zuständigen Gemeindeorganen Antrag.
 d. Sie zahlt die festgelegten Leistungen zulasten der Gemeinde aus.
+
+8
+
+Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
+
+852.13
+
 e. Sie übernimmt das Inkasso gemäss §§ 5 ff. der bevorschussten Unterhaltsbeiträge und der geleisteten Überbrückungshilfen.
 f. Sie übernimmt das Inkasso bei Rückforderungen gestützt auf § 27
 Abs. 2 KJHG5.
@@ -372,13 +398,6 @@ h. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsberi
 2 Sie fällt die Entscheide im Zusammenhang mit den finanziellen
 Leistungen, die nicht ausdrücklich einer anderen Stelle übertragen
 sind.
-
-8
-
-Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
-
-852.13
-
 § 28. 1 Die Fürsorgebehörde der Gemeinde entscheidet über die Zuständige
 Ausrichtung von finanziellen Leistungen. Die Gemeinde kann eine Gemeindebehörde
 andere Behörde als zuständig bezeichnen.
@@ -399,28 +418,34 @@ die uneinbringlichen Vollstreckungskosten und Barauslagen gemäss
 2 Die Gemeinden bezahlen die geschuldeten Beträge innert 30 Tagen.
 § 31. 1 Rückerstattungsforderungen gemäss § 27 Abs. 2 KJHG5 Rückerstattungsforderungen
 sind unverzinslich.
-2 Sie verjähren
-a. ein Jahr, nachdem die Jugendhilfestelle Kenntnis erhalten hat, dass
-die Leistungen zu Unrecht ausgerichtet wurden, und
-b. spätestens fünf Jahre, nachdem die Leistungen letztmals zu Unrecht
-ausgerichtet wurden.
-§ 32. Wechselt die anspruchsberechtigte Person ihren Wohnsitz Wohnsitzinnerhalb des Kantons, gewährt ihr die neue Wohngemeinde die finan- änderung
-des
-ziellen Leistungen rückwirkend ab Beginn des ersten vollen Monats innerhalb
-Kantons
-der Wohnsitznahme, wenn
-a. innerhalb von drei Monaten seit der Wohnsitznahme bei der zuständigen Jugendhilfestelle ein Gesuch um Ausrichtung der finanziellen Leistungen gestellt wird und
-b. die Voraussetzungen für die Leistungen weiterhin erfüllt sind.
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 9
 
 852.13
-Einstellung der
-Inkassomassnahmen
 
 Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
+
+2
+
+Sie verjähren
+a. ein Jahr, nachdem die Jugendhilfestelle Kenntnis erhalten hat, dass
+die Leistungen zu Unrecht ausgerichtet wurden, und
+b. spätestens fünf Jahre, nachdem die Leistungen letztmals zu Unrecht
+ausgerichtet wurden.
+Wohnsitzänderung
+innerhalb des
+Kantons
+
+§ 32. Wechselt die anspruchsberechtigte Person ihren Wohnsitz
+innerhalb des Kantons, gewährt ihr die neue Wohngemeinde die finanziellen Leistungen rückwirkend ab Beginn des ersten vollen Monats
+der Wohnsitznahme, wenn
+a. innerhalb von drei Monaten seit der Wohnsitznahme bei der zuständigen Jugendhilfestelle ein Gesuch um Ausrichtung der finanziellen Leistungen gestellt wird und
+b. die Voraussetzungen für die Leistungen weiterhin erfüllt sind.
+
+Einstellung der
+Inkassomassnahmen
 
 § 33. 1 Die Jugendhilfestelle stellt erfolglose Inkassomassnahmen
 gemäss § 27 Abs. 1 lit. e vier Jahre nach Auszahlung der letzten Bevorschussung oder Überbrückungshilfe ein.
@@ -457,23 +482,20 @@ a. am Tag, an dem die Unterhaltsverpflichtung wegfällt,
 b. am Ende des Monats, in dem eine andere Voraussetzung für die
 Leistung weggefallen ist.
 
-Verwendung
-eingehender
-Zahlungen
-
-§ 37. Zahlungen der unterhaltspflichtigen Person, die gemäss § 9
-auf das Kind entfallen, werden in folgender Reihenfolge verwendet:
-a. für die Bevorschussung der Unterhaltsbeiträge des laufenden Monats,
-b. für den nicht bevorschussten Anteil der Unterhaltsbeiträge des
-laufenden Monats,
-c. für die Rückstände der bevorschussten Unterhaltsbeiträge,
-d. für die nicht bevorschussten Rückstände.
-
 10
 
 Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 
 852.13
+
+§ 37. Zahlungen der unterhaltspflichtigen Person, die gemäss § 9 Verwendung
+auf das Kind entfallen, werden in folgender Reihenfolge verwendet: eingehender
+Zahlungen
+a. für die Bevorschussung der Unterhaltsbeiträge des laufenden Monats,
+b. für den nicht bevorschussten Anteil der Unterhaltsbeiträge des
+laufenden Monats,
+c. für die Rückstände der bevorschussten Unterhaltsbeiträge,
+d. für die nicht bevorschussten Rückstände.
 
 C. Überbrückungshilfe
 § 38. Die gesuchstellende Person reicht zusätzlich zu den Unter- Zusätzliche
@@ -506,16 +528,7 @@ c. ihren Ausländerausweis,
 d. den Geburtsschein des Kindes.
 2 Kann der Geburtsschein des Kindes nicht beigebracht werden, ist
 auf dessen Ausländerausweis abzustellen.
-3 Die gesuchstellende Person reicht, wenn das Kind unregelmässig
-durch Dritte betreut wird oder bei unregelmässigem Pensum, vierteljährlich die Belege gemäss Abs. 1 lit. a und b für die letzten drei Monate
-ein. Bei Säumnis werden die Leistungen eingestellt.
-§ 41. 1 Der Anspruch auf Beiträge für die Betreuung von Klein- Beginn und
-kindern entsteht frühestens im Monat, in dem das Gesuch bei der Ende des
-Jugendhilfestelle eingereicht wird. Wird das Gesuch innerhalb von drei Anspruchs
-Monaten nach der Geburt gestellt, werden die Beiträge ab der Geburt
-ausgerichtet.
-
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 11
 
@@ -523,11 +536,22 @@ ausgerichtet.
 
 Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
 
-2
+3 Die gesuchstellende Person reicht, wenn das Kind unregelmässig
+durch Dritte betreut wird oder bei unregelmässigem Pensum, vierteljährlich die Belege gemäss Abs. 1 lit. a und b für die letzten drei Monate
+ein. Bei Säumnis werden die Leistungen eingestellt.
 
-Er erlischt
+Beginn und
+Ende des
+Anspruchs
+
+§ 41. 1 Der Anspruch auf Beiträge für die Betreuung von Kleinkindern entsteht frühestens im Monat, in dem das Gesuch bei der
+Jugendhilfestelle eingereicht wird. Wird das Gesuch innerhalb von drei
+Monaten nach der Geburt gestellt, werden die Beiträge ab der Geburt
+ausgerichtet.
+2 Er erlischt
 a. spätestens mit Ablauf der Frist von § 25 Abs. 3 KJHG5,
 b. am Ende des Monats, in dem eine Voraussetzung für die Ausrichtung wegfällt.
+
 Unregelmässige
 Betreuung
 durch Dritte,
@@ -543,6 +567,11 @@ Ausnahme
 
 § 43. Asylsuchende mit Ausländerausweis N haben keinen Anspruch auf Beiträge für die Betreuung von Kleinkindern.
 
+Übergangsbestimmung zur Änderung vom 7. Januar 2014 (OS 69, 30)
+Bei Gesuchen um Kleinkinderbetreuungsbeiträge, die vor dem
+1. Januar 2014 gestellt wurden, beurteilt sich der Anspruch für die Zeit
+bis 30. September 2014 nach der vor dem 1. Januar 2014 geltenden Fassung dieser Verordnung.
+
 1
 
 OS 67, 644; Begründung siehe ABl 2012-11-30.
@@ -550,8 +579,24 @@ Inkrafttreten: 1. Januar 2013.
 3 LS 211.1.
 4 LS 631.1.
 5 LS 852.1.
-6 SR 210.
-7 SR 311.0.
 2
 
 12
+
+Alimentenhilfe und Kleinkinderbetreuungsbeiträge (AKV)
+
+852.13
+
+6
+
+SR 210.
+SR 311.0.
+8 Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 30; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+9 Fassung gemäss RRB vom 7. Januar 2014 (OS 69, 30; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+7
+
+1. 4. 14 - 84
+
+13
