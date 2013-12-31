@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "571.111"
-title: "Vollzugsverordnung zur Gesundheitsverordnung"
+title: "Gesundheitsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82000/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16637"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Gesundheitsverordnung (GesV-VV)[^1]
+# Gesundheitsverordnung (GesV)[^1]
 
 (Vom 23. Dezember 2003)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 62 Abs. 3 der Gesundheitsverordnung vom 16. Oktober 2002 (GesV),[^2]
+gestützt auf § 62 Abs. 3 des Gesundheitsgesetzes (GesG) vom 16. Oktober 2002,[^2]
 
 beschliesst:
 
@@ -32,11 +32,11 @@ Diese Verordnung regelt:
 
 ###### § 2[^3] Zuständigkeiten
 
-<sup>1</sup> Das Departement des Innern ist das zuständige Departement (§ 6 Abs. 1 GesV). Vorbehalten bleibt die Zuständigkeit des Volkswirtschaftsdepartements für den Schutz vor Passivrauchen (§ 9a Abs. 3 GesV).
+<sup>1</sup> Das Departement des Innern ist das zuständige Departement (§ 6 Abs. 1 GesG). Vorbehalten bleibt die Zuständigkeit des Volkswirtschaftsdepartements für den Schutz vor Passivrauchen (§ 9a Abs. 3 GesG).
 
-<sup>2</sup> Das Amt für Gesundheit und Soziales ist das zuständige Amt (§ 6 Abs. 2 GesV).
+<sup>2</sup> Das Amt für Gesundheit und Soziales ist das zuständige Amt (§ 6 Abs. 2 GesG).
 
-<sup>3</sup> Die Bezirksärztinnen und Bezirksärzte unterstehen fachtechnisch der Kantonsärztin oder dem Kantonsarzt (§ 7 Abs. 1 GesV).
+<sup>3</sup> Die Bezirksärztinnen und Bezirksärzte unterstehen fachtechnisch der Kantonsärztin oder dem Kantonsarzt (§ 7 Abs. 1 GesG).
 
 # II. Gesundheitsförderung und Krankenpflege
 
@@ -46,7 +46,7 @@ Das Amt für Gesundheit und Soziales ist für die Koordination der Massnahmen un
 
 ###### § 4[^4] Ambulante Dienste
 
-Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):
+Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesG):
 
 - a) der Sozialpsychiatrische Dienst (SPD),
 - b) der Kinder- und Jugendpsychiatrische Dienst (KJPD),
@@ -90,7 +90,7 @@ Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):
 
 ###### § 7[^7] Bewilligungspflichtige Berufe
 
-Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesV):
+Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesG):
 
 - a) Akupunkteurinnen und Akupunkteure,
 - b) Apothekerinnen und Apotheker,
@@ -161,7 +161,7 @@ Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 - a) nicht innert einem Jahr seit Erteilung der Bewilligung aufgenommen wird; oder
 - b) während zwei Jahren nicht mehr ausgeübt wird.
 
-<sup>2</sup> Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des 70. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils drei Jahre erneuert, wenn die Voraussetzungen nach § 22 GesV weiterhin erfüllt sind.
+<sup>2</sup> Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des 70. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils drei Jahre erneuert, wenn die Voraussetzungen nach § 22 GesG weiterhin erfüllt sind.
 
 ## B. Besondere Bestimmungen für einzelne bewilligungspflichtige Berufe
 
@@ -414,7 +414,7 @@ Folgende Erlasse werden aufgehoben:
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.[^31] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-492 mit Änderungen vom 3. Juli 2007 (GS 21-135), vom 12. Januar 2010 (GS 22-90), vom 3. November 2010 (PflegefinanzierungsV, GS 22-123b) und vom 14. Dezember 2010 (HeilmittelV, GS 22-133a).
+[^1]: GS 20-492 mit Änderungen vom 3. Juli 2007 (GS 21-135), vom 12. Januar 2010 (GS 22-90), vom 3. November 2010 (PflegefinanzierungsV, GS 22-123b), vom 14. Dezember 2010 (HeilmittelV, GS 22-133a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 571.110.
 [^3]: Abs. 1 in der Fassung vom 12. Januar 2010.
 [^4]: Bst. d neu eingefügt am 3. Juli 2007 und Bst. e neu eingefügt am 3. November 2010.
@@ -444,4 +444,4 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.[^31] Sie wird im Amtsblatt ve
 [^28]: GS 19-247.
 [^29]: GS 17-191.
 [^30]: GS 17-838.
-[^31]: Abl 2003 2094. Inkrafttreten der Änderungen: vom 3. Juli 2007 am 1. Juli 2007 (Abl 2007 1259), vom 12. Januar 2010 am 1. Januar 2010 sowie am 1. Mai 2010 (§ 2 Abs. 1 Satz 2) (Abl 2010 69), vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425) und vom 14. Dezember 2010 am 1. Januar 2011 (Abl 2010 2777).
+[^31]: Abl 2003 2094; Änderungen: vom 3. Juli 2007 am 1. Juli 2007 (Abl 2007 1259), vom 12. Januar 2010 am 1. Januar 2010 sowie am 1. Mai 2010 (§ 2 Abs. 1 Satz 2) (Abl 2010 69), vom 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom 14. Dezember 2010 am 1. Januar 2011 (Abl 2010 2777) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
