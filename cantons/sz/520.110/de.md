@@ -1,26 +1,22 @@
 ---
 jurisdiction: "SZ"
 number: "520.110"
-title: "Verordnung über die Kantonspolizei"
+title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82893/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf"
 ---
 
 520.110
-Verordnung über die Kantonspolizei (Polizeiverordnung)
+Polizeigesetz (PolG)
 
 1
 
 (Vom 22. März 2000)
 
-Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Bst. e der Kantonsverfassung,2 nach Einsicht in Bericht und
-Vorlage des Regierungsrates,
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 I. Allgemeines
 §1
 
@@ -45,14 +41,15 @@ Zusammenarbeit
 
 Die Kantonspolizei arbeitet mit den Behörden und Verwaltungsstellen des Kantons, der Bezirke und der Gemeinden sowie mit den Polizeiorganen der anderen
 Kantone, des Bundes und des Auslandes zusammen.
-§ 2a 3
+§ 2a 2
 
 Vereinfachter Informationsaustausch mit Schengen-Staaten
 
+1
 Der vereinfachte Informationsaustausch mit Schengen-Staaten zu Ermittlungszwecken richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes
 über den Informationsaustausch zwischen den Strafverfolgungsbehörden des
 Bundes und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009
-(Schengen-Informationsaustausch-Gesetz, SIaG).4
+(Schengen-Informationsaustausch-Gesetz, SIaG). 3
 2
 Diese Bestimmungen gelten sinngemäss für alle kantonalen Strafverfolgungsbehörden, soweit für diese keine besonderen Vorschriften bestehen.
 3
@@ -60,19 +57,19 @@ Die Kantonspolizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie
 tritt in dringlichen Fällen für andere Strafverfolgungsbehörden auf oder holt
 stellvertretend für die ersuchte Behörde die erforderliche Zustimmung einer
 anderen kantonalen Justizbehörde ein.
-1
 
-SRSZ 1.2.2013
-
-1
-
-520.110
-§35
+§34
 
 Information der Öffentlichkeit
 
 Soweit nicht schützenswerte übergeordnete Interessen oder gesetzliche Bestimmungen entgegenstehen, informiert die Kantonspolizei die Öffentlichkeit.
-§46
+
+SRSZ 1.1.2015
+
+1
+
+520.110
+§45
 
 Bearbeitung von polizeilichen Daten
 
@@ -87,10 +84,10 @@ auf Datensammlungen der Kantonspolizei bewilligen. Er regelt in der Bewilligung 
 elektronische Datenaustausch ist zu protokollieren.
 3
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der
-Verwaltung und den Datenschutz, soweit diese Verordnung, das Bundesrecht
-oder Spezialerlasse nichts anderes bestimmen.
+Verwaltung und den Datenschutz, soweit dieses Gesetz, das Bundesrecht oder
+Spezialerlasse nichts anderes bestimmen.
 
-§ 4a 7
+§ 4a 6
 
 Informationspflicht und Dateneinsicht
 
@@ -108,7 +105,7 @@ polizeiliche Arbeit dies zulässt und keine wichtigen öffentlichen oder besonde
 schützenswerten Interessen Dritter entgegenstehen.
 1
 
-§ 4b 8
+§ 4b 7
 
 Vernichtung von polizeilichen Daten
 
@@ -121,17 +118,15 @@ c) Bild- und Tonaufzeichnungen von Überwachungsgeräten, die nicht zum
 Zweck eines Strafverfahrens verwendet werden, spätestens nach 100 Tagen;
 d) Aufzeichnungen der Gespräche mit der Einsatzzentrale der Kantonspolizei
 nach 30 Tagen, wenn sie nicht zur Beweisführung oder zu Fahndungszwecken sichergestellt worden sind.
-
 2
-
-520.110
 Weist die betroffene Person ein schutzwürdiges Interesse nach, das der Vernichtung von Personendaten entgegensteht, werden diese von der Kantonspolizei
 gesperrt. Sie dürfen nur zu dem Zweck bearbeitet werden, der ihrer Vernichtung
 entgegensteht.
 
 2
 
-§ 4c 9
+520.110
+§ 4c 8
 
 Austausch von Personendaten mit Schengen-Staaten
 
@@ -140,11 +135,11 @@ die zum Zweck der Verhütung, Ermittlung oder Verfolgung von Straftaten oder
 der Vollstreckung strafrechtlicher Sanktionen erhoben oder bearbeitet werden,
 kommen die direkt anwendbaren Bestimmungen des EU-Rahmenbeschlusses
 über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen
-und justiziellen Zusammenarbeit in Strafsachen erhoben werden10, zur Anwendung.
+und justiziellen Zusammenarbeit in Strafsachen erhoben werden 9, zur Anwendung.
 2
 Für die Bekanntgabe von Personendaten, die bei einem Schengen-Staat erhoben wurden, an einen Drittstaat, eine internationale Einrichtung oder an Private
-gelten die Bestimmungen über die Rechtshilfe im Rahmen der SchengenerAssoziierungsabkommen nach dem Schweizerischen Strafgesetzbuch11 sowie
-über die polizeiliche Amtshilfe nach dem SIaG12.
+gelten die Bestimmungen über die Rechtshilfe im Rahmen der SchengenerAssoziierungsabkommen nach dem Schweizerischen Strafgesetzbuch 10 sowie
+über die polizeiliche Amtshilfe nach dem SIaG 11.
 1
 
 II. Grundsätze des polizeilichen Handelns
@@ -152,13 +147,13 @@ II. Grundsätze des polizeilichen Handelns
 
 Verhältnismässigkeit
 
+1
 Die polizeilichen Handlungen müssen zur Wahrung oder Wiederherstellung des
 gesetzlichen Zustandes geeignet und erforderlich sein. Sie sollen keine Nachteile zur Folge haben, die schwerer wiegen als der verfolgte Zweck.
 2
 Unaufschiebbare polizeiliche Massnahmen können auch ohne anderweitige
 gesetzliche Grundlage getroffen werden, um ernste Störungen und Gefahren für
 die Sicherheit und Ordnung zu beseitigen oder abzuwehren.
-1
 
 §6
 
@@ -181,17 +176,16 @@ Subsidiarität
 Die Kantonspolizei wird tätig, soweit nicht eine andere öffentliche oder private
 Stelle zuständig oder diese an der rechtzeitigen Vornahme einer dringenden
 Handlung zwingend verhindert ist.
-SRSZ 1.2.2013
-
-3
-
-520.110
 §8
 
 Dokumentationspflicht
 
 Polizeiliches Handeln ist zu dokumentieren.
+SRSZ 1.1.2015
 
+3
+
+520.110
 III. Zulässigkeit polizeilicher Massnahmen
 §9
 
@@ -213,7 +207,7 @@ notwendig sind, oder wenn sie im Verdacht steht, unrichtige Angaben zu machen.
 Die angehaltene Person muss so bald als möglich über den Grund der Mitnahme auf die Polizeidienststelle informiert werden.
 1
 
-§ 9a 13
+§ 9a 12
 
 Observation
 
@@ -231,7 +225,7 @@ b) es sich zur Abwehr drohender Gefahren als geeignet und erforderlich erweist.
 Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
 1
 
-§ 9b 14
+§ 9b 13
 
 Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
 
@@ -240,29 +234,27 @@ eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung
 des Fernmeldeverkehrs anordnen.
 2
 Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz
-betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).15
-1
-
-4
-
-520.110
+betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF). 14
+3
 Die Überwachungsanordnung ist durch das Zwangsmassnahmengericht zu
 genehmigen.
 4
 Gegen die Überwachungsanordnung kann die betroffene Person nach erfolgter
 Mitteilung durch die Kantonspolizei beim Verwaltungsgericht Beschwerde erheben.
-3
+1
 
-§ 9c 16
+4
+
+520.110
+§ 9c 15
 
 Vertrauliche Quellen
 
 Zum Zweck der Informationsbeschaffung kann die Kantonspolizei unter Zusicherung der Vertraulichkeit von Informanten oder Vertrauenspersonen einzelfallweise Hinweise entgegennehmen, die der polizeilichen Aufgabenerfüllung dienen.
-§ 9d 17
+§ 9d 16
 
 Verdeckte Vorermittlung ausserhalb von Strafverfahren
 
-1
 Die Kantonspolizei kann zur Erkennung und Verhinderung von Straftaten eine
 verdeckte Vorermittlung anordnen, wenn:
 a) hinreichende Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte;
@@ -275,19 +267,20 @@ Befragung als Auskunftsperson oder Zeuge im Strafverfahren Anonymität zusichern
 3
 Der Einsatz eines verdeckten Vorermittlers bedarf der Bewilligung durch das
 Zwangsmassnahmengericht. Das Bewilligungsverfahren richtet sich sinngemäss
-nach der Schweizerischen Strafprozessordnung18.
+nach der Schweizerischen Strafprozessordnung 17.
 4
 Für tatverdachtsbezogene Ermittlungen bleiben die strafprozessualen Bestimmungen vorbehalten.
+1
 
 § 10
 
 Befragung
 
+1
 Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben
 vorladen und befragen und zu diesem Zweck auf die Polizeidienststelle mitnehmen.
 2
 Der Regierungsrat regelt die Besonderheiten in einem Reglement.
-1
 
 § 11
 
@@ -300,19 +293,18 @@ gegeben sind;
 b) der dringende Verdacht auf eine strafbare Handlung besteht;
 c) ihr Verhalten den dringenden Verdacht begründet, sie werde ein schweres
 Verbrechen oder Vergehen begehen oder bereite ein solches vor;
-
-1
-
-SRSZ 1.2.2013
-
-5
-
-520.110
 d) sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen oder
 fürsorgerischen Gründen aufzuhalten hat;
 e) sie vermisst wird.
 2
 Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
+1
+
+SRSZ 1.1.2015
+
+5
+
+520.110
 § 12
 
 Öffentliche Fahndung
@@ -320,7 +312,7 @@ Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht
 besteht, dass die gesuchte Person verunfallt oder Opfer eines Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden könnte oder wenn sie
 eines schweren Verbrechens oder Vergehens verdächtigt wird.
-§ 13 19
+§ 13 18
 
 Zuführung Minderjähriger oder unter umfassender Beistandschaft
 stehende Personen
@@ -328,11 +320,12 @@ stehende Personen
 Die Kantonspolizei ist berechtigt, Minderjährige oder Personen unter umfassender Beistandschaft, die sich der elterlichen Sorge oder der behördlichen Aufsicht
 entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind,
 dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
-§ 14 20
+§ 14 19
 
 Erkennungsdienstliche Massnahmen
 
-Erkennungsdienstliche Massnahmen im Sinne dieser Verordnung sind insbesondere:
+1
+Erkennungsdienstliche Massnahmen im Sinne dieses Gesetzes sind insbesondere:
 a) die Abnahme von Abdrücken von Körperteilen;
 b) das Erstellen von Fotos und Videoaufnahmen;
 c) die Feststellung äusserer körperlicher Merkmale;
@@ -353,16 +346,14 @@ Ausschaffungshaft befinden, des Landes verwiesen sind oder gegen die ein
 Einreise- oder Aufenthaltsverbot besteht;
 e) auf Anordnung einer richterlichen Behörde oder des Amtes für Migration;
 f) wenn die Schweizerische Strafprozessordnung oder andere Gesetze erkennungsdienstliche Massnahmen vorsehen.
-1
+3
+Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher
+Unterlagen, sind diese von Amtes wegen zu vernichten.
 
 6
 
 520.110
-Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher
-Unterlagen, sind diese von Amtes wegen zu vernichten.
-3
-
-§ 15 21
+§ 15 20
 
 Durchsuchung von Personen
 
@@ -403,7 +394,7 @@ ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei
 die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 1
 
-§ 17 22
+§ 17 21
 
 Polizeigewahrsam
 
@@ -413,18 +404,17 @@ a) sie sich oder andere ernsthaft und unmittelbar gefährden;
 b) sie wegen ihres Zustandes oder Verhaltens öffentliches Ärgernis erregen oder
 die Sicherheit und Ordnung gefährden;
 c) dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer Straftat erforderlich ist;
+d) dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz
+angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung
+erforderlich ist.
 
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 7
 
 520.110
-d) dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz
-angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung
-erforderlich ist.
-2
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
 Kenntnis zu setzen, sobald sie ansprechbar ist.
 3
@@ -436,6 +426,8 @@ Massnahme zu informieren und über ihre Rechte und Pflichten zu belehren. Sie
 hat das Recht, eine Vertrauensperson in der Schweiz benachrichtigen zu lassen.
 Bei Minderjährigen oder Personen unter umfassender Beistandschaft wird der
 Inhaber der elterlichen Sorge oder die zuständige Behörde verständigt.
+2
+
 § 18
 
 Fesselung
@@ -448,7 +440,7 @@ c) sich töten oder schwer verletzen könnten.
 Bei Transporten ist die Fesselung aus Sicherheitsgründen erlaubt.
 1
 
-§ 19 23
+§ 19 22
 
 Wegweisung und Fernhaltung
 
@@ -462,30 +454,29 @@ c) die Sicherheit und Ordnung gefährden oder stören, oder ein begründeter
 Verdacht auf eine solche Absicht besteht;
 d) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern, stören
 oder sich einmischen.
-§ 19a 24
+§ 19a 23
 
 Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
 Die Kantonspolizei kann die Massnahmen nach Art. 4 – 9 des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 200725 anordnen.
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 24 anordnen.
 2
-Das Verfahren richtet sich im Übrigen nach der Verordnung über die Verwaltungsrechtspflege26. Vorbehalten bleiben die Verfahrensbestimmungen und
-Meldepflichten nach Art. 12 und 13 des Konkordats.
+Das Verfahren richtet sich im Übrigen nach dem Verwaltungsrechtspflegegesetz 25. Vorbehalten bleiben die Verfahrensbestimmungen und Meldepflichten
+nach Art. 12 und 13 des Konkordats.
 3
 Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams nach Art. 8 des Konkordats beim Zwangsmassnahmengericht die
 Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
+4
+Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich
+von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur
+Wahrung der inneren Sicherheit (BWIS) 26. Sie kann die Ausreisebeschränkung
+nach Art. 24c BWIS beantragen.
 1
 
 8
 
 520.110
-Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur
-Wahrung der inneren Sicherheit (BWIS)27. Sie kann die Ausreisebeschränkung
-nach Art. 24c BWIS beantragen.
-4
-
-§ 19b 28
+§ 19b 27
 
 Massnahmen bei häuslicher Gewalt
 
@@ -505,9 +496,11 @@ Person über das Verfahren sowie über Beratungsangebote. Mit deren Einverständ
 Die Kantonspolizei kann die gewaltausübende Person längstens für 24 Stunden
 in polizeilichen Gewahrsam nehmen, wenn sich dies zur Durchsetzung der angeordneten Massnahmen als notwendig erweist.
 5
-Während der Dauer der angeordneten Massnahmen können die Betroffenen beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um
-längstens einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung zu. Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen
-sind.
+Während der Dauer der angeordneten Massnahmen können die Betroffenen
+beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um längstens
+einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung
+zu. Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder
+strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind.
 6
 Sind Kinder direkt oder indirekt von häuslicher Gewalt betroffen, erstattet die
 Kantonspolizei der zuständigen Kindesschutzbehörde Meldung. Kommen ausländerrechtliche oder fürsorgerische Massnahmen in Betracht, informiert die
@@ -534,19 +527,19 @@ Die Kantonspolizei darf die Schusswaffe einsetzen, wenn andere verfügbare
 Mittel nicht ausreichen, um das polizeiliche Ziel zu erreichen.
 2
 Der Gebrauch der Schusswaffe ist gerechtfertigt:
-1
-
-SRSZ 1.2.2013
-
-9
-
-520.110
 a) bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden
 Drohung gegen Dritte oder Angehörige der Kantonspolizei;
 b) zur Anhaltung von Personen, die ein schweres Verbrechen oder ein schweres
 Vergehen begangen haben oder eines solchen dringend verdächtigt sind und
 sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch
 Flucht zu entziehen versuchen;
+1
+
+SRSZ 1.1.2015
+
+9
+
+520.110
 c) wenn Informationen oder eigene Feststellungen zur Gewissheit oder zum
 dringenden Verdacht Anlass geben, dass Personen für andere eine unmittelbar drohende Gefahr für Leib und Leben darstellen und der Festnahme oder
 einem bereits angeordneten Freiheitsentzug durch Flucht sich zu entziehen
@@ -571,34 +564,35 @@ IV. Einheitlichkeit der Polizei
 
 Grundsatz
 
-1
 Der Kanton ist für die Erfüllung der polizeilichen Aufgaben besorgt und stellt
 die dafür nötigen Mittel bereit. Die Gemeinden und Bezirke unterhalten keine
 eigene Polizei.
 2
 Die Gemeinden und Bezirke können polizeiliche Hilfskräfte anstellen und besolden. Diese werden von der Kantonspolizei ausgewählt, ausgebildet und eingesetzt.
+1
 
 V. Finanzielles
 § 24
 
 Finanzierung
 
-1
 Der Kanton finanziert die Kantonspolizei im Rahmen ihres Leistungsauftrages.
 2
 Verlangen Gemeinden oder Bezirke zu ihren Gunsten besondere polizeiliche
 Dienstleistungen haben sie für die Kosten aufzukommen.
+1
 
-10
-
-520.110
 § 25
 
 Verwaltungsgebühren
 
+1
 Für Einsätze der Polizei werden Verwaltungsgebühren erhoben, wenn dieser
 oder ein anderer Erlass es ausdrücklich vorsieht.
-2
+
+10
+
+520.110
 Sie werden verlangt:
 a) von Veranstaltern kommerzieller Anlässe wie Ausstellungen, Sportveranstaltungen oder kulturellen Veranstaltungen, die einen aufwendigen Ordnungsoder Verkehrsdienst erforderlich machen;
 b) von Verursachern ausserordentlicher Aufwendungen, die bei einem anderen
@@ -609,12 +603,13 @@ c) wenn gegen den Verursacher wegen einer strafbaren Handlung ermittelt
 wird.
 3
 Der Regierungsrat legt die Gebühren in einem Gebührentarif fest.
-1
+2
 
 § 26
 
 Schadenersatz bei Hilfeleistung Dritter
 
+1
 Personen, die den Polizeiorganen bei der Erfüllung ihrer Aufgaben Hilfe geleistet haben, wird der Schaden, den sie in Ausübung dieser Tätigkeiten erlitten
 haben, ersetzt.
 2
@@ -622,7 +617,6 @@ Ansprüche gegenüber allfälligen Schadenverursachern gehen im Umfange des
 geleisteten Schadenersatzes an den Kanton über.
 3
 Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
-1
 
 § 27
 
@@ -647,17 +641,15 @@ Der Regierungsrat regelt die Organisation in einem besonderen Erlass.
 Verweis
 
 Bei Arbeitspflichtverletzungen kann der Polizeikommandant oder die Polizeikommandantin einen Verweis aussprechen.
-
+2
+Der Verweis erfolgt mündlich nach Abklärung des Sachverhaltes. Er ist zusammen mit der Stellungnahme des bzw. der betroffenen Angehörigen des Polizeikorps zu protokollieren.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 11
 
 520.110
-Der Verweis erfolgt mündlich nach Abklärung des Sachverhaltes. Er ist zusammen mit der Stellungnahme des bzw. der betroffenen Angehörigen des Polizeikorps zu protokollieren.
-2
-
 VII. Schlussbestimmungen
 § 30
 
@@ -668,90 +660,90 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das
-Polizeikorps vom 1. März 196329 aufgehoben.
-§ 32
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung betreffend das Polizeikorps vom 1. März 1963 28 aufgehoben.
+§ 32 29
 
-Referendum; Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.30
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 30
+1
 
 1
 
-GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom
-15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und
-Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) vom 17. März 2010 (GS 2297), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 2314i) und vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61c).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15.
+Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) vom 17. März 2010 (GS 22-97),
+vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14i),
+vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61c) und vom 17. Dezember
+2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 100.000.
-3
 Neu eingefügt am 17. März 2010.
-4
+3
 BBl 2008 9061; Rahmenbeschluss 2006/960/JI des EU-Rates vom 18. Dezember 2006 über
 die Vereinfachung des Austausches von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29. Dezember
 2006, berichtigt durch ABl. L 75 vom 15. März 2007).
-5
+4
 Überschrift in der Fassung vom 17. März 2010.
-6
+5
 Überschrift, Abs. 1 und 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 17. März
 2010.
+6
+Neu eingefügt am 17. März 2010.
 7
 Neu eingefügt am 17. März 2010.
 8
 Neu eingefügt am 17. März 2010.
 9
-Neu eingefügt am 17. März 2010.
+Rahmenbeschluss 2008/977/JI des EU-Rates vom 27. November 2008 über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen verarbeitet werden (ABl. L 350/60 vom 30. Dezember 2008).
 10
-Rahmenbeschluss 2008/977/JI des EU-Rates vom 27. November 2008 über den Schutz
-personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in
-Strafsachen verarbeitet werden (ABl. L 350/60 vom 30. Dezember 2008).
-11
 SR 311.0.
-12
+11
 BBl 2008 9061.
-13
+12
 Fassung vom 17. März 2010, Abs. 3 neu eingefügt.
-14
+13
 Abs. 3 und 4 neu eingefügt am 17. März 2010.
+14
+SR 780.1.
+15
+Neu eingefügt am 17. März 2010.
+16
+Neu eingefügt am 17. März 2010.
+17
+BBl 2007 6977.
+
 12
 
 520.110
-15
-
-SR 780.1.
-Neu eingefügt am 17. März 2010.
-17
-Neu eingefügt am 17. März 2010.
 18
-BBl 2007 6977.
-19
+
 Überschrift und Absatz in der Fassung vom 14. September 2011.
-20
 Abs. 1 Bst. a, d, e und f (neu) sowie Abs. 2 Bst. d bis f in der Fassung vom 17. März 2010.
-21
+20
 Abs. 1 Bst. f in der Fassung vom 17. März 2010.
-22
+21
 Abs. 3 in der Fassung vom 17. März 2010; Abs. 4 in der Fassung vom 14. September 2011.
-23
+22
 Bst. c und d (neu) in der Fassung vom 28. Juni 2007; Bst. b in der Fassung vom 12. Dezember 2012.
-24
+23
 Abs. 1 bis 4 in der Fassung vom 17. März 2010.
-25
+24
 SRSZ 520.230.1.
-26
+25
 SRSZ 234.110.
-27
+26
 SR 120.
-28
+27
 Abs. 1 bis 5 in der Fassung vom 17. März 2010; Abs. 6 in der Fassung vom 14. September
 2011.
-29
+28
 GS 14-720.
+29
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
 30
 In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 sind
 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006
@@ -759,10 +751,11 @@ am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2
 September 2007 (Abl 2007 1569), vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5,
 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3
 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139) sowie die restlichen Bestimmungen am 1. Januar
-2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) und
-vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) in Kraft getreten.
-16
+2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom
+12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
+19
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 13
