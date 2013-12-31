@@ -3,635 +3,1393 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101598/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/101613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
 
-871.11
-20. Januar 1994
+1
 
-Feuerschutz- und Feuerwehrgesetz (FFG) [Titel Fassung vom 25. 3. 2002]
+871.11
+
+Feuerschutz- und Feuerwehrgesetz * (FFG)
+vom 20.01.1994 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Zweck
+
+1 Zweck
 Art. 1
-Dieses Gesetz bezweckt, Menschen, Tiere, Pflanzen und Sachen sowie die Umwelt vor Feuer-,
-Elementar- und andern Schadenereignissen zu schützen.
-II. Feuerschadenverhütung
-1. Feuerschutzmassnahmen
+1
+Dieses Gesetz bezweckt, Menschen, Tiere, Pflanzen und Sachen sowie die
+Umwelt vor Feuer-, Elementar- und andern Schadenereignissen zu schützen.
+
+2 Feuerschadenverhütung
+2.1 Feuerschutzmassnahmen
 Art. 2
 Allgemeine Sorgfaltspflicht
+1
 Mit Feuer, Wärme, Licht und andern Energiearten ist vorsichtig umzugehen.
 Art. 3
 Grundsatz
-Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass
-Feuerschäden bestmöglich verhütet werden, um vorab die Sicherheit von Mensch und Tier zu
-gewährleisten.
+1
+Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuerschäden bestmöglich verhütet werden, um
+vorab die Sicherheit von Mensch und Tier zu gewährleisten.
 Art. 4
 Massnahmen
-1 Der Feuerschutz umfasst bauliche, technische, betriebliche und organisatorische Massnahmen.
-2 Für Art und Umfang der zu treffenden Feuerschutzmassnahmen sind insbesondere massgebend
+1
+Der Feuerschutz umfasst bauliche, technische, betriebliche und organisatorische Massnahmen.
+2
 
-a
-
-Zweckbestimmung und Bauart des Gebäudes, seine Lage und Zugänglichkeit für die
-Feuerwehren [Fassung vom 25. 3. 2002] ,
-
+Für Art und Umfang der zu treffenden Feuerschutzmassnahmen sind insbesondere massgebend
+a*
 b
-
-Grösse, Grundfläche, Höhe und Unterteilung des Gebäudes,
-
 c
-
-Personenbelegung,
-
 d
 
-Brandbelastung, Brennbarkeit und Toxizität der Materialien, Verqualmungs- und
-Korrosionsgefahr,
+Zweckbestimmung und Bauart des Gebäudes, seine Lage und Zugänglichkeit für die Feuerwehren ,
+Grösse, Grundfläche, Höhe und Unterteilung des Gebäudes,
+Personenbelegung,
+Brandbelastung, Brennbarkeit und Toxizität der Materialien, Verqualmungs- und Korrosionsgefahr,
 
+* Änderungstabellen am Schluss des Erlasses
+94-68
+
+871.11
 e
-
-Aktivierungsgefahr (Zündquellen) und
-
 f
 
+2
+
+Aktivierungsgefahr (Zündquellen) und
 Feuerbekämpfungsmöglichkeiten.
 
-2. Durchführung des Feuerschutzes
+2.2 Durchführung des Feuerschutzes
 Art. 5
 Feuerschutzaufgaben
+1
 Der Feuerschutz umfasst insbesondere die folgenden Aufgaben:
 a
-
-Festlegen feuerschutztechnischer Auflagen im Rahmen von Baubewilligungs-,
-Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren,
-
 b
-
-periodische, feuerschutztechnische Kontrollen bestehender Gebäude, Anlagen und
-Einrichtungen,
-
 c
-
-Reinigung und Kontrolle von Feuerungs- und Rauchabzugsanlagen,
-
 d
-
-Ausbildung der Vollzugsorgane und
-
 e
 
+Festlegen feuerschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren,
+periodische, feuerschutztechnische Kontrollen bestehender Gebäude, Anlagen und Einrichtungen,
+Reinigung und Kontrolle von Feuerungs- und Rauchabzugsanlagen,
+Ausbildung der Vollzugsorgane und
 Information der Öffentlichkeit über den Feuerschutz.
 
 Art. 6
 Feuerschutzauflagen bei Bewilligungsverfahren
-1 Im Verfahren für Bau-, Betriebs- und Einrichtungsbewilligungen sowie Plangenehmigungen werden
+1
+Im Verfahren für Bau-, Betriebs- und Einrichtungsbewilligungen sowie Plangenehmigungen werden Feuerschutzauflagen festgelegt.
+2
 
-Feuerschutzauflagen festgelegt.
-2 Diese sind Bestandteil der entsprechenden Bewilligung.
+Diese sind Bestandteil der entsprechenden Bewilligung.
 
 Art. 7
 Periodische Kontrollen
-1 Zur Gewährleistung der Feuersicherheit in bestehenden Gebäuden und Einrichtungen werden
+1
+Zur Gewährleistung der Feuersicherheit in bestehenden Gebäuden und Einrichtungen werden periodische Kontrollen durchgeführt.
+2
 
-periodische Kontrollen durchgeführt.
-2 Bei der Festsetzung der Kontrollintervalle ist den Feuerrisiken sowie dem Kontrollaufwand angemessen
+Bei der Festsetzung der Kontrollintervalle ist den Feuerrisiken sowie dem
+Kontrollaufwand angemessen Rechnung zu tragen.
+3
 
-Rechnung zu tragen.
-3 Massnahmen zur Behebung festgestellter Mängel sind im Rahmen selbständiger Verfügungen zu
-
-treffen.
+Massnahmen zur Behebung festgestellter Mängel sind im Rahmen selbständiger Verfügungen zu treffen.
 Art. 8
 Bau- und Abnahmekontrollen
-1 Mit Bau- und Abnahmekontrollen wird überprüft, ob die verfügten Auflagen und Massnahmen
+1
+Mit Bau- und Abnahmekontrollen wird überprüft, ob die verfügten Auflagen
+und Massnahmen eingehalten sind.
+2
 
-eingehalten sind.
-2 Sind Auflagen und Massnahmen missachtet worden, hat die zuständige Behörde für deren Erfüllung zu
-
-sorgen.
+Sind Auflagen und Massnahmen missachtet worden, hat die zuständige Behörde für deren Erfüllung zu sorgen.
 Art. 9
 Durchführung der Kontrollen
-1 Die Kontrollorgane haben Zutritt zu allen Räumen, die für die sachgerechte Durchführung der Kontrolle
+1
+Die Kontrollorgane haben Zutritt zu allen Räumen, die für die sachgerechte
+Durchführung der Kontrolle von Belang sind.
 
-von Belang sind.
-2 Die Kontrollen sind soweit möglich im Beisein der Eigentümerin oder des Eigentümers oder einer zur
+3
 
-Vertretung bezeichneten Person vorzunehmen.
-3 Für die Behebung von Mängeln sind angemessene Fristen einzuräumen und unverzüglich die
+871.11
 
-erforderlichen Sofortmassnahmen zu treffen, wenn die Feuergefahr besonders gross ist.
-3. Reinigung von Feuerungsanlagen
+2
+
+Die Kontrollen sind soweit möglich im Beisein der Eigentümerin oder des
+Eigentümers oder einer zur Vertretung bezeichneten Person vorzunehmen.
+3
+
+Für die Behebung von Mängeln sind angemessene Fristen einzuräumen und
+unverzüglich die erforderlichen Sofortmassnahmen zu treffen, wenn die Feuergefahr besonders gross ist.
+
+2.3 Reinigung von Feuerungsanlagen
 Art. 10
 Grundsatz
-1 Feuerungs- und Rauchabzugsanlagen, die mit festen oder flüssigen Brennstoffen betrieben werden,
+1
+Feuerungs- und Rauchabzugsanlagen, die mit festen oder flüssigen Brennstoffen betrieben werden, sind nach Massgabe der feuerschutztechnischen, lufthygienischen und energetischen Erfordernisse periodisch zu reinigen.
+2
 
-sind nach Massgabe der feuerschutztechnischen, lufthygienischen und energetischen Erfordernisse
-periodisch zu reinigen.
-2 Die Reinigung von Feuerungs- und Rauchabzugsanlagen ist grundsätzlich Aufgabe der Kaminfegerin
+Die Reinigung von Feuerungs- und Rauchabzugsanlagen ist grundsätzlich
+Aufgabe der Kaminfegerin oder des Kaminfegers.
+3
 
-oder des Kaminfegers.
-3 Der Regierungsrat legt die Ausnahmen durch Verordnung fest. Er kann insbesondere die
-
-Selbstreinigung von Feuerungen und Rauchabzugsanlagen zulassen, wenn dazu kein besonderes
-Fachwissen erforderlich ist.
+Der Regierungsrat legt die Ausnahmen durch Verordnung fest. Er kann insbesondere die Selbstreinigung von Feuerungen und Rauchabzugsanlagen zulassen, wenn dazu kein besonderes Fachwissen erforderlich ist.
 Art. 11
 Organisation
-1 Der Regierungsrat teilt den Kanton in Kaminfegerkreise ein. In diesen haben die jeweilige Kreisinhaberin
+1
+Der Regierungsrat teilt den Kanton in Kaminfegerkreise ein. In diesen haben
+die jeweilige Kreisinhaberin oder der Kreisinhaber grundsätzlich das alleinige
+Reinigungsrecht.
+2
 
-oder der Kreisinhaber grundsätzlich das alleinige Reinigungsrecht.
-2 Anstände bei der Verrichtung der Kaminfegerarbeiten berechtigen Hauseigentümerin oder
+Anstände bei der Verrichtung der Kaminfegerarbeiten berechtigen Hauseigentümerin oder Hauseigentümer, die Inhaberin oder den Inhaber eines Nachbarkreises mit den Arbeiten zu betrauen.
+3
 
-Hauseigentümer, die Inhaberin oder den Inhaber eines Nachbarkreises mit den Arbeiten zu betrauen.
-
-3 Der Regierungsrat legt die Wählbarkeitsvoraussetzungen und die Aufgaben der Kreisinhaberin oder des
-
-Kreisinhabers fest und erlässt einen Kaminfegertarif.
+Der Regierungsrat legt die Wählbarkeitsvoraussetzungen und die Aufgaben
+der Kreisinhaberin oder des Kreisinhabers fest und erlässt einen Kaminfegertarif.
 Art. 12
 Reinigungs- und Kontrollpflicht
-1 Anlässlich der Reinigung hat sich die Kaminfegerin oder der Kaminfeger zu vergewissern, ob die
+1
+Anlässlich der Reinigung hat sich die Kaminfegerin oder der Kaminfeger zu
+vergewissern, ob die Feuerungs- und Rauchabzugsanlagen den Feuerschutzvorschriften entsprechen.
+2
 
-Feuerungs- und Rauchabzugsanlagen den Feuerschutzvorschriften entsprechen.
-2 Festgestellte Mängel sind der Gebäudeeigentümerin oder dem Gebäudeeigentümer und der Gemeinde
+Festgestellte Mängel sind der Gebäudeeigentümerin oder dem Gebäudeeigentümer und der Gemeinde schriftlich zu melden.
 
-schriftlich zu melden.
-III. Schadenbekämpfung
-1. Aufgaben der Feuerwehren [Titel Fassung vom 25. 3. 2002]
+871.11
+
+4
+
+3 Schadenbekämpfung
+3.1 Aufgaben der Feuerwehren *
 Art. 13
 Hauptaufgabe
-1 Die Feuerwehren [Fassung vom 25. 3. 2002] bekämpfen Feuer-, Elementar- und andere
+1
+Die Feuerwehren bekämpfen Feuer-, Elementar- und andere Schadenereignisse. *
+2
 
-Schadenereignisse.
-2 Sie haben insbesondere
+Sie haben insbesondere
 
 a
+b
+c
 
 Menschen und Tiere zu retten,
-
-b
-
 Sach- und Umweltschäden zu begrenzen,
-
-c
-
 unmittelbar drohende Schäden mit geeigneten Massnahmen abzuwenden,
-
-d
-
-Schadenereignisse bei Katastrophen und in Notlagen [Fassung vom 24. 6. 2004] zu bekämpfen
-und
-
+d * Schadenereignisse bei Katastrophen und in Notlagen zu bekämpfen und
 e
-
-nach Bränden und Elementarereignissen jene Arbeiten zu besorgen, die erforderlich sind, um
-unmittelbare Gefahren zu beseitigen.
-
-3 Sie arbeiten in geeigneter Weise mit den andern örtlichen Einsatzdiensten zusammen.
-
+nach Bränden und Elementarereignissen jene Arbeiten zu besorgen, die
+erforderlich sind, um unmittelbare Gefahren zu beseitigen.
+3
+Sie arbeiten in geeigneter Weise mit den andern örtlichen Einsatzdiensten zusammen.
 Art. 14
 Zusätzliche Aufgaben
-1 Die Feuerwehren [Fassung vom 25. 3. 2002] leisten auch in andern Notfällen Hilfe, insbesondere wenn
+1
+Die Feuerwehren leisten auch in andern Notfällen Hilfe, insbesondere wenn
+Personen gefährdet sind. *
+2
 
-Personen gefährdet sind.
-2 Zur Erfüllung weitergehender Aufgaben sind die Feuerwehren [Fassung vom 25. 3. 2002] nicht
-
-verpflichtet.
-Art. 15
+Zur Erfüllung weitergehender Aufgaben sind die Feuerwehren nicht verpflichtet. *
+Art. 15 *
 Nachbarliche Hilfeleistung
-Auf Verlangen unterstützen alle Feuerwehren [Fassung vom 25. 3. 2002] benachbarte Feuerwehren
-[Fassung vom 25. 3. 2002] , die ein Schadenereignis nicht allein bewältigen können.
-Art. 16
-Stützpunktfeuerwehren [Fassung vom 25. 3. 2002]
-Der Regierungsrat kann nach Rücksprache mit den betroffenen Gemeinden besonders geeignete
-Feuerwehren [Fassung vom 25. 3. 2002] zur Unterstützung anderer Gemeinden bezeichnen.
+1
+Auf Verlangen unterstützen alle Feuerwehren benachbarte Feuerwehren , die
+ein Schadenereignis nicht allein bewältigen können.
+Art. 16 *
+Stützpunktfeuerwehren
+1
+Der Regierungsrat kann nach Rücksprache mit den betroffenen Gemeinden
+besonders geeignete Feuerwehren zur Unterstützung anderer Gemeinden bezeichnen.
 Art. 17
 Sondereinsätze, Sonderstützpunkte
-1 Einsätze von Stützpunktfeuerwehren [Fassung vom 25. 3. 2002] , die der Bekämpfung ausserordentlicher
+1
+Einsätze von Stützpunktfeuerwehren , die der Bekämpfung ausserordentlicher Schadenlagen wie Öl-, Chemie-, Strahlenereignissen und Unfällen auf
+Strassen, Bahnanlagen und in Tunneln dienen, gelten als Sondereinsätze. *
 
-Schadenlagen wie Öl-, Chemie-, Strahlenereignissen und Unfällen auf Strassen, Bahnanlagen und in
-Tunneln dienen, gelten als Sondereinsätze.
-2 Der Regierungsrat bezeichnet die erforderliche Zahl geeigneter Stützpunkte für diese Einsätze
+5
 
-(Sonderstützpunkte) und legt deren Aufgaben und Ausrüstung fest.
+871.11
+
+2
+
+Der Regierungsrat bezeichnet die erforderliche Zahl geeigneter Stützpunkte
+für diese Einsätze (Sonderstützpunkte) und legt deren Aufgaben und Ausrüstung fest.
 Art. 18
-
 Finanzierung
-1 Der Kanton übernimmt die Investitionskosten sowie die Kosten für die Ausbildung des Personals der
+1
+Der Kanton übernimmt die Investitionskosten sowie die Kosten für die Ausbildung des Personals der Sonderstützpunkte.
+2
 
-Sonderstützpunkte.
-2 Der Regierungsrat legt fest, inwieweit der Kanton Betriebskosten der Sonderstützpunkte übernimmt.
+Der Regierungsrat legt fest, inwieweit der Kanton Betriebskosten der Sonderstützpunkte übernimmt. Dabei hat er namentlich allfällige Bundesbeiträge, die
+Rückerstattung von Einsatzkosten sowie die Bedürfnisse der betroffenen
+Gemeinden zu berücksichtigen.
+3
 
-Dabei hat er namentlich allfällige Bundesbeiträge, die Rückerstattung von Einsatzkosten sowie die
-Bedürfnisse der betroffenen Gemeinden zu berücksichtigen.
-3 Die Bestimmungen des Gesetzes über die Nutzung des Wassers bleiben vorbehalten.
-
+Die Bestimmungen des Gesetzes über die Nutzung des Wassers bleiben vorbehalten.
 Art. 19
-Betriebsfeuerwehren [Fassung vom 25. 3. 2002]
-1 Betriebe können nach Massgabe der Feuergefahren verpflichtet werden, auf eigene Kosten
+Betriebsfeuerwehren *
+1
+Betriebe können nach Massgabe der Feuergefahren verpflichtet werden, auf
+eigene Kosten Betriebsfeuerwehren zu bilden. *
+2
 
-Betriebsfeuerwehren [Fassung vom 25. 3. 2002] zu bilden.
-2 Die Betriebsfeuerwehren unterstehen der Aufsicht der betreffenden Gemeindefeuerwehren. [Fassung
-
-vom 25. 3. 2002]
-
+Die Betriebsfeuerwehren unterstehen der Aufsicht der betreffenden Gemeindefeuerwehren. *
 Art. 20
 Inanspruchnahme von privatem Eigentum
-1 Die Feuerwehren [Fassung vom 25. 3. 2002] sind berechtigt, private Gebäude, Grundstücke und
+1
+Die Feuerwehren sind berechtigt, private Gebäude, Grundstücke und Fahrzeuge für ihre Einsätze in Anspruch zu nehmen. Die Entschädigungspflicht der
+Gemeinde bleibt vorbehalten. *
+2
 
-Fahrzeuge für ihre Einsätze in Anspruch zu nehmen. Die Entschädigungspflicht der Gemeinde bleibt
-vorbehalten.
-2 Bei Übungen sind die betroffenen Eigentümerinnen oder Eigentümer vorgängig zu orientieren.
+Bei Übungen sind die betroffenen Eigentümerinnen oder Eigentümer vorgängig zu orientieren.
 
-2. Trägerinnen der Feuerwehren [Titel Fassung vom 25. 3. 2002]
+3.2 Trägerinnen der Feuerwehren *
 Art. 21
 Gemeinden
-1 Die Gemeinden sind die Trägerinnen der Feuerwehren [Fassung vom 25. 3. 2002] .
-2 Sie haben die Feuerwehren [Fassung vom 25. 3. 2002] entsprechend ihrer Grösse, Struktur und den
+1
+Die Gemeinden sind die Trägerinnen der Feuerwehren. *
+2
 
-Schadenrisiken, insbesondere der Personengefährdung, zu organisieren, auszurüsten, auszubilden und
-zu betreiben.
-3 Sie stellen eine ausreichende Löschwasserversorgung in ihrem Gebiet sicher.
-4 Sie regeln die Zusammenarbeit der Feuerwehren [Fassung vom 25. 3. 2002] mit andern örtlichen
+Sie haben die Feuerwehren entsprechend ihrer Grösse, Struktur und den
+Schadenrisiken, insbesondere der Personengefährdung, zu organisieren, auszurüsten, auszubilden und zu betreiben. *
+3
+4
 
-Einsatzdiensten.
-Art. 22 [Fassung vom 25. 3. 2002]
+Sie stellen eine ausreichende Löschwasserversorgung in ihrem Gebiet sicher.
+
+Sie regeln die Zusammenarbeit der Feuerwehren mit andern örtlichen Einsatzdiensten. *
+
+871.11
+
+6
+
+Art. 22 *
 Gemeinsame Feuerwehr mehrerer Gemeinden
-Mehrere Gemeinden können eine gemeinsame Feuerwehr führen, sofern die Sicherheit gewährleistet
-bleibt.
-Art. 23
-Feuerwehrreglement [Fassung vom 25. 3. 2002]
-Die Gemeinden ordnen Aufgaben und Organisation ihrer Feuerwehren [Fassung vom 25. 3. 2002] in einem
-Reglement.
-Art. 24
-Versicherung der Feuerwehrangehörigen [Fassung vom 25. 3. 2002]
-Die Gemeinden versichern alle Feuerwehrangehörigen [Fassung vom 25. 3. 2002] angemessen gegen die
-Folgen von Krankheit, Unfall und gesetzlicher Haftpflicht.
-3. Feuerwehrdienstleistung [Titel Fassung vom 25. 3. 2002]
+1
+Mehrere Gemeinden können eine gemeinsame Feuerwehr führen, sofern die
+Sicherheit gewährleistet bleibt.
+Art. 23 *
+Feuerwehrreglement
+1
+Die Gemeinden ordnen Aufgaben und Organisation ihrer Feuerwehren in einem Reglement.
+Art. 24 *
+Versicherung der Feuerwehrangehörigen
+1
+Die Gemeinden versichern alle Feuerwehrangehörigen angemessen gegen
+die Folgen von Krankheit, Unfall und gesetzlicher Haftpflicht.
+
+3.3 Feuerwehrdienstleistung *
 Art. 25
 Grundsatz
+1
+Die Gemeinde bestimmt im Rahmen ihres Feuerwehrreglements, ob und
+nach welchen Grundsätzen sie die in der Gemeinde wohnhaften Frauen und
+Männer feuerwehrdienstpflichtig oder die Feuerwehrdienstleistung als freiwillig
+erklären will. *
+2
 
-1 Die Gemeinde bestimmt im Rahmen ihres Feuerwehrreglements [Fassung vom 25. 3. 2002] , ob und nach
-
-welchen Grundsätzen sie die in der Gemeinde wohnhaften Frauen und Männer feuerwehrdienstpflichtig
-[Fassung vom 25. 3. 2002] oder die Feuerwehrdienstleistung [Fassung vom 25. 3. 2002] als freiwillig erklären
-will.
-2 Soweit die Gemeinde die Feuerwehrdienstleistung als freiwillig erklärt, kann sie Personen für höchstens
-
-fünf Jahre zum Feuerwehrdienst [Fassung vom 25. 3. 2002] verpflichten, wenn sie nicht genügend
-Freiwillige rekrutieren kann.
+Soweit die Gemeinde die Feuerwehrdienstleistung als freiwillig erklärt, kann
+sie Personen für höchstens fünf Jahre zum Feuerwehrdienst verpflichten, wenn
+sie nicht genügend Freiwillige rekrutieren kann. *
 Art. 26
 Höchst- und Mindestalter
-Die Gemeinde kann Personen zwischen dem 19. und dem 60. Altersjahr für Feuerwehrdienstleistungen
-[Fassung vom 25. 3. 2002] einsetzen.
-
-Art. 27
+1
+Die Gemeinde kann Personen zwischen dem 19. und dem 60. Altersjahr für
+Feuerwehrdienstleistungen einsetzen. *
+Art. 27 *
 Ausgestaltung
-1 Der Feuerwehrdienst [Fassung vom 25. 3. 2002] ist persönlich zu leisten; eine Stellvertretung ist
+1
+Der Feuerwehrdienst ist persönlich zu leisten; eine Stellvertretung ist ausgeschlossen.
+2
 
-ausgeschlossen.
-2 Niemand hat darauf Anspruch, in die Feuerwehr [Fassung vom 25. 3. 2002] eingeteilt zu werden.
-3 Feuerwehrangehörige [Fassung vom 25. 3. 2002] können zur Weiterausbildung und zur Übernahme von
+Niemand hat darauf Anspruch, in die Feuerwehr eingeteilt zu werden.
 
+3
+
+Feuerwehrangehörige können zur Weiterausbildung und zur Übernahme von
 Kaderchargen verpflichtet werden.
-Art. 28
-Ersatzabgabe [Fassung vom 25. 3. 2002]
-1 Gemeinden mit Feuerwehrdienstpflicht [Fassung vom 25. 3. 2002] können Personen zwischen dem 19.
-
-und dem 52. Altersjahr, die vom aktiven Feuerwehrdienst [Fassung vom 25. 3. 2002] befreit sind, mit einer
+Art. 28 *
+Ersatzabgabe
+1
+Gemeinden mit Feuerwehrdienstpflicht können Personen zwischen dem 19.
+und dem 52. Altersjahr, die vom aktiven Feuerwehrdienst befreit sind, mit einer
 Ersatzabgabe belegen.
-2 Sie bestimmen die Höhe der Ersatzabgabe, die 400 Franken je ersatzpflichtige Person und Jahr nicht
 
-übersteigen darf. Der Regierungsrat passt diesen Höchstbetrag periodisch dem Landesindex der
-Konsumentenpreise an.
-3 Die Ersatzabgabe ist nach Massgabe des Einkommens und Vermögens der Pflichtigen zu staffeln, nur
+7
 
-für Feuerwehrzwecke [Fassung vom 25. 3. 2002] zu verwenden und in einem vereinfachten
-Veranlagungsverfahren festzulegen.
-Art. 29 [Fassung vom 25. 3. 2002]
+871.11
+
+2
+
+Sie bestimmen die Höhe der Ersatzabgabe, die 450 Franken je ersatzpflichtige Person und Jahr nicht übersteigen darf. Der Regierungsrat passt diesen
+Höchstbetrag periodisch dem Landesindex der Konsumentenpreise an. *
+3
+
+Die Ersatzabgabe ist nach Massgabe des Einkommens und Vermögens der
+Pflichtigen zu staffeln, nur für Feuerwehrzwecke zu verwenden und in einem
+vereinfachten Veranlagungsverfahren festzulegen.
+Art. 29 *
 Befreiung vom aktiven Feuerwehrdienst
-1 Vom aktiven Feuerwehrdienst sind befreit
-
+1
+Vom aktiven Feuerwehrdienst sind befreit
 a
 
-Personen, die amtliche Funktionen ausüben, die mit der aktiven Feuerwehrdienstleistung nicht
-vereinbar sind,
-
+Personen, die amtliche Funktionen ausüben, die mit der aktiven Feuerwehrdienstleistung nicht vereinbar sind,
 b
-
 Personen, die eine ganze Invalidenrente beziehen,
-
 c
-
-auf Gesuch hin Personen, deren Behinderung sie bei der Leistung von aktivem Feuerwehrdienst
-wesentlich beeinträchtigt,
-
+auf Gesuch hin Personen, deren Behinderung sie bei der Leistung von aktivem Feuerwehrdienst wesentlich beeinträchtigt,
 d
+auf Gesuch hin Personen, die im eigenen Haushalt lebende Kinder bis zur
+Beendigung der Volksschulpflicht oder Pflegebedürftige allein oder hauptverantwortlich zu betreuen haben; sie können auch von der Bezahlung
+der Ersatzabgabe befreit werden.
+2
+Nach Absatz 1 Buchstaben b und c befreite Personen sind auch von der Bezahlung der Ersatzabgabe befreit, wenn und solange ihr steuerbares Einkommen weniger als 100'000 Franken und ihr steuerbares Vermögen weniger als
+eine Million Franken beträgt.
+3
 
-auf Gesuch hin Personen, die im eigenen Haushalt lebende Kinder bis zur Beendigung der
-Volksschulpflicht oder Pflegebedürftige allein oder hauptverantwortlich zu betreuen haben; sie
-können auch von der Bezahlung der Ersatzabgabe befreit werden.
+Die Gemeinden können weitere Personen vom aktiven Feuerwehrdienst und
+von der Bezahlung der Ersatzabgabe befreien.
 
-2 Nach Absatz 1 Buchstaben b und c befreite Personen sind auch von der Bezahlung der Ersatzabgabe
-
-befreit, wenn und solange ihr steuerbares Einkommen weniger als 100 000 Franken und ihr steuerbares
-Vermögen weniger als eine Million Franken beträgt.
-3 Die Gemeinden können weitere Personen vom aktiven Feuerwehrdienst und von der Bezahlung der
-
-Ersatzabgabe befreien.
-4. Finanzierung der Feuerwehren [Titel Fassung vom 25. 3. 2002]
+3.4 Finanzierung der Feuerwehren *
 Art. 30
 Grundsatz
+1
+Die Gemeinden tragen die Kosten der Feuerwehren. *
+2
 
-1 Die Gemeinden tragen die Kosten der Feuerwehren [Fassung vom 25. 3. 2002] .
-2 Soweit die Kosten der Feuerwehren [Fassung vom 25. 3. 2002] nicht durch die Pflichtersatzabgaben und
+Soweit die Kosten der Feuerwehren nicht durch die Pflichtersatzabgaben und
+die übrigen Einnahmen gedeckt sind, sind sie der ordentlichen Gemeinderechnung zu belasten. *
+3
 
-die übrigen Einnahmen gedeckt sind, sind sie der ordentlichen Gemeinderechnung zu belasten.
-3 Für die Deckung der Kosten des Hydrantenlöschschutzes bleiben die Finanzierungsvorschriften des
+Für die Deckung der Kosten des Hydrantenlöschschutzes bleiben die Finanzierungsvorschriften des Wasserversorgungsgesetzes vom 11. November 1996
+(WVG1)) vorbehalten. *
 
-Wasserversorgungsgesetzes vom 11. November 1996 (WVG [BSG 752.32]) vorbehalten. [Eingefügt am 25.
-3. 2002]
+1)
 
-Art. 31
+BSG 752.32
+
+871.11
+
+8
+
+Art. 31 *
 Gebühren
-Die Gemeinden können für die Inanspruchnahme der Feuerwehren [Fassung vom 25. 3. 2002]
-insbesondere Gebühren erheben
+1
+Die Gemeinden können für die Inanspruchnahme der Feuerwehren insbesondere Gebühren erheben
 a
-
-von Personen, die Feuerwehrleistungen [Fassung vom 25. 3. 2002] nach Artikel 14 Absatz 2 in
-Anspruch nehmen,
-
 b
-
-von Eigentümerinnen und Eigentümern von Bauten und Anlagen mit erhöhten Risiken, soweit
-deren feuerwehrmässige [Fassung vom 25. 3. 2002] Betreuung besonderen Aufwand verursacht,
-und
-
 c
 
-von Inhaberinnen und Inhabern von Alarmanlagen, die zu wiederholten Fehlalarmen geführt
-haben.
+von Personen, die Feuerwehrleistungen nach Artikel 14 Absatz 2 in Anspruch nehmen,
+von Eigentümerinnen und Eigentümern von Bauten und Anlagen mit erhöhten Risiken, soweit deren feuerwehrmässige Betreuung besonderen
+Aufwand verursacht, und
+von Inhaberinnen und Inhabern von Alarmanlagen, die zu wiederholten
+Fehlalarmen geführt haben.
 
 Art. 32
 Rückerstattung von Einsatzkosten
-1 Die Gemeinden können die Einsatzkosten von der Verursacherin oder vom Verursacher einfordern,
+1
+Die Gemeinden können die Einsatzkosten von der Verursacherin oder vom
+Verursacher einfordern, wenn das Ereignis schuldhaft herbeigeführt worden ist.
+2
 
-wenn das Ereignis schuldhaft herbeigeführt worden ist.
-2 Bei Sondereinsätzen (Art. 17) sowie insbesondere bei Einsätzen im Rahmen von Verkehrsunfällen aller
+Bei Sondereinsätzen (Art. 17) sowie insbesondere bei Einsätzen im Rahmen
+von Verkehrsunfällen aller Art können die Einsatzkosten auch ohne Nachweis
+eines Verschuldens eingefordert werden.
+3
 
-Art können die Einsatzkosten auch ohne Nachweis eines Verschuldens eingefordert werden.
-3 Die Bestimmungen des Schweizerischen Haftpflichtrechts (Art. 41 ff. OR [SR 220]) sind sinngemäss
-
-anwendbar.
+Die Bestimmungen des Schweizerischen Haftpflichtrechts (Art. 41 ff. OR 2))
+sind sinngemäss anwendbar.
 Art. 33
 Entschädigungen für nachbarliche Hilfeleistungen
-1 Gemeinden können von benachbarten Gemeinden, denen sie Feuerwehrleistungen [Fassung vom 25. 3.
+1
+Gemeinden können von benachbarten Gemeinden, denen sie Feuerwehrleistungen erbracht haben, angemessene Entschädigung beanspruchen. *
+2
 
-2002] erbracht haben, angemessene Entschädigung beanspruchen.
-2 Der Regierungsrat legt durch Verordnung fest, welche Kosten die hilfeleistende Gemeinde von der
-
-unterstützten Gemeinde zurückfordern kann
+Der Regierungsrat legt durch Verordnung fest, welche Kosten die hilfeleistende Gemeinde von der unterstützten Gemeinde zurückfordern kann
 a
-
-bei Hilfeleistung nach Artikel 15 oder
-
 b
 
+bei Hilfeleistung nach Artikel 15 oder
 bei einem Stützpunkteinsatz nach Artikel 16 und 17.
 
-5. Löschgebühren [Titel Fassung vom 7. 6. 2001]
-Art. 34 [Fassung vom 7. 6. 2001]
-1 Die Trägerschaften der öffentlichen Wasserversorgungen, die gleichzeitig den Hydrantenlöschschutz
+3.5 Löschgebühren *
+Art. 34 *
+1
+Die Trägerschaften der öffentlichen Wasserversorgungen, die gleichzeitig den
+Hydrantenlöschschutz gewährleisten, können von den Eigentümerinnen und
+Eigentümern der an der Wasserversorgung nicht angeschlossenen, aber durch
+Hydranten geschützten Liegenschaften einmalige und wiederkehrende Löschgebühren erheben.
+2)
 
-gewährleisten, können von den Eigentümerinnen und Eigentümern der an der Wasserversorgung nicht
-angeschlossenen, aber durch Hydranten geschützten Liegenschaften einmalige und wiederkehrende
-Löschgebühren erheben.
-2 Auf den Kosten für die Erstellung und Erweiterung der leitungsgebundenen Löschanlagen werden
+SR 220
 
-einmalige, auf den Kosten der Wiederbeschaffung wiederkehrende Löschgebühren erhoben. Sie werden
-nach sachgerechten Kriterien bemessen.
-3 Für andere Löschanlagen gelten die Bestimmungen sinngemäss.
+9
 
-IV. Vollzug und Rechtspflege
-1. Feuerschutzorganisation
+871.11
+
+2
+
+Auf den Kosten für die Erstellung und Erweiterung der leitungsgebundenen
+Löschanlagen werden einmalige, auf den Kosten der Wiederbeschaffung wiederkehrende Löschgebühren erhoben. Sie werden nach sachgerechten Kriterien bemessen.
+3
+
+Für andere Löschanlagen gelten die Bestimmungen sinngemäss.
+
+4 Vollzug und Rechtspflege
+4.1 Feuerschutzorganisation
 Art. 35
-
 Zuständigkeit
-1 Die Gebäudeversicherung sorgt dafür, dass der Feuerschutz im gesamten Kantonsgebiet sichergestellt
+1
+Die Gebäudeversicherung sorgt dafür, dass der Feuerschutz im gesamten
+Kantonsgebiet sichergestellt ist.
+2
 
-ist.
-2 Der Vollzug des Feuerschutzes obliegt der Gebäudeversicherung, soweit der Regierungsrat damit nicht
+Der Vollzug des Feuerschutzes obliegt der Gebäudeversicherung, soweit der
+Regierungsrat damit nicht die Regierungsstatthalterinnen und Regierungsstatthalter oder die Gemeinden betraut.
+3
 
-die Regierungsstatthalterinnen und Regierungsstatthalter oder die Gemeinden betraut.
-3 Die Gebäudeversicherung kann die Durchführung bestimmter Aufgaben einzelnen Gemeinden oder
-
-geeigneten privaten Fachorganisationen übertragen.
+Die Gebäudeversicherung kann die Durchführung bestimmter Aufgaben einzelnen Gemeinden oder geeigneten privaten Fachorganisationen übertragen.
 Art. 36
+
 Rechtsmittel
 1. gegen Auflagen
+1
 Feuerschutzauflagen (Art. 6) sind im Rahmen des entsprechenden Bewilligungsverfahrens anfechtbar.
 Art. 37
 2. gegen Massnahmen
-1 Verfügungen gestützt auf Artikel 7 Absatz 3 können mit Beschwerde [Fassung vom 29. 10. 2008]
-
-angefochten werden
+1
+Verfügungen gestützt auf Artikel 7 Absatz 3 können mit Beschwerde angefochten werden *
 a
 
-bei der Volkswirtschaftsdirektion, wenn die Gebäudeversicherung verfügt hat, und
-
+bei der Volkswirtschaftsdirektion, wenn die Gebäudeversicherung verfügt
+hat, und
 b
-
-bei der Regierungsstatthalterin oder dem Regierungsstatthalter, wenn die Gemeinde verfügt hat.
-
-2 Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
-
-Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] .
+bei der Regierungsstatthalterin oder dem Regierungsstatthalter, wenn die
+Gemeinde verfügt hat.
+2
+Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes
+vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 1)). *
 Art. 38
 Gebühren
-Die zuständigen Behörden können für den Vollzug des Feuerschutzes kostendeckende Gebühren
-erheben.
-2. Anpassung bestehender Bauten
+1
+Die zuständigen Behörden können für den Vollzug des Feuerschutzes kostendeckende Gebühren erheben.
+1)
+
+BSG 155.21
+
+871.11
+
+10
+
+4.2 Anpassung bestehender Bauten
 Art. 39
 Grundsatz
-1 Bestehende Bauten, Anlagen und Einrichtungen sind den Feuerschutzbestimmungen anzupassen,
+1
+Bestehende Bauten, Anlagen und Einrichtungen sind den Feuerschutzbestimmungen anzupassen, wenn die Schadengefahr, insbesondere die Gefährdung
+von Personen und inventarisierten schützenswerten Baudenkmälern, erheblich
+ist. *
+2
 
-wenn die Schadengefahr, insbesondere die Gefährdung von Personen und inventarisierten
-schützenswerten Baudenkmälern, erheblich ist. [Fassung vom 25. 3. 2002]
-2 Werden bestehende Bauten, Anlagen und Einrichtungen erweitert, geändert, erheblich erneuert oder
-
-einem neuen Zweck zugeführt, sind sie feuerschutztechnisch ebenfalls anzupassen.
+Werden bestehende Bauten, Anlagen und Einrichtungen erweitert, geändert,
+erheblich erneuert oder einem neuen Zweck zugeführt, sind sie feuerschutztechnisch ebenfalls anzupassen.
 Art. 40
 Ausmass
-1 Feuerschutztechnische Anpassungen bestehender Bauten, Anlagen und Einrichtungen sind soweit
+1
+Feuerschutztechnische Anpassungen bestehender Bauten, Anlagen und Einrichtungen sind soweit vorzunehmen, als sie für eine angemessene Verminderung der Feuerrisiken notwendig und zumutbar sind.
+2
 
-vorzunehmen, als sie für eine angemessene Verminderung der Feuerrisiken notwendig und zumutbar
-sind.
-2 Auf die Substanz inventarisierter schützens- oder erhaltenswerter Baudenkmäler ist angemessen
+Auf die Substanz inventarisierter schützens- oder erhaltenswerter Baudenkmäler ist angemessen Rücksicht zu nehmen. *
+3
 
-Rücksicht zu nehmen. [Fassung vom 25. 3. 2002]
-3 Für feuerschutztechnische Anpassungen bestehender Bauten sind ausreichende Fristen zu gewähren.
+Für feuerschutztechnische Anpassungen bestehender Bauten sind ausreichende Fristen zu gewähren.
 
-3. Reinigung von Feuerungsanlagen
+4.3 Reinigung von Feuerungsanlagen
 Art. 41
 Wahl- und Aufsichtsbehörde der Kaminfeger
-1 Wahl- und Aufsichtsbehörde für Kaminfegerinnen und Kaminfeger ist die Gebäudeversicherung des
+1
+Wahl- und Aufsichtsbehörde für Kaminfegerinnen und Kaminfeger ist die Gebäudeversicherung des Kantons Bern. *
+2
 
-Kantons Bern. [Fassung vom 28. 3. 2006]
-2 Die Aufsichtsbehörde kann Kaminfegerinnen oder Kaminfeger bei wiederholten Amtspflichtverletzungen
+Die Aufsichtsbehörde kann Kaminfegerinnen oder Kaminfeger bei wiederholten Amtspflichtverletzungen verwarnen oder ins Provisorium versetzen. Bei
+groben Amtspflichtverletzungen kann sie die vorzeitige Entlassung verfügen.
+3
 
-verwarnen oder ins Provisorium versetzen. Bei groben Amtspflichtverletzungen kann sie die vorzeitige
-
-Entlassung verfügen.
-3 Der Regierungsrat regelt die Aufgaben nach Absatz 1 sowie deren Abgeltung durch Verordnung. Die
-
-Volkswirtschaftsdirektion schliesst mit der GVB eine Leistungsvereinbarung mit entsprechenden
-Zielvorgaben ab. [Eingefügt am 9. 6. 2010]
+Der Regierungsrat regelt die Aufgaben nach Absatz 1 sowie deren Abgeltung
+durch Verordnung. Die Volkswirtschaftsdirektion schliesst mit der GVB eine
+Leistungsvereinbarung mit entsprechenden Zielvorgaben ab. *
 Art. 42
 Rechtspflege
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage hin vermögensrechtliche
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage
+hin vermögensrechtliche Streitigkeiten zwischen Hauseigentümerin oder Hauseigentümer und Kaminfegerin oder Kaminfeger.
 
-Streitigkeiten zwischen Hauseigentümerin oder Hauseigentümer und Kaminfegerin oder Kaminfeger.
-2 In den übrigen Streitigkeiten trifft die Regierungsstatthalterin oder der Regierungsstatthalter eine
+11
 
-Verfügung. Diese unterliegt der Beschwerde [Fassung vom 29. 10. 2008] an die Volkswirtschaftsdirektion.
-3 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG [Fassung vom 29. 10. 2008] .
+871.11
 
-4. Schadenbekämpfung
+2
+
+In den übrigen Streitigkeiten trifft die Regierungsstatthalterin oder der Regierungsstatthalter eine Verfügung. Diese unterliegt der Beschwerde an die Volkswirtschaftsdirektion. *
+3
+
+Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG. *
+
+4.4 Schadenbekämpfung
 Art. 43
 Vollzug, Aufsicht
-1 Der Vollzug der Feuerwehrgesetzgebung [Fassung vom 25. 3. 2002] obliegt den Gemeinden.
-2 Die Regierungsstatthalterinnen und Regierungsstatthalter üben die unmittelbare Aufsicht über das
+1
+Der Vollzug der Feuerwehrgesetzgebung obliegt den Gemeinden. *
+2
 
-Feuerwehrwesen [Fassung vom 25. 3. 2002] der Gemeinden aus.
+Die Regierungsstatthalterinnen und Regierungsstatthalter üben die unmittelbare Aufsicht über das Feuerwehrwesen der Gemeinden aus. *
 Art. 44
 Aufgaben der Gebäudeversicherung
-1 Die Gebäudeversicherung übt die mittelbare Aufsicht über die Feuerwehren [Fassung vom 25. 3.
+1
+Die Gebäudeversicherung übt die mittelbare Aufsicht über die Feuerwehren
+aus. *
+2
 
-2002]aus.
-2 Sie sorgt für die Ausbildung der Feuerwehren [Fassung vom 25. 3. 2002] , insbesondere ihrer Kader.
-3 Der Regierungsrat überträgt der Gebäudeversicherung durch Verordnung die kantonalen Aufgaben
+Sie sorgt für die Ausbildung der Feuerwehren, insbesondere ihrer Kader. *
 
-betreffend die Öl-, Gas-, Chemie- und Strahlenwehr sowie betreffend die Bekämpfung biologischer
-Wirkstoffe und die Einsätze bei Unfällen auf Strassen, Bahnanlagen, Schiffen und in Tunneln. [Fassung
-vom 9. 6. 2010]
-4 Er kann ihr durch Verordnung weitere Aufgaben im Fachbereich der Feuerwehr übertragen. Die
+3
 
-Einzelheiten sind mittels Leistungsvereinbarung zu regeln. [Fassung vom 9. 6. 2010]
+Der Regierungsrat überträgt der Gebäudeversicherung durch Verordnung die
+kantonalen Aufgaben betreffend die Öl-, Gas-, Chemie- und Strahlenwehr sowie betreffend die Bekämpfung biologischer Wirkstoffe und die Einsätze bei
+Unfällen auf Strassen, Bahnanlagen, Schiffen und in Tunneln. *
+4
+
+Er kann ihr durch Verordnung weitere Aufgaben im Fachbereich der Feuerwehr übertragen. Die Einzelheiten sind mittels Leistungsvereinbarung zu regeln. *
 Art. 45
 Rechtspflege
-1 Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 43 Absatz
+1
+Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 43 Absatz 2 kann beim Regierungsrat Beschwerde geführt
+werden. *
+2
 
-2 kann beim Regierungsrat Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
-2 Verfügungen der Gemeinde betreffend Feuerwehrdienstpflicht [Fassung vom 25. 3. 2002] ,
+Verfügungen der Gemeinde betreffend Feuerwehrdienstpflicht, Pflichtersatzabgabe, Einforderung von Einsatzkosten und Löschbeitrag unterliegen der Beschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter. *
+3
 
-Pflichtersatzabgabe, Einforderung von Einsatzkosten und Löschbeitrag unterliegen der Beschwerde
-[Fassung vom 29. 10. 2008] an die Regierungsstatthalterin oder den Regierungsstatthalter.
-3 Verfügungen, welche die Gebäudeversicherung im Rahmen von Aufgaben erlässt, die ihr gestützt auf
+Verfügungen, welche die Gebäudeversicherung im Rahmen von Aufgaben erlässt, die ihr gestützt auf Artikel 44 Absätze 3 und 4 übertragen worden sind,
+unterliegen der Beschwerde an die sachlich zuständige Direktion. *
+4
 
-Artikel 44 Absätze 3 und 4 übertragen worden sind, unterliegen der Beschwerde an die sachlich
-zuständige Direktion. [Fassung vom 9. 6. 2010]
-4 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG [Fassung vom 29. 10. 2008] .
+Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG. *
 
-5. Ausführungsbestimmungen
+871.11
+
+12
+
+4.5 Ausführungsbestimmungen
 Art. 46
-1 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-2 Er kann technische Normen anerkannter Organisationen ganz oder teilweise verbindlich erklären.
+1
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+2
 
-V. Strafen
+Er kann technische Normen anerkannter Organisationen ganz oder teilweise
+verbindlich erklären.
+
+5 Strafen
 Art. 47
 Strafbestimmungen
-
-1 Mit Busse von 20 bis 20 000 Franken wird bestraft, wer
-
+1
+Mit Busse von 20 bis 20'000 Franken wird bestraft, wer
 a
 
 unbefugt eine Handlung vornimmt, die nach diesem Gesetz bewilligungspflichtig ist,
-
 b
-
 eine Bewilligung überschreitet,
-
 c
-
 rechtskräftigen Verfügungen nicht nachkommt oder
-
-d
-
-Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb [Fassung vom 25. 3. 2002] mit sich bringt,
+d * Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb mit sich bringt,
 nicht erfüllt.
+2
+In schweren Fällen kann auf Busse bis zu 50'000 Franken erkannt werden. *
+3
 
-2 In schweren Fällen kann auf Busse bis zu 50 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
-3 In besonders leichten Fällen kann von Strafe abgesehen werden.
+In besonders leichten Fällen kann von Strafe abgesehen werden.
 
 Art. 48
 Widerhandlung in Geschäftsbetrieben
-1 Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder
+1
+Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder
+einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Gebühren und Kosten.
+2
 
-Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Gebühren und Kosten.
-2 Im Strafverfahren stehen ihr die Rechte einer Partei zu.
+Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 
 Art. 49
 Strafverfolgung
-1 Die Strafverfolgung obliegt den ordentlichen Strafverfolgungsbehörden.
-2 Die zuständige Gemeinde kann im Strafverfahren Parteirechte ausüben.
-3 Der zuständigen kantonalen Amtsstelle sowie der Gemeinde ist von allen gestützt auf die vorliegende
+1
+Die Strafverfolgung obliegt den ordentlichen Strafverfolgungsbehörden.
+2
 
-Gesetzgebung ausgefällten Strafurteilen Kenntnis zu geben.
+Die zuständige Gemeinde kann im Strafverfahren Parteirechte ausüben.
+
+3
+
+Der zuständigen kantonalen Amtsstelle sowie der Gemeinde ist von allen gestützt auf die vorliegende Gesetzgebung ausgefällten Strafurteilen Kenntnis zu
+geben.
 Art. 50
 Strafverfolgung durch die Gemeinde
-1 Widerhandlungen gegen Bestimmungen des Feuerwehrreglements [Fassung vom 25. 3. 2002] oder
+1
+Widerhandlungen gegen Bestimmungen des Feuerwehrreglements oder dessen Ausführungsvorschriften werden nach den Vorschriften des Gemeindegesetzes durch die Gemeinde verfolgt. *
 
-dessen Ausführungsvorschriften werden nach den Vorschriften des Gemeindegesetzes durch die
-Gemeinde verfolgt.
-2 Ausgefällte Bussen sind für Feuerwehrzwecke [Fassung vom 25. 3. 2002] zu verwenden.
+13
+2
 
-VI. Übergangs- und Schlussbestimmungen
+871.11
+
+Ausgefällte Bussen sind für Feuerwehrzwecke zu verwenden. *
+
+6 Übergangs- und Schlussbestimmungen
 Art. 51
 Anpassungen von Gemeindeerlassen
-Bestehende Wehrdienstreglemente sind diesem Gesetz spätestens innert zwei Jahren seit Inkrafttreten
-anzupassen.
+1
+Bestehende Wehrdienstreglemente sind diesem Gesetz spätestens innert
+zwei Jahren seit Inkrafttreten anzupassen.
 Art. 52
 Änderungen von Erlassen
+1
 Folgende Erlasse werden geändert:
-1. Gesetz vom 6. Juni 1971 über die Gebäudeversicherung [Aufgehoben durch G vom 9. 6. 2010 über
-die Gebäudeversicherung, BSG 873.11]:
-2. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21]:
+1.
+2.
+
+Gesetz vom 6. Juni 1971 über die Gebäudeversicherung1):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege 2):
+
 Art. 53
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Gesetz vom 6. Juli 1952 über die Wehrdienste
-2. Dekret vom 26. Mai 1953 über das Feuerwehrwesen und die Abwehr von Elementarschäden
-3. Dekret vom 13. November 1986 über die Feuerpolizei
+1.
+2.
+3.
+
+Gesetz vom 6. Juli 1952 über die Wehrdienste
+Dekret vom 26. Mai 1953 über das Feuerwehrwesen und die Abwehr von
+Elementarschäden
+Dekret vom 13. November 1986 über die Feuerpolizei
 
 Art. 54
 Inkrafttreten
+1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 Bern, 20. Januar 1994
+
 Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Vizestaatsschreiber: Krähenbühl
+
 RRB Nr. 2172 vom 29. Juni 1994:
 Inkraftsetzung auf den 1. Januar 1995
-Anhang
-20.1.1994 G
-BAG 94–68, in Kraft am 1. 1. 1995
-Änderungen
-7.6.2001 G
-BAG 01–91, in Kraft am 1. 1. 2002
-25.3.2002 G
-BAG 02–67, in Kraft am 1. 1. 2003
-24.6.2004 G
-Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
-14.12.2004 G
-über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
-28.3.2006 G
-über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2010
-10.4.2008 G
-über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
-29.10.2008 V
-BAG 08–123, in Kraft am 1. 1. 2009
-09.06.2010 G
-Gebäudeversicherungsgesetz, BAG 10–114 (Art. 62), in Kraft am 1. 1. 2011
+
+1)
+2)
+
+Aufgehoben durch G vom 9. 6. 2010 über die Gebäudeversicherung, BSG 873.11
+BSG 155.21
+
+871.11
+
+14
+
+Änderungstabelle - nach Beschluss
+Beschluss
+20.01.1994
+07.06.2001
+07.06.2001
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+
+Inkrafttreten
+01.01.1995
+01.01.2002
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+
+Element
+Erlass
+Titel 3.5
+Art. 34
+Erlasstitel
+Art. 4 Abs. 2, a
+Titel 3.1
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15
+Art. 16
+Art. 17 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Titel 3.2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 4
+Art. 22
+Art. 23
+Art. 24
+Titel 3.3
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 27
+Art. 28
+Art. 29
+Titel 3.4
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 33 Abs. 1
+Art. 39 Abs. 1
+Art. 40 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+94-68
+01-91
+01-91
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+
+15
+Beschluss
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+24.06.2004
+14.12.2004
+28.03.2006
+10.04.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+20.02.2013
+
+871.11
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2005
+01.01.2007
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+
+Element
+Art. 44 Abs. 4
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 47 Abs. 1, d
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 13 Abs. 2, d
+Art. 47 Abs. 2
+Art. 41 Abs. 1
+Art. 45 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 41 Abs. 3
+Art. 44 Abs. 3
+Art. 44 Abs. 4
+Art. 45 Abs. 3
+Art. 28 Abs. 2
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+04-100
+06-129
+08-134
+08-109
+08-123
+08-123
+08-123
+08-123
+08-123
+08-123
+08-123
+10-114
+10-114
+10-114
+10-114
+13-17
+
+871.11
+
+16
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 4 Abs. 2, a
+Titel 3.1
+Art. 13 Abs. 1
+Art. 13 Abs. 2, d
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15
+Art. 16
+Art. 17 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Titel 3.2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 4
+Art. 22
+Art. 23
+Art. 24
+Titel 3.3
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 27
+Art. 28
+Art. 28 Abs. 2
+Art. 29
+Titel 3.4
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 33 Abs. 1
+Titel 3.5
+Art. 34
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 39 Abs. 1
+Art. 40 Abs. 2
+
+Beschluss
+20.01.1994
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+24.06.2004
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+20.02.2013
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+07.06.2001
+07.06.2001
+29.10.2008
+29.10.2008
+25.03.2002
+25.03.2002
+
+Inkrafttreten
+01.01.1995
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2005
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2014
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2002
+01.01.2002
+01.01.2009
+01.01.2009
+01.01.2003
+01.01.2003
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+94-68
+02-67
+02-67
+02-67
+02-67
+04-100
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+13-17
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+02-67
+01-91
+01-91
+08-123
+08-123
+02-67
+02-67
+
+17
+Element
+Art. 41 Abs. 1
+Art. 41 Abs. 3
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44 Abs. 4
+Art. 44 Abs. 4
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 45 Abs. 3
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 47 Abs. 1, d
+Art. 47 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+
+871.11
+Beschluss
+28.03.2006
+09.06.2010
+29.10.2008
+29.10.2008
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+09.06.2010
+25.03.2002
+09.06.2010
+10.04.2008
+25.03.2002
+29.10.2008
+25.03.2002
+29.10.2008
+09.06.2010
+29.10.2008
+25.03.2002
+14.12.2004
+25.03.2002
+25.03.2002
+
+Inkrafttreten
+01.01.2010
+01.01.2011
+01.01.2009
+01.01.2009
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2009
+01.01.2003
+01.01.2009
+01.01.2003
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2003
+01.01.2007
+01.01.2003
+01.01.2003
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-134
+10-114
+08-123
+08-123
+02-67
+02-67
+02-67
+02-67
+10-114
+02-67
+10-114
+08-109
+02-67
+08-123
+02-67
+08-123
+10-114
+08-123
+02-67
+06-129
+02-67
+02-67
