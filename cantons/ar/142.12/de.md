@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.12"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/8797/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2435"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsgesetz; OrG)
-vom 29. November 2004 (Stand 1. Juni 2005)
+vom 29. November 2004 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf die Verfassung des Kantons Appenzell A.Rh. vom 30. April
@@ -53,8 +53,8 @@ Durch die kantonale Gesetzgebung können andere Organisationen des öffentlichen
 1)
 
 KV (bGS 111.1)
-
-903
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 903
 
 1
 
@@ -277,8 +277,8 @@ Der Landammann leitet die Verhandlungen des Regierungsrates.
 2
 
 Neben den Mitgliedern des Regierungsrates nimmt die Ratschreiberin oder
-der Ratschreiber mit beratender Stimme an den Verhandlungen teil und führt
-das Protokoll. Sie oder er hat das Recht, Anträge zu stellen.
+der Ratschreiber mit beratender Stimme an den Verhandlungen teil und
+führt das Protokoll. Sie oder er hat das Recht, Anträge zu stellen.
 3
 
 Der Regierungsrat kann verwaltungsinterne oder -externe Fachpersonen
@@ -388,7 +388,8 @@ e)
 
 für eine optimale Zusammenarbeit innerhalb der kantonalen Verwaltung sorgt;
 die Verhandlungen des Regierungsrates vorbereitet;
-darüber wacht, dass die Aufsicht des Regierungsrates über die Kantonsverwaltung zweckmässig organisiert und ausgeübt wird;
+darüber wacht, dass die Aufsicht des Regierungsrates über die
+Kantonsverwaltung zweckmässig organisiert und ausgeübt wird;
 in strittigen Fragen schlichtet.
 
 2
@@ -694,7 +695,9 @@ Kantonskanzlei
 1
 
 Die Kantonskanzlei ist die allgemeine Stabsstelle des Regierungsrates und
-des Kantonsrates. Sie erfüllt namentlich Aufgaben auf dem Gebiete der politischen Planung, der politischen Rechte, der politischen, rechtlichen und administrativen Unterstützung von Regierungsrat und Kantonsrat, der Publikation von Amtsdruckschriften, der Information und der Archivierung. Der Regierungsrat kann der Kantonskanzlei weitere Aufgaben zuweisen.
+des Kantonsrates. Sie erfüllt namentlich Aufgaben auf dem Gebiete der politischen Planung, der politischen Rechte, der politischen, rechtlichen und
+administrativen Unterstützung von Regierungsrat und Kantonsrat, der Publikation von Amtsdruckschriften, der Information und der Archivierung. Der
+Regierungsrat kann der Kantonskanzlei weitere Aufgaben zuweisen.
 2
 
 Die Kantonskanzlei wird von der Ratschreiberin oder vom Ratschreiber geführt. Sie oder er hat insbesondere
@@ -720,46 +723,39 @@ Wahlen und Abstimmungen durchzuführen.
 Der Regierungsrat bezeichnet eine Stellvertreterin oder einen Stellvertreter. Sie oder er unterstützt und entlastet die Ratschreiberin oder den Ratschreiber in allen Funktionen und vertritt sie oder ihn im Verhinderungsfall.
 Art. 38
 1
-2
 
 Stabsstelle Controlling
 
 Die Stabsstelle Controlling dient der Dienstaufsicht des Regierungsrates.
+Sie nimmt in erster Linie Planungs- und Controllingfunktionen wahr. Daneben kann ihr der Regierungsrat dauernd oder befristet weitere Aufgaben
+übertragen. *
+2
 
-Sie wird von einer Leiterin oder einem Leiter geführt. Der Regierungsrat
-bestimmt eine Stellvertreterin oder einen Stellvertreter. Sie oder er unterstützt und entlastet die Leiterin oder den Leiter in allen Funktionen und vertritt sie oder ihn im Verhinderungsfall.
+…*
+
+3
+
+…*
+
+4
+
+…*
 
 12
 
 Ausserrhodische Gesetzessammlung
 
-142.12
-
-3
-
-Sie nimmt in erster Linie die Aufgaben gemäss Finanzhaushaltsgesetz1) sowie Planungs- und Controllerfunktionen wahr.
-4
-
-Daneben kann ihr der Regierungsrat dauernd oder befristet weitere Aufgaben übertragen, namentlich in folgenden Bereichen:
-a)
-b)
-c)
-d)
-e)
-
-Finanzausgleich zwischen dem Kanton und den Gemeinden;
-Finanzaufsicht des Kantons über die Gemeinden;
-Stiftungsaufsicht BVG und ZGB;
-Revisions- und Kontrollstellenmandate;
-Beratung von Verwaltungsstellen und unselbständigen Anstalten des
-Kantons und von Gemeinden.
-
 5
 
-Die Stabsstelle Controlling arbeitet mit der Finanzkontrolle in zweckmässiger Form zusammen.
+…*
+
 III. Departemente
 Art. 39
 1
+
+142.12
+
+(4.3.)
 
 Gliederung
 
@@ -775,9 +771,7 @@ e)
 
 f)
 
-1)
-
-(4.3.)
+g)
 
 Finanzen: Das Departement Finanzen erfüllt die ihm zugewiesenen
 Aufgaben in den Bereichen Finanz- und Steuerwesen, Personalwesen
@@ -789,16 +783,6 @@ Volks- und Landwirtschaft: Das Departement Volks- und Landwirtschaft erfüllt di
 Forstwirtschaft.
 Sicherheit und Justiz: Das Departement Sicherheit und Justiz erfüllt
 die ihm zugewiesenen Aufgaben in den Bereichen Polizei, Militär, Bevölkerungsschutz und Justiz.
-
-bGS 612.0
-
-13
-
-142.12
-g)
-
-Ausserrhodische Gesetzessammlung
-
 Inneres und Kultur: Das Departement Inneres und Kultur erfüllt die ihm
 zugewiesenen Aufgaben in den Bereichen Gemeinden, Asyl, Soziales,
 Sozialversicherung und Kultur.
@@ -819,8 +803,13 @@ Es wird von einer Departementssekretärin oder einem Departementssekretär gefü
 Zur Entlastung und Unterstützung sowie als Vertretung bei Abwesenheit
 können die Departementsvorsteherinnen oder Departementsvorsteher eine
 Stellvertreterin oder einen Stellvertreter bezeichnen.
+13
+
+142.12
 Art. 41
 1
+
+Ausserrhodische Gesetzessammlung
 
 b) Aufgaben
 
@@ -843,22 +832,16 @@ nach den Anordnungen der Departementsvorsteherin oder des Departementsvorstehers
 Den Departementssekretariaten können auch andere als Stabsaufgaben
 übertragen werden, und sie können zu diesem Zweck unterteilt werden.
 Art. 42
-1
 
 Organisationseinheiten
 a) Funktion
 
-Die Organisationseinheiten besorgen die Aufgaben, welche ihnen durch
-die Gesetzgebung oder Beschluss des Regierungsrates zugewiesen werden.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-Art. 43
 1
 
-142.12
+Die Organisationseinheiten besorgen die Aufgaben, welche ihnen durch
+die Gesetzgebung oder Beschluss des Regierungsrates zugewiesen werden.
+Art. 43
+1
 
 b) Führung
 
@@ -870,13 +853,19 @@ Zur Entlastung und Unterstützung sowie als Vertretung bei Abwesenheit
 können die Departementsvorsteherin oder der Departementsvorsteher eine
 Stellvertreterin oder einen Stellvertreter bezeichnen.
 Art. 44
+1
 
 Verantwortlichkeit
 
-1
-
 Die Leiterinnen und Leiter der Departementssekretariate und Organisationseinheiten sind gegenüber ihren Vorgesetzen für die Führung ihres Bereichs sowie die Erfüllung der zugewiesenen Aufgaben verantwortlich.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 45
+
+142.12
 
 Unterschriftsberechtigung
 
@@ -906,13 +895,7 @@ Departementssekretärinnen und Departementssekretäre.
 2
 
 Die DSK steht unter der Leitung der Ratschreiberin oder des Ratschreibers.
-
-15
-
-142.12
 3
-
-Ausserrhodische Gesetzessammlung
 
 Sie hat insbesondere folgende Aufgaben:
 
@@ -923,10 +906,17 @@ d)
 e)
 
 Mithilfe bei der Planung und Koordination der Regierungs-, Verwaltungs- und Kantonsratstätigkeit;
-Informationsforum für Projekte, welche die kantonale Verwaltung betreffen;
+Informationsforum für Projekte, welche die kantonale Verwaltung
+betreffen;
 gegenseitiger Informationsaustausch;
 allgemeine Fragen der Koordination;
 allenfalls Festlegung einer einheitlichen Position in Sachfragen.
+
+15
+
+142.12
+
+Ausserrhodische Gesetzessammlung
 
 5. Abschnitt: Verschiedene Bestimmungen
 Art. 47
@@ -937,10 +927,12 @@ Amtsgeheimnis
 
 1
 
-Die Mitglieder des Regierungsrates und der Kommissionen sowie die kantonalen Angestellten und Dritte, die zur Aufgabenerfüllung beigezogen oder
-denen eine Aufgabe übertragen worden ist, sind in amtlichen Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim sind,
-zur Verschwiegenheit verpflichtet. Das Amtsgeheimnis ist auch nach dem
-Ausscheiden aus dem Amt, einer Kommission oder Beendigung des Angestelltenverhältnisses oder des Auftrags zu wahren.
+Die Mitglieder des Regierungsrates und der Kommissionen sowie die
+kantonalen Angestellten und Dritte, die zur Aufgabenerfüllung beigezogen
+oder denen eine Aufgabe übertragen worden ist, sind in amtlichen Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim
+sind, zur Verschwiegenheit verpflichtet. Das Amtsgeheimnis ist auch nach
+dem Ausscheiden aus dem Amt, einer Kommission oder Beendigung des
+Angestelltenverhältnisses oder des Auftrags zu wahren.
 Art. 48
 
 Ausstand
@@ -958,18 +950,7 @@ Beratung, nicht aber bei der Beschlussfassung mitwirken.
 Die Mitglieder des Regierungsrates haben sich bei der Behandlung von
 Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von
 Amtes wegen angehören, nicht in den Ausstand zu begeben.
-
-1)
-
-16
-
-VRPG (bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 49
-
-142.12
 
 Annahme von Geschenken
 
@@ -983,6 +964,17 @@ Beizug von Fachpersonen
 1
 
 Der Regierungsrat und die kantonale Verwaltung, die DSK sowie die Kommissionen können verwaltungsinterne oder -externe Fachpersonen beiziehen.
+
+1)
+
+16
+
+VRPG (bGS 143.1)
+
+Ausserrhodische Gesetzessammlung
+
+142.12
+
 2
 
 Ist der Beizug mit Kosten verbunden, ist vorgängig das Einverständnis des
@@ -1021,12 +1013,6 @@ In der Ausserrhodischen Gesetzessammlung werden unter Vorbehalt von
 Abs. 2 folgende begriffliche Änderungen vorgenommen:
 a)
 b)
-
-Departement ersetzt Direktion;
-Departement Finanzen ersetzt Finanzdirektion;
-17
-
-142.12
 c)
 d)
 e)
@@ -1034,8 +1020,8 @@ f)
 g)
 h)
 
-Ausserrhodische Gesetzessammlung
-
+Departement ersetzt Direktion;
+Departement Finanzen ersetzt Finanzdirektion;
 Departement Bildung ersetzt Erziehungsdirektion;
 Departement Gesundheit ersetzt Gesundheitsdirektion resp. Sanitätsdirektion;
 Departement Bau und Umwelt ersetzt Baudirektion resp. Umweltschutz- und Energiedirektion;
@@ -1044,9 +1030,15 @@ Departement Sicherheit und Justiz ersetzt Sicherheitsdirektion resp.
 Polizeidirektion resp. Militärdirektion resp. Justizdirektion;
 Departement Inneres und Kultur ersetzt Direktion des Innern resp. Gemeindedirektion resp. Kulturdirektion.
 
+17
+
+142.12
+
+Ausserrhodische Gesetzessammlung
+
 2
 
-Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches1)
+Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches 1)
 wird wie folgt geändert:
 Die Änderung wurde im betreffenden Erlass eingefügt.
 3
@@ -1093,3 +1085,87 @@ Februar 2005)
 3)
 
 18
+
+Ausserrhodische Gesetzessammlung
+
+142.12
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+
+19
+
+142.12
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+
+20
+
+Beschluss
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
+1224 / 2012, S. 704
