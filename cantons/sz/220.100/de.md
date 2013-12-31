@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.100"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/84960/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17220"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Die zur Rechtsetzung zuständigen Behörden des Kantons, der Bezirke und der
 Gemeinden sind befugt, auf Widerhandlungen gegen ihre Erlasse Busse anzudrohen.
 §24
 
-2. Anwendung der allgemeinen Bestimmmungen des StGB
+2. Anwendung der allgemeinen Bestimmungen des StGB
 
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches (Art. 1
 bis 110) sowie das Jugendstrafgesetz gelten auch für das dem Kanton vorbehaltene Strafrecht, soweit dieses nicht eine abweichende Regelung vorsieht.
@@ -53,7 +53,7 @@ hat und es unterlässt, dies sofort einer Polizeibehörde anzuzeigen, wird mit
 Busse bestraft.
 §78
 §89
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 1
 
@@ -108,7 +108,8 @@ wird mit Busse bestraft.
 c) Beunruhigung der Bevölkerung, falscher Alarm
 
 Wer durch falsche Nachrichten oder falschen Alarm Angst und Schrecken verbreitet,
-wer vorsätzlich durch falsche Meldung Behörden, Beamte oder Organe der öffentlichen oder gemeinnützigen Dienste (wie Polizei, Feuerwehr, Rettungsstationen, Ärzte, Hebammen oder Geistliche) alarmiert,
+wer vorsätzlich durch falsche Meldung Behörden, Beamte oder Organe der
+öffentlichen oder gemeinnützigen Dienste (wie Polizei, Feuerwehr, Rettungsstationen, Ärzte, Hebammen oder Geistliche) alarmiert,
 wird mit Busse bestraft.
 § 20 21
 
@@ -123,6 +124,7 @@ Verhalten nicht nach einer anderen Norm strafbar ist, mit Busse bestraft.
 b) Andere Verunreinigungen
 
 1
+
 Wer innerhalb bewohnter Gebiete seine Notdurft ausserhalb sanitärer Einrichtungen verrichtet, wird mit Busse bestraft.
 2
 Wer unbefugt Gebäude und Anlagen verunreinigt oder verunstaltet und sie
@@ -130,7 +132,6 @@ dadurch in ihrem Aussehen oder dem bestimmungsgemässen Gebrauch beeinträchtigt
 mit Busse bestraft.
 3
 Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt, wird mit Busse bestraft.
-
 § 22 23
 § 23 24
 
@@ -138,8 +139,8 @@ Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial
 a) Unerlaubte Selbsthilfe
 
 Wer unter Umgehung amtlicher Hilfe widerrechtlich eigenmächtige Handlungen
-vornimmt, um ein wirkliches oder vermeintliches Recht geltend zu machen, wird
-mit Busse bestraft.
+vornimmt, um ein wirkliches oder vermeintliches Recht geltend zu machen,
+wird mit Busse bestraft.
 § 24 25
 
 b) Beschädigungen von Bekanntmachungen
@@ -149,19 +150,16 @@ Wer öffentlich angeschlagene amtliche Bekanntmachungen vorsätzlich wegnimmt, a
 
 c) Titelanmassung und unbefugte Berufsausübung
 
-Wer sich ohne Berechtigung als Inhaber eines akademischen Grades bezeichnet,
-oder wer den akademischen Grad einer Anstalt führt, deren Grade denen der
-schweizerischen Hochschulen nicht gleichwertig sind,
-SRSZ 1.2.2010
+Wer sich ohne Berechtigung als Inhaber eines akademischen Grades bezeichnet, oder wer den akademischen Grad einer Anstalt führt, deren Grade denen
+der schweizerischen Hochschulen nicht gleichwertig sind,
+SRSZ 1.1.2015
 
 3
 
 220.100
-wer ohne Berechtigung sich öffentlich als Inhaber eines Diploms über genossene
-Ausbildung oder besondere Befähigung ausgibt,
-wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein
-Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse
-überschreitet,
+wer ohne Berechtigung sich öffentlich als Inhaber eines Diploms über genossene Ausbildung oder besondere Befähigung ausgibt,
+wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder
+ein Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
 wird mit Busse bestraft.
 § 26 27
 
@@ -198,100 +196,166 @@ Kanton Schwyz, vom 21. Juli 1941, 31
 
 3. Kompetenzdelegation
 
-Der Kantonsrat ist im Sinne des § 31 Abs. 1 der Kantonsverfassung befugt:
-a) die Vorschriften dieses Gesetzes abzuändern.
-2
 Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches und dieses Gesetzes erforderlichen Vollzugsvorschriften.
+§ 32 34
 1
 
+4. Referendum, Publikation, Inkrafttreten
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Es bedarf der Genehmigung des Bundesrates.35
 4
 
 220.100
-§ 32
-
-4. Genehmigung und Inkraftsetzung
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet. Es bedarf der Genehmigung des Bundesrates.34
 2
+
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt der Inkraftsetzung.35
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.36
 1
 
-1
-GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e) und vom 18. Februar 2009 (KOBV, GS 22-60a).
+GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e), vom 18. Februar 2009 (KOBV, GS 22-60a), vom 25. September 2013
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80aa) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 5. März 1972 mit 7311 Ja gegen 4657 Nein (Abl
 1972 265).
 3
 Fassung vom 15. Februar 2006.
 4
-Fassung vom 15. Februar 2006.
-5
-Aufgehoben am 25. März 1992.
-6
-Aufgehoben am 25. März 1992.
-7
-Fassung vom 15. Februar 2006.
-8
-Aufgehoben am 25. März 1992.
-9
-Aufgehoben am 25. März 1992.
-10
-Aufgehoben am 25. März 1992.
-11
-Fassung vom 15. Februar 2006.
-12
-Aufgehoben am 25. März 1992.
-13
-Aufgehoben am 25. März 1992.
-14
-Aufgehoben am 25. März 1992.
-15
-Fassung vom 15. Februar 2006.
-16
-Aufgehoben am 25. März 1992.
-17
-Fassung vom 25. März 1992.
-18
-Neu eingefügt am 18. Februar 2009.
-19
-Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
-20
-Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
-21
-Neu eingefügt am 18. Februar 2009.
-22
-Neu eingefügt am 18. Februar 2009.
-23
-Aufgehoben am 25. März 1992.
-24
-Fassung vom 15. Februar 2006.
-25
-Fassung vom 15. Februar 2006.
-26
-Fassung vom 15. Februar 2006.
-27
-Fassung vom 15. Februar 2006.
-28
-Fassung vom 25. März 1992.
-29
-Fassung vom 15. Februar 2006.
-30
-Buchstabe b aufgehoben am 25. März 1992.
-31
-GS 12-204.
-32
-Aufgehoben am 25. März 1992.
-33
-Abs. 1 Bst. b aufgehoben am 25. März 1992.
-34
-Vom Bundesrat am 26. September 1972 genehmigt.
-35
-Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992
-am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)
-und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
 
-SRSZ 1.2.2010
+Fassung vom 15. Februar 2006.
+
+5
+
+Aufgehoben am 25. März 1992.
+
+6
+
+Aufgehoben am 25. März 1992.
+
+7
+
+Fassung vom 15. Februar 2006.
+
+8
+
+Aufgehoben am 25. März 1992.
+
+9
+
+Aufgehoben am 25. März 1992.
+
+10
+
+Aufgehoben am 25. März 1992.
+
+11
+
+Fassung vom 15. Februar 2006.
+
+12
+
+Aufgehoben am 25. März 1992.
+
+13
+
+Aufgehoben am 25. März 1992.
+
+14
+
+Aufgehoben am 25. März 1992.
+
+15
+
+Fassung vom 15. Februar 2006.
+
+16
+
+Aufgehoben am 25. März 1992.
+
+17
+
+Fassung vom 25. März 1992.
+
+18
+
+Neu eingefügt am 18. Februar 2009.
+
+19
+
+Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
+
+20
+
+Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
+
+21
+
+Neu eingefügt am 18. Februar 2009.
+
+22
+
+Neu eingefügt am 18. Februar 2009.
+
+23
+
+Aufgehoben am 25. März 1992.
+
+24
+
+Fassung vom 15. Februar 2006.
+
+25
+
+Fassung vom 15. Februar 2006.
+
+26
+
+Fassung vom 15. Februar 2006.
+
+27
+
+Fassung vom 15. Februar 2006.
+
+28
+
+Fassung vom 25. März 1992.
+
+29
+
+Fassung vom 15. Februar 2006.
+
+30
+
+Buchstabe b aufgehoben am 25. März 1992.
+
+31
+
+GS 12-204.
+
+32
+
+Aufgehoben am 25. März 1992.
+
+33
+
+Abs. 1 aufgehoben am 25. September 2013.
+
+34
+
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+
+35
+
+Vom Bundesrat am 26. September 1972 genehmigt.
+
+36
+
+Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am
+1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom
+18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 25. September 2013 am
+1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
+SRSZ 1.1.2015
 
 5
