@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.300"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85870/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17465"
 format: "pdf-layout"
 ---
@@ -205,7 +205,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 ###### § 21 1. Verfahrensrecht
 
-<sup>1</sup> Soweit Bundesrecht und dieses Gesetz nichts anderes bestimmen, findet auf das Verfahren die Verordnung über die Verwaltungsrechtspflege[^10] Anwendung.
+<sup>1</sup> Soweit Bundesrecht und dieses Gesetz nichts anderes bestimmen, findet auf das Verfahren das Verwaltungsrechtspflegegesetz[^10] Anwendung.
 
 <sup>2</sup> Der Regierungsrat regelt die Zuständigkeit und das Schlichtungsverfahren bei Streitigkeiten zwischen invaliden Personen und Institutionen.
 
@@ -236,17 +236,13 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 <sup>2</sup> Das zuständige Amt kann von diesen Einrichtungen ergänzende Unterlagen verlangen.
 
-###### § 25 2. Abänderungen dieses Gesetzes
-
-<sup>1</sup> Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts, insbesondere bei Änderungen der Pflegefinanzierung, anzupassen.
-
-<sup>2</sup> Dabei ist er befugt, den Wechsel von der Objekt- zur Subjektfinanzierung vorzunehmen.
+###### § 25[^11]
 
 ###### § 26 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^11] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^12] wird aufgehoben.
 
-<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^12] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^13] wird wie folgt geändert:
 
 § 12 Abs. 2 (neu)
 
@@ -262,15 +258,15 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremdung eines Heims die Beiträge der öffentlichen Hand durch den Beitragsempfänger zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentfremdeten Benützung.
 
-###### § 27 4. Volksabstimmung, Vollzug, Inkrafttreten
+###### § 27[^14] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-[^1]: GS 21-124 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b).
+[^1]: GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 20 537 Ja gegen 9004 Nein (Abl 2007 1088).
 [^3]: Art. 13 Abs. 1 Bst. b der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (SR 211.222.338).
 [^4]: Art. 13 Abs. 1 Bst. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (SR 211.222.338).
@@ -280,6 +276,8 @@ Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremd
 [^8]: Bundesgesetz über den Versicherungsvertrag vom 2. April 1908, SR 221.229.1.
 [^9]: SR 831.30.
 [^10]: SRSZ 234.110.
-[^11]: SRSZ 362.400; GS 17-240.
-[^12]: SRSZ 380.100.
-[^13]: 1. Januar 2008 (Abl 2007 2051). Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
+[^11]: Aufgehoben am 25. September 2013.
+[^12]: SRSZ 362.400; GS 17-240.
+[^13]: SRSZ 380.100.
+[^14]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^15]: 1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
