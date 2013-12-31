@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "443.210"
-title: "Kantonale Verordnung zum Bundesgesetz über Fuss- und Wanderwege"
+title: "Kantonales Fuss- und Wanderweggesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81858/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16606"
 format: "pdf-layout"
 ---
 
-# Kantonale Verordnung zum Bundesgesetz über Fuss- und Wanderwege[^1]
+# Kantonales Fuss- und Wanderweggesetz (KFWG)[^1]
 
 (Vom 18. Mai 2004)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Bst. e der Kantonsverfassung,[^2] in Ausführung des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,15 +23,15 @@ beschliesst:
 
 ###### § 1 1. Geltungsbereich
 
-<sup>1</sup> Diese Verordnung vollzieht die Bundesgesetzgebung über Fuss- und Wanderwege.[^4] Sie regelt die Zuständigkeiten, das Verfahren und die Finanzierung für Planung, Bau, rechtliche Sicherung, Unterhalt und Markierung des öffentlichen Fuss- und Wanderwegnetzes.
+<sup>1</sup> Dieses Gesetz vollzieht die Bundesgesetzgebung über Fuss- und Wanderwege.[^3] Sie regelt die Zuständigkeiten, das Verfahren und die Finanzierung für Planung, Bau, rechtliche Sicherung, Unterhalt und Markierung des öffentlichen Fuss- und Wanderwegnetzes.
 
-<sup>2</sup> Der Verordnung unterstehen nur jene öffentlichen Fuss- und Wanderwege, die im kantonalen Wanderwegplan und in den Fuss- und Wanderwegplänen der Gemeinden aufgeführt sind.
+<sup>2</sup> Diesem Gesetz unterstehen nur jene öffentlichen Fuss- und Wanderwege, die im kantonalen Wanderwegplan und in den Fuss- und Wanderwegplänen der Gemeinden aufgeführt sind.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen der Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht,[^5] der Strassenverordnung[^6] und des Planungs- und Baugesetzes.[^7]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über die öffentlichen Wege mit privater Unterhaltspflicht[^4], des Strassengesetzes[^5] und des Planungs- und Baugesetzes.[^6]
 
 ###### § 2 2. Aufgabenerfüllung
 
-<sup>1</sup> Kanton und Gemeinden können Aufgaben oder Leistungen gemäss dieser Verordnung durch geeignete Dritte erbringen lassen.
+<sup>1</sup> Kanton und Gemeinden können Aufgaben oder Leistungen gemäss diesem Gesetz durch geeignete Dritte erbringen lassen.
 
 <sup>2</sup> Werden die Aufgaben einem Dritten übertragen, so sind in einer Leistungsvereinbarung mindestens dessen Aufgaben und die Beitragsleistungen des Gemeinwesens festzulegen.
 
@@ -81,13 +81,13 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann der Stiftung „Weg der Schweiz“ für den Weg der Schweiz im Rahmen des Voranschlages pauschale Beiträge gewähren.
 
-###### § 8[^8] 3. Verbindungswanderwege – a) Zuständigkeit und Finanzierung
+###### § 8[^7] 3. Verbindungswanderwege – a) Zuständigkeit und Finanzierung
 
 <sup>1</sup> Die Gemeinden sind für die Verbindungswanderwege verantwortlich.
 
 <sup>2</sup> Der Kanton richtet den Gemeinden an Verbindungswanderwege Kantonsbeiträge aus.
 
-###### § 9[^9] b) Beitragsverfahren
+###### § 9[^8] b) Beitragsverfahren
 
 <sup>1</sup> Der jährliche Kredit für die Kantonsbeiträge wird mit dem Voranschlag bewilligt.
 
@@ -103,7 +103,7 @@ beschliesst:
 
 <sup>2</sup> Dieses Wegnetz umfasst mindestens die Verbindungswanderwege. Zudem können nach Bedarf aufgenommen werden:
 
-- a) wichtige öffentliche Fusswege gemäss § 1 der Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht;
+- a) wichtige öffentliche Fusswege gemäss § 1 des Gesetzes über die öffentlichen Wege mit privater Unterhaltspflicht;
 - b) notwendige Fussgängerverbindungen im Siedlungsgebiet, die nicht ausschliesslich privatem Gebrauch dienen.
 
 <sup>3</sup> Mit der Genehmigung durch den Regierungsrat wird der Fuss- und Wanderwegplan behördenverbindlich. Der Regierungsrat überprüft den Plan auf Übereinstimmung mit kantonalen Plänen und es steht ihm die Rechts- und Ermessenskontrolle zu.
@@ -161,41 +161,41 @@ Die Gemeinden finanzieren Planung, Bau, rechtliche Sicherung, Unterhalt und Mark
 
 <sup>1</sup> Das Bewilligungsverfahren für den Bau oder die Änderung von Wegen richtet sich nach der Planungs- und Baugesetzgebung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren für den Erlass von Verfügungen nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege.[^10]
+<sup>2</sup> Im Übrigen richtet sich das Verfahren für den Erlass von Verfügungen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.[^9]
 
 # V. Schluss- und Übergangsbestimmungen
 
 ###### § 19 1. Frist für den Erlass der kommunalen Fuss- und Wanderwegpläne
 
-Die Gemeinderäte erlassen ihre Fuss- und Wanderwegpläne (§ 10 Abs. 2) innert zwei Jahren seit Inkrafttreten dieser Verordnung.
+Die Gemeinderäte erlassen ihre Fuss- und Wanderwegpläne (§ 10 Abs. 2) innert zwei Jahren seit Inkrafttreten dieses Erlasses.
 
 ###### § 20 2. Ausnahme von der Ersatzpflicht
 
-<sup>1</sup> Über den Ersatz von Wanderwegen oder Wanderwegabschnitten, die zum Zeitpunkt des Inkrafttretens dieser Verordnung auf befestigten Abschnitten verlaufen, wird im Planungsverfahren entschieden.
+<sup>1</sup> Über den Ersatz von Wanderwegen oder Wanderwegabschnitten, die zum Zeitpunkt des Inkrafttretens dieses Erlasses auf befestigten Abschnitten verlaufen, wird im Planungsverfahren entschieden.
 
 <sup>2</sup> Bestehende befestigte Wege sind von einer Rückführung und Ersatzpflicht ausgenommen.
 
 ###### § 21 3. Übergangsrecht
 
-<sup>1</sup> Kantonsbeiträge an Fuss- und Wanderwege gemäss § 66 der Strassenverordnung werden ausgerichtet, sofern sie vor Inkrafttreten dieser Verordnung rechtskräftig zugesichert worden sind, und das Vorhaben innert zwei Jahren nach Inkrafttreten dieser Verordnung ausgeführt und abgerechnet wird.
+<sup>1</sup> Kantonsbeiträge an Fuss- und Wanderwege gemäss § 66 des Strassengesetzes werden ausgerichtet, sofern sie vor Inkrafttreten dieses Erlasses rechtskräftig zugesichert worden sind, und das Vorhaben innert zwei Jahren nach Inkrafttreten dieses Erlasses ausgeführt und abgerechnet wird.
 
-<sup>2</sup> § 15 Abs. 1 Bst. a gilt für neue Wege, die nach Inkrafttreten dieser Verordnung erstellt werden.
+<sup>2</sup> § 15 Abs. 1 Bst. a gilt für neue Wege, die nach Inkrafttreten dieses Erlasses erstellt werden.
 
 ###### § 22 4. Änderung eines Erlasses
 
-Das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^11] wird wie folgt geändert:
+Das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^10] wird wie folgt geändert:
 
 § 1 Bst. a [Jeder Grundeigentümer ist pflichtig, dem Kanton, den Bezirken und den Gemeinden für nachstehende Zwecke den erforderlichen Grund und Boden, sowie Gebäude und Bäume abzutreten:]
 
 - a) zur Anlegung neuer oder zur Korrektion und Verbreiterung schon bestehender Strassen und öffentlicher Wege;
 
-###### § 23 5. Inkrafttreten
+###### § 23[^11] 5. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
 # Anhang
 
@@ -210,15 +210,15 @@ Als Hauptwanderwege im Sinne von § 6 gelten:
 | 6 | Innerthal - Euthal - Alpthal - Sattel und Euthal - Unteriberg - Oberiberg – Illgau - Muotathal |
 | 7 | Wollerau - Rothenthurm - Sattel - Steinen |
 
-[^1]: Abl 2004 906.
-[^2]: SRSZ 100.000.
-[^3]: SR 704.
-[^4]: FWG, SR 704; FWV, SR 704.1.
-[^5]: SRSZ 443.110.
-[^6]: SRSZ 442.110.
-[^7]: SRSZ 400.100.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl 2004 906 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 704.
+[^3]: FWG, SR 704; FWV, SR 704.1.
+[^4]: SRSZ 443.110.
+[^5]: SRSZ 442.110.
+[^6]: SRSZ 400.100.
+[^7]: Auf den 1. Januar 2007 in Kraft gesetzt.
 [^8]: Auf den 1. Januar 2007 in Kraft gesetzt.
-[^9]: Auf den 1. Januar 2007 in Kraft gesetzt.
-[^10]: SRSZ 234.110.
-[^11]: SRSZ 470.100.
-[^12]: Mit Ausnahme der §§ 8 und 9 am 1. Januar 2005 in Kraft getreten; §§ 8 und 9 treten am 1. Januar 2007 in Kraft (Abl 2004 2195).
+[^9]: SRSZ 234.110.
+[^10]: SRSZ 470.100.
+[^11]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: Mit Ausnahme der §§ 8 und 9 am 1. Januar 2005 in Kraft getreten; §§ 8 und 9 treten am 1. Januar 2007 in Kraft (Abl 2004 2195); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
