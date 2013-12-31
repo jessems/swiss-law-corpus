@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordonnance du 24 octobre 2007 sur l'intégration des étrangers (OIE)"
 short: "OIE"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’intégration des étrangers
 142.205
 
 (OIE)
-du 24 octobre 2007 (Etat le 1er avril 2013)
+du 24 octobre 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, 58, al. 5 et 87, al. 1, let. a, de la loi fédérale du
@@ -154,7 +154,7 @@ d’une cohabitation sans heurts.
 
 RS 142.201
 
-Intégration des étrangers
+Intégration des étrangers. O
 
 Art. 6
 
@@ -280,65 +280,28 @@ l’intégration, notamment l’orientation professionnelle et de carrière.
 convention d’intégration sont informés par les autorités compétentes des offres de
 cours adéquates.
 
-Chapitre 4
-Contributions financières en faveur de la promotion de l’intégration
-Section 1
-Contributions financières selon la LEtr
-Art. 11
-1 L’ODM
-
-Octroi de contributions
-
-peut verser des contributions financières selon l’art. 55 LEtr, dans la
-limite des crédits accordés, en vue d’encourager la mise en œuvre de projets et de
-programmes cantonaux.
-
 4
 
-Intégration des étrangers
+Intégration des étrangers. O
 
 142.205
 
-2 Les contributions financières aux programmes cantonaux sont convenues dans un
+Chapitre 4
+Contributions financières en faveur de la promotion de l’intégration
+Section 1
+Dispositions générales5
+Art. 116
 
-contrat passé entre l’ODM et les cantons. Ce contrat prévoit notamment la conception et les objectifs du programme, ainsi que des indicateurs permettant d’évaluer le
-degré de réalisation des objectifs.
-3 Les cantons décident, dans le cadre des programmes cantonaux, de l’octroi de
+Octroi de contributions
 
-contributions financières à des projets individuels.
-4 Les projets au sens de l’al. 1 sont notamment des projets d’importance nationale,
-
-des projets pilotes (art. 13, al. 1, let. d) et des études scientifiques.
-Art. 12
-
-Bénéficiaires
-
-1 Les contributions financières versées en faveur de mesures d’intégration visées à
-
-l’art. 55 LEtr, peuvent être utilisées en vue d’encourager l’intégration:
-a.
-
-des étrangers titulaires d’une autorisation de séjour (art. 33 LEtr) ou d’une
-autorisation d’établissement (art. 34 LEtr);
-
-b.
-
-des réfugiés reconnus;
-
-c.
-
-des personnes admises à titre provisoire (art. 83 LEtr);
-
-d.
-
-des étrangers titulaires d’une autorisation de séjour de courte durée
-(art. 32 LEtr) qui exercent une activité d’encadrement ou d’enseignement
-(art. 7) et qui participent ou sont tenus de participer à des mesures d’intégration.
-
+L’ODM verse des contributions financières selon l’art. 55, al. 2 et 3, LEtr, dans la
+limite des crédits accordés. Le montant des contributions est fixé conformément aux
+art. 17b et 18.
+Art. 127
 Art. 13
 
 Domaines
-(art. 55, al. 3, LEtr)
+(art. 55, al. 3 et 5, LEtr)8
 
 1 Des contributions financières peuvent être accordées en particulier pour:
 
@@ -365,23 +328,7 @@ entre les services responsables des questions d’intégration et des tiers.
 2 Le Département fédéral de justice et police (DFJP) peut désigner des domaines
 
 supplémentaires.
-Art. 14
-
-Points forts
-
-1 Le DFJP, sur proposition de l’ODM, édicte un programme des points forts (ordre
-
-des priorités). Ce dernier est élaboré par l’ODM avec la participation de la commission.
-
-5
-
-142.205
-
-Migration
-
-2 Si le nombre de demandes présentées ou prévisibles excède les ressources disponi-
-
-bles, les requêtes sont évaluées sur la base du programme des points forts.
+Art. 149
 Art. 15
 
 Dépôt et examen des demandes
@@ -389,26 +336,32 @@ Dépôt et examen des demandes
 1 Les demandes de contributions financières (art. 11) doivent être déposées, en règle
 
 générale, à l’ODM.
-2 Le programme des points forts précise quelles demandes sont adressées à la com-
-
-mission et examinées par elle. Sont concernés notamment les projets pilotes
-d’importance nationale qui, en règle générale, sont proposés et réalisés par des
-organisations non gouvernementales. La commission transmet à l’ODM, pour décision, ces demandes accompagnées de son avis.
-3 L’ODM peut, d’entente avec les autorités
-
-cantonales compétentes, habiliter le
-service cantonal chargé des contacts avec l’ODM pour les questions d’intégration
-(art. 9) à accepter des projets (art. 11, al. 1) et à les transmettre à l’ODM avec une
-recommandation.
-
+2 et 3 …10
 4 L’ODM édicte des directives sur la procédure de demande.
+5
+6
+7
+8
+9
+10
 
-Art. 16
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er janv. 2014 (RO 2013 5351).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er janv. 2014 (RO 2013 5351).
+Abrogés par le ch. I de l’O du 13 déc. 2013, avec effet au 1er janv. 2014 (RO 2013 5351).
 
-Avis de la commission
-(art. 58, al. 4, LEtr)
+5
 
-La commission transmet à l’ODM, pour décision, son avis sur les demandes déposées.
+142.205
+
+Migration
+
+Art. 1611
 Art. 17
 
 Décision et modalités de versement
@@ -416,56 +369,188 @@ Décision et modalités de versement
 Dans les limites des crédits autorisés, l’ODM décide de l’octroi de contributions
 financières; il édicte des directives sur les modalités de versement.
 
-Section 2
-Subventions pour l’intégration des personnes admises à titre provisoire
-et des réfugiés
-Art. 18
+Section 1a12 Programmes d’intégration cantonaux
+Art. 17a
 
-Forfait d’intégration
-(art. 87 LEtr et art. 88 LAsi)
+Programmes d’intégration cantonaux
+(art. 55, al. 2 et 3, LEtr)
 
-1 La Confédération verse aux cantons, trimestriellement, un forfait d’intégration
+1 Les objectifs stratégiques convenus par la Confédération et les cantons en matière
 
-unique de 6000 francs par réfugié reconnu et par personne admise à titre provisoire.
-Affecté à un projet précis, ce forfait sert notamment à encourager l’intégration
-professionnelle et l’acquisition d’une langue officielle.
-2 …5
+d’encouragement de l’intégration sont mis en œuvre au moyen de programmes
+d’intégration cantonaux.
+2 L’ODM octroie les contributions financières destinées à la mise en œuvre des
 
-5
+programmes d’intégration cantonaux sur la base d’une convention-programme au
+sens de l’art. 20a de la loi du 5 octobre 1990 sur les subventions13. A titre exceptionnel, les contributions financières peuvent aussi être prévues dans une convention
+de prestations ou octroyées par voie de décision.
+3 La convention-programme établit notamment les objectifs stratégiques du pro-
+
+gramme, la contribution fournie par la Confédération, ainsi que des indicateurs
+permettant d’évaluer le degré de réalisation des objectifs. Elle est renouvelée au plus
+tard après quatre ans.
+4 Les communes doivent être associées à l’élaboration des programmes d’intégration
+
+cantonaux dans une juste mesure.
+5 Les cantons statuent, dans le cadre de leurs programmes d’intégration, sur l’octroi
+
+de contributions financières à des projets individuels.
+6 L’ODM collabore étroitement avec les cantons lors de la mise en œuvre des pro-
+
+grammes.
+Art. 17b
+
+Répartition et montant des contributions
+
+1 Le
+
+DFJP fixe, après consultation des cantons, la répartition des contributions
+financières en faveur des programmes d’intégration cantonaux visées à l’art. 55,
+al. 3, LEtr.
+
+2 Les dépenses des cantons pour financer les programmes d’intégration cantonaux
+
+selon l’art. 55, al. 3, LEtr correspondent au moins au montant de la contribution
+fédérale.
+
+11
+12
+13
 
 6
 
-Abrogé par le ch. I de l’O du 7 déc. 2012 , avec effet au 1er avril 2013 (RO 2012 6947).
+Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er janv. 2014 (RO 2013 5351).
+Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+RS 616.1
 
-Intégration des étrangers
+Intégration des étrangers. O
 
 142.205
 
-3 L’ODM verse le forfait figurant à l’al. 1 aux services cantonaux chargés des
-contacts avec l’ODM pour les questions d’intégration (art. 9). Ils veillent à ce que
-les mesures de promotion soient coordonnées avec les projets et les programmes
-visés aux art. 11 et 12.
-4 Le forfait prévu à l’al. 1 se calcule sur la base de l’indice suisse des prix à la
+3 La contribution fédérale aux programmes d’intégration cantonaux visée à l’art. 55,
+
+al. 2, LEtr est fixée conformément à l’art. 18.
+Art. 17c
+
+Dépenses donnant droit à une contribution
+
+1 Les
+
+contributions financières aux programmes d’intégration cantonaux sont
+octroyées en faveur de mesures d’encouragement spécifique de l'intégration réalisées dans les cantons en dehors de l’offre relevant des structures ordinaires.
+
+2 A titre exceptionnel, des contributions en faveur de mesures liées à l’offre relevant
+
+des structures ordinaires peuvent aussi être octroyées dans le cadre des programmes
+d’intégration cantonaux, notamment comme financement initial.
+3 Ne sont pas prises en compte les tâches administratives d’ordre général, notam-
+
+ment les tâches de coordination des services cantonaux chargés des contacts avec
+l’ODM pour les questions d’intégration visés à l’art. 9.
+Art. 17d
+
+Compte rendu et contrôle
+
+1 Les cantons rendent compte chaque année à l’ODM de l’utilisation des contribu-
+
+tions financières.
+2 Le compte rendu porte notamment sur les progrès dans la réalisation des objectifs
+
+stratégiques du programme d’intégration cantonal, établis sur la base des indicateurs
+convenus ou des prestations fournies.
+3 La surveillance financière est régie par les dispositions de la loi du 5 octobre 1990
+
+sur les subventions14.
+
+Section 1b15 Programmes et projets d’importance nationale
+Art. 17e
+
+Programmes et projets
+
+1 L’ODM verse des contributions financières pour des programmes, des projets ou
+
+des études scientifiques d’importance nationale.
+2 L’ODM peut confier à des tiers l’exécution et la coordination des activités liées
+
+aux projets visés à l’al. 1.
+3 La commission peut, sur la base d’une convention conclue avec l’ODM, exécuter
+
+ou coordonner des programmes, des projets ou des études scientifiques d’importance
+nationale.
+
+14
+15
+
+RS 616.1
+Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+
+7
+
+142.205
+
+Migration
+
+Section 216
+Subventions pour l’intégration des personnes admises à titre provisoire,
+des réfugiés reconnus et des personnes à protéger titulaires
+d’une autorisation de séjour
+Art. 18
+
+Forfait d’intégration
+(art. 55, al. 2, LEtr)
+
+1 La Confédération verse aux cantons un forfait d’intégration unique de 6000 francs
+
+par personne admise à titre provisoire, réfugié reconnu et personne à protéger titulaire d’une autorisation de séjour. Ce forfait, qui doit être affecté à des fins spécifiques et répondre aux besoins, sert notamment à encourager l’intégration professionnelle et l’acquisition d’une langue nationale.
+2 Le forfait prévu à l’al. 1 se calcule sur la base de l’indice suisse des prix à la
 
 consommation au 31 octobre 2007. A la fin de chaque année, l’ODM adapte, pour
 l’année civile suivante, le forfait à cet indice.
+3 L’ODM
+
+peut verser le forfait prévu à l’al. 1 sur la base d’une conventionprogramme en faveur des programmes d'intégration cantonaux. Est déterminante
+pour fixer la contribution annuelle la moyenne du nombre de personnes visées à
+l’al. 1 qui ont été attribuées au canton durant la période précédente. Le montant
+calculé est augmenté d’un supplément de 10 %.
+
+4 Au terme de la période du programme, l’ODM exige des cantons le rembourse-
+
+ment des fonds non utilisés.
+5 Si
+
+aucun programme d’intégration cantonal n’a été convenu, l’ODM verse le
+forfait prévu à l’al. 1 au service cantonal chargé des contacts avec l’ODM pour les
+questions d’intégration (art. 9). Celui-ci veille à ce que les mesures de promotion
+soient coordonnées avec les projets et les programmes visés aux art. 17a et 17e.
+
+6 Les cantons peuvent également utiliser le forfait d’intégration pour financer des
+
+mesures d’intégration en faveur de personnes admises à titre provisoire, de réfugiés
+reconnus et de personnes à protéger titulaires d’une autorisation de séjour lorsque
+ces mesures sont mises en œuvre dans les structures ordinaires de l’aide sociale
+cantonale et qu’elles sont considérées comme des prestations d’assistance au sens de
+l’art. 3 de la loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance
+des personnes dans le besoin17.
 Art. 19
+Abrogé
 
-Autres subventions pour l’intégration
-(art. 91, al. 4, LAsi)
+16
+17
 
-1 L’ODM peut participer aux frais d’intégration sociale et professionnelle des réfu-
+8
 
-giés, des personnes à protéger titulaires d’une autorisation de séjour et des personnes
-admises provisoirement. Seront notamment encouragés les projets et les projets
-pilotes d’importance nationale. Nul ne peut se prévaloir du droit à l’octroi de subventions fédérales.
-2 L’ODM peut confier à des tiers l’exécution, la coordination et le financement des
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5351).
+RS 851.1
 
-projets par l’établissement d’un mandat définissant les prestations à fournir. Le
-remboursement par la Confédération des frais personnels et administratifs du mandataire est fixé dans le contrat de prestations.
+Intégration des étrangers. O
 
 Chapitre 5
 Art. 20
+
+142.205
 
 Commission
 Champ d’activité
@@ -494,12 +579,7 @@ Art. 23
 Médiation
 
 La commission peut servir de médiateur entre les organisations s’occupant de l’intégration des étrangers et les autorités fédérales.
-7
-
-142.205
 Art. 24
-
-Migration
 
 Rapport d’activités
 
@@ -521,7 +601,12 @@ fédéral, où une représentation adéquate des étrangers est prise en consid�
 3 La commission est administrativement rattachée à l’ODM.
 4 Elle détermine son mode d’organisation.
 
+9
+
+142.205
 Art. 27
+
+Migration
 
 Relations avec l’ODM
 (art. 58, al. 4, LEtr)
@@ -537,7 +622,7 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers6 est abrogée.
+L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers18 est abrogée.
 Art. 29
 
 Disposition transitoire
@@ -551,8 +636,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-6
+18
 
-8
+10
 
 [RO 2000 2281, 2005 4769]

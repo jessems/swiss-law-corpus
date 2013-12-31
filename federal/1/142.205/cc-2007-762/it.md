@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20130401-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’integrazione degli stranieri
 142.205
 
 (OIntS)
-del 24 ottobre 2007 (Stato 1° aprile 2013)
+del 24 ottobre 2007 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3, 58 capoverso 5 e 87 capoverso 1 lettera a della
@@ -150,7 +150,7 @@ indispensabile per la convivenza pacifica.
 
 RS 142.201
 
-Integrazione degli stranieri
+Integrazione degli stranieri. O
 
 Art. 6
 
@@ -281,59 +281,27 @@ muovere l’integrazione, compreso l’orientamento professionale e nella carrie
 quadro di un accordo d’integrazione hanno l’obbligo di frequentare un corso di
 lingua o d’integrazione.
 
-Capitolo 4: Contributi finanziari per promuovere l’integrazione
-Sezione 1: Contributi finanziari secondo la LStr
-Art. 11
-
-Concessione dei contributi
-
-1 Nel quadro dei crediti stanziati, l’UFM può concedere contributi finanziari secondo
-
-l’articolo 55 LStr allo scopo di promuovere programmi cantonali e progetti.
 4
 
-Integrazione degli stranieri
+Integrazione degli stranieri. O
 
 142.205
 
-2 I contributi finanziari per programmi cantonali sono convenuti nel quadro di con-
+Capitolo 4: Contributi finanziari per promuovere l’integrazione
+Sezione 1: Disposizioni generali5
+Art. 116
 
-tratti che l’UFM conclude con i Cantoni. Tali contratti definiscono in particolare
-l’orientamento e gli obiettivi del programma e gli indicatori per misurare il raggiungimento degli obiettivi.
-3 I Cantoni decidono nel quadro dei programmi cantonali circa la concessione di
+Concessione dei contributi
 
-contributi finanziari a singoli progetti.
-4 I progetti di cui al capoverso 1 sono segnatamente progetti d’importanza nazionale,
-
-progetti modello (art. 13 cpv. 1 lett. d) e indagini scientifiche.
-Art. 12
-
-Beneficiari
-
-I contributi finanziari a favore delle misure d’integrazione di cui all’articolo 55 LStr
-possono essere utilizzati per promuovere l’integrazione:
-a.
-
-degli stranieri titolari di un permesso di dimora (art. 33 LStr) o di un permesso di domicilio (art. 34 LStr);
-
-b.
-
-dei rifugiati riconosciuti;
-
-c.
-
-delle persone ammesse provvisoriamente (art. 83 LStr).
-
-d.
-
-degli stranieri titolari di un permesso di soggiorno di breve durata (art. 32
-LStr) che svolgono un’attività di consulenza o d’insegnamento (art. 7) e che
-partecipano a misure d’integrazione o sono obbligate a parteciparvi.
-
+Nel quadro dei crediti stanziati, l’UFM concede contributi finanziari secondo
+l’articolo 55 capoversi 2 e 3 LStr. Gli importi dei contributi finanziari sono retti
+dagli articoli 17b e 18.
+Art. 127
 Art. 13
 
 Settori da promuovere
-(art. 55 cpv. 3 LStr)
+
+(art. 55 cpv. 3 e 5 LStr) 8
 
 1 I contributi finanziari possono essere concessi in particolare per:
 
@@ -360,91 +328,212 @@ terzi.
 2 Il Dipartimento federale di giustizia e polizia (Dipartimento) può definire altri
 
 settori da promuovere.
-
-5
-
-142.205
-Art. 14
-
-Migrazione
-
-Programma prioritario
-
-1 Il Dipartimento stabilisce, su proposta dell’UFM, un programma prioritario (ordine
-
-delle priorità). Il programma è elaborato dall’UFM in collaborazione con la Commissione.
-2 Se il numero di domande presentate o previste eccede i mezzi disponibili, esse
-
-vengono valutate in funzione del programma prioritario.
+Art. 149
 Art. 15
 
 Presentazione ed esame delle domande
 
 1 Le domande per i contributi finanziari (art. 11) sono presentate di regola all’UFM.
-2 Il programma prioritario stabilisce quali domande sono inoltrate alla Commissione
-
-ed esaminate. Questa procedura concerne segnatamente progetti modello d’importanza nazionale, che di regola sono presentati e realizzati da organizzazioni non
-governative. La Commissione trasmette tali domande per decisione all’UFM, corredandole di un parere.
-3 D’intesa con le autorità cantonali competenti, l’UFM può autorizzare i servizi che
-
-fungono da interlocutori per le questioni inerenti all’integrazione (art. 9) a ricevere
-le domande per progetti (art. 11 cpv. 1) e a trasmetterle all’UFM con una raccomandazione.
+2 e 3 ... 10
 4 L’UFM emana istruzioni concernenti le modalità della procedura di domanda.
 
-Art. 16
+5
+6
+7
+8
+9
+10
 
-Parere della Commissione
-(art. 58 cpv. 4 LStr)
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Abrogati dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
 
-La Commissione trasmette all’UFM, per decisione, il suo parere in merito alle
-domande presentate.
+5
+
+142.205
+
+Migrazione
+
+Art. 1611
 Art. 17
 
 Decisione e modalità del versamento
 
 L’UFM decide della concessione di contributi finanziari nei limiti dei crediti stanziati; emana istruzioni concernenti le modalità del versamento.
 
-Sezione 2:
-Contributi finanziari per l’integrazione di persone ammesse
-provvisoriamente e di rifugiati
-Art. 18
+Sezione 1a:12 Programmi cantonali d’integrazione
+Art. 17a
 
-Somma forfettaria a favore dell’integrazione
-(art. 87 LStr e art. 88 LAsi)
+Programmi cantonali d’integrazione
+(art. 55 cpv. 2 e 3 LStr)
 
-1 La Confederazione paga trimestralmente ai Cantoni una somma forfettaria unica di
+1 Gli obiettivi strategici della promozione dell’integrazione convenuti da Confedera-
 
-6000 franchi per ogni rifugiato riconosciuto e per ogni persona ammessa provvisoriamente. Tale somma è vincolata allo scopo previsto e serve segnatamente a promuovere l’integrazione professionale e l’apprendimento di una lingua nazionale.
+zione e Cantoni sono realizzati grazie a programmi cantonali d’integrazione.
+2 L’UFM concede i contributi finanziari per l’attuazione dei programmi cantonali
+
+d’integrazione sulla base di un accordo di programma secondo l’articolo 20a della
+legge del 5 ottobre 199013 sui sussidi. In via eccezionale, i contributi finanziari
+possono essere concessi anche sulla base di convenzioni o mediante decisione.
+3 L’accordo di programma fissa in particolare la prestazione della Confederazione,
+
+gli obiettivi strategici del programma e gli indicatori per misurare il raggiungimento
+degli obiettivi. È rinnovato al più tardi dopo quattro anni.
+4 I Comuni vanno coinvolti adeguatamente nell’elaborazione dei programmi cantonali d’integrazione.
+5 I Cantoni decidono nel quadro dei loro programmi d’integrazione circa la conces-
+
+sione di contributi finanziari a singoli progetti.
+6 L’UFM collabora strettamente con i Cantoni all’attuazione del programma.
+
+Art. 17b
+
+Ripartizione e importo dei contributi
+
+1 Dopo aver sentito i Cantoni, il DFGP definisce la ripartizione dei contributi finan-
+
+ziari di cui all’articolo 55 capoverso 3 LStr a favore dei programmi cantonali
+d’integrazione.
+2 Le spese dei Cantoni per finanziare i programmi cantonali d’integrazione secondo
+
+l’articolo 55 capoverso 3 LStr corrispondono almeno all’importo del contributo
+federale.
+3 Il contributo federale ai programmi cantonali d’integrazione secondo l’articolo 55
+
+capoverso 2 LStr è retto dall’articolo 18.
+
+11
+12
+13
 
 6
 
-Integrazione degli stranieri
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
+RS 616.1
+
+Integrazione degli stranieri. O
+
+Art. 17c
 
 142.205
 
-2 ...5
-3 L’UFM versa la somma forfettaria di cui al capoverso 1 ai servizi cantonali che
-fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi vegliano a che le misure di promozione siano coordinate con i progetti e i programmi di
-cui agli articoli 11 e 12.
-4 La somma forfettaria di cui al capoverso 1 si basa sull’indice nazionale dei prezzi
+Spese sussidiabili
+
+1 I contributi finanziari ai programmi cantonali d’integrazione sono concessi per la
+
+realizzazione nei Cantoni di misure di promozione specifica dell’integrazione esulanti dall’offerta delle strutture ordinarie.
+2 Possono essere concessi eccezionalmente, quale finanziamento iniziale nell’ambito
+
+dei programmi cantonali d’integrazione, anche contributi a misure rientranti
+nell’offerta delle strutture ordinarie.
+3 Non sono computabili i compiti amministrativi di carattere generale, in particolare
+
+i compiti di coordinamento dei servizi cantonali che fungono da interlocutori per le
+questioni inerenti all’integrazione di secondo l’articolo 9.
+Art. 17d
+
+Rapporto e controllo
+
+1 I Cantoni riferiscono annualmente all’UFM in merito all’utilizzo dei contributi
+
+finanziari.
+2 I rapporti riferiscono segnatamente in merito ai progressi nel raggiungimento degli
+
+obiettivi strategici dei programmi cantonali d’integrazione, sulla base degli indicatori convenuti o delle prestazioni fornite.
+3 La vigilanza finanziaria è retta dalle disposizioni della legge del 5 ottobre 199014
+
+sui sussidi.
+
+Sezione 1b:15 Programmi e progetti d’importanza nazionale
+Art. 17e
+
+Programmi e progetti
+
+1 L’UFM concede contributi finanziari a programmi e progetti o indagini scientifi-
+
+che d’importanza nazionale.
+2 L’UFM può delegare a terzi l’esecuzione e il coordinamento delle attività di pro-
+
+getto di cui al capoverso 1.
+3 Sulla base di una convenzione con l’UFM, la Commissione può svolgere e coordi-
+
+nare programmi e progetti o indagini scientifiche d’importanza nazionale.
+
+14
+15
+
+RS 616.1
+Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
+
+7
+
+142.205
+
+Migrazione
+
+Sezione 2:16
+Contributi finanziari per l’integrazione di persone ammesse
+provvisoriamente, di rifugiati riconosciuti e di persone bisognose
+di protezione titolari di un permesso di dimora
+Art. 18
+
+Somma forfettaria a favore dell’integrazione
+(art. 55 cpv. 2 LStr)
+
+1 La Confederazione paga ai Cantoni una somma forfettaria unica di 6000 franchi
+
+per ogni persona ammessa provvisoriamente, per ogni rifugiato riconosciuto e per
+ogni persona bisognosa di protezione titolare di un permesso di dimora. Tale somma
+è vincolata allo scopo previsto e commisurata ai bisogni e serve segnatamente a
+promuovere l’integrazione professionale e l’apprendimento di una lingua nazionale.
+2 La somma forfettaria di cui al capoverso 1 si basa sull’indice nazionale dei prezzi
 
 al consumo al 31 ottobre 2007. Alla fine di ogni anno l’UFM adatta a tale indice la
 somma per l’anno civile seguente.
+3 L’UFM può concedere la somma forfettaria di cui al capoverso 1 sulla base di un
+
+accordo di programma a favore dei programmi cantonali d’integrazione. Il suo
+importo annuo è definito fondandosi sulla media del numero di persone di cui al
+capoverso 1 effettivamente assegnate ai Cantoni durante il periodo precedente.
+All’importo così calcolato è aggiunto un supplemento del 10 per cento.
+4 Al termine del periodo di programma, l’UFM esige il rimborso dei mezzi non
+
+utilizzati.
+5 Qualora
+
+non sia convenuto alcun programma d’integrazione, l’UFM versa la
+somma forfettaria di cui al capoverso 1 ai servizi cantonali che fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi vegliano a che le misure di
+promozione siano coordinate con i progetti e i programmi di cui agli articoli 17a
+e 17e.
+
+6 I Cantoni possono impiegare la somma forfettaria a favore dell’integrazione anche
+
+per far beneficiare le persone ammesse provvisoriamente, i rifugiati riconosciuti e le
+persone bisognose di protezione titolari di un permesso di dimora delle misure
+integrative in atto nelle strutture ordinarie dell’aiuto sociale cantonale e considerate
+alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del
+24 giugno 197717 sull’assistenza.
 Art. 19
+Abrogato
 
-Altri sussidi per l’integrazione
-(art. 91 cpv. 4 LAsi)
+16
+17
 
-1 L’UFM può partecipare alle spese per l’integrazione sociale e professionale di
+8
 
-rifugiati, persone bisognose di protezione titolari di un permesso di dimora e persone
-ammesse provvisoriamente. Promuove segnatamente progetti e progetti modello
-d’importanza nazionale. Non sussiste alcun diritto al versamento di sussidi federali.
-2 L’UFM può delegare a terzi, con un mandato di prestazioni, l’esecuzione, il coor-
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+RS 851.1
 
-dinamento e il finanziamento delle attività inerenti a un progetto. Gli indennizzi
-della Confederazione per le spese di personale e amministrative dei mandatari sono
-stabiliti nel mandato di prestazioni.
+Integrazione degli stranieri. O
+
+142.205
 
 Capitolo 5: Commissione
 Art. 20
@@ -469,17 +558,7 @@ Parere e raccomandazioni
 
 Il Consiglio federale e i dipartimenti possono chiedere il parere e le raccomandazioni della Commissione su questioni inerenti alla migrazione. Essi decidono della loro
 pubblicazione.
-
-5
-
-Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6947).
-
-7
-
-142.205
 Art. 23
-
-Migrazione
 
 Mediazione
 
@@ -507,7 +586,12 @@ do conto di un numero adeguato di membri di cittadinanza straniera.
 3 La Commissione è aggregata amministrativamente all’UFM.
 4 Per il rimanente, la Commissione si organizza autonomamente.
 
+9
+
+142.205
 Art. 27
+
+Migrazione
 
 Relazione con l’UFM
 (art. 58 cpv. 4 LStr)
@@ -520,7 +604,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 settembre 20006 sull’integrazione degli stranieri è abrogata.
+L’ordinanza del 13 settembre 200018 sull’integrazione degli stranieri è abrogata.
 Art. 29
 
 Disposizione transitoria
@@ -528,27 +612,14 @@ Disposizione transitoria
 Nel 2008 l’UFM può concedere contributi finanziari nel quadro dei crediti stanziati
 in virtù dell’articolo 55 LStr, onde garantire il buon proseguimento di progetti già
 sostenuti sinora.
-
-6
-
-8
-
-[RU 2000 2281, 2005 4769]
-
-Integrazione degli stranieri
-
 Art. 30
-
-142.205
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-9
-
-142.205
+18
 
 10
 
-Migrazione
+[RU 2000 2281, 2005 4769]
