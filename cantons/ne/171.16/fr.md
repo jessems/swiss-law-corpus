@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.16"
 title: "Loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/62647/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/62648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11855"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la péréquation financière intercommunale (LPFI)
 
 Etat au
-28 mai 2013
+er
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 janvier 2000,
@@ -54,24 +55,29 @@ péréquation
 Art. 3 La péréquation financière est réalisée au moyen d'un fonds de
 péréquation géré par l'Etat.
 
-o
-
-FO 2000 N 12
-1)
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-1
-
-171.16
 CHAPITRE 2
 Péréquation des ressources
 Section 1: Péréquation horizontale2)
 Principe
 
 Art. 43) La péréquation horizontale des ressources vise à réduire les
-disparités de ressources fiscales entre les communes.
+o
 
+FO 2000 N 12
+1)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+2)
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+3)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+1
+
+171.16
+disparités de ressources fiscales entre les communes.
 Financement et
 redistribution
 
@@ -125,22 +131,6 @@ fiscales total de l’ensemble des communes.
 L’écart de ressources fiscales total correspond, pour chaque commune, au
 produit de l’écart de ressources fiscales et de la population.
 
-2)
-3)
-4)
-
-2
-
-er
-
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-Teneur selon A du 24 novembre 2004 (FO 2004 N° 93) et L du 24 janvier 2006 (FO 2006 N°
-er
-9) avec effet rétroactif au 1 janvier 2006
-
-171.16
 Section 2: Péréquation verticale5)
 But
 
@@ -149,18 +139,34 @@ les communes de disposer d'un revenu fiscal minimal, après prise en compte
 de la péréquation horizontale des ressources.
 2
 
-Le revenu fiscal minimal correspond à un certain pourcentage du revenu
-fiscal moyen de l'ensemble des communes, déterminé chaque année par le
-Conseil d'Etat, en fonction des moyens affectés par la loi.
+Le revenu fiscal minimal correspond à 79% du revenu fiscal moyen de
+l'ensemble des communes, dans les limites des moyens affectés par la loi.
 Moyens
+
+Art. 9b7) 1Pour financer cette péréquation verticale des ressources, un
+montant est attribué au fonds d'aide aux communes par la loi concernant la
+4)
+
+5)
+6)
 
 7)
 
-1
+2
 
-Art. 9b
-Pour financer cette péréquation verticale des ressources, un
-montant est attribué au fonds d'aide aux communes par la loi concernant la
+Teneur selon A du 24 novembre 2004 (FO 2004 N° 93) et L du 24 janvier 2006 (FO 2006 N°
+er
+9) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+er
+modifié par L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+er
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+171.16
 répartition de la part du canton au produit de l'impôt fédéral direct, du 26 juin
 1995.
 2
@@ -179,9 +185,7 @@ Compensation de la surcharge structurelle
 Section 1: Dispositions générales
 Principe
 
-1
-
-Art. 10 La compensation de la surcharge structurelle vise à réduire les
+Art. 10 1La compensation de la surcharge structurelle vise à réduire les
 disparités de charges entre les communes.
 2
 
@@ -215,27 +219,9 @@ Financement et
 redistribution
 
 Art. 12 1Les communes dont l'indice des charges structurelles (art. 13 à 20)
-est inférieur à la moyenne de l'ensemble des communes alimentent le fonds
-de péréquation en fonction de leur population (art. 7), de leur écart de charges
+est inférieur à la moyenne de l'ensemble des communes alimentent le fonds de
+péréquation en fonction de leur population (art. 7), de leur écart de charges
 structurelles (art. 21) et de la dotation annuelle de base (art. 22).
-5)
-6)
-7)
-8)
-
-er
-
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-3
-
-171.16
 2
 
 Les communes dont l'indice des charges structurelles est supérieur à la
@@ -252,9 +238,17 @@ Critères
 Art. 13 L'indice des charges structurelles est fondé sur les critères suivants:
 a) pour les charges liées à l'environnement topographique ou socioéconomique: la population (art. 7), l'altitude (art. 14) et l'indice de charge
 fiscale (art. 15);
+8)
+
+er
+
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+3
+
+171.16
 b) pour les charges spécifiques liées à la fonction de centres urbains: le
 coefficient de centre (art. 16) et le coefficient d'accessibilité (art. 17).
-
 Altitude
 
 Art. 14 L'altitude déterminante correspond à l'altitude moyenne des zones
@@ -271,11 +265,8 @@ direct des personnes physiques perçu par l'Etat dans la commune.
 Coefficient de
 centre
 
-Art. 16 Le coefficient de centre reflète l'importance des charges spécifiques
+Art. 16 1Le coefficient de centre reflète l'importance des charges spécifiques
 que supportent les centres urbains.
-
-1
-
 2
 
 Il est d'autant plus élevé que la distance qui sépare le centre des autres
@@ -312,15 +303,6 @@ Art. 19 L’indice des charges structurelles est égal, pour chaque commune, à
 la somme pondérée des valeurs standardisées des critères retenus, calculées
 selon la formule figurant à l'annexe 5.
 
-9)
-
-4
-
-er
-
-Teneur selon L du 25 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-171.16
 Pondération
 
 Art. 20 1Les critères retenus pour décrire les charges liées à l’environnement
@@ -340,10 +322,18 @@ Section 3: Ecart de charges structurelles et dotation annuelle de base
 Ecart de charges
 structurelles
 
-Art. 21 L’écart de charges structurelles correspond, pour chaque commune,
-à la différence, exprimée en valeur absolue, entre l’indice des charges
-structurelles de la commune et l’indice moyen de l’ensemble des communes.
+Art. 21 L’écart de charges structurelles correspond, pour chaque commune, à
+la différence, exprimée en valeur absolue, entre l’indice des charges
+9)
 
+4
+
+er
+
+Teneur selon L du 25 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+171.16
+structurelles de la commune et l’indice moyen de l’ensemble des communes.
 Dotation annuelle
 de base
 
@@ -362,9 +352,7 @@ CHAPITRE 4
 Décompte et versements
 Décompte annuel
 
-1
-
-Art. 23 La péréquation des ressources et la compensation de la surcharge
+Art. 23 1La péréquation des ressources et la compensation de la surcharge
 structurelle sont effectuées chaque année.
 2
 
@@ -394,13 +382,6 @@ Publication
 Art. 26 Les transferts de ressources effectués par l'intermédiaire du fonds de
 péréquation sont publiés dans le rapport de gestion du Conseil d'Etat.
 
-10)
-
-Teneur selon A du 24 novembre 2004 (FO 2004 N° 93)
-
-5
-
-171.16
 CHAPITRE 5
 Exécution
 Réglementation
@@ -419,6 +400,15 @@ annuelles de base prévues aux articles 9 et 22 de 10 pour-cent au plus.
 Il peut en outre modifier les pondérations des critères formant l'indice des
 charges structurelles, ainsi que les coefficients des formules figurant aux
 annexes 1 à 4.
+10)
+11)
+
+Teneur selon A du 24 novembre 2004 (FO 2004 N° 93)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+
+5
+
+171.16
 3
 
 Dans les deux cas, le Conseil d'Etat consulte les communes et prend l'avis de
@@ -443,8 +433,8 @@ en prenant en considération, outre le produit des impôts communaux perçus
 en application de la loi sur les contributions directes, du 9 juin 196412), et de la
 loi sur les contributions directes dues par les personnes morales et instituant
 un impôt à la source, du 3 octobre 199413), les éventuelles taxes hospitalières
-et d'épuration, émoluments de ramassage et de traitement des déchets
-solides ou autres taxes analogues.
+et d'épuration, émoluments de ramassage et de traitement des déchets solides
+ou autres taxes analogues.
 
 Rapports avec
 l'ancien droit
@@ -473,17 +463,6 @@ Loi acceptée en votation populaire des 20 et 21 mai 2000 par 34.944 oui
 contre 17.406 non.
 Loi promulguée par le Conseil d'Etat le 7 juin 2000. L'entrée en vigueur est
 fixée avec effet au 1er janvier 2001.
-11)
-
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-RSN 631.0
-13)
-RSN 631.3
-12)
-
-6
-
-171.16
 Disposition transitoire à la modification du 24 novembre 200414)
 En dérogation à l'article 4 du règlement d'application de la loi sur la
 péréquation financière intercommunale (RALPFI), du 13 décembre 2000,
@@ -494,9 +473,26 @@ l'appui de neuf projets de lois et six projets de décrets portant modification 
 la répartition des tâches et des charges entre l'Etat et les communes, et
 notamment ses points 2.3, 5.6 et 5.6.1.
 
-14)
+12)
 
+RSN 631.0
+RSN 631.3
+14)
 FO 2004 N° 93
+13)
+
+6
+
+171.16
+Disposition transitoire à la modification du 2 décembre 201315)
+En 2014, la dotation du fonds d'aide aux communes visée à l'article premier,
+lettre b, est diminuée du montant du solde du fonds destiné aux réformes de
+structures des communes, valeur au 31 décembre 2013, qui est transféré au
+fonds d'aide aux communes.
+
+15)
+
+FO 2013 N° 51
 
 7
 
@@ -532,8 +528,8 @@ Irff
 
 Irfm .
 
-La dotation relative DRrff est fonction de la dotation annuelle de base Drf
-(art. 9), de l’écart de ressources fiscales Erff et de la population Pf de chaque
+La dotation relative DRrff est fonction de la dotation annuelle de base Drf (art.
+9), de l’écart de ressources fiscales Erff et de la population Pf de chaque
 commune f selon la formule suivante:
 (1.3)
 
@@ -555,7 +551,6 @@ péréquation.
 8
 
 171.16
-
 Pour chaque commune r (r = 1, ..., R), le transfert Trfr est fonction de la
 population Pr, de l’écart de ressources fiscales Erfr et de la dotation relative
 DRrfr selon la formule suivante:
