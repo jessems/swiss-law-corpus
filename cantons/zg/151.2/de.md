@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "2013-08-03"
-source: "https://www.lexfind.ch/tolv/105376/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/105381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Rechtsstellung der Mitglieder des
 Regierungsrats *
-Vom 1. Februar 1990 (Stand 3. August 2013)
+Vom 1. Februar 1990 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -102,27 +102,22 @@ Die Abgangsentschädigung entfällt mit dem Bezug einer Pensionskassenrente.
 § 8*
 Pensionskasse
 1
-Die Mitglieder des Regierungsrates sind bei der Pensionskasse des
-Kantons Zug nach den Vorschriften des Pensionskassengesetzes versichert,
-jedoch mit folgenden Abweichungen:
-a) Der Kanton bezahlt zusätzlich zum gesetzlichen Sparbeitrag des Arbeitgebers die folgenden ausserordentlichen Sparbeiträge in Prozenten
-des beitragspflichtigen Lohnes:
-1.
-vom 1. bis 4. Jahr: 20 Prozent pro Jahr
-2.
-vom 5. bis 8. Jahr: 15 Prozent pro Jahr
-3.
-vom 9. bis 12. Jahr: 10 Prozent pro Jahr
-4.
-Die Berechnung der massgebenden Jahre erfolgt vom Tag des
-Amtsantritts bis zum Tag des Austritts aus dem Amt.
-5.
-Die ausserordentlichen Sparbeiträge werden unabhängig vom
+Die Mitglieder des Regierungsrats sind bei der Zuger Pensionskasse nach
+den Vorschriften des Pensionskassengesetzes versichert, jedoch mit folgenden Abweichungen: *
+a) * Der Kanton bezahlt zusätzlich zum gesetzlichen Sparbeitrag des
+Arbeitgebers die folgenden ausserordentlichen Sparbeiträge in Prozenten des versicherten Lohnes. Die Berechnung der massgebenden Jahre
+erfolgt vom Tag des Amtsantritts bis zum Tag des Austritts aus dem
+Amt. Die ausserordentlichen Sparbeiträge werden unabhängig vom
 Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
+1. * im 1. bis 4. Jahr: 20 Prozent;
+2. * im 5. bis 8. Jahr: 15 Prozent;
+3. * im 9. bis 12. Jahr: 10 Prozent.
+4. * …
+5. * …
 b) * …
-c) * Scheiden die Versicherten vor Vollendung des 65. Altersjahres aus
-dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens
-aus dem Amt die Wahl zwischen:
+c) * Scheiden die Versicherten vor Vollendung des 65. Altersjahrs aus dem
+Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus
+dem Amt die Wahl zwischen:
 1.
 dem Austritt aus der Kasse mit dem Anspruch auf die gesetzlichen Freizügigkeitsleistungen;
 2. * dem Bezug einer Altersrente gemäss Bst. d, was frühestens ab
@@ -132,24 +127,24 @@ dem vollendeten 58. Altersjahr möglich ist;
 
 151.2
 3. * der Weiterführung der Versicherung bei der Pensionskasse bis
-zur Vollendung des 65. Altersjahres auf eigene Kosten gemäss
+zur Vollendung des 65. Altersjahrs auf eigene Kosten gemäss
 Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der
 Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem
 vollendeten 58. Altersjahr.
-d) * Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt. Der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse1) reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01
-Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die
-Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen übersteigen.
+d) * Wählen die Versicherten die Altersrenten, so wird ihr Sparguthaben in
+eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende Umwandlungssatz der Zuger Pensionskasse reduziert sich für jeden bis
+zum Alter 65 fehlenden Monat um 0,01 Prozentpunkte. Bei Rentenbeginn vor dem vollendeten 65. Altersjahr erstattet der Kanton der Pensionskasse die Kosten für das zusätzlich zu stellende Vorsorgekapital
+samt Rückstellungen, welches sich aufgrund des gegenüber der Zuger
+Pensionskasse höheren Umwandlungssatzes bestimmt.
 e) * Wird die Versicherung bei der Pensionskasse weitergeführt, so haben
-die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten. Zur
-Äufnung ihres persönlichen Sparguthabens können sie Einlagen im
-Rahmen von § 17 Abs. 1 des Pensionskassengesetzes leisten.
+die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; Einkäufe bis zur maximal vorgesehen Höhe ihres Sparkontos sind zulässig.
 
 4. Schlussbestimmungen
 § 9
 Änderung bisherigen Rechts
 1
 Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
-vom 1. Dezember 19322) wird wie folgt geändert:
+vom 1. Dezember 19321) wird wie folgt geändert:
 § 10 *
 Übergangsrecht und Besitzstand
 1
@@ -160,11 +155,9 @@ a) die ehemaligen Mitglieder des Regierungsrates, die seit dem 1. Januar
 ausgeschieden sind;
 
 1)
-2)
 
 4
 
-BGS 154.31
 Die Änderungen sind in der GO KR publiziert.
 
 151.2
@@ -242,6 +235,11 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
 
 6
 
@@ -277,6 +275,11 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 Erlass
@@ -310,6 +313,11 @@ Titel 1.
 § 8 Abs. 1, c), 3.
 § 8 Abs. 1, d)
 § 8 Abs. 1, e)
+§ 8 Abs. 1
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, a), 1.
+§ 8 Abs. 1, a), 2.
+§ 8 Abs. 1, a), 3.
 
 Änderung
 Erstfassung
@@ -338,6 +346,11 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -376,6 +389,54 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+
+151.2
+Beschluss
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+§ 8 Abs. 1, a), 4.
+§ 8 Abs. 1, a), 5.
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, c), 3.
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+
+7
 
 151.2
 
@@ -404,14 +465,21 @@ Titel 1.
 § 5 Abs. 3
 §7
 §8
+§ 8 Abs. 1
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, a), 1.
+§ 8 Abs. 1, a), 2.
+§ 8 Abs. 1, a), 3.
+§ 8 Abs. 1, a), 4.
+§ 8 Abs. 1, a), 5.
 § 8 Abs. 1, b)
+§ 8 Abs. 1, c)
 § 8 Abs. 1, c)
 § 8 Abs. 1, c), 2.
 § 8 Abs. 1, c), 3.
-§ 8 Abs. 1, d)
-§ 8 Abs. 1, d)
-§ 8 Abs. 1, e)
-§ 10
+§ 8 Abs. 1, c), 3.
+
+8
 
 Beschluss
 01.02.1990
@@ -437,14 +505,19 @@ Beschluss
 22.12.1998
 29.01.1998
 29.01.1998
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
 23.05.2013
 23.05.2013
+29.08.2013
 23.05.2013
 23.05.2013
-31.08.2006
-23.05.2013
-23.05.2013
-29.01.1998
+29.08.2013
 
 Inkrafttreten
 01.01.1991
@@ -470,14 +543,19 @@ Inkrafttreten
 01.01.1999
 01.03.1998
 01.03.1998
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 03.08.2013
 03.08.2013
+01.01.2014
 03.08.2013
 03.08.2013
-01.01.2008
-03.08.2013
-03.08.2013
-01.03.1998
+01.01.2014
 
 Änderung
 Erstfassung
@@ -503,14 +581,19 @@ geändert
 geändert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-totalrevidiert
 
 GS Fundstelle
 GS 23, 493
@@ -536,13 +619,59 @@ GS 30, 119
 GS 26, 191
 GS 26, 11
 GS 26, 11
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
+GS 2013/065
 GS 2013/042
 GS 2013/042
+GS 2013/065
 GS 2013/042
 GS 2013/042
+GS 2013/065
+
+151.2
+Element
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
+§ 8 Abs. 1, e)
+§ 10
+
+Beschluss
+31.08.2006
+23.05.2013
+29.08.2013
+23.05.2013
+29.08.2013
+29.01.1998
+
+Inkrafttreten
+01.01.2008
+03.08.2013
+01.01.2014
+03.08.2013
+01.01.2014
+01.03.1998
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+
+GS Fundstelle
 GS 29, 435
 GS 2013/042
+GS 2013/065
 GS 2013/042
+GS 2013/065
 GS 26, 11
 
-7
+9
