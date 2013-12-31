@@ -1,29 +1,24 @@
 ---
 jurisdiction: "SZ"
 number: "622.110"
-title: "Verordnung über Berufsbildung, Berufsberatung und Weiterbildung"
+title: "Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/83588/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16923"
 format: "pdf"
 ---
 
 622.110
-Verordnung über Berufsbildung, Berufsberatung und Weiterbildung
-
-1
-
+Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung (BBWG) 1
 (Vom 17. Mai 2006)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf § 40 Buchstabe e der Kantonsverfassung und in Ausführung des
-3
-Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002, nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über die Berufsbildung vom 13. Dezember
+2002,2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -31,11 +26,12 @@ Geltungsbereich
 
 1
 
-Diese Verordnung setzt das Bundesgesetz über die Berufsbildung um und
-regelt die berufliche Grundbildung, die höhere Berufsbildung, die berufsorientierte Weiterbildung für sämtliche Bereiche ausserhalb der Hochschulen sowie
-die Berufs-, Studien- und Laufbahnberatung.
+Dieses Gesetz setzt das Bundesgesetz über die Berufsbildung um und regelt
+die berufliche Grundbildung, die höhere Berufsbildung, die berufsorientierte
+Weiterbildung für sämtliche Bereiche ausserhalb der Hochschulen sowie die
+Berufs-, Studien- und Laufbahnberatung.
 2
-Sie regelt im Weiteren die allgemeine Weiterbildung.
+Es regelt im Weiteren die allgemeine Weiterbildung.
 §2
 
 Zielsetzung
@@ -49,6 +45,7 @@ Zusammenarbeit
 Die Berufsbildung ist eine gemeinsame Aufgabe von Bund, Kantonen, Anbietern
 der Berufsbildung und Organisationen der Arbeitswelt. Der Kanton arbeitet mit
 diesen Partnern zusammen.
+
 II. Organe
 §4
 
@@ -62,9 +59,8 @@ Er macht übergeordnete Vorgaben, sorgt für eine zweckmässige Organisation
 und erlässt die erforderlichen Vollzugsvorschriften. Dabei kann er Aufgaben und
 Kompetenzen Departementen, Ämtern und Anstalten sowie Dritten übertragen.
 3
-Er kann im Rahmen dieser Verordnung Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des
-Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
-SRSZ 1.2.2007
+Er kann im Rahmen dieses Gesetzes Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
+SRSZ 1.1.2015
 
 1
 
@@ -179,7 +175,7 @@ IV. Bildungsangebot
 Bedarfserhebung und Planung
 
 Das Departement erhebt und analysiert regelmässig den Bedarf des Bildungsangebots und veranlasst die notwendigen Massnahmen zur Einhaltung der übergeordneten Vorgaben.
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 3
 
@@ -196,7 +192,6 @@ Personen mit individuellen Defiziten freiwillige Angebote zur Vorbereitung auf
 die berufliche Grundbildung.
 2
 Der Regierungsrat regelt diese Angebote.
-
 § 13
 
 Betrieblich organisierte Grundbildung
@@ -210,7 +205,6 @@ Der Kanton gewährleistet die schulische Bildung in den Berufsfachschulen.
 3
 Bei Fehlen von Ausbildungsplätzen in beruflicher Praxis kann das Departement
 in Zusammenarbeit mit den Organisationen der Arbeitswelt Massnahmen ergreifen.
-
 § 14
 
 Schulisch organisierte Grundbildung
@@ -318,7 +312,7 @@ Lehrbetriebe, die nicht den gesamten Bildungsauftrag erfüllen, können sich
 mit andern Betrieben zu einem Lehrbetriebsverbund zusammenschliessen.
 2
 
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 5
 
@@ -409,6 +403,7 @@ d) Mitwirkung bei der Gestaltung und Entwicklung der Bildungsinstitution
 (Schulaktivitäten);
 e) Mitwirkung bei der Qualitätssicherung und –entwicklung;
 f) Persönliche Weiterbildung.
+
 VII. Qualifikationsverfahren
 § 26
 
@@ -450,7 +445,7 @@ Atteste und Ausweise
 Das Amt stellt das eidgenössische Berufsattest und das eidgenössische Fähigkeitszeugnis sowie allfällige kantonale Ausweise aus.
 2
 Das Departement stellt die Berufsmaturitätszeugnisse aus.
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 7
 
@@ -553,7 +548,6 @@ Schulgeldabkommen
 Der Regierungsrat regelt die Beiträge für Lernende aus anderen Kantonen.
 Im Rahmen der interkantonalen Zusammenarbeit kann er Vereinbarungen über
 Schulgelder in der Berufsbildung abschliessen.
-
 2
 
 § 38
@@ -565,6 +559,7 @@ Beiträge für Projekte zur Entwicklung der Berufsbildung
 Für Projekte zur Entwicklung und Förderung der Berufsbildung sowie zur Qualitätsentwicklung kann der Regierungsrat Beiträge bewilligen.
 2
 Er kann solche Projekte in Auftrag geben oder sich an Projekten Dritter beteiligen.
+
 IX. Disziplinarordnung und Verfahren
 § 39
 
@@ -583,8 +578,7 @@ c) schriftliche Verwarnung;
 d) Bussen bis Fr. 1000.--;
 e) Antrag auf Versetzung in eine andere Berufsfachschule an das Amt;
 f) Antrag auf Auflösung des Ausbildungsverhältnisses an das Amt.
-
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 9
 
@@ -602,9 +596,7 @@ Verwaltungsverfahren
 1
 
 Die Schulleitung ist Beschwerdeinstanz gegen Verfügungen der Lehrpersonen.
-Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über
-4
-die Verwaltungsrechtspflege.
+Verfahren und Rechtsmittel richten sich im Weiteren nach den Verwaltungsrechtspflegegesetz.3
 3
 Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
 2
@@ -634,12 +626,11 @@ c) Trägerschaft der Berufsvorbereitungsschulen
 
 1
 
-Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieser Verordnung
-die Trägerschaft der von den Bezirken Schwyz und Höfe geführten Berufsvorbereitungsschulen (10. Schuljahr) und führt sie als Angebote zur Vorbereitung auf
-die berufliche Grundbildung (§ 12).
+Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieses Erlasses die
+Trägerschaft der von den Bezirken Schwyz und Höfe geführten Berufsvorbereitungsschulen (10. Schuljahr) und führt sie als Angebote zur Vorbereitung auf die
+berufliche Grundbildung (§ 12).
 2
-Der Kanton kann als neuer Träger, soweit Bedarf besteht, Lehrkräfte der Berufsvorbereitungsschulen übernehmen. Er reiht sie gemäss kantonaler Personal5
-und Besoldungsverordnung in die Lohnklassen und Lohnstufen ein.
+Der Kanton kann als neuer Träger, soweit Bedarf besteht, Lehrkräfte der Berufsvorbereitungsschulen übernehmen. Er reiht sie gemäss kantonaler Personalund Besoldungsverordnung4 in die Lohnklassen und Lohnstufen ein.
 3
 Der Regierungsrat kann für die Angebote zur Vorbereitung auf die berufliche
 Grundbildung Schulräume mieten.
@@ -648,8 +639,8 @@ Grundbildung Schulräume mieten.
 
 d) Trägerschaft der kaufmännischen Berufsfachschulen
 
-Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieser Verordnung
-die Trägerschaft der beiden kaufmännischen Berufsschulen Schwyz und Lachen.
+Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieses Erlasses die
+Trägerschaft der beiden kaufmännischen Berufsschulen Schwyz und Lachen.
 2
 Der Regierungsrat kann für diese Schulen Schulräume mieten.
 3
@@ -663,55 +654,53 @@ Der Kantonsrat ist ermächtigt, die für den Erwerb der kaufmännischen Berufssc
 
 1
 
-Mit dem Inkrafttreten dieser Verordnung werden die folgenden Erlasse aufgehoben:
-6
-a) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983,
+Mit dem Inkrafttreten dieses Erlasses werden die folgenden Erlasse aufgehoben:
+a) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983,5
 b) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom
-7
-18. Oktober 1978.
+18. Oktober 1978.6
 2
-8
-Die Verordnung über die Mittelschulen vom 9. Mai 1973 wird wie folgt geändert:
+Die Verordnung über die Mittelschulen vom 9. Mai 19737 wird wie folgt geändert:
 
 § 4 Abs. 1
 Die Handelsmittelschule vermittelt berufliches Wissen und Können, verbunden
 mit einer guten Allgemeinbildung. Sie hat den Anforderungen der Berufsbildungsgesetzgebung zu entsprechen, sofern eine berufliche Grundbildung oder
 eine Berufsmaturität angeboten werden. In diesen Fällen beaufsichtigt das für
 die Berufsbildung zuständige Amt die Ausbildung.
-§ 46
+§ 46 8
 
-3. Referendum, Vollzug, Inkrafttreten
+3. Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-9
-des Inkrafttretens.
+des Inkrafttretens.9
 1
 
-GS 21-66.
-SRSZ 100.000.
-3
-SR 412.10.
-4
-SRSZ 234.110.
-5
-SRSZ 145.110.
-6
-GS 17-411 (SRSZ 622.110).
-7
-GS 17-99 (SRSZ 622.120).
-8
-GS 16-275 (SRSZ 623.110).
-9
-1. Januar 2007 (Abl 2006 1942).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+21-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
 2
+SR 412.10.
+3
+SRSZ 234.110.
+4
+SRSZ 145.110.
+5
+GS 17-411 (SRSZ 622.110).
+6
+GS 17-99 (SRSZ 622.120).
+7
+GS 16-275 (SRSZ 623.110).
+8
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+9
+1. Januar 2007 (Abl 2006 1942); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 11
