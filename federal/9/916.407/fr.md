@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,17 @@ les frais d’élimination des sous-produits animaux
 
 916.407
 
-du 10 novembre 2004 (Etat le 1er juillet 2013)
+du 10 novembre 2004 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 53, al. 1, et 62, al. 3, de la loi du 1er juillet 1966 sur les épizooties1,
+vu les art. 45a, al. 3, et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,2
 arrête:
 Art. 1
 
 Contributions
 
 Les contributions suivantes sont allouées pour payer les frais d’élimination des sousproduits animaux qui doivent être incinérés ou éliminés d’une autre façon en vertu
-des art. 22 à 24 de l’ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA)2:3
+des art. 22 à 24 de l’ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA)3:4
 a.
 
 25 francs par veau alloués à l’exploitation où le veau est né;
@@ -37,72 +37,135 @@ b.
 c.
 
 4 fr. 50 par animal des espèces ovine, caprine et porcine abattu alloués à
-l’abattoir.
+l’abattoir;
 
-Art. 2
+d.5 25 francs par équidé abattu alloués à l’abattoir;
+e.6 pour la volaille abattue, 12 francs par tonne de poids vif alloués à l’abattoir.
+Art. 27
 
 Conditions liées à l’allocation des contributions
 
-1 Les contributions pour les animaux de l’espèce bovine sont allouées lorsque la
+1 Les contributions pour les bovins sont allouées:
 
-banque de données sur le trafic des animaux a reçu la notification de la naissance ou
-de l’abattage de l’animal.4
-1bis Les contributions pour les animaux de l’espèce porcine sont allouées lorsque la
-banque de données sur le trafic des animaux a reçu la notification de l’abattage d’un
-animal.5
-2 Pour les animaux de l’espèce bovine, la notification de la naissance doit être enre-
+a.
 
-gistrée dans la banque de données sur le trafic des animaux au moment où l’abattage
-est notifié.
+lorsque la banque de données sur le trafic des animaux a reçu la notification
+de la naissance de l’animal;
+
+b.
+
+lorsque la banque de données sur le trafic des animaux a reçu la notification
+de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:
 
 RO 2004 4925
 1
 RS 916.40
 2
-RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4003).
 3
+RS 916.441.22
+4
 Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 25 mai 2011 concernant
 l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
 (RO 2011 2699).
-4
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 4255).
 5
-Introduit par le ch. 3 de l’annexe à l’O du 19 août 2009, en vigueur depuis le
-1er janv. 2011 (RO 2009 4255).
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4003).
+6
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4003).
+7
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4003).
 
 1
 
 916.407
+1.
+2.
 
-Agriculture
+Production agricole
 
-3 Pour les animaux de l’espèce bovine, le statut de l’historique de l’animal doit être,
+la notification de la naissance est enregistrée dans la banque de données
+sur le trafic des animaux, et que
+le statut de l’historique de l’animal est «OK» ou «provisoirement OK»
+conformément à l’art. 3, al. 1bis, de l’ordonnance du 26 octobre 2011
+sur la BDTA8.
 
-au moment de la notification de l’abattage, «OK» ou «provisoirement OK» conformément à l’art. 3, al. 1bis, de l’ordonnance du 26 octobre 2011 sur la BDTA6.7
-4 Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sousproduits animaux issus d’animaux des espèces bovine, ovine, caprine et porcine dans
-des entreprises d’élimination et s’ils remplissent les conditions fixées à l’art. 36,
-al. 2, OESPA8.9
+2 Les contributions pour les porcins sont allouées lorsque la banque de données sur
 
+le trafic des animaux a reçu la notification de l’abattage d’un animal.
+3 Les contributions pour les équidés sont allouées lorsque:
+
+a.
+
+la banque de données sur le trafic des animaux a reçu la notification de
+l’abattage de l’animal; et que
+
+b.
+
+la banque de données sur le trafic des animaux a reçu la notification de
+l’identification, pour autant que l’animal soit né après le 1er janvier 2011.
+
+4 Les contributions pour la volaille sont allouées lorsque l’exploitant de la banque de
+
+données a reçu la demande.
+5 Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sous-
+
+produits animaux dans des entreprises d’élimination et qu’ils remplissent les conditions fixées à l’art. 36, al. 2, OESPA9.
 Art. 310
 
 Versement des contributions et compensation
 
-L’exploitant de la banque de données sur le trafic des animaux établit un décompte
+1 L’exploitant de la banque de données sur le trafic des animaux établit un décompte
+
 et verse les contributions. Il peut compenser au moyen de ces contributions les
 émoluments dus par les exploitations en vertu de l’ordonnance du 16 juin 2006
 concernant les émoluments liés au trafic des animaux11.
+2 Au moment de leur virement, les contributions destinées aux abattoirs font l’objet
+
+d’une déduction égale aux taxes qu’ils doivent percevoir à l’abattage conformément
+à l’art. 38a de l’ordonnance du 27 juin 1995 sur les épizooties12.13
 Art. 4
 
 Voies de droit
 
-1 Quiconque conteste le décompte peut, dans un délai de 30 jours, demander à
+1 Quiconque conteste le décompte des contributions ou des taxes perçues à l’abat-
 
-l’Office fédéral de l’agriculture de rendre une décision.
+tage peut, dans un délai de 30 jours, demander à l’Office fédéral de l’agriculture de
+rendre une décision.14
+
+8
+9
+10
+11
+12
+13
+14
+
+2
+
+RS 916.404.1
+RS 916.441.22
+Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
+RS 916.404.2
+RS 916.401
+Introduit par le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 947).
+Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 947).
+
+Allocation de contributions pour payer les frais d’élimination
+des sous-produits animaux. O
+
+916.407
+
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.12
-3 …13
+procédure fédérale.15
+3 …16
 
 Art. 5
 
@@ -120,29 +183,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-6
-7
-8
-9
+15
+16
 
-10
-11
-12
-13
-
-2
-
-RS 916.404.1
-Nouvelle teneur selon le ch. II de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1753).
-RS 916.441.22
-Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
-(RO 2011 2699).
-Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5475).
-RS 916.404.2
 Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure
 fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
 avec effet au 1er janv. 2007 (RO 2006 4705).
+
+3
+
+916.407
+
+4
+
+Production agricole
