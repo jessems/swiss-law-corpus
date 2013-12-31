@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.520"
 title: "Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81712/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16578"
 format: "pdf-layout"
 ---
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 4[^2]
 
-Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 500.-- gebüsst.
+Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe des Justizgesetzes und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 500.-- gebüsst.
 
 ###### § 5
 
@@ -53,7 +53,7 @@ Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.[^4]
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 
-[^1]: GS 13-486 mit Änderung vom 18. November 2009 (JV, GS 22-82ac).
-[^2]: Fassung vom 18. November 2009.
+[^1]: GS 13-486 mit Änderungen vom 18. November 2009 (JV, GS 22-82ac) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 17. Dezember 2013.
 [^3]: GS 4-182.
-[^4]: Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^4]: Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
