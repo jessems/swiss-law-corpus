@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.211"
 title: "Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/85343/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17331"
 format: "pdf-layout"
 ---
@@ -101,7 +101,7 @@ Wasserzone Naturschutzzone Umgebungszone Waldschutzzone
 
 ###### § 8 Umgebungszone
 
-<sup>1</sup> Die Umgebungszone bezweckt die Wahrung des Landschaftsbildes und die Vermeidung von beeinträchtigenden und störenden Einwirkungen auf die Naturschutzzone. Gestattet ist die intensive Grünlandnutzung. Das Anlegen von Äkkern ist untersagt.
+<sup>1</sup> Die Umgebungszone bezweckt die Wahrung des Landschaftsbildes und die Vermeidung von beeinträchtigenden und störenden Einwirkungen auf die Naturschutzzone. Gestattet ist die intensive Grünlandnutzung. Das Anlegen von Äckern ist untersagt.
 
 <sup>2</sup> Am Nordufer ist gegenüber der Naturschutzzone das Düngen in dem im Schutzplan speziell gekennzeichneten Bereich untersagt. In den übrigen Gebieten kann, soweit dies der Schutzzweck der Verordnung verlangt, das zuständige Departement das Düngen entlang benachbarter Riedflächen auf einer Breite von maximal 10 m untersagen oder beschränken.
 
@@ -143,13 +143,13 @@ Das zuständige Departement kann Ausnahmen von den vorstehenden Bestimmungen bew
 
 <sup>2</sup> Richterliche Strafentscheide und Erledigungsverfügungen sind dem zuständigen Departement mitzuteilen.
 
-###### § 15 Rechtsmittel
+###### § 15[^8] Rechtsmittel
 
-Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege angefochten werden.
+Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe des Verwaltungsrechtspflegegesetzes angefochten werden.
 
 ###### § 16 Aufhebung bisherigen Rechts und von öffentlichen Wegen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 5. Januar 1982 über eine Planungszone Lauerzersee aufgehoben.[^8]
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 5. Januar 1982 über eine Planungszone Lauerzersee aufgehoben.[^9]
 
 <sup>2</sup> Öffentliche Wege innerhalb des Schutzgebietes, die im Schutzplan nicht aufgeführt sind, werden aufgehoben.
 
@@ -157,13 +157,15 @@ Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.
+<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^10]
 
-[^1]: GS 17-626.
+[^1]: GS 17-626 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 720.110.
 [^3]: SR 700.
 [^4]: SR 747.201.
 [^5]: SRSZ 784.210.
 [^6]: SRSZ 720.110.
 [^7]: SRSZ 721.110.
-[^8]: GS 17-349, 410, 517.
+[^8]: Fassung vom 17. Dezember 2013.
+[^9]: GS 17-349, 410, 517.
+[^10]: Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
