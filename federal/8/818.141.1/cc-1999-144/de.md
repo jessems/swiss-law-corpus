@@ -4,8 +4,8 @@ sr: "818.141.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/144"
 title: "Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20040101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Menschen
 818.141.1
 
 (Melde-Verordnung)
-vom 13. Januar 1999 (Stand am 22. Dezember 2003)
+vom 13. Januar 1999 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Epidemiengesetzes vom 18. Dezember 19701 (Gesetz),
@@ -133,26 +133,24 @@ Meldewege
 Kantonsarzt des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich
 aufhält. Fehlen Angaben zu Wohnsitz oder Aufenthaltsort, so ist die Kantonsärztin
 oder der Kantonsarzt des Kantons zuständig, in dem die Beobachtung gemacht wird.
-
 2
 
 2
 
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 4841).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4841).
 
 Melde-Verordnung
 
 818.141.1
 
-2 Leiterinnen oder Leiter von Laboratorien melden Beobachtungen an das Bundes-
+2 Leiterinnen und Leiter von Laboratorien melden Beobachtungen an das Bundesamt
 
-amt für Gesundheit (Bundesamt) und gleichzeitig an die Kantonsärztin oder den
-Kantonsarzt des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich
-aufhält.
-3 Elektronische Meldungen werden ausschliesslich an das Bundesamt gerichtet; die-
+für Gesundheit (BAG) und gleichzeitig an die Kantonsärztin oder den Kantonsarzt
+des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich aufhält.3
+3 Elektronische Meldungen werden ausschliesslich an das BAG4 gerichtet; dieses
+leitet sie innerhalb der Meldefrist an die Kantonsärztinnen und Kantonsärzte weiter.
 
-ses leitet sie innerhalb der Meldefrist an die Kantonsärztinnen und Kantonsärzte
-weiter.
 Art. 5
 
 Meldemittel
@@ -160,9 +158,9 @@ Meldemittel
 1 Ärztinnen oder Ärzte und Laboratorien melden mit einem Formular, bei Epidemie-
 
 gefahr auch telefonisch. Laboratorien können per Computerausdruck oder elektronisch melden.
-2 Das Bundesamt kann im Einvernehmen mit interessierten Kantonsärztinnen oder
+2 Das BAG kann im Einvernehmen mit interessierten Kantonsärztinnen oder Kan-
 
-Kantonsärzten eine lokale elektronische Datenübermittlung und -erfassung vereinbaren.
+tonsärzten eine lokale elektronische Datenübermittlung und -erfassung vereinbaren.
 3 Die Meldungen müssen mit geeigneten technischen und organisatorischen Mass-
 
 nahmen übermittelt werden, sodass der Datenschutz gewährleistet ist. Diese Massnahmen werden periodisch überprüft und dem Stand der Technik angepasst.
@@ -175,6 +173,9 @@ Erstmeldung von Ärztinnen und Ärzten
 Die Erstmeldung muss folgende Angaben enthalten:
 
 3
+4
+
+5
 
 a.
 
@@ -191,7 +192,7 @@ zur betroffenen Person:
 2. das Geburtsdatum,
 3. den Wohnort,
 4. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19993 über Arzt- und Labormeldungen
+Verordnung vom 13. Januar 19995 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 
 d.
@@ -201,6 +202,9 @@ betreffend die Ärztin oder den Arzt:
 2. die Telefon- und Faxnummer,
 3. die Adresse.
 
+Fassung gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Ausdruck gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Diese Änd. wurde im ganzen Erlass berücksichtigt.
 SR 818.141.11
 
 3
@@ -244,7 +248,7 @@ d.
 
 zur betroffenen Person:
 1. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19994 über Arzt- und Labormeldungen
+Verordnung vom 13. Januar 19996 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 2. das Geschlecht,
 3. das Geburtsdatum,
@@ -265,7 +269,7 @@ Labormeldung
 Die Labormeldung muss folgende Angaben enthalten:
 a.
 
-4
+6
 
 4
 
@@ -290,7 +294,7 @@ betreffend die untersuchte Person:
 2. das Geburtsdatum,
 3. den Wohnort,
 4. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19995 über Arzt- und Labormeldungen
+Verordnung vom 13. Januar 19997 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 
 d.
@@ -314,15 +318,16 @@ Weitere Auskünfte und Meldungen
 1 Ärztinnen
 
 oder Ärzte sowie Laboratorien müssen der Kantonsärztin oder dem
-Kantonsarzt sowie dem Bundesamt auf Anfrage alle Auskünfte geben, die im Rahmen der epidemiologischen Abklärungen notwendig sind.
+Kantonsarzt sowie dem BAG auf Anfrage alle Auskünfte geben, die im Rahmen der
+epidemiologischen Abklärungen notwendig sind.
 
 2 Stellen sie bei ihrer Tätigkeit Krankheitsausbrüche oder unerwartete Häufungen
 
-von Beobachtungen fest, so melden sie diese innerhalb der Meldefrist der Kantonsärztin oder dem Kantonsarzt, auch dann, wenn Verordnung vom 13. Januar 19996
+von Beobachtungen fest, so melden sie diese innerhalb der Meldefrist der Kantonsärztin oder dem Kantonsarzt, auch dann, wenn Verordnung vom 13. Januar 19998
 über Arzt- und Labormeldungen keine Meldung der einzelnen Beobachtung vorschreibt.
-3 Zur genaueren Erfassung einzelner Beobachtungen kann das Bundesamt die Labo-
+3 Zur
 
-ratorien beauftragen, den behandelnden Ärztinnen und Ärzten zusammen mit dem
+genaueren Erfassung einzelner Beobachtungen kann das BAG die Laboratorien beauftragen, den behandelnden Ärztinnen und Ärzten zusammen mit dem
 Untersuchungsergebnis einen speziellen Fragebogen zuzustellen.
 
 3. Abschnitt: Aufgaben der Kantonsärztinnen und Kantonsärzte
@@ -334,8 +339,8 @@ Koordination und Weiterleitung der Meldungen
 
 und die erste Bearbeitung von Meldungen nach den Artikeln 6, 7 und 8.
 
-5
-6
+7
+8
 
 SR 818.141.11
 SR 818.141.11
@@ -346,9 +351,9 @@ SR 818.141.11
 
 Krankheitsbekämpfung
 
-2 Sie leiten die Meldungen innerhalb der Meldefrist an das Bundesamt weiter und
+2 Sie leiten die Meldungen innerhalb der Meldefrist an das BAG weiter und infor-
 
-informieren die Kantonsärztin oder den Kantonsarzt eines anderen Kantons oder die
+mieren die Kantonsärztin oder den Kantonsarzt eines anderen Kantons oder die
 regionale Gesundheitsbehörde eines Nachbarlandes, wenn dies zur Bekämpfung
 einer Krankheit notwendig ist.
 3 Sie sorgen in ihrem Kanton für den gegenseitigen Austausch von Informationen
@@ -361,20 +366,20 @@ Rückfragen und Abklärungen bei Krankheitsausbrüchen
 
 1 Die Kantonsärztinnen und Kantonsärzte sind zuständig für Rückfragen bei Ärztin-
 
-nen oder Ärzten sowie Laboratorien (Art. 9 Abs. 1). Sie informieren das Bundesamt
-über das Ergebnis.
+nen oder Ärzten sowie Laboratorien (Art. 9 Abs. 1). Sie informieren das BAG über
+das Ergebnis.
 2 Sie sind zuständig für die Abklärung von Krankheitsausbrüchen. Sie können das
 
-Bundesamt beiziehen.
+BAG beiziehen.
 
-4. Abschnitt: Aufgaben des Bundesamtes
+4. Abschnitt: Aufgaben des BAG
 Art. 12
 
 Meldemittel
 
-1 Das Bundesamt stellt Kantonsärztinnen und Kantonsärzten, den Ärztinnen und
+1 Das BAG stellt Kantonsärztinnen und Kantonsärzten, den Ärztinnen und Ärzten
 
-Ärzten sowie den Laboratorien Meldeformulare zur Verfügung.
+sowie den Laboratorien Meldeformulare zur Verfügung.
 2 Für elektronische Übermittlungen bezeichnet es System, Programm und Ausrü-
 
 stung.
@@ -382,58 +387,56 @@ Art. 13
 
 Meldeinhalte, Koordination und Information
 
-1 Das Bundesamt überprüft, wenn nötig mit Kantonsärztinnen oder Kantonsärzten
+1 Das BAG überprüft, wenn nötig mit Kantonsärztinnen oder Kantonsärzten und
 
-und Fachgesellschaften, die Meldungen einmal pro Jahr auf Notwendigkeit und
-Zweckmässigkeit. Es veröffentlicht die angepassten Anhänge der Verordnung vom
-13. Januar 19997 über Arzt- und Labormeldungen in seinem Bulletin.
-2 Es koordiniert die Überwachung von Infektionen, die von Tieren oder Lebensmit-
+Fachgesellschaften, die Meldungen einmal pro Jahr auf Notwendigkeit und Zweckmässigkeit. Es veröffentlicht die angepassten Anhänge der Verordnung vom
+13. Januar 19999 über Arzt- und Labormeldungen in seinem Bulletin.
+2 Es koordiniert die Überwachung von Infektionen, die von Tieren, Lebensmitteln
 
-teln tierischer Herkunft stammen, mit dem Bundesamt für Veterinärwesen.
+oder Gebrauchsgegenständen stammen, mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV).10
 3 Es
 
 bearbeitet die Meldedaten, stellt anonymisierte Statistiken elektronisch zur
 Verfügung, veröffentlicht wöchentlich eine anonymisierte Statistik in seinem Bulletin und kommentiert wichtige Ereignisse.
-Art. 14
 
-Weitergabe von Meldungen an Behörden
-
-Das Bundesamt gibt Meldungen an andere Bundesämter und Institutionen des Gesundheitswesens im In- und Ausland weiter, wenn dies zur Bekämpfung einer
-Krankheit notwendig ist oder eine gesetzliche oder völkerrechtliche Vorschrift dies
-vorsieht.
-7
+9
+10
 
 6
 
 SR 818.141.11
+Fassung gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 
 Melde-Verordnung
 
-Art. 15
+Art. 14
 
 818.141.1
 
+Weitergabe von Meldungen an Behörden
+
+Das BAG gibt Meldungen an andere Bundesämter und Institutionen des Gesundheitswesens im In- und Ausland weiter, wenn dies zur Bekämpfung einer
+Krankheit notwendig ist oder eine gesetzliche oder völkerrechtliche Vorschrift dies
+vorsieht.
+Art. 15
+
 Einholen von statistischen Angaben
 
-Das Bundesamt kann von sich aus oder auf Anfrage einer Kantonsärztin oder eines
-Kantonsarztes nichtpersonenidentifizierende Angaben über übertragbare Krankheiten verlangen, insbesondere:
+Das BAG kann von sich aus oder auf Anfrage einer Kantonsärztin oder eines Kantonsarztes nichtpersonenidentifizierende Angaben über übertragbare Krankheiten
+verlangen, insbesondere:11
 a.
 
 vom Bundesamt für Statistik: Angaben zur Demographie, zu Todesursachen
-(Statistik der Todesfälle und Todesursachen nach der V vom 30. Juni 19938
+(Statistik der Todesfälle und Todesursachen nach der V vom 30. Juni 199312
 über die Durchführung von statistischen Erhebungen des Bundes) und zu
 Hospitalisationen (medizinische Statistik der Krankenhäuser) durch übertragbare Krankheiten;
 
 b.
 
-vom Bundesamt für Sozialversicherung: demographische und medizinische
-Angaben zu angeborenen und behindernden übertragbaren Krankheiten;
+vom Bundesamt für Sozialversicherungen13: demographische und medizinische Angaben zu angeborenen und behindernden übertragbaren Krankheiten;
 
-c.
-
-vom Bundesamt für Veterinärwesen: veterinärmedizinische, epidemiologische und andere Angaben zu übertragbaren Krankheiten, die vom Tier auf
-den Menschen übergehen können;
-
+c.14 vom BLV: veterinärmedizinische, epidemiologische und andere Angaben zu
+übertragbaren Krankheiten, die von Tieren, Lebensmitteln und Gebrauchsgegenständen auf den Menschen übergehen können;
 d.
 
 von der Schweizerischen Unfallversicherungsanstalt: demographische, medizinische, epidemiologische und andere Angaben zu berufsbedingten übertragbaren Krankheiten;
@@ -443,36 +446,47 @@ e.
 vom Schweizerischen Roten Kreuz: Angaben zu übertragbaren Krankheiten
 durch Blut, Blutprodukte und Organe; oder
 
-f.9
-
-vom Schweizerischen Heilmittelinstitut: Angaben zu Nebenwirkungen von
+f.15 vom Schweizerischen Heilmittelinstitut: Angaben zu Nebenwirkungen von
 Impfstoffen und Immunglobulinen.
-
 Art 16
 
 Rückfragen und Abklärungen bei Krankheitsausbrüchen
 
-1 Das Bundesamt kann bei Ärztinnen und Ärzten, bei Laboratorien (Art. 9 Abs. 1)
+1 Das BAG kann bei Ärztinnen und Ärzten, bei Laboratorien (Art. 9 Abs. 1) sowie
 
-sowie bei Spitälern, die Ämtern und Institutionen Daten geliefert haben (Art. 15),
-Auskünfte verlangen. Es informiert die Kantonsärztinnen oder Kantonsärzte über
-das Ergebnis.
-2 Das Bundesamt kann einen Kanton mit der Abklärung eines Krankheitsausbruchs
+bei Spitälern, die Ämtern und Institutionen Daten geliefert haben (Art. 15), Auskünfte verlangen. Es informiert die Kantonsärztinnen oder Kantonsärzte über das Ergebnis.
 
-beauftragen.
+11
+12
+13
+14
+15
+
+Fassung gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+SR 431.012.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I 10 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Fassung gemäss Ziff. II 12 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+
+7
+
+818.141.1
+
+Krankheitsbekämpfung
+
+2 Das BAG kann einen Kanton mit der Abklärung eines Krankheitsausbruchs beauf-
+
+tragen.
 Art. 17
 
-Verfügungen des Bundesamtes
+Verfügungen des BAG
 
-Das Bundesamt kann verfügen, dass:
-
-8
-9
-10
-
+Das BAG kann verfügen, dass:
 a.
 
-...10
+...16
 
 b.
 
@@ -482,24 +496,14 @@ c.
 
 die Meldepflicht der nationalen Zentren (Art. 5 Abs. 3 des Gesetzes) näher
 bezeichnet wird.
-SR 431.012.1
-Fassung gemäss Ziff. II 12 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4841).
 
-7
-
-818.141.1
 Art. 18
-
-Krankheitsbekämpfung
 
 Aufbewahrung von Dokumenten und Daten
 
-1 Das
+1 Das BAG muss personenidentifizierende Daten anonymisieren oder vernichten,
 
-Bundesamt muss personenidentifizierende Daten anonymisieren oder vernichten, wenn sie nicht mehr für personenbezogene Massnahmen benötigt werden.
-
+wenn sie nicht mehr für personenbezogene Massnahmen benötigt werden.
 2 Meldeformulare werden nach der elektronischen Erfassung vernichtet.
 
 Art. 19
@@ -517,7 +521,7 @@ Art. 20
 
 Epidemiologische Forschung
 
-1 Das Bundesamt kann epidemiologische Forschungen planen und durchführen.
+1 Das BAG kann epidemiologische Forschungen planen und durchführen.
 2 Es kann dazu mit Kantonsärztinnen und Kantonsärzten zusammenarbeiten.
 3 Es kann Dritte mit der Durchführung beauftragen.
 
@@ -526,9 +530,21 @@ Art. 21
 
 Grundsätze
 
-1 Das Bundesamt kann mit Ärztinnen oder Ärzten, Laboratorien, Spitälern, Univer-
+1 Das
 
-sitätskliniken oder andern Institutionen freiwillige Meldungen vereinbaren.
+BAG kann mit Ärztinnen oder Ärzten, Laboratorien, Spitälern, Universitätskliniken oder andern Institutionen freiwillige Meldungen vereinbaren.
+
+16
+
+8
+
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4841).
+
+Melde-Verordnung
+
+818.141.1
+
 2 Es bearbeitet die eingehenden Meldungen. Es kann Dritte mit der Auswertung be-
 
 auftragen. Es publiziert die Resultate in seinem Bulletin und stellt die Resultate den
@@ -547,25 +563,19 @@ achtungen gemäss einem Erfassungsprogramm.
 
 ken.
 
-8
-
-Melde-Verordnung
-
-818.141.1
-
 6. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Melde-Verordnung vom 21. September 198711 wird aufgehoben.
+Die Melde-Verordnung vom 21. September 198717 wird aufgehoben.
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 
-11
+17
 
 [AS 1987 1297, 1993 967 Art. 20 Ziff. 2, 1994 2265]
 
