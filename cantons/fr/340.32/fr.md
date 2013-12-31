@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20351/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/20353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 12 décembre 2006
 
 concernant la Commission consultative de libération
 conditionnelle et d’examen de la dangerosité
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 62d, 64b, 86 et 75a du code pénal suisse du 21 décembre
 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du
@@ -26,12 +25,16 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
+
 En général
+
 1 Une Commission consultative de libération conditionnelle et d’examen de
+
 la dangerosité (ci-après : la Commission) est instituée. Ses membres et les
 membres suppléants sont nommés par le Conseil d’Etat pour une période de
 quatre ans.
 2 La Commission relève de la Direction de la sécurité et de la justice.
+
 Art. 2
 
 Composition
@@ -47,7 +50,6 @@ peut déléguer un adjoint ou une adjointe ;
 e) du ou de la chef-fe du Service de probation, qui peut déléguer un
 adjoint ou une adjointe ;
 f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
-
 1
 
 Libération conditionnelle, Commission consultative – O
@@ -63,11 +65,8 @@ prisons assiste aux séances avec voix consultative.
 4 Le secrétariat est assuré par le Service de l’application des sanctions
 pénales et des prisons.
 Art. 3
-
 Tâches
-
 1 La Commission donne son avis au Service de l’application des sanctions
-
 pénales et des prisons :
 a) avant que celui-ci ne décide de la libération conditionnelle de la
 personne condamnée à une peine (art. 86 CP) de plus de deux ans, à une
@@ -78,6 +77,9 @@ institutionnelle (art. 62c al. 1 et 62d CP).
 2 Elle apprécie le caractère dangereux de la personne condamnée lorsqu’il
 est question d’un placement dans un établissement d’exécution des peines
 ouvert ou de l’octroi d’allégements dans l’exécution (art. 75a al. 1 CP).
+3
+Elle peut examiner, sur demande, les cas de la compétence d’une autre
+autorité cantonale. Les modalités sont réglées par convention.
 Art. 4
 
 Fonctionnement
@@ -85,30 +87,28 @@ Fonctionnement
 1 La Commission se réunit autant de fois que nécessaire, mais au moins une
 
 fois par trimestre.
-La Commission, ou une délégation de celle-ci, entend les personnes
+2 La Commission, ou une délégation de celle-ci, entend les personnes
 condamnées si elle l’estime opportun.
 3 Les membres de la Commission ont le droit de visiter et d’interroger, dans
 les établissements et les prisons, les personnes condamnées dont le cas est à
 l’examen.
 4 La Commission prend ses décisions en séance. Toutefois, en cas
 d’urgence, elle peut se prononcer par voie de circulation.
-2
-
 Art. 5
-
 Abrogation
-
 L’arrêté du 27 janvier 1975 concernant la Commission consultative de
 libération conditionnelle (RSF 340.32) est abrogé.
-Art. 6
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2007.
 2
 
 Libération conditionnelle, Commission consultative – O
 
+Art. 6
+
 340.32
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 3
