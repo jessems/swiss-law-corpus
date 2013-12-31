@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° gennaio 2013)
+del 16 dicembre 1994 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1 (Cost.);
@@ -74,7 +74,7 @@ FF 1994 IV 923
 
 172.056.1
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
 
 d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti all’Accordo GATT. I
 servizi automobilistici della Posta svizzera sottostanno alla presente legge
@@ -140,12 +140,12 @@ Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato 
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
 Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, in vigore dal
 1° gen. 2010 (RU 2009 5113 6427; FF 2007 6181).
-Introdotta dal n. 1 dell'art 26 della LF sull’Istituto federale di metrologia, in vigore dal
+Introdotta dal n. 1 dell’art 26 della LF sull’Istituto federale di metrologia, in vigore dal
 1° gen. 2013 (RU 2011 6515; FF 2010 7073).
 
-172.056.1
+Acquisti pubblici. LF
 
-Acquisti pubblici
+172.056.1
 
 2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
 
@@ -227,21 +227,19 @@ c.
 d.
 
 700 000 franchi per:
-
+1. forniture e servizi su incarico di un committente di cui all’articolo 2
+capoverso 2 LAPub,
 3
 
 172.056.1
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
 
-1.
+2.
 
-forniture e servizi su incarico di un committente giusta l’articolo 2
-capoverso 2 LAPub,
 commesse che i servizi automobilistici della Posta Svizzera appaltano
 in esecuzione della loro attività di trasporto passeggeri in Svizzera.8
 
-2.
 2 D’intesa
 
 con il Dipartimento federale dell’economia, della formazione e della
@@ -300,15 +298,15 @@ b.
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
 offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
-Aggiornato giusta l’art. 1 dell’O del DFE del 23 nov. 2011 sull’adeguamento dei valori
-soglia degli acquisti pubblici per gli anni 2012 e 2013, in vigore il 1° gen. 2012 al
-31 dic. 2013 (RU 2011 5581).
+Aggiornato dall’art. 1 dell’O del DEFR del 22 dic. 2013 sull’adeguamento dei valori
+soglia degli acquisti pubblici per gli anni 2014 e 2015, in vigore il 1° gen. 2014 al 31 dic.
+2015 (RU 2013 4395).
 Nuova espr. giusta il n. I 2 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3655).
 
-172.056.1
+Acquisti pubblici. LF
 
-Acquisti pubblici
+172.056.1
 
 c.
 
@@ -393,7 +391,7 @@ RU 1974 1051).
 
 172.056.1
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
 
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
 
@@ -455,9 +453,9 @@ tiva deve essere messa a pubblico concorso singolarmente.
 svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
 6
 
-172.056.1
+Acquisti pubblici. LF
 
-Acquisti pubblici
+172.056.1
 
 trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
@@ -521,7 +519,7 @@ misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 172.056.1
 Art. 2213
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
 
 Conclusione del contratto
 
@@ -600,9 +598,9 @@ all’Accordo GATT e la trasmette al servizio federale competente.
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-172.056.1
+Acquisti pubblici. LF
 
-Acquisti pubblici
+172.056.1
 
 Sezione 5: Procedura e rimedi giuridici
 Art. 26
@@ -680,7 +678,7 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 172.056.1
 Art. 31
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
 
 Motivi di ricorso
 
@@ -740,9 +738,9 @@ RS 170.32
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-172.056.1
+Acquisti pubblici. LF
 
-Acquisti pubblici
+172.056.1
 
 Sezione 6: Disposizioni finali
 Art. 36
@@ -779,4 +777,4 @@ DCF dell’11 dic. 1995
 
 12
 
-Regolamenti per l'amministrazione
+Consiglio federale e Amministrazione federale
