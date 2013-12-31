@@ -3,36 +3,34 @@ jurisdiction: "SZ"
 number: "311.200"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/82787/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16774"
 format: "pdf"
 ---
 
 311.200
 Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven
-(Vom 28. Januar 1988)
 
 1
 
-2
+(Vom 28. Januar 1988) 2
 
 Der Kantonsrat,
-gestützt auf die Bestimmungen der Bundesgesetzgebung (Bundesgesetz über
-die Vorbereitung der Krisenbekämpfung und Arbeitsbeschaffung vom 30. Sep3
-tember 1954 und Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbe4
-schaffungsreserven vom 20. Dezember 1985 ) und nach Einsicht einer Vorlage
-des Regierungsrates,
+gestützt auf die Bestimmungen der Bundesgesetzgebung (Bundesgesetz über die
+Vorbereitung der Krisenbekämpfung und Arbeitsbeschaffung vom 30. September
+1954 3 und Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven vom 20. Dezember 1985 4) und nach Einsicht einer Vorlage des
+Regierungsrates,
 
 beschliesst:
 I. Allgemeines
 §1
-1
-
 Der Kanton, die Bezirke und Gemeinden gewähren den Unternehmen, die nach
 dem Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven vom 20. Dezember 1985 Reserven ausscheiden, Steuervergünstigungen.
 2
 Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten die Bestimmungen des Bundesrechts.
+1
+
 II. Bildung von Arbeitsbeschaffungsreserven
 §2
 
@@ -44,40 +42,35 @@ mit mindestens zehn Arbeitnehmern berücksichtigen.
 
 2. Jährliche Einlagen und Höchststand
 
-1
-
 Die jährlichen Einlagen gelten als geschäftsmässig begründet, soweit sie 15
 Prozent der bundesrechtlichen Berechnungsgrundlagen nicht übersteigen und
 mindestens Fr. 10 000.- erreichen.
 2
 Der Gesamtbestand an Arbeitsbeschaffungsreserven darf 20 Prozent der massgebenden jährlichen Lohnsumme im Sinne der AHV-Gesetzgebung nicht übersteigen.
-III. Steuerliche Behandlung
-§4
+1
 
-5
+III. Steuerliche Behandlung
+§45
 
 1. Bemessung der Steuervergünstigung
 
-1
-
 Die jährlichen Einlagen in die Arbeitsbeschaffungsreserven gelten bei den
 direkten Steuern als geschäftsmässig begründete Aufwendungen.
-SRSZ 31.1.2001
+
+1
+
+SRSZ 1.2.2014
 
 1
 
 311.200
-2
-
 Die Arbeitsbeschaffungsreserven sind steuerrechtlich den offenen Reserven
 gleichgestellt, die aus versteuertem Einkommen oder Reingewinn gebildet werden.
-§5
+2
 
-6
+§56
 
 2. Nachträgliche Besteuerung
-
-1
 
 Der aufgelöste Reservenbetrag wird durch den Kanton, die Bezirke und Gemeinden besteuert, wenn das Unternehmen:
 a) den Verwendungsnachweis nicht ordnungsgemäss erbringt,
@@ -87,6 +80,8 @@ c) den Sitz oder eine Betriebsstätte ins Ausland verlegt.
 Auf den ausgelösten Reservebetrag ist getrennt vom übrigen Einkommen oder
 Reingewinn eine volle Jahressteuer zum Höchstsatz geschuldet. Die Verrechnung
 mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
+1
+
 IV. Verfahren, Strafbestimmungen und Vollzug
 §6
 
@@ -110,8 +105,7 @@ V. Schluss- und Übergangsbestimmungen
 
 Führt das Unternehmen Arbeitsbeschaffungsmassnahmen durch, muss es vorab
 die Arbeitsbeschaffungsreserven nach dem Gesetz vom 12. März 1952 über
-7
-Krisenbekämpfung und Arbeitsbeschaffung verwenden.
+Krisenbekämpfung und Arbeitsbeschaffung 7 verwenden.
 § 10
 
 2. Änderung bisherigen Rechts
@@ -126,42 +120,44 @@ wird wie folgt geändert:
 Reserven nach diesem Gesetz können nach Inkrafttreten des Gesetzes über die
 steuerbegünstigten Arbeitsbeschaffungsreserven vom 28. Januar 1988 nicht
 mehr gebildet werden.
-§ 11
+§ 11 8
 
-3. Inkrafttreten und erstmalige Anwendung
+3. Referendum, Publikation, Inkrafttreten
 
-1
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet. Es tritt nach Annahme
-durch das Volk am 1. Januar 1989 in Kraft.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Es tritt nach Annahme durch das Volk am 1. Januar 1989 in Kraft. 9 Der Regierungsrat wird mit dem Vollzug beauftragt.
+4
 Reserven nach diesem Gesetze können erstmals für die in das Jahr 1988
 fallenden Geschäftsabschlüsse gebildet werden.
-3
-8
-Dieses Gesetz wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in
-die Gesetzsammlung aufgenommen.
-
 1
 
-GS 17-794 mit Änderung vom 9. Februar 2000 (Steuergesetz, Abl 2000 1123).
-Angenommen in der Volksabstimmung vom 25. September 1988 mit 8896 Ja gegen 4975
-Nein (Abl 1988 1001).
+1
+GS 17-794 mit Änderungen vom 9. Februar 2000 (Steuergesetz, Abl 2000 1123) und vom 17.
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
+Angenommen in der Volksabstimmung vom 25. September 1988 mit 8896 Ja gegen 4975 Nein
+(Abl 1988 1001).
 3
 SR 823.31.
 4
 AS 1988 1420.
 5
+
 Abs. 2 in der Fassung vom 9. Februar 2000.
-6
 Abs. 2 in der Fassung vom 9. Februar 2000.
 7
 SRSZ 311.300.
 8
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom, Abs. 4 neu eingefügt am 17. Dezember 2013.
+9
 In Kraft getreten am 1. Januar 1989 (Abl 1988 1001); Änderung vom 9. Februar 2000 am 1.
-Januar 2001 (Abl 2000 1529).
-2
+Januar 2001 (Abl 2000 1529) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974).
+6
 
-SRSZ 31.1.2001
+SRSZ 1.2.2014
 
 3
