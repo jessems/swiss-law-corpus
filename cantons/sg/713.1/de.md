@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.1"
 title: "Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/713.1/versions/860/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/713.1/versions/861/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15069"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum eidgenössischen Eisenbahngesetz
 
-vom 07.02.1971 (Stand 01.01.2013)
+vom 07.02.1971 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -43,7 +43,7 @@ als Gesetz:[^4]
 
 - a) das Angebot auf einer von der Regierung bezeichneten Linie erbracht wird;
 - b) das Angebot und die Abgeltung im voraus in einer Vereinbarung festgelegt werden;
-- c) eine Mindestzahl von Fahrgästen erreicht wird.
+- c)\* ein Mindestmass an Wirtschaftlichkeit und Nachfrage erreicht wird.
 
 <sup>3</sup> Abgeltungen für grenzüberschreitende Angebote werden geleistet, wenn sich die Interessierten ausserhalb des Kantons angemessen beteiligen. Auf die Beteiligung kann für kurze Teilstrecken ausserhalb des Kantons ausnahmsweise verzichtet werden.
 
@@ -86,7 +86,7 @@ als Gesetz:[^4]
 
 - a)\* beschliesst im Rahmen der zur Verfügung stehenden Kredite über Beiträge für technische Verbesserungen und Betriebsumstellungen, wenn der einzelne Beitrag Kanton und Gemeinden zusammen mit weniger als sechs Millionen Franken belastet;
 - b) bezeichnet durch Verordnung die abgeltungsberechtigten Linien des Agglomerations-[^11], des Regional-[^12] und des Ortsverkehrs mit regionaler Bedeutung;[^13]
-- c) legt durch Verordnung die Mindestzahl von Fahrgästen fest;
+- c)\* legt durch Verordnung das Mindestmass an Wirtschaftlichkeit und Nachfrage fest;
 - d) bestimmt die Gemeindeanteile.
 
 ###### Art. 8\* c) Departement
@@ -123,6 +123,7 @@ nGS 7, 467
 | Art. 1 | geändert | 32–20 | 09.01.1997 | *keine Angabe* |
 | Art. 1<sup>bis</sup> | eingefügt | 13–16 | 26.02.1978 | *keine Angabe* |
 | Art. 2 | geändert | 32–20 | 09.01.1997 | *keine Angabe* |
+| Art. 2, Abs. 2, c) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 2, Abs. 4 | eingefügt | 2013-006 | 06.08.2013 | 01.01.2013 |
 | Art. 2, Abs. 5 | eingefügt | 2013-006 | 06.08.2013 | 01.01.2013 |
 | Art. 2<sup>bis</sup> | eingefügt | 32–20 | 09.01.1997 | *keine Angabe* |
@@ -135,6 +136,7 @@ nGS 7, 467
 | Art. 6, Abs. 1 | geändert | 2013-006 | 06.08.2013 | 01.01.2013 |
 | Art. 7 | geändert | 32–20 | 09.01.1997 | *keine Angabe* |
 | Art. 7, Abs. 1, a) | geändert | 2013-006 | 06.08.2013 | 01.01.2013 |
+| Art. 7, Abs. 1, c) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 8 | geändert | 32–20 | 09.01.1997 | *keine Angabe* |
 | Art. 9 | eingefügt | 23–80 | 25.09.1988 | *keine Angabe* |
 
@@ -154,12 +156,14 @@ nGS 7, 467
 | 09.01.1997 | *keine Angabe* | Art. 7 | geändert | 32–20 |
 | 09.01.1997 | *keine Angabe* | Art. 8 | geändert | 32–20 |
 | 31.01.2012 | *keine Angabe* | Art. 3 | geändert | 47–57 |
+| 06.08.2013 | 01.01.2014 | Art. 2, Abs. 2, c) | geändert | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 2, Abs. 4 | eingefügt | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 2, Abs. 5 | eingefügt | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 3, Abs. 1, a) | geändert | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 6 | Artikeltitel geändert | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 6, Abs. 1 | geändert | 2013-006 |
 | 06.08.2013 | 01.01.2013 | Art. 7, Abs. 1, a) | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 7, Abs. 1, c) | geändert | 2013-006 |
 
 [^1]: ABl 1969, 1282.
 [^2]: aufgehoben, nGS 25–61 (sGS 111.1).
