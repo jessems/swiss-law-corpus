@@ -3,240 +3,170 @@ jurisdiction: "SH"
 number: "172.201"
 title: "Verordnung über die Gebühren im kantonalen Verwaltungsverfahren"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/71304/de"
+version: "2014-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.201/versions/1856/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14113"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.201
 
-Verordnung
-über die Gebühren
-im kantonalen Verwaltungsverfahren
+Verordnung über die Gebühren im kantonalen Verwaltungsverfahren
+
 (Verwaltungsgebührenverordnung)
-vom 16. Oktober 1973
+
+Vom 16.10.1973 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 13 des Gesetzes über den Rechtsschutz in
-1)
-Verwaltungssachen ,
-verordnet:
 
-A. Allgemeine Bestimmungen
-§1
-Diese Verordnung regelt die Gebühren im Verfahren vor den Ver- Geltungsbereich
-waltungsbehörden des Kantons, soweit nicht besondere eidgenös- a) Grundsatz
-sische oder kantonale Vorschriften in Gesetzen, Dekreten oder
-Verordnungen bestehen.
-§2
-b) Ausnahmen
-Diese Verordnung findet keine Anwendung auf:
-1. die in der Zivil- und Strafrechtspflege erhobenen Gebühren sowie die Gebühren im verwaltungsgerichtlichen Verfahren;
-2. die Grundbuch- und Vermessungsgebühren;
-3. die Gebühren für die Benützung öffentlicher Sachen und Einrichtungen (Strassen, Schulen, Krankenanstalten, Verkehrsbetriebe usw.) und für die Abnahme von Prüfungen vor staatlichen Kommissionen und an öffentlichen Schulen und Lehranstalten;
-4. die Entschädigung für Dienstleistungen im Interesse Dritter
-ausserhalb eines Verwaltungsverfahrens;
-5. die Preise für amtliche Drucksachen und Materialien.
-Amtsblatt 1973, S. 1651; Rechtsbuch 1964, Nr. 9d.
-Schaffhauser Rechtsbuch 1997
+in Ausführung von Art. 13 des Gesetzes über den Rechtsschutz in Verwaltungssachen[^1],
 
-1/2013
+beschliesst:
 
-1
+# 1 Allgemeine Bestimmungen
 
-172.201
+###### § 1 Geltungsbereich: Grundsatz
 
-Gebührenpflicht
+<sup>1</sup> Diese Verordnung regelt die Gebühren im Verfahren vor den Verwaltungsbehörden des Kantons, soweit nicht besondere eidgenössische oder kantonale Vorschriften in Gesetzen, Dekreten oder Verordnungen bestehen.
 
-Verzicht
+###### § 2 Geltungsbereich: Ausnahmen
 
-Gebührenansätze
+<sup>1</sup> Diese Verordnung findet keine Anwendung auf:
 
-Bemessung
+- 1. die in der Zivil- und Strafrechtspflege erhobenen Gebühren sowie die Gebühren im verwaltungsgerichtlichen Verfahren
+- 2. die Grundbuch- und Vermessungsgebühren
+- 3. die Gebühren für die Benützung öffentlicher Sachen und Einrichtungen (Strassen, Schulen, Krankenanstalten, Verkehrsbetriebe usw.) und für die Abnahme von Prüfungen vor staatlichen Kommissionen und an öffentlichen Schulen und Lehranstalten
+- 4. die Entschädigung für Dienstleistungen im Interesse Dritter ausserhalb eines Verwaltungsverfahrens
+- 5. die Preise für amtliche Drucksachen und Materialien
+- 6. \* die Gebühren im Bereich Geoinformation
 
-Barauslagen
+###### § 3 Gebührenpflicht
 
-2
+<sup>1</sup> Alle Verfahren vor den Verwaltungsbehörden sind gebührenpflichtig, sofern die unentgeltliche Verrichtung nicht vorgesehen ist.
 
-Verwaltungsgebührenverordnung
+<sup>2</sup> Nicht gebührenpflichtig ist die Gewährung von Staatsbeiträgen, Stipendien usw.
 
-§3
-Alle Verfahren vor den Verwaltungsbehörden sind gebührenpflichtig, sofern die unentgeltliche Verrichtung nicht vorgesehen ist.
-2
-Nicht gebührenpflichtig ist die Gewährung von Staatsbeiträgen,
-Stipendien usw.
-3 Den staatlichen Amtsstellen und Anstalten, mit Ausnahme der
-Kantonalbank, sowie den Gemeinden werden keine Gebühren
-auferlegt.
-1
+<sup>3</sup> Den staatlichen Amtsstellen und Anstalten, mit Ausnahme der Kantonalbank, sowie den Gemeinden werden keine Gebühren auferlegt.
 
-§4
-Auf die Erhebung einer Gebühr kann ganz oder teilweise verzichtet
-werden:
-1. wenn das Verfahren nicht zum Abschluss gelangt;
-2. wenn der Gebührenpflichtige sich in einer Notlage befindet
-oder wenn die Bezahlung der Gebühr für ihn eine soziale Härte
-bedeuten würde. Fürsorgebedürftige haben in der Regel keine
-Gebühren zu entrichten.
-§5
-1 Die Gebührenansätze richten sich, soweit sie nicht in Gesetzen
-oder Dekreten des Grossen Rates festgelegt sind, nach dem
-nachstehenden allgemeinen Gebührentarif und nach besonderen
-Gebührentarifen, die vom Regierungsrat erlassen werden.
-2 Die allgemeinen Gebühren dieser Verordnung werden erhoben,
-wenn weder besondere Gebührenansätze festgesetzt sind noch
-Unentgeltlichkeit vorgeschrieben ist.
-§6
-Innerhalb des Gebührenrahmens sind die Gebühren nach dem
-Zeit- und Arbeitsaufwand sowie nach der Bedeutung des Geschäftes zu bemessen. Das Interesse des Gebührenpflichtigen und seine wirtschaftliche Leistungsfähigkeit können berücksichtigt werden.
-§7
-1 Kleinere Barauslagen sind in der Staatsgebühr in der Regel enthalten.
-2 Erhebliche Barauslagen, wie Entschädigungen für Übersetzer,
-Sachverständige und Auskunftspersonen, Spesenentschädigungen bei Tätigkeit ausserhalb des Amtssitzes usw., werden besonders in Rechnung gestellt.
+###### § 4 Verzicht
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Auf die Erhebung einer Gebühr kann ganz oder teilweise verzichtet werden:
 
-Verwaltungsgebührenverordnung
+- 1. wenn das Verfahren nicht zum Abschluss gelangt
+- 2. wenn der Gebührenpflichtige sich in einer Notlage befindet oder wenn die Bezahlung der Gebühr für ihn eine soziale Härte bedeuten würde. Fürsorgebedürftige haben in der Regel keine Gebühren zu entrichten
 
-172.201
+###### § 5 Gebührenansätze
 
-3
-Als Barauslagen gelten auch die Kosten für besondere medizinische und technische Untersuchungen und Abklärungen durch
-Sachverständige in der kantonalen Verwaltung, die in einem Ver2)
-waltungs- oder Rechtsmittelverfahren erforderlich sind.
+<sup>1</sup> Die Gebührenansätze richten sich, soweit sie nicht in Gesetzen oder Dekreten des Grossen Rates festgelegt sind, nach dem nachstehenden allgemeinen Gebührentarif und nach besonderen Gebührentarifen, die vom Regierungsrat erlassen werden.
 
-§8
-Die Gebühren werden von den für die gebührenpflichtigen Amts- Gebührenfestsetzung
-handlungen zuständigen Organen festgesetzt.
-2 Wirken an einem gebührenpflichtigen Verwaltungsakt mehrere
-Amtsstellen mit, so werden die Gebühren aufgrund des gesamten
-Zeit- und Arbeitsaufwandes durch diejenige Stelle erhoben, wel5)
-cher die Entscheidung zusteht.
-1
+<sup>2</sup> Die allgemeinen Gebühren dieser Verordnung werden erhoben, wenn weder besondere Gebührenansätze festgesetzt sind noch Unentgeltlichkeit vorgeschrieben ist.
 
-§9
-Der Einzug der Gebühren obliegt dem Finanzdepartement. Die- Bezug
-ses kann die Amtsstelle, welche die Gebühr festgesetzt hat, zum
-2)
-Einzug ermächtigen.
-2 Die von kantonalen Amtsstellen erhobenen Gebühren fallen,
-wenn keine besondere Verwendung vorgesehen ist, in die Staatskasse.
-1
+###### § 6 Bemessung
 
-§ 10
-Sind für einen Verwaltungsakt mehrere Personen gebührenpflich- Haftung
-tig, so haften sie mangels anderer Regelung solidarisch.
-§ 11
-1
-Bei unverschuldeten erheblichen Zahlungsschwierigkeiten des Erlass,
-Gebührenpflichtigen kann auf schriftliches Gesuch hin die Zah- Stundung
-lungsfrist erstreckt oder Ratenzahlung bewilligt werden.
-2 Liegen Verhältnisse vor, bei denen die Bezahlung der Gebühr
-unmöglich oder zur grossen Härte wird, kann auf schriftliches Gesuch hin ein gänzlicher oder teilweiser Erlass der Gebühr gewährt
-werden. Als Erlassgründe gelten insbesondere Unterstützungsbedürftigkeit oder eine finanzielle Notlage zufolge Erwerbsunfähigkeit, andauernder Krankheit, Arbeitslosigkeit und dergleichen.
-3 Über Erlass und Stundung entscheidet das Finanzdepartement. 2)
+<sup>1</sup> Innerhalb des Gebührenrahmens sind die Gebühren nach dem Zeit- und Arbeitsaufwand sowie nach der Bedeutung des Geschäftes zu bemessen. Das Interesse des Gebührenpflichtigen und seine wirtschaftliche Leistungsfähigkeit können berücksichtigt werden.
 
-Schaffhauser Rechtsbuch 1997
+###### § 7 Barauslagen
 
-1/2013
+<sup>1</sup> Kleinere Barauslagen sind in der Staatsgebühr in der Regel enthalten.
 
-3
+<sup>2</sup> Erhebliche Barauslagen, wie Entschädigungen für Übersetzer, Sachverständige und Auskunftspersonen, Spesenentschädigungen bei Tätigkeit ausserhalb des Amtssitzes usw., werden besonders in Rechnung gestellt.
 
-172.201
+<sup>3</sup> Als Barauslagen gelten auch die Kosten für besondere medizinische und technische Untersuchungen und Abklärungen durch Sachverständige in der kantonalen Verwaltung, die in einem Verwaltungs- oder Rechtsmittelverfahren erforderlich sind. \*
 
-Verwaltungsgebührenverordnung
+###### § 8 Gebührenfestsetzung
 
-B. Allgemeiner Gebührentarif
-5)
+<sup>1</sup> Die Gebühren werden von den für die gebührenpflichtigen Amtshandlungen zuständigen Organen festgesetzt.
 
-Verwaltungsverfahren
+<sup>2</sup> Wirken an einem gebührenpflichtigen Verwaltungsakt mehrere Amtsstellen mit, so werden die Gebühren aufgrund des gesamten Zeit- und Arbeitsaufwandes durch diejenige Stelle erhoben, welcher die Entscheidung zusteht. \*
 
-§ 12
-Für Entscheide, Bewilligungen, Genehmigungen, die Ausübung
-behördlicher Kontrollfunktionen sowie für andere Verrichtungen in
-Verwaltungssachen werden unter Vorbehalt besonderer Ansätze
-Gebühren im nachfolgenden Rahmen bezogen:
-Fr.
-Regierungsrat
-500 - 10'000
-Departemente des Regierungsrates und
-Erziehungsrat
-250 - 6'000
-Übrige kantonale Dienststellen
-200 - 5'000
-5)
+###### § 9 Bezug
 
-Rechtsmittelverfahren
+<sup>1</sup> Der Einzug der Gebühren obliegt dem Finanzdepartement. Dieses kann die Amtsstelle, welche die Gebühr festgesetzt hat, zum Einzug ermächtigen. \*
 
-§ 13
-1 Im Rekurs-, Beschwerde und in anderen Rechtsmittelverfahren
-sowie im Verfahren um Wiedererwägung einer Verfügung beträgt
-die Staatsgebühr
-Fr.
-Regierungsrat und von ihm gewählte Verwaltungsrekurskommissionen sowie Erziehungsrat
-500 - 10'000
-Departemente des Regierungsrates und übrige
-kantonale Verwaltungsbehörden
-250 - 5'000
-2
-Wird eine Streitigkeit nicht durch materiellen Entscheid, sondern
-durch Abschreibungsverfügung oder Nichteintretensentscheid erledigt, so kann die Staatsgebühr auf die Hälfte des Mindestbetrages festgesetzt oder ganz erlassen werden.
-1)
+<sup>2</sup> Die von kantonalen Amtsstellen erhobenen Gebühren fallen, wenn keine besondere Verwendung vorgesehen ist, in die Staatskasse.
 
-Akteneinsicht
-und Auskünfte
+###### § 10 Haftung
 
-§ 14
-Für die Einsichtgabe in amtliche Akten oder Auskunft über ihren
-Inhalt ausserhalb eines durch Verfügung oder Entscheid abzuschliessenden Verfahrens kann eine Gebühr von 20 bis 200 Franken erhoben werden.
-2)
+<sup>1</sup> Sind für einen Verwaltungsakt mehrere Personen gebührenpflichtig, so haften sie mangels anderer Regelung solidarisch.
 
-Fotokopien
+###### § 11 Erlass, Stundung
 
-4
+<sup>1</sup> Bei unverschuldeten erheblichen Zahlungsschwierigkeiten des Gebührenpflichtigen kann auf schriftliches Gesuch hin die Zahlungsfrist erstreckt oder Ratenzahlung bewilligt werden.
 
-§ 15
-1 Für Fotokopien von Verfügungen, Entscheiden oder Aktenstücken werden pro Fotokopie 2 Franken, im Minimum 10 Franken
-erhoben.
-2 Bei Auflagen von über 30 Kopien wird eine Grundgebühr von 30
-Franken sowie zuzüglich 1 Franken pro Fotokopie erhoben.
+<sup>2</sup> Liegen Verhältnisse vor, bei denen die Bezahlung der Gebühr unmöglich oder zur grossen Härte wird, kann auf schriftliches Gesuch hin ein gänzlicher oder teilweiser Erlass der Gebühr gewährt werden. Als Erlassgründe gelten insbesondere Unterstützungsbedürftigkeit oder eine finanzielle Notlage zufolge Erwerbsunfähigkeit, andauernder Krankheit, Arbeitslosigkeit und dergleichen.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Über Erlass und Stundung entscheidet das Finanzdepartement. \*
 
-Verwaltungsgebührenverordnung
+# 2 Allgemeiner Gebührentarif
 
-172.201
+###### § 12 \* Verwaltungsverfahren
 
-C. Schlussbestimmungen
-§ 16
-Durch diese Verordnung wird die Verordnung des Regierungsrates Aufhebung bisüber die Erhebung von Staatsgebühren im Rekurs- und Beschwer- herigen Rechts
-deverfahren vor dem Regierungsrat und seinen Direktionen vom
-20. September 1965 aufgehoben.
-§ 17
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Inkrafttreten
-4)
-Kraft und ist in die kantonale Gesetzessammlung aufzunehmen.
-Sie ist auf alle bei Inkrafttreten hängigen Verfahren anzuwenden.
+<sup>1</sup> Für Entscheide, Bewilligungen, Genehmigungen, die Ausübung behördlicher Kontrollfunktionen sowie für andere Verrichtungen in Verwaltungssachen werden unter Vorbehalt besonderer Ansätze Gebühren im nachfolgenden Rahmen bezogen:
 
-Fussnoten:
-1) SHR 172.200.
-2) Fassung gemäss RRB vom 18. Dezember 1990, in Kraft getreten
-am 4. Januar 1991 (Amtsblatt 1991, S. 15).
-4) Amtsblatt 1973, S. 1651.
-5) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
-August 2012, (Amtsblatt 2012, S. 775).
+- a) Regierungsrat:
+- b) Departemente des Regierungsrates und Erziehungsrat:
+- c) Übrige kantonale Dienststellen:
 
-Schaffhauser Rechtsbuch 1997
+###### § 13 \* Rechtsmittelverfahren
 
-1/2013
+<sup>1</sup> Im Rekurs-, Beschwerde und in anderen Rechtsmittelverfahren sowie im Verfahren um Wiedererwägung einer Verfügung beträgt die Staatsgebühr:
 
-5
+- a) Regierungsrat und von ihm gewählte Verwaltungsrekurskommissionen sowie Erziehungsrat:
+- b) Departemente des Regierungsrates und übrige kantonale Verwaltungsbehörden:
 
-172.201
+<sup>2</sup> Wird eine Streitigkeit nicht durch materiellen Entscheid, sondern durch Abschreibungsverfügung oder Nichteintretensentscheid erledigt, so kann die Staatsgebühr auf die Hälfte des Mindestbetrages festgesetzt oder ganz erlassen werden.
 
-6
+###### § 14 \* Akteneinsicht und Auskünfte
 
-Verwaltungsgebührenverordnung
+<sup>1</sup> Für die Einsichtgabe in amtliche Akten oder Auskunft über ihren Inhalt ausserhalb eines durch Verfügung oder Entscheid abzuschliessenden Verfahrens kann eine Gebühr von Fr. 20.00 bis Fr. 200.00 erhoben werden.
 
-Schaffhauser Rechtsbuch 1997
+###### § 15 \* Fotokopien
+
+<sup>1</sup> Für Fotokopien von Verfügungen, Entscheiden oder Aktenstücken werden pro Fotokopie Fr. 2.00, im Minimum Fr. 10.00 erhoben.
+
+<sup>2</sup> Bei Auflagen von über 30 Kopien wird eine Grundgebühr von Fr. 30.00 sowie zuzüglich Fr. 1.00 pro Fotokopie erhoben.
+
+# 3 Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Durch diese Verordnung wird die Verordnung des Regierungsrates über die Erhebung von Staatsgebühren im Rekurs- und Beschwerdeverfahren vor dem Regierungsrat und seinen Direktionen vom 20. September 1965 aufgehoben.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft[^2] und ist in die kantonale Gesetzessammlung aufzunehmen. Sie ist auf alle bei Inkrafttreten hängigen Verfahren anzuwenden.
+
+Abl. 1973, S. 1651
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.10.1973 | 26.10.1973 | Erlass | Erstfassung | Abl. 1973, S. 1651 |
+| 18.12.1990 | 04.01.1991 | § 7 Abs. 3 | geändert | Abl. 1991, S. 15 |
+| 18.12.1990 | 04.01.1991 | § 9 Abs. 1 | geändert | Abl. 1991, S. 15 |
+| 18.12.1990 | 04.01.1991 | § 11 Abs. 3 | geändert | Abl. 1991, S. 15 |
+| 18.12.1990 | 04.01.1991 | § 14 | totalrevidiert | Abl. 1991, S. 15 |
+| 18.12.1990 | 04.01.1991 | § 15 | totalrevidiert | Abl. 1991, S. 15 |
+| 22.05.2012 | 01.08.2012 | § 8 Abs. 2 | geändert | Abl. 2012, S. 775 |
+| 22.05.2012 | 01.08.2012 | § 12 | totalrevidiert | Abl. 2012, S. 775 |
+| 22.05.2012 | 01.08.2012 | § 13 | totalrevidiert | Abl. 2012, S. 775 |
+| 03.12.2013 | 01.01.2014 | § 2 Abs. 1, 6. | eingefügt | Abl. 2013, S. 1801 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.10.1973 | 26.10.1973 | Erstfassung | Abl. 1973, S. 1651 |
+| § 2 Abs. 1, 6. | 03.12.2013 | 01.01.2014 | eingefügt | Abl. 2013, S. 1801 |
+| § 7 Abs. 3 | 18.12.1990 | 04.01.1991 | geändert | Abl. 1991, S. 15 |
+| § 8 Abs. 2 | 22.05.2012 | 01.08.2012 | geändert | Abl. 2012, S. 775 |
+| § 9 Abs. 1 | 18.12.1990 | 04.01.1991 | geändert | Abl. 1991, S. 15 |
+| § 11 Abs. 3 | 18.12.1990 | 04.01.1991 | geändert | Abl. 1991, S. 15 |
+| § 12 | 22.05.2012 | 01.08.2012 | totalrevidiert | Abl. 2012, S. 775 |
+| § 13 | 22.05.2012 | 01.08.2012 | totalrevidiert | Abl. 2012, S. 775 |
+| § 14 | 18.12.1990 | 04.01.1991 | totalrevidiert | Abl. 1991, S. 15 |
+| § 15 | 18.12.1990 | 04.01.1991 | totalrevidiert | Abl. 1991, S. 15 |
+
+[^1]: SHR 172.200.
+[^2]: Amtsblatt 1973, S. 1651.
