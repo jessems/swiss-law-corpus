@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "145.111"
-title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
+title: "Personal - und Besoldungsverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/83030/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Personal- und Besoldungsverordnung[^1]
+# Personal- und Besoldungsverordnung (Personalverordnung, PV)[^1]
 
 (Vom 4. Dezember 2007)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 67 der Personal- und Besoldungsverordnung vom 26. Juni 1991,[^2]
+gestützt auf § 67 des Personalgesetzes vom 26. Juni 1991 (PG),[^2]
 
 beschliesst:
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Vollzugsverordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit die Personal- und Besoldungsverordnung angewendet wird.
+<sup>1</sup> Diese Vollzugsverordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit das Personalgesetz angewendet wird.
 
-<sup>2</sup> Vorbehalten bleiben besondere Verordnungen für einzelne Personalgruppen.
+<sup>2</sup> Vorbehalten bleiben besondere Erlasse für einzelne Personalgruppen.
 
 ###### § 2 Nebenamtliche Mitarbeiterinnen und Mitarbeiter
 
@@ -58,13 +58,13 @@ Für Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsor
 
 <sup>2</sup> Sie entscheiden in ihrer Eigenschaft als Anstellungsbehörde über:
 
-- a) die Besetzung offener Stellen (§ 5 PBV);
-- b) die Begründung des Arbeitsverhältnisses (§ 13 PBV);
-- c) die Verlängerung der Probezeit (§ 17 Abs. 2 PBV);
-- d) die Änderung des Arbeitsverhältnisses (§ 18 PBV);
-- e) die Bewilligung von Teilzeitarbeit (§ 34 PBV);
-- f) die Wohnsitzpflicht (§ 38 PBV);
-- g) die Einreihung, die Einweisung und die Neueinreihung (§§ 44 Abs. 2, 45, 46 und 46a PBV).
+- a) die Besetzung offener Stellen (§ 5 PG);
+- b) die Begründung des Arbeitsverhältnisses (§ 13 PG);
+- c) die Verlängerung der Probezeit (§ 17 Abs. 2 PG);
+- d) die Änderung des Arbeitsverhältnisses (§ 18 PG);
+- e) die Bewilligung von Teilzeitarbeit (§ 34 PG);
+- f) die Wohnsitzpflicht (§ 38 PG);
+- g) die Einreihung, die Einweisung und die Neueinreihung (§§ 44 Abs. 2, 45, 46 und 46a PG).
 
 <sup>3</sup> Vorbehalten bleiben das Wahlrecht des Kantonsrates und die Befugnisse der Gerichte und Anstalten nach der Gesetzgebung. Soweit keine andere Regelung gilt, sind die selbstständigen Anstalten den Departementen gleichgestellt.
 
@@ -74,17 +74,17 @@ Für Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsor
 
 <sup>2</sup> Er beschliesst insbesondere über
 
-- a) den Stellenplan und den Einreihungsplan (§§ 4 und 44 PBV);
-- b) die Einreihung, Einweisung und Beförderung der Beamtinnen und Beamten (§ 7 Abs. 2 PBV);
-- c) die Festsetzung von Überbrückungsrenten (§ 21e PBV);
-- d) die Festsetzung von Abfindungen und Entschädigungen (§ 21g PBV);
-- e) die Gewährung von Rechtsschutz (§ 27 Abs. 2 PBV);
-- f) die Anerkennung als Kadermitarbeiterin oder Kadermitarbeiter (§ 43 Abs. 2 PBV);
-- g) die Beförderung von Führungskräften I und II gemäss Einreihungsplan (§ 47 PBV);
-- h) den Teuerungsausgleich (§ 48 PBV);
-- i) die Gewährung von Leistungszulagen, Arbeitsmarktzulagen und Funktionszulagen (§§ 50, 52 und 52a PBV).
+- a) den Stellenplan und den Einreihungsplan (§§ 4 und 44 PG);
+- b) die Einreihung, Einweisung und Beförderung der Beamtinnen und Beamten (§ 7 Abs. 2 PG);
+- c) die Festsetzung von Überbrückungsrenten (§ 21e PG);
+- d) die Festsetzung von Abfindungen und Entschädigungen (§ 21g PG);
+- e) die Gewährung von Rechtsschutz (§ 27 Abs. 2 PG);
+- f) die Anerkennung als Kadermitarbeiterin oder Kadermitarbeiter (§ 43 Abs. 2 PG);
+- g) die Beförderung von Führungskräften I und II gemäss Einreihungsplan (§ 47 PG);
+- h) den Teuerungsausgleich (§ 48 PG);
+- i) die Gewährung von Leistungszulagen, Arbeitsmarktzulagen und Funktionszulagen (§§ 50, 52 und 52a PG).
 
-<sup>3</sup> Der Regierungsrat vertritt den Kanton im Klageverfahren vor dem Verwaltungsgericht (§ 62 PBV).
+<sup>3</sup> Der Regierungsrat vertritt den Kanton im Klageverfahren vor dem Verwaltungsgericht (§ 62 PG).
 
 ###### § 6 Departemente
 
@@ -92,10 +92,10 @@ Für Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsor
 
 <sup>2</sup> Sie entscheiden über
 
-- a) die Beendigung des Arbeitsverhältnisses (§ 18 PBV);
-- b) die Versetzung in den vorzeitigen Ruhestand (§ 21d PBV);
-- c) die Erteilung eines Verweises (§ 30a PBV);
-- d) die Bewilligung einer Nebenbeschäftigung (§ 39 PBV);
+- a) die Beendigung des Arbeitsverhältnisses (§ 18 PG);
+- b) die Versetzung in den vorzeitigen Ruhestand (§ 21d PG);
+- c) die Erteilung eines Verweises (§ 30a PG);
+- d) die Bewilligung einer Nebenbeschäftigung (§ 39 PG);
 - e) die Beförderungen, die nicht dem Regierungsrat vorbehalten sind.
 
 ###### § 7 Finanzdepartement
@@ -243,11 +243,11 @@ Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
 
 <sup>2</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der Regierungsrat den Anspruch kürzen.
 
-###### § 24 e) Unfallversicherung
+###### § 24[^3] e) Unfallversicherung
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^3] gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^4] gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
 
-<sup>2</sup> Die Prämien gehen zu Lasten des Kantons. Die Prämien für die Versicherung von Nichtberufsunfällen können teilweise auf die Mitarbeiterinnen und Mitarbeiter überwälzt werden.
+<sup>2</sup> Die Prämien gehen zulasten des Kantons. Die Prämien für die Versicherung von Nichtberufsunfällen können auf die Mitarbeiterinnen und Mitarbeiter überwälzt werden.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
@@ -323,7 +323,7 @@ Ferientage können nachbezogen werden, soweit Krankheits- oder Unfalltage währe
 
 <sup>4</sup> In besonderen Fällen, namentlich bei Naturereignissen, kann der Regierungsrat einem bestimmten Personenkreis für die erforderliche Dauer einen Kurzurlaub bewilligen.
 
-###### § 33[^4] Dienstabwesenheit – a) Begriffe
+###### § 33[^5] Dienstabwesenheit – a) Begriffe
 
 Als Dienstabwesenheit werden anerkannt:
 
@@ -403,7 +403,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 <sup>3</sup> Der Regierungsrat erlässt Richtlinien über die Kostenbeteiligung.
 
-###### § 43 d) Weiterbildungsvereinbarung
+###### § 43[^6] d) Weiterbildungsvereinbarung
 
 <sup>1</sup> Beträgt die Kostenbeteiligung des Kantons mehr als Fr. 5 000.--, hat die oder der Vorgesetzte mit der Mitarbeiterin oder dem Mitarbeiter eine Weiterbildungsvereinbarung abzuschliessen. Darin sind namentlich der Umfang und die Art und Weise der Unterstützung, die Verpflichtungsdauer sowie die Rückzahlungspflicht bei Nichteinhaltung der Vereinbarung zu regeln.
 
@@ -411,7 +411,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 <sup>3</sup> Bei einer Kostenbeteiligung des Kantons von mehr als Fr. 10 000.-- bedarf die Weiterbildungsvereinbarung der Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
 
-<sup>4</sup> Bei einer Kostenbeteiligung des Kantons von mehr Fr. 35 000.-- bedarf die Weiterbildungsvereinbarung der Genehmigung durch den Regierungsrat. Diesfalls beträgt die Verpflichtungsdauer mindestens drei Jahre.
+<sup>4</sup> Bei einer Kostenbeteiligung des Kantons von mehr als Fr. 15 000.-- bedarf die Weiterbildungsvereinbarung der Genehmigung durch den Regierungsrat. Diesfalls beträgt die Verpflichtungsdauer mindestens drei Jahre.
 
 # VII. Nebenbeschäftigung
 
@@ -476,7 +476,7 @@ Die Mitarbeiterbeurteilung dient dazu,
 
 ###### § 51 Leistungszulage
 
-<sup>1</sup> Die Leistungszulage beträgt mindestens 500 Franken und höchstens 6 % des Grundlohns gemäss der Allgemeinen Lohntabelle oder der Kaderlohntabelle (Anhang zur Personal- und Besoldungsverordnung).
+<sup>1</sup> Die Leistungszulage beträgt mindestens 500 Franken und höchstens 6 % des Grundlohns gemäss der Allgemeinen Lohntabelle oder der Kaderlohntabelle (Anhang zum Personalgesetz).
 
 <sup>2</sup> Der Regierungsrat erlässt Richtlinien über die Ausrichtung von Leistungszulagen.
 
@@ -510,7 +510,7 @@ Die Mitarbeiterbeurteilung dient dazu,
 - a) Unterhalt durch Pflege und Erziehung für mindestens ein Kind;
 - b) Unterhaltsbeiträge an mindestens ein Kind.
 
-<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^5] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
+<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^7] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
 
 ###### § 55 b) Höhe
 
@@ -525,7 +525,7 @@ Die Familienzulage beträgt:
 
 <sup>2</sup> Sind beide Anspruchsberechtigten regelmässig während weniger als der halben Normalarbeitszeit tätig, haben beide einen eigenständigen Anspruch auf eine Familienzulage.
 
-<sup>2</sup> Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die Familienzulagen.
+<sup>3</sup> Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die Familienzulagen.
 
 ###### § 57 d) Meldepflicht
 
@@ -656,15 +656,19 @@ Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine angemessene Kleider
 
 ###### § 77 Übergangsbestimmung zur Änderung vom 3. Dezember 1991
 
-Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^6] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
+Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^8] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
+
+###### § 77a[^9] Übergangsbestimmung zur Änderung vom 10. Dezember 2013
+
+Bis zum 31. Dezember 2017 bedarf jede Weiterbildungsvereinbarung nach § 43 Abs. 4, welche eine Kostenbeteiligung des Kantons von mehr als Fr. 15 000.-- vorsieht, der Genehmigung durch den Regierungsrat.
 
 ###### § 78 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^7] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^10] aufgehoben.
 
 ###### § 79 Änderung bisherigen Rechts
 
-- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^8]
+- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^11]
 
 | § 4 | Stellenplan |
 |---|---|
@@ -675,109 +679,114 @@ Abs. 2 wird aufgehoben.
 
 ###### § 5 Anstellungsbehörde
 
-<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^9]
+<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^12]
 
 <sup>2</sup> In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors. Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen der kantonalen Vorschriften an.
 
-- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^10]
+- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^13]
 
 § 10 Abs. 2
 
 <sup>2</sup> Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach das Amt für Volksschulen und Sport.
 
-- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:[^11]
+- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:[^14]
 
 § 5 Nebenamtliche Fleischkontrolleure werden mit 120 Franken je Arbeitsstunde entlöhnt. Für die Benützung des Privatfahrzeuges erhalten sie 75 Rappen pro Kilometer.
 
 ###### § 80 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^12]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^15]
 
 <sup>2</sup> Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 # Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem[^13]
+Kaderlohnsystem[^16]
 
-| Kader- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales Gerichte, Justiz und |
-|---|---|---|
-| lohnklasse |  | Polizei |
-| K11 Staatsschreiber |  | Kantons- und Verwal- |
-| Führungskraft I | Führungskraft I | tungsgerichtspräsident Führungskraft I |
-| K10 Führungskraft I | Führungskraft I | Führungskraft I |
-| K09 Führungskraft I | Führungskraft I | Gerichtspräsident Richter Führungskraft I |
-| K08 Führungskraft I | Führungskraft I | Rektor Richter Führungskraft I |
-| K07 Führungskraft I | Führungskraft I | Rektor Führungskraft I |
-| Führungskraft II | Führungskraft II | Führungskraft II |
-| K06 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmit- Führungskraft II glieder |
-| K05 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmit- Führungskraft II glieder |
-| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder Führungskraft II |
-| Führungskraft III | Führungskraft III | Führungskraft III |
-| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder Führungskraft III |
-| K02 Führungskraft III | Führungskraft III | Führungskraft III |
-| K01 Führungskraft III | Führungskraft III | Führungskraft III |
-| Allgemeines Lohnsystem[^14] |  |  |
-| Lohn- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales Gerichte, Justiz und |
-| klasse |  | Polizei |
-| 29 Wiss. Fachspezialist | Techn. Fachspezialist |  |
-| 28 Wiss. Fachspezialist | Techn. Fachspezialist |  |
-| 27 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
-| 26 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
-| 25 Wissenschaftlicher | Techn. Fachspezialist | Hochschuldozent Staatsanwalt |
-| Sachbearbeiter Chefrevisor |  |  |
-| 24 Chefrevisor | Techn. Spezialist | Hochschuldozent Staatsanwalt |
-| Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
-| Sachbearbeiter | Sachbearbeiter |  |
-| 23 Chefrevisor | Techn. Spezialist | Hochschuldozent Staatsanwalt |
-| Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
-| Sachbearbeiter | Sachbearbeiter |  |
-| 22 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer Staatsanwalt |
-| Sachbearbeiter | Sachbearbeiter | Psychologe Gerichtsschreiber |
-| Revisor | Techn. Spezialist | Schulinspektor |
-| Verwalter |  | Hochschuldozent |
-| 21 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |
-| Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |
-| Revisor | Techn. Spezialist | Psychologe |
-| Verwalter |  | Schulinspektor Internatserzieher Hochschuldozent |
-| 20 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |
-| Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |
-| Sachbearbeiter I | Techn. Sachbearbeiter I | Psychologe |
-| Revisor |  | Schulinspektor |
-| Verwalter |  | Internatserzieher |
-| Rechnungsführer I |  | Hochschuldozent Lehrassistent |
-| 19 Sachbearbeiter I | Techn. Sachbearbeiter I Mittelschullehrer | Sachbearbeiter I |
-| Einschätzer I |  | Berufsschullehrer/Berater |
-| Verwalter |  | Schulinspektor |
-| Rechnungsführer I |  | Berufsberater Lehrassistent Wissenschaftlicher Mitarbeiter I |
-| 18 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
-| Sachbearbeiter I | Techn. Sachbearbeiter I | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
-| Einschätzer I | Chef Laborant | Berufsberater |
-| Rechnungsführer I |  | Therapeut Lehrassistent Wissenschaftlicher Mitarbeiter I |
-| 17 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
-| Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
-| Einschätzer I | Chef Laborant | Therapeut |
-| Rechnungsführer I | Meister Strassenmeister | Sozialarbeiter Lehrassistent Wissenschaftlicher Mitarbeiter I |
-| 16 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
-| Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
-| Einschätzer II | Chef Laborant | Therapeut |
-| Rechnungsführer II | Meister Strassenmeister Revierförster | Sozialarbeiter Wissenschaftlicher Mitarbeiter II |
-| 15 Ressortleiter | Ressortleiter | Berufsschullehrer/Berater Ressortleiter |
-| Sachbearbeiter II | Techn. Sachbearbeiter II | Therapeut Polizei-Sachbearbeiter I |
-| Einschätzer II | Laborant I | Sozialarbeiter |
-| Rechnungsführer II | Meister Spezialhandwerker Strassenmeister Revierförster Küchenchef | Wissenschaftlicher Mitarbeiter II |
-| 14 Ressortleiter | Ressortleiter | Sozialarbeiter Gruppenleiter |
-| Sachbearbeiter III |  | Techn. Sachbearbeiter III Gesundheitsschwester Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I | Wissenschaftlicher |
-| Rechnungsführer II | Spezialhandwerker Revierförster Küchenchef | Mitarbeiter II |
-| 13 Gruppenleiter | Gruppenleiter | Sozialarbeiter Gruppenleiter |
-| Sachbearbeiter III |  | Techn. Sachbearbeiter III Gesundheitsschwester Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I | Wissenschaftlicher |
-| Rechnungsführer II | Spezialhandwerker Küchenchef | Mitarbeiter II |
-| 12 Gruppenleiter | Gruppenleiter | Wissenschaftlicher Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III Mitarbeiter III | Polizei-Sachbearbeiter II |
-| Einschätzungs-Assistent | Laborant II |  |
-| Rechnungsführer- | Handwerker |  |
-| Assistent | Strassenunterhalts-Vorarbeiter Forstwart Küchenchef Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |
+| Kader- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales | Gerichte, Justiz und |
+|---|---|---|---|
+| lohnklasse |  |  | Polizei |
+| K11 Staatsschreiber |  |  | Kantons- und Verwal- |
+| Führungskraft I | Führungskraft I |  | tungsgerichtspräsident Führungskraft I |
+| K10 Führungskraft I | Führungskraft I |  | Führungskraft I |
+| K09 Führungskraft I | Führungskraft I |  | Gerichtspräsident Richter Führungskraft I |
+| K08 Führungskraft I | Führungskraft I | Rektor | Richter Führungskraft I |
+| K07 Führungskraft I | Führungskraft I | Rektor | Führungskraft I |
+| Führungskraft II | Führungskraft II |  | Führungskraft II |
+| K06 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmitglieder | Führungskraft II |
+| K05 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmitglieder | Führungskraft II |
+| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder | Führungskraft II |
+| Führungskraft III | Führungskraft III |  | Führungskraft III |
+| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder | Führungskraft III |
+| K02 Führungskraft III | Führungskraft III |  | Führungskraft III |
+| K01 Führungskraft III | Führungskraft III |  | Führungskraft III |
+
+Allgemeines Lohnsystem[^17]
+
+| Lohn- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales | Gerichte, Justiz und |
+|---|---|---|---|
+| klasse |  |  | Polizei |
+| 29 Wiss. Fachspezialist | Techn. Fachspezialist |  |  |
+| 28 Wiss. Fachspezialist | Techn. Fachspezialist |  |  |
+| 27 Wiss. Fachspezialist | Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
+| 26 Wiss. Fachspezialist | Techn. Fachspezialist |  | Richter Leitender Staatsanwalt |
+| 25 Wissenschaftlicher | Techn. Fachspezialist | Hochschuldozent | Staatsanwalt |
+| Sachbearbeiter Chefrevisor |  |  |  |
+| 24 Chefrevisor | Techn. Spezialist | Hochschuldozent | Staatsanwalt |
+| Wissenschaftlicher | Wissenschaftlicher |  | Gerichtsschreiber |
+| Sachbearbeiter | Sachbearbeiter |  |  |
+| 23 Chefrevisor | Techn. Spezialist | Hochschuldozent | Staatsanwalt |
+| Wissenschaftlicher | Wissenschaftlicher |  | Gerichtsschreiber |
+| Sachbearbeiter | Sachbearbeiter |  |  |
+| 22 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer | Staatsanwalt |
+| Sachbearbeiter | Sachbearbeiter | Psychologe | Gerichtsschreiber |
+| Revisor | Techn. Spezialist | Schulinspektor |  |
+| Verwalter |  | Hochschuldozent |  |
+| 21 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |  |
+| Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |  |
+| Revisor | Techn. Spezialist | Psychologe |  |
+| Verwalter |  | Schulinspektor Internatserzieher Hochschuldozent |  |
+| 20 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |  |
+| Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |  |
+| Sachbearbeiter I | Techn. Sachbearbeiter I | Psychologe |  |
+| Revisor |  | Schulinspektor |  |
+| Verwalter |  | Internatserzieher |  |
+| Rechnungsführer I |  | Hochschuldozent Lehrassistent |  |
+| 19 Sachbearbeiter I | Techn. Sachbearbeiter I Mittelschullehrer |  | Sachbearbeiter I |
+| Einschätzer I |  | Berufsschullehrer/Berater |  |
+| Verwalter |  | Schulinspektor |  |
+| Rechnungsführer I |  | Berufsberater Lehrassistent Wissenschaftlicher Mitarbeiter I |  |
+| 18 Ressortleiter | Ressortleiter | Mittelschullehrer | Ressortleiter |
+| Sachbearbeiter I | Techn. Sachbearbeiter I | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |  |
+| Einschätzer I | Chef Laborant | Berufsberater |  |
+| Rechnungsführer I |  | Therapeut Lehrassistent Wissenschaftlicher Mitarbeiter I |  |
+| 17 Ressortleiter | Ressortleiter | Mittelschullehrer | Ressortleiter |
+| Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |  |
+| Einschätzer I | Chef Laborant | Therapeut |  |
+| Rechnungsführer I | Meister Strassenmeister | Sozialarbeiter Lehrassistent Wissenschaftlicher Mitarbeiter I |  |
+| 16 Ressortleiter | Ressortleiter | Mittelschullehrer | Ressortleiter |
+| Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |  |
+| Einschätzer II | Chef Laborant | Therapeut |  |
+| Rechnungsführer II | Meister Strassenmeister Revierförster | Sozialarbeiter Wissenschaftlicher Mitarbeiter II |  |
+| 15 Ressortleiter | Ressortleiter | Berufsschullehrer/Berater Ressortleiter |  |
+| Sachbearbeiter II | Techn. Sachbearbeiter II | Therapeut | Polizei-Sachbearbeiter I |
+| Einschätzer II | Laborant I | Sozialarbeiter |  |
+| Rechnungsführer II | Meister Spezialhandwerker Strassenmeister Revierförster Küchenchef | Wissenschaftlicher Mitarbeiter II |  |
+| 14 Ressortleiter | Ressortleiter | Sozialarbeiter | Gruppenleiter |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter II |
+| Einschätzer II | Laborant I | Wissenschaftlicher |  |
+| Rechnungsführer II | Spezialhandwerker Revierförster Küchenchef | Mitarbeiter II |  |
+| 13 Gruppenleiter | Gruppenleiter | Sozialarbeiter | Gruppenleiter |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter II |
+| Einschätzer II | Laborant I | Wissenschaftlicher |  |
+| Rechnungsführer II | Spezialhandwerker Küchenchef | Mitarbeiter II |  |
+| 12 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Gruppenleiter |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Mitarbeiter III |  | Polizei-Sachbearbeiter II |
+| Einschätzungs-Assistent | Laborant II |  |  |
+| Rechnungsführer- | Handwerker |  |  |
+| Assistent | Strassenunterhalts-Vorarbeiter Forstwart Küchenchef Hauswirtschaftl. Betriebsleiter |  |  |
+
+Haus-/Anlagewart
 
 | 11 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Gruppenleiter |
 |---|---|---|---|
@@ -824,17 +833,20 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 23-53a) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
+[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 23-53a), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90b), vom 10. Dezember 2013 (GS 23-93) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 145.110.
-[^3]: SR 832.20.
-[^4]: Bst. g in der Fassung vom 26. März 2013.
-[^5]: SRSZ 370.100.
-[^6]: GS 19-624.
-[^7]: GS 18-175.
-[^8]: SRSZ 145.112; GS 19-624.
-[^9]: SRSZ 622.110.
-[^10]: SRSZ 614.211; GS 21-76.
-[^11]: SRSZ 582.312; GS 19-270.
-[^12]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 22. August 2012 am 1. August 2013 (Abl 2012 2123) in Kraft getreten.
-[^13]: Fassung vom 26. März 2013.
-[^14]: Fassung vom 26. März 2013.
+[^3]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^4]: SR 832.20.
+[^5]: Bst. g in der Fassung vom 26. März 2013.
+[^6]: Abs. 4 in der Fassung vom 29. Oktober 2013.
+[^7]: SRSZ 370.100.
+[^8]: GS 19-624.
+[^9]: Neu eingefügt am 10. Dezember 2013.
+[^10]: GS 18-175.
+[^11]: SRSZ 145.112; GS 19-624.
+[^12]: SRSZ 622.110.
+[^13]: SRSZ 614.211; GS 21-76.
+[^14]: SRSZ 582.312; GS 19-270.
+[^15]: Abl 2007 2387; Änderungen vom 19. Februar 2008 am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 22. August 2012 am 1. August 2013 (Abl 2012 2123), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2563), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2853) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^16]: Fassung vom 26. März 2013.
+[^17]: Fassung vom 26. März 2013.
