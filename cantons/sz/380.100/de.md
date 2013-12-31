@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.100"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83073/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16821"
 format: "pdf-layout"
 ---
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Das Gesetz regelt die öffentliche Sozialhilfe für Personen aller Altersstufen und für Familien.
+<sup>1</sup> Das Gesetz regelt die Sozialhilfe für Personen aller Altersstufen und für Familien.
 
 <sup>2</sup> Sozialhilfe wird in besonderen Lebenslagen gewährt; sie vermittelt und umfasst insbesondere
 
@@ -32,11 +32,11 @@ beschliesst:
 
 <sup>3</sup> Das Gesetz fördert die private soziale Tätigkeit und die Zusammenarbeit zwischen öffentlichen und privaten Institutionen.
 
-###### § 2 Subsidiarität
+###### § 2[^3] Subsidiarität
 
 <sup>1</sup> In der Sozialhilfe ist in erster Linie die private Hilfe in Anspruch zu nehmen.
 
-<sup>2</sup> Reicht die private Hilfe nicht aus, wirkt die öffentliche Sozialhilfe mit oder ersetzt sie.
+<sup>2</sup> Die Sozialhilfe wird gewährt, wenn die hilfesuchende Person sich nicht selbst helfen kann und Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
 
 ###### § 3 Vorbeugung und Ursachenbekämpfung
 
@@ -46,23 +46,31 @@ beschliesst:
 
 <sup>3</sup> In der Sozialhilfe ist durch allgemeine Aufklärung dafür zu sorgen, dass Notlagen vermieden werden können.
 
-###### § 4 Individualisierung, Mitsprache
+###### § 4[^4] Individualisierung, Mitsprache
 
 <sup>1</sup> Die Sozialhilfe richtet sich nach den Besonderheiten und Bedürfnissen des Einzelfalles.
 
-<sup>2</sup> Eigenständigkeit und Menschenwürde des Hilfesuchenden sind zu achten und zu fördern; insbesondere ist ihm ein angemessenes Mitspracherecht zu gewähren.
+<sup>2</sup> Eigenständigkeit und Menschenwürde der hilfesuchenden Person sind zu achten und zu fördern; insbesondere ist ihr ein angemessenes Mitspracherecht zu gewähren.
 
-###### § 5 Geheimhaltungspflicht
+###### § 5[^5] Geheimhaltungspflicht
 
-<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit verpflichtet.
+<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen sind unter Vorbehalt von § 5a zur Verschwiegenheit verpflichtet.
 
 <sup>2</sup> Behörden und Beamte unterstehen dem Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches.
 
-###### § 6 Träger und Zuständigkeit
+###### § 5a[^6] Datenaustausch und Datenbekanntgabe
 
-<sup>1</sup> Die öffentliche Sozialhilfe wird primär von den Gemeinden geleistet.
+<sup>1</sup> Die Fürsorgebehörden und Sozialdienste sind auf Anfrage hin ermächtigt, gegenseitig Informationen über Beginn, Ausmass, Art, Dauer und Ursachen gewährter wirtschaftlicher Hilfe, Abtretungen, Auszahlungen sowie über rechtskräftige Verurteilungen wegen unrechtmässiger Erwirkung von Sozialhilfeleistungen auszutauschen.
 
-<sup>2</sup> Zuständig ist grundsätzlich die Wohnsitzgemeinde des Hilfesuchenden.
+<sup>2</sup> Im Rahmen der interinstitutionellen Zusammenarbeit sind die Behörden ermächtigt, mit den im Einzelfall beteiligten Stellen insbesondere persönliche, berufliche und finanzielle Angaben der Hilfesuchenden auszutauschen. Der Datenaustausch kann auch im Abrufverfahren erfolgen.
+
+<sup>3</sup> Die Verwaltungs- und Justizbehörden des Kantons, der Bezirke und Gemeinden sowie die mit der Erfüllung öffentlicher Aufgaben betrauten Organisationen und Personen sind verpflichtet, den Fürsorgebehörden und Sozialdiensten von sich aus mitzuteilen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit ein konkreter Verdacht auf unrechtmässige Erwirkung von Sozialhilfeleistungen oder zweckwidrige Verwendung von Sozialhilfeleistungen besteht.
+
+###### § 6[^7] Träger und Zuständigkeit
+
+<sup>1</sup> Die Sozialhilfe wird primär von den Gemeinden geleistet.
+
+<sup>2</sup> Zuständig ist grundsätzlich die Wohnsitzgemeinde der hilfesuchenden Person.
 
 # II. Organisation
 
@@ -76,11 +84,11 @@ beschliesst:
 
 <sup>3</sup> In die Fürsorgebehörde sind auch niedergelassene Ausländer wählbar.
 
-###### § 8 Aufgaben
+###### § 8[^8] Aufgaben
 
 Der Fürsorgebehörde der Gemeinde obliegen alle ihr durch dieses Gesetz übertragenen Aufgaben, insbesondere:
 
-- a) Aufsicht über die öffentliche Sozialhilfe in der Gemeinde sowie Bezeichnung der Stelle, welche Sozialhilfe gewährt;
+- a) Aufsicht über die Sozialhilfe in der Gemeinde sowie Bezeichnung der Stelle, welche Sozialhilfe gewährt;
 - b) Förderung und Koordination der öffentlichen und privaten Sozialhilfe auf Gemeindeebene;
 - c) Gewährung der wirtschaftlichen Hilfe;
 - d) Geltendmachung von familienrechtlichen Unterhalts- und Unterstützungsansprüchen sowie von Rückerstattungsansprüchen;
@@ -88,17 +96,17 @@ Der Fürsorgebehörde der Gemeinde obliegen alle ihr durch dieses Gesetz übertr
 
 ## 2. Fürsorgebehörde des Kantons
 
-###### § 9 Regierungsrat
+###### § 9[^9] Regierungsrat
 
-<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die öffentliche Sozialhilfe aus.
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die Sozialhilfe aus.
 
 <sup>2</sup> Er erlässt die zu diesem Gesetz erforderlichen Vollzugsvorschriften.
 
-###### § 10 Departement
+###### § 10[^10] Departement
 
 Dem zuständigen Departement obliegen:
 
-- a) Aufsicht über die öffentliche Sozialhilfe der Gemeinden und der kantonalen Spezialdienste;
+- a) Aufsicht über die Sozialhilfe der Gemeinden und der kantonalen Spezialdienste;
 - b) Koordination von öffentlicher und privater Sozialhilfe auf kantonaler Ebene;
 - c) Vermittlung des Verkehrs zwischen den kommunalen Fürsorgebehörden und den ausserkantonalen und ausländischen Fürsorgebehörden;
 - d) geeignete Hilfe bei der Vollstreckung der Unterhaltspflicht (Art. 290 ZGB), sofern hiefür nicht eine andere Instanz als zuständig erklärt wird;
@@ -106,7 +114,7 @@ Dem zuständigen Departement obliegen:
 
 ## 3. Sozialhilfe der Gemeinden
 
-###### § 11[^3] Aufgaben
+###### § 11[^11] Aufgaben
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass Hilfesuchenden die nötige und fachgerechte Sozialhilfe zuteil wird.
 
@@ -119,7 +127,7 @@ Dem zuständigen Departement obliegen:
 - e) Abklärungen für die Rechtspflege;
 - f) Vollzug von Aufträgen und Anordnungen der Fürsorge- sowie der Kindes- und Erwachsenenschutzbehörden und Zusammenarbeit mit anderen Behörden.
 
-###### § 12[^4] Organisation
+###### § 12[^12] Organisation
 
 <sup>1</sup> Die Sozialhilfe der Gemeinden wird gewährt durch:
 
@@ -130,9 +138,11 @@ Dem zuständigen Departement obliegen:
 
 ## 4. Spezialdienste und private Sozialdienste
 
-###### § 13 Spezialdienste
+###### § 13[^13] Spezialdienste
 
-Der Kanton kann besondere Spezialdienste (Ehe-, Schwangerschafts- und Familienberatung, den sozial-medizinischen Dienst, Jugendberatung, Schutzaufsicht usw.), die nicht Teile der Sozialhilfe der Gemeinden sind, oder für die er nach Bundesrecht zuständig ist, privaten Institutionen übertragen oder selber führen.
+<sup>1</sup> Der Kanton kann Spezialdienste von kantonaler Bedeutung, die nicht Teile der Sozialhilfe der Gemeinden sind, oder für die er nach Bundesrecht zuständig ist, privaten Institutionen übertragen oder selber führen.
+
+<sup>2</sup> Der Regierungsrat bezeichnet die Spezialdienste von kantonaler Bedeutung.
 
 ###### § 14 Private Sozialdienste
 
@@ -158,11 +168,11 @@ Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem
 
 <sup>4</sup> Wirtschaftliche Hilfe darf weder gepfändet noch abgetreten werden.
 
-###### § 17 Arten
+###### § 17[^14] Arten
 
 <sup>1</sup> Die wirtschaftliche Hilfe wird in der Regel in Bargeld, ausnahmsweise durch Erteilen von Gutsprachen oder auf andere Weise, gewährt.
 
-<sup>2</sup> Für Leistungen, die ein Hilfsempfänger von Dritten erwirkt (Ärzte, Spitäler, Wohnungsvermieter usw.) hat die Fürsorgebehörde nur einzustehen, soweit sie hiefür im Voraus oder rechtzeitig Gutsprache geleistet hat.
+<sup>2</sup> Für Leistungen, die eine hilfesuchende Person von Dritten erwirkt (Ärzte, Spitäler, Wohnungsvermieter usw.) hat die Fürsorgebehörde nur einzustehen, soweit sie hiefür im Voraus oder rechtzeitig Gutsprache geleistet hat.
 
 <sup>3</sup> In dringenden Fällen, namentlich bei plötzlich eintretender Krankheit oder bei Unglücksfällen, darf die Gutsprache nicht verweigert werden, wenn die Hilfeleistung nach den Umständen sofort gewährt werden musste und die Gutsprache verlangt wird, sobald feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwartet werden kann.
 
@@ -194,9 +204,7 @@ Die Heimatgemeinde ist zahlungspflichtig für:
 
 <sup>2</sup> Der Rückgriff auf das zahlungspflichtige Gemeinwesen bleibt vorbehalten.
 
-###### § 22 Wohnsitzwechsel
-
-Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungswohnsitz, so gehen Zuständigkeit und Zahlungspflicht sofort auf diesen über.
+###### § 22[^15]
 
 ###### § 23 Verfahren
 
@@ -204,7 +212,9 @@ Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungs
 
 <sup>2</sup> Für das Verfahren (Unterstützungsanzeige, Abrechnung usw.) sind die Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss anwendbar.
 
-## 3. Familienrechtliche Unterhalts- und Unterstützungspflicht, Rückerstattung
+- 3. Familienrechtliche Unterhalts- und Unterstützungspflicht, Rückerstattung,
+
+Kürzung und Einstellung[^16]
 
 ###### § 24 Familienrechtliche Unterhalts- und Unterstützungspflicht
 
@@ -214,11 +224,11 @@ Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungs
 
 <sup>3</sup> Die Verwaltungskosten für die Vollstreckung von Unterhaltsansprüchen im Sinne von Art. 290 ZGB können dem Zahlungspflichtigen auferlegt werden.
 
-###### § 25[^5] Rückerstattung
+###### § 25[^17] Rückerstattung
 
 <sup>1</sup> Wer wirtschaftliche Hilfe in Anspruch genommen hat, ist zur Rückerstattung verpflichtet, wenn er durch unwahre Angaben Leistungen erwirkt hat, oder wenn er finanziell in besonders günstige Verhältnisse gelangt ist.
 
-<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der Hilfsempfänger für sich selbst, seinen Ehegatten während der Ehe und seine Kinder während ihrer Minderjährigkeit erhalten hat.
+<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die die hilfesuchende Person für sich selbst, ihren Ehegatten während der Ehe und ihre Kinder während ihrer Minderjährigkeit erhalten hat.
 
 <sup>3</sup> Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen haben, erstreckt sich die Rückerstattungspflicht höchstens auf die empfangene Erbschaft unter Berücksichtigung des Verwandtschaftsgrades und der persönlichen Beziehungen zum Erblasser.
 
@@ -232,23 +242,27 @@ Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungs
 
 Verwandtenunterstützungen und Rückerstattungen sind von der Behörde des kostentragenden Gemeinwesens geltend zu machen.
 
+###### § 26a[^18] Kürzung und Einstellung
+
+Verweigert die hilfesuchende Person trotz vorgängiger Mahnung die ihr zumutbare Mitwirkung, namentlich wenn sie die Auskunftspflicht verletzt oder den verfügten Auflagen, Bedingungen oder Weisungen zuwiderhandelt, kann die Fürsorgebehörde die wirtschaftliche Hilfe kürzen oder einstellen.
+
 ## B. Persönliche Hilfe
 
-###### § 27 Grundsatz
+###### § 27[^19] Grundsatz
 
 <sup>1</sup> Wer in einer besonderen Lebenslage der Hilfe bedarf, kann bei der von der Fürsorgebehörde bezeichneten Stelle um Beratung und Betreuung nachsuchen.
 
 <sup>2</sup> Diese gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen anderer öffentlicher oder privater Stellen.
 
-<sup>3</sup> Benötigt der Hilfesuchende wirtschaftliche Hilfe, so ist der Fürsorgebehörde Antrag zu stellen.
+<sup>3</sup> Benötigt die hilfesuchende Person wirtschaftliche Hilfe, so ist der Fürsorgebehörde Antrag zu stellen.
 
 # IV. Heime und andere Betriebe
 
-###### §§ 28 -32[^6]
+###### §§ 28 -32[^20]
 
 # V. Kostentragung
 
-###### § 33[^7] Gemeinden
+###### § 33[^21] Gemeinden
 
 <sup>1</sup> Die Gemeinden tragen die Kosten:
 
@@ -257,7 +271,7 @@ Verwandtenunterstützungen und Rückerstattungen sind von der Behörde des koste
 
 <sup>2</sup> Sofern die Gemeinde bestimmte Aufgaben, die in ihren Zuständigkeitsbereich fallen, privaten Sozialdiensten überträgt, hat sie sich an den Kosten angemessen zu beteiligen.
 
-###### § 34 Kanton
+###### § 34[^22] Kanton
 
 <sup>1</sup> Der Kanton trägt die Kosten der Spezialdienste, soweit er diese selber führt.
 
@@ -265,48 +279,70 @@ Verwandtenunterstützungen und Rückerstattungen sind von der Behörde des koste
 
 <sup>3</sup> Über die Beiträge gemäss Abs. 2 entscheidet der Regierungsrat im Rahmen des Voranschlages.
 
-<sup>4</sup> Die Spezialdienste des Kantons können vom Hilfsempfänger für aufwendige Spezialberatungen und Therapien angemessene Kostenbeiträge nach Massgabe seiner Leistungsfähigkeit verlangen.
+<sup>4</sup> Die Spezialdienste des Kantons können von der hilfesuchenden Person für aufwendige Spezialberatungen und Therapien angemessene Kostenbeiträge nach Massgabe ihrer Leistungsfähigkeit verlangen.
 
-# Vl. Verfahren und Rechtsmittel
+# Vl. Verfahren, Rechtsmittel und Strafbestimmung
 
 ###### § 35 Formloses Verfahren
 
 Das Verfahren vor der von der Fürsorgebehörde bezeichneten Stelle ist formlos. Gegen deren Tätigkeit kann Aufsichtsbeschwerde an die Fürsorgebehörde erhoben werden.
 
-###### § 36 Verfahren vor der Fürsorgebehörde
+###### § 36[^23] Verfahren vor der Fürsorgebehörde
 
-Für das Verfahren vor der Fürsorgebehörde der Gemeinde ist die Verordnung über die Verwaltungsrechtspflege anwendbar.
+<sup>1</sup> Für das Verfahren vor der Fürsorgebehörde der Gemeinde ist das Verwaltungsrechtspflegegesetz anwendbar.
+
+<sup>2</sup> Zur Überprüfung des ungerechtfertigten Leistungsbezugs kann die Fürsorgebehörde Spezialisten beiziehen und diese mit der Sachverhaltsabklärung beauftragen. Die beauftragte Person untersteht der Geheimhaltungspflicht.
 
 ###### § 37 Rechtsmittel
 
 Gegen Verfügungen der Fürsorgebehörde kann Beschwerde an den Regierungsrat erhoben werden.
 
+###### § 37a[^24] Strafbestimmung
+
+Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bestraft.
+
 # Vll. Schluss- und Übergangsbestimmungen
 
 ###### § 38 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^8] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^9] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^25] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^26] aufgehoben.
 
-###### § 39[^10] Übergangsbestimmungen
+###### § 39[^27]
 
-Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unterstützte Personen auf das nach neuem Gesetz zuständige Gemeinwesen über.
+###### § 40[^28] Referendum, Publikation, Inkrafttreten
 
-###### § 40 Volksabstimmung, Inkraftsetzung
-
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^29]
 
-[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 28. März 2007 (SEG, GS 21-124b) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14g).
+[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 28. März 2007 (SEG, GS 21-124b), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14g), vom 20. Februar 2013 (GS 23-68) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338 Nein (Abl 1983 1061).
-[^3]: Abs. 2 Bst. f in der Fassung vom 14. September 2011.
-[^4]: Abs. 2 neu eingefügt am 28. März 2007.
-[^5]: Abs. 3a neu eingefügt am 28. März 2007; Abs. 2 und 4 in der Fassung vom 14. September 2011.
-[^6]: Aufgehoben am 28. März 2007.
-[^7]: Abs. 1 Bst. c aufgehoben am 28. März 2007.
-[^8]: GS 15-77, 16-144.
-[^9]: GS 15-163.
-[^10]: Abs. 2 am 27. Januar 1994 aufgehoben.
-[^11]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
+[^3]: Abs. 2 in der Fassung vom 20. Februar 2013.
+[^4]: Abs. 2 in der Fassung vom 20. Februar 2013.
+[^5]: Abs. 1 in der Fassung vom 20. Februar 2013.
+[^6]: Neu eingefügt am 20. Februar 2013.
+[^7]: Fassung vom 20. Februar 2013.
+[^8]: Bst. a in der Fassung vom 20. Februar 2013.
+[^9]: Abs. 1 in der Fassung vom 20. Februar 2013.
+[^10]: Bst. a in der Fassung vom 20. Februar 2013.
+[^11]: Abs. 2 Bst. f in der Fassung vom 14. September 2011.
+[^12]: Abs. 2 neu eingefügt am 28. März 2007.
+[^13]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 20. Februar 2013.
+[^14]: Abs. 2 in der Fassung vom 20. Februar 2013.
+[^15]: Aufgehoben am 20. Februar 2013.
+[^16]: Fassung vom 20. Februar 2013.
+[^17]: Abs. 3a neu eingefügt am 28. März 2007; Abs. 4 in der Fassung vom 14. September 2011; Abs. 2 in der Fassung vom 20. Februar 2013.
+[^18]: Neu eingefügt am 20. Februar 2013.
+[^19]: Abs. 3 in der Fassung vom 20. Februar 2013.
+[^20]: Aufgehoben am 28. März 2007.
+[^21]: Abs. 1 Bst. c aufgehoben am 28. März 2007.
+[^22]: Abs. 4 in der Fassung vom 20. Februar 2013.
+[^23]: Abs. 2 neu eingefügt am 20. Februar 2013.
+[^24]: Neu eingefügt am 20. Februar 2013.
+[^25]: GS 15-77, 16-144.
+[^26]: GS 15-163.
+[^27]: Aufgehoben am 20. Februar 2013.
+[^28]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^29]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 20. Februar 2013 am 1. Januar 2014 (Abl 2013 1922) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
