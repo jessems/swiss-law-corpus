@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/05357d7d-cc79-4906-9ed5-7b132eb6b35a/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8444f384-656b-44be-a445-dc72f993f891/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -137,6 +137,8 @@ arrête
 <sup>10</sup> Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 <sup>11</sup> Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+<sup>12</sup> Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 ###### Art. 11 …[^10]
 
