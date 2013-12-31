@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "172.220"
-title: "Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe"
+title: "Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/81439/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/190897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16522"
 format: "pdf-layout"
 ---
 
-# Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV)[^1]
+# Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzG)[^1]
 
 (Vom 21. April 2004)
 
@@ -23,13 +23,13 @@ beschliesst:
 
 ###### § 1[^3] Gegenstand und Geltungsbereich
 
-<sup>1</sup> Nach dieser Verordnung werden Eigenmietwert und Vermögenssteuerwert von landwirtschaftlichen Grundstücken und landwirtschaftlichen Gewerben ermittelt.
+<sup>1</sup> Nach diesem Gesetz werden Eigenmietwert und Vermögenssteuerwert von landwirtschaftlichen Grundstücken und landwirtschaftlichen Gewerben ermittelt.
 
 <sup>2</sup> Als landwirtschaftlich gilt ein Grundstück, wenn es in den Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991 fällt. Die Zuordnung in landwirtschaftliche Grundstücke und landwirtschaftliche Gewerbe erfolgt analog Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22 Abs. 2 des Gesetzes über die Landwirtschaft (LG) vom 26. November 2003. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.
 
-###### § 2 Verhältnis zum Steuergesetz und dessen übrigen Ausführungsbestimmungen
+###### § 2[^4] Verhältnis zum Steuergesetz und dessen übrigen Ausführungsbestimmungen
 
-Soweit diese Verordnung keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
+Soweit dieses Gesetz keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
 
 ###### § 3 Sprachliche Gleichstellung
 
@@ -49,7 +49,7 @@ Gegenstand der Schätzung bilden landwirtschaftliche Grundstücke und landwirtsc
 
 ###### § 6 2. Generelle Neuschätzung
 
-<sup>1</sup> Generelle Neuschätzungen werden mit jeder neuen Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes, Anhang I zur Verordnung über das bäuerliche Bodenrecht (VBB)[^4] vom 4. Oktober 1993 (eidg. Schätzungsanleitung), ausgelöst und im Jahr der Inkraftsetzung vorgenommen, sofern sich mit der neuen Schätzungsanleitung die Schätzungswerte um mindestens 20 % verändern. Die erste generelle Neuschätzung gestützt auf diese Verordnung erfolgt per 1. Januar 2004.
+<sup>1</sup> Generelle Neuschätzungen werden mit jeder neuen Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes, Anhang I zur Verordnung über das bäuerliche Bodenrecht (VBB)[^5] vom 4. Oktober 1993 (eidg. Schätzungsanleitung), ausgelöst und im Jahr der Inkraftsetzung vorgenommen, sofern sich mit der neuen Schätzungsanleitung die Schätzungswerte um mindestens 20% verändern. Die erste generelle Neuschätzung gestützt auf diese Verordnung erfolgt per 1. Januar 2004.
 
 <sup>2</sup> Massgebend für die Neuschätzung sind die Verhältnisse am 31. Dezember des Jahres vor der Schätzung.
 
@@ -92,11 +92,11 @@ Schätzungen haben Gültigkeit bis zur nächsten generellen Neuschätzung oder i
 
 ###### § 11 Grundsatz
 
-<sup>1</sup> Der landwirtschaftliche Eigenmietwert entspricht dem höchstzulässigen Pachtzins gemäss Art. 2 ff. Pachtzinsverordnung (Verordnung über die Bemessung des landwirtschaftlichen Pachtzinses vom 11. Februar 1987)<sup>5</sup> und ist nach den Regeln der eidg. Schätzungsanleitung festzulegen. Der Normalbedarf an Wohnraum gemäss § 22 Abs. 2 Satz 2 StG umfasst dabei jedoch die gesamte Betriebsleiterwohnung.
+<sup>1</sup> Der landwirtschaftliche Eigenmietwert entspricht dem höchstzulässigen Pachtzins gemäss Art. 2 ff. Pachtzinsverordnung (Verordnung über die Bemessung des landwirtschaftlichen Pachtzinses vom 11. Februar 1987)[^6] und ist nach den Regeln der eidg. Schätzungsanleitung festzulegen. Der Normalbedarf an Wohnraum gemäss § 22 Abs. 2 Satz 2 StG umfasst dabei jedoch die gesamte Betriebsleiterwohnung.
 
 <sup>2</sup> Der nichtlandwirtschaftliche Eigenmietwert wird vollumfänglich nach nichtlandwirtschaftlichen Kriterien gemäss der jeweils gültigen kantonalen nichtlandwirtschaftlichen Schätzungsanleitung festgelegt.
 
-###### § 12[^6] Betriebsleiterwohnung
+###### § 12[^7] Betriebsleiterwohnung
 
 Eigentümer, welche die landwirtschaftliche Liegenschaft mit der Absicht der regelmässigen Gewinnerzielung selber bewirtschaften und denen gemäss eidg. Schätzungsanleitung Normalbedarf an Wohnraum zusteht, haben Anspruch auf einen landwirtschaftlichen Eigenmietwert der gesamten Betriebsleiterwohnung, wenn
 
@@ -107,7 +107,7 @@ Eigentümer, welche die landwirtschaftliche Liegenschaft mit der Absicht der reg
 
 Der übrige Wohnraum ist vollumfänglich nach nichtlandwirtschaftlichen Kriterien gemäss der jeweils gültigen kantonalen nichtlandwirtschaftlichen Schätzungsanleitung zu bewerten.
 
-###### § 14[^7] Anpassung des Eigenmietwertes
+###### § 14[^8] Anpassung des Eigenmietwertes
 
 Der Eigenmietwert ist in folgenden Fällen auf der Wertbasis der letzten Schätzung an die veränderten Verhältnisse anzupassen:
 
@@ -116,13 +116,13 @@ Der Eigenmietwert ist in folgenden Fällen auf der Wertbasis der letzten Schätz
 
 # IV. Vermögenssteuerwert
 
-###### § 15[^8] Grundsatz
+###### § 15[^9] Grundsatz
 
 <sup>1</sup> Der Vermögenssteuerwert landwirtschaftlich genutzter Grundstücke entspricht gemäss § 42 Abs. 2 StG dem Ertragswert. Dieser wird nach der eidgenössischen Schätzungsanleitung ermittelt.
 
 <sup>2</sup> Eine landwirtschaftliche Nutzung der Grundstücke im Sinne von § 42 Abs. 2 StG liegt vor, wenn die Voraussetzungen eines landwirtschaftlichen Gewerbes erfüllt sind (Art. 7 BGBB sowie § 22 Abs. 2 LG).
 
-<sup>3</sup> Der Vermögenssteuerwert nichtlandwirtschaftlicher Nebenbetriebe entspricht dem Ertragswert aus nichtlandwirtschaftlicher Nutzung. Vorausgesetzt wird, dass diese nichtlandwirtschaftlichen Nebenbetriebe entweder unter Art 24b des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung (RPG)[^9] fallen oder vor dem 1. September 2000 entstanden sind und eine Raumplanungsbewilligung vorliegt. Für die übrigen nichtlandwirtschaftlichen Nebenbetriebe und alle nichtlandwirtschaftlichen Nebengewerbe ist der Verkehrswert gemäss der jeweils gültigen kantonalen nichtlandwirtschaftlichen Schätzungsanleitung für den Vermögenssteuerwert massgebend.
+<sup>3</sup> Der Vermögenssteuerwert nichtlandwirtschaftlicher Nebenbetriebe entspricht dem Ertragswert aus nichtlandwirtschaftlicher Nutzung. Vorausgesetzt wird, dass diese nichtlandwirtschaftlichen Nebenbetriebe entweder unter Art 24b des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung (RPG)[^10] fallen oder vor dem 1. September 2000 entstanden sind und eine Raumplanungsbewilligung vorliegt. Für die übrigen nichtlandwirtschaftlichen Nebenbetriebe und alle nichtlandwirtschaftlichen Nebengewerbe ist der Verkehrswert gemäss der jeweils gültigen kantonalen nichtlandwirtschaftlichen Schätzungsanleitung für den Vermögenssteuerwert massgebend.
 
 ###### § 16 Landwirtschaftliche Gewerbe
 
@@ -169,25 +169,26 @@ Die Verweisungen in §§ 15 und 17 beziehen sich auf das Schätzungsreglement ü
 
 ###### § 24 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften aufgehoben, insbesondere §§ 13 und 14 der Verordnung über die steueramtliche Schätzung von Grundstücken vom 17. April 1984.[^10]
+Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften aufgehoben, insbesondere §§ 13 und 14 der Verordnung über die steueramtliche Schätzung von Grundstücken vom 17. April 1984.[^11]
 
-###### § 25 Inkrafttreten und Veröffentlichung
+###### § 25[^12] Inkrafttreten und Veröffentlichung
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung[^11] unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 20 519 mit Änderung vom 21. Oktober 2009 (Landwirtschaftsgesetz, GS 22-78a).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20 519 mit Änderungen vom 21. Oktober 2009 (Landwirtschaftsgesetz, GS 22-78a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80h) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 172.200.
-[^3]: Abs. 2 in der Fassung vom 21. Oktober 2009.
-[^4]: SR 211.412.110.
-[^5]: SR 221.213.221.
-[^6]: Bst. a in der Fassung vom 21. Oktober 2009.
-[^7]: Bst. b in der Fassung vom 21. Oktober 2009.
-[^8]: Abs. 2 in der Fassung vom 21. Oktober 2009.
-[^9]: SR 700.
-[^10]: SRSZ 172.113.
-[^11]: SRSZ 100.000.
-[^12]: 1. Juli 2004 (Abl 2004 1117); Änderung vom 21. Oktober 2009 ist am 1. Januar 2010 (Abl 2009 2870) in Kraft getreten.
+[^3]: Abs. 2 in der Fassung vom 21. Oktober 2009; Abs. 1 in der Fassung vom 25. September 2013.
+[^4]: Fassung vom 25. September 2013.
+[^5]: SR 211.412.110.
+[^6]: SR 221.213.221.
+[^7]: Bst. a in der Fassung vom 21. Oktober 2009.
+[^8]: Bst. b in der Fassung vom 21. Oktober 2009.
+[^9]: Abs. 2 in der Fassung vom 21. Oktober 2009.
+[^10]: SR 700.
+[^11]: SRSZ 172.113.
+[^12]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^13]: 1. Juli 2004 (Abl 2004 1117); Änderungen vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
