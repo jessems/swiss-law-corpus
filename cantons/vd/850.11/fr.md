@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/126786/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/126795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2013 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2014 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -27,20 +27,17 @@ décrète
 TITRE I
 
 GÉNÉRALITÉS
-3, 7, 8
-
 Art. 1
-But
+But 3, 7, 8
 1
 La loi a pour but de garantir l'accès à un encadrement médico-social de qualité à domicile et lors d'hébergement.
 2
-
 Sont réservées les législations sur la planification et le financement des établissements sanitaires d’intérêt public (LPFES)
-, sur la santé publique (LSP) B, sur l’Association vaudoise d’aide et de soins à domicile (LAVASAD) C, sur les mesures
+B
+C
+A, sur la santé publique (LSP) , sur l’Association vaudoise d’aide et de soins à domicile (LAVASAD) , sur les mesures
 d’aide et d’intégration pour personnes handicapées (LAIH) D, sur le financement résiduel des soins de longue durée en
 EMS (LFR-EMS) E, ainsi que la loi d'application du droit fédéral de la protection de l'adulte et de l'enfant (LVPAE) F.
-A
-
 Art. 2
 Objet 3
 1
@@ -48,7 +45,6 @@ La loi institue un appui social et une aide financière individuelle en faveur d
 insuffisantes pour couvrir les frais liés à l'action médico-sociale dispensée à domicile et lors d'hébergement en
 établissement médico-social ou en home non médicalisé.
 2
-
 Elle peut octroyer des subventions à l'Association vaudoise d'aide et de soins à domicile (ci-après : AVASAD) ainsi
 qu'aux autres organismes favorisant le maintien à domicile au sens de l'article 10, alinéa 2, lettre b.
 Art. 3
@@ -56,13 +52,9 @@ Champ d'application personnel 6
 1
 La loi s'applique à toute personne qui, en raison de son âge, de la maladie ou d'un handicap, nécessite notamment un appui
 social, une aide à l'intégration sociale ou un encadrement médico-social :
-a.
-b.
-
-à domicile, et pour autant qu'elle soit domiciliée dans le canton ;
-dans un établissement médico-social au sens de l'article 21 de la loi ou dans un home au sens de l'article 22 de
-la loi, et qui peut justifier dans le canton d'un domicile immédiatement avant l'admission dans l'établissement
-ou le home.
+a. à domicile, et pour autant qu'elle soit domiciliée dans le canton ;
+b. dans un établissement médico-social au sens de l'article 21 de la loi ou dans un home au sens de l'article 22 de la loi,
+et qui peut justifier dans le canton d'un domicile immédiatement avant l'admission dans l'établissement ou le home.
 2
 La loi s'applique également aux membres de l'entourage familial ou social qui contribuent de manière active et régulière
 au maintien à domicile de la personne âgée, malade ou handicapée.
@@ -72,14 +64,11 @@ Autorité compétente
 Le département en charge de l'action médico-sociale (ci-après : le département) est l'autorité compétente pour exécuter la
 loi.
 2
-
 Il délègue aux services compétents la mission de veiller à l'application de la loi, en particulier en ce qui concerne la
 coordination entre les régimes sociaux chargés de financer les aides et les fournisseurs de prestations à domicile ou lors
 d'hébergement, définis aux titres II et III.
 3
-
 Le règlement Aprécise les modalités.
-
 Art. 4a
 Délégation à l'AVASAD 3, 4
 1
@@ -88,12 +77,11 @@ réduire le coût de ses prestations d'aide à domicile mises à la charge des b
 département édicte des normes qui comprennent, entre autres, la liste et le barême des prix des prestations et qui portent
 notamment sur l'aide à la famille, les repas à domicile, l'aide au ménage et les veilles et présences.
 2
-
 Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son entourage. La loi sur
 l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales
-vaudoises A est applicable en ce qui concerne le calcul du revenu déterminant et la composition de l'unité économique de
+vaudoises Aest applicable en ce qui concerne le calcul du revenu déterminant et la composition de l'unité économique de
 référence. Les articles 9, alinéa 3, 11, alinéas 2 et 4 et 12, alinéas 1 à 3 de la loi d'application vaudoise de la loi fédérale sur
-l'assurance-maladie B sont également applicables par analogie.
+l'assurance-maladie Bsont également applicables par analogie.
 
 850.11
 
@@ -106,13 +94,11 @@ En principe, les aides financières accordées aux bénéficiaires des régimes 
 complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi, sont fixées dans le
 cadre de conventions tarifaires conclues entre le département et les fournisseurs de prestations.
 2
-
 Le Conseil d'Etat fixe les règles sur lesquelles se fondent les conventions, relativement aux montants que peuvent facturer
 les fournisseurs de prestations aux bénéficiaires de la loi, ainsi qu'au montant mensuel affecté à leurs dépenses
 personnelles. Elles ont notamment pour but de régler les conditions de prise en charge financière des bénéficiaires et le tarif
 des prestations.
 3
-
 En cas d'absence de conventions entre le département et les établissements médico-sociaux ou les homes non médicalisés,
 le Conseil d'Etat fixe les tarifs par voie d'arrêté.
 Art. 6
@@ -121,7 +107,6 @@ Subsidiarité
 L'aide financière individuelle de l'Etat est subsidiaire aux prestations des assurances sociales et des régimes sociaux, en
 particulier aux PC AVS/AI ainsi qu'aux autres ressources du requérant
 2
-
 Les subventions accordées aux organismes favorisant le maintien à domicile au sens de la loi sont subsidiaires aux
 subventions fédérales en vigueur.
 Art. 7
@@ -130,24 +115,18 @@ Contrôle et surveillance 5
 Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de
 prestations et organismes soumis à la loi, et de surveiller l’activité des organismes et établissements qu’il subventionne.
 2
-
 Ceux-ci sont tenus de fournir toutes les informations nécessaires concernant leur activité, notamment comptables,
 financières et statistiques. Les organismes et établissements subventionnés sont en outre tenus de communiquer sans délai
 tout changement de nature à modifier les subventions. Le département contrôle en particulier que les ressources allouées
 soient utilisées conformément à l’affectation prévue.
 3
-
 Pour les établissements médico-sociaux et les homes non médicalisés, le département, par la Coordination interservices
 des visites en EMS au sens de la réglementation sur les établissements sanitaires, s'assure de la qualité de prise en charge
 sociale des personnes accueillies et peut visiter les établissements en tout temps.
 4
-
 …
-
 5
-
 Le règlement Aprécise la portée et les modalités relatives à la surveillance, au contrôle et aux informations requises.
-
 Art. 8
 Répartition des dépenses et revenus
 1
@@ -166,11 +145,9 @@ TITRE II
 MAINTIEN À DOMICILE
 
 Chapitre I
-
-Définitions et prestations
-
 SECTION I
 
+Définitions et prestations
 MAINTIEN À DOMICILE
 
 Art. 10
@@ -201,24 +178,18 @@ c. des prestations délivrées dans les structures intermédiaires au sens des a
 d. des prestations d'auxiliaires de vie engagés par les personnes handicapées elles-mêmes, qui assument un rôle
 d'employeur, avec le soutien d'un organisme reconnu, pour autant que ces prestations soient reconnues par une
 assurance sociale fédérale.
-
 3
-
 Le règlement Cdéfinit le détail de ces prestations.
-
 Art. 11
 Aide individuelle
 1
 Dans les cas de rigueur, le département peut octroyer une aide financière aux personnes en difficulté bénéficiant des
 prestations favorisant le maintien à domicile ou d'un projet de maintien à domicile.
 2
-
 L'aide n'est octroyée que si les prestations sont dispensées par un fournisseur reconnu et signataire d'une convention
 tarifaire.
 3
-
 Le règlement Adéfinit le détail de ces prestations.
-
 Art. 12
 Aide à l'entourage
 1
@@ -226,15 +197,12 @@ Une aide financière individuelle peut être octroyée au membre de l'entourage 
 partiellement ou totalement à une activité lucrative en raison de son engagement auprès de la personne âgée, malade ou
 handicapée.
 2
-
 Une aide financière individuelle peut être octroyée sous certaines conditions aux personnes qui ne remplissent pas les
 conditions d'accès aux PC AVS/AI, mais dont les revenus leurs sont inférieurs.
 3
-
 La demande d'aide s'effectue sur la base d'une évaluation réalisée par un organisme délégataire reconnu par le
 département.
 4
-
 Le règlement Afixe les modalités.
 
 SECTION II
@@ -248,24 +216,19 @@ Une Unité d'accueil temporaire (ci-après : UAT) est une "structure de soins de
 LPFES A, reconnue d’intérêt public et assurant, en coordination avec un établissement médico-social ou un
 organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées ou handicapées vivant à domicile.
 2
-
 L'accueil temporaire est limité à une durée maximale de 48 heures consécutives.
-
 Art. 14
 Prestations
 1
 L'UAT dispense notamment des prestations socio-hôtelières, de transport et d'animation.
 2
-
 Le règlement Adéfinit le catalogue détaillé des prestations dispensées en UAT.
-
 Art. 15
 Aide individuelle 5
 1
 Une aide financière individuelle peut être octroyée aux bénéficiaires des prestations dispensées dans une UAT partie à une
 convention tarifaire.
 2
-
 Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes accueillies, sont fixées à
 l’article 20a de la loi et dans le règlement A.
 
@@ -279,12 +242,10 @@ Définition
 Un logement protégé est un appartement indépendant conçu pour permettre le maintien à domicile de personnes âgées ou
 handicapées et dans lequel des prestations médico-sociales reconnues par la loi sont dispensées.
 2
-
 Les personnes qui, moyennant un bail à loyer, vivent en logement protégé, disposent au minimum d'un appartement
 adapté, d'espaces communautaires ainsi que d'un encadrement sécuritaire pour les personnes âgées et socio-éducatif pour
 les personnes handicapées psychiques.
 3
-
 Le règlement Afixe les modalités.
 
 850.11
@@ -298,19 +259,15 @@ Une aide financière individuelle peut être octroyée à la personne résidant 
 médico-sociales sont gérées par une structure qui remplit cumulativement les conditions suivantes :
 a. être constituée en association ou fondation;
 b. appliquer les tarifs convenus et s'engager avec le bénéficiaire par le biais d'un contrat de prise en charge;
-c. assurer une qualité de prise en charge satisfaisante dans l'application des prestations minimums définies à
-l'article 16 et disposer du personnel qualifié;
+c. assurer une qualité de prise en charge satisfaisante dans l'application des prestations minimums définies à l'article 16
+et disposer du personnel qualifié;
 d. collaborer avec les dispositifs d'information et d'orientation des résidents mis en place par le réseau de soins.
 2
-
 L'aide financière peut être octroyée sur la base d'une évaluation des besoins et des ressources du bénéficiaire par une
 OSAD reconnue ou par une institution signataire d'une convention tarifaire.
 3
-
 Elle est accordée sur la base d'un contrat conclu entre le résident et la structure gérant le logement protégé.
-
 4
-
 Le règlement Aprécise les modalités.
 
 SECTION IV
@@ -323,13 +280,9 @@ Définition
 Le court séjour est un hébergement temporaire nécessitant une prise en charge et des soins médico-sociaux. Il se déroule
 en établissement médico-social, dans le but de favoriser le maintien et le retour à domicile.
 2
-
 Le court séjour est en principe limité à 30 jours par année civile.
-
 3
-
 Le règlement Aprécise les modalités.
-
 Art. 19
 Aide individuelle
 1
@@ -346,39 +299,31 @@ Subventions aux organismes favorisant le maintien à domicile 5
 Le département peut accorder une subvention aux organismes favorisant le maintien à domicile qui mettent en oeuvre des
 programmes permettant de réaliser les prestations prévues à l'article 10, alinéa 2, lettre b.
 2
-
 Pour être subventionnés, ces organismes doivent, en principe, remplir les conditions cumulatives suivantes :
 a. être constitués en association, fondation ou institution de droit public;
 b. répondre à des besoins identifiés dans le cadre d'une activité cantonale;
 c. garantir des prestations de qualité et disposer du personnel qualifié;
 d. prévoir une évaluation des résultats;
 e. passer une convention avec le département.
-
 3
-
 Le règlement Aprécise les modalités.
-
 Art. 20a
 Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile 5
 1
 Le département peut accorder une subvention :
-a.
-
-aux établissements médico-sociaux et aux Associations/Fondation régionales d’aide et de soins à domicile au
-sens de la loi du 6 octobre 2009 sur l’Association vaudoise d’aide et de soins à domicile A, pour les prestations
-d’accueil temporaire au sens de l’article 13 ;
+a. aux établissements médico-sociaux et aux Associations/Fondation régionales d’aide et de soins à domicile au sens
+de la loi du 6 octobre 2009 sur l’Association vaudoise d’aide et de soins à domicile A, pour les prestations d’accueil
+temporaire au sens de l’article 13 ;
 b. aux établissements médico-sociaux pour les prestations de court séjour au sens de l’article 18 de la loi.
 2
 La contribution de l’Etat est inscrite au budget du département et fait l’objet d’une convention entre le département et les
 EMS, respectivement les Associations/Fondation régionales, qui porte notamment sur :
-a.
-
-les montants permettant de compenser les coûts administratifs induits par la prise en charge des résidents en
-court séjour ;
+a. les montants permettant de compenser les coûts administratifs induits par la prise en charge des résidents en court
+séjour ;
 b. les montants permettant de contribuer au financement des charges fixes et du personnel d’encadrement pour les
 prestations en unité d’accueil temporaire ;
-c. les montants permettant de compenser la part non prise en charge par les assureurs- maladie, au sens de
-l’article 26g, lettre b LPFES B, pour les prestations en unité d’accueil temporaire ;
+c. les montants permettant de compenser la part non prise en charge par les assureurs- maladie, au sens de l’article 26g,
+lettre b LPFES B, pour les prestations en unité d’accueil temporaire ;
 d. la garantie des prestations de qualité et de mise à disposition de personnel qualifié ;
 e. l’évaluation, le suivi et le contrôle.
 3
@@ -417,13 +362,9 @@ département;
 d. disposer du personnel qualifié pour assumer l'encadrement et l'animation;
 e. passer une convention tarifaire avec le département.
 2
-
 L'autorisation d'exploiter est accordée pour une durée déterminée; elle est renouvelable.
-
 3
-
 Le règlement précise les modalités et les conditions de l'autorisation d'exploiter.
-
 Art. 24
 Soutien administratif aux résidents
 1
@@ -431,7 +372,6 @@ Les établissements médico-sociaux et les homes non médicalisés fournissent t
 s'assurent que les démarches administratives nécessaires dans le cadre de l'hébergement soient accomplies, en particulier
 pour l'obtention de toutes les prestations sociales auxquelles ils peuvent prétendre.
 2
-
 L'aide individuelle n'est pas octroyée si le soutien prévu au précédent alinéa n'est pas fourni.
 
 Chapitre II
@@ -463,7 +403,6 @@ Aide individuelle en cas de long séjour
 L'Etat accorde une aide financière aux personnes dont les ressources sont insuffisantes pour couvrir les frais dus à leur
 hébergement. Il verse le montant de l'aide à l'établissement dans lequel séjourne le bénéficiaire.
 2
-
 L'aide individuelle journalière correspond à la différence entre le coût des prestations socio-hôtelières fournies
 conformément à l'article 26 et le revenu déterminant au sens de l'article 29.
 Art. 29
@@ -472,16 +411,13 @@ Revenu déterminant
 Le revenu déterminant correspond à la différence entre les ressources et les charges du bénéficiaire. Il tient compte de la
 fortune de ce dernier dans la mesure fixée par le règlement A.
 2
-
 Lorsque les circonstances le justifient, les ressources prises en compte peuvent s'écarter du revenu déterminant.
-
 Art. 30
 Aide au couple
 1
 En cas de requête de personnes vivant durablement en ménage commun, dans une communauté économique dont l'un des
 membres demeure à domicile, l'aide accordée doit garantir à ce dernier le maintien d'un pouvoir d'achat raisonnable.
 2
-
 Le règlement Afixe les modalités.
 
 850.11
@@ -489,39 +425,33 @@ Le règlement Afixe les modalités.
 L.personnes recourant à l'action médico-sociale
 
 Art. 31
-Contribution de tiers en cas de libéralités
+Dessaisissement9
 1
-En cas de donation et lorsque le résident donateur est déjà au bénéfice d'une aide financière individuelle pour cas de
-rigueur, ou qu'il n'est pas en mesure d'obtenir par lui-même le remboursement de la donation, le département peut exiger du
-donataire une contribution au coût de l'hébergement, en application de l'article 328 CCS A.
+La personne qui se dessaisit de sa fortune et qui doit de ce fait faire appel aux prestations des régimes sociaux, ne peut
+bénéficier d'une aide financière individuelle, sous réserve de l'alinéa 2.
 2
-
-Cette contribution ne peut pas excéder le montant de l'enrichissement reçu.
-
+L'aide individuelle peut exceptionnellement être accordée dans les situations suivantes :
+a. lorsque le remboursement de l'aide individuelle est garanti par reconnaissance de dette ;
+b. lorsque le remboursement de l'aide individuelle est garanti par titre hypothécaire ;
+c. pour cas de rigueur, lorsque les circonstances le justifient au sens de la présente loi.
 3
-
-Le règlement Bfixe les modalités.
-
+Le règlement fixe les modalités.
 Art. 32
 Avances en attente de prestations
 1
 Le département peut octroyer une avance aux résidents en attente de prestations d'assurances sociales. Cette avance est
 remboursable dans tous les cas. Elle peut être compensée avec une aide octroyée en vertu de la présente loi.
 2
-
 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés.
-
 Art. 33
 Avances à des propriétaires d'avoirs non-réalisables
 1
 L'aide individuelle peut exceptionnellement être octroyée à des personnes propriétaires de biens immobiliers ou d'autres
 valeurs dont on ne peut exiger la réalisation.
 2
-
 En principe, le bénéficiaire s'engage à rembourser l'aide touchée à ce titre dès que ses avoirs sont réalisables. En règle
 générale, le département exige que l'engagement du remboursement soit garanti par un gage.
 3
-
 Les héritiers du bénéficiaire ont la même obligation, pour autant qu'ils tirent profit de la succession.
 
 TITRE IV
@@ -534,23 +464,18 @@ Réclamation et recours 2, 3
 Les décisions du département peuvent faire l'objet d'une réclamation. Les décisions de l'AVASAD fondées sur
 l'article 4 bis peuvent faire l'objet d'un recours auprès du Service en charge des assurances sociales et de l'hébergement.
 2
-
 La loi sur la procédure administrative Aest applicable.
-
 Art. 35
 Recours 1, 3
 1
 Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal cantonal.
 2
-
 …
-
 Art. 36
 Restitution de l'indu
 1
 L'aide individuelle ou la subvention obtenues indûment doivent être restituées à l'Etat.
 2
-
 Les héritiers sont tenus à restitution de l'aide individuelle touchée indûment par le bénéficiaire défunt pour autant qu'ils
 tirent profit de la succession.
 Art. 37
@@ -560,7 +485,6 @@ Lorsqu'une personne tenue à restituer ou son représentant légal a cru de bonn
 individuelle, il peut lui être fait remise de l'obligation de restituer tout ou partie du montant indûment touché, si cette
 restitution est de nature à la mettre dans une situation financière difficile.
 2
-
 La demande de remise doit être motivée et adressée par écrit au département dans les 30 jours dès la notification de la
 décision de restitution. La décision de remise est prise par le chef du département et notifiée à la personne ayant présenté la
 demande.
@@ -571,7 +495,6 @@ Le droit d'exiger la restitution d'une subvention ou d'une aide individuelle se 
 l'Etat a eu connaissance du fait qu'elles ont été perçues indûment, mais au plus tard par cinq ans à compter du jour où la
 dernière subvention ou aide individuelle a été versée.
 2
-
 Si le droit d'exiger la restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus
 long, ce délai est déterminant.
 
@@ -586,6 +509,9 @@ Celui qui exerce sans autorisation d'exploiter ou qui ne remplit pas les conditi
 passible d'une sanction administrative.
 
 Politique et action médico-sociale
+
+850.11
+
 2
 
 Les sanctions administratives suivantes peuvent être prononcées par le département :
@@ -594,13 +520,8 @@ b. l'amende de Fr. 500.- à Fr. 20'000.-;
 c. la limitation de l'autorisation d'exploiter;
 d. le retrait temporaire ou définitif de l'autorisation d'exploiter;
 e. le retrait de la qualité de responsable d'un home non médicalisé.
-
 3
-
 L'amende est cumulable avec les sanctions prévues aux lettres c à e.
-
-850.11
-
 Art. 40
 Fausses déclarations, contraventions
 1
@@ -609,7 +530,6 @@ sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui 
 pas requis l'autorisation nécessaire ou aura gravement failli à ses obligations, est passible d'une amende de Fr. 500.- à Fr.
 50'000.-.
 2
-
 La procédure est régie par la loi sur les contraventions A.
 
 TITRE VI
@@ -627,12 +547,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son entrée en vigueur.
 Entrée en vigueur : 01.05.2006
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( LAPRAMS )
 
 850.11
-
-en vigueur
-Etat au 01.01.2013
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
 EMPL :
@@ -658,108 +578,129 @@ d'une nouvelle publication dans la FAO du 14 mars 2006.
 850.11-01
 
 modif. en
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
 ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
-
-bloc le 06.05.2008
 Actes liés
+
 Art.
-35
 35
 
 Alinéa(s)
 1
-2
-
-850.11-02
 
 En vigueur le
-01.01.2009
 01.01.2009
 
 Etat
 Modification
+
+historique
+
+35
+
+2
+
+01.01.2009
+
 Abrogation
 
+historique
+
 modif. en
+bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-historique
-historique
+850.11-02
 
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
 Actes liés
+
 Les modiﬁcations 1 et 2 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
 sont mentionnées.
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
-historique
 34
+
+Alinéa(s)
 
 850.11-03
 
+En vigueur le
+
 modif. en
+bloc le 06.10.2009
+
+Etat
+Modification
 
 (RA/FAO 16.10.2009)
+
+historique
 
 ev le 01.01.2010
 
 (RA/FAO 04.12.2009)
-
-bloc le 06.10.2009
 Actes liés
+
 Art.
 1
-2
-4a
-34
-35
 
 Alinéa(s)
 2
+
+2
+
 2
 
 En vigueur le
 
+4a
+34
+
 1
+
+35
 
 850.11-04
 
 modif. en
+bloc le 09.11.2010
 
 Etat
 Modification
+
+historique
+
 Modification
+
+historique
+
 Introduction
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
 
 (RA/FAO 23.11.2010)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 31.12.2012
 
 (RA/FAO 19.06.2012)
-
-bloc le 09.11.2010
 Actes liés
+
 Art.
 4a
 
@@ -775,6 +716,7 @@ Etat
 Modification
 
 modif. en
+bloc le 17.05.2011
 
 (RA/FAO 14/17.06.2011)
 
@@ -783,53 +725,71 @@ historique
 ev le 01.10.2011
 
 (RA/FAO 27.09.2011)
-
-bloc le 17.05.2011
 Actes liés
+
 Art.
 7
-7
-13
-15
-20
-20a
 
 Alinéa(s)
 1,2
-4
-1
-2
-t
+
+7
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
 
 historique
+
+4
+
+Abrogation
+
 historique
+
+13
+
+1
+
+Modification
+
 historique
+
+15
+
+2
+
+Modification
+
 historique
+
+20
+
+t
+
+Modification
+
 historique
-historique
+
+20a
+
+Introduction
 
 850.11-06
 
 modif. en
+bloc le 13.12.2011
 
 (RA/FAO 23.12.2011)
+
+historique
 
 ev le 01.01.2012
 
 (RA/FAO 14.02.2012)
-
-bloc le 13.12.2011
 Actes liés
+
 Art.
 3
 
@@ -841,6 +801,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 24.04.2012
 
 Etat
 Modification
@@ -852,20 +813,20 @@ historique
 ev le 01.05.2012
 
 (RA/FAO 03.07.2012)
-
-bloc le 24.04.2012
 Actes liés
+
 Art.
 1
-
-850.11-08
 
 Alinéa(s)
 2
 
+850.11-08
+
 En vigueur le
 
 modif. en
+bloc le 29.05.2012
 
 Etat
 Modification
@@ -877,19 +838,56 @@ historique
 ev le 01.01.2013
 
 (RA/FAO 21.08.2012)
-
-bloc le 29.05.2012
 Actes liés
+
 Les modiﬁcations 4 et 8 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
 sont mentionnées.
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-2
-Modification
-historique
 1
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
+
+850.11-09
+
+modif. en
+bloc le 10.12.2013
+
+EMPL :
+Législature 2012-2017,
+TOME 7 Conseil d'Etat 4
+
+1er débat :
+2ème débat :
+TOME 7 Grand Conseil 358, TOME 7 Grand Conseil 547
+473
+
+Art.
+31
+
+En vigueur le
+
+Alinéa(s)
+1,2
+
+(RA/FAO 20.12.2013)
+
+Etat
+Modification
+
+historique
+
+ev le 01.01.2014
+
+(RA/FAO 11.03.2014)
+Actes liés
+
+historique
 
 850.11
 
@@ -901,6 +899,7 @@ lien vers acte en vigueur
 
 Loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)
 du 24.01.2006
+
 Art. 1
 
 lien vers article
@@ -991,13 +990,13 @@ l'hébergement médico-social (RSV 850.11.1)
 
 Art. 20a lien vers article
 Comm. A : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (RSV 801.11)
+
 Comm. B : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
 public (RSV 810.01)
 Comm. C : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale (RSV 850.11.1)
 
 Art. 21 lien vers article
-
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
 public et des réseaux de soins (RSV 810.01)
 
@@ -1015,11 +1014,6 @@ l'action médico-sociale (RSV 850.11.1)
 
 Art. 30 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
-l'action médico-sociale (RSV 850.11.1)
-
-Art. 31 lien vers article
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale (RSV 850.11.1)
 
 Art. 34 lien vers article
