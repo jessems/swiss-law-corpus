@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS)"
 short: "VWAS"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20110101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.12
 
 (Alarmierungsverordnung, AV)
-vom 18. August 2010 (Stand am 1. Januar 2011)
+vom 18. August 2010 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021 über
@@ -126,9 +126,6 @@ von Verhaltensanweisungen
 
 sung der kantonalen Stelle oder bei hoher Dringlichkeit den nachstehenden Stellen
 selbstständig die folgenden Aufträge:
-
-2
-
 a.
 
 den von den Kantonen bezeichneten Stellen: den Auftrag, den allgemeinen
@@ -138,13 +135,15 @@ b.
 
 der schweizerischen Radio- und Fernsehgesellschaft sowie den anderen nationalen, regionalen und lokalen Radioveranstaltern: den Auftrag, die Verhaltensanweisungen und die Informationen über Radio zu verbreiten.
 
+2 Bei örtlich begrenzten Gefahren werden die Aufträge zur Alarmierung und zur
+
+Verbreitung von Verhaltensanweisungen wie folgt erteilt:
+2
+
 Alarmierungsverordnung
 
 520.12
 
-2 Bei örtlich begrenzten Gefahren werden die Aufträge zur Alarmierung und zur
-
-Verbreitung von Verhaltensanweisungen wie folgt erteilt:
 a.
 
 in Friedenszeiten: nach den Vorschriften der Kantone;
@@ -203,12 +202,6 @@ b.
 Hochwasser und damit verbundene Rutschungen sowie Waldbrände: das
 Bundesamt für Umwelt (BAFU);
 
-3
-
-520.12
-
-Bevölkerungs- und Zivilschutz
-
 c.
 
 Lawinengefahren: das Institut für Schnee- und Lawinenforschung (SLF) der
@@ -217,6 +210,12 @@ Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
 d.
 
 Erdbeben: der Schweizerische Erdbebendienst (SED).
+
+3
+
+520.12
+
+Bevölkerungs- und Zivilschutz
 
 2 Sind in einer Gefahrensituation mehrere Fachstellen zuständig, so bestimmen sie
 
@@ -280,12 +279,6 @@ Gefahrenstufe gelten. Sie berücksichtigen dabei insbesondere die Stärke des Na
 
 der Stärke des Erdbebens richtet.
 
-4
-
-Alarmierungsverordnung
-
-520.12
-
 4. Abschnitt:
 Besondere Bestimmungen für Gefahren, die von Kern- und
 Stauanlagen ausgehen
@@ -296,6 +289,12 @@ Störfälle in Kernanlagen
 1 Die Betreiber von Kernanlagen sind verantwortlich dafür, dass das Erreichen von
 
 Warn- und Alarmierungskriterien rechtzeitig erkannt und gemeldet wird.
+4
+
+Alarmierungsverordnung
+
+520.12
+
 2 Sie melden das Erreichen der Kriterien unverzüglich den folgenden Stellen:
 
 a.
@@ -327,13 +326,14 @@ a.
 
 der zuständigen Stelle des Standortkantons;
 
-b.
-
-der NAZ;
-
+b.2 …
 c.
 
 dem Bundesamt für Energie.
+
+3 Die zuständige Stelle des Standortkantons und das Bundesamt für Energie benach-
+
+richtigen unverzüglich die NAZ.3
 
 5. Abschnitt: Alarmierungszeichen
 Art. 13
@@ -351,13 +351,7 @@ den folgenden 5 Minuten einmal wiederholt.
 3 Ertönt der allgemeine Alarm, so ist die Bevölkerung aufgefordert, Radio zu hören
 
 und die Verhaltensanweisungen entgegenzunehmen und zu befolgen.
-
-5
-
-520.12
 Art. 14
-
-Bevölkerungs- und Zivilschutz
 
 Wasseralarm
 
@@ -365,8 +359,22 @@ Wasseralarm
 
 Wasseralarm besteht aus 12 Tönen mit der folgenden Frequenz, die je
 20 Sekunden dauern und in Abständen von 10 Sekunden aufeinander folgen:
-200 Hz
 
+2
+3
+
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+5
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
+200 Hz
 2 Geht eine unmittelbare Gefahr von einer Stauanlage aus, so wird die Bevölkerung
 
 im Überflutungsbereich, der innert 2 Stunden von der Flutwelle erreicht wird (Nahzone), anschliessend an den allgemeinen Alarm mit dem Wasseralarm alarmiert.
@@ -393,10 +401,22 @@ Bund
 
 erlässt im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation Vorschriften über das Verhalten der Bevölkerung
 bei Alarmierung.
-2 Das Bundesamt für Bevölkerungsschutz legt die Anforderungen an die technischen
+2 Das Bundesamt für Bevölkerungsschutz nimmt die folgenden Aufgaben wahr:
 
-Systeme zur Alarmierung der Bevölkerung fest. Es erteilt die Genehmigung für die
-technischen Systeme und legt die Mittel zur Verbreitung von Warnungen und Verhaltensanweisungen fest.
+a.
+
+Es legt die Anforderungen an die technischen Systeme zur Alarmierung der
+Bevölkerung fest und stellt diese mit Ausnahme der Sirenen bereit.
+
+b.
+
+Es sorgt für den Unterhalt und die ständige Betriebsbereitschaft der zentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung.
+
+c.
+
+Es erteilt die Zulassungen für die Sirenen und legt die Mittel zur Verbreitung
+von Warnungen und Verhaltensanweisungen fest.4
+
 3 Es erlässt Weisungen über die Durchführung von Sirenen- und Systemtests.
 
 Art. 17
@@ -404,22 +424,39 @@ Art. 17
 Kantone
 
 1 Die Kantone sorgen für die Alarmierungsplanung.
-2 Sie stellen die technischen Systeme zur Warnung der Behörden und zur Alarmie-
+2 Sie stellen nach den Vorgaben des Bundes bereit:
 
-rung der Bevölkerung nach den Vorgaben des Bundes bereit und sorgen durch
-periodische Kontrollen für die Betriebsbereitschaft der Systeme.
+a.
+
+4
+
+6
+
+die technischen Systeme zur Warnung der Behörden;
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+Alarmierungsverordnung
+
+b.
+
+520.12
+
+die Sirenen.5
+
+2bis Sie sorgen für den Unterhalt und durch periodische Kontrollen für die ständige
+Betriebsbereitschaft der technischen Systeme zur Warnung der Behörden, der dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung
+sowie der Sirenen.6
+2ter Sie stellen die notwendigen externen Notstromsysteme bereit und unterhalten
+
+diese.7
 3 Sie legen die Massnahmen für die rechtzeitige Warnung der Behörden und die
 
 Alarmierung der Bevölkerung fest.
 4 Sie sorgen dafür, dass sie jederzeit in der Lage sind, Meldungen und Aufträge
 
 entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
-6
-
-Alarmierungsverordnung
-
-520.12
-
 5 Sie stellen sicher, dass die Sirenen in den Zonen 1 und 2 von Kernanlagen über die
 
 Fernsteuerung gesamthaft und in der Zone 2 sektorweise zentral ausgelöst werden
@@ -427,7 +464,7 @@ können.
 6 Sie informieren die Bevölkerung im Überflutungsgebiet (Nahzone und Fernzone)
 
 von Stauanlagen mit Merkblättern und Informationsschriften vorsorglich über das
-Verhalten bei Gefahr.2
+Verhalten bei Gefahr.8
 7 Sie regeln die Unterstützung der Betreiber von Stauanlagen mit Alarmierungs-
 
 personal.
@@ -460,12 +497,31 @@ c.
 die Meldewege nach aussen.
 
 2 Das Notfallreglement bedarf der Genehmigung durch das ENSI.
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Fassung gemäss Art. 20 Ziff. 2 der Notfallschutzverordnung vom 20. Okt. 2010,
+in Kraft seit 1. Jan. 2011 (AS 2010 5191).
+
+7
+
+520.12
+
+Bevölkerungs- und Zivilschutz
 
 Art. 20
 
 Betreiber von Stauanlagen
 
-1 Die Betreiber von Stauanlagen legen in einem Notfallreglement fest:
+1 Die Betreiber von Stauanlagen legen in einem Notfallreglement insbesondere fest:9
 
 a.
 
@@ -482,32 +538,62 @@ die Meldewege nach aussen.
 2 Das Notfallreglement bedarf der Genehmigung durch das Bundesamt für Energie.
 3 Die Betreiber von Stauanlagen sorgen für den Unterhalt und die ständige Betriebs-
 
-bereitschaft des Wasseralarmsystems.
+bereitschaft der dezentralen Komponenten des Wasseralarmsystems.10
+4 Sie
 
-2
-
-Fassung gemäss Art. 20 Ziff. 2 der Notfallschutzverordnung vom 20. Okt. 2010,
-in Kraft seit 1. Jan. 2011 (AS 2010 5191).
-
-7
-
-520.12
-
-Bevölkerungs- und Zivilschutz
+stellen die notwendigen externen Notstromsysteme bereit und unterhalten
+diese.11
 
 7. Abschnitt: Kostentragung
-Art. 21
-1 Der
+Art. 2112
+1 Der Bund trägt die Kosten für:
 
-Bund trägt die Projektierungs-, Material-, Installations- und Erneuerungskosten der Systeme zur Alarmierung der Bevölkerung.
+a.
+
+die Projektierung, das Material, die Installation, die Erneuerung und den
+Rückbau der technischen Systeme zur Alarmierung der Bevölkerung;
+
+b.
+
+den Betrieb und den Unterhalt der zentralen Komponenten der technischen
+Systeme zur Alarmierung der Bevölkerung.
 
 2 Die Kantone und die Gemeinden tragen die Kosten für den Betrieb und den Unter-
 
-halt der Systeme zur Alarmierung der Bevölkerung.
+halt der dezentralen Komponenten der technischen Systeme zur Alarmierung der
+Bevölkerung sowie der Sirenen. Sie können die Kosten für den Betrieb und den
+Unterhalt der Kombisirenen und der entsprechenden dezentralen Komponenten
+anteilsmässig den Betreibern von Stauanlagen auferlegen.
 3 Die Betreiber von Stauanlagen tragen die Kosten für den Betrieb und den Unterhalt
 
-des Wasseralarmsystems sowie für die Erstellung und Erneuerung der baulichen
-Infrastruktur.
+der dezentralen Komponenten des Wasseralarmsystems sowie für die Erstellung und
+Erneuerung der baulichen Infrastruktur.
+4 Das BABS begleicht periodisch die Kosten für den Betrieb und den Unterhalt der
+
+dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung nach Absatz 2 sowie des Wasseralarmsystems nach Absatz 3. Es legt die Höhe
+der Beträge fest und verrechnet diese den Kantonen weiter. Die Beträge können
+pauschal festgelegt werden. Sie werden regelmässig angepasst, insbesondere an den
+9
+10
+11
+12
+
+8
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+Alarmierungsverordnung
+
+520.12
+
+Landesindex der Konsumentenpreise oder an technisch bedingte neue Anforderungen.
 
 8. Abschnitt: Inanspruchnahme von Eigentum und Haftung
 Art. 22
@@ -527,8 +613,8 @@ Art. 23
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Alarmierungsverordnung vom 5. Dezember 20033 wird aufgehoben.
-2 …4
+1 Die Alarmierungsverordnung vom 5. Dezember 200313 wird aufgehoben.
+2 …14
 
 Art. 24
 
@@ -542,10 +628,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-3
-4
-
-8
+13
+14
 
 [AS 2003 5165, 2008 5747 Anhang Ziff. 10]
 Die Änderung kann unter AS 2010 5179 konsultiert werden.
+
+9
+
+520.12
+
+10
+
+Bevölkerungs- und Zivilschutz
