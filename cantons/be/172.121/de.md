@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122450/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/122453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -442,14 +442,15 @@ Orvin f.
 
 Péry f.
 
-100. Plagne f.
+100. … [Aufgehoben am 6. 11. 2013]
 101. Renan (BE) f.
 102. Romont (BE) f.
 103. Saint-Imier f.
+103a. Sauge. [Eingefügt am 6. 11. 2013]
 104. Sonceboz-Sombeval f.
 105. Sonvilier f.
 106. Tramelan f.
-107. Vauffelin f.
+107. … [Aufgehoben am 6. 11. 2013]
 108. Villeret f.
 Amtsbezirk Erlach
 109. Brüttelen
@@ -470,29 +471,29 @@ Amtsbezirk Fraubrunnen
 122. Bangerten
 [Bangerten bei Dieterswil]
 123. Bätterkinden
-124. Büren zum Hof
+124. … [Aufgehoben am 6. 11. 2013]
 125. Deisswil bei Münchenbuchsee
 126. Diemerswil
-127. Etzelkofen
+127. … [Aufgehoben am 6. 11. 2013]
 128. Fraubrunnen
-129. Grafenried
-130. Jegenstorf
+129. … [Aufgehoben am 6. 11. 2013]
 
+130. Jegenstorf
 131. Iffwil
-132. Limpach
+132. … [Aufgehoben am 6. 11. 2013]
 133. Mattstetten
 134. Moosseedorf
-135. Mülchi
+135. … [Aufgehoben am 6. 11. 2013]
 136. Münchenbuchsee
-137. Münchringen
+137. … [Aufgehoben am 13. 11. 2013]
 138. ... [Aufgehoben am 7. 11. 2012]
-139. Schalunen
-140. Scheunen
+139. … [Aufgehoben am 6. 11. 2013]
+140. … [Aufgehoben am 13. 11. 2013]
 141. Urtenen-Schönbühl [Fassung vom 12. 12. 2001]
 142. Utzenstorf
 143. Wiggiswil
 144. Wiler bei Utzenstorf
-145. Zauggenried
+145. … [Aufgehoben am 6. 11. 2013]
 146. Zielebach
 147. ZuzwiI (BE)
 Amtsbezirk Frutigen
@@ -519,8 +520,8 @@ Amtsbezirk Interlaken
 166. Iseltwald
 167. Lauterbrunnen
 168. Leissigen
-169. Lütschental
 
+169. Lütschental
 170. Matten bei Interlaken
 171. Niederried bei Interlaken
 172. Oberried am Brienzersee
@@ -535,7 +536,7 @@ Amtsbezirk Konolfingen
 179. Arni (BE)
 [Arni bei Biglen] [Fassung vom 1. 11. 2006]
 180. Biglen
-181. Bleiken bei Oberdiessbach
+181. … [Aufgehoben am 6. 11. 2013]
 182. Bowil
 183. Brenzikofen
 184. Freimettigen
@@ -562,8 +563,8 @@ Amtsbezirk Konolfingen
 203a. ... [Aufgehoben am 7. 11. 2012]
 204. Walkringen
 204a. Wichtrach [Eingefügt am 14. 1. 2004]
-205. Worb
 
+205. Worb
 206. Zäziwil
 Amtsbezirk Laufen [Aufgehoben am 14. 1. 2004]
 207.- [Aufgehoben am 14. 1. 2004]
@@ -606,16 +607,17 @@ Amtsbezirk Münster
 252. Seehof
 253. Sornetan f.
 254. Sorvilier f.
-255. Souboz f.
 
+255. Souboz f.
 256. Tavannes f.
 257. ... [Aufgehoben am 19. 2. 1997]
 Amtsbezirk Neuenstadt
-258. Diesse f.
-259. Lamboing f.
+258. … [Aufgehoben am 6. 11. 2013]
+259. … [Aufgehoben am 6. 11. 2013]
 260. La Neuveville f.
 261. Nods f.
-262. Prêles f.
+261a. Plateau de Diesse [Eingefügt am 6. 11. 2013]
+262. … [Aufgehoben am 6. 11. 2013]
 Amtsbezirk Nidau
 263. Aegerten
 264. Bellmund
@@ -648,15 +650,15 @@ Amtsbezirk Niedersimmental
 288. Därstetten
 289. Diemtigen
 290. Erlenbach im Simmental
-291. Niederstocken
-292. Oberstocken
 
+291. … [Aufgehoben am 6. 11. 2013]
+292. … [Aufgehoben am 6. 11. 2013]
 293. Oberwil im Simmental
 294. Reutigen
 295. Spiez
 296. Wimmis
 Amtsbezirk Oberhasli
-297. Gadmen
+297. … [Aufgehoben am 6. 11. 2013]
 298. Guttannen
 299. Hasliberg
 300. Innertkirchen
@@ -690,11 +692,11 @@ Amtsbezirk Seftigen
 321. Jaberg
 322. Kaufdorf
 323. Kehrsatz
-324. Kienersrüti
+324. … [Aufgehoben am 6. 11. 2013]
+
 325. Kirchdorf (BE)
 326. Kirchenthurnen
 327. Lohnstorf
-
 328. Mühledorf (BE)
 [Mühledorf bei Kirchdorf]
 329. Mühlethurnen
@@ -732,19 +734,19 @@ Amtsbezirk Thun
 356. Heiligenschwendi
 357. Heimberg
 358. Hilterfingen
-359. Höfen
-[Höfen bei Thun]
+359. … [Aufgehoben am 6. 11. 2013]
+
 360. Homberg
 [Homberg bei Thun]
 361. Horrenbach-Buchen
 362. ... [Aufgehoben am 1. 11. 2006]
 363. Oberhofen am Thunersee
-
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
 367. Sigriswil
 368. Steffisburg
+368a. Stocken-Höfen [Eingefügt am 6. 11. 2013]
 369. Teuffenthal (BE)
 [Teuffenthal bei Thun]
 370. Thierachern
@@ -776,13 +778,13 @@ Amtsbezirk Wangen
 394. Hermiswil
 395. Herzogenbuchsee
 396. Inkwil
+
 397. Niederbipp
 398. Niederönz
 399. Oberbipp
 400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
 402. ... [Aufgehoben am 15. 10. 2008]
-
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -791,10 +793,11 @@ Amtsbezirk Wangen
 408. Wangen an der Aare
 409. Wangenried
 410. ... [Aufgehoben am 15. 10. 2008]
+6. Stempel
+mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
 411. Wiedlisbach
-412. Wolfisberg
-6. Stempel mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956 abzuändern,
 vorhandene gedruckte Briefköpfe in angemessener Frist durch Neudruck oder Stempelaufdruck
+412. Wolfisberg
 anzupassen.
 7. Dieser Beschluss ist in die Gesetzessammlung aufzunehmen.
 Bern, 7. Februar 1956
@@ -825,11 +828,11 @@ BAG 05–26, in Kraft am 1. 1. 2005
 1.11.2006 RRB
 BAG 06–126, in Kraft am 1. 1. 2007
 24.10.2007 RRB
+
 BAG 07–132, in Kraft am 1. 1. 2008
 15.10.2008 RRB
 BAG 08–116, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 RRB
-
 BAG 09–143, in Kraft am 1. 1. 2010
 1.12.2010 RRB
 BAG 10–106, in Kraft am 1. 1. 2011
@@ -839,3 +842,7 @@ BAG 11–7, in Kraft am 1. 1. 2011
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
 7.11.2012 V
 über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
+6.11.2013 V
+über die Regionalkonferenzen, BAG 13–98 (II.), in Kraft am 1. 1. 2014
+13.11.2013 V
+über die Regionalkonferenzen, BAG 13–101 (II.), in Kraft am 1. 1. 2014

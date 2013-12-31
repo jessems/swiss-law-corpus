@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122450/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/122453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -448,14 +448,15 @@ Orvin f.
 
 Péry f.
 
-100. Plagne f.
+100. ... [Abrogé le 6. 11. 2013]
 101. Renan (BE) f.
 102. Romont (BE) f.
 103. Saint-Imier f.
+103a. Sauge [Introduit le 6. 11. 2013]
 104. Sonceboz-Sombeval f.
 105. Sonvilier f.
 106. Tramelan f.
-107. Vauffelin f.
+107. ... [Abrogé le 6. 11. 2013]
 108. Villeret f.
 District de Cerlier
 109. Brüttelen
@@ -476,29 +477,29 @@ District de Fraubrunnen
 122. Bangerten
 [Bangerten bei Dieterswil]
 123. Bätterkinden
-124. Büren zum Hof
 
+124. ... [Abrogé le 6. 11. 2013]
 125. Deisswil bei Münchenbuchsee
 126. Diemerswil
-127. Etzelkofen
+127. ... [Abrogé le 6. 11. 2013]
 128. Fraubrunnen
-129. Grafenried
+129. ... [Abrogé le 6. 11. 2013]
 130. Jegenstorf
 131. Iffwil
-132. Limpach
+132. ... [Abrogé le 6. 11. 2013]
 133. Mattstetten
 134. Moosseedorf
-135. Mülchi
+135. ... [Abrogé le 6. 11. 2013]
 136. Münchenbuchsee
-137. Münchringen
+137. ... [Abrogé le 13. 11. 2013]
 138. ... [Abrogé le 7. 11. 2012]
-139. Schalunen
-140. Scheunen
+139. ... [Abrogé le 6. 11. 2013]
+140. ... [Abrogé le 13. 11. 2013]
 141. Urtenen-Schönbühl [Teneur du 12. 12. 2001]
 142. Utzenstorf
 143. Wiggiswil
 144. Wiler bei Utzenstorf
-145. Zauggenried
+145. ... [Abrogé le 6. 11. 2013]
 146. Zielebach
 147. ZuzwiI (BE)
 District de Frutigen
@@ -519,8 +520,8 @@ District d'Interlaken
 160. Grindelwald
 161. Gsteigwiler
 162. Gündlischwand
-163. Habkern
 
+163. Habkern
 164. Hofstetten bei Brienz
 165. Interlaken
 166. Iseltwald
@@ -541,7 +542,7 @@ District de Konolfingen
 179. Arni (BE) [Teneur du 1. 11. 2006]
 [Arni bei Biglen]
 180. Biglen
-181. Bleiken bei Oberdiessbach
+181. ... [Abrogé le 6. 11. 2013]
 182. Bowil
 183. Brenzikofen
 184. Freimettigen
@@ -562,8 +563,8 @@ District de Konolfingen
 198. Oberhünigen
 199. ... [Abrogé le 14. 1. 2004]
 200. Oppligen
-201. Rubigen
 
+201. Rubigen
 202. Schlosswil
 203. Tägertschi
 203a. ... [Abrogé le 7. 11. 2012]
@@ -606,8 +607,8 @@ District de Moutier
 245. Pontenet f.
 246. Rebévelier f.
 247. Reconvilier f.
-248. Roches (BE) f.
 
+248. Roches (BE) f.
 249. Saicourt f.
 250. Saules (BE) f.
 251. Schelten
@@ -618,11 +619,12 @@ District de Moutier
 256. Tavannes f.
 257. ... [Abrogé le 19. 2. 1997]
 District de La Neuveville
-258. Diesse f.
-259. Lamboing f.
+258. ... [Abrogé le 6. 11. 2013]
+259. ... [Abrogé le 6. 11. 2013]
 260. La Neuveville f.
 261. Nods f.
-262. Prêles f.
+261a. Plateau de Diesse [Introduit le 6. 11. 2013]
+262. ... [Abrogé le 6. 11. 2013]
 District de Nidau
 263. Aegerten
 264. Bellmund
@@ -648,22 +650,22 @@ District de Nidau
 282. Sutz-Lattrigen
 283. Täuffelen
 284. ... [Abrogé le 11. 11. 2009]
+
 285. Twann-Tüscherz [Teneur du 11. 11. 2009]
 286. Walperswil
-
 287. Worben
 District du Bas-Simmental
 288. Därstetten
 289. Diemtigen
 290. Erlenbach im Simmental
-291. Niederstocken
-292. Oberstocken
+291. ... [Abrogé le 6. 11. 2013]
+292. ... [Abrogé le 6. 11. 2013]
 293. Oberwil im Simmental
 294. Reutigen
 295. Spiez
 296. Wimmis
 District de l'Oberhasli
-297. Gadmen
+297. ... [Abrogé le 6. 11. 2013]
 298. Guttannen
 299. Hasliberg
 300. Innertkirchen
@@ -692,13 +694,13 @@ District de Seftigen
 316. Burgistein
 317. ... [Abrogé le 14. 1. 2004]
 318. Gelterfingen
+
 319. Gerzensee
 320. Gurzelen
-
 321. Jaberg
 322. Kaufdorf
 323. Kehrsatz
-324. Kienersrüti
+324. ... [Abrogé le 6. 11. 2013]
 325. Kirchdorf (BE)
 326. Kirchenthurnen
 327. Lohnstorf
@@ -735,12 +737,11 @@ District de Thoune
 354. Fahrni
 [Fahrni bei Thun]
 355. Forst-Längenbühl [Teneur du 1. 11. 2006]
+
 356. Heiligenschwendi
 357. Heimberg
-
 358. Hilterfingen
-359. Höfen
-[Höfen bei Thun]
+359. ... [Abrogé le 6. 11. 2013]
 360. Homberg
 [Homberg bei Thun]
 361. Horrenbach-Buchen
@@ -751,6 +752,7 @@ District de Thoune
 366. Schwendibach
 367. Sigriswil
 368. Steffisburg
+368a. Stocken-Höfen [Introduit le 6. 11. 2013]
 369. Teuffenthal (BE)
 [Teuffenthal bei Thun]
 370. Thierachern
@@ -778,10 +780,10 @@ District de Wangen
 390. ... [Abrogé le 1. 12. 2010]
 391. Farnern
 392. Graben
+
 393. Heimenhausen
 394. Hermiswil
 395. Herzogenbuchsee
-
 396. Inkwil
 397. Niederbipp
 398. Niederönz
@@ -821,12 +823,12 @@ BL 1984/64; en vigueur dès le 21. 3. 1984
 30.3.1988 ACE
 No 1567; en vigueur dès le 30. 3. 1988
 19.5.1993 ACE
+
 BL 1993; en vigueur dès le 1. 1. 1993
 19.2.1997 O
 ROB 97–27; en vigueur dès le 1. 7. 1996
 12.12.2001 L
 ROB 02–5 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
-
 vigueur dès le 25. 2. 2002
 14.1.2004 ACE
 ROB 04–7; en vigueur dès le 1. 1. 2004
@@ -848,3 +850,7 @@ ROB 11–7; en vigueur dès le 1. 1. 2011
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
 7.11.2012 O
 ROB 12–104 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
+6.11.2013 O
+ROB 13–98 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
+13.11.2013 O
+ROB 13–101 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
