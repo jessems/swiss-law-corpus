@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "311.100"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82986/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16807"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ beschliesst:
 Grundsatz
 
 1
-Der Kanton sorgt für günstige wirtschaftliche Rahmenbedingungen und beteiligt sich an Massnahmen, die der Förderung einer vielfältigen Wirtschaftsstruktur
-und der regional ausgewogenen Entwicklung seiner Wirtschaft dienen.
+
+Der Kanton sorgt für günstige wirtschaftliche Rahmenbedingungen und beteiligt sich an Massnahmen, die der Förderung einer vielfältigen Wirtschaftsstruktur und der regional ausgewogenen Entwicklung seiner Wirtschaft dienen.
 2
 Die Massnahmen zur Wirtschaftsförderung werden nur ergriffen, wenn die
 Mittel privater Initiative nicht ausreichen und nicht genügend gesetzliche oder
@@ -34,10 +34,11 @@ anderweitige Hilfen zur Verfügung stehen.
 3
 Die unternehmerische Entscheidungsfreiheit ist zu respektieren, Wettbewerbsverzerrungen sind zu vermeiden, und die natürlichen Lebensgrundlagen sind zu
 schützen.
-
 §24
 
 Ziele
+
+1
 
 Die Massnahmen zur Wirtschaftsförderung verfolgen den Zweck:
 a) die Entwicklung bestehender und den Zuzug neuer Betriebe zu erleichtern,
@@ -47,28 +48,24 @@ c) die Vorzüge des Kantons Schwyz als Wirtschafts- und Fremdenverkehrsgebiet be
 2
 Massnahmen, die in wirtschaftlich schwächeren Gebieten wirksam werden, ist
 Priorität einzuräumen.
-1
-
 §35
 
 Massnahmen der Wirtschaftsförderung
 
 1
+
 Der Kanton kann im Rahmen des Voranschlags Leistungen in Form von Beiträgen und Zinsverbilligungen erbringen für:
 a) die wirtschaftliche und touristische Standortwerbung;
 b) die Beteiligung an Organisationen und Projekten, welche die Wirtschaftsförderung, den Technologietransfer oder die angewandte Forschung und Entwicklung zum Hauptzweck haben;
 c) Grossveranstaltungen von nationaler oder internationaler Bedeutung;
 d) den Erwerb von Grundstücken für Gewerbe-, Industrie- und Dienstleistungszwecke durch die Gemeinden;
 e) die Verbilligung der Erschliessung von Grundstücken für Gewerbe-, Industrie- und Dienstleistungszwecke durch die Gemeinden;
-
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
 311.100
-f)
-
-die Auslösung von Leistungen des Bundes, die der Strukturverbesserung in
+f) die Auslösung von Leistungen des Bundes, die der Strukturverbesserung in
 Betrieben und Regionen oder der Konjunkturbelebung dienen.
 2
 Der Kanton koordiniert die Wirtschaftsförderung der Bezirke und Gemeinden
@@ -79,17 +76,17 @@ Anbietung guter Dienste.
 Massnahmen der Regionalpolitik
 
 1
-Der Kanton entscheidet im Rahmen der verfügbaren Mittel über die Gewährung
-von Finanzhilfen oder Darlehen gemäss Bundesgesetz über Regionalpolitik
+
+Der Kanton entscheidet im Rahmen der verfügbaren Mittel über die Gewährung von Finanzhilfen oder Darlehen gemäss Bundesgesetz über Regionalpolitik
 (Art. 15 Abs. 3).
 2
 Er kann sich im Rahmen des Voranschlags an der Finanzierung von Massnahmen beteiligen (Art. 7 Abs. 2 Bst. b und 16 Abs. 2 Bundesgesetz über Regionalpolitik) und Finanzhilfen an Entwicklungsträger gewähren (Art. 5 Bundesgesetz über Regionalpolitik).
-
 §47
 
 Leistungsgewährung
 
 1
+
 Auf Leistungen des Kantons gemäss §§ 3 und 3a besteht kein Rechtsanspruch.
 2
 An die Leistungen können Bedingungen und Auflagen geknüpft werden, um
@@ -98,12 +95,12 @@ namentlich Spekulationen zu verhindern.
 Leistungen an die Gemeinden nach § 3 Abs. 1 Buchstabe d und e setzen ein
 begründetes Gesuch und eine Beteiligung der Standortgemeinden entsprechend
 ihrem Interesse und ihrer Finanzkraft voraus.
-
 §58
 
 Zuständigkeiten
 
 1
+
 Der Regierungsrat ist zuständig für:
 a) den Abschluss von Programmvereinbarungen mit dem Bund (Art. 16 Abs. 2
 Bundesgesetz über Regionalpolitik);
@@ -111,11 +108,9 @@ b) den Abschluss von Leistungsvereinbarungen mit den regionalen Entwicklungsträ
 c) die Regelung der weiteren Zuständigkeiten, namentlich für die Zusicherung
 von Leistungen nach §§ 3 und 3a.
 2
-Die Gemeindeversammlung beschliesst über Massnahmen nach § 3 Abs. 1 Bst.
-d und e. Sie kann diese Befugnisse generell oder im Einzelfall dem Gemeinderat
-übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und
-Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
-
+Die Gemeindeversammlung beschliesst über Massnahmen nach § 3 Abs. 1
+Bst. d und e. Sie kann diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen
+abzugeben.
 §69
 
 Wirtschaftsrat
@@ -125,50 +120,67 @@ Der Regierungsrat bestellt eine Fachkommission, die ihn in Fragen der Wirtschaft
 
 311.100
 § 7 10
+§ 8 11
 
-Schlussbestimmungen
-a) Anpassung an Bundesrecht
+b) Referendum, Publikation, Inkrafttreten
 
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den Änderungen des Bundesrechts anzupassen.
-§8
+1
 
-b) Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.11
-1
-2
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.12
 
 1
-GS 17-657 mit Änderungen vom 13. März 2002 (GS 20-244) und vom 17. Dezember 2007
-(GS 21-161).
+
+GS 17-657 mit Änderungen vom 13. März 2002 (GS 20-244), vom 17. Dezember 2007 (GS
+21-161), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ac)
+und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 21. Juni 1987 mit 7781 Ja gegen 5700 Nein (Abl
-1987 604) und Änderung vom 13. März 2002 am 2. Juni 2002 mit 26 520 Ja gegen 8 993
-Nein (Abl 2002 917).
+1987 604) und Änderung vom 13. März 2002 am 2. Juni 2002 mit 26 520 Ja gegen 8 993 Nein
+(Abl 2002 917).
 3
 Überschrift in der Fassung vom 17. Dezember 2007.
 4
+
 Überschrift und Abs. 1 Bst. b in der Fassung vom 17. Dezember 2007.
+
 5
-Überschrift und Abs. 1 Bst. a, b, c und f in der Fassung vom 17. Dezember 2007. Abs. 1 Bst.
-g und h sowie Abs. 2 aufgehoben am 17. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
+
+Überschrift und Abs. 1 Bst. a, b, c und f in der Fassung vom 17. Dezember 2007. Abs. 1 Bst. g
+und h sowie Abs. 2 aufgehoben am 17. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
 6
 Neu eingefügt am 17. Dezember 2007.
 7
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2007.
-8
-Fassung vom 17. Dezember 2007.
-9
-Überschrift in der Fassung vom 17. Dezember 2007.
-10
-Überschrift in der Fassung vom 17. Dezember 2007.
-11
-1. Januar 1988 (GS 17-659); Änderungen vom 13. März 2002 am 1. Juli 2002 (Abl 2002
-1090) und vom 17. Dezember 2007 am 1. Januar 2008 (Abl 2008 419).
 
-SRSZ 1.2.2009
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2007.
+
+8
+
+Fassung vom 17. Dezember 2007.
+
+9
+
+Überschrift in der Fassung vom 17. Dezember 2007.
+
+10
+
+Aufgehoben am 25. September 2013.
+
+11
+
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+
+12
+
+1. Januar 1988 (GS 17-659); Änderungen vom 13. März 2002 am 1. Juli 2002 (Abl 2002
+1090), vom 17. Dezember 2007 am 1. Januar 2008 (Abl 2008 419), vom 25. September 2013
+am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 3
