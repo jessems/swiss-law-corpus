@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "712b"
 title: "Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60795/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/60797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11505"
 format: "pdf"
 ---
@@ -13,22 +13,25 @@ Nr. 712b
 Verordnung
 zum Schutz der Wässermatten an der Rot in den
 Gemeinden Grossdietwil, Altbüron und Pfaffnau
-vom 11. Juni 1996* (Stand 1. Januar 2010)
+vom 11. Juni 1996* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901,
+18. September 1990 1,
 auf Antrag des Justizdepartementes,
 beschliesst:
 
 I. Allgemeine Bestimmungen
 §1
+
 Zweck
+
 Die Verordnung bezweckt
 a. die Erhaltung der Wässermatten als Kulturlandschaft besonderer Prägung mit ihren
 artenreichen Lebensgemeinschaften und ihren typischen Bewässerungssystemen
 sowie die Wiederaufnahme der Wässermattenbewirtschaftung,
 b. den Schutz des Bachlaufs der Rot mit ihren Mäandern und Uferbestockungen.
+
 §2
 
 Geschütztes Gebiet
@@ -39,7 +42,7 @@ Das geschützte Gebiet umfasst bewässerte und nicht bewässerte Parzellen. Es i
 2
 
 Der Plan liegt in den Gemeinden Grossdietwil, Altbüron und Pfaffnau und in der
-Dienststelle Landwirtschaft und Wald2 zur Einsicht auf. 3
+Dienststelle Landwirtschaft und Wald 2 zur Einsicht auf. 3
 
 * G 1996 118
 1
@@ -47,14 +50,16 @@ SRL Nr. 709a
 
 2
 
-Nr. 712b
-
 §3
+
+Nr. 712b
 Wässermatten-Stiftung
+
 Unter dem Namen «Wässermatten-Stiftung» besteht eine Stiftung im Sinn von Artikel
 80 ff. ZGB mit Sitz in Langenthal, deren Zweck die Erhaltung sowie die Sicherung der
 traditionellen Bewirtschaftung der Wässermatten ist. Der Kanton Luzern hat sich am
 Stiftungskapital beteiligt und ist im Stiftungsrat vertreten.
+
 §4
 
 Bauten und Anlagen
@@ -69,12 +74,13 @@ II. Bestimmungen für bewässerte Parzellen
 §5
 
 Schutz und Nutzung der bewässerten Parzellen
+
+1
+
 Die bewässerten Parzellen sind, solange sie als Wässermatten genutzt werden, in ihrer
 herkömmlichen Ausgestaltung und mit ihren Bewässerungsanlagen und -einrichtungen
 zu erhalten. Ebenso sind wertvolle Lebensräume seltener Tier- und Pflanzenarten wie
 Tümpel, Riedflächen usw. zu erhalten.
-1
-
 2
 
 Die bewässerten Parzellen sind als extensives Dauergrünland zu nutzen. Alle Vorkehrungen, die diesem Zweck zuwiderlaufen, sind untersagt. Im einzelnen richtet sich die
@@ -96,23 +102,23 @@ Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 200
 
 Nr. 712b
 
-3
-
 §6
 
+3
 Betrieb und Unterhalt
-Die Wässermatten-Stiftung ist zusammen mit den Bewirtschaftern zuständig für den
-Betrieb und den Unterhalt der Bewässerungsanlagen und -einrichtungen.
 
 1
+
+Die Wässermatten-Stiftung ist zusammen mit den Bewirtschaftern zuständig für den
+Betrieb und den Unterhalt der Bewässerungsanlagen und -einrichtungen.
 
 2
 
 Die Stiftung schliesst im Rahmen ihrer finanziellen Möglichkeiten mit den Bewirtschaftern Wässer- und Bewirtschaftungsverträge ab, in denen insbesondere die Aufgaben der Bewirtschafter sowie die Höhe der von der Stiftung auszurichtenden Entschädigungen geregelt werden.
+
 3
 
 Ein aktuelles Verzeichnis der Parzellen, für welche Wässer- und Bewirtschaftungsverträge abgeschlossen wurden, liegt bei der Wässermatten-Stiftung sowie bei der Dienststelle Landwirtschaft und Wald auf.
-
 4
 
 Die Stiftung kontrolliert die Einhaltung der Verträge.
@@ -133,17 +139,17 @@ IV. Im ganzen Schutzgebiet geltende Bestimmungen
 §8
 
 Erstellung und Änderung von Bauten und Anlagen
+
 Die Erstellung und Änderung von Bauten und Anlagen ist im gesamten Schutzgebiet untersagt. Davon ausgenommen sind Bauten und Anlagen, die für die traditionelle Wässermattenbewirtschaftung erforderlich sind.
 
 §9
 
 Gehölze
-
-1
-
 Der Schutz und Unterhalt der Gehölze innerhalb des geschützten Gebietes richtet sich
 nach der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom
-19. Dezember 19894.
+19. Dezember 1989 4.
+1
+
 2
 
 Für Ausnahmebewilligungen ist die Dienststelle Landwirtschaft und Wald zuständig.
@@ -154,29 +160,35 @@ SRL Nr. 717
 
 4
 
-Nr. 712b
-
 § 10
+
+Nr. 712b
 Ausnahmen
+
 Ausnahmen von den Schutzvorschriften können bewilligt werden
 a. im Interesse der Schutzziele oder
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt
 werden.
+
 § 11
+
 Zuständigkeit
+
 Zuständig ist
 a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. des Bundesgesetzes über die
-Raumplanung vom 22. Juni 19795 die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation6 gemäss § 58 der Planungs- und Bauverordnung vom
-27. November 20017, 8
+Raumplanung vom 22. Juni 1979 5 die Dienststelle Raum und Wirtschaft 6 gemäss
+§ 58 der Planungs- und Bauverordnung vom 27. November 2001 7, 8
 b. für Baubewilligungen die Gemeinde, 9
-c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 196610, die Dienststelle Landwirtschaft und Wald.
+c. für andere Ausnahmebewilligungen, namentlich für Bewilligungsgesuche zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 10, die Dienststelle Landwirtschaft und Wald.
+
 § 12
 
 Anhörung
-Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für
-Bauten und Anlagen anzuhören.
+
 1
 
+Die Dienststelle Landwirtschaft und Wald ist bei sämtlichen Bewilligungsverfahren für
+Bauten und Anlagen anzuhören.
 2
 
 Bei Bewilligungsverfahren, die Waldareal berühren, ist zusätzlich das zuständige
@@ -186,13 +198,15 @@ V. Widerhandlungen
 § 13
 
 Strafbestimmungen
+
 Wer die Vorschriften nach den §§ 5, 7 und 8 verletzt, wird gemäss § 53 Absatz 2b des
-Gesetzes über den Natur- und Landschaftsschutz11 mit Busse bis zu 20 000 Franken bestraft. In leichten Fällen beträgt die Busse bis 5000 Franken.
+Gesetzes über den Natur- und Landschaftsschutz 11 mit Busse bis zu 20 000 Franken bestraft. In leichten Fällen beträgt die Busse bis 5000 Franken.
+
 5
 
 SR 700
-Gemäss Änderung vom 23. März 2004 der Verordnung zum Gesetz über den Natur- und Landschaftsschutz, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch
-«Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die
+Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 7
 SRL Nr. 736
 8
@@ -208,14 +222,16 @@ SRL Nr. 709a
 
 Nr. 712b
 
+5
+
 VI. Schlussbestimmung
 § 14
+
 Inkrafttreten
+
 Die Verordnung tritt am 1. August 1996 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 11. Juni 1996
 Im Namen des Regierungsrates
 Der Schultheiss: Fellmann
 Der Staatsschreiber: Baumeler
-
-5
