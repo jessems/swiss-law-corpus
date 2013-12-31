@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/29834/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -436,6 +436,7 @@ et dans le respect des codes de procédure :
 a) l'information du public sur leurs activités juridictionnelles et
 administratives ainsi que sur les questions générales concernant l'ordre
 judiciaire ;
+
 b) la mise en œuvre du droit d'accès aux documents officiels.
 2 Le Tribunal cantonal complète les présentes dispositions par voie
 réglementaire.
@@ -674,6 +675,7 @@ d) Décisions
 des décisions que s'ils sont constitués conformément à la loi. Les décisions
 sont prises à la majorité absolue des voix.
 2 Dans les cours, chaque membre a l'obligation de se prononcer.
+
 3 Dans le Tribunal plénier, la voix du président ou de la présidente est
 
 prépondérante en cas d'égalité.
@@ -689,13 +691,17 @@ cours, en particulier dans l'application du droit de procédure.
 toutes les cours. Toutefois, lorsqu'une question de principe ne concerne
 qu'une section, celle-ci rend une décision qui lie les cours de cette section.
 Art. 48
+
 Publicité des jugements
+
 1 Le Tribunal cantonal assure, sous une forme appropriée, la publicité de
+
 ses jugements.
-2 Il publie notamment les principaux arrêts rendus par ses cours et les
+Il publie notamment les principaux arrêts rendus par ses cours et les
 décisions de principe prises par le Tribunal plénier.
 3 Il veille, ce faisant, à la protection de la personnalité des parties et des
 autres intervenants et intervenantes dans la procédure.
+2
 
 14
 
@@ -754,7 +760,6 @@ Tribunal cantonal
 a) Juridiction de recours
 Le Tribunal cantonal connaît des causes civiles qui, en vertu de la loi, lui
 sont déférées par la voie du recours ou de l'appel.
-
 Art. 53
 
 b) Juridiction unique
@@ -762,7 +767,9 @@ b) Juridiction unique
 1 Le Tribunal cantonal est l'instance cantonale unique au sens des articles 5
 
 et 7 CPC.
+
 2 Lorsqu'une cause porte sur des droits découlant de dispositions légales
+
 pour l'application desquelles le Tribunal cantonal est compétent, comme
 instance cantonale unique, et sur des droits découlant d'autres dispositions
 légales, le Tribunal cantonal connaît du litige dans son ensemble.
@@ -957,9 +964,7 @@ Organisation
 1 Le siège du Ministère public se trouve à Fribourg. Son ressort s'étend à
 
 l'ensemble du canton.
-
 2 Le Ministère public fixe par voie réglementaire son organisation et son
-
 fonctionnement dans la mesure où ils ne sont pas réglés dans la loi. Adopté
 à la majorité des procureur-e-s, le règlement doit être approuvé par le
 Conseil de la magistrature.
@@ -1347,6 +1352,7 @@ Séances
 
 En cas d'urgence ou pour des objets de moindre importance, il peut
 décider par voie de circulation, sauf si l'un de ses membres s'y oppose.
+
 2
 
 Art. 98
@@ -1394,13 +1400,15 @@ Grand Conseil.
 2
 
 Art. 102 Autres autorités
-1 Le Conseil d'Etat exerce, par rapport aux autorités judiciaires, les
+Le Conseil d'Etat exerce, par rapport aux autorités judiciaires, les
 compétences de gestion qui lui sont attribuées par la loi, notamment en
 matière de finances et de personnel.
 2 Les juges professionnels exercent la surveillance du greffe, donnent les
 directives nécessaires et veillent à l'expédition régulière des affaires.
 3 Le contrôle financier des greffes des tribunaux, du Ministère public et des
 préfectures est exercé par le service chargé du contrôle des finances 1).
+1
+
 1) Actuellement : Inspection des finances.
 
 28
@@ -1471,7 +1479,6 @@ Justice – L
 
 Dans tous les cas, le droit de prononcer une sanction disciplinaire se
 prescrit par sept ans dès la commission de la faute.
-
 3
 
 CHAPITRE 3
@@ -1513,14 +1520,17 @@ concernée et fait une proposition au plenum.
 
 La décision est communiquée au Conseil de la magistrature. Elle est
 définitive.
+
 3
 
 CHAPITRE 4
 Responsabilité
 Art. 110 Responsabilité civile et pénale
-1 La responsabilité civile des magistrats et magistrates ainsi que des
+La responsabilité civile des magistrats et magistrates ainsi que des
 collaborateurs et collaboratrices de l'ordre judiciaire est régie par la loi sur
 la responsabilité civile des collectivités publiques et de leurs agents.
+1
+
 30
 
 130.1
@@ -1701,8 +1711,16 @@ service chargé de ces relations, verse au conseil désigné l'indemnité fixée
 par l'autorité judiciaire compétente.
 3 Le service chargé des relations avec le Pouvoir judiciaire 2) est compétent
 pour exiger le remboursement de l'assistance judiciaire.
+4 Afin de pouvoir contrôler périodiquement si les conditions d’un tel
+remboursement sont remplies, le service chargé des relations avec le
+Pouvoir judiciaire peut accéder, par voie d’appel, aux données du service
+cantonal chargé des impôts directs 3) et aux données des offices de
+poursuite, sous réserve de l’observation des règles découlant de la
+protection des données. Le Conseil d’Etat en fixe les modalités par voie de
+règlement.
 1) Actuellement : Direction de la sécurité et de la justice.
 2) Actuellement : Service de la justice.
+3) Actuellement : Service cantonal des contributions.
 
 Art. 124
 
@@ -1711,7 +1729,15 @@ judiciaire
 1 Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de
 procédure et des émoluments, des dépens et des indemnisations en cas
 d'assistance judiciaire.
+
+34
+
+130.1
+
+Justice – L
+
 2 Lors de la fixation des frais de procédure, il convient de tenir compte
+
 notamment de la situation économique de la partie amenée à les payer, à la
 condition que cela soit connu de l'autorité qui les fixe.
 Art. 125
@@ -1721,13 +1747,7 @@ a) Principes
 1 Il peut être fait appel à une médiation en tout temps et dans toute
 procédure. La personne qui dirige la procédure peut limiter l'objet de la
 médiation.
-34
-
-130.1
-
-Justice – L
-
-Pour les procédures familiales où les intérêts d'enfants sont touchés,
+2 Pour les procédures familiales où les intérêts d'enfants sont touchés,
 notamment pour les questions de garde et de droit de visite, et que les deux
 parents sont d'accord, le ou la juge peut les renvoyer devant un médiateur ou
 une médiatrice familial-e chargé-e d'écouter et de conseiller les parties pour
@@ -1738,8 +1758,6 @@ réservées.
 4 Le Conseil d'Etat fixe par voie réglementaire les conditions pour
 l'admission à la pratique des médiateurs et médiatrices. Des offices de
 médiation peuvent être créés.
-2
-
 Art. 126
 
 b) Statut des médiateurs et médiatrices
@@ -1757,18 +1775,17 @@ d'éducation des enfants ou de travail social.
 4 Le Conseil d'Etat fixe par voie réglementaire les autres devoirs des
 médiateurs et médiatrices, le droit applicable en matière de surveillance et
 le droit disciplinaire.
-Art. 127 c) Frais
-1 Les frais de la médiation sont répartis selon le droit de procédure
+Art. 127
+
+c) Frais
+
+Les frais de la médiation sont répartis selon le droit de procédure
 applicable. Lorsque la médiation a abouti à un accord, cela peut être pris en
 considération dans la fixation des frais de procédure.
 2 Dans les affaires non pécuniaires relevant du droit de l'enfant et de la
 famille, la médiation est gratuite si les parties ne disposent pas des moyens
 nécessaires et que le tribunal recommande le recours à la médiation. Dans
-les autres cas, la médiation est gratuite si, en outre, les conditions de
-l'assistance judiciaire sont remplies.
-3 Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de la
-médiation ainsi que les indemnités versées aux médiateurs et médiatrices en
-cas d'assistance judiciaire.
+1
 
 35
 
@@ -1776,6 +1793,11 @@ cas d'assistance judiciaire.
 
 Justice – L
 
+les autres cas, la médiation est gratuite si, en outre, les conditions de
+l'assistance judiciaire sont remplies.
+3 Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de la
+médiation ainsi que les indemnités versées aux médiateurs et médiatrices en
+cas d'assistance judiciaire.
 CHAPITRE 2
 Dispositions relatives à la procédure civile
 Art. 128
@@ -1784,8 +1806,8 @@ Délibérations (art. 54 CPC)
 
 1 Les délibérations ne sont pas publiques.
 2 Avec l'accord des parties, le tribunal peut toutefois délibérer en leur
-
 présence ou en présence du public.
+
 Art. 129
 
 Représentation des parties devant le tribunal des baux et le
@@ -1808,43 +1830,38 @@ ou de la locataire et qu'il n'est pas luxueux.
 2 Si le tribunal doit faire face à des dépenses élevées, en particulier s'il a dû
 recourir à une expertise, les frais y relatifs peuvent être mis à la charge des
 parties, proportionnellement à l'issue du procès.
-Art. 131 Conduite du procès (art. 124 CPC)
+Art. 131
+
+Conduite du procès (art. 124 CPC)
+
 Dans les affaires relevant de la compétence d'une autorité collégiale, le
 président ou la présidente assume la conduite du procès si celle-ci n'est pas
 déléguée à l'un des membres du tribunal.
-Art. 132
-
-Exécution (art. 343 CPC)
-
+Art. 132 Exécution (art. 343 CPC)
 L'autorité compétente au sens de l'article 343 al. 3 CPC est la Police
 cantonale.
-Art. 133
-
-Exécution des titres authentiques (art. 347ss CPC)
-
-1…
-2 La requête d'exécution des titres authentiques au sens de l'article 350 al. 1
-
-CPC est adressée :
-
-a) au ou à la notaire qui a établi le titre qui doit être exécuté ou
 36
 
 130.1
 
 Justice – L
 
+Art. 133
+
+Exécution des titres authentiques (art. 347ss CPC)
+
+1…
+2 La requête d'exécution des titres authentiques au sens de l'article 350 al. 1
+CPC est adressée :
+
+a) au ou à la notaire qui a établi le titre qui doit être exécuté ou
 b) au ou à la notaire désigné-e par le service en charge du notariat 1).
 3 Le ou la notaire notifie la décision requise, conformément aux articles 136
 et suivants CPC.
 1) Actuellement : Service de la justice.
 
-Art. 134
-
-Arbitrage (art. 356 CPC)
-
+Art. 134 Arbitrage (art. 356 CPC)
 1 Une Cour d'appel du Tribunal cantonal est compétente pour statuer sur les
-
 recours et les demandes en révision et pour recevoir la sentence en dépôt et
 attester son caractère exécutoire au sens de l'article 356 al. 1 CPC.
 2 Dans tous les autres cas où la participation d'une juridiction publique se
@@ -1853,8 +1870,11 @@ cas prévus par l'article 356 al. 2 CPC, le président ou la présidente du
 tribunal d'arrondissement est compétent-e.
 CHAPITRE 3
 Dispositions relatives à la procédure pénale
-Art. 135 For (art. 39ss CPP)
-1 En cas de contestation du for, l'autorité de poursuite saisit le ou la
+Art. 135
+
+For (art. 39ss CPP)
+
+En cas de contestation du for, l'autorité de poursuite saisit le ou la
 procureur-e général-e. Celui-ci ou celle-ci est compétent-e pour accepter la
 juridiction fribourgeoise ou statuer sur les compétences intracantonales.
 2 Le ou la procureur-e général-e représente le canton lors des négociations
@@ -1864,19 +1884,10 @@ exceptionnellement déléguer cette attribution à l'autorité provisoirement
 saisie de la cause.
 3 La compétence déterminée au niveau intercantonal ou supracantonal ne
 peut plus être remise en cause devant les autorités fribourgeoises.
-Art. 136 Entraide judiciaire nationale (art. 43ss CPP)
-L'entraide judiciaire intercantonale en matière pénale relève du droit
-fédéral.
-2 L'entraide pour des infractions de droit cantonal est accordée sous réserve
-de réciprocité ; elle est régie par le droit fédéral et par les règles spéciales
-du droit cantonal.
 1
 
-Art. 137
-
-Entraide judiciaire internationale (art. 54s. CPP)
-
-L'entraide judiciaire internationale en matière pénale relève du droit
+Art. 136 Entraide judiciaire nationale (art. 43ss CPP)
+L'entraide judiciaire intercantonale en matière pénale relève du droit
 fédéral.
 1
 
@@ -1886,8 +1897,17 @@ fédéral.
 
 Justice – L
 
-2 Le ou la procureur-e général-e représente le canton de Fribourg dans les
+2 L'entraide pour des infractions de droit cantonal est accordée sous réserve
 
+de réciprocité ; elle est régie par le droit fédéral et par les règles spéciales
+du droit cantonal.
+Art. 137
+
+Entraide judiciaire internationale (art. 54s. CPP)
+
+L'entraide judiciaire internationale en matière pénale relève du droit
+fédéral.
+2 Le ou la procureur-e général-e représente le canton de Fribourg dans les
 procédures de délégation ou d'acceptation de poursuites pénales avec des
 autorités étrangères, à moins que des traités internationaux ne prévoient une
 communication directe.
@@ -1896,17 +1916,15 @@ désigner le ou la juge de l'exequatur.
 4 Pour le surplus, l'autorité saisie de l'affaire ou la personne qui dirige la
 procédure est compétente pour formuler des demandes d'entraide et traiter
 celles qui leur parviennent dans le domaine de leur activité.
+1
+
 Art. 138
 
 Chronique judiciaire (art. 72 CPP)
 
 La chronique judiciaire fait l'objet d'un règlement du Tribunal cantonal.
-Art. 139
-
-Information d'autorités (art. 75 et 84 CPP)
-
+Art. 139 Information d'autorités (art. 75 et 84 CPP)
 1 La personne qui dirige la procédure informe les autorités administratives
-
 compétentes lorsqu'un intérêt public prépondérant le justifie, notamment
 lorsque les faits de la cause peuvent donner lieu à une mesure
 administrative.
@@ -1917,27 +1935,23 @@ informations sont entendues préalablement.
 d'autres lois.
 4 Le Ministère public informe le Conseil de la magistrature lorsqu'un ou
 une juge fait l'objet d'une instruction pénale.
-Art. 140
-
-Traitement des données personnelles (art. 99 CPP)
-
+Art. 140 Traitement des données personnelles (art. 99 CPP)
 Après la clôture de la procédure pénale, le traitement et la conservation des
 données sont régis par les dispositions fédérales et au surplus :
 a) par la loi cantonale sur la protection des données (LPrD) ;
 b) par le règlement cantonal sur la sécurité des données personnelles
 (RSD) ;
-c) par les directives du Tribunal cantonal sur le préarchivage des dossiers
-judiciaires.
-Art. 141 Qualité de partie (art. 104 al. 2 CPP)
-Dans une procédure pénale, une autorité peut se constituer partie dans la
-mesure où la loi le permet.
-
 38
 
 130.1
 
 Justice – L
 
+c) par les directives du Tribunal cantonal sur le préarchivage des dossiers
+judiciaires.
+Art. 141 Qualité de partie (art. 104 al. 2 CPP)
+Dans une procédure pénale, une autorité peut se constituer partie dans la
+mesure où la loi le permet.
 Art. 142
 
 Conseil juridique
@@ -1976,19 +1990,22 @@ Auditions (art. 142 CPP)
 1 Avec l'accord des parties, le Ministère public peut déléguer les auditions à
 
 un greffier ou une greffière. Il peut confier l'audition de victimes à la police.
+
 2 La délégation est exclue dans les procédures concernant des infractions
+
 graves.
-3 Sont qualifiées de graves les infractions pour lesquelles la loi prescrit une
-peine minimale de deux ans, des infractions ayant entraîné une mort
-d'homme ou d'autres infractions désignées par le Ministère public par voie
-réglementaire.
 
 39
 
-Justice – L
-
 130.1
 
+Justice – L
+
+3 Sont qualifiées de graves les infractions pour lesquelles la loi prescrit une
+
+peine minimale de deux ans, des infractions ayant entraîné une mort
+d'homme ou d'autres infractions désignées par le Ministère public par voie
+réglementaire.
 Art. 146 Mesures de protection (art. 156 CPP)
 1 La Direction chargée des relations avec le Pouvoir judiciaire peut prendre
 toute mesure qui lui paraît adéquate pour la protection des personnes, au
@@ -1997,7 +2014,10 @@ sens de l'article 149 CPP, qui restent menacées au terme de la procédure.
 l'article 288 al. 1 CPP et leur établir les documents nécessaires à cet égard.
 3 Le Conseil d'Etat règle les modalités.
 
-Art. 147 Production de dossiers (art. 194 CPP)
+Art. 147
+
+Production de dossiers (art. 194 CPP)
+
 Les autorités judiciaires peuvent accéder, par voie d'appel, aux données du
 service cantonal chargé des impôts directs 1) et aux données des offices de
 poursuite, nécessaires pour fixer le montant de l'amende ou du jour-amende
@@ -2024,10 +2044,6 @@ cavités du corps qu'il est impossible d'examiner sans l'aide d'un
 instrument ainsi que des perquisitions sans mandat (art. 241 al. 3 CPP) ;
 e) ordonner une observation dans des lieux librement accessibles (art. 282
 CPP).
-Art. 149 b) Participation du public (art. 211 CPP)
-1 En cas de participation du public aux recherches, la personne qui dirige la
-procédure peut prévoir une récompense pour les particuliers ayant
-contribué de manière utile à l'issue de la procédure. Le montant de celle-là
 
 40
 
@@ -2035,6 +2051,10 @@ contribué de manière utile à l'issue de la procédure. Le montant de celle-l�
 
 Justice – L
 
+Art. 149 b) Participation du public (art. 211 CPP)
+1 En cas de participation du public aux recherches, la personne qui dirige la
+procédure peut prévoir une récompense pour les particuliers ayant
+contribué de manière utile à l'issue de la procédure. Le montant de celle-là
 est fixé en accord avec le président ou la présidente de la Chambre pénale
 du Tribunal cantonal.
 2 Le Conseil d'Etat fixe par voie réglementaire les détails ainsi que les
@@ -2069,22 +2089,30 @@ contact (art. 286ss CPP)
 avec le service chargé des ressources humaines, les droits et les obligations
 des personnes privées engagées en qualité d'agents ou agentes infiltrés.
 2 Il ou elle négocie et conclut les contrats nécessaires.
+
+41
+
+130.1
+
+Justice – L
+
 3 Les dispositions de la législation sur le personnel de l'Etat s'appliquent
 
 aux agents et agentes infiltrés ainsi qu'aux personnes de contact choisis
 parmi les agents et agentes de la Police cantonale.
 
-41
+Art. 156
 
-Justice – L
+Obligation de dénoncer (art. 302 CPP)
 
-130.1
-
-Art. 156 Obligation de dénoncer (art. 302 CPP)
 L'obligation de dénoncer incombant aux membres d'autres autorités est
 réglée par la législation spéciale.
-Art. 157 Décisions judiciaires ultérieures indépendantes (art. 363 CPP)
+Art. 157
+
+Décisions judiciaires ultérieures indépendantes (art. 363 CPP)
+
 1 L'autorité qui a rendu le jugement de première instance, ou, dans le cas
+
 d'une autorité collégiale, son président ou sa présidente, rend également les
 décisions judiciaires indépendantes ultérieures.
 2 Les décisions ultérieures au sens de l'article 363 al. 3 CPP sont prises par
@@ -2092,12 +2120,16 @@ l'autorité chargée de l'exécution pénale.
 Art. 158 Qualité pour recourir (art. 381 CPP)
 Ont qualité pour interjeter recours le ou la procureur-e en charge d'une
 affaire ainsi que le ou la procureur-e général-e.
+
 Art. 159 Action récursoire (art. 420 CPP)
 1 La Direction chargée des relations avec le Pouvoir judiciaire est l'autorité
 compétente pour intenter une action récursoire au sens de l'article 420 CPP.
 2 L'action récursoire de l'Etat aux termes de la loi sur la responsabilité
 civile des collectivités publiques et de leurs agents demeure réservée.
-Art. 160 Exécution des peines et des mesures (art. 439 CPP)
+Art. 160
+
+Exécution des peines et des mesures (art. 439 CPP)
+
 Les autorités judiciaires communiquent à l'autorité d'application des
 sanctions pénales :
 a) une copie du dispositif écrit des jugements entrés en force et
@@ -2114,7 +2146,6 @@ celles qui sont relatives aux sanctions pénales prononcées et au
 recouvrement des amendes et des peines pécuniaires.
 3 L'application et l'exécution des sanctions pénales sont régies pour le
 surplus par la loi d'application du code pénal.
-
 42
 
 130.1
@@ -2248,15 +2279,12 @@ t) la loi du 22 novembre 1989 instituant une procédure simple et rapide en
 matière de protection des consommateurs et de concurrence déloyale
 (RSF 944.2).
 Art. 171 Dénonciation de conventions intercantonales
-Le canton de Fribourg renonce à son adhésion aux conventions
+1 Le canton de Fribourg renonce à son adhésion aux conventions
 intercantonales suivantes :
 a) le concordat du 9 novembre 1974 sur l'entraide judiciaire en matière
 civile (RSF 274.1) ;
 b) le concordat du 10 mars 1977 sur l'exécution des jugements civils (RSF
 276.1) ;
-
-1
-
 c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1) ;
 
 45
