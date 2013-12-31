@@ -3,755 +3,785 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122929/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/122957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
 
+1
+
 170.11
-16. März 1998
 
 Gemeindegesetz (GG)
+vom 16.03.1998 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Allgemeine Bestimmungen
-1. Grundsätze
+
+1 Allgemeine Bestimmungen
+1.1 Grundsätze
 Art. 1
 Zweck
-Dieses Gesetz regelt die Grundzüge der Organisation und die Finanzordnung der Gemeinden, ihre
-Zusammenarbeit und die kantonale Aufsicht über die Gemeinden.
+1
+Dieses Gesetz regelt die Grundzüge der Organisation und die Finanzordnung
+der Gemeinden, ihre Zusammenarbeit und die kantonale Aufsicht über die
+Gemeinden.
 Art. 2
 Geltungsbereich
-1 Diesem Gesetz unterstehen
-
+1
+Diesem Gesetz unterstehen
 a
-
 die Einwohnergemeinden,
-
 b
-
 die Burgergemeinden,
-
 c
-
 die burgerlichen Korporationen,
-
 d
-
 die gemischten Gemeinden,
-
 e
-
 die Kirchgemeinden der Landeskirchen,
-
 f
-
 die Gesamtkirchgemeinden der Landeskirchen,
-
 g
-
 die Gemeindeverbände,
+h * die Unterabteilungen,
+i * die Schwellenkorporationen und
+k * die Regionalkonferenzen.
+2
+Sie sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit. *
+3
 
-h
+Die allgemeinen Bestimmungen dieses Gesetzes gelten unter Vorbehalt besonderer Vorschriften sinngemäss für die in Absatz 1 Buchstaben a bis i aufgeführten Körperschaften. *
 
-die Unterabteilungen,
+* Änderungstabellen am Schluss des Erlasses
+98-57
 
-i
+170.11
 
-die Schwellenkorporationen und
+2
 
-k
-
-die Regionalkonferenzen. [Eingefügt am 17. 6. 2007]
-
-2 Sie sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit. [Fassung vom 17. 6. 2007]
-3 Die allgemeinen Bestimmungen dieses Gesetzes gelten unter Vorbehalt besonderer Vorschriften
-
-sinngemäss für die in Absatz 1 Buchstaben a bis i aufgeführten Körperschaften. [Fassung vom 17. 6. 2007]
 Art. 3
 Autonomie
-1 Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das kantonale und
+1
+Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das
+kantonale und eidgenössische Recht bestimmt.
+2
 
-eidgenössische Recht bestimmt.
-2 Das kantonale Recht gewährt den Gemeinden einen möglichst weiten Handlungsspielraum.
-
+Das kantonale Recht gewährt den Gemeinden einen möglichst weiten Handlungsspielraum.
 Art. 4
 Bestand, Gebiet, Vermögen
-1 Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
-2 Der Regierungsrat kann durch Beschluss eine Gemeinde bilden, aufheben oder ihr Gebiet verändern. Er
+1
+Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
+2
 
-hört die betroffenen Gemeinden vorher an. [Fassung vom 23. 9. 2012]
-3 Stimmt der Regierungsrat der Bildung, Aufhebung oder Veränderung des Gebiets einer Gemeinde nicht
+Der Regierungsrat kann durch Beschluss eine Gemeinde bilden, aufheben
+oder ihr Gebiet verändern. Er hört die betroffenen Gemeinden vorher an. *
+3
 
-zu, entscheidet der Grosse Rat. [Fassung vom 23. 9. 2012]
-4 Die Aufhebung oder die Veränderung des Gebiets einer Gemeinde bedarf ihrer Zustimmung.
+Stimmt der Regierungsrat der Bildung, Aufhebung oder Veränderung des Gebiets einer Gemeinde nicht zu, entscheidet der Grosse Rat. *
+4
 
-Vorbehalten bleibt die Befugnis des Grossen Rates zur Anordnung von Gemeindezusammenschlüssen
-gemäss Artikel 4i. [Fassung vom 23. 9. 2012]
-Art. 4a [Fassung vom 23. 9. 2012]
+Die Aufhebung oder die Veränderung des Gebiets einer Gemeinde bedarf ihrer Zustimmung. Vorbehalten bleibt die Befugnis des Grossen Rates zur Anordnung von Gemeindezusammenschlüssen gemäss Artikel 4i. *
+Art. 4a *
+
 Gesetzestechnischer Nachvollzug von Bestandes- und Gebietsveränderungen
-Der Regierungsrat wird ermächtigt, die formalen und redaktionellen Anpassungen in Gesetzen, Dekreten
-und Grossratsbeschlüssen zu beschliessen, die als Folge der Bildung, der Aufhebung, der Veränderung
-des Gebiets oder des Zusammenschlusses von Gemeinden nötig sind. Für weitergehende Anpassungen
-bleibt die Zuständigkeit des Grossen Rates vorbehalten.
-1a. Zusammenschluss von Gemeinden [Eingefügt am 23. 9. 2012]
-Art. 4b [Eingefügt am 23. 9. 2012]
-Förderung von Gemeindezusammenschlüssen
-1 Der Kanton fördert den Zusammenschluss von Gemeinden. Er kann dazu insbesondere finanzielle Mittel
+1
+Der Regierungsrat wird ermächtigt, die formalen und redaktionellen Anpassungen in Gesetzen, Dekreten und Grossratsbeschlüssen zu beschliessen, die
+als Folge der Bildung, der Aufhebung, der Veränderung des Gebiets oder des
+Zusammenschlusses von Gemeinden nötig sind. Für weitergehende Anpassungen bleibt die Zuständigkeit des Grossen Rates vorbehalten.
 
-einsetzen.
-2 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
+1.1a Zusammenschluss von Gemeinden *
+Art. 4b *
+Förderung von Gemeindezusammenschlüssen
+1
+Der Kanton fördert den Zusammenschluss von Gemeinden. Er kann dazu insbesondere finanzielle Mittel einsetzen.
+2
 
 a
-
-unterstützt und berät zusammenlegungswillige Gemeinden,
-
 b
-
-kann Gemeindezusammenschlüsse vorschlagen,
-
 c
 
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
+unterstützt und berät zusammenlegungswillige Gemeinden,
+kann Gemeindezusammenschlüsse vorschlagen,
 nimmt soweit nötig Abklärungen im Hinblick auf einen Gemeindezusammenschluss vor.
 
-Art. 4c [Eingefügt am 23. 9. 2012]
+3
+
+170.11
+
+Art. 4c *
 Arten von Gemeindezusammenschlüssen
-1 Gleichartige Gemeinden können sich zusammenschliessen, indem
-
+1
+Gleichartige Gemeinden können sich zusammenschliessen, indem
 a
 
-eine oder mehrere Gemeinden von einer anderen Gemeinde aufgenommen werden
-(Absorptionsfusion),
-
+eine oder mehrere Gemeinden von einer anderen Gemeinde aufgenommen werden (Absorptionsfusion),
 b
-
-sich zwei oder mehrere Gemeinden zu einer neuen Gemeinde zusammenschliessen
-(Kombinationsfusion).
-
-2 Zusammenschlüsse von Einwohnergemeinden und gemischten Gemeinden sind zulässig.
-
-Art. 4d [Eingefügt am 23. 9. 2012]
+sich zwei oder mehrere Gemeinden zu einer neuen Gemeinde zusammenschliessen (Kombinationsfusion).
+2
+Zusammenschlüsse von Einwohnergemeinden und gemischten Gemeinden
+sind zulässig.
+Art. 4d *
 Wirkung des Zusammenschlusses
-1 Mit dem Zusammenschluss werden die Gemeinden, die von einer anderen aufgenommen werden, und
+1
+Mit dem Zusammenschluss werden die Gemeinden, die von einer anderen
+aufgenommen werden, und die Gemeinden, die sich zu einer neuen Gemeinde
+zusammenschliessen, aufgehoben.
+2
 
-die Gemeinden, die sich zu einer neuen Gemeinde zusammenschliessen, aufgehoben.
-2 Die durch den Zusammenschluss erweiterte oder neu entstandene Gemeinde (neue Gemeinde) tritt im
-
-Umfang der bisherigen Rechte und Pflichten der aufgehobenen Gemeinden deren Rechtsnachfolge an
-(Universalsukzession). Vorbehalten bleiben anders lautende Vereinbarungen mit Dritten.
-Art. 4e [Eingefügt am 23. 9. 2012]
+Die durch den Zusammenschluss erweiterte oder neu entstandene Gemeinde
+(neue Gemeinde) tritt im Umfang der bisherigen Rechte und Pflichten der aufgehobenen Gemeinden deren Rechtsnachfolge an (Universalsukzession). Vorbehalten bleiben anders lautende Vereinbarungen mit Dritten.
+Art. 4e *
 Fusionsvertrag
-1 Die Stimmberechtigten der am Zusammenschluss beteiligten Gemeinden entscheiden über den
+1
+Die Stimmberechtigten der am Zusammenschluss beteiligten Gemeinden entscheiden über den Zusammenschluss im Rahmen der Abstimmung über den
+Fusionsvertrag.
+2
 
-Zusammenschluss im Rahmen der Abstimmung über den Fusionsvertrag.
-2 Der Fusionsvertrag enthält die für den Vollzug des Zusammenschlusses nötigen Regelungen. Er regelt
-
-insbesondere
+Der Fusionsvertrag enthält die für den Vollzug des Zusammenschlusses nötigen Regelungen. Er regelt insbesondere
 a
+b
+c
+d
 
 den Zeitpunkt des Zusammenschlusses,
-
-b
-
 den Namen und die Grenzen der neuen Gemeinde,
-
-c
-
 die Grundzüge der Organisation der neuen Gemeinde,
-
-d
-
 die Beschlussfassung über den ersten Voranschlag für die neue Gemeinde,
-
 e
-
 die Beschlussfassung über ein allfälliges Fusionsreglement (Art. 4f).
-
-3 Er regelt im Fall eines Zusammenschlusses in Form der Kombinationsfusion überdies
-
+3
+Er regelt im Fall eines Zusammenschlusses in Form der Kombinationsfusion
+überdies
 a
-
-die Beschlussfassung über das Organisationsreglement für die neue Gemeinde,
-
 b
 
+die Beschlussfassung über das Organisationsreglement für die neue
+Gemeinde,
 die Einsetzung der Organe der neuen Gemeinde.
 
-Art. 4f [Eingefügt am 23. 9. 2012]
+170.11
+
+4
+
+Art. 4f *
 Fusionsreglement
-Die allfällige Weitergeltung von Erlassen, Vorschriften und Plänen der aufgehobenen Gemeinden ist in
-einem Fusionsreglement festzuhalten.
-Art. 4g [Eingefügt am 23. 9. 2012]
+1
+Die allfällige Weitergeltung von Erlassen, Vorschriften und Plänen der aufgehobenen Gemeinden ist in einem Fusionsreglement festzuhalten.
+Art. 4g *
 Organisationsreglement
-1 Im Fall eines Zusammenschlusses in Form der Kombinationsfusion ist vor dem Zusammenschluss das
+1
+Im Fall eines Zusammenschlusses in Form der Kombinationsfusion ist vor
+dem Zusammenschluss das Organisationsreglement für die neue Gemeinde zu
+erlassen.
+2
 
-Organisationsreglement für die neue Gemeinde zu erlassen.
-2 Liegt zum Zeitpunkt des Zusammenschlusses kein genehmigtes Organisationsreglement für die neue
-
-Gemeinde vor, wird es ersatzweise durch den Regierungsrat erlassen.
-Art. 4h [Eingefügt am 23. 9. 2012]
+Liegt zum Zeitpunkt des Zusammenschlusses kein genehmigtes Organisationsreglement für die neue Gemeinde vor, wird es ersatzweise durch den Regierungsrat erlassen.
+Art. 4h *
 Genehmigung von freiwilligen Gemeindezusammenschlüssen
-1 Der Regierungsrat ist zuständig für die Genehmigung eines Gemeindezusammenschlusses, dem die
+1
+Der Regierungsrat ist zuständig für die Genehmigung eines Gemeindezusammenschlusses, dem die beteiligten Gemeinden zugestimmt haben (freiwilliger
+Zusammenschluss).
+2
 
-beteiligten Gemeinden zugestimmt haben (freiwilliger Zusammenschluss).
-2 Er erteilt die Genehmigung, wenn der Zusammenschluss rechtmässig ist und keine übergeordneten
+Er erteilt die Genehmigung, wenn der Zusammenschluss rechtmässig ist und
+keine übergeordneten kantonalen Interessen entgegenstehen. Sein Beschluss
+ist kantonal letztinstanzlich.
+3
 
-kantonalen Interessen entgegenstehen. Sein Beschluss ist kantonal letztinstanzlich.
-3 Stimmt der Regierungsrat einem freiwilligen Zusammenschluss nicht zu, entscheidet der Grosse Rat
+Stimmt der Regierungsrat einem freiwilligen Zusammenschluss nicht zu, entscheidet der Grosse Rat über die Genehmigung. Die betroffenen Gemeinden
+sind vorher anzuhören.
+Art. 4i *
 
-über die Genehmigung. Die betroffenen Gemeinden sind vorher anzuhören.
-Art. 4i [Eingefügt am 23. 9. 2012]
-Anordnung von Gemeindezusammenschlüssen durch den Grossen Rat
+Anordnung von Gemeindezusammenschlüssen durch den
+Grossen Rat
 1. Voraussetzungen
-1 Der Grosse Rat kann auf Antrag des Regierungsrates den Zusammenschluss von Gemeinden gegen
-
-ihren Willen anordnen, wenn eine Gemeinde nicht mehr in der Lage ist, ihre Aufgaben dauerhaft
-selbstständig zu erfüllen, weil sie
+1
+Der Grosse Rat kann auf Antrag des Regierungsrates den Zusammenschluss
+von Gemeinden gegen ihren Willen anordnen, wenn eine Gemeinde nicht mehr
+in der Lage ist, ihre Aufgaben dauerhaft selbstständig zu erfüllen, weil sie
 a
-
-wiederholt einen Bilanzfehlbetrag ausweist und keine Aussicht auf eine mittelfristig realisierbare
-Sanierung besteht,
-
 b
-
-ihre Handlungsfähigkeit infolge dauernder Vakanz von wichtigen Ämtern oder Verwaltungsstellen
-nicht sicherstellen kann oder
-
 c
 
-die Vorgaben des Bundes, des Kantons oder der Landeskirche für die Erfüllung wichtiger
-Gemeindeaufgaben über längere Zeit nicht erfüllt.
+wiederholt einen Bilanzfehlbetrag ausweist und keine Aussicht auf eine
+mittelfristig realisierbare Sanierung besteht,
+ihre Handlungsfähigkeit infolge dauernder Vakanz von wichtigen Ämtern
+oder Verwaltungsstellen nicht sicherstellen kann oder
+die Vorgaben des Bundes, des Kantons oder der Landeskirche für die Erfüllung wichtiger Gemeindeaufgaben über längere Zeit nicht erfüllt.
 
-2 Er berücksichtigt bei der Anordnung eines Gemeindezusammenschlusses nach Absatz 1 insbesondere
+5
 
-die geografischen, historischen, kulturellen, wirtschaftlichen und finanziellen Rahmenbedingungen sowie
-bestehende Zusammenarbeitsverhältnisse der betroffenen Gemeinden.
-3 Er kann auf Antrag des Regierungsrates den Zusammenschluss von mehr als zwei Gemeinden gegen
+170.11
 
-ihren Willen anordnen, wenn die Mehrheit der betroffenen Gemeinden und der Stimmenden dem
-Zusammenschluss zuvor in einer Abstimmung zugestimmt haben.
-4 Die betroffenen Gemeinden und die in der besonderen Gesetzgebung bezeichneten weiteren Kreise
+2
 
-sind vorher anzuhören.
-Art. 4k [Eingefügt am 23. 9. 2012]
+Er berücksichtigt bei der Anordnung eines Gemeindezusammenschlusses
+nach Absatz 1 insbesondere die geografischen, historischen, kulturellen,
+wirtschaftlichen und finanziellen Rahmenbedingungen sowie bestehende Zusammenarbeitsverhältnisse der betroffenen Gemeinden.
+3
+
+Er kann auf Antrag des Regierungsrates den Zusammenschluss von mehr als
+zwei Gemeinden gegen ihren Willen anordnen, wenn die Mehrheit der betroffenen Gemeinden und der Stimmenden dem Zusammenschluss zuvor in einer
+Abstimmung zugestimmt haben.
+4
+
+Die betroffenen Gemeinden und die in der besonderen Gesetzgebung bezeichneten weiteren Kreise sind vorher anzuhören.
+Art. 4k *
 2. Form
-1 Der Beschluss des Grossen Rats über die Anordnung eines Gemeindezusammenschlusses unterliegt
+1
+Der Beschluss des Grossen Rats über die Anordnung eines Gemeindezusammenschlusses unterliegt der fakultativen Volksabstimmung.
+2
 
-der fakultativen Volksabstimmung.
-2 Der Regierungsrat erlässt die für die Organisation der neuen Gemeinde nötigen Bestimmungen durch
-
-Verordnung. Die Verordnung ist zu befristen.
-Art. 4l [Eingefügt am 23. 9. 2012]
-
+Der Regierungsrat erlässt die für die Organisation der neuen Gemeinde nötigen Bestimmungen durch Verordnung. Die Verordnung ist zu befristen.
+Art. 4l *
 3. Sonderbeitrag
-1 Der Grosse Rat kann mit der Anordnung eines Gemeindezusammenschlusses nach Artikel 4i einen
+1
+Der Grosse Rat kann mit der Anordnung eines Gemeindezusammenschlusses nach Artikel 4i einen Sonderbeitrag zur Milderung der finanziellen Mehrbelastung der neuen Gemeinde bewilligen.
+2
 
-Sonderbeitrag zur Milderung der finanziellen Mehrbelastung der neuen Gemeinde bewilligen.
-2 Die Ausgabenbefugnisse des Volks werden für die Bewilligung eines Sonderbeitrags dem Grossen Rat
+Die Ausgabenbefugnisse des Volks werden für die Bewilligung eines Sonderbeitrags dem Grossen Rat übertragen.
+3
 
-übertragen.
-3 Ein Sonderbeitrag wird zusätzlich zur Finanzhilfe nach dem Gesetz vom 25. November 2004 zur
+Ein Sonderbeitrag wird zusätzlich zur Finanzhilfe nach dem Gesetz vom 25.
+November 2004 zur Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG1)) gewährt und der Laufenden Rechnung belastet.
 
-Förderung von Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG [BSG 170.12]) gewährt und
-der Laufenden Rechnung belastet.
-2. Zusammenarbeit der Gemeinden
+1.2 Zusammenarbeit der Gemeinden
 Art. 5
 Grundsatz der Freiwilligkeit
-1 Die Gemeinden können sich zur gemeinsamen Erfüllung von Gemeinde- oder Regionalaufgaben
+1
+Die Gemeinden können sich zur gemeinsamen Erfüllung von Gemeinde- oder
+Regionalaufgaben zusammenschliessen.
+2
 
-zusammenschliessen.
-2 Gemeinden, die in verschiedenen Bereichen als Regionen oder Agglomerationen zusammenarbeiten
+Gemeinden, die in verschiedenen Bereichen als Regionen oder Agglomerationen zusammenarbeiten oder eine Zusammenarbeit beabsichtigen, schliessen
+einen Zusammenarbeitsvertrag.
+1)
 
-oder eine Zusammenarbeit beabsichtigen, schliessen einen Zusammenarbeitsvertrag.
-3 Der Vertrag bestimmt
+BSG 170.12
+
+170.11
+3
+
+6
+
+Der Vertrag bestimmt
 
 a
 
-die Gemeinden, welche an der Region oder Agglomeration beteiligt sind (Gesamtperimeter),
-
+die Gemeinden, welche an der Region oder Agglomeration beteiligt sind
+(Gesamtperimeter),
 b
-
-die einzelnen Bereiche der Zusammenarbeit, deren Rechtsform und die daran jeweils beteiligten
-Gemeinden,
-
+die einzelnen Bereiche der Zusammenarbeit, deren Rechtsform und die
+daran jeweils beteiligten Gemeinden,
 c
-
 die Grundzüge der Organisation sowie die Art und den Umfang der eingesetzten Mittel.
+4
+Der Zusammenarbeitsvertrag wird dem Regierungsrat zur Kenntnis gebracht.
+5
 
-4 Der Zusammenarbeitsvertrag wird dem Regierungsrat zur Kenntnis gebracht.
-5 Die zuständigen kantonalen Stellen beraten und unterstützen die Gemeinden nach Bedarf.
-
+Die zuständigen kantonalen Stellen beraten und unterstützen die Gemeinden
+nach Bedarf.
 Art. 6
 Voraussetzung für finanzielle Beiträge
-Ist die Erfüllung von Gemeinde- und Regionalaufgaben gemeinsam wirksamer oder kostengünstiger und
-liegt sie im öffentlichen Interesse, kann der Kanton seine finanziellen Beiträge daran von der
-Zusammenarbeit der Gemeinden abhängig machen.
+1
+Ist die Erfüllung von Gemeinde- und Regionalaufgaben gemeinsam wirksamer oder kostengünstiger und liegt sie im öffentlichen Interesse, kann der
+Kanton seine finanziellen Beiträge daran von der Zusammenarbeit der
+Gemeinden abhängig machen.
 Art. 7
 Formen
+1
 Die Zusammenarbeit der Gemeinden kann gestaltet werden als
 a
-
-Gemeindeverband,
-
 b
-
-Vertragsverhältnis,
-
-c
-
-öffentlich-rechtliches [Fassung vom 17. 6. 2007] Unternehmen (Anstalt) oder
-
+c*
 d
 
+Gemeindeverband,
+Vertragsverhältnis,
+öffentlich-rechtliches Unternehmen (Anstalt) oder
 juristische Person des Privatrechts.
 
 Art. 8
 Pflicht zur Zusammenarbeit
-1 Erfordert es die wirksame und wirtschaftliche Aufgabenerfüllung, kann der Regierungsrat den
+1
+Erfordert es die wirksame und wirtschaftliche Aufgabenerfüllung, kann der Regierungsrat den Gemeinden einer Region oder Agglomeration eine Frist zur
+Ausarbeitung eines Zusammenarbeitsvertrages ansetzen.
+2
 
-Gemeinden einer Region oder Agglomeration eine Frist zur Ausarbeitung eines
-Zusammenarbeitsvertrages ansetzen.
-2 Wird dem Regierungsrat innert Frist kein tauglicher Zusammenarbeitsvertrag vorgelegt, kann der
-
-Grosse Rat die Gemeinden durch Gesetz oder Beschluss zur Zusammenarbeit verpflichten.
-3 Der Grosse Rat bestimmt
+Wird dem Regierungsrat innert Frist kein tauglicher Zusammenarbeitsvertrag
+vorgelegt, kann der Grosse Rat die Gemeinden durch Gesetz oder Beschluss
+zur Zusammenarbeit verpflichten.
+3
 
 a
-
-die Gemeinden, welche an der Zusammenarbeit beteiligt sind (Gesamtperimeter),
-
 b
 
-die einzelnen Bereiche der Zusammenarbeit, deren Rechtsform und die daran jeweils beteiligten
-Gemeinden,
+Der Grosse Rat bestimmt
+die Gemeinden, welche an der Zusammenarbeit beteiligt sind (Gesamtperimeter),
+die einzelnen Bereiche der Zusammenarbeit, deren Rechtsform und die
+daran jeweils beteiligten Gemeinden,
+
+7
+
+170.11
 
 c
 
 die Grundzüge der Organisation sowie die Art und den Umfang der eingesetzten Mittel.
+4
+Die Mitwirkung der Gemeinden ist gewährleistet.
 
-4 Die Mitwirkung der Gemeinden ist gewährleistet.
-
-3. Organe
-3.1 Begriff und Zuständigkeiten
+1.3 Organe
+1.3.1 Begriff und Zuständigkeiten
 Art. 9
 Organisationshoheit
+1
 Im Rahmen des übergeordneten Rechts steht den Gemeinden die Organisationshoheit zu.
 Art. 10
 Organe
-1 Die Gemeinden handeln durch ihre Organe.
-2 Gemeindeorgane sind
+1
+Die Gemeinden handeln durch ihre Organe.
+2
+
+Gemeindeorgane sind
 
 a
-
 die Stimmberechtigten,
-
 b
-
 das Gemeindeparlament,
-
 c
-
 der Gemeinderat und seine Mitglieder, soweit sie entscheidbefugt sind,
-
-d
-
-die mit der Rechnungsprüfung beauftragte Stelle, [Fassung vom 23. 6. 2004]
-
-e
-
-die Kommissionen, soweit sie entscheidbefugt sind, und [Fassung vom 23. 6. 2004]
-
-f
-
-das zur Vertretung der Gemeinde befugte Personal. [Eingefügt am 23. 6. 2004]
-
-3 Das Organisationsreglement bestimmt, unter welchen Voraussetzungen Dritte unter der Verantwortung
-
-des Gemeinderates als Organe tätig sein können.
+d * die mit der Rechnungsprüfung beauftragte Stelle,
+e * die Kommissionen, soweit sie entscheidbefugt sind, und
+f * das zur Vertretung der Gemeinde befugte Personal.
+3
+Das Organisationsreglement bestimmt, unter welchen Voraussetzungen Dritte
+unter der Verantwortung des Gemeinderates als Organe tätig sein können.
 Art. 11
 Zuständigkeiten
-Die Gemeinden regeln die Grundzüge der Zuständigkeiten der Stimmberechtigten, des Parlamentes und
-des Gemeinderates im Organisationsreglement.
-3.2 Die Stimmberechtigten
+1
+Die Gemeinden regeln die Grundzüge der Zuständigkeiten der Stimmberechtigten, des Parlamentes und des Gemeinderates im Organisationsreglement.
+
+1.3.2 Die Stimmberechtigten
 Art. 12
 Gemeindeversammlung, Urnenabstimmung
-1 Die Stimmberechtigten sind das oberste Organ der Gemeinde.
-2 Sie äussern ihren Willen an der Gemeindeversammlung, soweit nicht das Organisationsreglement die
+1
+Die Stimmberechtigten sind das oberste Organ der Gemeinde.
+2
 
-Urnenabstimmung oder -wahl vorschreibt.
-3 Kann eine Gemeindeversammlung ausnahmsweise nicht unter zumutbaren Verhältnissen durchgeführt
+Sie äussern ihren Willen an der Gemeindeversammlung, soweit nicht das Organisationsreglement die Urnenabstimmung oder -wahl vorschreibt.
+3
 
-werden, ordnet die Regierungsstatthalterin oder der Regierungsstatthalter auf Ersuchen des
-Gemeinderates oder von Amtes wegen einen Urnengang an.
+Kann eine Gemeindeversammlung ausnahmsweise nicht unter zumutbaren
+Verhältnissen durchgeführt werden, ordnet die Regierungsstatthalterin oder der
+Regierungsstatthalter auf Ersuchen des Gemeinderates oder von Amtes wegen
+einen Urnengang an.
+
+170.11
+
+8
+
 Art. 13
 Stimmrecht
-Stimmberechtigt in Gemeindeangelegenheiten sind die seit drei Monaten in der Gemeinde wohnhaften, in
-kantonalen Angelegenheiten stimmberechtigten Personen.
+1
+Stimmberechtigt in Gemeindeangelegenheiten sind die seit drei Monaten in
+der Gemeinde wohnhaften, in kantonalen Angelegenheiten stimmberechtigten
+Personen.
 Art. 14
 Fakultative Volksabstimmung, Referendum
-1 Das Organisationsreglement bezeichnet die Beschlüsse von Gemeindeorganen, welche der fakultativen
+1
+Das Organisationsreglement bezeichnet die Beschlüsse von Gemeindeorganen, welche der fakultativen Volksabstimmung unterliegen.
+2
 
-Volksabstimmung unterliegen.
-2 Das Referendum kommt zustande, wenn das entsprechende Begehren von fünf Prozent oder einem im
+Das Referendum kommt zustande, wenn das entsprechende Begehren von
+fünf Prozent oder einem im Organisationsreglement bestimmten kleineren Teil
+der Stimmberechtigten unterzeichnet wird.
+3
 
-Organisationsreglement bestimmten kleineren Teil der Stimmberechtigten unterzeichnet wird.
-3 Sieht das Organisationsreglement keine längere Frist vor, ist das Begehren innert 30 Tagen seit der
-
-Bekanntmachung des Beschlusses des Gemeindeorgans einzureichen.
+Sieht das Organisationsreglement keine längere Frist vor, ist das Begehren
+innert 30 Tagen seit der Bekanntmachung des Beschlusses des Gemeindeorgans einzureichen.
 Art. 15
+
 Initiative
 1. Voraussetzungen
-1 Zehn Prozent oder ein im Organisationsreglement bestimmter kleinerer Teil der Stimmberechtigten kann
+1
+Zehn Prozent oder ein im Organisationsreglement bestimmter kleinerer Teil
+der Stimmberechtigten kann mit einer Initiative den Erlass, die Änderung oder
+die Aufhebung von Reglementen oder Beschlüssen verlangen, die in der Zuständigkeit der Stimmberechtigten oder des Gemeindeparlamentes liegen.
+2
 
-mit einer Initiative den Erlass, die Änderung oder die Aufhebung von Reglementen oder Beschlüssen
-verlangen, die in der Zuständigkeit der Stimmberechtigten oder des Gemeindeparlamentes liegen.
-2 Das Organisationsreglement kann bestimmt umschriebene weitere Gegenstände, welche in die
+Das Organisationsreglement kann bestimmt umschriebene weitere Gegenstände, welche in die Zuständigkeit eines andern als in Absatz 1 genannten Organs fallen, dem Initiativrecht unterstellen.
+3
 
-Zuständigkeit eines andern als in Absatz 1 genannten Organs fallen, dem Initiativrecht unterstellen.
-3 Eine Initiative ist den Stimmberechtigten zu unterbreiten, wenn sie einen Gegenstand regelt, welcher der
-
-obligatorischen Volksabstimmung unterliegt, oder wenn das zuständige Gemeindeorgan nicht zustimmt.
+Eine Initiative ist den Stimmberechtigten zu unterbreiten, wenn sie einen Gegenstand regelt, welcher der obligatorischen Volksabstimmung unterliegt, oder
+wenn das zuständige Gemeindeorgan nicht zustimmt.
 Art. 16
 2. Inhalt
-1 Die Initiative kann die Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs haben.
-2 Sie darf nicht mehr als einen Gegenstand umfassen.
+1
+Die Initiative kann die Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs haben.
+2
+
+Sie darf nicht mehr als einen Gegenstand umfassen.
 
 Art. 17
 3. Unzulässige Initiativen
+1
 Der Gemeinderat erklärt rechtswidrige oder undurchführbare Initiativen ungültig.
+
+9
+
+170.11
+
 Art. 18
 4. Rückzugsklausel
-Die Initiativbegehren müssen eine vorbehaltlose Rückzugsklausel sowie die Namen der
-Rückzugsberechtigten enthalten.
+1
+Die Initiativbegehren müssen eine vorbehaltlose Rückzugsklausel sowie die
+Namen der Rückzugsberechtigten enthalten.
 Art. 19
 5. Verfahren
-1 Das Organisationsreglement ordnet das Verfahren und die Fristen für die Behandlung der Initiativen.
-2 Sieht das Organisationsreglement keine längere Frist vor, kann die Initiative während sechs Monaten
+1
+Das Organisationsreglement ordnet das Verfahren und die Fristen für die Behandlung der Initiativen.
+2
 
-unterzeichnet werden.
+Sieht das Organisationsreglement keine längere Frist vor, kann die Initiative
+während sechs Monaten unterzeichnet werden.
 Art. 20
 Abstimmungen
-1 Die Gemeinden ordnen die Grundzüge des Abstimmungsverfahrens im Organisationsreglement im
+1
+Die Gemeinden ordnen die Grundzüge des Abstimmungsverfahrens im Organisationsreglement im Rahmen des übergeordneten Rechts selber.
+2
 
-Rahmen des übergeordneten Rechts selber.
-2 Bei Abstimmungen über Sachgeschäfte entscheidet die Mehrheit der Stimmenden.
+Soweit dieses Gesetz oder das kommunale Recht keine eigenen Regelungen
+vorsehen, gilt sinngemäss die kantonale Gesetzgebung über die politischen
+Rechte. *
+3
 
+Bei Abstimmungen über Sachgeschäfte entscheidet die Mehrheit der Stimmenden.
 Art. 21
 Konsultativabstimmungen
-1 Die Gemeinden können im Organisationsreglement Konsultativabstimmungen vorsehen.
-2 Das Verfahren für Konsultativabstimmungen richtet sich nach dem ordentlichen Abstimmungsverfahren.
+1
+Die Gemeinden können im Organisationsreglement Konsultativabstimmungen
+vorsehen.
+2
 
+Das Verfahren für Konsultativabstimmungen richtet sich nach dem ordentlichen Abstimmungsverfahren.
 Art. 22
 Briefliche Stimmabgabe, Stimmausschüsse
-1 Die briefliche Stimmabgabe ist bei Urnenabstimmungen und -wahlen unter denselben Voraussetzungen
+1
+Die briefliche Stimmabgabe ist bei Urnenabstimmungen und -wahlen unter
+denselben Voraussetzungen gestattet wie für kantonale Abstimmungen.
+2
 
-gestattet wie für kantonale Abstimmungen.
-2 Die kantonalen Vorschriften über die Stimmausschüsse gelten sinngemäss.
+Die kantonalen Vorschriften über die Stimmausschüsse gelten sinngemäss.
 
-Art. 22a [Eingefügt am 31. 3. 2009]
-Elektronische Stimmabgabe
+Art. 22a * Elektronische Stimmabgabe
+1
+Die Gemeinden können für Urnenabstimmungen und -wahlen die elektronische Stimmabgabe einführen, sobald dies kantonal möglich ist und die technischen und organisatorischen Voraussetzungen erfüllt sind.
+2
 
-1 Die Gemeinden können für Urnenabstimmungen und -wahlen die elektronische Stimmabgabe einführen,
+Der Wille der Stimmberechtigten muss korrekt festgestellt werden können,
+und das Stimmgeheimnis muss gewahrt bleiben.
 
-sobald dies kantonal möglich ist und die technischen und organisatorischen Voraussetzungen erfüllt sind.
-2 Der Wille der Stimmberechtigten muss korrekt festgestellt werden können, und das Stimmgeheimnis
+170.11
 
-muss gewahrt bleiben.
+10
+
 Art. 23
 Obligatorische Volksabstimmung
-1 Den Stimmberechtigten stehen als unübertragbare Geschäfte zu
-
+1
+Den Stimmberechtigten stehen als unübertragbare Geschäfte zu
 a
 
-die Wahl des Präsidiums der Gemeindeversammlung, der Mitglieder des Gemeinderates und des
-Parlamentes,
-
+die Wahl des Präsidiums der Gemeindeversammlung, der Mitglieder des
+Gemeinderates und des Parlamentes,
 b
-
 die Wahl der Mitglieder der Rechnungsprüfungsorgane,
-
 c
-
 die Annahme und Abänderung des Organisationsreglementes,
-
 d
-
 die Änderung der Steueranlage,
+e * die Einleitung des Verfahrens über die Bildung, die Aufhebung, die Veränderung des Gebiets oder den Zusammenschluss von Gemeinden und
+f * die Stellungnahme der Gemeinde im Rahmen der Artikel 4 und 4i, wobei
+blosse Grenzbereinigungen in die Zuständigkeit des Gemeinderates fallen.
+2
+In Gemeinden mit einem Parlament wählt dieses die Mitglieder der Rechnungsprüfungsorgane, soweit das Organisationsreglement nichts anderes vorsieht.
+3
 
-e
+In Gemeinden mit einem Parlament kann das Organisationsreglement die in
+Absatz 1 Buchstaben d bis f genannten Geschäfte der fakultativen Volksabstimmung unterstellen.
 
-die Einleitung des Verfahrens über die Bildung, die Aufhebung, die Veränderung des Gebiets
-oder den Zusammenschluss von Gemeinden und [Fassung vom 23. 9. 2012]
-
-f
-
-die Stellungnahme der Gemeinde im Rahmen der Artikel 4 und 4i, wobei blosse
-Grenzbereinigungen in die Zuständigkeit des Gemeinderates fallen. [Fassung vom 23. 9. 2012]
-
-2 In Gemeinden mit einem Parlament wählt dieses die Mitglieder der Rechnungsprüfungsorgane, soweit
-
-das Organisationsreglement nichts anderes vorsieht.
-3 In Gemeinden mit einem Parlament kann das Organisationsreglement die in Absatz 1 Buchstaben d bis f
-
-genannten Geschäfte der fakultativen Volksabstimmung unterstellen.
-3.3 Gemeindeparlament
+1.3.3 Gemeindeparlament
 Art. 24
-1 Die Gemeinden können ein Parlament einsetzen.
-2 Das Organisationsreglement bestimmt Zuständigkeit, Mitgliederzahl und Amtsdauer des
+1
+Die Gemeinden können ein Parlament einsetzen.
+2
 
-Gemeindeparlamentes.
-3 Die Mitgliederzahl darf nicht unter 30 liegen.
+Das Organisationsreglement bestimmt Zuständigkeit, Mitgliederzahl und
+Amtsdauer des Gemeindeparlamentes.
+3
 
-3.4 Gemeinderat
+Die Mitgliederzahl darf nicht unter 30 liegen.
+
+1.3.4 Gemeinderat
 Art. 25
 Befugnisse
-1 Der Gemeinderat führt die Gemeinde; er plant und koordiniert ihre Tätigkeiten.
-2 Dem Gemeinderat stehen in der Gemeindeverwaltung alle Befugnisse zu, die nicht durch Vorschriften
+1
+Der Gemeinderat führt die Gemeinde; er plant und koordiniert ihre Tätigkeiten.
+2
 
-des Bundes, des Kantons oder der Gemeinde einem andern Organ übertragen sind.
+Dem Gemeinderat stehen in der Gemeindeverwaltung alle Befugnisse zu, die
+nicht durch Vorschriften des Bundes, des Kantons oder der Gemeinde einem
+andern Organ übertragen sind.
 Art. 26
 Mitgliederzahl
-1 Das Organisationsreglement bestimmt die Mitgliederzahl des Gemeinderates.
-2 Der Gemeinderat besteht aus mindestens drei Mitgliedern. Eine angemessene Vertretung beider
+1
+Das Organisationsreglement bestimmt die Mitgliederzahl des Gemeinderates.
 
-Geschlechter ist anzustreben. [Fassung vom 23. 6. 2004]
+11
+
+170.11
+
+2
+
+Der Gemeinderat besteht aus mindestens drei Mitgliedern. Eine angemessene Vertretung beider Geschlechter ist anzustreben. *
 Art. 27
 Delegation von Entscheidbefugnissen
-Das Organisationsreglement bestimmt die Voraussetzungen, unter denen die Gemeinde einzelnen
-Mitgliedern oder Ausschüssen des Gemeinderates für bestimmte Geschäfte oder Geschäftsbereiche
-selbständige Entscheidbefugnisse verleihen kann.
-3.5 Kommissionen
+1
+Das Organisationsreglement bestimmt die Voraussetzungen, unter denen die
+Gemeinde einzelnen Mitgliedern oder Ausschüssen des Gemeinderates für bestimmte Geschäfte oder Geschäftsbereiche selbständige Entscheidbefugnisse
+verleihen kann.
+
+1.3.5 Kommissionen
 Art. 28
-
 Ständige Kommissionen
-1 Die Gemeinden bestimmen in einem Erlass die Aufgaben, Zuständigkeiten und die Organisation der
+1
+Die Gemeinden bestimmen in einem Erlass die Aufgaben, Zuständigkeiten
+und die Organisation der ständigen Kommissionen, soweit nicht übergeordnete
+Vorschriften bestehen.
+2
 
-ständigen Kommissionen, soweit nicht übergeordnete Vorschriften bestehen.
-2 Der Erlass legt die Mitgliederzahl oder bei Kommissionen mit variabler Besetzung den Rahmen der
-
-Mitgliederzahl fest.
+Der Erlass legt die Mitgliederzahl oder bei Kommissionen mit variabler Besetzung den Rahmen der Mitgliederzahl fest.
 Art. 29
 Nichtständige Kommissionen
-1 Die Stimmberechtigten, das Gemeindeparlament oder der Gemeinderat können zur Behandlung
+1
+Die Stimmberechtigten, das Gemeindeparlament oder der Gemeinderat können zur Behandlung einzelner in ihre Zuständigkeit fallender Geschäfte nichtständige Kommissionen einsetzen, soweit nicht übergeordnete Vorschriften bestehen.
+2
 
-einzelner in ihre Zuständigkeit fallender Geschäfte nichtständige Kommissionen einsetzen, soweit nicht
-übergeordnete Vorschriften bestehen.
-2 Der Einsetzungsbeschluss bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung der
-
-nichtständigen Kommissionen.
+Der Einsetzungsbeschluss bestimmt Aufgaben, Zuständigkeit, Organisation
+und Zusammensetzung der nichtständigen Kommissionen.
 Art. 30
 Delegation von Entscheidbefugnissen
-Das Organisationsreglement bestimmt die Voraussetzungen, unter denen die Gemeinde einzelnen
-Mitgliedern oder Ausschüssen von Kommissionen für bestimmte Geschäfte oder Geschäftsbereiche
-selbständige Entscheidbefugnisse verleihen kann.
-3.6 Gemeindepersonal
+1
+Das Organisationsreglement bestimmt die Voraussetzungen, unter denen die
+Gemeinde einzelnen Mitgliedern oder Ausschüssen von Kommissionen für bestimmte Geschäfte oder Geschäftsbereiche selbständige Entscheidbefugnisse
+verleihen kann.
+
+1.3.6 Gemeindepersonal
 Art. 31
 Begriff
-1 Zum Gemeindepersonal gehören alle Personen, die im Rahmen eines Dienstverhältnisses für eine
+1
+Zum Gemeindepersonal gehören alle Personen, die im Rahmen eines Dienstverhältnisses für eine Gemeinde tätig sind.
+2
 
-Gemeinde tätig sind.
-2 Verfügungsbefugnisse des Personals bedürfen einer Grundlage in einem Erlass.
+Verfügungsbefugnisse des Personals bedürfen einer Grundlage in einem Erlass.
+
+170.11
+
+12
 
 Art. 32
 Anwendbares Recht
-Soweit die Gemeinden keine eigenen Regelungen vorsehen, gilt für das Gemeindepersonal sinngemäss
-das kantonale öffentliche Dienstrecht.
-3.7 Einsetzung
+1
+Soweit die Gemeinden keine eigenen Regelungen vorsehen, gilt für das
+Gemeindepersonal sinngemäss das kantonale öffentliche Dienstrecht.
+
+1.3.7 Einsetzung
 Art. 33
 Wahlverfahren
-Die Gemeinden ordnen die Grundzüge des Wahlverfahrens im Organisationsreglement im Rahmen des
-übergeordneten Rechts selber.
+1
+Die Gemeinden ordnen die Grundzüge des Wahlverfahrens im Organisationsreglement im Rahmen des übergeordneten Rechts selbst. *
+2
+
+Soweit dieses Gesetz oder das kommunale Recht keine eigenen Regelungen
+vorsehen, gilt sinngemäss die kantonale Gesetzgebung über die politischen
+Rechte. *
 Art. 34
 Amtsdauer
-1 Die Gemeinden legen die Amtsdauer ihrer Organe fest, soweit diese auf eine bestimmte Amtsdauer
+1
+Die Gemeinden legen die Amtsdauer ihrer Organe fest, soweit diese auf eine
+bestimmte Amtsdauer gewählt werden.
+2
 
-gewählt werden.
-2 Die Amtsdauer darf sechs Jahre nicht überschreiten.
+Die Amtsdauer darf sechs Jahre nicht überschreiten.
 
 Art. 35
 Wählbarkeit
-1 Wählbar sind
-
+1
+Wählbar sind
 a
 
-in den Gemeinderat, in das Gemeindeparlament, in das Präsidium und das Vizepräsidium der
-Gemeindeversammlung die in der Gemeinde Stimmberechtigten,
-
-b
-
-in Kommissionen mit Entscheidbefugnis die in eidgenössischen Angelegenheiten
+in den Gemeinderat, in das Gemeindeparlament, in das Präsidium und
+das Vizepräsidium der Gemeindeversammlung die in der Gemeinde
 Stimmberechtigten,
-
+b
+in Kommissionen mit Entscheidbefugnis die in eidgenössischen Angelegenheiten Stimmberechtigten,
 c
-
 in Kommissionen ohne Entscheidbefugnis alle urteilsfähigen Personen.
+2
+Das Organisationsreglement kann die Wählbarkeit von Kommissionsmitgliedern auf die Stimmberechtigten beschränken.
+3
 
-2 Das Organisationsreglement kann die Wählbarkeit von Kommissionsmitgliedern auf die
+Das Organisationsreglement kann die Wiederwählbarkeit einschränken, jedoch nicht für mehr als eine Amtsdauer.
+4
 
-Stimmberechtigten beschränken.
-3 Das Organisationsreglement kann die Wiederwählbarkeit einschränken, jedoch nicht für mehr als eine
+Die Wählbarkeit von Mitgliedern des Gemeindeparlaments, des Gemeinderates, des Rechnungsprüfungsorgans und von Kommissionen sowie die Wählbarkeit des Präsidiums und des Vizepräsidiums der Gemeindeversammlung
+darf nicht durch Höchstaltersgrenzen beschränkt werden. *
+5
 
-Amtsdauer.
-4 Die Wählbarkeit von Mitgliedern des Gemeindeparlaments, des Gemeinderates, des
+Das Reglement kann für Jugendparlamente angemessene Höchst- und Mindestaltersgrenzen festlegen. *
 
-Rechnungsprüfungsorgans und von Kommissionen sowie die Wählbarkeit des Präsidiums und des
-Vizepräsidiums der Gemeindeversammlung darf nicht durch Höchstaltersgrenzen beschränkt werden.
-[Eingefügt am 23. 6. 2004]
-5 Das Reglement kann für Jugendparlamente angemessene Höchst- und Mindestaltersgrenzen festlegen.
+13
 
-[Eingefügt am 23. 6. 2004]
+170.11
 
 Art. 36
 Unvereinbarkeit
-1 Unvereinbar mit der Mitgliedschaft in einem Gemeindeparlament, im Gemeinderat oder in einer
-
-Kommission mit Entscheidbefugnis sind
+1
+Unvereinbar mit der Mitgliedschaft in einem Gemeindeparlament, im Gemeinderat oder in einer Kommission mit Entscheidbefugnis sind
 a
+b
 
 die Mitgliedschaft im Regierungsrat,
-
-b
-
-die Ämter der Regierungsstatthalterin oder des Regierungsstatthalters sowie deren
-Stellvertretungen,
-
+die Ämter der Regierungsstatthalterin oder des Regierungsstatthalters sowie deren Stellvertretungen,
 c
+alle Beschäftigungen durch die Gemeinde, die diesen Organen unmittelbar untergeordnet sind und deren Umfang das Minimum der obligatorischen Versicherung gemäss dem Bundesgesetz über die berufliche Vorsorge erreicht.
+2
+Personen, die Mitglied von Rechnungsprüfungsorganen sind, dürfen nicht
+gleichzeitig dem Gemeinderat, einer Kommission oder dem Gemeindepersonal
+angehören.
+3
 
-alle Beschäftigungen durch die Gemeinde, die diesen Organen unmittelbar untergeordnet sind
-und deren Umfang das Minimum der obligatorischen Versicherung gemäss dem Bundesgesetz
-über die berufliche Vorsorge erreicht.
+In Einwohnergemeinden und in gemischten Gemeinden dürfen die Mitglieder
+des Gemeinderates nicht gleichzeitig dem Parlament angehören.
+4
 
-2 Personen, die Mitglied von Rechnungsprüfungsorganen sind, dürfen nicht gleichzeitig dem
-
-Gemeinderat, einer Kommission oder dem Gemeindepersonal angehören.
-3 In Einwohnergemeinden und in gemischten Gemeinden dürfen die Mitglieder des Gemeinderates nicht
-
-gleichzeitig dem Parlament angehören.
-4 Die Gemeinden können im Organisationsreglement weitere Unvereinbarkeiten festlegen.
-
+Die Gemeinden können im Organisationsreglement weitere Unvereinbarkeiten festlegen.
 Art. 37
 Verwandtenausschluss
-1 Dem Gemeinderat dürfen nicht gleichzeitig angehören
-
+1
+Dem Gemeinderat dürfen nicht gleichzeitig angehören
 a
+b
+c
+d*
 
 Verwandte und Verschwägerte in gerader Linie,
-
-b
-
-voll- und halbbürtige Geschwister; [Fassung vom 8. 9. 2005]
-
-c
-
-Ehepaare und [Fassung vom 8. 9. 2005]
-
-d
-
-Personen, die zusammen in eingetragener Partnerschaft oder faktischer Lebensgemeinschaft
-leben. [Eingefügt am 8. 9. 2005]
-
-2 Nicht in ein Rechnungsprüfungsorgan wählbar ist, wer in gerader Linie verwandt oder verschwägert,
-
-voll- oder halbbürtig verschwistert, verheiratet, durch eingetragene Partnerschaft oder faktische
-Lebensgemeinschaft verbunden ist mit [Absatz 2 Fassung vom 8. 9. 2005]
+voll- und halbbürtige Geschwister;
+Ehepaare und
+Personen, die zusammen in eingetragener Partnerschaft oder faktischer
+Lebensgemeinschaft leben.
+2
+Nicht in ein Rechnungsprüfungsorgan wählbar ist, wer in gerader Linie verwandt oder verschwägert, voll- oder halbbürtig verschwistert, verheiratet, durch
+eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist
+mit *
 a
+b
+c
 
 einem Mitglied des Gemeinderates,
-
-b
-
 einem Mitglied einer Kommission oder
-
-c
-
 einer Vertreterin oder einem Vertreter des Gemeindepersonals.
 
-3.8 Vertretung der Minderheiten
+170.11
+
+14
+
+1.3.8 Vertretung der Minderheiten
 Art. 38
 Grundsatz
-Bei Mehrheitswahlen von Gemeindeorganen ist auf die Vertretung der Minderheiten Rücksicht zu
-nehmen.
+1
+Bei Mehrheitswahlen von Gemeindeorganen ist auf die Vertretung der Minderheiten Rücksicht zu nehmen.
 Art. 39
 Anwendungsbereich
-
-1 Der Minderheitenschutz gilt für Mehrheitswahlen von Gemeindeparlament, Gemeinderat und
-
-Kommissionen.
-2 Der Minderheitenschutz findet keine Anwendung auf Wahlen
+1
+Der Minderheitenschutz gilt für Mehrheitswahlen von Gemeindeparlament,
+Gemeinderat und Kommissionen.
+2
 
 a
-
-von Delegierten in Gemeindeverbände, wenn er von der Gemeinde durch ein Reglement
-ausgeschlossen ist,
-
 b
 
+Der Minderheitenschutz findet keine Anwendung auf Wahlen
+von Delegierten in Gemeindeverbände, wenn er von der Gemeinde durch
+ein Reglement ausgeschlossen ist,
 in Kirchgemeinden und Gesamtkirchgemeinden.
 
 Art. 40
 Politische Minderheiten
-Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss Artikel 60 des
-Schweizerischen Zivilgesetzbuches [SR 210] mit dem Zweck der politischen Betätigung organisiert sind
-und einen Vertretungsanspruch geltend machen.
+1
+Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss Artikel 60 des Schweizerischen Zivilgesetzbuches 1) mit dem Zweck der politischen Betätigung organisiert sind und einen Vertretungsanspruch geltend machen.
 Art. 41
 Vorschlagsrecht
-1 Die Minderheiten können ihre Vertreterinnen und Vertreter selber vorschlagen. Die Mehrheit kann einen
+1
+Die Minderheiten können ihre Vertreterinnen und Vertreter selber vorschlagen. Die Mehrheit kann einen Doppelvorschlag verlangen.
+2
 
-Doppelvorschlag verlangen.
-2 Minderheiten können Vertretungsansprüche anmelden oder grössere als die bisherigen Vertretungen
-
-beanspruchen, wenn
+Minderheiten können Vertretungsansprüche anmelden oder grössere als die
+bisherigen Vertretungen beanspruchen, wenn
 a
-
-ordentliche Erneuerungswahlen stattfinden oder
-
 b
 
+ordentliche Erneuerungswahlen stattfinden oder
 sich alle Wählergruppen an Ersatzwahlen beteiligen können.
-
-3 Der Minderheit steht für den Ersatz ihrer Vertretung während der Amtsdauer das alleinige
-
-Vorschlagsrecht zu. Macht sie davon keinen Gebrauch, wird das Vorschlagsrecht für alle Wählergruppen
-frei.
+3
+Der Minderheit steht für den Ersatz ihrer Vertretung während der Amtsdauer
+das alleinige Vorschlagsrecht zu. Macht sie davon keinen Gebrauch, wird das
+Vorschlagsrecht für alle Wählergruppen frei.
 Art. 42
+
 Anspruch der Minderheiten
 1. Grundsatz
-Die Stärke der Minderheiten wird bei geheimen Wahlen aufgrund der Parteistimmen, bei offenen Wahlen
-aufgrund der Kandidatenstimmen berechnet.
+1
+Die Stärke der Minderheiten wird bei geheimen Wahlen aufgrund der Parteistimmen, bei offenen Wahlen aufgrund der Kandidatenstimmen berechnet.
+
+1)
+
+SR 210
+
+15
+
+170.11
+
 Art. 43
 2. Berechnung
-1 Der Anspruch der Minderheit berechnet sich für jedes zu besetzende Organ gemäss der Formel
-
+1
+Der Anspruch der Minderheit berechnet sich für jedes zu besetzende Organ
+gemäss der Formel
 (M x S) : W
-2 Diese Formel wird wie folgt angewendet:
+2
+
+Diese Formel wird wie folgt angewendet:
 
 a
 
 Bei geheimen Wahlen bedeuten
-M die Zahl der von der Minderheit erzielten Parteistimmen,
-
-S
-
-für Erneuerungs- und Ersatzwahlen die Gesamtzahl der Mitglieder des zu wählenden Organs mit
-Einschluss seines Präsidiums,
-
-W die Zahl der eingelangten Wahlzettel; die leeren und die ungültigen Wahlzettel fallen ausser
-Betracht.
+1. M die Zahl der von der Minderheit erzielten Parteistimmen,
+2. S für Erneuerungs- und Ersatzwahlen die Gesamtzahl der Mitglieder
+des zu wählenden Organs mit Einschluss seines Präsidiums,
+3. W die Zahl der eingelangten Wahlzettel; die leeren und die ungültigen Wahlzettel fallen ausser Betracht.
 b
-
 Bei offenen Wahlen bedeuten
-M die Stimmen der Minderheitenkandidatin oder des Minderheitenkandidaten oder, bei
-mehreren Kandidaturen der Minderheit, den Durchschnitt der erzielten Stimmen,
-S
-
-für Erneuerungs- und Ersatzwahlen die Gesamtzahl der Mitglieder des zu wählenden
-Organs mit Einschluss seines Präsidiums,
-
-W die Zahl der an der Wahl teilnehmenden Stimmberechtigten.
-3 Ergibt die Rechnung
-
+1. M die Stimmen der Minderheitenkandidatin oder des Minderheitenkandidaten oder, bei mehreren Kandidaturen der Minderheit, den
+Durchschnitt der erzielten Stimmen,
+2. S für Erneuerungs- und Ersatzwahlen die Gesamtzahl der Mitglieder
+des zu wählenden Organs mit Einschluss seines Präsidiums,
+3. W die Zahl der an der Wahl teilnehmenden Stimmberechtigten.
+3
+Ergibt die Rechnung
 so hat die Minderheit Anspruch auf
 wenigstens 1,40 bis 2,80
 
@@ -778,1220 +808,1411 @@ wenigstens 8,71 bis 10,20
 6 Sitze
 
 und so fort.
+
+170.11
+
+16
+
 Art. 44
 3. Wahl durch ein Organ
-Wird ein Organ von einem andern gewählt, bestimmt sich der Vertretungsanspruch der Minderheit im zu
-wählenden Organ aufgrund der Parteistimmenzahl, die sie anlässlich der letzten Neubestellung des
-Wahlorgans erzielt hat, bei deren Fehlen nach dem Verhältnis ihrer Sitze im Wahlorgan zu dessen
-Gesamtsitzzahl.
+1
+Wird ein Organ von einem andern gewählt, bestimmt sich der Vertretungsanspruch der Minderheit im zu wählenden Organ aufgrund der Parteistimmenzahl, die sie anlässlich der letzten Neubestellung des Wahlorgans erzielt hat,
+bei deren Fehlen nach dem Verhältnis ihrer Sitze im Wahlorgan zu dessen Gesamtsitzzahl.
 Art. 45
 4. Weitergehender Anspruch
+1
 Im Organisationsreglement kann die Gemeinde einen weitergehenden Minderheitenanspruch vorsehen.
 Art. 46
 Verfahren
+1
 Der Regierungsrat regelt durch Verordnung das Verfahren zum Minderheitenschutz, namentlich
 a
-
-die Anmeldung des Anspruchs,
-
 b
-
-seine Bekanntmachung,
-
 c
-
-die Zulässigkeit von Wahlvereinbarungen und
-
 d
 
+die Anmeldung des Anspruchs,
+seine Bekanntmachung,
+die Zulässigkeit von Wahlvereinbarungen und
 die Einzelheiten des Wahlverfahrens.
 
-3.9 Ausstand, Protokoll, Rügepflicht [Titel Fassung vom 10. 4. 2008]
+1.3.9 Ausstand, Protokoll, Rügepflicht *
 Art. 47
 Ausstand
-1 Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen Behandlung
+1
+Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen
+Behandlung ausstandspflichtig.
+2
 
-ausstandspflichtig.
-2 Ausstandspflichtig ist ebenfalls, wer mit einer Person, deren persönliche Interessen von einem Geschäft
+Ausstandspflichtig ist ebenfalls, wer mit einer Person, deren persönliche Interessen von einem Geschäft unmittelbar berührt werden, *
+a*
 
-unmittelbar berührt werden, [Absatz 2 Fassung vom 8. 9. 2005]
+in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt
+oder verschwägert oder durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist oder
+b * diese Person gesetzlich, statutarisch oder vertraglich vertritt.
+3
+Die Ausstandspflicht gilt nicht
 a
-
-in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt oder verschwägert oder
-durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist oder
-[Fassung vom 28. 3. 2012]
-
 b
-
-diese Person gesetzlich, statutarisch oder vertraglich vertritt.
-
-3 Die Ausstandspflicht gilt nicht
-
-a
-
-an der Urne,
-
-b
-
-an der Gemeindeversammlung und
-
 c
 
+an der Urne,
+an der Gemeindeversammlung und
 im Gemeindeparlament.
 
 Art. 48
 Interessenbindung, Äusserungsrecht
-1 Ausstandspflichtige müssen von sich aus ihre Interessenbindung offenlegen.
+1
+Ausstandspflichtige müssen von sich aus ihre Interessenbindung offenlegen.
+2
 
-2 Sie dürfen sich vor Verlassen des Raumes zur Sache äussern.
+Sie dürfen sich vor Verlassen des Raumes zur Sache äussern.
+
+17
+
+170.11
 
 Art. 49
 Protokoll
-Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des Gemeinderates und der
-Kommissionen ist Protokoll zu führen.
-Art. 49a [Eingefügt am 10. 4. 2008]
-Rügepflicht
-1 Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der Gemeindeversammlung oder an
+1
+Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des
+Gemeinderates und der Kommissionen ist Protokoll zu führen.
+Art. 49a * Rügepflicht
+1
+Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der
+Gemeindeversammlung oder an Sitzungen anderer Gemeindeorgane ist sofort
+zu beanstanden.
+2
 
-Sitzungen anderer Gemeindeorgane ist sofort zu beanstanden.
-2 Die Pflicht zur sofortigen Beanstandung entfällt, wenn der betroffenen Person nach den Umständen
+Die Pflicht zur sofortigen Beanstandung entfällt, wenn der betroffenen Person
+nach den Umständen nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
+3
 
-nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
-3 Wer rechtzeitige Rügen pflichtwidrig unterlassen hat, kann gegen Wahlen und Beschlüsse nachträglich
+Wer rechtzeitige Rügen pflichtwidrig unterlassen hat, kann gegen Wahlen und
+Beschlüsse nachträglich nicht mehr Beschwerde führen.
 
-nicht mehr Beschwerde führen.
-3a. Amtliche Anzeiger [Eingefügt am 24. 3. 2010]
-Art. 49b [Eingefügt am 24. 3. 2010]
-Grundsatz
-1 Die amtlichen Anzeiger sind die amtlichen Publikationsorgane der Gemeinden.
-2 Die Herausgabe der amtlichen Anzeiger ist Aufgabe der Einwohnergemeinden und der gemischten
+1.3a Amtliche Anzeiger *
+Art. 49b * Grundsatz
+1
+Die amtlichen Anzeiger sind die amtlichen Publikationsorgane der Gemeinden.
+2
 
-Gemeinden.
-Art. 49c [Eingefügt am 24. 3. 2010]
-Bezeichnung und Geltungsbereich der amtlichen Anzeiger
-1 Jede Einwohnergemeinde und jede gemischte Gemeinde bezeichnet einen amtlichen Anzeiger als
+Die Herausgabe der amtlichen Anzeiger ist Aufgabe der Einwohnergemeinden und der gemischten Gemeinden.
+Art. 49c * Bezeichnung und Geltungsbereich der amtlichen Anzeiger
+1
+Jede Einwohnergemeinde und jede gemischte Gemeinde bezeichnet einen
+amtlichen Anzeiger als amtliches Publikationsorgan.
+2
 
-amtliches Publikationsorgan.
-2 Die amtlichen Publikationsorgane der Burgergemeinden und der burgerlichen Korporationen sind die
+Die amtlichen Publikationsorgane der Burgergemeinden und der burgerlichen
+Korporationen sind die von den entsprechenden Einwohnergemeinden und gemischten Gemeinden bezeichneten amtlichen Anzeiger.
+3
 
-von den entsprechenden Einwohnergemeinden und gemischten Gemeinden bezeichneten amtlichen
-Anzeiger.
-3 Als amtliche Publikationsorgane der Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen,
+Als amtliche Publikationsorgane der Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen, der Gemeindeverbände, der Unterabteilungen,
+der Schwellenkorporationen und der Regionalkonferenzen gelten die von den
+Einwohnergemeinden und gemischten Gemeinden im betreffenden Gebiet bezeichneten amtlichen Anzeiger.
+4
 
-der Gemeindeverbände, der Unterabteilungen, der Schwellenkorporationen und der Regionalkonferenzen
-gelten die von den Einwohnergemeinden und gemischten Gemeinden im betreffenden Gebiet
-bezeichneten amtlichen Anzeiger.
-4 Die Herausgabe eines gemeinsamen amtlichen Anzeigers für mehrere Gemeinden innerhalb derselben
+Die Herausgabe eines gemeinsamen amtlichen Anzeigers für mehrere
+Gemeinden innerhalb derselben Verwaltungsregion ist zulässig.
 
-Verwaltungsregion ist zulässig.
-Art. 49d [Eingefügt am 24. 3. 2010]
-Form
-1 Die amtlichen Anzeiger werden in gedruckter Form herausgegeben.
-2 Sie können zusätzlich in elektronischer Form herausgegeben werden. Massgebend ist die gedruckte
+170.11
 
-Form.
-Art. 49e [Eingefügt am 24. 3. 2010]
-Amtlicher Teil
-1 Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel
+18
 
-2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21], von Behörden
-der Landeskirchen sowie des Bundes veröffentlicht werden.
-2 Der Inhalt der in den amtlichen Anzeigern veröffentlichten amtlichen Bekanntmachungen gilt als
+Art. 49d * Form
+1
+Die amtlichen Anzeiger werden in gedruckter Form herausgegeben.
+2
 
-bekannt.
-3 Die Anzeigerträgerschaften regeln die Kosten für die Veröffentlichung von amtlichen
+Sie können zusätzlich in elektronischer Form herausgegeben werden.
+Massgebend ist die gedruckte Form.
+Art. 49e * Amtlicher Teil
+1
+Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1), von Behörden der Landeskirchen sowie des Bundes veröffentlicht werden.
+2
 
-Bekanntmachungen der Gemeinden.
-4 Die Veröffentlichung von amtlichen Bekanntmachungen der Behörden der Landeskirchen, des Kantons
+Der Inhalt der in den amtlichen Anzeigern veröffentlichten amtlichen Bekanntmachungen gilt als bekannt.
+3
 
-und des Bundes erfolgt entgeltlich. Vorbehalten bleiben abweichende Regelungen der
-Anzeigerträgerschaften.
-Art. 49f [Eingefügt am 24. 3. 2010]
-Nichtamtlicher Teil
-1 Die amtlichen Anzeiger dürfen einen nichtamtlichen Teil enthalten, der vom amtlichen Teil klar zu
+Die Anzeigerträgerschaften regeln die Kosten für die Veröffentlichung von
+amtlichen Bekanntmachungen der Gemeinden.
+4
 
-trennen ist.
-2 Verboten sind redaktionell aufbereitete meinungsbildende Textbeiträge und Kommentare sowie Inserate
+Die Veröffentlichung von amtlichen Bekanntmachungen der Behörden der
+Landeskirchen, des Kantons und des Bundes erfolgt entgeltlich. Vorbehalten
+bleiben abweichende Regelungen der Anzeigerträgerschaften.
+Art. 49f * Nichtamtlicher Teil
+1
+Die amtlichen Anzeiger dürfen einen nichtamtlichen Teil enthalten, der vom
+amtlichen Teil klar zu trennen ist.
+2
 
-und übrige Textbeiträge, welche die öffentliche Ruhe und Ordnung gefährden, diskriminierend oder
-unsittlich sind.
-3 Zulässig sind Textbeiträge der Gemeindebehörden, welche der Wahrnehmung ihres
+Verboten sind redaktionell aufbereitete meinungsbildende Textbeiträge und
+Kommentare sowie Inserate und übrige Textbeiträge, welche die öffentliche
+Ruhe und Ordnung gefährden, diskriminierend oder unsittlich sind.
+3
 
-Informationsauftrages nach Informationsgesetz dienen.
-4 Die Anzeigerträgerschaften legen die Kosten von Veröffentlichungen im nichtamtlichen Teil fest.
+Zulässig sind Textbeiträge der Gemeindebehörden, welche der Wahrnehmung ihres Informationsauftrages nach Informationsgesetz dienen.
+4
 
-Art. 49g [Eingefügt am 24. 3. 2010]
-Zustellungspflicht, Zugänglichkeit, Aufbewahrung
-1 Die amtlichen Anzeiger sind allen Betrieben und Haushaltungen im Verteilgebiet mit Ausnahme von
+Die Anzeigerträgerschaften legen die Kosten von Veröffentlichungen im nichtamtlichen Teil fest.
+Art. 49g * Zustellungspflicht, Zugänglichkeit, Aufbewahrung
+1
+Die amtlichen Anzeiger sind allen Betrieben und Haushaltungen im Verteilgebiet mit Ausnahme von Ferien- und Zweitwohnungen kostenlos zuzustellen.
+2
 
-Ferien- und Zweitwohnungen kostenlos zuzustellen.
-2 Die Gemeinden sorgen dafür, dass ihre in den amtlichen Anzeigern veröffentlichten amtlichen
+Die Gemeinden sorgen dafür, dass ihre in den amtlichen Anzeigern veröffentlichten amtlichen Bekanntmachungen des laufenden und des vorausgegangenen Jahres von jeder Person kostenlos eingesehen werden können.
+1)
 
-Bekanntmachungen des laufenden und des vorausgegangenen Jahres von jeder Person kostenlos
-eingesehen werden können.
-3 Die Einwohnergemeinden und gemischten Gemeinden bezeichnen die Stellen, welche die amtlichen
+BSG 155.21
 
-Teile der von ihnen bezeichneten amtlichen Anzeiger dauerhaft aufzubewahren haben.
-Art. 49h [Eingefügt am 24. 3. 2010]
-Vertrieb und Beilagen
-1 Die amtlichen Anzeiger können als lose Beilage zu einer Tages- oder Wochenzeitung vertrieben
+19
 
-werden. Artikel 49g Absatz 1 gilt sinngemäss.
-2 Die amtlichen Anzeiger dürfen lose Beilagen enthalten. Für diese gelten die inhaltlichen Vorschriften wie
+170.11
 
-für den nichtamtlichen Teil gemäss Artikel 49f Absatz 2. Zulässig sind Textbeiträge der
-Gemeindebehörden, welche der Wahrnehmung ihres Informationsauftrages nach Informationsgesetz
-dienen, sowie Kulturbeilagen.
-4. Rechtsetzung
+3
+
+Die Einwohnergemeinden und gemischten Gemeinden bezeichnen die Stellen, welche die amtlichen Teile der von ihnen bezeichneten amtlichen Anzeiger
+dauerhaft aufzubewahren haben.
+Art. 49h * Vertrieb und Beilagen
+1
+Die amtlichen Anzeiger können als lose Beilage zu einer Tages- oder Wochenzeitung vertrieben werden. Artikel 49g Absatz 1 gilt sinngemäss.
+2
+
+Die amtlichen Anzeiger dürfen lose Beilagen enthalten. Für diese gelten die
+inhaltlichen Vorschriften wie für den nichtamtlichen Teil gemäss Artikel 49f Absatz 2. Zulässig sind Textbeiträge der Gemeindebehörden, welche der Wahrnehmung ihres Informationsauftrages nach Informationsgesetz dienen, sowie
+Kulturbeilagen.
+
+1.4 Rechtsetzung
 Art. 50
 Grundsatz der Selbstgesetzgebung
-1 Die Gemeinden erlassen im Rahmen des übergeordneten Rechts die für ihre Organisation und zur
+1
+Die Gemeinden erlassen im Rahmen des übergeordneten Rechts die für ihre
+Organisation und zur Erfüllung ihrer Aufgaben notwendigen Vorschriften.
+2
 
-Erfüllung ihrer Aufgaben notwendigen Vorschriften.
-2 Die Erlasse der Stimmberechtigten und des Gemeindeparlamentes heissen Reglemente.
-3 Die Erlasse des Gemeinderates und der ihm untergeordneten Organe heissen Verordnungen.
+Die Erlasse der Stimmberechtigten und des Gemeindeparlamentes heissen
+Reglemente.
+3
 
+Die Erlasse des Gemeinderates und der ihm untergeordneten Organe heissen Verordnungen.
 Art. 51
 Organisationsreglement
-Das Organisationsreglement (Gemeindeordnung) enthält die Grundsätze der Organisation, der
-Zuständigkeiten und der Mitwirkung der Stimmberechtigten.
+1
+Das Organisationsreglement (Gemeindeordnung) enthält die Grundsätze der
+Organisation, der Zuständigkeiten und der Mitwirkung der Stimmberechtigten.
 Art. 52
 Zuständigkeit
-1 Die Gemeinden regeln die Rechtsetzungszuständigkeit ihrer Organe im Rahmen des übergeordneten
+1
+Die Gemeinden regeln die Rechtsetzungszuständigkeit ihrer Organe im Rahmen des übergeordneten Rechts.
+2
 
-Rechts.
-2 Soweit das Organisationsreglement oder das übergeordnete Recht nichts vorsehen, sind die
+Soweit das Organisationsreglement oder das übergeordnete Recht nichts vorsehen, sind die Stimmberechtigten oder, wo ein solches besteht, das Gemeindeparlament zur Rechtsetzung zuständig.
+3
 
-Stimmberechtigten oder, wo ein solches besteht, das Gemeindeparlament zur Rechtsetzung zuständig.
-3 Muss das Recht der Gemeinde an übergeordnetes Recht angepasst werden und steht der Gemeinde
+Muss das Recht der Gemeinde an übergeordnetes Recht angepasst werden
+und steht der Gemeinde dabei kein Regelungsspielraum offen, kann der
+Gemeinderat die Änderung selber beschliessen.
 
-dabei kein Regelungsspielraum offen, kann der Gemeinderat die Änderung selber beschliessen.
+170.11
+
+20
+
 Art. 53
 Delegation
-1 Die Stimmberechtigten können eigene Rechtsetzungsbefugnisse an das Parlament oder an den
+1
+Die Stimmberechtigten können eigene Rechtsetzungsbefugnisse an das Parlament oder an den Gemeinderat und Rechtsetzungsbefugnisse des Parlaments an den Gemeinderat delegieren.
+2
 
-Gemeinderat und Rechtsetzungsbefugnisse des Parlaments an den Gemeinderat delegieren.
-2 Die Delegation muss auf ein bestimmtes Gebiet beschränkt sein. Unzulässig ist die Delegation
+Die Delegation muss auf ein bestimmtes Gebiet beschränkt sein. Unzulässig
+ist die Delegation grundlegender und wichtiger Rechtssätze.
+3
 
-grundlegender und wichtiger Rechtssätze.
-3 Der Gemeinderat kann seine Rechtsetzungsbefugnisse auf andere Organe übertragen, wenn ihn ein
-
-Reglement dazu ermächtigt oder wenn der zu ordnende Gegenstand von untergeordneter Bedeutung ist.
+Der Gemeinderat kann seine Rechtsetzungsbefugnisse auf andere Organe
+übertragen, wenn ihn ein Reglement dazu ermächtigt oder wenn der zu ordnende Gegenstand von untergeordneter Bedeutung ist.
 Art. 54
 Erlassverfahren
-1 Die von den Stimmberechtigten zu erlassenden Reglemente sind während 30 Tagen vor dem Beschluss
+1
+Die von den Stimmberechtigten zu erlassenden Reglemente sind während 30
+Tagen vor dem Beschluss öffentlich aufzulegen, soweit keine abweichende Regelung besteht. *
+2
 
-öffentlich aufzulegen, soweit keine abweichende Regelung besteht. [Fassung vom 28. 1. 2009]
-2 Hat die Gemeinde ein Reglement durch eine kantonale Stelle vorprüfen lassen, so ist deren Bericht den
-
-Auflageakten beizulegen.
+Hat die Gemeinde ein Reglement durch eine kantonale Stelle vorprüfen lassen, so ist deren Bericht den Auflageakten beizulegen.
 Art. 55
 Vorprüfung
-1 Das Organisationsreglement unterliegt der Vorprüfung durch die zuständige kantonale Stelle. Für die
+1
+Das Organisationsreglement unterliegt der Vorprüfung durch die zuständige
+kantonale Stelle. Für die Vorprüfung wird keine Gebühr erhoben. *
+2
 
-Vorprüfung wird keine Gebühr erhoben. [Fassung vom 23. 6. 2004]
-2 Nicht genehmigungspflichtige Erlasse können der zuständigen kantonalen Stelle zur Vorprüfung
+Nicht genehmigungspflichtige Erlasse können der zuständigen kantonalen
+Stelle zur Vorprüfung unterbreitet werden. Für die Vorprüfung wird eine Gebühr
+nach Zeitaufwand erhoben. *
+3
 
-unterbreitet werden. Für die Vorprüfung wird eine Gebühr nach Zeitaufwand erhoben. [Fassung vom 23. 6.
-2004]
-3 ... [Aufgehoben am 23. 6. 2004]
+…*
 
 Art. 56
 Genehmigung des Organisationsreglements
-1 Das Organisationsreglement bedarf zu seiner Gültigkeit der Genehmigung durch die zuständige
+1
+Das Organisationsreglement bedarf zu seiner Gültigkeit der Genehmigung
+durch die zuständige kantonale Stelle.
+2
 
-kantonale Stelle.
-2 Das Organisationsreglement wird genehmigt, wenn es rechtmässig und widerspruchsfrei ist.
-3 Die Genehmigungsbehörde beurteilt anstelle der Regierungsstatthalterin oder des
+Das Organisationsreglement wird genehmigt, wenn es rechtmässig und widerspruchsfrei ist.
+3
 
-Regierungsstatthalters Beschwerden gegen das Organisationsreglement. Ihr Entscheid unterliegt der
-Verwaltungsgerichtsbeschwerde. [Fassung vom 10. 4. 2008]
+Die Genehmigungsbehörde beurteilt anstelle der Regierungsstatthalterin oder
+des Regierungsstatthalters Beschwerden gegen das Organisationsreglement.
+Ihr Entscheid unterliegt der Verwaltungsgerichtsbeschwerde. *
 Art. 57
 Genehmigung anderer Reglemente
-Andere Reglemente unterliegen der Genehmigung durch die zuständige kantonale Stelle, soweit
-besondere Bestimmungen dies vorsehen.
+1
+Andere Reglemente unterliegen der Genehmigung durch die zuständige
+kantonale Stelle, soweit besondere Bestimmungen dies vorsehen.
+
+21
+
+170.11
+
 Art. 58
+
 Strafbestimmungen
 1. Strafandrohung
-1 Die Gemeinden können in ihren Erlassen zu deren Durchsetzung Bussen androhen, soweit nicht
+1
+Die Gemeinden können in ihren Erlassen zu deren Durchsetzung Bussen
+androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften entgegenstehen.
+2
 
-eidgenössische oder kantonale Strafvorschriften entgegenstehen.
-2 Das Bussenhöchstmass beträgt 5000 Franken für Reglemente und 2000 Franken für Verordnungen.
-
+Das Bussenhöchstmass beträgt 5000 Franken für Reglemente und 2000
+Franken für Verordnungen.
 Art. 59
 2. Zuständigkeit
-1 Die Bussen werden von den in den Erlassen zu bezeichnenden Gemeindeorganen ausgesprochen.
-2 Erhebt die beschuldigte Person gegen die Bussenverfügung innert zehn Tagen seit der Zustellung
+1
+Die Bussen werden von den in den Erlassen zu bezeichnenden Gemeindeorganen ausgesprochen.
+2
 
-Einspruch, so überweist die zuständige Stelle der Gemeinde die Akten der zuständigen Staatsanwaltschaft
-
-[Fassung vom 11. 6. 2009] .
-
+Erhebt die beschuldigte Person gegen die Bussenverfügung innert zehn Tagen seit der Zustellung Einspruch, so überweist die zuständige Stelle der
+Gemeinde die Akten der zuständigen Staatsanwaltschaft. *
 Art. 60
 3. Strafverfahren
-1 Die urteilende Behörde orientiert die Gemeinde über den Ausgang des Strafverfahrens.
-2 Die Bussen fallen in die Gemeindekasse.
+1
+Die urteilende Behörde orientiert die Gemeinde über den Ausgang des Strafverfahrens.
+2
 
-5. Aufgaben
+Die Bussen fallen in die Gemeindekasse.
+
+1.5 Aufgaben
 Art. 61
 Grundsatz
-1 Die Gemeinden erfüllen die ihnen übertragenen und die selbstgewählten Aufgaben.
-2 Gemeindeaufgaben können alle Angelegenheiten sein, die nicht ausschliesslich vom Bund, vom Kanton
+1
+Die Gemeinden erfüllen die ihnen übertragenen und die selbstgewählten Aufgaben.
+2
 
-oder von anderen Organisationen erfüllt werden.
+Gemeindeaufgaben können alle Angelegenheiten sein, die nicht ausschliesslich vom Bund, vom Kanton oder von anderen Organisationen erfüllt werden.
 Art. 62
 Grundlage
-Die Gemeinden übernehmen selbstgewählte Aufgaben durch einen Erlass oder einen Beschluss des
-zuständigen Gemeindeorgans.
+1
+Die Gemeinden übernehmen selbstgewählte Aufgaben durch einen Erlass
+oder einen Beschluss des zuständigen Gemeindeorgans.
 Art. 63
 Überprüfung der Aufgabenerfüllung
+1
 Die Gemeinden überprüfen die sachgerechte und wirtschaftliche Aufgabenerfüllung laufend.
+
+170.11
+
+22
+
 Art. 64
 Träger der Aufgaben
-1 Die Gemeinden können unter Vorbehalt besonderer Bestimmungen die Aufgaben
-
+1
+Die Gemeinden können unter Vorbehalt besonderer Bestimmungen die Aufgaben
 a
-
-selbst erfüllen,
-
 b
-
-einem Gemeindeunternehmen (Anstalt) zuweisen oder
-
 c
 
+selbst erfüllen,
+einem Gemeindeunternehmen (Anstalt) zuweisen oder
 an Dritte ausserhalb der Verwaltung übertragen.
-
-2 Die Aufgaben können durch Erlass, Verfügung oder Vertrag zugewiesen oder übertragen werden.
-
+2
+Die Aufgaben können durch Erlass, Verfügung oder Vertrag zugewiesen oder
+übertragen werden.
 Art. 65
+
 Gemeindeunternehmen
 1. Ausgestaltung
-1 Die Gemeinden können geeignete Verwaltungszweige als Gemeindeunternehmen (Anstalten)
+1
+Die Gemeinden können geeignete Verwaltungszweige als Gemeindeunternehmen (Anstalten) organisatorisch verselbständigen und sie mit eigener
+Rechtspersönlichkeit ausstatten.
+2
 
-organisatorisch verselbständigen und sie mit eigener Rechtspersönlichkeit ausstatten.
-2 Die Gemeinden beaufsichtigen die Unternehmen.
+Die Gemeinden beaufsichtigen die Unternehmen.
 
 Art. 66
 2. Rechtliche Grundlagen
-1 Gemeindeunternehmen bedürfen einer Grundlage in einem Reglement.
-2 Das Reglement legt fest
+1
+Gemeindeunternehmen bedürfen einer Grundlage in einem Reglement.
+2
+
+Das Reglement legt fest
 
 a
-
-Art und Umfang der zu erbringenden Leistung,
-
 b
-
-die Grundzüge der Organisation,
-
 c
-
-die betriebswirtschaftlichen Führungsgrundsätze und
-
 d
 
+Art und Umfang der zu erbringenden Leistung,
+die Grundzüge der Organisation,
+die betriebswirtschaftlichen Führungsgrundsätze und
 die Finanzierungsgrundsätze.
-
-3 Das Reglement bestimmt, inwieweit die Unternehmen den Vorschriften über den Finanzhaushalt der
-
-Gemeinden unterstehen.
-
+3
+Das Reglement bestimmt, inwieweit die Unternehmen den Vorschriften über
+den Finanzhaushalt der Gemeinden unterstehen.
 Art. 67
 Beteiligung an privatrechlichen Institutionen
+1
 Die Gemeinden können sich an privatrechtlichen Institutionen beteiligen.
 Art. 68
 Erfüllung durch Dritte
-1 Die Gemeinden ordnen die Zuständigkeit zur Übertragung von Aufgaben an Dritte in einem Reglement.
-2 Art und Umfang der Übertragung sind in einem Reglement zu regeln, wenn diese
+1
+Die Gemeinden ordnen die Zuständigkeit zur Übertragung von Aufgaben an
+Dritte in einem Reglement.
+2
 
+Art und Umfang der Übertragung sind in einem Reglement zu regeln, wenn
+diese
 a
-
-zur Einschränkung von Grundrechten führen kann,
-
 b
-
-eine bedeutende Leistung betrifft oder
-
 c
 
+zur Einschränkung von Grundrechten führen kann,
+eine bedeutende Leistung betrifft oder
 zur Erhebung von Abgaben ermächtigt.
+
+23
+
+170.11
 
 Art. 69
 Aufsicht und Information
-1 Die Gemeinden beaufsichtigen Dritte, soweit diese für die Gemeinden eine Aufgabe erfüllen.
-2 Die Gemeinden sorgen im Rahmen der übertragenen Aufgaben für eine angemessene Information und
+1
+Die Gemeinden beaufsichtigen Dritte, soweit diese für die Gemeinden eine
+Aufgabe erfüllen.
+2
 
-Finanzplanung durch die Dritten.
-Art. 69a [Eingefügt am 31. 3. 2009]
-Archivierung
-Für die Archivführung gelten die Vorschriften der kantonalen Gesetzgebung über die Archivierung.
-6. Finanzhaushalt
+Die Gemeinden sorgen im Rahmen der übertragenen Aufgaben für eine
+angemessene Information und Finanzplanung durch die Dritten.
+Art. 69a * Archivierung
+1
+Für die Archivführung gelten die Vorschriften der kantonalen Gesetzgebung
+über die Archivierung.
+
+1.6 Finanzhaushalt
 Art. 70
 Grundsatz
-1 Der Regierungsrat erlässt Vorschriften über den Finanzhaushalt der Gemeinden. Er orientiert sich dabei
+1
+Der Regierungsrat erlässt Vorschriften über den Finanzhaushalt der Gemeinden. Er orientiert sich dabei am Harmonisierten Rechnungslegungsmodell 2
+(HRM2). *
+2
 
-am Harmonisierten Rechnungslegungsmodell 2 (HRM2). [Fassung vom 28. 3. 2012]
-2 Die Gemeinde sorgt für [Die Absätze 2 bis 4 entsprechen den bisherigen Absätzen 1 bis 3]
+Die Gemeinde sorgt für
 
 a
 
 die sorgfältige Bewirtschaftung und sparsame Verwendung der öffentlichen Gelder,
-
 b
-
 den Schutz vor Misswirtschaft und
-
 c
-
 ein aussagekräftiges und vergleichbares Rechnungswesen.
+3
+Sie setzt die für ihre Verhältnisse angemessenen Führungsinstrumente ein.
+4
 
-3 Sie setzt die für ihre Verhältnisse angemessenen Führungsinstrumente ein. [Die Absätze 2 bis 4
-
-entsprechen den bisherigen Absätzen 1 bis 3]
-4 Der Regierungsrat kann dazu Mindestvorschriften erlassen. [Die Absätze 2 bis 4 entsprechen den
-
-bisherigen Absätzen 1 bis 3]
+Der Regierungsrat kann dazu Mindestvorschriften erlassen.
 
 Art. 71
 Verantwortlichkeit
+1
 Der Gemeinderat ist für den Finanzhaushalt verantwortlich.
 Art. 72
 Rechnungsprüfung
-1 Die Rechnungsprüfung wird von verwaltungsunabhängigen Revisorinnen oder Revisoren durchgeführt,
+1
+Die Rechnungsprüfung wird von verwaltungsunabhängigen Revisorinnen
+oder Revisoren durchgeführt, die zur Prüfung der Gemeinderechnung befähigt
+sind.
+2
 
-die zur Prüfung der Gemeinderechnung befähigt sind.
-2 Der Regierungsrat umschreibt die Anforderungen an die Befähigung zur Rechnungsprüfung.
-3 Die mit der Rechnungsprüfung befassten Personen sind der Gemeinde für den Schaden verantwortlich,
+Der Regierungsrat umschreibt die Anforderungen an die Befähigung zur
+Rechnungsprüfung.
+3
 
-den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
-Art. 73
+Die mit der Rechnungsprüfung befassten Personen sind der Gemeinde für
+den Schaden verantwortlich, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
 
+170.11
+
+24
+
+Art. 73 *
 Finanzhaushaltsgleichgewicht
-1 Das Budget [Fassung vom 28. 3. 2012] ist so auszugestalten, dass der Finanzhaushalt ausgeglichen ist.
-2 Ein Defizit der Erfolgsrechnung kann budgetiert werden, wenn es durch einen Bilanzüberschuss gedeckt
+1
+Das Budget ist so auszugestalten, dass der Finanzhaushalt ausgeglichen ist.
+2
 
-ist oder wenn Aussicht auf Deckung gemäss Artikel 74 besteht. [Fassung vom 28. 3. 2012]
-3 Der Regierungsrat erlässt Vorschriften [Fassung vom 28. 3. 2012] über die Abschreibungen.
+Ein Defizit der Erfolgsrechnung kann budgetiert werden, wenn es durch einen
+Bilanzüberschuss gedeckt ist oder wenn Aussicht auf Deckung gemäss Artikel
+74 besteht.
+3
+
+Der Regierungsrat erlässt Vorschriften über die Abschreibungen.
 
 Art. 74
 Bilanzfehlbetrag
-1 Der Bilanzfehlbetrag muss innert acht Jahren seit der erstmaligen Bilanzierung abgetragen [Fassung
+1
+Der Bilanzfehlbetrag muss innert acht Jahren seit der erstmaligen Bilanzierung abgetragen sein. *
+2
 
-vom 28. 3. 2012] sein.
-2 Der Bilanzfehlbetrag darf einen Drittel des ordentlichen Jahressteuerertrages nicht übersteigen.
-3 Budgetiert die Gemeinde ein Defizit der Erfolgsrechnung, das nicht durch einen Bilanzüberschuss
+Der Bilanzfehlbetrag darf einen Drittel des ordentlichen Jahressteuerertrages
+nicht übersteigen.
+3
 
-gedeckt werden kann, weist der Gemeinderat im Finanzplan aus, wie der Bilanzfehlbetrag auszugleichen
-ist. Der Finanzplan ist dem für die Beschlussfassung über das Budget zuständigen Organ und der
-zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion vorgängig zur Kenntnis zu bringen.
-[Fassung vom 28. 3. 2012]
-
-Art. 75
+Budgetiert die Gemeinde ein Defizit der Erfolgsrechnung, das nicht durch
+einen Bilanzüberschuss gedeckt werden kann, weist der Gemeinderat im Finanzplan aus, wie der Bilanzfehlbetrag auszugleichen ist. Der Finanzplan ist
+dem für die Beschlussfassung über das Budget zuständigen Organ und der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion vorgängig zur
+Kenntnis zu bringen. *
+Art. 75 *
 Sanierungsmassnahmen
-1 Weist die Gemeinde seit drei Jahren einen Bilanzfehlbetrag aus, erarbeitet sie vor dem Beschluss über
+1
+Weist die Gemeinde seit drei Jahren einen Bilanzfehlbetrag aus, erarbeitet sie
+vor dem Beschluss über das nächste Budget einen Finanzplan mit Sanierungsmassnahmen.
+2
 
-das nächste Budget [Fassung vom 28. 3. 2012] einen Finanzplan mit Sanierungsmassnahmen.
-2 Der Finanzplan mit Sanierungsmassnahmen legt die Abtragung [Fassung vom 28. 3. 2012] des
-
-Bilanzfehlbetrages innerhalb der Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der
-Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen.
+Der Finanzplan mit Sanierungsmassnahmen legt die Abtragung des Bilanzfehlbetrages innerhalb der Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu
+bringen.
 Art. 76
 Massnahmen des Regierungsrates
-1 Der Regierungsrat legt kantonal letztinstanzlich das Budget und die Steueranlage der Gemeinde fest,
-
-wenn [Einleitungssatz Fassung vom 28. 3. 2012]
-a
-
-der Bilanzfehlbetrag gemäss Budget [Fassung vom 28. 3. 2012] das Mass von Artikel 74 Absatz 2
-übersteigt,
-
+1
+Der Regierungsrat legt kantonal letztinstanzlich das Budget und die Steueranlage der Gemeinde fest, wenn *
+a*
 b
 
-die Gemeinde keinen oder einen ungenügenden Finanzplan mit Sanierungsmassnahmen
-gemäss Artikel 75 vorlegt oder
+der Bilanzfehlbetrag gemäss Budget das Mass von Artikel 74 Absatz 2
+übersteigt,
+die Gemeinde keinen oder einen ungenügenden Finanzplan mit Sanierungsmassnahmen gemäss Artikel 75 vorlegt oder
 
-c
+25
 
-die Gemeinde einen Beschluss über das Budget [Fassung vom 28. 3. 2012] oder die Steueranlage
+170.11
+
+c*
+
+die Gemeinde einen Beschluss über das Budget oder die Steueranlage
 fasst, das dem nachgeführten Finanzplan mit Sanierungsmassnahmen widerspricht.
-
-2 Der Regierungsrat legt im Rahmen von Absatz 1 das Budget so fest, dass es ausgeglichen ist und der
-
-Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgetragen wird. Er kann dazu die Einnahmen der Gemeinde
-erhöhen oder deren Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten verbindlich
-verpflichtet hat. [Fassung vom 28. 3. 2012]
+2
+Der Regierungsrat legt im Rahmen von Absatz 1 das Budget so fest, dass es
+ausgeglichen ist und der Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgetragen wird. Er kann dazu die Einnahmen der Gemeinde erhöhen oder deren Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten verbindlich
+verpflichtet hat. *
 Art. 77
-Gemeinden ohne Budget [Fassung vom 28. 3. 2012]
-1 Der Regierungsrat beschliesst das Budget [Fassung vom 28. 3. 2012] und legt unter Berücksichtigung
+Gemeinden ohne Budget *
+1
+Der Regierungsrat beschliesst das Budget und legt unter Berücksichtigung
+von Artikel 74 die Steueranlage fest, wenn das zuständige Gemeindeorgan das
+Budget bis zum 30. Juni des Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. *
+2
 
-von Artikel 74 die Steueranlage fest, wenn das zuständige Gemeindeorgan den Voranschlag bis zum 30.
-Juni des Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. [Fassung
-vom 10. 4. 2008]
-2 Der Gemeinderat informiert die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion mit Kopie
-
-an das Regierungsstatthalteramt über das weitere Vorgehen, wenn das zuständige Organ das Budget
-[Fassung vom 28. 3. 2012] bis Ende des Vorjahres nicht beschlossen hat. [Fassung vom 28. 3. 2006]
+Der Gemeinderat informiert die zuständige Stelle der Justiz-, Gemeinde- und
+Kirchendirektion mit Kopie an das Regierungsstatthalteramt über das weitere
+Vorgehen, wenn das zuständige Organ das Budget bis Ende des Vorjahres
+nicht beschlossen hat. *
 Art. 78
 Besondere Befugnisse der kantonalen Fachstelle
-1 Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im Bereich des
+1
+Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im
+Bereich des Finanzhaushaltes.
+2
 
-Finanzhaushaltes.
+Sie erlässt eine Arbeitshilfe, welche die Grundlagen des kommunalen Finanzhaushaltes darstellt und dessen Handhabung detailliert beschreibt. *
+3
 
-2 Sie erlässt eine Arbeitshilfe, welche [Fassung vom 28. 3. 2012] die Grundlagen des kommunalen
+Sie bewilligt
 
-Finanzhaushaltes darstellt und dessen Handhabung detailliert beschreibt. [Fassung vom 23. 6. 2004]
-3 Sie bewilligt
-
-a
-
-... [Aufgehoben am 28. 3. 2012]
-
-b
-
-Zweckänderungen von Zuwendungen Dritter und
-
+a*
+b*
 c
 
-weitere Abweichungen von den Vorschriften über den Finanzhaushalt, soweit die Abweichungen
-durch neue Formen der Verwaltungsführung begründet sind.
+…
+Zweckänderungen von Zuwendungen Dritter und
+weitere Abweichungen von den Vorschriften über den Finanzhaushalt, soweit die Abweichungen durch neue Formen der Verwaltungsführung begründet sind.
 
-Art. 79 [Fassung vom 24. 3. 2010]
+Art. 79 *
 Entwicklung der Finanzlage
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion betreibt gestützt auf die Finanzplanung
-ein System für die Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der
-Einwohnergemeinden, gemischten Gemeinden, Gesamtkirchgemeinden und Kirchgemeinden.
-2 Die Ergebnisse des Früherkennungssystems sind nicht öffentlich.
+1
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion betreibt gestützt auf die Finanzplanung ein System für die Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der Einwohnergemeinden, gemischten
+Gemeinden, Gesamtkirchgemeinden und Kirchgemeinden.
+2
 
-7. Verantwortlichkeiten
+Die Ergebnisse des Früherkennungssystems sind nicht öffentlich.
+
+170.11
+
+26
+
+1.7 Verantwortlichkeiten
 Art. 80
 Pflichten der Mitglieder der Organe und des Personals
-Die Gemeindeorgane und das Gemeindepersonal haben die Amtspflichten gewissenhaft und sorgfältig zu
-erfüllen.
+1
+Die Gemeindeorgane und das Gemeindepersonal haben die Amtspflichten
+gewissenhaft und sorgfältig zu erfüllen.
 Art. 81
+
 Disziplinarische Verantwortlichkeit
 1. Massnahmen der Gemeinde
-1 Die Gemeinden können ihre Organe sowie das übrige Personal der disziplinarischen Verantwortlichkeit
+1
+Die Gemeinden können ihre Organe sowie das übrige Personal der disziplinarischen Verantwortlichkeit unterstellen.
+2
 
-unterstellen.
-2 Enthält das Disziplinarrecht der Gemeinde keine Zuständigkeitsvorschriften, gilt folgendes:
-
+Enthält das Disziplinarrecht der Gemeinde keine Zuständigkeitsvorschriften,
+gilt folgendes:
 a
+b
 
 Der Gemeinderat ist Disziplinarbehörde für das Gemeindepersonal.
-
-b
-
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist Disziplinarbehörde für Mitglieder
-von Gemeindeorganen, soweit nicht der Gemeinderat zuständig ist.
-
-3 Enthält das Disziplinarrecht der Gemeinde keine Vorschriften, können folgende Sanktionen verhängt
-
-werden:
+Die Regierungsstatthalterin oder der Regierungsstatthalter ist Disziplinarbehörde für Mitglieder von Gemeindeorganen, soweit nicht der Gemeinderat zuständig ist.
+3
+Enthält das Disziplinarrecht der Gemeinde keine Vorschriften, können folgende Sanktionen verhängt werden:
 a
-
-Verweis,
-
 b
-
-Busse bis 5000 Franken oder
-
 c
 
-Einstellung im Amt bis zu sechs Monaten mit Kürzung oder Entzug der Besoldung.
+Verweis,
+Busse bis 5000 Franken oder
+Einstellung im Amt bis zu sechs Monaten mit Kürzung oder Entzug der
+Besoldung.
+4
+Die Disziplinarbehörden können bei der zuständigen kantonalen Behörde die
+Abberufung von Behördenmitgliedern oder Personen im Arbeitsverhältnis mit
+bestimmter Amtsdauer beantragen, wenn Unfähigkeit, dauerhaft ungenügende
+Leistungen, schwere oder wiederholte Dienstpflichtverletzung oder ein anderer
+wichtiger Grund die Fortsetzung der Amtsführung unzumutbar machen. *
+5
 
-4 Die Disziplinarbehörden können bei der zuständigen kantonalen Behörde die Abberufung von
-
-Behördenmitgliedern oder Personen im Arbeitsverhältnis mit bestimmter Amtsdauer beantragen, wenn
-Unfähigkeit, dauerhaft ungenügende Leistungen, schwere oder wiederholte Dienstpflichtverletzung oder
-ein anderer wichtiger Grund die Fortsetzung der Amtsführung unzumutbar machen. [Fassung vom 24. 3.
-2010]
-5 Besondere kantonale Disziplinarvorschriften bleiben vorbehalten.
+Besondere kantonale Disziplinarvorschriften bleiben vorbehalten.
 
 Art. 82
 2. Massnahmen des Kantons
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter leitet ein Disziplinarverfahren ein, wenn die
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter leitet ein Disziplinarverfahren ein, wenn die ordnungsgemässe Verwaltung der Gemeinde durch
+grobe Amtspflichtverletzungen gestört oder ernstlich gefährdet erscheint und
+das übergeordnete Gemeindeorgan nicht wirksam einschreitet.
 
-ordnungsgemässe Verwaltung der Gemeinde durch grobe Amtspflichtverletzungen gestört oder ernstlich
-gefährdet erscheint und das übergeordnete Gemeindeorgan nicht wirksam einschreitet.
-2 Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnis gemäss Artikel 81
+27
 
-Absatz 3 und das Antragsrecht nach Artikel 81 Absatz 4 bei Behördenmitgliedern zu. Sie oder er ist befugt,
-das Abberufungsverfahren bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes wegen
-einzuleiten. [Fassung vom 24. 3. 2010]
+170.11
 
-3 Zuständig für die Abberufung gemäss Artikel 81 Absatz 4 ist [Absatz 3 eingefügt am 24. 3. 2010]
+2
+
+Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnis gemäss Artikel 81 Absatz 3 und das Antragsrecht nach Artikel 81 Absatz
+4 bei Behördenmitgliedern zu. Sie oder er ist befugt, das Abberufungsverfahren
+bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes wegen
+einzuleiten. *
+3
 
 a
-
-die Justiz-, Gemeinde- und Kirchendirektion bei Behördenmitgliedern,
-
 b
 
-die Regierungsstatthalterin oder der Regierungsstatthalter bei Personen im Arbeitsverhältnis mit
-bestimmter Amtsdauer.
+Zuständig für die Abberufung gemäss Artikel 81 Absatz 4 ist *
+die Justiz-, Gemeinde- und Kirchendirektion bei Behördenmitgliedern,
+die Regierungsstatthalterin oder der Regierungsstatthalter bei Personen
+im Arbeitsverhältnis mit bestimmter Amtsdauer.
 
-Art. 83 [Fassung vom 24. 3. 2010]
+Art. 83 *
 3. Verfahren und Rechtspflege
-1 Vor dem Verhängen einer Disziplinarmassnahme ist der betroffenen Person Gelegenheit zu geben, die
+1
+Vor dem Verhängen einer Disziplinarmassnahme ist der betroffenen Person
+Gelegenheit zu geben, die Akten einzusehen, Beweisanträge zu stellen und
+sich zur Sache zu äussern.
+2
 
-Akten einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern.
-2 Mit der Eröffnung eines Abberufungsverfahrens ist die betroffene Person im Amt eingestellt.
-3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung des Gehalts vorläufig
+Mit der Eröffnung eines Abberufungsverfahrens ist die betroffene Person im
+Amt eingestellt.
+3
 
-ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn die Abberufung
-rechtskräftig abgelehnt ist.
-4 Gegen die Abberufungsverfügung kann Verwaltungsgerichtsbeschwerde erhoben werden. Diese
+Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung des Gehalts vorläufig ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn die Abberufung rechtskräftig abgelehnt
+ist. *
+4
 
-Beschwerde hat keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
-5 Verfahren und Rechtspflege richten sich im Übrigen nach den Vorschriften des Gesetzes vom 23. Mai
+Gegen die Abberufungsverfügung kann Verwaltungsgerichtsbeschwerde erhoben werden. Diese Beschwerde hat keine aufschiebende Wirkung, ausser
+die instruierende Behörde ordne sie an.
+5
 
-1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
-Art. 84 [Fassung vom 10. 4. 2008]
+Verfahren und Rechtspflege richten sich im Übrigen nach den Vorschriften
+des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+Art. 84
 Vermögensrechtliche Verantwortlichkeit
-1 Für die vermögensrechtliche Verantwortlichkeit gelten die Haftungsbestimmungen der
+1
+Für die vermögensrechtliche Verantwortlichkeit gelten die Haftungsbestimmungen der Personalgesetzgebung des Kantons sinngemäss. Artikel 104b des
+Personalgesetzes vom 16. September 2004 (PG)2) findet keine Anwendung. *
+2
 
-Personalgesetzgebung des Kantons sinngemäss. Artikel 104b des Personalgesetzes vom 16. September
-2004 (PG) [BSG 153.01] findet keine Anwendung. [Fassung vom 24. 3. 2010]
-2 Der Gemeinderat erlässt die Verfügung über streitige Ansprüche gegen die Gemeinde auf
+Der Gemeinderat erlässt die Verfügung über streitige Ansprüche gegen die
+Gemeinde auf Schadenersatz oder Genugtuung, wenn das kommunale Recht
+keine andere Regelung vorsieht. *
 
-Schadenersatz oder Genugtuung, wenn das kommunale Recht keine andere Regelung vorsieht.
-8. Aufsicht
+1)
+2)
+
+BSG 155.21
+BSG 153.01
+
+170.11
+
+28
+
+1.8 Aufsicht
 Art. 85
 Grundsatz
+1
 Die Gemeinden unterstehen der kantonalen Aufsicht.
 Art. 86
 Pflichten der Gemeinde
-1 Werden in einer Gemeinde Unregelmässigkeiten festgestellt, so klärt das zuständige Gemeindeorgan
+1
+Werden in einer Gemeinde Unregelmässigkeiten festgestellt, so klärt das zuständige Gemeindeorgan die Angelegenheit ab und veranlasst die notwendigen Massnahmen.
+2
 
-die Angelegenheit ab und veranlasst die notwendigen Massnahmen.
-2 Die Gemeinden können zu diesem Zweck amtliche Untersuchungen durchführen oder durchführen
-
-lassen.
+Die Gemeinden können zu diesem Zweck amtliche Untersuchungen durchführen oder durchführen lassen.
 Art. 87
+
 Kantonale Aufsicht
 1. Zuständige kantonale Stelle
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter nimmt die kantonale Aufsicht über die
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter nimmt die kantonale Aufsicht über die Gemeinden wahr, soweit besondere Vorschriften nicht
+andere kantonale Stellen damit beauftragen.
+2
 
-Gemeinden wahr, soweit besondere Vorschriften nicht andere kantonale Stellen damit beauftragen.
-2 Die Regierungsstatthalterin oder der Regierungsstatthalter kann die kantonalen Fachstellen für die
-
-Aufsichtstätigkeit beiziehen.
+Die Regierungsstatthalterin oder der Regierungsstatthalter kann die kantonalen Fachstellen für die Aufsichtstätigkeit beiziehen.
 Art. 88
 2. Aufsichtsrechtliche Untersuchung
-1 Die zuständige kantonale Stelle eröffnet auf aufsichtsrechtliche Anzeige hin oder von Amtes wegen eine
-
-Untersuchung, wenn
+1
+Die zuständige kantonale Stelle eröffnet auf aufsichtsrechtliche Anzeige hin
+oder von Amtes wegen eine Untersuchung, wenn
 a
 
-der Verdacht besteht, dass die ordnungsgemässe Verwaltung durch rechtswidriges Handeln der
-Gemeindeorgane oder auf andere Weise ernsthaft gestört oder gefährdet wird und
-
+der Verdacht besteht, dass die ordnungsgemässe Verwaltung durch
+rechtswidriges Handeln der Gemeindeorgane oder auf andere Weise
+ernsthaft gestört oder gefährdet wird und
 b
-
 die Gemeinde die Angelegenheit nicht gemäss Artikel 86 selber ordnet.
-
-2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
-
+2
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege.
 Art. 89
 3. Massnahmen
-1 Die zuständige kantonale Stelle kann
-
+1
+Die zuständige kantonale Stelle kann
 a
-
-vorsorgliche Massnahmen treffen,
-
 b
-
-der Gemeinde Weisungen zur Behebung rechtswidriger Zustände erteilen,
-
 c
-
-widerrechtliche Beschlüsse oder Verfügungen von Gemeindeorganen aufheben,
-
 d
 
+vorsorgliche Massnahmen treffen,
+der Gemeinde Weisungen zur Behebung rechtswidriger Zustände erteilen,
+widerrechtliche Beschlüsse oder Verfügungen von Gemeindeorganen aufheben,
 anstelle säumiger Gemeindeorgane unerlässliche Anordnungen treffen.
 
-2 Sie kann dem Regierungsrat die Aufhebung widerrechtlicher Erlasse, weitergehende Massnahmen oder
+29
 
-die Einsetzung einer besonderen Verwaltung beantragen.
+170.11
+
+2
+
+Sie kann dem Regierungsrat die Aufhebung widerrechtlicher Erlasse, weitergehende Massnahmen oder die Einsetzung einer besonderen Verwaltung beantragen.
 Art. 90
 4. Massnahmen des Regierungsrates
-Der Regierungsrat kann auf Antrag der zuständigen kantonalen Stelle oder von Amtes wegen
+1
+Der Regierungsrat kann auf Antrag der zuständigen kantonalen Stelle oder
+von Amtes wegen
 a
-
-widerrechtliche Erlasse der Gemeinde aufheben,
-
 b
-
-für die Gemeinde eine besondere Verwaltung einsetzen, sofern die ordnungsgemässe
-Verwaltung der Gemeinde nicht anders gewährleistet werden kann,
-
 c
 
+widerrechtliche Erlasse der Gemeinde aufheben,
+für die Gemeinde eine besondere Verwaltung einsetzen, sofern die ordnungsgemässe Verwaltung der Gemeinde nicht anders gewährleistet werden kann,
 weitere notwendige Massnahmen treffen.
 
 Art. 91
 5. Kosten
-1 Werden durch eine aufsichtsrechtliche Untersuchung rechtswidrige Zustände festgestellt, hat in der
+1
+Werden durch eine aufsichtsrechtliche Untersuchung rechtswidrige Zustände
+festgestellt, hat in der Regel die Gemeinde die Kosten der Untersuchung und
+allfälliger Massnahmen zu tragen.
+2
 
-Regel die Gemeinde die Kosten der Untersuchung und allfälliger Massnahmen zu tragen.
-2 Ist die Rechtswidrigkeit vorsätzlich oder grobfahrlässig durch Organe der Gemeinde oder das
+Ist die Rechtswidrigkeit vorsätzlich oder grobfahrlässig durch Organe der
+Gemeinde oder das Gemeindepersonal begangen worden, kann die Gemeinde
+ihnen die Kosten ganz oder teilweise auferlegen.
+Art. 91a * 6. Rechtspflege
+1
+Gegen Verfügungen der zuständigen kantonalen Stelle in Aufsichtsverfahren
+kann beim Regierungsrat Beschwerde geführt werden. Das Verfahren richtet
+sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
 
-Gemeindepersonal begangen worden, kann die Gemeinde ihnen die Kosten ganz oder teilweise
-auferlegen.
-Art. 91a [Eingefügt am 10. 4. 2008]
-6. Rechtspflege
-Gegen Verfügungen der zuständigen kantonalen Stelle in Aufsichtsverfahren kann beim Regierungsrat
-Beschwerde geführt werden. Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege [BSG 155.21].
-9. Rechtspflege [Aufgehoben am 10. 4. 2008]
-Art. 92–107
-... [Aufgehoben am 10. 4. 2008]
-II. Besondere Bestimmungen
-1. Einwohnergemeinden
+1.9 … *
+Art. 92 *
+
+…
+
+Art. 93 *
+
+…
+
+Art. 94 *
+
+…
+
+Art. 95 *
+Art. 96 *
+
+1)
+
+BSG 155.21
+
+170.11
+
+30
+
+Art. 97 *
+
+…
+
+Art. 98 *
+
+…
+
+Art. 99 *
+
+…
+
+Art. 100 *
+
+…
+
+Art. 101 *
+
+…
+
+Art. 102 *
+
+…
+
+Art. 103 *
+
+…
+
+Art. 104 *
+
+…
+
+Art. 105 *
+
+…
+
+Art. 106 *
+
+…
+
+Art. 107 *
+
+…
+
+2 Besondere Bestimmungen
+2.1 Einwohnergemeinden
 Art. 108
 Begriff
-Die Einwohnergemeinden umfassen das überlieferte oder durch Beschluss des Grossen Rates zugeteilte
-Gebiet und dessen Wohnbevölkerung.
+1
+Die Einwohnergemeinden umfassen das überlieferte oder durch Beschluss
+des Grossen Rates zugeteilte Gebiet und dessen Wohnbevölkerung.
 Art. 109
 Namen und Wappen
-1 Die Gemeinden führen ihre bisherigen Namen und Wappen.
+1
+Die Gemeinden führen ihre bisherigen Namen und Wappen.
+2
 
-2 Namen und Wappen können mit Genehmigung des Regierungsrates geändert werden.
-
+Namen und Wappen können mit Genehmigung des Regierungsrates geändert werden.
 Art. 110
 Aufgaben
-Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besonderer Vorschriften
-von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
+1
+Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besonderer Vorschriften von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
 Art. 111
 Bürgerrecht
+1
 Das Gemeindebürgerrecht wird durch die kantonale Bürgerrechtsgesetzgebung geregelt.
-2. Burgergemeinden und burgerliche Korporationen
+
+31
+
+170.11
+
+2.2 Burgergemeinden und burgerliche Korporationen
 Art. 112
+
 Burgergemeinde
 1. Begriff
-1 Die Burgergemeinden sind die als Gemeinden organisierten Burgerschaften. Sie setzen sich nach
+1
+Die Burgergemeinden sind die als Gemeinden organisierten Burgerschaften.
+Sie setzen sich nach Massgabe ihrer Mittel zum Wohl der Allgemeinheit ein.
+2
 
-Massgabe ihrer Mittel zum Wohl der Allgemeinheit ein.
-2 Den Burgergemeinden stehen zu
+Den Burgergemeinden stehen zu
 
 a
 
-die Zusicherung oder Erteilung des Gemeindebürgerrechts in der Form des Burgerrechts,
-
+die Zusicherung oder Erteilung des Gemeindebürgerrechts in der Form
+des Burgerrechts,
 b
-
 die Erfüllung ihrer weiteren angestammten Aufgaben,
-
 c
-
 die Verwaltung ihres Vermögens und
-
 d
-
 die Besorgung von Aufgaben, die ihr durch besondere Vorschriften übertragen werden.
-
-3 Sie können weitere Aufgaben übernehmen, solange diese nicht von den Einwohnergemeinden oder von
-
-Unterabteilungen erfüllt werden.
+3
+Sie können weitere Aufgaben übernehmen, solange diese nicht von den
+Einwohnergemeinden oder von Unterabteilungen erfüllt werden.
 Art. 113
 2. Stimmrecht
-1 Stimmberechtigt in der Burgergemeinde sind alle dort wohnhaften, in kantonalen Angelegenheiten
+1
+Stimmberechtigt in der Burgergemeinde sind alle dort wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Burgerinnen und Burger.
+2
 
-stimmberechtigten Burgerinnen und Burger.
-2 Das Organisationsreglement der Burgergemeinde kann das Stimmrecht auch den Burgerinnen und
-
-Burgern einräumen, die auswärts wohnen.
+Das Organisationsreglement der Burgergemeinde kann das Stimmrecht auch
+den Burgerinnen und Burgern einräumen, die auswärts wohnen.
 Art. 114
 3. Vermögen
-1 Die Burgergemeinden beachten bei der Verwaltung und Verwendung ihres Vermögens und dessen
+1
+Die Burgergemeinden beachten bei der Verwaltung und Verwendung ihres
+Vermögens und dessen Erträge die Bedürfnisse der Einwohnergemeinden.
+2
 
-Erträge die Bedürfnisse der Einwohnergemeinden.
-2 Sie sind berechtigt, ihr Vermögen unter Wahrung besonderer Stiftungszwecke ganz oder teilweise der
-
-Einwohnergemeinde abzutreten oder seinen Ertrag zu öffentlichen Zwecken, namentlich zugunsten der
-Einwohnergemeinde, zu verwenden. Geschieht dies nicht, so wird der Vermögensertrag nach seiner in
-den Reglementen umschriebenen Bestimmung verwendet.
+Sie sind berechtigt, ihr Vermögen unter Wahrung besonderer Stiftungszwecke
+ganz oder teilweise der Einwohnergemeinde abzutreten oder seinen Ertrag zu
+öffentlichen Zwecken, namentlich zugunsten der Einwohnergemeinde, zu verwenden. Geschieht dies nicht, so wird der Vermögensertrag nach seiner in den
+Reglementen umschriebenen Bestimmung verwendet.
 Art. 115
 4. Übertragung der Verwaltung an die Einwohnergemeinde
-1 Die Burgergemeinden können in ihrem Reglement die Besorgung ihrer Aufgaben der
+1
+Die Burgergemeinden können in ihrem Reglement die Besorgung ihrer Aufgaben der Einwohnergemeinde ganz oder teilweise übertragen, wenn diese zustimmt.
+2
 
-Einwohnergemeinde ganz oder teilweise übertragen, wenn diese zustimmt.
-2 Die Übertragung und die Zustimmung der Einwohnergemeinde können jederzeit widerrufen werden.
+Die Übertragung und die Zustimmung der Einwohnergemeinde können jederzeit widerrufen werden.
+
+170.11
+
+32
 
 Art. 116
 5. Vertretung nicht organisierter Burgerschaften
-1 Wo keine Burgergemeinde besteht, vertritt der Einwohnergemeinderat die Burgerschaft.
-2 Er besorgt die Verwaltung allfälligen Burgervermögens, das keiner burgerlichen Körperschaft gehört.
+1
+Wo keine Burgergemeinde besteht, vertritt der Einwohnergemeinderat die
+Burgerschaft.
+2
 
-3 Seine Beschlüsse über die Verwendung des Burgervermögens bedürfen zu ihrer Gültigkeit der
+Er besorgt die Verwaltung allfälligen Burgervermögens, das keiner burgerlichen Körperschaft gehört.
+3
 
-Genehmigung der zuständigen kantonalen Stelle. Deren Verfügung unterliegt der Beschwerde an die
-Justiz-, Gemeinde- und Kirchendirektion. [Fassung vom 10. 4. 2008]
+Seine Beschlüsse über die Verwendung des Burgervermögens bedürfen zu
+ihrer Gültigkeit der Genehmigung der zuständigen kantonalen Stelle. Deren
+Verfügung unterliegt der Beschwerde an die Justiz-, Gemeinde- und Kirchendirektion. *
 Art. 117
 Burgerliche Korporationen
-Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder Zünfte der Burgergemeinde
-Bern und die burgerlichen Nutzungskörperschaften anerkannt.
-3. Gemischte Gemeinden
+1
+Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder
+Zünfte der Burgergemeinde Bern und die burgerlichen Nutzungskörperschaften
+anerkannt.
+
+2.3 Gemischte Gemeinden
 Art. 118
 Begriff
-1 Die gemischten Gemeinden sind Vereinigungen der Einwohnergemeinden mit einer oder mehreren am
+1
+Die gemischten Gemeinden sind Vereinigungen der Einwohnergemeinden mit
+einer oder mehreren am Ort bestehenden Burgergemeinden.
+2
 
-Ort bestehenden Burgergemeinden.
-2 Neugründungen sind unzulässig.
-3 Eine Einwohnergemeinde und eine bestehende gemischte Gemeinde können sich zu einer gemischten
+Neugründungen sind unzulässig.
 
-Gemeinde zusammenschliessen. [Eingefügt am 23. 9. 2012]
+3
+
+Eine Einwohnergemeinde und eine bestehende gemischte Gemeinde können
+sich zu einer gemischten Gemeinde zusammenschliessen. *
 Art. 119
 Rechtliche Stellung
-1 Die gemischten Gemeinden treten an die Stelle der Einwohner- und der Burgergemeinde.
-2 Sie unterstehen denselben Vorschriften wie die Einwohnergemeinden, erfüllen die gleichen Aufgaben
+1
+Die gemischten Gemeinden treten an die Stelle der Einwohner- und der Burgergemeinde.
+2
 
-und besorgen zusätzlich die bestimmungsgemässe Verwaltung des burgerlichen Vermögens.
+Sie unterstehen denselben Vorschriften wie die Einwohnergemeinden, erfüllen die gleichen Aufgaben und besorgen zusätzlich die bestimmungsgemässe
+Verwaltung des burgerlichen Vermögens.
 Art. 120
 Vermögen
-1 In gemischten Gemeinden, die nach dem 1. Januar 1918 entstanden sind, ist das gesamte Vermögen
+1
+In gemischten Gemeinden, die nach dem 1. Januar 1918 entstanden sind, ist
+das gesamte Vermögen auf die gemischte Gemeinde übergegangen.
+2
 
-auf die gemischte Gemeinde übergegangen.
-2 Soweit das burgerliche Vermögen durch Stiftung, Ausscheidungsvertrag oder Reglement zu rein
+Soweit das burgerliche Vermögen durch Stiftung, Ausscheidungsvertrag oder
+Reglement zu rein burgerlichen Zwecken bestimmt ist, darf es nicht ohne Zustimmung der Burgerversammlung zu andern Zwecken verwendet werden.
 
-burgerlichen Zwecken bestimmt ist, darf es nicht ohne Zustimmung der Burgerversammlung zu andern
-Zwecken verwendet werden.
-3 Ist das burgerliche Vermögen in bereits vor dem 1. Januar 1918 bestehenden gemischten Gemeinden
+33
 
-nicht auf diese übergegangen, so bleibt es im Eigentum der Burgerschaft, solange diese nicht seine
-Übertragung an die gemischte Gemeinde beschliesst.
+170.11
+
+3
+
+Ist das burgerliche Vermögen in bereits vor dem 1. Januar 1918 bestehenden
+gemischten Gemeinden nicht auf diese übergegangen, so bleibt es im
+Eigentum der Burgerschaft, solange diese nicht seine Übertragung an die gemischte Gemeinde beschliesst.
 Art. 121
+
 Burgerversammlung
 1. Zusammensetzung
-1 Die Burgerversammlung der gemischten Gemeinde besteht aus den dort wohnhaften, in kantonalen
+1
+Die Burgerversammlung der gemischten Gemeinde besteht aus den dort
+wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Burgerinnen
+und Burgern.
+2
 
-Angelegenheiten stimmberechtigten Burgerinnen und Burgern.
-2 Die Burgerversammlung wählt ihr Präsidium und Vizepräsidium aus ihrer Mitte.
-
+Die Burgerversammlung wählt ihr Präsidium und Vizepräsidium aus ihrer Mitte.
 Art. 122
 2. Zuständigkeit
-1 Die Burgerversammlung beschliesst über
-
+1
+Die Burgerversammlung beschliesst über
 a
 
-die Aufnahme neuer nutzungsberechtigter Burgerinnen und Burger aus den das Bürgerrecht der
-gemischten Gemeinde besitzenden Personen,
-
+die Aufnahme neuer nutzungsberechtigter Burgerinnen und Burger aus
+den das Bürgerrecht der gemischten Gemeinde besitzenden Personen,
 b
-
-Rechtsgeschäfte betreffend das Eigentum und beschränkte dingliche Rechte am Vermögen der
-Burgerschaft und
-
+Rechtsgeschäfte betreffend das Eigentum und beschränkte dingliche
+Rechte am Vermögen der Burgerschaft und
 c
+Zustimmung zu Beschlüssen der Gemeindeversammlung oder des
+Gemeinderates nach Artikel 120 Absatz 2.
+2
+In Geschäften nach Absatz 1 Buchstabe b hat eine Vertreterin oder ein Vertreter des Gemeinderates in der Burgerversammlung beratende Stimme.
 
-Zustimmung zu Beschlüssen der Gemeindeversammlung oder des Gemeinderates nach Artikel
-120 Absatz 2.
-
-2 In Geschäften nach Absatz 1 Buchstabe b hat eine Vertreterin oder ein Vertreter des Gemeinderates in
-
-der Burgerversammlung beratende Stimme.
-4. Unterabteilungen
+2.4 Unterabteilungen
 Art. 123
 Begriff
-1 Unterabteilungen sind innerhalb einer Einwohnergemeinde oder einer gemischten Gemeinde
+1
+Unterabteilungen sind innerhalb einer Einwohnergemeinde oder einer gemischten Gemeinde bestehende öffentlich-rechtliche Gebietskörperschaften. *
+2
 
-bestehende öffentlich-rechtliche [Fassung vom 17. 6. 2007] Gebietskörperschaften.
-2 Sie sind im Organisationsreglement der Gesamtgemeinde als solche anerkannt und abgegrenzt.
-3 Das Organisationsreglement überträgt den Unterabteilungen bestimmte dauernde Gemeindeaufgaben
+Sie sind im Organisationsreglement der Gesamtgemeinde als solche anerkannt und abgegrenzt.
+3
 
-zur Erfüllung. Sie können weitere Aufgaben übernehmen, soweit die Gesamtgemeinden diese nicht selbst
-erfüllen.
-Art. 124
-Bildung
-Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist
-kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
+Das Organisationsreglement überträgt den Unterabteilungen bestimmte dauernde Gemeindeaufgaben zur Erfüllung. Sie können weitere Aufgaben übernehmen, soweit die Gesamtgemeinden diese nicht selbst erfüllen.
+Art. 124 * Bildung
+1
+Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist kantonal letztinstanzlich.
+
+170.11
+
+34
+
 Art. 125
 Aufhebung
-1 Unterabteilungen können jederzeit durch übereinstimmende Beschlüsse der Gesamtgemeinde und der
+1
+Unterabteilungen können jederzeit durch übereinstimmende Beschlüsse der
+Gesamtgemeinde und der Unterabteilungen aufgehoben werden.
+2
 
-Unterabteilungen aufgehoben werden.
-2 Auf Antrag des Gemeinderates oder der Verwaltungsbehörde der Unterabteilung hebt der Regierungsrat
+Auf Antrag des Gemeinderates oder der Verwaltungsbehörde der Unterabteilung hebt der Regierungsrat sie auf, wenn für ihre Beibehaltung keine genügenden Gründe mehr bestehen oder sie ihre Aufgabe nicht richtig erfüllen. Sein
+Beschluss ist kantonal letztinstanzlich. Die beteiligten Körperschaften sind vorher anzuhören. *
 
-sie auf, wenn für ihre Beibehaltung keine genügenden Gründe mehr bestehen oder sie ihre Aufgabe nicht
-richtig erfüllen. Sein Beschluss ist kantonal letztinstanzlich. Die beteiligten Körperschaften sind vorher
-anzuhören. [Fassung vom 10. 4. 2008]
-5. Kirchgemeinden und Gesamtkirchgemeinden
+2.5 Kirchgemeinden und Gesamtkirchgemeinden
 Art. 126
 Grundsatz
-1 Für die Kirchgemeinden gelten die Vorschriften dieses Gesetzes, soweit nicht die Gesetzgebung über
+1
+Für die Kirchgemeinden gelten die Vorschriften dieses Gesetzes, soweit nicht
+die Gesetzgebung über das Kirchenwesen abweichende Bestimmungen enthält.
+2
 
-das Kirchenwesen abweichende Bestimmungen enthält.
-2 Artikel 23 Absatz 1 Buchstabea ist auf Gesamtkirchengemeinden nicht anwendbar.
-
+Artikel 23 Absatz 1 Buchstabe a ist auf Gesamtkirchengemeinden nicht anwendbar.
 Art. 127
 Stimmrecht
-1 Das Stimmrecht richtet sich nach den Ordnungen der Landeskirchen.
-2 Soweit die Landeskirchen das Stimmrecht in ihren Angelegenheiten nicht regeln, gelten für die
+1
+Das Stimmrecht richtet sich nach den Ordnungen der Landeskirchen.
+2
 
-Kirchgemeinden die Vorschriften dieses Gesetzes.
+Soweit die Landeskirchen das Stimmrecht in ihren Angelegenheiten nicht regeln, gelten für die Kirchgemeinden die Vorschriften dieses Gesetzes.
 Art. 128
 Gesamtkirchgemeinden
-1 Die Gesamtkirchgemeinden ordnen in ihrem Organisationsreglement
-
+1
+Die Gesamtkirchgemeinden ordnen in ihrem Organisationsreglement
 a
-
-die Aufgaben,
-
 b
-
-den Beitritt und Austritt von Kirchgemeinden,
-
 c
-
-die Mitwirkungsrechte der einzelnen Kirchgemeinden,
-
 d
 
+die Aufgaben,
+den Beitritt und Austritt von Kirchgemeinden,
+die Mitwirkungsrechte der einzelnen Kirchgemeinden,
 die vermögensrechtlichen Folgen des Austritts.
+2
+Die Übernahme von Aufgaben, welche die einzelnen Kirchgemeinden bisher
+selber erfüllt haben, erfordert deren Zustimmung.
+3
 
-2 Die Übernahme von Aufgaben, welche die einzelnen Kirchgemeinden bisher selber erfüllt haben,
+Soweit die Gesamtkirchgemeinde keine andere Regelung vorsieht, kann eine
+Kirchgemeinde unter Beachtung einer Frist von mindestens sechs Jahren austreten, wenn dadurch die Erfüllung der Aufgaben der Gesamtkirchgemeinde
+nicht übermässig erschwert wird.
 
-erfordert deren Zustimmung.
-3 Soweit die Gesamtkirchgemeinde keine andere Regelung vorsieht, kann eine Kirchgemeinde unter
+35
 
-Beachtung einer Frist von mindestens sechs Jahren austreten, wenn dadurch die Erfüllung der Aufgaben
-der Gesamtkirchgemeinde nicht übermässig erschwert wird.
+170.11
 
-4 Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der
+4
 
-Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes
-bestimmt.
+Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes bestimmt.
 Art. 129
 Mittelbeschaffung, Haftung
-1 Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die
+1
+Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die Bestimmungen der Kirchengesetzgebung.
+2
 
-Bestimmungen der Kirchengesetzgebung.
-2 Für Schulden der Gesamtkirchgemeinde haftet sie allein.
-3 Löst sich eine Gesamtkirchgemeinde auf, haften die betroffenen Kirchgemeinden für den
+Für Schulden der Gesamtkirchgemeinde haftet sie allein.
 
-Schuldenüberschuss.
-6. Gemeindeverbände
+3
+
+Löst sich eine Gesamtkirchgemeinde auf, haften die betroffenen Kirchgemeinden für den Schuldenüberschuss.
+
+2.6 Gemeindeverbände
 Art. 130
 Begriff
-Gemeindeverbände sind aus zwei oder mehreren Gemeinden bestehende öffentlich-rechtliche [Fassung
-vom 17. 6. 2007] Körperschaften zur Erfüllung einer oder mehrerer Gemeinde- oder Regionalaufgaben.
+1
+Gemeindeverbände sind aus zwei oder mehreren Gemeinden bestehende öffentlich-rechtliche Körperschaften zur Erfüllung einer oder mehrerer Gemeindeoder Regionalaufgaben. *
 Art. 131
 Rechtliche Stellung
-1 Die Gemeindeverbände übernehmen im Umfang der ihnen übertragenen Aufgaben die Rechte und
+1
+Die Gemeindeverbände übernehmen im Umfang der ihnen übertragenen Aufgaben die Rechte und Pflichten der ihnen angeschlossenen Gemeinden.
+2
 
-Pflichten der ihnen angeschlossenen Gemeinden.
-2 Sie können für die übernommenen Aufgaben Gebühren oder Beiträge erheben.
-3 Sie dürfen keine Steuern erheben.
+Sie können für die übernommenen Aufgaben Gebühren oder Beiträge erheben.
+3
+
+Sie dürfen keine Steuern erheben.
 
 Art. 132
 Zuständigkeit
-1 Über die Bildung eines Gemeindeverbandes oder den Beitritt entscheiden die Stimmberechtigten, soweit
+1
+Über die Bildung eines Gemeindeverbandes oder den Beitritt entscheiden die
+Stimmberechtigten, soweit das Organisationsreglement der Gemeinde nichts
+anderes vorsieht.
+2
 
-das Organisationsreglement der Gemeinde nichts anderes vorsieht.
-2 Über die Auflösung eines Gemeindeverbandes entscheiden abschliessend die betroffenen Gemeinden.
-
+Über die Auflösung eines Gemeindeverbandes entscheiden abschliessend
+die betroffenen Gemeinden.
 Art. 133
 Organisation
-1 Notwendige Organe des Gemeindeverbandes sind eine Exekutive [Fassung vom 23. 6. 2004] und die
+1
+Notwendige Organe des Gemeindeverbandes sind eine Exekutive und die
+Stimmberechtigten der Verbandsgemeinden oder ein Verbandsparlament. Artikel 24 Absatz 3 ist nicht anwendbar. *
 
-Stimmberechtigten der Verbandsgemeinden oder ein Verbandsparlament. Artikel 24 Absatz 3 ist nicht
-anwendbar.
-2 Die Verbandsgemeinden bestimmen, wie sie ihre Stimmkraft im Verbandsparlament ausüben; sie regeln
+170.11
 
-die Stellvertretung.
-3 Die Verbandsgemeinden können ihre Vertreterinnen und Vertreter instruieren und ihnen verbindliche
+36
 
-Weisungen erteilen.
+2
+
+Die Verbandsgemeinden bestimmen, wie sie ihre Stimmkraft im Verbandsparlament ausüben; sie regeln die Stellvertretung.
+3
+
+Die Verbandsgemeinden können ihre Vertreterinnen und Vertreter instruieren
+und ihnen verbindliche Weisungen erteilen.
 Art. 134
 Organisationsreglement
-1 Die Gemeindeverbände erlassen ein Organisationsreglement.
-2 Das Organisationsreglement ordnet mindestens
+1
+Die Gemeindeverbände erlassen ein Organisationsreglement.
+2
 
 a
-
-die Aufgaben des Verbandes,
-
 b
-
-Beitritt, Austritt und Auflösung,
-
 c
-
-die Zuständigkeiten der Stimmberechtigten oder des sie vertretenden Organs,
-
 d
-
-die Mitwirkungsrechte der Stimmberechtigten und der angeschlossenen Gemeinden,
-
 e
-
-die Mittelbeschaffung und Kostenverteilung,
-
 f
-
-die Haftung nach dem Austritt und
-
 g
 
+Das Organisationsreglement ordnet mindestens
+die Aufgaben des Verbandes,
+Beitritt, Austritt und Auflösung,
+die Zuständigkeiten der Stimmberechtigten oder des sie vertretenden Organs,
+die Mitwirkungsrechte der Stimmberechtigten und der angeschlossenen
+Gemeinden,
+die Mittelbeschaffung und Kostenverteilung,
+die Haftung nach dem Austritt und
 die Information der Verbandsgemeinden.
 
 Art. 135
 Haftung bei Liquidation
-Bei der Liquidation eines Gemeindeverbandes haften die Verbandsgemeinden für die zur Zeit der
-Auflösung bestehenden Verbandsschulden solidarisch.
-7. Schwellenkorporationen
+1
+Bei der Liquidation eines Gemeindeverbandes haften die Verbandsgemeinden für die zur Zeit der Auflösung bestehenden Verbandsschulden solidarisch.
+
+2.7 Schwellenkorporationen
 Art. 136
-1 Schwellenkorporationen, welche für die Gemeinden die Wasserbaupflicht ganz oder teilweise erfüllen,
+1
+Schwellenkorporationen, welche für die Gemeinden die Wasserbaupflicht
+ganz oder teilweise erfüllen, unterstehen diesem Gesetz, soweit nicht die
+Wasserbaugesetzgebung abweichende Vorschriften enthält.
+2
 
-unterstehen diesem Gesetz, soweit nicht die Wasserbaugesetzgebung abweichende Vorschriften enthält.
-2 Die zuständige kantonale Stelle führt namentlich die Aufsicht über Organisation und Finanzverwaltung
+Die zuständige kantonale Stelle führt namentlich die Aufsicht über Organisation und Finanzverwaltung der Schwellenkorporationen.
 
-der Schwellenkorporationen.
-8. Regionalkonferenzen [Eingefügt am 17. 6. 2007]
-Art. 137 [Fassung vom 17. 6. 2007]
-Zweck, Aufgaben, Beschlüsse
-1 Regionalkonferenzen dienen der wirkungsvollen Erfüllung der Aufgaben der beteiligten Gemeinden.
-2 Sie nehmen die ihnen vom Kanton und von den Gemeinden übertragenen Aufgaben wahr.
-3 Die Beschlüsse der Regionalkonferenzen sind verbindlich.
-4 Die Regionalkonferenzen sind im Rahmen ihrer Zuständigkeiten autonom. [Eingefügt am 24. 3. 2010]
+2.8 Regionalkonferenzen *
+Art. 137 * Zweck, Aufgaben, Beschlüsse
+1
+Regionalkonferenzen dienen der wirkungsvollen Erfüllung der Aufgaben der
+beteiligten Gemeinden.
+2
 
-Art. 138 [Fassung vom 17. 6. 2007]
-Bildung und Auflösung
-1 Eine Regionalkonferenz entsteht durch Beschluss der Gemeinden und der Stimmberechtigten.
-2 Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung einer Regionalkonferenz
+Sie nehmen die ihnen vom Kanton und von den Gemeinden übertragenen
+Aufgaben wahr.
 
-an, wenn mehrere Gemeinden es verlangen. Er entscheidet kantonal letztinstanzlich [Fassung vom 10. 4.
-2008] über die Durchführung der Abstimmung.
-3 Über ihre Auflösung befindet die Regionalkonferenz in einer von ihr angeordneten regionalen
+37
 
-Volksabstimmung.
-4 Bildung und Auflösung einer Regionalkonferenz bedürfen der Zustimmung der Mehrheit der
+170.11
 
-Stimmenden und der Mehrheit der Gemeinden.
-5 Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung über die politischen
+3
 
-Rechte sinngemäss Anwendung. Stimmberechtigt sind die im betreffenden Gebiet wohnhaften, in
-kantonalen Angelegenheiten stimmberechtigten Personen.
-Art. 139 [Fassung vom 17. 6. 2007]
-Gebiet
-1 Der Regierungsrat legt durch Verordnung das jeweilige Gebiet der Regionalkonferenzen fest. Er hört die
+Die Beschlüsse der Regionalkonferenzen sind verbindlich.
 
-Gemeinden vorher an.
-2 Eine Regionalkonferenz umfasst alle Gemeinden des betreffenden Gebiets. Vorbehalten bleiben
+4
 
-abweichende Regelungen in der besonderen Gesetzgebung.
-3 Der Regierungsrat bezeichnet die Gemeinden, die gleichzeitig zwei benachbarten Regionalkonferenzen
+Die Regionalkonferenzen sind im Rahmen ihrer Zuständigkeiten autonom. *
 
-als Mitglied angehören können (Doppelmitgliedschaft).
-Art. 140 [Fassung vom 17. 6. 2007]
-Grenzüberschreitende Zusammenarbeit und Beizug Dritter
-1 Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden in den bernischen
+Art. 138 * Bildung und Auflösung
+1
+Eine Regionalkonferenz entsteht durch Beschluss der Gemeinden und der
+Stimmberechtigten.
+2
 
-Regionalkonferenzen und die Mitgliedschaft von bernischen Gemeinden in entsprechenden
-ausserkantonalen Organisationen durch Vertrag mit den betreffenden Kantonen.
+Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung
+einer Regionalkonferenz an, wenn mehrere Gemeinden es verlangen. Er entscheidet kantonal letztinstanzlich über die Durchführung der Abstimmung. *
+3
 
-2 Für die Behandlung von überregionalen Angelegenheiten können die Regionalkonferenzen die
+Über ihre Auflösung befindet die Regionalkonferenz in einer von ihr angeordneten regionalen Volksabstimmung.
+4
 
-benachbarten Regionalkonferenzen oder einzelne Nachbargemeinden beiziehen oder konsultieren. Die
-Beigezogenen oder Konsultierten haben kein Stimmrecht.
-Art. 141 [Fassung vom 17. 6. 2007]
+Bildung und Auflösung einer Regionalkonferenz bedürfen der Zustimmung der
+Mehrheit der Stimmenden und der Mehrheit der Gemeinden.
+5
+
+Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung
+über die politischen Rechte sinngemäss Anwendung. Stimmberechtigt sind die
+im betreffenden Gebiet wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Personen.
+Art. 139 * Gebiet
+1
+Der Regierungsrat legt durch Verordnung das jeweilige Gebiet der Regionalkonferenzen fest. Er hört die Gemeinden vorher an.
+2
+
+Eine Regionalkonferenz umfasst alle Gemeinden des betreffenden Gebiets.
+Vorbehalten bleiben abweichende Regelungen in der besonderen Gesetzgebung.
+3
+
+Der Regierungsrat bezeichnet die Gemeinden, die gleichzeitig zwei benachbarten Regionalkonferenzen als Mitglied angehören können (Doppelmitgliedschaft). *
+Art. 140 * Grenzüberschreitende Zusammenarbeit und Beizug Dritter
+1
+Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden
+in den bernischen Regionalkonferenzen und die Mitgliedschaft von bernischen
+Gemeinden in entsprechenden ausserkantonalen Organisationen durch Vertrag mit den betreffenden Kantonen.
+
+170.11
+
+38
+
+2
+
+Für die Behandlung von überregionalen Angelegenheiten können die Regionalkonferenzen die benachbarten Regionalkonferenzen oder einzelne Nachbargemeinden beiziehen oder konsultieren. Die Beigezogenen oder Konsultierten haben kein Stimmrecht.
+Art. 141 *
+
 Aufgaben
 1. Obligatorische Aufgaben
-1 Die Regionalkonferenzen nehmen nach Massgabe der besonderen Gesetzgebung insbesondere die
-
-folgenden obligatorischen Aufgaben wahr:
+1
+Die Regionalkonferenzen nehmen nach Massgabe der besonderen Gesetzgebung insbesondere die folgenden obligatorischen Aufgaben wahr:
 a
 
-die regionale Richt-, Gesamtverkehrs- und Siedlungsplanung sowie deren gegenseitige
-Abstimmung,
-
-b
-
-die regionale Kulturförderung,
-
+die regionale Richt-, Gesamtverkehrs- und Siedlungsplanung sowie deren
+gegenseitige Abstimmung,
+b * die regionale Kulturförderung,
 c
+die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die Regionalpolitik.
+d * die Energieberatung.
+2
+Durch Gesetz können den Regionalkonferenzen weitere obligatorische Aufgaben übertragen werden.
+Art. 142 * 2. Weitere Aufgaben
+1
+Die Gemeinden können den Regionalkonferenzen weitere Aufgaben aus ihrem Zuständigkeitsbereich übertragen.
+2
 
-die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die
-Regionalpolitik.
+Die Regionalkonferenzen regeln die Voraussetzungen für die Aufgabenübertragung, die Erfüllung dieser Aufgaben, den Beitritt weiterer Gemeinden sowie
+den Austritt von Gemeinden durch Reglement.
+3
 
-d
+Die Übertragung von Aufgaben durch die Gemeinden erfolgt mit deren Zustimmung zum entsprechenden Reglement. Sie verpflichtet ausschliesslich die
+zustimmenden Gemeinden.
+4
 
-die Energieberatung. [Eingefügt am 15. 5. 2011]
+Das Reglement bezeichnet die Gegenstände, die der fakultativen Volksabstimmung unterliegen.
+Art. 143 * Teilkonferenzen
+1
+Innerhalb einer Regionalkonferenz können Teilkonferenzen gebildet werden.
+2
 
-2 Durch Gesetz können den Regionalkonferenzen weitere obligatorische Aufgaben übertragen werden.
+Die besondere Gesetzgebung kann bestimmen, dass einer Teilkonferenz
+Gemeinden aus dem benachbarten Gebiet angehören (erweiterte Teilkonferenz).
 
-Art. 142 [Fassung vom 17. 6. 2007]
-2. Weitere Aufgaben
-1 Die Gemeinden können den Regionalkonferenzen weitere Aufgaben aus ihrem Zuständigkeitsbereich
+39
 
-übertragen.
-2 Die Regionalkonferenzen regeln die Voraussetzungen für die Aufgabenübertragung, die Erfüllung dieser
+170.11
 
-Aufgaben, den Beitritt weiterer Gemeinden sowie den Austritt von Gemeinden durch Reglement.
-3 Die Übertragung von Aufgaben durch die Gemeinden erfolgt mit deren Zustimmung zum
+3
 
-entsprechenden Reglement. Sie verpflichtet ausschliesslich die zustimmenden Gemeinden.
-4 Das Reglement bezeichnet die Gegenstände, die der fakultativen Volksabstimmung unterliegen.
+Sofern es die besondere Gesetzgebung vorsieht, können einer Teilkonferenz
+im Geschäftsreglement obligatorische Aufgaben zur Erfüllung zugewiesen werden.
+4
 
-Art. 143 [Eingefügt am 17. 6. 2007]
-Teilkonferenzen
-1 Innerhalb einer Regionalkonferenz können Teilkonferenzen gebildet werden.
-2 Die besondere Gesetzgebung kann bestimmen, dass einer Teilkonferenz Gemeinden aus dem
+Die Bildung einer Teilkonferenz zur Erfüllung von weiteren Aufgaben bedarf
+der Zustimmung der Regionalkonferenz. *
+5
 
-benachbarten Gebiet angehören (erweiterte Teilkonferenz).
-3 Sofern es die besondere Gesetzgebung vorsieht, können einer Teilkonferenz im Geschäftsreglement
+Einer Teilkonferenz gehören die Gemeinden an, die der Übertragung der
+betreffenden Aufgaben zugestimmt haben oder die zur Erfüllung der betreffenden obligatorischen Aufgaben verpflichtet sind.
+6
 
-obligatorische Aufgaben zur Erfüllung zugewiesen werden.
-4 Die Bildung einer Teilkonferenz zur Erfüllung von weiteren Aufgaben bedarf der Zustimmung der
-
-Regionalkonferenz. [Fassung vom 24. 3. 2010]
-5 Einer Teilkonferenz gehören die Gemeinden an, die der Übertragung der betreffenden Aufgaben
-
-zugestimmt haben oder die zur Erfüllung der betreffenden obligatorischen Aufgaben verpflichtet sind.
-[Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
-6 Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen sinngemäss. [Absätze 5 und
-
-6 entsprechen den bisherigen Absätzen 4 und 5]
-
-Art. 144 [Eingefügt am 17. 6. 2007]
-Organisation
-1 Die Organe einer Regionalkonferenz sind
-
+Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen
+sinngemäss.
+Art. 144 * Organisation
+1
+Die Organe einer Regionalkonferenz sind
 a
-
-die Stimmberechtigten,
-
 b
-
-die Gemeinden,
-
 c
-
-die Regionalversammlung,
-
 d
-
-die Geschäftsleitung,
-
 e
-
-die Geschäftsstelle,
-
 f
-
-das Kontrollorgan und
-
 g
 
+die Stimmberechtigten,
+die Gemeinden,
+die Regionalversammlung,
+die Geschäftsleitung,
+die Geschäftsstelle,
+das Kontrollorgan und
 die Kommissionen, soweit sie entscheidbefugt sind.
+2
+Die Regionalversammlung bezeichnet eine Präsidentin oder einen Präsidenten. Die übrigen Mitglieder der Geschäftsleitung werden aus der Mitte der Regionalversammlung bestellt.
+3
 
-2 Die Regionalversammlung bezeichnet eine Präsidentin oder einen Präsidenten. Die übrigen Mitglieder
+In der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden die Verhandlungen auf Deutsch (Mundart oder Standardsprache) und auf Französisch
+geführt und in die jeweils andere Sprache übersetzt. Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
+4
 
-der Geschäftsleitung werden aus der Mitte der Regionalversammlung bestellt.
-3 In der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden die Verhandlungen auf Deutsch
+Der Regierungsrat erlässt ein Geschäftsreglement durch Verordnung. Die Regionalkonferenzen können davon abweichende Regelungen erlassen, soweit
+die Verordnung dafür Raum lässt. Die Regelungen der Regionalkonferenzen
+unterliegen der Genehmigung durch die zuständige kantonale Stelle.
+5
 
-(Mundart oder Standardsprache) und auf Französisch geführt und in die jeweils andere Sprache übersetzt.
-Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
-4 Der Regierungsrat erlässt ein Geschäftsreglement durch Verordnung. Die Regionalkonferenzen können
+Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den
+amtlichen Anzeigern veröffentlicht. *
 
-davon abweichende Regelungen erlassen, soweit die Verordnung dafür Raum lässt. Die Regelungen der
-Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale Stelle.
-5 Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den amtlichen Anzeigern
+170.11
 
-veröffentlicht. [Eingefügt am 24. 3. 2010]
-Art. 145 [Eingefügt am 17. 6. 2007]
+40
+
+Art. 145 *
+
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
-1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
+1
+In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und
+die Gemeinderatspräsidenten Einsitz. Im Verhinderungsfall werden sie durch
+ein anderes dafür auf Dauer bezeichnetes Mitglied des Gemeinderats vertreten.
+2
 
-Gemeinderatspräsidenten Einsitz. Im Verhinderungsfall werden sie durch ein anderes dafür auf Dauer
-bezeichnetes Mitglied des Gemeinderats vertreten.
-2 Der Gemeinderat kann der Gemeindevertreterin oder dem Gemeindevertreter in der
-
-Regionalversammlung verbindliche Weisungen erteilen.
-Art. 146 [Eingefügt am 17. 6. 2007]
-2. Zuständigkeiten
-1 Die Regionalversammlung ist abschliessend zuständig für
-
+Der Gemeinderat kann der Gemeindevertreterin oder dem Gemeindevertreter
+in der Regionalversammlung verbindliche Weisungen erteilen.
+Art. 146 * 2. Zuständigkeiten
+1
+Die Regionalversammlung ist abschliessend zuständig für
 a
-
-die in der besonderen Gesetzgebung bezeichneten Gegenstände,
-
 b
 
+die in der besonderen Gesetzgebung bezeichneten Gegenstände,
 die Genehmigung des Voranschlags, der Jahresrechnung und der Verpflichtungskredite,
-
 c
-
 die Wahl der Geschäftsleitung, der Kommissionen und des Kontrollorgans,
-
 d
+die Einsetzung der Geschäftsstelle, sofern das Geschäftsreglement keine
+abweichende Regelung enthält.
+2
+Sie verabschiedet zuhanden der Gemeinden die Reglemente zur Übertragung von weiteren Aufgaben an die Regionalkonferenz oder an eine Teilkonferenz. *
+3
 
-die Einsetzung der Geschäftsstelle, sofern das Geschäftsreglement keine abweichende
-Regelung enthält.
-
-2 Sie verabschiedet zuhanden der Gemeinden die Reglemente zur Übertragung von weiteren Aufgaben
-
-an die Regionalkonferenz oder an eine Teilkonferenz. [Fassung vom 24. 3. 2010]
-3 Sie ist unter Vorbehalt der fakultativen Volksabstimmung (Art. 150) zuständig für [Absatz 3 Fassung vom
-
-24. 3. 2010]
-
+Sie ist unter Vorbehalt der fakultativen Volksabstimmung (Art. 150) zuständig
+für
 a
-
-die in der besonderen Gesetzgebung bezeichneten Gegenstände,
-
 b
 
-die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der
-Regionalkonferenz, sofern die betreffenden Reglemente diese Zuständigkeit nicht der
-obligatorischen Abstimmung unterstellen,
-
+die in der besonderen Gesetzgebung bezeichneten Gegenstände,
+die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der Regionalkonferenz, sofern die betreffenden Reglemente
+diese Zuständigkeit nicht der obligatorischen Abstimmung unterstellen,
 c
+den Erlass, die Änderung und die Aufhebung des Geschäftsreglements
+(Art. 144 Abs. 4) und
+d * den Erlass, die Änderung und die Aufhebung der übrigen Reglemente.
+4
+Sie kann die Geschäftsleitung und die Kommissionen zum Erlass von Verordnungen ermächtigen. *
+5
 
-den Erlass, die Änderung und die Aufhebung des Geschäftsreglements (Art. 144 Abs. 4) und
+Die Regionalversammlung beschliesst, soweit nach den Vorschriften des
+Bundes, des Kantons oder der Regionalkonferenz nicht ein anderes Organ zuständig ist.
 
-d
+41
 
-den Erlass, die Änderung und die Aufhebung der übrigen Reglemente.
+170.11
 
-4 Sie kann die Geschäftsleitung und die Kommissionen zum Erlass von Verordnungen ermächtigen.
+Art. 147 * Kommissionen
+1
+Die Regionalversammlung kann Kommissionen einsetzen.
+2
 
-[Fassung vom 24. 3. 2010]
-5 Die Regionalversammlung beschliesst, soweit nach den Vorschriften des Bundes, des Kantons oder der
+Sie bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung
+der Kommissionen. Vorbehalten bleiben die Bestimmungen der besonderen
+Gesetzgebung.
+3
 
-Regionalkonferenz nicht ein anderes Organ zuständig ist. [Absatz 5 entspricht dem bisherigen Absatz 3]
-Art. 147 [Eingefügt am 17. 6. 2007]
-Kommissionen
-1 Die Regionalversammlung kann Kommissionen einsetzen.
-2 Sie bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung der Kommissionen.
+Die Mitgliedschaft von Gemeindevertreterinnen und Gemeindevertretern in
+Kommissionen endet, wenn die betroffenen Personen aus ihren Funktionen in
+der vertretenen Gemeinde ausscheiden oder ihren Wohnsitz in eine andere
+Gemeinde ausserhalb der Regionalkonferenz verlegen. *
+4
 
-Vorbehalten bleiben die Bestimmungen der besonderen Gesetzgebung.
+Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grundlage im Geschäftsreglement.
+5
 
-3 Die Mitgliedschaft von Gemeindevertreterinnen und Gemeindevertretern in Kommissionen endet, wenn
+Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen
+und Dritte (Vertretungen des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein Stimmrecht.
+Art. 148 * Beschlussfassung und Stimmkraft
+1
+Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
+2
 
-die betroffenen Personen aus ihren Funktionen in der vertretenen Gemeinde ausscheiden oder ihren
-Wohnsitz in eine andere Gemeinde ausserhalb der Regionalkonferenz verlegen. [Fassung vom 24. 3. 2010]
-4 Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grundlage im
+Bei Abstimmungen entscheidet die Mehrheit der vertretenen Stimmen. Vorbehalten bleibt Absatz 4. Das Verfahren bei Wahlen wird im Geschäftsreglement
+geregelt.
+3
 
-Geschäftsreglement. [Absätze 4und 5 entsprechen den bisherigen Absätzen 3 und 4]
-5 Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen und Dritte (Vertretungen
-
-des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein
-Stimmrecht. [Absätze 4und 5 entsprechen den bisherigen Absätzen 3 und 4]
-Art. 148 [Eingefügt am 17. 6. 2007]
-Beschlussfassung und Stimmkraft
-1 Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
-2 Bei Abstimmungen entscheidet die Mehrheit der vertretenen Stimmen. Vorbehalten bleibt Absatz 4. Das
-
-Verfahren bei Wahlen wird im Geschäftsreglement geregelt.
-3 Die Stimmkraft der Gemeinden bei Wahlen und Abstimmungen wird wie folgt festgelegt:
-
-Gemeindegrösse (Anzahl Einwohnerinnen und
-Einwohner)
+Die Stimmkraft der Gemeinden bei Wahlen und Abstimmungen wird wie folgt
+festgelegt:
+Gemeindegrösse (Anzahl Einwohnerinnen
+und Einwohner)
 
 Stimmkraft
 
@@ -1999,353 +2220,2044 @@ bis 1000 Einwohnerinnen und Einwohner
 
 1 Stimme
 
-pro weitere 3000 Einwohnerinnen und Einwohner 1 Stimme
-oder einen Bruchteil davon zusätzlich
-4 Die für die Berechnung der Stimmkraft massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 des
+pro weitere 3000 Einwohnerinnen und
+Einwohner oder einen Bruchteil davon zusätzlich
 
-Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG 631.1] ermittelt.
-[Fassung vom 24. 3. 2010]
-5 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
+1 Stimme
 
-Jura bernois gilt Folgendes: [Absatz 5 entspricht dem bisherigen Absatz 4]
+4
+
+Die für die Berechnung der Stimmkraft massgebliche Einwohnerzahl wird
+nach den Artikeln 7 und 9 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1) ermittelt. *
+
+1)
+
+BSG 631.1
+
+170.11
+
+42
+
+5
+
+Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois gilt Folgendes:
 a
-
-Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten, die den Berner Jura
-hauptsächlich betreffen, nicht die Mehrheit der abgegebenen Stimmen der Gemeinden des
-Berner Juras auf sich, kann verlangt werden, dass eine andere Lösung zur Abstimmung gebracht
-wird.
 
 b
-
-Um von diesem Mitwirkungsrecht Gebrauch zu machen, müssen mindestens zehn Gemeinden
-des Berner Juras vor der Abstimmung eine gesonderte Auszählung der Stimmen verlangen.
-
 c
 
-Bei der erneuten Abstimmung entscheidet die Mehrheit der vertretenen Stimmen.
+Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten,
+die den Berner Jura hauptsächlich betreffen, nicht die Mehrheit der abgegebenen Stimmen der Gemeinden des Berner Juras auf sich, kann verlangt werden, dass eine andere Lösung zur Abstimmung gebracht wird.
+Um von diesem Mitwirkungsrecht Gebrauch zu machen, müssen mindestens zehn Gemeinden des Berner Juras vor der Abstimmung eine geson derte Auszählung der Stimmen verlangen.
+Bei der erneuten Abstimmung entscheidet die Mehrheit der vertretenen
+Stimmen.
 
-Art. 149 [Eingefügt am 17. 6. 2007]
-Regionale Volksabstimmung
-1 Gegenstand einer regionalen Volksabstimmung sind
-
+Art. 149 * Regionale Volksabstimmung
+1
+Gegenstand einer regionalen Volksabstimmung sind
 a
+b
+c
 
 die Bildung und die Auflösung einer Regionalkonferenz,
-
-b
-
 Referendumsbegehren und
-
-c
-
 Initiativen.
-
-2 Bei Abstimmungen nach Absatz 1 entscheidet die Mehrheit der Stimmenden und die Mehrheit der
-
-beteiligten Gemeinden.
-Art. 150 [Eingefügt am 17. 6. 2007]
-Volksreferendum und Behördenreferendum
-1 Zwei Prozent der Stimmberechtigten oder zehn Prozent der Gemeinden im betreffenden Gebiet können
-
-innert 90 Tagen seit der Bekanntmachung eine regionale Abstimmung verlangen zu einem Beschluss der
-Regionalversammlung über
+2
+Bei Abstimmungen nach Absatz 1 entscheidet die Mehrheit der Stimmenden
+und die Mehrheit der beteiligten Gemeinden.
+Art. 150 * Volksreferendum und Behördenreferendum
+1
+Zwei Prozent der Stimmberechtigten oder zehn Prozent der Gemeinden im
+betreffenden Gebiet können innert 90 Tagen seit der Bekanntmachung eine regionale Abstimmung verlangen zu einem Beschluss der Regionalversammlung
+über
 a
+b
 
 die in der besonderen Gesetzgebung bezeichneten Gegenstände,
-
-b
-
-die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der
-Regionalkonferenz und
-
+die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der Regionalkonferenz und
 c
-
 den Erlass und die Änderung des Geschäftsreglements.
-
-2 Soweit die Gemeinden die Zuständigkeit für Behördenreferenden nicht anders regeln, ist der
-
-Gemeinderat zuständig.
-Art. 151 [Eingefügt am 17. 6. 2007]
-Volksinitiative und Behördeninitiative
-1 Fünf Prozent der Stimmberechtigten oder zwanzig Prozent der Gemeinden können mit einer Initiative
-
-verlangen
+2
+Soweit die Gemeinden die Zuständigkeit für Behördenreferenden nicht anders
+regeln, ist der Gemeinderat zuständig.
+Art. 151 * Volksinitiative und Behördeninitiative
+1
+Fünf Prozent der Stimmberechtigten oder zwanzig Prozent der Gemeinden
+können mit einer Initiative verlangen
 a
 
-den Beschluss über einen in der besonderen Gesetzgebung bezeichneten Gegenstand,
+den Beschluss über einen in der besonderen Gesetzgebung bezeichneten
+Gegenstand,
+
+43
+
+170.11
 
 b
 
-den Erlass, die Änderung und die Aufhebung eines Reglements zur Erfüllung von weiteren
-Aufgaben,
-
+den Erlass, die Änderung und die Aufhebung eines Reglements zur Erfüllung von weiteren Aufgaben,
 c
-
 den Erlass und die Änderung des Geschäftsreglements und
-
 d
-
 die Auflösung der Regionalkonferenz.
+2
+Soweit die Gemeinden die Zuständigkeit für Behördeninitiativen nicht anders
+regeln, ist der Gemeinderat zuständig.
+3
 
-2 Soweit die Gemeinden die Zuständigkeit für Behördeninitiativen nicht anders regeln, ist der Gemeinderat
+Initiativen können die Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs haben, dürfen nicht mehr als einen Gegenstand betreffen und
+müssen eine vorbehaltslose Rückzugsklausel sowie die Namen der Rückzugsberechtigten enthalten.
+4
 
-zuständig.
-3 Initiativen können die Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs haben,
+Initiativen sind innert sechs Monaten ab Beginn der Unterschriftensammlung
+bei der Geschäftsstelle einzureichen.
+5
 
-dürfen nicht mehr als einen Gegenstand betreffen und müssen eine vorbehaltslose Rückzugsklausel
-sowie die Namen der Rückzugsberechtigten enthalten.
-4 Initiativen sind innert sechs Monaten ab Beginn der Unterschriftensammlung bei der Geschäftsstelle
+Die Geschäftsleitung erklärt rechtswidrige oder undurchführbare Initiativen
+nach Anhörung des Initiativkomitees ungültig.
+6
 
-einzureichen.
-5 Die Geschäftsleitung erklärt rechtswidrige oder undurchführbare Initiativen nach Anhörung des
+Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die
+Auflösung einer Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
+Art. 152 * Gemeinsame Bestimmung
+1
+Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie kann eine Abstimmungsempfehlung zuhanden der
+Stimmberechtigten abgeben.
+2
 
-Initiativkomitees ungültig.
-6 Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die Auflösung einer
+Zu Referendumsbegehren und Initiativen ordnet die Geschäftsleitung innert
+sechs Monaten seit der Einreichung eine regionale Volksabstimmung an.
+Stimmberechtigt sind die im Gebiet der Regionalkonferenz wohnhaften, in
+kantonalen Angelegenheiten stimmberechtigten Personen.
+3
 
-Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
-Art. 152 [Eingefügt am 17. 6. 2007]
-Gemeinsame Bestimmung
-1 Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie
+Referendumsbegehren und Initiativen bedürfen zu ihrer Annahme der Zustimmung der Mehrheit der Stimmenden und der Mehrheit der Gemeinden.
+4
 
-kann eine Abstimmungsempfehlung zuhanden der Stimmberechtigten abgeben.
-2 Zu Referendumsbegehren und Initiativen ordnet die Geschäftsleitung innert sechs Monaten seit der
+Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung
+über die politischen Rechte sinngemäss Anwendung.
+Art. 153 * Geschäftsbericht, Informations- und Konsultationsrechte
+1
+Die Regionalkonferenzen legen in Geschäftsberichten jährlich Rechenschaft
+ab über ihre Tätigkeiten. Wo Gemeindeparlamente bestehen, werden ihnen die
+Geschäftsberichte direkt unterbreitet.
 
-Einreichung eine regionale Volksabstimmung an. Stimmberechtigt sind die im Gebiet der
-Regionalkonferenz wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Personen.
-3 Referendumsbegehren und Initiativen bedürfen zu ihrer Annahme der Zustimmung der Mehrheit der
+170.11
 
-Stimmenden und der Mehrheit der Gemeinden.
-4 Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung über die politischen
+44
 
-Rechte sinngemäss Anwendung.
-Art. 153 [Eingefügt am 17. 6. 2007]
-Geschäftsbericht, Informations- und Konsultationsrechte
-1 Die Regionalkonferenzen legen in Geschäftsberichten jährlich Rechenschaft ab über ihre Tätigkeiten.
+2
 
-Wo Gemeindeparlamente bestehen, werden ihnen die Geschäftsberichte direkt unterbreitet.
-2 Die Regionalkonferenzen orientieren die Öffentlichkeit regelmässig über ihre Tätigkeiten und informieren
+Die Regionalkonferenzen orientieren die Öffentlichkeit regelmässig über ihre
+Tätigkeiten und informieren frühzeitig und umfassend über geplante Vorhaben
+von regionaler Bedeutung.
+3
 
-frühzeitig und umfassend über geplante Vorhaben von regionaler Bedeutung.
-3 Zu wichtigen Vorhaben konsultieren sie vorgängig die zuständigen kantonalen Stellen, die Gemeinden
+Zu wichtigen Vorhaben konsultieren sie vorgängig die zuständigen kantonalen
+Stellen, die Gemeinden und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien und bei Bedarf die weiteren
+interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese ebenfalls konsultiert.
+Art. 154 * Finanzhaushalt
+1
+Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die
+Gemeinden geltenden Bestimmungen. Die Bildung eines Bilanzüberschusses
+ist zulässig. *
+2
 
-und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien
-und bei Bedarf die weiteren interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese
-ebenfalls konsultiert.
-Art. 154 [Eingefügt am 17. 6. 2007]
-Finanzhaushalt
-1 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die Gemeinden geltenden
+Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
 
-Bestimmungen. Die Bildung eines Bilanzüberschusses ist zulässig. [Fassung vom 28. 3. 2012]
+3
 
-2 Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
-3 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan. Artikel 37 Absatz 2 gilt
+Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan. Artikel
+37 Absatz 2 gilt sinngemäss. *
+Art. 155 * Finanzierung, Kostenverteilung
+1
+Die mit der Geschäftsführung einer Regionalkonferenz zusammenhängenden
+Verwaltungskosten werden auf die Gemeinden nach Massgabe ihrer
+Einwohnerzahl verteilt.
+2
 
-sinngemäss. [Fassung vom 24. 3. 2010]
-Art. 155 [Eingefügt am 17. 6. 2007]
-Finanzierung, Kostenverteilung
-1 Die mit der Geschäftsführung einer Regionalkonferenz zusammenhängenden Verwaltungskosten
+Die massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 FILAG ermittelt. *
+3
 
-werden auf die Gemeinden nach Massgabe ihrer Einwohnerzahl verteilt.
-2 Die massgebliche Einwohnerzahl wird nach den Artikeln 7 und 9 FILAG ermittelt. [Fassung vom 24. 3.
+Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der
+Regionalkonferenzen in Form von Grundbeiträgen und zusätzlichen Pro-KopfBeiträgen. Die Übersetzungskosten der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
+4
 
-2010]
-3 Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der Regionalkonferenzen in
+Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung
+von Staatsbeiträgen an Vorhaben im Bereich der obligatorischen Aufgaben.
+5
 
-Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
-Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
-4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
+Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der
+von den Gemeinden übertragenen weiteren Aufgaben fest.
 
-Vorhaben im Bereich der obligatorischen Aufgaben.
-5 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der von den Gemeinden
+45
 
-übertragenen weiteren Aufgaben fest.
-Art. 156
-Rechtspflege
-Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer
-Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG
-155.21] Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
-Art. 157 [Eingefügt am 17. 6. 2007]
-Haftung
-1 Für Verbindlichkeiten der Regionalkonferenz haftet deren Vermögen. Die vermögensrechtliche
+170.11
 
-Verantwortlichkeit richtet sich nach Artikel 84.
-2 Bei der Auflösung einer Regionalkonferenz haften die ihr angehörenden Gemeinden für die zur Zeit der
+Art. 156 * Rechtspflege
+1
+Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1) Beschwerde geführt werden.
+Art. 157 * Haftung
+1
+Für Verbindlichkeiten der Regionalkonferenz haftet deren Vermögen. Die vermögensrechtliche Verantwortlichkeit richtet sich nach Artikel 84.
+2
 
-Auflösung bestehenden Schulden solidarisch.
-3 Die Liquidation obliegt der Geschäftsleitung.
-4 Ein Vermögens- oder Schuldenüberschuss wird den Gemeinden im Verhältnis ihrer Beiträge (Art. 155
+Bei der Auflösung einer Regionalkonferenz haften die ihr angehörenden
+Gemeinden für die zur Zeit der Auflösung bestehenden Schulden solidarisch.
+3
 
-Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
-Art. 158 [Eingefügt am 17. 6. 2007]
-Aufsicht
-1 Die Regionalkonferenzen unterstehen der kantonalen Aufsicht.
-2 Die kantonale Aufsicht über die Regionalkonferenzen nimmt die Regierungsstatthalterin oder der
+Die Liquidation obliegt der Geschäftsleitung.
 
-Regierungstatthalter desjenigen Verwaltungskreises wahr, in dem das Einwohnerschwergewicht liegt.
-Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit beauftragen. [Fassung
-vom 10. 4. 2008]
-3 Die Artikel 85 ff. gelten sinngemäss.
+4
 
-Art. 158a [Eingefügt am 24. 3. 2010]
-Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regionalkonferenzen sinngemäss
-Anwendung.
-9. Übergangs- und Schlussbestimmungen [Titel Fassung vom 17. 6. 2007]
-Art. 159 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+Ein Vermögens- oder Schuldenüberschuss wird den Gemeinden im Verhältnis
+ihrer Beiträge (Art. 155 Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
+Art. 158 * Aufsicht
+1
+Die Regionalkonferenzen unterstehen der kantonalen Aufsicht.
+2
+
+Die kantonale Aufsicht über die Regionalkonferenzen nimmt die Regierungsstatthalterin oder der Regierungstatthalter desjenigen Verwaltungskreises wahr,
+in dem das Einwohnerschwergewicht liegt. Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit beauftragen. *
+3
+
+Die Artikel 85 ff. gelten sinngemäss.
+
+Art. 158a *
+1
+Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regionalkonferenzen sinngemäss Anwendung.
+
+2.9 Übergangs- und Schlussbestimmungen *
+Art. 159
 Finanzhaushaltsgleichgewicht
-1 Die Frist zur Abtragung [Fassung vom 28. 3. 2012] des Bilanzfehlbetrages gemäss Artikel 74 beginnt mit
+1
+Die Frist zur Abtragung des Bilanzfehlbetrages gemäss Artikel 74 beginnt mit
+dem Inkrafttreten dieses Gesetzes. *
+2
 
-dem Inkrafttreten dieses Gesetzes.
-2 Für Gemeinden, die bei Inkrafttreten dieses Gesetzes bereits einen Bilanzfehlbetrag aufweisen, legt der
+Für Gemeinden, die bei Inkrafttreten dieses Gesetzes bereits einen Bilanzfehlbetrag aufweisen, legt der Regierungsrat zusammen mit der betroffenen
+Gemeinde innerhalb eines Jahres einen verbindlichen Sanierungsplan fest.
+1)
 
-Regierungsrat zusammen mit der betroffenen Gemeinde innerhalb eines Jahres einen verbindlichen
-Sanierungsplan fest.
-Art. 160 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+BSG 155.21
+
+170.11
+
+46
+
+Art. 160
 Anpassung von Gemeindevorschriften
-1 Die Gemeinden passen ihre Vorschriften innert fünf Jahren diesem Gesetz an.
-2 Die Regelung betreffend die Unzulässigkeit der Einschränkung der Wählbarkeit durch
+1
+Die Gemeinden passen ihre Vorschriften innert fünf Jahren diesem Gesetz
+an.
+2
 
-Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. Für Gemeinderatsmandate
-im Hauptamt oder im Nebenamt mit einer vergleichbaren Belastung besteht jedoch eine Übergangsfrist
-von drei Jahren zur Anpassung der Vorschriften. [Eingefügt am 23. 6. 2004]
-Art. 161 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+Die Regelung betreffend die Unzulässigkeit der Einschränkung der Wählbarkeit durch Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. Für Gemeinderatsmandate im Hauptamt oder im Nebenamt mit einer vergleichbaren Belastung besteht jedoch eine Übergangsfrist von drei
+Jahren zur Anpassung der Vorschriften. *
+Art. 161
 Vorschriften des Regierungsrates
-1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
-2 Er erlässt namentlich Vorschriften über
+1
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
+2
+
+Er erlässt namentlich Vorschriften über
 
 a
-
-die Bildung, Aufhebung und Gebietsveränderung von Gemeinden,
-
 b
-
-das Verfahren beim Minderheitenschutz
-
 c
-
-den Finanzhaushalt der Gemeinden,
-
 d
-
-die Gemeindeaufsicht und die Zusammenarbeit unter den Gemeinden,
-
 e
-
-die Veröffentlichung der Gemeindeerlasse,
-
 f
-
-das Verfahren der Busseneröffnung in den Gemeinden,
-
 g
 
-Zuständigkeiten und Besonderheiten von Gemeindeverbindungen, die aus Gemeinden mehrerer
-Kantone bestehen,
-
-h
-
-... [Aufgehoben am 31. 3. 2009]
-
-3 Er kann die Rechtsetzungsbefugnis gemäss Absatz 2 Buchstabe c ganz oder teilweise an die Justiz-,
-
-Gemeinde- und Kirchendirektion übertragen. [Eingefügt am 23. 6. 2004]
-Art. 162 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+die Bildung, Aufhebung und Gebietsveränderung von Gemeinden,
+das Verfahren beim Minderheitenschutz
+den Finanzhaushalt der Gemeinden,
+die Gemeindeaufsicht und die Zusammenarbeit unter den Gemeinden,
+die Veröffentlichung der Gemeindeerlasse,
+das Verfahren der Busseneröffnung in den Gemeinden,
+Zuständigkeiten und Besonderheiten von Gemeindeverbindungen, die
+aus Gemeinden mehrerer Kantone bestehen,
+h* …
+3
+Er kann die Rechtsetzungsbefugnis gemäss Absatz 2 Buchstabe c ganz oder
+teilweise an die Justiz-, Gemeinde- und Kirchendirektion übertragen. *
+Art. 162
 Änderung von Erlassen
+1
 Folgende Erlasse werden geändert:
-1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1]
-2. Volksschulgesetz vom 19. März 1992 [BSG 432.210]
-3. Gesetz vom 16. November 1989 zur Reinhaltung der Luft [BSG 823.1]
-4. Gesetz vom 9. September 1975 über die Erhaltung von Wohnraum [nicht mehr gültig; BAG 10–73]
-5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
-Hinterlassenenversicherung [BSG 841.11]
-6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELGK) [Aufgehoben durch EinführungsG vom 27. 11. 2008 zum
-Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG
-841.31]
+1.
+2.
+3.
+4.
 
-7. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
-8. Gesetz vom 17. April 1966 über die Vorführung von Filmen [Aufgehoben durch BAG 03–121]
-9. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)
-[BSG 107.1]
+1)
+2)
+3)
+4)
 
-Art. 163 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+Gesetz vom 5. Mai 1980 über die politischen Rechte 1)
+Volksschulgesetz vom 19. März 19922)
+Gesetz vom 16. November 1989 zur Reinhaltung der Luft3)
+Gesetz vom 9. September 1975 über die Erhaltung von WohnraumGesetz
+vom 9. September 1975 über die Erhaltung von Wohnraum4)
+
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+BSG 432.210
+BSG 823.1
+nicht mehr gültig; BAG 10–73
+
+47
+
+170.11
+
+5.
+
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung5)
+Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK) 2)
+Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 3)
+Gesetz vom 17. April 1966 über die Vorführung von Filmen 4)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)5)
+
+6.
+7.
+8.
+9.
+
+Art. 163
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-
 a
-
-Gemeindegesetz vom 20. Mai 1973,
-
 b
-
-Gesetz vom 13. Dezember 1990 über den Finanzhaushalt der Gemeinden,
-
 c
-
-Gesetz vom 10. Oktober 1853 über die gerichtliche Ausmittlung und Festsetzung des Zweckes
-der Gemeindegüter,
-
 d
-
-Dekret vom 16. Februar 1977 über den Zusammenschluss kleiner Gemeinden,
-
 e
-
-Dekret vom 12. September 1985 über den Minderheitenschutz,
-
 f
 
-Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den Gemeinden.
+Gemeindegesetz vom 20. Mai 1973,
+Gesetz vom 13. Dezember 1990 über den Finanzhaushalt der Gemeinden,
+Gesetz vom 10. Oktober 1853 über die gerichtliche Ausmittlung und Festsetzung des Zweckes der Gemeindegüter,
+Dekret vom 16. Februar 1977 über den Zusammenschluss kleiner
+Gemeinden,
+Dekret vom 12. September 1985 über den Minderheitenschutz,
+Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den
+Gemeinden.
 
-Art. 164 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+Art. 164
 Inkrafttreten
+1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 Bern, 16. März 1998
+
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
+
 RRB Nr. 1972 vom 2. September 1998
 Inkraftsetzung auf den 1. Januar 1999
-Anhang
-16.3.1998 G
-BAG 98–57, in Kraft am 1. 1. 1999
-Änderungen
-23.6.2004 G
-BAG 05–14, in Kraft am 1. 5. 2005
-16.9.2004 G
-Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
-8.9.2005 G
-BAG 06–39, in Kraft am 1. 1. 2007
-28.3.2006 G
-über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2010
-17.6.2007 G
-BAG 07–103, in Kraft am 1. 1. 2008 bzw. am 1. 7. 2008
-RRB Nr. 1764 vom 24. Oktober 2007:
-2. Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a des kantonalen Gesetzes vom 16. Juni 1997
-über Investitionshilfen für Berggebiete (KIHG; BSG 902.1) werden zu einem späteren Zeitpunkt
-mit separatem Regierungsratsbeschluss in Kraft gesetzt.
-3. Der Regierungsrat kann Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a KIHG für eine
-bestimmte Regionalkonferenz schon zu einem früheren Zeitpunkt mit separatem
-Regierungsratsbeschluss für anwendbar erklären.
-RRB Nr. 1214 vom 2. Juli 2008:
-Artikel 141 Absatz 1 Buchstabe c tritt am 1. Juli 2008 in Kraft.
-10.4.2008 G
-über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
-28.1.2009 G
-Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
-31.3.2009 G
-über die politischen Rechte, BAG 09–111 (II.), in Kraft am 1. 1. 2010
-31.3.2009 G
+5)
+2)
 
-über die Archivierung, BAG 09–146 (Art. 28), in Kraft am 1. 1. 2010
-11.6.2009 G
-über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
-am 1. 1. 2011
-24.3.2010 G
-BAG 10–75, in Kraft am 1. 11. 2010
-15.5.2011 G
-Kantonales Energiegesetz, BAG 11–91 (Art. 73), in Kraft am 1. 1. 2012
-28.3.2012 G
-BAG 12 –67, in Kraft am 1. 1. 2013
-23.9.2012 G
-BAG 12 –83, in Kraft am 1. 1. 2013
+3)
+4)
+5)
+
+BSG 841.11
+Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
+BSG 555.1
+Aufgehoben durch BAG 03–121
+BSG 107.1
+
+170.11
+
+48
+
+Änderungstabelle - nach Beschluss
+Beschluss
+16.03.1998
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+16.09.2004
+08.09.2005
+08.09.2005
+08.09.2005
+28.03.2006
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+
+Inkrafttreten
+01.01.1999
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Element
+Erlass
+Art. 4 Abs. 2
+Art. 10 Abs. 2, d
+Art. 10 Abs. 2, e
+Art. 10 Abs. 2, f
+Art. 26 Abs. 2
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 78 Abs. 2
+Art. 133 Abs. 1
+Art. 138 Abs. 2
+Art. 139 Abs. 3
+Art. 160 Abs. 2
+Art. 161 Abs. 3
+Art. 81 Abs. 4
+Art. 37 Abs. 1, d
+Art. 37 Abs. 2
+Art. 47 Abs. 2
+Art. 77 Abs. 2
+Art. 2 Abs. 1, h
+Art. 2 Abs. 1, i
+Art. 2 Abs. 1, k
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 7 Abs. 1, c
+Art. 123 Abs. 1
+Art. 130 Abs. 1
+Titel 2.8
+Art. 137
+Art. 138
+Art. 139
+Art. 140
+Art. 141
+Art. 142
+Art. 143
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+98-57
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-14
+05-45
+06-39
+06-39
+06-39
+08-134
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+
+49
+Beschluss
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+
+170.11
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Element
+Art. 148
+Art. 149
+Art. 150
+Art. 151
+Art. 152
+Art. 153
+Art. 154
+Art. 155
+Art. 156
+Art. 157
+Art. 158
+Titel 2.9
+Titel 1.3.9
+Art. 49a
+Art. 56 Abs. 3
+Art. 76 Abs. 1
+Art. 77 Abs. 1
+Art. 83 Abs. 3
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 91a
+Titel 1.9
+Art. 92
+Art. 93
+Art. 94
+Art. 95
+Art. 96
+Art. 97
+Art. 98
+Art. 99
+Art. 100
+Art. 101
+Art. 102
+Art. 103
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 116 Abs. 3
+Art. 124
+Art. 125 Abs. 2
+Art. 138 Abs. 2
+Art. 156 Abs. 2
+Art. 156 Abs. 3
+Art. 156 Abs. 4
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+
+170.11
+Beschluss
+10.04.2008
+28.01.2009
+31.03.2009
+31.03.2009
+31.03.2009
+11.06.2009
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+15.05.2011
+15.05.2011
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+
+50
+Inkrafttreten
+01.01.2009
+01.09.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Art. 158 Abs. 2
+Art. 54 Abs. 1
+Art. 22a
+Art. 69a
+Art. 161 Abs. 2, h
+Art. 59 Abs. 2
+Titel 1.3a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
+Art. 79
+Art. 81 Abs. 4
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 83
+Art. 84 Abs. 1
+Art. 137 Abs. 4
+Art. 143 Abs. 4
+Art. 144 Abs. 5
+Art. 146 Abs. 2
+Art. 146 Abs. 3, d
+Art. 146 Abs. 4
+Art. 147 Abs. 3
+Art. 148 Abs. 4
+Art. 154 Abs. 3
+Art. 155 Abs. 2
+Art. 158a
+Art. 141 Abs. 1, b
+Art. 141 Abs. 1, d
+Art. 47 Abs. 2, a
+Art. 47 Abs. 2, b
+Art. 70 Abs. 1
+Art. 73
+Art. 74 Abs. 1
+Art. 74 Abs. 3
+Art. 75
+Art. 76 Abs. 1, a
+Art. 76 Abs. 1, c
+Art. 76 Abs. 2
+Art. 77
+Art. 77 Abs. 1
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+08-109
+09-64
+09-111
+09-146
+09-146
+09-147
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+11-91
+11-91
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+
+51
+Beschluss
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+05.06.2012
+05.06.2012
+05.06.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+
+170.11
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Art. 77 Abs. 2
+Art. 78 Abs. 2
+Art. 78 Abs. 3, a
+Art. 78 Abs. 3, b
+Art. 154 Abs. 1
+Art. 159 Abs. 1
+Art. 20 Abs. 2
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4a
+Titel 1.1a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 4f
+Art. 4g
+Art. 4h
+Art. 4i
+Art. 4k
+Art. 4l
+Art. 23 Abs. 1, e
+Art. 23 Abs. 1, f
+Art. 118 Abs. 3
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+12-67
+12-67
+12-67
+12-67
+12-67
+12-67
+13-68
+13-68
+13-68
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+
+170.11
+
+52
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2 Abs. 1, h
+Art. 2 Abs. 1, i
+Art. 2 Abs. 1, k
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 4 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4a
+Titel 1.1a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 4f
+Art. 4g
+Art. 4h
+Art. 4i
+Art. 4k
+Art. 4l
+Art. 7 Abs. 1, c
+Art. 10 Abs. 2, d
+Art. 10 Abs. 2, e
+Art. 10 Abs. 2, f
+Art. 20 Abs. 2
+Art. 22a
+Art. 23 Abs. 1, e
+Art. 23 Abs. 1, f
+Art. 26 Abs. 2
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 37 Abs. 1, d
+Art. 37 Abs. 2
+Titel 1.3.9
+Art. 47 Abs. 2
+Art. 47 Abs. 2, a
+Art. 47 Abs. 2, b
+Art. 49a
+
+Beschluss
+16.03.1998
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+23.06.2004
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+17.06.2007
+23.06.2004
+23.06.2004
+23.06.2004
+05.06.2012
+31.03.2009
+23.09.2012
+23.09.2012
+23.06.2004
+05.06.2012
+05.06.2012
+23.06.2004
+23.06.2004
+08.09.2005
+08.09.2005
+10.04.2008
+08.09.2005
+28.03.2012
+28.03.2012
+10.04.2008
+
+Inkrafttreten
+01.01.1999
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2008
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2014
+01.01.2010
+01.01.2013
+01.01.2013
+01.05.2005
+01.01.2014
+01.01.2014
+01.05.2005
+01.05.2005
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2009
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+98-57
+07-103
+07-103
+07-103
+07-103
+07-103
+05-14
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+12-83
+07-103
+05-14
+05-14
+05-14
+13-68
+09-111
+12-83
+12-83
+05-14
+13-68
+13-68
+05-14
+05-14
+06-39
+06-39
+08-109
+06-39
+12-67
+12-67
+08-109
+
+53
+Element
+Titel 1.3a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49e
+Art. 49f
+Art. 49g
+Art. 49h
+Art. 54 Abs. 1
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 56 Abs. 3
+Art. 59 Abs. 2
+Art. 69a
+Art. 70 Abs. 1
+Art. 73
+Art. 74 Abs. 1
+Art. 74 Abs. 3
+Art. 75
+Art. 76 Abs. 1
+Art. 76 Abs. 1, a
+Art. 76 Abs. 1, c
+Art. 76 Abs. 2
+Art. 77
+Art. 77 Abs. 1
+Art. 77 Abs. 1
+Art. 77 Abs. 2
+Art. 77 Abs. 2
+Art. 78 Abs. 2
+Art. 78 Abs. 2
+Art. 78 Abs. 3, a
+Art. 78 Abs. 3, b
+Art. 79
+Art. 81 Abs. 4
+Art. 81 Abs. 4
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 83
+Art. 83 Abs. 3
+Art. 84 Abs. 1
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 91a
+Titel 1.9
+
+170.11
+Beschluss
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+28.01.2009
+23.06.2004
+23.06.2004
+23.06.2004
+10.04.2008
+11.06.2009
+31.03.2009
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+10.04.2008
+28.03.2012
+28.03.2012
+28.03.2012
+28.03.2012
+10.04.2008
+28.03.2012
+28.03.2006
+28.03.2012
+23.06.2004
+28.03.2012
+28.03.2012
+28.03.2012
+24.03.2010
+16.09.2004
+24.03.2010
+24.03.2010
+24.03.2010
+24.03.2010
+10.04.2008
+10.04.2008
+24.03.2010
+10.04.2008
+10.04.2008
+10.04.2008
+
+Inkrafttreten
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.09.2009
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2009
+01.01.2011
+01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2010
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.01.2005
+01.11.2010
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2009
+01.01.2009
+01.11.2010
+01.01.2009
+01.01.2009
+01.01.2009
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+
+BAG-Fundstelle
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+10-75
+09-64
+05-14
+05-14
+05-14
+08-109
+09-147
+09-146
+12-67
+12-67
+12-67
+12-67
+12-67
+08-109
+12-67
+12-67
+12-67
+12-67
+08-109
+12-67
+08-134
+12-67
+05-14
+12-67
+12-67
+12-67
+10-75
+05-45
+10-75
+10-75
+10-75
+10-75
+08-109
+08-109
+10-75
+08-109
+08-109
+08-109
+
+170.11
+Element
+Art. 92
+Art. 93
+Art. 94
+Art. 95
+Art. 96
+Art. 97
+Art. 98
+Art. 99
+Art. 100
+Art. 101
+Art. 102
+Art. 103
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 116 Abs. 3
+Art. 118 Abs. 3
+Art. 123 Abs. 1
+Art. 124
+Art. 125 Abs. 2
+Art. 130 Abs. 1
+Art. 133 Abs. 1
+Titel 2.8
+Art. 137
+Art. 137 Abs. 4
+Art. 138
+Art. 138 Abs. 2
+Art. 138 Abs. 2
+Art. 139
+Art. 139 Abs. 3
+Art. 140
+Art. 141
+Art. 141 Abs. 1, b
+Art. 141 Abs. 1, d
+Art. 142
+Art. 143
+Art. 143 Abs. 4
+Art. 144
+Art. 144 Abs. 5
+Art. 145
+Art. 146
+Art. 146 Abs. 2
+Art. 146 Abs. 3, d
+Art. 146 Abs. 4
+
+54
+Beschluss
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+23.09.2012
+17.06.2007
+10.04.2008
+10.04.2008
+17.06.2007
+23.06.2004
+17.06.2007
+17.06.2007
+24.03.2010
+17.06.2007
+23.06.2004
+10.04.2008
+17.06.2007
+23.06.2004
+17.06.2007
+17.06.2007
+15.05.2011
+15.05.2011
+17.06.2007
+17.06.2007
+24.03.2010
+17.06.2007
+24.03.2010
+17.06.2007
+17.06.2007
+24.03.2010
+24.03.2010
+24.03.2010
+
+Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2008
+01.05.2005
+01.01.2008
+01.01.2008
+01.11.2010
+01.01.2008
+01.05.2005
+01.01.2009
+01.01.2008
+01.05.2005
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
+01.01.2008
+01.11.2010
+01.01.2008
+01.11.2010
+01.01.2008
+01.01.2008
+01.11.2010
+01.11.2010
+01.11.2010
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+12-83
+07-103
+08-109
+08-109
+07-103
+05-14
+07-103
+07-103
+10-75
+07-103
+05-14
+08-109
+07-103
+05-14
+07-103
+07-103
+11-91
+11-91
+07-103
+07-103
+10-75
+07-103
+10-75
+07-103
+07-103
+10-75
+10-75
+10-75
+
+55
+Element
+Art. 147
+Art. 147 Abs. 3
+Art. 148
+Art. 148 Abs. 4
+Art. 149
+Art. 150
+Art. 151
+Art. 152
+Art. 153
+Art. 154
+Art. 154 Abs. 1
+Art. 154 Abs. 3
+Art. 155
+Art. 155 Abs. 2
+Art. 156
+Art. 156 Abs. 2
+Art. 156 Abs. 3
+Art. 156 Abs. 4
+Art. 157
+Art. 158
+Art. 158 Abs. 2
+Art. 158a
+Titel 2.9
+Art. 159 Abs. 1
+Art. 160 Abs. 2
+Art. 161 Abs. 2, h
+Art. 161 Abs. 3
+
+170.11
+Beschluss
+17.06.2007
+24.03.2010
+17.06.2007
+24.03.2010
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+17.06.2007
+28.03.2012
+24.03.2010
+17.06.2007
+24.03.2010
+17.06.2007
+10.04.2008
+10.04.2008
+10.04.2008
+17.06.2007
+17.06.2007
+10.04.2008
+24.03.2010
+17.06.2007
+28.03.2012
+23.06.2004
+31.03.2009
+23.06.2004
+
+Inkrafttreten
+01.01.2008
+01.11.2010
+01.01.2008
+01.11.2010
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2013
+01.11.2010
+01.01.2008
+01.11.2010
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2008
+01.01.2008
+01.01.2009
+01.11.2010
+01.01.2008
+01.01.2013
+01.05.2005
+01.01.2010
+01.05.2005
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+BAG-Fundstelle
+07-103
+10-75
+07-103
+10-75
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+12-67
+10-75
+07-103
+10-75
+07-103
+08-109
+08-109
+08-109
+07-103
+07-103
+08-109
+10-75
+07-103
+12-67
+05-14
+09-146
+05-14
