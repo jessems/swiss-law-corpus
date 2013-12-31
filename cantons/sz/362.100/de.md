@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82571/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16746"
 format: "pdf-layout"
 ---
@@ -137,7 +137,7 @@ Die Verwaltungskosten der IV-Stelle trägt die eidgenössische Invalidenversiche
 
 <sup>1</sup> Das Schiedsgericht gemäss Art. 26 Abs. 4 IVG besteht aus einem Präsidenten und zwei oder vier Mitgliedern sowie einem Schreiber. Sie werden von Fall zu Fall nach Anhörung der Parteien vom Regierungsrat ernannt.
 
-<sup>2</sup> Das Verfahren richtet sich nach den für die Verwaltungsbeschwerde massgebenden Vorschriften der Verordnung über die Verwaltungsrechtspflege.
+<sup>2</sup> Das Verfahren richtet sich nach den für die Verwaltungsbeschwerde massgebenden Vorschriften des Verwaltungsrechtspflegegesetzes.
 
 # IV. Rechtspflege
 
@@ -145,7 +145,7 @@ Die Verwaltungskosten der IV-Stelle trägt die eidgenössische Invalidenversiche
 
 <sup>1</sup> Gegen Einspracheentscheide der Ausgleichskasse und Verfügungen der IV-Stelle, die in Anwendung des Bundesrechts getroffen werden, kann innert 30 Tagen seit der Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-<sup>2</sup> Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege im Kanton Schwyz.
+<sup>2</sup> Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 
 ###### § 21 Strafverfahren
 
@@ -153,11 +153,9 @@ Widerhandlungen gegen die Bundesgesetze über die Alters- und Hinterlassenenvers
 
 # V. Schlussbestimmungen
 
-###### § 22 Vorbehalt Bundesrecht
+###### § 22[^7]
 
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechtes anzupassen.
-
-###### § 22a[^7] Übergangsbestimmung
+###### § 22a[^8] Übergangsbestimmung
 
 Soweit der Kanton nach dem 1. Januar 2008 Beiträge für die Invalidenversicherung zu leisten hat, gilt die Regelung von § 8 dieses Gesetzes in der Fassung vom 24. März 1994 für die Kostenteilung zwischen Kanton und Gemeinden weiterhin.
 
@@ -165,11 +163,11 @@ Soweit der Kanton nach dem 1. Januar 2008 Beiträge für die Invalidenversicheru
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^8]
-- b) die Vollziehungsverordnung vom 23. Januar 1948 zum Gesetz betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^9]
-- c) das Einführungsgesetz vom 10. Dezember 1959 zum Bundesgesetz über die Invalidenversicherung.[^10]
+- a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^9]
+- b) die Vollziehungsverordnung vom 23. Januar 1948 zum Gesetz betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^10]
+- c) das Einführungsgesetz vom 10. Dezember 1959 zum Bundesgesetz über die Invalidenversicherung.[^11]
 
-<sup>2</sup> Das Gesetz über die Familienzulagen vom 11. September 1991[^11] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Familienzulagen vom 11. September 1991[^12] wird wie folgt geändert:
 
 § 23
 
@@ -181,24 +179,26 @@ Soweit der Kanton nach dem 1. Januar 2008 Beiträge für die Invalidenversicheru
 
 <sup>3</sup> Die Invalidenversicherungs-Kommission wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgelöst.
 
-###### § 24 Volksabstimmung, Inkrafttreten
+###### § 24[^13] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat[^12], den Zeitpunkt des Inkrafttretens.[^13]
+<sup>3</sup> Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat,[^14] den Zeitpunkt des Inkrafttretens.[^15] Er wird mit dem Vollzug beauftragt.
 
-[^1]: GS 18-475 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115e).
+[^1]: GS 18-475 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80 af) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 25. September 1994 mit 21 179 Ja gegen 10 314 Nein (Abl 1994 1470).
 [^3]: SR 831.10.
 [^4]: SR 831.20.
 [^5]: Aufgehoben am 28. März 2007.
 [^6]: Abs. 1 in der Fassung vom 28. März 2007.
-[^7]: Neu eingefügt am 28. März 2007.
-[^8]: GS 12-696.
-[^9]: GS 13-10.
-[^10]: GS 14-341.
-[^11]: SRSZ 370.100.
-[^12]: Genehmigt am 24. November 1994.
-[^13]: 1. Januar 1995 (Abl 1994 1922). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
+[^7]: Aufgehoben am 25. September 2013.
+[^8]: Neu eingefügt am 28. März 2007.
+[^9]: GS 12-696.
+[^10]: GS 13-10.
+[^11]: GS 14-341.
+[^12]: SRSZ 370.100.
+[^13]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^14]: Genehmigt am 24. November 1994.
+[^15]: 1. Januar 1995 (Abl 1994 1922); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
