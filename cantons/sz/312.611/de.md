@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.611"
 title: "Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83174/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16839"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Die Viehinspektoren haben bis Mitte Januar des folgenden Jahres dem Sekretariat 
 
 ###### § 9[^9]
 
-<sup>1</sup> Das Übertretungsstrafverfahren und der Bezug der Bussen richten sich nach den Vorschriften der Schweizerischen Strafprozessordnung[^10] und der Justizverordnung.[^11]
+<sup>1</sup> Das Übertretungsstrafverfahren und der Bezug der Bussen richten sich nach den Vorschriften der Schweizerischen Strafprozessordnung[^10] und des Justizgesetzes.[^11]
 
 <sup>2</sup> Die Geldbussen fallen je zur Hälfte in die Bezirkskasse und in den Viehkassafonds.
 
@@ -85,7 +85,7 @@ Das Verzeichnis der ausgestellten Viehhandelspatente ist im Amtsblatt zu veröff
 
 Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirtschaftsdepartement,[^13] rückwirkend auf den 1. Januar 1944 in Kraft.[^14]
 
-[^1]: GS 12-358 mit Änderungen vom 17. März 1988 (GS 17-776), vom 17. Juni 2008 (GS 22-22l) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131o)..
+[^1]: GS 12-358 mit Änderungen vom 17. März 1988 (GS 17-776), vom 17. Juni 2008 (GS 22-22l), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131o) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 312.610.
 [^3]: Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 2 in der Fassung vom 17. März 1988.
 [^4]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
@@ -93,9 +93,9 @@ Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirtscha
 [^6]: Abs. 1 in der Fassung vom 17. Juni 2008.
 [^7]: Fassung vom 17. Juni 2008.
 [^8]: Fassung vom 7. Dezember 2010.
-[^9]: Abs. 1 in der Fassung vom 7. Dezember 2010.
+[^9]: Abs. 1 in der Fassung vom 17. Dezember 2013.
 [^10]: SR 312.
 [^11]: SRSZ 231.110.
 [^12]: Abs. 1 in der Fassung vom 7. Dezember 2010 und Abs. 2 in der Fassung vom 17. Juni 2008.
 [^13]: Das Eidgenössische Volkswirtschaftsdepartement erklärte nachträglich, dass diese Verordnung ohne seine Genehmigung in Kraft treten könne.
-[^14]: Änderungen vom 17. März 1988 sind am 1. Februar 1989, vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^14]: Änderungen vom 17. März 1988 am 1. Februar 1989, vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
