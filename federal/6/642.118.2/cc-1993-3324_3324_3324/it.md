@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20120101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo)1
-del 19 ottobre 1993 (Stato 1° gennaio 2012)
+del 19 ottobre 1993 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -28,62 +28,136 @@ su deleghe di competenza al Dipartimento delle finanze per quanto concerne
 l’imposta federale diretta,
 ordina:
 
-Sezione 1: Persone fisiche con domicilio o dimora fiscale in Svizzera
+Sezione 1: Lavoratori4
 Art. 1
 
 Tariffe fiscali per i lavoratori
 
-1 La ritenuta d’imposta alla fonte è operata sulla base delle tariffe per:
+1 Per la ritenuta d’imposta alla fonte, ai lavoratori indicati di seguito vengono attri-
 
+buiti i seguenti tariffari:
 a.
 
-contribuenti soli;
+tariffario A: persone celibi o nubili, divorziate, separate legalmente o di fatto
+o vedove, che non vivono in comunione domestica con figli o persone bisognose di sostentamento;
 
 b.
 
-contribuenti coniugati e persone ad essi parificate secondo l’articolo 214
-capoverso 2 LIFD;
+tariffario B: coniugi non separati legalmente o di fatto, nel caso in cui uno
+solo dei coniugi eserciti un’attività lucrativa;
 
 c.
 
-coniugi esercitanti entrambi un’attività lucrativa principale in Svizzera
-(art. 86 cpv. 2 LIFD);
+tariffario C: coniugi non separati legalmente o di fatto che esercitano
+entrambi un’attività lucrativa;
 
 d.
 
-contribuenti che esercitano un’attività accessoria.
-
-2 Per la ritenuta d’imposta è determinante la situazione al momento del pagamento,
-
-del versamento, dell’accreditamento o della compensazione della prestazione imponibile.
-3 L’Amministrazione federale delle contribuzioni allestisce le tariffe di cui al capo-
-
-verso 1 in modo corrispondente alle deduzioni e alle tariffe valevoli per la tassazione
-annuale ordinaria (art. 212–214 LIFD). Per la determinazione dell’aliquota, i proventi periodici sono calcolati su un anno.
-4 …4
+tariffario D:
+1. persone che esercitano un’attività accessoria, per i redditi derivanti da
+tale attività,
+2. persone che percepiscono proventi compensativi dall’assicuratore conformemente all’articolo 3, per detti proventi;
 
 RU 1993 3324
 1
-Nuovo testo giusta il n. I dell'O del DFF del 18 ago. 2011, in vigore dal 1° gen. 2012
+Nuovo testo giusta il n. I dell’O del DFF del 18 ago. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4329).
 2
 RS 642.11
 3
 RS 642.118
 4
-Abrogato dal n. I dell’O del DFF del 23 mar. 2001 (RU 2001 1055).
+Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
 
 1
 
 642.118.2
-Art. 2
 
 Imposte
 
+e.
+
+tariffario E: persone con imposizione secondo la procedura di conteggio
+semplificata di cui agli articoli 17a–17d;
+
+f.
+
+tariffario F: lavoratori frontalieri secondo l’Accordo del 3 ottobre 19745 tra
+la Svizzera e l’Italia relativo all’imposizione dei lavoratori frontalieri ed alla
+compensazione finanziaria a favore dei Comuni italiani di confine che risiedono in un Comune italiano di confine e il cui coniuge esercita un’attività
+lucrativa al di fuori della Svizzera;
+
+g.
+
+tariffario H: persone celibi o nubili, divorziate, separate legalmente o di
+fatto o vedove, che vivono in comunione domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
+
+h.
+
+tariffario L: frontalieri secondo la Convenzione dell’11 agosto 19716 tra la
+Confederazione Svizzera e la Repubblica federale di Germania per evitare la
+doppia imposizione in materia di imposte sul reddito e sulla sostanza
+(CDI-D) che adempiono le condizioni richieste per il tariffario A;
+
+i.
+
+tariffario M: frontalieri secondo la CDI-D che adempiono le condizioni
+richieste per il tariffario B;
+
+j.
+
+tariffario N: frontalieri secondo la CDI-D che adempiono le condizioni
+richieste per il tariffario C;
+
+k.
+
+tariffario O: frontalieri secondo la CDI-D che adempiono le condizioni
+richieste per il tariffario D;
+
+l.
+
+tariffario P: frontalieri secondo la CDI-D che adempiono le condizioni
+richieste per il tariffario H.7
+
+2 Per la ritenuta d’imposta è determinante la situazione al momento del pagamento,
+
+del versamento, dell’accreditamento o della compensazione della prestazione imponibile.
+3 All’interno dei tariffari, l’Amministrazione federale delle contribuzioni allestisce le
+
+singole tariffe in modo corrispondente alle deduzioni e alle tariffe applicabili
+all’imposta sul reddito. Per la determinazione dell’aliquota, i proventi periodici sono
+calcolati su un anno.8
+4 …9
+
+Art. 2
+
 Disciplinamento di questioni speciali
 
-L’Amministrazione federale delle contribuzioni stabilisce d’intesa con i Cantoni i
+1 L’Amministrazione federale delle contribuzioni stabilisce d’intesa con i Cantoni i
+
 dettagli del calcolo e dell’applicazione delle tariffe nonché della riscossione dell’imposta alla fonte in casi speciali. Essa disciplina in particolare:
+5
+6
+7
+8
+9
+
+2
+
+RS 0.642.045.43
+RS 0.672.913.62
+Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+Abrogato dal n. I dell’O del DFF del 23 mar. 2001, con effetto dal 1° gen. 2001
+(RU 2001 1055).
+
+Imposta alla fonte
+
+642.118.2
+
 a.
 
 la struttura e l’estensione delle tariffe nonché la loro integrazione nelle
@@ -112,6 +186,14 @@ la concessione individuale delle deduzioni non considerate nella tariffa ma
 previste nell’articolo 33 LIFD nei casi senza tassazione ordinaria ulteriore
 (art. 4 cpv. 1).
 
+2 Su richiesta dei contribuenti di cui all’articolo 1 capoverso 1 che rientrano nel
+
+tariffario A, B, C o H e che versano alimenti, nell’applicazione della tariffa l’autorità
+fiscale può prendere in considerazione deduzioni per i figli fino all’ammontare degli
+alimenti, al fine di attenuare i casi di rigore.10
+3 Se nell’applicazione della tariffa vengono presi in considerazione alimenti conformemente al capoverso 2, l’anno successivo viene ricalcolata d’ufficio l’imposta
+effettiva dovuta dai contribuenti che rientrano nel tariffario A, B, C o H.11
+
 Art. 3
 
 Proventi compensativi
@@ -123,6 +205,9 @@ lavoro nonché dalle assicurazioni contro le malattie, gli infortuni, per l’in
 contro la disoccupazione. Ne fanno in particolare parte le indennità giornaliere, le
 indennità, le rendite parziali e le prestazioni in capitale versate in loro vece.
 2 Sono assoggettate all’imposta alla fonte sulla base della relativa tariffa conformemente all’articolo 1 capoverso 1:
+
+10
+11
 
 a.
 
@@ -139,18 +224,38 @@ c.
 
 le indennità giornaliere e gli altri proventi compensativi versati dall’assicuratore direttamente all’assicurato, fatto salvo il capoverso 3.
 
+Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+
+3
+
+642.118.2
+
+Imposte
+
 3 Le indennità giornaliere e gli altri proventi compensativi versati dall’assicuratore
 
 che non sono proporzionali al salario assicurato o possono aggiungersi ad un eventuale reddito da attività lucrativa, sono assoggettati all’imposta alla fonte all’aliquota
 stabilita secondo il numero 1 dell’appendice.
+Art. 3a12
 
-2
+Obbligo di annuncio dei datori di lavoro
 
-Imposta alla fonte
+1I
 
+datori di lavoro che impiegano persone assoggettate all’imposta alla fonte
+secondo gli articoli 83, 91 o 97 LIFD hanno l’obbligo di annunciarle all’autorità
+fiscale competente, entro otto giorni dall’inizio della loro attività, utilizzando il
+modulo apposito.
+
+2 Se il Cantone prevede la trasmissione elettronica del conteggio dell’imposta alla
+
+fonte, il datore di lavoro può effettuare tale annuncio insieme al conteggio mensile.
+
+Sezione 1a: Persone fisiche con domicilio o dimora fiscale in Svizzera13
 Art. 4
-
-642.118.2
 
 Tassazione ordinaria ulteriore
 
@@ -160,11 +265,9 @@ numero 2 dell’appendice vengono effettuate, per lo stesso anno e per gli anni
 seguenti fino al termine dell’assoggettamento all’imposta alla fonte, tassazioni ulteriori, secondo la procedura ordinaria conformemente all’articolo 90 capoverso 2
 LIFD. Le imposte riscosse alla fonte vengono computate senza interessi. La tassazione ordinaria è mantenuta anche quando detto limite diminuisce temporaneamente
 o durevolmente.
-2 La tassazione ordinaria ulteriore è disciplinata dal sistema d’imposizione in vigore
+2 ...14
 
-nel Cantone di domicilio. L’articolo 218 LIFD non è applicabile alla tassazione
-ordinaria ulteriore.
-Art. 55
+Art. 515
 
 Passaggio dall’imposizione alla fonte alla tassazione ordinaria
 
@@ -183,7 +286,27 @@ di cittadinanza svizzera o titolare di un permesso di domicilio.
 
 2 Per il lavoratore straniero o la lavoratrice straniera sprovvisti di permesso di domi-
 
-cilio, il divorzio nonché la separazione di fatto o giudiziale da un coniuge di cittadinanza svizzera o titolare di un permesso di domicilio comportano il ritorno all’imposizione alla fonte a contare dall’inizio del mese successivo.
+cilio, il divorzio nonché la separazione di fatto o giudiziale da un coniuge di cittadi12
+13
+14
+15
+
+4
+
+Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+Abrogato dal n. I dell’O del DFF del 25 feb. 2013, con effetto dal 1° gen. 2014
+(RU 2013 783).
+Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
+(RU 2001 1055).
+
+Imposta alla fonte
+
+642.118.2
+
+nanza svizzera o titolare di un permesso di domicilio comportano il ritorno all’imposizione alla fonte a contare dall’inizio del mese successivo.
 3 Se nel corso dello stesso periodo fiscale un reddito è dapprima assoggettato all’imposta alla fonte e in seguito tassato secondo la procedura ordinaria, o viceversa, il
 passaggio da un’imposizione all’altra per quanto concerne tale reddito produce i
 medesimi effetti di un trasferimento all’estero del domicilio del contribuente o della
@@ -196,17 +319,6 @@ Tassazione ordinaria in caso di prestazioni dall’estero
 Se riceve prestazioni da un debitore all’estero e queste non sono prese a carico da
 uno stabilimento d’impresa o da una sede fissa in Svizzera, il contribuente è tassato
 secondo la procedura ordinaria.
-
-5
-
-Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1055).
-
-3
-
-642.118.2
-
-Imposte
 
 Sezione 2:
 Persone fisiche e giuridiche senza domicilio o dimora fiscale in svizzera
@@ -241,7 +353,13 @@ Creditori ipotecari
 
 Sono considerate entrate imponibili i proventi lordi. Vi fanno parte anche gli interessi che non sono versati al contribuente stesso, bensì ad una terza persona (art. 5
 cpv. 2 LIFD).
+
+5
+
+642.118.2
 Art. 10
+
+Imposte
 
 Beneficiari di rendite domiciliati all’estero
 
@@ -259,13 +377,6 @@ Beneficiari di prestazioni in capitale domiciliati all’estero
 1 Nonostante disposizioni di accordi internazionali, le prestazioni in capitale di cui
 
 all’articolo 96 LIFD, nonché le prestazioni in capitale fondate su un’attività dipendente di diritto pubblico ai sensi dell’articolo 95 LIFD, soggiacciono sempre all’imposta alla fonte conformemente al numero 3 dell’appendice.
-
-4
-
-Imposta alla fonte
-
-642.118.2
-
 2 L’imposta alla fonte trattenuta è rimborsata senza interessi, se il beneficiario della
 
 prestazione in capitale:
@@ -289,18 +400,29 @@ Art. 13
 
 Provvigione di riscossione
 
-Per la sua collaborazione il debitore della prestazione imponibile riceve una provvigione di riscossione (art. 88 cpv. 4 e 100 cpv. 3 LIFD) la cui aliquota e le cui modalità sono fissate dal Cantone; l’aliquota non deve tuttavia essere inferiore al 2 per
-cento né superare il 4 per cento dell’ammontare complessivo dell’imposta alla fonte;
-può essere differenziata a seconda della natura e dell’ammontare delle entrate imponibili.
-Art. 13a6
+1 Per la sua collaborazione il debitore della prestazione imponibile riceve una prov-
 
-Obbligo di annunciare dei datori di lavoro
+vigione di riscossione (art. 88 cpv. 4 e 100 cpv. 3 LIFD) la cui aliquota e le cui
+modalità sono fissate dal Cantone; l’aliquota non deve tuttavia essere inferiore al 2
+per cento né superare il 4 per cento dell’ammontare complessivo dell’imposta alla
+fonte; può essere differenziata a seconda della natura e dell’ammontare delle entrate
+imponibili.
+2 L’autorità fiscale competente può ridurre o revocare la provvigione di riscossione
 
-1 I datori di lavoro che impiegano persone assoggettate all’imposta alla fonte secon-
+se il debitore della prestazione imponibile viola gli obblighi procedurali.16
 
-do l’articolo 83 o 91 LIFD hanno l’obbligo di annunciarle all’autorità fiscale competente, entro otto giorni dall’inizio della loro attività, utilizzando il modulo apposito.
-2 L’annuncio può avvenire in forma elettronica se il Cantone competente lo prevede.
+16
 
+6
+
+Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 783).
+
+Imposta alla fonte
+
+642.118.2
+
+Art. 13a17
 Art. 14
 
 Competenza territoriale
@@ -313,18 +435,7 @@ spetta a tale Cantone, questi la trasferisce al Cantone competente.
 
 nibile può riscuotere, d’intesa con i Cantoni interessati, l’imposta secondo la tariffa
 del Cantone competente e versarla direttamente a questo Cantone.
-
-6
-
-Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621). Nuovo testo giusta
-il n. I dell’O del DFF del 4 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3163).
-
-5
-
-642.118.2
 Art. 15
-
-Imposte
 
 Scadenza dell’imposta
 
@@ -352,7 +463,18 @@ d’intesa con il Cantone, fondandosi su criteri di calcolo uniformi.
 
 somme riscosse nel corso di un mese entro la fine del mese successivo.
 
-Sezione 3a:7
+17
+
+Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621). Abrogato dal n. I
+dell’O del DFF del 25 feb. 2013, con effetto dal 1° gen. 2014 (RU 2013 783).
+
+7
+
+642.118.2
+
+Imposte
+
+Sezione 3a:18
 Procedura di conteggio semplificata secondo l’articolo 37a LIFD
 Art. 17a
 
@@ -370,23 +492,10 @@ Art. 17c
 
 Versamento dell’imposta alla fonte da parte del datore di lavoro
 
-1 Le disposizioni dell’ordinanza del 31 ottobre 19478 sull’assicurazione per la vec-
+1 Le
 
-chiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano
-per analogia al conteggio e al versamento dell’imposta alla fonte alla competente
-cassa di compensazione AVS.
-7
-8
-
-6
-
-Introdotta dal n. 1 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
-1° gen. 2008 (RU 2007 373).
-RS 831.101
-
-Imposta alla fonte
-
-642.118.2
+disposizioni dell’ordinanza del 31 ottobre 194719 sull’assicurazione per la
+vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
 
 2 Se l’imposta non è versata nonostante diffida della cassa di compensazione AVS,
 
@@ -400,33 +509,39 @@ La cassa di compensazione AVS versa le imposte incassate, dopo aver dedotto la
 provvigione cui ha diritto, all’autorità fiscale del Cantone in cui il lavoratore assoggettato all’imposta ha il proprio domicilio.
 
 Sezione 4: Disposizioni finali
-Art. 18
-
-Disposizioni d’esecuzione
-
-A tenore dell’articolo 102 capoverso 2 LIFD, l’Amministrazione federale delle contribuzioni emana prescrizioni per la riscossione corretta ed uniforme dell’imposta
-federale diretta trattenuta alla fonte nonché sul modo di procedere nell’ambito della
-tassazione ordinaria ulteriore. D’intesa con i Cantoni, essa definisce i moduli e fissa
-i termini di scadenza.
+Art. 1820
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-7
+18
+19
+20
+
+8
+
+Introdotta dal n. 1 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+1° gen. 2008 (RU 2007 373).
+RS 831.101
+Abrogato dal n. I dell’O del DFF del 25 feb. 2013, con effetto dal 1° gen. 2014
+(RU 2013 783).
 
 642.118.2
 
-Imposte
+Imposta alla fonte
 
-Appendice9
-(art. 3 cpv. 3, 4 cpv. 1, 11 cpv. 1 e art. 12)
+Appendice21
+(art. 3 cpv. 3, 4 cpv. 1, 11 cpv. 1, 12 e 17)
 1.
 
-L’imposta alla fonte sui proventi sostitutivi di cui all’articolo 3 capoverso 3
-OIFo ammonta all’1 per cento delle prestazioni lorde.
+L’imposta alla fonte delle persone che rientrano nel tariffario D ammonta
+all’1 per cento delle entrate lorde.
 
+1bis. Se alle persone che rientrano nel tariffario L, M, N, O oppure P è applicata
+un’aliquota d’imposta del 4,5 per cento, la quota dell’imposta federale
+diretta ammonta allo 0,5 per cento delle entrate lorde.
 2.
 
 La tassazione ordinaria ulteriore di cui all’articolo 4 capoverso 1 OIFo è
@@ -434,7 +549,7 @@ effettuata quando in un anno civile le entrate lorde superano 120 000 franchi.
 
 3.
 
-L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli articoli 38, 204 e 214 LIFD, come segue:
+L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli articoli 36, 38 e 204 LIFD, come segue:
 – sui primi
 – sui seguenti
 – sui seguenti
@@ -463,9 +578,7 @@ Sulle prestazioni in capitale superiori a 900 000 franchi l’imposta alla fonte
 ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
-9
-
-8
+21
 
 Conformemente all’articolo 12 OIFo l’imposta alla fonte non è riscossa se le
 entrate lorde imponibili sono inferiori a:
@@ -491,5 +604,13 @@ fr. 1000.—
 per anno civile.
 
 Introdotta dal n. I dell’O del DFF del 2 ago. 1994 (RU 1994 1788). Aggiornata dai n. I
-delle O del DFF del 28 set. 2010 (RU 2010 4481) e del 18 ago. 2011, in vigore dal
-1° gen. 2012 (RU 2011 4329).
+delle O del DFF del 28 set. 2010 (RU 2010 4481), del 18 ago. 2011(RU 2011 4329) e dal
+n. II dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 783).
+
+9
+
+642.118.2
+
+10
+
+Imposte
