@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/1239/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/1268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 21.06.2011 (Stand 24.01.2012)
+vom 21.06.2011 (Stand 01.01.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -325,16 +325,16 @@ als Verordnung:[^3]
 
 <sup>1</sup> Das Gesundheitsdepartement wählt die aus mindestens elf Mitgliedern bestehende kantonale Ethikkommission sowie deren Präsidentin oder Präsidenten.
 
-<sup>2</sup> Die Zusammensetzung der kantonalen Ethikkommission und Anforderungen an deren Mitglieder richten sich nach Art. 30 und 31 der Verordnung über klinische Versuche mit Heilmitteln (VKlin) vom 17. Oktober 2001.[^27]
+<sup>2</sup> Die Zusammensetzung der kantonalen Ethikkommission und Anforderungenan deren Mitglieder richten sich nach Art. 1 und 2 der Organisationsverordnung zum Humanforschungsgesetz vom 20. September 2013[^27].\*
 
 ###### Art. 34 Aufgaben
 
 <sup>1</sup> Die kantonale Ethikkommission beurteilt und bewilligt die Durchführung von:
 
-- a) klinischen Versuchen mit Heilmitteln und Medizinprodukten an Menschen, die dem Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2009[^28] unterstehen;
-- b) klinischen Versuchen an Menschen, die nicht dem Bundesgesetz über Arzneimittel und Medizinprodukte[^29] vom 15. Dezember 2009 unterstehen;
-- c) klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen;
-- d) Forschungsprojekte mit menschlichen embryonalen Stammzellen.
+- a)\* Forschung am Menschen nach dem eidgenössischen Humanforschungsgesetz vom 30. September 2011[^28];
+- b)\* Weiterverwendung von biologischem Material oder gesundheitsbezogenen Personendaten zu Forschungszwecken bei fehlender Einwilligung oder Information über das Widerspruchsrecht nach dem eidgenössischen Humanforschungsgesetz vom 30. September 2011[^29];
+- c)\* …
+- d)\* Forschung mit embryonalen Stammzellen nach dem Stammzellenforschungsgesetz vom 19. Dezember 2003[^30].
 
 ###### Art. 35 Rechtsgrundlagen
 
@@ -342,13 +342,13 @@ als Verordnung:[^3]
 
 ###### Art. 36 Berichterstattung
 
-<sup>1</sup> Die kantonale Ethikkommission erstattet dem Gesundheitsdepartement jährlich Bericht über ihre Tätigkeit.
+<sup>1</sup> Die kantonale Ethikkommission erstattet dem Gesundheitsdepartementund dem Bundesamt für Gesundheit jährlich Bericht über ihre Tätigkeit, insbesondere über Art und Anzahl der beurteilten Forschungsprojekte und die Bearbeitungszeiten.\*
 
-<sup>2</sup> Sie unterrichtet das Gesundheitsdepartement über Unregelmässigkeiten und unerwünschte schwerwiegende Ereignisse bei bewilligten Forschungsprojekten.
+<sup>2</sup> Sie unterrichtet das Gesundheitsdepartement über schwerwiegende unerwünschte Ereignisse bei bewilligten Forschungsprojekten.\*
 
 ###### Art. 37 Reglement und Gebührentarif
 
-<sup>1</sup> Die kantonale Ethikkommission erlässt ein Geschäftsreglement sowie einen Gebührentarif für die Begutachtung von Forschungsprojekten.
+<sup>1</sup> Die kantonale Ethikkommission erlässt ein Geschäftsreglement und einen Gebührentarif.\*
 
 <sup>2</sup> Reglement und Gebührentarif bedürfen der Genehmigung des Gesundheitsdepartementes und werden angemessen veröffentlicht.
 
@@ -376,7 +376,7 @@ als Verordnung:[^3]
 
 ###### Art. 41 Kontrollen und Massnahmen der Vollzugsbehörde
 
-<sup>1</sup> Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^30] und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:[^31]
+<sup>1</sup> Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^31] und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:[^32]
 
 - a) Kontrollen durchführen;
 - b) Massnahmen trefffen.
@@ -385,11 +385,11 @@ als Verordnung:[^3]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 42 [^32]
+###### Art. 42 [^33]
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Heilmittelverordnung vom 10. November 1981[^33] wird aufgehoben.
+<sup>1</sup> Die Heilmittelverordnung vom 10. November 1981[^34] wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmung
 
@@ -409,6 +409,14 @@ nGS 46–93
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–93 | 21.06.2011 | 01.09.2011 |
 | Art. 2a | eingefügt | 47–47 | 24.01.2012 | *keine Angabe* |
+| Art. 33, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 34, Abs. 1, a) | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 34, Abs. 1, b) | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 34, Abs. 1, c) | aufgehoben | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 34, Abs. 1, d) | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 36, Abs. 1 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 36, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
+| Art. 37, Abs. 1 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -416,6 +424,14 @@ nGS 46–93
 |---|---|---|---|---|
 | 21.06.2011 | 01.09.2011 | Erlass | Grunderlass | 46–93 |
 | 24.01.2012 | *keine Angabe* | Art. 2a | eingefügt | 47–47 |
+| 01.01.2014 | 01.01.2014 | Art. 33, Abs. 2 | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 34, Abs. 1, a) | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 34, Abs. 1, b) | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 34, Abs. 1, c) | aufgehoben | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 34, Abs. 1, d) | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 36, Abs. 1 | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 36, Abs. 2 | geändert | 2014-013 |
+| 01.01.2014 | 01.01.2014 | Art. 37, Abs. 1 | geändert | 2014-013 |
 
 [^1]: SR 812.21.
 [^2]: sGS 311.1.
@@ -443,10 +459,11 @@ nGS 46–93
 [^24]: sGS 312.1.
 [^25]: Art. 25a VAM, SR 812.212.21.
 [^26]: SR 812.212.27.
-[^27]: SR 812.214.2.
-[^28]: SR 812.21.
-[^29]: SR 812.21.
-[^30]: SR 812.21.
-[^31]: SR 812.212.1.
-[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^33]: nGS 16–83 (sGS 314.3).
+[^27]: SR 810.308.
+[^28]: SR 810.30.
+[^29]: SR 810.30.
+[^30]: SR 810.31.
+[^31]: SR 812.21.
+[^32]: SR 812.212.1.
+[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^34]: nGS 16–83 (sGS 314.3).
