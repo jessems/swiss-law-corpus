@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95804/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 -1-
 
 Ordonnance
-sur différentes structures en faveur de la jeunesse
+sur les différentes structures en faveur de la
+jeunesse
 du 9 mai 2001
 Le Conseil d'Etat du canton du Valais
 vu les art. 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 et 52 de la loi en faveur de
@@ -60,11 +61,11 @@ b) de promouvoir et de soutenir les projets des organisations de jeunesse ou
 s'occupant de la jeunesse;
 c) d'arrêter et d'encourager des programmes de prévention renforçant les
 compétences sociales des jeunes;
-d) de promouvoir le développement des enfants et des jeunes par l'éducation
-et la promotion de la santé;
 
 850.400
--2e) d'assurer la sécurité des enfants et des jeunes lorsque leur développement
+-2d) de promouvoir le développement des enfants et des jeunes par l'éducation
+et la promotion de la santé;
+e) d'assurer la sécurité des enfants et des jeunes lorsque leur développement
 physique, psychique ou social est menacé;
 f) de fournir aux enfants, aux jeunes et à leur famille des prestations
 ambulatoires spécialisées sous la forme de conseil éducatif, de psychologie
@@ -115,14 +116,14 @@ Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège
 et Brigue. Si les circonstances l'exigent, cette localisation peut se modifier.
 6
 Le fonctionnement du Service fait l'objet d'un règlement interne.
-Art. 7
+
+850.400
+-3Art. 7
 Qualifications professionnelles
 1
 Outre les collaborateurs administratifs, le Service occupe notamment des
 spécialistes de l'éducation précoce spécialisée, du travail social, de la
-
-850.400
--3logopédie, de la psychologie, de la psychomotricité et de la psychiatrie pour
+logopédie, de la psychologie, de la psychomotricité et de la psychiatrie pour
 enfants et adolescents.
 2
 Ils doivent posséder une formation théorique et pratique correspondant à leur
@@ -172,15 +173,15 @@ Compétences
 L'attribution des aides financières en faveur des projets intéressant la
 jeunesse relève de la compétence du chef du Département sur préavis de la
 Commission consultative des jeunes et, dans les situations où il n'est pas
-possible de la réunir, du délégué à la jeunesse.
+
+850.400
+-4possible de la réunir, du délégué à la jeunesse.
 2
 Le chef du Département peut déléguer la compétence d'attribution au chef du
 service.
-
-850.400
--4Les dispositions de la loi sur la gestion et le contrôle administratif et
-financier du canton du 24 juin 1980 demeurent réservées.
 3
+Les dispositions de la loi sur la gestion et le contrôle administratif et
+financier du canton du 24 juin 1980 demeurent réservées.
 
 Chapitre 3: Prestations éducatives en milieu ouvert, assistance
 éducative (art. 307 al. 3 CCS) et curatelle éducative
@@ -271,7 +272,7 @@ vaut également après la fin des rapports de travail.
 La participation du collaborateur à l'établissement des faits dans une
 procédure civile ou pénale n'est pas soumise aux alinéas 1 et 2 du présent
 article. Ses droits et obligations relèvent du code de procédure civile suisse ou
-du code de procédure pénale suisse. 3
+du code de procédure pénale suisse.3
 Art. 18
 Devoir de signalement
 1
@@ -653,9 +654,9 @@ Participation au matériel éducatif
 
 1
 
-Le canton prend en charge un forfait de 70 francs par place d’accueil pour
+Le canton prend en charge un forfait de 30 francs par place d’accueil pour
 l’achat et renouvellement du matériel éducatif reconnu. Ce montant forfaitaire
-sera adapté à l’évolution du coût de la vie.
+sera adapté à l’évolution du coût de la vie.6
 2
 Le canton pourra effectuer des contrôles afin de s’assurer que le forfait en
 question soit alloué à l’achat de matériel éducatif.
@@ -1337,7 +1338,7 @@ corporations responsables selon les dispositions cantonales réglant
 l'intégration et l'aide sociale.
 2
 Le montant à la charge de l’enfant ou de ses parents est fixé par un arrêté du
-Conseil d’Etat publié dans le Bulletin officiel. 4
+Conseil d’Etat publié dans le Bulletin officiel.4
 Art. 91
 
 Institutions d’éducation spécialisée hors canton reconnues par
@@ -1351,12 +1352,12 @@ subsidiairement par les corporations responsables selon les dispositions
 cantonales réglant l'intégration et l'aide sociale
 2
 Le montant à la charge de l’enfant ou de ses parents est fixé par un arrêté du
-Conseil d’Etat publié dans le Bulletin officiel. 4
+Conseil d’Etat publié dans le Bulletin officiel.4
+3
+Abrogé4
 
 850.400
-- 23 3
-
-Abrogé 4
+- 23 -
 
 Section 5:
 
@@ -1393,7 +1394,7 @@ L’Etat participe aux frais d’exploitation par une subvention pouvant atteind
 au maximum 75 pour cent des charges d’exploitation reconnues du nombre de
 journées concernant les enfants placés qui sont domiciliés en Valais. Cette
 subvention ne peut cependant pas excéder 100 pour cent du coût des
-prestations reconnues. 5
+prestations reconnues.5
 2
 Pour le calcul du subventionnement, il est tenu compte des capacités
 d'autofinancement des institutions.
@@ -1417,13 +1418,12 @@ Département.
 Les établissements ayant bénéficié d'une subvention d'exploitation doivent
 présenter en fin de chaque exercice les comptes, le rapport annuel et le rapport
 de l'organe de contrôle.
+4
+Tout versement de subvention est suspendu jusqu'à l'approbation de ces
+documents par le Département.
 
 850.400
-- 24 Tout versement de subvention est suspendu jusqu'à l'approbation de ces
-documents par le Département.
-4
-
-Art. 95
+- 24 Art. 95
 
 Subvention d'investissement des institutions d'éducation
 spécialisée reconnues
@@ -1481,11 +1481,12 @@ Plan comptable et contrôle administratif
 1
 Les institutions subventionnées présentent leur comptabilité selon un plan
 comptable agréé par le Département.
+2
+Le Département a en tout temps un droit de regard dans l'exploitation, les
+livres, les justificatifs et les dossiers des institutions bénéficiaires.
 
 850.400
-- 25 Le Département a en tout temps un droit de regard dans l'exploitation, les
-livres, les justificatifs et les dossiers des institutions bénéficiaires.
-2
+- 25 -
 
 Section 7:
 
@@ -1547,12 +1548,12 @@ consommation ainsi que l'usage abusif de médicaments;
 c) la fugue ou tout acte préparatoire;
 d) les atteintes illicites au patrimoine d'autrui;
 e) la perturbation du programme éducatif, du travail ou des cours;
-
-850.400
-- 26 f) l'utilisation abusive d'appareils électroniques de communication ou de
+f) l'utilisation abusive d'appareils électroniques de communication ou de
 divertissement, de logiciels et d'équipement informatique;
 g) la possession d'objets interdits;
-h) tout autre acte tombant sur le coup de la loi pénale.
+
+850.400
+- 26 h) tout autre acte tombant sur le coup de la loi pénale.
 3
 Les institutions peuvent prévoir d'autres éléments constitutifs d'infractions
 disciplinaires dans leur règlement, approuvé par l'autorité de surveillance.
@@ -1607,17 +1608,17 @@ l'infraction.
 3
 Le mineur doit être entendu par oral ou par écrit avant le prononcé de la
 sanction disciplinaire, sauf en situation de péril en la demeure.
-
-850.400
-- 27 La sanction disciplinaire est fixée notamment en fonction de l'importance de
+4
+La sanction disciplinaire est fixée notamment en fonction de l'importance de
 la faute ou de l'infraction, de la mise en danger de l'ordre et de la sécurité de
 l'institution.
-5
-Il est également tenu compte de la situation personnelle du mineur et de
+
+850.400
+- 27 Il est également tenu compte de la situation personnelle du mineur et de
 l'effet de la sanction sur son évolution.
 6
 La tentative, l'incitation et la complicité peuvent être sanctionnées.
-4
+5
 
 Art. 98e 5 Modalités de création d’une chambre d’isolement
 1
@@ -1668,14 +1669,15 @@ personne du même sexe.
 3
 La fouille corporelle superficielle avec déshabillage est effectuée par une
 personne du même sexe, en présence d'une tierce personne du même sexe.
-
-850.400
-- 28 La fouille corporelle invasive ne peut pas être effectuée par le personnel de
+4
+La fouille corporelle invasive ne peut pas être effectuée par le personnel de
 l’institution, mais doit être exécutée par du personnel médical et/ou dûment
 formé à cet effet.
-4
 
-Art. 98h 5 Moyens de contrainte
+850.400
+- 28 5
+
+Art. 98h Moyens de contrainte
 La direction de l'institution ou le personnel désigné par ses soins peut recourir
 à des moyens de contrainte physique en cas de risque immédiat pour le
 mineur, pour des tiers ou pour des objets ainsi que dans les cas de fugue ou de
@@ -1730,12 +1732,12 @@ Art. 101 Formation
 1
 Pour être autorisé à fournir des prestations d'éducation précoce spécialisée, le
 praticien doit remplir les conditions suivantes:
-
-850.400
-- 29 a) être porteur soit d'un diplôme en pédagogie spécialisée ou en pédagogie
+a) être porteur soit d'un diplôme en pédagogie spécialisée ou en pédagogie
 curative, soit d'un titre attestant d'une formation jugée équivalente par le
 Département;
-b) avoir acquis (ou s'engager à le faire) une formation complémentaire pour
+
+850.400
+- 29 b) avoir acquis (ou s'engager à le faire) une formation complémentaire pour
 pédagogue en éducation précoce spécialisée.
 2
 Le praticien en éducation précoce spécialisée a l'obligation de se tenir au
@@ -1785,13 +1787,13 @@ Art. 106 Prise en charge de la mesure par l'Assurance invalidité
 Lorsque la prise en charge financière de la prestation d'éducation précoce
 spécialisée est assumée par l'Assurance invalidité le financement est réglé par
 les conventions passées avec l'Office fédéral des assurances sociales.
-
-850.400
-- 30 Art. 107 Mesures non prises en charge par l'Assurance invalidité.
+Art. 107 Mesures non prises en charge par l'Assurance invalidité.
 1
 Lorsque la prise en charge financière de la prestation d'éducation précoce
 spécialisée n'est pas assumée par l'Assurance invalidité (enfants étrangers en
-voie d'adoption, handicap non reconnu, etc.) celle-ci peut être prise en charge
+
+850.400
+- 30 voie d'adoption, handicap non reconnu, etc.) celle-ci peut être prise en charge
 par le service public dans les limites de ses disponibilités budgétaires. Lorsque
 la mesure est confiée par le Service à une association privée, le tarif de
 l'Assurance invalidité est appliqué.
@@ -1840,15 +1842,15 @@ L'obligation pour les personnes responsables de l'encadrement des enfants
 ainsi que les aides-moniteurs d'être au bénéfice d'une formation spécifique de
 base dispensée par un organisme reconnu par le canton entre en vigueur au 1er
 janvier 2002.
-
-850.400
-- 31 Art. 112
+Art. 112
 
 Placement de mineurs hors canton dans des institutions
 d'éducation spécialisées reconnues (art. 91)
 La nouvelle répartition des frais de placement concernant des mineurs placés
 dans des institutions reconnues hors canton prend effet au 1er janvier 2002.
-Art. 113 Abrogation
+
+850.400
+- 31 Art. 113 Abrogation
 Toutes dispositions contraires à la présente ordonnance sont abrogées,
 notamment:
 a) le règlement du 27 septembre 1972 concernant la surveillance des enfants
@@ -1880,6 +1882,8 @@ suisse (LACPC) du 11.02.2009
 Modification du 21.12.2011
 5
 Modification du 21.11.2012
+6
+Modification du 16 avril 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1898,6 +1902,8 @@ vigueur
 
 BO No 52/2011
 BO No 48/2012
+BO No 17/2014
 
 1.01.2012
 1.01.2013
+01.01.14
