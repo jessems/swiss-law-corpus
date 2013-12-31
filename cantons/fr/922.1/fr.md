@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.1"
 title: "Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/26688/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/26689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5811"
 format: "pdf"
 ---
@@ -188,6 +188,9 @@ Zones protégées
 conservation des animaux sauvages.
 Il peut fixer des mesures de régulation des populations d’animaux
 sauvages dans ces zones.
+3 Il veille à assurer une bonne coordination entre la délimitation de ces
+zones et la mise sous protection des biotopes décidée en application de la
+législation sur la protection de la nature.
 2
 
 4
@@ -368,6 +371,7 @@ Principes
 l’équilibre des espèces, des sexes et des âges des animaux, des dégâts
 causés aux cultures et aux forêts par les animaux sauvages, des exigences
 de la protection de la nature et des conditions locales.
+
 2 Il est notamment compétent pour :
 
 a) fixer les lieux, les périodes, les jours et les heures de chasse ;
@@ -524,8 +528,12 @@ Le Conseil d’Etat prend des mesures en vue d’assurer la formation
 professionnelle et le perfectionnement des agents de la police de la faune et
 des chasseurs.
 Art. 37
+
 Recherche
-1 Le Conseil d’Etat prend des mesures en vue d’encourager l’étude des
+
+1 Le Conseil d’Etat prend des
+
+mesures en vue d’encourager l’étude des
 animaux sauvages et de leurs biotopes.
 2 Les campagnes de marquage des espèces animales pouvant être chassées
 sont organisées par le Service ou soumises à son autorisation.
@@ -751,18 +759,12 @@ pénales de la loi fédérale, celles-ci sont seules applicables.
 3 La tentative et la complicité sont punissables.
 
 Art. 55
-
 Procédure
-
 1 La poursuite et le jugement des infractions ont lieu conformément à la loi
-
 sur la justice.
-
 2 Toute décision prise par une autorité pénale en application de la présente
-
 loi ou de ses dispositions d’exécution est communiquée au Service dès
 qu’elle est exécutoire.
-
 Art. 56
 
 Dommages-intérêts
@@ -792,13 +794,15 @@ Abrogation
 La loi du 7 février 1951 sur la chasse (RSF 922.1) est abrogée.
 Art. 59
 Modifications
-1 La loi du 11 novembre 1982 relative à l’impôt sur les chiens (RSF
+loi du 11 novembre 1982 relative à l’impôt sur les chiens (RSF
 635.5.1) est modifiée comme il suit :
+
+1 La
+
 ...
 La loi du 7 décembre 1967 concernant la modification du tarif, la
 perception et la répartition des amendes (RSF 31.6) est modifiée comme il
 suit :
-
 2
 
 ...
