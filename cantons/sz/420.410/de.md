@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "420.410"
-title: "Kantonale Verordnung zum Bundesgesetz über die Stromversorgung"
+title: "Einführungsgesetz zum Stromversorgungsgesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/86123/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17519"
 format: "pdf"
 ---
 
 420.410
-Kantonale Verordnung zum Bundesgesetz über die Stromversorgung
+Einführungsgesetz zum Stromversorgungsgesetz (EGzStromVG)
 
 1
 
@@ -18,8 +18,8 @@ Kantonale Verordnung zum Bundesgesetz über die Stromversorgung
 
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 30 Abs. 1 des Bundesgesetzes über die Stromversorgung
-vom 23. März 2007 (Stromversorgungsgesetz, StromVG)2, gestützt auf § 40
-Bst. h der Kantonsverfassung3, nach Einsicht in Bericht und Vorlage des Regierungsrates,
+vom 23. März 2007 (Stromversorgungsgesetz, StromVG) 2, nach Einsicht in
+Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Netzgebiete
@@ -34,6 +34,7 @@ Bezeichnung
 
 Der Regierungsrat bezeichnet die Netzgebiete auf allen Netzebenen.
 Das zuständige Departement führt einen Kataster der bezeichneten Netzgebiete mit Angabe der Netzbetreiber und Netzeigentümer. Der Kataster ist öffentlich.
+
 1
 2
 
@@ -55,14 +56,14 @@ Netzbetreiber und Netzeigentümer sind verpflichtet, dem Regierungsrat Änderung
 
 Leistungsauftrag
 
-1
 Der Regierungsrat kann die Zuteilungsverfügung mit einem Leistungsauftrag an
 den Netzbetreiber verbinden.
 2
 Der Leistungsauftrag dient insbesondere folgenden Zwecken:
 a) Stärkung der Grundversorgung,
+1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -102,7 +103,6 @@ Die Kosten für Anschlüsse ausserhalb der Bauzone sind von den angeschlossenen 
 
 Ausserhalb des Netzgebietes
 
-1
 Das zuständige Departement kann auf Gesuch und wenn besondere Verhältnisse vorliegen, einen Netzbetreiber dazu verpflichten, einen Endverbraucher oder
 Elektrizitätserzeuger aus einem anderen Netzgebiet an sein Netz anzuschliessen.
 2
@@ -110,6 +110,7 @@ Die Anschlusspflicht des Netzbetreibers des anderen Netzgebietes fällt in
 diesem Umfang dahin.
 3
 Für die Kosten ist § 5 Abs. 3 anwendbar.
+1
 
 III. Angleichung der Netznutzungstarife
 §7
@@ -117,7 +118,7 @@ III. Angleichung der Netznutzungstarife
 Zuständigkeit
 
 Der Regierungsrat trifft die Massnahmen zur Angleichung unverhältnismässiger
-Unterschiede der Netznutzungstarife im Sinne von Art. 14 Abs. 4 StromVG4. Er
+Unterschiede der Netznutzungstarife im Sinne von Art. 14 Abs. 4 StromVG 3. Er
 hört vorgängig die betroffenen Kreise an.
 2
 
@@ -128,12 +129,11 @@ IV. Verfahrens-, Straf- und Schlussbestimmungen
 Verfahrensbestimmungen
 
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach
-den Bestimmungen der Verordnung über die Verwaltungsrechtspflege5.
+den Bestimmungen des Verwaltungsrechtspflegegesetzes. 4
 §9
 
 Strafbestimmungen
 
-1
 Widerhandlungen gegen die Melde- und Anschlusspflichten sowie Nichterfüllen des Leistungsauftrages werden mit Busse bis zu Fr. 100 000.-- bestraft.
 2
 Strafbar sind vorsätzliche und fahrlässige Widerhandlungen sowie Versuch,
@@ -144,37 +144,37 @@ wird die juristische Person gebüsst. Die Bestrafung der handelnden Organe oder
 Vertreter bleibt vorbehalten.
 4
 Das Verfahren richtet sich nach der Strafprozessordnung.
-
-§ 10
-
-Schlussbestimmungen
-
-Der Regierungsrat ist mit dem Vollzug beauftragt.
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung6 unterstellt.
-3
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-4
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.7
 1
+
+§ 10 5
+
+Referendum, Publikation, Inkrafttreten
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 6
+1
 
 1
 
-GS 23-19.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+23-19 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
 SR 734.7.
 3
-SRSZ 100.000.
-4
 SR 734.7.
-5
+4
 SRSZ 234.110.
+5
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
 6
-SRSZ 100.000.
-7
-In Kraft getreten am 1. Mai 2012 (Abl 2012 994).
-2
+In Kraft getreten am 1. Mai 2012 (Abl 2012 994); Änderungen vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
