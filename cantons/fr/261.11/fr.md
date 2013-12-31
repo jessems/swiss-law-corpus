@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29189/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 7 octobre 1986
 
 d’exécution de la loi du 20 septembre 1967 sur le notariat
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 20 septembre 1967 sur le notariat (LN), notamment son article
 80 ;
@@ -32,9 +31,13 @@ Arrête :
 CHAPITRE PREMIER
 Organisation du notariat
 Art. 1
+
 Octroi de la patente (art. 4 LN)
+
 1 Le candidat qui requiert l’octroi d’une patente de notaire doit produire au
+
 Service de la justice (ci-après : le Service) les pièces suivantes :
+
 a) une attestation selon laquelle il a l’exercice des droits civils ;
 b) un certificat de mœurs ;
 c) un extrait du casier judiciaire ;
@@ -87,7 +90,7 @@ Lors de son assermentation, le notaire dépose l’empreinte de son sceau avec
 sa signature au Service.
 Art. 6
 Sûretés (art. 11 LN)
-Les sûretés sont constituées, en principe, par le cautionnement d’une
+1 Les sûretés sont constituées, en principe, par le cautionnement d’une
 banque ou d’une compagnie d’assurances. Le Service peut, avec l’accord
 de l’Administration des finances, admettre des sûretés sous une autre
 forme.
@@ -97,26 +100,22 @@ en résultent.
 3 Le Service, sur le préavis de l’Administration des finances, exige le
 remplacement ou le complètement des sûretés dont la valeur ou la fiabilité
 n’apparaît plus suffisante.
-1
-
 2
 
 261.11
 
 Notariat – R
-4
 
 Les sûretés sont fournies par période de dix ans ; elles doivent être
 fournies ou conservées pour la période de dix ans qui suit l’expiration de
 l’office du notaire concerné.
 5 Au surplus, les dispositions régissant les sûretés à fournir par le personnel
 de l’Etat sont applicables par analogie.
+4
+
 Art. 7
-
 Dépôts (art. 27 LN)
-
 1 Le notaire a l’obligation de conserver séparément de ses propres deniers
-
 les fonds et valeurs de clients ou de tiers qui lui ont été confiés ou qui se
 trouvent en ses mains à un titre quelconque par le fait de son activité
 professionnelle.
@@ -138,6 +137,7 @@ de son office.
 honoraires, débours et aux provisions versées par les clients.
 3 Les livres doivent être tenus constamment à jour.
 4 Les inspecteurs peuvent donner des instructions à ce sujet.
+
 Art. 9
 
 Inspection (art. 36-37 LN)
@@ -146,7 +146,6 @@ Inspection (art. 36-37 LN)
 
 personnellement à l’inspection.
 2 Le notaire a l’obligation de permettre tout contrôle destiné à constater
-
 l’état de son étude et à vérifier le respect des prescriptions légales et
 réglementaires qui régissent sa profession.
 
@@ -159,8 +158,11 @@ Notariat – R
 CHAPITRE II
 Forme des actes notariés
 Art. 10
+
 Contrôle de l’identité et de la capacité (art. 24, 49 al. 4 LN)
+
 1 Le notaire doit indiquer dans l’acte comment il a contrôlé l’identité des
+
 parties (par exemple : connaissance personnelle, témoignage d’un tiers
 connu du notaire, pièce de légitimation).
 2 Il mentionne comment il s’est assuré de la validité et de l’étendue des
@@ -185,15 +187,13 @@ foncier.
 procurations générales devant être restituées, le notaire en dresse une copie
 (de préférence une photocopie) légalisée et l’annexe à la minute.
 Art. 11a Désignation abrégée d’un immeuble (art. 49 al. 3 LN)
-Outre le cas prévu par la loi, peuvent faire l’objet d’une désignation
+1 Outre le cas prévu par la loi, peuvent faire l’objet d’une désignation
 abrégée les immeubles de base en matière de propriété par étages et de
 droits de superficie, ainsi que les immeubles dépendant d’immeubles
 principaux (art. 32 ordonnance fédérale sur le registre foncier, ORF).
 2 Le Service peut, en accord avec l’Autorité de surveillance du registre
 foncier, édicter des directives sur la forme et le contenu des désignations
 abrégées.
-1
-
 Art. 12
 
 Forme des minutes (art. 50 LN)
@@ -205,33 +205,31 @@ Service est compétent pour fixer des normes relatives à la qualité du papier.
 
 4
 
-Notariat – R
-
 261.11
+
+Notariat – R
 
 2 Les feuilles d’un même acte sont jointes et signées par le notaire et les
 
 parties.
+
 3 Les pièces annexées (par exemple : procurations, autorisations, extraits)
 
 sont jointes à la minute.
 4 Si, au lieu de recopier le contenu d’un extrait du registre foncier dans la
-
 minute, le notaire renvoie à un extrait annexé, il doit mentionner les articles
 des immeubles dans le texte de la minute, sans description détaillée, et faire
 signer l’extrait par les parties. Il procède de la même façon pour d’autres
 annexes importantes, telles que les statuts de société.
 Art. 13
 Expéditions (art. 73-74 LN)
-Les expéditions sont faites sous forme de copie manuscrite,
+1 Les expéditions sont faites sous forme de copie manuscrite,
 dactylographiée en première frappe ou imprimée. Elles peuvent aussi être
 délivrées en double ou en photocopie.
 2 Les expéditions sont établies sur papier de format A4. Le Service est
 compétent pour fixer des normes relatives à la qualité du papier.
 3 Le notaire veille à la sauvegarde du secret professionnel lors de
 l’établissement des expéditions.
-1
-
 Art. 14
 Ecriture et formules
 Le Service peut, au besoin, édicter des prescriptions concernant le
@@ -248,38 +246,35 @@ Art. 15
 
 Registres (art. 76 LN)
 a) Enumération
+
 Le notaire tient les registres suivants :
 – registre A : pour les minutes et pour les actes délivrés en brevet, à
 l’exception des légalisations et des vidimus ;
 – registre B : pour les actes concernant les dispositions pour cause de
 mort ;
-– registre C : pour les titres déposés.
+–
+
+registre C : pour les titres déposés.
 
 5
 
-261.11
-
 Notariat – R
 
+261.11
+
 Art. 16
-
 b) Contenu
-
 1 Le notaire inscrit dans le registre approprié, jour par jour, sans blanc ni
-
 interligne, et par ordre de numérotation, tous les actes et titres qu’il reçoit.
 2 Le registre B contient la mention des testaments et pactes successoraux
-
 reçus par le notaire, des testaments olographes déposés chez lui (art. 147
 LACCS) et des actes concernant leur ouverture ou leur retrait.
 3 Les registres sont munis de répertoires alphabétiques.
 4 Le Service peut donner des instructions au sujet du contenu des registres.
+
 Art. 17
-
 Conservation des actes (art. 70, 76 LN)
-
 1 Les minutes et leurs annexes sont reliées ou classées selon un système
-
 agréé par le Service.
 2 Il en est de même pour les copies des actes délivrés en brevet.
 3 La procuration concernant un cautionnement (art. 493 al. 6 CO) reste
@@ -301,11 +296,8 @@ Numérotation (art. 76 LN)
 Les actes doivent porter l’indication du registre ainsi que le numéro sous
 lequel ils y figurent.
 Art. 19
-
 Contrôle de la survie des testateurs et des actes déposés
-
 1 Le notaire délivre un récépissé aux testateurs qui lui remettent en dépôt
-
 des dispositions pour cause de mort.
 2 Les testaments ainsi que les pactes successoraux reçus en dépôt doivent
 être annoncés au Registre central des testaments ; cette annonce n’a pas lieu
@@ -325,16 +317,14 @@ en dépôt vivent encore.
 certificat d’héritiers, le notaire interroge le Registre central des testaments
 sur l’existence de dispositions pour cause de mort enregistrées.
 Art. 20
-
 Propriété des actes et registres
-
-1
-
 Les actes et registres notariaux, ainsi que leurs annexes, sont une
 propriété publique confiée aux soins des notaires.
 2 Si un acte notarié est reçu par plusieurs notaires, il doit ressortir de l’acte
 quel est le notaire qui a la garde de la minute ; les autres notaires doivent
 conserver une copie.
+1
+
 CHAPITRE IV
 Dépôt des actes et registres
 Art. 21
@@ -364,7 +354,6 @@ c) Liquidation
 
 la liquidation de l’étude.
 2 Il procède notamment à la remise aux ayants droit des expéditions et des
-
 autres titres déposés et au dépôt des pièces aux Archives dans un délai de
 six mois, sauf prolongation accordée par le Service.
 3 Il avise le Service de la fin des opérations de liquidation.
@@ -378,10 +367,9 @@ Notariat – R
 4 Le notaire désigné est compétent pour établir les expéditions ultérieures
 
 qui pourraient être demandées.
+
 Art. 24
-
 Suspension d’un notaire (art. 13bis, 42 LN)
-
 Lorsque le Conseil d’Etat suspend un notaire de ses fonctions, il indique
 dans son arrêté si et dans quelle mesure les dispositions des articles 21 à 23
 ci-dessus sont applicables.
@@ -400,16 +388,14 @@ Frais
 1 Les frais de l’inventaire de l’étude sont à la charge du notaire ou de ses
 
 héritiers.
-2 Le notaire supporte les frais des inspections extraordinaires nécessitées
 
-par l’état de son étude ou son attitude.
-3 Les frais d’inventaire et d’inspection extraordinaire sont fixés dans les
+2 Le notaire supporte les frais d’inspection de son étude.
+3 Les frais d’inventaire et d’inspection sont fixés entre 500 et 1000 francs,
 
-limites de 100 à 1000 francs, débours non compris.
+débours non compris.
+
 Art. 27
-
 Abrogation
-
 Le règlement d’exécution du 29 décembre 1967 de la loi sur le notariat du
 20 septembre 1967 est abrogé.
 Art. 28
