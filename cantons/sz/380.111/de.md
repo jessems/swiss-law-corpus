@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.111"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/82632/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16755"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 9 Abs. 2 des Gesetzes über die Sozialhilfe vom 18. Mai 1983[^2]
+gestützt auf § 9 Abs. 2 des Gesetzes über die Sozialhilfe vom 18. Mai 1983,[^2]
 
 beschliesst:
 
@@ -33,35 +33,42 @@ beschliesst:
 
 <sup>1</sup> Zuständig für die Aufgaben gemäss § 10 des Gesetzes ist das Departement des Innern. Sie werden vom Amt für Gesundheit und Soziales bearbeitet. Der Regierungsrat und das Departement können diesem Amt weitere Aufgaben zuweisen.
 
-<sup>2</sup> Das Departement ist befugt, über den Vollzug des Gesetzes administrative Weisungen und Richtlinien zu erlassen. Es ist insbesondere auch für den Erlass einheitlicher Anzeige-, Abrechnungs- und anderer Formulare besorgt, die von der Materialverwaltung der Staatskanzlei zum Selbstkostenpreis abgegeben werden.
+<sup>2</sup> Das Departement ist befugt, über den Vollzug des Gesetzes administrative Weisungen und Richtlinien zu erlassen. Es ist insbesondere auch für den Erlass einheitlicher Anzeige-, Abrechnungs- und anderer Formulare besorgt.
 
-###### § 3 Spezialdienste
+###### § 3[^5] Spezialdienste
 
-<sup>1</sup> Sofern der Kanton besondere Spezialdienste im Sinne von § 13 des Gesetzes privaten Institutionen überträgt, sind die Einzelheiten vertraglich zu regeln.
+<sup>1</sup> Sofern der Kanton Spezialdienste im Sinne von § 13 des Gesetzes privaten Institutionen überträgt, sind die Einzelheiten vertraglich zu regeln.
 
 <sup>2</sup> Diese Verträge bedürfen der Genehmigung des Regierungsrates.
+
+<sup>3</sup> Spezialdienste von kantonaler Bedeutung sind:
+
+- a) die Fachstelle Schuldenfragen;
+- b) die Paar- und Familienberatung.
 
 # II. Wirtschaftliche Hilfe
 
 ## 1. Allgemeine Grundsätze
 
-###### § 4 Anwendbares Recht
+###### § 4[^6] Anwendbares Recht
 
-Soweit das Gesetz oder diese Verordnung nichts anderes vorschreiben, sind die Bestimmungen des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger, sinngemäss auch im innerkantonalen Verhältnis anwendbar.
+<sup>1</sup> Soweit das Gesetz oder diese Verordnung nichts anderes vorschreiben, sind die Bestimmungen des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^7] sinngemäss auch im innerkantonalen Verhältnis anwendbar.
 
-###### § 5[^5] Art und Mass
+<sup>2</sup> Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) sind für den Vollzug der individuellen Sozialhilfe wegleitend, soweit das Gesetz und diese Verordnung keine andere Regelung vorsehen.
 
-<sup>1</sup> Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Gesetzes und dieser Verordnung sowie nach den örtlichen Verhältnissen des Unterstützungswohnsitzes, wobei die zuständige Fürsorgebehörde nach pflichtgemässem Ermessen entscheidet.
+<sup>3</sup> Der Regierungsrat kann ergänzende Vorschriften zur Anwendung der SKOS-Richtlinien erlassen oder Ausnahmen vorsehen.
 
-<sup>2</sup> Für die Bemessung der Hilfe haben die Empfehlungen und Richtsätze der Schweizerischen Konferenz für öffentliche Sozialhilfe (SKOS) wegleitenden Charakter.
+###### § 5[^8] Art und Mass
+
+Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des Gesetzes und dieser Verordnung sowie nach den örtlichen Verhältnissen des Unterstützungswohnsitzes, wobei die zuständige Fürsorgebehörde nach pflichtgemässem Ermessen entscheidet.
 
 ###### § 6 Eigene Mittel
 
 Zu den eigenen Mitteln (§ 15 des Gesetzes) gehören insbesondere alle Einkünfte und das Vermögen, Versicherungsleistungen und Sonderhilfen aufgrund besonderer Erlasse sowie familienrechtliche Unterhalts- und Unterstützungsansprüche. Zuwendungen von privater Seite sind angemessen zu berücksichtigen.
 
-###### § 7 Übernahme von Schulden
+###### § 7[^9] Übernahme von Schulden
 
-<sup>1</sup> Wirtschaftliche Hilfe wird in der Regel nur für die laufenden Bedürfnisse des Hilfsempfängers gewährt.
+<sup>1</sup> Wirtschaftliche Hilfe wird in der Regel nur für die laufenden Bedürfnisse der Hilfe suchenden Person gewährt.
 
 <sup>2</sup> Schulden, insbesondere für Mietzinsen und Krankenkassenprämien, können ausnahmsweise übernommen werden, wenn dadurch eine bestehende oder drohende Notlage behoben werden kann (§ 3 Abs. 1 des Gesetzes).
 
@@ -69,9 +76,9 @@ Zu den eigenen Mitteln (§ 15 des Gesetzes) gehören insbesondere alle Einkünft
 
 Bestehen erhebliche Ansprüche gegenüber Dritten, so kann die Gewährung wirtschaftlicher Hilfe davon abhängig gemacht werden, dass sie an die Fürsorgebehörde abgetreten werden, soweit sie nicht von Gesetzes wegen an diese übergehen.
 
-###### § 9 Bedingungen
+###### § 9[^10] Bedingungen
 
-<sup>1</sup> Die Gewährung wirtschaftlicher Hilfe kann mit Bedingungen verbunden werden, wenn dadurch die richtige Verwendung der Hilfe sichergestellt werden soll oder die Lage des Hilfsempfängers und seiner Angehörigen verbessert werden kann (§ 3 Abs. 2 und 3 und § 4 Abs. 2 des Gesetzes).
+<sup>1</sup> Die Gewährung wirtschaftlicher Hilfe kann mit Bedingungen verbunden werden, wenn dadurch die richtige Verwendung der Hilfe sichergestellt werden soll oder die Lage der Hilfe suchenden Person und ihrer Angehörigen verbessert werden kann (§ 3 Abs. 2 und 3 und § 4 Abs. 2 des Gesetzes).
 
 <sup>2</sup> Bedingungen können insbesondere bestehen in
 
@@ -80,19 +87,38 @@ Bestehen erhebliche Ansprüche gegenüber Dritten, so kann die Gewährung wirtsc
 - c) Einkommensverwaltung durch eine geeignete Person oder Stelle;
 - d) Bestimmungen über die richtige Verwendung der wirtschaftlichen Hilfe, über die Aufnahme einer zumutbaren Arbeit oder über andere Verhaltensregeln, die nach den Umständen angebracht erscheinen.
 
-###### § 10 Auskunfts- und Meldepflicht
+###### § 10[^11] Auskunfts- und Meldepflicht
 
-Wer um wirtschaftliche Hilfe nachsucht, oder sie erhält, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu gewähren und Änderungen in seinen Verhältnissen umgehend zu melden.
+<sup>1</sup> Wer um wirtschaftliche Hilfe nachsucht oder sie erhält, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu gewähren und Änderungen in seinen Verhältnissen umgehend zu melden.
+
+<sup>2</sup> Die Fürsorgebehörde ist berechtigt, bei Dritten Auskünfte einzuholen, die sie für die Erfüllung ihrer Aufgaben benötigt, wenn Zweifel an der Richtigkeit oder Vollständigkeit der Angaben oder Unterlagen bestehen.
+
+<sup>3</sup> Die Fürsorgebehörde informiert die Hilfe suchende Person in der Regel vorgängig über Auskünfte, die über sie eingeholt werden.
+
+###### § 10a[^12] Amtshilfe, Mitwirkungspflichten
+
+<sup>1</sup> Fürsorgebehörden sind untereinander und gegenüber den kantonalen Amtsstellen zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist.
+
+<sup>2</sup> Verwaltungs- und Justizbehörden des Kantons, der Bezirke und Gemeinden sowie die mit der Erfüllung öffentlicher Aufgaben betrauten Organisationen und Personen sind bei konkretem Verdacht auf unrechtmässige Erwirkung von Sozialhilfeleistungen untereinander zur Zusammenarbeit und Auskunftserteilung verpflichtet.
+
+###### § 10b[^13] Ermittlung des Sachverhalts
+
+<sup>1</sup> Die Fürsorgebehörde kann die Ermittlung des Sachverhalts mit Leistungsauftrag an Spezialisten übertragen, wenn:
+
+- a) der begründete Verdacht besteht, dass eine Person unrechtmässig Leistungen bezieht, bezogen hat oder zu erhalten versucht;
+- b) die Fürsorgebehörde und der Sozialdienst die eigenen Mittel zur Ermittlung des Sachverhalts ausgeschöpft haben.
+
+<sup>2</sup> Der Leistungsauftrag legt unter Berücksichtigung der Bestimmungen des Gesetzes, dieser Verordnung und des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^14] die Rechte und Pflichten des beauftragten Spezialisten fest.
 
 ## 2. Zuständigkeit und Verfahren nach Bundesrecht
 
-###### § 11[^6] Zuständigkeit
+###### § 11[^15] Zuständigkeit
 
-<sup>1</sup> Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^7] ist das Amt für Gesundheit und Soziales.
+<sup>1</sup> Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^16] ist das Amt für Gesundheit und Soziales.
 
 <sup>2</sup> Einsprachen im Sinne von Art. 33 des Bundesgesetzes erhebt das Amt für Gesundheit und Soziales. Das Departement des Innern ist zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung gemäss Art. 34 des Bundesgesetzes.
 
-###### § 12[^8] Verfahren
+###### § 12[^17] Verfahren
 
 <sup>1</sup> Erachtet eine Fürsorgebehörde eine Einsprache, einen Abweisungsbeschluss oder eine Beschwerde als gegeben, so hat sie dies innert 10 Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe der kantonalen Stelle schriftlich mitzuteilen.
 
@@ -100,98 +126,122 @@ Wer um wirtschaftliche Hilfe nachsucht, oder sie erhält, hat über seine Verhä
 
 ## 3. Verwandtenunterstützung und Rückerstattung
 
-###### § 13 Verwandtenunterstützung
+###### § 13[^18] Verwandtenunterstützung
 
 <sup>1</sup> Bei Gewährung von wirtschaftlicher Hilfe hat die Fürsorgebehörde zu prüfen, ob unterstützungspflichtige Verwandte im Sinne von Art. 328/29 ZGB vorhanden sind.
 
-<sup>2</sup> Wo die Voraussetzungen gegeben sind und es die Verhältnisse rechtfertigen, sind die Pflichtigen zur Hilfe aufzufordern und ist zwischen ihnen und den Hilfsempfängern zu vermitteln.
+<sup>2</sup> Wo die Voraussetzungen gegeben sind und es die Verhältnisse rechtfertigen, sind die Pflichtigen zur Hilfe aufzufordern und ist zwischen ihnen und der Hilfe suchenden Person zu vermitteln.
 
 <sup>3</sup> Ist eine Verwandtenunterstützung nicht rechtzeitig oder nicht ausreichend erhältlich, so ist die nötige wirtschaftliche Hilfe zu gewähren.
 
-###### § 14 Rückerstattung: – a) Finanziell besonders günstige Verhältnisse
+###### § 14[^19] Rückerstattung: – a) Finanziell besonders günstige Verhältnisse
 
-<sup>1</sup> Finanziell besonders günstige Verhältnisse im Sinne von § 25 Abs. 1 des Gesetzes liegen vor, wenn der Hilfsempfänger zu einem Vermögen gekommen ist, das ihm die Rückerstattung der empfangenen Hilfe ohne Einschränkung einer angemessenen Lebenshaltung erlaubt.
+<sup>1</sup> Finanziell besonders günstige Verhältnisse im Sinne von § 25 Abs. 1 des Gesetzes liegen vor, wenn die Hilfe suchende Person zu einem Vermögen gekommen ist, das ihr die Rückerstattung der empfangenen Hilfe ohne Einschränkung einer angemessenen Lebenshaltung erlaubt.
 
-<sup>2</sup> Hilfsempfänger, die durch eigenen Arbeitserwerb in finanziell günstige Verhältnisse gelangen, sind in der Regel nicht rückerstattungspflichtig.
+<sup>2</sup> Hilfe suchende Personen, die durch eigenen Arbeitserwerb in finanziell günstige Verhältnisse gelangen, sind in der Regel nicht rückerstattungspflichtig.
 
-###### § 15 b) Nicht realisierbare Vermögenswerte
+###### § 15[^20] b) Nicht realisierbare Vermögenswerte
 
-<sup>1</sup> Hat ein Hilfsempfänger Grundeigentum oder andere erhebliche Vermögenswerte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm eine Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfsempfänger zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
+<sup>1</sup> Hat eine Hilfe suchende Person Grundeigentum oder andere erhebliche Vermögens-werte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm eine Rückerstattungsverpflichtung verlangt werden. Darin hat sich die Hilfe suchende Person zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
 
 <sup>2</sup> Bei Grundeigentum ist diese Forderung grundpfandrechtlich sicherzustellen.
 
-###### § 15a[^9] c) Leistungen bei eingetragener Partnerschaft
+###### § 15a[^21] c) Leistungen bei eingetragener Partnerschaft
 
-Der Rückerstattungsanspruch im Sinne von § 25 Abs. 2 des Gesetzes erstreckt sich auf die Leistungen, die der Hilfsempfänger für seinen eingetragenen Partner während der Dauer der Eintragung erhalten hat.
+Der Rückerstattungsanspruch im Sinne von § 25 Abs. 2 des Gesetzes erstreckt sich auf die Leistungen, die die Hilfe suchende Person für ihren eingetragenen Partner während der Dauer der Eintragung erhalten hat.
 
 # III. Persönliche Hilfe
 
-###### § 16 Arten der Hilfen
+###### § 16[^22] Arten der Hilfen
 
-Zur persönlichen Hilfe gehören insbesondere:
+<sup>1</sup> Zur persönlichen Hilfe gehören insbesondere:
 
-- a) die Beratung und Betreuung;
-- b) die Vermittlung von Spezialberatung und -betreuung;
-- c) die Vermittlung von ärztlicher, pflegerischer oder psychologischer Behandlung;
-- d) die Vermittlung von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten;
-- e) die Unterstützung bei der Suche nach Lehr- und Arbeitsstellen;
-- f) die Durchführung von Einkommensverwaltungen;
-- g) die Vermittlung wirtschaftlicher Hilfe.
+- a) Beratung in persönlichen Notlagen;
+- b) Beratung zur finanziellen Existenzsicherung;
+- c) Beratung bei kinder- und jugendrelevanten Fragen und Problemen;
+- d) die Vermittlung von Spezialberatung und –betreuung;
+- e) die Vermittlung von ärztlicher, pflegerischer oder psychologischer Behandlung;
+- f) die Vermittlung von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten;
+- g) die Unterstützung bei der Wohnungssuche;
 
-###### § 16a[^10] Notschlafstellen
+h die Unterstützung bei der Suche nach Lehr- und Arbeitsstellen;
+
+- i) die Vermittlung von Arbeitseinsätzen und Beschäftigungsprogrammen;
+- j) die Vermittlung wirtschaftlicher Hilfe.
+
+<sup>2</sup> Um die Eingliederung der Hilfesuchenden und ihre finanzielle Unabhängigkeit zu fördern, wirken die Fürsorgebehörden und Sozialdienste bei der Interinstitutionellen Zusammenarbeit mit und arbeiten mit anderen Leistungserbringern zusammen.
+
+###### § 16a[^23] Notschlafstellen
 
 <sup>1</sup> Bei der Errichtung und beim Betrieb von Notschlafstellen für Obdachlose arbeiten die Gemeinden auf regionaler Ebene zusammen. Sie übernehmen Betriebs- und Defizitbeiträge für gemeinsam oder für von einem privaten Träger für die Gemeinden betriebene Notschlafstellen.
 
 <sup>2</sup> Die Einzelheiten sind vertraglich zu regeln.
 
-###### § 17 Einbringen von Leistungen
+###### § 17[^24] Einbringen von Leistungen
 
-Im Rahmen der persönlichen Hilfe können für Hilfesuchende jene Beiträge und Leistungen geltend gemacht werden, auf die sie einen Rechtsanspruch haben, soweit hiefür nicht eine andere Stelle zuständig ist.
+Im Rahmen der persönlichen Hilfe können für Hilfe suchende Personen jene Beiträge und Leistungen geltend gemacht werden, auf die sie einen Rechtsanspruch haben, soweit hiefür nicht eine andere Stelle zuständig ist.
 
-###### § 18 Freiwilligkeit
+###### § 18[^25] Freiwilligkeit
 
-<sup>1</sup> Gegen den Willen des Hilfesuchenden dürfen keine Anordnungen oder Massnahmen getroffen werden.
+<sup>1</sup> Gegen den Willen der Hilfe suchenden Person dürfen keine Anordnungen oder Massnahmen getroffen werden.
 
 <sup>2</sup> Vorbehalten bleiben Bedingungen, die gemäss § 9 dieser Verordnung mit wirtschaftlicher Hilfe verbunden worden sind.
 
-###### § 19 Personelle Anforderungen
+###### § 19[^26] Personelle Anforderungen
 
-Personen, die Hilfesuchende im Rahmen des Gesetzes und dieser Verordnung beraten und betreuen, müssen aufgrund ihrer Ausbildung oder bisherigen Tätigkeit dafür geeignet sein.
+Personen, die Hilfe suchende Personen im Rahmen des Gesetzes und dieser Verordnung beraten und betreuen, müssen aufgrund ihrer Ausbildung oder bisherigen Tätigkeit dafür geeignet sein.
 
-###### § 20 Kosten
+###### § 20[^27] Kosten
 
 <sup>1</sup> Die persönliche Hilfe wird unentgeltlich geleistet.
 
-<sup>2</sup> Die Stelle, welche persönliche Hilfe gewährt, ist jedoch nicht verpflichtet, eine über die gewöhnliche Beratung und Betreuung hinausgehende Hilfeleistung zu übernehmen, für die der Hilfesuchende selber aufkommen kann.
+<sup>2</sup> Die Stelle, welche persönliche Hilfe gewährt, ist jedoch nicht verpflichtet, eine über die gewöhnliche Beratung und Betreuung hinausgehende Hilfeleistung zu übernehmen, für die die Hilfe suchende Person selber aufkommen kann.
 
-<sup>3</sup> Können die Kosten einer notwendigen Hilfeleistung vom Hilfesuchenden nicht aufgebracht werden, so ist der zuständigen Fürsorgebehörde mit dem Einverständnis des Hilfesuchenden Mitteilung zu machen.
+<sup>3</sup> Können die Kosten einer notwendigen Hilfeleistung von der Hilfe suchenden Person nicht aufgebracht werden, so ist der zuständigen Fürsorgebehörde mit dem Einverständnis der Hilfe suchenden Person Mitteilung zu machen.
 
 <sup>4</sup> Die Erhebung angemessener Kostenbeiträge gemäss § 34 Abs. 4 des Gesetzes für aufwendige Spezialberatungen und Therapien bleibt vorbehalten.
 
 # IV. Heime und andere Betriebe
 
-###### §§ 21 – 29[^11]
+###### §§ 21 – 29[^28]
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### §§ 30 – 31[^12]
+###### §§ 30 – 31[^29]
 
 ###### § 32 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.[^13]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.[^30]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19-191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d) und vom 23. Juni 2009 (BetreuVO, GS 22-67b).
+[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19-191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d), vom 23. Juni 2009 (BetreuVO, GS 22-67b) und vom 26. November 2013 (GS 23-85).
 [^2]: SRSZ 380.100.
 [^3]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 23. Juni 2009.
-[^4]: Abs. 1 in der Fassung vom 23. Juni 2009.
-[^5]: Abs. 2 in der Fassung vom 23. Juni 2009.
-[^6]: Abs. 1 und 2 in der Fassung vom 23. Juni 2009.
+[^4]: Abs. 1 in der Fassung vom 23. Juni 2009; Abs. 2 in der Fassung vom 26 November 2013.
+[^5]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 26. November 2013.
+[^6]: Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
 [^7]: SR 851.1.
-[^8]: Abs. 2 in der Fassung vom 23. Juni 2009.
-[^9]: Neu eingefügt am 19. Dezember 2006.
-[^10]: Neu eingefügt am 20. Oktober 1992.
-[^11]: Aufgehoben am 23. Juni 2009.
-[^12]: Aufgehoben am 23. Juni 2009.
-[^13]: Inkrafttreten der Änderungen: vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1. Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51) und vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1463).
+[^8]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 26. November 2013.
+[^9]: Abs. 1 in der Fassung vom 26. November 2013.
+[^10]: Abs. 1 in der Fassung vom 26. November 2013.
+[^11]: Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
+[^12]: Neu eingefügt am 26. November 2013.
+[^13]: Neu eingefügt am 26. November 2013.
+[^14]: SRSZ 140.410.
+[^15]: Abs. 1 und 2 in der Fassung vom 23. Juni 2009.
+[^16]: SR 851.1.
+[^17]: Abs. 2 in der Fassung vom 23. Juni 2009.
+[^18]: Abs. 2 in der Fassung vom 26. November 2013.
+[^19]: Fassung vom 26. November 2013.
+[^20]: Abs. 1 in der Fassung vom 26. November 2013.
+[^21]: Fassung vom 26. November 2013.
+[^22]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. November 2013.
+[^23]: Neu eingefügt am 20. Oktober 1992.
+[^24]: Fassung vom 26. November 2013.
+[^25]: Abs. 1 in der Fassung vom 26. November 2013.
+[^26]: Fassung vom 26. November 2013.
+[^27]: Abs. 2 und 3 in der Fassung vom 26. November 2013.
+[^28]: Aufgehoben am 23. Juni 2009.
+[^29]: Aufgehoben am 23. Juni 2009.
+[^30]: Änderungen vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1. Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1463) und vom 26. November 2013 am 1. Januar 2014 (Abl 2013 2788) in Kraft getreten.
