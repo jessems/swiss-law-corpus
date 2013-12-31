@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Ordinanza del 4 aprile 2007 sul trattamento dei dati personali nell'Amministrazione federale delle dogane (Ordinanza sul trattamento dei dati nell'AFD)"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20131001-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nell’Amministrazione federale delle dogane
 631.061
 
 (Ordinanza sul trattamento dei dati nell’AFD)1
-del 4 aprile 2007 (Stato 1° ottobre 2013)
+del 4 aprile 2007 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3 e 112 capoverso 5 della legge del 18 marzo 20051
@@ -154,7 +154,7 @@ trattamento efficiente dei dati.
 
 2
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 
@@ -271,7 +271,7 @@ RS 235.11
 RU 2011 6093 art. 29]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
 [RU 2003 1638, 2004 625, 2004 2019]
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Art. 14
 
@@ -362,7 +362,7 @@ accesso ai dati necessari per il disbrigo dei loro compiti.
 
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 2
@@ -456,7 +456,7 @@ possono trattarli.
 
 RS 941.31
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 4
@@ -535,7 +535,7 @@ RS 641.81
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 6
 
@@ -634,7 +634,7 @@ hanno accesso ai dati.
 
 RS 641.811
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 817
@@ -747,7 +747,7 @@ i collaboratori della Polizia giudiziaria federale competenti in materia di
 lotta contro il riciclaggio di denaro e il finanziamento del terrorismo hanno
 accesso ai dati mediante procedura di richiamo.
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 9
@@ -838,7 +838,7 @@ I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
 
 16
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 10
@@ -927,7 +927,7 @@ I collaboratori competenti dell’Ufficio federale dell’agricoltura hanno acce
 RS 632.91
 RS 910.1
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 12
@@ -1039,7 +1039,7 @@ I dati contenuti nei sistemi d’informazione vengono cancellati dopo dieci anni
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 13
 
@@ -1164,7 +1164,7 @@ RS 748.01
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 15
 
@@ -1251,7 +1251,7 @@ RS 741.51
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 17
 
@@ -1335,7 +1335,7 @@ DGD hanno accesso ai dati e possono trattarli.
 
 RS 641.811
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 19
@@ -1406,7 +1406,7 @@ RS 747.201.1
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 21
 
@@ -1530,7 +1530,7 @@ RS 641.31
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 23
 
@@ -1635,7 +1635,7 @@ Nuovo testo giusta l’art. 44 n. 1 lett. a dell’O del 14 ott. 2009 sull’imp
 tabacco, in vigore dal 1° gen. 2010 (RU 2009 5577).
 RS 641.31
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 24a48
@@ -1744,7 +1744,7 @@ Introdotto dall’art. 44 n. 1 lett. b dell’O del 14 ott. 2009 sull’imposizi
 in vigore dal 1° gen. 2010 (RU 2009 5577).
 RS 641.31
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 25
@@ -1837,7 +1837,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora gli art. 62 e 63 della LF del 12 giu. 2009
 (RS 641.20).
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 27
@@ -1948,7 +1948,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’art. 62 della LF del 12 giu. 2009
 (RS 641.20).
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 29
@@ -2060,7 +2060,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora gli art. 23 e 62 della LF del 12 giu. 2009
 (RS 641.20).
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 31
@@ -2178,7 +2178,7 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 all. n. II 5. RU 2009 5203 art. 110]. Vedi ora gli art. 24 e 62 della LF del 12 giu. 2009
 (RS 641.20).
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 33
@@ -2287,7 +2287,7 @@ all. n. II 5. RU 2009 5203 art. 110]. Vedi ora l’art. 75 della LF del 12 giu. 
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 35
 
@@ -2373,7 +2373,7 @@ I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 36
 
@@ -2459,7 +2459,7 @@ I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 3764
 
@@ -2593,7 +2593,7 @@ RS 641.611
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 39
 
@@ -2712,7 +2712,7 @@ RS 641.611
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 41
 
@@ -2832,7 +2832,7 @@ I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni
 RS 641.61
 RS 641.611
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 43
@@ -2961,7 +2961,7 @@ RS 641.611
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato A 45
 
@@ -3034,7 +3034,7 @@ Allegato A 45a87
 Prova del bilancio ecologico globale positivo e delle condizioni di
 produzione socialmente accettabili per carburanti provenienti da
 materie prime rinnovabili
-(art. 12b cpv. 2 lett. b della LF del 21 giu. 199688 sull’imposizione degli oli minerali; art. 19c e
+(art. 12b cpv. 3 lett. b della LF del 21 giu. 199688 sull’imposizione degli oli minerali; art. 19c e
 19d dell’O del 20 nov. 199689 sull’imposizione degli oli minerali)
 
 1. Scopo
@@ -3086,11 +3086,12 @@ La sezione Imposta sugli oli minerali della DGD gestisce il sistema d’informaz
 
 58
 
-Introdotto dal n. III 2 dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+Introdotto dal n. III 2 dell’O del 30 gen. 2008 (RU 2008 583). Aggiornato dal n. I dell’O
+del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3835).
 RS 641.61
 RS 641.611
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 
@@ -3109,10 +3110,112 @@ I controllori aziendali hanno accesso ai dati.
 I collaboratori dell’AFD hanno accesso, via Intranet, ai dati dei numeri 2.1–
 2.7.
 
-5. Termine di custodia
-I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
+5. Comunicazione dei dati all’Ufficio federale dell’energia
+L’AFD comunica regolarmente all’Ufficio federale dell’energia i dati di cui al
+numero 2.
+6. Termine di custodia
+I dati contenuti nel sistema d’informazione vengono distrutti dopo dieci anni.
 
 59
+
+631.061
+
+Ordinamento generale
+
+Allegato A 45b90
+
+Carburanti provenienti da materie prime rinnovabili per la
+produzione di energia elettrica
+(art. 12b cpv. 3 lett. b, 27 e 29 della LF del 21 giu. 199691 sull’imposizione degli oli minerali;
+art. 19c, 19d, 68 e 71 dell’O del 20 nov. 199692 sull’imposizione degli oli minerali; art. 7a
+della LF del 26 giu. 199893 sull’energia; appendice 1.5 numero 6.4 dell’O del 7 dic. 199894
+sull’energia; n. 6.4 della «Direttiva sulla rimunerazione a copertura dei costi per l’immissione
+in rete di energia elettrica (RIC), art. 7a OEn, Biomassa – appendice 1.5 OEn» del 1° gen.
+201495)
+
+1. Scopo
+Il sistema d’informazione serve alla vigilanza delle aziende svizzere che fabbricano
+carburanti provenienti da materie prime rinnovabili con i quali producono energia
+elettrica.
+2. Contenuto
+Il sistema d’informazione può contenere i seguenti dati:
+
+90
+91
+92
+93
+94
+95
+
+60
+
+1.
+
+dati personali e indirizzi di persone fisiche o giuridiche e di associazioni di
+persone che fabbricano carburanti provenienti da materie prime rinnovabili
+con i quali producono energia elettrica;
+
+2.
+
+designazione della merce, voce di tariffa e numero convenzionale di statistica;
+
+3.
+
+indicazioni sulla provenienza delle materie prime e sulla fabbricazione delle
+merci, come pure sui produttori o sui fornitori delle merci;
+
+4.
+
+informazioni sulla procedura di produzione e sull’azienda;
+
+5.
+
+in caso di agevolazione fiscale ai sensi dell’articolo 19a capoverso 1
+dell’ordinanza sull’imposizione degli oli minerali:
+a. numero della prova,
+b. data di accettazione della prova del bilancio globale ecologico positivo,
+c. data di accettazione della documentazione che attesta che le esigenze
+minime relative alle condizioni di produzione socialmente accettabili
+sono soddisfatte,
+d. data di scadenza delle prove;
+
+Introdotto dal n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3835).
+RS 641.61
+RS 641.611
+RS 730.0
+RS 730.01
+La direttiva può essere scaricata gratuitamente dal sito dell’Ufficio federale dell’energia:
+www.bfe.admin.ch > Temi > Approvvigionamento elettrico > Energia elettrica proveniente da fonti rinnovabili > Rimunerazione a copertura dei costi per l’immissione in rete
+di energia elettrica > Documenti utili > Direttive.
+
+O sul trattamento dei dati AFD
+
+6.
+
+631.061
+
+numero e data dell’ultimo controllo, risultato, annotazione concernente un
+secondo controllo.
+
+3. Competenza e organizzazione
+La sezione Imposta sugli oli minerali della DGD gestisce il sistema d’informazione.
+4. Accesso e trattamento
+1.
+
+I collaboratori competenti della sezione Imposta sugli oli minerali della
+DGD hanno accesso ai dati e possono trattarli.
+
+2.
+
+I controllori aziendali hanno accesso ai dati.
+
+5. Comunicazione dei dati all’Ufficio federale dell’energia
+L’AFD comunica regolarmente all’Ufficio federale dell’energia i dati di cui al
+numero 2.
+6. Termine di custodia
+I dati contenuti nel sistema d’informazione vengono distrutti dopo dieci anni
+
+61
 
 631.061
 
@@ -3122,8 +3225,8 @@ Allegato A 46
 
 Schedario dei richiedenti nell’ambito dei contributi
 all’esportazione e del traffico di perfezionamento
-(art. 12 LD in combinato disposto con la LF del 13 dic. 197490 su l’importazione e
-l’esportazione dei prodotti agricoli trasformati e l’O del 22 dic. 200491 sui contributi
+(art. 12 LD in combinato disposto con la LF del 13 dic. 197496 su l’importazione e
+l’esportazione dei prodotti agricoli trasformati e l’O del 22 dic. 200497 sui contributi
 all’esportazione)
 
 1. Scopo
@@ -3147,23 +3250,23 @@ La sezione Agevolazioni doganali, contributi all’esportazione e traffico di pe
 I collaboratori competenti della sezione Agevolazioni doganali, contributi all’esportazione e traffico di perfezionamento della DGD hanno accesso ai dati e possono
 trattarli.
 
-90
-91
+96
+97
 
-60
+62
 
 RS 631.111.72
 [RU 2005 533, 2006 867 all. n. 1, 2007 1469 all. 4 n. 16, 2011 3331 all. n. 7.
 RU 2011 5939 art. 21]. Vedi ora l’O del 23 nov. 2011 (RS 632.111.723).
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato A 47
 
 Impegni d’impiego per agevolazioni doganali in base allo scopo
 d’impiego
-(art. 14 LD; art. 51 OD92)
+(art. 14 LD; art. 51 OD98)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -3208,23 +3311,24 @@ I collaboratori dell’AFD hanno accesso ai dati via Intranet.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo dieci anni.
 
-92
+98
 
 RS 631.01
 
-61
+63
 
 631.061
 
 Ordinamento generale
 
-Allegato A 4893
+Allegato A 4899
 
 Operatori economici autorizzati
 («Authorised Economic Operators», AEO)
-(art. 2 cpv. 2 LD in esecuzione dell’art. 11 e dell’allegato II dell’Accordo del 25 giugno 200994
-tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei controlli
-e delle formalità nei trasporti di merci e le misure doganali di sicurezza; art. 112a–112q OD95)
+(art. 2 cpv. 2 LD in esecuzione dell’art. 11 e dell’allegato II dell’Accordo del 25 giugno
+2009100 tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei
+controlli e delle formalità nei trasporti di merci e le misure doganali di sicurezza; art. 112a–
+112q OD101)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -3276,17 +3380,17 @@ rischi o della gestione della qualifica di AEO.
 3. Competenza e organizzazione
 La DGD e le direzioni di circondario gestiscono il sistema d’informazione.
 
-93
-94
-95
+99
+100
+101
 
-62
+64
 
 Introdotto dal n. III dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6233).
 RS 0.631.242.05
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 
@@ -3307,7 +3411,7 @@ c. l’autorità che ha emanato la decisione (n. 2 punto 8).
 L’AFD e la Commissione europea si scambiano regolarmente i dati di cui al
 numero 2 punti 1–5, 7 e 8.
 
-63
+65
 
 631.061
 
@@ -3317,7 +3421,7 @@ Allegato B 1
 
 Permessi per varcare il confine fuori dei punti di passaggio
 autorizzati
-(art. 22 LD; art. 6 dell’O del 6 mar. 200096 sul traffico pesante)
+(art. 22 LD; art. 6 dell’O del 6 mar. 2000102 sul traffico pesante)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e g
@@ -3347,9 +3451,9 @@ Le sezioni Esercizio delle direzioni di circondario e gli uffici doganali posson
 gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-96
+102
 
-64
+66
 
 1.
 
@@ -3370,14 +3474,14 @@ degli uffici doganali hanno accesso ai dati.
 
 RS 641.811
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato B 2
 
 Imposizione doganale di veicoli
-(art. 14–24 della LF del 21 giu. 199697 sull’imposizione degli autoveicoli; art. 21–31 LD;
-art. 14–18 OD98)
+(art. 14–24 della LF del 21 giu. 1996103 sull’imposizione degli autoveicoli; art. 21–31 LD;
+art. 14–18 OD104)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -3417,8 +3521,8 @@ sistema d’informazione. I dati summenzionati possono essere suddivisi in singo
 sistemi d’informazione.
 4. Accesso e trattamento
 
-97
-98
+103
+104
 
 1.
 
@@ -3432,7 +3536,7 @@ I collaboratori competenti degli uffici doganali del circondario hanno accesso a
 RS 641.51
 RS 631.01
 
-65
+67
 
 631.061
 
@@ -3441,10 +3545,10 @@ Ordinamento generale
 Allegato B 3
 
 Traffico di confine e di transito
-(Conv. del 5 feb. 195899 tra la Svizzera e la Germania sul traffico di confine e di transito;
-Conv. del 30 apr. 1947100 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
-31 gen. 1938101 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
-limitrofe; Conv. del 2 lug. 1953102 tra la Svizzera e l’Italia per il traffico di frontiera ed il
+(Conv. del 5 feb. 1958105 tra la Svizzera e la Germania sul traffico di confine e di transito;
+Conv. del 30 apr. 1947106 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
+31 gen. 1938107 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
+limitrofe; Conv. del 2 lug. 1953108 tra la Svizzera e l’Italia per il traffico di frontiera ed il
 pascolo)
 
 1. Scopo
@@ -3473,12 +3577,12 @@ Le sezioni Tariffa e regimi doganali delle direzioni di circondario (direzione d
 dogane di Ginevra: sezione Esercizio) possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-99
-100
-101
-102
+105
+106
+107
+108
 
-66
+68
 
 1.
 
@@ -3495,7 +3599,7 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato B 4
@@ -3527,7 +3631,7 @@ gestire il sistema d’informazione.
 I collaboratori competenti della sezione Tariffa e regimi doganali hanno accesso ai
 dati e possono trattarli.
 
-67
+69
 
 631.061
 
@@ -3536,10 +3640,10 @@ Ordinamento generale
 Allegato B 5
 
 Traffico rurale di confine
-(Conv. del 5 feb. 1958103 tra la Svizzera e la Germania sul traffico di confine e di transito;
-Conv. del 30 apr. 1947104 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
-31 gen. 1938105 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
-limitrofe; Conv. del 2 lug. 1953106 tra la Svizzera e l’Italia per il traffico di frontiera ed il
+(Conv. del 5 feb. 1958109 tra la Svizzera e la Germania sul traffico di confine e di transito;
+Conv. del 30 apr. 1947110 tra la Svizzera e l’Austria relativa al traffico di confine; Conv. del
+31 gen. 1938111 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste
+limitrofe; Conv. del 2 lug. 1953112 tra la Svizzera e l’Italia per il traffico di frontiera ed il
 pascolo)
 
 1. Scopo
@@ -3565,12 +3669,12 @@ Le sezioni Tariffa e regimi doganali delle direzioni di circondario (direzione d
 dogane di Ginevra: sezione Esercizio) possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-103
-104
-105
-106
+109
+110
+111
+112
 
-68
+70
 
 1.
 
@@ -3586,16 +3690,16 @@ RS 0.631.256.916.31
 RS 0.631.256.934.99
 RS 0.631.256.945.41
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato B 6
 
 Controlli posticipati dell’origine
-(O del 28 mag. 1997107 sull’approntamento delle prove d’origine; accordi secondo l’all. 1
-all’O del 27 giu. 1995108 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui
+(O del 28 mag. 1997113 sull’approntamento delle prove d’origine; accordi secondo l’all. 1
+all’O del 27 giu. 1995114 sulle aliquote di dazio per le merci nel traffico con gli Stati con cui
 esistono accordi di libero scambio [escluse l’AELS e la CE]; accordi secondo l’art. 1 dell’O
-dell’8 mar. 2002109 sul libero scambio)
+dell’8 mar. 2002115 sul libero scambio)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e d
@@ -3638,22 +3742,22 @@ I collaboratori competenti delle direzioni di circondario hanno accesso:
 a. ai dati del proprio sistema d’informazione e possono trattarli;
 b. ai dati dei sistemi d’informazione degli uffici doganali del circondario.
 
-107
+113
 
 [RU 1997 1382, 2005 2289, 2006 1079, 2007 1469 all. 4 n. 21, 2008 1833 all. n. 2.
 RU 2012 3477 art. 21 cpv. 1]. Vedi ora l’O del 23 mag. 2012 sul rilascio delle prove
 dell’origine (RS 946.32).
-108 RS 632.319
-109 [RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 all. n. 3 2901 2995 all. 4 n. II 8
+114 RS 632.319
+115 [RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 all. n. 3 2901 2995 all. 4 n. II 8
 4659, 2007 1469 all. 4 n. 22 2273 3417. RU 2008 3519 art. 7]. Vedi ora l’O del 18 giu.
 2008 sul libero scambio 1 (RS 632.421.0).
 
-69
+71
 
 631.061
 2.
 
-70
+72
 
 Ordinamento generale
 
@@ -3661,14 +3765,14 @@ I collaboratori competenti degli uffici doganali hanno accesso:
 a. ai dati del proprio sistema d’informazione e possono trattarli;
 b. ai dati del sistema d’informazione della direzione di circondario gerarchicamente superiore.
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato B 7
 
 Elenco delle inchieste penali condotte dalle Sezioni inquirenti
 delle direzioni di circondario
-(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 1974110 sul diritto
+(art. 128 LD in combinato disposto con gli art. 32–72 della LF del 22 mar. 1974116 sul diritto
 penale amministrativo)
 
 1. Scopo
@@ -3726,11 +3830,11 @@ dati.
 
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
-110
+116
 
 RS 313.0
 
-71
+73
 
 631.061
 
@@ -3740,8 +3844,8 @@ Allegato B 8
 
 Importazione di prodotti delle zone franche dell’Alta Savoia e
 del Paese di Gex
-(Lodo del 1° dic. 1933111 concernente l’importazione in Svizzera dei prodotti delle zone
-franche dell’Alta Savoia e del Paese di Gex; art. 6 del R del 1° dic. 1933112 concernente le
+(Lodo del 1° dic. 1933117 concernente l’importazione in Svizzera dei prodotti delle zone
+franche dell’Alta Savoia e del Paese di Gex; art. 6 del R del 1° dic. 1933118 concernente le
 importazioni in Svizzera dei prodotti delle zone franche)
 
 1. Scopo
@@ -3771,10 +3875,10 @@ La sezione Esercizio della direzione delle dogane di Ginevra può gestire il sis
 d’informazione.
 4. Accesso e trattamento
 
-111
-112
+117
+118
 
-72
+74
 
 1.
 
@@ -3789,13 +3893,13 @@ RS 0.631.256.934.953
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato C 1
 
 Reporting, analisi dei rischi e statistica a livello di ufficio
 doganale
-(art. 21–31 LD; art. 75–83 OD113)
+(art. 21–31 LD; art. 75–83 OD119)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a–c
@@ -3831,7 +3935,7 @@ eventuali provvedimenti adottati.
 Ogni ufficio doganale può gestire un sistema d’informazione. Esso può anche ripartire i dati raccolti in tre sistemi d’informazione (reporting, analisi dei rischi e statistica).
 4. Accesso e trattamento
 
-113
+119
 
 1.
 
@@ -3845,7 +3949,7 @@ dati.
 
 RS 631.01
 
-73
+75
 
 631.061
 
@@ -3854,7 +3958,7 @@ Ordinamento generale
 Allegato C 2
 
 Sistemi informatici degli impianti a raggi X
-(art. 21–-31 LD; art. 75–83 OD114)
+(art. 21–-31 LD; art. 75–83 OD120)
 
 1. Scopo
 I sistemi d’informazione servono, ai sensi dell’articolo 110 capoverso 2 lettere a–c
@@ -3891,9 +3995,9 @@ indicazioni relative all’importazione e all’esportazione di merci a rischio.
 I collaboratori competenti degli uffici doganali gestiscono i sistemi d’informazione.
 4. Accesso e trattamento
 
-114
+120
 
-74
+76
 
 1.
 
@@ -3906,13 +4010,13 @@ dati e possono trattarli.
 
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato C 3
 
 Certificati d’ammissione per libretti TIR
-(Conv. doganale del 14 nov. 1975115 concernente il trasporto internazionale di merci con
+(Conv. doganale del 14 nov. 1975121 concernente il trasporto internazionale di merci con
 libretti TIR, Convenzione TIR)
 
 1. Scopo
@@ -3952,11 +4056,11 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione.
 I collaboratori competenti degli uffici doganali hanno accesso ai dati e possono
 trattarli.
 
-115
+121
 
 RS 0.631.252.512
 
-75
+77
 
 631.061
 
@@ -3965,7 +4069,7 @@ Ordinamento generale
 Allegato C 4
 
 Dichiarazioni doganali presso gli aerodromi
-(art. 151 OD116)
+(art. 151 OD122)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e f
@@ -4001,19 +4105,19 @@ superiori e dei relativi comandi delle regioni guardie di confine hanno accesso 
 5. Termine di custodia
 Le liste dei passeggeri vengono distrutte dopo 72 ore (art. 151 cpv. 4 OD).
 
-116
+122
 
-76
+78
 
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato C 5
 
 Valutazione dei piani di volo presso gli aerodromi
-(art. 151 OD117)
+(art. 151 OD123)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a, b e f
@@ -4033,7 +4137,7 @@ rilevamenti relativi ai controlli e ai loro risultati.
 L’ufficio doganale competente può gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-117
+123
 
 1.
 
@@ -4045,7 +4149,7 @@ I collaboratori competenti delle direzioni di circondario superiori e dei relati
 
 RS 631.01
 
-77
+79
 
 631.061
 
@@ -4055,7 +4159,7 @@ Allegato C 6
 
 Controllo degli aeromobili svizzeri ed esteri stazionati presso
 aerodromi svizzeri
-(art. 138–144 OD118)
+(art. 138–144 OD124)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -4088,9 +4192,9 @@ Gli uffici doganali competenti per i singoli aerodromi possono gestire un sistem
 d’informazione.
 4. Accesso e trattamento
 
-118
+124
 
-78
+80
 
 1.
 
@@ -4103,19 +4207,19 @@ I collaboratori competenti delle Sezioni inquirenti delle direzioni di circondar
 
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato C 7
 
 Autorizzazione per varcare il confine fuori dei posti autorizzati
 oppure fuori degli orari d’apertura degli uffici doganali
-(art. 6 dell’Acc. del 21 mag. 1970119 tra il Consiglio federale svizzero e il Governo della
+(art. 6 dell’Acc. del 21 mag. 1970125 tra il Consiglio federale svizzero e il Governo della
 Repubblica federale di Germania concernente il passaggio delle persone nel piccolo traffico
-di confine; art. 2 dell’Acc. del 13 giu. 1973120 tra la Confederazione Svizzera e la Repubblica
+di confine; art. 2 dell’Acc. del 13 giu. 1973126 tra la Confederazione Svizzera e la Repubblica
 Austriaca concernente il passaggio delle persone nel piccolo traffico di confine; art. 2 dell’Acc.
-del 1° ago. 1946121 tra la Svizzera e la Francia concernente il traffico di confine; art. 1 della
-Conv. tra la Svizzera e l’Italia del 2 lug. 1953122 per il traffico di frontiera ed il pascolo)
+del 1° ago. 1946127 tra la Svizzera e la Francia concernente il traffico di confine; art. 1 della
+Conv. tra la Svizzera e l’Italia del 2 lug. 1953128 per il traffico di frontiera ed il pascolo)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e b
@@ -4152,10 +4256,10 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione. Se opport
 sistema è gestito dalla direzione di circondario gerarchicamente superiore.
 4. Accesso e trattamento
 
-119
-120
-121
-122
+125
+126
+127
+128
 
 1.
 
@@ -4171,7 +4275,7 @@ RS 0.631.256.916.33
 RS 0.631.256.934.91
 RS 0.631.256.945.41
 
-79
+81
 
 631.061
 
@@ -4180,7 +4284,7 @@ Ordinamento generale
 Allegato C 8
 
 Elenco delle masserizie di trasloco
-(art. 14 OD123)
+(art. 14 OD129)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -4205,19 +4309,19 @@ Tutti gli uffici doganali possono gestire un sistema d’informazione.
 I collaboratori competenti degli uffici doganali hanno accesso ai dati e possono
 trattarli.
 
-123
+129
 
-80
+82
 
 RS 631.01
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 631.061
 Allegato C 9
 
 Perquisizione personale e perquisizione di veicoli
-(art. 36, 100 e 102 LD; art. 222 e 225 OD124)
+(art. 36, 100 e 102 LD; art. 222 e 225 OD130)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e h
@@ -4260,20 +4364,20 @@ guardie di confine hanno accesso ai dati.
 5. Termine di custodia
 I dati contenuti nel sistema d’informazione vengono cancellati dopo due anni.
 
-124
+130
 
 RS 631.01
 
-81
+83
 
 631.061
 
 Ordinamento generale
 
-Allegato C 10125
+Allegato C 10131
 
 Protezione delle specie
-(art. 95 LD in combinato disposto con gli art. 28, 34–38, 40 e 41 dell’O del 4 set. 2013126
+(art. 95 LD in combinato disposto con gli art. 28, 34–38, 40 e 41 dell’O del 4 set. 2013132
 sulla circolazione delle specie di fauna e di flora protette)
 
 1. Scopo
@@ -4284,8 +4388,8 @@ al controllo dei casi in sospeso;
 
 2.
 
-alla stesura dell’elenco dei beni protetti consegnati all’Ufficio federale di
-veterinaria.
+alla stesura dell’elenco dei beni protetti consegnati all’Ufficio federale della
+sicurezza alimentare e di veterinaria133.
 
 2. Contenuto
 Il sistema d’informazione può contenere i seguenti dati:
@@ -4299,13 +4403,13 @@ genere e quantità dei beni protetti sequestrati;
 
 3.
 
-eventuale annotazione relativa alla consegna all’Ufficio federale di veterinaria.
+eventuale annotazione relativa alla consegna all’Ufficio federale della sicurezza alimentare e di veterinaria.
 
 3. Competenza e organizzazione
 Gli uffici doganali di Zurigo-Aeroporto, Ginevra-Aeroporto e Basilea-MulhouseAeroporto possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-125
+131
 
 1.
 
@@ -4318,18 +4422,21 @@ I collaboratori competenti delle Sezioni inquirenti delle direzioni di circondar
 
 Aggiornato dal n. II 2 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di fauna
 e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
-126 RS 453.0
+132 RS 453.0
+133 La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 
-82
+84
 
 631.061
 
-Ordinanza sul trattamento dei dati AFD
+O sul trattamento dei dati AFD
 
 Allegato C 11
 
 Elenco degli indirizzi TTPCP
-(art. 5 della L del 19 dic. 1997127 sul traffico pesante)
+(art. 5 della L del 19 dic. 1997134 sul traffico pesante)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettera a LD,
@@ -4350,7 +4457,7 @@ dati personali e indirizzo professionale della persona di contatto.
 Tutti gli uffici doganali possono gestire un sistema d’informazione.
 4. Accesso e trattamento
 
-127
+134
 
 1.
 
@@ -4362,7 +4469,7 @@ I collaboratori competenti delle Sezioni inquirenti delle direzioni di circondar
 
 RS 641.81
 
-83
+85
 
 631.061
 
@@ -4373,7 +4480,7 @@ Allegato C 12
 Riscossione dell’imposta sulla controprestazione per l’impiego
 di beni importati per esposizioni e congressi e imposti sulla base
 del regime doganale dell’ammissione temporanea
-(art. 76 cpv. 1 lett. g e 82 LIVA128)
+(art. 76 cpv. 1 lett. g e 82 LIVA135)
 
 1. Scopo
 Il sistema d’informazione serve, ai sensi dell’articolo 110 capoverso 2 lettere a e g
@@ -4413,9 +4520,9 @@ sistema d’informazione.
 4. Accesso e trattamento
 I collaboratori competenti dei rispettivi uffici doganali hanno accesso ai dati e possono trattarli.
 
-128
+135
 
-84
+86
 
 [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
