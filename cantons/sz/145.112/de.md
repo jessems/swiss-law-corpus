@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/82159/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf-layout"
 ---
@@ -15,17 +15,17 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 21h, 23 Abs. 3, 32 Abs. 2 Bst. d, 40, 44 und 67 Abs. 3 der Personal- und Besoldungsverordnung vom 26. Juni 1991[^2] sowie auf § 46 Abs. 3 der Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006[^3] und § 25 Abs. 2 der Verordnung über die Mittelschulen vom 20. Mai 2009[^4],
+gestützt auf §§ 21 Bst. h, 23 Abs. 3, 32 Abs. 2 Bst. d, 33, 44, 51 Abs. 2, 55, 60 Bst. a und 67 Abs. 3 des Personalgesetzes vom 26. Juni 1991[^2] sowie auf § 8 Abs. 3 und 4 des Gesetzes über die Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006[^3] und § 25 Abs. 2 des Mittelschulgesetzes,[^4]
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^5] Geltungsbereich
 
 <sup>1</sup> Dieses Reglement gilt für alle Lehrpersonen, die an den kantonalen Mittel- und Berufsfachschulen Unterricht erteilen.
 
-<sup>2</sup> Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach der Personal- und Besoldungsverordnung und den entsprechenden Ausführungserlassen.
+<sup>2</sup> Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach dem Personalgesetz[^6] und den entsprechenden Ausführungserlassen.
 
 <sup>3</sup> In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses der Lehrpersonen.
 
@@ -35,16 +35,16 @@ In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf beide Ge
 
 # II. Arbeitsverhältnisse
 
-###### § 3 Stellenplan
+###### § 3[^7] Stellenplan
 
-Für den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der entsprechenden Ausführungserlasse.
+Für den Stellenplan gelten die Bestimmungen des Personalgesetzes[^8] und der entsprechenden Ausführungserlasse.
 
-###### § 4 Anstellungsbehörde
+###### § 4[^9] Anstellungsbehörde
 
 <sup>1</sup> Die Zuständigkeit der Anstellung richtet sich:
 
-- a) in den Berufsfachschulen nach der Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung;
-- b) in den Mittelschulen nach der Verordnung über die Mittelschulen.
+- a) in den Berufsfachschulen nach dem Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung;[^10]
+- b) in den Mittelschulen nach dem Mittelschulgesetz.[^11]
 
 ###### § 5 Probeverhältnis
 
@@ -132,9 +132,9 @@ Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Proze
 
 <sup>2</sup> Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
 
-###### § 16 Entschädigung für besondere Funktionen und Aufgaben
+###### § 16[^12] Entschädigung für besondere Funktionen und Aufgaben
 
-<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach der Verordnung über die Entschädigung der nebenamtlichen Richtern, Erziehungsräte und ausserparlamentarischen Kommissionsmitgliedern vom 29. Oktober 1997[^5] entschädigt.
+<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29. Oktober 1997[^13] entschädigt.
 
 <sup>2</sup> Der Regierungsrat erlässt Richtlinien über die Entschädigung und die Festsetzung von Entlastungen für Lehrpersonen, die neben ihrem beruflichen Auftrag gemäss § 8 zusätzliche besondere Funktionen oder Aufgaben im Dienst der Schule übernehmen.
 
@@ -186,11 +186,11 @@ Das Dienstaltersgeschenk kann nicht in Form eines besoldeten Urlaubs bezogen wer
 
 ###### § 25 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^6] aufgehoben.
+Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^14] aufgehoben.
 
 ###### § 26 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^7]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^15]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -230,10 +230,18 @@ Lohnklasse 18
 
 Die Richtpositionen sind eine Lohnklasse tiefer als die in Punkt A definierten Richtpositionen.
 
-[^1]: GS 23-54.
+[^1]: GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 145.110.
 [^3]: SRSZ 622.110.
 [^4]: SRSZ 623.110.
-[^5]: SRSZ 140.520.
-[^6]: GS 19-624.
-[^7]: Abl 2012 2534.
+[^5]: Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^6]: SRSZ 145.110.
+[^7]: Fassung vom 17. Dezember 2013.
+[^8]: SRSZ 145.110.
+[^9]: Fassung vom 17. Dezember 2013.
+[^10]: SRSZ 622.110.
+[^11]: SRSZ 623.110.
+[^12]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^13]: SRSZ 140.520.
+[^14]: GS 19-624.
+[^15]: Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
