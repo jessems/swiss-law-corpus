@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/29834/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -453,7 +453,7 @@ Gerichtsschreiberin oder einen Gerichtsschreiber ad hoc und vereidigt diese
 Person.
 Art. 27
 Weibelinnen und Weibel
-1 Soweit eine Gerichtsbehörde über Weibelinnen oder Weibel verfügt,
+Soweit eine Gerichtsbehörde über Weibelinnen oder Weibel verfügt,
 nehmen diese die Aufgaben wahr, die ihnen von der Gerichtsbehörde
 übertragen werden; sie erhalten von der Behörde, der sie unterstellt sind, die
 nötigen Weisungen.
@@ -463,6 +463,8 @@ Generalsekretärin oder des Generalsekretärs derjenigen Behörde, der sie
 unterstellt sind.
 3 Die Weibelinnen und Weibel können auf der Gerichtsschreiberei der
 Behörde, der sie unterstellt sind, zu Büroarbeiten angehalten werden.
+1
+
 Art. 28
 Anstellung des Personals
 1 Die Gerichtsschreiberinnen und Gerichtsschreiber, die Mitarbeiterinnen und
@@ -472,14 +474,10 @@ der Behörde, der sie unterstellt sind vereidigt.
 2 Die Mitarbeiterinnen und Mitarbeiter der Gerichtsschreiberei des
 Kantonsgerichts werden von diesem angestellt.
 Art. 29
-
 Organisationsreglement
-
 1 Soweit nicht im Gesetz geregelt, bestimmen die Gerichtsbehörden ihre
-
 Organisation in einem Reglement. Bleibt eine Behörde untätig, so erlässt
 das Kantonsgericht das Reglement.
-
 2 Die Artikel 49 und 66 Abs. 2 bleiben vorbehalten.
 
 Art. 30
@@ -609,7 +607,9 @@ Kantonsrichterinnen und Kantonsrichter
 1 Das Kantonsgericht besteht aus 12 bis 16 Richterinnen und Richtern und
 
 mindestens gleich vielen Ersatzrichterinnen und Ersatzrichtern.
+
 2 Das Amt des Kantonsrichters bzw. der Kantonsrichterin kann in einer
+
 50 %-Stelle ausgeübt werden; es dürfen aber höchstens zwei Vollzeitstellen
 auf 50 %-Stellen aufgeteilt werden.
 Art. 38
@@ -1030,9 +1030,9 @@ Offizierinnen und Offizieren der Gerichtspolizei überträgt.
 
 19
 
-130.1
-
 Justizgesetz
+
+130.1
 
 Die Befugnisse der Kantonspolizei richten sich nach der
 Spezialgesetzgebung und nach der Strafprozessordnung. In Fällen der
@@ -1044,11 +1044,8 @@ geregelt.
 3. ABSCHNITT
 Staatsanwaltschaft
 Art. 66
-
 Organisation
-
 1 Die Staatsanwaltschaft hat ihren Sitz in Freiburg. Sie ist für den ganzen
-
 Kanton zuständig.
 2 Die Staatsanwaltschaft legt in einem Reglement ihre Organisation und
 Arbeitsweise fest, soweit dies nicht im Gesetz geregelt ist. Das Reglement
@@ -1155,9 +1152,7 @@ Stellung
 1 Das Zwangsmassnahmengericht im Sinne der Artikel 18 StPO und 7 Abs.
 
 1 Bst. a JStPO ist für das ganze Kantonsgebiet zuständig.
-
 2 Es kann einem Gericht, das vom Staatsrat bezeichnet wird, administrativ
-
 zugewiesen werden, verfügt dort über seine Zustelladresse und darf sowohl
 die Infrastruktur als auch das Personal dieses Gerichts für seine
 Aufgabenerfüllung in Anspruch nehmen.
@@ -1255,16 +1250,21 @@ hauptsächlich Vermögensdelikte oder Urkundenfälschungen betreffen,
 wenn ihre Abklärung besondere wirtschaftliche Kenntnisse oder die
 Würdigung einer grossen Zahl von Beweisurkunden erfordert.
 Art. 80
+
 c) Arbeitsweise
+
 1 Das Wirtschaftsstrafgericht tagt unter dem Vorsitz der Präsidentin bzw.
+
 des Präsidenten mit vier Beisitzenden.
-2 Das Wirtschaftsstrafgericht tagt in der Regel am Gerichtsstand der
+Das Wirtschaftsstrafgericht tagt in der Regel am Gerichtsstand der
 Strafverfolgung. Es kann die Räumlichkeiten der anderen Gerichtsbehörden
 benutzen.
 3 Das Wirtschaftsstrafgericht wählt zu seiner Gerichtsschreiberin oder
 seinem Gerichtsschreiber eine Person, die bei einer ordentlichen Behörde
 eine solche Funktion ausübt, oder stellt jemanden zu diesem Zweck für die
 Dauer der betreffenden Verfahren an.
+2
+
 Art. 81
 
 Jugendstrafgericht
@@ -1431,14 +1431,12 @@ Arbeitsweise der Kommissionen des Staates sind subsidiär anwendbar.
 
 Art. 93
 Mitglieder
-Die Mitglieder des Justizrates werden vom Grossen Rat für eine
+1 Die Mitglieder des Justizrates werden vom Grossen Rat für eine
 individuelle Dauer von fünf Jahren einzeln gewählt. Ihre Mitgliedschaft
 endet ausserdem von Rechts wegen, wenn sie aus der Behörde oder der
 Personengruppe, die sie vertreten, ausscheiden.
 2 Die Bestimmungen des Verwaltungsrechtspflegegesetzes über den
 Ausstand gelten für den Justizrat sinngemäss.
-1
-
 Art. 94
 Vorsitz
 Der Justizrat bezeichnet für die Dauer von drei Jahren seine Präsidentin
@@ -1842,10 +1840,17 @@ Gerichtsbehörde festgesetzt wurde.
 3 Das für die Beziehungen zur richterlichen Gewalt zuständige Amt 2)
 fordert gegebenenfalls die im Rahmen der unentgeltlichen Rechtspflege
 erbrachten Leistungen zurück.
+4 Um periodisch zu überprüfen, ob die Bedingungen für eine solche
+Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen
+Gewalt zuständige Amt im Abrufverfahren auf die Daten des für die
+direkten Steuern zuständigen kantonalen Amtes 3) und der Betreibungsämter
+zugreifen; die Bestimmungen des Datenschutzes bleiben vorbehalten. Der
+Staatsrat legt die Modalitäten in einem Reglement fest.
 1
 
 1) Heute: Sicherheits- und Justizdirektion.
 2) Heute: Amt für Justiz.
+3) Heute : Kantonale Steuerverwaltung.
 
 Art. 124
 
@@ -1865,6 +1870,12 @@ a) Grundlagen
 Die Verfahrensleitung kann den Gegenstand der Mediation beschränken.
 2 Bei Familienverfahren, bei denen die Interessen von Kindern berührt
 werden, namentlich bei Fragen des Sorgerechts und des Besuchrechts, kann
+35
+
+Justizgesetz
+
+130.1
+
 die Richterin oder der Richter die Eltern mit deren Zustimmung an eine
 Mediatorin oder einen Mediator überweisen; die Mediatorin oder der
 Mediator hat den Auftrag, die Parteien anzuhören und zu beraten, damit eine
@@ -1872,23 +1883,11 @@ Konventionallösung getroffen werden kann.
 3 Die Anerkennung und Einrichtung von Familienberatungsstellen nach
 Artikel 171 des Schweizerischen Zivilgesetzbuches (ZGB) bleibt
 vorbehalten.
-35
-
-130.1
-
-Justizgesetz
-
-Der Staatsrat regelt durch Verordnung die Voraussetzungen für die
+4 Der Staatsrat regelt durch Verordnung die Voraussetzungen für die
 Zulassung als Mediatorin oder Mediator. Es können staatliche
 Mediationsstellen eingerichtet werden.
-4
-
-Art. 126
-
-b) Stellung der Mediatorinnen und Mediatoren
-
+Art. 126 b) Stellung der Mediatorinnen und Mediatoren
 1 Die Mediatorinnen und Mediatoren sind unabhängig und unparteiisch. Für
-
 sie gelten die Ausstandsgründe des anwendbaren Verfahrensrechts.
 2 Die Mediatorinnen und Mediatoren sind über alle Umstände, die sie bei
 ihrer Tätigkeit erfahren, zur Verschwiegenheit verpflichtet.
@@ -1912,6 +1911,13 @@ Rechtspflege erfüllt sind.
 3 Der Staatsrat setzt durch Verordnung den Tarif für die Kosten der
 Mediation fest und bestimmt die Entschädigung der Mediatorinnen und
 Mediatoren bei unentgeltlicher Mediation.
+
+36
+
+130.1
+
+Justizgesetz
+
 2. KAPITEL
 Zivilprozessuale Bestimmungen
 Art. 128
@@ -1922,34 +1928,37 @@ Urteilsberatung (Art. 54 ZPO)
 2 Das Gericht kann mit Zustimmung der Parteien Beratungen in
 
 Anwesenheit der Parteien oder der Öffentlichkeit durchführen.
+Art. 129
 
-36
+Parteivertretung vor Miet- und Arbeitsgericht (Art. 68 ZPO)
 
-130.1
+1 Vor Mietgericht können sich die Parteien auch durch eine Eigentümer-
 
-Justizgesetz
-
-Art. 129 Parteivertretung vor Miet- und Arbeitsgericht (Art. 68 ZPO)
-1 Vor Mietgericht können sich die Parteien auch durch eine Eigentümeroder Mietervertretung oder die Verwalterin oder den Verwalter des
+oder Mietervertretung oder die Verwalterin oder den Verwalter des
 Mietgegenstands vertreten oder verbeiständen lassen.
 2 Vor Arbeitsgericht können sich die Parteien auch durch eine Vertreterin
 oder einen Vertreter der Gewerkschaften oder der Arbeitgeber vertreten
 oder verbeiständen lassen.
-Art. 130 Kosten in Mietsachen (Art. 116 ZPO)
-1 Keine Gerichtskosten werden erhoben bei Mietstreitigkeiten über
+Art. 130
+
+Kosten in Mietsachen (Art. 116 ZPO)
+
+Keine Gerichtskosten werden erhoben bei Mietstreitigkeiten über
 Wohnräume, wenn die Hauptwohnung des Mieters betroffen ist und diese
 keine Luxuswohnung darstellt.
 2 Wenn dem Gericht hohe Auslagen entstehen, insbesondere weil ein
 Gutachten eingeholt werden musste, können den Parteien nach Massgabe
 ihres Unterliegens die Auslagen überbunden werden.
-Art. 131 Prozessleitung (Art. 124 ZPO)
+1
+
+Art. 131
+
+Prozessleitung (Art. 124 ZPO)
+
 Bei einer Kollegialbehörde erfolgt die Prozessleitung durch die Präsidentin
 oder den Präsidenten, sofern sie nicht an ein Gerichtsmitglied delegiert
 wird.
-Art. 132
-
-Vollstreckung (Art. 343 ZPO)
-
+Art. 132 Vollstreckung (Art. 343 ZPO)
 Zuständige Behörde im Sinne von Artikel 343 Abs. 3 ZPO ist die
 Kantonspolizei.
 Art. 133
@@ -1962,6 +1971,13 @@ Vollstreckung öffentlicher Urkunden (Art. 347 ff. ZPO)
 Abs. 1 ZPO ist zu richten an:
 a) die Notariatsperson, welche die zu vollstreckende Urkunde erstellt hat,
 oder
+
+37
+
+130.1
+
+Justizgesetz
+
 b) die Notariatsperson, die vom zuständigen Amt für das Notariatswesen 1)
 bestimmt wurde.
 3 Die Notarin oder der Notar eröffnet die verlangte Verfügung nach Artikel
@@ -1971,12 +1987,6 @@ bestimmt wurde.
 Art. 134 Schiedsgerichtsbarkeit (Art. 356 ZPO)
 1 Ein Appellationshof des Kantonsgerichts ist zuständig für Beschwerden
 und Revisionsgesuche sowie für die Entgegennahme des Schiedsspruchs
-37
-
-130.1
-
-Justizgesetz
-
 zur Hinterlegung und für die Bescheinigung der Vollstreckbarkeit im Sinne
 von Artikel 356 Abs. 1 ZPO.
 2 In allen anderen Fällen, in denen in einem Schiedsverfahren die
@@ -2010,20 +2020,15 @@ worden ist, kann vor den freiburgischen Behörden nicht mehr in Frage
 gestellt werden.
 1
 
-Art. 136 Nationale Rechtshilfe (Art. 43 ff. StPO)
-1 Die interkantonale Rechtshilfe in Strafsachen richtet sich nach
+Art. 136
+
+Nationale Rechtshilfe (Art. 43 ff. StPO)
+
+Die interkantonale Rechtshilfe in Strafsachen richtet sich nach
 Bundesrecht.
 2 Bei Straftaten nach kantonalem Recht wird Rechtshilfe gewährt, sofern
 der ersuchende Kanton Gegenrecht hält; sie richtet sich nach Bundesrecht
 und den kantonalen Spezialbestimmungen.
-Art. 137 Internationale Rechtshilfe (Art. 54 f. StPO)
-Die internationale Rechtshilfe in Strafsachen richtet sich nach
-Bundesrecht.
-2 Die Generalstaatsanwältin oder der Generalstaatsanwalt vertritt den
-Kanton Freiburg bei Verhandlungen mit ausländischen Behörden über die
-Abtretung oder die Übernahme der Strafverfolgung, es sei denn, die
-internationalen Verträge sehen den direkten Geschäftsverkehr zwischen den
-zuständigen Behörden vor.
 1
 
 38
@@ -2032,7 +2037,15 @@ zuständigen Behörden vor.
 
 Justizgesetz
 
-Die Präsidentin oder der Präsident der Strafkammer bezeichnet die
+Art. 137 Internationale Rechtshilfe (Art. 54 f. StPO)
+1 Die internationale Rechtshilfe in Strafsachen richtet sich nach
+Bundesrecht.
+2 Die Generalstaatsanwältin oder der Generalstaatsanwalt vertritt den
+Kanton Freiburg bei Verhandlungen mit ausländischen Behörden über die
+Abtretung oder die Übernahme der Strafverfolgung, es sei denn, die
+internationalen Verträge sehen den direkten Geschäftsverkehr zwischen den
+zuständigen Behörden vor.
+3 Die Präsidentin oder der Präsident der Strafkammer bezeichnet die
 Richterin oder den Richter, die oder der für die Vollstreckbarerklärung
 (Exequatur) zuständig ist.
 4 Im Übrigen ist die mit der Sache befasste Behörde oder die
@@ -2042,8 +2055,6 @@ Rechtshilfegesuche,
 die
 ihren
 Tätigkeitsbereich betreffen, entgegenzunehmen oder zu stellen.
-3
-
 Art. 138 Gerichtsberichterstattung (Art. 72 StPO)
 Das
 Kantonsgericht
@@ -2076,19 +2087,15 @@ a) dem Gesetz über den Datenschutz (DSchG);
 b) dem Reglement über die Sicherheit der Personendaten (DSR);
 c) den Richtlinien des Kantonsgerichts über die Vorarchivierung von
 Gerichtsakten.
-Art. 141
-
-Parteieigenschaft (Art. 104 Abs. 2 StPO)
-
-Eine kantonale Behörde kann sich im Strafverfahren als Partei
-konstituieren, soweit das Gesetz dies vorsieht.
-
 39
 
 130.1
 
 Justizgesetz
 
+Art. 141 Parteieigenschaft (Art. 104 Abs. 2 StPO)
+Eine kantonale Behörde kann sich im Strafverfahren als Partei
+konstituieren, soweit das Gesetz dies vorsieht.
 Art. 142
 
 Rechtsvertretung
@@ -2130,18 +2137,19 @@ Gerichtsschreiber delegieren. Sie kann die Einvernahme eines Opfers der
 Polizei anvertrauen.
 2 Ausgeschlossen ist die Delegation in Verfahren wegen schwerer
 Straftaten.
-3
-Schwere Straftaten sind Delikte, für die das Gesetz eine
-Mindestfreiheitsstrafe von zwei Jahren vorschreibt oder bei denen der Tod
-eines Menschen verursacht wurde, sowie andere von der Staatsanwaltschaft
-durch Reglement bezeichnete Straftaten.
 1
 
 40
 
+Justizgesetz
+
 130.1
 
-Justizgesetz
+Schwere Straftaten sind Delikte, für die das Gesetz eine
+Mindestfreiheitsstrafe von zwei Jahren vorschreibt oder bei denen der Tod
+eines Menschen verursacht wurde, sowie andere von der Staatsanwaltschaft
+durch Reglement bezeichnete Straftaten.
+3
 
 Art. 146 Schutzmassnahmen (Art. 156 StPO)
 1 Bleiben Personen nach Abschluss des Verfahrens bedroht, so kann die für
@@ -2153,10 +2161,7 @@ Abs. 1 StPO ausstatten und ihnen die hierfür erforderlichen Dokumente
 ausstellen.
 3 Der Staatsrat bestimmt die Einzelheiten.
 
-Art. 147
-
-Beizug von Akten (Art. 194 StPO)
-
+Art. 147 Beizug von Akten (Art. 194 StPO)
 Die Gerichtsbehörden können im Abrufverfahren auf die Daten des für die
 direkten Steuern zuständigen kantonalen Amtes 1) sowie der
 Betreibungsämter zugreifen, sofern diese Daten für die Festlegung des
@@ -2182,16 +2187,6 @@ ohne Hausdurchsuchungsbefehl bewilligen (Art. 213 Abs. 2 StPO),
 d) wenn Gefahr im Verzug ist, die Untersuchung von nicht einsehbaren
 Körperöffnungen und Körperhöhlen und ohne Befehle Durchsuchungen
 anordnen (Art. 241 Abs. 3 StPO),
-e) eine Observation an allgemein zugänglichen Orten anordnen (Art. 282
-StPO).
-Art. 149
-
-b) Mithilfe der Öffentlichkeit (Art. 211 StPO)
-
-Hilft die Öffentlichkeit bei der Fahndung mit, so kann die
-Verfahrensleitung für Personen, deren Mitwirkung sich für den Ausgang
-
-1
 
 41
 
@@ -2199,12 +2194,20 @@ Verfahrensleitung für Personen, deren Mitwirkung sich für den Ausgang
 
 Justizgesetz
 
+e) eine Observation an allgemein zugänglichen Orten anordnen (Art. 282
+StPO).
+Art. 149 b) Mithilfe der Öffentlichkeit (Art. 211 StPO)
+1 Hilft die Öffentlichkeit bei der Fahndung mit, so kann die
+Verfahrensleitung für Personen, deren Mitwirkung sich für den Ausgang
 des Verfahrens als nützlich erweist, eine Belohnung vorsehen. Der Betrag
 der Belohnung wird mit Zustimmung der Präsidentin oder des Präsidenten
 der Strafkammer des Kantonsgerichts festgelegt.
 2 Der Staatsrat regelt auf dem Verordnungsweg die Einzelheiten und
 bestimmt die Beträge, die als Belohnung ausgerichtet werden können.
-Art. 150 c) Haftanstalt (Art. 234 StPO)
+Art. 150
+
+c) Haftanstalt (Art. 234 StPO)
+
 Die Verfahrensleitung entscheidet, ob eine Person in Untersuchungs- oder
 Sicherheitshaft aus medizinischen Gründen in ein Spital oder in eine
 psychiatrische Klinik einzuweisen ist.
@@ -2212,17 +2215,9 @@ Art. 151 d) Rechtsstellung der inhaftierten Person (Art. 235 StPO)
 Der Staatsrat regelt auf dem Verordnungsweg die Rechte und Pflichten der
 inhaftierten Personen, ihre Beschwerdemöglichkeiten und die
 Disziplinarmassnahmen.
-Art. 152
-
-e) Aufsicht über die Haftanstalten
-
-Die Aufsicht über
+Art. 152 e) Aufsicht über die Haftanstalten
+Die Aufsicht über die Haftanstalten
 Spezialgesetzgebung.
-Art. 153
-
-die
-
-Haftanstalten
 
 richtet
 
@@ -2232,16 +2227,11 @@ nach
 
 der
 
-f) Vorzeitiger Straf- und Massnahmenvollzug (Art. 236 StPO)
-
+Art. 153 f) Vorzeitiger Straf- und Massnahmenvollzug (Art. 236 StPO)
 Der vorzeitige Straf- und Massnahmenvollzug bedarf der Zustimmung der
 Vollzugsbehörde gemäss dem Einführungsgesetz zum Strafgesetzbuch.
-Art. 154
-
-g) Aussergewöhnliche Todesfälle (Art. 253 StPO)
-
+Art. 154 g) Aussergewöhnliche Todesfälle (Art. 253 StPO)
 1 Jede Ärztin und jeder Arzt ist verpflichtet, aussergewöhnliche Todesfälle
-
 unverzüglich der Polizei oder der Staatsanwaltschaft mitzuteilen.
 2 Die Folgen der Verletzung dieser Mitteilungspflicht bestimmen sich nach
 der Gesundheitsgesetzgebung.
@@ -2253,18 +2243,18 @@ Führungspersonen (Art. 286 ff. StPO)
 Einvernehmen mit dem für das Personalwesen zuständigen Amt die Rechte
 und Pflichten der Privatperson fest, die als verdeckte Ermittlerin oder
 verdeckter Ermittler angestellt sind.
+42
+
+130.1
+
+Justizgesetz
+
 2 Sie oder er handelt die notwendigen Verträge aus und schliesst sie ab.
 
 Für verdeckt ermittelnde Personen und Führungspersonen, die der
 Kantonspolizei angehören, gilt die Gesetzgebung über das Staatspersonal.
 
 3
-
-42
-
-130.1
-
-Justizgesetz
 
 Art. 156 Anzeigepflicht (Art. 302 StPO)
 Die Anzeigepflicht der Mitglieder anderer Behörden wird in der
@@ -2303,45 +2293,34 @@ Rechtskraft, wenn das Urteil auf Freiheitsstrafe, eine Massnahme oder
 gemeinnützige Arbeit lautet;
 b) eine Kopie der entsprechenden ausgefertigten Urteile oder der
 Strafbefehle;
+
 c) eine Kopie der ärztlichen Gutachten.
 2 Die für den Vollzug der strafrechtlichen Sanktionen zuständige Behörde
 kann verlangen, dass ihr das Gerichtsdossier zur Verfügung gestellt wird.
 Sie kann mit einem Abrufverfahren Zugriff auf die Daten erhalten, die zur
-Identifizierung der verurteilten Personen dienen oder die sich auf die
-ausgesprochenen strafrechtlichen Sanktionen oder den Bezug der Bussen
-und Geldstrafen beziehen.
-
 43
 
 130.1
 
 Justizgesetz
 
-Der Vollzug und die Vollstreckung der strafrechtlichen Sanktionen
+Identifizierung der verurteilten Personen dienen oder die sich auf die
+ausgesprochenen strafrechtlichen Sanktionen oder den Bezug der Bussen
+und Geldstrafen beziehen.
+3 Der Vollzug und die Vollstreckung der strafrechtlichen Sanktionen
 werden im Übrigen im Einführungsgesetz zum Strafgesetzbuch geregelt.
-
-3
-
 Art. 161 Vollzug von Geldleistungspflichten (Art. 442 StPO)
 Für die Einziehung von Geldleistungen ist die Behörde zuständig, die den
 Entscheid getroffen hat; diese Befugnis kann auf die Gerichtsschreiberin
 oder den Gerichtsschreiber übertragen werden.
-Art. 162
-
-Amtliche Bekanntmachungen (Art. 444 StPO)
-
+Art. 162 Amtliche Bekanntmachungen (Art. 444 StPO)
 Amtliche Bekanntmachungen werden von der Strafbehörde vorgenommen,
 deren Entscheid Anlass zur Bekanntmachung gab.
-Art. 163
-
-Vollzug von Sanktionen im Jugendstrafprozess (Art. 42 JStPO)
-
-Die Präsidentinnen und Präsidenten des Jugendstrafgerichts sind die
+Art. 163 Vollzug von Sanktionen im Jugendstrafprozess (Art. 42 JStPO)
+1 Die Präsidentinnen und Präsidenten des Jugendstrafgerichts sind die
 Vollzugsbehörde im Sinne der Jugendstrafprozessordnung.
 2 Zum Vollzug der Strafen und Massnahmen verfügen sie insbesondere
 über das für den Jugendschutz zuständige Amt 1).
-1
-
 1) Heute: Jugendamt.
 
 VIII. TITEL
@@ -2359,21 +2338,24 @@ beschliesst.
 Richter durchführen, deren Amt nicht ausgeschrieben worden ist.
 3 Sie werden auf das Ende ihrer Amtszeit wiedergewählt.
 
-Art. 165 b) Vizepräsidentinnen und Vizepräsidenten
+Art. 165
+
+b) Vizepräsidentinnen und Vizepräsidenten
+
 Vizepräsidentinnen und Vizepräsidenten, die vor Inkrafttreten dieses
 Gesetzes gewählt wurden, müssen die Wählbarkeitsvoraussetzungen nach
 Artikel 10 spätestens bis 1. Januar 2016 erfüllen.
-Art. 166
-
-c) Zusammensetzung des Kantonsgerichts
-
-Bis 1. Januar 2013 gehören dem Kantonsgericht an:
 44
 
 130.1
 
 Justizgesetz
 
+Art. 166
+
+c) Zusammensetzung des Kantonsgerichts
+
+Bis 1. Januar 2013 gehören dem Kantonsgericht an:
 a) zwölf bis sechzehn Richterinnen und Richter und mindestens ebenso
 viele Ersatzrichterinnen und Ersatzrichter;
 b) vier Beisitzerinnen und Beisitzer beim Steuergerichtshof, zwei
@@ -2429,15 +2411,14 @@ Staatsanwaltschaft (SGF 122.4.1);
 die
 
 b) das Gesetz vom 6. Oktober 2006 über den Justizrat (JRG) (SGF 130.1);
-c) das Gesetz vom 22. November 1949 über die Gerichtsorganisation
-(SGF 131.0.1);
-
 45
 
 Justizgesetz
 
 130.1
 
+c) das Gesetz vom 22. November 1949 über die Gerichtsorganisation
+(SGF 131.0.1);
 d) das Gesetz vom 11. Mai 2007 über die Wahl der Richterinnen und
 Richter und die Aufsicht über sie (RWAG) (SGF 131.0.2);
 e) das Gesetz vom 14. November 2007 über die Organisation des
@@ -2472,8 +2453,6 @@ Gesetzgebung an die Strafprozessordnung [Übergangsrecht] (SGF
 r) das Gesetz vom 10. November 1983 zur Ausführung der
 Bundesgesetzgebung über internationale Rechtshilfe in Strafsachen
 (SGF 35.2);
-s) das Gesetz vom 28. Hornung (Februar) 1885 über den Freigang der
-Polizeiangestellten (SGF 550.7);
 
 46
 
@@ -2481,6 +2460,8 @@ Polizeiangestellten (SGF 550.7);
 
 Justizgesetz
 
+s) das Gesetz vom 28. Hornung (Februar) 1885 über den Freigang der
+Polizeiangestellten (SGF 550.7);
 t) das Gesetz vom 22. November 1989 über die Einführung eines
 einfachen
 und
@@ -2524,8 +2505,6 @@ Rechte (PRG) (SGF 115.1);
 5. das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG)
 (SGF 137.1);
 6. das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1);
-7. das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)
-(SGF 150.1);
 
 47
 
@@ -2533,6 +2512,8 @@ Justizgesetz
 
 130.1
 
+7. das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)
+(SGF 150.1);
 8. das Gesetz vom 26. September 1990 über die Beziehungen zwischen
 den Kirchen und dem Staat (SGF 190.1);
 9. das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
@@ -2566,8 +2547,6 @@ Bundesgesetzes über Schuldbetreibung und Konkurs (SGF 28.1);
 25. das Gesetz vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)
 (SGF 631.1);
 26. das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1);
-27. das Gesetz vom 1. Mai 1996 über die Handänderungs- und
-Grundpfandrechtssteuern (SGF 635.1.1);
 
 48
 
@@ -2575,6 +2554,8 @@ Justizgesetz
 
 130.1
 
+27. das Gesetz vom 1. Mai 1996 über die Handänderungs- und
+Grundpfandrechtssteuern (SGF 635.1.1);
 28. das Gesetz vom 14. September 2007 über die Erbschafts- und
 Schenkungssteuer (ESchG) (SGF 635.2.1);
 29. das Gesetz vom 14. Dezember 1967 über die Besteuerung der
@@ -2615,14 +2596,13 @@ Bundesgesetzgebung über den Strassenverkehr (AGSVG) (SGF 781.1);
 45. das Gesundheitsgesetz vom 16. November 1999 (SGF 821.0.1);
 46. das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit (SGF
 821.30.1);
-47. das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1);
-
 49
 
 Justizgesetz
 
 130.1
 
+47. das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1);
 48. das Gesetz vom 26. September 1990 über die Familienzulagen (SGF
 836.1);
 49. das Ausführungsgesetz vom 8. Februar 1966 zum Bundesgesetz vom
@@ -2653,6 +2633,7 @@ und den Tanz (GTG) (SGF 952.1);
 Theater (SGF 953.1);
 62. das Lotteriegesetz vom 14. Dezember 2000 (SGF 958.1).
 2 Im Übrigen passen die Vollzugsorgane für die amtlichen Publikationen
+
 die nicht durch dieses Gesetz geänderten Gesetze an, insbesondere um den
 Standardverweis auf das Justizgesetz darin aufzunehmen. Wird die
 Anpassung nach der Veröffentlichung des Erlasses in der Amtlichen
