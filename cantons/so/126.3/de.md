@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/77957/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/77963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2013)
+vom 25. Oktober 2004 (Stand 1. Januar 2014)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -239,11 +239,11 @@ b) Auslegung strittiger Bestimmungen des GAV, die über den Einzelfall
 hinaus Bedeutung haben;
 c) Vorbereitung von Änderungen und Weiterentwicklungen des GAV;
 d) Durchführung von Lohnvergleichen;
-e) Generelle Überprüfung des Lohnsystems und der Lohnentwicklung;.
+e) Generelle Überprüfung des Lohnsystems und der Lohnentwicklung;
 f) Verhandlungen über die Neueinreihung von Berufsgruppen;
 g) Controlling der Anwendung des Lohnsystems;
 h) Jährliche Verhandlungen über die Lohnentwicklung und die Geldzulagen
-(Teuerungszulage und Reallohnentwicklung)
+(Teuerungszulage und Reallohnentwicklung);
 i) Verhandlung und Antragsstellung zu allfälligen Sozialplänen;
 j) Bezeichnung von Vertrauenspersonen sowie Festlegung von Ausbildungsanforderungen der Vertrauenspersonen zum Schutz vor sexueller
 Belästigung und Mobbing.
@@ -2329,14 +2329,16 @@ von Absatz 3 Anspruch auf den vollen Lohn:
 a) während der Probezeit für die Dauer von 6 Monaten;
 b) nach Ablauf der Probezeit unabhängig vom Ausmass der Arbeitsunfähigkeit für die Dauer von 12 Monaten; dauert die Arbeitsunfähigkeit
 nach Ablauf von 12 Monaten ganz oder teilweise fort, wird das Anstellungsverhältnis in diesem Umfang aufgelöst.1)
-c) der Regierungsrat kann bei Vorliegen besonderer Verhältnisse die
-Lohnfortzahlung angemessen, jedoch längstens für ein weiteres Jahr,
-erstrecken.2)
+c) …2)
+1bis
+Der Regierungsrat kann bei Vorliegen besonderer Verhältnisse die
+Lohnfortzahlung angemessen, jedoch längstens um die in Absatz 1 genannte Dauer erstrecken.3)
 2
 Die Lohnfortzahlungspflicht nach Absatz 1 erlischt in jedem Fall am Ende
 des Anstellungsverhältnisses.
 3
-Während krankheits- oder unfallbedingter Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze.
+Während krankheits- und unfallbedingter Absenzen besteht kein Anspruch auf die Ausrichtung von Vergütungen für inkonveniente Dienste
+wie z.B. für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze.4)
 4
 Der Lohn kann gekürzt werden, wenn der oder die Arbeitnehmende die
 Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt
@@ -2358,13 +2360,18 @@ des GAV in ein Anstellungsverhältnis mit Probezeit, so richtet sich die Lohnfor
 
 )
 )
-
+3
+)
+4
+)
 2
 
 48
 
 § 174 Absatz 1 Buchstabe b Fassung vom 8. Juni 2010.
-§ 174 Absatz 1 Buchstabe c angefügt am 8. Juni 2010.
+§ 174 Absatz 1 Buchstabe c aufgehoben am 29. Oktober 2013.
+§ 174 Absatz 1bis eingefügt am 29. Oktober 2013.
+§ 174 Absatz 3 Fassung vom 29. Oktober 2013.
 
 126.3
 § 176. Lohnfortzahlung im befristeten Anstellungsverhältnis
@@ -2374,18 +2381,21 @@ a) für die Dauer von drei Monaten im 1. Dienstjahr;
 b) für die Dauer von sechs Monaten im 2. Dienstjahr;
 c) ab dem 3. Dienstjahr wie beim unbefristeten Anstellungsverhältnis;
 d) nach dem vollendeten 65. Altersjahr für die Dauer von 2 Monaten.1)
+1bis
+Der Regierungsrat kann bei Vorliegen besonderer Verhältnisse die
+Lohnfortzahlung angemessen, jedoch längstens um die in Absatz 1 genannte Dauer erstrecken.2)
 2
 Wird das Anstellungsverhältnis während mehr als drei Monaten pro Jahr
 unterbrochen, so wird ein solches Jahr zur Ermittlung der Zahl der Dienstjahre anteilmässig berücksichtigt.
 3
 Die Lohnfortzahlungspflicht nach Absatz 1 erlischt in jedem Fall am Ende
 des Anstellungsverhältnisses.
+3bis
+Während krankheits- und unfallbedingter Absenzen besteht kein Anspruch auf die Ausrichtung von Vergütungen für inkonveniente Dienste
+wie z.B. für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze.3)
 4
-Zahlen Versicherungen bei unfallbedingter Arbeitsunfähigkeit Taggelder
-nach der Bundesgesetzgebung über die Unfallversicherung, so vermindert
-sich der volle Lohn um jene Beiträge, welche die Arbeitnehmenden auf
-diesen Taggeldern nicht an die Sozialversicherungen (AHV/IV/EO/ALV/UV)
-zu leisten haben.
+Zahlen Versicherungen bei krankheits- und unfallbedingter Arbeitsunfähigkeit Taggelder, so vermindert sich der volle Lohn um jene Beiträge,
+welche die Arbeitnehmenden auf diesen Taggeldern nicht an die Sozialversicherungen (AHV/IV/EO/ALV/UV) zu leisten haben.4)
 5
 Im Umfang der Lohnfortzahlung nach Absatz 1 gehen die Ansprüche der
 Arbeitnehmenden gegenüber einer staatlichen Sozialversicherung, einer
@@ -2395,123 +2405,105 @@ Liegt Vorsatz oder grobe Fahrlässigkeit vor, kann der Anspruch gekürzt
 werden.
 1
 
-§ 177. Anspruch auf Krankentaggeld (§ 47 Abs. 3 StPG)
+§ 177.5) Anspruch auf Krankentaggeld (§ 47 StPG)
 1
-Nach Ablauf der Lohnfortzahlung nach § 174 GAV haben unbefristet
-angestellte Arbeitnehmende während 12 Monaten Anspruch auf ein Krankentaggeld in der Höhe von 70 Prozent eines Zwölftels des im letzten Jahr
-der Anstellung ausgerichteten Bruttolohnes ohne Leistungsbonus; § 174
-Absatz 3 GAV ist anwendbar. Leistungen der Invalidenversicherung, der
-Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.2)
+Nach Ablauf der Lohnfortzahlung im Fall andauernder krankheitsbedingter Arbeitsunfähigkeit haben die Arbeitnehmenden, welche sich nicht
+mehr in der Probezeit befinden, Anspruch auf ein Krankentaggeld in der
+Höhe von 80 Prozent des im letzten Jahr der Anstellung ausgerichteten
+durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne
+Leistungsbonus. Die §§ 174 Absatz 3 und 176 Absatz 3bis gelangen zur
+Anwendung. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
 2
-Die ausgerichteten Taggelder und die Verwaltungskosten sind je zur
-Hälfte durch die Arbeitgeber und die Gesamtheit der dem GAV unterstellten Arbeitnehmenden zu finanzieren. Der Anteil der Arbeitgeber ist im
-Verhältnis der Lohnsummen der versicherten Personen auf den Kanton
-und die Einwohnergemeinden aufzuteilen.
+Für die unbefristet angestellten Arbeitnehmenden beginnt der Anspruch
+auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 174 Absatz 1 Buchstabe b und besteht während maximal 12 Monaten.
 3
-Im Umfang der Fortzahlung des Lohnes nach § 174 Absatz 1 und § 40
-GAV gehen die Ansprüche der Arbeitnehmenden gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und
-Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.
-
+Für die befristet angestellten Arbeitnehmenden beginnt der Anspruch
 1
 
 )
 )
-
+3
+)
+4
+)
+5
+)
 2
 
 § 176 Absatz 1 Buchstabe d angefügt am 8. Juni 2010.
-§ 177 Absatz 1 Fassung vom 8. Mai 2012.
+§ 176 Absatz 1bis eingefügt am 29. Oktober 2013.
+§ 176 Absatz 3bis eingefügt am 29. Oktober 2013.
+§ 176 Absatz 4 Fassung vom 29. Oktober 2013.
+§ 177 Fassung vom 29. Oktober 2013.
 
 49
 
 126.3
+auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 176 Absatz 1 Buchstaben a–c.
+Falls die Lohnfortzahlung wegen Beendigung des Anstellungsverhältnisses
+nicht voll beansprucht werden kann, beginnt der Anspruch auf das Krankentaggeld nach Ablauf der Karenzfrist, die der Dauer der maximal für das
+Anstellungsverhältnis vorgesehenen Lohnfortzahlung entspricht.
+Der Anspruch auf das Krankentaggeld besteht
+a) bei einer Karenzfrist von 3 Monaten maximal während 21 Monaten;
+b) bei einer Karenzfrist von 6 Monaten maximal während 18 Monaten;
+c) bei einer Karenzfrist von 12 Monaten maximal während 12 Monaten.
 4
+Der Anspruch auf Leistungen der Krankentaggeldversicherung ist unabhängig vom Weiterbestehen des Anstellungsverhältnisses und kann direkt
+bei der Versicherung geltend gemacht werden.
+§ 178.1) Versicherungsprämien Krankentaggeld
+Die Versicherungsprämien werden je hälftig vom Arbeitgeber und den
+versicherten Personen getragen.
 
-Anspruch auf ein Krankentaggeld nach Absatz 1 haben die versicherten
-Personen, nämlich:
-a) die unbefristet angestellten Arbeitnehmenden des Kantons nach Ablauf der Probezeit;
-b) die unbefristet angestellten Lehrpersonen an der Volksschule nach
-Ablauf der Probezeit.1)
-5
-Die Lehrpersonen an der Volksschule machen ihren Anspruch bei der mit
-dem Vollzug der Krankentaggeldversicherung beauftragten Stelle geltend.2)
-§ 178. Versicherungsprämien Krankentaggeld
-1
-Die GAV-Kommission setzt die Versicherungsprämien für die versicherten
-Personen und die Arbeitgeber fest. Die Prämie der Arbeitgeber ist gleich
-hoch wie jene der versicherten Personen.
-2
-Die Versicherungsprämien müssen die nach § 47 Absatz 3 in Verbindung
-mit § 47 Absatz 4 des Staatspersonalgesetzes ausgerichteten NettoLeistungen sowie die Verwaltungskosten zum Vollzug der Krankentaggeldversicherung vollumfänglich decken.
-§ 179. Vollzug Krankentaggeldversicherung
-Das Personalamt besorgt den Vollzug der Krankentaggeldversicherung.
-2
-Die GAV-Kommission kann den Vollzug der Krankentaggeldversicherung
-der Kantonalen Pensionskasse Solothurn übertragen. Zu diesem Zweck
-schliesst sie eine Vereinbarung ab, welche die Dienstleistungen und deren
-Entschädigung regelt.
 1
 
-§ 180. Krankentaggeldprämien
-Die Arbeitgeber erheben von den versicherten Personen die von der GAVKommission festgesetzte Krankentaggeldprämie und überweisen diese
-zusammen mit der Arbeitgeberprämie regelmässig, spätestens aber am
-Ende eines Quartals an die mit dem Vollzug der Krankentaggeldversicherung beauftragte Stelle. Die Arbeitgeber können zu Vorschusszahlungen
-verpflichtet werden. Am Jahresende legen sie eine Schlussabrechnung vor,
-aus der die ausgerichteten Löhne der versicherten Personen sowie die
-Prämiensumme ersichtlich sind.
+§ 179.2) Abschluss Krankentaggeldversicherung
+Das Personalamt schliesst eine Krankentaggeldversicherung für alle dem
+GAV unterstellten Arbeitnehmenden ab.
+
+1
+
+§ 179bis.3) Zusammenarbeit Krankentaggeldversicherung
+Für die Zusammenarbeit mit dem Krankentaggeldversicherer sind die
+Solothurner Spitäler AG für das Spitalpersonal sowie das Personalamt für
+alle übrigen dem GAV unterstellten Arbeitnehmenden zuständig.
 2
-Die Arbeitgeber erbringen die Dienstleistung nach Absatz 1 unentgeltlich.
+Das Personalamt bzw. die Solothurner Spitäler AG sind verpflichtet, dem
+Krankentaggeldversicherer sämtliche Krankheitsfälle ab dem mit diesem
+vertraglich vereinbarten Zeitpunkt zu melden.
 3
-Die Arbeitgeber haften für den korrekten Einzug und die vollständige
-und rechtzeitige Überweisung der Krankentaggeldprämien.
-1
-
-§ 181. Jahresabrechnung Krankentaggeldversicherung
-Die mit dem Vollzug der Krankentaggeldversicherung beauftragte Stelle
-legt am Ende eines Jahres die Abrechnung über die Eigenversicherung vor.
-2
-Die Jahresrechnung ist im Anhang zum Geschäftsbericht des Kantons zu
-veröffentlichen.
+Die Arbeitnehmenden sind zur Zusammenarbeit mit dem Krankentaggeldversicherer verpflichtet. Sie haben insbesondere Ärzte im Einzelfall zu
+ermächtigen, die Auskünfte dem Vertrauensarzt des Krankentaggeldversicherers zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind, und sind verpflichtet, sich gegebenenfalls von einem Vertrauensarzt des Krankentaggeldversicherers untersuchen zu lassen.
+4
+Der Krankentaggeldversicherer kann den Anspruch auf Krankentaggeld
+gemäss § 177 bei schuldhafter Verletzung der Mitwirkungspflicht kürzen,
+wenn diese das Ausmass oder die Feststellung der Krankheitsfolgen nachteilig beeinflusst.
 1
 
 1
 
 )
 )
-
+3
+)
 2
 
 50
 
-§ 177 Absatz 4 Buchstabe b Fassung vom 26. Juni 2012.
-§ 177 Absatz 5 Fassung vom 26. Juni 2012.
+§ 178 Fassung vom 29. Oktober 2013.
+§ 179 Fassung vom 29. Oktober 2013.
+§ 179bis eingefügt am 29. Oktober 2013.
 
 126.3
-§ 182. Rechnungsprüfung Krankentaggeldversicherung
-Die kantonale Finanzkontrolle prüft:
-a) die Jahresrechnung der mit dem Vollzug der Krankentaggeldversicherung beauftragten Stelle;
-b) im Rahmen ihrer ordentlichen Revisionstätigkeit, ob die kantonalen
-Dienststellen mit Lohnbuchhaltung (kantonale Verwaltung, selbständige
-und unselbständige Anstalten) die Prämien für die Krankentaggeldversicherung richtig erheben und an die Vollzugsstelle überweisen.
+§ 180.1) Inkasso der Krankentaggeldprämien
+Das Personalamt vollzieht das Inkasso der Prämien bei den Dienststellen.
 2
-Das Rechnungsprüfungsorgan der Einwohnergemeinden und der Zweckverbände prüft im Rahmen seiner ordentlichen Revisionstätigkeit, ob die
-mit der Lohnbuchhaltung beauftragten Stellen die Prämien für die Krankentaggeldversicherung richtig erheben und vollständig an die mit dem
-Vollzug der Krankentaggeldversicherung beauftragte Stelle überweisen.
-3
-Die kantonale Finanzkontrolle kann von der GAV-Kommission mit Prüfungshandlungen beauftragt werden, wenn ein begründeter Verdacht
-besteht, dass das Rechnungsprüfungsorgan einer Einwohnergemeinde
-oder eines Zweckverbandes seiner Aufgabe nicht oder unvollständig nachkommt.
+Die Solothurner Spitäler AG nimmt das Inkasso für ihr Personal selbst vor.
 1
 
-§ 183. Übergangsbestimmung Krankentaggeldversicherung
-Anspruch auf Krankentaggeldleistungen haben versicherte Personen,
-deren Lohnfortzahlung am 31. Dezember 2004 oder später endet.
-2
-Lehrpersonen an der Volksschule und kommunalen Kindergärten unterstehen der kantonalen Krankentaggeldversicherung erst nach Ablauf der
-von den Einwohnergemeinden oder den Zweckverbänden allenfalls abgeschlossenen Krankentaggeld-Versicherungsverträgen, spätestens aber ab
-1. Januar 2006.
+§ 181.-182. …2)
+§ 183.3) Übergangsbestimmung zur Änderung vom 29. Oktober 2013
 1
-
+Für Krankheitsfälle, welche bis 31. Dezember 2013 eintreten, oder Rückfälle aus solchen Krankheitsfällen gelten die bis 31. Dezember 2013 massgeblichen Bestimmungen.
 § 184. Unterbruch der Arbeitsunfähigkeit
 War der oder die Arbeitnehmende während 12 Monaten zu mindestens
 50% arbeitsfähig, so lebt der Anspruch auf Lohnfortzahlung wieder auf.
@@ -2528,15 +2520,31 @@ Die Prämie für die obligatorische Nichtberufsunfallversicherung geht zu
 Lasten der Arbeitnehmenden.
 4
 In der obligatorischen Nichtberufsunfallversicherung zahlen die Arbeitnehmenden, unabhängig von Geschlecht und Versicherer, die gleichen
+Prämienanteile. Die individuellen Prämienanteile werden monatlich vom
+Lohn abgezogen.4)
 1
+
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+§ 180 Fassung vom 29. Oktober 2013.
+§§ 181 und 182 aufgehoben am 29. Oktober 2013.
+§ 183 Fassung vom 29. Oktober 2013.
+§ 185 Absatz 4 angefügt am 3. Dezember 2007.
 
 51
 
 126.3
-Prämienanteile. Die individuellen Prämienanteile werden monatlich vom
-Lohn abgezogen.1)
 3. Militär-, Zivil- und Zivilschutzdienst
 § 186. Grundsatz
+1
 Bei Arbeitsverhinderung wegen obligatorischen schweizerischen Militär-,
 Zivil- oder Zivilschutzdienstes bestehen folgende Ansprüche:
 a) während der Rekrutenschule oder des Zivildienstes, soweit dieser der
@@ -2550,8 +2558,6 @@ ausgerichtet, sofern eine EO-Entschädigung ausgerichtet wird.
 3
 Soweit die EO-Entschädigung den Anspruch nach Absatz 1 (einschliesslich
 13. Monatslohn) übersteigt, fällt sie dem Arbeitnehmenden zu.
-1
-
 § 187. Leistungsübergang
 Die Leistungen aus der Erwerbsersatzordnung fallen dem Arbeitgeber zu.
 Der Lohn wird nur ausgerichtet, wenn die EO-Meldekarte vorgelegt wird.
@@ -2564,28 +2570,23 @@ eingeteilt sind.
 4. Mutterschaftsurlaub
 § 190. Anspruch (§ 48 StPG)
 Die Arbeitnehmerinnen haben im unbefristeten Anstellungsverhältnis
-Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen.2)
-1
-
-1
-
-)
-)
-
-2
-
-52
-
-§ 185 Absatz 4 angefügt am 3. Dezember 2007.
-§ 190 Absatz 1 Fassung vom 4. November 2008.
-
-126.3
+Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen.1)
 2
 Im befristeten Anstellungsverhältnis besteht folgender Anspruch auf
 bezahlten Mutterschaftsurlaub:
 a) im ersten und im zweiten Dienstjahr für die Dauer von 14 Wochen;
+1
+
+1
+
+)
+
+52
+
+§ 190 Absatz 1 Fassung vom 4. November 2008.
+
+126.3
 b) ab dem 3. Dienstjahr wie beim unbefristeten Anstellungsverhältnis.1)
-2bis
 Solange die Anspruchsberechtigte bezahlten Mutterschaftsurlaub erhält, darf sie keine Mutterschaftsentschädigung im Sinne von Artikel 17
 Absatz 1 Buchstabe b Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG, SR 834.1) geltend
 machen.2)
@@ -2600,6 +2601,7 @@ Beginn des Urlaubs.
 Wechselt die Arbeitnehmende während des Mutterschaftsurlaubs die
 Stelle, so dauert dieser an, sofern der Stellenwechsel ohne Unterbruch und
 innerhalb des Geltungsbereichs dieses GAV stattfindet.
+2bis
 
 § 191.3) Beginn und Dauer
 Der Mutterschaftsurlaub beginnt mit der Niederkunft.
@@ -4258,7 +4260,11 @@ betragen 3%, die weiteren Erfahrungsanstiege je 2.5%.
 
 § 242 Sachüberschrift Fassung vom 26. Juni 2012.
 
+77
+
 AHV-Ersatzrente (§ 203 ff. GAV)
+
+E2
 
 100%
 
@@ -4379,10 +4385,6 @@ AHV-Ersatzrente (§ 203 ff. GAV)
 30
 
 31
-
-77
-
-E2
 
 45%
 
@@ -8028,20 +8030,20 @@ kann.
 Lehrbeauftragte und Stellvertretende werden befristet angestellt.
 
 C. Auflösung des Anstellungsverhältnisses
-§ 455. Kündigungsfristen und -termine (§ 56 Gesetz über die
-Berufsbildung und die Erwachsenenbildung; BBG; BGS 416.111)
+§ 455.2) Kündigungsfristen und -termine (§ 40 Gesetz über die
+Berufsbildung; GBB; BGS 416.111)
 1
-Die Kündigung ist grundsätzlich nur auf Ende eines Schulhalbjahres möglich. Sie ist spätestens vier Monate vor Ende des Schulhalbjahres einzureichen.
+Die Kündigung ist grundsätzlich nur auf Ende eines Schulhalbjahres möglich.
 2
-Liegen wichtige Gründe vor, kann die Anstellungsbehörde die Kündigung
-auch auf einen andern Zeitpunkt gestatten.
+Liegen wichtige Gründe vor, kann die Kündigung auch auf einen andern
+Zeitpunkt erfolgen.
 3
-Die viermonatige Kündigungsfrist gilt beidseitig.
+Die Kündigungsfrist beträgt vier Monate.
 
 D. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
 a. Auftrag der Lehrpersonen
-§ 456. Auftrag2)
+§ 456. Auftrag3)
 1
 Die Berufsschulen haben einen eigenständigen Bildungsauftrag. Diesem
 kommt im gesellschaftlichen Umfeld für alle Partner eine hohe Bedeutung
@@ -8054,7 +8056,7 @@ und die Entwicklung der Schule.
 3
 Die pädagogischen Aufgaben setzen einen hohen Ausbildungsstandard
 und eine hohe Leistungsbereitschaft der Lehrpersonen voraus. Die Lehrpersonen sind sich ihres Vorbildcharakters bewusst. Ihre Tätigkeit zeichnet
-sich durch eine hohe Professionalität aus.3)
+sich durch eine hohe Professionalität aus.4)
 4
 Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
 nicht zu garantieren. Dieser ist von weiteren, durch die Lehrpersonen nicht
@@ -8065,9 +8067,12 @@ gesamten Lehrtätigkeit an ihrer fachlichen, pädagogischen und persönlichen Ko
 )
 3
 )
+4
+)
 2
 
 § 454bis eingefügt am 20. Juni 2011.
+§ 455 Fassung vom 22. April 2014.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
 
@@ -8624,19 +8629,20 @@ Titel aufgehoben am 20. Juni 2011.
 Anhang 2: Einzelregelungen
 § 503. …1)
 
-a. Lohn und Pflichtpensum der Rektoren und Prorektoren
-an Berufsschulen sowie der EBZ-Leiter und
-Abteilungsleiter an Berufsschulen
+a. Lohn und Pflichtpensum der Leitungspersonen an
+Berufsschulen2)
 § 504. Rektor-Stellvertreter
 An Schulen ohne Prorektor kann auf Antrag des Rektors ein RektorStellvertreter eingesetzt werden.
-§ 505. Unterrichtslektionen der Rektoren und Rektorinnen
+§ 505.3) Unterrichtslektionen der Rektoren und Rektorinnen
 Die zu erteilenden Unterrichtslektionen legt der Direktor oder die Direktorin des BBZ innerhalb der nachgenannten Richtwerte fest:
-a) Richtwerte für grössere Schulen (GIBS Solothurn, GIBS Olten) sind: 4 – 8
-Lektionen;
-b) Richtwerte für mittlere Schulen (KBS Solothurn-Grenchen, KBS OltenBalsthal, GIBS Grenchen und ZeitZentrum Grenchen) sind: 8 – 12 Lektionen.
-§ 506. Unterrichtslektionen der Prorektoren und Prorektorinnen, Leiter
-und Leiterinnen des EBZ und der Leiter und Leiterinnen von
-Abteilungen
+a) Richtwerte für grössere Schulen (GIBS Solothurn, GIBS Olten, BZ-GS)
+sind: 4–8 Lektionen;
+b) Richtwerte für mittlere Schulen (KBS Solothurn-Grenchen, KBS Olten,
+GIBS Grenchen und ZeitZentrum Grenchen) sind: 8–12 Lektionen.
+§ 506. Unterrichtslektionen der Prorektoren und Prorektorinnen, der
+Leiter und Leiterinnen des EBZ, der Leiter und Leiterinnen der
+höheren Fachschule und der Leiter und Leiterinnen von
+Abteilungen4)
 Die zu erteilenden Unterrichtslektionen legt der Direktor oder die Direktorin des BBZ fest.
 § 507. Zulage für Rektoren-Stellvertreter
 Rektoren-Stellvertreter erhalten eine Zulage in der Grösse der Entlöhnung
@@ -8650,24 +8656,35 @@ b. Mentorat für neue Lehrpersonen
 1
 Die Rektorate können zur Betreuung neueintretender Lehrpersonen
 Mentorate errichten.
-2
-Wo die besonderen Umstände es erfordern, kann auch einer bereits im
-Amt stehenden Lehrperson ein Mentor oder eine Mentorin zugewiesen
 1
 
 )
+)
+3
+)
+4
+)
+2
 
 § 503 aufgehoben am 20. Juni 2011.
+Titel Fassung vom 22. April 2014.
+§ 505 Fassung vom 22. April 2014.
+Sachüberschrift Fassung vom 22. April 2014.
 
 147
 
 126.3
+2
+
+Wo die besonderen Umstände es erfordern, kann auch einer bereits im
+Amt stehenden Lehrperson ein Mentor oder eine Mentorin zugewiesen
 werden. Für diese Massnahme ist die Zustimmung des Inspektorates erforderlich.
 § 510. Dauer
 Ein Mentorat dauert in der Regel ein Semester. In Ausnahmefällen kann
 die Schulleitung es um ein weiteres Semester verlängern.
 § 511. Mentoren und Mentorinnen
 Als Mentoren und Mentorinnen werden bewährte hauptamtliche Lehrpersonen eingesetzt. In besonderen Fällen können auch erfahrene Lehrbeauftragte mit dieser Aufgabe betraut werden.
+
 § 512. Aufgaben des Mentors oder der Mentorin
 Dem Mentor oder der Mentorin obliegen folgende Aufgaben:
 a) Beratung der betreuten Lehrperson allgemein und in allen schulischen
@@ -8782,4 +8799,6 @@ Bst. d);
 - 8. Mai 2012 am 1. August 2012;
 - 26. Juni 2012 am 1. August 2012;
 - 12. März 2013 am 1. Dezember 2012;
-- 4. Juni 2013 am 1. August 2013.
+- 4. Juni 2013 am 1. August 2013;
+- 29. Oktober 2013 am 1. Januar 2014;
+- 22. April 2014 am 1. August 2013.
