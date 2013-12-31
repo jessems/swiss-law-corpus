@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.412"
 title: "Personalreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86199/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17530"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 13 Abs. 2 Bst. i der Verordnung über die Hochschulen vom 23. Mai 2012,[^2]
+gestützt auf § 13 Abs. 2 Bst. i des Hochschulgesetzes vom 23. Mai 2012,[^2]
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 2 Sachlicher Geltungsbereich
 
-<sup>1</sup> Das Arbeitsverhältnis und die Besoldung des Personals der PHSZ richten sich nach der kantonalen Personal- und Besoldungsverordnung vom 26. Juni 1991[^3] sowie nach der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007[^4].
+<sup>1</sup> Das Arbeitsverhältnis und die Besoldung des Personals der PHSZ richten sich nach dem Personalgesetz vom 26. Juni 1991[^4] sowie nach der Vollzugsverordnung zum Personalgesetz[^5].
 
 <sup>2</sup> In Abweichung davon enthält dieses Reglement besondere Bestimmungen zum Personal- und Besoldungsrecht.
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 Stellenplan
 
-Für den Stellenplan gelten die Bestimmungen der kantonalen Personal- und Besoldungsverordnung sowie deren Vollzugsverordnung.
+Für den Stellenplan gelten die Bestimmungen des Personalgesetzes sowie dessen Vollzugsverordnung.
 
 ###### § 4 Zuständigkeit
 
@@ -47,7 +47,7 @@ Für den Stellenplan gelten die Bestimmungen der kantonalen Personal- und Besold
 
 ###### § 5 Mitwirkung Personalamt
 
-Für die Aufgaben des Personalamtes gelten die Bestimmungen der Vollzugsverordnung zur Personal- und Besoldungsverordnung.
+Für die Aufgaben des Personalamtes gelten die Bestimmungen der Vollzugsverordnung zum Personalgesetz.
 
 # II. Arbeitsverhältnis
 
@@ -100,7 +100,7 @@ Es gibt keine Probezeit.
 
 <sup>3</sup> Die Hochschulleitung erlässt Richtlinien für die Umsetzung der Jahresarbeitszeit.
 
-###### § 13[^5] Ferien, Altersentlastung
+###### § 13[^6] Ferien, Altersentlastung
 
 <sup>1</sup> Dozierende haben ihre Ferien ausserhalb der Lehrverpflichtung und den institutionellen Verpflichtungen zu beziehen.
 
@@ -133,7 +133,7 @@ Die bisherigen Dienstjahre an der PHZ Teilschule Schwyz werden für das Dienstal
 
 ###### § 17 Änderung bisherigen Rechts
 
-Der Einreihungsplan im Anhang zur Vollzugsverordnung zur Personal- und Besoldungsverordnung wird wie folgt geändert:
+Der Einreihungsplan im Anhang zur Vollzugsverordnung zum Personalgesetz wird wie folgt geändert:
 
 Kaderlohnsystem
 
@@ -155,7 +155,7 @@ Spalte Erziehung und Soziales Titel (neu) Bildung und Soziales
 
 ###### § 18 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^6]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^7]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -186,9 +186,9 @@ Für alle Richtpositionen gilt:
 - − Fehlt der verlangte Ausbildungsabschluss oder die Promotion, erfolgt die Einreihung eine Lohnklasse tiefer.
 - − Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
 
-[^1]: GS 23-53 mit Änderungen vom 18. Juni 2013 (GS 23-74).
+[^1]: GS 23-53 mit Änderungen vom 18. Juni 2013 (GS 23-74) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 631.410.
-[^3]: SRSZ 145.110.
-[^4]: SRSZ 145.111.
-[^5]: Abs. 2 und 3 neu eingefügt am 18. Juni 2013.
-[^6]: Abl 2012 2123. Änderungen vom 18. Juni 2013 sind am 1. August 2013 in Kraft getreten (Abl 2013 1460).
+[^4]: SRSZ 145.110.
+[^5]: SRSZ 145.111.
+[^6]: Abs. 2 und 3 neu eingefügt am 18. Juni 2013.
+[^7]: Abl 2012 2123; Änderungen vom 18. Juni 2013 am 1. August 2013 und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten (Abl 2013 1460).
