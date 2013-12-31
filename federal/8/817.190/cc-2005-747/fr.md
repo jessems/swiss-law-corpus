@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et le contrôle des viandes
 817.190
 
 (OAbCV)
-du 23 novembre 2005 (Etat le 1er janvier 2013)
+du 23 novembre 2005 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 37 et 46 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -265,11 +265,9 @@ une proposition argumentée en vue de fixer la cadence maximale des abattages ad
 exigences visées à l’art. 4, l’autorité cantonale délivre l’autorisation d’exploiter; s’il
 s’agit d’un abattoir destiné à l’abattage du bétail de boucherie, elle fait enregistrer
 l’abattoir selon les dispositions de l’art. 7 de l’ordonnance du 27 juin 1995 sur les
-épizooties15. L’office édicte les directives techniques applicables à l’enregistrement
-des abattoirs destinés à d’autres espèces animales.
-3 Elle fixe dans l’autorisation d’exploiter la cadence d’abattage maximale par heure
-
-et par jour pour chaque espèce animale admise. Ce faisant, elle tient compte notam-
+épizooties15. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV) édicte les directives techniques applicables à l’enregistrement des abattoirs
+destinés à d’autres espèces animales.16
 
 10
 
@@ -278,31 +276,36 @@ et par jour pour chaque espèce animale admise. Ce faisant, elle tient compte no
 13
 14
 15
+16
 
 4
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juil.
-2007 (RO 2007 2711).
+Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2711).
 Abrogés par le ch. II 1 de l’O du 16 mai 2007, avec effet au 1er juil. 2007
 (RO 2007 2711).
-Abrogé par le ch. II 1 de l’O du 16 mai 2007, avec effet au 1er juil. 2007
-(RO 2007 2711).
+Abrogé par le ch. II 1 de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
 RS 817.02
 RS 916.401
+Nouvelle teneur selon le ch. I 8 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
 
 Abattage d’animaux et contrôle des viandes
 
 817.190
 
-ment de l’équipement servant à l’étourdissement, des postes de travail dévolus au
-contrôle des viandes et de la capacité des chambres froides.16
+3 Elle fixe dans l’autorisation d’exploiter la cadence d’abattage maximale par heure
+
+et par jour pour chaque espèce animale admise. Ce faisant, elle tient compte notamment de l’équipement servant à l’étourdissement, des postes de travail dévolus au
+contrôle des viandes et de la capacité des chambres froides.17
 4 L’autorisation d’exploiter et le numéro de l’établissement valent pour l’abattoir
 
 concerné et restent valables en cas de changement d’exploitant.
-5 …17
+5 …18
 6 Lorsque la visite de l’abattoir permet de conclure que les exigences en matière
 
 d’infrastructure et d’équipement sont respectées, une autorisation d’exploiter provisoire peut être délivrée lors de la prise de possession des nouveaux locaux ou des
@@ -310,10 +313,7 @@ locaux transformés, en attendant l’autorisation d’exploiter définitive; ce
 une fois de trois mois au plus.
 7 L’autorisation d’exploiter peut être retirée si:
 
-a.
-
-…18
-
+a.19 …
 b.
 
 des charges de l’autorisation d’exploiter ne sont pas respectées;
@@ -358,10 +358,10 @@ teux, l’obligation d’annoncer prévue à l’art. 24 est applicable.
 
 transport ou durant leur séjour à l’abattoir doivent être prises.
 
-16
-
 17
+
 18
+19
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
@@ -423,7 +423,7 @@ les animaux provenant de troupeaux mis sous séquestre à cause d’une épizoot
 délais d’attente pour la viande ne sont pas encore écoulés peuvent exceptionnellement être abattus si le détenteur d’animaux s’engage à supporter les coûts de
 l’analyse officielle de détection des résidus dans la viande provenant de ces animaux. Les viscères pour lesquels les délais d’attente ne sont pas écoulés doivent être
 éliminés.
-3 Le vétérinaire officiel19 peut exceptionnellement autoriser l’abattage ou la mise à
+3 Le vétérinaire officiel20 peut exceptionnellement autoriser l’abattage ou la mise à
 
 mort des animaux visés à l’al. 1, let. a à g.
 4 Le vétérinaire cantonal peut ordonner l’abattage ou la mise à mort d’animaux pour
@@ -433,7 +433,7 @@ des raisons de police des épizooties (al. 1, let. h) et en fixer les conditions
 
 animaux visés aux al. 3 et 4.
 
-19
+20
 
 6
 
@@ -472,7 +472,7 @@ d’oiseaux coureurs.
 
 3 Le gibier d’élevage peut être tué et saigné dans la nature, mais il doit être ensuite
 
-transporté dans un abattoir autorisé. L’éviscération dans la nature est admise également, mais sous la surveillance d’un vétérinaire.20
+transporté dans un abattoir autorisé. L’éviscération dans la nature est admise également, mais sous la surveillance d’un vétérinaire.21
 4 Le gibier autre que le gibier d’élevage à onglons et les animaux autres que les
 
 mammifères et les oiseaux peuvent également être abattus en dehors des abattoirs
@@ -507,7 +507,7 @@ que sa viande est destinée à l’alimentation humaine, il doit être saigné i
 
 ne autre étape du processus d’abattage n’est admise.
 
-20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5169).
@@ -567,13 +567,13 @@ travail.
 2 L’étourdissement, la saignée, le dépouillement et l’éviscération des animaux doi-
 
 vent être effectués de manière à éviter toute contamination des carcasses et des
-abats.21
+abats.22
 3 Les sous-produits animaux doivent être éliminés conformément à l’ordonnance du
 
-23 juin 2004 concernant l’élimination des sous-produits animaux22.
+23 juin 2004 concernant l’élimination des sous-produits animaux23.
 
-21
 22
+23
 
 8
 
@@ -606,7 +606,7 @@ pour les abats.
 d’empêcher toute condensation sur les viandes.
 3 Les carcasses d’animaux fraîchement abattus peuvent être transportées sans réfri-
 
-gération de l’abattoir jusqu’au lieu de transformation durant deux heures au maximum.23
+gération de l’abattoir jusqu’au lieu de transformation durant deux heures au maximum.24
 Art. 19
 
 Traitements d’ordre chimique ou physique
@@ -625,7 +625,7 @@ l’électro-stimulation des carcasses;
 c.
 
 l’utilisation d’auxiliaires technologiques au sens de l’art. 16 de l’ordonnance
-du 23 novembre 2005 sur les denrées alimentaires et les objets usuels24 pour
+du 23 novembre 2005 sur les denrées alimentaires et les objets usuels25 pour
 l’échaudage des porcs et la plumaison de la volaille.
 
 Art. 20
@@ -635,14 +635,14 @@ Autocontrôle
 1 L’établissement doit surveiller lui-même l’hygiène de façon systématique. Cette
 
 surveillance comprend notamment:
-a.25 des contrôles d’hygiène chaque jour ouvrable, complétés périodiquement par
+a.26 des contrôles d’hygiène chaque jour ouvrable, complétés périodiquement par
 des analyses microbiologiques portant sur des carcasses et des surfaces
 d’appareils et d’équipements;
 b.
 
-23
 24
 25
+26
 
 l’enregistrement ininterrompu de la température dans les locaux de plus de
 200 m3 où sont entreposées des viandes réfrigérées ou surgelées.
@@ -661,14 +661,14 @@ Denrées alimentaires et objets usuels
 
 2 Les méthodes de référence du prélèvement d’échantillons sont celles des normes
 
-ISO 1760426 et 1859327; le règlement (CE) N° 2073/200528 régit les critères microbiologiques.29
+ISO 1760427 et 1859328; le règlement (CE) N° 2073/200529 régit les critères microbiologiques.30
 3 L’établissement doit consigner par écrit le résultat des contrôles d’hygiène, conser-
 
 ver pendant trois ans les documents visés à l’al. 1 et les présenter sur demande aux
 organes de contrôle officiels.
 4 Pour le reste, les dispositions des art. 49 à 55 de l’ordonnance du 23 novembre
 
-2005 sur les denrées alimentaires et les objets usuels30 sont applicables.
+2005 sur les denrées alimentaires et les objets usuels31 sont applicables.
 Art. 21
 
 Autocontrôle du gibier
@@ -704,13 +704,13 @@ tions cantonales de chasseurs, le soin de dispenser ces cours. Le vétérinaire 
 qui vérifie au préalable le programme des cours et leur déroulement, délivre les
 attestations de participation au cours.
 
-26
-
 27
 
 28
+
 29
 30
+31
 
 10
 
@@ -757,7 +757,7 @@ leur état de santé;
 
 d.
 
-les médicaments vétérinaires administrés, les données consignées conformément aux art. 26 et 28 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires31 et les autres traitements administrés;
+les médicaments vétérinaires administrés, les données consignées conformément aux art. 26 et 28 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires32 et les autres traitements administrés;
 
 e.
 
@@ -787,13 +787,13 @@ Annonce des animaux à l’abattage
 
 1 Les animaux dont l’abattage est prévu doivent être annoncés à l’établissement par
 
-le détenteur.32
+le détenteur.33
 2 L’annonce des animaux à l’abattage doit contenir au moins les informations sui-
 
 vantes:
 
-31
 32
+33
 
 a.
 
@@ -803,6 +803,10 @@ b.
 
 l’espèce animale, l’identité et la provenance des animaux;
 
+c.
+
+le nombre d’animaux qu’il est prévu de faire abattre;
+
 RS 812.212.27
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4807).
@@ -810,20 +814,19 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1e
 11
 
 817.190
-c.
 
 Denrées alimentaires et objets usuels
 
-le nombre d’animaux qu’il est prévu de faire abattre;
-
-d. et e …33;
+d. et e34 …;
 f.
 
 les déclarations sanitaires obligatoires.
 
-3 L’office peut exiger l’indication d’autres informations relatives à la chaîne alimen-
+3 L’OSAV35
 
-taire.
+peut exiger l’indication d’autres informations relatives à la chaîne
+
+alimentaire.
 4 Les informations doivent être immédiatement mises à la disposition du vétérinaire
 
 officiel.
@@ -858,11 +861,11 @@ viandes.
 ou l’accident, le médicament et le délai d’attente ou la substance active concernée.
 3 Dans les cas où un document d’accompagnement est prescrit par l’art. 12 de
 
-l’ordonnance du 27 juin 1995 sur les épizooties34, la déclaration sanitaire effectuée
+l’ordonnance du 27 juin 1995 sur les épizooties36, la déclaration sanitaire effectuée
 par le détenteur doit figurer sur ce document; pour les équidés, elle doit figurer sur le
 passeport équin. Pour les équidés qui sont abattus avant le 31 décembre de leur
 année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 22, al. 2, de l’ordonnance du 26 octobre 2011 relative à la
-banque de données sur le trafic des animaux (BDTA)35.36
+banque de données sur le trafic des animaux (BDTA)37.38
 Art. 25
 
 Contrôle à l’arrivée
@@ -871,18 +874,21 @@ Contrôle à l’arrivée
 2 La personne responsable:
 
 a.
-
-33
 34
 35
+
 36
+37
+38
 
 12
 
 contrôle:
-1. les déclarations sanitaires,
 Abrogées par le ch. I de l’O du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4807).
+Nouvelle expression selon le ch. I 8 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 304). Il a été tenu compte de cette mod. dans tout le texte.
 RS 916.401
 RS 916.404.1
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la BDTA, en
@@ -890,12 +896,14 @@ vigueur depuis le 1er janv. 2012 (RO 2011 5453).
 
 Abattage d’animaux et contrôle des viandes
 
+1.
 2.
 3.
 4.
 
 817.190
 
+les déclarations sanitaires,
 l’identité des animaux,
 l’état de santé des animaux d’une manière globale,
 les aspects relatifs à la protection des animaux;
@@ -921,7 +929,7 @@ Mesures à prendre suite au contrôle à l’arrivée
 2 Le vétérinaire officiel peut permettre à titre exceptionnel que les animaux soient
 
 abattus même si la déclaration sanitaire les concernant fait défaut ou si elle est
-incomplète.37
+incomplète.39
 3 Tant que la déclaration sanitaire n’a pas été présentée et que la décision quant à la
 
 salubrité n’est pas tombée, la carcasse et les abats correspondants doivent être mis
@@ -944,7 +952,7 @@ Objet du contrôle
 
 1 Un vétérinaire officiel doit examiner avant l’abattage:
 
-37
+39
 
 a.
 
@@ -957,7 +965,6 @@ la volaille domestique;
 c.
 
 les lapins domestiques;
-
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er avril 2007 (RO 2007 561).
@@ -974,12 +981,12 @@ les oiseaux coureurs;
 
 e.
 
-le gibier d’élevage.38
+le gibier d’élevage.40
 
 2 Le contrôle avant l’abattage de la volaille domestique, des lapins domestiques et
 
 des oiseaux coureurs ne doit être effectué que par sondage si les abattages sont
-occasionnels.39
+occasionnels.41
 3 Ce contrôle doit avoir lieu dans les 24 heures qui suivent l’arrivée des animaux à
 
 l’abattoir et moins de 24 heures avant l’abattage.
@@ -999,14 +1006,14 @@ Animaux contrôlés dans le troupeau de provenance
 
 1 Le contrôle avant l’abattage des porcs, de la volaille domestique, des lapins domes-
 
-tiques, des oiseaux coureurs et du gibier d’élevage peut être effectué dans le troupeau de provenance.40
+tiques, des oiseaux coureurs et du gibier d’élevage peut être effectué dans le troupeau de provenance.42
 2 Lorsque le contrôle des animaux avant l’abattage a lieu dans le troupeau de prove-
 
 nance, il doit être effectué par un vétérinaire officiel qui doit attester ce contrôle au
-moyen d’un certificat sanitaire.41
+moyen d’un certificat sanitaire.43
 3 Après le contrôle, les animaux doivent être transportés à l’abattoir par le chemin le
 plus direct, sans entrer en contact avec d’autres animaux non contrôlés ni durant le
-transport ni à l’abattoir.42 Ils doivent être abattus dans les trois jours. A l’abattoir, le
+transport ni à l’abattoir.44 Ils doivent être abattus dans les trois jours. A l’abattoir, le
 vétérinaire officiel ne doit que vérifier l’identité des animaux et faire un contrôle
 global avant l’abattage.
 4 Lorsque les animaux n’ont pas été abattus dans les trois jours suivant la délivrance
@@ -1015,12 +1022,12 @@ du certificat sanitaire, ils doivent être réexaminés et un nouveau certificat
 doit être délivré. Si les animaux sont déjà en route pour l’abattoir, un nouveau
 contrôle des animaux avant l’abattage doit être effectué à l’abattoir.
 
-38
-39
 40
 41
-
 42
+43
+
+44
 
 14
 
@@ -1050,14 +1057,14 @@ Objet du contrôle
 
 1 Le bétail de boucherie et le gibier d’élevage doivent être systématiquement soumis
 
-au contrôle des viandes immédiatement après l’abattage.43
+au contrôle des viandes immédiatement après l’abattage.45
 2 La volaille domestique, les lapins domestiques et les oiseaux coureurs doivent être
 
 systématiquement soumis au contrôle des viandes immédiatement après leur abattage à l’abattoir, mais par sondage seulement si les abattages sont occasionnels.
 3 Tout gibier autre que le gibier d’élevage doit être systématiquement soumis au
 
 contrôle des viandes dans les grands établissements, mais par sondage seulement
-dans les établissements de faible capacité et si les abattages sont occasionnels.44
+dans les établissements de faible capacité et si les abattages sont occasionnels.46
 4 Si l’examen de recherche des trichinelles visé à l’art. 31, doit être effectué, des
 
 échantillons doivent aussi être prélevés dans les établissements de faible capacité et
@@ -1105,8 +1112,8 @@ Analyses de laboratoire
 
 a.
 
-43
-44
+45
+46
 
 lorsque des altérations pathologiques ou des souillures font douter que la
 carcasse ou les abats présentent les qualités suffisantes pour en faire des denrées alimentaires;
@@ -1157,21 +1164,21 @@ e.
 
 ragondins.
 
-3 L’office émet des directives techniques sur le prélèvement des échantillons et
+3 L’OSAV émet des directives techniques sur le prélèvement des échantillons et
 
 l’examen de recherche des trichinelles dans la viande et sur l’examen microbiologique des viandes.
 4 A la demande de l’établissement, le vétérinaire cantonal peut habiliter le vété-
 
 rinaire officiel à renoncer à l’examen de recherche des trichinelles chez les porcs
-domestiques.45
+domestiques.47
 5 Seuls les vétérinaires officiels des établissements de faible capacité peuvent être
 
-habilités à renoncer à cet examen; l’habilitation vaut jusqu’à révocation.46
+habilités à renoncer à cet examen; l’habilitation vaut jusqu’à révocation.48
 6 L’établissement est tenu d’informer les destinataires de la viande de porc issue de
 
 ses abattages que la viande et les préparations et produits à base de viande de sa
 provenance ne sont destinés qu’au marché national. Il doit tenir à jour un registre des
-destinataires de la viande de porc issue de ses abattages.47
+destinataires de la viande de porc issue de ses abattages.49
 Art. 32
 
 Décision
@@ -1182,10 +1189,10 @@ la fin du contrôle des viandes, le vétérinaire officiel déclare propres à l
 consommation les carcasses et les abats qui conviennent sans restriction à l’utilisation comme denrées alimentaires et:
 a.
 
-45
-
-46
 47
+
+48
+49
 
 16
 
@@ -1305,7 +1312,7 @@ Mesures à prendre dans le troupeau de provenance
 les contestations émises lors du contrôle avant l’abattage ou lors du
 contrôle des viandes sont dues à des non-conformités dans le troupeau de provenance ou sur le terrain de chasse, elles doivent être signalées au vétérinaire cantonal par
 le vétérinaire officiel. Si les animaux proviennent de l’étranger, le vétérinaire officiel
-doit signaler les contestations à l’office; ce dernier prend les mesures nécessaires.48
+doit signaler les contestations à l’OSAV; ce dernier prend les mesures nécessaires.50
 
 2 L’autorité cantonale compétente peut ordonner au besoin:
 
@@ -1326,11 +1333,11 @@ conformité aux faits.
 4 En cas de non-respect des dispositions relatives à l’enregistrement, l’identification
 
 et les mouvements des animaux à onglons, l’art. 15 de l’ordonnance du 27 juin 1995
-sur les épizooties49 est applicable.
+sur les épizooties51 est applicable.
 
-48
+50
 
-49
+51
 
 18
 
@@ -1353,7 +1360,7 @@ viandes et garantir que le contrôle des animaux avant l’abattage et le contr�
 viandes puissent se dérouler dans des conditions appropriées.
 2 Il doit en particulier:
 
-a.50 communiquer chaque semaine au vétérinaire officiel le programme avec les
+a.52 communiquer chaque semaine au vétérinaire officiel le programme avec les
 heures d’abattage prévues et le nombre d’animaux attendus et lui annoncer
 la veille les changements de programme importants;
 b.
@@ -1409,7 +1416,7 @@ Obligation de conserver les documents
 
 L’établissement doit conserver durant trois ans le double des résultats d’analyses,
 des informations relatives à la chaîne alimentaire, des documents d’accompagnement, des déclarations sanitaires et des traitements administrés ainsi que des décisions.
-50
+52
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4807).
@@ -1430,10 +1437,11 @@ Contrôle des animaux autres que les mammifères et les oiseaux
 Art. 42
 1 Les animaux autres que les mammifères et les oiseaux doivent être contrôlés par le
 
-vétérinaire officiel par sondage.51
-2 L’office édicte les directives techniques applicables au contrôle des animaux autres
+vétérinaire officiel par sondage.53
+2 L’OSAV
 
-que les mammifères et les oiseaux.
+édicte les directives techniques applicables au contrôle des animaux
+autres que les mammifères et les oiseaux.
 
 Chapitre 6
 
@@ -1455,24 +1463,17 @@ Compétences, accréditation
 
 1 Le canton fixe les compétences du vétérinaire officiel et de l’auxiliaire officiel
 
-affecté au contrôle des animaux avant l’abattage et au contrôle des viandes.52
+affecté au contrôle des animaux avant l’abattage et au contrôle des viandes.54
 2 Les dispositions de l’art. 62 de l’ordonnance du 23 novembre 2005 sur les denrées
 
-alimentaires et les objets usuels53 concernant l’accréditation des inspectorats ne sont
+alimentaires et les objets usuels55 concernant l’accréditation des inspectorats ne sont
 pas applicables aux organes d’exécution visés à l’al. 1.
-Art. 45
-
-Récusation de l’activité officielle
-
-Les organes de contrôle doivent être indépendants des établissements où ils effectuent leurs contrôles. Ils sont tenus de se récuser lorsqu’ils se trouvent dans l’une des
-situations prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative54.
-51
-
-52
 
 53
+
 54
+
+55
 
 20
 
@@ -1483,32 +1484,38 @@ Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Format
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er avril 2007 (RO 2007 561).
 RS 817.02
-RS 172.021
 
 Abattage d’animaux et contrôle des viandes
 
-Art. 46
+Art. 45
 
 817.190
+
+Récusation de l’activité officielle
+
+Les organes de contrôle doivent être indépendants des établissements où ils effectuent leurs contrôles. Ils sont tenus de se récuser lorsqu’ils se trouvent dans l’une des
+situations prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative56.
+Art. 46
 
 Contrôles effectués par le personnel de l’établissement
 
 Dans les abattoirs de volaille et de lapins, l’autorité cantonale compétente peut
 autoriser que le personnel de l’établissement assume en partie les tâches des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des
-viandes (art. 57), à condition:55
+viandes (art. 57), à condition:57
 a.
 
 que l’établissement ait appliqué avec succès les bonnes pratiques d’hygiène
 et les procédures HACCP pendant au moins douze mois;
 
-b.56 que ce personnel ait suivi avec succès la formation d’auxiliaire officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes;
+b.58 que ce personnel ait suivi avec succès la formation d’auxiliaire officiel affecté au contrôle des animaux avant l’abattage et au contrôle des viandes;
 c.
 
 que les responsabilités en matière de production et de contrôle soient séparées;
 
 d.
 
-que l’établissement soit titulaire d’une certification reconnue au niveau international, et
+que l’établissement soit titulaire d’une certification reconnue au niveau international; et
 
 e.
 
@@ -1516,7 +1523,7 @@ que l’établissement se porte garant du respect des dispositions de la législ
 
 2 Au moins un vétérinaire officiel doit être présent durant toute la durée de l’abat-
 
-tage.57
+tage.59
 Art. 47
 
 Prélèvements et tests effectués par le personnel de l’établissement
@@ -1533,22 +1540,17 @@ Art. 48
 Rémunération des organes de contrôle
 
 Les organes de contrôle sont rémunérés par le canton ou par la commune.
-Art. 49
-
-Laboratoires
-
-1 Le canton désigne les laboratoires qui peuvent effectuer des analyses dans le cadre
-
-du contrôle des animaux avant l’abattage et du contrôle des viandes.
-
-55
-
 56
-
 57
 
-Nouvelle teneur selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant
-dans le secteur vétérinaire public, en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+58
+
+59
+
+RS 172.021
+Nouvelle teneur selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er avril 2007 (RO 2007 561).
@@ -1559,38 +1561,43 @@ personnes travaillant dans le Service vétérinaire public), en vigueur depuis l
 21
 
 817.190
+Art. 49
 
 Denrées alimentaires et objets usuels
 
+Laboratoires
+
+1 Le canton désigne les laboratoires qui peuvent effectuer des analyses dans le cadre
+
+du contrôle des animaux avant l’abattage et du contrôle des viandes.
 2 Les laboratoires officiels et les laboratoires privés chargés d’effectuer des analyses
 
 officielles doivent être gérés, évalués et accrédités selon la norme européenne EN
 ISO/IEC 17025 sur les «Prescriptions générales concernant la compétence des
-laboratoires d’étalonnages et d’essais»58.
+laboratoires d’étalonnages et d’essais»60.
 3 L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordon-
 
-nance du 17 juin 1996 sur l’accréditation et la désignation59.
+nance du 17 juin 1996 sur l’accréditation et la désignation61.
 
 Section 2
 
-Tâches de l’office
+Tâches de l’OSAV
 
-Art. 50
+Art. 5062
 
-Programme de contrôle national pluriannuel
+Plan de contrôle national pluriannuel
 
-Après avoir entendu les autorités d’exécution cantonales compétentes, l’office
-établit avec l’Office fédéral de la santé publique et l’Office fédéral de l’agriculture
-un programme de contrôle national pluriannuel.
+Après avoir entendu les autorités cantonales d’exécution, l’OSAV établit un plan de
+contrôle national pluriannuel en collaboration avec l’Office fédéral de l’agriculture
+(OFAG).
 Art. 51
 
 Plans d’urgence
 
-1 Après avoir entendu les autorités cantonales d’exécution compétentes et la Direc-
+1 Après avoir entendu les autorités cantonales d’exécution et la Direction générale
 
-tion générale des douanes, l’office fédéral établit avec l’Office fédéral de la santé
-publique et l’Office fédéral de l’agriculture, des plans d’urgence pour la gestion des
-crises. Ces plans précisent notamment:
+des douanes, l’OSAV établit avec l’OFAG des plans d’urgence pour la gestion des
+crises. Ces plans contiennent notamment des informations sur:63
 a.
 
 les services officiels et les organisations à associer;
@@ -1612,22 +1619,30 @@ Art. 52
 
 Projets pilotes
 
-Dans les limites fixées par les objectifs de la présente ordonnance, l’office peut
+Dans les limites fixées par les objectifs de la présente ordonnance, l’OSAV peut
 permettre la mise en œuvre de projets pilotes visant à tester de nouvelles méthodes
 pour les contrôles d’hygiène des animaux, de la viande et des installations.
+60
+61
+62
 
-58
-59
+63
 
 22
 
 Commande: Association suisse de normalisation, Bürglistr. 29, 8400 Winterthour
 (www.snv.ch).
 RS 946.512
+Nouvelle teneur selon le ch. I 8 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+Nouvelle teneur selon le ch. I 8 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
 
 Abattage d’animaux et contrôle des viandes
 
-Section 360
+Section 364
 
 Rang et tâches des vétérinaires cantonaux
 
@@ -1639,7 +1654,7 @@ Rang
 
 1 Le vétérinaire cantonal est la personne désignée par le canton définie à l’art. 40,
 
-al. 5 de la loi du 9 octobre 1992 sur les denrées alimentaires61.
+al. 5 de la loi du 9 octobre 1992 sur les denrées alimentaires65.
 2 Il est le supérieur hiérarchique des vétérinaires officiels sur le plan technique.
 
 Art. 54
@@ -1682,18 +1697,15 @@ b.
 
 entretiennent parfaitement les installations et les équipements;
 
-c.
-
-…62
-
+c.66 …
 3 La nature et l’intensité de la surveillance de chaque abattoir dépendent de l’analyse
 
 des risques. Dans l’analyse des risques, il est tenu compte:
 
-60
+64
 
-61
-62
+65
+66
 
 a.
 
@@ -1720,16 +1732,16 @@ Abrogée par le ch. I de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO
 
 Denrées alimentaires et objets usuels
 
-Section 463
+Section 467
 Tâches des vétérinaires officiels et des auxiliaires officiels affectés
-au contrôle des animaux avant l’abattage et au contrôle des viandes64
+au contrôle des animaux avant l’abattage et au contrôle des viandes68
 Art. 55
 
 Organisation
 
 1 Le canton institue pour chaque abattoir l’effectif nécessaire de vétérinaires officiels
 
-et de suppléants.65
+et de suppléants.69
 2 En fixant l’effectif des organes de contrôle dans un abattoir, le canton tient compte:
 
 a.
@@ -1737,7 +1749,7 @@ a.
 des cadences d’abattage et des laps de temps requis par le contrôle avant
 l’abattage et le contrôle des viandes;
 
-b.66 du temps nécessaire pour les pauses des vétérinaires officiels;
+b.70 du temps nécessaire pour les pauses des vétérinaires officiels;
 c.
 
 de l’intérêt de l’établissement à ce que le déroulement des opérations ne soit
@@ -1749,30 +1761,30 @@ des heures de présence prescrites durant les abattages.
 
 3 Le canton peut instituer de surcroît des assistants officiels affectés au contrôle des
 
-animaux67 avant l’abattage et au contrôle des viandes. Ceux-ci travaillent selon les
-instructions des vétérinaires officiels.68
+animaux71 avant l’abattage et au contrôle des viandes. Ceux-ci travaillent selon les
+instructions des vétérinaires officiels.72
 Art. 56
 
-Vétérinaires officiels69
+Vétérinaires officiels73
 
-1 Les vétérinaires officiels:70
+1 Les vétérinaires officiels:74
 
 a.
 
-63
-64
-
-65
-
-66
-
 67
-
 68
 
 69
 
 70
+
+71
+
+72
+
+73
+
+74
 
 24
 
@@ -1789,8 +1801,9 @@ personnes travaillant dans le Service vétérinaire public), en vigueur depuis l
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er avril 2007 (RO 2007 561).
-Nouvelle expression selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public, en vigueur depuis le 1er janv. 2012
+Nouvelle expression selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le
+1er janv. 2012
 (RO 2011 5803). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
@@ -1853,15 +1866,15 @@ taires.
 Art. 57
 
 Assistants officiels affectés au contrôle des animaux avant l’abattage
-et au contrôle des viandes71
+et au contrôle des viandes75
 
 1 Les assistants officiels affectés au contrôle des animaux avant l’abattage et au
 
-contrôle des viandes sont habilités:72
+contrôle des viandes sont habilités:76
 
-71
+75
 
-72
+76
 
 a.
 
@@ -1899,7 +1912,7 @@ d.
 2 Lors du contrôle des viandes, les assistants officiels affectés au contrôle des ani-
 
 maux avant l’abattage et au contrôle des viandes ne peuvent prendre une décision
-finale qu’en l’absence de contestations ou seulement en cas des constats suivants:73
+finale qu’en l’absence de contestations ou seulement en cas des constats suivants:77
 a.
 
 tumeurs, kystes et abcès localisés;
@@ -1949,7 +1962,7 @@ Contrôle de l’hygiène de l’abattage
 risques:
 a.
 
-73
+77
 
 26
 
@@ -2002,7 +2015,7 @@ c.
 
 d’assumer des tâches relevant de l’exécution de la législation sur la protection des animaux et sur les épizooties.
 
-2 Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinaire officiel:74
+2 Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinaire officiel:78
 
 a.
 
@@ -2028,13 +2041,13 @@ Rapport sur les contrôles effectués
 
 des animaux avant l’abattage, ceux du contrôle des viandes et des autres contrôles
 effectués. Il en fait une statistique et établit chaque année un rapport général des
-activités à l’attention du vétérinaire cantonal.75
+activités à l’attention du vétérinaire cantonal.79
 2 Les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes
 
 doivent être transmis sous forme électronique à la banque de données sur le trafic
-74
+78
 
-75
+79
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
@@ -2049,12 +2062,12 @@ personnes travaillant dans le Service vétérinaire public), en vigueur depuis l
 
 Denrées alimentaires et objets usuels
 
-des animaux (O du 26 oct. 2011 sur la BDTA76) en indiquant le numéro de
-l’établissement (numéro BDTA). L’office émet une directive technique sur les
-données à transmettre et sur la nature et la fréquence de leur transmission.77
+des animaux (O du 26 oct. 2011 sur la BDTA80) en indiquant le numéro de
+l’établissement (numéro BDTA). L’OSAV émet une directive technique sur les
+données à transmettre et sur la nature et la fréquence de leur transmission.81
 3 Les pièces mentionnées à l’al. 1 doivent être conservées durant trois années civiles.
 
-Section 578
+Section 582
 
 Notifications
 
@@ -2062,7 +2075,7 @@ Art. 61
 
 Notifications à l’autorité cantonale
 
-1 Le vétérinaire officiel avertit le vétérinaire cantonal lorsqu’il:79
+1 Le vétérinaire officiel avertit le vétérinaire cantonal lorsqu’il:83
 
 a.
 
@@ -2085,25 +2098,25 @@ suspecte que l’on trompe le consommateur.
 législations sur les denrées alimentaires, la protection des animaux et sur les épizooties.
 Art. 62
 
-Notifications à l’office
+Notifications à l’OSAV
 
-1 Le vétérinaire cantonal remet à l’office au plus tard le 15 février de chaque année
+1 Le vétérinaire cantonal remet à l’OSAV au plus tard le 15 février de chaque année
 
 un résumé des rapports généraux établis par les organes de contrôle sur leur activité
-de l’année précédente.80
+de l’année précédente.84
 2 L’utilisation de substances interdites et le dépassement des valeurs limites consta-
 
-tés lors du contrôle des viandes doivent être notifiés à l’office par le vétérinaire
-cantonal:81
-
-76
-77
-78
-79
+tés lors du contrôle des viandes doivent être notifiés à l’OSAV par le vétérinaire
+cantonal:85
 
 80
-
 81
+82
+83
+
+84
+
+85
 
 28
 
@@ -2134,7 +2147,7 @@ personnes travaillant dans le Service vétérinaire public), en vigueur depuis l
 
 Abattage d’animaux et contrôle des viandes
 
-3 Le vétérinaire dirigeant met à la disposition de l’office, sur demande:82
+3 Le vétérinaire dirigeant met à la disposition de l’OSAV, sur demande:86
 
 a.
 
@@ -2149,7 +2162,7 @@ c.
 les résultats des enquêtes opérées dans les troupeaux de provenance des
 animaux;
 
-d.83 les autorisations visées à l’art. 8;
+d.87 les autorisations visées à l’art. 8;
 e.
 
 les déclarations sanitaires.
@@ -2157,7 +2170,7 @@ les déclarations sanitaires.
 4 Le vétérinaire dirigeant transmet ces données à l’office vétérinaire cantonal pour
 
 saisie dans le système d’information central au sens de l’art. 65a de l’ordonnance du
-27 juin 1995 sur les épizooties84.85
+27 juin 1995 sur les épizooties88.89
 
 Chapitre 8
 
@@ -2173,7 +2186,7 @@ et le contrôle des viandes
 le contrôle des viandes. Les émoluments sont calculés en fonction du travail nécessaire au contrôle.
 2 Par animal de boucherie, les émoluments pour le contrôle à l’abattoir se montent
 
-à:86
+à:90
 Francs
 au minimum
 
@@ -2207,22 +2220,22 @@ chèvre
 
 8.—
 
-a.87 animaux de l’espèce bovine âgés
+a.91 animaux de l’espèce bovine âgés
 de plus de 6 semaines
-b.88
+b.92
 
-82
-83
-84
-85
 86
 87
 88
+89
+90
+91
+92
 
-Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2711).
+Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2711).
+Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2711).
 RS 916.401
 Introduit par le ch. 4 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2009 (RO 2006 5217, 2008 5587 al. 1 let. b).
@@ -2271,7 +2284,7 @@ volaille domestique, lapin domestique
 
 0.20
 
-i.89
+i.93
 
 gibier d’élevage
 
@@ -2301,7 +2314,7 @@ visite d’abattoir.
 3bis Ils peuvent fixer, pour le contrôle avant l’abattage dans le troupeau de provenan-
 
 ce, un émolument de base de 30 francs au plus et un émolument par animal de
-boucherie qui ne dépasse pas l’émolument minimal fixé à l’al. 2.90
+boucherie qui ne dépasse pas l’émolument minimal fixé à l’al. 2.94
 4 Aucun émolument ne peut être perçu pour les activités du vétérinaire officiel
 
 visées aux art. 58 et 59 ni pour les analyses de laboratoire. L’art. 45, al. 2, de la loi
@@ -2329,8 +2342,8 @@ Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-89
-90
+93
+94
 
 30
 
@@ -2348,7 +2361,7 @@ Art. 66
 Disposition transitoire
 
 Les autorisations d’exploiter délivrées selon l’ordonnance du 1er mars 1995 sur
-l’hygiène des viandes91 doivent être vérifiées et adaptées conformément aux dispositions de la présente ordonnance avant le 30 juin 2006.
+l’hygiène des viandes95 doivent être vérifiées et adaptées conformément aux dispositions de la présente ordonnance avant le 30 juin 2006.
 Art. 67
 
 Entrée en vigueur
@@ -2358,10 +2371,10 @@ Entrée en vigueur
 2006.
 2 Les art. 21, 22, 23, 27, al. 1, let. c à f, et al. 2, 29, al. 2 et 3, 31, al. 2, let. a et b, 49
 
-et 56, al. 2, seront mis en vigueur ultérieurement.92
+et 56, al. 2, seront mis en vigueur ultérieurement.96
 
-91
-92
+95
+96
 
 [RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
 2004 3079 art. 43 al. 2 ch. 1 4057 annexe 3 ch. 2]
@@ -2373,20 +2386,20 @@ Ils entrent en vigueur le 1er janv. 2007 selon l’O du 15 nov. 2006 (RO 2006 48
 
 Denrées alimentaires et objets usuels
 
-Annexe93
+Annexe97
 (art. 65)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 1er mars 1995 sur l’hygiène des viandes94 est abrogée.
+L’ordonnance du 1er mars 1995 sur l’hygiène des viandes98 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…95
+…99
 
-93
+97
 
-94
-95
+98
+99
 
 32
 
