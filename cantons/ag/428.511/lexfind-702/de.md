@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/1702/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/1914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2013)
+Vom 08.11.2006 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -249,17 +249,9 @@ beschliesst:
 
 <sup>2</sup> Die Einrichtung sorgt für eine angemessene Schulung, Betreuung und Förderung der Kinder und Jugendlichen mit dem Ziel der schulischen, beruflichen und sozialen Integration.
 
-###### § 28 Wohn- und Beschäftigungsheim Sternbild
+###### § 28 \* …
 
-<sup>1</sup> Der Kanton Aargau führt in Windisch unter dem Namen «Wohn- und Beschäftigungsheim Sternbild» eine stationäre Einrichtung mit Beschäftigungsstätte für erwachsene Menschen mit einer geistigen Behinderung.
-
-<sup>2</sup> Die Einrichtung sorgt für eine angemessene Betreuung, Förderung und Beschäftigung dieser Menschen mit dem Ziel der möglichst selbstbestimmten Lebensführung und der sozialen Integration.
-
-###### § 29 Zentrum für Arbeit und Beschäftigung
-
-<sup>1</sup> Der Kanton Aargau führt unter dem Namen «Zentrum für Arbeit und Beschäftigung» in Windisch und an weiteren Standorten Werkstätten für erwachsene Menschen mit einer psychischen Behinderung.
-
-<sup>2</sup> Die Einrichtung sorgt für eine den Fähigkeiten der erwachsenen Menschen angepasste Arbeit mit dem Ziel der beruflichen und sozialen Integration.
+###### § 29 \* …
 
 ###### § 30 Rechtsnatur
 
@@ -701,6 +693,8 @@ Dr. Grünenfelder
 | 07.11.2012 | 01.01.2013 | § 50 Abs. 1, lit. c) | geändert | 2012/7-30 |
 | 07.11.2012 | 01.01.2013 | § 53 Abs. 1 | geändert | 2012/7-30 |
 | 07.11.2012 | 01.01.2013 | § 54 Abs. 2 | aufgehoben | 2012/7-30 |
+| 30.10.2013 | 01.01.2014 | § 28 | aufgehoben | 2013/7-19 |
+| 30.10.2013 | 01.01.2014 | § 29 | aufgehoben | 2013/7-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -723,6 +717,8 @@ Dr. Grünenfelder
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 28 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
+| § 29 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
 | § 33 Abs. 2, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
