@@ -1,532 +1,538 @@
 ---
 jurisdiction: "VS"
 number: "501.1"
-title: "Gesetz über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen"
+title: "Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/93899/de"
+version: "2014-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/501.1/versions/1875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18656"
-format: "pdf"
+format: "lexwork"
 ---
 
 501.1
--1-
 
-Gesetz
-über die Organisation im Falle von Katastrophen
-und ausserordentlichen Lagen
-vom 2. Oktober 1991
+Gesetz<br>über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen
+
+(GBBAL)
+
+vom 15.02.2013 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 30, Ziffer 3, 44 und 53 der Kantonsverfassung; auf
-Antrag des Staatsrates,
-beschliesst:
 
-1. Kapitel:
+eingesehen die Artikel 25 Absatz 5, 31 Absatz 1 Buchstabe a und Absatz 3 Buchstabe a sowie 42 Absätze 1 und 2 der Kantonsverfassung;
 
-Allgemeine Bestimmungen
+eingesehen das Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002 (BZG);
 
-Art. 1
-Zweck
-1
-Das vorliegende Gesetz bezweckt die Organisation, Koordination und
-Vorbereitung der Massnahmen im Falle von Katastrophen und
-ausserordentlichen Lagen sowie deren Vollzug in Notstandslagen
-sicherzustellen.
-2
-Die zur Bewältigung eines Katastrophenfalles oder einer ausserordentlichen
-Lage geeigneten Massnahmen und Mittel werden koordiniert und in
-Übereinstimmung mit den besonderen Bestimmungen der übrigen Bundesoder kantonalen Gesetze eingesetzt.
-Art. 2
-Aufgaben
-Unter Beachtung des Grundsatzes der Subsidiarität besteht die Hauptaufgabe
-namentlich darin:
-a) Tätigkeit und Betrieb der politischen Institutionen und öffentlichen
-Dienste auf Kantons-, Bezirks- und Gemeindeebene sicherzustellen sowie
-die gegenseitige interkantonale und grenzüberschreitende Hilfeleistung zu
-gewährleisten;
-b) die Regierungstätigkeit, die Sicherheit und Ordnung, den Alarm und die
-Information von Behörden und Bevölkerung sowie den Vollzug der vom
-Bund delegierten Aufgaben zu garantieren;
-c) die Versorgung, den Schutz, die Rettung und die Betreuung von Personen
-und Gütern zu gewährleisten.
-Art. 3
-Organisation und Vorbereitung der Massnahmen
-1
-Der Staatsrat erlässt die Vorschriften und trifft die notwendigen Massnahmen
-zur Sicherstellung der Vorbereitung im Hinblick auf eine Notstandslage im
-gesamten Kanton.
-2
-Die Regierungsstatthalter sind für die Organisation und die Vorbereitung in
-ihrem Zuständigkeitsgebiet verantwortlich und der Gemeinderat auf dem
-Gemeindegebiet.
+auf Antrag des Staatsrates,
 
-501.1
--2Art. 4
-Notstandslage: a) Definition, b) Befugnisse
-1
-Die Notstandslage ist gegeben, wenn aufgrund einer Katastrophe oder eines
-ausserordentlichen Ereignisses die ordentliche Aufteilung der Befugnisse und
-die üblichen Schutz-, Rettungs- und Betreuungsmittel nicht mehr ausreichen,
-um das Ereignis zu bewältigen.
-2
-Die Notstandslage kann aufgrund der Situation vom Staatsrat für den ganzen
-Kanton oder Teile des Kantons verfügt werden, von den
-Regierungsstatthaltern für ihren Bezirk und vom Gemeinderat für das
-betreffende Gemeindegebiet.
-Art. 5
-Ausserordentliche Massnahmen
-1
-In Notstandslagen werden die ausserordentlichen Massnahmen und die
-zusätzlichen Mittel im Rahmen des vorliegenden Gesetzes und der Verfassung
-angeordnet.
-2
-Falls die ordentlichen Behörden des Kantons und der Bezirke ihre Aufgaben
-nicht mehr selbst erfüllen können, werden diese durch die Behörden der
-unteren Stufe im Sinne der Weisungen und Absichten der Regierung
-wahrgenommen.
-3
-Wenn es die Umstände erfordern und zwecks rationellerer Führung bei der
-Hilfeleistung, können durch Beschluss des Staatsrates oder Absprache unter
-den betroffenen Regierungsstatthaltern bestimmte Gemeinden einem anderen
-Bezirk zugewiesen werden. Nur der Staatsrat kann, nach Anhören der
-betroffenen Gemeinden, eine definitive Zuweisung verfügen.
+verordnet:[^1]
 
-2. Kapitel:
+# 1 Allgemeine Bestimmungen
 
-Führungsorganisation
+###### Art. 1 Gegenstand
 
-Art. 6
-Grundsatz
-1
-Die Führungsorganisation besteht aus:
-a) einem zivilen Führungsstab (ZFS) mit seiner Katastrophenzelle (KAZE)
-und den technischen Koordinationsorganen;
-b) den Bezirksführungsstäben;
-c) den kommunalen und interkommunalen Führungsstäben.
-2
-Der Staatsrat, der Regierungsstatthalter oder der Gemeinderat bezeichnet
-zum voraus oder von Fall zu Fall, grundsätzlich auf Vorschlag des Stabes,
-einen Einsatzleiter, welcher für den Einsatz der Mittel im Schadengebiet
-verantwortlich ist.
-3
-Der Staatsrat erlässt die notwendigen Bestimmungen über Organisation,
-Koordination, Aufgaben und Arbeitsweise.
-Art. 7
-Ziviler Führungsstab (ZFS)
-1
-Der ZFS ist das Führungsorgan des Staatsrates, welcher den Chef und die
-Mitglieder ernennt.
-2
-Der ZFS erstellt die notwendigen Entscheidungsgrundlagen für die
-Regierungstätigkeit und unterstützt den Staatsrat bei der Führung, der
-Koordination und beim Vollzug der Massnahmen.
-3
-Der Einsatz wird durch den Staatsrat, nötigenfalls durch dessen Präsidenten
-oder eines seiner Mitglieder oder, falls diese nicht mehr in der Lage sind, ihre
+<sup>1</sup> Zweck des vorliegenden Gesetzes ist:
 
-501.1
--3Aufgabe zu erfüllen, durch den Chef des ZFS verfügt.
-Art 8
-Katastrophenzelle (KAZE)
-1
-Die KAZE ist eine permanente Gruppe des ZFS, die namentlich mit
-Planungsaufgaben und dringlichen Massnahmen beauftragt ist.
-2
-Die KAZE wird durch den Kommandanten der Kantonspolizei geleitet.
-Art. 9
-Technische Führungsorgane
-1
-Zur Sicherstellung der Führung in gewissen Teilbereichen, insbesondere für
-die Organisation und Leitung der koordinierten Dienste, kann der Staatsrat auf
-dem Reglementsweg besondere technische Führungsorgane bilden.
-2
-Diese Organe stellen auf Kantonsebene die Vorbereitung der Massnahmen
-und den Einsatz der vom Bund, vom Kanton, den Gemeinden und anderen
-öffentlichen oder privaten Einrichtungen geschaffenen oder zugeteilten Mittel
-sicher, um die aussergewöhnlichen spezifischen Anforderungen zu erfüllen.
-3
-Der Einsatz wird vom Chef ZPS angeordnet.
-Art. 10
-Bezirksführungsstab
-1
-Jeder Bezirk verfügt über einen Führungsstab, welcher die regionale Führung
-und die Ausführung von aussergewöhnlichen, spezifisch vom Staatsrat
-zugewiesenen Aufgaben sicherstellt.
-2
-Die Mitglieder werden auf Antrag des Bezirksrates vom Staatsrat ernannt.
-3
-Der Einsatz wird vom Regierungsstatthalter verfügt oder vom Staatsrat
-angeordnet.
-Art. 11
-Kommunaler Führungsstab
-1
-Der Gemeinderat bildet einen kommunalen Führungsstab, um die
-Vorbereitung und Führung auf Stufe Gemeinde sicherzustellen. Die
-Organisation und die Aufgaben werden in einem Reglement festgelegt, das
-der Gemeinderat gemäss den vom Staatsrat erlassenen Grundsätzen
-beschliesst.
-2
-Der Einsatz wird vom Gemeindepräsidenten verfügt oder vom Staatsrat, vom
-Chef ZPS oder dem zuständigen Regierungsstatthalter angeordnet.
-Art. 12
-Interkommunaler Führungsstab
-1
-Mit Zustimmung des Staatsrates können mehrere Gemeinden zusammen
-einen interkommunalen Führungsstab bilden.
-2
-Der Staatsrat kann die interkommunale Zusammenarbeit auch vorschreiben.
-3
-Unter Vorbehalt der Vereinbarung wird der Einsatz vom Präsidenten jeder an
-der Zusammenarbeit beteiligten Gemeinde verfügt, oder er kann vom
-Staatsrat, vom Chef ZPS oder dem zuständigen Regierungsstatthalter
-angeordnet werden.
-4
-Die Bestimmungen des Gesetzes über die Gemeindeordnung sind
-anwendbar.
+- a) die Koordination der Führung, des Schutzes und der Rettung sowie die Leitung in besonderen und ausserordentlichen Lagen sicherzustellen;
+- b) einen progressiven und modularen Übergang der Führung von einer normalen Lage zu einer besonderen und zu einer ausserordentlichen Lage sicherzustellen;
+- c) auf koordinierte Art und Weise die Vorbereitung und die Organisation der Massnahmen zum Schutz der Bevölkerung und deren Lebensgrundlagen in besonderen und ausserordentlichen Lagen sicherzustellen.
 
-501.1
--4-
+<sup>2</sup> Unter Vorbehalt besonderer Bestimmungen findet das vorliegende Gesetz in normalen Lagen keine Anwendung.
 
-3. Kapitel:
+<sup>3</sup> Vorbehalten bleiben die eidgenössischen und kantonalen Gesetzesbestimmungen, anwendbar auf Partnerorganisationen im Sinne des BZG.
 
-Mittel und Massnahmen
+###### Art. 2 Begriffe
 
-Art. 13
-Gemeinden
-1
-Im Rahmen der eidgenössischen und kantonalen Gesetzgebung verfügen die
-Gemeindebehörden über ihre Organisationen sowie über die öffentlichen und
-privaten Mittel auf ihrem Gemeindegebiet.
-2
-Die Gemeinden sind verpflichtet, sich gegenseitig Hilfe zu leisten.
-3
-Wenn eine Gemeinde nicht direkt vom Ereignis betroffen ist, muss sie die
-personellen und materiellen öffentlichen Mittel sowie die Anlagen und
-Gebäude ihres Territoriums zur Verfügung stellen.
-4
-Unter Vorbehalt der Spezialgesetzgebung werden diese Mittel unentgeltlich
-zur Verfügung gestellt. Sind die entsprechenden Kosten beträchtlich, werden
-sie mangels Einigung vom Staatsrat nach den Grundsätzen der Solidarität und
-der Billigkeit aufgeteilt.
-Art. 14
-Kanton und Bezirk
-1
-Auf Gesuch der Gemeinde oder wenn die Gemeinde oder der Bezirk die
-Situation nicht mehr meistern können, oder wenn die Umstände dies
-erfordern, kann der Staatsrat unter Vorbehalt der Bundesgesetzgebung alle
-Mittel und Organisationen des Kantons koordiniert einsetzen.
-2
-Insbesondere werden nachstehende Mittel und Organisationen zur Verfügung
-gestellt:
-a) die Polizei;
-b) die Feuerwehrkorps;
-c) die Stützpunktfeuerwehren und Chemiestützpunkte;
-d) die Zivilschutzorganisationen;
-e) die Organe des öffentlichen Gesundheitswesens;
-f) die kantonalen und die vom Bund zur Verfügung gestellten Truppen;
-g) die öffentlichen und privaten Hilfsorganisationen.
-3
-Die Regierungsstatthalter koordinieren den Einsatz der Mittel in ihrem
-Zuständigkeitsgebiet.
-Art. 15
-Requisitionsrecht
-1
-Wenn anlässlich eines Einsatzes die öffentlichen Mittel nicht mehr
-ausreichen und die privaten nicht auf andere Art zu annehmbaren
-Bedingungen beschafft werden können, sind der Staatsrat, die
-Regierungsstatthalter und die Gemeindepräsidenten befugt, die für die
-Umstände erforderlichen Mittel durch Requisition zu beschaffen. Die
-Befugnisse des Bundes im Aktivdienst bleiben vorbehalten.
-2
-Durch die Requisition geht das Verfügungsrecht über Fahrhabe oder
-Immobilien gegen Entschädigung an die Behörde über. Die
-Requisitionsverfügung ist definitiv und sofort vollstreckbar.
-3
-Die Haftung des Eigentümers oder des Halters übernimmt im Falle einer
-Requisition durch den Kanton oder Bezirk der Kanton; erfolgt die Requisition
-durch die Gemeinde, haftet diese.
-4
-Für den Gebrauch, den Minderwert und den Verlust des Eigentums wird eine
-angemessene Entschädigung entrichtet. Die Festsetzung der Entschädigung
+<sup>1</sup> Eine normale Lage im Bevölkerungsschutz ist ein unerwartetes Schadensereignis, für dessen Bewältigung die ordentlichen Einsatzmittel und Verfahren ausreichen.
 
-501.1
--5erfolgt gemäss den eidgenössischen Vorschriften betreffend die Requisition.
-5
-Der Staatsrat erlässt namentlich für das Verfahren und die Bezeichnung der
-Schatzungsexperten die Ausführungsbestimmungen.
-Art. 16
-Aufhebung der Bewilligungsverfahren
-1
-In Notstandslagen sind die zuständigen Behörden nicht an die ordentlichen
-Verfahren bezüglich Baubewilligung, Genehmigung von Plänen,
-Konzessionen, Arbeitsvergebungen oder andere Verfahren gebunden.
-2
-Die Behörden sind gehalten, insbesondere den Grundsatz der
-Verhältnismässigkeit zu beachten; und die Privatinteressen zu schützen. Die
-Entschädigungspflicht im Sinne von Artikel 15, Absatz 4 bleibt vorbehalten.
-Art. 17
-Führungsanlagen
-1
-Zur Sicherstellung der Führung im ganzen Kanton werden zweckmässige
-Räumlichkeiten und zuverlässige Übermittlungsmittel bereitgestellt.
-2
-Die Gemeindebehörden stellen die für die örtliche Führung notwendigen
-Räumlichkeiten und Einrichtungen zur Verfügung.
-3
-Der Standort der Bezirksführungsräume richtet sich nach den technischen
-Auflagen des Übermittlungsnetzes. Die Räumlichkeiten werden dem
-Regierungsstatthalter von der entsprechenden Munizipalgemeinde zur
-Verfügung gestellt.
-4
-In den Grenzen des Bundesrechtes werden den Gemeinde- und den
-Bezirksführungsstäben die Räumlichkeiten des Zivilschutzes zur Verfügung
-gestellt.
+<sup>2</sup> Eine besondere Lage im Bevölkerungsschutz ist ein unerwartetes Schadensereignis, dessen Einfluss in Sachen Dauer des Ereignisses, betroffener Raum und Beeinträchtigung des Gesellschaftslebens und Auswirkungen, die sich daraus ergeben, eine Konzentration mehrerer Einsatzmittel, eine Koordination mehrerer Verfahren sowie eine koordinierte Führung erfordern.
 
-4. Kapitel:
+<sup>3</sup> Eine ausserordentliche Lage im Bevölkerungsschutz ist ein unerwartetes Schadensereignis, dessen Einfluss das gesamte Kantonsgebiet oder Teile davon betrifft und dessen Ausmass eine Konzentration aller Einsatzmittel, eine Koordination der Gesamtheit der Verfahren sowie eine koordinierte Führung erfordern.
 
-Koordinierte Dienste
+<sup>4</sup> Der Staatsrat umschreibt und ergänzt die Begriffe in Form eines Glossars im Anhang der Vollzugsbestimmungen.
 
-Art. 18
-Grundsatz
-1
-Die koordinierten Dienste werden geschaffen, um zur Bewältigung von
-Katastrophen und ausserordentlichen Lagen einen effizienteren Einsatz des
-Personals, des Materials und der Einrichtungen in den technischen Bereichen
-sicherzustellen.
-2
-Die Zusammenarbeit muss namentlich in folgenden Bereichen sichergestellt
-werden:
-a) Information;
-b) Gesundheitswesen;
-c) Atom- und Chemieschutz;
-d) Veterinärwesen;
-e) Seelsorge;
-f) Betreuung von Not leidenden Personen;
-g) Übermittlung;
-h) Transport;
-i) Requisition.
-Art. 19
-Koordinierter Informationsdienst
-1
-In Notstandslagen sind für die öffentliche Information verantwortlich:
-a) auf Kantonsebene: der Staatsrat;
+###### Art. 3 Organisation des Schutzdispositivs
 
-501.1
--6b) auf Bezirksebene: der Regierungsstatthalter;
-c) auf Gemeindeebene: der Gemeinderat.
-2
-Die Informationsfachleute unterstützen die obgenannten politischen
-Behörden bei der Vorbereitung und Verbreitung der für die Bevölkerung
-bestimmten Mitteilungen und Weisungen. Sie stellen die Verbindungen mit
-den Medien, den Fachorganen des Bundes und der Nachbarkantone sowie mit
-der Armee sicher.
-3
-In Notstandslagen können die zuständigen Behörden oder die von ihnen
-beauftragten Organe die Verbreitung der offiziellen Informationen durch
-sämtliche Medien verlangen.
-Art. 20
-Koordinierter Sanitätsdienst
-1
-Um eine optimale Behandlung aller Patienten auf Kantonsgebiet zu
-gewährleisten, bildet der Staatsrat sanitätsdienstliche Räume und bestimmt die
-zu bildenden Vorräte an Sanitätsmaterial und pharmazeutischen Produkten.
-2
-In Notstandslagen kann der Staatsrat über die Spitäler und Pflegeanstalten
-verfügen und diese verpflichten, in Anbetracht der ausserordentlichen
-Bedürfnisse, Patienten aufzunehmen. Die freie Arzt- und Spitalwahl kann
-aufgehoben werden.
-3
-In Notstandslagen kann der Staatsrat ausnahmsweise das im medizinischen,
-im pflegerischen und im technischen Bereiche tätige Personal zur Mitarbeit im
-Rahmen des koordinierten Sanitätsdienstes verpflichten, soweit nicht Militäroder Schutzdienstpflicht entgegenstehen.
-Art. 21
-Koordinierter Atom- und Chemieschutzdienst
-Zur Gewährleistung des Schutzes und der Behandlung der Bevölkerung und
-der Nutztiere stellt der Atom- und Chemieschutzdienst die Vorbereitung und
-den Einsatz des gesamten spezialisierten Personals und des Materials der
-zivilen und militärischen Organisationen sicher, insbesondere der
-öffentlichen, privaten oder militärischen Labors.
-Art. 22
-Übrige koordinierte Dienste
-Die Koordination in anderen Bereichen von allgemeinem Interesse wird durch
-den Staatsrat und die betreffenden Dienstchefs des ZPS sichergestellt.
+<sup>1</sup> Der Bevölkerungsschutz ist ein modular aufgebautes und koordiniertes ziviles System, dessen grundlegende Aufgaben im Bundesrecht festgelegt sind:
 
-5. Kapitel:
+- a) Gewährleisten der Warnung, der Alarmierung und des Informationsflusses durch die Behörden an die Bevölkerung sowie des Vollzugs der durch den Bund delegierten Aufgaben;
+- b) Sicherstellen der Ersten Hilfe, der Rettung, des Schutzes und der Unterstützung;
+- c) Sicherstellen der Führung der Einsätze;
+- d) Gewährleisten der Versorgung von Personen und Gütern;
+- e) Sicherstellen des Betriebs der politischen Institutionen und der öffentlichen Dienste in besonderen und ausserordentlichen Lagen.
 
-Besondere Bestimmungen
+<sup>2</sup> Die Partnerorganisationen im Sinne des BZG beteiligen sich, um den Schutz der Bevölkerung sicherzustellen, wie dieser in den durch das vorliegende Gesetz und dessen Ausführungsbestimmungen vorgesehen ist.
 
-Art. 23
-Vorbereitung
-1
-Das zuständige Departement, in Zusammenarbeit mit den übrigen
-betroffenen Departementen sowie den Bezirks- und Gemeindebehörden, hat
-namentlich die Aufgabe:
-a) die Führungsorgane des Kantons zu bilden;
-b) die Planung und die Vorbereitung von Schutz-, Rettungs- und
-Betreuungsmassnahmen auf kantonaler Ebene sowie mit den
-Nachbarkantonen und dem Bund zu koordinieren;
-c) die Grund- und Weiterausbildung der Stäbe au allen Stufen zu
-gewährleisten;
-d) die für die Stäbe aller Stufen obligatorischen Übungen zu organisieren;
+###### Art. 4 Zuständige Behörden
 
-501.1
--7e) die Bevölkerung über mögliche Gefahren und Schutzmassnahmen zu
-orientieren;
-f) die entsprechende Ausrüstung und den sorgfältigen Unterhalt der
-Räumlichkeiten und Einrichtungen des Kantons und der Bezirke
-sicherzustellen;
-g) die Führungsdokumentation nachzuführen;
-h) die Belange der Gesamtverteidigung, in Zusammenarbeit mit dem Bund,
-zu behandeln.
-2
-Artikel 6, Absatz 3 ist analog anwendbar.
-Art. 24
-Dienstpflichtige
-1
-Das Mitwirken in einem Führungsstab für eine Periode von fünf Jahren
-beruht auf Freiwilligkeit und ist erneuerbar. Während der Dauer ihrer
-Mitwirkung stehen diese Freiwilligen in den Rechten und Pflichten jener
-Personen, die zum Dienst verpflichtet werden können.
-2
-Eine Verpflichtung für die Bedürfnisse des Kantons und der Bezirke kann
-vom Staatsrat jedoch verfügt werden:
-a) für das Personal der kantonalen Verwaltung;
-b) für besonders qualifizierte Personen, welche zivilschutzdienstpflichtig sind
-und zu diesem Zweck zur Verfügung gestellt werden.
-3
-Zur Bildung der kommunalen Führungsstäbe verfügt der Gemeinderat über
-die vorerwähnten Kompetenzen gegenüber den Angestellten der
-Gemeindeverwaltung und den Einwohnern der Gemeinde, welche
-zivilschutzdienstpflichtig sind.
-4
-In Notstandslagen können der Staatsrat, die Regierungsstatthalter und die
-Gemeindepräsidenten Personen aufbieten, welche weder militär- noch
-zivilschutzdienstpflichtig sind, jedoch auf dem entsprechenden Territorium
-Wohnsitz haben, namentlich jene, welche eine besondere Ausbildung haben
-oder über besondere Fähigkeiten verfügen.
-5
-Der Staat versichert und entschädigt, die von ihm und den Bezirken
-eingesetzten Personen, die Gemeinden die von ihnen eingesetzten Personen.
-6
-Der Staatsrat erlässt Bestimmungen namentlich für die Entschädigung und
-Versicherung.
-Art. 25
-Kostenaufteilung
-1
-Die Munizipalgemeinden tragen die Kosten für die Organisation, die
-Ausbildung und den Einsatz der kommunalen oder interkommunalen
-Führungsorgane. Der Kanton trägt die entsprechenden Kosten für die
-Kantons- und Bezirksführungsorgane.
-2
-Am Bau von geschützten Räumlichkeiten beteiligt sich der Kanton mit einer
-Grundsubvention von:
-a) 20 Prozent für Räume, welche für die Gemeindeführung bestimmt sind
-und
-b) 50 Prozent für Räume, welche für die Bezirksführung bestimmt sind.
-3
-Die den Gemeinden verbleibenden Kosten für die Erstellung der Räume, die
-für die Bezirksführung bestimmt sind, sowie die entsprechenden
-Unterhaltskosten, werden unter ihnen laut Vereinbarung aufgeteilt oder,
+<sup>1</sup> Der Staatsrat:
 
-501.1
--8mangels einer solchen, gemäss Finanzkraft und Bevölkerungszahl.
-Art. 26
-Ausserordentliche finanzielle Beiträge
-1
-Unter Vorbehalt der besonderen Gesetzgebung können der Grosse Rat oder
-der Staatsrat im Rahmen ihrer Befugnisse den Gemeinden oder
-Privatpersonen zur Deckung der nicht versicherbaren Schäden eine finanzielle
-Unterstützung gewähren.
-2
-Sie können gewisse Kosten zinslos vorfinanzieren.
-3
-Die notwendigen Mittel werden grundsätzlich dem Hilfefonds für nicht
-versicherbare Schäden entnommen.
-4
-Die Grenzen und Bedingungen für die Unterstützung werden für jeden
-einzelnen Fall unter Berücksichtigung des Grundsatzes der Billigkeit und der
-Solidarität festgelegt.
-Art. 26bis 1
-Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und
-vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses
-bleiben nur insoweit anwendbar, als sie den Bestimmungen des
-Subventionsgesetzes nicht entgegenstehen.
-Art. 27
-Geheimhaltung
-1
-Wer beim Vollzug dieses Gesetzes mitwirkt, ist verpflichtet, die Vorschriften
-der Geheimhaltung zu befolgen.
-2
-Der Staatsrat bestimmt die Dokumente, Geschäfte und Besprechungen,
-welche zu klassifizieren sind.
-Art. 28
-Strafbestimmungen
-1
-Zuwiderhandlungen gegen dieses Gesetz sind als Vergehen oder
-Übertretungen zu bestrafen.
-2
-Vergehen wie Verstösse gegen die Geheimhaltung, Handel mit requirierten
-Gütern oder Ungehorsam gegen amtliche Verfügungen, werden gemäss
-Schweizerischem Strafgesetzbuch geahndet.
-3
-Zuwiderhandlungen gegen die Verwaltungsvorschriften dieses Gesetzes und
-seiner Ausführungsbestimmungen werden unter Vorbehalt der Delegation
-durch das zuständige Departement ausgesprochen. Die Rekursmöglichkeiten
-ergeben sich aus der einschlägigen kantonalen Gesetzgebung.
-Art. 29
-Rechtsmittel
-Die Rechtsmittel und ihre Verfahren richten sich nach dem Gesetz über die
-Gemeindeordnung und nach dem Gesetz über das Verwaltungsverfahren und
-die Verwaltungsrechtspflege.
+- a) organisiert und koordiniert die Massnahmen zur Bewältigung der besonderen und der ausserordentlichen Lagen und übt die Aufsicht aus;
+- b) erlässt die Bestimmungen, die darauf abzielen, bei schwerwiegender Knappheit die Versorgung des Kantons mit lebensnotwendigen Gütern und Dienstleistungen sicherzustellen, welche die Privatwirtschaft mit ihren Eigenmitteln nicht zu bewerkstelligen vermag, und bezeichnet die mit dem Vollzug beauftragten Verwaltungsstellen;
+- c) schliesst Vereinbarungen zur gegenseitigen interkantonalen und grenzüberschreitenden Hilfe ab;
+- d) bestimmt im Einverständnis mit den Gemeinden die Einsatzzonen, welche durch die regionalen Führungsstäbe versorgt werden sollen.
 
-501.1
--9-
+<sup>2</sup> Zuständig für die Bewältigung der Ereignisse in einer besonderen und in einer ausserordentlichen Lage sind:
 
-6. Kapitel:
+- a) der Staatsrat auf kantonaler Ebene;
+- b) der Gemeinderat auf kommunaler Ebene beziehungsweise das Ausführungsorgan des Gemeindeverbundes auf regionaler Ebene.
 
-Schlussbestimmungen
+###### Art. 5 Eingriffs- und Beistandspflicht
 
-2
+<sup>1</sup> Verwirklicht sich eine Gefährdung oder dauert diese an, haben die zuständigen Behörden eine allgemeine und ständige Eingriffspflicht.
 
-Art. 30
-Aufgehoben
-Art. 31
-Vollzug
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt und erlässt die
-notwendigen Vorschriften.
-Art. 32
-Inkrafttreten
-Das vorliegende Gesetz wird der Volksabstimmung unterworfen. Der
-Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 2. Oktober
-1991.
-Der Präsident des Grossen Rates: Dominique Sierro
-Die Schriftführer: Hermann Fux, Jean-Dominique Cipolla
-Titel und Änderungen
-G über die Organisation im Falle von
-Katastrophenund ausserordentlichen Lagen
-vom 2. Oktober1991.
-1
-Subventionsgesetz vom 3. November 1995: n.
-: 26bis
-2
-Änderung vom 11. Februar 2005: a.: Art. 30
-a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
+<sup>2</sup> Die Gemeinde oder der Gemeindeverbund setzt in erster Linie seine eigenen Mittel ein.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>3</sup> Die Gemeinden haben sich gegenseitig Hilfe zu leisten.
 
-Veröffentlichung
-GS/VS 1992, 91
+<sup>4</sup> Wenn eine Gemeinde nicht direkt vom Ereignis betroffen ist, muss sie die öffentlichen personellen und materiellen Mittel sowie die Anlagen und Gebäude ihres Gebiets zur Verfügung stellen.
 
-Inkrafftreten
-1.1.1993
+<sup>5</sup> Unter Vorbehalt der Spezialgesetzgebung werden diese Mittel unentgeltlich zur Verfügung gestellt. Sind die entsprechenden Kosten beträchtlich, werden diese bei fehlender Einigung vom Staatsrat nach den Grundsätzen der Solidarität und der Billigkeit aufgeteilt.
 
-GS/VS 1996, 55
+###### Art. 6 Präventions- und Zwangsmassnahmen
 
-1.5.1996
+<sup>1</sup> Wenn es direkt und ernsthaft bedrohtes Leben vor einer direkten, gegenwärtigen oder unmittelbar bevorstehenden Schädigung zu bewahren gilt, können die zuständigen Behörden unter Wahrung des Grundsatzes der Verhältnismässigkeit jede Person zwingen, Präventionsmassnahmen zu ergreifen, insbesondere sich von den als gefährlich bezeichneten Orten zu entfernen oder fernzuhalten.
 
-Abl. Nr. 10/2005
+<sup>2</sup> Der Staatsrat legt auf dem Verordnungsweg das Verfahren fest und bezeichnet die Organe, die zur Vornahme der Präventionsmassnahmen und der Zwangsevakuierung ermächtigt sind.
 
-1.1.2006
+# 2 Führung - Koordinierte Massnahmen - Warnung und Alarmierung - Ausbildung
+
+## 2.1 Führung
+
+###### Art. 7 Grundsätze
+
+<sup>1</sup> Auf Kantonsebene wird die modulare Führung durch das Kantonale Führungsorgan (nachfolgend: KFO) und auf Gemeindeebene durch die Gemeindeführungsstäbe (nachfolgend: GFS) und regionalen Führungsstäbe (nachfolgend: RFS) sichergestellt.
+
+<sup>2</sup> Diese mit der Führung beauftragten Organe stellen folgende Aufgaben sicher:
+
+- a) Koordination der Vorbereitung und der Einsätze der Partnerorganisationen;
+- b) Auslösung der Warnung und Übermittlung der Alarmierung an die Einsatzkräfte und an die Behörden;
+- c) Verbreitung von Meldungen und Alarmierung der Bevölkerung;
+- d) Gewährleistung einer stufenweise ereignisbezogenen Entwicklung der Führung;
+- e) Information der Behörden und der Bevölkerung.
+
+<sup>3</sup> Die Alarmierung und die Sofortmassnahmen werden in jedem Fall durch die Kantonspolizei ausgelöst. Diese stellt die Führung und Koordination der Ersteinsatzkräfte und -mittel in dieser Phase sicher. In besonderen oder ausserordentlichen Lagen wird die Führung durch das in Absatz 1 genannte Führungsorgan übernommen, sobald dieses einsatzbereit ist.
+
+###### Art. 8 Einsatzleiter
+
+<sup>1</sup> Je nach Art des Ereignisses wird ein Einsatzleiter bestimmt, der die Führung der Einsatzmittel auf dem Schadensplatz übernimmt.
+
+<sup>2</sup> Im Fall einer besonderen und ausserordentlichen Lage wird der Einsatzleiter in das zuständige Führungsorgan integriert.
+
+###### Art. 9 Kantonales Führungsorgan (KFO)
+
+<sup>1</sup> Das KFO ist das ständige Führungsorgan des Staatsrates, der dessen Chef und Mitglieder bezeichnet.
+
+<sup>2</sup> Das KFO erstellt die notwendigen Entscheidungsgrundlagen für die Regierungstätigkeit und unterstützt den Staatsrat bei der Führung, der Koordination und beim Vollzug der Massnahmen.
+
+<sup>3</sup> Das KFO untersteht direkt dem Staatsrat, der diese Zuständigkeit an den Vorsteher des für die Sicherheit zuständigen Departements delegieren kann.
+
+<sup>4</sup> Der Einsatz des KFO wird angeordnet:
+
+- a) vom Staatsrat, seinem Präsidenten oder von einem seiner Mitglieder;
+- b) vom Chef des KFO oder seinem Stellvertreter, falls die unter Buchstabe a genannte Instanz nicht erreichbar oder nicht in der Lage ist, den Einsatz anzuordnen;
+- c) vom kantonalen Warnungs- und Alarmierungsorgan, wie dieses in Artikel 14 beschrieben wird, falls eine der unter den vorgenannten Buchstaben a und b erwähnten Instanzen nicht erreichbar ist.
+
+<sup>5</sup> Im Übrigen werden die Organisation des KFO sowie dessen Aufgaben und Zuständigkeiten durch den Staatsrat auf dem Verordnungsweg festgelegt.
+
+###### Art. 10 Gemeindeführungsstab (GFS)
+
+<sup>1</sup> In Einsatzgebieten, die nur eine Gemeinde betreffen, errichtet der Gemeinderat einen GFS und bezeichnet dessen Chef, dessen Stellvertreter und dessen Mitglieder.
+
+<sup>2</sup> Der Einsatz des GFS wird angeordnet:
+
+- a) durch den Gemeinderat, dessen Präsidenten oder eines seiner Mitglieder;
+- b) durch den Chef des GFS oder seinen Stellvertreter, falls die unter Buchstabe a genannte Instanz nicht erreichbar oder nicht in der Lage ist, den Einsatz anzuordnen;
+- c) durch den Chef des KFO, falls eine der unter den vorgenannten Buchstaben a und b erwähnten Instanzen nicht erreichbar oder ausserstande ist, diese Massnahme anzuordnen.
+
+<sup>3</sup> Beteiligt sich die Gemeinde an einem RFS, delegiert der Gemeinderat seine Führungszuständigkeit an dieses Organ.
+
+<sup>4</sup> Die Organisation, die Zuständigkeiten und die Aufgaben des GFS werden in einem Gemeindereglement festgelegt, und zwar gemäss den vom Staatsrat auf dem Verordnungsweg festgelegten und genehmigten Grundsätzen.
+
+<sup>5</sup> Der GFS arbeitet eng mit dem KFO und dem kantonalen Amt für Bevölkerungsschutz zusammen.
+
+###### Art. 11 Regionaler Führungsstab (RFS)
+
+<sup>1</sup> In Einsatzgebieten, die mehrere Gemeinden betreffen, errichten die Gemeinderäte einen RFS und bezeichnen dessen Chef, dessen Stellvertreter und dessen Mitglieder. Die Bestimmungen des Gemeindegesetzes über die interkommunale Zusammenarbeit sind anwendbar; nötigenfalls entscheidet der Staatsrat.
+
+<sup>2</sup> Der Einsatz des RFS wird angeordnet:
+
+- a) durch das Ausführungsorgan des Gemeindeverbundes, dessen Präsidenten oder eines seiner Mitglieder;
+- b) durch den Chef des RFS oder dessen Stellvertreter, falls die unter Buchstabe a genannte Instanz nicht erreichbar oder nicht in der Lage ist, den Einsatz anzuordnen;
+- c) durch den Chef des KFO, falls eine der unter den vorgenannten Buchstaben a und b erwähnten Instanzen nicht erreichbar oder ausserstande ist, diese Massnahme anzuordnen.
+
+<sup>3</sup> Die Organisation, die Zuständigkeiten und die Aufgaben des RFS werden in einem Gemeindereglement festgelegt, gemäss den vom Staatsrat auf dem Verordnungsweg festgelegten und genehmigten Grundsätzen.
+
+<sup>4</sup> Der RFS arbeitet eng mit dem KFO und dem kantonalen Amt für Bevölkerungsschutz zusammen.
+
+## 2.2 Koordinierte Massnahmen
+
+###### Art. 12 Präventionsmassnahmen
+
+<sup>1</sup> Der Staatsrat legt für jede Gefahr Präventionsmassnahmen fest, die im Verhältnis zum Risiko stehen und wirtschaftlich vertretbar sind. Er erlässt entsprechende Bestimmungen, koordiniert ihre Ausführung und gewährleistet die Kontrolle.
+
+<sup>2</sup> Die Gemeinden und die öffentlichen oder privaten Organisationen, deren Tätigkeit zu einer besonderen oder ausserordentlichen Lage führen könnte, werden vorgängig angehört und arbeiten Hand in Hand an der Erfüllung der Präventionsmassnahmen, die ihnen anvertraut werden.
+
+###### Art. 13 Vorbereitungs- und Koordinationsmassnahmen
+
+<sup>1</sup> Das vom Staatsrat bezeichnete Departement wird im Einverständnis mit den anderen Departementen insbesondere damit beauftragt:
+
+- a) die Führungsorgane des Kantons zu bilden;
+- b) die Planung und die Vorbereitung von Schutz-, Rettungs- und Betreuungsmassnahmen auf kantonaler Ebene sowie mit den Nachbarkantonen, dem Bund und den Grenzgebieten zu koordinieren;
+- c) die Grundausbildung und Weiterbildung der Führungsstäbe auf allen Stufen zu gewährleisten;
+- d) die für die Führungsstäbe auf allen Stufen obligatorischen Übungen zu organisieren;
+- e) die Bevölkerung über potenzielle Gefahren und Schutzmassnahmen zu orientieren;
+- f) die entsprechende Ausrüstung und den Unterhalt der Führungslokalitäten des Kantons zu überwachen;
+- g) die Führungsdokumentation nachzuführen;
+- h) die Belange des Bevölkerungsschutzes in Zusammenarbeit mit dem Bund zu behandeln.
+
+<sup>2</sup> In der Ausführung seiner Koordinationsaufgaben verfügt das Departement über ein permanentes Verwaltungsorgan, das im KFO integriert ist und den Auftrag hat zu koordinieren, zu analysieren sowie die Verfahren zur Bewältigung von besonderen und ausserordentlichen Lagen, wie sie im vorliegenden Gesetz definiert sind, auszuarbeiten und zu aktualisieren.
+
+<sup>3</sup> Der Staatsrat sorgt dafür, dass die Führungsorgane und die Einsatzkräfte über ein Kommunikationsnetz verfügen, das mit jenen der verschiedenen Partner des Kantons und des Bundes kompatibel ist.
+
+## 2.3 Warnung und Alarmierung der Bevölkerung
+
+###### Art. 14 Kantonales Warnungs- und Alarmierungsorgan
+
+<sup>1</sup> Ein kantonales Organ wird beauftragt mit:
+
+- a) den Notrufen;
+- b) der Warnung und Alarmierung.
+
+<sup>2</sup> Der Staatsrat legt auf dem Verordnungsweg die Zusammensetzung, die Organisation und die Aufgaben der Verwaltungseinheiten dieses Organs fest, unter Berücksichtigung der spezifischen Vorschriften, die auf die jeweils betroffenen Partner anwendbar sind, insbesondere das Arzt- und das Amtsgeheimnis.
+
+<sup>3</sup> Es ist eine Doppelorganisation vorzusehen, um die operative Bereitschaft in jeder Lage zu garantieren.
+
+###### Art. 15 Bereitschaft und Koordination
+
+<sup>1</sup> Folgende Dienste werden ständig und koordiniert sichergestellt:
+
+- a) der Empfang der Notrufe und deren Verwaltung;
+- b) der Empfang und die Verbreitung von Meldungen, Warnungen und Alarmen an die Bevölkerung.
+
+###### Art. 16 Alarmierungsdispositiv für die Bevölkerung
+
+<sup>1</sup> Das Alarmierungsdispositiv für die Bevölkerung umfasst:
+
+- a) die stationären Alarmierungssirenen:
+  -  die Sirenen der allgemeinen Alarmierung,
+  -  die Sirenen der Wasseralarmierung,
+  -  die kombinierten Alarmierungssirenen;
+- b) die mobilen Alarmierungssirenen;
+- c) die Telefon-Alarmierung;
+- d) die Fernsteuerungsanlagen.
+
+<sup>2</sup> Die zentralisierte Auslösung des allgemeinen Alarmierungssignals wird durch das kantonale Warnungs- und Alarmierungsorgan sichergestellt, das in Artikel 14 des vorliegenden Gesetzes bezeichnet wird.
+
+###### Art. 17 Eigentum des Dispositivs und Duldungspflicht
+
+<sup>1</sup> Der Staat ist Eigentümer des allgemeinen und des kombinierten stationären Alarmierungsdispositivs.
+
+<sup>2</sup> Die Gemeinden sind Eigentümer des mobilen Alarmierungsdispositivs.
+
+<sup>3</sup> Die Stauanlagen-Betreiber sind Eigentümer des Wasseralarmierungsdispositivs.
+
+<sup>4</sup> Die Pflicht, Alarmierungsinstallationen auf ihren Liegenschaften zu dulden und die Entschädigung im Fall einer Wertminderung dieser Liegenschaften werden durch das Bundesrecht geregelt. Im Übrigen ist das durch die Verordnung festgelegte Requisitionsverfahren analog anwendbar.
+
+###### Art. 18 Aufgaben des Staates und der Gemeinden
+
+<sup>1</sup> Der Staat gewährleistet:
+
+- a) die allgemeine Koordination;
+- b) die Planung der Alarmierung;
+- c) die Einrichtung der stationären Alarmierungsanlagen in Zusammenarbeit mit dem Bund, den betroffenen Gemeinden und den Stauanlagen-Betreibern;
+- d) die zentralisierte Überwachung der Einrichtungen für die Verbreitung der Alarmierung bei der Bevölkerung;
+- e) die vorbeugende und korrektive Wartung der Einrichtungen;
+- f) die Koordination der Ausführung der Unterhaltsarbeiten und der Kontrolle der Installationen;
+- g) die Organisation des jährlichen Sirenentests in Anwendung der einschlägigen eidgenössischen Vorschriften.
+
+<sup>2</sup> Der Staatsrat kann die Aufgaben der Überwachung, der Planung, der Koordination, des Unterhalts und der Verwaltung der Alarmierung mittels Leistungsaufträgen ganz oder teilweise an öffentliche oder private Fachbetriebe delegieren.
+
+<sup>3</sup> Die Gemeinden stellen die Verbreitung der Alarmierung bei der Bevölkerung sicher, welche nicht durch die stationären Installationen abgedeckt sind.
+
+## 2.4 Ausbildung
+
+###### Art. 19 Ausbildung
+
+<sup>1</sup> Die Grundausbildung und die Weiterbildung müssen für sämtliche Partner, die im Fall besonderer und ausserordentlicher Lagen zum Einsatz gelangen, sichergestellt werden.
+
+<sup>2</sup> Die Partner des Bevölkerungsschutzes stellen auf koordinierte Art und Weise ihre Grundausbildung und Weiterbildung sicher.
+
+<sup>3</sup> Die Gemeindebehörden achten darauf, dass die den Führungsstäben zugeteilten Personen eine angemessene Ausbildung erhalten.
+
+<sup>4</sup> Das vom Staatsrat bezeichnete Departement stellt in Zusammenarbeit mit den Gemeindebehörden, den Partnern des Bevölkerungsschutzes und den eidgenössischen Behörden ein gemeinsames Verständnis und die Ausbildung im Führungsbereich sicher; es organisiert Übungen des Führungsstabes und kombinierte Übungen.
+
+<sup>5</sup> Im Übrigen regelt der Staatsrat die Ausbildung in einer Verordnung und präzisiert die Anwendungsmodalitäten.
+
+# 3 Organisation in normalen, besonderen und ausserordentlichen Lagen
+
+## 3.1 Normale Lage
+
+###### Art. 20 Führung, Information und Einsatzmittel
+
+<sup>1</sup> Im Fall einer normalen Lage wird die Führung durch die Gesetze über die Polizei, die Feuerwehr und das Rettungswesen geregelt; diese wird durch einen Einsatzleiter aus den Reihen der betroffenen Partner des Ersteinsatzes unter Berücksichtigung der Art des Ereignisses wahrgenommen.
+
+<sup>2</sup> Die Verbreitung der Information erfolgt durch die dazu bezeichneten Organe über die gängigen Kanäle.
+
+###### Art. 21 Ersteinsatzmittel
+
+<sup>1</sup> Als Partnerorganisationen des Ersteinsatzes gelten:
+
+- a) die Kantonspolizei und die Gemeindepolizei;
+- b) die Feuerwehr;
+- c) die Kantonale Walliser Rettungsorganisation;
+- d) die technischen Dienste.
+
+<sup>2</sup> Die Ersteinsatzmittel werden durch das kantonale Warnungs- und Alarmierungsorgan umgesetzt, das in Artikel 14 des vorliegenden Gesetzes bezeichnet wird.
+
+## 3.2 Besondere Lage
+
+###### Art. 22 Führung
+
+<sup>1</sup> Im Fall einer besonderen Lage bieten die zuständigen kantonalen und kommunalen Behörden die Führungsorgane ganz oder teilweise auf; diese treffen die den Umständen entsprechenden Massnahmen.
+
+<sup>2</sup> Auf Anfrage der lokalen Behörden kann der Kanton das kommunale oder regionale Führungsorgan unterstützen.
+
+<sup>3</sup> Die gewarnten Führungsorgane treffen insbesondere folgende Massnahmen:
+
+- a) die Sofortmassnahmen anordnen;
+- b) die Mittel einsetzen und koordinieren;
+- c) die zuständigen Behörden unterrichten und/oder warnen;
+- d) die vorbehaltenen Entscheide planen;
+- e) die Behörden und die Bevölkerung informieren, die durch das Ereignis betroffen sind.
+
+###### Art. 23 Information und Einsatzmittel
+
+<sup>1</sup> Die Information wird verbreitet durch:
+
+- a) die üblichen Informationskanäle;
+- b) das betroffene Führungsorgan im Rahmen einer bevölkerungsnahen Information.
+
+<sup>2</sup> Unter Vorbehalt des Bundesrechts kann der Staatsrat stufenweise den Einsatz der im Kanton vorhandenen Mittel koordinieren oder anordnen.
+
+<sup>3</sup> Nebst den Mitteln, die für eine normale Lage vorgesehen sind, können insbesondere folgende Mittel eingesetzt werden:
+
+- a) die Reservemittel des öffentlichen Gesundheitswesens;
+- b) die Reservemittel des Feuerwesens;
+- c) der Zivilschutz;
+- d) die Mittel der kantonalen Verwaltung;
+- e) die Mittel der Kantone und des Bundes auf Gesuch des Kantons.
+
+###### Art. 24 Einsatzmittel der Gemeinden
+
+<sup>1</sup> Unter Vorbehalt der eidgenössischen und kantonalen Bestimmungen verfügen die Gemeindebehörden über:
+
+- a) öffentliche Mittel auf Gemeindegebiet;
+- b) private Mittel aus Leistungsverträgen.
+
+## 3.3 Ausserordentliche Lage
+
+###### Art. 25 Führung
+
+<sup>1</sup> In einer ausserordentlichen Lage wird die Führung auf Gemeindeebene durch den GFS oder den RFS sichergestellt.
+
+<sup>2</sup> Auf Anfrage der lokalen Behörden kann der Kanton das kommunale oder regionale Führungsorgan unterstützen.
+
+<sup>3</sup> Das KFO ist für die Führung und die Koordination der Mittel auf Kantonsebene zuständig.
+
+<sup>4</sup> Das KFO schreitet von Amtes wegen ein, wenn es auf Gemeindeebene an der Führung fehlt oder wenn die betroffenen Behörden dies verlangen.
+
+###### Art. 26 Information, Einsatzmittel und Massnahmen
+
+<sup>1</sup> Für die öffentliche Information zuständig sind:
+
+- a) auf kantonaler Ebene der Staatsrat;
+- b) auf Gemeindeebene der Gemeinderat.
+
+<sup>2</sup> In einer ausserordentlichen Lage können die zuständigen Behörden oder die von ihnen bezeichneten Organe die Verbreitung offizieller Informationen mittels aller Medien verlangen.
+
+<sup>3</sup> Ausser den Mitteln, die in einer ausserordentlichen Lage vorgesehen sind, können requirierte Mittel, Mittel des Bundes und anderer Kantone sowie grenzüberschreitende Hilfe beigezogen werden.
+
+###### Art. 27 Requisitionsanspruch
+
+<sup>1</sup> Der Staatsrat und die Gemeindepräsidenten haben im Fall der ausserordentlichen Lage im Hinblick auf die Erfüllung ihrer Aufgaben das Recht, auf dem Requisitionsweg jedes den Umständen nach erforderliche Mittel zu beschaffen, wenn die öffentlichen Mittel nicht genügen und die privaten Mittel nicht auf andere Art und unter annehmbaren Bedingungen erlangt werden können. Soweit nötig, kann ebenfalls der Einsatz von Fahrern, Piloten oder Fachleuten requiriert werden.
+
+<sup>2</sup> Die Requisition hat zur Folge, dass die Behörde gegen Entschädigung frei über eine Sache oder ein Grundstück verfügen kann. Der Requisitionsentscheid ist endgültig und sofort vollstreckbar.
+
+<sup>3</sup> Der Staat beziehungsweise die Gemeinde trägt in Bezug auf das requirierte Gut die Verantwortung wie ein Eigentümer oder Halter.
+
+<sup>4</sup> Für den Gebrauch, den Minderwert oder den Verlust des requirierten Gutes wird eine angemessene Entschädigung ausgerichtet.
+
+<sup>5</sup> Der Staatsrat erlässt die Vollzugsbestimmungen, insbesondere für das Verfahren, die Entschädigung und die Bezeichnung der Schatzungsexperten.
+
+###### Art. 28 Aussetzung der Bewilligungsverfahren
+
+<sup>1</sup> Im Fall der ausserordentlichen Lage sind die zuständigen Behörden nicht an die ordentlichen Verfahrensvorschriften bezüglich Baubewilligung, Genehmigung von Plänen, Konzessionen, Arbeitsvergabe und andere Verfahren gebunden.
+
+<sup>2</sup> Die zuständigen Behörden haben insbesondere den Grundsatz der Verhältnismässigkeit zu beachten und die Interessen Privater zu schützen. Vorbehalten bleibt die Entschädigungspflicht im Sinne von Artikel 27 Absatz 4.
+
+###### Art. 29 Allgemeine Polizeiklausel
+
+<sup>1</sup> Im Fall der ausserordentlichen Lage kann der Staatsrat ohne ausdrückliche gesetzliche Bestimmung alle notwendigen Massnahmen zur Abwehr von schweren drohenden Gefahren oder von anderen ausserordentlichen Lagen ergreifen.
+
+<sup>2</sup> Er unterbreitet dem Grossen Rat gemäss dem Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten einen Bericht über die getroffenen Massnahmen.
+
+###### Art. 30 Verlängerung der Mandate
+
+<sup>1</sup> Kann die Wahl des Grossen Rates, des Staatsrates oder der Gemeindebehörden nicht erfolgen, werden deren Mandate bis zur Wiederherstellung der ordentlichen Lage verlängert.
+
+<sup>2</sup> Kann das Quorum des Staatsrates nicht mehr erreicht werden, bezeichnet das Büro des Grossen Rates unter Beachtung der bisherigen Aufteilung der Mandate die zur Behebung der Vakanz notwendigen Abgeordneten.
+
+<sup>3</sup> Die so bezeichneten Personen haben dieselben Rechte und Pflichten wie jedes gewählte Mitglied des Staatsrates.
+
+# 4 Finanzierung und Entlöhnung
+
+###### Art. 31 Grundsätze
+
+<sup>1</sup> Das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons ist im Rahmen des vorliegenden Gesetzes für die getroffenen Massnahmen anwendbar.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Subventionsgesetzes.
+
+###### Art. 32 Finanzierung der Mittel in besonderen und ausserordentlichen Lagen
+
+<sup>1</sup> Eine vom Staatsrat bezeichnete Kommission zur Verwaltung des Hilfsfonds (nachstehend: KVH) ist insbesondere mit folgenden Aufgaben betraut:
+
+- a) Festlegung und Verwaltung der Finanzierungsquellen;
+- b) Information über die Finanzierung an die betroffenen Gemeinden, Institutionen und Führungsorgane sowie an die beauftragten Unternehmen;
+- c) Koordination der vorsorglichen Schadensinventaraufnahme in Zusammenarbeit mit den zuständigen Instanzen des Bundes, des Kantons und der Gemeinden sowie mit den Versicherungen;
+- d) Festlegung und Organisation der Verwaltungs- und Finanzabläufe;
+- e) Konsolidierung des Eingreifens und der Daten nach der Einsatzphase;
+- f) Koordination der Finanzhilfeaktionen mit den Hilfsorganisationen;
+- g) Vorverhandlung über die Tarifsätze mit den Organisationen, Verbänden und Unternehmen.
+
+<sup>2</sup> Die Zusammensetzung der Kommission wird auf dem Verordnungsweg festgelegt.
+
+<sup>3</sup> Nötigenfalls kann die Kommission externe Berater beiziehen.
+
+<sup>4</sup> Die Festlegung der Abläufe, das Schadensinventar und die finanzielle Beteiligung werden dem Staatsrat zur Validierung vorgelegt.
+
+###### Art. 33 Finanzielle Beiträge zugunsten von Privatpersonen und Gemeinwesen
+
+<sup>1</sup> Unter Vorbehalt der Sondergesetzgebung können der Grosse Rat und der Staatsrat im Rahmen ihrer jeweiligen Zuständigkeit Privatpersonen eine Finanzhilfe zur Deckung nicht versicherbarer Schäden gewähren.
+
+<sup>2</sup> Sie können gewisse Ausgaben zinsfrei vorfinanzieren.
+
+<sup>3</sup> Die dazu erforderlichen Mittel werden grundsätzlich aus dem Fonds für die Korrektion und den Unterhalt der Gewässer und die Deckung der nicht-versicherbaren Elementarschäden bezogen, der in der Gesetzgebung über die Nutzung der Wasserkraft vorgesehen ist.
+
+<sup>4</sup> Die Grenzen und Bedingungen der Hilfe werden in jedem Einzelfall unter Beachtung des Billigkeits- und des Solidaritätsprinzips festgelegt.
+
+<sup>5</sup> Stellen die Einsatzkosten für die Gemeinden eine ausserordentlich schwere Belastung dar, insbesondere bei Waldbränden, Chemieunfällen, Lawinenniedergängen, Überschwemmungen, Erdbeben und Erdrutschen, kann der Staat einen Teil der Kosten übernehmen. Der Staatsrat entscheidet.
+
+<sup>6</sup> Unter Vorbehalt der Spezialgesetzgebung werden die Bedingungen der Hilfeleistung, die Festlegung der berücksichtigten Kosten und gegebenenfalls deren Verteilung zwischen mehreren Gemeinden auf dem Verordnungsweg geregelt.
+
+###### Art. 34 Alarmierungskosten
+
+<sup>1</sup> Die Standort-, Betriebs- und Unterhaltskosten der stationären Sirenen der allgemeinen Alarmierung werden zwischen dem Kanton und den Gemeinden zu je 50 Prozent aufgeteilt.
+
+<sup>2</sup> Die Standort-, Betriebs- und Unterhaltskosten der stationären Sirenen der kombinierten Alarmierung werden zwischen den Stauanlagen-Betreibern zu 50 Prozent, dem Kanton zu 25 Prozent und den Gemeinden zu 25 Prozent aufgeteilt.
+
+<sup>3</sup> Die Planungs- und Verwaltungskosten der Alarmierung werden wie folgt aufgeteilt:
+
+- a) der Kanton trägt die Kosten der Planung und Verwaltung der allgemeinen Alarmierung;
+- b) die Stauanlagen-Betreiber tragen die Kosten der Planung und Verwaltung der Wasseralarmierung gemäss den Vorschriften des Bundes;
+- c) der Kanton und die Stauanlagen-Betreiber tragen je zur Hälfte die Kosten der Planung und Verwaltung der stationären Sirenen der kombinierten Alarmierung.
+
+###### Art. 35 Führungskosten
+
+<sup>1</sup> Der Kanton trägt die Kosten aus der Organisation und dem Einsatz des KFO.
+
+<sup>2</sup> Die Gemeinden tragen die Kosten aus der Organisation und dem Einsatz des GFS und des RFS.
+
+<sup>3</sup> Der Staatsrat erlässt auf dem Verordnungsweg die Entschädigungsnormen für die Mitglieder der Führungsorgane.
+
+###### Art. 36 Ausbildungskosten der Führungsorgane
+
+<sup>1</sup> Der Kanton übernimmt die Ausbildungskosten der kantonalen Führungsorgane und die Kosten im Zusammenhang mit der Organisation der Kurse für die kommunalen Führungsorgane.
+
+<sup>2</sup> Die Gemeinden tragen die Ausbildungskosten der kommunalen und interkommunalen Führungsorgane.
+
+# 5 Haftpflicht und Versicherung
+
+###### Art. 37 Haftpflicht
+
+<sup>1</sup> Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger ist für die Haftung des Staates und der öffentlichen Gemeinwesen für die Handlungen ihrer Amtsträger und der anderen Mitglieder der Partnerorganisationen in Ausübung ihrer amtlichen Tätigkeit im Sinne von Artikel 3 BZG anwendbar.
+
+<sup>2</sup> Jede Gemeinde setzt den Versicherungswert gemäss den spezifischen Gefahren und Risiken fest, wobei die Mindestdeckung auf fünf Millionen Franken festgesetzt ist. Diese Summe kann vom Staatsrat mittels Beschluss angepasst werden.
+
+###### Art. 38 Krankenkasse und Lohnausfallversicherung
+
+<sup>1</sup> Der Staat und die öffentlichen Gemeinwesen versichern ihre zum Einsatz kommenden Amtsträger und anderen Mitglieder der Partnerorganisationen gegen Krankheits-, Unfall- und Lohnausfallrisiken.
+
+# 6 Rechtsmittel
+
+###### Art. 39 Verwaltungsverfahren
+
+<sup>1</sup> Unter Vorbehalt von Absatz 2 ist für Entscheide im Vollzug des vorliegenden Gesetzes das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) anwendbar.
+
+<sup>2</sup> Gegen die Verfügungen über die wirtschaftliche Versorgung des Landes in ausserordentlichen Lagen kann bei einer vom Staatsrat auf dem Verordnungsweg bezeichneten Behörde Beschwerde eingereicht werden; diese entscheidet auf kantonaler Ebene endgültig. Die Beschwerdefrist dauert zehn Tage und die Beschwerde hat keine aufschiebende Wirkung.
+
+###### Art. 40 Strafrechtliche Sanktionen
+
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
+
+- a) gegen das Berufs- oder Amtsgeheimnis verstösst;
+- b) Handel mit requirierten Gütern treibt;
+- c) einen Entscheid der Behörde nicht befolgt.
+
+<sup>2</sup> Für die Verfolgung und Beurteilung von Widerhandlungen sowie den Vollzug der strafrechtlichen Sanktionen sind die Bestimmungen des Strafgesetzbuches und der Strafprozessordnung anwendbar.
+
+###### Art. 41 Verwaltungssanktionen
+
+<sup>1</sup> Die Widerhandlung gegen die Verwaltungsvorschriften des vorliegenden Gesetzes oder dessen Ausführungsbestimmungen werden mit einer Busse von bis zu 10'000 Franken bestraft.
+
+<sup>2</sup> Diese wird durch das zuständige Departement ausgesprochen.
+
+<sup>3</sup> Im Übrigen sind die Bestimmungen des VVRG über das Verwaltungsstrafrecht anwendbar.
+
+# 7 Verschiedene Bestimmungen, Übergangs- und Schlussbestimmungen
+
+###### Art. 42 Berufs- und Amtsgeheimnis
+
+<sup>1</sup> Wer an der Ausführung des vorliegenden Gesetzes beteiligt ist, ist dem Berufs- und Amtsgeheimnis unterstellt.
+
+<sup>2</sup> Die Schweigepflicht kann aufgehoben werden:
+
+- a) mit der schriftlichen Bewilligung der betroffenen Person oder deren Rechtsvertreters;
+- b) gemäss den Bestimmungen über das Berufs- und Amtsgeheimnis.
+
+###### Art. 43 Ersatzvornahme
+
+<sup>1</sup> Mangelt es am Vollzug einer im vorliegenden Gesetz vorgesehenen Massnahme, sorgt der Staatsrat auf Kosten des Säumigen für deren Umsetzung.
+
+###### Art. 44 Vollzug
+
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt. Er erlässt die dazu erforderlichen Bestimmungen.
+
+###### Art. 45 Aufhebung und Abänderung
+
+<sup>1</sup> Alle Bestimmungen, die dem vorliegenden Gesetz zuwiderlaufen, werden aufgehoben, insbesondere das Gesetz über die Organisation im Fall von Katastrophen und ausserordentlichen Lagen vom 2. Oktober 1991.
+
+<sup>2</sup> Das Gesetz zum Schutz gegen Feuer und Naturelemente vom 18. November 1977 wird abgeändert.
+
+<sup>3</sup> Das Gesetz über den Zivilschutz vom 10. September 2010 wird abgeändert.
+
+<sup>4</sup> Das Gesetz über die Organisation der Räte und die Beziehungen zwischenden Gewalten vom 28. März 1996 wird abgeändert.
+
+<sup>5</sup> Die Verordnung zum Gesetz über die Kantonspolizei vom 1. Oktober 1986 wird abgeändert.
+
+###### Art. 46 Referendum und Inkrafttreten
+
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
+
+CSW BO/Abl. 9/2013, 52/2013
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.02.2013 | 01.01.2014 | Erlass | Erstfassung | BO/Abl. 9/2013, 52/2013 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.02.2013 | 01.01.2014 | Erstfassung | BO/Abl. 9/2013, 52/2013 |
+
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
