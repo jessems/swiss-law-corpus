@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.214"
 title: "Weisungen für das kantonale Schulcontrolling"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82401/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16714"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf §§ 10 und 58 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
+gestützt auf §§ 10 und 58 des Volksschulgesetzes vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
@@ -27,9 +27,9 @@ Die Weisungen regeln die Organisation, die Aufgaben und die Befugnisse der kanto
 
 ###### § 2[^4] Auftrag
 
-<sup>1</sup> Die Schulaufsicht und die Schulevaluation sorgen im Rahmen des kantonalen Schulcontrollings für die Umsetzung und die Erreichung gesetzlicher Vorgaben sowie für die Qualitätssicherung und –entwicklung im System der geleiteten Volksschulen. Dies ist ein zyklisch angelegter Steuerungs-, Entwicklungs- und Kontrollprozess.
+<sup>1</sup> Die Schulaufsicht und die Schulevaluation sorgen im Rahmen des kantonalen Schulcontrollings für die Umsetzung und die Erreichung gesetzlicher Vorgaben sowie für die Qualitätssicherung und -entwicklung im System der geleiteten Volksschulen. Dies ist ein zyklisch angelegter Steuerungs-, Entwicklungs- und Kontrollprozess.
 
-<sup>2</sup> Dazu dienen die Beurteilung, Beaufsichtigung und Überwachung der Volksschulen gemäss § 10 der Verordnung über die Volksschule.
+<sup>2</sup> Dazu dienen die Beurteilung, Beaufsichtigung und Überwachung der Volksschulen gemäss § 10 des Volksschulgesetzes.
 
 <sup>3</sup> Das Amt für Volksschulen und Sport erstattet dem Erziehungsrat periodisch Bericht und unterbreitet Vorschläge zur Steuerung und Weiterentwicklung des kantonalen Schulsystems.
 
@@ -49,7 +49,7 @@ Die Weisungen regeln die Organisation, die Aufgaben und die Befugnisse der kanto
 
 ###### § 5[^8] Zweck und Funktion
 
-<sup>1</sup> Die Schulaufsicht sorgt für den Vollzug der Volksschulverordnung und deren Vollzugserlasse.
+<sup>1</sup> Die Schulaufsicht sorgt für den Vollzug des Volksschulgesetzes und dessen Vollzugserlasse.
 
 <sup>2</sup> Sie stellt an der Volksschule vergleichbare Schulbedingungen sicher.
 
@@ -74,7 +74,7 @@ Die Schulaufsicht beaufsichtigt die geleiteten Schulen und nimmt dabei insbesond
 
 <sup>2</sup> Sie steht auch Lehrpersonen und Erziehungsberechtigten unter Einhaltung der Zuständigkeiten zur Verfügung.
 
-<sup>3</sup> Sie berät die Schulträger bei Schulhausbauten und –einrichtungen. Sie begutachtet Projekteingaben.
+<sup>3</sup> Sie berät die Schulträger bei Schulhausbauten und -einrichtungen. Sie begutachtet Projekteingaben.
 
 ###### § 8[^11] Befugnisse
 
@@ -140,14 +140,14 @@ Die Schulaufsicht beaufsichtigt die geleiteten Schulen und nimmt dabei insbesond
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-72 mit Änderung vom 2. Juli 2008 (GS 22-23f).
+[^1]: GS 21-72 mit Änderung vom 2. Juli 2008 (GS 22-23f) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 [^2]: SRSZ 611.210.
 [^3]: Fassung vom 2. Juli 2008.
-[^4]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^4]: Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 2 in der Fassung vom 12. Dezember 2013.
 [^5]: Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
 [^6]: Fassung vom 2. Juli 2008.
 [^7]: Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
-[^8]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^8]: Abs. 1 in der Fassung vom 12. Dezember 2013.
 [^9]: Fassung vom 2. Juli 2008.
 [^10]: Abs. 1 in der Fassung vom 2. Juli 2008.
 [^11]: Abs. 1 in der Fassung vom 2. Juli 2008.
@@ -158,5 +158,5 @@ Die Schulaufsicht beaufsichtigt die geleiteten Schulen und nimmt dabei insbesond
 [^16]: Abs. 1 in der Fassung vom 2. Juli 2008.
 [^17]: Abs. 1 in der Fassung vom 2. Juli 2008.
 [^18]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^19]: 1. August 2006 (Abl 2006 1115); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1512) in Kraft getreten.
+[^19]: 1. August 2006 (Abl 2006 1115); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
 [^20]: GS 16-500.
