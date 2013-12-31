@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/113499/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ die Rekurskommission,
 
 g
 
-die Planung und Finanzierung,
+die Planung, Steuerung und Finanzierung, [Fassung vom 30. 10. 2013]
 
 h
 
@@ -124,9 +124,9 @@ Absätzen 1 oder 2 rechtzeitig vor Aufnahme der Nebenbeschäftigung einzureichen
 
 Art. 7
 2. Selbstdeklaration
-1 Mitarbeiterinnen und Mitarbeiter melden der Rektorin oder dem Rektor jährlich in Form einer
+1 Mitarbeiterinnen und Mitarbeiter mit einem Beschäftigungsgrad von mindestens 20 Prozent melden der
 
-Selbstdeklaration
+Rektorin oder dem Rektor jährlich in Form einer Selbstdeklaration [Fassung vom 30. 10. 2013]
 a
 
 die bewilligungspflichtigen Nebenbeschäftigungen,
@@ -397,9 +397,9 @@ Altersgrenze anzutreten.
 abgewichen werden.
 Art. 22
 5. Stellvertretung
-1 Die Dozentin oder der Dozent hat im Einvernehmen mit der Institutsleiterin oder dem Institutsleiter dafür
+1 Die Institutsleiterin oder der Institutsleiter sorgt dafür, dass die Stellvertretung während des Urlaubs
 
-zu sorgen, dass die Stellvertretung während des Urlaubs sichergestellt ist.
+sichergestellt ist. [Fassung vom 30. 10. 2013]
 2 Stellvertretungen sind aus der zehnprozentigen Gehaltskürzung und aus sonstigen Mitteln der
 
 Pädagogischen Hochschule zu finanzieren.
@@ -602,7 +602,7 @@ Art. 34
 Grundsatz
 Wer an der Pädagogischen Hochschule studieren und Prüfungen ablegen will, muss die
 Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
-Art. 35 [Fassung vom 12. 3. 2008]
+Art. 35 [Fassung vom 30. 10. 2013]
 Prüfungsfreie Zulassung
 1. Vorschulstufe und Primarstufe sowie Sekundarstufe I
 1 Zum Studium wird zugelassen, wer über eine der folgenden Vorbildungen verfügt:
@@ -620,18 +620,35 @@ Hochschulen (Passerellenreglement) [EDK, Sammlung der Rechtsgrundlagen, 4.3.1.3]
 
 c
 
-ein schweizerisch anerkanntes Lehrdiplom, [Fassung vom 25. 5. 2011]
+ein schweizerisch anerkanntes Lehrdiplom,
 
 d
 
-einen schweizerisch anerkannten Fachhochschulabschluss (Bachelor oder Diplom). [Fassung
-vom 25. 5. 2011]
+einen schweizerisch anerkannten Fachhochschulabschluss (Bachelor oder Diplom).
 
-2 Ausländische Vorbildungsausweise gemäss Absatz 1 werden durch die Rektorin oder den Rektor unter
+2 Ebenfalls zum Studium zugelassen werden können Personen, welche die Voraussetzungen gemäss
+
+Absatz 1 nicht erfüllen, nachdem sie in einem von der Pädagogischen Hochschule dokumentierten
+Aufnahmeverfahren erfolgreich auf ihre Studierfähigkeit hin geprüft worden sind (Aufnahme sur dossier).
+Voraussetzungen für die Zulassung zum Aufnahmeverfahren sind:
+a
+
+Mindestalter 30 Jahre,
+
+b
+
+Abschluss einer dreijährigen Ausbildung auf der Sekundarstufe II und
+
+c
+
+nachgewiesene Berufstätigkeit nach Abschluss der Ausbildung, entsprechend einem Umfang von
+100 Stellenprozenten während drei Jahren, verteilt auf maximal sieben Jahre.
+
+3 Ausländische Vorbildungsausweise gemäss Absatz 1 werden durch die Rektorin oder den Rektor unter
 
 Berücksichtigung der Gleichwertigkeit mit den entsprechenden schweizerischen Ausweisen gemäss
 Absatz 1 anerkannt oder teilanerkannt. Vorbehalten bleiben direkt anwendbare völkerrechtliche Verträge.
-3 Wird ein ausländischer Vorbildungsausweis lediglich teilanerkannt, ist eine Aufnahmeprüfung gemäss
+4 Wird ein ausländischer Vorbildungsausweis lediglich teilanerkannt, ist eine Aufnahmeprüfung gemäss
 
 Artikel 38 Absatz 3 abzulegen. Die Rektorin oder der Rektor bestimmt den Umfang der Aufnahmeprüfung.
 Art. 36
@@ -651,9 +668,13 @@ Fach im Fachstudium als Hauptfach bzw. Major abgeschlossen worden sein. [Eingef�
 
 Fachstudium als Hauptfach bzw. Major und das Zweitfach als Nebenfach bzw. Minor im Umfang von
 mindestens 60 ECTS-Punkten abgeschlossen worden sein. [Eingefügt am 28. 6. 2006]
-5 Über die Anerkennung der Gleichwertigkeit eines Diploms gemäss Absatz 2 entscheidet die Rektorin
+5 Wird ein Erweiterungsdiplom an der Pädagogischen Hochschule erworben, muss dieses weitere Fach
 
-oder der Rektor. [Eingefügt am 28. 6. 2006]
+im Fachstudium als Nebenfach bzw. Minor im Umfang von mindestens 60 ECTS-Punkten abgeschlossen
+worden sein. [Fassung vom 30. 10. 2013]
+6 Über die Anerkennung der Gleichwertigkeit eines Diploms gemäss Absatz 2 entscheidet die Rektorin
+
+oder der Rektor. [Entspricht dem bisherigen Absaz 5]
 Art. 37 [Fassung vom 12. 3. 2008]
 3. Schulische Heilpädagogik
 1 Zum Studium wird zugelassen, wer
@@ -673,6 +694,7 @@ Buchstaben a erbringt.
 
 Buchstabe a entscheidet die Rektorin oder der Rektor.
 Art. 38
+
 Zulassung mit Aufnahmeprüfung
 1 Zum Studium der Grundausbildungen der Vorschulstufe und Primarstufe sowie der Sekundarstufe I wird
 
@@ -745,6 +767,7 @@ Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, welches Inhalt 
 Eignungsabklärung regelt. Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
 5. Entschädigung der Mitglieder des Schulrats
 Art. 41
+
 1 Das Taggeld der stimmberechtigten Mitglieder des Schulrats, die nicht Mitarbeiterinnen oder Mitarbeiter
 
 der Pädagogischen Hochschule sind, beträgt 250 Franken pro Sitzung.
@@ -803,45 +826,218 @@ Art. 45
 Reglement
 Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren
 Arbeitsweise regelt und von der Erziehungsdirektion genehmigt wird.
-8. Planung, Finanzierung
-8.1 Hochschulplanung
-Art. 46
-Grundsatz
-1 Die Hochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons.
-2 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons im gesamten tertiären Bildungsbereich bei
+8. Planung, Steuerung und Finanzierung [Fassung vom 30. 10. 2013]
+8.1 Hochschulplanung [Fassung vom 30. 10. 2013]
+Art. 46 [Fassung vom 30. 10. 2013]
+1 Die Hochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons sowie die
 
-und berücksichtigt die Entwicklung der tertiären Bildungsinstitutionen in der Schweiz, insbesondere
-diejenige der Pädagogischen Hochschulen.
-Art. 47
-Leistungsvereinbarung
-1 Die Leistungsvereinbarung zwischen der Erziehungsdirektion und der Pädagogischen Hochschule
+wissenschafts- und finanzpolitischen Zielsetzungen und Entwicklungen im Hochschulbereich auf
+gesamtschweizerischer Ebene.
+2 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons bei und bildet die Grundlage für die
 
-konkretisiert die Ziele und Vorgaben des Regierungsrates.
-2 Sie beinhaltet insbesondere die durch die Pädagogische Hochschule zu erreichenden Leistungsziele in
+Mitwirkung des Kantons bei der Hochschulplanung des Bundes.
+3 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die Pädagogische Hochschule
 
-den Bereichen der Grundausbildungen, der Weiterbildung, der Forschung und Entwicklung sowie der
-Bildungsmedien.
-3 Sie legt im Weiteren die Indikatoren und Sollwerte für die in Absatz 2 genannten Leistungsziele sowie
+diejenige der betroffenen Organisationseinheiten sicher.
 
-die zur Leistungserbringung erforderlichen Mittel im Rahmen des Aufgaben- und Finanzplans fest.
-4 Die Leistungserbringung der Pädagogischen Hochschule wird im jährlichen Controlling durch das Amt
+8.1a Leistungsauftrag [Eingefügt am 30. 10. 2013]
+Art. 47 [Fassung vom 30. 10. 2013]
+Leistungsauftrag des Regierungsrates
+1 Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren
 
-für Hochschulen überprüft.
-5 Die Leistungsvereinbarung wird grundsätzlich für vier Jahre abgeschlossen. Änderungen des Aufgaben-
+beschlossen.
+2 Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Pädagogischen
 
-und Finanzplans, die die Pädagogische Hochschule betreffen, führen zu einer Überprüfung und
-gegebenenfalls zu einer Anpassung der Leistungsvereinbarung.
-Art. 48
-Aufgaben- und Finanzplan der Pädagogischen Hochschule
-1 Die Schulleitung erarbeitet den Aufgaben- und Finanzplan der Pädagogischen Hochschule. Dieser wird
+Hochschule.
+3 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e Absätze 2 und 3
 
-vom Schulrat beschlossen.
-2 Der Aufgaben- und Finanzplan der Pädagogischen Hochschule enthält die Aufträge an die Institute für
+bestimmt.
+4 Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren und Sollwerte festgelegt.
+5 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen Finanzhaushalts Kürzungen
 
-die Leistungserbringung in Lehre, Forschung und Entwicklung sowie Dienstleistung sowie die dafür
-vorgesehenen Mittel.
+vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
+Art. 47a [Eingefügt am 30. 10. 2013]
+Leistungsauftrag der Erziehungsdirektion
+1 Die Erziehungsdirektion erlässt in den Bereichen Weiterbildung sowie Dienstleistungen für
+
+Lehrpersonen und Schulleitungen einen konkretisierenden Leistungsauftrag.
+2 Dieser wird in der Regel für einen Zeitraum von vier Jahren beschlossen, kann jedoch jährlich den
+
+aktuellen Bedürfnissen angepasst werden.
+3 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e Absatz 2 Buchstabe b
+
+und Absatz 3 bestimmt.
+4 Die Bestimmungen des Artikels 47 Absätze 2, 4 und 5 sind sinngemäss anwendbar.
+
+8.1b Berichterstattung [Eingefügt am 30. 10. 2013]
+8.1b.1 Geschäftsbericht [Eingefügt am 30. 10. 2013]
+Art. 48 [Fassung vom 30. 10. 2013]
+Abgabe
+1 Die Pädagogische Hochschule legt dem Amt für Hochschulen jährlich ihren Geschäftsbericht mit den
+
+Tätigkeitsschwerpunkten und der Jahresrechnung vor.
+2 Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der
+
+gesamtstaatlichen Prozesse.
+3 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der
+
+Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
+Art. 48a [Eingefügt am 30. 10. 2013]
+Tätigkeitsschwerpunkte
+Die Tätigkeitsschwerpunkte im Geschäftsbericht der Pädagogischen Hochschule umfassen eine
+Übersicht über generelle Entwicklungen sowie über prägende Ereignisse im Berichtsjahr.
+Art. 48b [Eingefügt am 30. 10. 2013]
+Jahresrechnung
+1 Die Jahresrechnung der Pädagogischen Hochschule besteht aus Bilanz, Erfolgsrechnung,
+
+Geldflussrechnung und einem Anhang.
+2 Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des
+
+Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel 48g Absatz 2.
+3 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von der Erziehungsdirektion
+
+nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen.
+4 Die Erziehungsdirektion legt dem Regierungsrat die Jahresrechnung mit dem Bericht der Finanzkontrolle
+
+zur Genehmigung vor.
+8.1b.2 Leistungsbericht und Zwischenberichte [Eingefügt am 30. 10. 2013]
+
+Art. 48c [Eingefügt am 30. 10. 2013]
+1 Die Pädagogische Hochschule legt der Erziehungsdirektion jährlich einen Zwischenbericht über den
+
+jeweiligen Stand der Erfüllung des Leistungsauftrags vor.
+2 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
+
+8.1c Controllingverfahren [Eingefügt am 30. 10. 2013]
+Art. 48d [Eingefügt am 30. 10. 2013]
+1 Zwischen der Erziehungsdirektion und der Pädagogischen Hochschule findet jährlich mindestens ein
+
+Controlling-Gespräch statt.
+2 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
+3 Grundlage des Gesprächs bildet die Berichterstattung der Pädagogischen Hochschule.
+4 Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung
+
+und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der
+Zielerreichung.
+5 Der Regierungsrat führt mit der Pädagogischen Hochschule in der Regel jährlich ein Gespräch über
+
+bildungspolitische Herausforderungen und Schwerpunkte.
+6 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
+
+8.1d Finanzierung [Eingefügt am 30. 10. 2013]
+Art. 48e [Eingefügt am 30. 10. 2013]
+Jährlicher Kantonsbeitrag
+1 Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Pädagogische Hochschule.
+2 Der jährliche Kantonsbeitrag umfasst
+
+a
+
+eine Abgeltung für die Grundausbildung, deren Bemessung auf der Anzahl der Studierenden und
+den gesamtschweizerischen Durchschnittskosten der Studiengänge basiert, sowie
+
+b
+
+eine pauschale Abgeltung für die Bereiche Weiterbildung sowie Dienstleistungen für
+Lehrpersonen und Schulleitungen, deren Bemessung sich an den zu erwartenden Kosten der im
+Leistungsauftrag der Erziehungsdirektion vorgeschriebenen Weiterbildungs- und
+Dienstleistungsangebote orientiert.
+
+3 Bei der Bemessung des jährlichen Kantonsbeitrags sind ferner folgende Faktoren zu berücksichtigen:
+
+a
+
+Zielerreichung des Leistungsauftrags,
+
+b
+
+personalrechtliche und gehaltsmässige Vorgaben des Kantons,
+
+c
+
+Jahresrechnung der Pädagogischen Hochschule.
+
+4 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei der Erzielung von
+
+Überschüssen oder Unterdeckungen ist ausgeschlossen.
+Art. 48f [Eingefügt am 30. 10. 2013]
+Weitere finanzielle Mittel
+1 Die Pädagogische Hochschule finanziert sich über den jährlichen Kantonsbeitrag hinaus durch weitere
+
+Finanzierungsquellen, insbesondere durch Beiträge für Studierende aus interkantonalen Vereinbarungen
+sowie durch Drittmittel.
+2 Sämtliche Mittel sind Vermögen der Pädagogischen Hochschule.
+3 Die Pädagogische Hochschule regelt die Bewirtschaftung ihrer Mittel.
+
+Art. 48g [Eingefügt am 30. 10. 2013]
+Grundsätze der Rechnungslegung
+1 Die Pädagogische Hochschule führt eine eigene Rechnung. Diese beinhaltet eine Finanzbuchhaltung
+
+und eine Betriebsbuchhaltung.
+2 Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS GAAP FER [Swiss Generally
+
+Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung SWISS GAAP FER; zu beziehen bei:
+http://www. verlagskv.ch/ (Webshop).].
+3 Die Betriebsbuchhaltung entspricht dem Leitfaden der Schweizerischen Konferenz der Rektorinnen und
+
+Rektoren der Pädagogischen Hochschulen zur Erstellung der Kostenrechnung für Pädagogische
+Hochschulen. [Zu beziehen bei der Schweizerischen Konferenz der Rektorinnen und Rektoren der
+Pädagogischen Hochschulen (COHEP), Thunstrasse 43a, 3005 Bern; http://www.cohep.ch/.]
+4 Stichtag des Abschlusses ist der 31. Dezember.
+5 Die Pädagogische Hochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der
+
+Finanzkontrolle zu prüfen und von der Erziehungsdirektion zu genehmigen ist.
+Art. 48h [Eingefügt am 30. 10. 2013]
+Liquiditätsmanagement
+1 Der Kanton stellt die Liquidität der Pädagogischen Hochschule sicher.
+2 Das Liquiditätsmanagement der Pädagogischen Hochschule erfolgt durch die zentrale Tresorerie des
+
+Kantons.
+3 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+Art. 48i [Eingefügt am 30. 10. 2013]
+Versicherungsmanagement
+1 Der Kanton stellt die Versicherungen der Pädagogischen Hochschule sicher.
+2 Das Versicherungsmanagement der Pädagogischen Hochschule erfolgt durch die Fachstelle Risiko- und
+
+Versicherungsmanagement der Finanzdirektion.
+3 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+Art. 48k [Eingefügt am 30. 10. 2013]
+Gehaltsadministration
+1 Das Personalamt des Kantons stellt die Gehaltsauszahlung und den Anschluss an die
+
+Sozialversicherungen der Pädagogischen Hochschule sicher.
+2 Die Gehaltsadministration der Pädagogischen Hochschule erfolgt mittels Personal- und
+
+Informationssystem des Kantons durch die Pädagogische Hochschule.
+3 Der Kanton und die Pädagogische Hochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+8.1e Liegenschaften [Eingefügt am 30. 10. 2013]
+Art. 48l [Eingefügt am 30. 10. 2013]
+1 Die Pädagogische Hochschule koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der
+
+Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der
+Erziehungsdirektion.
+2 Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum für die
+
+vergangene Periode ab.
+3 Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem Amt für Grundstücke und
+
+Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
+4 Die Pädagogische Hochschule teilt dem Amt für Hochschulen sowie dem Amt für Grundstücke und
+
+Gebäude mit, welche Liegenschaften ihr durch Legate oder Schenkungen zu Eigentum übertragen worden
+sind.
+5 Begründet die Pädagogische Hochschule für die Erfüllung von Aufträgen Dritter und zulasten der
+
+entsprechenden Mittel ein befristetes Mietverhältnis, so ist der entsprechende Mietvertrag der
+Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion zur Kenntnis zu bringen.
 8.2 Gebühren und Abgaben
 Art. 49
+
 Grundausbildungen
 1. Anmelde- und Immatrikulationsgebühr
 1 Die Gebühr für die Anmeldung zum Studium beträgt 100 Franken.
@@ -883,7 +1079,6 @@ Art. 53
 Aufnahmeprüfung
 Die Gebühr für die Aufnahmeprüfung beträgt 200 Franken.
 Art. 54
-
 Eignungsabklärung
 Die Gebühr für die Eignungsabklärung beträgt 200 Franken.
 Art. 55
@@ -896,6 +1091,7 @@ Weiterbildung der Lehrkräfte
 Der Schulrat regelt die Gebühren für die Weiterbildung der Lehrkräfte. Das Reglement bedarf der
 Genehmigung der Erziehungsdirektion.
 Art. 56a [Eingefügt am 25. 5. 2011]
+
 Dienstleistungen und Weiterbildungsangebote für Dritte
 Der Schulrat regelt die Gebühren für die Dienstleistungen für Dritte und für die Weiterbildungsangebote für
 Dritte.
@@ -931,18 +1127,33 @@ Art. 59a [Eingefügt am 12. 3. 2008]
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein
 Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 8a. Disziplinarrecht [Eingefügt am 25. 5. 2011]
-Art. 59b [Eingefügt am 25. 5. 2011]
-
+Art. 59b [Fassung vom 30. 10. 2013]
 1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Hausordnungen, die
 
 Studienreglemente oder während ihres Studiums gegen Verbote oder Gebote der Rechtsordnung sowie
 gegen Anordnungen der Rektorin oder des Rektors, der Schulleitung sowie der Institutsleiterinnen oder
 der Institutsleiter und der Dozentinnen oder Dozenten verstossen.
-2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
+2 Ein Verstoss gegen den Grundsatz der Lauterkeit der Wissenschaft liegt vor, wenn Studierende
+
+a
+
+Forschungsergebnisse Dritter ohne Angabe der Quellen verwenden und damit als eigene
+ausgeben,
+
+b
+
+Forschungsergebnisse durch bewusst tatsachenwidrige Darstellung der Forschungsabläufe
+fälschen oder
+
+c
+
+in anderer Weise gegen die Regeln guter wissenschaftlicher Praxis verstossen.
+
+3 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
 
 Wissenschaft kann die zuständige Institutsleiterin oder der zuständige Institutsleiter der fehlbaren Person
 einen Verweis erteilen.
-3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
+4 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
 
 Grundsatz der Lauterkeit der Wissenschaft kann die Rektorin oder der Rektor
 a
@@ -960,11 +1171,11 @@ c
 den vorübergehenden oder dauerhaften Ausschluss vom Studium an der Pädagogischen
 Hochschule verfügen.
 
-4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+5 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
 
-Absatz 3 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
-Hochschulbetriebs liegende Massnahmen treffen.
-5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+Absatz 4 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
+Hochschulbetriebs liegende administrative oder organisatorische Massnahmen treffen.
+6 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
 
 Titeln, bleiben vorbehalten.
 9. Übergangs- und Schlussbestimmungen
@@ -998,12 +1209,12 @@ V vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0 ]):
 durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1] :
 3. Verordnung vom 5. Mai 2004 über die Berner Fachhochschule (Fachhochschulverordnung, FaV
 [BSG 436.811]):
-
 Art. 64
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnen- und Lehrerbildung
 (LLBV) (BSG 430.210.131),
+
 2. Verordnung vom 7. Januar 1976 über die Kommissionen und die Zentralstelle für die
 Lehrerinnen- und Lehrfortbildung (BSG 430.210.42),
 3. Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar für den
@@ -1047,11 +1258,11 @@ Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
 Anhang
 13.4.2005 V
-
 BAG 05–34, in Kraft 1. 9. 2005
 Änderungen
 28.6.2006 V
 BAG 06–77, in Kraft am 1. 9. 2006
+
 12.3.2008 V
 BAG 08–37, in Kraft am 1. 6. 2008
 Übergangsbestimmungen
@@ -1075,3 +1286,5 @@ BAG 11–50, in Kraft am 1. 8. 2011
 Übergangsbestimmungen
 2. Die Gebühren gemäss Ziffer II. 6. werden erstmals für das Frühjahressemester 2012 nach dem neuen
 Tarif erhoben.
+30.10.2013 V
+BAG 13–95, in Kraft am 1. 1. 2014

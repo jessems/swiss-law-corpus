@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/113499/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ la commission de recours,
 
 g
 
-le plan de développement et le financement,
+le plan de développement, le pilotage et le financement, [Teneur du 30. 10. 2013]
 
 h
 
@@ -120,28 +120,30 @@ collaboratrices est dévolue à leurs responsables.
 visée aux alinéas 1 et 2, avant le commencement de ces activités. [Introduit le 12. 3. 2008]
 Art. 7
 2. Déclaration personnelle
-1 Les collaborateurs et les collaboratrices communiquent chaque année au recteur ou à la rectrice sous
+1 Les collaborateurs et les collaboratrices ayant un degré d'occupation d'au moins 20 pour cent
 
-forme de déclaration personnelle
+communiquent chaque année au recteur ou à la rectrice sous forme de déclaration personnelle [Teneur du
+30. 10. 2013]
+
 a
 
 les activités annexes soumises à autorisation,
 
 b
 
-le temps qui a été consacré à ces activités et à d’autres activités annexes,
+le temps qui a été consacré à ces activités et à d'autres activités annexes,
 
 c
 
-les revenus qui ont découlé de l’ensemble des activités annexes,
+les revenus qui ont découlé de l'ensemble des activités annexes,
 
 d
 
-l’infrastructure qu’ils ont utilisée à la Haute école pédagogique.
+l'infrastructure qu'ils ont utilisée à la Haute école pédagogique.
 
 2 Le recteur ou la rectrice établit chaque année un rapport consolidé sur les activités annexes et le
 
-transmet pour information à l’Office de l’enseignement supérieur. [Teneur du 12. 3. 2008]
+transmet pour information à l'Office de l'enseignement supérieur. [Teneur du 12. 3. 2008]
 3 ... [Abrogé le 12. 3. 2008]
 
 Art. 8
@@ -230,6 +232,7 @@ certaines parties de leur mandat d'enseignement s'ils travaillent à des projets
 développement ou dans le domaine des prestations de service. La décharge est proportionnelle au volume
 de leur activité dans ces projets ou au degré d'occupation dans le domaine des prestations de service.
 [Teneur du 25. 5. 2011]
+
 5 Les enseignants et les enseignantes dont le degré d'occupation est inférieur à 100 pour cent peuvent
 
 être déchargés de certaines parties de leur mandat d'enseignement ou être engagés en plus de leur
@@ -396,10 +399,10 @@ avant que la limite d’âge soit atteinte.
 
 Art. 22
 5. Remplacement
-1 L’enseignant ou l’enseignante doit, d’entente avec le ou la responsable d’institut, veiller à ce que son
+1 Le ou la responsable d'institut veille à ce que les remplacements soient assurés pendant les congés.
 
-remplacement soit assuré pendant le congé.
-2 Les remplacements sont financés par la réduction salariale de dix pour cent et par d’autres fonds de la
+[Teneur du 30. 10. 2013]
+2 Les remplacements sont financés par la réduction salariale de dix pour cent et par d'autres fonds de la
 
 Haute école pédagogique.
 Art. 23
@@ -632,14 +635,34 @@ d
 diplôme d'une haute école spécialisée reconnu en Suisse (bachelor ou diplôme). [Teneur du 25.
 5. 2011]
 
-2 Le recteur ou la rectrice statue sur la reconnaissance intégrale ou partielle des formations préalables
+2 Peuvent aussi être admises aux études les personnes qui ne remplissent pas les conditions de l'alinéa
+
+1, après que la Haute école pédagogique a, dans le cadre d'une procédure d'admission qu'elle
+documente, vérifié qu'elles sont aptes aux études (admission sur dossier). Peuvent prendre part à la
+procédure d'admission les personnes qui [Teneur du 30. 10. 2013]
+a
+
+ont au moins 30 ans;
+
+b
+
+sont titulaires d'un diplôme sanctionnant une formation de trois ans au degré secondaire II et
+
+c
+
+peuvent attester d'une activité professionnelle exercée après l'obtention du diplôme, d'un volume
+équivalent à un degré d'occupation de 100 pour cent pendant une durée de trois ans, réparti sur
+une durée de sept ans au maximum.
+
+3 Le recteur ou la rectrice statue sur la reconnaissance intégrale ou partielle des formations préalables
 
 visées à l'alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
 diplômes suisses indiqués à l'alinéa 1. Les accords internationaux directement applicables sont réservés.
-3 Si une formation préalable sanctionnée par un diplôme étranger n'est reconnue que partiellement, il
+[Anciens alinéas 2 et 3]
+4 Si une formation préalable sanctionnée par un diplôme étranger n'est reconnue que partiellement, il
 
 convient de passer un examen d'admission conformément à l'article 38, alinéa 3. Le recteur ou la rectrice
-détermine l'étendue de cet examen.
+détermine l'étendue de cet examen. [Anciens alinéas 2 et 3]
 Art. 36
 2. Degré secondaire II [Teneur du 10. 1. 2013]
 1 Est admis aux études quiconque a au moins obtenu un diplôme universitaire intermédiaire dans les
@@ -658,9 +681,13 @@ réussi ses études dans cette spécialité en tant que branche principale ou ma
 avoir réussi ses études dans la première spécialité en tant que branche principale ou major et dans la
 deuxième spécialité en tant que branche secondaire ou minor avec au moins 60 points ECTS. [Introduit le
 28. 6. 2006]
-5 Le recteur ou la rectrice décide de la reconnaissance de l'équivalence d'un diplôme au sens de l'alinéa
+5 Si le diplôme obtenu à la Haute école pédagogique germanophone constitue un diplôme additionnel, il
 
-2. [Introduit le 28. 6. 2006]
+faut avoir réussi ses études dans la spécialité correspondante en tant que branche secondaire ou minor
+avec au moins 60 points ECTS. [Teneur du 30. 10. 2013]
+6 Le recteur ou la rectrice décide de la reconnaissance de l'équivalence d'un diplôme au sens de l'alinéa
+
+2. [Ancien alinéa 5]
 Art. 37 [Teneur du 12. 3. 2008]
 3. Pédagogie curative scolaire
 1 Est admis aux études quiconque
@@ -746,6 +773,7 @@ menacées de restrictions d’admission doivent être mis en œuvre, pour autant
 2 Le Conseil-exécutif peut, sur proposition du conseil de l’école et aux conditions de l’alinéa 1 et de
 
 l’article 30, alinéa 2 LHEP [RSB 436.91], fixer le nombre de places pour la filière d’études concernée et
+
 décider que les candidats et candidates à cette filière doivent se soumettre à une procédure permettant de
 déterminer leurs aptitudes à y être admis.
 Art. 40
@@ -758,7 +786,6 @@ Art. 41
 1 L’indemnité journalière des membres du conseil de l’école qui disposent du droit de vote et ne sont pas
 
 des collaborateurs et collaboratrices de la Haute école pédagogique se monte à 250 francs par séance.
-
 2 Les indemnités forfaitaires annuelles suivantes sont versées en sus:
 
 a
@@ -812,47 +839,219 @@ Art. 45
 Règlement
 Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son
 mode de travail et qui est approuvé par la Direction de l’instruction publique.
-8. Plan de développement, financement
-8.1 Plan de développement de la Haute école pédagogique
-Art. 46
-Principe
+8. Plan de développement, pilotage et financement [Teneur du 30. 10. 2013]
+
+8.1 Plan de développement de la Haute école pédagogique [Teneur du 30. 10. 2013]
+Art. 46 [Teneur du 30. 10. 2013]
 1 Le plan de développement de la Haute école pédagogique tient compte du programme de législature et
 
-du plan financier du canton.
-2 Il contribue à coordonner la politique cantonale des hautes écoles dans l’ensemble du degré tertiaire et
+du plan financier du canton ainsi que des objectifs et évolutions de la politique scientifique et financière
+dans le domaine des hautes écoles à l'échelle suisse.
+2 Il contribue à coordonner la politique cantonale de l'enseignement supérieur et constitue la base de la
 
-prend en considération le développement des institutions suisses de formation à ce degré, en particulier
-celui des hautes écoles pédagogiques.
-Art. 47
-Convention de prestations
-1 La convention de prestations entre la Direction de l’instruction publique et la Haute école pédagogique
+participation du canton de Berne au plan de développement fédéral des hautes écoles.
+3 La Direction de l'instruction publique assure la collaboration des Directions concernées, la direction de la
 
-concrétise les objectifs et les directives du Conseil-exécutif.
+Haute école pédagogique celle des unités administratives concernées.
+8.1a Mandat de prestations [Introduit le 30. 10. 2013]
+Art. 47 [Teneur du 30. 10. 2013]
+Mandat de prestations du Conseil-exécutif
+1 Le mandat de prestations du Conseil-exécutif est en général conclu pour une période de quatre ans.
+2 La Direction de l'instruction publique élabore le mandat de prestations en collaboration avec la Haute
 
-2 Elle contient en particulier les objectifs de prestations que la Haute école pédagogique doit atteindre
+école pédagogique.
+3 Les valeurs financières de référence liées à la fourniture des prestations sont fixées conformément à
 
-dans les domaines des formations de base, de la formation continue, de la recherche et du
-développement, ainsi que des médias didactiques.
-3 Elle fixe par ailleurs les indicateurs et les valeurs cibles pour les objectifs de prestations visés à l’alinéa
+l'article 48e, alinéas 2 et 3.
+4 Des indicateurs et des valeurs cibles permettant d'évaluer la réalisation des objectifs sont fixés dans le
 
-2, ainsi que les moyens à prévoir pour la réalisation de ces objectifs dans le cadre du plan intégré
-«mission-financement».
-4 L’Office de l’enseignement supérieur vérifie la réalisation des objectifs de la Haute école pédagogique
+mandat de prestations.
+5 Si des coupes sont pratiquées dans le cadre de mesures visant à maintenir l'équilibre des finances, le
 
-lors du controlling annuel.
-5 La convention de prestations est conclue en principe pour quatre ans. Les modifications du plan intégré
+Conseil-exécutif adapte le mandat de prestations en conséquence.
+Art. 47a [Introduit le 30. 10. 2013]
+Mandat de prestations de la Direction de l'instruction publique
+1 La Direction de l'instruction publique édicte un mandat de prestations détaillé dans les domaines de la
 
-«mission-financement» de la Haute école pédagogique qui concernent la Haute école pédagogique
-donnent lieu à une révision et éventuellement à une adaptation de la convention de prestations.
-Art. 48
-Plan intégré «mission-financement» de la Haute école pédagogique
-1 La Direction de l’école élabore le plan intégré «mission-financement» de la Haute école pédagogique.
+formation continue et des prestations de service pour le corps enseignant et les directions d'école.
+2 Le mandat de prestations est en général conclu pour une période de quatre ans, mais peut être
 
-Celui-ci est adopté par le conseil de l’école.
-2 Le plan intégré «mission-financement» de la Haute école pédagogique définit les mandats attribués aux
+actualisé chaque année en fonction des besoins.
+3 Les valeurs financières de référence liées à la fourniture des prestations sont fixées conformément à
 
-instituts en matière d’enseignement, de recherche et développement et de prestations de service, ainsi
-que les ressources prévues à cet effet.
+l'article 48e, alinéa 2, lettre b et alinéa 3.
+4 Les dispositions de l'article 47, alinéas 2, 4 et 5 sont applicables par analogie.
+
+8.1b Rapports [Introduit le 30. 10. 2013]
+8.1b.1 Rapport de gestion [Introduit le 30. 10. 2013]
+Art. 48 [Teneur du 30. 10. 2013]
+Remise
+1 La Haute école pédagogique présente chaque année à l'Office de l'enseignement supérieur son rapport
+
+de gestion comportant les priorités de l'exercice et l'état des comptes annuels.
+2 La Direction de l'instruction publique détermine la date de la remise du rapport de gestion en tenant
+
+compte des processus cantonaux.
+3 Le rapport de gestion est porté à la connaissance du Grand Conseil en même temps que le rapport de
+
+révision des comptes annuels élaboré par le Contrôle des finances et l'arrêté d'approbation du Conseilexécutif.
+Art. 48a [Introduit le 30. 10. 2013]
+Priorités de l'exercice
+Les priorités de l'exercice présentées dans le rapport de gestion de la Haute école pédagogique
+comprennent un tour d'horizon des évolutions générales et des évènements qui ont marqué l'année sous
+revue.
+
+Art. 48b [Introduit le 30. 10. 2013]
+Comptes annuels
+1 Les comptes annuels de la Haute école pédagogique se composent du bilan, du compte de résultat, du
+
+tableau des flux de trésorerie et d'une annexe.
+2 L'annexe contient des informations complémentaires et explicatives conformes aux normes de
+
+présentation des comptes de la comptabilité financière visées à l'article 48g, alinéa 2.
+3 Les comptes annuels sont révisés par le Contrôle des finances du canton dans le délai fixé par la
+
+Direction de l'instruction publique sur la base des processus cantonaux.
+4 La Direction de l'instruction publique présente les comptes annuels au Conseil-exécutif pour approbation
+
+accompagnés du rapport du Contrôle des finances.
+8.1b.2 Rapport sur l'exécution des prestations et rapports intermédiaires [Introduit le 30. 10. 2013]
+Art. 48c [Introduit le 30. 10. 2013]
+1 La Haute école pédagogique présente chaque année à la Direction de l'instruction publique un rapport
+
+intermédiaire rendant compte du niveau d'exécution du mandat de prestations.
+2 En règle générale, il n'est pas nécessaire de réaliser un rapport intermédiaire durant l'année de parution
+
+du rapport sur l'exécution des prestations.
+8.1c Procédure de controlling [Introduit le 30. 10. 2013]
+Art. 48d [Introduit le 30. 10. 2013]
+1 Au moins un entretien de controlling est organisé chaque année entre la Direction de l'instruction
+
+publique et la Haute école pédagogique.
+2 L'entretien de controlling permet d'évaluer le niveau de réalisation des objectifs contenus dans le
+
+mandat de prestations.
+3 Les rapports présentés par la Haute école pédagogique constituent la base de l'entretien.
+4 Chaque année, dans le cadre de l'approbation des comptes annuels et de la lecture du rapport de
+
+gestion, la Direction de l'instruction publique établit un rapport à l'intention du Conseil-exécutif, dans lequel
+elle évalue le niveau de réalisation des objectifs.
+5 Le Conseil-exécutif mène en règle générale un entretien annuel avec la direction de la Haute école
+
+pédagogique à propos des enjeux et des priorités de la politique de la formation.
+6 La Direction de l'instruction publique assure la collaboration des Directions concernées.
+
+8.1d Financement [Introduit le 30. 10. 2013]
+Art. 48e [Introduit le 30. 10. 2013]
+Subvention cantonale annuelle
+1 Le Conseil-exécutif arrête le montant de la subvention cantonale annuelle accordée à la Haute école
+
+pédagogique.
+2 La subvention cantonale annuelle comprend
+
+a
+
+une indemnisation pour la formation de base, calculée sur la base du nombre d'étudiants et
+d'étudiantes et des coûts moyens des filières de formation à l'échelle suisse, et
+
+b
+
+une indemnisation forfaitaire pour les domaines de la formation continue et des prestations de
+service pour le corps enseignant et les directions d'école, calculée en fonction des coûts prévus
+pour les offres de formation continue et de prestations de service fixées dans le mandat de
+prestations de la Direction de l'instruction publique.
+
+3 Les facteurs suivants sont également pris en compte dans le calcul de la subvention cantonale annuelle:
+
+a
+
+la réalisation des objectifs du mandat de prestations,
+
+b
+
+les prescriptions cantonales en matière de droit du personnel et de salaires,
+
+c
+
+les comptes annuels de la Haute école pédagogique.
+
+4 Le remboursement d'une subvention cantonale arrêtée ou son augmentation sont exclus en cas
+
+d'excédents ou de découverts.
+Art. 48f [Introduit le 30. 10. 2013]
+Autres moyens financiers
+1 La Haute école pédagogique se finance au travers de la subvention cantonale annuelle ainsi que
+
+d'autres sources telles que les contributions qui lui sont versées par étudiant et étudiante en vertu de
+conventions intercantonales et les fonds de tiers.
+2 L'ensemble des moyens financiers font partie de la fortune de la Haute école pédagogique.
+3 La Haute école pédagogique réglemente la gestion de ses moyens.
+
+Art. 48g [Introduit le 30. 10. 2013]
+Principes de présentation des comptes
+1 La Haute école pédagogique établit sa propre comptabilité. Celle-ci comprend une comptabilité
+
+financière et une comptabilité analytique d'exploitation.
+2 La comptabilité financière est établie selon les normes de présentation des comptes SWISS GAAP RPC
+
+[Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation des comptes
+SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).].
+3 La comptabilité analytique d'exploitation se fonde sur le manuel de la Conférence suisse des rectrices et
+
+recteurs des hautes écoles pédagogiques sur le calcul des coûts dans les hautes écoles pédagogiques
+[Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles pédagogiques (COHEP),
+Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/].
+4 Les comptes sont clos au 31 décembre.
+5 La Haute école pédagogique élabore un manuel relatif à la présentation des comptes, qui doit être
+
+vérifié par le Contrôle des finances et approuvé par la Direction de l'instruction publique.
+Art. 48h [Introduit le 30. 10. 2013]
+Gestion des liquidités
+1 Le canton garantit des liquidités suffisantes à la Haute école pédagogique.
+2 Les liquidités de la Haute école pédagogique sont gérées par la Trésorerie centrale du canton.
+3 Le canton et la Haute école pédagogique concluent un contrat stipulant les prestations à fournir ainsi
+
+que leurs droits et obligations.
+Art. 48i [Introduit le 30. 10. 2013]
+Gestion des assurances
+1 Le canton assure la gestion des assurances de la Haute école pédagogique.
+2 La gestion des assurances de la Haute école pédagogique s'effectue via la Gestion centrale des
+
+assurances du canton de Berne rattachée à la Direction des finances.
+3 Le canton et la Haute école pédagogique concluent un contrat stipulant les prestations à fournir ainsi
+
+que leurs droits et obligations.
+Art. 48k [Introduit le 30. 10. 2013]
+Administration des traitements
+1 L'Office du personnel du canton assure le versement des traitements et l'affiliation de la Haute école
+
+pédagogique aux assurances sociales.
+2 L'administration des traitements est effectuée par la Haute école pédagogique au moyen du système
+
+d'information sur le personnel du canton de Berne.
+3 Le canton et la Haute école pédagogique concluent un contrat stipulant les prestations à fournir ainsi
+
+que leurs droits et obligations.
+8.1e Immeubles [Introduit le 30. 10. 2013]
+Art. 48l [Introduit le 30. 10. 2013]
+1 La Haute école pédagogique coordonne ses besoins en locaux et établit un plan de développement
+
+immobilier périodique à l'intention de la Direction de l'instruction publique en tenant compte du plan de
+développement des hautes écoles et du mandat de prestations.
+2 Dans le cadre de la procédure de controlling, elle rend compte de sa consommation de surface durant la
+
+période sous revue.
+3 L'Office de l'enseignement supérieur contrôle le plan de développement immobilier et demande à l'Office
+
+des immeubles et des constructions qu'il mette à disposition les locaux nécessaires.
+4 La Haute école pédagogique indique à l'Office de l'enseignement supérieur ainsi qu'à l'Office des
+
+immeubles et des constructions les immeubles dont la propriété lui a été transférée par legs ou donation.
+5 Si, dans le cadre de l'exécution de mandats de tiers, la Haute école pédagogique loue des immeubles
+
+pour une durée limitée à la charge des moyens correspondants, le contrat de location applicable doit être
+porté à la connaissance de la Direction de l'instruction publique et de la Direction des travaux publics, des
+transports et de l'énergie.
 8.2 Taxes et redevances
 Art. 49
 Formations de base
@@ -889,12 +1088,12 @@ francs par semestre.
 3 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 3 500 francs par semestre
 
 pour les personnes dont le domicile légal en matière de subsides de formation se situe dans un autre
-
 canton ou un autre pays. [Introduit le 25. 5. 2011]
 Art. 53
 Examen d'admission
 La taxe perçue pour l’examen d’admission s’élève à 200 francs.
 Art. 54
+
 Procédure servant à déterminer les aptitudes
 La taxe perçue pour la procédure servant à déterminer les aptitudes s’élève à 200 francs.
 Art. 55
@@ -938,23 +1137,42 @@ Les étudiants et les étudiantes immatriculés dans une autre haute école et q
 la Haute école pédagogique dans le cadre d’une convention sont exemptés des taxes d’inscription et
 d’immatriculation, de la taxe d’études et de la redevance pour les institutions sociales et culturelles.
 8.3 Legs et fondations non autonomes [Introduit le 12. 3. 2008]
-
 Art. 59a [Introduit le 12. 3. 2008]
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non autonome au sens de l’article
 59 LHEP [RSB 436.91], en le portant à la connaissance de la Direction de l’instruction publique.
 8a. Droit disciplinaire [Introduit le 25. 5. 2011]
 Art. 59b [Introduit le 25. 5. 2011]
+
 1 Il y a infraction au règlement disciplinaire lorsque des étudiants ou des étudiantes contreviennent aux
 
 règlements internes ou aux règlements d'études ou enfreignent, pendant leurs études, les interdictions ou
 prescriptions légales ainsi que les consignes données par le recteur ou la rectrice, la direction de l'école,
 les responsables d'instituts ou les enseignants et les enseignantes.
-2 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+2 Il y a infraction au principe d'intégrité de la science lorsque des étudiants ou des étudiantes [Teneur du
 
-responsable d'institut compétents peut donner un avertissement à la personne fautive.
-3 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+30. 10. 2013]
 
-science, le recteur ou la rectrice peut décider
+a
+
+utilisent les résultats de recherche de tiers sans en citer la source et les font passer ainsi pour les
+leurs;
+
+b
+
+falsifient des résultats de recherche en présentant intentionnellement de manière erronée le
+processus de recherche ou
+
+c
+
+contreviennent d'une autre manière aux règles de bonne pratique scientifique.
+
+3 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+
+responsable d'institut compétents peut donner un avertissement à la personne fautive. [Anciens alinéas 2 et
+3]
+4 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+
+science, le recteur ou la rectrice peut décider [Anciens alinéas 2 et 3]
 a
 
 de donner un avertissement à la personne fautive;
@@ -970,13 +1188,13 @@ c
 d'exclure temporairement ou définitivement la personne fautive de la Haute école pédagogique
 germanophone.
 
-4 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
+5 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
 
-des sanctions prévues à l'alinéa 3, de prendre d'autres mesures propres à maintenir la bonne marche de
-la haute école.
-5 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
+de la sanction prévue à l'alinéa 4, de prendre d'autres mesures administratives ou organisationnelles
+propres à maintenir la bonne marche de la haute école. [Teneur du 30. 10. 2013]
+6 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
 
-réservées.
+réservées. [Ancien alinéa 5]
 9. Dispositions transitoires et dispositions finales
 Art. 60
 Profil requis des enseignants et des enseignantes
@@ -1002,8 +1220,8 @@ Le conseil de l’école fondateur/premier conseil de l’école édicte le règ
 dans un délai permettant l’organisation des premiers examens d’admission avant le début du semestre
 d’hiver 2005/2006.
 Art. 63
-Modification d'actes législatifs
 
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE): [Abrogée par O
 du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
@@ -1053,8 +1271,8 @@ Organe der Lehrerinnen- und Lehrerbildung,
 Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt Präsident und Vizepräsident; Neuwahl
 Präsidium und Vizepräsidium.
 Art. 66
-Entrée en vigueur
 
+Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er septembre 2005.
 Berne, le 13 avril 2005
 Au nom du Conseil-exécutif,
@@ -1089,3 +1307,5 @@ ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O su
 en vigueur dès le 1. 1. 2012
 10.1.2013 O
 ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
+30.10.2013 O
+ROB 13–95; en vigueur dès le 1. 1. 2014
