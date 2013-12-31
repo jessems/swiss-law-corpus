@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Ordonnance du DFJP du 10 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (ODqua-DFJP)"
 short: "ODqua-DFJP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFJP
 sur les déclarations de quantité dans la vente en vrac et
 sur les préemballages
 (ODqua-DFJP)
-du 10 septembre 2012 (Etat le 1er janvier 2013)
+du 10 septembre 2012 (Etat le 1er janvier 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 3, al. 4, 5, al. 2, 8, al. 3, 10, al. 3 et 4, 22, al. 3, 23, 24, al. 2, et
@@ -72,7 +72,7 @@ RS 941.204
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 2 En dérogation à la règle fixée à l’art. 3, al. 2, ODqua, pour les marchandises surge-
 
@@ -249,7 +249,7 @@ RS 817.0
 941.204.1
 Art. 9
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Contrôle des préemballages de même quantité nominale
 (annexe 3, ch. 631, ODqua)
@@ -321,17 +321,19 @@ métrologie (METAS), 3003 Berne-Wabern.
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 2
+Annexe 26
 (art. 2, let. f)
 
 Vente à la pièce de fruits et de légumes
 1
 
-Fruits et légumes admis pour la vente à la pièce
-Les fruits et légumes ci-après peuvent dans tous les cas être vendus
-à la pièce:
+Fruits et légumes pouvant dans tous les cas être vendus à la pièce
+Les fruits et légumes ci-après peuvent dans tous les cas être vendus à la
+pièce:
+
+6
 
 6
 
@@ -350,7 +352,7 @@ Figue de Barbarie (piquants)
 Kiwi
 Kiwi-Gold
 Noix de coco
-Litschis
+Litchi
 Mangue
 Papaye
 Persimon
@@ -366,39 +368,54 @@ Pomelo
 Sweetie
 Citron
 
-Herbes
+Herbes aromatiques
 
+Herbes en botte
 Herbes en pot
 
 Légumes
 
 Artichaut
 Carottes en botte
-Concombre
-Ail
-Choux rave
+
+Nouvelle teneur selon le ch. I, al. 1 de l’O du DFJP du 18 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4539).
 
 Déclarations de quantité dans la vente en vrac et sur les préemballages.
 O du DFJP
 
 941.204.1
 
-Piment (poivrons doux)
-Caldo Verde portuguais
-Grelos portuguais
-Mélange (1 choux-fleur et 1 brocoli)
-Mélange (1 choux-fleur et 1 romanesco)
+Concombre
+Ail
+Chou-rave
+Poivron
+Caldo Verde portugais
+Grelos portugais
+Radis en botte
+Salades telles que batavia, feuille de chêne,
+iceberg, chicorée frisée, laitue pommée, laitue
+romaine, lollo
+Chou-fleur
+Mélange (1 chou-fleur et 1 brocoli)
+Mélange (1 chou-fleur et 1 romanesco)
 Maïs doux
 Oignons frais en botte (3 pièces)
-Oignons
+Oignon
 Tresse d’oignons
-Courges
+
 2
+
+Courges
 
 Courges de différentes formes
 
-Fruits et légumes destinés à la consommation immédiate admis
-pour la vente à la pièce
+Melons
+
+Melons, excepté les pastèques
+
+Fruits et légumes destinés à la consommation immédiate admis pour
+la vente à la pièce
 Outre les fruits et légumes énumérés au ch. 1, les fruits et légumes destinés à
 la consommation immédiate peuvent être vendus à la pièce.
 
@@ -406,9 +423,9 @@ la consommation immédiate peuvent être vendus à la pièce.
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 3
+Annexe 37
 (art. 6)
 
 Préemballages des marchandises déclarées selon le poids égoutté
@@ -420,8 +437,8 @@ Appareillage
 
 Pour la détermination du poids égoutté, il convient d’utiliser un tamis plat
 selon la recommandation de l’Organisation internationale de métrologie
-légale (Recommandation OIML) R 87 (édition 2004)6 avec des mailles de
-2,5 mm de côté et une épaisseur de fil de 1,12 mm.
+légale (recommandation OIML) R 87 (édition 2004)8 d’une largeur de maille
+de 2,5 mm et d’une épaisseur de fil de 1,0 mm.
 
 1.2
 
@@ -475,11 +492,15 @@ Les intervalles de temps à l’intérieur desquels les marchandises contrôlée
 doivent satisfaire aux exigences de l’art. 22, al. 1, ODqua, sont fixés dans la
 Recommandation OIML R87, annexe C (édition 2004).
 
-6
+7
+8
 
 8
 
-Les recommandations peuvent être consultées à l’adresse www.oiml.org/publications/.
+Mise à jour selon le ch. I, al. 2 de l’O du DFJP du 18 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4539).
+Les recommandations peuvent être consultées à l’adresse
+www.oiml.org/fr/publications/recommandations
 Les informations concernant les recommandations de l’OIML peuvent être obtenues
 auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
 
@@ -493,8 +514,9 @@ O du DFJP
 Les intervalles suivants sont notamment applicables pour:
 – les fruits, légumes et autres denrées alimentaires végétales, 30 jours après
 la stérilisation jusqu’à la date de péremption;
-– les produits issus du poisson salé, marinades, aliments à base de poisson,
-crevettes, moules etc., 14 jours à partir de la fabrication;
+– les produits contenant du poisson salé, marinades contenant des produits à
+base de poisson, crevettes, moules et autres: 2 à 14 jours à partir de la
+fabrication;
 – les petites saucisses et autres produits à base de viande, 5 jours après la
 stérilisation jusqu’à la date de péremption.
 
@@ -502,9 +524,9 @@ stérilisation jusqu’à la date de péremption.
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 4
+Annexe 49
 (art. 7)
 
 Préemballages des marchandises surgelées
@@ -512,9 +534,9 @@ Préemballages des marchandises surgelées
 
 Appareillage
 Pour la détermination du poids net, il convient d’utiliser un tamis selon la
-recommandation de l’Organisation Internationale de Métrologie Légale
-(Recommandation OIML) R 87 (édition 2004)7 avec des mailles de 2,5 mm
-de côté et une épaisseur de fil de 1,12 mm.
+recommandation de l’Organisation internationale de métrologie légale
+(Recommandation OIML) R 87 (édition 2004)10 d’une largeur de maille de
+2,5 mm et d’une épaisseur de fil de 1,0 mm.
 
 2
 
@@ -573,11 +595,15 @@ Pendant l’utilisation, le tamis doit être incliné selon un angle de 17 à 20
 
 La durée d’égouttage est de deux minutes.
 
-7
+9
+10
 
 10
 
-Les recommandations peuvent être consultées à l’adresse www.oiml.org/publications/.
+Mise à jour selon le ch. I, al. 2 de l’O du DFJP du 18 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4539).
+Les recommandations peuvent être consultées à l’adresse
+www.oiml.org/fr/publications/recommandations
 Les informations concernant les recommandations de l’OIML peuvent être obtenues
 auprès de l’Institut fédéral de métrologie (METAS), 3003 Berne-Wabern.
 
@@ -616,7 +642,7 @@ La durée d’égouttage est de deux minutes.
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 5
 (art. 8)
@@ -905,7 +931,7 @@ du temps écoulé depuis le moment déterminant.
 
 941.204.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 6
 (art. 9)
