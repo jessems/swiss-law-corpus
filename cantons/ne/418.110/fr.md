@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110"
 title: "Règlement d’application de la loi sur les aides à la formation et du décret sur le fonds pour l'encouragement des études et de la formation professionnelle"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/58227/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/58229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11016"
 format: "pdf"
 ---
@@ -19,8 +19,12 @@ d’application de la loi sur les aides à la formation et du
 décret sur le fonds pour l'encouragement des études et de
 la formation professionnelle (RLAF)
 
+Etat au
+er
+1 janvier 2014
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur les aides à la formation, du 19 février 20131);
+vu la loi sur les aides à la formation (LAF), du 19 février 20131);
 vu le décret sur le fonds pour l'encouragement des études et de la formation
 professionnelle, du 3 février 19932);
 vu la loi sur l'harmonisation et la coordination des prestations sociales
@@ -62,15 +66,9 @@ d'autres cantons
 Art. 4 Lorsqu'il doute de la compétence du canton, l’Office en décide après
 consultation des autres cantons susceptibles de l'être.
 
-Domicile
-déterminant:
-indépendance
-financière
+o
 
-Art. 5 Il n'y a pas indépendance financière en cas d'intervention de l'aide
-sociale ou si le revenu net annuel réalisé par l'intéressé domicilié dans le
-canton n'a pas atteint au minimum le montant de 25.000 francs.
-FO 2013 No 27
+FO 2013 N 27
 1)
 418.10
 2)
@@ -81,6 +79,15 @@ FO 2013 No 27
 1
 
 418.110
+Domicile
+déterminant:
+indépendance
+financière
+
+Art. 5 Il n'y a pas indépendance financière en cas d'intervention de l'aide
+sociale ou si le revenu net annuel réalisé par l'intéressé domicilié dans le
+canton n'a pas atteint au minimum le montant de 25.000 francs.
+
 CHAPITRE 2
 Droit aux aides
 Durée du droit à
@@ -137,7 +144,7 @@ cette
 – le parcours de la personne en formation le justifie.
 3
 
-Il peut aussi octroyer une aide lorsque la 2 ème formation consiste en l'obtention
+Il peut aussi octroyer une aide lorsque la 2ème formation consiste en l'obtention
 d'un titre pédagogique au sein d'une HEP.
 Perfectionnement
 
@@ -159,14 +166,13 @@ Le changement de métier est nécessaire notamment lorsque:
 - l'ancien métier n'offre plus de débouchés, même moyennant mise à jour des
 connaissances, ou
 - l'ancien métier ne peut plus être exercé pour des raisons de santé.
+2
+
+418.110
 3
 
 L'aide n'est accordée qu'à hauteur des frais non couverts par l'intervention
 d'assurances sociales.
-
-2
-
-418.110
 b) Conditions
 spécifiques
 
@@ -240,17 +246,24 @@ Mode de calcul:
 UER parentale ou
 UER propre
 
-Art. 16 1Les valeurs à prendre en compte sont déterminées par les
+Art. 164) 1Les valeurs à prendre en compte sont déterminées par les
 dispositions qui suivent et la prise en considération:
 - de l'unité économique de référence (ci-après: UER) parentale lorsque la
-personne en formation en fait partie (art. 4 et 7 du règlement relatif à l'unité
-économique de référence); ou
-- de l'UER propre de la personne en formation (art. 7, a contrario, du
-règlement relatif à l'unité économique de référence).
+personne en formation en fait partie (art. 21 et 24 du règlement d'exécution
+
+4)
+
+er
+
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 
 3
 
 418.110
+de la loi sur l'harmonisation et la coordination des prestations sociales
+(RELHaCoPS), du 18 décembre 20135)) ou,
+- de l'UER propre de la personne en formation (art. 24, a contrario, du
+RELHaCoPS).
 2
 
 Les montants qui en résultent, et les prestations exigibles de tiers, hors UER
@@ -270,12 +283,10 @@ a) Etablissement
 de l’UER et du
 RDU
 
-Art. 18 1L'Office se base sur la composition de l'UER, établie conformément
-au règlement du 2 avril 2008 relatif à l’unité économique de référence, ainsi
-que sur les éléments composant le revenu déterminant unifié (ci-après: RDU),
-établi conformément au règlement du 2 avril 20084) relatif au revenu
-déterminant unifié, tels que les guichets sociaux régionaux (ci-après: GSR) les
-auront déterminés.
+Art. 186) 1L'Office se base sur la composition de l'UER, sur les éléments
+composant le revenu déterminant unifié (ci-après: RDU) ainsi que sur la
+fortune, établis conformément au RELHaCoPS, tels que les guichets sociaux
+régionaux (ci-après: GSR) les auront déterminés.
 2
 
 L'Office détermine l'UER et le RDU lorsque les guichets sociaux ne sont pas
@@ -323,6 +334,16 @@ e) Fortune
 Art. 22 Une part variable de la fortune, selon les dispositions des sections 2
 et 3 ci-dessous, est ajoutée au revenu déterminant.
 
+5)
+6)
+
+4
+
+RSN 831.40
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+418.110
 Dépenses
 déterminantes:
 a) Principe
@@ -334,13 +355,6 @@ cas échéant, de frais particuliers.
 
 Le début de l'année de formation est relevant pour l'établissement des
 dépenses.
-4)
-
-4
-
-RSN 831.40
-
-418.110
 b) Frais d’entretien Art. 24
 
 Les montants retenus au titre des frais d'entretien sont arrêtés par le
@@ -352,7 +366,7 @@ logement
 Art. 25 1Les frais de logement, loyer ou intérêts hypothécaires, sont pris en
 compte jusqu'à concurrence du montant correspondant à un loyer convenable,
 selon l'arrêté du Conseil d’Etat fixant les normes pour le calcul de l'aide
-matérielle, du 4 novembre 19985).
+matérielle, du 4 novembre 19987).
 2
 
 Les frais de logement sont pris en compte charges comprises. Celles-ci
@@ -386,9 +400,8 @@ ou des personnes appartenant à l'UER en cause, pour autant que ces frais
 n'aient pas été considérés d'une autre façon.
 
 Section 2: Prise en compte des UER
-Sous-section 2.1: Personne en formation relevant de l’UER parentale
-dont la personne en formation fait partie (art. 4 et 7 du règlement relatif
-à l'UER)
+Sous-section 2.1: Personne en formation relevant de l'UER parentale
+dont la personne en formation fait partie (art. 21 et 24 du RELHaCoPS)8)
 Revenus
 déterminants:
 a) Fortune
@@ -400,25 +413,25 @@ Art. 29 1La fortune est prise en considération pour le montant dépassant
 Le revenu déterminant est augmenté de 15% de la fortune prise en
 considération.
 b) Familles
-Art. 30
-monoparentales
+Art. 30 1Lorsque l'UER n'inclut qu'un seul adulte, enfants majeurs
+monoparentales compris, le revenu déterminant n'est pris en compte qu’à hauteur de 90%.
 
-1
+7)
+8)
 
-Lorsque l'UER n'inclut qu'un seul adulte, enfants majeurs non
-compris, le revenu déterminant n'est pris en compte qu’à hauteur de 90%.
-2
-
-Cette réduction ne s'applique pas à l’éventuelle part de la fortune prise en
-compte.
-
-5)
+non
 
 RSN 831.02
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 
 5
 
 418.110
+2
+
+Cette réduction ne s'applique pas à l’éventuelle part de la fortune prise en
+compte.
 Dépenses
 déterminantes:
 Logement sur le
@@ -494,19 +507,18 @@ déduction d'une franchise dont le montant est arrêté par le Conseil d'Etat.
 c) Part sur la
 fortune
 
+6
+
 Art. 38 Pour autant qu’elle soit supérieure à 10.000 francs, la fortune nette
 d’une personne en formation est divisée par le nombre d’années de formation
 et le montant ainsi déterminé est ajouté à ses revenus.
 
+418.110
 d) Prestation
 exigible de tiers
 
 Art. 39 1L’éventuelle prestation exigible de tiers est ajoutée aux revenus de la
 personne en formation.
-
-6
-
-418.110
 2
 
 Lorsque le tiers n'est pas compris dans l'UER considérée, la prestation
@@ -514,8 +526,7 @@ exigible est calculée sur la base des dispositions applicables pour une
 personne en formation relevant de l'UER parentale.
 Dépenses
 Art. 40 1Les frais engendrés par l'entretien et le logement à proximité du lieu
-a) Logement sur le
-de formation sont pris en compte lorsque la personne en formation ne peut
+a) Logement sur le de formation sont pris en compte lorsque la personne en formation ne peut
 lieu de
 raisonnablement pas rentrer quotidiennement au domicile.
 formation
@@ -566,14 +577,11 @@ l'établissement des forfaits pour frais de formation.
 
 En cas de répétition de l'année de formation, les frais pris en compte peuvent
 être réduits.
-1
+Droit à une bourse
 
-Le montant de l’aide correspond à l’excédent des dépenses
+Art. 45 1Le montant de l’aide correspond à l’excédent des dépenses
 déterminantes par rapport aux revenus déterminants, pour autant que ce
 dernier soit d'au moins 500 francs annuellement.
-
-Droit à une bourse Art. 45
-
 2
 
 Le montant de la bourse est arrondi aux 50 francs inférieurs ou supérieurs,
@@ -583,15 +591,16 @@ Autres bourses
 Art. 46 1Les autres bourses dont bénéficierait la personne en formation sont
 déduites du montant de l’aide déterminé par les calculs ci-dessus si elles
 couvrent le même genre de frais.
+
+7
+
+418.110
 2
 
 Les bourses et autres aides accordées à la personne en formation sous
 condition de subsidiarité à la bourse octroyée selon le présent règlement sont
 prises en compte dans la mesure applicable à un gain accessoire.
 
-7
-
-418.110
 CHAPITRE 4
 Prêts: octroi et calcul
 Principe
@@ -653,17 +662,18 @@ L'Office refuse tout prêt lorsque le remboursement apparaît trop improbable
 (art. 23 LAF).
 Remboursement
 
+8
+
 Art. 51 1Les prêts sont remboursables dès l'achèvement ou l'interruption des
 études (art. 24, al. 1 LAF).
+
+418.110
 2
 
 Lorsque le bénéficiaire du prêt (ci-après: le bénéficiaire) informe
 complètement l'Office de sa situation financière, le remboursement des prêts
-peut être reporté, sans intérêt moratoire, au plus tard au 25 ème mois qui suit
+peut être reporté, sans intérêt moratoire, au plus tard au 25ème mois qui suit
 l’obtention du titre ou l’abandon de la formation.
-8
-
-418.110
 3
 
 L'Office peut convenir avec le bénéficiaire et selon ses capacités, d'un plan de
@@ -689,7 +699,7 @@ particulières
 
 Art. 53 Les subsides de recherche, au sens du décret sur le fonds pour
 l'encouragement des études et de la formation professionnelle, du 3 février
-19936), sont calculés en fonction de normes établies par le Conseil d'Etat.
+19939), sont calculés en fonction de normes établies par le Conseil d'Etat.
 
 CHAPITRE 6
 Procédure
@@ -728,24 +738,25 @@ Art. 56 1L'Office sollicite de la personne en formation ou des tiers les
 informations nécessaires à l'examen de la demande. Lorsque les informations
 communiquées ne sont pas vraisemblables, l'Office peut apprécier les
 éléments du budget selon l'expérience générale.
-2
 
-Les autres autorités, en particulier fiscales, lui communiquent, d'office ou sur
-demande, les données intéressant le bénéficiaire d'une aide ou celles d'un
-tiers tenu à contribuer.
-
-6)
+9)
 
 RSN 418.11
 
 9
 
 418.110
+2
+
+Les autres autorités, en particulier fiscales, lui communiquent, d'office ou sur
+demande, les données intéressant le bénéficiaire d'une aide ou celles d'un
+tiers tenu à contribuer.
+
 Décision
 
 Art. 57 L'aide est octroyée, refusée ou son remboursement est exigé par
 décision conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19797).
+(LPJA), du 27 juin 197910).
 
 Versement de
 l’aide
@@ -796,12 +807,8 @@ b) de la suppression de la reconnaissance de la formation suivie.
 b) Mise en place
 des GSR
 
-Art. 62 1L'Office reçoit et traite les demandes jusqu'à la mise en place
-complète des GSR.
-2
+Art. 6211)
 
-Durant cette période, les demandes de renouvellement peuvent être traitées
-sur la seule base des données fiscales de l'année précédente.
 Abrogation et
 modification
 d'autres
@@ -814,27 +821,33 @@ Entrée en vigueur
 
 Art. 64 Le règlement entre en vigueur le 1er juillet 2013. Il est publié dans la
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-2
-
-Le département est chargé de son exécution.
-
-7)
+10)
+11)
 
 10
 
 RSN 152.130
+er
+Abrogé par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+418.110
+2
+
+Le département est chargé de son exécution.
+
+11
 
 418.110
 Annexe:
 I) Sont abrogés:
 - Le règlement d'exécution de la loi sur les bourses d'études et de formation
 et du décret sur le fonds pour l'encouragement des études et de la
-formation professionnelle, du 22 août 20018) (RSN 418.110)
+formation professionnelle, du 22 août 200112) (RSN 418.110)
 - L'arrêté concernant l'adoption des barèmes A, B, C et D, destinés au calcul
 des bourses d'études, d'apprentissage, de perfectionnement et de
-reconversion professionnels, du 17 juin 20029) (RSN 418.110.1)
+reconversion professionnels, du 17 juin 200213) (RSN 418.110.1)
 - Le règlement d'application relatif aux modalités d'octroi des bourses de
-reconversion professionnelle, du 5 octobre 199510) (RSN 418.110.0)
+reconversion professionnelle, du 5 octobre 199514) (RSN 418.110.0)
 II) Sont modifiés comme suit:
 - Règlement d'examens concernant les brevets spéciaux pour l'enseignement
 des activités manuelles sur bois, cartonnage, vannerie, métal (AMB)et des
@@ -845,12 +858,12 @@ Article 17, alinéa 1
 1969" sont remplacés par "loi sur les aides à la formation, du 19 février
 2013".
 
-8)
+12)
 
 FO 2001 N° 63
 FO 2002 N° 45
-10)
+14)
 FO 1995 N° 78
-9)
+13)
 
-11
+12
