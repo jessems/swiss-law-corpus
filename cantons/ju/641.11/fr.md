@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/47984/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/47985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -62,12 +62,12 @@ consommation arrêté au 31 juillet de l'année civile précédente.
 b) Impôt sur le
 revenu
 
-Art. 2b69) En ce qui concerne l'impôt sur le revenu, l'adaptation a lieu par
+Art. 2b69)76) En ce qui concerne l'impôt sur le revenu, l'adaptation a lieu par
 augmentation ou diminution en pour-cent des déductions en francs prévues
-aux articles 24, 31, lettre d, 32, alinéa 1, lettre g, et alinéa 2, et 34, ainsi que
-des tranches de revenu figurant aux articles 35 et 37, alinéa 2, et 123, alinéas
-2 et 3, lettre c; les nouveaux montants sont arrondis à la dizaine de francs
-inférieure s'ils n'atteignent pas 1 000 francs et à la centaine de francs
+aux articles 24, 31, lettre d, 32, alinéa 1, lettres g et h, et alinéa 2, et 34, ainsi
+que des tranches de revenu figurant aux articles 35 et 37, alinéa 2, et 123,
+alinéas 2 et 3, lettre c; les nouveaux montants sont arrondis à la dizaine de
+francs inférieure s'ils n'atteignent pas 1 000 francs et à la centaine de francs
 inférieure dans les autres cas. Les reliquats dont on n'a pas tenu compte sont
 pris en considération lors de l'adaptation suivante.
 
@@ -117,9 +117,7 @@ Art. 5
 Le Gouvernement peut accorder un privilège fiscal à une
 entreprise39) :
 
-a)
-
-lorsque la fondation ou l'établissement de cette entreprise sert les intérêts
+a) lorsque la fondation ou l'établissement de cette entreprise sert les intérêts
 de l'économie jurassienne;
 b) lorsque le transfert de l'entreprise est souhaitable pour des raisons
 d'aménagement local ou régional;
@@ -372,31 +370,42 @@ a)
 
 les acquisitions de fortune consécutives à une succession, un legs,
 une donation ou à la liquidation du régime matrimonial;
-b)27) les versements provenant d'assurances-vie susceptibles de rachat, à
-l'exception de ceux provenant des polices de libre-passage; l'article 18,
-alinéa 1, lettre a, est réservé;
+b)27)
+les versements provenant d'assurances-vie susceptibles de rachat, à
+l'exception de ceux provenant des polices de libre-passage; l'article
+18, alinéa 1, lettre a, est réservé;
 c)
 les prestations en capital versées par l'employeur ou une institution de
-prévoyance professionnelle lors d'un changement d'emploi, à condition
-que, dans les douze mois, le bénéficiaire les réinvestisse dans une
-institution de prévoyance professionnelle ou les utilise pour acquérir
-une police de libre-passage;
+prévoyance professionnelle lors d'un changement d'emploi, à
+condition que, dans les douze mois, le bénéficiaire les réinvestisse
+dans une institution de prévoyance professionnelle ou les utilise pour
+acquérir une police de libre-passage;
 d)
 les prestations allouées en réparation du tort moral;
-e)27) les subsides provenant de fonds publics et privés et les prestations
+e)27)
+les subsides provenant de fonds publics et privés et les prestations
 complémentaires AVS/AI;
-f)22) les prestations versées en exécution d'une obligation fondée sur le
+les prestations versées en exécution d'une obligation fondée sur le
+f)22)
 droit de la famille, à l'exception de la pension alimentaire et des
 contributions d'entretien mentionnées à l'article 22, lettre e;
-g)27) la solde militaire et les soldes du service de protection civile et de
-défense contre le feu;
+g)27)76) la solde militaire et les soldes du service de protection civile, ainsi que
+l'argent de poche des personnes astreintes au service civil;
+gbis)77) la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un
+montant annuel de 8 000 francs, pour les activités liées à
+l'accomplissement de leurs tâches essentielles (exercices, services
+de piquet, cours, inspections et interventions, notamment pour le
+sauvetage, la lutte contre le feu, la lutte contre les sinistres en général
+et la lutte contre les sinistres causés par les éléments naturels); les
+indemnités supplémentaires forfaitaires pour les cadres, les
+indemnités supplémentaires de fonction, les indemnités pour les
+travaux administratifs et les indemnités pour les prestations fournies
+volontairement ne sont pas exonérées;
 h)
 …29)
-24)28)
-i)
-les gains provenant des jeux de hasard exploités dans les maisons de
-jeu au sens de la loi fédérale du 18 décembre 1998 sur les maisons de
-jeu4).
+i)24)28) les gains provenant des jeux de hasard exploités dans les maisons de
+jeu au sens de la loi fédérale du 18 décembre 1998 sur les maisons
+de jeu4).
 Produit d'une
 activité lucrative
 dépendante
@@ -408,6 +417,11 @@ sont considérés comme tels, outre le salaire, les revenus accessoires
 ancienneté de service, gratifications, pourboires, tantièmes, etc.), les
 avantages appréciables en argent dérivant de participations de collaborateur
 et tous autres avantages appréciables en argent.70)
+
+7
+
+641.11
+
 2
 
 Les prestations en capital versées par une institution de prévoyance et
@@ -423,10 +437,6 @@ a) les actions, les bons de jouissance, les bons de participation, les parts
 sociales et toute autre participation que l'employeur, la société mère ou
 une autre société du groupe offre au collaborateur;
 b) les options donnant droit à l'acquisition de participations citées à la lettre a.
-
-7
-
-641.11
 2
 
 Sont considérées comme participations de collaborateur improprement dites
@@ -465,6 +475,10 @@ Art. 15c69) Les avantages appréciables en argent dérivant de participations
 de collaborateur improprement dites sont imposables au moment de
 l'encaissement de l'indemnité.
 
+8
+
+641.11
+
 e) Imposition
 proportionnelle
 
@@ -478,8 +492,7 @@ Suisse et la totalité de cet intervalle.
 Produit d'une
 activité lucrative
 indépendante
-63)
-a) Principe
+a) Principe63)
 
 1
 Art. 16
@@ -496,9 +509,6 @@ la réévaluation comptable d'éléments de la fortune commerciale; le
 transfert d'éléments de la fortune commerciale dans la fortune privée ou
 dans une entreprise ou un établissement stable sis à l'étranger est
 assimilé à une aliénation;
-8
-
-641.11
 b)63) les bénéfices en capital qui proviennent de l'affermage non temporaire
 d'une entreprise, assimilé à un transfert dans la fortune privée, sous
 réserve de l'article 16a, alinéa 1;
@@ -523,6 +533,11 @@ un différé
 
 Art. 16a64) 1 L'affermage d'une entreprise n'est considéré comme un transfert
 dans la fortune privée qu'à la demande du contribuable.
+
+9
+
+641.11
+
 2
 
 Lorsque, en cas de partage successoral, seule une partie des héritiers
@@ -551,11 +566,6 @@ capitaux ou d'une société coopérative.
 L'imposition partielle n'est accordée sur les bénéfices d'aliénation que si les
 droits de participation sont restés propriété du contribuable ou de l'entreprise
 de personnes pendant un an au moins.
-
-9
-
-641.11
-
 Restructurations
 
 Art. 1741) 1 Les réserves latentes d'une entreprise de personnes (entreprise
@@ -592,6 +602,11 @@ restructuration, des droits de participation ou des droits de sociétariat sont
 aliénés à un prix supérieur à la valeur fiscalement déterminante du capital
 propre transféré; la personne morale peut en ce cas faire valoir les réserves
 latentes correspondantes imposées comme bénéfice.
+
+10
+
+641.11
+
 Rendement de la
 fortune
 a) Fortune
@@ -609,14 +624,13 @@ réputée servir à la prévoyance lorsqu'elle est versée à un assuré de 60
 ans révolus, en vertu d'un contrat qui a duré au moins cinq ans et qui a
 été conclu avant le 66e anniversaire de ce dernier; dans ce cas, la
 prestation est exonérée;
-abis)23) les revenus résultant de l'aliénation ou du remboursement d'obligations
+bis 23)
+a ) les revenus résultant de l'aliénation ou du remboursement d'obligations
 à intérêt unique prédominant (obligations à intérêt global, obligations à
 coupon zéro) qui échoient au porteur;
-
-10
-
-641.11
-b)27)52) les dividendes, les parts de bénéfice, l'excédent de liquidation et tous
+27)52)
+b)
+les dividendes, les parts de bénéfice, l'excédent de liquidation et tous
 les autres avantages appréciables en argent provenant de
 participations de tout genre, y compris l'attribution d'actions gratuites,
 ainsi que l'augmentation gratuite de la valeur nominale et la libération
@@ -636,9 +650,7 @@ les revenus réalisés par l'octroi ou la jouissance de droits de toute
 nature;
 e)
 les revenus de biens immatériels;
-52)
-f)
-le rendement des parts de placements collectifs de capitaux qui
+f)52) le rendement des parts de placements collectifs de capitaux qui
 possèdent des immeubles en propriété directe, dans la mesure où
 l'ensemble des revenus du placement excède le rendements de ces
 immeubles.
@@ -647,6 +659,11 @@ immeubles.
 Est considérée comme intérêt d'un avoir ou rendement d'une participation
 toute prestation appréciable en argent qui n'a pas le caractère juridique d'un
 remboursement du capital ou de la part sociale.
+
+11
+
+641.11
+
 2bis
 
 Les dividendes, les parts de bénéfice, l'excédent de liquidation et tous
@@ -661,17 +678,13 @@ coopérative.54)
 Le produit de l'aliénation des droits de souscription ne constitue pas un
 rendement de la fortune mobilière lorsque les droits patrimoniaux font partie
 de la fortune privée du contribuable.28)
+
 4
 
 Le remboursement d'apports, d'agios et de versements supplémentaires
 effectués par les détenteurs des droits de participation après le 31 décembre
 1996 est traité de la même manière que le remboursement du capital-actions
 ou du capital social.64)
-
-11
-
-641.11
-
 Cas particuliers
 
 Art. 18a54) 1 Sont également considérés comme rendement de la fortune
@@ -697,6 +710,11 @@ moins 50 % au capital après le transfert, dans la mesure où le total de la
 contre-prestation reçue est supérieur à la valeur nominale de la
 participation transférée; il en va de même lorsque plusieurs participants
 effectuent le transfert en commun.
+
+12
+
+641.11
+
 2
 
 Il y a participation au sens de l'alinéa 1, lettre a, lorsque le vendeur sait ou
@@ -720,10 +738,6 @@ d'un droit de jouissance obtenu à titre gratuit; si l'immeuble est loué à
 un prix de faveur à une personne proche, le rendement immobilier
 correspond à la valeur locative;
 les revenus du droit de superficie.
-
-12
-
-641.11
 
 1bis
 
@@ -762,9 +776,6 @@ cotisations.
 Sont notamment considérées comme revenus provenant d'institutions de
 prévoyance professionnelle les prestations des caisses de prévoyance, des
 assurances d'épargne et de groupe ainsi que des polices de libre-passage.28)
-
-Autres revenus
-
 2
 
 …24)
@@ -773,35 +784,38 @@ Autres revenus
 
 Les articles 14, lettre d, 36 et 37 sont réservés.
 
+13
+
+641.11
+
+Autres revenus
+
 Art. 22 Sont également imposables :
 a)
 b)
-
-c)
-
-d)
-e)27)
-
-f)
 
 tout revenu acquis en compensation du produit d'une activité lucrative;
 les indemnités uniques ou périodiques versées en cas de décès, de
 dommages corporels ou d'atteinte durable à la santé, à l'exception des
 prestations allouées en réparation du tort moral;
+c)
 les prestations en capital provenant d'assurances privées non
 susceptibles de rachat, pour lesquelles les articles 20 et 37
 s'appliquent par analogie;
+d)
 les indemnités touchées pour l'abandon ou la renonciation à l'exercice
 d'une activité ou d'un droit;
+27)
+e)
 la pension alimentaire obtenue pour lui-même par le contribuable
 divorcé ou séparé judiciairement ou de fait, ainsi que les contributions
 d'entretien obtenues par l'un des parents pour les enfants sur lesquels
 il exerce l'autorité parentale;
+f)
 …55)
-13
-
-641.11
-g)23)27) les gains de loterie et d'autres institutions semblables, selon
+23)27)
+g)
+les gains de loterie et d'autres institutions semblables, selon
 l'article 37a.
 SECTION 2 : Détermination du revenu net
 Activité lucrative
@@ -834,12 +848,14 @@ Art. 24 En lieu et place des frais professionnels effectifs, les montants
 forfaitaires suivants peuvent être déduits du revenu de l'activité dépendante :
 a)22)70) 20 % par les contribuables qui exercent une activité principale, mais au
 maximum 3 800 francs*;
-70)
-b)
-20 %, mais au maximum 1 900 francs*, par les contribuables qui
+b)70) 20 %, mais au maximum 1 900 francs*, par les contribuables qui
 exercent à titre principal une activité lucrative indépendante;
 c)
 …24)
+
+14
+
+641.11
 
 Activité lucrative
 indépendante
@@ -871,11 +887,6 @@ participations visées à l'article 16, alinéa 2bis.
 
 Les commissions occultes, au sens du droit pénal suisse, versées à des
 agents publics suisses ou étrangers, ne sont pas déductibles.28)
-
-14
-
-641.11
-
 b) Amortissements
 
 Art. 26 1 Les amortissements qui traduisent la diminution de valeur d'actifs
@@ -906,6 +917,11 @@ Le Gouvernement édicte les dispositions d'application nécessaires.
 Art. 27 1 Des provisions peuvent être constituées pour les engagements d'un
 montant encore indéterminé ainsi que pour les risques de pertes imminentes
 qui existent au terme de l'exercice.
+
+15
+
+641.11
+
 1bis
 
 Sont assimilés aux provisions les futurs mandats de recherche et de
@@ -926,11 +942,6 @@ sont remplacés, les réserves latentes sur ces biens peuvent être reportées
 sur les éléments acquis en remploi, si ces derniers sont également
 nécessaires à l'exploitation et se trouvent en Suisse. L'imposition en cas de
 remplacement d'immeubles par des biens mobiliers est réservée.27)63)
-
-15
-
-641.11
-
 2
 
 Lorsque le remploi n'intervient pas durant le même exercice, une provision
@@ -967,6 +978,11 @@ Fortune privée
 Art. 30 1 Les frais que nécessite l'administration de la fortune mobilière ainsi
 que les impôts à la source étrangers qui ne peuvent être ni remboursés ni
 imputés sont déductibles.22)
+
+16
+
+641.11
+
 2
 
 Les frais d'entretien, les primes d'assurances, la taxe immobilière et les frais
@@ -974,7 +990,6 @@ que nécessite l'administration d'immeubles privés par des tiers peuvent
 également être déduits. Les dépenses d'investissement destinées à
 économiser l'énergie et à ménager l'environnement sont déductibles dans les
 limites fixées par le Département des Finances.22)
-
 2bis
 
 Sont en outre déductibles les frais occasionnés par des travaux de
@@ -986,11 +1001,6 @@ pour la part qui excède les subventions touchées.23)
 En lieu et place du montant effectif des frais d'entretien et d'administration
 ainsi que des primes d'assurances relatifs aux immeubles privés, le
 contribuable peut faire valoir une déduction forfaitaire.
-
-16
-
-641.11
-
 4
 
 Le Gouvernement édicte les dispositions d'application nécessaires. Il fixe en
@@ -1003,40 +1013,55 @@ a) Prévoyance,
 assurances
 
 Art. 31 Le contribuable peut déduire :
+a)41)
+
+les montants, primes et cotisations légaux, statutaires,
+réglementaires ou contractuels versés dans le cadre de la
+prévoyance sociale et professionnelle (art. 21);
+b)
+les montants, primes et cotisations versés en vue d'acquérir des
+droits contractuels dans une institution reconnue de prévoyance
+individuelle liée au sens de l'article 82 de la loi fédérale sur la
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP)6)
+et dans la mesure prévue par le Conseil fédéral;
+c)27)
+les primes et les cotisations versées en vertu de la réglementation
+sur les allocations pour perte de gain, des dispositions sur
+l'assurance-chômage et sur l'assurance en cas d'accidents
+obligatoire;
+27)70)76)
+d)
+les versements, les primes et les cotisations d'assurance de capitaux
+et d'assurance en cas de maladie et d'accidents qui ne tombent pas
+sous le coup de la lettre c, de même que les intérêts sur capitaux
+d'épargne jusqu'à concurrence de 5 200 francs* pour les
+contribuables mariés vivant en ménage commun et de la moitié de
+ce montant pour les autres contribuables; ces montants sont
+augmentés, pour les jeunes en formation, dès l'année qui suit leur
+18ème anniversaire, du même montant que celui déterminant pour les
+autres contribuables; de 760 francs* par enfant à charge et de 540
+francs* lorsque le contribuable ou l'un des conjoints vivant en
+ménage commun ne verse pas de cotisations selon les lettres a et b.
+17
+
+641.11
 
 b) Autres
 déductions
 
 Art. 32 1 Sont également déductibles :
-
-a)41)
-
-les montants, primes et cotisations légaux, statutaires, réglementaires
-ou contractuels versés dans le cadre de la prévoyance sociale et
-professionnelle (art. 21);
-b)
-les montants, primes et cotisations versés en vue d'acquérir des droits
-contractuels dans une institution reconnue de prévoyance individuelle
-liée au sens de l'article 82 de la loi fédérale sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP)6) et dans la
-mesure prévue par le Conseil fédéral;
-c)27) les primes et les cotisations versées en vertu de la réglementation sur
-les allocations pour perte de gain, des dispositions sur l'assurancechômage et sur l'assurance en cas d'accidents obligatoire;
-d)27)70) les versements, les primes et les cotisations d'assurance de capitaux
-et d'assurance en cas de maladie et d'accidents qui ne tombent pas
-sous le coup de la lettre c, de même que les intérêts sur capitaux
-d'épargne jusqu'à concurrence de 5 200 francs* pour les contribuables
-mariés vivant en ménage commun et de la moitié de ce montant pour
-les autres contribuables; ces montants sont augmentés de 1 300
-francs* pour les jeunes en formation, de 760 francs* par enfant à
-charge et de 540 francs* lorsque le contribuable ou l'un des conjoints
-vivant en ménage commun ne verse pas de cotisations selon les
-lettres a et b.
-
 a)27)52)
 
 b)27)
 c)27)
+
+d)27)41)70)76)
+
+e)23)41)70)
+
+f)43)
+
+g)69)
 
 les intérêts passifs privés échus à concurrence du rendement
 imposable de la fortune au sens des articles 18, 18a et 19,
@@ -1048,60 +1073,52 @@ la pension alimentaire versée au conjoint divorcé, séparé
 judiciairement ou de fait, ainsi que les contributions d'entretien
 versées à l'un des parents pour les enfants sur lesquels il exerce
 l'autorité parentale;
-
-17
-
-641.11
-d)27)41)70) les dons en espèces et sous forme d’autres valeurs patrimoniales
-en faveur de personnes morales dont le siège est en Suisse et qui
-sont exonérées de l’impôt en raison de leurs buts de service public
-ou d’utilité publique (art. 69, al. 1, lettre h), ou en faveur de la
-Confédération, des cantons, des communes et de leurs
+les dons en espèces et sous forme d’autres valeurs patrimoniales
+en faveur de personnes morales dont le siège est en Suisse et
+qui sont exonérées de l’impôt en raison de leurs buts de service
+public ou d’utilité publique (art. 69, al. 1, lettre h), ou en faveur de
+la Confédération, des cantons, des communes et de leurs
 établissements, ainsi que des Eglises reconnues et de leurs
-paroisses (art. 69, al. 1, lettres a, b, c, d, e), de même que les
-cotisations et les versements en faveur d'un parti politique qui
-remplit l'une des conditions suivantes :
-être inscrit au registre des partis conformément à l'article 76a de la
-loi fédérale du 17 décembre 1976 sur les droits politiques72);
-être représenté au Parlement cantonal;
-avoir obtenu au moins 3 % des voix lors des dernières élections
-au Parlement cantonal;
-
-e)23)41)70)
-
-f)43)
-
-g)69)
-
-à concurrence de 10 % du revenu net; le Département des Finances
-peut autoriser une déduction plus élevée lorsque les libéralités en
-cause sont destinées à l'Etat et à ses établissements, aux
-communes, aux Eglises reconnues et à leurs paroisses ou à des
-institutions soutenues dans une mesure essentielle par l'Etat ou les
-communes; le Gouvernement édicte les prescriptions d’application
-nécessaires;
-les frais provoqués par la maladie ou les accidents du contribuable
-ou d’une personne à l’entretien de laquelle il subvient, lorsque le
-contribuable supporte lui-même ces frais, pour la part qui excède
-5 % du revenu net (art. 33); les frais d'aide à la procréation sont
-assimilés à des frais de maladie et déductibles dans la même
-mesure;
+paroisses (art. 69, al. 1, lettres a, b, c, d, e), à concurrence de
+10 % du revenu net; le Département des Finances peut autoriser
+une déduction plus élevée lorsque les libéralités en cause sont
+destinées à l'Etat et à ses établissements, aux communes, aux
+Eglises reconnues et à leurs paroisses ou à des institutions
+soutenues dans une mesure essentielle par l'Etat ou les
+communes; le Gouvernement édicte les prescriptions
+d’application nécessaires;
+les frais provoqués par la maladie ou les accidents du
+contribuable ou d’une personne à l’entretien de laquelle il
+subvient, lorsque le contribuable supporte lui-même ces frais,
+pour la part qui excède 5 % du revenu net (art. 33); les frais
+d'aide à la procréation sont assimilés à des frais de maladie et
+déductibles dans la même mesure;
 les frais liés au handicap du contribuable ou d’une personne à
 l’entretien de laquelle il subvient, lorsque le contribuable ou cette
-personne est handicapé au sens de la loi fédérale sur l’élimination
-des inégalités frappant les personnes handicapées (Loi sur l'égalité
-pour les handicapés)44) et que le contribuable supporte lui-même
-les frais;
+personne est handicapé au sens de la loi fédérale sur
+l’élimination des inégalités frappant les personnes handicapées
+(Loi sur l'égalité pour les handicapés)44) et que le contribuable
+supporte lui-même les frais;
 les frais engendrés par la garde confiée à une tierce personne,
-jusqu'à 3 200 francs* au maximum pour chaque enfant de moins de
-14 ans qui vit dans le ménage du contribuable assurant son
-entretien, si les frais de garde documentés ont un lien de causalité
-direct avec l'activité lucrative, la formation ou l'incapacité de gain du
-contribuable.
+jusqu'à 3 200 francs* au maximum pour chaque enfant de moins
+de 14 ans qui vit dans le ménage du contribuable assurant son
+entretien, si les frais de garde documentés ont un lien de
+causalité direct avec l'activité lucrative, la formation ou
+l'incapacité de gain du contribuable;
 
 18
 
 641.11
+h)77)
+
+les cotisations et les versements, jusqu'à concurrence d'un
+montant de 10 000 francs*, en faveur d'un parti politique qui
+remplit l'une des conditions suivantes :
+être inscrit au registre des partis conformément à l'article 76a de
+la loi fédérale du 17 décembre 1976 sur les droits politiques72);
+être représenté au Parlement cantonal;
+avoir obtenu au moins 3 % des voix lors des dernières élections
+au Parlement cantonal.
 
 2
 
@@ -1125,20 +1142,24 @@ Déductions
 personnelles
 
 Art. 34 1 Les déductions personnelles suivantes sont octroyées :
+a)
+b)27)70)
+c)70)
+d)36)52)70)
+
+dbis)
+e)27)70)
+
 …24)
 1 700 francs* pour les personnes veuves, divorcées ou séparées
 qui tiennent ménage indépendant sans enfant à charge;
 3 800 francs* pour les contribuables qui font un apprentissage ou
-c)70)
 des études à titre principal;
-d)36)52)70) 5 300 francs* pour chaque enfant jusqu'à 18 ans révolus ou qui fait
+5 300 francs* pour chaque enfant jusqu'à 18 ans révolus ou qui fait
 un apprentissage ou des études, à l'entretien duquel le contribuable
 pourvoit dans une mesure prépondérante; ce montant est porté à
 6 000 francs* par enfant à partir de trois enfants à charge;
-bis)
-d
 …71)
-e)27)70)
 un supplément de 10 000 francs* au maximum pour chaque enfant
 qui est instruit hors du domicile familial et prend chambre et
 pension à l'extérieur; le supplément est de 2 900 francs* au
@@ -1148,20 +1169,26 @@ frais de déplacement, pour autant que l'ensemble des frais
 d'instruction s'élèvent à 1 000 francs* au moins et que le revenu
 annuel net de l'enfant, bourse comprise, ne dépasse pas 18 000
 francs;
-f)27)70) 2 300 francs* pour les contributions à l'entretien d'une personne
+
+19
+
+641.11
+f)27)70)
+
+g)27)70)
+
+h)28)70)
+
+i)75)
+
+2 300 francs* pour les contributions à l'entretien d'une personne
 nécessiteuse, partiellement ou totalement incapable d'exercer une
 activité lucrative, à condition que l'aide du contribuable atteigne au
 moins le montant de la déduction; cette déduction n'est accordée ni
 aux enfants pour lesquels la déduction mentionnée sous lettre d est
 accordée ni au conjoint qui donne droit à la déduction mentionnée
 sous lettre g;
-a)
-b)27)70)
-
-19
-
-641.11
-g)27)70) 8 300 francs* lorsque le contribuable ou son conjoint est infirme ou a
+8 300 francs* lorsque le contribuable ou son conjoint est infirme ou a
 atteint l'âge donnant droit au versement d'une rente simple de
 l'assurance-vieillesse, pour autant que le revenu net diminué des
 autres déductions n'excède pas 34 700 francs* pour les contribuables
@@ -1170,8 +1197,6 @@ cette déduction est portée à 9 600 francs* quand les deux époux sont
 infirmes ou ont atteint l'âge donnant droit à la rente précitée; elle se
 réduit de 1 200 francs* par tranche de 1 200 francs* dépassant les
 limites de revenu fixées;
-28)70)
-h)
 2 500 francs* aux personnes veuves, divorcées, séparées ou
 célibataires qui exercent une activité lucrative et tiennent ménage
 indépendant avec leurs enfants à charge; en cas d'exercice commun
@@ -1180,7 +1205,9 @@ d'entretien ne soit versée en faveur des enfants à charge, la
 déduction est accordée au parent qui bénéficie du tarif de l'article 35,
 alinéa 1; le Gouvernement peut, par ordonnance, modifier cette
 disposition si cela lui permet d'harmoniser la pratique à celle des
-autres cantons.
+autres cantons;
+3 500 francs* pour les époux qui vivent en ménage commun.
+
 2
 
 Les conditions déterminantes sont celles qui existent à la fin de la période
@@ -1202,6 +1229,11 @@ des autres cantons.27)70)
 En cas d'assujettissement partiel, les déductions personnelles ne sont
 accordées que proportionnellement à la part des éléments imposables dans le
 Canton.
+
+20
+
+641.11
+
 SECTION 4 : Calcul de l'impôt
 Taux unitaires
 
@@ -1210,10 +1242,6 @@ les contribuables mariés vivant en ménage commun et les personnes veuves,
 divorcées, séparées ou célibataires qui tiennent seules ménage indépendant
 avec des enfants à charge ou des personnes nécessiteuses dont ils assument
 pour l'essentiel l'entretien sont :
-
-20
-
-641.11
 0%
 0,95 %
 2,45%
@@ -4940,9 +4968,11 @@ pas subordonnée à une facturation.28)
 
 Sont échus dès la notification de la décision :
 
-a) les impôts fixés selon les articles 12, 37 et 37a;27)
-b) l'impôt sur les gains immobiliers;
-c) les rappels d'impôt et les amendes fiscales.
+a)27) les impôts fixés selon les articles 12, 37 et 37a;
+b)
+l'impôt sur les gains immobiliers;
+c)
+les rappels d'impôt et les amendes fiscales.
 4
 
 L'impôt est en outre échu :
@@ -6293,6 +6323,13 @@ Introduit(e) par l'article 7, alinéa 2, de la loi du 21 novembre 2012 concernan
 entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
 74)
 RSJU 901.6
+75)
+Introduite par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er janvier 2014
+76)
+Nouvelle teneur selon le ch. I de la loi du 27 novembre 2013, en vigueur depuis le
+1er janvier 2014
+77)
+Introduite par le ch. I de la loi du 27 novembre 2013, en vigueur depuis le 1er janvier 2014
 
 104
 
