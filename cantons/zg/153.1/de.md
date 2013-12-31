@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.1/versions/738/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.1/versions/1281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Staatsverwaltung
 
 (Organisationsgesetz)
 
-Vom 29. Oktober 1998 (Stand 1. September 2011)
+Vom 29. Oktober 1998 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -58,6 +58,8 @@ beschliesst:
 <sup>5</sup> Der Regierungsrat bestimmt durch Verordnung die Zuweisung der Ämter zu den einzelnen Direktionen.
 
 <sup>6</sup> Die Direktionssekretariate werden jeweils von einer Generalsekretärin oder einem Generalsekretär geleitet. Diese erfüllen primär Stabs-, Planungs-, Koordinations- und Beratungsfunktionen. \*
+
+<sup>7</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher orientiert die Generalsekretärin bzw. den Generalsekretär laufend über die wichtigsten Geschäfte der Direktion. Bei Ausfall der Direktionsvorsteherin oder des Direktionsvorstehers ist die Generalsekretärin bzw. der Generalsekretär verpflichtet, dem stellvertretenden Mitglied des Regierungsrats unverzüglich die nötigen Informationen weiterzugeben. \*
 
 ###### § 4 Staatskanzlei
 
@@ -158,6 +160,7 @@ GS 26, 239
 | 06.05.2010 | 01.09.2011 | § 7 Abs. 5 | eingefügt | GS 30, 735 |
 | 06.05.2010 | 01.09.2011 | § 7 Abs. 6 | eingefügt | GS 30, 735 |
 | 06.05.2010 | 01.09.2011 | § 7 Abs. 7 | eingefügt | GS 30, 735 |
+| 26.09.2013 | 01.01.2014 | § 3 Abs. 7 | eingefügt | GS 2013/078 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -165,6 +168,7 @@ GS 26, 239
 |---|---|---|---|---|
 | Erlass | 29.10.1998 | 01.01.1999 | Erstfassung | GS 26, 239 |
 | § 3 Abs. 6 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
+| § 3 Abs. 7 | 26.09.2013 | 01.01.2014 | eingefügt | GS 2013/078 |
 | § 4 Abs. 1 | 26.08.2004 | 06.11.2004 | geändert | GS 28, 195 |
 | § 4<sup>bis</sup> | 24.09.2009 | 05.12.2009 | totalrevidiert | GS 30, 333 |
 | § 6 Abs. 2 | 26.08.2004 | 06.11.2004 | geändert | GS 28, 195 |
