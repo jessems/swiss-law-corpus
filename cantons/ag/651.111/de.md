@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/1718/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/1877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2013)
+Vom 11.09.2000 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -111,13 +111,7 @@ beschliesst:
 
 <sup>1</sup> Auf den Vergütungen an Mitglieder des Grossen Rates sowie an nebenamtliche Mitglieder von kantonalen, Bezirks- oder kommunalen Behörden und Kommissionen, die ihren Grund nicht in einer haupt- oder nebenberuflich ausgeübten Erwerbstätigkeit haben, wird der folgende pauschale Gewinnungskostenabzug gewährt: 20 % auf dem Total aller Einkünfte (ohne Spesen) und für alle Mandate zusammengerechnet, mindestens Fr. 2'400.–, höchstens Fr. 3'600.–. Es können nicht höhere Gewinnungskosten abgezogen werden als Einkünfte erzielt werden.
 
-###### § 16 5. Kinderbetreuungskosten (§§ 35 Abs. 1 lit. d und 36 Abs. 2 lit. e StG)
-
-<sup>1</sup> Als notwendige Berufskosten für die Drittbetreuung von im gleichen Haushalt lebenden Kindern, die das 16. Altersjahr noch nicht überschritten haben, können pro Kind 75 % der nachgewiesenen Kosten, maximal jedoch Fr. 6'000.– in Abzug gebracht werden. Der Maximalbetrag gilt für Verhältnisse mit Vollzeitpensen; bei Teilzeitpensen findet eine verhältnismässige Kürzung statt.
-
-<sup>2</sup> Die Drittbetreuung ist insbesondere dann notwendig, wenn eine allein erziehende Person einer Erwerbstätigkeit nachgeht oder wenn beide Elternteile zur gleichen Zeit einer Erwerbstätigkeit nachgehen. Sind beide Elternteile erwerbstätig, wird der Abzug auf dem Zweitverdienst gewährt; ein verbleibender Restbetrag kann vom übrigen Einkommen abgezogen werden.
-
-<sup>3</sup> Die betreuende Person muss das 16. Altersjahr vollendet haben.
+###### § 16 \* …
 
 ###### § 17 6. Mitgliederbeiträge an Berufsorganisationen (§ 35 Abs. 1 lit. f StG)
 
@@ -187,6 +181,16 @@ beschliesst:
 
 <sup>1</sup> Werden Lehrtöchter oder Lehrlinge in eidgenössisch anerkannten Berufen in privaten Haushalten ausgebildet, ist die Hälfte der effektiven Lohn- und Lohnnebenkosten abzugsfähig. Derselbe Abzug wird auch bei der Anlehre zur Haushaltmitarbeiterin oder zum Haushaltmitarbeiter gewährt.
 
+###### § 26a \* Kinderbetreuungskosten (§ 40 lit. n StG)
+
+<sup>1</sup> Lebenshaltungskosten gelten nicht als Kinderbetreuungskosten. Sie werden pauschal mit 25 % der nachgewiesenen Kosten berücksichtigt.
+
+<sup>2</sup> Kinderbetreuungskosten sind nur abzugsfähig bei einer tatsächlichen Verhinderung, die Kinder selbst zu betreuen. Bei Ehepaaren liegt eine solche vor, wenn beide Elternteile gleichzeitig einer Erwerbstätigkeit nachgehen beziehungsweise in Ausbildung stehen oder erwerbsunfähig sind. Dies gilt sinngemäss auch für unverheiratete Personen, die mit Kindern zusammen in einem Haushalt leben (Konkubinat).
+
+<sup>3</sup> Die betreuende Person muss das 16. Altersjahr vollendet haben.
+
+<sup>4</sup> Im Übrigen gelten die Ausführungsbestimmungen zur direkten Bundessteuer.
+
 ###### § 27 \* Kinderabzug (§ 42 Abs. 1 lit. a StG)
 
 <sup>1</sup> Die steuerpflichtige Person kommt für ein Kind zur Hauptsache auf, wenn sie mehr als die Hälfte des Unterhaltes bestreitet.
@@ -199,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Bei der Einkommenssteuer sind die Beträge der einfachen Kantonssteuer auf den nächsten Franken abzurunden.
 
-<sup>2</sup> Erfüllen bei gemeinsamer elterlicher Sorge, aber getrennter Steuerpflicht beide Elternteile die Voraussetzungen von § 43 Abs. 2 des Gesetzes, wird der Tarif B demjenigen Elternteil gewährt, bei dem sich das Kind überwiegend aufhält.
+<sup>2</sup> … \*
 
 ###### § 30 2. Liquidationsgewinne (§ 45 Abs. 1 lit. f StG) \*
 
@@ -238,6 +242,10 @@ beschliesst:
 ###### § 35 Steuerfreies Vermögen; Hausrat (§ 53 lit. a StG)
 
 <sup>1</sup> Motorfahrzeuge und Sammlungen aller Art gehören nicht zu dem von der Vermögenssteuer befreiten Hausrat.
+
+###### § 35a \* Höchstbelastung (§ 56 StG)
+
+<sup>1</sup> Die Herabsetzung erfolgt nach Rechtskraft der Veranlagung.
 
 ## 1.4. Zeitliche Grundlagen
 
@@ -297,6 +305,10 @@ beschliesst:
 
 <sup>2</sup> Erfolgt die Veräusserung der Wohnliegenschaft durch den einen und der Erwerb der Ersatzliegenschaft durch den anderen Eheteil, so gelten die veräussernde und die erwerbende Person als identisch und es kann, sofern die übrigen Voraussetzungen gegeben sind, die Ersatzbeschaffung beansprucht werden.
 
+###### § 44a \* Ersatzbeschaffung in einem anderen Kanton (§ 99a StG)
+
+<sup>1</sup> Die 5-Jahres-Frist beginnt mit dem Erwerb des ausserkantonalen Grundstücks. Massgebend ist das Datum der öffentlichen Beurkundung.
+
 ###### § 45 Anrechenbare Aufwendungen (§ 104 Abs. 1 lit. c StG)
 
 <sup>1</sup> Lediglich die unmittelbar durch den Erwerb und die Veräusserung des Grundstückes bedingten ausgewiesenen Kosten wie Auslagen für die Beurkundung und den Grundbucheintrag, die üblichen Mäklerprovisionen und Inserate sowie bei unentgeltlich erworbenen Liegenschaften die darauf bezahlten Erbschafts- und Schenkungssteuern zählen zu den anrechenbaren Aufwendungen. Nicht anrechenbar sind die eigenen Kaufs- bzw. Verkaufsbemühungen und die dabei anfallenden Unkosten der steuerpflichtigen Person.
@@ -331,11 +343,11 @@ beschliesst:
 
 <sup>2</sup> Als «andere Zuwendung» gelten auch eine Kapitalzahlung kraft versicherungsvertraglicher Begünstigung, soweit sie nicht der Einkommenssteuer unterliegt, sowie der unentgeltliche Wegfall einer Nutzniessung oder eines Wohnrechts durch vorzeitige Aufhebung. \*
 
-<sup>3</sup> Beim unentgeltlichen Wegfall einer Nutzniessung bestimmt sich der Steuersatz analog § 148 Abs. 2 des Gesetzes.
+<sup>3</sup> … \*
 
 ###### § 51 \* Steuerfreie Vermögensanfälle (§ 142 Abs. 3 StG)
 
-<sup>1</sup> Steuerfrei sind auch Vermögensanfälle, die an den Ehegatten oder die Ehegattin von Nachkommen, Stiefkindern und Pflegekindern (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) oder die vom Ehegatten oder von der Ehegattin eines Elternteils an Nachkommen, Stiefkinder und Pflegekinder (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) ausgerichtet werden. Diese Bestimmung gilt sinngemäss auch für eingetragene Partnerschaften.
+<sup>1</sup> Steuerfrei sind auch Vermögensanfälle, die an den Ehegatten oder die Ehegattin von Nachkommen, Stiefkindern und Pflegekindern (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) oder die vom Ehegatten oder von der Ehegattin eines Elternteils an Nachkommen, Stiefkinder und Pflegekinder (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) ausgerichtet werden. Diese Bestimmung gilt sinngemäss auch für eingetragene Partnerschaften sowie für Vermögensanfälle an Ehegatten von Stiefeltern und Pflegeeltern. \*
 
 ###### § 52 Gelegenheitsgeschenke (§ 142 Abs. 4 StG)
 
@@ -350,6 +362,12 @@ beschliesst:
 <sup>1</sup> Die von der verstorbenen Person geschuldeten Steuern können als Schulden vom Vermögensanfall abgezogen werden.
 
 <sup>2</sup> Die Teilungskosten sind in ihrer tatsächlichen Höhe abziehbar. Die Kosten von Erbschaftsprozessen stellen Erbgangskosten dar. Sind Kosten im Veranlagungszeitpunkt noch nicht bekannt, sind sie zu schätzen.
+
+###### § 54a \* Wohngemeinschaft (§ 147 Abs. 2 StG)
+
+<sup>1</sup> Bis zum Zeitpunkt des Vermögensanfalls muss die Wohngemeinschaft ununterbrochen angedauert haben.
+
+<sup>2</sup> Als gleicher Wohnsitz im Sinne von § 147 Abs. 2 des Gesetzes gilt der gemeinsame Haushalt an gleicher Adresse am gleichen steuerlichen Wohnsitz.
 
 ###### § 55 Mitwirkungspflichten der Gemeinderäte und Gerichte (§§ 150 Abs. 1 und 171 Abs. 4 StG)
 
@@ -516,19 +534,47 @@ beschliesst:
 
 <sup>2</sup> Per 31. Dezember jeden Steuerjahres erhalten die Gemeinden eine Schlussabrechnung über den Bezug der sie betreffenden Steuern von juristischen Personen.
 
-###### § 77 Verfalltag, Verfallsanzeige, Mahnung und Betreibung (§§ 223 und 225 StG)
+###### § 77 Fälligkeit, Verfallsanzeige (§ 223 StG) \*
 
-<sup>1</sup> Die Zahlungsfristen gemäss § 223 Abs. 1 und 2 des Gesetzes gelten für Steuern, die 2 Monate vor Verfalltag in Rechnung gestellt wurden; in den übrigen Fällen gilt die Zahlungsfrist gemäss § 223 Abs. 3 des Gesetzes.
+<sup>1</sup> Die Zahlungsfrist gemäss § 223 Abs. 1 des Gesetzes gilt für Steuern, die 2 Monate vor Verfalltag in Rechnung gestellt wurden; in den übrigen Fällen gilt die Zahlungsfrist gemäss § 223 Abs. 2 des Gesetzes. \*
 
 <sup>2</sup> Im September des Steuerjahres hat die Bezugsstelle diejenigen Steuerpflichtigen, welche die periodisch geschuldeten Einkommens- und Vermögenssteuern nicht bezahlt haben, auf den Verfalltag und die Folgen verspäteter Zahlung aufmerksam zu machen. \*
 
-<sup>3</sup> Werden die Steuern bis zum Verfalltag nicht bezahlt, so sind die säumigen Steuerpflichtigen zu mahnen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte sowie für provisorische Steuern sofort Betreibung einzuleiten. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen. \*
+<sup>4</sup> … \*
 
-###### § 78 Provisorische Rechnung 1. Allgemeines (§ 225 StG)
+###### § 77a \* Mahnung und Betreibung (§§ 223 und 224 StG)
 
-<sup>1</sup> Die Höhe der provisorischen Rechnung ist in der Regel auf Grund der letzten rechtskräftigen Veranlagung und der wirtschaftlichen Entwicklung festzusetzen.
+<sup>1</sup> Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen.
+
+<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte sowie für provisorische Steuern sofort Betreibung einzuleiten. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen.
+
+###### § 77b \* Vorauszahlungen, zu viel bezahlte Steuern und Zahlungsdatum (§§ 223a und 224a StG)
+
+<sup>1</sup> Vorauszahlungen sind Zahlungen, die bis zur Fälligkeit geleistet werden und den Betrag der definitiven Rechnung nicht übersteigen.
+
+<sup>2</sup> Zu viel bezahlte Steuern sind Zahlungen, soweit sie den Betrag der definitiven Rechnung übersteigen.
+
+<sup>3</sup> Als Zahlungsdatum gilt der Zahlungseingang der Steuern.
+
+###### § 77c \* Vergütungszinsen (§ 223a StG)
+
+<sup>1</sup> Bei den periodisch geschuldeten Einkommens- und Vermögenssteuern werden die Vergütungszinsen per 31. Oktober des Steuerjahres dem Steuerkonto gutgeschrieben. Später anfallende Vergütungszinsen werden mit der definitiven Rechnung gutgeschrieben.
+
+<sup>2</sup> Bei allen übrigen Steuern gemäss § 78 Abs. 5 werden Vergütungszinsen mit der definitiven Rechnung gutgeschrieben.
+
+<sup>3</sup> Vergütungszinsen für Vorauszahlungen bleiben steuerfrei.
+
+###### § 77d \* Ausgleichszinsen (§ 224a StG)
+
+<sup>1</sup> Ausgleichszinsen zugunsten der steuerpflichtigen Person werden auf den allgemeinen Fälligkeitstermin gutgeschrieben. Später anfallende Ausgleichszinsen werden mit der definitiven Rechnung gutgeschrieben oder belastet.
+
+<sup>2</sup> Ausgleichszinsen berechnen sich unabhängig von der Höhe der provisorischen Rechnung.
+
+###### § 78 Provisorische Rechnung 1. Allgemeines (§§ 223b und 224b StG) \*
+
+<sup>1</sup> … \*
 
 <sup>2</sup> Eine provisorische Rechnung kann abgeändert werden, wenn anzunehmen ist, dass sie wesentlich vom definitiven Steuerbetrag abweicht.
 
@@ -536,21 +582,15 @@ beschliesst:
 
 <sup>4</sup> Bei Wohnortswechsel innerhalb des Kantons werden zu viel bezahlte Steuern zurückerstattet oder an die neue Wohnortgemeinde weitergeleitet, sofern in der Wegzugsgemeinde sämtliche Steuerausstände beglichen sind und die Anmeldung am neuen Wohnort erfolgt ist.
 
-<sup>5</sup> Als übrige Steuern im Sinne von § 225 Abs. 1 des Gesetzes gelten die Grundstückgewinnsteuern, die Erbschafts- und Schenkungssteuern und die Jahressteuern gemäss § 45 des Gesetzes.
+<sup>5</sup> Als übrige Steuern im Sinne von § 223b Abs. 1 des Gesetzes gelten die Grundstückgewinnsteuern, die Erbschafts- und Schenkungssteuern und die Jahressteuern gemäss § 45 des Gesetzes. \*
 
-###### § 79 2. Verfügung über die provisorische Rechnung (§ 225 Abs. 3 und 4 StG)
+###### § 79 2. Verfügung über die provisorische Rechnung (§§ 223b Abs. 3 und 224b Abs. 3 StG) \*
 
 <sup>1</sup> Bei der Festlegung der Höhe der provisorischen Rechnung ist die Steuerbehörde nicht an eine frühere provisorische Rechnung gebunden.
 
 <sup>2</sup> Zuständig für die Behandlung von Einsprachen gegen Verfügungen über provisorische Rechnungen sind für die periodisch geschuldeten Einkommens- und Vermögenssteuern die Veranlagungsbehörde der Gemeinde und für die periodisch geschuldeten Gewinn- und Kapitalsteuern das Kantonale Steueramt. \*
 
-###### § 80 Zinsen und Skonto (§ 224 StG)
-
-<sup>1</sup> Als Zahlungsdatum gilt der Zahlungseingang der Steuern. Ab diesem Zeitpunkt wird der Vergütungszins auch erstattet, wenn auf Grund einer provisorischen Rechnung zu viel Steuern bezahlt worden sind, oder wenn sie gestützt auf einen Revisionsentscheid zurückerstattet werden.
-
-<sup>2</sup> Auf periodisch geschuldeten Einkommens- und Vermögenssteuern, die bis zum 30. April des Steuerjahres bezahlt werden, wird für die Zeit bis zum Verfalltag ein Skonto gewährt.
-
-<sup>3</sup> Auf periodisch geschuldeten Gewinn- und Kapitalsteuern, die bis 60 Tage vor der Fälligkeit bezahlt werden, wird für die Dauer der Vorauszahlung ein Skonto pro rata temporis gewährt.
+###### § 80 \* …
 
 ###### § 81 Zurechnung bei Scheidung oder Trennung (§ 228 StG)
 
@@ -709,10 +749,13 @@ Pfirter
 | 21.11.2012 | 01.01.2013 | § 7 | Titel geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 11a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 16 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 19 Abs. 3 | geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 24 Abs. 2 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 24 Abs. 3 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 24 Abs. 4 | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 26a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 29 Abs. 2 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 30 | Titel geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 30 Abs. 1 | geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 30 Abs. 1<sup>bis</sup> | aufgehoben | 2012/7-37 |
@@ -723,11 +766,29 @@ Pfirter
 | 21.11.2012 | 01.01.2013 | § 32 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 34 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 35a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 44a | eingefügt | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 50 Abs. 2 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 50 Abs. 3 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 51 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 54a | eingefügt | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 59 | Titel geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 59 Abs. 3 | eingefügt | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 66a | eingefügt | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 68 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77 Abs. 1 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77 Abs. 3 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77 Abs. 4 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77a | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77b | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77c | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 77d | eingefügt | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 78 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 78 Abs. 1 | aufgehoben | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 78 Abs. 5 | geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 79 | Titel geändert | 2012/7-37 |
+| 21.11.2012 | 01.01.2014 | § 80 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 84 | Titel geändert | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 84 Abs. 1 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 84 Abs. 2 | aufgehoben | 2012/7-37 |
@@ -748,6 +809,7 @@ Pfirter
 | § 7 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 7 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 11a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 16 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 18 | 30.05.2012 | 01.01.2013 | Titel geändert | 2012/6-07 |
 | § 18 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 18 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
@@ -755,7 +817,9 @@ Pfirter
 | § 24 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 24 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 24 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 26a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 27 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
+| § 29 Abs. 2 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 30 | 20.12.2006 | 01.01.2007 | Titel geändert | 2007 S. 5 |
 | § 30 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 30 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
@@ -772,10 +836,15 @@ Pfirter
 | § 32 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 33 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
 | § 34 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 35a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 39 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
 | § 42 | 20.12.2006 | 01.01.2007 | aufgehoben | 2007 S. 5 |
+| § 44a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 50 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 50 Abs. 3 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 51 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
+| § 51 Abs. 1 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
+| § 54a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 59 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 59 Abs. 3 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 61 Abs. 4 | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
@@ -783,9 +852,22 @@ Pfirter
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 77 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
+| § 77 Abs. 1 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
 | § 77 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 77 Abs. 3 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 77 Abs. 4 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 77 Abs. 4 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
+| § 77a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 77b | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 77c | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 77d | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 78 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
+| § 78 Abs. 1 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
+| § 78 Abs. 5 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
+| § 79 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
 | § 79 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
+| § 80 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 84 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 84 Abs. 1 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 84 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
