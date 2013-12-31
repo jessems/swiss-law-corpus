@@ -1,351 +1,214 @@
 ---
 jurisdiction: "JU"
 number: "413.329.1"
-title: "Arrêté portant adhésion de la République et Canton du Jura à l'accord intercantonal sur les écoles supérieures spécialisées(AESS)"
+title: "Arrêté portant adhésion de la République et Canton du Jura à l'accord intercantonal sur les contributions dans le domaine des écoles supérieures (AES)"
 lang: "fr"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/45780/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/45782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8548"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-413.329.1
+Arrêté portant adhésion de la République et Canton du Jura à l'accord intercantonal sur les contributions dans le domaine des écoles supérieures (AES)
 
-Arrêté
-portant adhésion de la République et Canton du Jura à
-l'accord intercantonal sur les écoles supérieures spécialisées
-(AESS)
-du 28 mai 2003
+du 23 avril 2014
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 37, 78, lettres b et c, et 84, lettre b, de la Constitution
-cantonale1),
-vu l'article premier, alinéa 1, de la loi du 20 décembre 1979 sur l'approbation
-des traités, concordats et autres conventions2),
+
+vu les articles 37, 78, lettres b et c, et 84, lettre b, de la Constitution cantonale[^1],
+
+vu l'article premier, alinéa 1, de la loi du 20 décembre 1979 sur l'approbation des traités, concordats et autres conventions[^2],
+
 arrête :
 
-Article premier La République et Canton du Jura adhère à l'accord
-intercantonal du 27 août 1998 sur les écoles supérieures spécialisées
-(AESS).
-Art. 2 Le présent arrêté est soumis au référendum facultatif.
-Art. 3 Le Gouvernement fixe l'entrée en vigueur3) du présent arrêté.
-Delémont, le 28 mai 2003
-
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Madeleine Amgwerd
-Le vice-chancelier : Jean-Claude Montavon
-
-1
-
-413.329.1
-
-Annexe
-Accord intercantonal sur les écoles supérieures spécialisées
-(AESS)
-du 27 août 1998
-
-I. Dispositions générales
-Objectifs,
-domaine
-d'application
-
-Article premier 1 L'accord règle dans le domaine des écoles supérieures
-spécialisées du degré tertiaire (à l'exclusion des universités et des hautes
-écoles spécialisées) :
-− l'accès auxdites écoles sur le plan intercantonal;
-− le statut des étudiantes et étudiants;
-− les contributions que les cantons de domicile des étudiantes et étudiants ont
-à verser aux instances responsables desdites écoles.
-2
-
-Les accords intercantonaux, qui règlent la coresponsabilité ou le
-cofinancement d'une ou plusieurs écoles supérieures spécialisées ou qui
-prévoient des contributions plus élevées que celles prévues dans le présent
-accord, priment ce dernier.
-
-Liste des écoles
-et des cantons
-débiteurs
-
-Art. 2 1 Les cantons signataires établissent une liste dans laquelle ils
-indiquent :
-a) les écoles ou filières dans lesquelles ils admettent, en leur qualité de
-cantons où ces écoles ont leur siège, les étudiantes et les étudiants
-d'autres cantons;
-b) les montants des contributions que devra leur verser le canton de domicile
-des étudiantes et étudiants issus d'autres cantons;
-c) les offres qu'ils ont retenues pour leurs ressortissants en tant que cantons
-de domicile d'étudiantes et étudiants.
-2
-
-Cette liste est dressée en annexe du présent accord.
-
-2
-
-413.329.1
-
-Canton de
-domicile
-
-Art. 3 Est réputé canton de domicile :
-a) le canton d'origine pour les étudiantes et étudiants de nationalité suisse
-dont les parents résident à l'étranger ou qui, orphelins de père et de mère,
-vivent à l'étranger; dans les cas où il y a plusieurs origines cantonales, la
-plus récente est prise en compte;
-b) le canton d'assignation pour les réfugiées ou réfugiés et les apatrides qui
-ont atteint l'âge de la majorité et qui sont orphelins de père et mère ou
-dont les parents résident à l'étranger; est réservée la lettre d;
-c) le canton dans lequel se trouve le domicile civil pour les étrangères et
-étrangers qui ont atteint l'âge de la majorité et qui sont orphelins de père et
-de mère ou dont les parents résident à l'étranger; est réservée la lettre d;
-d) le canton dans lequel les étudiantes et étudiants majeurs ont résidé en
-permanence pendant deux ans au moins et où ils ont exercé – sans être
-simultanément en formation – une activité lucrative qui leur a permis d'être
-financièrement indépendants; la gestion d'un ménage familial et
-l'accomplissement du service militaire sont également considérés comme
-activités lucratives;
-e) dans tous les autres cas, le canton dans lequel se trouve le domicile civil
-des parents ou le siège des autorités tutélaires compétentes en dernier
-lieu, lorsque l'étudiant ou l'étudiante commence ses études.
-II. Contributions
-
-Détermination du
-montant des
-contributions
-
-Art. 4 1 Les contributions sont versées par étudiant et par semestre. Elles
-sont valables pour les formations à plein temps (au moins 18 heures
-hebdomadaires par année) ou les formations à temps partiel.
-2
-
-Les cantons sièges fixent les montants des contributions percevables par
-établissement ou par filière.
-3
-
-Les principes suivants sont applicables :
-
-a) les montants des contributions sont fixés en fonction des frais de formation
-moyens. Sont déterminants à cet effet les frais d'exploitation, après
-déduction des taxes d'études individuelles, des frais d'infrastructure et des
-subventions fédérales, si la filière y a droit;
-b) les contributions sont fixées de sorte qu'elles couvrent trois quarts au
-maximum des frais de formation;
-c) les montants perçus auprès des étudiantes et étudiants issus d'autres
-cantons ne doivent pas être plus élevés que ceux versés par les
-étudiantes et étudiants domiciliés dans le canton siège.
-
-3
-
-413.329.1
-4
-
-Un groupe de travail mis en place par le Comité de la Conférence suisse des
-directeurs cantonaux de l'instruction publique (CDIP) et constitué de cinq
-membres procède sur demande à un examen du montant des contributions et
-émet une recommandation. Sur demande du groupe de travail, les cantons
-sièges sont tenus de justifier les montants des contributions. Les frais y
-afférents sont répartis entre les différentes parties.
-
-Modalités
-
-Art. 5 1 Les montants sont inscrits dans les listes conformément à l'article 2.
-2
-
-Ils sont valables pour une période de deux ans ou jusqu'à la fin de la période
-pour laquelle le montant est fixé (art. 16, al. 2).
-III. Etudiantes et étudiants
-
-Traitement des
-étudiantes et
-étudiants issus
-de cantons
-signataires
-
-Art. 6 Les cantons où les écoles ont leur siège ou les écoles elles-mêmes
-accordent aux étudiantes et étudiants pour lesquels la fréquentation d'une
-école supérieure spécialisée est soumise au présent accord les mêmes droits
-qu'à leurs propres étudiantes et étudiants.
-
-Traitement des
-étudiantes et
-étudiants issus
-de cantons non
-signataires
-
-Art. 7 1 Les étudiantes et étudiants ainsi que les candidates et candidats aux
-études issus de cantons qui n'ont pas adhéré au présent accord n'ont aucun
-droit à l'égalité de traitement. Ils n'ont accès à une filière d'études que dans la
-mesure où les étudiantes et étudiants des cantons signataires y ont été
-admis.
-2
-
-Les étudiantes et étudiants issus de cantons qui n'ont pas adhéré au présent
-accord doivent, en plus de leurs taxes d'études, s'acquitter d'un montant au
-moins équivalent aux contributions définies à l'article 4.
-
-Taxes
-individuelles
-
-Art. 8 1 Les écoles peuvent percevoir des taxes individuelles appropriées de
-la part de leurs étudiantes et étudiants.
-2
-
-Les taxes des étudiantes et étudiants qui effectuent la même formation et
-pour lesquels la fréquentation d'une école supérieure spécialisée est soumise
-au présent accord, y compris celles des étudiantes et étudiants issus du
-canton où l'établissement a son siège, doivent toutes être du même montant.
-
-4
-
-413.329.1
-
-IV. Exécution
-Procédure de
-paiement
-
-Art. 9 Le canton où l'établissement a son siège détermine pour chaque école
-le centre de paiement.
-
-Secrétariat et
-groupe de travail
-
-Art. 10 1 Le Secrétariat général de la Conférence suisse des directeurs
-cantonaux de l'instruction publique (CDIP) assume les fonctions de secrétariat
-de l'accord. Il doit s'acquitter notamment des tâches suivantes :
-− information des cantons partenaires;
-− coordination;
-− réglementation des questions relatives aux procédures.
-2
-
-La CDIP met en place un groupe de travail constitué de cinq membres qui
-fait office d'organe de consultation et qui est chargé de l'élaboration des
-recommandations conformément à l'article 4, alinéa 4. Ce groupe de travail
-est composé de quatre représentantes ou représentants des régions de la
-CDIP, à raison d'un représentant ou d'une représentante par région, ainsi que
-d'un représentant ou d'une représentante de la Conférence des directeurs
-cantonaux des finances (CDF).
-Détermination du
-nombre
-d'étudiantes et
-d'étudiants
-
-Art. 11 Au début du semestre, chaque école dresse à l'intention du canton
-débiteur une liste nominale des étudiantes et étudiants ventilés en fonction
-des filières d'études. Cette liste indique le canton de domicile de l'étudiant ou
-de l'étudiante établi conformément aux prescriptions de l'article 3 du présent
-accord et distingue les étudiantes et les étudiants qui font une formation à
-plein temps de ceux qui effectuent leurs études en cours d'emploi.
-
-Frais afférents à
-l'exécution de
-l'accord
-
-Art. 12 Les frais occasionnés au secrétariat par l'exécution du présent accord
-sont à la charge des cantons signataires et déterminés en fonction du nombre
-d'habitants. Ils leur sont facturés annuellement. S'il est nécessaire de
-procéder à des analyses extraordinaires qui ne concernent que certains
-cantons ou certaines écoles, les frais y relatifs peuvent être imputés aux
-cantons concernés.
-
-5
-
-413.329.1
-
-V. Voies de droit
-Instance
-d'arbitrage
-
-Art. 13 1 Une commission arbitrale est mise en place en vue de régler tous
-les problèmes litigieux qui pourraient surgir entre les cantons partenaires dans
-le cadre de l'application et de l'interprétation du présent accord.
-2
-
-Cette commission est composée de trois membres désignés par les parties.
-Si ces dernières n'arrivent pas à se mettre d'accord, le Comité de la CDIP se
-charge de désigner les membres de la commission.
-
-3
-
-Les dispositions du concordat sur l'arbitrage du 27 mars 19694) sont
-applicables.
-4
-
-La commission arbitrale tranche sans appel les litiges.
-
-VI. Dispositions transitoires et finales
-Adhésion
-
-Art. 14
-Les déclarations d'adhésion au présent accord doivent être
-communiquées au Secrétariat général de la CDIP. Par leur adhésion, les
-cantons s'engagent à fournir, sous la forme prescrite, les données
-nécessaires à l'application du présent accord.
-
-Entrée en
-vigueur
-
-Art. 15 1 Dès qu'il a reçu l'adhésion de quinze cantons au moins, le présent
-accord entre en vigueur, au plus tôt cependant au début de l'année scolaire
-1999/2000.
-2
-
-Au moment de l'entrée en vigueur du présent accord, l'accord interrégional
-sur la participation au financement des établissements de formation non
-universitaires au degré tertiaire du 17 septembre 1992 est abrogé par la
-décision des cantons ayant adhéré audit accord.
-
-Révision
-
-Art. 16 1 L'accord peut être révisé moyennant l'approbation de la majorité des
-deux tiers des cantons signataires.
-
-6
-
-413.329.1
-
-2
-
-Les annexes peuvent être modifiées tous les deux ans au début de l'année
-d'études, et ce, pour la première fois à partir du 1er août 2001. Les
-modifications sont prises en compte dans la mesure où elles parviennent au
-secrétariat avant la fin de l'année civile précédant l'année scolaire pour
-laquelle les modifications sont prévues. Toutes les modifications entrent en
-vigueur en même temps.
-Dénonciation
-
-Art. 17 Au 30 septembre de chaque année, l'accord peut être dénoncé par
-déclaration écrite adressée au secrétariat moyennant un préavis de deux ans.
-Une dénonciation de l'accord ne peut intervenir qu'après cinq ans d'adhésion.
-
-Maintien des
-obligations
-
-Art. 18 Lorsqu'un canton dénonce le présent accord ou lorsqu'il biffe une
-filière d'études figurant à l'annexe, les obligations qu'il avait dans le cadre de
-cet accord demeurent inchangées à l'égard des étudiantes et étudiants qui
-étaient inscrits dans une école supérieure spécialisée au moment de la
-dénonciation de l'accord. De même, le droit à l'égalité de traitement (art. 6)
-continue d'être valable.
-
-Principauté du
-Liechtenstein
-
-Art. 19 La principauté du Liechtenstein peut adhérer au présent accord sur la
-base de sa propre législation. Elle jouit alors des mêmes droits et doit
-s'acquitter des mêmes obligations que les cantons signataires.
-
-Décision de l'Assemblée plénière de la CDIP du 27 août 1998.
-
-1)
-2)
-3)
-4)
-
-RSJU 101
-RSJU 111.1
-er
-1 septembre 2003
-RS 279
-
-7
+###### Article premier
+
+La République et Canton du Jura adhère à l'accord intercantonal du 22 mars 2012 sur les contributions dans le domaine des écoles supérieures (AES).
+
+###### Art. 2
+
+L'arrêté du Parlement du 28 mai 2003 portant adhésion de la République et Canton du Jura à l'accord intercantonal sur les écoles supérieures spécialisées (AESS) est abrogé.
+
+###### Art. 3
+
+Le présent arrêté est soumis au référendum facultatif.
+
+###### Art. 4
+
+Le Gouvernement fixe l'entrée en vigueur[^3] du présent arrêté.
+
+Delémont, le 23 avril 2014
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Gabriel Willemin Le secrétaire : Jean-Baptiste Maître
+
+Annexe Accord intercantonal sur les contributions dans le domaine des écoles supérieures (AES)
+
+du 22 mars 2012
+
+# I. Dispositions générales
+
+*But*
+
+Article premier 1 L'accord règle l'accès intercantonal aux filières de formation proposées par les écoles supérieures et reconnues en vertu de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (ci-après : LFPr)[^4] ainsi que le montant des contributions que les cantons de domicile des étudiantes et étudiants doivent verser aux instances responsables desdites filières.
+
+<sup>2</sup> Il favorise ainsi la répartition des charges entre les cantons, la coordination des offres de formation et la libre-circulation des étudiantes et étudiants; il apporte à ces derniers un allègement financier.
+
+*Champ d'application*
+
+Art. 2 1 L'accord s'applique aux filières de formation des écoles supérieures conformément à l'article 29 LFPr[^4].
+
+2 Les études postdiplômes ne sont pas régies par le présent accord.
+
+<sup>3</sup> Deux cantons ou plus peuvent adopter des dispositions financières qui divergent de celles du présent accord.
+
+# II. Droit aux contributions
+
+*Filières de formation donnant droit à des contributions*
+
+Art. 3 1 Les filières donnent droit à des contributions lorsque les conditions suivantes sont réunies :
+
+- a) la filière est reconnue par l'office fédéral compétent;
+- b) le canton siège a conclu, avec le prestataire de formation, une convention de prestations établissant notamment que la transparence des coûts y soit visible, et
+- c) la filière figure sur une liste transmise au secrétariat par le canton siège conformément à l'article 4.
+
+<sup>2</sup> Pour les filières mentionnées à l'article 7, la conférence des directeurs cantonaux compétente doit introduire une demande motivée.
+
+<sup>3</sup> Les éventuels bénéfices enregistrés par les institutions proposant des filières de formation doivent être utilisés soit pour une réduction des taxes de cours, soit pour le développement de la filière.
+
+###### Art. 4 Liste des filières de formation donnant droit à des contributions
+
+<sup>1</sup> Les cantons sièges fournissent au secrétariat la liste des filières de formation qu'ils entendent faire entrer dans le champ d'application de l'accord, en apportant la preuve qu'elles sont conformes aux conditions énoncées à l'article 3 et en précisant le taux de contribution applicable conformément aux articles 6 ou 7.
+
+<sup>2</sup> Le secrétariat tient une liste des filières qui donnent droit au versement de contributions. Cette liste est mise à jour au début de chaque année d'études.
+
+# III. Contributions
+
+###### Art. 5 Canton débiteur
+
+<sup>1</sup> Pour les contributions versées au titre des articles 3, 6 et 7 de l'accord, le canton débiteur est le canton de domicile au début de la formation.
+
+<sup>2</sup> Est réputé canton de domicile le dernier canton dans lequel les étudiantes et étudiants majeurs avant le début de la formation ont résidé en permanence pendant deux ans au moins et où ils ont exercé – sans être simultanément en formation – une activité lucrative qui leur a permis d'être indépendants; la gestion d'un ménage familial et l'accomplissement du service militaire ou civil sont également considérés comme activités lucratives.
+
+<sup>3</sup> Pour les étudiantes et étudiants qui ne satisfont pas aux conditions énoncées à l'alinéa 2, est réputé canton de domicile :
+
+- a) le canton d'origine pour les étudiantes et étudiants de nationalité suisse dont les parents résident à l'étranger ou qui, orphelins de père et de mère, vivent à l'étranger; s'il y a plus d'un canton d'origine, celui de la citoyenneté la plus récente;
+- b) le canton d'assignation pour les réfugiées ou réfugiés et les apatrides ayant atteint l'âge de la majorité et qui sont orphelins de père et mère ou dont les parents résident à l'étranger;
+- c) le canton dans lequel se trouve le domicile civil pour les étudiantes et étudiants de nationalité étrangère ayant atteint l'âge de la majorité et qui sont orphelins de père et de mère ou dont les parents résident à l'étranger;
+- d) dans tous les autres cas, le canton dans lequel se trouve, au début de la formation, le domicile civil des parents ou le siège des autorités tutélaires compétentes en dernier lieu.
+
+###### Art. 6 Montant des contributions
+
+<sup>1</sup> Les contributions sont fixées sous forme de forfaits semestriels par étudiante ou étudiant, en distinguant pour chaque filière entre formation à plein temps et formation à temps partiel.
+
+<sup>2</sup> Les principes suivants s'appliquent lors de l'établissement du montant des contributions forfaitaires prévues à l'alinéa 1 :
+
+- a) calcul du coût moyen pondéré (coût brut) par filière de formation et par étudiante ou étudiant au prorata de la durée de la formation (nombre de semestres), du nombre de périodes d'enseignement comptabilisables et de la taille moyenne des classes, la Conférence des cantons signataires déterminant le nombre maximal de périodes d'enseignement comptabilisables et la taille de référence minimale d'une classe;
+- b) les contributions couvrent 50 % du coût moyen calculé conformément à la lettre a.
+
+###### Art. 7 Montant des contributions pour les filières présentant un intérêt public majeur
+
+<sup>1</sup> Dans les domaines de la santé, du social ainsi que de l'agriculture et de l'économie forestière, la conférence des directeurs cantonaux compétente peut demander à la Conférence des cantons signataires que les contributions pour certaines filières correspondent à un taux de couverture de 90 % au maximum du coût standard moyen par étudiante ou étudiant et par semestre. La conférence des directeurs cantonaux compétente doit alors apporter la preuve que la filière de formation en question présente un intérêt public majeur, notamment en vue de remplir un mandat légal.
+
+<sup>2</sup> L'intérêt public majeur justifiant des contributions plus élevées selon l'alinéa 1 est réexaminé périodiquement, au minimum tous les cinq ans, par la conférence des directeurs cantonaux compétente pour le compte de la Conférence des cantons signataires. Si l'existence d'une filière ne présente plus un intérêt public majeur, les contributions prévues à l'article 6 s'appliquent.
+
+###### Art. 8 Versement des contributions
+
+<sup>1</sup> Les contributions sont versées au prestataire de la formation chaque semestre par filière et par étudiante ou étudiant.
+
+<sup>2</sup> Le canton siège du prestataire de la formation ou, le cas échéant, le canton responsable et les cantons coresponsables participant au financement de cette dernière doivent verser, pour leurs propres étudiantes ou étudiants, des contributions au moins équivalentes à celles prévues par le présent accord.
+
+###### Art. 9 Taxe de cours
+
+<sup>1</sup> Les prestataires de formation peuvent prélever des taxes de cours équitables.
+
+<sup>2</sup> La Conférence des cantons signataires peut fixer les montants minima et maxima percevables par filière de formation. Si les taxes de cours dépassent le plafond fixé, le montant des contributions à verser pour la filière concernée est diminué en conséquence.
+
+# IV. Etudiantes et étudiants
+
+###### Art. 10 Etudiantes et étudiants issus de cantons signataires
+
+Les cantons et les écoles situées sur leur territoire accordent aux étudiantes et étudiants fréquentant une filière de formation qui entre dans le champ d'application du présent accord les mêmes droits qu'à leurs propres étudiantes et étudiants en ce qui concerne l'accès à la formation.
+
+###### Art. 11 Etudiantes et étudiants issus de cantons non signataires
+
+<sup>1</sup> Les étudiantes et étudiants ainsi que les candidates et candidats aux études issus de cantons qui n'ont pas adhéré au présent accord ne peuvent prétendre à une l'égalité de traitement. Ils ne peuvent être admis dans une filière que dans la mesure où les étudiantes et étudiants des cantons signataires ont pu obtenir une place de formation.
+
+<sup>2</sup> Les étudiantes et étudiants issus de cantons qui n'ont pas adhéré au présent accord doivent, en plus de leurs taxes d'études, s'acquitter d'un montant au moins équivalent aux contributions prévues aux articles 6 et 7.
+
+# V. Exécution
+
+###### Art. 12 Conférence des cantons signataires
+
+<sup>1</sup> La Conférence des cantons signataires se compose des directrices et directeurs de l'instruction publique des cantons qui ont adhéré à l'accord.
+
+<sup>2</sup> Elle prend en dernier recours toutes les décisions relatives à l'accord. Elle a notamment compétence pour :
+
+- a) fixer le montant des contributions selon les principes définis aux articles 6 et 7;
+- b) fixer le nombre maximal de périodes d'enseignement comptabilisables et la taille de référence minimale d'une classe conformément à l'article 6, alinéa 2, lettre a;
+- c) fixer les montants minima et maxima des taxes de cours par filière conformément à l'article 9; et
+- d) approuver le rapport du secrétariat AES.
+
+<sup>3</sup> Les décisions prises en vertu de l'article 2, lettres a à c, requièrent la majorité des deux tiers des membres de la Conférence.
+
+###### Art. 13 Secrétariat
+
+<sup>1</sup> Le Secrétariat général de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) assume les fonctions de secrétariat de l'accord.
+
+<sup>2</sup> Il s'acquitte notamment des tâches suivantes :
+
+- a) tenir à jour la liste des formations donnant droit à des contributions;
+- b) relever le coût des filières de formation des écoles supérieures conformément à l'article 6;
+- c) préparer les dossiers qui seront soumis, pour décision, à la Conférence des cantons signataires;
+- d) élaborer ou vérifier des propositions en vue d'adapter les contributions;
+- e) assurer la coordination;
+- f) régler les questions de procédure, notamment définir les règles concernant la présentation des comptes, le paiement des contributions, les délais ainsi que les dates de référence; et
+- g) informer chaque année la Conférence des cantons signataires.
+
+<sup>3</sup> Les frais de secrétariat liés à l'exécution du présent accord sont à la charge des cantons signataires et répartis au prorata du nombre de leurs habitants. Ils leur sont facturés annuellement.
+
+###### Art. 14 Règlement des litiges
+
+<sup>1</sup> Le règlement des litiges qui pourraient survenir entre cantons signataires dans le cadre de l'application du présent accord intervient selon la procédure définie dans l'accord-cadre du 24 juin 2005 pour la collaboration intercantonale assortie d'une compensation des charges (accord-cadre, ACI)
+
+<sup>2</sup> Les litiges ne pouvant être réglés par cette voie sont tranchés par voie d'action auprès du Tribunal fédéral en application de l'article 120, alinéa 1, lettre b, de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral[^5].
+
+# VI. Dispositions finales
+
+###### Art. 15 Adhésion
+
+L'adhésion au présent accord est déclarée auprès du Comité de la Conférence suisse des directeurs cantonaux de l'instruction publique.
+
+###### Art. 16 Entrée en vigueur
+
+<sup>1</sup> Le Comité de la Conférence suisse des directeurs cantonaux de l'instruction publique met le présent accord en vigueur[^6] dès que celui-ci a reçu l'adhésion de dix cantons, au plus tôt au début de l'année d'études 2013/2014.
+
+<sup>2</sup> Lorsqu'un canton est responsable ou coresponsable d'une école ou institution proposant une filière donnée, il peut, durant une période transitoire de cinq ans à partir de l'entrée en vigueur de l'accord, faire dépendre d'une autorisation préalable de sa part son versement de contributions pour la fréquentation de la même filière dans une école située hors canton.
+
+<sup>3</sup> L'entrée en vigueur de l'accord est communiquée à la Confédération.
+
+###### Art. 17 Dénonciation
+
+L'accord peut être dénoncé au 30 septembre de chaque année, par déclaration écrite adressée au secrétariat et moyennant un préavis de deux ans. La dénonciation de l'accord ne peut intervenir qu'après cinq ans d'adhésion.
+
+###### Art. 18 Maintien des obligations
+
+Lorsqu'un canton dénonce le présent accord, il conserve les obligations qu'il a contractées en vertu de cet accord à l'égard des étudiantes et étudiants qui sont en formation au moment de la dénonciation.
+
+###### Art. 19 Accord intercantonal du 27 août 1998 sur les écoles supérieures spécialisées
+
+<sup>1</sup> Lorsqu'un canton adhère à l'AES, les écoles supérieures de ce canton sont automatiquement supprimées de l'annexe à l'accord de 1998 sur les écoles supérieures spécialisées (AESS).
+
+<sup>2</sup> Pour les cantons qui n'ont pas ou pas encore adhéré à l'AES, le versement des contributions s'effectue selon les dispositions de l'AESS.
+
+###### Art. 20 Principauté du Liechtenstein
+
+La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
+
+Suivent les signatures
+
+[^1]: RSJU 101
+[^2]: RSJU 111.1
+[^3]: 1er août 2014
+[^4]: RS 412.10
+[^5]: RS 173.110
+[^6]: Conformément à la décision du Comité de la CDIP du 24 octobre 2013, l'accord est entré en vigueur le 1er janvier 2014
