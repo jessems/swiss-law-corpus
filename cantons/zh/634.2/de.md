@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.2"
 title: "Verordnung über die Rückerstattung der Verrechnungssteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/634.2-079.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/634.2-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22999"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,9 +18,9 @@ Verordnung über die Rückerstattung der Verrechnungssteuer
 
 ###### § 1 Organisation
 
-<sup>1</sup> Der Vollzug des Bundesgesetzes über die Verrechnungssteuer wird dem kantonalen Steueramt, den Gemeindesteuerämtern und den Rekurskommissionen übertragen.
+<sup>1</sup> Der Vollzug des Bundesgesetzes über die Verrechnungssteuer[^2] wird dem kantonalen Steueramt, den Gemeindesteuerämtern und dem Steuerrekursgericht übertragen.[^3]
 
-<sup>2</sup> Die Aufsicht richtet sich nach dem Steuergesetz vom 8. Juni 1997[^2].
+<sup>2</sup> Die Aufsicht richtet sich nach dem Steuergesetz vom 8. Juni 1997[^4].
 
 ###### § 2 Kantonales Steueramt
 
@@ -30,15 +30,15 @@ Verordnung über die Rückerstattung der Verrechnungssteuer
 - b. die Kontrolle über die Registerführung und über die Verrechnung und Barrückerstattung durch die Gemeindesteuerämter,
 - c. die Abrechnung mit den Gemeindesteuerämtern und mit der Eidgenössischen Steuerverwaltung.
 
-<sup>2</sup> Im Weiteren kommen dem kantonalen Steueramt und, im Rahmen von § 107 Abs. 2 Steuergesetz vom 8. Juni 1997[^2], auch den Gemeindesteuerämtern alle Aufgaben und Befugnisse zu, welche durch das Bundesrecht dem kantonalen Verrechnungssteueramt zugewiesen sind.
+<sup>2</sup> Im Weiteren kommen dem kantonalen Steueramt und, im Rahmen von § 107 Abs. 2 Steuergesetz vom 8. Juni 1997[^4], auch den Gemeindesteuerämtern alle Aufgaben und Befugnisse zu, welche durch das Bundesrecht dem kantonalen Verrechnungssteueramt zugewiesen sind.
 
 ###### § 3 Gemeindesteuerämter
 
 Die Gemeindesteuerämter vollziehen die Verrechnung und Barrückerstattung. Sie rechnen mit dem kantonalen Steueramt ab.
 
-###### § 4 Rekurskommissionen
+###### § 4[^3] Steuerrekursgericht
 
-Die Rekurskommissionen amten nach Massgabe ihrer Zuständigkeit für die Einschätzung zu den Staats- und Gemeindesteuern als kantonale Rekurskommission für die Verrechnungssteuer.
+Das Steuerrekursgericht ist die kantonale Rekurskommission für die Verrechnungssteuer.
 
 # II. Rückerstattung durch Verrechnung
 
@@ -59,11 +59,11 @@ Unterliegt der Antragsteller am 1. Januar des auf das Fälligkeitsjahr folgenden
 
 ###### § 7 Eintritt der Mündigkeit
 
-Der Rückerstattungsanspruch für das dem Eintritt der Volljährigkeit[^3] vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen Gewalt geltend zu machen.
+Der Rückerstattungsanspruch für das dem Eintritt der Volljährigkeit[^5] vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen Gewalt geltend zu machen.
 
 ###### § 8 Antrag
 
-<sup>1</sup> Der Antrag auf Rückerstattung ist mit amtlichem Formular beim Steueramt der Einschätzungsgemeinde gemäss § 108 Abs. 1 Steuergesetz vom 8. Juni 1997[^2] für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode einzureichen.
+<sup>1</sup> Der Antrag auf Rückerstattung ist mit amtlichem Formular beim Steueramt der Einschätzungsgemeinde gemäss § 108 Abs. 1 Steuergesetz vom 8. Juni 1997[^4] für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode einzureichen.
 
 <sup>2</sup> Für den Antrag auf Rückerstattung gilt die gleiche Einreichungsfrist wie für die Steuererklärung für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode.
 
@@ -89,7 +89,7 @@ Führt der Entscheid über den Rückerstattungsanspruch zu einer Änderung gegen
 
 <sup>3</sup> Anstatt den Betrag in bar zurückzuerstatten, kann er mit anderen noch offenen provisorischen oder definitiven Staats- und Gemeindesteuern verrechnet werden.
 
-<sup>4</sup> §§ 179 und 180 Steuergesetz vom 8. Juni 1997[^2] sind sinngemäss anwendbar.
+<sup>4</sup> §§ 179 und 180 Steuergesetz vom 8. Juni 1997[^4] sind sinngemäss anwendbar.
 
 ###### § 12 Entscheid über den Rückerstattungsanspruch
 
@@ -102,9 +102,9 @@ Führt der Entscheid über den Rückerstattungsanspruch zu einer Änderung gegen
 
 <sup>3</sup> Die Eröffnung kann ausnahmsweise auch mit dem Einschätzungsentscheid für die auf das Fälligkeitsjahr folgende Steuerperiode erfolgen.
 
-###### § 13 Verfahrensvorschriften
+###### § 13[^3] Verfahrensvorschriften
 
-Für das Verfahren, einschliesslich eines an den Entscheid anschliessenden Einspracheverfahrens und des Verfahrens vor der kantonalen Rekurskommission, sind die Bestimmungen des Steuergesetzes vom 8. Juni 1997[^2] sinngemäss anwendbar.
+Für das Verfahren, einschliesslich eines an den Entscheid anschliessenden Einspracheverfahrens und des Verfahrens vor dem Steuerrekursgericht, sind die Bestimmungen des Steuergesetzes vom 8. Juni 1997[^4] sinngemäss anwendbar.
 
 ###### § 14 Besonderer Entscheid – a. Vorbehalt eines besonderen Entscheids
 
@@ -114,13 +114,13 @@ Für das Verfahren, einschliesslich eines an den Entscheid anschliessenden Einsp
 
 <sup>1</sup> Eine Einsprache gegen einen besonderen Entscheid ist innert 30 Tagen nach der Eröffnung des Entscheids beim kantonalen Steueramt einzureichen. Über die Einsprache entscheidet das kantonale Steueramt.
 
-<sup>2</sup> Eine Beschwerde gegen den Einspracheentscheid ist innert 30 Tagen nach der Eröffnung des Entscheids bei der kantonalen Rekurskommission einzureichen.
+<sup>2</sup> Eine Beschwerde gegen den Einspracheentscheid ist innert 30 Tagen nach der Eröffnung des Entscheids beim Steuerrekursgericht einzureichen.[^3]
 
 # III. Vorzeitige Rückerstattung
 
 ###### § 16 Grundsatz
 
-Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über die Verrechnungssteuer[^4] zulässig, erfolgt die Rückerstattung, vorbehältlich der §§ 6 und 18 Abs. 2, in bar.
+Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über die Verrechnungssteuer[^2] zulässig, erfolgt die Rückerstattung, vorbehältlich der §§ 6 und 18 Abs. 2, in bar.
 
 ###### § 17 Zuständigkeit
 
@@ -140,7 +140,7 @@ Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über 
 
 <sup>1</sup> Beanstandet die Eidgenössische Steuerverwaltung eine Rückerstattung durch den Kanton und kürzt sie vorsorglich den Anspruch des Kantons, fordert das kantonale Steueramt innert sechs Monaten seit der vorläufigen Kürzung mit besonderem Entscheid die zu Unrecht zurückerstattete Verrechnungssteuer vom seinerzeitigen Antragsteller zurück.
 
-<sup>2</sup> Das dem Kanton zustehende Recht zur Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.[^5]
+<sup>2</sup> Das dem Kanton zustehende Recht zur Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.[^6]
 
 # V. Schlussbestimmungen
 
@@ -149,21 +149,22 @@ Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über 
 <sup>1</sup> Die Verordnung über die Rückerstattung der Verrechnungssteuer vom 13. Oktober 1966 findet noch Anwendung auf Rückerstattungsansprüche für:
 
 - a. die Fälligkeitsjahre bis und mit 1997,
-- b. das Fälligkeitsjahr 1998, soweit eine vorzeitige Rückerstattung gemäss Art. 29 Abs. 3 Bundesgesetz über die Verrechnungssteuer[^4] zulässig ist.
+- b. das Fälligkeitsjahr 1998, soweit eine vorzeitige Rückerstattung gemäss Art. 29 Abs. 3 Bundesgesetz über die Verrechnungssteuer[^2] zulässig ist.
 
 <sup>2</sup> Auch in den Fällen gemäss Absatz 1 gilt für das Verfahren nach dem 1. Januar 1999 § 13.
 
-<sup>3</sup> Vorbehältlich von Absatz 1 lit. b gilt für den Antrag bezüglich der Rückerstattungsansprüche für das Fälligkeitsjahr 1998 die gleiche Einreichungsfrist wie für die Steuererklärung gemäss § 274 Absatz 1 Steuergesetz vom 8. Juni 1997[^2].
+<sup>3</sup> Vorbehältlich von Absatz 1 lit. b gilt für den Antrag bezüglich der Rückerstattungsansprüche für das Fälligkeitsjahr 1998 die gleiche Einreichungsfrist wie für die Steuererklärung gemäss § 274 Absatz 1 Steuergesetz vom 8. Juni 1997[^4].
 
 ###### § 21 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^6] am 1. Januar 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^7] am 1. Januar 1999 in Kraft.
 
 <sup>2</sup> Die Verordnung über die Rückerstattung der Verrechnungssteuer vom 13. Oktober 1966 wird auf den gleichen Zeitpunkt aufgehoben.
 
 [^1]: OS 54, 548.
-[^2]: LS 631.1.
-[^3]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 614; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^4]: SR 642.21.
-[^5]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 472; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^6]: Vom Bund genehmigt am 9. April 1998.
+[^2]: SR 642.21.
+[^3]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 384; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^4]: LS 631.1.
+[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 614; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^6]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 472; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^7]: Vom Bund genehmigt am 9. April 1998.
