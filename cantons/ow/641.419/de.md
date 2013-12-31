@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.419"
 title: "Ausführungsbestimmungen über den Steuerbezug"
 lang: "de"
-version: "2002-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/192/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13129"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Steuerbezug
 
-vom 18.12.2001 (Stand 01.01.2002)
+vom 18.12.2001 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 Abrechnung der Steueranteile
 
-<sup>1</sup> Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten quartalsweise eine detaillierte Liste über die ausstehenden Steuerdebitoren sowie bewilligte Steuererlasse ihrer Gemeinde.
+<sup>1</sup> Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten jährlich eine detaillierte Liste über die ausstehenden Steuerdebitoren sowie bewilligte Steuererlasse ihrer Gemeinde. \*
 
 <sup>2</sup> Die Finanzverwaltung leitet für die zum Bezug übernommenen Debitoren diejenigen Beträge an die Einwohnergemeinden weiter, die sie selber einziehen konnte. Es erfolgt keine Bevorschussung.
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 3 Zinsberechnung
 
-<sup>1</sup> Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ausgleichszins zu Lasten der Steuerpflichtigen unter Fr. 100.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) wird nicht in Rechnung gestellt und abgeschrieben. Ausgleichszins zu Gunsten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) wird nicht ausbezahlt und abgeschrieben.
+<sup>1</sup> Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ausgleichszins zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) wird nicht in Rechnung gestellt und abgeschrieben. \*
 
 <sup>2</sup> Provisorische Rechnungen, die nicht innert 30 Tagen bezahlt werden, werden gemahnt. Werden die geschuldeten Beträge auch nach der Mahnung nicht bezahlt, so ist die Betreibung einzuleiten.
 
@@ -56,14 +56,14 @@ beschliesst:
 <sup>1</sup> Das Finanzdepartement:
 
 - a. ist für den Steuerbezug und die Ablieferung an die Gemeinden zuständig;
-- b. entscheidet über den Steuererlass, sofern der Einwohnergemeinderat gemäss Art. 253 Abs. 1 StG die Zuständigkeit an den Kanton delegierte und sofern die Steuerforderung Fr. 1 000.– je Jahr übersteigt;
-- c. entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen), sofern kein Verlustschein vorliegt oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 5 000.– übersteigen.
+- b. \* …
+- c. \* entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen), sofern kein Verlustschein vorliegt und sie Fr. 10 000.– übersteigen oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 50 000.– übersteigen.
 
 ###### Art. 6 Finanzverwaltung
 
 <sup>1</sup> Die Finanzverwaltung ist zuständig:
 
-- a. für den Erlass von Steuerforderungen bis Fr. 1 000.–, sofern der Einwohnergemeinderat gemäss Art. 253 Abs. 1 StG die Zuständigkeit an den Kanton delegierte;
+- a. \* für den Erlass von Steuerforderungen;
 - b. für das Abschreiben von Steuerforderungen, sofern nicht das Finanzdepartement zuständig erklärt ist;
 - c. in allen übrigen Fällen, sofern nicht eine andere kantonale Vollzugsbehörde damit beauftragt ist.
 
@@ -77,6 +77,14 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Januar 2002 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2001, 80
+
+geändert durch:
+
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 45)
+
 OGS 2001, 80
 
 # Änderungstabelle - Nach Beschluss
@@ -84,12 +92,22 @@ OGS 2001, 80
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.12.2001 | 01.01.2002 | Erlass | Erstfassung | OGS 2001, 80 |
+| 15.10.2013 | 01.01.2014 | Art. 1 Abs. 1 | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 3 Abs. 1 | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, b. | aufgehoben | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, c. | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 6 Abs. 1, a. | geändert | OGS 2013, 45 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2001 | 01.01.2002 | Erstfassung | OGS 2001, 80 |
+| Art. 1 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 5 Abs. 1, b. | 15.10.2013 | 01.01.2014 | aufgehoben | OGS 2013, 45 |
+| Art. 5 Abs. 1, c. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 6 Abs. 1, a. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
 
 [^1]: GDB 641.41
 [^2]: OGS 2001, 12
