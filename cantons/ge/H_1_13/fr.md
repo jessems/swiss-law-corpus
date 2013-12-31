@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/171694/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/171696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -108,21 +108,20 @@ société fiduciaire ou à des experts-comptables agréés étrangers à la gest
 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son
 rapport est examiné.
 Art. 18 Comptabilité
-1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
+1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013. (11)
 2 Les comptes de la fondation doivent contenir de manière distincte l’ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par
 l’Etat.(4)
 3 La présentation des comptes doit notamment permettre d’identifier les charges et revenus par activité et/ou par type d’ouvrage. (4)
 Art. 19(4) Surveillance
 1 La fondation est placée sous la surveillance du Conseil d’Etat.
 2 Les budgets d’exploitation et de construction sont soumis chaque année à son approbation.
-3 Le conseil de fondation remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
-a) le bilan;
-b) les comptes de clôture;
-c) le rapport de gestion;
-d) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle.
-Art. 20(3) Rapport au Grand Conseil
-Le Conseil d’Etat soumet à l’approbation du Grand Conseil, chaque année, au plus tard le 30 septembre, un rapport sur la gestion et les comptes de la fondation de l’année
-précédente.
+3 Le conseil de fondation remet d'office au Conseil d'Etat, au plus tard le 31 mars de chaque année, le rapport du contrôle financier ainsi que tout rapport de contrôle établi durant
+l'année écoulée.(11)
+4 Le conseil de fondation remet chaque année au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur
+approbation :
+a) les états financiers de l'année écoulée;
+b) le rapport de gestion de l'année écoulée. (11)
+Art. 20(11)
 Art. 21 Personnel
 1 Les employés sont liés à la fondation par un rapport de droit public.
 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel.
@@ -170,6 +169,7 @@ Entrée en vigueur
 03.09.2012
 14.09.2012
 12.10.2012
+04.10.2013
 
 28.02.2006
 16.05.2006
@@ -180,6 +180,7 @@ Entrée en vigueur
 03.09.2012
 23.03.2013
 08.12.2012
+01.01.2014
 
 Modifications :
 1. n. : 13A-13B;
@@ -194,3 +195,4 @@ a. : 13/2
 8. n.t. : rectification selon 7C/1, B 2 05 (13/a)
 9. n.t. : 21/4
 10. n.t. : 13/a, 13A/1, 13B, 14/2
+11. n. : 19/4; n.t. : 18/1, 19/3; a. : 20
