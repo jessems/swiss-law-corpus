@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72933/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/72936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Art. 2–11
 GS XII, S. 49; Rechtsbuch 1964, Nr. 309.
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2014
 
 1
 
@@ -89,8 +89,8 @@ Gemeinde angehörenden Stiftungen.
 Beklagte Partei im Vaterschaftsprozess.
 8)
 4. ...
-5. Art. 669
-Anbringung von Grenzzeichen.
+107)
+5. …
 6. Art. 690
 Verfügungen bei Entwässerungen.
 7. Art. 699
@@ -115,7 +115,9 @@ ZGB
 4. ...
 75)
 5. ...
-
+6. Art. 490
+Anordnung eines Inventars bei der Einsetzung
+von Nacherben.
 2
 
 Schaffhauser Rechtsbuch 1997
@@ -124,11 +126,8 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-6. Art. 490
-
-Anordnung eines Inventars bei der Einsetzung
-von Nacherben.
 7. Art. 550
+
 Begehren um Verschollenerklärung von Amtes
 wegen.
 8. Art. 551
@@ -171,10 +170,13 @@ ZGB
 Art. 260a Anfechtung der Anerkennung der Vaterschaft.
 3. Art. 269a
 Anfechtung der Adoption.
+Art. 16
+
+75)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 3
 
@@ -182,13 +184,10 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-Art. 16
-
-75)
-
 Art. 17
 
 75)
+
 6)
 
 Art. 18
@@ -213,6 +212,10 @@ Ehe.
 heimatlicher Vormundschaftsbehörden.
 6. Art. 660a Bezeichnung der Gebiete mit dauernden Boden13)
 verschiebungen.
+bis
+108)
+6.
+Art. 669 Anbringung von Grenzzeichen.
 7. Art. 882 Überwachung der Auslosung und Tilgung von
 76)
 Gülten.
@@ -240,6 +243,7 @@ Anhebung der Klage auf Auflösung eines Vereins
 wegen widerrechtlicher oder unsittlicher Zwecke.
 18)
 3. ...
+
 4
 
 Schaffhauser Rechtsbuch 1997
@@ -1871,16 +1875,18 @@ durch Verordnung des Regierungsrates bestimmt.
 Art. 161
 1 Die Durchführung der amtlichen Vermessung obliegt dem Kan88)
 ton. Näheres wird durch Dekret des Kantonsrates geregelt.
-2 Der Kanton ist Träger der Datenhoheit. Die Verwaltung und Abgabe von Plänen, Daten, Auszügen und Auswertungen ist seine
+2 Die Datenherrschaft liegt beim Kanton. Die Verwaltung und Abgabe von Plänen, Daten, Auszügen und Auswertungen ist seine
+109)
 Sache.
 3 Wer Daten, Pläne, Auszüge oder Auswertungen der amtlichen
-Vermessung bezieht, hat eine Gebühr für die Beteiligung an der
-Investition der amtlichen Vermessung und für die Betriebskosten
-zu bezahlen. Die Gebühr wird durch Verordnung des Regierungsrates festgelegt. Vorbehalten bleibt die aufwandabhängige Entschädigung der Datenausgabestelle, welche vom zuständigen Departement festgelegt wird.
+Vermessung bezieht, hat eine Gebühr an die Infrastrukturkosten
+109)
+sowie die Investitions- und Nachführungskosten zu bezahlen.
 4
 Die Einwohnergemeinden haben für den Bezug zwecks Erfüllung
 ihrer Aufgaben keine Gebühr zu entrichten.
-5 Der Kanton kann, gestützt auf die Daten der amtlichen Vermessung, Landinformationssysteme aufbauen und betreiben.
+5 Der Kanton betreibt, gestützt auf die Daten der amtlichen Ver109)
+messung, die kantonale Geodaten-Infrastruktur.
 72)
 
 Art. 161a
@@ -1893,25 +1899,28 @@ die Fixpunkte, provisorische Nummerisierung, periodische
 Nachführung, Erstellung des Übersichtsplanes und den Unterhalt der Bestandteile der amtlichen Vermessung.
 3 Der Kanton kann für Ersterhebung und Erneuerung mit den Unternehmen, die Grundstücke mit Leitungen für die Versorgung und
 Entsorgung sowie für Kommunikationsmedien erschliessen, Vereinbarungen über eine Kostenbeteiligung treffen.
+72)
 
+Art. 161b
+1
+Die Einwohnergemeinde trägt die nach Abzug der Kostenanteile
+von Bund und Kanton verbleibenden Kosten der amtlichen Vermessung, soweit diese nicht einem anderen Kostenträger belastet
+werden können.
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 37
 
 210.100
 
 Einführungsgesetz zum ZGB
-72)
 
-Art. 161b
-1 Die Einwohnergemeinde trägt die nach Abzug der Kostenanteile
-von Bund und Kanton verbleibenden Kosten der amtlichen Vermessung, soweit diese nicht einem anderen Kostenträger belastet
-werden können.
-2 Sie kann durch Reglement die ihr verbleibenden Kosten für die
+2
+Sie kann durch Reglement die ihr verbleibenden Kosten für die
 Vermarkung ganz oder teilweise den Grundeigentümerinnen und
 Grundeigentümern belasten.
+
 72)
 
 Art. 161c
@@ -1934,14 +1943,21 @@ Erbschaftsbehörde eine Grundgebühr sowie ein Zuschlag von
 höchstens 4 ‰ des inventierten Reinvermögens erhoben, wobei diese Gebühr den Betrag von 10'000 Fr. nicht übersteigen
 darf.
 b) Für Erbschaftsfälle wird weiter eine Staatsgebühr von höchstens 50 % der Gebühr nach lit. a erhoben.
-3 Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung
+3
+Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung
 oder einer Vorsorgeeinrichtung durch die Aufsichtsbehörde bestimmt sich nach der Höhe der Bilanzsumme. Sie beträgt mindes86)
 tens 150 Fr. und höchstens 5'000 Fr.
 86)
 
 Art. 163a
-1 Für die Errichtung einer Stiftung, die Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung sowie die
-Erhöhung oder Herabsetzung des Grund- oder Stammkapitals be38
+1
+Für die Errichtung einer Stiftung, die Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung sowie die
+Erhöhung oder Herabsetzung des Grund- oder Stammkapitals beträgt die Gebühr 2 o/oo des Stiftungsvermögens beziehungsweise
+des Gesellschaftskapitals beziehungsweise des Betrages, um den
+das Kapital verändert wird, mindestens aber 500 Fr. und höchstens
+20'000 Fr.
+
+38
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1949,14 +1965,10 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-trägt die Gebühr 2 o/oo des Stiftungsvermögens beziehungsweise
-des Gesellschaftskapitals beziehungsweise des Betrages, um den
-das Kapital verändert wird, mindestens aber 500 Fr. und höchstens
-20'000 Fr.
-2
 Das Nähere sowie die Gebühren für die übrigen Beurkundungen
 regelt der Regierungsrat nach dem Arbeits- und Zeitaufwand, der
 Bedeutung sowie dem Schwierigkeitsgrad und dem Vermögenswert des zu beurkundenden Geschäfts, wobei die Gebühr im Einzelfall höchstens 20'000 Fr. beträgt.
+2
 
 F.
 
@@ -1981,16 +1993,6 @@ Art. 165
 Dieses Einführungsgesetz tritt mit der Annahme durch das Volk in
 Kraft und wird auf den 1. Januar 1912 in Vollzug gesetzt.
 
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-39
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 Fussnoten:
 1) SR 210.
 2) Aufgehoben durch Art. 403 Ziff. 3 ZPO (SHR 273.100).
@@ -1998,6 +2000,17 @@ Fussnoten:
 1. Januar 1988 (Amtsblatt 1987, S. 853, 1138).
 4) Aufgehoben durch G vom 3. November 1980; in Kraft getreten am 1.
 Januar 1981 (Amtsblatt 1980, S. 1106).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+39
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 5) Vgl. D betreffend die Viehverpfändung (SHR 914.120).
 6) Fassung gemäss G vom 5. Juni 1978, in Kraft getreten am 1. Januar
 1979 (Amtsblatt 1978, S. 751).
@@ -2028,6 +2041,12 @@ die VV des BR hiezu, SR 211.423.41.
 Übergangsbestimmung:
 Die durch den Gemeinderat als Urkundsbeamte im Grundbuchwesen gewählten und durch den Regierungsrat bestätigten Gemeinderatsschreiber bzw. Stellvertreter behalten ihre Befugnisse bis zum
 Ablauf der Amtsperiode 1993/96 oder ihrem vorzeitigen Ausscheiden aus dem Amt bei.
+25) Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991
+(SR 211.412.11).
+26) Aufgehoben durch G vom 20. März 1995, in Kraft getreten am 1.
+August 1995 (Amtsblatt 1995, S. 408 und 946).
+27) Eingefügt durch G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
+28) Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
 
 40
 
@@ -2037,12 +2056,6 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-25) Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991
-(SR 211.412.11).
-26) Aufgehoben durch G vom 20. März 1995, in Kraft getreten am 1.
-August 1995 (Amtsblatt 1995, S. 408 und 946).
-27) Eingefügt durch G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
-28) Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
 29) Aufgehoben durch Art. 56 G über den Rechtsschutz in Verwaltungssachen vom 20. September 1971, SHR 172.200.
 30) SHR 211.112, 211.113.
 31) heute: das zuständige Departement.
@@ -2075,17 +2088,6 @@ Januar 1996 (Amtsblatt 1995, S. 1213).
 58) Vgl. Art. 844 ZGB.
 59) Siehe SHR 914.120.
 60) SHR 952.001.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-41
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 61) Fassung gemäss G vom 22. November 1993, in Kraft getreten auf
 den 1. Januar 1994 (Amtsblatt 1993, S. 1271; 1994, S. 302).
 62) Siehe SHR 211.434.
@@ -2093,6 +2095,17 @@ den 1. Januar 1994 (Amtsblatt 1993, S. 1271; 1994, S. 302).
 August 1995 (Amtsblatt 1995, S. 408 und 946).
 64) Abs. 4 und 5 eingefügt durch G vom 20. März 1995, in Kraft getreten
 am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+41
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 65) Eingefügt durch G vom 5. September 1994, in Kraft getreten am 1.
 Januar 1995 (Amtsblatt 1994, S. 1609).
 67) Aufgehoben durch G vom 23. September 1985, in Kraft getreten am
@@ -2125,6 +2138,13 @@ Januar 2001 (Amtsblatt 2001, S. 68).
 2007 (Amtsblatt 2006, S. 929, S. 1547).
 90) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 929, S. 1547).
+91) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
+Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
+92) Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
+2007 (Amtsblatt 2007, S. 145, S. 900).
+93) Aufgehoben durch G vom 22. Januar 2007, in Kraft getreten am 1.
+Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
+94) Heute Art. 359a OR.
 
 42
 
@@ -2134,18 +2154,11 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-91) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
-Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
-92) Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
-2007 (Amtsblatt 2007, S. 145, S. 900).
-93) Aufgehoben durch G vom 22. Januar 2007, in Kraft getreten am 1.
-Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
-94) Heute Art. 359a OR.
 95) Heute Art. 24 des Bundesgesetzes über die Berufsbildung vom 13.
 Dezember 2002.
 96) Heute Oberaufsicht. Für die einzelnen Aufsichtsbefugnisse ist die
 Regelung des EG zum Berufsbildungsgesetz (SHR 412.100) und die
-dazugehörige Verordnung (SHR 412.101) masgeblich.
+dazugehörige Verordnung (SHR 412.101) massgeblich.
 97) Fassung gemäss G vom 9. November 2009, in Kraft getreten am
 1. Januar 2011 (Amtsblatt S. 546, S. 549).
 98) SR 220.
@@ -2164,17 +2177,14 @@ dazugehörige Verordnung (SHR 412.101) masgeblich.
 S. 725 ff.).
 106) Gegenstandslos geworden infolge Aufhebung von Art. 112c HRegV
 durch die HRegV vom 17. Oktober 2007, in Kraft getreten am 1. Januar 2008.
+107) Aufgehoben durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar 2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
+108) Eingefügt durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
+109) Fassung gemäss G vom 2. Juli 2012, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 43
-
-210.100
-
-44
-
-Einführungsgesetz zum ZGB
-
-Schaffhauser Rechtsbuch 1997
