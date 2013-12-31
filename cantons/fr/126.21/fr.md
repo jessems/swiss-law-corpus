@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/23182/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/23183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -405,8 +405,8 @@ Autorisation pour le stage de notaire
 Renouvellement de l’autorisation
 
 600
-100
-100
+120
+120
 
 Patente de géomètre
 
