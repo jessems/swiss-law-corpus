@@ -1,37 +1,37 @@
 ---
 jurisdiction: "SZ"
 number: "761.110"
-title: "Kantonale Jagd- und Wildschutzverordnung"
+title: "Jagd- und Wildschutzgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/83968/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf-layout"
 ---
 
-# Kantonale Jagd- und Wildschutzverordnung[^1]
+# Jagd- und Wildschutzgesetz (JWG)[^1]
 
 (Vom 20. Dezember 1989)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung[^2] und in Vollziehung des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG),[^3] der Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSV)[^4] sowie des kantonalen Gesetzes vom 23. März 1972 über die Jagd (JG),[^5] nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
+in Vollziehung des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wild lebender Säugetiere und Vögel (JSG),[^2] der Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wild lebender Säugetiere und Vögel (JSV)[^3] sowie des kantonalen Gesetzes vom 23. März 1972 über die Jagd (JG),[^4] nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
 
 beschliesst:
 
 # I. Organisation
 
-###### § 1[^6] Regierungsrat
+###### § 1[^5] Regierungsrat
 
 <sup>1</sup> Der Regierungsrat ist zuständig für:
 
 - a) die Wahl der Jagdkommission, der Jagdprüfungskommission, der Wildschadenkommission, des Jagdverwalters und der Wildhüter;
-- b) den Erlass des Jagdprüfungs- und Wildschadenreglementes (§§ 44 und 45 Abs. 2 JV);
+- b) den Erlass des Jagdprüfungs- und Wildschadenreglementes (§§ 44 und 45 Abs. 2 JWG);
 - c) die Anerkennung ausserkantonaler Jägerprüfungen (Art. 3 Abs. 2 JSG);
-- d) die Bewilligung zum Einsatz jagdbarer Tiere (Art. 6 Abs. 1 JSG; § 40 Abs. 1 JV);
+- d) die Bewilligung zum Einsatz jagdbarer Tiere (Art. 6 Abs. 1 JSG; § 40 Abs. 1 JWG);
 - e) den Erlass von Vernehmlassungen zu Bewilligungsgesuchen für Bauten und Anlagen, die den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können (Art. 7 Abs. 6 JSG);
-- f) die Regelung der Höchstzahl der Jäger (§ 9 Abs. 3 und 4 JV);
-- g) die Festlegung der Gebühren für Irrtumsabschüsse (§ 51 Abs. 3 JV);
+- f) die Regelung der Höchstzahl der Jäger (§ 9 Abs. 3 und 4 JWG);
+- g) die Festlegung der Gebühren für Irrtumsabschüsse (§ 51 Abs. 3 JWG);
 - h) die Bestimmung der Jagdzeiten, zusätzlicher Schontage, der Abschussplanung und Bestandesregulierung beim Schalenwild sowie des Hegeabschusses geschützter Tierarten (Art. 3 Abs. 1 JSG; Art. 4 Abs. 1 JSV);
 - i) den Erlass von Schutzbestimmungen für kantonal gefährdete Tierarten (Art. 5 Abs. 4 JSG);
 - k) die Einschränkung der Jagdgebiete für bestimmte Wildarten (Art. 3 Abs. 2 JSG);
@@ -42,7 +42,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat erlässt im Rahmen von Abs. 1 jährliche Jagdvorschriften.
 
-###### § 2[^7] Departement
+###### § 2[^6] Departement
 
 <sup>1</sup> Das zuständige Departement führt die Aufsicht über die Jagd und die Tätigkeit der damit beauftragten Kommissionen und Amtsstellen.
 
@@ -50,10 +50,10 @@ beschliesst:
 
 - a) die Festlegung der Wildhutkreise und den Erlass des Wildhutreglementes (Art. 14 Abs. 2 JSG);
 - b) die Vereidigung des Jagdverwalters und der Wildhüter;
-- c) den Erlass der Vorschriften für Hegeabschüsse von geschütztem Schalenwild (Art. 4 Abs. 1 JSV; § 15 JV);
-- d) den Entzug der Jagdberechtigung (§ 58 JV);
+- c) den Erlass der Vorschriften für Hegeabschüsse von geschütztem Schalenwild (Art. 4 Abs. 1 JSV; § 15 JWG);
+- d) den Entzug der Jagdberechtigung (§ 58 JWG);
 - e) die Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten nach Anhörung des Kantonstierarztes;
-- f) die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG[^8]).
+- f) die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG[^7]).
 
 ###### § 3 Jagdverwaltung
 
@@ -70,10 +70,10 @@ beschliesst:
 - g) die Erteilung von Ausnahmebewilligungen für den Handel mit alten, restaurierten Präparaten geschützter Tiere (Art. 5 Abs. 5 JSV);
 - h) die Anordnung von Massnahmen gegen Tiere gemäss Art. 8 Abs. 1 JSV, die in Freiheit gelangt sind (Art. 8 Abs. 2 JSV);
 - i) die Erteilung von Bewilligungen zur Markierung jagdbarer Säugetiere und Vögel (Art. 13 JSV);
-- k) die Bewilligung von Fütterungsstellen (§ 41 JV);
-- l) die Erteilung der Bewilligung für die Haltung und Pflege geschützter Tiere (§ 40 Abs. 2 JV);
+- k) die Bewilligung von Fütterungsstellen (§ 41 JWG);
+- l) die Erteilung der Bewilligung für die Haltung und Pflege geschützter Tiere (§ 40 Abs. 2 JWG);
 
-###### § 4[^9] Jagdkommission
+###### § 4[^8] Jagdkommission
 
 <sup>1</sup> Die Jagdkommission besteht aus neun Mitgliedern. Es gehören ihr der Vorsteher des zuständigen Departements, je zwei Vertreter der kantonalen Jagdverwaltung, des kantonalen Forstdienstes und des Schwyzer kantonalen Patentjägerverbandes sowie je ein Vertreter der Waldeigentümer und der kantonalen Schutzverbände an. Der Departementsvorsteher führt den Vorsitz.
 
@@ -90,18 +90,18 @@ beschliesst:
 
 <sup>2</sup> Sie kann die Durchführung des Jagdlehrganges einem geeigneten Veranstalter übertragen.
 
-###### § 6[^10]
+###### § 6[^9]
 
 # II. Jagdberechtigung
 
-###### § 7[^11] Voraussetzung
+###### § 7[^10] Voraussetzung
 
 <sup>1</sup> Voraussetzungen zur Jagdberechtigung sind:
 
 - a) jahrgangmässig erfülltes 20. Altersjahr;
 - b) gültige, vom Kanton Schwyz anerkannte Jägerprüfung;
 - c) Nachweis über ein im laufenden Jahr absolviertes Schiessen mit den auf der Jagd geführten Waffen, gemäss Regelung in den jährlichen Jagdvorschriften;
-- d) keine Verweigerungsgründe nach § 18 JV;
+- d) keine Verweigerungsgründe nach § 18 JWG;
 - e) Ausweis über den Abschluss einer den Vorschriften des JSG entsprechenden Haftpflichtversicherung.
 
 <sup>2</sup> Im Kanton Schwyz wohnhafte Bewerber, die auf Grund ihrer früheren Jagdberechtigung in den letzten fünf Jahren vor Inkrafttreten dieser Verordnung mindestens ein schwyzerisches Jagdpatent gelöst haben, sind von der Jägerprüfung befreit.
@@ -111,7 +111,7 @@ beschliesst:
 <sup>1</sup> Die Jagdberechtigung bzw. die Jägerprüfung verliert ihre Gültigkeit:
 
 - a) wenn die Jagd während mehr als zehn Jahren nicht mehr ausgeübt worden ist, wobei die Tätigkeit als Wildhutorgan der Jagdausübung gleichgestellt ist;
-- b) wenn die Jagdberechtigung durch den Richter als Nebenstrafe oder vom zuständigen Departement in Anwendung von § 59 JV entzogen worden ist.
+- b) wenn die Jagdberechtigung durch den Richter als Nebenstrafe oder vom zuständigen Departement in Anwendung von § 59 JWG entzogen worden ist.
 
 <sup>2</sup> Die Jagdberechtigung kann erst durch das erneute Bestehen eines Jagdlehrganges und der Jägerprüfung wieder erworben werden.
 
@@ -133,15 +133,18 @@ beschliesst:
 
 <sup>1</sup> Es werden folgende Patente ausgestellt:
 
-Patent I Hochwildjagd auf jagdbares Rot- und Gemswild, Murmeltiere, Füchse und Dachse;
+| Patent I | Hochwildjagd auf jagdbares Rot- und Gemswild, Murmeltiere, Füchse und Dachse; |
+|---|---|
 
-Patent II Niederwildjagd auf alles jagdbare Nieder- und Wasserwild; Patent III Winterjagd auf Wasserwild;
+Patent II Niederwildjagd auf alles jagdbare Nieder- und Wasserwild;
+
+Patent III Winterjagd auf Wasserwild;
 
 Patent IV Haarraubwildjagd;
 
 <sup>2</sup> Die Patente III und IV werden nur Inhabern des Patentes I oder II erteilt.
 
-###### § 11[^12] Patenterwerb Fristen
+###### § 11[^11] Patenterwerb Fristen
 
 <sup>1</sup> Die Gesuche für den Patenterwerb müssen spätestens bis zu folgenden Terminen der Patentausgabestelle eingereicht sein:
 
@@ -153,7 +156,7 @@ Patent IV Haarraubwildjagd;
 
 <sup>3</sup> Ein Verzeichnis der patentierten Jäger für die Hoch- und Niederwildjagd sowie die Winterjagd auf Wasserwild wird im Amtsblatt veröffentlicht.
 
-###### § 12[^13] Inhalt des Patentes
+###### § 12[^12] Inhalt des Patentes
 
 <sup>1</sup> Das Patent enthält die genauen Personalien des Inhabers, die Patentart, die Gültigkeitsdauer und ein Passfoto.
 
@@ -161,14 +164,14 @@ Patent IV Haarraubwildjagd;
 
 <sup>3</sup> Mit dem Patent wird die einschlägige Jagdgesetzgebung abgegeben.
 
-###### § 13[^14] Patentgebühr Ansätze
+###### § 13[^13] Patentgebühr Ansätze
 
 <sup>1</sup> Für die Jagdpatente werden folgende Gebühren erhoben:
 
-| a) Patentbewerber mit Wohnsitz im Kanton Schwyz Hochwildjagd | Fr. 300.-- bis 550.-- |
-|---|---|
-| Niederwildjagd mit oder ohne Hund | Fr. 300.-- bis 550.-- |
-| Winterjagd auf Wasserwild | Fr. 70.- - bis 120.-- |
+| a) Patentbewerber mit Wohnsitz im Kanton Schwyz Hochwildjagd | Fr. 300.-- bis | 550.-- |
+|---|---|---|
+| Niederwildjagd mit oder ohne Hund | Fr. 300.-- bis | 550.-- |
+| Winterjagd auf Wasserwild | Fr. 70.- - bis | 120.-- |
 
 - b) Ausserkantonale Patentbewerber und solche, die beim Patenterwerb nicht mindestens sechs Monate Wohnsitz im Kanton Schwyz haben
 
@@ -205,15 +208,15 @@ Zum Bezuge eines Patentes sind nicht berechtigt:
 
 - a) Personen, denen die Jagdberechtigung entzogen ist;
 - b) fruchtlos gepfändete Schuldner und Konkursiten, solange Verlustscheine bestehen;
-- c) Patentbewerber, die im Vorjahr oder früher geschuldete direkte Steuern trotz Zahlungsaufforderung vor Ablauf des Endtermins zum Erwerb des Jagdpatentes nach § 11 JV nicht entrichtet haben;
+- c) Patentbewerber, die im Vorjahr oder früher geschuldete direkte Steuern trotz Zahlungsaufforderung vor Ablauf des Endtermins zum Erwerb des Jagdpatentes nach § 11 JWG nicht entrichtet haben;
 - d) Bewerber, die zu einer unbedingt vollziehbaren Freiheitsstrafe von mindestens sechs Monaten verurteilt wurden, bis fünf Jahre nach Beendigung des Strafvollzuges;
 - e) Bewerber, die geschuldete Jagdbussen, Wertersatz, Verfahrenskosten und Patentgebühren noch nicht bezahlt haben;
 - f) Bewerber, die wegen körperlichen oder geistigen Krankheiten für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr bieten;
 
 auf die Dauer eines Jahres:
 
-- g) Bewerber, welche trotz schriftlicher Mahnung unter Fristansetzung die Jagdstatistik der abgelaufenen Jagdperiode nicht abgeliefert haben oder den Pflichten gemäss § 16 JV nicht nachgekommen sind;
-- h) Bewerber, welche die Vorschriften über die Vorweis- und Kontrollpflicht gemäss § 32 JV sowie die jährlichen Jagdvorschriften missachtet haben oder falsche Angaben machten;
+- g) Bewerber, welche trotz schriftlicher Mahnung unter Fristansetzung die Jagdstatistik der abgelaufenen Jagdperiode nicht abgeliefert haben oder den Pflichten gemäss § 16 JWG nicht nachgekommen sind;
+- h) Bewerber, welche die Vorschriften über die Vorweis- und Kontrollpflicht gemäss § 32 JWG sowie die jährlichen Jagdvorschriften missachtet haben oder falsche Angaben machten;
 
 auf die Dauer von mindestens zwei Jahren:
 
@@ -221,15 +224,15 @@ auf die Dauer von mindestens zwei Jahren:
 - k) Bewerber, die wegen unsachgemässem Umgang mit Waffen einen Unfall verursacht haben und deswegen verurteilt wurden, soweit nicht Art. 20 JSG zur Anwendung gelangt;
 - l) Bewerber, die wegen Tierquälerei verurteilt worden sind.
 
-# IIIa. Bewilligungen für Jagdgäste[^15]
+# IIIa. Bewilligungen für Jagdgäste[^14]
 
-###### § 18a[^16] Gästekarte – a) Berechtigung und Voraussetzung
+###### § 18a[^15] Gästekarte – a) Berechtigung und Voraussetzung
 
 <sup>1</sup> Die Gästekarte erlaubt die Teilnahme an der ordentlichen Jagd mit einem Inhaber des entsprechenden Jagdpatentes sowie unter dessen Verantwortung. Sie berechtigt zum Abschuss von Gäms- und Rehwild, für das der Jagdpatentinhaber seine Marke zur Verfügung stellt, sowie von Haarraubwild.
 
 <sup>2</sup> Die Gästekarte kann Bewerbern erteilt werden, welche die Voraussetzungen gemäss § 7 Abs. 1 erfüllen. Sie enthält die genauen Personalien des Inhabers, die Berechtigungen sowie die Gültigkeitsdauer.
 
-###### § 18b[^17] b) Erwerb und Gebühr
+###### § 18b[^16] b) Erwerb und Gebühr
 
 <sup>1</sup> Das Gesuch für den Erwerb einer Gästekarte muss spätestens sieben Tage vor dem Gültigkeitstermin mit den erforderlichen Unterlagen auf dem von der Jagdverwaltung zur Verfügung gestellten Formular bei der Patentausgabestelle eingereicht sein.
 
@@ -237,7 +240,7 @@ auf die Dauer von mindestens zwei Jahren:
 
 # IV. Jagdausübung
 
-###### § 19[^18] Jagdzeiten
+###### § 19[^17] Jagdzeiten
 
 <sup>1</sup> Die Jagdzeiten werden im Rahmen des JSG in den jährlichen Jagdvorschriften festgelegt.
 
@@ -275,15 +278,15 @@ Für seuchenpolizeiliche und hegerische Massnahmen kann der Regierungsrat die Ve
 
 <sup>2</sup> Vorbehalten bleibt das Einschiessen während der Jagdzeit bei Unstimmigkeiten der Waffe.
 
-###### § 25[^19]
+###### § 25[^18]
 
-###### § 26[^20] Jagdhunde, Schweisshunde
+###### § 26[^19] Jagdhunde, Schweisshunde
 
 <sup>1</sup> Auf der Hochwildjagd dürfen nur Schweisshunde mitgeführt werden, welche eine vom Regierungsrat anerkannte Schweiss- und Ablegeprüfung bestanden haben und deren Führer sich für den Schweisshundepikettdienst zur Verfügung stellen.
 
 <sup>2</sup> Für die Nachsuche dürfen nach vorgängiger Meldung an den Wildhüter auch andere Jagdhunde, die eine anerkannte Schweissprüfung abgelegt haben, geholt und am Schweissriemen eingesetzt werden. Im Anschluss an die Nachsuche sind sie ausserhalb des Jagdbetriebes abzulegen.
 
-###### § 27[^21] Jagdgebrauchshunde
+###### § 27[^20] Jagdgebrauchshunde
 
 <sup>1</sup> Es sind zulässig:
 
@@ -323,7 +326,7 @@ Als unweidmännisch ist verboten:
 - d) Verfolgen des gesunden Wildes mit dem Motorfahrzeug;
 - e) das Abnicken und Erschlagen von Wild.
 
-###### § 31[^22] Transportmittel
+###### § 31[^21] Transportmittel
 
 <sup>1</sup> Motorfahrzeuge, inklusive Motorfahrräder dürfen als Transportmittel zur Jagdausübung nur auf öffentlichen, jedermann zugänglichen Strassen benützt werden.
 
@@ -403,7 +406,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 <sup>3</sup> Für die Haltung von wildlebenden Säugetieren und Vögeln ist eine Bewilligung auf Grund der Tierschutzgesetzgebung erforderlich.
 
-###### § 41[^23] Errichten von Fütterungsstellen
+###### § 41[^22] Errichten von Fütterungsstellen
 
 <sup>1</sup> Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewilligung einzuholen. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -419,7 +422,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 # VI. Wildschaden
 
-###### § 43[^24] Wildschutz im Strassenverkehr
+###### § 43[^23] Wildschutz im Strassenverkehr
 
 <sup>1</sup> Der Strasseneigentümer hat durch Wildwechsel gefährdete Strassenstrecken zu signalisieren und im Einvernehmen mit dem zuständigen Departement Wildspiegel, Blendfolien, genormte Wildzäune oder ähnliche Vorrichtungen anzubringen, um Zusammenstösse mit Motorfahrzeugen möglichst zu vermeiden.
 
@@ -469,7 +472,7 @@ Das zuständige Departement sorgt dafür, dass die Bevölkerung über die Lebens
 
 Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale Forstpersonal ausgeübt.
 
-###### § 50[^25] Pflichten und Rechte
+###### § 50[^24] Pflichten und Rechte
 
 <sup>1</sup> Die Jagdpolizeibeamten sind Organe der gerichtlichen Polizei.
 
@@ -489,7 +492,7 @@ Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale F
 
 <sup>4</sup> Ihre Rechte und Pflichten werden in einem Dienstreglement umschrieben.
 
-###### § 52[^26] Irrtumsabschuss
+###### § 52[^25] Irrtumsabschuss
 
 <sup>1</sup> Wer geschütztes Rot-, Gems- oder Rehwild irrtümlich erlegt, wird strafrechtlich nicht verfolgt, sofern er umgehend das Tier einem Kontrollorgan vorweist und den Sachverhalt wahrheitsgetreu schildert.
 
@@ -511,11 +514,11 @@ Tot aufgefundene wildlebende Tiere und geschützte Vögel gemäss der Bundesgese
 
 # X. Strafbestimmungen
 
-###### § 55 Übertretungen
+###### § 55[^26] Übertretungen
 
-<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich:
 
-- a) diese Verordnung oder die regierungsrätlichen Jagdvorschriften übertritt;
+- a) dieses Gesetz oder die regierungsrätlichen Jagdvorschriften übertritt;
 - b) ein Jagdpatent bezieht, ohne dazu berechtigt zu sein.
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis Fr. 2000.-.
@@ -553,44 +556,46 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 
 # XIII. Schlussbestimmungen
 
-###### § 60 Referendum, Genehmigung
+###### § 60[^27] Referendum, Genehmigung
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^27]
+<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^28]
 
-###### § 61 Veröffentlichung, Inkraftsetzung
+###### § 61[^29] Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^28] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^29] wird auf diesen Zeitpunkt hin aufgehoben.
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^30] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^31] wird auf diesen Zeitpunkt hin aufgehoben.
 
-[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom 19. September 2007 (GS 21-146d), vom 18. Februar 2009 (KOBV, GS 22-60e) und vom 26. Oktober 2011 (Veterinärverordnung, GS 23-16b).
-[^2]: SRSZ 100.000.
-[^3]: SR 922.0.
-[^4]: SR 922.01.
-[^5]: SRSZ 761.100.
-[^6]: Abs. 1 Bst. o neu eingefügt am 28. März 2007.
-[^7]: Bst. e und f neu eingefügt am 26. Oktober 2011.
-[^8]: Tierseuchengesetz (TSG) vom 1. Juli 1966, SR 916.40.
-[^9]: Fassung vom 21. Oktober 1998.
-[^10]: Aufgehoben am 21. Oktober 1998.
-[^11]: Abs. 1 Bst. a, b und c in der Fassung vom 26. November 2003.
-[^12]: Abs. 3 aufgehoben am 26. November 2003. Bisheriger Abs. 4 wird zu Abs. 3.
-[^13]: Abs. 2 in der Fassung vom 26. November 2003.
-[^14]: Fassung vom 26. November 2003.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom 19. September 2007 (GS 21-146d), vom 18. Februar 2009 (KOBV, GS 22-60e), vom 26. Oktober 2011 (Veterinärverordnung, GS 23-16b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aq) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 922.0.
+[^3]: SR 922.01.
+[^4]: SRSZ 761.100.
+[^5]: Abs. 1 Bst. o neu eingefügt am 28. März 2007.
+[^6]: Bst. e und f neu eingefügt am 26. Oktober 2011.
+[^7]: Tierseuchengesetz (TSG) vom 1. Juli 1966, SR 916.40.
+[^8]: Fassung vom 21. Oktober 1998.
+[^9]: Aufgehoben am 21. Oktober 1998.
+[^10]: Abs. 1 Bst. a, b und c in der Fassung vom 26. November 2003.
+[^11]: Abs. 3 aufgehoben am 26. November 2003. Bisheriger Abs. 4 wird zu Abs. 3.
+[^12]: Abs. 2 in der Fassung vom 26. November 2003.
+[^13]: Fassung vom 26. November 2003.
+[^14]: Neu eingefügt am 26. November 2003.
 [^15]: Neu eingefügt am 26. November 2003.
 [^16]: Neu eingefügt am 26. November 2003.
-[^17]: Neu eingefügt am 26. November 2003.
-[^18]: Gemäss Berichtigung (Abl 1990 115).
-[^19]: Aufgehoben am 26. November 2003.
-[^20]: Fassung vom 26. November 2003.
-[^21]: Abs. 2 in der Fassung vom 26. November 2003.
-[^22]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
-[^23]: Abs. 1 in der Fassung vom 19. September 2007.
-[^24]: Abs. 2 neu eingefügt am 26. November 2003.
-[^25]: Abs. 4 neu eingefügt am 18. Februar 2009.
-[^26]: Abs. 2 in der Fassung vom 18. Februar 2009.
-[^27]: Vom Bundesrat am 19. Juni 1990 genehmigt.
-[^28]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986) und vom 26. Oktober 2011 am 1. Januar 2012 (Abl 2011 2678).
-[^29]: GS 16-257.
+[^17]: Gemäss Berichtigung (Abl 1990 115).
+[^18]: Aufgehoben am 26. November 2003.
+[^19]: Fassung vom 26. November 2003.
+[^20]: Abs. 2 in der Fassung vom 26. November 2003.
+[^21]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
+[^22]: Abs. 1 in der Fassung vom 19. September 2007.
+[^23]: Abs. 2 neu eingefügt am 26. November 2003.
+[^24]: Abs. 4 neu eingefügt am 18. Februar 2009.
+[^25]: Abs. 2 in der Fassung vom 18. Februar 2009.
+[^26]: Abs. 1 Bst. a in der Fassung vom 25. September 2013.
+[^27]: Abs. 1 in der Fassung vom 25. September 2013.
+[^28]: Vom Bundesrat am 19. Juni 1990 genehmigt.
+[^29]: Abs. 1 in der Fassung vom 25. September 2013; Überschrift und Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^30]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 26. Oktober 2011 am 1. Januar 2012 (Abl 2011 2678), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^31]: GS 16-257.
