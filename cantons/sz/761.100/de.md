@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.100"
 title: "Gesetz über die Jagd"
 lang: "de"
-version: "1972-07-28"
-source: "https://www.lexfind.ch/tolv/82690/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16762"
 format: "pdf"
 ---
@@ -14,9 +14,7 @@ Gesetz über die Jagd
 
 1
 
-(Vom 23. März 1972)
-
-2
+(Vom 23. März 1972) 2
 
 Der Kantonsrat des Kantons Schwyz,
 auf Antrag des Regierungsrates,
@@ -49,44 +47,49 @@ c) die Erhaltung geschützter Wild- und Vogelarten;
 d) die Jagdpolizei und die Organisation der Wildhut;
 e) der Schutz von Menschen und Sachen vor Schädigungen, welche durch das
 freilebende Wild oder durch die Ausübung der Jagd verursacht werden können.
-§4
+§43
 
 Verordnungskompetenz des Kantonsrates
 
 1
 
-Der Kantonsrat erlässt auf Grund des § 40 Buchstabe e der Kantonsverfassung
-die zum Vollzug der Bundesgesetzgebung über Jagd und Vogelschutz und dieses
-Gesetzes erforderlichen Vollzugsvorschriften.
+Der Kantonsrat erlässt die weiteren Vorschriften über die Jagd und den Wildschutz.
 2
 Er ordnet insbesondere die Jagdberechtigung, die Patenttaxen, die Jagdausübung, den Wild- und Vogelschutz, die Organisation der Jagdbehörden und
 Jagdverwaltung, den Schutz des Grundeigentums und die Strafbestimmungen.
-§5
+§54
 
-Obligatorisches Referendum, Inkraftsetzung
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-3
-Der Regierungsrat setzt den Zeitpunkt der Inkraftsetzung fest.
-2
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.5
 
-1
-2
-
-GS 16-132.
-Angenommen in der Volksabstimmung vom 4. Juni 1972 mit 10 044 Ja gegen 3435 Nein (Abl
-
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
 761.100
+1
+
+GS 16-132 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ap) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
+Angenommen in der Volksabstimmung vom 4. Juni 1972 mit 10 044 Ja gegen 3435 Nein (Abl
 1972 591).
 3
-28. Juli 1972 (Abl 1972 772).
+Abs. 1 in der Fassung vom 25. September 2013.
+4
+5
+
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+
+28. Juli 1972 (Abl 1972 772); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl
+2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 2
