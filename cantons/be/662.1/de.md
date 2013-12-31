@@ -3,471 +3,346 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109161/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/253442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-662.1
-23. November 1999
+Gesetz über die Erbschafts- und Schenkungssteuer (ESchG)
 
-Gesetz
-über die Erbschafts- und Schenkungssteuer
-(ESchG)
+vom 23.11.1999 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 103 Absatz 2 der Kantonsverfassung [BSG 101.1],
+
+gestützt auf Artikel 103 Absatz 2 der Kantonsverfassung[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-I. Steuerhoheit
-Art. 1
-Allgemeines
-Der Kanton Bern erhebt auf allen unentgeltlichen Vermögenszugängen eine Erbschafts- und
-Schenkungssteuer.
-Art. 2
-Anwendungsbereich
-Eine Besteuerung erfolgt, wenn
-a
 
-die Erblasserin oder der Erblasser den letzten steuerrechtlichen Wohnsitz oder Aufenthalt im
-Kanton Bern hatte oder der Erbgang im Kanton Bern eröffnet worden ist,
+# 1 Steuerhoheit
 
-b
+###### Art. 1 Allgemeines
 
-die Schenkerin oder der Schenker im Zeitpunkt der Zuwendung steuerrechtlichen Wohnsitz,
-Aufenthalt oder Sitz im Kanton Bern hat,
+<sup>1</sup> Der Kanton Bern erhebt auf allen unentgeltlichen Vermögenszugängen eine Erbschafts- und Schenkungssteuer.
 
-c
+###### Art. 2 Anwendungsbereich
 
-im Kanton Bern gelegene Grundstücke oder Rechte daran übergehen.
+<sup>1</sup> Eine Besteuerung erfolgt, wenn
 
-Art. 3
-Internationales Verhältnis
-1 Eine Besteuerung erfolgt ferner, wenn im Kanton Bern gelegenes bewegliches Vermögen erworben
-
-wird, das nach Staatsvertrag dem Betriebsstätte- oder Belegenheitsstaat zur Besteuerung zugewiesen
-wird.
-2 Für natürliche Personen, die auf Grund eines Arbeitsverhältnisses zum Bund oder zu einer anderen
-
-öffentlich-rechtlichen Körperschaft oder Anstalt der Schweiz im Ausland wohnen und deshalb weder eine
-Erbschafts- noch eine Schenkungssteuer auslösen würden, gilt der Heimatort als Wohnsitz. Ist die Person
-an mehreren Orten heimatberechtigt, so erfolgt die Besteuerung am Ort, wo das Bürgerrecht zuletzt
-erworben wurde. Hat diese Person das Schweizer Bürgerrecht nicht, so erfolgt die Besteuerung am Sitz
-des Arbeitgebers. Dies gilt auch für Ehegatten und Kinder dieser Personen sowie für Personen, die mit
-ihnen in eingetragener Partnerschaft leben. [Fassung vom 8. 9. 2005]
-3 In allen Fällen bleiben die Bestimmungen der Staatsverträge vorbehalten.
-
-II. Steuerpflicht
-Art. 4
-Allgemeines
-1 Steuerpflichtig ist, wer eine Zuwendung erwirbt aus
-
-a
+- a die Erblasserin oder der Erblasser den letzten steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton Bern hatte oder der Erbgang im Kanton Bern eröffnet worden ist,
+- b die Schenkerin oder der Schenker im Zeitpunkt der Zuwendung steuerrechtlichen Wohnsitz, Aufenthalt oder Sitz im Kanton Bern hat,
+- c im Kanton Bern gelegene Grundstücke oder Rechte daran übergehen.
 
-Erbschaft einschliesslich Vor- und Nacherbschaft,
-
-b
-
-Vermächtnis einschliesslich Vor- und Nachvermächtnis,
-
-c
-
-Schenkung einschliesslich Erbvorbezug.
-
-2 Stirbt die steuerpflichtige Person, so treten ihre Erben im Sinne von Artikel 14 des Steuergesetzes vom
+###### Art. 3 Internationales Verhältnis
 
-21. Mai 2000 (StG) [BSG 661.11] in deren Rechte und Pflichten ein. [Fassung vom 24. 2. 2008]
+<sup>1</sup> Eine Besteuerung erfolgt ferner, wenn im Kanton Bern gelegenes bewegliches Vermögen erworben wird, das nach Staatsvertrag dem Betriebsstätte- oder Belegenheitsstaat zur Besteuerung zugewiesen wird.
 
-Art. 5
-Ehegatten, eingetragene Partnerinnen oder Partner und Kinder unter elterlicher Sorge [Fassung vom 8. 9.
-2005]
-1 Jeder Ehegatte, jede eingetragene Partnerin und jeder eingetragene Partner ist selbstständig
+<sup>2</sup> Für natürliche Personen, die auf Grund eines Arbeitsverhältnisses zum Bund oder zu einer anderen öffentlich-rechtlichen Körperschaft oder Anstalt der Schweiz im Ausland wohnen und deshalb weder eine Erbschafts- noch eine Schenkungssteuer auslösen würden, gilt der Heimatort als Wohnsitz. Ist die Person an mehreren Orten heimatberechtigt, so erfolgt die Besteuerung am Ort, wo das Bürgerrecht zuletzt erworben wurde. Hat diese Person das Schweizer Bürgerrecht nicht, so erfolgt die Besteuerung am Sitz des Arbeitgebers. Dies gilt auch für Ehegatten und Kinder dieser Personen sowie für Personen, die mit ihnen in eingetragener Partnerschaft leben. \*
 
-steuerpflichtig. [Fassung vom 8. 9. 2005]
-2 Kinder unter elterlicher Sorge und bevormundete Personen sind für Erbschaften und Schenkungen
+<sup>3</sup> In allen Fällen bleiben die Bestimmungen der Staatsverträge vorbehalten.
 
-selbstständig steuerpflichtig.
-Art. 6
-Ausnahmen
-1 Von der Steuerpflicht befreit sind juristische Personen, die zum Zeitpunkt der Zuwendung die
+# 2 Steuerpflicht
 
-Voraussetzung einer Steuerbefreiung gemäss Artikel 83 StG [BSG 661.11] erfüllen. [Fassung vom 24. 2.
-2008]
-2 Ausserkantonale Institutionen sind steuerbefreit, wenn sie nach dem Steuergesetz steuerbefreit werden
+###### Art. 4 Allgemeines
 
-könnten oder im Sitzkanton steuerbefreit sind.
-III. Steuerobjekt
-Art. 7
-Erbschaftssteuer
-Der Vermögenserwerb von Todes wegen (gesetzliche, erbvertragliche oder testamentarische Erbfolge,
-Vermächtnis, Schenkung auf den Todesfall) unterliegt der Erbschaftssteuer.
-Art. 8
-Schenkungssteuer
-1 Als Schenkung gilt jede freiwillige und unentgeltliche Zuwendung von Geld, Sachen oder Rechten
+<sup>1</sup> Steuerpflichtig ist, wer eine Zuwendung erwirbt aus
 
-irgendwelcher Art mit Einschluss des Erbauskaufes, des Erbvorbezugs, der Errichtung einer Stiftung sowie
-des schenkungsweisen Erlasses von Verbindlichkeiten.
-2 Als gemischte Schenkung gilt ein entgeltliches Rechtsgeschäft, bei dem ein offensichtliches
+- a Erbschaft einschliesslich Vor- und Nacherbschaft,
+- b Vermächtnis einschliesslich Vor- und Nachvermächtnis,
+- c Schenkung einschliesslich Erbvorbezug.
 
-Missverhältnis zwischen Leistung und Gegenleistung besteht. Der Schenkungssteuer unterliegt der durch
-die Gegenleistung nicht gedeckte Wert der Leistung.
-Art. 9
-Zuwendungen unter Ehegatten, unter Personen in eingetragener Partnerschaft und an Nachkommen
-[Durch die Redaktionskommission am 21. April 2006 in Anwendung von Artikel 25 des Publikationsgesetzes
-berichtigt]
+<sup>2</sup> Stirbt die steuerpflichtige Person, so treten ihre Erben im Sinne von Artikel 14 des Steuergesetzes vom 21. Mai 2000 (StG)[^2] in deren Rechte und Pflichten ein. \*
 
-Steuerfrei sind:
-a
+###### Art. 5 Ehegatten, eingetragene Partnerinnen oder Partner und Kinder unter elterlicher Sorge \*
 
-Unentgeltliche Zuwendungen sowie ein Vermögenserwerb von Todes wegen unter Ehegatten
-und Personen in eingetragener Partnerschaft, [Fassung vom 8. 9. 2005]
+<sup>1</sup> Jeder Ehegatte, jede eingetragene Partnerin und jeder eingetragene Partner ist selbstständig steuerpflichtig. \*
 
-b
+<sup>2</sup> Kinder unter elterlicher Sorge und bevormundete Personen sind für Erbschaften und Schenkungen selbstständig steuerpflichtig.
 
-unentgeltliche Zuwendungen an Nachkommen, Stief- oder Pflegekind sowie ein
-Vermögenserwerb von Todes wegen durch Nachkommen, Stief- oder Pflegekinder. Für
-Pflegekinder entfällt die Besteuerung, sofern das Pflegeverhältnis mindestens zwei Jahre
-gedauert hat. [Durch die Redaktionskommission am 21. April 2006 in Anwendung von Artikel 25 des
-Publikationsgesetzes berichtigt]
+###### Art. 6 Ausnahmen
 
-IV. Zeitliche Bemessung
-Art. 10
-1 Der Steueranspruch entsteht zum Zeitpunkt des Vermögenserwerbes.
-2 Ist der Vermögenserwerb mit Bedingungen verbunden, ist der Zeitpunkt des Eintritts der Bedingungen
+<sup>1</sup> Von der Steuerpflicht befreit sind juristische Personen, die zum Zeitpunkt der Zuwendung die Voraussetzung einer Steuerbefreiung gemäss Artikel 83 StG[^3] erfüllen. \*
 
-massgebend.
-V. Sachliche Bemessung
-Art. 11
+<sup>2</sup> Ausserkantonale Institutionen sind steuerbefreit, wenn sie nach dem Steuergesetz steuerbefreit werden könnten oder im Sitzkanton steuerbefreit sind.
 
-Grundsatz
-Für die Bewertung ist unter Vorbehalt der nachstehenden Bestimmungen der Verkehrswert zum Zeitpunkt
-des Vermögenserwerbs massgebend.
-Art. 12
-Rechte
-Rechte werden bei ihrer Errichtung, ihrer Übertragung oder dem Verzicht darauf nach dem Kapitalwert
-bewertet.
-Art. 13
-Vorerbschaft und Vorvermächtnis
-1 Wenn bei einer Vorerbschaft oder einem Vorvermächtnis die Substanz erhalten werden muss, ist für die
+# 3 Steuerobjekt
 
-Bemessung der kapitalisierte Ertragswert des Nachlasses massgebend.
-2 Wird die Vorerbschaft oder das Vorvermächtnis endgültig erworben, ist die ordentliche Erbschaftssteuer
+###### Art. 7 Erbschaftssteuer
 
-zu entrichten. Bereits bezahlte Erbschaftssteuern sind zinslos anzurechnen.
-3 Bei der Nacherbeneinsetzung auf den Überrest gelten die ordentlichen Bewertungsgrundsätze.
+<sup>1</sup> Der Vermögenserwerb von Todes wegen (gesetzliche, erbvertragliche oder testamentarische Erbfolge, Vermächtnis, Schenkung auf den Todesfall) unterliegt der Erbschaftssteuer.
 
-Art. 14
-Unternehmensnachfolge
-1 Als Wert des beweglichen Geschäftsvermögens gilt der für die Einkommenssteuer massgebliche
+###### Art. 8 Schenkungssteuer
 
-Buchwert.
-2 Für Wertschriften des Privatvermögens gilt der Steuerwert.
+<sup>1</sup> Als Schenkung gilt jede freiwillige und unentgeltliche Zuwendung von Geld, Sachen oder Rechten irgendwelcher Art mit Einschluss des Erbauskaufes, des Erbvorbezugs, der Errichtung einer Stiftung sowie des schenkungsweisen Erlasses von Verbindlichkeiten.
 
-Art. 15
-Grundstücke und Wasserkräfte
-Als Wert von Grundstücken und Wasserkräften gilt der amtliche Wert gemäss Steuergesetz.
-Art. 16
-Sachliche Abzüge
-1 Die steuerpflichtige Person ist berechtigt, vom Wert der Zuwendung abzuziehen
+<sup>2</sup> Als gemischte Schenkung gilt ein entgeltliches Rechtsgeschäft, bei dem ein offensichtliches Missverhältnis zwischen Leistung und Gegenleistung besteht. Der Schenkungssteuer unterliegt der durch die Gegenleistung nicht gedeckte Wert der Leistung.
 
-a
+###### Art. 9 \* Zuwendungen unter Ehegatten, unter Personen in eingetragener Partnerschaft und an Nachkommen[^4]
 
-Erbschaftsschulden,
+<sup>1</sup> Steuerfrei sind:
 
-b
+- a \* Unentgeltliche Zuwendungen sowie ein Vermögenserwerb von Todes wegen unter Ehegatten und Personen in eingetragener Partnerschaft,
+- b unentgeltliche Zuwendungen an Nachkommen, Stief- oder Pflegekind sowie ein Vermögenserwerb von Todes wegen durch Nachkommen, Stief- oder Pflegekinder. Für Pflegekinder entfällt die Besteuerung, sofern das Pflegeverhältnis mindestens zwei Jahre gedauert hat.[^5]
 
-Erbgangsschulden,
+# 4 Zeitliche Bemessung
 
-c
+###### Art. 10
 
-Vermächtnisse,
+<sup>1</sup> Der Steueranspruch entsteht zum Zeitpunkt des Vermögenserwerbes.
 
-d
+<sup>2</sup> Ist der Vermögenserwerb mit Bedingungen verbunden, ist der Zeitpunkt des Eintritts der Bedingungen massgebend.
 
-Unterhaltsansprüche der Hausgenossen gemäss Artikel 606 des Schweizerischen
-Zivilgesetzbuches [SR 210] (ZGB),
+# 5 Sachliche Bemessung
 
-e
+###### Art. 11 Grundsatz
 
-Vorausbezüge für Kinder, die noch in Ausbildung stehen oder gebrechlich sind, gemäss Artikel
-631 Absatz 2 des ZGB,
+<sup>1</sup> Für die Bewertung ist unter Vorbehalt der nachstehenden Bestimmungen der Verkehrswert zum Zeitpunkt des Vermögenserwerbs massgebend.
 
-f
+###### Art. 12 Rechte
 
-Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungs- und Erbschaftsklagen,
+<sup>1</sup> Rechte werden bei ihrer Errichtung, ihrer Übertragung oder dem Verzicht darauf nach dem Kapitalwert bewertet.
 
-g
+###### Art. 13 Vorerbschaft und Vorvermächtnis
 
-bei Einreichung der Steuererklärung tatsächlich vollzogene Schenkungen an Institutionen nach
-Artikel 6,
+<sup>1</sup> Wenn bei einer Vorerbschaft oder einem Vorvermächtnis die Substanz erhalten werden muss, ist für die Bemessung der kapitalisierte Ertragswert des Nachlasses massgebend.
 
-h
+<sup>2</sup> Wird die Vorerbschaft oder das Vorvermächtnis endgültig erworben, ist die ordentliche Erbschaftssteuer zu entrichten. Bereits bezahlte Erbschaftssteuern sind zinslos anzurechnen.
 
-die auf dem Schenkungsobjekt lastenden Schulden,
+<sup>3</sup> Bei der Nacherbeneinsetzung auf den Überrest gelten die ordentlichen Bewertungsgrundsätze.
 
-i
+###### Art. 14 Unternehmensnachfolge
 
-den Kapitalwert eines die Zuwendung belastenden Rechts,
+<sup>1</sup> Als Wert des beweglichen Geschäftsvermögens gilt der für die Einkommenssteuer massgebliche Buchwert.
 
-k
+<sup>2</sup> Für Wertschriften des Privatvermögens gilt der Steuerwert.
 
-bei der Unternehmensnachfolge 100 Prozent [Fassung vom 24. 2. 2008] des reinen
-Geschäftsvermögens.
+###### Art. 15 Grundstücke und Wasserkräfte
 
-2 Handelt es sich bei der Zuwendung um ein Vermächtnis, ist der Abzug im Sinne von Absatz 1
+<sup>1</sup> Als Wert von Grundstücken und Wasserkräften gilt der amtliche Wert gemäss Steuergesetz.
 
-Buchstabe c nur auf Untervermächtnisse anwendbar.
-Art. 17
-Persönliche Abzüge
-1 Von Zuwendungen können 12 000 Franken abgezogen werden. [Fassung vom 13. 8. 2008]
+###### Art. 16 Sachliche Abzüge
 
-2 Erhält jemand mehrfach Zuwendungen von der gleichen Person, wird der Abzug innert fünf Jahren
+<sup>1</sup> Die steuerpflichtige Person ist berechtigt, vom Wert der Zuwendung abzuziehen
 
-insgesamt nur einmal gewährt. Dies gilt auch, wenn die ersten Zuwendungen nicht nach den Vorschriften
-dieses Gesetzes besteuert worden sind.
-3 ... [Aufgehoben am 23. 11. 2004]
+- a Erbschaftsschulden,
+- b Erbgangsschulden,
+- c Vermächtnisse,
+- d Unterhaltsansprüche der Hausgenossen gemäss Artikel 606 des Schweizerischen Zivilgesetzbuches[^6] (ZGB),
+- e Vorausbezüge für Kinder, die noch in Ausbildung stehen oder gebrechlich sind, gemäss Artikel 631 Absatz 2 des ZGB,
+- f Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungs- und Erbschaftsklagen,
+- g bei Einreichung der Steuererklärung tatsächlich vollzogene Schenkungen an Institutionen nach Artikel 6,
+- h die auf dem Schenkungsobjekt lastenden Schulden,
+- i den Kapitalwert eines die Zuwendung belastenden Rechts,
+- k \* bei der Unternehmensnachfolge 100 Prozent des reinen Geschäftsvermögens.
 
-VI. Steuerberechnung
-Art. 18 [Fassung vom 13. 8. 2008]
-Tarif
-Der Ansatz der zu entrichtenden Erbschafts- und Schenkungssteuer beträgt
-Steuersatz
-in Prozent
+<sup>2</sup> Handelt es sich bei der Zuwendung um ein Vermächtnis, ist der Abzug im Sinne von Absatz 1 Buchstabe c nur auf Untervermächtnisse anwendbar.
 
-steuerbarer Vermögenserwerb
-in Franken
+###### Art. 17 Persönliche Abzüge
 
-1,00 für die ersten
+<sup>1</sup> Von Zuwendungen können 12'000 Franken abgezogen werden. \*
 
-110 600
+<sup>2</sup> Erhält jemand mehrfach Zuwendungen von der gleichen Person, wird der Abzug innert fünf Jahren insgesamt nur einmal gewährt. Dies gilt auch, wenn die ersten Zuwendungen nicht nach den Vorschriften dieses Gesetzes besteuert worden sind.
 
-1,25 für die weiteren
+<sup>3</sup> … \*
 
-110 600
+# 6 Steuerberechnung
 
-1,50 für die weiteren
+###### Art. 18 \* Tarif
 
-110 600
+<sup>1</sup> Der Ansatz der zu entrichtenden Erbschafts- und Schenkungssteuer beträgt
 
-1,75 für die weiteren
+| Steuersatz in Prozent | steuerbarer Vermögenserwerb in Franken |
+|---|---|
+| 1,00 für die ersten | 110'600 |
+| 1,25 für die weiteren | 110'600 |
+| 1,50 für die weiteren | 110'600 |
+| 1,75 für die weiteren | 110'600 |
+| 2,00 für die weiteren | 110'600 |
+| 2,25 für die weiteren | 110'600 |
+| 2,50 für jeden weiteren Vermögenserwerb |  |
 
-110 600
+###### Art. 19 Steuerbetrag
 
-2,00 für die weiteren
+<sup>1</sup> Die Erbschafts- und Schenkungssteuer beträgt
 
-110 600
+- a \*…
+- b das Sechsfache des Tarifs für Eltern, Stiefeltern, Pflegeeltern, Geschwister, Halbgeschwister, Grosseltern, Stief- und Pflegegrosseltern sowie für Personen, die zum Zeitpunkt der Entstehung des Steueranspruchs mit der zuwendenden Person seit mindestens zehn Jahren in Wohngemeinschaft mit gleichem steuerrechtlichem Wohnsitz gelebt haben,
+- c das Elffache des Tarifs für Neffen, Nichten, Schwiegerkinder, Schwiegereltern, Onkel und Tanten,
+- d das Sechzehnfache des Tarifs für die übrigen steuerpflichtigen Personen.
 
-2,25 für die weiteren
+<sup>2</sup> Pflegekinder, bei denen das Pflegeverhältnis weniger als zwei Jahre gedauert hat, werden nach Absatz 1 Buchstabe b besteuert. \*
 
-110 600
+###### Art. 20 Berechnungsregeln
 
-2,50 für jeden weiteren Vermögenserwerb
-Art. 19
-Steuerbetrag
-1 Die Erbschafts- und Schenkungssteuer beträgt
+<sup>1</sup> Der Steuersatz richtet sich nach dem Gesamtbetrag aller Zuwendungen, sofern die erwerbende Person innert fünf Jahren mehrere Zuwendungen von der gleichen Person erhalten hat.
 
-a
+<sup>2</sup> Ist die erwerbende Person nur für einen Teil der Zuwendung im Kanton Bern steuerpflichtig, berechnet sich die Steuer zum Satz des gesamten Vermögensanfalls. Das Gleiche gilt sinngemäss für die Steuerfreibeträge und die Abzüge.
 
-... [Aufgehoben am 23. 11. 2004]
+<sup>3</sup> Die Passiven sind im Verhältnis zu den im Kanton Bern steuerbaren Aktiven zu berücksichtigen.
 
-b
+###### Art. 21 Steuerermässigung[^7]
 
-das Sechsfache des Tarifs für Eltern, Stiefeltern, Pflegeeltern, Geschwister, Halbgeschwister,
-Grosseltern, Stief- und Pflegegrosseltern sowie für Personen, die zum Zeitpunkt der Entstehung
-des Steueranspruchs mit der zuwendenden Person seit mindestens zehn Jahren in
-Wohngemeinschaft mit gleichem steuerrechtlichem Wohnsitz gelebt haben,
+<sup>1</sup> Die Steuer ermässigt sich um 100 Prozent, wenn und soweit eine Beteiligung an einer Kapitalgesellschaft oder Genossenschaft übertragen wird, die einen Geschäftsbetrieb führt, die übernehmende Person im Geschäftsbetrieb als Arbeitnehmer in leitender Funktion tätig ist und den steuerrechtlichen Wohnsitz im Kanton Bern hat. \*
 
-c
+<sup>2</sup> Die gleiche Ermässigung wird gewährt für eine Beteiligung an einer Holdinggesellschaft, sofern diese mindestens eine Mehrheitsbeteiligung an einer Betriebsgesellschaft besitzt und die übernehmende Person in dieser Betriebsgesellschaft in leitender Funktion tätig ist.
 
-das Elffache des Tarifs für Neffen, Nichten, Schwiegerkinder, Schwiegereltern, Onkel und
-Tanten,
+<sup>3</sup> Eine Beteiligung liegt vor, wenn die Beteiligungsrechte mindestens 40 Prozent des einbezahlten Grund- oder Stammkapitals ausmachen oder die übernehmende Person über mindestens 40 Prozent der Stimmrechte an der Gesellschaft oder Genossenschaft verfügt.
 
-d
+###### Art. 22 Aufhebung der Ermässigung[^8]
 
-das Sechzehnfache des Tarifs für die übrigen steuerpflichtigen Personen.
+<sup>1</sup> Die Ermässigung nach Artikel 16 Absatz 1 Buchstabe k entfällt insoweit, als innert zehn Jahren seit dem Übergang der Anteil an der Personenunternehmung ganz oder teilweise entgeltlich veräussert wird. Im diesem Fall wird eine Nachsteuer erhoben. \*
 
-2 Pflegekinder, bei denen das Pflegeverhältnis weniger als zwei Jahre gedauert hat, werden nach Absatz
+<sup>2</sup> Die Ermässigung nach Artikel 21 entfällt, wenn innert zehn Jahren seit dem Übergang die Beteiligung entgeltlich veräussert wird, an eine Person zugewendet wird, die die Voraussetzungen für die Ermässigung nicht erfüllt, die Höhe der Beteiligung unter 40 Prozent fällt, die leitende Funktion in der Gesellschaft oder Genossenschaft aufgegeben wird oder die übernehmende Person den Wohnsitz im Kanton aufgibt. In diesem Fall wird eine Nachsteuer im Umfang der ermässigten Steuer erhoben.[^9] \*
 
-1 Buchstabe b besteuert. [Fassung vom 23. 11. 2004]
-Art. 20
-Berechnungsregeln
-1 Der Steuersatz richtet sich nach dem Gesamtbetrag aller Zuwendungen, sofern die erwerbende Person
+###### Art. 23 Ausgleich der kalten Progression
 
-innert fünf Jahren mehrere Zuwendungen von der gleichen Person erhalten hat.
-2 Ist die erwerbende Person nur für einen Teil der Zuwendung im Kanton Bern steuerpflichtig, berechnet
+<sup>1</sup> Die Folgen der kalten Progression werden durch gleichmässige Anpassung des Tarifs und der persönlichen Abzüge voll ausgeglichen. Die persönlichen Abzüge sind auf 1000 Franken, die Tarifstufen auf 100 Franken aufzurunden.
 
-sich die Steuer zum Satz des gesamten Vermögensanfalls. Das Gleiche gilt sinngemäss für die
-Steuerfreibeträge und die Abzüge.
-3 Die Passiven sind im Verhältnis zu den im Kanton Bern steuerbaren Aktiven zu berücksichtigen.
+<sup>2</sup> Der Regierungsrat beschliesst die Anpassung, wenn sich der Landesindex der Konsumentenpreise seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung um zehn Prozent erhöht hat. Massgeblich ist der Indexstand ein Jahr vor Inkrafttreten dieses Gesetzes oder der Anpassung.
 
-Art. 21
-Steuerermässigung [Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des
-Publikationsgesetzes berichtigt.]
-1 Die Steuer ermässigt sich um 100 Prozent [Fassung vom 24. 2. 2008] , wenn und soweit eine Beteiligung
+<sup>3</sup> Der Regierungsrat orientiert den Grossen Rat über die beschlossene Anpassung.
 
-an einer Kapitalgesellschaft oder Genossenschaft übertragen wird, die einen Geschäftsbetrieb führt, die
-übernehmende Person im Geschäftsbetrieb als Arbeitnehmer in leitender Funktion tätig ist und den
-steuerrechtlichen Wohnsitz im Kanton Bern hat.
-2 Die gleiche Ermässigung wird gewährt für eine Beteiligung an einer Holdinggesellschaft, sofern diese
+# 7 Verfahren
 
-mindestens eine Mehrheitsbeteiligung an einer Betriebsgesellschaft besitzt und die übernehmende Person
-in dieser Betriebsgesellschaft in leitender Funktion tätig ist.
-3 Eine Beteiligung liegt vor, wenn die Beteiligungsrechte mindestens 40 Prozent des einbezahlten Grund-
+###### Art. 24 Grundsatz
 
-oder Stammkapitals ausmachen oder die übernehmende Person über mindestens 40 Prozent der
-Stimmrechte an der Gesellschaft oder Genossenschaft verfügt.
-Art. 22
-Aufhebung der Ermässigung [Durch die Redaktionskommisssion am 12. Mai 2000 in Anwendung von Artikel 25
-des Publikationsgesetzes berichtigt.]
-1 Die Ermässigung nach Artikel 16 Absatz 1 Buchstabe k entfällt insoweit, als innert zehn Jahren seit dem
+<sup>1</sup> Auf das Veranlagungs- und Rechtsmittelverfahren sind unter Vorbehalt der nachfolgenden Bestimmungen die Vorschriften des Steuergesetzes anwendbar.
 
-Übergang [Fassung vom 24. 2. 2008] der Anteil an der Personenunternehmung ganz oder teilweise
-entgeltlich veräussert wird. Im diesem Fall wird eine Nachsteuer erhoben.
-2 Die Ermässigung nach Artikel 21 entfällt, wenn innert zehn Jahren seit dem Übergang [Fassung vom 24.
+###### Art. 25 Meldepflicht
 
-2. 2008] die Beteiligung entgeltlich veräussert wird, an eine Person zugewendet wird, die die
+<sup>1</sup> Die nach diesem Gesetz steuerpflichtigen Personen haben steuerbare Zuwendungen spätestens 90 Tage nach Ablauf des Kalenderjahres, in dem die Zuwendung erfolgt ist, der kantonalen Steuerverwaltung zu melden.
 
-Voraussetzungen für die Ermässigung nicht erfüllt, die Höhe der Beteiligung unter 40 Prozent fällt, die
-leitende Funktion in der Gesellschaft oder Genossenschaft aufgegeben wird oder die übernehmende
-Person den Wohnsitz im Kanton aufgibt. In diesem Fall wird eine Nachsteuer im Umfang der ermässigten
-Steuer erhoben. [Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des
-Publikationsgesetzes berichtigt.]
+###### Art. 26 Anzeigepflicht
 
-Art. 23
-Ausgleich der kalten Progression
-1 Die Folgen der kalten Progression werden durch gleichmässige Anpassung des Tarifs und der
+<sup>1</sup> Sämtliche Behörden, Mitarbeiterinnen und Mitarbeiter des Kantons Bern und der Gemeinden sowie die praktizierenden Notarinnen und Notare des Kantons Bern sind verpflichtet, der kantonalen Steuerverwaltung Steuerfälle, die ihnen in Ausübung amtlicher Funktionen zur Kenntnis gelangen, innert 30 Tagen anzuzeigen.
 
-persönlichen Abzüge voll ausgeglichen. Die persönlichen Abzüge sind auf 1000 Franken, die Tarifstufen
-auf 100 Franken aufzurunden.
-2 Der Regierungsrat beschliesst die Anpassung, wenn sich der Landesindex der Konsumentenpreise seit
+<sup>2</sup> Die Zivilstandsbeamtinnen und -beamten haben der kantonalen Steuerverwaltung periodisch Auszüge aus dem Todesregister einzureichen.
 
-Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung um zehn Prozent erhöht hat. Massgeblich
-ist der Indexstand ein Jahr vor Inkrafttreten dieses Gesetzes oder der Anpassung.
-3 Der Regierungsrat orientiert den Grossen Rat über die beschlossene Anpassung.
+###### Art. 27 Steuererklärung
 
-VII. Verfahren
-Art. 24
-Grundsatz
-Auf das Veranlagungs- und Rechtsmittelverfahren sind unter Vorbehalt der nachfolgenden Bestimmungen
-die Vorschriften des Steuergesetzes anwendbar.
-Art. 25
-Meldepflicht
-Die nach diesem Gesetz steuerpflichtigen Personen haben steuerbare Zuwendungen spätestens 90 Tage
-nach Ablauf des Kalenderjahres, in dem die Zuwendung erfolgt ist, der kantonalen Steuerverwaltung zu
-melden.
-Art. 26
-Anzeigepflicht
-1 Sämtliche Behörden, Mitarbeiterinnen und Mitarbeiter des Kantons Bern und der Gemeinden sowie die
+<sup>1</sup> Erhält die kantonale Steuerverwaltung von einem Erbschafts- oder Schenkungssteuertatbestand Kenntnis, kann sie der steuerpflichtigen Person eine Steuererklärung zustellen und Belege einverlangen.
 
-praktizierenden Notarinnen und Notare des Kantons Bern sind verpflichtet, der kantonalen
-Steuerverwaltung Steuerfälle, die ihnen in Ausübung amtlicher Funktionen zur Kenntnis gelangen, innert
-30 Tagen anzuzeigen.
-2 Die Zivilstandsbeamtinnen und -beamten haben der kantonalen Steuerverwaltung periodisch Auszüge
+<sup>2</sup> Die Steuererklärung ist innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung samt Belegen einzureichen.
 
-aus dem Todesregister einzureichen.
-Art. 27
-Steuererklärung
-1 Erhält die kantonale Steuerverwaltung von einem Erbschafts- oder Schenkungssteuertatbestand
+<sup>3</sup> Geht eine Erbschaft auf mehrere Personen über, haben diese die Möglichkeit, eine gemeinsame Steuererklärung einzureichen. Sämtliche steuerpflichtigen Personen sind für das richtige und rechtzeitige Einreichen verantwortlich.
 
-Kenntnis, kann sie der steuerpflichtigen Person eine Steuererklärung zustellen und Belege einverlangen.
+<sup>4</sup> Die vollständig ausgefüllte Steuererklärung muss die Unterschriften der steuerpflichtigen Personen oder einer bevollmächtigten Vertretung enthalten.
 
-2 Die Steuererklärung ist innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung samt
+###### Art. 28 Nachsteuer und Steuerstrafrecht
 
-Belegen einzureichen.
-3 Geht eine Erbschaft auf mehrere Personen über, haben diese die Möglichkeit, eine gemeinsame
+<sup>1</sup> Auf das Nachsteuerverfahren und das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes anwendbar.
 
-Steuererklärung einzureichen. Sämtliche steuerpflichtigen Personen sind für das richtige und rechtzeitige
-Einreichen verantwortlich.
-4 Die vollständig ausgefüllte Steuererklärung muss die Unterschriften der steuerpflichtigen Personen oder
+# 8 Bezug und Sicherung
 
-einer bevollmächtigten Vertretung enthalten.
-Art. 28
-Nachsteuer und Steuerstrafrecht
-Auf das Nachsteuerverfahren und das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes
-anwendbar.
-VIII. Bezug und Sicherung
-Art. 29
-Grundsatz
-Auf den Bezug der Steuern sind unter Vorbehalt der nachfolgenden Bestimmungen die Vorschriften des
-Steuergesetzes anwendbar.
-Art. 30
-Haftung
-1 Die Erben haften solidarisch bis zum Betrag ihrer Erbanteile für die gesamte Erbschaftssteuer aus dem
+###### Art. 29 Grundsatz
 
-jeweiligen Erbgang einschliesslich der auf die Vermächtnisse entfallenden Steuern.
-2 Für die Schenkungssteuer haftet die schenkende Person solidarisch mit der steuerpflichtigen Person.
+<sup>1</sup> Auf den Bezug der Steuern sind unter Vorbehalt der nachfolgenden Bestimmungen die Vorschriften des Steuergesetzes anwendbar.
 
-Art. 31 [Fassung vom 16. 6. 2011]
-Gesetzliches Pfandrecht
-Zu Gunsten des Kantons besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe c
-des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
-ZGB) [BSG 211.1] zur Sicherung der Erbschafts- oder Schenkungssteuer an den von Todes wegen oder
-durch Schenkung erworbenen Grundstücken.
-Art. 32
-Anrechnung und Rückerstattung
-1 Soweit Zuwendungen zu Lebzeiten im Erbfall auszugleichen sind, wird die bezahlte Schenkungssteuer
+###### Art. 30 Haftung
 
-zinslos angerechnet oder die zu viel bezahlte Steuer zinslos zurückerstattet.
-2 Soweit Erlöse aus der Teil- oder Totalliquidation einer Kapitalgesellschaft der Einkommenssteuer
+<sup>1</sup> Die Erben haften solidarisch bis zum Betrag ihrer Erbanteile für die gesamte Erbschaftssteuer aus dem jeweiligen Erbgang einschliesslich der auf die Vermächtnisse entfallenden Steuern.
 
-unterworfen werden, sind die auf dem Unterschied zwischen dem Nominalwert der Anteile und den nach
-Artikel 14 Absatz 2 massgeblichen Wert erhobenen Erbschafts- und Schenkungssteuern zinslos
-zurückzuerstatten, sofern die Liquidation innert zehn Jahren ab Eröffnung des Erbganges abgeschlossen
-ist.
-Art. 33
-Anteil der Gemeinden
-1 Vom Ertrag der Erbschafts- und Schenkungssteuern einschliesslich der Nachsteuern fallen 20 Prozent
+<sup>2</sup> Für die Schenkungssteuer haftet die schenkende Person solidarisch mit der steuerpflichtigen Person.
 
-derjenigen Einwohnergemeinde zu, in der die Erblasserin oder der Erblasser zur Zeit des Todes bzw. die
-Schenkerin oder der Schenker zur Zeit der Schenkung steuerrechtlichen Wohnsitz gehabt hat.
-2 Befindet sich der steuerrechtliche Wohnsitz der Erblasserin, des Erblassers, der Schenkerin oder des
+###### Art. 31 \* Gesetzliches Pfandrecht
 
-Schenkers ausserhalb des Kantons, so fällt der Anteil an die Einwohnergemeinden, in denen die in
-steuerpflichtiger Weise erworbenen Grundstücke oder Rechte daran liegen.
-IX. Übergangs- und Schlussbestimmungen
-Art. 34
-Altrechtliche Fälle
+<sup>1</sup> Zu Gunsten des Kantons besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe c des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB)[^10] zur Sicherung der Erbschafts- oder Schenkungssteuer an den von Todes wegen oder durch Schenkung erworbenen Grundstücken.
 
-1 Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten
+###### Art. 32 Anrechnung und Rückerstattung
 
-die Bestimmungen des bisherigen Rechts.
-2 Die bis zum Inkrafttreten dieses Gesetzes auf dem Verkehrswert erhobene Erbschafts- oder
+<sup>1</sup> Soweit Zuwendungen zu Lebzeiten im Erbfall auszugleichen sind, wird die bezahlte Schenkungssteuer zinslos angerechnet oder die zu viel bezahlte Steuer zinslos zurückerstattet.
 
-Schenkungssteuer ist zinslos zurückzuerstatten, wenn Aufwertungen von Geschäftsvermögen oder Erlöse
-aus der Teil- oder Totalliquidation einer Kapitalgesellschaft oder Genossenschaft nach dem Steuergesetz
-der Einkommenssteuer unterworfen werden.
-Art. 35
-Anwendung des neuen Gesetzes
-1 Die Bestimmungen dieses Gesetzes über das Verfahrensrecht, das Steuerstrafrecht und den
+<sup>2</sup> Die auf dem Übergang von Beteiligungen an einer Kapitalgesellschaft oder Genossenschaft erhobenen Erbschafts- und Schenkungssteuern können bei einer innert zehn Jahren abgeschlossenen Teil- oder Totalliquidation zur Vermeidung einer doppelten Belastung der gleichen Werte anteilsmässig zurückgefordert werden. Die Rückerstattung ist beschränkt auf die Höhe der Einkommenssteuer, die auf diesen Werten erhoben worden ist. Der Antrag auf Rückerstattung ist innerhalb eines Jahres seit Vorliegen der rechtskräftigen Einkommenssteuerveranlagung zu stellen. \*
 
-Steuerbezug finden mit Inkrafttreten dieses Gesetzes Anwendung, auch wenn der Erbgang vor dem
-Inkrafttreten stattgefunden hat oder die Schenkung vor diesem Zeitpunkt vollzogen worden ist.
-2 Das Verwaltungsgericht bleibt für die Behandlung von Beschwerden, die bereits hängig sind, zuständig.
+###### Art. 33 Anteil der Gemeinden
 
-Art. 36
-Aufhebung eines Erlasses
-Das Gesetz über die Erbschafts- und Schenkungssteuer vom 6. April 1919 wird aufgehoben.
-Art. 37
-Inkrafttreten
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Bern, 23. November 1999
-Im Namen des Grossen Rates
-Der Präsident: Neuenschwander
-Der Vizestaatsschreiber: Krähenbühl
-RRB Nr. 3037 vom 20. September 2000:
-Inkraftsetzung auf den 1. Januar 2001
-Anhang
-23.11.1999 G
-BAG 00–125, in Kraft am 1. 1. 2001
-Änderungen
-23.11.2004 G
-Steuergesetz, BAG 05–27 (II.), in Kraft am 1. 1. 2006
-8.9.2005 G
-BAG 06–39, in Kraft am 1. 1. 2007
-24.2.2008 G
-Steuergesetz, BAG 08–28 (II.), in Kraft am 1. 1. 2008
-13.8.2008 G
-BAG 08–87, in Kraft am 1. 6. 2008
-16.6.2011 G
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
-2012
+<sup>1</sup> Vom Ertrag der Erbschafts- und Schenkungssteuern einschliesslich der Nachsteuern fallen 20 Prozent derjenigen Einwohnergemeinde zu, in der die Erblasserin oder der Erblasser zur Zeit des Todes bzw. die Schenkerin oder der Schenker zur Zeit der Schenkung steuerrechtlichen Wohnsitz gehabt hat.
+
+<sup>2</sup> Befindet sich der steuerrechtliche Wohnsitz der Erblasserin, des Erblassers, der Schenkerin oder des Schenkers ausserhalb des Kantons, so fällt der Anteil an die Einwohnergemeinden, in denen die in steuerpflichtiger Weise erworbenen Grundstücke oder Rechte daran liegen.
+
+# 9 Übergangs- und Schlussbestimmungen
+
+###### Art. 34 Altrechtliche Fälle
+
+<sup>1</sup> Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten die Bestimmungen des bisherigen Rechts.
+
+<sup>2</sup> Die bis zum Inkrafttreten dieses Gesetzes auf dem Verkehrswert erhobene Erbschafts- oder Schenkungssteuer ist zinslos zurückzuerstatten, wenn Aufwertungen von Geschäftsvermögen oder Erlöse aus der Teil- oder Totalliquidation einer Kapitalgesellschaft oder Genossenschaft nach dem Steuergesetz der Einkommenssteuer unterworfen werden.
+
+###### Art. 35 Anwendung des neuen Gesetzes
+
+<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Verfahrensrecht, das Steuerstrafrecht und den Steuerbezug finden mit Inkrafttreten dieses Gesetzes Anwendung, auch wenn der Erbgang vor dem Inkrafttreten stattgefunden hat oder die Schenkung vor diesem Zeitpunkt vollzogen worden ist.
+
+<sup>2</sup> Das Verwaltungsgericht bleibt für die Behandlung von Beschwerden, die bereits hängig sind, zuständig.
+
+###### Art. 36 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz über die Erbschafts- und Schenkungssteuer vom 6. April 1919 wird aufgehoben.
+
+###### Art. 37 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 23. November 1999 Im Namen des Grossen Rates Der Präsident: Neuenschwander Der Vizestaatsschreiber: Krähenbühl
+
+RRB Nr. 3037 vom 20. September 2000: Inkraftsetzung auf den 1. Januar 2001
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 23.11.1999 | 01.01.2001 | Erlass | Erstfassung | 00-125 |
+| 23.11.2004 | 01.01.2006 | Art. 9 | geändert | 05-27 |
+| 23.11.2004 | 01.01.2006 | Art. 17 Abs. 3 | aufgehoben | 05-27 |
+| 23.11.2004 | 01.01.2006 | Art. 19 Abs. 1, a | aufgehoben | 05-27 |
+| 23.11.2004 | 01.01.2006 | Art. 19 Abs. 2 | geändert | 05-27 |
+| 08.09.2005 | 01.01.2007 | Art. 3 Abs. 2 | geändert | 06-39 |
+| 08.09.2005 | 01.01.2007 | Art. 5 | Titel geändert | 06-39 |
+| 08.09.2005 | 01.01.2007 | Art. 5 Abs. 1 | geändert | 06-39 |
+| 08.09.2005 | 01.01.2007 | Art. 9 Abs. 1, a | geändert | 06-39 |
+| 24.02.2008 | 01.01.2008 | Art. 4 Abs. 2 | geändert | 08-28 |
+| 24.02.2008 | 01.01.2008 | Art. 6 Abs. 1 | geändert | 08-28 |
+| 24.02.2008 | 01.01.2008 | Art. 16 Abs. 1, k | geändert | 08-28 |
+| 24.02.2008 | 01.01.2008 | Art. 21 Abs. 1 | geändert | 08-28 |
+| 24.02.2008 | 01.01.2008 | Art. 22 Abs. 1 | geändert | 08-28 |
+| 24.02.2008 | 01.01.2008 | Art. 22 Abs. 2 | geändert | 08-28 |
+| 13.08.2008 | 01.06.2008 | Art. 17 Abs. 1 | geändert | 08-87 |
+| 13.08.2008 | 01.06.2008 | Art. 18 | geändert | 08-87 |
+| 16.06.2011 | 01.01.2012 | Art. 31 | geändert | 11-116 |
+| 26.03.2013 | 01.01.2014 | Art. 32 Abs. 2 | geändert | 13-77 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.11.1999 | 01.01.2001 | Erstfassung | 00-125 |
+| Art. 3 Abs. 2 | 08.09.2005 | 01.01.2007 | geändert | 06-39 |
+| Art. 4 Abs. 2 | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 5 | 08.09.2005 | 01.01.2007 | Titel geändert | 06-39 |
+| Art. 5 Abs. 1 | 08.09.2005 | 01.01.2007 | geändert | 06-39 |
+| Art. 6 Abs. 1 | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 9 | 23.11.2004 | 01.01.2006 | geändert | 05-27 |
+| Art. 9 Abs. 1, a | 08.09.2005 | 01.01.2007 | geändert | 06-39 |
+| Art. 16 Abs. 1, k | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 17 Abs. 1 | 13.08.2008 | 01.06.2008 | geändert | 08-87 |
+| Art. 17 Abs. 3 | 23.11.2004 | 01.01.2006 | aufgehoben | 05-27 |
+| Art. 18 | 13.08.2008 | 01.06.2008 | geändert | 08-87 |
+| Art. 19 Abs. 1, a | 23.11.2004 | 01.01.2006 | aufgehoben | 05-27 |
+| Art. 19 Abs. 2 | 23.11.2004 | 01.01.2006 | geändert | 05-27 |
+| Art. 21 Abs. 1 | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 22 Abs. 1 | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 22 Abs. 2 | 24.02.2008 | 01.01.2008 | geändert | 08-28 |
+| Art. 31 | 16.06.2011 | 01.01.2012 | geändert | 11-116 |
+| Art. 32 Abs. 2 | 26.03.2013 | 01.01.2014 | geändert | 13-77 |
+
+[^1]: BSG 101.1
+[^2]: BSG 661.11
+[^3]: BSG 661.11
+[^4]: Durch die Redaktionskommission am 21. April 2006 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt
+[^5]: Durch die Redaktionskommission am 21. April 2006 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt
+[^6]: SR 210
+[^7]: Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt
+[^8]: Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt
+[^9]: Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt
+[^10]: BSG 211.1
