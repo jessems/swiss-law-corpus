@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordonnance du 15 juin 2001 sur la protection des sites de reproduction de batraciens d'importance nationale (Ordonnance sur les batraciens, OBat)"
 short: "OBat"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20100201-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la protection des sites de reproduction de batraciens
 d’importance nationale
 (Ordonnance sur les batraciens, OBat)
-du 15 juin 2001 (Etat le 1er février 2010)
+du 15 juin 2001 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection de la
@@ -138,16 +138,16 @@ sont applicables.
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I 4 de l’O du 15 janv. 2003 concernant la modification de la
 réglementation sur la consultation dans les ordonnances en matière de biotopes selon
 l’art. 18a LPN (RO 2003 249).
 
-451.34
-
-Batraciens
+O sur les batraciens
 
 Art. 7
+
+451.34
 
 Dérogations aux buts de la protection
 
@@ -262,10 +262,10 @@ vues par la présente ordonnance.
 du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)7. 8
 3 Lorsque des objets de la présente ordonnance comprennent des surfaces donnant
 
-droit à des contributions selon l’art. 4 de l’ordonnance du 7 décembre 1998 sur les
-paiements directs9, les contributions pour ces surfaces sont allouées en application
-de l’art. 3, al. 3, de l’ordonnance du 4 avril 2001 sur la qualité écologique10 et non
-pas des art. 18 et 19 OPN. 11
+droit à des contributions selon les art. 55 à 62 de l’ordonnance du 23 octobre 2013
+sur les paiements directs9, les contributions pour l’entretien régulier de ces surfaces
+sont allouées en application de l’ordonnance sur les paiements directs et non pas des
+art. 18 et 19 OPN.10
 Art. 15
 
 Recommandations de l’OFEV
@@ -277,31 +277,30 @@ la protection et l’entretien des sites de reproduction de batraciens.
 8
 9
 10
-11
 
 4
 
 RS 451.1
 Nouvelle teneur selon l’art. 18 ch. 2 de l’O du 13 janv. 2010 sur les prairies sèches,
-en vigueur depuis le 1er fév. 2010 (RS 451.37).
+en vigueur depuis le 1er fév. 2010 (RO 2010 283).
 RS 910.13
-RS 910.14
-Introduit par l’art. 18 ch. 2 de l’O du 13 janv. 2010 sur les prairies sèches, en vigueur
-depuis le 1er fév. 2010 (RS 451.37).
+Introduit par l’art. 18 ch. 2 de l’O du 13 janv. 2010 sur les prairies sèches (RO 2010 283).
+Nouvelle teneur selon le ch. 5 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 
-451.34
-
-Batraciens
+O sur les batraciens
 
 Art. 16
+
+451.34
 
 Disposition transitoire
 
 1 La protection des objets mentionnés dans l’annexe 4 est régie, jusqu’à la décision
 
-d’inscription dans l’annexe 1 ou 2, par l’art. 29, al. 1, let. a, OPN12 ainsi que par
+d’inscription dans l’annexe 1 ou 2, par l’art. 29, al. 1, let. a, OPN11 ainsi que par
 l’art. 10 de la présente ordonnance.
-2 Ces objets sont décrits dans les documents de la consultation du 21 juin 199413. Ils
+2 Ces objets sont décrits dans les documents de la consultation du 21 juin 199412. Ils
 
 peuvent être consultés auprès des services désignés à l’art. 4, al. 2.
 Art. 17
@@ -310,8 +309,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2001.
 
+11
 12
-13
 
 RS 451.1
 Non publiés au RO, ces documents ne figurent pas dans le présent recueil.
@@ -322,7 +321,7 @@ Non publiés au RO, ces documents ne figurent pas dans le présent recueil.
 
 Protection de la nature et du paysage
 
-Annexe 114
+Annexe 113
 (art. 1, al. 2)
 
 Liste des sites de reproduction de batraciens d’importance
@@ -331,7 +330,7 @@ N°
 
 Localité
 
-Commune(s)15
+Commune(s)14
 
 Inscription Révisions
 
@@ -360,8 +359,8 @@ ZH
 ZH
 ZH
 ZH
+13
 14
-15
 
 6
 
@@ -457,7 +456,7 @@ Inscription 2007: Liste officielle des communes de la Suisse, édition 2006.
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -751,7 +750,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200116
+200115
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -805,10 +804,10 @@ ZH 1213 Tüfi-Weiher
 Adliswil, Zurich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
 AG 742 Franzosenweiher und
-Dietikon17
+Dietikon16
 Altes Bad
+15
 16
-17
 
 Inscription Révisions
 
@@ -823,7 +822,7 @@ L’objet est situé dans les communes de Dietikon ZH/Spreitenbach AG.
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -841,9 +840,9 @@ Commune(s)
 
 Inscription Révisions
 
-Altikon18
-Turbenthal19
-Kappel a.A., Knonau20
+Altikon17
+Turbenthal18
+Kappel a.A., Knonau19
 
 2001
 2007
@@ -968,9 +967,9 @@ BE
 BE
 BE
 
+17
 18
 19
-20
 
 Büeltigen-Weiher
 Waldgrube Tannholz
@@ -1194,7 +1193,7 @@ Inscription Révisions
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -1231,7 +1230,7 @@ BE
 BE
 BE
 
-21
+20
 
 Localité
 
@@ -1307,7 +1306,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière21
+La Ferrière20
 
 2003
 2001
@@ -1546,7 +1545,7 @@ Kottwil, Schötz, Wauwil
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -1817,7 +1816,7 @@ Glaris
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen22
+Baar, Steinhausen21
 
 2001
 2001
@@ -1895,7 +1894,7 @@ FR
 FR
 FR
 FR
-22
+21
 
 14
 
@@ -1909,7 +1908,7 @@ L’objet est situé dans les communes de Baar, Steinhausen ZG/Kappel a.A., Knon
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -2248,13 +2247,13 @@ SH 7101 Weiher Lochgraben
 
 Canton d’Appenzell Rhodes-Extérieures
 AR
-23
+22
 
 16
 
 118 Wissenbachschlucht
 
-Herisau23
+Herisau22
 
 L’objet est situé dans les communes de Herisau AR/Flawil SG.
 
@@ -2264,7 +2263,7 @@ L’objet est situé dans les communes de Herisau AR/Flawil SG.
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -2482,8 +2481,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil24
-Muolen25
+Flawil23
+Muolen24
 
 2001
 2001
@@ -2636,8 +2635,8 @@ Inscription Révisions
 
 Canton des Grisons
 
+23
 24
-25
 
 18
 
@@ -2655,7 +2654,7 @@ L’objet est situé dans les communes de Muolen SG/Amriswil, Zihlschlacht-Sitte
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -2683,7 +2682,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore26
+San Vittore25
 
 2003
 2001
@@ -2837,7 +2836,7 @@ Inscription Révisions
 
 Canton d’Argovie
 
-26
+25
 
 Zurlindeninsel
 Halbmond
@@ -3047,7 +3046,7 @@ Burg, Menziken
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -3089,7 +3088,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach27
+Spreitenbach26
 
 AG
 AG
@@ -3203,7 +3202,7 @@ Töniweiher
 Franzosenweiher und
 Altes Bad
 
-27
+26
 
 Inscription Révisions
 
@@ -3456,7 +3455,7 @@ Inscription Révisions
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -3546,13 +3545,13 @@ TG
 276
 294
 
+27
 28
 29
-30
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf28
+Amriswil, ZihlschlachtSitterdorf27
 Hauptwiler Weiher
 Hauptwil-Gottshaus
 Kiesgrube Freudenberg
@@ -3588,7 +3587,7 @@ Kiesgrube Bärg
 Stettfurt
 Grüt – Bietenhart – Wolfsbüel Hüttlingen, Thundorf
 Kiesweiher Weidacker
-Uesslingen-Buch29
+Uesslingen-Buch28
 Googlete
 Uesslingen-Buch
 Bommer Weiher
@@ -3603,7 +3602,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil30
+Bichelsee-Balterswil29
 Lommiser Riet
 Lommis
 
@@ -3798,7 +3797,7 @@ TI
 16
 19
 
-31
+30
 
 24
 
@@ -3814,7 +3813,7 @@ Gudo, Locarno
 Gudo
 Gudo
 Gudo
-Lumino31
+Lumino30
 Medeglia
 
 L’objet est situé dans les communes de Lumino TI/San Vittore GR.
@@ -3833,7 +3832,7 @@ L’objet est situé dans les communes de Lumino TI/San Vittore GR.
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -3982,8 +3981,8 @@ Stagno Roggio
 Meride
 Pra Coltello
 Novazzano
-Meandri del Laveggio e
 Genestrerio, Ligornetto,
+Meandri del Laveggio e
 Colombera
 Stabio
 Cava Boschi
@@ -4227,7 +4226,7 @@ Yens
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -4465,7 +4464,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Cortaillod, Bevaix
-La Chaux-de-Fonds32
+La Chaux-de-Fonds31
 
 2001
 2003
@@ -4590,7 +4589,7 @@ Rappes
 Château de Choulex
 Saint-Victor
 
-32
+31
 
 28
 
@@ -4606,7 +4605,7 @@ Les Bois JU.
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
@@ -4831,7 +4830,7 @@ Bonfol
 Coeuve
 Courgenay
 Damphreux
-Les Bois33
+Les Bois32
 
 JU
 JU
@@ -4847,7 +4846,7 @@ BE
 8700
 1139
 
-33
+32
 
 L’objet est situé dans les communes de La Ferrière BE/Les Bois JU/
 La Chaux-de-Fonds NE.
@@ -4865,9 +4864,9 @@ Inscription Révisions
 
 451.34
 
-Batraciens
+O sur les batraciens
 
-Annexe 234
+Annexe 233
 (art. 1, al. 2)
 
 Liste des sites de reproduction de batraciens d’importance
@@ -4876,7 +4875,7 @@ N°
 
 Localité
 
-Commune(s)35
+Commune(s)34
 
 Inscription
 
@@ -4977,8 +4976,8 @@ BE
 BE
 BE
 BE
+33
 34
-35
 
 19 Kies- und Betonwerk
 Bangerter
@@ -5006,7 +5005,7 @@ N°
 
 Localité
 
-Commune(s)35
+Commune(s)34
 
 Inscription
 
@@ -5162,13 +5161,13 @@ Revision
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
 
 Localité
 
-Commune(s)35
+Commune(s)34
 
 Inscription
 
@@ -5345,7 +5344,7 @@ TG
 
 Localité
 
-Commune(s)35
+Commune(s)34
 
 Inscription
 
@@ -5405,20 +5404,20 @@ JU
 
 Revision
 
-Batraciens
+O sur les batraciens
 
 451.34
-Annexe 336
+Annexe 335
 (art. 4, al. 1)
 
 Description des sites de reproduction de batraciens d’importance
 nationale
 
-36
+35
 
-Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
-présent recueil (voir RO 2003 4147, 2007 2619). Conformément à l’art. 4, al. 2, il peut
-être consulté à l’Office fédéral de l’environnement et auprès des cantons.
+Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2003 4147,
+2007 2619). Conformément à l’art. 4, al. 2, il peut être consulté à l’Office fédéral de
+l’environnement et auprès des cantons.
 
 35
 
@@ -5426,8 +5425,11 @@ présent recueil (voir RO 2003 4147, 2007 2619). Conformément à l’art. 4, al
 
 Protection de la nature et du paysage
 
-Annexe 437
+Annexe 436
 (art. 16, al. 1)
+
+Liste des sites de reproduction de batraciens d’importance
+nationale dont la mise au net n’est pas terminée
 N°
 
 Localité
@@ -5452,24 +5454,12 @@ Kiesgrube Oechtlen
 Gravière sous Graitery
 Gravière + STEP
 
-Berne
-Burgdorf, Heimiswil
-Oppligen
-Meiringen
-Riggisberg
-Court
-Loveresse
-
-Canton d’Uri
 UR
 
 79
 
 Weidbach
 
-Seedorf
-
-Canton de Schwyz
 SZ
 SZ
 SZ
@@ -5488,13 +5478,6 @@ Hinter Ibach
 Bachtellen/Golfpark Nuolen
 Stausee Rempen
 
-Feusisberg
-Innerthal
-Schwyz
-Tuggen, Wangen
-Vorderthal
-
-Canton d’Obwald
 OW
 OW
 
@@ -5504,79 +5487,96 @@ OW
 Kiesgrube Zelgenwald
 Lungerer See Nordende
 
-Alpnach
-Lungern
-
-Canton de Nidwald
 NW
 
 37
 
 Challenbiel, Cholwald
 
-Ennetmoos
-
-Canton de Zoug
 ZG
 
 27
 
 Chälenmoor
 
-Menzingen
+Berne
+Burgdorf, Heimiswil
+Oppligen
+Meiringen
+Riggisberg
+Court
+Loveresse
 
-Canton de Fribourg
-FR
-FR
-FR
-FR
-37
+Canton d’Uri
+Seedorf
+
+Canton de Schwyz
+Feusisberg
+Innerthal
+Schwyz
+Tuggen, Wangen
+Vorderthal
+
+Canton d’Obwald
+Alpnach
+Lungern
+
+Canton de Nidwald
+Ennetmoos
+
+Canton de Zoug
 
 36
 
-10
-68
-95
-96
+36
 
-La Russille, Vers les Gours
-Verchaux
-Le Chaney
-Contramont
-
-Montagny
-Villarbeney
-Farvagny
-Farvagny
+Menzingen
 
 Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2619).
 
 451.34
 
-Batraciens
+O sur les batraciens
 
 N°
-
-FR
-FR
-FR
-FR
-
-110
-159
-181
-200
 
 Localité
 
 Commune(s)
 
+Canton de Fribourg
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+FR
+
+10
+68
+95
+96
+110
+159
+181
+200
+
+La Russille, Vers les Gours
+Verchaux
+Le Chaney
+Contramont
 Froideville
 Stein Bruch
 Galmisgrube Filistorf
 Rathevi
 
+Montagny
+Villarbeney
+Farvagny
+Farvagny
 Hauterive
 Planfayon
 Schmitten
@@ -5670,7 +5670,31 @@ Sementina
 Cugnasco, Locarno
 Stabio
 
+37
+
+451.34
+
+N°
+
+Protection de la nature et du paysage
+
+Localité
+
+Commune(s)
+
 Canton de Vaud
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
+VD
 VD
 VD
 VD
@@ -5684,63 +5708,6 @@ VD
 89
 90
 105
-
-Les Grangettes
-Col d’Isenau
-Les Monod
-La Grève
-Les Grèves
-Côtes de Vaux, Les Esserts
-
-Noville
-Ormont-Dessus
-Mollens
-Chabrey
-Cudrefin
-Eclepens
-37
-
-451.34
-
-N°
-
-Protection de la nature et du paysage
-
-Localité
-
-Commune(s)
-
-Penthalaz
-Bioley-Orjulaz
-Grandson
-Crissier, Lausanne
-Buchillon
-Coinsins
-Coinsins
-Trelex
-Bavois
-Rances
-Chevroux
-Cheseaux-Noreaz, Yverdonles-Bains
-Grandson, Yverdon-les-Bains
-Yvonand
-Yvonand
-Yvonand
-Yvonand
-
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-
 124
 128
 142
@@ -5754,6 +5721,12 @@ VD
 290
 366
 
+Les Grangettes
+Col d’Isenau
+Les Monod
+La Grève
+Les Grèves
+Côtes de Vaux, Les Esserts
 Bois de Vaux
 A la Mottaz
 Corcelettes
@@ -5815,17 +5788,34 @@ Lac Noir
 Les Briesses
 Fontaine de la Combe
 
-NE
-NE
-
-2
-109
-
-JU
-
-7801
+Noville
+Ormont-Dessus
+Mollens
+Chabrey
+Cudrefin
+Eclepens
+Penthalaz
+Bioley-Orjulaz
+Grandson
+Crissier, Lausanne
+Buchillon
+Coinsins
+Coinsins
+Trelex
+Bavois
+Rances
+Chevroux
+Cheseaux-Noreaz, Yverdonles-Bains
+Grandson, Yverdon-les-Bains
+Yvonand
+Yvonand
+Yvonand
+Yvonand
 
 Canton du Valais
+
+38
+
 Port-Valais
 Fully
 Troistorrents
@@ -5836,7 +5826,23 @@ Nendaz
 Chermignon
 Collombey-Muraz
 
+451.34
+
+O sur les batraciens
+
+N°
+
+Localité
+
+Commune(s)
+
 Canton de Neuchâtel
+NE
+NE
+
+2
+109
+
 Planeyse
 Les Crosettes
 
@@ -5844,9 +5850,18 @@ Bôle, Colombier
 La Chaux-de-Fonds
 
 Canton du Jura
+JU
 
-38
+7801
 
 Place d’armes, le Nalé
 
 Bure
+
+39
+
+451.34
+
+40
+
+Protection de la nature et du paysage

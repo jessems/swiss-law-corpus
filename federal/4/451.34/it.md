@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordinanza del 15 giugno 2001 sulla protezione dei siti di riproduzione di anfibi di importanza nazionale (Ordinanza sui siti di riproduzione degli anfibi; OSRA)"
 short: "OSRA"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20100201-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ importanza nazionale
 451.34
 
 (Ordinanza sui siti di riproduzione degli anfibi; OSRA)
-del 15 giugno 2001 (Stato 1° febbraio 2010)
+del 15 giugno 2001 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661 sulla
@@ -137,14 +137,14 @@ escludono a vicenda, valgono le priorità giusta le indicazioni dell’allegato 
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 Nuovo testo giusta il n. I 4 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
 all’art. 18a LPN (RU 2003 249).
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 Art. 7
 
@@ -260,12 +260,12 @@ Le indennità della Confederazione per i provvedimenti previsti agli articoli 5,
 
 2
 
-3 Se oggetti di cui alla presente ordinanza comprendono superfici che danno diritto a
+3 3 Se oggetti di cui alla presente ordinanza comprendono superfici che danno diritto
+a pagamenti diretti secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 20139 sui
+pagamenti diretti, per tali superfici non sono versate indennità per la protezione e la
+manutenzione secondo gli articoli 18 e 19 OPN ma contributi secondo l’ordinanza
+sui pagamenti diretti.10
 
-pagamenti diretti secondo l’articolo 4 dell’ordinanza del 7 dicembre 19989 sui
-pagamenti diretti, per tali superfici non sono versate indennità per la manutenzione
-secondo gli articoli 18 e 19 OPN ma contributi secondo l’articolo 3 capoverso 3
-dell’ordinanza del 4 aprile 200110 sulla qualità ecologica.11
 Art. 15
 
 Raccomandazioni dell’UFAFP
@@ -277,19 +277,18 @@ merito alla protezione e alla manutenzione dei siti di riproduzione degli anfibi
 8
 9
 10
-11
 
 4
 
 RS 451.1
-Nuovo testo giusta l'art. 18 n. 2 dell'O del 13 gen. 2010 sui prati secchi, in vigore
-dal 1° feb. 2010 (RS 451.37).
+Nuovo testo giusta l’art. 18 n. 2 dell’O del 13 gen. 2010 sui prati secchi, in vigore
+dal 1° feb. 2010 (RU 2010 283).
 RS 910.13
-RS 910.14
-Introdotto dall'art. 18 n. 2 dell'O del 13 gen. 2010 sui prati secchi, in vigore
-dal 1° feb. 2010 (RS 451.37).
+Introdotto dall’art. 18 n. 2 dell’O del 13 gen. 2010 sui prati secchi (RU 2010 283). Nuovo
+testo giusta il n. 5 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal
+1° gen. 2014 (RU 2013 4145).
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 Art. 16
 
@@ -299,11 +298,11 @@ Disposizione transitoria
 
 1 Sino alla decisione su un loro inserimento nell’allegato 1 o 2, la protezione degli
 
-oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN12,
+oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN11,
 nonché sull’articolo 10 della presente ordinanza.
 2 Tali oggetti sono descritti nella documentazione relativa alla procedura di consul-
 
-tazione del 21 giugno 199413. Detta documentazione può essere consultata presso i
+tazione del 21 giugno 199412. Detta documentazione può essere consultata presso i
 servizi indicati all’articolo 4 capoverso 2.
 Art. 17
 
@@ -311,8 +310,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2001.
 
+11
 12
-13
 
 RS 451.1
 Non pubblicata nella RU.
@@ -323,7 +322,7 @@ Non pubblicata nella RU.
 
 Protezione della natura e del paesaggio
 
-Allegato 114
+Allegato 113
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -332,7 +331,7 @@ N.
 
 Località
 
-Comune(i)15
+Comune(i)14
 
 Iscrizione Revisione
 
@@ -361,8 +360,8 @@ ZH
 ZH
 ZH
 ZH
+13
 14
-15
 
 6
 
@@ -458,7 +457,7 @@ Iscrizione 2007: Elenco ufficiale dei comuni della Svizzera, edizione 2006.
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -570,8 +569,8 @@ Kloten
 Eigental, Pantliried
 Kloten, Oberembrach,
 Nürensdorf, Bassersdorf
-Kloten
 Lehmgrube beim
+Kloten
 Gwerfihölzli
 Elliker Auen
 Flaach, Marthalen
@@ -752,7 +751,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200116
+200115
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -806,10 +805,10 @@ ZH 1213 Tüfi-Weiher
 Adliswil, Zürich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
 AG 742 Franzosenweiher und
-Dietikon17
+Dietikon16
 Altes Bad
+15
 16
-17
 
 Iscrizione Revisione
 
@@ -824,7 +823,7 @@ L’oggetto è situato nei Comuni di Dietikon ZH/Spreitenbach AG.
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -842,9 +841,9 @@ Comune(i)
 
 Iscrizione Revisione
 
-Altikon18
-Turbenthal19
-Kappel a.A., Knonau20
+Altikon17
+Turbenthal18
+Kappel a.A., Knonau19
 
 2001
 2007
@@ -969,9 +968,9 @@ BE
 BE
 BE
 
+17
 18
 19
-20
 
 Büeltigen-Weiher
 Waldgrube Tannholz
@@ -1195,7 +1194,7 @@ Iscrizione Revisione
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -1307,7 +1306,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière21
+La Ferrière20
 
 2003
 2001
@@ -1341,7 +1340,7 @@ La Ferrière21
 2001
 2001
 
-21
+20
 
 L’oggetto è situato nei Comuni di La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
@@ -1547,7 +1546,7 @@ Kottwil, Schötz, Wauwil
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -1821,7 +1820,7 @@ Glarus
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen22
+Baar, Steinhausen21
 
 2001
 2001
@@ -1896,7 +1895,7 @@ FR
 FR
 FR
 FR
-22
+21
 
 14
 
@@ -1909,7 +1908,7 @@ L’oggetto è situato nei Comuni di Baar, Steinhausen ZG/Kappel a.A., Knonau ZH
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -2239,13 +2238,13 @@ SH
 
 Cantone di Appenzello Esterno
 AR
-23
+22
 
 16
 
 118 Wissenbachschlucht
 
-Herisau23
+Herisau22
 
 L’oggetto è situato nei Comuni di Herisau AR/Flawil SG.
 
@@ -2255,7 +2254,7 @@ L’oggetto è situato nei Comuni di Herisau AR/Flawil SG.
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -2512,8 +2511,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil24
-Muolen25
+Flawil23
+Muolen24
 
 2001
 2001
@@ -2626,8 +2625,8 @@ Ogna da Pardiala
 Plaun da Foppas
 Lag digl Oberst
 
+23
 24
-25
 
 18
 
@@ -2646,7 +2645,7 @@ L’oggetto è situato nei Comuni di Muolen SG/Amriswil, Zihlschlacht-Sitterdorf
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -2673,7 +2672,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore26
+San Vittore25
 
 2003
 2001
@@ -2827,7 +2826,7 @@ Iscrizione Revisione
 
 Cantone di Argovia
 
-26
+25
 
 Zurlindeninsel
 Halbmond
@@ -3039,7 +3038,7 @@ Iscrizione Revisione
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -3081,7 +3080,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach27
+Spreitenbach26
 
 AG
 AG
@@ -3186,7 +3185,7 @@ AG
 742
 
 AG
-27
+26
 
 Heftihof
 Stille Reuss
@@ -3444,7 +3443,7 @@ Iscrizione Revisione
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -3534,13 +3533,13 @@ TG
 276
 294
 
+27
 28
 29
-30
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf28
+Amriswil, ZihlschlachtSitterdorf27
 Hauptwiler Weiher
 Hauptwil-Gottshaus
 Kiesgrube Freudenberg
@@ -3576,7 +3575,7 @@ Kiesgrube Bärg
 Stettfurt
 Grüt – Bietenhart – Wolfsbüel Hüttlingen, Thundorf
 Kiesweiher Weidacker
-Uesslingen-Buch29
+Uesslingen-Buch28
 Googlete
 Uesslingen-Buch
 Bommer Weiher
@@ -3591,7 +3590,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil30
+Bichelsee-Balterswil29
 Lommiser Riet
 Lommis
 
@@ -3785,7 +3784,7 @@ TI
 19
 21
 
-31
+30
 
 24
 
@@ -3802,7 +3801,7 @@ Gudo, Locarno
 Gudo
 Gudo
 Gudo
-Lumino31
+Lumino30
 Medeglia
 Gudo, Sant’Antonino
 
@@ -3823,7 +3822,7 @@ L’oggetto è situato nei Comuni di Lumino TI/San Vittore GR.
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -3970,8 +3969,8 @@ Stagno Roggio
 Meride
 Pra Coltello
 Novazzano
-Meandri del Laveggio e
 Genestrerio, Ligornetto,
+Meandri del Laveggio e
 Colombera
 Stabio
 Cava Boschi
@@ -4220,7 +4219,7 @@ Bogis-Bossey, Chavannes-de-Bogis, Crassier
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -4453,7 +4452,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Cortaillod, Bevaix
-La Chaux-de-Fonds32
+La Chaux-de-Fonds31
 
 2001
 2003
@@ -4583,7 +4582,7 @@ GE
 
 49 Bistoquette et Paradis
 
-32
+31
 
 28
 
@@ -4600,7 +4599,7 @@ L’oggetto è situato nei Comuni di La Chaux-de-Fonds NE/La Ferrière BE/Les Bo
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -4818,7 +4817,7 @@ JU 8400 Le Martinet
 JU 8700 Les Coeudres
 BE 1139 Biaufond
 
-33
+32
 
 30
 
@@ -4826,7 +4825,7 @@ Comune(i)
 
 Courgenay
 Damphreux
-Les Bois33
+Les Bois32
 
 Iscrizione Revisione
 
@@ -4838,9 +4837,9 @@ L’oggetto è situato nei Comuni di Les Bois JU/La Ferrière BE/La Chaux-de-Fon
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
-Allegato 234
+Allegato 233
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -4849,7 +4848,7 @@ N.
 
 Località
 
-Comune(i)35
+Comune(i)34
 
 Iscrizione Revisione
 
@@ -4947,8 +4946,8 @@ BE
 BE
 BE
 
+33
 34
-35
 
 19 Kies- und Betonwerk
 Bangerter
@@ -5130,7 +5129,7 @@ Arconciel
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -5359,15 +5358,15 @@ JU
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
-Allegato 336
+Allegato 335
 (art. 4 cpv. 1)
 
 Descrizione dei siti di riproduzione di anfibi di importanza
 nazionale
 
-36
+35
 
 Il testo del presente all. e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 2003 4175, 2007 2619). Conformemente all’art. 4 cpv. 2, può essere consultato
@@ -5379,7 +5378,7 @@ presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i Canton
 
 Protezione della natura e del paesaggio
 
-Allegato 437
+Allegato 436
 (art. 16 cpv. 1)
 
 Elenco dei siti di riproduzione di anfibi di importanza nazionale,
@@ -5463,7 +5462,7 @@ Ennetmoos
 
 Cantone di Zugo
 
-37
+36
 
 36
 
@@ -5474,7 +5473,7 @@ Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° l
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 
@@ -5746,7 +5745,7 @@ Collombey-Muraz
 
 451.34
 
-Siti di riproduzione degli anfibi
+O sui siti di riproduzione degli anfibi
 
 N.
 

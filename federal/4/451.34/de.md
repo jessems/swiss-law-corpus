@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV)"
 short: "AlgV"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20100201-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.34
 
 (Amphibienlaichgebiete-Verordnung; AlgV)
-vom 15. Juni 2001 (Stand am 1. Februar 2010)
+vom 15. Juni 2001 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -144,7 +144,7 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I 4 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 451.34
 
@@ -250,12 +250,12 @@ nach dieser Verordnung.
 
 16 dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
 16. Januar 19917 über den Natur- und Heimatschutz (NHV).8
-3 Umfassen Objekte nach dieser Verordnung Flächen, die nach Artikel 4 der Direkt-
+3 Umfassen Objekte nach dieser Verordnung Flächen, die nach den Artikeln 55– 62
 
-zahlungsverordnung vom 7. Dezember 19989 beitragsberechtigt sind, so werden für
-diese Flächen anstelle der Unterhaltsbeiträge nach den Artikeln 18 und 19 NHV
-Beiträge nach Artikel 3 Absatz 3 der Öko-Qualitätsverordnung vom 4. April 200110
-gewährt.11
+der Direktzahlungsverordnung vom 23. Oktober 20139 zu Beiträgen berechtigen
+sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege
+nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung
+gewährt.10
 Art. 15
 
 Empfehlungen des Bundesamtes
@@ -269,31 +269,31 @@ Art. 16
 1 Der Schutz der im Anhang 4 aufgezählten Objekte richtet sich bis zum Entscheid
 
 über ihre Aufnahme in den Anhang 1 oder 2 nach Artikel 29 Absatz 1 Buchstabe a
-NHV12 und nach Artikel 10 dieser Verordnung.
+NHV11 und nach Artikel 10 dieser Verordnung.
 
 7
 8
 9
 10
+
 11
-12
 
 4
 
 SR 451.1
 Fassung gemäss Art. 18 Ziff. 2 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
-seit 1. Febr. 2010 (SR 451.37).
+seit 1. Febr. 2010 (AS 2010 283).
 SR 910.13
-SR 910.14
-Eingefügt durch Art. 18 Ziff. 2 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
-seit 1. Febr. 2010 (SR 451.37).
+Eingefügt durch Art. 18 Ziff. 2 der Trockenwiesenverordnung vom 13. Jan. 2010
+(AS 2010 283). Fassung gemäss Anhang 9 Ziff. 5 der Direktzahlungsverordnung vom
+23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 SR 451.1
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 451.34
 
-2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 199413 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
+2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 199412 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
 werden.
 
 Art. 17
@@ -302,7 +302,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-13
+12
 
 In der AS nicht veröffentlicht.
 
@@ -312,7 +312,7 @@ In der AS nicht veröffentlicht.
 
 Natur- und Heimatschutz
 
-Anhang 114
+Anhang 113
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -321,7 +321,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)15
+Gemeinde(n)14
 
 Aufnahme
 
@@ -349,8 +349,8 @@ ZH
 ZH
 ZH
 
+13
 14
-15
 
 6
 
@@ -444,7 +444,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -749,7 +749,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200116
+200115
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -802,7 +802,7 @@ Allmend III
 ZH 1213 Tüfi-Weiher
 Adliswil, Zürich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
-16
+15
 
 8
 
@@ -817,7 +817,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -829,13 +829,13 @@ Gemeinde(n)
 
 Aufnahme
 
-Dietikon17
+Dietikon16
 
 2001
 
-Altikon18
-Turbenthal19
-Kappel a.A., Knonau20
+Altikon17
+Turbenthal18
+Kappel a.A., Knonau19
 
 2001
 2007
@@ -921,10 +921,10 @@ BE
 BE
 BE
 
+16
 17
 18
 19
-20
 
 2001
 2003
@@ -1186,7 +1186,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -1273,7 +1273,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière21
+La Ferrière20
 
 2003
 2001
@@ -1383,7 +1383,7 @@ BE
 1136
 1139
 
-21
+20
 
 Das Objekt liegt in den Gemeinden La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
@@ -1591,7 +1591,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -1865,7 +1865,7 @@ Glarus
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen22
+Baar, Steinhausen21
 
 2001
 2001
@@ -1936,7 +1936,7 @@ FR
 FR
 FR
 FR
-22
+21
 
 14
 
@@ -1958,7 +1958,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -2296,13 +2296,13 @@ Hallau
 Kanton Appenzell
 Ausserrhoden
 AR
-23
+22
 
 16
 
 118 Wissenbachschlucht
 
-Herisau23
+Herisau22
 
 Das Objekt liegt in den Gemeinden Herisau AR/Flawil SG.
 
@@ -2312,7 +2312,7 @@ Das Objekt liegt in den Gemeinden Herisau AR/Flawil SG.
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -2571,8 +2571,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil24
-Muolen25
+Flawil23
+Muolen24
 
 2001
 2001
@@ -2678,8 +2678,8 @@ Pian di Alne
 Ils Lags Alp Ramosa
 Ogna da Pardiala
 
+23
 24
-25
 
 18
 
@@ -2698,7 +2698,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -2727,7 +2727,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore26
+San Vittore25
 
 2003
 2001
@@ -2879,7 +2879,7 @@ Revision
 
 Kanton Aargau
 
-26
+25
 
 Zurlindeninsel
 Halbmond
@@ -3093,7 +3093,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -3397,7 +3397,7 @@ Forenmoos
 AG 2725 Maiholz
 AG 2795 Feret
 AG 2933 Weihermatthau
-27
+26
 
 22
 
@@ -3405,7 +3405,7 @@ Gemeinde(n)
 
 Aufnahme
 
-Spreitenbach27
+Spreitenbach26
 
 2001
 
@@ -3483,7 +3483,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -3547,8 +3547,8 @@ TG
 TG
 TG
 TG
+27
 28
-29
 
 7 Kiesgrube Atzenholz
 34 Biessenhofer Weiher
@@ -3556,7 +3556,7 @@ TG
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf28
+Amriswil, ZihlschlachtSitterdorf27
 49 Hauptwiler Weiher
 Hauptwil-Gottshaus
 62 Kiesgrube Freudenberg
@@ -3594,7 +3594,7 @@ Stettfurt
 Hüttlingen, Thundorf
 Wolfsbüel
 197 Kiesweiher Weidacker
-Uesslingen-Buch29
+Uesslingen-Buch28
 200 Googlete
 Uesslingen-Buch
 213 Bommer Weiher
@@ -3717,7 +3717,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil30
+Bichelsee-Balterswil29
 Lommiser Riet
 Lommis
 Ägelsee
@@ -3817,7 +3817,7 @@ TI
 8 Vigna lunga – Trebbione
 10 Stagno di Progero
 
-30
+29
 
 24
 
@@ -3836,7 +3836,7 @@ Das Objekt befindet sich in den Gemeinden Bichelsee-Balterswil TG/Turbenthal ZH.
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -3916,7 +3916,7 @@ TI
 241
 243
 
-31
+30
 
 Gemeinde(n)
 
@@ -3931,7 +3931,7 @@ Pescicoltura Golino
 Bolle di Magadino
 
 Gudo
-Lumino31
+Lumino30
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -4231,7 +4231,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -4434,7 +4434,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Bevaix, Cortaillod
-La Chaux-de-Fonds32
+La Chaux-de-Fonds31
 
 2001
 2003
@@ -4588,7 +4588,7 @@ Douves
 Rappes
 Château de Choulex
 
-32
+31
 
 28
 
@@ -4603,7 +4603,7 @@ Das Objekt liegt in den Gemeinden La Chaux-de-Fonds NE/La Ferrière BE/Les Bois 
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -4831,7 +4831,7 @@ Bonfol
 Coeuve
 Courgenay
 Damphreux
-Les Bois33
+Les Bois32
 
 Aufnahme
 
@@ -4855,7 +4855,7 @@ BE
 8700
 1139
 
-33
+32
 
 Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
 
@@ -4872,9 +4872,9 @@ Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds 
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
-Anhang 234
+Anhang 233
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -4883,7 +4883,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)35
+Gemeinde(n)34
 
 Aufnahme
 
@@ -4976,8 +4976,8 @@ BE
 BE
 BE
 
+33
 34
-35
 
 19 Kies- und Betonwerk
 Bangerter
@@ -5162,7 +5162,7 @@ Revision
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
@@ -5414,16 +5414,16 @@ Kanton Jura
 
 Revision
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 451.34
 Anhang 3
 (Art. 4 Abs. 1)
 
 Umschreibung der Amphibienlaichgebiete
-von nationaler Bedeutung36
+von nationaler Bedeutung35
 
-36
+35
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht (siehe
 AS 2003 4147, 2007 2619). Nach Art. 4 Abs. 2 kann er jederzeit beim Bundesamt für
@@ -5435,7 +5435,7 @@ Umwelt und bei den Kantonen eingesehen werden.
 
 Natur- und Heimatschutz
 
-Anhang 437
+Anhang 436
 (Art. 16 Abs. 1)
 
 Liste der nicht definitiv bereinigten Amphibienlaichgebiete
@@ -5509,6 +5509,10 @@ ZG
 
 Chälenmoor
 
+FR
+
+10
+
 Bern
 Burgdorf, Heimiswil
 Oppligen
@@ -5535,28 +5539,27 @@ Kanton Nidwalden
 Ennetmoos
 
 Kanton Zug
+Menzingen
 
-37
+Kanton Freiburg
 
 36
 
-Menzingen
+36
+
+La Russille, Vers les Gours
+
+Montagny
 
 Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2619).
 
 451.34
 
-Amphibienlaichgebiete
+Amphibienlaichgebiete-Verordnung
 
 Nr.
 
-Lokalität
-
-Gemeinde(n)
-
-Kanton Freiburg
-FR
 FR
 FR
 FR
@@ -5565,7 +5568,6 @@ FR
 FR
 FR
 
-10
 68
 95
 96
@@ -5574,7 +5576,10 @@ FR
 181
 200
 
-La Russille, Vers les Gours
+Lokalität
+
+Gemeinde(n)
+
 Verchaux
 Le Chaney
 Contramont
@@ -5583,7 +5588,6 @@ Stein Bruch
 Galmisgrube Filistorf
 Rathevi
 
-Montagny
 Villarbeney
 Farvagny
 Farvagny
@@ -5680,6 +5684,22 @@ Sementina
 Cugnasco, Locarno
 Stabio
 
+Kanton Waadt
+VD
+VD
+VD
+
+21
+49
+78
+
+Les Grangettes
+Col d’Isenau
+Les Monod
+
+Noville
+Ormont-Dessus
+Mollens
 37
 
 451.34
@@ -5692,10 +5712,27 @@ Lokalität
 
 Gemeinde(n)
 
-Kanton Waadt
-VD
-VD
-VD
+Chabrey
+Cudrefin
+Eclepens
+Penthalaz
+Bioley-Orjulaz
+Grandson
+Crissier, Lausanne
+Buchillon
+Coinsins
+Coinsins
+Trelex
+Bavois
+Rances
+Chevroux
+Cheseaux-Noreaz, Yverdonles-Bains
+Grandson, Yverdon-les-Bains
+Yvonand
+Yvonand
+Yvonand
+Yvonand
+
 VD
 VD
 VD
@@ -5712,9 +5749,6 @@ VD
 VD
 VD
 
-21
-49
-78
 89
 90
 105
@@ -5731,9 +5765,6 @@ VD
 290
 366
 
-Les Grangettes
-Col d’Isenau
-Les Monod
 La Grève
 Les Grèves
 Côtes de Vaux, Les Esserts
@@ -5798,34 +5829,17 @@ Lac Noir
 Les Briesses
 Fontaine de la Combe
 
-Noville
-Ormont-Dessus
-Mollens
-Chabrey
-Cudrefin
-Eclepens
-Penthalaz
-Bioley-Orjulaz
-Grandson
-Crissier, Lausanne
-Buchillon
-Coinsins
-Coinsins
-Trelex
-Bavois
-Rances
-Chevroux
-Cheseaux-Noreaz, Yverdonles-Bains
-Grandson, Yverdon-les-Bains
-Yvonand
-Yvonand
-Yvonand
-Yvonand
+NE
+NE
+
+2
+109
+
+JU
+
+7801
 
 Kanton Wallis
-
-38
-
 Port-Valais
 Fully
 Troistorrents
@@ -5836,23 +5850,7 @@ Nendaz
 Chermignon
 Collombey-Muraz
 
-451.34
-
-Amphibienlaichgebiete
-
-Nr.
-
-Lokalität
-
-Gemeinde(n)
-
 Kanton Neuenburg
-NE
-NE
-
-2
-109
-
 Planeyse
 Les Crosettes
 
@@ -5860,18 +5858,9 @@ Bôle, Colombier
 La Chaux-de-Fonds
 
 Kanton Jura
-JU
 
-7801
+38
 
 Place d’armes, le Nalé
 
 Bure
-
-39
-
-451.34
-
-40
-
-Natur- und Heimatschutz
