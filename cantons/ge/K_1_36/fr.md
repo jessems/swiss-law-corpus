@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/174978/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/174980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ handicapés, du 14 novembre 2008, sont réservées.(9)
 Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
 Section 1 Généralités
 Art. 9 (6) Principe
-1 Conformément à la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006, (ci-après : loi fédérale), l'Etat garantit que les
+1 Conformément à la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006, (ci-après : la loi fédérale), l'Etat garantit que les
 personnes invalides, domiciliées sur son territoire, ont à leur disposition des établissements répondant adéquatement à leurs besoins.
 2 A cet effet, l'Etat encourage, dans le cadre de la politique du handicap et de la planification cantonale, la construction et l’exploitation d’établissements destinés à l’accueil et à
 l’hébergement des personnes handicapées (ci-après : établissements).
@@ -151,7 +151,7 @@ a) des subventions d’investissement destinées à encourager la construction, 
 handicapées;(4)
 b) des subventions de fonctionnement destinées à contribuer au financement des frais d'exploitation des établissements.
 2 Sauf disposition contraire prévue par la présente loi, les subventions sont régies par la loi sur les indemnités et les aides financières, du 15 décembre 2005, en particulier son article
-17, alinéa 1, ainsi que par la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.(4)
+17, alinéa 1, ainsi que par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013. (15)
 Art. 21 Conditions de subventionnement
 Pour bénéficier de l'aide financière de l'Etat, les titulaires de l'autorisation d'exploitation doivent :
 a) faire approuver leurs statuts par l'autorité cantonale;
@@ -161,7 +161,8 @@ en principe dans le canton, dont ils sont aptes à s’occuper, sans distinction
 commission d'indication, validée préalablement par le département; (6)
 d) exercer tous leurs droits en vue d'obtenir les subventions prévues par d'autres législations; (6)
 e) soumettre annuellement au département leurs budgets, leurs comptes et leurs tableaux d'effectifs du personnel;
-f) tenir leur comptabilité et leurs statistiques conformément aux directives du département;
+f) établir leurs états financiers et leurs statistiques dans le respect des règlements et directives édictés par le Conseil d'Etat ou l'un de ses départements en application des lois
+mentionnées à l'article 20; (15)
 g) (6)
 h) appliquer les prix agréés par le département;
 i) assurer aux personnes handicapées, occupées dans les ateliers de production, un statut et une rémunération conformes aux normes fixées par le département;
@@ -176,8 +177,8 @@ Art. 22 Conditions
 Afin d'encourager toute forme d'investissement en faveur des personnes handicapées, l'Etat peut accorder une subvention d'investissement pour autant que l'établissement :
 a) réponde aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13;
 b) réponde aux conditions de subventionnement fixées par l'article 21;
-c) réponde aux autres conditions fixées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
 
+c) réponde aux autres conditions fixées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
 d) présente un projet architectural, répondant aux capacités et besoins des personnes accueillies, conforme au règlement du Conseil d'Etat et aux directives départementales. (6)
 Art. 23(6) Modalités d'octroi
 1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
@@ -261,8 +262,8 @@ Art. 32(4) Surveillance
 1 Les EPI sont soumis à la haute surveillance du Conseil d’Etat, exercée pour lui par le département.
 2 Elle porte sur le respect des lois par les EPI, ainsi que sur l’accomplissement de ses activités de manière conforme à ses buts.
 Art. 33(4) Organes
-Les organes des EPI sont :
 
+Les organes des EPI sont :
 a) le conseil d’administration;
 b) la direction;
 c) l’organe de révision.
@@ -534,6 +535,7 @@ vigueur
 31.08.2010
 28.11.2010
 11.10.2012
+04.10.2013
 
 11.11.2008
 13.01.2009
@@ -543,6 +545,7 @@ vigueur
 31.08.2010
 01.01.2011
 01.01.2013
+01.01.2014
 
 Modifications :
 1. n.t. : 39/1
@@ -563,3 +566,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 12. n.t. : rectification selon 7C/1, B 2 05 (44/1)
 13. n.t. : 24/4
 14. n.t. : 24/4
+15. n.t. : 20/2, 21/f
