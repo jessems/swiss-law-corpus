@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordonnance du 31 octobre 2012 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’élevage
 916.310
 
 (OE)
-du 31 octobre 2012 (Etat le 1er janvier 2013)
+du 31 octobre 2012 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 144, al. 2, 146 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -91,7 +91,7 @@ RS 910.1
 
 916.310
 
-Production animale
+Production agricole
 
 e.
 
@@ -246,7 +246,7 @@ reconnue lorsqu’elle remplit les conditions fixées à l’al. 1, let. b, c et
 916.310
 Art. 6
 
-Production animale
+Production agricole
 
 Conditions relatives aux organisations d’élevage et aux entreprises
 privées d’élevage tenant des registres pour des reproducteurs porcins
@@ -424,7 +424,7 @@ communication des résultats des épreuves aux membres de l’organisation.
 916.310
 Art. 9
 
-Production animale
+Production agricole
 
 Estimations de la valeur d’élevage
 
@@ -584,7 +584,7 @@ d’élevage étrangères.
 
 916.310
 
-Production animale
+Production agricole
 
 3 L’OFAG publie les contributions versées par organisation d’élevage ainsi que par
 
@@ -780,7 +780,7 @@ et la détermination du poids;
 
 916.310
 
-Production animale
+Production agricole
 
 c.
 
@@ -977,7 +977,7 @@ de l’examen des ailes (indice cubital);
 
 916.310
 
-Production animale
+Production agricole
 
 d.
 
@@ -1142,7 +1142,7 @@ races, éteintes en Suisse, qui ont été réintroduites, pour autant que leur o
 
 916.310
 
-Production animale
+Production agricole
 
 4 Les
 
@@ -1160,31 +1160,49 @@ des Franches-Montagnes
 race des Franches-Montagnes s’élève à 1 160 000 francs par an.
 2 La contribution s’élève à 500 francs par jument suitée. Si le montant maximum de
 
-1 160 000 francs par an ne suffit pas, la Fédération suisse d’élevage du cheval de la
-race des Franches-Montagnes réduit proportionnellement la contribution par jument
-suitée.
-3 Toute jument inscrite au herd-book et non attachée ayant un poulain qui est identi-
+1 160 000 francs par an ne suffit pas, la Fédération suisse du franches-montagnes2
+réduit proportionnellement la contribution par jument suitée.
+3 Toute jument inscrite au herd-book et gardée de manière conforme à la protection
 
-fié et inscrit au herd-book durant l’année de contribution et qui est enregistré dans la
-banque de données sur le trafic des animaux donne droit à la contribution si le poulain descend d’un étalon inscrit au herd-book de la race des Franches-Montagnes.
-4 Les éleveurs doivent adresser leur demande à la Fédération suisse d’élevage du
+des animaux ayant un poulain qui est identifié et inscrit au herd-book durant l’année
+de contribution et qui est enregistré dans la banque de données sur le trafic des
+animaux donne droit à la contribution si le poulain descend d’un étalon inscrit au
+herd-book de la race des Franches-Montagnes.3
+4 Les éleveurs doivent adresser leur demande à la Fédération suisse du franches-
 
-cheval de la race des Franches-Montagnes.
-5 La
+montagnes.
+5 La Fédération suisse du franches-montagnes décide du droit aux contributions et
 
-Fédération suisse d’élevage du cheval de la race des Franches-Montagnes
-décide du droit aux contributions et verse les contributions directement à l’éleveur
-ou au syndicat d’élevage chevalin auquel celui-ci est affilié. Le syndicat d’élevage
-chevalin doit transférer les contributions aux éleveurs dans un délai de 30 jours
-ouvrables. A l’aide d’une liste des juments suitées donnant droit aux contributions,
-la fédération facture les montants à l’OFAG. La fédération d’élevage peut associer
-au contrôle les cantons ou les organisations désignées par les cantons; dans ce cas, le
-contrôle est effectué conformément à l’ordonnance du 26 octobre 2011 sur la coordination des contrôles2.
+verse celles-ci directement à l’éleveur ou au syndicat d’élevage chevalin auquel
+celui-ci est affilié. Le syndicat d’élevage chevalin doit transférer les contributions
+aux éleveurs dans un délai de 30 jours ouvrables. A l’aide d’une liste des juments
+suitées donnant droit aux contributions, la fédération facture les montants à l’OFAG.
+La fédération d’élevage associe les cantons ou les organisations désignées par les
+cantons au contrôle de la conformité des conditions de garde à la protection des
+animaux; le contrôle est effectué conformément à l’ordonnance du 23 octobre 2013
+sur la coordination des contrôles dans les exploitations agricoles4.5
+6 La Fédération suisse du franches-montagnes communique à l’OFAG, au plus tard
 
-6 La Fédération suisse du cheval de la race des Franches-Montagnes communique à
+le 31 octobre précédant l’année de contribution, le nombre estimé de juments donnant droit à des contributions.
 
-l’OFAG, au plus tard le 31 octobre précédant l’année de contribution, le nombre
-estimé de juments donnant droit à des contributions.
+2
+3
+4
+5
+
+14
+
+Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 2975). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 2975).
+RS 910.15
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 2975).
+
+916.310
+
+Elevage. O
 
 Section 6
 
@@ -1192,16 +1210,6 @@ Contributions aux projets de recherche
 
 Art. 25
 Le montant maximum alloué pour les projets de recherche sur les ressources zoogénétiques est de 100 000 francs par an.
-
-2
-
-14
-
-RS 910.15
-
-916.310
-
-Elevage. O
 
 Section 7
 Certificat d’ascendance pour la mise sur le marché d’animaux
@@ -1275,7 +1283,13 @@ ascendance: numéros de herd-book des parents et des grands-parents;
 m. résultats des épreuves de performance avec indication du service compétent
 et valeur d’élevage ou appréciation génétique de l’animal, de ses parents et
 de ses grands-parents, s’ils sont disponibles;
+
+15
+
+916.310
 n.
+
+Production agricole
 
 pour les animaux en gestation: date de l’insémination ou de la saillie et indications sur le géniteur;
 
@@ -1287,17 +1301,12 @@ p.
 
 nom du service chargé de la délivrance.
 
-15
-
-916.310
 Art. 28
-
-Production animale
 
 Certificat d’ascendance pour les équidés reproducteurs
 
 Le certificat d’ascendance pour les équidés reproducteurs est compris dans le passeport équin. En plus des indications contenues dans le passeport équin selon l’art. 15d
-de l’ordonnance du 27 juin 1995 sur les épizooties3, il doit contenir les données
+de l’ordonnance du 27 juin 1995 sur les épizooties6, il doit contenir les données
 suivantes:
 a.
 
@@ -1344,6 +1353,11 @@ non fécondés de reproducteurs bovins, porcins, ovins et caprins ainsi
 que d’équidés reproducteurs
 
 Le certificat d’ascendance pour la semence et les ovules non fécondés de reproducteurs bovins, porcins, ovins, caprins et d’équidés reproducteurs doit porter les indications suivantes:
+
+6
+
+16
+
 a.
 
 indications selon les art. 27 et 28, mises à jour, concernant le donneur de
@@ -1356,6 +1370,12 @@ le cas échéant dénomination du récipient, nombre de doses ou de paillettes,
 date du prélèvement et noms et adresses du centre d’insémination ou de
 transfert d’embryons et de l’acheteur.
 
+RS 916.401
+
+916.310
+
+Elevage. O
+
 Art. 30
 
 Certificat d’ascendance pour les embryons de reproducteurs bovins,
@@ -1366,18 +1386,8 @@ porcins, ovins et caprins ainsi que d’équidés reproducteurs
 ovins, caprins et d’équidés reproducteurs doit porter les indications suivantes:
 a.
 
-3
-
-16
-
 indications selon les art. 27 et 28, mises à jour, concernant la donneuse
 d’embryon et le donneur de semence;
-
-RS 916.401
-
-916.310
-
-Elevage. O
 
 b.
 
@@ -1397,62 +1407,43 @@ Art. 31
 
 Exceptions au permis général d’importation
 
-Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1er novembre 2006 sur les douanes4 peuvent être importés sans permis général d’importation.
+Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1er novembre 2006 sur les douanes7 peuvent être importés sans permis général d’importation.
 Art. 32
 
 Attribution des parts de contingent
 
-1 Les parts de contingent pour les porcins, ovins et chèvres et pour la semence de
+1 Les parts de contingent pour les porcins, ovins et chèvres sont attribuées d’après
 
-taureaux sont attribuées d’après l’ordre d’arrivée des demandes à l’OFAG.
+l’ordre d’arrivée des demandes à l’OFAG.8
 2 Le contingent tarifaire pour les bovins est attribué par adjudication. 70 % des parts
-
 de contingent sont attribués par adjudication avant le début de la période contingentaire et 30 % au cours du premier semestre de ladite période.
-Art. 33
 
-Conditions particulières régissant l’attribution des parts
-de contingent pour la semence de taureaux
+Art. 339
 
-1 Ont droit aux parts de contingent de semence de taureaux les exploitants d’un
+Importation de semence de taureaux
 
-centre d’insémination produisant dans le pays:
-a.
-
-lorsque, régulièrement durant la période allant du 30e mois (juillet) au
-7e mois (juin) inclus précédant la période contingentaire, ils gardent et testent des taureaux nés et identifiés dans le pays et prélèvent leur semence, et
-
-b.
-
-lorsqu’au moins 50 % de la semence de taureaux vendue durant cette
-période provenait de taureaux élevés dans le propre centre d’insémination;
-ce pourcentage doit être attesté au moyen d’enregistrements relatifs à la production, à l’achat et à la vente de semence, répartis par race; la même
-semence ne peut être prise en compte qu’une fois dans le calcul.
-
-2 Les centres d’insémination qui obtiennent l’autorisation d’exploiter pour la pre-
-
-mière fois peuvent se voir attribuer des parts de contingents au cours des deux
-années civiles suivantes, dans la mesure où, régulièrement durant cette période, ils
-gardent et testent des taureaux nés et identifiés dans le pays et prélèvent leur
-semence.
-4
-
-RS 631.01
-
-17
-
-916.310
-
-Production animale
-
-3 Les parts de contingent de semence de taureaux attribuées à une station d’insémination s’élèvent au maximum à 50 % des ventes escomptées de doses de semence
-dans l’année concernée.
-
+Le contingent douanier no 12 (semence de taureaux) n’est plus soumis à une régulation.
 Art. 34
 
 Conditions particulières régissant l’attribution des parts
 de contingent pour les porcins, ovins et chèvres
 
 1 Les parts de contingent sont uniquement attribuées pour:
+7
+8
+9
+
+RS 631.01
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 2975).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 2975).
+
+17
+
+916.310
+
+Production agricole
 
 a.
 
@@ -1509,13 +1500,6 @@ des parts de contingent pour les bovins
 qu’ils descendent de la mère à importer.
 3 Les documents visés à l’art. 34, al. 3, doivent parvenir à l’OFAG au moins sept
 jours avant la déclaration d’importation.
-
-18
-
-916.310
-
-Elevage. O
-
 4 L’OFAG se prononce sur l’exactitude des certificats et des attestations et remet à
 
 l’ayant droit à une part de contingent une attestation pour l’importation de bovins
@@ -1523,8 +1507,14 @@ dans le cadre du contingent.
 5 Les animaux reproducteurs et les animaux de rente ne peuvent être importés dans
 
 le cadre du contingent que si la personne assujettie à l’obligation de déclarer au sens
-de l’art. 26 de la loi du 18 mars 2005 sur les douanes5 présente au bureau de douane,
-lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
+
+18
+
+916.310
+
+Elevage. O
+
+de l’art. 26 de la loi du 18 mars 2005 sur les douanes10 présente au bureau de douane, lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
 6 Le bureau de douane contrôle l’attestation.
 
 Section 9
@@ -1552,7 +1542,7 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 14 novembre 2007 sur l’élevage6 est abrogée.
+1 L’ordonnance du 14 novembre 2007 sur l’élevage11 est abrogée.
 2 La modification du droit en vigueur est réglée à l’annexe 2.
 
 Art. 39
@@ -1572,9 +1562,14 @@ sont versées jusqu’au 31 décembre 2014 en vertu du droit actuel.
 
 seuil minimal pour les contributions versées à une organisation d’élevage
 reconnue conformément à l’art. 22, al. 1, est de 30 000 francs en 2013.
+Art. 40
 
-5
-6
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2013.
+
+10
+11
 
 RS 631.0
 [RO 2007 6411, 2008 2275 ch. II 25871, 2009 6365, 2010 2525 ch. II,
@@ -1583,19 +1578,8 @@ RS 631.0
 19
 
 916.310
-Art. 40
 
-Production animale
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-
-20
-
-916.310
-
-Elevage. O
+Production agricole
 
 Annexe 1
 (art. 4)
@@ -1686,25 +1670,18 @@ référence suivants: 31 mars, 30 juin,
 30 septembre et 31 décembre
 1er janvier au 31 décembre
 9 janvier
-1er janvier au 31 décembre
-9 janvier
-1er janvier au 31 décembre
-9 janvier
 
 2. Elevage d’équidés
 
 3. Elevage porcin
 
 Epreuves sur le terrain
-Epreuves en station
-Epreuves sur le terrain portant
-sur l’odeur de verrat
 
-21
+20
 
 916.310
 
-Production animale
+Elevage. O
 
 Art. 17
 
@@ -1713,6 +1690,9 @@ Jour de référence/période de référence
 Délai de dépôt
 des demandes
 
+Epreuves en station
+Epreuves sur le terrain portant
+sur l’odeur de verrat
 Infrastructure nécessaire aux épreuves
 en station, pour le recensement et
 l’évaluation des données de fertilité et
@@ -1721,9 +1701,16 @@ génétiques, et pour la publication et la
 diffusion des résultats zootechniques
 
 1er janvier au 31 décembre
+1er janvier au 31 décembre
+
+9 janvier
+9 janvier
+
+1er janvier au 31 décembre
 
 9 janvier
 
+4. Elevage ovin sans brebis laitières
 Art. 18
 
 Jour de référence
@@ -1744,8 +1731,6 @@ Epreuves du pouvoir nourricier
 1er décembre au 30 novembre
 
 15 décembre
-
-4. Elevage ovin sans brebis laitières
 
 5. Elevage caprin et élevage de brebis laitières
 Art. 19
@@ -1790,32 +1775,32 @@ des demandes
 
 Animal inscrit au herd-book (reine)
 Détermination de la pureté de race
-Epreuves de performance dans les ruchers
+
+1er décembre
+1er décembre au 30 novembre
+
+15 décembre
+15 décembre
+
+7. Elevage d’abeilles mellifères
+
+21
+
+916.310
+
+Production agricole
+
+Epreuves de performance dans les ruchers 1er décembre au 30 novembre
 de testage ouverts ou dans les ruchers
 de testage selon le système de l’échange
 circulaire à l’aveugle et estimation
 de la valeur d’élevage
 Station de fécondation A et B
-
-1er décembre
-1er décembre au 30 novembre
-1er décembre au 30 novembre
-
-15 décembre
-15 décembre
-15 décembre
-
 1er décembre
 
 15 décembre
 
-7. Elevage d’abeilles mellifères
-
-22
-
-916.310
-
-Elevage. O
+15 décembre
 
 8. Mesures de préservation des races suisses
 Art. 23 et 24
@@ -1832,26 +1817,21 @@ Année civile
 
 30 juin
 
+Année civile
 Décompte relatif aux projets de
 préservation des races suisses
-Préservation de la race des FranchesMontagnes (demande adressée à la
-Fédération suisse d’élevage du cheval
-de la race des Franches-Montagnes)
+Préservation de la race des Franches1er décembre au 30 novembre
+Montagnes (demande adressée à la
+Fédération suisse du franches-montagnes)
+1er décembre au 30 novembre
 Préservation de la race des FranchesMontagnes (demande adressée
 à l’OFAG)
 
-Année civile
-
 15 décembre
-
-1er décembre au 30 novembre
-
 30 novembre
-
-1er décembre au 30 novembre
-
 15 décembre
 
+9. Projets de recherche
 Art. 25
 
 Période de référence
@@ -1872,22 +1852,25 @@ Année civile
 
 15 décembre
 
-9. Projets de recherche
+22
+
+Elevage. O
+
+916.310
+Annexe 2
+(art. 38)
+
+Modification du droit en vigueur
+…12
+
+12
+
+Les mod. peuvent être consultées au RO 2012 6407.
 
 23
 
 916.310
 
-Production animale
-
-Annexe 2
-(art. 38)
-
-Modification du droit en vigueur
-…7
-
-7
-
 24
 
-Les mod. peuvent être consultées au RO 2012 6407.
+Production agricole
