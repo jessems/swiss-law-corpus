@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "11.3.1.3.1"
-title: "Decreto esecutivo concernente lo stanzia mento di un credito complessivo di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014"
+title: "Decreto esecutivo concernente lo stanziamento di un credito complessivo di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli impianti di risalita di Carì, B osco Gurin, Campo Blenio e Nara per le stagioni invernali dal 2014/15 al 2016/17"
 lang: "it"
-version: "2011-05-13"
-source: "https://www.lexfind.ch/tolv/129672/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129676/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23073"
 format: "pdf"
 ---
@@ -12,184 +12,144 @@ format: "pdf"
 11.3.1.3.1
 Decreto esecutivo
 concernente lo stanziamento di un credito complessivo
-di fr. 4’500’000.-- quale contributo a fondo perso a parziale copertura
-dei costi di manutenzione ordinaria degli impianti di risalita di alcune
-stazioni turistiche per le stagioni invernali dal 2009 al 2014
-(del 25 novembre 2009)
+di fr. 1’617’000.– quale contributo a fondo perso a parziale copertura
+dei costi di manutenzione ordinaria degli impianti
+di risalita di Carì, Bosco Gurin, Campo Blenio e Nara
+per le stagioni invernali dal 2014/15 al 2016/17
+(dell’8 luglio 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-il decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 4’500’000.-quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli
-impianti di risalita di alcune stazioni turistiche per le stagioni invernali dal 2009 al 2014, del 22
-settembre 2009,
-la legge sui sussidi cantonali, del 22 giugno 1994,
+–
+il decreto legislativo concernente lo stanziamento di un credito complessivo di fr. 1’617’000.–
+quale contributo a fondo perso a parziale copertura dei costi di manutenzione ordinaria degli
+impianti di risalita di Carì, Bosco Gurin, Campo Blenio e Nara per le stagioni invernali dal
+2014/15 al 2016/17 del 6 maggio 2014,
+–
+la legge sui sussidi cantonali del 22 giugno 1994,
 decreta:
 Scopo
 Art. 1
 Il presente decreto esecutivo regola i criteri e le modalità per la determinazione e
 l’attribuzione dei sussidi previsti a parziale copertura dei costi di manutenzione ordinaria degli
-impianti di risalita delle stazioni turistiche di Airolo, Bosco Gurin, Carì, Nara e Campo Blenio per le
-stagioni invernali dal 2009 al 2014.
+impianti di risalita delle stazioni turistiche di Bosco Gurin, Carì, Nara e Campo Blenio per le
+stagioni invernali dal 2014/15 al 2016/17.
 Autorità competente
-1
 Art. 2
-L’Ufficio per lo sviluppo economico (in seguito: USE), è l’autorità competente per
-l’applicazione del presente decreto, ove determinate competenze non siano espressamente
-riservate ad altre autorità.
+Il Dipartimento delle finanze e dell’economia, Ufficio dell’amministrazione e del
+controlling (in seguito UAC), è l’autorità competente per l’applicazione del presente decreto.
 Beneficiari
 Art. 3
 Possono beneficiare dei sussidi le persone, le società o gli enti proprietari o gestori
 degli impianti di risalita che si assumono direttamente gli oneri di manutenzione ordinaria.
 Richiesta di sussidio
 Art. 4
-Chi intende beneficiare di un sussidio deve presentare domanda all’USE entro il 30
-2
-giugno, allegando:
-a) il preventivo dei costi per i lavori di manutenzione ordinaria necessari per l’apertura della
-successiva stagione invernale;
-b) il bilancio e il conto economico della stagione precedente con il relativo rapporto dell’organo di
-revisione;
-c) le concessioni e le autorizzazioni d’esercizio degli impianti;
-d) i documenti di studio e l’attestato di capo tecnico per impianti a fune della persona
-responsabile della manutenzione e dell’esercizio dell’impianto;
-e) il certificato di solvibilità dell’Ufficio esecuzione e fallimenti;
-f) il contratto di affitto, se gli impianti sono ceduti in gestione;
-g) un’attestazione con cui il richiedente dichiara l’intenzione di aprire tutti gli impianti di risalita
-della stazione turistica durante la stagione invernale in caso di sufficienti condizioni
-d’innevamento e di disporre, a questo scopo, di adeguate risorse tecniche e finanziarie;
-h) un’attestazione secondo cui gli interventi preventivati rappresentano i lavori di manutenzione
-ordinaria necessari per poter autorizzare l’apertura degli impianti e che le spese esposte
-risultano adeguate. Tale attestazione è rilasciata:
-- per gli impianti soggetti a concessione federale dal capo tecnico responsabile della
-manutenzione e dell’esercizio degli impianti con un preavviso da parte del servizio tecnico
-di controllo del concordato intercantonale per teleferiche e sciovie;
+Chi intende beneficiare di un sussidio deve presentare domanda all’UAC al massimo
+una volta all’anno, la prima volta nel 2014 allegando:
+a) il bilancio e il conto economico della stagione precedente (es. la richiesta per l’anno 2014
+deve comprendere i bilanci riferiti alla stagione 2013/14) con il relativo rapporto dell’organo di
+revisione, sia delle società o enti proprietari degli impianti sia delle società o enti che
+gestiscono gli stessi. Se queste società o enti dovessero essere proprietari di altre strutture o
+gestire anche altre attività oltre a quella relativa agli impianti di risalita al beneficio dei
+contributi del presente decreto, gli stessi sono pure tenuti a mantenere una contabilità
+analitica affinché, in qualsiasi momento, possa essere individuato il risultato annuale legato
+agli impianti di risalita;
+b) un conto economico relativo alla stazione invernale, se il proprietario degli impianti o chi li
+gestisce è una persona fisica;
+c) tutte le schede contabili relative ai costi di manutenzione ordinaria degli impianti di risalita
+relative ai bilanci allegati secondo la lett. a);
+d) le fatture e i relativi giustificativi di pagamento, su specifica richiesta;
+e) un’attestazione sia da parte dei proprietari degli impianti che delle società di gestione, nella
+quale si dichiara che tutte le fatture relative ai costi di manutenzione ordinaria oggetto della
+richiesta di sussidio sono state completamente saldate;
+f) le concessioni e le autorizzazioni d’esercizio degli impianti;
+g) l’attestato di capo tecnico per impianti a fune della persona responsabile della manutenzione
+e dell’esercizio dell’impianto;
+h) il certificato di solvibilità dell’Ufficio esecuzione e fallimenti;
+i)
+la dichiarazione dei rispettivi istituti, comprovante il pagamento degli oneri sociali e delle
+imposte, nonché il rispetto dei contratti collettivi di lavoro come stabilito all’art. 5 lett. c) della
 
-1
-2
+j)
+k)
 
-Art. modificato dal DE 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 283.
-Frase modificata dal DE 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 283.
-
-1
-
--
-
-per gli impianti soggetti ad autorizzazione cantonale dal servizio tecnico di controllo del
-concordato intercantonale per teleferiche e sciovie con un preavviso da parte dell’Ufficio
-cantonale delle infrastrutture dei trasporti della Sezione della mobilità.
+legge sulle commesse pubbliche del 20 febbraio 2001 (LCPubb), nonché all’art. 39 del
+relativo regolamento di applicazione;
+il contratto di affitto, se gli impianti sono ceduti in gestione;
+un’attestazione sia da parte dei proprietari degli impianti che delle società di gestione nella
+quale si dichiara l’intenzione di aprire tutti gli impianti di risalita della stazione turistica durante
+la stagione invernale in caso di sufficienti condizioni d’innevamento e di disporre, a questo
+scopo, di adeguate risorse tecniche e finanziarie.
 
 Costi computabili
 1Sono considerati computabili i costi direttamente legati alla manutenzione ordinaria
 Art. 5
-degli impianti di risalita (esclusi costi legati ad interventi di manutenzione a infrastrutture di
-ristorazione, battipista o piste).
-2Per i lavori eseguiti in proprio è riconosciuta una tariffa oraria di fr. 25.--. Se il prestatore d’opera è
+degli impianti di risalita, esclusi i costi legati ad interventi di manutenzione a infrastrutture di
+ristorazione, battipista o piste.
+2Sono considerati costi di manutenzione ordinaria unicamente gli importi che figurano nei conti
+economici delle entità tenute a presentare i bilanci secondo l’art. 4 lett. a). Tutte le spese che sono
+attivate a bilancio non sono ritenute computabili ai fini del calcolo del sussidio, così come pure i
+loro ammortamenti.
+3Sono prese in considerazione, al fine del calcolo del contributo erogabile, così come meglio
+descritto al cpv. 1, esclusivamente le fatture completamente pagate. È esclusa qualsiasi forma di
+compensazione.
+4Per i lavori eseguiti in proprio è riconosciuta una tariffa oraria di fr. 25.–. Se il prestatore d’opera è
 una persona stipendiata dal beneficiario del sussidio o da una persona fisica o giuridica a lui vicina
 è riconosciuto, nella misura corrispondente alla percentuale del tempo lavorativo impiegato, il 50%
 del salario lordo.
+5Il conteggio delle ore di lavoro in proprio deve essere presentato mediante i formulari ufficiali che
+saranno inoltrati su esplicita richiesta delle società, enti o persone proprietarie degli impianti o dei
+gestori degli stessi. In ogni rapporto di lavoro occorre indicare, la sigla dell’impianto, il nome del
+manutentore, la data con relativa descrizione dell’attività svolta e il tempo impiegato (in ore).
+6Nel caso di importanti variazioni nella presentazione del conteggio delle ore di lavoro in proprio
+rispetto ai consuntivi presentati negli anni precedenti (2009-2013), l’UAC può avvalersi di
+consulenze esterne al fine di accertare i consuntivi di spesa inoltrati.
 Tipo / forma di contributo
+1Il sussidio complessivo viene concesso sotto forma di contributo a fondo perso con
 Art. 6
-Il sussidio complessivo viene concesso sotto forma di contributo a fondo perso con una
-percentuale del 90% dei costi computabili, ritenuti, per stagione invernale e singola stazione, i
-seguenti costi massimi:
+una percentuale del 60% dei costi computabili, ritenuti, in totale nelle tre stagioni invernali e
+singola stazione, i seguenti costi massimi:
+Stazione turistica
+Costi di manutenzione Contributo a fondo
+preventivati totali
+perso totale
+2014/15-2016/17
+(massimo) stanziato
 Stazione turistica di Carì
-Stazione turistica di Airolo
-Stazione turistica di Bosco Gurin
-Stazione turistica di Campo Blenio
-Stazione turistica del Nara
-
-2009/10
-146’000
-705’800
-238’500
-40’640
-147’750
-
-2010/11
-146’000
-350’000
-238’500
-50’000
-150’000
-
-2011/12
-146’000
-350’000
-238’500
-50’000
-150’000
-
-2012/13
-146’000
-350’000
-238’500
-50’000
-150’000
-
-2013/14
-146’000
-350’000
-238’500
-50’000
-150’000
-
+fr. 585’000
+fr. 351’000
+Stazione turistica di Bosco fr. 900’000
+fr. 540’000
+Gurin
+Stazione turistica di Campo fr. 390’000
+fr. 234’000
+Blenio
+Stazione turistica del Nara fr. 820’000
+fr. 492’000
+2Indicativamente ogni anno, per ogni stazione turistica, può essere accordato un contributo
+corrispondente ad un terzo del contributo a fondo perso totale stanziato.
+3I versamenti possono essere soggetti a modifiche secondo la disponibilità accordata dal Gran
+Consiglio al momento dell’approvazione dei preventivi annuali dello Stato.
 Versamento
-1Il versamento del sussidio deve essere richiesto all’Ufficio dell’amministrazione e del
+1Il versamento del sussidio viene erogato indicativamente entro 60 giorni dalla
 Art. 7
-3
-controlling (in seguito: UAC) entro il 30 novembre, allegando:
-a) il consuntivo dettagliato dei costi sostenuti per i lavori di manutenzione ordinaria necessari per
-l’apertura della successiva stagione invernale;
-b) le fatture, i relativi giustificativi di pagamento e le copie dei singoli rapporti di lavoro vistati dal
-capo tecnico;
-c) eventuali nuove concessioni e autorizzazioni d’esercizio degli impianti;
-d) un’attestazione con cui un perito riconosciuto o il servizio tecnico di controllo del concordato
-intercantonale per teleferiche e sciovie dichiari che gli interventi preventivati e riconosciuti ai
-fini del sussidiamento sono stati correttamente ed integralmente eseguiti.
-e) un’attestazione secondo cui gli interventi preventivati e riconosciuti ai fini del sussidiamento
-sono stati correttamente ed integralmente eseguiti. Tale attestazione è rilasciata:
-- per gli impianti soggetti a concessione federale dal capo tecnico responsabile della
-manutenzione e dell’esercizio degli impianti con un preavviso da parte del servizio tecnico
-di controllo del concordato intercantonale per teleferiche e sciovie;
-- per gli impianti soggetti ad autorizzazione cantonale dal servizio tecnico di controllo del
-concordato intercantonale per teleferiche e sciovie con un preavviso da parte dell’Ufficio
-cantonale delle infrastrutture dei trasporti della Sezione della mobilità.
-f) le dichiarazioni comprovanti l’avvenuto pagamento dell’AVS/AI/IPG e dell’assicurazione
-contro gli infortuni (Suva o istituto analogo);
-2Il versamento è esigibile nel momento in cui i consuntivi di spesa sono approvati dall’UAC. 4
-3Non è previsto il versamento di acconti.
+ricezione di tutta la documentazione così come meglio descritto all’articolo 4 del presente decreto.
+2Il versamento è esigibile nel momento in cui i consuntivi di spesa sono approvati dall’UAC.
+3Su esplicita richiesta e con l’inoltro di una lettera di motivazione da parte dei beneficiari del
+contributo, l’UAC può accordare annualmente il versamento di un acconto. Lo stesso non può in
+ogni caso superare il 50% del contributo medio annuo accordato ad ogni singola stazione turistica.
+4L’UAC è altresì autorizzata a compensare il sussidio concesso con il presente decreto, nel caso
+in cui le società enti o persone proprietarie degli impianti, come pure quelle di gestione risultassero
+in mora nei confronti di altri organi dello Stato.
 Eccezioni
-5
+
 Art. 8
-Eventuali eccezioni nei tempi di presentazione delle richieste, nella documentazione da
-produrre e nei limiti massimi dei costi computabili previsti dall’art. 6 devono essere
-preventivamente autorizzate dall’USE.
-Norma transitoria
-Art. 9
-Per i sussidi relativi alla stagione invernale 2009/2010 le decisioni di stanziamento sono
-adottate sulla base dei consuntivi di spesa, ritenuto comunque l’obbligo di presentare la relativa
-richiesta e tutta la documentazione di cui agli art. 4 e 7 entro il 15 dicembre 2009.
+Eventuali eccezioni nei tempi di presentazione delle richieste o nella documentazione
+da produrre devono essere preventivamente autorizzate dall’UAC.
 Entrata in vigore
-3
-
-Frase modificata dal DE 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 283.
-Cpv. modificato dal DE 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 283.
-5
-Art. modificato dal DE 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 283.
-4
-
-2
-
-Art. 10
+Art. 9
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-6
-esecutivi ed entra immediatamente in vigore. Esso decade con l’esaurimento del credito o al più
-tardi entro il 31 dicembre 2013.
+esecutivi ed entra in vigore con effetto retroattivo al 1° gennaio 2014. Esso decade con
+l’esaurimento del credito o al più tardi entro il 30 giugno 2017.
 
-Pubblicato nel BU 2009, 509.
-
-6
-
-Entrata in vigore: 27 novembre 2009 - BU 2009, 509.
-
-3
+Pubblicato nel BU 2014, 383.
