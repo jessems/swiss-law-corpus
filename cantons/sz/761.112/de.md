@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.112"
 title: "Wildschadenreglement"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/82120/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16662"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 45 der kantonalen Jagd- und Wildschutzverordnung (JV) vom 20. Dezember 1989[^2]
+gestützt auf § 45 des Jagd- und Wildschutzgesetzes (JWG) vom 20. Dezember 1989,[^2]
 
 beschliesst:
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Der Kanton sorgt durch die Jagd sowie durch die Pflege und Nutzung der Lebensräume für Wildbestände, die an Wald und landwirtschaftlichen Kulturen keine übermässigen Schäden verursachen (§ 44 Abs. 1 JV).
+<sup>1</sup> Der Kanton sorgt durch die Jagd sowie durch die Pflege und Nutzung der Lebensräume für Wildbestände, die an Wald und landwirtschaftlichen Kulturen keine übermässigen Schäden verursachen (§ 44 Abs. 1 JWG).
 
 <sup>2</sup> Die Grundstückeigentümer haben zur Verhütung von Wildschäden die zumutbaren Abwehr- und Selbsthilfemassnahmen zu treffen. Zumutbar ist insbesondere die nachhaltig wirksame Einzäunung von gefährdeten Intensivkulturen, Pflanzungen und Nutztierhaltungen.
 
@@ -72,7 +72,7 @@ beschliesst:
 
 Keine Vergütungen werden geleistet an Schäden,
 
-- a) die Tiere, gegen welche Selbsthilfemassnahmen gemäss § 34 JV ergriffen werden können, verursacht haben;
+- a) die Tiere, gegen welche Selbsthilfemassnahmen gemäss § 34 JWG ergriffen werden können, verursacht haben;
 - b) die andere als in § 3 Abs. 2 genannte geschützte Tiere verursacht haben;
 - c) die auf Alpweiden entstehen;
 - d) bei denen die zumutbaren Abwehrmassnahmen nicht getroffen wurden;
@@ -130,8 +130,8 @@ Gegen Verfügungen der Wildschadenkommission kann gemäss den Bestimmungen über
 
 <sup>2</sup> Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^5] in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-120 mit Änderung vom 11. Mai 2010 (GS 22-103).
-[^2]: SRSZ 761.110.
+[^1]: GS 18-120 mit Änderung vom 11. Mai 2010 (GS 22-103) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 761.110..
 [^3]: Abs. 5 neu eingefügt am 11. Mai 2010.
 [^4]: Abl 1981 195.
-[^5]: Am 22. März 1991 in Kraft getreten; Änderung vom 11. Mai 2010 am 1. Juni 2010 (Abl 2010 1170).
+[^5]: Am 22. März 1991 in Kraft getreten; Änderung vom 11. Mai 2010 am 1. Juni 2010 (Abl 2010 1170) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
