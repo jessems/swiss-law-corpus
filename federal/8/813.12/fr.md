@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 1er juillet 2013)
+du 18 mai 2005 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -2062,9 +2062,8 @@ d.
 
 l’Office fédéral de l’agriculture (OFAG), pour l’agronomie;
 
-e.
-
-l’Office vétérinaire fédéral (OVF), pour la santé animale.
+e.101 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV): pour la sécurité alimentaire et la santé animale.
 
 97
 
@@ -2076,6 +2075,9 @@ RS 813.11
 Nouvelle teneur selon le ch. 1 de l’app. à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 100 RS 813.11
+101 Nouvelle teneur selon le ch. I 4 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
 
 27
 
@@ -2119,12 +2121,12 @@ Art. 54
 
 Centre d’information toxicologique
 
-L’art. 91 OChim101 s’applique au centre d’information toxicologique.
+L’art. 91 OChim102 s’applique au centre d’information toxicologique.
 Art. 55
 
 Commissions d’experts
 
-Les art. 92 et 93 OChim102 s’appliquent aux commissions d’experts.
+Les art. 92 et 93 OChim103 s’appliquent aux commissions d’experts.
 Art. 56
 
 Surveillance des importations et des exportations
@@ -2141,7 +2143,7 @@ Emoluments
 Le régime et le calcul des émoluments pour les actes administratifs auxquels les
 autorités fédérales d’exécution procèdent en vertu de la présente ordonnance sont
 régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de
-la législation sur les produits chimiques103.
+la législation sur les produits chimiques104.
 
 Section 2
 
@@ -2155,9 +2157,9 @@ Contrôles ultérieurs
 
 marché ou employés par les fabricants.
 
-101
 102
 103
+104
 
 28
 
@@ -2247,22 +2249,22 @@ Produits chimiques
 Transmission des données
 
 Art. 61
-Les art. 86 à 88 OChim104 s’appliquent par analogie à la transmission des données
+Les art. 86 à 88 OChim105 s’appliquent par analogie à la transmission des données
 relatives aux produits biocides.
 
 Chapitre 8
 
 Dispositions finales
 
-Art. 62105
+Art. 62106
 Art. 63
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-104
 105
+106
 
 30
 
@@ -2274,7 +2276,7 @@ Abrogé par le ch. 1 de l’annexe à l’O du 7 nov. 2012, avec effet au 1er d�
 
 Produits biocides
 
-Annexe 1106
+Annexe 1107
 (art. 9, al. 1, let. a)
 
 Liste I: substances actives et exigences y afférentes pour inclusion dans des produits biocides
@@ -2290,7 +2292,7 @@ Date d’inscription
 
 Nom commun
 
-Dénomination de l’UICPA107
+Dénomination de l’UICPA108
 Numéros d’identification
 
 Abamectine
@@ -2308,12 +2310,12 @@ Avermectine B 1a: déno- 830 g/kg au minimination UICPA:
 mum
 (10E,14E,16E,22Z)-
 
-106
+107
 
 Date d’expiration
 de l’inscription
 
-Type Dispositions spécifiques108
+Type Dispositions spécifiques109
 de
 produit
 
@@ -2332,8 +2334,8 @@ dans une station d’épuration sont inévitables ne sont
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 2 nov. 2009 (RO 2009 5401). Mise à jour selon le ch. I des O de l’OFSP du 28 avril 2010 (RO 2010 1863),
 du 26 oct. 2010 (RO 2010 4925), du 4 avril 2011 (RO 2011 1403), du 16 sept. 2011 (RO 2011 4383 4533), du 26 mars 2012 (RO 2012 1517), du 11 oct. 2012
 (RO 2012 5549), du 21 janv. 2013 (RO 2013 315) et du 11 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1711).
-107 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC).
-108 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
+108 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC).
+109 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
 la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site de la Commission européenne:
 http://ec.europa.eu/comm/environment/biocides/index.htm
 
@@ -2891,8 +2893,8 @@ giensis sousespèce israelensis, sérotype
 H14, souche
 AM65-52
 
-109
 110
+111
 
 40
 
@@ -2935,9 +2937,9 @@ H14, souche AM65-52, dont des résidus peuvent
 subsister dans les denrées alimentaires ou les aliments
 pour animaux, il convient que les OE évaluent la
 nécessité de fixer de nouvelles concentrations maximales ou de nouvelles valeurs maximales ou de modifier les limites existantes, conformément à
-l’ordonnance du 26 juin 1995 sur les substances étrangères et les composants (OSEC)109 ou à l’ordonnance
+l’ordonnance du 26 juin 1995 sur les substances étrangères et les composants (OSEC)110 ou à l’ordonnance
 du 26 octobre 2011 sur le Livre des aliments pour
-animaux (OLALA)110 et qu’ils prennent toutes les
+animaux (OLALA)111 et qu’ils prennent toutes les
 mesures d’atténuation des risques appropriées pour
 empêcher le dépassement des concentrations maximales ou des valeurs maximales applicables.
 
@@ -3587,8 +3589,8 @@ N° CAS: 27519-02-4
 
 Clothianidine
 
-111
 112
+113
 
 51
 
@@ -3622,7 +3624,7 @@ alimentaires ou les aliments pour animaux, il convient
 que les OE évaluent la nécessité de fixer de nouvelles
 concentrations maximales ou de nouvelles valeurs
 maximales ou de modifier les limites existantes,
-conformément à l’OSEC111 ou à l’OLALA112 et qu’ils
+conformément à l’OSEC112 ou à l’OLALA113 et qu’ils
 prennent toutes les mesures d’atténuation des risques
 appropriées pour empêcher le dépassement des concentrations maximales ou des valeurs maximales applicables.
 
@@ -3820,7 +3822,7 @@ considération de manière représentative dans l’évaluation des risques réa
 Les autorisations sont soumises aux conditions suivantes:
 1. la créosote ne peut être utilisée que dans les conditions figurant à l’annexe XVII, ligne 31, deuxième
 colonne, point 2, du règlement (CE) no
-1907/2006113;
+1907/2006114;
 2. la créosote ne doit pas être autorisée pour le traitement du bois destiné aux utilisations visées à
 l’annexe XVII, ligne 31, deuxième colonne, point 3,
 du règlement (CE) no 1907/2006;
@@ -3830,7 +3832,7 @@ compris les fabricants, d’une exposition pendant le
 traitement du bois et la manipulation du bois traité,
 conformément au règlement (CE) no 1907/2006 et à
 
-113
+114
 
 54
 
@@ -3859,7 +3861,7 @@ Type Dispositions spécifiques
 de
 produit
 
-la directive 2004/37/CE114;
+la directive 2004/37/CE115;
 4. des mesures appropriées d’atténuation des risques
 doivent être prises pour protéger les sols et les eaux.
 En particulier, les étiquettes et, si elles sont fournies,
@@ -3870,7 +3872,7 @@ sols ou les eaux et que les pertes doivent être récupérées en vue de leur r�
 Cyanure
 d’hydrogène
 
-114
+115
 
 55
 
@@ -4218,8 +4220,8 @@ Type Dispositions spécifiques
 de
 produit
 
-les limites existantes conformément à l’OSEC115 ou à
-l’OLALA116 (en accordant une attention particulière au
+les limites existantes conformément à l’OSEC116 ou à
+l’OLALA117 (en accordant une attention particulière au
 métabolite PCA, génotoxique in vivo) et qu’ils prennent toutes les mesures d’atténuation des risques appropriées pour empêcher le dépassement des concentrations maximales ou des valeurs maximales applicables.
 Les autorisations sont soumises aux conditions suivantes, à moins qu’il puisse être démontré dans la demande d’autorisation du produit que les risques peuvent
 être ramenés à un niveau acceptable:
@@ -4235,8 +4237,8 @@ réseaux d’alimentation en eau.
 Dioxyde
 de carbone
 
-115
 116
+117
 
 60
 
@@ -5646,13 +5648,13 @@ les étiquettes ou les fiches de données de sécurité
 des produits autorisés doivent contenir des instructions concernant leur emploi, telles que les périodes
 d’attente à respecter, qui garantissent le respect des
 dispositions de l’ordonnance du 26 juin 1995 sur les
-substances étrangères et les composants (OSEC)117.
+substances étrangères et les composants (OSEC)118.
 Phosphure de
 magnésium
 libérant de la
 phosphine
 
-117
+118
 
 80
 
@@ -6240,21 +6242,8 @@ que n’aient été fournies des données démontrant que
 les produits rempliront les exigences des art. 11 et
 17 OPBio, le cas échéant grâce à des mesures
 d’atténuation des risques appropriées.
-Thiaméthoxame thiaméthoxame
-No CE: 428-650-4
 
 89
-
-980 g/kg
-
-1er juillet 2010
-
-30 juin 2020
-
-8
-
-Les autorisations sont soumises aux conditions
-suivantes:
 
 813.12
 
@@ -6264,6 +6253,12 @@ Nom commun
 
 Dénomination de l’UICPA
 Numéros d’identification
+
+Thiaméthoxame thiaméthoxame
+No CE: 428-650-4
+No CAS: 153719-23-4
+
+90
 
 Pureté minimale
 de la substance active
@@ -6277,14 +6272,16 @@ Type Dispositions spécifiques
 de
 produit
 
-No CAS: 153719-23-4
+980 g/kg
 
-Thiaméthoxame thiaméthoxame
-No CE: 428-650-4
-No CAS: 153719-23-4
+1er juillet 2010
 
-90
+30 juin 2020
 
+8
+
+Les autorisations sont soumises aux conditions
+suivantes:
 1. étant donné les risques auxquels peuvent être
 exposés les travailleurs, les produits autorisés à des
 fins industrielles ou professionnelles doivent être
@@ -6308,19 +6305,6 @@ qui sera exposé aux intempéries, à moins que n’aient
 été fournies des données démontrant que les produits rempliront les exigences des art. 11 et
 17 OPBio, le cas échéant grâce à des mesures
 d’atténuation des risques appropriées.
-980 g/kg
-
-1er février 2015
-
-31 janvier 2025
-
-18
-
-L’évaluation des risques réalisée au niveau de l’UE n’a
-pas abordé toutes les utilisations possibles; certaines
-utilisations, comme l’application à l’extérieur et
-l’utilisation par des non-professionnels, ont été
-exclues. Lorsqu’ils examinent une demande d’autorisa-
 
 813.12
 
@@ -6330,6 +6314,12 @@ Nom commun
 
 Dénomination de l’UICPA
 Numéros d’identification
+
+Thiaméthoxame thiaméthoxame
+No CE: 428-650-4
+No CAS: 153719-23-4
+
+91
 
 Pureté minimale
 de la substance active
@@ -6343,7 +6333,19 @@ Type Dispositions spécifiques
 de
 produit
 
-tion d’un produit conformément aux art. 11 et 17
+980 g/kg
+
+1er février 2015
+
+31 janvier 2025
+
+18
+
+L’évaluation des risques réalisée au niveau de l’UE n’a
+pas abordé toutes les utilisations possibles; certaines
+utilisations, comme l’application à l’extérieur et
+l’utilisation par des non-professionnels, ont été
+exclues. Lorsqu’ils examinent une demande d’autorisation d’un produit conformément aux art. 11 et 17
 OPBio, les OE étudient, lorsque cela est pertinent pour
 le produit en question, les utilisations ou scénarios
 d’exposition ainsi que les risques pesant sur les populations humaines et les milieux de l’environnement
@@ -6367,13 +6369,6 @@ de manière telle que les rejets via une station d’épuration ou directement d
 inévitables ne sont pas autorisés, à moins que ne soient
 fournies des données démontrant que les produits
 répondent aux exigences des art. 11 et 17 OPBio, le cas
-échéant grâce à des mesures d’atténuation des risques
-appropriées. Les autorisations sont soumises aux
-conditions suivantes:
-1. les produits autorisés pour un usage professionnel
-doivent être utilisés avec un équipement de protec-
-
-91
 
 813.12
 
@@ -6396,7 +6391,11 @@ Type Dispositions spécifiques
 de
 produit
 
-tion individuelle approprié, à moins qu’il puisse être
+échéant grâce à des mesures d’atténuation des risques
+appropriées. Les autorisations sont soumises aux
+conditions suivantes:
+1. les produits autorisés pour un usage professionnel
+doivent être utilisés avec un équipement de protection individuelle approprié, à moins qu’il puisse être
 démontré dans la demande d’autorisation du produit
 que les risques pour les utilisateurs professionnels
 peuvent être ramenés à un niveau acceptable par
@@ -6433,10 +6432,6 @@ risques pour les utilisateurs industriels ou professionnels peuvent être ramen�
 eaux, des mesures appropriées visant à atténuer les
 risques doivent être prises pour protéger ces différents milieux. Les étiquettes ou les fiches de données de sécurité des produits autorisés pour une utilisation industrielle ou professionnelle indiquent
 notamment que le bois traité doit être stocké après
-son traitement sous abri ou sur une surface en dur
-imperméable pour éviter des pertes directes dans le
-sol et que les pertes doivent être récupérées en vue
-de leur réutilisation ou de leur élimination.
 
 813.12
 
@@ -6459,6 +6454,10 @@ Type Dispositions spécifiques
 de
 produit
 
+son traitement sous abri ou sur une surface en dur
+imperméable pour éviter des pertes directes dans le
+sol et que les pertes doivent être récupérées en vue
+de leur réutilisation ou de leur élimination.
 Warfarine
 
 (RS)-4-hydroxy-3-(3oxo-1-phénylbutyl)
@@ -6512,9 +6511,6 @@ une aversion et, s’il y a lieu, un colorant,
 3. l’exposition tant directe qu’indirecte de l’homme,
 des animaux non-cibles et de l’environnement est
 réduite au minimum par l’examen et l’application de
-toutes les mesures d’atténuation des risques disponibles et appropriées. Celles-ci incluent notamment
-la possibilité de restreindre le produit au seul usage
-professionnel, de fixer une limite maximale applicable à la taille du conditionnement et de rendre obli-
 
 93
 
@@ -6539,7 +6535,9 @@ Type Dispositions spécifiques
 de
 produit
 
-gatoire l’utilisation de caisses d’appâts inviolables et
+toutes les mesures d’atténuation des risques disponibles et appropriées. Celles-ci incluent notamment
+la possibilité de restreindre le produit au seul usage
+professionnel, de fixer une limite maximale applicable à la taille du conditionnement et de rendre obligatoire l’utilisation de caisses d’appâts inviolables et
 scellées.
 4,5-dichloro- 2- 4,5-dichloro-2-octyloctyl-2H3(2H)isothiazolone
 isothiazol-3- one No CE: 264-843-8
@@ -6575,10 +6573,6 @@ produits doivent être utilisés avec un équipement de
 protection individuelle approprié, à moins qu’il
 puisse être démontré, dans la demande
 d’autorisation du produit, que les risques pour les
-utilisateurs industriels ou professionnels peuvent
-être ramenés à un niveau acceptable par d’autres
-moyens;
-2. les étiquettes et, le cas échéant, les fiches de données de sécurité des produits autorisés indiquent que
 
 813.12
 
@@ -6601,6 +6595,10 @@ Type Dispositions spécifiques
 de
 produit
 
+utilisateurs industriels ou professionnels peuvent
+être ramenés à un niveau acceptable par d’autres
+moyens;
+2. les étiquettes et, le cas échéant, les fiches de données de sécurité des produits autorisés indiquent que
 le bois fraîchement traité doit être stocké sous abri
 ou sur une surface en dur imperméable, ou les deux,
 pour éviter des pertes directes dans le sol ou dans les
@@ -6614,7 +6612,7 @@ vue de leur réutilisation ou de leur élimination.
 
 Produits chimiques
 
-Annexe 2118
+Annexe 2119
 (art. 9, al. 1, let. b)
 
 Liste IA: substances actives et exigences y afférentes pour inclusion dans des produits biocides
@@ -6626,7 +6624,7 @@ Explications
 symbole, chiffre par ordre croissant et lettre par ordre alphabétique.
 Nom commun
 
-Dénomination de l’UICPA119
+Dénomination de l’UICPA120
 Numéros d’identification
 
 Pureté minimale
@@ -6641,14 +6639,14 @@ yl
 No CE: sans objet
 No CAS: 30507-70-1
 
-118
+119
 
 Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-Type Dispositions particulières120
+Type Dispositions particulières121
 de
 produit
 
@@ -6665,8 +6663,8 @@ suivantes:
 
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 21 oct. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4759). Mise à jour selon le ch. I de l’O de l’OFSP
 16 sept. 2011, en vigueur depuis le 15 oct. 2011 (RO 2011 4383).
-119 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC)
-120 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
+120 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC)
+121 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
 la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site de la Commission européenne:
 http://ec.europa.eu/comm/environment/biocides/index.htm
 
@@ -6728,9 +6726,9 @@ Annexe 3
 (art. 6 et 9, al. 1, let. c)
 
 Liste IB: substances de base et exigences y relatives
-Cette liste correspond à l’annexe IB de la directive 98/8/CE121.
+Cette liste correspond à l’annexe IB de la directive 98/8/CE122.
 
-121
+122
 
 98
 
@@ -6743,9 +6741,9 @@ ils peuvent également être consultés sous www.cheminfo.ch.
 
 Produits biocides
 
-Annexe 4122
+Annexe 4123
 
-122
+123
 
 Abrogée par le ch. II al. 1 de l’O du 28 fév. 2007, avec effet au 1er avril 2007
 (RO 2007 851).
@@ -6756,7 +6754,7 @@ Abrogée par le ch. II al. 1 de l’O du 28 fév. 2007, avec effet au 1er avril 
 
 Produits chimiques
 
-Annexe 5123
+Annexe 5124
 (art. 14, al. 3, let. a)
 
 Demande d’autorisation AL ou AnL
@@ -6785,7 +6783,7 @@ Dispositions générales
 techniques.
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE124, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE125, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -6797,28 +6795,28 @@ Exigences quantitatives et qualitatives
 essais fixés dans les annexes suivantes de la directive 98/8/CE:
 a.
 
-pour le produit: annexe IVB125 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
+pour le produit: annexe IVB126 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
 
 b.
 
-pour les substances actives: annexe IVA126 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
+pour les substances actives: annexe IVA127 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
 
 2 Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous les cas où les
 
 annexes IIA et IIB de la directive 98/8/CE renvoient à la législation communautaire
 pour la classification et l’étiquetage.
 
-123
+124
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
 l’appendice à l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-124 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+125 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente O peuvent être commandés contre facture ou consultés gratuitement auprès de
 l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés sous www.cheminfo.ch.
-125 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
-98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
 126 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
+127 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
 
 100
@@ -6853,7 +6851,7 @@ Méthodes de détection et d’identification prescrites
 
 1 On appliquera les méthodes de détection et d’identification décrites dans le règle-
 
-ment (CE) no 440/2008127.
+ment (CE) no 440/2008128.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
@@ -6864,23 +6862,23 @@ a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques128; et
+scientifiques129; et
 
 b.
 
-dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim129.
+dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim130.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
-127
+128
 
 R (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes d’essai
 conformément au R (CE) no 1907/2006 du Parlement européen et du Conseil concernant
 l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du 31.05.2008, p. 1; modifié en
 dernier lieu par le R (CE) no 761/2009, JO L 220 du 24.8.2009, p. 1. Ce texte peut être
 consulté à l’adresse suivante: www.cheminfo.ch.
-128 JOCE no L 358 du 18.12.1986, p. 1.
-129 RS 813.11
+129 JOCE no L 358 du 18.12.1986, p. 1.
+130 RS 813.11
 
 101
 
@@ -6930,7 +6928,7 @@ directive 98/8/CE.
 
 Produits biocides
 
-Annexe 6130
+Annexe 6131
 (art. 14, al. 3, let. b)
 
 Demande d’enregistrement
@@ -6959,7 +6957,7 @@ Dispositions générales
 techniques.
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE131, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE132, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -6983,11 +6981,11 @@ actives,
 – méthodes d’utilisation,
 7. les données concernant l’efficacité,
 
-130
+131
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
 l’appendice à l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-131 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+132 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente O peuvent être commandés contre facture ou consultés gratuitement auprès de
 l’organe de réception des notifications pour les produits chimiques, 3003 Berne; ils
 peuvent également être consultés sous www.cheminfo.ch.
@@ -7008,7 +7006,7 @@ indications concernant l’emballage visées aux art. 35 à 38,
 b.
 
 pour les substances actives: les documents techniques doivent comporter les
-informations et les résultats des essais selon les annexes IVA132 ou IIA et, le
+informations et les résultats des essais selon les annexes IVA133 ou IIA et, le
 cas échéant, selon les parties pertinentes de l’annexe IIIA de la directive
 98/8/CE. Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous
 les cas où l’annexe IIA de la directive 98/8/CE renvoie à la législation communautaire pour la classification et l’étiquetage.
@@ -7039,7 +7037,7 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites dans le règlement (CE) no 440/2008133.
+décrites dans le règlement (CE) no 440/2008134.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
@@ -7048,16 +7046,16 @@ choix de la méthode.
 
 a.
 
-132
+133
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques134; et
+scientifiques135; et
 
 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-133 Voir note relative à l’annexe 5, ch. 2.3.
-134 JOCE no L 358 du 18.12.1986, p. 1.
+134 Voir note relative à l’annexe 5, ch. 2.3.
+135 JOCE no L 358 du 18.12.1986, p. 1.
 
 104
 
@@ -7067,7 +7065,7 @@ Produits biocides
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim135.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim136.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
@@ -7088,7 +7086,7 @@ Lettre d’accès et référence
 
 Si l’ON est déjà en possession des documents complets selon les ch. 1 et 2, le demandeur peut:
 
-135
+136
 
 a.
 
@@ -7107,7 +7105,7 @@ RS 813.11
 
 Produits chimiques
 
-Annexe 7136
+Annexe 7137
 (art. 14, al. 3, let. c)
 
 Demande de reconnaissance
@@ -7150,7 +7148,7 @@ domaine d’utilisation,
 9. le résumé des données concernant l’efficacité,
 10. les méthodes d’analyse.
 
-136
+137
 
 106
 
@@ -7164,9 +7162,9 @@ Produits biocides
 2 L’ON peut exiger du demandeur, pour la ou les substances actives incorporées
 
 dans le produit biocide, les documents prévus aux annexes IIA et IIIA de la directive
-98/8/CE137.
+98/8/CE138.
 
-137
+138
 
 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente O peuvent être commandés contre facture ou consultés gratuitement auprès de
@@ -7179,7 +7177,7 @@ ils peuvent également être consultés sous www.cheminfo.ch.
 
 Produits chimiques
 
-Annexe 7bis138
+Annexe 7bis139
 (art. 14, al. 3, let. f)
 
 Déclaration d’intention concernant la demande
@@ -7219,7 +7217,7 @@ l’ON est habilité à révoquer une autorisation AN ou AC si la demande de rec
 
 te une lettre d’accès, la déclaration d’intention au sens de l’al. 1, let. e, doit comporter en plus une déclaration indiquant que la lettre d’accès est valable en Suisse.
 
-138
+139
 
 108
 
@@ -7230,7 +7228,7 @@ Introduite par le ch. II al. 2 de l’O du 22 avril 2009, en vigueur depuis le 1
 
 Produits biocides
 
-Annexe 8139
+Annexe 8140
 (art. 14, al. 3, let. d)
 
 Demande d’autorisation AN
@@ -7296,7 +7294,7 @@ produit biocide est suffisamment efficace pour les usages prévus.
 
 2
 
-139
+140
 
 …
 
@@ -7323,7 +7321,7 @@ document justifiant les données visées au ch. 1;
 b.
 
 les données selon l’annexe II du Règlement (CE) no 1896/2000 de la Commission, du 7 septembre 2000, concernant la première phase du programme
-visé à l’art. 16, par. 2, de la directive 98/8/CE140;
+visé à l’art. 16, par. 2, de la directive 98/8/CE141;
 
 c.
 
@@ -7347,7 +7345,7 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites dans le règlement (CE) no 440/2008141.
+décrites dans le règlement (CE) no 440/2008142.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
@@ -7358,18 +7356,18 @@ a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques142; et
+scientifiques143; et
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim143.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim144.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
-140
 141
 142
 143
+144
 
 110
 
@@ -7399,7 +7397,7 @@ résultats aux fins de la présente ordonnance et sur la nécessité d’effectu
 
 Produits chimiques
 
-Annexe 9144
+Annexe 9145
 (art. 14, al. 3, let. e)
 
 Demande d’autorisation AC
@@ -7432,8 +7430,8 @@ f.
 
 pour une substance active figurant dans la liste I ou IA: une lettre d’accès ou
 les documents complets; si l’ON n’est pas en possession de ces documents,
-ils doivent être présentés conformément aux exigences des annexes IVA145
-ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE146; les art. 35 et 38 de la présente ordonnance s’appliquent dans
+ils doivent être présentés conformément aux exigences des annexes IVA146
+ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE147; les art. 35 et 38 de la présente ordonnance s’appliquent dans
 tous les cas où les annexes IIA et IVA de la directive 98/8/CE renvoient à la
 législation communautaire pour la classification et l’étiquetage;
 
@@ -7456,13 +7454,13 @@ j.
 
 le cas échéant, une fiche de données de sécurité conformément à l’art. 40.
 
-144
+145
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
-145 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+146 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE L no 142 du 30.5.2006, p. 6).
-146 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+147 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente O peuvent être commandés contre facture ou consultés gratuitement auprès de
 l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés sous www.cheminfo.ch.
