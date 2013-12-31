@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf der Strasse
 741.621
 
 (SDR)
-vom 29. November 2002 (Stand am 1. Januar 2013)
+vom 29. November 2002 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 und 106 des Strassenverkehrsgesetzes
@@ -173,7 +173,7 @@ Ausdruck gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6535).
 
-Beförderung gefährlicher Güter auf der Strasse
+Beförderung gefährlicher Güter auf der Strasse. V
 
 Art. 6
 
@@ -240,10 +240,7 @@ Fassung gemäss Ziff. I der V vom 29. Juni 2005, in Kraft seit 1. Juli 2005
 
 Strassenverkehr
 
-2 Fahrzeugführern, die gefährliche Güter befördern, ist der Genuss alkoholischer
-
-Getränke während der Arbeitszeit und innert sechs Stunden vor Beginn der Arbeit
-untersagt.
+2 ...17
 3 Fahrzeugführern, denen ein Gut zur Beförderung übergeben wird, das ihnen ge-
 
 fährlich erscheint, können vom Absender oder vom Beförderer eine schriftliche
@@ -276,7 +273,7 @@ dieser Verordnung enthalten.
 2 Bestimmte,
 
 entsprechend signalisierte Strassenstrecken (2.10.1, 2.11; Art. 19
-Abs. 1 SSV17) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur beschränkt befahren werden. Diese Strecken sowie die damit verbundenen Beschränkungen sind in Anhang 2 dieser Verordnung enthalten.18
+Abs. 1 SSV18) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur beschränkt befahren werden. Diese Strecken sowie die damit verbundenen Beschränkungen sind in Anhang 2 dieser Verordnung enthalten.19
 2bis Ausnahmebewilligungen für Strassenstrecken nach Absatz 2 können erteilt
 werden:
 
@@ -286,7 +283,7 @@ für Nationalstrassen: vom ASTRA;
 
 b.
 
-für andere Strassen im Kantonsgebiet: von der kantonalen Behörde im Einvernehmen mit dem ASTRA.19
+für andere Strassen im Kantonsgebiet: von der kantonalen Behörde im Einvernehmen mit dem ASTRA.20
 
 3 Kennzeichnungspflichtige Fahrzeuge, die gefährliche Güter befördern, dürfen in
 
@@ -295,16 +292,19 @@ auf dem rechten Fahrstreifen verkehren.
 17
 18
 19
+20
 
 4
 
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4711).
 SR 741.21
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4243).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4243).
 
-Beförderung gefährlicher Güter auf der Strasse
+Beförderung gefährlicher Güter auf der Strasse. V
 
 Art. 14
 
@@ -313,7 +313,7 @@ Art. 14
 Versicherung
 
 Für Transporte nicht freigestellter gefährlicher Güter ist die in Artikel 12 Absatz 1
-VVV20 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
+VVV21 vorgeschriebene erhöhte Versicherungsdeckung für alle Motorfahrzeuge und
 Anhängerzüge erforderlich.
 Art. 15
 
@@ -330,31 +330,31 @@ für die Kontrollen zu erteilen; sie haben ihr durch Zutritt zum Betrieb die not
 
 2. Abschnitt:
 Meldepflichten von Behörden und Zusammenarbeit mit der EU
-Art. 1721
+Art. 1722
 
 Meldungen von Verstössen und Zusammenarbeit mit der EU
 
-Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200722 (SKV).
-Art. 1823
+Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200723 (SKV).
+Art. 1824
 
 Meldungen zu statistischen Zwecken
 
-Die Berichterstattung erfolgt nach SKV24.
+Die Berichterstattung erfolgt nach SKV25.
 
 3. Abschnitt: Strafbestimmungen
 Art. 19
 
 Verletzung der Bestimmungen über den Versand der Güter
 
-Mit Busse25 wird bestraft, wer:
+Mit Busse26 wird bestraft, wer:
 a.
 
-20
 21
 22
 23
 24
 25
+26
 
 ein gefährliches Gut, das nach dieser Verordnung nicht befördert werden
 darf, zur Beförderung übergibt oder selbst transportiert;
@@ -438,7 +438,7 @@ Mit Busse wird bestraft, wer:
 
 6
 
-Beförderung gefährlicher Güter auf der Strasse
+Beförderung gefährlicher Güter auf der Strasse. V
 
 741.621
 
@@ -452,7 +452,7 @@ b.
 
 den obligatorischen Kontrollen nicht nachkommt.
 
-Art. 2326
+Art. 2327
 Art. 24
 
 Vorrang strengerer Strafbestimmungen
@@ -469,27 +469,27 @@ Vollzug
 1 Die kantonalen Behörden sorgen für die Durchführung dieser Verordnung.
 2 Die Gefahrgutkontrolle auf der Strasse und in den Betrieben richtet sich nach
 
-SKV27.28
+SKV28.29
 3 Das Eidgenössische Nuklearsicherheitsinspektorat ist zuständig für die Genehmi-
 
 gung von Versandstückmustern sowie für gefahrgutrechtliche Genehmigungen für
-den Versand radioaktiver Stoffe.29
+den Versand radioaktiver Stoffe.30
 3bis Das Bundesamt für Verkehr ist zuständige Behörde im Sinne des ADR für das
 Inverkehrbringen, die Konformitätsbewertung, die Neubewertung der Konformität,
 die wiederkehrenden Prüfungen, Zwischenprüfungen und ausserordentlichen Prüfungen sowie die Marktüberwachung von Umschliessungen für gefährliche Güter
-nach der Gefahrgutumschliessungsverordnung vom 31. Oktober 201230.31
+nach der Gefahrgutumschliessungsverordnung vom 31. Oktober 201231.32
 4 Bei den jährlich vorgeschriebenen Kontrollen für Fahrzeuge, die gefährliche Güter
 
-befördern (vgl. Art. 33 VTS32), werden Tanks, die auf dem Fahrzeug dauerhaft
+befördern (vgl. Art. 33 VTS33), werden Tanks, die auf dem Fahrzeug dauerhaft
 befestigt sind, sowie ihre Ausrüstung einer Sichtkontrolle unterzogen.
 
-26
 27
 28
 29
 30
 31
 32
+33
 
 Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 2189).
@@ -514,7 +514,7 @@ Meldungen über Ereignisse mit gefährlichen Gütern
 
 Meldungen über Ereignisse mit gefährlichen Gütern leiten die Kantone an das
 ASTRA weiter.
-Art. 2733
+Art. 2734
 Art. 28
 
 Anpassungen und Weisungen
@@ -529,17 +529,17 @@ Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 17. April 198534 über die Beförderung gefährlicher Güter auf
+1 Die Verordnung vom 17. April 198535 über die Beförderung gefährlicher Güter auf
 
 der Strasse wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…35
+…36
 Art. 30
 
 Übergangsbestimmung
 
-Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1536 der Verordnung vom 17. April 198537 über die Beförderung gefährlicher Güter auf der Strasse
+Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1537 der Verordnung vom 17. April 198538 über die Beförderung gefährlicher Güter auf der Strasse
 ersetzen bis zum nächsten Halterwechsel oder bis zur nächsten Fahrzeugprüfung die
 gemäss ADR geforderte Zulassungsbescheinigung.
 Art. 31
@@ -548,11 +548,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-33
 34
 35
 36
 37
+38
 
 8
 
@@ -564,28 +564,26 @@ Die Änderungen können unter AS 2001 4212 konsultiert werden.
 AS 1994 3006
 [AS 1985 620]
 
-Beförderung gefährlicher Güter auf der Strasse
+Beförderung gefährlicher Güter auf der Strasse. V
 
 741.621
-Anhang 138
-Anhang 239
-Anhang 340
-
-38
+Anhang 139
+Anhang 240
+Anhang 341
 
 39
 
 40
 
+41
+
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf
 Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen werden
 (siehe AS 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283 und
 2012 6533).
-Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
-veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen
-werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735
-und 2012 6533).
+Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen,
+3003 Bern (www.bundespublikationen.ch) bezogen werden (siehe AS 2002 4224, 2005
+2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735, 2012 6533 und 2013 4711).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) bezogen

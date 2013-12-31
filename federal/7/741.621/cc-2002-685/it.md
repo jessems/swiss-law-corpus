@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su strada (SDR)
 
 741.621
 
-del 29 novembre 2002 (Stato 1° gennaio 2013)
+del 29 novembre 2002 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 e 106 della legge federale del 19 dicembre 19581
@@ -168,7 +168,7 @@ Nuova espr. giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 200
 (RU 2009 4243). Di detta mod. é tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
 
-Trasporto di merci pericolose su strada
+Trasporto di merci pericolose su strada. O
 
 Art. 6
 
@@ -221,20 +221,20 @@ Ulteriori obblighi e diritti dei conducenti
 1 Prima di iniziare il trasporto di una merce pericolosa il conducente deve prendere
 
 conoscenza dei documenti prescritti.
-2 Ai conducenti che trasportano merci pericolose è vietato il consumo di bevande
-
-alcoliche durante il lavoro e nelle sei ore che ne precedono l’inizio.
+2 ...17
 3 I conducenti, ai quali è stata affidata una merce che ritengono pericolosa, possono
 
 esigere dallo speditore o dal vettore un’attestazione scritta in cui è precisato che tale
 merce non è pericolosa.
 15
 16
+17
 
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6535).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2719).
+Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4711).
 
 3
 
@@ -274,9 +274,9 @@ L’elenco di tali merci e le condizioni particolari figurano nell’appendice 3
 presente ordinanza.
 2 I veicoli che trasportano merci pericolose non possono circolare sui tratti di strada
 
-indicati con gli appositi segnali (2.10.1, 2.11; art. 19 cpv. 1 OSStr17) o possono farlo
+indicati con gli appositi segnali (2.10.1, 2.11; art. 19 cpv. 1 OSStr18) o possono farlo
 solo con talune limitazioni. Tali tratti stradali con le relative limitazioni figurano
-nell’appendice 2 della presente ordinanza.18
+nell’appendice 2 della presente ordinanza.19
 2bis Per i tratti stradali di cui al capoverso 2 possono essere rilasciati permessi speciali:
 
 a.
@@ -286,7 +286,7 @@ dall’USTRA quando di tratta di strade nazionali;
 b.
 
 dall’autorità cantonale, d’intesa con l’USTRA, quando si tratta di altre strade
-sul territorio cantonale.19
+sul territorio cantonale.20
 
 3 Nelle gallerie munite del segnale «Galleria» (4.07; art. 45 cpv. 3 OSStr) i veicoli
 soggetti all’obbligo del contrassegno, che trasportano merci pericolose, devono
@@ -298,11 +298,11 @@ Assicurazione
 
 Tutti i veicoli a motore e gli autotreni necessitano, per il trasporto di merci pericolose
 non esenti da autorizzazione, della speciale copertura assicurativa prescritta
-nell’articolo 12 capoverso 1 OAV20.
-17
+nell’articolo 12 capoverso 1 OAV21.
 18
 19
 20
+21
 
 4
 
@@ -312,7 +312,7 @@ Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
 RS 741.31
 
-Trasporto di merci pericolose su strada
+Trasporto di merci pericolose su strada. O
 
 Art. 15
 
@@ -332,30 +332,30 @@ l’accesso all’azienda per i necessari sopralluoghi.
 
 Sezione 2:
 Comunicazioni obbligatorie delle autorità e collaborazione con l’UE
-Art. 1721
+Art. 1722
 
 Comunicazioni di infrazioni e collaborazione con l’UE
 
 Le comunicazioni e la collaborazione con l’UE sono rette dall’ordinanza del 28 marzo
-200722 sul controllo della circolazione stradale.
-Art. 1823
+200723 sul controllo della circolazione stradale.
+Art. 1824
 
 Comunicazioni a scopi statistici
 
-I rapporti sono retti dall’ordinanza del 28 marzo 200724 sul controllo della circolazione stradale.
+I rapporti sono retti dall’ordinanza del 28 marzo 200725 sul controllo della circolazione stradale.
 
 Sezione 3: Disposizioni penali
 Art. 19
 
 Infrazioni alle disposizioni sulla spedizione della merce
 
-È punito con la multa25 chiunque:
+È punito con la multa26 chiunque:
 
-21
 22
 23
 24
 25
+26
 
 a.
 
@@ -448,7 +448,7 @@ b.
 
 non ottempera ai controlli obbligatori.
 
-Art. 2326
+Art. 2327
 Art. 24
 
 Preminenza della disposizione penale più severa
@@ -456,13 +456,13 @@ Preminenza della disposizione penale più severa
 Se, per un reato contemplato nella presente ordinanza, una legge federale commina
 una pena più grave, il colpevole è giudicato in base alla norma più severa.
 
-26
+27
 
 6
 
 Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
 
-Trasporto di merci pericolose su strada
+Trasporto di merci pericolose su strada. O
 
 741.621
 
@@ -476,20 +476,20 @@ Esecuzione
 ordinanza.
 2 Il controllo delle merci pericolose sulla strada e nelle aziende è retto dall’ordinanza
 
-del 28 marzo 200727 sul controllo della circolazione stradale.28
+del 28 marzo 200728 sul controllo della circolazione stradale.29
 3 All’Ispettorato
 
 federale della sicurezza nucleare compete l’approvazione dei
-modelli di colli nonché delle spedizioni di materiali radioattivi secondo le disposizioni relative alle merci pericolose.29
+modelli di colli nonché delle spedizioni di materiali radioattivi secondo le disposizioni relative alle merci pericolose.30
 
 3bis L’Ufficio federale dei trasporti è l’autorità competente ai sensi dell’ADR per
 l’immissione in commercio, la valutazione della conformità, la rivalutazione della
 conformità, i controlli periodici, i controlli intermedi e i controlli eccezionali, nonché
 per la sorveglianza sul mercato dei mezzi di contenimento secondo l’ordinanza del 31
-ottobre 201230 sui mezzi di contenimento per merci pericolose.31
+ottobre 201231 sui mezzi di contenimento per merci pericolose.32
 4 In occasione dei controlli annuali prescritti per i veicoli adibiti al trasporto di merci
 
-pericolose (cfr. art. 33 OETV)32, le cisterne fisse, come pure i loro equipaggiamenti
+pericolose (cfr. art. 33 OETV)33, le cisterne fisse, come pure i loro equipaggiamenti
 menzionati nella licenza di circolazione, devono essere controllati visualmente.
 Art. 26
 
@@ -497,7 +497,7 @@ Comunicazioni su eventi riguardanti merci pericolose
 
 I Cantoni trasmettono all’USTRA le comunicazioni su eventi riguardanti merci
 pericolose.
-Art. 2733
+Art. 2734
 Art. 28
 
 Adattamento e istruzioni
@@ -508,13 +508,13 @@ Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle com
 (Dipartimento).
 2 Il Dipartimento può emanare istruzioni per l’applicazione della presente ordinanza.
 
-27
 28
 29
 30
 31
 32
 33
+34
 
 RS 741.013
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
@@ -537,18 +537,18 @@ Art. 29
 
 Abrogazione e modifica del diritto previgente
 
-1 L’ordinanza del 17 aprile 198534 concernente il trasporto di merci pericolose su
+1 L’ordinanza del 17 aprile 198535 concernente il trasporto di merci pericolose su
 
 strada è abrogata.
 2 Le ordinanze qui appresso sono modificate come segue:
 
-…35
+…36
 Art. 30
 
 Disposizione transitoria
 
-Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 36
-dell’ordinanza del 17 aprile 198537 concernente il trasporto di merci pericolose su
+Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 37
+dell’ordinanza del 17 aprile 198538 concernente il trasporto di merci pericolose su
 strada sostituiscono il certificato d’ammissione richiesto in virtù dell’ADR fino al
 successivo cambio di detentore o al successivo esame del veicolo.
 Art. 31
@@ -557,10 +557,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-34
 35
 36
 37
+38
 
 8
 
@@ -570,31 +570,28 @@ Le mod. possono essere consultate alla RU 2002 4212.
 RU 1994 3006
 [RU 1985 620]
 
-Trasporto di merci pericolose su strada
+Trasporto di merci pericolose su strada. O
 
 741.621
-Appendice 138
-Appendice 239
-Appendice 340
-
-38
+Appendice 139
+Appendice 240
+Appendice 341
 
 39
 
 40
 
-Il testo dell’appendice e le relative mod. non é pubblicato né nella RU né nella RS. Gli
+41
+
+Il testo dell’appendice, e le relative mod., non é pubblicato né nella RU né nella RS (vedi
+RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283, 2012 6533). Gli
 estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
 Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-(RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283, 2012 6533).
-Il testo dell’appendice, e le relative mod., non é pubblicato né nella RU né nella RS. Gli
-estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-(RU 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735, 2012 6533).
-Il testo dell’appendice, e le relative mod., non é pubblicato né nella RU né nella RS. Gli
-estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
-(RU 2002 4224, 2008 5087).
+Il testo dell’appendice non é pubblicato nella RS (vedi RU 2002 4224, 2005 2351, 2006
+4905, 2007 6829, 2008 5087, 2009 4735, 2012 6533, 2013 4711). Gli estratti sono ottenibili
+presso l’UFCL, Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+Il testo dell’appendice, e le relative mod., non é pubblicato né nella RU né nella RS (vedi
+RU 2002 4224, 2008 5087). Gli estratti sono ottenibili presso l’UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
 
 9
 
