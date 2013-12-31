@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.121"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/86131/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17520"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Verordnung über die amtliche Vermessung (KVAV)
 (Vom 19. Juni 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf die kantonale Verordnung über Geoinformation vom 24. Juni 2010
-(KVGeoi) 2 und die Verordnung über die amtliche Vermessung vom 18. November
-1992 (VAV), 3
+gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG) 2
+und die Verordnung über die amtliche Vermessung vom 18. November 1992
+(VAV), 3
 
 beschliesst:
 I. Allgemeines
@@ -59,15 +59,12 @@ c) Mutationsunterlagen: sie setzen sich aus dem Mutationsplan, der Mutationstabe
 d) Mutationsakten: sie bestehen aus den Mutationsunterlagen und weiteren
 Akten, welche zur Erstellung der Mutation notwendig sind (z.B. Berechnungsakten);
 e) Kulturgrenzen: Daten der Informationsebenen Bodenbedeckung und Einzelobjekte (mit Ausnahme der Gebäude und Gebäudeteile), welche einem Meldewesen unterliegen;
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
 214.121
-f)
-
-Nachführungsinfrastruktur des Kantons: technische Infrastruktur sowie
-
+f) Nachführungsinfrastruktur des Kantons: technische Infrastruktur sowie
 finanzielle, administrative und organisatorische Festlegungen, die der Umsetzung, Anwendung und dem Vollzug der Bestimmungen im Bereich der
 laufenden Nachführung und Abgabe von Daten der amtlichen Vermessung
 dienen;
@@ -87,7 +84,7 @@ Der Regierungsrat regelt die Gebühren für die Tätigkeiten des AVG.
 Geometer
 
 Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über
-die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV) 5 .
+die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV) 5.
 §5
 
 Streitigkeiten
@@ -102,7 +99,7 @@ Bei Streitigkeiten zwischen dem Grundbuchamt und dem Geometer entscheidet das Ka
 
 Haftung
 
-Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KVGeoi
+Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG
 haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der
 laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR). 6
 
@@ -165,10 +162,9 @@ Feststellungsverfahren
 
 Werden bei Arbeiten in der amtlichen Vermessung oder bei Arbeiten des Amtes
 für Wald und Naturgefahren (AWN) Gebiete mit dauernden Bodenverschiebungen nach Art. 660a ZGB 8 festgestellt, leitet das AVG das Verfahren zur Ausscheidung dieser Gebiete.
-
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -177,7 +173,7 @@ Das AVG lädt das AWN sowie die betroffenen Gemeinden und Bezirke zum
 Mitbericht ein.
 3
 Der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen nach
-Art. 67 TVAV wird analog dem Verfahren für Ersterhebungen nach § 33 KVGeoi
+Art. 67 TVAV wird analog dem Verfahren für Ersterhebungen nach § 33 KGeoiG
 öffentlich aufgelegt.
 2
 
@@ -247,6 +243,7 @@ Das AVG kann einen Geometer mit der Aktualisierung beauftragen.
 
 Anschluss an die Nachführungsinfrastruktur des Kantons
 
+1
 Der Geometer, der Arbeiten in der laufenden Nachführung im Kanton Schwyz
 ausführt, hat sich an die Nachführungsinfrastruktur des Kantons anzuschliessen.
 2
@@ -255,7 +252,6 @@ Modalitäten beim Anschluss an die Nachführungsinfrastruktur ab.
 3
 Der Geometer hat dem AVG jeweils bis Ende Januar einen Geschäftsbericht
 über das Vorjahr, in Ergänzung zu den verfügbaren Angaben aus der Nachführungsinfrastruktur des Kantons, einzureichen.
-1
 
 § 18
 
@@ -273,11 +269,11 @@ Vermessung treuhänderisch im Auftrag des Kantons.
 Nachführung während laufenden Arbeiten in der AV
 
 Ein Auftraggeber kann für eine Mutation während laufenden Arbeiten gemäss
-§ 24 Abs. 2 Bst. a KVGeoi einen anderen Geometer wählen.
+§ 24 Abs. 2 Bst. a KGeoiG einen anderen Geometer wählen.
 2
 Der mit der Mutation beauftragte Geometer hat die Nachführungsarbeiten mit
 dem Geometer abzusprechen, welcher die Arbeiten nach § 24 Abs. 2 Bst. a
-KVGeoi durchführt.
+KGeoiG durchführt.
 1
 
 2. Vorgänge der Nachführung
@@ -291,7 +287,7 @@ Bei halbgrafischen (HG) und teilnumerischen (TN) Vermessungen sind die
 Grundstücke und Bauten mit gerechneten Punkten nachzuführen.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
 
@@ -406,10 +402,10 @@ c) Geometer, die im Auftrag des Kantons arbeiten.
 Er regelt mit den Benutzern die Einzelheiten der Zugangsberechtigung und die
 Kostenfolgen nach Art. 29 GBV sowie §§ 10 und 11 der Verordnung über die
 Ersterfassung und Führung des Grundbuchs mittels Informatik vom 14. März
-2006 (Ik-GBV) 10 .
+2006 (Ik-GBV) 10.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 7
 
@@ -456,7 +452,6 @@ Mutation.
 
 Der Geometer informiert den Auftraggeber bei der Erstellung der Mutationsunterlagen über die Frist des Vollzuges der Mutation auf dem Grundbuchamt und
 die Kostenfolgen.
-
 3
 
 § 36
@@ -525,14 +520,14 @@ Verordnung über die Leistungen und Abgeltungen der Nachführungsgeometer
 
 Informationswesen bei Erneuerungen
 
-Bei Erneuerungen nach § 50 KVGeoi und Erneuerungen mit laufenden Werkverträgen bei Inkraftsetzung dieser Verordnung werden die Grundeigentümer
+Bei Erneuerungen nach § 50 KGeoiG und Erneuerungen mit laufenden Werkverträgen bei Inkraftsetzung dieser Verordnung werden die Grundeigentümer
 gemäss § 11 dieser Verordnung informiert.
 2
 Die Kosten der Information der Grundeigentümer übernehmen die Gemeinde
 und der Kanton je zur Hälfte.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 9
 
@@ -567,8 +562,9 @@ Sie tritt am 1. Juli 2012 in Kraft. 17
 
 1
 
-GS 23-38.
-SRSZ 214.010.
+GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
+SRSZ 214.110.
 3
 SR 211.432.2.
 4
@@ -598,7 +594,7 @@ GS 19-406.
 16
 SRSZ 213.512; GS 16-653.
 17
-Abl 2012 1549.
-2
+Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+in Kraft getreten.
 
 10
