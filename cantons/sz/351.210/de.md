@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.210"
 title: "Verordnung über das Verfahren vor dem kantonalen Einigungsamt"
 lang: "de"
-version: "1954-10-13"
-source: "https://www.lexfind.ch/tolv/84554/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17127"
 format: "pdf-layout"
 ---
@@ -15,15 +15,15 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Vollziehung der Art. 30 - 35 des Bundesgesetzes betreffend die Arbeit in den Fabriken vom 18. Juni 1914 und des § 6 der kantonalen Vollziehungsverordnung dazu vom 1. Dezember 1920,[^2]
+in Vollziehung der Art. 30 - 35 des Bundesgesetzes betreffend die Arbeit in den Fabriken vom 18. Juni 1914,[^2]
 
 beschliesst:
 
-###### § 1
+###### § 1[^3]
 
 <sup>1</sup> Der Regierungsrat wählt alle vier Jahre zu Beginn seiner Amtsdauer gemäss Art. 30 des Bundesgesetzes betreffend die Arbeit in den Fabriken ein Einigungsamt, bestehend aus je zwei Arbeitgebern und Arbeitnehmern und ebensovielen Ersatzmännern. Bei der Wahl sollen nach Möglichkeit die hauptsächlichsten Gewerbe des Kantons berücksichtigt werden.
 
-<sup>2</sup> Der Vorsteher des Justizdepartements ist von Amtes wegen Präsident des Einigungsamtes. Er bezeichnet einen Kantonsbeamten als dessen Sekretär.
+<sup>2</sup> Der Vorsteher des Sicherheitsdepartements ist von Amtes wegen Präsident des Einigungsamtes. Er bezeichnet einen Kantonsangestellten als dessen Sekretär.
 
 <sup>3</sup> Die Mitglieder des Einigungsamtes beziehen die gleiche Entschädigung wie die Mitglieder einer kantonsrätlichen Kommission.
 
@@ -123,23 +123,24 @@ Gegen das Einigungsamt oder dessen Präsidenten kann wegen Rechtsverletzung nach
 
 <sup>1</sup> Für Streitigkeiten, die über die Grenzen des Kantons hinausgehen, bleibt das Bundesgesetz über die Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten vorbehalten.
 
-<sup>2</sup> Die vorstehenden Bestimmungen über das Verfahren vor dem kantonalen Einigungsamt sind nicht anwendbar in Beschwerdefällen gemäss § 16 des Feriengesetzes.[^3]
+<sup>2</sup> Die vorstehenden Bestimmungen über das Verfahren vor dem kantonalen Einigungsamt sind nicht anwendbar in Beschwerdefällen gemäss § 16 des Feriengesetzes.[^4]
 
 ###### § 20
 
-Die Verordnung über das Verfahren vor dem kantonalen Einigungsamt vom 28. November l922[^4] und der Regierungsratsbeschluss vom 27. Mai 1943 über die Ausdehnung des Kompetenzbereiches des Einigungsamtes[^5] werden aufgehoben.
+Die Verordnung über das Verfahren vor dem kantonalen Einigungsamt vom 28. November l922[^5] und der Regierungsratsbeschluss vom 27. Mai 1943 über die Ausdehnung des Kompetenzbereiches des Einigungsamtes[^6] werden aufgehoben.
 
 ###### § 21
 
-Diese Verordnung wird im Sinne von Art. 30 Abs. 2 des Bundesgesetzes betreffend die Arbeit in den Fabriken dem Bundesrat zur Genehmigung vorgelegt.[^6]
+Diese Verordnung wird im Sinne von Art. 30 Abs. 2 des Bundesgesetzes betreffend die Arbeit in den Fabriken dem Bundesrat zur Genehmigung vorgelegt.[^7]
 
 ###### § 22
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 13-535.
-[^2]: GS 9-602; aufgehoben durch den Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 17. November 1965 (GS 15-220).
-[^3]: GS 13-210.
-[^4]: GS 10-78.
-[^5]: GS 12-332.
-[^6]: Vom Bundesrat genehmigt am 16. Februar 1955.
+[^1]: GS 13-535 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80au).
+[^2]: SR 821.41.
+[^3]: Abs. 2 in der Fassung vom 25. September 2013.
+[^4]: GS 13-210.
+[^5]: GS 10-78.
+[^6]: GS 12-332.
+[^7]: Vom Bundesrat genehmigt am 16. Februar 1955.
