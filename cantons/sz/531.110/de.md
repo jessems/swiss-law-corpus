@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "531.110"
-title: "Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
+title: "Gesetz über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82853/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16786"
 format: "pdf"
 ---
 
 531.110
-Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und
+Gesetz über die obligatorische Versicherung der Gebäude gegen Feuer- und
 Elementarschäden 1
 (Vom 25. März 1981)
 
@@ -23,9 +23,9 @@ beschliesst:
 Grundsatz
 
 1
+
 Die Eigentümer sind verpflichtet, Gebäude und andere Anlagen des Hochbaus
-gegen Feuer- und Elementarschäden zu versichern, sofern der Versicherungswert
-des einzelnen Objektes Fr. 5000.- übersteigt.
+gegen Feuer- und Elementarschäden zu versichern, sofern der Versicherungswert des einzelnen Objektes Fr. 5000.-- übersteigt.
 2
 Die Versicherer sind zur Gewährung von Versicherungsschutz verpflichtet.
 Findet sich keine Gesellschaft zur Übernahme eines Risikos bereit, so wird der
@@ -36,7 +36,6 @@ betreibenden Versicherungsgesellschaften eine Vereinbarung ab.
 4
 Das Verwaltungsgericht entscheidet über Streitigkeiten, die sich zwischen den
 Vertragspartnern aus der Anwendung dieser Vereinbarung ergeben.
-
 §2
 
 Beginn der Versicherungspflicht
@@ -47,6 +46,8 @@ Bauarbeiten zu versichern.
 
 Versicherungswert
 
+1
+
 Der Versicherungswert bestimmt sich nach Art. 49 des Bundesgesetzes über
 den Versicherungsvertrag.
 2
@@ -55,8 +56,6 @@ Er wird auf Grund freier Vereinbarung zwischen Versicherer und Versicherungsnehm
 Ist eine Einigung nicht möglich, so setzt der Einzelrichter des Ortes, wo das zu
 versichernde Objekt liegt, den Versicherungswert im summarischen Verfahren
 fest.
-1
-
 §4
 
 Versicherungsschutz
@@ -68,7 +67,7 @@ Bundesamt für Privatversicherungswesen genehmigten Allgemeinen Versicherungsbed
 Prämientarif
 
 Anwendung finden die vom Bundesrat für Privatversicherungswesen genehmigten Feuerversicherungstarife.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -76,6 +75,8 @@ SRSZ 1.2.2011
 §6
 
 Versicherungskontrolle
+
+1
 
 Die Pfandgläubiger von versicherungspflichtigen Objekten sowie Dritte, die ein
 schützenswertes Interesse nachweisen, können beim Versicherungsnehmer
@@ -85,8 +86,6 @@ Weigerungsfall ordnet der Einzelrichter diese Einsichtnahme an.
 Die Pfandgläubiger sind im weitern gehalten, ihre Pfandrechte im Sinne von
 Art. 57 des Bundesgesetzes über den Versicherungsvertrag beim Versicherer
 anzumelden. Eine amtliche Versicherungskontrolle wird nicht geführt.
-1
-
 §74
 
 Folgen bei Prämienausstand
@@ -100,6 +99,7 @@ samt Zinsen und Betreibungskosten zu bezahlen. Der Versicherer tritt das Forderu
 Folgen bei Vertragsauflösung
 
 1
+
 Wird ein bestehender Versicherungsvertrag ersatzlos aufgehoben oder der
 Versicherungswert ohne Einverständnis des Pfandgläubigers herabgesetzt, so
 benachrichtigt der Versicherer jene Pfandgläubiger, die ihm ihre Rechte gemeldet haben.
@@ -110,7 +110,6 @@ Pfandgläubiger.
 3
 Auf Begehren eines Pfandgläubigers ordnet der Einzelrichter im summarischen
 Verfahren die Zwangsversicherung an. Für die Nachprämie haftet der Versicherungsnehmer oder im Falle von § 7 die Gemeinde.
-
 §9
 
 Entschädigung
@@ -123,18 +122,16 @@ beim Einzelrichter sicherzustellen.
 Schutz des Pfandgläubigers
 
 1
-Hat der Versicherungsnehmer oder der Anspruchsberechtigte die Versicherungsleistung ganz oder teilweise verwirkt, so kann der Versicherer diese Einrede
-dem Pfandgläubiger nicht entgegenhalten.
+
+Hat der Versicherungsnehmer oder der Anspruchsberechtigte die Versicherungsleistung ganz oder teilweise verwirkt, so kann der Versicherer diese Einrede dem Pfandgläubiger nicht entgegenhalten.
 2
 Soweit der Pfandgläubiger aus der Versicherungsleistung befriedigt wird, tritt
 der Versicherer als Pfandgläubiger an dessen Stelle.
-
-§ 11
+§ 11 5
 
 Strafbestimmung
 
-Wer den Bestimmungen dieser Verordnung zuwiderhandelt, wird mit Haft oder
-Busse bestraft.
+Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit Busse bestraft.
 2
 
 531.110
@@ -149,38 +146,59 @@ Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung wird aufgehoben:
 a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen
-Feuerschaden vom 1. Februar 1917; 5
-b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917. 6
-§ 14
+Feuerschaden vom 1. Februar 1917; 6
+b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917. 7
+§ 14 8
 
-Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1
-der Kantonsverfassung unterstellt.
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens. 7
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.9
 
 1
-GS 17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11) und vom 18. November 2009
-(JV, GS 22-82ah).
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11), vom 18. November 2009 (JV, GS
+22-82ah), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80p)
+nd vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 210.100.
 3
-Abs. 3 in der Fassung vom 18. November 2009.
-4
-Abs. 2 am 26. Oktober 1994 aufgehoben.
-5
-GS 9-139.
-6
-GS 9-145, GS 14-425.
-7
-Am 1. Januar 1982 in Kraft getreten (GS 17-306). Änderungen vom 26. Oktober 1994 sind am
-1. November 1995 (Abl 1995 1525) und vom 18. November 2009 am 1. Januar 2011 (Abl
-2010 1508) in Kraft getreten.
 
-SRSZ 1.2.2011
+Abs. 3 in der Fassung vom 18. November 2009.
+
+4
+
+Abs. 2 am 26. Oktober 1994 aufgehoben.
+
+5
+
+Fassung vom 25. September 2013.
+
+6
+
+GS 9-139.
+
+7
+
+GS 9-145, GS 14-425.
+
+8
+
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+9
+Am 1. Januar 1982 in Kraft getreten (GS 17-306); Änderungen vom 26. Oktober 1994 am 1.
+November 1995 (Abl 1995 1525), vom 18. November 2009 am 1. Januar 2011 (Abl 2010
+1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 3
