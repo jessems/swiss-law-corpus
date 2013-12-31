@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165"
 title: "Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/132334/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/132336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23576"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ behandelt werden.14
 2 Als Behandlung gelten alle medizinischen, pflegerischen und
 betreuerischen Massnahmen zur Untersuchung und Therapie.
 
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 1
 
@@ -110,13 +110,16 @@ Bereich.
 2 Patientinnen und Patienten mit einer halbprivaten Behandlung
 haben in der Regel Anspruch auf
 a. Unterbringung in einem Zweierzimmer,
-b. Behandlung durch die Leitende Ärztin oder den Leitenden Arzt
-oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
+b.15 Behandlung durch die zuständige Kaderärztin oder den zuständigen Kaderarzt (Leitende/r Ärztin/Arzt oder eine/n andere/n
+Fachärztin/Facharzt mit entsprechender Berechtigung); sie haben
+keinen Anspruch auf Behandlung durch die Chefärztin oder den
+Chefarzt.
 3 Patientinnen und Patienten mit einer privaten Behandlung haben
 in der Regel Anspruch auf
 a. Unterbringung in einem Einerzimmer,
-b. Behandlung durch die Chefärztin oder den Chefarzt oder eine
-Stellvertretung mit entsprechender Berechtigung.
+b.15 Behandlung durch die in der Regel fachlich abschliessend zuständige Kaderärztin oder den zuständigen Kaderarzt (Chefärztin/
+Chefarzt oder Leitende/r Ärztin/Arzt oder eine Stellvertretung
+mit entsprechender Berechtigung).
 § 9. In den Bereichen der ambulanten und stationären Versor- Weitere
 Leistungen
 gung können weitere Leistungen angeboten werden.
@@ -129,7 +132,7 @@ a. Ambulant
 a. TARMED, für die darin definierten Leistungen,
 Basis
 
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 3
 
@@ -210,7 +213,7 @@ c. sich während der Ferien der sie sonst betreuenden Personen im
 KSW aufhalten,
 d. Patientinnen oder Patienten begleiten.
 
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 5
 
@@ -246,8 +249,8 @@ Taxermässigung
 Härte bedeuten würden. Das KSW berücksichtigt ihre oder seine
 Einkommens- und Vermögensverhältnisse sowie die Leistungen von
 Sozialversicherungen und der öffentlichen Sozialhilfe.
-D. Aufnahme von Patientinnen und Patienten
 
+D. Aufnahme von Patientinnen und Patienten
 Grundsatz
 
 § 23. 1 Das KSW gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton,
@@ -265,7 +268,6 @@ Aufnahmeformalitäten
 der Patient folgende Unterlagen vor:
 a. einen Personalausweis oder einen gleichwertigen Ausweis,
 b.13 eine Kranken- und/oder Unfallversichertenkarte,
-
 6
 
 Taxordnung KSW
@@ -305,20 +307,19 @@ a. der in rechtlich ungetrennter Ehe lebende Ehegatte,
 b. die Inhaber der elterlichen Sorge,
 c. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
 d. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
-§ 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse rich- Fälligkeit,
-Verrechnung
-ten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
 
-und Verjährung
-
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 7
 
 813.165
+Fälligkeit,
+Verrechnung
+und Verjährung
 
 Taxordnung KSW
 
+§ 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
 2 Die Taxschuldnerin oder der Taxschuldner darf eine Forderung
 nicht mit der Taxforderung des KSW verrechnen.
 3 Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem
@@ -360,7 +361,17 @@ LS 175.2.
 8 SR 311.0.
 9 SR 832.10.
 10 SR 832.104.
-11 Fassung gemäss B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft
+2
+
+8
+
+Taxordnung KSW
+
+813.165
+
+11
+
+Fassung gemäss B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft
 seit 1. Januar 2012.
 12 Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In
 Kraft seit 1. Januar 2012.
@@ -368,6 +379,8 @@ Kraft seit 1. Januar 2012.
 Kraft seit 1. Januar 2013.
 14 Fassung gemäss B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In Kraft
 seit 1. Januar 2013.
-2
+15 Fassung gemäss B vom 1. Dezember 2013 (OS 69, 91; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+1. 4. 14 - 84
 
-8
+9
