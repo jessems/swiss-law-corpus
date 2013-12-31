@@ -3,16 +3,26 @@ jurisdiction: "SZ"
 number: "152.100"
 title: "Gesetz über die Organisation der Gemeinden und Bezirke"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/84291/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17063"
 format: "pdf"
 ---
 
 152.100
-Gesetz über die Organisation der Gemeinden und Bezirke
+Gesetz
+über
+die
+Organisation
+(Gemeindeorganisationsgesetz, GOG) 1
 
-1
+der
+
+Gemeinden
+
+und
+
+Bezirke
 
 (Vom 29. Oktober 1969) 2 3
 
@@ -45,7 +55,10 @@ Schranken der Verfassung und der Gesetze selbständig.
 1
 
 §36
+
 3. Bezirke
+
+1
 Der Kanton Schwyz ist in Bezirke eingeteilt, welche das herkömmliche Territorium umfassen, nämlich:
 a) Bezirk Schwyz mit den Gemeinden Schwyz, Arth, Ingenbohl, Muotathal,
 Steinen, Sattel, Rothenthurm, Oberiberg, Unteriberg, Lauerz, Steinerberg,
@@ -57,30 +70,31 @@ d) Bezirk Einsiedeln mit der Gemeinde Einsiedeln;
 e) Bezirk Küssnacht mit der Gemeinde Küssnacht;
 f) Bezirk Höfe mit den Gemeinden Wollerau, Freienbach, Feusisberg.
 2
+In den Bezirken Gersau, Küssnacht und Einsiedeln erfüllen die Bezirksorgane
+gleichzeitig die der politischen Gemeinde obliegenden Aufgaben.
+3
 Die Bestimmungen über die Gemeinden gelten für die Bezirke sinngemäss,
 soweit nicht Verfassung, Gesetz oder Verordnung etwas anderes vorschreiben.
-1
 
 §4
 
 4. Zweckverbände der Gemeinden
 
 Die Statuten des Zweckverbandes bedürfen der Zustimmung jeder beteiligten
-Gemeinde und der Genehmigung des Regierungsrates. Der Regierungsrat verweigert die Genehmigung, wenn die Statuten für den Austritt und die Haftung keinen genügenden Schutz des Verbandszweckes und des Verbandsvermögens
-gewährleisten oder Rechtssätze verletzen.
+Gemeinde und der Genehmigung des Regierungsrates. Der Regierungsrat verwei-
 
 1
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 1
 
 152.100
+gert die Genehmigung, wenn die Statuten für den Austritt und die Haftung keinen genügenden Schutz des Verbandszweckes und des Verbandsvermögens
+gewährleisten oder Rechtssätze verletzen.
+2
 Die Zweckverbände unterstehen der Aufsicht des Regierungsrates wie die
 Gemeinden.
-
-2
-
 §5
 
 5. Verhältnis zwischen benachbarten Gemeinden
@@ -108,52 +122,99 @@ Gebietsteiles vereinbart. Wird das Gesuch abgelehnt oder können sich die Gemein
 
 § 6a 7
 
-6. Amtsantritt der Behörden
+6. Behörden
+a) Zusammensetzung und Beschlussfähigkeit
 
-Nach einer Erneuerungswahl treten die Behörden der Gemeinden ihr Amt bis
-spätestens am 1. Juli des Wahljahres an.
+Der Gemeinderat besteht aus dem Gemeindepräsidenten, dem Säckelmeister
+und weiteren drei bis sieben Mitgliedern.
 2
-Nach einer Ersatzwahl bestimmt der Gemeinderat den Amtsantritt des neugewählten Mitgliedes.
+Der Bezirksrat besteht aus dem Bezirksammann, dem Bezirksstatthalter, dem
+Bezirkssäckelmeister und weiteren zwei bis sechs Mitgliedern.
+3
+Die Bezirks- und Gemeindebehörden sind beschlussfähig, wenn die Mehrheit
+der Mitglieder anwesend ist.
 1
 
-Il. Die Organisation der politischen Gemeinde
+§ 6b 8
 
-A. Die Gemeindeversammlung
-§78
+b) Wahlverfahren, Amtsdauer und Wiederwahl
 
-1. Befugnisse
-
-Der Gemeindeversammlung als Organ der Gemeinde stehen folgende Befugnisse zu:
-a) Sie kann eine Gemeindeordnung erlassen.
-b) Sie erlässt Rechtssätze, soweit nicht nach kantonalem Recht ein anderes
-Organ zuständig ist.
-
+Die Behörden und Beamten der Bezirke und Gemeinden werden nach dem
+Mehrheitssystem (Majorz), die Parlamente nach dem Verhältnissystem (Proporz)
+gewählt.
+2
+Die Bezirks- und Gemeinderäte werden alle zwei Jahre je zur Hälfte erneuert.
+3
+Die Amtsdauer des Bezirksammanns, des Bezirksstatthalters, des Bezirkssäckelmeisters, des Gemeindepräsidenten, des Gemeindevizepräsidenten und des
+Gemeindesäckelmeisters beträgt zwei Jahre, jene der übrigen Behördemitglieder
+vier Jahre. Sie sind wieder wählbar.
 1
 
 2
 
 152.100
-c) Sie wählt den Gemeindepräsidenten, die übrigen Mitglieder des Gemeinderates, den Gemeindeschreiber, den Vermittler und seinen Stellvertreter sowie
-die Rechnungsprüfer.
-d) Sie wählt den Säckelmeister, sofern der Gemeinderat nicht ermächtigt ist,
-die Finanzverwaltung einem andern Mitglied des Gemeinderates zu übertragen.
-e) Sie setzt den Voranschlag, die Nachkredite und den Steuerfuss fest.
-f) Sie genehmigt die Rechnung.
-g) Sie bewilligt die Verpflichtungs- und Zusatzkredite.
-h) Sie beschliesst über den Erwerb und die Veräusserung von Grundstücken
-mit Ausnahme geringfügiger Geschäfte.
-i) Sie erlässt die Dienst- und Gehaltsordnung für das Personal der Gemeinde
-und ihrer Anstalten.
-k) Sie nimmt ohne Beschluss Kenntnis vom Finanzplan.
-l) Sie beschliesst über die Errichtung selbständiger oder unselbständiger Anstalten und über den Beitritt zu Zweckverbänden.
-m) Sie erteilt das Gemeindebürgerrecht, soweit die Gemeinde nach Bundesrecht
-oder kantonalem Recht darüber entscheiden kann.
-2
-Durch die Gemeindeordnung oder durch Beschluss der Gemeindeversammlung
-kann der Erlass der Dienst- und Gehaltsordnung für das Personal der Gemeinde
-und ihrer Anstalten dem Gemeinderat übertragen werden; die übrigen Befugnisse der Gemeindeversammlung sind nicht übertragbar.
+§ 6c 9
 
-§89
+c) Amtsantritt
+
+Nach einer Erneuerungswahl treten die Behörden der Bezirke und der Gemeinden ihr Amt bis spätestens am 1. Juli des Wahljahres an.
+2
+Nach einer Ersatzwahl bestimmt der Bezirks- bzw. der Gemeinderat den Amtsantritt des neu gewählten Mitgliedes.
+1
+
+Il. Die Organisation der Gemeinden und Bezirke
+
+A. Die Gemeindeversammlung und die Bezirksgemeinde
+§ 7 10
+
+1. Befugnisse
+a) Sachgeschäfte
+
+Die stimmberechtigten Einwohner einer Gemeinde bilden die Gemeindeversammlung, jene eines Bezirks die Bezirksgemeinde.
+2
+Ihnen stehen folgende Befugnisse zu:
+a) Sie kann eine Gemeinde- bzw. Bezirksordnung erlassen.
+b) Sie erlässt Rechtssätze, soweit nicht nach kantonalem oder kommunalem
+Recht ein anderes Organ zuständig ist.
+c) Sie setzt den Voranschlag, die Nachkredite und den Steuerfuss fest.
+d) Sie genehmigt die Rechnung.
+e) Sie bewilligt die Verpflichtungs- und Zusatzkredite.
+f) Sie beschliesst über den Erwerb und die Veräusserung von Grundstücken mit
+Ausnahme geringfügiger Geschäfte.
+g) Sie erlässt die Dienst- und Gehaltsordnung für das Personal der Gemeinde
+bzw. des Bezirks und ihrer Anstalten.
+h) Sie nimmt ohne Beschluss Kenntnis vom Finanzplan.
+i) Sie beschliesst über die Errichtung selbstständiger oder unselbstständiger
+Anstalten und über den Beitritt zu Zweckverbänden.
+k) Sie beschliesst über weitere durch das Gesetz vorgesehene Geschäfte.
+3
+Durch Beschluss der Gemeindeversammlung bzw. der Bezirksgemeinde kann
+der Erlass der Dienst- und Gehaltsordnung gemäss Abs. 2 Bst. g dem Gemeindebzw. Bezirksrat übertragen werden; die übrigen Befugnisse sind nicht übertragbar.
+1
+
+§ 7a 11
+
+b) Wahlen
+
+Die Gemeindeversammlung wählt:
+a) den Gemeindepräsidenten, die übrigen Mitglieder des Gemeinderates, den
+Gemeindeschreiber, den Vermittler und seinen Stellvertreter sowie die Rechnungsprüfer;
+b) den Säckelmeister, sofern der Gemeinderat nicht ermächtigt ist, die Finanzverwaltung einem andern Mitglied des Gemeinderates zu übertragen.
+2
+Die Bezirksgemeinde wählt:
+1
+
+SRSZ 1.2.2014
+
+3
+
+152.100
+a) den Bezirksammann, den Bezirksstatthalter, den Säckelmeister, die übrigen
+Mitglieder des Bezirksrates, den Rats- oder Landschreiber sowie die Rechnungsprüfer;
+b) den Präsidenten, die Richter und Ersatzrichter des Bezirksgerichts;
+c) die dem Bezirk zugeteilten Kantonsrichter.
+
+§ 8 12
 
 2. Initiativrecht
 
@@ -173,16 +234,10 @@ Erachtet der Gemeinderat das Initiativbegehren als zulässig, so legt er es mit
 seinem Antrag oder seinem Gegenvorschlag spätestens innert Jahresfrist der
 Gemeindeversammlung vor.
 5
-Stimmt die Gemeindeversammlung dem Initiativbegehren auf Erlass oder
-Abänderung einer Verordnung zu, so hat der Gemeinderat innert Jahresfrist eine
-entsprechende Vorlage auszuarbeiten und der Gemeindeversammlung zu unterbreiten.
+Stimmt die Gemeindeversammlung einem Initiativbegehren in der Form der
+allgemeinen Anregung zu, so hat der Gemeinderat innert Jahresfrist eine entsprechende Vorlage auszuarbeiten und der Gemeindeversammlung zu unterbreiten.
 1
 
-SRSZ 1.2.2013
-
-3
-
-152.100
 §9
 
 3. Beschlussfassung an der Urne
@@ -195,18 +250,24 @@ Der Beschluss bleibt solange in Kraft, bis im gleichen Verfahren das Gegenteil
 beschlossen wird.
 1
 
-§ 10
+§ 10 13
 
 b) bei Sachgeschäften
 aa) allgemein
 
-1
 Der Regierungsrat ordnet eine geheime Abstimmung an, wenn ein Zehntel der
-Stimmberechtigten oder der Gemeinderat schriftlich die Einführung der Urnenabstimmung für alle Sachgeschäfte verlangt. Vorbehalten bleibt § 72 Abs. 3 der
-Kantonsverfassung.
-2
-Der Beschluss bleibt solange in Kraft, bis im gleichen Verfahren das Gegenteil
+Stimmberechtigten oder der Gemeinderat schriftlich die Einführung der Urnenabstimmung für alle Sachgeschäfte verlangt.
+
+1
+
+4
+
+152.100
+Von der Urnenabstimmung ausgenommen sind die Festsetzung des Voranschlages, der Nachkredite und des Steuerfusses, die Genehmigung der Rechnung sowie Einbürgerungen.
+3
+Der Beschluss bleibt so lange in Kraft, bis im gleichen Verfahren das Gegenteil
 beschlossen wird.
+2
 
 § 11
 
@@ -239,9 +300,6 @@ des Urnensystems
 
 Die geheime Abstimmung über die Einführung des Urnensystems (§§ 9-11) hat
 spätestens innert 90 Tagen nach Einreichung des Begehrens stattzufinden.
-4
-
-152.100
 § 14
 
 d) Gemeinsame Bestimmung
@@ -253,11 +311,14 @@ die während zehn Tagen nach dem Abstimmungs- oder Wahltag öffentlich aufzulege
 4. Öffentlichkeit
 
 Die Gemeindeversammlung ist öffentlich.
-§ 16 10
+§ 16 14
+SRSZ 1.2.2014
 
 5. Einberufung
 a) ordentliche Gemeindeversammlung
+5
 
+152.100
 Die Gemeindeversammlung tritt ordentlicherweise bis spätestens Mitte Dezember zur Festsetzung des Voranschlages und bis spätestens am ersten Sonntag im
 Mai zur Genehmigung der Rechnung zusammen.
 2
@@ -280,7 +341,7 @@ Die auf Begehren eines Zehntels der Stimmberechtigten abzuhaltende Gemeindeversa
 einberufen werden.
 1
 
-§ 18 11
+§ 18 15
 
 c) Form der Einladung
 
@@ -294,12 +355,7 @@ sind, soweit sie nicht der Geheimhaltung unterliegen, vom Versand der Einladung 
 öffentlich aufzulegen.
 1
 
-SRSZ 1.2.2013
-
-5
-
-152.100
-§ 19 12
+§ 19 16
 
 6. Vorbereitung
 
@@ -314,10 +370,12 @@ Die Gemeindeversammlung findet in der Regel an einem Sonntag oder abends
 statt.
 
 § 21
+6
 
 8. Geschäftsbehandlung an der Gemeindeversammlung
 a) Leitung
 
+152.100
 Der Gemeindepräsident eröffnet, leitet und schliesst die Verhandlungen.
 Er sorgt für Ruhe und Ordnung und weist Personen, welche die Verhandlungen
 stören, weg.
@@ -364,9 +422,6 @@ Die Beratung wird fortgesetzt, bis niemand mehr das Wort verlangt oder die
 Versammlung Schluss der Diskussion verfügt.
 1
 
-6
-
-152.100
 § 26
 
 f) Abstimmungen
@@ -385,16 +440,19 @@ sich gegenseitig ausschliessen, sind einander gegenüberzustellen. Zum Schluss
 wird über die bereinigten Hauptanträge abgestimmt.
 
 § 27
+SRSZ 1.2.2014
 
 bb) Feststellung des Ergebnisses
+7
 
+152.100
+1
 Bei der Abstimmung entscheidet das absolute Mehr der Stimmenden; die
 Nicht-Stimmenden fallen ausser Betracht.
 2
 Sind bei der offenen Abstimmung die Stimmenzähler im Zweifel über das
 Mehr, so wird die Abstimmung wiederholt. Wenn dieser Zweifel auch nach der
 zweiten Abstimmung besteht, werden die Stimmen gezählt.
-1
 
 § 28
 
@@ -414,7 +472,7 @@ derjenige, der die wenigsten Stimmen auf sich vereinigt hat, aus der Wahl.
 Bei Stimmengleichheit entscheidet das Los.
 1
 
-§ 29a 13
+§ 29a 17
 
 h) Geheime Wahlen- und Abstimmungen
 
@@ -431,11 +489,6 @@ Der Versammlungsleiter nimmt an geheimen Wahlen und Abstimmungen teil.
 Ergibt sich bei Wahlen Stimmengleichheit, so zieht er das Los.
 1
 
-SRSZ 1.2.2013
-
-7
-
-152.100
 § 30
 
 9. Protokoll der Gemeindeversammlung
@@ -457,26 +510,33 @@ Das Protokoll ist dem Gemeinderat zur Genehmigung vorzulegen und vom
 Gemeindepräsidenten und vom Gemeindeschreiber zu unterzeichnen.
 1
 
+8
+
+152.100
+
 B. Der Gemeinderat
-§ 31
+§ 31 18
 
 1. Stellung und Aufgabe
 
-Der Gemeinderat ist das vollziehende und verwaltende Organ der Gemeinde.
-Er vertritt die Gemeinde nach aussen.
+Der Gemeinderat ist das vollziehende und verwaltende Organ der Gemeinde. Er
+vertritt die Gemeinde nach aussen.
+2
+Ihm stehen alle Befugnisse zu, die nicht durch kantonales oder kommunales
+Recht einem andern Gemeindeorgan zugewiesen sind.
 3
 Der Gemeindepräsident führt mit dem Gemeindeschreiber namens des Gemeinderates die rechtsverbindliche Unterschrift.
 1
-2
 
-§ 32 14
+§ 32 19
 
 2. Bestellung des Gemeinderates
 a) Wählbarkeit
 
 Als Gemeinderat ist jede im Kanton stimmberechtigte Person wählbar.
 Ausgenommen sind:
-a) Personen, die im ersten oder zweiten Grad verwandt oder verschwägert sind,
+a) Ehegatten und Personen in eingetragener Partnerschaft sowie Personen, die
+im ersten oder zweiten Grad verwandt oder verschwägert sind,
 b) Bezirksammänner, Bezirksstatthalter und die Mitglieder des Regierungsrates.
 3
 Sind bei einer Erneuerungswahl gleichzeitig Gemeinderatssitze mit vier- und
@@ -489,22 +549,16 @@ vierjähriger Amtsdauer in der Reihenfolge ihrer Stimmenzahl verteilt. Bei Stimm
 1
 2
 
-§ 33 15
+§ 33 20
 
 b) Ersatzwahlen
 
 Während einer Amtsdauer freiwerdende Gemeinderatssitze sind innert sechs
 Monaten neu zu besetzen.
-
-1
-
-8
-
-152.100
+2
 Von einer Ersatzwahl kann abgesehen werden, wenn die Vakanz nicht mehr als
 sechs Monate vor den allgemeinen Erneuerungswahlen eintritt.
-
-2
+1
 
 § 34
 
@@ -526,6 +580,11 @@ Die Mitglieder dürfen ohne wichtige Gründe und ohne Entschuldigung der
 Sitzung nicht fernbleiben.
 1
 
+SRSZ 1.2.2014
+
+9
+
+152.100
 § 35
 
 4. Geschäftsgang im Gemeinderat
@@ -540,6 +599,7 @@ Er nimmt an den Abstimmungen und Wahlen teil und trifft bei Stimmengleichheit de
 
 b) Abstimmung
 
+1
 Nach beendigter Beratung hält der Vorsitzende die gestellten Anträge fest und
 bringt sie zur Abstimmung. Dabei ist § 26 sinngemäss anwendbar.
 2
@@ -551,14 +611,12 @@ Anträge, zu denen kein Gegenantrag vorliegt, werden ohne Abstimmung als
 Beschluss des Gemeinderates erklärt.
 4
 Beschlüsse werden mit Stimmenmehrheit gefasst. Auf einen gefassten Beschluss ist zurückzukommen, wenn die Mehrheit der Mitglieder es beschliesst.
-1
 
 § 37
 
 5. Protokoll
 a) Inhalt
 
-1
 Der Gemeindeschreiber hat über die Verhandlungen des Gemeinderates das
 Protokoll zu führen.
 2
@@ -566,12 +624,8 @@ Es enthält die Namen der Behördemitglieder, die an der Sitzung nicht teilnehme
 3
 Auf Verlangen sind neben den zum Beschluss erhobenen Anträgen auch die
 andern Anträge der einzelnen Mitglieder aufzunehmen.
+1
 
-SRSZ 1.2.2013
-
-9
-
-152.100
 § 38
 
 b) Genehmigung
@@ -596,20 +650,22 @@ Die Protokollauszüge haben den Sachverhalt, die zur Beschlussfassung massgebend
 Rechtsmittelbelehrung wiederzugeben.
 
 § 40
+10
 
 d) Veröffentlichung
 
+152.100
 Der Gemeinderat kann die Veröffentlichung seiner Beschlüsse in geeigneter
 Form anordnen, soweit nicht öffentliche oder private Interessen entgegenstehen.
 § 41
 
 6. Archiv
 
+1
 Urkunden, Protokolle und andere wichtige Akten der Gemeinde müssen im
 Archiv aufbewahrt werden.
 2
 Der Regierungsrat erlässt die näheren Vorschriften.
-1
 
 § 42
 
@@ -627,14 +683,11 @@ C. Die Kommissionen
 1. Allgemeine Bestimmungen
 a) Pflicht zur Bestellung
 
-1
 Jede Gemeinde ist verpflichtet, die vom kantonalen Recht vorgesehenen Kommissionen zu bestellen.
 2
 Der Gemeinderat ist befugt und, soweit die Gemeindeordnung oder ein Beschluss der Gemeindeversammlung es anordnet, verpflichtet, weitere Kommissionen zu wählen.
+1
 
-10
-
-152.100
 § 44
 
 b) Mitgliederzahl
@@ -656,6 +709,11 @@ Die nicht ständigen Kommissionen werden nach Bedarf für solange gewählt, bis
 die ihnen gestellte Aufgabe erfüllt ist, längstens jedoch bis zur Gesamterneuerung der Kommissionen.
 1
 
+SRSZ 1.2.2014
+
+11
+
+152.100
 § 46
 
 d) Konstituierung
@@ -665,7 +723,7 @@ Der Gemeinderat bezeichnet die Präsidenten und die Protokollführer der Kommiss
 Im Übrigen konstituieren die Kommissionen sich selbst.
 1
 
-§ 47 16
+§ 47 21
 
 e) Geschäftsbehandlung
 
@@ -692,11 +750,6 @@ Geschäfte zu behandeln sind, welche die Kommission vorbereitet hat.
 Der Kommissionspräsident kann verlangen, dass er zur Begründung eines Antrages der Kommission vom Gemeinderat angehört wird.
 1
 
-SRSZ 1.2.2013
-
-11
-
-152.100
 § 50
 
 2. Rechnungsprüfungskommission
@@ -714,18 +767,21 @@ den Gemeinderat und die Gemeindeversammlung erstattet.
 D. Der Gemeindepräsident und der Säckelmeister
 § 51
 
+12
+
 1. Gemeindepräsident
 a) Aufgaben
 
+152.100
 Der Gemeindepräsident leitet die Gemeindegeschäfte, vollzieht die Beschlüsse
 des Gemeinderates und erfüllt die ihm durch kantonales Recht übertragenen
 Aufgaben.
-§ 52 17
+§ 52 22
 
 b) Stellvertretung
 
 Der Gemeinderat wählt aus seiner Mitte den Vizepräsidenten, der bei Abwesenheit oder Verhinderung den Gemeindepräsidenten in dessen amtlichen Obliegenheiten vertritt. Ist auch der Vizepräsident verhindert, so tritt das vom Gemeinderat bestimmte Mitglied des Gemeinderates an seine Stelle.
-§ 53 18
+§ 53 23
 
 c) vorsorgliche Verfügungen
 
@@ -738,7 +794,7 @@ Die gleiche Regelung gilt für vorsorgliche Verfügungen der Präsidenten von
 Kommissionen, welche selbständigen Befugnisse zukommen.
 1
 
-§ 54 19
+§ 54 24
 
 2. Säckelmeister
 
@@ -750,10 +806,6 @@ Gemeindeversammlung.
 3
 Der Gemeinderat kann ihm weitere Aufgaben zuteilen.
 1
-
-12
-
-152.100
 
 E. Der Gemeindeschreiber
 § 55
@@ -777,9 +829,12 @@ Amt durch Tod oder Demission des bisherigen Inhabers verwaist ist.
 
 Der Gemeinderat wählt den Stellvertreter des Gemeindeschreibers.
 § 57
+SRSZ 1.2.2014
 
 3. Stellung im Gemeinderat und in den Kommissionen
+13
 
+152.100
 1
 Der Gemeindeschreiber besitzt im Gemeinderat und in den Kommissionen,
 deren Protokollführer er ist, beratende Stimme und Antragsrecht.
@@ -797,7 +852,7 @@ Er führt die Geschäfte der Gemeindekanzlei.
 1
 
 F. Andere Beamte und Angestellte
-§ 59 20
+§ 59 25
 
 1. Beamte und Angestellte
 
@@ -812,33 +867,24 @@ Gemeinde in Bezug auf Begründung, Dauer und Beendigung sowie allgemeine
 Rechte und Pflichten nach den Vorschriften für die Mitarbeiter des Kantons.
 1
 
-§ 60 21
+§ 60 26
 
 2. Lehrer
 
 Der Gemeinderat stellt die Lehrer an. Er hört vorher den Schulrat an.
 Der Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem
 Schulrat oder der Schulleitung übertragen.
-
-1
-2
-
-SRSZ 1.2.2013
-
-13
-
-152.100
+3
 Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der
 Lehrer richten sich nach den kantonalen Vorschriften.
-
-3
+1
+2
 
 G. Gemeinsame Bestimmungen
 § 61
 
 1. Amtseinweis und Amtseid
 
-1
 Der Gemeindepräsident wird nach seiner Wahl, sofern er nicht schon unmittelbar in der vorangegangenen Amtsperiode das gleiche Amt bekleidet hat, unter
 der Leitung des Bezirksammanns in das Amt eingewiesen und vereidigt.
 2
@@ -848,11 +894,14 @@ und den Gemeindeschreiber.
 Während der Amtsperiode gewählte Mitglieder des Gemeinderates oder Gemeindeschreiber werden sofort nach ihrer Wahl vereidigt.
 4
 Der Regierungsrat ordnet das Verfahren beim Amtseinweis und bei der Vereidigung.
+1
 
 § 62
+14
 
 2. Ausstandspflicht
 
+152.100
 Die Ausstandspflicht von Mitgliedern und Schreibern des Gemeinderates oder
 einer Kommission sowie von Beamten und Angestellten der Gemeinde richtet
 sich allgemein nach den Vorschriften über die Verwaltungsrechtspflege.
@@ -863,7 +912,7 @@ sich allgemein nach den Vorschriften über die Verwaltungsrechtspflege.
 Die Gemeinderäte sind befugt, im Rahmen des Voranschlags Sitzungs- und
 Taggelder sowie Pauschalvergütungen für die Tätigkeit des Gemeinderates und
 der Kommissionen festzusetzen.
-§ 64 22
+§ 64 27
 
 4. Datenschutz
 
@@ -875,18 +924,13 @@ zu treffen.
 Der Kantonsrat erlässt auf dem Verordnungsweg Vorschriften über den Datenschutz in den Gemeinden.
 1
 
-§ 65 23
+§ 65 28
 
 Wirkungsorientierte Verwaltungsführung
 
 Durch Beschluss der Gemeindeversammlung können die Gemeindeverwaltung
 oder Teile davon versuchsweise den Grundsätzen der wirkungsorientierten Verwaltungsführung unterstellt werden.
-
-1
-
-14
-
-152.100
+2
 Der Regierungsrat regelt die Rahmenbedingungen und das Verfahren für die
 versuchsweise Einführung der wirkungsorientierten Verwaltungsführung in den
 Gemeinden. Er kann für die wirkungsorientiert geführten Gemeinden von den
@@ -895,10 +939,27 @@ Bezug auf
 a) den Aufbau von Finanzplan, Voranschlag und Rechnung;
 b) die Pflicht zur Einholung von Nachkrediten;
 c) die Delegation von Kompetenzen des Gemeinderates.
+1
 
+H. Ausserordentliche Gemeindeorganisation
+§ 66 29
+Durch Beschluss der Gemeindeversammlung kann ein Parlament eingeführt
+werden. Der Beschluss regelt mindestens:
+a) die Zusammensetzung, das Wahlverfahren und die Befugnisse des Parlaments;
+b) das Initiativ- und Referendumsrecht der Stimmberechtigten.
 2
+Dem Parlament können einzelne Aufgaben der Gemeindeversammlung und des
+Gemeinderates zur vorläufigen oder endgültigen Erledigung übertragen werden.
+3
+Vorbehalten bleibt das Initiativ- und Referendumsrecht der Stimmberechtigten.
+1
 
-§§ 66-87 24
+SRSZ 1.2.2014
+
+15
+
+152.100
+§§ 67-87 30
 V. Die Aufsicht über die Gemeinden
 § 88
 
@@ -918,13 +979,13 @@ Der Regierungsrat stellt für die Besoldung und die Altersfürsorge der Gemeinde
 2. Aufsicht über die Organisation
 a) über die Wahlen
 
+1
 Sämtliche von den Gemeindeversammlungen getroffenen Wahlen sind dem
 Regierungsrat durch Zustellung eines Wahlprotokolls oder eines Auszuges aus
 dem Gemeindeversammlungsprotokoll anzuzeigen.
 2
 Der Regierungsrat prüft, ob keine offensichtlichen Verfassungswidrigkeiten
 vorliegen.
-1
 
 § 90
 
@@ -941,20 +1002,13 @@ bb) Überprüfungsbefugnis
 Der Regierungsrat verweigert die Genehmigung rechtswidriger Bestimmungen.
 Eine Ermessenskontrolle steht ihm nur zu, wo ein Rechtssatz ihm diese Befugnis
 ausdrücklich zuweist.
-
-1
-
-SRSZ 1.2.2013
-
-15
-
-152.100
+2
 Gemeindeordnungen und Reglemente mit erheblichen Mängeln weist er an die
 Gemeinde zurück; unwesentliche Mängel kann er im Genehmigungsbeschluss
 durch Abänderung des Reglementes beheben.
-2
+1
 
-§ 92 25
+§ 92 31
 
 cc) Veröffentlichung
 
@@ -964,6 +1018,9 @@ eingesehen und bezogen werden.
 2
 Die Genehmigung von Gemeindeordnungen und Reglementen durch den Regierungsrat wird im Amtsblatt veröffentlicht.
 
+16
+
+152.100
 § 93
 
 3. Prüfung der Gemeindetätigkeit
@@ -997,7 +1054,7 @@ und Wahlen des Volkes Beschwerde erheben.
 Die gleiche Befugnis hat auch der Gemeinderat.
 1
 
-§ 96 26
+§ 96 32
 
 b) Verfahren
 
@@ -1007,83 +1064,86 @@ Tagen seit dem Wahl- und Abstimmungstag beim Verwaltungsgericht einzureichen.
 
 5. Beschwerde gegen andere Gemeindeorgane
 
-1
 Soweit Verfassung, Gesetz oder Verordnung nichts anderes vorschreiben, können Beschlüsse und Verfügungen von Kommissionen und Beamten der Gemeinde beim Gemeinderat als erster Beschwerdeinstanz und sämtliche Beschlüsse
 des Gemeinderates beim Regierungsrat angefochten werden.
-
-16
-
-152.100
-Für das Verfahren gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 2
+Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes.
+1
 
-§ 98 27
+§ 98 33
 
 VII. Schlussbestimmungen
 § 99
 
 1. Aufhebung bisherigen Rechts
 
-1
 Durch dieses Gesetz werden alle mit ihm im Widerspruch stehenden gesetzlichen Bestimmungen aufgehoben.
-2
+1
+
+SRSZ 1.2.2014
+
+17
+
+152.100
 Namentlich sind aufgehoben:
 a) das Gesetz über die Verwaltung der Gemeinde- und Bezirksgüter und über
-das Rechnungswesen der Gemeinden und Bezirke, vom 13. Februar 1906; 28
-b) die Verordnung über den Kommunaluntersuch, vom 31. März 1921; 29
+das Rechnungswesen der Gemeinden und Bezirke, vom 13. Februar 1906; 34
+b) die Verordnung über den Kommunaluntersuch, vom 31. März 1921; 35
 c) die Verordnung über die Genehmigung von Statuten und Reglementen durch
-den Regierungsrat, vom 18. November 1933; 30
+den Regierungsrat, vom 18. November 1933; 36
 d) die §§ 49, 50, 51, 52, 54 und 58 der Abstimmungsverordnung, vom 27.
-Juni 1922; 31
+Juni 1922; 37
 e) § 81 der Organisation des Volksschulwesens für den Kanton Schwyz, vom
-26. Oktober 1877. 32
+26. Oktober 1877. 38
+2
 
-§ 100 33
+§ 100 39
 
 2. Anpassung bisherigen Rechts
 
 Der Kantonsrat wird ermächtigt, weitere Erlasse des bisherigen Rechts abzuändern, soweit sie mit diesem Gesetz in Widerspruch stehen.
 2
-Das Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970 34 wird
+Das Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970 40 wird
 wie folgt geändert:
 1
 
 § 1 Abs. 2
+2
 Für Abstimmungen und Wahlen, die in den Bezirken und Gemeinden offen
 durchgeführt werden, gelten die Bestimmungen der §§ 3-7 und 54, für geheime
 Wahlen und Abstimmungen an Bezirksgemeinden und Gemeindeversammlungen
 überdies §§ 37 Abs. 1 Bst. b-g und 49 Abs. 1.
-2
 
 § 101
 
 3. Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
-§ 102
+§ 102 41
 
-4. Inkrafttreten
+4. Referendum, Publikation, Inkrafttreten
 
 1
-Dieses Gesetz wird zusammen mit dem Kantonsratsbeschluss über eine Abänderung der Kantonsverfassung, vom 29. Oktober 1969, 35 dem Volk unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens. 36
-
-SRSZ 1.2.2013
-
-17
-
-152.100
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+2
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 42
 
 1
 
 GS 15-683 mit Änderungen vom 6. Juni 1974 (GS 16-455), vom 27. November 1986 (GS 17658), vom 13. Mai 1987 (GS 17-683), vom 27. Januar 1993 (GS 18-338), vom 27. Januar 1994
 (GS 18-507), vom 26. Juni 1997 (GS 19-194), vom 10. Februar 1999 (mit WAG, GS 19-365),
 vom 7. Februar 2001 (GS 20-48), vom 27. Juni 2002 (mit PBV für die Lehrpersonen, GS 20317), vom 24. Juni 2004 (GS 21-27), vom 23. November 2005 (mit WAG, GS 21-39), vom 13.
-Dezember 2006 (GS 21-120) und vom 24. November 2010 (GS 22-137).
+Dezember 2006 (GS 21-120), vom 24. November 2010 (GS 22-137), vom 25. September 2013
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80a) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6390 Ja gegen 4106 Nein (AbI
 1970 484).
+18
+
+152.100
 3
 Änderungen vom 24. Juni 2004 angenommen in der Volksabstimmung vom 26. September
 2004 mit 25 376 Ja gegen 18 621 Nein (Abl 2004 1662), vom 13. Dezember 2006 am 17. Juni
@@ -1094,88 +1154,108 @@ Fassung vom 26. Juni 1997.
 5
 Fassung vom 26. Juni 1997.
 6
-Abs. 2 in der Fassung vom 26. Juni 1997; Abs. 1 in der Fassung vom 24. November 2010.
+
+Abs. 1 in der Fassung vom 24. November 2010; Abs. 2 in der Fassung vom 25. September
+2013. Der bisherige Abs. 2 wird zu Abs. 3.
 7
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. September 2013.
 8
-
-Fassung vom 7. Februar 2001.
-Buchstaben e, f, g, h und k in der Fassung vom 27. Januar 1994.
-
 9
 
-Abs. 3 in der Fassung vom 27. Januar 1993.
-Abs. 2 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 3 wird zu Abs. 2.
-11
-Fassung vom 10. Februar 1999.
-10
+Neu eingefügt am 25. September 2013.
+Neu eingefügt am 25. September 2013.
 
+10
+Haupttitel und Gliederungstitel vor § 7, Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3
+neu eingefügt am 25. September 2013.
+11
+Neu eingefügt am 25. September 2013.
 12
+
+Abs. 3 in der Fassung vom 27. Januar 1993; Abs. 5 in der Fassung vom 25. September 2013.
+Abs. 1 und 2 in der Fassung vom 25. September 2013. Der bisherige Abs. 2 wird zu Abs. 3.
+14
+Abs. 2 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 3 wird zu Abs. 2.
 13
 
-Abs. 2 am 10. Februar 1999 aufgehoben; Überschrift in der Fassung vom 10. Februar 1999.
-Neu eingefügt am 13. Dezember 2006.
-
-14
-
-Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 10. Februar 1999.
-Abs. 1 in der Fassung vom 23. November 2005; Abs. 2 neu eingefügt am 10. Februar 1999.
-16
-Abs. 2 neu eingefügt am 6. Juni 1974.
-17
-Fassung vom 7. Februar 2001.
-18
-Abs. 1 in der Fassung vom 7. Februar 2001.
-19
-Abs. 3 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 4 wird zu Abs. 3.
-20
-Abs. 3 neu eingefügt am 7. Februar 2001.
-21
-Fassung vom 27. Juni 2002.
-22
-Neu eingefügt am 7. Februar 2001.
-23
-Neu eingefügt am 24. Juni 2004.
-24
-Aufgehoben am 26. Juni 1997.
 15
 
-25
+Fassung vom 10. Februar 1999.
 
-Fassung vom 13. Mai 1987.
-Fassung vom 6. Juni 1974.
-27
-Aufgehoben am 26. Juni 1997 (mit Titel Abschnitt VI).
-28
-GS 5-255.
-29
-GS 9-623.
-26
+16
 
-30
+Abs. 2 am 10. Februar 1999 aufgehoben; Überschrift in der Fassung vom 10. Februar 1999.
 
-GS 11-193.
-GS 10-30.
-32
-RGS I 645.
-33
-Abs. 2 neu eingefügt am 13. Dezember 2006.
-34
-SRSZ 120.100; GS 15-797.
-35
-GS 15-683.
-36
-31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 sind am 1. Januar 1999
-(AbI 1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar
-2001 am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002
-2118), vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979), vom 23. November 2005 am 1.
-31
+17
 
+Neu eingefügt am 13. Dezember 2006.
+Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. September 2013.
+19
+Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 10. Februar 1999; Abs. 2 Bst. a in der
+Fassung vom 25. September 2013.
+20
+Abs. 1 in der Fassung vom 23. November 2005; Abs. 2 neu eingefügt am 10. Februar 1999.
+21
+Abs. 2 neu eingefügt am 6. Juni 1974.
+22
+Fassung vom 7. Februar 2001.
 18
 
-152.100
-April 2006 (Abl 2006 466), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) und vom
-24. November 2010 am 1. Januar 2013 (mit KV, Abl 2012 2962) in Kraft getreten.
+23
 
-SRSZ 1.2.2013
+Abs. 1 in der Fassung vom 7. Februar 2001.
+Abs. 3 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 4 wird zu Abs. 3.
+25
+Abs. 3 neu eingefügt am 7. Februar 2001.
+26
+Fassung vom 27. Juni 2002.
+27
+Neu eingefügt am 7. Februar 2001.
+28
+Neu eingefügt am 24. Juni 2004.
+29
+Gliederungstitel vor § 66; Abs. 1, 2 und 3 neu eingefügt am 25. September 2013.
+30
+Aufgehoben am 26. Juni 1997.
+31
+Fassung vom 13. Mai 1987.
+32
+Fassung vom 6. Juni 1974.
+33
+Aufgehoben am 26. Juni 1997 (mit Titel Abschnitt VI).
+34
+GS 5-255.
+24
+
+35
+
+GS 9-623.
+GS 11-193.
+37
+GS 10-30.
+38
+RGS I 645.
+39
+Abs. 2 neu eingefügt am 13. Dezember 2006.
+40
+SRSZ 120.100; GS 15-797.
+41
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+42
+31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 am 1. Januar 1999 (AbI
+1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar 2001
+am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002 2118),
+vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979), vom 23. November 2005 am 1. April 2006
+(Abl 2006 466), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802), vom 24. November
+36
+
+SRSZ 1.2.2014
 
 19
+
+152.100
+2010 am 1. Januar 2013 (mit KV, Abl 2012 2962), vom 25. September 2013 am 1. Januar
+2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
+
+20
