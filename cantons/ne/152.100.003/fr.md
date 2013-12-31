@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.003"
 title: "Arrêté concernant un projet pilote de gestion des services par enveloppe budgétaire et mandat de prestations"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64417/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/64420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12345"
 format: "pdf"
 ---
@@ -18,10 +18,16 @@ Arrêté
 concernant un projet pilote de gestion des services par
 enveloppe budgétaire et mandat de prestations
 
+Effet au
+er
+1 janvier 2014
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret sur le redressement durable des finances cantonales ainsi que
 l'adaptation en profondeur des structures et du fonctionnement de l'Etat, du 23
 février 2010;
+vu le règlement d'application de la loi sur les finances de l'Etat et des
+communes, du 20 août 20141);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances,
 arrête:
@@ -35,15 +41,86 @@ prestations (ci-après: projet GEM-pilote).
 Champ
 d'application
 
-Art. 2 Le présent arrêté s'applique aux entités de l'administration cantonale
-suivantes (ci-après: les services pilotes):
+Art. 22) 1Le présent arrêté s'applique pour 2013 aux entités de l'administration
+cantonale suivantes (ci-après: les services pilotes):
 a) Centre professionnel du Littoral neuchâtelois (CPLN);
 b) Service de la consommation et des affaires vétérinaires (SCAV);
 c) Service de la géomatique et du registre foncier (SGRF);
 d) Service de protection de l'adulte et de la jeunesse (SPAJ);
 e) Service juridique de l'Etat de Neuchâtel (SJEN).
+2
+
+A partir de 2014 et jusqu'à la fin de la phase pilote, le Conseil d'Etat peut
+chaque année décider d'appliquer le présent arrêté à d'autres entités de
+l'administration cantonale.
+Les différents services suivants ont ensuite été sélectionnés pour continuer
+cette phase pilote:
+Groupe Pilote GEM-light 2014:
+ Service de l'agriculture
+
+(SAGR);
+
+ Service des contributions
+
+(SCCO);
+
+ Service des sports
+
+(SSPO);
+
+ Office de la politique familiale et
+de l’égalité
+
+(OPFE);
+
+ Service de l'économie
+
+(NECO).
+
+o
+
+FO 2013 N 5
+1)
+Teneur selon A du 28 janvier 2015 (RSN 601.05 ; FO 2015 N° 4) avec effet immédiat
+2)
+er
+Teneur selon A du 7 mai 2014 (FO 2014 N° 19) avec effet rétroactif au 1 janvier 2014
+
+1
+
+152.100.003
+Groupe Pilote GEM-light 2015:
 
 Mandat d'objectifs
+
+ Service de la faune, des forêts
+et de la nature
+
+(SFFN);
+
+ Service informatique de l'Entité
+neuchâteloise
+
+(SIEN);
+
+ Police neuchâteloise
+
+(PONE);
+
+ Service de l'enseignement
+obligatoire
+
+(SEO);
+
+ Service de la cohésion
+multiculturelle
+
+(COSM);
+
+ Service d'achat, de logistique et
+des imprimés
+
+(SALI).
 
 Art. 3 1Les services pilotes définissent les objectifs à atteindre dans un
 mandat d'objectifs annuel conclu avec leur département de tutelle.
@@ -70,25 +147,18 @@ Information
 Art. 5 1L'OORG informe chaque trimestre le Conseil d'Etat et la conférence
 des secrétaires généraux de l'avancement du projet GEM-pilote et des
 expériences faites.
-FO 2013 No 5
-
-1
-
-152.100.003
 2
 
 Il remet annuellement un rapport écrit au Conseil d'Etat portant sur
 l'avancement du projet GEM-pilote et des expériences faites.
 Dérogations
 1. En matière de
-crédits
-supplémentaires
+dépassements
+de crédits
 
-Art. 6 En dérogation à l'arrêté concernant l'engagement des dépenses et les
-demandes de crédits supplémentaires et de crédits complémentaires, du 29
-mai 2007, les services pilotes sont dispensés de requérir des crédits
-supplémentaires pour les rubriques du groupe de charges 31 lorsque le total
-des dépenses de ce groupe n'excède pas celui porté à leur budget.
+Art. 63) Les services pilotes sont dispensés de requérir des dépassements de
+crédits pour les rubriques des groupes de charges 31 lorsque le total des
+dépenses de ce groupe n'excède pas celui porté à leur budget.
 
 2. En matière de
 remplacement
@@ -102,6 +172,13 @@ a) le nombre de postes occupés en moyenne annuelle ne dépasse pas
 l'effectif du service tel qu'approuvé par le Conseil d'Etat;
 b) l'engagement n'entraîne pas un dépassement des montants budgétaires
 inscrits dans le groupe de charges 30 "charges de personnel" pour
+3)
+
+2
+
+Teneur selon A du 28 janvier 2015 (RSN 601.05 ; FO 2015 N° 4) avec effet immédiat
+
+152.100.003
 l'exercice budgétaire courant ni une augmentation pour les exercices
 suivants;
 c) l'engagement intervient, par ordre de priorité, d'abord par la mobilité
@@ -125,13 +202,14 @@ ressources humaines de l'Etat.
 Entrée en vigueur
 
 Art. 8
-2
 
 1
 
-Le présent arrêté entre en vigueur le 1 er janvier 2013.
+Le présent arrêté entre en vigueur le 1er janvier 2013.
+
+2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2
+3
