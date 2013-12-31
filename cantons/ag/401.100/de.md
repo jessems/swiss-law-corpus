@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1812/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2013)
+Vom 17.03.1981 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -754,7 +754,7 @@ beschliesst:
 
 ###### § 74 Kompetenzgeld
 
-<sup>1</sup> Zur Bestreitung besonderer nicht voraussehbarer Bedürfnisse der Schule ist der Schulpflege alljährlich im Voranschlag ein angemessener Kredit einzuräumen.
+<sup>1</sup> Zur Bestreitung besonderer nicht voraussehbarer Bedürfnisse der Schule ist der Schulpflege alljährlich ein angemessener Budgetkredit einzuräumen. \*
 
 ###### § 75 Beschwerderecht
 
@@ -1101,6 +1101,7 @@ Bd. 10 S. 529
 | 08.11.2011 | 01.08.2013 | § 91 Abs. 4 | aufgehoben | 2012/7-04 |
 | 06.12.2011 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 38d Abs. 2 | geändert | 2012/6-03 |
+| 08.05.2012 | 01.01.2014 | § 74 Abs. 1 | geändert | 2013/7-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1288,6 +1289,7 @@ Bd. 10 S. 529
 | § 73 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 73 Abs. 5 | 01.03.2005 | 01.08.2005 | aufgehoben | 2005 S. 254 |
 | § 73a | 17.12.2002 | 01.01.2005 | eingefügt | 2004 S. 157 |
+| § 74 Abs. 1 | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 75 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 76 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 76 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 89 |
