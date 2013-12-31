@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.31/versions/779/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.31/versions/840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Justizgesetz
 
-vom 13.09.2010 (Stand 01.01.2013)
+vom 13.09.2010 (Stand 01.01.2014)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -690,7 +690,7 @@ beschliesst:
 
 ###### Art. 93 Eigener Rechnungsabschnitt
 
-<sup>1</sup> In der Verwaltungsrechnung wird für die Gerichte ein separater Rechnungsabschnitt geführt.
+<sup>1</sup> In der Staatsrechnung wird für die Gerichte ein separater Rechnungsabschnitt geführt. \*
 
 ###### Art. 94 Ausführungsbestimmungen
 
@@ -780,6 +780,7 @@ Lf. Nr. / Abl. 1173
 | 13.09.2010 | 01.06.2011 | Art. 45 Abs. 3 | eingefügt | 1173 / 2010, S. 1124, 1419 |
 | 13.09.2011 | 01.06.2011 | Art. 23 | eingefügt | 1173 / 2010, S. 1124, 1419 |
 | 20.02.2012 | 01.01.2013 | Art. 29 Abs. 1, b) | geändert | 1206 / 2012, S. 246 |
+| 04.06.2012 | 01.01.2014 | Art. 93 Abs. 1 | geändert | 1224 / 2012, S. 704 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -789,6 +790,7 @@ Lf. Nr. / Abl. 1173
 | Art. 23 | 13.09.2011 | 01.06.2011 | eingefügt | 1173 / 2010, S. 1124, 1419 |
 | Art. 29 Abs. 1, b) | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 45 Abs. 3 | 13.09.2010 | 01.06.2011 | eingefügt | 1173 / 2010, S. 1124, 1419 |
+| Art. 93 Abs. 1 | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
 
 [^1]: Zivilprozessordnung (ZPO; SR 272)
 [^2]: Strafprozessordnung (StPO; SR 312.0)
