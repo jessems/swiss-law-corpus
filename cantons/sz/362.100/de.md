@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82571/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16746"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenver
 (Vom 24. März 1994) 2
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung von Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG), 3 Art. 54 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG), 4 nach Einsicht in
-Bericht und Vorlage des Regierungsrates,
+in Ausführung von Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG), 3 Art. 54 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG), 4 nach Einsicht
+in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -30,7 +30,6 @@ und Sitz in Schwyz.
 
 Aufgaben
 
-1
 Die Ausgleichskasse und die IV-Stelle vollziehen alle Aufgaben, die ihnen
 durch das Bundesrecht übertragen werden.
 2
@@ -38,18 +37,19 @@ Sie nehmen ihre Aufgaben unabhängig voneinander wahr; sie sind aber zur
 Zusammenarbeit verpflichtet.
 3
 Der Kanton kann mit Genehmigung der zuständigen Bundesbehörde der Ausgleichskasse und der IV-Stelle weitere sachverwandte Aufgaben übertragen.
+1
 
 §3
 
 Aufsicht
 
-1
 Die Ausgleichskasse und die IV-Stelle erfüllen ihre Aufgaben unter direkter
 Aufsicht des Bundes gemäss AHVG und IVG.
 2
 In Verwaltungsangelegenheiten und bei der Erfüllung von Aufgaben, die ihnen
 der Kanton nach § 2 Abs. 3 übertragen hat, unterstehen sie der Aufsicht des
 zuständigen Departements, soweit diese nicht dem Bund zusteht.
+1
 
 §4
 
@@ -61,11 +61,12 @@ Form auf beide Geschlechter.
 
 Regierungsrat
 
-1
 Der Regierungsrat übt die Aufsicht über die Ausgleichskasse und IV-Stelle aus,
 soweit diese nicht der Bundesaufsicht unterstehen.
 
-SRSZ 1.2.2008
+1
+
+SRSZ 1.1.2015
 
 1
 
@@ -79,6 +80,7 @@ e) entscheidet nach Anhörung der betroffenen Gemeinden über die Errichtung
 gemeinsamer Zweigstellen;
 f) setzt die Entschädigungen an die Zweigstellen und die Verwaltungskostenbeiträge fest;
 g) erlässt die notwendigen Vollzugsbestimmungen.
+
 2
 
 §6
@@ -109,11 +111,11 @@ der IV-Stelle vom Kanton zu vergüten.
 
 Haftung
 
-1
 Die Haftung für Schäden, die aus der bundesrechtlichen Tätigkeit der Ausgleichskasse oder der IV-Stelle entstehen, richtet sich nach Bundesrecht.
 2
 Im übrigen gilt für die Haftung des Kantons gegenüber Dritten und für die
 Haftung der Mitarbeiter gegenüber dem Kanton kantonales Recht.
+1
 
 II. Ausgleichskasse
 § 11
@@ -132,9 +134,8 @@ d) die Revisionsstelle.
 
 Zweigstellen
 
-1
-Die politischen Gemeinden führen einzeln oder gemeinsam eine Zweigstelle
-der Ausgleichskasse. Die Aufgaben und Befugnisse werden in der Vollzugsbestimmung des Regierungsrates geregelt.
+Die politischen Gemeinden führen einzeln oder gemeinsam eine Zweigstelle der
+Ausgleichskasse. Die Aufgaben und Befugnisse werden in der Vollzugsbestimmung des Regierungsrates geregelt.
 2
 Die Zweigstellenleiter und ihre Stellvertreter werden vom Gemeinderat unter
 Vorbehalt der Genehmigung des zuständigen Departements gewählt.
@@ -143,6 +144,7 @@ Die Kosten der Zweigstellen tragen die Gemeinden.
 4
 Die Ausgleichskasse gewährt den Gemeinden an die Verwaltungskosten der
 Zweigstellen Beiträge.
+1
 
 § 13
 
@@ -154,21 +156,22 @@ Die Revisionsstelle, welche die Kassenrevision nach Art. 68 Abs. 1 AHVG durchfü
 
 Arbeitgeberkontrolle
 
-1
 Die Ausgleichskasse führt eine Kontrollstelle, welche die Arbeitgeberkontrollen
 nach Art. 68 Abs. 2 AHVG sicherstellt und dem Leiter periodisch Bericht erstattet.
 2
 Die Ausgleichskasse kann mit der Durchführung von Arbeitgeberkontrollen
 auch externe Kontrollstellen beauftragen, welche die Voraussetzungen von Art.
 68 AHVG erfüllen.
+1
 
 § 15
 
 Verwaltungskosten
 
 Zur Deckung ihrer Verwaltungskosten erhebt die Ausgleichskasse von den ihr
-angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen Verwaltungskostenbeiträge, deren Höhe vom Regierungsrat im Rahmen von
-Art. 69 AHVG festgelegt wird.
+angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen
+Verwaltungskostenbeiträge, deren Höhe vom Regierungsrat im Rahmen von Art.
+69 AHVG festgelegt wird.
 § 16
 
 Beitragserlassgesuch
@@ -187,7 +190,7 @@ Organe
 Die Organe der IV-Stelle sind:
 a) der Regierungsrat;
 b) der Leiter.
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -205,7 +208,7 @@ Das Schiedsgericht gemäss Art. 26 Abs. 4 IVG besteht aus einem Präsidenten
 und zwei oder vier Mitgliedern sowie einem Schreiber. Sie werden von Fall zu
 Fall nach Anhörung der Parteien vom Regierungsrat ernannt.
 2
-Das Verfahren richtet sich nach den für die Verwaltungsbeschwerde massgebenden Vorschriften der Verordnung über die Verwaltungsrechtspflege.
+Das Verfahren richtet sich nach den für die Verwaltungsbeschwerde massgebenden Vorschriften des Verwaltungsrechtspflegegesetzes.
 1
 
 IV. Rechtspflege
@@ -218,8 +221,7 @@ Gegen Einspracheentscheide der Ausgleichskasse und Verfügungen der IVStelle, di
 werden.
 2
 Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, richtet
-sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege im
-Kanton Schwyz.
+sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 1
 
 § 21
@@ -229,18 +231,15 @@ Strafverfahren
 Widerhandlungen gegen die Bundesgesetze über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung werden durch die ordentlichen
 Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
 V. Schlussbestimmungen
-§ 22
-
-Vorbehalt Bundesrecht
-
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechtes anzupassen.
-§ 22a 7
+§ 22 7
+§ 22a 8
 
 Übergangsbestimmung
 
 Soweit der Kanton nach dem 1. Januar 2008 Beiträge für die Invalidenversicherung zu leisten hat, gilt die Regelung von § 8 dieses Gesetzes in der Fassung
 vom 24. März 1994 für die Kostenteilung zwischen Kanton und Gemeinden
 weiterhin.
+
 4
 
 362.100
@@ -249,13 +248,13 @@ weiterhin.
 Aufhebung und Änderung von Erlassen
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung; 8
+a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung; 9
 b) die Vollziehungsverordnung vom 23. Januar 1948 zum Gesetz betreffend die
-Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung; 9
+Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung; 10
 c) das Einführungsgesetz vom 10. Dezember 1959 zum Bundesgesetz über die
-Invalidenversicherung. 10
+Invalidenversicherung. 11
 2
-Das Gesetz über die Familienzulagen vom 11. September 1991 11 wird wie
+Das Gesetz über die Familienzulagen vom 11. September 1991 12 wird wie
 folgt geändert:
 1
 
@@ -269,21 +268,23 @@ Anlage des Überschusses der Kantonalen Kasse.
 wird aufgehoben.
 3
 Die Invalidenversicherungs-Kommission wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgelöst.
-§ 24
+§ 24 13
 
-Volksabstimmung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-3
-Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat 12, den
-Zeitpunkt des Inkrafttretens.13
-1
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat, 14 den
+Zeitpunkt des Inkrafttretens. 15 Er wird mit dem Vollzug beauftragt.
+1
 
 1
 
-GS 18-475 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115e).
+GS 18-475 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115e), vom 25.
+September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80 af) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Angenommen in der Volksabstimmung vom 25. September 1994 mit 21 179 Ja gegen 10 314
 Nein (Abl 1994 1470).
 3
@@ -291,26 +292,48 @@ SR 831.10.
 4
 SR 831.20.
 5
-Aufgehoben am 28. März 2007.
-6
-Abs. 1 in der Fassung vom 28. März 2007.
-7
-Neu eingefügt am 28. März 2007.
-8
-GS 12-696.
-9
-GS 13-10.
-10
-GS 14-341.
-11
-SRSZ 370.100.
-12
-Genehmigt am 24. November 1994.
-13
-1. Januar 1995 (Abl 1994 1922). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl
-2007 2398) in Kraft getreten.
-2
 
-SRSZ 1.2.2008
+Aufgehoben am 28. März 2007.
+
+6
+
+Abs. 1 in der Fassung vom 28. März 2007.
+Aufgehoben am 25. September 2013.
+
+7
+8
+9
+
+Neu eingefügt am 28. März 2007.
+GS 12-696.
+
+10
+
+GS 13-10.
+
+SRSZ 1.1.2015
 
 5
+
+362.100
+11
+
+GS 14-341.
+
+12
+
+SRSZ 370.100.
+
+13
+
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+Genehmigt am 24. November 1994.
+
+14
+15
+
+1. Januar 1995 (Abl 1994 1922); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl
+2007 2398), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+6
