@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85023/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf die §§ 28 und 30 der Verordnung über die Kantonspolizei[^2]
+gestützt auf §§ 28 und 30 des Polizeigesetzes,[^2]
 
 beschliesst:
 
@@ -107,7 +107,7 @@ Die Einsatzzentrale der Kantonspolizei stellt durchgehend die Erreichbarkeit, da
 
 ###### § 15[^17] Sicherheitspolizei
 
-<sup>1</sup> Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1 der Polizeiverordnung,[^18] soweit sie nicht einer anderen Abteilung zugewiesen sind.
+<sup>1</sup> Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1des Polizeigesetzes,[^18] soweit sie nicht einer anderen Abteilung zugewiesensind.
 
 <sup>2</sup> Die Sicherheitspolizei unterhält Polizeiposten. Der Polizeikommandant regelt die Postenöffnungszeiten.
 
@@ -408,7 +408,7 @@ Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizeik
 
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 in Kraft.[^59]
 
-[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581), vom 21. August 2007 (GS 21-140) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131t).
+[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581), vom 21. August 2007 (GS 21-140), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131t) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 520.110.
 [^3]: Bst. a in der Fassung vom 21. August 2007.
 [^4]: Fassung vom 21. August 2007.
@@ -466,4 +466,4 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^56]: Abs. 1 in der Fassung vom 21. August 2007.
 [^57]: Fassung vom 21. August 2007.
 [^58]: GS 4-731.
-[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 sind am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 sind am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
