@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 18.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/180091/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/180092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31911"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ chèques.
 Art. 10 Taux de contribution aux frais d'administration
 1 Les taux des contributions aux frais d'administration de la caisse, fixés par le conseil d'administration conformément à l'article 6, lettre f, de la loi, sont les suivants :
 a) 2,70‰ de la somme des salaires sur lesquels un employeur est tenu de verser des cotisations;
-b) 2,80% des cotisations dues par une personne de condition indépendante, par un salarié dont l’employeur n’est pas tenu de payer des cotisations ou par une personne sans
-activité lucrative.(5)
+b) 2,80% des cotisations dues par une personne de condition indépendante ou par un salarié dont l’employeur n’est pas tenu de payer des cotisations; (6)
+c) 5% des cotisations dues par une personne sans activité lucrative. (6)
 2 La caisse est autorisée à réduire le taux des contributions dues par les employeurs :
 a) à 2,30‰ si la somme des salaires est supérieure à 2 800 000 F par année, sans que la contribution puisse être inférieure à 7 560 F;
 b) à 1,74‰ si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 32 660 F;
@@ -151,6 +151,7 @@ Entrée en vigueur
 01.01.2011
 21.12.2011
 01.11.2012
+13.11.2013
 
 01.01.2007
 07.06.2007
@@ -158,6 +159,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2012
 01.11.2012
+01.01.2014
 
 Modifications et commentaire :
 1. n.t.: 10/1-2
@@ -166,3 +168,4 @@ Modifications et commentaire :
 4. n.t. : rectification selon 7C/1, B 2 05 (19/3)
 5. n.t. : 10/1b
 a. changement de la référence du règlement (anc. J 7 04.01)
+6. n. : 10/1c; n.t. : 10/1b
