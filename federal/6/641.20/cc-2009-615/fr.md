@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2013-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 12 juin 2009 (Etat le 1er mars 2013)
+du 12 juin 2009 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 130 de la Constitution (Cst.)1,
@@ -1136,20 +1136,21 @@ sont offertes dans des automates ou qu’elles sont destinées à être emporté
 livrées, le taux réduit est applicable si des mesures appropriées d’ordre organisationnel ont été prises; cette exception ne s’applique pas au tabac et aux boissons alcooliques.
 4 Le taux de l’impôt grevant les prestations du secteur de l’hébergement (taux spé-
 
-cial) est fixé à 3,8 % jusqu’au 31 décembre 2013.18 Par prestation du secteur de
+cial) est fixé à 3,8 % jusqu’au 31 décembre 2017.18 Par prestation du secteur de
 l’hébergement, on entend le logement avec petit-déjeuner, même si celui-ci est
 facturé séparément.
 5 Le Conseil fédéral précise les biens et les services qui relèvent de l’al. 2 en tenant
 
 compte de la neutralité concurrentielle.
+
 17
 18
 
 18
 
 RS 817.0
-Nouvelle teneur selon le ch. I de l’O du 21 avril 2010 concernant le relèvement temporaire des taux de la TVA pour le financement additionnel de l’AI, en vigueur du
-1er janv. 2011 au 31 déc. 2017 (RO 2010 2055).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3505; FF 2013 859 871).
 
 641.20
 

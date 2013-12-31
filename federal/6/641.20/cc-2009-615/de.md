@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2013-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.20
 
 (Mehrwertsteuergesetz, MWSTG)
-vom 12. Juni 2009 (Stand am 1. März 2013)
+vom 12. Juni 2009 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 130 der Bundesverfassung1,
@@ -990,9 +990,7 @@ sind, und legt die hierfür erforderlichen Nachweise fest.
 
 16
 
-Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in
-Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743;
-BBl 2010 2169).
+Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 
 Mehrwertsteuergesetz
 
@@ -1121,7 +1119,7 @@ und Stelle besondere Vorrichtungen bereithält. Werden hingegen die Nahrungsmitt
 in Verpflegungsautomaten angeboten, oder sind sie zum Mitnehmen oder zur Auslieferung bestimmt und sind hierfür geeignete organisatorische Massnahmen getroffen worden, so findet der reduzierte Steuersatz Anwendung.
 4 Bis
 
-zum 31. Dezember 2013 beträgt die Steuer auf Beherbergungsleistungen
+zum 31. Dezember 2017 beträgt die Steuer auf Beherbergungsleistungen
 3,8 Prozent (Sondersatz).18 Als Beherbergungsleistung gilt die Gewährung von
 Unterkunft einschliesslich der Abgabe eines Frühstücks, auch wenn dieses separat
 berechnet wird.
@@ -1136,8 +1134,8 @@ tungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.
 18
 
 SR 817.0
-Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
-1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3505; BBl 2013 925 937).
 
 Mehrwertsteuergesetz
 
@@ -1814,9 +1812,7 @@ Ausland ankommen.28
 
 SR 631.0
 SR 631.0
-Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in
-Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743;
-BBl 2010 2169).
+Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zollfreiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 
 Mehrwertsteuergesetz
 
