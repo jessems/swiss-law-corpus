@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/85597/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf §§ 22, 55 Abs. 2, 63 und 65 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
+gestützt auf §§ 22, 55 Abs. 2, 63 und 65 des Volksschulgesetzes vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
@@ -43,7 +43,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>1</sup> Der Schulrat nimmt strategische Führungsaufgaben wahr. Er führt mit Zielen und ermöglicht der Schule eine nachhaltige Entwicklung.
 
-<sup>2</sup> Die Aufgaben des Schulrates sind im Wesentlichen in § 63 der Verordnung über die Volksschule geregelt.
+<sup>2</sup> Die Aufgaben des Schulrates sind im Wesentlichen in § 63 des Volksschulgesetzes geregelt.
 
 <sup>3</sup> Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Schulaufsicht erfolgt.
 
@@ -53,7 +53,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>1</sup> Die Schulleitung nimmt die operativen Führungsaufgaben wahr. Im Rahmen ihrer Aufgaben und Kompetenzen hat die Schulleitung Weisungsbefugnis. Die Führungsspanne der Personalführung soll 20 Lehrpersonen nicht übersteigen.
 
-<sup>2</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 der Verordnung über die Volksschule geregelt. Daneben nimmt sie folgende Aufgaben wahr:
+<sup>2</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 des Volksschulgesetzes geregelt. Daneben nimmt sie folgende Aufgaben wahr:
 
 - − jährliche Unterrichtsbesuche bei- und jährliche förderorientierte Mitarbeitergespräche mit allen Lehrpersonen und den vom Schulträger angestellten Fachpersonen;
 - − jährliche schriftliche Berichterstattung an den Schulrat und an die Schulaufsicht.
@@ -181,16 +181,16 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e) und vom 4. Juli 2012 (GS 23-50).
+[^1]: GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e), vom 4. Juli 2012 (GS 23-50) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 [^2]: SRSZ 611.210.
-[^3]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^3]: Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 2 in der Fassung vom 12. Dezember 2013.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^5]: Abs. 4 in der Fassung vom 2. Juli 2008.
 [^6]: Abs. 4 in der Fassung vom 2. Juli 2008.
 [^7]: Abs. 1 und 2 In der Fassung vom 2. Juli 2008.
 [^8]: Abs. 1 (erster Satz) in der Fassung 4. Juli 2012.
 [^9]: Abs. 3 in der Fassung vom 2. Juli 2008.
-[^10]: 1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl 2008 1512) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) in Kraft getreten.
+[^10]: 1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
 [^11]: GS 16-751.
 [^12]: Nicht in GS.
 [^13]: Nicht in GS.
