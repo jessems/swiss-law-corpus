@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.150"
 title: "Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/70662/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/70663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13997"
 format: "pdf"
 ---
@@ -35,7 +35,8 @@ gemäss Art. 31a des Finanzhaushaltsgesetzes bewilligt:
 – Kantonsforstamt
 – Strassenverkehrs- und Schifffahrtsamt
 – Tiefbauamt
-– Vermessungsamt
+7)
+– Amt für Geoinformation
 – Steuerverwaltung
 – Feuerpolizei
 – Finanzkontrolle
@@ -45,7 +46,7 @@ gemäss Art. 31a des Finanzhaushaltsgesetzes bewilligt:
 Amtsblatt 2010, S. 465
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2014
 
 1
 
@@ -84,6 +85,8 @@ Eingefügt durch KRB vom 22. November 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1686).
 6) Aufgehoben durch KRB vom 22. November 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1686).
+7) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 
 2
 
