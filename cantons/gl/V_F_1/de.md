@@ -1,233 +1,192 @@
 ---
 jurisdiction: "GL"
 number: "V F/1"
-title: "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
+title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/715/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/1015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7129"
 format: "lexwork"
 ---
 
 V F/1
 
-Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz
+Gesetz über den Zivilschutz
 
-(Kantonales Zivilschutzgesetz)
+Vom 05.05.2013 (Stand 01.01.2014)
 
-Vom 02.05.2004 (Stand 01.07.2011)
+(Erlassen von der Landsgemeinde am 5. Mai 2013)
 
-Die Landsgemeinde,
-
-gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bundesgesetz; BZG),
-
-beschliesst:
-
-# 1. Allgemeine Bestimmungen
+# 1. Allgemeines
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz.
+<sup>1</sup> Dieses Gesetz regelt in Vollziehung des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG) die dem Zivilschutz übertragenen Aufgaben.
 
-<sup>2</sup> Es regelt insbesondere die Vorbereitung und Durchführung von Massnahmen:
+<sup>2</sup> Es enthält insbesondere Bestimmungen über die Zuständigkeiten, die Organisation, die Führung, die Ausbildung, die Ausrüstung, den Einsatz sowie die Kostentragung.
 
-- 1. zum Schutze der Bevölkerung,
-- 2. zur Betreuung von Schutz suchenden Personen,
-- 3. zur Unterstützung des kantonalen Führungsstabes beziehungsweise der Führungsstäbe der Gemeinden,
-- 4. für Instandstellungsarbeiten nach einem Ereignis,
-- 5. für Einsätze zu Gunsten der Gemeinschaft.
+###### Art. 2 Kanton, Gemeinden
 
-###### Art. 2 Zusammenarbeit im Bevölkerungsschutz
+<sup>1</sup> Der Vollzug der Aufgaben im Bereich des Zivilschutzes erfolgt grundsätzlich durch den Kanton.
 
-<sup>1</sup> Der Kanton unterstützt beim Vollzug der eidgenössischen und kantonalen Zivilschutzgesetzgebung die Bestrebungen und Massnahmen des Bundes und der Kantone zur Zusammenarbeit mit den Partnerorganisationen des Bevölkerungsschutzes gemäss Artikel 3 BZG sowie die Massnahmen der Gemeinden zur Schadenbegrenzung und -bewältigung.
+<sup>2</sup> Die Gemeinden unterstützen den Kanton und erfüllen die Aufgaben, die ihnen das Gesetz überträgt.
 
-# 2. Organisation
+<sup>3</sup> Der Kanton berücksichtigt beim Vollzug seiner Aufgaben im Bereich des Zivilschutzes die Bedürfnisse der Gemeinden.
 
-###### Art. 3 Regierungsrat
+###### Art. 3 Aufgaben
 
-<sup>1</sup> Der Regierungsrat übt im Rahmen der Bundesgesetzgebung die Aufsicht über den Vollzug der Zivilschutzmassnahmen aus und erfüllt die ihm durch dieses Gesetz zugewiesenen Aufgaben.
+<sup>1</sup> Dem Zivilschutz obliegen gemäss Bundesrecht insbesondere folgende Aufgaben:
 
-<sup>2</sup> Er ist befugt, mit anderen Kantonen Vereinbarungen auf dem Gebiet des Zivilschutzes abzuschliessen.
+- a. Schutz der Bevölkerung,
+- b. Betreuung der schutzsuchenden Personen,
+- c. Schutz von Kulturgütern,
+- d. Unterstützung der Führungsorgane und der anderen Partnerorganisationen,
+- e. Instandstellungsarbeiten,
+- f. Einsätze zu Gunsten der Gemeinschaft.
 
-###### Art. 4 Departement
+<sup>2</sup> Der Regierungsrat kann dem Zivilschutz nach Anhörung der Gemeinden weitere Aufgaben übertragen.
 
-<sup>1</sup> Das für den Zivilschutz zuständige Departement leitet den Vollzug der Zivilschutzgesetzgebung und erfüllt die ihm durch dieses Gesetz zugewiesenen Aufgaben.
+# 2. Zivilschutzorganisation
 
-###### Art. 5 Fachstelle für Zivilschutz
+###### Art. 4 Ausgestaltung und Führung
 
-<sup>1</sup> Die Fachstelle für Zivilschutz ist für alle dem Kanton gemäss der Zivilschutzgesetzgebung zufallenden Aufgaben zuständig, soweit diese nicht einer anderen Instanz übertragen sind.
+<sup>1</sup> Es besteht eine kantonale Zivilschutzorganisation. Sie wird von einem Kommandanten geführt. Ihm obliegen insbesondere folgende weitere Aufgaben:
 
-###### Art. 6 Gemeinden
+- a. Beratung in allen Zivilschutzbelangen,
+- b. Planung und Vollzug der Zivilschutzmassnahmen,
+- c. Ausbildung,
+- d. Zusammenarbeit mit den anderen Partnerorganisationen.
 
-<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Vorbereitung und Durchführung von Massnahmen gemäss der eidgenössischen und kantonalen Zivilschutzgesetzgebung und erfüllen die ihnen durch diese gesetzlichen Grundlagen übertragenen Aufgaben.
+<sup>2</sup> Das zuständige Departement ernennt den Zivilschutzkommandanten und die weiteren Offiziere.
 
-<sup>2</sup> Die Gemeinden und die kantonalen Zivilschutzinstanzen geben einander kostenlos die Kontrollunterlagen weiter, die für die Erfüllung ihrer Aufgaben gemäss dem BZG und diesem Gesetz dienlich sein können. Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
+###### Art. 5 Aufnahme, Einteilung
 
-# 3. Zivilschutzorganisation
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde entscheidet über die Aufnahme und Einteilung der Schutzdienstpflichtigen in die Zivilschutzorganisation.
 
-###### Art. 7 Grundsatz
+<sup>2</sup> Sie kann Pflichtige in die Personalreserve einteilen, wenn der Bestand gemäss den Vorgaben des Kantons erreicht ist.
 
-<sup>1</sup> Der Kanton betreibt unter Mitberücksichtigung der Bedürfnisse der Gemeinden die kantonale Zivilschutzorganisation.
+###### Art. 6 Ausbildung
 
-###### Art. 8 Gliederung
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde legt das Programm und den Inhalt der Ausbildung fest.
 
-<sup>1</sup> Die Zivilschutzorganisation gliedert sich unter der Leitung des kantonalen Zivilschutzkommandos wie folgt:
+<sup>2</sup> Der Regierungsrat regelt die Dauer der Ausbildung nach den Vorgaben des Bundesrechts.
 
-- 1. Stab,
-- 2. Zivilschutzpolizei,
-- 3. Führungsunterstützung,
-- 4. Pikettformationen,
-- 5. logistische Unterstützung,
-- 6. Kulturgüterschutz,
-- 7. Betreuung,
-- 8. Reserve.
+<sup>3</sup> Er kann mit anderen Kantonen Vereinbarungen über die gemeinsame Durchführung der Ausbildung treffen.
 
-<sup>2</sup> In den Regionen werden mobil einsetzbare Pikettformationen stationiert. Der Regierungsrat regelt den Einsatz dieser Pikettformationen.
+###### Art. 7 Aufgebot
 
-###### Art. 9 Ausbildung
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde erlässt die Aufgebote für die Ausbildung nach den Vorgaben des Bundesrechts.
 
-<sup>1</sup> Der Kanton ist zuständig für die Ausbildung der Schutzdienstpflichtigen der Zivilschutzorganisation.
+<sup>2</sup> Für Einsätze zu Gunsten der Gemeinschaft und für Instandstellungsarbeiten bietet das zuständige Departement auf.
 
-<sup>2</sup> Er kann die dafür nötigen Ausbildungsplätze und Infrastrukturen alleine oder gemeinsam mit anderen Kantonen und Partnerorganisationen betreiben.
+<sup>3</sup> Die Zuständigkeit für den Erlass von Aufgeboten bei Katastrophen und Notlagen regelt der Regierungsrat.
 
-###### Art. 10 Material
+###### Art. 8 Ärztliche Beurteilung der Dienstfähigkeit
 
-<sup>1</sup> Der Kanton beschafft, unterhält und ersetzt das für die Zivilschutzorganisation erforderliche Zivilschutzmaterial.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde bestimmt für die Beurteilung der Dienstfähigkeit der Schutzdienstpflichtigen einen oder mehrere Vertrauensärzte. Die Entschädigung richtet sich nach den Ansätzen der Militärversicherung.
 
-<sup>2</sup> Die Zuteilung des Zivilschutzmaterials an die Zivilschutzorganisation erfolgt durch das kantonale Zivilschutzkommando.
+###### Art. 9 Kontrollführung
 
-###### Art. 11 Material- und Einsatzlokale
+<sup>1</sup> Die für die Kontrollführung zuständigen Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben zivilschutzrelevante Daten bearbeiten.
 
-<sup>1</sup> Stehen unter Berücksichtigung des Bundesgesetzes nicht den Vorschriften entsprechende Material- und Einsatzlokale zur Verfügung, hat der Kanton solche Anlagen zu erstellen und zu betreiben.
+<sup>2</sup> Die Gemeinden stellen die für die Kontrollführung erforderlichen Daten dem Kanton kostenlos zur Verfügung. Die Bekanntgabe kann auch im elektronischen Abrufverfahren erfolgen.
 
-###### Art. 12 Aufgebot
+###### Art. 10 Ausrüstung
 
-<sup>1</sup> Der Regierungsrat regelt das Aufgebot zur Ausbildung sowie das Aufgebot für Einsätze gemäss den Artikeln 27 und 38 BZG.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde beschafft, unterhält, ersetzt und lagert die für die Bewältigung von Katastrophen und Notlagen erforderliche Ausrüstung.
 
-###### Art. 13 Einsatz
+<sup>2</sup> Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die gemeinsame Beschaffung und Bewirtschaftung der Ausrüstung treffen.
 
-<sup>1</sup> Sämtliche Einsätze der Zivilschutzorganisation unterstehen dem kantonalen Zivilschutzkommando.
+# 3. Schutzbauten
 
-<sup>2</sup> Werden Pikettzüge eingesetzt, so kann der Stabschef des kantonalen Führungsstabes den Abbruch dieses Einsatzes anordnen, wenn dies aus über örtlichen Gründen erforderlich ist.
+###### Art. 11 Schutzräume
 
-<sup>3</sup> Das zuständige Departement kann die Zivilschutzorganisation für Einsätze zu Gunsten der Gemeinschaft aufbieten. Die Einzelheiten regelt der Regierungsrat.
+<sup>1</sup> Das zuständige Departement steuert nach den Vorgaben des Bundes den Schutzraumbau und legt die Ersatzbeiträge fest. Der weitere Vollzug der Aufgaben im Schutzraumbau erfolgt durch die zuständige Behörde.
 
-# 4. Schutzbauten, Ersatzbeiträge
+<sup>2</sup> Die Gemeinden sorgen im Falle von zu wenigen Schutzräumen auf ihrem Gebiet dafür, dass öffentliche Schutzräume erstellt werden.
 
-###### Art. 14 Schutzräume
+<sup>3</sup> Sie stellen die für die Planung erforderlichen Daten dem Kanton kostenlos zur Verfügung. Die Bekanntgabe kann auch im elektronischen Abrufverfahren erfolgen.
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Gesetzgebung über die Erstellung, die Ausrüstung und den Unterhalt von Schutzräumen.
+###### Art. 12 Schutzanlagen usw.
 
-<sup>2</sup> Zur Gewährleistung eines ausgewogenen Schutzplatzangebotes steuert das zuständige Departement nach den Vorgaben des Bundes den Schutzraumbau. Es legt fest, in welchen Gebieten Schutzräume zu erstellen oder Ersatzbeiträge zu leisten sind.
+<sup>1</sup> Der Regierungsrat legt nach den Vorgaben des Bundes den Bedarf an Schutzanlagen und deren Nutzung sowie die erforderlichen baulichen Massnahmen zum Schutze der Kulturgüter fest.
 
-<sup>3</sup> Der Regierungsrat legt die Höhe der Ersatzbeiträge fest. Er bestimmt über deren Verwendung zu Gunsten kantonaler Zivilschutzmassnahmen, soweit sie nicht für die Finanzierung öffentlicher Schutzräume benötigt werden (Art. 16).
+<sup>2</sup> Den Gemeinden obliegen die Erstellung, der Unterhalt und die Sicherstellung der Betriebsbereitschaft der Schutzanlagen.
 
-###### Art. 15 \* Verfahren
+<sup>3</sup> Bei Kommandoposten der kantonalen Führungsorganisation, geschützten Spitälern und geschützten Sanitätsstellen sowie baulichen Massnahmen zum Schutze der Kulturgüter fallen diese Aufgaben in die Zuständigkeit des Kantons bzw. der Spitalträgerschaft.
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48 BZG in Koordination mit dem Baubewilligungsverfahren über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen.
+# 4. Finanzierung
 
-###### Art. 16 Bau öffentlicher Schutzräume
+###### Art. 13 Kostentragung
 
-<sup>1</sup> Der Bau erforderlicher öffentlicher Schutzräume ist Sache der Gemeinden.
+<sup>1</sup> Der Kanton und die Gemeinden tragen die Kosten des Zivilschutzes je zur Hälfte, soweit das Gesetz nichts anderes vorsieht.
 
-<sup>2</sup> Die Ersatzbeiträge gemäss Artikel 14 dienen in erster Linie der Finanzierung öffentlicher Schutzräume.
+<sup>2</sup> Die Gemeinden werden zu den vom Kanton geplanten Ausgaben vorgängig angehört. Die Rechnungsstellung für die Kosten erfolgt durch den Kanton.
 
-###### Art. 17 Kommunale Schutzanlagen
+<sup>3</sup> Massgebend für die Aufteilung der Kosten auf die Gemeinden ist der amtlich veröffentlichte aktuellste Stand der mittleren Wohnbevölkerung.
 
-<sup>1</sup> Die Schutzanlagen stehen im Eigentum der Gemeinden. Diese sind zuständig für den Vollzug der Gesetzgebung über die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung von Kommandoposten, Bereitstellungsanlagen und geschützten Sanitätsstellen.
+###### Art. 14 Einsätze
 
-<sup>2</sup> Die Gemeinden haben ihre Schutzanlagen derart in Stand zu halten und auszurüsten, dass die Schutzanlagen für die Formationen zeitgerecht zur Verfügung stehen.
+<sup>1</sup> Für Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft können die Kosten durch den Kanton dem Veranstalter bzw. Nutzniesser ganz oder teilweise auferlegt werden. Der Regierungsrat regelt die weiteren Einzelheiten zu diesen Einsätzen, insbesondere die Voraussetzungen für die Kostenauferlegung und deren Umfang.
 
-###### Art. 18 Benützung der kommunalen Schutzanlagen der Gemeinden
+###### Art. 15 Verwaltungsaufwand
 
-<sup>1</sup> Das kantonale Zivilschutzkommando regelt die Benützung der kommunalen Schutzanlagen in einer Vereinbarung.
+<sup>1</sup> Für Mahnungen, Inspektionen, Nachkontrollen oder anderweitige Aufwendungen, die ihren Grund in einem nicht ordnungsgemässen Verhalten haben, können von der zuständigen kantonalen Verwaltungsbehörde Gebühren erhoben werden. Der Regierungsrat bestimmt die Tarife.
 
-<sup>2</sup> Der Kanton gilt die Aufwendungen der Gemeinden mit dem entsprechenden Sockelbeitrag des Bundes ab.
+<sup>2</sup> Bei Verwaltungsentscheiden richtet sich die Kostentragung nach dem Verwaltungsrechtspflegegesetz und der gestützt darauf erlassenen Kostenverordnung.
 
-###### Art. 19 Geschütztes Spital
+<sup>3</sup> Wer persönliches Material oder Korpsmaterial entwendet, zerstört oder verliert, ist zu dessen Ersatz verpflichtet.
 
-<sup>1</sup> Die Erstellung, die Ausrüstung und die Erneuerung eines geschützten Spitals obliegen dem Kanton; der Landrat ist ermächtigt, die für die Erstellung und die Erneuerung dieses Baues erforderlichen Mittel zu bewilligen.
+# 5. Rechtspflege, Ausführungsrecht
 
-<sup>2</sup> Der Unterhalt des geschützten Spitals obliegt dem Kantonsspital; das kantonale Zivilschutzkommando unterstützt das Kantonsspital bei der Erfüllung dieser Aufgabe.
+###### Art. 16 Dienstpflicht
 
-# 5. Finanzielle Bestimmungen
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit der Dienstpflicht kann vorbehältlich der Bestimmungen des BZG innert zehn Tagen nach Mitteilung schriftlich Einsprache erhoben werden.
 
-###### Art. 20 Kostentragung durch den Kanton und die Ortsgemeinden
+<sup>2</sup> Die Einspracheentscheide sind mittels Verwaltungsbeschwerde innert zehn Tagen beim zuständigen Departement und anschliessend nach den Bestimmungen des Bundesrechts beim Bundesverwaltungsgericht anfechtbar.
 
-<sup>1</sup> Der Kanton und die Ortsgemeinden tragen die Kosten des Zivilschutzes je zur Hälfte. Der Kanton führt die Rechnung des Zivilschutzes.
+###### Art. 17 Schutzbauten
 
-<sup>2</sup> Die Beiträge werden den Ortsgemeinden aufgrund der Einwohnerzahlen in Rechnung gestellt. Massgebend ist die aktuelle kantonale Einwohnerstatistik.
+<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide im Zusammenhang mit der Erstellung von Schutzbauten, die in Koordination mit dem Baubewilligungsverfahren ergangen sind, richtet sich nach den Bestimmungen des Raumentwicklungs- und Baugesetzes.
 
-<sup>3</sup> Die Ortsgemeinden haben dem Kanton für diese Beiträge Akontozahlungen zu leisten. Die Akontozahlungen sind jeweils auf die Jahresmitte und auf das Jahresende hin gestützt auf die bisherigen Aufwendungen des Kantons zu berechnen. Die Schlussabrechnung vom 31. Dezember erfolgt im Frühsommer des folgenden Jahres.
+<sup>2</sup> Gegen Entscheide im Zusammenhang mit der Ersatzabgabe und den Unterhaltspflichten bei Schutzbauten kann innert 30 Tagen nach Mitteilung schriftlich Einsprache erhoben werden. Die Einspracheentscheide sind mittels Verwaltungsbeschwerde beim zuständigen Departement anfechtbar.
 
-###### Art. 21 Hauseigentümerinnen und Hauseigentümer
+<sup>3</sup> Die Beschwerdeentscheide gemäss den Absätzen 1 und 2 sind nach den Bestimmungen des Bundesrechts beim Bundesverwaltungsgericht anfechtbar.
 
-<sup>1</sup> Die Hauseigentümerinnen und Haueigentümer tragen die Kosten für den Bau von Schutzräumen, die sich aus der Baupflicht gemäss Artikel 46 BZG ergeben oder leisten Ersatzbeiträge. An die Erstellung, Erneuerung und Ausrüstung von Pflichtschutzbauten und an die Schutzbauten für Gemeindeführungsstäbe werden keine Beiträge ausgerichtet.
+###### Art. 18 Schadenersatz und Rückgriffsforderungen
 
-# 6. Rechtsschutz und Strafbestimmungen
+<sup>1</sup> Das zuständige Departement entscheidet über Schadenersatzansprüche und Rückgriffsforderungen im Sinne von Artikel 67 Absatz 1 BZG.
 
-###### Art. 22 \* Rechtsschutz
+###### Art. 19 Verfahren
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich unter Vorbehalt des nachfolgenden Absatzes nach dem Verwaltungsrechtspflegegesetz[^1].
+<sup>1</sup> Unter Vorbehalt der Bestimmungen in den Artikeln 16 ff. richtet sich das Verfahren in der Rechtspflege nach dem Verwaltungsrechtspflegegesetz.
 
-<sup>2</sup> Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^2].
+###### Art. 20 Ausführungsbestimmungen
 
-###### Art. 23 Vermögensrechtliche Ansprüche
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen, insbesondere legt er die Zuständigkeiten fest, sofern das Gesetz nicht selber eine Stelle ausdrücklich für zuständig erklärt.
 
-<sup>1</sup> Die Zuständigkeit für die Beurteilung von Ansprüchen bei entstandenen Schäden, die während kantonaler oder kommunaler Schutzdienstleistungen entstanden sind, richtet sich nach dem Staatshaftungsgesetz[^3].
+# 6. Strafen, Massnahmen
 
-###### Art. 24 Strafbestimmungen
+###### Art. 21 Widerhandlungen
 
-<sup>1</sup> Die Strafverfolgung von Widerhandlungen gegen Vorschriften des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz richtet sich nach den Artikeln 68 und 69 BZG.
+<sup>1</sup> Die Strafbarkeit von Widerhandlungen gegen die gesetzlichen Bestimmungen im Bereich des Zivilschutzes richtet sich nach den Artikeln 68 ff. BZG.
 
-<sup>2</sup> In leichten Fällen oder bei Fahrlässigkeit kann auf die Einleitung eines Strafverfahrens verzichtet werden; die Fachstelle für Zivilschutz kann die betreffende Person verwarnen.
+###### Art. 22 Störung von Diensten
 
-# 7. Übergangs- und Schlussbestimmungen
+<sup>1</sup> Bei schwerwiegender Störung der Dienstleistung können Schutzdienstpflichtige vom zuständigen Offizier der Zivilschutzformation weggewiesen werden.
 
-###### Art. 25 Verwendung der Ersatzbeiträge für Schutzräume
+<sup>2</sup> Weggewiesene Schutzdienstpflichtige werden zur Nachholung der Dienstleistung aufgeboten.
 
-<sup>1</sup> Die bis zum Inkrafttreten dieses Gesetzes geleisteten Ersatzbeiträge für Schutzräume bleiben im Eigentum jener Gemeinden, in denen sie geleistet wurden.
-
-<sup>2</sup> In Gemeinden, bei denen der Schutzplatzbedarf gedeckt ist, können die verbleibenden Ersatzbeiträge gemäss den Weisungen des zuständigen Departements für weitere Zivilschutzmassnahmen verwendet werden.
-
-###### Art. 26 Zivilschutzmaterial
-
-<sup>1</sup> Das mobile standardisierte Zivilschutzmaterial geht auf den 1. Januar 2005 entschädigungslos ins Eigentum des Kantons über.
-
-<sup>2</sup> Das Anlage bezogene Material der kommunalen Schutzanlagen bleibt im Eigentum der Gemeinden.
-
-<sup>3</sup> Speziell von den Gemeinden angeschafftes Zivilschutzmaterial wird der Zivilschutzorganisation kostenlos zur Verfügung gestellt.
-
-###### Art. 27 Vollzug
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-
-###### Art. 28 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das kantonale Einführungsgesetz vom 5. Mai 1996 zur Zivilschutzgesetzgebung des Bundes.
-
-###### Art. 29 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf den 1. Januar 2005 in Kraft.
-
-SBE IX/2
+SBE 2013 23
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 02.05.2004 | 01.01.2005 | Erlass | Erstfassung | SBE IX/2 |
-| 02.05.2010 | 01.07.2011 | Art. 15 | totalrevidiert | SBE XI/5 379 |
-| 02.05.2010 | 01.07.2011 | Art. 22 | totalrevidiert | SBE XI/5 379 |
+| 05.05.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 02.05.2004 | 01.01.2005 | Erstfassung | SBE IX/2 |
-| Art. 15 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 379 |
-| Art. 22 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 379 |
-
-[^1]: GS III G/1
-[^2]: GS VII B/1/1
-[^3]: GS II F/2
+| Erlass | 05.05.2013 | 01.01.2014 | Erstfassung | SBE 2013 23 |
