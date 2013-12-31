@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30041/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/30042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
@@ -595,6 +595,7 @@ exploitations agricoles doivent être mis en œuvre conformément aux
 principes fixés à l’article 42.
 SECTION 7
 Tâches particulières d’exécution de la LAgr (art. 178 LAgr)
+
 A. Formes d’exploitation et de communautés (art. 29a, 29b, 30 et 30a
 OTerm)
 Art. 39
@@ -604,10 +605,8 @@ Procédure de reconnaissance
 1 Le Service est chargé de la reconnaissance des formes d’exploitation et de
 
 communautés.
-Les demandes sont adressées au Service, accompagnées de tous les
+2 Les demandes sont adressées au Service, accompagnées de tous les
 documents requis. Elles doivent être motivées.
-2
-
 Art. 40
 
 Vérification de la reconnaissance
@@ -798,52 +797,53 @@ Art. 52
 
 Prêt minimal et maximal
 
-1 Il n’est pas accordé de prêts inférieurs à 20 000 francs.
+1 Il n’est pas accordé de prêts inférieurs à 40 000 francs.
+1bis Le montant des prêts ne peut dépasser par projet 40 % de
+l’investissement total, après déduction des éventuelles autres aides
+publiques. Ce taux peut atteindre 50 % au plus pour les projets
+communautaires et 70 % au plus pour les projets réalisés en région de
+montagne.
 2 La somme maximale des prêts, y compris le solde des prêts non encore
 entièrement remboursés, est fixée à 500 000 francs. Le Conseil d’Etat peut
 décider des exceptions.
 
 Art. 53
-
 Autres conditions (art. 18 et 19 LAgri)
-
 1 Lors de l’octroi de prêts, les exigences relatives à la protection de la
-
 nature et du paysage, de l’environnement et des animaux ainsi qu’à
-l’aménagement du territoire et à une production respectueuse de la nature
-sont prises en compte.
-2 En outre, le prêt est refusé si des engagements ont été conclus ou des
-mesures exécutées avant qu’une décision formelle n’ait été rendue.
 16
 
 Agriculture – R
 
-Art. 54
-
 910.11
+
+l’aménagement du territoire et à une production respectueuse de la nature
+sont prises en compte.
+2 En outre, le prêt est refusé si des engagements ont été conclus ou des
+mesures exécutées avant qu’une décision formelle n’ait été rendue.
+Art. 54
 
 Fixation du taux d’intérêt (art. 16 et 19 al. 2 LAgri)
 
-1 En principe, les prêts sont accordés sans intérêt.
-2 Un intérêt réduit est toutefois perçu pour :
+1 Les prêts sont accordés avec un intérêt réduit compris entre un minimum
+
+de 1 % et un maximum de 3 %.
+
+2 Un intérêt réduit supérieur au minimum fixé à l’alinéa 1 est perçu pour :
 
 a) l’achat de terres complémentaires,
 b) la réalisation d’installations et d’infrastructures, ou
 c) la réalisation de projets de construction ou de rénovation
 d’infrastructures de mise en valeur, d’écoulement et de
 commercialisation des produits agricoles.
-3 Le taux d’intérêt est de 1 % au moins et ne peut excéder 3 %.
+3…
 
 Art. 55
-
 Garanties et rang des garanties (art. 22 LAgri)
-
 1 Les prêts sont, si possible, consentis contre des garanties réelles. D’autres
-
 formes de garanties peuvent être liées à l’allocation du prêt, notamment :
 a) la production d’une police d’assurance,
 b) un cautionnement, ou
-
 c) un engagement solidaire.
 2 Le Service peut accepter que les garanties de l’Etat soient placées à un
 rang inférieur à celui d’autres créances.
@@ -854,7 +854,7 @@ Procédure (art. 22 LAgri)
 1 Les demandes de prêt doivent être adressées au Service.
 2 Dans le dispositif de la décision, l’autorité compétente fixe en particulier :
 
-a) le montant du prêt ;
+a) le montant du prêt et le taux d’intérêt auquel il est soumis ;
 b) la nature des garanties ;
 c) les modalités d’amortissement ;
 d) d’éventuelles autres conditions et charges, en particulier un éventuel
@@ -862,16 +862,15 @@ remboursement anticipé ;
 e) les modalités de versement du prêt.
 3 Si des hypothèques doivent être établies, la décision sert d’attestation pour
 la constitution de l’hypothèque au registre foncier, conformément à l’article
-70 de la loi du 10 février 2012 d’application du code civil suisse pour le
-canton de Fribourg
-4 Si le prêt est octroyé moyennant le versement d’un intérêt réduit,
-l’autorité compétente fixe, en outre, ce taux d’intérêt.
-
 17
 
 Agriculture – R
 
 910.11
+
+70 de la loi du 10 février 2012 d’application du code civil suisse pour le
+canton de Fribourg
+4…
 
 Art. 57
 Décision
@@ -909,14 +908,13 @@ en œuvre dans les domaines suivants :
 a) les aides à la promotion des produits agricoles ;
 b) les contributions de soutien ;
 c) les manifestations événementielles ;
-d) les études et travaux préparatoires.
-
 18
 
 Agriculture – R
 
 910.11
 
+d) les études et travaux préparatoires.
 Art. 61
 b) Aides à la promotion des produits agricoles
 1 Le développement de la promotion des produits agricoles peut se
@@ -952,20 +950,26 @@ d) des initiatives destinées à améliorer la qualité des produits ;
 e) des projets ponctuels de recherche en relation avec la promotion des
 produits agricoles.
 Art. 63
+
 d) Manifestations événementielles
-1 Les manifestations événementielles sont destinées à faire connaître le
+
+Les manifestations événementielles sont destinées à faire connaître le
 canton pour ses qualités dans le domaine des produits agricoles, en
 particulier au-delà de ses frontières, et de renforcer son image. De même,
 elles doivent contribuer à engendrer un dynamisme local dans le but de
 motiver les acteurs du monde agricole à améliorer leurs produits et leur
 promotion.
-2 Elles consistent notamment en l’organisation de foires, de concours ou de
-salons destinés à promouvoir les produits agricoles.
+1
+
 19
 
 Agriculture – R
 
 910.11
+
+2 Elles consistent notamment en l’organisation de foires, de concours ou de
+
+salons destinés à promouvoir les produits agricoles.
 
 Art. 64
 e) Etudes et travaux préparatoires
@@ -994,12 +998,10 @@ Modalités procédurales
 a) Demande
 
 1 La demande est adressée au Service.
-
-Elle est accompagnée d’un dossier complet justifiant les mesures de
+2 Elle est accompagnée d’un dossier complet justifiant les mesures de
 promotion requises.
 3 En principe, elle doit être déposée au plus tard à la fin de l’année, pour
 l’année suivante.
-2
 
 Art. 68
 
@@ -1014,13 +1016,13 @@ d) le montant total de l’aide requise ;
 e) le budget global du projet ;
 f) le financement du projet et l’apport personnel du requérant ou de la
 requérante.
-2 Les objectifs du projet doivent être précisés de la manière suivante :
-
 20
 
 Agriculture – R
 
 910.11
+
+2 Les objectifs du projet doivent être précisés de la manière suivante :
 
 a) pour les produits agricoles à ambitions commerciales, par une stratégie
 de marketing ;
@@ -1365,6 +1367,14 @@ suivant : Etat de Fribourg, Service de l’agriculture.
 structures et de mesures d’accompagnement social qui sont pendantes lors
 de l’entrée en vigueur du présent règlement sont soumises au nouveau
 droit.
+Art. 92a c) Prêts octroyés par le Fonds rural
+prêts octroyés par le Fonds rural avant l’entrée en vigueur de la
+modification du 11 novembre 2013 du présent règlement sont soumis à
+l’ancien droit jusqu’au terme du projet.
+2 Les demandes de prêts pendantes lors de l’entrée en vigueur de cette
+modification sont soumises au nouveau droit.
+1 Les
+
 Art. 93
 
 Abrogations
@@ -1374,12 +1384,6 @@ a) l’arrêté du 3 mai 1994 d’exécution des législations fédérale et can
 instituant des mesures de politique agricole (RSF 910.21) ;
 b) le règlement du 28 septembre 2004 d’exécution de la loi instituant des
 préposés locaux de l’agriculture (RSF 910.31) ;
-c) l’arrêté du 7 juillet 1998 relatif au prix à l’innovation agricole (RSF
-910.44) ;
-d) l’arrêté du 20 septembre 1993 d’application de la législation fédérale
-sur la viticulture et l’importation de vin (RSF 912.4.11) ;
-e) le règlement du 15 septembre 1997 sur les appellations d’origine
-contrôlées des vins fribourgeois (règlement AOC) (RSF 912.4.12) ;
 
 27
 
@@ -1387,6 +1391,12 @@ Agriculture – R
 
 910.11
 
+c) l’arrêté du 7 juillet 1998 relatif au prix à l’innovation agricole (RSF
+910.44) ;
+d) l’arrêté du 20 septembre 1993 d’application de la législation fédérale
+sur la viticulture et l’importation de vin (RSF 912.4.11) ;
+e) le règlement du 15 septembre 1997 sur les appellations d’origine
+contrôlées des vins fribourgeois (règlement AOC) (RSF 912.4.12) ;
 f) l’arrêté du 12 juin 2001 instituant des mesures de lutte contre le feu
 bactérien (RSF 912.5.15) ;
 g) l’arrêté du 1er mars 1988 concernant la prévention des dégâts causés par
@@ -1418,6 +1428,13 @@ L’ordonnance du 9 juillet 2002 désignant les unités administratives des
 Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
 modifiée comme il suit :
 …
+
+28
+
+Agriculture – R
+
+910.11
+
 Art. 96
 c) Mensuration officielle
 Le règlement du 22 mars 2005 sur la mensuration officielle (RMO) (RSF
@@ -1427,12 +1444,6 @@ Art. 97
 d) Subventions
 Le règlement du 22 août 2000 sur les subventions (RSub) (RSF 616.11) est
 modifié comme il suit :
-28
-
-Agriculture – R
-
-910.11
-
 …
 Art. 98
 e) Aménagement du territoire et constructions
@@ -1453,14 +1464,27 @@ L’ordonnance du 2 juillet 2002 sur les études d’impact sur l’environnemen
 et les procédures décisives (OEIEP) (RSF 810.15) est modifiée comme il
 suit :
 …
-Art. 101 h) Protection des sols
+Art. 101
+
+h) Protection des sols
+
 L’ordonnance du 20 août 2002 sur la protection des sols (RSF 811.11) est
 modifiée comme il suit :
 …
-Art. 102 i) Entreposage des engrais de ferme
+Art. 102
+
+i) Entreposage des engrais de ferme
+
 L’arrêté du 20 janvier 1998 relatif à l’entreposage des engrais de ferme
 (RSF 812.19) est modifié comme il suit :
 …
+
+29
+
+Agriculture – R
+
+910.11
+
 Art. 103 j) Améliorations foncières
 Le règlement du 11 août 1992 d’exécution de la loi sur les améliorations
 foncières (RSF 917.11) est modifié comme il suit :
@@ -1469,12 +1493,6 @@ Art. 104 k) Subventions en faveur d’améliorations foncières
 L’arrêté du 19 décembre 1995 concernant les subventions cantonales en
 faveur d’améliorations foncières (RSF 917.16) est modifié comme il suit :
 …
-29
-
-Agriculture – R
-
-910.11
-
 Art. 105 Adaptations terminologiques dans des lois
 Les organes chargés des publications officielles procèdent, conformément à
 l’article 24 de la loi du 16 octobre 2001 sur la publication des actes
