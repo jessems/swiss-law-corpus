@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/73306/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/73308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -1100,8 +1100,10 @@ nen Vertrag mit einem anerkannten Versicherer ab, soweit die Versicherung nicht 
 unterliegt.
 2 Es kann Zusatzversicherungen abschliessen oder anbieten.
 3
-An die Kosten aus dem obligatorischen Versicherungsschutz haben die Mitarbeiterinnen und Mitarbeiter 3 ‰ vom AHV-pflichtigen
-Lohn zu entrichten.
+Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
+für die Nichtberufsunfallversicherung gemäss dem jeweils tiefsten
+12)
+Ansatz der eingesetzten Versicherer.
 4 Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
 
 6. Abschnitt:
@@ -1123,7 +1125,7 @@ Arbeitgebers an der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folge
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2014
 
 23
 
@@ -1229,7 +1231,7 @@ zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 25
 
@@ -1253,22 +1255,24 @@ am 1. November 2005 (Amtsblatt 2005, S. 1259).
 1. November 2005 (Amtsblatt 2005, S. 1259).
 4) Aufgehoben durch RRB vom 27. September 2005, in Kraft getreten
 am 1. November 2005 (Amtsblatt 2005, S. 1259).
-5) Fassung gemäss RRB vom 28. November 2006, in Kraft getreten
-am 1. Januar 2007 (Amtsblatt 2006, S. 1641).
+5) Fassung gemäss RRB vom 28. November 2006, in Kraft getreten am
+1. Januar 2007 (Amtsblatt 2006, S. 1641).
 6) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am
 1. Januar 2007 (Amtsblatt 2006, S. 1687).
 7) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1771).
-8) Fassung gemäss RRB vom 31. August 2010, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 1755).
-9) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 1755).
-10) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 1755). Für Urlaube gemäss § 39a
-werden die bisherigen Dienstjahre angerechnet. Ein Bezug im ersten
-Jahr nach Inkrafttreten kann nicht garantiert werden.
-11) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
-August 2012 (Amtsblatt 2012, S. 775).
+8) Fassung gemäss RRB vom 31. August 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1755).
+9) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1755).
+10) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1755). Für Urlaube gemäss §
+39a werden die bisherigen Dienstjahre angerechnet. Ein Bezug im
+ersten Jahr nach Inkrafttreten kann nicht garantiert werden.
+11) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am
+1. August 2012 (Amtsblatt 2012, S. 775).
+12) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1799).
 
 26
 
