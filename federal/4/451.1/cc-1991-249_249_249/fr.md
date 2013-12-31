@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20110301-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451.1
 
 (OPN)
-du 16 janvier 1991 (Etat le 1er mars 2011)
+du 16 janvier 1991 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -95,8 +95,11 @@ Art. 314
 10
 
 11
+
 12
+
 13
+
 14
 
 2
@@ -105,21 +108,24 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1
 (RO 1996 225).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+cette mod. dans tout le texte.
 La désignation de l’ensemble des unités administratives concernées a été adaptée en
 application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles
-(RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Abrogé par le ch. I de l’O du 18 déc. 1995 (RO 1996 225).
+(RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Abrogé par le ch. I de l’O du 18 déc. 1995, avec effet au 1er fév. 1996 (RO 1996 225).
+
+Protection de la nature et du paysage. O
 
 451.1
-
-Ordonnance
 
 Section 2
 Soutien accordé par la Confédération à la protection de la nature, à la
@@ -219,8 +225,7 @@ aux objectifs à atteindre;
 
 b.
 
-aux mesures probablement nécessaires pour atteindre les objectifs et leur
-réalisation;
+aux mesures probablement nécessaires pour atteindre les objectifs et leur réalisation;
 
 c.
 
@@ -285,11 +290,11 @@ Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la p
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
 
-451.1
-
-Ordonnance
+Protection de la nature et du paysage. O
 
 Art. 620
+
+451.1
 
 Frais subventionnables
 
@@ -303,13 +308,11 @@ Dispositions accessoires
 ges et conditions suivantes:
 a.
 
-l’objet est mis sous protection de façon permanente ou pour une période
-déterminée;
+l’objet est mis sous protection de façon permanente ou pour une période déterminée;
 
 b.
 
-l’objet est conservé dans un état conforme au but de la subvention; toute
-modification de cet état exige l’approbation de l’OFEV, de l’OFC ou de
+l’objet est conservé dans un état conforme au but de la subvention; toute modification de cet état exige l’approbation de l’OFEV, de l’OFC ou de
 l’OFROU;
 
 c.
@@ -359,7 +362,7 @@ financière et de la répartition des tâches entre la Confédération et les ca
 depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
-Abrogée par le ch. I de l’O du 18 déc. 1995 (RO 1996 225).
+Abrogée par le ch. I de l’O du 18 déc. 1995, avec effet au 1er fév. 1996 (RO 1996 225).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
@@ -442,11 +445,11 @@ Introduit par le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréqua
 de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis
 le 1er janv. 2008 (RO 2007 5823).
 
-451.1
-
-Ordonnance
+Protection de la nature et du paysage. O
 
 Art. 1131
+
+451.1
 
 Exécution imparfaite
 
@@ -497,8 +500,7 @@ la protection du paysage ou à la conservation des monuments historiques;
 
 b.
 
-des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des
-monuments historiques.35
+des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.35
 
 Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -584,27 +586,25 @@ l’élaboration de données scientifiques de base.
 
 a.
 
-de la liste des milieux naturels dignes de protection figurant à l’annexe 1,
-caractérisés notamment par des espèces indicatrices;
+de la liste des milieux naturels dignes de protection figurant à l’annexe 1, caractérisés notamment par des espèces indicatrices;
 
 b.
 
 des espèces de la flore et de la faune protégées en vertu de l’art. 20;
 
-Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I
-1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le domaine de
-l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
+Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le
+ch. I 1 de l’O du 2 fév. 2011 (Développement des conventions-programmes dans le
+domaine de l’environnement), en vigueur depuis le 1er mars 2011 (RO 2011 649).
 Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
 
-451.1
+Protection de la nature et du paysage. O
 
-Ordonnance
+451.1
 
 c.
 
-des poissons et écrevisses menacés, conformément à la législation sur la
-pêche;
+des poissons et écrevisses menacés, conformément à la législation sur la pêche;
 
 d.
 
@@ -659,16 +659,16 @@ d’animer le paysage.
 2 S’agissant
 
 de subventions pour des prestations écologiques particulières dans
-l’agriculture, la définition de la compensation écologique figurant dans l’ordonnance
-du 26 avril 199338 sur les contributions écologiques est applicable.39
+l’agriculture, la définition des contributions à la promotion de la biodiversité figurant
+dans l’ordonnance du 23 octobre 2013 sur les paiements directs38 est applicable.39
 
 38
 39
 
-[RO 1993 1581, 1994 766 1688 annexe 2 ch. 2, 1995 917. RO 1996 1007 art. 41]. Voir
-actuellement l’O du 7 déc. 1998 sur les paiements directs (RS 910.13).
-Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 225).
+RS 910.13
+Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. 3
+de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le
+1er janv. 2014 (RO 2013 4145).
 
 9
 
@@ -754,17 +754,18 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I 1 de l’O du 2 fév. 2011 (Développement des conventionsprogrammes dans le domaine de l’environnement), en vigueur depuis le 1er mars 2011
 (RO 2011 649).
 
-451.1
-
-Ordonnance
+Protection de la nature et du paysage. O
 
 Art. 1943
+
+451.1
 
 Rapport avec les prestations écologiques dans l’agriculture
 
 Il convient de déduire, des indemnités prévues à l’art. 18, les contributions versées
-pour la même prestation écologique fournie sur une surface agricole utile conformément aux art. 40 à 54 de l’ordonnance du 7 décembre 1998 sur les paiements
-directs44 et selon l’ordonnance du 4 avril 2001 sur la qualité écologique45
+pour la même prestation écologique fournie sur une surface agricole utile ou sur la
+surface de l’exploitation agricole conformément aux art. 55 à 62 de l’ordonnance du
+23 octobre 2013 sur les paiements directs44.
 Art. 20
 
 Protection des espèces
@@ -773,7 +774,7 @@ Protection des espèces
 
 vente, vendre, acheter ou détruire, notamment par des atteintes d’ordre technique, les
 plantes sauvages des espèces désignées dans l’annexe 2.
-2 En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse46,
+2 En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse45,
 
 les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est
 interdit:
@@ -802,22 +803,18 @@ défaut, le remplacement adéquat des espèces concernées.
 
 4 Les cantons, après avoir pris l’avis de l’OFEV, règlent la protection appropriée des
 
-espèces végétales et animales mentionnées à l’annexe 4.47
-5 Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24a LPN.48
+espèces végétales et animales mentionnées à l’annexe 4.46
+5 Quiconque contrevient aux al. 1 et 2 est punissable en vertu de l’art. 24a LPN.47
 
 43
-
 44
 45
 46
 47
-48
 
-Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. 3 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 RS 910.13
-RS 910.14
 RS 922.0
 Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
@@ -837,7 +834,7 @@ Réintroduction de plantes et d’animaux
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC), après entente avec les cantons concernés, peut autoriser la
 réintroduction d’espèces, sous-espèces et races autrefois indigènes et ne se trouvant
-plus à l’état sauvage en Suisse, pour autant:49
+plus à l’état sauvage en Suisse, pour autant:48
 a.
 
 qu’il existe un espace vital approprié de grandeur suffisante;
@@ -848,19 +845,18 @@ que les dispositions juridiques nécessaires soient prises pour assurer la prote
 
 c.
 
-qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité des
-espèces et la conservation de leurs particularités génétiques.
+qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité des espèces et la conservation de leurs particularités génétiques.
 
 Section 3a
 Marais et sites marécageux d’une beauté particulière et d’importance
-nationale50
-Art. 21a51
+nationale49
+Art. 21a50
 
 Protection des marais
 
 La désignation des marais d’une beauté particulière et d’importance nationale ainsi
 que leur protection et leur entretien sont régis par les art. 16 à 19.
-Art. 2252
+Art. 2251
 
 Protection des sites marécageux
 
@@ -875,11 +871,12 @@ d’entretien, ainsi que leur financement.
 
 cageux est fonction:
 
+48
+
 49
 50
-51
 
-52
+51
 
 12
 
@@ -896,7 +893,8 @@ c.
 de la qualité de la fourniture des prestations;
 
 Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+coordination et la simplification des procédures de décision, en vigueur depuis le
+1er mars 2000 (RO 2000 703).
 Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 Introduit par le ch. I de l’O du 18 déc. 1995 (RO 1996 225). Nouvelle teneur selon le ch. I
@@ -906,27 +904,27 @@ tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 
-451.1
-
-Ordonnance
+Protection de la nature et du paysage. O
 
 d.
 
-de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.53
+451.1
+
+de la charge assumée par le canton au titre de la protection des sites marécageux et des biotopes.52
 
 3bis Le montant est négocié entre l’OFEV et le canton concerné. Pour le reste, les
 
-art. 4 à 4b, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.54
+art. 4 à 4b, 6 à 11 et 18 et 19 s’appliquent à l’octroi des indemnités.53
 4 Les indemnités globales pour les biotopes d’importance nationale qui sont situés à
 
 l’intérieur de sites marécageux d’une beauté particulière et d’importance nationale
-sont régies par les art. 18 et 19.55
+sont régies par les art. 18 et 19.54
 
 Section 4
 
 Exécution
 
-Art. 2356
+Art. 2355
 
 Organes fédéraux
 
@@ -939,8 +937,7 @@ l’OFEV pour la protection de la nature et du paysage;
 
 b.
 
-l’OFC pour les monuments historiques, l’archéologie et la protection des
-sites construits;
+l’OFC pour les monuments historiques, l’archéologie et la protection des sites construits;
 
 c.
 
@@ -957,13 +954,13 @@ l’OFROU collaborent à l’exécution en vertu de l’art. 3, al. 4, LPN.
 Commission fédérale des monuments historiques (CFMH) sont les commissions
 consultatives compétentes de la Confédération pour les affaires touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.
 
+52
+
 53
 
 54
 
 55
-
-56
 
 Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -975,9 +972,9 @@ Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la p
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
 Mis à jour selon le ch. I de l’O du 18 déc. 1995 (RO 1996 225), le ch. II 1 de l’O du
-2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures
-de décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur
-les publications officielles (RS 170.512.1).
+2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de
+décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les
+publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4937).
 
 13
 
@@ -985,7 +982,7 @@ les publications officielles (RS 170.512.1).
 
 Protection de la nature et du paysage
 
-Art. 2457
+Art. 2456
 
 Organisation de la CFNP et de la CFMH
 
@@ -1001,20 +998,20 @@ CFMH, nommer à la fonction de consultant des personnes qui possèdent des conna
 l’OFC et l’OFROU, dans leurs propres domaines d’activité.
 3 Le règlement interne de la CFNP est soumis à l’approbation du DETEC et celui de
 
-la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).58
+la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).57
 4 L’OFEV et l’OFC se chargent des secrétariats. L’OFEV, l’OFC et l’OFROU les
 
 dédommagent en imputant les frais aux lignes budgétaires correspondantes.
 5 La CFNP et la CFMH font chaque année rapport respectivement au DETEC et au
 
-DFI sur leurs activités.59
+DFI sur leurs activités.58
 Art. 25
 
-Tâches de la CFNP et de la CFMH60
+Tâches de la CFNP et de la CFMH59
 
-1 La CFNP et la CFMH ont notamment les tâches suivantes:61
+1 La CFNP et la CFMH ont notamment les tâches suivantes:60
 
-a.62 elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
+a.61 elles conseillent les départements sur toutes les questions fondamentales touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques;
 b.
 
 elles coopèrent, par leurs conseils, à l’application de la LPN;
@@ -1024,40 +1021,46 @@ c.
 elles coopèrent à l’élaboration et à la mise à jour des inventaires d’objets
 d’importance nationale;
 
-d.63 elles établissent des expertises portant sur des questions de protection de la
-nature, de protection du paysage et de conservation des monuments historiques à l’intention des autorités fédérales et cantonales chargées d’accomplir
-des tâches de la Confédération au sens de l’art. 2 LPN (art. 7 et 8 LPN);
-
+d.62 elles établissent des expertises portant sur des questions de protection de la
+nature, de protection du paysage et de conservation des monuments histori56
 57
+
 58
+
 59
 60
 61
+
 62
-63
 
 14
 
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+
+Protection de la nature et du paysage. O
 
 451.1
 
-Ordonnance
-
-e.64 elles établissent des expertises spéciales (art. 17a LPN) lorsqu’un projet qui
+ques à l’intention des autorités fédérales et cantonales chargées d’accomplir
+des tâches de la Confédération au sens de l’art. 2 LPN (art. 7 et 8 LPN);
+e.63 elles établissent des expertises spéciales (art. 17a LPN) lorsqu’un projet qui
 ne constitue pas une tâche fédérale au sens de l’art. 2 LPN pourrait porter
 préjudice à un objet figurant dans un inventaire de la Confédération au sens
 de l’art. 5 LPN ou ayant une importance particulière sur un autre plan.
@@ -1070,10 +1073,10 @@ a.
 b.
 
 elle entretient une collaboration et des échanges scientifiques avec tous les
-milieux intéressés et encourage les travaux de base pratiques et théoriques.65
+milieux intéressés et encourage les travaux de base pratiques et théoriques.64
 
 3 L’OFC peut charger des membres de la CFMH, des consultants ou des experts
-ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.66
+ayant des connaissances particulières de prodiguer aux cantons des conseils techniques lors de l’exécution de mesures et d’assurer le suivi des projets.65
 
 Art. 26
 
@@ -1083,10 +1086,10 @@ Tâches des cantons
 
 constitution et la loi. Ils désignent à cet effet les services officiels qui seront chargés
 de la protection de la nature, de la protection du paysage et de la conservation des
-monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.67
+monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.66
 2 Dans leurs activités ayant des effets sur l’organisation du territoire (art. 1 de l’O du
 
-2 oct. 198968 sur l’aménagement du territoire), les cantons prennent en considération
+2 oct. 198967 sur l’aménagement du territoire), les cantons prennent en considération
 les mesures pour lesquelles la Confédération alloue des aides financières ou des
 indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les
 plans et prescriptions réglant l’utilisation admissible du sol au sens de la législation
@@ -1098,20 +1101,15 @@ Communication des textes légaux et des décisions
 1 Les cantons communiquent à l’OFEV, à l’OFC ou à l’OFROU leurs actes norma-
 
 tifs concernant la protection de la nature, la protection du paysage et la conservation
-des monuments historiques.69
-2 Les autorités compétentes communiquent à l’OFEV les décisions suivantes:
+des monuments historiques.68
 
-a.
-
+63
 64
 65
 66
 67
 68
-69
 
-exceptions relatives aux dispositions de la protection des espèces (art. 22,
-al. 1 et 3, LPN; art. 20, al. 3);
 Introduite par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225)
 Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
@@ -1131,6 +1129,13 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1
 
 Protection de la nature et du paysage
 
+2 Les autorités compétentes communiquent à l’OFEV les décisions suivantes:
+
+a.
+
+exceptions relatives aux dispositions de la protection des espèces (art. 22,
+al. 1 et 3, LPN; art. 20, al. 3);
+
 b.
 
 suppression de la végétation des rives (art. 22, al. 2 et 3, LPN);
@@ -1144,17 +1149,14 @@ d.
 
 décisions concernant la remise en état (art. 24e LPN);
 
-e.70
-
-décisions concernant les constructions, les installations et les modifications
+e.69 décisions concernant les constructions, les installations et les modifications
 de la configuration du terrain dans les biotopes d’importance nationale
 (art. 18a LPN) ou les sites marécageux (art. 23b LPN).
-
 3 Lorsque la CFNP, la CFMH, l’OFEV, l’OFC ou l’OFROU ont coopéré à un projet
 
 au sens de l’art. 2, l’autorité compétente leur communique sur demande les décisions
 y relatives.
-Art. 27a71
+Art. 27a70
 
 Surveillance et suivi
 
@@ -1167,14 +1169,32 @@ dossiers à disposition.
 
 des mesures légales et leur efficacité. Ils y associent étroitement les offices fédéraux
 concernés et les cantons.
-Art. 27b72
+Art. 27b71
 
 Géoinformation
 
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation
-minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
-est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation73.
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
+désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation72.
+
+69
+
+70
+71
+72
+
+16
+
+Introduite par le ch. II 1 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
+Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1869).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur
+depuis le 1er juil. 2008 (RO 2008 2809).
+RS 510.620
+
+Protection de la nature et du paysage. O
 
 Section 5
 
@@ -1184,39 +1204,21 @@ Art. 28
 
 Abrogation du droit en vigueur
 
+451.1
+
 Sont abrogées:
 a.
 
-70
-71
-72
-73
-74
-
-16
-
-l’ordonnance d’exécution du 27 décembre 196674 de la loi fédérale sur la
+l’ordonnance d’exécution du 27 décembre 196673 de la loi fédérale sur la
 protection de la nature et du paysage;
-
-Introduite par le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869).
-Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur
-depuis le 1er juillet 2008 (RO 2008 2809).
-RS 510.620
-[RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
-
-451.1
-
-Ordonnance
 
 b.
 
+la décision du Conseil fédéral du 6 juin 198874 concernant l’application de
+l’art. 18d LPN.
+
 Art. 29
 
-la décision du Conseil fédéral du 6 juin 198875 concernant l’application de
-l’art. 18d LPN.
 Disposition transitoire
 
 1 Jusqu’à ce que le Conseil fédéral ait désigné les biotopes d’importance nationale
@@ -1229,28 +1231,30 @@ les cantons veillent, par des mesures immédiates appropriées, à ce que l’é
 des biotopes considérés comme étant d’importance nationale sur la base des
 renseignements et des documents disponibles ne se détériore pas;
 
-b.76 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
-c.77 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
+b.75 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
+c.76 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
 des sites marécageux considérés comme étant d’importance nationale sur la
 base des renseignements et des documents disponibles ne se détériore pas.
 2 Le financement de mesures en vertu de l’al. 1, let. a et b, est régi par l’art. 17, en
 
-vertu de l’al. 1, let. c, par l’art. 22a.78
+vertu de l’al. 1, let. c, par l’art. 22a.77
 3 Les autorités, services, instituts et établissements fédéraux prennent les mesures
 
-immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.79
+immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.78
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1991.
 
+73
+74
 75
 76
 77
 78
-79
 
+[RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
 Non publiée au RO.
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
@@ -1267,7 +1271,7 @@ Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév.
 
 Protection de la nature et du paysage
 
-Annexe 180
+Annexe 179
 (art. 14, al. 3)
 
 Liste des milieux naturels dignes de protection
@@ -1326,7 +1330,7 @@ Calthion
 Molinion
 Filipendulion
 
-80
+79
 
 18
 
@@ -1346,7 +1350,7 @@ Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
 Nom scientifique
 
@@ -1500,9 +1504,9 @@ Rudérales pluriannuelles thermophiles
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
-Annexe 281
+Annexe 280
 (art. 20, al. 1)
 
 Liste de la flore protégée
@@ -1586,7 +1590,7 @@ Lis à bulbilles et safrané
 Lis martagon
 Lindernie couchée
 
-81
+80
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -1686,7 +1690,7 @@ Riccia breidleri Steph.
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
 Nom scientifique
 
@@ -1767,7 +1771,7 @@ Verpe conique
 
 Protection de la nature et du paysage
 
-Annexe 382
+Annexe 381
 (art. 20, al. 2)
 
 Liste de la faune protégée
@@ -1847,7 +1851,7 @@ Leste enfant
 Sympétrum à corps déprimé
 Sympétrum jaune d’or
 
-82
+81
 
 24
 
@@ -1856,7 +1860,7 @@ Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
 Nom scientifique
 
@@ -2043,7 +2047,7 @@ Buprestes
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
 Nom scientifique
 
@@ -2190,9 +2194,9 @@ toutes les chauves-souris
 
 451.1
 
-Ordonnance
+Protection de la nature et du paysage. O
 
-Annexe 483
+Annexe 482
 (art. 20, al. 4)
 
 Liste des espèces à protéger au niveau cantonal
@@ -2245,7 +2249,7 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-83
+82
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
