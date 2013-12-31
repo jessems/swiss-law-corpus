@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.611"
 title: "Verordnung über die Mediation im Jugendstrafverfahren"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/86148/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17523"
 format: "pdf-layout"
 ---
@@ -15,13 +15,13 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz
 
-gestützt auf § 46 Abs. 1 der Kantonsverfassung[^2] und § 81 Abs. 1 und 2 der Justizverordnung vom 18. November 2009 (JV),[^3]
+gestützt auf § 81 Abs. 1 und 2 des Justizgesetzes vom 18. November 2009 (JG),[^2]
 
 beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt das Mediationsverfahren nach Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (JStPO).[^4]
+<sup>1</sup> Diese Verordnung regelt das Mediationsverfahren nach Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (JStPO).[^3]
 
 <sup>2</sup> Eine Mediation kann auch in einem Jugendstrafverfahren wegen Übertretung des kantonalen Strafrechts durchgeführt werden.
 
@@ -35,13 +35,13 @@ beschliesst:
 
 <sup>3</sup> Die zuständige Behörde kann sich jederzeit über den Stand des Mediationsverfahrens informieren.
 
-###### § 3 Mediator
+###### § 3[^4] Mediator
 
 <sup>1</sup> Die Mediation wird von einer persönlich und fallspezifisch geeigneten Person durchgeführt, die über eine abgeschlossene Mediationsausbildung verfügt.
 
 <sup>2</sup> Der Mediator darf nicht am Jugendstrafverfahren beteiligt sein.
 
-<sup>3</sup> Es gelten die Ausstands- und Ablehnungsgründe nach §§ 132 ff. JV.
+<sup>3</sup> Es gelten die Ausstands- und Ablehnungsgründe nach §§ 132 ff. JG.
 
 ###### § 4 Vorprüfung
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>3</sup> In begründeten Fällen kann der Mediator mit dem Einverständnis der zuständigen Behörde eine unabhängige Fachperson beiziehen.
 
-###### § 6 Vertraulichkeit
+###### § 6[^5] Vertraulichkeit
 
-<sup>1</sup> Der Mediator ist zur Verschwiegenheit verpflichtet und untersteht dem Amtsgeheimnis im Sinne von § 35 der Personal- und Besoldungsverordnung vom 26. Juni 1991.[^5]
+<sup>1</sup> Der Mediator ist zur Verschwiegenheit verpflichtet und untersteht dem Amtsgeheimnis im Sinne von § 35 des Personalgesetzes vom 26. Juni 1991.[^6]
 
 <sup>2</sup> Das Mediationsverfahren ist nicht öffentlich.
 
@@ -117,18 +117,19 @@ beschliesst:
 
 <sup>2</sup> Entschädigt wird der Zeitaufwand für die Mediationssitzungen und Einzelgespräche mit den Parteien. Darin sind Aktenstudium, Vor- und Nachbereitung, Ausfertigung von allfälligen Protokollen und Schriftsätzen, usw. eingeschlossen.
 
-<sup>3</sup> Die ausgewiesenen Auslagen und Spesen sowie allfällige vom Mediator beigezogene Fachpersonen werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^6] entschädigt.
+<sup>3</sup> Die ausgewiesenen Auslagen und Spesen sowie allfällige vom Mediator beigezogene Fachpersonen werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^7] entschädigt.
 
 ###### § 12 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2012 in Kraft.[^7]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2012 in Kraft.[^8]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-37.
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 231.110.
-[^4]: SR 312.1.
-[^5]: SRSZ 145.110.
-[^6]: SRSZ 173.111.
-[^7]: Abl 2012 1558.
+[^1]: GS 23-37 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 231.110.
+[^3]: SR 312.1.
+[^4]: Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^5]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^6]: SRSZ 145.110.
+[^7]: SRSZ 173.111.
+[^8]: Abl 2012 1558; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
