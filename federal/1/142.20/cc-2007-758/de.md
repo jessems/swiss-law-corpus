@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 short: "AIG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20130701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 142.20
 
 (Ausländergesetz, AuG)1
-vom 16. Dezember 2005 (Stand am 1. Juli 2013)
+vom 16. Dezember 2005 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 121 Absatz 1 der Bundesverfassung2,
@@ -62,7 +62,7 @@ SR 0.142.112.681
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation vom
 21. Juni 20015 keine abweichenden Bestimmungen enthält oder dieses Gesetz günstigere Bestimmungen vorsieht.
@@ -124,9 +124,9 @@ Bst. c; BBl 2007 7937).
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 4 Es ist erforderlich, dass sich Ausländerinnen und Ausländer mit den gesellschaft-
 
@@ -202,7 +202,7 @@ der Notenaustausche betreffend das Visa-Informationssystem), in Kraft seit 15. M
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 3 Zur Deckung von allfälligen Aufenthalts-, Betreuungs- und Rückreisekosten kön-
 
@@ -267,9 +267,9 @@ betreffend die Übernahme des Schengener Grenzkodex, in Kraft seit 12. Dez. 2008
 Aufgehoben durch Art. 127 hiernach, mit Wirkung seit 12. Dez. 2008 (AS 2008 5405
 Art. 2 Bst. a).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 2 Wird ein längerer Aufenthalt ohne Erwerbstätigkeit beabsichtigt, so ist dafür eine
 
@@ -331,7 +331,7 @@ Dienstleistungen zu erleichtern.
 142.20
 Art. 15
 
-Niederlassung und Aufenthalt
+Migration
 
 Abmeldung
 
@@ -402,9 +402,9 @@ Er hört vorgängig die Kantone und die Sozialpartner an.
 
 6
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 2 Er kann für den Bund und die Kantone Höchstzahlen festlegen.
 3 Das BFM20 kann im Rahmen der Höchstzahlen des Bundes Verfügungen für
@@ -473,7 +473,7 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Erleichterte Zulassung von Au
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 3 In Abweichung von den Absätzen 1 und 2 können zugelassen werden:
 
@@ -551,9 +551,9 @@ lassen werden, wenn:22
 Fassung gemäss Ziff. I des BG vom 18. Juni 2010 (Erleichterte Zulassung von Ausländerinnen und Ausländern mit Schweizer Hochschulabschluss), in Kraft seit 1. Jan. 2011
 (AS 2010 5957; BBl 2010 427 445).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 a.
 
@@ -633,7 +633,7 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Erleichterte Zulassung von Au
 142.20
 d.
 
-Niederlassung und Aufenthalt
+Migration
 
 Personen vor Ausbeutung zu schützen, die im Zusammenhang mit ihrer Erwerbstätigkeit besonders gefährdet sind;
 
@@ -702,9 +702,9 @@ Aufgehoben durch Ziff. I des BG vom 18. Juni 2010 (Erleichterte Zulassung von Au
 1. Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
 SR 142.31
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 6. Kapitel: Regelung des Aufenthalts
 Art. 32
@@ -769,7 +769,7 @@ letzten fünf Jahren nach den Absätzen 2 Buchstabe a und 4 nicht angerechnet. A
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 troffene Person nach deren Beendigung während zweier Jahre ununterbrochen im
 Besitz einer Aufenthaltsbewilligung für einen dauerhaften Aufenthalt war.28
@@ -829,9 +829,9 @@ Gründe vorliegen und die Voraussetzungen nach den Artikeln 22 und 23 erfüllt s
 Fassung gemäss Ziff. I des BG vom 18. Juni 2010 (Erleichterte Zulassung von Ausländerinnen und Ausländern mit Schweizer Hochschulabschluss), in Kraft seit 1. Jan. 2011
 (AS 2010 5957; BBl 2010 427 445).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 2 Personen mit einer Aufenthaltsbewilligung, die zur selbständigen oder unselbstän-
 
@@ -894,7 +894,7 @@ lung festhält.
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 3 Der Ausweis für Personen mit Niederlassungsbewilligung wird zur Kontrolle für
 
@@ -976,9 +976,9 @@ Eingefügt durch Art. 2 Ziff. I des BB vom 18. Juni 2010 (Weiterentwicklung des
 Schengen-Besitzstands und Einführung biometrischer Daten im Ausländerausweis), in
 Kraft seit 24. Jan. 2011 (AS 2011 175; BBl 2010 51).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 2 Wirtschaftlich Berechtigte, Inhaberinnen und Inhaber von Anteilen, Mitglieder des
 
@@ -1036,7 +1036,7 @@ SR 120.4
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 Art. 43
 
@@ -1115,11 +1115,11 @@ einer Niederlassungs- oder Aufenthaltsbewilligung (Art. 42–44) können eine se
 Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 SR 210
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 Art. 47
-
-142.20
 
 Frist für den Familiennachzug
 
@@ -1195,7 +1195,7 @@ vorliegen, wenn die Ehegattin oder der Ehegatte Opfer ehelicher Gewalt wurde ode
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 die Ehe nicht aus freien Willen geschlossen hat oder die soziale Wiedereingliederung im Herkunftsland stark gefährdet erscheint.37
 3 Die Frist zur Erteilung der Niederlassungsbewilligung richtet sich nach Artikel 34.
@@ -1262,11 +1262,11 @@ den, die Sozialpartner, die Nichtregierungsorganisationen und Ausländerorganisa
 
 Fassung gemäss Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 Art. 54
-
-142.20
 
 Berücksichtigung der Integration bei Entscheiden
 
@@ -1278,19 +1278,32 @@ Dies gilt auch für die Bewilligungserteilung im Rahmen des Familiennachzugs
 2 Der Grad der Integration wird bei der Erteilung der Niederlassungsbewilligung
 
 (Art. 34 Abs. 4) und bei der Ausübung des Ermessens durch die Behörden, insbesondere bei Weg- und Ausweisungen sowie Einreiseverboten, berücksichtigt (Art. 96).
-Art. 55
+Art. 5538
 
 Finanzielle Beiträge
 
-1 Der Bund kann für die Integration der Ausländerinnen und Ausländer finanzielle
+1 Der Bund gewährt für die Integration finanzielle Beiträge nach den Absätzen 2 und
 
-Beiträge gewähren. Er unterstützt insbesondere Projekte, welche dem Erlernen einer
-Landessprache dienen. Beiträge werden in der Regel nur gewährt, wenn sich die
-Kantone, Gemeinden oder Dritte angemessen an den Kosten beteiligen.
-2 Der jährliche Höchstbetrag wird im Budget festgelegt.
-3 Der Bundesrat bezeichnet die Förderungsbereiche und regelt die Einzelheiten des
-Verfahrens.
+3. Diese Beiträge ergänzen die von den Kantonen für die Integration getätigten
+finanziellen Aufwendungen.
+2 Die Beiträge für vorläufig aufgenommene Personen, anerkannte Flüchtlinge und
 
+Schutzbedürftige mit Aufenthaltsbewilligung, für welche der Bund den Kantonen
+die Sozialhilfekosten nach Artikel 87 des vorliegenden Gesetzes und nach den
+Artikeln 88 und 89 des AsylG39 vergütet, werden den Kantonen als Integrationspauschalen oder durch Finanzierung von kantonalen Integrationsprogrammen gewährt.
+Sie können von der Erreichung sozialpolitischer Ziele abhängig gemacht und auf
+bestimmte Gruppen eingeschränkt werden.
+3 Die übrigen Beiträge werden zur Finanzierung von kantonalen Integrationspro-
+
+grammen sowie von Programmen und Projekten von nationaler Bedeutung gewährt,
+die der Förderung der Integration von Ausländerinnen und Ausländern, unabhängig
+von ihrem Status, dienen. Die Koordination und die Durchführung von Programmund Projekttätigkeiten kann Dritten übertragen werden.
+4 Der Bundesrat legt die Höhe der vom Bund nach den Absätzen 2 und 3 geleisteten
+
+Beiträge fest.
+5 Der Bundesrat bezeichnet die Förderungsbereiche und regelt die Einzelheiten des
+
+Verfahrens nach den Absätzen 2 und 3.
 Art. 56
 
 Information
@@ -1307,6 +1320,20 @@ förderung hingewiesen.
 3 Bund,
 
 Kantone und Gemeinden informieren die Bevölkerung über die Migrationspolitik und über die besondere Situation der Ausländerinnen und Ausländer.
+
+38
+39
+
+Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.31
+
+19
+
+142.20
+
+Migration
+
 Art. 57
 
 Koordination der Integration
@@ -1319,30 +1346,26 @@ Ausländerinnen und Ausländer, insbesondere in den Bereichen der Arbeitslosenve
 2 Es stellt den Informations- und Erfahrungsaustausch mit den Kantonen sicher.
 3 Die Kantone bezeichnen für das BFM eine Ansprechstelle für Integrationsfragen.
 
-Art. 58
+Art. 5840
 
-Ausländerkommission
+Kommission für Migrationsfragen
 
 1 Der Bundesrat setzt eine aus Ausländerinnen und Ausländern sowie Schweizerin-
 
 nen und Schweizern bestehende beratende Kommission ein.
 2 Die Kommission befasst sich mit sozialen, wirtschaftlichen, kulturellen, politi-
 
-schen, demografischen und rechtlichen Fragen, die sich aus dem Aufenthalt von
-Ausländerinnen und Ausländern in der Schweiz ergeben.
-19
-
-142.20
-
-Niederlassung und Aufenthalt
-
+schen, demografischen und rechtlichen Fragen, die sich aus der Einreise, dem Aufenthalt und der Rückkehr aller Ausländerinnen und Ausländern, einschliesslich von
+Personen aus dem Asylbereich, ergeben.
 3 Sie arbeitet mit den zuständigen Behörden des Bundes, der Kantone und der Ge-
 
-meinden, den kantonalen und kommunalen Ausländerdiensten und Ausländerkommissionen sowie mit den Ausländerorganisationen und den im Bereich der Integration tätigen Nichtregierungsorganisationen zusammen. Sie beteiligt sich am internationalen Meinungs- und Erfahrungsaustausch.
+meinden sowie mit den in der Migration tätigen Nichtregierungsorganisationen
+zusammen; dazu gehören namentlich die im Bereich der Integration tätigen kantonalen und kommunalen Ausländerkommissionen. Sie beteiligt sich am internationalen Meinungs- und Erfahrungsaustausch.
 4 Die
 
-Kommission ist berechtigt, die Gewährung von finanziellen Beiträgen
-(Art. 55) zu beantragen und zu eingegangenen Gesuchen um solche Beiträge Stellung zu nehmen.
+Kommission kann bei Grundsatzfragen der Integrationsförderung angehört
+werden. Sie ist berechtigt, für die Durchführung von Integrationsprojekten von
+nationaler Bedeutung beim BFM finanzielle Beiträge zu beantragen.
 
 5 Der Bundesrat kann der Kommission weitere Aufgaben zuweisen.
 
@@ -1355,18 +1378,33 @@ ausstellen.
 
 2 Anspruch auf Reisepapiere haben Ausländerinnen und Ausländer, die:
 
+40
+41
+42
+
+20
+
 a.
 
-gemäss dem Abkommen vom 28. Juli 195138 über die Rechtsstellung der
+gemäss dem Abkommen vom 28. Juli 195141 über die Rechtsstellung der
 Flüchtlinge die Flüchtlingseigenschaft erfüllen;
 
 b.
 
-gemäss dem Übereinkommen vom 28. September 195439 über die Rechtsstellung der Staatenlosen von der Schweiz als Staatenlose anerkannt sind;
+gemäss dem Übereinkommen vom 28. September 195442 über die Rechtsstellung der Staatenlosen von der Schweiz als Staatenlose anerkannt sind;
 
 c.
 
 schriftenlos sind und eine Niederlassungsbewilligung haben.
+
+Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 0.142.30
+SR 0.142.40
+
+Ausländergesetz
+
+142.20
 
 3 Keinen Anspruch auf Reisepapiere hat, wer erheblich oder wiederholt gegen die
 
@@ -1375,39 +1413,16 @@ oder diese gefährdet oder die innere oder die äussere Sicherheit gefährdet.
 4 Die Erfassung der biometrischen Daten und die Weiterleitung der Ausweisdaten an
 
 die ausfertigende Stelle können ganz oder teilweise Dritten übertragen werden.
-Artikel 6a des Ausweisgesetzes vom 22. Juni 200140 gilt sinngemäss.41
+Artikel 6a des Ausweisgesetzes vom 22. Juni 200143 gilt sinngemäss.44
 5 Reisedokumente für ausländische Personen können mit einem Datenchip versehen
 
 werden. Der Datenchip kann ein digitalisiertes Gesichtsbild und die Fingerabdrücke
 der Inhaberin oder des Inhabers enthalten. Auch die übrigen Ausweisdaten nach
-Artikel 111 Absatz 2 Buchstaben a, c und e können auf dem Chip gespeichert werden. Artikel 2a des Ausweisgesetzes vom 22. Juni 2001 gilt sinngemäss.42
-38
-39
-40
-41
-
-42
-
-20
-
-SR 0.142.30
-SR 0.142.40
-SR 143.1
-Fassung gemäss Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
-Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
-2011 4033; BBl 2007 5159).
-Eingefügt durch Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
-Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
-2011 4033; BBl 2007 5159).
-
-Ausländerinnen und Ausländer. BG
-
-142.20
-
+Artikel 111 Absatz 2 Buchstaben a, c und e können auf dem Chip gespeichert werden. Artikel 2a des Ausweisgesetzes vom 22. Juni 2001 gilt sinngemäss.45
 6 Der
 
 Bundesrat legt fest, welche Arten von Reisedokumenten für ausländische
-Personen mit einem Datenchip versehen werden und welche Daten darauf zu speichern sind.43
+Personen mit einem Datenchip versehen werden und welche Daten darauf zu speichern sind.46
 
 10. Kapitel: Beendigung des Aufenthalts
 1. Abschnitt: Rückkehr- und Wiedereingliederungshilfe
@@ -1430,7 +1445,31 @@ Personen nach Artikel 30 Absatz 1 Buchstaben d und e.
 
 3 Die Rückkehr- und Wiedereingliederungshilfe umfasst:
 
-die Rückkehrberatung nach Artikel 93 Absatz 1 Buchstabe a AsylG44;
+43
+44
+
+45
+
+46
+
+SR 143.1
+Fassung gemäss Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
+Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
+2011 4033; BBl 2007 5159).
+Eingefügt durch Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
+Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
+2011 4033; BBl 2007 5159).
+Eingefügt durch Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
+Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
+2011 4033; BBl 2007 5159).
+
+21
+
+142.20
+
+Migration
+
+die Rückkehrberatung nach Artikel 93 Absatz 1 Buchstabe a AsylG47;
 
 a.
 
@@ -1443,29 +1482,11 @@ AsylG erleichtern;
 
 c.
 
-eine finanzielle Unterstützung im Einzelfall zur Erleichterung der Eingliederung oder zur medizinischen Betreuung im Heimat-, Herkunfts- oder Drittstaat nach Artikel 93 Absatz 1 Buchstabe d AsylG.45
+eine finanzielle Unterstützung im Einzelfall zur Erleichterung der Eingliederung oder zur medizinischen Betreuung im Heimat-, Herkunfts- oder Drittstaat nach Artikel 93 Absatz 1 Buchstabe d AsylG.48
 
 4 Der Bundesrat regelt die Voraussetzungen und das Verfahren zur Ausrichtung und
 
 Abrechnung der Beiträge.
-
-43
-
-44
-45
-
-Eingefügt durch Art. 2 Ziff. 2 des BB vom 13. Juni 2008 über die Genehmigung und die
-Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die biometrischen Pässe und Reisedokumente, in Kraft seit 1. Okt. 2011 (AS 2009 5521,
-2011 4033; BBl 2007 5159).
-SR 142.31
-Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-
-21
-
-142.20
-
-Niederlassung und Aufenthalt
 
 2. Abschnitt: Erlöschen und Widerruf der Bewilligungen
 Art. 61
@@ -1500,6 +1521,13 @@ Widerruf von Bewilligungen und anderen Verfügungen
 
 Die zuständige Behörde kann Bewilligungen, ausgenommen die Niederlassungsbewilligung, und andere Verfügungen nach diesem Gesetz widerrufen, wenn die
 Ausländerin oder der Ausländer:
+
+47
+48
+49
+
+22
+
 a.
 
 oder ihr oder sein Vertreter im Bewilligungsverfahren falsche Angaben
@@ -1509,7 +1537,16 @@ b.
 
 zu einer längerfristigen Freiheitsstrafe verurteilt wurde oder gegen sie eine
 strafrechtliche Massnahme im Sinne von Artikel 64 oder Artikel 61 des
-Strafgesetzbuches46 angeordnet wurde;
+Strafgesetzbuches49 angeordnet wurde;
+
+SR 142.31
+Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+SR 311.0
+
+142.20
+
+Ausländergesetz
 
 c.
 
@@ -1531,10 +1568,6 @@ Widerruf der Niederlassungsbewilligung
 
 1 Die Niederlassungsbewilligung kann nur widerrufen werden, wenn:
 
-46
-
-22
-
 a.
 
 die Voraussetzungen nach Artikel 62 Buchstabe a oder b erfüllt sind;
@@ -1544,13 +1577,7 @@ b.
 die Ausländerin oder der Ausländer in schwerwiegender Weise gegen die
 öffentliche Sicherheit und Ordnung in der Schweiz oder im Ausland verstossen hat oder diese gefährdet oder die innere oder die äussere Sicherheit gefährdet;
 
-SR 311.0
-
-Ausländerinnen und Ausländer. BG
-
 c.
-
-142.20
 
 die Ausländerin oder der Ausländer oder eine Person, für die sie oder er zu
 sorgen hat, dauerhaft und in erheblichem Mass auf Sozialhilfe angewiesen
@@ -1562,7 +1589,7 @@ mehr als 15 Jahren ununterbrochen und ordnungsgemäss in der Schweiz aufhalten,
 kann nur aus Gründen von Absatz 1 Buchstabe b und Artikel 62 Buchstabe b widerrufen werden.
 
 3. Abschnitt: Entfernungs- und Fernhaltemassnahmen
-Art. 6447
+Art. 6450
 1 Die
 
 Wegweisungsverfügung
@@ -1588,7 +1615,22 @@ nach bewilligtem Aufenthalt widerrufen oder nicht verlängert wird.
 2 Verfügen die Ausländerinnen und Ausländer, die sich illegal in der Schweiz auf-
 
 halten, über einen gültigen Aufenthaltstitel eines anderen Staates, der durch eines
-der Schengen-Assoziierungsabkommen48 gebunden ist (Schengen-Staat), so sind sie
+der Schengen-Assoziierungsabkommen51 gebunden ist (Schengen-Staat), so sind sie
+50
+
+51
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+Diese Abk. sind in Anhang 1 Ziff. 1 aufgeführt.
+
+23
+
+142.20
+
+Migration
+
 formlos aufzufordern, sich unverzüglich in diesen Staat zu begeben. Kommen sie
 dieser Aufforderung nicht nach, so ist eine Verfügung nach Absatz 1 zu erlassen. Ist
 die sofortige Ausreise aus Gründen der öffentlichen Sicherheit und Ordnung oder
@@ -1603,27 +1645,11 @@ zehn Tagen über deren Wiederherstellung.
 
 Ausländerinnen und Ausländer unverzüglich eine Vertrauensperson, die deren
 Interessen während des Wegweisungsverfahrens wahrnimmt.
-
-47
-
-48
-
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-Diese Abk. sind in Anhang 1 Ziff. 1 aufgeführt.
-
-23
-
-142.20
-
-Niederlassung und Aufenthalt
-
-Art. 64a49
+Art. 64a52
 
 Wegweisung aufgrund der Dublin-Assoziierungsabkommen
 
-1 Ist aufgrund der Bestimmungen der Verordnung (EG) Nr. 343/200350 ein anderer
+1 Ist aufgrund der Bestimmungen der Verordnung (EG) Nr. 343/200353 ein anderer
 
 Staat, der durch eines der Dublin-Assoziierungsabkommen (Abs. 4) gebunden ist,
 für die Durchführung eines Asylverfahrens zuständig, so erlässt das BFM eine
@@ -1644,38 +1670,18 @@ richtung und Finanzierung von Sozial- oder Nothilfe ist der Aufenthaltskanton de
 betroffenen Person.
 4 Die Dublin-Assoziierungsabkommen sind in Anhang 1 Ziffer 2 aufgeführt.
 
-Art. 64b51
+Art. 64b54
 
 Wegweisungsverfügung mit Standardformular
 
 Ist eine Person illegal in die Schweiz eingereist, so wird ihr die Wegweisungsverfügung mit einem Standardformular eröffnet.
-Art. 64c52
-
-Formlose Wegweisung
-
-1 Ausländerinnen und Ausländer werden formlos weggewiesen, wenn:
-
-49
-
-50
-
-51
-
 52
 
 53
 
+54
+
 24
-
-a.
-
-sie von Belgien, Deutschland, Estland, Frankreich, Italien, Lettland, Litauen,
-Luxemburg, den Niederlanden, Norwegen, Österreich, Polen, Schweden, der
-Slowakei, Slowenien, Spanien oder Ungarn aufgrund eines Rückübernahmeabkommens wieder aufgenommen werden;
-
-b.
-
-ihnen zuvor die Einreise nach Artikel 13 des Schengener Grenzkodex53 verweigert wurde.
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen) (AS 2008 5407;
 BBl 2007 7937). Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die
@@ -1687,19 +1693,31 @@ ABl. L 50 vom 25.2.2003, S. 1.
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
-Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-ABl. L 105 vom 13.4. 2006, S. 23.
-
-Ausländerinnen und Ausländer. BG
 
 142.20
+
+Ausländergesetz
+
+Art. 64c55
+
+Formlose Wegweisung
+
+1 Ausländerinnen und Ausländer werden formlos weggewiesen, wenn:
+
+a.
+
+sie von Belgien, Deutschland, Estland, Frankreich, Italien, Lettland, Litauen,
+Luxemburg, den Niederlanden, Norwegen, Österreich, Polen, Schweden, der
+Slowakei, Slowenien, Spanien oder Ungarn aufgrund eines Rückübernahmeabkommens wieder aufgenommen werden;
+
+b.
+
+ihnen zuvor die Einreise nach Artikel 13 des Schengener Grenzkodex56 verweigert wurde.
 
 2 Auf unverzügliches Verlangen der betroffenen Person wird eine Verfügung mit
 
 einem Standardformular erlassen (Art. 64b).
-Art. 64d54
+Art. 64d57
 
 Ausreisefrist und sofortige Vollstreckung
 
@@ -1713,6 +1731,14 @@ Situation, gesundheitliche Probleme oder eine lange Aufenthaltsdauer dies erford
 2 Die Wegweisung ist sofort vollstreckbar oder es kann eine Ausreisefrist von weni-
 
 ger als sieben Tagen angesetzt werden, wenn:
+
+55
+
+56
+57
+
+58
+
 a.
 
 die betroffene Person eine Gefahr für die öffentliche Sicherheit und Ordnung
@@ -1736,24 +1762,33 @@ wird;
 e.
 
 der betroffenen Person zuvor die Einreise nach Artikel 13 des Schengener
-Grenzkodex55 verweigert wurde (Art. 64c Abs. 1 Bst. b);
+Grenzkodex58 verweigert wurde (Art. 64c Abs. 1 Bst. b);
 
 f.
 
 die betroffene Person aufgrund der Dublin-Assoziierungsabkommen weggewiesen wird (Art. 64a).
 
-Art. 64e56
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+ABl. L 105 vom 13.4. 2006, S. 23.
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+ABl L 105 vom 13.4. 2006, S. 23.
+
+25
+
+142.20
+
+Migration
+
+Art. 64e59
 
 Verpflichtungen nach Eröffnung einer Wegweisungsverfügung
 
 Die zuständige Behörde kann Ausländerinnen und Ausländer nach der Eröffnung
 einer Wegweisungsverfügung verpflichten:
-
-54
-
-55
-56
-
 a.
 
 sich regelmässig bei einer Behörde zu melden;
@@ -1766,21 +1801,7 @@ c.
 
 Reisedokumente zu hinterlegen.
 
-Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-ABl L 105 vom 13.4. 2006, S. 23.
-Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-
-25
-
-142.20
-
-Niederlassung und Aufenthalt
-
-Art. 64f57
+Art. 64f60
 
 Übersetzung der Wegweisungsverfügung
 
@@ -1791,7 +1812,7 @@ Person verstanden wird oder von der ausgegangen werden kann, dass sie sie verste
 2 Wird die Wegweisungsverfügung mittels Standardformular nach Artikel 64b
 eröffnet, so erfolgt keine Übersetzung. Den betroffenen Personen ist ein Informationsblatt mit Erläuterungen zur Wegweisungsverfügung abzugeben.
 
-Art. 6558
+Art. 6561
 
 Einreiseverweigerung und Wegweisung am Flughafen
 
@@ -1800,37 +1821,29 @@ Einreiseverweigerung und Wegweisung am Flughafen
 Ausländerin oder der Ausländer die Schweiz unverzüglich zu verlassen.
 2 Das BFM erlässt innerhalb von 48 Stunden eine begründete und beschwerdefähige
 
-Verfügung auf dem Formular nach Anhang V Teil B Schengener Grenzkodex59.
+Verfügung auf dem Formular nach Anhang V Teil B Schengener Grenzkodex62.
 Eine Beschwerde ist innerhalb von 48 Stunden nach Eröffnung der Verfügung
 einzureichen. Sie hat keine aufschiebende Wirkung. Die Beschwerdeinstanz entscheidet innerhalb von 72 Stunden über die Beschwerde.
 3 Weggewiesenen Personen wird zur Vorbereitung ihrer Weiterreise für längstens
 
 15 Tage der Aufenthalt im Transitraum gestattet, sofern nicht die Ausschaffung
 (Art. 69) oder die Ausschaffungs- oder Durchsetzungshaft (Art. 76, 77 und 78)
-angeordnet wird. Vorbehalten bleiben die Bestimmungen über die vorläufige Aufnahme (Art. 83) und die Einreichung eines Asylgesuchs (Art. 22 AsylG60).
-Art. 6661
-Art. 6762
-
-Einreiseverbot
-
-1 Das BFM verfügt unter Vorbehalt von Absatz 5 Einreiseverbote gegenüber weg-
-
-gewiesenen Ausländerinnen und Ausländern, wenn:
-a.
-
-57
-
-58
+angeordnet wird. Vorbehalten bleiben die Bestimmungen über die vorläufige Aufnahme (Art. 83) und die Einreichung eines Asylgesuchs (Art. 22 AsylG63).
 
 59
+
 60
+
 61
 
 62
+63
 
 26
 
-die Wegweisung nach Artikel 64d Absatz 2 Buchstaben a–c sofort vollstreckt wird;
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
@@ -1839,22 +1852,28 @@ betreffend die Übernahme des Schengener Grenzkodex, in Kraft seit 12. Dez. 2008
 (AS 2008 5629 5405 Art. 2 Bst. b; BBl 2007 7937).
 ABl. L 105 vom 13.4.2006, S. 23
 SR 142.31
-Aufgehoben durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), mit Wirkung seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-
-Ausländerinnen und Ausländer. BG
-
-b.
 
 142.20
 
+Ausländergesetz
+
+Art. 6664
+Art. 6765
+
+Einreiseverbot
+
+1 Das BFM verfügt unter Vorbehalt von Absatz 5 Einreiseverbote gegenüber weg-
+
+gewiesenen Ausländerinnen und Ausländern, wenn:
+a.
+
+die Wegweisung nach Artikel 64d Absatz 2 Buchstaben a–c sofort vollstreckt wird;
+
+b.
+
 diese nicht innerhalb der angesetzten Frist ausgereist sind.
 
-2 Es63 kann Einreiseverbote gegenüber Ausländerinnen und Ausländern verfügen,
+2 Es66 kann Einreiseverbote gegenüber Ausländerinnen und Ausländern verfügen,
 
 die:
 a.
@@ -1887,21 +1906,21 @@ Ausweisung
 1 Fedpol kann zur Wahrung der inneren oder der äusseren Sicherheit der Schweiz
 
 gegenüber Ausländerinnen und Ausländern eine Ausweisung verfügen; es hört den
-NDB vorgängig an.64
+NDB vorgängig an.67
 2 Mit der Ausweisung ist eine angemessene Ausreisefrist anzusetzen.
-3 Die
-
-Ausweisung wird mit einem befristeten oder unbefristeten Einreiseverbot
-verbunden. Die verfügende Behörde kann das Einreiseverbot vorübergehend aufheben, wenn wichtige Gründe vorliegen.
-
-4 Wenn die betroffene Person erheblich oder wiederholt gegen die öffentliche Si-
-
-cherheit und Ordnung verstossen hat oder diese gefährdet oder die innere oder die
-äussere Sicherheit gefährdet, ist die Ausweisung sofort vollstreckbar.
-
-63
 64
 
+65
+
+66
+67
+
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), mit Wirkung seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
 Ausdruck gemäss Ziff. I 1 Abs. 1 des BG vom 15. Juni 2012 über Massnahmen gegen
 Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 Fassung gemäss Ziff. I 2 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
@@ -1912,7 +1931,17 @@ Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
+
+3 Die
+
+Ausweisung wird mit einem befristeten oder unbefristeten Einreiseverbot
+verbunden. Die verfügende Behörde kann das Einreiseverbot vorübergehend aufheben, wenn wichtige Gründe vorliegen.
+
+4 Wenn die betroffene Person erheblich oder wiederholt gegen die öffentliche Si-
+
+cherheit und Ordnung verstossen hat oder diese gefährdet oder die innere oder die
+äussere Sicherheit gefährdet, ist die Ausweisung sofort vollstreckbar.
 
 4. Abschnitt: Ausschaffung
 Art. 69
@@ -1941,12 +1970,12 @@ Staaten auszureisen, so kann die zuständige Behörde sie in das Land ihrer Wahl
 ausschaffen.
 3 Die zuständige Behörde kann die Ausschaffung um einen angemessenen Zeitraum
 aufschieben, wenn besondere Umstände wie gesundheitliche Probleme der betroffenen Person oder fehlende Transportmöglichkeiten dies erfordern. Die zuständige
-Behörde bestätigt der betroffenen Person den Aufschub der Ausschaffung schriftlich.65
+Behörde bestätigt der betroffenen Person den Aufschub der Ausschaffung schriftlich.68
 4 Die zuständige Behörde stellt vor der Ausschaffung von unbegleiteten minderjäh-
 
 rigen Ausländerinnen und Ausländern sicher, dass diese im Rückkehrstaat einem
 Familienmitglied, einem Vormund oder einer Aufnahmeeinrichtung übergeben
-werden, welche den Schutz des Kindes gewährleisten.66
+werden, welche den Schutz des Kindes gewährleisten.69
 Art. 70
 
 Durchsuchung
@@ -1956,14 +1985,10 @@ Durchsuchung
 verfahrens die betroffene Person sowie Sachen, die sie mitführt, zur Sicherstellung
 von Reise- und Identitätspapieren durchsuchen lassen. Die Durchsuchung darf nur
 von einer Person gleichen Geschlechts durchgeführt werden.
-2 Ist ein erstinstanzlicher Entscheid ergangen, so kann die richterliche Behörde die
 
-Durchsuchung einer Wohnung oder anderer Räume anordnen, wenn der Verdacht
-besteht, dass sich eine weg- oder auszuweisende Person darin verborgen hält.
+68
 
-65
-
-66
+69
 
 28
 
@@ -1974,17 +1999,21 @@ Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernah
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
 
-Ausländerinnen und Ausländer. BG
-
-Art. 71
-
 142.20
+
+Ausländergesetz
+
+2 Ist ein erstinstanzlicher Entscheid ergangen, so kann die richterliche Behörde die
+
+Durchsuchung einer Wohnung oder anderer Räume anordnen, wenn der Verdacht
+besteht, dass sich eine weg- oder auszuweisende Person darin verborgen hält.
+Art. 71
 
 Unterstützung der Vollzugsbehörden durch den Bund
 
 Das Eidgenössische Justiz- und Polizeidepartement unterstützt die mit dem Vollzug
 der Weg- oder Ausweisung von Ausländerinnen und Ausländern betrauten Kantone,
-indem es insbesondere:67
+indem es insbesondere:70
 a.
 
 bei der Beschaffung von Reisepapieren mitwirkt;
@@ -1993,8 +2022,8 @@ b.
 
 die Reise organisiert;
 
-c.68 die Zusammenarbeit zwischen den betroffenen Kantonen und dem Departement für auswärtige Angelegenheiten (EDA) sicherstellt.
-Art. 71a69
+c.71 die Zusammenarbeit zwischen den betroffenen Kantonen und dem Departement für auswärtige Angelegenheiten (EDA) sicherstellt.
+Art. 71a72
 
 Überwachung von Ausschaffungen
 
@@ -2004,7 +2033,7 @@ Ausschaffungen.
 2 Er kann Dritte mit Aufgaben im Rahmen der Überwachung von Ausschaffungen
 
 betrauen.
-Art. 7270
+Art. 7273
 
 5. Abschnitt: Zwangsmassnahmen
 Art. 73
@@ -2016,24 +2045,15 @@ Kurzfristige Festhaltung
 aufenthalts-, Aufenthalts- oder Niederlassungsbewilligung festhalten:
 a.
 
-zur Eröffnung einer Verfügung im Zusammenhang mit ihrem Aufenthaltsstatus;
-
-b.
-
-zur Feststellung ihrer Identität oder Staatsangehörigkeit, soweit dazu ihre
-persönliche Mitwirkung erforderlich ist.
-
-2 Die Person darf nur für die Dauer der erforderlichen Mitwirkung oder Befragung
-
-sowie des allenfalls erforderlichen Transports, höchstens aber drei Tage festgehalten
-werden.
-67
-
-68
-
-69
-
 70
+
+71
+
+72
+
+73
+
+zur Eröffnung einer Verfügung im Zusammenhang mit ihrem Aufenthaltsstatus;
 
 Fassung gemäss Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
 Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in
@@ -2050,9 +2070,17 @@ Aufgehoben durch Ziff. IV 2 des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2
 29
 
 142.20
+b.
 
-Niederlassung und Aufenthalt
+Migration
 
+zur Feststellung ihrer Identität oder Staatsangehörigkeit, soweit dazu ihre
+persönliche Mitwirkung erforderlich ist.
+
+2 Die Person darf nur für die Dauer der erforderlichen Mitwirkung oder Befragung
+
+sowie des allenfalls erforderlichen Transports, höchstens aber drei Tage festgehalten
+werden.
 3 Wird eine Person festgehalten, so muss sie:
 
 a.
@@ -2086,25 +2114,22 @@ sie keine Kurzaufenthalts-, Aufenthalts- oder Niederlassungsbewilligung besitzt 
 diese Massnahme dient insbesondere der Bekämpfung des widerrechtlichen
 Betäubungsmittelhandels; oder
 
-b.71 ein rechtskräftiger Weg- oder Ausweisungsentscheid vorliegt und konkrete
+b.74 ein rechtskräftiger Weg- oder Ausweisungsentscheid vorliegt und konkrete
 Anzeichen befürchten lassen, dass die betroffene Person nicht innerhalb der
 Ausreisefrist ausreisen wird, oder sie die ihr angesetzte Ausreisefrist nicht
 eingehalten hat;
-c.72 die Ausschaffung aufgeschoben wurde (Art. 69 Abs. 3).
+c.75 die Ausschaffung aufgeschoben wurde (Art. 69 Abs. 3).
 2 Diese Massnahmen werden von der Behörde des Kantons angeordnet, der für den
 
 Vollzug der Weg- oder Ausweisung zuständig ist. Für Personen, welche sich in den
-Empfangsstellen oder in besonderen Zentren nach Artikel 26 Absatz 1bis AsylG73
+Empfangsstellen oder in besonderen Zentren nach Artikel 26 Absatz 1bis AsylG76
 aufhalten, ist der Standortkanton zuständig. Das Verbot, ein bestimmtes Gebiet zu
-betreten, kann auch von der Behörde des Kantons erlassen werden, in dem dieses
-Gebiet liegt.74
 
-71
-
-72
-
-73
 74
+
+75
+
+76
 
 30
 
@@ -2115,14 +2140,13 @@ Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernah
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
 SR 142.31
-Fassung gemäss Ziff. II des BG vom 28. Sept. 2012 (Dringliche Änderungen des
-Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
-BBl 2010 4455, 2011 7325).
-
-Ausländerinnen und Ausländer. BG
 
 142.20
 
+Ausländergesetz
+
+betreten, kann auch von der Behörde des Kantons erlassen werden, in dem dieses
+Gebiet liegt.77
 3 Gegen die Anordnung dieser Massnahmen kann bei einer kantonalen richterlichen
 
 Behörde Beschwerde geführt werden. Die Beschwerde hat keine aufschiebende
@@ -2133,7 +2157,7 @@ Vorbereitungshaft
 
 1 Um die Durchführung eines Wegweisungsverfahrens sicherzustellen, kann die zu-
 
-ständige kantonale Behörde einer Person, die keine Kurzaufenthalts-, Aufenthalts- oder
+ständige kantonale Behörde eine Person, die keine Kurzaufenthalts-, Aufenthalts- oder
 Niederlassungsbewilligung besitzt, während der Vorbereitung des Entscheides über
 ihre Aufenthaltsberechtigung für höchstens sechs Monate in Haft nehmen, wenn sie:
 a.
@@ -2182,18 +2206,20 @@ wegen eines Verbrechens verurteilt worden ist.
 zuständigen Behörde gegenüber verneint, dass sie in einem Staat, der durch eines der
 Dublin- Assoziierungsabkommen gebunden ist, einen Aufenthaltstitel beziehungsweise ein Visum besitzt oder besessen oder ein Asylgesuch eingereicht hat.
 Die Anordnung der Haft setzt voraus, dass der betreffende Staat dem Ersuchen um
-Überstellung dieser Person nach den Artikeln 19 und 20 der Verordnung (EG)
-Nr. 343/200375 zugestimmt hat oder ein solches Ersuchen bei Vorliegen eines Eurodac-Treffers gestellt worden ist.76
-75
+77
 
-Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von ei-
+Fassung gemäss Ziff. II des BG vom 28. Sept. 2012 (Dringliche Änderungen des
+Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
+BBl 2010 4455, 2011 7325).
 
 31
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
+Überstellung dieser Person nach den Artikeln 19 und 20 der Verordnung (EG)
+Nr. 343/200378 zugestimmt hat oder ein solches Ersuchen bei Vorliegen eines Eurodac-Treffers gestellt worden ist.79
 2 Die zuständige Behörde entscheidet über die Aufenthaltsberechtigung der inhaf-
 
 tierten Person ohne Verzug.
@@ -2204,6 +2230,20 @@ Ausschaffungshaft
 1 Wurde ein erstinstanzlicher Weg- oder Ausweisungsentscheid eröffnet, so kann die
 
 zuständige Behörde die betroffene Person zur Sicherstellung des Vollzugs:
+
+78
+
+79
+
+80
+
+81
+82
+
+83
+
+32
+
 a.
 
 in Haft belassen, wenn sie sich gestützt auf Artikel 75 bereits in Haft befindet;
@@ -2211,36 +2251,18 @@ in Haft belassen, wenn sie sich gestützt auf Artikel 75 bereits in Haft befinde
 b.
 
 in Haft nehmen, wenn:
-1.77 Gründe nach Artikel 75 Absatz 1 Buchstaben b, c, g oder h oder Absatz 1bis vorliegen,
+1.80 Gründe nach Artikel 75 Absatz 1 Buchstaben b, c, g oder h oder Absatz 1bis vorliegen,
 2. das BFM einen Nichteintretensentscheid gestützt auf Artikel 32 Absatz
-2 Buchstabe a–c oder 33 AsylG78 getroffen hat,
+2 Buchstabe a–c oder 33 AsylG81 getroffen hat,
 3. konkrete Anzeichen befürchten lassen, dass sie sich der Ausschaffung
 entziehen will, insbesondere weil sie der Mitwirkungspflicht nach Artikel 90 dieses Gesetzes sowie Artikel 8 Absatz 1 Buchstabe a oder Absatz 4 AsylG nicht nachkommt,
 4. ihr bisheriges Verhalten darauf schliessen lässt, dass sie sich behördlichen Anordnungen widersetzt,
-5.79 der Wegweisungsentscheid in einer Empfangsstelle oder in einem besonderen Zentrum nach Artikel 26 Absatz 1bis AsylG eröffnet wird und
+5.82 der Wegweisungsentscheid in einer Empfangsstelle oder in einem besonderen Zentrum nach Artikel 26 Absatz 1bis AsylG eröffnet wird und
 der Vollzug der Wegweisung absehbar ist.
-6.80 der Wegweisungsentscheid aufgrund von Artikel 34 Absatz 2 Buchstabe d AsylG oder Artikel 64a Absatz 1 im Kanton eröffnet wird und
+6.83 der Wegweisungsentscheid aufgrund von Artikel 34 Absatz 2 Buchstabe d AsylG oder Artikel 64a Absatz 1 im Kanton eröffnet wird und
 der Vollzug der Wegweisung absehbar ist.
 
-2 Die Haft nach Absatz 1 Buchstabe b Ziffer 5 und Ziffer 6 darf höchstens dreissig
-
-Tage dauern. Die Hafttage sind an die Höchstdauer nach Artikel 79 anzurechnen.81
-3 …82
-
-76
-
-77
-
-78
-79
-
-80
-
-81
-
-32
-
-nem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
+Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
 ABl. L 50 vom 25.2.2003, S. 1.
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
@@ -2255,14 +2277,15 @@ BBl 2010 4455, 2011 7325).
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-
-Ausländerinnen und Ausländer. BG
 
 142.20
 
+Ausländergesetz
+
+2 Die Haft nach Absatz 1 Buchstabe b Ziffer 5 und Ziffer 6 darf höchstens dreissig
+
+Tage dauern. Die Hafttage sind an die Höchstdauer nach Artikel 79 anzurechnen.84
+3 …85
 4 Die für den Vollzug der Weg- oder Ausweisung notwendigen Vorkehren sind
 
 umgehend zu treffen.
@@ -2303,24 +2326,22 @@ Anordnung der Ausschaffungshaft nicht zulässig ist und eine andere mildere Mass
 2 Die Haft kann für einen Monat angeordnet werden. Sie kann mit Zustimmung der
 
 kantonalen richterlichen Behörde jeweils um zwei Monate verlängert werden, sofern
-die betroffene Person weiterhin nicht bereit ist, ihr Verhalten zu ändern und auszureisen. Vorbehalten bleibt Artikel 79.83
+die betroffene Person weiterhin nicht bereit ist, ihr Verhalten zu ändern und auszureisen. Vorbehalten bleibt Artikel 79.86
 3 Die Haft und deren Verlängerung werden von der Behörde des Kantons angeord-
 
 net, welcher für den Vollzug der Weg- oder Ausweisung zuständig ist. Befindet sich
 die betroffene Person gestützt auf die Artikel 75–77 bereits in Haft, so kann sie in
 Haft belassen werden, wenn die Voraussetzungen von Absatz 1 erfüllt sind.
-4 Die erstmalige Anordnung der Haft ist spätestens nach 96 Stunden durch eine
 
-richterliche Behörde auf Grund einer mündlichen Verhandlung zu überprüfen. Die
-Verlängerung der Haft ist auf Gesuch der inhaftierten Person von der richterlichen
-Behörde innerhalb von acht Arbeitstagen auf Grund einer mündlichen Verhandlung
-zu überprüfen. Die Prüfungsbefugnis richtet sich nach Artikel 80 Absätze 2 und 4.
-5 Die Haftbedingungen richten sich nach Artikel 81.
-6 Die Haft wird beendet, wenn:
-82
+84
 
-83
+85
 
+86
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
 Aufgehoben durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), mit Wirkung seit 1. Jan. 2011
 (AS 2010 5925; BBl 2009 8881).
@@ -2332,7 +2353,16 @@ EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
+
+4 Die erstmalige Anordnung der Haft ist spätestens nach 96 Stunden durch eine
+
+richterliche Behörde auf Grund einer mündlichen Verhandlung zu überprüfen. Die
+Verlängerung der Haft ist auf Gesuch der inhaftierten Person von der richterlichen
+Behörde innerhalb von acht Arbeitstagen auf Grund einer mündlichen Verhandlung
+zu überprüfen. Die Prüfungsbefugnis richtet sich nach Artikel 80 Absätze 2 und 4.
+5 Die Haftbedingungen richten sich nach Artikel 81.
+6 Die Haft wird beendet, wenn:
 
 a.
 
@@ -2351,7 +2381,7 @@ d.
 
 einem Haftentlassungsgesuch entsprochen wird.
 
-Art. 7984
+Art. 7987
 
 Maximale Haftdauer
 
@@ -2377,24 +2407,17 @@ Haftanordnung und Haftüberprüfung
 
 1 Die Haft wird von den Behörden des Kantons angeordnet, welcher für den Vollzug
 
-der Weg- oder Ausweisung zuständig ist. Für Personen, welche sich in den Empfangsstellen oder in besonderen Zentren nach Artikel 26 Absatz 1bis AsylG85 aufhalten, ist für die Anordnung der Vorbereitungshaft (Art. 75) der Standortkanton zuständig. In den Fällen nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5 wird die Haft
-vom BFM angeordnet.86
+der Weg- oder Ausweisung zuständig ist. Für Personen, welche sich in den Empfangsstellen oder in besonderen Zentren nach Artikel 26 Absatz 1bis AsylG88 aufhalten, ist für die Anordnung der Vorbereitungshaft (Art. 75) der Standortkanton zuständig. In den Fällen nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5 wird die Haft
+vom BFM angeordnet.89
 2 Die
 
 Rechtmässigkeit und die Angemessenheit der Haft sind spätestens nach
 96 Stunden durch eine richterliche Behörde aufgrund einer mündlichen Verhandlung
-zu überprüfen. Wurde die Ausschaffungshaft nach Artikel 77 angeordnet, so wird
-das Verfahren der Haftüberprüfung schriftlich durchgeführt.87
-
-2bis Bei einer Haft nach Artikel 76 Absatz 1 Buchstabe b Ziffer 6 wird die Rechtmässigkeit und Angemessenheit der Haft auf Antrag der inhaftierten Person durch eine
-richterliche Behörde in einem schriftlichen Verfahren überprüft. Diese Überprüfung
-
-84
-
-85
-86
 
 87
+
+88
+89
 
 34
 
@@ -2405,16 +2428,17 @@ SR 142.31
 Fassung gemäss Ziff. II des BG vom 28. Sept. 2012 (Dringliche Änderungen des
 Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
 BBl 2010 4455, 2011 7325).
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
-EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
-(AS 2010 5925; BBl 2009 8881).
-
-Ausländerinnen und Ausländer. BG
 
 142.20
 
+Ausländergesetz
+
+zu überprüfen. Wurde die Ausschaffungshaft nach Artikel 77 angeordnet, so wird
+das Verfahren der Haftüberprüfung schriftlich durchgeführt.90
+2bis Bei einer Haft nach Artikel 76 Absatz 1 Buchstabe b Ziffer 6 wird die Rechtmässigkeit und Angemessenheit der Haft auf Antrag der inhaftierten Person durch eine
+richterliche Behörde in einem schriftlichen Verfahren überprüft. Diese Überprüfung
 kann jederzeit beantragt werden. Bei einer Haft nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5 richtet sich die Zuständigkeit und das Verfahren zur Haftprüfung
-nach den Artikeln 105 Absatz 1, 108, 109 und 111 AsylG88.89
+nach den Artikeln 105 Absatz 1, 108, 109 und 111 AsylG91.92
 3 Die richterliche Behörde kann auf eine mündliche Verhandlung verzichten, wenn
 
 die Ausschaffung voraussichtlich innerhalb von acht Tagen nach der Haftanordnung
@@ -2448,26 +2472,24 @@ c.
 
 die inhaftierte Person eine freiheitsentziehende Strafe oder Massnahme antritt.
 
-Art. 8190
+Art. 8193
 
 Haftbedingungen
 
 1 Die Kantone sorgen dafür, dass eine von der inhaftierten Ausländerin oder dem
 
 inhaftierten Ausländer bezeichnete Person in der Schweiz benachrichtigt wird. Die
-inhaftierte Person kann mit ihrer Rechtsvertreterin oder ihrem Rechtsvertreter sowie
-mit Familienangehörigen und Konsularbehörden mündlich und schriftlich verkehren.
-2 Die Haft ist in geeigneten Räumlichkeiten zu vollziehen. Die inhaftierten Auslän-
-
-derinnen und Ausländer sind von Personen in Untersuchungshaft oder im Strafvollzug gesondert unterzubringen. Es ist ihnen soweit möglich geeignete Beschäftigung
-anzubieten.
-3 Den Bedürfnissen von Schutzbedürftigen, unbegleiteten Minderjährigen und Familien mit Minderjährigen ist bei der Ausgestaltung der Haft Rechnung zu tragen. Die
-
-88
-89
 
 90
 
+91
+92
+
+93
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
+EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
 SR 142.31
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 18. Juni 2010 betreffend die Übernahme der
 EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
@@ -2480,12 +2502,20 @@ EG-Rückführungsrichtlinie (Richtlinie 2008/115/EG), in Kraft seit 1. Jan. 2011
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
+inhaftierte Person kann mit ihrer Rechtsvertreterin oder ihrem Rechtsvertreter sowie
+mit Familienangehörigen und Konsularbehörden mündlich und schriftlich verkehren.
+2 Die Haft ist in geeigneten Räumlichkeiten zu vollziehen. Die inhaftierten Auslän-
+
+derinnen und Ausländer sind von Personen in Untersuchungshaft oder im Strafvollzug gesondert unterzubringen. Es ist ihnen soweit möglich geeignete Beschäftigung
+anzubieten.
+3 Den Bedürfnissen von Schutzbedürftigen, unbegleiteten Minderjährigen und Familien mit Minderjährigen ist bei der Ausgestaltung der Haft Rechnung zu tragen. Die
 Ausgestaltung der Haft richtet sich des Weiteren nach den Artikeln 16 Absatz 3 und
 17 der Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16.
-Dezember 200891 über gemeinsame Normen und Verfahren in den Mitgliedstaaten
+Dezember 200894 über gemeinsame Normen und Verfahren in den Mitgliedstaaten
 zur Rückführung illegal aufhältiger Drittstaatsangehöriger.
+
 Art. 82
 
 Finanzierung durch den Bund
@@ -2509,7 +2539,7 @@ einer Wegweisungsverfügung des BFM angeordnet wurde;
 
 d.
 
-Flüchtlinge, die nach Artikel 65 AsylG92 ausgewiesen werden.
+Flüchtlinge, die nach Artikel 65 AsylG95 ausgewiesen werden.
 
 11. Kapitel: Vorläufige Aufnahme
 Art. 83
@@ -2528,31 +2558,28 @@ dorthin gebracht werden kann.
 einer Weiterreise der Ausländerin oder des Ausländers in den Heimat-, Herkunftsoder in einen Drittstaat entgegenstehen.
 4 Der Vollzug kann für Ausländerinnen oder Ausländer unzumutbar sein, wenn sie
 in Situationen wie Krieg, Bürgerkrieg, allgemeiner Gewalt und medizinischer Notlage im Heimat- oder Herkunftsstaat konkret gefährdet sind.
-5 …93
-6 Die vorläufige Aufnahme kann von kantonalen Behörden beantragt werden.
-7 Die vorläufige Aufnahme nach den Absätzen 2 und 4 wird nicht verfügt, wenn die
 
-weg- oder ausgewiesene Person:
-
-91
-92
-93
+94
+95
 
 36
 
 ABl. L 348 vom 24.12.2008, S. 98.
 SR 142.31
-Aufgehoben durch Ziff. IV 2 des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-
-Ausländerinnen und Ausländer. BG
 
 142.20
 
+Ausländergesetz
+
+5 …96
+6 Die vorläufige Aufnahme kann von kantonalen Behörden beantragt werden.
+7 Die vorläufige Aufnahme nach den Absätzen 2 und 4 wird nicht verfügt, wenn die
+
+weg- oder ausgewiesene Person:
 a.
 
 zu einer längerfristigen Freiheitsstrafe im In- oder Ausland verurteilt wurde
-oder wenn gegen sie eine strafrechtliche Massnahme im Sinne von Artikel 64 oder 61 des Strafgesetzbuches94 angeordnet wurde;
+oder wenn gegen sie eine strafrechtliche Massnahme im Sinne von Artikel 64 oder 61 des Strafgesetzbuches97 angeordnet wurde;
 
 b.
 
@@ -2564,7 +2591,7 @@ c.
 
 die Unmöglichkeit des Vollzugs der Weg- oder Ausweisung durch ihr eigenes Verhalten verursacht hat.
 
-8 Flüchtlinge, bei denen Asylausschlussgründe nach Artikel 53 und 54 AsylG95 vorliegen, werden vorläufig aufgenommen.
+8 Flüchtlinge, bei denen Asylausschlussgründe nach Artikel 53 und 54 AsylG98 vorliegen, werden vorläufig aufgenommen.
 
 Art. 84
 
@@ -2580,7 +2607,7 @@ oder Ausweisung an, wenn die Voraussetzungen nicht mehr gegeben sind.
 
 vorläufige Aufnahme wegen Unzumutbarkeit oder Unmöglichkeit des Vollzuges
 (Art. 83 Abs. 2 und 4) aufheben und den Vollzug der Wegweisung anordnen, wenn
-Gründe nach Artikel 83 Absatz 7 gegeben sind.96
+Gründe nach Artikel 83 Absatz 7 gegeben sind.99
 4 Die vorläufige Aufnahme erlischt mit der definitiven Ausreise oder bei Erhalt einer
 
 Aufenthaltsbewilligung.
@@ -2590,7 +2617,26 @@ nen Ausländerinnen und Ausländern, die sich seit mehr als fünf Jahren in der
 Schweiz aufhalten, werden unter Berücksichtigung der Integration, der familiären
 Verhältnisse und der Zumutbarkeit einer Rückkehr in den Herkunftsstaat vertieft
 geprüft.
+
+96
+97
+98
+99
+
+Aufgehoben durch Ziff. IV 2 des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+SR 311.0
+SR 142.31
+Fassung gemäss Ziff. I 2 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+37
+
+142.20
 Art. 85
+
+Migration
 
 Ausgestaltung der vorläufigen Aufnahme
 
@@ -2598,28 +2644,8 @@ Ausgestaltung der vorläufigen Aufnahme
 
 Aufenthaltskanton zur Kontrolle für höchstens zwölf Monate ausgestellt und unter
 Vorbehalt von Artikel 84 verlängert.
-2 Für die Verteilung der vorläufig aufgenommenen Personen ist Artikel 27 AsylG97
+2 Für die Verteilung der vorläufig aufgenommenen Personen ist Artikel 27 AsylG100
 sinngemäss anwendbar.
-
-94
-95
-96
-
-97
-
-SR 311.0
-SR 142.31
-Fassung gemäss Ziff. I 2 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
-Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-SR 142.31
-
-37
-
-142.20
-
-Niederlassung und Aufenthalt
-
 3 Das Gesuch um einen Kantonswechsel ist von den vorläufig aufgenommenen Per-
 
 sonen beim BFM einzureichen. Dieses entscheidet unter Vorbehalt von Absatz 4
@@ -2653,10 +2679,10 @@ die Familie nicht auf Sozialhilfe angewiesen ist.
 
 8 Hat das BFM bei der Prüfung des Nachzugs nach Absatz 7 Anhaltspunkte dafür,
 
-dass ein Ungültigkeitsgrund nach Artikel 105 Ziffer 5 oder 6 ZGB98 vorliegt, so
+dass ein Ungültigkeitsgrund nach Artikel 105 Ziffer 5 oder 6 ZGB101 vorliegt, so
 meldet es dies der nach Artikel 106 ZGB zuständigen Behörde. Das Gesuch um
 Nachzug wird bis zur Entscheidung dieser Behörde sistiert. Erhebt die Behörde
-Klage, so wird das Gesuch bis zum Vorliegen des rechtskräftigen Urteils sistiert.99
+Klage, so wird das Gesuch bis zum Vorliegen des rechtskräftigen Urteils sistiert.102
 Art. 86
 
 Sozialhilfe und Krankenversicherung
@@ -2664,45 +2690,42 @@ Sozialhilfe und Krankenversicherung
 1 Die
 
 Kantone regeln die Festsetzung und die Ausrichtung der Sozialhilfe und
-der Nothilfe für vorläufig aufgenommene Personen. Die Bestimmungen der Artikel 80–84 AsylG100 für Asylsuchende sind anwendbar. Für vorläufig aufgenommene
+der Nothilfe für vorläufig aufgenommene Personen. Die Bestimmungen der Artikel 80–84 AsylG103 für Asylsuchende sind anwendbar. Für vorläufig aufgenommene
 Flüchtlinge gelten bezüglich Sozialhilfestandards die gleichen Bestimmungen wie
 für Flüchtlinge, denen die Schweiz Asyl gewährt hat.
+
+100
+101
+102
+
+SR 142.31
+SR 210
+Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+103 SR 142.31
+
+38
+
+142.20
+
+Ausländergesetz
+
 2 Bezüglich obligatorischer Krankenversicherung für vorläufig aufgenommene Per-
 
 sonen sind die entsprechenden Bestimmungen für Asylsuchende nach dem AsylG
-und dem Bundesgesetz vom 18. März 1994101 über die Krankenversicherung anwendbar.
+und dem Bundesgesetz vom 18. März 1994104 über die Krankenversicherung anwendbar.
 Art. 87
 
 Bundesbeiträge
 
 1 Der Bund zahlt den Kantonen für:
 
-98
-99
-
-SR 210
-Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-100 SR 142.31
-101 SR 832.10
-
-38
-
-Ausländerinnen und Ausländer. BG
-
-142.20
-
-a.
-
-jede vorläufig aufgenommene Person eine Pauschale nach den Artikeln 88
-Absätze 1 und 2 und 89 AsylG102 sowie einen Beitrag zur Förderung der sozialen Integration und der wirtschaftlichen Selbständigkeit der betroffenen
-Personen; diese Integrationspauschale kann von der Erreichung sozialpolitischer Ziele abhängig gemacht und auf bestimmte Gruppen eingeschränkt
-werden; der Bundesrat legt ihre Höhe fest;
-
+a.105 jede vorläufig aufgenommene Person eine Pauschale nach den Artikeln 88
+Absätze 1 und 2 und 89 des AsylG106;
 b.
 
 jeden vorläufig aufgenommenen Flüchtling eine Pauschale nach den Artikeln 88 Absatz 3 und 89 AsylG.
 
-c.103 Personen, deren vorläufige Aufnahme rechtskräftig aufgehoben wurde, die
+c.107 Personen, deren vorläufige Aufnahme rechtskräftig aufgehoben wurde, die
 Pauschale nach Artikel 88 Absatz 4 AsylG, sofern diese nicht bereits in einem früheren Zeitpunkt ausgerichtet worden ist.
 2 Die Übernahme der Ausreisekosten und die Ausrichtung von Rückkehrhilfe richten
 
@@ -2710,35 +2733,43 @@ sich nach den Artikeln 92 und 93 AsylG.
 3 Die Pauschalen nach Absatz 1 werden während längstens sieben Jahren nach der
 
 Einreise ausgerichtet.
-Art. 88104
+Art. 88108
 
 Sonderabgabepflicht
 
 Vorläufig aufgenommene Personen unterliegen der Sonderabgabepflicht sowie der
-Abnahme von Vermögenswerten nach den Artikeln 86 und 87 AsylG105. Die Bestimmungen des 2. Abschnitts des 5. Kapitels sowie das 10. Kapitel des AsylG sind
+Abnahme von Vermögenswerten nach den Artikeln 86 und 87 AsylG109. Die Bestimmungen des 2. Abschnitts des 5. Kapitels sowie das 10. Kapitel des AsylG sind
 anwendbar.
-Art. 88a106
+Art. 88a110
 
 Eingetragene Partnerschaft
 
 Die Bestimmungen dieses Kapitels über ausländische Ehegatten gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.
 
-102
-103
+104
+105
+106
+107
+108
+109
+110
 
+SR 832.10
+Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 SR 142.31
 Eingefügt durch Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 3709).
-104 Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 3709).
-105 SR 142.31
-106 Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+SR 142.31
+Eingefügt durch Ziff. I 1 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 
 39
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 12. Kapitel: Pflichten
 1. Abschnitt:
@@ -2785,25 +2816,25 @@ Einsicht in den Ausweis oder durch Nachfrage bei den zuständigen Behörden zu
 vergewissern, dass die Person, welche die Dienstleistung erbringt, zur Ausübung der
 Erwerbstätigkeit in der Schweiz berechtigt ist.
 
-2. Abschnitt: Pflichten der Transportunternehmen107
-Art. 92108
+2. Abschnitt: Pflichten der Transportunternehmen111
+Art. 92112
 
 Sorgfaltspflicht und Unterstützung durch die Behörden
 
 1 Die Luftverkehrs-, Strassentransport- und Schifffahrtsunternehmen, die im inter-
 
-nationalen Linienverkehr Personen befördern, sind verpflichtet, alle ihnen zumut107
+nationalen Linienverkehr Personen befördern, sind verpflichtet, alle ihnen zumut111
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-108 Fassung gemäss Art. 127 hiernach, in Kraft seit 12. Dez. 2008
+112 Fassung gemäss Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 (AS 2008 5405 Art. 2 Bst. a).
 
 40
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 baren Vorkehren zu treffen, damit nur Personen befördert werden, die über die für
 die Durchreise, Einreise oder Ausreise erforderlichen Reisedokumente verfügen.
@@ -2815,7 +2846,7 @@ transport- und Schifffahrtsunternehmen.
 kehrs-, Strassentransport- und Schifffahrtsunternehmen zusammen. Die Modalitäten
 der Zusammenarbeit sind in der Betriebsbewilligung oder in einer zwischen dem
 BFM und dem Unternehmen abgeschlossenen Vereinbarung zu regeln.
-Art. 93109
+Art. 93113
 
 Betreuungspflicht und Deckung der Kosten
 
@@ -2857,28 +2888,28 @@ die Ausschaffungskosten.
 
 4 Absatz 3 findet keine Anwendung, wenn der beförderten Person die Einreise in die
 
-Schweiz nach Artikel 22 AsylG110 bewilligt wurde. Der Bundesrat kann weitere
-Ausnahmen vorsehen, insbesondere für Ausnahmesituationen wie Krieg oder Naturkatastrophen.111
+Schweiz nach Artikel 22 AsylG114 bewilligt wurde. Der Bundesrat kann weitere
+Ausnahmen vorsehen, insbesondere für Ausnahmesituationen wie Krieg oder Naturkatastrophen.115
 5 Der Bundesrat kann auf der Grundlage der voraussichtlichen Aufwendungen eine
 
 Pauschale festlegen.
 6 Es können Sicherheiten verlangt werden.
-109
+113
 
 Fassung gemäss Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 (AS 2008 5405 Art. 2 Bst. a).
-110 SR 142.31
-111 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+114 SR 142.31
+115 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
 
 41
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
-Art. 94112
-Art. 95113
+Art. 94116
+Art. 95117
 
 Weitere Transportunternehmen
 
@@ -2899,7 +2930,7 @@ der Ausländerinnen und Ausländer.
 betroffene Person unter Androhung dieser Massnahme verwarnt werden.
 Art. 97
 
-Amtshilfe und Datenbekanntgabe114
+Amtshilfe und Datenbekanntgabe118
 
 1 Die mit dem Vollzug dieses Gesetzes betrauten Behörden unterstützen sich gegen-
 
@@ -2912,9 +2943,6 @@ Verlangen den Behörden nach Absatz 1 bekannt zu geben.
 3 Der Bundesrat bestimmt, welche Daten den Behörden nach Absatz 1 gemeldet
 
 werden müssen bei:
-
-112
-
 a.
 
 der Eröffnung von Strafuntersuchungen;
@@ -2929,23 +2957,28 @@ c.
 
 d.
 
-dem Bezug von Sozialhilfe.
+dem Bezug von Sozialhilfe;
+
+e.119 dem Bezug von Arbeitslosenentschädigung.
+116
 
 Aufgehoben durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der
 Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), mit Wirkung seit
 12. Dez. 2008 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-113 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+117 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-114 Für Daten im Zusammenhang mit Schwarzarbeit gelten die Art. 11 und 12 des BG vom
+118 Für Daten im Zusammenhang mit Schwarzarbeit gelten die Art. 11 und 12 des BG vom
 17. Juni 2005 gegen die Schwarzarbeit (SR 822.41).
+119 Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
+(AS 2013 4375; BBl 2010 4455, 2011 7325).
 
 42
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 Art. 98
-
-142.20
 
 Aufgabenverteilung
 
@@ -2955,10 +2988,10 @@ behörden oder den kantonalen Behörden vorbehalten sind.
 2 Der Bundesrat regelt die Ein- und Ausreise, die Zulassung sowie den Aufenthalt
 
 der Personen, die nach Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni
-2007115 mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind.116
+2007120 mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind.121
 3 Die Kantone bezeichnen die Behörden, welche für die ihnen übertragenen Aufgaben zuständig sind.
 
-Art. 98a117
+Art. 98a122
 
 Anwendung von polizeilichem Zwang und polizeilichen
 Massnahmen durch die Vollzugsbehörden
@@ -2966,8 +2999,8 @@ Massnahmen durch die Vollzugsbehörden
 Das mit dem Vollzug dieses Gesetzes beauftragte Personal darf zur Erfüllung seines
 Auftrags und, soweit die zu schützenden Rechtsgüter es rechtfertigen, polizeilichen
 Zwang und polizeiliche Massnahmen anwenden. Das Zwangsanwendungsgesetz
-vom 20. März 2008118 ist anwendbar.
-Art. 98b119
+vom 20. März 2008123 ist anwendbar.
+Art. 98b124
 
 Übertragung von Aufgaben im Visumverfahren an Dritte
 
@@ -3002,16 +3035,16 @@ und -sicherheit von den beauftragten Dritten eingehalten werden.
 
 nach Absatz 1 beauftragt werden können.
 
-115
-116
+120
+121
 
 SR 192.12
 Fassung gemäss Art. 35 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-117 Eingefügt durch Anhang Ziff. 2 des Zwangsanwendungsgesetzes vom 20. März 2008,
+122 Eingefügt durch Anhang Ziff. 2 des Zwangsanwendungsgesetzes vom 20. März 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5463; BBl 2006 2489).
-118 SR 364
-119 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+123 SR 364
+124 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
 der Notenaustausche betreffend das Visa-Informationssystem), in Kraft seit 1. Jan. 2011
 (AS 2010 2063 5761; BBl 2009 4245).
 
@@ -3019,7 +3052,7 @@ der Notenaustausche betreffend das Visa-Informationssystem), in Kraft seit 1. Ja
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 Art. 99
 
@@ -3029,7 +3062,7 @@ Der Bundesrat legt fest, in welchen Fällen Kurzaufenthalts-, Aufenthalts- und N
 BFM zur Zustimmung zu unterbreiten sind. Dieses kann die Zustimmung verweigern oder den kantonalen Entscheid einschränken.
 Art. 100
 
-Internationale Verträge120
+Internationale Verträge125
 
 1 Der Bundesrat fördert bilaterale und multilaterale Migrationspartnerschaften mit
 
@@ -3038,7 +3071,7 @@ Migrationsbereich zu stärken sowie die illegale Migration und deren negative Fo
 zu mindern.
 2 Der Bundesrat kann mit ausländischen Staaten oder internationalen Organisationen
 
-Abkommen abschliessen über:121
+Abkommen abschliessen über:126
 a.
 
 die Visumpflicht und die Durchführung der Grenzkontrolle;
@@ -3076,27 +3109,27 @@ die Rechtsstellung von Personen nach Artikel 98 Absatz 2.
 
 keiten Leistungen und Vorteile gewähren oder vorenthalten. Er berücksichtigt dabei
 die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der Beziehungen der
-Schweiz zum betroffenen Staat.122
+Schweiz zum betroffenen Staat.127
 4 Die zuständigen Departemente können mit ausländischen Behörden oder inter-
 
 nationalen Organisationen Vereinbarungen über die technische Durchführung von
-Abkommen nach Absatz 2 treffen.123
-120
+Abkommen nach Absatz 2 treffen.128
+125
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-121 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+126 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-122 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+127 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-123 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+128 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
 
 44
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 5 Bis
 
@@ -3104,9 +3137,9 @@ zum Abschluss eines Rückübernahmeabkommens im Sinne von Absatz 2
 Buchstabe b kann das Eidgenössische Justiz- und Polizeidepartement mit den zuständigen ausländischen Behörden und im Einvernehmen mit dem Eidgenössischen
 Departement für auswärtige Angelegenheiten Vereinbarungen abschliessen, in denen
 organisatorische Fragen im Zusammenhang mit der Rückkehr von Ausländerinnen
-und Ausländern in ihren Heimatstaat sowie mit der Rückkehrhilfe und der Wiedereingliederung geregelt werden.124
+und Ausländern in ihren Heimatstaat sowie mit der Rückkehrhilfe und der Wiedereingliederung geregelt werden.129
 
-Art. 100a125
+Art. 100a130
 
 Einsatz von Dokumentenberaterinnen und Dokumentenberatern
 
@@ -3123,8 +3156,8 @@ tätig und üben keine hoheitliche Funktion aus.
 von Dokumentenberaterinnen und Dokumentenberatern abschliessen.
 
 14. Kapitel:
-Datenschutz, Datenbearbeitung und Informationssysteme126
-Art. 101127
+Datenschutz, Datenbearbeitung und Informationssysteme131
+Art. 101132
 
 Datenbearbeitung
 
@@ -3132,24 +3165,24 @@ Das BFM, die zuständigen Ausländerbehörden der Kantone und, in seinem Zustän
 Dritten bearbeiten oder bearbeiten lassen, soweit sie diese Daten zur Erfüllung ihrer
 gesetzlichen Aufgaben benötigen.
 
-124
+129
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-125 Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle,
+130 Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle,
 Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft
 seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-126 Fassung gemäss Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
+131 Fassung gemäss Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
 Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in
 Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-127 Fassung gemäss Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+132 Fassung gemäss Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
 
 45
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 Art. 102
 
@@ -3162,7 +3195,7 @@ sowie bei ausländerrechtlichen Verfahren die Erhebung biometrischer Daten anord
 2 Der Bundesrat legt fest, welche biometrischen Daten erhoben werden, und er regelt
 
 den Zugriff.
-Art. 102a128
+Art. 102a133
 
 Biometrische Daten für Ausweise
 
@@ -3181,7 +3214,7 @@ betreffenden Person erforderlich ist.
 3 Die kantonalen Migrationsbehörden können die gespeicherten und aufbewahrten
 
 Daten zur Erneuerung eines Ausweises verwenden.
-Art. 102b129
+Art. 102b134
 
 Kontrolle der Identität der Ausweisinhaberinnen oder -inhaber
 
@@ -3214,24 +3247,24 @@ Art. 103
 
 Ankunft von Flugpassagieren kann mit technischen Erkennungsverfahren
 überwacht werden. Die für die Grenzkontrolle zuständigen Behörden (Art. 7 und 9)
-verwenden die dabei erhobenen Daten:130
+verwenden die dabei erhobenen Daten:135
 
-128
+133
 
 Eingefügt durch Art. 2 Ziff. I des BB vom 18. Juni 2010 (Weiterentwicklung des
 Schengen-Besitzstands und Einführung biometrischer Daten im Ausländerausweis), in
 Kraft seit 24. Jan. 2011 (AS 2011 175; BBl 2010 51).
-129 Eingefügt durch Art. 2 Ziff. I des BB vom 18. Juni 2010 (Weiterentwicklung des
+134 Eingefügt durch Art. 2 Ziff. I des BB vom 18. Juni 2010 (Weiterentwicklung des
 Schengen-Besitzstands und Einführung biometrischer Daten im Ausländerausweis), in
 Kraft seit 24. Jan. 2011 (AS 2011 175; BBl 2010 51).
-130 Fassung des zweiten Satzes gemäss Art. 127 hiernach, in Kraft seit 12. Dez. 2008
+135 Fassung des zweiten Satzes gemäss Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 (AS 2008 5405 Art. 2 Bst. a).
 
 46
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 a.
 
@@ -3244,7 +3277,7 @@ um bei allen einreisenden Personen einen Vergleich mit den in Fahndungssystemen 
 2 Die zuständigen Behörden melden dem NDB, wenn sie durch diese Überwachung
 
 eine konkrete Gefährdung der inneren oder der äusseren Sicherheit feststellen. Sie
-können mit der Meldung die entsprechenden Daten weiterleiten.131
+können mit der Meldung die entsprechenden Daten weiterleiten.136
 3 Die erhobenen Daten müssen innerhalb von 30 Tagen gelöscht werden. Falls sie
 
 für ein hängiges straf-, asyl- oder ausländerrechtliches Verfahren benötigt werden,
@@ -3254,8 +3287,8 @@ kann der Bundesrat vorsehen, dass bestimmte Daten länger aufbewahrt werden.
 die Kosten der Überwachung nach Absatz 1 ausrichten.
 5 Der Bundesrat regelt die Spezifikationen, denen ein Gesichtserkennungssystem
 
-genügen muss, sowie die Einzelheiten des Überwachungsverfahrens und die Weitergabe von Informationen an den NDB.132
-Art. 103a133
+genügen muss, sowie die Einzelheiten des Überwachungsverfahrens und die Weitergabe von Informationen an den NDB.137
+Art. 103a138
 
 Automatisierte Grenzkontrolle am Flughafen
 
@@ -3273,21 +3306,21 @@ a.
 
 b.
 
-sich auf das Abkommen vom 21. Juni 1999134 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
-ihren Mitgliedstaaten andererseits über die Freizügigkeit oder auf das Übereinkommen vom 4. Januar 1960135 zur Errichtung der Europäischen Freihandelsassoziation berufen können.
+sich auf das Abkommen vom 21. Juni 1999139 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
+ihren Mitgliedstaaten andererseits über die Freizügigkeit oder auf das Übereinkommen vom 4. Januar 1960140 zur Errichtung der Europäischen Freihandelsassoziation berufen können.
 
 3 Die Teilnahme erfordert einen biometrischen Pass oder eine Teilnehmerkarte, auf
 
 der die biometrischen Daten gespeichert werden. Zur Ausstellung der Teilnehmer-
 
-131
+136
 
-132
+137
 
-133
+138
 
-134
-135
+139
+140
 
 Fassung gemäss Ziff. I 2 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
 Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
@@ -3305,7 +3338,7 @@ SR 0.632.31
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 karte können die für die Grenzkontrolle zuständigen Behörden biometrische Daten
 erheben.
@@ -3324,7 +3357,7 @@ sind vorgängig über den Zweck der Datenbearbeitung und die Kategorien der Date
 Teilnahme am automatisierten Grenzkontrollverfahren, die Organisation und den
 Betrieb des Informationssystems sowie den Katalog der im Informationssystem zu
 bearbeitenden Personendaten.
-Art. 104136
+Art. 104141
 
 Meldepflicht der Luftverkehrsunternehmen
 
@@ -3336,8 +3369,8 @@ unmittelbar nach Abschluss des Check-In Personendaten der beförderten Passagier
 zu melden. Das BFM bestimmt, an welche Stelle die Meldung erfolgen muss.
 2 Zu melden sind die folgenden Datenkategorien:
 
-a.137 Personalien (Name, Vornamen, Geschlecht, Geburtsdatum, Staatsangehörigkeit);
-b.138 Nummer, Ausstellerstaat und Art des mitgeführten Reisedokuments;
+a.142 Personalien (Name, Vornamen, Geschlecht, Geburtsdatum, Staatsangehörigkeit);
+b.143 Nummer, Ausstellerstaat und Art des mitgeführten Reisedokuments;
 c.
 
 Zielflughafen in der Schweiz;
@@ -3363,20 +3396,20 @@ Anzahl der mit dem betreffenden Flug beförderten Personen.
 Luftverkehrsunternehmen informieren die betroffenen Passagiere über die
 Datenweitergabe.
 
-136
+141
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-137 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
+142 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
 24. Jan. 2011 (AS 2011 95; BBl 2010 51).
-138 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
+143 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
 24. Jan. 2011 (AS 2011 95; BBl 2010 51).
 
 48
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 4 Das BFM kann mit den Luftverkehrsunternehmen Vereinbarungen über die tech-
 
@@ -3450,7 +3483,7 @@ Ausländer oder die Angehörigen nicht gefährdet werden:
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 a.
 
@@ -3521,20 +3554,22 @@ g.
 Angaben über strafrechtliche Verfahren, soweit dies im konkreten Fall zur
 Abwicklung der Rückübernahme und zur Wahrung der öffentlichen Sicherheit und Ordnung im Heimatstaat erforderlich ist und dadurch die betroffene
 Person nicht gefährdet wird; Artikel 2 des Rechtshilfegesetzes vom 20. März
-1981139 gilt sinngemäss.
+1981144 gilt sinngemäss.
 
 3 Zum
 
 Zweck der Durchbeförderung Angehöriger von Drittstaaten können dem
 anderen Vertragsstaat folgende Daten bekannt gegeben werden:
 
-139
+144
 
 50
 
 SR 351.1
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 a.
 
@@ -3548,21 +3583,19 @@ c.
 
 Angaben über die Regelung des Aufenthalts und erteilte Visa.
 
-142.20
-
 4 Die
 
 Zweckbindung, allfällige Sicherheitsmassnahmen sowie die zuständigen
 Behörden sind im Rückübernahme- oder Transitabkommen festzulegen.
-Art. 108 und 109140
+Art. 108 und 109145
 
-Art. 109a141
+Art. 109a146
 
 Abfrage der Daten des zentralen Visa-Informationssystems
 
 1 Das zentrale Visa-Informationssystem (C-VIS) enthält die Visadaten aller Staaten,
 
-für welche die Verordnung (EG) Nr. 767/2008142 in Kraft ist.
+für welche die Verordnung (EG) Nr. 767/2008147 in Kraft ist.
 2 Folgende Behörden können die Daten des C-VIS online abfragen:
 
 a.
@@ -3574,7 +3607,7 @@ und die Grenzposten der kantonalen Polizeibehörden: im Rahmen des Visumverfahre
 b.
 
 das BFM: zur Bestimmung des Staates, der in Anwendung der Verordnung
-(EG) Nr. 343/2003143 für die Prüfung eines Asylgesuchs zuständig ist, und
+(EG) Nr. 343/2003148 für die Prüfung eines Asylgesuchs zuständig ist, und
 im Rahmen der Prüfung eines Asylgesuchs, wenn die Schweiz für dessen
 Bearbeitung zuständig ist;
 
@@ -3587,18 +3620,18 @@ d.
 
 das Grenzwachtkorps und die kantonalen Polizeibehörden, die Personenkontrollen durchführen: zur Identifikation der Personen, welche die Voraussetzungen für die Einreise in das Hoheitsgebiet der Schweiz oder den Aufenthalt in der Schweiz nicht oder nicht mehr erfüllen.
 
-140
-141
+145
+146
 
 Siehe Art. 126 Abs. 6 hiernach.
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
 Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in
 Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-142 Verordnung (EG) Nr. 767/2008 des Europäischen Parlaments und des Rates vom
+147 Verordnung (EG) Nr. 767/2008 des Europäischen Parlaments und des Rates vom
 9. Juli 2008 über das Visa-Informationssystem (VIS) und den Datenaustausch zwischen
 den Mitgliedstaaten über Visa für einen kurzfristigen Aufenthalt (VIS-Verordnung),
 ABl. L 218 vom 13.8.2008, S. 60.
-143 Verordnung (EG) Nr. 343/2003 des Rates vom 18. Feb. 2003 zur Festlegung der Kriterien
+148 Verordnung (EG) Nr. 343/2003 des Rates vom 18. Feb. 2003 zur Festlegung der Kriterien
 und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
 von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
 ist, ABl. L 50 vom 25.2.2003, S. 1.
@@ -3607,9 +3640,9 @@ ist, ABl. L 50 vom 25.2.2003, S. 1.
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
-3 Folgende Behörden können im Sinn des Beschlusses 2008/633/JI144 zur Verhü-
+3 Folgende Behörden können im Sinn des Beschlusses 2008/633/JI149 zur Verhü-
 
 tung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten
 bei der zentralen Zugangsstelle nach Absatz 4 bestimmte Daten des C-VIS beantragen:
@@ -3633,15 +3666,15 @@ die kantonalen Polizei- und Strafverfolgungsbehörden und die Polizeibehörden d
 
 Zugangsstelle im Sinn von Artikel 3 Absatz 3 des Beschlusses
 2008/633/JI ist die Einsatzzentrale des fedpol.
-Art. 109b145
+Art. 109b150
 
-Art. 109c146
+Art. 109c151
 
 Ausführungsbestimmungen zum C-VIS
 
 Der Bundesrat regelt:
 
-144
+149
 
 a.
 
@@ -3668,25 +3701,25 @@ den Katalog der Straftaten nach Artikel 109a Absatz 3.
 Beschluss 2008/633/JI des Rates vom 23. Juni 2008 über den Zugang der benannten
 Behörden der Mitgliedstaaten und von Europol zum Visa-Informationssystem (VIS)
 für Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer und sonstiger schwerwiegender Straftaten, ABl. L 218 vom 13.8.2008, S. 129.
-145 Noch nicht in Kraft.
-146 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
+150 Noch nicht in Kraft.
+151 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
 Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in
 Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
 
 52
 
-Ausländerinnen und Ausländer. BG
-
-Art. 109d147
-
 142.20
+
+Ausländergesetz
+
+Art. 109d152
 
 Informationsaustausch mit EU-Mitgliedstaaten, für welche
 die Verordnung (EG) Nr. 767/2008 noch nicht in Kraft ist
 
 Die Mitgliedstaaten der Europäischen Union, für welche die Verordnung (EG)
-Nr. 767/2008148 noch nicht in Kraft getreten ist, können ihre Anträge um Informationen an die Behörden nach Artikel 109a Absatz 3 richten.
-Art. 110149
+Nr. 767/2008153 noch nicht in Kraft getreten ist, können ihre Anträge um Informationen an die Behörden nach Artikel 109a Absatz 3 richten.
+Art. 110154
 
 Personendossier- und Dokumentationssystem
 
@@ -3696,25 +3729,25 @@ Art. 111
 
 Informationssysteme für Reisepapiere
 
-1 Das BFM150 führt ein Informationssystem zur Ausstellung von schweizerischen
+1 Das BFM155 führt ein Informationssystem zur Ausstellung von schweizerischen
 
 Reisedokumenten und Bewilligungen zur Wiedereinreise an Ausländerinnen und
-Ausländer (ISR).151
+Ausländer (ISR).156
 2 Das ISR enthält folgende Daten:
 
-a.152 Name, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Adresse, Grösse, Gesichtsbild, Fingerabdrücke, Name und Vornamen
+a.157 Name, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Adresse, Grösse, Gesichtsbild, Fingerabdrücke, Name und Vornamen
 der Eltern, Ledigname der Eltern, Unterschrift, Dossiernummer sowie Personennummer;
 
-147
-
-148
-
-149
-
-150
-151
-
 152
+
+153
+
+154
+
+155
+156
+
+157
 
 b.
 
@@ -3750,7 +3783,7 @@ Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die bio
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 e.
 
@@ -3763,15 +3796,15 @@ Angaben zu den verlorenen Reisedokumenten.
 
 3 Zur Prüfung, ob die gesuchstellende Person wegen eines Verbrechens oder Verge-
 
-hens ausgeschrieben ist, erfolgt eine automatische Abfrage im automatisierten Polizeifahndungssystem RIPOL.153
+hens ausgeschrieben ist, erfolgt eine automatische Abfrage im automatisierten Polizeifahndungssystem RIPOL.158
 4 Die gestützt auf Absatz 2 erfassten Daten werden von Mitarbeiterinnen und Mitar-
 
-beitern des BFM154, die mit der Ausstellung von schweizerischen Reisedokumenten
-und Bewilligungen zur Wiedereinreise befasst sind, bearbeitet.155
+beitern des BFM159, die mit der Ausstellung von schweizerischen Reisedokumenten
+und Bewilligungen zur Wiedereinreise befasst sind, bearbeitet.160
 5 Das BFM kann die gestützt auf Absatz 2 erfassten Daten folgenden Behörden oder
 
 Stellen durch ein Abrufverfahren zugänglich machen, soweit diese die Daten zur
-Erfüllung ihrer Aufgaben benötigen:156
+Erfüllung ihrer Aufgaben benötigen:161
 a.
 
 der mit der Ausfertigung der Reisepapiere beauftragten Stelle;
@@ -3785,21 +3818,21 @@ c.
 den von den Kantonen bezeichneten Polizeistellen, zur Identitätsabklärung
 und zur Aufnahme von Meldungen verlorener Reisepapiere;
 
-d.157 den von den Kantonen bezeichneten Behörden oder Stellen, zur Entgegennahme von Gesuchen um Ausstellung von Reisepapieren;
-e.158 den von den Kantonen bezeichneten Behörden oder Stellen, zur Erfassung
+d.162 den von den Kantonen bezeichneten Behörden oder Stellen, zur Entgegennahme von Gesuchen um Ausstellung von Reisepapieren;
+e.163 den von den Kantonen bezeichneten Behörden oder Stellen, zur Erfassung
 des Gesichtsbilds und der Fingerabdrücke.
 6 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-153
-
-154
-155
-
-156
-
-157
-
 158
+
+159
+160
+
+161
+
+162
+
+163
 
 54
 
@@ -3818,11 +3851,11 @@ Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Best
 Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
 24. Jan. 2011 (AS 2011 95; BBl 2010 51).
 
-Ausländerinnen und Ausländer. BG
-
 142.20
 
-14bis. Kapitel:159
+Ausländergesetz
+
+14bis. Kapitel:164
 Datenschutz im Rahmen der Schengen-Assoziierungsabkommen
 Art. 111a
 
@@ -3880,7 +3913,7 @@ Datenaustausch
 der Sorgfaltspflicht nach Artikel 92 und der Betreuungspflicht nach Artikel 93
 notwendigen Personendaten austauschen.
 
-159
+164
 
 Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 (AS 2008 5405 Art. 2 Bst. a).
@@ -3889,11 +3922,11 @@ Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 2 Zu diesem Zweck können sie namentlich die Personendaten nach Artikel 111b
 Absatz 2 Buchstaben b–d bekannt geben und abrufen.
-3 Die Artikel 111a, 111d und 111f gelten sinngemäss.160
+3 Die Artikel 111a, 111d und 111f gelten sinngemäss.165
 
 Art. 111d
 
@@ -3931,36 +3964,36 @@ Schutz der betroffenen Person gewährleisten.
 
 Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die
 Modalitäten der Garantieerbringung.
-Art. 111e161
+Art. 111e166
 Art. 111f
 
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes
-oder der Kantone.162 Der Inhaber der Datensammlung erteilt auch Auskunft über die
+oder der Kantone.167 Der Inhaber der Datensammlung erteilt auch Auskunft über die
 verfügbaren Angaben zur Herkunft der Daten.
 
-160
+165
 
 Fassung gemäss Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und
 justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
 (AS 2010 3387 3418; BBl 2009 6749).
-161 Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+166 Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
 (AS 2010 3387 3418; BBl 2009 6749).
-162 Fassung gemäss Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und
+167 Fassung gemäss Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und
 justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
 (AS 2010 3387 3418; BBl 2009 6749).
 
 56
 
-Ausländerinnen und Ausländer. BG
+Ausländergesetz
 
 142.20
 
-Art. 111g und 111h163
+Art. 111g und 111h168
 
-14ter. Kapitel:164 Eurodac
+14ter. Kapitel:169 Eurodac
 Art. 111i
 1 Die Grenzposten und die Polizeibehörden der Kantone und Gemeinden nehmen
 
@@ -4006,27 +4039,27 @@ c.
 
 die Staatsangehörigkeit eines Staates erhalten hat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist.
 
-163
+168
 
 Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
 und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
 (AS 2010 3387 3418; BBl 2009 6749).
-164 Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008
+169 Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008
 (AS 2008 5405 Art. 2 Bst. a).
 
 57
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
-6 Auf die Verfahren nach den Absätzen 1–5 sind die Artikel 102b–102g AsylG165
+6 Auf die Verfahren nach den Absätzen 1–5 sind die Artikel 102b–102g AsylG170
 anwendbar.
 
 15. Kapitel: Rechtsschutz
 Art. 112
 
-…166
+…171
 
 1 Das Verfahren der Bundesbehörden richtet sich nach den allgemeinen Bestimmun-
 
@@ -4034,7 +4067,7 @@ gen der Bundesrechtspflege.
 2 Die Bestimmungen über den Fristenstillstand finden in den Verfahren nach den
 
 Artikeln 65 und 76 Absatz 1 Buchstabe b Ziffer 5 keine Anwendung.
-Art. 113 und 114167
+Art. 113 und 114172
 
 16. Kapitel: Strafbestimmungen und administrative Sanktionen
 Art. 115
@@ -4069,22 +4102,22 @@ Ausreise aus der Schweiz oder aus dem Transitraum eines schweizerischen Flughafe
 
 kann bei rechtswidrig ein- oder ausgereisten Ausländerinnen und Ausländern abgesehen werden, sofern sie sofort ausgeschafft werden.
 
-165
-166
+170
+171
 
 SR 142.31
 Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
-167 Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+172 Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
 
 58
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 Art. 116
-
-142.20
 
 Förderung der rechtswidrigen Ein- und Ausreise sowie
 des rechtswidrigen Aufenthalts
@@ -4096,7 +4129,7 @@ a.
 im In- oder Ausland einer Ausländerin oder einem Ausländer die rechtswidrige Ein- oder Ausreise oder den rechtswidrigen Aufenthalt in der Schweiz
 erleichtert oder vorbereiten hilft;
 
-abis.168 vom Inland aus einer Ausländerin oder einem Ausländer die rechtswidrige
+abis.173 vom Inland aus einer Ausländerin oder einem Ausländer die rechtswidrige
 Ein-, Durch- oder Ausreise oder den rechtswidrigen Aufenthalt in einem
 Schengen-Staat erleichtert oder vorbereiten hilft.
 b.
@@ -4142,7 +4175,7 @@ eine Geldstrafe zu verbinden.
 Straftaten nach Absatz 1 begeht, wird mit Freiheitsstrafe bis zu drei Jahren oder
 Geldstrafe bestraft. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 
-168
+173
 
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit
 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
@@ -4151,7 +4184,7 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 Art. 118
 
@@ -4231,11 +4264,11 @@ kann der Bundesrat Bussen bis zu 5000 Franken vorsehen.
 
 60
 
-Ausländerinnen und Ausländer. BG
-
-Art. 120a169
-
 142.20
+
+Ausländergesetz
+
+Art. 120a174
 
 Sorgfaltspflichtsverletzung der Transportunternehmen
 
@@ -4260,7 +4293,7 @@ das Transportunternehmen zur Beförderung einer Person genötigt wurde;
 
 d.
 
-die Einreise der beförderten Person in die Schweiz nach Artikel 22 AsylG170
+die Einreise der beförderten Person in die Schweiz nach Artikel 22 AsylG175
 bewilligt wurde;
 
 e.
@@ -4268,11 +4301,11 @@ e.
 der Bundesrat weitere Ausnahmen vorgesehen hat, insbesondere bei Krieg
 oder Naturkatastrophen.
 
-3 In leichten Fällen kann von einer Busse abgesehen werden.171
+3 In leichten Fällen kann von einer Busse abgesehen werden.176
 4 Besteht eine Vereinbarung über die Zusammenarbeit nach Artikel 92 Absatz 3, so
 
 wird dies bei der Festlegung der Busse berücksichtigt.
-Art. 120b172
+Art. 120b177
 
 Verletzung der Meldepflicht der Luftverkehrsunternehmen
 
@@ -4290,22 +4323,22 @@ Meldepflicht zu verhindern.
 
 wird dies bei der Festlegung der Busse berücksichtigt.
 
-169
+174
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-170 SR 142.31
-171 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
+175 SR 142.31
+176 Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Anpassung von Bestimmungen betreffend die Erfassung von Daten im Bereich der Migration, in Kraft seit
 24. Jan. 2011 (AS 2011 95; BBl 2010 51).
-172 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
+177 Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008
 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
 
 61
 
 142.20
-Art. 120c173
+Art. 120c178
 
-Niederlassung und Aufenthalt
+Migration
 
 Gemeinsame Bestimmungen für die Bestrafung
 der Transportunternehmen
@@ -4313,18 +4346,18 @@ der Transportunternehmen
 1 Die Verletzung der Sorgfaltspflicht (Art. 120a) oder der Meldepflicht (Art. 120b)
 
 wird auch verfolgt, wenn sie im Ausland begangen wurde. Artikel 6 Absätze 3 und 4
-des Strafgesetzbuches174 ist sinngemäss anwendbar.
+des Strafgesetzbuches179 ist sinngemäss anwendbar.
 2 Die Vertretung des Transportunternehmens richtet sich nach Artikel 102a des
 Strafgesetzbuches.
 3 Die Strafverfolgung verjährt in sieben und die Strafe in fünf Jahren.
 
-Art. 120d175
+Art. 120d180
 
 Zweckwidriges Bearbeiten von Personendaten im C-VIS
 
 Wer Personendaten des C-VIS für andere als die in Artikel 109a vorgesehenen
 Zwecke bearbeitet, wird mit Busse bestraft.
-Art. 120e176
+Art. 120e181
 
 Strafverfolgung
 
@@ -4336,21 +4369,21 @@ aufnimmt.
 2 Zuständig für die Verfolgung und Beurteilung der Widerhandlungen nach den
 
 Artikeln 120a und 120b ist in erster Instanz das BFM. Das Bundesgesetz vom
-22. März 1974177 über das Verwaltungsstrafrecht ist anwendbar, soweit das vorliegende Gesetz keine abweichenden Bestimmungen enthält.
+22. März 1974182 über das Verwaltungsstrafrecht ist anwendbar, soweit das vorliegende Gesetz keine abweichenden Bestimmungen enthält.
 Art. 121
 
 Einziehung und Sicherstellung von Reisedokumenten
 
 Verfälschte und gefälschte Reisedokumente sowie echte Reisedokumente, die missbräuchlich verwendet wurden, können auf Weisung des BFM von den schweizerischen Auslandvertretungen, den Grenzposten sowie den zuständigen kantonalen
 Behörden eingezogen oder zur Weitergabe an den Berechtigten sichergestellt werden.
-173
+178
 
-174
-175
+179
+180
 
-176
+181
 
-177
+182
 
 62
 
@@ -4367,11 +4400,11 @@ Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Üb
 Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
 SR 313.0
 
-Ausländerinnen und Ausländer. BG
+142.20
+
+Ausländergesetz
 
 Art. 122
-
-142.20
 
 Administrative Sanktionen und Kostenübernahme
 
@@ -4429,7 +4462,7 @@ bleibt das bisherige Recht anwendbar.
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
 3 Die Fristen nach Artikel 47 Absatz 1 beginnen mit dem Inkrafttreten dieses Geset-
 
@@ -4440,19 +4473,19 @@ sind dessen Strafbestimmungen anzuwenden, sofern sie für den Täter milder sind
 5 Artikel 107 gilt nur für die nach dem 1. März 1999 abgeschlossenen Rücküber-
 
 nahme- und Transitabkommen.
-6 Mit dem Inkrafttreten des Bundesgesetzes vom 20. Juni 2003178 über das Informa-
+6 Mit dem Inkrafttreten des Bundesgesetzes vom 20. Juni 2003183 über das Informa-
 
 tionssystem für den Ausländer- und den Asylbereich werden die Artikel 108 und 109
 aufgehoben.
-Art. 126a179
+Art. 126a184
 
 Übergangsbestimmungen zur Änderung vom 16. Dezember 2005
-des AsylG180
+des AsylG185
 
 1 Entsteht vor Inkrafttreten der Änderung vom 16. Dezember 2005 des AsylG ein
 
 Zwischen- oder Schlussabrechnungsgrund nach Artikel 87 des AsylG in der Fassung
-vom 26. Juni 1998181, so erfolgen die Zwischen- oder Schlussabrechnung und die
+vom 26. Juni 1998186, so erfolgen die Zwischen- oder Schlussabrechnung und die
 Saldierung des Kontos nach bisherigem Recht.
 2 Der Bundesrat regelt das Abrechnungsverfahren sowie den Umfang und die Dauer
 
@@ -4473,37 +4506,37 @@ vorläufig aufgenommen sind, neues Recht. Wurde eine vorläufige Aufnahme gestü
 Absätze 1 und 2 und 89 des AsylG aus, während längstens sieben Jahren seit der
 Einreise. Der Bund richtet den Kantonen für Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des AsylG vorläufig aufgenommen
 sind, zusätzlich einen einmaligen Beitrag aus, der namentlich die berufliche Integration erleichtern soll. Der Bundesrat legt die Höhe fest.
-178
-179
+183
+184
 
 SR 142.51
 Eingefügt durch Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 3709).
-180 SR 142.31
-181 AS 1999 2262
+185 SR 142.31
+186 AS 1999 2262
 
 64
 
-Ausländerinnen und Ausländer. BG
-
 142.20
+
+Ausländergesetz
 
 6 Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des
 
 AsylG hängigen Verfahren nach Artikel 20 Absatz 1 Buchstabe b des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG)
-in der Fassung vom 19. Dezember 2003182 gilt bisheriges Recht.
+in der Fassung vom 19. Dezember 2003187 gilt bisheriges Recht.
 7 Ist die vorläufige Aufnahme vor Inkrafttreten der Änderung vom 16. Dezember
 
 2005 des AsylG rechtskräftig aufgehoben worden, so zahlt der Bund den Kantonen
 eine einmalige Pauschale von 15 000 Franken, sofern diese Personen die Schweiz
 noch nicht verlassen haben.
-Art. 126b183
+Art. 126b188
 
 Übergangsbestimmungen zur Änderung vom 11. Dezember 2009
 
 Bis zum Inkrafttreten des nationalen Visumsystems lauten die Artikel 109c und
 120d wie folgt:
-…184
+…189
 Art. 127
 
 Koordination mit den Abkommen über die Assoziierung
@@ -4511,7 +4544,7 @@ an Schengen
 
 Mit dem Inkrafttreten der Schengen-Assoziierungsabkommen wird das vorliegende
 Gesetz wie folgt angepasst:
-…185
+…190
 Art. 128
 
 Referendum und Inkrafttreten
@@ -4519,16 +4552,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2008186
-Artikel 92–95 sowie 127: 12. Dezember 2008187
+Datum des Inkrafttretens: 1. Januar 2008191
+Artikel 92–95 sowie 127: 12. Dezember 2008192
 
-182
-183
-
-184
-185
-186
 187
+188
+
+189
+190
+191
+192
 
 AS 2004 1633
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die
@@ -4543,49 +4576,49 @@ Art. 2 Bst. a der V vom 26. Nov. 2008 (AS 2008 5405 Art. 2 Bst. a)
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
-Anhang 1188
+Anhang 1193
 (Art. 2 Abs. 4 und 64a Abs. 4)
 
 1. Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-188
-
-189
-190
-191
-192
 193
+
+194
+195
+196
+197
+198
 
 66
 
 a.
 
-Abkommen vom 26. Oktober 2004189 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 2004194 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 2004190 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004195 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 2004191 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004196 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 2005192 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005197 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 2008193 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 2008198 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
@@ -4598,39 +4631,39 @@ SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-Ausländerinnen und Ausländer. BG
+Ausländergesetz
 
 142.20
 
 2. Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-194
-195
-196
-197
+199
+200
+201
+202
 
 a.
 
-Abkommen vom 26. Oktober 2004194 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004199 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004195 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004200 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008196 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+Protokoll vom 28. Februar 2008201 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008197 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008202 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
@@ -4643,21 +4676,21 @@ SR 0.142.395.141
 
 142.20
 
-Niederlassung und Aufenthalt
+Migration
 
-Anhang 2198
+Anhang 2203
 (Art. 125)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 26. März 1931199 über Aufenthalt und Niederlassung der
+Das Bundesgesetz vom 26. März 1931204 über Aufenthalt und Niederlassung der
 Ausländer wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…200
+…205
 
-198
-199
+203
+204
 
 Ursprünglich: Anhang.
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
@@ -4665,6 +4698,6 @@ Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Z
 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2,
 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745, 2007 359 Anhang Ziff. 1]
-200 Die Änderungen können unter AS 2007 5437 konsultiert werden.
+205 Die Änderungen können unter AS 2007 5437 konsultiert werden.
 
 68
