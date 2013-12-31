@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.170"
 title: "Dekret über die Zivilstandskreise"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/527/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/118"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Zivilstandskreise
-Vom 4. November 2003 (Stand 1. Januar 2004)
+Vom 4. November 2003 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 27 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
@@ -23,15 +23,13 @@ beschliesst:
 1
 Im Kanton Aargau bestehen die im Anhang umschriebenen Zivilstandskreise.
 § 2
+1
 Die Kreise und Ämter sind innerhalb von fünf Monaten seit Inkrafttreten dieses
 Dekrets zu errichten.
-
-1
-
 § 3
+1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 2004 in Kraft.
-1
 
 Aarau, 4. November 2003
 
@@ -44,15 +42,53 @@ i.V. MEIER
 
 SAR 210.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2003 S. 315
 
 1
 
 210.170
 
-Anhang
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.08.2013
 
-Anhang
+2
+
+Inkrafttreten
+01.01.2014
+
+Element
+Anhang 1
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2013/7-7
+
+210.170
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 1
+
+Beschluss
+20.08.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2013/7-7
+
+3
+
+210.170
+Anhang 1) (Stand 1. Januar 2014)
 
 Verzeichnis der Zivilstandskreise
 Name
@@ -68,7 +104,7 @@ Aarau
 
 Aarau, Biberstein, Buchs, Densbüren,
 Erlinsbach, Gränichen, Küttigen,
-Oberentfelden, Rohr, Suhr, Unterentfelden
+Oberentfelden, Suhr, Unterentfelden
 
 Aarburg
 
@@ -84,46 +120,45 @@ Baden, Birmenstorf, Ennetbaden, Freienwil,
 Gebenstorf, Obersiggenthal, Turgi,
 Untersiggenthal, Würenlingen
 
-Birr
-
-Birr
-
-Birr, Birrhard, Habsburg, Hausen, Lupfig,
-Mülligen, Scherz
-
 Bremgarten
 
 Bremgarten
 
 Arni, Berikon, Bremgarten, Eggenwil,
-Fischbach-Göslikon, Hermetschwil-Staffeln,
-Islisberg, Jonen, Oberlunkhofen, OberwilLieli, Rudolfstetten-Friedlisberg,
-Unterlunkhofen, Widen, Zufikon
+Fischbach-Göslikon, Islisberg, Jonen,
+Oberlunkhofen, Oberwil-Lieli,
+Rudolfstetten-Friedlisberg, Unterlunkhofen,
+Widen, Zufikon
 
 Brugg
 
 Brugg
 
-Bözen, Brugg, Effingen, Elfingen,
-Gallenkirch, Linn, Mönthal, Oberbözberg,
-Remigen, Riniken, Rüfenach, Stilli,
-Umiken, Unterbözberg, Villigen, Windisch
+Auenstein, Birr, Birrhard, Bözberg, Bözen,
+Brugg, Effingen, Elfingen, Habsburg,
+Hausen, Lupfig, Mönthal, Mülligen,
+Remigen, Riniken, Rüfenach, Scherz,
+Schinznach, Schinznach-Bad, Thalheim,
+Veltheim, Villigen, Villnachern, Windisch
 
 Laufenburg
 
 Laufenburg
 
-Eiken, Etzgen, Frick, Gansingen, GipfOberfrick, Herznach, Hornussen, Hottwil,
-Ittenthal, Kaisten, Laufenburg, Mettau,
-Münchwilen, Oberhof, Oberhofen,
-Oeschgen, Schwaderloch, Sisseln, Sulz,
-Ueken, Wil, Wittnau, Wölflinswil, Zeihen
+Eiken, Frick, Gansingen, Gipf-Oberfrick,
+Herznach, Hornussen, Kaisten, Laufenburg,
+Mettauertal, Münchwilen, Oberhof,
+Oeschgen, Schwaderloch, Sisseln, Ueken,
+Wittnau, Wölflinswil, Zeihen
+
+1)
+
+Anhang zum Dekret über die Zivilstandskreise vom 4. November 2003 (SAR 210.170)
+(AGS 2013/7-7)
 
 1
 
 210.170
-
-Anhang
 
 Name des Kreises Sitz des Amtes
 
@@ -170,10 +205,10 @@ Muri
 
 Muri
 
-Aristau, Beinwil (Freiamt), Benzenschwil,
-Besenbüren, Bettwil, Boswil, Bünzen,
-Buttwil, Geltwil, Kallern, Merenschwand,
-Muri, Rottenschwil, Waltenschwil
+Aristau, Beinwil (Freiamt), Besenbüren,
+Bettwil, Boswil, Bünzen, Buttwil, Geltwil,
+Kallern, Merenschwand, Muri,
+Rottenschwil, Waltenschwil
 
 Rheinfelden
 
@@ -183,14 +218,6 @@ Hellikon, Kaiseraugst, Magden, Möhlin,
 Mumpf, Obermumpf, Olsberg, Rheinfelden,
 Schupfart, Stein, Wallbach, Wegenstetten,
 Zeiningen, Zuzgen
-
-Schinznach-Dorf
-
-Schinznach-Dorf
-
-Auenstein, Oberflachs, Schinznach-Bad,
-Schinznach-Dorf, Thalheim, Veltheim,
-Villnachern
 
 Schöftland
 
@@ -212,8 +239,6 @@ Sins
 
 210.170
 
-Anhang
-
 Name des Kreises Sitz des Amtes
 
 Kreisgemeinden
@@ -222,17 +247,15 @@ Wettingen
 
 Wettingen
 
-Killwangen, Neuenhof, Oberehrendingen,
-Spreitenbach, Unterehrendingen, Wettingen,
-Würenlos
+Ehrendingen, Killwangen, Neuenhof,
+Spreitenbach, Wettingen, Würenlos
 
 Wohlen
 
 Wohlen
 
-Büttikon, Dottikon, Hägglingen, Hilfikon,
-Niederwil, Sarmenstorf, Uezwil,
-Villmergen, Wohlen
+Büttikon, Dottikon, Hägglingen, Niederwil,
+Sarmenstorf, Uezwil, Villmergen, Wohlen
 
 Zofingen
 
@@ -242,30 +265,26 @@ Bottenwil, Brittnau, Murgenthal, Rothrist,
 Safenwil, Strengelbach, Vordemwald,
 Zofingen
 
-Zurzach
+Bad Zurzach
 
-Zurzach
+Bad Zurzach
 
 Baldingen, Böbikon, Endingen, Fisibach,
 Kaiserstuhl, Lengnau, Mellikon, Rekingen,
 Rietheim, Rümikon, Schneisingen,
-Siglistorf, Tegerfelden, Unterendingen,
-Wislikofen, Zurzach
-
-Bergdietikon 1)
+Siglistorf, Tegerfelden, Wislikofen, Bad
+Zurzach
 
 Dietikon ZH
 
-Bergdietikon
+Dietikon ZH
+
+Bergdietikon 1)
 
 1)
 
-Wird mit dem Zivilstandskreis Dietikon ZH vereinigt.
+Zugehörigkeit zum Zivilstandskreis Dietikon ZH gemäss Vereinbarung zwischen den
+Regierungsräten der Kantone Aargau und Zürich betreffend Zivilstandsdienst der Gemeinde
+Bergdietikon vom 23. März 2004 und 26. Mai 2004 (SAR 210.175)
 
 3
-
-210.170
-
-4
-
-Anhang
