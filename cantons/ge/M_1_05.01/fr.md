@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/178449/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -56,7 +56,8 @@ particulière
 à la réalisation ultérieure d’un plan d’ensemble.
 collective
 
-2 Une entreprise d’améliorations foncières est réputée collective lorsque le projet de travaux émane d’un syndicat ou d’une ou de plusieurs communes.
+2 Une entreprise d'améliorations foncières est réputée collective lorsque le projet de travaux émane d'un syndicat, d'une ou de plusieurs communes ou d'une autre entité servant des
+intérêts généraux.(11)
 Art. 7 Exécution des travaux
 Les travaux doivent être exécutés conformément au projet qui a été approuvé par la direction générale (4).
 Art. 8 Modifications
@@ -70,7 +71,8 @@ a) 20% du coût total des travaux s’ils sont effectués par une entreprise par
 b) 30% du coût total des travaux effectués par une commune;
 c) 35% du coût total des travaux effectués par un syndicat d’améliorations foncières;
 d) 40% du coût total des travaux effectués par un syndicat de remaniement parcellaire;
-e) 30% des frais d’entretien des ouvrages collectifs d’améliorations foncières.
+e) 30% des frais d’entretien des ouvrages collectifs d’améliorations foncières;
+f) 40% du coût total des travaux effectués par une autre entité, telle que notamment la Fondation pour les zones agricoles spéciales. (11)
 2 Seuls les travaux approuvés par la direction générale (4) sont subventionnés.
 Art. 10 Décision
 1 Le Conseil d’Etat décide du taux de subventionnement des syndicats.
@@ -174,8 +176,8 @@ Art. 31 Délibération
 1 L’assemblée délibère et statue valablement quel que soit le nombre des propriétaires présents.
 2 Elle ne traite que les objets inscrits à l’ordre du jour.
 3 Lorsqu’un cinquième des membres présents le demande, le vote peut avoir lieu au bulletin secret.
-Art. 32 Procès-verbal
 
+Art. 32 Procès-verbal
 1 Un procès-verbal est rédigé par le secrétaire lors de chaque assemblée.
 2 Il est lu et approuvé à l’assemblée suivante.
 
@@ -255,8 +257,8 @@ Art. 49 Prise de position préalable
 motivent leur prise de position préalable.
 2 Dans le même délai, les autorités exécutives des communes consultées font part de leurs observations motivées à la direction générale (4).
 3 Les administrations communales ou les services publics qui n’ont pas fait d’observations dans les délais sont présumés favorables au projet.
-Art. 50 Synthèse
 
+Art. 50 Synthèse
 La direction générale (4) réunit l’ensemble des remarques et en fait la synthèse.
 Art. 51 Prises de position favorables
 Procédure
@@ -340,6 +342,7 @@ Art. 67 Dissolution du syndicat
 Lors de l’assemblée générale convoquée pour procéder à la dissolution du syndicat, le comité présente :
 a) le rapport final sur l’exécution des travaux;
 b) le rapport final sur les comptes;
+
 c) l’attribution des soldes éventuels.
 
 Section 5(2) Emolument
@@ -417,6 +420,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 03.09.2012
 10. n.t. : 2/2, 22 (note), 22 phr. 1
 29.05.2013
+11. n. : 9/1f; n.t. : 6/2
+24.07.2013
 
 30.12.1989
 07.01.1995
@@ -431,3 +436,4 @@ Modifications :
 07.07.2011
 03.09.2012
 05.06.2013
+01.01.2014
