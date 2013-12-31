@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Verordnung des VBS vom 28. November 2003 über die vordienstliche Ausbildung (VAusb-VBS)"
 short: "VAusb-VBS"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 512.151
 
 (VAusb-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2008)
+vom 28. November 2003 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 2 und 7 der Verordnung vom 26. November 20031
@@ -62,13 +62,17 @@ Train- und Veterinärkurse;
 
 f.
 
-Schmiedekurse.
+Schmiedekurse;
 
+g.2 Sanitätskurse.
 2 Sie untersteht dem Heer.
 
 AS 2003 4603
 1
 SR 512.15
+2
+Eingefügt durch Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3807).
 
 1
 
@@ -119,12 +123,18 @@ Schmiedekurse
 
 Kompetenzzentrum Armeetiere
 
+g.3 Sanitätskurse
+
+Lehrverband Logistik / Sanität der
+Logistikbasis der Armee
+
 2 Die leitenden Organisationseinheiten können im Einvernehmen mit dem Kom-
 
 mandanten Heer die Durchführung von Ausbildungskursen an militärische Gesellschaften und Dachverbände übertragen.
-3 Die Durchführung von Funkaufklärer-, Militärmusik- und Schmiedekurse kann
+3 Die Durchführung von Funkaufklärer-, Militärmusik-, Schmiede- und Sanitätskur-
 
-durch die leitenden Organisationseinheiten im Einvernehmen mit dem Kommandanten Heer vertraglich an Dritte übertragen werden.
+sen kann durch die leitenden Organisationseinheiten im Einvernehmen mit dem
+Kommandanten Heer vertraglich an Dritte übertragen werden.4
 Art. 4
 
 Teilnahme
@@ -146,7 +156,22 @@ Entschädigungen und Vergütungen
 2 Die Durchführung von Lager wird nur einmal pro Jahr und Fachbereich entschä-
 
 digt.
+
+3
+4
+
+2
+
+Eingefügt durch Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3807).
+Fassung gemäss Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3807).
+
+Vordienstliche Ausbildung. V des VBS
+
 Art. 7
+
+512.151
 
 Versand und Portokosten
 
@@ -156,14 +181,7 @@ bände erfolgt durch die leitenden Organisationseinheiten.
 2 Die Portokosten von Einzelsendungen werden den militärischen Gesellschaften
 
 und Dachverbänden gemäss Generalrechnung zurückerstattet.
-
-2
-
-Vordienstliche Ausbildung – V des VBS
-
 Art. 8
-
-512.151
 
 Drucksachen
 
@@ -199,8 +217,19 @@ Revisionsstelle
 Die Ausbildung Heer ist Revisionsstelle für die vordienstliche Ausbildung.
 
 4. Abschnitt: Schlussbestimmungen
-Art. 122
+Art. 125
+
+5
+
+Aufgehoben durch Ziff. V 4 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+3
+
+512.151
 Art. 13
+
+Ausbildung
 
 Fachtechnische Weisungen
 
@@ -210,18 +239,7 @@ fachtechnische Weisungen.
 2 Sie legen darin insbesondere die Leiter, die teilnahmeberechtigten Jahrgänge und
 
 die weiteren Teilnahmevoraussetzungen fest.
-
-2
-
-Aufgehoben durch Ziff. V 4 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-3
-
-512.151
 Art. 14
-
-Ausbildung
 
 Vollzug
 
@@ -230,14 +248,14 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 18. Dezember 19753 über die militärtechnische Vorbildung wird aufgehoben.
+Die Verordnung des EMD vom 18. Dezember 19756 über die militärtechnische Vorbildung wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-3
+6
 
 4
 
@@ -245,7 +263,7 @@ In der AS nicht veröffentlicht.
 
 512.151
 
-Vordienstliche Ausbildung – V des VBS
+Vordienstliche Ausbildung. V des VBS
 
 Anhang
 (Art. 6 Abs. 1)
