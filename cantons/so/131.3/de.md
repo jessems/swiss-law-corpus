@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/76508/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/76510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. Januar 2013)
+Vom 28. Oktober 1997 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -38,10 +38,10 @@ Feldbrunnen-St. Niklaus
 Hubersdorf
 b)
 Bezirk Bucheggberg
-1.
-Mühledorf
+1.*
+…
 2.*
-Kyburg-Buchegg
+Buchegg (inkl. Bürgergemeinde Kyburg-Buchegg)
 3.*
 Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal,
 Balm)
@@ -153,14 +153,14 @@ Rüttenen
 Selzach
 c)
 Bezirk Bucheggberg
-1.
-Aetigkofen
-2.
-Aetingen
+1.*
+…
+2.*
+…
 3.*
 …
-4.
-Bibern
+4.*
+…
 5.
 Biezwil
 2
@@ -171,16 +171,15 @@ d)
 
 e)
 
-6.
-Brügglen
+6.*
+…
 7.*
 …
-8.
-Gossliwil
-9.
-Hessigkofen
-10.
-Küttigkofen
+8.*
+…
+9.*
+…
+10.* …
 11.* …
 12.* Lüsslingen-Nennigkofen
 13
@@ -192,8 +191,7 @@ Lüterswil-Gächliwil
 17.* …
 18.
 Schnottwil
-19.
-Tscheppach
+19.* …
 20.
 Unterramsern
 Bezirk Wasseramt
@@ -477,6 +475,7 @@ Schnottwil
 Tscheppach
 20.
 Unterramsern
+21.* Mühledorf
 Bezirk Wasseramt
 1.
 Aeschi
@@ -526,8 +525,6 @@ Bezirk Thal
 …
 2.
 Balsthal
-3.*
-…
 
 131.3
 
@@ -537,8 +534,8 @@ g)
 
 h)
 
-i)
-
+3.*
+…
 4.*
 …
 5.
@@ -621,15 +618,17 @@ Trimbach
 Winznau
 12.
 Wisen
-Bezirk Dorneck
-1.*
-…
+
 7
 
 131.3
+i)
 
 k)
 
+Bezirk Dorneck
+1.*
+…
 2.*
 …
 3.
@@ -697,13 +696,11 @@ Mattenhof)
 Oberdorf (Langendorf, Lommiswil, Oberdorf)
 8.
 Selzach (Selzach)
-9.
-St. Niklaus (Feldbrunnen, St. Niklaus, Steingrubenquartier der
-Stadt Solothurn, Riedholz, Rüttenen)
 
 8
 
 131.3
+9.
 b)
 
 c)
@@ -712,6 +709,8 @@ d)
 
 e)
 
+St. Niklaus (Feldbrunnen, St. Niklaus, Steingrubenquartier der
+Stadt Solothurn, Riedholz, Rüttenen)
 Bezirke Wasseramt und Bucheggberg
 1.
 Aeschi (Aeschi, Bolken, Etziken, Hüniken, Steinhof, Ortsteil
@@ -785,13 +784,10 @@ Hägendorf-Rickenbach (Hägendorf-Rickenbach)
 Kappel (Boningen, Kappel)
 7.
 Olten(Olten, Starrkirch-Wil)
-8.
-Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
-9.
-Walterswil-Rothacker (Walterswil-Rothacker)
 9
 
 131.3
+
 f)
 
 g)
@@ -800,6 +796,10 @@ h)
 
 10
 
+8.
+Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
+9.
+Walterswil-Rothacker (Walterswil-Rothacker)
 10.
 Wangen (Wangen)
 Bezirk Gösgen
@@ -1800,6 +1800,38 @@ Inkrafttreten
 
 01.01.2013
 
+26.06.2013
+
+01.01.2014
+
+26.06.2013
+
+01.01.2014
+
+26.06.2013
+26.06.2013
+26.06.2013
+26.06.2013
+26.06.2013
+26.06.2013
+26.06.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+26.06.2013
+
+01.01.2014
+
+26.06.2013
+
+01.01.2014
+
 Element
 § 1 Abs. 1, g),
 3.
@@ -1812,6 +1844,22 @@ Element
 5.
 § 3 Abs. 1, g),
 5.
+§ 1 Abs. 1, b),
+1.
+§ 1 Abs. 1, b),
+2.
+§ 2 Abs. 1, c), 1.
+§ 2 Abs. 1, c), 2.
+§ 2 Abs. 1, c), 4.
+§ 2 Abs. 1, c), 6.
+§ 2 Abs. 1, c), 8.
+§ 2 Abs. 1, c), 9.
+§ 2 Abs. 1, c),
+10.
+§ 2 Abs. 1, c),
+19.
+§ 3 Abs. 1, c),
+21.
 
 Änderung
 aufgehoben
@@ -1837,6 +1885,38 @@ aufgehoben
 
 GS 2012, 60
 
+aufgehoben
+
+GS 2013, 27
+
+geändert
+
+GS 2013, 27
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+
+aufgehoben
+
+GS 2013, 27
+
+eingefügt
+
+GS 2013, 27
+
 17
 
 131.3
@@ -1846,6 +1926,10 @@ Element
 3.
 § 1 Abs. 1, a),
 4.
+§ 1 Abs. 1, b),
+1.
+§ 1 Abs. 1, b),
+2.
 § 1 Abs. 1, b),
 2.
 § 1 Abs. 1, b),
@@ -1887,10 +1971,6 @@ Element
 § 1 Abs. 1, h),
 1.
 § 1 Abs. 1, i)
-§ 1 Abs. 1, i), 1.
-§ 1 Abs. 1, i), 2.
-§ 2 Abs. 1, b),
-3.
 
 18
 
@@ -1914,6 +1994,14 @@ eingefügt
 
 -
 
+26.06.2013
+
+01.01.2014
+
+aufgehoben
+
+GS 2013, 27
+
 24.01.2006
 
 01.01.2006
@@ -1921,6 +2009,14 @@ eingefügt
 eingefügt
 
 -
+
+26.06.2013
+
+01.01.2014
+
+geändert
+
+GS 2013, 27
 
 24.06.2009
 
@@ -2063,31 +2159,33 @@ eingefügt
 -
 
 24.06.2009
-24.06.2009
-04.09.2012
-08.05.2001
 
 01.01.2010
-01.01.2010
-01.01.2013
-01.01.2001
 
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
-GS 2012, 60
 -
 
 131.3
 Element
+§ 1 Abs. 1, i), 1.
+§ 1 Abs. 1, i), 2.
+§ 2 Abs. 1, b),
+3.
 § 2 Abs. 1, b),
 7.
 § 2 Abs. 1, b),
 10.
+§ 2 Abs. 1, c), 1.
+§ 2 Abs. 1, c), 2.
 § 2 Abs. 1, c), 3.
+§ 2 Abs. 1, c), 4.
+§ 2 Abs. 1, c), 6.
 § 2 Abs. 1, c), 7.
+§ 2 Abs. 1, c), 8.
+§ 2 Abs. 1, c), 9.
+§ 2 Abs. 1, c),
+10.
 § 2 Abs. 1, c),
 11.
 § 2 Abs. 1, c),
@@ -2098,6 +2196,8 @@ Element
 16.
 § 2 Abs. 1, c),
 17.
+§ 2 Abs. 1, c),
+19.
 § 2 Abs. 1, d),
 9.
 § 2 Abs. 1, d),
@@ -2121,32 +2221,32 @@ Element
 2.
 § 2 Abs. 1, h),
 4.
-§ 2 Abs. 1, h),
-6.
-§ 2 Abs. 1, h),
-8.
-§ 2 Abs. 1, h),
-9.
-§ 2 Abs. 1, i), 1.
-§ 2 Abs. 1, i), 2.
-§ 2 Abs. 1, i), 6.
-§ 2 Abs. 1, i), 7.
-§ 2 Abs. 1, i), 8.
-§ 2 Abs. 1, i),
-10.
-§ 2 Abs. 1, k),
-2.
 
 Beschluss
-29.01.2003
+24.06.2009
+04.09.2012
+08.05.2001
 
 Inkrafttreten
-01.01.2003
+01.01.2010
+01.01.2013
+01.01.2001
 
 Änderung
+eingefügt
+eingefügt
 aufgehoben
 
 GS Fundstelle
+GS 2012, 60
+-
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
 -
 
 08.12.2010
@@ -2157,16 +2257,48 @@ aufgehoben
 
 -
 
+26.06.2013
+26.06.2013
 24.06.2009
+26.06.2013
+26.06.2013
 24.06.2009
+26.06.2013
+26.06.2013
+26.06.2013
+
+01.01.2014
+01.01.2014
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2014
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+GS 2013, 27
+
 24.01.2006
 
-01.01.2010
-01.01.2010
 01.01.2006
 
-aufgehoben
-aufgehoben
 aufgehoben
 
 -
@@ -2202,6 +2334,14 @@ GS 2012, 40
 aufgehoben
 
 -
+
+26.06.2013
+
+01.01.2014
+
+aufgehoben
+
+GS 2013, 27
 
 05.11.2003
 
@@ -2294,12 +2434,75 @@ aufgehoben
 
 -
 
+19
+
+131.3
+Element
+§ 2 Abs. 1, h),
+6.
+§ 2 Abs. 1, h),
+8.
+§ 2 Abs. 1, h),
+9.
+§ 2 Abs. 1, i), 1.
+§ 2 Abs. 1, i), 2.
+§ 2 Abs. 1, i), 6.
+§ 2 Abs. 1, i), 7.
+§ 2 Abs. 1, i), 8.
+§ 2 Abs. 1, i),
+10.
+§ 2 Abs. 1, k),
+2.
+§ 3 Abs. 1, b),
+3.
+§ 3 Abs. 1, b),
+7.
+§ 3 Abs. 1, c),
+11.
+§ 3 Abs. 1, c),
+15.
+§ 3 Abs. 1, c),
+17.
+§ 3 Abs. 1, c),
+21.
+§ 3 Abs. 1, d),
+10.
+§ 3 Abs. 1, d),
+11.
+§ 3 Abs. 1, d),
+20.
+§ 3 Abs. 1, e),
+1.
+§ 3 Abs. 1, e),
+3.
+§ 3 Abs. 1, e),
+4.
+§ 3 Abs. 1, e),
+6.
+§ 3 Abs. 1, f), 6.
+§ 3 Abs. 1, g),
+5.
+§ 3 Abs. 1, g),
+11.
+§ 3 Abs. 1, h),
+2.
+§ 3 Abs. 1, h),
+4.
+§ 3 Abs. 1, h),
+8.
+
+20
+
+Beschluss
 24.01.2006
 
+Inkrafttreten
 01.01.2006
 
+Änderung
 aufgehoben
 
+GS Fundstelle
 -
 
 24.02.2002
@@ -2349,75 +2552,12 @@ aufgehoben
 
 -
 
-19
-
-131.3
-Element
-§ 3 Abs. 1, b),
-3.
-§ 3 Abs. 1, b),
-7.
-§ 3 Abs. 1, c),
-11.
-§ 3 Abs. 1, c),
-15.
-§ 3 Abs. 1, c),
-17.
-§ 3 Abs. 1, d),
-10.
-§ 3 Abs. 1, d),
-11.
-§ 3 Abs. 1, d),
-20.
-§ 3 Abs. 1, e),
-1.
-§ 3 Abs. 1, e),
-3.
-§ 3 Abs. 1, e),
-4.
-§ 3 Abs. 1, e),
-6.
-§ 3 Abs. 1, f), 6.
-§ 3 Abs. 1, g),
-5.
-§ 3 Abs. 1, g),
-11.
-§ 3 Abs. 1, h),
-2.
-§ 3 Abs. 1, h),
-4.
-§ 3 Abs. 1, h),
-8.
-§ 3 Abs. 1, h),
-9.
-§ 3 Abs. 1, i), 1.
-§ 3 Abs. 1, i), 2.
-§ 3 Abs. 1, i), 6.
-§ 3 Abs. 1, i), 7.
-§ 3 Abs. 1, i), 8.
-§ 3 Abs. 1, i),
-10.
-§ 3 Abs. 1, k),
-2.
-§ 5 Abs. 1, b),
-1.
-§ 5 Abs. 1, b),
-2.
-§ 5 Abs. 1, b),
-4.
-
-20
-
-Beschluss
 29.01.2003
 
-Inkrafttreten
 01.01.2003
 
-Änderung
 aufgehoben
 
-GS Fundstelle
 -
 
 29.01.2003
@@ -2451,6 +2591,14 @@ geändert
 aufgehoben
 
 -
+
+26.06.2013
+
+01.01.2014
+
+eingefügt
+
+GS 2013, 27
 
 05.11.2003
 
@@ -2551,12 +2699,47 @@ aufgehoben
 
 -
 
+131.3
+Element
+§ 3 Abs. 1, h),
+9.
+§ 3 Abs. 1, i), 1.
+§ 3 Abs. 1, i), 2.
+§ 3 Abs. 1, i), 6.
+§ 3 Abs. 1, i), 7.
+§ 3 Abs. 1, i), 8.
+§ 3 Abs. 1, i),
+10.
+§ 3 Abs. 1, k),
+2.
+§ 5 Abs. 1, b),
+1.
+§ 5 Abs. 1, b),
+2.
+§ 5 Abs. 1, b),
+4.
+§ 5 Abs. 1, b),
+5.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+2.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+7.
+
+Beschluss
 11.11.1998
 
+Inkrafttreten
 01.01.1998
 
+Änderung
 aufgehoben
 
+GS Fundstelle
 -
 
 11.05.2005
@@ -2614,30 +2797,12 @@ aufgehoben
 
 -
 
-131.3
-Element
-§ 5 Abs. 1, b),
-5.
-§ 6 Abs. 1, c), 2.
-§ 6 Abs. 1, d),
-1.
-§ 6 Abs. 1, d),
-2.
-§ 6 Abs. 1, e),
-6.
-§ 6 Abs. 1, e),
-7.
-
-Beschluss
 24.06.2009
 
-Inkrafttreten
 01.01.2009
 
-Änderung
 aufgehoben
 
-GS Fundstelle
 -
 
 11.03.2008
