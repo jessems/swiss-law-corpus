@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165"
 title: "Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/813.165-080.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/813.165-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23576"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -85,12 +85,12 @@ Die Behandlung der Patientinnen und Patienten erfolgt ambulant oder stationär. 
 <sup>2</sup> Patientinnen und Patienten mit einer halbprivaten Behandlung haben in der Regel Anspruch auf
 
 - a. Unterbringung in einem Zweierzimmer,
-- b. Behandlung durch die Leitende Ärztin oder den Leitenden Arzt oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
+- b. [^8] Behandlung durch die zuständige Kaderärztin oder den zuständigen Kaderarzt (Leitende/r Ärztin/Arzt oder eine/n andere/n Fachärztin/Facharzt mit entsprechender Berechtigung); sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
 
 <sup>3</sup> Patientinnen und Patienten mit einer privaten Behandlung haben in der Regel Anspruch auf
 
 - a. Unterbringung in einem Einerzimmer,
-- b. Behandlung durch die Chefärztin oder den Chefarzt oder eine Stellvertretung mit entsprechender Berechtigung.
+- b. [^8] Behandlung durch die in der Regel fachlich abschliessend zuständige Kaderärztin oder den zuständigen Kaderarzt (Chefärztin/ Chefarzt oder Leitende/r Ärztin/Arzt oder eine Stellvertretung mit entsprechender Berechtigung).
 
 ###### § 9 Weitere Leistungen
 
@@ -174,7 +174,7 @@ Für Sonderleistungen wie besondere Transporte oder Berichte und Gutachten für 
 
 ###### § 19[^6] Ein- und Austrittstag
 
-Das KSW stellt die Ein- und Austrittstage bei stationärer Behandlung nach der Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)[^8] zu vollen Ansätzen in Rechnung.
+Das KSW stellt die Ein- und Austrittstage bei stationärer Behandlung nach der Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)[^9] zu vollen Ansätzen in Rechnung.
 
 ###### § 20 Übertritt
 
@@ -184,7 +184,7 @@ Beim Übertritt einer Patientin oder eines Patienten in die Halbprivat- oder Pri
 
 <sup>1</sup> Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des Spitalaufenthalts Urlaub, so verrechnet das KSW die Taxen für die versicherte Kategorie für höchstens drei Tage.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^10]
 
 ###### § 22 Taxermässigung
 
@@ -194,7 +194,7 @@ Das KSW kann die Taxen für Leistungen angemessen ermässigen, wenn sie für ein
 
 ###### § 23 Grundsatz
 
-<sup>1</sup> Das KSW gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich oder das Kantonsspital Winterthur vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz[^10].[^6]
+<sup>1</sup> Das KSW gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich oder das Kantonsspital Winterthur vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz[^11].[^6]
 
 <sup>2</sup> Es nimmt andere Patientinnen oder Patienten auf, soweit es die räumlichen und personellen Verhältnisse gestatten.
 
@@ -205,7 +205,7 @@ Das KSW kann die Taxen für Leistungen angemessen ermässigen, wenn sie für ein
 <sup>1</sup> Vorgängig oder bei der Aufnahme legt die Patientin oder der Patient folgende Unterlagen vor:
 
 - a. einen Personalausweis oder einen gleichwertigen Ausweis,
-- b. [^11] eine Kranken- und/oder Unfallversichertenkarte,
+- b. [^12] eine Kranken- und/oder Unfallversichertenkarte,
 - c. die unterzeichnete Eintrittserklärung mit der Angabe, in welcher Leistungskategorie die Behandlung erfolgen soll,
 - d. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
 - e. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache eines Versicherers, einer Amtsstelle oder eines anderen vom KSW anerkannten Garanten,
@@ -238,13 +238,13 @@ Neben der Patientin oder dem Patienten haften dem KSW solidarisch:
 
 ###### § 27 Fälligkeit, Verrechnung und Verjährung
 
-<sup>1</sup> Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^12].
+<sup>1</sup> Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^13].
 
 <sup>2</sup> Die Taxschuldnerin oder der Taxschuldner darf eine Forderung nicht mit der Taxforderung des KSW verrechnen.
 
 <sup>3</sup> Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem Datum der Rechnungsstellung, jedenfalls aber mit dem Ablauf von zehn Jahren nach Abschluss der Behandlung.
 
-<sup>4</sup> Die Bestimmungen des Obligationenrechts[^13] über Abtretung und Schuldübernahme sind anwendbar.
+<sup>4</sup> Die Bestimmungen des Obligationenrechts[^14] über Abtretung und Schuldübernahme sind anwendbar.
 
 # F. Verschiedene Bestimmungen
 
@@ -256,7 +256,7 @@ Neben der Patientin oder dem Patienten haften dem KSW solidarisch:
 
 ###### § 29[^6] Vollzug
 
-Die Einzelheiten werden in einer Vollzugsverordnung zu dieser Taxordnung[^14] geregelt.
+Die Einzelheiten werden in einer Vollzugsverordnung zu dieser Taxordnung[^15] geregelt.
 
 ###### § 30 Rechtsmittel
 
@@ -273,10 +273,11 @@ Die Taxordnung tritt am 1. Juli 2008 in Kraft.
 [^5]: Fassung gemäss B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In Kraft seit 1. Januar 2013.
 [^6]: Fassung gemäss B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft seit 1. Januar 2012.
 [^7]: SR 832.10.
-[^8]: SR 832.104.
-[^9]: Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft seit 1. Januar 2012.
-[^10]: LS 810.1.
-[^11]: Eingefügt durch B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In Kraft seit 1. Januar 2013.
-[^12]: LS 175.2.
-[^13]: SR 220.
-[^14]: LS 813.165.1.
+[^8]: Fassung gemäss B vom 1. Dezember 2013 (OS 69, 91; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
+[^9]: SR 832.104.
+[^10]: Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft seit 1. Januar 2012.
+[^11]: LS 810.1.
+[^12]: Eingefügt durch B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In Kraft seit 1. Januar 2013.
+[^13]: LS 175.2.
+[^14]: SR 220.
+[^15]: LS 813.165.1.
