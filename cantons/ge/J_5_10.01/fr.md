@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178176/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -134,9 +134,8 @@ employeurs dont le siège se situe également en dehors du canton.
 3 Le fonds cantonal de compensation des allocations familiales statue sur les demandes présentées par les caisses.
 
 Chapitre VI Couverture financière
-Art. 12 Taux de contribution et taux de frais de gestion –
-Art. 27 de la loi
-1 Le taux de contribution s'élève à 1,9% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (8)
+Art. 12 Taux de contribution et taux de frais de gestion – Art. 27 de la loi
+1 Le taux de contribution s'élève à 2,3% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (9)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l’exception de celui de la caisse d’allocations familiales pour personnes sans activité
 (CAFNA), dont le taux de frais de gestion s'élève à 4,2% des prestations versées.(7)
 3 Le taux de frais de gestion pour le traitement des dossiers des personnes de condition indépendante qui s'acquittent de la contribution minimale annuelle fixée par l'article 13, alinéa
@@ -179,8 +178,8 @@ Art. 17 Décision sur opposition – Art. 38 de la loi
 2 Si la caisse envisage de modifier la décision au détriment de l'opposant, elle donne à celui-ci l'occasion de retirer son opposition.
 Art. 18 Recours – Art. 38A de la loi
 Le recours au sens de l'article 38A, alinéa 1, de la loi doit être formé par écrit, être motivé et contenir des conclusions.
-
 Art. 19 Assistance juridique gratuite – Art. 38D, al. 1, de la loi
+
 1 L'assistance juridique gratuite mentionnée à l'article 38D, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC, lesquelles sont applicables par analogie, ainsi qu'en application de l'article 12a de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
 septembre 2002.
@@ -227,6 +226,7 @@ Entrée en vigueur
 21.03.2012
 14.11.2012
 21.11.2012
+06.11.2013
 
 01.01.2009
 11.11.2010
@@ -236,6 +236,7 @@ Entrée en vigueur
 01.04.2012
 01.01.2013
 01.01.2013
+01.01.2014
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -246,3 +247,4 @@ Modifications :
 6. n. : chap. IIA, 4A, 4B
 7. n.t. : 12/2
 8. n.t. : 12/1
+9. n.t. : 12/1
