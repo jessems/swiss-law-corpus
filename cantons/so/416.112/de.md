@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/78304/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/78306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.112
 Verordnung über die Berufsbildung
 (VBB)
-Vom 11. November 2008 (Stand 1. August 2013)
+Vom 11. November 2008 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 Buchstabe a des Gesetzes über die Berufsbildung vom
@@ -364,6 +364,38 @@ des Berufsbildungszentrums ein.
 4
 Die Lehrer- und Lehrerinnenkonferenzen können zu Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen und
 Anträge stellen.
+§ 24bis* Lehrer- und Lehrerinnenkonferenzen Berufsmaturität
+1
+Die Lehrer- und Lehrerinnenkonferenzen Berufsmaturität setzen sich aus
+allen in einem Leistungsbereich im Berufsmaturitätsunterricht tätigen
+Lehrpersonen zusammen.
+2
+Sie werden von der zuständigen Leitung des Leistungsbereichs geleitet.
+3
+Sie beschliessen über Promotionen.
+4
+Zusammen mit den Experten und Expertinnen beurteilen sie die Leistungen an den Berufsmaturitätsprüfungen und beantragen der Berufsmaturitätskonferenz, die Berufsmaturität zu erteilen.
+§ 24ter* Berufsmaturitätskonferenz
+1
+Die Berufsmaturitätskonferenz wird von den für die Berufsmaturität in
+den einzelnen Leistungsbereichen zuständigen Leitungspersonen und einer Vertretung des Amtes gebildet.
+2
+Das Amt bestimmt deren Vorsitz.
+3
+Die Berufsmaturitätskonferenz
+a)
+koordiniert die Führung und Entwicklung des Berufsmaturitätsunterrichts sowie die Durchführung des Aufnahmeverfahrens und der
+Berufsmaturitätsprüfungen;
+
+6
+
+416.112
+b)
+c)
+
+setzt die Ergebnisse der Berufsmaturitätsprüfungen fest und entscheidet über die Erteilung der Berufsmaturität;
+übernimmt weitere ihr vom Amt übertragene Aufgaben.
+
 § 25
 BBZ-Konferenz
 1
@@ -387,9 +419,6 @@ Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an
 Berufsfachschulen des Kantons Solothurn richtet sich nach den interkantonalen Abkommen.
 3
 Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt.
-6
-
-416.112
 § 27
 Interkantonale Fachkurse (§§ 17 und 23 GBB)
 1
@@ -400,7 +429,8 @@ Förderangebote (§ 18 GBB)
 1
 Die Organisation der Förderangebote liegt beim zuständigen Berufsbildungszentrum.
 2
-Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Ar beitszeit im Betrieb nicht beeinträchtigen. Der Umfang der Kurse darf
+Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die
+Arbeitszeit im Betrieb nicht beeinträchtigen. Der Umfang der Kurse darf
 während der Arbeitszeit durchschnittlich einen halben Tag pro Woche
 nicht übersteigen.
 3
@@ -419,8 +449,14 @@ a)
 im Rahmen des Unterrichts;
 b)
 durch die Anreicherung der Unterrichtsangebote;
+
+7
+
+416.112
 c)
+
 mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Vertragsparteien, welche der Zustimmung des Amtes bedarf.
+
 § 30
 Lernende mit schulischen Defiziten (§ 18 GBB)
 1
@@ -444,10 +480,11 @@ Individuelle Begleitung (§ 11 GBB)
 Die Berufsfachschule richtet nach den Vorgaben des Amtes eine individuelle Begleitung ein.
 2
 Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es mit der Ausbildung zusammenhängt.
+§ 31bis* Lehrplan für den Berufsmaturitätsunterricht
+1
+Das Departement erlässt den Lehrplan. Der Inhalt richtet sich nach dem
+Rahmenlehrplan des Bundes.
 
-7
-
-416.112
 5. Überbetriebliche Kurse
 § 32
 Unterstützung durch den Kanton (§§ 23, 24 und 53 GBB)
@@ -467,9 +504,12 @@ Zweifel an deren Qualität, kann das Amt bei den Lernenden und den Lehr betriebe
 2
 Bei Mängeln ergreift das Amt die notwendigen Verbesserungsmassnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten
 übertragen.
-3
+8
+
+416.112
 Dem Amt ist der Zutritt zu den Einrichtungen überbetrieblicher Kurse
 und Einsitz in die Kurskommissionen zu gewähren.
+3
 
 6. Weiterbildung
 § 34
@@ -493,15 +533,10 @@ Auf Antrag der Berufsfachschule, des Lehrbetriebs, des oder der Lernenden oder d
 oder Standortbestimmung anordnen, um allfällige Ausbildungsmängel,
 welche den Erfolg der beruflichen Grundbildung gefährden, festzustellen
 und Massnahmen dagegen zu ergreifen.
-
-8
-
-416.112
+2
 Das Amt auferlegt dem Lehrbetrieb die Kosten der Zwischenprüfung oder
 Standortbestimmung, wenn Ausbildungsmängel festgestellt werden, für
 die er einzustehen hat.
-2
-
 § 36
 Versäumte Qualifikationsverfahren
 1
@@ -516,6 +551,10 @@ Unredlichkeiten
 Bei Verstoss gegen Prüfungsvorschriften oder Anweisungen der Prüfungsorgane und bei Betrug im Rahmen von Qualifikationsverfahren, insbesondere bei Gebrauch unerlaubter Hilfsmittel, bei unerlaubter Kommunikation mit Dritten oder bei nicht selbstständiger Erarbeitung von schriftlichen
 Arbeiten, können die Qualifikationsverfahren ganz oder teilweise für nicht
 bestanden erklärt werden.
+
+9
+
+416.112
 § 38
 Anerkennung von Lernleistungen (§ 34 GBB)
 1
@@ -545,13 +584,8 @@ Das Amt kann die Durchführung von Kursen für die Aus- und Weiterbildung für B
 2
 Die Kurse sind unter Aufsicht des Amtes von ausgebildeten Fachpersonen
 durchzuführen.
-9
-
-416.112
 3
-
 Der Kursinhalt richtet sich nach den Mindestvorschriften des Bundes.
-
 § 41
 Bewilligung von Kursen Dritter
 1
@@ -568,6 +602,10 @@ einen Kursausweis aus.
 Bildung der Prüfungsverantwortlichen (§ 38 GBB)
 1
 Werden Prüfungsverantwortliche vom Amt zur Absolvierung von Ausoder Weiterbildungskursen verpflichtet, trägt der Kanton die Kursgebühren.
+
+10
+
+416.112
 § 44
 
 Entschädigung von Lehrpersonen im Auftragsverhältnis
@@ -597,10 +635,6 @@ Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und
 Bildungsinstitutionen aller Stufen zusammen.
 3
 Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie mit anderen Institutionen im Bereich der beruflichen Integration ab.
-
-10
-
-416.112
 § 46
 Beratungs- und Informationszentren (§ 42 GBB)
 1
@@ -625,9 +659,13 @@ Die berufskundliche Information und Dokumentation sowie Einzelberatungen von Jug
 2
 Kosten für besondere Abklärungen, die im Einverständnis mit dem oder
 der Ratsuchenden beziehungsweise den Erziehungsberechtigten vorgenommen werden, können ganz oder teilweise in Rechnung gestellt werden.
-3
+11
+
+416.112
 Einzelberatungen von Erwachsenen mit abgeschlossener beruflicher
-Grundbildung sowie weiterführende Dienstleistungen für Dritte sind kostenpflichtig.
+Grundbildung sowie weiterführende Dienstleistungen für Dritte sind
+kostenpflichtig.
+3
 
 10. Kommissionen
 § 49
@@ -655,14 +693,9 @@ Expertenkommissionen der höheren Fachschulen (§§ 25 und
 1
 Der Regierungsrat setzt für die Aufsicht über die höheren Fachschulen je
 eine Expertenkommission ein.
-
-11
-
-416.112
+2
 Die Expertenkommissionen üben die Aufsicht über die Abschluss- und
 Zwischenprüfungen aus.
-2
-
 § 52
 Beschwerdekommission der Berufsbildung (§ 49 GBB)
 1
@@ -677,6 +710,10 @@ Anteiliger Bundesbeitrag an kantonale Bauten (§§ 50 und
 1
 Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 25 Prozent
 der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.*
+
+12
+
+416.112
 § 54
 
 Bundesbeitrag an die Kosten der Berufsfachschulen (§§ 50 und
@@ -707,13 +744,6 @@ Das Amt wird ermächtigt, in begründeten Fällen höhere Beträge auszurichten,
 Beiträge als bisher ergeben.
 4
 Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über die Berufsbildung vom 3. September 2008 1) betriebsintern vermittelt, wird dem Betrieb die entsprechende Pauschale für den überbetrieblichen Kurs vergütet.
-1)
-
-12
-
-BGS 416.111.
-
-416.112
 § 57
 
 Beiträge an die Ausbildungen von Berufsbildnerinnen und Berufsbildnern (§ 54 GBB)
@@ -730,11 +760,20 @@ Kosten von Prüfungen und anderen Qualifikationsverfahren
 1
 Die Nettokosten des Kantons der Qualifikationsverfahren werden zu
 25 Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.*
-2
+
+1)
+
+BGS 416.111.
+
+13
+
+416.112
 Kandidaten und Kandidatinnen ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten in Rechnung gestellt. Die
 Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 3
 Die Prüfungsexperten und Prüfungsexpertinnen werden gemäss Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 20021) entschädigt.
+2
+
 § 59
 
 Beiträge an die höhere Berufsbildung und Weiterbildung
@@ -759,14 +798,6 @@ Investitionsbeiträge (§ 58 GBB)
 1
 An Investitionen Dritter für Gebäude und Mobiliar der beruflichen
 Grundbildung und der höheren Berufsbildung können Beiträge bis höchstens 50 Prozent geleistet werden. Dafür können Mittel aus den Pauschalbeiträgen des Bundes verwendet werden.
-
-1)
-
-BGS 126.511.31.
-
-13
-
-416.112
 § 61
 
 Projekte zur Förderung und Entwicklung der Berufsbildung
@@ -779,11 +810,20 @@ Bildung von Rückstellungen für Investitionen
 1
 Die nach der Verteilung gemäss den §§ 53-61 verbleibenden Pauschalbeiträge des Bundes werden als für die Berufsbildung zweckgebundene Mittel für Investitionen zurückgestellt.
 
+1)
+
+14
+
+BGS 126.511.31.
+
+416.112
+
 12. Übergangs- und Schlussbestimmungen
 § 63
 Änderung bisherigen Rechts
 1
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
 § 64
 Aufhebung bisherigen Rechts
 1
@@ -814,6 +854,7 @@ Diese Verordnung tritt am 1. Januar 2009 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 22. Januar 2009 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 6. Februar 2009.
+
 1)
 2)
 3)
@@ -822,8 +863,6 @@ Publiziert im Amtsblatt vom 6. Februar 2009.
 6)
 7)
 
-14
-
 GS 90, 517 (BGS 416.112).
 GS 92, 844 (BGS 416.353.12).
 GS 92, 841 (BGS 416.114).
@@ -831,6 +870,8 @@ GS 90, 1112 (BGS 416.125).
 GS 86, 270 (BGS 416.213.1).
 GS 94, 395 (BGS 416.117).
 GS 96, 80 (BGS 811.422.1).
+
+15
 
 416.112
 * Änderungstabelle - Nach Beschluss
@@ -850,6 +891,11 @@ Beschluss
 29.01.2013
 29.01.2013
 29.01.2013
+05.03.2013
+05.03.2013
+05.03.2013
+
+16
 
 Inkrafttreten
 01.01.2013
@@ -867,6 +913,9 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 § 16 Abs. 3, f)
@@ -884,6 +933,9 @@ Element
 § 16 Abs. 5
 § 22 Abs. 1, b)
 § 22 Abs. 1, c)
+§ 24bis
+§ 24ter
+§ 31bis
 
 Änderung
 aufgehoben
@@ -900,6 +952,9 @@ geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 GS Fundstelle
@@ -918,8 +973,9 @@ GS 2013, 3
 GS 2013, 3
 GS 2013, 3
 GS 2013, 3
-
-15
+GS 2013, 8
+GS 2013, 8
+GS 2013, 8
 
 416.112
 * Änderungstabelle - Nach Artikel
@@ -929,6 +985,9 @@ Element
 § 16 Abs. 5
 § 22 Abs. 1, b)
 § 22 Abs. 1, c)
+§ 24bis
+§ 24ter
+§ 31bis
 § 47 Abs. 1
 § 53 Abs. 1
 § 54 Abs. 1
@@ -940,14 +999,15 @@ Element
 § 59 Abs. 3
 § 59 Abs. 4
 
-16
-
 Beschluss
 03.09.2012
 29.01.2013
 29.01.2013
 29.01.2013
 29.01.2013
+05.03.2013
+05.03.2013
+05.03.2013
 03.09.2012
 03.09.2012
 03.09.2012
@@ -965,6 +1025,9 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2013
 01.01.2013
 01.01.2013
@@ -981,6 +1044,9 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -999,6 +1065,9 @@ GS 2013, 3
 GS 2013, 3
 GS 2013, 3
 GS 2013, 3
+GS 2013, 8
+GS 2013, 8
+GS 2013, 8
 GS 2012, 54
 GS 2012, 54
 GS 2012, 54
@@ -1009,3 +1078,5 @@ GS 2012, 54
 GS 2012, 54
 GS 2012, 54
 GS 2012, 54
+
+17
