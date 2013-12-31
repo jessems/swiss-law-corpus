@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2013 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2014 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/171304/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/171305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2013 par les
+additionnels à percevoir pour l’année 2014 par les
 communes du canton de Genève
-(ArCA-2013)
+(ArCA-2014)
 
 D 3 05.30
 
 Tableau historique
-du 20 février 2013
-(Entrée en vigueur : 1 er janvier 2013)
+du 26 février 2014
+(Entrée en vigueur : 1 er janvier 2014)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2013, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2014, sont
 approuvées :
 Communes
 
@@ -63,7 +63,7 @@ Bernex
 
 Carouge
 
-39(1)
+39
 
 Cartigny
 
@@ -131,11 +131,11 @@ Hermance
 
 Jussy
 
-42
+40
 
 Laconnex
 
-45
+44
 
 Lancy
 
@@ -159,7 +159,7 @@ Perly-Certoux
 
 Plan-les-Ouates
 
-37
+36
 
 Pregny-Chambésy
 
@@ -217,16 +217,11 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2013 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2014 par les communes
 du canton de Genève
 
-20.02.2013
+26.02.2014
 
-01.01.2013
+Modification : néant
 
-25.09.2013
-
-01.01.2013
-
-Modification et arrêté ultérieur :
-1. Carouge
+01.01.2014
