@@ -1,53 +1,35 @@
 ---
 jurisdiction: "SZ"
 number: "140.510"
-title: "Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals"
+title: "Gesetz über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82455/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16723"
 format: "pdf"
 ---
 
 140.510
-Verordnung über die Besoldung der Behörden und das Dienstverhältnis des
-1
-Staatspersonals
+Gesetz über die Besoldung der Behörden und das Dienstverhältnis des
+Staatspersonals 1
 (Vom 20. November 1968)
 
-Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe d der Kantonsverfassung,
-
-2
-
-beschliesst:
-§§ 1-14
-§ 15
-
-4
-
-§ 16
-
-5
-
-§ 17
-
-6
-
-3
+Der Kantonsrat des Kantons Schwyz beschliesst:
+§§ 1-14 2
+§ 15 3
+§ 16 4
+§ 17 5
 
 3. Verwaltungsbehörden
 a) Regierungsrat
 
 1
-
 Die Mitglieder des Regierungsrates beziehen eine Jahresbesoldung von Fr.
 176'857.-. Dieser Besoldungsansatz entspricht dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 2
 Die Frau oder der Herr Landammann bezieht im Wahljahr eine Zulage von Fr.
 17’000.-, im darauf folgenden Jahr eine solche von Fr. 7’000.-. Diese Ansätze
-entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten
-(Basisindex Dezember 1982 = 100).
+entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 3
 Ausserdem beziehen sie die gleichen Sozial- und Teuerungszulagen wie das
 Staatspersonal.
@@ -55,72 +37,74 @@ Staatspersonal.
 Die Mitglieder des Regierungsrates haben Anspruch auf eine pauschale Spesenvergütung von Fr. 50.- pro Arbeitstag.
 5
 Sie haben zudem Anspruch
-a) auf den Ersatz von Auslagen und Spesen wie die Mitarbeitenden der kantonalen Verwaltung, davon ausgenommen ist der Ersatz von Auslagen für die
-auswärtige Verpflegung; sowie
+a) auf den Ersatz von Auslagen und Spesen wie die Mitarbeitenden der kantonalen Verwaltung, davon ausgenommen ist der Ersatz von Auslagen für die auswärtige Verpflegung; sowie
 b) auf ein Generalabonnement 1. Klasse.
-§ 18
 
-7
-
-§ 19
-
-8
+§ 18 6
+§ 19 7
 
 4. Gerichtsbehörden
 a) Präsidenten, Vizepräsidenten und Einzelrichter
 
 1
-
 Die vollamtlichen Präsidenten und Vizepräsidenten der kantonalen Gerichte
 werden gleich vollamtlich beschäftigten Beamten des Kantons besoldet.
 2
 Der Regierungsrat setzt die Besoldungen der übrigen Präsidenten, Vizepräsidenten und Einzelrichter kantonaler Gerichte fest.
-SRSZ 1.2.2008
+
+§ 20 8
+
+SRSZ 1.2.2014
 
 1
 
 140.510
-§ 20
+§§ 21-42 9 10
+§ 43 11
 
-9
-
-§§ 21-42
-
-10 11
+Referendum, Publikation, Inkrafttreten
 
 1
-
-GS 15-549 mit Änderungen vom 6. Juni 1974 (GS 16-473), vom 3. Dezember 1980 (GS 17275), vom 25. Juni 1986 (GS 17-591), vom 26. Juni 1991 (GS 18-139), vom 29. Oktober 1997
-(GS 19-231), vom 16. September 1998 (GS 19-324) und vom 28. März 2007 (GS 21-117a).
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-SRSZ 100.000.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 12
+
+1
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+15-549 mit Änderungen vom 6. Juni 1974 (GS 16-473), vom 3. Dezember 1980 (GS 17-275),
+vom 25. Juni 1986 (GS 17-591), vom 26. Juni 1991 (GS 18-139), vom 29. Oktober 1997 (GS
+19-231), vom 16. September 1998 (GS 19-324), vom 28. März 2007 (GS 21-117a) und vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
+Aufgehoben am 26. Juni 1991.
+3
+Aufgehoben am 28. März 2007.
 4
+
+Aufgehoben am 16. September 1998.
+Abs. 1 und 2 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 28. März 2007. Bisheriger Abs. 2 wird zu Abs. 3.
+6
+Aufgehoben am 29. Oktober 1997.
+7
+Abs. 1 in der Fassung vom 6. Juni 1974; Abs. 2 in der Fassung vom 29. Oktober 1997.
 5
 
-Aufgehoben am 26. Juni 1991.
-Aufgehoben am 28. März 2007.
-Aufgehoben am 16. September 1998.
-
-6
-
-Abs. 1 und 2 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 28. März 2007. Bisheriger
-Abs. 2 wird zu Abs. 3.
-Aufgehoben am 29. Oktober 1997.
-
-7
 8
 9
 
-Abs. 1 in der Fassung vom 6. Juni 1974; Abs. 2 in der Fassung vom 29. Oktober 1997.
 Aufgehoben am 29. Oktober 1997.
-
-10
-11
-
 Aufgehoben am 26. Juni 1991.
 
+10
 Inkraftsetzung: Änderungen vom 29. Oktober 1997 am 1. Januar 1998, vom 16. September
 1998 am 1. Dezember 1998 und vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925).
+11
+Neu eingefügt am 17. Dezember 2013.
+12
+Änderungen vom 29. Oktober 1997 am 1. Januar 1998, vom 16. September 1998 am 1.
+Dezember 1998, vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 2
