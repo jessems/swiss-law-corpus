@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2009-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/09ac0ffe-edd4-470c-b796-57111038d7f2/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f8e8a0c3-4e36-47b5-996f-fd0fd33b976a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "portal-html"
 ---
@@ -38,15 +38,12 @@ Décrète
 
 <sup>1</sup> La présente loi s'applique aux autorités suivantes :
 
-au Grand Conseil ;
-
-au Conseil d'Etat et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
-
-à l'Ordre judiciaire et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
-
-aux autorités communales et à leurs administration, à l'exclusion de leurs fonctions juridictionnelles ;
-
-aux personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques.
+- a. au Grand Conseil ;
+- b. au Conseil d'Etat et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
+- c. à l'Ordre judiciaire et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
+- d. à la Cour des comptes et au Contrôle cantonal des finances ;
+- e. aux autorités communales et à leurs administration, à l'exclusion de leurs fonctions juridictionnelles ;
+- f. aux personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques.
 
 <sup>2</sup> …
 
