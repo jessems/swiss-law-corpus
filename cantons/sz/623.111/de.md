@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "623.111"
-title: "Vollzugsverordnung zur Verordnung über die Mittelschulen"
+title: "Mittelschulverordnung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/82794/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über die Mittelschulen[^1]
+# Mittelschulverordnung (MSV)[^1]
 
 (Vom 11. August 2009)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 25 Abs. 2 der Verordnung über die Mittelschulen vom 20. Mai 2009 (MSV),[^2]
+gestützt auf § 25 Abs. 2 des Mittelschulgesetzes vom 20. Mai 2009 (MSG),[^2]
 
 beschliesst:
 
@@ -106,10 +106,11 @@ Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über 
 
 ###### § 12 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.
+<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.[^4]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-73.
+[^1]: GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 623.110.
 [^3]: GS 16-339.
+[^4]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
