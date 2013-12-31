@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118370/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/118378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ Circonscription des paroisses catholiques romaines
 Région administrative du Jura bernois
 Arrondissement administratif du Jura bernois
 1. Paroisse de La Neuveville
-Elle comprend les communes de Diesse, de Lamboing, de La Neuveville, de Nods et de Prêles.
+Elle comprend les communes de La Neuveville, de Nods et de Plateau de Diesse. [Teneur du 6. 11. 2013]
 2. Paroisse de Malleray-Bévilard
 Elle comprend les communes de Bévilard, de Champoz, de Court, de Malleray, de Pontenet et de
 Sorvilier.
@@ -108,8 +108,8 @@ Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau, Orpund, Port, Saf
 
 b
 
-La Heutte, Orvin, Péry, Plagne, Romont (BE) et Vauffelin, de l'arrondissement administratif
-francophone du Jura bernois.
+La Heutte, Orvin, Péry, Romont (BE) et Sauge, de l'arrondissement administratif francophone du
+Jura bernois. [Teneur du 6. 11. 2013]
 
 8. Kirchgemeinde Pieterlen
 Elle comprend les communes de Lengnau bei Biel, de Meinisberg et de Pieterlen.
@@ -118,12 +118,14 @@ Arrondissement administratif du Seeland
 
 Elle comprend
 a les communes d'Aarberg, d'Arch, de Bargen (BE), de Brüttelen, de Büetigen, de Bühl, de Büren
-an der Aare, de Busswil bei Büren, de Diessbach bei Büren, de Dotzigen, d'Epsach, d'Erlach, de
-Finsterhennen, de Gals, de Gampelen, de Grossaffoltern, de Hagneck, de Hermrigen, d'Ins, de
-Jens, de Kallnach, de Kappelen, de Leuzigen, de Lüscherz, de Lyss, de Meienried, de Merzligen,
-de Müntschemier, de Niederried bei Kallnach, d'Oberwil bei Büren, de Radelfingen, de Rüti bei
-Büren, de Schüpfen, de Seedorf (BE), de Siselen, de Studen, de Täuffelen, de Treiten, de
-Tschugg, de Vinelz, de Walperswil, de Wengi et de Worben,
+an der Aare, la localité de Busswil (BE) de la commune municipale de Lyss, les communes de
+Diessbach bei Büren, de Dotzigen, d'Epsach, d'Erlach, de Finsterhennen, de Gals, de Gampelen,
+de Grossaffoltern, de Hagneck, de Hermrigen, d'Ins, de Jens, de Kallnach, de Kappelen, de
+Leuzigen, de Lüscherz, de Lyss, de Meienried, de Merzligen, de Müntschemier, d'Oberwil bei
+Büren, de Radelfingen, de Rüti bei Büren, de Schüpfen, de Seedorf (BE), de Siselen, de Studen,
+de Täuffelen, de Treiten, de Tschugg, de Vinelz, de Walperswil, de Wengi et de Worben, [Teneur
+du 6. 11. 2013]
+
 b
 
 les communes de l'arrondissement administratif de Biel/Bienne d'Aegerten, de Mörigen, de
@@ -156,16 +158,17 @@ Höchstetten, de Kernenried, de Kirchberg, de Koppigen, de Niederösch, d'Oberö
 Rüdtligen- Alchenflüh, d'Utzenstorf, de Wiler bei Utzenstorf, de Willadingen et de Zielebach,
 b
 
-les territoires des communes de l'arrondissement administratif de Berne-Mittelland de Büren zum
-Hof, d'Etzelkofen, de Fraubrunnen, de Grafenried, de Limpach, de Mülchi, de Schalunen et de
-Zauggenried.
+la commune de Fraubrunnen, de l'arrondissement administratif de Berne-Mittelland. [Teneur du 6.
+11. 2013]
 
 13. Kirchgemeinde Langnau i. E.
 Elle comprend les communes d'Eggiwil, de Langnau im Emmental, de Lauperswil, de Röthenbach im
 Emmental, de Rüderswil, de Schangnau, de Signau, de Trub et de Trubschachen.
 Région administrative germanophone de Berne-Mittelland
 Arrondissement administratif de Berne-Mittelland
-14. Gesamtkirchgemeinde Bern und Umgebung (paroisse générale de Berne et environs)
+14. Gesamtkirchgemeinde Bern und Umgebung (paroisse générale de Berne et environs) [Teneur du
+13. 11. 2013]
+
 14.1 Kirchgemeinde Dreifaltigkeit, Bern (paroisse de la Ste-Trinité)
 Elle comprend la partie de la ville située à gauche de l'Aar, sans les territoires attribués aux paroisses StAntoine, St-Maurice, St-Michel et de la Ste-Croix; sur la rive droite de l'Aar, le bas Kirchenfeld depuis le
 Schönaubrücke le long de la lisière nord-ouest de la forêt du Dählhölzli jusqu'à la Jubiläumsplatz, de là
@@ -234,15 +237,14 @@ que la commune de Stettlen.
 Elle comprend les communes de Vechigen et de Worb.
 14.8 Kirchgemeinde St. Franziskus, Zollikofen (paroisse St-François)
 Elle comprend
-a les communes de Deisswil bei Münchenbuchsee, de Diemerswil, de Jegenstorf, d'Iffwil, de
-Kirchlindach (à l'exception de Herrenschwanden et de Stuckishaus), de Mattstetten, de
-Moosseedorf, de Münchenbuchsee, de Münchringen, de Scheunen, d'Urtenen- Schönbühl, de
-Wiggiswil, de Zollikofen et de Zuzwil,
+a les communes de Bangerten b. Dieterswil, Deisswil bei Münchenbuchsee, de Diemerswil,
+Jegenstorf, Iffwil, Kirchlindach (à l'exception de Herrenschwanden et de Stuckishaus),
+Mattstetten, Moosseedorf, Münchenbuchsee, Urtenen-Schönbühl, Wiggiswil, Zollikofen et Zuzwil;
+[Teneur du 13. 11. 2013]
 
 b
 
-les communes de Bangerten, de Rapperswil et de Ruppoldsried (arrondissement administratif du
-Seeland)
+les communes de Bangerten et de Rapperswil. [Teneur du 6. 11. 2013]
 
 14.9 Kirchgemeinde Heiligkreuz, Bern (paroisse de la Ste-Croix)
 Elle comprend
@@ -284,19 +286,21 @@ Elle englobe les territoires des paroisses qui composent la paroisse générale 
 comprend toutes les personnes de confession catholique romaine de langue française. Les membres de la
 paroisse catholique romaine de langue française peuvent passer dans la paroisse de leur lieu de domicile.
 15. Kirchgemeinde Konolfingen
-Elle englobe les communes d'Arni, de Biglen, de Bleiken bei Oberdiessbach, de Bowil, de Brenzikofen, de
-Freimettigen, de Grosshöchstetten, de Häutligen, de Herbligen, de Konolfingen, de Landiswil, de Linden,
-de Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal, d'Oppligen, de Schlosswil, de
-Walkringen et de Zäziwil.
+Elle comprend les communes d'Arni, de Biglen, de Bowil, de Brenzikofen, de Freimettigen, de
+Grosshöchstetten, de Häutligen, de Herbligen, de Konolfingen, de Landiswil, de Linden, de Mirchel, de
+Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal, d'Oppligen, de Schlosswil, de Walkringen et
+de Zäziwil. [Teneur du 6. 11. 2013]
 16. Kirchgemeinde Münsingen
-Elle englobe les communes d'Allmendingen, de Kiesen, de Münsingen, de Rubigen, de Tägertschi, de
-Trimstein et de Wichtrach.
+Elle comprend les communes d'Allmendingen, de Kiesen, de Münsingen, de Rubigen, de Tägertschi et de
+Wichtrach. [Teneur du 6. 11. 2013]
 Région administrative germanophone de l'Oberland
 Arrondissement administratif de Thoune
 17. Kirchgemeinde Thun
 Elle comprend
-a les communes de l'arrondissement administratif de Thoune sans les communes de
-Niederstocken, d'Oberstocken et de Reutigen,
+a les communes de l'arrondissement administratif de Thoune sans les localités de Niederstocken
+et d'Oberstocken de la commune de Stocken-Höfen et la commune de Reutigen, [Teneur du 6.
+11. 2013]
+
 b
 
 les communes de l'arrondissement administratif de Berne-Mittelland de Gerzensee, de Jaberg,
@@ -326,10 +330,17 @@ Elle comprend les communes de Beatenberg, de Bönigen, de Därligen, de Grindelw
 Gündlischwand, de Habkern, d'Interlaken, d'Iseltwald, de Lauterbrunnen, de Leissigen, de Lütschental, de
 Matten bei Interlaken, de Niederried bei Interlaken, de Ringgenberg (BE), de Saxeten, d'Unterseen et de
 Wilderswil.
+
 22. Kirchgemeinde Oberhasli-Brienz
-Elle comprend les communes de Brienz (BE), de Brienzwiler, de Gadmen, de Guttannen, de Hasliberg, de
-Hofstetten bei Brienz, d'Innertkirchen, de Meiringen, d'Oberried am Brienzersee, de Schattenhalb et de
-Schwanden bei Brienz.
+Elle comprend les communes de Brienz (BE), de Brienzwiler, de Guttannen, de Hasliberg, de Hofstetten
+bei Brienz, d'Innertkirchen, de Meiringen, d'Oberried am Brienzersee, de Schattenhalb et de Schwanden
+bei Brienz. [Teneur du 6. 11. 2013]
 Appendice
 6.6.2012 AGC
 ROB 12–89; en vigueur dès le 1. 1. 2013
+Modifications
+6.11.2013 L
+ROB 13–97 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2014
+13.11.2013 L
+ROB 13–100 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014

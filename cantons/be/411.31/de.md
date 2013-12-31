@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118370/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/118378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -83,7 +83,7 @@ Umschreibung der römisch-katholischen Kirchgemeinden
 Verwaltungsregion Berner Jura,
 Verwaltungskreis Berner Jura
 1. Kirchgemeinde La Neuveville
-umfassend die Gemeinden Diesse, Lamboing, La Neuveville, Nods und Prêles.
+umfassend die Gemeinden La Neuveville, Nods und Plateau de Diesse. [Fassung vom 6. 11. 2013]
 2. Kirchgemeinde Malleray-Bévilard
 umfassend die Gemeinden Bévilard, Champoz, Court, Malleray, Pontenet und Sorvilier.
 3. Kirchgemeinde Moutier
@@ -106,7 +106,7 @@ Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau, Orpund, Port, Saf
 b
 
 vom französischsprachigen Verwaltungskreis Berner Jura die Einwohnergemeinden La Heutte,
-Orvin, Péry, Plagne, Romont (BE) und Vauffelin.
+Orvin, Péry, Romont (BE) und Sauge. [Fassung vom 6. 11. 2013]
 
 8. Kirchgemeinde Pieterlen
 umfassend die Gemeinden Lengnau b. Biel, Meinisberg und Pieterlen.
@@ -116,11 +116,11 @@ Verwaltungskreis Seeland
 
 umfassend
 a die Gemeinden Aarberg, Arch, Bargen (BE), Brüttelen, Büetigen, Bühl, Büren an der Aare,
-Busswil bei Büren, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Finsterhennen, Gals,
-Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Jens, Kallnach, Kappelen, Leuzigen,
-Lüscherz, Lyss, Meienried, Merzligen, Müntschemier, Niederried bei Kallnach, Oberwil bei Büren,
-Radelfingen, Rüti bei Büren, Schüpfen, Seedorf (BE), Siselen, Studen, Täuffelen, Treiten,
-Tschugg, Vinelz, Walperswil, Wengi und Worben;
+Ortschaft Busswil (BE) der Einwohnergemeinde Lyss, Diessbach bei Büren, Dotzigen, Epsach,
+Erlach, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Jens,
+Kallnach, Kappelen, Leuzigen, Lüscherz, Lyss, Meienried, Merzligen, Müntschemier, Oberwil bei
+Büren, Radelfingen, Rüti bei Büren, Schüpfen, Seedorf (BE), Siselen, Studen, Täuffelen, Treiten,
+Tschugg, Vinelz, Walperswil, Wengi und Worben; [Fassung vom 6. 11. 2013]
 b
 
 vom Verwaltungskreis Biel/Bienne die Gemeinden Aegerten, Mörigen, Scheuren und
@@ -153,8 +153,8 @@ Höchstetten, Kernenried, Kirchberg, Koppigen, Niederösch, Oberösch, Rüdtlige
 Utzenstorf, Wiler bei Utzenstorf, Willadingen und Zielebach;
 b
 
-vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Büren zum Hof,
-Etzelkofen, Fraubrunnen, Grafenried, Limpach, Mülchi, Schalunen, Zauggenried.
+vom Verwaltungskreis Bern-Mittelland die Einwohnergemeinde Fraubrunnen. [Fassung vom 6. 11.
+2013]
 
 13. Kirchgemeinde Langnau i. E.
 umfassend die Einwohnergemeinden Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im
@@ -229,11 +229,12 @@ umfassend die Einwohnergemeinden Vechigen und Worb.
 umfassend die Einwohnergemeinden
 a Bangerten b. Dieterswil, Deisswil bei Münchenbuchsee, Diemerswil, Jegenstorf, Iffwil,
 Kirchlindach (ausgenommen Herrenschwanden und Stuckishaus), Mattstetten, Moosseedorf,
-Münchenbuchsee, Münchringen, Scheunen, Urtenen-Schönbühl, Wiggiswil, Zollikofen und
-Zuzwil;
+Münchenbuchsee, Urtenen-Schönbühl, Wiggiswil, Zollikofen und Zuzwil; [Fassung vom 13. 11.
+2013]
+
 b
 
-Bangerten, Rapperswil und Ruppoldsried (Verwaltungskreis Seeland).
+Bangerten und Rapperswil. [Fassung vom 6. 11. 2013]
 
 14.9 Kirchgemeinde Heiligkreuz, Bern,
 umfassend
@@ -281,19 +282,20 @@ Kirchgemeinden. Sie besteht aus allen römisch-katholischen Konfessionsangehöri
 Sprache. Die Mitglieder der französisch römisch-katholischen Kirchgemeinde können in die Kirchgemeinde
 des Wohnortes übertreten.
 15. Kirchgemeinde Konolfingen
-umfassend die Gebiete der Einwohnergemeinden Arni, Biglen, Bleiken bei Oberdiessbach, Bowil,
-Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Landiswil, Linden,
-Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Schlosswil, Walkringen und
-Zäziwil.
+umfassend die Gebiete der Einwohnergemeinden Arni, Biglen, Bowil, Brenzikofen, Freimettigen,
+Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen,
+Oberdiessbach, Oberhünigen Oberthal, Oppligen, Schlosswil, Walkringen und Zäziwil. [Fassung vom 6. 11.
+2013]
+
 16. Kirchgemeinde Münsingen
-umfassend die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen, Tägertschi,
-Trimstein und Wichtrach.
+umfassend die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen, Tägertschi
+und Wichtrach. [Fassung vom 6. 11. 2013]
 Deutschsprachige Verwaltungsregion Oberland,
 Verwaltungskreis Thun
 17. Kirchgemeinde Thun
 umfassend
-a die Einwohnergemeinden des Verwaltungskreises Thun ohne die Einwohnergemeinden
-Niederstocken, Oberstocken und Reutigen;
+a die Einwohnergemeinden des Verwaltungskreises Thun ohne die Ortschaften Niederstocken und
+Oberstocken der Einwohnergemeinde Stocken-Höfen und Reutigen; [Fassung vom 6. 11. 2013]
 b
 
 vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg,
@@ -322,8 +324,15 @@ umfassend die Gebiete der Einwohnergemeinden Beatenberg, Bönigen, Därligen, Gr
 Gsteigwiler, Gündlischwand, Habkern, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschental, Matten
 bei Interlaken, Niederried bei Interlaken, Ringgenberg BE, Saxeten, Unterseen und Wilderswil.
 22. Kirchgemeinde Oberhasli-Brienz
-umfassend die Einwohnergemeinden Brienz (BE), Brienzwiler, Gadmen, Guttannen, Hasliberg, Hofstetten
-bei Brienz, Innertkirchen, Meiringen, Oberried am Brienzersee, Schattenhalb und Schwanden bei Brienz.
+umfassend die Einwohnergemeinden Brienz (BE), Brienzwiler, Guttannen, Hasliberg, Hofstetten bei
+Brienz, Innertkirchen, Meiringen, Oberried am Brienzersee, Schattenhalb und Schwanden bei Brienz.
+[Fassung vom 6. 11. 2013]
+
 Anhang 2
 6.6.2012 GRB
 BAG 12–89, in Kraft am 1. 1. 2013
+Änderungen
+6.11.2013 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 13–97 (II.), in Kraft am 1. 1. 2014
+13.11.2013 G
+über die politischen Rechte, BAG 13–100 (II.), in Kraft am 1. 1. 2014
