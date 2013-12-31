@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53806/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/53807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ les émoluments
 
 Etat au
 er
-1 août 2013
+1 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -599,7 +599,7 @@ L'office du contentieux général peut percevoir les émoluments par avance.
 
 Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
 sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-
+Art. 219)
 16)
 
 Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
@@ -611,148 +611,18 @@ N° 96)
 18)
 er
 Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013
+19)
+er
+Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
 
 6
 
 152.150.10
-Art. 219) Les divers émoluments perçus par les départements sont fixés
-comme suit:
-a) 20)
-b) taxes et émoluments perçus en application de la loi sur la police cantonale,
-du 23 mars 1988, et du règlement d'exécution de ladite loi, du 19 avril 1989:
-
-Mise à disposition de personnel dans le cadre de ses activités
-journalières découlant de la mission – Prestations sécuritaires
-Tarif de 200 francs par jour / homme, mais au minimum 50 francs:
-– activités de recherche consécutives à une fuite ou une violation des devoirs
-après un accident;
-– contrôles techniques après un accident;
-– travail d'analyse au bureau et de rédaction de rapport après un accident;
-– engagement de chiens de police avec leur conducteur;
-– frais d'enquête, en général.
-
-Mise à disposition de personnel pour des activités spécifiques
-facturées à l'heure
-Tarif de 120 francs par heure / homme:
-– psychocriminologue;
-– analyste criminel.
-Tarif de 100 francs par heure / homme:
-– investigations techniques spéciales du SIJ (nécessitant l'établissement d'un
-rapport ou d'un dossier);
-– intervention en cas de panne par négligence (par ex. panne de carburant)
-ou suite à une perte de chargement sur autoroute ou semi-autoroute
-nécessitant la fermeture d'une voie; y compris les remorquages effectués
-par le personnel du garage;
-– traitement des données d'un enregistreur de données (RAG 1000/2000 ou
-autre).
-Tarif de 80 francs par heure / homme:
-– engagement d'un technicien radio;
-– engagement d'un collaborateur du garage, y compris lors de la prise en
-charge de véhicules séquestrés;
-– services spéciaux effectués pour circulation, manifestations à caractère
-intercantonal (sportives, festives, etc.);
-– services spéciaux exécutés sur demande, pour des manifestations
-cantonales, notamment circulation, surveillances, compétitions sportives,
-autres manifestations.
-
-Prestations dans le domaine de la circulation routière
-Tarif de 250 francs par heure / homme:
-– plan d'accident à l'échelle (Autocad), par tranche de 50 points ou moins.
-Tarif de 100 francs par prestation:
-
-19)
-
-Teneur selon A du 25 août 2004 (FO 2004 N° 67) et A du 15 novembre 2006 (FO 2006 N°
-88). La désignation du département a été adaptée en application de l'article 12 de l'A fixant
-les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet
-er
-2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-20)
-Abrogé par R du 4 novembre 1992 (RLN XVI 551)
-
-7
-
-152.150.10
-– accident de la circulation (par véhicule ou piéton en cause);
-– utilisation d'un éthylomètre ou d'un test de dépistage de la drogue et des
-médicaments avec résultat positif;
-– ivresse au volant sans accident
-Tarif de 50 francs par prestation:
-– arrangement lors d'un accident;
-– utilisation d'une balance pour poids lourds, en cas de surcharge, (sauf si
-l'infraction est sanctionnée par une amende d'ordre, article 7 LAO);
-– intervention en cas de panne par négligence (par ex. panne de carburant)
-sur autoroute ou semi-autoroute, sans bande d'arrêt d'urgence, pour
-véhicule léger.
-Tarif de 25 francs par prestation:
-– dossier photographique, par photographie légendée.
-
-Prestations matérielles
-Tarif de 250 francs par prestation:
-– établissement d'une liste par le biais du logiciel "Traffic" du SCAN;
-– plan pour assurances, experts, etc. (tirage spécial).
-Tarif de 200 francs par prestation:
-– plan à l'échelle (SIJ).
-Tarif de 100 francs par prestation:
-– plan en deux exemplaires (copie immédiate).
-Tarif de 70 francs par prestation:
-– croquis hors rapport (SIJ).
-Tarif de 50 francs par prestation:
-–
-–
-–
-–
-–
-
-fourniture de cassettes vidéo;
-fourniture d'une cassette audio;
-fourniture de supports informatiques (DVD ou CD);
-fourniture de sable absorbant (Milloïl), par sac;
-bande de marquage, par rouleau.
-
-Tarif de 25 francs par prestation:
-– piquets de clôture, les 100 pièces.
-Tarif de 10 francs par prestation:
-– photographie numérique ou vidéo-printer.
-Tarif de 5 francs par prestation:
-– signaux, supports cônes, etc.
-Tarif de 2 francs par prestation:
-– photocopies, tout type et tout format.
-
-Utilisation de véhicules au profit de tiers
-Tarif de 50 francs par prestation:
-– taxe de base pour une automobile.
-Tarif de 20 francs par prestation:
-
-8
-
-152.150.10
-– taxe de base pour une moto.
-Tarif de 2 francs par kilomètre:
-– utilisation d'une automobile.
-Tarif de 1 fr.50 par kilomètre:
-– utilisation d'une moto;
-– utilisation d'une automobile ou d'une moto pour des engagements à
-caractère intercantonal.
-L’établissement de forfaits autres que ceux prévus ci-devant est de la
-compétence du commandant de la police cantonale ou du chef de section
-concerné.
-c) lors de manifestations à caractère intercantonal, les services spéciaux
-seront facturés à 80 francs (homme/heure) et 1 fr. 50 par véhicule engagé
-et par km parcouru.
-2
-
-Les taxes et émoluments ci-devant sont versés au Département des finances
-et de la santé, service de la comptabilité.
-3
-
-L'établissement de forfaits autres que ceux prévus ci-devant est de la
-compétence du commandant de la police cantonale ou du chef de section
-concerné.
-Art. 2a21)
-Art. 2b22)
-Art. 2c23)
-Art. 324) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
+Art. 2a20)
+Art. 2b21)
+Art. 2c22)
+Art. 323) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
 unités administratives qui en dépendent perçoivent, pour les diverses
 déclarations, autorisations et attestations qu'ils sont appelés à délivrer et qui
 ne sont pas prévues par le présent arrêté ou par d'autres dispositions légales
@@ -768,96 +638,12 @@ d'autres dispositions légales ou réglementaires.
 L'émolument peut dépasser ces montants lorsque l'intervention de
 l'administration se heurte à des difficultés considérables ou nécessite un travail
 particulièrement important.
-Art. 3a25) Lorsqu'un émolument comprend un minimum et un maximum, il est
+Art. 3a24) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-
-21)
-
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-23)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-24)
-Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
-71)
-25)
-Introduit par A du 30 décembre 1977 (RLN VI 824)
-22)
-
-9
-
-152.150.10
-Art. 3b26) Pour toutes les décisions prises par la police cantonale en tant
-qu’autorité compétente au sens de la LArm, de l’OArm et de son arrêté
-d’exécution, les émoluments suivants seront perçus:
-a) décision de séquestre provisoire, selon l’OArm (annexe 1,
-let. j) ........................................................................................
-b) décision de séquestre définitif et frais de mise en vente /
-de destruction .........................................................................
-c) décision de levée de séquestre provisoire ...............................
-d) décision de séquestre définitif après séquestre provisoire .......
-
-100 francs
-100 francs
-100 francs
-100 francs
-
-Art. 3c27) Pour la délivrance d’une attestation pour perte de documents
-d’identité par la police cantonale, le montant de 30 francs sera perçu.
-Art. 3d28) La police cantonale percevra un montant propre au type de
-véhicule séquestré et placé sous sa garde:
-motocycle .............................................................................
-voiture automobile légère ......................................................
-
-60 francs/mois
-180 francs/mois
-ou 7 francs/jour
-véhicule lourd ....................................................................... 540 francs/mois
-ou 21 francs/jour
-Art. 3e29) La police cantonale neuchâteloise perçoit la somme de 5 francs
-pour les badges simples et de 20 francs pour les badges muni d’une carte
-électronique, destinés aux collaborateurs des autres services de l’Etat.
-Art. 3f30) Pour toutes les décisions prises par la police cantonale concernant
-les demandes d’autorisation en matière d’utilisation d’explosifs, les
-émoluments suivants seront perçus:
-autorisation d’utilisation annuelle .................................................
-autorisation d’utilisation pour trois mois .......................................
-diverses attestations ....................................................................
-
-100 francs
-50 francs
-20 francs
-
-Art. 3g31)
-Avis au plaignant .........................................................................
-Art. 432)
-Art. 4a33)
-
-26)
-
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-28)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-29)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-30)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-31)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-32)
-o
-Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
-33)
-Abrogé par A du 4 mars 1985 (RLN XI 15)
-27)
-
-10
-
-30 francs
-
-152.150.10
+Art. 3b à 3g25)
+Art. 426)
+Art. 4a27)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
@@ -868,6 +654,32 @@ cinématographes et trottoirs roulants;
 les autorisations de loteries et de tombolas;
 4. l'arrêté du 12 mai 1916 concernant les émoluments de chancellerie, de
 préfecture et de départements;
+
+20)
+
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+22)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+23)
+Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
+71)
+24)
+Introduit par A du 30 décembre 1977 (RLN VI 824)
+25)
+er
+Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
+26)
+o
+Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
+27)
+Abrogé par A du 4 mars 1985 (RLN XI 15)
+21)
+
+7
+
+152.150.10
 5. l'article 7, premier alinéa, de l'arrêté, du 15 septembre 1916, concernant les
 passeports;
 6. l'arrêté du 24 octobre 1916 fixant un émolument pour la renonciation de
@@ -883,13 +695,13 @@ concernant les émoluments de chancellerie, de préfecture et de
 départements.
 Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
-Disposition transitoire à la modification du 11 avril 198434)
+Disposition transitoire à la modification du 11 avril 198428)
 Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
 
-34)
+28)
+
+8
 
 RLN X 158
-
-11
