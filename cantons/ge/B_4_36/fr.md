@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 36"
 title: "Loi relative au système d’information du territoire à Genève"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170549/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/170550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30957"
 format: "pdf"
 ---
@@ -58,11 +58,10 @@ b) assure la mise à disposition permanente et actualisée sur Internet de toute
 4 o la description des projets communs aux partenaires,
 5 o le rapport d'activité du Comité directeur.
 Art. 6 Dispositions financières
-1 Le SITG ne constitue pas un centre de responsabilité au sens de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
-2 Chaque entité assume ses responsabilités financières propres et participe équitablement aux charges, produits et investissements communs.
-3 Les prestations du SITG ne peuvent être facturées au-delà d’une redevance couvrant les coûts d’infrastructure et de mise à disposition des informations, dont le tarif est fixé par le
+1 Chaque entité assume ses responsabilités financières propres et participe équitablement aux charges, produits et investissements communs. (3)
+2 Les prestations du SITG ne peuvent être facturées au-delà d’une redevance couvrant les coûts d’infrastructure et de mise à disposition des informations, dont le tarif est fixé par le
 Comité directeur. Ce tarif fixe en outre le montant de droits de publication, de reproduction ou de commercialisation qui s’élèvent au plus à 20 000 F, les droits découlant de la
-législation fédérale sur l’utilisation des cartes nationales et des données de la mensuration officielle étant réservés.
+législation fédérale sur l’utilisation des cartes nationales et des données de la mensuration officielle étant réservés.(3)
 Art. 7 Support technique
 1 D’entente avec le Comité directeur, le Conseil d’Etat désigne un service de l’Etat qui est chargé du support technique du SITG.
 2 Dans l’exercice de cette fonction, ce service est soumis hiérarchiquement au Comité directeur.
@@ -93,10 +92,13 @@ Entrée en vigueur
 
 19.09.2008
 01.01.2011
+04.10.2013
 
 25.11.2008
 01.01.2011
+01.01.2014
 
 Modifications :
 1. n.t. : 5; a. : 8, 10/2, 10/3
-2 n.t. : rectification selon 7C/1, B 2 05 (9/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (9/3)
+3. a. : 6/1 (d. : 6/2-3 >> 6/1-2)
