@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/217"
 title: "Ordonnance du DETEC du 3 avril 2009 relative à la preuve du bilan écologique global positif des carburants issus de matières premières renouvelables (Ordonnance sur l'écobilan des carburants, OEcobiC)"
 short: "OEcobiC"
 lang: "fr"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20090415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20090415-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC
 relative à la preuve du bilan écologique global positif
 des carburants issus de matières premières renouvelables
 (Ordonnance sur l’écobilan des carburants, OEcobiC)
-du 3 avril 2009 (Etat le 15 avril 2009)
+du 3 avril 2009 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -52,8 +52,8 @@ la mise en danger des forêts tropicales et de la diversité biologique (art. 4)
 
 c.
 
-la totalité de la filière de production des carburants, depuis la culture des
-matières premières jusqu’à la réception des carburants par les consommateurs (art. 5 à 7).
+la totalité de la filière de production des carburants, depuis la culture des matières premières jusqu’à la réception des carburants par les consommateurs
+(art. 5 à 7).
 
 2 Les indications selon l’al. 1 doivent être compréhensibles, traçables et vérifiables.
 3 Le requérant est tenu de fournir des documents prouvant l’exactitude de ses indica-
@@ -147,7 +147,7 @@ f.
 la technique d’arrosage utilisée, ainsi que la quantité d’eau consommée et la
 nature des ressources en eau prélevées.
 
-Ordonnance sur l'écobilan des carburants
+O sur l’écobilan des carburants
 
 Art. 6
 
@@ -248,9 +248,9 @@ l’art. 19b Oimpmin. Le requérant doit joindre ces normes à sa demande.
 2 L’OFEV est compétent pour reconnaître l’équivalence visée à l’al. 1.
 3 Si le requérant peut prouver que les carburants ont été produits en respectant les
 
-exigences relatives aux prestations écologiques requises fixées aux art. 5 à 16 de
-l’ordonnance du 7 décembre 1998 sur les paiements directs2, l’OFEV le libère en
-règle générale de l’obligation de fournir les indications visées aux art. 4 et 5.
+exigences relatives aux art. 11 à 25 de l’ordonnance du 23 octobre 2013 sur les
+paiements directs2, l’OFEV le libère en règle générale de l’obligation de fournir les
+indications visées aux art. 4 et 5.3
 
 Section 3
 
@@ -278,6 +278,7 @@ en danger par les cultures de matières premières.
 2 Il y a en tous les cas mise en danger si:
 
 2
+3
 
 4
 
@@ -305,8 +306,10 @@ les bonnes pratiques au sens de l’art. 4, let. d, ne sont pas mises en œuvre
 lors de la culture des matières premières.
 
 RS 910.13
+Nouvelle teneur selon le ch. 7 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 
-Ordonnance sur l'écobilan des carburants
+O sur l’écobilan des carburants
 
 Art. 13
 
@@ -322,13 +325,13 @@ compte des valeurs standard pour la phase d’utilisation des carburants.
 
 a.
 
-les données enregistrées dans la banque de données du Centre ecoinvent3 ou
+les données enregistrées dans la banque de données du Centre ecoinvent4 ou
 d’autres banques dont les données sont tout aussi vérifiables, traçables et
 contrôlées par des tiers;
 
 b.
 
-la méthode de la saturation écologique4 ou d’autres méthodes qui sont tout
+la méthode de la saturation écologique5 ou d’autres méthodes qui sont tout
 aussi vérifiables, traçables et exhaustives.
 
 Art. 14
@@ -370,8 +373,8 @@ de la Direction générale des douanes.
 
 rant serait susceptible de produire d’après les indications fournies.
 
-3
 4
+5
 
 Disponible sous www.ecoinvent.ch
 Décrite dans OFEV, Ökobilanzen: Methode der ökologischen Knappheit – Ökofaktoren

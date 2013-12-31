@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/217"
 title: "Verordnung des UVEK vom 3. April 2009 über den Nachweis der positiven ökologischen Gesamtbilanz von Treibstoffen aus erneuerbaren Rohstoffen (Treibstoffökobilanz-Verordnung, TrÖbiV)"
 short: "TrÖbiV"
 lang: "de"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20090415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20090415-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Rohstoffen
 641.611.21
 
 (Treibstoffökobilanz-Verordnung, TrÖbiV)
-vom 3. April 2009 (Stand am 15. April 2009)
+vom 3. April 2009 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -251,7 +251,7 @@ oder der Gesuchsteller muss die betreffenden Normen dem Nachweis beilegen.
 3 Es befreit die Gesuchstellerin oder den Gesuchsteller in der Regel von der Pflicht,
 Angaben nach den Artikeln 4 und 5 zu machen, wenn sie oder er nachweist, dass die
 Treibstoffe gemäss den Anforderungen des ökologischen Leistungsnachweises nach
-den Artikeln 5–16 der Direktzahlungsverordnung vom 7. Dezember 19982 produziert wurden.
+den Artikeln 11–25 der Direktzahlungsverordnung vom 23. Oktober 20132 produziert wurden.3
 
 3. Abschnitt: Prüfungsverfahren
 Art. 11
@@ -278,6 +278,7 @@ der Rohstoffe gefährdet werden.
 2 Eine Gefährdung liegt in jedem Fall vor, wenn:
 
 2
+3
 
 4
 
@@ -301,6 +302,8 @@ d.
 die gute fachliche Praxis beim Anbau der Rohstoffe nach Artikel 4 Buchstabe d nicht angewendet wird.
 
 SR 910.13
+Fassung gemäss Anhang 9 Ziff. 7 der Direktzahlungsverordnung vom 23. Okt. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 Treibstoffökobilanz-Verordnung
 
@@ -317,12 +320,12 @@ dardwerten für die Verbrauchsphase der Treibstoffe bilanziert das BAFU die Trei
 
 a.
 
-die Datensätze der Ökoinventardatenbank des Ecoinvent Zentrums3 oder von
+die Datensätze der Ökoinventardatenbank des Ecoinvent Zentrums4 oder von
 Ökoinventardatenbanken von vergleichbarer Qualität hinsichtlich Überprüfbarkeit, Nachvollziehbarkeit und Überprüfung durch Dritte;
 
 b.
 
-die Methode der ökologischen Knappheit4 oder andere Methoden von vergleichbarer Qualität hinsichtlich Überprüfbarkeit, Nachvollziehbarkeit und
+die Methode der ökologischen Knappheit5 oder andere Methoden von vergleichbarer Qualität hinsichtlich Überprüfbarkeit, Nachvollziehbarkeit und
 Vollständigkeit.
 
 Art. 14
@@ -362,8 +365,8 @@ zusammen.
 Treibstoffe, welche die Gesuchstellerin oder der Gesuchsteller nach Massgabe der
 gemachten Angaben voraussichtlich produzieren könnte.
 
-3
 4
+5
 
 Zugänglich unter: www.ecoinvent.ch
 Beschrieben in: BAFU, Ökobilanzen: Methode der ökologischen Knappheit –
