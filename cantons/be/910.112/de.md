@@ -3,909 +3,2639 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/101148/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/101163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
 
+1
+
 910.112
-5. November 1997
 
 Verordnung
-über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft
-(LKV)
+über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)
+vom 05.11.1997 (Stand 01.01.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41, 44, und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG
-[BSG 910.1]),
+gestützt auf Artikel 41, 44, und 51 des Kantonalen Landwirtschaftsgesetzes
+vom 16. Juni 1997 (KLwG1)),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
-Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich Erhaltung der
-Lebensgrundlagen und der Kulturlandschaft.
-2. Landwirtschaftlicher Bodenschutz
-Art. 2 [Fassung vom 10. 12. 2008]
+1
+Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich
+Erhaltung der Lebensgrundlagen und der Kulturlandschaft.
+
+2 Nachhaltige Nutzung natürlicher Ressourcen *
+Art. 2 *
 Grundsatz
-Das Amt für Landwirtschaft und Natur (LANAT) unterhält eine Bodenschutzfachstelle. Diese überwacht
-und beurteilt den Boden im Sinne der eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen
-des Bodens (VBBo [SR 814.12]) und trifft die erforderlichen Vorsorgemassnahmen.
-Art. 2a [Fassung vom 10. 12. 2008]
-Förderung ressourcenschonender Produktionssysteme
-1 Die Bodenschutzfachstelle kann standortangepasste Produktionssysteme, die Ressourcen,
-
-insbesondere Boden, Wasser, Luft und Energie, schonen, durch finanzielle Beiträge fördern.
-2 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während einer
-
-bestimmten Vertragsdauer Förderbeiträge zu entrichten sowie die Kosten für die Vornahme der
-erforderlichen Kontrollen durch Dritte abzugelten.
-3 Die Förderbeiträge betragen je Massnahme und Jahr höchstens 600 Franken pro Hektare. Der Ansatz
-
-wird um die Beiträge gekürzt, die der Bund gegebenenfalls für die gleichen Massnahmen auf derselben
-Fläche gleichzeitig ausrichtet.
-4 Der Abschluss von Verträgen, mit denen sich die Bodenschutzfachstelle zur Entrichtung von
-
-Förderbeiträgen verpflichtet, erfolgt nach den Vorsorgeprioritäten, die sich aus der Überwachung und
-Beurteilung des Bodens durch die Bodenschutzfachstelle ergeben.
-Art. 2b [Eingefügt am 18. 10. 2006]
-Auszahlung
-1 Das LANAT richtet die Beiträge im Rahmen der genehmigten Kredite [Fassung vom 10. 12. 2008] aus.
-2 Reichen die genehmigten Kredite nicht aus, werden zunächst jene Beiträge ausbezahlt, die Flächen
-
-betreffen, für die bereits vertragliche Verpflichtungen bestehen. Danach werden vorab die Beiträge für die
-kostenintensivsten Massnahmen gekürzt oder aufgehoben. [Fassung vom 10. 12. 2008]
-3 Muss bei der Ausrichtung der Beiträge [Fassung vom 10. 12. 2008] unter den neu angemeldeten Flächen
-
-ausgewählt werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die
-Ausrichtung von Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen darstellt.
-3. ... [Titel aufgehoben am 18. 10. 2006]
-Art. 3 bis 11
-... [Aufgehoben am 18. 10. 2006]
-
-4. Ökologische Ausgleichsmassnahmen [Titel Fassung vom 12. 9. 2001]
-4.1 Vernetzungsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel Fassung vom 3. 9.
-2003]
-
-Art. 12 [Fassung vom 3. 9. 2003]
-Grundsatz
-1 Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und -
-
-objekten, die in einem genehmigten Vernetzungsprojekt als beitragsberechtigtes Element dargestellt oder
-beschrieben sind, mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur Auslösung von
-Bundesbeiträgen gemäss Artikel 7 der eidgenössischen Verordnung vom 4. April 2001 über die regionale
-Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft
-(Öko-Qualitätsverordnung, ÖQV [SR 910.14]) darstellen. [Fassung vom 29. 6. 2011]
-2 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
-
-Direktzahlungen nach der eidgenössischen Verordnung vom 7. Dezember 1998 über Direktzahlungen an
-die Landwirtschaft (Direktzahlungsverordnung, DZV [SR 910.13]) [Fassung vom 18. 10. 2006] haben.
-Art. 13 [Fassung vom 3. 9. 2003]
-Beitragsberechtigte Flächen und Objekte
-Beitragsberechtigt sind ökologische Ausgleichsflächen und -objekte nach dem Anhang Ziffer 3.1 der DZV
-[SR 910.13], sofern sie
+1
+Das Amt für Landwirtschaft und Natur (LANAT) unterhält eine Fachstelle Bodenschutz.
+2
 
 a
-
-der landwirtschaftlichen Nutzfläche angehören,
-
 b
-
-nach den Vorgaben eines genehmigten Vernetzungsprojektes angelegt und bewirtschaftet
-werden,
-
 c
 
-... [Aufgehoben am 12. 3. 2008]
+Die Fachstelle
+überwacht und beurteilt den Boden im Sinne der eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo)2),
+trifft die erforderlichen Vorsorgemassnahmen,
+erstellt periodisch einen Bericht über den Zustand des Berner Bodens und
+die Massnahmen zu dessen nachhaltiger Nutzung.
 
-d
+Art. 2a *
+Förderung der nachhaltigen Ressourcennutzung *
+1
+Die Fachstelle Bodenschutz oder im Bereich des Pflanzenschutzes die Fachstelle Pflanzenschutz (Art. 21 Abs. 1) kann Projekte zur Verbesserung der
+Nachhaltigkeit in der Nutzung natürlicher Ressourcen durch finanzielle Beiträge
+fördern. *
+1)
 
-... [Aufgehoben am 12. 3. 2008]
+BSG 910.1
+SR 814.12
+* Änderungstabellen am Schluss des Erlasses
+97-111
+2)
 
+910.112
+
+2
+
+2
+
+Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während einer bestimmten Vertragsdauer Förderbeiträge zu entrichten sowie die Kosten für die Vornahme der erforderlichen Kontrollen durch Dritte
+abzugelten.
+3
+
+Die Förderbeiträge betragen je Massnahme und Jahr höchstens 600 Franken
+pro Hektare. Der Ansatz wird um die Beiträge gekürzt, die der Bund gegebenenfalls für die gleichen Massnahmen auf derselben Fläche gleichzeitig ausrichtet.
+4
+
+Der Abschluss von Verträgen, mit denen sich die Fachstelle Bodenschutz zur
+Entrichtung von Förderbeiträgen verpflichtet, erfolgt nach den Vorsorgeprioritäten, die sich aus der Überwachung und Beurteilung des Bodens durch die
+Fachstelle Bodenschutz ergeben. *
+Art. 2b *
+Auszahlung
+1
+Das LANAT richtet die Beiträge im Rahmen der genehmigten Kredite aus. *
+2
+
+Reichen die genehmigten Kredite nicht aus, werden zunächst jene Beiträge
+ausbezahlt, die Flächen betreffen, für die bereits vertragliche Verpflichtungen
+bestehen. Danach werden vorab die Beiträge für die kostenintensivsten Massnahmen gekürzt oder aufgehoben. *
+3
+
+Muss bei der Ausrichtung der Beiträge unter den neu angemeldeten Flächen
+ausgewählt werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung
+zur Auslösung von Bundesbeiträgen darstellt. *
+
+3…*
+Art. 3 *
+
+…
+
+Art. 4 *
+
+…
+
+Art. 5 *
+
+…
+
+Art. 6 *
+
+…
+
+Art. 7 *
+
+…
+
+Art. 8 *
+
+…
+
+Art. 9 *
+
+…
+
+Art. 10 *
+
+…
+
+3
+
+910.112
+
+Art. 11 *
+
+…
+
+4 Förderung der Biodiversität und der Landschaftsqualität *
+4.1 Vernetzungsbeiträge *
+Art. 12 *
+Grundsatz
+1
+Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen
+Ausgleichsflächen und -objekten, die in einem genehmigten Vernetzungsprojekt als beitragsberechtigtes Element dargestellt oder beschrieben sind, mit
+Beiträgen unterstützen, soweit diese eine Voraussetzung zur Auslösung von
+Bundesbeiträgen gemäss Artikel 55 der eidgenössischen Verordnung vom 23.
+Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)1).
+2
+
+Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben.
+Art. 13 *
+Beitragsberechtigte Flächen und Objekte
+1
+Beitragsberechtigt sind Biodiversitätsförderflächen im Sinne von Artikel 61 Absatz 1 der DZV2), sofern sie *
+a
+b
+c*
+d*
 e
-
-nicht in der Bauzone liegen,
-
 f
 
-bei der Agrardatenerhebung des laufenden Jahres als ökologische Ausgleichsflächen und objekte angemeldet worden sind.
+der landwirtschaftlichen Nutzfläche angehören,
+nach den Vorgaben eines genehmigten Vernetzungsprojektes angelegt
+und bewirtschaftet werden,
+…
+…
+nicht in der Bauzone liegen,
+bei der Agrardatenerhebung des laufenden Jahres als ökologische Ausgleichsflächen und -objekte angemeldet worden sind.
 
-Art. 14 [Fassung vom 3. 9. 2003]
+Art. 14 *
+
 Vernetzungsprojekt
 1. Begriff und Inhalt
-1 Ein Vernetzungsprojekt ist ein Vorhaben, das in einem abgegrenzten Gebiet die zielorientierte räumliche
+1
+Ein Vernetzungsprojekt ist ein Vorhaben, das in einem abgegrenzten Gebiet
+die zielorientierte räumliche Verbindung und Bewirtschaftung von Biodiversitätsförderflächen gemäss der DZV festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei gemeindeübergreifende Lösungen anzustreben sind. *
 
-Verbindung und Bewirtschaftung von ökologischen Ausgleichsflächen gemäss der ÖQV [Fassung vom 29.
-6. 2011] festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei
-gemeindeübergreifende Lösungen anzustreben sind.
-2 Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 2 zur ÖQV [SR 910.14] der
+1)
+2)
 
-Ausgangszustand und der Sollzustand darzustellen sowie die Ziele und die Umsetzung zu beschreiben.
-[Fassung vom 12. 3. 2008]
-3 ... [Aufgehoben am 12. 3. 2008]
-4 ... [Aufgehoben am 12. 3. 2008]
+SR 910.13
+SR 910.13
 
-Art. 15 [Fassung vom 3. 9. 2003]
+910.112
+
+4
+
+2
+
+Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 4
+Buchstabe B DZV der Ausgangszustand und der Sollzustand darzustellen sowie die Ziele und die Umsetzung zu beschreiben. *
+3
+
+…*
+
+4
+
+…*
+
+Art. 15 *
 2. Bewirtschaftungsregeln und Lage
-1 Im Vernetzungsprojekt sind die besonderen Bewirtschaftungsregeln aufzuführen, die zur Förderung der
+1
+Im Vernetzungsprojekt sind die besonderen Bewirtschaftungsregeln aufzuführen, die zur Förderung der im Vernetzungsprojekt bezeichneten Tier- und Pflanzenarten notwendig sind.
+2
 
-im Vernetzungsprojekt bezeichneten Tier- und Pflanzenarten notwendig sind.
-2 Soweit dies den Zielsetzungen nach Artikel 14 oder anderen übergeordneten Zielen nicht widerspricht,
+Soweit dies den Zielsetzungen nach Artikel 14 oder anderen übergeordneten
+Zielen nicht widerspricht, sind die Flächen und Objekte vorzugsweise entlang
+von Gewässern, Waldrändern oder zur Erweiterung von bestehenden ökologischen Ausgleichs- und Naturschutzflächen anzulegen.
+3
 
-sind die Flächen und Objekte vorzugsweise entlang von Gewässern, Waldrändern oder zur Erweiterung
-von bestehenden ökologischen Ausgleichs- und Naturschutzflächen anzulegen.
-3 Das LANAT kann im Einvernehmen mit dem Amt für Gemeinden und Raumordnung (AGR)
+Das LANAT kann im Einvernehmen mit dem Amt für Gemeinden und Raumordnung (AGR) verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen. *
+Art. 15a * 3. Trägerschaft
+1
+Eine Trägerschaft erarbeitet das Vernetzungsprojekt unter Einbezug der
+Gemeindebehörden, der betroffenen Bewirtschafterinnen und Bewirtschafter
+und der Öffentlichkeit.
+2
 
-verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen.
-[Fassung vom 12. 3. 2008]
+Das Vernetzungsprojekt ist inhaltlich auf vorhandene kantonale, regionale sowie kommunale Pläne und Konzepte abzustimmen.
+3
 
-Art. 15a [Fassung vom 3. 9. 2003]
-3. Trägerschaft
-1 Eine Trägerschaft erarbeitet das Vernetzungsprojekt unter Einbezug der Gemeindebehörden, der
-
-betroffenen Bewirtschafterinnen und Bewirtschafter und der Öffentlichkeit.
-2 Das Vernetzungsprojekt ist inhaltlich auf vorhandene kantonale, regionale sowie kommunale Pläne und
-
-Konzepte abzustimmen.
-3 Das LANAT [Fassung vom 29. 6. 2011] kann formale Vorgaben machen zur Art der Datenerfassung,
-
-sofern dies für den effizienten Vollzug notwendig ist. [Fassung vom 18. 10. 2006]
-Art. 16 [Fassung vom 3. 9. 2003]
+Das LANAT kann formale Vorgaben machen zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig ist. *
+Art. 16 *
 4. Genehmigung und Umsetzung
-1 Die Trägerschaft reicht das Vernetzungsprojekt dem AGR [Fassung vom 12. 3. 2008] sowohl in
+1
+Die Trägerschaft reicht das Vernetzungsprojekt dem AGR sowohl in Papierform als auch elektronisch gemäss den Vorgaben des LANAT bis spätestens
+Ende Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur Genehmigung ein. *
+2
 
-Papierform als auch elektronisch gemäss den Vorgaben des LANAT [Fassung vom 29. 6. 2011] bis
-spätestens Ende Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt
-werden sollen, zur Genehmigung ein. [Fassung vom 18. 10. 2006]
-2 Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert
+Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert vorgängig das LANAT. *
 
-vorgängig das LANAT. [Fassung vom 29. 6. 2011]
-3 Die Trägerschaft begleitet die Umsetzung des Vernetzungsprojekts (Art. 17 und 20); die Übertragung
+5
 
-der Rechte und Pflichten auf eine andere Trägerschaft ist jederzeit ohne Bewilligung möglich.
-Art. 17 [Fassung vom 3. 9. 2003]
+910.112
+
+3
+
+Die Trägerschaft begleitet die Umsetzung des Vernetzungsprojekts (Art. 17
+und 20); die Übertragung der Rechte und Pflichten auf eine andere Trägerschaft ist jederzeit ohne Bewilligung möglich.
+Art. 17 *
 5. Projektdauer und Überprüfung
-1 Das Vernetzungsprojekt ist auf sechs Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die
+1
+Das Vernetzungsprojekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die Abteilung Naturförderung (ANF) oder eine von dieser gemäss Artikel 17a Absatz 1 beigezogene Fachorganisation oder Beratungsperson gestützt auf einen entsprechenden Bericht der Trägerschaft den Stand der
+Umsetzung und nimmt zusammen mit der Trägerschaft und dem AGR eine
+Standortbestimmung vor. *
+2
 
-Abteilung Naturförderung (ANF) oder eine von dieser gemäss Artikel 17a Absatz 1 beigezogene
-Fachorganisation oder Beratungsperson gestützt auf einen entsprechenden Bericht der Trägerschaft den
-Stand der Umsetzung und nimmt zusammen mit der Trägerschaft und dem AGR eine
-Standortbestimmung vor. [Fassung vom 29. 6. 2011]
-2 Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt auf Anhang 2 Ziffer 2
+Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt
+auf Anhang 4 Buchstabe B Ziffer 2 DZV definierten Umsetzungsziele nicht zu
+80 Prozent erreichbar sind, ändert die Trägerschaft unter Vorbehalt der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des achten Kalenderjahres ab oder hebt es auf. In begründeten Fällen kann gestützt auf Anhang 4
+Buchstabe B Ziffer 5 DZV davon abgewichen werden. Wenn keine Trägerschaft
+mehr vorhanden ist, kann auch das AGR die Aufhebung beschliessen. *
+3
 
-ÖQV definierten Umsetzungsziele nicht zu 80 Prozent erreichbar sind, ändert die Trägerschaft unter
-Vorbehalt der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten
-Kalenderjahres ab oder hebt es auf. In begründeten Fällen kann gestützt auf Anhang 2 Ziffer 2 ÖQV davon
-abgewichen werden. Wenn keine Trägerschaft mehr vorhanden ist, kann auch das AGR die Aufhebung
-beschliessen. [Fassung vom 29. 6. 2011]
-3 Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren sechs Kalenderjahren in
+Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren
+acht Kalenderjahren in seiner ursprünglichen oder abgeänderten Form weiter.
+Die Absätze 1 und 2 gelten sinngemäss. *
+4
 
-seiner ursprünglichen oder abgeänderten Form weiter. Die Absätze 1 und 2 gelten sinngemäss.
-4 Geringfügige Änderungen des Vernetzungsprojekts kann das AGR jederzeit genehmigen; Artikel 19
+Geringfügige Änderungen des Vernetzungsprojekts kann das AGR jederzeit
+genehmigen; Artikel 19 Absatz 4 bleibt vorbehalten.
+5
 
-Absatz 4 bleibt vorbehalten.
-5 Die ANF, eine von dieser beigezogene Fachorganisation oder Beratungsperson [Fassung vom 29. 6.
+Die ANF, eine von dieser beigezogene Fachorganisation oder Beratungsperson oder das AGR kann der Trägerschaft empfehlen, geringfügige Änderungen
+des Vernetzungsprojekts während der achtjährigen Projektdauer gemäss den
+Absätzen 1 und 3 vorzunehmen, wenn dadurch die Umsetzung besser
+gewährleistet ist. *
+Art. 17a * Beizug von Fachorganisationen und Beratungspersonen
+1
+Die ANF kann für die Bestätigung der Qualität, für die Überprüfung der definierten Umsetzungsziele vor Ablauf der achtjährigen Projektdauer und für die
+einzelbetriebliche Vernetzungsberatung geeignete Fachorganisationen oder
+Beratungspersonen beiziehen, die über ein umfassendes Kompetenzprofil
+betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen verfügen. *
 
-2011] oder das AGR kann der Trägerschaft empfehlen, geringfügige Änderungen des Vernetzungsprojekts
+910.112
 
-während der sechsjährigen Projektdauer gemäss den Absätzen 1 und 3 vorzunehmen, wenn dadurch die
-Umsetzung besser gewährleistet ist. [Fassung vom 18. 10. 2006]
-Art. 17a [Fassung vom 29. 6. 2011]
-Beizug von Fachorganisationen und Beratungspersonen
-1 Die ANF kann für die Bestätigung der Qualität, für die Überprüfung der definierten Umsetzungsziele vor
+6
 
-Ablauf der sechsjährigen Projektdauer und für die einzelbetriebliche Vernetzungsberatung geeignete
-Fachorganisationen oder Beratungspersonen beiziehen, die über ein umfassendes Kompetenzprofil
-betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen
-verfügen.
-2 Sie beaufsichtigt die nach Absatz 1 Beigezogenen im Sinne von Artikel 13 Absatz 2 ÖQV; sie empfiehlt
+2
 
-allfällige Weiterbildungsmassnahmen und bietet zusammen mit der landwirtschaftlichen Beratung
-einschlägige Weiterbildungskurse und Fachexkursionen an.
-Art. 18 [Fassung vom 12. 3. 2008]
+Sie beaufsichtigt die nach Absatz 1 Beigezogenen; sie empfiehlt allfällige Weiterbildungsmassnahmen und bietet zusammen mit der landwirtschaftlichen Beratung einschlägige Weiterbildungskurse und Fachexkursionen an. *
+Art. 18 *
 Beitragshöhe
+1
+Für die Vernetzung kann der Kanton höchstens die Beiträge nach Anhang 7
+Ziffer 3.2.1 DZV ausrichten; darin enthalten ist die Finanzhilfe des Bundes nach
+Artikel 61 Absatz 4 DZV.
+2
 
-1 Für die Vernetzung kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV ausrichten;
+Die Beiträge werden aufgrund der Verhältnisse am 1. Mai festgesetzt.
 
-darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
-2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
-
-Art. 19 [Fassung vom 3. 9. 2003]
+Art. 19 *
 Verpflichtungsdauer und Bewirtschaftung
-1 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder Objekte während
+1
+Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder
+Objekte während mindestens acht Jahren nach den Vorgaben des Vernetzungsprojekts und den Bedingungen der DZV für Biodiversitätsförderflächen zu
+bewirtschaften; Absatz 4 bleibt vorbehalten. *
+2
 
-mindestens sechs Jahren nach den Vorgaben des Vernetzungsprojekts und den Bedingungen der DZV für
-ökologische Ausgleichsflächen zu bewirtschaften; Absatz 4 bleibt vorbehalten.
-2 Nach Ablauf von sechs Jahren können die Bewirtschafterinnen und Bewirtschafter jedes Jahr neu
+Nach Ablauf von acht Jahren können die Bewirtschafterinnen und Bewirtschafter jedes Jahr neu entscheiden, ob die Fläche oder das Objekt noch als
+Vernetzungselement bewirtschaftet werden soll. *
+3
 
-entscheiden, ob die Fläche oder das Objekt noch als Vernetzungselement bewirtschaftet werden soll.
-3 Wollen Bewirtschafterinnen und Bewirtschafter Flächen oder Objekte nicht mehr als
+Wollen Bewirtschafterinnen und Bewirtschafter Flächen oder Objekte nicht
+mehr als Vernetzungselemente bewirtschaften, teilen sie dies der Trägerschaft
+mit, damit die Mutation in der Agrardatenbank LANAT erfasst werden kann. *
+4
 
-Vernetzungselemente bewirtschaften, teilen sie dies der Trägerschaft mit, damit die Mutation in der
-Agrardatenbank LANAT erfasst werden kann. [Fassung vom 18. 10. 2006]
-4 Die Bewirtschafterinnen und Bewirtschafter sind auf jeden Fall berechtigt, ihre Flächen und Objekte
-
-während der Projektdauer gemäss Artikel 17 Absätze 1 und 3 nach den zu Beginn dieser Dauer
-festgelegten Vorgaben zu bewirtschaften. Wird das Vernetzungsprojekt in Anwendung von Artikel 17
-Absatz 2 abgeändert, so können die Bewirtschafterinnen und Bewirtschafter die Änderungen übernehmen
-oder auf die Vernetzungsbeiträge verzichten.
-Art. 20 [Fassung vom 3. 9. 2003]
+Die Bewirtschafterinnen und Bewirtschafter sind auf jeden Fall berechtigt, ihre
+Flächen und Objekte während der Projektdauer gemäss Artikel 17 Absätze 1
+und 3 nach den zu Beginn dieser Dauer festgelegten Vorgaben zu bewirtschaften. Wird das Vernetzungsprojekt in Anwendung von Artikel 17 Absatz 2 abgeändert, so können die Bewirtschafterinnen und Bewirtschafter die Änderungen
+übernehmen oder auf die Vernetzungsbeiträge verzichten.
+Art. 20 *
 Gesuch
-1 Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum Stichtag nach Artikel 67
+1
+Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum
+1. Mai des Jahres, für welches der Vernetzungsbeitrag erstmals beantragt wird,
+ein Beitragsgesuch einzureichen. *
+2
 
-Absatz 2 DZV [Fassung vom 29. 6. 2011] des Jahres, für welches der Vernetzungsbeitrag erstmals
-beantragt wird, ein Beitragsgesuch einzureichen.
-2 Die Trägerschaft gibt den Bewirtschafterinnen und Bewirtschaftern rechtzeitig bekannt, unter welchen
+Die Trägerschaft gibt den Bewirtschafterinnen und Bewirtschaftern rechtzeitig
+bekannt, unter welchen Voraussetzungen sie Vernetzungsbeiträge beziehen
+können, und stellt ihnen die Anmeldeformulare zur Verfügung.
 
-Voraussetzungen sie Vernetzungsbeiträge beziehen können, und stellt ihnen die Anmeldeformulare zur
-Verfügung.
-3 Das Beitragsgesuch hat zu enthalten
+7
+3
+
+910.112
+Das Beitragsgesuch hat zu enthalten
 
 a
 
 eine von den Bewirtschafterinnen und Bewirtschaftern unterzeichnete Anmeldung,
-
 b
-
 einen Beschrieb der Flächen und Objekte, für welche der Vernetzungsbeitrag beantragt wird,
-
 c
-
 einen Beschrieb, wie die Flächen und Objekte bewirtschaftet werden sollen.
+d* …
+4
+Die Trägerschaft überprüft die Anmeldungen, erfasst die angemeldeten Flächen und Objekte gemäss Absatz 3 Buchstabe b in der Agrardatenbank LANAT
+und bestätigt dem LANAT damit, welche Flächen und Objekte Bestandteil des
+Vernetzungsprojekts sind. *
+5
 
-d
+Die ANF genehmigt die eingereichten Gesuche unter Berücksichtigung der
+Eingangsprüfung für neu angemeldete Flächen nach Artikel 20l Absatz 5. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten
+Abweichungen von den Nutzungsvorschriften nach Artikel 62 Absatz 5 DZV. *
 
-... [Aufgehoben am 18. 10. 2006]
+4.2 Landschaftsqualitätsbeiträge *
+Art. 20a *
+1
+Der Kanton kann im Rahmen von Projekten zur Erhaltung, Förderung und
+Weiterentwicklung vielfältiger Kulturlandschaften Landschaftsqualitätsbeiträge
+ausrichten.
+2
 
-4 Die Trägerschaft überprüft die Anmeldungen, erfasst die angemeldeten Flächen und Objekte gemäss
+Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.
+3
 
-Absatz 3 Buchstabe b in der Agrardatenbank LANAT und bestätigt dem LANAT damit, welche Flächen
-und Objekte Bestandteil des Vernetzungsprojekts sind. [Fassung vom 18. 10. 2006]
-5 Die ANF genehmigt die eingereichten Gesuche unter Berücksichtigung der Eingangsprüfung für neu
+Die Beiträge dürfen die Ansätze nach Anhang 7 Ziffer 4.1 DZV nicht übersteigen.
+Art. 20b *
 
-angemeldete Flächen nach Artikel 20l Absatz 5. Gegenstand der Genehmigung sind insbesondere auch
-die schriftlich vereinbarten Abweichungen von den Nutzungsvorschriften nach Artikel 45 Absatz 3bis DZV.
-[Fassung vom 29. 6. 2011]
+…
 
-4.2 Qualitätsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel eingefügt am 12. 9. 2001]
-Art. 20a [Fassung vom 18. 10. 2006]
-Grundsatz
-Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und objekten besonderer biologischer Qualität mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur
-Auslösung von Bundesbeiträgen gemäss Artikel 7 ÖQV [Fassung vom 29. 6. 2011] darstellen.
-Art. 20b [Eingefügt am 12. 9. 2001]
-Beitragsberechtigung
-Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
-Direktzahlungen nach der DZV haben.
+Art. 20c *
 
-Art. 20c [Fassung vom 3. 9. 2003]
-Beitragsberechtigte Flächen und Objekte
-Beitragsberechtigt sind ökologische Ausgleichsflächen und -Objekte nach Artikel 40 DZV [SR 910.13] und
-Ziffer 3.1 des Anhangs zur DZV, sofern sie, [Einleitungssatz Fassung vom 12. 3. 2008]
-a
+…
 
-von besonderer biologischer Qualität sind (Art. 20d), [Fassung vom 12. 9. 2001]
+Art. 20d *
 
-b
+…
 
-nicht in einem nationalen oder kantonalen Biotopinventar aufgenommen sind, [Fassung vom 12. 9.
-2001]
+Art. 20e *
 
-c
+…
 
-nicht anderweitig als Naturschutzflächen oder -objekte mit einem kantonalen
-Bewirtschaftungsvertrag gesichert sind,
+Art. 20f *
 
-d
+…
 
-bei der Agrardatenerhebung des laufenden Jahres als ökologische Ausgleichsflächen und Objekte angemeldet worden sind und [Eingefügt am 12. 3. 2008]
+910.112
 
-e
+8
 
-der landwirtschaftlichen Nutzfläche angehören. [Eingefügt am 12. 3. 2008]
+Art. 20g *
 
-Art. 20d [Eingefügt am 12. 9. 2001]
-Anforderungen an die biologische Qualität
-1 Die Flächen und Objekte sind von besonderer biologischer Qualität, wenn sie die Mindestanforderungen
+…
 
-gemäss Anhang 1 der ÖQV [SR 910.14] erfüllen.
-2 Für die Ermittlung der biologischen Qualität der beitragsberechtigten Flächen und Objekte gilt Artikel 20
+Art. 20h *
 
-ÖQV. [Fassung vom 12. 3. 2008]
-3 ... [Aufgehoben am 3. 9. 2003]
+…
 
-Art. 20e [Fassung vom 12. 3. 2008]
-Beitragshöhe
-1 Für die biologische Qualität kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV [SR
+4.3 Kontrolle und Beitragszahlung *
+Art. 20i *
 
-910.14] ausrichten; darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
-2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
+…
 
-Art. 20f [Eingefügt am 12. 9. 2001]
-Verpflichtungsdauer und Bewirtschaftung
-1 Die Bewirtschafterin oder der Bewirtschafter ist verpflichtet, die Flächen oder Objekte während
+Art. 20k *
 
-mindestens sechs Jahren so zu bewirtschaften, dass die besondere biologische Qualität erhalten bleibt
-oder verbessert wird.
-2 Im Übrigen gelten für die Bewirtschaftung die Artikel 44 bis 48 und 54 DZV [SR 910.13] sinngemäss.
+…
 
-Art. 20g
-... [Aufgehoben am 3. 9. 2003]
-Art. 20h [Eingefügt am 12. 9. 2001]
-Qualitätsbescheinigung und Gesuch [Fassung vom 3. 9. 2003 ]
-1 Die Bewirtschafterin oder der Bewirtschafter hat die Qualitätsbeiträge jährlich durch Angabe der Flächen
+Art. 20l * Kontrollen in den Betrieben
+1
+Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen
+Kontrollen gemäss Artikel 104 DZV. *
+2
 
-und Objekteim elektronischen Erhebungsformular [Fassung vom 29. 6. 2011] zu beantragen.
-2 Erstmalig ist bis zum 31. März des Kalenderjahres, für welches ein Beitrag beansprucht wird, ein
+Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die im
+Bereich der biologischen Qualität nach EN 45004 bzw. ISO/IEC 17020 akkreditiert sind.
+3
 
-Beitragsgesuch bei einer gemäss Artikel 20l Absatz 2 akkreditierten Kontrollorganisation zuhanden des
-LANAT einzureichen. Es hat zu enthalten [Einleitungssatz Fassung vom 29. 6. 2011]
-a
+Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 sowie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
+2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben
+(VKKL1)) richten. *
+4
 
-ein von der Bewirtschafterin oder dem Bewirtschafter unterzeichnetes Anmeldeformular,
+Erhält die Trägerschaft Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so meldet sie dies der ANF. *
+5
 
-b
+Für neu im Rahmen von Vernetzungsprojekten angemeldete Biodiversitätsförderflächen wird von einer Fachorganisation nach Artikel 17a Absatz 1 zuerst
+eine Eingangsprüfung nach Artikel 104 Absatz 1 DZV durchgeführt. *
+Art. 20m * Auszahlung
+1
+Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. *
+2
 
-einen Übersichtsplan im Massstab 1:5000 [Fassung vom 29. 6. 2011] , auf dem die Flächen und
-Objekte von besonderer Qualität gemäss den Technischen Ausführungsbestimmungen des BLW
-vom 1. Mai 2001 zum Anhang 1 der ÖQV gekennzeichnet sind, [Fassung vom 18. 10. 2006]
+Reicht der genehmigte Kredit nicht aus, so werden die Landschaftsqualitätsbeiträge mit Ausnahme der einmaligen Investitionsbeiträge linear gekürzt und
+die Vernetzungsbeiträge auf bereits im Vorjahr geförderte Flächen und Objekte
+beschränkt. *
+3
 
-c
+Muss bei Ausrichtung der Vernetzungsbeiträge unter den neu angemeldeten
+Flächen und Objekten ausgewählt werden, so sind die Vorranggebiete nach
+dem kantonalen Landschaftsentwicklungskonzept oder nach den von den Planungsregionen erarbeiteten vergleichbaren Konzepten zu bevorzugen.
+4
 
-eine Qualitätsbescheinigung.
+1)
 
-3 Die Qualitätsbescheinigung wird von einer gemäss Artikel 20l Absatz 2 akkreditierten
+…*
+SR 910.15
 
-Kontrollorganisation [Fassung vom 29. 6. 2011] erteilt. Mit dieser Bescheinigung wird bestätigt, dass die
+9
 
-Anforderungen an die biologische Qualität nach Artikel 20d erfüllt sind.
-4.3 Kontrolle und Beitragszahlung [Titel Fassung vom 29. 6. 2011]
-Art. 20i
-... [Aufgehoben am 29. 6. 2011]
-Art. 20k
-... [Aufgehoben am 18. 10. 2006]
-Art. 20l [Fassung vom 18. 10. 2006]
-Kontrollen in den Betrieben
-1 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen Kontrollen gemäss Artikel
+910.112
 
-12 ÖQV.
-2 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die im Bereich der biologischen
+Art. 20n * Kürzung, Verweigerung, Rückforderung
+1
+Das LANAT kann die Beiträge kürzen, verweigern oder zurückfordern, wenn
+die Voraussetzungen von Artikel 105 DZV erfüllt sind. *
+2
 
-Qualität nach EN 45004 bzw. ISO/IEC 17020 akkreditiert sind.
-3 Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 sowie deren Häufigkeit nach
+Können die zeitlichen Bedingungen aufgrund eines Bewirtschafterwechsels
+nicht eingehalten werden, werden keine Beiträge zurückgefordert.
+3
 
-der eidgenössischen Verordnung vom 14. November 2007 über die Koordination der Inspektionen auf
-Landwirtschaftsbetrieben (Inspektionskoordinationsverordnung, VKIL [SR 910.15]) richten. [Fassung vom
-29. 6. 2011]
-4 Erhält die Trägerschaft Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so
+Wird das Vernetzungsprojekt (Art. 17 Abs. 2 und 3) oder das Landschaftsqualitätsprojekt aufgehoben, werden die Beiträge bis zum Zeitpunkt der Aufhebung
+ausbezahlt; Beiträge für bereits erbrachte Leistungen werden nicht zurückgefordert. *
+4
 
-meldet sie dies der ANF. [Fassung vom 29. 6. 2011]
-5 Für neu angemeldete Flächen wird von einer Fachorganisation nach Artikel 17a Absatz 1 zuerst eine
+Verzichten die Bewirtschafterinnen und Bewirtschafter bei Änderungen eines
+laufenden Projekts auf Vernetzungsbeiträge (Art. 19 Abs. 4) oder auf Landschaftsqualitätsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht
+zurückgefordert. *
+5
 
-Eingangsprüfung nach Artikel 9 ÖQV durchgeführt. [Eingefügt am 29. 6. 2011]
-Art. 20m [Fassung vom 3. 9. 2003]
-Auszahlung
-1 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. [Fassung vom 18. 10. 2006]
-2 Reicht der genehmigte Kredit nicht aus, so werden zunächst jene Beiträge ausbezahlt, welche bereits im
+Sofern die Trägerschaft die Einhaltung klarer Vorgaben des Vernetzungsprojekts fälschlicherweise bestätigt hat (Art. 20 Abs. 4), kann das LANAT die zuviel
+ausgezahlten Beiträge von ihr zurückfordern. *
 
-Vorjahr geförderte Flächen und Objekte betreffen.
-3 Muss bei Ausrichtung der Vernetzungsbeiträge unter den neu angemeldeten Flächen und Objekten
-
-ausgewählt werden, so sind die Vorranggebiete nach dem kantonalen Landschaftsentwicklungskonzept
-oder nach den von den Planungsregionen erarbeiteten vergleichbaren Konzepten zu bevorzugen.
-4 Muss bei Ausrichtung der Qualitätsbeiträge unter den neu angemeldeten Flächen und Objekten
-
-ausgewählt werden, so sind die extensiv genutzten Wiesen, wenig intensiv genutzten Wiesen,
-Streueflächen, Hecken sowie Feld- und Ufergehölze entsprechend dem Eingang der Gesuche zu
-bevorzugen.
-Art. 20n [Eingefügt am 3. 9. 2003]
-Kürzung, Verweigerung, Rückforderung
-1 Das LANAT [Fassung vom 18. 10. 2006] kann die Beiträge kürzen, verweigern oder zurückfordern, wenn
-
-die Voraussetzungen von Artikel 14 ÖQV [SR 910.14] erfüllt sind.
-2 Können die zeitlichen Bedingungen aufgrund eines Bewirtschafterwechsels nicht eingehalten werden,
-
-werden keine Beiträge zurückgefordert.
-3 Wird das Vernetzungsprojekt unter Anwendung von Artikel 17 Absätze 2 und 3 aufgehoben, werden die
-
-Vernetzungsbeiträge bis zum Zeitpunkt der Aufhebung ausbezahlt; Beiträge für bereits erbrachte
-Leistungen werden nicht zurückgefordert.
-4 Verzichten die Bewirtschafterinnen und Bewirtschafter unter Anwendung von Artikel 19 Absatz 4 auf
-
-Vernetzungsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht zurückgefordert.
-5 Sofern die Trägerschaft die Einhaltung klarer Vorgaben des Vernetzungsprojekts fälschlicherweise
-
-bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die zuviel ausgezahlten Beiträge
-von ihr zurückfordern.
-5. Landwirtschaftlicher Pflanzenschutz
+5 Landwirtschaftlicher Pflanzenschutz
 Art. 21
+Vollzugsorgane *
+1
+Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich
+genutzten Flächen vor Schadorganismen unterhält das LANAT eine Fachstelle
+Pflanzenschutz, welche die eidgenössische Pflanzenschutzgesetzgebung und
+im Bereich der Pflanzenschutzmittel die eidgenössische Chemikalien-, Landwirtschafts- und Umweltschutzgesetzgebung vollzieht. *
+2
 
-Vollzugsorgane [Fassung vom 12. 3. 2008]
-1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
-
-Schadorganismen unterhält das LANAT eine Fachstelle für Pflanzenschutz, welche zweckmässige und
-umweltschonende Vorsorge- und Bekämpfungsmassnahmen nach der eidgenössischen Verordnung vom
-28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV [SR 916.20]) durchführt. [Fassung
-vom 18. 10. 2006]
-2 Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur Bekämpfung
-
-des Feuerbrands: [Absatz 2 Fassung vom 12. 3. 2008]
+Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur Bekämpfung des Feuerbrands: *
 a
-
-Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation,
-Massnahmen und Vorgehen zur Bekämpfung,
-
 b
-
-Annahme und Bearbeitung von Verdachtsmeldungen,
-
 c
-
-Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
-
 d
-
-Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
-
 e
-
-Gebietsüberwachung,
-
 f
 
-Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b an die Fachstelle für
-Pflanzenschutz.
+Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation, Massnahmen und Vorgehen zur Bekämpfung,
+Annahme und Bearbeitung von Verdachtsmeldungen,
+Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
+Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
+Gebietsüberwachung,
+Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b
+an die Fachstelle für Pflanzenschutz.
 
-3 Das LANAT [Fassung vom 22. 10. 2003] kann für einzelne Aufgaben weitere Personen und
+910.112
 
-Organisationen heranziehen und diese abgelten. [Fassung vom 18. 10. 2006]
-4 Zur Überwachung des Gesundheitszustands der Kulturpflanzen und der Gefährdungslage der
+10
 
-landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT und der
-Gemeinden befugt, Grundstücke jederzeit ohne Anmeldung zu betreten. [Fassung vom 12. 3. 2008]
+3
+
+Das LANAT kann für einzelne Aufgaben weitere Personen und Organisationen heranziehen und diese abgelten. *
+4
+
+Zur Überwachung des Gesundheitszustands der Kulturpflanzen und der Gefährdungslage der landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT und der Gemeinden befugt, Grundstücke jederzeit ohne Anmeldung zu betreten. *
 Art. 22
 Meldepflicht
-Bewirtschafterinnen und Bewirtschafter, welche auf ihren oder angrenzenden Grundstücken besonders
-gefährliche Schadorganismen feststellen, die nach den Vorschriften des Bundes oder des Kantons
-meldepflichtig sind, haben unverzüglich die Fachstelle für Pflanzenschutz, die Fachstelle für Obst und
-Beeren oder das INFORAMA [Fassung vom 18. 10. 2006] zu benachrichtigen.
-Art. 22a [Fassung vom 18. 10. 2006]
+1
+Bewirtschafterinnen und Bewirtschafter, welche auf ihren oder angrenzenden
+Grundstücken besonders gefährliche Schadorganismen feststellen, die nach
+den Vorschriften des Bundes oder des Kantons meldepflichtig sind, haben unverzüglich die Fachstelle für Pflanzenschutz, die Fachstelle für Obst und Beeren oder das INFORAMA zu benachrichtigen. *
+Art. 22a *
+
 Schadorganismen
 1. Begriff
-1 Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder Biotypen von Pflanzen,
+1
+Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder
+Biotypen von Pflanzen, Tieren oder Krankheitserregern, die landwirtschaftliche
+Kulturpflanzen bedrohen und schwierig zu bekämpfen sind.
+2
 
-Tieren oder Krankheitserregern, die landwirtschaftliche Kulturpflanzen bedrohen und schwierig zu
-bekämpfen sind.
-2 Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der
-
-Schadorganismen über grosse Distanzen hinweg wahrscheinlich ist und dabei
+Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der Schadorganismen über grosse Distanzen hinweg wahrscheinlich
+ist und dabei
 a
+b
 
 der Pflanzenbestand in erheblichem Umfang verdrängt würde oder
-
-b
-
 der befallene Pflanzenbestand eine Gefahr für Menschen oder Tiere darstellen würde.
 
-Art. 22b [Eingefügt am 3. 9. 2003]
-2. Obligatorische Bekämpfungsmassnahmen
-1 Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten Schadorganismen [Fassung
+Art. 22b * 2. Obligatorische Bekämpfungsmassnahmen
+1
+Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten
+Schadorganismen auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch erklären. *
+2
 
-vom 18. 10. 2006] auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch
+Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst sind, müssen die entsprechenden Schadorganismen
+entfernen und vernichten; falls die Parzelle nicht bewirtschaftet wird, sind diese
+Massnahmen von den Eigentümerinnen und Eigentümern zu treffen. *
+3
+4
 
-erklären.
-2 Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst
+Die Fachstelle für Pflanzenschutz setzt dafür eine angemessene Frist.
 
-sind, müssen die entsprechenden Schadorganismen [Fassung vom 18. 10. 2006] entfernen und vernichten;
-falls die Parzelle nicht bewirtschaftet wird, sind diese Massnahmen von den Eigentümerinnen und
-Eigentümern zu treffen.
-3 Die Fachstelle für Pflanzenschutz setzt dafür eine angemessene Frist.
-4 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so
+Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so sind diese einzuhalten.
 
-sind diese einzuhalten.
+11
 
-Art. 23 [Fassung vom 12. 3. 2008]
+910.112
+
+Art. 23 *
 3. Bekämpfung des Feuerbrands
-1 Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer Umgebung im Umkreis von
-
-500 Metern zum Gegenstand; Schutzobjekte sind insbesondere
+1
+Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer
+Umgebung im Umkreis von 500 Metern zum Gegenstand; Schutzobjekte sind
+insbesondere
 a
+b
+c
 
 Erwerbsobstanlagen des Kernobstbaus,
-
-b
-
 Baumschulen mit Feuerbrandwirtspflanzen,
-
-c
-
 besonders wertvolle Hochstammkernobstgärten.
+2
+Im ganzen Kantonsgebiet sind der Anbau und das Anpflanzen besonders anfälliger Wirtspflanzen des Feuerbrands nach Anhang 1 verboten. 1)
+3
 
-2 Im ganzen Kantonsgebiet sind der Anbau und das Anpflanzen besonders anfälliger Wirtspflanzen des
-
-Feuerbrands nach Anhang 1 verboten. [Soweit nicht bereits die Verordnung des Eidgenössischen
-Volkswirtschaftsdepartements (EVD) vom 15. April 2002 über die verbotenen Pflanzen [SR 916.205.1] Anbau- und
-Anpflanzverbote enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.]
-3 Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
+Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
 
 a
 
-in Absprache mit der Kantonstierärztin oder dem Kantonstierarzt und den Imkervereinigungen
-zeitliche und örtliche Beschränkungen des Verstellens von Bienenvölkern verfügen,
-
+in Absprache mit der Kantonstierärztin oder dem Kantonstierarzt und den
+Imkervereinigungen zeitliche und örtliche Beschränkungen des Verstellens von Bienenvölkern verfügen,
 b
-
-eine vorbeugende Rodung des Cotoneasters Ehrh. (Stein-, Zwergmispel) verfügen.
-
-4 Das LANAT kann nach Anhörung der kommunalen Verbände verwaltungsinterne Weisungen erlassen,
-
-insbesondere über
+eine vorbeugende Rodung des Cotoneasters Ehrh. (Stein-, Zwergmispel)
+verfügen.
+4
+Das LANAT kann nach Anhörung der kommunalen Verbände verwaltungsinterne Weisungen erlassen, insbesondere über
 a
-
-die Ausscheidung von Schutzobjekten,
-
 b
-
-die Gebietsüberwachung,
-
 c
-
-die Berichterstattung,
-
 d
 
+die Ausscheidung von Schutzobjekten,
+die Gebietsüberwachung,
+die Berichterstattung,
 das Gesuchs- und Abrechnungswesen.
 
 Art. 24
+
 Kantonsbeiträge
 1. Als Voraussetzung von Bundesbeiträgen
-Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die
-von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
+1
+Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
 Art. 25
-2. Beiträge an die Prävention, die Bekämpfung und die Ersatzpflanzungen [Fassung vom 12. 3. 2008]
-1 An die Kosten der Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001] kann
 
-der Kanton Beiträge leisten, wenn
+2. Beiträge an die Prävention, die Bekämpfung
+und die Ersatzpflanzungen *
+1
+An die Kosten der Prävention und Bekämpfung von Schadorganismen kann
+der Kanton Beiträge leisten, wenn *
 a
+
+1)
 
 die Massnahme besonders hohe Aufwendungen verursacht;
 
+Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
+vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
+enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
+
+910.112
+
+12
+
 b
 
-besonders kostspielige gemeinschaftliche Unternehmen zur Ausführung gelangen oder
-
+besonders kostspielige gemeinschaftliche Unternehmen zur Ausführung
+gelangen oder
 c
+auf Veranlassung der Fachstelle für Pflanzenschutz biologische, biotechnische oder integrierte Pflanzenschutzmassnahmen durchgeführt werden.
+2
+Die Fachstelle überwacht die Bekämpfungsaktionen.
+3
 
-auf Veranlassung der Fachstelle für Pflanzenschutz biologische, biotechnische oder integrierte
-Pflanzenschutzmassnahmen durchgeführt werden.
+Für Gegenstände, die infolge behördlich angeordneter Abwehrmassnahmen
+gegen Schadorganismen in ihrem Wert verringert oder vernichtet werden, kann
+der Eigentümerin oder dem Eigentümer eine Abfindung nach Billigkeit ausgerichtet werden. *
+4
 
-2 Die Fachstelle überwacht die Bekämpfungsaktionen.
-3 Für Gegenstände, die infolge behördlich angeordneter Abwehrmassnahmen gegen Schadorganismen in
+…*
 
-ihrem Wert verringert oder vernichtet werden, kann der Eigentümerin oder dem Eigentümer eine Abfindung
-nach Billigkeit ausgerichtet werden. [Fassung vom 12. 9. 2001]
-4 Gemeinden, die geeignete Ersatzpflanzungen für im Rahmen der Feuerbrandbekämpfung gefällte
-
-Hochstammkernobstbäume finanziell unterstützen, kann ein Beitrag von höchstens 50 Prozent der daraus
-entstehenden Kosten, höchstens aber 50 Franken je Baum, gewährt werden. [Eingefügt am 12. 3. 2008]
 Art. 26
 3. Beitragsgesuche
-1 Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle für Pflanzenschutz
+1
+Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle
+für Pflanzenschutz einzureichen.
+2
 
-einzureichen.
-2 ... [Aufgehoben am 18. 10. 2006]
+…*
 
-3 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens,
+3
 
-spätestens aber innert Jahresfrist seit Durchführung der schädigenden Massnahme einzureichen und zu
-begründen.
-Art. 26a [Eingefügt am 18. 10. 2006]
-4. Auszahlung
-1 Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des genehmigten Kredits aus.
-2 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und
+Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens, spätestens aber innert Jahresfrist seit Durchführung der
+schädigenden Massnahme einzureichen und zu begründen.
+Art. 26a * 4. Auszahlung
+1
+Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des
+genehmigten Kredits aus.
+2
 
-Gegenstände zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung zur
-Auslösung von Bundesbeiträgen darstellt.
-Art. 26b [Eingefügt am 12. 3. 2008]
-Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des Feuerbrands
-1 An die Kosten für die vollständige oder bodenebene Entfernung befallener Pflanzen, welche die
+Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und Gegenstände zu bevorzugen, soweit die Ausrichtung von
+Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen
+darstellt.
+Art. 26b *
 
-Bewirtschafterin oder der Bewirtschafter in Absprache mit der Kontrollperson der Gemeinde selbst
-vornimmt, können folgende pauschalen Abgeltungen gewährt werden:
+Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des
+Feuerbrands
+1
+An die Kosten für die vollständige oder bodenebene Entfernung befallener
+Pflanzen, welche die Bewirtschafterin oder der Bewirtschafter in Absprache mit
+der Kontrollperson der Gemeinde selbst vornimmt, können folgende pauschalen Abgeltungen gewährt werden:
 a
+b
+c
 
 je nach Umfang 50 bis 300 Franken je Baum,
-
-b
-
 40 Franken je Strauch,
-
-c
-
 12.50 Franken je Quadratmeter für bodendeckende Pflanzen.
 
-2 Der Personalaufwand der Gemeinden für Kontrollen und Bekämpfungsmassnahmen wird je nach den
+13
 
-Anforderungen an das eingesetzte Personal mit einem Pauschalansatz zwischen 25 und höchstens 50
-Franken pro Stunde abgegolten; die Ansätze für die Vergütung von Spesen richten sich nach Artikel 6
-Absatz 1 der eidgenössischen Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen
-nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung [SR 916.013]).
-3 Der den Gemeinden und den von ihnen beauftragten Personen anfallende Maschinenaufwand wird
+910.112
 
-nach Massgabe der jeweiligen Einsatzkosten abgegolten, die aufgrund des Anschaffungspreises, der
-Nutzungsdauer, der jährlichen Auslastung und der Betriebskosten der betroffenen Maschine zu berechnen
-sind; die von der Forschungsanstalt Agroscope Reckenholz-Tänikon (ART) empfohlenen Ansätze gelten
-als Richtwerte.
-6. Bewirtschaftungsbeiträge
-Art. 27 [Fassung vom 18. 10. 2006]
+2
+
+Der Personalaufwand der Gemeinden für Kontrollen und Bekämpfungsmassnahmen wird je nach den Anforderungen an das eingesetzte Personal mit einem Pauschalansatz zwischen 25 und höchstens 50 Franken pro Stunde abgegolten; die Ansätze für die Vergütung von Spesen richten sich nach Artikel 6
+Absatz 1 der eidgenössischen Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung1)).
+3
+
+Der den Gemeinden und den von ihnen beauftragten Personen anfallende
+Maschinenaufwand wird nach Massgabe der jeweiligen Einsatzkosten abgegolten, die aufgrund des Anschaffungspreises, der Nutzungsdauer, der jährlichen
+Auslastung und der Betriebskosten der betroffenen Maschine zu berechnen
+sind; die von der Forschungsanstalt Agroscope Reckenholz-Tänikon (ART)
+empfohlenen Ansätze gelten als Richtwerte.
+
+6 Bewirtschaftungsbeiträge
+Art. 27 *
 Grundsatz
-1 Der Kanton kann für Flächen nach Artikel 4 DZV mit mehr als 35 Prozent Hangneigung (Steillagen) in
-
-Ergänzung der Hangbeiträge des Bundes Bewirtschaftungsbeiträge ausrichten, wenn
+1
+Der Kanton kann für Flächen nach Artikel 35 DZV mit mehr als 35 Prozent
+Hangneigung (Steillagen) in Ergänzung der Hangbeiträge des Bundes Bewirtschaftungsbeiträge ausrichten, wenn *
 a
+b
 
 die Flächen in Schwerpunktregionen nach Artikel 29 Absatz 2 liegen und
-
-b
-
-es sich um Wiesen handelt, deren landwirtschaftliche Nutzung und Pflege gefährdet ist, und
-deswegen die Biodiversität und wertvolle traditionelle Kulturlandschaften verloren zu gehen
-drohen.
-
-2 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt für die Ausrichtung der
-
-Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
-Art. 28 [Fassung vom 18. 10. 2006]
+es sich um Wiesen handelt, deren landwirtschaftliche Nutzung und Pflege
+gefährdet ist, und deswegen die Biodiversität und wertvolle traditionelle
+Kulturlandschaften verloren zu gehen drohen.
+2
+Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt
+für die Ausrichtung der Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
+Art. 28 *
 Beitragsberechtigte Personen
-Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter mit Wohnsitz im Kanton Bern, die
-Anspruch auf Direktzahlungen gemäss DZV haben.
+1
+Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter mit Wohnsitz
+im Kanton Bern, die Anspruch auf Direktzahlungen gemäss DZV haben.
 Art. 29
-Höhe der Bewirtschaftungsbeiträge [Fassung vom 18. 10. 2006]
-1 Die Bewirtschaftungsbeiträge betragen höchstens 260 Franken je Hektare und Jahr. [Fassung vom 18.
+Höhe der Bewirtschaftungsbeiträge *
+1
+Die Bewirtschaftungsbeiträge betragen höchstens 260 Franken je Hektare
+und Jahr. *
 
-10. 2006]
-2 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die entsprechenden
+1)
 
-Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der
+SR 916.013
 
-Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
-landwirtschaftlicher Kriterien. [Fassung vom 18. 10. 2006]
-3 ... [Aufgehoben am 28. 6. 2000]
-4 Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das
+910.112
 
-LANAT [Fassung vom 18. 10. 2006] die Beiträge ganz oder teilweise verweigern. [Fassung vom 28. 6. 2000]
+14
+
+2
+
+Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die
+entsprechenden Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und landwirtschaftlicher Kriterien. *
+3
+
+…*
+
+4
+
+Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das LANAT die Beiträge ganz oder teilweise verweigern. *
 Art. 30
-Bestimmung der beitragsberechtigten Flächen und Sömmerungsbetriebe [Fassung vom 18. 10. 2006]
-1 Das LANAT [Fassung vom 18. 10. 2006] erstellt unter Mitwirkung des Amtes für Geoinformation [Fassung
 
-vom 26. 1. 2005] Pläne 1: 5000 und nach Gemeinden geordnete Verzeichnisse über die landwirtschaftlich
+Bestimmung der beitragsberechtigten Flächen und Sömmerungsbetriebe *
+1
+Das LANAT erstellt unter Mitwirkung des Amtes für Geoinformation Pläne 1:
+5000 und nach Gemeinden geordnete Verzeichnisse über die landwirtschaftlich
+genutzten Hang- und Steillagen sowie über die beitragsberechtigten Sömmerungsbetriebe, Sömmerungsweiden und angrenzenden Gemeinschaftsweiden. *
+2
 
-genutzten Hang- und Steillagen sowie über die beitragsberechtigten Sömmerungsbetriebe,
-Sömmerungsweiden und angrenzenden Gemeinschaftsweiden.
-2 Es kann neben den Gemeinden auch Nachführungsgeometerinnen und -geometer und Private zur
+Es kann neben den Gemeinden auch Nachführungsgeometerinnen und -geometer und Private zur Mitarbeit beiziehen.
+3
 
-Mitarbeit beiziehen.
-3 Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
-4 Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in
+Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
+4
 
-der Nutzungsberechtigung jährlich im elektronischen Erhebungsformular für die Ausrichtung der
-Direktzahlungen gemäss DZV. [Fassung vom 29. 6. 2011]
-Art. 31 [Fassung vom 18. 10. 2006]
+Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in der Nutzungsberechtigung jährlich im elektronischen
+Erhebungsformular für die Ausrichtung der Direktzahlungen gemäss DZV. *
+Art. 31 *
 Auszahlung
+1
 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
-Art. 32 [Fassung vom 18. 10. 2006]
+Art. 32 *
 Kontrolle der Bewirtschaftung
-Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlich-rechtlichen Kontrollen nach der
-Landwirtschaftsgesetzgebung des Bundes.
-7. Elementarschäden
+1
+Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlich-rechtlichen Kontrollen nach der Landwirtschaftsgesetzgebung des Bundes.
+
+7 Elementarschäden
 Art. 33
-1 An Schäden, die durch nicht vorhersehbare und nicht versicherbare Naturereignisse an im Kanton Bern
+1
+An Schäden, die durch nicht vorhersehbare und nicht versicherbare Naturereignisse an im Kanton Bern gelegenen Grundstücken entstanden sind, kann
+ein Beitrag von 30 bis 50 Prozent des anrechenbaren Schadens geleistet werden.
 
-gelegenen Grundstücken entstanden sind, kann ein Beitrag von 30 bis 50 Prozent des anrechenbaren
-Schadens geleistet werden.
-2 Kantonsbeiträge werden nur geleistet, wenn für den gleichen Schaden ein Beitrag des Schweizerischen
+15
 
-Fonds für Hilfe bei nicht versicherbaren Elementarschäden erhältlich ist und soweit nicht schon 90 Prozent
-des anrechenbaren Schadens gedeckt sind.
-3 Der anrechenbare Schaden und das Schätzungsverfahren bestimmen sich nach den Richtlinien dieses
+910.112
 
-Fonds.
-4 Das LANAT [Fassung vom 22. 10. 2003] oder die übergeordnete finanzkompetente Behörde entscheidet
+2
 
-über die Beitragsgesuche aufgrund der von den Gemeinden innert drei Monaten nach Schadeneintritt oder
-Feststellung der Schäden eingereichten Schadenanzeigen.
-8. Datenzugriff und Rechtspflege
-Art. 34 [Fassung vom 29. 6. 2011]
+Kantonsbeiträge werden nur geleistet, wenn für den gleichen Schaden ein
+Beitrag des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden erhältlich ist und soweit nicht schon 90 Prozent des anrechenbaren
+Schadens gedeckt sind.
+3
+
+Der anrechenbare Schaden und das Schätzungsverfahren bestimmen sich
+nach den Richtlinien dieses Fonds.
+4
+
+Das LANAT oder die übergeordnete finanzkompetente Behörde entscheidet
+über die Beitragsgesuche aufgrund der von den Gemeinden innert drei Monaten nach Schadeneintritt oder Feststellung der Schäden eingereichten Schadenanzeigen. *
+
+8 Datenzugriff und Rechtspflege
+Art. 34 *
 Datenzugriff
-1 Das LANAT ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die Ausrichtung der Beiträge
-
-nach dieser Verordnung erforderlich sind, mit einem Abrufverfahren auf folgende Daten des Amtes für
-Geoinformation und der Kantonalen Steuerverwaltung zuzugreifen:
+1
+Das LANAT ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die
+Ausrichtung der Beiträge nach dieser Verordnung erforderlich sind, mit einem
+Abrufverfahren auf folgende Daten des Amtes für Geoinformation und der
+Kantonalen Steuerverwaltung zuzugreifen:
 a
+b
 
 die Daten der amtlichen Vermessung und
-
-b
-
 das steuerbare Einkommen und das steuerbare Vermögen der einzelnen
 Beitragsempfängerinnen und Beitragsempfänger.
+2
+Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
+die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
+auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
+3
 
-2 Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für die Geltendmachung der
-
-Direktzahlungen zugewiesenen Zugangsdaten Zugriff auf die von ihnen hinterlegten Betriebsdaten und die
-
-Daten der ihnen eröffneten Verfügungen haben.
-3 Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für
-
-den Vollzug dieser Verordnung übertragene oder tierseuchenpolizeiliche, boden- und umweltrechtliche
-Aufgaben sowie die landwirtschaftliche Beratung den Zugriff auf die Daten der Bewirtschafterinnen und
-Bewirtschafter erfordern:
+Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für den Vollzug dieser Verordnung übertragene oder
+tierseuchenpolizeiliche, boden- und umweltrechtliche Aufgaben sowie die landwirtschaftliche Beratung den Zugriff auf die Daten der Bewirtschafterinnen und
+Bewirtschafter erfordern: *
 a
-
-das Amt für Gemeinden und Raumordnung,
-
 b
-
-das Amt für Wasser und Abfall,
-
 c
-
-die Bienenkommissarinnen und -kommissare,
-
 d
-
-die Erhebungsstellen der Gemeinden,
-
 e
-
-die Fondation Rurale Interjurassienne,
-
-f
-
-die Trägerschaften von nach der ÖQV geförderten Projekten,
-
+f*
 g
-
-die Kontrollorganisationen,
-
 h
 
+das Amt für Gemeinden und Raumordnung,
+das Amt für Wasser und Abfall,
+die Bienenkommissarinnen und -kommissare,
+die Erhebungsstellen der Gemeinden,
+die Fondation Rurale Interjurassienne,
+die Trägerschaften von Vernetzungsprojekten,
+die Kontrollorganisationen,
 die Regierungsstatthalterämter,
+
+910.112
+
+16
 
 i
 
 die Rechtsabteilung der Volkswirtschaftsdirektion.
+Es führt eine Liste mit den individuell festgelegten Zugriffsberechtigungen
+sämtlicher interner und externer Personen.
+4
 
-4 Es führt eine Liste mit den individuell festgelegten Zugriffsberechtigungen sämtlicher interner und
+5
 
-externer Personen.
-5 Die Steuerverwaltung und das LANAT [Fassung vom 18. 10. 2006] beschränken den Zugriff im
-
-Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten zur Verfügung
-stehen, die sie zu ihrer Aufgabenerfüllung benötigen.
+Die Steuerverwaltung und das LANAT beschränken den Zugriff im Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten
+zur Verfügung stehen, die sie zu ihrer Aufgabenerfüllung benötigen. *
 Art. 35
 Rechtspflege
-1 Gegen Beitragsverfügungen nach den Artikeln 20m und 31 kann bei der verfügenden Stelle Einsprache
+1
+Gegen Beitragsverfügungen nach den Artikeln 20m und 31 kann bei der verfügenden Stelle Einsprache erhoben werden. *
+2
 
-erhoben werden. [Fassung vom 18. 10. 2006]
-2 Gegen andere Verfügungen und Einspracheverfügungen kann Beschwerde bei der
+Gegen andere Verfügungen und Einspracheverfügungen kann Beschwerde
+bei der Volkswirtschaftsdirektion geführt werden. *
+3
 
-Volkswirtschaftsdirektion geführt werden. [Fassung vom 18. 10. 2006]
-3 Entscheide der Volkswirtschaftsdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an
+Entscheide der Volkswirtschaftsdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an das Bundesverwaltungsgericht. *
+4
 
-das Bundesverwaltungsgericht [Fassung vom 18. 10. 2006] .
-4 Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen des Gesetzes vom 23.
+Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen
+des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege 1).
 
-Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21].
-9. Übergangs- und Schlussbestimmungen
-Art. 36 bis 38
-... [Aufgehoben am 12. 3. 2008]
-Art. 39
-... [Aufgehoben am 3. 9. 2003]
+9 Übergangs- und Schlussbestimmungen
+Art. 36 *
+
+…
+
+Art. 37 *
+
+…
+
+Art. 38 *
+
+…
+
+Art. 39 *
+
+…
+
 Art. 40
 Änderung eines Erlasses
-Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [Aufgehoben durch Änderung vom 29.
-10. 2008 der V über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BSG
-152.221.191, BAG 08–125]
+1
+Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: 2)
 Art. 41
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Verordnung vom 13. April 1983 über die ordentlichen Beiträge aus dem Naturschadenfonds,
-2. Verordnung vom 13. Oktober 1982 über Bewirtschaftungsbeiträge,
+1.
+2.
+1)
+2)
 
-3. Verordnung vom 12. Juli 1972 über den Schutz der landwirtschaftlichen Kulturen vor
-gemeingefährlichen, schädigenden pflanzlichen und tierischen Lebewesen,
-4. Reglement vom 27. Dezember 1983 über die Spritzenführerprüfung.
+Verordnung vom 13. April 1983 über die ordentlichen Beiträge aus dem
+Naturschadenfonds,
+Verordnung vom 13. Oktober 1982 über Bewirtschaftungsbeiträge,
+BSG 155.21
+Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
+der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
+
+17
+
+910.112
+
+3.
+
+Verordnung vom 12. Juli 1972 über den Schutz der landwirtschaftlichen
+Kulturen vor gemeingefährlichen, schädigenden pflanzlichen und tierischen Lebewesen,
+Reglement vom 27. Dezember 1983 über die Spritzenführerprüfung.
+
+4.
+
 Art. 42
 Inkrafttreten
-1 Diese Verordnung tritt mit Ausnahme von Artikel 28 Buchstabe b auf den 1. Januar 1998 in Kraft.
-2 Artikel 28 Buchstabe b tritt auf den 1. Januar 2002 in Kraft.
+1
+Diese Verordnung tritt mit Ausnahme von Artikel 28 Buchstabe b auf den 1.
+Januar 1998 in Kraft.
+2
 
-Bern, 5. November 1997
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch
-Der Staatsschreiber: Nuspliger
-Anhang 1 [Eingefügt am 12. 3. 2008]
-zu Artikel 23
-Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
+Artikel 28 Buchstabe b tritt auf den 1. Januar 2002 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 27.01.1999 *
+Art. T1-1 *
+1
+Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden
+nach den bis zum 31. Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden sind und die Anerkennung
+des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum erfolgt ist.
+
+T2 Übergangsbestimmungen der Änderung vom 12.09.2001 *
+Art. T2-1 *
+1
+Die Beiträge nach den Artikeln 15, 15a und 20e LKV können ab dem Beitragsjahr 2001 ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
+2
+
+Im Beitragsjahr 2001 ist keine Voranmeldung im Sinne von Artikel 20h Absatz
+1 LKV erforderlich.
+
+T3 Übergangsbestimmungen der Änderungen vom 03.09.2003 *
+Art. T3-1 *
+1
+Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum
+30. September 2003 geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer Übergangsperiode von drei Jahren vom
+LANA kostenlos beraten *
+a
+b
+
+bei der Beurteilung des Aufwertungspotenzials der bisher unterstützten
+Flächen und Objekte, welche die Qualitätsanforderungen nicht erfüllen,
+beim Abschluss von Bewirtschaftungsverträgen zur Aufwertung der biologischen Qualität der Ausgleichsflächen und -objekte.
+
+910.112
+
+18
+
+2
+
+Den Trägerschaften im Sinne von Absatz 1 kann letztmals für das Beitragsjahr 2003 der Kantonsbeitrag nach der bis zum 30. September 2003 geltenden
+Fassung der Artikel 15 und 15a LKV ausgerichtet werden.
+3
+
+Bewirtschafterinnen und Bewirtschafter, deren Bewirtschaftungsvertrag mit einer Trägerschaft im Sinne von Absatz 1 mittels eines Kantonsbeitrags nach Ziffer 2 unterstützt wird, können für das Jahr 2003 keine Vernetzungsbeiträge
+nach den Artikeln 12 ff. LKV beantragen.
+4
+
+Bewirtschafterinnen und Bewirtschaftern, deren Bewirtschaftungsverträge mit
+der Trägerschaft infolge der Änderung der Artikel 12 ff. LKV aufgelöst werden,
+wird während drei Jahren die Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erteilt. *
+
+T4 Übergangsbestimmung der Änderung vom 18.10.2006 *
+Art. T4-1 *
+1
+Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen,
+so wird sie auch dann genehmigt, wenn das Vernetzungsprojekt entgegen den
+Vorschriften von Artikel 16 Absatz 1 nicht in elektronischer Form eingereicht
+worden ist.
+
+T5 Übergangsbestimmung der Änderung vom 12.03.2008 *
+Art. T5-1 *
+1
+Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD) vom 15. April 2002 über die verbotenen Pflanzen 1) Anbauund Anpflanzverbote enthält, gilt das Anbau- und Anpflanzverbot nach Artikel
+23 Absatz 2 ab dem 1. Juni 2010.
+
+A1 Anhang 1: zu Artikel 23 *
+Art. A1-1 * Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
+1
+
+a
+b
+c
+d
+e
+1)
+
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
 Cotoneaster Ehrh. (Stein-, Zwergmispel)
 Crataegus L. (Weissdorn)
 Eriobotrya Lindl. (Wollmispel)
 Photinia davidiana und Photinia nussia (Stranvaesia)
+SR 916.205.1
+
+19
+f
+g
+
+910.112
 Pyracantha Roem. (Feuerdorn)
 Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
-Anhang 2
-5.11.1997 V
-BAG 97–111, in Kraft am 1. 1. 1998
-Änderungen
-27.1.1999 V
-BAG 99–18, in Kraft am 1. 1. 1999
-II.
-Übergangsbestimmung
-Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden nach den bis zum 31.
-Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden
-sind und die Anerkennung des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum
-erfolgt ist.
-2. 2. 2000 V
-BAG 00–22, in Kraft am 1. 1. 2000
-28.6.2000 V
-BAG 00–55, in Kraft am 1. 1. 2000
-12.9.2001 V
-BAG 01–69, in Kraft am 1. 5. 2001 bzw. am 1. 12. 2001 (Art. 25 Absätze 1 und 3)
-Übergangsbestimmungen
-Beitragsjahr 2001
-1. Die Beiträge nach den Artikeln 15, 15a und 20e LKV können ab dem Beitragsjahr 2001
-ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
-2. Im Beitragsjahr 2001 ist keine Voranmeldung im Sinne von Artikel 20h Absatz 1 LKV erforderlich.
-3.9.2003 V
-BAG 03–84, in Kraft am 1. 10. 2003
-Übergangsbestimmungen
 
-1. Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum 30. September 2003
-geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer
-Übergangsperiode von drei Jahren vom LANA kostenlos beraten
-a
+Bern, 5. November 1997
 
-bei der Beurteilung des Aufwertungspotenzials der bisher unterstützten Flächen und
-Objekte, welche die Qualitätsanforderungen nicht erfüllen,
+Im Namen des Regierungsrates
+Die Präsidentin: Zölch
+Der Staatsschreiber: Nuspliger
 
-b
+910.112
 
-beim Abschluss von Bewirtschaftungsverträgen zur Aufwertung der biologischen
-Qualität der Ausgleichsflächen und -objekte.
+20
 
-2. Den Trägerschaften im Sinne von Ziffer 1 kann letztmals für das Beitragsjahr 2003 der
-Kantonsbeitrag nach der bis zum 30. September 2003 geltenden Fassung der Artikel 15 und 15a
-LKV ausgerichtet werden.
-3. Bewirtschafterinnen und Bewirtschafter, deren Bewirtschaftungsvertrag mit einer Trägerschaft im
-Sinne von Ziffer 1 mittels eines Kantonsbeitrags nach Ziffer 2 unterstützt wird, können für das
-Jahr 2003 keine Vernetzungsbeiträge nach den Artikeln 12 ff. LKV beantragen.
-4. Bewirtschafterinnen und Bewirtschaftern, deren Bewirtschaftungsverträge mit der Trägerschaft
-infolge der Änderung der Artikel 12 ff. LKV aufgelöst werden, wird während drei Jahren die
-Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erteilt.
-22.10.2003 V
-BAG 03–97, in Kraft am 1. 1. 2004
-26.1.2005 V
-Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
-18.10.2006 V
-BAG 06–109, in Kraft am 1. 1. 2007
-Übergangsbestimmung
-Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen, so wird sie auch dann
-genehmigt, wenn das Vernetzungsprojekt entgegen den Vorschriften von Artikel 16 Absatz 1 nicht in
-elektronischer Form eingereicht worden ist.
-12.3.2008 V
-BAG 08–39, in Kraft am 1. 1. 2008 bzw. 1. 6. 2008
-Übergangsbestimmung
-Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD) vom 15.
-April 2002 über die verbotenen PflanzenSR 916.205.1 Anbau- und Anpflanzverbote enthält, gilt das
-Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
+Änderungstabelle - nach Beschluss
+Beschluss
+05.11.1997
+27.01.1999
+27.01.1999
+02.02.2000
+28.06.2000
+28.06.2000
+12.09.2001
+12.09.2001
+12.09.2001
+12.09.2001
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+26.01.2005
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+
 Inkrafttreten
-1. Diese Änderung tritt mit Ausnahme der Artikel 17 Absatz 2, 18, 20c, 20d Absatz 2 und 20e am 1.
-Juni 2008 in Kraft.
-2. Die Artikel 17 Absatz 2, 18, 20c, 20d Absatz 2 und 20e treten rückwirkend auf den 1. Januar
-2008 in Kraft.
-Befristung
-Artikel 25 Absatz 4 tritt am 31. Dezember 2013 ohne Weiteres ausser Kraft.
-10.12.2008 V
-BAG 09–6, in Kraft am 1. 3. 2009
-29.6.2011 V
-BAG 11–64, in Kraft am 1. 8. 2011
+01.01.1998
+01.01.1999
+01.01.1999
+01.01.2000
+01.01.2000
+01.01.2000
+01.12.2001
+01.12.2001
+01.05.2001
+01.05.2001
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.10.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.04.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+Element
+Erlass
+Titel T1
+Art. T1-1
+Art. 4
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 25 Abs. 1
+Art. 25 Abs. 3
+Titel T2
+Art. T2-1
+Art. 13
+Art. 14
+Art. 15
+Art. 15a
+Art. 16
+Art. 17
+Art. 19
+Art. 20
+Art. 20g
+Art. 20m
+Art. 20n
+Art. 22b
+Art. 39
+Titel T3
+Art. T3-1
+Art. 21 Abs. 3
+Art. 33 Abs. 4
+Art. T3-1 Abs. 1
+Art. T3-1 Abs. 4
+Art. 30 Abs. 1
+Art. 2b
+Titel 3
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 15a Abs. 3
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+97-111
+99-18
+99-18
+00-22
+00-55
+00-55
+01-69
+01-69
+01-69
+01-69
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-84
+03-97
+03-97
+03-97
+03-97
+05-11
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+
+21
+Beschluss
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+
+910.112
+Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+
+Element
+Art. 16 Abs. 1
+Art. 17 Abs. 5
+Art. 19 Abs. 3
+Art. 20 Abs. 3, d
+Art. 20 Abs. 4
+Art. 20k
+Art. 20l
+Art. 20m Abs. 1
+Art. 20n Abs. 1
+Art. 20n Abs. 5
+Art. 21 Abs. 3
+Art. 22 Abs. 1
+Art. 22a
+Art. 22b Abs. 1
+Art. 22b Abs. 2
+Art. 26 Abs. 2
+Art. 26a
+Art. 27
+Art. 28
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 4
+Art. 30
+Art. 30 Abs. 1
+Art. 31
+Art. 32
+Art. 34 Abs. 5
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Titel T4
+Art. T4-1
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 21
+Art. 21 Abs. 2
+Art. 21 Abs. 4
+Art. 23
+Art. 25
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+BAG-Fundstelle
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+
+910.112
+Beschluss
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+10.12.2008
+10.12.2008
+10.12.2008
+10.12.2008
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+
+22
+Inkrafttreten
+31.12.2013
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Art. 25 Abs. 4
+Art. 26b
+Art. 36
+Art. 37
+Art. 38
+Titel T5
+Art. T5-1
+Titel A1
+Art. A1-1
+Art. 2a
+Art. 2b Abs. 1
+Art. 2b Abs. 2
+Art. 2b Abs. 3
+Art. 15a Abs. 3
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 5
+Art. 17a
+Art. 20 Abs. 5
+Titel 4.3
+Art. 20i
+Art. 20l Abs. 4
+Art. 30 Abs. 4
+Art. 34
+Titel 2
+Art. 2
+Art. 2a
+Art. 2a Abs. 1
+Art. 2a Abs. 4
+Titel 4
+Titel 4.1
+Art. 12
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 5
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 18
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+
+Änderung
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+08-39
+09-6
+09-6
+09-6
+09-6
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+11-64
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+
+23
+Beschluss
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+
+910.112
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Art. 20 Abs. 1
+Art. 20 Abs. 5
+Titel 4.2
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20h
+Art. 20l Abs. 1
+Art. 20l Abs. 3
+Art. 20l Abs. 5
+Art. 20m Abs. 2
+Art. 20m Abs. 4
+Art. 20n Abs. 1
+Art. 20n Abs. 3
+Art. 20n Abs. 4
+Art. 21 Abs. 1
+Art. 27 Abs. 1
+Art. 34 Abs. 3
+Art. 34 Abs. 3, f
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+
+910.112
+
+24
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 2
+Art. 2
+Art. 2a
+Art. 2a
+Art. 2a Abs. 1
+Art. 2a Abs. 4
+Art. 2b
+Art. 2b Abs. 1
+Art. 2b Abs. 2
+Art. 2b Abs. 3
+Titel 3
+Art. 3
+Art. 4
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Titel 4
+Titel 4.1
+Art. 12
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 15
+Art. 15 Abs. 3
+Art. 15a
+Art. 15a Abs. 3
+Art. 15a Abs. 3
+Art. 16
+Art. 16 Abs. 1
+
+Beschluss
+05.11.1997
+30.04.2014
+30.04.2014
+10.12.2008
+30.04.2014
+30.04.2014
+30.04.2014
+18.10.2006
+10.12.2008
+10.12.2008
+10.12.2008
+18.10.2006
+18.10.2006
+02.02.2000
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+30.04.2014
+30.04.2014
+30.04.2014
+03.09.2003
+30.04.2014
+12.03.2008
+12.03.2008
+03.09.2003
+30.04.2014
+12.03.2008
+30.04.2014
+12.03.2008
+12.03.2008
+03.09.2003
+12.03.2008
+03.09.2003
+18.10.2006
+29.06.2011
+03.09.2003
+18.10.2006
+
+Inkrafttreten
+01.01.1998
+01.01.2014
+01.01.2014
+01.03.2009
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2007
+01.03.2009
+01.03.2009
+01.03.2009
+01.01.2007
+01.01.2007
+01.01.2000
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.10.2003
+01.01.2014
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.2014
+01.06.2008
+01.01.2014
+01.06.2008
+01.06.2008
+01.10.2003
+01.06.2008
+01.10.2003
+01.01.2007
+01.08.2011
+01.10.2003
+01.01.2007
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+97-111
+14-47
+14-47
+09-6
+14-47
+14-47
+14-47
+06-109
+09-6
+09-6
+09-6
+06-109
+06-109
+00-22
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+06-109
+14-47
+14-47
+14-47
+03-84
+14-47
+08-39
+08-39
+03-84
+14-47
+08-39
+14-47
+08-39
+08-39
+03-84
+08-39
+03-84
+06-109
+11-64
+03-84
+06-109
+
+25
+Element
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 5
+Art. 17 Abs. 5
+Art. 17 Abs. 5
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 18
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 3, d
+Art. 20 Abs. 4
+Art. 20 Abs. 5
+Art. 20 Abs. 5
+Titel 4.2
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
+Art. 20h
+Titel 4.3
+Art. 20i
+Art. 20k
+Art. 20l
+Art. 20l Abs. 1
+Art. 20l Abs. 3
+Art. 20l Abs. 4
+Art. 20l Abs. 5
+Art. 20m
+Art. 20m Abs. 1
+Art. 20m Abs. 2
+
+910.112
+Beschluss
+12.03.2008
+29.06.2011
+29.06.2011
+03.09.2003
+29.06.2011
+30.04.2014
+30.04.2014
+30.04.2014
+18.10.2006
+29.06.2011
+30.04.2014
+29.06.2011
+30.04.2014
+30.04.2014
+30.04.2014
+03.09.2003
+30.04.2014
+30.04.2014
+18.10.2006
+03.09.2003
+30.04.2014
+18.10.2006
+18.10.2006
+29.06.2011
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+03.09.2003
+30.04.2014
+29.06.2011
+29.06.2011
+18.10.2006
+18.10.2006
+30.04.2014
+30.04.2014
+29.06.2011
+30.04.2014
+03.09.2003
+18.10.2006
+30.04.2014
+
+Inkrafttreten
+01.06.2008
+01.08.2011
+01.08.2011
+01.10.2003
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2007
+01.08.2011
+01.01.2014
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.10.2003
+01.01.2014
+01.01.2014
+01.01.2007
+01.10.2003
+01.01.2014
+01.01.2007
+01.01.2007
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.10.2003
+01.01.2014
+01.08.2011
+01.08.2011
+01.01.2007
+01.01.2007
+01.01.2014
+01.01.2014
+01.08.2011
+01.01.2014
+01.10.2003
+01.01.2007
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-39
+11-64
+11-64
+03-84
+11-64
+14-47
+14-47
+14-47
+06-109
+11-64
+14-47
+11-64
+14-47
+14-47
+14-47
+03-84
+14-47
+14-47
+06-109
+03-84
+14-47
+06-109
+06-109
+11-64
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+14-47
+03-84
+14-47
+11-64
+11-64
+06-109
+06-109
+14-47
+14-47
+11-64
+14-47
+03-84
+06-109
+14-47
+
+910.112
+Element
+Art. 20m Abs. 4
+Art. 20n
+Art. 20n Abs. 1
+Art. 20n Abs. 1
+Art. 20n Abs. 3
+Art. 20n Abs. 4
+Art. 20n Abs. 5
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 22 Abs. 1
+Art. 22a
+Art. 22b
+Art. 22b Abs. 1
+Art. 22b Abs. 2
+Art. 23
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 2
+Art. 26a
+Art. 26b
+Art. 27
+Art. 27 Abs. 1
+Art. 28
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 29 Abs. 4
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 1
+Art. 30 Abs. 4
+Art. 31
+Art. 32
+Art. 33 Abs. 4
+Art. 34
+Art. 34 Abs. 3
+Art. 34 Abs. 3, f
+
+26
+Beschluss
+30.04.2014
+03.09.2003
+18.10.2006
+30.04.2014
+30.04.2014
+30.04.2014
+18.10.2006
+12.03.2008
+30.04.2014
+12.03.2008
+22.10.2003
+18.10.2006
+12.03.2008
+18.10.2006
+18.10.2006
+03.09.2003
+18.10.2006
+18.10.2006
+12.03.2008
+12.03.2008
+12.09.2001
+12.09.2001
+12.03.2008
+18.10.2006
+18.10.2006
+12.03.2008
+18.10.2006
+30.04.2014
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+28.06.2000
+28.06.2000
+18.10.2006
+18.10.2006
+26.01.2005
+18.10.2006
+29.06.2011
+18.10.2006
+18.10.2006
+22.10.2003
+29.06.2011
+30.04.2014
+30.04.2014
+
+Inkrafttreten
+01.01.2014
+01.10.2003
+01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2007
+01.06.2008
+01.01.2014
+01.06.2008
+01.01.2004
+01.01.2007
+01.06.2008
+01.01.2007
+01.01.2007
+01.10.2003
+01.01.2007
+01.01.2007
+01.06.2008
+01.06.2008
+01.12.2001
+01.12.2001
+31.12.2013
+01.01.2007
+01.01.2007
+01.06.2008
+01.01.2007
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2000
+01.01.2000
+01.01.2007
+01.01.2007
+01.04.2005
+01.01.2007
+01.08.2011
+01.01.2007
+01.01.2007
+01.01.2004
+01.08.2011
+01.01.2014
+01.01.2014
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-47
+03-84
+06-109
+14-47
+14-47
+14-47
+06-109
+08-39
+14-47
+08-39
+03-97
+06-109
+08-39
+06-109
+06-109
+03-84
+06-109
+06-109
+08-39
+08-39
+01-69
+01-69
+08-39
+06-109
+06-109
+08-39
+06-109
+14-47
+06-109
+06-109
+06-109
+06-109
+00-55
+00-55
+06-109
+06-109
+05-11
+06-109
+11-64
+06-109
+06-109
+03-97
+11-64
+14-47
+14-47
+
+27
+Element
+Art. 34 Abs. 5
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Art. T3-1 Abs. 1
+Art. T3-1 Abs. 4
+Titel T4
+Art. T4-1
+Titel T5
+Art. T5-1
+Titel A1
+Art. A1-1
+
+910.112
+Beschluss
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+12.03.2008
+12.03.2008
+12.03.2008
+03.09.2003
+27.01.1999
+27.01.1999
+12.09.2001
+12.09.2001
+03.09.2003
+03.09.2003
+22.10.2003
+22.10.2003
+18.10.2006
+18.10.2006
+12.03.2008
+12.03.2008
+12.03.2008
+12.03.2008
+
+Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.06.2008
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.1999
+01.01.1999
+01.05.2001
+01.05.2001
+01.10.2003
+01.10.2003
+01.01.2004
+01.01.2004
+01.01.2007
+01.01.2007
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+06-109
+06-109
+06-109
+06-109
+08-39
+08-39
+08-39
+03-84
+99-18
+99-18
+01-69
+01-69
+03-84
+03-84
+03-97
+03-97
+06-109
+06-109
+08-39
+08-39
+08-39
+08-39
