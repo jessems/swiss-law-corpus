@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20120701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes
 
 631.035
 
-du 4 avril 2007 (Etat le 1er juillet 2012)
+du 4 avril 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -70,7 +70,7 @@ RS 172.041.1
 631.035
 Art. 6
 
-Régime général
+Régime général douanier
 
 Abrogation du droit en vigueur
 
@@ -90,7 +90,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 631.035
 
-Emoluments de l’Administration fédérale des douanes
+Emoluments de l’Administration fédérale des douanes. O
 
 Annexe5
 (art. 1, al. 2)
@@ -162,15 +162,16 @@ a. durant les heures d’ouverture
 11 fr.
 
 Mise à jour selon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583), le ch. I de l’O du
-21 mai 2008 (RO 2008 2627), le ch. III de l’O du 8 avril 2009 (RO 2009 1569), et le ch. 2
-de l’annexe à l’O du 23 mai 2012 sur la délivrance des preuves d’origine, en vigueur
-depuis le 1er juillet 2012 (RO 2012 3477).
+21 mai 2008 (RO 2008 2627), le ch. III de l’O du 8 avril 2009 (RO 2009 1569), le ch. 2
+de l’annexe à l’O du 23 mai 2012 sur la délivrance des preuves d’origine (RO 2012 3477)
+et le ch. 3 de l’annexe à l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4479).
 
 3
 
 631.035
 
-Régime général
+Régime général douanier
 
 Chiffre
 
@@ -257,7 +258,7 @@ diplomatique ou consulaire;
 
 631.035
 
-Emoluments de l’Administration fédérale des douanes
+Emoluments de l’Administration fédérale des douanes. O
 
 Chiffre
 
@@ -355,7 +356,7 @@ min. 10 fr.
 
 631.035
 
-Régime général
+Régime général douanier
 
 Chiffre
 
@@ -444,7 +445,7 @@ pour les marchandises du trafic touristique laissées en dépôt;
 
 631.035
 
-Emoluments de l’Administration fédérale des douanes
+Emoluments de l’Administration fédérale des douanes. O
 
 Chiffre
 
@@ -543,7 +544,7 @@ RS 313.0
 
 631.035
 
-Régime général
+Régime général douanier
 
 Chiffre
 
@@ -563,11 +564,7 @@ Chiffre
 7.22
 7.23
 
-7.24
-
 8
-8.1
-8.11
 
 8
 
@@ -593,9 +590,16 @@ pour le traitement de demandes concernant l’octroi
 d’allégements fiscaux fondés sur la législation sur
 l’imposition des huiles minérales aux carburants issus de
 matières premières renouvelables:
-a. demandes pour carburants fondées sur l’art. 19b,
-al. 2, de l’ordonnance sur l’imposition des huiles
-minérales
+a. demandes pour carburants fondées sur l’art. 19b, al. 2, de
+l’ordonnance sur l’imposition des huiles minérales:
+– demandes pour carburants qui sont issus exclusivement de matières premières biogènes:
+1. qui figurent dans la liste positive8 de la Direction
+générale des douanes;
+2. qui sont acquises gratuitement par le fabricant de
+carburant ou qui sont prises en charge contre paiement du donneur (dans le sens d’une taxe
+d’élimination), ou
+3. qui correspondent à une combinaison des ch. 1 et 2.
+– autres demandes
 b. demandes pour autres carburants
 Aucun émolument n’est perçu:
 pour les marchandises bénéficiant d’un allégement douanier
@@ -608,36 +612,46 @@ pour l’approbation d’une déclaration de garantie pour l’huile
 de chauffage extra-légère destinée à la propulsion de
 groupes électrogènes stationnaires ou de moteurs dans les
 systèmes de couplage chaleur-force;
-pour l’approbation d’une déclaration de garantie ou d’une
-déclaration particulière pour le gaz naturel destiné à la
-propulsion de turbines à gaz ou de moteurs à gaz de groupes
-électrogènes stationnaires ou de moteurs à gaz dans les
-systèmes de couplage chaleur-force.
-Remboursements
-Un émolument est perçu:
-pour les remboursements effectués en vertu de la législation
-sur l’imposition des huiles minérales
 
 15 ct. par 100 kg
 brut, min 7 fr. par
 envoi
 100 fr.
 
+100 fr.
+
 300 fr.
 1000 fr.
 
-5 % du montant
-remboursable
-min. 30 fr.
-max. 500 fr.
+La liste positive de la Direction générale des douanes peut être téléchargée gratuitement
+sur Internet à l’adresse suivante: www.ezv.admin.ch > Infos pour entreprises > Impôts et
+redevances > Importation en Suisse > Impôt sur les huiles minérales > Carburants issus de
+matières premières renouvelables > Preuves écologiques et sociales.
 
 631.035
 
-Emoluments de l’Administration fédérale des douanes
+Emoluments de l’Administration fédérale des douanes. O
 
 Chiffre
 
 Emolument
+
+7.24
+
+pour l’approbation d’une déclaration de garantie ou d’une
+déclaration particulière pour le gaz naturel destiné à la
+propulsion de turbines à gaz ou de moteurs à gaz de groupes
+électrogènes stationnaires ou de moteurs à gaz dans les
+systèmes de couplage chaleur-force.
+
+8
+8.1
+8.11
+
+Remboursements
+Un émolument est perçu:
+pour les remboursements effectués en vertu de la législation
+sur l’imposition des huiles minérales
 
 8.12
 
@@ -676,13 +690,11 @@ succession
 
 8.33
 8.331
-8.332
 
-8.333
-
-8.34
-8.35
-
+5 % du montant
+remboursable
+min. 30 fr.
+max. 500 fr.
 5 % du montant
 remboursable
 min. 30 fr.
@@ -720,6 +732,38 @@ pour invalides;
 lors de mises en compte:
 de redevances garanties dans le régime du transit national ou
 dans le régime de l’admission temporaire;
+
+9
+
+631.035
+
+Régime général douanier
+
+Chiffre
+
+8.332
+
+8.333
+
+8.34
+8.35
+8.36
+
+8.37
+
+8.38
+
+9
+10
+
+11
+12
+13
+
+10
+
+Emolument
+
 dans le régime du transit national, lorsque la taxation
 définitive n’a pas lieu par mise en compte des redevances
 garanties mais par application du numéro ou groupe tarifaire
@@ -731,67 +775,65 @@ de la TVA;
 lors de remboursements imputables à une erreur de
 l’administration des douanes;
 lors de remises de droits selon l’art. 86 LD;
-
-9
-
-631.035
-
-Régime général
-
-Chiffre
-
-8.36
-
-8.37
-
-8.38
-
-9
-9.1
-9.11
-9.12
-9.13
-9.14
-8
-9
-
-10
-
-10
-
-Emolument
-
 lors de remboursements de l’impôt sur les véhicules automobiles en vertu de l’art. 19, al. 2, de la loi fédérale du
-21 juin 1996 sur l’imposition des véhicules automobiles8
+21 juin 1996 sur l’imposition des véhicules automobiles9
 (y compris les remboursements en cas de réduction
 subséquente de la contre-prestation) et de remboursements
 de l’impôt sur les véhicules automobiles perçu lors de la
 réimportation (marchandises indigènes en retour);
 lors de remboursements et remises de la TVA:
 – liés à une modification de la contre-prestation, au sens de
-l’art. 76, al. 2, de la loi du 2 septembre 1999 sur la TVA
-(LTVA)9;
+l’art. 54, al. 2, de la loi du 12 juin 2009 sur la TVA
+(LTVA)10;
 – liés à l’adaptation de l’impôt perçu sur des livraisons
 de remplacement;
 – effectués parce que l’administration des douanes
 a surévalué la base de calcul de l’impôt;
 – liés à des biens en retour d’origine suisse, en vertu
-de l’art. 74, al. 1, ch. 8, LTVA;
-– liés à des remises d’impôt, en vertu de l’art. 84 LTVA;
+de l’art. 53, al. 1, let. f, LTVA11;
+– liés à des remises d’impôt, en vertu de l’art. 64 LTVA12
+(remise de l’impôt).
 lors de remboursements de l’impôt sur les huiles minérales:
 – liés à la récupération des vapeurs d’hydrocarbures en
 entrepôt agréé ou aux marchandises réacheminées vers un
 entrepôt agréé, en vertu de l’art. 18, al. 1, let. a et b, de la
 loi du 21 juin 1996 sur l’imposition des huiles minérales
-(Limpmin)10 pour autant que la mise en compte ait lieu
+(Limpmin)13 pour autant que la mise en compte ait lieu
 avec la déclaration fiscale périodique;
 – liés à des remises de l’impôt, en vertu de l’art. 26
 Limpmin;
 – liés à la rectification subséquente d’une déclaration
 fiscale périodique;
+
+RS 641.51
+[RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
+annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis
+le 1er janv. 2010 (RS 641.20).
+Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+RS 641.61
+
+631.035
+
+Emoluments de l’Administration fédérale des douanes. O
+
+Chiffre
+
+Emolument
+
 – liés à la transformation d’un entrepôt de réserves
 obligatoires en un entrepôt agréé;
 – liés à un rinçage effectué avec du carburant imposé.
+9
+9.1
+9.11
+9.12
+9.13
+9.14
+9.15
+
 Attestations, authentifications, duplicata, photocopies et
 photographies
 Un émolument est perçu:
@@ -804,29 +846,6 @@ pour l’établissement immédiat, lors de la sortie de Suisse,
 de justificatifs de paiement pour la redevance sur le trafic
 des poids lourds liée aux prestations
 pour l’établissement d’autres attestations et authentifications
-
-40 fr. par certificat
-20 fr. par form.
-10 fr. par
-justificatif
-25 fr. par
-document
-
-RS 641.51
-[RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
-annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis
-le 1er janv. 2010 (RS 641.20).
-RS 641.61
-
-631.035
-
-Emoluments de l’Administration fédérale des douanes
-
-Chiffre
-
-9.15
-
-Emolument
 
 9.16
 
@@ -857,6 +876,12 @@ pour la répartition de décisions de taxation
 
 9.23
 9.24
+9.25
+9.3
+9.31
+9.32
+9.33
+9.34
 
 pour les attestations de décharge sur formule non officielle
 Aucun émolument n’est perçu:
@@ -869,40 +894,12 @@ suisses ou étrangères;
 pour les attestations de taxation-UE lors de la première
 transmission par e-dec.
 
-9.25
-9.3
-9.31
-9.32
-9.33
-9.34
-10
-10.1
-10.11
-10.111
-10.112
-
-10.113
-10.114
-
-11
-
-Application d’accords internationaux:
-Convention du 20 mai 1987 relative à un régime
-de transit commun11
-Un émolument est perçu pour:
-l’authentification subséquente de documents T2L
-pour l’authentification de duplicata de:
-– documents d’accompagnement (DDA) dans le NCTS;
-– documents T2L;
-– listes de chargement;
-– récépissés;
-– DDA à titre de duplicata; (impression + timbre du bureau
-de douane);
-pour la répartition de DDA dans le NCTS et les documents
-T2L
-pour la décharge subséquente de DDA dans le NCTS en cas
-d’inobservation de la procédure ou du délai
-
+40 fr. par certificat
+20 fr. par form.
+10 fr. par
+justificatif
+25 fr. par
+document
 30 fr. par document
 5 fr. par
 photographie
@@ -917,25 +914,22 @@ décision de
 taxation
 10 fr.
 
-30 fr.
-25 fr. par
-document
-
-10 fr. par nouveau
-document
-émolument selon
-ch. 1
-
-RS 0.631.242.04
-
 11
 
 631.035
 
-Régime général
+Régime général douanier
 
 Chiffre
 
+10
+10.1
+10.11
+10.111
+10.112
+
+10.113
+10.114
 10.2
 10.21
 
@@ -946,12 +940,28 @@ Chiffre
 
 Emolument
 
-Convention ATA du 6 décembre 196112; Convention
-du 26 juin 1990 relative à l’admission temporaire13
+Application d’accords internationaux:
+Convention du 20 mai 1987 relative à un régime
+de transit commun14
+Un émolument est perçu pour:
+l’authentification subséquente de documents T2L
+pour l’authentification de duplicata de:
+– documents d’accompagnement (DDA) dans le NCTS;
+– documents T2L;
+– listes de chargement;
+– récépissés;
+– DDA à titre de duplicata; (impression + timbre du bureau
+de douane);
+pour la répartition de DDA dans le NCTS et les documents
+T2L
+pour la décharge subséquente de DDA dans le NCTS en cas
+d’inobservation de la procédure ou du délai
+Convention ATA du 6 décembre 196115; Convention
+du 26 juin 1990 relative à l’admission temporaire16
 Un émolument est perçu pour la régularisation des carnets
 ATA
 Accords de libre-échange: ordonnance du 23 mai 2012
-sur la délivrance des preuves d’origine14
+sur la délivrance des preuves d’origine17
 Un émolument est perçu:
 pour l’examen préalable du certificat de circulation des
 marchandises (CCM)
@@ -972,7 +982,7 @@ pour la répartition de CCM
 
 pour l’établissement de duplicata de CCM
 Système généralisé de préférences (SGP): ordonnance
-du 30 mars 2011 relative aux règles d’origine15
+du 30 mars 2011 relative aux règles d’origine18
 Un émolument est perçu:
 pour l’établissement subséquent de CO
 pour la répartition de CO
@@ -981,40 +991,28 @@ pour la répartition de CO
 
 pour l’établissement de duplicata
 
-11
-
-Redevance sur le trafic des poids lourds liée
-aux prestations (RPLP) ou forfaitaire (RPLF)
-Un émolument est perçu:
-pour l’établissement:
-– (immédiat) de justificatifs de paiement (quittance RPLP,
-certificat RPLP) lors de la sortie de Suisse
-– de duplicata de documents en rapport avec la perception
-de la RPLP et pour le remplacement ou l’établissement
-de cartes à puce supplémentaires
-– de rappels en cas de dépassement du délai de déclaration
-ou d’inobservation du délai de paiement
-pour l’établissement:
-– de duplicata de documents en rapport avec la perception
-de la RPLF;
-– de rappels en cas d’inobservation du délai de paiement
-
-11.1
-11.11
-
-11.12
-
-12
-13
 14
 15
+16
+17
+18
 
 12
 
+RS 0.631.242.04
 RS 0.631.244.57
 RS 0.631.24
 RS 632.411.3
 RS 946.39
+
+30 fr.
+25 fr. par
+document
+
+10 fr. par nouveau
+document
+émolument selon
+ch. 1
 
 5 % des redevances d’entrée
 min. 20 fr.
@@ -1034,6 +1032,49 @@ CCM
 form.
 25 fr. par duplicata
 
+631.035
+
+Emoluments de l’Administration fédérale des douanes. O
+
+Chiffre
+
+11
+11.1
+11.11
+
+11.12
+
+11.2
+
+11.3
+11.31
+
+11.32
+
+Emolument
+
+Redevance sur le trafic des poids lourds liée
+aux prestations (RPLP) ou forfaitaire (RPLF)
+Un émolument est perçu:
+pour l’établissement:
+– (immédiat) de justificatifs de paiement (quittance RPLP,
+certificat RPLP) lors de la sortie de Suisse
+– de duplicata de documents en rapport avec la perception
+de la RPLP et pour le remplacement ou l’établissement
+de cartes à puce supplémentaires
+– de rappels en cas de dépassement du délai de déclaration
+ou d’inobservation du délai de paiement
+pour l’établissement:
+– de duplicata de documents en rapport avec la perception
+de la RPLF;
+– de rappels en cas d’inobservation du délai de paiement
+
+Pour d’autres activités en rapport avec la perception
+de la RPLP ou de la RPLF:
+– acceptation de cautionnements généraux en tant que
+sûreté d’un compte RPLP ou PCD
+– remboursements ordinaires
+
 10 fr. par
 justificatif
 20 fr. par
@@ -1044,31 +1085,12 @@ document ou carte
 document
 20 fr. par rappel
 
-631.035
+émolument selon
+ch. 6
+émolument selon
+ch. 8.13, compte
+tenu du ch. 8.34
 
-Emoluments de l’Administration fédérale des douanes
-
-Chiffre
-
-11.2
-
-11.3
-11.31
-
-11.32
-
-12
-
-12.1
-12.11
-
-Emolument
-
-Pour d’autres activités en rapport avec la perception
-de la RPLP ou de la RPLF:
-– acceptation de cautionnements généraux en tant que
-sûreté d’un compte RPLP ou PCD
-– remboursements ordinaires
 Aucun émolument n’est perçu:
 RPLP:
 – pour l’annulation du justificatif du terminal de traitement
@@ -1091,6 +1113,22 @@ RPLF:
 (TCNA) ou pour les transports de bois brut;
 – pour les remboursements de la RPLF pour les courses
 à l’étranger.
+
+13
+
+631.035
+
+Régime général douanier
+
+Chiffre
+
+12
+
+12.1
+12.11
+
+Emolument
+
 Intervention de l’administration des douanes en matière
 de propriété intellectuelle (lois sur le droit d’auteur,
 sur les topographies, sur la protection des marques,
@@ -1117,39 +1155,6 @@ pour la prolongation du délai de rétention d’envois suspects
 12.14
 12.15
 12.16
-
-émolument selon
-ch. 6
-émolument selon
-ch. 8.13, compte
-tenu du ch. 8.34
-
-pour le traitement d’une demande de refus de remise
-d’échantillons
-
-selon ch. 1.1,
-au min. 1500 fr.,
-au max. 3000 fr.
-selon ch. 1.1,
-au min. 500 fr.,
-au max. 1500 fr.
-selon ch. 1.1,
-au min. 750 fr.,
-au max. 3000 fr.
-selon ch. 1.1,
-au min. 50 fr.
-30 fr. par
-prolongation
-100 fr.
-
-13
-
-631.035
-
-Régime général
-
-Chiffre
-
 12.17
 12.18
 12.19
@@ -1165,8 +1170,8 @@ Chiffre
 
 14
 
-Emolument
-
+pour le traitement d’une demande de refus de remise
+d’échantillons
 pour le prélèvement d’échantillons et la remise ou l’envoi au
 requérant
 pour la prise d’images numériques et l’envoi au requérant
@@ -1187,6 +1192,20 @@ pour les communications aux titulaires sans demande
 d’intervention
 pour l’acceptation d’une déclaration de responsabilité
 
+selon ch. 1.1,
+au min. 1500 fr.,
+au max. 3000 fr.
+selon ch. 1.1,
+au min. 500 fr.,
+au max. 1500 fr.
+selon ch. 1.1,
+au min. 750 fr.,
+au max. 3000 fr.
+selon ch. 1.1,
+au min. 50 fr.
+30 fr. par
+prolongation
+100 fr.
 selon ch. 1.1,
 au min. 100 fr.
 selon ch. 1.1,

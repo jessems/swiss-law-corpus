@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20120701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 631.035
 
-vom 4. April 2007 (Stand am 1. Juli 2012)
+vom 4. April 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 20051 (ZG),
@@ -157,9 +157,9 @@ Fr. 11.–
 Fr. 13.50
 
 Bereinigt gemäss Ziff. III 1 der V vom 30. Jan. 2008 (AS 2008 583), Ziff. I der V vom
-21. Mai 2008 (AS 2008 2627), Ziff. III der V vom 8. April 2009 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (AS 2009 1569) und Anhang
-Ziff. 2 der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen, in Kraft
-seit 1. Juli 2012 (AS 2012 3477).
+21. Mai 2008 (AS 2008 2627), Ziff. III der V vom 8. April 2009 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (AS 2009 1569), Anhang Ziff. 2
+der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (AS 2012 3477)
+und Anhang Ziff. 3 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
 
 3
 
@@ -324,19 +324,20 @@ Leerabwiegungen auf Brückenwaagen und Radlastwaagen
 Voll- und Leerabwiegungen auf Brücken- und Radlastwaagen für von der Zollstelle oder polizeilich angeordnete
 Gewichtsnachprüfungen, sofern das festgestellte Gewicht
 nicht beanstandet wird
+Abwiegungen auf Hallen- und Rampenwaagen:
+
+3.23
 
 Fr. 30.–
 je Abwiegung
 Fr. 2.– je 100 kg
 oder Bruchteile
 davon, höchstens
-Fr. 25.–
-je Sendung
+Fr. 25.- je Sendung
 Fr. 5.– je 100 kg
 oder Bruchteile
 davon, höchstens
-Fr. 50.–
-je Sendung
+Fr. 50.- je Sendung
 Fr. 10.–
 je ¼ Std.,
 mindestens
@@ -349,8 +350,6 @@ Fr. 10.–
 Zollordnung im Allgemeinen
 
 Ziffer
-
-3.23
 
 3.24
 
@@ -371,15 +370,8 @@ Ziffer
 4.26
 4.27
 
-5
-5.1
-5.11
-
-6
-
 Gebühr
 
-Abwiegungen auf Hallen- und Rampenwaagen:
 – durch die anmeldepflichtige Person auf eigene
 Verantwortung (ohne Zollüberwachung)
 – im Verkehr mit öffentlichen Transportanstalten
@@ -403,9 +395,6 @@ b. über 3,5 t Gesamtgewicht
 das Umladen von Waren von Fahrzeug zu Fahrzeug:
 je 100 kg oder Bruchteile davon
 
-Fr. 2.–,
-mindestens
-Fr. 7.–
 Fr. 25.–
 Fr. 50.–
 Fr. 2.–,
@@ -417,26 +406,40 @@ Fahrzeuge und Fahrzeugkombinationen im Stauraum der
 Zollstelle vor der summarischen Anmeldung
 Fahrzeuge und Fahrzeugkombinationen auf dem Amtsplatz,
 die am Tag nach der Gestellung abtransportiert werden
-Waren sowie Fahrzeuge und Fahrzeugkombinationen,
-solange sie wegen Beschau oder aus anderen Gründen, die
-die Zollstelle zu vertreten hat, nicht abtransportiert werden
+Waren sowie Fahrzeuge und Fahrzeugkombinationen, solange sie wegen Beschau oder aus anderen Gründen, die die
+Zollstelle zu vertreten hat, nicht abtransportiert werden
 können
-Waren, die zur Nettoveranlagung, Besichtigung,
-Bemusterung oder Abwiegung auf die Zollrampe oder in die
-Zollhalle genommen und wieder auf das Ankunftsfahrzeug
-verladen werden
+Waren, die zur Nettoveranlagung, Besichtigung, Bemusterung oder Abwiegung auf die Zollrampe oder in die Zollhalle genommen und wieder auf das Ankunftsfahrzeug verladen
+werden
 Waren, auf die die anmeldepflichtige Person verzichtet
 zurückgelassene Waren des Reiseverkehrs
 beschlagnahmte Waren; die normale Gebühr ist jedoch
 geschuldet für beschlagnahmte Waren im Rahmen der
 Hilfeleistung der EZV im Bereich des Immaterialgüterrechts
+
+5
+5.1
+5.11
+
 Erteilung von Bewilligungen sowie Fristverlängerungen
 Eine Gebühr wird erhoben für:
 Bewilligungen: je nach Sachlage, Bedeutung und Zeitaufwand
 
+5.12
+
+Fristverlängerungen
+
+6
+
+Fr. 2.–,
+mindestens
+Fr. 7.–
+
 Fr. 20.–
 bis
 Fr. 1000.–
+Fr. 30.–
+je Verlängerung
 
 631.035
 
@@ -446,12 +449,35 @@ Ziffer
 
 Gebühr
 
-5.12
-
-Fristverlängerungen
-
 5.2
 5.21
+5.22
+5.23
+5.3
+5.31
+5.32
+5.33
+
+5.34
+5.341
+5.342
+5.343
+5.35
+
+6
+6.1
+6.2
+
+6.3
+6.31
+6.32
+6.33
+7
+
+7.1
+
+6
+7
 
 Eine ermässigte Gebühr wird erhoben für:
 Bewilligungen zur Verwendung eines Motorfahrzeuges
@@ -477,34 +503,7 @@ Pferde (Form. 13.01)
 – bei Nichteinhaltung der Frist zur Zollanmeldung wegen
 eines Fehlers einer öffentlichen Transportanstalt
 für die Gewährung von Nachfristen nach Artikel 52 und 53
-des Bundesgesetzes vom 20. Dezember 19686 über das
-Verwaltungsverfahren sowie Artikel 61 und 68 des Bundesgesetzes vom 22. März 19747 über das Verwaltungsstrafrecht
-
-5.22
-5.23
-5.3
-5.31
-5.32
-5.33
-
-5.34
-5.341
-5.342
-5.343
-5.35
-
-6
-6.1
-6.2
-
-6.3
-6.31
-6.32
-6.33
-
-6
-7
-
+des Bundesgesetzes vom 20. Dezember 19686 über das Verwaltungsverfahren sowie Artikel 61 und 68 des Bundesgesetzes vom 22. März 19747 über das Verwaltungsstrafrecht
 Bürgschaften
 Eine Gebühr wird erhoben für: die Annahme
 von Bürgschaften
@@ -515,8 +514,6 @@ Einzelbürgschaften
 Bürgschaftsurkunden im gemeinsamen Versandverfahren
 Bürgschaften für die Mineralölsteuer
 
-Fr. 30.–
-je Verlängerung
 Fr. 25.–
 Fr. 10.–
 Fr. 10.–
@@ -525,6 +522,12 @@ Fr. 30.–
 je Bürgschaft
 Fr. 10.–
 je Bescheinigung
+
+Zollerleichterungen für Waren je nach
+Verwendungszweck, Steuererleichterungen im Bereich
+der Mineralölsteuer und Veranlagungen gestützt auf eine
+Verwendungsverpflichtung
+Eine Gebühr wird erhoben für:
 
 SR 172.021
 SR 313.0
@@ -537,11 +540,40 @@ Zollordnung im Allgemeinen
 
 Ziffer
 
-7
+Gebühr
 
-7.1
 7.11
+
+die Kontrolle bei Veranlagungen gestützt auf eine
+Verwendungsverpflichtung
+
 7.12
+
+die Entgegennahme einer Verwendungsverpflichtung oder
+einer besonderen Verpflichtung aufgrund der Mineralölsteuergesetzgebung
+die Bearbeitung von Gesuchen betreffend Steuererleichterungen von Treibstoffen aus erneuerbaren Rohstoffen nach
+der Mineralölsteuergesetzgebung:
+a. Gesuche für Treibstoffe nach Artikel 19b Absatz 2 der
+Mineralölsteuerverordnung:
+– Gesuche für Treibstoffe, die ausschliesslich aus biogenen Rohstoffen hergestellt werden, die:
+1. der Positivliste der Oberzolldirektion8
+entsprechen;
+2. unentgeltlich bezogen oder durch eine Bezahlung
+des Abgebers im Sinne einer Entsorgungsgebühr
+entgegengenommen werden; oder
+3. einer Kombination der Ziffern 1 und 2 entsprechen.
+– andere Gesuche
+b. Gesuche für andere Treibstoffe
+Keine Gebühr wird erhoben für:
+zollerleichtert veranlagte Waren, die gegen Verwendungsbezeichnung in der Einfuhrzollanmeldung veranlagt werden
+zollerleichtert veranlagte Waren, für welche die Erhebung
+der Kontrollgebühr unverhältnismässig wäre
+die Bescheinigung der Hinterlage einer Verwendungsverpflichtung für Heizöl extraleicht zum Antrieb von stationären Stromerzeugungsanlagen oder von Motoren für WärmeKraft-Kopplungsanlagen
+die Bescheinigung der Hinterlage einer Verwendungsverpflichtung oder einer besonderen Verpflichtung für
+Erdgas zum Antrieb von Gasturbinen, von Gasmotoren
+stationärer Stromerzeugungsanlagen oder von Gasmotoren
+für Wärme-Kraft-Kopplungsanlagen
+
 7.13
 
 7.2
@@ -551,53 +583,23 @@ Ziffer
 
 7.24
 
-Gebühr
-
-Zollerleichterungen für Waren je nach
-Verwendungszweck, Steuererleichterungen im Bereich
-der Mineralölsteuer und Veranlagungen gestützt auf eine
-Verwendungsverpflichtung
-Eine Gebühr wird erhoben für:
-die Kontrolle bei Veranlagungen gestützt auf eine
-Verwendungsverpflichtung
-die Entgegennahme einer Verwendungsverpflichtung oder
-einer besonderen Verpflichtung aufgrund der Mineralölsteuergesetzgebung
-die Bearbeitung von Gesuchen betreffend Steuererleichterungen für Treibstoffe aus erneuerbaren Rohstoffen
-nach der Mineralölsteuergesetzgebung:
-a. Gesuche für Treibstoffe nach Artikel 19b Absatz 2
-der Mineralölsteuerverordnung
-b. Gesuche für andere Treibstoffe
-Keine Gebühr wird erhoben für:
-zollerleichtert veranlagte Waren, die gegen Verwendungsbezeichnung in der Einfuhrzollanmeldung veranlagt werden
-zollerleichtert veranlagte Waren, für welche die Erhebung
-der Kontrollgebühr unverhältnismässig wäre
-die Bescheinigung der Hinterlage einer Verwendungsverpflichtung für Heizöl extraleicht zum Antrieb von
-stationären Stromerzeugungsanlagen oder von Motoren für
-Wärme-Kraft-Kopplungsanlagen
-die Bescheinigung der Hinterlage einer Verwendungsverpflichtung oder einer besonderen Verpflichtung für
-Erdgas zum Antrieb von Gasturbinen, von Gasmotoren
-stationärer Stromerzeugungsanlagen oder von Gasmotoren
-für Wärme-Kraft-Kopplungsanlagen
-
 8
 8.1
 8.11
+
+8
+
+8
 
 Rückerstattungen
 Eine Gebühr wird erhoben für:
 Rückerstattungen aufgrund der Mineralölsteuergesetzgebung
 
-8.12
-
-Rückerstattungen im aktiven Veredelungsverkehr nach dem
-besonderen Verfahren für landwirtschaftliche Erzeugnisse
-und Grundstoffe
-
-8
-
 Fr. –.15 je 100 kg
 brutto, mindestens
-Fr. 7.– je Sendung
+Fr. 7.- je Sendung
+Fr. 100.–
+
 Fr. 100.–
 
 Fr. 300.–
@@ -608,11 +610,10 @@ mindestens
 Fr. 30.–,
 höchstens
 Fr. 500.–
-5 % vom Rückerstattungsbetrag,
-mindestens
-Fr. 30.–,
-höchstens
-Fr. 1000.–
+
+Die Positivliste der Oberzolldirektion kann im Internet bei der Eidgenössischen Zollverwaltung unter www.ezv.admin.ch > Information Firmen > Steuern und Abgaben >
+Einfuhr in die Schweiz oder Inland > Mineralölsteuer > Treibstoffe aus erneuerbaren
+Rohstoffen > Ökologische und soziale Nachweise kostenlos abgerufen werden.
 
 631.035
 
@@ -621,6 +622,12 @@ Gebühren der Zollverwaltung
 Ziffer
 
 Gebühr
+
+8.12
+
+Rückerstattungen im aktiven Veredelungsverkehr nach dem
+besonderen Verfahren für landwirtschaftliche Erzeugnisse
+und Grundstoffe
 
 8.13
 
@@ -652,8 +659,11 @@ Ausstattungs- und Erbschaftsgut
 8.331
 8.332
 
-8.333
-
+5 % vom Rückerstattungsbetrag,
+mindestens
+Fr. 30.–,
+höchstens
+Fr. 1000.–
 5 % vom Rückerstattungsbetrag
 oder vom Betrag,
 um den die Bürgschaft entlastet
@@ -695,9 +705,6 @@ wurden
 bei denen im nationalen Transitverfahren nicht die sichergestellten Abgaben verbucht oder verrechnet werden,
 sondern die definitive Veranlagung nach der Tarifnummer/
 Tarifgruppe erfolgt, die dafür in Betracht kommt
-von sichergestellten Abgaben für provisorisch veranlagte
-Waren in Fällen, in denen die provisorische Veranlagung
-ausdrücklich vorgeschrieben ist oder wegen der Mehrwertsteuer erfolgte
 
 9
 
@@ -706,6 +713,10 @@ ausdrücklich vorgeschrieben ist oder wegen der Mehrwertsteuer erfolgte
 Zollordnung im Allgemeinen
 
 Ziffer
+
+Gebühr
+
+8.333
 
 8.34
 8.35
@@ -718,43 +729,42 @@ Ziffer
 9
 9.1
 9.11
-9.12
-9.13
-9.14
 
-8
 9
+10
+11
+12
+13
 
 10
 
-10
-
-Gebühr
-
+von sichergestellten Abgaben für provisorisch veranlagte
+Waren in Fällen, in denen die provisorische Veranlagung
+ausdrücklich vorgeschrieben ist oder wegen der Mehrwertsteuer erfolgte
 bei Rückerstattungen, die auf Fehler der EZV zurückzuführen sind
 beim Erlass der Zollabgaben nach Artikel 86 ZG
 bei Rückerstattungen der Automobilsteuer nach Artikel 19
-Absatz 2 des Automobilsteuergesetzes vom 21. Juni 19968
+Absatz 2 des Automobilsteuergesetzes vom 21. Juni 19969
 (inkl. Rückerstattungen bei nachträglicher Herabsetzung
 des Entgelts) und Rückerstattungen der bei der Einfuhr
 erhobenen Automobilsteuer (inländische Rückwaren)
 bei Rückerstattung bzw. Erlass der Mehrwertsteuer:
-– nach Artikel 76 Absatz 2 des Mehrwertsteuergesetzes
-vom 2. September 19999 (MWSTG) wegen Änderung
-des Entgelts
+– nach Artikel 54 Absatz 2 des Mehrwertsteuergesetzes
+vom 12. Juni 200910 (MWSTG) wegen Änderung des
+Entgelts
 – wegen Berichtigung der auf Ersatzlieferungen erhobenen
 Steuer
 – wegen zu hoher Schätzung der Steuerbemessungsgrundlage durch die EZV
-– nach Artikel 74 Absatz 1 Ziff. 8 MWSTG bei
+– nach Artikel 53 Absatz 1 Buchstabe f MWSTG11 bei
 inländischen Rückgegenständen
-– nach Artikel 84 MWSTG (Steuererlass)
+– nach Artikel 64 MWSTG12 (Steuererlass)
 für Mineralölsteuer-Rückerstattungen im Zusammenhang
 mit:
 – der Rückgewinnung gasförmiger Kohlenwasserstoffe in
 zugelassenen Lagern oder der Rücküberführung von
 Waren in zugelassene Lager nach Artikel 18 Absatz 1
 Buchstaben a und b des Mineralölsteuergesetzes vom
-21. Juni 199610 (MinöStG), sofern der Antrag in der
+21. Juni 199613 (MinöStG), sofern der Antrag in der
 periodischen Steueranmeldung gestellt wird
 – einem Erlass der Steuer nach Artikel 26 MinöStG
 – einer nachträglichen Korrektur der periodischen Steueranmeldung
@@ -766,27 +776,16 @@ Fotokopien oder Fotografien
 Eine Gebühr wird erhoben für:
 das Ausstellen von Zulassungsbescheinigungen
 (Verschlussanerkenntnis) für Fahrzeuge und Behälter
-das Ausstellen und die Beglaubigung von Formularen
-13.20 A, 15.10 und 15.15 bei der Zollveranlagung
-das sofortige Ausstellen von Zahlungsnachweisen für die
-leistungsabhängige Schwerverkehrsabgabe bei der Ausfahrt
-aus der Schweiz
-das Ausstellen anderer Bescheinigungen sowie von
-Beglaubigungen
 
 Fr. 40.–
 je Dokument
-Fr. 20.– je
-Formular
-Fr. 10.– je
-Zahlungsnachweis
-Fr. 25.–
-je Dokument
 
 SR 641.51
-[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
-Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
-heute: das BG vom 12. Juni 2009 (SR 641.20).
+SR 641.20. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
 SR 641.61
 
 631.035
@@ -797,8 +796,15 @@ Ziffer
 
 Gebühr
 
-9.15
+9.12
 
+das Ausstellen und die Beglaubigung von Formularen
+13.20 A, 15.10 und 15.15 bei der Zollveranlagung
+das sofortige Ausstellen von Zahlungsnachweisen für die
+leistungsabhängige Schwerverkehrsabgabe bei der Ausfahrt
+aus der Schweiz
+das Ausstellen anderer Bescheinigungen sowie von
+Beglaubigungen
 das Ausstellen von Duplikaten und Ersatzbelegen von
 Veranlagungsverfügungen und Bewilligungen für den
 Veredelungsverkehr sowie das Ausstellen von Formularen
@@ -827,6 +833,10 @@ werden
 mit e-dec-Import-System im Rahmen der Erstübermittlung
 beantragte EU-Veranlagungsbescheinigungen
 
+9.13
+9.14
+9.15
+
 9.16
 9.17
 9.2
@@ -848,13 +858,10 @@ beantragte EU-Veranlagungsbescheinigungen
 10.111
 10.112
 
-10.113
-10.114
-
-11
+14
 
 Anwendung internationaler Abkommen
-Übereinkommen vom 20. Mai 198711 über
+Übereinkommen vom 20. Mai 198714 über
 ein gemeinsames Versandverfahren
 Eine Gebühr wird erhoben für:
 die nachträgliche Beglaubigung von T 2L-Dokumenten
@@ -863,12 +870,13 @@ die Beglaubigung von Duplikaten von:
 – T2L-Dokumenten
 – Ladelisten
 – Eingangsbescheinigungen
-– Versandbegleitdokumenten (Ausdruck + Stempel der
-Zollstelle)
-die Aufteilung von VBD im NCTS und in T2L-Dokumenten
-den nachträglichen Abschluss von VBD im NCTS bei
-Verfahrens- oder Fristversäumnissen
 
+Fr. 20.– je
+Formular
+Fr. 10.– je
+Zahlungsnachweis
+Fr. 25.–
+je Dokument
 Fr. 30.–
 je Dokument
 Fr. 5.– je Stück
@@ -884,10 +892,6 @@ Fr. 30.–
 Fr. 25.–
 je Dokument
 
-Fr. 10.– je neues
-Dokument
-nach Ziffer 1
-
 SR 0.631.242.04
 
 11
@@ -900,10 +904,17 @@ Ziffer
 
 Gebühr
 
+10.113
+10.114
 10.2
 10.21
 
-ATA-Abkommen vom 6. Dezember 196112; Übereinkommen vom 26. Juni 199013 über die vorübergehende
+– Versandbegleitdokumenten (Ausdruck + Stempel der
+Zollstelle)
+die Aufteilung von VBD im NCTS und in T2L-Dokumenten
+den nachträglichen Abschluss von VBD im NCTS bei
+Verfahrens- oder Fristversäumnissen
+ATA-Abkommen vom 6. Dezember 196115; Übereinkommen vom 26. Juni 199016 über die vorübergehende
 Verwendung
 Eine Gebühr wird erhoben für: die Bereinigung von Carnets
 ATA
@@ -912,7 +923,7 @@ ATA
 10.311
 10.312
 
-Freihandelsabkommen: Verordnung vom 23. Mai 201214
+Freihandelsabkommen: Verordnung vom 23. Mai 201217
 über das Ausstellen von Ursprungsnachweisen
 Eine Gebühr wird erhoben für:
 die Vorprüfung der Warenverkehrsbescheinigung (WVB)
@@ -932,7 +943,7 @@ die Ausstellung von Duplikaten von WVB
 
 10.412
 
-Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 30. März 201115
+Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 30. März 201118
 Eine Gebühr wird erhoben für:
 die nachträgliche Ausstellung von Ursprungszeugnissen
 (UZ)
@@ -949,10 +960,6 @@ Eine Gebühr wird erhoben für:
 das Ausstellen:
 – (sofortig) von Zahlungsnachweisen (LSVA-Quittung,
 LSVA-Ausweis) bei der Ausfahrt aus der Schweiz
-– von Duplikaten von Dokumenten im Zusammenhang
-mit der Erhebung der LSVA und für den Ersatz oder
-das Ausstellen von zusätzlichen Chipkarten
-– von Mahnungen bei Überschreitung der Frist zur Zollanmeldung bzw. bei Nichteinhaltung der Zahlungsfrist
 
 10.3
 
@@ -962,10 +969,10 @@ das Ausstellen von zusätzlichen Chipkarten
 11.1
 11.11
 
-12
-13
-14
 15
+16
+17
+18
 
 12
 
@@ -973,6 +980,10 @@ SR 0.631.244.57
 SR 0.631.24
 SR 632.411.3
 SR 946.39
+
+Fr. 10.– je neues
+Dokument
+nach Ziffer 1
 
 5 % der
 Eingangsabgaben,
@@ -999,11 +1010,6 @@ je Duplikat
 
 Fr. 10.–
 je Nachweis
-Fr. 20.–
-je Dokument bzw.
-je Chipkarte
-Fr. 20.–
-je Mahnung
 
 631.035
 
@@ -1011,22 +1017,9 @@ Gebühren der Zollverwaltung
 
 Ziffer
 
-Gebühr
-
 11.12
 
-das Ausstellen:
-– von Duplikaten von Dokumenten im Zusammenhang
-mit der Erhebung der PSVA
-– Mahnungen bei Nichteinhaltung der Zahlungsfrist
-
 11.2
-
-Für andere Tätigkeiten im Zusammenhang mit
-der Erhebung der LSVA/PSVA
-– Annahme von Generalbürgschaften als Sicherheit eines
-LSVA-Kontos bzw. eines ZAZ-Kontos
-– ordentliche Rückerstattungen
 
 11.3
 11.31
@@ -1034,6 +1027,34 @@ LSVA-Kontos bzw. eines ZAZ-Kontos
 11.32
 
 12
+12.1
+12.11
+
+Gebühr
+
+– von Duplikaten von Dokumenten im Zusammenhang
+mit der Erhebung der LSVA und für den Ersatz oder
+das Ausstellen von zusätzlichen Chipkarten
+– von Mahnungen bei Überschreitung der Frist zur Zollanmeldung bzw. bei Nichteinhaltung der Zahlungsfrist
+das Ausstellen:
+– von Duplikaten von Dokumenten im Zusammenhang
+mit der Erhebung der PSVA
+– Mahnungen bei Nichteinhaltung der Zahlungsfrist
+Für andere Tätigkeiten im Zusammenhang mit
+der Erhebung der LSVA/PSVA
+– Annahme von Generalbürgschaften als Sicherheit eines
+LSVA-Kontos bzw. eines ZAZ-Kontos
+– ordentliche Rückerstattungen
+
+Fr. 20.–
+je Dokument bzw.
+je Chipkarte
+Fr. 20.–
+je Mahnung
+Fr. 20.–
+je Dokument
+Fr. 20.–
+je Mahnung
 
 nach Ziff. 6
 nach Ziff. 8.13, unter Berücksichtigung von Ziff.
@@ -1058,36 +1079,17 @@ PSVA:
 – Rückerstattungen für Fahrten im unbegleiteten
 kombinierten Verkehr (UKV) bzw. für Rohholztransporte
 – Rückerstattungen der PSVA für Auslandfahrten.
-
-12.11
-
 Hilfeleistung der EZV im Bereich des Immaterialgüterrechts (Urheberrechts-, Topographien-, Markenschutz-,
 Design- und Patentgesetz)
 Eine Gebühr wird bei der Antragstellerin oder beim
 Antragsteller auf Hilfeleistung erhoben für:
 die Behandlung von Anträgen auf Hilfeleistung der EZV
 
-12.12
-
-jede Erneuerung von Anträgen auf Hilfeleistung der EZV
-
-12.1
-
-Fr. 20.–
-je Dokument
-Fr. 20.–
-je Mahnung
-
 nach Ziffer 1.1,
 mindestens
 Fr. 1500.–,
 höchstens
 Fr. 3000.–
-nach Ziffer 1.1,
-mindestens
-Fr. 500.–,
-höchstens
-Fr. 1500.–
 
 13
 
@@ -1098,6 +1100,10 @@ Zollordnung im Allgemeinen
 Ziffer
 
 Gebühr
+
+12.12
+
+jede Erneuerung von Anträgen auf Hilfeleistung der EZV
 
 12.13
 
@@ -1160,6 +1166,11 @@ Meldungen an Rechtsinhaberinnen oder an Rechtsinhaber
 ohne Antrag auf Hilfeleistung
 die Annahme einer Haftungserklärung
 
+nach Ziffer 1.1,
+mindestens
+Fr. 500.–,
+höchstens
+Fr. 1500.–
 nach Ziffer 1.1,
 mindestens
 Fr. 750.–,
