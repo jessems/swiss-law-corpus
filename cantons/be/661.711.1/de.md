@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109229/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/109239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -35,56 +35,59 @@ steuerbaren Leistung ausgerichtet werden.
 3 Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von
 
 Ehegatten.
+4 Erhält die steuerpflichtige Person Vergütungen von einer Schuldnerin oder einem Schuldner einer
+
+steuerbaren Leistung mit Sitz im Ausland und werden diese Vergütungen nicht von einer Betriebsstätte in
+der Schweiz getragen, wird die steuerpflichtige Person im ordentlichen Verfahren veranlagt. [Eingefügt am
+18. 9. 2013]
+
 2. Steuerberechnung
-Art. 3
+Art. 3 [Fassung vom 18. 9. 2013]
 Steuertabellen
 1. Anwendbarkeit
-1 Für quellenbesteuerte Arbeitnehmerinnen und Arbeitnehmer (Art. 112, 116, 122 und 185 Abs. 2 StG)
-
-sind Steuertabellen anwendbar.
-2 Für Nebenerwerbseinkommen sowie direkt ausbezahlte Ersatzeinkünfte wie Taggelder aus Kranken-
-
-und Unfallversicherung gilt ein fester Steuersatz von 9 Prozent.
-Art. 4
+Für quellenbesteuerte Arbeitnehmerinnen und Arbeitnehmer (Art. 112, 116 und 122 StG) sind
+Steuertabellen anwendbar.
+Art. 4 [Fassung vom 18. 9. 2013] ,
 2. Berechnung
-1 Die Steuertabellen berücksichtigen Pauschalen für Berufskosten und die in Artikel 114 Absatz 2 StG
+1 Für den Steuerabzug an der Quelle werden den Arbeitnehmerinnen und Arbeitnehmern die Tarifcodes
 
-genannten gesetzlichen Abzüge für
-a
+gemäss Anhang zugewiesen.
+2 Die Steuertabellen berücksichtigen Pauschalen für Berufskosten und die in Artikel 114 Absatz 2 StG
 
-Alleinstehende,
+genannten gesetzlichen Abzüge.
+3 Die Quellensteuer von steuerpflichtigen Personen mit dem Tarifcode D gemäss Anhang beträgt neun
 
-b
+Prozent.
+Art. 4a [Eingefügt am 18. 9. 2013]
+3. Korrekturen bei Unterhaltsleistungen
+1 Zur Milderung von Härtefällen kann die kantonale Steuerverwaltung auf Gesuch von steuerpflichtigen
 
-Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben, bei denen nur ein Ehegatte
-erwerbstätig ist, und
+Personen mit dem Tarifcode A, B, C oder H gemäss Anhang, die Unterhaltsbeiträge leisten, bei der
+Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.
 
-c
+2 Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 1 berücksichtigt, so wird im
 
-Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben, bei denen beide Ehegatten
-erwerbstätig sind, sogenannte Zweiverdiener.
-
-2 Der Regierungsrat setzt die Pauschalen fest.
-
-Art. 5
-3. Zweiverdiener
-Für das satzbestimmende Erwerbseinkommen von verheirateten quellenbesteuerten Arbeitnehmerinnen
-und Arbeitnehmern wird ein Bruttolohnverhältnis zwischen Ehemann und Ehefrau von 3:2 angenommen,
-
-wenn beide erwerbstätig sind. Der Regierungsrat setzt Mindest- und Höchstbeträge fest.
+Folgejahr die effektive Steuerschuld von steuerpflichtigen Personen mit dem Tarifcode A, B, C oder H
+gemäss Anhang von Amtes wegen nachberechnet.
+Art. 5 [Fassung vom 18. 9. 2013]
+4. Zweiverdiener
+Für das satzbestimmende Erwerbseinkommen von steuerpflichtigen Personen mit dem Tarifcode C
+gemäss Anhang wird ein Bruttolohnverhältnis zwischen Ehefrau und Ehemann von 50:50 angenommen,
+wenn beide erwerbstätig sind. Der Regierungsrat setzt Mindest- und Höchstbeträge für das
+satzbestimmende Erwerbseinkommen fest.
 Art. 6
-4. Gemeindesteuer
+5. Gemeindesteuer [Fassung vom 18. 9. 2013]
 Das gewogene Mittel der Steueranlagen von Gemeinden mit quellenbesteuerten Arbeitnehmerinnen und
 Arbeitnehmern berechnet sich aufgrund des Anteils dieser Gemeinden an den insgesamt im Kanton nach
 Steuertabellen besteuerten Personen. Stichtag ist der 31. Mai des dem Steuerjahr vorausgegangenen
 Kalenderjahres.
 Art. 7
-5. Kirchensteuer
+6. Kirchensteuer [Fassung vom 18. 9. 2013]
 Das gewogene Mittel der Kirchensteueranlagen (Art. 24 KStG) für quellenbesteuerte Arbeitnehmerinnen
 und Arbeitnehmer, die einer im Kanton Bern als Landeskirche anerkannten Religionsgemeinschaft
 angehören, berechnet sich sinngemäss nach Artikel 6.
 Art. 8
-6. Nachträgliche ordentliche Veranlagung
+7. Nachträgliche ordentliche Veranlagung [Fassung vom 18. 9. 2013]
 1 Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte einer quellenbesteuerten
 
 Person in einem Kalenderjahr mehr als 120 000 Franken, wird eine nachträgliche ordentliche Veranlagung
@@ -120,6 +123,7 @@ Wird die Quellensteuer auf Renten gemäss den Artikeln 120 und 121 StG nicht erh
 Besteuerung dem andern Vertragsstaat zusteht, so hat sich die Schuldnerin oder der Schuldner der
 steuerbaren Leistung den ausländischen Wohnsitz der quellenbesteuerten Person schriftlich bestätigen zu
 lassen und diesen periodisch zu überprüfen.
+
 Art. 11
 Kapitalleistungen
 1 Auf Kapitalleistungen gemäss den Artikeln 120 und 121 StG ist ungeachtet der staatsvertraglichen
@@ -130,7 +134,6 @@ Regelung immer die Quellensteuer zu erheben.
 quellenbesteuerte Person innerhalb von drei Jahren seit Fälligkeit einen entsprechenden Antrag stellt und
 eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt,
 wonach diese von der Kapitalleistung Kenntnis hat.
-
 3 Als anspruchberechtigt gilt der andere Vertragsstaat, wenn ihm gemäss staatsvertraglicher Bestimmung
 
 das Besteuerungsrecht zugewiesen ist.
@@ -139,31 +142,26 @@ Art. 12
 Beteiligte Steuerbehörden
 1 Die Gemeinden sind verantwortlich für die Führung des Registers der in der Gemeinde
 
-quellenbesteuerten Personen. Sie können die Registerführung vertraglich dem Kanton oder einer der
-Gemeinden übertragen, die vom Kanton mit besonderen Koordinationsaufgaben betraut sind (sog.
-Kompetenzgemeinden).
-2 Die Gemeinde bestätigt der kantonalen Steuerverwaltung jeweils Ende August die Vollständigkeit ihres
+quellenbesteuerten Personen. Sie können die Registerführung vertraglich der kantonalen
+Steuerverwaltung oder einer der Gemeinden Bern, Biel oder Thun übertragen. [Fassung vom 18. 9. 2013]
+2 Sie bestätigen der kantonalen Steuerverwaltung jeweils Ende August die vorschriftsgemässe Führung
 
-Registers für das vorangehende Kalenderjahr. Sie ist zudem dafür verantwortlich, dass Schuldnerinnen
-und Schuldnern der steuerbaren Leistung ohne Sitz, Betriebsstätte oder Geschäftsbetrieb im Kanton Bern
-der Steueranspruch mitgeteilt wird.
+ihres Steuerregisters für das vorangehende Kalenderjahr. Sie sind ausserdem verantwortlich dafür, dass
+neu zugezogene quellenbesteuerte Personen dem zuständigen Ansprechpartner gemäss den Absätzen 3
+bis 5 gemeldet werden. [Fassung vom 18. 9. 2013]
 3 Die kantonale Steuerverwaltung und die Gemeinden Bern, Biel und Thun sind alleinige
 
 Ansprechpartnerinnen der Schuldnerinnen und Schuldner der steuerbaren Leistung. Die für die
 Registerführung relevanten Ereignisse werden elektronisch mutiert. Die registerführenden Gemeinden
 können sämtliche Mutationen bis zum Ende der Folgewoche formell genehmigen oder ablehnen.
 Verzichtet die Gemeinde darauf, gilt die Mutation stillschweigend als genehmigt.
-4 Die Gemeinden Bern, Biel und Thun sind Ansprechpartnerinnen für Schuldnerinnen und Schuldner der
+4 Für die Abrechnung der Leistungen an französische Grenzgängerinnen und Grenzgänger ist die
 
-steuerbaren Leistung mit Sitz bzw. Geschäftsbetrieb in den Verwaltungsregionen Berner Jura, Seeland
-und Emmental-Oberaargau (Gemeinde Biel), Bern-Mittelland (Gemeinde Bern) und Oberland (Gemeinde
-Thun).
-5 Die kantonale Steuerverwaltung ist Ansprechpartnerin für Schuldnerinnen und Schuldner der
+kantonale Steuerverwaltung zuständig. [Fassung vom 18. 9. 2013]
+5 Die Zuständigkeiten für die Abrechnung der übrigen Leistungen werden von der kantonalen
 
-steuerbaren Leistung ohne Sitz bzw. Geschäftsbetrieb im Kanton Bern. Sie ist ausserdem zuständig für
-die Abrechnung von Leistungen an Künstlerinnen und Künstler, Sportlerinnen und Sportler, Referentinnen
-und Referenten (Art. 117 StG) sowie für die Abrechnung von Leistungen an französische
-Grenzgängerinnen und Grenzgänger.
+Steuerverwaltung und den Gemeinden Bern, Biel und Thun im gegenseitigen Einvernehmen festgelegt.
+[Fassung vom 18. 9. 2013]
 6 Die kantonale Steuerverwaltung schafft die Voraussetzungen für einen elektronischen Datenaustausch
 
 zwischen den am Verfahren beteiligten Stellen.
@@ -188,22 +186,22 @@ Art. 15
 
 steuerbaren Geldleistung im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung
 abzuziehen. Der Steuerabzug ist ungeachtet allfälliger Einwände oder Lohnpfändungen vorzunehmen.
+
 2 Bei anderen Leistungen, namentlich bei Naturalleistungen und Trinkgeldern, ist die geschuldete Steuer
 
 zu berechnen und bei der quellenbesteuerten Person einzufordern.
 3 Für jeden Steuerabzug sind jeweils die Verhältnisse im Zeitpunkt der Fälligkeit der steuerbaren Leistung
 
 massgebend.
-
 Art. 16
 4. Abrechnungspflicht
 1 Die Schuldnerin oder der Schuldner der steuerbaren Leistung ist verpflichtet, Abrechnungen über die
 
 Quellensteuer sämtlicher quellenbesteuerter Personen einzureichen.
-2 Die Abrechnungen können über das Online-Portal der kantonalen Steuerverwaltung eingereicht werden.
+2 Die Abrechnungen können über das Internetportal des Kantons, das elektronische Lohnmeldeverfahren
 
-Abrechnungen gelten als eingereicht, sobald die erfassten Daten freigegeben sind.
-3 Erfolgt die Abrechnung auf Papier, bestimmt die kantonale Steuerverwaltung den Einreichungsort.
+ELM oder auf Papierformular eingereicht werden. [Fassung vom 18. 9. 2013]
+3 … [Aufgehoben am 18. 9. 2013]
 4 In der Abrechnung sind die Angaben über die ausgerichteten Leistungen pro Person und pro Monat
 
 aufzuführen.
@@ -216,26 +214,29 @@ Art. 17
 1 Die Abrechnung über die Quellensteuer ist innert zwanzig Tagen [Fassung vom 26. 10. 2011] nach
 
 Monatsende einzureichen.
-2 Liegt die Summe der periodisch abgezogenen Quellensteuer pro Monat regelmässig unter 3000
+2 Erfolgt die Abrechnung auf Papierformular oder über das Internetportal des Kantons, kann die
 
-Franken, ist die Abrechnung über diese Quellensteuern innert zwanzig Tagen nach Quartalsende
-einzureichen. [Fassung vom 26. 10. 2011]
-3 Liegt die Summe der periodisch abgezogenen Quellensteuer pro Monat regelmässig unter 50 Franken,
+Abrechnung innert zwanzig Tagen nach Quartalsende eingereicht werden, sofern die Summe der
+abgezogenen Quellensteuer pro Monat regelmässig unter 3000 Franken liegt. [Fassung vom 18. 9. 2013]
+3 Erfolgt die Abrechnung auf Papierformular oder über das Internetportal des Kantons, kann die
 
-ist die Abrechnung über diese Quellensteuern innert zwanzig Tagen nach Ende des Kalenderjahres
-einzureichen. [Fassung vom 26. 10. 2011]
+Abrechnung innert zwanzig Tagen nach Ende des Kalenderjahres eingereicht werden, sofern die Summe
+der abgezogenen Quellensteuer pro Monat regelmässig unter 50 Franken liegt. [Fassung vom 18. 9. 2013]
 4 Die Abrechnung über die Quellensteuer von Künstlerinnen und Künstlern, Sportlerinnen und Sportlern,
 
 Referentinnen und Referenten (Art. 117 StG) ist innert zwanzig Tagen [Fassung vom 26. 10. 2011] nach
 Ende der Veranstaltung einzureichen.
 5 Eine Änderung der Abrechnungsperiodizität wird der Schuldnerin oder dem Schuldner der steuerbaren
 
-Leistung durch die zuständige Ansprechpartnerin (Art. 12 Abs. 4 und 5) mitgeteilt und von dieser
-überwacht.
+Leistung durch die zuständige Ansprechpartnerin (Art. 12 Abs. 3 bis 5 [Fassung vom 18. 9. 2013] ) mitgeteilt
+und von dieser überwacht.
 6 Wenn Schuldnerinnen und Schuldner der steuerbaren Leistung ihren Pflichten nicht oder nur verspätet
 
 nachkommen, kann die Abrechnungsperiodizität von den zuständigen Ansprechpartnerinnen neu
 festgelegt werden.
+7 Rückerstattungen von Quellensteuern auf Kapitalleistungen (Art. 11 Abs. 2) werden monatlich
+
+abgerechnet. [Eingefügt am 18. 9. 2013]
 Art. 18
 6. Rechnungsstellung
 1 Der Schuldnerin oder dem Schuldner der steuerbaren Leistung wird die geschuldete Quellensteuer
@@ -253,6 +254,7 @@ die Abrechnung nicht über das Online-Portal eingereicht, beträgt sie 2 Prozent
 Bei verspäteter Zahlung verfällt der Anspruch auf die Bezugsprovision und die von der geschuldeten
 Quellensteuer in Abzug gebrachte Bezugsprovision wird nachgefordert.
 Art. 19
+
 7. Bezugsminima
 Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als
 a
@@ -272,16 +274,22 @@ Kapitalleistungen (Art. 120 und 121 StG); [Fassung vom 26. 10. 2011]
 
 d
 
-10 Franken pro Tag bei an der Quelle besteuerten Ersatzeinkünften (Art. 3 Abs. 2).
+10 Franken pro Tag bei an der Quelle besteuerten Ersatzeinkünften (Art. 4 Abs. 1 Bst. d)
+[Fassung vom 18. 9. 2013] .
 
+Art. 19a [Eingefügt am 18. 9. 2013]
+7a Rückerstattung
+Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
+vorgenommen (Art. 199 Abs. 2 StG) und hierüber bereits mit der kantonalen Steuerverwaltung
+abgerechnet, so kann diese den Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten.
 Art. 20
 8. Auskunftspflicht
 Für die Auskunftspflicht der quellenbesteuerten Person, der Schuldnerin oder des Schuldners der
 steuerbaren Leistung und Dritter gelten sinngemäss die Artikel 167 ff. und 186 StG.
 Art. 21
 9. Vergütungen
-Die Vergütungen für die Gemeinden und die Kompetenzgemeinden richten sich nach der Verordnung vom
-28. Oktober 2009 über die Vergütung von Dienstleistungen im Steuerverfahren (DStV [BSG 661.113]).
+Die Vergütungen für die Gemeinden [Fassung vom 18. 9. 2013] , richten sich nach der Verordnung vom 28.
+Oktober 2009 über die Vergütung von Dienstleistungen im Steuerverfahren (DStV [BSG 661.113]).
 4. Vereinfachtes Abrechnungsverfahren
 Art. 22
 Anwendbares Recht
@@ -312,6 +320,7 @@ sinngemäss.
 
 Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, so erstattet diese der kantonalen Steuerverwaltung
 Meldung. Die kantonale Steuerverwaltung führt den Bezug der Steuer nach den Vorschriften der
+
 Steuergesetzgebung durch.
 Art. 25
 Überweisung der Quellensteuer an die kantonale Steuerverwaltung
@@ -326,7 +335,6 @@ Aufteilung des Steuerertrages
 1 Die im vereinfachten Verfahren bezogenen Steuern werden auf Kanton, Gemeinden und
 
 Kirchgemeinden aufgeteilt.
-
 2 Die Anteile von Kanton, Gemeinden und Kirchgemeinden richten sich nach dem Verhältnis der
 
 Steueranlagen des Vorjahres, wobei für die Gemeindesteuern und die Kirchensteuern auf das gewogene
@@ -342,9 +350,102 @@ Bern, 28. Oktober 2009
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Anhang
+Anhang 1 [Eingefügt am 18. 9. 2013]
+(Art. 4 Abs. 1)
+Tarifcode A
+
+Ledige, geschiedene, gerichtlich oder tatsächlich
+getrennt lebende oder verwitwete Personen, die
+nicht mit Kindern oder unterstützungsbedürftigen
+Personen im gleichen Haushalt zusammenleben.
+
+Tarifcode B
+
+In rechtlich und tatsächlich ungetrennter Ehe
+lebende Ehegatten, bei denen nur ein Ehegatte
+erwerbstätig ist.
+
+Tarifcode C
+
+In rechtlich und tatsächlich ungetrennter Ehe
+lebende Ehegatten, bei denen beide Ehegatten
+erwerbstätig sind.
+
+Tarifcode D
+
+1. Personen, die eine Nebenerwerbstätigkeit
+ausüben, für die Nebenerwerbseinkünfte.
+2. Personen, die vom Versicherer
+Ersatzeinkünfte wie Taggelder aus
+Kranken- und Unfallversicherungen
+beziehen, für diese Einkünfte.
+
+Tarifcode E
+
+Personen, die im vereinfachten
+Abrechnungsverfahren nach den Artikeln 22 bis
+26 besteuert werden.
+
+Tarifcode F
+
+Grenzgängerinnen und Grenzgänger nach der
+Vereinbarung vom 3. Oktober 1974 zwischen der
+Schweiz und Italien über die Besteuerung der
+Grenzgänger und den finanziellen Ausgleich
+zugunsten der italienischen Grenzgemeinden [SR
+0.642.045.43], die in einer italienischen
+Grenzgemeinde leben und deren Ehefrau oder
+Ehemann ausserhalb der Schweiz erwerbstätig
+ist.
+
+Tarifcode H
+
+Ledige, geschiedene, gerichtlich oder tatsächlich
+getrennt lebende oder verwitwete Personen, die
+mit Kindern oder unterstützungsbedürftigen
+Personen im gleichen Haushalt zusammenleben
+und deren Unterhalt zur Hauptsache bestreiten.
+
+Tarifcode L
+
+Grenzgängerinnen und Grenzgänger nach dem
+Abkommen vom 11. August 1971 zwischen der
+Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der
+Doppelbesteuerung auf dem Gebiete der Steuern
+vom Einkommen und vom Vermögen (DBA-D)
+[SR 0.672.913.62], welche die Voraussetzungen
+für den Tarifcode A erfüllen.
+
+Tarifcode M
+
+Grenzgängerinnen und Grenzgänger nach dem
+DBA-D, welche die Voraussetzungen für den
+Tarifcode B erfüllen.
+
+Tarifcode N
+
+Grenzgängerinnen und Grenzgänger nach dem
+DBA-D, welche die Voraussetzungen für den
+Tarifcode C erfüllen.
+
+Tarifcode O
+
+Grenzgängerinnen und Grenzgänger nach dem
+DBA-D, welche die Voraussetzungen für den
+Tarifcode D erfüllen.
+
+Tarifcode P
+
+Grenzgängerinnen und Grenzgänger nach dem
+DBA-D, welche die Voraussetzungen für den
+Tarifcode H erfüllen.
+
+Anhang 2
 28.10.2009 V
 BAG 09–133, in Kraft am 1. 1. 2010
 Änderungen
 26.10.2011 V
 BAG 11–124, in Kraft am 1. 1. 2012
+18.9.2013 V
+BAG 13–74, in Kraft am 1. 1. 2014
