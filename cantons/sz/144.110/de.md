@@ -1,31 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "144.110"
-title: "Verordnung über den Finanzhaushalt"
+title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/85237/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Finanzhaushalt[^1]
+# Gesetz über den kantonalen Finanzhaushalt (FHG)[^1]
 
 (Vom 22. Oktober 1986)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf §§ 40 und 49 der Kantonsverfassung,[^2] nach Einsicht einer Vorlage des Regierungsrates,
+nach Einsicht einer Vorlage des Regierungsrates,
 
 beschliesst:
 
 # I. Geltungsbereich und Grundsätze
 
-###### § 1[^3] Geltungsbereich
+###### § 1[^2] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Haushaltführung, insbesondere die Finanzplanung, den Voranschlag, die Jahresrechnung und die Kreditarten.
+<sup>1</sup> Dieses Gesetz regelt die Haushaltführung, insbesondere die Finanzplanung, den Voranschlag, die Jahresrechnung und die Kreditarten.
 
-<sup>2</sup> Sie gilt für die kantonale Verwaltung, die kantonalen Anstalten und die Verwaltung der Rechtspflege.
+<sup>2</sup> Es gilt für die kantonale Verwaltung, die kantonalen Anstalten und die Verwaltung der Rechtspflege.
 
 ###### § 2 Grundsätze
 
@@ -255,33 +255,23 @@ Die Departemente sind verantwortlich für:
 - c) die vorschriftsgemässe Führung der Verpflichtungs- und Voranschlagskreditkontrolle sowie der sonstigen Bücher und Inventare;
 - d) die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltführung.
 
-## VI. …[^4]
+## VI. …[^3]
 
-###### §§ 32 – 37[^5]
+###### §§ 32 – 37[^4]
 
 # VII. Schlussbestimmungen
 
-###### § 38[^6] Begrenzung Aufwandüberschuss
-
-<sup>1</sup> Der Aufwandüberschuss in der Laufenden Rechnung des Voranschlags darf unter Beibehaltung des Steuerfusses von 120% der einfachen Steuer folgende Beträge nicht überschreiten:
-
-| 2013 | 80 Mio. Franken |
-|---|---|
-| 2014 | 70 Mio. Franken |
-
-<sup>2</sup> Weist die Rechnung einen höheren Fehlbetrag aus, so sperrt der Regierungsrat bewilligte Voranschlagskredite des Folgejahres in gleicher Höhe sofort und vorsorglich.
-
-<sup>3</sup> Der Kantonsrat entscheidet definitiv über die gesperrten Kredite.
+###### § 38[^5]
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973[^7] aufgehoben.
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über den Finanzhaushalt des Kantons Schwyz vom 21. Februar 1973[^6] aufgehoben.
 
-###### § 40 Referendum, Vollzug, Inkraftsetzung
+###### § 40[^7] Referendum, Publikation, Inkraftsetzung
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
@@ -289,13 +279,13 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Finanzhaushalt
 
 ###### § 41 - 43[^10]
 
-[^1]: GS 17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS 20-445), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a) und vom 28. Juni 2012 (GS 23-44b, Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 1 in der Fassung vom 25. April 2012.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-599 mit Änderungen vom 25. März 1993 (GS 18-329), vom 27. November 2003 (GS 20-445), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34a), vom 28. Juni 2012 (GS 23-44b, Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Juni 2014 (GS 24-16).
+[^2]: Abs. 1 in der Fassung vom 25. April 2012.
+[^3]: Aufgehoben am 25. April 2012.
 [^4]: Aufgehoben am 25. April 2012.
-[^5]: Aufgehoben am 25. April 2012.
-[^6]: Abs. 1-3 sowie Randtitel in der Fassung vom 28. Juni 2012.
-[^7]: GS 16-233, 16-840.
-[^8]: 1. Januar 1987 (GS 17-606); Änderungen vom 27. November 2003 sind am 1. Februar 2004 (AbI 2004 43). vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757) in Kraft getreten.
+[^5]: Aufgehoben am 25. Juni 2014.
+[^6]: GS 16-233, 16-840.
+[^7]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^8]: 1. Januar 1987 (GS 17-606); Änderungen vom 27. November 2003 sind am 1. Februar 2004 (AbI 2004 43). vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539), vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Juni 2014 am 1. Januar 2014 (Abl 2014 2387) in Kraft getreten.
 [^9]: Aufgehoben am 28. Juni 2012.
 [^10]: Aufgehoben am 28. Juni 2012.
