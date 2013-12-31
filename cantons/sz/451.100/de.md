@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82345/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf-layout"
 ---
@@ -223,7 +223,7 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 
 <sup>1</sup> Für das Verleihungsverfahren gelten, soweit nicht das Bundesrecht etwas anderes vorschreibt, sinngemäss die §§ 12 bis 14 dieses Gesetzes.
 
-<sup>2</sup> Das in § 13 vorgeschriebene Auflage- und Einspracheverfahren wird, soweit es sich um von den Bezirken zu erteilende Konzessionen handelt, vom Bezirksrat, in den übrigen Fällen vom Regierungsrat durchgeführt. Entscheide des Bezirksrates sind nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weiterziehbar.
+<sup>2</sup> Das in § 13 vorgeschriebene Auflage- und Einspracheverfahren wird, soweit es sich um von den Bezirken zu erteilende Konzessionen handelt, vom Bezirksrat, in den übrigen Fällen vom Regierungsrat durchgeführt. Entscheide des Bezirksrates sind nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weiterziehbar.
 
 ###### § 31 4. Projektierungsbewilligung
 
@@ -351,7 +351,7 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>1</sup> Die Festlegung des Pflichtenkreises, die Ausmittlung des einzubeziehenden Perimeterkapitals sowie die Veranlagung der Pflichtigen obliegen dem Bezirksrat. Er kann die Veranlagung der Wasserbau- oder Perimeterkommission übertragen.
 
-<sup>2</sup> Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben. Der Einspracheentscheid kann nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weitergezogen werden.
+<sup>2</sup> Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben. Der Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weitergezogen werden.
 
 ###### § 51[^12] 6. Wuhrkorporationen – a) Errichtung
 
@@ -423,21 +423,19 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 - h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^24]
 - i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^25]
 
-###### § 61 3. Delegation
+###### § 61[^26] 3. Delegation
 
-<sup>1</sup> Der Kantonsrat ist ermächtigt, dieses Gesetz abzuändern, soweit eine Änderung des Bundesrechts dies erfordert.
+Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
 
-<sup>2</sup> Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
+###### § 62[^27] 4. Referendum, Publikation, Inkrafttreten
 
-###### § 62 4. Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^26]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^28]
 
-[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c) und vom 19. September 2007 (PBG, GS 21-146i).
+[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21-146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4429 Nein (Abl 2007 2188).
 [^3]: Abs. 3 aufgehoben am 19. April 2000.
 [^4]: Abs. 2 in der Fassung vom 19. April 2000.
@@ -462,4 +460,6 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^23]: GS 6-335.
 [^24]: GS 5-603.
 [^25]: GS 10-251.
-[^26]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
+[^26]: Abs. 1 aufgehoben am 25. September 2013.
+[^27]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^28]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
