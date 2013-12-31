@@ -1,0 +1,316 @@
+---
+jurisdiction: "CH"
+sr: "412.101.221.99"
+eli: "https://fedlex.data.admin.ch/eli/cc/2013/628"
+title: "Ordonnance du SEFRI du 10 septembre 2013 sur la formation professionnelle initiale d'agente/agent d'entretien en assainissement avec attestation fédérale de formation professionnelle (AFP)"
+lang: "fr"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/628/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-628-20140101-fr-xml.xml"
+format: "akn"
+---
+
+412.101.221.99
+
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Agente/agent d’entretien en assainissement
+
+avec attestation fédérale de formation professionnelle (AFP)
+
+du 10 septembre 2013 (Etat le 1<sup>er</sup> janvier 2014)
+
+| 52505 | Agente d’entretien en assainissement AFP/ Agent d’entretien en assainissement AFP Entwässerungspraktikerin EBA/ Entwässerungspraktiker EBA Addetta allo smaltimento delle acque CFP/ Addetto allo smaltimento delle acque CFP |
+|---|---|
+
+Le secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),<br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+
+arrête:
+
+# Section 1 Objet et durée
+
+###### Art. 1 Profil de la profession
+
+Les agents d’entretien en assainissement de niveau AFP maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
+
+- a. Ils planifient et organisent leurs travaux sur la base des connaissances dont ils disposent dans le domaine des installations d’évacuation des eaux et des sciences naturelles.
+- b. Ils nettoyent des installations d’évacuation des eaux selon un procédé hydrodynamique et mécanique et vidangent les composants de manière appropriée avec les équipements et les véhicules appropriés.
+- c. Ils assurent l’entretien de véhicules légers de curage et d’appareils de curage.
+- d. Ils assurent la sécurité lors de l’exécution des travaux, veillent à la protection de leur santé, de l’environnement et des eaux par des mesures appropriées. Ils travaillent de manière efficace du point de vue énergétique tout en préservant les ressources.
+
+###### Art. 2 Durée et début
+
+<sup>1</sup> La formation professionnelle initiale dure 2 ans.
+
+<sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
+
+# Section 2 Objectifs et exigences
+
+###### Art. 3 Contenus de la formation
+
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles à l’art. 4.
+
+<sup>2</sup> Les compétences opérationnelles comprennent des compétences professionnelles, méthodologiques, sociales et personnelles.
+
+<sup>3</sup> Tous les lieux de formation contribuent étroitement à l’acquisition des compétences opérationnelles par les personnes en formation et coordonnent leur contribution.
+
+###### Art. 4 Compétences opérationnelles
+
+La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
+
+- a.
+  Planification, préparation et compte rendu des travaux:
+  - 1. comprendre la branche et l’entreprise;
+  - 2. comprendre le fonctionnement et le maintien en bon état des installations d’évacuation des eaux;
+  - 3. appliquer les bases de la chimie et de la physique, du calcul professionnel et du dessin (plans et croquis);
+  - 4. planifier et organiser les processus de travail.
+- b.
+  Nettoyage des installations d’évacuation des eaux:
+  - 1. nettoyer de manière hydrodynamique les conduites d’évacuation des eaux;
+  - 2. nettoyer de manière mécanique les conduites d’évacuation des eaux;
+  - 3. vidanger les matières (résidus) des ouvrages d’évacuation des eaux.
+- c.
+  Entretien, sécurité et protection de l’environnement:
+  - 1. procéder aux contrôles et aux travaux d’entretien des véhicules et des appareils;
+  - 2. assurer la sécurité au travail et la protection de la santé;
+  - 3. assurer la protection des eaux et de l’environnement.
+
+# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+
+###### Art. 5
+
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup>
+
+En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+
+- a.
+  travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment:
+  - 1. les travaux en cas de chaleur, de froid ou d’humidité extrêmes;
+  - 2. les travaux exposant à des secousses ou à des vibrations extrêmes ou à un bruit considérable.
+- b. travaux exposant les jeunes à des agents biologiques dangereux pour la santé, notamment les micro-organismes des groupes 3 et 4 au sens de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux micro-organismes[^4];
+- c. travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^5]; R39, R42, R43, R40, R 45, R46, R48, R60 et R61;
+- d. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni identifier ni les prévenir;
+- e. travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
+- f. travaux qui s’effectuent sous terre, sous l’eau, à des hauteurs dangereuses, dans des espaces confinés ou comportant un risque d’éboulement;
+
+<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
+
+###### Art. 6 Parts assumées par les différents lieux de formation
+
+<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Parmi celles-ci, 80 périodes sont consacrées à l’enseignement du sport.
+
+<sup>3</sup> Les cours interentreprises comprennent au total 8 jours de cours au minimum et 12 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+
+###### Art. 7 Langue d’enseignement
+
+<sup>1</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+
+<sup>2</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
+
+<sup>3</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+
+# Section 5 Plan de formation et culture générale
+
+###### Art. 8 Plan de formation
+
+<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+
+<sup>2</sup>
+
+Le plan de formation détaille les compétences opérationnelles décrites à l’art. 4 de la manière suivante:
+
+- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
+- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
+- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
+- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+
+<sup>3</sup>
+
+En outre, le plan de formation fixe:
+
+- a. la structure curriculaire de la formation professionnelle initiale;
+- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
+- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+
+###### Art. 9 Culture générale
+
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+
+# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+
+###### Art. 10 Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+
+- a. les technologues en assainissement CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- b. les titulaires d’un CFC d’une profession apparentée comportant des connaissances professionnelles requises dans le nettoyage, l’assainissement des canalisations ou le travail à l’aide de caméras et disposant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- c. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
+- d. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation concernée.
+
+###### Art. 11 Nombre maximal de personnes en formation
+
+<sup>1</sup>
+
+Une personne peut être formée dans une entreprise si:
+
+- a. un formateur qualifié à cette fin est occupé à 100 %, ou
+- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+
+<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+
+<sup>3</sup> Une personne supplémentaire peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
+
+<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation dans le domaine de la personne en formation ou d’une qualification équivalente dans le domaine du nettoyage des canalisations, de l’assainissement des canalisations ou du travail à l’aide des caméras.
+
+<sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+# Section 7 Dossier de formation et dossier des prestations
+
+###### Art. 12 Entreprise formatrice
+
+<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+
+<sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+
+<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+
+###### Art. 13 Formation scolaire et formation initiale en école
+
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+
+###### Art. 14 Cours interentreprises
+
+Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués après chaque cours interentreprises.
+
+# Section 8 Procédures de qualification
+
+###### Art. 15 Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+
+- a. conformément à la présente ordonnance;
+- b. dans une institution de formation autorisée par le canton, ou
+- c.
+  dans un autre cadre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des agents d’entretien en assainissement AFP et
+  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 17).
+
+###### Art. 16 Objet des procédures de qualification
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
+
+###### Art. 17 Etendue et organisation de la procédure de qualification <br>avec examen final
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+
+- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+
+<sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+
+###### Art. 18 Conditions de réussite, calcul et pondération des notes
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final est réussie si:
+
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
+
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
+
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+
+<sup>4</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 40 %;
+- b. connaissances professionnelles: 20 %;
+- c. culture générale: 20 %;
+- d. note d’expérience: 20 %.
+
+###### Art. 19 Répétitions
+
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+
+<sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+###### Art. 20 Cas particulier
+
+<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+
+<sup>2</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 30 %;
+- c. culture générale: 20 %.
+
+# Section 9 Certificat et titre
+
+###### Art. 21
+
+<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale de formation professionnelle (AFP).
+
+<sup>2</sup> L’attestation autorise ses titulaires à porter le titre légalement protégé d’«agente d’entretien en assainissement AFP»/«agent d’entretien en assainissement AFP».
+
+<sup>3</sup>
+
+Si l’attestation a été obtenue par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+
+- a. la note globale;
+- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
+
+# Section 10 Commission suisse pour le développement professionnel et la qualité pour les agents d’entretien en assainissement
+
+###### Art. 22
+
+<sup>1</sup>
+
+La Commission suisse pour le développement professionnel et la qualité pour les agents d’entretien en assainissement (commission) comprend:
+
+- a. six à dix représentants de la Fédération faîtière de formation pour la branche d’entretien des installations d’évacuation des eaux (advk);
+- b. un à deux représentants du corps des enseignants spécialisés;
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+
+<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+
+<sup>3</sup> La commission s’auto-constitue.
+
+<sup>4</sup>
+
+Elle est chargée des tâches suivantes:
+
+- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
+- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
+
+# Section 11 Entrée en vigueur
+
+###### Art. 23
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014, les dispositions de l’al. 2 étant réservées.
+
+<sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2016.
+
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: RS 832.321
+[^5]: RS 813.11
+[^6]: RS 412.101.241
+[^7]: RS 412.101.241
