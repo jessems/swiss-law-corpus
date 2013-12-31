@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Verkehrsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28022/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/28024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
@@ -32,13 +32,17 @@ Verkehrsträger im Kanton.
 2 Es gilt für den privaten und öffentlichen Personenverkehr.
 
 Art. 2
+
 Ziele
+
 1 Ziel dieses Gesetzes ist die Organisation eines Gesamtverkehrssystems
+
 zur Sicherstellung der Mobilität von Personen und Waren; dabei soll
 insbesondere den Bedürfnissen der Wirtschaft, den finanziellen
 Möglichkeiten der Gemeinwesen, den Anforderungen an den
 Umweltschutz, der wirtschaftlichen Nutzung von Boden und Energie sowie
 der Sicherheit der Verkehrsteilnehmer Rechnung getragen werden.
+
 2 Das Gesetz soll insbesondere:
 
 a) durch die Bereitstellung eines entsprechenden Leistungsangebots, im
@@ -546,6 +550,7 @@ Der Staat kann für den Betrieb einer Linie durch ein
 Transportunternehmen mit einem Leistungsauftrag eines Regionalverbunds
 einen Beitrag gewähren, sofern der Auftrag es erlaubt, die Ziele des
 Regionalplans zu verwirklichen.
+
 1
 
 10
@@ -556,14 +561,13 @@ Verkehrsgesetz
 
 2 Die Höhe des Beitrags kann die gesamten ungedeckten Kosten umfassen.
 3 Der Staat kann verlangen, dass die subventionierten Transportleistungen
-
 ausgeschrieben werden.
 
 Art. 41a
 
 Beteiligung der Gemeinden
 a) Regionalverkehr
-1 Die Gemeinden beteiligen sich zu 40 % an der vom Kanton gewährten
+1 Die Gemeinden beteiligen sich zu 45 % an der vom Kanton gewährten
 Betriebsabgeltung für den Regionalverkehr.
 2 Der Gemeindeanteil wird zu 20 % gemäss der zivilrechtlichen
 Bevölkerungszahl und zu 80 % gemäss der nach dem Verkehrsangebot der
@@ -575,8 +579,9 @@ b) Regionalverbunde
 
 1 Die Kantonsbeiträge für den Betrieb der von einem Regionalverbund in
 
-Auftrag gegebenen Linien werden zu 40 % von den betroffenen Gemeinden
-des Regionalverbundes finanziert. Der Saldo geht zu Lasten des Staates.
+Auftrag gegebenen Linien werden zu 42,5 % von den betroffenen
+Gemeinden des Regionalverbundes finanziert. Der Saldo geht zu Lasten des
+Staates.
 2 Der Gemeindeanteil wird nach einem Verteilungsschlüssel, der in den
 Statuten des Regionalverbunds festgelegt wird, auf die betroffenen
 Gemeinden verteilt.
@@ -598,6 +603,13 @@ Behindertentransport
 stehen, einen Beitrag zur Anschaffung von Spezialfahrzeugen gewähren.
 2 Das Ausführungsreglement regelt die Voraussetzungen für die Hilfe und
 deren Höhe.
+
+11
+
+Verkehrsgesetz
+
+780.1
+
 5. KAPITEL
 Rechtsmittel
 Art. 44
@@ -608,12 +620,6 @@ Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 1
-
-11
-
-Verkehrsgesetz
-
-780.1
 
 2 Der Artikel 22 Abs. 2 bleibt vorbehalten.
 
@@ -655,19 +661,18 @@ Aufhebung
 Es werden aufgehoben:
 a) das Gesetz vom 11. Mai 1904 über die Beteiligung des Staates und der
 Gemeinden am Bau von Eisenbahnen (SGF 782.1);
-b) das Gesetz vom 20. November 1945 zur Revision des Gesetzes vom
-11. Mai 1904 über die Beteiligung des Staates und der Gemeinden am
-Bau von Eisenbahnen (SGF 782.2);
-c) das Gesetz vom 27. November 1917 über die Beteiligung des Staates
-und der Gemeinden am Betrieb der Passagiertransportunternehmen per
-Automobil (SGF 783.1).
-
 12
 
 Verkehrsgesetz
 
 780.1
 
+b) das Gesetz vom 20. November 1945 zur Revision des Gesetzes vom
+11. Mai 1904 über die Beteiligung des Staates und der Gemeinden am
+Bau von Eisenbahnen (SGF 782.2);
+c) das Gesetz vom 27. November 1917 über die Beteiligung des Staates
+und der Gemeinden am Betrieb der Passagiertransportunternehmen per
+Automobil (SGF 783.1).
 Art. 50
 Vollzug und Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
