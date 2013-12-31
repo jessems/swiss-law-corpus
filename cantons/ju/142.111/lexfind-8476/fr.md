@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "142.111"
 title: "Ordonnance concernant le contrôle des habitants"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/45473/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/45475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8476"
 format: "pdf"
 ---
@@ -37,29 +37,22 @@ Obligation
 d'annoncer
 l'arrivée
 
+Art. 3 1 L'obligation d'annoncer l'arrivée (art. 6 de la loi) incombe également à
+une personne vivant dans un ménage collectif (art. 2, lettre abis, et 9 de
+l'ordonnance fédérale sur l'harmonisation de registres2)).
+2 L'annonce doit être faite dans les 14 jours qui suivent l'arrivée.
+3 A la demande de l'intéressé, le préposé communal peut prolonger ce délai.
+
 Personne
 chargée de
 l'annonce
 
-Art. 3 1 L'obligation d'annoncer l'arrivée (art. 6 de la loi) incombe également à
-une personne vivant dans un ménage collectif (art. 2, lettre abis, et 9 de
-l'ordonnance fédérale sur l'harmonisation de registres2)).
-2
-
-L'annonce doit être faite dans les 14 jours qui suivent l'arrivée.
-
-3
-
-A la demande de l'intéressé, le préposé communal peut prolonger ce délai.
-
-1
+1 Les personnes majeures sont tenues de se présenter
 Art. 4
-Les personnes majeures sont tenues de se présenter
 personnellement pour annoncer leur arrivée, à moins d'en avoir été
 dispensées pour de justes motifs par le préposé communal.
-2
+2 La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité
 
-La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité
 parentale vaut pour l'autre conjoint ou partenaire enregistré et pour les
 enfants mineurs, aussi longtemps que ces personnes font ménage commun
 avec lui.
@@ -101,18 +94,15 @@ En cas de déménagement dans une autre commune du Canton, la
 transmission porte sur l'ensemble des données mentionnées à l'article 21 de
 la loi; la transmission se fait par le biais de la plate-forme cantonale d'échange
 de données personnelles.
-
 CHAPITRE III : Etablissement et séjour des personnes étrangères
 Tâches des
 communes
 
 Art. 8 1 Les communes veillent à ce que les personnes étrangères présentent
 à temps les demandes de prolongation d'autorisations.
-2
+2 L'article 15 de la loi est réservé pour le surplus.
 
 Renvoi
-
-L'article 15 de la loi est réservé pour le surplus.
 
 Art. 9 Les dispositions relatives à l'établissement et au séjour des citoyens
 suisses s'appliquent pour le surplus.
@@ -146,16 +136,14 @@ ou privés extérieurs à l'administration cantonale, au sens de l'article 25,
 alinéa 2, de la loi;
 b) l'accès à des données particulières au sens de l'article 28 de la loi.
 
-2
+2 La solution informatique doit répondre aux exigences techniques actuelles et
 
-La solution informatique doit répondre aux exigences techniques actuelles et
 futures de l'Office fédéral de la statistique, ainsi qu'aux standards techniques
 édictés par le département auquel est rattaché le Service de l'informatique;
 elle doit permettre la saisie et l'échange des données prévues à l'article 21 de
 la loi.
-3
+3 Les communes qui, en raison de leur taille ou pour un autre motif justifié,
 
-Les communes qui, en raison de leur taille ou pour un autre motif justifié,
 souhaitent renoncer à se doter d'une solution informatique propre, peuvent,
 avec l'accord du Service de l'informatique, gérer les données relatives à leurs
 habitants par le biais d'une connexion sécurisée à la plate-forme cantonale
@@ -165,13 +153,9 @@ données
 
 Art. 12 1 Le transfert des données des communes relatives à leurs habitants
 (art. 23 de la loi) se fait uniquement par le biais de la plate-forme SEDEX.
-2
+2 Celui-ci intervient au moins une fois par jour ouvré.
+3 Le Service de la population peut ordonner des simulations de transfert de
 
-Celui-ci intervient au moins une fois par jour ouvré.
-
-3
-
-Le Service de la population peut ordonner des simulations de transfert de
 données ou la répétition du transfert définitif des données.
 CHAPITRE V : Dispositions finales et transitoires
 Conservation
@@ -212,7 +196,7 @@ Le chancelier : Sigismond Jacquod
 
 142.111
 
-Annexe
+Annexe3)
 
 L'accès des services aux données du registre cantonal des habitants au sens de
 l'article 10 de l'ordonnance est réglé comme suit :
@@ -254,40 +238,58 @@ t
 
 Service des contributions
 
-b, n, q, r, s
+b, c, d, n, q, r, s
 
 5.
 
-Office de l'environnement
+Service de l'économie
 
 6.
+
+Office de l'environnement
+
+7.
+
+Autorité de protection de l'enfant et de
+l'adulte
+
+n, q, r, s
+
+1, 2, 3, 4, 5
+
+8.
 
 Service juridique
 
 n, q, r
 
-7.
+1, 5
+
+9.
 
 Office de la culture
 
 c
 
-8.
+1, 2, 3, 4
 
-Office des véhicules
+1, 2, 3, 4, 5
+
+c, q, r, s
+1, 2, 3, 4
+
+10. Office des véhicules
 
 n, q, r, s
 
-5
+2, 5
 
-9.
-
-Offices des poursuites et faillites
+11. Offices des poursuites et faillites
 Porrentruy, Saignelégier, Delémont
 
-r
+q, r, s
 
-2, 5
+1, 2, 4, 5
 
 b, c, d, n, q, r, s
 
@@ -301,34 +303,25 @@ b, c, d, n, q, r, s
 
 1, 2, 3, 4, 5
 
-10. Police cantonale
-11. Service du registre foncier et du
+12. Police cantonale
+13. Service du registre foncier et du
 commerce
-12. Service de l'action sociale
+14. Service de l'action sociale
+15. Service du développement territorial
 
-1, 2, 3, 4
+c, d, q, r
 
-1, 2, 3, 4, 5
-1, 2, 3, 4
-
-13. Service de l'aménagement du territoire
-
-c, d
-
-14. Secrétariat de la Chancellerie d'Etat
+16. Secrétariat de la Chancellerie d'Etat
 
 t
 
-1, 5
-
-15. Service de l'enseignement de la
-préscolarité et de la scolarité obligatoire
+17. Service de l'enseignement
 
 b, n, q, r, s
 
 1, 2, 3, 4
 
-16. Service de la formation des niveaux
+18. Service de la formation des niveaux
 secondaire II et tertiaire
 
 b, c, d, n, q, r
@@ -339,7 +332,19 @@ b, c, d, n, q, r, s, t
 
 1, 2, 3, 4, 5
 
-17. Service de la population
+20. Service de la santé publique
+
+q, r
+
+1, 3
+
+21. Service des ressources humaines
+
+n, r, s
+
+1, 3
+
+19. Service de la population
 
 5
 
@@ -384,6 +389,14 @@ n, r, s
 
 1, 2, 3, 4, 5
 
+4.
+
+Tribunal des mineurs
+
+c, d, q, r, s
+
+1, 2, 3, 4, 5
+
 3. Entités hors de l'administration
 cantonale jurassienne
 
@@ -394,26 +407,43 @@ le contrôle des habitants
 ne confère pas un accès
 usuel
 
+Attributs cantonaux au
+sens de l'art. 21, lettre b,
+de la loi concernant le
+contrôle des habitants
+
 1.
 
 Caisse de compensation de la RCJU
 
 b, c, d, n, q, r, s
 
+1, 2, 3, 4, 5
+
 2.
 
 Etablissement cantonal d'assurance
 immobilière et de prévention
 
-c, q, r, s
+c, d, q, r, s
 
-Attributs cantonaux au
-sens de l'art. 21, lettre b,
-de la loi concernant le
-contrôle des habitants
+3.
+
+Jura.accueil
+
+c, d, n, q, r, s
+
+2, 4
+
+4.
+
+Services sociaux régionaux de la RCJU
+
+b, c, d, n, q, r, s
+
 1, 2, 3, 4, 5
 
-Ces deux entités ont également accès aux données usuelles au sens de l'art. 25, al. 1, de la loi concernant le
+Ces entités ont également accès aux données usuelles au sens de l'art. 25, al. 1, de la loi concernant le
 contrôle des habitants
 
 Légende
@@ -426,22 +456,33 @@ q. en cas d’arrivée : date, commune ou Etat de provenance;
 r. en cas de départ : date, commune ou Etat de destination;
 s. en cas de déménagement dans la commune : date;
 t. droit de vote et éligibilité aux niveaux fédéral, cantonal et communal.
-2. Selon l'article 21, lettre b, de la loi cantonale concernant le contrôle des habitants :
-1. nom et prénom du père et de la mère, le cas échéant nom de jeune fille de celle-ci;
-2. nom et prénom de l'époux ou du partenaire enregistré;
-3. date du mariage ou de l'enregistrement du partenariat, respectivement date de la fin de ceux-ci;
-4. nom et prénom des enfants;
-5. mesures tutélaires ayant fait l'objet d'une publication officielle.
 
 6
 
 142.111
 
+2. Selon l'article 21, lettre b, de la loi cantonale concernant le contrôle des habitants :
+1.
+2.
+3.
+4.
+5.
+
 1)
 2)
+3)
+
+nom et prénom du père et de la mère, le cas échéant nom de jeune fille de celle-ci;
+nom et prénom de l'époux ou du partenaire enregistré;
+date du mariage ou de l'enregistrement du partenariat, respectivement date de la fin de ceux-ci;
+nom et prénom des enfants;
+curatelle de portée générale, mandat pour cause d'inaptitude en cours ou toute curatelle
+communiquée par l'autorité de protection.
 
 RSJU 142.11
 RS 431.021
+Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 10 décembre 2013, en vigueur depuis le
+1er janvier 2014
 
 7
 
