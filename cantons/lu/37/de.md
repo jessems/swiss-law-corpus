@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54341/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/54343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente
 und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen
-vom 6. Mai 2003* (Stand 1. Januar 2012)
+vom 6. Mai 2003* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -78,14 +78,17 @@ h. Kultuswesen,
 i. Kulturpflege und Kulturförderung,
 j. … 6
 3
-Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
-4
-Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
+
+Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der
+Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
+Gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde der
+Unterabsatz h neu gefasst und der Unterabsatz m aufgehoben.
 5
 Aufgehoben durch Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011
 (G 2011 235).
 6
 Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+4
 
 Nr. 37
 
@@ -220,26 +223,28 @@ Die Departemente der kantonalen Verwaltung werden wie folgt gegliedert:
 a. Bau-, Umwelt- und Wirtschaftsdepartement
 1. Departementssekretariat
 2. Dienststelle Landwirtschaft und Wald
-3. Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation
+3. Dienststelle Raum und Wirtschaft 17
 4. Dienststelle Umwelt und Energie
 5. Dienststelle Verkehr und Infrastruktur; Leitung: Kantonsingenieur oder
 -ingenieurin
-6. … 17, 18
+6. … 18, 19
 b. Bildungs- und Kulturdepartement
 1. Departementssekretariat
 2. Dienststelle Volksschulbildung
 3. Dienststelle Gymnasialbildung
 4. Dienststelle Berufs- und Weiterbildung
-5. Dienststelle Hochschulbildung und Kultur 19
+5. Dienststelle Hochschulbildung und Kultur 20
 
 16
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
 Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567).
 18
-Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst.
+Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
 19
+Gemäss Änderung vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde Unterabsatz a neu gefasst.
+20
 Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235).
 17
 
@@ -248,55 +253,63 @@ Fassung gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 20
 Nr. 37
 
 c. Finanzdepartement
-1. Departementssekretariat 20
+1. Departementssekretariat 21
 2. Dienststelle Finanzen
 3. Dienststelle Personal
 4. Dienststelle Immobilien
 5. Dienststelle Steuern
-6. Dienststelle Informatik 21
-7. … 22, 23
+6. Dienststelle Informatik 22
+7. … 23, 24
 d. Gesundheits- und Sozialdepartement
 1. Departementssekretariat
 2. Dienststelle Gesundheit
-3. Dienststelle Lebensmittelkontrolle und Veterinärwesen
+3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz 25
+3bis Veterinärdienst 26
 4. Dienststelle Soziales und Gesellschaft
-5. Dienststelle Wirtschaft und Arbeit 24
+5. Dienststelle Wirtschaft und Arbeit 27
 e. Justiz- und Sicherheitsdepartement
-1. Departementssekretariat 25
-2. Amt für Gemeinden
-3. … 26
-4. Staatsarchiv; Leitung: Staatsarchivar oder -archivarin
-5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin 27
+1. Departementssekretariat 28
+2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv 29
+3. … 30
+4. … 31
+5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin 32
 6. Amt für Migration
 7. Strassenverkehrsamt
-8. Dienststelle Militär, Zivilschutz und Justizvollzug 28
-9.–11. … 29
-
-20
+8. Dienststelle Militär, Zivilschutz und Justizvollzug 33
+9.–11. … 34
+21
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
-Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
 23
+Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208).
+24
 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007
 (G 2007 33).
-24
-Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 25
-Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
-Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
 26
+Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
+27
+Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+28
 Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
 Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
-27
-Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-28
-Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
-neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 29
+Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+30
+Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
+Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+31
+Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+32
+Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+33
 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
-21
+34
+Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
+neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 22
 
 Nr. 37
@@ -304,16 +317,16 @@ Nr. 37
 7
 
 Dienstaufsicht:
-12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin 30
+12. … 35
 13. Regierungsstatthalter und -statthalterinnen
-14. ... 31
-15. Staatsanwaltschaft 32
+14. ... 36
+15. Staatsanwaltschaft 37
 f.
 
 Staatskanzlei
 administrativ zugeordnet:
 – Finanzkontrolle
-– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 33
+– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 38
 
 IV. Schlussbestimmungen
 §9
@@ -321,7 +334,7 @@ IV. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen vom 14. August 2000 34 wird aufgehoben.
+Gliederung der Departemente in Dienststellen vom 14. August 2000 39 wird aufgehoben.
 
 § 10
 Inkrafttreten
@@ -332,16 +345,15 @@ Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
 
-30
+35
 
-Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
-Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
 Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012
 (G 2011 395).
-32
+37
 Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-33
+38
 Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
-34
+39
 G 2000 280 (SRL Nr. 37)
-31
+36
