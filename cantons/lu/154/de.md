@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "154"
 title: "Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56802/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/56803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10759"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 154
 Verordnung
 über die finanzielle Unterstützung
 von Gemeindeentwicklungsprojekten
-vom 24. September 2002* (Stand 1. Januar 2008)
+vom 24. September 2002* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Ziffer 3 des Dekrets über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten vom 7. Mai 2001 1,
@@ -107,12 +107,11 @@ Regierungsstatthalter zur Vernehmlassung und, sofern es nach § 7 nicht selbst z
 ist, dem Regierungsrat zum Entscheid.
 
 3
-
-Departementsbezeichnung in den §§ 6, 7 und 13 gemäss Änderung des Organisationsgesetzes vom
-17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 Departementsbezeichnung in den §§ 6, 7 und 13 gemäss Änderung des Organisationsgesetzes vom
 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 4
+Departementsbezeichnung in den §§ 6, 7 und 13 gemäss Änderung des Organisationsgesetzes vom
+17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 Nr. 154
 
@@ -223,21 +222,25 @@ Bei Projektabschluss erstellt die Gemeinde einen Bericht an den Kanton über die
 § 13
 
 Verfahren
-Über Gesuche um finanzielle Beiträge entscheidet das Justiz- und Sicherheitsdepartement. Sie sind beim Amt für Gemeinden einzureichen.
-
+Über Gesuche um finanzielle Beiträge entscheidet das Justiz- und Sicherheitsdepartement. Sie sind bei der Dienststelle Gemeinden, Handelsregister und Staatsarchiv 7 einzureichen.
 1
 
 2
+
 Gesuche haben einen Projektbeschrieb, die Projektziele, das Vorgehen, den Zeitplan,
 das Konzept für die Information der Bevölkerung und die voraussichtlichen Projektkosten zu enthalten. Die anrechenbaren Kosten sind besonders zu begründen.
 3
-
 Die Projektleitung Gemeindereform 2000+ beurteilt die Gesuche anhand der Kriterien
 gemäss § 11 und stellt Antrag an das Justiz- Sicherheitsdepartement.
 
 6
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die
+Bezeichnung «Amt für Gemeinden» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv»
+ersetzt.
+
+7
 
 Nr. 154
 
@@ -249,7 +252,7 @@ IV. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden
-vom 28. Juni 2002 7 wird aufgehoben.
+vom 28. Juni 2002 8 wird aufgehoben.
 
 § 15
 
@@ -262,6 +265,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
 
-7
+8
 
 G 2002 181 (SRL Nr. 154)
