@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/181029/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
 
 521.11 Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden
-(Steuerverordnung)
+(Steuerverordnung, StV) 29
 vom 19. Dezember 2000 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281 des Gesetzes vom 22. März 2000 über die
@@ -61,13 +61,13 @@ letztwilligen Verfügung.
 
 § 5
 
-Besteuerung nach dem Aufwand
+Besteuerung nach dem Aufwand 29
 
-1 Die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens richtet sich sinngemäss nach der
-Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer 3 .
-2 Das dem Aufwand entsprechende steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand
-entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den
-Vermögenswerten gemäss Art. 16 Abs. 3 des Steuergesetzes ergibt.
+1 Das dem Aufwand entsprechende steuerbare Einkommen gemäss Art. 16 Abs. 3 Ziff. 1 des Steuergesetzes 2
+
+beträgt mindestens Fr. 400'000.–.
+1 Das dem Aufwand entsprechende steuerbare Vermögen bemisst sich nach Art. 16 Abs. 4 des Steuergesetzes und
+beträgt mindestens Fr. 8'000'000.–.
 
 § 6
 
@@ -203,7 +203,7 @@ Steuerfreie Einkünfte
 1 Hilflosenentschädigungen der AHV, IV und der SUVA sowie Integritätsentschädigungen sind steuerfreie Einkünfte.
 Macht die steuerpflichtige Person jedoch Krankheits- oder Invaliditätskosten geltend, sind von diesen die
 Hilflosenentschädigungen in Abzug zu bringen. 13
-2 Der Sold für Feuerwehrdienst gilt als Sold für Militär- und Schutzdienst.
+2 … 29
 
 § 16
 
@@ -257,9 +257,9 @@ abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 2 … 15
 
 3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der
-
 Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV) 4 ist
 sinngemäss anwendbar.
+
 § 20
 
 5. nebenberufliche Behördentätigkeit
@@ -274,7 +274,6 @@ Korporationsgesetzgebung 14 . 15
 6. unselbständige Nebenerwerbstätigkeit
 
 1 Den Aufwendungen für eine unselbständige Nebenerwerbstätigkeit wird mit einem Pauschalabzug Rechnung
-
 getragen. Die Pauschale richtet sich nach dem Anhang. 19
 2 … 19
 
@@ -331,9 +330,10 @@ begründet sind, deren Rechtsbestand oder Höhe jedoch noch unbestimmt ist;
 2.
 
 für unmittelbar drohende Verlustrisiken, die in den massgeblichen Geschäftsjahren begründet werden.
-2 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet
 
+2 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet
 sind.
+
 § 26
 
 4. Rückstellungen für Forschungs- und Entwicklungsprojekte 25
@@ -416,10 +416,9 @@ Windenergie;
 5.
 
 Biomasse inklusive Holz oder Biogas.
-
 3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug
-nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
 
+nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
 4 … 27
 
 § 31
@@ -503,7 +502,6 @@ Pauschalabzug geltend machen. Der Pauschalabzug richtet sich nach dem Anhang.
 Sozialabzüge
 
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
-
 § 37
 
 Reduzierter Steuersatz für ausgeschüttete Gewinne
@@ -588,7 +586,6 @@ nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstüc
 
 2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so
 können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
-
 3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für
 den Wert eines Grundstückes von Bedeutung sind.
 4 Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann auf die Schatzung von Grundstücken
@@ -612,6 +609,7 @@ angewendet werden.
 b) landwirtschaftliche Grundstücke
 
 1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden
+
 Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
@@ -660,9 +658,9 @@ weniger als 12 Monate umfasst.
 2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die
 Steuerperiode massgeblichen Einkommens herangezogen.
 3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung
+
 heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die
 Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der
-
 Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht,
 können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate
 umgerechnet werden.
@@ -731,12 +729,12 @@ Auf Rückstellungen für Forschungs- und Entwicklungsprojekte findet § 26 sinng
 
 Umstrukturierungen 28
 
-1 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
+2 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
-2 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
+3 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
 im Zeitpunkt der Realisierung noch vorhanden sind.
-3 Verluste aus Geschäftsjahren, für welche das Holdingprivileg beansprucht wurde, können nach dem Übergang zur
+4 Verluste aus Geschäftsjahren, für welche das Holdingprivileg beansprucht wurde, können nach dem Übergang zur
 ordentlichen Besteuerung nicht zur Verrechnung gebracht werden.
 
 § 55
@@ -744,6 +742,7 @@ ordentlichen Besteuerung nicht zur Verrechnung gebracht werden.
 Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen
 
 In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 23–
+
 25 und 27 sinngemäss Anwendung.
 § 56
 
@@ -807,31 +806,15 @@ Schweiz einen Wohnsitz begründet.
 Steuertarife
 1. Arten
 
-1 Für den Steuerabzug an der Quelle bestehen folgende unterschiedliche Tarife:
+1 Für den Steuerabzug an der Quelle gelten die Tarifcodes gemäss Art. 1 Abs. 1 der Verordnung über die
+Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung) 30 sinngemäss. 29
+2 Die Steuersätze innerhalb der Tarifcodes werden im Anhang festgesetzt. 29
+3 Der Steuersatz von Personen mit dem Tarifcode D beträgt pauschal 10 Prozent, einschliesslich des Anteils an der
 
-1.
-
-alleinverdienende alleinstehende Personen (Tarif A);
-
-2.
-
-alleinverdienende verheiratete Personen sowie alleinverdienende alleinstehende Personen mit Unterhaltsleistungen
-gegenüber Kindern (Tarif B);
-
-3.
-
-doppelverdienende verheiratete Personen (Tarif C);
-
-4.
-
-steuerpflichtige Personen mit Nebenerwerb (Tarif D).
-2 Die Steuersätze gemäss Abs. 1 Ziff. 1–3 werden im Anhang festgesetzt.
-
-3 Der Steuersatz gemäss Abs. 1 Ziff. 4 beträgt pauschal 10 Prozent, einschliesslich des Anteils an der direkten
-Bundessteuer.
+direkten Bundessteuer. 29
 4 Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
-
 Verrechnung der steuerbaren Leistung massgebend.
+
 § 60
 
 2. berücksichtigte Auslagen und Abzüge
@@ -893,8 +876,11 @@ Abrechnungsperiode
 
 Bezugsprovision
 
-Die Bezugsprovision beträgt 4 Prozent. Sie kann von der Schuldnerin oder vom Schuldner der steuerbaren Leistung bei
-der Einzahlung direkt abgezogen werden.
+1 Die Bezugsprovision beträgt 4 Prozent. Sie kann von der Schuldnerin oder vom Schuldner der steuerbaren Leistung
+bei der Einzahlung direkt abgezogen werden.
+2 Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner
+
+der steuerbaren Leistung die Verfahrenspflichten verletzt. 29
 § 65a
 
 Meldepflicht der Arbeitgeberinnen und Arbeitgeber 23
@@ -1153,6 +1139,13 @@ nicht berücksichtigt.
 2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1'000.– nicht
 berücksichtigt.
 
+§ 80a
+
+Meldepflicht der Arbeitgeberinnen und Arbeitgeber 29
+
+Die Bescheinigungs- und Meldepflichten von Arbeitgeberinnen und Arbeitgebern, die ihren Angestellten
+Mitarbeiterbeteiligungen einräumen, richten sich sinngemäss nach der Verordnung über die Bescheinigungspflichten bei
+Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung) 31
 D.
 § 81
 
@@ -1188,8 +1181,8 @@ für juristische Personen: 1. September der betreffenden Steuerperiode.
 1.
 
 am Tag, an dem die steuerpflichtige Person, welche die Schweiz dauernd verlassen will, Anstalten zur Ausreise
-
 trifft;
+
 2.
 
 mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
@@ -1478,3 +1471,15 @@ Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2011, A 2011, 1659, in K
 28
 
 Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2012, A 2012, 1916; in Kraft seit 1. Januar 2013
+
+29
+
+Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2013, A 2014, 18; in Kraft seit 1. Januar 2014
+
+30
+
+SR 642.118.2
+
+31
+
+SR 642.115.325.1
