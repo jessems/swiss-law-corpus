@@ -4,8 +4,8 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Verordnung des EDI vom 23. November 2005 über Trink-, Quell- und Mineralwasser"
 lang: "de"
-version: "2013-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.102
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 sowie 27 Absatz 3
@@ -61,13 +61,15 @@ Anforderungen
 1 Trinkwasser muss in mikrobiologischer, chemischer und physikalischer Hinsicht
 
 genusstauglich sein.
-2 Genusstauglich ist Trinkwasser, wenn es an der Stelle, an der es zum Gebrauch zur
+2 Genusstauglich ist Trinkwasser, wenn es an der Stelle, an der es dem Verbraucher
 
-Verfügung steht:
-
+abgegeben wird:2
 AS 2005 5929
 1
 SR 817.02
+2
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
 
 1
 
@@ -75,15 +77,11 @@ SR 817.02
 
 Lebensmittel und Gebrauchsgegenstände
 
+die in der Hygienverordnung des EDI vom 23. November 20053 für Trinkwasser festgelegten hygienischen und mikrobiologischen Anforderungen erfüllt;
+
 a.
 
-die in der Hygienverordnung des EDI vom 23. November 20052 für Trinkwasser festgelegten hygienischen und mikrobiologischen Anforderungen
-erfüllt;
-
-b.
-
-die in der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19953 für Trinkwasser festgesetzten Toleranz- und Grenzwerte nicht überschreitet; und
-
+b.4 die in der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19955 für Trinkwasser festgesetzten Kriterien erfüllt; und
 c.
 
 bezüglich Geschmack, Geruch und Aussehen einwandfrei ist.
@@ -100,55 +98,69 @@ Hinweise auf Quellorte oder Quellnamen sowie Bildzeichen, Abbildungen
 oder Bezeichnungen, die Anlass zu Verwechslungen mit einem natürlichen
 Mineralwasser oder Quellwasser geben könnten;
 
-b.
-
-gesundheitsbezogene Anpreisungen.
-
-Art. 5
+b.6 gesundheitsbezogene Anpreisungen.
+Art. 57
 
 Information
 
-Wer über eine Wasserversorgungsanlage Trinkwasser an Konsumentinnen und
-Konsumenten abgibt, hat diese jährlich mindestens einmal umfassend über die
-Qualität des Trinkwassers zu informieren.
+Wer über eine Wasserversorgungsanlage Trinkwasser abgibt, hat mindestens einmal
+jährlich umfassend über die Qualität des Trinkwassers zu informieren.
 Art. 6
 
-Anlagen, Mittel und Verfahren für Trinkwasser
+Anlagen, Mittel, Verfahren und Analysen für Trinkwasser8
 
 1 Eine Wasserversorgungsanlage ist eine Anlage zur Fassung oder Aufbereitung,
 
-zum Transport, zur Speicherung oder Verteilung von Trinkwasser, das an Dritte
-abgegeben wird.
+zum Transport, zur Speicherung oder Verteilung von Trinkwasser.9
 2 Wer
 
 eine Wasserversorgungsanlage erstellen oder ändern will, muss dies der
 zuständigen kantonalen Vollzugsbehörde vorgängig melden.
 
-3 Anlagen, Apparate und Einrichtungen zur Wasserversorgung müssen nach den
-
-anerkannten Regeln der Technik eingerichtet, betrieben, erweitert oder abgeändert
-werden. Die Inhaberin oder der Inhaber ist verpflichtet, sie durch entsprechend
-ausgebildete Personen regelmässig überwachen und unterhalten zu lassen.
-4 Anlagen, Apparate, Einrichtungen und Verfahren zur Aufbereitung von Trinkwas-
-
-ser dürfen nur benutzt werden, wenn das damit behandelte Trinkwasser jederzeit den
-Anforderungen von Artikel 3 entspricht.
-5 Verfahren
-
-zur Aufbereitung und Desinfektion von Trinkwasser bedürfen der
-Bewilligung durch das Bundesamt für Gesundheit (BAG).
-
-2
 3
+4
+5
+6
+7
+8
+9
 
 2
 
 SR 817.024.1
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
 SR 817.021.23
+Siehe jedoch Anhang 8 der V des EDI vom 23. Nov. 2005 über die Kennzeichnung und
+Anpreisung von Lebensmitteln (SR 817.022.21).
 
-Trink-, Quell- und Mineralwasser
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+
+Trink-, Quell- und Mineralwasser. V des EDI
 
 817.022.102
+
+3 Anlagen, Apparate und Einrichtungen zur Wasserversorgung müssen nach den
+
+anerkannten Regeln der Technik eingerichtet, betrieben, erweitert oder abgeändert
+werden. Die Inhaberin oder der Inhaber ist verpflichtet, sie durch entsprechend
+ausgebildete Personen regelmässig überwachen und unterhalten zu lassen. Sie oder
+er führt in bestimmten Abständen eine Gefahrenanalyse der Wasserressourcen
+durch, unter Berücksichtigung der Anforderungen an die Grundwasserschutzzonen
+gemäss dem Gewässerschutzgesetz vom 24. Januar 199110.11
+4 Anlagen, Apparate, Einrichtungen und Verfahren zur Aufbereitung von Trinkwas-
+
+ser dürfen nur benutzt werden, wenn das damit behandelte Trinkwasser jederzeit den
+Anforderungen von Artikel 3 entspricht.
+5 Verfahren zur Aufbereitung und Desinfektion von Trinkwasser bedürfen der Be-
+
+willigung durch das Bundesamt für Lebensmittelsicherheit und Veterinärwesen
+(BLV)12.
 
 3. Abschnitt: Quellwasser
 Art. 7
@@ -177,10 +189,29 @@ Kennzeichnung
 2 Zusätzlich
 
 zu den Angaben nach Artikel 2 der Verordnung des EDI vom
-23. November 20054 über die Kennzeichnung und Anpreisung von Lebensmitteln
+23. November 200513 über die Kennzeichnung und Anpreisung von Lebensmitteln
 (LKV) müssen der Quellname und der Quellort angegeben werden. Artikel 15
 Absätze 3 und 5–7 gilt auch für Quellwasser. Die Sachbezeichnung «Quellwasser
 mit Kohlensäure versetzt» ist erlaubt, wenn dem Quellwasser Kohlendioxid zugegeben wurde.
+
+10
+11
+12
+13
+
+SR 814.20
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Ausdruck gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 817.022.21
+
+3
+
+817.022.102
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Für Quellwasser dürfen keine Angaben oder Aufmachungen verwendet werden,
 
 die zur Verwechslung mit natürlichem Mineralwasser führen. Dies gilt auch für
@@ -199,22 +230,18 @@ Behältnisse abgefüllt als Lebensmittel an Konsumentinnen und Konsumenten abgeg
 2 Natürliches Mineralwasser, das für einen anderen Gebrauch bestimmt ist, fällt
 nicht unter diese Bestimmungen.
 
-4
-
-SR 817.022.21
-
-3
-
-817.022.102
 Art. 11
-
-Lebensmittel und Gebrauchsgegenstände
 
 Definition
 
-Natürliches Mineralwasser ist mikrobiologisch einwandfreies Wasser, das aus einer
-oder mehreren natürlichen Quellen oder aus künstlich erschlossenen unterirdischen
-Wasservorkommen besonders sorgfältig gewonnen wird.
+1 Natürliches
+
+Mineralwasser ist mikrobiologisch einwandfreies Wasser, das aus
+einer oder mehreren natürlichen Quellen oder aus künstlich erschlossenen unterirdischen Wasservorkommen besonders sorgfältig gewonnen wird.
+
+2 Eine Quelle entspricht einem spezifischen, hydrogeologisch charakterisierbaren
+
+Grundwasservorkommen.14
 Art. 12
 
 Anforderungen
@@ -245,7 +272,19 @@ während mindestens eines Jahres durchgeführt werden.
 
 zuständigen kantonalen Vollzugsbehörden sind über das Ergebnis dieser
 Untersuchung zu informieren. Es sind die Unterlagen nach dem Anhang einzureichen.
+
+14
+
+4
+
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+
+Trink-, Quell- und Mineralwasser. V des EDI
+
 Art. 13
+
+817.022.102
 
 Zugelassene Behandlungen und Reinheitsanforderungen
 
@@ -254,13 +293,8 @@ Zugelassene Behandlungen und Reinheitsanforderungen
 Zusatz versehen werden.
 2 Abweichend von Absatz 1 sind erlaubt:
 
-a.
-
-das Dekantieren und Filtrieren, eventuell nach Belüftung mit hygienisch
-einwandfreier Luft, zum Entfernen oder Vermindern von unerwünschten
-Bestandteilen, sofern das natürliche Mineralwasser durch diese Behandlung
-in seinen wesentlichen Bestandteilen keine Veränderung erfährt;
-
+a.15 das Dekantieren und Filtrieren, eventuell nach Belüftung mit hygienisch einwandfreier oder mit Ozon angereicherter Luft, zum Entfernen oder Vermindern von unerwünschten Bestandteilen, sofern das natürliche Mineralwasser
+durch diese Behandlung in seinen wesentlichen Bestandteilen keine Veränderung erfährt;
 b.
 
 die vollständige oder teilweise Entfernung des Kohlendioxids durch ausschliesslich physikalische Verfahren;
@@ -269,6 +303,7 @@ c.
 
 die Zugabe von Kohlendioxid;
 
+cbis.16 die Behandlung mit aktiviertem Aluminumoxid zur Entfernung von Fluorid oder zur Senkung des Fluoridgehalts;
 d.
 
 andere Behandlungen, wenn diese:
@@ -277,17 +312,9 @@ andere Behandlungen, wenn diese:
 nicht verändern, und
 3. nicht der hygienischen Verbesserung eines an der Quelle nicht einwandfreien natürlichen Mineralwassers dienen.
 
-3 Natürliches Mineralwasser muss bei der Abgabe an Konsumentinnen und Konsu-
-
-menten mindestens die für Trinkwasser geltenden Reinheitsanforderungen erfüllen.
-
-4
-
-Trink-, Quell- und Mineralwasser
+3 …17
 
 Art. 14
-
-817.022.102
 
 Sachbezeichnung
 
@@ -295,6 +322,11 @@ Sachbezeichnung
 
 unter normalen Druck- und Temperaturverhältnissen Kohlendioxid frei, so lautet die
 Sachbezeichnung:
+
+15
+16
+17
+
 a.
 
 «natürliches kohlensäurehaltiges Mineralwasser», wenn das Wasser denselben Gehalt an Quellkohlensäure wie am Quellaustritt besitzt; Kohlendioxid,
@@ -310,6 +342,18 @@ nach der Abfüllung höher ist als beim Quellaustritt;
 c.
 
 «natürliches Mineralwasser mit Kohlensäure versetzt», wenn dem Mineralwasser Kohlendioxid zugegeben wurde, das nicht aus dem gleichen Quellvorkommen stammt.
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Aufgehoben durch Ziff. I der V des EDI vom 25. Nov. 2013, mit Wirkung seit
+1. Jan. 2014 (AS 2013 4915).
+
+5
+
+817.022.102
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Bei einer Behandlung nach Artikel 13 Absatz 2 Buchstabe b ist die Sachbezeich-
 
@@ -319,8 +363,7 @@ nung durch den Hinweis «Kohlensäure ganz entzogen» beziehungsweise «Kohlens�
 ergänzt werden:
 a.
 
-«mit geringem Gehalt an Mineralien», wenn der als fester Rückstand
-berechnete Mineralsalzgehalt nicht mehr als 500 mg/l beträgt;
+«mit geringem Gehalt an Mineralien», wenn der als fester Rückstand berechnete Mineralsalzgehalt nicht mehr als 500 mg/l beträgt;
 
 b.
 
@@ -345,8 +388,7 @@ f.
 
 g.
 
-«eisenhaltig», wenn der Gehalt an zweiwertigem Eisen mehr als 1 mg/l
-beträgt;
+«eisenhaltig», wenn der Gehalt an zweiwertigem Eisen mehr als 1 mg/l beträgt;
 
 h.
 
@@ -371,13 +413,6 @@ Kohlendioxid mehr als 250 mg/l beträgt;
 
 m. «mit viel Kohlensäure», wenn der Gehalt an Kohlendioxid mehr als
 6500 mg/l beträgt;
-
-5
-
-817.022.102
-
-Lebensmittel und Gebrauchsgegenstände
-
 n.
 
 «mit wenig Kohlensäure», wenn der Gehalt an Kohlendioxid nicht mehr als
@@ -391,10 +426,14 @@ Art. 15
 
 Übrige Kennzeichnung
 
-1 Auf den Behältnissen ist zusätzlich zu den Angaben nach Artikel 2 LKV5 der Ort
+1 Auf den Behältnissen ist zusätzlich zu den Angaben nach Artikel 2 LKV18 der Ort
 
 des Quellaustritts anzugeben.
 2 Das Verzeichnis der Zutaten ist zu ersetzen durch:
+
+18
+
+6
 
 a.
 
@@ -405,6 +444,12 @@ b.
 
 den Vermerk «Zusammensetzung entsprechend den Ergebnissen der amtlich
 anerkannten Analyse vom … (Tag der Analyse)».
+
+SR 817.022.21
+
+Trink-, Quell- und Mineralwasser. V des EDI
+
+817.022.102
 
 3 Wird ein natürliches Mineralwasser nach Artikel 13 Absatz 2 Buchstabe a belüftet
 
@@ -426,6 +471,17 @@ auch für die Werbung.
 7 Die Bestimmungen der LKV über die Nährwertkennzeichnung finden keine An-
 
 wendung.
+8 Die
+
+Kennzeichnung von Wasser, das einer Behandlung zur Fluoridentfernung
+unterzogen wurde, umfasst in Nähe der Analyseangaben den Hinweis: «Dieses
+Wasser wurde einem zugelassenen Adsorptionsverfahren unterzogen» oder «teilweise entfluoridiert».19
+
+9 Die Kennzeichnung von Wasser, das einer Behandlung mit ozonangereicherter
+
+Luft unterzogen wurde, umfasst in Nähe der Analyseangaben den Hinweis: «Dieses
+Wasser wurde einem zugelassenen Oxidationsverfahren mit ozonangereicherter Luft
+unterzogen» oder «ozonbehandeltes Wasser».20
 Art. 16
 
 Besondere Anpreisungen
@@ -443,22 +499,26 @@ Erschliessung und Abfüllung
 1 Wer gewerbliche Anlagen zur Fassung, Weiterleitung, Speicherung oder Behand-
 
 lung von natürlichem Mineralwasser erstellen oder ändern will, muss dies vorgängig
-der zuständigen kantonalen Vollzugsbehörde melden. Diese informiert das BAG,
+der zuständigen kantonalen Vollzugsbehörde melden. Diese informiert das BLV,
 wenn die Meldung eine Neufassung oder eine Behandlung betrifft.
-5
-
-6
-
-SR 817.022.21
-
-Trink-, Quell- und Mineralwasser
-
-817.022.102
-
 2 Natürliches Mineralwasser muss so gefasst und zum Abfüllort geleitet werden,
 
 dass die chemischen und mikrobiologischen Eigenschaften, die das Wasser am
 Quellaustritt besitzt, weitgehend erhalten bleiben. Insbesondere muss die Quelle am
+19
+20
+
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
+
+7
+
+817.022.102
+
+Lebensmittel und Gebrauchsgegenstände
+
 Quellaustritt gegen Verunreinigung geschützt sein. Fassungen, Rohrleitungen und
 Reservoirs müssen aus einem für das natürliche Mineralwasser geeigneten Material
 bestehen und so beschaffen sein, dass jede chemische, physikalisch-chemische und
@@ -505,17 +565,17 @@ zudem den mikrobiologischen Eigenschaften von natürlichem Mineralwasser entspre
 Magnesiumsalze der Kohlensäure, der Salzsäure oder der Schwefelsäure, jedoch
 nicht als Hydrogensulfate, zugegeben werden. Die Zugabe von Kohlendioxid ist
 gestattet.
-
-7
-
-817.022.102
-
-Lebensmittel und Gebrauchsgegenstände
-
 4 Die Sachbezeichnung lautet «künstliches Mineralwasser». Beide Worte müssen in
 
 gleich grossen Buchstaben und gleicher Farbe unmittelbar nebeneinander auf der
 Packung angebracht werden.
+
+8
+
+Trink-, Quell- und Mineralwasser. V des EDI
+
+817.022.102
+
 5 Ein künstliches Mineralwasser, das mindestens 600 mg pro Liter Natriumhydro-
 
 gencarbonat enthält, kann als «Sodawasser» bezeichnet werden.
@@ -567,15 +627,15 @@ Pulver zur Herstellung von kohlensaurem Wasser
 Kaliumhydrogencarbonat und Zitronen- oder Weinsäure, das nach vorschriftsgemässer Auflösung in Trinkwasser ein kohlensaures Wasser ergibt.
 2 Artikel 4 gilt sinngemäss.
 
-8
-
-Trink-, Quell- und Mineralwasser
+9
 
 817.022.102
 
+Lebensmittel und Gebrauchsgegenstände
+
 7. Abschnitt: Anpassung des Anhangs
 Art. 24
-Das BAG passt den Anhang dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz
+Das BLV passt den Anhang dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz
 an.
 
 8. Abschnitt: Schlussbestimmungen
@@ -583,23 +643,37 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Februar 19866 über die Anerkennung von natürlichen
+Die Verordnung vom 12. Februar 198621 über die Anerkennung von natürlichen
 Mineralwässern wird aufgehoben.
+Art. 25a22
+
+Übergangsbestimmungen zur Änderung vom 25. November 2013
+
+1 Trink-, Quell- und natürliches oder künstliches Mineralwasser sowie kohlensaures
+
+Wasser, die der Änderung vom 25. November 2013 dieser Verordnung nicht entsprechen, dürfen noch bis 31. Dezember 2015 nach bisherigem Recht eingeführt,
+hergestellt und gekennzeichnet werden.
+2 Sie dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an
+
+Konsumentinnen und Konsumenten abgegeben werden.
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-6
+21
+22
+
+10
 
 [AS 1986 443, 1995 3464]
-
-9
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4915).
 
 817.022.102
 
-Lebensmittel und Gebrauchsgegenstände
+Trink-, Quell- und Mineralwasser. V des EDI
 
 Anhang
 (Art. 12 Abs. 3)
@@ -639,9 +713,6 @@ wird eine Quelle durch eine Pumpe erschlossen, so ist die maximale Ergiebigkeit 
 Die Unterlagen über die physikalische, chemische und physikalisch-chemische
 Untersuchung des fraglichen natürlichen Mineralwassers müssen Auskunft geben
 über:
-
-10
-
 a.
 
 den Verlauf der Temperatur des Wassers beim Quellaustritt oder des Förderstromes während mindestens einem Jahr, wenn möglich mit Dauerüberwachung und automatischer Registrierung;
@@ -657,16 +728,17 @@ Hydrogenkarbonat, Sulfat;
 
 d.
 
-den Gehalt an Nebenbestandteilen, soweit sie von Bedeutung sind, wie
-Kalium, Mangan, Eisen, Kieselsäure (H2SiO3), Fluorid, Jodid, Nitrat;
+den Gehalt an Nebenbestandteilen, soweit sie von Bedeutung sind, wie Kalium, Mangan, Eisen, Kieselsäure (H2SiO3), Fluorid, Jodid, Nitrat;
 
 e.
 
 den Gehalt an gelösten Gasen: Sauerstoff, Kohlendioxid, Schwefelwasserstoff;
 
-Trink-, Quell- und Mineralwasser
+11
 
 817.022.102
+
+Lebensmittel und Gebrauchsgegenstände
 
 f.
 
@@ -675,7 +747,7 @@ den Kaliumpermanganat-Verbrauch oder den DOC; den Gehalt an Ammonium, Nitrit, Ph
 
 g.
 
-die Gesamtradioaktivität (α- und β-Aktivität) beim Quellaustritt und wenn
+die Gesamtradioaktivität (- und -Aktivität) beim Quellaustritt und wenn
 nötig nach 10 Tagen Lagerung des Wassers in Bq/l sowie die Isotopen Tritium und Sauerstoff18O.
 
 3. Unterlagen über die mikrobiologischen Untersuchungen
@@ -683,10 +755,4 @@ Die Unterlagen über die mikrobiologischen Untersuchungen müssen auch Proben
 enthalten, die während und am Ende einer längeren Regenperiode und während der
 Schneeschmelze entnommen wurden.
 
-11
-
-817.022.102
-
 12
-
-Lebensmittel und Gebrauchsgegenstände

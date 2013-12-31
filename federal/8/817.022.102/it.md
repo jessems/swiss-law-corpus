@@ -4,8 +4,8 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'acqua potabile, l'acqua sorgiva e l'acqua minerale"
 lang: "it"
-version: "2013-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e l’acqua minerale
 
 817.022.102
 
-del 23 novembre 2005 (Stato 27 agosto 2013)
+del 23 novembre 2005 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 nonché 27 capoverso 3
@@ -69,22 +69,17 @@ RS 817.02
 
 817.022.102
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-2 È atta al consumo l’acqua potabile che, nel luogo in cui è a disposizione per essere
+2 È atta al consumo lʼacqua potabile che, nel luogo in cui è consegnata ai consumatori:2
 
-utilizzata:
 a.
 
 soddisfa i requisiti igienici e microbiologici per l’acqua potabile stabiliti
-nell’ordinanza del DFI del 23 novembre 20052 sui requisiti igienici;
+nell’ordinanza del DFI del 23 novembre 20053 sui requisiti igienici;
 
-b.
-
-non supera i valori limite e di tolleranza per l’acqua potabile stabiliti
-nell’ordinanza del 26 giugno 19953 sulle sostanze estranee e sui componenti;
-e
-
+b.4 soddisfa i requisiti per lʼacqua potabile stabiliti nellʼordinanza del 26 giugno
+19955 sulle sostanze estranee e sui componenti; e
 c.
 
 è ineccepibile dal punto di vista del gusto, dell’odore e dell’aspetto.
@@ -99,51 +94,67 @@ a.
 allusioni a luoghi o nomi di sorgenti nonché disegni, raffigurazioni o designazioni che possano dare adito a confusioni con un’acqua minerale naturale
 o con un’acqua sorgiva;
 
-b.
-
-allusioni pubblicitarie concernenti la salute.
-
-Art. 5
+b.6 allusioni pubblicitarie concernenti la salute.
+Art. 57
 
 Informazioni
 
-Chi consegna ai consumatori acqua potabile attraverso un acquedotto, è tenuto a
-informarli almeno una volta all’anno in modo circostanziato sulla qualità dell’acqua
-potabile.
+Chiunque distribuisce acqua potabile attraverso un impianto per lʼapprovvigionamento dellʼacqua è tenuto a fornire almeno una volta allʼanno informazioni circostanziate sulla qualità di questʼacqua.
 Art. 6
 
-Impianti, mezzi e procedimenti per acqua potabile
+Impianti, mezzi, procedimenti e analisi dellʼacqua potabile8
 
-1 Un impianto di acquedotto è un impianto di captazione, trattamento, adduzione,
-
-accumulazione o distribuzione di acqua potabile, che è fornita a terzi.
+1 Un impianto per lʼapprovvigionamento dellʼacqua è un impianto di captazione,
+trattamento, adduzione, accumulazione o distribuzione di acqua potabile.9
 2 Chi intende costruire o modificare un impianto di acquedotto lo deve preventiva-
 
 mente notificare alla competente autorità esecutiva cantonale.
-3 Gli impianti, gli apparecchi e le installazioni per l’approvvigionamento dell’acqua
+3 Gli impianti, gli apparecchi e le installazioni per lʼapprovvigionamento dellʼacqua
 
 devono essere costruiti, ampliati o modificati secondo le regole riconosciute della
 tecnica. Il proprietario è obbligato a farli regolarmente sorvegliare e sottoporre a
-manutenzione da parte di persone appositamente istruite.
+manutenzione da parte di persone appositamente istruite. Questʼultimo effettua
+periodicamente unʼanalisi dei pericoli per le risorse idriche, tenendo conto delle
+2
+3
+4
+5
+6
+7
+8
+9
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+RS 817.024.1
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+RS 817.021.23
+Vedi nondimeno l’all. 8 dell’O del DFI del 23 nov. 2005 sulla caratterizzazione e la
+pubblicità delle derrate alimentari (RS 817.022.21).
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+
+Acqua potabile, acqua sorgiva e acqua minerale. O del DFI
+
+817.022.102
+
+esigenze legate alle zone di protezione delle acque sotterranee definite nella legge
+federale del 24 gennaio 199110 sulla protezione delle acque.11
 4 Gli impianti, gli apparecchi, le installazioni e i procedimenti per la preparazione
 
 dell’acqua potabile possono essere utilizzati soltanto se l’acqua potabile con essi
 trattata soddisfa sempre i requisiti di cui all’articolo 3.
 5 I procedimenti per la preparazione e la disinfezione dell’acqua potabile necessitano
 
-di un’autorizzazione dell’Ufficio federale della sanità pubblica (UFSP).
-
-2
-3
-
-2
-
-RS 817.024.1
-RS 817.021.23
-
-Acqua potabile, acqua sorgiva e acqua minerale
-
-817.022.102
+di un’autorizzazione dell’Ufficio federale della sicurezza alimentare e di veterinaria
+(USAV) 12.
 
 Sezione 3: Acqua sorgiva
 Art. 7
@@ -174,7 +185,7 @@ Caratterizzazione
 2A
 
 complemento delle indicazioni secondo l’articolo 2 dell’ordinanza del
-23 novembre 20054 sulla caratterizzazione e la pubblicità delle derrate alimentari
+23 novembre 200513 sulla caratterizzazione e la pubblicità delle derrate alimentari
 (OCDerr) devono figurare il nome della sorgente e il luogo in cui scaturisce.
 L’articolo 15 capoversi 3 e 5–7 è applicabile anche all’acqua sorgiva. La denominazione specifica «acqua sorgiva con aggiunta di anidride carbonica» è ammessa se
 all’acqua sorgiva è stata aggiunta anidride carbonica.
@@ -182,6 +193,25 @@ all’acqua sorgiva è stata aggiunta anidride carbonica.
 
 a confusioni con un’acqua minerale naturale. Ciò vale anche per immagini, nomi di
 fantasia, ragioni sociali e materiale pubblicitario. Sono vietate in particolare la
+
+10
+11
+12
+13
+
+RS 814.20
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Nuova espressione giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen.
+2014 (RU 2013 4915). Di detta mod. è tenuto conto in tutto il presente testo.
+RS 817.022.21
+
+3
+
+817.022.102
+
+Derrate alimentari e oggetti d’uso
+
 denominazione «acqua minerale» o denominazioni simili contenenti il termine
 «minerale».
 
@@ -196,22 +226,17 @@ condizionata in recipienti, è consegnata ai consumatori come derrata alimentare
 2 L’acqua minerale naturale destinata a un altro uso non cade sotto queste disposi-
 
 zioni.
-
-4
-
-RS 817.022.21
-
-3
-
-817.022.102
 Art. 11
-
-Derrate alimentari e oggetti d'uso
 
 Definizione
 
-L’acqua minerale naturale è un’acqua, ineccepibile dal punto di vista microbiologico, proveniente da una o più sorgenti naturali oppure captata artificialmente da
+1 L’acqua minerale naturale è un’acqua, ineccepibile dal punto di vista microbiolo-
+
+gico, proveniente da una o più sorgenti naturali oppure captata artificialmente da
 falde freatiche con modalità particolarmente accurate.
+2 Una sorgente è unʼacqua sotterranea specifica, definibile da un punto di vista
+
+idrogeologico.14
 Art. 12
 
 Requisiti
@@ -221,7 +246,7 @@ Requisiti
 per la natura e la quantità dei componenti minerali, per la sua purezza originale,
 nonché per la composizione e la temperatura, che devono rimanere costanti nei limiti
 delle oscillazioni naturali. Ciò deve essere stabilito con procedimenti scientifici
-riconosciuti, secondo i criteri seguenti:5
+riconosciuti, secondo i criteri seguenti:15
 a.
 
 geologici ed idrogeologici;
@@ -249,14 +274,25 @@ Trattamenti ammessi e requisiti di purezza
 minerale naturale non deve essere sottoposta a trattamenti e neppure
 modificata con additivi.
 
+14
+15
+
+4
+
+Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Correzione del 27 ago. 2013 (RU 2013 2731)
+
+Acqua potabile, acqua sorgiva e acqua minerale. O del DFI
+
+817.022.102
+
 2 In deroga al capoverso 1 sono permessi:
 
-a.
-
-la decantazione e la filtrazione, eventualmente dopo arieggiamento con aria
-igienicamente ineccepibile, per allontanare o ridurre componenti indesiderate, nella misura in cui l’acqua minerale naturale non sia modificata nelle sue
-componenti essenziali;
-
+a.16 la decantazione e la filtrazione, eventualmente dopo arieggiamento con aria
+igienicamente ineccepibile o con aria arricchita di ozono, per eliminare o
+ridurre componenti indesiderate, nella misura in cui questo trattamento non
+modifichi le componenti essenziali dellʼacqua minerale naturale;
 b.
 
 l’eliminazione totale o parziale dell’anidride carbonica con procedimenti esclusivamente fisici;
@@ -265,6 +301,7 @@ c.
 
 l’aggiunta di anidride carbonica;
 
+cbis.17 il trattamento con allumina attivata per eliminare o ridurre i fluoruri;
 d.
 
 altri trattamenti, che:
@@ -272,20 +309,9 @@ altri trattamenti, che:
 2. che non modificano l’acqua minerale nei suoi componenti essenziali, e
 3. non servono al miglioramento igienico di un’acqua minerale non ineccepibile alla sorgente.
 
-3 Al momento della consegna ai consumatori l’acqua minerale naturale deve soddi-
-
-sfare almeno i requisiti di purezza valevoli per l’acqua potabile.
-5
-
-4
-
-Correzione del 27 ago. 2013 (RU 2013 2731)
-
-Acqua potabile, acqua sorgiva e acqua minerale
+3 ...18
 
 Art. 14
-
-817.022.102
 
 Denominazione specifica
 
@@ -315,6 +341,23 @@ ne specifica deve essere completata con la menzione «totalmente sgasata» oppur
 3 Secondo la composizione, la denominazione specifica può essere completata dalle
 
 indicazioni seguenti:
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Introdotta dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Abrogato dal n. I dell’O del DFI del 25 nov. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4915).
+
+5
+
+817.022.102
+
+Derrate alimentari e oggetti d’uso
+
 a.
 
 «debolmente mineralizzata» se il tenore di sali minerali, calcolato come residuo fisso, non supera 500 mg/l;
@@ -367,13 +410,6 @@ a 250 mg/l;
 
 m. «con molta anidride carbonica» se il tenore di anidride carbonica è superiore
 a 6500 mg/l;
-
-5
-
-817.022.102
-
-Derrate alimentari e oggetti d'uso
-
 n.
 
 «con poca anidride carbonica» se il tenore di anidride carbonica non è superiore a 4000 mg/l;
@@ -386,9 +422,9 @@ Art. 15
 
 Ulteriore caratterizzazione
 
-1 Sui recipienti, a complemento delle indicazioni secondo l’articolo 2 OCDerr6, deve
+1 Sui recipienti, a complemento delle indicazioni secondo l’articolo 2 OCDerr19,
 
-figurare il luogo in cui scaturisce la sorgente.
+deve figurare il luogo in cui scaturisce la sorgente.
 2 L’elenco degli ingredienti deve essere sostituito da:
 
 a.
@@ -406,6 +442,16 @@ lettera a oppure trattata secondo dell’articolo 13 capoverso 2 lettera d, si d
 
 diverse sorgenti, che si differenzia nella mineralizzazione totale oppure nel tipo di
 mineralizzazione, deve essere aggiunto il nome della sorgente.
+19
+
+6
+
+RS 817.022.21
+
+Acqua potabile, acqua sorgiva e acqua minerale. O del DFI
+
+817.022.102
+
 5 L’acqua minerale della stessa sorgente non può essere messa in commercio con
 
 diversi marchi o nomi di fantasia.
@@ -417,6 +463,16 @@ fantasia. Ciò vale anche per la pubblicità.
 7 Le disposizioni dell’OCDerr sulla caratterizzazione del valore nutritivo non sono
 
 applicabili.
+8 La caratterizzazione dellʼacqua che è stata sottoposta ad un trattamento di elimina-
+
+zione dei fluoruri contiene, accanto alla dichiarazione relativa alla composizione
+chimica, la menzione «acqua sottoposta a una tecnica di adsorbimento autorizzata» o
+«acqua parzialmente defluorizzata».20
+9 La caratterizzazione dellʼacqua che è stata sottoposta ad un trattamento con aria
+
+arricchita di ozono contiene, accanto alla dichiarazione relativa alla composizione
+chimica, la menzione «acqua sottoposta a una tecnica di ossidazione autorizzata
+allʼaria arricchita di ozono» o «acqua trattata con ozono».21
 Art. 16
 
 Menzioni di proprietà particolari
@@ -436,17 +492,6 @@ Captazione e riempimento
 zione o trattamento di acqua minerale naturale, deve annunciarlo preventivamente
 alla competente autorità esecutiva cantonale. Quest’ultima informa l’UFSP, quando
 si tratta di una nuova captazione o di un nuovo trattamento.
-
-6
-
-6
-
-RS 817.022.21
-
-Acqua potabile, acqua sorgiva e acqua minerale
-
-817.022.102
-
 2 La captazione di un’acqua minerale naturale e la sua adduzione al luogo di riem-
 
 pimento devono avvenire in modo che le proprietà chimiche e microbiologiche
@@ -457,6 +502,21 @@ naturale e tali da impedire ogni modificazione chimica, fisico-chimica e microbi
 3 L’acqua minerale naturale può essere trasportata dalla sorgente al luogo di riempi-
 
 mento unicamente mediante condotte. Non è permesso il trasporto in autocisterne.
+
+20
+21
+
+Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
+
+7
+
+817.022.102
+
+Derrate alimentari e oggetti d’uso
+
 4 I recipienti dell’acqua minerale naturale devono essere muniti di una chiusura che
 
 impedisca una falsificazione o un inquinamento.
@@ -498,13 +558,6 @@ non come idrogensolfati. È permessa l’aggiunta di anidride carbonica.
 
 figurare sull’imballaggio in caratteri di uguale grandezza e colore, immediatamente
 uno accanto all’altra.
-
-7
-
-817.022.102
-
-Derrate alimentari e oggetti d'uso
-
 5 Un’acqua minerale artificiale che contiene almeno 600 mg/l di idrogencarbonato di
 
 sodio può essere designata come «acqua di soda».
@@ -514,7 +567,13 @@ superiore a 2 g/l, accanto alla denominazione specifica deve figurare una menzio
 come «contiene anidride carbonica».
 7 L’articolo 4 è applicabile per analogia.
 
+8
+
+Acqua potabile, acqua sorgiva e acqua minerale. O del DFI
+
 Art. 21
+
+817.022.102
 
 Polvere per la preparazione di acque minerali artificiali
 
@@ -558,35 +617,49 @@ L’UFSP adegua regolarmente l’allegato della presente ordinanza allo stato at
 della scienza e della tecnica, nonché al diritto dei più importanti partner commerciali
 della Svizzera.
 
-8
-
-Acqua potabile, acqua sorgiva e acqua minerale
+9
 
 817.022.102
+
+Derrate alimentari e oggetti d’uso
 
 Sezione 8: Disposizioni finali
 Art. 25
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 febbraio 19867 sul riconoscimento delle acque minerali naturali è
-abrogata.
+L’ordinanza del 12 febbraio 198622 sul riconoscimento delle acque minerali naturali
+è abrogata.
+Art. 25a23
+
+Disposizioni transitorie della modifica del 25 novembre 2013
+
+1 Le acque potabili, le acque sorgive, le acque minerali naturali, le acque minerali
+
+artificiali e le acque gasate non conformi alle disposizioni della modifica del
+25 novembre 2013 della presente ordinanza possono essere importate, fabbricate e
+caratterizzate secondo il diritto anteriore fino al 31 dicembre 2015.
+2 Esse possono essere consegnate ai consumatori secondo il diritto anteriore fino a
+esaurimento delle scorte.
+
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-7
+22
+23
+
+10
 
 [RU 1986 443, 1995 3464]
+Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4915).
 
-9
+Acqua potabile, acqua sorgiva e acqua minerale. O del DFI
 
 817.022.102
-
-Derrate alimentari e oggetti d'uso
-
 Allegato
 (art. 12 cpv. 3)
 
@@ -624,9 +697,6 @@ durante almeno un anno, se possibile sotto costante sorveglianza e con registraz
 2. Documentazione delle analisi fisiche e chimiche
 I documenti che recano i risultati delle analisi fisiche, chimiche e fisico-chimiche
 dell’acqua minerale naturale in questione, devono fornire informazioni relative a:
-
-10
-
 a.
 
 il decorso della temperatura dell’acqua alla sorgente oppure allo sbocco del
@@ -651,9 +721,11 @@ e.
 
 il contenuto in gas disciolti: ossigeno, anidride carbonica, idrogeno solforato;
 
-Acqua potabile, acqua sorgiva e acqua minerale
+11
 
 817.022.102
+
+Derrate alimentari e oggetti d’uso
 
 f.
 
@@ -670,10 +742,4 @@ La documentazione sugli esami microbiologici deve includere anche campioni
 prelevati durante ed alla fine di un periodo di piogge prolungato e durante la fusione
 delle nevi.
 
-11
-
-817.022.102
-
 12
-
-Derrate alimentari e oggetti d'uso
