@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/451"
 title: "Ordinanza del 5 luglio 2006 concernente gli emolumenti nel campo della radioprotezione (OERaP)"
 short: "OERaP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/451/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-451-20070101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/451/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-451-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gli emolumenti nel campo della radioprotezione
 814.56
 
 (OERaP)
-del 5 luglio 2006 (Stato 25 luglio 2006)
+del 5 luglio 2006 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 42 della legge del 22 marzo 19911 sulla radioprotezione (LRaP),
@@ -116,7 +116,8 @@ L’ordinanza del 24 marzo 19995 concernente gli emolumenti nel campo della radi
 2
 
 RS 172.041.1
-RS 172.311
+[RS 1997 167, 2009 6137 n. II 2]. Vedi ora l’O del 25 nov. 1998 sull’organizzazione del
+Governo e dell’Amministrazione (RS 172.010.1).
 [RU 1999 1395]
 
 Emolumenti nel campo della radioprotezione
@@ -141,14 +142,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 Protezione dell'equilibrio ecologico
 
-Allegato
+Allegato6
 (art. 6 cpv. 1)
 
 Emolumenti
 1
 
 Ammissione di impianti e sorgenti radioattive
-(art. 128–131 dell’O del 22 giu. 19946 sulla radioprotezione, ORaP)
+(art. 128–131 dell’O del 22 giu. 19947 sulla radioprotezione, ORaP)
 1.1
 
 Tassa di cancelleria per ogni decisione d’ammissione
@@ -166,76 +167,34 @@ supplementari sono fatturati separatamente
 200.–
 
 1.3
-2
-
-3
-
-4
-
-4
 
 Le spese amministrative e il tempo supplementare
 impiegato sono fatturati separatamente, all’ora
 
-Autorizzazione per esami fisiologici e farmacologici
-(art. 28 ORaP)
-2.1
+2
 
-Tassa di cancelleria per ogni autorizzazione rilasciata
+Abrogato
 
-125.–
+3
 
-2.2
-
-Trattamento di una domanda d’autorizzazione per
-esami fisiologici o farmacologici con sorgenti
-radioattive non sigillate o sigillate secondo l’art. 28
-ORaP
-
-900.–
-
-Ammissione di radiofarmaci
-(art. 29–32 ORaP)
+Ammissione di radiofarmaci (art. 30–32 ORaP)
 3.1
 3.2
 
+4
+
 Tassa di cancelleria per ogni decisione di ammissione
-Trattamento di una domanda per l’ammissione di
-radiofarmaci secondo l’art. 30 ORaP
 
 100.–
-
-3.3
-
-Trattamento di una domanda per un test di radiofarmaci
-secondo l’art. 29 ORaP
-
-900.–
 
 Misure
 4.1
 Misure gamma e misure in scintillatori liquidi
-4.2
-
-6
-
-Fr.
-
-RS 814.501
-
-Le spese amministrative e il tempo supplementare
-impiegato sono fatturati separatamente, all’ora
-
-125.–
 
 200.–
 
-Emolumenti nel campo della radioprotezione
-
-814.56
-Fr.
-
-5
+Le spese amministrative e il tempo supplementare
+impiegato sono fatturati separatamente, all’ora
 
 Licenze per la manipolazione di radiazioni ionizzanti secondo l’art. 28
 della LRaP
@@ -248,13 +207,37 @@ Tasse di elaborazione per licenze d’esercizio e di
 manipolazione
 5.2.1
 
-5.2.2
+6
+7
+
+4
+
+125.–
+
+Trattamento di una domanda per l’ammissione di
+radiofarmaci secondo l’art. 30 ORaP
+
+4.2
+5
+
+Fr.
 
 Impianti generatori di radiazioni ionizzanti
 a. Impianti medici a raggi X ad uso diagnostico
 Impianti di radiografia (incl. la radiofotografia)
 Impianti di radioscopia
 Impianti di radiografia e radioscopia
+
+660.–
+725.–
+880.–
+
+Aggiornato dal n. 4 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in
+vigore dal 1° gen. 2014 (RU 2013 3407).
+RS 814.501
+
+Emolumenti nel campo della radioprotezione
+
 Tomografi computerizzati
 Densitometri ossei
 Impianti dentistici fino a 70 kV
@@ -269,6 +252,8 @@ Impianti a raggi x senza protezione totale
 Acceleratori di particelle
 d. Commercio di impianti di uso medico,
 installazione e manutenzione di tali impianti
+5.2.2
+
 Sorgenti radioattive
 a. Sorgenti radioattive sigillate e unità
 irradianti
@@ -281,35 +266,6 @@ cui all’allegato 3 colonna 10 ORaP
 Sorgenti radioattive sigillate la cui attività è
 uguale o inferiore a 100 000 volte il limite di
 licenza di cui all’allegato 3 colonna 10 ORaP
-
-660.–
-725.–
-880.–
-975.–
-350.–
-200.–
-550.–
-850.–
-1850.–
-2200.–
-475.–
-975.–
-1750.–
-4900.–
-
-1975.–
-1700.–
-1150.–
-600.–
-
-5
-
-814.56
-
-Protezione dell'equilibrio ecologico
-
-Fr.
-
 b. Altre installazioni e altri impianti
 Area di lavoro di tipo C (art. 69 cpv. 3 lett. a
 ORaP)
@@ -326,12 +282,25 @@ di elettroni/apparecchio a raggi x
 di elettroni/apparecchio a raggi x
 Commercio (senza deposito nell’azienda)
 Licenza di importazione/esportazione separata
-5.3
 
-5.4
+814.56
+975.–
+350.–
+200.–
+550.–
+850.–
+1850.–
+2200.–
+475.–
+975.–
+1750.–
+4900.–
 
-6
-
+1975.–
+1700.–
+1150.–
+600.–
+1150.–
 1325.–
 1925.–
 1550.–
@@ -339,6 +308,18 @@ Licenza di importazione/esportazione separata
 1150.–
 700.–
 100.–
+
+5
+
+814.56
+
+Protezione dell'equilibrio ecologico
+
+5.3
+
+5.4
+
+6
 
 Rinnovo o cessione di licenza d’esercizio / di manipolazione
 dopo la scadenza della durata di validità (art. 126 cpv. 2 ORaP)
@@ -361,19 +342,32 @@ Scorie condizionate
 Scorie non condizionate
 (volume effettivo delle scorie)
 a. Sorgenti radioattive sigillate
-Radiazioni β/γ
+Radiazioni /
 per sorgente Q2 10-4 A2<Q2≤10-3 A2
 per sorgente Q3 10-3 A2<Q3≤10-1 A2
 per sorgente Q4 10-1 A2<Q4
-Radiazioni α
+Radiazioni 
 per sorgente QA2 10-3 A2<Q2≤10-1 A2
 per sorgente QA3 10-1 A2<QA3
+b. Altre scorie non condizionate
 
-6.1.3
+6.2
+
+6.1.3 Minimo per le piccole quantità
+Stoccaggio definitivo
+6.2.1 Scorie condizionate
+6.2.2 Scorie non condizionate
+a. Sorgenti radioattive sigillate
+Radiazioni /
+per sorgente Q2 10-4 A2<Q2≤10-3 A2
+per sorgente Q3 10-3 A2<Q3≤10-1 A2
+per sorgente Q4 10-1 A2<Q4
+Radiazioni 
+per sorgente QA2 10-3 A2<Q2≤10-1 A2
+per sorgente QA3 10-1 A2<QA3
+b. Altre scorie non condizionate
 
 6
-
-1150.–
 
 al m3 12 000.–
 
@@ -381,51 +375,25 @@ al m3 12 000.–
 4 640.–
 in base al tempo
 impiegato
-
-b. Altre scorie non condizionate
-
 1 570.–
 in base al tempo
 impiegato
 al m3 78 000.–
-
-Minimo per le piccole quantità
-
 100.–
+al m3 25 000.–
 
-814.56
+500.–
+500.–
+in base al tempo
+impiegato
+500.–
+in base al tempo
+impiegato
+al m3 25 000.–
 
 Emolumenti nel campo della radioprotezione
 
-6.2
-
-Stoccaggio definitivo
-6.2.1 Scorie condizionate
-6.2.2 Scorie non condizionate
-a. Sorgenti radioattive sigillate
-Radiazioni β/γ
-per sorgente Q2 10-4 A2<Q2≤10-3 A2
-per sorgente Q3 10-3 A2<Q3≤10-1 A2
-per sorgente Q4 10-1 A2<Q4
-Radiazioni α
-per sorgente QA2 10-3 A2<Q2≤10-1 A2
-per sorgente QA3 10-1 A2<QA3
-b. Altre scorie non condizionate
-
 7
-
-Fr.
-
-al m3 25 000.–
-
-500.–
-500.–
-in base al tempo
-impiegato
-500.–
-in base al tempo
-impiegato
-al m3 25 000.–
 
 Riconoscimento di servizi di dosimetria individuale (art. 45–47 ORaP)
 Tassa di cancelleria per ogni decisione
@@ -433,6 +401,8 @@ Tassa di cancelleria per ogni decisione
 8
 
 9
+
+814.56
 
 125.–
 
@@ -472,16 +442,7 @@ Confederazione;
 – i veicoli;
 – il materiale.
 I costi non inclusi sono fatturati separatamente.
-
-7
-
-814.56
-
 10
-
-8
-
-Protezione dell'equilibrio ecologico
 
 Esame di tecnica radiologica e radioprotezione e di tecnica radiologica per
 chiropratici e odontopratici ammessi ad esercitare la professione dai
@@ -494,3 +455,11 @@ Tassa d’iscrizione
 Tassa d’esame
 
 650.–
+
+7
+
+814.56
+
+8
+
+Protezione dell'equilibrio ecologico

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/451"
 title: "Verordnung vom 5. Juli 2006 über die Gebühren im Strahlenschutz (GStSV)"
 short: "GStSV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/451/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-451-20070101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/451/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-451-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.56
 
 (GStSV)
-vom 5. Juli 2006 (Stand am 25. Juli 2006)
+vom 5. Juli 2006 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 19911 (StSG),
@@ -128,21 +128,21 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 2
 
 SR 172.041.1
-SR 172.311
+[AS 1997 1670. AS 2009 6137 Ziff. II 2]. Siehe heute die Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (SR 172.010.1).
 [AS 1999 1395]
 
 814.56
 
 Gebühren im Strahlenschutz
 
-Anhang
+Anhang6
 (Art. 6 Abs. 1)
 
 Gebühren
 1
 
 Zulassung von Anlagen und radioaktiven Strahlenquellen
-(Art. 128–131 Strahlenschutzverordnung vom 22. Juni 19946, StSV)
+(Art. 128–131 Strahlenschutzverordnung vom 22. Juni 19947, StSV)
 1.1
 
 Schreibgebühr pro erteilte Zulassungsverfügung
@@ -159,37 +159,22 @@ werden separat verrechnet
 200.–
 
 1.3
-2
-
-3
-
-4
-
-6
-
-Franken
 
 Administrative Kosten und zusätzlicher Aufwand je
 Stunde werden separat verrechnet
 
-Bewilligung physiologischer und pharmakologischer
-Untersuchungen (Art. 28 StSV)
-2.1
+2
 
-Schreibgebühr pro erteilte Bewilligung
+...
 
-125.–
+3
 
-2.2
+Zulassung von Radiopharmazeutika (Art. 30–32 StSV)
 
-Behandlung eines Gesuches für die Bewilligung einer
-physiologischen oder pharmakologischen Untersuchung
-mit radioaktiven Strahlenquellen in offener oder
-geschlossener Form gemäss Art. 28 StSV
+4
 
-900.–
+5
 
-Zulassung von Radiopharmazeutika (Art. 29–32 StSV)
 3.1
 
 Schreibgebühr pro erteilte Zulassungsverfügung
@@ -198,17 +183,10 @@ Schreibgebühr pro erteilte Zulassungsverfügung
 
 3.2
 
-Behandlung eines Gesuches für die Zulassung von
-Radiopharmazeutika gemäss Art. 30 StSV
+Behandlung eines Gesuchs für die Zulassung
+von Radiopharmazeutika gemäss Art. 30 StSV
 
 100.–
-
-3.3
-
-Behandlung eines Gesuches für die klinische Erprobung
-von Radiopharmazeutika gemäss Art. 29 StSV
-
-900.–
 
 Messungen
 4.1
@@ -220,19 +198,9 @@ Gamma-Messung und Messungen im Flüssigkeitsszintillator
 Administrative Kosten und zusätzlicher Aufwand je
 Stunde werden separat verrechnet
 
+7
+
 200.–
-
-SR 814.501
-
-3
-
-814.56
-
-Schutz des ökologischen Gleichgewichts
-
-Franken
-
-5
 
 Bewilligungen für den Umgang mit ionisierender Strahlung
 gemäss Art. 28 StSG
@@ -246,15 +214,32 @@ je Bewilligung
 Bearbeitungsgebühr für Betriebs-/Umgangsbewilligungen
 5.2.1
 
-5.2.2
+6
 
-4
+Franken
 
 Anlagen zur Erzeugung ionisierender Strahlung
 a. Medizinische Röntgendiagnostik
 Anlage für Aufnahmen (einschl. Schirmbild)
 Anlage für Durchleuchtung
 Anlage für Aufnahmen und Durchleuchtung
+
+125.–
+
+660.–
+725.–
+880.–
+
+Bereinigt gemäss Anhang 6 Ziff. 4 der V vom 20. Sept. 2013 über klinische Versuche, in
+Kraft seit 1. Jan. 2014 (AS 2013 3407).
+SR 814.501
+
+3
+
+814.56
+
+Schutz des ökologischen Gleichgewichts
+
 Computertomograph
 Knochendensitometer
 Zahnärztliche Anlage bis 70 kV
@@ -269,6 +254,12 @@ Röntgenanlage ohne Vollschutz
 Beschleuniger
 d. Handel mit medizinischen Anlagen,
 Installation und Wartung solcher Anlagen
+5.2.2
+
+5.3
+
+4
+
 Radioaktive Strahlenquellen
 a. Geschlossene Strahlenquellen und
 Bestrahlungseinheiten
@@ -281,35 +272,6 @@ Spalte 10 StSV übersteigt
 Geschlossene Strahlenquellen, deren Aktivität
 den 100 000-fachen Wert nach Anhang 3
 Spalte 10 StSV oder weniger beträgt
-
-125.–
-
-660.–
-725.–
-880.–
-975.–
-350.–
-200.–
-550.–
-850.–
-1850.–
-2200.–
-475.–
-975.–
-1750.–
-4900.–
-
-1975.–
-1700.–
-1150.–
-600.–
-
-814.56
-
-Gebühren im Strahlenschutz
-
-Franken
-
 b. Andere Einrichtungen und Anlagen
 Arbeitsbereich des Typs C (Art. 69 Abs. 3
 Bst a. StSV)
@@ -326,8 +288,28 @@ Röhren/Röntgengerät
 Handel (ohne Lagerung im Betrieb)
 Separate Ein-/Ausfuhrbewilligung
 
-6
+Erneuerung/Übertragung bestehender Betriebs-/Umgangsbewilligungen nach Ablauf der Gültigkeitsdauer
+(Art. 126 Abs. 2 StSV).
 
+Franken
+
+975.–
+350.–
+200.–
+550.–
+
+850.–
+1850.–
+2200.–
+475.–
+975.–
+1750.–
+4900.–
+
+1975.–
+1700.–
+1150.–
+600.–
 1150.–
 1325.–
 1925.–
@@ -337,20 +319,21 @@ Separate Ein-/Ausfuhrbewilligung
 700.–
 100.–
 
-5.3
+814.56
 
-Erneuerung/Übertragung bestehender Betriebs-/Umgangsbewilligungen nach Ablauf der Gültigkeitsdauer
-(Art. 126 Abs. 2 StSV).
+Gebühren im Strahlenschutz
+
+Franken
+
 Die Bearbeitungsgebühr je Bewilligungsart beträgt
 50 Prozent der Ansätze nach Ziffer 5.2
-
 5.4
+
+6
 
 Anpassung von Bewilligungen auf Grund eingetretener
 Veränderungen während der Gültigkeitsdauer.
 Einheitliche Bearbeitungsgebühr:
-
-100.–
 
 Konditionierung, Zwischenlagerung und Beseitigung
 ablieferungspflichtiger radioaktiver Abfälle (Art. 87 und 87a StSV)
@@ -360,21 +343,36 @@ Konditionierung und Zwischenlagerung
 6.1.1
 6.1.2
 
-6.1.3
+6.2
+
+7
 
 konditionierte Abfälle
 nicht konditionierte Abfälle
 (effektives Abfallvolumen)
 a. Geschlossene Strahlenquellen
-β/γ- Strahler
+/- Strahler
 pro Quelle Q2 10-4 A2<Q2≤10-3 A2
 pro Quelle Q3 10-3 A2<Q3≤10-1 A2
 pro Quelle Q4 10-1 A2<Q4
-α-Strahler
+-Strahler
 pro Quelle QA2 10-3 A2<Q2≤10-1 A2
 pro Quelle QA3 10-1 A2<QA3
 b. Übrige nicht konditionierte Abfälle
-Minimum bei Kleinmengen
+
+6.1.3 Minimum bei Kleinmengen
+Endlagerung
+6.2.1 konditionierte Abfälle
+6.2.2 nicht konditionierte Abfälle
+a. Geschlossene Strahlenquellen
+/- Strahler
+pro Quelle Q2 10-4 A2<Q2≤10-3 A2
+pro Quelle Q3 10-3 A2<Q3≤10-1 A2
+pro Quelle Q4 10-1 A2<Q4
+-Strahler
+pro Quelle QA2 10-3 A2<Q2≤10-1 A2
+pro Quelle QA3 10-1 A2<QA3
+b. Übrige nicht konditionierte Abfälle
 
 pro m3 12 000.–
 
@@ -385,32 +383,6 @@ nach Aufwand
 nach Aufwand
 pro m3 78 000.–
 100.–
-
-5
-
-814.56
-
-Schutz des ökologischen Gleichgewichts
-
-6.2
-
-7
-
-Endlagerung
-6.2.1 konditionierte Abfälle
-6.2.2 nicht konditionierte Abfälle
-a. Geschlossene Strahlenquellen
-β/γ- Strahler
-pro Quelle Q2 10-4 A2<Q2≤10-3 A2
-pro Quelle Q3 10-3 A2<Q3≤10-1 A2
-pro Quelle Q4 10-1 A2<Q4
-α-Strahler
-pro Quelle QA2 10-3 A2<Q2≤10-1 A2
-pro Quelle QA3 10-1 A2<QA3
-b. Übrige nicht konditionierte Abfälle
-
-Franken
-
 pro m3 25 000.–
 
 500.–
@@ -425,7 +397,7 @@ Schreibgebühr je Verfügung
 
 8
 
-9
+100.–
 
 125.–
 
@@ -443,8 +415,19 @@ einer Ausbildung
 
 500.–
 
+5
+
+814.56
+
+9
+
+Schutz des ökologischen Gleichgewichts
+
 Vom BAG durchgeführte Strahlenschutzkurse für die medizinische
 Anwendung radioaktiver Stoffe (Art. 11–15 StSV)
+
+Franken
+
 Anmeldegebühr
 (wird nicht zurückerstattet)
 
