@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2012-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20121016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20121016-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 8. August 2012)
+vom 21. Mai 2008 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1441,9 +1441,6 @@ SR 211.432.1
 Art. 26 Abs. 1
 Bst. b und c, 98,
 101 ff.
-SR 431.01 Art. 10
-SR 431.841
-Art. 1 ff.
 
 ARE
 swisstopo
@@ -1477,19 +1474,12 @@ B
 
 8
 
-BFS
-
-B
-
 Luftfahrtdaten
 
 Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung,
 Eigentümer, Eigentumsform, Erwerbsdatum
 Grundbuch: übrige Daten
 gemäss eGRISDM
-
-Eidg. Gebäude- und
-Wohnungsregister
 
 25
 
@@ -1505,13 +1495,9 @@ Zugangsberechtigungsstufe
 
 Katalog der Geobasisdaten des Bundesrechts
 
-X
-
-9
-
 Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss
-Fassung gemäss Ziff. II 2 der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683 4169).
+Fassung gemäss Ziff. II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169) und Art. 30
+Ziff. 2 der V vom 23. Okt. 2013 über Informationssysteme im Bereich der Landwirtschaft, in Kraft seit 1. Jan. 2014 (AS 2013 4009).
 
 19
 
@@ -1528,8 +1514,12 @@ Download-Dienst
 
 Identifikator
 
-Betriebs- und Unternehmensregister
+Eidg. Gebäude- und
+Wohnungsregister
 
+SR 431.01 Art. 10
+SR 431.841
+Art. 1 ff.
 SR 431.01 Art. 10
 SR 431.903
 Art. 1 ff.
@@ -1541,6 +1531,14 @@ SR 431.012.1
 Anhang
 SR 431.012.1
 Anhang
+
+BFS
+
+B
+
+X
+
+9
 
 BFS
 
@@ -1641,9 +1639,6 @@ Art. 1 ff.
 SR 451 Art. 18a
 SR 451.33
 Art. 1 ff.
-SR 451 Art. 18a
-SR 451.34
-Art. 1 ff.
 
 BAFU
 
@@ -1669,14 +1664,7 @@ X
 
 21
 
-BAFU
-
-A
-
-X
-
-22
-
+Betriebs- und Unternehmensregister
 Eidg. Betriebszählungen
 Arealstatistik der Schweiz
 Strassenverkehrszählung
@@ -1703,9 +1691,6 @@ nationaler Bedeutung
 Bundesinventar der
 Flachmoore von nationaler
 Bedeutung
-Bundesinventar der
-Amphibienlaichgebiete
-von nationaler Bedeutung
 
 20
 
@@ -1734,35 +1719,22 @@ Download-Dienst
 
 Identifikator
 
-Übrige Biotope von
-regionaler und lokaler
-Bedeutung
 Bundesinventar der
-Moorlandschaften von
-besonderer Schönheit und
-nationaler Bedeutung
-Bundesinventar der
-schützenswerten Ortsbilder der Schweiz (ISOS)
-Kantonales Inventar der
-Auengebiete von
-nationaler, regionaler und
-lokaler Bedeutung
-Kantonales Inventar der
-Hoch- und Übergangsmoore von nationaler,
-regionaler und lokaler
-Bedeutung
-Kantonales Inventar der
-Flachmoore von nationaler, regionaler und lokaler
-Bedeutung
-Kantonales Inventar der
 Amphibienlaichgebiete
-von nationaler, regionaler
-und lokaler Bedeutung
-Schweizerischer
-Nationalpark
-Sachplan Militär
+von nationaler Bedeutung
 
+SR 451 Art. 18a
+SR 451.34
+Art. 1 ff.
 SR 451 Art. 18b
+
+BAFU
+
+A
+
+X
+
+22
 
 Kantone
 [BAFU]
@@ -1863,12 +1835,6 @@ SR 510.626
 Art. 2 ff.
 SR 510.620
 Art. 4 ff.
-SR 510.62
-Art. 22 ff.
-SR 510.626
-Art. 2 ff.
-SR 510.620
-Art. 4 ff.
 
 VBS
 [ARE]
@@ -1879,13 +1845,47 @@ X
 
 32
 
+A
+
+X
+
+33
+
+Übrige Biotope von
+regionaler und lokaler
+Bedeutung
+Bundesinventar der
+Moorlandschaften von
+besonderer Schönheit und
+nationaler Bedeutung
+Bundesinventar der
+schützenswerten Ortsbilder der Schweiz (ISOS)
+Kantonales Inventar der
+Auengebiete von
+nationaler, regionaler und
+lokaler Bedeutung
+Kantonales Inventar der
+Hoch- und Übergangsmoore von nationaler,
+regionaler und lokaler
+Bedeutung
+Kantonales Inventar der
+Flachmoore von nationaler, regionaler und lokaler
+Bedeutung
+Kantonales Inventar der
+Amphibienlaichgebiete
+von nationaler, regionaler
+und lokaler Bedeutung
+Schweizerischer
+Nationalpark
+Sachplan Militär
+
 Geodätische
 Bezugssysteme
 (Landesvermessung)
 
-Geodätische Bezugsrahmen (Fixpunkt- und
-Permanentnetzdaten
-Landesvermessung)
+swisstopo
+
+X
 
 ÖREB Kataster
 
@@ -1900,26 +1900,6 @@ Zugangsberechtigungsstufe
 Geoinformationsverordnung
 
 25
-
-swisstopo
-
-X
-
-A
-
-X
-
-33
-
-swisstopo
-
-X
-
-A
-
-X
-
-34
 
 21
 
@@ -1936,9 +1916,16 @@ Download-Dienst
 
 Identifikator
 
-Orthofotos
-(Landesvermessung)
+Geodätische Bezugsrahmen (Fixpunkt- und
+Permanentnetzdaten
+Landesvermessung)
 
+SR 510.62
+Art. 22 ff.
+SR 510.626
+Art. 2 ff.
+SR 510.620
+Art. 4 ff.
 SR 510.62
 Art. 22 ff.
 SR 510.626 Art. 7
@@ -1974,10 +1961,16 @@ SR 510.62
 Art. 22 ff.
 SR 510.626
 Art. 23
-SR 510.62
-Art. 22 ff.
-SR 510.626
-Art. 23
+
+swisstopo
+
+X
+
+A
+
+X
+
+34
 
 swisstopo
 
@@ -2055,6 +2048,8 @@ X
 
 42
 
+Orthofotos
+(Landesvermessung)
 Luftbilder
 (Landesvermessung)
 Satellitenbilder
@@ -2074,8 +2069,6 @@ Landeskartenwerk
 Atlas der Schweiz
 
 Hydrologischer Atlas
-
-Geologisches Kartenwerk
 
 22
 
@@ -2105,72 +2098,25 @@ A
 
 44
 
-swisstopo
-
-A
-
-X
-
-46
-
 510.620
 
-Geoinformationsverordnung
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
-swisstopo
-
-A
-
-47
-
-swisstopo
-
-A
-
-48
-
-A
-
-49
-
-A
-
-50
-
-Geotechnisches
-Kartenwerk
-
-Historische Karten
-
-Landesgeologie
-(Grundlagendaten)
-
-Plan für das Grundbuch
-(amtliche Vermessung)
-
-Basisplan-AV-CH
-(amtliche Vermessung)
-
-Fixpunkte LFP1, HFP1
-(Landesvermessung)
-
-Fixpunkte LFP2, HFP2,
-LFP3, HFP3
-(amtliche Vermessung)
-Bodenbedeckung
-(amtliche Vermessung)
-
-Einzelobjekte
-(amtliche Vermessung)
-
-swisstopo
-
-X
-
-swisstopo
+Download-Dienst
 
 Identifikator
 
+Geologisches Kartenwerk
+
+SR 510.62
+Art. 22 ff.
+SR 510.626
+Art. 23
 SR 510.62
 Art. 22 ff.
 SR 510.626
@@ -2209,24 +2155,66 @@ SR 510.62
 Art. 29 ff.
 SR 211.432.2
 Art. 6
-SR 510.62
-Art. 29 ff.
-SR 211.432.2
-Art. 6
 
-Download-Dienst
+swisstopo
+
+A
+
+X
+
+46
+
+swisstopo
+
+A
+
+47
+
+swisstopo
+
+A
+
+48
+
+A
+
+49
+
+A
+
+50
 
 Geophysikalisches
 Kartenwerk
 
-Zugangsberechtigungsstufe
+Geotechnisches
+Kartenwerk
 
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
+Historische Karten
+
+Landesgeologie
+(Grundlagendaten)
+
+Plan für das Grundbuch
+(amtliche Vermessung)
+
+Basisplan-AV-CH
+(amtliche Vermessung)
+
+Fixpunkte LFP1, HFP1
+(Landesvermessung)
+
+Fixpunkte LFP2, HFP2,
+LFP3, HFP3
+(amtliche Vermessung)
+Bodenbedeckung
+(amtliche Vermessung)
+
+swisstopo
+
+X
+
+swisstopo
 
 ÖREB Kataster
 
@@ -2235,6 +2223,10 @@ Rechtsgrundlage
 Georeferenzdaten
 
 Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
 
 Kantone
 [V+D]
@@ -2290,17 +2282,6 @@ X
 
 55
 
-Kantone
-[V+D]
-
-X
-
-A
-
-X
-
-56
-
 23
 
 510.620
@@ -2316,7 +2297,7 @@ Download-Dienst
 
 Identifikator
 
-Höhen
+Einzelobjekte
 (amtliche Vermessung)
 
 SR 510.62
@@ -2351,8 +2332,23 @@ SR 510.62
 Art. 29 ff.
 SR 211.432.2
 Art. 6
+SR 510.62
+Art. 29 ff.
+SR 211.432.2
+Art. 6
 SR 746.1 Art. 1
 SR 520.31 Art. 3
+
+Kantone
+[V+D]
+
+X
+
+A
+
+X
+
+56
 
 Kantone
 [V+D]
@@ -2457,6 +2453,9 @@ Kantone
 C
 
 66
+
+Höhen
+(amtliche Vermessung)
 
 Nomenklatur
 (amtliche Vermessung)
@@ -3470,7 +3469,8 @@ Register Ursprungsbezeichnungen (GUB) und
 geografische Angaben
 (GGA)
 Rebbaukataster
-Hang- und Steillagen
+
+Hanglagen
 
 30
 
@@ -3528,10 +3528,13 @@ Kantone
 
 A
 
-SR 910.1 Art. 61
+SR 910.1 Art. 61,
+178 Abs. 5
 SR 916.140 Art. 4
+SR 910.1
+Art. 178 Abs. 5
 SR 910.13
-Art. 36, 38, 39
+Art. 43, 45
 
 Kantone
 [BAFU]
@@ -3655,20 +3658,13 @@ Landwirtschaftliche
 Kulturflächen
 
 SR 910.1
-Art. 70
+Art. 178 Abs. 5
 SR 910.13
-Art. 7 Abs. 3 und
-5, 37, 40 Abs. 3,
-Anhang 1.2
-SR 910.14
-Art. 3, 4,
-Anhang 1 und 2
-SR 910.17
-SR 910.91
-Art. 6, 13, 14,
-16, 24
-SR 910.133
-Art. 3, 5, 9, 14
+Art. 38, 45, 55,
+56, 58–60, 63, 64,
+113, Anhang 1–4
+SR 910.91 Art. 6,
+9, 13, 14, 16, 24
 SR 916.20
 Art. 41
 SR 916.401
@@ -3709,24 +3705,13 @@ X
 
 Kantone
 [BLW]
-BVET
+BLV27
 
 A
 
 X
 
 154
-
-A
-
-155
-
-Kantone
-[BAFU]
-
-A
-
-156
 
 Gebietsüberwachung
 Schadorganismen
@@ -3748,12 +3733,7 @@ Schweizerisches Landesforstinventar
 Langfristige WaldÖkosystemforschung und
 Sanasilva-Inventur
 
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-Kantone
-[BAFU]
+27
 
 ÖREB Kataster
 
@@ -3766,6 +3746,23 @@ Bezeichnung
 Zugangsberechtigungsstufe
 
 Geoinformationsverordnung
+
+Kantone
+[BAFU]
+Kantone
+[BAFU]
+Kantone
+[BAFU]
+Kantone
+[BAFU]
+
+A
+
+155
+
+A
+
+156
 
 X
 
@@ -3818,6 +3815,9 @@ WSL
 B
 
 165
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
 
 31
 
@@ -4293,9 +4293,9 @@ Anhang 2
 
 Änderungen bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…27
+…28
 
-27
+28
 
 Die Änderungen können unter AS 2008 2809 konsultiert werden.
 
