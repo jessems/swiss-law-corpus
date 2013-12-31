@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.15"
 title: "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/75520/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/75521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15045"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.159.15
 Steuerverordnung Nr. 15: Bemessung
 des Mietwertes der eigenen Wohnung
-Vom 28. Januar 1986 (Stand 1. Januar 2012)
+Vom 28. Januar 1986 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Solothurn
 Der Regierungsrat des Kantons Solothurn gestützt auf §§ 28 Absatz 3,
@@ -65,24 +65,24 @@ GS 90, 384
 c)*
 
 Gruppe III: Grenchen (nur Staad), Lommiswil, Oberdorf, Riedholz,
-Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen, Lüterkofen-Ichertswil (ausser Ichertswil), Nennigkofen; Aeschi (ausser Burgäschi), Deitingen, Etziken, Kriegstetten,
-Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz,
-Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken,
-Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf,
-Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
+Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil (ausser
+Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser
+Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen,
+Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
 Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu,
-Haag, Oberes Moos und Känelmoos); Aetingen (ausser Brittern),
-Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüterkofen-Ichertswil
-(nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil), Messen (ausser Balm, Brunnenthal und Oberramsern), Mühledorf, Schnottwil;
+Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg und Mühledorf), Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil),
+Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil;
 Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf (ohne Höngen),
-Matzendorf, Mümliswil- Ramiswil (ausser Ramiswil), Welschenrohr;
+Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil), Welschenrohr;
 Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach
-(nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen, Wisen; Bättwil, Büren, Hofstetten (nur Flüh), Metzerlen, Nuglar- St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried,
-Meltingen, Zullwil.
-Gruppe V: Balm bei Günsberg, Kammersrohr; Aetigkofen, Aetingen
-(nur Brittern), Messen (nur Balm, Brunnenthal und Oberramsern), Bibern, Biezwil, Brügglen, Gossliwil, Lüterswil- Gächliwil (nur Gächliwil), Tscheppach, Unterramsern; Aeschi (nur Burgäschi), Bolken,
-Heinrichswil-Winistorf, Hersiwil, Hüniken, Steinhof; Gänsbrunnen,
-Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Rohr; Beinwil, Grindel.
+(nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen, Wisen; Bättwil, Büren, Hofstetten-Flüh (nur Flüh), Metzerlen-Mariastein, NuglarSt.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil,
+Fehren, Himmelried, Meltingen, Zullwil.
+Gruppe V: Balm bei Günsberg, Kammersrohr; Biezwil, Buchegg (nur
+Aetigkofen, Bibern, Brittern, Brügglen, Gossliwil und Tscheppach),
+Lüterswil-Gächliwil (nur Gächliwil), Messen (nur Balm, Brunnenthal
+und Oberramsern), Unterramsern; Aeschi (nur Burgäschi und Steinhof), Bolken, Drei Höfe, Hüniken; Gänsbrunnen, Laupersdorf (nur
+Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal,
+Kienberg, Rohr; Beinwil, Grindel.
 
 d)*
 
@@ -109,7 +109,6 @@ Der Mietwert von Wohnungen in solchen Gebäuden ist durch Einzelbewertung zu erm
 Für die Einzelbewertung ist auf die Raumeinheiten der Katasterschätzung
 gemäss Weisung II zur Bewertung überbauter Grundstücke 1) abzustellen.
 Der Ansatz (Franken pro Raumeinheit und Monat) beträgt in der Regel:
-
 1)
 
 2
@@ -143,7 +142,7 @@ V
 III. Garagen
 1
 Die Katasterschätzung von Garagen, die funktionell und eigentumsmässig zu einer Wohnung gehören, ist für die Zuordnung nach §§ 1 Absatz 1, 4
-und 5 Absatz 1 sowie für die Bemessung des Mietwertes zur Katasterschätzung der Wohnung hinzuzurechnen.
+und 5 Absatz 1 sowie für die Bemessung des Mietwertes zur Katasterschät zung der Wohnung hinzuzurechnen.
 § 7
 IV. Gebäude im Baurecht
 1
@@ -242,7 +241,7 @@ Die von der Eidgenössischen Steuerverwaltung herausgegebenen Richtlinien für d
 VII. Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1986 in Kraft. Die Steuerweisung Nr.
-13 vom 21. Dezember 1982 1) und der Beschluss über den maximalen Pauschalansatz zur Bemessung des Mietwertes vom 11. Januar 1980 2) werden
+13 vom 21. Dezember 19821) und der Beschluss über den maximalen Pauschalansatz zur Bemessung des Mietwertes vom 11. Januar 1980 2) werden
 auf diesen Zeitpunkt aufgehoben.
 
 1)
@@ -715,22 +714,41 @@ GS 2011, 38
 Beschluss
 22.08.2011
 
-8
-
 Inkrafttreten
 01.01.2012
+
+26.08.2013
+26.08.2013
+26.08.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+
+8
 
 Element
 § 8 Abs. 1, Tabelle, "" /
 "Wohnung
 gross, über 12
 RE"
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
 
 Änderung
 geändert
 
 GS Fundstelle
 GS 2011, 38
+
+geändert
+geändert
+geändert
+
+GS 2013, 34
+GS 2013, 34
+GS 2013, 34
 
 614.159.15
 * Änderungstabelle - Nach Artikel
@@ -741,8 +759,11 @@ Element
 § 2 Abs. 1, b)
 § 2 Abs. 1, c)
 § 2 Abs. 1, c)
+§ 2 Abs. 1, c)
 § 2 Abs. 1, d)
 § 2 Abs. 1, d)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
 § 2 Abs. 1, e)
 § 2 Abs. 1, e)
 §4
@@ -773,9 +794,6 @@ RE"
 gross, über 12
 RE"
 § 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
-"Wohnung
-klein, bis 8 RE"
 
 Beschluss
 26.09.2006
@@ -784,10 +802,13 @@ Beschluss
 22.12.1987
 26.09.2006
 22.08.2011
+26.08.2013
 26.09.2006
 22.08.2011
+26.08.2013
 26.09.2006
 22.08.2011
+26.08.2013
 26.09.2006
 26.09.2006
 27.10.1992
@@ -801,10 +822,13 @@ Inkrafttreten
 01.01.1988
 01.01.2007
 01.01.2012
+01.01.2014
 01.01.2007
 01.01.2012
+01.01.2014
 01.01.2007
 01.01.2012
+01.01.2014
 01.01.2007
 01.01.2007
 01.01.1993
@@ -812,6 +836,9 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -830,40 +857,11 @@ geändert
 
 GS Fundstelle
 GS 2011, 38
+GS 2013, 34
 GS 2011, 38
+GS 2013, 34
 GS 2011, 38
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-umbenannt
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
+GS 2013, 34
 GS 2011, 38
 
 22.08.2011
@@ -895,6 +893,30 @@ GS 2011, 38
 01.01.2012
 
 geändert
+
+GS 2011, 38
+
+22.08.2011
+
+01.01.2012
+
+geändert
+
+GS 2011, 38
+
+22.08.2011
+
+01.01.2012
+
+geändert
+
+GS 2011, 38
+
+22.08.2011
+
+01.01.2012
+
+umbenannt
 
 GS 2011, 38
 
@@ -902,6 +924,9 @@ GS 2011, 38
 
 614.159.15
 Element
+§ 8 Abs. 1, Tabelle, "" /
+"Wohnung
+klein, bis 8 RE"
 § 8 Abs. 1, Tabelle, "" /
 "Wohnung
 mittel, bis 12
@@ -953,6 +978,14 @@ Inkrafttreten
 geändert
 
 GS Fundstelle
+GS 2011, 38
+
+22.08.2011
+
+01.01.2012
+
+geändert
+
 GS 2011, 38
 
 22.08.2011
