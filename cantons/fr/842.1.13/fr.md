@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23902/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/23903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -31,14 +31,12 @@ Art. 2
 
 Dépôt de la demande (art. 11 LALAMal)
 
-La demande de réduction des primes doit être présentée au conseil
-communal au plus tard le 31 août de l’année en cours. La Caisse cantonale
-de compensation AVS (ci-après : la Caisse AVS) n’entre pas en matière sur
-des demandes présentées après cette échéance.
+1 La demande de réduction des primes doit être présentée au plus tard le 31
+
+août de l’année en cours à la Caisse cantonale de compensation AVS (ciaprès : la Caisse AVS). Celle-ci n’entre pas en matière sur les demandes
+présentées après cette échéance.
 2 La demande peut exceptionnellement être présentée ultérieurement si le
 requérant ou la requérante, après cette échéance :
-1
-
 a) devient bénéficiaire de l’aide sociale matérielle ;
 b) arrivant de l’étranger, s’établit dans le canton ;
 c) voit ses prestations complémentaires supprimées.
@@ -62,17 +60,24 @@ Assurance-maladie, réduction des primes – O
 
 2 A ces montants s’ajoutent 11 500 francs par enfant à charge.
 3 Les conjoints ou enfants assurés et domiciliés à l’étranger ne sont pas pris
-en considération pour la fixation du revenu déterminant.
 
+en considération pour la fixation du revenu déterminant.
 Art. 4
 
 Exceptions (art. 13 LALAMal)
+
+1
 
 N’ont pas droit à la réduction des primes :
 a) les assuré-e-s ou les familles dont le revenu brut ou les actifs bruts
 (code 3.910) excèdent 150 000 francs de revenu ou 1 million de francs
 de fortune ;
 b) les personnes faisant l’objet d’une taxation fiscale d’office.
+2
+Pour les personnes faisant l’objet d’une taxation fiscale d’office, une
+réduction des primes sera tout de même examinée et le cas échéant
+accordée, si le Service cantonal des contributions atteste que les éléments
+imposables ont malgré tout pu être déterminés avec exactitude.
 Art. 5
 
 Calcul du revenu déterminant (art. 14 LALAMal)
@@ -112,13 +117,9 @@ les frais d’entretien d’immeubles privés pour la part qui excède
 
 –
 –
+–
 
-– le vingtième (5 %) de la fortune imposable (code 7.910).
-Pour les personnes imposées à la source, le revenu déterminant
-correspond à 80 % du revenu brut soumis à l’impôt, augmenté du vingtième
-de la fortune imposable selon les données fiscales disponibles au 1er janvier
-de l’année en cours.
-2
+le vingtième (5 %) de la fortune imposable (code 7.910).
 
 2
 
@@ -126,8 +127,11 @@ Assurance-maladie, réduction des primes – O
 
 842.1.13
 
+Pour les personnes imposées à la source, le revenu déterminant
+correspond à 80 % du revenu brut soumis à l’impôt, augmenté du vingtième
+de la fortune imposable selon les données fiscales disponibles au 1er janvier
+de l’année en cours.
 3 Les changements d’état civil (mariage, enregistrement d’un partenariat,
-
 séparation, divorce ou décès du conjoint) survenant dès le 1er janvier de
 l’année en cours ne sont pris en considération qu’à partir du premier jour de
 l’année suivante, sur la base de l’avis de taxation de la nouvelle période
@@ -139,15 +143,17 @@ AVS.
 5 En cas de transfert de la garde d’un enfant à charge chez le père ou chez
 la mère, le droit est examiné selon les données de l’avis de taxation fiscale
 retenu pour la fixation du revenu déterminant.
-6 En cas de garde partagée des enfants à charge pour les parents séparés ou
-divorcés, la prise en charge des enfants est reconnue avec le parent qui a le
-revenu déterminant le plus élevé.
+6 En cas de garde partagée des enfants à charge pour les parents non mariés,
+séparés ou divorcés, la prise en charge des enfants est reconnue avec le
+parent qui a le revenu déterminant le plus élevé.
 7 Pour les personnes qui n’ont pas bénéficié de réduction de prime au cours
 des deux années précédentes, la Caisse AVS peut, sur demande motivée de
 la personne intéressée, statuer sur la base de l’avis de taxation de la
 nouvelle période fiscale lorsque la situation financière de l’année qui
 précède l’examen du droit s’écarte d’au moins 30 % du revenu déterminant
 au sens de l’alinéa 1.
+2
+
 Art. 6
 
 Etendue de la réduction (art. 15 LALAMal)
@@ -166,21 +172,18 @@ légale applicable ;
 d) 72 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant de 60 % ou plus inférieur à la limite
 légale applicable ;
-e) 100 % de la prime moyenne régionale pour les bénéficiaires de l’aide
-sociale matérielle.
-
 3
 
 Assurance-maladie, réduction des primes – O
 
 842.1.13
 
+e) …
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
-
 de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
-3 Le montant de la prime moyenne pris en compte est celui qui est fixé par
-le Département fédéral de l’intérieur pour le calcul des prestations
-complémentaires à l’AVS et à l’AI.
+3 Le montant de la prime moyenne pris en compte équivaut à 95 % de celui
+qui est fixé par le Département fédéral de l’intérieur pour le calcul des
+prestations complémentaires à l’AVS et à l’AI, arrondi au franc supérieur.
 4 La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré-e pour l’assurance obligatoire des soins.
 Art. 7
@@ -195,8 +198,8 @@ Début et fin du droit (art. 17 LALAMal)
 
 Le droit à la réduction naît le premier jour du mois au cours duquel les
 conditions d’octroi sont remplies pour la première fois, mais au plus tôt le
-premier jour du mois du dépôt de la demande auprès du conseil communal.
-Il s’éteint le dernier jour du mois au cours duquel les conditions d’octroi
+premier jour du mois du dépôt de la demande auprès de la Caisse AVS. Il
+s’éteint le dernier jour du mois au cours duquel les conditions d’octroi
 cessent d’exister.
 Art. 8
 
@@ -224,7 +227,6 @@ au paiement des primes (RSF 842.1.11) ;
 b) l’ordonnance du 5 juillet 2006 fixant les modalités de remboursement
 aux communes des primes arriérées dans l’assurance-maladie (RSF
 842.1.112) ;
-
 4
 
 Assurance-maladie, réduction des primes – O
