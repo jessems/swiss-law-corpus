@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2013)
+du 23 novembre 2005 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -82,14 +82,15 @@ Abrogé par le ch. II de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO
 916.020
 Art. 3
 
-Agriculture
+Production agricole
 
 Enregistrement
 
 1 Les exploitations actives dans la production primaire doivent notifier leur activité
 
-au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées
-en vertu de l’ordonnance du 7 décembre 1998 sur les données agricoles4. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture.
+au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées,
+en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le
+domaine de l’agriculture4. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture.5
 2 La notification obligatoire visée à l’al. 1 n’est pas applicable aux exploitations:
 
 a.
@@ -98,9 +99,10 @@ qui vendent exclusivement leurs produits primaires à des consommateurs
 directement ou par l’intermédiaire de commerces locaux pratiquant la vente
 au détail; ou
 
-b.5 qui n’ont pas droit au versement des payements directs selon l’art. 18 de
-l’ordonnance du 7 décembre 1998 sur les payements directs6 et qui ne doivent pas être enregistrées selon l’art. 7 ou 18a de l’ordonnance du 27 juin
-1995 sur les épizooties7.
+b.6 qui n’ont pas droit au versement des paiements directs selon l’art. 5 de
+l’ordonnance du 23 octobre 2013 sur les paiements directs7 et qui ne doivent
+pas être enregistrées selon l’art. 7 ou 18a de l’ordonnance du 27 juin 1995
+sur les épizooties8.
 3 L’Office fédéral de l’agriculture tient un registre des exploitations annoncées. Il
 
 édicte à l’intention des cantons des directives concernant la manière de recueillir les
@@ -119,6 +121,7 @@ pour garantir la sécurité des denrées alimentaires et des aliments pour anima
 5
 6
 7
+8
 
 2
 
@@ -145,16 +148,16 @@ manière à ce que leur qualité hygiénique et leur propreté ne soient pas alt
 e.
 
 les résultats des analyses effectuées sur des échantillons de matériel végétal,
-animal ou de toute autre nature et revêtant une importance pour la santé
-humaine ou animale soient pris en considération;
-
+animal ou de toute autre nature et revêtant une importance pour la santé humaine ou animale soient pris en considération;
 RS 919.117.71
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+Nouvelle teneur selon l’art. 30 ch. 1 de l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4009).
+Nouvelle teneur selon le ch. 9 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 RS 910.13
 RS 916.401
 
-Production primaire
+Production primaire. O
 
 f.
 
@@ -162,7 +165,7 @@ f.
 
 lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
 
-4 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)8
+4 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)9
 
 établit les exigences concernant:
 a.
@@ -223,7 +226,7 @@ tées.
 présente ordonnance soient intégrés aux contrôles effectués en vertu des législations
 sur l’agriculture, les épizooties et les produits thérapeutiques.
 
-8
+9
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
@@ -233,11 +236,11 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 
 916.020
 
-Agriculture
+Production agricole
 
 3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
 
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»9 ou à toute autre
+ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»10 ou à toute autre
 norme plus pertinente aux fins des tâches déléguées en question et présentant les
 garanties de compétence et d’indépendance; les activités de contrôle de l’organe
 associé sont supervisées par sondage.
@@ -247,42 +250,40 @@ d’un audit ou d’une inspection que ces organes ne s’acquittent pas correct
 tâches qui leur ont été déléguées, la délégation peut être retirée. Le cas échéant, la
 délégation est retirée sans délai si l’organe de contrôle ne prend pas en temps utile
 des mesures correctives adéquates.
-Art. 810
+Art. 811
 
 Exigences auxquelles les contrôles doivent satisfaire
 
-1 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
+1 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles11.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles12.13
+1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
+soient saisies ou transférées dans le système d’information centralisé visé à
+l’art. 165d de la loi du du 29 avril 1998 sur l’agriculture.14
 2 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative12, ils doivent se récuser.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative15, ils doivent se récuser.
 3 Les services cantonaux compétents ordonnent des mesures appropriées lorsque les
 
 dispositions de la présente ordonnance ne sont pas respectées.
-Art. 9
+Art. 916
 
 Compétence des offices fédéraux
 
-1 L’Office fédéral de l’agriculture, en collaboration avec l’Office vétérinaire fédéral
+1 L’Office fédéral de l’agriculture, en collaboration avec l’Office fédéral de la sécu-
 
-et l’Office fédéral de la santé publique, surveille l’exécution des prescriptions sur la
-production primaire dans les cantons. Il peut édicter des instructions sur les contrôles
-après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à
-l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait13 sont réservées.14
-2 Après
+rité alimentaire et des affaires vétérinaires, surveille l’exécution des prescriptions sur
+la production primaire dans les cantons. Il peut édicter des instructions sur les
+contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions
 
-avoir consulté les autorités cantonales compétentes, l’Office fédéral de
-l’agriculture établit avec l’Office vétérinaire fédéral et l’Office fédéral de la santé
-publique un programme de contrôle national pluriannuel.
-
-9
 10
 11
 12
 13
+
 14
+15
+16
 
 4
 
@@ -291,24 +292,36 @@ Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 910.15
+Nouvelle teneur selon le ch. 3 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
+contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
+(RO 2013 3867).
+Introduit par le ch. 3 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
+dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
 RS 172.021
-RS 916.351.0
-Nouvelle teneur selon l’art. 18 ch. 1 de l’O du 20 oct. 2010 sur le contrôle du lait, en
-vigueur depuis le 1er janv. 2011 (RO 2010 5019).
+Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
 
-Production primaire
-
-Art. 10
+Production primaire. O
 
 916.020
+
+figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait17 sont
+réservées.
+2 Après
+
+avoir consulté les autorités cantonales compétentes, l’Office fédéral de
+l’agriculture établit avec l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires un programme de contrôle national pluriannuel.
+Art. 10
 
 Plans d’urgence
 
 1 Après avoir consulté les autorités cantonales compétentes et la Direction générale
 
-des douanes, l’Office fédéral de l’agriculture établit avec l’Office vétérinaire fédéral
-et l’Office fédéral de la santé publique des plans d’urgence pour la gestion des
-crises. Ces plans précisent notamment:
+des douanes, l’Office fédéral de l’agriculture établit avec l’Office fédéral de la
+sécurité alimentaire et des affaires vétérinaires des plans d’urgence pour la gestion
+des crises. Ces plans contiennent notamment des informations sur:18
 a.
 
 les services officiels et les organisations à associer;
@@ -326,15 +339,22 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 1115
+Art. 1119
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-15
+17
+18
 
+19
+
+RS 916.351.0
+Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
 Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
@@ -344,4 +364,4 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 6
 
-Agriculture
+Production agricole

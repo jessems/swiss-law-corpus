@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2013)
+vom 23. November 2005 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -80,14 +80,15 @@ Aufgehoben durch Ziff. II der V vom 29. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 916.020
 Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Registrierung
 
 1 Betriebe, die in der Primärproduktion tätig sind, müssen ihre Aktivität der zustän-
 
-digen Stelle des Kantons melden, soweit sie nicht bereits auf Grund der Landwirtschaftlichen Datenverordnung vom 7. Dezember 19984 registriert sind. Die zuständigen Stellen der Kantone leiten die Meldung dem Bundesamt für Landwirtschaft
-weiter.
+digen Stelle des Kantons melden, soweit sie nicht bereits aufgrund der Verordnung
+vom 23. Oktober 20134 über Informationssysteme im Bereich der Landwirtschaft
+registriert sind. Die zuständigen Stellen der Kantone leiten die Meldung dem Bundesamt für Landwirtschaft weiter.5
 2 Die Meldpflicht nach Absatz 1 gilt nicht für Betriebe:
 
 a.
@@ -95,9 +96,8 @@ a.
 die nur direkt oder über lokale Einzelhandelsgeschäfte selbst produzierte
 Primärprodukte an Konsumentinnen und Konsumenten abgeben; oder
 
-b.5 die kein Anrecht auf Direktzahlungen nach Artikel 18 der Direktzahlungsverordnung vom 7. Dezember 19986 haben und nicht nach den Artikeln 7
-oder 18a der Tierseuchenverordnung vom 27. Juni 19957 registriert sein
-müssen.
+b.6 die kein Anrecht auf Direktzahlungen nach Artikel 5 der Direktzahlungsverordnung vom 23. Oktober 20137 haben und nicht nach den Artikeln 7 oder
+18a der Tierseuchenverordnung vom 27. Juni 19958 registriert sein müssen.
 3 Das Bundesamt für Landwirtschaft führt ein Register der gemeldeten Betriebe. Es
 
 erlässt zuhanden der Kantone Richtlinien über die Art der Erhebung der Daten.
@@ -115,6 +115,7 @@ Lebensmittel und der Futtermittel vorzukehren.
 5
 6
 7
+8
 
 2
 
@@ -148,16 +149,18 @@ f.
 
 beim Einbringen neuer Tiere in einen Bestand besondere Sicherheitsvorkehrungen gegen Ansteckungen mit Krankheiten vorgesehen werden.
 SR 919.117.71
-Fassung gemäss Anhang 2 Ziff. 6 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+Fassung gemäss Art. 30 Ziff. 1 der V vom 23. Okt. 2013 über Informationssysteme im
+Bereich der Landwirtschaft, in Kraft seit 1. Jan. 2014 (AS 2013 4009).
+Fassung gemäss Anhang 9 Ziff. 9 der Direktzahlungsverordnung vom 23. Okt. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4145).
 SR 910.13
 SR 916.401
 
-Primärproduktion
+Primärproduktion. V
 
 916.020
 
-4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
+4 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)9
 
 legt Anforderungen fest an:
 a.
@@ -218,25 +221,22 @@ nung in die Kontrollen nach der Landwirtschafts-, Tierseuchen- und Heilmittelges
 
 können zur Kontrolle Stellen beiziehen, die nach der europäischen Norm
 ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von
-Stellen, die Inspektionen durchführen»9 oder gemäss einer anderen Norm mit einem
-
-8
-
+Stellen, die Inspektionen durchführen»10 oder gemäss einer anderen Norm mit einem
+engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
 9
+
+10
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Der Text dieser Norm kann bezogen werden Der Text dieser Norm kann bezogen werden
-bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur;
-www.snv.ch.
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 3
 
 916.020
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
-engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
 für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 4 Die
 
@@ -245,67 +245,73 @@ Kantone veranlassen Audits oder Inspektionen dieser Stellen. Ergibt eine
 nicht ordnungsgemäss ausführen, kann die Übertragung entzogen werden. Dies
 geschieht unverzüglich, wenn die Kontrollstelle nicht rechtzeitig angemessene
 Abhilfemassnahmen trifft.
-Art. 810
+Art. 811
 
 Anforderungen an die Kontrollen
 
-1 Die
+1 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
-Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
-26. Oktober 201111.
-
+nung vom 23. Oktober 201312 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.13
+1bis Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
+zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
+29. April 1998 erfasst oder dahin übermittelt werden.14
 2 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
 lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
-20. Dezember 196812 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
+20. Dezember 196815 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
 3 Die zuständigen kantonalen Stellen ordnen angemessene Massnahmen an, wenn
 
 die Bestimmungen dieser Verordnung nicht beachtet werden.
-Art. 9
+Art. 916
 
 Zuständigkeit der Bundesämter
 
-1 Das Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem Bun-
+1 Das
 
-desamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
-Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhören der
+Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen den Vollzug der Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhörung der
 zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
 Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
-201013.14
-2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
+201017.
 
-Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
-Behörden einen mehrjährigen nationalen Kontrollplan.
-Art. 10
+2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit dem Bundesamt für
 
-Notfallpläne
+Lebensmittelsicherheit und Veterinärwesen und nach Anhörung der zuständigen
+kantonalen Behörden einen mehrjährigen nationalen Kontrollplan.
 
-1 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
-
-Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
-Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement.
-Diese enthalten insbesondere Informationen über:
-10
 11
 12
 13
 14
+15
+16
+17
 
 4
 
 Fassung gemäss Anhang 2 Ziff. 5 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 SR 910.15
+Fassung gemäss Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+Eingefügt durch Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
 SR 172.021
+Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 SR 916.351.0
-Fassung gemäss Art. 18 Ziff. 1 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
-seit 1. Jan. 2011 (AS 2010 5019).
 
-Primärproduktion
+Primärproduktion. V
+
+Art. 10
 
 916.020
 
+Notfallpläne
+
+1 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit dem Bundesamt für
+
+Lebensmittelsicherheit und Veterinärwesen und nach Anhörung der zuständigen
+kantonalen Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement. Diese enthalten insbesondere Informationen über:18
 a.
 
 die Amtsstellen und Organisationen, die zu beteiligen sind;
@@ -322,15 +328,17 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 1115
+Art. 1119
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-15
+18
+19
 
+Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
@@ -340,4 +348,4 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 6
 
-Landwirtschaft
+Landwirtschaftliche Produktion
