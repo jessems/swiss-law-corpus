@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "720.110"
-title: "Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern"
+title: "Gesetz über den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern"
 lang: "de"
-version: "1992-09-24"
-source: "https://www.lexfind.ch/tolv/81513/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16540"
 format: "pdf-layout"
 ---
 
-# Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern[^1]
+# Gesetz über den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern (KNHG)[^1]
 
 (Vom 29. November 1927)
 
@@ -19,7 +19,7 @@ in Ausführung des § 67 des Einführungsgesetzes zum schweizerischen Zivilgeset
 
 beschliesst:
 
-# 1. Natur- und Heimatschutz
+# I. Natur- und Heimatschutz
 
 ###### § 1
 
@@ -86,7 +86,7 @@ Der Regierungsrat ist ermächtigt, einen Fachmann zu bezeichnen, der im Vertrags
 
 ###### § 10[^6]
 
-Widerhandlungen gegen diese Verordnung oder gestützt darauf erlassene Verfügungen werden mit Haft oder Busse bestraft.
+Widerhandlungen gegen dieses Gesetz oder gestützt darauf erlassene Verfügungen werden mit Busse bestraft.
 
 ###### § 11
 
@@ -94,21 +94,24 @@ Widerhandlungen gegen diese Verordnung oder gestützt darauf erlassene Verfügun
 
 # IV. Schlussbestimmungen
 
-###### § 12
+###### § 12[^7]
 
-Wo infolge Durchführung dieser Verordnung eine zwangsweise Enteignung notwendig wird, kommt das kantonale Expropriationsgesetz vom 5. März 1871 zur Anwendung.
+Wo infolge Durchführung dieses Gesetzes eine zwangsweise Enteignung notwendig wird, kommt das Enteignungsgesetz (EntG) vom 22. April 2009[^8] zur Anwendung.
 
-###### § 13
+###### § 13[^9]
 
-Diese Verordnung unterliegt dem fakultativen Referendum gemäss § 31 der Kantonsverfassung.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 ###### § 14
 
 Der Regierungsrat ist mit dem Vollzuge beauftragt.
 
-[^1]: GS 10-372 mit Abänderungen vom 17. September 1965 (GS 15-153), vom 14. September 1978 (Ingress, GS 17-98), vom 7. März 1985 (GS 17-540), vom 14. Mai 1987 (GS 17-705) und vom 24. September 1992 (GS 18-262).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 10-372 mit Abänderungen vom 17. September 1965 (GS 15-153), vom 14. September 1978 (Ingress, GS 17-98), vom 7. März 1985 (GS 17-540), vom 14. Mai 1987 (GS 17-705), vom 24. September 1992 (GS 18-262), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80k) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: GS 17-79.
 [^3]: Fassung vom 17. September 1965.
 [^4]: Aufgehoben am 14. Mai 1987.
 [^5]: Aufgehoben am 24. September 1992.
-[^6]: Fassung vom 24. September 1992.
+[^6]: Fassung vom 25. September 2013.
+[^7]: Fassung vom 17. Dezember 2013.
+[^8]: SRSZ 470.100.
+[^9]: Fassung vom 25. September 2013.
