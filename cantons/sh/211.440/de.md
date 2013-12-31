@@ -3,268 +3,207 @@ jurisdiction: "SH"
 number: "211.440"
 title: "Dekret über die amtliche Vermessung"
 lang: "de"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/71911/de"
+version: "2014-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.440/versions/1272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14234"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.440
 
-Dekret
-über die amtliche Vermessung
-vom 31. August 1998
+Dekret über die amtliche Vermessung
+
+Vom 31.08.1998 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Schaffhausen,
-in Ausführung von Art. 161ff. des Gesetzes über die Einführung des
-Schweizerischen Zivilgesetzbuches und der eidgenössischen Erlasse über
-die amtliche Vermessung,
+
+in Ausführung von Art. 161 ff. des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches und der eidgenössischen Erlasse über die amtliche Vermessung,
+
 beschliesst:
 
-I.
+# 1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+###### § 1 Inhalt
 
-§ 1
-1
-Das Bundesrecht bestimmt den Inhalt und die Anforderungen der amtli- Inhalt
-chen Vermessung.
-2
-Der Regierungsrat kann den Inhalt erweitern.
-3
-Die Einwohnergemeinden können den Inhalt der amtlichen Vermessung
-mit Zustimmung des kantonalen Vermessungsamtes auf eigene Kosten
-erweitern oder weitergehende Anforderungen an die Vermessung stellen.
-§ 2
-1
-Das kantonale Vermessungsamt ist für die Vermessungsaufsicht zustän- Vermessungsamt
-dig und erlässt die notwendigen technischen und administrativen Weisungen.
-2
-Ihm obliegen insbesondere:
-a) Die Koordination bei der Erstellung und Nutzung von raumbezogenen
-Datenbeständen;
-b) die Nachführung und der Unterhalt der Bestandteile der amtlichen
-Vermessung;
-c) der Unterhalt der Landes- und Kantonsgrenze.
+<sup>1</sup> Das Bundesrecht bestimmt den Inhalt und die Anforderungen der amtlichen Vermessung.
 
-Amtsblatt 1999, S. 483.
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Der Regierungsrat kann den Inhalt erweitern.
 
-1/2000
+<sup>3</sup> Die Einwohnergemeinden können den Inhalt der amtlichen Vermessung mit Zustimmung des kantonalen Amtes für Geoinformation auf eigene Kosten erweitern oder weitergehende Anforderungen an die Vermessung stellen. \*
 
-1
+###### § 2 Amt für Geoinformation \*
 
-211.440
+<sup>1</sup> Das kantonale Amt für Geoinformation ist für die Vermessungsaufsicht zuständig und erlässt die notwendigen technischen und administrativen Weisungen. \*
 
-Arbeitsvergabe
+<sup>2</sup> Ihm obliegen insbesondere:
 
-Dekret über die amtliche Vermessung
+- a) Die Koordination bei der Erstellung und Nutzung von raumbezogenen Datenbeständen
+- b) die Nachführung und der Unterhalt der Bestandteile der amtlichen Vermessung
+- c) der Unterhalt der Landes- und Kantonsgrenze
 
-§ 3
-Die Vergabe von Arbeiten in der amtlichen Vermessung an Dritte erfolgt
-durch das zuständige Departement nach der kantonalen Submissionsverordnung. Die betroffene Einwohnergemeinde ist, falls sie kostenpflichtig
-ist, vorgängig anzuhören.
+###### § 3 Arbeitsvergabe
 
-II. Vermarkung
+<sup>1</sup> Die Vergabe von Arbeiten in der amtlichen Vermessung an Dritte erfolgt durch das zuständige Departement nach der kantonalen Submissionsverordnung. Die betroffene Einwohnergemeinde ist, falls sie kostenpflichtig ist, vorgängig anzuhören.
 
-Ersterhebung:
-Feststellung und
-Bereinigung der
-Grenzen
+# 2 Vermarkung
 
-Ersterhebung:
-Öffentliche
-Auflage
+###### § 4 Ersterhebung: Feststellung und Bereinigung der Grenzen
 
-Ersterhebung:
-Einsprachen
+<sup>1</sup> Bei Ersterhebungen erfolgt die Grenzfeststellung aufgrund der Messtischpläne.
 
-Verlauf der
-Gemeindegrenze
+<sup>2</sup> Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet, bei der Feststellung und Bereinigung der Grundstücksgrenzen mitzuwirken. Unzweckmässig verlaufende Grenzen sind nach Möglichkeit zu korrigieren. Zu diesem Zwecke sind kleinere Grenzverschiebungen zu dulden. Kann die Grenzverschiebung nicht durch Landabtausch ausgeglichen werden, ist sie zu entschädigen. Bei geschlossener Bauart bildet im Zweifelsfalle die Mitte der Brandmauer im Erdgeschoss die Grenze.
 
-2
+<sup>3</sup> Aneinandergrenzende Grundstücke, die den gleichen Eigentümerinnen oder Eigentümern gehören, sind zu vereinigen und als ein Grundstück zu vermarken, sofern nicht besondere Gründe dagegen sprechen und die dingliche Belastung der Grundstücke es ermöglicht.
 
-§ 4
-1
-Bei Ersterhebungen erfolgt die Grenzfeststellung aufgrund der Messtischpläne.
-2
-Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet, bei
-der Feststellung und Bereinigung der Grundstücksgrenzen mitzuwirken.
-Unzweckmässig verlaufende Grenzen sind nach Möglichkeit zu korrigieren. Zu diesem Zwecke sind kleinere Grenzverschiebungen zu dulden.
-Kann die Grenzverschiebung nicht durch Landabtausch ausgeglichen
-werden, ist sie zu entschädigen. Bei geschlossener Bauart bildet im Zweifelsfalle die Mitte der Brandmauer im Erdgeschoss die Grenze.
-3
-Aneinandergrenzende Grundstücke, die den gleichen Eigentümerinnen
-oder Eigentümern gehören, sind zu vereinigen und als ein Grundstück zu
-vermarken, sofern nicht besondere Gründe dagegen sprechen und die
-dingliche Belastung der Grundstücke es ermöglicht.
-4
-Ein Gebäude soll nur auf einem Grundstück stehen.
-§ 5
-Bei Ersterhebungen ist vor der Vermarkung die im Gelände markierte
-Feststellung der Grenzen während 30 Tagen öffentlich aufzulegen.
-§ 6
-Innerhalb der Auflagefrist kann beim kantonalen Vermessungsamt Einsprache gegen die Grenzfeststellung erhoben werden.
-§ 7
-Die Gemeindegrenze soll den Grundstücksgrenzen folgen. Bei Verlegungen werden die Kosten von den beiden Einwohnergemeinden je zur Hälfte
-getragen. Über Anstände entscheidet der Regierungsrat.
+<sup>4</sup> Ein Gebäude soll nur auf einem Grundstück stehen.
 
-Schaffhauser Rechtsbuch 1997
+###### § 5 Ersterhebung: Öffentliche Auflage
 
-211.440
+<sup>1</sup> Bei Ersterhebungen ist vor der Vermarkung die im Gelände markierte Feststellung der Grenzen während 30 Tagen öffentlich aufzulegen.
 
-Dekret über die amtliche Vermessung
+###### § 6 Ersterhebung: Einsprachen
 
-§ 8
-Bei Landes- und Kantonsgrenzen ist die Sicht zwischen benachbarten Landes- und
-Grenzzeichen offenzuhalten. Die Durchführung obliegt den angrenzenden Kantonsgrenzen
-Einwohnergemeinden.
-§ 9
-Grundeigentümerinnen und Grundeigentümer haben zu dulden:
-a) amtliche Vermarkungs- und Vermessungsarbeiten;
-b) amtliche Fixpunktzeichen;
-c) amtliche Grenzzeichen.
+<sup>1</sup> Innerhalb der Auflagefrist kann beim kantonalen Amt für Geoinformation Einsprache gegen die Grenzfeststellung erhoben werden. \*
 
-Duldungspflicht
+###### § 7 Verlauf der Gemeindegrenze
 
-§ 10
-Fixpunktzeichen werden zu Lasten des Kantons verlegt, wenn die Verlegung
-Grundeigentümerinnen und Grundeigentümer ein berechtigtes Interesse Fixpunktzeichen
-nachweisen.
-2
-Die Kosten für Verlegungen infolge Bauvorhaben, die der Oeffentlichkeit dienen, gehen zu Lasten der Bauherrschaft.
-1
+<sup>1</sup> Die Gemeindegrenze soll den Grundstücksgrenzen folgen. Bei Verlegungen werden die Kosten von den beiden Einwohnergemeinden je zur Hälfte getragen. Über Anstände entscheidet der Regierungsrat.
 
-§ 11
-1
-Fixpunkt- und Grenzzeichen dürfen nicht beschädigt, eigenmächtig ver- Wiederherstellung Fixpunktlegt oder entfernt werden.
-und Grenzzeichen
-2
-Wiederherstellungskosten tragen die Verursacherinnen und Verursacher.
-Können diese nicht ermittelt werden, gehen die Kosten der Wiederherstellung von Grenzzeichen zulasten der Grundeigentümerinnen und Grundeigentümer, diejenigen der Wiederherstellung von Fixpunktzeichen zulasten
-des Kantons.
+###### § 8 Landes- und Kantonsgrenzen
 
-III. Amtliche Vermessung
-§ 12
-1
-Der Regierungsrat vereinbart mit dem Bund das langfristige Programm Vermessungsder Vermessungsvorhaben, das kantonale Vermessungsamt das Jahrespro- programm
-gramm.
-2
-Die Realisierung der amtlichen Vermessung richtet sich nach den jährlichen Voranschlägen.
-3
-Das zuständige Departement ordnet nach Anhören der Einwohnergemeinden die Ausführung der einzelnen Vermessungen an.
+<sup>1</sup> Bei Landes- und Kantonsgrenzen ist die Sicht zwischen benachbarten Grenzzeichen offenzuhalten. Die Durchführung obliegt den angrenzenden Einwohnergemeinden.
 
-Schaffhauser Rechtsbuch 1997
+###### § 9 \* …
 
-1/2000
+###### § 10 Verlegung Fixpunktzeichen
 
-3
+<sup>1</sup> Fixpunktzeichen werden zu Lasten des Kantons verlegt, wenn die Grundeigentümerinnen und Grundeigentümer ein berechtigtes Interesse nachweisen.
 
-211.440
+<sup>2</sup> Die Kosten für Verlegungen infolge Bauvorhaben, die der Öffentlichkeit dienen, gehen zu Lasten der Bauherrschaft.
 
-Dekret über die amtliche Vermessung
+###### § 11 Wiederherstellung Fixpunkt- und Grenzzeichen
 
-Verifikation
+<sup>1</sup> Fixpunkt- und Grenzzeichen dürfen nicht beschädigt, eigenmächtig verlegt oder entfernt werden.
 
-§ 13
-Die Verifikation der Arbeiten sowie deren Abrechnung mit dem Bund erfolgen durch das kantonale Vermessungsamt.
+<sup>2</sup> Wiederherstellungskosten tragen die Verursacherinnen und Verursacher. Können diese nicht ermittelt werden, gehen die Kosten der Wiederherstellung von Grenzzeichen zulasten der Grundeigentümerinnen und Grundeigentümer, diejenigen der Wiederherstellung von Fixpunktzeichen zulasten des Kantons.
 
-Öffentliche
-Auflagen
+# 3 Amtliche Vermessung
 
-§ 14
-Die öffentliche Auflage der Ersterhebung und der Erneuerung richtet sich
-nach Art. 28 der Verordnung des Bundesrates über die amtliche Vermessung 1).
+###### § 12 Vermessungsprogramm
 
-Einsprachen
+<sup>1</sup> Der Regierungsrat schliesst mit dem Bund die mehrjährigen Programmvereinbarungen ab, das kantonale Amt für Geoinformation die jährlichen Leistungsvereinbarungen. \*
 
-§ 15
-Innerhalb der Auflagefrist kann beim kantonalen Vermessungsamt Einsprache gegen die Grenzziehung in der Vermessung erhoben werden.
+<sup>2</sup> Die Realisierung der amtlichen Vermessung richtet sich nach den jährlichen Voranschlägen.
 
-Genehmigung
+<sup>3</sup> Das zuständige Departement ordnet nach Anhören der Einwohnergemeinden die Ausführung der einzelnen Vermessungen an.
 
-§ 16
-Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz unterliegen der
-Genehmigung durch den Regierungsrat.
+###### § 13 Verifikation
 
-IV. Kostenanteil des Kantons
+<sup>1</sup> Die Verifikation der Arbeiten sowie deren Abrechnung mit dem Bund erfolgen durch das kantonale Amt für Geoinformation. \*
 
-Kostenanteil des
-Kantons
+###### § 14 Öffentliche Auflagen
 
-Zuständigkeit und
-Verfahren
+<sup>1</sup> Die öffentliche Auflage der Ersterhebung und der Erneuerung richtet sich nach Art. 28 der Verordnung des Bundesrates über die amtliche Vermessung[^1].
 
-4
+###### § 15 Einsprachen
 
-§ 17
-1
-Von den Kosten, die bei vorschriftsgemässer und wirtschaftlicher Erfüllung der Aufgaben für die amtliche Vermessung entstanden sind trägt der
-Kanton für Ersterhebungen und Erneuerungen von:
-a) überbauten Gebieten und Bauzonen:
-15%;
-b) Land- und Forstwirtschaftsgebieten:
-25%;
-2
-Der Regierungsrat kann für ausserordentliche Verhältnisse eine besondere Regelung treffen.
-§ 18
-Das zuständige Departement entscheidet über die Zusicherung der Kostenanteile.
-2
-Es kann die Kostenanteile pauschal zusichern.
-3
-Das zuständige Departement ordnet nach der Verifikation der Arbeiten
-die Auszahlung der zugesicherten Kostenanteile an. Aufgrund der geleisteten Arbeiten und der zur Verfügung stehenden Mittel können Teilzahlungen ausgerichtet werden.
-1
+<sup>1</sup> Innerhalb der Auflagefrist kann beim kantonalen Amt für Geoinformation Einsprache gegen die Grenzziehung in der Vermessung erhoben werden. \*
 
-Schaffhauser Rechtsbuch 1997
+###### § 16 Genehmigung
 
-211.440
+<sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung durch den Regierungsrat.
 
-Dekret über die amtliche Vermessung
+# 4 Kostenanteil des Kantons
 
-V. Verwaltung, Nachführung und Abgabe der Daten
-und Auszüge
-§ 19
-1
-Die Daten der amtlichen Vermessung werden durch das kantonale Ver- Zuständigkeit
-messungsamt verwaltet, nachgeführt und abgegeben.
-2
-Pläne, Daten, Auszüge und Auswertungen dürfen von den Bezügerinnen
-und Bezügern nur mit Bewilligung des kantonalen Vermessungsamtes an
-Dritte weitergegeben werden. Widerhandlungen werden mit Busse bestraft.
-§ 20
-Die periodische Nachführung richtet sich nach Notwendigkeit und Wirt- Periodische
-Nachführung
-schaftlichkeit.
+###### § 17 Kostenanteil des Kantons
 
-VI. Übergangs- und Schlussbestimmungen
-§ 21
-Der Regierungsrat kann ergänzende Vorschriften erlassen.
+<sup>1</sup> Von den Kosten, die bei vorschriftsgemässer und wirtschaftlicher Erfüllung der Aufgaben für die amtliche Vermessung entstanden sind trägt der Kanton für Ersterhebungen und Erneuerungen von:
 
-Ausführungsbestimmungen
+- a) überbauten Gebieten und Bauzonen:
+- b) Land- und Forstwirtschaftsgebieten:
 
-§ 22
-Dieses Dekret ist auf alle Vermessungsvorhaben anwendbar, deren Aner- Laufende
-Vorhaben
-kennung durch den Bund nach dem 1. Januar 1997 erfolgte.
-§ 23
-1
-Dieses Dekret tritt mit dem Inkrafttreten der Änderung des Gesetzes über Inkrafttreten
-die Einführung des Schweizerischen Zivilgesetzbuches vom 31. August
-1998 in Kraft. 2)
-2
-Es ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Es ersetzt das Dekret über die Durchführung der Grundbuchvermessung
-und die Einführung des eidgenössischen Grundbuches vom 22. August
-1949.
+<sup>2</sup> Der Regierungsrat kann für ausserordentliche Verhältnisse eine besondere Regelung treffen.
 
-Fussnoten:
-1) SR 211.432.2
-2) In Kraft getreten am 1. April 1999 (Amtsblatt 1999, S. 480).
-3) Amtsblatt 1999, S. 483.
-Schaffhauser Rechtsbuch 1997
+###### § 18 Zuständigkeit und Verfahren
 
-1/2000
+<sup>1</sup> Das zuständige Departement entscheidet über die Zusicherung der Kostenanteile.
 
-5
+<sup>2</sup> Es kann die Kostenanteile pauschal zusichern.
+
+<sup>3</sup> Das zuständige Departement ordnet nach der Verifikation der Arbeiten die Auszahlung der zugesicherten Kostenanteile an. Aufgrund der geleisteten Arbeiten und der zur Verfügung stehenden Mittel können Teilzahlungen ausgerichtet werden.
+
+# 5 Verwaltung, Nachführung und Abgabe der Daten und Auszüge
+
+###### § 19 Zuständigkeit
+
+<sup>1</sup> Die Daten der amtlichen Vermessung werden durch das kantonale Amt für Geoinformation verwaltet, nachgeführt und abgegeben. \*
+
+<sup>2</sup> Pläne, Daten, Auszüge und Auswertungen dürfen von den Bezügerinnen und Bezügern nur im Rahmen der Bestimmungen betreffend Geoinformation an Dritte weitergegeben werden. \*
+
+<sup>3</sup> Die Ausstellung beglaubigter Auszüge durch das kantonale Amt für Geoinformation richtet sich nach den einschlägigen Bestimmungen des Bundesgesetzes über die Geoinformation sowie der Verordnung über die amtliche Vermessung. \*
+
+###### § 20 Periodische Nachführung
+
+<sup>1</sup> Die periodische Nachführung richtet sich nach Notwendigkeit und Wirtschaftlichkeit.
+
+# 6 Übergangs- und Schlussbestimmungen
+
+###### § 21 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat kann ergänzende Vorschriften erlassen.
+
+###### § 22 Laufende Vorhaben
+
+<sup>1</sup> Dieses Dekret ist auf alle Vermessungsvorhaben anwendbar, deren Anerkennung durch den Bund nach dem 1. Januar 1997 erfolgte.
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Dieses Dekret tritt mit dem Inkrafttreten der Änderung des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 31. August 1998 in Kraft[^2].
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Es ersetzt das Dekret über die Durchführung der Grundbuchvermessung und die Einführung des eidgenössischen Grundbuches vom 22. August 1949.
+
+Abl. 1999, S. 483
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 31.08.1998 | 01.04.1999 | Erlass | Erstfassung | Abl. 1999, S. 483 |
+| 02.07.2012 | 01.01.2014 | § 9 | aufgehoben | Abl. 2013, S. 1800 |
+| 02.07.2012 | 01.01.2014 | § 12 Abs. 1 | geändert | Abl. 2013, S. 1800 |
+| 02.07.2012 | 01.01.2014 | § 19 Abs. 2 | geändert | Abl. 2013, S. 1800 |
+| 02.07.2012 | 01.01.2014 | § 19 Abs. 3 | eingefügt | Abl. 2013, S. 1800 |
+| 03.12.2013 | 01.01.2014 | § 1 Abs. 3 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 2 | Titel geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 2 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 6 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 12 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 13 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 15 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 19 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+| 03.12.2013 | 01.01.2014 | § 19 Abs. 1 | geändert | Abl. 2013, S. 1801 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.08.1998 | 01.04.1999 | Erstfassung | Abl. 1999, S. 483 |
+| § 1 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 2 | 03.12.2013 | 01.01.2014 | Titel geändert | Abl. 2013, S. 1801 |
+| § 2 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 6 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 9 | 02.07.2012 | 01.01.2014 | aufgehoben | Abl. 2013, S. 1800 |
+| § 12 Abs. 1 | 02.07.2012 | 01.01.2014 | geändert | Abl. 2013, S. 1800 |
+| § 12 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 13 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 15 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 19 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 19 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1801 |
+| § 19 Abs. 2 | 02.07.2012 | 01.01.2014 | geändert | Abl. 2013, S. 1800 |
+| § 19 Abs. 3 | 02.07.2012 | 01.01.2014 | eingefügt | Abl. 2013, S. 1800 |
+
+[^1]: SR 211.432.2.
+[^2]: In Kraft getreten am 1. April 1999 (Amtsblatt 1999, S. 480).
+[^3]: Amtsblatt 1999, S. 483.
