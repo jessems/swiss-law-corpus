@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85034/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik (Ik-GBV) 1
 (Vom 14. März 2006)
 
-Der Regierungsrat des Kantons Schwyz,2
+Der Regierungsrat des Kantons Schwyz, 2
 gestützt auf die Eidgenössische Grundbuchverordnung vom 23. September
-2011 (GBV)3 sowie § 79 Abs. 3 des Einführungsgesetzes zum Zivilgesetzbuch
-vom 14. September 1978 (EGzZGB),4
+2011 (GBV) 3 sowie § 79 Abs. 3 des Einführungsgesetzes zum Zivilgesetzbuch
+vom 14. September 1978 (EGzZGB), 4
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -24,7 +24,6 @@ I. Allgemeine Bestimmungen
 
 Grundsatz
 
-1
 Das Grundbuch wird im Kanton Schwyz einheitlich mittels Informatik geführt
 (informatisiertes Grundbuch).
 2
@@ -32,12 +31,12 @@ Zu diesem Zweck werden die Daten des Papiergrundbuchs in elektronische
 Form überführt (Ersterfassung) und so gehalten (Betrieb).
 3
 Der Regierungsrat bestimmt in Absprache mit den Bezirken und der Aufsichtsbehörde die im Kanton Schwyz eingesetzte Software und die Schnittstellen.
+1
 
 §2
 
 Datenersterfassung
 
-1
 Reihenfolge, Beginn und angestrebte Dauer der Datenersterfassung in den
 Grundbuchkreisen werden im Rahmen der Projektorganisation ‚Einführung des
 Informatik-Grundbuchs im Kanton Schwyz‘ einvernehmlich zwischen den verantwortlichen Grundbuchverwaltern, Bezirken und der Projektleitung festgelegt.
@@ -45,6 +44,7 @@ Informatik-Grundbuchs im Kanton Schwyz‘ einvernehmlich zwischen den verantwort
 Die Ablösung des Papiergrundbuchs erfolgt laufend mit der Validierung eines
 ersterfassten Grundstücks oder gemeindeweise auf ein bestimmtes Datum hin
 jeweils durch den zuständigen Grundbuchverwalter.
+1
 
 §3
 
@@ -65,7 +65,7 @@ eidgenössischen Grundbuchs verlegt werden.
 Dienstbarkeiten und Grundlasten
 
 Bei der Ersterfassung von Dienstbarkeiten und Grundlasten werden die Stichworte unter Wahrung des Inhalts den Bedürfnissen der informatisierten Grundbuchführung angepasst.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -99,9 +99,8 @@ e) der Güterstand.
 
 Amtliche Vermessung und Gebäudeattribute
 
-1
 Das Datenmodell der amtlichen Vermessung des Kantons Schwyz gemäss
-Technischer Verordnung über die amtliche Vermessung8 kann in der Ebene
+Technischer Verordnung über die amtliche Vermessung 8 kann in der Ebene
 Bodenbedeckung durch eine detailliertere Gebäudeattributierung ergänzt werden.
 2
 Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, des Amtes für Vermessung und Geoinformation sowie der
@@ -109,6 +108,7 @@ Abteilung Grundstückschätzung der Steuerverwaltung.
 3
 Allfällige Kosten der Ersterfassung dieser Daten gehen zu Lasten der Bezirke,
 die Nachführung zu Lasten des jeweiligen Auftraggebers.
+1
 
 §99
 
@@ -127,7 +127,7 @@ Erweiterter Zugang
 Der Regierungsrat ist zuständig für den Abschluss von besonderen Vereinbarungen über den erweiterten Zugang mit den in Art. 28 Abs. 1 GBV aufgeführten
 Personen. Er kann seine Kompetenzen delegieren.
 2
-Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen11 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen 11 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
 1
 
 § 11 12
@@ -164,7 +164,6 @@ mit den Bezirken in einem Geschäftsreglement.
 
 Fachaufsicht
 
-1
 Das Kantonsgericht
 a) erlässt die erforderlichen Fachweisungen an die Grundbuchverwalter für die
 Ersterfassung und das Führen des Grundbuchs mit Informatikmitteln,
@@ -175,8 +174,9 @@ a) überwacht die Einführung des Informatikgrundbuchs im Kanton Schwyz,
 b) entwirft und beantragt die erforderlichen Fachweisungen,
 c) berichtet dem Kantonsgericht alljährlich über den Stand der Ersterfassung
 und den Betrieb des Informatikgrundbuchs.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -199,38 +199,39 @@ Das Sicherheitsdepartement legt dem Regierungsrat nach Anhörung der Bezirke ein
 
 Datensicherheit
 
-1
 Während der Führung des Grundbuchs mit Informatikmitteln ist der Betreiber
 der Software im Rahmen der abgeschlossenen Verträge verantwortlich für die
 betriebliche Sicherheit und Sicherung der Daten.
 2
 Die Langzeitarchivierung erfolgt nach den Vorgaben des Eidgenössischen Amtes für Grundbuch- und Bodenrecht.
+1
 
 IV. Übergangs- und Schlussbestimmungen
-§ 16
+§ 16 14
 
 Bestand bisherigen Rechts
 
 Das Papiergrundbuch wird bis zu seiner Ablösung nach bisherigem Recht
 weitergeführt.
 2
-Die Bestimmungen der Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,14 insbesondere
-§§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
+Die Bestimmungen des Gesetzes über die Bereinigung der dinglichen Rechte,
+die Anlage und Führung des eidgenössischen Grundbuchs, 15 insbesondere §§ 49
+ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
 1
 
 § 17
 
 Veröffentlichung und Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.15
+Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft. 16
+1
 
 1
-GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e) und vom 13. Dezember 2011
-(Umsetzung Teilrevison ZGB, GS23-23a).
+
+GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevison ZGB, GS23-23a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Fassung vom 13. Dezember 2011.
 3
@@ -247,26 +248,29 @@ Abs. 2 in der Fassung vom 13. Dezember 2011.
 SR 211.432.21.
 9
 Fassung vom 13. Dezember 2011.
-10
-Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am
-13. Dezember 2011.
 
 4
 
 213.401
-11
+10
 
+Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am
+13. Dezember 2011.
+11
 SRSZ 213.512.
+12
 Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
 13
 Abs. 3 in der Fassung vom 17. Juni 2008.
 14
-SRSZ 213.410.
+Abs. 2 in der Fassung vom 17. Dezember 2013.
 15
-Abl 2006 517. Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und
-vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft getreten.
-12
+SRSZ 213.410.
+16
+Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13.
+Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
