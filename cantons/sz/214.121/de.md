@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.121"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/86131/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17520"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf die kantonale Verordnung über Geoinformation vom 24. Juni 2010 (KVGeoi)[^2] und die Verordnung über die amtliche Vermessung vom 18. November 1992 (VAV),[^3]
+gestützt auf das kantonale Geoinformationsgesetz vom 24. Juni 2010 (KGeoiG)[^2] und die Verordnung über die amtliche Vermessung vom 18. November 1992 (VAV),[^3]
 
 beschliesst:
 
@@ -69,7 +69,7 @@ Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die
 
 ###### § 6 Haftung
 
-Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KVGeoi haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^6]
+Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^6]
 
 # II. Vermarkung und Unterhalt
 
@@ -115,7 +115,7 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 <sup>2</sup> Das AVG lädt das AWN sowie die betroffenen Gemeinden und Bezirke zum Mitbericht ein.
 
-<sup>3</sup> Der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen nach Art. 67 TVAV wird analog dem Verfahren für Ersterhebungen nach § 33 KVGeoi öffentlich aufgelegt.
+<sup>3</sup> Der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen nach Art. 67 TVAV wird analog dem Verfahren für Ersterhebungen nach § 33 KGeoiG öffentlich aufgelegt.
 
 ###### § 14 Ausscheidung und Anmerkung im Grundbuch
 
@@ -178,9 +178,9 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 ###### § 19 Nachführung während laufenden Arbeiten in der AV
 
-<sup>1</sup> Ein Auftraggeber kann für eine Mutation während laufenden Arbeiten gemäss § 24 Abs. 2 Bst. a KVGeoi einen anderen Geometer wählen.
+<sup>1</sup> Ein Auftraggeber kann für eine Mutation während laufenden Arbeiten gemäss § 24 Abs. 2 Bst. a KGeoiG einen anderen Geometer wählen.
 
-<sup>2</sup> Der mit der Mutation beauftragte Geometer hat die Nachführungsarbeiten mit dem Geometer abzusprechen, welcher die Arbeiten nach § 24 Abs. 2 Bst. a KVGeoi durchführt.
+<sup>2</sup> Der mit der Mutation beauftragte Geometer hat die Nachführungsarbeiten mit dem Geometer abzusprechen, welcher die Arbeiten nach § 24 Abs. 2 Bst. a KGeoiG durchführt.
 
 ## 2. Vorgänge der Nachführung
 
@@ -334,7 +334,7 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 ###### § 41 Informationswesen bei Erneuerungen
 
-<sup>1</sup> Bei Erneuerungen nach § 50 KVGeoi und Erneuerungen mit laufenden Werkverträgen bei Inkraftsetzung dieser Verordnung werden die Grundeigentümer gemäss § 11 dieser Verordnung informiert.
+<sup>1</sup> Bei Erneuerungen nach § 50 KGeoiG und Erneuerungen mit laufenden Werkverträgen bei Inkraftsetzung dieser Verordnung werden die Grundeigentümer gemäss § 11 dieser Verordnung informiert.
 
 <sup>2</sup> Die Kosten der Information der Grundeigentümer übernehmen die Gemeinde und der Kanton je zur Hälfte.
 
@@ -358,8 +358,8 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>2</sup> Sie tritt am 1. Juli 2012 in Kraft.[^17]
 
-[^1]: GS 23-38.
-[^2]: SRSZ 214.010.
+[^1]: GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 214.110.
 [^3]: SR 211.432.2.
 [^4]: SR 211.432.21.
 [^5]: SR 211.432.261.
@@ -374,4 +374,4 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 [^14]: GS 19-109.
 [^15]: GS 19-406.
 [^16]: SRSZ 213.512; GS 16-653.
-[^17]: Abl 2012 1549.
+[^17]: Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
