@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/65681/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. Februar 2013)
+vom 4. Juni 2002 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -55,7 +55,7 @@ Staatsarchiv:
 Archivierung der Unterlagen und archivische Information und
 Dokumentation von Kantonsrat, Regierungsrat und kantonaler
 Verwaltung sowie (teilweise) der Gerichte,
-1
+1)
 
 GDB 133.11
 
@@ -64,45 +64,28 @@ OGS 2002, 33
 133.111
 2.
 
-Sammeln von Quellen zur Kantonsgeschichte und von
-Amtsdruckschriften,
+Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
 3.
-Beratung von Gemeinden und Korporationen in der
-Schriftgutverwaltung und Übernahme von Deposita von
-öffentlich-rechtlichen Körperschaften und Privaten;
+Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten;
 d.
 Finanzkontrolle:
 1.
-Organ der allgemeinen Finanzaufsicht von Kantonsrat,
-Regierungsrat und Gerichte,
+Organ der allgemeinen Finanzaufsicht von Kantonsrat, Regierungsrat und Gerichte,
 2.
 Buchprüfung und Revisionen,
 3.
-Mitwirkung bei der Aufsicht und beim Controlling über die
-Geschäftsführung von Regierungsrat und kantonaler
-Verwaltung,
-4. * Sekretariat
-der
-Geschäftsund
-Rechnungsprüfungskommission (GRPK);
+Mitwirkung bei der Aufsicht und beim Controlling über die Geschäftsführung von Regierungsrat und kantonaler Verwaltung,
+4. * Sekretariat der Geschäfts- und Rechnungsprüfungskommission (GRPK);
 e. * Ratssekretariat des Kantonsrats:
 1.
 Planung und Organisation der Sitzungen des Kantonsrats, der
 Ratsleitung sowie in Verbindung mit der Staatskanzlei und den
 Departementen Koordination der Kommissionssitzungen,
 2.
-Protokollführung und Sekretariat für Kantonsrat und
-Ratsleitung,
+Protokollführung und Sekretariat für Kantonsrat und Ratsleitung,
 3.
 Beratung in Rechts- und Verfahrensfragen sowie Vermittlung
-von
-Dokumentationen
-und
-Auskünften
-aus
-der
-Staatsverwaltung für Ratspräsidium, Kommissionen und
-Ratsmitglieder,
+von Dokumentationen und Auskünften aus der Staatsverwaltung für Ratspräsidium, Kommissionen und Ratsmitglieder,
 4.
 Sekretariat der Rechtspflegekommission (RPK) sowie der
 Kommission für strategische Planung und Aussenbeziehungen
@@ -121,45 +104,26 @@ Dem Finanzdepartement (FD) sind folgende Aufgabenbereiche zugeteilt:
 a. * Departementssekretariat:
 1. * …
 2. * E-Government;
+b.
+Personalamt:
+1. * Personalwesen u.a. mit: Personaladministration und -rekrutierung, Personalrecht, Personalinformation, Personalentwicklung, Lehrlinge, Personenversicherungen, berufliche Vorsorge,
 
 2
 
 133.111
-b.
-
-Personalamt:
-1. * Personalwesen
-u.a.
-mit:
-Personaladministration
-und
--rekrutierung,
-Personalrecht,
-Personalinformation,
-Personalentwicklung, Lehrlinge, Personenversicherungen,
-berufliche Vorsorge,
 2.
-Verwaltungsorganisation
-mit:
-Führungsstruktur
-und
--instrumente, Organisationsentwicklung;
+
+Verwaltungsorganisation mit: Führungsstruktur und -instrumente, Organisationsentwicklung;
 c.
 Finanzverwaltung:
 1.
-Finanzund
-Rechnungswesen
-(eingeschlossen
-Finanzplanung),
+Finanz- und Rechnungswesen (eingeschlossen Finanzplanung),
 2.
 Lohnbuchhaltung,
 3.
 Finanzausgleich,
 4.
-Staatshaftung,
-Verantwortlichkeit,
-Sachund
-Haftpflichtversicherungen,
+Staatshaftung, Verantwortlichkeit, Sach- und Haftpflichtversicherungen,
 5. * …
 6.
 Beschaffung von Büromaterial und -maschinen,
@@ -167,8 +131,7 @@ Beschaffung von Büromaterial und -maschinen,
 Verwaltung des Lotterie-Fonds,
 8.
 allgemeine Verwaltungsgebühren, Salzregal,
-9. * Steuerbezug mit: Inkasso in Strafsachen, Inkasso in
-Opferhilfesachen,
+9. * Steuerbezug mit: Inkasso in Strafsachen, Inkasso in Opferhilfesachen,
 10. Postdienstleistungen,
 11. Banken, Bankdienstleistungen;
 d. * Steuerverwaltung:
@@ -196,24 +159,14 @@ Schwangerschaftsberatung und Prävention/Sexualpädagogik,
 Kranken- und Unfallversicherung,
 9.
 Bewilligungen für Berufe der Gesundheitspflege,
+10. Bestattungen,
+11. Tierschutz,
+12. Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
+
 3
 
 133.111
-10.
-11.
-12.
-
-Bestattungen,
-Tierschutz,
-Kontrolle
-Lebensmittel
-und
-Gebrauchsgegenstände
-(eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
-13. * Tierseuchenbekämpfung
-(eingeschlossen
-Viehhandel,
-Hundehaltung), Fleischhygiene,
+13. * Tierseuchenbekämpfung (eingeschlossen Viehhandel, Hundehaltung), Fleischhygiene,
 14. * Prämienverbilligung in der Krankenversicherung.
 2
 
@@ -235,8 +188,7 @@ Art. 3
 
 Sicherheits- und Justizdepartement *
 
-Dem Sicherheits- und Justizdepartement (SJD) sind folgende
-Aufgabenbereiche zugeteilt: *
+Dem Sicherheits- und Justizdepartement (SJD) sind folgende Aufgabenbereiche zugeteilt: *
 a.
 Departementssekretariat:
 1. * …
@@ -244,45 +196,25 @@ b. * Amt für Justiz:
 1.
 Verfassungsrecht,
 2. * Volksrechte mit: Initiative und Referendum (Durchführung
-durch
-Staatskanzlei),
-Wahlund
-Abstimmungsrecht
-(Durchführung durch Staatskanzlei),
+durch Staatskanzlei), Wahl- und Abstimmungsrecht (Durchführung durch Staatskanzlei),
 3. * …
 4.
 Enteignungsrecht,
-5. * Datenschutzrecht (ohne Beauftragte oder Beauftragter für
-Datenschutz),
+5. * Datenschutzrecht (ohne Beauftragte oder Beauftragter für Datenschutz),
 6.
-Gerichtsorganisation
-mit:
-Zivil-,
-Strafund
-Verwaltungsrechtsverfahren (ohne Gerichtsverwaltung),
+Gerichtsorganisation mit: Zivil-, Straf- und Verwaltungsrechtsverfahren (ohne Gerichtsverwaltung),
 7. * Beurkundungsrecht und Anwaltsrecht,
-8. * Strafrecht
-mit:
-Strafund
-Massnahmenvollzug,
-Bewährungshilfe, Gefängnisverwaltung, Begnadigungen,
+8. * Strafrecht mit: Straf- und Massnahmenvollzug, Bewährungshilfe, Gefängnisverwaltung, Begnadigungen,
 9.
 Bürgerrecht,
+10. * Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische
+Aufsicht) und Wasserversorgungsgenossenschaften (ohne
+technische Aufsicht), ohne Wuhrgenossenschaften,
 
 4
 
 133.111
-10. * Aufsicht über Gemeinden, Korporationen, Teilsamen und
-Alpgenossenschaften, Flurgenossenschaften (ohne technische
-Aufsicht) und Wasserversorgungsgenossenschaften (ohne
-technische Aufsicht), ohne Wuhrgenossenschaften,
-11. * Zivilrecht
-mit:
-zivilrechtliche
-Verhältnisse
-(Zivilstand,
-Namensänderung), Schlichtungswesen (unter Vorbehalt der
-Aufsicht durch das Obergericht),
+11. * Zivilrecht mit: zivilrechtliche Verhältnisse (Zivilstand, Namensänderung), Schlichtungswesen (unter Vorbehalt der Aufsicht durch das Obergericht),
 12. Einwohnerkontrolle,
 13. * Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht
 durch das Obergericht),
@@ -291,16 +223,10 @@ durch das Obergericht),
 16. * Opferhilfe (Entschädigung und Genugtuung);
 c. * Kantonspolizei:
 1.
-Kantonspolizei mit: Kriminal- sowie Verkehrs- und
-Sicherheitspolizei, Handel mit Waffen, Munition und
-Sprengstoffen,
-2. * Militär und Bevölkerungsschutz mit: Koordination der
-Partnerorganisationen
-im
-Bevölkerungsschutz,
-Militärverwaltung (mit Kreiskommando, Wehrpflichtersatz,
-Zeughausverwaltung), Zivilschutz; Feuerwehr, Feuerpolizei
-(Massnahmen bei erhöhter Brandgefahr), Feuerwehrkasse;
+Kantonspolizei mit: Kriminal- sowie Verkehrs- und Sicherheitspolizei, Handel mit Waffen, Munition und Sprengstoffen,
+2. * Militär und Bevölkerungsschutz mit: Koordination der Partnerorganisationen im Bevölkerungsschutz, Militärverwaltung (mit
+Kreiskommando, Wehrpflichtersatz, Zeughausverwaltung), Zivilschutz; Feuerwehr, Feuerpolizei (Massnahmen bei erhöhter
+Brandgefahr), Feuerwehrkasse;
 d. * …
 e. * …
 f.
@@ -311,26 +237,20 @@ aus dem Alkoholzehntel,
 2. * Beratungen mit: Opferhilfe (Anlaufstelle), Beratung Betagter,
 Behinderter und psychisch Kranker,
 3.
-Kinderund
-Jugendheime
-(Heimvereinbarung),
-Behinderteneinrichtungen, Pflegekinderaufsicht,
+Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
 4. * Adoption,
-5. * Kindes- jund Erwachsenenschutz mit: fürsorgerischer
-Unterbringung, internationaler Kindesentführung,
+5. * Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
 6.
 Betreuung für Asylsuchende und Flüchtlinge,
+8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Gleichstellung von Frau und Mann, Beratungen mit
+Suchtberatung sowie Jugend- und Familienberatung, Ehe- und
+Lebensberatung;
+7. * …
 
 5
 
 133.111
-8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration,
-Fahrende, Gleichstellung von Frau und Mann, Beratungen mit
-Suchtberatung sowie Jugend- und Familienberatung, Ehe- und
-Lebensberatung;
-7. * …
-g. * Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das
-Obergericht):
+g. * Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
 1.
 Strafverfolgung,
 2.
@@ -342,19 +262,12 @@ a. * …
 b. * kantonaler Führungsstab;
 c. * Verkehrssicherheitszentrum Obwalden/Nidwalden:
 1.
-Zulassung
-von
-Personen
-und
-Fahrzeugen
-Strassenverkehr und zur Schifffahrt,
+Zulassung von Personen und Fahrzeugen zum Strassenverkehr und zur Schifffahrt,
 2.
 Erhebung der Fahrzeug- und der Schiffssteuer,
 3. * Administrativmassnahmen im Strassenverkehr.
 Art. 4 *
 1
-
-zum
 
 Volkswirtschaftsdepartement
 
@@ -364,11 +277,7 @@ a.
 Departementssekretariat:
 1.
 Aussenbeziehungen: Konferenz der Kantonsregierungen
-(KdK),
-Zentralschweizer
-Regierungskonferenz
-(ZRK),
-Regierungskonferenz der Gebirgskantone (RKGK), Europa,
+(KdK), Zentralschweizer Regierungskonferenz (ZRK), Regierungskonferenz der Gebirgskantone (RKGK), Europa,
 2.
 Wirtschaftsförderung,
 3. * wirtschaftliche Landesversorgung,
@@ -378,8 +287,7 @@ Volkswirtschaftsamt:
 1.
 Regionalpolitik, Investitionshilfe für das Berggebiet,
 2.
-Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]),
-Submissionsvorschriften,
+Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]), Submissionsvorschriften,
 3.
 Tourismus,
 4.
@@ -387,6 +295,11 @@ Wohnbau- und Eigentumsförderung,
 5. * …
 6.
 Statistik,
+7. * Handelsregister, Stiftungsaufsicht, Amtsnotariat,
+8. * Grundstückerwerb durch Personen im Ausland,
+9. * Grundbuch und Vermessung,
+10. * GIS-Koordination, Landinformationssystem,
+
 6
 
 133.111
@@ -395,43 +308,20 @@ c.
 
 d.
 
-7. * Handelsregister, Stiftungsaufsicht, Amtsnotariat,
-8. * Grundstückerwerb durch Personen im Ausland,
-9. * Grundbuch und Vermessung,
-10. * GIS-Koordination, Landinformationssystem,
-11. * Öffentlicher Verkehr mit: Planung und Umsetzung der
-Leistungen
-des
-öffentlichen
-Verkehrs
-(Infrastruktur,
-Rollmaterial und Angebot), Vollzug der kantonalen Aufgaben
-gemäss Eisenbahngesetz, Konzessionen und kantonale
-Bewilligungen, Angebotsbestellungen und -vereinbarungen,
-Fahrplanwesen, Tarifverbund;
+11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
+Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen, Angebotsbestellungen und -vereinbarungen, Fahrplanwesen, Tarifverbund;
 Amt für Arbeit:
 1.
 Arbeitsrecht, Arbeitsmarkt,
 2.
-Arbeitsvermittlung,
-Arbeitslosenversicherung,
-Zivildiensteinsätze,
+Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
 3. * Aufenthalt und Niederlassung von ausländischen Personen mit
 Zwangsmassnahmen im Ausländerrecht,
 4.
 Transnationale Ehe- und Partnerschaftsvermittlung,
 5.
-Marktund
-Reisendengewerbe
-mit:
-Geschicklichkeitsspielautomaten, Spielbanken und Spiellokale,
-6.
-Gastgewerbe,
-Handel
-mit
-alkoholischen
-Getränken,
-Campingplätze,
+Markt- und Reisendengewerbe mit: Geschicklichkeitsspielautomaten, Spielbanken und Spiellokale,
+6. * Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze, Bergführerwesen und Anbieten weiterer Risikoaktivitäten,
 7. * Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,
 8. * vorbeugender Brandschutz (ausgenommen Massnahmen bei
 erhöhter Brandgefahr),
@@ -441,63 +331,24 @@ Sonntagsruhe, Ladenöffnung,
 11. Preiskontrolle,
 12. * Konsumkredit,
 13. * Lotterien,
-14. * allgemeine
-Kantonsbeiträge
-und
-Vergabungen
-(eingeschlossen Entwicklungshilfe und humanitäre Hilfe);
+14. * allgemeine Kantonsbeiträge und Vergabungen (eingeschlossen Entwicklungshilfe und humanitäre Hilfe);
 Amt für Landwirtschaft und Umwelt:
 1.
 Agrarpolitik,
-2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung,
-Milchwirtschaft,
-Alpwirtschaft,
-Pflanzenbau,
-Weinbau,
-Ökologie, Tier- und Gewässerschutz in der Landwirtschaft,
-Bodenschutz in der Landwirtschaft, Hauswirtschaft (Beratung
-im ländlichen Raum),
-
+2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tierund Gewässerschutz in der Landwirtschaft, Bodenschutz in der
+Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
+3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
 7
 
 133.111
-3. * Strukturverbesserungen
-und
-Fördermassnahmen
-mit:
-Finanzhilfen
-(Beiträge,
-Investitionskredite,
-Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im
-ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen
-im
-Berggebiet),
-Absatzförderung,
-Innovationsbeiträge,
-Förderung der Tierzucht,
 4. * …
 5.
 Bodenrecht und Pachtrecht,
 6.
-Allgemeine
-und
-ökologische
-Direktzahlungen
-mit:
-Agrardatenerhebung,
+Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
 7.
-Umweltschutz
-mit:
-Luftreinhaltung,
-Lärmschutz,
-Störfallvorsorge,
-nichtionisierende
-Strahlen,
-Abfallbewirtschaftung,
-Sonderabfälle,
-wassergefährdende
-Flüssigkeiten, qualitativer und quantitativer Gewässerschutz,
-Bodenschutz, umweltgefährdende Stoffe, Organismen,
+Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
+quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
 8.
 Fischerei,
 9.
@@ -508,28 +359,18 @@ Dem Volkswirtschaftsdepartement ist zugewiesen:
 a.
 Ausgleichskasse:
 1.
-Sozialversicherung
-(AHV,
-IV,
-EO,
-eingeschlossen
-Ergänzungsleistungen und Familienausgleichskasse);
+Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen und Familienausgleichskasse);
 b. * …
 Art. 5
 1
 
 Bildungs- und Kulturdepartement
 
-Dem Bildungs- und Kulturdepartement (BKD) sind folgende
-Aufgabenbereiche zugeteilt:
+Dem Bildungs- und Kulturdepartement (BKD) sind folgende Aufgabenbereiche zugeteilt:
 a.
 Departementssekretariat:
 1.
-höhere
-Fachschulen,
-Fachhochschulen,
-Hochschulen,
-Lehrerinnen- und Lehrerbildung,
+höhere Fachschulen, Fachhochschulen, Hochschulen, Lehrerinnen- und Lehrerbildung,
 2.
 Ausbildungsbeiträge (Stipendien und Darlehen),
 3.
@@ -544,9 +385,6 @@ Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
 Privatschulen und Privatunterricht (Aufsicht),
 5.
 Schulpsychologischer Dienst, Psychomotoriktherapie,
-8
-
-133.111
 6.
 Logopädischer Dienst,
 7.
@@ -556,6 +394,9 @@ Kantonsschule, Mittelschulen;
 c. * Amt für Berufsbildung:
 1.
 Lehraufsicht,
+8
+
+133.111
 2.
 berufliche Grundausbildung, Berufsmaturität,
 3.
@@ -581,17 +422,14 @@ Bau- und Raumentwicklungsdepartement
 
 1
 
-Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
-Aufgabenbereiche zugeteilt:
+Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende Aufgabenbereiche zugeteilt:
 a. * Departementssekretariat:
 1. * …
 2. * …
 b.
 Hoch und Tiefbauamt:
 1.
-Liegenschaftsverwaltung mit: Miete, Pacht, Erwerb und
-Verkauf von Liegenschaften, Rechtsgeschäfte mit dinglichem
-Charakter, Inanspruchnahme öffentlicher Plätze,
+Liegenschaftsverwaltung mit: Miete, Pacht, Erwerb und Verkauf von Liegenschaften, Rechtsgeschäfte mit dinglichem Charakter, Inanspruchnahme öffentlicher Plätze,
 2.
 Hochbau mit: Planung und Bau, Gebäudebewirtschaftung
 (baulicher Unterhalt, Mobiliar und Ausstattung), Hauswart- und
@@ -600,18 +438,9 @@ Reinigungsdienst,
 Energie,
 4.
 Bergregal,
-5. * Kantons- und Nationalstrassen (inklusiv Radwege von
-kantonaler Bedeutung) mit: Projektierung, Bau, Betrieb und
-Unterhalt, Landerwerb,
+5. * Kantons- und Nationalstrassen (inklusiv Radwege von kantonaler Bedeutung) mit: Projektierung, Bau, Betrieb und Unterhalt, Landerwerb,
 6.
-Strassenbeiträge
-(aus
-Treibstoffzollanteilen
-und
-Verkehrsabgaben);
-9
-
-133.111
+Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben);
 7. * …
 c. * Amt für Wald und Landschaft:
 1.
@@ -620,15 +449,15 @@ Waldentwicklung,
 Waldnutzung und Waldpflege,
 3.
 Strukturverbesserungen,
+9
+
+133.111
 4.
+
 Aus- und Weiterbildung des Forstpersonals, Beratung der
 Waldeigentümer,
 5.
-Förderungsmassnahmen
-(forstliche
-Beiträge
-und
-Investitionskredite),
+Förderungsmassnahmen (forstliche Beiträge und Investitionskredite),
 6.
 Forstschutz, Vollzug Stoffverordnung, Bodenschutz im Wald,
 7.
@@ -636,22 +465,9 @@ Natur- und Landschaftsschutz (eingeschlossen Pilzschutz),
 8.
 Wildtiere (Artenschutz und Jagd),
 9.
-Schutz
-vor
-Naturgefahren
-(Gefahrenkartierung
-und
--beurteilung,
-forstlicher
-Bachund
-Hangverbau,
-Steinschlagverbau, Lawinenverbau),
-10. Wasserbau
-(mit
-Wuhrgenossenschaften)
-und
-Gewässeraufsicht (eingeschlossen Aufsicht über Stauanlagen,
-Gewässerraum und Gewässerrevitalisierung);
+Schutz vor Naturgefahren (Gefahrenkartierung und -beurteilung, forstlicher Bach- und Hangverbau, Steinschlagverbau,
+Lawinenverbau),
+10. Wasserbau (mit Wuhrgenossenschaften) und Gewässeraufsicht (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und Gewässerrevitalisierung);
 11. Forstpolizei, Walderhaltung.
 12. * …
 13. * …
@@ -665,27 +481,16 @@ Bau- und Planungsrecht (eingeschlossen Genehmigung von
 Bau- und Erschliessungsreglementen),
 2.
 Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
-3. * Gesamtverkehrsplanung
-im
-Bereich:
-der
-kantonalen
-Richtplanung, der Beteiligung an der Sachplanung Verkehr des
-Bundes,
-4. * Verkehrsplanung im Bereich: der Rad-, Fuss- und
-Wanderwege von kantonaler Bedeutung, der Strassen von
-kantonaler Bedeutung,
-5. * Transportanlagen (Seilbahnen und Skilifte), Leitungen,
-Luftfahrt
-(Flugeinrichtungen
-und
--hindernisse,
-Aussenlandungen im Gebirge),
+3. * Gesamtverkehrsplanung im Bereich: der kantonalen Richtplanung, der Beteiligung an der Sachplanung Verkehr des Bundes,
+4. * Verkehrsplanung im Bereich: der Rad-, Fuss- und Wanderwege von kantonaler Bedeutung, der Strassen von kantonaler Bedeutung,
+5. * Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt (Flugeinrichtungen und -hindernisse, Aussenlandungen
+im Gebirge),
+6. * Telekommunikationsanlagen,
+7. * Baukoordination.
+
 10
 
 133.111
-6. * Telekommunikationsanlagen,
-7. * Baukoordination.
 2. Gliederung
 Art. 7
 
@@ -694,8 +499,7 @@ Organigramme
 1
 
 Die Gliederung der Departemente bis Stufe Dienststelle wird einheitlich
-in Organigrammen festgelegt, welche jeweils im Staatskalender
-veröffentlicht werden.
+in Organigrammen festgelegt, welche jeweils im Staatskalender veröffentlicht werden.
 3. Schlussbestimmungen
 Art. 8
 
@@ -708,7 +512,7 @@ Departemente vom 15. September 19982) werden aufgehoben.
 Art. 9
 1
 
-2
+2)
 
 Inkrafttreten
 
@@ -732,25 +536,20 @@ Abs. 1 Bst. a seit 1. Juli 2004 (OGS 2004, 57),
 - Nachtrag vom 10. Juni 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 49),
 - Nachtrag vom 12. August 2008, in Kraft seit 1. November 2008 (OGS
 2008, 74),
-- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2.
-Dezember 2008, in Kraft seit 1. Januar 2009 (OGS 2008 103, Anhang),
+- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2. Dezember
+2008, in Kraft seit 1. Januar 2009 (OGS 2008 103, Anhang),
 - die Ausführungsbestimmungen zum Bundesgesetz über internationale
-Kindesentführung und die Haager Übereinkommen zum Schutz von
-Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009
-(OGS 2009, 35),
+Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009 (OGS
+2009, 35),
 - Nachtrag vom 11. August 2009, in Kraft rückwirkend seit 1. Juli 2009
 (OGS 2009, 41),
 - Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (OGS
 2009, 48),
-- die Ausführungsbestimmungen zum Bundesgesetz über das
-Passivrauchen vom 9. Februar 2010, in Kraft seit 1. Mai 2010 (OGS
-2010, 6),
+- die Ausführungsbestimmungen zum Bundesgesetz über das Passivrauchen vom 9. Februar 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 6),
 - Nachtrag vom 9. Februar 2010, in Kraft seit 1. Juli 2010 (OGS 2010, 5),
-- die Ausführungsbestimmungen über die Anpassung des
-Verordnungsrechts des Regierungsrats an die Justizreform im Bereich
-der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur
-Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS
-2010, 86, Ziff. 1),
+- die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und
+Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6.
+Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86, Ziff. 1),
 - Nachtrag vom 14. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS
 2010, 96),
 - Nachtrag vom 31. Januar 2012, in Kraft seit 1. April 2012 (OGS 2012,
@@ -761,7 +560,13 @@ des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft
 seit 1. Januar 2013 (OGS 2012, 48),
 - Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft
 seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
+- Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft
 12
+
+133.111
+seit 1. Januar 2014 (OGS 2013, 28)
+
+13
 
 133.111
 
@@ -931,16 +736,16 @@ OGS 2008, 49
 Erlass
 Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, d.
-Art. 4 Abs. 1,
-c., 12.
+Art. 4 Abs. 1, c.,
+12.
 Art. 2 Abs. 1, a.
 Art. 2 Abs. 1, d.
 Art. 3 Abs. 1,
 b., 8.
 Art. 3 Abs. 1,
 b., 10.
-Art. 3 Abs. 1,
-c., 2.
+Art. 3 Abs. 1, c.,
+2.
 Art. 3 Abs. 1, f.,
 2.
 Art. 4
@@ -972,7 +777,7 @@ eingefügt
 
 OGS 2008, 49
 
-13
+14
 
 133.111
 
@@ -1166,8 +971,8 @@ Art. 3 Abs. 1,
 b., 7.
 Art. 3 Abs. 1,
 b., 8.
-Art. 3 Abs. 1,
-c., 2.
+Art. 3 Abs. 1, c.,
+2.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 2
 Art. 3 Abs. 2, b.
@@ -1188,15 +993,15 @@ Art. 4 Abs. 2, b.
 Art. 5 Abs. 1,
 b., 1.
 Art. 6 Abs. 1, a.
-Art. 6 Abs. 1,
-c., 14.
+Art. 6 Abs. 1, c.,
+14.
 Art. 1 Abs. 2
 
 eingefügt
 
 OGS 2008, 74
 
-14
+15
 
 133.111
 
@@ -1368,10 +1173,10 @@ OGS 2010, 86
 
 Art. 3 Abs. 1,
 b., 5.
-Art. 3 Abs. 1,
-c., 2.
-Art. 4 Abs. 1,
-c., 8.
+Art. 3 Abs. 1, c.,
+2.
+Art. 4 Abs. 1, c.,
+8.
 Art. 1 Abs. 1, e.
 Art. 3 Abs. 1,
 a., 1.
@@ -1380,23 +1185,23 @@ a., 4.
 Art. 6 Abs. 1,
 a., 2.
 Art. 6 Abs. 1, c.
-Art. 6 Abs. 1,
-c., 12.
-Art. 6 Abs. 1,
-c., 13.
-Art. 6 Abs. 1,
-c., 15.
-Art. 6 Abs. 1,
-c., 16.
-Art. 6 Abs. 1,
-c., 17.
+Art. 6 Abs. 1, c.,
+12.
+Art. 6 Abs. 1, c.,
+13.
+Art. 6 Abs. 1, c.,
+15.
+Art. 6 Abs. 1, c.,
+16.
+Art. 6 Abs. 1, c.,
+17.
 Art. 6 Abs. 1, d.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, c.
 Art. 5 Abs. 1, d.
 Art. 5 Abs. 1, e.
-Art. 4 Abs. 1,
-c., 7.
+Art. 4 Abs. 1, c.,
+7.
 Art. 3 Abs. 1,
 b., 11.
 Art. 3 Abs. 1,
@@ -1405,8 +1210,8 @@ Art. 3 Abs. 1,
 b., 16.
 Art. 3 Abs. 1, g.
 Art. 3 Abs. 2, a.
-Art. 3 Abs. 2,
-c., 3.
+Art. 3 Abs. 2, c.,
+3.
 
 eingefügt
 aufgehoben
@@ -1416,7 +1221,7 @@ OGS 2010, 86
 OGS 2010, 86
 OGS 2010, 86
 
-15
+16
 
 133.111
 
@@ -1592,8 +1397,8 @@ OGS 2010, 96
 
 Art. 2 Abs. 1,
 a., 1.
-Art. 2 Abs. 1,
-c., 5.
+Art. 2 Abs. 1, c.,
+5.
 Art. 2 Abs. 1,
 e., 1.
 Art. 3 Abs. 1, b.
@@ -1607,12 +1412,12 @@ Art. 3 Abs. 1, f.,
 8.
 Art. 4 Abs. 1,
 b., 11.
-Art. 4 Abs. 1,
-c., 3.
-Art. 4 Abs. 1,
-c., 13.
-Art. 4 Abs. 1,
-c., 14.
+Art. 4 Abs. 1, c.,
+3.
+Art. 4 Abs. 1, c.,
+13.
+Art. 4 Abs. 1, c.,
+14.
 Art. 6 Abs. 1,
 a., 1.
 Art. 6 Abs. 1,
@@ -1629,14 +1434,14 @@ Art. 6 Abs. 1,
 d., 6.
 Art. 6 Abs. 1,
 d., 7.
-Art. 2 Abs. 1,
-c., 9.
+Art. 2 Abs. 1, c.,
+9.
 
 geändert
 
 OGS 2012, 8
 
-16
+17
 
 133.111
 
@@ -1710,6 +1515,14 @@ OGS 2012, 48
 
 01.02.2013
 
+geändert
+
+OGS 2012, 69
+
+21.05.2013
+
+01.01.2014
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1726,12 +1539,14 @@ Art. 3 Abs. 1, f.,
 7.
 Art. 3 Abs. 1, f.,
 8.
+Art. 4 Abs. 1, c.,
+6.
 
 geändert
 
-OGS 2012, 69
+OGS 2013, 28
 
-17
+18
 
 133.111
 
@@ -1762,10 +1577,10 @@ Art. 2 Abs. 1,
 a., 2.
 Art. 2 Abs. 1,
 b., 1.
-Art. 2 Abs. 1,
-c., 5.
-Art. 2 Abs. 1,
-c., 9.
+Art. 2 Abs. 1, c.,
+5.
+Art. 2 Abs. 1, c.,
+9.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1,
 d., 3.
@@ -1937,7 +1752,7 @@ OGS 2008, 49
 OGS 2008, 49
 OGS 2008, 49
 
-18
+19
 
 133.111
 
@@ -1977,12 +1792,12 @@ b., 13.
 Art. 3 Abs. 1,
 b., 16.
 Art. 3 Abs. 1, c.
-Art. 3 Abs. 1,
-c., 2.
-Art. 3 Abs. 1,
-c., 2.
-Art. 3 Abs. 1,
-c., 2.
+Art. 3 Abs. 1, c.,
+2.
+Art. 3 Abs. 1, c.,
+2.
+Art. 3 Abs. 1, c.,
+2.
 Art. 3 Abs. 1, d.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
@@ -2157,7 +1972,7 @@ geändert
 
 OGS 2010, 96
 
-19
+20
 
 133.111
 
@@ -2186,8 +2001,8 @@ Art. 3 Abs. 2
 Art. 3 Abs. 2, a.
 Art. 3 Abs. 2, b.
 Art. 3 Abs. 2, c.
-Art. 3 Abs. 2,
-c., 3.
+Art. 3 Abs. 2, c.,
+3.
 Art. 4
 Art. 4 Abs. 1,
 a., 3.
@@ -2209,10 +2024,10 @@ Art. 4 Abs. 1,
 b., 10.
 Art. 4 Abs. 1,
 b., 11.
-Art. 4 Abs. 1,
-c., 3.
-Art. 4 Abs. 1,
-c., 7.
+Art. 4 Abs. 1, c.,
+3.
+Art. 4 Abs. 1, c.,
+6.
 
 14.12.2010
 
@@ -2374,15 +2189,15 @@ geändert
 
 OGS 2010, 96
 
-09.02.2010
+21.05.2013
 
-01.05.2010
+01.01.2014
 
 geändert
 
-OGS 2010, 6
+OGS 2013, 28
 
-20
+21
 
 133.111
 
@@ -2396,14 +2211,16 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 4 Abs. 1,
-c., 8.
-Art. 4 Abs. 1,
-c., 12.
-Art. 4 Abs. 1,
-c., 13.
-Art. 4 Abs. 1,
-c., 14.
+Art. 4 Abs. 1, c.,
+7.
+Art. 4 Abs. 1, c.,
+8.
+Art. 4 Abs. 1, c.,
+12.
+Art. 4 Abs. 1, c.,
+13.
+Art. 4 Abs. 1, c.,
+14.
 Art. 4 Abs. 1,
 d., 2.
 Art. 4 Abs. 1,
@@ -2430,14 +2247,20 @@ b., 5.
 Art. 6 Abs. 1,
 b., 7.
 Art. 6 Abs. 1, c.
-Art. 6 Abs. 1,
-c., 12.
-Art. 6 Abs. 1,
-c., 13.
-Art. 6 Abs. 1,
-c., 14.
-Art. 6 Abs. 1,
-c., 15.
+Art. 6 Abs. 1, c.,
+12.
+Art. 6 Abs. 1, c.,
+13.
+Art. 6 Abs. 1, c.,
+14.
+
+09.02.2010
+
+01.05.2010
+
+geändert
+
+OGS 2010, 6
 
 02.12.2008
 
@@ -2599,15 +2422,7 @@ aufgehoben
 
 OGS 2008, 49
 
-20.10.2009
-
-01.12.2009
-
-aufgehoben
-
-OGS 2009, 48
-
-21
+22
 
 133.111
 
@@ -2621,10 +2436,12 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 6 Abs. 1,
-c., 16.
-Art. 6 Abs. 1,
-c., 17.
+Art. 6 Abs. 1, c.,
+15.
+Art. 6 Abs. 1, c.,
+16.
+Art. 6 Abs. 1, c.,
+17.
 Art. 6 Abs. 1, d.
 Art. 6 Abs. 1,
 d., 3.
@@ -2654,6 +2471,14 @@ aufgehoben
 OGS 2009, 48
 
 20.10.2009
+
+01.12.2009
+
+aufgehoben
+
+OGS 2009, 48
+
+20.10.2009
 14.12.2010
 
 01.12.2009
@@ -2697,4 +2522,4 @@ geändert
 
 OGS 2010, 96
 
-22
+23
