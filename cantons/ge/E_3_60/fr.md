@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/175202/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/175203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -43,9 +43,9 @@ Art. 4 Formation professionnelle
 de formation professionnelle et de perfectionnement propres à garantir ou améliorer la formation professionnelle de chaque collaborateur des offices dans la mesure exigée pour
 l'accomplissement de ses tâches.
 2 Les cours obligatoires sont, en règle générale, dispensés pendant les heures de travail et sont assumés par le budget de l'Etat.
-Art. 5 Directives
-Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offices propres à assurer la marche régulière de ceux-ci. Il définit, en particulier, les règles relatives à la tenue de
-la comptabilité, ainsi que les modalités de surveillance interne.
+Art. 5 (2) Dispositions d'exécution
+Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offices propres à assurer la marche régulière de ceux-ci. Il précise s'il y a lieu les modalités d'application de la loi
+sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, qui sont propres aux offices, notamment en matière de contrôle interne.
 
 Chapitre II Autorité de surveillance
 Art. 6 Autorité de surveillance
@@ -147,8 +147,11 @@ Entrée en vigueur
 01.01.2011
 
 27.05.2011
+04.10.2013
 
 27.09.2011
+01.01.2014
 
 Modifications :
 1. n.t. : 6/1; a. : 8/1i
+2. n.t. : 5
