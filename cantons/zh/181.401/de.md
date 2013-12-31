@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/181.401-075.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/181.401-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,7 +116,9 @@ Der Kirchenrat überwacht die Einreihungsordnung und die Entwicklung des Persona
 
 <sup>2</sup> Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den Dienst einer Kirchgemeinde oder der Landeskirche angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer im Einzelfall insgesamt drei Monate übersteigt, wobei nur die diese Dauer übersteigende Zeit berücksichtigt wird.
 
-<sup>3</sup> Die Anstellungsinstanz berechnet das fiktive Eintrittsdatum. Weisen Pfarrerinnen, Pfarrer und Angestellte gleichzeitig mehrere Arbeitsverhältnisse bei Kirchgemeinden oder der Landeskirche auf, so ist diejenige Anstellungsinstanz zuständig, die das erste Arbeitsverhältnis begründete.
+<sup>3</sup> Die Dauer der einzelnen anrechenbaren Arbeitsverhältnisse wird auf den Tag genau berechnet.[^4]
+
+<sup>4</sup> Die Anstellungsinstanz berechnet das fiktive Eintrittsdatum. Weisen Pfarrerinnen, Pfarrer und Angestellte gleichzeitig mehrere Arbeitsverhältnisse bei Kirchgemeinden oder der Landeskirche auf, so ist diejenige Anstellungsinstanz zuständig, die das erste Arbeitsverhältnis begründete.
 
 ###### § 12 Anstellung im Stundenlohn
 
@@ -158,9 +160,9 @@ Bestehen für eine Pfarrerin, einen Pfarrer, eine Angestellte oder einen Angeste
 
 <sup>2</sup> Die während der Weiterbeschäftigung geleisteten Dienstjahre werden nicht angerechnet. § 25 PVO findet keine Anwendung.
 
-<sup>3</sup> Der Lohn darf den von derselben Anstellungsinstanz vor der Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b PVO ausgerichteten Lohn nicht übersteigen. Er wird in der Regel unter Beibehaltung der Lohnklasse höchstens in der obersten Stufe des unteren Bereichs festgesetzt, bei Pfarrerinnen und Pfarrern höchstens in der Stufe 15 der Lohnklassen gemäss § 43.
+<sup>3</sup> Der Lohn darf den von derselben Anstellungsinstanz vor der Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung und § 26 Abs. 2 lit. b PVO ausgerichteten Lohn nicht übersteigen.[^5]
 
-<sup>4</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit wird der Lohn während eines Monats weiter ausgerichtet. Bei Unfall gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung[^4].
+<sup>4</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wegen Krankheit wird der Lohn während eines Monats weiter ausgerichtet. Bei Unfall gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung[^6].
 
 <sup>5</sup> Das Anstellungsverhältnis kann unter Einhaltung einer Frist von einem Monat jederzeit auf das Ende eines Monats gekündigt werden.
 
@@ -204,9 +206,7 @@ Bestehen für eine Pfarrerin, einen Pfarrer, eine Angestellte oder einen Angeste
 
 <sup>1</sup> Die Abfindung nach § 43 PVO wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
 
-<sup>2</sup> Die Abfindung wird innerhalb des folgenden Rahmens anhand der persönlichen Verhältnisse festgesetzt:
-
-| Dienstjahre: | 10–14 | 15–19 | 20–24 | ab 25 |
+| 2 der persönlichen Verhältnisse festgesetzt: Dienstjahre: | Die Abfindung wird innerhalb 10–14 | 15–19 | 20–24 | des folgenden Rahmens anhand ab 25 |
 |---|---|---|---|---|
 | Alter: |  |  |  |  |
 | 45–50 | 1–2 | 2–3 | 3–4 | 4–6 |
@@ -281,7 +281,7 @@ Das Fach- und Evaluationsgespräch sowie die Standortbestimmung dienen der Begle
 
 <sup>2</sup> Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern führt die Präsidentin oder der Präsident der Kirchenpflege die Standortbestimmung durch.
 
-<sup>3</sup> Eine Standortbestimmung findet jährlich statt.
+<sup>3</sup> Eine Standortbestimmung findet alle zwei Jahre statt.[^5]
 
 <sup>4</sup> Bei in einer Kirchgemeinde tätigen Pfarrerinnen und Pfarrern nimmt einmal pro Amtsdauer neben der Präsidentin oder dem Präsidenten der Kirchenpflege und der Pfarrerin oder dem Pfarrer die Dekanin oder der Dekan an der Standortbestimmung teil. Auf Wunsch der Präsidentin oder des Präsidenten der Kirchenpflege oder der Pfarrerin oder des Pfarrers kann die Dekanin oder der Dekan überdies an der jährlichen Standortbestimmung teilnehmen.
 
@@ -442,7 +442,7 @@ Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Be
 
 ###### § 44 Anfangslohn (§ 63 Abs. 1 PVO)
 
-<sup>1</sup> Die Anstellungsinstanz setzt den Anfangslohn in der Regel im unteren Bereich einer Lohnklasse fest.
+<sup>1</sup> Die Anstellungsinstanz setzt den Anfangslohn im unteren oder mittleren Bereich einer Lohnklasse fest.[^5]
 
 <sup>2</sup> Ausnahmen sind insbesondere möglich,
 
@@ -483,7 +483,7 @@ Individuelle Lohnerhöhungen innerhalb einer Lohnklasse setzen eine Mitarbeiterb
 
 <sup>1</sup> Die Anstellungsinstanz legt im Rahmen des Budgets den prozentualen Anteil der Lohnsumme für individuelle Lohnerhöhungen fest.
 
-<sup>2</sup> Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst eine oder zwei Stufen.
+<sup>2</sup> Eine individuelle Lohnerhöhung innerhalb der Lohnklasse umfasst höchstens drei Stufen.[^5]
 
 ###### § 51 c. Zusatzklasse
 
@@ -492,6 +492,12 @@ Individuelle Lohnerhöhungen innerhalb einer Lohnklasse setzen eine Mitarbeiterb
 <sup>2</sup> Bei einem Wechsel in die Zusatzklasse werden zum bisherigen Lohn 1,2% des Minimums der Zusatzklasse addiert. Der neue Lohn wird in der Stufe oberhalb dieses Betrags festgesetzt.
 
 <sup>3</sup> Eine individuelle Lohnerhöhung innerhalb der Zusatzklasse umfasst höchstens eine Stufe.
+
+###### § 51a[^4] d. Stellenneubewertung
+
+<sup>1</sup> Bei der Neubewertung einer Stelle wird der Lohn der oder des betreffenden Angestellten neu festgesetzt.
+
+<sup>2</sup> Zum bisherigen Lohn werden 1,2% des Minimums der neuen Lohnklasse addiert. Der neue Lohn wird bis zu vier Stufen oberhalb dieses Betrags festgesetzt.
 
 ###### § 52 Pfarrerinnen und Pfarrer
 
@@ -523,7 +529,7 @@ Pfarrerinnen, Pfarrer und Angestellte mit einem teilzeitlichen Pensum werden ent
 
 ###### § 56 Auszahlung (§ 59 Abs. 2 PVO) – a. Im Allgemeinen
 
-<sup>1</sup> Der Lohn wird in der Regel am 25. Tag des Kalendermonats ausbezahlt.
+<sup>1</sup> Der Lohn wird monatlich in der Regel am 25. Tag des Kalendermonats ausbezahlt.[^5]
 
 <sup>2</sup> Bei einer Anstellung im Stundenlohn erfolgt die Auszahlung der Arbeitsstunden, die in der von der Anstellungsinstanz bezeichneten Zeitperiode geleistet worden sind, auf den Termin gemäss Abs. 1.
 
@@ -545,7 +551,7 @@ Der 13. Monatslohn wird zusammen mit dem Lohn für den Dezember ausgerichtet. Di
 
 Kein Anspruch auf den 13. Monatslohn besteht auf:
 
-- a. Entschädigungen und weitere Vergütungen gemäss dem Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen[^5],
+- a. Entschädigungen und weitere Vergütungen gemäss dem Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen[^7],
 - b. Zulagen gemäss §§ 63–65,
 - c. Ersatz von dienstlichen Auslagen,
 - e. Vergütungen für Bereitschaftsdienst.
@@ -567,6 +573,8 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 <sup>2</sup> Der Urlaub kann in Abschnitte unterteilt oder tageweise bezogen werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Die Anstellungsinstanz kann den Aufschub um höchstens ein weiteres Jahr bewilligen.
 
 <sup>3</sup> Die Dienstzeit während des Urlaubs wird angerechnet. Der Versicherungsschutz bleibt aufrechterhalten.
+
+<sup>4</sup> Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 der Kirchenordnung sowie Angestellten im katechetischen Dienst kann ein Dienstaltersgeschenk ausnahmsweise ausbezahlt werden, wenn ein Bezug als bezahlter Urlaub aus amtlichen, dienstlichen oder triftigen persönlichen Gründen nicht möglich ist und die Auszahlung im Interesse der Anstellungsinstanz sowie der betreffenden Kirchgemeinde liegt.[^4]
 
 ## E. Zulagen
 
@@ -865,11 +873,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 ###### § 99 h. Fort- und Weiterbildung
 
-Für den Besuch von Fort- und Weiterbildungsveranstaltungen und die individuelle Fort- oder Weiterbildung kann im Rahmen von
-
-§§
-
-163–166 Urlaub gewährt werden.
+Für den Besuch von Fort- und Weiterbildungsveranstaltungen und die individuelle Fort- oder Weiterbildung kann im Rahmen von §§ 163–166 Urlaub gewährt werden.
 
 ###### § 100 i. Besondere Fälle
 
@@ -901,7 +905,7 @@ Unbezahlter Urlaub kann gewährt werden, wenn die amtlichen oder dienstlichen Ve
 
 <sup>1</sup> Pfarrerinnen und Angestellte haben Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt. Müssen Pfarrerinnen und Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niederlegen, so werden die letzten zwei Wochen vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
 
-<sup>2</sup> Beantragen Pfarrerinnen und Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im Sinn von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft[^6], so verschiebt sich der Beginn des bezahlten Mutterschaftsurlaubs entsprechend. Haben Pfarrerinnen und Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder mussten sie ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden während der letzten zwei Wochen vor der Niederkunft niederlegen, so wird diese Zeit an den Mutterschaftsurlaub angerechnet.
+<sup>2</sup> Beantragen Pfarrerinnen und Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im Sinn von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft[^8], so verschiebt sich der Beginn des bezahlten Mutterschaftsurlaubs entsprechend. Haben Pfarrerinnen und Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder mussten sie ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden während der letzten zwei Wochen vor der Niederkunft niederlegen, so wird diese Zeit an den Mutterschaftsurlaub angerechnet.
 
 <sup>3</sup> Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf Gesuch der Pfarrerin oder der Angestellten herabgesetzt werden, soweit die amtlichen oder dienstlichen Verhältnisse es zulassen. Gewählte Pfarrerinnen treten von ihrem Amt zurück. Sie können auf das reduzierte Pensum neu gewählt oder vom Kirchenrat als Stellvertreterin abgeordnet werden.
 
@@ -915,7 +919,7 @@ Pfarrer und Angestellte haben im ersten Lebensjahr des Kindes Anspruch auf einen
 
 <sup>2</sup> Bei befristeten Anstellungsverhältnissen besteht der Anspruch auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsinstanz nachweist, dass keine Fortsetzung des Anstellungsverhältnisses vorgesehen war.
 
-<sup>3</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend sind die Bestimmungen des Arbeitsgesetzes betreffend schwangere Frauen und stillende Mütter[^7] sinngemäss anwendbar.
+<sup>3</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend sind die Bestimmungen des Arbeitsgesetzes betreffend schwangere Frauen und stillende Mütter[^9] sinngemäss anwendbar.
 
 ###### § 107 Urlaub bei Begründung eines Pflegekindverhältnisses
 
@@ -984,7 +988,9 @@ Als Lohn im Sinn der Bestimmungen dieses Abschnitts gelten der vereinbarte Lohn 
 
 ###### § 115 Lohnfortzahlung (§ 58 Abs. 3 PVO) – a. Grundsatz
 
-Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^4] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^6] werden hinsichtlich der Lohnzahlung gleich behandelt.
+
+<sup>2</sup> Während der Dauer einer Dienstaussetzung wegen Krankheit oder wegen Unfalls bleibt der versicherte Lohn unabhängig vom Grad der Arbeitsfähigkeit der erkrankten oder verunfallten Person und von einer Lohnkürzung gemäss § 117 unverändert. Vorbehalten bleiben eine Änderung des Pensums der betreffenden Stelle, individuelle Lohnerhöhungen und Anpassungen des versicherten Lohns aufgrund der massgebenden Bestimmungen des Bundesrechts.[^4]
 
 ###### § 116 b. Wiederholte Dienstaussetzung, Teilarbeitsfähigkeit
 
@@ -1011,6 +1017,8 @@ Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes
 
 <sup>2</sup> Taggelder der Invalidenversicherung und der Militärversicherung während Dienstaussetzungen wegen Krankheit und Unfalls werden auf den Lohn angerechnet.
 
+<sup>3</sup> Bezieht die erkrankte oder verunfallte Person gemäss § 58 Abs. 2 PVO Taggelder der Krankentaggeldversicherung oder der obligatorischen Unfallversicherung, so wird der Lohn für die Dauer des Taggeldbezugs auf 80% des bisherigen Lohns festgesetzt.[^4]
+
 ###### § 119 b. Renten
 
 <sup>1</sup> Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der Militärversicherung zugesprochen, so ist die Anstellungsinstanz berechtigt, den Lohn, den sie trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet hat, bis zum Betrag der für den entsprechenden Zeitraum nachzuzahlenden Rente bei der betreffenden Versicherung zurückzufordern.
@@ -1035,7 +1043,7 @@ Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes
 
 ###### § 122 Berufskrankheit und Berufsunfall – a. Grundsatz
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufskrankheit und Berufsunfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^4] wird Pfarrerinnen, Pfarrern und Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufskrankheit und Berufsunfalls im Sinn des Bundesgesetzes über die Unfallversicherung[^6] wird Pfarrerinnen, Pfarrern und Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat der Arbeitsunfähigkeit an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1049,7 +1057,7 @@ Dienstaussetzungen wegen Krankheit oder wegen Unfalls im Sinn des Bundesgesetzes
 
 ###### § 124 c. Nicht obligatorisch Versicherte
 
-Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz über die Unfallversicherung[^4] versichert sind, im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufsunfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem Bundesgesetz über die Unfallversicherung, wenn die amtliche oder dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert ist.
+Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz über die Unfallversicherung[^6] versichert sind, im Rahmen ihrer amtlichen oder dienstlichen Tätigkeit einen Berufsunfall, so erbringt die Anstellungsinstanz die Leistungen gemäss dem Bundesgesetz über die Unfallversicherung, wenn die amtliche oder dienstliche Tätigkeit bei der Anstellungsinstanz nicht durch eine Unfallversicherung aufgrund einer anderen beruflichen Tätigkeit versichert ist.
 
 ###### § 125 Krankentaggeld- und Unfallversicherung
 
@@ -1065,7 +1073,7 @@ Erleiden Pfarrerinnen, Pfarrer oder Angestellte, die nicht nach dem Bundesgesetz
 
 <sup>3</sup> Pfarrerinnen, Pfarrer und Angestellte tragen die Prämien der Nichtberufsunfallversicherung und einer Versicherung gemäss Abs. 2 zur Hälfte.
 
-<sup>4</sup> Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und Angestellte eine Krankentaggeldversicherung mit einer Leistungsdauer von 730 Tagen, einem Taggeld von 80% des versicherten Lohns und einer Wartefrist von mindestens 30 und längstens 90 Tagen ab. Sie legen die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen § 100 Abs. 2 PVO fest.
+<sup>4</sup> Die Anstellungsinstanzen schliessen für Pfarrerinnen, Pfarrer und Angestellte, die nach dem Bundesgesetz über die Unfallversicherung gegen Nichtberufsunfälle versichert sind, eine Krankentaggeldversicherung mit einer Leistungsdauer von 730 Tagen, einem Taggeld von 80% des versicherten Lohns und einer Wartefrist von mindestens 30 und längstens 90 Tagen ab. Sie legen die Beiträge von Pfarrerinnen, Pfarrern und Angestellten an die Krankentaggeldversicherung im Rahmen § 100 Abs. 2 PVO fest.[^5]
 
 ## B. Leistungen im Todesfall
 
@@ -1153,7 +1161,7 @@ Für Arbeitszeit, die über die zeitliche Beanspruchung gemäss § 131 Abs. 2 hi
 
 ###### § 134 Pfarrerinnen und Pfarrer in Institutionen
 
-<sup>1</sup> Die Arbeitszeit von Pfarrerinnen und Pfarrern in Institutionen wird durch die Erfüllung des Seelsorgeauftrags gemäss der Verordnung über die Seelsorge[^8] in Institutionen bestimmt. Sie wird nach Massgabe der nachfolgenden Bestimmungen und der Interessen der betreffenden Institution flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der Anstellungsinstanz.
+<sup>1</sup> Die Arbeitszeit von Pfarrerinnen und Pfarrern in Institutionen wird durch die Erfüllung des Seelsorgeauftrags gemäss der Verordnung über die Seelsorge[^10] in Institutionen bestimmt. Sie wird nach Massgabe der nachfolgenden Bestimmungen und der Interessen der betreffenden Institution flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse der Anstellungsinstanz.
 
 <sup>2</sup> Die Arbeitszeit beträgt 48 Stunden pro Woche. Sie wird auf höchstens sechs Arbeitstage verteilt. Zusätzlich ist der nach den örtlichen Verhältnissen vorgesehene Bereitschaftsdienst zu leisten.
 
@@ -1472,7 +1480,7 @@ Bei Fortbildungen und bei Weiterbildungen gemäss § 156 Abs. 1 werden Spesen ge
 
 <sup>7</sup> Während des Weiterbildungsurlaubs wird die Lohnzahlung weitergeführt. Pfarrerinnen, Pfarrern und Angestellten bleiben Rechte und Pflichten in Bezug auf das Pfarrhaus, die Pfarrwohnung oder die Dienstwohnung gewahrt.
 
-<sup>8</sup> Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen. Sie reichen den Bericht der Anstellungsinstanz binnen eines Monats nach Abschluss des Weiterbildungsurlaubs ein.
+<sup>8</sup> Pfarrerinnen, Pfarrer und Angestellte verfassen zuhanden der Anstellungsinstanz einen schriftlichen Bericht über Verlauf und Ergebnisse des Weiterbildungsurlaubs und über gemachte Erfahrungen. Sie reichen den Bericht der Anstellungsinstanz und der Fachperson gemäss Abs. 4 binnen eines Monats nach Abschluss des Weiterbildungsurlaubs ein.[^5]
 
 ###### § 168 Kosten und Spesen
 
@@ -1505,7 +1513,7 @@ Der Kirchenrat regelt unter Vorbehalt von §§ 155–167 die Einzelheiten, insbe
 - a. den Angehörigen auf deren Verlangen beim Tod der berechtigten Person,
 - b. der bisher berechtigten Person bei Nichtwiederwahl oder Auflösung des Arbeitsverhältnisses im Interesse der Kirchgemeinde.
 
-<sup>3</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Der Kirchenrat erlässt Bestimmungen über die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer. Soweit Kirchenpflegen und Kirchenrat keine Regelung treffen, sind die Bestimmungen des «Zürcher Mietvertrages» einschliesslich der Allgemeinen Bedingungen und der Zusatzvereinbarung zum Mietvertrag über ein Einfamilienhaus sowie die Bestimmungen des Obligationenrechts[^9] über die Miete anwendbar.
+<sup>3</sup> Die Kirchenpflegen regeln die Nutzung von Dienstwohnungen durch ihre Angestellten. Der Kirchenrat erlässt Bestimmungen über die Nutzung von Pfarrhäusern und Pfarrwohnungen durch in einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer. Soweit Kirchenpflegen und Kirchenrat keine Regelung treffen, sind die Bestimmungen des «Zürcher Mietvertrages» einschliesslich der Allgemeinen Bedingungen und der Zusatzvereinbarung zum Mietvertrag über ein Einfamilienhaus sowie die Bestimmungen des Obligationenrechts[^11] über die Miete anwendbar.
 
 ###### § 172 Betriebliches Vorschlagswesen
 
@@ -1693,11 +1701,11 @@ Der Kirchenrat kann die Lohnadministration für andere Anstellungsinstanzen übe
 
 ###### § 194 Lernende
 
-<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^10] werden mit dem Stellenplan festgesetzt.
+<sup>1</sup> Lehrstellen gemäss der Bundesgesetzgebung über die Berufsbildung[^12] werden mit dem Stellenplan festgesetzt.
 
 <sup>2</sup> Die Anstellung erfolgt durch die Anstellungsinstanz. Diese setzt die Löhne für die Lernenden nach ortsüblichen Ansätzen fest.
 
-<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^9] dem öffentlichen Recht.
+<sup>3</sup> Der Lehrvertrag untersteht vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^11] dem öffentlichen Recht.
 
 ###### § 195 Gastwirtschaftsbetriebe
 
@@ -1732,8 +1740,8 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 Es werden aufgehoben:
 
-- a. §§ 11 und 13 der Verordnung über die reformierte Spitalseelsorge vom 26. Juni 2002[^8],
-- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^11].
+- a. §§ 11 und 13 der Verordnung über die reformierte Spitalseelsorge vom 26. Juni 2002[^10],
+- b. § 41 der Verordnung über die religionspädagogischen Angebote vom 30. Januar 2008[^13].
 
 ###### § 200 Inkrafttreten
 
@@ -1817,6 +1825,8 @@ Hauswart/in
 
 Hauswart/in mbA
 
+Mitarbeiter/in Diakonie[^4]
+
 Mitarbeiter/in Katechetik
 
 Organist/in
@@ -1838,6 +1848,8 @@ Chorleiter/in
 Hauswart/in mbA
 
 Katechet/in in Ausbildung
+
+Mitarbeiter/in Diakonie[^4]
 
 Mitarbeiter/in Katechetik
 
@@ -1869,17 +1881,17 @@ Sozialarbeiter/in HF
 
 Sozialdiakon/in HF
 
-# Klasse 10
+# Klasse 10[^5]
 
 Administrative/r Leiter/in
 
-Chorleiter/in mbA
+Chorleiter/in
 
 Erwachsenenbildner/in HF
 
 Katechet/in
 
-Organist/in mbA
+Organist/in
 
 Polygraf/in
 
@@ -1899,6 +1911,8 @@ Administrative/r Leiter/in
 
 Betriebsleiter/in
 
+Chorleiter/in[^4]
+
 Chorleiter/in mbA
 
 Erwachsenenbildner/in FH
@@ -1906,6 +1920,8 @@ Erwachsenenbildner/in FH
 Katechet/in
 
 Kirchgemeindeverwalter/in
+
+Organist/in[^4]
 
 Organist/in mbA
 
@@ -1916,6 +1932,8 @@ Sekretariatsleiter/in
 Sozialarbeiter/in FH
 
 Sozialdiakon/in FH
+
+Sozialdiakon/in HF[^4]
 
 Stabsmitarbeiter/in
 
@@ -2003,7 +2021,9 @@ Geschäftsleiter/in
 
 Kantor/in
 
-Mittelschulseelsorger/in Pfarrstellvertreter/in
+Mittelschulseelsorger/in
+
+Pfarrstellvertreter/in
 
 Stabsmitarbeiter/in mbA
 
@@ -2168,11 +2188,13 @@ Kirchenratspräsident/in
 [^1]: OS 66, 680; Begründung siehe ABl 2011, 2129.
 [^2]: LS 181.40.
 [^3]: LS 181.10.
-[^4]: SR 832.20.
-[^5]: LS 181.25.
-[^6]: SR 834.1.
-[^7]: SR 822.11; Art. 35 ff.
-[^8]: LS 181.52.
-[^9]: SR 220.
-[^10]: SR 412.10 ff.
-[^11]: LS 181.17.
+[^4]: Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
+[^5]: Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In Kraft seit 1. Januar 2014.
+[^6]: SR 832.20.
+[^7]: LS 181.25.
+[^8]: SR 834.1.
+[^9]: SR 822.11; Art. 35 ff.
+[^10]: LS 181.52.
+[^11]: SR 220.
+[^12]: SR 412.10 ff.
+[^13]: LS 181.17.
