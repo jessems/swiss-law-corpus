@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.45"
 title: "LOI sur la prévoyance professionnelle de certaines catégories de personnel"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/92385/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/92389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18470"
 format: "pdf"
 ---
@@ -33,29 +33,19 @@ Chapitre I
 
 Personnel âgé de moins de 20 ans
 
-Art. 1
-1
+Art. 1 5
 
-Pour autant que la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité le prévoie, les salariés
-de l'Etat âgés de moins de 20 ans sont assurés par la Caisse de pensions de l'Etat de Vaud pour les risques de décès et
-d'invalidité, dès le 1er janvier qui suit la date à laquelle ils ont eu 17 ans et jusqu'à l'âge de 20 ans révolus (art. 7 LCP).
-2
+…
 
-Pour les médecins assistants et les bûcherons-tâcherons, mentionnés aux chapitres suivants, l'assurance est prolongée
-jusqu'au 31 décembre qui suit la date à laquelle ils ont eu 24 ans.
-Art. 2
-1
+Art. 2 5
 
-La Caisse de pensions de l'Etat de Vaud leur garantit le versement des prestations minimales obligatoires selon la loi
-fédérale.
+…
+
+5
+
+…
+
 Art. 3
-1
-
-Aucune cotisation n'est prélevée.
-
-2
-
-L'Etat rembourse annuellement à la Caisse les versements qu'elle a effectués.
 
 Chapitre II
 
@@ -70,11 +60,9 @@ de Vaud et désignée par le Conseil d'Etat. Cette affiliation intervient au 1er
 ans.
 Art. 5
 1
-
-Les cotisations sont, au plus, de 16 % du salaire déterminant pour l'AVS/AI.
-
 2
 
+Les cotisations sont, au plus, de 16 % du salaire déterminant pour l'AVS/AI.
 Elles sont supportées à parts égales par les médecins assistants et l'Etat.
 
 Art. 6
@@ -82,19 +70,12 @@ Art. 6
 
 Les prestations assurées sont, au plus
 a. en cas de vieillesse, les prestations minimales obligatoires prévues par la loi fédérale (art. 13 ss LPP) A;
-b. en cas de décès, une rente de conjoint de 36 % du salaire assuré et des rentes d'orphelin de 12 % du salaire
-assuré;
+b. en cas de décès, une rente de conjoint de 36 % du salaire assuré et des rentes d'orphelin de 12 % du salaire assuré;
 c. en cas d'invalidité, une rente de 60 % du salaire assuré et une rente d'enfant de 12 % du salaire assuré;
 d. en cas de dissolution des rapports de travail avant la survenance d'un cas d'assurance, la prestation minimale
 obligatoire (art. 27 ss LPP et art. 331b CO) B.
-
-172.45
 2
-
-L. prévoyance professionnelle de certains personnels
-
 L'institution mentionnée à l'article 4 garantit le versement des prestations minimales obligatoires selon la loi fédérale.
-
 Art. 7
 1
 
@@ -111,33 +92,33 @@ Art. 7a 1
 Les assistants, définis par le règlement sur les assistants à l'Université de Lausanne, et les assistants doctorants engagés
 par l'Etat de Vaud sont affiliés à une institution de prévoyance inscrite dans le registre de la prévoyance professionnelle
 autre que la Caisse de pensions de l'Etat de Vaud et désignée par le Conseil d'Etat.
+
+172.45
+
+L. prévoyance professionnelle de certains personnels
+
 Art. 7b 1
 1
 
 Les cotisations sont, au plus, de 16 % du salaire déterminant pour l'AVS/AI, déduction faite du montant de coordination
 correspondant à la rente AVS minimale complète. Cette déduction sera proportionnelle au taux d'activité.
 2
-
 Elles sont supportées à parts égales par l'assistant et l'Etat de Vaud.
-
 3
-
 Après déduction des primes afférentes aux risques d'invalidité et décès, le solde de la cotisation est affecté à un capital de
 prévoyance qui porte intérêt.
 Art. 7c 1
 1
 
 Les prestations assurées sont
-a. en cas de décès, une rente de conjoint de 36 % au plus du salaire assuré et des rentes d'orphelin de 12 % au plus
-du salaire assuré;
+a. en cas de décès, une rente de conjoint de 36 % au plus du salaire assuré et des rentes d'orphelin de 12 % au plus du
+salaire assuré;
 b. en cas d'invalidité, une rente de 60 % au plus du salaire assuré et des rentes d'enfant de 12 % au plus du salaire
 assuré;
 c. en cas de vieillesse, le capital de prévoyance accumulé est converti en rente de vieillesse;
 d. en cas de dissolution des rapports de travail avant la survenance d'un cas d'assurance, le capital de prévoyance
 accumulé constitue la prestation de sortie.
-
 2
-
 L'institution mentionnée à l'article 7a garantit le versement des prestations minimales obligatoires selon la législation
 fédérale.
 Art. 7d 1
@@ -156,28 +137,19 @@ Art. 7e 3
 Le complément de revenu des médecins-cadres relatif à l'activité personnelle est assuré auprès d'une institution de
 prévoyance autre que la Caisse de pensions de l'Etat de Vaud et désignée par le Conseil d'Etat.
 2
-
 Le complément maximum assuré correspond au quadruple du montant maximum LPP (art. 8 LPP) Adont est déduit le
 salaire annuel brut provenant de l'activité régulière du médecin-cadre.
 Art. 7f 3
 1
 
 Les cotisations sont, au plus, de 16 % du complément de revenu.
-
-2
-
 Elles sont supportées à parts égales par le médecin-cadre et par l'Etat de Vaud.
-
 3
-
 Après déduction des primes afférentes aux risques invalidité et décès, le solde de la cotisation est affecté à un capital de
 prévoyance.
-
-Salaires, retraites, assurances du personnel de l'État
+2
 
 Chapitre III
-
-172.45
 
 Bûcherons-tâcherons
 
@@ -191,11 +163,9 @@ professionnelle, autre que la Caisse de pensions de l'Etat de Vaud et désignée
 intervient au 1er janvier qui suit la date à laquelle ils ont eu 24 ans.
 Art. 9
 1
-
-Les cotisations sont, au plus, de 16% du salaire déterminant pour l'AVS/AI.
-
 2
 
+Les cotisations sont, au plus, de 16% du salaire déterminant pour l'AVS/AI.
 Elles sont supportées à parts égales par le bûcheron-tâcheron et l'Etat.
 
 Art. 10
@@ -213,40 +183,38 @@ Art. 10a 4
 
 Les personnes liées par un partenariat enregistré sont soumises aux mêmes règles que les époux.
 
+Salaires, retraites, assurances du personnel de l'État
+
+172.45
+
 Art. 11
 1
 
 Le Conseil d'Etat prend les mesures nécessaires pour éviter toute surassurance.
-
-2
-
 Les institutions mentionnées ci-dessus sont subrogées dans les droits de l'assuré ou de ses ayants droit vis-à-vis du tiers
 responsable du décès ou de l'invalidité, dans la mesure où leurs prestations jointes à celles du tiers excèdent le dommage.
+2
+
 Art. 12
 1
 
 Les éventuelles ressources excédentaires des institutions sont acquises à celles-ci et servent à l'indexation des prestations
 en cours.
 2
-
 L'Etat ne garantit par le versement des prestations.
-
 Art. 13
 1
 
 Dans les limites de la présente loi, le Conseil d'Etat prend les dispositions réglementaires prévues à l'article 50 LPP A. A
 défaut de dispositions particulières, la loi fédérale Bs'applique.
 2
-
 La gestion des institutions de prévoyance mentionnées ci-dessus est du ressort d'un conseil de gestion, comptant un
 nombre égal de représentants de l'Etat et du personnel concerné.
 Art. 14
 1
-
-Un rapport de gestion est soumis annuellement au Conseil d'Etat; une expertise actuarielle est établie tous les quatre ans.
-
 2
 
+Un rapport de gestion est soumis annuellement au Conseil d'Etat; une expertise actuarielle est établie tous les quatre ans.
 L'organe de contrôle et l'expert (art. 53 LPP) Asont désignés par le Conseil d'Etat, qui supporte les frais de leurs travaux.
 
 Art. 15
@@ -290,6 +258,7 @@ ev le 01.01.1985
 172.45-01
 
 modif. en
+bloc le 18.05.1998
 
 (RA/FAO 1998 230)
 
@@ -297,10 +266,6 @@ ev le 01.09.1998
 
 (RA/FAO 1998 230)
 
-3ème débat :
-18.05.1998 pm 1103, 1104
-
-bloc le 18.05.1998
 EMPL :
 06.05.1998 am 592
 
@@ -309,6 +274,9 @@ EMPL :
 
 2ème débat :
 13.05.1998 am 953, 958
+
+3ème débat :
+18.05.1998 pm 1103, 1104
 
 Art.
 7a
@@ -343,10 +311,10 @@ Alinéa(s)
 172.45-02
 
 modif. en
+bloc le 12.11.2001
 
 (RA/FAO 2001 628)
 
-bloc le 12.11.2001
 EMPL :
 04.09.2001 am 2208
 
@@ -378,6 +346,7 @@ historique
 172.45-03
 
 modif. en
+bloc le 04.10.2005
 
 (RA/FAO 25.10.2005)
 
@@ -415,28 +384,15 @@ historique
 
 Alinéa(s)
 
-3ème débat :
-12.11.2001 pm 4752
-
-ev le 01.01.2006
-
-(RA/FAO 20.12.2005)
-
-bloc le 04.10.2005
-
 Alinéa(s)
 
 172.45-04
 
 modif. en
+bloc le 19.12.2006
 
 (RA/FAO 29.12.2006)
 
-ev le 01.01.2007
-
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
 EMPL :
 13.12.2006 am 6638
 
@@ -459,30 +415,50 @@ Alinéa(s)
 172.45-05
 
 modif. en
+bloc le 18.06.2013
+
+EMPL :
+Législature 2012-2017,
+TOME 5 Conseil d'Etat 273
+
+1er débat :
+2ème débat :
+TOME 5 Grand Conseil 451, TOME 5 Grand Conseil 544
+516
+
+Art.
+1
+
+En vigueur le
+
+2
+
+Alinéa(s)
 
 (RA/FAO 09.07.2013)
+
+3ème débat :
+12.11.2001 pm 4752
+
+ev le 01.01.2006
+
+ev le 01.01.2007
+
+(RA/FAO 20.12.2005)
+
+(RA/FAO 20.02.2007)
 
 historique
 
 ev le 01.01.2014
 
 (RA/FAO 24/27/31.12.2013)
-
-bloc le 18.06.2013
 Actes liés
-Art.
-1
-
-Alinéa(s)
-
-En vigueur le
 
 Etat
 Abrogation
 
 historique
-
-2
 
 Abrogation
 
@@ -511,7 +487,7 @@ Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieill
 (RS 831.40)
 Comm. B : Ordonnance du 18.04.1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.441.1)
-Comm. C : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. C : Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
 
 Art. 4
 
