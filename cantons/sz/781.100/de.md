@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "781.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/85527/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17391"
 format: "pdf"
 ---
@@ -28,6 +28,7 @@ Zweck
 Dieses Gesetz regelt die Förderung des regionalen öffentlichen Verkehrs.
 Es soll ein auf die Bedürfnisse der Bevölkerung ausgerichtetes Grundangebot
 des öffentlichen Verkehrs gestaltet werden.
+
 1
 2
 
@@ -60,8 +61,8 @@ Beiträge mit Bundeshilfe
 
 Der Kanton übernimmt den auf ihn entfallenden Anteil an der Investitionshilfe
 des Bundes an öffentliche Transportunternehmungen nach den Bestimmungen
-des eidgenössischen Eisenbahngesetzes5 und des Behindertengleichstellungsgesetzes.6
-SRSZ 1.2.2010
+des eidgenössischen Eisenbahngesetzes 5 und des Behindertengleichstellungsgesetzes. 6
+SRSZ 1.1.2015
 
 1
 
@@ -84,12 +85,12 @@ amortisiert.
 
 Flankierende Massnahmen
 
-1
 Die Gemeinden sorgen für die gute Erreichbarkeit der Bahnhöfe und Haltestellen. Sie können sich an der Erschliessung von Gewerbe- und Industriezonen mit
 Anschlussgeleisen und an Parkierungsanlagen für Benützer der öffentlichen
 Verkehrsmittel beteiligen.
 2
 Der Bau von Bushaltestellen geht zulasten der Strasseneigentümer.
+1
 
 III. Betrieb
 §8
@@ -104,11 +105,11 @@ b) die anrechenbaren Kosten von Verkehrs- und Tarifverbünden.
 
 Beteiligung der Bezirke und Gemeinden
 
-1
 Die Gemeinden beteiligen sich zur Hälfte an den Betriebsbeiträgen des Kantons nach § 8 Buchstabe a. Die Beiträge nach § 8 Buchstabe b werden zur
 Hälfte den an den Massnahmen direkt interessierten Gemeinden überbunden.
 2
 Die Bezirke übernehmen die auf ihre Gemeinden entfallenden Beitragstreffnisse zur Hälfte.
+1
 
 IV. Verfahren
 § 10 8
@@ -118,14 +119,14 @@ Kantonsrat
 Der Kantonsrat ist zuständig für:
 a) die Genehmigung des Grundangebotes des regionalen öffentlichen Verkehrs
 nach § 2; das Grundangebot ist regelmässig auf seine Eigenwirtschaftlichkeit
-zu überprüfen.
+zu überprüfen;
 2
 
 781.100
 b) die abschliessende Gewährung der Investitionshilfe nach § 5;
 c) die abschliessende Gewährung von Investitionsbeiträgen oder -darlehen nach
-§ 6 bis zwei Millionen Franken; Investitionsbeiträge von über zwei Millionen
-Franken unterstehen dem fakultativen Referendum;
+§ 6; für Investitionsbeiträge bleibt das Finanzreferendum nach §§ 34 oder
+35 der Kantonsverfassung vorbehalten;
 d) die Einräumung der Voranschlagskredite für die Betriebsbeiträge nach § 8.
 § 11 9
 
@@ -155,29 +156,31 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des
 öffentlichen Verkehrs vom 1. Juli 1976 10 aufgehoben.
-§ 14
+§ 14 11
 
-Vollzug
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens. 11
-1
-2
-
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens. 12
 1
 
-GS 17-742 mit Änderung vom 24. Juni 2009 (GS 22-76)
-Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein
-(Abl 1988 429).
-2
+1
 
-SRSZ 1.2.2010
+GS 17-742 mit Änderungen vom 24. Juni 2009 (GS 22-76), vom 25. September 2013 (KRB
+Anpassung an neue Kantonsverfassung, GS 23-80w) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+
+SRSZ 1.1.2015
 
 3
 
 781.100
+2
+
+Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein
+(Abl 1988 429).
 Die Änderung vom 24. Juni 2009 wurde in der Volksabstimmung vom 29. November 2009 mit
 33 607 Ja gegen 10 535 Nein angenommen (Abl 2009 2727).
 3
@@ -185,19 +188,30 @@ Abs. 2 in der Fassung vom 24. Juni 2009.
 4
 Fassung vom 24. Juni 2009.
 5
+
 SR 742.101.
+
 6
+
 SR 151.3.
+
 7
+
 Überschrift und Abs. 1 in der Fassung vom 24. Juni 2009.
-8
-Bst. c in der Fassung vom 24. Juni 2009.
+Bst. c in der Fassung vom 25. September 2013.
 9
 Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e.
+8
+
 10
-GS 16-774.
 11
-Am 1. September 1988 in Kraft getreten (Abl 1988 746). Änderung vom 24. Juni 2009 ist
-am 1. Februar 2010 (Abl 2010 194) in Kraft getreten.
+12
+
+GS 16-774.
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+
+Am 1. September 1988 in Kraft getreten (Abl 1988 746); Änderungen vom 24. Juni 2009 am
+1. Februar 2010 (Abl 2010 194), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851)
+und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 4
