@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.410"
 title: "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/81786/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16595"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ b) für die Kantonalbank und andere Anstalten des Kantons, der Bezirke und
 Gemeinden, welche am wirtschaftlichen Wettbewerb teilnehmen und nicht
 hoheitlich handeln;
 c) für die Allmendgenossenschaften und ähnliche Körperschaften gemäss § 18
-des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch,3 für Flurgenossenschaften gemäss § 68 des Einführungsgesetzes zum schweizerischen
-Zivilgesetzbuch und für Wuhrkorporationen gemäss §§ 51 f. des Wasserrechtsgesetzes,4 soweit sie nicht in Erfüllung einer ihnen vom Kanton, von
+des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch, 3 für Flurgenossenschaften gemäss § 68 des Einführungsgesetzes zum schweizerischen
+Zivilgesetzbuch und für Wuhrkorporationen gemäss §§ 51 f. des Wasserrechtsgesetzes, 4 soweit sie nicht in Erfüllung einer ihnen vom Kanton, von
 einer Gemeinde oder einem Bezirk übertragenen, öffentlichen Aufgabe handeln.
 §4
 
@@ -61,7 +61,8 @@ a) öffentliche Organe: Regierungsrat, Erziehungsrat, Behörden, Kommissionen,
 Verwaltungsstellen und Anstalten des Kantons, der Bezirke und Gemeinden.
 Ebenfalls als öffentliche Organe gelten Organisationen und Personen des öffentlichen und privaten Rechts, soweit sie mit der Erfüllung öffentlicher
 Aufgaben betraut sind.
-SRSZ 1.2.2010
+
+SRSZ 1.1.2015
 
 1
 
@@ -96,12 +97,13 @@ hingewiesen wird.
 
 Ausnahmen
 
-1
 Kein Anspruch auf Zugang besteht für:
 a) amtliche Dokumente von Administrativuntersuchungen und Disziplinarverfahren sowie von hängigen verwaltungsrechtlichen Einsprache- und Beschwerdeverfahren;
 b) amtliche Dokumente aus internen Mitberichtsverfahren;
 c) amtliche Dokumente aus nicht öffentlichen Verhandlungen. Beschlüsse sind
 unter Vorbehalt von Abs. 2 zugänglich.
+
+1
 
 2
 
@@ -130,7 +132,6 @@ sind.
 
 Adressat und Inhalt des Gesuchs
 
-1
 Wer Einsicht in ein amtliches Dokument oder Auskunft über dessen Inhalt
 verlangt, richtet ein Gesuch im Sinne von § 32 an das öffentliche Organ, welches das betreffende Dokument besitzt.
 2
@@ -139,6 +140,7 @@ gesuchten Dokuments notwendigen Angaben enthalten.
 3
 Für archivierte Dokumente bleibt innerhalb der Sperrfrist das Organ zuständig,
 welches die Dokumente zur Archivierung abgeliefert hat.
+1
 
 III. Datenschutz
 §8
@@ -146,7 +148,6 @@ III. Datenschutz
 1. Bearbeiten von Personendaten im Allgemeinen
 a) Grundsätze
 
-1
 Personendaten dürfen nur mit rechtmässigen Mitteln, unter Beachtung des
 Grundsatzes der Verhältnismässigkeit und nach Treu und Glauben bearbeitet
 werden.
@@ -158,8 +159,9 @@ vorgesehen ist.
 4
 Personendaten müssen durch angemessene technische und organisatorische
 Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
@@ -188,7 +190,6 @@ von besonders schützenswerten Daten bewilligen, wenn es im überwiegenden
 2. Beschaffen von Personendaten
 a) im Allgemeinen
 
-1
 Personendaten sind grundsätzlich bei der betroffenen Person selbst oder im
 Rahmen von § 9 aus einer bestehenden Datensammlung zu beschaffen.
 2
@@ -197,24 +198,26 @@ dürfen Personendaten bei Dritten erhoben werden.
 3
 Die Rechtsgrundlage, der Zweck des Bearbeitens und die vorgesehenen Empfänger der Personendaten werden der befragten Person angegeben, wenn sie es
 verlangt oder wenn Personendaten systematisch erhoben werden.
+1
 
 § 11
 
 b) von besonders schützenswerten Personendaten
 
-1
 Das öffentliche Organ, das besonders schützenswerte Personendaten oder
 Persönlichkeitsprofile nicht bei der betroffenen Person beschafft, hat diese
 mindestens über den Zweck der Bearbeitung und allfällige weitere Datenempfänger zu informieren.
 2
 Ist die Information der betroffenen Person unmöglich, erfordert sie einen unverhältnismässigen Aufwand oder ist die Datenbearbeitung durch ein Gesetz
 ausdrücklich vorgesehen, kann auf die Information verzichtet werden.
+1
 
 § 12 5
 
 3. Bekanntgabe von Personendaten
 a) Grundsätze
 
+1
 Andern öffentlichen Organen und Privaten dürfen bekannt gegeben werden:
 a) Name, Vorname, Adresse und Geburtsdatum einer Person;
 b) Daten, welche die betroffene Person allgemein zugänglich gemacht hat.
@@ -222,7 +225,6 @@ b) Daten, welche die betroffene Person allgemein zugänglich gemacht hat.
 Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten
 Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
 wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
-1
 
 4
 
@@ -238,7 +240,6 @@ Die Datensperre gemäss § 13 bleibt vorbehalten.
 
 b) Datensperre
 
-1
 Eine betroffene Person, die ein schutzwürdiges Interesse glaubhaft macht,
 kann vom verantwortlichen öffentlichen Organ verlangen, dass es die Bekanntgabe bestimmter Personendaten sperrt.
 2
@@ -250,6 +251,7 @@ b) öffentliche oder private Interessen das Interesse der betroffenen Person
 3
 Die betroffene Person kann vom öffentlichen Organ ohne Nachweis eines
 schützenswerten Interesses verlangen, dass ihre Daten nach § 12 Abs. 3 Privaten nicht in systematisch geordneter Art bekannt gegeben werden.
+1
 
 § 14
 
@@ -284,7 +286,8 @@ f) Veröffentlichung
 
 Personendaten können veröffentlicht werden, wenn:
 a) die Publikation gesetzlich vorgesehen ist, oder
-SRSZ 1.2.2010
+
+SRSZ 1.1.2015
 
 5
 
@@ -296,14 +299,15 @@ c) die betroffene Person dazu ihre Einwilligung gibt.
 
 g) Bekanntgabe ins Ausland
 
-Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn dadurch die Persönlichkeit der betroffenen Person schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz
-gewährleistet.
+Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn
+dadurch die Persönlichkeit der betroffenen Person schwerwiegend gefährdet
+würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen
+Schutz gewährleistet.
 § 19
 
 4. Besondere Formen der Datenbearbeitung
 a) für nicht personenbezogene Zwecke
 
-1
 Personendaten dürfen für nicht personenbezogene Zwecke, insbesondere für
 Forschung, Planung und Statistik bearbeitet werden, wenn:
 a) die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt
@@ -314,23 +318,23 @@ Personendaten dürfen für nicht personenbezogene Zwecke bekannt gegeben
 werden, wenn der Datenempfänger für die Einhaltung der Bedingungen gemäss
 Abs. 1 Gewähr bietet und sich verpflichtet, die Personendaten nicht an Dritte
 weiterzugeben.
+1
 
 § 20
 
 b) durch Dritte
 
-1
 Lässt ein öffentliches Organ Personendaten durch Dritte bearbeiten, stellt es
 den Datenschutz durch Vereinbarung oder in anderer Weise sicher.
 2
 Betroffene Personen haben ihre Rechte gegenüber dem öffentlichen Organ
 geltend zu machen.
+1
 
 § 21
 
 c) mit Überwachungsgeräten
 
-1
 Öffentlich zugängliche Orte dürfen zum Schutz von Personen und Sachen mit
 Bildübermittlungs- und Bildaufzeichnungsgeräten überwacht werden.
 2
@@ -342,6 +346,7 @@ a) die Überwachung in geeigneter Weise erkennbar gemacht wird;
 b) die gespeicherten Personendaten nach spätestens 120 Stunden gelöscht
 oder innerhalb dieser Frist mit einem Strafantrag bzw. einer Strafanzeige der
 Polizei übergeben werden.
+1
 
 6
 
@@ -350,11 +355,11 @@ Polizei übergeben werden.
 
 d) Archivieren und Vernichten
 
-1
 Personendaten, die nicht mehr benötigt werden, sind zu archivieren, zu anonymisieren oder zu vernichten.
 2
 Der Regierungsrat erlässt Vorschriften über die Aktenübernahme durch das
 Staatsarchiv, die Benutzung archivierter Bestände und Sperrfristen.
+1
 
 § 23
 
@@ -390,14 +395,15 @@ c) über ihre, in einer bestimmten Datensammlung verzeichneten Personendaten kos
 
 c) Einschränkungen
 
-1
 Auskunft und Einsicht können eingeschränkt, aufgeschoben oder verweigert
 werden, wenn
 a) wichtige öffentliche Interessen oder besonders schutzwürdige Interessen
 Dritter es erfordern, oder
 b) die Daten ausschliesslich zu einem nicht personenbezogenen Zweck bearbeitet werden.
 
-SRSZ 1.2.2010
+1
+
+SRSZ 1.1.2015
 
 7
 
@@ -411,6 +417,7 @@ sprechen, so kann sie einer Person ihres Vertrauens gegeben werden.
 
 d) Berichtigung, Unterlassung
 
+1
 Jede betroffene Person kann vom verantwortlichen öffentlichen Organ schriftlich verlangen, dass
 a) unrichtige oder unvollständige Personendaten berichtigt oder vervollständigt
 werden,
@@ -418,27 +425,25 @@ b) das unbefugte Bearbeiten von Personendaten unterlassen wird,
 c) die Folgen unbefugter Bearbeitung von Personendaten beseitigt werden.
 2
 Lassen sich weder Richtigkeit noch Unrichtigkeit von Personendaten nachweisen, so muss das verantwortliche öffentliche Organ bei den Daten einen Bestreitungsvermerk anbringen, wenn es die betroffene Person verlangt.
-1
 
 IV. Organisation und Verfahren
 § 27
 
 1. Zuständigkeit
 
-1
 Für die Gewährung des Zugangs zu amtlichen Dokumenten ist das öffentliche
 Organ zuständig, das im Besitz des betreffenden Dokuments ist.
 2
 Für den Datenschutz verantwortlich und für den Erlass von Verfügungen nach
 Massgabe der Bestimmungen über den Datenschutz zuständig ist das öffentliche
 Organ, das die betreffenden Personendaten bearbeitet.
+1
 
 § 28
 
 2. Beauftragte Person für Öffentlichkeit und Datenschutz
 a) Wahl und Stellung
 
-1
 Der Regierungsrat wählt jeweils für eine Amtsdauer eine Person als Beauftragte
 für Öffentlichkeit und Datenschutz sowie eine Stellvertretung.
 2
@@ -453,6 +458,7 @@ Der Regierungsrat ist unter Wahrung der Rechte des Kantonsrates gemäss
 Abs. 3 ermächtigt, die Aufgaben der beauftragten Person für Öffentlichkeit und
 Datenschutz einer geeigneten Person bzw. Stelle eines andern Kantons zu übertragen oder mit andern Kantonen ein gemeinsames Organ für diese Aufgaben
 einzurichten.
+1
 
 § 29
 
@@ -480,7 +486,7 @@ Datenschutz betreffen;
 d) mit den Kontrollorganen der andern Kantone, des Bundes und des Auslandes zusammenarbeitet;
 e) dem Kantonsrat sowie den Bezirken und Gemeinden gegenüber Rechenschaft über ihre Tätigkeit ablegt und sie sowie die Öffentlichkeit periodisch
 über wichtige Feststellungen und Beurteilungen informiert.
-§ 30
+§ 30 6
 
 c) Befugnisse
 
@@ -498,8 +504,7 @@ Stellt die beauftragte Person für Öffentlichkeit und Datenschutz fest, dass
 Vorschriften über das Öffentlichkeitsprinzip oder über den Datenschutz verletzt
 werden, gibt sie den Verantwortlichen eine Empfehlung ab. Wird diese nicht
 befolgt, kann sie die Angelegenheit der übergeordneten Behörde zum Entscheid
-vorlegen. Gegen diesen Entscheid kann sie Beschwerde nach der Verordnung
-über die Verwaltungsrechtspflege erheben.
+vorlegen. Gegen diesen Entscheid kann sie Beschwerde nach dem Verwaltungsrechtspflegegesetz erheben.
 1
 
 § 31
@@ -510,7 +515,7 @@ Die beauftragte Person für Öffentlichkeit und Datenschutz, ihre Stellvertretun
 sowie ihre Hilfspersonen sind in Bezug auf Informationen und Personendaten,
 die sie bei ihrer Tätigkeit erfahren, zur gleichen Verschwiegenheit verpflichtet
 wie das zuständige öffentliche Organ.
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 9
 
@@ -525,7 +530,6 @@ Ansprüche nach diesem Gesetz können mündlich oder schriftlich beim zuständig
 
 b) Stellungnahme
 
-1
 Sind bei Gutheissung des Gesuchs schutzwürdige Interessen Dritter betroffen,
 ist diesen das rechtliche Gehör zu gewähren.
 2
@@ -534,11 +538,13 @@ kurzer Begründung mit.
 3
 Die gesuchstellende Person wird gleichzeitig darauf hingewiesen, dass sie
 innert 20 Tagen seit Zustellung der Stellungnahme den Erlass einer anfechtbaren Verfügung oder bei der beauftragten Person für Öffentlichkeit und Datenschutz die Durchführung des Schlichtungsverfahrens verlangen kann.
+1
 
 § 34
 
 c) Schlichtungsverfahren
 
+1
 Die beauftragte Person für Öffentlichkeit und Datenschutz versucht, zwischen
 dem öffentlichen Organ, der gesuchstellenden Person und allfällig betroffenen
 Dritten zu vermitteln.
@@ -548,22 +554,20 @@ zuständigen öffentlichen Organ still.
 3
 Kommt eine Schlichtung zu Stande, ist das Gesuch erledigt. Wird keine
 Schlichtung erzielt, gibt die beauftragte Person für Öffentlichkeit und Datenschutz eine schriftliche Empfehlung ab.
-1
 
-§ 35
+§ 35 7
 
 d) Verfügung und Rechtsmittel
 
-1
 Verlangt die gesuchstellende Person weder die Durchführung des Schlichtungsverfahrens noch den Erlass einer anfechtbaren Verfügung, gilt das Gesuch
 mit der Stellungnahme gemäss § 33 als erledigt.
 2
 Das zuständige öffentliche Organ entscheidet über das Gesuch mit einer Verfügung, wenn die gesuchstellende Person es verlangt hat oder das Schlichtungsverfahren erfolglos geblieben ist.
 3
-Gegen die Verfügung sind die Rechtsmittel nach Massgabe der Verordnung
-über die Verwaltungsrechtspflege zulässig.
+Gegen die Verfügung sind die Rechtsmittel nach Massgabe des Verwaltungsrechtspflegegesetzes zulässig.
+1
 
-§ 36
+§ 36 8
 
 4. Anwendbares Verfahrensrecht
 
@@ -571,8 +575,7 @@ Gegen die Verfügung sind die Rechtsmittel nach Massgabe der Verordnung
 Das Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und
 Datenschutz ist formlos.
 2
-Im Übrigen richten sich Verfahren und Rechtsschutz nach der Verordnung über
-die Verwaltungsrechtspflege.6
+Im Übrigen richten sich Verfahren und Rechtsschutz nach dem Verwaltungsrechtspflegegesetz. 9
 
 10
 
@@ -583,12 +586,11 @@ die Verwaltungsrechtspflege.6
 
 Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe
 der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz7 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
+Schwyz 10 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
 2
 Keine Gebühr wird erhoben:
 a) wenn der Zugang zu amtlichen Dokumenten einen geringen Aufwand erfordert;
-b) für die Bearbeitung von Gesuchen, welche die eigenen Personendaten
-betreffen.
+b) für die Bearbeitung von Gesuchen, welche die eigenen Personendaten betreffen.
 3
 Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und
 Datenschutz werden keine Verfahrenskosten erhoben und keine Parteientschädigungen ausgerichtet.
@@ -617,26 +619,26 @@ einem öffentlichen Organ erstellt oder empfangen wurden.
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 19928 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992 11 aufgehoben.
 § 41
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 11
 
 140.410
 a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom
-14. Mai 19879
+14. Mai 1987 12
 
 § 14
 Die Einwohnerkontrolle darf Dritten Personendaten nach Massgabe von § 12 des
 Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt
 geben.
 Abs. 2 und 3 werden aufgehoben.
-b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 198710
+b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987 13
 
 § 1 Abs. 1
 1
@@ -669,7 +671,7 @@ und massgebend.
 Abschnittstitel B und § 8
 werden aufgehoben
 c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April
-197711
+1977 14
 12
 
 140.410
@@ -683,7 +685,7 @@ Rechts- und Justizkommission (erster Spiegelstrich)
 − Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und
 Datenschutz
 d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März
-200012
+2000 15
 
 § 4 Abs. 1 und 5
 1
@@ -695,21 +697,23 @@ Daten zu machen und die betroffene Person nicht zu informieren.
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der
 Verwaltung und den Datenschutz, soweit das Bundesrecht oder Spezialerlasse
 nichts anderes bestimmen.
-§ 42
+§ 42 16
 
-Volksabstimmung, Vollzug, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens13 und erlässt die
-erforderlichen Vollzugsbestimmungen.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 17
 1
+
+1
+
+GS 21-153 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-
-1
-
-GS 21-153 mit Änderung vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b).
 Angenommen an der Volksabstimmung vom 24. Februar 2008 mit 24 781 Ja gegen 9011
 Nein.
 3
@@ -717,26 +721,39 @@ SRSZ 210.100.
 4
 SRSZ 451.100.
 5
-Abs. 2 in der Fassung vom 17. Dezember 2008
+Abs. 2 in der Fassung vom 17. Dezember 2008.
 6
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 17. Dezember 2013.
 7
-SRSZ 173.111.
+Abs. 3 in der Fassung vom 17. Dezember 2013.
 8
-SRSZ 140.410; GS 18-215.
+Abs. 2 in der Fassung vom 17. Dezember 2013.
 9
-SRSZ 111.110; GS 17-659.
+SRSZ 234.110.
 10
-SRSZ 140.200; GS 17-681.
+SRSZ 173.111.
 11
-SRSZ 142.110; GS 16-841.
+SRSZ 140.410; GS 18-215.
 12
+SRSZ 111.110; GS 17-659.
+
+SRSZ 1.1.2015
+
+13
+
+140.410
+13
+
+SRSZ 140.200; GS 17-681.
+SRSZ 142.110; GS 16-841.
+15
 SRSZ 520.110; GS 19-572.
-13
-Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderung vom 17. Dezember 2008 am
-1. Januar 2009 (Abl 2009 307).
-2
+16
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+17
+Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderungen vom 17. Dezember 2008
+am 1. Januar 2009 (Abl 2009 307) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
+14
 
-SRSZ 1.2.2010
-
-13
+14
