@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/651/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/1302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Krankenversicherung
 
-vom 25.10.1995 (Stand 01.01.2012)
+vom 25.10.1995 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -41,6 +41,15 @@ vom 25.10.1995 (Stand 01.01.2012)
 ###### § 2 Information
 
 <sup>1</sup> Kanton und Gemeinde informieren die Bevölkerung regelmässig über Versicherungspflicht, Prämienverbilligung und Verfahren.
+
+###### § 2a \* Datenaustausch
+
+<sup>1</sup> Die Amtsstellen von Kanton und Gemeinden sowie die Versicherer geben einander die für den Vollzug dieses Gesetzes erforderlichen Daten bekannt.
+
+<sup>2</sup> Zur Überprüfung der Versicherungspflicht und zur Ermittlung der für die Prämienverbilligungsberechtigung notwendigen Grundlagen geben die kantonalen Vollzugsstellen und die Versicherer auf Verlangen kostenlos folgende Auskünfte:
+
+- 1. Die Versicherer melden den Vollzugsstellen die Angaben zu einzelnen Versicherungsverhältnissen und periodisch den gesamten Versichertenbestand.
+- 2. Die Vollzugsstellen melden den Versicherern periodisch alle zum Bezug einer Prämienverbilligung berechtigten Personen.
 
 ## 2.1. Versicherungspflicht \*
 
@@ -80,19 +89,28 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 <sup>3</sup> Für quellensteuerpflichtige Personen wird der Quellensteuerbetrag entsprechend umgerechnet.
 
-<sup>4</sup> Versicherte Kinder bis zum vollendeten 18. Altersjahr erhalten eine pauschalierte Prämienverbilligung, die der Hälfte des Satzes von Absatz 1 Ziffer 2 entspricht. Der Regierungsrat kann die Prämienverbilligung für Kinder von Eltern in guten Vermögensverhältnissen ausschliessen.
+<sup>4</sup> Die Prämienverbilligung wird für versicherte Kinder bis zum vollendeten 18. Altersjahr entrichtet, die in bescheidenen und mittleren wirtschaftlichen Verhältnissen leben. Sie wird nach Massgabe der einfachen Steuer zu 100 % der Eltern zu folgenden Bruchteilen der jährlich vom Eidgenössischen Departement des Innern (EDI) festgelegten Durchschnittsprämie für Kinder ausgerichtet: \*
+
+- 1. \* bis zum Steuerbetrag von 800.– Franken 80 %;
+- 2. \* bis zum Steuerbetrag von 1 600.– Franken 50 %.
+
+<sup>5</sup> Für Kinder, deren Eltern ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. \*
 
 ###### § 6 Sozialhilfe, Ergänzungsleistungen
 
-<sup>1</sup> Personen, die Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, werden die durchschnittlichen kantonalen Prämien ausgerichtet.
+<sup>1</sup> Personen, die das 18. Altersjahr vollendet haben und Sozialhilfe erhalten, wird eine pauschalierte Prämienverbilligung entrichtet, die mindestens 180 % des Ansatzes von § 5 Absatz 1 Ziffer 1 entspricht. \*
+
+<sup>2</sup> Versicherten Kindern bis zum vollendeten 18. Altersjahr, die Sozialhilfe erhalten, werden 80 % der Thurgauer Durchschnittsprämie für Kinder gemäss Verordnung des EDI entrichtet. \*
+
+<sup>3</sup> Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^3] sowie deren Ausführungsbestimmungen ausgerichtet. \*
 
 ###### § 7 Ansätze
 
-<sup>1</sup> Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligungen sowie die für dieses Gesetz massgebenden durchschnittlichen kantonalen Prämien der obligatorischen Krankenversicherung fest.
+<sup>1</sup> Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligung fest. \*
 
 ###### § 8 Höchstbetrag
 
-<sup>1</sup> Die Prämienverbilligung wird höchstens bis zum Betrag der durchschnittlichen kantonalen Prämien ausgerichtet.
+<sup>1</sup> Die Prämienverbilligung wird höchstens bis zum Betrag der jährlich vom EDI für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien entrichtet. \*
 
 ###### § 9 Verfahren
 
@@ -104,15 +122,13 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 <sup>4–5</sup> … \*
 
-###### § 10 Datenaustausch
-
-<sup>1</sup> Die Amtsstellen von Kanton und Gemeinden sowie die Versicherer geben einander die für den Vollzug dieses Gesetzes erforderlichen Daten bekannt.
+###### § 10 \* …
 
 ###### § 11 Kantons- und Gemeindebeiträge
 
-<sup>1</sup> Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und Gemeinden entsprechen dem für die volle Auslösung der Bundesbeiträge notwendigen Betrag. Sie können unter Berücksichtigung der Finanzlage des Kantons mit dem Beschluss über den Voranschlag gekürzt werden.
+<sup>1</sup> Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und Gemeinden entsprechen 75 % der Bundesbeiträge. Sie können unter Berücksichtigung der Finanzlage des Kantons mit dem Beschluss über den Voranschlag auf höchstens 65 % gekürzt werden. \*
 
-<sup>2</sup> Die Beiträge für die Prämienverbilligung werden zu zwei Dritteln vom Kanton und zu einem Drittel von den Gemeinden aufgebracht.
+<sup>2</sup> Die Beiträge für die Prämienverbilligung werden je hälftig vom Kanton und den Gemeinden aufgebracht. \*
 
 ###### § 12 Rückforderung \*
 
@@ -138,7 +154,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 <sup>1</sup> Das Versorgungsangebot im Pflegeheim umfasst die Pflegeleistungen der Sozialversicherungsgesetzgebung im stationären Bereich einschliesslich der Leistungen der stationären Akut- und Übergangspflege sowie der notwendigen Leistungen für Unterkunft, Verpflegung und Betreuung. Ausgeschlossen sind die Pflegeleistungen in den Spitälern.
 
-<sup>2</sup> Die Aufsicht über die Einrichtungen sowie deren Bewilligung, Organisation und Qualitätssicherung richten sich nach der Verordnung über die Heimaufsicht[^3].
+<sup>2</sup> Die Aufsicht über die Einrichtungen sowie deren Bewilligung, Organisation und Qualitätssicherung richten sich nach der Verordnung über die Heimaufsicht[^4].
 
 ###### § 16 \* Kosten- und Leistungsausweis der Pflegeheime, Fakturierung
 
@@ -161,7 +177,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 18 \* Ausserkantonales Pflegeheim
 
-<sup>1</sup> Für pflegebedürftige Personen, die ein auf einer kantonalen Pflegeliste geführtes ausserkantonales Pflegeheim wählen, werden die ungedeckten Kosten maximal bis zur Höhe der für innerkantonale Pflegeheime geltenden Normkostenbeiträge übernommen.
+<sup>1</sup> Für pflegebedürftige Personen, die ein auf einer kantonalen Pflegeheimliste geführtes ausserkantonales Pflegeheim wählen, werden die ungedeckten Kosten maximal bis zur Höhe der für innerkantonale Pflegeheime geltenden Normkostenbeiträge übernommen.
 
 ###### § 19 \* Finanzierung und Abrechnung der Normkostenbeiträge und der Akut- und Übergangspflege
 
@@ -175,7 +191,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 20 \* Eigenanteil der Leistungsbezügerinnen und -bezüger
 
-<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an den Kosten der Pflegeleistungen entspricht dem höchsten Anteil gemäss Artikel 25a Absatz 5 KVG[^4], höchstens aber den nach Abzug des Beitrages der Krankenversicherung verbleibenden Kosten.
+<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an den Kosten der Pflegeleistungen entspricht dem höchsten Anteil gemäss Artikel 25a Absatz 5 KVG[^5], höchstens aber den nach Abzug des Beitrages der Krankenversicherung verbleibenden Kosten.
 
 ###### § 21 \* Kosten für Hotellerie, Betreuung und weitere Leistungen
 
@@ -211,7 +227,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 25 \* Restfinanzierung der ambulanten Pflege
 
-<sup>1</sup> Die Wohngemeinde vereinbart mit den von ihr beauftragten Leistungserbringern separate Tarife für die Restfinanzierung gemäss Artikel 25a Absatz 5 KVG[^5] der ambulanten Pflege einschliesslich der ambulanten Pflege in Tagesheimen sowie in Tages- oder Nachtstrukturen von Pflegeheimen. Für gemeinwirtschaftliche Leistungen sind separate Leistungsvereinbarungen zu treffen. Die daraus folgenden Kosten sind zu übernehmen.
+<sup>1</sup> Die Wohngemeinde vereinbart mit den von ihr beauftragten Leistungserbringern separate Tarife für die Restfinanzierung gemäss Artikel 25a Absatz 5 KVG[^6] der ambulanten Pflege einschliesslich der ambulanten Pflege in Tagesheimen sowie in Tages- oder Nachtstrukturen von Pflegeheimen. Für gemeinwirtschaftliche Leistungen sind separate Leistungsvereinbarungen zu treffen. Die daraus folgenden Kosten sind zu übernehmen.
 
 <sup>2</sup> Der Beitrag der Wohngemeinde an Leistungserbringer ohne kommunalen Leistungsauftrag entspricht den effektiven Restkosten der Pflegeleistungen gemäss Artikel 25a Absatz 5 KVG, höchstens jedoch den mit Leistungserbringern in ihrer Gemeinde vereinbarten Pflegetarifen.
 
@@ -219,7 +235,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 26 \* Eigenanteil der Leistungsbezügerinnen und -bezüger
 
-<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an die Kosten der Pflegeleistungen gemäss § 22 Absatz 1 entspricht 10 % der verrechneten Kosten für Pflegeleistungen zu Lasten der Krankenversicherer gemäss Artikel 25a Absatz 1 KVG[^6], höchstens aber den nach Abzug des Beitrags der Krankenversicherer verbleibenden Kosten. Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr wird kein Beitrag erhoben.
+<sup>1</sup> Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an die Kosten der Pflegeleistungen gemäss § 22 Absatz 1 entspricht 10 % der verrechneten Kosten für Pflegeleistungen zu Lasten der Krankenversicherer gemäss Artikel 25a Absatz 1 KVG, höchstens aber den nach Abzug des Beitrags der Krankenversicherer verbleibenden Kosten. Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr wird kein Beitrag erhoben.
 
 ###### § 27 \* Finanzierung der Hilfe und Betreuung
 
@@ -277,7 +293,7 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 34 \* Daten
 
-<sup>1</sup> Die Spitäler und Versicherer sind verpflichtet, den zuständigen kantonalen Stellen die Daten gemäss Artikel 22a Absatz 1 KVG[^9] unentgeltlich zur Verfügung zu stellen.
+<sup>1</sup> Die Spitäler und Versicherer sind verpflichtet, den zuständigen kantonalen Stellen die Daten gemäss Artikel 22a Absatz 1 KVG[^9] [^10]unentgeltlich zur Verfügung zu stellen.
 
 <sup>2</sup> Der Regierungsrat kann die Listenspitäler im Leistungsauftrag sowie die Versicherer zur unentgeltlichen Lieferung weiterer Daten verpflichten.
 
@@ -315,11 +331,11 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 40 \* Aufsicht
 
-<sup>1</sup> Die Listenspitäler gewähren den zuständigen kantonalen Stellen zur Überprüfung der finanziellen Abgeltungen des Kantons Einsicht in ihre Bücher nach Massgabe des KVG[^10].
+<sup>1</sup> Die Listenspitäler gewähren den zuständigen kantonalen Stellen zur Überprüfung der finanziellen Abgeltungen des Kantons Einsicht in ihre Bücher nach Massgabe des KVG[^11].
 
 # 5. Übergangs- und Schlussbestimmungen \*
 
-###### § 41 \* ...[^11]
+###### § 41 \* ...[^12]
 
 ###### § 42 \* Übergangsbestimmung
 
@@ -327,13 +343,13 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 ###### § 43 \* Aufhebung bisherigen Rechtes
 
-<sup>1</sup> § 30 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz)[^12] vom 5. Juni 1985 wird mit der Festlegung des Anteils der öffentlichen Hand an den Leistungen der Spitäler durch den Regierungsrat gemäss § 1a aufgehoben.
+<sup>1</sup> § 30 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz)[^13] vom 5. Juni 1985 wird mit der Festlegung des Anteils der öffentlichen Hand an den Leistungen der Spitäler durch den Regierungsrat gemäss § 1a aufgehoben.
 
 <sup>2</sup> Das Gesetz über den Verbund der kantonalen Krankenanstalten vom 10. Februar 1999 wird aufgehoben.
 
 ###### § 44 \* Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
 
 44/1995 6/1996
 
@@ -346,13 +362,26 @@ vom 25.10.1995 (Stand 01.01.2012)
 | § 1 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 27/2011 |
 | § 1a | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
+| § 2a | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | Titel 2.1. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 2.2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | § 5 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | 26/2004 |
+| § 5 Abs. 4 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
+| § 5 Abs. 4, 1. | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 5 Abs. 4, 2. | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 5 Abs. 5 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 6 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
+| § 6 Abs. 2 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 6 Abs. 3 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 7 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
+| § 8 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 9 Abs. 2 | 17.12.1997 | 01.01.1998 | geändert | 51/1997 |
 | § 9 Abs. 3 | 17.12.1997 | 01.01.1998 | geändert | 51/1997 |
 | § 9 Abs. 4 | 17.12.1997 | 01.01.1998 | aufgehoben | 51/1997 |
 | § 9 Abs. 5 | 17.12.1997 | 01.01.1998 | aufgehoben | 51/1997 |
+| § 10 | 12.06.2013 | 01.01.2014 | aufgehoben | 25/2013 |
+| § 11 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
+| § 11 Abs. 2 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 12 | 17.12.1997 | 01.01.1998 | Titel geändert | 51/1997 |
 | Titel 2.3. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 3. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
@@ -399,14 +428,15 @@ vom 25.10.1995 (Stand 01.01.2012)
 
 [^1]: SR 832.10
 [^2]: SR 832.10
-[^3]: 850.71
-[^4]: SR 832.10
+[^3]: SR 831.30
+[^4]: 850.71
 [^5]: SR 832.10
 [^6]: SR 832.10
 [^7]: SR 832.10
 [^8]: 832.10
 [^9]: SR 832.10
-[^10]: SR 832.10
-[^11]: Änderung bisherigen Rechtes, ABl. 2011, Seite 1557.
-[^12]: 810.1
-[^13]: In Kraft gesetzt auf den 1. Januar 1996.
+[^10]: aufgehoben; jetzt Artikel 59a KVG.
+[^11]: SR 832.10
+[^12]: Änderung bisherigen Rechtes, ABl. 2011, Seite 1557.
+[^13]: 810.1
+[^14]: In Kraft gesetzt auf den 1. Januar 1996.
