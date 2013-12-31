@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2013-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/557/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.02.2013)
+vom 04.06.2002 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -140,7 +140,7 @@ beschliesst:
   -  Beratungen mit: Opferhilfe (Anlaufstelle), Beratung Betagter, Behinderter und psychisch Kranker,
   -  Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
   -  Adoption,
-  -  Kindes- jund Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
+  -  Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
   -  Betreuung für Asylsuchende und Flüchtlinge,
   -  Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinder- und Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Gleichstellung von Frau und Mann, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
   -  …
@@ -184,7 +184,7 @@ beschliesst:
   -  Aufenthalt und Niederlassung von ausländischen Personen mit Zwangsmassnahmen im Ausländerrecht,
   -  Transnationale Ehe- und Partnerschaftsvermittlung,
   -  Markt- und Reisendengewerbe mit: Geschicklichkeitsspielautomaten, Spielbanken und Spiellokale,
-  -  Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze,
+  -  Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze, Bergführerwesen und Anbieten weiterer Risikoaktivitäten,
   -  Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,
   -  vorbeugender Brandschutz (ausgenommen Massnahmen bei erhöhter Brandgefahr),
   -  Sonntagsruhe, Ladenöffnung,
@@ -315,6 +315,7 @@ geändert durch:
 - Nachtrag vom 13. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 24),
 - Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
 - Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
+- Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 28)
 
 OGS 2002, 33
 
@@ -427,6 +428,7 @@ OGS 2002, 33
 | 26.06.2012 | 01.01.2013 | Art. 3 Abs. 1, f., 5. | geändert | OGS 2012, 48 |
 | 26.06.2012 | 01.01.2013 | Art. 3 Abs. 1, f., 7. | aufgehoben | OGS 2012, 48 |
 | 06.12.2012 | 01.02.2013 | Art. 3 Abs. 1, f., 8. | geändert | OGS 2012, 69 |
+| 21.05.2013 | 01.01.2014 | Art. 4 Abs. 1, c., 6. | geändert | OGS 2013, 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -502,6 +504,7 @@ OGS 2002, 33
 | Art. 4 Abs. 1, b., 10. | 18.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 70 |
 | Art. 4 Abs. 1, b., 11. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 4 Abs. 1, c., 3. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 4 Abs. 1, c., 6. | 21.05.2013 | 01.01.2014 | geändert | OGS 2013, 28 |
 | Art. 4 Abs. 1, c., 7. | 09.02.2010 | 01.05.2010 | geändert | OGS 2010, 6 |
 | Art. 4 Abs. 1, c., 8. | 02.12.2008 | 01.01.2009 | geändert | OGS 2008, 103 |
 | Art. 4 Abs. 1, c., 12. | 16.12.2003 | 01.01.2004 | geändert | OGS 2003, 65 |
