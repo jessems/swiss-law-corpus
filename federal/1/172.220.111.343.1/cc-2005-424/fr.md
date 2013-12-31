@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20070101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ particulières du DDPS
 172.220.111.343.1
 
 (Ordonnance sur l’évaluation des fonctions du DDPS)
-du 21 juin 2005 (Etat le 19 décembre 2006)
+du 21 juin 2005 (Etat le 1er janvier 2014)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -66,13 +66,14 @@ RO 2005 2481
 1
 RS 172.220.111.3
 2
-Nouvelle teneur selon le ch. I de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 13 déc. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5275).
 
 1
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 6 L’évaluation et l’affectation de certains postes aux classes de salaire 18 à 38 sont
 
@@ -97,7 +98,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2005.
 
 [RO 2002 83, 2003 1278]
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 1
@@ -124,7 +125,7 @@ occupés à plein temps comme maître de conduite.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Annexe 2
 (art. 1)
@@ -166,7 +167,7 @@ particulièrement difficiles.
 
 19
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 34
@@ -235,7 +236,8 @@ militaire 2 qui sont engagés en qualité d’of carr U dans les écoles et
 
 4
 
-Nouvelle teneur selon le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+Nouvelle teneur selon le ch. II de l’O du DDPS du 13 déc. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5275).
 
 5
 
@@ -243,7 +245,7 @@ Nouvelle teneur selon le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
 
 Chiffre
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Fonction, critères d’évaluation
 
@@ -307,7 +309,7 @@ formation d’application (FOAP) ou qui exercent une fonction équivalente.
 
 30
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 
@@ -378,7 +380,7 @@ importante sur le plan de la spécialisation et de l’instruction.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 
@@ -422,7 +424,7 @@ de cdt FOAP ou de directeur de stage à l’ESCA.
 
 23
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 4
@@ -503,7 +505,7 @@ de cdt U qui sont engagés dans cette fonction.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 
@@ -525,7 +527,7 @@ violation du droit international humanitaire.
 
 10
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 55
@@ -595,13 +597,14 @@ du transport aérien, ou qui exercent une fonction équivalente.
 
 5
 
-Nouvelle teneur selon le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+Nouvelle teneur selon le ch. II de l’O du DDPS du 13 déc. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5275).
 
 11
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 
@@ -656,7 +659,7 @@ spécialisé ou qui exercent une fonction équivalente.
 
 26
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 6
@@ -718,7 +721,7 @@ d’essai.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Annexe 7
 (art. 1)
@@ -776,10 +779,10 @@ les livraisons à la troupe, la réparation et l’entretien du matériel.
 
 12
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
-Annexe 8
+Annexe 86
 (art. 1)
 
 Service des soins
@@ -793,48 +796,58 @@ cs
 
 Infirmier/infirmière
 
-12
-
-Les infirmiers diplômés d’une école d’infirmiers reconnue par
-la Croix-Rouge suisse ou la Société suisse de psychiatrie ainsi que
-les assistants médicaux qui assurent le service infirmier dans
-les écoles et les cours.
-2
-
-Infirmier/infirmière-chef
-
-13
-
-Les infirmiers-chefs qui dirigent une infirmerie. L’attribution de
-cette fonction implique d’avoir accompli une formation de direction
-correspondante.
-3
-
-Infirmier/infirmière-chef
-
 14
 
-Les infirmiers-chefs qui dirigent une grande infirmerie ou une
-infirmerie centrale (Thoune, Andermatt, centre médical d’une
-région) ou les infirmiers-chefs d’une infirmerie qui exercent, en
-outre, la fonction d’instructeur (moniteur) dans les écoles et les
-cours.
-4
+Les professionnels et professionnelles de soins qui ont achevé
+une formation d’infirmier diplômé ES ou d’infirmière diplômée ES
+ou une formation équivalente, sont engagés en qualité de spécialistes
+dans un centre médical ou une infirmerie et assument des tâches
+dans les domaines des soins, des traitements et de la prise en charge
+de patients, de l’exploitation administrative et logistique, ainsi que
+de la formation spécialisée des militaires.
+2
 
-Infirmier/infirmière-chef
+Responsable d’une infirmerie ou d’un centre médical régional
 
 15
 
-Les infirmiers-chefs qui dirigent une grande infirmerie ou une
-infirmerie centrale (Thoune, Andermatt, centre médical d’une
-région) et exercent, en outre, la fonction d’instructeur (moniteur)
-dans les écoles et les cours.
+Les professionnels et professionnelles de soins qui ont achevé
+une formation d’infirmier diplômé ES ou d’infirmière diplômée ES
+ou une formation équivalente et dirigent un centre médical régional
+ou une infirmerie.
+3
+
+Responsable du service des soins d’une région médico-militaire 16
+Les professionnels et professionnelles de soins qui ont achevé
+une formation d’infirmier diplômé ES ou d’infirmière diplômée ES
+ou une formation équivalente, possèdent de l’expérience de la
+conduite, assument la responsabilité générale d’une région
+médico-militaire et dirigent simultanément un centre médical
+régional ou une infirmerie.
+
+4
+
+Responsable du Service des soins de l’armée
+
+25
+
+Le professionnel ou la professionnelle de soins qui a obtenu
+un Bachelor of Science en soins infirmiers ou a achevé une formation d’infirmier diplômé ES ou d’infirmière diplômée ES, possède
+plusieurs années d’expérience dans un domaine professionnel lié
+à la fonction ainsi qu’en matière de conduite et assume la responsabilité générale de la conception, de l’organisation et de la formation
+du service des soins stationnaires et de la prise en charge
+ambulatoire des patients au sein de l’armée.
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 4 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3703).
 
 15
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Annexe 9
 (Art. 1)
@@ -887,7 +900,7 @@ formation ou assument des tâches de direction équivalentes.
 
 25
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 Annexe 10
@@ -961,7 +974,7 @@ enseignant.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 
@@ -985,10 +998,10 @@ l’extérieur de la protection de la population.
 
 18
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
-Annexe 116
+Annexe 117
 (art. 1)
 
 Officier spécialiste de carrière, sous-officier spécialiste
@@ -1006,7 +1019,9 @@ Officier spécialiste de carrière
 10
 
 Les candidats officiers spécialistes de carrière titulaires d’un certificat de fin d’apprentissage d’une durée de trois ans au moins qui,
-pendant la formation de base, sont membres des formations d’exploration et de grenadiers de l’armée ainsi que de la police militaire.
+pendant la formation de base, sont membres des formations
+d’exploration et de grenadiers de l’armée ainsi que de la police
+militaire.
 2
 
 Officier spécialiste de carrière
@@ -1050,15 +1065,16 @@ explosées, qui sont engagés en qualité de cdt rempl cp mob, d’of
 d’eng PM/de chef d’engagement rempl, de chef sct dét «tâches
 spéciales» PM ou de chef dét DEMUNEX.
 
-6
+7
 
-Introduite par le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+Introduite par le ch. II de l’O du DDPS du 13 déc. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5275).
 
 19
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 
@@ -1130,7 +1146,7 @@ fin d’apprentissage d’une durée de trois ans au moins et d’une formation 
 
 13
 
-Evaluation des fonctions du DDPS
+O sur l’évaluation des fonctions du DDPS
 
 172.220.111.343.1
 
@@ -1179,9 +1195,11 @@ Sous-officier spécialiste de carrière
 
 Les sous-officiers spécialistes de carrière titulaires d’un certificat de
 fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, d’une formation de policier ou d’une formation
-spéciale (protection des personnes, EMUNEX), ainsi que de connaissances étendues, qui sont engagés en qualité de chef rempl sct mob
-PM, de chef gr dét prot PM, de spécialiste EMUNEX ou d’aide à la
-formation dans les formations d’application (FSEA 1), ou qui exercent une fonction équivalente.
+spéciale (protection des personnes, EMUNEX), ainsi que de
+connaissances étendues, qui sont engagés en qualité de chef rempl
+sct mob PM, de chef gr dét prot PM, de spécialiste EMUNEX ou
+d’aide à la formation dans les formations d’application (FSEA 1), ou
+qui exercent une fonction équivalente.
 16
 
 Sous-officier spécialiste de carrière
@@ -1199,7 +1217,7 @@ EMUNEX, ou qui exercent une fonction équivalente.
 
 172.220.111.343.1
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 Chiffre
 

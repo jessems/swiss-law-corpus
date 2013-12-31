@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20070101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Funktionen im VBS
 172.220.111.343.1
 
 (Funktionsbewertungsverordnung VBS)
-vom 21. Juni 2005 (Stand am 19. Dezember 2006)
+vom 21. Juni 2005 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -57,22 +57,24 @@ bewerten. Für Funktionen, die in einer Organisationseinheit nur vereinzelt vork
 4 Die dauernde und vollumfängliche Stellvertretung des oder der Vorgesetzten wird
 
 in der Regel mit einer zusätzlichen Lohnklasse abgegolten.
-5 Wird für eine Stelle eine spezifische Ausbildung verlangt, so gilt dieses Erforder-
 
-nis als erfüllt, wenn die Aus- oder Weiterbildung erfolgreich abgeschlossen worden
-ist.
 AS 2005 2481
 1
 SR 172.220.111.3
 2
-Fassung gemäss Ziff. I der V des VBS vom 13. Dez. 2006 (AS 2006 5275).
+Fassung gemäss Ziff. I der V des VBS vom 13. Dez. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5275).
 
 1
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
+5 Wird für eine Stelle eine spezifische Ausbildung verlangt, so gilt dieses Erforder-
+
+nis als erfüllt, wenn die Aus- oder Weiterbildung erfolgreich abgeschlossen worden
+ist.
 6 Die Bewertung und Zuweisung einzelner Stellen zu den Lohnklassen 18–38 erfolgt
 
 im Einvernehmen mit den Bewertungsstellen nach Artikel 53 Buchstaben a und b
@@ -105,11 +107,11 @@ Anhang 1
 Militärische Fahrschule
 Ziffer
 
+1
+
 Funktion, Bewertungskriterien
 
 LK
-
-1
 
 Fahrlehrer/in
 
@@ -121,7 +123,7 @@ Fahrlehrer mit eidgenössischem Fahrlehrerausweis und Fahrlehrerermächtigung, w
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 2
 (Art. 1)
@@ -181,9 +183,10 @@ Berufsoffizier/in
 
 15
 
-Berufsoffiziersanwärter mit eidgenössischer oder kantonaler
-Maturität während des Bachelor-Studienganges an der Militärakademie an der ETH Zürich (MILAK) oder mit abgeschlossener
-Berufslehre von mindestens dreijähriger Dauer während der Grundausbildung zum Berufsoffizier an der Militärschule 1.
+Berufsoffiziersanwärter mit eidgenössischer oder kantonaler Maturität während des Bachelor-Studienganges an der Militärakademie an
+der ETH Zürich (MILAK) oder mit abgeschlossener Berufslehre von
+mindestens dreijähriger Dauer während der Grundausbildung zum
+Berufsoffizier an der Militärschule 1.
 2
 
 Berufsoffizier/in
@@ -198,9 +201,7 @@ Berufsoffizier/in
 22
 
 Berufsoffiziere mit erfolgreich abgeschlossener Grundausbildung an
-der MILAK (Bachelor-Studiengang, Diplomlehrgang) oder erfolgreich abgeschlossener Militärschule 1, die als Einheits-Berufsoffiziere (Einh BO) in Schulen und Kursen, als Klassenlehrer in
-Kader- und Fachschulen oder als Musik-Berufsoffiziere eingesetzt
-sind.
+der MILAK (Bachelor-Studiengang, Diplomlehrgang) oder erfolgreich abgeschlossener Militärschule 1, die als Einheits-Berufsoffiziere (Einh BO) in Schulen und Kursen, als Klassenlehrer in Kaderund Fachschulen oder als Musik-Berufsoffiziere eingesetzt sind.
 (Einsatzgruppe 1)
 4
 
@@ -224,13 +225,14 @@ gleichwertigen Funktionen in der ganzen Breite ihres AusbildungsSpektrums vielse
 
 4
 
-Fassung gemäss Ziff. II der V des VBS vom 13. Dez. 2006 (AS 2006 5275).
+Fassung gemäss Ziff. II der V des VBS vom 13. Dez. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5275).
 
 5
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Ziffer
 
@@ -362,7 +364,7 @@ gleichwertigen Funktion eingesetzt sind.
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Ziffer
 
@@ -402,8 +404,8 @@ Zeitsoldat/in
 
 7
 
-Zeitsoldaten mit erfolgreich abgeschlossener Ausbildung zum
-Soldaten (Sdt, Gfr oder Ogfr), die in verschiedenen Soldatenfunktionen eingesetzt sind.
+Zeitsoldaten mit erfolgreich abgeschlossener Ausbildung zum Soldaten (Sdt, Gfr oder Ogfr), die in verschiedenen Soldatenfunktionen
+eingesetzt sind.
 2
 
 Zeitunteroffizier/in
@@ -461,14 +463,13 @@ Zeitoffizier/in
 24
 
 Militärische Untersuchungsrichter, welche als Strafverfolgungsorgan
-der Militärjustiz Strafuntersuchungen in der militärischen Gerichtsbarkeit, insbesondere im Bereich des Militärstrafgesetzes,
-des Strassenverkehrsgesetzes und bei Widerhandlungen gegen das
-humanitäre Völkerrecht, durchführen.
+der Militärjustiz Strafuntersuchungen in der militärischen Gerichtsbarkeit, insbesondere im Bereich des Militärstrafgesetzes, des Strassenverkehrsgesetzes und bei Widerhandlungen gegen das humanitäre
+Völkerrecht, durchführen.
 9
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 55
 (Art. 1)
@@ -519,12 +520,14 @@ Berufsmilitärpilot/in
 
 27
 
-Berufsmilitärpiloten mit höherer Führungsverantwortung und erweiterten Kompetenzen, die als Lehrgangskommandant Pilotenauswahl/
-fliegerische Grundausbildung, Kdt Lufttransportdienst des Bundes
-oder in einer gleichwertigen Funktion eingesetzt sind.
+Berufsmilitärpiloten mit höherer Führungsverantwortung und erweiterten Kompetenzen, die als Lehrgangskommandant Pilotenauswahl/ fliegerische Grundausbildung, Kdt Lufttransportdienst des
+Bundes oder in einer gleichwertigen Funktion eingesetzt sind.
 6
 
 Berufsmilitärpilot/in
+
+28
+
 Berufsmilitärpiloten mit höherer Führungsverantwortung, höherer
 Fachverantwortung und erweiterten Kompetenzen, die als Chef
 Berufsfliegerkorps Luftwaffe, Chef Luftverteidigung, Chef Luftaufklärung, Chef Lufttransport oder in einer gleichwertigen Funktion
@@ -534,9 +537,8 @@ eingesetzt sind.
 
 10
 
-Fassung gemäss Ziff. II der V des VBS vom 13. Dez. 2006 (AS 2006 5275).
-
-28
+Fassung gemäss Ziff. II der V des VBS vom 13. Dez. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5275).
 
 Funktionsbewertungsverordnung VBS
 
@@ -596,7 +598,7 @@ sind.
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 6
 (Art. 1)
@@ -661,18 +663,18 @@ Anhang 7
 Schiessplatzpersonal
 Ziffer
 
+1
+
 Funktion, Bewertungskriterien
 
 LK
-
-1
 
 Schiessplatzwart/in
 
 8
 
-Angelernte Mitarbeiter, die auf einem Schiessplatz für die
-Bedienung von Anlagen eingesetzt sind, Reparatur- und Unterhaltsarbeiten ausführen und mit Sicherheitsaufgaben betraut sind.
+Angelernte Mitarbeiter, die auf einem Schiessplatz für die Bedienung von Anlagen eingesetzt sind, Reparatur- und Unterhaltsarbeiten
+ausführen und mit Sicherheitsaufgaben betraut sind.
 2
 
 Schiessplatzchef/in
@@ -710,59 +712,65 @@ der Truppe, Materialreparatur und -unterhalt.
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
-Anhang 8
+Anhang 86
 (Art. 1)
 
-Krankenpflegedienst
+Pflegedienst der Armee
 Ziffer
+
+1
 
 Funktion, Bewertungskriterien
 
 LK
 
-1
+Pflegefachperson
 
-Krankenpfleger/in
+14
 
-12
-
-Krankenpfleger mit Diplom einer vom Schweizerischen Roten
-Kreuz anerkannten Krankenpflegeschule oder mit Diplom der
-Schweizerischen Gesellschaft für Psychiatrie sowie Medizinische
-Praxisassistenten, die im Krankenpflegedienst in Schulen und
-Kursen eingesetzt sind.
+Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung, die als
+Fachperson in einem medizinischen Zentrum oder einer Krankenabteilung eingesetzt ist und der Aufgaben in der Pflege, Behandlung
+und Betreuung von Patient/innen, im administrativen und logistischen Betrieb sowie in der Fachausbildung von Angehörigen der
+Truppe übertragen sind.
 2
 
-Oberkrankenpfleger/in
-
-13
-
-Oberkrankenpfleger, denen die Leitung einer Krankenabteilung
-übertragen ist. Für die Einreihung in diese Funktion ist der
-Abschluss einer entsprechenden Führungsausbildung erforderlich.
-3
-
-Oberkrankenpfleger/in
-
-14
-
-Oberkrankenpfleger, denen die Leitung einer grossen/zentralen
-Krankenabteilung (Thun, Andermatt, medizinisches Zentrum einer
-Region) übertragen ist, oder Oberkrankenpfleger einer Krankenabteilung, die zusätzlich als Lehrpfleger (Ausbilder/in) in Schulen
-und Kursen eingesetzt sind.
-4
-
-Oberkrankenpfleger/in
-Oberkrankenpfleger, denen die Leitung einer grossen/zentralen
-Krankenabteilung (Thun, Andermatt, medizinisches Zentrum einer
-Region) übertragen ist und die zusätzlich als Lehrpfleger
-(Ausbilder/in) in Schulen und Kursen eingesetzt sind.
-
-14
+Leiter/in Krankenabteilung/medizinisches Zentrum
+der Region
 
 15
+
+Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung, die
+ein medizinisches Zentrum der Region oder eine Krankenabteilung
+leitet.
+3
+
+Leiter/in Pflegedienst einer militärmedizinischen Region
+
+16
+
+Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung sowie
+Führungserfahrung, der die Gesamtverantwortung für eine militärmedizinische Region übertragen ist und die gleichzeitig ein medizinisches Zentrum der Region oder eine Krankenabteilung leitet.
+4
+
+Leiter/in Pflegedienst der Armee
+
+25
+
+Pflegefachperson mit abgeschlossener Ausbildung als Bachelor of
+Science in Pflege oder Dipl. Pflegefachfrau/Pflegefachmann HF mit
+langjähriger funktionsrelevanter Berufs- und Führungserfahrung,
+welche die Gesamtverantwortung für die Konzeption, Organisation
+und Ausbildung des stationären Pflegedienstes und der ambulanten
+Patientenbetreuung in der Armee trägt.
+
+6
+
+14
+
+Fassung gemäss Ziff. I der V des VBS vom 4. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3703).
 
 Funktionsbewertungsverordnung VBS
 
@@ -785,8 +793,7 @@ Sportlehrer/in
 
 Inhaber eines Turn- und Sportlehrerdiploms I oder II einer Hochschule, Mitarbeiter/innen mit Sportlehrerdiplom BASPO (EHSM)
 oder abgeschlossener Ausbildung als Sportlehrer/innen an einer
-Privatschule mit gleichwertigen Aufgaben, die als Fachlehrer,
-Klassenlehrer oder Kursleiter eingesetzt sind.
+Privatschule mit gleichwertigen Aufgaben, die als Fachlehrer, Klassenlehrer oder Kursleiter eingesetzt sind.
 2
 
 Sportlehrer/in
@@ -817,7 +824,7 @@ entsprechende Führungsaufgaben erfüllen.
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 10
 (Art. 1)
@@ -853,10 +860,10 @@ Instruktor/in I
 
 21
 
-Instruktoren, die als Klassenlehrer in Kursen für Kader und
-Spezialisten, als Stellvertreter des Kursleiters, als Übungsleiter bei
-der Ausbildung der kommunalen Führungsorgane und als RegieInstruktoren bei der Ausbildung der kantonalen Führungsorgane
-eingesetzt sind sowie bei der Erarbeitung von Fach-, Einsatz-, Bedienungs- und Ausbildungsunterlagen mitarbeiten.
+Instruktoren, die als Klassenlehrer in Kursen für Kader und Spezialisten, als Stellvertreter des Kursleiters, als Übungsleiter bei der
+Ausbildung der kommunalen Führungsorgane und als Regie-Instruktoren bei der Ausbildung der kantonalen Führungsorgane eingesetzt
+sind sowie bei der Erarbeitung von Fach-, Einsatz-, Bedienungs- und
+Ausbildungsunterlagen mitarbeiten.
 4
 
 Instruktor/in II
@@ -877,12 +884,8 @@ Lehrpersonal eingesetzt sind.
 6
 
 Chefinstruktor/in
-Chefinstruktoren, welche die gesamte Leitung eines Ausbildungsbereiches sowie die Überwachung der Kurse ausüben,
-verantwortliche Projektleiter für die Erarbeitung von Fach-, Einsatz-,
-Bedienungs- und Ausbildungsunterlagen sind und alle Informationen
-über den jeweiligen Stand und die Entwicklung der Fachgebiete
-inner- und ausserhalb des Bevölkerungsschutzes beschaffen und
-bereithalten.
+Chefinstruktoren, welche die gesamte Leitung eines Ausbildungsbereiches sowie die Überwachung der Kurse ausüben, verantwortliche Projektleiter für die Erarbeitung von Fach-, Einsatz-, Bedienungs- und Ausbildungsunterlagen sind und alle Informationen über
+den jeweiligen Stand und die Entwicklung der Fachgebiete innerund ausserhalb des Bevölkerungsschutzes beschaffen und bereithalten.
 
 16
 
@@ -891,7 +894,7 @@ bereithalten.
 Funktionsbewertungsverordnung VBS
 
 172.220.111.343.1
-Anhang 116
+Anhang 117
 (Art. 1)
 
 Fachberufsoffizier/in, Fachberufsunteroffizier/in,
@@ -949,15 +952,16 @@ dreijähriger Dauer und einer Sicherheitsausbildung sowie erweiterten Kenntnisse
 Kampfmittelbeseitigung, die als Stv Kdt Mob Kp, MP Ei Of/Stv
 Chef Einsatz, Zfhr MP SoA Det oder Chef KAMIBES Det eingesetzt sind.
 
-6
+7
 
-Eingefügt durch Ziff. II der V des VBS vom 13. Dez. 2006 (AS 2006 5275).
+Eingefügt durch Ziff. II der V des VBS vom 13. Dez. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5275).
 
 17
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Ziffer
 
@@ -1095,7 +1099,7 @@ Kdt oder in einer gleichwertigen Funktion eingesetzt sind.
 
 172.220.111.343.1
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Ziffer
 
