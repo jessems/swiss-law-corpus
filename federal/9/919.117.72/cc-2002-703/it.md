@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20130701-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° luglio 2013)
+del 30 ottobre 2002 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -71,7 +71,7 @@ RS 910.1
 
 919.117.72
 
-Agricoltura
+Esecuzione della legge sull’'agricoltura
 
 b.
 
@@ -213,7 +213,7 @@ terzi.
 
 919.117.72
 
-Agricoltura
+Esecuzione della legge sull’'agricoltura
 
 3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
 
@@ -361,7 +361,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 919.117.72
 
-Agricoltura
+Esecuzione della legge sull’'agricoltura
 
 3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
 
@@ -440,7 +440,7 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 919.117.72
 
-Agricoltura
+Esecuzione della legge sull’'agricoltura
 
 Allegato 110
 (art. 10)
@@ -494,9 +494,9 @@ seguenti importi.
 
 8
 
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I dell’O del
-23 mag. 2012 (RU 2012 3471) e dal n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1759).
+Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
+23 mag. 2012 (RU 2012 3471), del 7 giu. 2013 (RU 2013 1759) e del 23 ott. 2013,
+in vigore dal 1° gen. 2014 (RU 2013 4025).
 
 919.117.72
 
@@ -574,7 +574,7 @@ le cui forme hanno un peso di 15‒62 chilogrammi.
 
 919.117.72
 
-Agricoltura
+Esecuzione della legge sull’'agricoltura
 
 4.2 L’organizzazione di categoria del Gruyère può trasmettere ai servizi regionali di
 consulenza in materia di economia lattiera nonché alla Stazione di ricerca Agroscope
@@ -604,54 +604,15 @@ b.
 Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ordinanza del 7 dicembre 199811 sulla terminologia agricola.
 
 3. Contratti di acquisto di latte
-3.1 I contratti di acquisto di latte secondo l’articolo 36b capoverso 2 della legge del
-29 aprile 199812 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte (primo acquirente) devono:
+3. ...
+3.2 Per l’acquisto e la vendita di latte, i produttori, i valorizzatori e i commercianti
+di latte devono concludere un contratto di acquisto di latte scritto della durata di
+almeno un anno. Il contratto deve:
 
 11
-12
 
 10
 
-a.
-
-essere conclusi per scritto; e
-
-b.
-
-classificare nei seguenti segmenti i quantitativi di latte in base al loro scopo
-d’utilizzo:
-Segmento
-
-Latte destinato alla produzione di:
-
-A
-
-– latticini con elevato valore aggiunto (protetti o sostenuti)
-
-B
-
-– latticini con valore aggiunto limitato o esposti a una concorrenza
-elevata (non protetti e non sostenuti, incluso il latte ad uso
-industriale trasformato in formaggio per l’esportazione)
-
-RS 910.91
-RS 910.1
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-Segmento
-
-Latte destinato alla produzione di:
-
-C
-
-– prodotti di regolazione e di sgombero senza aiuto
-
-919.117.72
-
-3.2 Per l’acquisto e la vendita di latte, i valorizzatori e i commercianti di latte
-devono concludere un contratto di acquisto di latte scritto della durata di almeno un
-anno. Il contratto deve:
 a.
 
 contenere un accordo su quantitativo di latte e prezzi del latte; e
@@ -674,17 +635,27 @@ B
 elevata (non protetti e non sostenuti, incluso il latte ad uso
 industriale trasformato in formaggio per l’esportazione)
 
+RS 910.91
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+Segmento
+
+Latte destinato alla produzione di:
+
 C
 
 – prodotti di regolazione e di sgombero senza aiuto
+
+919.117.72
 
 3.3 La classificazione dei singoli latticini nel segmento A, B o C si effettua in base
 alla seguente tabella:
 Segmento
 
-Latte destinato alla produzione di:
-
 A
+
+Latte destinato alla produzione di:
 
 latticini con elevato valore aggiunto (protetti o sostenuti)
 – latte di consumo, panna di consumo
@@ -706,23 +677,13 @@ elevata (non protetti e non sostenuti)
 – ricotta
 – yogurt per l’esportazione
 – bevande a base di latte per il mercato indigeno
-
-11
-
-919.117.72
-
-Segmento
-
-Agricoltura
-
-Latte destinato alla produzione di:
-
 – latte scremato in polvere per l’esportazione
 – proteine del latte
 – altri prodotti a base di latte fresco per l’esportazione senza
 compensazione del prezzo della materia prima
 – latte ad uso industriale trasformato in formaggio per
 l’esportazione
+
 C
 
 prodotti di regolazione e di sgombero senza aiuto
@@ -731,6 +692,12 @@ prodotti di regolazione e di sgombero senza aiuto
 – panna per l’esportazione
 – latte (contenuto minimo di grasso 3%) per l’esportazione
 – panna per l’esportazione di burro
+
+11
+
+919.117.72
+
+Esecuzione della legge sull’'agricoltura
 
 4. Statuti o regolamenti
 4.1 Non occorre concludere un contratto scritto se le altre esigenze di cui ai
@@ -749,13 +716,6 @@ immediatamente nel caso di nuovi contratti e alla prima scadenza di disdetta pos
 7. Conteggi del pagamento del latte
 Nei conteggi del pagamento del latte i quantitativi di latte e i prezzi devono figurare
 individualmente per ciascun segmento.
-
-12
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 8. Obbligo di notifica concernente la segmentazione
 8.1 Ogni mese devono essere notificati alla TSM Fiduciaria Latte S.a g.l (TSM) i
 seguenti dati:
@@ -777,7 +737,15 @@ calcolo del bilancio del grasso e delle proteine del latte di cui al numero 9.3.
 8.3 Su richiesta, occorre presentare alla TSM i giustificativi di vendita e di esportazione per i latticini prodotti ed esportati dei segmenti B e C a scopo di controllo.
 9. Controllo della congruenza dei quantitativi
 9.1 Terminato il periodo dal 1° luglio al 30 giugno dell’anno seguente, la TSM
-verifica immediatamente, per ogni commerciante e valorizzatore di latte, se i quantitativi di latte acquistati nei segmenti B e C coincidono con i quantitativi venduti o
+verifica immediatamente, per ogni commerciante e valorizzatore di latte, se i quanti-
+
+12
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
+tativi di latte acquistati nei segmenti B e C coincidono con i quantitativi venduti o
 con i latticini prodotti ed esportati in questi stessi segmenti.
 9.2 Nel periodo dal 1° luglio al 30 giugno dell’anno seguente, lo scarto tra il quantitativo di latte acquistato e quello venduto o tra il quantitativo trasformato e quello
 esportato nei segmenti B e C deve rappresentare, per ciascun segmento, il 5 per
@@ -801,12 +769,6 @@ i contratti di acquisto di latte conclusi;
 b.
 
 i conteggi del pagamento del latte.
-
-13
-
-919.117.72
-
-Agricoltura
 
 11. Trasmissione di dati aggregati
 La TSM trasmette ogni mese all’IP Latte i seguenti dati aggregati, che devono essere
@@ -832,6 +794,12 @@ cui al numero 12.1, può essere prelevata una somma massima di 10 000 franchi.
 riscosso un importo corrispondente al massimo alla differenza tra il prezzo
 d’acquisto e il prezzo indicativo dell’IP Latte per il segmento A, maggiorato di
 10 centesimi.
+13
+
+919.117.72
+
+Esecuzione della legge sull’'agricoltura
+
 13. Esecuzione
 L’IP Latte esegue le disposizioni del presente allegato. Versa gli importi riscossi alla
 Confederazione.
@@ -849,12 +817,6 @@ Switzerland (ES).
 2.1 A ogni unità di produzione (caseificio) è attribuito un diritto alla produzione di
 un determinato quantitativo di Emmentaler (in kg) per un anno (quantitativo di
 riferimento). Per l’Emmentaler e l’Emmentaler bio vengono attribuiti diritti separati.
-14
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 2.2 Per le unità di produzione chiuse il cui quantitativo di riferimento è stato trasferito ad altre unità di produzione la riassegnazione di un quantitativo di riferimento è
 possibile solo attraverso il trasferimento da un’unità di produzione in chiusura,
 tenendo conto del flusso di latte di cui al numero 8.
@@ -864,6 +826,9 @@ Al momento della riattivazione dell’unità di produzione, a quest’ultima vie
 3. Base di calcolo per il quantitativo di riferimento
 3.1 Per le unità di produzione che già al momento dell’entrata in vigore del presente
 allegato producono Emmentaler, il quantitativo di riferimento si calcola come segue:
+
+14
+
 a.
 
 per un’unità di produzione che nell’anno di produzione 2010/2011 (1° maggio 2010–30 aprile 2011) ha prodotto Emmentaler come membro dell’ES, il
@@ -875,11 +840,16 @@ b.
 per un’unità di produzione che nell’anno di produzione 2010/2011 e fino
 all’entrata in vigore del presente allegato ha ripreso latte conforme all’elenco
 degli obblighi da unità di produzione in chiusura, il quantitativo di riferimento ammonta al massimo alla somma del proprio quantitativo di riferimento di cui alla lettera a e del quantitativo di riferimento verificato dall’ES
-che l’unità di produzione in chiusura può trasferire. Il quantitativo di riferimento delle unità di produzione in chiusura viene trasferito all’unità di produzione che lo riprende soltanto se il latte ripreso viene trasformato nella
+che l’unità di produzione in chiusura può trasferire. Il quantitativo di riferi-
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
+mento delle unità di produzione in chiusura viene trasferito all’unità di produzione che lo riprende soltanto se il latte ripreso viene trasformato nella
 stessa per almeno un anno. Tale quantitativo di riferimento è calcolato utilizzando il quantitativo di latte ripreso, conforme all’elenco degli obblighi, e
 il coefficiente di rendimento 8,15. Il latte acquisito da altre fonti non dà
 diritto alle unità di produzione che lo riprendono a un quantitativo di riferimento supplementare.
-
 3.2 Per le unità di produzione che vogliono avviare la produzione di Emmentaler
 dall’entrata in vigore del presente allegato, il quantitativo di riferimento è fissato
 tenendo in considerazione i seguenti punti:
@@ -899,12 +869,6 @@ quantitativo di riferimento risultante non può superare il quantitativo di rife
 determinato quantitativo di riferimento nell’ambito della cosiddetta Carta dell’Emmentaler, si applica tale quantitativo di riferimento.
 3.4 Ai produttori di formaggio il quantitativo di riferimento della rispettiva unità di
 produzione viene attribuito mediante decisione.
-15
-
-919.117.72
-
-Agricoltura
-
 4. Delibera della produzione
 La percentuale del quantitativo di riferimento, deliberata per un determinato periodo
 (delibera della produzione), corrisponde alla percentuale che l’ES delibera ai fini
@@ -922,7 +886,13 @@ e non attraverso un’azienda commerciale nell’ambito della vendita locale.
 riferimento deliberata ai sensi del numero 4 per il corrispettivo periodo di produzione.
 5.4 Per il calcolo del bonus o del malus per la qualità fungono da riferimento le
 produzioni mensili tassate negli ultimi sei mesi. I punti medi di tassazione di ogni
-unità di produzione vengono ricalcolati per ogni quantitativo di produzione deliberato. In base alla qualità nel periodo di riferimento, le unità di produzione vengono
+unità di produzione vengono ricalcolati per ogni quantitativo di produzione delibe15
+
+919.117.72
+
+Esecuzione della legge sull’'agricoltura
+
+rato. In base alla qualità nel periodo di riferimento, le unità di produzione vengono
 classificate nei seguenti sette livelli:
 a.
 
@@ -962,13 +932,6 @@ meno il 10 %).
 di tassazione negli ultimi sei mesi, ad esempio per un’interruzione d’esercizio,
 vengono classificate nel livello 4 per i primi sei mesi di produzione.
 5.6 Il quantitativo di produzione viene attribuito ai produttori mediante decisione.
-
-16
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 6. Trasferimento temporaneo di quantitativi di produzione
 6.1 Con il consenso di tutti gli interessati e in casi motivati, segnatamente ristrutturazione/rinnovamento, mancanza di personale per servizio militare, incidente o ferie
 oppure temporanea carenza di latte, i quantitativi di produzione possono essere
@@ -986,6 +949,13 @@ una tassa di 2.50 franchi il chilogrammo, previa deduzione del superamento esent
 produzione in esubero, entro 12 mesi, previa deduzione del superamento esentasse di
 cui al numero 7.3. Di regola, il quantitativo da compensare viene dedotto, dopo
 comunicazione del suo importo, alla successiva delibera individuale di un quantitativo di produzione.
+
+16
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
 7.3 A ogni unità di produzione è concesso un superamento esentasse del 5 per cento
 di un dodicesimo del quantitativo di riferimento. In occasione di ogni delibera individuale di un quantitativo di produzione, tale superamento viene ricalcolato in
 maniera continua tenendo conto di eventuali superamenti o mancati raggiungimenti.
@@ -1015,12 +985,6 @@ il quantitativo di latte ripreso viene trasformato per almeno un anno in queste 
 
 8.2 Il quantitativo di riferimento trasferibile è calcolato utilizzando il quantitativo di
 latte ripreso, conforme all’elenco degli obblighi, e il coefficiente di rendimento 8,15.
-17
-
-919.117.72
-
-Agricoltura
-
 8.3 Il latte acquisito da altre fonti non dà diritto a un quantitativo di produzione
 supplementare di Emmentaler.
 9. Cessazione della produzione
@@ -1041,6 +1005,13 @@ proprio quantitativo concreto di produzione da parte della comunità di produzio
 10.3 Se un’unità di produzione ha cessato o cessa la produzione dopo l’anno di
 produzione 2010/2011, il suo quantitativo di riferimento può essere trasferito alle
 altre unità di produzione della comunità di produzione.
+
+17
+
+919.117.72
+
+Esecuzione della legge sull’'agricoltura
+
 11. Obbligo di notifica del produttore
 I produttori notificano all’ES il quantitativo di Emmentaler pesato a metà del terzo
 mese dopo il mese di produzione (riserva locale compresa), nonché la merce declassata alla seconda o terza classe in chilogrammi e il rispettivo numero di forme. I dati
@@ -1049,9 +1020,6 @@ vanno trasmessi all’ES entro il primo giorno del mese successivo.
 Per ogni unità di produzione di Emmentaler o di «altro formaggio a pasta dura,
 grasso», giusta la lista dei prodotti TSM di cui alla lettera d, la TSM Fiduciaria Latte
 S.a g.l (TSM) trasmette all’ES, su richiesta, i seguenti dati:
-
-18
-
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -1082,11 +1050,7 @@ il quantitativo di «formaggio a pasta dura, materia prima per formaggio fuso,
 grasso» le cui forme pesano più di 70 chilogrammi (peso dopo la pressatura)
 e il numero di forme;
 
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
 g.
-
-919.117.72
 
 il quantitativo di latte trasformato in «formaggio a pasta dura, materia prima
 per formaggio fuso, grasso» le cui forme pesano più di 70 chilogrammi.
@@ -1103,13 +1067,12 @@ prorogare la durata di validità di cui al numero 14.1 fino al 30 giugno 2015, s
 fine febbraio 2014 l’ES prova per scritto l’efficacia del suo lavoro nell’applicazione
 della strategia nel segmento premium per l’Emmentaler.
 
-19
+18
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-
-Agricoltura
-
-Allegato 213
+Allegato 212
 (art. 11)
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
@@ -1158,19 +1121,19 @@ i quantitativi di latte che i produttori hanno venduto agli addetti alla valoriz
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
-13
-
-20
+12
 
 Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
 25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011
 (RU 2011 2417), del 31 ago. 2011 (RU 2011 4347), dal n. II dell’O del 26 ott. 2011
-(RU 2011 5481) e dal n. I dell’O del 23 mag. 2012, in vigore dal 1° lug. 2012
-(RU 2012 3471).
+(RU 2011 5481), dal n. I dell’O del 23 mag. 2012 (RU 2012 3471) e del 23 ott. 2013,
+in vigore dal 1° gen. 2014 (RU 2013 4025).
 
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+19
 
 919.117.72
+
+Esecuzione della legge sull’'agricoltura
 
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
@@ -1194,7 +1157,7 @@ d.
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
 marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1
-dell’ordinanza del 7 dicembre 199814 sulla promozione dello smercio.
+dell’ordinanza del 7 dicembre 199813 sulla promozione dello smercio.
 3. Trasmissione di dati
 L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentori di animali
 nonché i rispettivi effettivi di bestiame.
@@ -1216,17 +1179,17 @@ b.
 1. Soltanto gli acquirenti che detengono almeno 500 galline da allevamento delle
 razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
 
-14
+13
+
+20
 
 [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695
 art. 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello
 smercio di prodotti agricoli (RS 916.010).
 
-21
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-
-Agricoltura
 
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
@@ -1274,9 +1237,6 @@ fiere ed esposizioni.
 Per ogni produttore di Emmentaler o di «altro formaggio a pasta dura, grasso»
 (lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’ES, su richiesta, i
 seguenti dati:
-
-22
-
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -1285,10 +1245,11 @@ b.
 
 i quantitativi di Emmentaler fabbricati (peso dopo la pressatura) e il numero
 di forme;
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+21
 
 919.117.72
+
+Esecuzione della legge sull’'agricoltura
 
 c.
 
@@ -1344,6 +1305,9 @@ fiere ed esposizioni.
 3. Trasmissione dei dati
 Per ogni produttore di Vacherin Fribourgeois o di «altro formaggio a pasta dura,
 grasso» (lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’organizzazione di categoria del Vacherin Fribourgeois, su richiesta, i seguenti dati:
+
+22
+
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -1356,11 +1320,10 @@ il numero di forme;
 c.
 
 il quantitativo di latte trasformato in Vacherin fribourgeois;
-23
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-
-Agricoltura
 
 d.
 
@@ -1376,38 +1339,9 @@ le cui forme hanno un peso compreso fra 5 e 12 chilogrammi.
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
-F. Organizzazione di categoria Interprofessione Latte
-1. Importo dei contributi
-I produttori di latte che non sono membri devono versare 1 centesimo per chilogrammo di latte commercializzato all’Interprofessione Latte (IP Latte), quale organizzazione di categoria secondo l’articolo 2 capoverso 1.
-2. Utilizzazione dei contributi
-I contributi versati conformemente al numero 1 devono essere impiegati per le
-misure temporanee di promozione dello smercio di burro, latte intero in polvere,
-panna e latte (con oltre il 3,0 % di grasso).
-3. Trasmissione di dati
-La TSM trasmette su richiesta all’IP Latte i seguenti dati:
-a.
-
-gli indirizzi degli addetti alla valorizzazione del latte e dei commercianti
-diretti;
-
-b.
-
-i quantitativi di latte che i produttori hanno venduto agli addetti alla valorizzazione del latte.
-
-4. Controllo
-L’applicazione delle misure di cui al numero 2 è controllata da un servizio indipendente dall’IP Latte.
-5. Validità
-L’obbligo contributivo per i non membri si applica fino al 30 aprile 2013.
-
+F. ...
 G. ...
 H. …
-
-24
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 I. Organizzazione di categoria Interprofessione della vite e
 del vino svizzeri
 1. Importo dei contributi
@@ -1417,7 +1351,7 @@ iscritta nel catasto viticolo. A questo scopo è determinante la superficie iscr
 catasto viticolo dell’anno che precede la riscossione.
 1.2 I vinificatori che non sono membri devono versare allʼInterprofessione della vite
 e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per chilogrammo di uva incantinata.
-A questo scopo è determinante la dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200715 sul vino presentata
+A questo scopo è determinante la dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200714 sul vino presentata
 nell’anno che precede la riscossione.
 1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione in base alle proprie disposizioni presso tutti gli attori e si prende a carico i
 contributi dei non membri.
@@ -1425,6 +1359,16 @@ contributi dei non membri.
 delegare la riscossione dei contributi alle organizzazioni di categoria cantonali o
 sovracantonali che sono suoi membri. Queste ultime possono delegare la riscossione
 dei contributi a un’organizzazione o a un fiduciario.
+14
+
+RS 916.140
+
+23
+
+919.117.72
+
+Esecuzione della legge sull’'agricoltura
+
 1.5 Il contributo per i non membri non è riscosso qualora l’importo dovuto secondo
 i numeri 1.1 e 1.2 sia inferiore a dieci franchi.
 2. Misure di solidarietà
@@ -1440,18 +1384,7 @@ sulle superfici e sulle quantità incantinate per produttore o per vinificatore.
 della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
 organizzazioni di categoria cantonali o sovracantonali che sono suoi membri gli
 indirizzi dei produttori e dei vinificatori.
-
-15
-
-RS 916.140
-
-25
-
-919.117.72
-
-Agricoltura
-
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2014.
 
-26
+24
