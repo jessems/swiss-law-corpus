@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.711"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/82103/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16659"
 format: "pdf-layout"
 ---
@@ -135,21 +135,21 @@ Es gelten die Höchsterträge pro Flächeneinheit gemäss Art. 21 Abs. 6 der Wei
 
 # IV. Schlussbestimmungen
 
-###### § 15 Verfahren und Gebühren
+###### § 15[^5] Verfahren und Gebühren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^5]
+<sup>1</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.[^6]
 
-<sup>2</sup> Die Gebühren werden nach der Gebührenordnung für die Verwaltung und der Rechtspflege[^6] erhoben.
+<sup>2</sup> Die Gebühren werden nach der Gebührenordnung für die Verwaltung und der Rechtspflege[^7] erhoben.
 
 ###### § 16 Aufhebung bisherigen Rechts
 
-Die Verordnung über den Weinbau vom 19. September 2001[^7] wird aufgehoben.
+Die Verordnung über den Weinbau vom 19. September 2001[^8] wird aufgehoben.
 
 ###### § 17 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft.[^8]
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft.[^9]
 
 # Anhang 1
 
@@ -183,11 +183,12 @@ Die Verordnung über den Weinbau vom 19. September 2001[^7] wird aufgehoben.
 
 \* Die Verwendung von international gängigen Synonyma ist möglich.
 
-[^1]: GS 22-96.
+[^1]: GS 22-96 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 910.1.
 [^3]: SR 916.140.
 [^4]: SR 817.022.110.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 173.111.
-[^7]: SRSZ 312.711; GS 20-161.
-[^8]: Abl 2010 517.
+[^5]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^6]: SRSZ 234.110.
+[^7]: SRSZ 173.111.
+[^8]: SRSZ 312.711; GS 20-161.
+[^9]: Abl 2010 517; Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
