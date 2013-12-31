@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/175843/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/175844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi en faveur du développement de l’économie et de l’emploi, du 20 janvier 2000;
 vu la loi sur la fondation d’aide aux entreprises, du 1 er décembre 2005;
 vu la loi sur l’action publique en vue d’un développement durable (Agenda 21), du 23 mars 2001;
-vu la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993,
+vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, (6)
 décrète ce qui suit :
 
 Titre I Dispositions générales
@@ -92,8 +92,8 @@ engagements.
 3 La fondation n’entre pas en matière si :
 a) l’entreprise connaît des difficultés financières chroniques et répétées;
 b) l’entreprise présente des déficiences structurelles menaçant sa viabilité;
-c) la direction et la gestion de l’entreprise présentent des faiblesses évidentes et significatives.
 
+c) la direction et la gestion de l’entreprise présentent des faiblesses évidentes et significatives.
 4 La fondation rend une décision qu’elle communique au requérant ou à son mandataire.
 Art. 11 Obligation générale de renseigner
 1 Le requérant ou le bénéficiaire de l’aide collabore à l’instruction du dossier et renseigne régulièrement la fondation afin de lui présenter une image fidèle et transparente de la marche
@@ -124,11 +124,11 @@ Art. 15 Appel à la garantie
 2 Un appel à la garantie donne lieu à un arrêté du Conseil d’Etat publié dans la Feuille d’avis officielle.
 3 L’Etat verse alors une subvention complémentaire à la fondation.
 Art. 16 Subvention annuelle
-1 Une subvention annuelle, dont le montant sera fixé par le Conseil d'Etat dans le cadre du processus budgétaire ordinaire, est accordée à la fondation au titre de subvention cantonale
-de fonctionnement.
+1 Une subvention annuelle de fonctionnement soumise au processus budgétaire ordinaire est accordée à la fondation. La loi sur les indemnités et les aides financières, du 15
+décembre 2005, est applicable. (6)
 2 Cette subvention est destinée à couvrir les charges de fonctionnement de la fondation, en particulier les honoraires d'experts ou de mandataires prévus à l'article 7, et à constituer
 une provision dans les comptes de la fondation pour pertes sur cautionnements et avances de liquidités.(3)
-3 La subvention est inscrite au budget de fonctionnement de l’Etat dès 2006 sous la rubrique 07.09.01.00 363 0 1000.
+3 (6)
 4 Le versement de la subvention perdure jusqu’à l’évaluation prévue à l’article 19.
 
 Titre IV Dispositions finales et transitoires
@@ -170,9 +170,11 @@ Entrée en vigueur
 
 18.05.2010
 27.05.2011
+04.10.2013
 
 18.05.2010
 27.09.2011
+01.01.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12, 18)
@@ -181,3 +183,4 @@ Modifications :
 n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 4. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
 5. n.t. : 12/2
+6. n.t. : 4°cons., 16/1; a. : 16/3
