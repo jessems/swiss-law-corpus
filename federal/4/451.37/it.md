@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Ordinanza del 13 gennaio 2010 sulla protezione dei prati e pascoli secchi d'importanza nazionale (Ordinanza sui prati secchi, OPPS)"
 short: "OPPS"
 lang: "it"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20120201-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importanza nazionale
 451.37
 
 (Ordinanza sui prati secchi, OPPS)
-del 13 gennaio 2010 (Stato 1° febbraio 2012)
+del 13 gennaio 2010 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -137,9 +137,9 @@ naturali o ai fini di un altro interesse pubblico preponderante d’importanza n
 
 2
 
-Ordinanza sui prati secchi
-
 451.37
+
+O sui prati secchi
 
 nale. Chi deroga a tale obiettivo è tenuto ad adottare i migliori provvedimenti di
 protezione e di ripristino possibili, o adeguati provvedimenti di sostituzione.
@@ -242,10 +242,10 @@ e 11 sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 19914 sul
 protezione della natura e del paesaggio (OPN).
 3 Se oggetti di cui alla presente ordinanza comprendono superfici che danno diritto a
 
-pagamenti diretti secondo l’articolo 4 dell’ordinanza del 7 dicembre 19985 sui
-pagamenti diretti, per tali superfici non sono versate indennità per la manutenzione
-secondo gli articoli 18 e 19 OPN ma contributi secondo l’articolo 3 capoverso 3
-dell’ordinanza del 4 aprile 20016 sulla qualità ecologica.
+pagamenti diretti secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 20135 sui
+pagamenti diretti, per tali superfici non sono versate indennità per la protezione e la
+manutenzione secondo gli articoli 18 e 19 OPN ma contributi secondo l’ordinanza
+sui pagamenti diretti.6
 Art. 15
 
 Collaborazione con l’agricoltura e l’economia forestale
@@ -258,7 +258,6 @@ Art. 16
 Aiuto all’esecuzione
 
 L’UFAM, d’accordo con l’Ufficio federale dell’agricoltura, emana un aiuto all’esecuzione relativo ai provvedimenti di protezione e di manutenzione secondo la presente ordinanza.
-
 4
 5
 6
@@ -267,13 +266,14 @@ L’UFAM, d’accordo con l’Ufficio federale dell’agricoltura, emana un aiut
 
 RS 451.1
 RS 910.13
-RS 910.14
-
-Ordinanza sui prati secchi
-
-Art. 17
+Nuovo testo giusta il n. 6 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore
+dal 1° gen. 2014 (RU 2013 4145).
 
 451.37
+
+O sui prati secchi
+
+Art. 17
 
 Stralcio di oggetti
 
@@ -452,7 +452,7 @@ Elenco ufficiale dei Comuni della Svizzera, gen. 2009.
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -748,7 +748,7 @@ Eglisau
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -1044,7 +1044,7 @@ Adelboden, Frutigen
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -1348,7 +1348,7 @@ Reichenbach im Kandertal
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -1644,7 +1644,7 @@ Cormoret, Nods
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -1936,7 +1936,7 @@ Andermatt
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -2237,7 +2237,7 @@ Arth
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -2531,7 +2531,7 @@ Wolfenschiessen
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -2823,7 +2823,7 @@ Cerniat
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -3125,7 +3125,7 @@ Grandvillard
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -3423,7 +3423,7 @@ Hochwald
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -3715,7 +3715,7 @@ Merishausen
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -4010,7 +4010,7 @@ Pfäfers
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -4309,7 +4309,7 @@ Malans
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -4613,7 +4613,7 @@ Trun
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -4917,7 +4917,7 @@ St. Martin
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -5221,7 +5221,7 @@ Sarn
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -5525,7 +5525,7 @@ Vaz/Obervaz
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -5829,7 +5829,7 @@ Brusio
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -6133,7 +6133,7 @@ Samnaun
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -6437,7 +6437,7 @@ Andeer
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -6741,7 +6741,7 @@ Langwies
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -7040,7 +7040,7 @@ Riniken
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -7337,7 +7337,7 @@ Blenio
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -7640,7 +7640,7 @@ Provence
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -7944,7 +7944,7 @@ Château-d’Oex
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -8248,7 +8248,7 @@ Corsier-sur-Vevey
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -8553,7 +8553,7 @@ Orny
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -8854,7 +8854,7 @@ Ausserberg, Baltschieder
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -9158,7 +9158,7 @@ Salgesch
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -9462,7 +9462,7 @@ Chermignon
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -9761,7 +9761,7 @@ Val-de-Travers
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -10054,7 +10054,7 @@ Boécourt
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -10284,7 +10284,7 @@ Elenco ufficiale dei Comuni della Svizzera, gennaio 2009.
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -10508,7 +10508,7 @@ Osco
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 
@@ -10800,7 +10800,7 @@ Anniviers
 
 451.37
 
-Ordinanza sui prati secchi
+O sui prati secchi
 
 N.
 

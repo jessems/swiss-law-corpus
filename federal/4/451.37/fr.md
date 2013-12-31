@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Ordonnance du 13 janvier 2010 sur la protection des prairies et pâturages secs d'importance nationale (Ordonnance sur les prairies sèches, OPPS)"
 short: "OPPPS"
 lang: "fr"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20120201-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importance nationale
 451.37
 
 (Ordonnance sur les prairies sèches, OPPS)
-du 13 janvier 2010 (Etat le 1er février 2012)
+du 13 janvier 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection
@@ -120,14 +120,13 @@ en une agriculture et une sylviculture respectant les principes du développemen
 2 Dans les sites prioritaires, il convient de développer la qualité écologique des
 
 habitats et éléments structurels naturels ou semi-naturels qui entourent les objets
-ainsi que leur mise en réseau, afin d’améliorer la fonctionnalité spécifique des
-objets.
+ainsi que leur mise en réseau, afin d’améliorer la fonctionnalité spécifique des objets.
 3 Les buts de la protection spécifiques à chaque objet sont fixés dans la description
 des objets visée à l’art. 3.
 
 2
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 Art. 7
 
@@ -139,8 +138,7 @@ Dérogations aux buts de la protection
 
 l’emplacement s’impose directement par leur destination et qui servent à protéger
 l’homme contre des dangers naturels ou qui répondent un autre intérêt public prépondérant d’importance nationale. Quiconque déroge aux buts de la protection doit
-être tenu de prendre toutes les mesures possibles pour assurer la protection, la
-reconstitution ou, à défaut, le remplacement adéquat.
+être tenu de prendre toutes les mesures possibles pour assurer la protection, la reconstitution ou, à défaut, le remplacement adéquat.
 2 Il est en outre admis de déroger aux buts de la protection dans les sites prioritaires
 
 lorsque le projet remplit les conditions fixées dans la législation sur l’aménagement
@@ -168,8 +166,7 @@ appropriée des dispositions de la présente ordonnance;
 
 b.
 
-à ce qu’il ne soit entrepris aucune construction ni installation ni aucune
-modification de terrain, qui contreviendraient aux buts de la protection;
+à ce qu’il ne soit entrepris aucune construction ni installation ni aucune modification de terrain, qui contreviendraient aux buts de la protection;
 
 c.
 
@@ -243,10 +240,10 @@ vues par la présente ordonnance.
 protection de la nature et du paysage (OPN)4.
 3 Lorsque des objets de la présente ordonnance comprennent des surfaces donnant
 
-droit à des contributions selon l’art. 4 de l’ordonnance du 7 décembre 1998 sur les
-paiements directs5, les contributions pour ces surfaces sont allouées en application
-de l’art. 3, al. 3, de l’ordonnance du 4 avril 2001 sur la qualité écologique6 et non
-pas des art. 18 et 19 OPN.
+droit à des contributions selon les art. 55 à 62 de l’ordonnance du 23 octobre 2013
+sur les paiements directs5, les contributions pour l’entretien régulier de ces surfaces
+sont allouées en application de l’ordonnance sur les paiements directs et non pas des
+art. 18 et 19 OPN.6
 Art. 15
 
 Collaboration avec l’agriculture et la sylviculture
@@ -262,9 +259,10 @@ et de la sylviculture.
 
 RS 451.1
 RS 910.13
-RS 910.14
+Nouvelle teneur selon le ch. 6 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 Art. 16
 
@@ -446,7 +444,7 @@ Liste officielle des communes de la Suisse, janvier 2009.
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -748,7 +746,7 @@ Eglisau
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -1044,7 +1042,7 @@ Adelboden, Frutigen
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -1348,7 +1346,7 @@ Reichenbach im Kandertal
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -1644,7 +1642,7 @@ Cormoret, Nods
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -1936,7 +1934,7 @@ Andermatt
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -2237,7 +2235,7 @@ Arth
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -2531,7 +2529,7 @@ Wolfenschiessen
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -2823,7 +2821,7 @@ Cerniat
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -3125,7 +3123,7 @@ Grandvillard
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -3423,7 +3421,7 @@ Hochwald
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -3715,7 +3713,7 @@ Merishausen
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -4010,7 +4008,7 @@ Pfäfers
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -4309,7 +4307,7 @@ Malans
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -4613,7 +4611,7 @@ Trun
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -4917,7 +4915,7 @@ St. Martin
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -5221,7 +5219,7 @@ Sarn
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -5525,7 +5523,7 @@ Vaz/Obervaz
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -5829,7 +5827,7 @@ Brusio
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -6133,7 +6131,7 @@ Samnaun
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -6437,7 +6435,7 @@ Andeer
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -6741,7 +6739,7 @@ Langwies
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -7040,7 +7038,7 @@ Riniken
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -7337,7 +7335,7 @@ Blenio
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -7636,7 +7634,7 @@ Le Chenit
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -7940,7 +7938,7 @@ Rougemont
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -8244,7 +8242,7 @@ Vallorbe
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -8549,7 +8547,7 @@ Puidoux
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -8848,7 +8846,7 @@ Raron
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -9152,7 +9150,7 @@ Arbaz
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -9456,7 +9454,7 @@ Simplon
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -9755,7 +9753,7 @@ La Brévine
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -10051,7 +10049,7 @@ La Baroche
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -10285,7 +10283,7 @@ Liste officielle des communes de la Suisse, janvier 2009.
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -10509,7 +10507,7 @@ Osco
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
@@ -10801,7 +10799,7 @@ Anniviers
 
 451.37
 
-Ordonnance sur les prairies sèches
+O sur les prairies sèches
 
 N°
 
