@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.21"
 title: "Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/71591/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/71597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14167"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Allgemeinverbindlicherklärung der überarbeiteten Fassung vom
 1. Januar 2011 des Gesamtarbeitsvertrags für die TankstellenShops des Kantons St.Gallen vom 1. Juli 2004
-vom 11. Oktober 2011 (Stand 1. Dezember 2011)
+vom 11. Oktober 2011 (Stand 1. Januar 2014)
 
 Die Regierung des Kantons St.Gallen
 gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19561
@@ -24,22 +24,23 @@ Ziff. 1
 
 Gegenstand
 
+Die Allgemeinverbindlicherklärung der im Amtsblatt (ABl 2011, 2029 ff.) fett gedruckten Bestimmungen der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli
+20043 (im Folgenden GAV-TS-2011) wird unter Hinweis auf das entsprechende, im
+Amtsblatt veröffentlichte Gesuch (ABl 2013, 2105) verlängert.*
 1
 
-Die im Amtsblatt (ABl 2011, 2029 ff.) fett gedruckten Bestimmungen der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 20043 (im Folgenden GAV-TS-2011)
-werden allgemein verbindlich erklärt.
 Ziff. 2
 
 Geltungsbereich
 
-1
-
 Die Allgemeinverbindlicherklärung gilt für das gesamte Gebiet des Kantons
 St.Gallen.
-2
+1
 
 Die allgemein verbindlich erklärten Bestimmungen gelten für alle Tankstellenshops. Als Tankstellenshops gelten Verkaufsgeschäfte, die an eine Tankstelle angegliedert sind und die über das Sortiment mit Kioskartikeln und/oder Autozubehör
-hinaus ein Angebot mit Nonfood- und/oder Food-Artikeln, die nicht für den Verzehr vor Ort bestimmt sind, aufweisen. Ausgenommen sind Service- und Garagenbetriebsteile, auch wenn sie zum gleichen Unternehmen wie der Tankstellenshop gehören.
+hinaus ein Angebot mit Nonfood- und/oder Food-Artikeln, die nicht für den Verzehr vor Ort bestimmt sind, aufweisen. Ausgenommen sind Service- und Garagenbetriebsteile, auch wenn sie zum gleichen Unternehmen wie der Tankstellenshop
+gehören.
+2
 
 1
 2
@@ -50,22 +51,20 @@ SR 221.215.311.
 Vom Eidgenössischen Volkswirtschaftsdepartement (EVD) genehmigt am 4. November
 2011; im Amtsblatt des Kantons St.Gallen veröffentlicht am 21. November 2011, ABl 2011,
 3123 (vgl. dazu auch ABl 2011, 2029 ff.); in Vollzug ab 1. Dezember 2011 bis 31. Dezember
-2013.
+2015.
 sGS 514.211.
 
 nGS 46–115
 
 514.21
-3
-
 Die allgemein verbindlich erklärten Bestimmungen gelten für alle Arbeitnehmerinnen und Arbeitnehmer (Teilzeitbeschäftigte und befristet Beschäftigte sowie
 Lehrlinge inbegriffen), die hauptsächlich in Tankstellenshops tätig sind. Ausgenommen sind Familienangehörige (Ehegatte, Eltern, Geschwister und direkte
 Nachkommen) des Betriebsinhabers.
+3
+
 Ziff. 3
 
 Auflagen
-
-1
 
 Über den Einzug und die Verwendung der Vollzugskostenbeiträge (Ziff. 3.3.4
 GAV-TS-2011) sind dem Amt für Wirtschaft jährlich die Abrechnungen über die
@@ -77,47 +76,80 @@ werden, soweit es die Erledigung pendenter oder anderer Fälle erfordert, die in
 Geltungszeit der Allgemeinverbindlicherklärung fallen. Das Amt für Wirtschaft
 kann weitere Auskünfte und Unterlagen zur Einsichtnahme verlangen sowie auf
 Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
+1
+
 Ziff. 4
 
 Geltungsdauer
 
+Antragsgemäss gilt die Verlängerung der Allgemeinverbindlicherklärung vom
+1. Januar 2014 bis 31. Dezember 2015. Der Beschluss der Regierung 4 tritt nach der
+Genehmigung durch den Bund und der anschliessenden Veröffentlichung im
+Amtsblatt am ersten Tag des auf die Veröffentlichung folgenden Monats in Kraft
+(Art. 12 Abs. 2 AVEG).5*
 1
 
-Dieser Beschluss tritt nach der Genehmigung durch den Bund und der anschliessenden Veröffentlichung im Amtsblatt am ersten Tag des auf die Veröffentlichung
-folgenden Monats in Kraft und gilt bis 31. Dezember 2013.4
-
 4
+5
 
 2
 
-RRB 2011/677.
+RRB 2013/632.
+Vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) genehmigt am 20. November 2013; im Amtsblatt des Kantons St.Gallen veröffentlicht am 2. Dezember 2013, ABl 2013, 3317 (vgl. dazu auch ABl 2011, 2029 ff.); in Vollzug ab 1. Januar 2013
+bis 31. Dezember 2015.
 
 514.21
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Ziff. 1, Abs. 1
+Ziff. 4, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 nGS-Fundstelle
 46–115
+2014-019
+2014-019
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 11.10.2011
+29.10.2013
+29.10.2013
+
+Vollzugsbeginn
 01.12.2011
+01.01.2014
+01.01.2014
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+46–115
+2014-019
+2014-019
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 11.10.2011
+29.10.2013
+29.10.2013
+
+Vollzugsbeginn
 01.12.2011
+01.01.2014
+01.01.2014
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–115
+Ziff. 1, Abs. 1
+Ziff. 4, Abs. 1
 
 3
