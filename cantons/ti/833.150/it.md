@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "833.150"
 title: "Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato"
 lang: "it"
-version: "1995-06-09"
-source: "https://www.lexfind.ch/tolv/115487/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/115492/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21153"
 format: "pdf"
 ---
 
-9.1.1.4
+833.150
 Regolamento
 sull’organizzazione dei preparativi, dell’allarme
 e dell’intervento in caso di incidente chimico
@@ -69,11 +69,11 @@ e i magazzini, per la custodia e la manutenzione del materiale.
 b) Sussidi
 3Per le spese di cui al cpv. 2 del presente articolo, il Cantone indennizza i Comuni secondo le
 modalità stabilite da una convenzione fra la Federazione ed il Consiglio di Stato.
-Organizzazione
-a) Allarme
-
 1
 
+833.150
+Organizzazione
+a) Allarme
 Art. 5
 In caso di incidente o presunto incidente chimico, deve essere
 immediatamente la Polizia cantonale, che prende le necessarie misure d’urgenza.
@@ -141,37 +141,32 @@ c. veicolo di soccorso chimico, da fr. 500.- a fr. 1’000.- per un intervento d
 e mezza a dipendenza del materiale impiegato. In seguito per ogni ulteriore ora d’impiego o
 frazione da fr. 300.- a fr. 600.- a dipendenza del materiale impiegato.
 2Per la posa di barriere galleggianti è dovuta la seguente tariffa:
+2
+
+833.150
 a. fino a ml 50, fr. 390.-;
 b. per ogni ulteriore 50 ml o frazione, fr. 130.-.
 3Per l’impiego del materiale assorbente è dovuto un importo da fr. 35.- a fr. 100.- il sacco, a
 dipendenza del tipo di materiale utilizzato.
-
-2
-
 4L’altro materiale di consumo in dotazione come pure il materiale danneggiato da sostituire, è
-
 fatturato al prezzo d’acquisto.
 5Le spese di eliminazione del materiale asportato quale misura di risanamento sono conteggiate in
 base alle tariffe vigenti.
 c) Tassa di cancelleria
-Art. 14
-Per ogni intervento è prelevata una tassa di cancelleria di franchi 100.-.
+Art. 141 Per ogni intervento è prelevata una tassa da franchi 100.-- a franchi 500.--.
 Disposizione finale
 1È abrogato il Decreto esecutivo per l’organizzazione dell’allarme e dell’intervento in
 Art. 15
 caso di inquinamento con idrocarburi e altri materiali nocivi per le acque e per il conteggio delle
 spese degli interventi dello Stato del 20 marzo 1984.
 2Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-1
-2
-Cantone Ticino dopo l’approvazione federale , ed entra immediatamente in vigore.
-
+Cantone Ticino dopo l’approvazione federale2, ed entra immediatamente in vigore.3
 Pubblicato nel BU 1995, 299.
 
+Art. modificato dal R 2.10.2013; in vigore dal 1.1.2014 - BU 2013, 407.
+Approvazione federale: 26 maggio 1995.
+3 Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
 1
 2
-
-Approvazione federale: 26 maggio 1995.
-Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
 
 3
