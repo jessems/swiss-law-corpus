@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2013"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78123/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/78133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2013
-vom 4. Dezember 2012 (Stand 1. Januar 2013)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2014
+vom 3. Dezember 2013 (Stand 1. Januar 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,18 +25,18 @@ Art. 1
 
 Lohn
 
+Der Lohn des Staatspersonals bemisst sich im Jahr 2014 nach den Ansätzen nach
+dem Anhang zu diesem Erlass3.
 1
 
-Der Lohn des Staatspersonals im Jahr 2013 bemisst sich nach der Besoldung im
-Jahr 20123 nach dem Anhang zu diesem Erlass.
 Art. 2
 
 Aufhebung bisherigen Rechts
 
+Die Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2013
+vom 4. Dezember 20124 wird aufgehoben.
 1
 
-Der Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im
-Jahr 2012 vom 13. Dezember 20114 wird aufgehoben.
 Art. 3
 1
 
@@ -47,14 +47,14 @@ Art. 3
 
 Vollzugsbeginn
 
-Dieser Erlass wird ab 1. Januar 2013 angewendet.
+Dieser Erlass wird ab 1. Januar 2014 angewendet.
 
 sGS 143.1.
-In Vollzug ab 1. Januar 2013.
+In Vollzug ab 1. Januar 2014.
 Ausgeglichener Indexstand 102,4 Punkte (Basis Dezember 2010 = 100 Indexpunkte).
-nGS 46–102 (sGS 143.23).
+nGS 47–111 (sGS 143.23).
 
-nGS 47–111
+nGS 2014-003
 
 143.23
 
@@ -66,33 +66,34 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-47–111
+2014-003
 
 Erlassdatum Vollzugsbeginn
-04.12.2012
-04.12.2012
+03.12.2013
+01.01.2014
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-04.12.2012
-04.12.2012
-Erlass
+Erlassdatum Vollzugsbeginn
+03.12.2013
+01.01.2014
 
 2
+
+Bestimmung
+Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-47–111
+2014-003
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 2013
+Lohntabelle für das Jahr 2014 1
 
-nach Art. 35 Bst. a des Personalgesetzes1 sowie in Anwendung der Verordnung über
-die Bemessung des Lohns des Staatspersonals im Jahr 2013 vom 4. Dezember 2012.
+nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung des Regierungsbeschlusses über die Lohnansätze für das Staatspersonal im Jahr 2014 vom 3. Dezember 2013
 Ansätze der Lohnklassen
 Klasse
 
@@ -172,10 +173,6 @@ Klasse
 ........
 ........
 
-1
-
-sGS 143.1.
-
 Grundlohn
 (ohne 13. Monatslohn)
 Fr.
@@ -217,6 +214,9 @@ Fr.
 200 232.—
 210 127.20
 220 034.40
+
+1 Gegenüber 2013 unverändert.
+2 sGS 143.1.
 
 bis
 bis
