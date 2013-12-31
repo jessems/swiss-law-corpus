@@ -3,30 +3,24 @@ jurisdiction: "SZ"
 number: "722.313"
 title: "Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig"
 lang: "de"
-version: "1994-08-29"
-source: "https://www.lexfind.ch/tolv/85701/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17421"
 format: "pdf"
 ---
 
 722.313
 Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried,
-1
-Schützenried, Oberer Sihlsee und Allmig
+Schützenried, Oberer Sihlsee und Allmig 1
 (Vom 29. August 1994)
 
 Das Justizdepartement des Kantons Schwyz,
-2
-
-gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987 , auf § 7
+gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987 2, auf § 7
 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich
-3
-vom 24. September 1992 , auf Art. 18a Abs. 2 des Bundesgesetzes über den
-4
-Natur- und Heimatschutz vom 1. Juli 1966 sowie auf die Bundesverordnung
+vom 24. September 1992 3, auf Art. 18a Abs. 2 des Bundesgesetzes über den
+Natur- und Heimatschutz vom 1. Juli 1966 4 sowie auf die Bundesverordnung
 über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung
-5
-(Hochmoorverordnung) vom 21. Januar 1991
+(Hochmoorverordnung) vom 21. Januar 1991 5
 
 verfügt:
 I. Zweck, Geltungsbereich
@@ -34,17 +28,15 @@ I. Zweck, Geltungsbereich
 
 Zweck
 
-1
-
 Die Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee
 und Allmig werden zu geschützten Gebieten erklärt.
 2
 Der Schutz bezweckt die Erhaltung, Pflege und Förderung der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig als Lebensräume der darin typischen Pflanzen- und Tierwelt mit offenen Hochmoor-, Zwischenmoor-, Ried- und Verlandungsbereichen sowie typischen Sukzessionsstadien. Ausserdem soll das Landschaftsbild in seiner Eigenart bewahrt bleiben.
+1
+
 §2
 
 Geltungsbereich
-
-1
 
 Die Schutzgebiete werden in folgende Zonen unterteilt:
 Zone A: Naturschutzzone A (gelb)
@@ -53,31 +45,34 @@ Zone C: Umgebungszone (grün)
 Zone D: Waldzone (punktiert)
 2
 Die geschützten Gebiete umfassen die in den Schutzplänen Massstab 1:5000
-vom 29. August 1994 abgegrenzten Gebiete. Die Grenzen der Schutzgebiete
-und die Zonenabgrenzungen werden, soweit erforderlich, in Absprache mit den
+vom 29. August 1994 abgegrenzten Gebiete. Die Grenzen der Schutzgebiete und
+die Zonenabgrenzungen werden, soweit erforderlich, in Absprache mit den
 Grundeigentümern und Bewirtschaftern im Gelände markiert.
 3
 Die Schutzpläne und die Pflegepläne sind Bestandteile dieser Verordnung.
+1
+
 II. Allgemeine Zonenvorschriften
 §3
 
 Grundsatz
 
-1
-
 Vorkehrungen, welche dem Schutzzweck entgegenstehen, sind innerhalb der
 Schutzgebiete nicht gestattet.
 
-SRSZ 31.1.2000
+1
+
+SRSZ 1.1.2015
 
 1
 
 722.313
-2
-
 Die gestützt auf diese Verordnung zwischen dem zuständigen Departement und
 einzelnen Grundeigentümern und Bewirtschaftern getroffenen abweichenden
 Vereinbarungen gehen den Schutzvorschriften vor.
+
+2
+
 §4
 
 Allgemeine Verhaltensvorschriften
@@ -99,7 +94,6 @@ ausgenommen ist die Bewirtschaftung der traditionell genutzten Wölbäcker
 (Gummel- respektive Kartoffeläcker) sowie bestehender Pflanzgärten innerhalb der Zonen B und C, samt dem Halten und Lagern der für die Gartenarbeit notwendigen Geräte und Hilfsmittel;
 k) das Anpflanzen von Bäumen und Sträuchern.
 §5
-1
 
 Betreten, Befahren
 
@@ -107,8 +101,8 @@ Die Schutzgebiete dürfen in den Zonen A und B nur auf den markierten, in den
 Schutzplänen speziell bezeichneten Wegen betreten werden.
 2
 Vom Betretungsverbot gelten folgende Ausnahmen:
-a) den Grundeigentümern, Bewirtschaftern sowie den Unterhaltsequipen öffentlicher Versorgungswerke ist unter Beachtung der Schutzvorschriften das
-Betreten der Schutzgebiete zur Erreichung ihrer Grundstücke, beziehungsweise ihrer Anlagen jederzeit gestattet;
+a) den Grundeigentümern, Bewirtschaftern sowie den Unterhaltsequipen öffentlicher Versorgungswerke ist unter Beachtung der Schutzvorschriften das Betreten der Schutzgebiete zur Erreichung ihrer Grundstücke, beziehungsweise
+ihrer Anlagen jederzeit gestattet;
 b) für die Ausübung der Patentjagd und der Patentfischerei können die Schutzgebiete nach Massgabe der jährlichen Jagd- und Fischereivorschriften betreten werden;
 c) den vom zuständigen Departement bezeichneten Aufsichtsorganen ist das
 Betreten der Parzellen zur Erfüllung ihres Auftrages jederzeit gestattet.
@@ -119,30 +113,30 @@ Fahrten, die für die Bewirtschaftung sowie für den Unterhaltsdienst öffentlic
 Versorgungswerke notwendig sind. Die Fahrverbote werden mit dem Signal «Allgemeines Fahrverbot» (Signal 2.01 gemäss Signalisationsverordnung, SR
 741.21) an den in den Schutzplänen bezeichneten Standorten angezeigt und
 mit der Zusatztafel «Landwirtschaftsverkehr gestattet» versehen.
+1
+
 2
 
 722.313
-4
-
 Über die Erteilung weiterer Ausnahmen befindet das zuständige Departement.
 Das Einverständnis der betroffenen Grundeigentümer oder Berechtigten bleibt
 ausdrücklich vorbehalten.
+
+4
 
 §6
 
 Langlaufsport
 
-1
-
 Bei geschlossener Schneedecke, wobei die Schneehöhe mindestens 20 cm
 betragen muss, ist der Langlaufsport gestattet. Die Organisatoren sind verpflichtet, die Loipenmarkierung, Hilfsbrücken und weggeworfene Abfälle am Saisonende zu beseitigen. Der Einsatz von Schneeverfestigungsmitteln ist untersagt.
 2
 Die Linienführung ist zwischen dem zuständigen Departement und den Organisatoren abzusprechen.
+1
+
 §7
 
 Bauten und Anlagen; Torfabbau
-
-1
 
 Das Errichten und Ändern von Bauten und Anlagen aller Art ist in sämtlichen
 Zonen untersagt. Als Bauten und Anlagen im Sinne dieser Verordnung sind
@@ -157,12 +151,12 @@ Schutzgebiete verändert.
 4
 Der Torfabbau ist bewilligungspflichtig. Bewilligungen werden in der Regel nur
 für Pflege- und Gestaltungsmassnahmen erteilt.
+1
+
 §8
 
 Bewirtschaftung
 a) Allgemeines
-
-1
 
 Im Rahmen der nachfolgenden Bestimmungen ist die angepasste land- und
 forstwirtschaftliche Nutzung zulässig.
@@ -178,22 +172,23 @@ Forschungsanstalt für Pflanzenbau (FAP) für Naturwiesen übersteigen;
 f) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes.
 3
 Beweidete Gebiete, welche an die Zonen A oder B (ohne Bw) grenzen, sind
-gegenüber diesen Zonen einzuzäunen. Bei der Herbstweide auf Flächen der
-Zone B sind diese gegenüber der Naturschutzzone A einzuzäunen.
-SRSZ 31.1.2000
+gegenüber diesen Zonen einzuzäunen. Bei der Herbstweide auf Flächen der Zone
+B sind diese gegenüber der Naturschutzzone A einzuzäunen.
+1
+
+SRSZ 1.1.2015
 
 3
 
 722.313
-4
-
 Vorbehalten bleiben die einzelnen Zonenvorschriften sowie die Pflegepläne und
 Pflegeanleitungen.
+
+4
+
 §9
 
 b) Grabenunterhalt
-
-1
 
 Entwässerungsgräben dürfen so unterhalten werden, dass die Nutzung gemäss
 Pflegeplan möglich ist.
@@ -201,7 +196,8 @@ Pflegeplan möglich ist.
 Der Unterhalt bestehender Entwässerungsgräben von Hand ist erlaubt und
 nicht meldepflichtig. Anderslautende Bestimmungen im Rahmen der Pflegeanleitungen bleiben vorbehalten.
 3
-Der maschinelle Unterhalt bestehender Entwässerungsgräben ist meldepflichtig und unter folgenden Bedingungen gestattet:
+Der maschinelle Unterhalt bestehender Entwässerungsgräben ist meldepflichtig
+und unter folgenden Bedingungen gestattet:
 a) die Aushubtiefe ist auf das notwendige Mass zu beschränken. Der Aushub
 bis auf den Mineralboden ist untersagt;
 b) die Gräben dürfen nicht verbreitert werden (maximale Breite 60 cm);
@@ -209,12 +205,12 @@ c) der Grabenaushub ist wegzuführen oder zu zerkleinern und rechts und links
 entlang des Grabens zu verteilen.
 4
 Neue Entwässerungsgräben bedürfen einer Ausnahmebewilligung.
+1
+
 III. Sondervorschriften für die einzelnen Zonen
 § 10
 
 Zone A
-
-1
 
 Die Naturschutzzone A bezweckt die Erhaltung von Hoch- und Heidemooren,
 Flachmooren, Seggenrieder, Streuland, Fichten-Birken-Bruchwald und der traditionell genutzten Kulturelemente sowie die teilweise Rückführung intensiv bewirtschafteter Parzellen in einen möglichst naturnahen Zustand.
@@ -231,8 +227,9 @@ wird.
 3
 Die Rückführung der in den Pflegeplänen speziell bezeichneten Flächen wird
 mit den Pflegeanleitungen und in der Regel vertraglich geregelt.
-§ 11
 1
+
+§ 11
 
 Zone B
 
@@ -240,6 +237,8 @@ Die Naturschutzzone B bezweckt die Erhaltung von langjährigen Wiesen mit
 Riedarten, von traditionell genutzten Wölbäckern (Gummel- respektive Kartoffeläcker) sowie von extensiv genutzten Weiden (Bw).
 2
 In der Zone B sowie in der Sonderzone Bw gelten neben den allgemeinen
+1
+
 4
 
 722.313
@@ -253,20 +252,19 @@ sowie innerhalb der im Plan speziell bezeichneten Sonderzone (Bw).
 
 Zone C
 
-1
-
 Die Umgebungszone C bezweckt die Wahrung des Landschaftsbildes sowie die
 Vermeidung störender Einwirkungen auf die Naturschutzzonen.
 2
 In der Zone C ist die intensive Grünlandnutzung (Schnitt und Weide) gestattet.
 3
 Meliorationen sind verboten.
+1
+
 § 13
 
 Zone D
 
 1
-
 Die Zone D (Waldzone) dient der langfristigen Erhaltung der orts- und moortypischen Wälder und Gehölze.
 2
 Soweit Pflegepläne und Pflegeanleitung nichts anderes bestimmen und der
@@ -276,11 +274,11 @@ Massgabe der Forstgesetzgebung gestattet.
 Alle Holznutzungen in der Waldzone bedürfen entweder einer forstamtlichen
 Bewilligung oder einer Ausnahmebewilligung nach § 17 dieser Verordnung.
 4
-Der Wald und die Gehölze sind dem Schutzzweck entsprechend zu bewirtschaften. Auf flächenhafte Nutzungshiebe ist zu verzichten und an Stelle von
-Anpflanzungen die Naturverjüngung zu fördern. Es sind die standortgemässen
+Der Wald und die Gehölze sind dem Schutzzweck entsprechend zu bewirtschaften. Auf flächenhafte Nutzungshiebe ist zu verzichten und an Stelle von Anpflanzungen die Naturverjüngung zu fördern. Es sind die standortgemässen
 Waldgesellschaften und artenreichen Waldränder zu erhalten und zu fördern.
 5
 Die Zone A darf durch die forstliche Nutzung nicht beeinträchtigt werden.
+
 § 14
 
 Pufferzonen
@@ -291,17 +289,17 @@ verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement einersei
 
 Pflegeplan
 
-1
-
 Die Pflegepläne regeln die Nutzung und Pflege der Schutzgebiete.
 Gestützt auf die Schutzvorschriften, die Schutzpläne und die Pflegepläne kann
 das zuständige Departement für bestimmte Flächen oder spezielle Nutzungen
 (bestehende Torfstich- und Bewirtschaftungshütten, Pflanzgärten) Pflegeanleitungen erlassen. Diese können von den Zonenvorschriften abweichende Bestimmungen enthalten.
 3
-Bezüglich der Nutzung der Seeparzelle Kat. Nr. 1660 sowie der Zuflussparzellen gelten die allgemeinen Zonenvorschriften sowie die Vorschriften der Zonen A, B, C und D. Die notwendigen Unterhaltsarbeiten des Sihlsees sowie der
+Bezüglich der Nutzung der Seeparzelle Kat. Nr. 1660 sowie der Zuflussparzellen gelten die allgemeinen Zonenvorschriften sowie die Vorschriften der Zonen A,
+B, C und D. Die notwendigen Unterhaltsarbeiten des Sihlsees sowie der
+1
 2
 
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 5
 
@@ -328,10 +326,8 @@ IV. Entschädigungen
 Abgeltungen und Bewirtschaftungsbeiträge
 
 Die Ausrichtung von Abgeltungen und Bewirtschaftungsbeiträgen richtet sich
-nach den Vorschriften der Verordnung über den Biotopschutz und den ökologi6
-schen Ausgleich vom 24. September 1992 sowie der Verordnung über Abgeltungen und Bewirtschaftungsbeiträge für Streue- und Trockenstandorte vom
-7
-9. Dezember 1992 .
+nach den Vorschriften der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992 6 sowie der Verordnung über Abgeltungen und Bewirtschaftungsbeiträge für Streue- und Trockenstandorte vom
+9. Dezember 1992 7.
 V. Schlussbestimmungen
 § 19
 
@@ -343,15 +339,16 @@ Arbeit auf Kosten des Kantons durchführen lassen. Die Grundeigentümer und
 Bewirtschafter sind vorgängig zu benachrichtigen. Über die Verwendung des
 Schnittgutes entscheidet das zuständige Departement.
 § 20
-1
 
 Widerhandlungen
 
+1
 Wer dieser Verordnung zuwiderhandelt oder die mit einer Bewilligung verbundenen Auflagen nicht erfüllt, hat auf seine Kosten den vorschriftswidrigen Zustand zu beseitigen.
 2
 Das zuständige Departement kann dem Pflichtigen eine angemessene Frist
 ansetzen und nach deren unbenütztem Ablauf die nötigen Arbeiten zur Behebung des vorschriftswidrigen Zustandes durch einen Dritten auf Kosten des
 Pflichtigen vornehmen lassen.
+
 6
 
 722.313
@@ -360,16 +357,14 @@ Pflichtigen vornehmen lassen.
 Strafbestimmungen
 
 Widerhandlungen gegen diese Verordnung werden nach den Vorschriften der
-8
-Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974
+Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974 8
 mit Haft oder Busse bestraft.
-§ 22
+§ 22 9
 
 Rechtsmittel
 
-Verfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege
-9
-vom 6. Juni 1974 angefochten werden.
+Verfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni
+1974 10 angefochten werden.
 § 23
 
 Fachkommission
@@ -380,31 +375,29 @@ Das zuständige Departement kann für den Vollzug dieser Verordnung eine beraten
 Aufhebung bisherigen Rechts und von öffentlichen Wegen
 
 1
-
 Mit dem Inkrafttreten dieser Verordnung werden die Beschlüsse des Justizdepartementes vom 24. August 1990 über eine Planungszone für das Gebiet
-10
-sowie über eine Planungszone für das Gebiet BreitSchwantenau-Roblosen
-11
-ried/Schützenried, Oberer Sihlsee und Allmig aufgehoben.
+Schwantenau-Roblosen 11 sowie über eine Planungszone für das Gebiet Breitried/Schützenried, Oberer Sihlsee und Allmig 12 aufgehoben.
 2
 Öffentliche Wege innerhalb der Schutzgebiete, die in den Schutzplänen nicht
 als öffentlich begehbar gekennzeichnet sind, werden aufgehoben.
+
 § 25
 
 Inkrafttreten
 
 Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft und wird in die
-Gesetzsammlung aufgenommen.
+Gesetzsammlung aufgenommen. 13
 
 1
 
-GS 18-481.
+GS 18-481 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 400.100.
 3
 SRSZ 721.110
 4
+
 SR 451.
-5
 SR 451.32.
 6
 SRSZ 721.110.
@@ -413,13 +406,17 @@ SRSZ 721.111.
 8
 SRSZ 233.110.
 9
-SRSZ 234.110.
+Fassung vom 17. Dezember 2013.
 10
-GS 18-56.
+SRSZ 234.110.
 11
+GS 18-56.
+12
 GS 18-59.
-2
+13
+Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+5
 
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 7
