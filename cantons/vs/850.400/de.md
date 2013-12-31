@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95804/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -291,7 +291,7 @@ Die Beteiligung des Mitarbeiters an der Erstellung des Sachverhaltes in
 einem Zivil- oder Strafverfahren unterliegt nicht den Absätzen 1 und 2 des
 vorliegenden Artikels. Seine Rechte und Pflichten ergeben sich aus der
 Schweizerischen Zivilprozessordnung oder aus der Schweizerischen
-Strafprozessordnung. 3
+Strafprozessordnung.3
 
 850.400
 -6Art. 18
@@ -726,8 +726,9 @@ Beteiligung am Erziehungsmaterial
 1
 
 Für den Kauf und die Erneuerung des anerkannten Erziehungsmaterials
-leistet der Kanton eine Pauschale von 70 Franken pro Betreuungsplatz. Dieser
-Pauschalbetrag wird an die Entwicklung der Lebenshaltungskosten angepasst.
+leistet der Kanton eine Pauschale von 30 Franken pro Betreuungsplatz. Dieser
+Pauschalbetrag wird an die Entwicklung der Lebenshaltungskosten
+angepasst.6
 2
 Der Kanton kann Kontrollen durchführen, um sich zu vergewissern, dass die
 entsprechende Pauschale effektiv zum Kauf von Erziehungsmaterial
@@ -1470,7 +1471,7 @@ die Eingliederung und die Sozialhilfe übernommen.
 2
 Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
 Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
-festgelegt. 4
+festgelegt.4
 Art. 91
 
 Ausserkantonale sozialpädagogische Einrichtungen die durch das
@@ -1485,9 +1486,9 @@ Bestimmungen über die Eingliederung und die Sozialhilfe übernommen.
 2
 Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
 Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
-festgelegt. 4
+festgelegt.4
 3
-Aufgehoben 4
+Aufgehoben4
 
 5. Abschnitt:
 
@@ -1508,9 +1509,10 @@ Eingliederung und die Sozialhilfe zu tragen.
 3
 Der Betrag zu Lasten des Kindes oder seiner Eltern sowie das persönliche
 Budget wird durch einen Staatsratsentscheid, welcher im Amtsblatt
+veröffentlicht wird, festgelegt.
 
 850.400
-- 25 veröffentlicht wird, festgelegt.
+- 25 -
 
 6. Abschnitt:
 
@@ -1532,7 +1534,7 @@ Der Staat beteiligt sich an den Betriebskosten mit einer Betriebssubvention,
 welche höchstens 75 Prozent der anerkannten Betriebskosten betragen darf.
 Die Subventionierung stützt sich auf die Anzahl Tage der platzierten und im
 Wallis wohnhaften Kinder. Diese Betriebssubvention kann nicht 100 Prozent
-der Kosten der anerkannten Leistungen überschreiten. 5
+der Kosten der anerkannten Leistungen überschreiten.5
 2
 Für die Berechnung des Subventionsbetrages wird die Kapazität der
 Selbstfinanzierung der Einrichtung mitberücksichtigt.
@@ -1574,9 +1576,7 @@ festgelegt.
 Die Subvention ist dazu bestimmt, einen Teil der Kosten zum Erwerb von
 Boden, des Gebäudes, des Bauwerks, der Erweiterung und der Renovation des
 Gebäudes sowie für die Einrichtungen und Ausrüstungen zu decken.
-
-850.400
-- 26 Art. 96
+Art. 96
 
 Bedingungen für die Erteilung einer Subvention an die
 Investitionskosten
@@ -1584,7 +1584,9 @@ Investitionskosten
 Um eine Subvention an die Investitionskosten zu erhalten, müssen die
 sozialpädagogischen Einrichtungen ihr Gesuch dem Departement
 unterbreiten, welches die Angaben im Antrag prüft und die betroffenen
-Departemente konsultiert. Die Antragsteller liefern alle notwendigen
+
+850.400
+- 26 Departemente konsultiert. Die Antragsteller liefern alle notwendigen
 Informationen zur Prüfung des Gesuchs.
 2
 Anzahlungen können gestützt auf den, durch den Staatsrat genehmigten,
@@ -1628,9 +1630,6 @@ Das Departement kann jederzeit von seinem Einsichtsrecht in den Betrieb,
 die Geschäftsbücher, die Belege und die Akten der begünstigten Einrichtung
 Gebrauch machen.
 
-850.400
-- 27 -
-
 7. Abschnitt:
 
 Freiheitsbeschränkende Massnahme für
@@ -1648,8 +1647,9 @@ Ziel einer disziplinarischen Sanktion ist, die Ordnung in der Einrichtung
 aufrechtzuerhalten, das Verantwortungsbewusstsein der Minderjährigen zu
 stärken und diese zugunsten einer verbesserten Integration in der Einrichtung
 und der Öffentlichkeit zu beeinflussen.
-3
-Sicherheitsmassnahmen und Zwangsmittel dienen dem Schutz der
+
+850.400
+- 27 Sicherheitsmassnahmen und Zwangsmittel dienen dem Schutz der
 Minderjährigen sowie des Personals der Einrichtungen und der Gemeinschaft.
 4
 Freiheitsbeschränkende Massnahmen dürfen nur dann angewendet werden,
@@ -1674,6 +1674,8 @@ Entwicklungsstand und die Persönlichkeit des Minderjährigen berücksichtigt.
 10
 Sobald der Grund für den Einsatz von Zwangsmitteln und/oder
 Sicherheitsmassnahmen nicht mehr besteht, werden diese unmittelbar beendet.
+3
+
 Art. 98b 5 Disziplinartatbestände
 1
 
@@ -1691,9 +1693,7 @@ sowie der Missbrauch von Medikamenten;
 c) das Weglaufen oder jegliche diesbezügliche Vorbereitung;
 d) rechtswidrige Eingriffe in fremde Vermögenswerte;
 e) Störung des Erziehungsprogramms, der Arbeit oder der Kurse;
-
-850.400
-- 28 f) die missbräuchliche Nutzung von elektronischen Kommunikationsgeräten
+f) die missbräuchliche Nutzung von elektronischen Kommunikationsgeräten
 oder Unterhaltungselektronik, Software und Hardware;
 g) der Besitz von unerlaubten Gegenständen;
 h) jede andere Handlung, die vom Strafgesetz geahndet wird.
@@ -1711,7 +1711,9 @@ Art. 98c 5 Disziplinarische Sanktionen
 
 Disziplinarische Sanktionen sind:
 a) der Verweis;
-b) die schriftliche Verwarnung;
+
+850.400
+- 28 b) die schriftliche Verwarnung;
 c) die Reduktion des Taschengeldes;
 d) die Einschränkung der Teilnahme an Freizeitveranstaltungen;
 e) der Entzug oder die Einschränkung des Urlaubsrechts;
@@ -1750,9 +1752,8 @@ wird.
 Richtet sich die Widerhandlung gegen die Direktion, werden die
 disziplinarischen Sanktionen von der zuständigen Aufsichtsbehörde
 ausgesprochen.
-
-850.400
-- 29 Sofern keine Gefahr weiterbesteht, wird dem Minderjährigen vor dem Erlass
+3
+Sofern keine Gefahr weiterbesteht, wird dem Minderjährigen vor dem Erlass
 der disziplinarischen Sanktion schriftlich oder mündlich das rechtliche Gehör
 gewährt.
 4
@@ -1764,21 +1765,22 @@ Ebenfalls berücksichtigt werden die persönliche Situation des
 Minderjährigen und die Auswirkung der Sanktion auf seine Entwicklung.
 6
 Versuch, Anstiftung und Gehilfenschaft können sanktioniert werden.
-3
-
 Art. 98e 5 Bestimmungen bezüglich die Schaffung eines geschlossenen
 Zimmers
 1
 Das geschlossene Zimmer muss mit einer ausreichenden Frischluftzufuhr
 versehen werden und Tageslicht einlassen. Es stehen angemessene sanitäre
 Einrichtungen zur Verfügung.
-2
-In seiner Anordnung unterscheidet es sich nicht von einem normalen
+
+850.400
+- 29 In seiner Anordnung unterscheidet es sich nicht von einem normalen
 Zimmer. Das geschlossene Zimmer muss mit einer Gegensprechanlage
 ausgerüstet sein, die während 24 Stunden in Betrieb ist.
 3
 Zudem sind bei der Schaffung eines solchen Zimmers die vom Bundesamt
 für Justiz erlassenen Normen einzuhalten.
+2
+
 Art. 98f 5 Bedingungen für die Benutzung eines geschlossenen Zimmers
 1
 
@@ -1809,9 +1811,8 @@ c) oberflächliche Leibesvisitation, wobei sich die untersuchte Person der
 Bekleidung entledigt, sofern es die Umstände erfordern;
 d) invasive Leibesvisitation;
 e) körperliche Untersuchungen (Atem, Blut, Urin, usw.).
-
-850.400
-- 30 Die oberflächliche Leibesvisitation mit Bekleidung wird durch eine Person
+2
+Die oberflächliche Leibesvisitation mit Bekleidung wird durch eine Person
 gleichen Geschlechts durchgeführt.
 3
 Die oberflächliche Leibesvisitation ohne Bekleidung wird durch eine Person
@@ -1821,15 +1822,20 @@ durchgeführt.
 Die invasive Leibesvisitation kann nicht vom Personal der Einrichtung
 durchgeführt werden, sondern ist an medizinisches und/oder dazu
 ausgebildetes Personal zu delegieren.
-2
-
 Art. 98h 5 Zwangsmittel
 Die Direktion der Institution oder das von ihr bezeichnete Personal können bei
 unmittelbarer Gefahr für den Minderjährigen, für Dritte oder Sachen sowie bei
 Weglaufen oder einem entsprechenden Versuch körperliche Zwangsmittel
 einsetzen, sofern keine andere Möglichkeit besteht, die Gefährdung
 abzuwenden.
-Art. 98i 5 Gütliche Einigung
+
+850.400
+- 30 Art. 98i
+
+5
+
+Gütliche Einigung
+
 1
 
 Bei Beschwerden gegen eine Verfügung über freiheitsbeschränkende
@@ -1869,13 +1875,10 @@ Kantonsgebiet sicher.
 2
 Die Amtsstelle, welche zur Erbringung der heilpädagogischen Frühberatung
 beauftragt ist, ist das Amt für heilpädagogische Frühberatung (AHF).
-
-850.400
-- 31 Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
+3
+Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
 einem privaten Verein abschliessen, welcher befähigt ist, diese Art von
 Leistungen zu erbringen.
-3
-
 Art. 101 Ausbildung
 1
 Um Leistungen der heilpädagogischen Frühberatung erbringen zu können,
@@ -1890,7 +1893,9 @@ Die Fachperson der heilpädagogischen Frühberatung hat die Pflicht, sich
 über die theoretische und praktische Berufsentwicklung auf dem Laufenden
 zu halten. Interne Weisungen regeln die Weiterbildung und Fortbildung im
 Rahmen des AHF.
-Art. 102 Besuche
+
+850.400
+- 31 Art. 102 Besuche
 1
 Im Allgemeinen begibt sich die Fachperson an den Wohnsitz des Kindes. Die
 Besuche dauern in der Regel zwischen 45 und 90 Minuten und erfolgen 2 bis
@@ -1929,11 +1934,8 @@ Kindsmisshandlung), hat er die Pflicht, sich an den Dienstchef oder an seinen
 Vorgesetzen zu wenden, wenn die Fachperson im Rahmen eines Privatvereins
 tätig ist, gegebenenfalls an den Vorstand, welcher den Sachverhalt beim
 Strafuntersuchungsrichter anzeigt.
-
-850.400
 3
-
-- 32 Der Artikel 54 des Jugendgesetzes findet Anwendung.
+Der Artikel 54 des Jugendgesetzes findet Anwendung.
 
 2. Abschnitt:
 
@@ -1959,7 +1961,9 @@ Wenn die Leistungen der heilpädagogischen Frühberatung finanziell durch
 die eidgenössische Invalidenversicherung nicht übernommen werden
 (ausländische Kinder zwecks Adoption, nicht anerkannte Behinderung usw.),
 können diese durch den öffentlichen Dienst im Rahmen seiner finanziellen
-Möglichkeiten übernommen werden. Wenn die Massnahme von der
+
+850.400
+- 32 Möglichkeiten übernommen werden. Wenn die Massnahme von der
 Dienststelle einer privaten Vereinigung übertragen wird, sind die Tarife der
 eidgenössischen Invalidenversicherung anwendbar.
 2
@@ -1993,9 +1997,7 @@ b) die Einrichtung entspricht einem nachweisbaren Bedürfnis und wird von
 der kommunalen oder regionalen Planung genehmigt;
 c) ein Leistungsvertrag oder eine Vereinbarung zwischen der Dienststelle
 und der Betreuungsstruktur wurde unterzeichnet.
-
-850.400
-- 33 Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
+Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
 Die Bewilligungsgesuche, welche zur Zeit bearbeitet werden und vor dem
 Inkrafttreten des neuen JG eingereicht wurden, werden nach den neuen
 Bestimmungen geregelt.
@@ -2013,7 +2015,9 @@ Platzierung von Kindern in anerkannten ausserkantonalen
 sozialpädagogischen Einrichtungen (Art. 91)
 Die Neuaufteilung der Platzierungskosten von Kindern in einer anerkannten
 ausserkantonalen sozialpädagogischen Einrichtung tritt am 1. Januar 2002 in
-Kraft.
+
+850.400
+- 33 Kraft.
 Art. 113 Aufhebung bisherigen Rechts
 Die im Widerspruch zu dieser Verordnung stehenden Bestimmungen sind
 aufgehoben. Es handelt sich namentlich um :
@@ -2031,13 +2035,10 @@ Gesetz in Kraft.
 So angenommen im Staatsrat zu Sitten, den 9. Mai 2001.
 Der Präsident des Staatsrates: Wilhelm Schnyder
 Der Staatskanzler: Henri v. Roten
-
-850.400
-- 34 Titel und Änderungen
+Titel und Änderungen
 1
 
 Änderung vom 4.06.2003
-2
 Änderung vom 28.06.2006
 3
 Fassung gemäss Art. 10 Ziff. 16 des
@@ -2048,25 +2049,30 @@ Zivilprozessordnung (EGZPO) vom
 Änderung vom 21.12.2011
 5
 Änderung vom 21.11.2012
+6
+Änderung vom 16. April 2014
+2
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-
-Inkrafftreten
-
 GS/VS 2001, 335
 GS/VS 2003, 150
 GS/VS 2006, 125
-Abl. Nr. 26/2010
 
+Inkrafftreten
 1.06.2001
 1.06.2003
 1.07.2006
+
+Abl. Nr. 26/2010
+
 1.01.2011
 
 Abl. Nr. 52/2011
 Abl. Nr. 48/2012
+Abl. Nr. 17/2014
 
 1.01.2012
 1.01.2013
+01.01.14
