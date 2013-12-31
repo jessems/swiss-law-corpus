@@ -1,29 +1,25 @@
 ---
 jurisdiction: "SZ"
 number: "542.110"
-title: "Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten"
+title: "Gesetz über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/85309/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17315"
 format: "pdf-layout"
 ---
 
-# Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten[^1]
+# Gesetz über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten[^1]
 
 (Vom 18. September 1980)
 
-Der Kantonsrat des Kantons Schwyz,
-
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2]
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 
 # I. Geltungsbereich
 
 ###### § 1
 
-Diese Verordnung regelt das gewerbsmässige Aufstellen und den Betrieb von Spiel- und Unterhaltungsautomaten sowie den Spielsalonbetrieb.
+Dieses Gesetz regelt das gewerbsmässige Aufstellen und den Betrieb von Spiel- und Unterhaltungsautomaten sowie den Spielsalonbetrieb.
 
 # II. Begriff
 
@@ -55,7 +51,7 @@ Spielsalons sind Räumlichkeiten, in denen mehr als drei Spiel- oder Unterhaltun
 
 <sup>1</sup> Die Bewilligung zum Betrieb eines Spielsalons wird nur Personen erteilt, die handlungsfähig sind, einen guten Leumund besitzen und Gewähr für eine einwandfreie Betriebsführung bieten.
 
-<sup>2</sup> Der Bewilligungsinhaber oder der verantwortliche Stellvertreter, der die gleichen persönlichen Voraussetzungen erfüllen muss, hat den Spielbetrieb ständig zu beaufsichtigen und im Kanton Schwyz Wohnsitz zu nehmen. Er hat für Ordnung zu sorgen sowie Widerhandlungen gegen diese Verordnung und gegen die Bewilligungsauflagen zu unterbinden und nötigenfalls Anzeige zu erstatten.
+<sup>2</sup> Der Bewilligungsinhaber oder der verantwortliche Stellvertreter, der die gleichen persönlichen Voraussetzungen erfüllen muss, hat den Spielbetrieb ständig zu beaufsichtigen und im Kanton Schwyz Wohnsitz zu nehmen. Er hat für Ordnung zu sorgen sowie Widerhandlungen gegen dieses Gesetz und gegen die Bewilligungsauflagen zu unterbinden und nötigenfalls Anzeige zu erstatten.
 
 ###### § 7 Räumlich-technische Anforderungen
 
@@ -67,7 +63,7 @@ Spielsalons sind Räumlichkeiten, in denen mehr als drei Spiel- oder Unterhaltun
 
 In den Spielsalons sind der Warenhandel sowie der Genuss von alkoholischen und nichtalkoholischen Getränken untersagt.
 
-###### § 9[^3] Öffnungszeit
+###### § 9[^2] Öffnungszeit
 
 <sup>1</sup> Die Spielsalons dürfen an Werktagen von 10.00 Uhr bis 23.00 Uhr und an Sonn- und Feiertagen von 13.00 Uhr bis 23.00 Uhr geöffnet sein.
 
@@ -75,10 +71,10 @@ In den Spielsalons sind der Warenhandel sowie der Genuss von alkoholischen und n
 
 ###### § 10 Entzug der Bewilligung
 
-<sup>1</sup> Die Spielsalonbewilligung wird vorübergehend oder dauernd entzogen bzw. verweigert, wenn:
+<sup>1</sup> Die Spielsalonbewilligung wird vorübergehend oder dauernd entzogen bzw. ver-weigert, wenn:
 
 - a) die mit der Bewilligung verbundenen Auflagen nicht erfüllt werden;
-- b) der Bewilligungsinhaber oder der verantwortliche Stellvertreter in schwerer Weise oder wiederholt gegen die Vorschriften dieser Verordnung verstossen hat;
+- b) der Bewilligungsinhaber oder der verantwortliche Stellvertreter in schwerer Weise oder wiederholt gegen die Vorschriften dieses Gesetzes verstossen hat;
 - c) mit dem Betrieb eine Ruhestörung im Spielsalon selbst oder seiner Umgebung oder eine Gefährdung der öffentlichen Ordnung verbunden ist;
 - d) die Abgaben trotz Mahnung nicht entrichtet werden.
 
@@ -102,11 +98,11 @@ Die Bewilligung kann vom zuständigen Departement entzogen werden, wenn
 
 # IV. Beschränkungen
 
-###### § 13[^4] Allgemeines
+###### § 13[^3] Allgemeines
 
 Das Aufstellen und der Betrieb von Geldspielautomaten sowie von Automaten, die eine verrohende oder sonstwie die sittliche Entwicklung von Jugendlichen gefährdende Wirkung haben, sind untersagt.
 
-###### § 13a[^5] Sonderregelung für Kursäle
+###### § 13a[^4] Sonderregelung für Kursäle
 
 <sup>1</sup> Das zuständige Departement kann in Kursälen im Sinne des Bundesrechts das Aufstellen und den Betrieb von Geldspielautomaten bewilligen.
 
@@ -118,17 +114,17 @@ Das Aufstellen und der Betrieb von Geldspielautomaten sowie von Automaten, die e
 
 <sup>3</sup> Weitere Auflagen und Bedingungen im Interesse der Sicherheit und der Ordnung bleiben im Einzelfall vorbehalten.
 
-###### § 14[^6]
+###### § 14[^5]
 
-###### § 15[^7] Spielautomaten in Gastwirtschaftsbetrieben
+###### § 15[^6] Spielautomaten in Gastwirtschaftsbetrieben
 
 <sup>1</sup> In Gastwirtschaftsbetrieben sind höchstens drei Spielautomaten zulässig.
 
 <sup>2</sup> Ein Spielautomat ist abgabefrei.
 
-###### § 16[^8]
+###### § 16[^7]
 
-###### § 17[^9] Jugendliche
+###### § 17[^8] Jugendliche
 
 <sup>1</sup> Der Zutritt zu den Spielsalons ist für Jugendliche unter 18 Jahren untersagt. Das Verbot muss für jedermann gut sichtbar angeschlagen sein.
 
@@ -152,7 +148,7 @@ Die Kontrolle über die Spielsalons und die Automaten obliegt den Polizeiorganen
 
 Für den Erlass von Verfügungen erhebt das zuständige Departement Gebühren nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.
 
-###### § 21[^10] Abgaben
+###### § 21[^9] Abgaben
 
 <sup>1</sup> Die jährlichen Abgaben für die Spiel- und Unterhaltungsautomaten betragen Fr. 20.- bis Fr. 100.-.
 
@@ -162,41 +158,41 @@ Für den Erlass von Verfügungen erhebt das zuständige Departement Gebühren na
 
 ###### § 22
 
-Wer dieser Verordnung zuwiderhandelt, wird mit Haft oder Busse bestraft.
+Wer diesem Gesetz zuwiderhandelt, wird mit Haft oder Busse bestraft.
 
 # VIII. Rechtsmittel
 
 ###### § 23
 
-Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege durch Beschwerde angefochten werden.
+Verfügungen und Entscheide, die auf Grund dieses Gesetzes ergehen, können nach Massgabe des Verwaltungsrechtspflegegesetzes durch Beschwerde angefochten werden.
 
 # IX. Übergangs- und Schlussbestimmungen
 
 ###### § 24 Übergangszeit
 
-Für die Entfernung der nicht mehr zulässigen Geldspielautomaten und die Anpassung der übrigen Automaten an die Bestimmungen dieser Verordnung wird eine Frist von sechs Monaten ab Inkrafttreten dieser Verordnung gesetzt.
+Für die Entfernung der nicht mehr zulässigen Geldspielautomaten und die Anpassung der übrigen Automaten an die Bestimmungen dieses Gesetzes wird eine Frist von sechs Monaten ab Inkrafttreten dieses Erlasses gesetzt.
 
 ###### § 25 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die gewerbsmässige Verwendung von Spiel- und Musikautomaten vom 25. März 1969[^11] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die gewerbsmässige Verwendung von Spiel- und Musikautomaten vom 25. März 1969[^10] aufgehoben.
 
-###### § 26 Referendum Inkrafttreten
+###### § 26[^11] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 17-251 mit Änderungen vom 24. Juni 1982 (GS 17-352), 26. Februar 1997 (Abl 1997 342) und vom 21. November 2001 (mit VöR, Abl 2001 1905).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 2 in der Fassung vom 21. November 2001.
-[^4]: Fassung vom 24. Juni 1982.
-[^5]: Neu eingefügt am 26. Februar 1997.
-[^6]: Aufgehoben am 24. Juni 1982.
-[^7]: Fassung vom 24. Juni 1982.
-[^8]: Aufgehoben am 24. Juni 1982.
-[^9]: Fassung vom 24. Juni 1982.
-[^10]: Abs. 1 in der Fassung vom 24. Juni 1982 und Abs. 2 neu eingefügt am 26. Februar 1997.
-[^11]: GS 15-599.
-[^12]: Am 1. Januar 1981 in Kraft getreten (GS 17-255). Die Änderungen vom 24. Juni 1982 sind am 1. Juli 1982 (GS 17-352), vom 26. Februar 1997 am 1. Mai 1997 (Abl 1997 611) und vom 21. November 2001 am 1. Januar 2002 (Abl 2002 54) in Kraft getreten.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-251 mit Änderungen vom 24. Juni 1982 (GS 17-352), 26. Februar 1997 (Abl 1997 342), vom 21. November 2001 (mit VöR, Abl 2001 1905) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Abs. 2 in der Fassung vom 21. November 2001.
+[^3]: Fassung vom 24. Juni 1982.
+[^4]: Neu eingefügt am 26. Februar 1997.
+[^5]: Aufgehoben am 24. Juni 1982.
+[^6]: Fassung vom 24. Juni 1982.
+[^7]: Aufgehoben am 24. Juni 1982.
+[^8]: Fassung vom 24. Juni 1982.
+[^9]: Abs. 1 in der Fassung vom 24. Juni 1982 und Abs. 2 neu eingefügt am 26. Februar 1997.
+[^10]: GS 15-599.
+[^11]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: Am 1. Januar 1981 in Kraft getreten (GS 17-255). Die Änderungen vom 24. Juni 1982 sind am 1. Juli 1982 (GS 17-352), vom 26. Februar 1997 am 1. Mai 1997 (Abl 1997 611), vom 21. November 2001 am 1. Januar 2002 (Abl 2002 54) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
