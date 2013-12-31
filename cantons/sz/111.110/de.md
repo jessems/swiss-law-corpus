@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.110"
 title: "Verordnung über das Einwohnermeldewesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84598/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17142"
 format: "pdf-layout"
 ---
@@ -215,9 +215,9 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt die 
 
 # VIII. Rechtsschutz und Sanktionen
 
-###### § 24 Rechtspflege
+###### § 24[^10] Rechtspflege
 
-Das Verfahren vor dem Einwohneramt richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^10]
+Das Verfahren vor dem Einwohneramt richtet sich nach dem Verwaltungsrechtspflegegesetz.[^11]
 
 ###### § 25 Strafbestimmung
 
@@ -227,17 +227,17 @@ Wer der Melde-, Auskunfts-, Mitwirkungs- oder Wahrheitspflicht nach dieser Veror
 
 ###### § 26 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^11] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^12] aufgehoben.
 
 ###### § 27 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^12]
+- a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007[^13]
 
 § 12 Abs. 2[^2] Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben, wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
 
-- b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^13]
+- b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^14]
 
 § 10
 
@@ -253,9 +253,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-[^1]: GS 22-54.
+[^1]: GS 22-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 431.02.
 [^3]: SR 831.10.
 [^4]: SRSZ 100.100.
@@ -264,8 +264,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 142.20 (AuG); SR 142.31 (AsylG).
 [^8]: SR 142.20.
 [^9]: SRSZ 140.410.
-[^10]: SRSZ 234.110.
-[^11]: GS 17-659; SRSZ 111.110.
-[^12]: GS 21-153; SRSZ 140.410.
-[^13]: GS 22-8; SRSZ 111.210.
-[^14]: 1. Januar 2009 (Abl 2009 307).
+[^10]: Fassung vom 17. Dezember 2013.
+[^11]: SRSZ 234.110.
+[^12]: GS 17-659; SRSZ 111.110.
+[^13]: GS 21-153; SRSZ 140.410.
+[^14]: GS 22-8; SRSZ 111.210.
+[^15]: 1. Januar 2009 (Abl 2009 307); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
