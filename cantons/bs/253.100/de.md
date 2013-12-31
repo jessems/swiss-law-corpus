@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14164/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/14167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 253.100
 
 Übertretungsstrafgesetz 1)
-Vom 15. Juni 1978 (Stand 1. Januar 2013)
+Vom 15. Juni 1978 (Stand 1. Januar 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf Art. 335 Ziff. 1 StGB 2), nach Einsichtnahme in den
 Ratschlag des Regierungsrates Nr. 05.0022.01 vom 18. Januar 2005
@@ -318,17 +318,37 @@ Strassenverkehr
 Wer den kantonalen Vorschriften über den Strassenverkehr zuwiderhandelt.
 1
 
-§ 23a. 16)
+§ 23a.
 
-Anwerbung auf Allmend
+Anwerbung auf öffentlichem Raum 16)
 
 Wer durch täuschende oder unlautere Methoden Passantinnen und
-Passanten auf der Allmend anwirbt oder anzuwerben versucht.
+Passanten auf öffentlichem Raum anwirbt oder anzuwerben versucht. 17)
 2
-Die Polizei ist befugt, Anwerbende von einzelnen Orten oder generell wegzuweisen, wenn Anzeichen dafür bestehen, dass bei der Anwerbung widerrechtliche, insbesondere täuschende oder sonst unlautere Methoden angewendet oder Passantinnen und Passanten in unzumutbarer Weise belästigt werden.
+Die Polizei ist befugt, Anwerbende von einzelnen Orten oder generell wegzuweisen, wenn Anzeichen dafür bestehen, dass bei der Anwerbung widerrechtliche, insbesondere täuschende oder sonst unlautere Methoden angewendet oder Passantinnen und Passanten in unzumutbarer Weise belästigt werden. 18)
 1
 
-§ 24. 17)
+§ 22a eingefügt durch GRB vom 10. 11. 2004 (wirksam seit 1. 7. 2005;
+Ratschlag Nr. 9278).
+16)
+§ 23a Titel geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 12.0204).
+17)
+§ 23a Abs. 1 geändert durch § 51 Ziff. 3 lit. a des Gesetzs über die Nutzung
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 12.0204).
+18)
+§ 23a Abs. 2 in der Fassung des GRB vom 16. 9. 1998 (wirksam seit 1. 11.
+1998).
+15)
+
+5
+
+253.100
+§ 24. 19)
+
+Übertretungsstrafrecht
 
 Unterhalt der Erschliessungsanlagen
 
@@ -336,24 +356,8 @@ Wer den Vorschriften über den Unterhalt der Erschliessungsanlagen
 zuwiderhandelt.
 1
 
-§ 22a eingefügt durch GRB vom 10. 11. 2004 (wirksam seit 1. 7. 2005;
-Ratschlag Nr. 9278).
-§ 23a samt Titel beigefügt durch GRB vom 16. 9. 1998 (wirksam seit 1. 11.
-1998).
-17)
-§ 24 samt Titel in der Fassung von § 188 des Bau- und Planungsgesetzes vom
-17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
-15)
-
-16)
-
-5
-
-253.100
 § 25.
 1
-
-Übertretungsstrafrecht
 
 Kehrichtabfuhr
 
@@ -381,11 +385,12 @@ Wer gegen die Benützungsvorschriften der öffentlichen Badeanstalten verstösst
 Betteln und Kollektieren
 
 Wer bettelt oder andere zum Betteln anhält.
-2
-Wer den Vorschriften über die Kollekten zuwiderhandelt. 18)
+… 20)
 3
-Die durch Betteln oder unbefugtes Kollektieren erhaltenen Zuwendungen können eingezogen werden.
+Die durch Betteln erhaltenen Zuwendungen können eingezogen
+werden. 21)
 1
+2
 
 § 29.
 
@@ -412,26 +417,33 @@ Wer ungebührlichen Lärm verursacht oder groben Unfug verübt.
 Die Polizei ist befugt, Zuwiderhandelnde in polizeilichen Gewahrsam zu nehmen, aus welchem sie, sobald die Gefahr weiterer Störungen wegfällt, spätestens aber nach 24 Stunden, zu entlassen sind.
 1
 
+§ 24 samt Titel in der Fassung von § 188 des Bau- und Planungsgesetzes vom
+17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
+§ 28 Abs. 2 aufgehoben durch § 51 Ziff. 3 lit. b des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1.
+2014; Geschäftsnr. 12.0204
+21)
+§ 28 Abs. 3 in der Fassung von § 51 Ziff. 3 lit. c des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1.
+2014; Geschäftsnr. 12.0204).
+19)
+
+20)
+
+6
+
+Übertretungsstrafgesetz
+
 § 32.
+
+253.100
 
 Lautsprecheranlagen
 
-Wer ohne behördliche Bewilligung auf der Allmend bewilligungspflichtige Lautsprecheranlagen verwendet.
+Wer ohne behördliche Bewilligung auf dem öffentlichen Raum bewilligungspflichtige Lautsprecheranlagen verwendet. 22)
 2
 Diese können eingezogen werden.
 1
 
-18)
-
-6
-
-§ 28 Abs. 2: Das Gesetz über Sammlungen in der Öffentlichkeit (Kollektiergesetz) ist aufgehoben.
-
-Übertretungsstrafgesetz
-
 § 33.
-
-253.100
 
 Lärmende Tätigkeit während der Nacht
 
@@ -439,7 +451,7 @@ Wer ohne behördliche Bewilligung oder ohne Zustimmung der
 Nachbarn in der Zeit von 22.00–7.00 Uhr eine lärmende Tätigkeit verrichtet.
 1
 
-§ 34. 19)
+§ 34. 23)
 § 35.
 
 Rauschzustand
@@ -450,7 +462,7 @@ Wer in einem Rauschzustand andere in Gefahr bringt oder Grund zu
 Die Polizei ist befugt, Zuwiderhandelnde in polizeilichen Gewahrsam zu nehmen, aus welchem sie, sobald die Gefahr weiterer Störungen wegfällt, spätestens aber nach 24 Stunden, zu entlassen sind.
 1
 
-§ 35a. 20)
+§ 35a. 24)
 
 Verkaufsverbot von Tabakwaren an Minderjährige
 
@@ -465,27 +477,26 @@ Für die vom Gesundheitsdepartement durchzuführenden Kontrollen
 können Testkäufe durch Minderjährige vorgenommen werden.
 1
 
-§ 35b. 21)
+§ 35b. 25)
 
 Filmvorführungen und Medienprodukte
 
 Wer zu einer Zeit, in der es gemäss § 3 des Gesetzes betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien nicht gestattet ist, vorsätzlich einen Film öffentlich vorführt.
-2
-Wer als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich einer Person Zutritt zu einem Film, einem anderen Film, einem Filmteil oder einem Vorfilm usw. gewährt, wenn
-diese Person das von Gesetzes wegen oder auf Anordnung der Medienkommission für diesen Film, anderen Film, Filmteil oder Vorfilm
-usw. und für den gegebenen Umstand geltende Zutrittsalter nicht erreicht hat.
 1
 
+§ 32 Abs. 1 in der Fassung von § 51 Ziff. 3 lit. a des Gesetzes über die Nut zung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1.
+2014; Geschäftsnr. 12.0204).
+23)
 § 34 aufgehoben durch § 47 des Gastgewerbegesetzes vom 15. 9. 2004 (wirksam seit 1. 6. 2005, SG 563.100).
-20)
+24)
 § 35a eingefügt durch GRB vom 18. 10. 2006 (wirksam seit 1. 8. 2007;
 Ratschlag Nr. 06.1045.01, Kommissionsbericht Nr. 06.1045.02). Abschn. II
 dieses GRB enthält folgende Übergangsbestimmung: Für die Umsetzung des
 Verbots des Verkaufs von Tabakwaren über Automaten gilt eine Übergangsfrist bis 31. Dezember 2009.
-21)
+25)
 § 35b eingefügt durch § 14 Ziff. 1 des Gesetzes betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien (FTG) vom 9.
 6. 2010 (wirksam seit 1. 1. 2013, SG 569.100; Geschäftsnr. 05.1903).
-19)
+22)
 
 7
 
@@ -493,6 +504,10 @@ Verbots des Verkaufs von Tabakwaren über Automaten gilt eine Übergangsfrist bi
 
 Übertretungsstrafrecht
 
+Wer als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich einer Person Zutritt zu einem Film, einem anderen Film, einem Filmteil oder einem Vorfilm usw. gewährt, wenn
+diese Person das von Gesetzes wegen oder auf Anordnung der Medienkommission für diesen Film, anderen Film, Filmteil oder Vorfilm
+usw. und für den gegebenen Umstand geltende Zutrittsalter nicht erreicht hat.
+3
 Wer als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich das zugelassene Zutrittsalter weder am Eingang noch an der Kinokasse gut sichtbar bekannt macht.
 4
 Wer vorsätzlich einer weniger als 18 Jahre alten Person ein für diese
@@ -503,9 +518,9 @@ Wer im Rahmen ihrer oder seiner Gewerbetätigkeit vorsätzlich elektronische Tr�
 in den Empfehlungen der Herstellerinnen und Hersteller oder in den
 von der Medienkommission anerkannten Bewertungssysteme oder in
 der von der Medienkommission abgegebenen Beurteilung angegebene Alter unterschreiten, zur Verfügung stellt, verkauft oder an sie abgibt. Der Höchstbetrag der Busse ist CHF 20'000.
-3
+2
 
-§ 36. 22)
+§ 36. 26)
 
 Glücksspielautomaten
 
@@ -528,34 +543,35 @@ von den Behörden bezeichneten geeigneten Örtlichkeiten aufhält und
 dadurch eine unzumutbare Belästigung der Anwohner veranlasst.
 1
 
-§ 38a. 23)
+§ 38a. 27)
 
 Salonprostitution
 
 Wer die Prostitution betreibt und dadurch eine unzumutbare Belästigung der Anwohner veranlasst.
 2
 Das zuständige Departement kann bei unzumutbarer Belästigung
-der Nachbarschaft die Schliessung des Salons anordnen. 24)
-3
-Der Schliessungsverfügung hat eine behördliche Androhung vorauszugehen.
-4
-Bei der Interessenabwägung kommt dem Standort des Salons besondere Bedeutung zu.
+der Nachbarschaft die Schliessung des Salons anordnen. 28)
 1
 
 § 36 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-23)
+27)
 § 38a samt Titel beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10.
 1996).
-24)
+28)
 § 38a Abs. 2: In der Fassung von Abschn. II. 6. des GRB vom 10. 12. 2008
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-22)
+26)
 
 8
 
 Übertretungsstrafgesetz
 
 253.100
+
+Der Schliessungsverfügung hat eine behördliche Androhung vorauszugehen.
+4
+Bei der Interessenabwägung kommt dem Standort des Salons besondere Bedeutung zu.
+3
 
 B. Versammlungen und Veranstaltungen
 § 39.
@@ -583,7 +599,7 @@ sind.
 Waffen und Gegenstände können eingezogen werden.
 4
 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen unkenntlich macht. Es
-können Ausnahmen bewilligt werden. 25)
+können Ausnahmen bewilligt werden. 29)
 1
 
 § 41.
@@ -603,30 +619,29 @@ Fasnacht
 
 Wer den Vorschriften über die Fasnacht zuwiderhandelt.
 
-C. Öffentliche Betriebe und Werke
-§ 43. 26)
-
-25)
-26)
-
-Öffentliche Transportmittel
+29)
 
 § 40 Abs. 4 beigefügt durch GRB vom 13. 9. 1989 (wirksam seit 21. 5. 1990).
-§ 43 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 
 9
 
 253.100
-§ 44.
 
 Übertretungsstrafrecht
+
+C. Öffentliche Betriebe und Werke
+§ 43. 30)
+
+Öffentliche Transportmittel
+
+§ 44.
 
 Rheinhäfen und Schiffahrt
 
 Wer den Vorschriften der kantonalen Hafenordnung oder den Anordnungen der Hafenverwaltung zuwiderhandelt.
 2
 Wer den Vorschriften über das Fahren auf dem Rhein, über die dazu
-verwendeten Fahrzeuge oder die Strompolizei 27) zuwiderhandelt.
+verwendeten Fahrzeuge oder die Strompolizei 31) zuwiderhandelt.
 1
 
 § 45.
@@ -673,7 +688,16 @@ Amtliche Ausweise
 Wer durch falsche Angaben die Ausstellung eines amtlichen Ausweises erwirkt.
 1
 
-§ 49. 28)
+§ 43 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+31)
+§ 44 Abs. 2: Jetzt Rheinpolizei.
+30)
+
+10
+
+Übertretungsstrafgesetz
+
+§ 49. 32)
 
 Schulpflicht
 
@@ -681,23 +705,12 @@ Schulpflicht
 
 Feuerwehrdienstpflicht
 
+253.100
+
 Wer den Vorschriften über die Feuerwehrdienstpflicht zuwiderhandelt.
 1
 
-27)
-28)
-
-§ 44 Abs. 2: Jetzt Rheinpolizei.
-§ 49 aufgehoben durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 09.0087.01).
-
-10
-
-Übertretungsstrafgesetz
-
 § 51.
-
-253.100
 
 Namensführung
 
@@ -705,7 +718,7 @@ Wer sich im amtlichen Verkehr unbefugt einen andern als den ihm
 gesetzlich zukommenden Namen beilegt.
 1
 
-§ 52. 29)
+§ 52. 33)
 
 Steuerpflicht
 
@@ -730,21 +743,42 @@ kann bis zum Doppelten der hinterzogenen Regalgebühr festgesetzt
 werden. Das widerrechtlich gewonnene, eingeführte oder in den Handel gebrachte Salz kann eingezogen werden.
 1
 
-§ 54a. 30)
+§ 54a. 34)
 1
 
 Energiesparmassnahmen
 
 Wer den Energiesparvorschriften zuwiderhandelt.
 
-§ 54b. 31)
+§ 54b. 35)
 
 Umweltschutz
 
 Wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager
 verstösst oder wesentliche Veränderungen dieser Anlagen und Lager
 nicht umgehend meldet.
-2
+1
+
+§ 49 aufgehoben durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 09.0087.01).
+§ 52 aufgehoben durch § 232 des Steuergesetzes vom 12. 4. 2000 (wirksam
+seit 1. 1. 2001, SG 640.100).
+34)
+§ 54a samt Titel eingefügt durch Energiespargesetz vom 30. 6. 1983 (wirksam
+seit 14. 8. 1983, SG 772.100).
+35)
+§ 54b samt Titel eingefügt durch § 52 des Umweltschutzgesetzes vom 13. 3.
+1991 (wirksam seit 1. 1. 1992, SG 780.100).
+32)
+
+33)
+
+11
+
+253.100
+
+Übertretungsstrafrecht
+
 Wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen, die Luftverunreinigungen grösseren Ausmasses verursachen, sowie für Feuerungsanlagen mit bedeutender Leistung verstösst.
 3
 Wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen Brennstoff einsetzt.
@@ -756,25 +790,7 @@ Wer gegen die Rücknahmepflicht für Sonderabfälle verstösst.
 6
 Wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe
 nicht nach diesem Gesetz wiederverwertet oder beseitigt.
-1
-
-§ 52 aufgehoben durch § 232 des Steuergesetzes vom 12. 4. 2000 (wirksam
-seit 1. 1. 2001, SG 640.100).
-§ 54a samt Titel eingefügt durch Energiespargesetz vom 30. 6. 1983 (wirksam
-seit 14. 8. 1983, SG 772.100).
-31)
-§ 54b samt Titel eingefügt durch § 52 des Umweltschutzgesetzes vom 13. 3.
-1991 (wirksam seit 1. 1. 1992, SG 780.100).
-29)
-
-30)
-
-11
-
-253.100
-
-Übertretungsstrafrecht
-
+7
 Wer Baustellenabfälle nicht nach diesem Gesetz wiederverwertet
 oder beseitigt.
 8
@@ -798,12 +814,12 @@ Wer vorschriftswidrig Auftaumittel verwendet.
 Vorsätzliche Übertretungen werden mit Busse bis zu CHF 40 000
 bestraft, fahrlässige Übertretungen mit Busse bis zu CHF 10 000. Die
 Richterin oder der Richter ist nicht an diesen Betrag gebunden, wenn
-die Täterin oder der Täter aus Gewinnsucht handelt. 32)
+die Täterin oder der Täter aus Gewinnsucht handelt. 36)
 16
 Versuch und Gehilfenschaft sind strafbar.
 17
 Die Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
-7
+2
 
 E. Öffentliches und privates Eigentum
 § 55.
@@ -817,19 +833,34 @@ Eine Bestrafung erfolgt nur auf Antrag.
 
 § 56.
 
-Schutz der Allmend und der öffentlichen Anlagen
+Schutz des öffentlichen Raumes und der öffentlichen Anlagen 37)
 
-Wer den Vorschriften über die Benützung der Allmend zuwiderhandelt.
-2
-Wer die Allmend verunreinigt oder beschädigt.
-3
+Wer den Vorschriften über die Benützung des öffentlichen Raumes
+zuwiderhandelt. 38)
+1
+
+§ 54b Abs. 15 in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11.
+2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+37)
+§ 56 Titel geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung des
+öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 12.0204).
+36)
+
+12
+
+Übertretungsstrafgesetz
+
+253.100
+
+Wer den öffentlichen Raum verunreinigt oder beschädigt. 39)
 Wer ohne Bewilligung Strassen und Trottoirs aufreisst oder sie nicht
 vorschriftsgemäss wiederherstellt.
 4
 Wer in öffentlichen Anlagen Schaden anrichtet.
-1
+2
+3
 
-§ 56a. 33)
+§ 56a. 40)
 
 Wassernutzung und Abwassergebühren
 
@@ -837,20 +868,7 @@ Wer den Vorschriften über die Nutzung von öffentlichem Fluss- und
 Grundwasser oder über die Abwassergebühren zuwiderhandelt.
 1
 
-§ 54b Abs. 15 in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11.
-2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-33)
-§ 56a samt Titel eingefügt durch § 9 des Wassernutzungsgesetzes vom 15. 12.
-1983 (wirksam seit 29. 1. 1984; SG 771.500).
-32)
-
-12
-
-Übertretungsstrafgesetz
-
 § 57.
-
-253.100
 
 Öffentliche Brunnen
 
@@ -892,10 +910,29 @@ Zeichen entfernt oder abändert.
 Gefährdung durch Gegenstände und Flüssigkeiten
 
 Wer aus Gebäuden oder von anderen Orten eine Flüssigkeit ausgiesst, einen Gegenstand herabwirft oder herabfallen lässt, Gegenstände ohne gehörige Befestigung aufhängt oder aufstellt, so dass andere gefährdet, verunreinigt oder belästigt werden können.
-2
+1
+
+§ 56 Abs. 1 geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung
+des öffenltichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 12.0204).
+39)
+§ 56 Abs. 2 geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung
+des öffenltichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 12.0204).
+40)
+§ 56a samt Titel eingefügt durch § 9 des Wassernutzungsgesetzes vom 15. 12.
+1983 (wirksam seit 29. 1. 1984; SG 771.500).
+38)
+
+13
+
+253.100
+
+Übertretungsstrafrecht
+
 Wer im Freien oder an allgemein zugänglichen Orten etwas wirft,
 ausgiesst oder spritzt, so dass andere gefährdet, verunreinigt oder belästigt werden können.
-1
+2
 
 § 62.
 
@@ -914,12 +951,6 @@ abstellt.
 2
 Eine Bestrafung erfolgt nur auf Antrag.
 1
-
-13
-
-253.100
-
-Übertretungsstrafrecht
 
 F. Gewerbe und Arbeit
 § 64.
@@ -944,19 +975,31 @@ Rechtsbüro oder ähnliches verwendet.
 2
 Wer ohne Eintrag im Anwaltsregister berufsmässig Dritte vor Gericht vertritt oder gegenüber der Öffentlichkeit, ohne im Besitze eines
 Anwaltspatents zu sein, die Bezeichnung Anwältin, Anwalt, Advokatin, Advokat oder eine gleichwertige Bezeichnung verwendet. Die
-Strafe ist eine Busse bis zu CHF 20 000. 34)
+Strafe ist eine Busse bis zu CHF 20 000. 41)
 3
 Wer ohne Berechtigung die Bezeichnung Notar, Notariatsbüro oder
 ähnliches verwendet.
 1
 
+41)
+
+§ 65 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
+(wirksam seit 30. 6. 2002, SG 291.100); dadurch wurde der bisherige Abs. 2
+zu Abs. 3.
+
+14
+
+Übertretungsstrafgesetz
+
 § 66.
 
-Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin 35)
+253.100
+
+Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin 42)
 
 Wer sich ohne Berechtigung als Medizinalperson ausgibt oder betätigt.
 2
-Wer den Vorschriften über die Berufsausübung und Berufsankündigung der Medizinalpersonen und im Bereich der Komplementärmedizin zuwiderhandelt. 36)
+Wer den Vorschriften über die Berufsausübung und Berufsankündigung der Medizinalpersonen und im Bereich der Komplementärmedizin zuwiderhandelt. 43)
 3
 Wer als praktizierender Arzt in dringenden Fällen seine Hilfe ohne
 genügenden Grund versagt.
@@ -965,22 +1008,7 @@ Gegenstände, die zu einer verbotenen Handlung gedient haben oder
 dazu bestimmt waren, können eingezogen werden.
 1
 
-§ 65 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
-(wirksam seit 30. 6. 2002, SG 291.100); dadurch wurde der bisherige Abs. 2
-zu Abs. 3.
-35)
-§ 66 Titel in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
-36)
-§ 66 Abs. 2 in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Ände rung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
-34)
-
-14
-
-Übertretungsstrafgesetz
-
 § 67.
-
-253.100
 
 Arzneien
 
@@ -1007,14 +1035,26 @@ Wer eine bewilligungspflichtige Tätigkeit ohne behördliche Bewilligung ausübt
 
 § 70.
 
-Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale 37)
+Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale 44)
 
 Wer den Vorschriften betreffend die öffentlichen Ruhetage oder den
 Vorschriften betreffend die Ladenschlusszeiten der Verkaufslokale
 an Werktagen zuwiderhandelt.
 1
 
-§ 71. 38)
+§ 66 Titel in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
+43)
+§ 66 Abs. 2 in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Ände rung des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
+44)
+§ 70 samt Titel in der Fassung von § 12 des Ruhetags- und Ladenschlussge setzes vom 13. 10. 1993 (wirksam seit 1. 1. 1994).
+42)
+
+15
+
+253.100
+§ 71. 45)
+
+Übertretungsstrafrecht
 
 Preisangaben
 
@@ -1025,7 +1065,7 @@ Landeswährung ausdrückt oder sie nicht auf das volle Mass und
 Gewicht berechnet.
 1
 
-§ 72. 39)
+§ 72. 46)
 
 Wirtschaftsbetriebe
 
@@ -1044,21 +1084,7 @@ Ganten
 
 Wer den Vorschriften über die Ganten zuwiderhandelt.
 
-§ 70 samt Titel in der Fassung von § 12 des Ruhetags- und Ladenschlussge setzes vom 13. 10. 1993 (wirksam seit 1. 1. 1994).
-§ 71 samt Titel in der Fassung des GRB vom 14. 12. 1995 (wirksam seit 28. 1.
-1996).
-39)
-§ 72 aufgehoben durch § 47 des Gastgewerbegesetzes vom 15. 9. 2004 (wirksam seit 1. 6. 2005, SG 563.100).
-37)
-
-38)
-
-15
-
-253.100
 § 75.
-
-Übertretungsstrafrecht
 
 Handel mit Wertgegenständen
 
@@ -1096,7 +1122,21 @@ Kaminfeger
 
 Wer den Vorschriften über das Kaminfegergewerbe zuwiderhandelt.
 
-§ 80. 40)
+45)
+
+46)
+
+§ 71 samt Titel in der Fassung des GRB vom 14. 12. 1995 (wirksam seit 28. 1.
+1996).
+§ 72 aufgehoben durch § 47 des Gastgewerbegesetzes vom 15. 9. 2004 (wirksam seit 1. 6. 2005, SG 563.100).
+
+16
+
+Übertretungsstrafgesetz
+
+§ 80. 47)
+
+253.100
 
 Pfandleihgewerbe
 
@@ -1116,29 +1156,11 @@ Jugendliche Arbeitnehmer
 
 Wer den kantonalen Vorschriften über den Sonderschutz jugendlicher Arbeitnehmer zuwiderhandelt.
 2
-… 41)
+… 48)
 1
 
-§ 83. 42)
-
-§ 80 samt Titel in der Fassung von Abschn. II Ziff. 1 des GRB vom 19. 1.
-2011 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282).
-§ 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-42)
-§ 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
-seit 1. 1. 1989).
-40)
-
-41)
-
-16
-
-Übertretungsstrafgesetz
-
+§ 83. 49)
 § 84.
-
-253.100
 
 Pflegekinder
 
@@ -1168,13 +1190,31 @@ maschinellen Einrichtungen, Feuerungen und Druckbehältern zuwiderhandelt.
 3
 Wer bei Bauarbeiten, die zur Sicherung der Arbeiter, anderer Personen oder fremden Eigentums vorgeschriebenen oder erforderlichen
 Massnahmen unterlässt.
-4
+1
+
+§ 80 samt Titel in der Fassung von Abschn. II Ziff. 1 des GRB vom 19. 1.
+2011 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282).
+§ 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+49)
+§ 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
+seit 1. 1. 1989).
+47)
+
+48)
+
+17
+
+253.100
+
+Übertretungsstrafrecht
+
 Wer der behördlichen Aufforderung, sein schadhaftes Gebäude in
 gehörigen Stand zu stellen oder Sicherungsmassnahmen zu treffen,
 nicht in der festgesetzten Frist nachkommt.
 5
 Der Richter kann auf Antrag der zuständigen Behörde die verlangten Sicherungsmassnahmen auf Kosten des Verpflichteten verfügen.
-1
+4
 
 G. Tiere und Pflanzen
 § 87.
@@ -1198,17 +1238,10 @@ Wer durch Reizen oder Scheumachen von Tieren eine Gefahr für
 Menschen, Tiere oder Sachen herbeiführt.
 2
 Wer ein Tier auf Menschen oder andere Tiere hetzt oder es vor Angriffen auf Menschen oder Tiere nicht abhält.
-1
-
-17
-
-253.100
-
-Übertretungsstrafrecht
-
+3
 Wer als Eigentümer oder vorübergehender Halter von Tieren es unterlässt, dafür zu sorgen, dass die Öffentlichkeit nicht durch Lärm
 oder auf andere Weise belästigt wird.
-3
+1
 
 § 89.
 1
@@ -1225,21 +1258,37 @@ Wer den Vorschriften über die Fischerei zuwiderhandelt.
 
 § 91.
 
-Natur- und Landschaftsschutz; Schädlingsbekämpfung 43)
+Natur- und Landschaftsschutz; Schädlingsbekämpfung 50)
 
 Wer Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz oder gestützt darauf erlassene Vorschriften und Anordnungen
-übertritt. 44)
+übertritt. 51)
 2
-Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 45)
-3
-Wer den behördlichen Massnahmen zur Bekämpfung von Tier- und
-Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 46)
-4
-Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 47)
+Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 52)
 1
 
+§ 91 Titel in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
+§ 91 Abs. 1 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
+1997).
+52)
+§ 91 Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2. 2000
+(wiksam seit 1. 1. 2002, SG 911.600).
+50)
+51)
+
+18
+
+Übertretungsstrafgesetz
+
+253.100
+
+Wer den behördlichen Massnahmen zur Bekämpfung von Tier- und
+Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 53)
+4
+Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 54)
+3
+
 H. Waffen, Munition, Sprengstoffe und Feuer
-§ 92. 48)
+§ 92. 55)
 
 Waffen und Munition
 
@@ -1252,30 +1301,7 @@ Auflagen an allgemein zugänglichen Orten oder an Orten, wo Unbeteiligte oder fr
 Pulver oder andere explosive Stoffe anzündet, Feuerwerkskörper abbrennt oder ein grösseres Feuerwerk veranstaltet.
 1
 
-§ 91 Titel in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
-§ 91 Abs. 1 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
-1997).
-45)
-§ 91 Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2. 2000
-(wiksam seit 1. 1. 2002, SG 911.600).
-46)
-§ 91 Abs. 3 in der Fassung des GRB vom 12. 3. 1997 (wirskam seit 27. 4.
-1997).
-47)
-§ 91 Abs. 4 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
-1997).
-48)
-§ 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-43)
-44)
-
-18
-
-Übertretungsstrafgesetz
-
 § 94.
-
-253.100
 
 Feuergefahr
 
@@ -1287,7 +1313,7 @@ III. Schlussbestimmungen
 
 Aufhebung des bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 49)
+Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 56)
 – Polizeistrafgesetz vom 23. September 1872.
 1
 
@@ -1299,9 +1325,16 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 tritt sofort nach Eintritt der Rechtskraft in Wirksamkeit.
 1
 
-49)
-
+§ 91 Abs. 3 in der Fassung des GRB vom 12. 3. 1997 (wirskam seit 27. 4.
+1997).
+54)
+§ 91 Abs. 4 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4.
+1997).
+55)
+§ 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+56)
 Von den aufgehobenen «Vorschriften» wird hier nur das Polizeistrafgesetz
 von 1872 aufgeführt. Die Aufhebung einzelner Bestimmungen anderer Erlasse ist bei diesen vermerkt.
+53)
 
 19
