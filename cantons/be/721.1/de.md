@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/108373/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/108385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -2466,11 +2466,15 @@ Baugesetzes [BSG 721.0]. [Fassung vom 25. 5. 2005]
 
 Regionalversammlung abschliessend. Im Übrigen gelten die Absätze 1 bis 4 sinngemäss. [Fassung vom
 24. 10. 2007]
-6 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
+6 Das Zusammenführen von mehreren rechtskräftigen Nutzungsplanungen und deren Änderungen in eine
+
+neue Nutzungsplanung kann im Verfahren der geringfügigen Änderung von Nutzungsplänen
+vorgenommen werden. [Fassung vom 18. 9. 2013]
+7 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
 
 öffentliche Einspracheverfahren nach Artikel 60 des Baugesetzes durchzuführen mit dem Hinweis, dass
 beabsichtigt ist, die Änderung im Verfahren der geringfügigen Änderung von Nutzungsplänen
-vorzunehmen. [Entspricht dem bisherigen Absatz 5]
+vorzunehmen.[Entspricht dem bisherigen Absatz 6]
 Art. 122a [Fassung vom 10. 6. 1998]
 5. Verzicht auf Überbauungsordnung nach Projektwettbewerb (Art. 93 Abs. 1 Bst. b BauG)
 1 Der Regierungsrat legt die Verfahrensregeln, welche eine hohe Qualität der Ergebnisse des
@@ -2501,9 +2505,9 @@ nicht entspricht. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 b
 7 Der Entscheid über den definitiven Verzicht wird mit dem Bauentscheid eröffnet und ist mit diesem
 
 zusammen mit Baubeschwerde anfechtbar. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 bis 6]
+
 Art. 122b [Eingefügt am 26. 10. 1994]
 6. Überbauungsordnung als Baubewilligung
-
 Soweit eine Überbauungsordnung nach Artikel 88 Absatz 6 [Fassung vom 24. 6. 2009] des Baugesetzes
 [BSG 721.0] als generelle oder ordentliche Baubewilligung gelten soll, sind im Verfahren zum Erlass der
 Überbauungsordnung neben Artikel 45 und 46 des Baubewilligungsdekretes [BSG 725.1] folgende
@@ -2649,9 +2653,9 @@ drei Jahren zu erlassen. Es ist den Stimmberechtigten zur Genehmigung vorzulegen
 Stimmberechtigten sind dabei gemäss Artikel 60a Absatz 2 des Baugesetzes über die Folgekosten zu
 informieren.
 29.10.1997 V
+
 BAG 97–96, in Kraft am 1. 1. 1998
 29.10.1997 V
-
 BAG 97–100, in Kraft am 1. 1. 1998
 10.6.1998 V
 BAG 98–41, in Kraft am 1. 9. 1998
@@ -2704,9 +2708,9 @@ Kraft am 1. 1. 2006
 9.4.2008 V
 Gastgewerbeverordnung, BAG 08–42 (II.), in Kraft am 1. 7. 2008
 Übergangsbestimmung
+
 Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
 Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
-
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
 29.10.2008 V
@@ -2727,3 +2731,6 @@ BAG 09–119, in Kraft am 1. 1. 2010
 über die Begriffe und Messweisen im Bauwesen, BAG 11–55 (Art. 35), in Kraft am 1. 8. 2011
 7.12.2011 V
 BAG 12–6, in Kraft am 1. 3. 2012
+18.9.2013 EV
+zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen,
+BAG 13–80 (Art. 9), in Kraft am 1. 1. 2014
