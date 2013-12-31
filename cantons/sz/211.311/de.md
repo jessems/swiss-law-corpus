@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.311"
 title: "Vollzugsverordnung zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/84147/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17039"
 format: "pdf-layout"
 ---
@@ -33,7 +33,9 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 
 Arth, Gersau, Illgau, Ingenbohl, Küssnacht, Lauerz, Morschach, Muotathal, Riemenstalden, Sattel, Schwyz, Steinen und Steinerberg.
 
-<sup>2</sup> Die KESB Ausserschwyz ist für die folgenden Gemeinden zuständig: Alpthal, Altendorf, Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen, Oberiberg, Reichenburg, Rothenthurm, Schübelbach, Tuggen, Unteriberg, Vorderthal, Wangen und Wollerau.
+<sup>2</sup> Die KESB Ausserschwyz ist für die folgenden Gemeinden zuständig:
+
+Alpthal, Altendorf, Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen, Oberiberg, Reichenburg, Rothenthurm, Schübelbach, Tuggen, Unteriberg, Vorderthal, Wangen und Wollerau.
 
 ###### § 3 2. Amtsbeistandschaften
 
@@ -112,7 +114,7 @@ Der Regierungsrat stellt die Mitglieder und die Ersatzmitglieder der KESB an und
 
 <sup>2</sup> Die KESB können zur Aufgabenerfüllung, namentlich zur Sachverhaltsabklärung, weitere Personen beiziehen.
 
-<sup>3</sup> Sie arbeiten mit den kommunalen Sozialdiensten im Rahmen der Rechtshilfe nach § 20 der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^3] zusammen.
+<sup>3</sup> Sie arbeiten mit den kommunalen Sozialdiensten im Rahmen der Rechtshilfe nach § 20 des Verwaltungsrechtspflegegesetzes[^3] zusammen.
 
 ###### § 11 Öffentliches Inventar
 
@@ -150,9 +152,9 @@ Die Bestimmungen über die Mandatsführung des Beistandes gelten sinngemäss fü
 
 <sup>3</sup> Verlangt die Massnahme den Einsatz einer privaten Fachperson, kann diese nach dem entsprechenden Berufstarif oder nach den üblichen Ansätzen mit einem Abzug von 20 Prozent entschädigt werden.
 
-###### § 17 Spesenersatz
+###### § 17[^5] Spesenersatz
 
-Fahrspesen und Auslagen richten sich nach den Ansätzen der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007[^5].
+Fahrspesen und Auslagen richten sich nach den Ansätzen der Vollzugsverordnung zum Personalgesetz vom 4. Dezember 2007.[^6]
 
 ###### § 18 Kostentragung
 
@@ -178,13 +180,13 @@ Im Hinblick auf die periodische Überprüfung der Unterbringung stellt die Einri
 
 ###### § 22 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss über die Aufbewahrung und Anlage von Mündelvermögen bei Banken vom 17. Dezember 2002[^6] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss über die Aufbewahrung und Anlage von Mündelvermögen bei Banken vom 17. Dezember 2002[^7] aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### § 23 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^7]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^8]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -194,7 +196,7 @@ Im Hinblick auf die periodische Überprüfung der Unterbringung stellt die Einri
 
 Folgende Erlasse werden geändert:
 
-# 1. Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^8]
+# 1. Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^9]
 
 § 2 Bst. b (Dem Departement des Innern sind folgende Aufgaben zugeteilt:)
 
@@ -207,19 +209,19 @@ Folgende Erlasse werden geändert:
   - - Amt für Kindes- und Erwachsenenschutz Innerschwyz (KESI),
   - - Amt für Kindes- und Erwachsenenschutz Ausserschwyz (KESA).
 
-# 2. Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber vom 21. Oktober 1997[^9]
+# 2. Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber vom 21. Oktober 1997[^10]
 
 § 5 Abs. 1
 
 <sup>1</sup> Die Prüfung bezieht sich auf Kenntnisse in der Verwaltungsführung sowie in den Grundzügen des Staats- und Verwaltungsrechtes von Bund, Kanton und Gemeinden sowie des Privatrechts (Personenrecht, Beurkundungsrecht, Kindes- und Erwachsenenschutzrecht, Erbrecht), soweit diese Gebiete für die Tätigkeit des Gemeindeschreibers von Bedeutung sind.
 
-# 3. Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^10]
+# 3. Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^11]
 
 § 9 Abs. 2
 
 <sup>2</sup> Die Inventaraufnahme und die Siegelung erfolgen durch die Erbschaftsämter nach Weisung der kantonalen Steuerverwaltung (Art. 159 DBG).
 
-# 4. Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^11]
+# 4. Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^12]
 
 § 16 Ziff. 1 1 Abfassung und Beurkundung einer öffentlichen letztwilligen Verfügung oder eines Vorsorge-
 
@@ -270,18 +272,18 @@ Folgende Erlasse werden geändert:
 | 20 Behandlung anderer Geschäfte | 50.- | bis 5 000.- |
 | § 33 Ziff. 4a (neu) 4a in nichtstreitigen Erbschaftsangelegenheiten nach Interessewert und Zeitaufwand des Gerichtes 100.- |  | bis 5 000.- |
 
-# 5. Kantonale Zivilstandsverordnung vom 12. November 2003[^12]
+# 5. Kantonale Zivilstandsverordnung vom 12. November 2003[^13]
 
 § 8 Wer ein Kind unbestimmter Abstammung findet, hat sofort die Kindesschutzbehörde des Fundortes zu benachrichtigen.
 
-# 6. Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen[^13]
+# 6. Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen[^14]
 
 § 5 Abs. 1 Nr. 7
 
 | 7 | Beurkundung von öffentlichen letztwilligen Verfügungen, Eheverträgen, Erbverträgen, Vorsorgeaufträgen, Verpfründungsverträgen und ähnlichen Rechtsgeschäften | 60.- | bis | 800.- |
 |---|---|---|---|---|
 
-# 7. Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006[^14]
+# 7. Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006[^15]
 
 § 2 Abs. 1
 
@@ -294,24 +296,25 @@ Folgende Erlasse werden geändert:
 
 - a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Kindesschutzbehörden, sowie weiteren an Entwicklung und Förderung beteiligten Fachpersonen und Institutionen in schulpsychologischen und behinderungsspezifischen Fragen;
 
-# 8. Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge vom 30. April 2003[^15]
+# 8. Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge vom 30. April 2003[^16]
 
 § 16 Abs. 2
 
 <sup>2</sup> Bei minderjährigen Personen reichen die gesetzliche Vertreterin oder der gesetzliche Vertreter das Gesuch ein.
 
-[^1]: GS 23-63.
+[^1]: GS 23-63 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 210.100.
 [^3]: SRSZ 234.110.
 [^4]: SR 211.222.338.
-[^5]: SRSZ 145.111.
-[^6]: GS 20-359.
-[^7]: Abl 2012 2958.
-[^8]: SRSZ 143.111.
-[^9]: SRSZ 152.113.
-[^10]: SRSZ 171.111.
-[^11]: SRSZ 173.111.
-[^12]: SRSZ 211.111.
-[^13]: SRSZ 213.512.
-[^14]: SRSZ 614.211.
-[^15]: SRSZ 661.111.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: SRSZ 145.111.
+[^7]: GS 20-359.
+[^8]: Abl 2012 2958; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^9]: SRSZ 143.111.
+[^10]: SRSZ 152.113.
+[^11]: SRSZ 171.111.
+[^12]: SRSZ 173.111.
+[^13]: SRSZ 211.111.
+[^14]: SRSZ 213.512.
+[^15]: SRSZ 614.211.
+[^16]: SRSZ 661.111.
