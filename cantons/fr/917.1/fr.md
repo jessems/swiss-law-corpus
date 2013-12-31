@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27314/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -323,7 +323,7 @@ périmètre proposé et les sous-périmètres envisagés.
 
 Art. 23
 Procédure de consultation
-1 L’approbation obtenue, les initiateurs convoquent en assemblée
+L’approbation obtenue, les initiateurs convoquent en assemblée
 consultative les propriétaires des immeubles à améliorer et, avec la
 collaboration des services intéressés, les renseignent sur les travaux prévus
 et leur financement.
@@ -334,6 +334,8 @@ consulté pendant trente jours au moins.
 3 Pendant ce laps de temps, des observations peuvent être déposées, par
 écrit, à l’intention des initiateurs, au secrétariat communal ou à la
 préfecture.
+1
+
 Art. 24
 
 Frais
@@ -577,6 +579,7 @@ ni relation d’intérêt avec les membres du syndicat.
 L’article 54 al. 4 est réservé.
 4 La nomination des membres de la commission de classification est
 soumise à la ratification de la Direction.
+
 Art. 44
 2. Attributions
 1 La commission prend toutes les décisions que placent dans sa compétence
@@ -1046,11 +1049,8 @@ propriété doivent cependant être visés par le service compétent.
 5 Le conservateur du registre foncier refuse l’inscription des actes ne
 portant pas l’autorisation ou le visa requis.
 Art. 87
-
 Droits non inscrits
-
 1 Lorsque le remaniement parcellaire est suivi de l’établissement du registre
-
 foncier fédéral, le conservateur, après avoir opéré la mention de la
 procédure d’améliorations foncières, invite par deux fois les titulaires de
 droits réels non inscrits sur les immeubles concernés à en demander
@@ -1286,8 +1286,11 @@ Colonisation
 1 Après leur mise à l’enquête, les aires de colonisation ne peuvent plus être
 
 modifiées sans l’accord du colon.
+
 2 Si la mise à l’enquête a eu lieu avant celle du nouvel état, de légères
+
 rectifications demeurent possibles.
+
 Art. 110
 
 Nouvelle répartition
@@ -1678,13 +1681,15 @@ des forêts et de la faune.
 2 Le traitement sylvicole est dirigé par le personnel forestier du canton.
 
 Art. 146 Inscription au registre foncier
-1 L’inscription au registre foncier est opérée sur la base du contrat
+L’inscription au registre foncier est opérée sur la base du contrat
 constitutif et du verbal de mutation ou du cadastre transitoire, après
 approbation du nouvel état par le Conseil d’Etat.
 2 Lorsque la réunion est imposée, la décision du Conseil d’Etat tient lieu de
 contrat constitutif.
 3 Au besoin, le conservateur du registre foncier reporte les droits de gages,
 conformément à l’article 802 du code civil.
+1
+
 CHAPITRE SIXIÈME
 Groupements volontaires de parcelles, améliorations de limites et
 échanges de parcelles
@@ -1977,6 +1982,7 @@ c) Modification de la répartition des frais
 est nécessaire et qu’un syndicat d’entretien ou une entreprise de droit privé
 ne soit pas constitué, le conseil communal dresse le nouveau tableau
 d’office ou sur requête d’un ou de plusieurs propriétaires intéressés.
+
 2 Le nouveau tableau de répartition doit être mis à l’enquête.
 
 Art. 176 3. Ouvrages des autres entreprises
@@ -2238,21 +2244,18 @@ Qualité pour faire opposition
 ce qu’elle soit annulée ou modifiée a le droit de faire opposition.
 2 Le droit de faire opposition appartient également :
 
-a) à la Commission pour la protection de la nature et du paysage et à la
-Commission des biens culturels ;
-b) aux associations d’importance nationale et à leurs filiales cantonales
-qui, aux termes de leurs statuts, se vouent à la protection de la nature et
-du paysage ou à des tâches semblables par pur idéal ; toutefois, ces
-associations n’ont pas qualité pour faire opposition lorsque seuls les
-intérêts personnels de leurs membres sont atteints.
-3 Sont considérées comme associations d’importance nationale celles qui
-sont habilitées à recourir en vertu de l’article 12 de la loi fédérale sur la
-protection de la nature et du paysage.
+a) à la Direction chargée de la protection de la nature et du paysage et à la
+Direction chargée de la protection des biens culturels, dans leurs
+domaines respectifs ;
+b) aux organisations cantonales dotées de la qualité pour agir en vertu de
+la législation sur l’aménagement du territoire et les constructions.
+3 Le droit de recours des organisations prévu par la législation fédérale sur
+la protection de la nature et du paysage est en outre réservé.
 Art. 199 Délai
-Les oppositions doivent être déposées avant l’expiration du délai
+1 Les oppositions doivent être déposées avant l’expiration du délai
 d’enquête.
-
-1
+2 Lorsque la décision querellée n’a pas été mise à l’enquête, l’opposition
+doit être déposée dans un délai de trente jours à compter de celui où
 
 44
 
@@ -2260,30 +2263,19 @@ Améliorations foncières – L
 
 917.1
 
-2 Lorsque la décision querellée n’a pas été mise à l’enquête, l’opposition
-
-doit être déposée dans un délai de trente jours à compter de celui où
 l’opposant en a eu connaissance, mais au plus tard dans les douze mois qui
 suivent la décision.
-
 Art. 200 Contenu
 Les oppositions sont succinctement motivées et contiennent les conclusions
 de l’opposant.
 Art. 201 Effet suspensif
 L’opposition suspend l’exécution de la décision attaquée dans la mesure
 des conclusions formulées ; l’article 115 al. 1 est réservé.
-Art. 202
-
-Conciliation et décision
-
+Art. 202 Conciliation et décision
 1 L’autorité convoque l’opposant et les tiers intéressés par l’opposition et
-
 recherche avec eux les bases d’un accord.
-
 2 Si aucune entente n’intervient, l’autorité rend une décision motivée, qui
-
 mentionne le délai et l’autorité de recours.
-
 Art. 202a Opposition aux projets de construction
 L’opposition aux projets de construction (art. 18a) est régie par application
 analogique des articles 197 à 202.
@@ -2305,16 +2297,22 @@ l’article 59 al. 2.
 d’autres lois, notamment en matière de remembrements de terrains à bâtir.
 3 Elle statue en dernière instance cantonale.
 
+Art. 204
+
+Composition de la Commission
+
+1 La Commission est composée d’un président, d’un vice-président et de
+
+neuf assesseurs, dont l’élection est régie par une loi spéciale.
+
 45
 
 Améliorations foncières – L
 
 917.1
 
-Art. 204 Composition de la Commission
-1 La Commission est composée d’un président, d’un vice-président et de
-neuf assesseurs, dont l’élection est régie par une loi spéciale.
 2 Le secrétaire et son suppléant sont nommés pour cinq ans par le Conseil
+
 d’Etat.
 3 Le président et le vice-président doivent être titulaires d’une licence ou
 d’un master en droit.
@@ -2331,10 +2329,7 @@ de la magistrature, conformément à la législation spéciale.
 
 2
 
-Art. 206
-
-Qualité pour recourir
-
+Art. 206 Qualité pour recourir
 Ont qualité pour recourir les mêmes personnes, autorités et organisations
 que celles qui ont qualité pour faire opposition (art. 198).
 Art. 207
@@ -2346,8 +2341,8 @@ Procédure
 de juridiction administrative.
 2 En règle générale, la Commission ordonne des débats. Elle statue
 nonobstant l’absence des parties à ceux-ci. Il n’y a pas de relief.
-
 Art. 207a Information du public et publicité des jugements
+
 La Commission assure l'information du public et la publicité de ses
 jugements. Les dispositions de la loi sur la justice sont applicables par
 analogie.
@@ -2361,22 +2356,20 @@ Principe
 
 ou d’un recours à la Commission (art. 203) peuvent être attaquées
 conformément au code de procédure et de juridiction administrative.
+2 Sont en particulier susceptibles d’un recours au Tribunal cantonal, dans
+les trente jours suivant l’assemblée, les décisions de l’assemblée
+constitutive et de l’assemblée générale d’un syndicat.
 
 46
 
 Améliorations foncières – L
 
-917.1
-
-2 Sont en particulier susceptibles d’un recours au Tribunal cantonal, dans
-
-les trente jours suivant l’assemblée, les décisions de l’assemblée
-constitutive et de l’assemblée générale d’un syndicat.
 Art. 209
-
 1
 
 ...
+
+917.1
 
 Cas particuliers
 
@@ -2390,12 +2383,8 @@ Art. 210 Décisions des conservateurs du registre foncier
 Les décisions des conservateurs du registre foncier peuvent être attaquées
 auprès de l’Autorité de surveillance du registre foncier, dans la mesure où
 la législation spéciale le prévoit.
-Art. 211
-
-Contestations concernant les droits inscrits au registre foncier
-
+Art. 211 Contestations concernant les droits inscrits au registre foncier
 1 Les contestations relatives à l’existence, à l’étendue ou à la titularité d’un
-
 droit inscrit au registre foncier peuvent faire l’objet d’une réclamation
 auprès de l’organe qui a rendu la décision.
 2 Si aucune entente n’intervient, ce dernier impartit au réclamant un délai
@@ -2415,6 +2404,7 @@ Art. 223
 Droit transitoire
 
 ...
+
 47
 
 Améliorations foncières – L
