@@ -1,82 +1,58 @@
 ---
 jurisdiction: "SG"
 number: "873.13"
-title: "Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über den Prämienansatz der Gebäudeversicherung"
+title: "Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über die Grundprämienansätze der Gebäudeversicherung"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/71373/de"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.13/versions/1545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14130"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 873.13
 
-Beschluss der Verwaltungskommission der
-Gebäudeversicherungsanstalt über den Prämienansatz der
-Gebäudeversicherung
-vom 19. Juni 1996 (Stand 1. Januar 1997)
+Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über die Grundprämienansätze der Gebäudeversicherung
 
-Die Verwaltungskommission der Gebäudeversicherungsanstalt des Kantons
-St.Gallen
+vom 09.09.2013 (Stand 01.01.2014)
+
+Die Verwaltungskommission der Gebäudeversicherungsanstalt des Kantons St.Gallen
+
 erlässt
-in Anwendung von Art. 5 Abs. 2 und Art. 23 Abs. 1 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 19601
-als Beschluss:2
-Ziff. 1
-1
 
-Die Grundprämie je Fr. 1000.– versicherter Wert des Gebäudes beträgt:
-a) 20 Rappen für die erste Klasse;
-b) 25 Rappen für die zweite Klasse;
-c) 50 Rappen für die dritte Klasse.
-Ziff. 2
-1
+in Anwendung von Art. 5 Abs. 2 und Art. 23 Abs. 1 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^1]
 
-Der Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt
-über den Prämienansatz der Gebäudeversicherung vom 28. Oktober 19933 wird
-aufgehoben.
-Ziff. 3
-1
+als Beschluss:[^2]
 
-1
-2
-3
+###### Ziff. 1
 
-Dieser Beschluss wird ab 1. Januar 1997 angewendet.
+<sup>1</sup> Die Grundprämie je Fr. 1000.– versicherter Wert des Gebäudes beträgt:
 
-sGS 873.1.
-Von der Regierung genehmigt am 27. August 1996; in Vollzug ab 1. Januar 1997.
-nGS 28–109 (sGS 873.13).
+- a) 17 Rappen für die erste Klasse;
+- b) 21 Rappen für die zweite Klasse;
+- c) 42 Rappen für die dritte Klasse.
 
-nGS 31–135
+###### Ziff. 2
 
-873.13
+<sup>1</sup> Der Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über den Prämienansatz der Gebäudeversicherung vom 19. Juni 1996[^3] wird aufgehoben.
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+###### Ziff. 3
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Dieser Beschluss wird ab 1. Januar 2014 angewendet.
 
-nGS-Fundstelle
-31–135
+nGS 2014–040
 
-Erlassdatum Vollzugsbeginn
-19.06.1996
-01.01.1997
+# \* Änderungstabelle - Nach Bestimmung
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-19.06.1996
-01.01.1997
-Erlass
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2014–040 | 09.09.2013 | 01.01.2014 |
 
-2
+# \* Änderungstabelle - Nach Erlassdatum
 
-Änderungstyp
-Grunderlass
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 09.09.2013 | 01.01.2014 | Erlass | Grunderlass | 2014–040 |
 
-nGS-Fundstelle
-31–135
+[^1]: sGS 873.1.
+[^2]: Von der Regierung genehmigt am 1. Oktober 2013; in Vollzug ab 1. Januar 2014.
+[^3]: nGS 31–135 (sGS 873.13).
