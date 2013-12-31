@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.325"
 title: "Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/1697/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/1873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1575"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung
 
 (AVB Gebäudewasser)
 
-Vom 27.04.2012 (Stand 01.01.2013)
+Vom 27.04.2012 (Stand 01.01.2014)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 
@@ -172,23 +172,17 @@ beschliesst:
 
 <sup>1</sup> Die Forderungen aus dem Versicherungsvertrag verjähren zwei Jahre nach Eintritt der Tatsache, welche die Leistungspflicht begründet.
 
-###### § 20 Einsprache
+###### § 20 Rechtsstreitigkeiten \*
 
-<sup>1</sup> Gegen Entscheidungen der Gebäudeversicherung kann innert 30 Tagen nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen.
+<sup>1</sup> Bei Rechtsstreitigkeiten steht der zivile Rechtsweg offen. \*
 
-<sup>2</sup> Die Gebäudeversicherung überprüft ihren Entscheid und die Vorbringen in der Einsprache und erlässt einen schriftlich begründeten Entscheid.
+<sup>2</sup> Für das Verfahren sind die Vorschriften der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^2] anwendbar. \*
 
-###### § 21 Beschwerde
-
-<sup>1</sup> Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine Beschwerde beim Spezialverwaltungsgericht eingereicht werden. \*
-
-<sup>2</sup> Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar.
-
-<sup>3</sup> … \*
+###### § 21 \* …
 
 ###### § 22 Ergänzendes Recht
 
-<sup>1</sup> Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen des Bundesgesetzes über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908[^2].
+<sup>1</sup> Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen des Bundesgesetzes über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908[^3].
 
 ###### § 23 Übergangsrecht
 
@@ -221,14 +215,23 @@ Troglia
 | 27.04.2012 | 01.07.2012 | Erlass | Erstfassung | 2012/3-12 |
 | 26.10.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/7-26 |
 | 26.10.2012 | 01.01.2013 | § 21 Abs. 3 | aufgehoben | 2012/7-26 |
+| 16.08.2013 | 01.01.2014 | § 20 | Titel geändert | 2013/6-09 |
+| 16.08.2013 | 01.01.2014 | § 20 Abs. 1 | geändert | 2013/6-09 |
+| 16.08.2013 | 01.01.2014 | § 20 Abs. 2 | geändert | 2013/6-09 |
+| 16.08.2013 | 01.01.2014 | § 21 | aufgehoben | 2013/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.04.2012 | 01.07.2012 | Erstfassung | 2012/3-12 |
+| § 20 | 16.08.2013 | 01.01.2014 | Titel geändert | 2013/6-09 |
+| § 20 Abs. 1 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
+| § 20 Abs. 2 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
+| § 21 | 16.08.2013 | 01.01.2014 | aufgehoben | 2013/6-09 |
 | § 21 Abs. 1 | 26.10.2012 | 01.01.2013 | geändert | 2012/7-26 |
 | § 21 Abs. 3 | 26.10.2012 | 01.01.2013 | aufgehoben | 2012/7-26 |
 
 [^1]: SAR 673.100
-[^2]: SR 221.229.1
+[^2]: SR 272
+[^3]: SR 221.229.1
