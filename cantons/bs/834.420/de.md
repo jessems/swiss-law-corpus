@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/10535/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/10537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,18 +15,18 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der
 Pflegeheime für den Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2013)
+Vom 12. Dezember 1995 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
-1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton
-Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton Basel-Stadt gemäss Anhang.
-2. Die Aufnahme weiterer Pflegeheime auf die Pflegeheimliste erfolgt künftig im Einzelfall durch den Regierungsrat. Schriftliche Gesuche sind dem Gesundheitsdepartement 3) einzureichen. Den Gesuchen sind beizulegen:
+1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime
+für den Kanton Basel-Stadt gemäss Anhang.
+2. Die Aufnahme weiterer Pflegeheime auf die Pflegeheimliste erfolgt künftig im Einzelfall durch den Regierungsrat. Schriftliche Gesuche sind dem Gesundheitsdepartement 3) einzureichen. Den Gesuchen
+sind beizulegen:
 – Ausbildungsunterlagen der fachlich verantwortlichen Personen;
 – Unterlagen, aus denen Art, Zweck und Organisation des Betriebes ersichtlich sind;
 – Pläne und Beschriebe über den Bau und die Ausrüstung der Institution;
 – Stellenpläne und Qualifikationsanforderungen an das Personal;
 – Befugnisse und Zuständigkeiten in ärztlicher, pflegerischer, pharmazeutischer und administrativer Hinsicht;
-– kantonale Bewilligung zur Führung und zum Betrieb eines Alters
--und Pflegeheims gemäss Alters- und Pflegeheimverordnung vom11.
+– kantonale Bewilligung zur Führung und zum Betrieb eines Altersund Pflegeheims gemäss Alters- und Pflegeheimverordnung vom 11.
 Dezember 1990.
 Dieser Beschluss ist samt Anhang zu publizieren und den betroffenen Institutionen zuzustellen. Der Beschluss wird am 1. Januar 1996
 wirksam.
@@ -50,7 +50,7 @@ Anhang
 834.420
 
 Anhang 1
-Liste der Pflegeheime für den Kanton Basel-Stadt 2013
+Liste der Pflegeheime für den Kanton Basel-Stadt 2014
 Heim
 
 Adresse
@@ -63,7 +63,7 @@ Pflegeheim Basel
 Mittlere Strasse 15
 4003 Basel
 
-228
+221
 
 Adullam Stiftung Basel
 Pflegeheim Riehen
@@ -79,6 +79,14 @@ Zürcherstrasse 143
 4052 Basel
 
 83
+
+Bethesda Gellert
+Alterszentrum
+
+Gellertstrasse 138
+4055 Basel
+
+134
 
 Blindenheim Basel
 Pflegeabteilung
@@ -97,28 +105,20 @@ Bruderholzweg 21
 58
 
 Bürgerspital Basel
+Alterszentrum Burgfelderhof
+
+Im Burgfelderhof 30
+4056 Basel
+
+113
+
+Bürgerspital Basel
 Pflegewohnheim Falkenstein
 
 Falkensteinerstrasse 30
 4053 Basel
 
 86
-
-Bürgerspital Basel
-Pflegewohnheim Lindenhof
-
-Socinstrasse 30
-4051 Basel
-
-33
-
-Bürgerspital Basel
-Pflegewohnheim Sonnenrain
-
-Socinstrasse 55
-4051 Basel
-
-50
 
 Bürgerspital Basel
 Alterszentrum Weiherweg
@@ -169,16 +169,15 @@ Nonnenweg 3
 46
 
 CasaVita
-Wettstein
 
 Fischerweg 2
-4058 Basel
 
 43
 
 1
 
-Anhang in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 1. 1. 2013).
+Anhang in der Fassung des RRB vom 28. Januar 2014 (wirksam seit 1. 1.
+2014, publiziert 1. 2. 2014).
 1
 
 834.420
@@ -189,7 +188,9 @@ Heim
 
 Adresse
 
-Plätze
+Wettstein
+
+4058 Basel
 
 Dandelion
 Pflegezentrum
@@ -212,7 +213,7 @@ St. Chrischona
 Chrischonarain 135
 4126 Bettingen
 
-32
+36
 
 Felix Platter-Spital
 Passerelle
@@ -227,7 +228,7 @@ Generationenhaus Neubad
 Holeestrasse 119
 4054 Basel
 
-80
+86
 
 APH Gundeldingen
 
@@ -256,7 +257,7 @@ APH Haus zum Wendelin
 Inzlingerstrasse 50
 4125 Riehen
 
-68
+84
 
 Hildegard Hospiz
 
@@ -271,7 +272,7 @@ Alterspflegeheim
 Hirzbrunnenstrasse 50
 4058 Basel
 
-49
+31
 
 APH Holbeinhof
 
@@ -299,7 +300,7 @@ Ländliheim
 St Alban-Vorstadt 85
 4052 Basel
 
-40
+42
 
 APH Marienhaus
 
@@ -310,7 +311,6 @@ Horburgstrasse 54
 
 APH Marienhaus
 PWG 3 Markgräflerstrasse
-47/49
 
 34
 c/o Marienhaus, Horburgstrasse 54, 4057 Basel
@@ -323,11 +323,13 @@ c/o Marienhaus, Horburgstrasse 54, 4057 Basel
 PWG: Pflegewohngruppe
 PWG: Pflegewohngruppe
 
+Plätze
+
 Pflegeheimliste: RRB
 
-Anhang
-
 Heim
+
+Anhang
 
 Adresse
 
@@ -352,7 +354,7 @@ Senevita Gellertblick
 St. Jakobs-Strasse 197
 4052 Basel
 
-56 4
+65
 
 APH St. Christophorus
 
@@ -362,7 +364,7 @@ Dorfstrasse 38
 57
 
 APH St. Christophorus
-PGA 5
+PGA 4
 
 Dorfstrasse 26
 4057 Basel
@@ -392,7 +394,7 @@ Sternengasse 27
 58
 
 Sternenhof
-PWG 6 Hirschgässlein
+PWG 5 Hirschgässlein
 
 c/o Sternenhof
 4051 Basel
@@ -400,7 +402,7 @@ c/o Sternenhof
 15
 
 Sternenhof
-PWG 7 Laufenstrasse
+PWG 6 Laufenstrasse
 
 Laufenstrasse 46
 4053 Basel
@@ -408,7 +410,7 @@ Laufenstrasse 46
 24
 
 Sternenhof
-PWG 8 Vogesenstrasse
+PWG 7 Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
@@ -416,7 +418,7 @@ Vogesenstrasse 111
 30
 
 Sternenhof
-PWG 9 Riehen-Dorf
+PWG 8 Riehen-Dorf
 
 Bahnhofstrasse 23
 4125 Riehen
@@ -442,46 +444,37 @@ Hammerstrasse 88
 
 68
 
-Alterszentrum Wesley-Haus
-PWG 10
-
-Drahtzugstrasse 51
-4057 Basel
-
-10
-
 834.420
 
-4
+47/49
 
-Eröffnung im Laufe des Jahres 2013.
-PGA: Psychogeriatrische Abteilung
-PWG: Pflegewohngruppe
-7
-PWG: Pflegewohngruppe
-8
-PWG: Pflegewohngruppe
-9
-PWG: Pflegewohngruppe
-10
-PWG: Pflegewohngruppe
+4
 5
 6
+7
+8
 
+PGA: Psychogeriatrische Abteilung
+PWG: Pflegewohngruppe
+PWG: Pflegewohngruppe
+PWG: Pflegewohngruppe
+PWG: Pflegewohngruppe
 3
 
 834.420
 
 Spitäler / Sanitätsdienst
 
-Heim
+Alterszentrum Wesley-Haus
+PWG 9
 
-Adresse
+Drahtzugstrasse 51
+4057 Basel
 
-Plätze
+10
 
 Alterszentrum Wesley-Haus
-PWG 11 Bethesda
+PWG 10 Bethesda
 
 Gellerstrasse 144
 4020 Basel
@@ -498,21 +491,15 @@ Wiesendamm 20
 Betagtenzentrum zum Wasser- Giornicostrasse 144
 turm
 4059 Basel
-Jahr 2013: Total
+Jahr 2014: Total
 
-11
+9
+10
 
 4
 
 PWG: Pflegewohngruppe
+PWG: Pflegewohngruppe
 
 54
-2’907
-
-Pflegeheimliste: RRB
-
-Anhang
-
-834.420
-
-5
+3’083
