@@ -1,443 +1,514 @@
 ---
 jurisdiction: "UR"
 number: "50.1111"
-title: "STRASSENBAUGESETZ des Kantons Uri"
+title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89416/de"
+version: "2014-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.1111/versions/876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18055"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.1111
-STRASSENBAUGESETZ
-des Kantons Uri
-(vom 2. Mai 19711; Stand am 1. Januar 2008)
+
+Strassengesetz
+
+(StrG)
+
+Vom 22.09.2013 (Stand 01.01.2014)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 35 der Kantonsverfassung2,
+
+gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-I.
 
-Allgemeines
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck des Gesetzes
+<sup>1</sup> Dieses Gesetz bezweckt, öffentliche Strassen verkehrsgerecht, verkehrssicher, umweltschonend und wirtschaftlich zu planen, zu bauen, zu unterhalten und zu betreiben.
 
-1 Dieses Gesetz regelt die Aufgabenteilung im Gebiete des Baues, des Aus-
+###### Artikel 2 Geltungsbereich
 
-baues, der Korrektion, des Unterhaltes und des Betriebes von öffentlichen
-Strassen und Wegen zwischen dem Kanton, den Gemeinden und den Korporationen sowie andern Trägern von strassen- und wegebaulichen Massnahmen öffentlicher Natur.
-2 Es regelt weiter die öffentlichrechtlichen Verhältnisse an den Kantonsstrassen sowie deren Erstellung und Beaufsichtigung unter Vorbehalt der
-weiteren darüber hinaus bestehenden Bestimmungen.
-Artikel 1a3
+<sup>1</sup> Dieses Gesetz gilt für die Planung, den Bau, den Unterhalt, den Betrieb, die Benützung und die Finanzierung der öffentlichen Strassen. Es gilt nicht für blosse Fusswege, Wanderwege und dergleichen.
 
-Vorbehaltenes Recht
+<sup>2</sup> Für private Strassen gilt es, soweit sich dies aus seinem Wortlaut oder Sinn ergibt.
 
-Die Bestimmungen des Fuss- und Wanderweggesetzes4 bleiben vorbehalten.
-Artikel 2
+<sup>3</sup> Besondere Vorschriften des Bundesrechts oder des kantonalen Rechts bleiben vorbehalten.
 
-Begriff der Strasse
+###### Artikel 3 Öffentliche und private Strassen
 
-1 Als Strassen und Wege im Sinne dieses Gesetzes gelten alle dem Ver-
+<sup>1</sup> Eine Strasse ist öffentlich, wenn sie dem Gemeingebrauch gewidmet ist.
 
-kehr mit nicht schienengebundenen Motorfahrzeugen und Fuhrwerken
-sowie dem Fahrrad- und Fussgängerverkehr dienenden Verkehrseinrichtungen einschliesslich der Wege für den Viehtrieb.
-2 Unter den Begriff der Strasse fallen dabei ausser den Belags-, Unterbauund Böschungsteilen sowie den Brücken, Galerien und andern Kunstbauten
-auch Unterführungen, allfällige Trottoirs, Gehwege usw.
-___________
-1
+<sup>2</sup> Die übrigen Strassen gelten als private Strassen.
 
-AB vom 18. März 1971
-RB 1.1101
-3
-Eingefügt durch VA vom 27. September 1998, in Kraft gesetzt auf den 1. Mai 1999
-(AB vom 21. August 1998).
-4
-RB 50.1161
-2
+###### Artikel 4 Begriff der Strasse
 
-1
+<sup>1</sup> Zur öffentlichen Strasse gehören alle Bauten und Anlagen, die zu ihrer Funktion aus technischen, betrieblichen oder gestalterischen Gründen notwendig sind.
 
-50.1111
-3 Nicht zur Strasse gehören die in den Strassenkörpern eingebauten, an-
+<sup>2</sup> Dazu gehören namentlich die Verkehrsflächen, Signale und Markierungen, Entwässerungsanlagen, Gehwege und Trottoirs, die Beleuchtung, Anlagen für den Immissionsschutz, Ausweichs- und Haltebuchten sowie Personenunterstände für den öffentlichen Verkehr, Busspuren, Radwege, Neben- und Unterhaltsanlagen, trennende Grünstreifen und Bepflanzungen.
 
-dern Einrichtungen dienenden Leitungen (Kanalisation, Telefon usw.), ausser sie gehören zum Betrieb der Strasse.
-Artikel 3
+###### Artikel 5 Widmung einer Strasse: Grundsatz
 
-Widmung
+<sup>1</sup> Mit der Widmung wird eine Strasse dem Gemeingebrauch geöffnet.
 
-Öffentlich im Sinne dieses Gesetzes sind Strassen und Wege nur dann,
-wenn sie von der zuständigen Behörde dem öffentlichen Verkehr gewidmet
-sind. Verkehrseinrichtungen, die sich erst im Bau oder in der Projektierung
-befinden, unterstehen diesem Gesetz sinngemäss, wenn sie dazu bestimmt
-sind, dem öffentlichen Verkehr gewidmet zu werden.
-Artikel 4
+<sup>2</sup> Die Widmung erfolgt ausdrücklich oder formlos. Sie bezeichnet die Zweckbestimmung der öffentlichen Strasse, wenn sich diese nicht ohne Weiteres aus den tatsächlichen Verhältnissen ergibt.
 
-Sicherheit
+<sup>3</sup> Für Kantons-, Gemeinde- und Korporationsstrassen gilt die gesetzliche Vermutung, dass sie mit der Übergabe an den Verkehr dem Gemeingebrauch gewidmet sind.
 
-1 Alle Strassen sind nach dem jeweiligen Stand der Technik so anzulegen,
+###### Artikel 6 Widmung einer Strasse: Verfahren
 
-zu unterhalten und zu betreiben, dass sie im Rahmen der Klasseneinteilung
-bzw. der Zweckbestimmung der betreffenden Verkehrseinrichtung eine sichere Abwicklung des Verkehrs gewährleisten, dem sie zu dienen bestimmt
-sind.
-2 Auf künstlich hergestellte Wege findet dieser Grundsatz soweit möglich
-sinngemässe Anwendung.
-Artikel 5
+<sup>1</sup> Beabsichtigt die zuständige Behörde, eine Strasse ausdrücklich dem Gemeingebrauch zu widmen, hat sie diese Absicht im Amtsblatt zu veröffentlichen mit dem Hinweis, dass alle Personen, die dadurch besonders betroffen sind, dagegen innert 30 Tagen seit der Veröffentlichung Einsprache erheben können. Nach Ablauf der Frist entscheidet die zuständige Behörde über die Widmung und die Einsprachen.
 
-Andere öffentliche Interessen
+<sup>2</sup> Gehört die zu widmende Strasse einem anderen Gemeinwesen oder einer Privatperson, hat die Behörde, die die Strasse dem Gemeingebrauch widmen will, vorgängig die notwendigen dinglichen Rechte zu erwerben oder allenfalls zu enteignen.
 
-1 Sowohl beim Bau, Ausbau und bei der Korrektion, als auch beim Unterhalt
+<sup>3</sup> Der rechtskräftige Entscheid über die Widmung ist von der zuständigen Behörde im Amtsblatt zu veröffentlichen.
 
-und Betrieb von Strassen und Wegen ist den volkswirtschaftlichen Interessen, den Anforderungen der Wasserbaupolizei, des Gewässerschutzes, des
-Natur- und Heimatschutzes sowie ähnlicher Schutzgesetzgebungen Rechnung zu tragen.
-2 Die Gesetzgebung über den Strassenverkehr bleibt vorbehalten.
-II. Zuweisung der Strassenbauaufgaben
-a) Kantonale Strassen
-Artikel 65
+<sup>4</sup> Ausnahmsweise kann die zuständige Behörde eine Strasse formlos öffentlich erklären, indem sie die Strasse ohne Weiteres dem Verkehr übergibt. Dieses Verfahren ist unzulässig, wenn Interessen Dritter dadurch beeinträchtigt werden könnten. Artikel 5 Absatz 3 bleibt vorbehalten.
 
-Begriff und Klassierung
+<sup>5</sup> Auf die Änderung und die Aufhebung der Widmung ist dieses Verfahren sinngemäss anzuwenden.
 
-1 Der
-Kanton baut, korrektioniert, unterhält und betreibt die
-Kantonsstrassen. Dem Kantonstrassennetz sind die schweizerischen
-Durchgangsstrassen, die schweizerischen Hauptstrassen und die
-Strassen mit zwischenörtlichen Verbindungsfunktionen zuzuordnen.
+###### Artikel 7 Widmung einer Strasse: Zuständige Behörde
 
-___________
-5
+<sup>1</sup> Zuständig zur Widmung ist:
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
+- a) bei Kantonsstrassen der Regierungsrat
+- b) bei Gemeindestrassen der Gemeinderat
+- c) bei Korporationsstrassen der Engere Rat, sofern das Recht der Korporation nichts anderes bestimmt
+- d) bei den übrigen Strassen der Gemeinderat am Ort der gelegenen Sache
 
-2
+###### Artikel 8 Verkehrsplan
 
-50.1111
-2 Als Strasse im Sinne von Absatz 1 gilt eine Verkehrseinrichtung nur, wenn
+<sup>1</sup> Der Regierungsrat erarbeitet einen kantonalen Verkehrsplan. Dieser ist abgestimmt auf die geplante Raumentwicklung und enthält Strategien und Konzepte für alle strassengebundenen Verkehrsarten.
 
-sie dem öffentlichen Verkehr uneingeschränkt offen steht. Erfüllen mehrere
-Strassen diese Voraussetzungen, gilt nur die hauptsächlichste als Kantonsstrasse im Sinne von Absatz 1.
-Artikel 7
-
-Zuständigkeit
-
-1 Die Einreihung einer Strasse in die Klassen gemäss Artikel 6 lit. b und c
-
-bzw. die Streichung aus diesen Klassen geschieht durch Landratsbeschluss.
-2 Die Erteilung von Krediten für strassenbauliche Massnahmen an bestehenden Strassen, welche über die Zweckerhaltung der betreffenden Strasse
-hinausgehen, unterliegt der Ordnung über die Finanzkompetenzen.
-3 Verfügungen über Unterhalt und Betrieb trifft der Regierungsrat endgültig.6
-Artikel 7a7
+<sup>2</sup> Der Verkehrsplan enthält insbesondere Aussagen über:
 
-Zusammenarbeit mit dem Bund und anderen Kantonen
+- a) den individuellen Motorfahrzeugverkehr
+- b) den strassengebundenen öffentlichen Verkehr
+- c) den Langsamverkehr
 
-1 Der
+<sup>3</sup> Der Verkehrsplan ist behördenverbindlich, sobald der Landrat ihn zusammen mit dem Richtplan genehmigt hat. Die Gemeinden haben insbesondere ihre Verkehrsplanung darauf abzustimmen.
 
-Kanton kann im Strassenbereich Aufträge zugunsten des Bundes,
-anderer Kantone oder Dritter erfüllen, soweit sich das mit seinen Hauptaufgaben verträgt.
-2 Zu diesem Zweck kann der Regierungsrat:
-a) mit dem Bund, anderen Kantonen oder Dritten Verträge abschliessen,
-oder
-b) mit anderen Kantonen oder Dritten Trägerschaften gründen oder solchen
-beitreten.
-3 Verträge mit dem Bund sowie solche über die Gründung von Trägerschaften oder den Beitritt zu Trägerschaften sind vom Landrat zu genehmigen. Die damit verbundenen Ausgaben gelten mit der Genehmigung durch
-den Landrat als beschlossen.
-Artikel 7b8
+<sup>4</sup> Der Regierungsrat gibt der Bevölkerung, den Gemeinden und den Korporationen die Möglichkeit, bei der Erarbeitung des Verkehrsplans in geeigneter Weise mitzuwirken.
 
-Besondere Organisationseinheiten
+# 2 Strasseneinteilung
 
-1 Der Regierungsrat kann mit einem Reglement einzelne Verwaltungsstellen
+###### Artikel 9 Strassenkategorien
 
-oder besondere Organisationseinheiten schaffen, um Aufgaben des
-Bundes, anderer Kantone oder Dritter im Strassenbereich zweckmässig zu
-erfüllen.
-2 Er kann diesen Verwaltungsstellen oder Organisationseinheiten ganze
-oder teilweise Selbstständigkeit in rechtlicher und administrativer Hinsicht
-sowie bezüglich der Rechnungsführung einräumen.
-___________
-6
+<sup>1</sup> Die öffentlichen Strassen werden eingeteilt in:
 
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 16. April 1992).
-7
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-8
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
+- a) Nationalstrassen
+- b) Kantonsstrassen
+- c) Gemeindestrassen
+- d) Korporationsstrassen
+- e) übrige Strassen im Gemeingebrauch
 
-3
+###### Artikel 10 Nationalstrassen
 
-50.1111
-b) Gemeindestrassen und -wege
-Artikel 8
+<sup>1</sup> Die Nationalstrassen sind die wichtigsten Strassenverbindungen von gesamtschweizerischer Bedeutung. Sie werden vom Bund festgelegt und unterstehen dem Nationalstrassenrecht.
 
-Grundsatz
+###### Artikel 11 Kantonsstrassen: Begriff
 
-Die Einwohnergemeinde baut, korrektioniert, unterhält und betreibt alle
-Strassen und Wege innerhalb der Gemeindegrenzen, soweit diese Aufgaben nicht ausdrücklich dem Kanton oder den Korporationen zugewiesen
-sind, oder nach bestehendem Rechtsverhältnis oder nach anderweitiger
-Rechtsvorschrift dem Bunde, einer andern öffentlichen Körperschaft, einer
-Anstalt oder einem Privaten zustehen.
-Artikel 99
+<sup>1</sup> Die Kantonsstrassen bilden zusammen mit den Nationalstrassen das übergeordnete Strassennetz. Sie dienen dem überregionalen Verkehr und sind die Hauptverbindungen unter den Einwohnergemeinden.
 
-Fusswege
+###### Artikel 12 Kantonsstrassen: Anspruch
 
-Die Einwohnergemeinde sorgt unter Beizug der Korporationen, der Bürger-,
-Kirch- und Korporationsbürgergemeinden für Fusswegverbindungen zu den
-Nachbargemeinden und unter den verschiedenen Gemeindeteilen.
-Artikel 10
+<sup>1</sup> Jede Einwohnergemeinde hat Anspruch auf eine kantonale Verbindung mit dem übergeordneten Strassennetz.
 
-Koordination
+<sup>2</sup> Die Verbindung besteht grundsätzlich in einer für Motorfahrzeuge und Fahrräder befahrbaren Strasse.
 
-Die Gemeinden stimmen ihre Strassen- und Wegsysteme nach Artikel 8 und
-9 aufeinander ab. Bei Nichteinigung über die Gestaltung eines Strassenbzw. Wegzusammenschlusses über die Gemeindegrenze oder entlang
-einer solchen entscheidet der Regierungsrat.
-Artikel 11
+<sup>3</sup> Für bestehende Anschlüsse bleibt der Besitzstand gewahrt. Vorbehalten bleiben besondere Vereinbarungen.
 
-Grundsatz
+###### Artikel 13 Kantonsstrassen: Hoheit und Eigentum
 
-Die Korporationen können land- und forstwirtschaftliche Erschliessungsstrassen und -wege sowie Viehwege bauen, ausbauen, korrektionieren, unterhalten und betreiben, auch wenn sie nicht auf Korporationsgebiet verlaufen. Artikel 24 ist sinngemäss anwendbar.
-III. Rechtsverhältnis der Strasse
-Artikel 12
+<sup>1</sup> Der Kanton hat die Hoheit über die Kantonsstrassen.
 
-Strassen- und Weghoheit
+<sup>2</sup> Diese sollen im Eigentum des Kantons sein.
 
-1 Der Kanton übt die Strassenhoheit aus über alle von ihm nach Artikel 6
+###### Artikel 14 Kantonsstrassen: Zuordnung
 
-gebauten, korrektionierten, unterhaltenen oder betriebenen Strassen, soweit
-das Bundesrecht oder die Verträge nach Artikel 7a nichts anderes
-bestimmt.10
-2 In gleicher Weise steht die Strassen- und Weghoheit den Einwohnergemeinden bzw. den Korporationen zu für jene Strassen und Wege, die nach
-Artikel 8 und 9 in ihren Aufgabenbereich fallen.
-___________
-9
+<sup>1</sup> Im Rahmen dieses Gesetzes legt der Landrat die Kantonsstrassen fest.
 
-Fassung gemäss VA vom 27. September 1998, in Kraft gesetzt auf den 1. Mai 1999
-(AB vom 21. August 1998).
-10
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
+<sup>2</sup> Der Landrat teilt die Kantonsstrassen entsprechend ihrer Zweckbestimmung und Verkehrsbedeutung in verschiedene Klassen ein.
 
-4
+###### Artikel 15 Gemeindestrassen: Begriff
 
-50.1111
-3 Die Strassen- und Weghoheit aller nicht bereits von Absatz 1 und 2 erfass-
+<sup>1</sup> Gemeindestrassen dienen vorwiegend dem Verkehr innerhalb der Gemeinde als Groberschliessung des gemeindlichen Siedlungsgebiets.
 
-ten Verkehrseinrichtungen ist Sache der Einwohnergemeinde.
+###### Artikel 16 Gemeindestrassen: Hoheit und Eigentum
 
-4 Die Strassen- und Weghoheit schliesst die Befugnis zum Erlass von Ver-
+<sup>1</sup> Die Einwohnergemeinde hat die Hoheit über die Gemeindestrassen.
 
-kehrsbeschränkungen nach der Gesetzgebung über den Strassenverkehr
-und zur Handhabung der Strassenbaupolizei in sich. Vorbehalten bleibt die
-Gesetzgebung über die Handhabung der Verkehrs- und Baupolizei.
-Artikel 13
+<sup>2</sup> Diese sollen im Eigentum der betreffenden Einwohnergemeinde sein.
 
-Baupolizei
+###### Artikel 17 Gemeindestrassen: Zuordnung
 
-Die Baupolizei an den Strassen richtet sich nach dem kantonalen Baugesetz.
-Artikel 14
+<sup>1</sup> Jede Einwohnergemeinde erstellt für ihr Gebiet einen Plan, der sämtliche Gemeindestrassen auflistet. Grundlage hiefür sind der kantonale und der gemeindliche Verkehrsplan. Personen und öffentlich-rechtliche Körperschaften, die dadurch besonders betroffen sind, sind vorher anzuhören.
 
-Eigentum an der Strasse
+<sup>2</sup> Die Strassen sind in ihrer Zweckbestimmung und Ausgestaltung darzustellen.
 
-1 Kanton,
+<sup>3</sup> Der Plan bedarf, um gültig zu sein, der Genehmigung durch den Regierungsrat. Dieser prüft, ob der Plan mit dem Gesetz und den Verkehrsplänen übereinstimmt und ob er den Geboten der Wirtschaftlichkeit und Zweckmässigkeit entspricht. Der Regierungsrat kann die Genehmigung mit Auflagen und Bedingungen verbinden.
 
-Einwohnergemeinden und Korporationen sollen die Eigentumsverhältnisse an den ihnen obliegenden Strassen so regeln, dass der Träger
-der Strassenhoheit identisch ist mit dem Inhaber des Eigentums.
-2 Bei Wegen ist nach Möglichkeit die gleiche Regelung zu treffen.
-IV. Bau und Korrektion von Kantonsstrassen
-Artikel 15
+<sup>4</sup> Der rechtskräftige Plan und seine Änderungen sind im Amtsblatt zu veröffentlichen.
 
-Planverfahren
+<sup>5</sup> Der Regierungsrat erlässt Richtlinien über den Inhalt und die Gestaltung des Plans.
 
-Das Planverfahren richtet sich nach Artikel 16 ff. des kantonalen Enteignungsgesetzes.
-Artikel 16
+###### Artikel 18 Korporationsstrassen
 
-Landerwerb öffentlicher Grund
+<sup>1</sup> Korporationsstrassen sind land- und forstwirtschaftliche Erschliessungsstrassen und Viehwege der Korporationen, auch wenn sie nicht auf Korporationsgebiet verlaufen.
 
-1 Die
+<sup>2</sup> Korporationsstrassen unterstehen dem Recht der Korporationen, soweit dieses Gesetz keine ausdrückliche Regelung enthält.
 
-Abtretung von Grundeigentum im Zusammenhang mit dem Ausbau
-oder der Korrektion von Strassen im Sinne von Artikel 6 Absatz 1 lit. b und c
-sowie Artikel 11 erfolgt zwischen Kanton und Korporationen oder zwischen
-Kanton und Einwohnergemeinde in der Regel unentgeltlich. Der Heimfall
-des Eigentums kann vom Geber verlangt werden, wenn der Grund und Boden kein Strassengebiet mehr darstellt.
-2 Für Strassen im Sinne von Absatz 1 hievor stellen sich Kanton und Korporationen das in der Natur auf ihrem Grund und Boden frei vorkommende
-Strassenbaumaterial entschädigungslos zur Verfügung.
-Artikel 17
+<sup>3</sup> Die Korporation hat die Hoheit über die Korporationsstrassen, sofern deren Recht nichts anderes bestimmt.
 
-Landumlegung und -zuweisung usw.
+<sup>4</sup> Die Korporationen erstellen einen Plan, der sämtliche Korporationsstrassen auflistet. Dieser ist zu veröffentlichen.
 
-1 Zur
+###### Artikel 19 Übrige Strassen im Gemeingebrauch
 
-Vermeidung von Ausdehnungsbegehren und zur Verhinderung der
-Landzerstückelung kann der Regierungsrat Landumlegungen, Landzuweisungen und Grenzregulierungen verfügen.
-2 Insbesondere kann er das bei Korrektionen und Verlegung von Strassen
-verlassene Strassen- bzw. Wegareal den anstossenden Grundeigentümern
-oder gegebenenfalls dem am Weiterbestand der alten Strasse interessierten
-5
+<sup>1</sup> Zu den übrigen öffentlichen Strassen gehören alle Strassen, die dem Gemeingebrauch gewidmet sind und zu keiner anderen Strassenkategorie gehören.
 
-50.1111
-sonstigen Träger von Strassen- bzw. Wegbauaufgaben zu Eigentum zuweisen.
-3 Die enteignungsrechtlichen Befugnisse des Betroffenen bleiben vorbehalten.
-V. Betrieb und Benützung von Strassen und Wegen
-a) Kantonsstrassen
-Artikel 18
+<sup>2</sup> Die Eigentümerin oder der Eigentümer derartiger Strassen hat die Hoheit über diese Strasse.
 
-Besondere Beanspruchung
+<sup>3</sup> Ist eine Strasse oder ein Strassenabschnitt nicht als selbstständiges Grundstück ausgeschieden, sondern verläuft über mehrere Grundstücke, haben die beteiligten Grundeigentümer die gemeinsame Hoheit.
 
-1 Jede über den gewöhnlichen Gemeingebrauch hinausgehende Beanspru-
+###### Artikel 20 Streitigkeiten
 
-chung von Kantonsstrassen bedarf einer Bewilligung der Baudirektion. Dies
-bezieht sich auch auf die Inanspruchnahme des Luftraumes über der Strasse.
-2 Für die Bewilligung ist eine nach Art und Ausmass abgestufte Gebühr zu
-entrichten. Durch die Sonderbeanspruchung verursachte Mehrkosten des
-Strassenbetriebes (z.B. Verkehrsumleitungsmassnahmen usw.) sind dem
-Gesuchsteller zusätzlich aufzuerlegen.
-Artikel 19
+<sup>1</sup> Streitigkeiten über die Zuordnung einer Strasse entscheidet der Regierungsrat. Sein Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-Wiederherstellung
+###### Artikel 21 Abtretung von Strassen unter Gemeinwesen
 
-1 Wenn durch besondere Beanspruchung oder in anderer Weise Wiederin-
+<sup>1</sup> Wenn ein Gemeinwesen einem anderen, gestützt auf dieses Kapitel, eine Strasse abtritt, muss diese in gutem, der aktuellen Funktion der Strasse angepasstem Zustand oder mit entsprechender Entschädigung übergeben werden.
 
-standsetzungsarbeiten einschliesslich allfälliger besonderer Reinigungsund Räumungsarbeiten notwendig werden, gehen diese zu Lasten des Bewilligungsinhabers bzw. des Verursachers.
-2 Die zuständige kantonale Instanz entscheidet, ob der Kostenpflichtige die
-Arbeiten selbst ausführen kann, oder ob sie auf seine Kosten durch jemand
-anders auszuführen sind.
-b) Übrige Strassen und Wege
-Artikel 20
+<sup>2</sup> Ausnahmsweise kann eine zusätzliche Pauschalentschädigung vereinbart werden, um überdurchschnittliche Unterhaltsaufwendungen des übernehmenden Gemeinwesens abzugelten.
 
-Besondere Beanspruchung / Wiederherstellung
+# 3 Zuständigkeit
 
-Die Vorschriften über die besondere Beanspruchung und Wiederherstellung
-(Artikel 18 und 19) gelten sinngemäss auch für die übrigen Strassen und
-Wege.
+###### Artikel 22 Bezeichnung und Inhalt
 
-6
+<sup>1</sup> Zuständig für eine öffentliche Strasse ist, wem die Hoheit über diese Strasse zusteht. Insbesondere ist dieses Gemeinwesen oder diese Person verantwortlich für die Planung, den Bau und Ausbau, den Unterhalt, den Betrieb und die Benützung dieser Strasse. Der Regierungsrat kann in ausgewiesenen Härtefällen mit den betroffenen Einwohnergemeinden für den Winterdienst abweichende Vereinbarungen treffen.
 
-50.1111
-VI. Finanzordnung
-a) Finanzierung der Kantonsstrassen
-Artikel 2111
+<sup>2</sup> Im Rahmen der Strassenhoheit und soweit dieses Gesetz nichts anderes bestimmt, handelt:
 
-Kantonsstrassen
+- a) der Regierungsrat bei Kantonsstrassen
+- b) der Gemeinderat bei Gemeindestrassen, soweit die Gemeindesatzung nichts anderes bestimmt
+- c) der Engere Rat bei Korporationsstrassen, soweit das Recht der Korporation nichts anderes bestimmt
+- d) die jeweilige Strasseneigentümerin oder der jeweilige Strasseneigentümer bei den übrigen Strassen
 
-Der Kanton baut, unterhält und betreibt die Kantonsstrassen.
-Artikel 2212
-Artikel 23
+<sup>3</sup> Der Regierungsrat und der Gemeinderat können ihre Befugnisse nach dieser Bestimmung im Einzelfall oder im Allgemeinen delegieren.
 
-Kantonsstrassenperimeter
+<sup>4</sup> Vorbehalten bleibt die besondere Zuständigkeit, die dieses Gesetz und der Anhang bei Einmündungen und Kreuzungen vorsehen. Vorbehalten bleiben auch die besonderen Vorschriften anderer Erlasse, namentlich des Strassenverkehrsrechts und der Baupolizei.
 
-Der Landrat kann in einer besondern, referendumspflichtigen Verordnung
-vorsehen, dass der Kanton aus Anlass des Baues oder des Ausbaues einer
-Kantonsstrasse Perimeterbeiträge von jenen Anliegern erhebt, deren Grund
-und Boden aus dem Bau bzw. Ausbau besondere Vorteile zieht. Öffentlicher
-Grund ist hiervon ausgenommen.
-b) Gemeindestrassen
-Artikel 2413
-Artikel 25
+###### Artikel 23 Radwege: Planung
 
-Perimeter
+<sup>1</sup> Die zuständige Direktion[^1] erstellt einen Plan über die bestehenden und vorgesehenen Radwege im Kanton.
 
-Der Landrat kann in der Verordnung über den Perimeter die Gemeinden
-und Korporationen ermächtigen, für ihre Strassen Perimeterbeiträge zu
-erheben.
-c) Mittelbeschaffung
-Artikel 26
+<sup>2</sup> Die Planung hat im Einverständnis mit den Gemeinden zu erfolgen.
 
-Fahrzeugabgaben
+###### Artikel 24 Radwege: Bau und Unterhalt
 
-Der Kanton erhebt auf den Fahrzeugen, welche zur Teilnahme am Strassenverkehr bestimmt sind, Steuern und Gebühren nach besonderer landrätlicher Verordnung.
+<sup>1</sup> Für Radwege, die Bestandteil einer Strasse sind, richtet sich die Zuständigkeit für den Bau und den Unterhalt nach den Vorschriften für die betreffende Strasse.
 
-___________
-11
+<sup>2</sup> Für den Bau und den Unterhalt eigenständiger Radwege sind zuständig:
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-12
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-13
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
+- a) der Kanton, wenn es sich um eine Ortsverbindung handelt
+- b) die Gemeinden in den übrigen Fällen
 
-7
+<sup>3</sup> Das Verfahren richtet sich nach Artikel 30 f.
 
-50.1111
-Artikel 27
+# 4 Strassenbau
 
-Parkiergebühren
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-Für die Beanspruchung von öffentlichem Grund und Boden bzw. vom Gemeinwesen zur Verfügung gestellten Grund für das Abstellen von Fahrzeugen können Gebühren erhoben werden. Der Kanton kann die Befugnis zur
-Erhebung dieser Gebühr für Kantonsstrassen und -plätze der Gemeinde abtreten.
-VII.
+###### Artikel 25 Begriffe
 
-Schluss- und Übergangsbestimmungen
+<sup>1</sup> Als Strassenbau gelten der Neubau sowie der wesentliche Ausbau und die wesentliche Änderung von öffentlichen Strassen.
 
-Artikel 2814
+<sup>2</sup> Der Strassenbau umfasst die Planung und die Ausführung.
 
-Rechtsmittel
+###### Artikel 26 Grundsätze
 
-1 Das Rechtsmittelverfahren richtet sich nach der Verordnung über die Ver-
+<sup>1</sup> Öffentliche Strassen sind verkehrssicher, raumplanungsgerecht sowie umwelt-, ortsbild- und landschaftsschonend zu bauen.
 
-waltungsrechtspflege15.
+<sup>2</sup> In diesem Rahmen richtet sich der Strassenbau nach:
 
-Artikel 29
+- a) seiner Zweckbestimmung
+- b) dem Interesse des öffentlichen Verkehrs
+- c) dem Schutz der schwächeren Verkehrsteilnehmerinnen und Verkehrsteilnehmer
+- d) dem Verkehrsaufkommen
+- e) der Wirtschaftlichkeit
+- f) dem jeweiligen Stand der Technik
 
-Kompetenzstreitigkeiten
+###### Artikel 27 Strassenbauprogramm
 
-Bei Streitigkeiten über die Zuständigkeit zur Übernahme einer Strassenbzw. Wegaufgabe entscheiden
-1. zwischen Gemeinden bzw. zwischen Korporationen bzw. zwischen Gemeinden einerseits und Korporationen anderseits: der Regierungsrat;16
-2. zwischen Gemeinden bzw. Korporationen einerseits und dem Kanton anderseits: der Landrat.
-Artikel 30
+<sup>1</sup> Der Regierungsrat beschliesst ein Strassenbauprogramm für die Kantonsstrassen.
 
-Vollzugsvorschriften
+<sup>2</sup> Das Strassenbauprogramm bezeichnet alle Strassenbauvorhaben, die in der Programmperiode ausgeführt oder fortgesetzt werden sollen. Es nennt die mutmasslichen Kosten dieser Bauvorhaben.
 
-Der Landrat erlässt die näheren Vorschriften.
-Artikel 31
+<sup>3</sup> Im Rahmen der verfassungsmässigen Kompetenzordnung beschliesst das Volk oder der Landrat die mit dem Strassenbauprogramm verbundenen Ausgaben.
 
-Aufhebung alten Rechts
+###### Artikel 28 Einmündungen und Kreuzungen
 
-1 Die folgenden Erlasse sind mit dem Inkrafttreten dieses Gesetzes aufge-
+<sup>1</sup> Einmündungen in übergeordnete Strassen und Kreuzungen mit diesen sowie deren Erweiterungen und gesteigerte Benützung bedürfen einer Bewilligung der jeweiligen Strassenhoheitsträgerin oder des jeweiligen Strassenhoheitsträgers.
 
-hoben:
-a) das Gesetz vom 4. Mai 1862 bereffend die Bau- und Unterhaltspflicht
-von Strassen;
-b) Artikel 165 a. Ldb. betreffend Verpflichtung anstossender Güterbesitzer
-zur Strassenräumung (Ldb. Bd. II, S. 302);
-c) Artikel 215 a. Ldb. betreffend laufendes Wasser in oder an der Landstrasse (Ldb. Bd. II, S. 303).
-2 Mit Bezug auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits
-bestehenden Strassen bleiben die unter dem alten Recht geschaffenen
-___________
-14
+<sup>2</sup> Die Hoheitsträgerin oder der Hoheitsträger der übergeordneten Strasse legt die Anforderungen an die Ausgestaltung der Einmündung oder Kreuzung fest und ist für den Bau zuständig.
 
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-15
-RB 2.2345
-16
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 16. April 1992).
+###### Artikel 29 Landerwerb öffentlicher Grund
 
-8
+<sup>1</sup> Die Abtretung von Grundeigentum in Zusammenhang mit dem Ausbau oder der Korrektion von Strassen erfolgt zwischen Kanton, Korporationen und Einwohnergemeinden in der Regel unentgeltlich. Der Heimfall des Eigentums kann vom Geber verlangt werden, wenn der Grund und Boden kein Strassengebiet mehr darstellt.
 
-50.1111
-Rechtsverhältnisse in Geltung bis zur Anpassung derselben an das neue
-Recht.
-Artikel 32
+## 2. Abschnitt: Verfahren
 
-Inkrafttreten
+###### Artikel 30 Kantons-, Gemeinde- und Korporationsstrassen: Ordentliches Verfahren
 
-1 Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
-2 Beiträge an Gemeindestrassen können im Rahmen der seinerzeit gültig
+<sup>1</sup> Strassenbauprojekte für Kantons-, Gemeinde- und Korporationsstrassen sind im Amtsblatt zu veröffentlichen mit dem Hinweis, dass dagegen innert 30 Tagen seit der Veröffentlichung beim Regierungsrat Einsprache erhoben werden kann.
 
-gewesenen Subventionspraxis auch für solche Projekte geleistet werden,
-welche vor dem Inkrafttreten dieses Gesetzes ausgeführt wurden oder an
-welche Kantonsbeiträge zugesichert worden sind, sofern sie wegen der Einstellung der Subventionierung im Jahre 1965 keinen Staatsbeitrag mehr erhalten haben und vorausgesetzt, dass sie mindestens die Bedingungen der
-damals unterbrochenen Beitragsleistungspraxis erfüllen.
-Im Namen des Volkes des Kantons Uri
-Der Landammann: Werner Huber
-Der Kanzleidirektor: Dr. Hans Muheim
+<sup>2</sup> Während der Auflagefrist sind die Projekte in den betroffenen Gemeinden aufzulegen. Die Auflage hat einen Plan zu beinhalten, aus dem Zweck, Art und Umfang des Projekts ersichtlich sind. Vorgesehene Streckenführung und Veränderungen des Geländes sind, soweit möglich und tunlich, zu profilieren. Soll mit dem Vorhaben eine Enteignung verbunden werden, ist den Projektunterlagen ein Landerwerbsplan beizufügen.
 
-9
+<sup>3</sup> Mit der Einsprache sind allfällige Einwendungen gegen das Projekt und gegen die Enteignung zu erheben. Gleichzeitig sind allfällige Planänderungs- und Entschädigungsbegehren einzureichen.
+
+<sup>4</sup> Der Regierungsrat entscheidet über die Einsprachen und über allfällige Planänderungsbegehren. Er genehmigt das Strassenbauprojekt.
+
+<sup>5</sup> Nach rechtskräftiger Erledigung des Einsprache- und der Plangenehmigungsverfahren überweist er allfällige Entschädigungsbegehren der Schätzungskommission, die das Schätzungsverfahren nach den Bestimmungen über das kantonale Enteignungsgesetz (RB 3.3211) durchführt.
+
+<sup>6</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
+
+###### Artikel 31 Kantons-, Gemeinde- und Korporationsstrassen: Vereinfachtes Verfahren
+
+<sup>1</sup> Wenn die Verhältnisse es rechtfertigen und wenn entweder mit Sicherheit keine Interessen einspracheberechtigter Dritter verletzt werden oder nur wenige bekannte Dritte betroffen sein können, kann das vereinfachte Verfahren durchgeführt werden.
+
+<sup>2</sup> In diesen Fällen ist den Betroffenen das Strassenbauprojekt schriftlich anzukündigen und Gelegenheit zu geben, die Pläne einzusehen, dagegen Einsprache zu erheben und Entschädigung zu fordern.
+
+###### Artikel 32 Übrige Strassen
+
+<sup>1</sup> Der Bau, Ausbau und die Änderung der übrigen Strassen richten sich nach dem ordentlichen Baubewilligungsverfahren.
+
+# 5 Strassenunterhalt
+
+###### Artikel 33 Grundsatz
+
+<sup>1</sup> Die öffentlichen Strassen sind im Rahmen der zeitlichen, technischen und wirtschaftlichen Möglichkeiten so zu unterhalten, dass eine sichere Benützung gewährleistet ist. Massgebend sind die Zweckbestimmung und die Verkehrsbedeutung der öffentlichen Strasse.
+
+<sup>2</sup> Die Grundsätze des Strassenbaus gelten sinngemäss.
+
+###### Artikel 34 Baulicher und betrieblicher Unterhalt
+
+<sup>1</sup> Der bauliche Unterhalt umfasst alle baulichen Massnahmen zur Instandstellung, Verstärkung oder Erneuerung der öffentlichen Strasse.
+
+<sup>2</sup> Der betriebliche Unterhalt umfasst alle Massnahmen, um möglichst eine dauernde Betriebsbereitschaft der öffentlichen Strasse zu gewährleisten. Dazu gehören insbesondere Reinigungs-, Pflege- und Kontrollarbeiten, kleinere Reparaturen, ein umweltschonender Winterdienst sowie organisatorische und verkehrstechnische Massnahmen im Interesse des sicheren Strassenverkehrs.
+
+###### Artikel 35 Kreuzung unterschiedlicher Strassen
+
+<sup>1</sup> Unterhaltspflichtig ist, wem die Hoheit über die jeweilige Strasse zusteht.
+
+<sup>2</sup> Kreuzen sich unterschiedliche öffentliche Strassen, ist für die gemeinsame Schnittfläche unterhaltspflichtig, wem die Hoheit über die höher eingestufte Strasse zusteht, sofern nichts anderes vereinbart ist.
+
+<sup>3</sup> Betrifft der bauliche Unterhalt eine Einmündung oder Kreuzung unterschiedlicher Strassenhoheitsträger, ist die Hoheitsträgerin oder der Hoheitsträger der übergeordneten Strasse für die ganze Einmündung oder Kreuzung zuständig.
+
+###### Artikel 36 Verfahren
+
+<sup>1</sup> Für Unterhaltsarbeiten ist grundsätzlich kein besonderes Verfahren notwendig. Wenn allerdings nicht mit Sicherheit ausgeschlossen werden kann, dass die Interessen von Dritten tangiert werden, oder wenn es die besondere Gesetzgebung verlangt, ist das Verfahren nach Artikel 30 ff. durchzuführen.
+
+###### Artikel 37 Programm für baulichen Unterhalt
+
+<sup>1</sup> Der Regierungsrat beschliesst ein Programm für den baulichen Unterhalt der Kantonsstrassen.
+
+<sup>2</sup> Das Programm bezeichnet alle Strassenunterhaltsvorhaben, die in der Programmperiode ausgeführt oder fortgesetzt werden sollen und nennt deren mutmasslichen Kosten.
+
+# 6 Benützung der Strassen
+
+###### Artikel 38 Gemeingebrauch
+
+<sup>1</sup> Öffentliche Strassen dürfen im Rahmen ihrer Zweckbestimmung und der gesetzlichen Vorschriften von jeder Person unentgeltlich und ohne Bewilligung benützt werden.
+
+<sup>2</sup> Die Benützung hat schonend und mit Rücksicht auf die übrigen Benützerinnen und Benützer zu erfolgen.
+
+<sup>3</sup> Der Gemeingebrauch kann im überwiegenden öffentlichen Interesse beschränkt oder aufgehoben werden.
+
+###### Artikel 39 Beeinträchtigungen
+
+<sup>1</sup> Wer öffentliche Strassen übermässig beansprucht, hat den Schaden zu beheben oder Entschädigung zu leisten. Schäden sind nach den Weisungen der zuständigen Behörde zu beheben.
+
+<sup>2</sup> Wer öffentliche Strassen übermässig verschmutzt, hat sie unverzüglich zu reinigen. Kommt die Verursacherin oder der Verursacher dieser Pflicht trotz Aufforderung der Behörde nicht nach, wird die Reinigung auf ihre oder seine Kosten durchgeführt.
+
+###### Artikel 40 Gesteigerter Gemeingebrauch
+
+<sup>1</sup> Jede über den Gemeingebrauch hinausgehende Benützung einer öffentlichen Strasse ist bewilligungspflichtig. Dazu gehören namentlich Veranstaltungen, das vorübergehende Aufstellen von Verkaufs- und Informationsständen, vorübergehende Lagerplätze und Bauinstallationen.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn nicht überwiegende öffentliche oder private Interessen entgegenstehen. Sie ist zu befristen und kann mit Auflagen und Bedingungen verbunden werden.
+
+<sup>3</sup> Die Bewilligung kann entschädigungslos entzogen werden, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind, wenn sich die Verhältnisse geändert haben oder wenn Vorschriften, Auflagen oder Bedingungen nicht eingehalten werden.
+
+###### Artikel 41 Sondernutzung
+
+<sup>1</sup> Sondernutzung ist eine intensive, auf Dauer angelegte Nutzung der öffentlichen Strasse. Sie bedarf einer Konzession. Konzessionsbedürftig sind insbesondere ständige Bauten und Anlagen auf, über, unter oder in der Strasse.
+
+<sup>2</sup> Die Konzession kann erteilt werden, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Steht die öffentliche Strasse nicht im Eigentum des konzedierenden Gemeinwesens, ist die Zustimmung der Eigentümerin oder des Eigentümers notwendig.
+
+<sup>3</sup> Niemand hat einen Rechtsanspruch auf eine Sondernutzungskonzession.
+
+<sup>4</sup> Die Konzession ist zu befristen und mit den notwendigen Auflagen und Bedingungen zu versehen. Sie kann vor Ablauf der Zeit nur aus den in ihr genannten Gründen oder durch Enteignung entzogen werden.
+
+<sup>5</sup> Berechtigte erstellen und unterhalten die konzessionierten Bauten oder Anlagen auf eigene Kosten. Sie müssen sie auf eigene Kosten verlegen oder anpassen, wenn dies wegen des Baus oder des Unterhalts der öffentlichen Strasse erforderlich ist. Sie tragen alle Kosten, die wegen der Sondernutzung entstehen.
+
+###### Artikel 42 Bestehende Leitungen
+
+<sup>1</sup> Für bestehende Leitungen in Strassen, die über keine Konzession verfügen, gilt Artikel 41 Absatz 5 sinngemäss. Abweichende Vereinbarungen sind vorbehalten.
+
+###### Artikel 43 Dauerparkieren
+
+<sup>1</sup> Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, dauernd oder übermässig lang auf öffentlichen Strassen parkiert, kann von der Inhaberin oder vom Inhaber der Strassenhoheit zu einer Abgabe verpflichtet werden.
+
+<sup>2</sup> Die Höhe der Abgabe und die Art der Erhebung sind in einem Rechtssatz festzulegen. Bei öffentlichen Strassen, deren Hoheit weder dem Kanton noch der Gemeinde zusteht, handelt der Gemeinderat auf Antrag der Hoheitsträgerin oder des Hoheitsträgers.
+
+<sup>3</sup> Der Regierungsrat kann die Befugnis, für Kantonsstrassen und ‑plätze derartige Gebühren zu erheben, der betreffenden Gemeinde abtreten.
+
+###### Artikel 44 Gebühren
+
+<sup>1</sup> Die Gebühren für den gesteigerten Gemeingebrauch und die Sondernutzung richten sich nach der kantonalen Gebührenverordnung (RB 3.2512), soweit die besondere Gesetzgebung oder die Gemeindesatzung nichts anderes bestimmt.
+
+# 7 Strassenpolizeiliche Bestimmungen
+
+###### Artikel 45 Benachbarte Grundstücke: Grundsatz
+
+<sup>1</sup> Eigentümerinnen oder Eigentümer von Grundstücken, die an öffentliche Strassen grenzen, haben deswegen keine besonderen Rechte.
+
+###### Artikel 46 Benachbarte Grundstücke: Duldungspflicht
+
+<sup>1</sup> Eigentümerinnen und Eigentümer von Grundstücken, die an öffentliche Strassen grenzen, haben Beeinträchtigungen in Zusammenhang mit dem Bau, dem Unterhalt und dem Betrieb von Strassen zu dulden. Das gilt namentlich für Beeinträchtigungen in Zusammenhang mit:
+
+- a) der Schneeräumung
+- b) der Entwässerung
+- c) der Abwendung von Gefahren für die öffentliche Strasse und für den Strassenverkehr
+- d) der Aufrechterhaltung des Verkehrs
+
+<sup>2</sup> Entsteht dadurch wesentlicher Schaden, hat das verursachende Gemeinwesen bzw. die verursachende Person den Schaden zu beheben oder eine entsprechende Entschädigung zu leisten. Können sich die Beteiligten über die Entschädigung nicht einigen, kann beim Präsidium der kantonalen Schätzungskommission die Durchführung des Schätzungsverfahrens verlangt werden. Die Vorschriften über die Enteignung (RB 3.3211) sind sinngemäss anzuwenden.
+
+<sup>3</sup> Die Duldungspflicht gilt sinngemäss für sämtliche Leitungen, die zur Strasse gehören, ist jedoch nicht auf Anstösserinnen und Anstösser beschränkt.
+
+###### Artikel 47 Verkehrssicherheit
+
+<sup>1</sup> Die Sicherheit von öffentlichen Strassen darf nicht beeinträchtigt werden. Unzulässig sind insbesondere Beeinträchtigungen durch Bauten und Anlagen, durch Pflanzen und Einfriedungen sowie durch Aus- und Einfahrten.
+
+<sup>2</sup> Diesbezüglich gelten die Bestimmungen des Planungs- und Baugesetzes (RB 40.1111).
+
+# 8 Finanzielle Bestimmungen
+
+###### Artikel 48 Kostenpflicht
+
+<sup>1</sup> Wer die Strassenhoheit hat, trägt die Kosten des Baus, des Unterhalts und des Betriebs der betreffenden Strasse.
+
+<sup>2</sup> Kreuzen sich Strassen verschiedener Hoheitsträgerinnen oder Hoheitsträger, ist für die gemeinsame Schnittfläche kostenpflichtig, wem die Hoheit über die höher eingestufte Strasse zusteht, sofern nichts anderes vereinbart ist.
+
+<sup>3</sup> Für den baulichen Unterhalt einer Einmündung oder Kreuzung unterschiedlicher Strassenhoheitsträger ist die Hoheitsträgerin oder der Hoheitsträger der übergeordneten Strasse für die ganze Einmündung oder Kreuzung kostenpflichtig.
+
+<sup>4</sup> Wird eine Strasse auf Begehren einer oder eines Dritten besonders gebaut, gestaltet, unterhalten oder betrieben, trägt diese oder dieser die Kosten für die Mehraufwendungen.
+
+<sup>5</sup> Im Streitfall entscheidet der Regierungsrat. Sein Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Obergericht; die betroffenen Einwohnergemeinden sind beschwerdeberechtigt.
+
+###### Artikel 49 Perimeterbeiträge
+
+<sup>1</sup> Der Landrat kann in einer Verordnung den Kanton, die Gemeinden und die Korporationen ermächtigen, für den Bau oder Ausbau ihrer Strassen von den Anliegerinnen und Anliegern, deren Grund und Boden aus dem Bau oder Ausbau einen besonderen Vorteil zieht, Perimeterbeiträge zu erheben.
+
+###### Artikel 50 Baulicher Unterhalt von Kantonsstrassen
+
+<sup>1</sup> Der Landrat beschliesst die mit dem Programm für den baulichen Unterhalt verbundenen Ausgaben.
+
+# 9 Organisation
+
+###### Artikel 51 Aufsicht
+
+<sup>1</sup> Der Regierungsrat hat die Oberaufsicht über die öffentlichen Strassen. Er entscheidet über Anstände und Streitigkeiten, soweit dieses Gesetz nichts anderes bestimmt.
+
+<sup>2</sup> Die zuständige Direktion[^2] hat die direkte Aufsicht über die öffentlichen Strassen.
+
+###### Artikel 52 Zusammenarbeit mit dem Bund und anderen Kantonen
+
+<sup>1</sup> Der Kanton kann im Strassenbereich Aufträge zugunsten des Bunds, anderer Kantone oder Dritter erfüllen, soweit sich das mit seinen Hauptaufgaben verträgt.
+
+<sup>2</sup> Zu diesem Zweck kann der Regierungsrat:
+
+- a) mit dem Bund, anderen Kantonen oder Dritten Verträge abschliessen
+- b) mit anderen Kantonen oder Dritten Trägerschaften gründen oder solchen beitreten
+
+<sup>3</sup> Verträge mit dem Bund sowie solche über die Gründung von Trägerschaften oder den Beitritt zu Trägerschaften sind vom Landrat zu genehmigen. Die damit verbundenen Ausgaben gelten mit der Genehmigung durch den Landrat als beschlossen.
+
+###### Artikel 53 Besondere Organisationseinheiten
+
+<sup>1</sup> Der Regierungsrat kann mit einem Reglement einzelne Verwaltungsstellen oder besondere Organisationseinheiten schaffen, um Aufgaben des Bunds, anderer Kantone oder Dritter im Strassenbereich zweckmässig zu erfüllen.
+
+<sup>2</sup> Er kann diesen Verwaltungsstellen oder Organisationseinheiten ganze oder teilweise Selbstständigkeit in rechtlicher und administrativer Hinsicht sowie bezüglich der Rechnungsführung einräumen.
+
+# 10 Schlussbestimmungen
+
+###### Artikel 54 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat vollzieht dieses Gesetz. Er erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### Artikel 55 Strafbestimmungen
+
+<sup>1</sup> Mit Busse bis zu 50'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
+
+- a) eine öffentliche Strasse übermässig verschmutzt und sie trotz Aufforderung der Behörde nicht unverzüglich reinigt (Art. 39)
+- b) ohne Bewilligung eine öffentliche Strasse über den Gemeingebrauch hinaus nutzt (Art. 40)
+- c) ohne Konzession eine öffentliche Strasse intensiv bzw. auf Dauer nutzt (Art. 41)
+- d) die Vorschriften über die Duldungspflicht missachtet (Art. 46)
+
+<sup>2</sup> Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese juristische Person bzw. Gesellschaft solidarisch für die Busse, den einzuziehenden Gewinn, die Gebühr und die Kosten.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über die ordentliche Strafrechtspflege.
+
+###### Artikel 56 Rechtspflege
+
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen nach diesem Gesetz und der darauf gestützten Erlasse richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
+
+###### Artikel 57 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) das Strassenbaugesetz des Kantons Uri vom 2. Mai 1971
+- b) die Vollziehungsverordnung zum Strassenbaugesetz des Kantons Uri vom 12. April 1972
+
+###### Artikel 58 Übergangsbestimmung
+
+<sup>1</sup> Konzessionen und Bewilligungen, die beim Inkrafttreten dieses Gesetzes rechtskräftig erteilt sind, behalten ihre Gültigkeit.
+
+<sup>2</sup> Hängige Verfahren richten sich nach diesem Gesetz, wobei bereits abgeschlossene Verfahrensabschnitte nicht wiederholt werden müssen. In ausgewiesenen Härtefällen kann der Regierungsrat von dieser Vorschrift abweichen.
+
+<sup>3</sup> Die Einwohnergemeinden haben den Plan der Gemeindestrassen nach Artikel 17 spätestens drei Jahre seit dem Inkrafttreten dieses Gesetzes dem Regierungsrat zur Genehmigung zu unterbreiten. Nach Ablauf dieser Frist kann der Regierungsrat anstelle und auf Kosten der säumigen Einwohnergemeinde diesen Plan erstellen und verbindlich erklären.
+
+###### Artikel 59 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung.
+
+<sup>2</sup> Der Regierungsrat bestimmt, wann es in Kraft tritt[^3].
+
+# A1 Anhang 1: Abgrenzung von Strassenhoheit und Zuständigkeit bei Einmündungen und Kreuzungen
+
+###### Artikel A1-1
+
+<sup>1</sup> Skizze 1:
+
+[Bild]
+
+<sup>2</sup> Skizze 2:
+
+[Bild]
+
+AB 01.03.2013
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 22.09.2013 | 01.01.2014 | Erlass | Erstfassung | AB 01.03.2013 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.2013 | 01.01.2014 | Erstfassung | AB 01.03.2013 |
+
+[^1]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2014 (AB vom 6. Dezember 2013).
