@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20130601-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er juin 2013)
+du 14 novembre 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
@@ -87,7 +87,7 @@ RS 0.916.026.81
 
 916.140
 
-Agriculture
+Production agricole
 
 3 Pour les nouvelles plantations non destinées à la production vinicole, le canton
 peut remplacer le régime de l’autorisation par la notification obligatoire.
@@ -114,7 +114,7 @@ un délai inférieur à dix ans;
 
 b.
 
-si la variété de cépage est modifiée par surgreffage, ou
+si la variété de cépage est modifiée par surgreffage; ou
 
 c.
 
@@ -169,9 +169,9 @@ le cas échéant, l’exclusion d’une surface viticole de la production de vin
 
 2
 
-Ordonnance sur le vin
-
 916.140
+
+O sur le vin
 
 3 Ils peuvent renoncer à enregistrer les surfaces plantées en vigne, conformément à
 
@@ -195,7 +195,7 @@ sur lesquelles la production vinicole professionnelle a été légalement pratiq
 
 c.
 
-pour lesquelles l’Office fédéral de l’agriculture (office) a délivré l’autorisation de planter avant 1999 et qui ont été plantées en vignes dans un délai de
+pour lesquelles l’Office fédéral de l’agriculture (OFAG4) a délivré l’autorisation de planter avant 1999 et qui ont été plantées en vignes dans un délai de
 dix ans au maximum après l’octroi de ladite autorisation.
 
 2 Si l’exploitation d’une surface viticole est interrompue durant plus de dix ans,
@@ -242,234 +242,24 @@ la résistance aux maladies.
 2 Pour les variétés destinées à la production vinicole, on examine en outre les pro-
 
 priétés organoleptiques des vins issus de celles-ci.
-3 L’office édicte les dispositions d’exécution.
+3 L’OFAG édicte les dispositions d’exécution.
+
+4
+
+Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3965). Il a été tenu compte de cette mod. dans tout le texte.
 
 3
 
 916.140
 
-Agriculture
-
 Section 2
-Reconversion de surfaces viticoles pour les années 2004 à 2011
-Art. 8
 
-Contributions à la reconversion
+Production agricole
 
-1 Des contributions peuvent être accordées, dans les limites du crédit approuvé, pour
+…
 
-la reconversion de surfaces viticoles dans les cantons:
-a.
-
-qui fixent, s’agissant des cépages cités à l’al. 2, une limite d’au moins
-0,1 kg/m2 inférieure à celle mentionnée à l’art. 21, al. 6;
-
-b.
-
-qui interdisent, s’agissant des cépages cités à l’al. 2, les nouvelles plantations destinées à la production de vin, et
-
-c.
-
-qui excluent les cépages de la contribution à la reconversion lorsqu’ils sont
-inadaptés aux conditions pédologiques ou climatiques de la zone de production ou lorsque leurs vins risquent de ne pas atteindre le niveau de qualité
-attendu.
-
-2 Par
-
-reconversion on entend l’arrachage, après les vendanges, des cépages
-Chasselas et Müller-Thurgau et leur remplacement par d’autres cépages au cours de
-l’année suivante; le surgreffage est également considéré comme une reconversion.
-
-3 Les surfaces viticoles visées doivent être affectées à la production de vin.
-4 Aucune contribution n’est versée pour les surfaces viticoles inférieures à 500 m2.
-
-Art. 9
-
-Ayants droit aux contributions
-
-Ont droit aux contributions les exploitants ou les propriétaires de biens-fonds qui
-reconvertissent leurs vignobles au sens de l’art. 8.
-Art. 10
-
-Montants des contributions
-
-1 Le montant des contributions est calculé sur la base suivante:
-Fr./ha
-
-Pentes inférieures à 30 %
-
-20 000.–
-
-Pentes comprises entre 30 et 50 %
-
-27 500.–
-
-Pentes supérieures à 50 % et vignes en terrasses
-
-35 000.–
-
-2 Par vigne en terrasse, on entend toute surface viticole au sens de l’art. 37, al. 2, de
-
-l’ordonnance du 7 décembre 1998 sur les paiements directs4.
-
-4
-
-4
-
-RS 910.13
-
-Ordonnance sur le vin
-
-Art. 11
-
-916.140
-
-Répartition des moyens disponibles entre les cantons
-
-1 Le crédit annuel autorisé est réparti entre les cantons en fonction de la surface
-
-viticole représentée dans chacun des cantons pour les cépages Chasselas et MüllerThurgau pour l’année 2000.
-2 Si, à la date du 15 mai, un canton n’a pas utilisé la totalité du crédit mis à sa disposition pour l’année suivante, l’office répartit le solde entre les cantons qui n’ont pas
-pu satisfaire à toutes les requêtes.
-
-Art. 12
-
-Requêtes
-
-1 La requête doit être déposée auprès du canton au plus tard le 15 avril de l’année
-
-précédant la reconstitution; elle peut être déposée au plus tôt à la date fixée par le
-canton.
-2 La requête doit contenir les informations suivantes:
-
-a.
-
-le nom et l’adresse du propriétaire et de l’exploitant;
-
-b.
-
-le nom de la commune et, le cas échéant, le lieu-dit où se situe la parcelle;
-
-c.
-
-le numéro cadastral de la parcelle;
-
-d.
-
-la surface concernée en m2;
-
-e.
-
-la mention «pente inférieure à 30 %», «pente comprise entre 30 et 50 %» ou
-«pente supérieure à 50 % et vignes en terrasses»;
-
-f.
-
-la variété plantée sur la parcelle à la date de la requête;
-
-g.
-
-la variété de remplacement choisie.
-
-3 Lorsque le requérant n’est pas lui-même propriétaire du bien-fonds, il doit joindre
-
-à la requête un document attestant l’accord du propriétaire.
-Art. 13
-
-Prise en considération et traitement des requêtes
-
-1 Les requêtes sont prises en considération selon leur ordre d’arrivée auprès du
-
-canton et jusqu’à épuisement du crédit annuel ouvert. Fait foi la date du timbre
-postal ou du dépôt de la demande auprès du canton.
-2 Le jour où le crédit arrive à épuisement, le solde est versé en fonction de la surface,
-
-à compter de la surface la plus petite. Si les dernières requêtes pouvant être prises en
-considération portent sur des surfaces équivalentes, le solde est réparti à parts égales
-entre ces surfaces.
-3 Le canton examine les requêtes et détermine le montant total des contributions par
-requête.
-4 Les cantons peuvent prévoir que les requêtes surnuméraires soient considérées
-
-comme déposées pour l’année suivante.
-
-5
-
-916.140
-Art. 14
-
-Agriculture
-
-Communication à l’office
-
-Les cantons communiquent à l’office, au plus tard le 15 mai de l’année qui précède
-la reconversion, le montant total des contributions qu’ils vont accorder ainsi que le
-montant des contributions qu’il aurait fallu verser pour les requêtes n’ayant pas pu
-être prises en considération.
-Art. 15
-
-Preuves
-
-1 L’exploitant ou le propriétaire doit fournir au canton, avant la fin du mois de juillet
-
-de l’année de la reconversion, des documents prouvant que cette dernière a eu lieu.
-Il doit y joindre:
-a.
-
-un décompte indiquant, pour chaque surface viticole, la variété de remplacement et la surface reconstituée;
-
-b.
-
-une copie de la facture du pépiniériste.
-
-2 Les cantons examinent les documents qui leur sont fournis et adaptent, le cas
-
-échéant, le montant des contributions.
-Art. 16
-
-Versement et décompte des contributions
-
-1 Les
-
-cantons transmettent à l’office, avant le 15 septembre de l’année de la
-reconversion, la liste des contributions à verser; celle-ci indique au moins le nom, le
-prénom et l’adresse du requérant, la date de la requête, la surface concernée ainsi
-que la catégorie de pente, le cépage arraché et la variété de remplacement.
-
-2 L’office verse au canton la somme des contributions requises.
-3 Le canton verse les contributions aux ayants droit au plus tard le 31 décembre de
-
-l’année de reconversion.
-4 Il transmet à l’office, avant le 1er mars de l’année suivant l’année de reconversion,
-
-le décompte final accompagné des listes de paiements.
-5 Les contributions qui n’ont pu être versées sont remboursées à l’office.
-
-Art. 17
-
-Surveillance
-
-L’office peut procéder en tout temps à des contrôles auprès des ayants droit. Il en
-avise au préalable le canton.
-Art. 18
-
-Réduction des contributions
-
-1 L’office réduit les contributions lorsque le requérant:
-
-a.
-
-donne, intentionnellement ou par négligence, des indications fausses;
-
-b.
-
-entrave le bon déroulement du contrôle.
-
-2 La réduction des contributions est fixée à l’annexe 4.
-
-6
-
-Ordonnance sur le vin
+Art. 8 à 185
 
 Section 3
 
@@ -478,8 +268,6 @@ Dénomination et exigences minimales
 Art. 19
 
 Termes vinicoles spécifiques
-
-916.140
 
 1 Les termes vinicoles spécifiques figurant à l’annexe 1 ne peuvent être utilisés pour
 
@@ -499,11 +287,11 @@ a.
 la région Suisse romande comprenant les cantons de Genève, Vaud, Valais,
 Fribourg, Neuchâtel, Jura et la région du lac de Bienne du canton de Berne;
 
-b.5 la région Suisse allemande comprenant les cantons de Bâle-Campagne et de
+b.6 la région Suisse allemande comprenant les cantons de Bâle-Campagne et de
 Bâle-Ville, Soleure, Argovie, Schaffhouse, Thurgovie, St-Gall, Glaris,
 Zurich, Schwyz, Zoug, Lucerne, Obwald, Nidwald, Appenzell RhodesExtérieures et Appenzell Rhodes-Intérieures, Uri, Grison à l’exception de la
 région de la Mesolcina et Berne à l’exception de la région du Lac de Bienne;
-c.6 la région Suisse italienne comprenant le canton du Tessin et la région de la
+c.7 la région Suisse italienne comprenant le canton du Tessin et la région de la
 Mesolcina.
 Art. 21
 
@@ -513,6 +301,12 @@ Vins d’appellation d’origine contrôlée
 
 nom d’un canton ou d’une aire géographique d’un canton.
 2 Les cantons fixent les exigences applicables aux AOC; celles-ci doivent prévoir:
+
+5
+6
+7
+
+4
 
 a.
 
@@ -526,6 +320,16 @@ une liste des cépages autorisés;
 c.
 
 une liste des méthodes de culture autorisées;
+Abrogés par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+916.140
+
+O sur le vin
 
 d.
 
@@ -545,20 +349,6 @@ un système d’analyse et d’examen organoleptique du vin prêt à la vente.
 
 3 Les cantons peuvent étendre une AOC au-delà de leurs frontières:
 
-5
-6
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
-(RO 2010 733).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
-(RO 2010 733).
-
-7
-
-916.140
-
-Agriculture
-
 a.
 
 lorsque le vignoble constitue une entité géographique bien déterminée, et
@@ -567,8 +357,9 @@ b.
 
 lorsque l’AOC commune est soumise aux mêmes exigences.
 
-3bis L’aire de production du raisin peut être étendue à une aire limitrophe du territoire suisse à la condition:
+3bis L’aire de production du raisin peut être étendue à une aire limitrophe du terri-
 
+toire suisse à la condition:
 a.
 
 qu’un accord international le prévoie;
@@ -581,12 +372,12 @@ vignoble suisse limitrophe;
 c.
 
 que les exigences spécifiques soient fixées par le canton concerné d’entente
-avec l’office;
+avec l’OFAG;
 
 d.
 
 que les dispositions applicables au contrôle hors du territoire suisse soient
-garanties par un organe de contrôle agréé dans le pays concerné. 7
+garanties par un organe de contrôle agréé dans le pays concerné.8
 
 4 Les cantons contrôlent la conformité des vins AOC aux exigences qu’ils ont fixées
 
@@ -594,14 +385,13 @@ conformément à l’al. 2.
 5 Ils ne peuvent fixer des teneurs minimales naturelles en sucre inférieures aux
 
 teneurs suivantes:
-
-Région Suisse romande
-
 cépages blancs
 °Brix
 
 cépages rouges
 °Brix
+
+Région Suisse romande
 
 15,2°
 
@@ -619,19 +409,18 @@ Région Suisse italienne
 
 17,6°
 
-.8
+.9
 
 6 Les rendements à l’unité de surface fixés par les cantons ne peuvent être supérieurs
 
 aux rendements suivants:
-
-Région Suisse romande
-
 cépages blancs
 kg/m2
 
 cépages rouges
 kg/m2
+
+Région Suisse romande
 
 1,3
 
@@ -649,13 +438,11 @@ Région Suisse italienne
 
 1,2
 
-7
 8
 9
+10
 
-8
-
-.9
+.10
 
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
@@ -664,11 +451,12 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur du 1er juin 2013 au
 31 déc. 2014 (RO 2013 1461).
 
-Ordonnance sur le vin
-
-Art. 22
+5
 
 916.140
+Art. 22
+
+Production agricole
 
 Vins de pays
 
@@ -725,40 +513,44 @@ cépages blancs et de 14,4 °Brix pour les raisins de cépages rouges.
 
 annoncée au canton jusqu’au 31 juillet de l’année de récolte. Le canton délivre le
 droit de production concernant le vin de table pour cette surface.
-Art. 24a10
+Art. 24a11
 
 Zone de production transfrontalière
 
 L’aire de production de vins de pays ou de vins de table peut être élargie à une aire
 limitrophe du territoire suisse aux conditions fixées à l’art. 21, al. 3bis.
 
-10
+11
+
+6
 
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
-9
-
 916.140
-Art. 25
 
-Agriculture
+O sur le vin
+
+Art. 25
 
 Répertoire des appellations d’origine contrôlée
 
-1 L’office tient et publie un répertoire suisse des appellations d’origine contrôlées
+1 L’OFAG tient et publie un répertoire suisse des appellations d’origine contrôlées
 
 définies conformément à l’art. 21.
 2 Les cantons transmettent la liste de leurs AOC et les références de la législation
 
-cantonale s’y rapportant à l’office. Toute modification doit être annoncée sans délai
-à l’office.
-Art. 26
+cantonale s’y rapportant à l’OFAG. Toute modification doit être annoncée sans délai
+à l’OFAG.
+Art. 2612
 
-Traitement différencié en fonction des classes
+Elaboration et conditionnement
 
-Les raisins et les moûts destinés à l’élaboration ainsi que les vins classés en fonction
-des différentes classes doivent être récoltés, traités et entreposés séparément.
+Les raisins et les moûts destinés à l’élaboration de vin ainsi que les vins classés en
+fonction des différentes désignations et dénominations doivent être récoltés, élaborés
+et entreposés séparément. Il en est de même lorsqu’une entreprise vinifie pour un
+producteur de raisin et que les produits sont commercialisés sous le nom du producteur de raisin, associés à un terme qui suggère que les produits sont issus de ses
+propres vignes.
 Art. 27
 
 Déclassement
@@ -790,13 +582,21 @@ art. 21 à 24.
 surveillance sur la base de l’analyse des risques conformément aux art. 29 et 30.
 3 Les cantons peuvent prévoir un contrôle systématique de la vendange.
 
+12
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+
+7
+
+916.140
 Art. 29
+
+Production agricole
 
 Obligations de l’encaveur
 
 1 L’encaveur enregistre pour chaque lot de vendange les données suivantes:
-
-10
 
 a.
 
@@ -814,8 +614,6 @@ d.
 
 la variété du cépage;
 
-Ordonnance sur le vin
-
 e.
 
 la quantité en kg;
@@ -828,11 +626,9 @@ g.
 
 la date de réception.
 
-916.140
-
 2 La teneur naturelle en sucre doit être déterminée avant tout traitement de la ven-
 
-dange au moyen d’un réfractomètre contrôlé par le laboratoire cantonal. 11
+dange au moyen d’un réfractomètre contrôlé par le laboratoire cantonal.13
 3 L’encaveur classe les lots de vendange dans l’une des trois classes de vins définies
 
 aux art. 21 à 24.
@@ -863,6 +659,11 @@ Obligations des cantons
 1 Les cantons règlent et exécutent le contrôle de la vendange en fonction des risques
 
 encourus. Ce faisant, ils tiennent compte en particulier:
+
+13
+
+8
+
 a.
 
 des risques identifiés en matière de limitation de la production et de la teneur
@@ -887,30 +688,21 @@ de tout soupçon motivé d’infraction aux dispositions pertinentes;
 f.
 
 d’éventuelles conditions météorologiques particulières.
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+
+916.140
+
+O sur le vin
 
 2 Ils font procéder, le cas échéant, au déclassement de lots de vendange et de moûts
 
 selon l’art. 27.
-3 Ils collectent les déclarations d’encavage selon l’art. 29, al. 6. 12
-
-11
-12
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
-(RO 2010 733).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
-(RO 2010 733).
-
-11
-
-916.140
-
-Agriculture
-
+3 Ils collectent les déclarations d’encavage selon l’art. 29, al. 6.14
 4 Ils livrent, pour la fin de novembre de chaque année, un rapport de la vendange
 
 comprenant les données statistiques selon l’ordonnance du 30 juin 1993 concernant
-l’exécution des relevés statistiques fédéraux13.
+l’exécution des relevés statistiques fédéraux15.
 Art. 31
 
 Participation de la Confédération
@@ -929,7 +721,7 @@ Art. 32
 
 Publication
 
-L’office publie un rapport annuel sur le volume et la qualité de la vendange par
+L’OFAG publie un rapport annuel sur le volume et la qualité de la vendange par
 canton et pour les principaux cépages.
 
 Section 5
@@ -946,26 +738,39 @@ sonne ou entreprise (entreprise) qui exerce le commerce des vins.
 2 Par commerce des vins, on entend l’achat et la vente de jus de raisin, de moûts, de
 
 produits contenant du vin et de vins, effectués à titre professionnel, ainsi que le
-traitement et le stockage de ces produits en vue de leur vente.
+traitement et le stockage de ces produits en vue de leur distribution ou leur commercialisation.16
 Art. 34
 
 Obligations des entreprises
 
-1 Toute entreprise qui entend exercer le commerce de vin doit être inscrite au regis-
+1 Toute
 
-tre du commerce et doit s’annoncer à l’organe de contrôle 30 jours avant le début de
-son activité. Une copie authentifiée de l’inscription au registre est jointe à l’annonce.
-Les producteurs définis à l’art. 36, al. 2, ne sont pas soumis à l’obligation de
-s’inscrire au registre du commerce.
+entreprise qui entend exercer le commerce de vin doit être inscrite au
+registre du commerce et doit s’annoncer à l’organe de contrôle avant le début de son
+activité. Une copie authentifiée de l’inscription au registre est jointe à l’annonce. Les
+
+14
+15
+16
+
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+
+9
+
+916.140
+
+Production agricole
+
+producteurs définis à l’art. 36, al. 2, ne sont pas soumis à l’obligation de s’inscrire au
+registre du commerce.17
 2 Elle doit tenir une comptabilité de cave de toutes les opérations selon un modèle de
 
 formulaire admis par l’organe de contrôle. Les travaux de comptabilité doivent être
 exécutés au fur et à mesure. Doivent notamment être enregistrés:
-
-13
-
-12
-
 a.
 
 les entrées et les sorties;
@@ -973,12 +778,6 @@ les entrées et les sorties;
 b.
 
 les noms des fournisseurs et des acheteurs commerciaux;
-
-RS 431.012.1
-
-Ordonnance sur le vin
-
-916.140
 
 c.
 
@@ -1010,8 +809,10 @@ les stocks en cave;
 
 d.
 
-l’utilisation des produits vitivinicoles.
+l’utilisation des produits vitivinicoles;
 
+e.18 le nom du propriétaire du vin si l’entreprise vinifie des vins pour d’autres
+producteurs de raisin.
 4 Dans le cas des produits indigènes, doivent être présentés les documents d’enre-
 
 gistrement selon l’art. 29, al. 1, comme moyen de preuve.
@@ -1029,6 +830,21 @@ produit, de chaque dénomination spécifique et de chaque millésime si le produ
 mis en vente avec millésime. L’inventaire est établi chaque année le 31 décembre et
 communiqué, muni de la signature du responsable de l’inventaire, à l’organe de
 contrôle le 31 janvier au plus tard de l’année qui suit.
+
+17
+18
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+
+916.140
+
+O sur le vin
+
 7 La comptabilité de cave doit être présentée à l’organe de contrôle si celui-ci en fait
 
 la demande. L’entreprise fournit à l’organe de contrôle l’aide nécessaire et tout
@@ -1060,11 +876,6 @@ de la taille de l’entreprise;
 e.
 
 de la diversité des vins commercialisés;
-13
-
-916.140
-
-Agriculture
 
 f.
 
@@ -1089,7 +900,7 @@ d’éventuelles conditions météorologiques particulières.
 a.
 
 de réceptionner les annonces, de tenir une liste des entreprises pratiquant le
-commerce de vin et d’en informer l’office;
+commerce de vin et d’en informer l’OFAG;
 
 b.
 
@@ -1097,54 +908,45 @@ de procéder aux dénonciations lorsqu’une infraction a été constatée;
 
 c.
 
-de réceptionner et de résumer les inventaires des entreprises et d’en transmettre le résultat à l’office pour la fin du mois de mars de chaque année au
+de réceptionner et de résumer les inventaires des entreprises et d’en transmettre le résultat à l’OFAG pour la fin du mois de mars de chaque année au
 plus tard;
 
 d.
 
-d’établir à l’attention de l’office un rapport annuel comprenant les résultats
+d’établir à l’attention de l’OFAG un rapport annuel comprenant les résultats
 détaillés des contrôles. Celui-ci doit comprendre au minimum des indications sur le nombre total des entreprises soumises au contrôle, le nombre
 d’entreprises contrôlées durant l’année sous révision, les irrégularités et
 infractions constatées, les suites données aux irrégularités et infractions et
-leurs résultats. Le rapport doit être remis à l’office pour la fin du mois de
+leurs résultats. Le rapport doit être remis à l’OFAG pour la fin du mois de
 mars de chaque année.
 
+11
+
+916.140
 Art. 36
+
+Production agricole
 
 Organe de contrôle
 
 1 L’exécution du contrôle est confiée à la fondation «Contrôle suisse du commerce
 
-des vins» (organe de contrôle fédéral).14
+des vins» (organe de contrôle fédéral).19
 1bis L’organe de contrôle fédéral agit conformément au contrat de prestations avec
 
-l’office. Le contrat régit notamment les obligations de l’organe de contrôle fédéral,
-la surveillance et la protection des données.15
+l’OFAG. Le contrat régit notamment les obligations de l’organe de contrôle fédéral,
+la surveillance et la protection des données.20
 2 Pour les producteurs qui ne transforment et ne vendent que leurs propres produits,
 
 qui n’achètent pas plus de 20 hl par an en provenance de la même région de production, un contrôle équivalent relevant de la responsabilité du canton peut être reconnu
-par l’office. Les organes de contrôle désignés par les cantons sont soumis aux obligations selon l’art. 35. L’office statue sur la reconnaissance de l’équivalence des
-contrôles sur demande des cantons. Il peut révoquer la reconnaissance en cas de
+par l’OFAG. Les organes de contrôle désignés par les cantons sont soumis aux
+obligations selon l’art. 35. L’OFAG statue sur la reconnaissance de l’équivalence
+des contrôles sur demande des cantons. Il peut révoquer la reconnaissance en cas de
 non-respect des obligations.
 3 Toute entreprise répondant aux exigences de l’al. 2 peut demander à être soumise
 
 au contrôle de l’organe de contrôle fédéral.
-
-14
-15
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-
-Ordonnance sur le vin
-
-916.140
-
-Art. 3716
+Art. 3721
 Art. 38
 
 Frais de contrôle et émoluments
@@ -1166,14 +968,42 @@ Exceptions
 
 1 Les entreprises qui en Suisse n’achètent et ne revendent que des produits en bou-
 
-teilles munies d’une étiquette et d’un système de fermeture non réutilisable, qui ne
-pratiquent ni importation ni exportation, et dont le débit annuel ne dépasse pas
-1000 hl, ne sont pas soumises au contrôle. Elles tiennent néanmoins un livre de cave
-selon l’art. 34, al. 2. En cas de soupçon d’infraction, leur activité peut être contrôlée
-en tout temps.
+teilles munies d’une étiquette portant la raison sociale d’une entreprise soumise à
+l’organe de contrôle et d’un système de fermeture non réutilisable, qui ne pratiquent
+ni importation ni exportation, et dont le débit annuel ne dépasse pas 1000 hl, ne sont
+pas soumises au contrôle. Elles tiennent néanmoins un livre de cave selon l’art. 34,
+al. 2. En cas de soupçon d’infraction, leur activité peut être contrôlée en tout
+temps.22
+
+19
+20
+21
+22
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+
+916.140
+
+O sur le vin
+
+1bis Les entreprises qui ne produisent que pour leur propre consommation, qui ne
+pratiquent ni la distribution ni la commercialisation et dont la production totale ne
+dépasse pas 500 litres, ne sont pas soumises au contrôle.23
+1ter Les entreprises qui n’importent que des produits en bouteilles munies d’une
+
+étiquette et d’un système de fermeture non réutilisable ou qui les achètent en Suisse
+et qui ne les distribuent ou revendent qu’à des personnes pour leur propre consommation peuvent être soumises à la tenue d’un livre de cave simplifié. Les dispositions de la comptabilité de cave simplifiée sont arrêtées en accord avec l’OFAG.24
 2 Les entreprises soumises au contrôle selon les dispositions de l’ordonnance du
 
-22 septembre 1997 sur l’agriculture biologique17 peuvent demander à l’organe de
+22 septembre 1997 sur l’agriculture biologique25 peuvent demander à l’organe de
 contrôle respectif que le contrôle du commerce des vins soit effectué par l’organisme de certification, sous réserve que les conditions énoncées à l’art. 35 soient
 respectées. L’organe de certification transmet le résultat de son contrôle à l’organe
 de contrôle respectif.
@@ -1197,29 +1027,45 @@ ordonnance.
 demande, les services fédéraux et cantonaux transmettent aux organes de
 contrôle tout renseignement utile à leur activité.
 
-16
-17
+5 Les
 
-Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
-RS 910.18
-
-15
-
-916.140
-Art. 4118
-
-Agriculture
+autorités cantonales en charge de l’exécution annoncent à l’OFAG, sur
+demande, les mesures prises du fait des infractions annoncées par les organes de
+contrôle.26
+Art. 4127
 
 Surveillance
 
 L'organe de contrôle fédéral est soumis à la surveillance du département.
 
+23
+24
+25
+26
+27
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+RS 910.18
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+
+13
+
+916.140
+
 Section 6
+
+Production agricole
 
 Certification de la qualité pour l’exportation
 
 Art. 42
-1 L’office est compétent pour la certification de la qualité des jus de raisin, des
+1 L’OFAG est compétent pour la certification de la qualité des jus de raisin, des
 
 moûts et des vins exportés.
 2 Il règle la procédure et les méthodes d’analyse et de certification de la qualité des
@@ -1243,11 +1089,8 @@ b.
 
 importations provenant de vignes en propre, effectuées en vertu de l’art. 46;
 
-c.19
-
-importations de vins doux, de spécialités et de mistelles du numéro du tarif
+c.28 importations de vins doux, de spécialités et de mistelles du numéro du tarif
 douanier 2204.2150.
-
 Art. 44
 
 Conditions particulières pour l’attribution des parts de contingent
@@ -1258,7 +1101,7 @@ tarifaire
 raisin sont, exception faite de l’al. 2, attribuées uniquement aux personnes:
 a.
 
-qui importent à titre commercial, et
+qui importent à titre commercial; et
 
 b.
 
@@ -1266,31 +1109,17 @@ qui remplissent les obligations décrites à l’art. 34.
 
 2 Les parts du «contingent particulier» ne sont attribuées qu’aux personnes:
 
-18
-19
-
-16
-
 a.
 
 qui importent les vins dans des récipients d’une contenance supérieure à 2
-litres, et
+litres; et
 
 b.
 
 qui les destinent uniquement à leurs clients particuliers (hôteliers et restaurateurs inclus), qui achètent les vins pour leur propre usage ou le débit dans
 leur restaurant ou hôtel, toute autre forme de commerce étant exclue.
 
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5843).
-Nouvelle teneur selon le ch. 8 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-
-Ordonnance sur le vin
-
 Art. 45
-
-916.140
 
 Attribution des parts de contingent tarifaire
 
@@ -1299,10 +1128,22 @@ Attribution des parts de contingent tarifaire
 «contingent particulier» mentionné à l’al. 3) sont attribuées dans l’ordre de réception
 des déclarations d’importation.
 2 La répartition du contingent tarifaire de jus de raisin n’est pas réglementée.
+
+28
+
+14
+
+Nouvelle teneur selon le ch. 8 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+
+916.140
+
+O sur le vin
+
 3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
 
 de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la
-gestion du contingent de vins français destinés à la clientèle particulière suisse20. Les
+gestion du contingent de vins français destinés à la clientèle particulière suisse29. Les
 importations ne sont pas imputées au contingent tarifaire.
 Art. 46
 
@@ -1315,12 +1156,12 @@ ménage ou par entreprise au TC à condition:
 a.
 
 que les vins soient importés dans des récipients d’une contenance supérieure
-à 2 litres, et
+à 2 litres; et
 
 b.
 
 qu’un document prouvant la propriété et authentifié par l’autorité étrangère
-compétente soit adressé à l’office avec la demande d’importation au TC.
+compétente soit adressé à l’OFAG avec la demande d’importation au TC.
 
 2 Les importations ne sont pas imputées au contingent tarifaire.
 
@@ -1332,7 +1173,7 @@ Art. 47
 
 Exécution
 
-1 L’office est chargé de l’exécution de la présente ordonnance pour autant que
+1 L’OFAG est chargé de l’exécution de la présente ordonnance pour autant que
 
 d’autres administrations n’en soient pas chargées et sous réserve de l’al. 2.
 2 Les organes cantonaux de contrôle des denrées alimentaires exécutent les art. 19 et
@@ -1352,41 +1193,39 @@ l’ancien droit fédéral.
 3 Les cantons doivent adapter leurs dispositions relatives aux vins d’appellation
 
 d’origine contrôlée le 1er juin 2009 au plus tard.
-
-20
-
-RS 0.946.293.492.1
-
-17
-
-916.140
 Art. 49
-
-Agriculture
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins21 et l’ordonnance du 7 décembre 1998 sur le vin22 sont abrogées.
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins30 et l’ordonnance du 7 décembre 1998 sur le vin31 sont abrogées.
+
+29
+30
+31
+
+RS 0.946.293.492.1
+[RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
+ch. II 102]
+[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
+
+15
+
+916.140
 Art. 50
+
+Production agricole
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-21
-22
-
-18
-
-[RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
-ch. II 102]
-[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
+16
 
 916.140
 
-Ordonnance sur le vin
+O sur le vin
 
-Annexe 123
+Annexe 132
 (art. 19, al. 1)
 
 Termes vinicoles spécifiques
@@ -1450,30 +1289,31 @@ Les dénominations mi-flétri, semi-flétri, etc. sont interdites.
 Gletscherwein/
 Vin des Glaciers
 
-Vin blanc d’appellation d’origine contrôlée produit en
-Valais, élevé dans le Val d’Anniviers selon la tradition
-locale, élaboré avec des vins d’un ou plusieurs cépages, de
-plusieurs millésimes, présentant une tendance oxydative.
+Vin d’appellation d’origine contrôlée du canton du Valais
+définie par la législation cantonale.
 
-23
+32
 
-Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
-(RO 2010 733).
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009 (RO 2010 733). Nouvelle teneur
+selon le ch. II al. 2 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
 
-19
+17
 
 916.140
 
-Agriculture
+Production agricole
 
 Désignations
 
 Définitions
 
-Oeil-de-Perdrix
+Œil-de-Perdrix
 
 Vin rosé d’appellation d’origine contrôlée issu de raisins
-indigènes du cépage Pinot noir.
+du cépage Pinot noir. Il peut être coupé uniquement avec
+du Pinot gris ou du Pinot blanc jusqu’à concurrence de
+10 %.
 
 Passerillé/Strohwein/
 Sforzato
@@ -1494,11 +1334,11 @@ Vin nouveau
 Vin vinifié et mis en bouteille avant la fin de l’année
 de récolte.
 
+Reserve/Réserve/
 Riserva/Reserva
 
-Vin d’appellation d’origine contrôlée pour les vins
-du Tessin ou de la Mesolcina (Riserva) ou des Grisons
-(Reserva) mis dans le commerce après une période de
+Vin d’appellation d’origine contrôlée selon la législation
+cantonale mis dans le commerce après une période de
 vieillissement d’au moins 18 mois pour les vins rouges et
 12 mois pour les vins blancs à partir du 1er octobre de
 l’année de récolte.
@@ -1507,12 +1347,9 @@ Spätlese/
 Vendange tardive/
 Vendemmia tardiva
 
-Vin d’appellation d’origine contrôlée issu de raisins
-récoltés au moins 7 jours après la date des vendanges
-usuelles de l’appellation et du cépage considéré et produit
-selon des critères qualitatifs définis dans la législation
-cantonale. La richesse naturelle en sucre doit être
-supérieure à la moyenne de l’année.
+Vin d’appellation d’origine contrôlée issu de raisins récoltés selon des critères définis dans la législation cantonale.
+La richesse naturelle en sucre doit être supérieure à la
+moyenne de l’année.
 
 Sur lie(s)/auf der Hefe
 ausgebaut
@@ -1539,13 +1376,13 @@ définition cantonale précise en matière de limitation de la
 production et de la teneur en sucre. Tout enrichissement ou
 concentration est interdit.
 
-20
+18
 
 916.140
 
-Ordonnance sur le vin
+O sur le vin
 
-Annexe 224
+Annexe 233
 (art. 21, al.5)
 
 Table de conversion des degrés Brix et des degrés Oechslé
@@ -1815,18 +1652,18 @@ Température de référence: 20 °C
 128.1
 129.1
 
-24
+33
 
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
-21
+19
 
 916.140
 
-Agriculture
+Production agricole
 
-Annexe 325
+Annexe 334
 (art. 23, al. 1, let. b)
 
 Dénominations traditionnelles
@@ -1842,80 +1679,27 @@ Nostrano (TI et Mesolcina)
 Salvagnin (VD)
 Païen ou Heida (VS)
 
-25
+34
 
-22
+20
 
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
+O sur le vin
+
 916.140
+Annexe 435
 
-Ordonnance sur le vin
+35
 
-Annexe 4
-(art. 18, al. 2)
+Abrogée par le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
 
-Réduction des contributions
-1
-1.1
-
-Indications fausses fournies intentionnellement
-ou par négligence
-Indications fausses concernant les surfaces
-
-Ecart
-
-Mesures/Réductions
-
-De 0 à 5 % ou de 25 ares au plus
-
-Contribution à la reconversion versée
-pour la surface effective
-
-De 5 à 20 %, ou de plus de 25 ares,
-mais de 1 hectare au plus de surface
-excédentaire annoncée
-
-Contribution à la reconversion versée
-pour la surface effective, moins la contribution calculée sur la base de la différence entre les fausses indications et les
-données correctes concernant la surface
-
-De plus de 20 % ou de 1 hectare
-de surface excédentaire annoncée
-
-Contribution à la reconversion est
-intégralement refusée pour la surface
-concernée
-
-Si un contrôle fait apparaître une surface supérieure à celle qui avait été annoncée
-pour l’octroi des contributions, aucune contribution ne sera versée pour la surface
-excédentaire.
-En cas de déduction, il y a lieu de prendre la surface effective (mesurée) comme
-référence. C’est la différence indiquée pour chaque parcelle utilisée pour une même
-culture – et non pour l’ensemble des parcelles – qui est déterminante pour le calcul
-de la déduction.
-
-1.2
-
-Indications fausses
-
-Celui qui donne, intentionnellement ou par négligence, des indications fausses (p.ex.
-fausse déclaration concernant les cultures ou les variétés) est exclu des contributions
-liées à la mesure pendant l’année en cours et l’année suivante.
-
-2
-
-Entraves aux contrôles
-
-Réduction des contributions de 10 %, mais de 200 francs au moins et de 1000 francs
-au plus. Un refus des contrôles entraîne la suppression des contributions pour la
-mesure concernée.
-
-23
+21
 
 916.140
 
-24
+22
 
-Agriculture
+Production agricole
