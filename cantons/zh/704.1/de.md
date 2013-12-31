@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.1"
 title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/133900/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/133902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23909"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gelten auch für die Geobasisdaten des Bundesrechts, sofern das Bundesrecht oder
 und Art. 2 der Verordnung vom 21. Mai 2008 über Geoinformation9
 gelten sinngemäss.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 1
 
@@ -130,7 +130,7 @@ Geodienste.
 5 Die Gemeinden können Geodienste von kommunalem Interesse
 anbieten.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 3
 
@@ -216,7 +216,7 @@ führung an.
 2 Sie schliesst Programmvereinbarungen mit dem Bund ab.
 3 Sie genehmigt die amtliche Vermessung.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 5
 
@@ -291,7 +291,7 @@ anordnen. Die Gemeinde ist vorgängig zu ermahnen und anzuhören.
 Gesetz, das die Zuständigkeit und Interessen der Gemeinden betrifft, der Gemeinden
 stellt der Kanton deren Mitwirkung auf geeignete Weise sicher.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 7
 
@@ -377,7 +377,7 @@ bezüglich Lagebezugssystem und -rahmen der Geodaten fest.
 
 OS 67, 330.
 Inkrafttreten: 1. November 2012 (ABl 2012-07-06).
-3 Noch nicht in Kraft.
+3 Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
 4 ABl 2010, 1280.
 5 LS 170.4.
 6 LS 230.
@@ -387,6 +387,6 @@ Inkrafttreten: 1. November 2012 (ABl 2012-07-06).
 10 Text siehe OS 67, 330.
 2
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 9
