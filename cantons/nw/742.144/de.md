@@ -1,17 +1,17 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2013 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2014 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/69244/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/69246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
 
-742.144 Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2013 für
+742.144 Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2014 für
 stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung
-vom 26. Februar 2013 1
+vom 11. Februar 2014 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 41 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 2 , in Ausführung von
 Art. 5 Ziff. 4 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung
@@ -22,14 +22,14 @@ Dieser Beschluss regelt die Referenztarife für stationäre, nicht medizinisch i
 nach Art. 41 Abs. 1bis KVG 2 von Personen mit zivilrechtlichem Wohnsitz im Kanton Nidwalden in Spitälern ohne
 Leistungsauftrag des Kantons Nidwalden, jedoch mit Leistungsauftrag des Standortkantons.
 2.
-1 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 9‘690
+1 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 9'675
 Franken (SwissDRG, CW 1.0).
 2 Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von
-10‘210 Franken (SwissDRG, CW 1.0).
+10'190 Franken (SwissDRG, CW 1.0).
 3 Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von
-10‘550 Franken (SwissDRG, CW 1.0).
+10'430 Franken (SwissDRG, CW 1.0).
 4 Für den Bereich der Erwachsenenpsychiatrie gilt ein Referenztarif in der Höhe von 589 Franken pro Aufenthaltstag.
-5 Für den Bereich der Kinder- und Jugendpsychiatrie gilt ein Referenztarif in der Höhe von 735 Franken pro
+5 Für den Bereich der Kinder- und Jugendpsychiatrie gilt ein Referenztarif in der Höhe von 780 Franken pro
 Aufenthaltstag.
 6 Für die Bereiche der Rehabilitation gelten folgende pauschalen Referenztarife je Tag:
 
@@ -37,47 +37,46 @@ Aufenthaltstag.
 
 Kardiovaskuläre Rehabilitation
 
-385 Franken
+420 Franken
 
 2.
 
 Muskuloskelettale Rehabilitation
 
-410 Franken
+430 Franken
 
 3.
 
 Neurologische Rehabilitation
 
-630 Franken
+675 Franken
 
 4.
 
 Komplexe neurologische Rehabilitation
 
-925 Franken
+970 Franken
 
 5.
 
 Pulmonale Rehabilitation
 
-610 Franken
+616 Franken
 
 6.
 
 Internistisch-onkologische Rehabilitation
 
-610 Franken
+616 Franken
 
 7.
 
 Psychosomatisch-sozialmedizinische Rehabilitation
 
-610 Franken
+616 Franken
 
 3.
-1 Die Referenztarife gelten rückwirkend ab 1. Januar 2013.
-
+Die Referenztarife gelten rückwirkend ab 1. Januar 2014.
 4.
 1 Der Regierungsrat behält sich vor, bei wesentlichen Änderungen, insbesondere bei endgültig genehmigten oder
 festgesetzten Tarifen, die Referenztarife anzupassen.
@@ -93,7 +92,7 @@ erhoben werden (Art. 29 Abs. 1 kKVG 3 ).
 Endnoten
 1
 
-A 2013, 374
+A 2014, 254
 
 2
 
