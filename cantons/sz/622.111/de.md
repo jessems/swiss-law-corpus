@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "622.111"
-title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
+title: "Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/85227/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung[^1]
+# Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung[^1]
 
 (Vom 31. Oktober 2006)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 4 Absatz 2 der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006 (VBBW),[^2]
+gestützt auf § 4 Abs. 2 des Gesetzes über die Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006,[^2]
 
 beschliesst:
 
@@ -65,13 +65,13 @@ Die Berufs-, Studien- und Laufbahnberatung beinhaltet:
 
 <sup>3</sup> Es stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden ab sowie mit Massnahmen, die von anderen Behörden und Institutionen im Bereich der beruflichen Integration getragen werden.
 
-###### § 6 Grundangebot
+###### § 6[^4] Grundangebot
 
 <sup>1</sup> Zum Grundangebot der Berufs-, Studien- und Laufbahnberatung gehören:
 
 - a) Unterstützung der Schulen im Bereich der Berufs- und Ausbildungswahlvorbereitung;
 - b) Beratung bei der ersten Berufswahl und bei Studienwahlfragen;
-- c) Beratung und Information bei der Laufbahngestaltung und der Weiterbildungsplanung;
+- c) Beratung und Information bei der Laufbahngestaltung und der Weiterbildungsplanung für Personen bis zum erfüllten 25. Altersjahr;
 - d) Bereitstellung und Bearbeitung von Medien zur Information über Berufe, über Studien- und über Weiterbildungsmöglichkeiten;
 - e) Führung von Zentren mit Informationsangeboten über alle Bildungsstufen, Ausbildungsmöglichkeiten und Berufsaussichten;
 - f) Information und Beratung von Privaten und Personen von Institutionen, um Berufs- und Studienwahlprozesse zu begleiten.
@@ -86,7 +86,7 @@ Das erweiterte Angebot umfasst Leistungen im Bereich der Berufs- und Studienwahl
 
 # 1. Vorbereitung auf die berufliche Grundbildung
 
-###### § 8[^4] Brückenangebote
+###### § 8[^5] Brückenangebote
 
 <sup>1</sup> Die Angebote zur Vorbereitung auf die berufliche Grundbildung werden an den Berufsfachschulen geführt. Sie dauern höchstens ein Jahr. Es besteht kein Anspruch auf Aufnahme in ein Brückenangebot.
 
@@ -174,7 +174,7 @@ Für die Führung einer Lehrwerkstätte muss ein ausgewiesener Bedarf vorliegen.
 
 # 1. Organisation
 
-###### § 19[^5] Kommission für Berufsfachschulen
+###### § 19[^6] Kommission für Berufsfachschulen
 
 <sup>1</sup> Die Kommission für Berufsfachschulen setzt sich zusammen aus:
 
@@ -194,11 +194,11 @@ Nach Bedarf können weitere Personen beratend beigezogen werden.
 - a) Genehmigung der Pflichtenhefte der Schulleitungsmitglieder;
 - b) Festlegung der Rahmenbedingungen für die Benützung der Infrastruktur der Berufsfachschulen durch Dritte.
 
-###### § 20 Schulleitung
+###### § 20[^7] Schulleitung
 
 <sup>1</sup> Die Schulleitung erfüllt die Aufgaben gemäss § 8 Abs. 2 VBBW. Die Aufgaben und Kompetenzen der Schulleitungsmitglieder sind in Pflichtenheften geregelt.
 
-<sup>2</sup> Sie stellt die Qualitätsentwicklung mit einem anerkannten System sicher. Dieses legt die interne Schulorganisation sowie Gefässe für die Information und Mitsprache der Lehrkräfte und Lernenden fest.
+<sup>2</sup> Sie stellt die Qualitätsentwicklung mit einem anerkannten System in einen bundesrechtlich gebotenen Mindestumfang sicher. Dieses legt die interne Schulorganisation sowie Gefässe für die Information und Mitsprache der Lehrkräfte und Lernenden fest.
 
 <sup>3</sup> Die Gesamtverantwortung liegt bei der Rektorin oder beim Rektor. Sie oder er entscheidet in allen Fragen, die nicht einem andern Organ vorbehalten sind.
 
@@ -226,7 +226,7 @@ Nach Bedarf können weitere Personen beratend beigezogen werden.
 
 <sup>2</sup> Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Die Interessen der Lehrbetriebe sind dabei zu berücksichtigen.
 
-###### § 24[^6] Beurteilung
+###### § 24[^8] Beurteilung
 
 Für jedes Semester wird ein Zeugnis mit Noten über die Leistungen und mit einer fächerbezogenen Beurteilung des Arbeits- und Sozialverhaltens der Lernenden ausgestellt.
 
@@ -426,7 +426,7 @@ Das Amt für Berufsbildung kann im Rahmen der bewilligten Mittel Pilot- oder Leh
 
 <sup>2</sup> Im Übrigen gilt der kantonale Gebührentarif.
 
-###### § 46[^7] Berufsfachschulen
+###### § 46[^9] Berufsfachschulen
 
 <sup>1</sup> Für den Besuch der Angebote zur Vorbereitung auf die berufliche Grundbildung sowie der Schulen für Lernende ausserhalb der betrieblich organisierten Grundbildung werden Schulgelder erhoben. Diese werden bei Schuljahresbeginn oder bei Semesterbeginn fällig. In begründeten Fällen, insbesondere wenn eine Lehrstelle angetreten wird, können diese ganz oder teilweise zurückerstattet werden.
 
@@ -468,24 +468,26 @@ Die Rektorinnen oder Rektoren sowie die Lehrbetriebsvertretungen der kaufmännis
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 
-- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^8]
-- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^9]
-- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^10]
+- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^10]
+- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^11]
+- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^12]
 
 ###### § 52 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^11]
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^13]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y) und vom 23. Juni 2009 (GS 22-69).
-[^2]: GS 21-66.
+[^1]: GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y), vom 23. Juni 2009 (GS 22-69), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 622.110.
 [^3]: Fassung vom 17. Juni 2008.
-[^4]: Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
-[^5]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
-[^6]: Fassung vom 23. Juni 2009.
-[^7]: Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
-[^8]: GS 17-471.
-[^9]: GS 15-793.
-[^10]: GS 20-332.
-[^11]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 am 1. August 2009 [§ 46 Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464) in Kraft getreten.
+[^4]: Abs. 1 Bst. c in der Fassung vom 29. Oktober 2013.
+[^5]: Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
+[^6]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
+[^7]: Abs. 2 in der Fassung vom 29. Oktober 2013.
+[^8]: Fassung vom 23. Juni 2009.
+[^9]: Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^10]: GS 17-471.
+[^11]: GS 15-793.
+[^12]: GS 20-332.
+[^13]: Abl 2006 1942; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160), vom 23. Juni 2009 am 1. August 2009 [§ 46 Abs. 2, 3 und 4] bzw. am 1. August 2010 [§ 24] (Abl 2009 1464), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2563) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
