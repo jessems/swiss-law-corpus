@@ -1,21 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "441.110"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Nationalstrassen"
+title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85081/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17250"
 format: "pdf"
 ---
 
 441.110
-Kantonale Vollzugsverordnung zum Bundesgesetz über die Nationalstrassen 1
+Einführungsgesetz zum Nationalstrassengesetz (EGzNSG)
+
+1
+
 (Vom 28. März 2007)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf Art. 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen2 und auf § 40 Bst. e der Kantonsverfassung,3 nach Einsicht in Bericht
-und Vorlage des Regierungsrates,
+gestützt auf Art. 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen 2, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -23,28 +25,27 @@ I. Allgemeine Bestimmungen
 
 Zweck
 
-Diese Verordnung stellt den Bau, Ausbau, Unterhalt, Betrieb und das Verkehrsmanagement der Nationalstrassen sowie die Fertigstellung des beschlossenen
-Nationalstrassennetzes im Kanton Schwyz sicher.
+Dieses Gesetz stellt den Bau, Ausbau, Unterhalt, Betrieb und das Verkehrsmanagement der Nationalstrassen sowie die Fertigstellung des beschlossenen Nationalstrassennetzes im Kanton Schwyz sicher.
 §2
 
 Geltungsbereich
 
-Diese Verordnung gilt für die Planung, den Bau, die Benutzung, den Unterhalt
-und Betrieb sowie die Finanzierung der Nationalstrassen.
+1
+Dieses Gesetz gilt für die Planung, den Bau, die Benutzung, den Unterhalt und
+Betrieb sowie die Finanzierung der Nationalstrassen.
 2
 Die Gesetzgebung des Bundes bleibt vorbehalten.
-1
 
 II. Bau, Ausbau, Unterhalt, Betrieb und Verkehrsmanagement der Nationalstrassen
 §3
 
 Nationalstrassen
 
+1
 Die Nationalstrassen werden vom Bund festgelegt und unterstehen dem Nationalstrassenrecht. Die Nationalstrassen stehen im Eigentum des Bundes.
 2
 Der Bund ist zuständig für den Bau, den Ausbau, den Unterhalt, den Betrieb
 und das Verkehrsmanagement der Nationalstrassen.
-1
 
 §4
 
@@ -60,7 +61,7 @@ Trägerschaft oder für deren Geschäftstätigkeit. Die Aufwendungen und die Ert
 bzw. in diese einzulegen.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 1
 
@@ -83,12 +84,12 @@ III. Fertigstellung des beschlossenen Nationalstrassennetzes
 
 Nationalstrassen
 
-1
 Die Nationalstrassen mit Einschluss der Anschlussbauwerke und Nebenanlagen
 stehen bis zu deren Inbetriebnahme im Eigentum des Kantons.
 2
 Nach Inbetriebnahme der entsprechenden Anlagen werden diese ins Eigentum
 des Bundes überführt.
+1
 
 §7
 
@@ -126,7 +127,6 @@ durch Beschwerde an den Regierungsrat weitergezogen werden.
 Projektierungszonen
 a) Bekanntmachung und Auflage
 
-1
 Der Regierungsrat beantragt dem zuständigen Departement des Bundes die
 Festlegung von Projektierungszonen.
 2
@@ -134,6 +134,7 @@ Das Baudepartement gibt die Errichtung und Aufhebung von Projektierungszonen im 
 3
 Das Baudepartement legt die bereinigten Zonenpläne auf den Kanzleien der
 von der Zone betroffenen Gemeinden zur öffentlichen Einsicht auf.
+1
 
 § 11
 
@@ -166,24 +167,24 @@ Der Regierungsrat entscheidet über die Anerkennung der Ansprüche.
 
 Generelle Projekte
 
-1
 Der Regierungsrat nimmt zu den generellen Projekten im Sinne von Art. 19 des
 Bundesgesetzes Stellung.
 2
 Er holt die Vernehmlassung der zuständigen Gemeinderäte ein.
+1
 
 § 14
 
 Ausführungsprojekte
 
-1
 Für das Verfahren kommen die Bestimmungen des Bundesgesetzes über die
 Nationalstrassen zur Anwendung.
 2
 Sofern nichts anderes bestimmt ist, ist das Baudepartement die kantonal
 zuständige Stelle.
+1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -204,7 +205,6 @@ Durchführung
 Die Durchführung des Landerwerbs obliegt dem Baudepartement.
 Der Regierungsrat kann auf Antrag des Baudepartements andere Departemente
 oder Amtsstellen zum Landerwerb heranziehen.
-
 1
 2
 
@@ -248,49 +248,48 @@ Nationalstrassen überall da untersagt, wo sie das Landschaftsbild beeinträchti
 
 Anwendbare Vorschriften
 
-1
 Bau und Unterhalt der Nationalstrassen richten sich, soweit nicht Bundesrecht
-oder diese Verordnung etwas anderes bestimmen, nach der kantonalen Strassenverordnung.
+oder dieses Gesetz etwas anderes bestimmen, nach der kantonalen Strassengesetzgebung.
 2
 Die Vergebung von Bau- und Unterhaltsarbeiten richtet sich, soweit nicht das
 Bundesrecht etwas anderes bestimmt, nach den kantonalen Submissionsvorschriften.
+1
 
 III. Schlussbestimmungen
 § 23
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Vollzugsverordnung wird die kantonale Vollzugsverordnung vom 26. Oktober 19614 zum Bundesgesetz über die Nationalstrassen
-aufgehoben.
-§ 24
+Mit dem Inkrafttreten dieses Erlasses wird die kantonale Vollzugsverordnung vom
+26. Oktober 1961 3 zum Bundesgesetz über die Nationalstrassen aufgehoben.
+§ 24 4
 
-Genehmigung, Referendum, Publikation, Inkraftsetzung
+Referendum, Publikation, Inkrafttreten
 
-Diese Vollzugsverordnung bedarf der Genehmigung durch den Bundesrat.5
-Sie wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
-3
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-4
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.6
-1
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 5
+1
 
 1
 
-GS 21-118.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+21-118 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
 SR 725.11.
 3
-SRSZ 100.100.
+GS 14-547, 15-483.
 4
-GS 14-547, mit Änderung vom 22. März 1968 (GS 15-483).
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 17. Dezember
+2013.
 5
-Gemäss BG über die Genehmigung kantonaler Erlasse durch den Bund vom 15. Dezember 1989
-(AS 1991 364) entfällt die Genehmigung.
-6
-1. Januar 2008 (Abl 2007 2398).
-2
+1. Januar 2008 (Abl 2007 2398); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 5
