@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30134/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/30137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -639,7 +639,7 @@ Betrag der Steuer (Art. 45 Abs. 1 HHG)
 
 Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
 Hundehalterinnen und -halter müssen pro Hund und Jahr eine Steuer von
-70 Franken entrichten. Der Betrag muss innert 30 Tagen ab
+100 Franken entrichten. Der Betrag muss innert 30 Tagen ab
 Rechnungsstellung bezahlt werden.
 2 Die Steuer für Händlerinnen und Händler mit einem Patent wird nach
 Artikel 59 berechnet.
@@ -681,7 +681,6 @@ Ebenfalls von der Steuer befreit sind Hunde, die zur aktiven Rettung
 eingesetzt werden, wie Trümmersuchhunde, Lawinenhunde und
 Flächensuchhunde, sowie Hunde, die im Rahmen des Projekts zur
 Vorbeugung von Bissverletzungen eingesetzt werden.
-
 2
 
 Art. 56
@@ -695,6 +694,7 @@ Vorbeugung von Bissverletzungen (Prevent a bite) eingesetzt werden:
 vom Amt;
 b) für Hunde, die zur aktiven Rettung eingesetzt werden: von einer
 Institution, die vom Amt als gemeinnützig anerkannt wird;
+
 c) für Polizeihunde: von der Kantonspolizei;
 d) für Hunde von Wildhütern-Fischereiaufsehern sowie für Hunde für die
 Nachsuche von verletzten oder toten Tieren: vom Amt für Wald, Wild
@@ -723,7 +723,6 @@ Berechnung der Steuer
 Die Steuer, die Hundehändlerinnen und -händler jährlich für das
 Hundehandelspatent entrichten müssen, setzt sich aus folgenden Elementen
 zusammen:
-
 1
 
 a) einer Grundgebühr von 150 Franken;
