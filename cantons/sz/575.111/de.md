@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85371/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Verordnung über das Bestattungs- und Friedhofwesen
 (Vom 16. Januar 1990)
 
 Der Regierungsrat,
-gestützt auf § 1 Abs. 2 Buchstabe f der Verordnung über das Gesundheitswesen
-vom 9. September 19712 und Art. 53 Abs. 2 der Bundesverfassung,
+gestützt auf § 4 Abs. 2 Bst. d des Gesundheitsgesetzes vom 16. Oktober 2002, 2
 
 beschliesst:
 I. Allgemeines
@@ -32,6 +31,7 @@ und ist anwendbar auf alle Friedhöfe.
 
 Zuständigkeit
 
+1
 Jede Gemeinde ist verpflichtet, für die schickliche Bestattung der Gemeindeeinwohner zu sorgen, ferner derjenigen Auswärtigen, die in der Gemeinde verstorben sind und die in der eigenen Wohngemeinde nur mit besonders hohem
 Aufwand bestattet werden könnten.
 2
@@ -43,13 +43,11 @@ Zur Erfüllung ihrer Aufgabe verfügt die Gemeinde über einen eigenen Friedhof
 oder sichert sich vertraglich diese Berechtigung an einem privaten oder kirchlichen Friedhof. Im Vertrag sind insbesondere das Recht des Grundeigentümers
 auf Anhörung bei Erlass und Änderung des Reglements sowie die Aufsicht zu
 regeln.
-1
 
 §3
 
 Bewilligungspflicht
 
-1
 Friedhöfe sind ihrem Zweck entsprechend als Räume der Besinnung und Ruhe
 anzulegen und zu unterhalten. Besondere Aufmerksamkeit ist zu schenken der
 guten Verwesungsmöglichkeit der Leichen, der Bodenbeschaffenheit und den
@@ -59,17 +57,18 @@ Für die Anlage neuer Friedhöfe gelten die allgemeinen gesetzlichen Bestimmunge
 3
 Das vom Regierungsrat bezeichnete Departement genehmigt die Aufhebung
 bestehender öffentlicher Friedhöfe.
+1
 
 §44
 
 Aufsicht
 
-1
 Der Gemeinderat führt die Aufsicht über die öffentlichen Friedhöfe, der Kirchenrat über die Friedhöfe der Kirchgemeinden.
 2
 Der Bezirksarzt führt die Aufsicht über die privaten Friedhöfe.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -78,7 +77,6 @@ SRSZ 1.2.2011
 
 Reglemente
 
-1
 Die Gemeindeversammlung erlässt ein Friedhofreglement, bezeichnet darin die
 öffentlichen Friedhöfe und regelt damit insbesondere:
 a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
@@ -95,6 +93,7 @@ Für Friedhöfe der Kirchgemeinden erlässt die Kirchgemeindeversammlung das
 Reglement. Für private Friedhöfe kann der Träger ein Reglement erstellen.
 4
 Die Reglemente bedürfen der Genehmigung des Regierungsrates.
+1
 
 II. Friedhöfe
 §6
@@ -125,7 +124,6 @@ Gräberkontrolle einzutragen.
 
 Friedhofgebühren
 
-1
 Der Gemeinderat setzt die Gebühren fest, insbesondere für:
 a) Überlassung von Grab- und Urnenplätzen;
 b) Leichentransporte und Überführungen;
@@ -134,6 +132,7 @@ c) Beisetzungen.
 Kostendeckende Gebühren sind festzulegen für:
 a) Überlassung von Familien- und Geschlechtergräbern;
 b) Gräber von Verstorbenen, die ihren Wohnsitz ausserhalb der Gemeinde hatten, samt den zur Beisetzung nötigen Aufwendungen.
+1
 
 2
 
@@ -170,13 +169,13 @@ kremiert werden muss.
 
 Urnenbestattung
 
-1
 Urnen dürfen beigesetzt werden:
 a) in hiefür besonders vorgesehenen Anlagen;
 b) in bereits belegten Gräbern der gleichen Familie oder nahestehender Personen in einer Tiefe von höchstens 60 cm.
 2
 Den Angehörigen ist gestattet, die Aschenurne ausserhalb des Friedhofes aufzubewahren. Solche Urnen können nachträglich im Friedhof beigesetzt werden,
 sofern das Siegel über dem Verschluss der Urne unverletzt ist.
+1
 
 § 13
 
@@ -192,7 +191,7 @@ a) Länge und Breite
 b) Tiefe bei Erdbestattung 120 cm
 c) Tiefe bei Urnenbestattung 60 cm
 d) Zwischenraum zwischen zwei Gräbern 30 cm
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -225,7 +224,8 @@ Jeglicher Sargschmuck muss aus Material sein, das sich im Boden abbaut.
 Leichengewand und Beigaben
 
 Die Leiche ist mit Stoffen einzukleiden, die sich im Boden abbauen.
-Gemeinderat und Kirchenrat können weitere Bestimmungen über Grabbeigaben erlassen.
+Gemeinderat und Kirchenrat können weitere Bestimmungen über Grabbeigaben
+erlassen.
 
 1
 2
@@ -256,6 +256,7 @@ IV. Graböffnungen
 
 Grabesruhe
 
+1
 Die Grabesruhe beträgt bei Erdbestattung zwanzig Jahre, bei Urnenbestattung
 zehn Jahre.
 2
@@ -264,7 +265,6 @@ Grabesruhe im Einzelfall verkürzen.
 3
 Wird ein Grab nach Ablauf der Sperrfrist geöffnet und ist die Leiche nicht
 vollständig verwest, so erfolgt in der Regel eine Wiederbeisetzung.
-1
 
 4
 
@@ -283,6 +283,7 @@ Bewilligung zur Bestattung und Kremation
 Bestattung und Kremation sind bewilligungspflichtig.
 Die Bewilligung wird von der von der Gemeinde bezeichneten Amtsstelle erteilt
 und setzt eine ärztliche Todesbescheinigung voraus.
+
 1
 2
 
@@ -310,43 +311,43 @@ Bezirksarzt.
 
 Wartefrist
 
-1
 Leichen sollen frühestens 48 Stunden, spätestens aber 120 Stunden nach
 dem Eintritt des Todes bestattet oder kremiert werden.
 2
 Vorbehalten bleiben besondere Anordnungen der Untersuchungsbehörden oder
 des Bezirksarztes, insbesondere bei Gefahr übertragbarer Krankheiten.
+1
 
 VI. Schlussbestimmungen
 § 26
 
 Missstände
 
-1
 Entspricht ein Friedhof den gesundheitspolizeilichen und umweltschützerischen Vorschriften nicht, so hat der Pflichtige die nötigen Massnahmen zu treffen.
 2
 Werden die Missstände nicht behoben, kann der Regierungsrat das Notwendige
 auf Kosten des Pflichtigen ausführen lassen oder den Friedhof für die weitere
 Benützung schliessen.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
 575.111
-§ 27
+§ 27 13
 
 Strafbestimmungen
 
-Übertretungen dieser Verordnung werden gemäss § 33 der Verordnung über das
-Gesundheitswesen vom 9. September 1971 mit Haft oder Busse bestraft.
+Übertretungen dieser Verordnung werden gemäss § 55 des Gesundheitsgesetzes
+vom 16. Oktober 2002 14 mit Busse bestraft.
 § 28
 
 Aufhebung bisherigen Rechts
 
 1
 Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März
-193513 wird aufgehoben.
+1935 15 wird aufgehoben.
 2
 Die Gemeinden passen ihre Reglemente über die Friedhöfe mit der nächsten
 Revision, längstens aber innerhalb von fünf Jahren nach Inkrafttreten dieser
@@ -359,19 +360,19 @@ behalten ihre Gültigkeit bis zum ordentlichen Vertragsablauf.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 1990 in Kraft.14 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. März 1990 in Kraft. 16 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
+
 GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003
-(Zivilstandsverordnung, GS 20-438) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS
-22-131u).
+(Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22131u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 571.110.
 3
 GS 11-291.
 4
+
 GS 11-291.
-5
 Abs. 3 in der Fassung vom 15. Dezember 1998.
 6
 Abs. 2 in der Fassung vom 15. Dezember 1998.
@@ -383,14 +384,23 @@ Abs. 2 in der Fassung vom 15. Dezember 1998.
 Fassung vom 7. Dezember 2010.
 10
 Abs. 2 in der Fassung vom 12. November 2003.
+5
+
 11
-Abs. 1 in der Fassung vom 7. Dezember 2010.
 12
-Fassung vom 7. Dezember 2010.
 13
-GS 11-291.
 14
-Änderungen vom 12. November 2003 sind am 1. Januar 2004 (Abl 2003 1838) und vom 7.
-Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+15
+16
+
+Abs. 1 in der Fassung vom 7. Dezember 2010.
+Fassung vom 7. Dezember 2010.
+Fassung vom 17. Dezember 2013.
+SRSZ 571.110.
+GS 11-291.
+
+Änderungen vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838), vom 7. Dezember
+2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) in Kraft getreten.
 
 6
