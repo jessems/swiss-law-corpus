@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "333.111"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/333.111/versions/1630/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/333.111/versions/1921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Rechte und Pflichten der Patientinnen und Patienten
 
 (Patientenverordnung, PatV)
 
-Vom 11.11.2009 (Stand 01.01.2013)
+Vom 11.11.2009 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -132,15 +132,7 @@ beschliesst:
 
 <sup>2</sup> Zuständige Stelle, die von der betroffenen oder einer ihr nahe stehenden Person gemäss § 29 Abs. 2 GesG schriftlich angerufen werden kann, ist die Kindes- und Erwachsenenschutzbehörde. \*
 
-###### § 15 Forschung
-
-<sup>1</sup> Forschungsuntersuchungen sind auf das wissenschaftlich und therapeutisch Notwendige zu beschränken. Sie unterstehen der medizinisch-ethischen Kontrolle eines Gremiums, das nicht direkt an der Untersuchung beteiligt ist.
-
-<sup>2</sup> Forschungsuntersuchungen an nicht handlungsfähigen Personen sind nur dann erlaubt, wenn sie aus medizinischen Gründen nicht an handlungsfähigen Personen ausgeführt werden können.
-
-<sup>3</sup> Über Aufklärung, Zustimmung und Verlauf der Forschungsuntersuchung ist ein schriftliches Protokoll zu führen.
-
-<sup>4</sup> Personen, die sich für Forschungsuntersuchungen zur Verfügung stellen, darf kein Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene Kosten und Erwerbsausfall.
+###### § 15 \* …
 
 ###### § 16 Obduktion
 
@@ -256,6 +248,7 @@ Dr. Grünenfelder
 | 30.05.2012 | 01.01.2013 | § 19 Abs. 2 | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 21 Abs. 2 | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 23 Abs. 2 | geändert | 2012/6-07 |
+| 06.11.2013 | 01.01.2014 | § 15 | aufgehoben | 2013/7-25 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -272,6 +265,7 @@ Dr. Grünenfelder
 | § 10 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 10a | 30.05.2012 | 01.01.2013 | eingefügt | 2012/6-07 |
 | § 14 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 15 | 06.11.2013 | 01.01.2014 | aufgehoben | 2013/7-25 |
 | § 19 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 21 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 23 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
