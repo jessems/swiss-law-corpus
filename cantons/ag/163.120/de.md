@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "163.120"
 title: "Dekret über die Aargauische Pensionskasse"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/467/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/1926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1314"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Aargauische Pensionskasse
 
 (Pensionskassendekret)
 
-Vom 05.12.2006 (Stand 01.01.2008)
+Vom 05.12.2006 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -31,6 +31,8 @@ beschliesst:
 
 <sup>2</sup> Die APK hat ihren Sitz in Aarau.
 
+<sup>3</sup> Die APK wird im Kapitaldeckungsverfahren geführt. Sie bilanziert in geschlossener Kasse (Art. 65 BVG). \*
+
 ###### § 2 Zweck
 
 <sup>1</sup> Die APK versichert im Rahmen der bundesrechtlichen Vorschriften die Mitglieder des Obergerichts, die Angestellten und Beamten des Kantons und seiner selbstständigen Anstalten sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität.
@@ -41,17 +43,17 @@ beschliesst:
 
 ###### § 3 Selbstständigkeitsbereich
 
-<sup>1</sup> Die APK ist im Rahmen dieses Dekrets und der damit verbundenen finanziellen Vorgaben und der bundesrechtlichen Bestimmungen in der Gestaltung ihrer Leistungen und deren Finanzierung wie auch in ihrer Organisation frei.
+<sup>1</sup> Die APK ist im Rahmen dieses Dekrets und der bundesrechtlichen Bestimmungen in der Gestaltung ihrer Leistungen und deren Finanzierung wie auch in ihrer Organisation frei. \*
 
-# 2. Vorsorgeplan
+# 2. Eckwerte des Kernplans \*
 
-###### § 4 Grundsätze
+###### § 4 Vorsorgepläne \*
 
-<sup>1</sup> Im Vorsorgereglement wird unter Berücksichtigung der in den §§ 5–11 enthaltenen Eckwerte der Kernplan für die Mitglieder des Obergerichts, die Angestellten und Beamten des Kantons sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, festgelegt.
+<sup>1</sup> Die APK legt unter Berücksichtigung der in den §§ 5–11 enthaltenen Eckwerte den Kernplan für die Mitglieder des Obergerichts, die Angestellten und Beamten des Kantons sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, fest. \*
 
-<sup>2</sup> Die APK kann für einzelne Personalgruppen Zusatzpläne vorsehen, sofern diese von den Arbeitgebenden und den Versicherten vollumfänglich finanziert werden.
+<sup>2</sup> Für einzelne Personalgruppen kann die APK auf Verlangen Zusatzpläne vorsehen. \*
 
-<sup>3</sup> Für die selbstständigen Anstalten und die angeschlossenen Arbeitgebenden kann ein vom Kernplan abweichender Vorsorgeplan festgelegt werden. Entstehen dadurch höhere Vorsorgekosten, sind diese von den Arbeitgebenden und ihren Versicherten vollumfänglich zu finanzieren.
+<sup>3</sup> Für die selbstständigen Anstalten und die angeschlossenen Arbeitgebenden können im Rahmen der bundesrechtlichen Bestimmungen vom Kernplan abweichende Vorsorgepläne festgelegt werden. \*
 
 ###### § 5 Versicherter Lohn
 
@@ -75,14 +77,15 @@ beschliesst:
 
 | Alter | Spargutschriften in % des versicherten Lohnes |
 |---|---|
-| 25–34 | 12 |
-| 35–39 | 16 |
-| 40–44 | 18 |
-| 45–49 | 20 |
-| 50–54 | 22 |
-| 55–65 | 24 |
+| 20–24 \* | 6 |
+| 25–34 | 13.5 \* |
+| 35–39 | 17.5 \* |
+| 40–44 | 19.5 \* |
+| 45–49 | 21.5 \* |
+| 50–54 | 23.5 \* |
+| 55–65 | 25.5 \* |
 
-<sup>3</sup> Der Zinssatz für das Sparguthaben wird jährlich vom Vorstand aufgrund der Ertragsmöglichkeiten auf den Vermögensanlagen und der Wertschwankungsreserven der APK festgelegt. Er soll in der Regel 2 Prozentpunkte über der Entwicklung der Teuerung liegen.
+<sup>3</sup> … \*
 
 ###### § 8 Altersleistungen
 
@@ -112,81 +115,65 @@ beschliesst:
 
 <sup>3</sup> Die Invalidenkinderrente beträgt 25 % der vollen Invalidenrente.
 
-# 3. Finanzierung
+# 3. … \*
 
 ###### § 11 Beiträge
 
-<sup>1</sup> Die Spargutschriften, die Todesfall- und die Invalidenleistungen werden mit Beiträgen der Arbeitgebenden und der Versicherten finanziert. Der Anteil der Arbeitgebenden beträgt rund 60 % der gesamten Beiträge.
+<sup>1</sup> Die Spargutschriften, die Todesfall- und die Invalidenleistungen werden mit Beiträgen des Kantons und der Versicherten finanziert. Der Anteil des Kantons beträgt rund 60 % der gesamten Beiträge. \*
 
-<sup>2</sup> Für die selbstständigen Anstalten und die angeschlossenen Arbeitgebenden kann ein anderer Anteil festgelegt werden. Der Beitrag der Arbeitgebenden muss jedoch stets mindestens so gross sein wie das Total der Beiträge ihrer Versicherten.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Zusatzpläne nach § 4 Abs. 2 kann ein anderer Anteil der Arbeitgebenden festgelegt werden. Der Beitrag der Arbeitgebenden für den Zusatzplan muss jedoch stets mindestens so gross sein wie das Total der Versichertenbeiträge der betreffenden Personalgruppe.
+<sup>3</sup> Für Zusatzpläne gemäss § 4 Abs. 2 kann ein anderer Anteil der Arbeitgebenden festgelegt werden. \*
 
-###### § 12 Vermögen
+###### § 12 \* …
 
-<sup>1</sup> Das Vermögen der APK wird durch die Einlagen, die Beiträge der Arbeitgebenden und der Versicherten, durch freiwillige Zuwendungen der Arbeitgebenden und Dritter sowie durch die Erträge auf dem Vermögen geäufnet.
-
-<sup>2</sup> Das Vermögen darf nur zu Vorsorgezwecken verwendet werden und ist unter Beachtung der bundesrechtlichen Vorschriften nach anerkannten Grundsätzen zu verwalten. Einzelheiten werden im Anlagereglement festgelegt.
-
-###### § 13 Finanzierungssystem und Bilanzierung
-
-<sup>1</sup> Die APK wird im Kapitaldeckungsverfahren geführt. Sie bilanziert in geschlossener Kasse (Art. 69 Abs. 1 BVG).
+###### § 13 \* …
 
 # 4. Organisation
 
 ###### § 14 Organe der APK
 
-<sup>1</sup> Die Organe der APK sind
+<sup>1</sup> Die Organe der APK sind die Delegiertenversammlung, der Vorstand und die Geschäftsleitung. \*
 
-- a) die Delegiertenversammlung,
-- b) der Vorstand,
-- c) die Geschäftsleitung.
+- a) \* …
+- b) \* …
+- c) \* …
 
 ###### § 15 Delegiertenversammlung
 
-<sup>1</sup> Die Delegiertenversammlung vertritt die Versicherten sowie die Rentnerinnen und Rentner. Sie setzt sich aus 60 bis 100 Delegierten zusammen, wobei die einzelnen Versichertenkategorien und die Rentnerinnen und Rentner angemessen zu berücksichtigen sind.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Delegierten werden von den Versicherten und den Rentnerinnen und Rentnern für die Dauer von vier Jahren gewählt. Die Zahl der Delegierten, das Wahlverfahren, die Aufgaben und die Rechte der Delegiertenversammlung sind im Organisationsreglement festgelegt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Delegiertenversammlung ist zuständig für den Erlass und die Änderung des Vorsorge- und des Organisationsreglements. Der Grosse Rat genehmigt das Vorsorgereglement.
+<sup>3</sup> Das Organisationsreglement legt Wahl, Organisation und Zuständigkeiten der Delegiertenversammlung fest. \*
 
 ###### § 16 Vorstand
 
-<sup>1</sup> Der Vorstand besteht aus maximal 10 Mitgliedern, die je zur Hälfte vom Regierungsrat und von der Delegiertenversammlung bestimmt werden. Die Zahl der Mitglieder, die Wahl und die Einzelheiten zu den Aufgaben des Vorstandes sind im Organisationsreglement festgelegt.
+<sup>1</sup> Der Vorstand ist das oberste, paritätisch zusammengesetzte Organ der APK und nimmt die Gesamtleitung der APK gemäss Art. 51a BVG wahr. \*
 
-<sup>2</sup> Der Vorstand konstituiert sich selbst.
+<sup>1<sup>bis</sup></sup> Er besteht aus maximal 10 Mitgliedern, die je zur Hälfte vom Regierungsrat und von der Delegiertenversammlung gewählt werden, und konstituiert sich selbst. \*
 
-<sup>3</sup> Die Amtsdauer des Vorstandes beträgt vier Jahre.
+<sup>1<sup>ter</sup></sup> Er regelt die Organisation der APK gemäss den bundesrechtlichen Vorschriften im Organisationsreglement. \*
 
-<sup>4</sup> Der Vorstand ist zuständig für die strategische Führung der APK und vertritt diese nach aussen. Der Vorstand hat insbesondere folgende Aufgaben:
+<sup>2</sup> … \*
 
-- a) Er erstellt das Vorsorge- und das Organisationsreglement, damit diese der Delegiertenversammlung zur Behandlung und zum Beschluss vorgelegt werden können,
-- b) er erlässt die Zusatzpläne, die vom Kernplan abweichenden Vorsorgepläne und die übrigen für die Durchführung der beruflichen Vorsorge notwendigen Reglemente und Anweisungen,
-- c) er nimmt in Absprache mit dem Regierungsrat einzelne Personalgruppen von der Beitrittspflicht aus,
-- d) er schliesst die Anschlussvereinbarungen ab,
-- e) er überträgt die laufende Geschäftsführung einer Geschäftsleitung und bezeichnet die Personen, welche die APK rechtsverbindlich vertreten.
+<sup>3</sup> Die Amtsdauer beträgt vier Jahre. \*
+
+<sup>4</sup> … \*
 
 ###### § 17 Geschäftsleitung
 
 <sup>1</sup> Die Geschäftsleitung wird vom Vorstand angestellt. Aufgaben und Kompetenzen der Geschäftsleitung werden vom Vorstand geregelt.
 
-###### § 18 Kontrolle
+###### § 18 Prüfung \*
 
-<sup>1</sup> Der Vorstand bestimmt die Kontrollstelle für die jährliche Prüfung der Geschäftsführung, des Rechnungswesens und der Vermögensanlage gemäss Art. 53 Abs. 1 und 5 BVG.
+<sup>1</sup> Die Revisionsstelle und der Experte oder die Expertin für berufliche Vorsorge werden vom Vorstand bestimmt und erfüllen die Aufgaben nach der Bundesgesetzgebung sowie nach fachlich anerkannten Grundsätzen und Richtlinien. \*
 
-<sup>2</sup> Der Vorstand bestimmt die Expertin oder den Experten für berufliche Vorsorge für die periodische Überprüfung der APK gemäss Art. 53 Abs. 2 BVG.
+<sup>2</sup> … \*
 
 # 5. Übergangsbestimmungen
 
-###### § 19 Ausfinanzierung
-
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Dekrets wird die APK durch den Kanton, die selbstständigen Anstalten und die angeschlossenen Arbeitgebenden so ausfinanziert, dass sie einen Deckungsgrad von 100 % nach Art. 44 der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV2) vom 18. April 1984[^4] erreicht. Zusätzlich wird durch den Kanton, die selbständigen Anstalten und die angeschlossenen Arbeitgebenden die notwendige Wertschwankungsreserve ausfinanziert.
-
-<sup>2</sup> Die Berechnungen werden von unabhängigen Experten auf der Basis des Jahresabschlusses vor Inkrafttreten dieses Dekrets durchgeführt.
-
-<sup>3</sup> Regierungsrat und APK regeln die Einzelheiten der Ausfinanzierung sowie die finanzielle Abwicklung des vom Grossen Rat zu beschliessenden Finanzierungskonzepts in einem Vertrag.
-
-<sup>4</sup> Die Garantie des Kantons und der Gemeinden gemäss § 6 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^5] entfällt im Zeitpunkt der vollständigen Ausfinanzierung gemäss § 19 Abs. 1.
+###### § 19 \* …
 
 ###### § 20 Arbeitgeberbeitragsreserve zur Absicherung der Wertschwankungsreserve
 
@@ -205,41 +192,7 @@ beschliesst:
 
 <sup>6</sup> Weitere Details regelt der Vorstand im Reglement der AGBR für die Absicherung der Wertschwankungsreserve.
 
-###### § 21 Versicherte
-
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Dekrets wird den Versicherten ein anfängliches Sparguthaben in der Höhe der Austrittsleistung gutgeschrieben, berechnet am Vortag des Inkrafttretens nach §§ 41<sup>bis</sup> Abs. 2 und 54<sup>ter</sup> der Versicherungsbedingungen der APK (Wahrung der wohlerworbenen Rechte).
-
-<sup>2</sup> Ausstehende Einkaufsgelder gemäss § 5 und Eintrittsleistungen gemäss § 6 der Versicherungsbeingungen der APK sind weiter zu entrichten.
-
-<sup>3</sup> Für alle Versicherten wird mit einer Modellrechnung das Sparguthaben bestimmt, welches notwendig wäre, um bei unveränderter versicherter Besoldung nach § 3 der Versicherungsbedingungen der APK am Vortag des Inkrafttretens, den Spargutschriften nach § 7 Abs. 2 dieses Dekrets, einem Zinssatz von 2 % und dem für das Alter 63 massgebenden Umwandlungssatz dieselbe Altersrente zu erreichen, wie sie gemäss §§ 16 und 25 der Versicherungsbedingungen der APK im Alter 63 versichert war. Eine allfällige positive Differenz zum anfänglichen Sparguthaben wird denjenigen Versicherten mit mindestens 3 vollendeten Dienstjahren gemäss folgender Abstufung zusätzlich gutgeschrieben, bei denen bei Inkrafttreten dieses Dekrets die Summe gebildet aus der Anzahl der vollendeten Lebens- und zwei Fünftel der vollendeten Dienstjahre mindestens 50 ergibt (Wahrung des Besitzstandes):
-
-| Summe von Alter + (0.4 x Dienstjahre) | Zusatzgutschrift in % der Differenz |
-|---|---|
-| Unter 50 | 0 % |
-| Unter 51 | 9 % |
-| Unter 52 | 16 % |
-| Unter 53 | 23 % |
-| Unter 54 | 30 % |
-| Unter 55 | 37 % |
-| Unter 56 | 44 % |
-| Unter 57 | 51 % |
-| Unter 58 | 58 % |
-| Unter 59 | 65 % |
-| Unter 60 | 72 % |
-| Unter 61 | 79 % |
-| Unter 62 | 86 % |
-| Unter 63 | 93 % |
-| ab 63 | 100 % |
-
-Den Versicherten mit vollendetem 60. Lebensjahr und mindestens drei vollendeten Dienstjahren bei Inkrafttreten dieses Dekrets wird unabhängig der obigen Tabelle die ganze Zusatzgutschrift gewährt.
-
-<sup>4</sup> Die selbstständigen Anstalten und die angeschlossenen Arbeitgebenden können für ihre Versicherten mit der APK eine abweichende Zusatzgutschrift vereinbaren.
-
-<sup>5</sup> Die Zusatzgutschrift ist von den Arbeitgebenden zu finanzieren.
-
-<sup>6</sup> Die Zusatzgutschrift wird separat ausgewiesen und gleich verzinst wie das Sparguthaben. Für jedes Jahr nach Inkrafttreten dieses Dekrets wird das Sparguthaben um einen Fünftel der Zusatzgutschrift und den Zinsertrag erhöht. Die Zusatzgutschrift wird bei Eintritt eines Vorsorgefalls dem Sparguthaben, hingegen bei einem Arbeitgeberwechsel der betreffenden Arbeitgeberbeitragsreserve gutgeschrieben.
-
-<sup>7</sup> Für die von der Besitzstandswahrung profitierenden Versicherten reduzieren sich die Beiträge ab dem vollendeten 63. Altersjahr um den Prozentsatz der Zusatzgutschrift gemäss Absatz 3.
+###### § 21 \* …
 
 ###### § 22 Rentnerinnen und Rentner
 
@@ -249,17 +202,9 @@ Den Versicherten mit vollendetem 60. Lebensjahr und mindestens drei vollendeten 
 
 <sup>3</sup> Laufende Teuerungszulagen gemäss Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964 werden in der bisherigen Höhe weiter bezahlt. Mit Inkrafttreten dieses Dekrets geht diese Zahlungsverpflichtung an die APK über. Der Kanton überweist der APK das dafür notwendige Vorsorgekapital zuzüglich der dafür notwendigen Wertschwankungsreserve.
 
-###### § 23 Änderung der Rechtsform der APK
+###### § 23 \* …
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Dekrets wird die APK in eine selbstständige öffentlichrechtliche Anstalt mit eigener Rechtspersönlichkeit umgewandelt.
-
-<sup>2</sup> Die bisherigen Organe bleiben bis zum Ende der laufenden Amtsdauer im Amt und erlassen die für die Organisation und Durchführung der beruflichen Vorsorge notwendigen Reglemente und Anweisungen.
-
-###### § 24 Überweisung der Kapitalien
-
-<sup>1</sup> Bis zum Zeitpunkt des Inkrafttretens dieses Dekrets sind die von der APK provisorisch berechneten Kosten für die Ausfinanzierung (§ 19 Abs. 1), für die Besitzstandswahrung (§ 20 Abs. 3) und für die Ausrichtung der Teuerungszulagen (§ 21 Abs. 3) an die APK zu überweisen.
-
-<sup>2</sup> Massgebend für die Verzinsung der Differenz zwischen den provisorisch und definitiv berechneten Kosten ist der von der Schweizerischen Nationalbank erhobene Zinssatz für 8-jährige Kantonsanleihen.
+###### § 24 \* …
 
 # 6. Schlussbestimmungen
 
@@ -271,9 +216,9 @@ Den Versicherten mit vollendetem 60. Lebensjahr und mindestens drei vollendeten 
 
 <sup>1</sup> Es sind aufgehoben:
 
-- a) das Dekret über die Regelung der Beziehungen des Staates zur Aargauischen Beamtenpensionskasse vom 28. Oktober 1924[^6],
-- b) § 6 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^7],
-- c) das Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964[^8].
+- a) das Dekret über die Regelung der Beziehungen des Staates zur Aargauischen Beamtenpensionskasse vom 28. Oktober 1924[^4],
+- b) § 6 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^5],
+- c) das Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964[^6].
 
 Aarau, 5. Dezember 2006
 
@@ -285,7 +230,7 @@ Protokollführer
 
 Schmid
 
-*Inkrafttreten: 1. Januar 2008*[^9]
+*Inkrafttreten: 1. Januar 2008*[^7]
 
 2007 S. 273
 
@@ -294,19 +239,99 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 05.12.2006 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 273 |
+| 12.11.2013 | 01.01.2014 | § 1 Abs. 3 | eingefügt | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 3 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | Titel 2. | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 4 | Titel geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 4 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 4 Abs. 2 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 4 Abs. 3 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "20–24" | eingefügt | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "25–34" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "35–39" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "40–44" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "45–49" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "50–54" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 2, Tabelle, "55–65" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 7 Abs. 3 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | Titel 3. | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 11 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 11 Abs. 2 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 11 Abs. 3 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 12 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 13 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 14 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 14 Abs. 1, lit. a) | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 14 Abs. 1, lit. b) | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 14 Abs. 1, lit. c) | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 15 Abs. 1 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 15 Abs. 2 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 15 Abs. 3 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 1<sup>bis</sup> | eingefügt | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 1<sup>ter</sup> | eingefügt | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 2 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 3 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 16 Abs. 4 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 18 | Titel geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 18 Abs. 1 | geändert | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 18 Abs. 2 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 19 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 21 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 23 | aufgehoben | 2013/7-29 |
+| 12.11.2013 | 01.01.2014 | § 24 | aufgehoben | 2013/7-29 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2006 | 01.01.2008 | Erstfassung | 2007 S. 273 |
+| § 1 Abs. 3 | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 3 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| Titel 2. | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 4 | 12.11.2013 | 01.01.2014 | Titel geändert | 2013/7-29 |
+| § 4 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 4 Abs. 2 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 4 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "20–24" | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "25–34" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "35–39" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "40–44" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "45–49" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "50–54" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "55–65" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 3 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| Titel 3. | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 11 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 11 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 11 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 12 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 13 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 14 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 14 Abs. 1, lit. a) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 14 Abs. 1, lit. b) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 14 Abs. 1, lit. c) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 15 Abs. 1 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 15 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 15 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 16 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 16 Abs. 1<sup>bis</sup> | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 16 Abs. 1<sup>ter</sup> | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 16 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 16 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 16 Abs. 4 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 18 | 12.11.2013 | 01.01.2014 | Titel geändert | 2013/7-29 |
+| § 18 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 18 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 19 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 21 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 23 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 24 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 
 [^1]: SAR 153.100
 [^2]: SR 831.40
 [^3]: SR 831.20
-[^4]: SR 831.411.1
-[^5]: SAR 413.310
-[^6]: AGS Bd. 2 S. 324
-[^7]: AGS 2003 S. 139 (SAR 413.310)
-[^8]: AGS Bd. 6 S. 161; 1998 S. 261
-[^9]: RRB vom 7. November 2007
+[^4]: AGS Bd. 2 S. 324
+[^5]: AGS 2003 S. 139 (SAR 413.310)
+[^6]: AGS Bd. 6 S. 161; 1998 S. 261
+[^7]: RRB vom 7. November 2007
