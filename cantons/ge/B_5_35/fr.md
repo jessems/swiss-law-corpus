@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 35"
 title: "Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179919/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/179921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31879"
 format: "pdf"
 ---
@@ -40,8 +40,8 @@ b) se voient reconnaître par la Caisse au minimum 30 années de cotisations et 
 3° 55 ans révolus ou plus en 2021 et 2022,
 4° 56 ans révolus ou plus en 2023 et 2024,
 5° 57 ans révolus ou plus en 2025 et 2026.
-2 La rente de pont-retraite est octroyée à la condition que le bénéficiaire ait préalablement demandé à la Caisse le versement irrévocable d'une pension de retraite ordinaire,
-différée jusqu'à l'âge de 58 ans.
+2 La rente de pont-retraite est octroyée à la condition que le bénéficiaire ait préalablement demandé à la Caisse le versement irrévocable d'une pension de retraite ordinaire, différée
+jusqu'à l'âge de 58 ans.
 Art. 3 Montant et durée du paiement de la rente pont-retraite
 1 Le montant de la rente de pont-retraite est égal à la pension de retraite due par la Caisse à l'âge de 58 ans, compte tenu d'une durée d'assurance complète.
 2 Le taux moyen d'activité à l'échéance déterminant pour le calcul de la rente pont-retraite est celui acquis au jour du droit à l'ouverture du pont-retraite.
@@ -59,7 +59,7 @@ obligatoirement, ou indirectement par renvoi d'une autre loi, par la loi génér
 médicaux, du 4 décembre 1997, la loi sur l'instruction publique, du 6 novembre 1940, la loi sur l'université, du 13 juin 2008, ou la loi cantonale sur les Hautes écoles spécialisées, du
 19 mars 1998.
 Art. 7 Cumul et surassurance
-1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses 2/3, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier
+1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses ⅔, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier
 traitement brut indexé pour une activité à 100%.
 2 Les autres revenus à prendre en compte sont les rémunérations au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, pour toute activité salariée
 ou indépendante, privée ou publique, les prestations de remplacement de ces rémunérations en cas de maladie ou d'accident ainsi que toutes indemnités, tous jetons de présence ou
@@ -86,15 +86,16 @@ Art. 11 Paiement des prestations
 
 Chapitre III Financement
 Art. 12 Financement par l’Etat
-1 Pour les bénéficiaires du pont-retraite, les capitaux de prévoyance libérés en raison de l’augmentation de l’âge de la retraite sont affectés, annuellement, à une provision de
-financement structurel de la Caisse, rémunérée à 3,25%.
-2 La part de la cotisation ordinaire à charge de l’Etat est réduite du montant affecté annuellement par la Caisse à la provision de financement structurel. La somme des cotisations de
-l’employeur doit toutefois être au moins égale à la somme des cotisations payées par les assurés à la Caisse.
+1 Pour les bénéficiaires du pont-retraite, les capitaux de prévoyance libérés en raison de l’augmentation de l’âge de la retraite sont affectés, mensuellement, à une provision de
+financement structurel de la Caisse, rémunérée à 2,50%.(1)
+2 La part de la cotisation ordinaire à charge de l’Etat est réduite du montant affecté mensuellement par la Caisse à la provision de financement structurel. La somme des cotisations
+annuelles de l’employeur doit toutefois être au moins égale à la somme des cotisations annuelles payées par les assurés à la Caisse.(1)
 3 Le montant libéré par la réduction de la cotisation de l’Etat à la Caisse est affecté au financement de la rente de pont-retraite.
 4 En cas d’excédent au niveau du capital libéré, le solde reste acquis au bénéficiaire du pont sous forme de capital retraite.
 5 Dès l’épuisement de la provision pour financement structurel, la cotisation de l’Etat est à nouveau portée au niveau défini par les statuts de la Caisse.
 
-Chapitre IV Capitaux libérés en faveur des collaborateurs ne bénéficiant pas du pont-retraite
+Chapitre IV Capitaux libérés en faveur des collaborateurs ne bénéficiant pas
+du pont-retraite
 Art. 13 Capitaux de couverture libérés précédemment affectés à la couverture de prestations en faveur des non bénéficiaires du pont-retraite
 1 Les capitaux de prévoyance libérés en raison du report de l'âge de la retraite et précédemment affectés à la couverture des prestations aux assurés qui ne bénéficient pas d'une
 rente de pont-retraite leur sont acquis, sous la forme d'une prestation de sortie complémentaire.
@@ -123,6 +124,11 @@ fonctionnaires de police et de la prison
 
 03.12.2010
 
-Modification : néant
-
 01.01.2011
+
+04.10.2013
+
+01.01.2014
+
+Modifications :
+1. n.t. : 12/1, 12/2
