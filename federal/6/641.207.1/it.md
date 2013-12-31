@@ -4,8 +4,8 @@ sr: "641.207.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/834"
 title: "Ordinanza del DFF dell' 11 dicembre 2009 concernente l'interesse moratorio e rimuneratorio"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20120101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,15 @@ concernente l’interesse moratorio e rimuneratorio
 
 641.207.1
 
-dell’11 dicembre 2009 (Stato 1° gennaio 2012)
+dell’11 dicembre 2009 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 74 capoverso 4 della legge del 18 marzo 20051 sulle dogane (LD);
-visti gli articoli 187 capoverso 1 e 188 capoverso 2 dell’ordinanza del
-1° novembre 20062 sulle dogane (OD);
-visto l’articolo 108 della legge del 12 giugno 20093 sull’IVA (LIVA),
+visti gli articoli 187 capoverso 1 e 188 capoverso 2 dell’ordinanza del 1° novembre
+20062 sulle dogane (OD);
+visto l’articolo 108 della legge del 12 giugno 20093 sull’IVA (LIVA);
+visto l’articolo 22 capoverso 3 della legge federale del 21 giugno 19964
+sull’imposizione degli oli minerali (LIOm),5
 ordina:
 Art. 1
 
@@ -40,18 +42,54 @@ in caso di pagamento tardivo dei tributi doganali secondo l’articolo 74 capove
 c.
 
 in caso di pagamento tardivo delle imposte dovute in base alla legge del
-2 settembre 19994 sull’IVA;
+2 settembre 19996 sull’IVA;
 
 d.
 
 in caso di pagamento tardivo delle imposte dovute in base all’ordinanza del
-22 giugno 19945 sull’IVA;
+22 giugno 19947 sull’IVA;
 
 e.
 
 in caso di pagamento tardivo delle imposte dovute in base al decreto del
-Consiglio federale del 29 luglio 19416 che istituisce un’imposta sulla cifra
-d’affari.
+Consiglio federale del 29 luglio 19418 che istituisce un’imposta sulla cifra
+d’affari;
+
+f.9
+
+in caso di pagamento tardivo delle imposte dovute in base alla LIOm.
+
+RU 2009 6835
+1
+RS 631.0
+2
+RS 631.01
+3
+RS 641.20
+4
+RS 641.61
+5
+Nuovo testo giusta l’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
+l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
+6
+[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
+2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
+all. n. II 5. RU 2009 5203 art. 110]
+7
+[RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
+8
+[CS 6 178; RU 1950 1467 art. 4, 5, 1954 1316 art. 2, 1958 471, 1959 1343 art. 11
+n. IV 1625 n. I lett. b 1699, 1971 941, 1973 644 n. II 2 1061, 1974 1857 all. n. 28, 1982
+142, 1987 2474, 1992 288 all. n. 27. RU 1994 1464 art. 82]
+9
+Introdotta dall’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
+l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
+
+1
+
+641.207.1
+
+Imposte
 
 2 Il tasso di interesse annuo ammonta al:
 
@@ -71,32 +109,9 @@ d.
 
 6 % dal 1° luglio 1990 al 31 dicembre 1994;
 
-RU 2009 6835
-1
-RS 631.0
-2
-RS 631.01
-3
-RS 641.20
-4
-[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
-2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
-all. n. II 5. RU 2009 5203 art. 110]
-5
-[RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
-6
-[CS 6 178; RU 1950 1467 art. 4, 5, 1954 1316 art. 2, 1958 471, 1959 1343 art. 11
-n. IV 1625 n. I lett. b 1699, 1971 941, 1973 644 n. II 2 1061, 1974 1857 all. n. 28, 1982
-142, 1987 2474, 1992 288 all. n. 27. RU 1994 1464 art. 82]
-
-1
-
-641.207.1
 e.
 
-Imposte
-
-5 % fino al 30 giugno 1990.7
+5 % fino al 30 giugno 1990.10
 
 3 L’interesse moratorio viene riscosso unicamente se ammonta ad almeno 100 fran-
 
@@ -118,13 +133,15 @@ capoverso 3 LD e l’articolo 188 OD;
 
 c.
 
-in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 19998 sull’IVA;
+in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 199911 sull’IVA;
 
 d.
 
 in caso di rimborso tardivo delle imposte dovute in base all’ordinanza del
-22 giugno 19949 sull’IVA.
+22 giugno 199412 sull’IVA;
 
+e.13 in caso di restituzione tardiva dell’imposta sugli oli minerali e del supplemento fiscale sugli oli minerali gravante i carburanti secondo l’articolo 106a
+dell’ordinanza del 20 novembre 199614 sull’imposizione degli oli minerali.
 2 Il tasso di interesse annuo ammonta al:
 
 a.
@@ -137,28 +154,19 @@ b.
 
 c.
 
-5 % dal 1° gennaio 1995 al 31 dicembre 2009.10
+5 % dal 1° gennaio 1995 al 31 dicembre 2009.15
 
 3 L’interesse rimuneratorio viene corrisposto unicamente se ammonta ad almeno
 
 100 franchi.
-Art. 3
 
-Diritto previgente: abrogazione
-
-L’ordinanza del DFF del 4 aprile 200711 concernente l’interesse moratorio e rimuneratorio è abrogata.
-Art. 4
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2010.
-
-7
-8
-
-9
 10
 11
+
+12
+13
+14
+15
 
 2
 
@@ -168,6 +176,35 @@ Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° 
 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
 all. n. II 5. RU 2009 5203 art. 110]
 [RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
+Introdotta dall’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
+l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
+RS 641.611
 Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6203).
+
+Interesse moratorio e rimuneratorio. O del DFF
+
+Art. 3
+
+641.207.1
+
+Diritto previgente: abrogazione
+
+L’ordinanza del DFF del 4 aprile 200716 concernente l’interesse moratorio e rimuneratorio è abrogata.
+Art. 4
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2010.
+
+16
+
 [RU 2007 1801]
+
+3
+
+641.207.1
+
+4
+
+Imposte
