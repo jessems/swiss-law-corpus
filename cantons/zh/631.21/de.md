@@ -1,31 +1,32 @@
 ---
 jurisdiction: "ZH"
 number: "631.21"
-title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2012 und 2013"
+title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2014 und 2015"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/631.21-076.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/631.21-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22321"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2012 und 2013
+Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2014 und 2015
 
-(vom 13. Dezember 2011)[^1]
+(vom 16. Dezember 2013)[^1]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 14. September 2011[^2] und der Finanzkommission vom 24. November 2011[^3],
+nach Einsichtnahme in die Anträge des Regierungsrates vom 18. September 2013[^2] und der Finanzkommission vom 21. November 2013[^3],
 
 beschliesst:
 
-Der Steuerfuss für die Jahre 2012 und 2013 wird auf 100% der einfachen Staatssteuer festgesetzt.
+Der Steuerfuss für die Jahre 2014 und 2015 wird auf 100% der einfachen Staatssteuer festgesetzt.
 
 # Frühere Steuerfüsse:
 
-| 2010 und 2011 | 100% | ( OS 65, 8 ) |
+| 2012 und 2013 | 100% | ( OS 67, 1 ) |
 |---|---|---|
+| 2010 und 2011 | 100% | ( OS 65, 8 ) |
 | 2008 und 2009 | 100% | ( OS 62, 599 ) |
 | 2006 und 2007 | 100% | ( OS 60, 567 ) |
 | 2003 bis 2005 | 100% | ( OS 57, 396 ) |
@@ -34,6 +35,6 @@ Der Steuerfuss für die Jahre 2012 und 2013 wird auf 100% der einfachen Staatsst
 | 1994 bis 1996 | 108% | ( OS 52, 577 ) |
 | 1991 bis 1993 | 108% | ( OS 51, 391 ) |
 
-[^1]: OS 67, 1.
-[^2]: ABl 2011, 2701.
-[^3]: ABl 2011, 3491.
+[^1]: OS 69, 1.
+[^2]: ABl 2013-09-27.
+[^3]: ABl 2013-11-29.
