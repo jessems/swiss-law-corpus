@@ -3,569 +3,450 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118845/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/118877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
 
+1
+
 410.211
-11 décembre 1985
 
 Décret
 concernant l'élection des délégués au Synode de l'Eglise réformée
 évangélique
+du 11.12.1985 (état au 01.01.2014)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 64 de la loi du 6 mai 1945 sur l'organisation des cultes (loi sur les cultes [RSB 410.11]),
+vu l'article 64 de la loi du 6 mai 1945 sur l'organisation des cultes (loi sur les
+cultes1)),
 sur proposition du Conseil-exécutif,
 décrète:
-Article premier
+Art. 1
 Champ d'application
-Le présent décret règle la procédure pour l'élection des délégués au Synode de l'Eglise réformée
-évangélique dans le ressort territorial délimité à l'article 61, 1er alinéa de la loi sur les cultes [RSB 410.11].
+1
+Le présent décret règle la procédure d’élection de renouvellement général
+des délégués au Synode de l’Eglise réformée évangélique dans le ressort
+territorial délimité à l’article 61, alinéa 1 LEgl. *
 Art. 2
 Cercles électoraux
-1 Sont considérés comme cercles électoraux les arrondissements ecclésiastiques selon l'article 62, 1er
+1
+Sont considérés comme cercles électoraux
+ecclésiastiques selon l'article 62, 1er alinéa LEgl. *
 
-alinéa de la loi sur les cultes [RSB 410.11].
-2 L'article 2 de la Convention entre les Etats de Berne et de Soleure du 23 septembre 1958 concernant la
+les
 
-situation confessionnelle des paroisses réformées évangéliques du Bucheggberg et des districts de
-Soleure, Lebern et Kriegstetten (Convention Berne-Soleure [RSB 411.232.12]) est réservé.
-3 La délimitation des cercles électoraux figure à l'appendice I au présent décret.
+arrondissements
 
+2
+
+L'article 2 de la Convention entre les Etats de Berne et de Soleure du 23
+septembre 1958 concernant la situation confessionnelle des paroisses
+réformées évangéliques du Bucheggberg et des districts de Soleure, Lebern et
+Kriegstetten (Convention Berne-Soleure2)) est réservé.
+3
+
+La délimitation des cercles électoraux figure à l'appendice 1 au présent
+décret.
 Art. 3
 Nombre des délégués; répartition des sièges
-1 Le nombre des délégués et les principes appliqués pour la répartition des sièges sont fixés dans la
+1
+Le nombre des délégués et les principes appliqués pour la répartition des
+sièges sont fixés dans la Constitution de l'Eglise.
+2
 
-Constitution de l'Eglise.
-2 Le calcul du nombre de sièges auquel chaque cercle électoral a droit s'effectue d'après les résultats
+La répartition des sièges entre les différents cercles électoraux est fonction du
+nombre des fidèles. *
 
-officiels du dernier recensement fédéral.
+1)
+
+RSB 410.11
+RSB 411.232.12
+* Tableaux des modifications à la fin du document
+1985 d 418 | f 435
+2)
+
+410.211
+
+2
+
+3
+
+Les fidèles sont recensés tous les dix ans. Dans le canton de Berne, le
+service compétent de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques est responsable de procéder au recensement. Dans le
+canton de Soleure, l’Eglise nationale réformée évangélique en est chargée. *
 Art. 4
-Renouvellement général et élections complémentaires
-1 Le renouvellement général du Synode a lieu tous les quatre ans. Le Synode fixe le début et le terme de
+Elections de renouvellement général *
+1
+Le renouvellement général du Synode a lieu tous les quatre ans. Le Synode
+fixe le début et le terme de la période de fonction.
+2
 
-la période de fonction.
-2 Les élections en renouvellement sont organisées avant l'expiration de la période de fonction.
-3 Les sièges devenus vacants en cours de période sont repourvus pour le reste de la période. Des
+Les élections de renouvellement sont organisées avant l'expiration de la
+période de fonction. *
+3
 
-élections complémentaires sont organisées une fois, tout au plus, avant chaque session du Synode.
+…*
+
 Art. 5
 Droit de vote et éligibilité
-1 Le droit de vote et l'éligibilité sont régis par les dispositions de l'article 63 de la loi sur les cultes [RSB
+1
+Le droit de vote et l'éligibilité sont régis par les dispositions de l'article 63
+LEgl. *
+2
 
-410.11].
-2 L'article 2 de la Convention Berne-Soleure [RSB 411.232.12] est réservé.
+L'article 2 de la Convention Berne-Soleure1) est réservé.
 
 Art. 6
 Fixation des élections
-1 Les élections au Synode sont fixées par ordonnance du Conseil synodal. L'ordonnance est notifiée aux
+1
+Les élections au Synode sont fixées par ordonnance du Conseil synodal.
+L'ordonnance est notifiée aux paroisses et aux arrondissements
+ecclésiastiques soixante jours au moins avant le scrutin et publiée par la
+Direction de la justice, des affaires communales et des affaires ecclésiastiques
+dans les Feuilles officielles cantonales. *
+2
 
-paroisses et aux arrondissements ecclésiastiques soixante jours au moins avant le scrutin et publiée par la
+Simultanément, la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques communique l’ordonnance aux préfectures
+compétentes selon l’appendice 2 au présent décret. Celles-ci en assurent la
+publication dans les feuilles officielles d’avis. *
+3
 
-Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993]
-dans les Feuilles officielles cantonales.
-2 Simultanément, la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+a
+b
+c
 
-communique l'ordonnance aux préfectures compétentes selon l'appendice II au présent décret. Celles-ci
-en assurent la publication dans les feuilles officielles d'avis. [Teneur du 26. 1. 2010]
-3 L'ordonnance contient au moins les indications suivantes:
+1)
 
-–
-
+L'ordonnance contient au moins les indications suivantes: *
 date du scrutin et, le cas échéant, date d'un deuxième tour de scrutin;
-
-–
-
 délai de remise des candidatures à la préfecture compétente;
+pour les élections de renouvellement général, le nombre des délégués à
+élire dans chaque cercle électoral.
 
-–
+RSB 411.232.12
 
-pour les élections en renouvellement général, le nombre des délégués à élire dans chaque cercle
-électoral.
+3
+
+410.211
 
 Art. 7
 Candidatures
-1 L'organe compétent de l'arrondissement ecclésiastique dépose les candidatures. Les synodes
+1
+L'organe compétent de l'arrondissement ecclésiastique dépose les
+candidatures. Les synodes d'arrondissement prévoient dans leurs règlements
+des dispositions concernant la répartition des sièges et la protection des
+minorités.
+2
 
-d'arrondissement prévoient dans leurs règlements des dispositions concernant la répartition des sièges et
-la protection des minorités.
-2 D'autres candidatures peuvent être présentées par les conseils de paroisse faisant partie du cercle
+D'autres candidatures peuvent être présentées par les conseils de paroisse
+faisant partie du cercle électoral ou par cinquante personnes au moins
+habilitées à voter en matière ecclésiastique dans le cercle électoral.
+3
 
-électoral ou par cinquante personnes au moins habilitées à voter en matière ecclésiastique dans le cercle
-électoral.
-3 De concert avec les conseils de paroisse, le préfet compétent examine si les candidats proposés sont
-
-éligibles et écarte ceux qui ne le sont pas. Des candidatures complémentaires doivent être présentées
-dans un délai à fixer par le préfet.
+De concert avec les conseils de paroisse, le préfet compétent examine si les
+candidats proposés sont éligibles et écarte ceux qui ne le sont pas. Des
+candidatures complémentaires doivent être présentées dans un délai à fixer
+par le préfet.
 Art. 8
 Procédure électorale ordinaire
-1 Si le nombre des candidats annoncés dépasse celui des délégués à élire, le préfet compétent donne
+1
+Si le nombre des candidats annoncés dépasse celui des délégués à élire, le
+préfet compétent donne connaissance des candidatures déposées aux
+conseils de paroisse des cercles électoraux concernés en leur enjoignant de
+procéder à une élection publique.
+2
 
-connaissance des candidatures déposées aux conseils de paroisse des cercles électoraux concernés en
-leur enjoignant de procéder à une élection publique.
-2 L'élection a alors lieu dans les cercles électoraux concernés, selon la procédure électorale ordinaire, en
+L'élection a alors lieu dans les cercles électoraux concernés, selon la
+procédure électorale ordinaire, en Assemblées paroissiales ou aux urnes, là où
+cela est prévu.
+3
 
-Assemblées paroissiales ou aux urnes, là où cela est prévu.
-3 Au demeurant les dispositions de l'ordonnance concernant les registres des votants ainsi que les
+…*
 
-élections et votations en matière ecclésiastique [Abrogée, actuellement O du 19. 10. 2011 sur les rapports de
-travail des titulaires de poste d'ecclésiastique ou d'ecclésiastique auxiliaire (OREA); RSB 414.311] seront
-appliquées par analogie.
 Art. 9
 Deuxième tour de scrutin
-1 Si un deuxième tour de scrutin doit être organisé, le préfet prend les dispositions nécessaires.
-2 Le deuxième tour de scrutin se déroule selon la même procédure qu'au premier tour.
+1
+Si un deuxième tour de scrutin doit être organisé, le préfet prend les
+dispositions nécessaires.
+2
 
+Le deuxième tour de scrutin se déroule selon la même procédure qu'au
+premier tour.
 Art. 10
 Election tacite
-1 Si, à l'expiration du délai d'inscription, le nombre des candidats ne dépasse pas celui des délégués à
+1
+Si, à l'expiration du délai d'inscription, le nombre des candidats ne dépasse
+pas celui des délégués à élire dans le cercle électoral en question, le préfet
+déclare élus les candidats inscrits.
 
-élire dans le cercle électoral en question, le préfet déclare élus les candidats inscrits.
-2 Si le nombre des candidats inscrits est inférieur à celui des sièges à pourvoir, les candidats proposés
+410.211
 
-sont déclarés élus. Une nouvelle procédure électorale est ordonnée pour les autres sièges.
+4
+
+2
+
+Si le nombre de candidats ou de candidates ne dépasse pas celui des
+délégués ou des déléguées à élire dans le cercle électoral en question, les
+candidats inscrits ou les candidates inscrites sont déclarés élus. Les sièges
+restés vacants sont pourvus au moyen d’élections complémentaires au sens
+de l’article 63, alinéa 3 LEgl. *
 Art. 11
 Procès-verbaux d'élection
-Une copie du procès-verbal de l'élection doit être adressée à la préfecture compétente avec les bulletins
-de vote sous pli scellé. L'autre copie doit être transmise au secrétaire du conseil de paroisse pour les
-archives de la paroisse.
+1
+Une copie du procès-verbal de l'élection doit être adressée à la préfecture
+compétente avec les bulletins de vote sous pli scellé. L'autre copie doit être
+transmise au secrétaire du conseil de paroisse pour les archives de la
+paroisse.
 Art. 12
-
 Résultats des élections
-1 Le préfet détermine les résultats des élections sur la base des procès-verbaux d'élection. A cet égard,
+1
+Le préfet détermine les résultats des élections sur la base des procèsverbaux d’élection. Les dispositions de la législation sur les droits politiques
+sont applicables par analogie. *
+2
 
-les dispositions du décret du 5 mai 1980 sur les droits politiques [RSB 141.11] et de l'ordonnance y relative
-du 10 décembre 1980 [RSB 141.112] sont applicables par analogie.
-2 Sitôt les résultats connus, le préfet informe les élus de leur élection. Il transmet les actes à
+Sitôt les résultats connus, le préfet informe les élus de leur élection. Il
+transmet les actes à l'Administration centrale de l'Eglise à Berne.
+3
 
-l'Administration centrale de l'Eglise à Berne.
-3 Les bulletins de vote sont conservés à la préfecture jusqu'à l'expiration du délai de recours.
-
+Les bulletins de vote sont conservés à la préfecture jusqu'à l'expiration du
+délai de recours.
 Art. 13
 Refus de l'élection
-Le candidat élu peut refuser son élection. Le cas échéant, le refus de l'élection doit être communiqué par
-écrit au Conseil synodal dans un délai de huit jours.
+1
+Le candidat élu peut refuser son élection. Le cas échéant, le refus de
+l'élection doit être communiqué par écrit au Conseil synodal dans un délai de
+huit jours.
 Art. 14
 Publication
-Le Conseil synodal publie les résultats de chaque élection en renouvellement général ou complémentaire
-dans la partie officielle des Feuilles officielles. Il conviendra à cet égard d'attirer l'attention sur les
-possibilités de recours selon l'article 15.
+1
+Le Conseil synodal publie les résultats de chaque élection de renouvellement
+général ou complémentaire dans la partie officielle des Feuilles officielles. Il
+conviendra à cet égard d'attirer l'attention sur les possibilités de recours selon
+l'article 15. *
 Art. 15
-Recours [Teneur du 17. 9. 1992]
-1 Les recours concernant l'élection de délégués doivent être adressés au Conseil synodal dans un délai
+Recours *
+1
+Les recours concernant l'élection de délégués doivent être adressés au
+Conseil synodal dans un délai de dix jours.
+2
+3
 
-de dix jours.
-2 ... [Abrogé le 17. 9. 1992]
-3 Le Conseil synodal transmet les recours accompagnés d'un rapport au Synode qui statue en dernière
+…*
 
-instance cantonale [Teneur du 29. 10. 2008] .
+Le Conseil synodal transmet les recours accompagnés d'un rapport au
+Synode qui statue en dernière instance cantonale. *
+
+5
+
+410.211
+
 Art. 16
 Validation des résultats d'élection
-Le Synode constate (valide) impérativement et définitivement les résultats apurés des élections en se
-fondant sur un rapport du Conseil synodal.
+1
+Le Synode constate (valide) impérativement et définitivement les résultats
+apurés des élections en se fondant sur un rapport du Conseil synodal.
 Art. 17
 Dispositions pénales
-Les dispositions de l'article 96 de la loi du 5 mai 1980 sur les droits politiques [RSB 141.1] sont valables
-par analogie, pour autant que les dispositions pénales des règlements de paroisse ne soient pas
-applicables.
+1
+Les dispositions de l’article 169 de la loi du 5 juin 2012 sur les droits
+politiques1) sont valables par analogie, pour autant que les dispositions pénales
+des règlements de paroisse ne soient pas applicables. *
 Art. 18
 Entrée en vigueur
-1 Le présent décret entre en vigueur [1. 7. 1986] en même temps que les modifications apportées aux
+1
+Le présent décret entre en vigueur 2) en même temps que les modifications
+apportées aux articles 63 et 64 LEgl. *
+2
 
-articles 63 et 64 de la loi sur les cultes.
-2 Le décret du 9 février 1982 concernant la délimitation des cercles électoraux et l'élection des délégués
+Le décret du 9 février 1982 concernant la délimitation des cercles électoraux
+et l'élection des délégués au Synode de l'Eglise réformée évangélique est
+abrogé à la même date.
 
-au Synode de l'Eglise réformée évangélique est abrogé à la même date.
-Berne, 11 décembre 1985
-Au nom du Grand Conseil,
-le président:Rentsch
-le vice-chancelier: Lundsgaard-Hansen
-Annexe I
-à l'article 2, alinéa 3 [Teneur du 14. 12. 2011]
-Délimitation des cercles électoraux [Teneur du 14. 12. 2011]
+T1 Dispositions transitoires de la modification du 04.09.2012 *
+Art. T1-1 *
+1
+La délimitation des cercles électoraux au sens de l'annexe 1 s'applique pour
+la première fois lors des élections de renouvellement général de 2014.
+2
+
+Les fidèles seront recensés pour la première fois en 2020 en vertu de l'article
+3, alinéa 3.
+
+A1 Annexe 1 à l'article 2, alinéa 3
+Art. A1-1 * Délimitation des cercles électoraux
+1
+
 Cercle électoral
 
 Paroisses
 
-Districts
+1. Jura
 
-1. Interlaken-Oberhasli
+Bévilard, Bienne, paroisse française (paroisse
+générale de Bienne), Corgémont-Cortébert,
+Courtelary-Cormoret, Court, Diesse, Grandval,
+La Ferrière, La Neuveville, Moutier, Nods,
+Reconvilier, Renan, Rondchâtel, Saint-Imier,
+Sonceboz-Sombeval, Sonvilier, Sornetan,
+Tavannes, Tramelan, Villeret
 
-Beatenberg
-Brienz
-Grindelwald
-Gsteig-Interlaken
-Habkern
-Lauterbrunnen
-Leissigen
-Ringgenberg BE
-Unterseen
-Gadmen
-Guttannen
-Innertkirchen
-Meiringen
+1)
+2)
 
-Interlaken
-Oberhasli
+RSB 141.1
+1.7.1986
 
-2. Frutigen-Niedersimmental
+410.211
 
-Adelboden
-Aeschi
-Frutigen
-Kandergrund-Kandersteg
-Reichenbach i. K.
-Därstetten
-Diemtigen
-Erlenbach i. S.
-Oberwil i. S.
-Reutigen
-Spiez
+6
+
+Cercle électoral
+
+Paroisses
+
+2. Seeland
+
+Aarberg, Arch, Bargen, Biel, Deutschsprachige
+Kirchgemeinde (paroisse générale de Bienne),
+Büren a. A. und Meienried, Bürglen, Diessbach,
+Erlach-Tschugg, Gampelen-Gals, Gottstatt,
+Grossaffoltern, Ins, Kallnach-Niederried,
+Kappelen-Werdt, Lengnau, Leuzigen, Lyss,
+Nidau, Peterlen, Pilgerweg Bielersee,
+Radelfingen, Rapperswil-Bangerten, Rüti bei
+Büren, Schüpfen, Seedorf, SiselenFinsterhennen, Sutz, Täuffelen, VinelzLüscherz, Walperswil-Bühl, Wengi b. Büren
+
+3. Haute-Argovie
+
+Aarwangen, Bleienbach, Dürrenroth, Eriswil,
+Herzogenbuchsee, Huttwil, Langenthal, Lotzwil,
+Madiswil, Melchnau, Niederbipp, Oberbipp,
+Roggwil, Rohrbach, Seeberg, Thunstetten,
+Ursenbach, Walterswil, Wangen an der Aare,
+Wynau, Wyssachen
+
+4. Bas-Emmental
+
+Bätterkinden, Burgdorf, Hasle b. Burgdorf,
+Heimiswil, Hindelbank, Kirchberg, Koppigen,
+Krauchthal, Oberburg, Utzenstorf, Wynigen
+
+5. Haut-Emmental
+
+Affoltern i.E., Eggiwil, Langnau i.E., Lauperswil,
+Lützelflüh, Röthenbach i.E., Rüderswil,
+Rüegsau, Schangnau, Signau, Sumiswald,
+Trachselwald, Trub, Trubschachen, Wasen i.E.
+
+6. Berne-Mittelland septentrional
+
+Bolligen, Ferenbalm, paroisse bernofribourgeoise, Frauenkappelen, GrafenriedFraubrunnen, Ittigen, Jegenstorf-Urtenen,
+Kerzers, paroisse berno-fribourgeoise,
+Kirchlindach, Laupen, Limpach, Meikirch,
+Mühleberg, Münchenbuchsee-Moosseedorf,
+Münchenwiler-Clavaleyres, Bernisch Murten,
+Neuenegg, Ostermundigen, Stettlen, Vechigen,
+Wohlen bei Bern, Worb, Zollikofen
+
+7. Berne ville
+
+Bethlehem, Bümpliz, Frieden, Heiliggeist,
+Johannes, Markus, Matthäus Bern und
+Bremgarten, Münster, Nydegg, Paulus, Petrus,
+Paroisse de l'Eglise française réformée
+
+7
+
+410.211
+
+Cercle électoral
+
+Paroisses
+
+8. Berne-Mittelland méridional
+
+Belp, Belpberg und Toffen, Biglen, Gerzensee,
+Grosshöchstetten, Guggisberg, Kehrsatz,
+Kirchdorf, Köniz, Konolfingen, Linden,
+Münsingen, Muri-Gümligen, Oberbalm,
+Oberdiessbach, Riggisberg-Rüti, Rüeggisberg,
+Rüschegg, Schlosswil, Schwarzenburg,
+Thurnen, Walkringen, Wichtrach, Zimmerwald
+
+9. Thoune
+
+Amsoldingen, Blumenstein, Buchen,
+Buchholterberg, Goldiwil-Schwendibach
+(paroisse générale de Thoune), GurzelenSeftigen, Heimberg, Hilterfingen, Reutigen,
+Schwarzenegg, Sigriswil, Steffisburg,
+Thierachern, Thoune, Paroisse française
+(paroisse générale de Thoune), ThunLerchenfeld (paroisse générale de Thoune),
+Thun-Stadt (paroisse générale de Thoune),
+Thun-Strättligen (paroisse générale de
+Thoune), Wattenwil-Forst *
+
+10. Haut-Simmental et Gessenay
+
+Boltigen, Gsteig b. Gstaad, Lauenen, Lenk,
+Saanen, St. Stephan, Zweisimmen
+
+11. Frutigen et Bas-Simmental
+
+Adelboden, Aeschi-Krattigen, Därstetten,
+Diemtigen, Erlenbach i.S., Frutigen,
+Kandergrund-Kandersteg, Oberwil im
+Simmental, Reichenbach im Kandertal, Spiez,
 Wimmis
 
-Frutigen
-Bas-Simmental
+12. Interlaken-Oberhasli
 
-3. Obersimmental-Saanen
+Beatenberg, Brienz, Gadmen, Grindelwald,
+Gsteig-Interlaken, Guttannen, Habkern,
+Innertkirchen, Lauterbrunnen, LeissigenDärligen, Meiringen, Ringgenberg, Unterseen
 
-Boltigen
-Lenk
-St. Stephan
-Zweisimmen
-Gsteig
-Lauenen
-Saanen
+13. Soleure
 
-Haut-Simmental
-Gessenay
+Aetingen-Mühledorf, Biberist-Gerlafingen,
+Grenchen-Bettlach, Lüsslingen, Messen,
+Oberwil bei Büren, Soleure, Wasseramt
 
-4. Thun
+A2 Annexe 2 à l'article 6, alinéa 2
+Art. A2-1 * Préfectures dont dépendent les cercles électoraux
+1
 
-Thun-Stadt
-Thun-Strättligen
-Thun-Lerchenfeld
-Thun-Goldiwil-Schwendibach
-Thoune, paroisse française
-Amsoldingen
-Blumenstein
-Buchen
-Buchholterberg
-Heimberg [Introduit le 7. 5. 1987]
-Hilterfingen
-Sigriswil
-Schwarzenegg
-Steffisburg
-Thierachern
+410.211
 
-Thoune (paroisse française:
-Thoune et Bas- Simmental)
+8
 
-5. Seftigen
-
-Belp
-Gerzensee
-Gurzelen
-Kirchdorf BE
-Riggisberg
-Rüeggisberg
-Thurnen
-Wattenwil
-Zimmerwald
-
-Seftigen
-Thoune
-
-[Teneur du 14. 12. 2011]
-
-6. Schwarzenburg [Teneur du 14. Guggisberg
-12. 2011]
-Rüschegg
-Schwarzenburg
-
-Schwarzenburg
-
-7. Bern-Stadt
-
-Markus
-Johannes
-Nydegg
-Münster
-Petrus
-Paroisse française
-Matthäus (incl. Bremgarten)
-Paulus
-Heiliggeist
-Frieden
-Bümpliz
-Bethlehem
-
-Berne (paroisse française:
-Berne, Seftigen, Laupen,
-Fraubrunnen, Aarberg,
-Konolfingen)
-
-8. Bolligen
-
-Bolligen
-Muri-Gümligen
-Stettlen
-Vechigen
-
-Berne
-
-9. Köniz
-
-Kehrsatz
-Köniz
-Oberbalm
-
-Seftigen
-Berne
-
-10. Zollikofen
-
-Kirchlindach
-Wohlen bei Bern
-Zollikofen
-Jegenstorf
-Münchenbuchsee
-
-Berne
-Fraubrunnen
-
-11. Konolfingen
-
-Biglen
-Grosshöchstetten
-Konolfingen
-Linden
-Münsingen
-Oberdiessbach
-Schlosswil
-Walkringen
-Wichtrach
-Worb
-
-Konolfingen
-
-12. Oberemmental
-
-Eggiwil
-Langnau i. E.
-Lauperswil
-Röthenbach i. E.
-Rüderswil
-Schangnau
-Signau
-Trub
-Trubschachen
-Affoltern i. E.
-Lützelflüh
-Rüegsau
-Sumiswald
-Trachselwald
-Wasen
-
-Signau
-Trachselwald
-
-13. Burgdorf-Fraubrunnen
-
-Burgdorf
-Hasle b. B.
-Heimiswil
-Hindelbank
-Kirchberg
-Koppigen
-Krauchtal
-Oberburg
-Wynigen
-Bätterkinden
-Grafenried
-Limpach
-Utzenstorf
-
-Berthoud
-Fraubrunnen
-
-14. Oberaargau
-
-Herzogenbuchsee
-Niederbipp
-Oberbipp
-Seeberg Wangen a. d. A.
-Aarwangen
-Bleienbach
-Langenthal
-Lotzwil
-Madiswil
-Melchnau
-Roggwil
-Rohrbach
-Thunstetten
-Ursenbach
-Wynau
-Dürrenroth
-Eriswil
-Huttwil
-Walterswil BE
-Wyssachen
-
-Wangen
-Aarwangen
-Trachselwald
-
-15. Laupen
-
-Ferenbalm
-Frauenkappelen
-Bernisch-Murten
-Laupen
-Mühleberg
-Bernisch-Kerzers
-Neuenegg
-
-Laupen
-
-16. Aarberg [Teneur du 14. 12.
-
-Aarberg
-Bargen BE
-Grossaffoltern
-Kallnach
-Kappelen-Werdt
-Lyss
-Meikirch
-Radelfingen
-Rapperswil BE
-Schüpfen
-Seedorf BE
-Walperswil
-
-Aarberg
-Nidau
-Fraubrunnen
-
-Arch
-Büren a. d. A.
-Diessbach b. B.
-Lengnau BE
-Leuzigen
-Pieterlen
-Rüti b. B.
-Wengi
-
-Büren
-
-2011]
-
-17. Büren
-
-18. Seeland [Teneur du 14. 12.
-2011]
-
-19. Biel [Teneur du 14. 12. 2011]
-
-Erlach
-Gampelen
-Ins
-Siselen
-Vinelz
-Gottstatt
-Pilgerweg Bielersee
-Täuffelen
-
-Cerlier
-Nidau
-
-Biel, Deutschsprachige
-Kirchgemeinde (GKG)
-Nidau
-Sutz
-
-Bienne
-Nidau
-
-20. Bienne-Jura bernois [Teneur Bienne, Paroisse française
-du 14. 12. 2011]
-(paroisse générale)
-Diesse
-La Neuveville
-Nods
-Corgémont-Cortébert
-Courtelary-Cormoret
-La Ferrière
-Renan BE
-Saint-Imier
-Sonceboz-Sombeval
-Sonvilier
-Tramelan
-Villeret
-Bévilard
-Court
-Grandval
-Moutier
-Sornetan
-Reconvilier
-Rondchâtel
-Tavannes
-21. Bucheggberg
-
-Messen (bernisch-solothurnisch)
-Oberwil b. B. (bernischsolothurnisch)
-Aetingen-Mühledorf
-Lüsslingen
-
-22. Kriegstetten
-
-Biberist-Gerlafingen
-Derendingen
-
-23. Lebern
-
-Grenchen-Bettlach
-
-24. Solothurn
-
-Solothurn
-
-Bienne
-La Neuveville
-Courtelary
-Moutier
-Laufon
-
-Annexe II [Teneur du 28. 3. 2006]
-au décret du 11 décembre 1985 concernant l'élection des délégués au Synode de l'Eglise réformée
-évangélique
-Liste des préfectures compétentes
-Cercle électoral
+Cercle électoral en matière ecclésiastique
 
 Préfecture
 
-1. Interlaken-Oberhasli
+1. Jura
 
-Interlaken-Oberhasli
+Jura bernois
 
-2. Frutigen-Bas-Simmental
+2. Seeland
 
-Frutigen-Bas-Simmental
+Biel/Bienne
 
-3. Haut-Simmental-Gessenay
+3. Haute-Argovie
 
-Haut-Simmental-Gessenay
+Haute-Argovie
 
-4. Thoune
+4. Bas-Emmental
 
-Thoune
+Emmental
 
-5. Seftigen
+5. Haut-Emmental
 
-Berne-Mittelland
+Emmental
 
-6. Schwarzenburg
+6. Berne-Mittelland septentrional
 
 Berne-Mittelland
 
@@ -573,102 +454,385 @@ Berne-Mittelland
 
 Berne-Mittelland
 
-8. Bolligen
+8. Berne-Mittelland méridional
 
 Berne-Mittelland
 
-9. Köniz
+9. Thoune
 
-Berne-Mittelland
+Thoune
 
-10. Zollikofen
+10. Haut-Simmental et Gessenay
 
-Berne-Mittelland
+Haut-Simmental et Gessenay
 
-11. Konolfingen
+11. Frutigen et Bas-Simmental
 
-Berne-Mittelland
+Frutigen et Bas-Simmental
 
-12. Haut-Emmental
+9
 
-Emmental
+410.211
 
-13. Berthoud-Fraubrunnen
+Cercle électoral en matière ecclésiastique
 
-Emmental
+Préfecture
 
-14. Haute-Argovie
+12. Interlaken-Oberhasli
 
-Haute-Argovie
+Interlaken-Oberhasli
 
-15. Laupen
+13. Soleure
 
-Berne-Mittelland
-
-16. Aarberg
-
-Seeland
-
-17. Büren
-
-Seeland
-
-18. Seeland
-
-Seeland
-
-19. Bienne
-
-Biel/Bienne
-
-20. Bienne-Jura bernois
-
-Jura bernois
-
-21. Bucheggberg
-
-conformément à la convention conclue le 23
+Conformément à la convention conclue le 23
 décembre 1958 entre les Etats de Berne et de
 Soleure
 
-22. Kriegstetten
+Berne, le 11 décembre 1985
 
-conformément à la convention conclue le 23
-décembre 1958 entre les Etats de Berne et de
-Soleure
+Au nom du Grand Conseil,
+le président:Rentsch
+le vice-chancelier: Lundsgaard-Hansen
 
-23. Lebern
+410.211
 
-conformément à la convention conclue le 23
-décembre 1958 entre les Etats de Berne et de
-Soleure
+10
 
-24. Soleure
+Tableau des modifications par date de décision
+Décision
+11.12.1985
+07.05.1987
 
-conformément à la convention conclue le 23
-décembre 1958 entre les Etats de Berne et de
-Soleure
+Entrée en
+vigueur
+01.07.1986
+01.07.1987
 
-Appendice
-11.12.1985 D
-BL 1985/435; en vigueur dès le 1. 7. 1986
-Modifications
-7.5.1987 D
-BL 1987/180; D concernant la division de la paroisse réformée évangélique de Steffisburg en deux
-paroisses autonomes, Heimberg et Steffisburg (art. 5); en vigueur dès le 1. 7. 1987
-17.9.1992 D
-BL 1992/346; en vigueur dès le 15. 12. 1992
-10.11.1993 O
-BL 1993/714; en vigueur dès le 1. 1. 1994
-28.3.2006 D
-ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
-(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
-29.10.2008 O
-ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
-procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
-26.1.2010 D
-ROB 10–84 (II.); D sur les droits politiques (DDP); en vigueur dès le 1. 1. 2011
-14.12.2011 L
+17.09.1992
+17.09.1992
+10.11.1993
+10.11.1993
+28.03.2006
+29.10.2008
+26.01.2010
+14.12.2011
+05.06.2012
+05.06.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
 
-ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
-vigueur dès le 1. 1. 2012
+15.12.1992
+15.12.1992
+01.01.1994
+01.01.1994
+01.01.2010
+01.01.2009
+01.01.2011
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. A1-1 al. 1,
+Tableau, "9.
+Thoune" /
+"Paroisses"
+Art. 15
+Art. 15 al. 2
+Art. 6 al. 1
+Art. 6 al. 2
+Art. A2-1
+Art. 15 al. 3
+Art. 6 al. 2
+Art. A1-1
+Art. 12 al. 1
+Art. 17 al. 1
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 4
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 6 al. 3
+Art. 8 al. 3
+Art. 10 al. 2
+Art. 14 al. 1
+Art. 18 al. 1
+Titre T1
+Art. T1-1
+Art. A1-1
+Art. A2-1
+
+première version
+modifié
+
+1985 d 418 | f 435
+1987 d 175 | f 180
+
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+
+1992 d 332 | f 346
+1992 d 332 | f 346
+1993 d 696 | f 714
+1993 d 696 | f 714
+08-135
+08-123
+10-84
+12-7
+13-69
+13-69
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+
+11
+
+410.211
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+11.12.1985
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+04.09.2012
+10.11.1993
+10.11.1993
+26.01.2010
+04.09.2012
+04.09.2012
+04.09.2012
+05.06.2012
+04.09.2012
+17.09.1992
+17.09.1992
+29.10.2008
+05.06.2012
+04.09.2012
+04.09.2012
+04.09.2012
+14.12.2011
+04.09.2012
+07.05.1987
+
+Entrée en
+vigueur
+01.07.1986
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.1994
+01.01.1994
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+15.12.1992
+15.12.1992
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
+01.07.1987
+
+Texte législatif
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 4
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 3
+Art. 10 al. 2
+Art. 12 al. 1
+Art. 14 al. 1
+Art. 15
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 17 al. 1
+Art. 18 al. 1
+Titre T1
+Art. T1-1
+Art. A1-1
+Art. A1-1
+Art. A1-1 al. 1,
+Tableau, "9.
+Thoune" /
+"Paroisses"
+Art. A2-1
+Art. A2-1
+
+première version
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+
+1985 d 418 | f 435
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+13-13
+1993 d 696 | f 714
+1993 d 696 | f 714
+10-84
+13-13
+13-13
+13-13
+13-69
+13-13
+1992 d 332 | f 346
+1992 d 332 | f 346
+08-123
+13-69
+13-13
+13-13
+13-13
+12-7
+13-13
+1987 d 175 | f 180
+
+28.03.2006
+04.09.2012
+
+01.01.2010
+01.01.2014
+
+modifié
+modifié
+
+08-135
+13-13
