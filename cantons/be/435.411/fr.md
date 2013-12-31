@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/114542/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/114547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -741,47 +741,117 @@ spécialisée bernoise.
 analogie aux dispositions de la présente loi.
 3 Le Conseil-exécutif règle les modalités du rattachement et les exceptions à la présente loi par contrat.
 
-5. Plan de développement, financement, rapports
-Art. 44
-Plan de développement, catalogue d'objectifs
-1 Le plan de développement de la haute école spécialisée relève à la fois de la compétence du canton et
+5. Plan de développement, pilotage et financement [Teneur du 3. 6. 2010]
+Art. 44 [Teneur du 3. 6. 2010]
+Principe
+1 Le plan de développement, le pilotage et le financement relèvent à la fois de la compétence du canton
 
-de celle de la Haute école spécialisée bernoise.
-2 Il fixe les objectifs prioritaires à moyen et à long terme dans le cadre d'un catalogue d'objectifs (portfolio)
+et de celle de la Haute école spécialisée bernoise.
+2 Les consignes de la Confédération et des organes intercantonaux doivent être prises en compte.
+3 Le pilotage est effectué au moyen du mandat de prestations du Conseil-exécutif.
 
-et les domaines spécialisés dont il faut développer ou réduire l'importance.
-3 Il est élaboré selon le principe de la planification continue.
+Art. 45 [Teneur du 3. 6. 2010]
+Mandat de prestations du Conseil-exécutif
+1 Le Conseil-exécutif arrête périodiquement, en règle générale pour une durée de quatre ans, le mandat
 
-Art. 45
-Objectifs et directives, convention de prestations
-1 Le Conseil-exécutif définit des objectifs et des directives.
-2 Sur la base des objectifs et des directives du Conseil-exécutif, la Direction de l'instruction publique
+de prestations pour la Haute école spécialisée bernoise.
+2 Le mandat de prestations définit
 
-conclut avec la Haute école spécialisée bernoise la convention de prestations.
-Art. 46
+a
+
+les objectifs stratégiques de la Haute école spécialisée bernoise,
+
+b
+
+l'étendue de l'enseignement,
+
+c
+
+les valeurs financières de référence concernant la fourniture des prestations, sous réserve
+d'approbation du budget par le Grand Conseil.
+
+3 Il tient compte des objectifs stratégiques fixés par le canton pour les autres champs d'activités publics,
+
+notamment dans le domaine médical et la promotion de l'économie.
+Art. 46 [Teneur du 3. 6. 2010]
 Rapports
-La Haute école spécialisée bernoise rédige à l'attention de la Direction de l'instruction publique son
-rapport de gestion annuel et pérodiquement un rapport sur la mise en œuvre de la convention de
-prestations.
-Art. 47
-Législation sur les finances
-Les finances de la Haute école spécialisée bernoise sont régies par la législation sur le pilotage des
-finances et des prestations, sauf dispositions particulières de la présente loi.
-Art. 48
+1 La Haute école spécialisée bernoise présente à la Direction de l'instruction publique
 
-Compte spécial
-1 La Haute école spécialisée bernoise tient un compte spécial.
-2 Le Grand Conseil déclare le plan intégré «mission -financement» obligatoire pour une ou plusieurs
+a
 
-années.
-3 Un bénéfice ou une perte sont reportés sur l'exercice suivant.
+le rapport de gestion annuel (priorités de l'exercice, comptes annuels, rapport de l'organe de
+révision),
 
-Art. 49
-Compétences en matière d'autorisation de dépenses
-1 Le Conseil-exécutif octroie les moyens nécessaires l'exploitation de la Haute école spécialisée bernoise.
-2 Il peut déléguer totalement ou partiellement cette compétence à la Haute école spécialisée bernoise.
-3 Les compétences ordinaires en matière d'autorisation de dépenses s'appliquent aux investissements.
+b
 
+périodiquement le rapport intermédiaire sur l'état d'exécution du mandat de prestations du
+Conseil-exécutif,
+
+c
+
+le rapport sur l'exécution du mandat de prestations au cours de l'année précédant la fin du
+mandat de prestations du Conseilexécutif.
+
+2 Le rapport intermédiaire périodique sur l'état d'exécution du mandat de prestations du Conseil-exécutif
+
+n'est pas public.
+Art. 47 [Teneur du 3. 6. 2010]
+Controlling
+1 La Direction de l'instruction publique effectue le controlling.
+2 Elle évalue les rapports annuels et périodiques de la Haute école spécialisée bernoise et porte les
+
+résultats de cette évaluation à la connaissance du Conseil-exécutif.
+3 Elle présente un rapport à la Haute école spécialisée bernoise sur les résultats de l'évaluation et
+
+propose si nécessaire des mesures afin d'améliorer l'exécution du mandat. Les mesures relevant du droit
+de la surveillance sont réservées.
+Art. 48 [Teneur du 3. 6. 2010]
+Financement
+1 Le canton accorde une subvention à la Haute école spécialisée bernoise sur la base du mandat de
+
+prestations du canton arrêté par le Conseil-exécutif. Cette subvention est une indemnité au sens de la
+législation sur les subventions cantonales.
+2 Avec la subvention cantonale, les prestations fournies par la Haute école spécialisée bernoise en
+
+matière d'enseignement, de recherche et de développement et de services sont indemnisées
+forfaitairement.
+3 La fixation du montant de la subvention cantonale pour l'exécution du mandat de prestations du Conseil-
+
+exécutif tient compte en particulier des grandeurs de comparaison intercantonales et de la situation
+financière générale de la Haute école spécialisée bernoise et du canton.
+4 La Haute école spécialisée bernoise cherche d'autres sources de financement.
+
+Art. 49 [Teneur du 3. 6. 2010]
+Reddition des comptes
+1 La reddition des comptes de la Haute école spécialisée bernoise répond à des standards établis.
+2 La Haute école spécialisée bernoise tient sa propre comptabilité.
+3 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
+
+Art. 49a [Introduit le 3. 6. 2010]
+Trésorerie
+Le canton peut gérer les ressources financières de la Haute école spécialisée bernoise.
+Art. 49b [Introduit le 3. 6. 2010]
+Examen et approbation des comptes
+1 Le Contrôle des finances du canton de Berne est l'organe de révision.
+2 Il examine les comptes de la Haute école spécialisée bernoise et évalue le risque financier pour le
+
+canton.
+3 Le Conseil-exécutif approuve les comptes de la Haute école spécialisée bernoise.
+
+Art. 49c [Introduit le 3. 6. 2010]
+Immeubles
+1 Le canton est propriétaire ou locataire des immeubles utilisés par la Haute école spécialisée bernoise.
+
+2 Il met en temps utile à la disposition de la Haute école spécialisée bernoise les immeubles dont elle a
+
+besoin.
+3 La Haute école spécialisée bernoise peut être propriétaire des immeubles qui lui ont été légués ou
+
+donnés.
+4 Dans le cadre de l'exécution de mandats de tiers, elle peut louer des immeubles pour une durée limitée
+
+à la charge des moyens correspondants.
+Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 Art. 50
 Gestion des postes
 Dans le cadre des moyens mis à sa disposition, la Haute école spécialisée bernoise gère les postes de
@@ -839,27 +909,7 @@ de leurs taxes d’études, qu’ils versent en plus de celles-ci.
 
 taxe pour certaines catégories de personnel de la Haute école spécialisée bernoise.
 Art. 54
-Contributions de tiers
-1 Sont considérées comme des contributions de tiers notamment
-
-a
-
-les recettes provenant des projets de recherche et de développement et des prestations de
-services de droit public ou de droit privé,
-
-b
-
-les fonds alloués par des tiers,
-
-c
-
-les recettes provenant de droits de la propriété immatérielle acquis dans le cadre de
-l'engagement de collaborateurs ou de collaboratrices à la Haute école spécialisée bernoise.
-
-2 Les contributions de tiers font partie du patrimoine de la Haute école spécialisée bernoise. Celle-ci les
-
-gère dans le cadre d'une comptabilité propre. Les frais liés à l'administration de ces contributions sont
-couverts en premier lieu par les intérêts qu'elles rapportent.
+... [Abrogé le 3. 6. 2010]
 Art. 55 [Teneur du 3. 6. 2010]
 Legs et fondations non autonomes
 1 Les legs et les fondations non autonomes sont des patrimoines de la Haute école spécialisée bernoise
@@ -892,37 +942,42 @@ statue sur la création, le regroupement et la suppression de départements; [Te
 
 b
 
-statue sur la création, le regroupement et la suppression de filières d'études sanctionnées par le
-diplôme;
+arrête la subvention cantonale annuelle accordée à la Haute école spécialisée bernoise; [Teneur
+du 3. 6. 2010]
 
 c
 
-prend connaissance du rapport sur la mise en œuvre de la convention de prestations de la Haute
-école spécialisée bernoise.
+... [Abrogée le 3. 6. 2010]
 
-2 Il règle par voie d'ordonnance en particulier
+2 Il peut déléguer par voie d'ordonnance la compétence visée à l'alinéa 1, lettre b à la Direction de
+
+l'instruction publique. [Teneur du 3. 6. 2010]
+3 Il accomplit les autres tâches qui lui sont assignées par la législation sur les hautes écoles spécialisées.
+
+Art. 57a [Introduit le 3. 6. 2010]
+Dispositions d'exécution
+1 Le Conseil-exécutif édicte les dispositions d'exécution.
+2 Il édicte notamment les dispositions concernant
 
 a
 
-le plan de développement, le financement et la comptabilité,
+le plan de développement, le pilotage et le financement,
 
 b
 
-les taxes et les émoluments, [Teneur du 8. 9. 2004]
+les principes applicables à l'assurance et au développement de la qualité,
 
 c
 
-la rétribution des membres du conseil de l'école,
+l'engagement et la prévoyance professionnelle des collaborateurs et collaboratrices,
 
 d
 
-le secrétariat du conseil de l'école,
+l'indemnisation des membres du conseil de l'école,
 
 e
 
-l'admission et les restrictions d'admission.
-
-3 Il accomplit les autres tâches qui lui sont assignées par la législation sur les hautes écoles spécialisées.
+le secrétariat du conseil de l'école.
 
 Art. 58
 Direction de l'instruction publique
@@ -1053,6 +1108,7 @@ transférés.
 pas dues à une faute des personnes concernées sont atténuées par des mesures sociales.
 Art. 67
 BEJUNE
+
 1 Jusqu'à la décision relative à l'adhésion du canton de Berne au concordat intercantonal en cours
 
 d'élaboration créant une haute école commune aux cantons de Berne, Jura et Neuchâtel (HE-BEJUNE) et
@@ -1091,7 +1147,6 @@ Appendice
 ROB 03–114; en vigueur dès le 1. 1. 2004
 Modifications
 8.9.2004 L
-
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
@@ -1101,9 +1156,10 @@ ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8.
 2.4.2008 L
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
+
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
-3.6.2011 L
-ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 8. 2011
+3.6.2010 L
+ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 8. 2011 et le 1. 1. 2014
 ACE no 903/2011 (ROB 11–51)
 La modification de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB) arrêtée au
 chiffre II.1 de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme suit:
@@ -1112,3 +1168,13 @@ Articles 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a,
 lettre a et alinéa 3, 58, 61, 61a.
 2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
 arrêté séparé.
+ACE no 1455 du 30.10.2013 (ROB 13–93)
+1. Toutes les dispositions de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise et de la
+loi du 8 septembre 2004 sur la Haute école pédagogique germanophone modifiées au chiffre II
+de la modification du 3 juin 2010 de la loi sur l'Université qui ne sont pas encore en vigueur
+entrent en vigueur le 1er janvier 2014.
+2. La date du passage de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone au nouveau mode de financement tel qu'il est prévu au chiffre 4 des dispositions
+transitoires est fixée au 1er janvier 2014.
+3. Les bilans d'ouverture de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone visés au chiffre 5 des dispositions transitoires seront arrêtés par le Conseilexécutif au printemps ou à l'été 2014.

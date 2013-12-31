@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/114542/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/114547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -727,43 +727,113 @@ Aufgaben einer Fachhochschule erfüllen, können der Berner Fachhochschule angeg
 3 Der Regierungsrat regelt die Modalitäten der Angliederung und die Ausnahmen von diesem Gesetz in
 
 einem Vertrag.
-5. Planung, Finanzierung, Berichterstattung
-Art. 44
-Fachhochschulplanung, Zielportfolio
-1 Die Fachhochschulplanung ist eine gemeinsame Aufgabe von Kanton und Berner Fachhochschule.
-2 Sie bestimmt im Rahmen eines Zielportfolios die mittel- und langfristigen Schwerpunkte sowie die
+5. Planung, Steuerung und Finanzierung [Titel Fassung vom 3. 6. 2010]
+Art. 44 [Fassung vom 3. 6. 2010]
+Grundsatz
+1 Die Planung, Steuerung und Finanzierung ist eine gemeinsame Aufgabe von Kanton und Berner
 
-Fachgebiete mit Aus- und Abbaubedarf.
-3 Sie erfolgt nach dem Grundsatz der rollenden Planung.
+Fachhochschule.
+2 Die Vorgaben des Bundes und der interkantonalen Organe sind zu berücksichtigen.
+3 Die Steuerung erfolgt durch Leistungsauftrag des Regierungsrates.
 
-Art. 45
-Ziele und Vorgaben, Leistungsvereinbarung
-1 Der Regierungsrat beschliesst Ziele und Vorgaben.
-2 Die Erziehungsdirektion schliesst auf Grund der Ziele und Vorgaben des Regierungsrates mit der Berner
+Art. 45 [Fassung vom 3. 6. 2010]
+Leistungsauftrag des Regierungsrates
+1 Der Regierungsrat beschliesst periodisch den Leistungsauftrag für die Berner Fachhochschule. Der
 
-Fachhochschule die Leistungsvereinbarung ab.
-Art. 46
-Berichterstattung
-Die Berner Fachhochschule erstellt zuhanden der Erziehungsdirektion jährlich den Geschäftsbericht und
-periodisch den Bericht über die Umsetzung der Leistungsvereinbarung.
-Art. 47
-Finanzrecht
-Für den Finanzhaushalt der Berner Fachhochschule gilt die Gesetzgebung über die Steuerung von
-Finanzen und Leistungen, soweit dieses Gesetz keine besonderen Vorschriften enthält.
-Art. 48
-Besondere Rechnung
-1 Die Berner Fachhochschule führt eine Besondere Rechnung.
-2 Der Grosse Rat erklärt den Aufgaben- und Finanzplan für ein oder mehr Jahre für verbindlich.
-3 Gewinn oder Verlust werden auf das folgende Rechnungsjahr übertragen.
+Leistungsauftrag wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
+2 Der Leistungsauftrag bestimmt
 
-Art. 49
-Ausgabenbefugnisse
-1 Der Regierungsrat bewilligt die für den Betrieb der Berner Fachhochschule notwendigen Mittel.
-2 Er kann die Befugnis ganz oder teilweise der Berner Fachhochschule übertragen.
-3 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
+a
+
+die Ziele für die Berner Fachhochschule,
+
+b
+
+den Umfang des Lehrangebotes,
+
+c
+
+die finanziellen Eckwerte für die Leistungserbringung, unter Vorbehalt der Genehmigung des
+Voranschlags durch den Grossen Rat.
+
+3 Er berücksichtigt die strategischen Zielsetzungen des Kantons in den anderen öffentlichen
+
+Aufgabenbereichen, namentlich im Medizinalbereich und der Wirtschaftsförderung.
+Art. 46 [Fassung vom 3. 6. 2010]
+1 Die Berner Fachhochschule legt der Erziehungsdirektion vor:
+
+a
+
+jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung, Bericht der
+Revisionsstelle),
+
+b
+
+periodisch den Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags des
+Regierungsrates,
+
+c
+
+im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbericht über dessen
+Erfüllung.
+
+2 Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags ist nicht öffentlich.
+
+Art. 47 [Fassung vom 3. 6. 2010]
+Controlling
+1 Die Erziehungsdirektion führt das Controlling durch.
+2 Sie beurteilt die jährliche und die periodische Berichterstattung der Berner Fachhochschule und bringt
+
+dem Regierungsrat die Ergebnisse der Beurteilung zur Kenntnis.
+3 Sie erstattet der Berner Fachhochschule Bericht über das Ergebnis der Beurteilung und schlägt
+
+gegebenenfalls Massnahmen zur Verbesserung der Auftragserfüllung vor. Aufsichtsrechtliche
+Massnahmen bleiben vorbehalten.
+Art. 48 [Fassung vom 3. 6. 2010]
+Finanzierung
+1 Der Kanton leistet der Berner Fachhochschule einen Beitrag auf der Grundlage des vom Regierungsrat
+
+beschlossenen Leistungsauftrags. Die Beiträge sind Abgeltungen im Sinne der
+Staatsbeitragsgesetzgebung.
+2 Mit dem Kantonsbeitrag wird die Leistungserbringung der Berner Fachhochschule in Lehre, Forschung
+
+und Entwicklung sowie Dienstleistung pauschal abgegolten.
+3 Bei der Festlegung des Kantonsbeitrags für die Erfüllung des Leistungsauftrags des Regierungsrates
+
+werden insbesondere die interkantonalen Vergleichsgrössen, die allgemeine Finanzsituation der Berner
+Fachhochschule sowie jene des Kantons berücksichtigt.
+4 Die Berner Fachhochschule erschliesst weitere Finanzierungsquellen.
+
+Art. 49 [Fassung vom 3. 6. 2010]
+Rechnungslegung
+1 Die Rechnungslegung der Berner Fachhochschule richtet sich nach allgemein anerkannten Standards.
+2 Die Berner Fachhochschule führt eine eigene Rechnung.
+3 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Art. 49a [Eingefügt am 3. 6. 2010]
+Tresorerie
+Die Verwaltung der finanziellen Mittel der Berner Fachhochschule kann durch den Kanton erfolgen.
+Art. 49b [Eingefügt am 3. 6. 2010]
+Prüfung und Genehmigung der Rechnung
+1 Die Finanzkontrolle des Kantons ist die Revisionsstelle.
+2 Sie prüft die Rechnung der Berner Fachhochschule und beurteilt das finanzielle Risiko für den Kanton.
+3 Der Regierungsrat genehmigt die Rechnung der Berner Fachhochschule.
+
+Art. 49c [Eingefügt am 3. 6. 2010]
+Liegenschaften
+1 Der Kanton ist Eigentümer oder Mieter der Liegenschaften, die durch die Berner Fachhochschule
+
+benutzt werden.
+2 Er stellt die Liegenschaften rechtzeitig und bedürfnisgerecht zur Verfügung.
+3 Die Berner Fachhochschule kann Eigentümerin von Liegenschaften sein, die ihr durch Legate oder
+
+Schenkungen übertragen worden sind.
+4 Sie kann für die Erfüllung von Aufträgen Dritter und zu Lasten der entsprechenden Mittel ein befristetes
+
+Mietverhältnis begründen.
+5 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Art. 50
-
 Stellenbewirtschaftung
 Die Berner Fachhochschule bewirtschaftet die Stellen ihrer Mitarbeiterinnen und Mitarbeiter im Rahmen
 der verfügbaren Mittel nach eigenem System.
@@ -771,6 +841,7 @@ Art. 51
 Hochschulvereinbarungen
 Der Regierungsrat schliesst mit anderen Kantonen Vereinbarungen über Hochschulbeiträge ab.
 Art. 52
+
 Gebühren
 1 Die Berner Fachhochschule erhebt für ihre Leistungen im Studium Gebühren. Die Studiengebühren
 
@@ -817,27 +888,7 @@ Prozent der Studiengebühren.
 
 von Mitarbeiterinnen und Mitarbeitern reduzieren.
 Art. 54
-Drittmittel
-1 Als Drittmittel gelten namentlich
-
-a
-
-die Erträge aus Forschungs- und Entwicklungsprojekten sowie aus öffentlich-rechtlichen und
-privatrechtlichen Dienstleistungen,
-
-b
-
-die Beiträge von Dritten,
-
-c
-
-die Erträge aus der Verwertung von Immaterialgüterrechten, die im Rahmen der Anstellung von
-Mitarbeiterinnen oder Mitarbeitern an der Berner Fachhochschule entstanden sind.
-
-2 Drittmittel sind Vermögen der Berner Fachhochschule. Die Berner Fachhochschule bewirtschaftet sie im
-
-Rahmen einer eigenen selbstständigen Rechnung. Die damit verbundenen Verwaltungsaufwendungen
-sind vorab aus den Zinserträgen der Drittmittel zu finanzieren.
+... [Aufgehoben am 3. 6. 2010]
 Art. 55 [Fassung vom 3. 6. 2010]
 Legate und unselbstständige Stiftungen
 1 Legate und unselbstständige Stiftungen, die Private der Berner Fachhochschule freiwillig für einen
@@ -855,6 +906,7 @@ Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergä
 Zusammenlegung nach Absatz 3 nicht möglich ist.
 6. Kantonale Behörden
 Art. 56 [Fassung vom 3. 6. 2010]
+
 Grosser Rat
 1 Der Grosse Rat übt die Oberaufsicht aus.
 2 Er nimmt Kenntnis vom Geschäftsbericht der Berner Fachhochschule und erfüllt die weiteren Aufgaben,
@@ -871,36 +923,42 @@ vom 3. 6. 2010]
 
 b
 
-entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Diplomstudiengängen,
+beschliesst den jährlichen Kantonsbeitrag an die Berner Fachhochschule. [Fassung vom 3. 6.
+2010]
 
 c
 
-nimmt den Bericht über die Umsetzung der Leistungsvereinbarung der Berner Fachhochschule
-zur Kenntnis.
+... [Aufgehoben am 3. 6. 2010]
 
-2 Er regelt durch Verordnung insbesondere
+2 Er kann die Befugnis gemäss Absatz 1 Buchstabe b durch Verordnung an die Erziehungsdirektion
+
+übertragen. [Fassung vom 3. 6. 2010]
+3 Er erfüllt die weiteren Aufgaben, die ihm durch die Fachhochschulgesetzgebung übertragen sind.
+
+Art. 57a [Eingefügt am 3. 6. 2010]
+Ausführungsbestimmungen
+1 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+2 Er erlässt insbesondere Bestimmungen über
 
 a
 
-die Planung, Finanzierung und Rechnungsführung,
+die Planung, Steuerung und Finanzierung,
 
 b
 
-die Gebühren,
+Grundzüge der Qualitätssicherung und -entwicklung,
 
 c
 
-die Entschädigung der Mitglieder des Schulrats,
+die Anstellung und die berufliche Vorsorge der Mitarbeiterinnen und Mitarbeiter,
 
 d
 
-das Sekretariat des Schulrats,
+die Entschädigung der Mitglieder des Schulrats,
 
 e
 
-die Zulassung und die Zulassungsbeschränkungen.
-
-3 Er erfüllt die weiteren Aufgaben, die ihm durch die Fachhochschulgesetzgebung übertragen sind.
+das Sekretariat des Schulrats.
 
 Art. 58
 Erziehungsdirektion
@@ -911,7 +969,6 @@ zu gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belan
 soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. [Fassung vom 3. 6. 2010]
 2 Die Erziehungsdirektion genehmigt die Studienreglemente. [Fassung vom 3. 6. 2010]
 3 Sie erfüllt die weiteren Aufgaben, die ihr durch Gesetz und Ausführungsbestimmungen übertragen sind.
-
 4 Sie ist für alle Angelegenheiten zuständig, die nicht der Berner Fachhochschule oder einer anderen
 
 kantonalen oder eidgenössischen Behörde übertragen sind.
@@ -976,7 +1033,6 @@ Investitions- und Betriebskosten.
 
 Vorbehalt darin festgehaltener abweichender Regelungen die Rechte und Pflichten dieser
 Bildungsinstitutionen.
-
 Art. 63
 Finanzierung
 1 Beiträge des Kantons setzen eine angemessene Träger- und Eigenleistung von mindestens 15 Prozent
@@ -1052,6 +1108,7 @@ Folgende Erlasse werden geändert:
 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] :
 2. Gesetz vom 5. September 1996 über die Universität (UniG) [BSG 436.11]:
 Art. 70
+
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 6. November 1996 über die Fachhochschulen (FaG) (BSG 435.411),
@@ -1081,13 +1138,23 @@ Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 3.6.2010 G
-über die Universität, BAG 11–11 (II.), in Kraft am 1. 8. 2011
+über die Universität, BAG 11–11 (II.), in Kraft am 1. 8. 2011 bzw. 1. 1. 2014
 RRB Nr. 903/2011 (BAG 11–51)
 Die mit Ziffer II. 1. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene Änderung des
 Gesetzes vom 19. Juni 2003 über die Berner Fachhochschule (FaG) tritt wie folgt in Kraft:
-
 1. Die folgenden Bestimmungen treten am 1. August 2011 in Kraft:
 Artikel 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57 Absatz 1
 Buchstabe a und Absatz 3, 58, 61, 61a.
 2. Die übrigen geänderten Bestimmungen des FaG werden zu einem späteren Zeitpunkt mit
 separatem Beschluss in Kraft gesetzt.
+RRB Nr. 1455/2013 (BAG 13–93)
+1. Alle nicht in Kraft gesetzten Bestimmungen der mit Ziffer II der Änderung vom 3. Juni 2010 des
+Universitätsgesetzes beschlossenen Änderung des Gesetzes vom 19. Juni 2003 über die Berner
+Fachhochschule treten am 1. Januar 2014 in Kraft.
+2. Der Zeitpunkt des Übergangs zur neuen Finanzierung gemäss Ziffer 4 der
+Übergangsbestimmungen wird für die Berner Fachhochschule und die Pädagogische Hochschule
+auf den 1. Januar 2014 festgelegt.
+
+3. Die Eröffnungsbilanzen der Berner Fachhochschule und der Pädagogischen Hochschule gemäss
+Ziffer 5 der Übergangsbestimmungen werden vom Regierungsrat im Frühjahr/Sommer 2014
+beschlossen.
