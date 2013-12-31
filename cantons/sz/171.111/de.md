@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82067/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf-layout"
 ---
@@ -39,9 +39,9 @@ Soweit Organisation und Verfahren nicht bundesrechtlich geregelt sind, finden di
 
 Der Vollzug des Bundesgesetzes über die direkte Bundessteuer wird im Kanton Schwyz folgenden Organen übertragen:
 
-- 1. der kantonalen Steuerverwaltung und ihren Abteilungen;
+- 1. der kantonalen Steuerverwaltung;
 - 2. der kantonalen Finanzverwaltung;
-- 3. dem kantonalen Finanzdepartement und seinem EDV-Dienst;
+- 3. der kantonalen Finanzkontrolle;
 - 4. den Bezirken und Gemeinden;
 - 5. dem kantonalen Verwaltungsgericht.
 
@@ -61,7 +61,8 @@ Der kantonalen Steuerverwaltung obliegen insbesondere:
 - 10. die Anzeige an die Strafuntersuchungsbehörden und die Vertretung des Staates in den mit Steuerforderungen zusammenhängenden Strafverfahren;
 - 11. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG);
 - 12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG);
-- 13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten Steuerzahlungen aus dem vereinfachten Abrechnungsverfahren gemäss Bundesgesetz gegen die Schwarzarbeit[^7], das Inkasso der geschuldeten, aber von den Arbeitgebern nicht abgelieferten Steuern und die Abrechnung über die an der Quelle erhobene direkte Bundessteuer (Art. 37a DBG).
+- 13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten Steuerzahlungen aus dem vereinfachten Abrechnungsverfahren gemäss Bundesgesetz gegen die Schwarzarbeit[^7], das Inkasso der geschuldeten, aber von den Arbeitgebern nicht abgelieferten Steuern und die Abrechnung über die an der Quelle erhobene direkte Bundessteuer (Art. 37a DBG);
+- 14. die Aufbereitung der statistischen Angaben zuhanden der Eidgenössischen Steuerverwaltung.
 
 ###### § 6[^8] b) Vorsteher der kantonalen Steuerverwaltung
 
@@ -77,9 +78,9 @@ Der kantonalen Finanzverwaltung obliegen insbesondere:
 - 4. die Abrechnung über die direkte Bundessteuer mit Ausnahme der Quellensteuern;
 - 5. der Erlass von Weisungen über die Mitwirkung der Gemeinden beim Bezug der direkten Bundessteuer.
 
-###### § 8[^10] d) kantonales Finanzdepartement
+###### § 8[^10] d) kantonale Finanzkontrolle
 
-Der EDV-Dienst des kantonalen Finanzdepartements bereitet die statistischen Angaben zuhanden der Eidgenössischen Steuerverwaltung auf.
+Der kantonalen Finanzkontrolle obliegen die Prüfung der Ordnungs- und Rechtmässigkeit der Erhebung der direkten Bundessteuer und der Ablieferung des Bundesanteils sowie die Berichterstattung an die Eidgenössische Steuerverwaltung und die Eidgenössische Finanzkontrolle (Art. 104a Abs. 1 DBG).
 
 ###### § 9[^11] e) Bezirke und Gemeinden
 
@@ -127,16 +128,16 @@ Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufw
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^18] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170), vom 23. Dezember 2008 (GS 22-55), vom 15. Dezember 2009 (GS 22-85c) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63d).
+[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170), vom 23. Dezember 2008 (GS 22-55), vom 15. Dezember 2009 (GS 22-85c), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63d) und vom 10. Dezember 2013 (GS 23-94).
 [^2]: Ingress in der Fassung vom 16. Januar 2001.
 [^3]: SR 642.11.
 [^4]: SRSZ 172.200.
-[^5]: Ziffer 3 in der Fassung vom 16. Januar 2001.
-[^6]: Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008, Ziffer 10 in der Fassung vom 15. Dezember 2009 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
+[^5]: Fassung vom 10. Dezember 2013.
+[^6]: Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008, Ziffer 10 in der Fassung vom 15. Dezember 2009, Ziffer 13 neu eingefügt am 18. Dezember 2007 und Ziffer 14 neu eingefügt am 10. Dezember 2013.
 [^7]: SR 822.41.
 [^8]: Fassung vom 18. Dezember 2007.
 [^9]: Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
-[^10]: Fassung vom 16. Januar 2001; Abs. 1 aufgehoben am 23. Dezember 2008.
+[^10]: Fassung vom 10. Dezember 2013 (inkl. Überschrift).
 [^11]: Abs. 2 in der Fassung vom 18. Dezember 2012.
 [^12]: Neu eingefügt am 16. Januar 2001.
 [^13]: GS 17-630.
@@ -144,4 +145,4 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^18] Sie wird im Amtsblatt ve
 [^15]: GS 17-630.
 [^16]: Neu eingefügt am 16. Januar 2001.
 [^17]: SRSZ 172.219.
-[^18]: In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
+[^18]: In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2977) in Kraft getreten.
