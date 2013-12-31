@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafgesetz
 321.0
 
 (MStG)
-vom 13. Juni 1927 (Stand am 1. Januar 2013)
+vom 13. Juni 1927 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 20 und 64bis der Bundesverfassung1,2
@@ -54,8 +54,7 @@ AS 43 359 und BS 3 391
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 60 und 123 der BV
 vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I 4 des BG vom 8. Okt. 1999 über die Abschaffung der
-Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505; BBl 1999 7922).
+Fassung gemäss Ziff. I 4 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505; BBl 1999 7922).
 3
 BBl 1918 V 337
 4
@@ -128,14 +127,14 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revisio
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 9.9 Zivilpersonen und ausländische Militärpersonen, die im Ausland gegen einen Angehörigen der Schweizer Armee eine Tat
 nach dem sechsten Abschnitt (Art. 108 und 109) oder dem
 sechsten Abschnittbis (Art. 110–114) des zweiten Teils oder
 nach Artikel 114a begehen
+
 2 Die Personen nach Absatz 1 Ziffern 1, 2, 6 und 8 unterstehen für die
 
 ganze Dauer ihres Auslandeinsatzes dem Militärstrafrecht, wenn sie
@@ -178,9 +177,8 @@ Stellen richten oder der Armee dienende Sachen zum Gegenstand haben;
 Zivilpersonen, die vorsätzlich die in den Artikeln 166, 169a,
 170 und 171 genannten Handlungen begehen;
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 Ausdruck gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
@@ -242,18 +240,17 @@ zur Begehung einer strafbaren Handlung missbrauchen;
 
 in Kriegsgebieten oder in besetzten Gebieten internierte Zivilpersonen.
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 5.12 ausländische Militärpersonen, die sich des Völkermords, eines
 Verbrechens gegen die Menschlichkeit (sechster Abschnitt
 des zweiten Teils) oder eines Kriegsverbrechens (sechster
 Abschnittbis des zweiten Teils sowie Art. 139) schuldig machen.
+
 2 Auf die Bestimmungen nach Absatz 1 Ziffer 1 Buchstabe d sowie
 
 Ziffer 5 sind die Bestimmungen über die Strafbarkeit des Vorgesetzten
@@ -302,15 +299,12 @@ Strafrechts
 Die dem Militärstrafrecht unterstehenden Personen bleiben für strafbare Handlungen, die in diesem Gesetz nicht vorgesehen sind, dem
 zivilen Strafrecht unterworfen.
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 5
 
@@ -377,15 +371,13 @@ Fassung gemäss Art. 44 Ziff. 3 des Jugendstrafgesetzes vom 20. Juni 2003, in Kr
 SR 311.1
 SR 311.0
 Eingefügt durch Ziff. II des BG vom 19. Dez. 2003 (AS 2004 2691; BBl 2003 767).
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
-Erstes Buch: Militärstrafrecht
-
-c.
+Militärstrafgesetz
 
 321.0
+c.
 
 die erforderlichen Beweismittel nicht erhoben werden können.19
 
@@ -434,12 +426,10 @@ wo nach seiner Vorstellung der Erfolg hätte eintreten sollen.
 
 21
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 SR 0.101
 
 7
@@ -523,7 +513,7 @@ wenn der Täter die Vorsicht nicht beachtet, zu der er nach den Umständen und n
 
 8
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -658,14 +648,12 @@ bewusst war. Das Gericht kann die Strafe mildern.24
 10
 
 SR 311.0
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -796,10 +784,9 @@ ohne das Zeugnis ein Tötungsdelikt im Sinne der Artikel 115–
 117 des vorliegenden Gesetzes oder ein anderes Verbrechen,
 das mit einer Mindeststrafe von drei Jahren Freiheitsstrafe be-
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 droht ist, oder eine Straftat nach den Artikeln 141–143a und
 153–156 dieses Gesetzes, nach den Artikeln 197 Ziffer 3,
 260ter, 305bis, 305ter und 322septies des Strafgesetzbuches26 sowie
@@ -926,7 +913,7 @@ entsprechend dem Urteil oder den von der zuständigen Behörde fest-
 
 14
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1063,7 +1050,7 @@ Fassung gemäss Ziff. II des BG vom 24. März 2006 (Korrekturen am Sanktions- un
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689)
 SR 311.0
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1180,7 +1167,7 @@ mehr als die Hälfte erhöhen. Dabei ist es an das gesetzliche Höchstmass der S
 
 18
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1311,7 +1298,7 @@ in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Fassung gemäss Anhang Art. 37 Ziff. 2 des Partnerschaftsgesetzes vom 18. Juni 2004,
 in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1431,7 +1418,7 @@ Hat der Täter ein Motorfahrzeug zur Begehung eines Verbrechens
 oder Vergehens verwendet und besteht Wiederholungsgefahr, so kann
 das Gericht neben einer Strafe oder einer Massnahme nach den Arti-
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1564,10 +1551,9 @@ dessen Verlangen bis zur Höhe des Schadenersatzes beziehungsweise
 der Genugtuung, die gerichtlich oder durch Vergleich festgesetzt
 worden sind, zu:
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 a.
 
 die vom Verurteilten bezahlte Geldstrafe oder Busse;
@@ -1603,22 +1589,25 @@ Art. 55
 1. Verfolgungsverjährung.
 Fristen
 
-1 Die Strafverfolgung verjährt in:
+1 Die
 
+Strafverfolgung verjährt, wenn die für die Tat angedrohte
+Höchststrafe::
 a.
 
-30 Jahren, wenn die Tat mit lebenslänglicher Freiheitsstrafe
-bedroht ist;
+lebenslängliche Freiheitsstrafe ist: in 30 Jahren;
 
 b.
 
-15 Jahren, wenn die Tat mit einer Freiheitsstrafe von mehr als
-drei Jahren bedroht ist;
+eine Freiheitsstrafe von mehr als drei Jahren ist: in 15 Jahren;
 
 c.
 
-sieben Jahren, wenn die Tat mit einer anderen Strafe bedroht
-ist.
+eine Freiheitsstrafe von drei Jahren ist: in 10 Jahren;
+
+d.
+
+eine andere Strafe ist: in 7 Jahren.47
 
 2 Bei sexuellen Handlungen mit Kindern (Art. 156) sowie bei Straf-
 
@@ -1633,8 +1622,10 @@ gen, so tritt die Verjährung nicht mehr ein.
 Kindern (Art. 156) sowie von Straftaten nach den Artikeln 115–117,
 121 und 153–155, die sich gegen ein Kind unter 16 Jahren richten,
 46
+47
 
 SR 311.0
+Fassung gemäss Ziff. I 2 des BG vom 21. Juni 2013 (Verlängerung der Verfolgungsverjährung), in Kraft seit 1. Jan. 2014 (AS 2013 4417; BBl 2012 9253).
 
 25
 
@@ -1642,7 +1633,7 @@ SR 311.0
 
 Militärstrafgesetz
 
-bemisst sich nach den Absätzen 1–3, wenn die Straftat vor dem Inkrafttreten der Änderung vom 5. Oktober 200147 begangen worden ist
+bemisst sich nach den Absätzen 1–3, wenn die Straftat vor dem Inkrafttreten der Änderung vom 5. Oktober 200148 begangen worden ist
 und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.
 Art. 56
 Beginn
@@ -1704,7 +1695,7 @@ um die Dauer der Probezeit bei bedingter Entlassung.
 Art. 58
 Beginn
 
-47
+48
 
 26
 
@@ -1714,7 +1705,7 @@ Vollzug der Strafe angeordnet wird.
 
 AS 2002 2993 3146
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1742,11 +1733,11 @@ Verbrechen, die als Mittel zu Erpressung oder Nötigung Leib
 und Leben vieler Menschen in Gefahr brachten oder zu bringen drohten, namentlich unter Verwendung von Massenvernichtungsmitteln, durch Auslösen von Katastrophen oder durch
 Geiselnahme;
 
-e.48 sexuelle Nötigung (Art. 153), Vergewaltigung (Art. 154),
+e.49 sexuelle Nötigung (Art. 153), Vergewaltigung (Art. 154),
 Schändung (Art. 155), sexuelle Handlungen mit Kindern
 (Art. 156 Ziff. 1) und Ausnützung der militärischen Stellung
 (Art. 157), wenn sie an Kindern unter 12 Jahren begangen
-wurden.49
+wurden.50
 2 Wäre
 
 die Strafverfolgung bei Anwendung der Artikel 55 und 56
@@ -1758,9 +1749,7 @@ verfolgung oder die Strafe am 1. Januar 1983 nach dem bis zu jenem
 Zeitpunkt geltenden Recht noch nicht verjährt war. Absatz 1 Buchstabe b gilt, wenn die Strafverfolgung oder die Strafe beim Inkrafttreten der Änderung vom 18. Juni 2010 dieses Gesetzes nach bisherigem
 Recht noch nicht verjährt war. Absatz 1 Buchstabe e gilt, wenn die
 Strafverfolgung oder die Strafe am 30. November 2008 nach dem bis
-zu jenem Zeitpunkt geltenden Recht noch nicht verjährt war.50 51
-
-48
+zu jenem Zeitpunkt geltenden Recht noch nicht verjährt war.51 52
 
 49
 
@@ -1768,18 +1757,18 @@ zu jenem Zeitpunkt geltenden Recht noch nicht verjährt war.50 51
 
 51
 
+52
+
 Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 (Unverjährbarkeit sexueller und
 pornografischer Straftaten an Kindern vor der Pubertät), in Kraft seit 1. Jan. 2013
 (AS 2012 5951; BBl 2011 5977).
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 Dritter Satz eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 (Unverjährbarkeit
 sexueller und pornografischer Straftaten an Kindern vor der Pubertät), in Kraft seit
 1. Jan. 2013 (AS 2012 5951; BBl 2011 5977).
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 27
 
@@ -1852,7 +1841,7 @@ ein anderer Vertreter zu bezeichnen. Nötigenfalls bestimmt die Unter-
 
 28
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -1888,7 +1877,7 @@ Bestimmungen über die bedingte und die teilbedingte Strafe
 
 3 Freiheitsentziehende
 
-Massnahmen (Art. 59–61 und 64 des Strafgesetzbuches52), das Berufsverbot (Art. 50) sowie die Veröffentlichung des Urteils (Art. 50b) sind nur in den vom Gesetz ausdrücklich
+Massnahmen (Art. 59–61 und 64 des Strafgesetzbuches53), das Berufsverbot (Art. 50) sowie die Veröffentlichung des Urteils (Art. 50b) sind nur in den vom Gesetz ausdrücklich
 bestimmten Fällen zulässig.
 Art. 60c
 
@@ -1916,7 +1905,7 @@ bezahlt wird.
 
 Absätze 2–5 sinngemäss anwendbar.
 
-52
+53
 
 SR 311.0
 
@@ -1950,7 +1939,7 @@ Zweiter Teil:
 Von den einzelnen Verbrechen oder Vergehen
 Erster Abschnitt:
 Verletzung der Pflicht der militärischen Unterordnung
-Art. 6153
+Art. 6154
 Ungehorsam
 
 1 Wer
@@ -1968,17 +1957,17 @@ Art. 62
 Tätlichkeiten,
 Drohung
 
-53
 54
-
 55
+
+56
 
 30
 
 1 Wer einen Vorgesetzten oder einen Höheren bedroht oder tätlich
 
-angreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe54
-bestraft.55
+angreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe55
+bestraft.56
 
 Fassung gemäss Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
 Ausdruck gemäss Ziff. II 1 Abs. 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
@@ -1987,24 +1976,24 @@ Buches berücksichtigt.
 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980
 (AS 1979 1037; BBl 1977 II 1).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-3 In Kriegszeiten kann auf Freiheitsstrafe56 bis zu fünf Jahren erkannt
+3 In Kriegszeiten kann auf Freiheitsstrafe57 bis zu fünf Jahren erkannt
 
-werden.57
+werden.58
 Art. 63
 Meuterei
 
 1. Wenn mehrere in gemeinsamem Vorgehen durch Zusammenrottung oder in anderer Weise sich an Gehorsamsverweigerung oder an
-Drohungen oder Tätlichkeiten gegen Vorgesetzte oder Höhere beteiligen, so wird jeder Teilnehmer mit Freiheitsstrafe oder Geldstrafe58
+Drohungen oder Tätlichkeiten gegen Vorgesetzte oder Höhere beteiligen, so wird jeder Teilnehmer mit Freiheitsstrafe oder Geldstrafe59
 bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 Die Rädelsführer werden schwerer bestraft, ebenso Offiziere und
 Unteroffiziere, die an der Meuterei teilgenommen haben.
-2.59 Wird die Meuterei vor dem Feinde begangen, so kann auf lebenslängliche Freiheitsstrafe erkannt werden.
+2.60 Wird die Meuterei vor dem Feinde begangen, so kann auf lebenslängliche Freiheitsstrafe erkannt werden.
 Art. 64
 
 Vorbereitung
@@ -2021,12 +2010,12 @@ Verbrechen oder
 Vergehen gegen
 eine Wache
 
-56
-
 57
-58
 
+58
 59
+
+60
 
 Ungehorsam, Tätlichkeiten, Drohungen, Meuterei oder Vorbereitung
 einer Meuterei, die sich gegen eine militärische Wache richten, werden
@@ -2102,7 +2091,7 @@ Gesundheit eines Untergebenen ernstlich gefährdet, wird mit Freiheitsstrafe bis
 
 32
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2117,7 +2106,7 @@ Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 Dritter Abschnitt: Dienstverletzungen
-Art. 7260
+Art. 7261
 Nichtbefolgung
 von Dienstvorschriften
 
@@ -2145,15 +2134,15 @@ wird, sofern keine andere Strafbestimmung zutrifft, mit Freiheitsstrafe
 bis zu drei Jahren oder Geldstrafe bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
 3. In Kriegszeiten kann auf Freiheitsstrafe erkannt werden.
-Art. 7461
+Art. 7462
 
 Feigheit
 
-60
 61
 62
+63
 
-Wer vor dem Feinde aus Feigheit sich versteckt hält, flieht oder eigenmächtig seinen Posten verlässt, wird mit lebenslänglicher Freiheitsstrafe oder mit Freiheitsstrafe62 bestraft.
+Wer vor dem Feinde aus Feigheit sich versteckt hält, flieht oder eigenmächtig seinen Posten verlässt, wird mit lebenslänglicher Freiheitsstrafe oder mit Freiheitsstrafe63 bestraft.
 
 Fassung gemäss Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Sept. 1992
@@ -2168,7 +2157,7 @@ Buches berücksichtigt.
 
 Militärstrafgesetz
 
-Art. 7563
+Art. 7564
 Kapitulation
 
 Der Kommandant einer Festung oder eines andern befestigten Platzes,
@@ -2188,10 +2177,10 @@ Wachtverbrechen oder
 wer eigenmächtig seinen Wachtposten verlässt oder sonst den Vorschriften über den Wachtdienst zuwiderhandelt,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-3.64 In Kriegszeiten kann auf Freiheitsstrafe erkannt werden. Auf
+3.65 In Kriegszeiten kann auf Freiheitsstrafe erkannt werden. Auf
 lebenslängliche Freiheitsstrafe kann erkannt werden, wenn die Tat
 vorsätzlich vor dem Feind erfolgt.
-Art. 7765
+Art. 7766
 
 Verletzung
 des Dienstgeheimnisses
@@ -2202,16 +2191,16 @@ drei Jahren oder Geldstrafe bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 2. Die Verletzung des Dienst- oder Amtsgeheimnisses ist auch nach
 Beendigung des dienstlichen oder amtlichen Verhältnisses strafbar.
-Art. 7866
+Art. 7867
 
 Fälschung
 dienstlicher
 Aktenstücke
 
-63
 64
 65
 66
+67
 
 34
 
@@ -2228,7 +2217,7 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2244,7 +2233,7 @@ oder Vergehen
 
 1 Wer von dem Vorhaben einer Meuterei (Art. 63), eines Ausreissens
 
-(Art. 8367) oder einer Verräterei (Art. 86–91) Kenntnis erhält und die
+(Art. 8368) oder einer Verräterei (Art. 86–91) Kenntnis erhält und die
 Erstattung einer Anzeige unterlässt, wird, wenn die Tat ausgeführt
 oder versucht wurde, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
@@ -2255,18 +2244,18 @@ Art. 80
 Trunkenheit
 
 1. Wer in einem Zustand der Trunkenheit öffentliches Ärgernis erregt,
-wird mit Geldstrafe bis zu 90 Tagessätzen68 bestraft.
+wird mit Geldstrafe bis zu 90 Tagessätzen69 bestraft.
 2. Wer infolge selbstverschuldeter Trunkenheit oder Betäubung unzurechnungsfähig ist und in diesem Zustand eine als Verbrechen oder
-Vergehen bedrohte Tat verübt, wird mit Geldstrafe bis zu 180 Tagessätzen69 bestraft.
-Hat der Täter in diesem selbstverschuldeten Zustand eine mit Freiheitsstrafe als einziger Strafe bedrohte Tat verübt, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.70
+Vergehen bedrohte Tat verübt, wird mit Geldstrafe bis zu 180 Tagessätzen70 bestraft.
+Hat der Täter in diesem selbstverschuldeten Zustand eine mit Freiheitsstrafe als einziger Strafe bedrohte Tat verübt, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.71
 3. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-67
 68
-
 69
 
 70
+
+71
 
 Heute: Art. 81.
 Ausdruck gemäss Ziff. II 1 Abs. 11 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
@@ -2286,7 +2275,7 @@ Militärstrafgesetz
 
 Vierter Abschnitt:
 Verletzung der Pflicht zur Dienstleistung
-Art. 8171
+Art. 8172
 Militärdienstverweigerung
 und Desertion
 
@@ -2312,17 +2301,17 @@ nach einer rechtmässigen Abwesenheit nicht zurückkehrt; oder
 e.
 
 nach Antritt der Militärdienstleistung einem an ihn gerichteten
-Befehl in Dienstsachen nicht gehorcht.72
+Befehl in Dienstsachen nicht gehorcht.73
 
 1bis Für eine strafbare Handlung nach Absatz 1 ist eine Geldstrafe oder
 eine gemeinnützige Arbeit bei gleichzeitigem Ausschluss aus der
-Armee nach Artikel 49 ausgeschlossen.73
+Armee nach Artikel 49 ausgeschlossen.74
 2 Im Aktivdienst ist die Strafe Freiheitsstrafe oder Geldstrafe.
 3 Wer als Angehöriger einer religiösen Gemeinschaft aus religiösen
 
 Gründen den Militärdienst verweigert und kein Gesuch um Zulassung
 zum Zivildienst stellt, wird schuldig erklärt und zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet, deren Dauer sich in der
-Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 199574
+Regel nach Artikel 8 des Zivildienstgesetzes vom 6. Oktober 199575
 richtet. Die Arbeitsleistung wird im Rahmen und nach den Vorschriften des Zivildienstes vollzogen. Der Richter kann den Täter aus der
 Armee ausschliessen.
 4 Wer glaubhaft darlegt, dass er den Ausbildungsdienst für einen höhe-
@@ -2335,10 +2324,10 @@ im bisherigen Grad Militärdienst zu leisten, wird zu einer Arbeitsleistung im �
 den Absätzen 3 und 4 erforderlichen ergänzenden Bestimmungen.
 6 Der Täter bleibt unter Vorbehalt von Artikel 84 straflos, wenn er:
 
-71
 72
 73
 74
+75
 
 36
 
@@ -2348,10 +2337,9 @@ Fassung gemäss Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplina
 Eingefügt durch Ziff. IV Bst. b des BG vom 3. Okt. 2003 (Revision der Disziplinarstrafordnung), in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
 SR 824.0
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 a.
 
 zum Zivildienst zugelassen wird;
@@ -2364,7 +2352,7 @@ c.
 
 dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im Zeitpunkt der Tat bestanden hat.
 
-Art. 8275
+Art. 8276
 Militärdienstversäumnis
 und unerlaubte
 Entfernung
@@ -2386,7 +2374,7 @@ seine Truppe oder Dienststelle ohne Erlaubnis verlässt;
 
 d.
 
-nach einer rechtmässigen Abwesenheit nicht zurückkehrt.76
+nach einer rechtmässigen Abwesenheit nicht zurückkehrt.77
 
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 3 Im Aktivdienst ist die Strafe Freiheitsstrafe bis zu drei Jahren oder
@@ -2394,24 +2382,24 @@ nach einer rechtmässigen Abwesenheit nicht zurückkehrt.76
 Geldstrafe.
 4 Stellt sich der Täter nachträglich aus eigenem Antrieb zum Dienst, so
 
-kann der Richter die Strafe mildern (Art. 42a).77
+kann der Richter die Strafe mildern (Art. 42a).78
 5 Der Täter bleibt unter Vorbehalt von Artikel 84 straflos, wenn er
 
 dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im
 Zeitpunkt der Tat bestanden hat.
-Art. 8378
+Art. 8379
 Fahrlässiges
 Militärdienstversäumnis
 
-75
 76
 77
 78
 79
-
 80
 
-1 Mit Busse79 wird bestraft, wer fahrlässig:
+81
+
+1 Mit Busse80 wird bestraft, wer fahrlässig:
 
 a.
 
@@ -2427,7 +2415,7 @@ seine Truppe oder Dienststelle ohne Erlaubnis verlässt;
 
 d.
 
-nach einer rechtmässigen Abwesenheit nicht zurückkehrt.80
+nach einer rechtmässigen Abwesenheit nicht zurückkehrt.81
 
 Fassung gemäss Anhang Ziff. 5 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
@@ -2457,14 +2445,14 @@ sätzen verhängen.
 
 dienstuntauglich erklärt wird und die Dienstuntauglichkeit bereits im
 Zeitpunkt der Tat bestanden hat.
-Art. 8481
+Art. 8482
 Missachten eines 1 Wer einrückungsfähig ist und einem Aufgebot zum Orientierungstag,
 Aufgebotes zum
 zur Rekrutierung oder zu einer Militärdienstleistung nicht Folge leisMilitärdienst
 
 tet, ohne sich damit der Dienstverweigerung, des Dienstversäumnisses
 oder des fahrlässigen Dienstversäumnisses strafbar zu machen, wird
-mit Busse bestraft.82
+mit Busse bestraft.83
 
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
@@ -2487,16 +2475,16 @@ Art. 86
 Spionage und
 landesverräterische Verletzung
 militärischer
-Geheimnisse83
+Geheimnisse84
 
-81
 82
 83
 84
+85
 
 38
 
-1.84 Wer Tatsachen, Vorkehren, Verfahren oder Gegenstände, die mit
+1.85 Wer Tatsachen, Vorkehren, Verfahren oder Gegenstände, die mit
 Rücksicht auf die Landesverteidigung geheim zu halten sind, weil
 deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen der
 Armee gefährden würde, ausspäht, um sie einem fremden Staate oder
@@ -2511,7 +2499,7 @@ Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
 Fassung gemäss Ziff. II des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
 (AS 1998 852 856; BBl 1996 IV 525).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2520,13 +2508,13 @@ die mit Rücksicht auf die Landesverteidigung geheim zu halten sind,
 weil deren Aufdeckung die Auftragserfüllung von wesentlichen Teilen
 der Armee gefährden würde, einem fremden Staate oder dessen Agenten bekannt oder zugänglich macht,
 wird mit Freiheitsstrafe bestraft.
-2.85 Werden diese Handlungen in einer Zeit verübt, da Truppen zum
+2.86 Werden diese Handlungen in einer Zeit verübt, da Truppen zum
 aktiven Dienst aufgeboten sind, so ist die Strafe Freiheitsstrafe nicht
 unter drei Jahren. Stört oder gefährdet der Täter durch diese Handlungen die Unternehmungen der schweizerischen Armee, so kann auf
 lebenslängliche Freiheitsstrafe erkannt werden.
 3. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 drei Jahren oder Geldstrafe.
-Art. 86a86
+Art. 86a87
 Sabotage
 
 Wer der Armee dienende Anlagen oder Sachen vernichtet, beschädigt
@@ -2541,16 +2529,16 @@ verschafft, aufbewahrt, verwendet oder einem andern übergibt
 und dadurch wissentlich die Landesverteidigung beeinträchtigt oder
 gefährdet,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe, in schweren
-Fällen mit Freiheitsstrafe nicht unter einem Jahr87 bestraft.
+Fällen mit Freiheitsstrafe nicht unter einem Jahr88 bestraft.
 Art. 87
 
 Militärischer
 Landesverrat
 
-85
 86
-
 87
+
+88
 
 1. Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee unmittelbar stört oder gefährdet, wer insbesondere der Armee dienende Verkehrs- oder Nachrichtenmittel, Anlagen oder Sachen beschädigt oder
 
@@ -2572,12 +2560,12 @@ Militärstrafgesetz
 vernichtet, oder den Betrieb von Anstalten, die der Armee dienen, hindert oder stört, wird mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 2. Wer vorsätzlich in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind, die Unternehmungen der schweizerischen Armee mittelbar stört oder gefährdet, wer insbesondere die öffentliche Ordnung
 stört oder Betriebe, die für die Allgemeinheit oder die Armeeverwaltung wichtig sind, hindert oder stört, wird mit Freiheitsstrafe oder
-Geldstrafe nicht unter 180 Tagessätzen88 bestraft.
-3.89 In schweren Fällen kann auf lebenslängliche Freiheitsstrafe
+Geldstrafe nicht unter 180 Tagessätzen89 bestraft.
+3.90 In schweren Fällen kann auf lebenslängliche Freiheitsstrafe
 erkannt werden.
 4. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 drei Jahren oder Geldstrafe.
-Art. 8890
+Art. 8891
 Franktireur
 
 Wer in Kriegszeiten Feindseligkeiten gegen die schweizerische Armee
@@ -2591,11 +2579,11 @@ Nachrichtenverbreitung
 
 geboten sind, die Unternehmungen der schweizerischen Armee durch
 Verbreitung unwahrer Nachrichten stört oder gefährdet, wird mit
-Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen91 bestraft.
+Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen92 bestraft.
 2 Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 
 drei Jahren oder Geldstrafe.
-Art. 9092
+Art. 9093
 Waffenhilfe
 
 1 Der Schweizer, der, ohne dazu gezwungen zu sein, in einem Krieg
@@ -2603,13 +2591,13 @@ Waffenhilfe
 die Waffen gegen die Eidgenossenschaft trägt oder in eine feindliche
 Armee eintritt, wird mit Freiheitsstrafe bestraft.
 
-88
-
 89
+
 90
 91
-
 92
+
+93
 
 40
 
@@ -2626,7 +2614,7 @@ Buches berücksichtigt.
 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2644,7 +2632,7 @@ wer bei einer Anleihe eines mit der Schweiz im Kriege befindlichen
 Staates mitwirkt oder auf sie zeichnet,
 wird mit Freiheitsstrafe oder Geldstrafe nicht unter 180 Tagessätzen
 bestraft.
-2.93 In schweren Fällen kann auf lebenslängliche Freiheitsstrafe
+2.94 In schweren Fällen kann auf lebenslängliche Freiheitsstrafe
 erkannt werden.
 Art. 92
 
@@ -2664,22 +2652,22 @@ Art. 93
 Nachrichtendienst gegen
 fremde Staaten
 
-1.94 Wer im Gebiet der Schweiz für einen fremden Staat zum Nachteil
+1.95 Wer im Gebiet der Schweiz für einen fremden Staat zum Nachteil
 eines andern fremden Staates militärischen Nachrichtendienst betreibt
 oder einen solchen Dienst einrichtet,
 wer für solche Dienste anwirbt oder ihnen Vorschub leistet,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. In schweren Fällen kann auf Freiheitsstrafe erkannt werden.
 3. Die Korrespondenz und das Material werden eingezogen.
-Art. 9495
+Art. 9496
 
 3. Schwächung
 der Wehrkraft.
 Fremder Militärdienst
 
-93
 94
 95
+96
 
 1 Der Schweizer, der ohne Erlaubnis des Bundesrates in fremden Mili-
 
@@ -2707,7 +2695,7 @@ straflos.
 einen Schweizer für fremden Militärdienst anwirbt oder der
 Anwerbung Vorschub leistet, wird mit Freiheitsstrafe bis zu drei
 Jahren oder mit Geldstrafe nicht unter 30 Tagessätzen bestraft. Mit der
-Freiheitsstrafe ist Geldstrafe zu verbinden96.
+Freiheitsstrafe ist Geldstrafe zu verbinden97.
 
 4 In Kriegszeiten kann auf Freiheitsstrafe erkannt werden.
 
@@ -2733,19 +2721,19 @@ Täuschung berechnete Mittel anwendet, wird mit Freiheitsstrafe bis zu
 drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 9797
+Art. 9798
 Verletzung
 vertraglicher
 Leistungspflichten
 
 1. Wer vorsätzlich in einer Zeit, da Truppen zum Aktivdienste aufgeboten sind, vertraglich übernommene Leistungen für die Armee nicht
 oder nicht gehörig erfüllt, wird mit Freiheitsstrafe bis zu fünf Jahren
-oder Geldstrafe98 bestraft.
+oder Geldstrafe99 bestraft.
 Liegt der Nichterfüllung Fahrlässigkeit zugrunde, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-96
 97
 98
+99
 
 42
 
@@ -2757,7 +2745,7 @@ Ausdruck gemäss Ziff. II 1 Abs. 3 des BG vom 21. März 2003, in Kraft seit 1. J
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2781,7 +2769,7 @@ oder auf Vorbereitung einer Meuterei, oder wird zum Ausreissen im
 Aktivdienst, zur Meuterei oder zur Vorbereitung einer Meuterei verleitet, so ist die Strafe Freiheitsstrafe oder Geldstrafe.
 3. Erfolgt die Aufforderung oder die Verleitung vor dem Feinde, so
 wird der Täter mit Freiheitsstrafe bestraft.
-Art. 9999
+Art. 99100
 
 Untergrabung
 der militärischen
@@ -2794,7 +2782,7 @@ wer einer solchen Vereinigung beitritt oder sich an ihren Bestrebungen
 beteiligt,
 wer zur Bildung solcher Vereinigungen auffordert oder deren Weisungen befolgt,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-Art. 100100
+Art. 100101
 
 Störung des
 Militärdienstes
@@ -2807,11 +2795,11 @@ hindert oder stört, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 Geldstrafe.
 3 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-99
+100
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-100 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980
+101 Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980
 (AS 1979 1037; BBl 1977 II 1).
 
 43
@@ -2845,7 +2833,7 @@ Wer in einer Zeit, da Truppen zum aktiven Dienste aufgeboten sind,
 wider besseres Wissen unwahre Nachrichten verbreitet, in der Absicht,
 die Anordnungen von Behörden oder Truppenkommandanten zu stören oder zu durchkreuzen, die Truppe zur Verweigerung des Gehorsams zu verleiten oder bei der Bevölkerung Angst und Schrecken zu
 verbreiten, wird mit Freiheitsstrafe oder Geldstrafe bestraft.
-Art. 103101
+Art. 103102
 
 Fälschung von
 Aufgeboten
@@ -2877,7 +2865,7 @@ Art. 105
 Befreiung von
 Internierten
 und Kriegsgefangenen
-101
+102
 
 44
 
@@ -2888,7 +2876,7 @@ Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -2897,8 +2885,8 @@ wird jeder, der an der Zusammenrottung teilnimmt, mit Freiheitsstrafe
 bis zu drei Jahren oder Geldstrafe bestraft.
 Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
 Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter
-30 Tagessätzen102 bestraft.
-Art. 106103
+30 Tagessätzen103 bestraft.
+Art. 106104
 Verletzung
 militärischer
 Geheimnisse
@@ -2910,14 +2898,14 @@ Aufdeckung die Auftragserfüllung von wesentlichen Teilen der Armee
 gefährden würde, veröffentlicht oder auf andere Weise Unbefugten
 bekannt oder zugänglich macht, solche Akten oder Gegenstände
 widerrechtlich an sich nimmt, abbildet oder vervielfältigt, wird mit
-Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.104
+Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.105
 2 Im Fall aktiven Dienstes ist die Strafe Freiheitsstrafe.
 3 Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 
 drei Jahren oder Geldstrafe.
-4 In leichten Fällen erfolgt disziplinarische Bestrafung.105
+4 In leichten Fällen erfolgt disziplinarische Bestrafung.106
 
-Art. 107106
+Art. 107107
 Ungehorsam
 gegen militärische und
 behördliche
@@ -2927,12 +2915,12 @@ Wer vom Bundesrate, kantonalen Regierungen oder andern bürgerlichen oder milit�
 wer vorsätzlich besondern Anordnungen oder Weisungen zuwiderhandelt, die von einer militärischen Stelle, einem Angehörigen der Armee
 oder einer bürgerlichen Stelle zur Wahrung der militärischen Interessen erlassen sind,
 
-102
-
 103
+
 104
 105
 106
+107
 
 Ausdruck gemäss Ziff. II 1 Abs. 21 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
@@ -2956,7 +2944,7 @@ wird, sofern keine andere Strafbestimmung zutrifft, mit Freiheitsstrafe
 bis zu drei Jahren oder Geldstrafe, in leichten Fällen disziplinarisch
 bestraft.
 
-Sechster Abschnitt:107
+Sechster Abschnitt:108
 Völkermord und Verbrechen gegen die Menschlichkeit
 Art. 108
 Völkermord
@@ -3018,22 +3006,21 @@ d.
 einem Menschen unter Verstoss gegen die Grundregeln des
 Völkerrechts in schwerwiegender Weise die Freiheit entzieht;
 
-107
+108
 
 46
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 e. Verschwindenlassen von
 Personen
 
-e.
-
 321.0
+
+e.
 
 in der Absicht, eine Person für längere Zeit dem Schutz des
 Gesetzes zu entziehen:
@@ -3107,27 +3094,27 @@ Freiheitsstrafe nicht unter einem Jahr erkannt werden.
 
 Militärstrafgesetz
 
-Sechster Abschnittbis: Kriegsverbrechen108
-Art. 110109
+Sechster Abschnittbis: Kriegsverbrechen109
+Art. 110110
 1. Anwendungsbereich
 
 Die Artikel 112–114 finden Anwendung im Zusammenhang mit internationalen bewaffneten Konflikten einschliesslich Besetzungen sowie,
 soweit aus der Natur der Straftaten nichts anderes hervorgeht, im
 Zusammenhang mit nicht internationalen bewaffneten Konflikten.
-Art. 111110
+Art. 111111
 
 2. Schwere
 Verletzungen
 der Genfer
 Konventionen
 
-108
+109
 
 1 Mit
 
 Freiheitsstrafe nicht unter fünf Jahren wird bestraft, wer im
 Zusammenhang mit einem internationalen bewaffneten Konflikt eine
-schwere Verletzung der Genfer Konventionen vom 12. August 1949111
+schwere Verletzung der Genfer Konventionen vom 12. August 1949112
 durch eine der folgenden Handlungen gegen die nach diesen Konventionen geschützten Personen oder Güter begeht:
 a.
 
@@ -3161,26 +3148,21 @@ Verweigerung des Rechts auf ein unparteiisches ordentliches
 Gerichtsverfahren vor Verhängung oder Vollstreckung einer
 schweren Strafe.
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-109 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-110 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-111 Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten und
-Kranken der bewaffneten Kräfte im Felde (GA I), SR 0.518.12; Genfer Abk. vom 12. Aug.
-1949 zur Verbesserung des Loses der Verwundeten, Kranken und
-Schiffbrüchigen der bewaffneten Kräfte zur See (GA II), SR 0.518.23; Genfer Abk. vom
-12. Aug. 1949 über die Behandlung der Kriegsgefangenen (GA III), SR 0.518.42; Genfer
-Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (GA IV),
-SR 0.518.51.
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+110 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+111 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+112 Genfer Abk. vom 12. Aug. 1949 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde (GA I), SR 0.518.12; Genfer Abk. vom 12. Aug.
+1949 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der
+bewaffneten Kräfte zur See (GA II), SR 0.518.23; Genfer Abk. vom 12. Aug. 1949 über
+die Behandlung der Kriegsgefangenen (GA III), SR 0.518.42; Genfer Abk. vom 12. Aug.
+1949 über den Schutz von Zivilpersonen in Kriegszeiten (GA IV), SR 0.518.51.
 
 48
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -3197,7 +3179,7 @@ Freiheitsstrafe erkannt werden.
 4 In weniger schweren Fällen nach Absatz 1 Buchstaben c–g kann auf
 
 Freiheitsstrafe nicht unter einem Jahr erkannt werden.
-Art. 112112
+Art. 112113
 3. Andere
 Kriegsverbrechen
 a. Angriffe
@@ -3216,7 +3198,7 @@ gegen die Zivilbevölkerung als solche oder gegen Zivilpersonen, die an den Fein
 b.
 
 gegen Personen, Einrichtungen, Material oder Fahrzeuge, die
-Teil einer humanitären Hilfsmission oder einer friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen vom 26. Juni 1945113 sind, solange sie vom
+Teil einer humanitären Hilfsmission oder einer friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen vom 26. Juni 1945114 sind, solange sie vom
 humanitären Völkerrecht geschützt sind;
 
 c.
@@ -3247,12 +3229,11 @@ auf lebenslängliche Freiheitsstrafe erkannt werden.
 weniger schweren Fällen kann auf Freiheitsstrafe nicht unter
 einem Jahr erkannt werden.
 
-112
+113
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-113 SR 0.120
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+114 SR 0.120
 
 49
 
@@ -3260,7 +3241,7 @@ in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 Militärstrafgesetz
 
-Art. 112a114
+Art. 112a115
 b. Ungerechtfertigte medizinische Behandlung,
 Verletzungen
 der sexuellen
@@ -3297,7 +3278,7 @@ Freiheitsstrafe erkannt werden.
 
 weniger schweren Fällen kann auf Freiheitsstrafe nicht unter
 einem Jahr erkannt werden.
-Art. 112b115
+Art. 112b116
 
 1 Mit Freiheitsstrafe nicht unter drei Jahren wird bestraft, wer ein Kind
 c. Rekrutierung
@@ -3315,22 +3296,20 @@ Freiheitsstrafe erkannt werden.
 weniger schweren Fällen kann auf Freiheitsstrafe nicht unter
 einem Jahr erkannt werden.
 
-114
+115
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-115 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+116 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 50
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 112c116
+Art. 112c117
 d. Verbotene
 Methoden der
 Kriegführung
@@ -3389,11 +3368,10 @@ Freiheitsstrafe erkannt werden.
 weniger schweren Fällen kann auf Freiheitsstrafe nicht unter
 einem Jahr erkannt werden.
 
-116
+117
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 51
 
@@ -3401,7 +3379,7 @@ in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 Militärstrafgesetz
 
-Art. 112d117
+Art. 112d118
 e. Einsatz
 verbotener
 Waffen
@@ -3439,7 +3417,7 @@ Erblindung von Menschen herbeiführen.
 2 In besonders schweren Fällen kann auf lebenslängliche Freiheits-
 
 strafe erkannt werden.
-Art. 113118
+Art. 113119
 4. Bruch eines
 Waffenstillstandes oder des
 Friedens.
@@ -3465,31 +3443,28 @@ c.
 die Heimschaffung von Kriegsgefangenen nach Beendigung
 der Kampfhandlungen ungerechtfertigt verzögert.
 
-Art. 114119
+Art. 114120
 5. Andere Verstösse gegen
 das humanitäre
 Völkerrecht
 
-117
+118
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft,
 
 wer im Zusammenhang mit einem bewaffneten Konflikt auf andere
 Weise als nach den Artikeln 111–113 eine Vorschrift des humanitären
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-118 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-119 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+119 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+120 Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 52
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -3497,7 +3472,7 @@ Völkerrechts verletzt, deren Verletzung durch das Völkergewohnheitsrecht oder 
 anerkanntes Übereinkommen als strafbar erklärt wird.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Sechster Abschnittter:120
+Sechster Abschnittter:121
 Gemeinsame Bestimmungen für den sechsten Abschnitt
 und den sechsten Abschnittbis
 Art. 114a
@@ -3520,35 +3495,34 @@ Ausschluss
 der relativen
 Immunität
 
-120
-
 121
+
 122
 123
 124
+125
 
 Die Verfolgung von Taten nach dem sechsten Abschnitt oder dem
 sechsten Abschnittbis und nach Artikel 114a bedarf keiner Ermächtigung nach einer der folgenden Bestimmungen:
 a.
 
 Artikel 14 und 15 des Verantwortlichkeitsgesetzes vom
-14. März 1958121;
+14. März 1958122;
 
 b.
 
-Artikel 17 des Parlamentsgesetzes vom 13. Dezember 2002122;
+Artikel 17 des Parlamentsgesetzes vom 13. Dezember 2002123;
 
 c.
 
-Artikel 61a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997123;
+Artikel 61a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997124;
 
 d.
 
-Artikel 11 des Bundesgerichtsgesetzes vom 17. Juni 2005124;
+Artikel 11 des Bundesgerichtsgesetzes vom 17. Juni 2005125;
 
-Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 SR 170.32
 SR 171.10
 SR 172.010
@@ -3563,22 +3537,22 @@ Militärstrafgesetz
 e.
 
 Artikel 12 des Verwaltungsgerichtsgesetzes vom 17. Juni
-2005125;
+2005126;
 
 f.
 
-Artikel 16 des Patentgerichtsgesetzes vom 20. März 2009126;
+Artikel 16 des Patentgerichtsgesetzes vom 20. März 2009127;
 
 g.
 
 Artikel 50 des Strafbehördenorganisationsgesetzes
-19. März 2010127.
+19. März 2010128.
 
 vom
 
 Siebenter Abschnitt:
 Verbrechen oder Vergehen gegen Leib und Leben
-Art. 115128
+Art. 115129
 1. Tötung.
 Vorsätzliche
 Tötung
@@ -3590,13 +3564,12 @@ Art. 116
 
 Mord
 
-grund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliche Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.129
-2 …130
+grund, der Zweck der Tat oder die Art der Ausführung besonders verwerflich, so ist die Strafe lebenslängliche Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.130
+2 …131
 
-Art. 117131
+Art. 117132
 Totschlag
 
-125
 126
 127
 128
@@ -3604,11 +3577,12 @@ Totschlag
 130
 131
 132
+133
 
 54
 
 Handelt der Täter in einer nach den Umständen entschuldbaren heftigen Gemütsbewegung oder unter grosser seelischer Belastung, so ist
-die Strafe Freiheitsstrafe von einem bis zu zehn Jahren132.
+die Strafe Freiheitsstrafe von einem bis zu zehn Jahren133.
 
 SR 173.32
 SR 173.41
@@ -3624,11 +3598,11 @@ Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 Ausdruck gemäss Ziff. II 1 Abs. 22 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 118133
+Art. 118134
 Tötung auf
 Verlangen
 
@@ -3644,13 +3618,13 @@ Selbstmord
 Wer aus selbstsüchtigen Beweggründen jemanden zum Selbstmord
 verleitet oder ihm dazu Hilfe leistet, wird, wenn der Selbstmord ausgeführt oder versucht wurde, mit Freiheitsstrafe bis zu fünf Jahren oder
 Geldstrafe bestraft.
-Art. 120134
+Art. 120135
 
 Fahrlässige
 Tötung
 
 Wer fahrlässig den Tod eines Menschen verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-Art. 121135
+Art. 121136
 
 2. Körperverletzung.
 Schwere Körperverletzung
@@ -3662,7 +3636,7 @@ bleibend entstellt,
 wer vorsätzlich eine andere schwere Schädigung des Körpers oder der
 körperlichen oder geistigen Gesundheit eines Menschen verursacht,
 wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter
-180 Tagessätzen136 bestraft.
+180 Tagessätzen137 bestraft.
 Art. 122
 
 Einfache Körperverletzung.
@@ -3671,13 +3645,13 @@ Tätlichkeiten
 1. Wer vorsätzlich einen Menschen in anderer Weise an Körper oder
 Gesundheit schädigt oder gegen ihn tätlich wird, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-2. und 3. …137
+2. und 3. …138
 
-133
 134
 135
 136
 137
+138
 
 Fassung gemäss Ziff. II des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
 (AS 1989 2449; BBl 1985 II 1009).
@@ -3696,21 +3670,21 @@ Aufgehoben durch Ziff. II des BG vom 23. Juni 1989, mit Wirkung seit 1. Jan. 199
 
 Militärstrafgesetz
 
-Art. 123138
+Art. 123139
 Art. 124
 Fahrlässige
 Körperverletzung
 
 1. Wer fahrlässig einen Menschen an Körper oder Gesundheit schädigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-2. …139
-Art. 125–127140
+2. …140
+Art. 125–127141
 
 3. Gefährdung
 von Leib
 und Leben.
 
-Art. 128141
+Art. 128142
 Raufhandel
 
 1 Wer sich an einem Raufhandel beteiligt, der den Tod oder die Kör-
@@ -3722,22 +3696,22 @@ bis zu drei Jahren oder Geldstrafe bestraft.
 scheidet.
 3 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 128a142
+Art. 128a143
 Angriff
 
 1 Wer sich an einem Angriff auf einen oder mehrere Menschen betei-
 
 ligt, der den Tod oder die Körperverletzung eines Angegriffenen oder
 eines Dritten zur Folge hat, wird mit Freiheitsstrafe bis zu fünf Jahren
-oder Geldstrafe143 bestraft.
+oder Geldstrafe144 bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-138
 139
 140
 141
 142
 143
+144
 
 56
 
@@ -3755,13 +3729,13 @@ Ausdruck gemäss Ziff. II 1 Abs. 6 des BG vom 21. März 2003, in Kraft seit 1. J
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Achter Abschnitt:144
+Achter Abschnitt:145
 Verbrechen oder Vergehen gegen das Vermögen
-Art. 129145
+Art. 129146
 Unrechtmässige
 Aneignung
 
@@ -3771,7 +3745,7 @@ besonderen Voraussetzungen der Artikel 130–132 zutreffen, mit Freiheitsstrafe 
 2. Hat der Täter die Sache gefunden oder ist sie ihm ohne seinen Willen zugekommen oder handelt er ohne Bereicherungsabsicht, so wird
 er mit der gleichen Strafe belegt.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 130146
+Art. 130147
 
 Veruntreuung
 
@@ -3780,22 +3754,22 @@ um sich oder einen andern unrechtmässig zu bereichern,
 wer ihm anvertraute Vermögenswerte unrechtmässig in seinem oder
 eines andern Nutzen verwendet,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
-2. Der Täter kann mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe147 bestraft werden:
+2. Der Täter kann mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe148 bestraft werden:
 wenn er die Veruntreuung gegenüber einem Vorgesetzten, Untergebenen oder einem Kameraden, gegenüber seinem Quartiergeber oder
 einer zu dessen Hausstand gehörigen Person begeht,
 wenn er eine ihm dienstlich anvertraute Sache veruntreut.
 3. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 131148
+Art. 131149
 
 Diebstahl
 
-144
-
 145
+
 146
 147
-
 148
+
+149
 
 1. Wer jemandem eine fremde bewegliche Sache zur Aneignung wegnimmt, um sich oder einen andern damit unrechtmässig zu bereichern,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
@@ -3820,13 +3794,13 @@ Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 Militärstrafgesetz
 
 2. Der Dieb wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe
-nicht unter 30 Tagessätzen149 bestraft,
+nicht unter 30 Tagessätzen150 bestraft,
 wenn er einen Vorgesetzten, einen Untergebenen oder einen Kameraden bestiehlt,
 wenn er den Diebstahl in einem Raume begeht, zu dem er infolge
 Kantonierung oder Einquartierung erleichterten Zutritt hat.
-3. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen150 bestraft, wenn er gewerbsmässig
+3. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen151 bestraft, wenn er gewerbsmässig
 stiehlt.
-4. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 180 Tagessätzen151 bestraft,
+4. Der Dieb wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter 180 Tagessätzen152 bestraft,
 wenn er den Diebstahl als Mitglied einer Bande ausführt, die sich zur
 fortgesetzten Verübung von Raub oder Diebstahl zusammengefunden
 hat,
@@ -3835,7 +3809,7 @@ gefährliche Waffe mit sich führt oder
 wenn er sonst wie durch die Art, wie er den Diebstahl begeht, seine
 besondere Gefährlichkeit offenbart.
 5. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 132152
+Art. 132153
 Raub
 
 1. Wer mit Gewalt gegen eine Person oder unter Androhung gegenwärtiger Gefahr für Leib oder Leben oder nachdem er den Betroffenen
@@ -3844,27 +3818,27 @@ mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe nicht unter
 180 Tagessätzen bestraft.
 Wer, bei einem Diebstahl auf frischer Tat ertappt, Nötigungshandlungen nach Absatz 1 begeht, um die gestohlene Sache zu behalten, wird
 mit der gleichen Strafe belegt.
-2. Der Räuber wird mit Freiheitsstrafe nicht unter einem Jahr153
+2. Der Räuber wird mit Freiheitsstrafe nicht unter einem Jahr154
 bestraft, wenn er zum Zweck des Raubes eine Schusswaffe oder eine
 andere gefährliche Waffe mit sich führt.
 
-149
+150
 
 Ausdruck gemäss Ziff. II 1 Abs. 14 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
-150 Ausdruck gemäss Ziff. II 1 Abs. 8 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+151 Ausdruck gemäss Ziff. II 1 Abs. 8 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
-151 Ausdruck gemäss Ziff. II 1 Abs. 9 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+152 Ausdruck gemäss Ziff. II 1 Abs. 9 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
-152 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+153 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
 
 58
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -3874,7 +3848,7 @@ wenn er sonst wie durch die Art, wie er den Raub begeht, seine besondere Gefähr
 4. Die Strafe ist Freiheitsstrafe nicht unter fünf Jahren, wenn der Täter
 das Opfer in Lebensgefahr bringt, ihm eine schwere Körperverletzung
 zufügt oder es grausam behandelt.
-Art. 133154
+Art. 133155
 Sachentziehung
 
 1 Wer
@@ -3885,7 +3859,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 133a155
+Art. 133a156
 Unrechtmässige 1 Wer Vermögenswerte, die ihm ohne seinen Willen zugekommen
 Verwendung von
 sind, unrechtmässig in seinem oder eines andern Nutzen verwendet,
@@ -3893,7 +3867,7 @@ Vermögenswerten
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 134156
+Art. 134157
 Sachbeschädigung
 
 1 Wer eine Sache, an der ein fremdes Eigentums-, Gebrauchs- oder
@@ -3907,16 +3881,16 @@ bestraft.
 Kriegszeiten aus Bosheit oder Mutwillen fremdes Eigentum, so ist die
 Strafe Freiheitsstrafe nicht unter einem Jahr.
 
-153
+154
 
 Ausdruck gemäss Ziff. II 1 Abs. 10 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
-154 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+155 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
-155 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+156 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
-156 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+157 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
 
 59
@@ -3925,7 +3899,7 @@ Buches berücksichtigt.
 
 Militärstrafgesetz
 
-Art. 135157
+Art. 135158
 Betrug
 
 1 Wer in der Absicht, sich oder einen andern unrechtmässig zu berei-
@@ -3942,15 +3916,15 @@ seinem Quartiergeber oder einer zu dessen Hausstand gehörigen Person begeht.
 4 Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
 
 zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
-…158
-Art. 136159
+…159
+Art. 136160
 Zechprellerei
 
 1. Wer sich in einem Gastgewerbebetrieb beherbergen, Speisen oder
 Getränke vorsetzen lässt oder andere Dienstleistungen beansprucht
 und den Betriebsinhaber um die Bezahlung prellt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 137160
+Art. 137161
 
 Arglistige Vermögensschädigung
 
@@ -3963,40 +3937,40 @@ schädigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
 bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-157
+158
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
-158 Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit
+159 Satz aufgehoben durch Ziff. II 1 Abs. 25 des BG vom 21. März 2003, mit Wirkung seit
 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-159 Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+160 Eingefügt durch Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997). Fassung gemäss Ziff. II des BG vom 17. Juni 1994,
 in Kraft seit 1. Jan. 1995 (AS 1994 2290; BBl 1991 II 969).
-160 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
+161 Eingefügt durch Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
 
 60
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 137a161
+Art. 137a162
 Erpressung
 
 1. Wer in der Absicht, sich oder einen andern unrechtmässig zu bereichern, jemanden durch Gewalt oder Androhung ernstlicher Nachteile
 zu einem Verhalten bestimmt, wodurch dieser sich selber oder einen
 andern am Vermögen schädigt, wird mit Freiheitsstrafe bis zu fünf
-Jahren oder Geldstrafe bestraft. …162
+Jahren oder Geldstrafe bestraft. …163
 2. Handelt der Täter gewerbsmässig oder erpresst er die gleiche Person fortgesetzt, so wird er mit Freiheitsstrafe von einem Jahr bis zu
-zehn Jahren bestraft.163
+zehn Jahren bestraft.164
 3. Wendet der Täter gegen eine Person Gewalt an oder bedroht er sie
 mit einer gegenwärtigen Gefahr für Leib und Leben, so richtet sich die
 Strafe nach Artikel 132.
 4. Droht der Täter mit einer Gefahr für Leib und Leben vieler Menschen oder mit schwerer Schädigung von Sachen, an denen ein hohes
 öffentliches Interesse besteht, so wird er mit Freiheitsstrafe nicht unter
 einem Jahr bestraft.
-Art. 137b164
+Art. 137b165
 
 Hehlerei
 
@@ -4011,13 +3985,13 @@ wenn ein Antrag auf Verfolgung der Vortat vorliegt.
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 2. Handelt der Täter gewerbsmässig, so wird er mit Freiheitsstrafe bis
 zu zehn Jahren oder Geldstrafe nicht unter 90 Tagessätzen bestraft.
-…165
+…166
 
-161
 162
 163
 164
 165
+166
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
@@ -4045,7 +4019,7 @@ genügende Rechtfertigung Nahrungsmittel, Kleidungsstücke oder
 andere Gegenstände wegnimmt, um sie zu gebrauchen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 139166
+Art. 139167
 Plünderung
 
 1 Wer in Kriegszeiten oder im aktiven Dienst plündert, sich auf andere
@@ -4057,11 +4031,11 @@ verübt, wird mit Freiheitsstrafe oder Geldstrafe nicht unter 60 Tagessätzen be
 unmittelbaren Gefahr für Leib oder Leben oder macht er sie in anderer
 Weise zum Widerstand unfähig, so wird er mit Freiheitsstrafe nicht
 unter fünf Jahren bestraft.
-Art. 140167
+Art. 140168
 
 Neunter Abschnitt:
 Bestechung und ungetreue Geschäftsführung
-Art. 141168
+Art. 141169
 Bestechen
 
 Wer einem Angehörigen der Armee im Zusammenhang mit dessen
@@ -4070,23 +4044,21 @@ stehende Handlung oder Unterlassung zu dessen Gunsten oder zu
 Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-166
+167
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-167 Aufgehoben durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-mit Wirkung seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-168 Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+168 Aufgehoben durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+169 Fassung gemäss Ziff. I 2 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 (AS 2000 1121; BBl 1999 5497).
 
 62
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 141a169
+Art. 141a170
 Vorteilsgewährung
 
 1 Wer einem Angehörigen der Armee im Hinblick auf die Dienstaus-
@@ -4095,7 +4067,7 @@ Vorteilsgewährung
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 142170
+Art. 142171
 Sich bestechen
 lassen
 
@@ -4103,7 +4075,7 @@ Wer im Zusammenhang mit seiner dienstlichen Tätigkeit für eine
 pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil
 fordert, sich versprechen lässt oder annimmt,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
-Art. 143171
+Art. 143172
 
 Vorteilsannahme
 
@@ -4113,7 +4085,7 @@ Vorteil fordert, sich versprechen lässt oder annimmt,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 143a172
+Art. 143a173
 Gemeinsame
 Bestimmungen
 für die Artikel
@@ -4127,13 +4099,13 @@ sowie geringfügige, sozial übliche Vorteile.
 Art. 144
 
 Ungetreue
-Geschäftsbesorgung173
+Geschäftsbesorgung174
 
-169
 170
 171
 172
 173
+174
 
 1 Wer bei Besorgung der militärischen Verwaltung, insbesondere bei
 
@@ -4157,10 +4129,10 @@ militärischen Bedarfs, die ihm anvertrauten Interessen schädigt, wird
 mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 Handelt der Täter aus Gewinnsucht, so ist die Strafe Freiheitsstrafe
 
-bis zu fünf Jahren oder Geldstrafe. …174
+bis zu fünf Jahren oder Geldstrafe. …175
 3 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 144a175
+Art. 144a176
 Verbindung von
 Freiheitsstrafe
 mit Geldstrafe
@@ -4168,7 +4140,7 @@ mit Geldstrafe
 Ist im achten und neunten Abschnitt ausschliesslich Freiheitsstrafe
 angedroht oder lautet die Strafdrohung auf Freiheitsstrafe oder Geldstrafe, so kann in jedem Fall Freiheitsstrafe mit Geldstrafe verbunden
 werden.
-Art. 144b176
+Art. 144b177
 
 Leichter Fall
 
@@ -4177,7 +4149,7 @@ Tat nur auf einen geringen Vermögenswert oder auf einen geringen
 Schaden richtet.
 
 Zehnter Abschnitt: Ehrverletzungen
-Art. 145177
+Art. 145178
 Üble Nachrede
 
 1. Wer jemanden bei einem andern eines unehrenhaften Verhaltens
@@ -4186,15 +4158,15 @@ beschuldigt oder verdächtigt,
 wer eine solche Beschuldigung oder Verdächtigung weiter verbreitet,
 wird auf Antrag des Verletzten oder der zur Erteilung des Befehles zur
 Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bis
-zu 180 Tagessätze178 bestraft.
+zu 180 Tagessätze179 bestraft.
 2. In leichten Fällen erfolgt disziplinarische Bestrafung.
 3. Beweist der Beschuldigte, dass die von ihm vorgebrachte oder weiter verbreitete Äusserung der Wahrheit entspricht oder dass er ernst-
 
-174
 175
 176
 177
 178
+179
 
 64
 
@@ -4210,7 +4182,7 @@ Ausdruck gemäss Ziff. II 1 Abs. 13 des BG vom 21. März 2003, in Kraft seit 1. 
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -4225,11 +4197,11 @@ milder bestraft oder ganz von Strafe befreit werden.
 6. Hat der Beschuldigte den Wahrheitsbeweis nicht erbracht, oder sind
 seine Äusserungen unwahr oder nimmt der Beschuldigte sie zurück, so
 hat der Richter dies im Urteil oder in einer andern Urkunde festzustellen.
-7. …179
-Art. 146180
+7. …180
+Art. 146181
 Verleumdung
 
-1.181 Wer jemanden wider besseres Wissen bei einem andern eines
+1.182 Wer jemanden wider besseres Wissen bei einem andern eines
 unehrenhaften Verhaltens oder anderer Tatsachen, die geeignet sind,
 seinen Ruf zu schädigen, beschuldigt oder verdächtigt,
 wer eine solche Beschuldigung oder Verdächtigung wider besseres
@@ -4239,17 +4211,17 @@ zur Anhebung der Voruntersuchung zuständigen Stelle mit Freiheitsstrafe bis zu 
 In leichten Fällen erfolgt disziplinarische Bestrafung.
 2. Ist der Täter planmässig darauf ausgegangen, den guten Ruf einer
 Person zu untergraben, so ist die Strafe Freiheitsstrafe bis zu drei
-Jahren oder Geldstrafe nicht unter 30 Tagessätzen182.
+Jahren oder Geldstrafe nicht unter 30 Tagessätzen183.
 3. Zieht der Täter seine Äusserungen vor dem Richter als unwahr
 zurück, so kann er milder bestraft werden. Der Richter stellt dem Verletzten über den Rückzug eine Urkunde aus.
-4. …183
+4. …184
 
-179
 180
 181
 182
-
 183
+
+184
 
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980
 (AS 1979 1037; BBl 1979 II 1).
@@ -4269,7 +4241,7 @@ Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1
 
 Militärstrafgesetz
 
-Art. 147184
+Art. 147185
 Gemeinsame
 Bestimmung
 
@@ -4282,7 +4254,7 @@ Beschimpfung
 
 1. Wer jemanden in anderer Weise durch Wort, Schrift, Bild, Gebärde
 oder Tätlichkeiten in seiner Ehre angreift, wird auf Antrag des Verletzten oder der für die Erteilung des Befehles zur Anhebung der Voruntersuchung zuständigen Stelle mit Geldstrafe bis zu 90 Tagessätzen
-oder mit Busse bestraft.185
+oder mit Busse bestraft.186
 Richtet sich die Beschimpfung gegen einen Vorgesetzten oder Höheren, gegen eine militärische Wache, gegen einen Untergebenen oder
 im Range Nachstehenden, so ist die Strafe Freiheitsstrafe bis zu drei
 Jahren oder Geldstrafe.
@@ -4292,15 +4264,15 @@ Beschimpfung unmittelbar Anlass gegeben, so kann der Richter den
 Täter von Strafe befreien.
 Ist die Beschimpfung unmittelbar mit einer Beschimpfung oder Tätlichkeit erwidert worden, so kann der Richter einen Täter oder beide
 von Strafe befreien.
-3. …186
-Art. 148a187
+3. …187
+Art. 148a188
 
 Antragsrecht
 
 1 Das Antragsrecht erlischt nach Ablauf von drei Monaten. Die Frist
 
 beginnt mit dem Tag, an welchem der Täter der antragsberechtigten
-Person bekannt wird.188
+Person bekannt wird.189
 2 Stellt
 
 ein Antragsberechtigter gegen einen an der Tat Beteiligten
@@ -4308,13 +4280,13 @@ Strafantrag, so sind alle Beteiligten zu verfolgen.
 
 3 Der Strafantrag kann zurückgezogen werden, solange das Urteil der
 
-zweiten Instanz noch nicht eröffnet ist.189
-184
+zweiten Instanz noch nicht eröffnet ist.190
 185
 186
 187
 188
 189
+190
 
 66
 
@@ -4331,7 +4303,7 @@ Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. J
 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -4343,7 +4315,7 @@ stellen.
 digten zurück, so gilt der Rückzug für alle Beschuldigten. Erhebt der
 Beschuldigte gegen den Rückzug des Strafantrages Einspruch, so gilt
 der Rückzug für ihn nicht.
-Art. 148b190
+Art. 148b191
 Verfolgungsverjährung
 
 Die Verfolgung der Ehrverletzungen verjährt in vier Jahren.
@@ -4365,27 +4337,27 @@ Nötigung
 
 oder durch andere Beschränkung seiner Handlungsfreiheit nötigt,
 etwas zu tun, zu unterlassen oder zu dulden, wird mit Freiheitsstrafe
-bis zu drei Jahren oder Geldstrafe bestraft.191
+bis zu drei Jahren oder Geldstrafe bestraft.192
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 151192
-Art. 151a193
+Art. 151193
+Art. 151a194
 Freiheitsberaubung und
 Entführung
 
 1. Wer jemanden unrechtmässig festnimmt oder gefangen hält oder
 jemandem in anderer Weise unrechtmässig die Freiheit entzieht,
 
-190
+191
 
 Eingefügt durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 Fassung gemäss Ziff. II des BG vom 22. März 2002 (Verjährung der Strafverfolgung),
 in Kraft seit 1. Okt. 2002 (AS 2002 2986; BBl 2002 2673 1649).
-191 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+192 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-192 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981, mit Wirkung seit 1. Okt. 1982
+193 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1981, mit Wirkung seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
-193 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+194 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
 
 67
@@ -4398,7 +4370,7 @@ wer jemanden durch Gewalt, List oder Drohung entführt,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. Ebenso wird bestraft, wer jemanden entführt, der urteilsunfähig,
 widerstandsunfähig oder noch nicht 16 Jahre alt ist.
-Art. 151b194
+Art. 151b195
 Erschwerende
 Umstände
 
@@ -4408,7 +4380,7 @@ wenn der Täter ein Lösegeld zu erlangen sucht,
 wenn er das Opfer grausam behandelt,
 wenn der Entzug der Freiheit mehr als zehn Tage dauert oder
 wenn die Gesundheit des Opfers erheblich gefährdet wird.
-Art. 151c195
+Art. 151c196
 
 Geiselnahme
 
@@ -4423,13 +4395,13 @@ droht, das Opfer zu töten, körperlich schwer zu verletzen oder grausam
 zu behandeln.
 3. In besonders schweren Fällen, namentlich wenn die Tat viele Menschen betrifft, kann der Täter mit lebenslänglicher Freiheitsstrafe
 bestraft werden.
-4.196 Tritt der Täter von der Nötigung zurück und lässt er das Opfer
+4.197 Tritt der Täter von der Nötigung zurück und lässt er das Opfer
 frei, so kann er milder bestraft werden (Art. 42a).
 Art. 152
 
 Hausfriedensbruch
 
-194
+195
 
 1 Wer gegen den Willen des Berechtigten in ein Haus, in eine Woh-
 
@@ -4439,22 +4411,22 @@ Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der
 
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
-195 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+196 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
-196 Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+197 Fassung gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
 68
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
 Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt,
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.197
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.198
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Zwölfter Abschnitt:198
+Zwölfter Abschnitt:199
 Strafbare Handlungen gegen die sexuelle Integrität
 Art. 153
 Sexuelle
@@ -4476,7 +4448,7 @@ Vergewaltigung
 
 nötigt, namentlich indem er sie bedroht, Gewalt anwendet, sie unter
 psychischen Druck setzt oder zum Widerstand unfähig macht, wird mit
-Freiheitsstrafe von einem Jahr199 bis zu zehn Jahren bestraft.
+Freiheitsstrafe von einem Jahr200 bis zu zehn Jahren bestraft.
 2 Handelt der Täter grausam, verwendet er namentlich eine gefährliche
 
 Waffe oder einen anderen gefährlichen Gegenstand, so ist die Strafe
@@ -4487,18 +4459,18 @@ Schändung
 Wer eine urteilsunfähige oder eine zum Widerstand unfähige Person in
 Kenntnis ihres Zustandes zum Beischlaf, zu einer beischlafsähnlichen
 oder einer anderen sexuellen Handlung missbraucht, wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
-Art. 155a200
+Art. 155a201
 
-197
+198
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-198 Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
+199 Fassung gemäss Ziff. II des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
 (AS 1992 1670 1678; BBl 1985 II 1009).
-199 Ausdruck gemäss Ziff. II 1 Abs. 4 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+200 Ausdruck gemäss Ziff. II 1 Abs. 4 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Teil des ersten
 Buches berücksichtigt.
-200 Aufgehoben durch Ziff. II des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in
+201 Aufgehoben durch Ziff. II des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in
 der Partnerschaft), mit Wirkung seit 1. April 2004 (AS 2004 1403; BBl 2003 1909 1937).
 
 69
@@ -4519,12 +4491,12 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. Die Handlung ist nicht strafbar, wenn der Altersunterschied zwischen den Beteiligten nicht mehr als drei Jahre beträgt.
 3. Hat der Täter zur Zeit der Tat das 20. Altersjahr noch nicht zurückgelegt und liegen besondere Umstände vor oder hat die verletzte
 Person mit ihm die Ehe geschlossen oder ist sie mit ihm eine eingetragene Partnerschaft eingegangen, so kann die zuständige Behörde von
-der Überweisung an das Gericht oder der Bestrafung absehen.201
+der Überweisung an das Gericht oder der Bestrafung absehen.202
 4. Handelte der Täter in der irrigen Vorstellung, das Kind sei mindestens 16 Jahre alt, hätte er jedoch bei pflichtgemässer Vorsicht den
 Irrtum vermeiden können, so ist die Strafe Freiheitsstrafe bis zu drei
 Jahren oder Geldstrafe.
-5. …202
-6. …203
+5. …203
+6. …204
 Art. 157
 
 Ausnützung
@@ -4544,20 +4516,20 @@ Exhibitionismus
 
 bis zu 180 Tagessätze bestraft.
 
-201
+202
 
 Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-202 Aufgehoben durch Ziff. II des BG vom 21. März 1997, mit Wirkung seit 1. Sept. 1997
+203 Aufgehoben durch Ziff. II des BG vom 21. März 1997, mit Wirkung seit 1. Sept. 1997
 (AS 1997 1626; BBl 1996 IV 1318 1322).
-203 Eingefügt durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626;
+204 Eingefügt durch Ziff. II des BG vom 21. März 1997 (AS 1997 1626;
 BBl 1996 IV 1318 1322). Aufgehoben durch Ziff. II des BG vom 5. Okt. 2001
 (Verjährung der Strafverfolgung im allgemeinen und bei Sexualdelikten an Kindern), mit
 Wirkung seit 1. Okt. 2002 (AS 2002 2993; BBl 2000 2943).
 
 70
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -4589,7 +4561,7 @@ Strafart gebunden.
 
 Dreizehnter Abschnitt:
 Gemeingefährliche Verbrechen oder Vergehen
-Art. 160204
+Art. 160205
 Brandstiftung
 
 1 Wer vorsätzlich zum Schaden eines andern oder unter Herbeiführung
@@ -4603,7 +4575,7 @@ dienende Sachen, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren.
 
 bis zu drei Jahren oder Geldstrafe erkannt werden.
 
-204
+205
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
@@ -4614,7 +4586,7 @@ Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 
 Militärstrafgesetz
 
-Art. 160a205
+Art. 160a206
 Fahrlässige Verursachung einer
 Feuersbrunst
 
@@ -4660,7 +4632,7 @@ werden.
 
 wird er mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
-205
+206
 
 72
 
@@ -4668,11 +4640,11 @@ Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997).
 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 163206
+Art. 163207
 Gefährdung ohne 1 Wer vorsätzlich, jedoch ohne verbrecherische Absicht, oder wer
 verbrecherische
 fahrlässig durch Sprengstoffe oder giftige Gase Leib und Leben von
@@ -4682,9 +4654,9 @@ Menschen oder fremdes Eigentum in Gefahr bringt, wird mit FreiheitsGefährdung
 
 strafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.207
+2 In leichten Fällen erfolgt disziplinarische Bestrafung.208
 
-Art. 164208
+Art. 164209
 Herstellen, Verbergen, Weiterschaffen von
 Sprengstoffen
 und giftigen
@@ -4716,21 +4688,21 @@ oder eines Einsturzes
 Bauwerks oder den Absturz von Erd- und Felsmassen verursacht und
 dadurch wissentlich Leib und Leben von Menschen oder fremdes
 Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem
-Jahr bestraft.209
+Jahr bestraft.210
 Ist nur ein geringer Schaden entstanden, so kann auf Freiheitsstrafe bis
 zu drei Jahren oder Geldstrafe erkannt werden.
 Zerstört der Täter in Kriegszeiten der Armee dienende Sachen, so wird
 er mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
-206
+207
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-207 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+208 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-208 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
-(AS 57 1269; BBl 1940 997).
 209 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+(AS 57 1269; BBl 1940 997).
+210 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
 
 73
@@ -4765,7 +4737,7 @@ Art. 167
 
 Verbreiten
 menschlicher
-Krankheiten210
+Krankheiten211
 
 1. Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
 Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe
@@ -4776,22 +4748,22 @@ Bestrafung.
 Art. 168
 
 Verbreiten einer
-Tierseuche211
+Tierseuche212
 
 1. Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit
 Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
 
-210
+211
 
 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-211 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+212 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
 74
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -4810,7 +4782,7 @@ bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
 
 drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
 Bestrafung.
-Art. 169a212
+Art. 169a213
 Störung des
 öffentlichen
 Verkehrs
@@ -4823,7 +4795,7 @@ Handelt der Täter fahrlässig, so wird er in leichten Fällen disziplinarisch b
 Gefahr, so kann auf Freiheitsstrafe von einem Jahr bis zu zehn Jahren
 erkannt werden.
 3. Ziffer 1 findet keine Anwendung auf Verkehrsgefährdungen, begangen durch Verletzung von Strassenverkehrsvorschriften.
-Art. 170213
+Art. 170214
 
 Störung des
 Eisenbahnverkehrs
@@ -4840,12 +4812,12 @@ von Menschen oder fremdes Eigentum erheblich gefährdet, so ist die
 Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. In leichten
 Fällen erfolgt disziplinarische Bestrafung.
 
-212
+213
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. März 1968
 (AS 1968 212; BBl 1967 I 581).
-213 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+214 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
 
 75
@@ -4859,7 +4831,7 @@ Störung von
 Betrieben, die
 der Allgemeinheit dienen
 
-1.214 Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt,
+1.215 Wer vorsätzlich den Betrieb einer öffentlichen Verkehrsanstalt,
 namentlich den Eisenbahn-, Post-, Telegrafen- oder Telefonbetrieb
 hindert, stört oder gefährdet,
 wer vorsätzlich den Betrieb einer zur allgemeinen Versorgung mit
@@ -4868,7 +4840,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
 Bestrafung.
-Art. 171a215
+Art. 171a216
 
 Öffentliche
 Aufforderung
@@ -4882,16 +4854,16 @@ Gewalttätigkeit
 
 1bis Die öffentliche Aufforderung zum Völkermord (Art. 108), der ganz
 oder teilweise in der Schweiz begangen werden soll, ist auch strafbar,
-wenn die Aufforderung im Ausland erfolgt.216
+wenn die Aufforderung im Ausland erfolgt.217
 2 Wer öffentlich zu einem Vergehen mit Gewalttätigkeit gegen Men-
 
 schen oder Sachen auffordert, wird mit Freiheitsstrafe bis zu drei
 Jahren oder Geldstrafe bestraft.
-Art. 171b217
+Art. 171b218
 Strafbare
 Vorbereitungshandlungen
 
-214
+215
 
 1 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft,
 
@@ -4915,18 +4887,19 @@ Vorsätzliche Tötung (Art. 115);
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-215 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+216 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
-216 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
+217 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
 Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
 in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-217 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
+218 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
 
 76
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
+321.0
 e.
 
 Mord (Art. 116);
@@ -4949,15 +4922,13 @@ Geiselnahme (Art. 151c);
 
 j.
 
-Brandstiftung (Art. 160).218
-
-321.0
+Brandstiftung (Art. 160).219
 
 3 Strafbar ist auch, wer die Vorbereitungshandlung im Ausland begeht,
 
 wenn die beabsichtigten strafbaren Handlungen in der Schweiz verübt
-werden sollen. Artikel 10 Absatz 2 ist anwendbar.219
-Art. 171c220
+werden sollen. Artikel 10 Absatz 2 ist anwendbar.220
+Art. 171c221
 Rassendiskriminierung
 
 1 Wer öffentlich gegen eine Person oder eine Gruppe von Personen
@@ -4978,14 +4949,13 @@ ihrer Rasse, Ethnie oder Religion verweigert,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-218
+219
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-219 Fassung des Satzes gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+220 Fassung des Satzes gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-220 Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+221 Eingefügt durch Art. 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 2887; BBl 1992 III 269).
 
 77
@@ -4995,7 +4965,7 @@ in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 Militärstrafgesetz
 
 Vierzehnter Abschnitt: Urkundenfälschung
-Art. 172221
+Art. 172222
 Urkundenfälschung
 
 1. Wer in der Absicht, jemanden am Vermögen oder an andern Rechten zu schädigen oder sich oder einem andern einen unrechtmässigen
@@ -5007,7 +4977,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 2. In besonders leichten Fällen kann auf Freiheitsstrafe bis zu drei
 Jahren oder Geldstrafe oder auf disziplinarische Bestrafung erkannt
 werden.
-Art. 173222
+Art. 173223
 
 Erschleichung
 einer falschen
@@ -5019,12 +4989,12 @@ eine unrichtige Abschrift beglaubigt,
 wer eine so erschlichene Urkunde gebraucht, um einen andern über die
 darin beurkundete Tatsache zu täuschen,
 wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
-Art. 174223
+Art. 174224
 
 Unterdrückung
 von Urkunden
 
-221
+222
 
 Wer eine Urkunde, über die er nicht allein verfügen darf, beschädigt,
 vernichtet, beiseite schafft oder entwendet, in der Absicht, jemanden
@@ -5034,18 +5004,18 @@ Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 Fassung gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
-222 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
-(AS 57 1269; BBl 1940 997).
 223 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+(AS 57 1269; BBl 1940 997).
+224 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997)
 
 78
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 175224
+Art. 175225
 Gemeinsame
 Bestimmungen
 
@@ -5053,7 +5023,7 @@ Bestimmungen
 
 chen, die bestimmt sind, eine Tatsache von rechtlicher Bedeutung zu
 beweisen. Die Aufzeichnung auf Bild- und Datenträgern steht der
-Schriftform gleich, sofern sie demselben Zweck dient.225
+Schriftform gleich, sofern sie demselben Zweck dient.226
 2 Öffentliche Urkunden sind die von einer Behörde, die von einem
 
 Beamten kraft seines Amtes und die von einer Person öffentlichen
@@ -5075,22 +5045,22 @@ Begünstigung
 1 Wer
 
 jemanden der Strafverfolgung, dem Strafvollzug oder dem
-Vollzug einer der in den Artikeln 59–61, 63 und 64 des Strafgesetzbuches226 vorgesehenen Massnahmen entzieht, wird mit Freiheitsstrafe
-bis zu drei Jahren oder Geldstrafe bestraft.227
+Vollzug einer der in den Artikeln 59–61, 63 und 64 des Strafgesetzbuches227 vorgesehenen Massnahmen entzieht, wird mit Freiheitsstrafe
+bis zu drei Jahren oder Geldstrafe bestraft.228
 1bis Ebenso wird bestraft, wer jemanden, der im Ausland wegen eines
 Verbrechens nach Artikel 59 dieses Gesetzes verfolgt wird oder verurteilt wurde, der dortigen Strafverfolgung oder dem dortigen Vollzug
 einer Freiheitsstrafe oder einer Massnahme im Sinne der Artikel 59–
-61, 63 und 64 des Strafgesetzbuches entzieht.228
+61, 63 und 64 des Strafgesetzbuches entzieht.229
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 3 Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass
 
 sein Verhalten entschuldbar ist, so kann der Richter von einer Bestrafung Umgang nehmen.
 
-224
 225
 226
 227
 228
+229
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997)
@@ -5113,7 +5083,7 @@ Art. 177
 Befreiung von
 Gefangenen
 
-1.229 Wer mit Gewalt, Drohung oder List einen Arrestanten, einen
+1.230 Wer mit Gewalt, Drohung oder List einen Arrestanten, einen
 Verhafteten, einen Gefangenen oder einen andern auf amtliche Anordnung in eine Anstalt Eingewiesenen befreit oder ihm zur Flucht behilflich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe
 bestraft.
 2. Wird die Tat von einem zusammengerotteten Haufen begangen, so
@@ -5122,7 +5092,7 @@ bis zu drei Jahren oder Geldstrafe bestraft.
 Der Teilnehmer, der Gewalt an Personen oder Sachen verübt, wird mit
 Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter
 30 Tagessätzen bestraft.
-Art. 178230
+Art. 178231
 
 Falsche
 Anschuldigung
@@ -5135,7 +5105,7 @@ wird mit Freiheitsstrafe oder Geldstrafe bestraft.
 2. Betrifft die falsche Anschuldigung eine Übertretung oder einen
 Disziplinarfehler, so ist die Strafe Freiheitsstrafe bis zu drei Jahren
 oder Geldstrafe. In leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 179231
+Art. 179232
 
 Falsches
 Zeugnis.
@@ -5155,22 +5125,22 @@ mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 liche Entscheidung unerheblich sind, so ist die Strafe Geldstrafe bis zu
 180 Tagessätzen.
 
-229
+230
 
 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
-230 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
-(AS 57 1269; BBl 1940 997).
 231 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
+(AS 57 1269; BBl 1940 997).
+232 Fassung gemäss Ziff. I des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
 
 80
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Art. 179a232
+Art. 179a233
 Strafmilderungen
 
 1 Berichtigt
@@ -5185,7 +5155,7 @@ nehmen.
 
 die wahre Aussage sich oder seine Angehörigen der Gefahr strafrechtlicher Verfolgung aussetzen würde, so kann der Richter die Strafe
 mildern (Art. 42a).
-Art. 179b233
+Art. 179b234
 Verfahren vor
 internationalen
 Gerichten
@@ -5193,7 +5163,7 @@ Gerichten
 Die Artikel 179 und 179a finden auch Anwendung auf Verfahren vor
 internationalen Gerichten, deren Zuständigkeit die Schweiz als verbindlich anerkennt.
 
-Zweites Buch:234 Disziplinarstrafordnung
+Zweites Buch:235 Disziplinarstrafordnung
 Erster Abschnitt: Allgemeine Bestimmungen
 Art. 180
 Disziplinarfehler
@@ -5220,13 +5190,13 @@ a.
 
 leichte Fälle von Straftaten, für die das erste Buch disziplinarische Bestrafung vorsieht;
 
-232
+233
 
 Eingefügt durch Ziff. I des BG vom 13. Juni 1941 (AS 57 1269; BBl 1940 997). Fassung
 gemäss Ziff. II 2 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-233 Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492; BBl 2001 391).
-234 Fassung gemäss Ziff. II des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+234 Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 (Rechtspflegedelikte vor internationalen Gerichten), in Kraft seit 1. Juli 2002 (AS 2002 1491 1492; BBl 2001 391).
+235 Fassung gemäss Ziff. II des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
 
 81
@@ -5242,7 +5212,7 @@ des Bundes über den Strassenverkehr gemäss den Bestimmungen von Artikel 218 Ab
 
 c.
 
-Widerhandlungen gegen das BetmG235 gemäss den Bestimmungen von Artikel 218 Absatz 4.
+Widerhandlungen gegen das BetmG236 gemäss den Bestimmungen von Artikel 218 Absatz 4.
 
 Art. 181
 Strafbarkeit
@@ -5290,13 +5260,13 @@ gleichen Tat sind nicht zulässig.
 onen beteiligt, so verständigen sich ihre Kommandanten vor dem
 Entscheid über die Strafe oder den Bestrafungsantrag.
 
-235
+236
 
 82
 
 SR 812.121
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -5309,8 +5279,8 @@ Geltungsbereich
 untersteht.
 2 Die disziplinarische Verantwortlichkeit der Angehörigen des Grenz-
 
-wachtkorps richtet sich nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 2000236 und der Bundespersonalverordnung
-vom 3. Juli 2001237 sowie nach den Vorschriften des entsprechenden
+wachtkorps richtet sich nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 2000237 und der Bundespersonalverordnung
+vom 3. Juli 2001238 sowie nach den Vorschriften des entsprechenden
 Reglements der Oberzolldirektion.
 Art. 184
 Verfolgungsverjährung
@@ -5343,8 +5313,8 @@ Art. 187
 
 Ausgangssperre
 
-236
 237
+238
 
 1 Mit
 
@@ -5416,7 +5386,7 @@ Arrest
 
 84
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -5540,7 +5510,7 @@ Zuständigkeitskonflikte
 Konflikte über die Zuständigkeit entscheidet ein gemeinsamer Vorgesetzter. Ist dies nicht möglich, so bezeichnet das VBS die zuständige
 Stelle.
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -5698,7 +5668,7 @@ militärische Dienststelle die Akten mit einem Bestrafungsantrag auf
 dem Dienstweg an die zuständige Stelle weiter. Diese hört den Beschuldigten persönlich an, wenn sie es für nötig erachtet oder dieser es
 begehrt, und veranlasst nötigenfalls weitere Erhebungen. Die zuständige Stelle kann dem Bestrafungsantrag entsprechen oder, nach Rück88
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -5716,7 +5686,7 @@ Kontrollorgan zur Feststellung der Personalien und des Sachverhalts
 angehalten werden.
 2 Die Anhaltung und die vorläufige Festnahme nach den Artikeln 54–
 
-55a des Militärstrafprozesses vom 23. März 1979238 bleiben vorbehalten.
+55a des Militärstrafprozesses vom 23. März 1979239 bleiben vorbehalten.
 Art. 203
 Inhalt und
 Eröffnung der
@@ -5772,7 +5742,7 @@ Datum und Zeit der Eröffnung.
 
 5 Das Disziplinarstrafverfahren ist kostenlos.
 
-238
+239
 
 SR 322.1
 
@@ -5831,12 +5801,12 @@ Bei einem Wechsel der Einteilungsformation ist dem neuen Kommandanten ein Auszug
 
 gegenüber Offizieren sind der unmittelbar vorgesetzten Kommandostelle des strafenden Kommandanten zu melden.
 
-Fünfter Abschnitt: Rechtsmittel239
+Fünfter Abschnitt: Rechtsmittel240
 Art. 206
 1. Disziplinarbeschwerde.
 Beschwerdeinstanz
 
-239
+240
 
 90
 
@@ -5848,10 +5818,9 @@ eine Disziplinarstrafverfügung;
 
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1, ParlG, SR 171.10).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
-
 b.
 
 eine Verfügung über die Umwandlung einer Disziplinarbusse
@@ -5977,7 +5946,7 @@ Entscheid
 1 Für
 
 das Verfahren vor dem Ausschuss des Militärappellationsgerichts und vor dem Militärkassationsgericht gelten sinngemäss die
-Vorschriften des Militärstrafprozesses vom 23. März 1979240 über die
+Vorschriften des Militärstrafprozesses vom 23. März 1979241 über die
 Öffentlichkeit und die Sitzungspolizei (Art. 48–50) sowie über die
 Vorbereitung der Hauptverhandlung, die Hauptverhandlung und das
 Urteil (Art. 124–154). Die Artikel 127, 131, 148 Absatz 3, 149 Absatz 1 und 150 des Militärstrafprozesses vom 23. März 1979 sind nicht
@@ -5991,13 +5960,13 @@ Absatz 3 des Militärstrafprozesses vom 23. März 1979.
 3 Die Disziplinarstrafverfügung und der Beschwerdeentscheid ersetzen
 
 die Anklageschrift.
-240
+241
 
 92
 
 SR 322.1
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -6064,7 +6033,7 @@ Art. 214
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 Drittes Buch: Einführung und Anwendung des Gesetzes
-Erster Titel:241
+Erster Titel:242
 Verhältnis dieses Gesetzes zum bisherigen Recht
 Art. 215
 Vollzug früherer
@@ -6079,7 +6048,7 @@ sind die Ausnahmen nach den Absätzen 2 und 3.
 2 Bedroht das neue Recht die Tat, für welche nach bisherigem Recht
 
 eine Verurteilung erfolgt ist, nicht mit Strafe, so wird die ausgesprochene Strafe oder Massnahme nicht mehr vollzogen.
-3 Die Bestimmungen des Strafgesetzbuches242 über das Vollzugsregime von Strafen und Massnahmen sowie über die Rechte und
+3 Die Bestimmungen des Strafgesetzbuches243 über das Vollzugsregime von Strafen und Massnahmen sowie über die Rechte und
 Pflichten des Gefangenen sind auch auf Täter anwendbar, die nach
 bisherigem Recht verurteilt wurden.
 
@@ -6097,25 +6066,25 @@ angerechnet.
 Art. 217
 Aufgehoben
 
-241
+242
 
 Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-242 SR 311.0
+243 SR 311.0
 
 94
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Zweiter Titel: Gerichtsbarkeit243
-Art. 218244
+Zweiter Titel: Gerichtsbarkeit244
+Art. 218245
 Militärgerichtsbarkeit
 
 1 Untersteht eine Person dem Militärstrafrecht, so ist sie unter Vorbe-
 
-halt der Artikel 9 und 9a der Militärgerichtsbarkeit unterworfen.245
+halt der Artikel 9 und 9a der Militärgerichtsbarkeit unterworfen.246
 2 Diese Unterstellung gilt auch, wenn die strafbare Handlung im Aus-
 
 land begangen wird.
@@ -6130,22 +6099,21 @@ Bestrafung.
 4 Der Militärgerichtsbarkeit ist auch unterworfen, wer während der
 
 Dienstzeit unbefugt geringfügige Mengen von Betäubungsmitteln im
-Sinne von Artikel 1 des BetmG246 vorsätzlich konsumiert oder besitzt
+Sinne von Artikel 1 des BetmG247 vorsätzlich konsumiert oder besitzt
 oder zum eigenen Konsum eine Widerhandlung gegen Artikel 19
-BetmG begeht. Der Täter wird disziplinarisch bestraft.247
-Art. 219248
+BetmG begeht. Der Täter wird disziplinarisch bestraft.248
+Art. 219249
 Bürgerliche
 Gerichtsbarkeit
 
 1 Unter Vorbehalt von Artikel 218 Absätze 3 und 4 bleiben die dem
 
 Militärstrafrecht unterstehenden Personen für strafbare Handlungen,
-die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.249
+die in diesem Gesetz nicht vorgesehen sind, der zivilen Strafgerichtsbarkeit unterworfen.250
 2 Steht die strafbare Handlung mit dem militärischen Dienstverhältnis
 
-des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VBS250 erfolgen. Ist ein Oberbefehlshaber der Armee
+des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VBS251 erfolgen. Ist ein Oberbefehlshaber der Armee
 
-243
 244
 245
 246
@@ -6153,6 +6121,7 @@ des Täters im Zusammenhang, so kann die Verfolgung nur mit Ermächtigung des VB
 248
 249
 250
+251
 
 Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
@@ -6179,7 +6148,7 @@ Militärstrafgesetz
 
 ernannt worden, so ist die Ermächtigung zur Verfolgung von diesem
 zu erteilen, wenn der Täter dem Armeekommando untersteht.
-Art. 220251
+Art. 220252
 Gerichtsbarkeit
 bei Beteiligung
 von Zivilpersonen
@@ -6214,7 +6183,7 @@ und Kriegsverbrechen
 
 1 Sind an Völkermord, Verbrechen gegen die Menschlichkeit (sechster
 
-Art. 221a252
+Art. 221a253
 Abschnitt des zweiten Teils und Art. 114a) oder Kriegsverbrechen
 (sechster Abschnittbis des zweiten Teils und Art. 114a) mehrere Personen beteiligt, die teils der militärischen und teils der zivilen Gerichtsbarkeit unterstehen, so kann der Bundesrat auf Antrag des Oberauditors oder des Bundesanwalts alle Personen entweder der zivilen
 oder der militärischen Gerichtsbarkeit unterstellen. In diesem Fall ist
@@ -6224,18 +6193,16 @@ für alle Personen das gleiche Recht anwendbar.
 Strafverfahren bereits hängig ist und die betroffenen Sachverhalte
 zusammenhängen.
 
-251
+252
 
-Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-252 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von
-Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs,
-in Kraft seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+253 Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
+seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 
 96
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -6275,20 +6242,20 @@ Kompetenzkonflikte
 
 1 Anstände über die Zuständigkeit der militärischen und der zivilen
 
-Gerichtsbarkeit werden vom Bundesstrafgericht endgültig entschieden.253
+Gerichtsbarkeit werden vom Bundesstrafgericht endgültig entschieden.254
 2 Das Bundesstrafgericht hebt Verfahren oder Urteile auf, die einen
 
 Übergriff der zivilen in die militärische Gerichtsbarkeit oder der
-militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.254
+militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.255
 3 Die infolge des aufgehobenen Urteils vollzogene Strafe wird auf eine
 
 infolge des andern Urteils zu erstehende Strafe angerechnet.
 
-253
+254
 
 Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-254 Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+255 Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
 
 97
@@ -6297,14 +6264,14 @@ Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in K
 
 Militärstrafgesetz
 
-Dritter Titel: Verfahren255
-Art. 224256
+Dritter Titel: Verfahren256
+Art. 224257
 
-Vierter Titel: Urteilsvollzug257
-Art. 225258
+Vierter Titel: Urteilsvollzug258
+Art. 225259
 
-Fünfter Titel: Strafregister259
-Art. 226260
+Fünfter Titel: Strafregister260
+Art. 226261
 Strafregister
 
 1 Die
@@ -6313,24 +6280,24 @@ Verpflichtung zur Arbeitsleistung im öffentlichen Interesse
 gemäss Artikel 81 Absatz 3 oder 4 sowie Disziplinarstrafen werden
 nicht in das Strafregister eingetragen.
 
-2 Im Übrigen gelten die Artikel 365–371 des Strafgesetzbuches261.
+2 Im Übrigen gelten die Artikel 365–371 des Strafgesetzbuches262.
 
-Art. 227262
+Art. 227263
 
-Sechster Titel: Rehabilitationsverfahren263
-Art. 228─232264
+Sechster Titel: Rehabilitationsverfahren264
+Art. 228─232265
 
-255
 256
 257
 258
 259
 260
-
 261
+
 262
 263
 264
+265
 
 98
 
@@ -6355,18 +6322,18 @@ Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
-Siebter Titel:265 Begnadigung und Amnestie266
+Siebter Titel:266 Begnadigung und Amnestie267
 Art. 232a
 1. Begnadigung.
-Zulässigkeit267
+Zulässigkeit268
 
 Die Begnadigung ist zulässig bei allen durch rechtskräftiges Urteil
 ausgesprochenen Strafen mit Ausnahme der Disziplinarstrafen.
-Art. 232b268
+Art. 232b269
 
 Zuständigkeit
 
@@ -6376,7 +6343,7 @@ a.
 wenn ein Militärgericht geurteilt hat vom Bundesrat; nachdem
 ein General ernannt wurde, von diesem;
 
-b.269 wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
+b.270 wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
 c.
 
 wenn eine kantonale Behörde geurteilt hat, von der Begnadigungsbehörde des Kantons.
@@ -6388,7 +6355,7 @@ Begnadigungsgesuch
 
 lichen Vertreter und, mit Einwilligung des Verurteilten, von seinem
 Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin
-oder seinem eingetragenen Partner gestellt werden.270
+oder seinem eingetragenen Partner gestellt werden.271
 2 Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit
 
 einem politischen Verbrechen oder Vergehen zusammenhängen, kann
@@ -6399,15 +6366,15 @@ Begnadigungsbehörde kann bestimmen, dass ein abgelehntes
 Begnadigungsgesuch vor Ablauf eines gewissen Zeitraumes nicht
 erneuert werden darf.
 
-4 …271
+4 …272
 
-265
 266
 267
 268
 269
 270
 271
+272
 
 Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942
 (AS 57 1269; BBl 1940 997).
@@ -6441,7 +6408,7 @@ Begnadigung können alle durch rechtskräftiges Urteil auferlegten Strafen ganz 
 3 Die
 
 privatrechtlichen Folgen eines Strafurteils und das Kostenerkenntnis werden durch die Begnadigung nicht berührt.
-Art. 232e272
+Art. 232e273
 
 2. Amnestie
 
@@ -6453,9 +6420,9 @@ Anwendung findet, eine Amnestie gewähren.
 Taten oder Kategorien von Tätern ausgeschlossen und der Erlass entsprechender Strafen ausgesprochen.
 
 Achter Titel:
-Ergänzende Bestimmungen und Schlussbestimmungen273
-Art. 233274
-Art. 234275
+Ergänzende Bestimmungen und Schlussbestimmungen274
+Art. 233275
+Art. 234276
 Verweisung auf
 aufgehobene
 Bestimmungen
@@ -6468,33 +6435,32 @@ Art. 235
 Vorbehalt
 geltenden Rechts
 
-272
+273
 
 Vorbehalten bleiben:
 
 Eingefügt durch Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-273 Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
+274 Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-274 Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007
+275 Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
-275 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
+276 Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1).
 Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
 100
 
-Erstes Buch: Militärstrafrecht
-
-1.
+Militärstrafgesetz
 
 321.0
+1.
 
 die Strafbestimmungen der Verordnung vom 7. Dezember
-1925276 über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878277 über den
+1925277 über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878278 über den
 Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
 
-2.278 das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
+2.279 das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
 Art. 236
 Dem Militärstrafrecht unterstelltes Personal
 
@@ -6509,22 +6475,22 @@ beschliesst.
 
 die dem Militärstrafrecht unterstellten Beamten, Angestellten
 und Arbeiter finden die Bestimmungen des ersten bis vierten Abschnittes des zweiten Teils des ersten Buchs dieses Gesetzes entsprechende Anwendung.
-Art. 236a279
+Art. 236a280
 
 Art. 237
 Inkrafttreten
 
 Dieses Gesetz tritt mit dem 1. Januar 1928 in Kraft.
 
-276
+277
 
 [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom
 10. Dez. 2004 (SR 511.22).
-277 [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG
+278 [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG
 vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (SR 661).
-278 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+279 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
-279 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311).
+280 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311).
 Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
@@ -6534,27 +6500,27 @@ Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2
 
 Militärstrafgesetz
 
-Schlussbestimmungen der Änderung vom 23. März 1979280
+Schlussbestimmungen der Änderung vom 23. März 1979281
 1 Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach
 
-den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.281
+den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.282
 2 Wehrmänner,
 
 gegen die vor dem Inkrafttreten dieses Gesetzes eine militärgerichtliche Voruntersuchung eröffnet worden ist, bleiben für die betreffende
 strafbare Handlung dem Militärstrafrecht unterstellt, auch wenn nach dem neuen
 Recht das bürgerliche Strafrecht anwendbar wäre.
 
-Schlussbestimmungen der Änderung vom 21. März 2003282
+Schlussbestimmungen der Änderung vom 21. März 2003283
 1. Vollzug von Strafen
 1 Artikel 40 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem
 
 Recht angeordnet wurde, anwendbar. Das Gericht kann anstelle der Freiheitsstrafe
-eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.283
+eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.284
 2 Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-
 
-Art. 38284) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40285) sind
+Art. 38285) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40286) sind
 mit Inkrafttreten dieses Gesetzes aufgehoben.
-3 Die Bestimmungen des Strafgesetzbuches286 über den Vollzug von Freiheitsstrafen
+3 Die Bestimmungen des Strafgesetzbuches287 über den Vollzug von Freiheitsstrafen
 (Art. 74–85, 91, 92 des Strafgesetzbuches) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96 des Strafgesetzbuches) sind
 auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
 
@@ -6565,17 +6531,17 @@ Strafgesetzbuches) sind auch auf Urteile anwendbar, die auf Grund des bisherigen
 Rechts ergangen sind.
 2 Nach bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im Straf-
 
-registerauszug für Privatpersonen.287
+registerauszug für Privatpersonen.288
 
-280
 281
 282
 283
-
 284
+
 285
 286
 287
+288
 
 102
 
@@ -6591,7 +6557,7 @@ SR 311.0
 Fassung gemäss Ziff. II des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689)
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -6762,7 +6728,7 @@ Art. 44
 Art. 45
 Art. 46
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 2. Gemeinsame Bestimmung
 3. Einstellung des Verfahrens. Ehegatte, eingetragene
@@ -6921,7 +6887,7 @@ Art. 78
 Art. 79
 Art. 80
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 Vierter Abschnitt:
 Verletzung der Pflicht zur Dienstleistung
@@ -7064,7 +7030,7 @@ Art. 114b
 
 108
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 321.0
 
@@ -7213,7 +7179,7 @@ Art. 155
 Art. 155a
 Art. 156
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 Ausnützung der militärischen Stellung
 Aufgehoben
@@ -7348,7 +7314,7 @@ Zuständigkeitskonflikte
 Art. 195
 Art. 196
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 Strafbefugnisse des Einheitskommandanten
 Strafbefugnisse übergeordneter Kommandostellen und
@@ -7497,7 +7463,7 @@ Art. 233
 Art. 234
 Art. 235
 
-Erstes Buch: Militärstrafrecht
+Militärstrafgesetz
 
 Dem Militärstrafrecht unterstelltes Personal
 Aufgehoben
