@@ -3,30 +3,21 @@ jurisdiction: "SZ"
 number: "722.211"
 title: "Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/85343/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17331"
 format: "pdf"
 ---
 
 722.211
-Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees
-
-1
-
+Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees 1
 (Vom 16. Dezember 1986)
 
 Der Regierungsrat des Kantons Schwyz,
-bis
-
-gestützt auf § 3 der Verordnung vom 29. November 1927 betreffend den
-Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmä2
-lern , Art. 17 Abs. 1 des Bundesgesetzes vom 22. Juni 1979 über die Raum3
-planung, Art. 3 Abs. 2 und Art. 25 Abs. 3 des Bundesgesetzes vom 3. Oktober
-4
-1975 über die Binnenschiffahrt und § 2 Abs. 2 Buchstaben a und b der Kantonalen Vollzugsverordnung vom 25. Oktober 1979 zum Bundesgesetz über die
-5
-Binnenschiffahrt,
+gestützt auf § 3bis der Verordnung vom 29. November 1927 betreffend den
+Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern 2, Art. 17 Abs. 1 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung, 3 Art. 3 Abs. 2 und Art. 25 Abs. 3 des Bundesgesetzes vom 3. Oktober
+1975 über die Binnenschiffahrt 4 und § 2 Abs. 2 Buchstaben a und b der Kantonalen Vollzugsverordnung vom 25. Oktober 1979 zum Bundesgesetz über die
+Binnenschiffahrt, 5
 
 beschliesst:
 I. Zweck und Geltungsbereich
@@ -34,17 +25,15 @@ I. Zweck und Geltungsbereich
 
 Zweck
 
-1
-
 Die Gebiete Sägel und Schutt sowie Teile der Ufer und angrenzender Wasserflächen des Lauerzersees werden als geschützt erklärt.
 2
 Der Schutz bezweckt, diese Gebiete in ihrer Eigenart und als Lebensraum einer
 möglichst vielfältigen Pflanzen- und Tierwelt zu erhalten und zu pflegen.
+1
+
 §2
 
 Geltungsbereich
-
-1
 
 Das Schutzgebiet umfasst das im Plan Massstab 1:5000 vom 16. Dezember
 1986 abgegrenzte Gebiet und wird in folgende vier Zonen unterteilt:
@@ -57,12 +46,12 @@ Die Grenzen des Schutzgebietes und, soweit erforderlich, die Zonenabgrenzung
 werden in Absprache mit den Grundeigentümern im Gelände markiert.
 3
 Der Schutzplan ist Bestandteil dieser Verordnung.
+1
+
 II. Zonenvorschriften
 §3
 
 Allgemeines
-
-1
 
 Innerhalb des Schutzgebietes sind alle Vorkehren gestattet, die dem Schutzzweck nicht entgegenstehen. Die zeitgemässe und zweckmässige landwirtschaftliche und forstwirtschaftliche Nutzung ist im Rahmen der Zonenvorschriften
 gewährleistet.
@@ -72,7 +61,9 @@ a) das Errichten von Bauten und Anlagen aller Art;
 b) das Campieren ausserhalb von bewilligten Campingplätzen sowie das Lagern,
 ausgenommen auf öffentlichen Rast- und Badeplätzen sowie auf überbauten
 privaten Grundstücken;
-SRSZ 31.1.2000
+1
+
+SRSZ 1.1.2015
 
 1
 
@@ -83,8 +74,8 @@ und im Rahmen der zulässigen land- und forstwirtschaftlichen Nutzung;
 e) das Liegenlassen und Wegwerfen von Abfällen und dergleichen;
 f) das freie Laufenlassen von Hunden;
 g) das Einfangen oder Stören freilebender Tiere;
-h) die Beseitigung von Hecken, Feld- und Bachufergehölzen unter Vorbehalt
-der periodischen Niederhaltung;
+h) die Beseitigung von Hecken, Feld- und Bachufergehölzen unter Vorbehalt der
+periodischen Niederhaltung;
 i) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes;
 k) das Fahren und Parkieren durch Unbefugte; vom Verbot ausgenommen ist
 die Sägelstrasse.
@@ -92,14 +83,13 @@ die Sägelstrasse.
 
 Betreten
 
-1
-
 Das Schutzgebiet darf nur auf den markierten, im Schutzplan aufgeführten
 Wegen betreten werden. Vom Betretungsverbot gelten folgende Ausnahmen:
 a) gemähte oder abgeweidete Gebiete dürfen in der Zeit vom 15. November bis
 1. März betreten werden;
 b) den Grundeigentümern und deren Beauftragten ist das Betreten ihrer Parzellen unter Beachtung der Schutzvorschriften jederzeit gestattet;
-c) für die Ausübung der Patentjagd und der Patentfischerei kann das Schutzgebiet nach Massgabe der jährlichen Jagd- und Fischereivorschriften betreten werden.
+c) für die Ausübung der Patentjagd und der Patentfischerei kann das Schutzgebiet nach Massgabe der jährlichen Jagd- und Fischereivorschriften betreten
+werden.
 2
 Der im Schutzplan speziell gekennzeichnete Weg bei der Altersheimliegenschaft Steinen darf in der Zeit vom 1. Juni bis zur ordnungsgemässen Mahd
 nicht begangen werden.
@@ -107,11 +97,13 @@ nicht begangen werden.
 Über die Erteilung weiterer Ausnahmen befindet das zuständige Departement.
 Ausnahmen kommen insbesondere in Betracht für naturwissenschaftliche Exkursionen und Untersuchungen sowie für das Schneiden von Schilf im Rahmen
 traditioneller Fasnachtsbräuche. Das Einverständnis des Eigentümers oder Pächters sowie weitergehende privatrechtliche Beschränkungen bleiben vorbehalten.
-§5
 1
+
+§5
 
 Bauten und Anlagen
 
+1
 Als Bauten und Anlagen im Sinne dieser Verordnung sind alle Arten von Hochund Tiefbauten, Um- und Anbauten, Erholungseinrichtungen, Freileitungen,
 Verkehrseinrichtungen sowie Geländeveränderungen (wie Ablagerungen, Abgrabungen, Materialentnahmen) zu verstehen. Arbeiten zum Unterhalt bestehender
 Bauten und Anlagen insbesondere von Leitungen, Wegen und Entwässerungsgräben sind gestattet.
@@ -129,8 +121,6 @@ den angrenzenden Flächen abgelagert werden.
 
 Wasserzone
 
-1
-
 Die Wasserzone bezweckt die Erhaltung und Verbesserung eines natürlichen
 Seeuferzustandes.
 2
@@ -139,11 +129,11 @@ Fischereiaufsicht, die Sportfischer ab Ruderboot oder Motorboot mit stillstehend
 3
 Die Inhaber von bewilligten Stationierungsplätzen sind berechtigt, durch die
 Wasserzone ein- und auszufahren.
+1
+
 §7
 
 Naturschutzzone
-
-1
 
 Die Naturschutzzone bezweckt die Erhaltung der Ried- und Schilfgebiete,
 sowie die teilweise Rückführung intensiv bewirtschafteter Flächen in den ursprünglichen Zustand.
@@ -160,14 +150,15 @@ f) höchstens einmalige Mahd der Riedgebiete im Zeitraum von Mitte September bis
 Die Rückführungsflächen unterstehen den Bestimmungen von § 7 Abs. 2 erst
 dann, wenn vom zuständigen Departement eine Unterstellungsverfügung getroffen wurde. Bis dahin gelten die Bestimmungen von § 8. Die Rückführungen sind
 nach Möglichkeit im gegenseitigen Einvernehmen zu realisieren. Den Betroffenen stehen die gesetzlichen Entschädigungs- und Abgeltungsansprüche zu.
+1
+
 §8
 
 Umgebungszone
 
-1
-
 Die Umgebungszone bezweckt die Wahrung des Landschaftsbildes und die
-Vermeidung von beeinträchtigenden und störenden Einwirkungen auf die Naturschutzzone. Gestattet ist die intensive Grünlandnutzung. Das Anlegen von Äkkern ist untersagt.
+Vermeidung von beeinträchtigenden und störenden Einwirkungen auf die Naturschutzzone. Gestattet ist die intensive Grünlandnutzung. Das Anlegen von
+Äckern ist untersagt.
 2
 Am Nordufer ist gegenüber der Naturschutzzone das Düngen in dem im
 Schutzplan speziell gekennzeichneten Bereich untersagt. In den übrigen Gebieten kann, soweit dies der Schutzzweck der Verordnung verlangt, das zuständige
@@ -175,34 +166,33 @@ Departement das Düngen entlang benachbarter Riedflächen auf einer Breite von
 maximal 10 m untersagen oder beschränken.
 3
 Beweidete Gebiete sind gegenüber der Naturschutzzone einzuzäunen.
+1
+
 §9
 
 Waldschutzzone
 
-1
-
 Die Waldschutzzone dient der langfristigen Erhaltung des ortstypischen, standortgemässen Pionierwaldes mit seinen natürlichen Folgegesellschaften.
 
-SRSZ 31.1.2000
+1
+
+SRSZ 1.1.2015
 
 3
 
 722.211
-2
-
 Der Wald ist dem Schutzzweck entsprechend zu bewirtschaften. Auf flächenhafte Nutzungshiebe ist zu verzichten und an Stelle von Anpflanzungen die
 Naturverjüngung zu fördern. Es sind die standortgemässen Waldgesellschaften
 und artenreichen Waldränder zu erhalten.
 3
 Für Holznutzungen gelten die Bestimmungen der Forstgesetzgebung.
+2
+
 III. Bewirtschaftungsbeiträge und Abgeltungen
 § 10
 Die Ausrichtung von Bewirtschaftungsbeiträgen und von Abgeltungen erfolgt
-ter
-gemäss den Bestimmungen von § 3 der Verordnung betreffend den Natur- und
-6
-Heimatschutz vom 29. November 1927 sowie der Verordnung über Bewirt7
-schaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985 .
+gemäss den Bestimmungen von § 3ter der Verordnung betreffend den Natur- und
+Heimatschutz vom 29. November 1927 6 sowie der Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985 7.
 IV. Schlussbestimmungen
 § 11
 
@@ -220,68 +210,73 @@ Das zuständige Departement kann Ausnahmen von den vorstehenden Bestimmungen bew
 
 Widerhandlungen
 
-1
-
 Wer dieser Verordnung zuwiderhandelt oder die mit einer Bewilligung verbundenen Auflagen nicht erfüllt, hat auf seine Kosten den vorschriftswidrigen Zustand zu beseitigen.
 2
 Das zuständige Departement kann dem Pflichtigen eine angemessene Frist
 ansetzen und nach deren unbenütztem Ablauf die nötigen Arbeiten zur Behebung des vorschriftswidrigen Zustandes durch einen Dritten auf Kosten des
 Pflichtigen vornehmen lassen.
-§ 14
 1
+
+§ 14
 
 Strafbestimmungen
 
 Widerhandlungen gegen diese Verordnung oder gestützt darauf erlassene Verfügungen werden mit Haft oder Busse bestraft.
 2
 Richterliche Strafentscheide und Erledigungsverfügungen sind dem zuständigen Departement mitzuteilen.
+1
+
 4
 
 722.211
-§ 15
+§ 15 8
 
 Rechtsmittel
 
-Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege angefochten werden.
+Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe des Verwaltungsrechtspflegegesetzes
+angefochten werden.
 § 16
 
 Aufhebung bisherigen Rechts und von öffentlichen Wegen
 
-1
-
 Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom
-8
-5. Januar 1982 über eine Planungszone Lauerzersee aufgehoben.
+5. Januar 1982 über eine Planungszone Lauerzersee aufgehoben. 9
 2
 Öffentliche Wege innerhalb des Schutzgebietes, die im Schutzplan nicht aufgeführt sind, werden aufgehoben.
+1
+
 § 17
 
 Inkrafttreten
 
-1
-
 Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung aufgenommen.
 2
-Sie tritt am 1. Januar 1987 in Kraft.
+Sie tritt am 1. Januar 1987 in Kraft. 10
+1
 
 1
 
-GS 17-626.
+GS 17-626 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 720.110.
 3
 SR 700.
 4
+
 SR 747.201.
-5
 SRSZ 784.210.
 6
 SRSZ 720.110.
 7
 SRSZ 721.110.
 8
+Fassung vom 17. Dezember 2013.
+9
 GS 17-349, 410, 517.
-2
+10
+Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+5
 
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 5
