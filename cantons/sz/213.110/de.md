@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "213.110"
-title: "Verordnung über die Flurgenossenschaften"
+title: "Gesetz über die Flurgenossenschaften"
 lang: "de"
-version: "1990-02-07"
-source: "https://www.lexfind.ch/tolv/84363/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17077"
 format: "pdf"
 ---
 
 213.110
-Verordnung über die Flurgenossenschaften
+Gesetz über die Flurgenossenschaften
 
 1
 
@@ -18,21 +18,17 @@ Verordnung über die Flurgenossenschaften
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf § 68 des Einführungsgesetzes vom 14. September 1978 zum
-2
-schweizerischen Zivilgesetzbuch,
+schweizerischen Zivilgesetzbuch, 2
 
 beschliesst:
-§1
-
-3
+§13
 
 I. Geltungsbereich
 
 1
 
-Diese Verordnung regelt alle gemeinschaftlichen Zusammenschlüsse gemäss
-§ 68 des Einführungsgesetzes zum Zivilgesetzbuch zur Verbesserung und Erschliessung des Bodens innerhalb und ausserhalb des Baugebietes sowie zum
-Unterhalt solcher Werke.
+Dieses Gesetz regelt alle gemeinschaftlichen Zusammenschlüsse gemäss § 68
+des Einführungsgesetzes zum Zivilgesetzbuch zur Verbesserung und Erschliessung des Bodens innerhalb und ausserhalb des Baugebietes sowie zum Unterhalt solcher Werke.
 2
 Vorbehalten bleiben die abweichenden Bestimmungen über die Landumlegungsgenossenschaften, die land- und forstwirtschaftlichen Flurgenossenschaften sowie über die Wuhrgenossenschaften.
 §2
@@ -45,8 +41,8 @@ II. Gründungsverfahren
 Wer die Gründung einer Flurgenossenschaft anstrebt, hat dem Gemeinderat
 jener Gemeinde, in welcher das Land ganz oder zum grösseren Teil liegt, mit
 schriftlicher Eingabe ein entsprechendes Begehren zu stellen, einen Statutenentwurf und, soweit erforderlich, ein Vorprojekt mit Kostenschätzung einzureichen; im Begehren sind namentlich der Zweck, die Art der Durchführung, das
-mutmassliche Einzugsgebiet auf einem Grundbuchplan, die Namen und Adressen der Grund- und Werkeigentümer und die Möglichkeiten der Finanzierung des
-Vorhabens darzulegen.
+mutmassliche Einzugsgebiet auf einem Grundbuchplan, die Namen und Adressen der Grund- und Werkeigentümer und die Möglichkeiten der Finanzierung
+des Vorhabens darzulegen.
 2
 Der Gemeinderat lädt die beteiligten Eigentümer schriftlich oder, wenn ihr
 Aufenthaltsort unbekannt ist, öffentlich mindestens 20 Tage zum voraus und
@@ -70,6 +66,8 @@ nach Annahme der Statuten sind die statutarischen Organe zu bestellen.
 4
 Unter Vorbehalt des Gründungsbeschlusses werden alle Beschlüsse mit der
 Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten gefasst.
+SRSZ 1.1.2015
+
 1
 
 213.110
@@ -77,8 +75,8 @@ Miteigentümer stimmen dabei nach Bruchteilen entsprechend ihren Anteilen;
 Gesamteigentümer haben einen Vertreter zu bestellen.
 5
 Jeder Stimmberechtigte kann sich durch eine handlungsfähige Person mit
-schriftlicher Vollmacht vertreten lassen; ein Bevollmächtigter darf nicht mehr als
-einen Stimmberechtigten vertreten.
+schriftlicher Vollmacht vertreten lassen; ein Bevollmächtigter darf nicht mehr
+als einen Stimmberechtigten vertreten.
 6
 Innerhalb von 20 Tagen nach Durchführung der Gründungsversammlung kann
 gegen deren Beschlüsse Beschwerde beim Regierungsrat geführt werden; darauf
@@ -98,8 +96,8 @@ Bestimmungen enthalten über:
 1. den Namen, Sitz und Zweck der Genossenschaft;
 2. die Umschreibung des Einzugsgebietes mit Angabe der Beteiligten;
 3. die Rechte und Pflichten der Genossenschafter;
-4. die Organe der Genossenschaft, nämlich die Generalversammlung, den Vorstand, die Rechnungsprüfungskommission und die Schätzungskommission,
-deren Mitglieder nicht Mitglieder der Genossenschaft sein dürfen;
+4. die Organe der Genossenschaft, nämlich die Generalversammlung, den
+Vorstand, die Rechnungsprüfungskommission und die Schätzungskommission, deren Mitglieder nicht Mitglieder der Genossenschaft sein dürfen;
 5. die Deckung der Bau- und Unterhaltskosten;
 6. die Haftung der Genossenschaft und allenfalls ihrer Mitglieder;
 7. die Ausführung, die Benützung und den Unterhalt des Werkes;
@@ -113,7 +111,6 @@ Mit der Genehmigung des Regierungsrates wird die Genossenschaft zur juristischen
 Mit dem Erwerb der Rechtspersönlichkeit der Genossenschaft dürfen auf den
 beteiligten Grundstücken und Werken keine Veränderungen vorgenommen werden, welche die Durchführung des Unternehmens erschweren könnten.
 §6
-
 1
 
 III. Ausführung des Unternehmens
@@ -126,27 +123,22 @@ Die Schätzungskommission arbeitet einen Plan für die Verteilung der Erstellung
 2
 
 213.110
-§7
-
-4
+§74
 
 2. Richtlinien für die Kostenverteilung
 
 1
 
-Soweit die Genossenschafter nicht zum voraus eine Kostenverteilung vereinbart
-haben, ermittelt die Schätzungskommission den Nutzen des Unternehmens für
-das einzelne beteiligte Grundstück und Werk und erstellt den Kostenverteilplan
-unter Berücksichtigung der nachfolgenden Richtlinien.
+Soweit die Genossenschafter nicht zum voraus eine Kostenverteilung vereinbart haben, ermittelt die Schätzungskommission den Nutzen des Unternehmens
+für das einzelne beteiligte Grundstück und Werk und erstellt den Kostenverteilplan unter Berücksichtigung der nachfolgenden Richtlinien.
 2
 Auf die Verteilung der Baukosten von Strassen und Wegen finden die Bestimmungen der Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen
 sinngemäss Anwendung. Die Unterhaltskosten werden unter Berücksichtigung
 der Benützungsintensität und der Wegstrecke verlegt.
 3
 Für Wasserversorgungen und Abwasseranlagen verteilen sich die Baukosten
-nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstücke,
-die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese Regeln
-sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
+nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstücke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese
+Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
 4
 Landwirtschaftliche Grundstücke werden nach dem Ertragswert, nichtlandwirtschaftliche Grundstücke nach dem Verkehrswert geschätzt, wobei die steueramtlichen Schätzungen beigezogen werden können.
 §8
@@ -160,13 +152,11 @@ legt diese zusammen mit dem Kostenverteilplan während 20 Tagen auf der
 Gemeindekanzlei öffentlich auf; muss der Plan des Einzugsgebietes aufgrund
 des Ausführungsprojektes geändert werden, ist dieser ebenfalls aufzulegen.
 2
-Die Auflage ist in gleicher Weise wie die Gründungsversammlung vom Vorstand
-bekanntzumachen mit der Aufforderung, Einsprachen während der Auflagefrist
-dem Vorstand schriftlich einzureichen.
+Die Auflage ist in gleicher Weise wie die Gründungsversammlung vom Vorstand bekanntzumachen mit der Aufforderung, Einsprachen während der Auflagefrist dem Vorstand schriftlich einzureichen.
 3
-Kommt über eine Einsprache keine Einigung zustande, trifft der Vorstand einen
-schriftlichen Einspracheentscheid, der beim Regierungsrat angefochten werden
-kann.
+Kommt über eine Einsprache keine Einigung zustande, trifft der Vorstand
+einen schriftlichen Einspracheentscheid, der beim Regierungsrat angefochten
+werden kann.
 §9
 
 4. Beschlussfassung, Beschwerden
@@ -189,14 +179,15 @@ Der Regierungsrat genehmigt das Ausführungsprojekt, den Plan des Einzugsgebiete
 2 weiterhin gegeben sind.
 2
 
-§ 11
+SRSZ 1.1.2015
 
-5
-
-6. Beginn der Arbeiten; Beitragspflicht, Erwerb von Rechten
 3
 
 213.110
+§ 11 5
+
+6. Beginn der Arbeiten; Beitragspflicht, Erwerb von Rechten
+
 1
 
 Nach der Erledigung der Einsprachen und der Genehmigung des Ausführungsprojektes und des Voranschlages kann die Genossenschaft mit der Ausführung
@@ -242,64 +233,84 @@ und wirkt sich diese Änderung auf das Interesse des Genossenschafters aus, ist
 das Kostentreffnis auf Antrag der Schätzungskommission vom Vorstand neu
 festzusetzen. Ergibt sich daraus eine Mehrbelastung der übrigen Genossenschafter, ist das Verfahren nach § 8 durchzuführen.
 § 14
+1
 
 V. Unterhalt des Werkes
 
-1
-
-Das gemeinschaftliche Werk ist ordnungsgemäss zu unterhalten. Dafür sind die
-für die Gründung und Ausführung geltenden Bestimmungen sinngemäss anwendbar.
+Das gemeinschaftliche Werk ist ordnungsgemäss zu unterhalten. Dafür sind
+die für die Gründung und Ausführung geltenden Bestimmungen sinngemäss
+anwendbar.
 2
 Der Vorstand beschliesst über dringende Unterhaltsarbeiten.
-§ 15
-1
-
-VI. Verweis auf anwendbares Recht
-
-Für das Einsprache- und Beschwerdeverfahren gilt die Verordnung über die
-Verwaltungsrechtspflege.
-2
-Enthalten im übrigen diese Verordnung oder die gestützt darauf erlassenen
-Statuten keine Regelung, so finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
 4
 
 213.110
-§ 16
+§ 15 6
+
+VI. Verweis auf anwendbares Recht
+
+1
+
+Für das Einsprache- und Beschwerdeverfahren gilt das Verwaltungsrechtspflegegesetz.
+2
+Enthalten im Übrigen dieses Gesetz oder die gestützt darauf erlassenen Statuten keine Regelung, so finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
+
+§ 16 7
 
 VII. Bestehende Flurgenossenschaften
 
 1
 
-Vor Inkrafttreten dieser Verordnung bestehende Flurgenossenschaften unterstehen dieser Verordnung.
+Vor Inkrafttreten dieses Erlasses bestehende Flurgenossenschaften unterstehen diesem Gesetz.
 2
 Soweit erforderlich kann die Aufsichtsbehörde Anpassungen der Statuten
 verlangen.
-§ 17
+§ 17 8
 
-VIII. Inkrafttreten
+VIII. Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-6
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.9
 1
 
-GS 17-151, mit Änderungen vom 30. November 1989 (GS 17-869) und vom 7. Februar 1990
-(GS 18-29).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-151 mit Änderungen vom 30. November 1989 (GS 17-869), vom 7. Februar 1990 (GS 1829), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, G 23-80m) und vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 GS 17-79.
 3
-Abs. 2 in der Fassung vom 30. November 1989.
+
+Abs. 1 in der Fassung vom 25. September 2013; Abs. 2 in der Fassung vom 30. November
+1989.
 4
 Abs. 2 in der Fassung vom 7. Februar 1990.
 5
+
 Abs. 4 (neu) in der Fassung vom 30. November 1989.
+
 6
-Am 1. September 1979 in Kraft getreten (GS 17-156).
+
+Abs. 2 in der Fassung vom 25. September 2013.
+
+7
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+8
+
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+9
+Am 1. September 1979 in Kraft getreten (GS 17-156); Änderungen vom 25. September 2013
+sind am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 5
