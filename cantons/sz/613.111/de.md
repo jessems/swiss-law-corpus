@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82311/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Weisungen über die Unterrichtsorganisation an der Volksschule
 (Vom 1. Februar 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf §§ 11, 12, 13, 16 und 27 der Verordnung über die Volksschule vom
-19. Oktober 2005,2
+gestützt auf §§ 11, 12, 13, 16 und 27 des Volksschulgesetzes vom 19. Oktober
+2005, 2
 
 beschliesst:
 I. Allgemeines
@@ -26,7 +26,6 @@ I. Allgemeines
 
 Geltungsbereich
 
-1
 Diese Weisungen gelten für alle Schularten der öffentlichen Volksschule mit
 Ausnahme der Sonderschule.
 2
@@ -34,17 +33,18 @@ Sie regeln den Kindergarten, die Primarstufe mit Primarschule und Einführungskl
 Stammklassen A und B.
 3
 Das sonderpädagogische Angebot wird in einem separaten Erlass geregelt.
+1
 
 §2
 
 Jährliche Unterrichtszeit
 
-1
 Die jährliche Unterrichtszeit an der öffentlichen Volksschule beträgt 326 bis
 334 Schulhalbtage. Falls das Minimum in einem Schuljahr nicht erreicht wird,
 sind die fehlenden Halbtage im folgenden Schuljahr nachzuholen.
 2
 Die Schulferien haben dem vom Erziehungsrat zu erlassenden Rahmenferienplan zu entsprechen.
+1
 
 §3
 
@@ -68,7 +68,7 @@ Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
 und Verbrauchsmaterialien.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -78,7 +78,6 @@ II. Kindergarten
 
 Eintritt
 
-1
 Jedes Kind, das am 31. Juli das 5. Altersjahr zurückgelegt hat, besucht im
 nächsten Schuljahr den obligatorischen Kindergarten.
 2
@@ -88,13 +87,14 @@ ein Jahr vorverlegt wird.
 3
 Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich.
 Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
+1
 
-§6
+§64
 
 Unterrichtszeit, Alternieren
 
 Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage
-zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Verordnung.
+zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Gesetz.
 2
 Im ersten Jahr des Zweijahreskindergarten beträgt die wöchentliche Unterrichtszeit 14 bis 16 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
 3
@@ -108,17 +108,16 @@ Betreuung zu organisieren.
 
 Empfangs- und Entlassungszeit
 
+1
 Für die Kindergartenkinder sind Empfangs- und Entlassungszeiten von höchstens 20 Minuten pro Halbtag erlaubt. Diese zählen zur Unterrichtszeit.
 2
 Der Schulrat entscheidet über die Aufteilung der Empfangs- und Entlassungszeit.
-1
 
 III. Primarstufe
 §8
 
 a) Unterrichtszeit
 
-1
 Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in
 fünf Blöcken mit entsprechenden Fachbereichen erteilt:
 Block A
@@ -135,25 +134,23 @@ Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
 nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 3
 Die Lehrperson bestimmt für die Blöcke A, B, und C die Unterrichtszeit innerhalb der vorgegebenen Zeitspannen. Für jede Klasse ist eine verbindliche Lektionenzahl festgelegt.
+1
 
 2
 
 613.111
-Block
+Block Fachbereiche
 A
 
 E
 
 B
 
-Fachbereiche
-
-1. Kl. 2. Kl. 3. Kl. 4. Kl. 5. Kl. 6. Kl.
-
 Deutsch
 Mensch & Umwelt
 Schrift
 
+1. Kl. 2. Kl. 3. Kl. 4. Kl. 5. Kl. 6. Kl.
 9-11 10-12 11-13 11-13 9-11
 
 9-11
@@ -276,23 +273,21 @@ Verbindliche Lektionenzahl 24-25
 * Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den
 Landeskirchen organisiert und finanziert.
 
-§9
+§95
 
 b) Verteilung der Unterrichtszeit
 
-Am Vormittag gilt die Blockzeitenregelung gemäss Verordnung. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
+1
+Am Vormittag gilt die Blockzeitenregelung gemäss Gesetz. Die Unterrichtszeit
+umfasst vier Lektionen plus eine angemessene Pause.
 2
-An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei
-Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus
-organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für
-Schulaufsicht eine Genehmigung einzuholen.
+An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für Schulaufsicht eine Genehmigung einzuholen.
 3
 Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren
 in der ersten und zweiten Primarklasse.
 4
 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
 Betreuung zu organisieren.
-1
 
 § 10
 
@@ -307,14 +302,14 @@ Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei
 Schuljahren.
 1
 
-§ 11 4
+§ 11 6
 
 b) Zuweisung
 
 Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach
 Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt
 keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -397,10 +392,12 @@ weiteren Fächer
 Englisch B
 
 Stütz- und Förderkurse
-3
+
 Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum
 sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen
 geregelt.
+
+3
 
 4
 
@@ -419,7 +416,7 @@ Schüler können in der 1. Klasse ohne Zeitverlust in den nächst höheren Schul
 Lektionen pro Schulort und Schuljahr umfasst.
 1
 
-§ 16 5
+§ 16 7
 
 Unterrichtszeit
 
@@ -470,7 +467,7 @@ Verbindliche Lektionenzahl
 KOS
 Obl
 KL-Stunde
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 =
 =
@@ -505,10 +502,8 @@ SRSZ 1.2.2009
 WF
 
 Obl
-
-WF
-
 7
+
 3-4
 3-4
 3
@@ -577,9 +572,9 @@ WF
 
 33/35
 
-3
-26
-32–34
+Kooperative Sekundarstufe I
+Obligatorische Lektionen
+Klassenlehrerstunde
 
 WF
 =
@@ -587,23 +582,16 @@ E
 =
 Tast. =
 
-Wahlfachangebot
-Ersatz (für Französisch)
-Tastaturschreiben
-
-Kooperative Sekundarstufe I
-Obligatorische Lektionen
-Klassenlehrerstunde
-
 1
 1
 2
 4
 
-2
+WF
 
 2
 
+2
 1
 1
 2
@@ -624,10 +612,18 @@ Klassenlehrerstunde
 2
 2-3
 2-4
+
+3
+26
+32–34
+
 3
 25
 32–34
 
+Wahlfachangebot
+Ersatz (für Französisch)
+Tastaturschreiben
 5
 
 613.111
@@ -639,14 +635,15 @@ Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
 Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 2
 
-§ 17 6
+§ 17 8
 
 Verteilung der Unterrichtszeit
 
 Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche
 Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw.
-mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Schulaufsicht Ausnahmen bewilligen.
+mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten
+Fällen kann die Schulaufsicht Ausnahmen bewilligen.
 § 18
 
 Einführung der kooperativen Sekundarstufe I
@@ -684,49 +681,57 @@ V. Schlussbestimmungen
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.7
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft. 9
 
 613.111
 Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
-− Weisungen über die Führung von Kindergärten vom 3. April 19748
-− Weisungen über die Einführungsklassen vom 3. Februar 19889
-− Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
-vom 18. März 199310
+Weisungen über die Führung von Kindergärten vom 3. April 1974 10
+Weisungen über die Einführungsklassen vom 3. Februar 1988 11
+Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
+vom 18. März 1993 12
 − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember
-197411
-− Weisungen zur Orientierungsschule vom 5. Juni 200212
+1974 13
+− Weisungen zur Orientierungsschule vom 5. Juni 2002 14
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
 
+−
+−
+−
+
 1
-GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123) und Änderung vom 2.
-Juli 2008 (GS 22-23c).
+GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2.
+Juli 2008 (GS 22-23c) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 2
 SRSZ 611.210.
 3
 Abs. 2 in der Fassung vom 2. Juli 2008.
 4
-Fassung vom 2. Juli 2008.
+Abs. 1 in der Fassung vom 12. Dezember 2013.
 5
-Berichtigte Fassung vom 23. November 2006; Abs. 2 in der Fassung vom 2. Juli 2008.
+Abs. 1 in der Fassung vom 12. Dezember 2013.
 6
 Fassung vom 2. Juli 2008.
 7
-1. August 2006 (Abl 2006 1111); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008
-1512) in Kraft getreten.
+Berichtigte Fassung vom 23. November 2006; Abs. 2 in der Fassung vom 2. Juli 2008.
 8
-GS 16-407.
+Fassung vom 2. Juli 2008.
 9
-GS 17-763.
+1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
+1512) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
 10
-GS 18-333.
+GS 16-407.
 11
-GS 16-613.
+GS 17-763.
 12
+GS 18-333.
+13
+GS 16-613.
+14
 GS 20-229.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 7
