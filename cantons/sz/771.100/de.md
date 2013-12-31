@@ -3,15 +3,15 @@ jurisdiction: "SZ"
 number: "771.100"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "1994-06-30"
-source: "https://www.lexfind.ch/tolv/82582/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16747"
 format: "pdf-layout"
 ---
 
 # Gesetz über die Fischerei[^1]
 
-(Vom 10. Mai 1965)[^2][^3]
+2 3 (Vom 10. Mai 1965)
 
 Der Kantonsrat des Kantons Schwyz,
 
@@ -73,18 +73,23 @@ Der Fischfang in natürlichen Seen vom Ufer aus mit einer von Hand geführten Ru
 
 <sup>2</sup> Die Besitzer von Kraftwerken haben für den aus dem Bau und Betrieb ihrer Werkanlagen der Fischerei entstehenden Ausfall und Schaden Ersatz zu leisten.
 
-###### § 9
+###### § 9[^6]
 
-<sup>1</sup> Vorbehalten bleiben die vom Kantonsrat aufgrund von § 40 Iit. e der Kantonsverfassung zu erlassenden fischereipolizeilichen Vorschriften.
+Der Kantonsrat erlässt die weiteren Vorschriften über die Fischerei.
 
-<sup>2</sup> Der Kantonsrat wird ermächtigt, die zum Vollzug des Bundesgesetzes über die Fischerei und dieses Gesetzes erforderlichen Vorschriften zu erlassen.
+###### § 10[^7]
 
-###### § 10
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet. Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 15-204 mit Änderungen vom 14. September 1978 (GS 17-98) und vom 30. Juni 1994 (GS 18-474).
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+
+[^1]: GS 15-204 mit Änderungen vom 14. September 1978 (GS 17-98), vom 30. Juni 1994 (GS 18-474), vom 25. September 2013 (Anpassung an neue Kantonsverfassung, GS 23-80ar) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 31. Oktober 1965 mit 3477 Ja gegen 2968 Nein (Abl 1965 1015).
 [^3]: Vom Bundesrat am 7 Januar 1966 genehmigt.
 [^4]: Abs. 1 in der Fassung vom 14. September 1978.
 [^5]: Abs. 2 am 30. Juni 1994 aufgehoben; Abs. 3 wird neu Abs. 2.
+[^6]: Fassung vom 25. September 2013.
+[^7]: Fassung vom 17. Dezember 2013.
+[^8]: Änderungen vom 25. September 2013 am 1. Januar 2013 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
