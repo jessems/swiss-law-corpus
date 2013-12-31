@@ -1,296 +1,345 @@
 ---
 jurisdiction: "ZH"
 number: "242.1"
-title: "Verordnung des Obergerichts über den Erwerb des Wahlfähigkeitszeugnisses für Notarinnen und Notare"
+title: "Verordnung über den Erwerb des Wahlfähigkeitszeugnisses für Notarinnen und Notare"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126072/de"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/242.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22564"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Notariatsprüfungsverordnung
+Verordnung über den Erwerb des Wahlfähigkeitszeugnisses für Notarinnen und Notare (NotPV)
 
-242.1
+(vom 4. September 2013)[^1][^2]
 
-Verordnung des Obergerichts
-über den Erwerb des Wahlfähigkeitszeugnisses
-für Notarinnen und Notare
-(Notariatsprüfungsverordnung)
-(vom 25. Juni 2003)1
-I. Die Prüfungskommission
-§ 1. Zur Abnahme der im Gesetz über das Notariatswesen2 vorgesehenen Prüfung für Notarinnen und Notare wählt das Obergericht
-eine Prüfungskommission.
-§ 2. Die Prüfungskommission besteht aus drei Mitgliedern und
-der erforderlichen Zahl von Ersatzleuten.
-§ 3. 1 Als Mitglieder oder Ersatzleute der Prüfungskommission
-sind wählbar:
-– Mitglieder des Obergerichts,
-– Rechtslehrerinnen und Rechtslehrer an schweizerischen Hochschulen,
-– Notarinnen und Notare sowie Notariatsinspektorinnen und Notariatsinspektoren.
-2 In der Prüfungskommission sollen alle drei Berufsgruppen vertreten sein.
-3 Die Amtdauer beträgt sechs Jahre.
-4 Die Mitglieder und Ersatzleute können der Prüfungskommission
-bis zur Altersgrenze der Ersatzleute des Obergerichts angehören.
-§ 4. Das Obergericht wählt eines seiner Mitglieder zur Präsidentin oder zum Präsidenten der Prüfungskommission. Das Präsidium
-nimmt die Anmeldung für die schriftliche und die mündliche Prüfung
-entgegen, setzt die Prüfungstermine fest und bezeichnet die Examinatorinnen und Examinatoren für die einzelnen Prüfungsfächer. Auf
-begründetes Gesuch hin kann es der zu prüfenden Person laufende
-Fristen erstrecken.
+Das Obergericht,
 
-1. 1. 11 - 71
+gestützt auf § 37 lit. a des Notariatsgesetzes vom 9. Juni 1985 (NotG)[^3],
 
-1
+beschliesst:
 
-242.1
+# 1. Teil: Prüfungskommission
 
-Notariatsprüfungsverordnung
+###### § 1 Wahlorgan
 
-§ 5. 1 Das Präsidium, die Mitglieder und die Ersatzleute der Prüfungskommission erhalten für ihre Tätigkeit die gleichen Entschädigungen, welche für die Kommission für die Prüfung der Rechtsanwaltskandidatinnen und Rechtsanwaltskandidaten gelten. Die feste
-Entschädigung des Präsidiums beträgt 1/8 der einem Vizepräsidium des
-Obergerichts zustehenden Besoldungszulage.
-2 Die Prüfungsleitung und die Kommissionsreferentin oder der
-Kommissionsreferent erhalten für die Leitung und Beurteilung der
-praktischen Prüfung die Entschädigung, welche für die Leitung der
-schriftlichen Prüfung vorgesehen ist. Die Mitwirkung bei der Beurteilung der praktischen Prüfung wird wie bei der Mitwirkung bei der
-Beurteilung der schriftlichen Prüfung entschädigt.
+Zur Abnahme der im NotG vorgesehenen Prüfung für Notarinnen und Notare wählt das Obergericht eine Prüfungskommission.
 
-II. Die Zulassung zur Prüfung
+###### § 2 Anzahl Mitglieder
 
-–
-–
-–
-–
+Die Prüfungskommission gemäss § 7 Abs. 2 NotG besteht aus drei Mitgliedern und den erforderlichen Ersatzmitgliedern.
 
-–
+###### § 3 Wahlvoraussetzungen
 
-–
+<sup>1</sup> Als Mitglieder und Ersatzmitglieder der Prüfungskommission sind wählbar:
 
-§ 6. Die Zulassung zur Prüfung setzt voraus:
-Schweizer Bürgerrecht;
-Handlungsfähigkeit;
-guten Leumund;
-bei der Ausbildung über Lehre oder Mittelschule:
-eine erfolgreich abgeschlossene kaufmännische Lehre oder Mittelschule sowie ein juristisches Teilstudium in den Prüfungsfächern an
-einer schweizerischen Hochschule während mindestens vier Semestern mit dem Nachweis über die Bearbeitung von Seminaraufgaben;
-bei der Ausbildung über ein Studium:
-ein erfolgreich abgeschlossenes Studium der Rechtswissenschaft
-an einer schweizerischen Hochschule;
-bei beiden Ausbildungswegen:
-eine praktische Tätigkeit von mindestens drei Jahren nach dem
-Lehr- oder Mittelschulabschluss auf einem zürcherischen Notariat.
-Bei der Berechnung der Dreijahresfrist sind Abwesenheiten, ausgenommen Ferien, abzuziehen, solche wegen Krankheit, Unfall
-und Militärdienst jedoch nur, soweit sie zusammen sechs Monate
-übersteigen.
+- a. Mitglieder des Obergerichts,
+- b. Rechtslehrerinnen und Rechtslehrer an schweizerischen Universitäten,
+- c. Notariatsinspektorinnen und Notariatsinspektoren sowie Notarinnen und Notare.
 
-§ 7. Vom Erfordernis der abgeschlossenen Lehre oder Mittelschule kann abgesehen werden, wenn der Nachweis für eine andere
-gleichwertige Grundausbildung geleistet wird.
+<sup>2</sup> In der Prüfungskommission sollen alle drei Berufsgruppen vertreten sein.
 
-2
+###### § 4 Amtsdauer
 
-Notariatsprüfungsverordnung
+<sup>1</sup> Die Amtsdauer der Mitglieder und Ersatzmitglieder beträgt sechs Jahre.
 
-242.1
+<sup>2</sup> Diese scheiden am Ende des Jahres, in dem sie das 67. Altersjahr vollenden, aus der Kommission aus.
 
-§ 8. Die Erfüllung der Zulassungsbedingungen ist durch Zeugnisse der Wohngemeinde, durch Prüfungs- und Arbeitsbescheinigungen nachzuweisen. Ferner ist mit der Anmeldung eine Lebensbeschreibung einzureichen.
-§ 9. Das Präsidium der Prüfungskommission verfügt die Zulassung zur Prüfung, sofern alle Voraussetzungen gemäss § 6 dieser Verordnung erfüllt sind. Im Falle von § 7 überweist es die Akten mit seinem
-Antrag der Verwaltungskommission des Obergerichts zum Entscheid.
-§ 10. Werden nach der Zulassung Tatsachen bekannt, welche die
-Ehrenhaftigkeit oder die Zutrauenswürdigkeit der zu prüfenden Person in Frage stellen, so entscheidet die Verwaltungskommission des
-Obergerichts darüber, ob die Prüfung fortgesetzt werden dürfe oder
-die Zulassung zu widerrufen sei.
-§ 11. 1 Die zu prüfenden Personen bezahlen für die Prüfung eine
-Staatsgebühr und die Kanzleikosten, die vorzuschiessen sind.
-2 . . .4
+###### § 5 Präsidium – a. Wahl
 
-III. Die Prüfung
-1. Die Prüfungsfächer
-§ 12. Die Prüfung soll ergeben, ob die zu prüfende Person die zur
-Berufsausübung erforderlichen Kenntnisse und Fähigkeiten besitzt.
-Sie erstreckt sich auf folgende Gebiete des Bundesrechts und des
-zürcherischen Rechts:
-– Verwaltungsrecht (insbesondere Notariats- und Baurecht),
-– Privatrecht (einschliesslich Grundbuchrecht und internationales
-Privatrecht),
-– Zivilprozessrecht,
-– Schuldbetreibungs- und Konkursrecht,
-– Straf- und Strafprozessrecht.
+Das Obergericht wählt eines seiner Mitglieder zur Präsidentin oder zum Präsidenten der Prüfungskommission.
 
-2. Der Gang zur Prüfung
-§ 13. Die Prüfung besteht aus einem schriftlichen, einem mündlichen und einem praktischen Teil.
+###### § 6 b. Aufgaben
 
-1. 1. 11 - 71
+<sup>1</sup> Das Präsidium nimmt die Anmeldung für die Notariatsprüfung entgegen, bestimmt die Prüfungstermine und bezeichnet die Examinatorinnen und Examinatoren für die einzelnen Prüfungsfächer.
 
-3
+<sup>2</sup> Es kann aus wichtigen Gründen der zu prüfenden Person Fristen erstrecken oder die Verschiebung eines Termins gewähren.
 
-242.1
+###### § 7 Entschädigung
 
-Notariatsprüfungsverordnung
+<sup>1</sup> Das Präsidium, die Mitglieder und die Ersatzmitglieder der Prüfungskommission werden für ihre Mitwirkung bei den Prüfungen gemäss § 1 lit. a–c der Verordnung des Obergerichts über die Entschädigungen der Mitglieder der Anwaltsprüfungskommission vom 21. Juni 2006[^4] entschädigt.
 
-§ 14. 1 Die einzelnen Teilprüfungen werden von der Prüfungskommission als bestanden oder als nicht bestanden erklärt. Noten oder
-Qualifikationen werden nicht erteilt. Vorbehalten bleibt § 20.
-2 Ist die zu prüfende Person mit der Anmeldung zu einer Teilprüfung
-oder mit dem Ablegen einer Teilprüfung säumig, weist die Prüfungskommission sie ab.
-a) Die schriftliche Prüfung
-§ 15. 1 In der schriftlichen Prüfung sind ein oder mehrere Rechtsfälle aus den in § 12 genannten Gebieten zu bearbeiten. Die erforderlichen Gesetzes- und Verordnungstexte werden zur Verfügung gestellt.
-2 Die Prüfung wird in Klausur abgelegt. Ihre Dauer darf zehn Stunden nicht übersteigen.
-§ 16. Der Entscheid über das Ergebnis der schriftlichen Prüfung
-soll innerhalb von vier Wochen eröffnet werden.
-§ 17. 1 Wer die schriftliche Prüfung bestanden hat, kann sich zur
-mündlichen Prüfung anmelden.
-2 War die schriftliche Prüfung ungenügend, kann sich die zu prüfende Person innerhalb von sechs Monaten ab schriftlicher Mitteilung
-des Ergebnisses zu einer zweiten Klausurprüfung anmelden. Besteht
-sie auch diese nicht, so kann sie sich nach einer Wartefrist von mindestens sechs und höchstens zwölf Monaten zu einer dritten Prüfung anmelden. Ist auch diese nicht genügend, weist die Prüfungskommission
-die zu prüfende Person ab.
-b) Die mündliche Prüfung
-§ 18. Die Anmeldung zur mündlichen Prüfung hat innerhalb von
-sechs Monaten ab Mitteilung des Ergebnisses der schriftlichen Prüfung
-zu erfolgen.
-§ 19. Wer die mündliche Prüfung bestanden hat, kann die praktische Prüfung ablegen.
-§ 20. 1 Fällt die mündliche Prüfung ungenügend aus, bestimmt die
-Prüfungskommission, ob sie im ganzen Umfang oder in einzelnen
-Fächern zu wiederholen sei. Wird Teilwiederholung angeordnet, sind
-die Leistungen in den einzelnen Fächern zu bewerten, und es sind die
-Qualifikationen (sehr gut, gut, genügend oder ungenügend) zu protokollieren.
+<sup>2</sup> Die Mitwirkung bei der praktischen Prüfung wird wie folgt entschädigt:
 
-4
+- a. für die Prüfungsleitung und für die Kommissionsreferentin oder den Kommissionsreferenten mit derselben Entschädigung, welche für die Leitung der schriftlichen Prüfung vorgesehen ist,
+- b. für die Beurteilung der praktischen Prüfung mit der Entschädigung, welche für die Mitwirkung bei der schriftlichen Prüfung vorgesehen ist.
 
-Notariatsprüfungsverordnung
+<sup>3</sup> Das Präsidium wird zusätzlich mit <sup>1</sup>⁄<sub>8</sub> der einem Vizepräsidium des Obergerichts zustehenden Besoldungszulage entschädigt.
 
-242.1
+# 2. Teil: Zulassung zur Prüfung
 
-2 Die Anmeldung zur Wiederholung hat frühestens drei und höchstens neun Monate nach der ersten Prüfung zu erfolgen. Fällt das
-Gesamtergebnis unter Mitberücksichtigung der früher bestandenen
-Teilprüfungen wiederum ungenügend aus, weist die Prüfungskommission die zu prüfende Person ab.
+###### § 8 Zulassung – a. Voraussetzungen
 
-c) Die praktische Prüfung
-§ 21. 1 Innerhalb eines Jahres nach Bestehen der mündlichen Prüfung hat die zu prüfende Person mit der praktischen Prüfung zu beginnen.
-2 Die Prüfung wird geleitet von einer Notarin oder einem Notar
-oder von einer Notar-Stellvertreterin oder einem Notar-Stellvertreter,
-die oder der über das Wahlfähigkeitszeugnis verfügt. Die zu prüfende
-Person darf auf dem betreffenden Notariat noch nie in Stellung gewesen sein, und weder für die Amtsvorsteherin oder den Amtsvorsteher
-noch für deren Stellvertretung darf ein Ausstandsgrund im Sinne von
-§ 20 NotG2 vorliegen.
-§ 22. 1 Die praktische Prüfung erstreckt sich auf alle Arbeitsbereiche eines Notariats, Grundbuch- und Konkursamtes. Sie besteht in
-der Bearbeitung konkreter auf dem Prüfungsnotariat anstehender
-Geschäfte.
-2 Sind auf einem Prüfungsnotariat in einem Fachbereich nicht genügend geeignete Arbeiten verfügbar, so kann die Prüfung auf einem
-anderen Notariat ergänzt werden.
-3 Die praktische Prüfung dauert längstens einen Monat.
-§ 23. 1 Die zu prüfende Person legt über die bearbeiteten Geschäfte
-ein Dossier an, das sie der Prüfungsleitung abgibt. Dabei ist besonders
-kenntlich zu machen, was Entwürfe und Unterlagen von Dritten und
-was von ihr erstellte Unterlagen und Dokumente sind.
-2 Die zu prüfende Person kann ihren Arbeiten erläuternde Bemerkungen beifügen.
-§ 24. 1 Die Prüfungsleitung erstellt einen Bericht über die Prüfung
-und übermittelt diesen und das Dossier der zu prüfenden Person innerhalb von vierzehn Tagen nach Ende der Prüfung dem Präsidium der
-Prüfungskommission. Eine Kopie des Berichts stellt sie der zu prüfenden Person zu.
+<sup>1</sup> Die Zulassung zur Prüfung setzt voraus:
 
-1. 1. 11 - 71
+- a. Schweizer Bürgerrecht,
+- b. Handlungsfähigkeit,
+- c. Vertrauenswürdigkeit,
+- d. Fachausbildung,
+- e. eine praktische Tätigkeit von mindestens zwei Jahren nach dem Lehr- oder Mittelschulabschluss auf einem zürcherischen Notariat. Die Dauer von Abwesenheiten mit Ausnahme von Ferien wird von der Dauer der geleisteten praktischen Tätigkeit abgezogen. Für Abwesenheiten wegen Krankheit, Unfall, Militärdienst, Zivil- und Zivilschutzdienst gilt dies, wenn deren Dauer insgesamt mehr als sechs Monate beträgt.
 
-5
+<sup>2</sup> Als Fachausbildung gemäss Abs.<sup>1</sup> lit. d gelten:
 
-242.1
+- a. eine erfolgreich abgeschlossene kaufmännische Lehre oder Mittelschule und
+  - 1. der Abschluss des Notariatsstudienganges an der Universität Zürich oder
+  - 2. ein gleichwertiges auf die Prüfungsfächer bezogenes Teilstudium an einer schweizerischen Universität;
+- b. der Bachelor of Law an einer schweizerischen Universität.
 
-Notariatsprüfungsverordnung
+###### § 9 b. Entscheid
 
-2 Der Bericht informiert im Einzelnen über die gestellten Aufgaben
-und über den Gang der Prüfung. Er enthält die Beobachtungen der
-Prüfungsleitung, welche für die Eignung der zu prüfenden Person als
-Notar-Stellvertreterin oder Notar-Stellvertreter wichtig sind, namentlich zur praktischen Umsetzung des theoretischen Wissens auf die konkreten Geschäfte und die Bedürfnisse der Parteien, zur Arbeitstechnik
-und -organisation und zum Auftreten und Verhalten. Zudem beurteilt
-die Prüfungsleitung darin die abgelieferten Arbeiten aus fachlicher
-Sicht.
-3 Die Prüfungsleitung spricht sich über die praktische Verwendbarkeit der abgelieferten Arbeiten aus und gibt eine Empfehlung zur
-gesamthaften Beurteilung der Prüfung ab.
+<sup>1</sup> Die zu prüfende Person reicht der Prüfungskommission folgende Unterlagen ein:
 
-§ 25. 1 Die zu prüfende Person kann der Prüfungskommission innerhalb von vierzehn Tagen Bemerkungen zum Bericht der Prüfungsleitung einreichen; sie orientiert die Prüfungsleitung mit einer Kopie.
-2 Die Prüfungskommission kann von der Prüfungsleitung ergänzende Informationen einholen.
-§ 26. Erlauben Umfang und Schwierigkeit der bearbeiteten
-Geschäfte keine ausreichende Beurteilung, kann das Präsidium der
-Prüfungskommission eine sofortige Ergänzung der Prüfung auf dem
-Prüfungsnotariat oder auf einem anderen Notariat gestatten.
-§ 27. Das Präsidium der Prüfungskommission soll die zu prüfende Person, die Prüfungsleitung und das Notariatsinspektorat innerhalb von längstens drei Monaten über das Ergebnis der Prüfung orientieren.
-§ 28. Beurteilt die Prüfungskommission die praktische Prüfung
-als bestanden, stellt sie dem Obergericht Antrag auf Erteilung des
-Fähigkeitsausweises.
-§ 29. Ist die praktische Prüfung ungenügend, kann sie auf einem
-anderen Notariat wiederholt werden. Die zweite Prüfung muss frühestens sechs und längstens zwölf Monate ab Mitteilung des Ergebnisses
-beginnen. Ist das Ergebnis der zweiten Prüfung wiederum ungenügend, weist die Prüfungskommission die zu prüfende Person ab.
-§ 30. Für die in der praktischen Prüfung geleistete, dem Amt
-nützliche Arbeit spricht die Verwaltungskommission des Obergerichts
-der zu prüfenden Person auf Antrag der Prüfungskommission eine
-dem Amt zu belastende Entschädigung zu.
+- a. Ausweis über die Heimatberechtigung,
+- b. Handlungsfähigkeitszeugnis der Wohngemeinde,
+- c. Straf- und Betreibungsregisterauszug,
+- d. Bescheinigung über den Abschluss der Fachausbildung,
+- e. Bescheinigung zum Nachweis der praktischen Tätigkeit,
+- f. Lebenslauf.
 
-6
+<sup>2</sup> Das Präsidium prüft die Unterlagen und entscheidet über die Zulassung zur Prüfung.
 
-Notariatsprüfungsverordnung
+###### § 10 c. Widerruf
 
-242.1
+Werden nach der Zulassung einer zu prüfenden Person Tatsachen bekannt, welche die Vertrauenswürdigkeit infrage stellen, entscheidet die Verwaltungskommission des Obergerichts über einen allfälligen Widerruf der Zulassung.
 
-3. Wartefrist
-§ 31. Wer abgewiesen wurde oder die Anmeldung nach Beginn
-der Prüfung zurückgezogen hat, kann sich frühestens nach zwei Jahren
-zu einer neuen Prüfung anmelden.
+###### § 11 d. Wartefrist
 
-4. Prüfungsgebühren3
-§ 31 a.3 1 Die Staatsgebühr für die Notariatsprüfung und die Erteilung des Ausweises für Notarstellvertreter beträgt Fr. 2500 bis Fr. 4000.
-2 Bei der Bemessung der Staatsgebühr ist den entstandenen Prüfungskosten Rechnung zu tragen.
-3 Bei Wiederholung eines Teils der Prüfung kann die Staatsgebühr
-bis auf das Doppelte des Höchstbetrags gemäss Abs. 1 erhöht werden.
-4 Bei Widerruf der Prüfungszulassung kann die Staatsgebühr bis
-auf einen Zehntel ermässigt werden.
-5 Bei Rückzug oder Abweisung eines Gesuchs kann die Staatsgebühr bis auf einen Zehntel herabgesetzt werden.
-6 Die Staatsgebühr für die Erteilung des Wahlfähigkeitszeugnisses
-für Notare beträgt Fr. 250 bis Fr. 500.
+Wer abgewiesen wurde oder die Anmeldung nach Beginn der Prüfung zurückgezogen hat, wird frühestens nach zwei Jahren zu einer neuen Prüfung zugelassen.
 
-IV. Erteilung von Fähigkeitsausweis und Wahlfähigkeitszeugnis
-§ 32. 1 Hat die zu prüfende Person die Prüfungen bestanden und
-sind die übrigen Voraussetzungen erfüllt, erteilt ihr das Obergericht
-einen Ausweis, der sie berechtigt, als Notar-Stellvertreterin oder NotarStellvertreter zu amten.
-2 Der Ausweis wird für die Dauer von sechs Jahren ausgestellt. Die
-Verwaltungskommission des Obergerichts kann seine Gültigkeit für
-höchstens sechs Jahre verlängern, wenn die gesuchstellende Person
-dartut, dass sie immer noch die für das Amt der Notar-Stellvertreterin
-oder des Notar-Stellvertreters notwendigen Kenntnisse und Fähigkeiten besitzt; die Verwaltungskommission kann auf Antrag der Prüfungskommission eine nach Art und Umfang zu definierende Nachprüfung anordnen.
+# 3. Teil: Prüfung
 
-1. 1. 11 - 71
+## A. Allgemeine Bestimmungen
 
-7
+###### § 12 Prüfungsstoff
 
-242.1
+<sup>1</sup> Die zu prüfende Person muss mit der Prüfung nachweisen, dass sie die zur Berufsausübung erforderlichen Kenntnisse und Fähigkeiten besitzt.
 
-Notariatsprüfungsverordnung
+<sup>2</sup> Die Prüfung erstreckt sich auf folgende Rechtsgebiete:
 
-§ 33. 1 Hat sich die zu prüfende Person zwei Jahre fachlich, organisatorisch und führungsmässig als Notar-Stellvertreterin oder NotarStellvertreter bewährt, erteilt ihr das Obergericht das Wahlfähigkeitszeugnis als Notarin oder Notar. Die darüber ausgestellte Urkunde wird
-vom Obergerichtspräsidium übergeben.
-2 Das Wahlfähigkeitszeugnis ist zeitlich nicht beschränkt.
+- a. Notariats- und Grundbuchrecht,
+- b. Privatrecht (einschliesslich internationales Privatrecht),
+- c. Schuldbetreibungs- und Konkursrecht,
+- d. Zivilprozessrecht,
+- e. Planungs- und Baurecht,
+- f. Strafrecht.
 
-V. Entzug von Fähigkeitsausweis und Wahlfähigkeitszeugnis
-§ 34. Die Verwaltungskommission des Obergerichts entzieht Fähigkeitsausweis oder Wahlfähigkeitszeugnis vorübergehend oder dauernd,
-wenn die Voraussetzungen zur Erteilung nicht mehr erfüllt sind oder
-wenn die betreffende Person für das Amt einer Notarin oder eines
-Notars oder einer Notar-Stellvertreterin oder eines Notar-Stellvertreters nicht mehr zutrauenswürdig erscheint.
-§ 35. 1 Das Obergericht kann einen dauernd entzogenen Fähigkeitsausweis oder ein dauernd entzogenes Wahlfähigkeitszeugnis neu
-erteilen, wenn die Voraussetzungen wieder erfüllt sind. Es kann auf
-Antrag der Prüfungskommission eine nach Art und Umfang zu definierende Nachprüfung anordnen.
-2 Wurde der Entzug wegen schlechten Leumundes oder wegen Verlustes der Zutrauenswürdigkeit ausgesprochen, kann das Gesuch um
-Wiedererteilung frühestens zehn Jahre, in Ausnahmefällen fünf Jahre
-nach der Rechtskraft des Entzuges gestellt werden.
+###### § 13 Wegleitung
 
-VI. Schluss- und Übergangsbestimmungen
-§ 36. Diese Verordnung tritt am 1. Januar 2004 in Kraft. Sie wird
-in der Gesetzessammlung veröffentlicht.
-§ 37. Diese Verordnung findet auch auf alle Prüfungen Anwendung, die zur Zeit des Inkrafttretens hängig sind.
+Die Prüfungskommission erlässt eine Wegleitung über die Notariatsprüfung, insbesondere zum Prüfungsstoff der einzelnen Rechtsgebiete.
 
-1
+###### § 14 Gebrauch unerlaubter Hilfsmittel
 
-OS 58, 171.
-LS 242.
-3 Eingefügt durch B vom 3. November 2010 (OS 65, 855; ABl 2010, 2525). In
-Kraft seit 1. Januar 2011.
-4 Aufgehoben durch B vom 3. November 2010 (OS 65, 855; ABl 2010, 2525). In
-Kraft seit 1. Januar 2011.
-2
+Wer bei einem Prüfungsteil unerlaubte Hilfsmittel verwendet oder Unredlichkeiten begeht, hat diesen nicht bestanden.
 
-8
+###### § 15 Gebühren
+
+<sup>1</sup> Der zu prüfenden Person werden Gebühren und Kanzleikosten auferlegt.
+
+<sup>2</sup> Die Gebühr für die Notariatsprüfung und die Erteilung des Ausweises für Notar-Stellvertreterinnen und Notar-Stellvertreter beträgt Fr. 3000 bis Fr. 4000. Bei der Bemessung der Gebühr werden die entstandenen Prüfungskosten berücksichtigt.
+
+<sup>3</sup> Musste die zu prüfende Person einen Teil der Prüfung wiederholen, kann die Gebühr bis auf das Doppelte des Höchstbetrags erhöht werden.
+
+<sup>4</sup> Wird die Zulassung zur Prüfung widerrufen oder zieht die zu prüfende Person ihr Gesuch zurück oder wird dieses abgewiesen, kann die Gebühr bis auf einen Zehntel ermässigt werden.
+
+## B. Theoretische Prüfungen
+
+###### § 16 A. Allgemeines – a. Prüfungsarten
+
+Die theoretischen Prüfungen bestehen aus einem mündlichen und einem schriftlichen Teil.
+
+###### § 17 b. Prüfungszeiträume
+
+Die Prüfungskommission setzt drei Prüfungszeiträume pro Jahr fest, in denen die theoretischen Prüfungen abgelegt werden können.
+
+###### § 18 c. Säumnis
+
+Ist die zu prüfende Person mit dem Ablegen einer Teilprüfung säumig, weist die Prüfungskommission sie ab.
+
+###### § 19 B. Mündliche Prüfung – a. Inhalt
+
+<sup>1</sup> Die mündliche Prüfung besteht aus folgenden Teilen:
+
+- a. Privatrecht (einschliesslich internationales Privatrecht),
+- b. Notariats- und Grundbuchrecht, Planungs- und Baurecht,
+- c. Schuldbetreibungs- und Konkursrecht, Zivilprozessrecht, Strafrecht.
+
+<sup>2</sup> Die Prüfung dauert längstens drei Stunden.
+
+###### § 20 b. Mitteilung Entscheid
+
+<sup>1</sup> Die Prüfungskommission entscheidet, ob die Prüfung in den einzelnen Fächern bestanden wurde. Sie erteilt keine Noten oder Bewertungen. Vorbehalten bleibt § 21.
+
+<sup>2</sup> Sie teilt das Ergebnis der zu prüfenden Person unmittelbar im Anschluss an die Prüfung mit.
+
+###### § 21 c. Wiederholung
+
+<sup>1</sup> Fällt die mündliche Prüfung ungenügend aus, entscheidet die Prüfungskommission, ob sie ganz oder nur teilweise wiederholt werden muss. Ordnet die Prüfungskommission eine Teilwiederholung an, bewertet sie die Leistungen in den einzelnen Fächern und protokolliert die Bewertungen mit sehr gut, gut, genügend oder ungenügend.
+
+<sup>2</sup> Die zu prüfende Person wird zur nächsten mündlichen Prüfung eingeladen.
+
+<sup>3</sup> Fällt das Gesamtergebnis unter Mitberücksichtigung der früher bestandenen Teilprüfungen wiederum ungenügend aus, weist die Prüfungskommission die zu prüfende Person ab.
+
+###### § 22 C. Schriftliche Prüfung – a. Durchführung
+
+<sup>1</sup> Wer die mündliche Prüfung bestanden hat, wird zur schriftlichen Prüfung eingeladen. Der Termin wird mindestens zwei Wochen im Voraus bekanntgegeben.
+
+<sup>2</sup> Die schriftliche Prüfung findet innert Monatsfrist nach der bestandenen mündlichen Prüfung statt.
+
+<sup>3</sup> Sie wird in Klausur abgelegt. Ihre Dauer darf zehn Stunden nicht übersteigen.
+
+###### § 23 b. Inhalt
+
+Die schriftliche Prüfung umfasst einen oder mehrere Rechtsfälle aus den in § 12 genannten Gebieten. Die erforderlichen Gesetzes- und Verordnungstexte werden zur Verfügung gestellt.
+
+###### § 24 c. Mitteilung Entscheid
+
+Der Entscheid über das Ergebnis der schriftlichen Prüfung soll der zu prüfenden Person innerhalb von vier Wochen mitgeteilt werden.
+
+###### § 25 d. Wiederholung
+
+<sup>1</sup> Wird die schriftliche Prüfung als ungenügend bewertet, kann die zu prüfende Person sie im nächsten Prüfungszeitraum wiederholen.
+
+<sup>2</sup> Wird auch die zweite Prüfung als ungenügend bewertet, weist die Prüfungskommission die zu prüfende Person ab.
+
+## C. Praktische Prüfung
+
+###### § 26 Zulassung; Anmeldung
+
+<sup>1</sup> Wer die theoretischen Prüfungen bestanden hat, ist zur praktischen Prüfung zugelassen.
+
+<sup>2</sup> Die zu prüfende Person muss innerhalb eines Jahres nach Bestehen der theoretischen Prüfungen mit der praktischen Prüfung beginnen.
+
+<sup>3</sup> Sie gibt dem Präsidium der Prüfungskommission mindestens drei Monate im Voraus den gewünschten Prüfungszeitraum bekannt.
+
+###### § 27 Prüfungsleitung
+
+<sup>1</sup> Das Präsidium der Prüfungskommission teilt der zu prüfenden Person das Prüfungsnotariat zu.
+
+<sup>2</sup> Die Prüfung wird von einer Notarin, einem Notar, von einer Notar-Stellvertreterin oder einem Notar-Stellvertreter geleitet, die oder der über das Wahlfähigkeitszeugnis verfügt (Prüfungsleitung).
+
+<sup>3</sup> Die zu prüfende Person darf auf dem betreffenden Notariat noch nie tätig gewesen sein. Bei der Prüfungsleitung und ihrer Vorgesetzten oder ihrer Stellvertretung dürfen keine Ausstandsgründe im Sinne von § 20 NotG vorliegen.
+
+###### § 28 Prüfungsgebiete
+
+<sup>1</sup> Die praktische Prüfung erstreckt sich auf alle Arbeitsbereiche eines Notariats, Grundbuch- und Konkursamtes. Die zu prüfende Person bearbeitet auf dem Prüfungsnotariat anstehende Geschäfte.
+
+<sup>2</sup> Sind auf einem Prüfungsnotariat in einem Fachbereich nicht genügend geeignete Arbeiten verfügbar, können der zu prüfenden Person in einzelnen Fällen in der Verantwortung des Prüfungsleiters Arbeiten von anderen Notariaten zugewiesen werden.
+
+###### § 29 Prüfungsdauer
+
+Die praktische Prüfung dauert 25 Arbeitstage.
+
+###### § 30 Dossier über die Prüfungsarbeiten
+
+<sup>1</sup> Die zu prüfende Person erstellt über die von ihr bearbeiteten Geschäfte ein Dossier für die Prüfungsleitung. Dabei ist besonders kenntlich zu machen, was Entwürfe und Unterlagen von Dritten und was von ihr erstellte Unterlagen und Dokumente sind.
+
+<sup>2</sup> Sie kann ihren Arbeiten erläuternde Bemerkungen beifügen.
+
+###### § 31 Bericht der Prüfungsleitung
+
+<sup>1</sup> Die Prüfungsleitung erstellt nach Ende der Prüfung einen Bericht, den sie mit dem Dossier in der Regel innert 14 Tagen dem Präsidium der Prüfungskommission übermittelt. Eine Kopie des Berichts stellt sie der zu prüfenden Person zu.
+
+<sup>2</sup> Der Bericht enthält:
+
+- a. Informationen über die gestellten Aufgaben und den Verlauf der Prüfung,
+- b. Beobachtungen der Prüfungsleitung, über die Eignung der zu prüfenden Person als Notar-Stellvertreterin oder Notar-Stellvertreter, insbesondere zur praktischen Umsetzung des theoretischen Wissens auf die konkreten Geschäfte, zur Berücksichtigung der Bedürfnisse der Parteien, zur Arbeitstechnik und -organisation und zum Auftreten und Verhalten,
+- c. eine Beurteilung der abgelieferten Arbeiten aus fachlicher Sicht.
+
+<sup>3</sup> Die Prüfungsleitung bewertet die praktische Verwendbarkeit der abgelieferten Arbeiten und gibt eine Empfehlung zur gesamthaften Beurteilung der Prüfung ab.
+
+###### § 32 Stellungnahme durch die zu prüfende Person
+
+<sup>1</sup> Die zu prüfende Person kann der Prüfungskommission innerhalb von 14 Tagen Bemerkungen zum Bericht der Prüfungsleitung einreichen. Sie orientiert die Prüfungsleitung mit einer Kopie.
+
+<sup>2</sup> Die Prüfungskommission kann von der Prüfungsleitung ergänzende Informationen einholen.
+
+###### § 33 Stellungnahme durch die Prüfungsleitung
+
+Die Referentin oder der Referent stellt der Prüfungskommission einen Antrag zur Bewertung der Prüfung. Stimmt dieser Antrag nicht mit demjenigen der Prüfungsleitung überein, setzt das Präsidium der Prüfungsleitung eine Frist von 14 Tagen zur Einreichung einer freigestellten schriftlichen Stellungnahme.
+
+###### § 34 Ergänzung der Prüfung
+
+Das Präsidium der Prüfungskommission kann eine sofortige Ergänzung der Prüfung auf dem Prüfungsnotariat oder auf einem anderen Notariat anordnen, wenn Umfang und Schwierigkeit der bearbeiteten Geschäfte keine ausreichende Beurteilung erlauben.
+
+###### § 35 Entscheid
+
+Die Prüfungskommission entscheidet in der Regel innert drei Monaten darüber, ob die zu prüfende Person die Prüfung bestanden hat. Das Präsidium teilt den Entscheid der zu prüfenden Person, der Prüfungsleitung und dem Notariatsinspektorat mit.
+
+###### § 36 Antrag auf Erteilung des Fähigkeitsausweises
+
+Hat die zu prüfende Person die Prüfung bestanden, stellt die Prüfungskommission dem Obergericht Antrag auf Erteilung des Fähigkeitsausweises.
+
+###### § 37 Wiederholung
+
+<sup>1</sup> Ist die praktische Prüfung ungenügend, kann sie auf einem anderen Notariat wiederholt werden.
+
+<sup>2</sup> Die zweite Prüfung muss frühestens sechs und längstens zwölf Monate ab Mitteilung des Ergebnisses beginnen.
+
+<sup>3</sup> Für die Anmeldung und die Zuweisung des Prüfungsnotariates gelten die §§ 26 f.
+
+<sup>4</sup> Ist das Ergebnis der zweiten Prüfung wiederum ungenügend, weist die Prüfungskommission die zu prüfende Person ab.
+
+###### § 38 Entschädigung
+
+Die Verwaltungskommission des Obergerichts spricht der zu prüfenden Person auf Antrag der Prüfungskommission eine dem Amt zu belastende Entschädigung zu für in der praktischen Prüfung geleistete, nützliche Arbeiten.
+
+# 4. Teil: Fähigkeitsausweis und Wahlfähigkeitszeugnis
+
+## A. Erteilung des Fähigkeitsausweises
+
+###### § 39 Voraussetzungen
+
+Wer die Prüfungen bestanden hat und die übrigen Voraussetzungen erfüllt, erhält vom Obergericht einen Ausweis, der zur Tätigkeit als Notar-Stellvertreterin oder Notar-Stellvertreter berechtigt.
+
+###### § 40 Gültigkeitsdauer
+
+<sup>1</sup> Der Ausweis ist sechs Jahre gültig.
+
+<sup>2</sup> Die gesuchstellende Person kann der Verwaltungskommission des Obergerichts die Verlängerung des Ausweises um längstens sechs Jahre beantragen. Sie muss nachweisen, dass sie weiterhin über die notwendigen Kenntnisse und Fähigkeiten verfügt.
+
+<sup>3</sup> Die Verwaltungskommission lädt die Prüfungskommission zur Stellungnahme ein. Diese kann eine auf bestimmte Sachgebiete beschränkte Nachprüfung beantragen. Die Verwaltungskommission entscheidet über die Notwendigkeit einer Nachprüfung.
+
+## B. Erteilung des Wahlfähigkeitszeugnisses
+
+###### § 41 Voraussetzungen
+
+Das Obergericht erteilt das Wahlfähigkeitszeugnis als Notarin oder Notar an Personen, die sich nach der Erteilung des Fähigkeitsausweises während zwei Jahren fachlich, organisatorisch und führungsmässig als Notar-Stellvertreterin oder Notar-Stellvertreter bewährt haben.
+
+###### § 42 Gebühr
+
+Die Gebühr für die Erteilung des Wahlfähigkeitszeugnisses für Notarinnen und Notare beträgt Fr. 250 bis Fr. 500.
+
+###### § 43 Gültigkeitsdauer
+
+Das Wahlfähigkeitszeugnis ist zeitlich unbeschränkt gültig.
+
+## C. Entzug von Fähigkeitsausweis und Wahlfähigkeitszeugnis
+
+###### § 44 Voraussetzungen
+
+Die Verwaltungskommission des Obergerichts entzieht Fähigkeitsausweis oder Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn:
+
+- a. die Voraussetzungen zur Erteilung nicht mehr erfüllt sind, oder
+- b. die betreffende Person für das Amt einer Notarin oder eines Notars oder einer Notar-Stellvertreterin oder eines Notar-Stellvertreters nicht mehr vertrauenswürdig erscheint.
+
+###### § 45 Wiedererteilung
+
+<sup>1</sup> Das Obergericht kann einen dauernd entzogenen Fähigkeitsausweis oder ein dauernd entzogenes Wahlfähigkeitszeugnis neu erteilen, wenn die Voraussetzungen wieder erfüllt sind. Es kann auf Antrag der Prüfungskommission eine nach Art und Umfang zu definierende Nachprüfung anordnen.
+
+<sup>2</sup> Bei einem Entzug wegen Verlustes der Vertrauenswürdigkeit ist die Wiedererteilung frühestens zehn Jahre, in Ausnahmefällen fünf Jahre nach der Rechtskraft des Entzuges zulässig.
+
+# 5. Teil: Übergangsbestimmung
+
+###### § 46
+
+<sup>1</sup> Für bei Inkrafttreten dieser Verordnung laufende Prüfungsverfahren gelten die Bestimmungen der Notariatsprüfungsverordnung in der Fassung vom 25. Juni 2003.
+
+<sup>2</sup> Auf Gesuch hin werden bis zum 31. Dezember 2014 Anmeldungen zur Notariatsprüfung unter Geltung der Notariatsprüfungsverordnung vom 25. Juni 2003 entgegengenommen.
+
+<sup>3</sup> Für Personen, die sich gemäss dem § 31 der Notariatsprüfungsverordnung in der Fassung vom 25. Juni 2003 für eine neue Prüfung anmelden, gelten die Zulassungsvoraussetzungen der Notariatsprüfungsverordnung in der Fassung vom 25. Juni 2003.
+
+[^1]: OS 68, 393; Begründung siehe ABl 2013-09-20.
+[^2]: Inkrafttreten: 1. Januar 2014.
+[^3]: LS 242.
+[^4]: LS 215.111.
