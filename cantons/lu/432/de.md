@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53697/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/53698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006* (Stand 1. August 2013)
+vom 6. Juni 2006* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 1,
@@ -1290,11 +1290,11 @@ Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit den B
 
 Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie anderen Institutionen im Bereich der beruflichen Integration ab.
 
-§ 71
+§ 71 57
 
 Angebot
 
-Zur Berufs-, Studien- und Laufbahnberatung gehören Beratungsstellen sowie Bildungsinformationszentren in Luzern und Sursee.
+Zur Berufs-, Studien- und Laufbahnberatung gehören die Beratungsstelle und das Bildungsinformationszentrum in Luzern.
 
 § 72
 
@@ -1305,12 +1305,14 @@ Fachpersonen
 Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern und
 den kantonalen Stellen zusammen.
 54
-55
-56
 
 Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
+57
+Fassung gemäss Änderung vom 5. Juli 2013, in Kraft seit dem 1. Januar 2014 (G 2013 305).
+55
+56
 
 24
 
@@ -1320,7 +1322,7 @@ Nr. 432
 
 Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und
 Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten
-gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 57.
+gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 58.
 
 § 73
 
@@ -1331,10 +1333,10 @@ Kosten
 Die Information und Beratung für Lernende in der beruflichen Grundbildung, die Information an Bildungseinrichtungen und alle Angebote für Jugendliche sind kostenlos.
 2
 Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die
-vom Regierungsrat festgelegten Gebühren 58 zu entrichten.
+vom Regierungsrat festgelegten Gebühren 59 zu entrichten.
 
-2. Schulberatung (schulpsychologische Dienste) 59
-§ 73a 60
+2. Schulberatung (schulpsychologische Dienste) 60
+§ 73a 61
 
 Aufgaben
 
@@ -1350,23 +1352,22 @@ Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gese
 1
 
 2
-
 Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
 
-57
+58
 
 SRL Nr. 38
 Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
 vom 22. März 2005, SRL Nr. 426.
-59
-Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 60
 Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
-58
+61
+Eingefügt durch Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
+59
 
 Nr. 432
 
-§ 74a 61
+§ 74a 62
 
 25
 Zulassung zu Qualifikationsverfahren
@@ -1375,7 +1376,6 @@ Zulassung zu Qualifikationsverfahren
 
 Private Anbieterinnen, die ihren Lernenden den Zugang zu den Qualifikationsverfahren
 gemäss § 57 gewährleisten wollen, haben bei der Dienststelle Berufs- und Weiterbildung um eine Bildungsbewilligung nachzusuchen.
-
 2
 
 Die Erteilung, die Verweigerung und der Entzug der Bildungsbewilligung richten sich
@@ -1398,17 +1398,17 @@ Ausländische Studierende
 
 Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der Angebote
 von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer
-Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt. 62
+Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt. 63
 2
 
 Verfügen die privaten Anbieterinnen für die einzelnen Angebote über ein Qualitätssicherungssystem, das von der Dienststelle Berufs- und Weiterbildung gestützt auf die
 Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in
 anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei
-Jahre auf andere Weise erbracht werden. 63
+Jahre auf andere Weise erbracht werden. 64
 3
 
 Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet
-die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde. 64
+die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde. 65
 
 § 77
 
@@ -1425,15 +1425,15 @@ Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragte
 Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für
 zu ergreifende Massnahmen.
 
-61
+62
 
 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-64
+65
 Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 423).
-62
 63
+64
 
 26
 
@@ -1459,7 +1459,6 @@ Grundsätze
 
 Für Bildungsangebote und Massnahmen, die Dritte im Auftrag des Kantons durchführen, trägt der Kanton die Restkosten gemäss den gesetzlichen Bestimmungen.
 2
-
 Die übrigen Beiträge werden in der Regel als Pauschalen ausgerichtet, und zwar
 a. bei schulischen Angeboten und Kursen nach der Anzahl der Teilnehmerinnen und
 Teilnehmer,
@@ -1523,7 +1522,7 @@ Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung
 Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen,
 die von privaten Trägern bereitgestellt werden, sowie Bildungsgänge an höheren Fachschulen mit privater Trägerschaft können mit Betriebsbeiträgen unterstützt werden. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken in der Regel
 höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zugunsten der
-Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen. 65
+Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen. 66
 2
 
 Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet
@@ -1544,15 +1543,15 @@ Qualifikationsverfahren
 1
 
 Werden Aufgaben aus dem Qualifikationsverfahren an private Organisationen übertragen, sind die Betriebsbeiträge in der Leistungsvereinbarung festzulegen. Die vom Kanton ausgerichteten Beiträge decken höchstens 90 Prozent der Kosten. Mindestens
-10 Prozent der Kosten sind vom privaten Träger zu übernehmen. 66
+10 Prozent der Kosten sind vom privaten Träger zu übernehmen. 67
 
-65
+66
 
 Fassung gemäss Änderung vom 19. Juni 2009, in Kraft seit dem 1. August 2009 (G 2009 189).
 Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6). Die
 bisherigen Absätze 1–3 wurden zu den Absätzen 2–4.
 
-66
+67
 
 28
 
@@ -1597,9 +1596,9 @@ gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 
 2. Gebühren und Schulgelder
 § 87
-Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern 67.
+Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern 68.
 
-67
+68
 
 SRL Nr. 544
 
@@ -1614,11 +1613,11 @@ Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
 a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
-1982 68,
+1982 69,
 b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
-2. September 1983 69,
-c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 70,
-d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 71.
+2. September 1983 70,
+c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 71,
+d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 72.
 
 § 89
 Inkrafttreten
@@ -1629,12 +1628,12 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-68
+69
 
 G 1982 125 (SRL Nr. 425)
 G 1983 175 (SRL Nr. 443)
 G 1998 62 (SRL Nr. 411)
-71
+72
 G 1994 69 (SRL Nr. 450)
-69
 70
+71
