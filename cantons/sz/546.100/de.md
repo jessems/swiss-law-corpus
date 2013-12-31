@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "546.100"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85365/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17343"
 format: "pdf-layout"
 ---
@@ -109,22 +109,23 @@ Von der Hundesteuer befreit sind die Halter von ausgebildeten Armee-, Lawinen-, 
 
 ###### § 13 Rechtsschutz
 
-Verfügungen des Gemeinderates sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege mit Beschwerde anfechtbar.
+Verfügungen des Gemeinderates sind nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde anfechtbar.
 
 ###### § 14 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Halten von Hunden vom 16. Februar 1967 aufgehoben.[^4]
 
-###### § 15 Volksabstimmung, Inkrafttreten
+###### § 15[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat ist mit dem Vollzug beauftragt; er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat ist mit dem Vollzug beauftragt; er bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
-[^1]: GS 17-445 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148g).
+[^1]: GS 17-445 mit Änderungen vom 24. Oktober 2007 (VRP, GS 21-148g) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 862 Ja gegen 9 158 Nein (Abl 1983 1062). Inkraftsetzung auf den 1. Januar 1984 (Abl 1983 1146).
 [^3]: Abs. 3 in der Fassung vom 24. Oktober 2007.
 [^4]: GS 15-374.
-[^5]: 1. Januar 1984 (Abl 1983 1146. Änderung vom 24. Oktober 2007 ist am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
+[^5]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^6]: 1. Januar 1984 (Abl 1983 1146); Änderungen vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
