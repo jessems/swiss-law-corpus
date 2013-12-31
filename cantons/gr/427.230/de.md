@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.230"
 title: "Verordnung über den Fachhochschulrat der Pädagogischen Fachhochschule"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/46956/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/46958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8827"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ von Fachleuten
 Der Direktor beziehungsweise die Direktorin der Pädagogischen Fachhochschule 4) sowie der Leiter beziehungsweise die Leiterin des Amtes für
 Tertiärbildung 5) nehmen in der Regel an den Sitzungen mit beratender
 Stimme teil.
-3
-Im Übrigen gelten die Bestimmungen der Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden 6).
+3 6)
+Im Übrigen gelten die Bestimmungen der Verordnung zur Umsetzung
+der Public Corporate Governance für den Kanton Graubünden.
 Art. 2
 Der Fachhochschulrat 7) berät das Departement und die Regierung im Aufgaben
 Bereiche der Lehrerinnen- und Lehrerbildung.
@@ -38,11 +39,6 @@ Der Fachhochschulrat informiert sich regelmässig über den Geschäftsgang sowie
 die Budgeteingabe an das Departement.
 1
 
-Art. 3
-1
-Ausserordentliche Sitzungen ruft der Vorsitzende beziehungsweise die Sitzungen,
-Vorsitzende bei Bedarf ein oder wenn mindestens drei Mitglieder dies ver- Aktuariat
-langen.
 1) Nunmehr Hochschulrat der Pädagogischen Hochschule
 2) Nunmehr Art. 10, 11 und 22 des Gesetzes über die Pädagogische Hochschule
 
@@ -50,36 +46,46 @@ vom 8. Dezember 2004, BR 427.200
 3) Nunmehr Hochschulrat
 4) Nunmehr Pädagogischen Hochschule
 5) Nunmehr Amt für Höhere Bildung
-6) BR 170.420
-7) Nunmehr Hochschulrat
+6) Fassung
 
-1.07.2008
+gemäss Art. 19a der Verordnung für die nebenamtlichen
+Mitarbeitenden des Kantons Graubünden, BR 170.420; am 1. Januar 2014 in
+Kraft getreten.
+7) Nunmehr Hochschulrat
+01.01.2014
 
 1
 
 427.230
 
+Sitzungen,
+Aktuariat
+
+Beschlussfassung, Ausstand
+
+In-Kraft-Treten
+
 V über den Fachhochschulrat der Pädagogischen Fachhochschule
+
+Art. 3
+1
+Ausserordentliche Sitzungen ruft der Vorsitzende beziehungsweise die
+Vorsitzende bei Bedarf ein oder wenn mindestens drei Mitglieder dies verlangen.
+2
 Wenn die Teilnahme an einer Sitzung nicht möglich ist, betraut der Vorsitzende beziehungsweise die Vorsitzende ein Mitglied mit der Sitzungsleitung.
 3
 Die Protokollführung und das Aktuariat werden in der Regel durch die
 Pädagogische Fachhochschule 1) besorgt.
-2
-
 Art. 4
 1
-BeschlussDer Fachhochschulrat 2) ist beschlussfähig, wenn mindestens vier Mitfassung, Ausstand
-glieder anwesend sind.
+Der Fachhochschulrat 2) ist beschlussfähig, wenn mindestens vier Mitglieder anwesend sind.
 2
 Dringende Geschäfte können auch auf dem Zirkulationsweg zur Beschlussfassung vorgelegt werden.
 3 3)
-Ein Mitglied hat bei der Behandlung von Sachgeschäften und bei Wahlen in den Ausstand zu treten, wenn es selbst, sein Ehegatte, ihr eingetragener Partner, eine Person, mit der es eine faktische Lebensgemeinschaft
-führt, oder einer seiner Verwandten und Verschwägerten bis zum zweiten
-Grad an einem Beschluss des Fachhochschulrates unmittelbares privates
-Interesse hat. Über Ausstandsfragen entscheidet der Fachhochschulrat unter Ausschluss des Betroffenen.
-
-In-Kraft-Treten
-
+Ein Mitglied hat bei der Behandlung von Sachgeschäften und bei WahWahlen in den Ausstand zu treten, wenn es selbst, sein Ehegatte, ihr
+eingetragener Partner, eine Person, mit der es eine faktische
+Lebensgemeinschaft führt, oder einer seiner Verwandten und
+Verschwägerten bis zum zweiten Grad an einem Beschluss des Fachhochschulrates unmittelbares privates Interesse hat. Über Ausstandsfragen entscheidet der Fachhochschulrat unter Ausschluss des Betroffenen.
 Art. 5
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
@@ -92,4 +98,4 @@ getreten.
 
 2
 
-1.07.2008
+01.01.2014
