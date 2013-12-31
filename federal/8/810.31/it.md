@@ -5,730 +5,368 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/104"
 title: "Legge federale del 19 dicembre 2003 concernente la ricerca sulle cellule staminali embrionali (Legge sulle cellule staminali, LCel)"
 short: "LCel"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-104-20050301-it-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2005-104-20140101-it-xml-2.xml"
+format: "akn"
 ---
 
 810.31
-Legge federale
-concernente la ricerca sulle cellule staminali embrionali
+
+Legge federale<br>concernente la ricerca sulle cellule staminali embrionali
+
 (Legge sulle cellule staminali, LCel)
-del 19 dicembre 2003 (Stato 15 febbraio 2005)
+
+del 19 dicembre 2003 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 119 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 20 novembre 20022,
+
+visto l’articolo 119 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 20 novembre 2002[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto, scopo e campo d’applicazione
+###### Art. 1 Oggetto, scopo e campo d’applicazione
 
-1 La presente legge stabilisce a quali condizioni cellule staminali embrionali umane
+<sup>1</sup> La presente legge stabilisce a quali condizioni cellule staminali embrionali umane possono essere derivate da embrioni soprannumerari ed essere utilizzate a scopi di ricerca.
 
-possono essere derivate da embrioni soprannumerari ed essere utilizzate a scopi di
-ricerca.
-2 Essa intende impedire l’impiego abusivo di embrioni soprannumerari e di cellule
+<sup>2</sup> Essa intende impedire l’impiego abusivo di embrioni soprannumerari e di cellule staminali embrionali e tutelare la dignità umana.
 
-staminali embrionali e tutelare la dignità umana.
-3 La presente legge non è applicabile all’utilizzazione di cellule staminali embrionali
+<sup>3</sup> La presente legge non è applicabile all’utilizzazione di cellule staminali embrionali a scopo di trapianto nell’ambito di sperimentazioni cliniche.
 
-a scopo di trapianto nell’ambito di sperimentazioni cliniche.
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente legge si intende per:
-a.
 
-embrione: il frutto risultante dopo la fusione dei nuclei e sino alla conclusione dell’organogenesi;
+- a. *embrione:* il frutto risultante dopo la fusione dei nuclei e sino alla conclusione dell’organogenesi;
+- b. *embrione soprannumerario:* un embrione che, prodotto nell’ambito della fecondazione in vitro, non può essere utilizzato per causare una gravidanza e non ha pertanto probabilità di sopravvivenza;
+- c. *cellula staminale embrionale:* una cellula da un embrione in vitro in grado di dare origine ai diversi tipi cellulari, ma non di svilupparsi in un essere umano, e la linea cellulare da essa ottenuta;
+- d. *partenote*: organismo originato da una cellula uovo non fecondata.
 
-b.
+###### Art. 3 Applicazioni vietate
 
-embrione soprannumerario: un embrione che, prodotto nell’ambito della
-fecondazione in vitro, non può essere utilizzato per causare una gravidanza e
-non ha pertanto probabilità di sopravvivenza;
+<sup>1</sup>
 
-c.
+È vietato:
 
-cellula staminale embrionale: una cellula da un embrione in vitro in grado di
-dare origine ai diversi tipi cellulari, ma non di svilupparsi in un essere umano, e la linea cellulare da essa ottenuta;
+- a. produrre un embrione per scopi di ricerca (art. 29 cpv. 1 della L del 18 dic. 1998[^3] sulla medicina della procreazione), derivare cellule staminali da tale embrione o utilizzare dette cellule;
+- b. intervenire sul patrimonio genetico di una cellula della via germinale modificandone l’informazione genetica (art. 35 cpv. 1 della L del 18 dic. 1998 sulla medicina della procreazione), derivare cellule staminali embrionali da un embrione così modificato o utilizzare dette cellule;
+- c. creare un clone, una chimera o un ibrido (art. 36 cpv. 1 della L del 18 dic. 1998 sulla medicina della procreazione), derivare cellule staminali embrionali da un simile essere vivente o utilizzare dette cellule;
+- d. sviluppare un partenote, derivarne cellule staminali embrionali o utilizzare dette cellule;
+- e. importare o esportare un embrione di cui alle lettere a o b oppure un clone, una chimera, un ibrido o un partenote.
 
-d.
+<sup>2</sup>
 
-partenote: organismo originato da una cellula uovo non fecondata.
+È inoltre vietato:
 
-RU 2005 947
-1
-RS 101
-2
-FF 2003 1045
+- a. utilizzare embrioni soprannumerari per scopi diversi dalla derivazione di cellule staminali embrionali;
+- b. importare o esportare embrioni soprannumerari;
+- c. derivare cellule staminali da un embrione soprannumerario dopo il settimo giorno del suo sviluppo;
+- d. trasferire in una donna un embrione soprannumerario utilizzato per la derivazione di cellule staminali.
 
-1
+###### Art. 4 Gratuità
 
-810.31
+<sup>1</sup> Gli embrioni soprannumerari e le cellule staminali embrionali non possono essere alienati o acquistati dietro compenso.
 
-Medicina e dignità umana
+<sup>2</sup> Gli embrioni soprannumerari e le cellule staminali embrionali acquistati dietro compenso non possono essere utilizzati.
 
-Art. 3
+<sup>3</sup> È considerato compenso anche il ricevimento o la concessione di vantaggi non finanziari.
 
-Applicazioni vietate
+<sup>4</sup>
 
-1 È vietato:
+Possono essere indennizzate le spese per:
 
-a.
+- a. la conservazione o la cessione di embrioni soprannumerari;
+- b. la derivazione, il trattamento, la conservazione o la cessione di cellule staminali embrionali.
 
-produrre un embrione per scopi di ricerca (art. 29 cpv. 1 della L del 18 dic.
-19983 sulla medicina della procreazione), derivare cellule staminali da tale
-embrione o utilizzare dette cellule;
+# Sezione 2: Derivazione di cellule staminali embrionali da embrioni soprannumerari
 
-b.
+###### Art. 5 Consenso e informazione
 
-intervenire sul patrimonio genetico di una cellula della via germinale modificandone l’informazione genetica (art. 35 cpv. 1 della L del 18 dic. 1998
-sulla medicina della procreazione), derivare cellule staminali embrionali da
-un embrione così modificato o utilizzare dette cellule;
+<sup>1</sup> Un embrione soprannumerario può essere utilizzato per la derivazione di cellule staminali embrionali soltanto se la coppia interessata ha dato il suo consenso liberamente e per scritto. Prima di dare il consenso, la coppia deve essere sufficientemente informata, oralmente e per scritto e in una forma comprensibile, sull’utilizzazione dell’embrione.
 
-c.
+<sup>2</sup> La coppia può essere interpellata solo qualora sia stato accertato che l’embrione è soprannumerario.
 
-creare un clone, una chimera o un ibrido (art. 36 cpv. 1 della L del 18 dic.
-1998 sulla medicina della procreazione), derivare cellule staminali embrionali da un simile essere vivente o utilizzare dette cellule;
+<sup>3</sup> La coppia, rispettivamente la donna o l’uomo, ha il diritto di revocare il consenso in ogni momento e senza indicarne i motivi sino all’inizio della derivazione delle cellule staminali.
 
-d.
+<sup>4</sup> In caso di rifiuto o di revoca del consenso, l’embrione deve essere distrutto immediatamente.
 
-sviluppare un partenote, derivarne cellule staminali embrionali o utilizzare
-dette cellule;
+<sup>5</sup> In caso di decesso di uno dei partner, quello superstite decide in merito all’utilizzazione dell’embrione per la derivazione di cellule staminali; deve però rispettare la volontà dichiarata o presumibile del defunto.
 
-e.
-
-importare o esportare un embrione di cui alle lettere a o b oppure un clone,
-una chimera, un ibrido o un partenote.
-
-2 È inoltre vietato:
-
-a.
-
-utilizzare embrioni soprannumerari per scopi diversi dalla derivazione di cellule staminali embrionali;
-
-b.
-
-importare o esportare embrioni soprannumerari;
-
-c.
-
-derivare cellule staminali da un embrione soprannumerario dopo il settimo
-giorno del suo sviluppo;
-
-d.
-
-trasferire in una donna un embrione soprannumerario utilizzato per la derivazione di cellule staminali.
-
-Art. 4
-
-Gratuità
-
-1 Gli embrioni soprannumerari e le cellule staminali embrionali non possono essere
-
-alienati o acquistati dietro compenso.
-2 Gli embrioni soprannumerari e le cellule staminali embrionali acquistati dietro
-
-compenso non possono essere utilizzati.
-3 È considerato compenso anche il ricevimento o la concessione di vantaggi non
-
-finanziari.
-4 Possono essere indennizzate le spese per:
-
-3
-
-2
-
-a.
-
-la conservazione o la cessione di embrioni soprannumerari;
-
-b.
-
-la derivazione, il trattamento, la conservazione o la cessione di cellule staminali embrionali.
-
-RS 810.11
-
-Ricerca sulle cellule staminali - L
-
-810.31
-
-Sezione 2:
-Derivazione di cellule staminali embrionali da embrioni soprannumerari
-Art. 5
-
-Consenso e informazione
-
-1 Un embrione soprannumerario può essere utilizzato per la derivazione di cellule
-
-staminali embrionali soltanto se la coppia interessata ha dato il suo consenso liberamente e per scritto. Prima di dare il consenso, la coppia deve essere sufficientemente
-informata, oralmente e per scritto e in una forma comprensibile, sull’utilizzazione
-dell’embrione.
-2 La coppia può essere interpellata solo qualora sia stato accertato che l’embrione è
-
-soprannumerario.
-3 La coppia, rispettivamente la donna o l’uomo, ha il diritto di revocare il consenso
-
-in ogni momento e senza indicarne i motivi sino all’inizio della derivazione delle
-cellule staminali.
-4 In caso di rifiuto o di revoca del consenso, l’embrione deve essere distrutto imme-
-
-diatamente.
-5 In caso di decesso di uno dei partner, quello superstite decide in merito all’utiliz-
-
-zazione dell’embrione per la derivazione di cellule staminali; deve però rispettare la
-volontà dichiarata o presumibile del defunto.
-Art. 6
-
-Indipendenza delle persone coinvolte
+###### Art. 6 Indipendenza delle persone coinvolte
 
 Le persone che partecipano alla derivazione di cellule staminali non possono collaborare al metodo di procreazione della coppia interessata né avere facoltà di impartire istruzioni alle persone che vi partecipano.
-Art. 7
 
-Obbligo d’autorizzazione per la derivazione di cellule staminali
+###### Art. 7 Obbligo d’autorizzazione per la derivazione di cellule staminali
 
-1 Chi intende derivare cellule staminali embrionali da embrioni soprannumerari in
+<sup>1</sup> Chi intende derivare cellule staminali embrionali da embrioni soprannumerari in vista della realizzazione di un progetto di ricerca necessita dell’autorizzazione dell’Ufficio federale della sanità pubblica (Ufficio).
 
-vista della realizzazione di un progetto di ricerca necessita dell’autorizzazione
-dell’Ufficio federale della sanità pubblica (Ufficio).
-2 L’autorizzazione è rilasciata se:
+<sup>2</sup>
 
-a.
+L’autorizzazione è rilasciata se:
 
-il progetto di ricerca ha ottenuto preavviso favorevole dalla Commissione di
-etica secondo l’articolo 11;
+- a.[^4] il progetto di ricerca ha ottenuto l’autorizzazione della Commissione d’etica secondo l’articolo 11;
+- b. non sono già disponibili in Svizzera adeguate cellule staminali embrionali;
+- c. non viene utilizzato un numero di embrioni soprannumerari superiore a quello assolutamente necessario per derivare cellule staminali embrionali; e
+- d. sono date le condizioni tecniche e d’esercizio.
 
-b.
+###### Art. 8 Obbligo d’autorizzazione per progetti di ricerca volti a migliorare<br>il processo di derivazione
 
-non sono già disponibili in Svizzera adeguate cellule staminali embrionali;
+<sup>1</sup> Chi intende derivare cellule staminali embrionali da embrioni soprannumerari nell’ambito di un progetto di ricerca volto al miglioramento del processo di derivazione necessita dell’autorizzazione dell’Ufficio.
 
-c.
+<sup>2</sup>
 
-non viene utilizzato un numero di embrioni soprannumerari superiore a quello assolutamente necessario per derivare cellule staminali embrionali; e
+L’autorizzazione è rilasciata se:
 
-d.
+- a. il progetto adempie le esigenze scientifiche ed etiche secondo il capoverso 3;
+- b. non viene utilizzato un numero di embrioni soprannumerari superiore a quello assolutamente necessario per conseguire l’obiettivo della ricerca; e
+- c. sono date le condizioni tecniche e d’esercizio.
 
-sono date le condizioni tecniche e d’esercizio.
+<sup>3</sup>
 
-3
+Il progetto di ricerca può essere eseguito soltanto se:
 
-810.31
+- a. con esso s’intendono conseguire conoscenze sostanziali atte a migliorare il processo di derivazione;
+- b. conoscenze equivalenti non possono essere ottenute in altro modo;
+- c. il progetto soddisfa le esigenze di qualità scientifica; e
+- d. il progetto è eticamente sostenibile.
 
-Medicina e dignità umana
+<sup>4</sup> Per la valutazione scientifica ed etica del progetto l’Ufficio si avvale della collaborazione di esperti indipendenti.
 
-Art. 8
+###### Art. 9 Obblighi del titolare dell’autorizzazione
 
-Obbligo d’autorizzazione per progetti di ricerca volti a migliorare
-il processo di derivazione
+<sup>1</sup>
 
-1 Chi intende derivare cellule staminali embrionali da embrioni soprannumerari nel-
+Il titolare dell’autorizzazione secondo gli articoli 7 o 8 è tenuto a:
 
-l’ambito di un progetto di ricerca volto al miglioramento del processo di derivazione
-necessita dell’autorizzazione dell’Ufficio.
-2 L’autorizzazione è rilasciata se:
+- a. distruggere immediatamente l’embrione dopo aver derivato le cellule staminali embrionali;
+- b. riferire all’Ufficio sulla derivazione di cellule staminali;
+- c.[^5] cedere le cellule staminali embrionali, eventualmente dietro indennizzo secondo l’articolo 4, per progetti di ricerca svolti in Svizzera per i quali la Commissione d’etica di cui all’articolo 11 ha rilasciato un’autorizzazione.
 
-a.
+<sup>2</sup>
 
-il progetto adempie le esigenze scientifiche ed etiche secondo il capoverso 3;
+Se si tratta di un progetto di ricerca volto a migliorare il processo di derivazione, il titolare dell’autorizzazione è inoltre tenuto a:
 
-b.
+- a. comunicare all’Ufficio la conclusione o l’interruzione del progetto;
+- b. rendere accessibile al pubblico un riassunto dei risultati entro un congruo termine dopo la conclusione o l’interruzione del progetto.
 
-non viene utilizzato un numero di embrioni soprannumerari superiore a quello assolutamente necessario per conseguire l’obiettivo della ricerca; e
+###### Art. 10 Obbligo d’autorizzazione per la conservazione di embrioni <br>soprannumerari
 
-c.
+<sup>1</sup> Chi intende conservare embrioni soprannumerari necessita dell’autorizzazione dell’Ufficio.
 
-sono date le condizioni tecniche e d’esercizio.
+<sup>2</sup>
 
-3 Il progetto di ricerca può essere eseguito soltanto se:
+L’autorizzazione è rilasciata se:
 
-a.
+- a. la derivazione di cellule staminali è stata autorizzata secondo gli articoli 7 o 8;
+- b. la conservazione è assolutamente indispensabile per la derivazione di cellule staminali; e
+- c. sono date le condizioni tecniche e d’esercizio per la conservazione.
 
-con esso s’intendono conseguire conoscenze sostanziali atte a migliorare il
-processo di derivazione;
+# Sezione 3: Impiego di cellule staminali embrionali
 
-b.
+###### Art. 11[^6] Autorizzazione obbligatoria per i progetti di ricerca
 
-conoscenze equivalenti non possono essere ottenute in altro modo;
+<sup>1</sup> Un progetto di ricerca con cellule staminali può essere avviato soltanto se è stato autorizzato dalla Commissione d’etica competente.
 
-c.
+<sup>2</sup> La competenza della Commissione d’etica e la procedura d’autorizzazione sono rette dalla legge del 30 settembre 2011[^7] sulla ricerca umana.
 
-il progetto soddisfa le esigenze di qualità scientifica; e
+###### Art. 12 Esigenze scientifiche ed etiche dei progetti
 
-d.
+Un progetto di ricerca con cellule staminali embrionali può essere svolto soltanto a condizione che:
 
-il progetto è eticamente sostenibile.
+- a.
+  il progetto permetta di ottenere conoscenze essenziali:
+  - 1. per accertare, curare o impedire gravi malattie dell’essere umano, o
+  - 2. sulla biologia dello sviluppo dell’essere umano;
+- b. conoscenze equivalenti non possano essere ottenute in altro modo;
+- c. il progetto soddisfi le esigenze scientifiche di qualità; e
+- d. il progetto sia eticamente sostenibile.
 
-4 Per la valutazione scientifica ed etica del progetto l’Ufficio si avvale della collaborazione di esperti indipendenti.
+###### Art. 13 Obblighi della direzione di progetto
 
-Art. 9
+<sup>1</sup> Prima di svolgere progetti di ricerca con cellule staminali embrionali la direzione di progetto è tenuta a notificarli all’Ufficio.
 
-Obblighi del titolare dell’autorizzazione
+<sup>2</sup>
 
-1 Il titolare dell’autorizzazione secondo gli articoli 7 o 8 è tenuto a:
+Essa è tenuta a:
 
-a.
+- a. notificare all’Ufficio e alla competente Commissione d’etica la conclusione o l’interruzione del progetto;
+- b.
+  dopo la conclusione o l’interruzione del progetto ed entro un congruo termine:
+  - 1. riferire sui risultati all’Ufficio e alla competente Commissione d’etica,
+  - 2. rendere accessibile al pubblico un riassunto dei risultati.
 
-distruggere immediatamente l’embrione dopo aver derivato le cellule staminali embrionali;
+###### Art. 14 Competenze dell’Ufficio
 
-b.
+L’Ufficio può vietare o subordinare a oneri un progetto di ricerca con cellule staminali embrionali se le esigenze secondo la presente legge non sono integralmente adempiute.
 
-riferire all’Ufficio sulla derivazione di cellule staminali;
+###### Art. 15 Obbligo d’autorizzazione per l’importazione e l’esportazione<br>di cellule staminali embrionali
 
-c.
+<sup>1</sup> Chi intende importare o esportare cellule staminali embrionali necessita dell’autorizzazione dell’Ufficio.
 
-cedere le cellule staminali embrionali, eventualmente dietro indennizzo
-secondo l’articolo 4, per progetti di ricerca svolti in Svizzera per i quali la
-Commissione d’etica di cui all’articolo 11 ha espresso un preavviso favorevole.
+<sup>2</sup> Il collocamento in un deposito doganale è considerato come importazione.
 
-2 Se si tratta di un progetto di ricerca volto a migliorare il processo di derivazione, il
+<sup>3</sup>
 
-titolare dell’autorizzazione è inoltre tenuto a:
-a.
+L’autorizzazione per l’importazione è rilasciata se:
 
-comunicare all’Ufficio la conclusione o l’interruzione del progetto;
+- a. le cellule staminali embrionali sono utilizzate per un concreto progetto di ricerca;
+- b. le cellule staminali embrionali sono state derivate da embrioni prodotti al fine di causare una gravidanza, ma che non potevano essere utilizzati a tale scopo; e
+- c. la coppia interessata, senza ricevere compenso e dopo essere stata informata, ha dato liberamente il suo consenso all’utilizzazione dell’embrione per scopi di ricerca.
 
-b.
+<sup>4</sup> L’autorizzazione per l’esportazione è rilasciata se le condizioni per l’utilizzazione delle cellule staminali embrionali nel Paese destinatario sono equivalenti a quelle previste dalla presente legge.
 
-rendere accessibile al pubblico un riassunto dei risultati entro un congruo
-termine dopo la conclusione o l’interruzione del progetto.
+###### Art. 16 Obbligo di notifica per la conservazione di cellule staminali <br>embrionali
 
-Art. 10
+<sup>1</sup> Chi conserva cellule staminali embrionali è tenuto a darne notifica all’Ufficio.
 
-Obbligo d’autorizzazione per la conservazione di embrioni
-soprannumerari
+<sup>2</sup> Il Consiglio federale può prevedere eccezioni all’obbligo di notifica, se è garantito che l’Ufficio è già informato in altro modo della conservazione di cellule staminali embrionali.
 
-1 Chi intende conservare embrioni soprannumerari necessita dell’autorizzazione del-
+# Sezione 4: Esecuzione
 
-l’Ufficio.
-
-4
-
-Ricerca sulle cellule staminali - L
-
-810.31
-
-2 L’autorizzazione è rilasciata se:
-
-a.
-
-la derivazione di cellule staminali è stata autorizzata secondo gli articoli 7 o
-8;
-
-b.
-
-la conservazione è assolutamente indispensabile per la derivazione di cellule
-staminali; e
-
-c.
-
-sono date le condizioni tecniche e d’esercizio per la conservazione.
-
-Sezione 3: Impiego di cellule staminali embrionali
-Art. 11
-
-Preavviso favorevole della Commissione d’etica
-
-Per avviare un progetto di ricerca con cellule staminali embrionali è necessario il
-preavviso favorevole della competente Commissione d’etica di cui all’articolo 57
-della legge del 15 dicembre 20004 sugli agenti terapeutici.
-Art. 12
-
-Esigenze scientifiche ed etiche dei progetti
-
-Un progetto di ricerca con cellule staminali embrionali può essere svolto soltanto a
-condizione che:
-a.
-
-il progetto permetta di ottenere conoscenze essenziali:
-1. per accertare, curare o impedire gravi malattie dell’essere umano, o
-2. sulla biologia dello sviluppo dell’essere umano;
-
-b.
-
-conoscenze equivalenti non possano essere ottenute in altro modo;
-
-c.
-
-il progetto soddisfi le esigenze scientifiche di qualità; e
-
-d.
-
-il progetto sia eticamente sostenibile.
-
-Art. 13
-
-Obblighi della direzione di progetto
-
-1 Prima di svolgere progetti di ricerca con cellule staminali embrionali la direzione
-
-di progetto è tenuta a notificarli all’Ufficio.
-2 Essa è tenuta a:
-
-4
-
-a.
-
-notificare all’Ufficio e alla competente Commissione d’etica la conclusione
-o l’interruzione del progetto;
-
-b.
-
-dopo la conclusione o l’interruzione del progetto ed entro un congruo
-termine:
-1. riferire sui risultati all’Ufficio e alla competente Commissione d’etica,
-2. rendere accessibile al pubblico un riassunto dei risultati.
-
-RS 812.21
-
-5
-
-810.31
-Art. 14
-
-Medicina e dignità umana
-
-Competenze dell’Ufficio
-
-L’Ufficio può vietare o subordinare a oneri un progetto di ricerca con cellule staminali embrionali se le esigenze secondo la presente legge non sono integralmente
-adempiute.
-Art. 15
-
-Obbligo d’autorizzazione per l’importazione e l’esportazione
-di cellule staminali embrionali
-
-1 Chi intende importare o esportare cellule staminali embrionali necessita dell’auto-
-
-rizzazione dell’Ufficio.
-2 Il collocamento in un deposito doganale è considerato come importazione.
-3 L’autorizzazione per l’importazione è rilasciata se:
-
-a.
-
-le cellule staminali embrionali sono utilizzate per un concreto progetto di
-ricerca;
-
-b.
-
-le cellule staminali embrionali sono state derivate da embrioni prodotti al
-fine di causare una gravidanza, ma che non potevano essere utilizzati a tale
-scopo; e
-
-c.
-
-la coppia interessata, senza ricevere compenso e dopo essere stata informata,
-ha dato liberamente il suo consenso all’utilizzazione dell’embrione per scopi
-di ricerca.
-
-4 L’autorizzazione per l’esportazione è rilasciata se le condizioni per l’utilizzazione
-
-delle cellule staminali embrionali nel Paese destinatario sono equivalenti a quelle
-previste dalla presente legge.
-Art. 16
-
-Obbligo di notifica per la conservazione di cellule staminali
-embrionali
-
-1 Chi conserva cellule staminali embrionali è tenuto a darne notifica all’Ufficio.
-2 Il Consiglio federale può prevedere eccezioni all’obbligo di notifica, se è garantito
-
-che l’Ufficio è già informato in altro modo della conservazione di cellule staminali
-embrionali.
-
-Sezione 4: Esecuzione
-Art. 17
-
-Disposizioni esecutive
+###### Art. 17 Disposizioni esecutive
 
 Il Consiglio federale:
 
-6
+- a. stabilisce le modalità per il consenso nonché le modalità e la portata dell’informazione secondo l’articolo 5;
+- b. precisa le condizioni per le autorizzazioni e la procedura di autorizzazione secondo gli articoli 7, 8, 10 e 15;
+- c. precisa gli obblighi dei titolari di un’autorizzazione secondo l’articolo 9 e delle persone tenute a chiedere l’autorizzazione secondo gli articoli 10 e 15;
+- d. precisa il contenuto dell’obbligo di notifica e gli obblighi delle persone assoggettate a tale obbligo come pure della direzione di progetto secondo gli articoli 13 e 16;
+- e. precisa il contenuto del registro secondo l’articolo 18;
+- f. stabilisce gli emolumenti secondo l’articolo 22.
 
-a.
+###### Art. 18 Registro
 
-stabilisce le modalità per il consenso nonché le modalità e la portata dell’informazione secondo l’articolo 5;
+L’Ufficio tiene un registro pubblico delle cellule staminali embrionali disponibili in Svizzera e dei relativi progetti di ricerca.
 
-b.
+###### Art. 19 Controlli
 
-precisa le condizioni per le autorizzazioni e la procedura di autorizzazione
-secondo gli articoli 7, 8, 10 e 15;
+<sup>1</sup> L’Ufficio controlla se le prescrizioni della presente legge sono rispettate. Effettua in particolare ispezioni periodiche a tale scopo.
 
-Ricerca sulle cellule staminali - L
+<sup>2</sup>
 
-810.31
+Per adempiere tali compiti l’Ufficio può:
 
-c.
+- a. esigere gratuitamente le informazioni e i documenti necessari;
+- b. accedere ai locali e ai depositi aziendali;
+- c. esigere gratuitamente ogni altro sostegno necessario.
 
-precisa gli obblighi dei titolari di un’autorizzazione secondo l’articolo 9 e
-delle persone tenute a chiedere l’autorizzazione secondo gli articoli 10 e 15;
+###### Art. 20 Obbligo di collaborare
 
-d.
+Chi impiega embrioni soprannumerari o cellule staminali embrionali è tenuto a collaborare gratuitamente con l’Ufficio nell’adempimento dei suoi compiti e in particolare a:
 
-precisa il contenuto dell’obbligo di notifica e gli obblighi delle persone assoggettate a tale obbligo come pure della direzione di progetto secondo gli
-articoli 13 e 16;
+- a. fornirgli informazioni;
+- b. permettergli la consultazione dei documenti;
+- c. consentirgli l’accesso ai locali e ai depositi aziendali.
 
-e.
+###### Art. 21 Provvedimenti
 
-precisa il contenuto del registro secondo l’articolo 18;
+<sup>1</sup> L’Ufficio adotta tutti i provvedimenti necessari per l’esecuzione della presente legge.
 
-f.
+<sup>2</sup>
 
-stabilisce gli emolumenti secondo l’articolo 22.
+Esso può in particolare:
 
-Art. 18
+- a. contestare manchevolezze e impartire un congruo termine per ripristinare la situazione conforme al diritto;
+- b. sospendere o revocare autorizzazioni;
+- c. confiscare e distruggere embrioni e cellule staminali embrionali non conformi alla presente legge, nonché cloni, chimere, ibridi e partenoti.
 
-Registro
+<sup>3</sup> L’Ufficio adotta i necessari provvedimenti cautelari. In particolare, anche soltanto in caso di sospetto fondato può sequestrare o custodire gli embrioni, le cellule staminali embrionali, i cloni, le chimere, gli ibridi e i partenoti contestati.
 
-L’Ufficio tiene un registro pubblico delle cellule staminali embrionali disponibili in
-Svizzera e dei relativi progetti di ricerca.
-Art. 19
+<sup>4</sup> In caso di sospettata infrazione alla presente legge, i servizi doganali possono trattenere al confine o nei depositi doganali gli invii di embrioni, cellule staminali embrionali, cloni, chimere, ibridi e partenoti e avvalersi dell’aiuto dell’Ufficio. Quest’ultimo procede agli ulteriori accertamenti e adotta i provvedimenti necessari.
 
-Controlli
-
-1 L’Ufficio controlla se le prescrizioni della presente legge sono rispettate. Effettua
-
-in particolare ispezioni periodiche a tale scopo.
-2 Per adempiere tali compiti l’Ufficio può:
-
-a.
-
-esigere gratuitamente le informazioni e i documenti necessari;
-
-b.
-
-accedere ai locali e ai depositi aziendali;
-
-c.
-
-esigere gratuitamente ogni altro sostegno necessario.
-
-Art. 20
-
-Obbligo di collaborare
-
-Chi impiega embrioni soprannumerari o cellule staminali embrionali è tenuto a
-collaborare gratuitamente con l’Ufficio nell’adempimento dei suoi compiti e in
-particolare a:
-a.
-
-fornirgli informazioni;
-
-b.
-
-permettergli la consultazione dei documenti;
-
-c.
-
-consentirgli l’accesso ai locali e ai depositi aziendali.
-
-Art. 21
-
-Provvedimenti
-
-1 L’Ufficio adotta tutti i provvedimenti necessari per l’esecuzione della presente
-
-legge.
-2 Esso può in particolare:
-
-a.
-
-contestare manchevolezze e impartire un congruo termine per ripristinare la
-situazione conforme al diritto;
-
-b.
-
-sospendere o revocare autorizzazioni;
-
-c.
-
-confiscare e distruggere embrioni e cellule staminali embrionali non conformi alla presente legge, nonché cloni, chimere, ibridi e partenoti.
-
-7
-
-810.31
-
-Medicina e dignità umana
-
-3 L’Ufficio adotta i necessari provvedimenti cautelari. In particolare, anche soltanto
-
-in caso di sospetto fondato può sequestrare o custodire gli embrioni, le cellule staminali embrionali, i cloni, le chimere, gli ibridi e i partenoti contestati.
-4 In caso di sospettata infrazione alla presente legge, i servizi doganali possono
-
-trattenere al confine o nei depositi doganali gli invii di embrioni, cellule staminali
-embrionali, cloni, chimere, ibridi e partenoti e avvalersi dell’aiuto dell’Ufficio. Quest’ultimo procede agli ulteriori accertamenti e adotta i provvedimenti necessari.
-Art. 22
-
-Emolumenti
+###### Art. 22 Emolumenti
 
 Sono prelevati emolumenti per:
-a.
 
-il rilascio, la sospensione e la revoca di autorizzazioni;
+- a. il rilascio, la sospensione e la revoca di autorizzazioni;
+- b. l’esecuzione di controlli;
+- c. l’adozione e l’esecuzione di provvedimenti.
 
-b.
+###### Art. 23 Valutazione
 
-l’esecuzione di controlli;
+<sup>1</sup> L’Ufficio provvede a valutare l’efficacia della presente legge.
 
-c.
+<sup>2</sup> Il Dipartimento federale dell’interno riferisce al Consiglio federale al termine della valutazione, ma al più tardi cinque anni dopo l’entrata in vigore della presente legge, sottoponendogli proposte circa l’ulteriore procedere.
 
-l’adozione e l’esecuzione di provvedimenti.
+# Sezione 5: Disposizioni penali[^8]
 
-Art. 23
+###### Art. 24 Delitti
 
-Valutazione
+<sup>1</sup>
 
-1 L’Ufficio provvede a valutare l’efficacia della presente legge.
-2 Il Dipartimento federale dell’interno riferisce al Consiglio federale al termine della
+È punito con la detenzione chiunque intenzionalmente:
 
-valutazione, ma al più tardi cinque anni dopo l’entrata in vigore della presente legge,
-sottoponendogli proposte circa l’ulteriore procedere.
+- a. deriva cellule staminali embrionali da un embrione prodotto per scopi di ricerca, o il cui patrimonio genetico è stato modificato, o da un clone, una chimera, un ibrido o un partenote, oppure utilizza simili cellule staminali embrionali oppure importa o esporta un simile embrione o un clone, una chimera, un ibrido o un partenote (art. 3 cpv. 1);
+- b. utilizza per scopi diversi dalla derivazione di cellule staminali embrionali oppure importa od esporta un embrione soprannumerario oppure deriva cellule staminali da un embrione soprannumerario dopo il settimo giorno del suo sviluppo oppure trasferisce in una donna un embrione soprannumerario utilizzato per la derivazione di cellule staminali (art. 3 cpv. 2).
 
-Sezione 5: Disposizioni penali
-Art. 24
+<sup>2</sup>
 
-Delitti
+È punito con la detenzione o con la multa fino a 200 000 franchi chiunque, intenzionalmente:
 
-1 È punito con la detenzione chiunque intenzionalmente:
+- a. acquista o aliena dietro compenso embrioni soprannumerari o cellule staminali embrionali o utilizza embrioni soprannumerari o cellule staminali embrionali acquistati dietro compenso (art. 4);
+- b. viola le prescrizioni sul consenso della coppia interessata (art. 5);
+- c. svolge senza esserne autorizzato attività soggette ad autorizzazione (art. 7, 8, 10 e 15).
 
-a.
+<sup>3</sup>
 
-deriva cellule staminali embrionali da un embrione prodotto per scopi di
-ricerca, o il cui patrimonio genetico è stato modificato, o da un clone, una
-chimera, un ibrido o un partenote, oppure utilizza simili cellule staminali
-embrionali oppure importa o esporta un simile embrione o un clone, una
-chimera, un ibrido o un partenote (art. 3 cpv. 1);
+Se l’autore ha agito per mestiere, la pena è:
 
-b.
+- a. della detenzione fino a cinque anni e della multa fino a 500 000 franchi per le fattispecie di cui al capoverso 1;
+- b. della detenzione fino a cinque anni o della multa fino a 500 000 franchi per le fattispecie di cui al capoverso 2.
 
-utilizza per scopi diversi dalla derivazione di cellule staminali embrionali
-oppure importa od esporta un embrione soprannumerario oppure deriva cellule staminali da un embrione soprannumerario dopo il settimo giorno del
-suo sviluppo oppure trasferisce in una donna un embrione soprannumerario
-utilizzato per la derivazione di cellule staminali (art. 3 cpv. 2).
+<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa fino a 100 000 franchi.
 
-2 È punito con la detenzione o con la multa fino a 200 000 franchi chiunque, inten-
+###### Art. 25 Contravvenzioni
 
-zionalmente:
-a.
+<sup>1</sup>
 
-8
+È punito con l’arresto o con la multa fino a 50 000 franchi chiunque, intenzionalmente o per negligenza e senza commettere un delitto giusta l’articolo 24:
 
-acquista o aliena dietro compenso embrioni soprannumerari o cellule staminali embrionali o utilizza embrioni soprannumerari o cellule staminali
-embrionali acquistati dietro compenso (art. 4);
+- a. viola le prescrizioni sull’indipendenza delle persone coinvolte (art. 6);
+- b. non adempie gli obblighi o gli oneri connessi all’autorizzazione di cui è titolare o non adempie gli obblighi o gli oneri che incombono alla direzione di progetto oppure viola l’obbligo di notifica (art. 9, 10, 13, 15 e 16);
+- c. intraprende un progetto di ricerca vietato dall’Ufficio o non adempie gli oneri cui il progetto di ricerca è subordinato (art. 14);
+- d. viola l’obbligo di collaborare (art. 20);
+- e. contravviene a una disposizione esecutiva la cui violazione è dichiarata punibile dal Consiglio federale o contravviene a una decisione presa nei suoi confronti con comminatoria della pena prevista nel presente articolo.
 
-Ricerca sulle cellule staminali - L
+<sup>2</sup> Il tentativo e la complicità sono punibili.
 
-810.31
+<sup>3</sup> Le contravvenzioni e le relative pene si prescrivono in cinque anni.
 
-b.
+<sup>4</sup> Nei casi di esigua gravità si può prescindere dalla denuncia, dal perseguimento penale e dalla punizione.
 
-viola le prescrizioni sul consenso della coppia interessata (art. 5);
+###### Art. 26 Competenza e diritto penale amministrativo
 
-c.
+<sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-svolge senza esserne autorizzato attività soggette ad autorizzazione (art. 7, 8,
-10 e 15).
+<sup>2</sup> Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^9] sul diritto penale amministrativo.
 
-3 Se l’autore ha agito per mestiere, la pena è:
+# Sezione 6: Disposizioni finali
 
-a.
+###### Art. 27 Modifica del diritto vigente
 
-della detenzione fino a cinque anni e della multa fino a 500 000 franchi per
-le fattispecie di cui al capoverso 1;
+...[^10]
 
-b.
+###### Art. 28 Disposizione transitoria
 
-della detenzione fino a cinque anni o della multa fino a 500 000 franchi per
-le fattispecie di cui al capoverso 2.
+Chiunque abbia già intrapreso un progetto di ricerca con cellule staminali embrionali deve darne notifica all’Ufficio al più tardi tre mesi dopo l’entrata in vigore della presente legge.
 
-4 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
+###### Art. 29 Referendum ed entrata in vigore
 
-della multa fino a 100 000 franchi.
-Art. 25
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Contravvenzioni
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-1 È punito con l’arresto o con la multa fino a 50 000 franchi chiunque, intenzional-
+Data dell’entrata in vigore: 1° marzo 2005.[^11]
 
-mente o per negligenza e senza commettere un delitto giusta l’articolo 24:
-a.
-
-viola le prescrizioni sull’indipendenza delle persone coinvolte (art. 6);
-
-b.
-
-non adempie gli obblighi o gli oneri connessi all’autorizzazione di cui è titolare o non adempie gli obblighi o gli oneri che incombono alla direzione di
-progetto oppure viola l’obbligo di notifica (art. 9, 10, 13, 15 e 16);
-
-c.
-
-intraprende un progetto di ricerca vietato dall’Ufficio o non adempie gli oneri cui il progetto di ricerca è subordinato (art. 14);
-
-d.
-
-viola l’obbligo di collaborare (art. 20);
-
-e.
-
-contravviene a una disposizione esecutiva la cui violazione è dichiarata
-punibile dal Consiglio federale o contravviene a una decisione presa nei suoi
-confronti con comminatoria della pena prevista nel presente articolo.
-
-2 Il tentativo e la complicità sono punibili.
-3 Le contravvenzioni e le relative pene si prescrivono in cinque anni.
-4 Nei casi di esigua gravità si può prescindere dalla denuncia, dal perseguimento
-
-penale e dalla punizione.
-Art. 26
-
-Competenza e diritto penale amministrativo
-
-1 Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-2 Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15
-
-(falsità in documenti, conseguimento fraudolento di una falsa attestazione) della
-legge federale del 22 marzo 19745 sul diritto penale amministrativo.
-
-5
-
-RS 313.0
-
-9
-
-810.31
-
-Medicina e dignità umana
-
-Sezione 6: Disposizioni finali
-Art. 27
-
-Modifica del diritto vigente
-
-La legge del 25 giugno 19546 sui brevetti è modificata come segue:
-Art.2
-...
-Art. 28
-
-Disposizione transitoria
-
-Chiunque abbia già intrapreso un progetto di ricerca con cellule staminali embrionali
-deve darne notifica all’Ufficio al più tardi tre mesi dopo l’entrata in vigore della
-presente legge.
-Art. 29
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° marzo 2005.7
-
-6
-7
-
-10
-
-RS 232.14. La modificazione qui appresso è inserita nella L menzionata.
-DCF del 2 feb. 2005 (RU 2005 957).
+[^1]: RS 101
+[^2]: FF 2003 1045
+[^3]: RS 810.11
+[^4]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^5]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^6]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^7]: RS 810.30
+[^8]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+[^9]: RS 313.0
+[^10]: La mod. può essere consultata alla RU 2005 947.
+[^11]: DCF del 2 feb. 2005.
