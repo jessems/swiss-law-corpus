@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordinanza del DATEC del 7 dicembre 2007 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore delle telecomunicazioni
 
 784.106.12
 
-del 7 dicembre 2007 (Stato 1° gennaio 2013)
+del 7 dicembre 2007 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -125,7 +125,8 @@ b.
 RS 172.041.1
 RS 784.106
 
-Tariffe per le tasse amministrative
+Tariffe per le tasse amministrative nel settore delle telecomunicazioni.
+O del DATEC
 
 Art. 7
 
@@ -262,7 +263,8 @@ FF 2007 3133).
 Cfr. art. 2 lett. c delle direttive VHF/UHF del CF.
 Cfr. art. 2 lett. b delle direttive VHF/UHF del CF.
 
-Tariffe per le tasse amministrative
+Tariffe per le tasse amministrative nel settore delle telecomunicazioni.
+O del DATEC
 
 784.106.12
 
@@ -385,7 +387,8 @@ RS 784.401
 Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6585).
 
-Tariffe per le tasse amministrative
+Tariffe per le tasse amministrative nel settore delle telecomunicazioni.
+O del DATEC
 
 784.106.12
 
@@ -480,28 +483,28 @@ Attribuzione di elementi d’indirizzo
 420 franchi.22
 2 La tassa amministrativa per l’attribuzione di un numero attribuito individualmente
 
-ammonta a 60 franchi.
+ammonta a 80 franchi.23
 3 La tassa amministrativa per l’attribuzione di un numero breve, ad eccezione dei
 
 codici per la libera scelta del fornitore di servizio per i collegamenti nazionali e
 internazionali, è calcolata in base al tempo impiegato.
 4 Per la riattribuzione immediata di elementi d’indirizzo ai sensi dell’articolo 7
 
-capoverso 2 dell’ordinanza del 6 ottobre 199723 concernente gli elementi d’indirizzo
+capoverso 2 dell’ordinanza del 6 ottobre 199724 concernente gli elementi d’indirizzo
 nel settore delle telecomunicazioni, la tassa amministrativa è calcolata in base al
 tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 o 2 si
 rivelano eccessive.
 5 La tassa amministrativa per l’attribuzione di un indicativo di chiamata per la tra-
 
 smissione dati a pacchetto (packet radio) sulle frequenze di radiocomunicazione ad
-uso generale ammonta a 35 franchi.24
+uso generale ammonta a 35 franchi.25
 Art. 30
 
-Gestione degli elementi d’indirizzo25
+Gestione degli elementi d’indirizzo26
 
 1 La tassa amministrativa annua per la gestione di un indicativo, di una serie di
 
-numeri o di un decimo di DNIC ammonta a 200 franchi.26
+numeri o di un decimo di DNIC ammonta a 200 franchi.27
 2 La tassa amministrativa per la gestione di un numero attribuito individualmente
 
 ammonta a:
@@ -510,28 +513,24 @@ a.
 42 franchi l’anno per ogni titolare e indirizzo di fatturazione, a partire
 dall’anno successivo all’attribuzione; e
 
-b.
-
-9 franchi l’anno per ogni numero attribuito individualmente.
-
-3 La tassa amministrativa annua per la gestione di un numero breve ammonta a
-
-1500 franchi.
-4 La tassa amministrativa annua per la gestione di parametri di comunicazione, ad
-
-eccezione di ISPC e ICD, ammonta a 100 franchi per ogni parametro di comunicazione. La tassa amministrativa annua per un ISPC ammonta a 750 franchi. Non è
-riscossa alcuna tassa amministrativa per un ICD.
-
+b.28 12 franchi l’anno per ogni numero attribuito individualmente.
+3 La tassa amministrativa per la gestione di un numero breve ammonta a
+1500 franchi l’anno per ogni titolare.29
 22
 23
 24
 25
 26
+27
+28
+29
 
 8
 
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 28 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4079).
 RS 784.104
 Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6585).
@@ -539,15 +538,24 @@ Le abbreviazioni utilizzate in questo art. sono esplicitate nell’all. all’O 
 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (RS 784.104).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5851).
+Nuovo testo giusta il n. I dell’O del DATEC del 28 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4079).
+Nuovo testo giusta il n. I dell’O del DATEC del 28 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4079).
 
-Tariffe per le tasse amministrative
+Tariffe per le tasse amministrative nel settore delle telecomunicazioni.
+O del DATEC
 
 784.106.12
 
+4 La tassa amministrativa annua per la gestione di parametri di comunicazione, ad
+
+eccezione di ISPC e ICD, ammonta a 100 franchi per ogni parametro di comunicazione. La tassa amministrativa annua per un ISPC ammonta a 750 franchi. Non è
+riscossa alcuna tassa amministrativa per un ICD.
 5 La tassa amministrativa per la gestione di un indicativo di chiamata per la trasmis-
 
 sione dati a pacchetto (packet radio) sulle frequenze di radiocomunicazione ad uso
-generale ammonta a 25 franchi per 5 anni.27
+generale ammonta a 25 franchi per 5 anni.30
 Art. 31
 
 Delega dei compiti di gestione degli elementi d’indirizzo
@@ -563,21 +571,21 @@ Abrogazione del diritto vigente
 Sono abrogate le seguenti ordinanze:
 a.
 
-Ordinanza del DATEC del 22 dicembre 199728 sulle tasse amministrative
+Ordinanza del DATEC del 22 dicembre 199731 sulle tasse amministrative
 nel settore delle telecomunicazioni;
 
 b.
 
-Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199729
+Ordinanza dell’Ufficio federale delle comunicazioni del 22 dicembre 199732
 sulle tasse nel settore delle telecomunicazioni.
 
 Art. 33
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-27
-28
-29
+30
+31
+32
 
 Introdotto dal n. I dell’O del DATEC del 1° nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6585).
