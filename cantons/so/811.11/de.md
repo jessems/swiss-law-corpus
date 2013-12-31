@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/4094/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/4295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-Vom 27.01.1999 (Stand 01.01.2013)
+Vom 27.01.1999 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -223,7 +223,7 @@ beschliesst:
 
 <sup>1</sup> Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind ermächtigt, die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen, wenn eine Person hilfsbedürftig erscheint.\*
 
-<sup>2</sup> Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+<sup>2</sup> Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf eine Straftat schliessen lassen.\*
 
 <sup>2<sup>bis</sup></sup> Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss § 7, insbesondere für die Erstellung und Führung des Krebsregisters, verpflichtet, sofern die betroffene Person der Weitergabe der Daten ausdrücklich zugestimmt hat.\*
 
@@ -445,7 +445,20 @@ beschliesst:
 
 ###### § 51<sup>bis</sup>\* d) Ethikkommission
 
-<sup>1</sup> Der Regierungsrat wählt eine kantonale Ethikkommission. Er kann die Ethikkommission eines anderen Kantons für zuständig erklären.
+<sup>1</sup> Der Regierungsrat wählt eine kantonale Ethikkommission und nimmt die Aufsicht über die Ethikkommission wahr.\*
+
+<sup>2</sup> Der Regierungsrat kann zusammen mit anderen Kantonen eine gemeinsame Ethikkommission bezeichnen. Die Vereinbarung über eine gemeinsame Ethikkommission regelt insbesondere:\*
+
+- a) die Zusammensetzung, die Aufgaben und die Kompetenzen der Ethikkommission;
+- b) die Haftung;
+- c) das Verfahren und den Rechtsschutz;
+- d) die Finanzierung durch kantonale Beiträge und Gebühren;
+- e) die Einzelheiten der Gebührenerhebung bis 50'000 Franken, wobei sich die Höhe der Gebühren nach dem Zeit- und Arbeitsaufwand und der Komplexität der Gesuche richtet;
+- f) die Aufsicht durch ein interkantonales Aufsichtsorgan.
+
+<sup>3</sup> Der Regierungsrat wählt die Mitglieder des interkantonalen Aufsichtsorgans und genehmigt die Reglemente über die Organisation, das Verfahren und die Kompetenzen des Aufsichtsorgans.\*
+
+<sup>4</sup> Richten sich Rechtsschutz und Verfahren nach dem Recht des Kantons Solothurn, können Verfügungen der gemeinsamen Ethikkommission innert 10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden.\*
 
 ###### § 51<sup>ter</sup>\* e) Visuelle Überwachung
 
@@ -701,6 +714,11 @@ GS 94, 739
 | 29.08.2012 | 01.01.2013 | § 24 Abs. 4 | eingefügt | GS 2012, 56 |
 | 29.08.2012 | 01.01.2013 | § 24 Abs. 5 | eingefügt | GS 2012, 56 |
 | 29.08.2012 | 01.01.2013 | § 24 Abs. 6 | eingefügt | GS 2012, 56 |
+| 27.08.2013 | 01.01.2014 | § 19 Abs. 2 | geändert | GS 2013, 36 |
+| 10.12.2013 | 01.01.2014 | § 51<sup>bis</sup> Abs. 1 | geändert | GS 2013, 59 |
+| 10.12.2013 | 01.01.2014 | § 51<sup>bis</sup> Abs. 2 | eingefügt | GS 2013, 59 |
+| 10.12.2013 | 01.01.2014 | § 51<sup>bis</sup> Abs. 3 | eingefügt | GS 2013, 59 |
+| 10.12.2013 | 01.01.2014 | § 51<sup>bis</sup> Abs. 4 | eingefügt | GS 2013, 59 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -723,6 +741,7 @@ GS 94, 739
 | § 18 Abs. 2, d) | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 18 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 19 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 19 Abs. 2 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 19 Abs. 2<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 23 Abs. 1 | 23.08.2005 | 01.01.2006 | geändert | - |
 | § 24 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 56 |
@@ -751,6 +770,10 @@ GS 94, 739
 | § 46 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
 | § 47 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
 | § 51<sup>bis</sup> | 26.11.2006 | 01.01.2007 | eingefügt | - |
+| § 51<sup>bis</sup> Abs. 1 | 10.12.2013 | 01.01.2014 | geändert | GS 2013, 59 |
+| § 51<sup>bis</sup> Abs. 2 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013, 59 |
+| § 51<sup>bis</sup> Abs. 3 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013, 59 |
+| § 51<sup>bis</sup> Abs. 4 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013, 59 |
 | § 51<sup>ter</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 53 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 54 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
