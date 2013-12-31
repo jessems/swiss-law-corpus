@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "784.210"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Binnenschiffahrt"
+title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/83373/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16879"
 format: "pdf-layout"
 ---
 
-# Kantonale Vollzugsverordnung zum Bundesgesetz über die Binnenschifffahrt[^1]
+# Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (EGzBSG)[^1]
 
 (Vom 25. Oktober 1979)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf Art. 58 Abs. 1 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt und die Verordnung des Bundesrates über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 (Ausführungsverordnung),
+gestützt auf Art. 58 Abs. 1 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^2] und die Binnenschifffahrtsverordnung vom 8. November 1978,[^3]
 
 beschliesst:
 
@@ -23,13 +23,13 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Diese Verordnung regelt die Schifffahrt auf den schiffbaren Gewässern des Kantons Schwyz, soweit nicht Bundesrecht Anwendung findet.
+<sup>1</sup> Dieses Gesetz regelt die Schifffahrt auf den schiffbaren Gewässern des Kantons Schwyz, soweit nicht Bundesrecht Anwendung findet.
 
 <sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen der interkantonalen Vereinbarungen.
 
 # II. Zuständige Behörden
 
-###### § 2[^2] 1. Regierungsrat
+###### § 2[^4] 1. Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die Schifffahrt im Kanton Schwyz aus.
 
@@ -37,24 +37,24 @@ beschliesst:
 
 - a) zum Erlass des Verbots oder der Einschränkung der Schifffahrt und zur Begrenzung der auf einem Gewässer zugelassenen Schiffe (Art. 3 Abs. 2 des Bundesgesetzes);
 - b) zum Abschluss interkantonaler Vereinbarungen (Art. 4 Abs. 1 des Bundesgesetzes);
-- c) zum Erlass von Vorschriften für Anlagen, die der Schifffahrt dienen (Art. 8 Abs. 1 des Bundesgesetzes; Art 160 Abs. 1 der Ausführungsverordnung);
+- c) zum Erlass von Vorschriften für Anlagen, die der Schifffahrt dienen (Art. 8 Abs. 1 des Bundesgesetzes; Art 160 Abs. 1 der Binnenschifffahrtsverordnung);
 - d) zum Erlass besonderer Vorschriften zur Gewährleistung der Sicherheit der Schifffahrt oder des Umweltschutzes (Art. 25 Abs. 3 des Bundesgesetzes);
 - e) zum Erlass zusätzlicher Vorschriften für den Sturmwarndienst (Art. 26 Abs. 1 des Bundesgesetzes);
 - f) zur Festsetzung der Gebühren für die Verrichtungen des zuständigen Amtes (Art. 62 Abs. 1 des Bundesgesetzes);
-- g) zur Aufhebung der Höchstgeschwindigkeit in der äussern Uferzone (Art. 53 Abs. 4 der Ausführungsverordnung);
-- h) zur Bewilligung von Startgassen und Wasserflächen für das Wasserskifahren (Art. 54 Abs. 2 der Ausführungsverordnung).
+- g) zur Aufhebung der Höchstgeschwindigkeit in der äussern Uferzone (Art. 53 Abs. 4 der Binnenschifffahrtsverordnung);
+- h) zur Bewilligung von Startgassen und Wasserflächen für das Wasserskifahren (Art. 54 Abs. 2 der Binnenschifffahrtsverordnung).
 
-###### § 3[^3] 2. Departement
+###### § 3[^5] 2. Departement
 
 Das vom Regierungsrat bezeichnete Departement führt die Aufsicht über die Schifffahrt und die Tätigkeit der damit beauftragten Behörden und Amtsstellen.
 
-###### § 4[^4] 3. Zuständiges Amt
+###### § 4[^6] 3. Zuständiges Amt
 
-Das zuständige Amt besorgt alle Aufgaben, die durch das Bundesgesetz über die Binnenschifffahrt und die dazugehörenden Erlasse den Kantonen übertragen oder vorbehalten sind, soweit nicht durch diese Verordnung oder eine andere kantonale Vorschrift eine andere Behörde oder Amtsstelle als zuständig erklärt wird.
+Das zuständige Amt besorgt alle Aufgaben, die durch das Bundesgesetz über die Binnenschifffahrt und die dazugehörenden Erlasse den Kantonen übertragen oder vorbehalten sind, soweit nicht durch dieses Gesetz oder eine andere kantonale Vorschrift eine andere Behörde oder Amtsstelle als zuständig erklärt wird.
 
 # III. Amtliche Verwahrung
 
-###### § 5[^5] Verwahrungsgründe
+###### § 5[^7] Verwahrungsgründe
 
 Auf Kosten und Gefahr des Halters werden vom zuständigen Amt in Verwahrung genommen:
 
@@ -78,7 +78,7 @@ Gewerbsmässiger Segelunterricht darf nur von Personen erteilt werden, die das 2
 
 ###### § 8 Schleppangelfischerei
 
-Auf Schiffe, aus denen die Schleppangelfischerei ausgeübt wird, findet Art. 53 Abs. 1 Buchstabe a der Ausführungsverordnung keine Anwendung.
+Auf Schiffe, aus denen die Schleppangelfischerei ausgeübt wird, findet Art. 53 Abs. 1 Buchstabe a der Binnenschifffahrtsverordnung keine Anwendung.
 
 ###### § 9 Motorboote
 
@@ -96,21 +96,24 @@ Verfügungen und Entscheide, die auf Grund der Schifffahrtsgesetzgebung des Bund
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972[^6] sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973[^7] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972[^8] sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973[^9] aufgehoben.
 
-###### § 12 Referendum, Vollzug
+###### § 12[^10] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.[^8]
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-181 mit Änderung vom 29. Juni 2006 (GS 21-82).
-[^2]: Abs. 2 Bst. f in der Fassung vom 29. Juni 2006.
-[^3]: Abs. 2 aufgehoben am 29. Juni 2006.
-[^4]: Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
-[^5]: Fassung vom 29. Juni 2006.
-[^6]: GS 16-128.
-[^7]: GS 16-293.
-[^8]: Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1. Oktober 2006 (Abl 2006 1570).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 747.201.
+[^3]: SR 747.201.1.
+[^4]: Abs. 2 Bst. f in der Fassung vom 29. Juni 2006.
+[^5]: Abs. 2 aufgehoben am 29. Juni 2006.
+[^6]: Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
+[^7]: Fassung vom 29. Juni 2006.
+[^8]: GS 16-128.
+[^9]: GS 16-293.
+[^10]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^11]: Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1. Oktober 2006 (Abl 2006 1570) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
