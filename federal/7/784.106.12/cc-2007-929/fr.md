@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ des télécommunications
 
 784.106.12
 
-du 7 décembre 2007 (Etat le 1er janvier 2013)
+du 7 décembre 2007 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication,
+de la communication (DETEC),
 vu l’art. 41, al. 2, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
 arrête:
 
@@ -145,7 +145,8 @@ contrôle technique du spectre des fréquences s’élève à 80 francs par ann�
 RS 172.041.1
 RS 784.106
 
-Tarifs des émoluments
+Tarifs des émoluments dans le domaine des télécommunications.
+O du DETEC
 
 Art. 8
 
@@ -268,29 +269,28 @@ région géographique déterminée.
 fréquences OUC, un émolument annuel de 15 francs par canal et par millier de
 personnes situées dans la zone de desserte vient s’ajouter à l’émolument prévu à
 l’art. 12, let. a.
+Art. 15
 
+Radars terrestres
+
+S’agissant de radars terrestres, l’émolument pour la gestion et le contrôle technique
+du spectre des fréquences s’élève à 144 francs par année et par concession.
 9
 10
 11
 
 4
 
-Cf. art. 2, let. a, des directives VHF/UHF du Conseil fédéral du 2 mai 2007
-(FF 2007 3241).
-Cf. art. 2, let. c, des directives VHF/UHF du Conseil fédéral.
-Cf. art. 2, let. b, des directives VHF/UHF du Conseil fédéral.
+Cf. art. 2, let. a, des directives VHF/UHF du CF du 2 mai 2007 (FF 2007 3241).
+Cf. art. 2, let. c, des directives VHF/UHF du CF.
+Cf. art. 2, let. b, des directives VHF/UHF du CF.
 
-Tarifs des émoluments
+Tarifs des émoluments dans le domaine des télécommunications.
+O du DETEC
 
-Art. 15
+Art. 1612
 
 784.106.12
-
-Radars terrestres
-
-S’agissant de radars terrestres, l’émolument pour la gestion et le contrôle technique
-du spectre des fréquences s’élève à 144 francs par année et par concession.
-Art. 1612
 
 Radiocommunications aériennes
 
@@ -327,11 +327,19 @@ Essais de radiocommunication
 S’agissant d’essais de radiocommunication, l’émolument pour la gestion et le
 contrôle technique du spectre des fréquences s’élève à 312 francs par année et par
 concession.
+Art. 2116
+
+Présentations d’installations de radiocommunication
+
+S’agissant de présentations d’installations de radiocommunication, l’émolument
+pour la gestion et le contrôle technique du spectre des fréquences s’élève à 312
+francs par année et par concession.
 
 12
 13
 14
 15
+16
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5851).
@@ -341,20 +349,15 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depu
 1er janv. 2010 (RO 2009 5851).
 Abrogé par le ch. I de l’O du DETEC du 1er nov. 2012, avec effet au 1er janv. 2013
 (RO 2012 6585).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6585).
 
 5
 
 784.106.12
-Art. 2116
+Art. 2217
 
 Télécommunications
-
-Présentations d’installations de radiocommunication
-
-S’agissant de présentations d’installations de radiocommunication, l’émolument
-pour la gestion et le contrôle technique du spectre des fréquences s’élève à 312
-francs par année et par concession.
-Art. 2217
 
 Installations de télécommunication perturbatrices,
 systèmes de localisation et de surveillance
@@ -387,27 +390,6 @@ L’émolument pour une recherche de perturbations se monte à 180 francs. Si la
 recherche présente des difficultés particulières ou a un caractère urgent, ce montant
 peut être augmenté jusqu’à un montant maximum de 1000 francs.
 
-16
-17
-18
-19
-20
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6585).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5851).
-RS 784.40
-RS 784.401
-Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6585).
-
-Tarifs des émoluments
-
-784.106.12
-
 Section 3
 
 Examens et duplicata
@@ -419,6 +401,14 @@ pour la navigation de plaisance (Short Range Certificate)
 
 Les émoluments pour l’examen en vue de l’obtention du Short Range Certificate
 s’élèvent à:
+
+17
+18
+19
+20
+
+6
+
 a.
 
 90 francs au titre de l’émolument de base;
@@ -431,7 +421,19 @@ c.
 
 40 francs par discipline théorique.
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+RS 784.40
+RS 784.401
+Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6585).
+
+Tarifs des émoluments dans le domaine des télécommunications.
+O du DETEC
+
 Art. 25
+
+784.106.12
 
 Examen pour l’obtention du certificat général d’opérateur
 pour la navigation de plaisance (Long Range Certificate)
@@ -485,17 +487,6 @@ Duplicata
 
 L’émolument pour l’établissement d’un duplicata de certificat s’élève à 50 francs.
 
-21
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5851).
-
-7
-
-784.106.12
-
-Télécommunications
-
 Section 4
 
 Ressources d’adressage
@@ -507,28 +498,45 @@ Attribution de ressources d’adressage
 1 L’émolument pour l’attribution d’une ressource d’adressage s’élève à 420 francs.22
 2 L’émolument pour l’attribution d’un numéro attribué individuellement s’élève à
 
-60 francs.
-3 L’émolument pour l’attribution d’un numéro court, à l’exception des codes pour le
+80 francs.23
 
+21
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4079).
+
+7
+
+784.106.12
+
+Télécommunications
+
+3 L’émolument pour l’attribution d’un numéro court, à l’exception des codes pour le
 libre choix du fournisseur des liaisons nationales et internationales, se calcule en
 fonction du temps consacré.
 4 Les émoluments pour la réattribution immédiate de ressources d’adressage au sens
 
 de l’art. 7, al. 2, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
-dans le domaine des télécommunications23 sont calculés en fonction du temps
+dans le domaine des télécommunications24 sont calculés en fonction du temps
 consacré si le montant obtenu sur la base de l’al. 1 ou 2 s’avère excessif.
 5 L’émolument
 
 pour l’attribution d’un indicatif d’appel pour la transmission de
 données par paquets (packet radio) sur les fréquences des radiocommunications à
-usage général s’élève à 35 francs.24
+usage général s’élève à 35 francs.25
 Art. 30
 
-Gestion de ressources d’adressage25
+Gestion de ressources d’adressage26
 
 1 L’émolument pour la gestion d’un indicatif, d’un bloc de numéros ou d’un dixième
 
-de DNIC s’élève à 200 francs par année. 26
+de DNIC s’élève à 200 francs par année.27
 2 Les émoluments pour la gestion d’un numéro attribué individuellement s’élèvent à:
 
 a.
@@ -536,11 +544,10 @@ a.
 42 francs par année, par titulaire et par adresse de facturation, à partir de
 l’année qui suit l’attribution;
 
-b.
+b.28 12 francs par année et par numéro attribué individuellement.
+3 L’émolument pour la gestion d’un numéro court s’élève à 1500 francs par année et
 
-9 francs par année et par numéro attribué individuellement.
-
-3 L’émolument pour la gestion d’un numéro court s’élève à 1500 francs par année.
+par titulaire.29
 4 L’émolument pour la gestion d’un paramètre de communication, à l’exception d’un
 
 ISPC et d’un ICD, s’élève à 100 francs par année. L’émolument pour un ISPC
@@ -548,19 +555,24 @@ s’élève à 750 francs par année. Aucun émolument n’est perçu pour un IC
 5 L’émolument pour la gestion d’un indicatif d’appel pour la transmission de don-
 
 nées par paquets (packet radio) sur les fréquences des radiocommunications à usage
-général s’élève à 25 francs pour 5 ans.27
-22
-23
+général s’élève à 25 francs pour 5 ans.30
+Art. 31
+
+Délégation de tâches de gestion de ressources d’adressage
+
+Si des tâches de gestion de ressources d’adressage sont déléguées à des tiers par une
+mise au concours, l’art. 4, al. 1 et 2, s’applique par analogie.
 24
 25
-
 26
+
 27
+28
+29
+30
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5851).
 RS 784.104
 Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6585).
@@ -569,19 +581,15 @@ Les abréviations utilisées dans le présent article sont explicitées dans l�
 (RS 784.104).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4079).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4079).
 Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6585).
 
-Tarifs des émoluments
-
-Art. 31
-
-784.106.12
-
-Délégation de tâches de gestion de ressources d’adressage
-
-Si des tâches de gestion de ressources d’adressage sont déléguées à des tiers par une
-mise au concours, l’art. 4, al. 1 et 2, s’applique par analogie.
+Tarifs des émoluments dans le domaine des télécommunications.
+O du DETEC
 
 Chapitre 3
 
@@ -591,16 +599,18 @@ Art. 32
 
 Abrogation du droit en vigueur
 
+784.106.12
+
 Les ordonnances suivantes sont abrogées:
 a.
 
 l’ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le
-domaine des télécommunications28;
+domaine des télécommunications31;
 
 b.
 
 l’ordonnance de l’Office fédéral de la communication du 22 décembre 1997
-sur les redevances dans le domaine des télécommunications29.
+sur les redevances dans le domaine des télécommunications32.
 
 Art. 33
 
@@ -608,8 +618,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-28
-29
+31
+32
 
 [RO 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
