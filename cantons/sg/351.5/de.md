@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/1412/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/1593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ergänzungsleistungsgesetz
 
 (ELG)
 
-vom 22.09.1991 (Stand 27.09.2009)
+vom 22.09.1991 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -143,6 +143,10 @@ als Gesetz:[^3]
 
 <sup>3</sup> Die Sozialversicherungsanstalt des Kantons St.Gallen meldet der kantonalen Steuerverwaltung jährlich die Bezüger von ausserordentlichen Ergänzungsleistungen.\*
 
+###### Art. 15a\* Mitwirkungspflicht
+
+<sup>1</sup> Das Heim oder das Spital gibt der Sozialversicherungsanstalt des Kantons St.Gallen die Daten bekannt, die für die Überprüfung des Anspruchs des Bezügers auf Anrechnung der Tagespauschale notwendig sind.
+
 # (4.) IV. Finanzierung
 
 ###### Art. 16\* Grundsatz
@@ -209,6 +213,7 @@ nGS 34–30
 | Art. 15, Abs. 1 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 15, Abs. 2 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 15, Abs. 3 | eingefügt | 34–29 | 14.01.1999 | *keine Angabe* |
+| Art. 15a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 16 | geändert | 44–108 | 27.09.2009 | *keine Angabe* |
 | Art. 17 | aufgehoben | 32–94 | 06.11.1997 | *keine Angabe* |
 
@@ -240,6 +245,7 @@ nGS 34–30
 | 23.09.2007 | *keine Angabe* | Art. 6 | geändert | 43–40 |
 | 23.09.2007 | *keine Angabe* | Art. 8 | aufgehoben | 43–40 |
 | 27.09.2009 | *keine Angabe* | Art. 16 | geändert | 44–108 |
+| 28.01.2014 | 01.01.2014 | Art. 15a | eingefügt | 2014-028 |
 
 [^1]: ABl 1991, 305.
 [^2]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
