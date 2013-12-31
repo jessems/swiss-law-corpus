@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4096/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2013)
+Vom 28.10.1997 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -35,8 +35,8 @@ beschliesst:
   -  Feldbrunnen-St. Niklaus
   -  Hubersdorf
 - b) Bezirk Bucheggberg
-  -  Mühledorf
-  -  Kyburg-Buchegg
+  -  …
+  -  Buchegg (inkl. Bürgergemeinde Kyburg-Buchegg)
   -  Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal, Balm)
 - c) Bezirk Thal
   -  Gänsbrunnen
@@ -93,16 +93,16 @@ beschliesst:
   -  Rüttenen
   -  Selzach
 - c) Bezirk Bucheggberg
-  -  Aetigkofen
-  -  Aetingen
   -  …
-  -  Bibern
+  -  …
+  -  …
+  -  …
   -  Biezwil
-  -  Brügglen
   -  …
-  -  Gossliwil
-  -  Hessigkofen
-  -  Küttigkofen
+  -  …
+  -  …
+  -  …
+  -  …
   -  …
   -  Lüsslingen-Nennigkofen
   -  Lüterkofen-Ichertswil
@@ -111,7 +111,7 @@ beschliesst:
   -  …
   -  …
   -  Schnottwil
-  -  Tscheppach
+  -  …
   -  Unterramsern
 - d) Bezirk Wasseramt
   -  Aeschi
@@ -251,6 +251,7 @@ beschliesst:
   -  Schnottwil
   -  Tscheppach
   -  Unterramsern
+  -  Mühledorf
 - d) Bezirk Wasseramt
   -  Aeschi
   -  Ammannsegg
@@ -605,6 +606,17 @@ GS 94, 269
 | 04.09.2012 | 01.01.2013 | § 1 Abs. 1, i), 2. | eingefügt | GS 2012, 60 |
 | 04.09.2012 | 01.01.2013 | § 2 Abs. 1, g), 5. | aufgehoben | GS 2012, 60 |
 | 04.09.2012 | 01.01.2013 | § 3 Abs. 1, g), 5. | aufgehoben | GS 2012, 60 |
+| 26.06.2013 | 01.01.2014 | § 1 Abs. 1, b), 1. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 1 Abs. 1, b), 2. | geändert | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 1. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 2. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 4. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 6. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 8. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 9. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 10. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 19. | aufgehoben | GS 2013, 27 |
+| 26.06.2013 | 01.01.2014 | § 3 Abs. 1, c), 21. | eingefügt | GS 2013, 27 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -613,7 +625,9 @@ GS 94, 269
 | Erlass | 28.10.1997 | 01.01.1997 | Erstfassung | GS 94, 269 |
 | § 1 Abs. 1, a), 3. | 08.05.2001 | 01.01.2001 | eingefügt | - |
 | § 1 Abs. 1, a), 4. | 29.01.2003 | 01.01.2003 | eingefügt | - |
+| § 1 Abs. 1, b), 1. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 1 Abs. 1, b), 2. | 24.01.2006 | 01.01.2006 | eingefügt | - |
+| § 1 Abs. 1, b), 2. | 26.06.2013 | 01.01.2014 | geändert | GS 2013, 27 |
 | § 1 Abs. 1, b), 3. | 24.06.2009 | 01.01.2010 | eingefügt | - |
 | § 1 Abs. 1, c), 2. | 11.11.1998 | 01.01.1998 | eingefügt | - |
 | § 1 Abs. 1, c), 3. | 24.09.2002 | 01.01.2002 | eingefügt | - |
@@ -645,13 +659,21 @@ GS 94, 269
 | § 2 Abs. 1, b), 3. | 08.05.2001 | 01.01.2001 | aufgehoben | - |
 | § 2 Abs. 1, b), 7. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, b), 10. | 08.12.2010 | 01.01.2011 | aufgehoben | - |
+| § 2 Abs. 1, c), 1. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
+| § 2 Abs. 1, c), 2. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 2 Abs. 1, c), 3. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
+| § 2 Abs. 1, c), 4. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
+| § 2 Abs. 1, c), 6. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 2 Abs. 1, c), 7. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
+| § 2 Abs. 1, c), 8. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
+| § 2 Abs. 1, c), 9. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
+| § 2 Abs. 1, c), 10. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 2 Abs. 1, c), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 2 Abs. 1, c), 12. | 19.06.2012 | 01.01.2013 | geändert | GS 2012, 40 |
 | § 2 Abs. 1, c), 15. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
 | § 2 Abs. 1, c), 16. | 19.06.2012 | 01.01.2013 | aufgehoben | GS 2012, 40 |
 | § 2 Abs. 1, c), 17. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
+| § 2 Abs. 1, c), 19. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 2 Abs. 1, d), 9. | 05.11.2003 | 01.07.2003 | aufgehoben | - |
 | § 2 Abs. 1, d), 10. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
 | § 2 Abs. 1, d), 19. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
@@ -679,6 +701,7 @@ GS 94, 269
 | § 3 Abs. 1, c), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 3 Abs. 1, c), 15. | 24.06.2009 | 01.01.2010 | geändert | - |
 | § 3 Abs. 1, c), 17. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
+| § 3 Abs. 1, c), 21. | 26.06.2013 | 01.01.2014 | eingefügt | GS 2013, 27 |
 | § 3 Abs. 1, d), 10. | 05.11.2003 | 01.07.2003 | aufgehoben | - |
 | § 3 Abs. 1, d), 11. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
 | § 3 Abs. 1, d), 20. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
