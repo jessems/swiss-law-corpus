@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/37794/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/37799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2013)
+Vom 21. März 2006 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -490,6 +490,13 @@ Weisungen erlassen.
 2
 Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung1).
 
+1)
+
+GS II A/7
+
+9
+
+II A/3/3
 4. Information und Kommunikation
 Art. 34
 
@@ -507,17 +514,7 @@ Die nachgeordneten Verwaltungseinheiten sind in ihrem Verantwortungsbereich die 
 4
 Die Staatskanzlei koordiniert die Information und Kommunikation im Verhältnis zwischen Regierung und nachgeordneten Verwaltungseinheiten.
 5
-Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung2).
-
-1)
-2)
-
-GS II A/7
-GS V H
-
-9
-
-II A/3/3
+Vorbehalten bleiben die Informations- und Kommunikationszuständigkeiten bei ausgegliederten Verwaltungseinheiten nach Massgabe der Spezialgesetzgebung sowie in ausserordentlichen Lagen nach Massgabe der Notrechtsgesetzgebung1).
 Art. 35
 
 Konzept zur Information und Kommunikation
@@ -527,14 +524,20 @@ Konzept zur Information und Kommunikation
 Der Regierungsrat erlässt ein Konzept zur internen und externen Information und Kommunikation. Er gibt sich periodisch Rechenschaft ab über die
 Umsetzung und Bewährung des Konzepts.
 Art. 36
+1
 
 Amtsbericht an den Landrat
-
-1
 
 Im jährlichen Amtsbericht legen der Regierungsrat sowie die Departemente
 und die Staatskanzlei gegenüber dem Landrat Rechenschaft über ihre Tätigkeit ab. Der Regierungsrat bestimmt im Rahmen der übergeordneten Vorgaben die Modalitäten.
 
+1)
+
+10
+
+GS V H
+
+II A/3/3
 5. Schlussbestimmungen
 Art. 37
 
@@ -579,25 +582,22 @@ Gesetzessammlung,
 k.
 Sekretariat Gleichstellungskommission und Schlichtungsstelle gemäss
 Gleichstellungsgesetz,
-10
-
-II A/3/3
 l.
-m.
-n. *
-o.
-p.
-q.
-r.
-
 Koordinationsstelle Statistik,
-Beglaubigungen und Apostillen,
-……
+m. Beglaubigungen und Apostillen,
+n. * ……
+o.
 Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
+p.
 Weibeldienst und Postdienst,
+q.
 Telefonie, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte,
+r.
 Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 
+11
+
+II A/3/3
 Art. A1-2 Departement Finanzen und Gesundheit
 1
 
@@ -640,8 +640,7 @@ s.
 Lebensmittelkontrolle,
 t.
 Vollzug Krankenversicherungsgesetz,
-u.
-Veterinärdienst (ohne Tierschutz für Landwirtschaft und Heimtiere).
+u. * Veterinärwesen.
 Art. A1-3 Departement Bildung und Kultur
 1
 
@@ -655,29 +654,27 @@ e.
 Beratung für Fremdsprachige,
 f.
 schulisches Zusatzangebot,
-11
-
-II A/3/3
 g.
-h.
-i.
-k.
-l.
-m.
-n.
-o.
-p.
-
 Berufsbildung und Berufsberatung,
+h.
 Mittelschulen,
+i.
 Fach-/Hochschulen, Universitäten,
+k.
 Sport,
+l.
 Stipendienwesen,
-Landesarchiv,
+m. Landesarchiv,
+n.
 Kulturpflege,
+o.
 Ortsbildschutz und Denkmalpflege,
+p.
 Archäologie und naturwissenschaftliche Sammlung.
 
+12
+
+II A/3/3
 Art. A1-4 Departement Bau und Umwelt
 1
 
@@ -738,35 +735,33 @@ d.
 Europafragen,
 e.
 Landwirtschaft einschliesslich Pflanzenschutz,
-12
+f. * ……
+g.
+wirtschaftliche Landesversorgung,
+h.
+Handelsregister,
+i.
+Stiftungsaufsicht (klassische Stiftungen),
+k.
+Grundbuch,
+l.
+Sekretariat Schlichtungsbehörde für Mietverhältnisse,
+m. Konsumkredit,
+n.
+Arbeitsrecht,
+o.
+arbeitsmarktliche Massnahmen,
+p.
+Arbeitnehmerschutz,
+13
 
 II A/3/3
-f.
-g.
-h.
-i.
-k.
-l.
-m.
-n.
-o.
-p.
 q.
 r.
 s.
 t.
 u.
 
-Tierschutz (Landwirtschaft und Heimtiere),
-wirtschaftliche Landesversorgung,
-Handelsregister,
-Stiftungsaufsicht (klassische Stiftungen),
-Grundbuch,
-Sekretariat Schlichtungsbehörde für Mietverhältnisse,
-Konsumkredit,
-Arbeitsrecht,
-arbeitsmarktliche Massnahmen,
-Arbeitnehmerschutz,
 Seilbahnen und Skilifte,
 Sozialwesen, Kindes- und Erwachsenenschutz,
 Altersbetreuung,
@@ -814,9 +809,6 @@ Begleitung des Rechnungswesens und der Rechtsetzung im Justizbereich,
 t.
 Gebäudeversicherung und Kulturschadenfonds.
 
-13
-
-II A/3/3
 A2. Anhang II: Detailorganisation der Departemente und der
 Staatskanzlei (Art. 24 Abs. 2)1)
 Art. A2-1 Staatskanzlei
@@ -829,14 +821,28 @@ Staatskanzlei
 0.2. Controlling Regierungsgeschäfte
 0.3. Parlamentsdienst
 0.4. kantonales Wahlbüro
-0.5. Informationsdienst
-0.6. Rechtsdienst
-0.7. Gesetzessammlung
-0.8. Weibeldienst
-0.9. Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+1)
+
+14
+
+Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
+Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
+
+II A/3/3
+Informationsdienst
+Rechtsdienst
+Gesetzessammlung
+Weibeldienst
+Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 0.10. Gleichstellungskommission und Schlichtungsstelle gemäss
 Gleichstellungsgesetz (administrativ zugewiesen)
 0.11. Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
+0.5.
+0.6.
+0.7.
+0.8.
+0.9.
+
 Art. A2-2 * Departement Finanzen und Gesundheit
 1
 
@@ -850,6 +856,7 @@ Abteilung Finanzverwaltung
 b.
 Hauptabteilung Personal und Organisation
 0.1. Lohnwesen und Personalsysteme
+0.2. * Anlauf- und Meldestelle (administrativ zugewiesen)
 1.
 Abteilung Informatik
 c.
@@ -865,27 +872,17 @@ Abteilung Spezialsteuern
 5.
 Abteilung Sekretariat und Steuerbezug
 5.1. Quellensteuer
+5.2. * Durchführungsstelle Prämienverbilligung
 d.
 Hauptabteilung Gesundheit
 0.1. Gesundheitspolizei
 0.2. Gesundheitsversorgung
 0.3. Gesundheitsförderung
-1)
-
-14
-
-Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
-Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
-
-II A/3/3
-
-e.
-
-0.4. Prämienverbilligung
+0.4. * ……
 0.5. Lebensmittelkontrolle
-0.6. Veterinärdienst
+0.6. * Kantonstierärztlicher Dienst
+e.
 Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-
 Art. A2-3 * Departement Bildung und Kultur
 1
 
@@ -894,7 +891,15 @@ a.
 Departementssekretariat
 0.1. Beschwerdewesen
 0.2. Ausbildungsbeiträge
+15
+
+II A/3/3
 b.
+
+c.
+
+d.
+
 Hauptabteilung Volksschule und Sport
 0.1. Sport
 0.2. Sonderpädagogik
@@ -908,36 +913,36 @@ Abteilung Volksschule
 Abteilung Abklärungsstelle
 2.1. Schulpsychologischer Dienst
 2.2. Logopädischer Dienst
-c.
 Hauptabteilung Höheres Schulwesen und Berufsbildung
 0.1. Berufsbildung
-0.1.1. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+0.1.1. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG
+administrativ zugewiesen)
 0.2. Berufsberatung
 0.3. Fach-/Fachhochschulen, Universitäten
 1.
 Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 2.
-Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG
+administrativ zugewiesen)
 3.
-Gewerbliche Berufsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+Gewerbliche Berufsschule (gemäss Art. 25 Abs. 2 RVOG
+administrativ zugewiesen)
 4.
 Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 5.
-Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-d.
+Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG
+administrativ zugewiesen)
 Hauptabteilung Kultur
 0.1. Landesarchiv
 0.2. Kulturpflege
 0.3. Kommission zur Förderung des kulturellen Lebens (gemäss
 Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 0.4. Naturwissenschaftliche Sammlung
-15
-
-II A/3/3
 0.5. Ortsbildschutz und Denkmalpflege
 0.6. Archäologie
 1.
 Abteilung Landesbibliothek
+
 Art. A2-4 * Departement Bau und Umwelt
 1
 
@@ -946,7 +951,16 @@ a.
 Departementssekretariat
 0.1. Beschwerdewesen
 0.2. Submissionswesen
+
+16
+
+II A/3/3
 b.
+
+c.
+
+d.
+
 Hauptabteilung Tiefbau
 0.1. Tiefbauten
 0.2. Wasserbau
@@ -955,7 +969,6 @@ Hauptabteilung Tiefbau
 0.5. Wanderwege
 1.
 Abteilung Strassenunterhaltsdienst
-c.
 Hauptabteilung Hochbau
 1.
 Abteilung Hochbau
@@ -965,7 +978,6 @@ Abteilung Hochbau
 Abteilung Raumentwicklung und Geoinformation
 2.1. Raumentwicklung
 2.2. Geoinformation
-d.
 Hauptabteilung Umwelt, Wald und Energie
 1.
 Abteilung Umweltschutz und Energie
@@ -981,6 +993,7 @@ Abteilung Wald und Naturgefahren
 Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
 3.1. Kantonale Jägerprüfungskommission (gemäss Art. 25 Abs. 2
 RVOG administrativ zugewiesen)
+
 Art. A2-5 * Departement Volkswirtschaft und Inneres
 1
 
@@ -991,18 +1004,9 @@ Departementssekretariat
 0.2. Stiftungsaufsicht
 0.3. Gemeindefragen
 0.4. Entschädigungsbehörde Opferhilfegesetz
-16
-
-II A/3/3
-
-b.
-
-c.
-
-d.
-
 0.5. Schlichtungsbehörde für Mietverhältnisse (administrativ zugewiesen)
 0.6. Einigungsstelle (administrativ zugewiesen)
+b.
 Hauptabteilung Wirtschaft und Arbeit
 0.1. Kontaktstelle für Wirtschaft
 0.2. Handelsregister
@@ -1011,13 +1015,15 @@ Hauptabteilung Wirtschaft und Arbeit
 Abteilung Arbeit
 1.1. Kantonale Amtsstelle Arbeit
 1.2. Arbeitslosenkasse
-1.3. Logistik arbeitsmarktliche Massnahmen
-1.4. Arbeitsinspektorat
-2.
+17
+
+II A/3/3
+Logistik arbeitsmarktliche Massnahmen
+Arbeitsinspektorat
 Abteilung Arbeitsvermittlung (RAV)
-3.
 Abteilung Landwirtschaft
-3.1. Kommission für Strukturverbesserungen und Betriebshilfe (administrativ zugewiesen)
+Kommission für Strukturverbesserungen und Betriebshilfe
+(administrativ zugewiesen)
 3.2. Kommission für Einsprachen im Pachtwesen (administrativ zugewiesen)
 3.3. Liegenschaftenschätzungskommission
 3.4. Kantonale Alpkommission
@@ -1049,10 +1055,16 @@ Abteilung Beiträge/FAK
 Abteilung Leistungen
 4.
 Abteilung zentrale Dienste
+1.3.
+1.4.
+2.
+3.
+3.1.
 
-17
+c.
 
-II A/3/3
+d.
+
 Art. A2-6 * Departement Sicherheit und Justiz
 1
 
@@ -1072,9 +1084,17 @@ c.
 Hauptabteilung Militär und Zivilschutz
 0.1. Militärverwaltung und Kreiskommando
 0.2. Zivilschutz
+18
+
+II A/3/3
+d.
+
+e.
+
+f.
+
 1.
 Abteilung Militärbetriebe
-d.
 Hauptabteilung Justiz
 1.
 Abteilung Verwaltungspolizei
@@ -1089,7 +1109,6 @@ Strassenverkehrs- und Schifffahrtsamt
 Betreibungs- und Konkursamt
 5.
 Zivilstandsamt und Zivilstands- und Bürgerrechtsdienst (Zivilstandsinspektorat)
-e.
 Hauptabteilung
 Staatsund
 Jugendanwaltschaft
@@ -1101,14 +1120,18 @@ Abteilung Allgemeines
 Abteilung Verkehr und Übertretungen
 3.
 Abteilung Jugend
-f.
-Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
+Kantonale
+Sachversicherung
+(gemäss
+Art. 25 Abs. 3
+RVOG
+administrativ zugewiesen)
 0.1. Gebäudeversicherung im Monopol
 0.2. Kulturschadenfonds
-0.3. Sachversicherung
-0.4. Brandschutz und Feuerwehr
+0.3. * Versicherung im Wettbewerb
+0.4. * Prävention und Intervention
 
-18
+19
 
 II A/3/3
 
@@ -1283,7 +1306,87 @@ totalrevidiert
 
 SBE 2013 01
 
-19
+17.09.2013
+
+01.01.2014
+
+Art. A2-2 Abs. 1, b., 0.2.
+
+eingefügt
+
+SBE 2013 34
+
+17.09.2013
+
+01.01.2014
+
+Art. A1-2 Abs. 1, u.
+
+geändert
+
+SBE 2013 35
+
+17.09.2013
+
+01.01.2014
+
+Art. A1-5 Abs. 1, f.
+
+aufgehoben
+
+SBE 2013 35
+
+17.09.2013
+
+01.01.2014
+
+Art. A2-2 Abs. 1, d., 0.6.
+
+geändert
+
+SBE 2013 35
+
+05.11.2013
+
+01.01.2014
+
+Art. A2-6 Abs. 1, f., 0.3.
+
+geändert
+
+SBE 2013 42
+
+05.11.2013
+
+01.01.2014
+
+Art. A2-6 Abs. 1, f., 0.4.
+
+geändert
+
+SBE 2013 42
+
+23.12.2013
+
+01.01.2014
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+eingefügt
+
+SBE 2014 01
+
+23.12.2013
+
+01.01.2014
+
+Art. A2-2 Abs. 1, d., 0.4.
+
+aufgehoben
+
+SBE 2014 01
+
+20
 
 II A/3/3
 
@@ -1307,6 +1410,16 @@ Art. A1-1 Abs. 1, n.
 aufgehoben
 
 SBE XII/1 8
+
+Art. A1-2 Abs. 1, u.
+
+17.09.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 35
 
 Art. A1-3 Abs. 1, a.
 
@@ -1337,6 +1450,16 @@ Art. A1-3 Abs. 1, d.
 geändert
 
 SBE XII/1 8
+
+Art. A1-5 Abs. 1, f.
+
+17.09.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2013 35
 
 Art. A1-6 Abs. 1, q.
 
@@ -1377,6 +1500,46 @@ Art. A2-2
 totalrevidiert
 
 SBE 2013 01
+
+Art. A2-2 Abs. 1, b., 0.2.
+
+17.09.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 34
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+23.12.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2014 01
+
+Art. A2-2 Abs. 1, d., 0.4.
+
+23.12.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2014 01
+
+Art. A2-2 Abs. 1, d., 0.6.
+
+17.09.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 35
 
 Art. A2-3
 
@@ -1458,4 +1621,24 @@ totalrevidiert
 
 SBE 2013 01
 
-20
+Art. A2-6 Abs. 1, f., 0.3.
+
+05.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 42
+
+Art. A2-6 Abs. 1, f., 0.4.
+
+05.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 42
+
+21
