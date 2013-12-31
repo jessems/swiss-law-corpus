@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen in der Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84765/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/230684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17187"
 format: "pdf"
 ---
@@ -27,6 +27,8 @@ Die Vorschriften des kantonalen Einführungsgesetzes zu den Bundesgesetzen
 §3
 Die Beitragsleistung an den Bund für die Familienzulagen trägt der Kanton.
 §4
+1
+
 Gegen die Verfügungen der Ausgleichskasse kann innert 30 Tagen seit der
 Zustellung Einsprache erhoben werden.
 2
@@ -34,30 +36,30 @@ Gegen den Einspracheentscheid kann innert 30 Tagen seit der Zustellung
 Beschwerde beim Verwaltungsgericht erhoben werden.
 3
 Im Übrigen gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000.5
-1
-
-§5
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+§56
 §6
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Einführung
-des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 19536 aufgehoben.
-SRSSZ 1.2.2008
+des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 19537 aufgehoben.
+§78
+1
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+SRSZ 1.1.2015
 
 1
 
 370.200
-§7
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+2
+
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.7
+des Inkrafttretens.9
 1
+
+GS 21-123 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ai) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
 2
-
-1
-
-GS 21-123.
 Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 21636 Ja gegen 8124 Nein (Abl
 2007 1087).
 3
@@ -67,9 +69,14 @@ SRSZ 362.100.
 5
 SR 830.1.
 6
-GS 13-462.
+Aufgehoben am 25. September 2013.
 7
-1. Januar 2008 (Abl 2007 2190).
-2
+GS 13-462.
+8
+Abs. 1 in der Fassung vom 17. Dezember 2013.
+9
+1. Januar 2008 (Abl 2007 2190); Änderungen vom 25. September 2013 am 1. Januar 2014
+(Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
+getreten.
 
 2
