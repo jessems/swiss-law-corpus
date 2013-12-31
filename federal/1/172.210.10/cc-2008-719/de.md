@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Bundeskanzlei
 172.210.10
 
 (OV-BK)
-vom 29. Oktober 2008 (Stand am 1. Januar 2013)
+vom 29. Oktober 2008 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -68,7 +68,7 @@ SR 172.010.1
 
 172.210.10
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -205,45 +205,22 @@ Funktion zweckmässig und notwendig ist.
 3 Sie kann Organigramme und weitere Verzeichnisse veröffentlichen oder die Veröf-
 
 fentlichung andern Verwaltungseinheiten übertragen.
-4 Sie kann verwaltungsintern Personendaten online zugänglich machen, wie:
-
-a.
-
-Name und Vorname;
-
-b.
-
-Funktion;
-
-c.
-
-Titel und Anrede;
-
-d.
-
-verwendete Amtssprache;
-
-e.
-
-Telefon- und Faxnummer;
-
-f.
-
-Post- und E-Mail-Adresse;
-
-g.
-
-verwendete Kommunikationsprotokolle und Teile von Verschlüsselungsinformationen.
-3
-
-172.210.10
-
-Bundeskanzlei und eidgenössische Departemente
-
+4 …6
 5 Sie gewährt verwaltungsextern einen Online-Zugang auf die Personendaten der-
 
 jenigen Angestellten der Bundesverwaltung, die als Ansprechpersonen gegenüber
 Dritten gelten, in dem Umfang, in dem diese Funktion es erfordert.
+
+6
+
+Aufgehoben durch Art. 13 der V vom 6. Dez. 2013 über die vom BIT betriebenen Verzeichnisdienste des Bundes, mit Wirkung seit 1. Jan. 2014 (AS 2013 4553).
+
+3
+
+172.210.10
+
+Bundesrat und Bundesverwaltung
+
 6 Sie kann auf Anregung der betroffenen Person weitere mit deren Funktion unmit-
 
 telbar zusammenhängende Personendaten online zugänglich machen. Die betroffene
@@ -252,7 +229,7 @@ ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit wide
 Art. 6
 
 Veröffentlichung der Verwaltungspraxis der Bundesbehörden und
-von externen Studien, Evaluationen und Berichten6
+von externen Studien, Evaluationen und Berichten7
 
 1 Die Bundeskanzlei veröffentlicht in Zusammenarbeit mit den betroffenen Stellen
 
@@ -265,8 +242,8 @@ VPB). Sie veröffentlicht die VPB periodisch in elektronischer Form.
 
 erstellte Studien, Evaluationen und Berichte veröffentlicht werden können. Die
 Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das
-belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.7
-Art. 6a8
+belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.8
+Art. 6a9
 
 Elektronisches Behördenportal
 
@@ -284,10 +261,12 @@ Wunsch bei der Wahrnehmung ihrer Kommunikationsaufgaben.
 2 Sie ist für die Pflege des einheitlichen Erscheinungsbildes der Bundesverwaltung
 
 zuständig.
-
-6
+3 Sie betreibt das Medienzentrum Bundeshaus.
+4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
+5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
 7
 8
+9
 
 4
 
@@ -300,13 +279,9 @@ Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Organisationsverordnung für die Bundeskanzlei
 
-172.210.10
-
-3 Sie betreibt das Medienzentrum Bundeshaus.
-4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
-5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
-
 Art. 8
+
+172.210.10
 
 Legalisationen
 
@@ -321,9 +296,9 @@ Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse d
 b.
 
 die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens
-vom 5. Oktober 19619 zur Befreiung ausländischer öffentlicher Urkunden
+vom 5. Oktober 196110 zur Befreiung ausländischer öffentlicher Urkunden
 von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April
-197210 betreffend die Genehmigung des genannten Übereinkommens.
+197211 betreffend die Genehmigung des genannten Übereinkommens.
 
 Art. 9
 
@@ -332,6 +307,9 @@ Besondere und ausserordentliche Lagen
 1 Die Bundeskanzlei sorgt für die Krisenmanagementausbildung der Bundesverwal-
 
 tung.
+1bis In überdepartementalen besonderen oder ausserordentlichen Lagen berät und
+
+unterstützt sie die Departemente in logistischer und methodischer Hinsicht.12
 2 Sie organisiert die Alarmierung der Mitglieder des Bundesrates sowie der Bundes-
 
 kanzlerin oder des Bundeskanzlers im Ereignisfall.
@@ -351,24 +329,27 @@ Bundeskanzlei administrativ zugeordnet.
 
 gebung.
 
-9
 10
+11
+12
 
 SR 0.172.030.4
 AS 1973 347
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung vom 29. Nov. 2013 für den
+Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
 
 5
 
 172.210.10
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 4. Abschnitt: Schlussbestimmungen
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 199911 für die Bundeskanzlei wird aufgehoben.
+Die Organisationsverordnung vom 5. Mai 199913 für die Bundeskanzlei wird aufgehoben.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -380,7 +361,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-11
+13
 
 6
 
@@ -393,9 +374,9 @@ Anhang
 (Art. 12)
 
 Änderung bisherigen Rechts
-…12
+…14
 
-12
+14
 
 Die Änderungen können unter AS 2008 5153 konsultiert werden.
 
@@ -405,4 +386,4 @@ Die Änderungen können unter AS 2008 5153 konsultiert werden.
 
 8
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
