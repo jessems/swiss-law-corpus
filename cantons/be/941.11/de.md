@@ -3,725 +3,486 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/99486/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/99493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
 
+1
+
 941.11
-16. August 2000
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
+vom 16.08.2000 (Stand 01.01.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über das Messwesen [SR 941.20]
-und auf die eidgenössische Verordnung vom 15. Februar 2006 über die Aufgaben und Befugnisse der
-Kantone im Messwesen [SR 941.292], [Ingress Fassung vom 16. 9. 2009]
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über das
+Messwesen1) und auf die eidgenössische Verordnung vom 15. Februar 2006
+über die Aufgaben und Befugnisse der Kantone im Messwesen 2),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
-I. Organisation
+
+1 Organisation
 Art. 1
 Aufsicht über das kantonale Mass- und Gewichtswesen
-Das kantonale Mass- und Gewichtswesen steht unter der Aufsicht des Amtes für Berner Wirtschaft (beco)
-[Fassung vom 26. 2. 2003] .
-
-Art. 2 [Fassung vom 16. 9. 2009]
+1
+Das kantonale Mass- und Gewichtswesen steht unter der Aufsicht des Amtes
+für Berner Wirtschaft (beco) . *
+Art. 2 *
 Vollzug
-1 Für den Vollzug sind das beco, die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal
+1
+Für den Vollzug sind das beco, die Eichmeisterinnen und Eichmeister sowie
+deren Assistenzpersonal zuständig.
+2
 
-zuständig.
-2 Das beco schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die
-
-Abgeltung für die Arbeitsaufwendungen, soweit diese nicht durch die Gebühren und Entschädigungen
-gemäss Artikel 7 dieser Verordnung abgedeckt sind.
-Art. 3 [Fassung vom 16. 9. 2009]
+Das beco schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die Abgeltung für die Arbeitsaufwendungen, soweit
+diese nicht durch die Gebühren und Entschädigungen gemäss Artikel 7 dieser
+Verordnung abgedeckt sind.
+Art. 3 *
 Eichämter
+1
 Im Kanton Bern bestehen fünf Eichämter, denen folgende Eichkreise zugeordnet sind:
 a
-
-Eichamt BE+1:
-Verwaltungskreise Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken Oberhasli,
-
 b
-
-Eichamt BE+2:
-Verwaltungskreis Thun und Gemeinden gemäss Anhang 1,
-
 c
+1)
 
-Eichamt BE+3:
-Gemeinden gemäss Anhang 2,
+Eichamt BE+1: Verwaltungskreise Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken Oberhasli,
+Eichamt BE+2: Verwaltungskreis Thun und Gemeinden gemäss Anhang 1,
+Eichamt BE+3: Gemeinden gemäss Anhang 2,
+
+SR 941.20
+SR 941.292
+* Änderungstabellen am Schluss des Erlasses
+00-65
+2)
+
+2
+
+941.11
 
 d
 
-Eichamt BE+4:
-Verwaltungskreis Oberaargau und Gemeinden gemäss Anhang 3,
+Eichamt BE+4: Verwaltungskreis Oberaargau und Gemeinden gemäss Anhang 3,
+Eichamt BE+5: Verwaltungskreise Berner Jura, Biel/Bienne und Seeland.
 
 e
 
-Eichamt BE+5:
-Verwaltungskreise Berner Jura, Biel/Bienne und Seeland.
-
 Art. 4
 Organisation der Eichämter
-1 Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
-2 Die Eichmeisterin oder der Eichmeister kann Assistenzpersonal mittels privatrechtlichem Vertrag
+1
+Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
+2
 
-anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals durch die
-Eichmeisterin oder den Eichmeister sowie die besonderen dem Assistenzpersonal obliegenden
-Berufspflichten. Die Anstellung bedarf der Genehmigung durch das beco [Fassung vom 26. 2. 2003] .
+Die Eichmeisterin oder der Eichmeister kann Assistenzpersonal mittels privatrechtlichem Vertrag anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals durch die Eichmeisterin oder den Eichmeister sowie die besonderen dem Assistenzpersonal obliegenden Berufspflichten. Die
+Anstellung bedarf der Genehmigung durch das beco . *
 Art. 5
 Wahl der Eichmeisterinnen und Eichmeister, Stellvertretung
+1
+Die Eichmeisterinnen und Eichmeister sind Behördemitglieder im Sinne der
+Personalgesetzgebung. *
+2
 
-1 Die Eichmeisterinnen und Eichmeister sind Behördemitglieder im Sinne der Personalgesetzgebung.
+Die Eichmeisterinnen und Eichmeister werden für eine Amtsdauer von vier
+Jahren vom beco gewählt. *
+3
 
-[Fassung vom 16. 9. 2009] .
-2 Die Eichmeisterinnen und Eichmeister werden für eine Amtsdauer von vier Jahren vom beco [Fassung
+Das beco regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
 
-vom 26. 2. 2003] gewählt.
-3 Das beco [Fassung vom 26. 2. 2003] regelt die Stellvertretung der Eichmeisterinnen und Eichmeister.
-
-II. Nachschau, Gebühren und Entschädigungen
+2 Nachschau, Gebühren und Entschädigungen
 Art. 6
 Nachschau
-Die Eichmeisterinnen und Eichmeister haben die Nachschau gemäss dem Bundesgesetz über das
-Messwesen regelmässig, mindestens aber alle vier Jahre vorzunehmen.
+1
+Die Eichmeisterinnen und Eichmeister haben die Nachschau gemäss dem
+Bundesgesetz über das Messwesen regelmässig, mindestens aber alle vier
+Jahre vorzunehmen.
 Art. 7
 Gebühren und Entschädigungen
-1 Für die amtliche Eichung und Stempelung der Messmittel bezieht die Eichmeisterin oder der Eichmeister
+1
+Für die amtliche Eichung und Stempelung der Messmittel bezieht die Eichmeisterin oder der Eichmeister von den Gebührenpflichtigen die in der eidgenössischen Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung 1)) festgesetzten Gebühren
+und Entschädigungen. *
 
-von den Gebührenpflichtigen die in der eidgenössischen Verordnung vom 23. November 2005 über die
-Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung [SR 941.298.1]) [Fassung vom 16. 9.
-2009] festgesetzten Gebühren und Entschädigungen.
-2 Der Aufwand für die Kontrolle der Füllmengen nach der eidgenössischen Verordnung vom 8. Juni 1998
+1)
 
-über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr
-(Deklarationsverordnung) [SR 941.281] wird der Eichmeisterin oder dem Eichmeister durch den Kanton
-abgegolten. Die Entschädigung richtet sich nach dem in der eidgenössischen Eichgebühren-Verordnung
-festgelegten Stundenansatz abzüglich zehn Prozent.
-3 ... [Aufgehoben am 16. 9. 2009]
+SR 941.298.1
 
-III. Strafverfolgung
+3
+
+941.11
+
+2
+
+Der Aufwand für die Kontrolle der Füllmengen nach der eidgenössischen Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von
+Waren in Handel und Verkehr (Deklarationsverordnung) 1) wird der Eichmeisterin
+oder dem Eichmeister durch den Kanton abgegolten. Die Entschädigung richtet
+sich nach dem in der eidgenössischen Eichgebühren-Verordnung festgelegten
+Stundenansatz abzüglich zehn Prozent.
+3
+
+…*
+
+3 Strafverfolgung
 Art. 8
-1 Die Strafverfolgung wegen Widerhandlungen gegen die Bestimmungen der eidgenössischen und
+1
+Die Strafverfolgung wegen Widerhandlungen gegen die Bestimmungen der
+eidgenössischen und kantonalen Mass- und Gewichtsordnung obliegt den ordentlichen Strafverfolgungsbehörden.
+2
 
-kantonalen Mass- und Gewichtsordnung obliegt den ordentlichen Strafverfolgungsbehörden.
-2 Die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal haben Widerhandlungen dem
+Die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal haben
+Widerhandlungen dem beco zu melden. Dieses reicht gegen Fehlbare bei der
+zuständigen Staatsanwaltschaft Strafanzeige ein. *
 
-beco [Fassung vom 26. 2. 2003] zu melden. Dieses reicht gegen Fehlbare bei der zuständigen
-Staatsanwaltschaft [Fassung vom 27. 10. 2010] Strafanzeige ein.
-IV. Rechtspflege
+4 Rechtspflege
 Art. 9
-1 Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des beco [Fassung vom 26. 2. 2003]
+1
+Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des beco
+kann innert 30 Tagen seit der Eröffnung bei der Volkswirtschaftsdirektion Beschwerde geführt werden. *
+2
 
-kann innert 30 Tagen seit der Eröffnung bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
-2 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes über die
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes
+über die Verwaltungsrechtspflege2).
 
-Verwaltungsrechtspflege [BSG 155.21].
-V. Schlussbestimmungen
+5 Schlussbestimmungen
 Art. 10
 Aufhebung eines Erlasses
-Die Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen (BSG 941.11) wird
-aufgehoben.
+1
+Die Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
+(BSG 941.11) wird aufgehoben.
 Art. 11
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
+1)
+2)
+
+SR 941.281
+BSG 155.21
+
+4
+
+941.11
+
+A1 Anhang 1: Eichamt BE+2 (zu Art. 3 Bst. b) *
+Art. A1-1 * Eichamt BE+2
+1
+Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf, Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Tägertschi, Toffen,
+Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+
+A2 Anhang 2: Eichamt BE+3 (zu Art. 3 Bst. c) *
+Art. A2-1 * Eichamt BE+3
+1
+Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
+Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen,
+Wohlen b. Bern, Zollikofen.
+
+A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
+Art. A3-1 * Eichamt BE+4
+1
+Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
+Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Niederösch, Oberösch, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf,
+Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+
 Bern, 16. August 2000
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 11. September 2000
-Anhang 1 [Eingefügt am 16. 9. 2009]
-zu Artikel 3 Buchstabe bEichamt BE+2
-1.
 
-.. [Aufgehoben am 1. 12.
-
-32.
-
-Mühlethurnen
-
-2010]
-
-2.
-
-Allmendingen
-
-33.
-
-Münsingen
-
-3.
-
-Arni (BE)
-
-34.
-
-Niederhünigen
-
-4.
-
-Belp
-
-35.
-
-Niedermuhlern
-
-5.
-
-... [Aufgehoben am 7. 11.
-
-36.
-
-Noflen
-
-2012]
-
-6.
-
-Biglen
-
-37.
-
-Oberdiessbach
-
-7.
-
-Bleiken b. Oberdiessbach
-
-38.
-
-Oberhünigen
-
-8.
-
-Bowil
-
-39.
-
-Oberthal
-
-9.
-
-Brenzikofen
-
-40.
-
-Oppligen
-
-10.
-
-Eggiwil
-
-41.
-
-Riggisberg
-
-11.
-
-Freimettigen
-
-42.
-
-Röthenbach im Emmental
-
-12.
-
-Gelterfingen
-
-43.
-
-Rubigen
-
-13.
-
-Gerzensee
-
-44.
-
-Rüderswil
-
-14.
-
-Grosshöchstetten
-
-45.
-
-Rüeggisberg
-
-15.
-
-Guggisberg
-
-46.
-
-Rümligen
-
-16.
-
-Häutligen
-
-47.
-
-Rüschegg
-
-17.
-
-Herbligen
-
-48.
-
-Schangnau
-
-18.
-
-Jaberg
-
-49.
-
-Schlosswil
-
-19.
-
-Kaufdorf
-
-49a.
-
-Schwarzenburg [Eingefügt
-am 1. 12. 2010]
-
-20.
-
-Kehrsatz
-
-50.
-
-Signau
-
-21.
-
-Kiesen
-
-51.
-
-Tägertschi
-
-22.
-
-Kirchdorf (BE)
-
-52.
-
-Toffen
-
-23.
-
-Kirchenthurnen
-
-53.
-
-... [Aufgehoben am 7. 11.
-2012]
-
-24.
-
-Konolfingen
-
-54.
-
-Trub
-
-25.
-
-Landiswil
-
-55.
-
-Trubschachen
-
-26.
-
-Langnau im Emmental
-
-56.
-
-... [Aufgehoben am 1. 12.
-2010]
-
-27.
-
-Lauperswil
-
-57.
-
-Wald (BE)
-
-28.
-
-Linden
-
-58.
-
-Walkringen
-
-29.
-
-Lohnstorf
-
-59.
-
-Wichtrach
-
-30.
-
-Mirchel
-
-60.
-
-Worb
-
-31.
-
-Mühledorf (BE)
-
-61.
-
-Zäziwil
-
-Anhang 2 [Eingefügt am 16. 9. 2009]
-zu Artikel 3 Buchstabe cEichamt BE+3
-1.
-
-Affoltern i. E.
-
-18.
-
-Lützelflüh
-
-2.
-
-Bern
-
-19.
-
-Meikirch
-
-3.
-
-Bolligen
-
-20.
-
-Mühleberg
-
-4.
-
-Bremgarten b. Bern
-
-21.
-
-Münchenwiler
-
-5.
-
-Clavaleyres
-
-22.
-
-Muri b. Bern
-
-6.
-
-Dürrenroth
-
-23.
-
-Neuenegg
-
-7.
-
-Ferenbalm
-
-24.
-
-Oberbalm
-
-8.
-
-Frauenkappelen
-
-25.
-
-Oberburg
-
-9.
-
-Golaten
-
-26.
-
-Ostermundigen
-
-10.
-
-Gurbrü
-
-27.
-
-Rüegsau
-
-11.
-
-Hasle b. Burgdorf
-
-28.
-
-Stettlen
-
-12.
-
-Ittigen
-
-29.
-
-Sumiswald
-
-13.
-
-Kirchlindach
-
-30.
-
-Trachselwald
-
-14.
-
-Köniz
-
-31.
-
-Vechigen
-
-15.
-
-Krauchthal
-
-32.
-
-Wileroltigen
-
-16.
-
-Kriechenwil
-
-33.
-
-Wohlen b. Bern
-
-17.
-
-Laupen
-
-34.
-
-Zollikofen
-
-Anhang 3 [Eingefügt am 16. 9. 2009]
-zu Artikel 3 Buchstabe dEichamt BE+4
-1.
-
-Aefligen
-
-24.
-
-Mattstetten
-
-2.
-
-Alchenstorf
-
-25.
-
-Moosseedorf
-
-3.
-
-Bäriswil
-
-26.
-
-Mötschwil
-
-4.
-
-Bätterkinden
-
-27.
-
-Mülchi
-
-5.
-
-Büren zum Hof
-
-28.
-
-Münchenbuchsee
-
-6.
-
-Burgdorf
-
-29.
-
-Münchringen
-
-7.
-
-Deisswil b. M´buchsee
-
-30.
-
-Niederösch
-
-8.
-
-Diemerswil
-
-31.
-
-Oberösch
-
-9.
-
-Ersigen
-
-32.
-
-Rüdtligen-Alchenflüh
-
-10.
-
-Etzelkofen
-
-33.
-
-Rumendingen
-
-11.
-
-Fraubrunnen
-
-34.
-
-Rüti b. Lyssach
-
-12.
-
-Grafenried
-
-35.
-
-Schalunen
-
-13.
-
-Heimiswil
-
-36.
-
-Scheunen
-
-14.
-
-Hellsau
-
-37.
-
-Urtenen-Schönbühl
-
-15.
-
-Hindelbank
-
-38.
-
-Utzenstorf
-
-16.
-
-Höchstetten
-
-39.
-
-Wiggiswil
-
-17.
-
-Iffwil
-
-40.
-
-Wiler b. Utzenstorf
-
-18.
-
-Jegenstorf
-
-41.
-
-Willadingen
-
-19.
-
-Kernenried
-
-42.
-
-Wynigen
-
-20.
-
-Kirchberg (BE)
-
-43.
-
-Zauggenried
-
-21.
-
-Koppigen
-
-44.
-
-Zielebach
-
-22.
-
-Limpach
-
-45.
-
-Zuzwil (BE)
-
-23.
-
-Lyssach
-
-Anhang 4
-16.8.2000 V
-BAG 00–65, in Kraft am 1. 1. 2001
-Änderungen
-26.2.2003 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
-2003
-16.9.2009 V
-BAG 09–106, in Kraft am 1. 1. 2010
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
-1.12.2010 V
-über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
-7.11.2012 V
-über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
+5
+
+941.11
+
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 11. September 2000.
+
+6
+
+941.11
+
+Änderungstabelle - nach Beschluss
+Beschluss
+16.08.2000
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+27.10.2010
+01.12.2010
+01.12.2010
+07.11.2012
+06.11.2013
+06.11.2013
+13.11.2013
+
+Inkrafttreten
+01.01.2001
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Ingress
+Art. 2
+Art. 3
+Art. 5 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 3
+Titel A1
+Art. A1-1
+Titel A2
+Art. A2-1
+Titel A3
+Art. A3-1
+Art. 8 Abs. 2
+Titel A1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+00-65
+03-31
+03-31
+03-31
+03-31
+03-31
+03-31
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+09-106
+10-108
+10-105
+10-105
+12-104
+13-98
+13-98
+13-101
+
+7
+
+941.11
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 2
+Art. 3
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 7 Abs. 1
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Titel A1
+Titel A1
+Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Titel A2
+Art. A2-1
+Titel A3
+Art. A3-1
+Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+
+Beschluss
+16.08.2000
+16.09.2009
+26.02.2003
+16.09.2009
+16.09.2009
+26.02.2003
+16.09.2009
+26.02.2003
+26.02.2003
+16.09.2009
+16.09.2009
+26.02.2003
+27.10.2010
+26.02.2003
+16.09.2009
+01.12.2010
+16.09.2009
+01.12.2010
+07.11.2012
+06.11.2013
+16.09.2009
+16.09.2009
+16.09.2009
+16.09.2009
+06.11.2013
+13.11.2013
+
+Inkrafttreten
+01.01.2001
+01.01.2010
+01.05.2003
+01.01.2010
+01.01.2010
+01.05.2003
+01.01.2010
+01.05.2003
+01.05.2003
+01.01.2010
+01.01.2010
+01.05.2003
+01.01.2011
+01.05.2003
+01.01.2010
+01.01.2011
+01.01.2010
+01.01.2011
+01.01.2013
+01.01.2014
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2014
+01.01.2014
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+00-65
+09-106
+03-31
+09-106
+09-106
+03-31
+09-106
+03-31
+03-31
+09-106
+09-106
+03-31
+10-108
+03-31
+09-106
+10-105
+09-106
+10-105
+12-104
+13-98
+09-106
+09-106
+09-106
+09-106
+13-98
+13-101
