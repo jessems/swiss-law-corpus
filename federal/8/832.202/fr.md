@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 1er janvier 2012)
+du 20 décembre 1982 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -73,7 +73,7 @@ Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv.
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 3 Les personnes appartenant à une communauté religieuse ne sont assurées à titre
 
@@ -136,11 +136,11 @@ Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151). Abrogé par le c
 l’annexe à l’O du 6 sept. 2006 sur le travail au noir, avec effet au 1er janv. 2008
 (RO 2007 373).
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 3
+
+832.202
 
 Personnes bénéficiant de privilèges en vertu du droit international
 
@@ -199,7 +199,7 @@ vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 ports de travail à un employeur ayant son domicile ou son siège en Suisse et possède
 à son égard un droit au salaire.21 Le rapport d’assurance est maintenu pendant deux
@@ -269,11 +269,11 @@ Nouvelle teneur selon l’art. 45 ch. 2 de l’O du 24 nov. 2004 sur les allocat
 de gain, en vigueur depuis le 1er juil. 2005 (RO 2005 1251).
 RS 834.1
 
-832.202
-
-O
+Assurances-accidents. O
 
 d.
+
+832.202
 
 les salaires sur lesquels aucune cotisation de l’AVS n’est perçue en raison de
 l’âge de l’assuré.
@@ -356,7 +356,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 832.202
 h.
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 les lésions du tympan.
 
@@ -423,11 +423,11 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 13
+
+832.202
 
 Travailleurs à temps partiel
 
@@ -497,7 +497,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 832.202
 Art. 18
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Soins à domicile
 
@@ -568,9 +568,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 3667).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 b.
 
@@ -637,7 +637,7 @@ vigueur depuis le 1er oct. 1996 (RO 1996 2685, 2001 1663).
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 2 …47
 3 Lorsque l’assuré n’exerce pas d’activité lucrative régulière ou lorsqu’il reçoit un
@@ -701,9 +701,9 @@ Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv.
 Nouvelle teneur selon l’appendice 3 ch. 7 de l’O du 11 sept. 1996 sur le service civil, en
 vigueur depuis le 1er oct. 1996 (RO 1996 2685, 2001 1663).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 2 Lorsque le droit à la rente naît plus de cinq ans après l’accident ou l’apparition de
 la maladie professionnelle, le salaire déterminant est celui que l’assuré aurait reçu,
@@ -763,7 +763,7 @@ vigueur depuis le 1er janv. 1998 (RO 1998 151, 2001 1664).
 832.202
 Art. 26
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Indemnité journalière et rentes de survivants
 
@@ -823,9 +823,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 4 Si, en raison de son âge, l’assuré ne reprend pas d’activité lucrative après l’acci-
 
@@ -889,7 +889,7 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueu
 832.202
 Art. 3161
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Calcul des rentes complémentaires en général
 
@@ -957,11 +957,11 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3456).
 
-832.202
-
-O
+Assurances-accidents. O
 
 b.
+
+832.202
 
 la rente de l’AVS ou de l’AI est augmentée ou réduite en raison d’une modification des bases de calcul;
 
@@ -1023,7 +1023,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 4 Il
 
@@ -1100,9 +1100,9 @@ des tiers.
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 5 Si l’impotence n’est que partiellement imputable à un accident, l’assureur peut
 
@@ -1167,7 +1167,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996, en vigueur depuis le 1e
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 3 Pour le calcul des rentes complémentaires d’orphelins de père et de mère, la som-
 
@@ -1224,9 +1224,9 @@ l’ayant droit et s’il est patent que ses intérêts sont sauvegardés à lon
 Nouvelle teneur selon le ch. I de l’O du 24 juin 1992, en vigueur depuis le 1er janv. 1992
 (RO 1992 1290).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 2 La valeur de rachat est calculée sur la base des normes comptables prescrites à
 
@@ -1297,7 +1297,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 832.202
 c.
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 participation à des désordres.
 
@@ -1349,9 +1349,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 (RO 1998 151).
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 Chapitre 478 Fixation et allocation des prestations
 Section 1
@@ -1428,7 +1428,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 832.202
 Art. 55
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Collaboration de l’assuré ou de ses survivants
 
@@ -1486,9 +1486,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 2 L’autopsie ne peut être pratiquée si les proches parents s’y opposent ou si elle est
 contraire à une volonté qu’avait exprimée le défunt. Sont réputés proches parents,
@@ -1554,7 +1554,7 @@ Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Art. 6590
 
@@ -1603,11 +1603,11 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 (RO 2002 3914).
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 6993
+
+832.202
 
 Chiropraticiens, personnel paramédical et laboratoires
 
@@ -1682,7 +1682,7 @@ Abrogé par le ch. I de l’O du 15 déc. 1997, avec effet au 1er janv. 1998 (RO
 832.202
 Art. 71
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Coordination des tarifs
 
@@ -1746,9 +1746,9 @@ Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv.
 RS 172.041.0
 RS 235.11
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 Section 2
 
@@ -1827,7 +1827,7 @@ ch. 3 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 201
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 l’entretien de routes, chemins et ouvrages forestiers, les travaux d’irrigation ou d’assèchement, ainsi que la surveillance des forêts.
 Art. 76
@@ -1908,9 +1908,9 @@ a.
 
 les entreprises de transports par terre, par eau ou par air;
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 b.
 
@@ -1986,7 +1986,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 832.202
 Art. 82
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Distribution d’électricité, de gaz ou d’eau, enlèvement des ordures
 et épuration des eaux
@@ -2030,29 +2030,32 @@ Entreprises de travail temporaire
 Les entreprises de travail temporaire au sens de l’art. 66, al. 1, let. o, de la loi, comprennent leur propre personnel ainsi que celui dont elles louent les services à autrui.
 Art. 86110
 
-Entreprises et établissements de la Confédération
+Administration fédérale, entreprises et établissements
+de la Confédération
 
-Sont également visés par l’art. 66, al. 1, let. p, de la loi, les tribunaux fédéraux et les
-institutions affiliées à la Caisse fédérale d’assurance.
+Sont également visés par l’art. 66, al. 1, let. p, LAA les membres du Conseil fédéral,
+le chancelier de la Confédération, les tribunaux fédéraux et les institutions affiliées à
+la Caisse fédérale d’assurance.
+
+109
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 151).
+110 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 29 nov. 2013 sur l’organisation du CF,
+en vigueur depuis le 1er janv. 2014 (RO 2013 4561).
+
+30
+
+Assurances-accidents. O
+
 Art. 87
+
+832.202
 
 Services des administrations publiques
 
 Sont également réputées administrations publiques au sens de l’art. 66, al. 1, let. q,
 de la loi, les administrations des districts et cercles.
-109
-
-Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1998 151).
-110 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1998 151).
-
-30
-
-832.202
-
-O
-
 Art. 88
 
 Entreprises auxiliaires, accessoires et mixtes
@@ -2108,11 +2111,6 @@ et réglementaires qui concernent l’assurance-accidents, avec indication des
 modifications projetées en vue de la gestion de l’assurance conformément à
 la loi ainsi qu’un original de l’accord réglant leur collaboration avec un autre
 assureur au sens de l’art. 70, al. 2, de la loi.
-3 L’OFSP examine si les conditions fixées sont remplies et si le requérant est en
-
-mesure de gérer l’assurance conformément à la loi. Il notifie au requérant, par une
-décision, l’inscription au registre ou le rejet de la demande.
-
 111
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
@@ -2123,8 +2121,12 @@ en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
+3 L’OFSP examine si les conditions fixées sont remplies et si le requérant est en
+
+mesure de gérer l’assurance conformément à la loi. Il notifie au requérant, par une
+décision, l’inscription au registre ou le rejet de la demande.
 4 L’OFSP publie la liste des assureurs inscrits au registre.113 Celle-ci mentionne
 
 également les assureurs avec lesquels les caisses-maladie ont passé un accord réglant
@@ -2179,16 +2181,14 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette mod. dans tout le texte.
 115 RS 172.021
-116 Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3914).
 
 32
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 95
+
+832.202
 
 Attribution à un assureur
 
@@ -2237,13 +2237,15 @@ sont assurés par la CNA.
 4 Les administrations publiques exercent leur droit d’option en présentant à l’assu-
 
 reur choisi une proposition écrite d’assurance indiquant les unités à affilier.
-
+116
 117
 118
 119
 120
 121
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3914).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3914).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le
@@ -2260,7 +2262,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 832.202
 Art. 99
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Allocation des prestations en cas de pluralité d’employeurs
 
@@ -2315,11 +2317,11 @@ obligation d’allouer des prestations.
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 102
+
+832.202
 
 Allocation des prestations en cas de maladie professionnelle
 
@@ -2387,7 +2389,7 @@ au 1er janv. 1996 (RO 1995 3867).
 832.202
 Art. 105
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Statistiques uniformes
 
@@ -2461,11 +2463,11 @@ RS 431.012.1
 Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1740).
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 107
+
+832.202
 
 Surveillance de l’exécution de l’obligation d’assurance
 
@@ -2537,7 +2539,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 1, let. a, de la loi, cette compétence appartient à l’Autorité fédérale de surveillance
 des marchés financiers.
@@ -2601,9 +2603,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 
 38
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 3 Les changements apportés au tarif des primes ainsi que les modifications opérées
 
@@ -2666,7 +2668,7 @@ ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 15
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 d.138 aucune prime n’est prélevée sur les indemnités journalières de l’AI, les
 indemnités journalières de l’assurance militaire et les allocations au titre de
@@ -2733,9 +2735,9 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997, en vigueu
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 2 Le délai de paiement des primes est d’un mois à compter de l’échéance. A l’expira-
 
@@ -2802,7 +2804,7 @@ RS 831.101
 832.202
 Art. 119151
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Prime minimale
 
@@ -2866,9 +2868,9 @@ Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 a.
 
@@ -2948,7 +2950,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 2 Tant qu’il est tenu de verser les prestations pour l’aggravation actuelle de l’atteinte
 
@@ -3005,9 +3007,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3914).
 
-832.202
+Assurances-accidents. O
 
-O
+832.202
 
 Art. 129166
 
@@ -3067,7 +3069,7 @@ procédure des commissions fédérales de recours et d’arbitrage, avec effet a
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 3 L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé
 
@@ -3137,11 +3139,11 @@ Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv.
 
 46
 
-832.202
-
-O
+Assurances-accidents. O
 
 Art. 138
+
+832.202
 
 Base de calcul des primes et des prestations en espèces
 
@@ -3219,12 +3221,21 @@ contre les accidents.
 
 Chapitre 2
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Modifications d’ordonnances
 
 Art. 142179
-Art. 143 et 144180
+Art. 143
+
+Règlement sur l’assurance-vieillesse et survivants
+
+...180
+Art. 144
+
+Règlement sur l’assurance-invalidité
+
+...181
 
 Chapitre 3
 
@@ -3234,7 +3245,7 @@ Art. 145
 
 Prestations pour maladies professionnelles
 
-Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973181 sur les
+Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973182 sur les
 maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
 Art. 146
 
@@ -3257,24 +3268,25 @@ ques couverts par l’assurance-accidents obligatoire sont caducs dès l’entr�
 vigueur de la loi s’ils ont été dénoncés par écrit pour cette date ou s’ils le sont dans
 les six mois qui suivent. Les primes payées d’avance seront remboursées. Les assureurs doivent attirer de manière appropriée l’attention des assurés sur leur droit de
 résiliation.
-3 S’agissant des contrats d’assurance multirisques couvrant entre autres le risque
-
-d’accidents, il est possible d’en dénoncer, suivant le deuxième alinéa, la clause concernant les accidents, sauf s’il s’agit d’assurances sur la vie.
 
 179
 
 Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie, avec effet
 au 1er janv. 1996 (RO 1995 3867).
-180 Les mod. peuvent être consultées au RO 1983 38.
-181 [RO 1974 47]
+180 La mod. peut être consultée au RO 1983 38.
+181 La mod. peut être consultée au RO 1983 38.
+182 [RO 1974 47]
 
 48
 
+Assurances-accidents. O
+
 832.202
 
-O
+3 S’agissant des contrats d’assurance multirisques couvrant entre autres le risque
 
-Art. 147a182
+d’accidents, il est possible d’en dénoncer, suivant le deuxième alinéa, la clause concernant les accidents, sauf s’il s’agit d’assurances sur la vie.
+Art. 147a183
 
 Disposition transitoire relative à la modification
 du 15 décembre 1997
@@ -3289,31 +3301,31 @@ Entrée en vigueur
 Art. 148
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Dispositions transitoires de la modification du 9 décembre 1996183
+Dispositions transitoires de la modification du 9 décembre 1996184
 1 Les rentes complémentaires visées aux art. 20, al. 2, et 31, al. 4, de la loi qui ont
 
 été fixées avant l’entrée en vigueur de la présente modification sont régies par
 l’ancien droit.
 2 Si les rentes en cours de l’AVS et de l’AI sont remplacées, conformément aux dis-
 
-positions transitoires de la 10e révision de l’AVS184, par des rentes de vieillesse ou
+positions transitoires de la 10e révision de l’AVS185, par des rentes de vieillesse ou
 d’invalidité du nouveau droit, il n’est pas procédé à un nouveau calcul des rentes
 complémentaires.
 
-182
+183
 
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1998 151).
-183 RO 1996 3456
-184 RS 831.10
+184 RO 1996 3456
+185 RS 831.10
 
 49
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
-Annexe 1185
+Annexe 1186
 (art. 14 et 77, let. b)
 
 Maladies professionnelles
@@ -3363,7 +3375,7 @@ Béryllium (glucinium), ses composés et
 alliages
 Bitumes
 Bois, poussières
-185
+186
 
 50
 
@@ -3413,7 +3425,7 @@ Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 
 
 832.202
 
-O
+Assurances-accidents. O
 
 Hydrogène sulfuré
 Hydroxylamine
@@ -3526,7 +3538,7 @@ trypanosomiase
 
 52
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
 Travaux
 
@@ -3561,9 +3573,9 @@ tropicales et subtropicales
 
 832.202
 
-O
+Assurances-accidents. O
 
-Annexe 2186
+Annexe 2187
 (art. 25, al. 1)
 
 Calcul de l’indemnité journalière
@@ -3647,7 +3659,7 @@ Indemnité journalière:
 Nombre de jours indemnisés: 22
 Total: 22  111.– =
 
-186
+187
 
 Fr.
 
@@ -3661,9 +3673,9 @@ Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 
 
 832.202
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
 
-Annexe 3187
+Annexe 3188
 (art. 36, al. 2)
 
 Evaluation des indemnités pour atteinte à l’intégrité
@@ -3705,7 +3717,7 @@ Perte de l’ouïe d’un côté
 Surdité totale
 Luxation récidivante de l’épaule
 
-187
+188
 
 54
 
@@ -3761,7 +3773,7 @@ le ch. II de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 
 
 832.202
 
-O
+Assurances-accidents. O
 
 %
 
@@ -3806,4 +3818,4 @@ moteur ou psychoorganique
 
 56
 
-Assurance en cas de maladie et d’accidents
+Assurance en cas de maladie et d'accidents
