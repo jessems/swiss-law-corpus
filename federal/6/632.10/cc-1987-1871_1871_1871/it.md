@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 1° gennaio 2013)
+del 9 ottobre 1986 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -215,11 +215,12 @@ relativi ai quantitativi importati e ai prezzi dei prodotti agricoli indispensab
 fissare le aliquote di dazio.
 3 Se le condizioni di mercato richiedono adeguamenti frequenti, il Consiglio federale
 
-può delegare questa competenza al Dipartimento federale dell’economia, della
-formazione e della ricerca (DEFR)16.17
+può delegare la competenza di cui al capoverso 1 al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) o all’Ufficio federale dell’agricoltura. Può delegare tale competenza all’Ufficio federale dell’agricoltura soltanto se
+a quest’ultimo accorda un margine di manovra limitato per determinare le aliquote di
+dazio.16
 4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli artico-
 
-li 20–22 della legge del 20 aprile 199818 sull’agricoltura sono disciplinati i seguenti
+li 20–22 della legge del 20 aprile 199817 sull’agricoltura sono disciplinati i seguenti
 principi e competenze:
 
 13
@@ -227,10 +228,8 @@ principi e competenze:
 
 15
 16
-
 17
 18
-19
 
 4
 
@@ -246,7 +245,7 @@ elencati nell’allegato 2;
 c.
 
 la determinazione, la modifica e la ripartizione di contingenti doganali per
-prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.19
+prodotti agricoli conformemente all’articolo 4 capoverso 3 lettera c.18
 
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236;
 FF 1997 II 1).
@@ -255,11 +254,8 @@ estratto può essere studiato o richiesto presso l’Amministrazione federale de
 Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
 Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826;
 FF 1994 IV 923).
-Nuova espr. giusta il n. I 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. 3 dell’all. della LF del 29 apr. 1998 sull’agricoltura, in vigore dal
-1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3463 3863; FF 2012 1757).
 RS 910.1
 Nuovo testo giusta il n. 3 dell’all. della LF del 29 apr. 1998 sull’agricoltura, in vigore dal
 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
@@ -276,7 +272,9 @@ Clausole di salvaguardia
 
 al settore agricolo, il Consiglio federale può aumentare temporaneamente le aliquote
 della tariffa generale concernenti i prodotti agricoli.
-2 In casi urgenti, la decisione è presa dal DEFR.
+2 In casi urgenti, la decisione è presa dal Dipartimento federale dell’economia, della
+
+formazione e della ricerca (DEFR)19.
 3 Il DEFR può istituire una commissione consultiva incaricata di applicare le clauso-
 
 le di salvaguardia in materia di prezzi e quantitativi.
@@ -305,9 +303,17 @@ a.
 
 applica accordi a titolo provvisorio (art. 4 cpv. 1);
 
-b.25
+b.25 sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
 
-sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
+19
+
+20
+21
+22
+23
+24
+
+25
 
 c.
 
@@ -318,19 +324,9 @@ d.
 sono stabiliti nuovi quantitativi di contingenti doganali o nuove ripartizioni
 temporali.
 
-2 L’Assemblea federale approva gli accordi e decide in merito al mantenimento, al
-
-completamento o alla modificazione dei provvedimenti, sempre che non siano già
-stati abrogati.
-
-20
-21
-22
-23
-24
-
-25
-
+Nuova espr. giusta il n. I 16 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
+presente testo.
 Originaria Sez. 4.
 Originario art. 8.
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
@@ -348,6 +344,11 @@ Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 199
 632.10
 
 Tariffe doganali
+
+2 L’Assemblea federale approva gli accordi e decide in merito al mantenimento, al
+
+completamento o alla modificazione dei provvedimenti, sempre che non siano già
+stati abrogati.
 
 Sezione 8:26 Disposizioni finali
 Art. 14
@@ -387,6 +388,7 @@ Data dell’entrata in vigore: 1° gennaio 198828
 Disposizione finale29
 Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione
 della legge sui cereali.
+
 26
 27
 28
