@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/108373/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/108385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -2539,7 +2539,7 @@ facultative. Dans son arrêté, elle prend position au sujet des oppositions non
 
 régionaux et vide les oppositions encore pendantes. Les articles 61 s. LC sont applicables par analogie.
 Art. 122
-4.4 Modification mineure de plans d’affectation [Teneur du 24. 10. 2007]
+4.4 Modification mineure de plans d'affectation [Teneur du 24. 10. 2007]
 1 Le conseil communal peut décider la modification mineure de plans et prescriptions sans examen
 
 préalable et sans dépôt public.
@@ -2552,17 +2552,22 @@ l'organisation du territoire, le nombre d'exemplaires étant fixé d'entente ave
 approuve et qu'il statue sur les oppositions non vidées. [Teneur du 26. 10. 1994]
 4 Les dispositions précédentes sont applicables par analogie à la modification mineure de plans de
 
-quartier cantonaux. L’article 102 de la loi sur les constructions [RSB 721.0] règle les questions de
+quartier cantonaux. L'article 102 de la loi sur les constructions [RSB 721.0] règle les questions de
 compétence et de voies de recours. [Teneur du 25. 5. 2005]
-5 L’assemblée régionale arrête souverainement les modifications mineures de plans de quartier
+5 L'assemblée régionale arrête souverainement les modifications mineures de plans de quartier
 
 régionaux. Au surplus, les alinéas 1 à 4 sont applicables par analogie. [Teneur du 24. 10. 2007]
-6 S'il est douteux qu'une modification projetée puisse être considérée comme mineure, la procédure
+6 La réunion de plusieurs plans d'affectation en vigueur et leurs modifications dans un nouveau plan
+
+d'affectation peut être entreprise selon la procédure applicable pour la modification mineure de plans
+d'affectation. [Teneur du 18. 9. 2013]
+7 S'il est douteux qu'une modification projetée puisse être considérée comme mineure, la procédure
 
 d'opposition au sens de l'article 60 de la loi sur les constructions [RSB 721.0] doit être menée, avec
 mention de la volonté de procéder à la modification selon la procédure applicable pour la modification
-mineure de plans d'affectation. [Ancien alinéa 5]
+mineure de plans d'affectation. [Ancien alinéa 6]
 Art. 122a [Teneur du 10. 6. 1998]
+
 5. Renonciation à un plan de quartier après un concours de projets (art. 93,1er al., lit. b LC)
 1 Le Conseil-exécutif fixe par voie d’arrêté des règles de procédure garantissant la haute qualité du
 
@@ -2649,7 +2654,6 @@ pas de changement du plan ou des prescriptions et qui ont une incidence uniqueme
 demande de permis de construire et les plans du projet.
 
 Art. 122c [Introduit le 26. 10. 1994]
-
 7. Programme d’équipement (art. 108, al. 3 LC): procédure [Teneur du 29. 10. 2008]
 1 Le programme communal d'équipement au sens de l'article 108, 3e alinéa de la loi sur les constructions
 
@@ -2722,8 +2726,8 @@ Appendice
 BL 1985/112; en vigueur dès le 1. 1. 1986
 Modifications
 11.2.1987 O
-BL 1987/83; en vigueur dès le 16. 4. 1987
 
+BL 1987/83; en vigueur dès le 16. 4. 1987
 2.12.1992 O
 BL 1992/461; en vigueur dès le 31. 12. 1992
 24.3.1993 O
@@ -2827,3 +2831,6 @@ ROB 11–55 (art. 35); O sur les notions et les méthodes de mesure dans le doma
 (ONMC); en vigueur dès le 1. 8. 2011
 7.12.2011 O
 ROB 12–6; en vigueur dès le 1. 3. 2012
+18.9.2013 Oi
+ROB 13–80 (art. 9); O portant introduction de l'ordonnance fédérale sur le cadastre des restrictions de
+droit public à la propriété foncière (OiOCRDP); en vigueur dès le 1. 1. 2014
