@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/712/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/1013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Brandschutz und die Feuerwehr
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.07.2011)
+Vom 07.05.1995 (Stand 01.01.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -23,21 +23,21 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Dieses Gesetz bezweckt, Menschen, Tiere und Sachen sowie die Umwelt vor Feuer-, Elementar- und andern Schadenereignissen zu schützen.
+<sup>1</sup> Dieses Gesetz bezweckt, Menschen, Tiere, Sachen und Umwelt vor Feuer-, Elementar- und anderen Schadenereignissen zu schützen sowie das Feuerwehrwesen zu regeln. \*
 
 ###### Art. 2 Funktionsbezeichnung
 
 <sup>1</sup> Die in diesem Gesetz genannten Funktionen (Eigentümer, Vertreter, Verursacher, Kaminfeger, Feuerwehrinspektor, Feuerwehrinstruktor, Einsatzleiter usw.) beziehen sich stets auf beide Geschlechter.
 
-###### Art. 3 \* Fachstelle für Brandschutz und Feuerwehr
+###### Art. 3 \* Übertragung der Aufgaben des Kantons an die Kantonale Sachversicherung (Glarnersach) \*
 
-<sup>1</sup> Der Kanton führt eine Fachstelle für Brandschutz und Feuerwehr, die mit dem Vollzug der Massnahmen gemäss diesem Gesetz betraut ist.
+<sup>1</sup> Für die Erfüllung der Aufgaben des Kantons gemäss diesem Gesetz ist die Glarnersach zuständig. \*
 
-<sup>2</sup> Die Fachstelle Brandschutz und Feuerwehr wird von der Kantonalen Sachversicherung geführt. \*
+<sup>2</sup> … \*
 
 ###### Art. 4 Grundsatz
 
-<sup>1</sup> Die Fachstelle sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist.
+<sup>1</sup> Die Glarnersach sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist. \*
 
 <sup>2</sup> Sie sorgt für die entsprechende Ausbildung der zuständigen Organe.
 
@@ -57,42 +57,34 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ## 2.1. Schutzmassnahmen
 
-###### Art. 8 Grundsatz
+###### Art. 8 Brandschutzvorschriften \*
 
-<sup>1</sup> Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuerschäden bestmöglich verhütet werden. Die Sicherheit von Mensch und Tier ist in erster Linie zu gewährleisten.
+<sup>1</sup> Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuer-, Elementar- und andere Schadenereignisse verhütet werden, wobei die Sicherheit von Mensch und Tier in erster Linie zu gewährleisten ist. \*
 
-###### Art. 9 Aufgaben der Fachstelle
+<sup>2</sup> Es gelten die Vorschriften, die durch das Interkantonale Organ zum Abbau technischer Handelshemmnisse für verbindlich erklärt worden sind. \*
 
-<sup>1</sup> Im Rahmen der Schadenverhütung nimmt die Fachstelle insbesondere folgende Aufgaben wahr:
+<sup>3</sup> Der Regierungsrat kann weitere allgemein anerkannte technische Richtlinien auf dem Gebiet der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen für verbindlich erklären und zusätzliche Regelungen erlassen. \*
+
+###### Art. 9 Zuständigkeit der Glarnersach \*
+
+<sup>1</sup> Im Rahmen der Schadenverhütung nimmt die Glarnersach insbesondere folgende Aufgaben wahr: \*
 
 - a. Festlegung brandschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren unter Berücksichtigung der wirtschaftlichen Verhältnismässigkeit;
 - b. Brandschutzkontrollen von Gebäuden, Anlagen und Einrichtungen;
 - c. Ausbildung der Vollzugsorgane;
-- d. Beratung von Bauherrschaft und Baufachleuten in brandschutztechnischen Belangen;
+- d. \* Beratung von Bauherrschaft und Baufachleuten in Belangen der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen sowie die Erteilung von Empfehlungen;
 - e. Information der Öffentlichkeit über die Schadenverhütung.
+- f. \* Erteilung der Zulassung für die Kaminfeger und deren Beaufsichtigung.
 
-###### Art. 10 Schutzmassnahmen
+<sup>2</sup> Besteht bei Trockenheit oder Wasserknappheit bzw. bei Veranstaltungen die Möglichkeit erhöhter Brandgefahr, ordnet die Glarnersach die erforderlichen Massnahmen an; sie kann Verbote aussprechen. \*
 
-<sup>1</sup> Die Schutzmassnahmen umfassen bauliche, technische, betriebliche und organisatorische Massnahmen.
-
-<sup>2</sup> Für Art und Umfang der zu treffenden Schutzmassnahmen sind insbesondere massgebend:
-
-- a. Zweckbestimmung und Bauart des Gebäudes, seine Lage und Zugänglichkeit für die Schadenbekämpfung;
-- b. Grösse, Grundfläche, Höhe und Unterteilung des Gebäudes;
-- c. Personenbelegung;
-- d. Brandbelastung, Brennbarkeit und Giftigkeit (Toxizität) der Materialien, Verqualmungs- und Korrosionsgefahr;
-- e. Aktivierungsgefahr (Zündquellen);
-- f. Feuerbekämpfungsmöglichkeiten.
-
-###### Art. 11 Technische Richtlinien
-
-<sup>1</sup> Der Regierungsrat kann allgemein anerkannte technische Richtlinien auf dem Gebiet der Schadenverhütung verbindlich erklären.
+###### Art. 10–11 \* …
 
 ## 2.2. Brandschutzkontrollen
 
 ###### Art. 12 Grundsatz
 
-<sup>1</sup> Zur Gewährleistung der Feuersicherheit werden bei neuen und bestehenden Bauten Kontrollen durchgeführt.
+<sup>1</sup> Zur Gewährleistung der Feuersicherheit werden bei neuen und bestehenden Gebäuden, Anlagen und Einrichtungen Kontrollen durchgeführt. \*
 
 ###### Art. 13 Kontrollen
 
@@ -102,7 +94,7 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 14 Durchführung
 
-<sup>1</sup> Die Fachstelle ist für die Brandschutzkontrolle zuständig.
+<sup>1</sup> Die Glarnersach ist für die Brandschutzkontrolle zuständig. \*
 
 <sup>2</sup> Für die Durchführung bestimmter Aufgaben kann sie geeignete Fachkräfte beiziehen.
 
@@ -116,52 +108,53 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 <sup>3</sup> Ist die Gefahr besonders gross, sind die erforderlichen Massnahmen sofort zu treffen.
 
-<sup>4</sup> Bei nicht fristgerecht behobenen Mängeln trifft die Fachstelle zulasten des Eigentümers die notwendigen Massnahmen.
+<sup>4</sup> Bei nicht fristgerecht behobenen Mängeln trifft die Glarnersach zulasten des Eigentümers die notwendigen Massnahmen. \*
 
 ## 2.3. Kaminfegerdienst
 
-###### Art. 16 \* Zulassung
+###### Art. 16 \* Grundsatz \*
 
-<sup>1</sup> Das zuständige Departement erteilt die Zulassung für Kaminfeger. \*
+<sup>1</sup> Die Eigentümer von wärmetechnischen Anlagen sorgen periodisch für deren fachgerechte und vorschriftsgemässe Kontrolle und Reinigung. Sie haben festgestellte Brandschutzmängel beheben zu lassen. \*
 
-<sup>2</sup> Für die Erteilung einer Zulassung muss ein Kaminfeger folgende Bedingungen erfüllen:
+<sup>2</sup> Der Regierungsrat erlässt die für die Kontrolle und Reinigung erforderlichen Regelungen, insbesondere legt er die Kontroll- und Reinigungsintervalle fest. \*
 
-- a. bestandene höhere Fachprüfung (Kaminfegermeister) gemäss Bundesgesetz über die Berufsbildung, gleichwertige ausländische Fachprüfung, in Ausnahmefällen erfolgreich abgeschlossene Kaminfegerlehre und mindestens fünfjährige Berufserfahrung;
-- b. Kenntnisse der Brandschutzvorschriften.
+<sup>3</sup> … \*
 
-<sup>3</sup> Das zuständige Departement kann in Fällen von schweren Pflichtverletzungen oder schweren fachlichen Mängeln die Zulassung entziehen. \*
+###### Art. 17 \* Zulassung \*
 
-###### Art. 17 \* Gemeindekaminfeger
+<sup>1</sup> Die Ausübung der Kaminfegertätigkeit bedarf der Zulassung (Bewilligung) durch die Glarnersach; diese führt eine öffentliche Liste über die zugelassenen Kaminfeger. \*
 
-<sup>1</sup> Jede Gemeinde wählt einen zugelassenen Kaminfeger, welcher die ihm übertragenen Aufgaben gemäss Artikel 18 besorgt.
+<sup>2</sup> Für die Erteilung sind folgende Bedingungen zu erfüllen: \*
 
-<sup>2</sup> Der Gemeindekaminfeger wird jeweils für vier Jahre gewählt.
+- a. \* höhere Fachprüfung;
+- b. \* ausreichende Berufshaftpflichtversicherung;
+- c. \* Kenntnisse der Brandschutzvorschriften;
+- d. \* Gegenrecht des betreffenden Kantons bei ausserkantonalen Gesuchstellenden.
 
-<sup>3</sup> Sollen die notwendigen Kaminfegerarbeiten durch einen anderen zugelassenen Kaminfeger ausgeführt werden, so zeigt dies der Kunde dem Gemeindekaminfeger und der zuständigen Gemeindebehörde schriftlich und begründet an.
+<sup>3</sup> Die Zulassung kann mit Auflagen verbunden werden, insbesondere mit der Pflicht, die Kontroll- und Reinigungsarbeiten im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten auszuführen. \*
 
-<sup>4</sup> Den Gemeinden obliegt die Aufsicht über die in ihrer Gemeinde tätigen Kaminfeger.
+<sup>4</sup> Der Regierungsrat legt die für die Zulassungserteilung erforderlichen Voraussetzungen im Einzelnen fest und regelt die Anerkennung von ausserkantonalen Fähigkeitsausweisen bzw. Berufszulassungen. Er kann Richttarife für die Kaminfegertätigkeit festlegen. \*
 
-###### Art. 18 Aufgaben
+###### Art. 18 Dokumentations-, Melde- und Mitwirkungspflichten \*
 
-<sup>1</sup> Der Kaminfeger hat die Feuerungs- und Rauchabzugsanlagen, Abgasleitungen, Rauchkammern und dergleichen periodisch zu kontrollieren, wenn nötig zu reinigen und die Einhaltung der Brandschutzvorschriften zu kontrollieren. \*
+<sup>1</sup> Die Kaminfeger haben zuhanden der Glarnersach die von ihnen durchgeführten Kontroll- und Reinigungstätigkeiten zu dokumentieren. \*
 
-<sup>2</sup> Bei Kaminbränden muss ein Kaminfeger zur Unterstützung der Feuerwehr beigezogen werden. Dieser Einsatz kann dem Gebäudeeigentümer nach Tarif verrechnet werden. \*
+<sup>2</sup> Festgestellte Brandschutzmängel melden die Kaminfeger unverzüglich schriftlich der Glarnersach und den Eigentümern. Die Behebung der Mängel erfolgt gemäss Artikel 15. \*
 
-<sup>3</sup> Die erfolgten Reinigungen sowie Einsätze bei Kaminbränden sind zuhanden der Brandschutzkontrolle zu dokumentieren.
+<sup>3</sup> Die Glarnersach prüft periodisch, ob die vorschriftsgemässe Kontrolle der wärmetechnischen Anlagen erfolgt ist. \*
 
-<sup>4</sup> Der Regierungsrat erlässt die näheren Vorschriften über den Kaminfegerdienst[^1].
+<sup>4</sup> Die Eigentümer bzw. Nutzer von wärmetechnischen Anlagen haben für die Kontrolle Zutritt zu gewähren. \*
 
-###### Art. 19 Mängel
+###### Art. 19 Entzug der Zulassung \*
 
-<sup>1</sup> Der Kaminfeger meldet Mängel, welche eine unmittelbare Gefahr für Personen und Sachwerte darstellen, unverzüglich schriftlich dem Eigentümer und der Fachstelle. \*
+<sup>1</sup> Die Zulassung für die Ausübung der Kaminfegertätigkeit kann entzogen werden, wenn deren Inhaber \*
 
-<sup>2</sup> Die Behebung der Mängel erfolgt gemäss Artikel 15.
+- a. \* gegen Berufspflichten verstösst oder brandschutzrechtliche Bestimmungen verletzt;
+- b. \* die berufliche Stellung missbräuchlich ausnützt oder Handlungen vornimmt, die mit dem Kaminfegerdienst unvereinbar sind.
 
-###### Art. 20 \* Rechnungsstellung; Tarif
+<sup>2</sup> … \*
 
-<sup>1</sup> Der Kaminfeger stellt dem Gebäudeeigentümer für die Dienstleistungen gemäss Artikel 18 Rechnung in Form einer Verfügung. Die rechtskräftigen Rechnungen stellen vollstreckbare Entscheide im Sinne von Artikel 129 des Verwaltungsrechtspflegegesetzes[^2] dar.
-
-<sup>2</sup> Der Regierungsrat bestimmt den Höchsttarif für die Verrechnung der Kaminfegerarbeiten.
+###### Art. 20 \* …
 
 # 3. Schadenbekämpfung
 
@@ -195,7 +188,7 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 23 \* Betriebsfeuerwehr
 
-<sup>1</sup> Die Fachstelle kann öffentlichen und privaten Betrieben gestatten oder sie bei erheblicher Brandgefahr auch verpflichten, auf eigene Kosten eine Feuerwehr zu unterhalten.
+<sup>1</sup> Die Glarnersach kann öffentlichen und privaten Betrieben gestatten oder sie bei erheblicher Brandgefahr auch verpflichten, auf eigene Kosten eine Feuerwehr zu unterhalten. \*
 
 <sup>2</sup> Die Organisation und die Pflichten der Betriebsfeuerwehr sind in einem Reglement festzuhalten.
 
@@ -203,9 +196,9 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 <sup>4</sup> Mitglieder einer Betriebsfeuerwehr sind feuerwehrpflichtig.
 
-###### Art. 24 \* Kantonales Feuerwehrreglement
+###### Art. 24 \* Betrieb und Organisation \*
 
-<sup>1</sup> Der Regierungsrat erlässt in Zusammenarbeit mit den Gemeinden ein Kantonales Feuerwehrreglement[^3]. Dieses regelt insbesondere:
+<sup>1</sup> Der Regierungsrat erlässt in Zusammenarbeit mit den Gemeinden nähere Vorschriften über den Betrieb und die Organisation der Feuerwehren, insbesondere regelt er \*
 
 - a. das Stützpunktkonzept;
 - b. die Sicherheitsstandards;
@@ -227,17 +220,21 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 27 \* Feuerwehrpflicht
 
-<sup>1</sup> Die Feuerwehrpflicht besteht für Frauen und Männer am Wohnsitz. Sie beginnt am 1. Januar des Jahres, in welchem das 20. Altersjahr vollendet wird und dauert bis zum 31. Dezember des Jahres, in welchem das 50. Altersjahr vollendet wird.
+<sup>1</sup> Die Feuerwehrpflicht besteht für Frauen und Männer am Wohnsitz. Sie beginnt am 1. Januar des Jahres, in welchem das 18. Altersjahr vollendet wird und dauert bis zum 31. Dezember des Jahres, in welchem das 50. Altersjahr vollendet wird. \*
 
-<sup>2</sup> Der Landrat regelt die Befreiung von der Feuerwehrpflicht.
+<sup>2</sup> Von der Feuerwehrpflicht im Sinne von Absatz 1 sind befreit: \*
+
+- a. \* Personen, die mit jemandem in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft leben, der Feuerwehr- oder Samariterdienst in einer Feuerwehr leistet;
+- b. \* Alleinerziehende mit Kindern bis zum erfüllten 14. Altersjahr.
+
+<sup>3</sup> Das Feuerwehrinspektorat befreit in begründeten Ausnahmefällen von der Feuerwehrpflicht im Sinne von Absatz 1 sodann weitere Personen, insbesondere solche: \*
+
+- a. die bei Feuerwehreinsätzen eine amtliche Tätigkeit auszuführen haben;
+- b. behinderungsbedingt dienstuntauglich sind.
 
 ###### Art. 28 \* Erfüllung der Feuerwehrpflicht
 
-<sup>1</sup> Die Feuerwehrpflicht wird erfüllt durch:
-
-- a. Feuerwehrdienst in einer Gemeinde-, Regional- oder Stützpunktfeuerwehr im Kanton Glarus;
-- b. Entrichtung einer Feuerwehrersatzabgabe;
-- c. Samariterdienst in einer Feuerwehr.
+<sup>1</sup> Die Feuerwehrpflicht wird erfüllt durch die Leistung von Feuerwehr- oder Samariterdienst in einer Gemeinde-, Regional- oder Stützpunktfeuerwehr oder durch die Entrichtung einer jährlichen Ersatzabgabe. \*
 
 ###### Art. 29 \* Feuerwehrdienst
 
@@ -249,9 +246,15 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 30 \* Feuerwehrersatzabgabe
 
-<sup>1</sup> Feuerwehrersatzabgabepflichtige haben eine jährliche Feuerwehrersatzabgabe von mindestens 60 Franken und höchstens 300 Franken zu entrichten. Der Landrat kann die Beträge der Teuerung anpassen.
+<sup>1</sup> Die Feuerwehrersatzabgabe beträgt mindestens 80 Franken und höchstens 400 Franken pro pflichtige Person und Jahr; befreite Personen haben keine Feuerwehrersatzabgabe zu entrichten. \*
 
-<sup>2</sup> Die Höhe der Ersatzabgabe richtet sich nach dem steuerbaren Einkommen. Das Nähere wird durch den Landrat geregelt.
+<sup>2</sup> Der Regierungsrat erlässt einen nach Massgabe des steuerbaren Einkommens gestaffelten Tarif. \*
+
+<sup>3</sup> Bei in ungetrennter Ehe oder in ungetrennter Partnerschaft lebenden Personen wird die Abgabe aufgrund des gemeinsamen steuerbaren Einkommens zusammen erhoben. \*
+
+<sup>4</sup> Vollendet die ältere der in ungetrennter Ehe oder in ungetrennter Partnerschaft lebenden Personen das 50. Altersjahr, fällt die Abgabe für beide Personen weg. \*
+
+<sup>5</sup> Der Regierungsrat regelt den Bezug der Abgabe und deren Überweisung an die Gemeinden und die Glarnersach gemäss dem nach Artikel 39 festzulegenden Schlüssel. Er bezeichnet insbesondere die hierfür zuständigen Verwaltungsbehörden. \*
 
 ###### Art. 31 \* Hilfeleistungspflicht von Privatpersonen
 
@@ -310,7 +313,7 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 37 Grundsatz
 
-<sup>1</sup> Für die Erfüllung der Aufgaben des Kantons gemäss diesem Gesetz wird eine separate Rechnung geführt.
+<sup>1</sup> Für die Erfüllung ihrer Aufgaben gemäss diesem Gesetz führt die Glarnersach je eine separate Rechnung für den Bereich Schadenverhütung (Prävention) und Schadenbekämpfung (Intervention/Feuerwehr). \*
 
 ###### Art. 38 \* Herkunft der Mittel
 
@@ -325,30 +328,40 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 ###### Art. 39 \* Verwendung der Feuerwehrersatzabgabe
 
-<sup>1</sup> Die Feuerwehrersatzabgabe wird auf die Feuerwehren und die Fachstelle aufgeteilt.
+<sup>1</sup> Die Feuerwehrersatzabgabe wird auf die Feuerwehren und die Glarnersach aufgeteilt. \*
 
-<sup>2</sup> Der Regierungsrat legt aufgrund der jeweiligen Finanzsituation im Feuerwehrwesen die Aufteilung der Feuerwehrersatzabgabe jährlich fest. Der Anteil für die Fachstelle beträgt zwischen 25 und 50 Prozent.
+<sup>2</sup> Der Regierungsrat legt aufgrund der jeweiligen Finanzsituation im Feuerwehrwesen die Aufteilung der Feuerwehrersatzabgabe jährlich fest. Der Anteil für die Glarnersach beträgt zwischen 25 und 50 Prozent. \*
 
 ###### Art. 40 \* Brandschutzabgabe
 
-<sup>1</sup> Jeder Gebäudeeigentümer hat eine zweckgebundene Brandschutzabgabe zu entrichten, deren Höhe durch den Landrat bestimmt wird.
+<sup>1</sup> Jeder Gebäudeeigentümer hat eine zweckgebundene Brandschutzabgabe zu entrichten. Diese beträgt: \*
 
-<sup>2</sup> Der Regierungsrat bezeichnet die für den Einzug zuständige kantonale Verwaltungsbehörde. Er kann diese Aufgabe der Kantonalen Sachversicherung übertragen. \*
+- a. \* 10 Rappen je 1000 Franken Versicherungssumme für Hotels und industrielle Gebäude;
+- b. \* 15 Rappen je 1000 Franken Versicherungssumme für alle übrigen Gebäude.
 
-<sup>3</sup> Die Brandschutzabgabe fliesst der Fachstelle zu.
+<sup>2</sup> Für Betriebe, welche eine Betriebsfeuerwehr oder eine Betriebslöschgruppe nach den geltenden Brandschutzvorschriften betreiben, gelten folgende Ermässigungen: \*
+
+- a. \* 25 Prozent für Betriebslöschgruppen;
+- b. \* 50 Prozent für Betriebsfeuerwehren.
+
+<sup>3</sup> Als Industrie- und Hotelbauten gelten Gebäude gemäss Artikel 21 des Sachversicherungsgesetzes. \*
+
+<sup>4</sup> Der Einzug der Brandschutzabgabe erfolgt durch die Glarnersach und fliesst dieser für die Erfüllung ihrer Aufgaben gemäss diesem Gesetz zu. Der Verwaltungsrat bestimmt über die Aufteilung in die Bereiche Prävention und Intervention. \*
 
 ###### Art. 41 \* Versicherungsbeiträge
 
-<sup>1</sup> Beiträge der Privatversicherungen gemäss den Bestimmungen des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen fliessen der Fachstelle zu.
+<sup>1</sup> Beiträge der Privatversicherungen gemäss den Bestimmungen des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen fliessen der Glarnersach zu. \*
 
 ###### Art. 42 \* Einsatzkosten
 
-<sup>1</sup> Folgende Hilfeleistungen der Feuerwehren sind unentgeltlich:
+<sup>1</sup> Soweit nicht vorsätzlich oder grobfahrlässig herbeigeführt, sind folgende Hilfeleistungen der Feuerwehr unentgeltlich: \*
 
 - a. Einsätze bei Feuer- und Elementarschäden an Gebäuden, für welche die Brandschutzabgabe gemäss Artikel 40 entrichtet wird;
 - b. Einsätze bei Elementarereignissen.
 
-<sup>2</sup> Für vorsätzlich oder grobfahrlässig verursachte Schäden, die den Einsatz der Feuerwehr erfordern, sowie für alle übrigen Feuerwehreinsätze ist der Verursacher kostenpflichtig. Die Grundsätze des Schadenersatzrechtes des Obligationenrechtes gelten sinngemäss.
+<sup>1a</sup> In den übrigen Fällen ist der Verursacher, und, wenn kein solcher feststellbar ist, derjenige, dem die Sachherrschaft zukommt, für die Feuerwehreinsätze kostenpflichtig. \*
+
+<sup>2</sup> Die Grundsätze des Schadenersatzrechts des Obligationenrechts gelten sinngemäss. In Härtefällen kann die Kostenpflicht ermässigt oder von ihr gänzlich entbunden werden. \*
 
 <sup>3</sup> Einsätze für Fehl- und Falschalarme können den Verursachern verrechnet werden.
 
@@ -362,9 +375,9 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 <sup>1</sup> Kapitalerträge und Einnahmen aus der Verrechnung von besonderen Leistungen fliessen der entsprechenden Rechnung zu.
 
-###### Art. 45 \* Mittelverwendung durch die Fachstelle
+###### Art. 45 \* Mittelverwendung durch die Glarnersach \*
 
-<sup>1</sup> Die Fachstelle verwendet ihre Mittel für:
+<sup>1</sup> Die Glarnersach verwendet ihre Mittel für: \*
 
 - a. Personal- und Verwaltungskosten;
 - b. Anschaffung von kantonalen Feuerwehrmitteln;
@@ -372,9 +385,9 @@ Vom 07.05.1995 (Stand 01.07.2011)
 - d. den Solidaritätsausgleich;
 - e. besondere Aufwendungen, die der Schadenverhütung und -bekämpfung dienen.
 
-<sup>2</sup> Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Verbleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen. Die Fachstelle erlässt ein Reglement.
+<sup>2</sup> Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden. Verbleibende Betriebsdefizite werden durch die Glarnersach ausgeglichen. Die Glarnersach erlässt ein Reglement. \*
 
-<sup>3</sup> Die Fachstelle richtet Beiträge aus an:
+<sup>3</sup> Die Glarnersach richtet Beiträge aus an: \*
 
 - a. die Anschaffung von Feuerwehrausrüstungen, -geräten und -fahrzeugen;
 - b. den Bau von Feuerwehrmagazinen;
@@ -382,7 +395,7 @@ Vom 07.05.1995 (Stand 01.07.2011)
 - d. die freiwillige Verbesserung des Brandschutzes in Gebäuden;
 - e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 
-<sup>4</sup> Die für die Aufsicht über die Fachstelle zuständige Behörde regelt die Anspruchsberechtigung. \*
+<sup>4</sup> Die für die Aufsicht über die Glarnersach zuständige Behörde regelt die Anspruchsberechtigung. \*
 
 ###### Art. 46 \* Mittelverwendung durch die Feuerwehr
 
@@ -398,13 +411,13 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 <sup>4</sup> Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für Finanzierungsdefizite und Investitionen verwendet werden.
 
-<sup>5</sup> Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach Massgabe der Vorschriften des Gemeindehaushaltgesetzes[^4] sowie nach den Vorgaben des Feuerwehrinspektorates.
+<sup>5</sup> Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach Massgabe der Vorschriften des Gemeindehaushaltgesetzes[^1] sowie nach den Vorgaben des Feuerwehrinspektorates.
 
 # 5. Rechtsschutz, Strafbestimmungen
 
 ###### Art. 47 \* Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen der Kantonalen Sachversicherung bzw. der Fachstelle oder des Feuerwehrinspektorates, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Die Einsprache muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes. \*
+<sup>1</sup> Gegen Verfügungen der Kantonalen Sachversicherung bzw. der Glarnersach oder des Feuerwehrinspektorates, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Die Einsprache muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes. \*
 
 <sup>2</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde beim Verwaltungsgericht geführt werden.
 
@@ -418,13 +431,23 @@ Vom 07.05.1995 (Stand 01.07.2011)
 
 # 6. Übergangs- und Schlussbestimmungen
 
-###### Art. 49 \* Übergangsbestimmung
+###### Art. 49 \* Vollzugsbestimmungen \*
+
+<sup>1</sup> Der Regierungsrat kann dem Verwaltungsrat der Glarnersach in Ergänzung zu den von ihm erlassenen Vollzugsbestimmungen die Regelung fachtechnischer Bereiche übertragen, wie Brandschutzkontrollen, Kaminfegerwesen, Anforderungen an Aus- und Weiterbildung der Feuerwehren sowie deren Organisation. \*
+
+<sup>2–3</sup> … \*
+
+###### Art. 49a \* Übergangsbestimmungen
 
 <sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 
-<sup>2</sup> Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses Gesetzes erstellt wurden, sind den neuen Bestimmungen innert nützlicher Frist anzupassen, wenn die Schadengefahr besonders gross ist.
+<sup>2</sup> Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieser Gesetzesrevision erstellt wurden, sind den neuen Bestimmungen innert nützlicher Frist anzupassen, wenn die Schadengefahr besonders gross ist.
 
-<sup>3</sup> Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden.
+<sup>3</sup> Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund des bisherigen Rechts aus der Feuerwehrpflicht entlassen wurden.
+
+<sup>4</sup> Im Zeitpunkt des Inkrafttretens dieser Gesetzesrevision hängige Verfahren oder Geschäfte werden nach dem alten Recht behandelt.
+
+<sup>5</sup> Die nach bisherigem Recht im Kanton zugelassenen Kaminfeger erhalten ohne Gesuch eine Zulassung, vorbehältlich des Gegenrechts gemäss Artikel 17 Absatz 2 Buchstabe d. Im Übrigen gelten für sie die Bestimmungen dieser Gesetzesrevision mit deren Inkrafttreten.
 
 ###### Art. 50 \* Aufhebung bisherigen Rechts
 
@@ -493,35 +516,185 @@ SBE VI/1 48
 | 02.05.2010 | 01.07.2011 | Art. 47 Abs. 3 | eingefügt | SBE XI/5 379 |
 | 02.05.2010 | 01.01.2011 | Art. 3 Abs. 2 | geändert | SBE XI/7 459 |
 | 02.05.2010 | 01.01.2011 | Art. 47 | totalrevidiert | SBE XI/7 459 |
+| 05.05.2013 | 01.01.2014 | Art. 1 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 3 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 3 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 3 Abs. 2 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 4 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 8 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 8 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 8 Abs. 2 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 8 Abs. 3 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 9 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 9 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 9 Abs. 1, d. | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 9 Abs. 1, f. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 9 Abs. 2 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 10 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 11 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 12 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 14 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 15 Abs. 4 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 Abs. 2, a. | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 Abs. 2, b. | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 16 Abs. 3 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 2, a. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 2, b. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 2, c. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 2, d. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 3 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 17 Abs. 4 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 18 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 18 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 18 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 18 Abs. 3 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 18 Abs. 4 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 19 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 19 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 19 Abs. 1, a. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 19 Abs. 1, b. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 19 Abs. 2 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 20 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 23 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 24 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 24 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 27 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 27 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 27 Abs. 2, a. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 27 Abs. 2, b. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 27 Abs. 3 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 28 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 28 Abs. 1, a. | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 28 Abs. 1, b. | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 28 Abs. 1, c. | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 30 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 30 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 30 Abs. 3 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 30 Abs. 4 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 30 Abs. 5 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 37 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 39 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 39 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 1, a. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 1, b. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 2, a. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 2, b. | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 3 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 40 Abs. 4 | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 41 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 42 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 42 Abs. 1a | eingefügt | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 42 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 45 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 45 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 45 Abs. 2 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 45 Abs. 3 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 45 Abs. 4 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 47 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 49 | Sachüberschrift geänd. | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 49 Abs. 1 | geändert | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 49 Abs. 2 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 49 Abs. 3 | aufgehoben | SBE 2013 22 |
+| 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1995 | 01.01.1996 | Erstfassung | SBE VI/1 48 |
+| Art. 1 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 3 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
+| Art. 3 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 3 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 3 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/7 459 |
+| Art. 3 Abs. 2 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 4 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 5 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 44 |
+| Art. 8 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 8 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 8 Abs. 2 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 8 Abs. 3 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 9 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 9 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 9 Abs. 1, d. | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 9 Abs. 1, f. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 9 Abs. 2 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 10 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 11 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 12 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 14 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 15 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 16 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 16 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
 | Art. 16 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
+| Art. 16 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 16 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 16 Abs. 2, a. | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 16 Abs. 2, b. | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 16 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
+| Art. 16 Abs. 3 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 17 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 17 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 17 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 17 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 17 Abs. 2, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 2, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 2, c. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 2, d. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 17 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 17 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 18 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
 | Art. 18 Abs. 1 | 04.05.2003 | 01.01.2004 | geändert | SBE VIII/8 437 |
+| Art. 18 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 18 Abs. 2 | 04.05.2003 | 01.01.2004 | geändert | SBE VIII/8 437 |
+| Art. 18 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 18 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 18 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 19 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
 | Art. 19 Abs. 1 | 04.05.2003 | 01.01.2004 | geändert | SBE VIII/8 437 |
+| Art. 19 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 19 Abs. 1, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 19 Abs. 1, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 19 Abs. 2 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 20 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
+| Art. 20 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 21 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 22 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 22 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
 | Art. 23 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 23 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 24 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 24 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 24 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 25 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 26 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Titel 3.2. | 04.05.2003 | 01.01.2004 | eingefügt | SBE VIII/8 437 |
 | Art. 27 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 27 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 27 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 27 Abs. 2, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 27 Abs. 2, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 27 Abs. 3 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 28 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 28 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 28 Abs. 1, a. | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 28 Abs. 1, b. | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 28 Abs. 1, c. | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
 | Art. 29 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 30 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 30 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 30 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 30 Abs. 3 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 30 Abs. 4 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 30 Abs. 5 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 31 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 32 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 32 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
@@ -530,29 +703,52 @@ SBE VI/1 48
 | Art. 34 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 35 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 36 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 37 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 38 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 39 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 39 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 39 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 40 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 40 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 40 Abs. 1, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 40 Abs. 1, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 40 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
+| Art. 40 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 40 Abs. 2, a. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 40 Abs. 2, b. | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 40 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 40 Abs. 4 | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 41 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 41 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 42 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 42 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 42 Abs. 1a | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
+| Art. 42 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 43 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 44 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 45 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 45 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 45 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 45 Abs. 2 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 45 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 45 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
+| Art. 45 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 46 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 47 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 47 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
 | Art. 47 | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 516 |
 | Art. 47 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/7 459 |
 | Art. 47 Abs. 1 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 379 |
+| Art. 47 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 47 Abs. 3 | 02.05.2010 | 01.07.2011 | eingefügt | SBE XI/5 379 |
 | Art. 48 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 49 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
+| Art. 49 | 05.05.2013 | 01.01.2014 | Sachüberschrift geänd. | SBE 2013 22 |
+| Art. 49 Abs. 1 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 49 Abs. 2 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 49 Abs. 3 | 05.05.2013 | 01.01.2014 | aufgehoben | SBE 2013 22 |
+| Art. 49a | 05.05.2013 | 01.01.2014 | eingefügt | SBE 2013 22 |
 | Art. 50 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 51 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 
-[^1]: GS V C/4/2
-[^2]: GS III G/1
-[^3]: GS V C/1/4
-[^4]: GS VI A/1/3
+[^1]: GS VI A/1/3
