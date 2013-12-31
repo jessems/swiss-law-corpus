@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/65089/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -1008,9 +1008,12 @@ hin angemessen ermässigen; natürlicher Wassermangel gibt keinen Anspruch auf E
 
 Art. 82
 
-2. Ausnahme
+2. Ausnahme 21
 
-Die öffentlichen Wasserversorgungsunternehmen sind von der Wasserzinspflicht befreit.
+1 Die öffentlichen Wasserversorgungsunternehmen sind von der Wasserzinspflicht befreit.
+2 Die Wasserzinsen für die Nutzung der Wasserkraft durch das Elektrizitätswerk Nidwalden werden gemäss Art. 5 des
+
+Elektrizitätswerkgesetzes 22 geregelt.
 Art. 83
 
 Gebühren für Materialbezüge
@@ -1056,7 +1059,6 @@ Art. 88
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
 werden mit Busse 16 bestraft.
-
 Art. 89
 
 2. Verwaltungsmassnahmen
@@ -1141,7 +1143,6 @@ Art. 97
 
 Bis zum Inkrafttreten der Gesetzgebung über das Verwaltungsgericht können Verfügungen und Entscheide des
 Regierungsrates beim Obergericht angefochten werden.
-
 Art. 97a
 
 7. Aufhebung der Spezialrechnung für die Korrektion der Engelbergeraa 10
@@ -1284,9 +1285,17 @@ Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft
 
 19
 
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769, A 2012, 558; in Kraft seit 1. Januar 2012;
 vom Bund genehmigt am 25. Mai 2012
 
 20
 
 NG 214.1
+
+21
+
+Fassung gemäss Landratsbeschluss vom 27. März 2013, A 2013, 501, 1060; in Kraft seit 1. Januar 2014
+
+22
+
+NG 642.1
