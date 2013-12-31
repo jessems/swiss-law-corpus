@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "412.2.12"
-title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg"
+title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg --> 433.12"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/29138/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6142"
 format: "pdf"
 ---
@@ -58,10 +58,10 @@ demande d’admission.
 Art. 2
 1 Les étudiants et étudiantes immatriculés à la HEP FR en formation initiale
 s’acquittent d’une taxe semestrielle d’études dont le montant est de :
-a) 500 francs pour les étudiants et étudiantes domiciliés dans le canton ou
+a) 600 francs pour les étudiants et étudiantes domiciliés dans le canton ou
 dans un canton signataire de l’accord intercantonal sur les hautes écoles
 spécialisées (AHES) ;
-b) 2100 francs pour les étudiants et étudiantes domiciliés dans un autre
+b) 4200 francs pour les étudiants et étudiantes domiciliés dans un autre
 canton ou à l’étranger.
 2 La taxe semestrielle d’études est réduite à 150 francs en cas de congé.
 3 La Direction de l’instruction publique, de la culture et du sport peut,
