@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/3912/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/4241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches
 
-Vom 14.09.1941 (Stand 01.01.2011)
+Vom 14.09.1941 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -106,6 +106,12 @@ beschliesst:
 <sup>3</sup> wer in Jugendvorstellungen nicht kontrollierte Filme oder Filmstücke zur Schau stellt,
 
 <sup>4</sup> wird, wenn nicht Artikel 197 StGB zutrifft, mit Haft oder Busse bestraft.\*
+
+###### § 12<sup>bis</sup>\* Abgabe alkoholischer Getränke an Minderjährige
+
+<sup>1</sup> Wer einer Person unter 18 Jahren gebrannte Wasser oder Alcopops abgibt, ohne die elterliche Obhut innezuhaben, wird mit Busse bestraft.
+
+<sup>2</sup> Wer einer Person unter 16 Jahren alkoholische Getränke abgibt, ohne die elterliche Obhut innezuhaben, wird mit Busse bestraft.
 
 ### 1.2.4. Gemeingefährliche Übertretungen
 
@@ -267,11 +273,7 @@ beschliesst:
 
 ###### § 34\* …
 
-###### § 35 Verbotene Kollekten
-
-<sup>1</sup> Wer ohne polizeiliche Bewilligung eine Sammlung von Geld oder andern Beiträgen oder von Unterschriften hierzu von Haus zu Haus veranstaltet, wird mit Busse bestraft.
-
-<sup>2</sup> Das gesammelte Geld und die Unterschriftenbogen können konfisziert werden.
+###### § 35\* …
 
 ### 1.2.7. Übertretung der Fiskalhoheit
 
@@ -527,6 +529,8 @@ GS 75, 300
 | 16.05.2006 | 01.01.2007 | § 40 Abs. 5 | geändert | - |
 | 15.05.2007 | 01.10.2007 | § 21<sup>bis</sup> | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 44 | totalrevidiert | - |
+| 27.08.2013 | 01.01.2014 | § 12<sup>bis</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 35 | aufgehoben | GS 2013, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -539,6 +543,7 @@ GS 75, 300
 | § 4 Abs. 2 | 07.02.1999 | 01.08.1999 | geändert | - |
 | § 11 | 19.12.1958 | 01.01.1963 | aufgehoben | - |
 | § 12 Abs. 4 | 16.05.2006 | 01.01.2007 | geändert | - |
+| § 12<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 17 | 19.12.1958 | 01.01.1963 | aufgehoben | - |
 | § 21<sup>bis</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 23 Abs. 4 | 16.05.2006 | 01.01.2007 | geändert | - |
@@ -549,6 +554,7 @@ GS 75, 300
 | § 30<sup>bis</sup> | 06.06.1971 | 01.07.1971 | eingefügt | - |
 | § 30<sup>ter</sup> | 16.03.2004 | 31.08.2004 | eingefügt | - |
 | § 34 | 16.02.1992 | 01.07.1992 | aufgehoben | - |
+| § 35 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 2013, 36 |
 | § 36 | 07.12.1969 | 01.01.1970 | aufgehoben | - |
 | § 37 | 13.03.1977 | 01.05.1977 | aufgehoben | - |
 | § 38 | 13.03.1977 | 01.05.1977 | aufgehoben | - |
