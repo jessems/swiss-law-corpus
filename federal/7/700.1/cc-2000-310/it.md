@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° gennaio 2013)
+del 28 giugno 2000 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -774,10 +774,7 @@ b.
 
 la produzione di elettricità con recupero di calore dai combustibili o dai carburanti ottenuti;
 
-c.
-
-...6
-
+c.6 ...
 d.
 
 le condotte per il trasporto dell’energia prodotta a utenti adeguati nonché le
@@ -1152,19 +1149,11 @@ Tenuta particolarmente rispettosa degli animali
 
 slazione sulla protezione degli animali per una tenuta particolarmente rispettosa
 degli animali29, le installazioni per la tenuta di animali a scopo di hobby negli edifici
-e negli impianti esistenti devono soddisfare tali criteri.
+e negli impianti esistenti devono soddisfare tali criteri.30
 2 Se il diritto federale non stabilisce criteri supplementari, l’autorità preposta all’au-
 
 torizzazione stabilisce per ogni singolo caso i requisiti minimi che garantiscono una
 tenuta particolarmente rispettosa degli animali.
-Art. 43
-
-Edifici e impianti usati a scopi commerciali costruiti secondo
-il diritto anteriore (art. 37a LPT)30
-
-1 Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo
-commerciale divenuti non conformi alla destinazione della zona possono essere
-autorizzati se:
 
 22
 23
@@ -1186,16 +1175,25 @@ Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 20
 Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
 (RU 2012 5537).
 Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-Secondo il diritto vigente, in particolare l’O del DEFR del 25 giu. 2008 concernente i
-programmi etologici (RS 910.132.4).
-Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
-(RU 2012 5537).
+Secondo il diritto vigente, in particolare i contributi per il benessere degli animali secondo
+gli art. 72–76 dell’O del 23 ott. 2013 sui pagamenti diretti (RS 910.13).
+Nuovo testo giusta il n. 11 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore
+dal 1° gen. 2014 (RU 2013 4145).
 
 17
 
 700.1
 
 Sistemazione nazionale, regionale e locale del territorio
+
+Art. 43
+
+Edifici e impianti usati a scopi commerciali costruiti secondo
+il diritto anteriore (art. 37a LPT)31
+
+1 Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo
+commerciale divenuti non conformi alla destinazione della zona possono essere
+autorizzati se:
 
 a.
 
@@ -1210,7 +1208,7 @@ c.
 la nuova utilizzazione non è inammissibile secondo un altro atto legislativo
 federale.
 
-d. a f. ...31
+d. a f.32...
 2 La superficie utilizzata in modo non conforme alla destinazione della zona può
 
 essere ampliata del 30 per cento; gli ampliamenti all’interno del volume esistente
@@ -1219,11 +1217,18 @@ dell’edificio sono computati soltanto per la metà.
 
 essere ampliata fuori del volume esistente dell’edificio per più di 100 m2, tale
 ampliamento può essere autorizzato soltanto se necessario al proseguimento dell’azienda.
-Art. 43a32
+Art. 43a33
 
 Disposizioni comuni
 
 Le autorizzazioni secondo la presente sezione possono essere rilasciate solo se:
+
+31
+32
+33
+
+18
+
 a.
 
 gli edifici non sono più necessari ai fini dell’anteriore destinazione conforme
@@ -1249,17 +1254,20 @@ e.
 
 non vi si oppongono interessi preponderanti.
 
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012
+(RU 2012 5537).
+Abrogate dal n. I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+
+Pianificazione del territorio. O
+
+700.1
+
 Sezione 5: Menzione nel registro fondiario
 Art. 44
 1 Nel caso di autorizzazioni per edifici e impianti fuori delle zone edificabili l’auto-
 
 rità cantonale competente fa menzionare nel registro fondiario, sul fondo interessato:
-
-31
-32
-
-18
-
 a.
 
 l’esistenza di un’azienda accessoria non agricola (art. 24b LPT)
@@ -1271,13 +1279,6 @@ le condizioni risolutive alle quali soggiacciono le autorizzazioni;
 c.
 
 gli obblighi di ripristinare lo stato legale.
-
-Abrogate dal n. I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
-Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-
-Pianificazione del territorio. O
-
-700.1
 
 2 Se necessario, essa fa menzionare altre restrizioni del diritto di proprietà, segna-
 
@@ -1320,6 +1321,13 @@ degli scopi e dei principi della pianificazione del territorio (art. 1 e 3 LPT),
 delle concezioni della Confederazione (art. 13 LPT), del piano direttore (art. 8 LPT)
 e delle esigenze poste dall’ulteriore diritto federale, in particolare dalla legislazione
 sulla protezione dell’ambiente.
+
+19
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
 2 In particolare, indica le riserve di utilizzazione nel comprensorio ampiamente edi-
 
 ficato e come tali riserve dovranno essere utilizzate con misura.
@@ -1332,14 +1340,8 @@ Compiti e competenze dell’Ufficio federale
 1 L’Ufficio federale si pronuncia sui progetti d’incidenza territoriale della Confede-
 
 razione.
-
-19
-
-700.1
-
-Sistemazione nazionale, regionale e locale del territorio
-
 2 Esso elabora fondamenti per la coordinazione delle attività d’incidenza territoriale
+
 della Confederazione, per la collaborazione con i Cantoni e per il promovimento
 della pianificazione del territorio nei Cantoni.
 3 Esso dirige l’organo di coordinamento interno all’amministrazione istituito dal
@@ -1347,7 +1349,7 @@ della pianificazione del territorio nei Cantoni.
 Consiglio federale.
 4 Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso
 
-secondo le disposizioni generali concernenti l’organizzazione giudiziaria.33
+secondo le disposizioni generali concernenti l’organizzazione giudiziaria.34
 Art. 49
 
 Coordinazione della procedura
@@ -1355,9 +1357,9 @@ Coordinazione della procedura
 L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui
 compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT)
 si applica per analogia in conformità dell’articolo 4a dell’ordinanza del 4 ottobre
-199334 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+199335 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
 l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento
-giusta l’articolo 60 della legge federale del 4 ottobre 199135 sul diritto fondiario
+giusta l’articolo 60 della legge federale del 4 ottobre 199136 sul diritto fondiario
 rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in
 questione non soggiace al campo d’applicazione della legge federale sul diritto
 fondiario rurale.
@@ -1365,31 +1367,15 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 198936 sulla pianificazione del territorio è abrogata.
+L’ordinanza del 2 ottobre 198937 sulla pianificazione del territorio è abrogata.
 Art. 51
 
 Modifica del diritto vigente
 
-…37
-Art. 52
-
-Disposizioni transitorie
-
-1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
-
-della modifica della LPT del 20 marzo 199838 sono giudicate secondo il nuovo
-diritto.
-2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
-
-misura in cui il nuovo diritto non sia più favorevole al richiedente.
-Art. 53
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° settembre 2000
-33
+…38
 
 34
+
 35
 36
 37
@@ -1404,4 +1390,36 @@ RS 211.412.110
 RS 211.412.11
 [RU 1989 1985, 1996 1534]
 Le mod. possono essere consultate alla RU 2000 2047.
+
+Pianificazione del territorio. O
+
+Art. 52
+
+700.1
+
+Disposizioni transitorie
+
+1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
+
+della modifica della LPT del 20 marzo 199839 sono giudicate secondo il nuovo
+diritto.
+2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
+
+misura in cui il nuovo diritto non sia più favorevole al richiedente.
+Art. 53
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° settembre 2000
+
+39
+
 RU 2000 2042
+
+21
+
+700.1
+
+22
+
+Sistemazione nazionale, regionale e locale del territorio

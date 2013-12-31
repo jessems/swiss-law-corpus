@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er janvier 2013)
+du 28 juin 2000 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -58,8 +58,7 @@ d.
 allouent des subventions pour la construction ou l’exploitation de bâtiments,
 d’ouvrages ou d’installations, servant notamment à la protection des eaux,
 aux transports, à l’approvisionnement ou à des fins d’habitation, ainsi que
-pour des améliorations foncières, des corrections de cours d’eau ou des
-mesures de protection.
+pour des améliorations foncières, des corrections de cours d’eau ou des mesures de protection.
 
 RO 2000 2047
 1
@@ -95,8 +94,7 @@ du territoire;
 d.
 
 quelles possibilités permettent de garantir une utilisation mesurée du sol, de
-réduire à un minimum les atteintes à l’environnement et de réaliser une
-occupation plus rationnelle du territoire;
+réduire à un minimum les atteintes à l’environnement et de réaliser une occupation plus rationnelle du territoire;
 
 e.
 
@@ -147,9 +145,9 @@ LAT) ainsi que les lignes directrices de la future organisation du territoire ca
 
 2
 
-700.1
+Aménagement du territoire. O
 
-Ordonnance
+700.1
 
 2 Les études et plans sectoriels mettent en évidence, pour les différents domaines
 
@@ -276,11 +274,11 @@ fédéral.
 
 4
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 Art. 11
+
+700.1
 
 Approbation
 
@@ -372,9 +370,8 @@ Exigences quant à la forme et au contenu
 forme d’un texte et de cartes.
 2 Le texte et les cartes contiennent des indications contraignantes qui peuvent être
 
-classées dans les catégories «coordination réglée», «coordination en cours» et
-«informations préalables» (art. 5, al. 2); ils peuvent au besoin comprendre d’autres
-informations. Ils renseignent en outre sur les données spatiales et sectorielles (données de base) nécessaires à la compréhension des indications contraignantes.
+classées dans les catégories «coordination réglée», «coordination en cours» et «informations préalables» (art. 5, al. 2); ils peuvent au besoin comprendre d’autres informations. Ils renseignent en outre sur les données spatiales et sectorielles (données
+de base) nécessaires à la compréhension des indications contraignantes.
 3 Un projet particulier ne peut être arrêté en tant que «coordination réglée»:
 
 a.
@@ -428,9 +425,9 @@ Département qui présente la proposition si les conditions sont réunies pour q
 
 6
 
-700.1
+Aménagement du territoire. O
 
-Ordonnance
+700.1
 
 planification en question puisse être adoptée en tant que conception ou plan sectoriel
 au sens de l’art. 13 LAT.
@@ -452,8 +449,7 @@ planification et de les régler alors d’un commun accord, le service fédéral
 s’attache à obtenir aussi tôt que possible la collaboration:
 a.
 
-des autorités concernées de la Confédération, des cantons et des régions
-limitrophes des pays voisins;
+des autorités concernées de la Confédération, des cantons et des régions limitrophes des pays voisins;
 
 b.
 
@@ -488,8 +484,8 @@ d’adaptations de conceptions ou de plans sectoriels, ce délai est réduit de 
 appropriée.
 2
 
-Nouvelle teneur selon le ch. II 1 de l’O du 24 juin 2009, en vigueur depuis le 1er sept.
-2009 (RO 2009 3507).
+Nouvelle teneur selon le ch. II 1 de l’O du 24 juin 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3507).
 
 7
 
@@ -532,8 +528,7 @@ vigueur ont été éliminées;
 
 c.
 
-que la conception ou le plan sectoriel tient compte de façon adéquate des
-autres activités à incidence spatiale de la Confédération et des cantons.
+que la conception ou le plan sectoriel tient compte de façon adéquate des autres activités à incidence spatiale de la Confédération et des cantons.
 
 3 Il approuve les adaptations correspondantes de plans directeurs cantonaux si possi-
 
@@ -566,11 +561,11 @@ ladite catégorie.
 Introduit par le ch. II 1 de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 3507).
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 Art. 23
+
+700.1
 
 Relations entre les plans sectoriels et les plans directeurs cantonaux
 
@@ -692,9 +687,7 @@ La désignation de l’unité administrative a été adaptée au 1er janv. 2013 
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 Chapitre 5
 Section 1
@@ -705,6 +698,8 @@ Equipement
 Art. 31
 
 Aperçu de l’état de l’équipement
+
+700.1
 
 1 Pour remplir les tâches que le droit, fédéral et cantonal, leur impose en matière
 
@@ -820,11 +815,6 @@ Constructions et installations nécessaires à la production d’énergie
 
 1 Sont admissibles les constructions et les installations nécessaires pour:
 
-5
-6
-
-12
-
 a.
 
 la production de carburant ou de combustible;
@@ -834,25 +824,26 @@ b.
 la production de courant par couplage chaleur-force à partir du carburant ou
 du combustible généré;
 
-c.
-
-…6
-
+c.6 …
 d.
 
+5
+6
+
+12
+
 les conduites destinées au transport de l’énergie produite vers les utilisateurs
-adéquats, ainsi qu’à l’acheminement de la biomasse et à l’évacuation des
-résidus de la production d’énergie;
+adéquats, ainsi qu’à l’acheminement de la biomasse et à l’évacuation des résidus de la production d’énergie;
 
 Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3641).
 Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 e.
+
+700.1
 
 le traitement de la biomasse acheminée et des résidus de la production
 d’énergie.
@@ -898,8 +889,7 @@ a.8 si les exploitations constituent une communauté d’exploitation ou une com
 
 b.
 
-si le contrat signé par tous les membres de la communauté est joint à la
-demande; et
+si le contrat signé par tous les membres de la communauté est joint à la demande; et
 
 c.
 
@@ -974,9 +964,9 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3641).
 
-700.1
+Aménagement du territoire. O
 
-Ordonnance
+700.1
 
 Section 4
 Exceptions pour les constructions et installations hors de la zone à bâtir
@@ -1114,11 +1104,11 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1e
 (RO 2007 3641).
 RS 211.412.11
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 Art. 4116
+
+700.1
 
 Champ d’application de l’art. 24c LAT
 
@@ -1164,13 +1154,11 @@ un agrandissement peut être réalisé à l’extérieur du volume bâti existan
 les conditions de l’art. 24c, al. 4, LAT sont remplies; l’agrandissement total
 ne peut alors excéder ni 30 % ni 100 m2, qu’il s’agisse de la surface brute de
 plancher imputable ou de la surface totale (somme de la surface brute de
-plancher imputable et des surfaces brutes annexes),; les agrandissements
-effectués à l’intérieur du volume bâti existant ne comptent que pour moitié;
+plancher imputable et des surfaces brutes annexes),; les agrandissements effectués à l’intérieur du volume bâti existant ne comptent que pour moitié;
 
 c.
 
-les travaux de transformation ne doivent pas permettre une modification
-importante de l’utilisation de bâtiments habités initialement de manière temporaire.20
+les travaux de transformation ne doivent pas permettre une modification importante de l’utilisation de bâtiments habités initialement de manière temporaire.20
 
 Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5537).
@@ -1255,12 +1243,12 @@ Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3641).
 
+Aménagement du territoire. O
+
 700.1
 
-Ordonnance
-
 animaux29, les installations réalisées à l’intérieur des constructions et installations
-existantes pour la garde d’animaux à titre de loisir doivent respecter ces exigences.
+existantes pour la garde d’animaux à titre de loisir doivent respecter ces exigences.30
 2 Lorsque le droit fédéral ne fixe pas de tels critères, l’autorité compétente pour les
 
 autorisations décide dans chaque cas particulier des conditions minimales assurant
@@ -1268,7 +1256,7 @@ une détention particulièrement respectueuse des animaux.
 Art. 43
 
 Constructions et installations à usage commercial érigées selon
-l’ancien droit (art. 37a LAT)30
+l’ancien droit (art. 37a LAT)31
 
 1 Les changements d’affectation et les agrandissements de constructions et instal-
 
@@ -1286,7 +1274,7 @@ c.
 
 si la nouvelle utilisation ne contrevient à aucune autre loi fédérale;
 
-d. à f. …31
+d.–f.32 …
 2 La surface utilisée pour un usage non conforme à l’affectation de la zone peut être
 
 agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant
@@ -1295,7 +1283,7 @@ comptant pour moitié.
 
 tation de la zone en dehors du volume bâti existant excède 100 m2, il ne pourra être
 autorisé que s’il est indispensable au maintien de l’entreprise.
-Art. 43a32
+Art. 43a33
 
 Dispositions communes
 
@@ -1303,9 +1291,11 @@ Des autorisations ne peuvent être délivrées sur la base de la présente secti
 les conditions suivantes sont remplies:
 
 29
+
 30
 31
 32
+33
 
 a.
 
@@ -1317,14 +1307,11 @@ b.
 
 le changement d’affectation n’implique pas une construction de remplacement que n’imposerait aucune nécessité;
 
-c.
-
-tout au plus une légère extension des équipements existants est nécessaire et
-tous les coûts supplémentaires d’infrastructure occasionnés par l’utilisation
-autorisée sont à la charge du propriétaire;
-
-Selon le droit en vigueur, notamment dans l’O du DEFR du 25 juin 2008 sur les
-programmes éthologiques (RS 910.132.4).
+Selon le droit en vigueur concernant en particulier les contributions au bien-être des
+animaux visées aux art. 72 à 76 de l’O du 23 oct. 2013 sur les paiements directs
+(RS 910.13).
+Nouvelle teneur selon le ch. 11 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5537).
 Abrogées par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
@@ -1336,6 +1323,12 @@ Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2
 700.1
 
 Aménagement national, régional et local du territoire
+
+c.
+
+tout au plus une légère extension des équipements existants est nécessaire et
+tous les coûts supplémentaires d’infrastructure occasionnés par l’utilisation
+autorisée sont à la charge du propriétaire;
 
 d.
 
@@ -1398,11 +1391,11 @@ nationale.
 
 20
 
-700.1
-
-Ordonnance
+Aménagement du territoire. O
 
 Art. 47
+
+700.1
 
 Rapport à l’intention de l’autorité cantonale chargée de l’approbation
 des plans
@@ -1438,21 +1431,21 @@ territoire dans les cantons.
 fédéral.
 4 Il a qualité pour recourir devant le Tribunal fédéral en matière d’aménagement du
 
-territoire conformément aux dispositions générales de la procédure fédérale.33
+territoire conformément aux dispositions générales de la procédure fédérale.34
 Art. 49
 
 Coordination des procédures
 
 L’obligation de coordonner les procédures découlant de l’art. 4a de l’ordonnance du
-4 octobre 1993 sur le droit foncier rural34 incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
+4 octobre 1993 sur le droit foncier rural35 incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
 lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural35 ou d’une décision constatant la non-soumission du
+1991 sur le droit foncier rural36 ou d’une décision constatant la non-soumission du
 bien-fonds concerné à cette loi.
 
-33
-
 34
+
 35
+36
 
 Nouvelle teneur selon le ch. II 57 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
@@ -1469,19 +1462,19 @@ Aménagement national, régional et local du territoire
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire36 est abrogée.
+L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire37 est abrogée.
 Art. 51
 
 Modification du droit en vigueur
 
-…37
+…38
 Art. 52
 
 Dispositions transitoires
 
 1 Les procédures en cours au moment de l’entrée en vigueur de la présente ordon-
 
-nance et de la modification du 20 mars 199838 de la loi fédérale sur l’aménagement
+nance et de la modification du 20 mars 199839 de la loi fédérale sur l’aménagement
 du territoire sont soumises au nouveau droit.
 2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nou-
 
@@ -1492,9 +1485,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2000.
 
-36
 37
 38
+39
 
 22
 
