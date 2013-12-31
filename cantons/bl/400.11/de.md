@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/9067/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/9069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -655,6 +655,7 @@ Bewilligungspflichtige Mutationsbegehren sind beim Vermessungs- und Meliorations
 Das Amt lädt die Gemeinde und die betroffenen Dienststellen unter Fristansetzung zur Vernehmlassung ein.
 3
 Das Amt trifft sowohl zustimmende als auch ablehnende Entscheide.
+
 § 44
 Auflagen
 Die Gemeinden und Dienststellen, welche eine Auflage als Grundbucheintrag
@@ -1092,7 +1093,7 @@ Die Baubewilligungsbehörde kann mit Zustimmung der Strasseneigentümerin
 bzw. des Strasseneigentümers die Bewilligung erteilen, unter dem Trottoir
 spezielle Kellerräume anzulegen (Tankräume, Einstellhallen etc.), wenn die
 entsprechende Strassenführung endgültigen Charakter hat und genügend Platz
-für W erkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht in
+für Werkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht in
 Erscheinung treten.
 § 68
 Bauten unterhalb einer Verkehrsfläche
@@ -1295,26 +1296,40 @@ Verbindliche technische Vorschriften
 Zum Schutz von Personen und Sachen vor den Gefahren und Auswirkungen von
 Bränden gelten die Brandschutz-Vorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF)2 .
 
-IV.
-
-Ausführung von Hoch- und Tiefbauarbeiten
-
-§ 80
-Inanspruchnahme von öffentlichem Areal
-Bei der Inanspruchnahme von öffentlichem Areal ist vor der Aufnahme der
-Bauarbeiten die Bewilligung der Eigentümerin bzw. des Eigentümers einzuholen.
-
+III. bis 3 Betrieb von nicht eidgenössisch konzessionierten Seilbahnen
+und Skiliften
+§ 79a 4
+Pflicht zur Abschluss eines Wartungsvertrages
 1
+Die Betreiber von nicht eidgenössisch konzessionierten Seilbahnen und Skilif1
 2
+3
+4
 
 Richtlinie 96-1 “Lüftungsanlagen für Fahrzeug-Einstellhallen” des Schweizerischen Vereins von Wärme- und KlimaIngenieuren von 1997.
 Brandschutz-Norm, Ausgabe 1993; vom Regierungsrat für verbindlich erklärt, § 2 der Verordnung vom 9. Dezember 1997
 über den Feuerschutz(SGS 761.11).
+Ergänzung vom 11. September 2012 (GS 37.1037), in Kraft seit 1. Januar 2014.
+Ergänzung vom 11. September 2012 (GS 37.1037), in Kraft seit 1. Januar 2014.
 
 23
 
 400.11
 
+ten sind verpflichtet, für ihre Anlagen einen W artungsvertrag abzuschliessen und
+zumindest in jedem zweiten Jahr die entsprechenden Wartungsarbeiten durchführen zu lassen.
+2
+Das Bauinspektorat ist zur stichprobeweisen Kontrolle dieser W artungsverträge
+und der zugehörigen W artungsnachweise berechtigt.
+
+IV.
+
+Ausführung von Hoch- und Tiefbauarbeiten 1
+
+§ 80
+Inanspruchnahme von öffentlichem Areal
+Bei der Inanspruchnahme von öffentlichem Areal ist vor der Aufnahme der
+Bauarbeiten die Bewilligung der Eigentümerin bzw. des Eigentümers einzuholen.
 § 81
 Abschrankungen
 Baustellen sind sachgerecht, insbesondere durch Abschrankungen, Markierungen oder Beleuchtungseinrichtungen zu sichern.
@@ -1345,6 +1360,16 @@ am Bau Beteiligten freizugeben.
 Im übrigen gelten die Vorschriften des Bundes, insbesondere diejenigen über
 den Arbeitnehmerschutz und über die Unfallverhütung gemäss der Arbeits- und
 Unfallversicherungsgesetzgebung.
+1
+
+Fassung vom 11. September 2012 (GS 37.1037), in Kraft seit 1. Januar 2014.
+
+92 - 1.1.2014
+
+24
+
+400.11
+
 § 84
 Bezug der Bauten
 Bauten dürfen bezogen werden, wenn sie den Anforderungen, der Sicherheit
@@ -1354,21 +1379,15 @@ Bewilligungspflichtige Bauten und Anlagen sind nach der Erstellung der Baubewill
 
 1
 
-V.
+Ausnahm en von den Baupolizeivorschriften 1
 
-Ausnahm en von den Baupolizeivorschriften
+V.
 
 § 85
 Ausnahmen
 Die Baubewilligungsbehörde kann unter der Voraussetzung, dass Sinn und
 Zweck des Raumplanungs- und Baugesetzes erfüllt werden, die Ausnahmen
 städtebaulich begründet sind und keine erheblichen öffentlichen oder privaten
-92 - 1.1.2014
-
-24
-
-400.11
-
 Interessen verletzt werden, Ausnahmen und Abweichungen von den Baupolizeivorschriften gestatten:
 a. für Bauten im Ortskern;
 b. für unter Schutz gestellte Bauten;
@@ -1377,9 +1396,10 @@ d. für die Sanierung bestehender Bauten;
 e. für Bauten und Anlagen, die befristet aufgestellt werden oder
 f. zur Vermeidung von Härtefällen.
 
-F. Baubewilligungswesen
+F.
 I.
 
+Baubewilligungswesen
 Ordentliches Baubewilligungsverfahren
 
 § 86
@@ -1397,50 +1417,52 @@ Unterlagen für die Baueingabe
 Die Baubewilligungsbehörde stellt die Baugesuchsformulare und Spezialformulare zur Verfügung.
 2
 Dem Baugesuch sind beizulegen:
-a. ein höchstens ein halbes Jahr alter datierter Originalsituationsplan des
-zuständigen Nachführungs-Geometerbüros;
-b. ein Grundbuchauszug (inklusive Dienstbarkeiten);
-c. die Nutzungsberechnung,
-d. sofern notwendig, der Parkplatznachweis;
-e. die Kopie des Situationsplanes mit eingezeichnetem Projekt, Grenzabstandspolygon, Baulinien, Fixpunkt, EG-Kote, Nordpfeil, Strassenname oder
-Flurbezeichnung in vierfacher Ausfertigung;
-f. die vollständige Darstellung des Projektes im Maßstab von mindestens 1:100
-mit Angabe der wichtigsten Masse und Koten, der Terrainlinien (gewachsen,
-neu) sowie der Zweckbestimmung der Räume in vierfacher Ausführung.
-3
+1
 
-Zusätzlich sind folgende Unterlagen einzureichen:
-a. bei Neubauten sowie wesentlichen Umbauten und Zweckänderungen der
-energietechnische Nachweis (Gesuch NEM);
+Fassung vom 11. September 2012 (GS 37.1037), in Kraft seit 1. Januar 2014.
 
 25
 
 400.11
 
+a.
+
+ein höchstens ein halbes Jahr alter datierter Originalsituationsplan des
+zuständigen Nachführungs-Geometerbüros;
+ein Grundbuchauszug (inklusive Dienstbarkeiten);
+die Nutzungsberechnung,
+sofern notwendig, der Parkplatznachweis;
+die Kopie des Situationsplanes mit eingezeichnetem Projekt, Grenzabstandspolygon, Baulinien, Fixpunkt, EG-Kote, Nordpfeil, Strassenname oder
+Flurbezeichnung in vierfacher Ausfertigung;
+die vollständige Darstellung des Projektes im Maßstab von mindestens 1:100
+mit Angabe der wichtigsten Masse und Koten, der Terrainlinien (gewachsen,
+neu) sowie der Zweckbestimmung der Räume in vierfacher Ausführung.
+
 b.
-
-bei Zentralheizungsanlagen, welche mit flüssigen, festen oder gasförmigen
-Brennstoffen betrieben werden, das Teilgesuch W ;
-bei Einrichtungen, die dem Umschlag oder der Lagerung von mehr als 450
-Liter wassergefährdenden Flüssigkeiten dienen, das Teilgesuch T.
-bei Neubauten, in denen sich regelmässig Personen aufhalten, das Formular
-über bauliche Zivilschutzmassnahmen;
-bei Bauvorhaben, in denen in grösserem Umfang Aushub- oder Abbruchmaterial anfällt sowie bei Vorhaben, welche das Grundwasser direkt tangieren, die Deklaration „Boden - Abfall - Grundwasser“;
-bei Industrie-, Gewerbe- oder landwirtschaftlichen Bauten, die Planunterlagen zusammen mit dem Einrichtungsgesuch und sofern notwendig mit der
-entsprechenden Emissionserklärung in fünffacher Ausfertigung.
-die statischen Berechnungen auf Verlangen der Baubewilligungsbehörde. Im
-statischen Nachweis sind die Belastungsannahmen, die massgebenden
-Grundlagen und die Materialbeanspruchungen in den Haupttragelementen
-darzulegen. Der Ingenieur trägt die Verantwortung für die statischen Berechnungen.
-
 c.
 d.
 e.
 
 f.
 
-g.
+3
 
+Zusätzlich sind folgende Unterlagen einzureichen:
+a. bei Neubauten sowie wesentlichen Umbauten und Zweckänderungen der
+energietechnische Nachweis (Gesuch NEM);
+b. bei Zentralheizungsanlagen, welche mit flüssigen, festen oder gasförmigen
+Brennstoffen betrieben werden, das Teilgesuch W ;
+c. bei Einrichtungen, die dem Umschlag oder der Lagerung von mehr als 450
+Liter wassergefährdenden Flüssigkeiten dienen, das Teilgesuch T.
+d. bei Neubauten, in denen sich regelmässig Personen aufhalten, das Formular
+über bauliche Zivilschutzmassnahmen;
+e. bei Bauvorhaben, in denen in grösserem Umfang Aushub- oder Abbruchmaterial anfällt sowie bei Vorhaben, welche das Grundwasser direkt tangieren, die Deklaration „Boden - Abfall - Grundwasser“;
+f. bei Industrie-, Gewerbe- oder landwirtschaftlichen Bauten, die Planunterlagen zusammen mit dem Einrichtungsgesuch und sofern notwendig mit der
+entsprechenden Emissionserklärung in fünffacher Ausfertigung.
+g. die statischen Berechnungen auf Verlangen der Baubewilligungsbehörde. Im
+statischen Nachweis sind die Belastungsannahmen, die massgebenden
+Grundlagen und die Materialbeanspruchungen in den Haupttragelementen
+darzulegen. Der Ingenieur trägt die Verantwortung für die statischen Berechnungen.
 4
 
 Die Baubewilligungsbehörde kann:
@@ -1454,13 +1476,24 @@ Umbauten und Zweckänderungen sind farblich wie folgt anzulegen:
 a. Alt = grau
 b. Neu = rot
 c. Abbruch = gelb
-d. Planänderungen (inklusive Änderungen von Massen) im laufenden Verfahren sind grün anzulegen.
+92 - 1.1.2014
+
+26
+
+400.11
+
+d.
+
+Planänderungen (inklusive Änderungen von Massen) im laufenden Verfahren sind grün anzulegen.
+
 6
 
 Sofern Ausnahmen beantragt werden, sind diese klar erkennbar auszuweisen
 und zu begründen.
+
 § 88
 Bauprofile
+1
 Das Aufstellen der Bauprofile soll den Nachbarn und weiteren Interessenten
 ermöglichen, sich eine Vorstellung über das Bauvorhaben zu machen. Für die
 Prüfung und Beurteilung des Projektes sind allein die Pläne und die darin enthaltenen Masse verbindlich.
@@ -1469,15 +1502,6 @@ Bauten über der Erde sind ausreichend zu profilieren. Die Höhe des Erdgeschoss
 Die Dachart (Steil- oder Flachdach) ist an allen Stangen mit Latten zu bezeichnen.
 3
 Bauten bis zu drei Geschossen sind vollständig zu profilieren. Bei Bauten mit
-
-1
-
-92 - 1.1.2014
-
-26
-
-400.11
-
 mehr als drei Geschossen, bei industriellen Anlagen, bei komplizierten Bauformen und anderen Spezialfällen bestimmt die Baubewilligunsbehörde die Art der
 Profilierung.
 4
@@ -1503,41 +1527,32 @@ d. Einbau von Heizanlagen und Öltanks in bestehende Bauten.
 e. Umorganisation von Fabrikanlagen, Einbau von Zwischengeschossen,
 Maschineneinrichtungen etc.
 2
-
 Analog dem ordentlichen Baubewilligungsverfahren sind für diese Bauvorhaben
 diejenigen Baugesuchsunterlagen einzureichen, die für die Beurteilung notwendig sind. Die Baubewilligungsbehörde kann weitere sachdienliche Unterlagen
 nachverlangen.
 
+27
 III.
 
+400.11
 Einfache Anfrage und Vorentscheid
 
 § 90
 Einfache Anfrage (ohne Publikation)
+1
 Vor Einreichung eines Baugesuches kann auf schriftliches Gesuch der Bauherrschaft ein schriftlicher Bericht zu einzelnen Fragen öffentlichrechtlicher Natur
 eines Bauvorhabens abgegeben werden.
 2
 Dem Gesuch sind die Unterlagen beizulegen, die zur Beurteilung erforderlich
 sind.
-
-1
-
 § 91
 Vorentscheid (mit Publikation)
 1
 Die Baubewilligungsbehörde kann um einen Vorentscheid ersucht werden,
 insbesondere über:
-
-27
-a.
-b.
-c.
-
-400.11
-die Zonenkonformität eines Bauvorhabens,
-die Baureife des Grundstückes sowie
-die Abstandsvorschriften (§ 95 RBG) und Baulinien.
-
+a. die Zonenkonformität eines Bauvorhabens,
+b. die Baureife des Grundstückes sowie
+c. die Abstandsvorschriften (§ 95 RBG) und Baulinien.
 2
 Für die Publikation sind dem Gesuch die notwendigen Angaben über Art,
 Zweck und Grösse des Projektes sowie der Situationsplan beizulegen.
@@ -1566,8 +1581,14 @@ g. Umfangreiche Bauplatzinstallationen mit Kantinen und Schlafbaracken.
 2
 
 Für forstliche Waldstrassen und Maschinenwege sowie für nicht-forstliche
-Kleinbauten und Kleinanlagen im W aldareal gelten die Vorschriften der kantonalen Waldgesetzgebung.
 
+92 - 1.1.2014
+
+28
+
+400.11
+
+Kleinbauten und Kleinanlagen im W aldareal gelten die Vorschriften der kantonalen Waldgesetzgebung.
 § 93
 Verfahren
 Gesuche sind mit den für die Beurteilung des Bauvorhabens notwendigen
@@ -1581,16 +1602,7 @@ Die Nachbarschaft kann innert 10 Tagen seit der Orientierung beim Gemeinderat Ei
 4
 Der Gemeinderat entscheidet über die Einsprachen. Gegen diesen Entscheid
 kann innert 10 Tagen bei der Baurekurskommission Beschwerde erhoben werden.
-1
-
-92 - 1.1.2014
-
-28
-
-400.11
-
 5
-
 Sind keine Einsprachen eingegangen oder aber eingegangene rechtskräftig
 entschieden, erteilt der Gemeinderat die Baubewilligung mit den notwendigen
 Nebenbestimmungen.
@@ -1599,6 +1611,8 @@ Die Bestimmungen der Raumplanungs- und Baugesetzgebung über Baubeginn,
 Baueinstellung sowie über die Verpflichtung, rechtswidrige oder entgegen den
 genehmigten Plänen erstellte Bauten und Anlagen entfernen bzw. abändern zu
 lassen, gelten entsprechend. Zuständig für den Vollzug ist der Gemeinderat.
+1
+
 § 93a 1
 Kompetenzdelegation
 Die Einwohnergemeinde kann gemäss § 77 Gemeindegesetz durch Gemeindereglement die Kompetenz zum Erlass von Verfügungen und Entscheiden im
@@ -1616,38 +1630,44 @@ a. Bauten und Anlagen, die nach der eidgenössischen Gesetzgebung nicht der
 kantonalen Bauhoheit unterliegen.
 b. Unterhaltsarbeiten an Bauten und Anlagen, sofern diese nicht in der Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach einheitlichem Plan liegen oder an geschützten Gebäuden vorgenommen werden.
 c. Geringfügige bauliche Änderungen im Innern von Gebäuden (ohne Aussenwirkung);
-d. Der Einbau von Haushaltapparaten und von Inneneinrichtungen nicht gewerblicher Art;
-e.2 Solaranlagen, sofern diese nicht in einer Kernzone, einer Ortsbildschutzzone, einer Denkmalschutzzone oder auf einem Kultur- oder Naturdenkmal von
-kantonaler oder nationaler Bedeutung errichtet werden sollen;
-f. Stützmauern bis maximal 1.20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen
-(bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung des
-Strasseneigentümers einzuholen.
-g. Im ortsüblichen Rahmen Anlagen der Garten- oder Aussenraumgestaltung
-wie W ege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartencheminées, Sandkästen und Planschbecken sowie ungedeckte Autoabstellpätze etc.
 
 1
 
 1
-2
 
 Ergänzung vom 18. Dezember 2012 (GS 37.1252), in Kraft seit 1. Februar 2013.
-Fassung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
 
 29
 
 400.11
 
-h.
+d.
 
+Der Einbau von Haushaltapparaten und von Inneneinrichtungen nicht gewerblicher Art;
+Solaranlagen, sofern diese nicht in einer Kernzone, einer Ortsbildschutzzone, einer Denkmalschutzzone oder auf einem Kultur- oder Naturdenkmal von
+kantonaler oder nationaler Bedeutung errichtet werden sollen;
+Stützmauern bis maximal 1.20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen
+(bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung des
+Strasseneigentümers einzuholen.
+Im ortsüblichen Rahmen Anlagen der Garten- oder Aussenraumgestaltung
+wie W ege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartencheminées, Sandkästen und Planschbecken sowie ungedeckte Autoabstellpätze etc.
 Umnutzungen in Gewerbezonen, falls dies mit geringen Auswirkungen auf
 Verkehr und Umwelt verbunden ist. Diese sind der Baubewilligungsbehörde
 anzuzeigen.
 
+e.1
+
+f.
+
+g.
+
+h.
+
 2
+
 Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht
 von der Einhaltung aller übrigen Bauvorschriften.
-
-§ 94a 1
+§ 94a 2
 Meldepflicht für Solaranlagen
 1
 Solaranlagen in Bau- und in Landwirtschaftszonen, die keiner Baubewilligung
@@ -1664,6 +1684,7 @@ Baurekurskommission)
 
 § 95
 Verfahren
+1
 Der Präsident oder die Präsidentin setzt zusammen mit dem Aktuariat die
 Sitzungstermine fest.
 2
@@ -1674,7 +1695,18 @@ Auf Verlangen einer Partei wird zu einer mündlichen Verhandlung geladen.
 4
 Bei der Beschlussfassung muss die Kommission vollzählig sein. Dringende
 Fälle können auf dem Zirkulationsweg entschieden werden.
+
 1
+2
+
+Fassung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
+Ergänzung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
+
+92 - 1.1.2014
+
+30
+
+400.11
 
 § 96
 Augenscheine
@@ -1694,29 +1726,27 @@ c. Anträge auf Entzug der aufschiebenden Wirkung.
 2
 3
 
-1
-
 Die übrigen verfahrensleitenden Entscheide trifft das Aktuariat.
 In allen anderen Fällen entscheidet die Kommission.
-Ergänzung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
 
-92 - 1.1.2014
+G.
 
-30
+Schlussbestimmungen
 
-400.11
-
-G. Schlussbestimmungen
 § 98
 Aufhebung bisherigen Rechts
 Durch diese Verordnung werden aufgehoben:
 a. die Regierungsverordnung vom 30. Dezember 1968 1 über die Baupolizeivorschriften;
-b. Verordnung vom 19. Mai 19922 über die Reduktionsfaktoren für Autoparkplätze.
+b. Verordnung vom 19. Mai 1992 2 über die Reduktionsfaktoren für Autoparkplätze.
 § 99
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Anhang 1-11
+Die Anhänge 1-11 werden in der gedruckten Version nicht publiziert. Sie sind
+unter http://www.baselland.ch/lex diesem Erlass beigefügt.
+Direkter Link:
+http://www.baselland.ch/fileadmin/baselland/files/docs/recht/sgs_4/400.11_anhang_1-11.pdf
 
 1
 2
@@ -1753,7 +1783,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Oktober 2013
+1. Januar 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
 
