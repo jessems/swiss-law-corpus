@@ -4,22 +4,22 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Ordonnance de l'OSAV du 27 août 2008 sur la détention des animaux de rente et des animaux domestiques (Ordonnance sur les animaux de rente et les animaux domestiques)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20081001-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance de l’OVF
+Ordonnance de l’OSAV
 sur la détention des animaux de rente
-et des animaux domestiques
+et des animaux domestiques1
 
 455.110.1
 
-du 27 août 2008 (Etat le 1er octobre 2008)
+du 27 août 2008 (Etat le 1er janvier 2014)
 
-L’Office vétérinaire fédéral,
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 209, al. 1, de l’ordonnance du 23 avril 2008 sur la protection des animaux
-(OPAn)1,
+(OPAn)2,3
 arrête:
 
 Chapitre 1
@@ -55,14 +55,16 @@ Sols perforés pour bovins
 
 maximale des fentes et le diamètre maximal des trous ainsi que la largeur minimale
 des pleins, en fonction du poids des bovins.
-2 Les grilles perforées couvrant les canaux d’évacuation, telles les grilles à barreaux
-
-profilées en T ou alvéolées, ne peuvent pas être utilisées sur de grandes surfaces,
-mais seulement sur la largeur d’un élément.
 
 RO 2008 4325
 1
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
+2
 RS 455.1
+3
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
 
 1
 
@@ -70,6 +72,10 @@ RS 455.1
 
 Protection de la nature et du paysage
 
+2 Les grilles perforées couvrant les canaux d’évacuation, telles les grilles à barreaux
+
+profilées en T ou alvéolées, ne peuvent pas être utilisées sur de grandes surfaces,
+mais seulement sur la largeur d’un élément.
 3 Dans les étables nouvellement aménagées, les grilles à barres rondes ne sont pas
 
 admises en stabulation libre et dans les cours d’exercice.
@@ -131,15 +137,14 @@ Exigences applicables aux abris, aux sols et au fourrage
 
 tous les animaux d’y trouver place en même temps. L’annexe 2, tableaux 1 à 3,
 indique la surface minimale que l’abri doit être en mesure de dispenser aux bovins,
-aux moutons et aux chèvres dans le cas où cet abri ne servirait qu’à la protection
-contre l’humidité et le froid et non à l’affouragement des animaux.
-
 2
 
-Détention des animaux de rente et des animaux domestiques
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
 
 455.110.1
 
+aux moutons et aux chèvres dans le cas où cet abri ne servirait qu’à la protection
+contre l’humidité et le froid et non à l’affouragement des animaux.
 2 Dans les régions d’estivage, si la surface exigée sous l’abri ne peut pas être atteinte
 
 et que les conditions météorologiques sont extrêmes, des mesures appropriées doivent être prises pour répondre au besoin de repos et de protection des animaux.
@@ -168,15 +173,43 @@ des circonstances.
 
 à l’étable avant la mise bas; durant les deux premières semaines qui suivent la naissance des jeunes, elles doivent avoir accès en permanence à un gîte.
 
-Section 3
+Section 34
 
-Journal des sorties
+Sorties5
 
+Art. 7a6
+
+Période d’affouragement d’hiver
+
+La période d’affouragement d’hiver s’étend du 1er novembre au 30 avril.
 Art. 8
+
+Journal des sorties7
+
 1 Les sorties des bovins et des chèvres détenus à l’attache et celles des chevaux
 
 doivent être inscrites dans le journal des sorties dans les trois jours au plus tard.
 2 Si les animaux sortent en groupes, les sorties peuvent être inscrites par groupe.
+
+4
+5
+6
+7
+
+Anciennement avant l’art. 8.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
+Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
+
+3
+
+455.110.1
+
+Protection de la nature et du paysage
+
 3 Si pendant un laps de temps déterminé un animal ou un groupe d’animaux ont la
 
 possibilité de sortir en permanence, le journal des sorties ne doit mentionner que le
@@ -190,12 +223,6 @@ les dimensions minimales fixées à l’annexe 1, tableau 7, ch. 31, OPAn.
 d, OPAn doivent être inscrites dans le journal des sorties en indiquant les motifs et,
 dans les cas énumérés aux let. c et d, également le lieu d’activité et le type d’activité
 des chevaux en question.
-
-3
-
-455.110.1
-
-Protection de la nature et du paysage
 
 Chapitre 3
 Section 1
@@ -236,6 +263,10 @@ tif approprié, p. ex. un râtelier.
 permis de limiter la ration quotidienne d’un autre fourrage approprié garantissant
 l’approvisionnement en fibres brutes.
 
+4
+
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
+
 Section 2
 
 Détention à l’attache
@@ -243,6 +274,8 @@ Détention à l’attache
 Art. 12
 
 Dispositifs d’attache
+
+455.110.1
 
 1 Les dispositifs d’attache doivent remplir les exigences suivantes:
 
@@ -262,14 +295,7 @@ pour se lécher.
 
 étables nouvellement aménagées. Les colliers défectueux de ce type doivent être
 remplacés par des systèmes d’attache appropriés.
-
-4
-
-Détention des animaux de rente et des animaux domestiques
-
 Art. 13
-
-455.110.1
 
 Sorties des taureaux d’élevage détenus à l’attache
 
@@ -307,7 +333,13 @@ crèche côté animal.
 
 tion ou à la fixation des animaux ne doivent pas être utilisés pour empêcher les
 animaux d’accéder à la crèche.
+
+5
+
+455.110.1
 Art. 15
+
+Protection de la nature et du paysage
 
 Grilles prolongeant la couche
 
@@ -328,13 +360,6 @@ Logettes
 rebord garde-litière et l’arrêtoir d’épaule, la longueur minimale fixée à l’annexe 3 de
 la présente ordonnance proportionnellement à la longueur totale exigée pour les
 logettes à l’annexe 1, tableau 1, ch. 322 et 323, OPAn.
-
-5
-
-455.110.1
-
-Protection de la nature et du paysage
-
 2 Pour les bovins d’un poids de plus de 400 kg, l’espace de dégagement entre le
 
 niveau de la couche et les bat-flanc des logettes doit être de 40 cm au moins.
@@ -376,7 +401,14 @@ larges de 80 à 120 cm ne doit pas dépasser 6 m au maximum.
 
 une largeur d’au moins 240 cm lorsque des abreuvoirs, des pierres à lécher ou des
 brosses à gratter y sont installés.
+
+6
+
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
+
 Art. 18
+
+455.110.1
 
 Aire d’affouragement
 
@@ -387,19 +419,13 @@ permanence, il est permis de détenir au plus 2,5 animaux pour une place à la m
 
 lorsque chaque animal dispose d’au moins une place à la mangeoire; la fixation
 individuelle d’animaux sous surveillance est réservée.
-Art. 19
+Art. 198
 
-Abreuvoirs à tétine
+Abreuvoirs à sucette
 
-L’emploi d’abreuvoirs à tétines n’est pas admis.
-
-6
-
-Détention des animaux de rente et des animaux domestiques
-
+L’emploi d’abreuvoirs à sucette ou d’abreuvoirs à pipette pour l’abreuvement en eau
+n’est pas admis.
 Art. 20
-
-455.110.1
 
 Box de mise bas
 
@@ -424,6 +450,17 @@ Soins
 
 Les buffles et les yacks doivent avoir tous les jours accès à un objet adéquat ou à un
 dispositif leur permettant de se gratter.
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3787).
+
+7
+
+455.110.1
+
+Protection de la nature et du paysage
 
 Chapitre 4
 
@@ -467,12 +504,6 @@ par l’autorisation des systèmes de stabulation fabriqués en séries.
 automatiques de bouillie par tuyau est stoppé, le nombre d’animaux par place à la
 mangeoire doit être réduit au nombre fixé pour les distributeurs automatiques
 d’aliments secs.
-7
-
-455.110.1
-
-Protection de la nature et du paysage
-
 4 Toutes
 
 les bordures des systèmes de distribution automatique d’aliments avec
@@ -502,6 +533,12 @@ ration enrichie de fourrage grossier ou si du fourrage est librement à leur dis
 
 dispositifs appropriés tels que des râteliers, des auges ou des automates spéciaux.
 Ces dispositifs doivent contenir en permanence du matériel d’occupation utilisable.
+8
+
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
+
+455.110.1
+
 3 Si le matériel servant à l’occupation des porcs est déposé à même le sol, il faut
 
 veiller à ce qu’il soit toujours réparti en quantité suffisante pour que les animaux
@@ -527,13 +564,6 @@ Box de mise bas
 
 la truie seulement entre le moment où débute la construction du nid et celui, au plus
 tard, qui marque la fin du troisième jour suivant la mise bas. Le détenteur doit consigner quelle truie a été fixée et pour quelles raisons.
-
-8
-
-Détention des animaux de rente et des animaux domestiques
-
-455.110.1
-
 2 Pour la construction d’un nid, seul le matériel que la truie peut tenir et transporter
 
 avec sa gueule est approprié. Ne sont pas appropriées les matières telles que les
@@ -572,6 +602,12 @@ d.
 
 9 °C pour les porcs à partir de 60 kg.
 
+9
+
+455.110.1
+
+Protection de la nature et du paysage
+
 2 Durant les trois premiers jours qui suivent la naissance des porcelets, la tempéra-
 
 ture dans le nid doit être de 30 °C au moins.
@@ -596,13 +632,7 @@ directement sur les animaux, telles des douches ou des bauges.
 3 Pour les porcs détenus en plein air, il faut prévoir à partir d’une température de
 
 25 °C à l’ombre une bauge et en cas de fort ensoleillement une aire ombragée suffisamment vaste en dehors des cabanes de repos.
-
-9
-
-455.110.1
 Art. 29
-
-Protection de la nature et du paysage
 
 Ponçage de la pointe des dents
 
@@ -624,7 +654,13 @@ et aux chèvres.
 tonte doit être choisi de manière à ce que l’épaisseur de la toison soit adaptée aux
 conditions météorologiques.
 
+10
+
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
+
 Chapitre 6
+
+455.110.1
 
 Lamas et alpagas
 
@@ -667,9 +703,6 @@ verglas risquant de provoquer la chute des chevaux sur l’aire de sortie.
 2 En cas d’activité intense des insectes, la sortie des chevaux doit être différée à la
 
 nuit ou aux premières heures du jour.
-10
-
-Détention des animaux de rente et des animaux domestiques
 
 Chapitre 8
 
@@ -678,8 +711,6 @@ Lapins
 Art. 33
 
 Zones obscurcies
-
-455.110.1
 
 L’obscurcissement de certaines zones peut être obtenu de différentes manières – en
 utilisant p. ex. des surfaces surélevées ou une autre structure fermée en haut, ou en
@@ -693,24 +724,30 @@ Les enclos sans litière ne sont admis que dans les locaux où la température d
 ne tombe pas au-dessous de 10 °C et où il n’y a pas de courants d’air dans les zones
 où séjournent les animaux.
 
+11
+
+455.110.1
+
 Chapitre 9
+
+Protection de la nature et du paysage
 
 Entrée en vigueur
 
 Art. 35
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-11
+12
+
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
 
 455.110.1
-
-Protection de la nature et du paysage
 
 Annexe 1
 (art. 3, al. 1, et 4, al. 1)
 
 Largeur des fentes et diamètre des trous des sols perforés
-1 Bovins2
+1 Bovins9
 Sols perforés
 
 Catégorie de poids
@@ -765,18 +802,18 @@ Animaux de plus de 400 kg
 
 La longueur des alvéoles ne doit pas dépasser 90 mm.
 
-2
+9
 
 RO 2009 5389
-
-12
 
 28
 22
 
+13
+
 455.110.1
 
-Détention des animaux de rente et des animaux domestiques
+Protection de la nature et du paysage
 
 2 Porcs
 Sols perforés
@@ -827,6 +864,8 @@ truies/verrats
 1
 2
 
+14
+
 moins de 2 ou
 entre 4 et 5
 moins de 4 ou
@@ -841,11 +880,9 @@ grilles en fonte et des grilles en matière synthétique dont la largeur des fen
 grilles en fonte ou en matière synthétique dont les fentes ont une largeur de 9 mm au
 maximum.
 
-13
-
 455.110.1
 
-Protection de la nature et du paysage
+Détention des animaux de rente et des animaux domestiques. O de l’OSAV
 
 Annexe 2
 (art. 6, al. 1)
@@ -988,17 +1025,17 @@ par animal, m2
 
 1
 
-14
-
 0,7
 
 0,8
 
 Pour les femelles, le poids déterminant est celui de la femelle non gestante.
 
+15
+
 455.110.1
 
-Détention des animaux de rente et des animaux domestiques
+Protection de la nature et du paysage
 
 Annexe 3
 (art. 16, al. 1)
@@ -1048,15 +1085,9 @@ logettes opposées
 160
 180
 
+16
+
 160
 190
 210
 240
-
-15
-
-455.110.1
-
-16
-
-Protection de la nature et du paysage
