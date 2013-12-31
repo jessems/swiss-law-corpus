@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "153.111"
-title: "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
+title: "Finanzhaushaltsverordnung für die Bezirke und Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82371/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden[^1]
+# Finanzhaushaltsverordnung für die Bezirke und Gemeinden (FHV-BG)[^1]
 
 (Vom 19. Dezember 1995)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 Abs. 2 des Gesetzes über den Finanzhaushalt der Bezirke und Gemeinden vom 27. Januar 1994,[^2]
+gestützt auf § 46 Abs. 2 des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden vom 27. Januar 1994,[^2]
 
 beschliesst:
 
@@ -253,8 +253,8 @@ Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
 
 <sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^5]
 
-[^1]: GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c).
+[^1]: GS 19-84 mit Änderungen vom 22. November 2011 (GS 23-17), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 153.100.
 [^3]: Abs. 1 Bst. a in der Fassung vom 26. März 2013.
 [^4]: Fassung vom 22. November 2011.
-[^5]: Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011 (Abl 2011 2434) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
+[^5]: Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
