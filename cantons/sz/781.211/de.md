@@ -1,35 +1,39 @@
 ---
 jurisdiction: "SZ"
 number: "781.211"
-title: "Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession"
+title: "Vollzugsverordnung zur Verordnung über die Personenbeförderung"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/84324/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17071"
 format: "pdf"
 ---
 
 781.211
-Vollzugsverordnung zur Verordnung über die Personenbeförderungskonzession 1
+Vollzugsverordnung zur Verordnung über die Personenbeförderung
+
+1
+
 (Vom 22. April 1997)
 
-Der Regierungsrat,
-in Ausführung von Art. 36 der Verordnung über die Personenbeförderung vom
-4. November 2009 (VPB), 2
+Der Regierungsrat des Kantons Schwyz,
+gestützt auf § 29 des Gesetzes über die Organisation des Regierungsrates und
+der kantonalen Verwaltung vom 27. November 1986 2 sowie in Ausführung von
+Art. 36 und Art. 53 Abs. 6 der Verordnung über die Personenbeförderungskonzession vom 25. November 1998, 3
 
 beschliesst:
-§13
+§14
 
 Zuständigkeit
 
-1
 Das Baudepartement entscheidet über Bewilligungen gemäss Art. 7 und
 Art. 30 - 35 VPB.
 2
 Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder Schiffe obliegt der nach
 der Gesetzgebung zuständigen kantonalen Behörde.
+1
 
-§24
+§25
 
 Gesuche
 
@@ -58,26 +62,26 @@ Schiffe;
 Das Baudepartement kann weitere zweckdienliche Angaben verlangen.
 1
 
+SRSZ 1.1.2015
+
+1
+
+781.211
 §3
 
 Fahrbetrieb
 
 Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
-SRSZ 1.2.2014
-
-1
-
-781.211
-§45
+§46
 
 Unterhalts- und Meldepflicht
 
+1
 Die verwendeten Fahrzeuge und Schiffe sind ständig in gutem Zustand zu
 halten.
 2
 Der Wechsel des Fahrzeuges oder Schiffes sowie andere wesentliche Änderungen, die Angaben gemäss § 2 betreffen, sind dem Baudepartement umgehend zu
 melden.
-1
 
 §5
 
@@ -90,8 +94,8 @@ Bewilligung schriftlich dem Baudepartement.
 Gebühren
 
 Es ist die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz 6 anwendbar.
-§77
+Schwyz 7 anwendbar.
+§78
 
 Übergangsbestimmungen zur Änderung vom 5. November 2013
 
@@ -105,8 +109,8 @@ Gesuche, die vor dem Inkrafttreten dieser Änderung eingereicht wurden, werden n
 
 Beschwerde
 
-Gegen Verfügungen des Baudepartementes kann nach der Bestimmungen der
-Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 8 beim Regierungsrat Beschwerde geführt werden.
+Gegen Verfügungen des Baudepartementes kann nach den Bestimmungen des
+Verwaltungsrechtspflegegesetzes vom 6. Juni 19749 beim Regierungsrat Beschwerde geführt werden.
 §9
 
 Inkrafttreten
@@ -114,29 +118,41 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft. 9
+Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft. 10
 1
 
 1
 
-Abl 1997 645 mit Änderungen vom 14. Dezember 1999 (Abl 1999 1895) und vom 5. Dezember 2013 (GS 23-86).
+Abl 1997 645 mit Änderungen vom 14. Dezember 1999 (Abl 1999 1895), vom 5. November
+2013 (GS 23-86) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
+23-97).
 2
-SR 745.11.
+SRSZ 143.110.
 3
+SR 744.11.
+4
+5
+6
+
+2
 
 Fassung vom 5. November 2013.
 Abs. 2 Ziff. 10 in der Fassung vom 5. November 2013.
-5
 Fassung vom 5. November 2013.
-6
-SRSZ 173.111.
-7
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 5. November 2013.
-8
-SRSZ 234.110.
-9
-2. Mai 1997; Änderungen vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895) und
-vom 5. November 2013 am 1. Dezember 2013 (Abl 2013 2600) in Kraft getreten.
-4
 
-2
+781.211
+7
+
+SRSZ 173.111.
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 5. November 2013.
+9
+SRSZ 234.110.
+10
+2. Mai 1997; Änderungen vom 14. Dezember 1999 am 1. Januar 2000 (Abl 1999 1895), vom
+5. November 2013 am 1. Dezember 2013 (Abl 2013 2600) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
+8
+
+SRSZ 1.1.2015
+
+3
