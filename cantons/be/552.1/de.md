@@ -3,158 +3,339 @@ jurisdiction: "BE"
 number: "552.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/111489/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/111502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20743"
 format: "pdf"
 ---
 
+1
+
 552.1
-20. Juni 1996
 
 Gesetz
 über die Kantonspolizei (KPG)
+vom 20.06.1996 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-1. Aufgaben
+
+1 Aufgaben
 Art. 1
+1
 Die Kantonspolizei erfüllt die ihr durch die Gesetzgebung übertragenen Aufgaben.
-2. Allgemeine Bestimmungen
+
+2 Allgemeine Bestimmungen
 Art. 2
 Unterstellung, Führung
-Die Kantonspolizei ist der Polizei- und Militärdirektion unterstellt und steht unter der Aufsicht des
-Regierungsrates. Sie wird von der Kommandantin oder dem Kommandanten geführt.
+1
+Die Kantonspolizei ist der Polizei- und Militärdirektion unterstellt und steht unter der Aufsicht des Regierungsrates. Sie wird von der Kommandantin oder
+dem Kommandanten geführt.
 Art. 3
 Personelle und sachliche Mittel
-1 Der Kantonspolizei werden die für die Erfüllung ihrer Aufgaben erforderlichen personellen und
+1
+Der Kantonspolizei werden die für die Erfüllung ihrer Aufgaben erforderlichen
+personellen und sachlichen Mittel zur Verfügung gestellt.
+2
 
-sachlichen Mittel zur Verfügung gestellt.
-2 Es ist darauf zu achten, dass die Kantonspolizei auf allen Stufen eine angemessene Anzahl
-
-Mitarbeiterinnen und Mitarbeiter französischer Sprache beschäftigt.
+Es ist darauf zu achten, dass die Kantonspolizei auf allen Stufen eine angemessene Anzahl Mitarbeiterinnen und Mitarbeiter französischer Sprache beschäftigt.
 Art. 4
 Unterstützung von Tätigkeiten im Interesse der Kantonspolizei
-1 Der Kanton kann an die Kosten des Diensthunde-, Sport- und Polizeimusikwesens Beiträge leisten.
-2 Die Polizei- und Militärdirektion kann mit Vereinen, welche die Förderung von Tätigkeiten gemäss
+1
+Der Kanton kann an die Kosten des Diensthunde-, Sport- und Polizeimusikwesens sowie an andere ähnliche Tätigkeiten im Interesse der Kantonspolizei
+Beiträge leisten. *
+2
 
-Absatz 1 bezwecken, Verträge abschliessen, welche die Pflichten des Vereins und die Beitragsleistungen
-des Kantons regeln. Vorbehalten bleibt die Genehmigung durch das finanzkompetente Organ.
-3. Dienstrechtliche Bestimmungen
+Die Polizei- und Militärdirektion kann mit Vereinen, welche die Förderung von
+Tätigkeiten gemäss Absatz 1 bezwecken, Verträge abschliessen, welche die
+Pflichten des Vereins und die Beitragsleistungen des Kantons regeln. Vorbehalten bleibt die Genehmigung durch das finanzkompetente Organ.
+* Änderungstabellen am Schluss des Erlasses
+96-123
+
+552.1
+
+2
+
+3 Dienstrechtliche Bestimmungen
 Art. 5
 Allgemeines
-Für das Dienstverhältnis der Mitarbeiterinnen und Mitarbeiter der Kantonspolizei gilt das allgemeine
-Personalrecht, soweit die Polizeigesetzgebung keine abweichenden Bestimmungen vorsieht.
-Art. 6
-Aufnahmebedingungen
-1 In den Polizeidienst kann aufgenommen werden, wer das Schweizer Bürgerrecht besitzt, die
+1
+Für das Dienstverhältnis der Mitarbeiterinnen und Mitarbeiter der Kantonspolizei gilt das allgemeine Personalrecht, soweit die Polizeigesetzgebung keine
+abweichenden Bestimmungen vorsieht.
+Art. 6 *
+Anstellungsbedingungen
+1
+In den Polizei- oder Sicherheitsassistentendienst kann aufgenommen werden,
+wer das Schweizer Bürgerrecht besitzt, die erforderlichen geistigen, charakterlichen und körperlichen Voraussetzungen erfüllt, einen guten Leumund hat und
+eine Polizeischule oder eine Sicherheitsassistentenschule mit Erfolg besucht
+hat.
+2
 
-erforderlichen geistigen, charakterlichen und körperlichen Voraussetzungen erfüllt und eine polizeiliche
-Grundschulung abgeschlossen hat.
-2 Der Regierungsrat erlässt die näheren Bestimmungen über die Aufnahme in den Polizeidienst. Er kann
+Der Regierungsrat regelt das Nähere zu den Anstellungsbedingungen durch
+Verordnung. Er kann Ausnahmen von den Erfordernissen des Schweizer Bürgerrechts und einer bestandenen polizeilichen Grundschulung vorsehen.
+Art. 7 *
+Anstellung, Kündigung
+1
+Die Kommandantin oder der Kommandant, die Stellvertreterin oder der Stellvertreter werden vom Regierungsrat angestellt. Für die Anstellung der übrigen
+Mitarbeiterinnen und Mitarbeiter der Kantonspolizei ist die Polizei- und Militärdirektion zuständig.
+2
 
-Ausnahmen von den Erfordernissen des Schweizer Bürgerrechts und einer bestandenen polizeilichen
-Grundschulung vorsehen.
-Art. 7
-Ernennung, Vereidigung
+Die Mitarbeiterinnen und Mitarbeiter im Polizei- oder Sicherheitsassistentendienst werden von der Polizei- und Militärdirektorin bzw. vom Polizei- und Militärdirektor vereidigt.
+3
 
-1 Die Kommandantin oder der Kommandant, die Stellvertreterin oder der Stellvertreter sowie die
-
-Abteilungsvorsteherinnen und -vorsteher werden vom Regierungsrat ernannt. Für die Ernennung der
-übrigen Mitarbeiterinnen und Mitarbeiter der Kantonspolizei ist die Polizei- und Militärdirektion zuständig.
-2 Die Mitarbeiterinnen und Mitarbeiter im Polizeidienst werden von der Polizei- und Militärdirektorin bzw.
-
-vom Polizei- und Militärdirektor vor dem Amtsantritt vereidigt.
+Das Arbeitsverhältnis kann aus Gründen, welche den guten Leumund beeinträchtigen, unter Einhaltung einer Frist von sieben Tagen auch vor Stellenantritt
+gekündigt werden. Die Kündigungsfrist beginnt mit dem Zugang der Kündigung.
 Art. 8
 Dienstausübung
-1 Der Polizeidienst erfolgt in der Regel in Uniform und bewaffnet, soweit die Kommandantin oder der
+1
+Der Polizei- und Sicherheitsassistentendienst erfolgt in der Regel in Uniform
+und bewaffnet, soweit die Kommandantin oder der Kommandant nicht etwas
+anderes bestimmt. *
+2
 
-Kommandant nicht etwas anderes bestimmt.
-2 Die Uniform wird auf Kosten des Kantons abgegeben. Die Abgabe der Waffen und der übrigen
+Die Uniform wird auf Kosten des Kantons abgegeben. Die Abgabe der Waffen
+und der übrigen Ausrüstung erfolgt leihweise.
 
-Ausrüstung erfolgt leihweise.
+3
+
+552.1
+
 Art. 9
 Dienstort, Versetzung
-Die Kommandantin oder der Kommandant kann einen Dienstort oder die Versetzung anordnen, soweit es
-der Dienst oder der zweckmässige und wirtschaftliche Personaleinsatz erfordern. Dabei ist nach
-Möglichkeit auf die persönlichen Verhältnisse der Betroffenen Rücksicht zu nehmen.
+1
+Die Kommandantin oder der Kommandant kann einen Dienstort oder die Versetzung anordnen, soweit es der Dienst oder der zweckmässige und wirtschaftliche Personaleinsatz erfordern. Dabei ist nach Möglichkeit auf die persönlichen Verhältnisse der Betroffenen Rücksicht zu nehmen.
 Art. 10
-Bereitschaft
-1 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei können in besonderen Fällen auch in der
+Bereitschaft, Handeln in dienstfreier Zeit *
+1
+Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei können in besonderen Fällen auch in der dienstfreien Zeit aufgeboten werden.
+2
 
-dienstfreien Zeit aufgeboten werden.
-2 Die Kommandantin oder der Kommandant kann in aussergewöhnlichen Fällen die gesamte
+Die Kommandantin oder der Kommandant kann in aussergewöhnlichen Fällen die gesamte Kantonspolizei oder Teile davon in erhöhte Bereitschaft stellen.
+3
 
-Kantonspolizei oder Teile davon in erhöhte Bereitschaft stellen.
-3 In der Regel wird Pikettdienst (Bereitschaftsdienst, Präsenzdienst) durch zusätzliche Freizeit
+In der Regel wird Pikettdienst (Bereitschaftsdienst, Präsenzdienst) durch zusätzliche Freizeit ausgeglichen. Die Kommandantin oder der Kommandant
+kann in einem Dienstbefehl auch die Entschädigung gemäss den Bestimmungen des allgemeinen Personalrechts vorsehen.
+4
 
-ausgeglichen. Die Kommandantin oder der Kommandant kann in einem Dienstbefehl auch die
-Entschädigung gemäss den Bestimmungen des allgemeinen Personalrechts vorsehen.
-Art. 11
+Polizeiangehörige sind auch in der dienstfreien Zeit zu polizeilichem Handeln
+im Kantonsgebiet berechtigt, wenn Verbrechen oder Vergehen oder erhebliche
+Gefährdungen Anlass dazu geben und im Dienst befindliche Polizeiangehörige
+nicht innert nützlicher Frist verfügbar sind. *
+Art. 11 *
 Wohnsitzpflicht
-1 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei haben im Kanton Bern Wohnsitz zu nehmen.
-2 Die Kommandantin oder der Kommandant kann Ausnahmen von der Wohnsitzpflicht bewilligen. Sie
+1
+Den Mitarbeiterinnen und Mitarbeitern der Kantonpolizei steht die Wahl ihres
+Wohnsitzes grundsätzlich frei.
+2
 
-oder er kann in dienstlich begründeten Einzelfällen die Wohnsitzpflicht enger fassen oder eine Mitarbeiterin
-oder einen Mitarbeiter zum Bezug einer genau bezeichneten Wohnung verpflichten.
+Die Kommandantin oder der Kommandant kann Mitarbeiterinnen und Mitarbeiter der Kantonspolizei in dienstlich begründeten Fällen zur Wohnsitznahme
+im Kanton Bern oder in dessen unmittelbaren Umgebung verpflichten. Aus
+wichtigen dienstlichen Gründen kann sie oder er die Wohnsitzpflicht enger fassen.
 Art. 12
 Sachschäden
-1 Sachschäden, die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei in Ausübung der dienstlichen
+1
+Sachschäden, die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei in Ausübung der dienstlichen Tätigkeit ohne überwiegendes Selbstverschulden erleiden, werden vom Kanton ersetzt.
+2
 
-Tätigkeit ohne überwiegendes Selbstverschulden erleiden, werden vom Kanton ersetzt.
-2 Ansprüche gegenüber Dritten, die für den ersetzten Schaden haften, gehen auf den Kanton über.
+Ansprüche gegenüber Dritten, die für den ersetzten Schaden haften, gehen
+auf den Kanton über.
 
-Art. 13 [Fassung vom 14. 9. 2004]
+552.1
+
+4
+
+Art. 13 *
 Rechtsschutz
-1 Die Kommandantin oder der Kommandant gewährt den Mitarbeiterinnen und Mitarbeitern der
-
-Kantonspolizei auf Gesuch hin unentgeltlichen Rechtsschutz, wenn im Zusammenhang mit der Erfüllung
-ihrer dienstlichen Aufgaben
+1
+Die Kommandantin oder der Kommandant gewährt den Mitarbeiterinnen und
+Mitarbeitern der Kantonspolizei auf Gesuch hin unentgeltlichen Rechtsschutz,
+wenn im Zusammenhang mit der Erfüllung ihrer dienstlichen Aufgaben
 a
+b
 
 gegen sie ein Strafverfahren eröffnet wird oder
-
-b
-
 sich zur Wahrung ihrer Rechte das Beschreiten des Rechtsweges als notwendig erweist.
-
-2 Kein Rechtsschutz wird gewährt, wenn
-
+2
+Kein Rechtsschutz wird gewährt, wenn
 a
-
-der Kanton Gegenpartei ist,
-
 b
-
-die Kantonspolizei die Mitarbeiterin oder den Mitarbeiter angezeigt hat,
-
 c
 
+der Kanton Gegenpartei ist,
+die Kantonspolizei die Mitarbeiterin oder den Mitarbeiter angezeigt hat,
 es sich um geringfügige Fälle handelt.
+3
+Die Kosten können ganz oder teilweise zurückgefordert werden, wenn die
+Mitarbeiterin oder der Mitarbeiter strafrechtlich verurteilt worden ist oder Pflichten vorsätzlich oder grobfahrlässig verletzt hat.
+Art. 13a * Mitteilung von dienstlichen Wahrnehmungen
+1
+Wahrnehmungen aus der polizeilichen Ermittlungstätigkeit gegen eine Mitarbeiterin oder einen Mitarbeiter der Kantonspolizei sind der Anstellungsbehörde
+mitzuteilen.
+2
 
-3 Die Kosten können ganz oder teilweise zurückgefordert werden, wenn die Mitarbeiterin oder der
+Die Ermittlungstätigkeit nach Absatz 1 muss sich auf ein Verbrechen oder
+Vergehen oder auf eine wiederholt begangene Übertretung beziehen, welche
+die Berufsausübung der Mitarbeiterin oder des Mitarbeiters beeinträchtigt.
 
-Mitarbeiter strafrechtlich verurteilt worden ist oder Pflichten vorsätzlich oder grobfahrlässig verletzt hat.
-4. Schlussbestimmungen
+4 Schlussbestimmungen
 Art. 14
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Gesetz vom 6. Mai 1906 betreffend das bernische Polizeikorps
-2. Dekret vom 9. September 1981 über das Polizeikorps des Kantons Bern
+1.
+2.
+
+Gesetz vom 6. Mai 1906 betreffend das bernische Polizeikorps
+Dekret vom 9. September 1981 über das Polizeikorps des Kantons Bern
+
 Art. 15
 Inkrafttreten
+1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 Bern, 20. Juni 1996
+
 Im Namen des Grossen Rates
 Der Präsident: Kaufmann
 Der Staatsschreiber: Nuspliger
+
+5
+
+552.1
+
 RRB Nr. 2972 vom 4. Dezember 1996:
 Inkraftsetzung auf den 1. Januar 1997, mit Ausnahme von Artikel 14 Ziffer 1
 RRB Nr. 2033 vom 3. September 1997:
-Artikel 14 Ziffer 1 des genannten Gesetzes wird auf den 1. Januar 1998 in Kraft gesetzt.
-Anhang
-20.6.1996 G
-BAG 96–123, in Kraft am 1. 1. 1997
+Artikel 14 Ziffer 1 des genannten Gesetzes wird auf den 1. Januar 1998 in Kraft
+gesetzt.
+
+552.1
+
+6
+
+Änderungstabelle - nach Beschluss
+Beschluss
+20.06.1996
+14.09.2004
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+
+Inkrafttreten
+01.01.1997
+01.04.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlass
+Art. 13
+Art. 4 Abs. 1
+Art. 6
+Art. 7
+Art. 8 Abs. 1
+Art. 10
+Art. 10 Abs. 4
+Art. 11
+Art. 13a
+
 Änderung
-14.9.2004 G
-BAG 05–16, in Kraft am 1. 4. 2005
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+
+BAG-Fundstelle
+96-123
+05-16
+13-88
+13-88
+13-88
+13-88
+13-88
+13-88
+13-88
+13-88
+
+7
+
+552.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 4 Abs. 1
+Art. 6
+Art. 7
+Art. 8 Abs. 1
+Art. 10
+Art. 10 Abs. 4
+Art. 11
+Art. 13
+Art. 13a
+
+Beschluss
+20.06.1996
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+05.06.2013
+14.09.2004
+05.06.2013
+
+Inkrafttreten
+01.01.1997
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.04.2005
+01.01.2014
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+96-123
+13-88
+13-88
+13-88
+13-88
+13-88
+13-88
+13-88
+05-16
+13-88
