@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di medici e laboratori1
 
 818.141.11
 
-del 13 gennaio 1999 (Stato 1° novembre 2012)
+del 13 gennaio 1999 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19992
@@ -81,13 +81,12 @@ La presente ordinanza entra in vigore il 1° marzo 1999.
 
 818.141.11
 
-Dichiarazioni di medici e laboratori
+Dichiarazioni di medici e laboratori. O del DFI
 
 Allegato 14
 (art. 1)
 
 Dichiarazioni che permettono l’identificazione delle persone
-(Stato gennaio 2011)
 Elenco delle dichiarazioni che i medici e i laboratori devono sempre effettuare in
 modo da permettere l’identificazione delle persone (con cognome e nome della
 persona interessata).
@@ -102,11 +101,13 @@ Dichiarazione del laboratorio
 – Botulismo
 
 – Clostridium botulinum, Clostridium
-botulinum-Toxin
+botulinum-tossina
 
 – Difterite
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae e altri
+corinebatteri che producono la tossina
+(C. ulcerans, C. pseudotuberculosis)
 
 – Febbri emorragiche virali/
 febbre gialla
@@ -160,11 +161,15 @@ tuberculosis
 – Vaiolo (Variola/Vaccinia)
 
 – Virus del vaiolo (Variola/Vaccinia)
+– Escherichia coli enteroemorragica,
+EHEC, VTEC o STEC
+– Legionella
+– Listeria monocytogenes
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5515).
+Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3847).
 
 3
 
@@ -176,7 +181,6 @@ Lotta contro le malattie
 
 Dichiarazione del laboratorio
 
-– Legionella
 – Salmonella
 – Trichinella spiralis
 – Virus dell’epatite A
@@ -188,18 +192,16 @@ a
 
 4
 
-senza Influenza A(H1N1), apparsa per la prima volta in aprile 2009
+senza Influenza A (H1N1), apparsa per la prima volta nell’aprile 2009
 
-Dichiarazioni di medici e laboratori
+Dichiarazioni di medici e laboratori. O del DFI
 
 818.141.11
 Allegato 25
 (art. 2)
 
 Prime dichiarazioni dei medici
-(Stato gennaio 2011)
-Elenco delle osservazioni che i medici che lavorano negli ospedali devono dichiarare
-di propria iniziativa ai medici cantonali competenti.
+Elenco A delle osservazioni che i medici che lavorano negli ospedali devono dichiarare di propria iniziativa ai medici cantonali competenti.
 Oggetto
 
 Criteri di dichiarazione e altre indicazioni necessarie
@@ -254,10 +256,10 @@ b
 5
 
 di un collega con un titolo di specialista FMH per le malattie infettive (o medicina tropicale e medicina di viaggio)
-senza influenza A(H1N1), apparsa per la prima volta in aprile 2009
+senza influenza A (H1N1), apparsa per la prima volta nell’aprile 2009
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5515).
+Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3847).
 
 5
 
@@ -265,13 +267,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° 
 
 Lotta contro le malattie
 
-Elenco delle osservazioni che i medici devono dichiarare di propria iniziativa ai
+Elenco B delle osservazioni che i medici devono dichiarare di propria iniziativa ai
 medici cantonali competenti.
 Oggetto
 
 Criteri di dichiarazione e altre indicazioni necessarie
 
-Dichiarare entro un giorno
+1. Dichiarare entro un giorno
 Aumento delle
 osservazioni o evento
 particolare
@@ -282,7 +284,7 @@ sottostanno all’obbligo di dichiarazione.
 
 Difterite
 
-somministrazione di antitossina.
+sospetto clinico di difterite respiratoria.
 
 sospetto clinico. Indicare la diagnosi e i Paesi visitati.
 Febbre gialla e altre
@@ -313,7 +315,7 @@ Tularemia
 
 sospetto clinico.
 
-Dichiarare entro una settimana
+2. Dichiarare entro una settimana
 Malattia di
 Creutzfeldt-Jakob
 
@@ -339,22 +341,20 @@ reazione positiva alla tubercolina).
 
 6
 
+Dichiarazioni di medici e laboratori. O del DFI
+
 818.141.11
-
-Dichiarazioni di medici e laboratori
-
 Allegato 36
 (art. 3)
 
 Dichiarazioni dei laboratori
-(Stato gennaio 2011)
 Elenco delle osservazioni che i laboratori devono dichiarare di propria iniziativa ai
 medici cantonali competenti e all’UFSP.
 Metodoa
 
 Commento e altri dati necessari
 
-Dichiarare entro due ore; via telefono
+1. Dichiarare entro due ore; via telefono
 B. anthracis
 
 C G A
@@ -384,8 +384,8 @@ C G A
 
 S
 
-IgM o sieroconversione, agente, data del
-prelievo.
+IgM o sieroconversione, agente, data
+del prelievo.
 
 SARS-Coronavirus
 
@@ -395,9 +395,8 @@ S
 
 data del prelievo, materiale; devono essere
 dichiarati sia i risultati positivi (entro
-2 ore) che negativi (entro un giorno); le
-prove vanno inviate al centro di referenza
-indicato dall’UFSP.
+2 ore) sia quelli negativi (entro un giorno);
+le prove vanno inviate al centro di referenza indicato dall’UFSP.
 
 Virus del vaiolo
 (Variola/Vaccinia)
@@ -428,8 +427,8 @@ S
 data del prelievo, materiale, metodo sierologico, IgM, aumento del titolo IgG  4 o
 sieroconversione.
 
-Nuovo testo giusta il n. I dell'O del DFI del 16 nov. 2010 (RU 2010 5515). Aggiornato dal
-n. I dell'O del DFI del 22 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5827).
+Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3847).
 
 7
 
@@ -441,7 +440,7 @@ Metodoa
 
 Commento e altri dati necessari
 
-Dichiarare entro un giorno
+2. Dichiarare entro un giorno
 Aumento delle
 osservazioni o
 evento particolare
@@ -451,20 +450,25 @@ tempo e che normalmente non devono
 essere annunciate entro 24 ore o non
 sottostanno all’obbligo di dichiarazione.
 
-C. diphtheriae
+C. diphtheriae e altri C G
+corinebatteri che
+producono la tossina
+(C. ulcerans, C.
+pseudotuberculosis)
 
-C
-
-data del prelievo, materiale, metodo, tipo,
-messa in evidenza della tossina.
-
-EHEC verotossina
-pos.
-
-C G
-
-data del prelievo, metodo, sierotipo, tipo di
+data del prelievo, materiale, metodo,
+specie, tipo, messa in evidenza della
 tossina.
+
+Escherichia coli
+enteroemorragica
+EHEC, VTEC o
+STEC
+
+C G A
+
+data del prelievo, metodo, sierotipo,
+tipo di tossina.
 
 Virus della febbre
 gialla e di altre
@@ -495,6 +499,13 @@ N. meningitidis
 
 C G
 
+data del prelievo, materiale.
+M
+
+soltanto da luogo normalmente sterile,
+diplococchi Gram negativi nel liquor,
+data del prelievo, materiale, sierogruppo.
+
 V. cholerae
 
 C
@@ -518,6 +529,11 @@ S
 aumento del titolo  4, sieroconversione,
 data del prelievo.
 
+S
+
+data del prelievo, materiale, metodo sierologico (IgM, aumento significativo del
+titolo anticorpale, sieroconversione, avidità-IgG, persistenza di IgG nel neonato).
+
 Virus della rabbia
 
 C
@@ -526,34 +542,23 @@ Virus della rosolia
 
 C G
 
-S
-
-data del prelievo, materiale, metodo sierologico (IgM, aumento significativo del
-titolo anticorpale, sieroconversione, avidità-IgG, persistenza di IgG nel neonato).
-
 8
 
-data del prelievo, materiale.
-M
-
-soltanto da luogo normalmente sterile,
-diplococchi Gram negativi nel liquor,
-data del prelievo, materiale, sierogruppo.
-
-818.141.11
-
-Dichiarazioni di medici e laboratori
+Dichiarazioni di medici e laboratori. O del DFI
 
 Metodoa
 
+818.141.11
+
 Commento e altri dati necessari
 
-Dichiarare entro una settimana
+3. Dichiarare entro una settimana
 Brucella
 
 C
 
-data del prelievo, specie, materiale, risultato.
+data del prelievo, specie, materiale,
+risultato.
 
 Campylobacter
 
@@ -751,13 +756,12 @@ tipo/sottotipo;
 
 10
 
-rislultati negativi di test d’influenza, non
+risultati negativi di test d’influenza, non
 sottotipo specifici (test rapido antigene
-esclusivo): numero totale di test a settimana.
+esclusivo): numero totale di test a
+settimana.
 
-818.141.11
-
-Dichiarazioni di medici e laboratori
+Dichiarazioni di medici e laboratori. O del DFI
 
 Metodoa
 
@@ -769,6 +773,8 @@ b
 
 G
 
+818.141.11
+
 Commento e altri dati necessari
 
 S
@@ -778,7 +784,7 @@ VNO/Kunjin, indicazione della provenienza (I oppure II ) se VNO.
 
 C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; E=microscopia elettronica;
 M =microscopia; S=sierologia.
-senza influenza A(H1N1), apparsa per la prima volta in aprile 2009
+senza influenza A (H1N1), apparsa per la prima volta nell’aprile 2009
 
 11
 
@@ -790,13 +796,12 @@ Allegato 47
 (art. 4)
 
 Dichiarazioni complementari dei medici
-(Stato gennaio 2011)
 Elenco delle dichiarazioni complementari che i medici cantonali richiedono ai medici curantia.
 Dopo la prima dichiarazione del medico
 
 Dopo la dichiarazione di laboratorio
 
-Entro un giorno
+1. Entro un giorno
 – Antrace (carbonchio)
 
 – Bacillus anthracis
@@ -811,11 +816,13 @@ particolare (se necessità di indagini)
 – Botulismo
 
 – Clostridium botulinum, Clostridium
-botulinum-Toxin
+botulinum-tossina
 
 – Difterite
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae e altri
+corinebatteri che producono la tossina
+(C. ulcerans, C. pseudotuberculosis)
 
 – Febbri emorragiche virali/
 febbre gialla
@@ -860,26 +867,27 @@ Acuta Severa)
 – Vaiolo (Variola/Vaccinia)
 
 – Virus del vaiolo (Variola/Vaccinia)
+– Escherichia coli enteroemorragica,
+EHEC, VTEC o STEC
 – Vibrio cholerae
 – Virus della rosolia
-– EHEC verotossina pos.
 
 7
 
 12
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5515).
+Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3847).
 
 818.141.11
 
-Dichiarazioni di medici e laboratori
+Dichiarazioni di medici e laboratori. O del DFI
 
 Dopo la prima dichiarazione del medico
 
 Dopo la dichiarazione di laboratorio
 
-Entro una settimana
+2. Entro una settimana
 – HIV/Aids (dopo test HIV positivo e/o
 prima malattia che definisce l’Aids
 secondo i criteri europei)
@@ -903,7 +911,6 @@ sospetto di tetano
 
 – Complesso mycobacterium
 tuberculosis
-– Escherichia coli enteroemorragica
 – Legionella
 – Neisseria gonorrhoeae
 – Salmonella (para)typhi
@@ -921,7 +928,7 @@ b
 
 In caso di HIV i laboratori di conferma inviano il modulo complementare al medico
 committente.
-senza Influenza A(H1N1), apparsa per la prima volta in aprile 2009.
+senza Influenza A (H1N1), apparsa per la prima volta nell’aprile 2009.
 
 13
 
