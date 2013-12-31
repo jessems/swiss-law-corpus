@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "151.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8382/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 151.11
 
 Gemeindegesetz
-vom 7. Juni 1998 (Stand 1. Januar 2011)
+vom 7. Juni 1998 (Stand 1. Januar 2014)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 107 der Kantonsverfassung vom 30. April 19951),
@@ -55,7 +55,7 @@ Art. 100 der Kantonsverfassung
 3)
 Vgl. Art. 101 der Kantonsverfassung
 * vgl. Änderungstabelle am Schluss des Erlasses
-669
+Lf. Nr. / Abl. 669
 2)
 
 1
@@ -78,7 +78,7 @@ der Stimmberechtigten.
 3
 
 Die Gemeindeordnung unterliegt der Volksabstimmung und bedarf zu ihrer
-Gültigkeit der Genehmigung durch den Regierungsrat1).
+Gültigkeit der Genehmigung durch den Regierungsrat2).
 
 II. Allgemeine Bestimmungen
 Art. 5
@@ -111,7 +111,8 @@ dem Gemeinderat und der Geschäftsprüfungskommission
 2
 
 Ausser dem Gemeindeparlament dürfen der gleichen Behörde nicht gleichzeitig angehören: Eltern und Kinder, Geschwister, Ehegatten, Partner oder
-Partnerinnen einer eingetragenen Partnerschaft oder einer dauernden Lebensgemeinschaft. *
+Partnerinnen einer eingetragenen Partnerschaft oder einer dauernden
+Lebensgemeinschaft. *
 Art. 7
 
 Amtsdauer
@@ -125,7 +126,7 @@ Wahlen erfolgen für eine Amtsdauer oder für den Rest einer solchen.
 
 Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
 
-1)
+2)
 
 Art. 102 der Kantonsverfassung
 
@@ -165,9 +166,8 @@ Schweigepflicht
 
 Mitglieder der Behörden, Beamte und Angestellte sowie Dritte, die für die
 Gemeinde öffentliche Aufgaben erfüllen, sind zur Verschwiegenheit über
-amtliche Angelegenheiten verpflichtet, soweit es sich um Tatsachen und
-Verhältnisse handelt, deren Geheimhaltung das Interesse der Gemeinde
-oder der beteiligten Personen erfordert.
+amtliche Angelegenheiten verpflichtet, soweit es sich um Tatsachen und Verhältnisse handelt, deren Geheimhaltung das Interesse der Gemeinde oder
+der beteiligten Personen erfordert.
 2
 
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus
@@ -238,7 +238,8 @@ Gesamtheit der Stimmberechtigten
 
 1
 
-Die Stimmberechtigten üben ihre Rechte je nach der Regelung in der Gemeindeordnung an der Gemeindeversammlung oder an der Urne aus.
+Die Stimmberechtigten üben ihre Rechte je nach der Regelung in der
+Gemeindeordnung an der Gemeindeversammlung oder an der Urne aus.
 2
 
 Bei Abstimmungen an Gemeindeversammlungen können durch die Stimmberechtigten Anträge auf Änderung, Zurückweisung oder Begutachtung von
@@ -278,29 +279,27 @@ Die Stimmberechtigten beschliessen über:
 a)
 b)
 
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
 Erlass und Änderung der Gemeindeordnung,
 Erlass, Aufhebung und Änderung allgemeinverbindlicher Reglemente
 der Gemeinden, sofern das kantonale Recht keine abweichende Zuständigkeit vorsieht,
+c)
 Vereinbarungen mit gesetzgebendem Charakter,
+d)
 die Jahresrechnung,
-Voranschlag und Steuerfuss der laufenden Rechnung,
+e) * Voranschlag und Steuerfuss,
+f)
 einmalige oder wiederkehrende neue Ausgaben nach Massgabe der
 Gemeindeordnung,
+g)
 Änderungen des Gemeindegebietes, ausgenommen Grenzkorrekturen,
+h)
 die Mitgliedschaft in Zweckverbänden, die Genehmigung oder wesentliche Änderungen der Statuten von Zweckverbänden,
+i)
 Geschäfte, die ihnen durch besondere gesetzliche Bestimmungen zugewiesen sind.
-
 Art. 16
 
-Befugnisse der Stimmberechtigten in Gemeinden mit einem Gemeindeparlament
+Befugnisse der Stimmberechtigten in Gemeinden mit einem
+Gemeindeparlament
 
 1
 
@@ -324,12 +323,14 @@ der Mitglieder des Gemeinderates und des Gemeindepräsidenten oder der Gemeindep
 5
 
 151.11
-Art. 17
-1
 
 Ausserrhodische Gesetzessammlung
 
+Art. 17
+
 Obligatorisches und fakultatives Referendum
+
+1
 
 Der obligatorischen Abstimmung unterliegen in jedem Fall:
 
@@ -411,7 +412,8 @@ Gemeindepräsident oder Gemeindepräsidentin
 
 1
 
-Der Gemeindepräsident oder die Gemeindepräsidentin präsidiert den Gemeinderat. Er oder sie leitet, plant und koordiniert die Arbeit des Gemeinderates.
+Der Gemeindepräsident oder die Gemeindepräsidentin präsidiert den
+Gemeinderat. Er oder sie leitet, plant und koordiniert die Arbeit des Gemeinderates.
 2
 
 Er oder sie trifft in dringenden Fällen die notwendigen vorsorglichen Massnahmen1).
@@ -438,7 +440,8 @@ Die Geschäftsprüfungskommission prüft die Gemeinderechnung nach den
 Bestimmungen des Finanzhaushaltsgesetzes3).
 2
 
-Sie prüft die Geschäftsführung des Gemeinderates und der gesamten Gemeindeverwaltung. Sie hat das Recht auf Einsichtnahme in die Protokolle
+Sie prüft die Geschäftsführung des Gemeinderates und der gesamten
+Gemeindeverwaltung. Sie hat das Recht auf Einsichtnahme in die Protokolle
 des Gemeinderates und der übrigen Behörden.
 3
 
@@ -531,7 +534,7 @@ Grundsatz
 
 Die Gemeinden arbeiten bei der Erfüllung ihrer Aufgaben mit dem Kanton,
 unter sich und allenfalls mit ausserkantonalen Körperschaften und Anstalten
-zusammen1).
+zusammen2).
 2
 
 Der Kanton fördert die Zusammenarbeit unter den Gemeinden. Der Kanton
@@ -543,8 +546,8 @@ Pflicht zur Zusammenarbeit
 
 1
 
-Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat zwei
-oder mehrere Gemeinden zur Zusammenarbeit verpflichten2).
+Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat zwei oder
+mehrere Gemeinden zur Zusammenarbeit verpflichten3).
 Art. 30
 1
 
@@ -572,8 +575,8 @@ Die Gemeinden können privatrechtliche Verträge abschliessen, soweit dadurch ni
 
 Öffentlichrechtliche Verträge mit ausserkantonalen Körperschaften und Anstalten bedürfen der Genehmigung des Regierungsrates.
 
-1)
 2)
+3)
 
 Art. 103 Abs. 1 der Kantonsverfassung
 Art. 103 Abs. 3 der Kantonsverfassung
@@ -594,14 +597,16 @@ Der Zweckverband ist eine Körperschaft des kantonalen öffentlichen
 Rechts mit eigener Rechtspersönlichkeit.
 2
 
-Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtlicheKörperschaften oder Anstalten können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
+Mitglieder sind Gemeinden, die sich zur gemeinsamen Erfüllung einer (Einzweckverband) oder mehrerer (Mehrzweckverband) sachlich zusammenhängender Gemeindeaufgaben zusammenschliessen. Andere öffentlichrechtliche Körperschaften oder Anstalten können dem Zweckverband angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 Art. 32
 
 b) Entstehung
 
 1
 
-Der Zweckverband entsteht mit der Zustimmung aller beteiligten Gemeinden, Körperschaften und Anstalten zu den Statuten und deren Genehmigung durch den Regierungsrat1). Mit der Genehmigung erlangt der Zweckverbanddie Rechtspersönlichkeit. Änderungen der Statuten bedürfen der Zustimmung aller Beteiligten und Genehmigung durch den Regierungsrat.
+Der Zweckverband entsteht mit der Zustimmung aller beteiligten Gemeinden, Körperschaften und Anstalten zu den Statuten und deren Genehmigung
+durch den Regierungsrat1). Mit der Genehmigung erlangt der Zweckverband
+die Rechtspersönlichkeit. Änderungen der Statuten bedürfen der Zustimmung aller Beteiligten und Genehmigung durch den Regierungsrat.
 2
 
 Der Regierungsrat kann Gemeinden verpflichten, sich zu einem Zweckverband zusammenzuschliessen oder einem Zweckverband beizutreten, wenn
@@ -787,7 +792,10 @@ Massnahmen
 
 1
 
-Der Regierungsrat kann Weisungen zur Herstellung des rechtmässigen Zustandes erteilen. Er kann nach entsprechender Androhung an Stelle der Gemeindeorgane die erforderlichen Handlungen auf Kosten der Gemeinde vornehmen oder vornehmen lassen. Er kann gegen fehlbare Mitglieder von Gemeindebehörden, Beamte und Angestellte einschreiten.
+Der Regierungsrat kann Weisungen zur Herstellung des rechtmässigen Zustandes erteilen. Er kann nach entsprechender Androhung an Stelle der
+Gemeindeorgane die erforderlichen Handlungen auf Kosten der Gemeinde
+vornehmen oder vornehmen lassen. Er kann gegen fehlbare Mitglieder von
+Gemeindebehörden, Beamte und Angestellte einschreiten.
 
 IX. Rechtsschutz
 Art. 45
@@ -895,9 +903,9 @@ Inkrafttreten
 
 1
 
-Dieses Gesetz tritt mit der Annahme durch die Stimmberechtigten1) in Kraft.
+Dieses Gesetz tritt mit der Annahme durch die Stimmberechtigten4) in Kraft.
 
-1)
+4)
 
 7. Juni 1998
 
@@ -910,52 +918,45 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.08.2007
+22.03.2010
+13.09.2010
+13.09.2010
 
 Inkrafttreten
 30.10.2007
-
-Element
-Art. 6 Abs. 2
-
-Änderung
-geändert
-
-22.03.2010
-
+01.01.2011
+01.01.2011
 01.01.2011
 
-Art. 12 Abs. 2
+04.06.2012
 
-aufgehoben
-
-13.09.2010
-
-01.01.2011
-
-aufgehoben
-
-13.09.2010
-
-01.01.2011
-
-Art. 15 Abs. 1,
-c)
-Art. 16 Abs. 1,
-d), 4.
+01.01.2014
 
 16
 
+Element
+Art. 6 Abs. 2
+Art. 12 Abs. 2
+Art. 15 Abs. 1, c)
+Art. 16 Abs. 1, d),
+4.
+Art. 15 Abs. 3, e)
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
-1008 / Abl.
-2007, S. 837
-1175 / Abl.
-2009, S. 1583
-1173 / Abl.
-2010, S. 1124
-1173 / Abl.
-2010, S. 1124
+1008 / 2007, S. 837
+1175 / 2009, S. 1583
+1173 / 2010, S. 1124
+1173 / 2010, S. 1124
+
+geändert
+
+1224 / 2012, S. 704
 
 Ausserrhodische Gesetzessammlung
 
@@ -964,49 +965,38 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 6 Abs. 2
+Art. 12 Abs. 2
+Art. 15 Abs. 1, c)
+Art. 15 Abs. 3, e)
+Art. 16 Abs. 1, d),
+4.
 
 Beschluss
 20.08.2007
+22.03.2010
+13.09.2010
+04.06.2012
+13.09.2010
 
 Inkrafttreten
 30.10.2007
+01.01.2011
+01.01.2011
+01.01.2014
+01.01.2011
 
 Änderung
 geändert
-
-Art. 12 Abs. 2
-
-22.03.2010
-
-01.01.2011
-
 aufgehoben
-
-Art. 15 Abs. 1,
-c)
-Art. 16 Abs. 1,
-d), 4.
-
-13.09.2010
-
-01.01.2011
-
 aufgehoben
-
-13.09.2010
-
-01.01.2011
-
+geändert
 aufgehoben
 
 Lf. Nr. / Abl.
-1008 / Abl.
-2007, S. 837
-1175 / Abl.
-2009, S. 1583
-1173 / Abl.
-2010, S. 1124
-1173 / Abl.
-2010, S. 1124
+1008 / 2007, S. 837
+1175 / 2009, S. 1583
+1173 / 2010, S. 1124
+1224 / 2012, S. 704
+1173 / 2010, S. 1124
 
 17
