@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "631.410"
-title: "Verordnung über die Hochschulen"
+title: "Hochschulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86221/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17535"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Hochschulen[^1]
+# Hochschulgesetz (HSG)[^1]
 
 (Vom 23. Mai 2012)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung[^2], nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt das Hochschulwesen.
+<sup>1</sup> Dieses Gesetz regelt das Hochschulwesen.
 
-<sup>2</sup> Hochschulen im Sinne der Verordnung sind universitäre Hochschulen, Fachhochschulen und Pädagogische Hochschulen.
+<sup>2</sup> Hochschulen im Sinne des Gesetzes sind universitäre Hochschulen, Fachhochschulen und Pädagogische Hochschulen.
 
 <sup>3</sup> Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer und Frauen.
 
@@ -266,13 +266,13 @@ Die Pädagogische Hochschule Schwyz wird finanziert durch:
 
 <sup>1</sup> Entscheide der Hochschulleitung können an den Hochschulrat und dessen Entscheide an den Regierungsrat weitergezogen werden.
 
-<sup>2</sup> Im Weiteren richten sich Verfahren und Rechtsmittel nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>2</sup> Im Weiteren richten sich Verfahren und Rechtsmittel nach demVerwaltungsrechtspflegegesetz.
 
 # III. Übergangs- und Schlussbestimmungen
 
 ###### § 29 Übergangsbestimmungen – a) Vorkehrungen für Verselbstständigung
 
-<sup>1</sup> Der Regierungsrat trifft auf den Zeitpunkt des Inkrafttretens dieser Verordnung sämtliche erforderlichen Vorkehrungen für die Errichtung bzw. Verselbstständigung der Pädagogischen Hochschule Schwyz.
+<sup>1</sup> Der Regierungsrat trifft auf den Zeitpunkt des Inkrafttretens dieses Erlasses sämtliche erforderlichen Vorkehrungen für die Errichtung bzw. Verselbstständigung der Pädagogischen Hochschule Schwyz.
 
 <sup>2</sup> Er ist befugt, die dazu erforderlichen Rechtshandlungen vorzunehmen.
 
@@ -280,7 +280,7 @@ Die Pädagogische Hochschule Schwyz wird finanziert durch:
 
 ###### § 30 b) Vermögenszuordnung
 
-<sup>1</sup> Grundstücke und Gebäude, die zum Zeitpunkt des Inkrafttretens dieser Verordnung dem Betrieb der PHZ Teilschule Schwyz dienen, bleiben im Eigen-tum des Kantons.
+<sup>1</sup> Grundstücke und Gebäude, die zum Zeitpunkt des Inkrafttretens dieses Erlasses dem Betrieb der PHZ Teilschule Schwyz dienen, bleiben im Eigen-tum des Kantons.
 
 <sup>2</sup> Das der PHZ Teilschule Schwyz dienende Mobiliar und die Warenvorräte gehen unentgeltlich in das Eigentum der Pädagogischen Hochschule Schwyz über.
 
@@ -290,29 +290,29 @@ Die Pädagogische Hochschule Schwyz übernimmt auf den 1. August 2013 die zu die
 
 ###### § 32 d) Studierende
 
-<sup>1</sup> Studierende, die das Studium vor Inkrafttreten dieser Verordnung an der PHZ Teilschule Schwyz aufgenommen haben, können das Studium an der Pädagogischen Hochschule Schwyz weiterführen und beenden. Sie können die Prüfungen nach bisherigem Recht absolvieren.
+<sup>1</sup> Studierende, die das Studium vor Inkrafttreten dieses Erlasses an der PHZ Teilschule Schwyz aufgenommen haben, können das Studium an der Pädagogischen Hochschule Schwyz weiterführen und beenden. Sie können die Prüfungen nach bisherigem Recht absolvieren.
 
 <sup>2</sup> Die neue Gebührenordnung gilt ab dem 1. August 2013 für alle Studierenden.
 
 ###### § 33 e) Hängige Verfahren
 
-Auf Verfahren der PHZ Teilschule Schwyz, die bei Inkrafttreten dieser Verordnung hängig sind, ist das bisherige Recht anwendbar; zuständig sind die entsprechenden Organe der Pädagogischen Hochschule Schwyz.
+Auf Verfahren der PHZ Teilschule Schwyz, die bei Inkrafttreten dieses Erlasses hängig sind, ist das bisherige Recht anwendbar; zuständig sind die entsprechenden Organe der Pädagogischen Hochschule Schwyz.
 
 ###### § 34 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz und die Teilschule Schwyz (PHZ-Verordnung) vom 12. September 2001[^5] aufgehoben.
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz und die Teilschule Schwyz (PHZ-Verordnung) vom 12. September 2001[^5] aufgehoben.
 
-###### § 35 Referendum, Vollzug, Inkrafttreten
+###### § 35[^6] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Die Verordnung tritt auf den 1. August 2013 in Kraft, ausgenommen § 29, der mit Publikation des Erwahrungsbeschlusses im Amtsblatt in Kraft tritt.[^6]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Der Erlass tritt auf den 1. August 2013 in Kraft, ausgenommen § 29, der mit Publikation des Erwahrungsbeschlusses im Amtsblatt in Kraft tritt.[^7]
 
-[^1]: GS 23-35.
-[^2]: SRSZ 100.000.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-35 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^3]: SR 220.
 [^4]: SRSZ 140.100.
 [^5]: GS 20-168; SRSZ 631.510.
-[^6]: Abl 2012 1291.
+[^6]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^7]: Abl 2012 1291; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
