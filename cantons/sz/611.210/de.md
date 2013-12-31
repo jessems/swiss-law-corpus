@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "611.210"
-title: "Verordnung über die Volksschule"
+title: "Volksschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82832/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Volksschule[^1]
+# Volksschulgesetz (VSG)[^1]
 
 (Vom 19. Oktober 2005)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Diese Verordnung regelt das Volksschulwesen, welches den Kindergarten, die Primarstufe, die Sekundarstufe I, die Sonderschulung, das Sonderpädagogische Angebot und die Spezialdienste beinhaltet.
+Dieses Gesetz regelt das Volksschulwesen, welches den Kindergarten, die Primarstufe, die Sekundarstufe I, die Sonderschulung, das Sonderpädagogische Angebot und die Spezialdienste beinhaltet.
 
 ###### § 2 Grundsatz
 
@@ -91,7 +91,7 @@ Diese Verordnung regelt das Volksschulwesen, welches den Kindergarten, die Prima
 
 <sup>2</sup> Schulversuche, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
 
-<sup>3</sup> Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von dieser Verordnung und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
+<sup>3</sup> Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von diesem Gesetz und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
 
 <sup>4</sup> Schulversuche werden befristet, fachlich begleitet und ausgewertet.
 
@@ -101,19 +101,19 @@ Diese Verordnung regelt das Volksschulwesen, welches den Kindergarten, die Prima
 
 <sup>2</sup> Die Schulen werden durch das zuständige Amt beaufsichtigt und beurteilt. Das Amt kann zu diesem Zweck Personendaten bearbeiten, Schulbeurteilungen durchführen und mit anderen Institutionen zusammenarbeiten.
 
-###### § 10a[^3] Datenverwaltung
+###### § 10a[^2] Datenverwaltung
 
-<sup>1</sup> Der Kanton betreibt in Zusammenarbeit mit den Gemeinden und Bezirken eine zentrale Schuldatenplattform, in welcher sämtliche für den Vollzug dieser Verordnung notwendigen Daten des Schulpersonals und der Schülerinnen und Schüler gespeichert werden.
+<sup>1</sup> Der Kanton betreibt in Zusammenarbeit mit den Gemeinden und Bezirken eine zentrale Schuldatenplattform, in welcher sämtliche für den Vollzug dieses Gesetzes notwendigen Daten des Schulpersonals und der Schülerinnen und Schüler gespeichert werden.
 
 <sup>2</sup> Die Datenhoheit liegt bei den jeweiligen Schulträgern.
 
-<sup>3</sup> Soweit ihnen Aufgaben im Rahmen des Vollzugs dieser Verordnung übertragen sind, können an die Schuldatenplattform angeschlossen werden:
+<sup>3</sup> Soweit ihnen Aufgaben im Rahmen des Vollzugs dieses Gesetzes übertragen sind, können an die Schuldatenplattform angeschlossen werden:
 
 - a) Schulleitungen, Lehrpersonen und Mitarbeitende der beteiligten Schulträger;
 - b) kantonale und kommunale Behörden;
 - c) andere Stellen und Personen.
 
-###### § 10b[^4] Datenbearbeitung
+###### § 10b[^3] Datenbearbeitung
 
 <sup>1</sup> Behörden, Stellen und Personen, die an der Schuldatenplattform angeschlossen sind, dürfen dort diejenigen Daten abrufen, die sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigen. Dabei können auch besonders schützenswerte Personendaten im Abrufverfahren zugänglich gemacht werden.
 
@@ -123,7 +123,7 @@ Diese Verordnung regelt das Volksschulwesen, welches den Kindergarten, die Prima
 
 ## A. Schularten
 
-###### § 11[^5] Kindergarten
+###### § 11[^4] Kindergarten
 
 <sup>1</sup> Der Kindergarten ist die erste Stufe der Volksschule. Er fördert die ganzheitliche Entwicklung der Kinder und bereitet sie auf die Primarstufe vor.
 
@@ -157,13 +157,13 @@ Diese Verordnung regelt das Volksschulwesen, welches den Kindergarten, die Prima
 
 <sup>2</sup> Die Sekundarstufe I umfasst drei Jahre.
 
-###### § 16[^6] b) Organisationsform
+###### § 16[^5] b) Organisationsform
 
 <sup>1</sup> Die Sekundarstufe I kann entweder dreiteilig mit den drei Stammklassen Sekundar-, Real- und Werkschule oder kooperativ mit drei Stammklassen (höhere, mittlere oder Grundansprüche) und mit zwei Niveauklassen in ausgewählten Fächern geführt werden.
 
 <sup>2</sup> Es können besondere Klassen namentlich für lernbehinderte, verhaltensauffällige oder fremdsprachige Kinder geführt werden.
 
-###### § 17[^7] Sonderschule
+###### § 17[^6] Sonderschule
 
 Die kantonalen Heilpädagogischen Zentren gewährleisten die individuelle Bildung, Förderung und Erziehung geistig- und körperbehinderter sowie mehrfach behinderter Kinder und Jugendlicher.
 
@@ -191,7 +191,7 @@ Die kantonalen Heilpädagogischen Zentren gewährleisten die individuelle Bildun
 
 ## C. Organisation
 
-###### § 20[^8] Schulträger
+###### § 20[^7] Schulträger
 
 <sup>1</sup> Die Gemeinden führen den Kindergarten und die Primarstufe. Sie sind berechtigt, jedoch nicht verpflichtet, Einführungsklassen und Kleinklassen zu führen.
 
@@ -275,7 +275,7 @@ Die Bezirke und Gemeinden sorgen für ein sonderpädagogisches Angebot. Dieses d
 
 # IV. Sonderschulung
 
-###### § 30[^9] Grundsatz
+###### § 30[^8] Grundsatz
 
 <sup>1</sup> Der Kanton ist zuständig für die Sonderschulung. Er zieht die Wohnsitzgemeinden und die Bezirke zu angemessenen Leistungen bei.
 
@@ -291,7 +291,7 @@ Die Bezirke und Gemeinden sorgen für ein sonderpädagogisches Angebot. Dieses d
 
 <sup>2</sup> Das zuständige Amt legt im Einzelfall die Art der Sonderschulung und den Durchführungsort unter Einbezug des Schulträgers und der Erziehungsberechtigten fest. Stehen für die Sonderschulung gleichwertige Institutionen zur Verfügung, ist der kostengünstigeren Lösung der Vorzug zu geben.
 
-###### § 32[^10] Verfahren und Kostentragung
+###### § 32[^9] Verfahren und Kostentragung
 
 <sup>1</sup> Der Regierungsrat regelt nach Anhören des Erziehungsrates das Verfahren und die Zuweisung in der Sonderschulung durch Verordnung.
 
@@ -307,7 +307,7 @@ Die Bezirke und Gemeinden sorgen für ein sonderpädagogisches Angebot. Dieses d
 
 # V. Spezialdienste
 
-###### § 33[^11] Kantonale Spezialdienste
+###### § 33[^10] Kantonale Spezialdienste
 
 <sup>1</sup> Der Kanton führt folgende Abteilungen für spezielle Dienste:
 
@@ -382,7 +382,7 @@ Abklärungen durch Spezialdienste bedürfen der Zustimmung der Erziehungsberecht
 
 <sup>3</sup> Der Schulrat kann die Disziplinarmassnahme gemäss § 39 Abs. 1 Bst. j verfügen.
 
-###### § 41[^12] c) Verfahren
+###### § 41[^11] c) Verfahren
 
 <sup>1</sup> Die Lehrperson kann Disziplinarmassnahmen auch mündlich anordnen, soweit die Schriftform nicht vorgegeben ist. Die Schülerin oder der Schüler ist vorher anzuhören. Die Erziehungsberechtigten sind über angeordnete Disziplinarmassnahmen zu benachrichtigen.
 
@@ -402,9 +402,9 @@ Die Schulleitung und die Lehrpersonen sind berechtigt auf dem Schulgelände, an 
 
 <sup>2</sup> Der Schulträger ist verantwortlich für eine angemessene Verkehrssicherheit der regelmässig begangenen Schulwege.
 
-<sup>3</sup> Die Kosten von baulichen und anderen Massnahmen für die Sicherung des Schulweges werden zwischen dem Schulträger und dem Strassenträger entsprechend der Interessenlage verteilt. Lässt sich über die Kostenverteilung keine Einigung erzielen, kommt § 55 Abs. 2 der Strassenverordnung zur Anwendung.
+<sup>3</sup> Die Kosten von baulichen und anderen Massnahmen für die Sicherung des Schulweges werden zwischen dem Schulträger und dem Strassenträger entsprechend der Interessenlage verteilt. Lässt sich über die Kostenverteilung keine Einigung erzielen, kommt § 55 Abs. 2 des Strassengesetzes zur Anwendung.
 
-<sup>4</sup> Abs. 2 und Abs. 3 gehen § 52 Abs. 2 der Strassenverordnung vor.
+<sup>4</sup> Abs. 2 und Abs. 3 gehen § 52 Abs. 2 des Strassengesetzes vor.
 
 # VII. Erziehungsberechtigte
 
@@ -439,7 +439,7 @@ Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 200.-- bis Fr. 5 000.-- bes
 
 ###### § 48 Anstellung
 
-Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^13] geregelt.
+Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird im Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule[^12] geregelt.
 
 ###### § 49 Ausbildungsabschluss
 
@@ -485,7 +485,7 @@ Die Lehrpersonen gestalten im Rahmen ihres Auftrages einen pädagogisch, fachlic
 
 <sup>1</sup> Der Erziehungsrat übt die unmittelbare Aufsicht über das Volksschulwesen aus.
 
-<sup>2</sup> Er erlässt die zum Vollzug dieser Verordnung erforderlichen Bestimmungen, soweit dazu nicht ausdrücklich der Regierungsrat ermächtigt ist.
+<sup>2</sup> Er erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, soweit dazu nicht ausdrücklich der Regierungsrat ermächtigt ist.
 
 <sup>3</sup> Er nimmt Stellung zu Entwürfen der vom Regierungsrat zu erlassenden Vorschriften, sofern sie pädagogisch bedeutende Fragen betreffen.
 
@@ -505,9 +505,9 @@ Der Erziehungsrat kann ständige oder nicht ständige Kommissionen für besonder
 
 <sup>1</sup> Das vom Regierungsrat bezeichnete Departement leitet das gesamte Volksschulwesen des Kantons. Es nimmt für den Regierungsrat und den Erziehungsrat die Aufsicht über das Volksschulwesen wahr.
 
-<sup>2</sup> Das zuständige Amt vollzieht die Volksschulgesetzgebung, soweit diese Verordnung oder die Vollzugsbestimmungen nichts anderes vorsehen.
+<sup>2</sup> Das zuständige Amt vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz oder die Vollzugsbestimmungen nichts anderes vorsehen.
 
-###### § 59[^14] 4. Schulleitung
+###### § 59[^13] 4. Schulleitung
 
 <sup>1</sup> Für Schulen, die vom Kanton geführt werden, stellt das zuständige Amt eine Schulleitung an. Es legt deren Aufgaben und Kompetenzen fest.
 
@@ -594,7 +594,7 @@ Kanton, Bezirke und Gemeinden tragen die Kosten der Volksschulen, des Sonderpäd
 
 <sup>4</sup> Halten die Bezirke und Gemeinden die vom Kanton erlassenen Vorgaben bei ihrer Aufgabenerfüllung nicht ein, kann der Regierungsrat den Pauschalbeitrag herabsetzen.
 
-###### § 68[^15] Beiträge der Bezirke und Gemeinden
+###### § 68[^14] Beiträge der Bezirke und Gemeinden
 
 <sup>1</sup> Die Wohnsitzgemeinden und die Bezirke leisten gemäss § 32 Beiträge an die Sonderschulung.
 
@@ -632,15 +632,15 @@ Schülerinnen und Schüler, die eine private Volksschule besuchen oder privat un
 
 ###### § 73 1. Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^16] bezeichneten Instanzen sowie der Schulräte.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^15] bezeichneten Instanzen sowie der Schulräte.
 
 <sup>2</sup> Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 
-<sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz.
 
 ###### § 74 2. Übergangsbestimmungen – a) Schuleintritt (§ 5)
 
-Die Schulträger haben den neuen Stichtag für den Schuleintritt gestaffelt innert zwei Jahren seit Inkrafttreten dieser Verordnung einzuführen. Es gelten folgende Stichtage:
+Die Schulträger haben den neuen Stichtag für den Schuleintritt gestaffelt innert zwei Jahren seit Inkrafttreten dieses Erlasses einzuführen. Es gelten folgende Stichtage:
 
 - 1. Schuljahr 2006/2007: 31. Mai
 - 2. Schuljahr 2007/2008: 30. Juni
@@ -648,7 +648,7 @@ Die Schulträger haben den neuen Stichtag für den Schuleintritt gestaffelt inne
 
 ###### § 75 b) Schulversuche (§ 9)
 
-Vor Inkrafttreten dieser Verordnung bewilligte Schulversuche werden nach bisherigem Recht weitergeführt.
+Vor Inkrafttreten dieses Erlasses bewilligte Schulversuche werden nach bisherigem Recht weitergeführt.
 
 ###### § 76 c) Berufsvorbereitungsschule
 
@@ -662,15 +662,15 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 
 ###### § 78 3. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 1973[^17] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Volksschulen vom 25. Januar 1973[^16] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^18]
+- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^17]
 
 § 7 wird aufgehoben.
 
-- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^19]
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^18]
 
 | § 26 | Weiterbildung a) Grundsatz |
 |---|---|
@@ -701,15 +701,17 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 | § 47 | Kantonsbeiträge |
 |---|---|
 
-Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden. Abs. 2 wird aufgehoben.
+Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
+
+Abs. 2 wird aufgehoben.
 
 § 48 wird aufgehoben.
 
-###### § 79 5. Referendum, Vollzug, Inkrafttreten
+###### § 79[^19] 5. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^20]
 
@@ -717,23 +719,23 @@ Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, das
 
 Die Gemeinden haben spätestens ab dem Schuljahr 2017/18 den Zweijahreskindergarten gemäss § 11 Abs. 2 anzubieten.
 
-[^1]: GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g), vom 18. November 2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k) und vom 28. Juni 2012 (GS 23-45).
-[^2]: SRSZ 100.000.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-38 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115g), vom 18. November 2009 (JV, GS 22-82ak), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14k), vom 28. Juni 2012 (GS 23-45) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Neu eingefügt am 28. Juni 2012.
 [^3]: Neu eingefügt am 28. Juni 2012.
-[^4]: Neu eingefügt am 28. Juni 2012.
-[^5]: Abs. 2 in der Fassung vom 28. Juni 2012.
-[^6]: Überschrift in der Fassung vom 28. Juni 2012.
-[^7]: Absatz in der Fassung vom 28. Juni 2012.
-[^8]: Abs. 3 in der Fassung vom 28. Juni 2012.
-[^9]: Abs. 1 in der Fassung vom 28. Juni 2012.
-[^10]: Abs. 2 in der Fassung vom und Abs. 3 und 4 neu eingefügt am 28. Juni 2012. Die bisherigen Abs. 3 und 4 werden zu Abs. 5 und 6.
-[^11]: Abs. 1 in der Fassung vom 28. Juni 2012.
-[^12]: Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 14. September 2011.
-[^13]: SRSZ 612.110.
-[^14]: Fassung vom 28. Juni 2012.
-[^15]: Abs. 1 in der Fassung vom 28. Juni 2012.
-[^16]: SRSZ 234.110.
-[^17]: GS 16-221.
-[^18]: SRSZ 672.110 (GS 17-743).
-[^19]: SRSZ 612.110 (GS 20-306).
-[^20]: 1. August 2006 (Abl 2006 1058). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) und vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 2124) in Kraft getreten.
+[^4]: Abs. 2 in der Fassung vom 28. Juni 2012.
+[^5]: Überschrift in der Fassung vom 28. Juni 2012.
+[^6]: Absatz in der Fassung vom 28. Juni 2012.
+[^7]: Abs. 3 in der Fassung vom 28. Juni 2012.
+[^8]: Abs. 1 in der Fassung vom 28. Juni 2012.
+[^9]: Abs. 2 in der Fassung vom und Abs. 3 und 4 neu eingefügt am 28. Juni 2012. Die bisherigen Abs. 3 und 4 werden zu Abs. 5 und 6.
+[^10]: Abs. 1 in der Fassung vom 28. Juni 2012.
+[^11]: Abs. 4 in der Fassung vom 18. November 2009; Abs. 3 in der Fassung vom 14. September 2011.
+[^12]: SRSZ 612.110.
+[^13]: Fassung vom 28. Juni 2012.
+[^14]: Abs. 1 in der Fassung vom 28. Juni 2012.
+[^15]: SRSZ 234.110.
+[^16]: GS 16-221.
+[^17]: SRSZ 672.110 (GS 17-743).
+[^18]: SRSZ 612.110 (GS 20-306).
+[^19]: Überschrift, Abs.1 und 2 in der Fassung vom 17. Dezember 2013.
+[^20]: 1. August 2006 (Abl 2006 1058); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 2124) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
