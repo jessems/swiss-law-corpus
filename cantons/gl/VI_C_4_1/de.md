@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VI C/4/1"
 title: "Gebührentarif für die Einwohnerkontrollen"
 lang: "de"
-version: "2008-11-25"
-source: "https://www.lexfind.ch/tolv/36670/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/36672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7303"
 format: "pdf"
 ---
 
 VI C/4/1
 Gebührentarif für die Einwohnerkontrollen *
-Vom 2. März 2004 (Stand 25. November 2008)
+Vom 2. März 2004 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 b der Kantonsverfassung 1) und Artikel 14 des Gesetzes vom 1. Mai 1983 über Niederlassung und Aufenthalt 2), *
@@ -99,9 +99,7 @@ verrechnen: *
 1. * ……
 2.
 für die Ausstellung von (Jugend-) Fischereipatenten, pro Patent 10 Prozent, höchstens 15 Franken
-3.
-für den Einzug der Hundetaxen, pro Hundezeichen
-6.50 Franken
+3. * ……
 Art. 3
 1
 
@@ -203,6 +201,16 @@ geändert
 
 SBE XI/1 50
 
+17.09.2013
+
+01.01.2014
+
+Art. 2 Abs. 1, 3.
+
+aufgehoben
+
+SBE 2013 35
+
 3
 
 VI C/4/1
@@ -297,5 +305,15 @@ Art. 2 Abs. 1, 1.
 aufgehoben
 
 SBE IX/7 366
+
+Art. 2 Abs. 1, 3.
+
+17.09.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2013 35
 
 4
