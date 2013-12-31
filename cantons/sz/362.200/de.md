@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81555/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf"
 ---
@@ -23,6 +23,8 @@ I. Allgemeine Bestimmungen
 
 1. Zweck und Inhalt
 
+1
+
 Dieses Gesetz gewährt anspruchsberechtigten Personen zur Deckung ihres
 Existenzbedarfs Ergänzungsleistungen im Rahmen des Bundesgesetzes.
 2
@@ -30,13 +32,12 @@ Es regelt:
 a) die Ausführungsbestimmungen zum Bundesgesetz;
 b) die Finanzierung der Aufwendungen;
 c) die Zuständigkeiten und das Verfahren.
-1
-
 §2
 
 2. Mitwirkung und Geheimhaltung
 
 1
+
 Wer nach diesem Gesetz um Ergänzungsleistungen ersucht, hat über seine
 Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu
 gewähren und Änderungen der massgebenden Verhältnisse umgehend zu melden.
@@ -54,7 +55,7 @@ II. Ergänzungsleistungen
 1. Anspruchsberechtigte Personen
 
 Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, soweit dieses Gesetz nichts anderes bestimmt.
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -64,6 +65,8 @@ SRSZ 1.2.2011
 2. Aufenthalts- und Pflegekosten
 a) in Einrichtungen für Menschen mit Behinderungen
 
+1
+
 Als anrechenbare Tagestaxe werden in Einrichtungen für Menschen mit Behinderungen (Invalidenwohnheime) oder in einer ähnlichen Institution höchstens
 210 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 2
@@ -71,13 +74,12 @@ Als Invalidenwohnheime gelten Einrichtungen, die in der Heimliste der Interkanto
 mit denen eine Finanzierungsvereinbarung besteht.
 3
 Der Regierungsrat bestimmt die Ausnahmen von Abs. 1 und 2.
-1
-
 §54
 
 b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
 
 1
+
 Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen
 höchstens 210 % und bei pflegebedürftigen Personen höchstens 600 % des auf
 den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
@@ -87,56 +89,55 @@ Der Regierungsrat kann im Rahmen von Abs. 1 für Grundleistungen und Pflegeaufwa
 Er kann generell oder für bestimmte Pflegeangebote von Abs. 1 abweichende
 Tagestaxen festlegen, um zu vermeiden, dass pflegebedürftige Personen von der
 Sozialhilfe abhängig werden.
-
 §6
 
 3. Persönliche Auslagen
+
+1
 
 Als Betrag für persönliche Auslagen von Personen, die in einem Heim oder
 einem Spital leben, werden 27 % des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 2
 Der Regierungsrat bestimmt die Höhe des Betrages für persönliche Auslagen
 für Personen, welche in einer heimähnlichen Institution leben.
-1
-
 §7
 
 4. Vermögensverzehr
+
+1
 
 Bei Altersrentnern, die in einem Heim oder Spital leben, werden zwei Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 11 Abs. 2 ELG).
 2
 Bei allen übrigen Heimbewohnern wird ein Fünfzehntel des den Freibetrag
 übersteigenden Reinvermögens als Einnahmen angerechnet.
-1
-
 §8
+1
 
 5. Krankheits- und Behinderungskosten
 
-1
 Den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung werden
 ausgewiesene, im laufenden Jahr entstandene Krankheits- und Behinderungskosten im Rahmen des Bundesgesetzes vergütet.
 2
 Die Vergütung von Krankheits- und Behinderungskosten umfasst Ausgaben, die
 im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung
 entstanden sind und nicht von Versicherungen oder Dritten gedeckt werden.
-
 2
 
 362.200
-Die Höchstbeträge der Vergütungen richten sich nach dem Bundesgesetz
-(Art. 14 ELG).
 3
 
+Die Höchstbeträge der Vergütungen richten sich nach dem Bundesgesetz
+(Art. 14 ELG).
 §9
 
 6. Besondere Bestimmungen
 
 1
+
 Pflichtleistungen, die im Rahmen von obligatorischen Sozialversicherungen
 erbracht wurden, gelten als wirtschaftlich und zweckmässig.
 2
-Die Kosten für Zahnbehandlungen werden übernommen, wenn sie einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung entsprechen. Zahnbehandlungskosten von mehr als Fr. 8 000.-- pro berechtigte Person und zusammenhängende Behandlungen gelten nicht als zweckmässig und wirtschaftlich. Höhere Kosten können ausnahmsweise und wenn dies die Umstände erfordern, übernommen werden.
+Die Kosten für Zahnbehandlungen werden übernommen, wenn sie einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung entsprechen. Zahnbehandlungskosten von mehr als Fr. 8000.-- pro berechtigte Person und zusammenhängende Behandlungen gelten nicht als zweckmässig und wirtschaftlich. Höhere Kosten können ausnahmsweise und wenn dies die Umstände erfordern, übernommen werden.
 3
 Der Regierungsrat erlässt Bestimmungen über die Vergütung von Krankheitsund Behinderungskosten, soweit dies nicht im Bundesgesetz oder in diesem
 Gesetz geregelt ist.
@@ -146,27 +147,30 @@ III. Finanzierung
 
 1. Finanzierung
 
+1
+
 Die Ergänzungsleistungen werden finanziert durch:
 a) Bundesbeiträge;
 b) Kantonsbeiträge.
 2
 Die Kantonsbeiträge werden zur Hälfte von den Gemeinden nach ihrer Einwohnerzahl getragen.
-1
-
 § 11
 
 2. Durchführungskosten
+
+1
 
 Die Durchführungskosten trägt der Kanton, soweit sie nicht durch den Bund
 übernommen werden.
 2
 Die Gemeinden tragen die Kosten für die ihnen nach diesem Gesetz übertragenen Aufgaben.
-1
 
 IV. Organisation und Verfahren
 § 12
 
 1. Regierungsrat
+
+1
 
 Der Regierungsrat übt die Aufsicht über die Durchführung dieses Gesetzes aus.
 Er regelt:
@@ -174,10 +178,9 @@ a) die anrechenbaren Tagestaxen bei Aufenthalt in Heimen und heimähnlichen
 Institutionen, soweit dies nicht im Gesetz geregelt ist;
 b) die Vergütung von Krankheits- und Behinderungskosten sowie die Übernahme der Abklärungskosten bei den Krankheits- und Behinderungskosten;
 c) den Anspruch in Sonderfällen.
-1
 2
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 3
 
@@ -187,30 +190,30 @@ SRSZ 1.2.2011
 2. Departement
 
 1
+
 Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
 die Aufsicht über die Durchführung dieses Gesetzes wahr.
 2
 Es kann im Rahmen von § 12 Weisungen erlassen.
-
 § 14
 
 3. Durchführungsstellen
 
 1
+
 Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse übertragen.
 2
 Die AHV-Zweigstellen nehmen die von der Ausgleichskasse übertragenen Aufgaben nach diesem Gesetz wahr.
-
 § 15
 
 4. Verfahren und Rechtsschutz
 
-Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der
-Verordnung über die Verwaltungsrechtspflege.5
-2
-Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 1
 
+Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des
+Verwaltungsrechtspflegegesetzes.5
+2
+Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 § 16
 
 5. Information
@@ -221,41 +224,39 @@ angemessener Weise über die Voraussetzungen zum Bezug von Ergänzungsleistungen
 
 6. Institutionen
 
+1
+
 Der Kanton kann mit Institutionen, namentlich mit Pro Senectute, Pro Infirmis
 oder Pro Juventute, welche für Betagte, Behinderte oder Familien ausserhalb
 dieses Gesetzes Leistungen erbringen, Vereinbarungen treffen und diese finanziell unterstützen.
 2
 Der Regierungsrat regelt die Einzelheiten.
-1
-
 V. Übergangs- und Schlussbestimmungen
-§ 18
-
-1. Kantonsrat
-
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+§ 18 6
 § 19
 
 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 19656 wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 19657 wird aufgehoben.
+§ 20 8
+1
+
+3. Referendum, Publikation, Inkrafttreten
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 4
 
 362.200
-§ 20
-
-3. Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund7 am
-1. Januar 2008 in Kraft.8
-1
 2
 
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund9 am
+1. Januar 2008 in Kraft.10 Der Regierungsrat wird mit dem Vollzug beauftragt.
 1
-GS 21-122 mit Änderung vom 20. Mai 2010 (KRB Neurodnung Pflegefinanzierung, GS 22102a).
+
+GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag)
+und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein
 (Abl 2007 1086).
@@ -266,12 +267,18 @@ Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
 5
 SRSZ 234.110.
 6
-SRSZ 362.200; GS 15-169.
+Aufgehoben am 25. September 2013.
 7
-Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+SRSZ 362.200; GS 15-169.
 8
-Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+9
+Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+10
+Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September
+2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 5
