@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 26 novembre 2003 (Stato 1° gennaio 2013)
+del 26 novembre 2003 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
-visti gli articoli 60 capoverso 3 e 150 capoverso 1 della legge militare del
-3 febbraio 19951 (LM);2
-visti gli articoli 6 capoverso 2, 9 capoverso 1 e 13 capoverso 1 dell’ordinanza
-dell’Assemblea federale del 4 ottobre 20023 sull’organizzazione dell’esercito,
+visti gli articoli 60 capoverso 3 e 150 capoverso 1 della legge militare
+del 3 febbraio 19951 (LM);
+visti gli articoli 9 capoverso 1 e 13 capoverso 1 dell’ordinanza dell’Assemblea
+federale del 4 ottobre 20022 sull’organizzazione dell’esercito,3
 ordina:
 Art. 14
 
@@ -66,10 +66,10 @@ RU 2003 4731
 1
 RS 510.10
 2
-Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6101).
-3
 RS 513.1
+3
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4465).
 4
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6101).
@@ -93,14 +93,8 @@ Militari non incorporati in una formazione
 1 Fanno parte dei militari non incorporati in una formazione ai sensi dell’articolo 60
 
 LM:
-a.
-
-...6
-
-b.7
-
-gli assegnati conformemente all’articolo 6 LM;
-
+a.6 ...
+b.7 gli assegnati conformemente all’articolo 6 LM;
 c.
 
 i beneficiari di un congedo per l’estero: persone soggette all’obbligo di prestare servizio militare beneficiarie di un congedo per l’estero e soggiornanti
@@ -147,11 +141,11 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005
 (RU 2004 5047).
 RS 512.21
 
-513.11
-
-Ordinanza
+Organizzazione dell’esercito . O
 
 Art. 4
+
+513.11
 
 Struttura dell’esercito
 
@@ -184,19 +178,19 @@ Designazione del grado dopo il proscioglimento dagli obblighi
 militari
 
 1 Alle persone prosciolte dagli obblighi militari è consentito continuare a portare
-l’ultimo grado rivestito accompagnandolo con l’indicazione «prosciolto dagli obblighi militari» oppure «pdo».
+l’ultimo grado rivestito accompagnandolo con l’indicazione «prosciolto dal servizio» oppure «pr».12
 2 Sono eccettuati:
 
 a.
 
 i militari che sono stati esclusi dal servizio militare o dall’esercito in virtù
-della legge militare o del codice penale militare del 13 giugno 192712;
+della legge militare o del codice penale militare del 13 giugno 192713;
 
 b.
 
 il personale militare il cui rapporto di lavoro presso il DDPS è stato disdetto
 in virtù dell’articolo 12 capoversi 6 lettere a–d o 7 della legge del 24 marzo
-200013 sul personale federale.
+200014 sul personale federale.
 
 Art. 7
 
@@ -210,12 +204,15 @@ della presente ordinanza.
 11
 12
 13
+14
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen 2012
 (RU 2011 6195).
 Abrogato dal n. I dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6499).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6101).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4465).
 RS 321.0
 RS 172.220.1
 
@@ -232,11 +229,11 @@ Diritto vigente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 16 novembre 199414 sull’organizzazione dell’esercito;
+l’ordinanza del 16 novembre 199415 sull’organizzazione dell’esercito;
 
 b.
 
-l’ordinanza del 22 giugno 199415 sullo stato maggiore dell’esercito.
+l’ordinanza del 22 giugno 199416 sullo stato maggiore dell’esercito.
 
 Art. 9
 
@@ -244,8 +241,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-14
 15
+16
 
 4
 
@@ -253,16 +250,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 2002 723 all. 2 n. 5]
 [RU 1994 2890, 1995 4139, 1997 11]
 
-Ordinanza
+Organizzazione dell’esercito . O
 
 513.11
-Appendice16
+Appendice17
 (art. 4 cpv. 1)
 
-16
+17
 
 La presente appendice, e le sue mod., non sono pubblicate nella RU (vedi RU 2004 5047,
-2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 6985).
+2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 6985,
+2013 4465).
 
 5
 
