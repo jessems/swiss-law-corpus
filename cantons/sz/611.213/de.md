@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/85597/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ Weisungen für geleitete Volksschulen
 (Vom 7. März 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf §§ 22, 55 Abs. 2, 63 und 65 der Verordnung über die Volksschule
-vom 19. Oktober 2005, 2
+gestützt auf §§ 22, 55 Abs. 2, 63 und 65 des Volksschulgesetzes vom
+19. Oktober 2005, 2
 
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
@@ -30,6 +29,7 @@ Gegenstand
 Diese Weisungen legen den Rahmen für geleitete Schulen fest.
 Sie enthalten Aussagen zur Steuerung, Organisation und Unterstützung der
 Schulen.
+
 1
 2
 
@@ -37,12 +37,12 @@ Schulen.
 
 Geltungsbereich
 
-1
 Die Weisungen gelten für alle öffentlichen Volksschulen mit Ausnahme der
 Sonderschulen.
 2
 Für kleine Schulen mit weniger als sechs Klassen kann der Erziehungsrat
 besondere Organisationsformen genehmigen.
+1
 
 §3
 
@@ -60,8 +60,7 @@ Schulrat
 Der Schulrat nimmt strategische Führungsaufgaben wahr. Er führt mit Zielen
 und ermöglicht der Schule eine nachhaltige Entwicklung.
 2
-Die Aufgaben des Schulrates sind im Wesentlichen in § 63 der Verordnung
-über die Volksschule geregelt.
+Die Aufgaben des Schulrates sind im Wesentlichen in § 63 des Volksschulgesetzes geregelt.
 3
 Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson
 durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Schulaufsicht erfolgt.
@@ -69,7 +68,7 @@ durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurtei
 Die Schulleitung des Schulträgers ist mit einem Mitglied im Schulrat in beratender Funktion vertreten und hat in allen das Schulwesen betreffenden Angelegenheiten Antragsrecht.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -83,8 +82,7 @@ Die Schulleitung nimmt die operativen Führungsaufgaben wahr. Im Rahmen
 ihrer Aufgaben und Kompetenzen hat die Schulleitung Weisungsbefugnis. Die
 Führungsspanne der Personalführung soll 20 Lehrpersonen nicht übersteigen.
 2
-Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 der Verordnung
-über die Volksschule geregelt. Daneben nimmt sie folgende Aufgaben wahr:
+Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 des Volksschulgesetzes geregelt. Daneben nimmt sie folgende Aufgaben wahr:
 − jährliche Unterrichtsbesuche bei- und jährliche förderorientierte Mitarbeitergespräche mit allen Lehrpersonen und den vom Schulträger angestellten
 Fachpersonen;
 − jährliche schriftliche Berichterstattung an den Schulrat und an die Schulaufsicht.
@@ -127,10 +125,11 @@ III. Instrumente
 
 Organisationsstatut
 
-1
 Der Schulrat erlässt ein Organisationsstatut. Es legt im Rahmen der Rechtsordnung die Aufgaben und Kompetenzen des Schulrats, der Schulleitung, der
 Lehrpersonen und der Elternorganisation fest und regelt die interne und externe
 Zusammenarbeit.
+
+1
 
 2
 
@@ -196,7 +195,7 @@ Das lokale Qualitätskonzept ist durch den Schulrat und durch das Amt für
 Volksschulen und Sport zu genehmigen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -217,6 +216,7 @@ Beraterliste.
 
 Zeitliche Ressourcen
 
+1
 Für die allgemeinen Schulleitungsaufgaben ist eine Lektion Zeitressource pro
 Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden
 mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
@@ -227,17 +227,16 @@ Vollpensums) eingesetzt.
 Der Schulrat kann Schulhalbtage für Schulentwicklungsaufgaben einsetzen.
 Die Hälfte der festgelegten Tage – maximal vier Schulhalbtage – wird bei der
 Berechnung der vorgeschriebenen Schulhalbtage mitgezählt.
-1
 
 § 13
 
 Finanzielle Unterstützung
 
-1
 Der Aufwand für die Schulleitung wird in die Lohnsumme zur Berechnung der
 Schülerpauschalen einbezogen.
 2
 Der Kanton trägt einen Drittel der Kosten des Grundmoduls der Schulleiterausbildung.
+1
 
 V. Übergangs- und Schlussbestimmungen
 § 14
@@ -287,10 +286,12 @@ aufgenommen.
 
 1
 
-GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e) und vom 4. Juli 2012 (GS 23-50).
+GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e), vom 4. Juli 2012 (GS 23-50) und
+vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+2
 SRSZ 611.210.
 3
-Abs. 3 in der Fassung vom 2. Juli 2008.
+Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 2 in der Fassung vom 12. Dezember 2013.
 4
 Abs. 2 in der Fassung vom 2. Juli 2008.
 5
@@ -304,16 +305,16 @@ Abs. 1 (erster Satz) in der Fassung 4. Juli 2012.
 9
 Abs. 3 in der Fassung vom 2. Juli 2008.
 10
-1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl
-2008 1512) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) in Kraft getreten.
+1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
+1512), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) und vom 12. Dezember 2013 am
+1. Januar 2014 (Abl 2014 10) in Kraft getreten.
 11
 GS 16-751.
 12
 Nicht in GS.
 13
 Nicht in GS.
-2
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
