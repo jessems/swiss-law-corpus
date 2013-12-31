@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.18"
 title: "Verordnung über private Betagten- und Pflegeheime"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.18/versions/1415/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.18/versions/1493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über private Betagten- und Pflegeheime
 
-vom 03.02.2004 (Stand 01.04.2004)
+vom 03.02.2004 (Stand 01.01.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -35,46 +35,44 @@ als Verordnung:[^2]
 
 ###### Art. 2 Erteilung
 
-<sup>1</sup> Das Departement für Inneres und Militär erteilt die Betriebsbewilligung, wenn:
+<sup>1</sup> Das Departement des Innern erteilt die Betriebsbewilligung, wenn die private Einrichtung die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen nach Art. 30 a des Sozialhilfegesetzes[^4] erfüllt.\*
 
-- a) die interne Aufsicht sichergestellt ist;
-- b) die Einrichtung ein Betriebskonzept hat, welches:
-  -  das Wohl der betreuten Personen gewährleistet;
-  -  Massnahmen zur Qualitätssicherung vorsieht;
-- c) Leitung und Personal persönlich, fachlich und gesundheitlich geeignet sind;
-- d) die Zahl der Mitarbeitenden den Anforderungen der Pflege und Betreuung entspricht;
-- e) die Bauten und Ausstattung ihrem Zweck gerecht werden;
-- f) der Betrieb finanziell gesichert erscheint.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
 
-<sup>2</sup> Es erlässt Richtlinien über die interne Aufsicht und das Betriebskonzept.
+<sup>2</sup> …\*
 
 ###### Art. 3 Gesuch
 
 <sup>1</sup> Das Gesuch um Erteilung der Betriebsbewilligung umfasst insbesondere Angaben über:
 
-- a) Zweck und Rechtsform der Einrichtung;
-- b) Trägerschaft;
-- c) Regelung der internen Aufsicht;
-- d) Betriebskonzept;
-- e) Personalien und Qualifikation der Leiterin oder des Leiters sowie der Mitarbeitenden;
+- a)\* die Trägerschaft sowie Mitglieder des obersten Leitungsorgans;
+- b)\* interne Aufsicht und deren Unabhängigkeit sowie fachliche Eignung;
+- c)\* Massnahmen zur Qualitätssicherung und -entwicklung;
+- d)\* Betriebskonzept, das die Einhaltung der qualitativen Mindestanforderungen sicherstellt;
+- e)\* Personalien und Qualifikation der Leiterin oder des Leiters sowie der Pflegedienstleiterin oder des Pflegedienstleiters;
 - f) Zahl der angebotenen Plätze;
 - g) Stellenplan;
 - h) Gebäude und Ausstattung sowie Verwendung der Räumlichkeiten;
-- i) aktueller Voranschlag und letzte Jahresrechnung.
+- i)\* Voranschlag und Finanzplan für die nächsten drei Jahre.
 
-<sup>2</sup> Das Departement für Inneres und Militär kann weitere Unterlagen verlangen.
+<sup>2</sup> Das Departement des Innern kann weitere Unterlagen verlangen.\*
 
 ###### Art. 4 Koordination
 
-<sup>1</sup> Das Departement für Inneres und Militär:
+<sup>1</sup> Das Departement des Innern:\*
 
-- a) sorgt für die formelle Koordination der Betriebsbewilligung mit anderen erforderlichen Verfügungen. Vorbehalten bleibt die Koordination gemäss Gesetz über die Verfahrenskoordination in Bausachen vom 18. Juni 1998[^4];
+- a) sorgt für die formelle Koordination der Betriebsbewilligung mit anderen erforderlichen Verfügungen. Vorbehalten bleibt die Koordination gemäss Gesetz über die Verfahrenskoordination in Bausachen vom 18. Juni 1998[^5];
 - b) meldet der Standortgemeinde die Erteilung der Betriebsbewilligung;
 - c) meldet den Entzug der Betriebsbewilligung den Betagten, den gesetzlichen Vertreterinnen oder Vertretern und der Standortgemeinde.
 
 ###### Art. 5 Entzug
 
-<sup>1</sup> Das Departement für Inneres und Militär entzieht die Betriebsbewilligung, wenn:
+<sup>1</sup> Das Departement des Innern entzieht die Betriebsbewilligung, wenn:\*
 
 - a) die Voraussetzungen für die Betriebsbewilligung nicht mehr erfüllt sind;
 - b) Auflagen nicht eingehalten werden;
@@ -147,15 +145,15 @@ als Verordnung:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 14 [^5]
+###### Art. 14 [^6]
 
-###### Art. 15 [^6]
+###### Art. 15 [^7]
 
-###### Art. 16 [^7]
+###### Art. 16 [^8]
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die privaten Alters- und Pflegeheime vom 23. August 1983[^8] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die privaten Alters- und Pflegeheime vom 23. August 1983[^9] wird aufgehoben.
 
 ###### Art. 18 Übergangsbestimmung
 
@@ -172,18 +170,53 @@ nGS 39–41
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 39–41 | 03.02.2004 | 01.04.2004 |
+| Art. 2, Abs. 1 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, a) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, b) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, c) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, d) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, e) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 1, f) | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 2 | aufgehoben | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, a) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, b) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, c) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, d) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, e) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, i) | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 3, Abs. 2 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 4, Abs. 1 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
+| Art. 5, Abs. 1 | geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 03.02.2004 | 01.04.2004 | Erlass | Grunderlass | 39–41 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1 | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, a) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, b) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, c) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, d) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, e) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 1, f) | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 2, Abs. 2 | aufgehoben | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, a) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, b) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, c) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, d) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, e) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 1, i) | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 3, Abs. 2 | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 4, Abs. 1 | geändert | 2014–029 |
+| 17.12.2013 | 01.01.2014 | Art. 5, Abs. 1 | geändert | 2014–029 |
 
 [^1]: sGS 381.1.
 [^2]: In Vollzug ab 1. April 2004.
 [^3]: Art. 32 SHG, sGS 381.1.
-[^4]: sGS 731.2.
-[^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^4]: sGS 381.1.
+[^5]: sGS 731.2.
 [^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^8]: nGS 34–66 (sGS 381.18).
+[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^9]: nGS 34–66 (sGS 381.18).
