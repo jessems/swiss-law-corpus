@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "625.12"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/76733/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/76735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15374"
 format: "pdf"
 ---
 
 625.12
 Fischereiverordnung (FiVO)
-Vom 25. August 2008 (Stand 1. Februar 2010)
+Vom 25. August 2008 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Fischereigesetz vom 12. März 2008 1)
@@ -30,9 +30,8 @@ des Sachkundenachweises.
 Wer ein Tages- oder Wochenpatent beziehen will, erhält von der Patentausgabestelle eine schriftliche Information über die tierschutzgerechte
 Ausübung der Fischerei.
 § 2
-
 Anerkennung Sachkundenachweis
-
+1
 Als Sachkundenachweise werden anerkannt:
 a)
 der schweizerische Sachkundenachweis mit Prüfung;
@@ -40,12 +39,9 @@ b)
 der schweizerische Sachkundenachweis gemäss Übergangslösung;
 c)
 gleichwertige ausländische Sachkundenachweise.
-1
-
 § 3
-
 Patentgewässer, Klassierung
-
+1
 Fliessgewässer mit vorwiegendem Edelfischbestand:
 a)
 Chastelbach;
@@ -69,8 +65,8 @@ Birs bei Dornach.
 Stauseen mit gemischtem Fischbestand:
 a)
 Stau von Flumenthal, vom Stauwehr bis zur Wengibrücke in Solothurn;
-1
-
+b)
+Stau von Ruppoldingen, vom Stauwehr bis zur militärischen Übersetzstelle in Boningen.
 1)
 
 BGS 625.11.
@@ -80,13 +76,11 @@ GS 103, 63
 1
 
 625.12
-b)
 § 4
-
-Stau von Ruppoldingen, vom Stauwehr bis zur militärischen Übersetzstelle in Boningen.
 Patente
-
+1
 Patente sind bei der zuständigen Fachstelle zu beziehen.
+2
 Tages- oder Wochenpatente können bei weiteren Verkaufsstellen bezogen werden. Die zuständige Fachstelle publiziert die aktuelle Liste.
 3
 Jugendlichen wird bis zum Ende des Kalenderjahres in welchem sie das
@@ -94,19 +88,25 @@ Jugendlichen wird bis zum Ende des Kalenderjahres in welchem sie das
 4
 Jahrespatente für Fischereiaufseher oder Fischereiaufseherinnen und Mitarbeiter oder Mitarbeiterinnen der zuständigen Fachstelle zur Ausübung
 der Fischereiaufsicht sowie zeitlich und örtlich beschränkte Kollektivpatente für Ausbildungs- und Schnupperkurse sind gebührenfrei.
-1
-2
-
+5
+Das Gastpatent berechtigt den Inhaber oder die Inhaberin eines Jahrespatentes (ohne Jugendpatent) mit einem Gast zu fischen, der die im Rahmen
+von § 15 Absatz 1 erlaubten Angelgeräte benutzen darf.*
+6
+Vom Gast gefangenen Fische sind in der Fangstatistik des Jahrespatentinhabers einzutragen und werden einem allfälligen Tageskontingent angerechnet.*
+7
+Der Gast muss keinen Nachweis erbringen, dass er ausreichende Kenntnisse über die tierschutzgerechte Ausübung der Fischerei hat. Verantwortlich
+hierfür und für die Einhaltung der Fischereigesetzgebung ist der Gastpatentinhaber.*
 § 5
 Ausserkantonaler Zuschlag
 1
 Wer ein Patent zum Grundtarif beziehen will, hat seinen Wohnsitz im
-Kanton Solothurn oder eine gültige kantonale oder ausserkantonale Jahresfischfangbewilligung nachzuweisen.
+Kanton Solothurn oder eine gültige kantonale oder ausserkantonale
+Jahresfischfangbewilligung nachzuweisen.
 2
 Der Zuschlag für ausserkantonale Fischer und Fischerinnen ohne gültige
 Jahresfischfangbewilligung beträgt 50%.
 3
-Bei Jugendpatenten wird kein ausserkantonaler Zuschlag erhoben.
+Bei Jugend- und Gastpatenten wird kein ausserkantonaler Zuschlag erhoben.*
 § 6
 Rückerstattung
 1
@@ -126,6 +126,10 @@ Diese Fischereikarten müssen die Gewässerbezeichnung, die Personalien
 der fischenden Person, die Gültigkeitsdauer und die Unterschrift des Pächters oder der Pächterin enthalten.
 3
 Fischereikarten für Gäste sind persönlich und nicht übertragbar.
+
+2
+
+625.12
 § 9
 Nachweis Fischereiberechtigung
 1
@@ -134,13 +138,8 @@ Fangausübung stets zusammen mit der Fischfangstatistik und einem offiziellen Pe
 2
 Diese Dokumente sind den Fischereiaufsichtsorganen auf Verlangen vorzuweisen.
 
-2
-
 2. Schutz und Nutzung der Fisch- und
 Krebsbestände
-
-625.12
-
 § 10
 Schutz- und Schongebiete (Fischereiverbote)
 1
@@ -187,38 +186,13 @@ Gewässer
 
 Fischart
 
-Aare und Kanäle
-Aare und Kanäle
-Aare und Kanäle
-Aare und Kanäle
-Emme mit -kanal
-und Dünnern
-Emme mit -kanal
-und Dünnern
-
-Bachforelle
-Äsche
-Hecht
-Felchen
-Bachforelle
+Aare und Kanäle Bachforelle
 
 Fangmindestmass
 28 cm
-36 cm
-45 cm
-25 cm
-26 cm
 
 Schonzeit
 01.10. - 15.03.
-01.01. - 15.05.
-01.03. - 30.04.
-01.11. - 31.12.
-01.10. - 15.03.
-
-(übrige Arten wie
-Aare)
-
 3
 
 625.12
@@ -227,15 +201,30 @@ Gewässer
 Fischart
 
 Fangmindestmass
-22 cm
+36 cm
+45 cm
+25 cm
+26 cm
 
-Alle übrigen Ge- Bachforelle
-wässer
-Alle übrigen Ge- Äsche
+Aare und Kanäle Äsche
+Aare und Kanäle Hecht
+Aare und Kanäle Felchen
+Emme mit -kanal Bachforelle
+und Dünnern
+Emme mit -kanal (übrige Arten wie
+und Dünnern
+Aare)
+Alle übrigen
+Bachforelle
+22 cm
+Gewässer
+Alle übrigen
+Äsche
 30 cm
-wässer
-Alle übrigen Ge- (übrige Arten wie
-wässer
+Gewässer
+Alle übrigen
+(übrige Arten wie
+Gewässer
 Aare)
 Aare Grenzgewäs- Masse und Schonser AG/SO
 zeiten richten sich
@@ -252,15 +241,19 @@ Kanton BaselLandschaft
 4
 
 Schonzeit
+01.01. - 15.05.
+01.03. - 30.04.
+01.11. - 31.12.
+01.10. - 15.03.
+
 01.10. - 15.03.
 01.01. - 15.05.
 
 …*
 
 § 13
-
 Fangzahlbeschränkung
-
+1
 In der Aare und deren Kanälen, in der Emme und dem Emmekanal und
 allen Pachtgewässern gelten folgende Fangzahlbeschränkungen pro Tag:
 a)
@@ -284,18 +277,15 @@ Die Fischerei ist in Gewässern mit vorwiegendem Edelfischbestand nach
 dem Erreichen der Maximalfangzahl pro Tag verboten.
 4
 In Patentgewässern dürfen pro Jahr insgesamt maximal 20 Äschen gefangen werden.
-1
+4
 
+625.12
 § 14
 Zugelassene Fang- und Hilfsgeräte
 1
 Fische dürfen nur mit Angelgeräten gefangen werden.
 2
 Als Hilfsgeräte dürfen ein Unterfangnetz zur Anlandung gefangener Fische und elektronische Geräte zur Ortung von Fischen eingesetzt werden.
-
-4
-
-625.12
 § 15
 Verwendung von Angelgeräten
 1
@@ -326,8 +316,7 @@ f)
 unter Vorbehalt von Absatz zwei, Angelhaken mit Widerhaken zu
 verwenden.
 2
-Wer im Besitz eines Sachkundenachweises ist, darf für die Hegenenfischerei in Stauseen und die Schleppangelfischerei vom Boot aus Angelhaken
-mit Widerhaken verwenden.
+Wer im Besitz eines Sachkundenachweises ist, darf im Burgäschi- und Inkwilersee Angelhaken mit Widerhaken verwenden.*
 § 17
 Köder
 1
@@ -354,17 +343,16 @@ weitere Schutzmassnahmen für Krebse und Fischnährtiere erlassen.
 Tierschutzgerechter Umgang mit Fischen und Krebsen
 1
 Fische und Krebse dürfen beim Fang, Transport und Hälterung nicht unnötig verletzt, gequält oder sonst geschädigt werden.
-2
+5
+
+625.12
 Zum Fang erlaubte Fische (gemäss §§ 11 – 13), welche behändigt werden,
 sind sofort und vor dem Lösen des Angelhakens zu töten. Wer im Besitz eines Sachkundenachweises ist, darf solche Fische nach dem Fang, anstatt sie
 sofort zu töten, kurzfristig tiergerecht hältern. Bereits gehälterte Fische
 dürfen nicht ins Gewässer zurückversetzt werden.
-5
-
-625.12
 3
-
 Der Fang markierter Fische ist der zuständigen Fachstelle zu melden.
+2
 
 § 21
 Zurückversetzen von Fischen
@@ -413,20 +401,20 @@ und regelt das Meldeverfahren.
 Haltung von Fischen und Krebsen in privaten Gewässern
 1
 In privaten Gewässern sowie Biotopen, welche über einen direkten Zuoder Abfluss mit einem anderen Oberflächengewässer in Verbindung stehen, dürfen Fische und Krebse nur mit Bewilligung der zuständige Fachstelle gehalten werden.
+
+6
+
+625.12
 § 25
 Bewirtschaftung
 1
 Die zuständige Fachstelle erlässt für alle Regalgewässer einen Besatzplan
 über Art, Alter, Menge und Herkunft der einzusetzenden Fische und Krebse.
 2
-Sie kann überdies für alle Gewässer Besatzmassnahmen anordnen, einschränken, verbieten oder der Bewilligungspflicht unterstellen.
-
-6
+Sie kann überdies für alle Gewässer Besatzmassnahmen anordnen,
+einschränken, verbieten oder der Bewilligungspflicht unterstellen.
 
 3. Zuständigkeit und Vollzug
-
-625.12
-
 § 26
 Vollziehende Behörden
 1
@@ -478,47 +466,95 @@ GS 87, 747 (BGS 625.12.)
 7
 
 625.12
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 26.10.1009
 26.10.1009
+05.11.2012
+05.11.2012
+05.11.2012
+05.11.2012
+05.11.2012
 
 8
 
 Inkrafttreten
 01.02.2010
 01.02.2010
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 § 10 Abs. 1, d)
 § 12 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 6
+§ 4 Abs. 7
+§ 5 Abs. 3
+§ 16 Abs. 2
 
 Änderung
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
 
 625.12
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 4 Abs. 5
+§ 4 Abs. 6
+§ 4 Abs. 7
+§ 5 Abs. 3
 § 10 Abs. 1, d)
 § 12 Abs. 4
+§ 16 Abs. 2
 
 Beschluss
+05.11.2012
+05.11.2012
+05.11.2012
+05.11.2012
 26.10.1009
 26.10.1009
+05.11.2012
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.02.2010
 01.02.2010
+01.01.2014
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 aufgehoben
+geändert
 
 GS Fundstelle
--
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
+GS 2012, 72
 
 9
