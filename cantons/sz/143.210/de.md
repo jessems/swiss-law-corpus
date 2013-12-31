@@ -3,22 +3,21 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/85547/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf"
 ---
 
 143.210
-Verordnung über die wirkungsorientierte Verwaltungsführung (WOV)
+Gesetz über die wirkungsorientierte Verwaltungsführung (WOV)
 
 1
 
 (Vom 17. März 1999)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 der Kantonsverfassung, 2 nach Einsicht in Bericht und Vorlage
-des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -28,57 +27,56 @@ I. Allgemeine Bestimmungen
 
 Die wirkungsorientierte Verwaltungsführung (WOV) fördert eine bedarfsgerechte,
 qualitätsbewusste und wirtschaftliche Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen.
-§2
+§22
 
 2. Verwaltungseinheiten
 
-Departemente, Ämter, Anstalten und Dienststellen werden in der Verordnung als
-Verwaltungseinheiten bezeichnet.
+Departemente, Ämter, Anstalten und Dienststellen werden im Gesetz als Verwaltungseinheiten bezeichnet.
 §33
 
 3. Gegenstand
 
-Die Verordnung schafft für Verwaltungseinheiten die rechtlichen Voraussetzungen, damit sie ihre Aufgaben nach den Grundsätzen der wirkungsorientierten
-Verwaltungsführung (WOV) erfüllen können.
-2
-Zu diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation
-und den Finanzhaushalt abweichen.
 1
 
+Das Gesetz schafft für Verwaltungseinheiten die rechtlichen Voraussetzungen,
+damit sie ihre Aufgaben nach den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) erfüllen können.
+2
+Zu diesem Zweck enthält das Gesetz besondere Instrumente, Zuständigkeiten
+und Verfahren, die von den allgemeinen Vorschriften über die Organisation und
+den Finanzhaushalt abweichen.
 §44
 
 4. Geltungsbereich
 
-Diese Verordnung gilt für diejenigen Verwaltungseinheiten, die mit einem
-Leistungsauftrag gemäss § 5 ausgestattet sind. Sie gilt nicht für Verträge mit
-Dritten.
-2
-Mit Ausnahme der nachfolgenden Bestimmungen bleiben diese Verwaltungseinheiten an die für die übrige kantonale Verwaltung geltenden Vorschriften gebunden.
 1
 
+Das Gesetz gilt für diejenigen Verwaltungseinheiten, die mit einem Leistungsauftrag gemäss § 5 ausgestattet sind. Es gilt nicht für Verträge mit Dritten.
+2
+Mit Ausnahme der nachfolgenden Bestimmungen bleiben diese Verwaltungseinheiten an die für die übrige kantonale Verwaltung geltenden Vorschriften gebunden.
 II. Steuerung
 §55
-1
 
 1. Leistungsauftrag
 a) Begriff
 
-Der Leistungsauftrag für eine Verwaltungseinheit enthält mindestens:
-
-SRSZ 1.2.2013
-
 1
 
-143.210
+Der Leistungsauftrag für eine Verwaltungseinheit enthält mindestens:
 a) die wesentlichen Sachziele;
 b) die Indikatoren zur Messung der Zielerreichung;
 c) das Globalbudget.
 2
 Der Leistungsauftrag gilt für eine Leistungsperiode von einem Jahr.
+SRSZ 1.1.2015
 
+1
+
+143.210
 §66
 
 b) Erteilung und Vorlage an den Kantonsrat
+
+1
 
 Der Regierungsrat bestimmt unter dem Vorbehalt von § 7, welche Verwaltungseinheiten nach den Grundsätzen der wirkungsorientierten Verwaltungsführung
 geführt werden. Das zuständige Departement unterbreitet ihm einen Vorschlag
@@ -88,11 +86,11 @@ Der Regierungsrat prüft den Vorschlag, entscheidet abschliessend über den
 Inhalt und erteilt den Leistungsauftrag.
 3
 Der Regierungsrat unterbreitet dem Kantonsrat den Leistungsauftrag zur Genehmigung.
-1
-
 § 6a 7
 
 c) Vorberatung
+
+1
 
 Die Staatswirtschaftskommission prüft als vorberatende Kommission die Vorlage und stellt dem Kantonsrat Antrag, ob die Genehmigung erteilt oder verweigert
 werden soll. Sie zieht eine Delegation der ständigen Kommission des Kantonsrates zur Prüfung hinzu, die von der Vorlage in ihrem Aufgabenbereich betroffen
@@ -104,8 +102,6 @@ vor der Behandlung im Kantonsrat Anträge auf Änderung einzelner Leistungsauftr
 Der Regierungsrat entscheidet innert zehn Tagen, ob er aufgrund der Anträge
 der Staatswirtschaftskommission dem Kantonsrat veränderte Leistungsaufträge
 und angepasste Globalbudgets zur Genehmigung unterbreiten will.
-1
-
 §78
 
 d) Genehmigung
@@ -113,21 +109,17 @@ d) Genehmigung
 Die Genehmigung umfasst alle Teile des Leistungsauftrages und erfolgt mit einer
 einzigen Abstimmung. Verweigert der Kantonsrat die Genehmigung, kann der
 Regierungsrat einen revidierten Leistungsauftrag unterbreiten oder auf die Erteilung eines Leistungsauftrages verzichten.
-
 §89
 
 e) Änderung
+
+1
 
 Der Leistungsauftrag ist während der Leistungsperiode im gleichen Verfahren
 zu ändern wie die Erteilung und die Genehmigung, wenn es eine neue Aufgabenstellung erfordert oder wenn vorgesehene Leistungen nicht erbracht werden.
 2
 Der Kantonsrat kann den Regierungsrat zu einer bestimmten Änderung nach
 Abs. 1 verpflichten, wenn er eine Motion erheblich erklärt.
-1
-
-2
-
-143.210
 §9
 
 2. Rahmenbedingungen
@@ -141,10 +133,12 @@ b) Koordination
 
 Mit Anforderungen wird die Ausführung des Leistungsauftrages innerhalb der
 kantonalen Verwaltung koordiniert, namentlich in Bezug auf:
+2
+
+143.210
 a) die Kostenrechnung und die Kalkulationsgrundlagen;
 b) …
-c) die Besorgung von verwaltungsinternen Querschnittsaufgaben und den Bezug
-von verwaltungsinternen Querschnittsleistungen;
+c) die Besorgung von verwaltungsinternen Querschnittsaufgaben und den Bezug von verwaltungsinternen Querschnittsleistungen;
 d) die Leistungs- und Wirkungsprüfung;
 e) das Controlling und Berichtswesen.
 § 11
@@ -161,31 +155,27 @@ d) die Vergebung von Aufträgen, Arbeiten und Lieferungen.
 
 3. Kreditkontrolle und Kostenrechnung
 
+1
+
 Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten überwachen die Einhaltung des Globalbudgets.
 2
 Sie können zu diesem Zweck eine Kostenrechnung führen.
 3
 Der Regierungsrat sorgt für die Abstimmung zwischen Finanz- und Betriebsbuchhaltung.
-1
-
 § 13 12
 
 4. Controlling, Berichtswesen und Evaluation
+
+1
 
 Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten sind für
 das Controlling verantwortlich und besorgen das Berichtswesen.
 2
 Die Staatswirtschaftskommission beurteilt im Rahmen der parlamentarischen
 Oberaufsicht die Ausführung des Leistungsauftrages.
-1
 
 III. Finanzhaushalt
 § 14 13
-SRSZ 1.2.2013
-
-3
-
-143.210
 § 15 14
 
 1. Globalbudget
@@ -200,71 +190,76 @@ eine Leistungsperiode und hat die Wirkung eines Voranschlagskredites.
 
 Verwaltungseinheiten, die mit einem Globalbudget ausgestattet werden, sind von
 der qualitativen und quantitativen Bindung von Voranschlagskrediten befreit.
-§ 18
+SRSZ 1.1.2015
+
+3
+
+143.210
+§ 18 17
 
 5. Investitionsausgaben
+
+1
 
 Investitionsausgaben können nicht in Globalkredite und Globalbudgets eingestellt werden.
 2
 Wird das Strassenwesen mit einem Leistungsauftrag ausgestattet, sind nur
-noch für den Neubau und für bedeutende Ausbauten von Kantonsstrassen beim
-Kantonsrat Verpflichtungskredite einzuholen, die für den Kanton einmalige neue
-Ausgaben von mehr als zwei Millionen Franken zur Folge haben und die dem
-fakultativen Referendum unterliegen.
-1
+noch für den Neubau und für den Ausbau von Hauptstrassen beim Kantonsrat
+Verpflichtungskredite einzuholen, die für den Kanton einmalige neue Ausgaben
+von mehr als zwei Mio. Franken zur Folge haben.
 
-IV. 17
-§§ 19 - 22 18
+IV. 18
+§§ 19 - 22 19
 
 V. Schlussbestimmungen
 § 23
 
 1. Änderung bisherigen Rechts
 
-Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung) 19 vom 6. Februar 1976 wird wie folgt geändert:
+Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)20 vom 6. Februar 1976 wird wie folgt geändert:
 
 § 22 Abs. 2
-2
 Verfügungen, die der Regierungsrat oder die mit einem Leistungsauftrag nach
 der Verordnung über die wirkungsorientierte Verwaltung (WOV) ausgestattete und
 vom Regierungsrat ermächtigte Verwaltungsstellen treffen, können durch Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
 
-§ 24
+2
 
-2. Referendum, Vollzug, Inkrafttreten
+§ 24 21
 
-Die Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+2. Referendum, Publikation, Inkrafttreten
 
 1
 
-4
-
-143.210
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten 20 in die Gesetzsammlung aufgenommen.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.
-2
-
+des Inkrafttretens. 22
 1
-GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS
-21-162), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b) und vom 25. Oktober 2012
-(GS 23-56).
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21162), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b), vom 25. Oktober 2012 (GS
+23-56), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80e) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 100.000.
+Fassung vom 25. September 2013.
 3
-Abs. 2 in der Fassung vom 25. April 2007.
+Abs. 1 und 2 in der Fassung vom 25. September 2013.
 4
-Abs. 1 in der Fassung vom 12. Dezember 2007.
+Abs. 1 in der Fassung vom 25. September 2013.
 5
 Abs. 1 und 2 in der Fassung vom 12. Dezember 2007.
 6
 Abs. 1 und 2 (neu) in der Fassung vom 12. Dezember 2007; Überschrift sowie Abs. 3 (neu) in
 der Fassung vom 25. Oktober 2012.
+4
+
+143.210
 7
+
 Neu eingefügt am 25. Oktober 2012.
-8
 Fassung vom 25. Oktober 2012.
 9
 Überschrift in der Fassung vom 25.Oktober 2012.
@@ -284,17 +279,24 @@ Aufgehoben am 12. Dezember 2007.
 16
 Fassung vom 12. Dezember 2007.
 17
-Aufgehoben am 12. Dezember 2007.
+Abs. 2 in der Fassung vom 25. September 2013.
 18
-Aufgehoben am 25. April 2007.
+Aufgehoben am 12. Dezember 2007.
 19
-SRSZ 430.110.
+Aufgehoben am 25. April 2007.
 20
-1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1.
-Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2), vom
-25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 25. Oktober 2012 am 1. Dezember
-2012 (Abl 2012 2758).
+SRSZ 430.110.
+21
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17.
+Dezember 2013.
+22
+1. Januar 2000 (Abl 2000 33); Änderungen vom 25. April 2007 am 1. Januar 2008 (Abl
+2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2), vom 25. April 2012
+am 1. Juli 2012 (Abl 2012 1539), vom 25. Oktober 2012 am 1. Dezember 2012 (Abl 2012
+2758), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+8
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
