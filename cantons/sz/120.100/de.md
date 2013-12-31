@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "120.100"
-title: "Gesetz über die Wahlen und Abstimmungen"
+title: "Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83400/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf-layout"
 ---
 
-# Gesetz über die Wahlen und Abstimmungen[^1]
+# Wahl- und Abstimmungsgesetz[^1]
 
 (Vom 15. Oktober 1970)[^2]
 
@@ -59,7 +59,9 @@ Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter
 
 <sup>2</sup> Vorbehalten bleiben besondere Wählbarkeitsvoraussetzungen, namentlich für die Wahl in den Regierungsrat und für Mitglieder der Gerichte.
 
-###### § 8[^9]
+###### § 8[^9] 6. Unvereinbarkeit
+
+Ehegatten, Personen in eingetragener Partnerschaft oder Personen, die in gerader Linie oder bis und mit dem zweiten Grad der Seitenlinie verwandt oder verschwägert sind, dürfen nicht gleichzeitig dem Regierungsrat als Mitglieder angehören.
 
 # 3. Stimmregister und Stimmrechtsausweis
 
@@ -440,15 +442,7 @@ Die für kantonale Abstimmungen geltenden Vorschriften sind, mit Ausnahmen von �
 - c) denen der Stimmrechtsausweis nicht beiliegt;
 - d) in denen der oder die Stimmzettel offen im Rücksendekuvert liegen.
 
-# 7a. Abstimmungen bei der Totalrevision der Kantonsverfassung[^53]
-
-###### § 49a[^54] Abstimmungsarten bei der Totalrevision
-
-<sup>1</sup> Der Entwurf der total revidierten Verfassung kann den Stimmberechtigten mit oder ohne Varianten zur Abstimmung vorgelegt werden.
-
-<sup>2</sup> Revisionsvorlage und Varianten werden den Stimmberechtigten gleichzeitig in gesonderten Fragen zur Abstimmung vorgelegt.
-
-<sup>3</sup> Wird eine Variante von den Stimmberechtigten angenommen, so tritt sie an die Stelle der entsprechenden Regelung in der Revisionsvorlage, sofern auch diese gesamthaft angenommen wird.
+###### § 49a[^53]
 
 # 8. Veröffentlichung, Anfechtung und Erwahrung der Ergebnisse
 
@@ -458,11 +452,11 @@ Die für kantonale Abstimmungen geltenden Vorschriften sind, mit Ausnahmen von �
 
 <sup>2</sup> Hiefür sowie für die Anfechtung und die Erwahrung dieser Ergebnisse gelten die Vorschriften des Bundesrechts.
 
-###### § 51[^55] 2. Kantonale Wahlen und Abstimmungen – a) Veröffentlichung
+###### § 51[^54] 2. Kantonale Wahlen und Abstimmungen – a) Veröffentlichung
 
 Die Ergebnisse aller Wahlen in die Kantonsbehörden und der kantonalen Volksabstimmungen sind im Amtsblatt zu veröffentlichen.
 
-###### § 52[^56] b) Prüfung von Amtes wegen
+###### § 52[^55] b) Prüfung von Amtes wegen
 
 <sup>1</sup> Der Regierungsrat prüft angefochtene und unbestrittene Ergebnisse von Amtes wegen.
 
@@ -472,13 +466,13 @@ Die Ergebnisse aller Wahlen in die Kantonsbehörden und der kantonalen Volksabst
 
 <sup>4</sup> Das Wahl- und Stimmgeheimnis ist in jedem Fall zu wahren.
 
-###### § 53[^57] c) Beschwerden gegen Wahlen in die Kantonsbehörden
+###### § 53[^56] c) Beschwerden gegen Wahlen in die Kantonsbehörden
 
 <sup>1</sup> Beschwerden gegen die Ergebnisse von Wahlen in die Kantonsbehörden und in den Ständerat sind innert zehn Tagen nach der Veröffentlichung dem Regierungsrat einzureichen.
 
 <sup>2</sup> Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kantonsrat Bericht und Antrag erstattet.
 
-###### § 53a[^58] d) Beschwerde in anderen Fällen
+###### § 53a[^57] d) Beschwerde in anderen Fällen
 
 <sup>1</sup> Wer ein schützenswertes Interesse nachweist, kann mit Beschwerde beim Verwaltungsgericht anfechten:
 
@@ -503,15 +497,15 @@ Die Ergebnisse aller Wahlen in die Kantonsbehörden und der kantonalen Volksabst
 
 Die Hinderung und Störung von Wahlen und Abstimmungen und andere Vergehen gegen den Volkswillen werden nach den Vorschriften des Bundesstrafrechts geahndet.
 
-###### § 56[^59] 2. Kantonales Strafrecht
+###### § 56[^58] 2. Kantonales Strafrecht
 
 Das planmässige Einsammeln, Ausfüllen oder Abändern von Wahlzetteln und das Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Busse bestraft.
 
 # 10. Schlussbestimmungen
 
-###### § 57[^60] 1. Abänderung bisherigen Rechts
+###### § 57[^59] 1. Abänderung bisherigen Rechts
 
-Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^61] wird wie folgt geändert:
+Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^60] wird wie folgt geändert:
 
 § 18
 
@@ -521,9 +515,11 @@ Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke
 
 <sup>3</sup> Die vollständigen Unterlagen zu den Geschäften der Gemeindeversammlung sind, soweit sie nicht der Geheimhaltung unterliegen, vom Versand der Einladung an zur Einsichtnahme der Stimmberechtigten auf der Gemeindekanzlei öffentlich aufzulegen.
 
-§ 19 und Überschrift: Vorbereitung Abs. 2 wird aufgehoben.
+###### § 19 und Überschrift: Vorbereitung
 
-§ 32 Abs. 1 und 3 (neu)
+Abs. 2 wird aufgehoben.
+
+###### § 32 Abs. 1 und 3 (neu)
 
 <sup>1</sup> Als Gemeinderat ist jede im Kanton stimmberechtigte Person wählbar.
 
@@ -535,18 +531,18 @@ Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, namentlich:
 
-- a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen,[^62]
-- b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.[^63]
+- a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen,[^61]
+- b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.[^62]
 
-###### § 59 3. Inkrafttreten
+###### § 59[^63] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem vom Regierungsrat verfügten Inkrafttreten[^64] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^64] in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b).
+[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80b) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni 1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621), vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371 Ja gegen 15 643 Nein (Abl 2005 1556) und vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274).
 [^3]: Abs. 2 in der Fassung vom 13. Dezember 2006.
 [^4]: Aufgehoben am 10. Februar 1999.
@@ -554,7 +550,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^6]: Fassung vom 10. Februar 1999.
 [^7]: Fassung vom 10. Februar 1999.
 [^8]: Fassung vom 10. Februar 1999.
-[^9]: Aufgehoben am 27. Januar 1993.
+[^9]: Neu eingefügt am 25. September 2013.
 [^10]: Abs. 1 Fassung vom 10. Februar 1999; Abs. 3 Fassung vom 27 Januar 1993 und Abs. 4 Fassung vom 23. November 2005.
 [^11]: Abs. 1 Fassung vom 10. Februar 1999 und Abs. 2 Fassung vom 27. Januar 1993.
 [^12]: Randtitel, Abs. 1 und 2 (neu) Fassung vom 27. Januar 1993.
@@ -598,15 +594,15 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^50]: Neu eingefügt am 27. Januar 1993.
 [^51]: Fassung vom 27. Januar 1993.
 [^52]: Bst. d am 27. Januar 1993 aufgehoben; Abs. 2 neu eingefügt am 10. Februar 1999.
-[^53]: Neu eingefügt am 25. Mai 2005.
-[^54]: Neu eingefügt am 25. Mai 2005.
-[^55]: Fassung vom 6. Juni 1974.
-[^56]: Abs. 1 und 4 Fassung vom 6. Juni 1974; Abs. 2 und 3 Fassung vom 23. November 2005.
-[^57]: Abs. 1 Fassung vom 6. Juni 1974 und Abs. 2 Fassung vom 16. September 1998.
-[^58]: Neu eingefügt am 27. Januar 1993.
-[^59]: Fassung vom 15. Februar 2006.
-[^60]: Fassung vom 10. Februar 1999.
-[^61]: SRSZ 152.100.
-[^62]: GS 10-30.
-[^63]: GS 11-241.
-[^64]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft gesetzt.
+[^53]: Aufgehoben am 25. September 2013.
+[^54]: Fassung vom 6. Juni 1974.
+[^55]: Abs. 1 und 4 Fassung vom 6. Juni 1974; Abs. 2 und 3 Fassung vom 23. November 2005.
+[^56]: Abs. 1 Fassung vom 6. Juni 1974 und Abs. 2 Fassung vom 16. September 1998.
+[^57]: Neu eingefügt am 27. Januar 1993.
+[^58]: Fassung vom 15. Februar 2006.
+[^59]: Fassung vom 10. Februar 1999.
+[^60]: SRSZ 152.100.
+[^61]: GS 10-30.
+[^62]: GS 11-241.
+[^63]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^64]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
