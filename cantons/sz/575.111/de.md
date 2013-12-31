@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85371/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat,
 
-gestützt auf § 1 Abs. 2 Buchstabe f der Verordnung über das Gesundheitswesen vom 9. September 1971[^2] und Art. 53 Abs. 2 der Bundesverfassung,
+gestützt auf § 4 Abs. 2 Bst. d des Gesundheitsgesetzes vom 16. Oktober 2002,[^2]
 
 beschliesst:
 
@@ -216,13 +216,13 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 <sup>2</sup> Werden die Missstände nicht behoben, kann der Regierungsrat das Notwendige auf Kosten des Pflichtigen ausführen lassen oder den Friedhof für die weitere Benützung schliessen.
 
-###### § 27 Strafbestimmungen
+###### § 27[^13] Strafbestimmungen
 
-Übertretungen dieser Verordnung werden gemäss § 33 der Verordnung über das Gesundheitswesen vom 9. September 1971 mit Haft oder Busse bestraft.
+Übertretungen dieser Verordnung werden gemäss § 55 des Gesundheitsgesetzes vom 16. Oktober 2002[^14] mit Busse bestraft.
 
 ###### § 28 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^13] wird aufgehoben.
+<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^15] wird aufgehoben.
 
 <sup>2</sup> Die Gemeinden passen ihre Reglemente über die Friedhöfe mit der nächsten Revision, längstens aber innerhalb von fünf Jahren nach Inkrafttreten dieser Verordnung an.
 
@@ -230,9 +230,9 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 ###### § 29 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 1990 in Kraft.[^14] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. März 1990 in Kraft.[^16] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003 (Zivilstandsverordnung, GS 20-438) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131u).
+[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003 (Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 571.110.
 [^3]: GS 11-291.
 [^4]: GS 11-291.
@@ -244,5 +244,7 @@ Diese Verordnung tritt am 1. März 1990 in Kraft.[^14] Sie wird im Amtsblatt ver
 [^10]: Abs. 2 in der Fassung vom 12. November 2003.
 [^11]: Abs. 1 in der Fassung vom 7. Dezember 2010.
 [^12]: Fassung vom 7. Dezember 2010.
-[^13]: GS 11-291.
-[^14]: Änderungen vom 12. November 2003 sind am 1. Januar 2004 (Abl 2003 1838) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^13]: Fassung vom 17. Dezember 2013.
+[^14]: SRSZ 571.110.
+[^15]: GS 11-291.
+[^16]: Änderungen vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
