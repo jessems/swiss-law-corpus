@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94215/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ La présente loi traite de l'ensemble des mesures propres à prévenir et à
 combattre les incendies et autres événements dangereux ainsi que les dangers
 consécutifs au déchaînement des éléments naturels.
 2
-Demeurent réservées les dispositions de la loi sur l'organisation en cas de
-catastrophes et de situations extraordinaires.
+Demeurent réservées les dispositions de la loi sur la protection de la
+population et la gestion des situations particulières et extraordinaires.6
 3
 Dans la présente loi, toute désignation de personne, de statut, de fonction ou
 de profession vise indifféremment l'homme ou la femme.
@@ -59,10 +59,11 @@ Art. 3 3
 Tâches et compétences des autorités cantonales
 
 Les tâches de l'Etat sont exercées par le Conseil d'Etat, par le département
-chargé de la police du feu (ci-après département), et par le service cantonal du
-feu (ci-après SCF).
+chargé de la police du feu (ci-après département), et par le service en charge
+du domaine du feu (ci-après le service).
 2
-Le règlement d'application fixe les compétences du département et du SCF.
+Le règlement d'application fixe les compétences du département et du
+service.
 3
 L'Etat recherche la collaboration des compagnies d'assurances contre
 l'incendie et celle de la fédération valaisanne des sapeurs-pompiers et de ses
@@ -109,8 +110,8 @@ Principes généraux
 
 1
 
-Le SCF conseille les communes municipales et les particuliers en matière de
-prévention et de lutte contre le feu; le SCF encourage l'information
+Le service conseille les communes municipales et les particuliers en matière
+de prévention et de lutte contre le feu; le service encourage l'information
 systématique de la population.
 2
 Chacun est responsable, dans le cadre de ses activités, des mesures propres à
@@ -169,9 +170,10 @@ La commission du feu, ou tel organisme qu'elle désigne, inspecte
 périodiquement les bâtiments et leurs abords ainsi que leur équipement de
 lutte contre le feu.
 2
-Elle adresse un rapport d'inspection à l'administration communale et au SCF.
+Elle adresse un rapport d'inspection à l'administration communale et au
+service.
 3
-Le SCF est compétent pour édicter des directives et des instructions en vue
+Le service est compétent pour édicter des directives et des instructions en vue
 de garantir une inspection uniforme des bâtiments.
 Art. 9
 Inspections spéciales
@@ -220,11 +222,11 @@ Chapitre 3: Constructions
 Art. 11 3
 
 Prescriptions de sécurité
-a) Préavis du SCF et de la commission communale du feu
+a) Préavis du service et de la commission communale du feu
 1
 A l'exception des maisons individuelles à un ou deux niveaux et des
 transformations partielles, aucun bâtiment ne peut être construit, agrandi ou
-transformé sans que le SCF n'ait donné son préavis sous le rapport de
+transformé sans que le service n'ait donné son préavis sous le rapport de
 l'emplacement, des matériaux, des précautions et des moyens intérieurs de
 lutte contre le feu ainsi que des installations de sécurité pour les personnes.
 2
@@ -249,7 +251,7 @@ appropriées et fixe au propriétaire un délai raisonnable pour rétablir un é
 conforme au droit.
 2
 Si les défauts ne sont pas supprimés dans le délai fixé, l'autorité compétente
-en matière de police du feu en informe le SCF qui peut, d'entente avec les
+en matière de police du feu en informe le service qui peut, d'entente avec les
 organes locaux responsables, ordonner l'interdiction d'utiliser ou d'exploiter le
 bâtiment et/ou les installations.
 Art. 13 2
@@ -311,7 +313,7 @@ Les communes municipales sont tenues, à leurs frais:
 a) d'organiser, d'équiper et d'entretenir, selon les besoins, un détachement de
 première intervention ou un corps de sapeurs-pompiers;
 b) d'organiser des cours et des exercices pratiques pour sapeurs-pompiers
-conformément aux directives du SCF et d'ordonner l'envoi de personnes
+conformément aux directives du service et d'ordonner l'envoi de personnes
 qualifiées aux cours cantonaux;
 c) de mettre à la disposition des sapeurs-pompiers les moyens et le matériel
 nécessaires;
@@ -351,7 +353,7 @@ Centre de secours incendie et cellules d'intervention renforcées
 
 Le Conseil d'Etat crée, en accord avec les communes municipales
 intéressées, des centres de secours incendie régionaux (ci-après CSI)
-organisés, en principe, conformément aux directives de la fédération suisse
+organisés, en principe, conformément aux directives de la coordination suisse
 des sapeurs-pompiers.
 2
 De plus, le Conseil d'Etat peut, aux conditions mentionnées dans le
@@ -371,7 +373,7 @@ corps de sapeurs-pompiers; cette collaboration est obligatoire.
 3
 Les frais découlant de l'entraide intercommunale sont à la charge de la
 commune sinistrée; ils sont calculés selon les tarifs établis annuellement par le
-SCF, d'entente avec la fédération valaisanne des sapeurs-pompiers.
+service, d'entente avec la fédération valaisanne des sapeurs-pompiers.
 Demeurent réservés d'autres clés de répartition et d'autres tarifs selon
 convention entre les communes municipales intéressées et les établissements.
 
@@ -515,7 +517,7 @@ Art. 29
 Cours, exercices et rapports
 1
 Des cours, des exercices et des rapports sont organisés conformément aux
-directives de l'ICF ainsi qu'aux recommandations des Fédérations suisse et
+directives de l'ICF ainsi qu'aux recommandations des coordinations suisse et
 valaisanne des sapeurs-pompiers pour instruire les membres des corps de
 sapeurs-pompiers locaux et d'établissements.
 
@@ -552,7 +554,7 @@ Compétences
 
 1
 
-Le SCF instruit:
+Le service instruit:
 a) les personnes nouvellement incorporées;
 b) les instructeurs;
 c) les présidents des commissions du feu et les chargés de sécurité;
@@ -561,7 +563,7 @@ e) les officiers;
 f) les sous-officiers;
 g) les spécialistes.
 2
-Dans le cadre des cours qu'il organise, le SCF supporte les frais suivants:
+Dans le cadre des cours qu'il organise, le service supporte les frais suivants:
 a) la solde, les allocations pour perte de gain, les déplacements, le logement
 et la pension des instructeurs;
 b) la solde, le logement et la pension des participants;
@@ -571,12 +573,12 @@ d) la location des locaux nécessaires à l'instruction.
 Les communes municipales et les établissements supportent les allocations
 pour perte de gain et les déplacements des participants qu'ils délèguent.
 4
-Les officiers et sous-officiers, avec la collaboration du SCF, instruisent les
+Les officiers et sous-officiers, avec la collaboration du service, instruisent les
 autres membres des corps de sapeurs-pompiers.
 5
-Pour les cours communaux et d'établissements, le SCF supporte la solde, les
-allocations pour perte de gain, les déplacements, le logement et la pension des
-instructeurs.
+Pour les cours communaux et d'établissements, le service supporte la solde,
+les allocations pour perte de gain, les déplacements, le logement et la pension
+des instructeurs.
 6
 Les communes municipales et les établissements supportent les autres frais.
 Art. 34 3
@@ -602,7 +604,7 @@ proposition de l'état-major du corps de sapeurs-pompiers de l'établissement.
 5
 Le commandant qui doit faire preuve de la formation requise est nommé par
 le conseil municipal, respectivement par la direction de l'établissement, une
-fois entendus les responsables du SCF.
+fois entendus les responsables du service.
 6
 La révocation d'un sapeur-pompier ou d'un sous-officier est de la compétence
 de la commission du feu, sous réserve de recours au conseil municipal dans
@@ -620,29 +622,29 @@ Equipement et matériel. a) Canton
 
 1
 
-Le SCF, en collaboration avec la fédération valaisanne des sapeurs-pompiers,
-édicte des prescriptions uniformes pour les équipements et le matériel servant
-exclusivement aux corps de sapeurs-pompiers.
+Le service, en collaboration avec la fédération valaisanne des
+sapeurs-pompiers, édicte des prescriptions uniformes pour les équipements et
+le matériel servant exclusivement aux corps de sapeurs-pompiers.
 2
 Des directives peuvent être données pour les équipements et le matériel qui
 ne sont employés qu'à titre subsidiaire par le service du feu.
 3
 Le Conseil d'Etat peut, la commune concernée entendue, déclarer obligatoire
 le matériel nécessaire aux CSI A et B ainsi qu'aux cellules d'intervention
-renforcées (CIR). Sur décision du Conseil d'Etat ou du département, le SCF,
-en collaboration avec la Fédération valaisanne des sapeurs-pompiers, acquiert
-ce matériel dont le coût se répartit comme il suit:
-a) 80 pour cent à la charge du SCF;
+renforcées (CIR). Sur décision du Conseil d'Etat ou du département, le
+service, en collaboration avec la Fédération valaisanne des sapeurs-pompiers,
+acquiert ce matériel dont le coût se répartit comme il suit:
+a) 80 pour cent à la charge du service;
 b) 20 pour cent à la charge de la commune CSI ou de la commune CIR.
 4
-Dans le cadre de la restructuration des services du feu, le SCF attribue aux
+Dans le cadre de la restructuration des services du feu, le service attribue aux
 communes municipales des moyens de première intervention. Les coûts sont
 répartis comme il suit:
-a) 80 pour cent à la charge du SCF;
+a) 80 pour cent à la charge du service;
 b) 20 pour cent à la charge de la commune municipale.
 Art. 35bis 3
 Frais de fonctionnement
-Le SCF participe aux frais de fonctionnement annuels des CSI A, B et C,
+Le service participe aux frais de fonctionnement annuels des CSI A, B et C,
 prévus par le règlement d'application, par le versement d'un forfait annuel,
 selon une directive établie par le département.
 
@@ -685,14 +687,14 @@ frais et leur répartition entre plusieurs communes municipales.
 Art. 38 3,5 Subventions
 1
 
-L'Etat accorde, dans les limites des disponibilités financières du SCF, des
+L'Etat accorde, dans les limites des disponibilités financières du service, des
 subventions aux communes municipales pour des achats de matériel et des
 travaux d'installations propres à prévenir les incendies et à lutter contre le feu.
 2
 Abrogé
 3
 Le choix du matériel et la nature des travaux doivent au préalable avoir été
-approuvés par le SCF.
+approuvés par le service.
 4
 Il ne sera pas accordé de subventions aux administrations fédérales, ni aux
 établissements et industries importants occupant plus de 50 personnes en
@@ -719,14 +721,14 @@ Contributions des compagnies d'assurances contre l'incendie
 
 Les compagnies d'assurances contre l'incendie contribuent aux frais de
 protection contre le feu par le versement d'une taxe annuelle à un fonds
-cantonal géré par le département des finances et de l'économie. Ce fonds porte
+cantonal géré par le département en charge des finances. Ce fonds porte
 intérêt.
 2
 Le Conseil d'Etat détermine cette taxe sur la base des statistiques annuelles
 fournies par les compagnies et après les avoir entendues.
 3
 Ces versements sont utilisés exclusivement pour le service du feu et ils
-assurent l'autonomie financière du SCF.
+assurent l'autonomie financière du service.
 
 Chapitre 9: Assurances
 Art. 40
@@ -898,8 +900,6 @@ financière et de la répartition des tâches entre
 la Confédération, le canton et les communes
 du 15.09.2011
 
-Powered by TCPDF (www.tcpdf.org)
-
 Publication
 RO/VS 1978, 103
 RO/VS 1996, 54
@@ -920,3 +920,18 @@ BO No 38/2011
 1.01.2000
 1.01.2005
 1.01.2012
+
+540.1
+- 15 6
+
+Modification (Loi sur la protection de la
+population et la gestion des situations
+particulières et extraordinaires du 15 février
+2013, art. 45 al. 2)
+
+Powered by TCPDF (www.tcpdf.org)
+
+BO No 9/2013, BO
+No 52/2013
+
+01.01.14
