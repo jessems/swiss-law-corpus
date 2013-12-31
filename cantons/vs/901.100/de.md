@@ -3,443 +3,236 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99316/de"
+version: "2014-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
-format: "pdf"
+format: "lexwork"
 ---
 
 901.100
--1-
 
-Verordnung
-zum Gesetz über die Regionalpolitik
-vom 9. Dezember 2009
+Verordnung<br>zum Gesetz über die Regionalpolitik
+
+vom 09.12.2009 (Stand 01.01.2014)
+
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 15, 31 und 38 der Kantonsverfassung;
+
 eingesehen das Bundesgesetz über die Regionalpolitik vom 6. Oktober 2006;
-eingesehen Artikel 32 des Gesetztes über den Tourismus vom 9. Februar
-1996;
-eingesehen das kantonale Gesetz über die Regionalpolitik vom 12. Dezember
-2008;
-auf Antrag des Departements für Volkswirtschaft, Energie und
-Raumentwicklung,
+
+eingesehen Artikel 32 des Gesetztes über den Tourismus vom 9. Februar 1996;
+
+eingesehen das kantonale Gesetz über die Regionalpolitik vom 12. Dezember 2008;
+
+auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
+
 verordnet:
 
-1. Abschnitt:
+# 1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+###### Art. 1 Ausführendes Organ
 
-Art. 1
-Ausführendes Organ
-1
-Die für die Wirtschaftentwicklung zuständige Dienststelle ist für die
-Ausführung der vorliegenden Verordnung verantwortlich.
-2
-Die Dienststelle kann gewisse Aufgaben mittels Leistungsvereinbarungen an
-die Regionen delegieren.
+<sup>1</sup> Die für die Wirtschaftentwicklung zuständige Dienststelle ist für die Ausführung der vorliegenden Verordnung verantwortlich.
 
-2. Abschnitt:
+<sup>2</sup> Die Dienststelle kann gewisse Aufgaben mittels Leistungsvereinbarungen an die Regionen delegieren.
 
-Umsetzung der Regionalpolitik
+# 2 Umsetzung der Regionalpolitik
 
-Art. 2
-Aufsicht
-1
-Eine regelmässige Kontrolle der finanziellen Engagements wird gemäss den
-Richtlinien des Gesetzes über die Geschäftsführung und den Finanzhaushalt
-des Kantons und deren Kontrolle vom 24. Juni 1980 und mittels der
-zuständigen Dienststelle verfügbaren Controlling Instrumente vorgenommen.
-2
-Zusätzlich zu den periodischen Kontrollen verfassen die Regionen und die
-anderen regionalen Akteure zuhanden der zuständigen Dienststelle per Ende
-jedes Jahres einen Tätigkeitsbericht, der Bezug auf die mit dem Staat
-abgeschlossene Leistungsvereinbarung nimmt.
-3
-Die zuständige Dienststelle überprüft, ob die Gelder zielgerichtet, koordiniert
-und unter Berücksichtigung der Grundsätze der nachhaltigen Entwicklung
-eingesetzt wurden und dass bei der Ausführung eidgenössisches und
-kantonales Recht eingehalten wurde.
-4
-Die zuständige Dienststelle informiert jährlich das für die Wirtschaft
-zuständige Departement über die Einhaltung dieser Vorgaben.
-5
-Das für die Wirtschaft zuständige Departement informiert anschliessend den
-Staatsrat.
+###### Art. 2 Aufsicht
 
-901.100
--2Art. 3
-Berggebiete und ländlicher Raum
-1
-Der Staatsrat bestimmt im Rahmen der kantonalen Regionalpolitik aufgrund
-folgender Faktoren die Zonen, welche spezifische Problemstellungen des
-Berggebiets und des ländlichen Raums aufweisen:
-a) demographische Entwicklung;
-b) Extensivierung/Intensivierung der Bodennutzung;
-c) Übermässige Entwicklung von Steuerlast und Überbauung;
-d) Dynamisierung des tertiären Sektors
-2
-Bei diesen Zonen handelt es sich um Gemeindegebiete, welche im Anhang
-zu dieser Verordnung aufgeführt sind.
-3
-Der Staatsrat überprüft diese Faktoren alle vier Jahre anhand der
-sozioökonomischen Veränderungen.
+<sup>1</sup> Eine regelmässige Kontrolle der finanziellen Engagements wird gemäss den Richtlinien des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 und mittels der zuständigen Dienststelle verfügbaren Controlling Instrumente vorgenommen.
 
-3. Abschnitt:
+<sup>2</sup> Zusätzlich zu den periodischen Kontrollen verfassen die Regionen und die anderen regionalen Akteure zuhanden der zuständigen Dienststelle per Ende jedes Jahres einen Tätigkeitsbericht, der Bezug auf die mit dem Staat abgeschlossene Leistungsvereinbarung nimmt.
 
-Massnahmen der kantonalen Regionalpolitik
-und der grenzüberschreitenden
-Zusammenarbeit
+<sup>3</sup> Die zuständige Dienststelle überprüft, ob die Gelder zielgerichtet, koordiniert und unter Berücksichtigung der Grundsätze der nachhaltigen Entwicklung eingesetzt wurden und dass bei der Ausführung eidgenössisches und kantonales Recht eingehalten wurde.
 
-Art. 4
-Umsetzungsprogramme
-Die Regionen und die anderen regionalen Akteuren erarbeiten auf der Basis
-der Handlungsschwerpunkte und nach Vorgabe des Kantons die regionalen
-Programme.
-Art. 5
-Gesuchsbehandlung
-1
-Die Gesuche um finanzielle Unterstützung müssen vor Inangriffnahme der
-Arbeiten bei der Region oder die anderen regionalen Akteuren eingereicht
-werden. Diese sind entsprechend den jeweiligen Weisungen der zuständigen
-Dienststelle verantwortlich für das Zusammenstellen des kompletten Dossiers.
-2
-Die Region oder die anderen regionalen Akteuren stellen einen Antrag an die
-zuständige Dienststelle.
-3
-Die zuständige Dienststelle erstellt auf dieser Basis einen Antrag an die
-Entscheidinstanz, nachdem die unmittelbar betroffenen Dienststellen angehört
-wurden. Im Rahmen dieses Vorgehens kann die zuständige Dienststelle
-zusätzliche Gutachten verlangen.
-4
-Das zuständige Departement entscheidet über à fonds perdu-Beiträge sowie
-über Darlehen von Bund und Kanton bis zu einer Höhe von 200'000 Franken.
-Es legt die Höhe der Unterstützung und die Bedingungen zur Gewährung fest.
-5
-Der Staatsrat entscheidet über à fonds perdu-Beiträge sowie über Darlehen
-von Bund und Kanton die grösser sind als 200'000 Franken. Er legt die Höhe
-der Unterstützung und die Bedingungen zur Gewährung fest.
-Art. 6
-Subventionen an die Organisationen der Regionalentwicklung
-1
-Im Sinne von Artikel 12 des Gesetzes über die Regionalpolitik können die
-Regionen oder andere regionale Akteure nur Subventionen vom Kanton
-empfangen, wenn eine Leistungsvereinbarung zwischen den beiden Parteien
-abgeschlossen wird. Diese betragen maximal 80 Prozent des jährlichen
-Budgets der entsprechenden Organisation. Diese Bestimmungen finden
-gleichermassen Anwendung auf interkantonale und grenzüberschreitende
+<sup>4</sup> Die zuständige Dienststelle informiert jährlich das für die Wirtschaft zuständige Departement über die Einhaltung dieser Vorgaben.
 
-901.100
--3Konventionen.
-2
-Die Leistungsvereinbarung präzisiert die von beiden Seiten zu erbringenden
-Leistungen und die Zahlungsmodalitäten. Zudem definiert sie die Form des
-Berichts zu Handen des Auftraggebers, die Gültigkeitsdauer der
-Leistungsvereinbarung, sowie die Modalitäten einer möglichen Auflösung der
-Leistungsvereinbarung.
-3
-Zusätzlich können Regionen oder die anderen regionale Akteure vom Kanton
-Subventionen für Planungsarbeiten von regionalem oder überregionalem
-Interesse erhalten. Dabei darf der Beitragssatz im allgemeinen 30 Prozent der
-effektiven Kosten nicht überschreiten. Ein höherer Beitragssatz liegt im
-Kompetenzbereich des Staatsrates. Die Beitragsgesuche sind vor Beginn der
-Arbeiten mit einem detaillierten Arbeitsprogramm, einem Zeitplan und einem
-Kostenvoranschlag an die zuständige Dienststelle zu richten.
-4
-Die
-Agglomerationen
-werden
-bei
-der
-Erarbeitung
-der
-Agglomerationsprogramme beratend von den Dienststellen des Kantons
-unterstützt.
-5
-Die Erarbeitung von Agglomerationsprogrammen kann bis zu deren
-Einreichung beim Bund und den eventuell daraus resultierenden Anpassungsund Vorbereitungsarbeiten finanziell unterstützt werden.
+<sup>5</sup> Das für die Wirtschaft zuständige Departement informiert anschliessend den Staatsrat.
 
-4. Abschnitt:
+###### Art. 3 Berggebiete und ländlicher Raum
 
-Darlehen für Infrastrukturvorhaben
+<sup>1</sup> Der Staatsrat bestimmt im Rahmen der kantonalen Regionalpolitik aufgrund folgender Faktoren die Zonen, welche spezifische Problemstellungen des Berggebiets und des ländlichen Raums aufweisen:
 
-Art. 7
-Bedingungen
-1
-Zur Erteilung von Darlehen zu Gunsten von Infrastrukturvorhaben wird der
-finanziellen Lage des Gesuchstellers, der Bedeutung des Projektes für die
-regionale Entwicklung sowie der geografischen Lage Rechnung getragen.
-2
-Eigenmittel und übrige vorhandene Finanzierungsmöglichkeiten sind so weit
-wie möglich auszuschöpfen.
-3
-Die Kantonsdarlehen, welche für die Finanzierung von Infrastrukturprojekten
-gewährt werden, betragen maximal 25 Prozent der anrechenbaren Kosten.
-Dasselbe gilt für die Darlehen des Bundes.
-4
-Für Darlehen an juristische Personen oder Privatpersonen sind vorgängig
-werthaltige Garantien einzureichen.
-Art. 8
-Vorzeitiger Baubeginn
-Kann der Arbeitsbeginn von der Bauherrschaft nicht aufgeschoben werden,
-muss bei der zuständigen Region oder bei den anderen regionalen Akteuren
-vor dem Baubeginn eine Bewilligung zum vorzeitigen Baubeginn eingeholt
-werden. Eine Kopie dieser Bewilligung wird anschliessend der zuständigen
-Dienststelle übermittelt.
-Art. 9
-Aufschub von Rückzahlungen
-Ausnahmsweise kann die zuständige Stelle gemäss Artikel 5 dieser
-Verordnung während maximal fünf Jahren auf die Rückzahlung der Darlehen
-verzichten, wenn es die finanzielle Situation des Gesuchstellers erfordert.
-Hierfür ist der zuständigen Stelle ein Gesuch einzureichen, in welchem
-dargelegt wird, wie sich die finanzielle Situation präsentiert und welche
+- a) demographische Entwicklung;
+- b) Extensivierung/Intensivierung der Bodennutzung;
+- c) Übermässige Entwicklung von Steuerlast und Überbauung;
+- d) Dynamisierung des tertiären Sektors.
 
-901.100
--4Massnahmen zur Verbesserung dieser Situation ergriffen werden.
-Art. 10
-Auszahlung der Darlehen
-1
-Die Darlehen werden als Baukredit bis maximal 80 Prozent des
-zugesicherten Betrages nach Beginn der Bauarbeiten und nach Gebrauch der
-Eigenmittel unter Vorweisen der entsprechenden Übersicht der bereits
-getätigten Investitionen entrichtet.
-2
-Der ausbezahlte Betrag darf den Betrag der bereits getätigten Investitionen
-nicht übersteigen.
-3
-Die Restzahlung (Schlusszahlung) erfolgt nach Beendigung der Bauarbeiten
-und auf Vorlegen einer Kostenzusammenstellung und der einschlägigen
-Originalbelege. Die zuständige Dienststelle behält sich eine Ortsschau vor.
-4
-Einsparungen von über 20 Prozent gegenüber dem eingereichten
-Kostenvoranschlag müssen vom Projektträger begründet werden. Wenn alle
-Projektteile realisiert wurden und die Offerte nicht aufgebläht wurde, kann der
-bewilligte Betrag ausbezahlt werden. Wenn aber nicht alle Projektteile
-realisiert wurden, das Projekt überfinanziert oder sich die eingereichten
-Offerten als aufgebläht erweisen, wird der ausbezahlte Betrag prozentual zur
-Kostensenkung reduziert.
-Art. 11
-Gewinnbeteiligungen
-1
-Eine angemessene Gewinnbeteiligung orientiert sich an den Verhältnissen
-auf dem Zins- und Kapitalmarkt.
-2
-Der Staatsrat legt die Obergrenze der Gewinnbeteiligung, die ein Gewähren
-von zinslosen Darlehen ausnahmsweise erlaubt, jeweils für vier Jahre fest.
-Anschliessend wird diese Obergrenze aufgrund der Verhältnisse auf dem
-Zins- und Kapitalmarkt neu überprüft.
-3
-Bei ausserordentlichen Veränderungen auf dem Zins- und Kapitalmarkt kann
-der Staatsrat die Obergrenze der Gewinnbeteiligung auch innerhalb dieser vier
-Jahre den veränderten Verhältnissen anpassen.
-4
-Sämtliche juristischen Personen, die eine höhere Gewinnbeteiligung als die
-Obergrenze auszahlen, haben kein Anrecht auf zinslose Darlehen. Die übrigen
-Anfragen werden von der dafür zuständigen Dienststelle fallweise überprüft.
-Dabei muss der Gesuchsteller dem Kanton die Notwendigkeit eines zinslosen
-Darlehens plausibel darlegen.
-5
-Wird während der Laufzeit des Darlehens die aktuell gültige Obergrenze der
-Gewinnbeteiligung überschritten, so wird das Darlehen für diesen Zeitraum
-zum selben Satz verzinst.
-Art. 12
-Hilfe bei Infrastrukturprojekte der Hotellerie
-Die für Darlehen geltenden Bestimmungen finden auf kantonaler Ebene auch
-für den Bau oder die Erneuerung von Betriebsstätten der öffentlichen
-Beherbergung sowie einfachen Unterkünften ihre Anwendung.
-Art. 13
-Steuererleichterungen
-Die Voraussetzungen und Bedingungen, um in den Genuss von
-Steuererleichterungen zu kommen, sind in Artikel 238 des Steuergesetzes vom
+<sup>2</sup> Bei diesen Zonen handelt es sich um Gemeindegebiete, welche im Anhang zu dieser Verordnung aufgeführt sind.
 
-901.100
--510. März 1976 und in den entsprechenden Verordnungen geregelt.
-Art. 14
-Senkung der Grundstück- und Immobilienpreise
-1
-Der Betrag der Subvention darf 50 Prozent der erbrachten Leistung der
-öffentlich-rechtlichen Körperschaft nicht übersteigen. Handelt es sich um
-erstellte Gebäulichkeiten, wird der Wert des Gebäudes zur Berechnung der
-erbrachten Leistung berücksichtigt. 1
-2
-Handelt es sich um Boden, darf die Subvention den Betrag von 15 Franken
-pro Quadratmeter nicht übersteigen oder 1.50 Franken pro Quadratmeter
-während zehn Jahren für ein Baurecht.
-3
-Aufgehoben 1
-Art 15
-Wohnbauhilfe
-1
-Wohnbauhilfe kann in den Gebieten gewährt werden, welche spezifische
-Problemstellungen des Berggebiets und des ländlichen Raums gemäss Artikel
-3 der Verordnung aufweisen (Anhang).
-2
-A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich
-natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen
-Zahlung vorgenommen und betragen maximal zehn Prozent der
-Investitionssumme, höchstens aber 50'000 Franken pro Dossier. Wird
-dasselbe Projekt von anderen öffentlichen Stellen unterstützt, so werden diese
-Hilfen angemessen berücksichtigt.
-3
-Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer
-maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische
-Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in
-den Genuss solcher Darlehen zu kommen sind in Artikel 7 ff. dieser
-Verordnung geregelt.
-4
-Pritoritär werden Renovations- und Sanierungsvorhaben innerhalb von alten
-Dorfteilen sowie Neuzuzüger unterstützt.
-5
-Zweitwohnungen sind von der Wohnbauhilfe ausgeschlossen.
-6
-Im Falle einer Eigentumsübertragung behält sich der Kanton das Recht vor,
-seine Unterstützung teilweise oder vollständig zurückzufordern.
-Art. 16
-Zusage und Auszahlung der Beiträge
-1
-Entsprechend den Bestimmungen von Artikel 14 der vorliegenden
-Verordnung muss das Gesuch um Kostenbeiträge vor dem Kauf oder der
-Vermietung der Grundstücke direkt bei der zuständigen Dienststelle
-eingereicht werden.
-2
-In einem Vertrag zwischen dem öffentlichen Gemeinwesen und dem Kanton
-werden die entsprechenden Modalitäten (Kostenbeitrag des Kantons,
-Verfahren zur Ausrichtung des kantonalen Kostenbeitrags, Vertragsdauer und
-Inkraftsetzung) geregelt.
-3
-Die öffentlichen Gemeinwesen, welche die Grundstücke zur Verfügung
-stellen, achten darauf, dass diese nicht zweckentfremdet werden.
+<sup>3</sup> Der Staatsrat überprüft diese Faktoren alle vier Jahre anhand der sozioökonomischen Veränderungen.
 
-901.100
--6-
+<sup>4</sup> Eine im Anhang dieser Verordnung aufgeführte Gemeinde behält während der gesamten laufenden Vierjahresperiode ihren Statuts als Gemeinde mit spezifischen Problemstellungen des Berggebietes und des ländlichen Raums, auch wenn sie während dieser Zeit mit einer anderen Gemeinde fusioniert. \*
 
-5. Abschnitt:
+<sup>5</sup> Verliert eine Gemeinde ihren Status als Gemeinde mit spezifischen Problemstellungen des Berggebietes und des ländlichen Raums, den sie in der vorangegangenen Vierjahresperiode inne hatte, kann sie auf der Grundlage einer bereits genehmigten Entwicklungsstrategie noch während der darauffolgenden Vierjahresperiode Finanzhilfen vom Kanton erhalten. \*
 
-Schlussbestimmungen
+<sup>6</sup> Wohnbauhilfe für Projekte in einer Gemeinde, die ihren Status als Gemeinde mit spezifischen Problemstellungen des Berggebietes und des ländlichen Raums, den sie in der vorangegangenen Vierjahresperiode inne hatte, verloren hat, kann noch während den ersten beiden Jahren der laufenden Vierjahresperiode weiter gewährt werden. \*
 
-Art. 17
-Rückzahlung
-1
-Aufgrund von irreführenden Angaben oder der Nichterfüllung von Auflagen
-und Bedingungen kann das Departement die geleistete Hilfe zurückfordern. Es
-ist während der gesamten Dauer der Hilfe befugt, vom Empfänger der Hilfe
-statistische und buchhalterische Auskünfte einzuverlangen und das
-unterstützte Objekt gegebenenfalls zu besichtigen.
-2
-Bei irreführenden Angaben oder wenn die Hilfe nicht für den vorgesehenen
-Zweck verwendet wird, wird der Vertrag auf Ende eines Monats und einer
-Frist von zwei Monaten gekündigt.
-3
-Wenn die Auflagen und Bedingungen nicht mehr erfüllt sind, so wird der
-Vertrag auf Ende eines Monats und einer Frist von sechs Monaten gekündigt.
-Art. 18
-Inkraftsetzung
-Diese Verordnung ersetzt das Reglement über Investitionshilfe zu Gunsten
-von Infrastrukturvorhaben und Finanzhilfen zur Industrie- und
-Gewerbeförderung vom 2. September 1998 und tritt am 1. Januar 2010 in
-Kraft.
-So angenommen im Staatsrat zu Sitten, den 9. Dezember 2009.
-Der Präsident des Staatsrates: Claude Roch
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-1
+# 3 Massnahmen der kantonalen Regionalpolitik und der grenzüberschreitenden Zusammenarbeit
 
-Änderung vom 21.12.2011
+###### Art. 4 Umsetzungsprogramme
 
-Veröffentlichung
-Abl. Nr. 51/2009
-Abl. Nr. 52/2011
+<sup>1</sup> Die Regionen und die anderen regionalen Akteuren erarbeiten auf der Basis der Handlungsschwerpunkte und nach Vorgabe des Kantons die regionalen Programme.
 
-Inkrafftreten
-1.01.2010
-1.01.2012
+###### Art. 5 Gesuchsbehandlung
 
-901.100
--7-
+<sup>1</sup> Die Gesuche um finanzielle Unterstützung müssen vor Inangriffnahme der Arbeiten bei der Region oder die anderen regionalen Akteuren eingereicht werden. Diese sind entsprechend den jeweiligen Weisungen der zuständigen Dienststelle verantwortlich für das Zusammenstellen des kompletten Dossiers.
 
-Anhang
+<sup>2</sup> Die Region oder die anderen regionalen Akteuren stellen einen Antrag an die zuständige Dienststelle.
 
-Als Gebiete im Sinne von Art. 3 Abs. 2 und Art. 15 der Verordnung gelten:
-Goms
-- Binn
-- Martisberg
-- Blitzingen
-- Münster-Geschinen
-- Ernen
-- Niederwald
-- Fieschertal
-- Obergoms
-- Grafschaft
-- Reckingen-Gluringen
-Östlich Raron
-- Betten
-- Bister
+<sup>3</sup> Die zuständige Dienststelle erstellt auf dieser Basis einen Antrag an die Entscheidinstanz, nachdem die unmittelbar betroffenen Dienststellen angehört wurden. Im Rahmen dieses Vorgehens kann die zuständige Dienststelle zusätzliche Gutachten verlangen.
 
-- Grengiols
-- Riederalp
+<sup>4</sup> Das zuständige Departement entscheidet über à fonds perdu-Beiträge sowie über Darlehen von Bund und Kanton bis zu einer Höhe von 200'000 Franken. Es legt die Höhe der Unterstützung und die Bedingungen zur Gewährung fest.
 
-Brig
-- Birgisch
-- Mund
+<sup>5</sup> Der Staatsrat entscheidet über à fonds perdu-Beiträge sowie über Darlehen von Bund und Kanton die grösser sind als 200'000 Franken. Er legt die Höhe der Unterstützung und die Bedingungen zur Gewährung fest.
 
-- Simplon
-- Zwischbergen
+###### Art. 6 Subventionen an die Organisationen der Regionalentwicklung
 
-Visp
-- Eisten
-- Embd
-- Saas Almagell
-- Saas Balen
-- Saas Grund
+<sup>1</sup> Im Sinne von Artikel 12 des Gesetzes über die Regionalpolitik vom 12. Dezember 2008 können die Regionen oder andere regionale Akteure nur Subventionen vom Kanton empfangen, wenn eine Leistungsvereinbarung zwischen den beiden Parteien abgeschlossen wird. Diese betragen maximal 80 Prozent des jährlichen Budgets der entsprechenden Organisation. Diese Bestimmungen finden gleichermassen Anwendung auf interkantonale und grenzüberschreitende Konventionen.
 
-- Randa
-- Täsch
-- Törbel
-- Visperterminen
-- Zeneggen
+<sup>2</sup> Die Leistungsvereinbarung präzisiert die von beiden Seiten zu erbringenden Leistungen und die Zahlungsmodalitäten. Zudem definiert sie die Form des Berichts zu Handen des Auftraggebers, die Gültigkeitsdauer der Leistungsvereinbarung, sowie die Modalitäten einer möglichen Auflösung der Leistungsvereinbarung.
 
-Westlich Raron
-- Blatten
-- Bürchen
-- Eischoll
-- Ferden
+<sup>3</sup> Zusätzlich können Regionen oder die anderen regionale Akteure vom Kanton Subventionen für Planungsarbeiten von regionalem oder überregionalem Interesse erhalten. Dabei darf der Beitragssatz im allgemeinen 30 Prozent der effektiven Kosten nicht überschreiten. Ein höherer Beitragssatz liegt im Kompetenzbereich des Staatsrates. Die Beitragsgesuche sind vor Beginn der Arbeiten mit einem detaillierten Arbeitsprogramm, einem Zeitplan und einem Kostenvoranschlag an die zuständige Dienststelle zu richten.
 
-- Kippel
-- Unterbäch
-- Wiler
+<sup>4</sup> Die Agglomerationen werden bei der Erarbeitung der Agglomerationsprogramme beratend von den Dienststellen des Kantons unterstützt.
 
-Leuk
-- Albinen
-- Ergisch
+<sup>5</sup> Die Erarbeitung von Agglomerationsprogrammen kann bis zu deren Einreichung beim Bund und den eventuell daraus resultierenden Anpassungs- und Vorbereitungsarbeiten finanziell unterstützt werden.
 
-- Oberems
+# 4 Darlehen für Infrastrukturvorhaben
 
-Sierre
-- Anniviers
-Herens
+###### Art. 7 Bedingungen
 
-901.100
--8- Evolène
-- Hérémence
-- Mase
+<sup>1</sup> Zur Erteilung von Darlehen zu Gunsten von Infrastrukturvorhaben wird der finanziellen Lage des Gesuchstellers, der Bedeutung des Projektes für die regionale Entwicklung sowie der geografischen Lage Rechnung getragen.
 
-- Nax
-- Vernamiège
-- Saint-Martin
+<sup>2</sup> Eigenmittel und übrige vorhandene Finanzierungsmöglichkeiten sind so weit wie möglich auszuschöpfen.
 
-Martigny
-- Isérables
+<sup>3</sup> Die Kantonsdarlehen, welche für die Finanzierung von Infrastrukturprojekten gewährt werden, betragen maximal 25 Prozent der anrechenbaren Kosten. Dasselbe gilt für die Darlehen des Bundes.
 
-- Trient
+<sup>4</sup> Für Darlehen an juristische Personen oder Privatpersonen sind vorgängig werthaltige Garantien einzureichen.
 
-Entremont
-- Bourg-St-Pierre
-- Liddes
-St-Maurice
-- Finhaut
+###### Art. 8 Vorzeitiger Baubeginn
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Kann der Arbeitsbeginn von der Bauherrschaft nicht aufgeschoben werden, muss bei der zuständigen Region oder bei den anderen regionalen Akteuren vor dem Baubeginn eine Bewilligung zum vorzeitigen Baubeginn eingeholt werden. Eine Kopie dieser Bewilligung wird anschliessend der zuständigen Dienststelle übermittelt.
 
-- Orsières
+###### Art. 9 Aufschub von Rückzahlungen
 
-- Salvan
+<sup>1</sup> Ausnahmsweise kann die zuständige Stelle gemäss Artikel 5 dieser Verordnung während maximal fünf Jahren auf die Rückzahlung der Darlehen verzichten, wenn es die finanzielle Situation des Gesuchstellers erfordert.
+
+<sup>2</sup> Hierfür ist der zuständigen Stelle ein Gesuch einzureichen, in welchem dargelegt wird, wie sich die finanzielle Situation präsentiert und welche Massnahmen zur Verbesserung dieser Situation ergriffen werden.
+
+###### Art. 10 Auszahlung der Darlehen
+
+<sup>1</sup> Die Darlehen werden als Baukredit bis maximal 80 Prozent des zugesicherten Betrages nach Beginn der Bauarbeiten und nach Gebrauch der Eigenmittel unter Vorweisen der entsprechenden Übersicht der bereits getätigten Investitionen entrichtet.
+
+<sup>2</sup> Der ausbezahlte Betrag darf den Betrag der bereits getätigten Investitionen nicht übersteigen.
+
+<sup>3</sup> Die Restzahlung (Schlusszahlung) erfolgt nach Beendigung der Bauarbeiten und auf Vorlegen einer Kostenzusammenstellung und der einschlägigen Originalbelege. Die zuständige Dienststelle behält sich eine Ortsschau vor.
+
+<sup>4</sup> Einsparungen von über 20 Prozent gegenüber dem eingereichten Kostenvoranschlag müssen vom Projektträger begründet werden. Wenn alle Projektteile realisiert wurden und die Offerte nicht aufgebläht wurde, kann der bewilligte Betrag ausbezahlt werden. Wenn aber nicht alle Projektteile realisiert wurden, das Projekt überfinanziert oder sich die eingereichten Offerten als aufgebläht erweisen, wird der ausbezahlte Betrag prozentual zur Kostensenkung reduziert.
+
+###### Art. 11 Gewinnbeteiligungen
+
+<sup>1</sup> Eine angemessene Gewinnbeteiligung orientiert sich an den Verhältnissen auf dem Zins- und Kapitalmarkt.
+
+<sup>2</sup> Der Staatsrat legt die Obergrenze der Gewinnbeteiligung, die ein Gewähren von zinslosen Darlehen ausnahmsweise erlaubt, jeweils für vier Jahre fest. Anschliessend wird diese Obergrenze aufgrund der Verhältnisse auf dem Zins- und Kapitalmarkt neu überprüft.
+
+<sup>3</sup> Bei ausserordentlichen Veränderungen auf dem Zins- und Kapitalmarkt kann der Staatsrat die Obergrenze der Gewinnbeteiligung auch innerhalb dieser vier Jahre den veränderten Verhältnissen anpassen.
+
+<sup>4</sup> Sämtliche juristischen Personen, die eine höhere Gewinnbeteiligung als die Obergrenze auszahlen, haben kein Anrecht auf zinslose Darlehen. Die übrigen Anfragen werden von der dafür zuständigen Dienststelle fallweise überprüft. Dabei muss der Gesuchsteller dem Kanton die Notwendigkeit eines zinslosen Darlehens plausibel darlegen.
+
+<sup>5</sup> Wird während der Laufzeit des Darlehens die aktuell gültige Obergrenze der Gewinnbeteiligung überschritten, so wird das Darlehen für diesen Zeitraum zum selben Satz verzinst.
+
+###### Art. 12 Hilfe bei Infrastrukturprojekte der Hotellerie
+
+<sup>1</sup> Die für Darlehen geltenden Bestimmungen finden auf kantonaler Ebene auch für den Bau oder die Erneuerung von Betriebsstätten der öffentlichen Beherbergung sowie einfachen Unterkünften ihre Anwendung.
+
+###### Art. 13 Steuererleichterungen
+
+<sup>1</sup> Die Voraussetzungen und Bedingungen, um in den Genuss von Steuererleichterungen zu kommen, sind in Artikel 238 des Steuergesetzes vom 10. März 1976 und in den entsprechenden Verordnungen geregelt.
+
+###### Art. 14 Senkung der Grundstück- und Immobilienpreise
+
+<sup>1</sup> Der Betrag der Subvention darf 50 Prozent der erbrachten Leistung der öffentlich-rechtlichen Körperschaft nicht übersteigen. Handelt es sich um erstellte Gebäulichkeiten, wird der Wert des Gebäudes zur Berechnung der erbrachten Leistung berücksichtigt. \*
+
+<sup>2</sup> Handelt es sich um Boden, darf die Subvention den Betrag von 15 Franken pro Quadratmeter nicht übersteigen oder 1.50 Franken pro Quadratmeter während zehn Jahren für ein Baurecht.
+
+<sup>3</sup> … \*
+
+###### Art. 15 Wohnbauhilfe
+
+<sup>1</sup> Wohnbauhilfe kann in den Gebieten gewährt werden, welche spezifische Problemstellungen des Berggebiets und des ländlichen Raums gemäss Artikel 3 der Verordnung aufweisen (Anhang 1).
+
+<sup>2</sup> A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. Wird dasselbe Projekt von anderen öffentlichen Stellen unterstützt, so werden diese Hilfen angemessen berücksichtigt.
+
+<sup>3</sup> Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in den Genuss solcher Darlehen zu kommen sind in Artikel 7 und folgende dieser Verordnung geregelt.
+
+<sup>4</sup> Pritoritär werden Renovations- und Sanierungsvorhaben innerhalb von alten Dorfteilen sowie Neuzuzüger unterstützt.
+
+<sup>5</sup> Zweitwohnungen sind von der Wohnbauhilfe ausgeschlossen.
+
+<sup>6</sup> Im Falle einer Eigentumsübertragung behält sich der Kanton das Recht vor, seine Unterstützung teilweise oder vollständig zurückzufordern.
+
+###### Art. 16 Zusage und Auszahlung der Beiträge
+
+<sup>1</sup> Entsprechend den Bestimmungen von Artikel 14 der vorliegenden Verordnung muss das Gesuch um Kostenbeiträge vor dem Kauf oder der Vermietung der Grundstücke direkt bei der zuständigen Dienststelle eingereicht werden.
+
+<sup>2</sup> In einem Vertrag zwischen dem öffentlichen Gemeinwesen und dem Kanton werden die entsprechenden Modalitäten (Kostenbeitrag des Kantons, Verfahren zur Ausrichtung des kantonalen Kostenbeitrags, Vertragsdauer und Inkraftsetzung) geregelt.
+
+<sup>3</sup> Die öffentlichen Gemeinwesen, welche die Grundstücke zur Verfügung stellen, achten darauf, dass diese nicht zweckentfremdet werden.
+
+# 5 Schlussbestimmungen
+
+###### Art. 17 Rückzahlung
+
+<sup>1</sup> Aufgrund von irreführenden Angaben oder der Nichterfüllung von Auflagen und Bedingungen kann das Departement die geleistete Hilfe zurückfordern. Es ist während der gesamten Dauer der Hilfe befugt, vom Empfänger der Hilfe statistische und buchhalterische Auskünfte einzuverlangen und das unterstützte Objekt gegebenenfalls zu besichtigen.
+
+<sup>2</sup> Bei irreführenden Angaben oder wenn die Hilfe nicht für den vorgesehenen Zweck verwendet wird, wird der Vertrag auf Ende eines Monats und einer Frist von zwei Monaten gekündigt.
+
+<sup>3</sup> Wenn die Auflagen und Bedingungen nicht mehr erfüllt sind, so wird der Vertrag auf Ende eines Monats und einer Frist von sechs Monaten gekündigt.
+
+###### Art. 18 Inkraftsetzung
+
+<sup>1</sup> Diese Verordnung ersetzt das Reglement über Investitionshilfe zu Gunsten von Infrastrukturvorhaben und Finanzhilfen zur Industrie- und Gewerbeförderung vom 2. September 1998 und tritt am 1. Januar 2010 in Kraft.
+
+# A1 Anhang 1 zu Artikeln 3 Absatz 2 und 15
+
+###### Art. A1-1
+
+<sup>1</sup> Als Gebiete im Sinne von Art. 3 Abs. 2 und Art. 15 der Verordnung gelten:
+
+- a) Goms: Bellwald, Binn, Blitzingen, Ernen, Grafschaft, Münster-Geschinen, Niederwald, Obergoms, Reckingen-Gluringen;
+- b) Östlich-Raron: Bettmeralp, Bister, Gregniols;
+- c) Brig: Simplon, Zwischbergen;
+- d) Visp: Eisten, Embd, Randa, Saas Almagell, Saas Balen, Saas Grund, Staldenried, Törbel, Visperterminen;
+- e) Westlich-Raron: Blatten, Bürchen, Eischoll, Ferden, Kippel, Unterbäch;
+- f) Leuk: Albinen, Ergisch, Guttet-Feschel, Oberems;
+- g) Hérens: Evolène, Hérémence, Mont-Noble, Saint-Martin;
+- h) Martigny: Isérables, Trient;
+- i) Entremont: Bourg-St-Pierre, Liddes;
+- j) Saint-Maurice: Finhaut.
+
+CSW BO/Abl. 51/2009
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 09.12.2009 | 01.01.2010 | Erlass | Erstfassung | BO/Abl. 51/2009 |
+| 21.12.2011 | 01.01.2012 | Art. 14 Abs. 1 | geändert | BO/Abl. 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 14 Abs. 3 | aufgehoben | BO/Abl. 52/2011 |
+| 18.12.2013 | 01.01.2014 | Art. 3 Abs. 4 | eingefügt | BO/Abl. 3/2014 |
+| 18.12.2013 | 01.01.2014 | Art. 3 Abs. 5 | eingefügt | BO/Abl. 3/2014 |
+| 18.12.2013 | 01.01.2014 | Art. 3 Abs. 6 | eingefügt | BO/Abl. 3/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 09.12.2009 | 01.01.2010 | Erstfassung | BO/Abl. 51/2009 |
+| Art. 3 Abs. 4 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 3/2014 |
+| Art. 3 Abs. 5 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 3/2014 |
+| Art. 3 Abs. 6 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 3/2014 |
+| Art. 14 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 14 Abs. 3 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
