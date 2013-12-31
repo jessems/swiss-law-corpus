@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.515"
 title: "DÉCRET fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97351/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/97360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
+Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2014 (en vigueur)
 
 DÉCRET
 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les
@@ -36,7 +36,6 @@ Art. 2
 1
 
 Chaque commune reçoit un montant variable par habitant, déterminé selon les seuils de population suivants :
-
 a. entre 1 et 1'000 habitants : 100 francs
 b. entre 1'001 et 3'000 habitants : 350 francs
 c. entre 3'001 et 5'000 habitants : 500 francs
@@ -57,9 +56,7 @@ Art. 4
 1
 
 Les charges communales suivantes font l'objet d'un plafonnement déterminé comme suit :
-a.
-
-les charges liées aux transports publics, aux transports routiers et aux transports scolaires, regroupées dans un
+a. les charges liées aux transports publics, aux transports routiers et aux transports scolaires, regroupées dans un
 compte unique, pour autant qu'elles dépassent l'équivalent de 8 points d'impôt communaux écrêtés ;
 b. les charges liées à l'entretien des forêts, pour autant qu'elles dépassent l'équivalent d'un point d'impôt écrêté.
 2
@@ -69,39 +66,31 @@ Art. 5
 1
 
 Aucune commune ne pourra voir son effort péréquatif net total dépasser l'équivalent de 50 points d'impôt communaux.
-
-2
-
 Un dépassement de ce plafond sera intégralement compensé par le fonds de péréquation horizontale directe.
-
 3
-
 Ce plafond est indexé lorsque la facture sociale varie plus rapidement que la valeur du point d'impôt communal moyen.
 Dans ce cas, l'indexation est équivalente à la variation de la facture sociale exprimée en points d'impôts communaux.
+2
+
 Art. 6
 1
 
 Les communes qui verraient leur taux dépasser 85 points peuvent bénéficier d'une aide correspondant au montant du
 dépassement, pour autant qu'elles l'affectent à la diminution de leur taux d'imposition.
 2
-
 L'aide accordée est diminuée en proportion si la commune diminue son taux au dessous du plafond de 85 points.
-
 3
-
 Ce plafond est indexé selon les mêmes modalités que celles définies à l'article 5, alinéa 3.
 
 175.515
 
 D. applic. LPIC
 
-Art. 7
+Art. 7 1
 1
-
-Aucune commune ne pourra recevoir une aide péréquative excédant quatre points d'impôt.
-
 2
 
+Aucune commune ne pourra recevoir une aide péréquative excédant 5,5 points d'impôt.
 Le dépassement de ce plafond sera intégralement reversé au fonds de péréquation directe horizontale.
 
 Art. 8
@@ -116,16 +105,13 @@ Le nombre de points d'impôts à basculer des communes à l'Etat, ensuite de la 
 vigueur du présent décret, de la répartition des frais entre l'Etat et les communes fixée dans la loi du 24 novembre 2003 sur
 l'organisation et le financement de la politique sociale (LOF) A, est de 6 points d'impôts cantonaux.
 2
-
 De ce fait, à compter du 1er janvier 2011, les taux d'imposition communaux sont réduits de 6 points et le taux cantonal est
 porté à 157,5% du taux de base.
 3
-
 La bascule assure la neutralité financière entre l'Etat et les communes. A cette fin, il est prévu un mécanisme de correction
 qui permettra d'assurer a posteriori que l'importance du coefficient d'impôt basculé sera bien conforme aux éléments
 concrets de 2011 et de garantir la neutralité des coûts de chaque partenaire.
 4
-
 La bascule sera corrigée par décret avec effet au 1er janvier 2013. La différence donnera lieu, en outre, au versement de
 l'excédent perçu en 2011 et 2012 et au paiement d'un intérêt rémunératoire de 3% l'an par qui (canton ou communes) aura
 bénéficié de l'opération avant correction.
@@ -133,11 +119,10 @@ Art. 10
 1
 
 Le présent décret est en vigueur du 1er janvier 2011 au 31 décembre 2018.
-
-2
-
 La validité du présent décret est prolongée d'une année si un décret fixant pour 2019 les modalités d'application des
 mécanismes péréquatifs ne peut être adopté.
+2
+
 Art. 11
 1
 
@@ -145,12 +130,12 @@ Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publier
 lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté, conformément à l'article 10 ci-dessus.
 Entrée en vigueur : 01.01.2011
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( DLPIC )
 
 175.515
-
-en vigueur
-Etat au 01.01.2011
 
 Décret fixant pour les années 2011 à 2018 les modalités
 d'application de la loi sur les péréquations
@@ -163,6 +148,154 @@ ev le 01.01.2011
 
 (RA/FAO 17.08.2010)
 
+175.515-01
+
+modif. en
+bloc le 05.11.2013
+
+(RA/FAO 04.02.2014)
+
+ev le 01.01.2014
+
+(RA/FAO 04.02.2014)
+
+EMPL :
+Législature 2012-2017,
+TOME 7 Conseil d'Etat 634
+
+1er débat :
+TOME 7 Grand Conseil 20
+
+2ème débat :
+TOME 7 Grand Conseil 37
+
+Art.
+7
+
+En vigueur le
+
+Etat
+Modification
+
+Alinéa(s)
+1
+
+175.515-02
+
+le 13.09.2016
+
+(RA/FAO 27.09.2016)
+
+Actes liés
+
+historique
+
+ev le 01.01.2017
+
+(RA/FAO 13.12.2016)
+Actes liés
+
+Art.
+12
+
+Alinéa(s)
+
+175.515-03
+
+En vigueur le
+
+Etat
+Introduction
+
+modif. diff. le 13.09.2016 (RA/FAO 27.09.2016)
+
+historique
+
+ev le 01.01.2019
+
+(RA/FAO 13.12.2016)
+Actes liés
+
+Art.
+Titre
+
+Alinéa(s)
+
+En vigueur le
+
+1
+
+1
+
+Modification
+
+historique
+
+2
+
+1a
+
+Modification
+
+historique
+
+3
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+4
+
+Etat
+Introduction
+
+Ancien titre : Décret fixant
+historique
+pour les
+années 2011 à 2018 les
+modalités d'application de la
+loi sur les péréquations
+intercommunales
+
+7
+
+1
+
+Modification
+
+historique
+
+10
+
+1
+
+Modification
+
+historique
+
+10
+
+2
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+12
+
+01.01.2017
+
 Tableau des commentaires (DLPIC)
 
 175.515
@@ -174,6 +307,7 @@ lien vers acte en vigueur
 Décret fixant pour les années 2011 à 2018 les modalités d'application de la loi
 sur les péréquations intercommunales (DLPIC)
 du 15.06.2010
+
 Préambule
 Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 Comm. B : Loi du 15.06.2010 sur les péréquations intercommunales (RSV 175.51)
