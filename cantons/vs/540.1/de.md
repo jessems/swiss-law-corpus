@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94215/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -37,8 +37,9 @@ Das vorliegende Gesetz umfasst alle geeigneten Massnahmen zur Verhütung
 und Bekämpfung von Brandfällen, Gefahren aus entfesselten Naturelementen
 sowie Gefahren aller Art.
 2
-Vorbehalten bleiben die Bestimmungen des Gesetzes über die Organisation
-im Falle von Katastrophen und ausserordentlichen Lagen.
+Vorbehalten bleiben die Bestimmungen des Gesetzes über den
+Bevölkerungsschutz und die Bewältigung von besonderen und
+ausserordentlichen Lagen.6
 3
 Die in diesem Gesetz verwendeten Personen-, Statuts-, Funktions- und
 Berufsbezeichnungen gelten in gleicher Weise für Mann und Frau.
@@ -63,10 +64,11 @@ Kantonale Aufgaben und Befugnisse
 
 Die Aufgaben des Staates werden durch den Staatsrat, durch das mit der
 Feuerpolizei beauftragte Departement (nachfolgend: Departement) und durch
-die Dienststelle für Feuerwesen (DFW) ausgeführt.
+die für das Feuerwesen zuständige Dienststelle (nachfolgend: die Dienststelle)
+ausgeführt.
 2
 Das Ausführungsreglement legt die Kompetenzen des Departements und der
-DFW fest.
+Dienststelle fest.
 3
 Der
 Staat
@@ -78,12 +80,10 @@ den
 Feuerversicherungsgesellschaften sowie mit dem Walliser Feuerwehrverband
 und seinen Regionalverbänden. Die Verbände kommen in den Genuss
 jährlicher Beiträge, sofern sie sich den im Ausführungsreglement enthaltenen
-Aufgaben und Bedingungen unterziehen.
 
 540.1
--2Art. 4
-
-3
+-2Aufgaben und Bedingungen unterziehen.
+Art. 4 3
 
 Inspektoren und Instruktoren
 
@@ -136,9 +136,9 @@ Vorbeugende Brandschutzmassnahmen
 
 Allgemeine Grundsätze
 
-Die DFW berät die Gemeinden und Einzelpersonen über Vorbeugung und
-Feuerbekämpfung; die DFW fördert die systematische Aufklärung der
-Bevölkerung.
+Die Dienststelle berät die Gemeinden und Einzelpersonen über Vorbeugung
+und Feuerbekämpfung; die Dienststelle fördert die systematische Aufklärung
+der Bevölkerung.
 2
 Jedermann ist im Rahmen seiner Tätigkeiten verpflichtet, vorbeugende
 Brandschutzmassnahmen zu treffen, insbesondere betreffend:
@@ -200,11 +200,11 @@ Die Feuerkommission oder ein von ihr bezeichnetes Organ inspiziert
 periodisch die Gebäude, deren Brandschutzeinrichtungen sowie die
 Umgebung.
 2
-Der Inspektionsbericht ist der Gemeindeverwaltung und der DFW
+Der Inspektionsbericht ist der Gemeindeverwaltung und der Dienststelle
 zuzustellen.
 3
-Die DFW ist zuständig zum Erlass von Weisungen und Instruktionen, um
-einheitliche Gebäudeinspektionen zu gewährleisten.
+Die Dienststelle ist zuständig zum Erlass von Weisungen und Instruktionen,
+um einheitliche Gebäudeinspektionen zu gewährleisten.
 Art. 9
 Spezialinspektionen
 1
@@ -255,11 +255,11 @@ Bauten
 
 Art. 11
 Sicherheitsvorschriften
-a) Vormeinung der DFW und der kommunalen Feuerkommission
+a) Vormeinung der Dienststelle und der kommunalen Feuerkommission
 1
 Mit Ausnahme von Einfamilienhäusern mit einem oder zwei Stockwerken
 und kleineren Umbauten darf kein Bau erstellt, vergrössert oder umgebaut
-werden, ohne dass die DFW ihre Vormeinung in Bezug auf Lage,
+werden, ohne dass die Dienststelle ihre Vormeinung in Bezug auf Lage,
 Baumaterialien
 und
 gebäudeinternen
@@ -287,9 +287,10 @@ im Gesetz vorgesehenen Massnahmen vor und setzt eine angemessene Frist,
 um die Mängel zu beheben.
 2
 Wenn die Mängel in der festgesetzten Frist nicht behoben werden,
-benachrichtigt die zuständige Feuerpolizeibehörde die DFW. Diese kann im
-Einverständnis mit den verantwortlichen Ortsorganen, ein Benützungs- oder
-Betriebsverbot des Gebäudes und/oder der Installationen verfügen.
+benachrichtigt die zuständige Feuerpolizeibehörde die Dienststelle. Diese
+kann im Einverständnis mit den verantwortlichen Ortsorganen, ein
+Benützungs- oder Betriebsverbot des Gebäudes und/oder der Installationen
+verfügen.
 Art. 13 2 Baufällige Gebäude
 Aufgehoben.
 
@@ -324,7 +325,7 @@ Aufgaben zum Schutz gegen Feuer und Naturelemente
 
 1
 
-Der Feuerwehrdienst umfasst:
+Der Dienststelle umfasst:
 a) die Rettung von Menschen, Tieren, Liegenschaften, Mobiliar und den
 Schutz der Umwelt;
 b) die geeigneten Massnahmen zur Verhinderung der Ausbreitung von
@@ -353,8 +354,8 @@ Den Gemeinden obliegen auf ihre Kosten:
 a) die Organisation, die Ausrüstung und der Unterhalt eines
 Ersteinsatzdetachementes oder eines Feuerwehrkorps;
 b) die Durchführung von Kursen und praktischen Übungen gemäss den
-Vorschriften der DFW sowie die Abordnung geeigneter Leute zum Besuch
-der kantonalen Kurse;
+Vorschriften der Dienststelle sowie die Abordnung geeigneter Leute zum
+Besuch der kantonalen Kurse;
 c) die Beschaffung von geeigneten Mitteln und Material;
 
 540.1
@@ -394,8 +395,7 @@ Stützpunktfeuerwehr und verstärkte Interventionszellen
 
 Der Staatsrat errichtet im Einverständnis mit den interessierten Gemeinden
 regionale Stützpunktfeuerwehren (nachfolgend : SPFW), die grundsätzlich
-gemäss den Richtlinien des Schweizerischen Feuerwehrverbandes aufgebaut
-sind.
+gemäss den Richtlinien des Feuerwehr Koordination Schweiz aufgebaut sind.
 2
 Der Staatsrat kann zudem zu den im Ausführungsreglement genannten
 Bedingungen verstärkte Interventionszellen schaffen und ihnen zusätzliche
@@ -414,9 +414,9 @@ Feuerwehren zur Mithilfe auffordern; diese Mithilfe ist obligatorisch.
 3
 Die Kosten der interkommunalen Hilfeleistung gehen zu Lasten der
 Schadenplatzgemeinde und berechnen sich nach den Tarifen, die jährlich von
-der DFW zusammen mit dem Walliser Feuerwehrverband festgelegt werden.
-Vorbehalten bleiben anderweitige Verteilungsschlüssel und Tarife laut
-Vereinbarung unter den beteiligten Gemeinden und Betrieben.
+der Dienststelle zusammen mit dem Walliser Feuerwehrverband festgelegt
+werden. Vorbehalten bleiben anderweitige Verteilungsschlüssel und Tarife
+laut Vereinbarung unter den beteiligten Gemeinden und Betrieben.
 
 5. Kapitel:
 Art. 21
@@ -605,7 +605,7 @@ Art. 33 3
 
 Kompetenzen
 
-Die DFW bildet aus:
+Die Dienststelle bildet aus:
 a) die neu eingeteilten Personen;
 b) die Feuerwehrinstruktoren;
 c) die Präsidenten der Feuerkommission und die Sicherheitsbeauftragten;
@@ -614,7 +614,8 @@ e) die Offiziere;
 f) die Unteroffiziere;
 g) die Spezialisten.
 2
-Für die von der DFW organisierten Kurse trägt die DFW folgende Kosten :
+Für die von der Dienststelle organisierten Kurse trägt die Dienststelle
+folgende Kosten :
 a) Sold, Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der
 Instruktoren;
 b) Sold, Unterkunft und Verpflegung der Kursteilnehmer;
@@ -624,16 +625,16 @@ d) Miete der Ausbildungsräume.
 Gemeinden und Betriebe tragen die Entschädigungen für Verdiensteinbusse
 und Fahrspesen ihrer Kursteilnehmer.
 4
-Offiziere und Unteroffiziere bilden in Zusammenarbeit mit der DFW ihre
-Mannschaft aus.
-5
-Für die Gemeinde- und Betriebskurse trägt die DFW die Kosten für Sold,
-Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der Instruktoren.
+Offiziere und Unteroffiziere bilden in Zusammenarbeit mit der Dienststelle
+ihre Mannschaft aus.
 
 540.1
+- 10 Für die Gemeinde- und Betriebskurse trägt die Dienststelle die Kosten für
+Sold, Verdiensteinbusse, Fahrspesen, Unterkunft und Verpflegung der
+Instruktoren.
 6
-
-- 10 Die Gemeinden und Betriebe tragen alle übrigen Kosten.
+Die Gemeinden und Betriebe tragen alle übrigen Kosten.
+5
 
 Art. 34 3
 
@@ -657,8 +658,8 @@ Die Offiziere werden vom Gemeinderat auf Vorschlag der Feuerkommission
 bzw. von der Betriebsleitung auf Vorschlag des Stabes ernannt.
 5
 Der Kommandant, der die erforderliche Ausbildung ausweisen muss, wird
-vom Gemeinderat bzw. von der Betriebsleitung nach Anhörung der DFW
-ernannt.
+vom Gemeinderat bzw. von der Betriebsleitung nach Anhörung der
+Dienststelle ernannt.
 6
 Der Ausschluss eines Feuerwehrmannes aus dem Korps oder die Absetzung
 eines Unteroffiziers liegt in der Kompetenz der Feuerkommission mit
@@ -669,16 +670,18 @@ des Gemeinderates bzw. der Betriebsleitung unter Vorbehalt der
 Bestimmungen des Artikels 45 dieses Gesetzes.
 
 7. Kapitel:
-Art. 35 3
+Art. 35
 1
+
+3
 
 Ausrüstung, Material und Einrichtungen
 
 Ausrüstung und Material a) Kanton
 
-Die DFW erlässt in Zusammenarbeit mit dem Walliser Feuerwehrverband
-einheitliche Vorschriften über die Ausrüstung und das Material, das
-ausschliesslich der Feuerwehr dient.
+Die Dienststelle erlässt in Zusammenarbeit mit dem Walliser
+Feuerwehrverband einheitliche Vorschriften über die Ausrüstung und das
+Material, das ausschliesslich der Feuerwehr dient.
 2
 Es können auch Richtlinien für die Beschaffung von Ausrüstung und
 Material herausgegeben werden, das nur behelfsmässig von der Feuerwehr
@@ -687,23 +690,21 @@ benützt wird.
 Der Staatsrat kann, nach Anhörung der betroffenen Gemeinde, das
 notwendige Material für Stützpunktfeuerwehren (SPFW) A und B und
 verstärkte Interventionszellen (IVZ) obligatorisch erklären. Auf Beschluss des
-Staatsrates oder des Departements beschafft die DFW in Zusammenarbeit mit
-dem Walliser Feuerwehrverband dieses Material, welches folgender
-Kostenregelung unterliegt :
-a) 80 Prozent der Kosten gehen zu Lasten der DFW;
+Staatsrates oder des Departements beschafft die Dienststelle in
+Zusammenarbeit mit dem Walliser Feuerwehrverband dieses Material,
+welches folgender Kostenregelung unterliegt :
+a) 80 Prozent der Kosten gehen zu Lasten der Dienststelle;
 b) 20 Prozent zu Lasten der SPFW-Gemeinde oder der IVZ-Gemeinde;
 4
-Im Rahmen der Restrukturierung der Feuerwehren teilt die DFW den
+Im Rahmen der Restrukturierung der Feuerwehren teilt die Dienststelle den
 Gemeinden Ersteinsatzmittel zu. Die Kosten werden wie folgt aufgeteilt:
-a) 80 Prozent zu Lasten der DFW;
-b) 20 Prozent zu Lasten der Gemeinde.
+a) 80 Prozent zu Lasten der Dienststelle;
 
 540.1
-- 11 3
-
-Art. 35bis
+- 11 b) 20 Prozent zu Lasten der Gemeinde.
+Art. 35bis 3
 Betriebskosten
-Die DFW beteiligt sich an den jährlichen Betriebskosten der im
+Die Dienststelle beteiligt sich an den jährlichen Betriebskosten der im
 Ausführungsreglement vorgesehenen SPFW A, B und C mittels Überweisung
 eines jährlichen Pauschalbetrages gemäss einer vom Departement erlassenen
 Weisung.
@@ -718,7 +719,9 @@ Dieselben haben für die Erstellung der zweckmässigen baulichen Anlagen
 für die Lagerung und Bereitstellung des Feuerwehrmaterials besorgt zu sein.
 
 8. Kapitel:
-Art. 37 3
+Art. 37
+
+3
 
 Einsatzkosten, Subventionen und Beiträge
 
@@ -747,29 +750,26 @@ Kosten und deren Verteilung unter mehreren Gemeinden.
 Art. 38 3,5 Subventionen
 1
 
-Im Rahmen der finanziellen Möglichkeiten der DFW gewährt der Staat den
-Gemeinden Beiträge für Materialanschaffungen und Einrichtungen zur
+Im Rahmen der finanziellen Möglichkeiten der Dienststelle gewährt der Staat
+den Gemeinden Beiträge für Materialanschaffungen und Einrichtungen zur
 Verhütung und Bekämpfung von Bränden.
 2
 Aufgehoben
 3
 Die Wahl des Materials und die geplanten Anlagen müssen vorgängig von
-der DFW genehmigt worden sein.
+der Dienststelle genehmigt worden sein.
 4
 Nicht beitragsberechtigt sind eidgenössische Verwaltungen. Dies gilt
 ebenfalls für Betriebe und Industrien mit einer dauernden Gesamtbelegschaft
 von mehr als 50 Personen.
 5
 Der Staatsrat regelt auf dem Verordnungsweg:
-a) im Rahmen von 10 bis höchstens 60 Prozent die Subventionsansätze
-zugunsten der Gemeinden, abgestuft nach Gegenstand;
 
 540.1
-- 12 b) die anrechenbaren Kosten, die Subventionsrückerstattung
+- 12 a) im Rahmen von 10 bis höchstens 60 Prozent die Subventionsansätze
+zugunsten der Gemeinden, abgestuft nach Gegenstand;
+b) die anrechenbaren Kosten, die Subventionsrückerstattung bei
 Zweckentfremdung sowie die Verjährung und das Verfahren.
-
-bei
-
 Art. 38bis 1
 Vorbehalt des Subventionsgesetzes
 Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
@@ -785,9 +785,8 @@ Beiträge der Feuerversicherungsgesellschaften
 
 Die Feuerversicherungsgesellschaften beteiligen sich an den Kosten der
 Feuerpolizei und der Brandverhütungsmassnahmen durch jährliche Beiträge
-an einen kantonalen Fonds, der durch das Finanz- und
-Volkswirtschaftsdepartement verwaltet wird. Dieser Fonds muss verzinst
-werden.
+an einen kantonalen Fonds, der durch das für das Finanzwesen zuständige
+Departement verwaltet wird. Dieser Fonds muss verzinst werden.
 2
 Der
 Staatsrat
@@ -801,7 +800,7 @@ Versicherungsgesellschaften anhand der von ihnen jährlich erstellten
 Statistiken fest.
 3
 Die Beiträge sind ausschliesslich zu Feuerwehrzwecken zu verwenden und
-sichern die finanzielle Unabhängigkeit der DFW.
+sichern die finanzielle Unabhängigkeit der Dienststelle.
 
 9. Kapitel:
 
@@ -953,48 +952,53 @@ Inkrafttreten
 Das vorliegenden Gesetz unterliegt der Volksabstimmung.
 2
 Das Datum des Inkrafttretens dieses Gesetzes wird vom Staatsrat festgelegt.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 18.
 
 540.1
-- 15 November 1977.
-
+- 15 So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 18.
+November 1977.
 Der Präsident des Grossen Rates: J. Vogt
 Die Schriftführer: M.-J. de Torrenté, B. Bumann
-
 Titel und Änderungen
 1
-
-Fassung gemäss Subventionsgesetz vom
-13.11.1995
-2
-Fassung gemäss Baugesetz vom 8.02.1996
-3
-Änderung vom 19.05.1999
-4
-Änderung vom 16.09.2004
-5
-Fassung gemäss Ziff. II/9 des Gesetzes über
-die zweite Etappe der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung
-zwischen Bund, Kanton und Gemeinden vom
-15.09.2011
-
-Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 1978, 85
 GS/VS 1996, 55
 
+Fassung gemäss Subventionsgesetz vom
+13.11.1995
+2
+Fassung gemäss Baugesetz vom 8.02.1996
+GS/VS 1996, 84
+3
+Änderung vom 19.05.1999
+GS/VS 1999, 29
+4
+Änderung vom 16.09.2004
+Abl. Nr. 3/2005
+5
+Fassung gemäss Ziff. II/9 des Gesetzes über
+Abl. Nr. 38/2011
+die zweite Etappe der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung
+zwischen Bund, Kanton und Gemeinden vom
+15.09.2011
+6
+Änderung (Gesetz über den
+Abl. Nr.9/2013, Abl.
+Bevölkerungsschutz und die Bewältigung von
+Nr. 52/2013
+besonderen und ausserordentlichen Lagen vom
+15. Februar 2013, Art. 45 Abs. 2)
+
+Powered by TCPDF (www.tcpdf.org)
+
 Inkrafftreten
 1.07.1979
 1.05.1996
-
-GS/VS 1996, 84
-GS/VS 1999, 29
-Abl. Nr. 3/2005
-Abl. Nr. 38/2011
-
 1.01.1997
 1.01.2000
 1.01.2005
 1.01.2012
+
+01.01.14
