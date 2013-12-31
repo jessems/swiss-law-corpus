@@ -1,260 +1,268 @@
 ---
 jurisdiction: "LU"
 number: "833"
-title: "Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel"
+title: "Kantonale Betäubungsmittelverordnung"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/58780/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/58782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11109"
 format: "pdf"
 ---
 
 Nr. 833
-Vollzugsverordnung
-zum Bundesgesetz über die Betäubungsmittel
-vom 27. Dezember 1976* (Stand 1. Februar 2011)
+Kantonale Betäubungsmittelverordnung
+vom 3. Dezember 2013* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
-in Vollziehung des Bundesgesetzes über die Betäubungsmittel vom 3. Oktober 19511
-(BetMG) und der eidgenössischen Vollziehungsverordnung vom 4. März 1952 2 (eidg.
-VV),
-gestützt auf § 2 des Gesetzes über das Gesundheitswesen vom 25. Juni 19233,
-auf Antrag des Sanitätsdepartementes,
+gestützt auf Artikel 29d des Betäubungsmittelgesetzes vom 3. Oktober 1951 1 und auf
+§ 1 Absatz 2 des Organisationsgesetzes vom 13. März 1995 2,
+auf Antrag des Gesundheits- und Sozialdepartementes,
 beschliesst:
 
-I. Zuständigkeit
+I. Zweck
 §1
+Diese Verordnung regelt den Vollzug der eidgenössischen Betäubungsmittelgesetzgebung durch die kantonalen Behörden.
+
+II. Zuständigkeiten
+§2
 
 Regierungsrat
-Dem Regierungsrat obliegt die Oberaufsicht über die Durchführung des Bundesgesetzes über die Betäubungsmittel (BetMG).
 
 1
 
+Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug der Betäubungsmittelgesetzgebung.
 2
 
-Der Regierungsrat bezeichnet die für die Aufklärung, Beratung, Behandlung, Fürsorge
-und Wiedereingliederung von betäubungsmittelabhängigen Personen zuständigen Stellen. Er kann bestimmte Aufgaben und Befugnisse privaten Organisationen übertragen
-(Art. 15a BetMG).
+Der Regierungsrat
+a. bezeichnet die für die Prävention, die Therapie und die Wiedereingliederung sowie
+für die Schadenminderung und die Überlebenshilfe von Personen mit suchtbedingten Störungen zuständigen Stellen und Einrichtungen.
 
-* G 1977 21. Vom Bundesrat am 10. Februar 1977 genehmigt.
+* G 2013 624
 1
-SR 812.121. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 812.121
 2
-SR 812.121.1
-3
-G X 532
+SRL Nr. 20
 
 2
 
 Nr. 833
 
-§2
-
-Gesundheits- und Sozialdepartement 4
-Dem Gesundheits- und Sozialdepartement stehen bei der Durchführung des Bundesgesetzes über die Betäubungsmittel alle Befugnisse zu, die nicht andern Behörden oder
-Stellen übertragen sind.
-1
-
-2
-
-Das Gesundheits- und Sozialdepartement übt die Aufsicht über die untern Amtsstellen
-und über die zugelassenen Behandlungs- und Fürsorgestellen aus (Art. 34 Abs. 1e
-BetMG).
-
-3
-
-Das Gesundheits- und Sozialdepartement ist im besondern zuständig für die Erteilung
-und den Entzug:
-a. der Handels- und Herstellungsbewilligung (Art. 4 BetMG);
-b. der Ermächtigung zum Verkehr mit Betäubungsmitteln (Art. 9 Abs. 2a und Art. 12
-BetMG);
-c. der Bewilligung an Krankenanstalten (Art. 14 BetMG);
-d. … 5
-e. … 6
+b. erstattet dem Bundesrat regelmässig Bericht über die Ausführung des Gesetzes und
+die dabei gemachten Beobachtungen und stellt die für die Überwachung der Suchtproblematik benötigten Daten zur Verfügung.
 
 §3
 
-Dienststelle Gesundheit 7
-Die Dienststelle Gesundheit hat folgende Aufgaben und Befugnisse:
-a. Aufsicht über verbotene Betäubungsmittel (Art. 8 Abs. 4 BetMG);
-b. Entgegennahme von Meldungen (Art. 15 Abs. 1 BetMG);
-c. … 8
-d. Sperrung des Bezuges von Betäubungsmitteln (Art. 15a Abs. 4 BetMG);
-e. Bewilligung von Betäubungsmitteln zur Behandlung (Art. 15a Abs. 5 BetMG);
-f. … 9
-g. Kontrolle (Art. 16–18 BetMG);
-h. Verfügung über Betäubungsmittel (Art. 33 BetMG);
-i. Sammeln der Bescheinigungen zur Ein- und Ausfuhr von Betäubungsmitteln durch
-kranke Reisende und Auskunftserteilung an andere Behörden in diesem Zusammenhang10.
+Dienststelle Gesundheit
 
-4
-Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli
-1995 (G 1995 263).
-5
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-6
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-7
-Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
-den §§ 3–5 die Bezeichnung «Kantonsarzt» durch «Dienststelle Gesundheit» ersetzt.
-8
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-9
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-10
-Eingefügt durch Änderung der Verordnung zum Datenschutzgesetz vom 4. September 2007, in Kraft
-seit dem 1. Januar 2008 (G 2007 291).
+1
 
-Nr. 833
+Die Dienststelle Gesundheit vollzieht die Betäubungsmittelgesetzgebung, soweit diese
+Verordnung nichts anderes bestimmt.
+2
 
+Sie ist die zuständige kantonale Behörde für die Beaufsichtigung der Vernichtung von
+Betäubungsmitteln oder deren Überführung in einen vom Gesetz erlaubten Stoff.
 3
+Sie kann Weisungen über die Durchführung der Betäubungsmittelkontrolle in ihrem
+Zuständigkeitsbereich und über die betäubungsmittelgestützte Behandlung erlassen.
+Bewilligungen sind zu befristen.
 
-II. Bewilligungen und Kontrollen
 §4
 
-Behandlung Betäubungsmittelabhängiger mit Betäubungsmitteln
-Zur Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur Behandlung von betäubungsmittelabhängigen Personen sind nur Ärzte befugt, welche die
-Dienststelle Gesundheit allgemein oder im Einzelfall auf entsprechendes Gesuch hin dazu ermächtigt (Art. 15a Abs. 5 BetMG). Die Dienststelle Gesundheit setzt in der Bewilligung die nötigen Auflagen fest.
+Veterinärdienst
+
 1
+
+Der Veterinärdienst ist zuständig für den Vollzug der Betäubungsmittelgesetzgebung in
+Betrieben nach Artikel 30 Absatz 1 der Verordnung über die Tierarzneimittel vom
+18. August 2004 3.
+2
+Er kann Weisungen über die Durchführung der Betäubungsmittelkontrolle in seinem
+Zuständigkeitsbereich erlassen.
+
+III. Betäubungsmittelmissbrauch
+§5
+1
+
+Personen, die Betäubungsmittel verordnen oder abgeben, haben jedem Betäubungsmittelmissbrauch entgegenzuwirken. Bei Verdacht auf Missbrauch ist die Verordnung und
+Abgabe von Betäubungsmitteln zu verweigern und der zuständigen Dienststelle Meldung zu erstatten.
 
 2
 
-Allgemeine Bewilligungen werden nur Ärzten erteilt, die über spezielle Kenntnisse in
-der Behandlung von betäubungsmittelabhängigen Personen verfügen.
+Die zuständige Dienststelle kann bei Verdacht auf Missbrauch den Bezug von Betäubungsmitteln sperren.
+
 3
 
-Die Ärzte, die eine allgemeine Bewilligung besitzen, haben der Dienststelle Gesundheit den Namen jedes betäubungsmittelabhängigen Patienten sowie Beginn, Art und Ende der Behandlung zu melden.
-4
+SR 812.212.27
 
-Die Dienststelle Gesundheit führt ein Verzeichnis über die erteilten Einzelbewilligungen gemäss Absatz 1 und die Meldungen gemäss Absatz 3. Sie ist berechtigt, darüber
-andern Ärzten Auskünfte zu geben, sofern medizinische Gründe es erfordern.
+Nr. 833
 
-§5
-Lieferscheine
-Die Apotheker erstellen für sämtliche Lieferungen von Betäubungsmitteln an Ärzte,
-Zahnärzte, Tierärzte und Krankenanstalten drei Lieferscheine. Ein Exemplar ist dem
-Empfänger zu übergeben; die zwei andern sind wie folgt je auf den ersten Tag eines
-Monats einzusenden:
-a. für Lieferungen an Empfänger innerhalb des Kantons an die Dienststelle Gesundheit;
-b. für Lieferungen an Empfänger ausserhalb des Kantons an das Eidgenössische Gesundheitsamt (Art. 49 eidg. VV).
+3
+
+IV. Betäubungsmittelgestützte Behandlung
 §6
 
-Lagerkontrolle und Rezepte
-Apotheker, Krankenanstalten und Pflegeheime haben für sämtliche Betäubungsmittel
-eine laufende Lagerkontrolle zu führen (Art. 55 eidg. VV).
+Bewilligungspflicht
+
+1
+
+Zur Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur Behandlung von betäubungsmittelabhängigen Personen sind nur Ärztinnen und Ärzte mit Berufsausübungsbewilligung sowie ärztlich geleitete ambulante und stationäre Einrichtungen befugt, welche von der Dienststelle Gesundheit auf entsprechendes Gesuch hin
+allgemein oder im Einzelfall dazu ermächtigt worden sind.
+2
+Die Bewilligung an ärztlich geleitete ambulante und stationäre Einrichtungen lautet auf
+den verantwortlichen Arzt oder die verantwortliche Ärztin.
+
+§7
+
+Bewilligungsvoraussetzungen
+Die Bewilligung zur betäubungsmittelgestützten Behandlung im Einzelfall wird erteilt,
+wenn
+a. die Angaben nach Artikel 9 der Verordnung über Betäubungsmittelsucht und andere
+suchtbedingte Störungen vom 25. Mai 2011 4 vorliegen,
+b. die Zweckmässigkeit der betäubungsmittelgestützten Behandlung hinreichend dargelegt ist.
 1
 
 2
 
-Die Leiter von öffentlichen Apotheken haben Betäubungsmittelverordnungen im Rezeptbuch einzutragen und mit roter Farbe kenntlich zu machen.
+Allgemeine Bewilligungen werden nur erteilt, wenn der Arzt oder die Ärztin über spezielle Kenntnisse in der Behandlung von betäubungsmittelabhängigen Personen verfügt.
+Die Dienststelle Gesundheit legt die Einzelheiten der Meldepflicht in der Bewilligung
+fest.
+
+§8
+
+Befristung und Auflagen
+
+1
+
+Die Bewilligung zur betäubungsmittelgestützten Behandlung im Einzelfall wird in der
+Regel für die Dauer eines Jahres erteilt.
+2
+
+Sie kann auf Gesuch hin erneuert werden, wenn der behandelnde Arzt oder die behandelnde Ärztin die Zweckmässigkeit einer Fortführung der Behandlung belegen.
 3
-Ärzte, Zahnärzte und Tierärzte haben über Betäubungsmittelabgaben eine separate
-Kontrolle zu führen (Art. 53 und 55 eidg. VV).
+
+Die Dienststelle Gesundheit setzt in der Bewilligung die erforderlichen Auflagen fest.
+
+§9
+
+Entzug und Erlöschen der Bewilligung
+Die Bewilligung zur betäubungsmittelgestützten Behandlung wird entzogen, wenn
+a. die Voraussetzungen für deren Erteilung weggefallen sind oder
+b. dem behandelnden Arzt oder der behandelnden Ärztin die Berechtigung zum Verkehr mit Betäubungsmitteln entzogen worden ist.
+1
+
+4
+
+SR 812.121.6
 
 4
 
 Nr. 833
 
-4
-Betäubungsmittel dürfen von Ärzten, Zahnärzten und Tierärzten nur auf dem vom
-Bundesamt für Gesundheitswesen ausgearbeiteten Rezeptformular verschrieben werden. 11
-5
+2
+Die Bewilligung zur betäubungsmittelgestützten Behandlung im Einzelfall erlischt,
+wenn
+a. die Behandlung abgebrochen wird oder
+b. der Inhaber oder die Inhaberin der Bewilligung verstorben ist.
+Die allgemeine Bewilligung zur betäubungsmittelgestützten Behandlung erlischt bei einem Wechsel des verantwortlichen Arztes oder der verantwortlichen Ärztin.
+3
+Der Abbruch der Behandlung oder der Wechsel des verantwortlichen Arztes oder der
+verantwortlichen Ärztin sind vom Inhaber oder von der Inhaberin der Bewilligung der
+Dienststelle Gesundheit unverzüglich zu melden.
 
-Betäubungsmittelrezepte sind zehn Jahre lang aufzubewahren (Art. 54 eidg. VV). 12
+§ 10
 
-§ 6a13
+Verzeichnis
 
-Hanfanbau
-Jede Anbauerin und jeder Anbauer von Hanf (Cannabis) hat die Fläche, den Standort,
-die Herkunft und die Sortenechtheit des Saatgutes sowie die beabsichtigte Verwendung
-jährlich am Stichtag Anfang Mai im Rahmen der landwirtschaftlichen Betriebsstrukturdatenerhebung der Dienststelle Landwirtschaft und Wald 14 zu melden. Für IndoorStandorte hat die Meldung spätestens bis zur Aussaat zu erfolgen.
+Die Dienststelle Gesundheit führt ein Verzeichnis der erteilten Bewilligungen sowie der
+Meldungen nach § 7 Absatz 2.
+
+§ 11
+
+Auskünfte
+Die Dienststelle Gesundheit ist berechtigt, anderen Ärztinnen und Ärzten über den Beginn, den Verlauf und die Beendigung einer betäubungsmittelgestützten Behandlung
+und über den Wechsel des verantwortlichen Arztes oder der verantwortlichen Ärztin
+Auskünfte zu geben, sofern medizinische Gründe dies erfordern.
+
+V. Gebühren
+§ 12
+Die Gebühren für die Erteilung von Bewilligungen und die Durchführung von Kontrollen richten sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 5.
+
+VI. Strafen
+§ 13
 1
 
-2
+Strafbestimmungen
 
-Die Dienststelle Landwirtschaft und Wald kann die Angaben, insbesondere den THCGehalt, überprüfen lassen.
-3
+Eine Übertretung der §§ 6 Absatz 1 und 9 Absatz 3 dieser Verordnung wird mit Busse
+bestraft. Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
-Es stellt die Angaben auf Anfrage hin den Strafverfolgungsbehörden zur Verfügung.
+5
 
-III. Gebühren 15
-§ 716
-§ 817
-
-Gebühren
-Die Höhe der Gebühren für kantonale Bewilligungen, besondere Verfügungen und Kontrollen richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198218.
-
-11
-Gemäss Änderung vom 21. Januar 1980, in Kraft seit dem 23. August 1980 (G 1980 105), wurde
-Absatz 4 neu gefasst, und der frühere Absatz 4 wurde zu Absatz 5.
-12
-Gemäss Änderung vom 21. Januar 1980, in Kraft seit dem 23. August 1980 (G 1980 105), wurde
-Absatz 4 neu gefasst, und der frühere Absatz 4 wurde zu Absatz 5.
-13
-Eingefügt durch Änderung vom 8. April 2003, in Kraft seit dem 30. April 2003 (G 2003 76).
-14
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «kantonales Landwirtschaftsamt» bzw. «Landwirtschaftsamt»
-durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-15
-Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-16
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-17
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 467).
-18
 SRL Nr. 681
 
 Nr. 833
 
 5
 
-IV. Strafen 19
-§9
+2
+Die Strafverfolgung richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 6 und des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom
+10. Mai 2010 7.
 
-Strafbestimmungen
-Übertretungen der §§ 4 Abs. 1 und 3, 5 und 6 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleiben die Strafbestimmungen des Bundesgesetzes über die Betäubungsmittel. 20
+VII. Übergangs- und Schlussbestimmungen
+§ 14
+
+Aufhebung eines Erlasses
+
+Die Vollzugsverordnung zum Bundesgesetz über die Betäubungsmittel vom 27. Dezember 1976 8 wird aufgehoben.
+
+§ 15
+
+Änderung eines Erlasses
+
+Die Verordnung über die Staatsanwaltschaft vom 14. Dezember 2010 9 wird wie folgt
+geändert:
+§ 14 Einleitungssatz und Absatz 1b
 1
 
-2
+Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG 10 insbesondere
+b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und
+wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem
+Gesundheitsgesetz vom 13. September 2005 11 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch
+welches sie Berufspflichten verletzen könnten,
+Anpassung von Verweisen
+Da Titel und Abkürzung des «Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 (OGB)» per 1. Juni 2013 auf «Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)» abgeändert wurden, sind diese im
+Ingress und in den §§ 4, 5 und 7 entsprechend anzupassen.
 
-Die Strafverfolgung richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 200721 und des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 201022 (Art. 28 und 34
-Abs. 1d BetMG). 23
+6
 
-§ 1024
+SR 312.0
+SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+G 1977 21 (SRL Nr. 833)
+9
+SRL Nr. 275
+10
+SRL Nr. 260
+11
+SRL Nr. 800
+7
+8
 
-V. Schlussbestimmung
-§ 11
+6
+
+Nr. 833
+
+§ 16
+Bisherige Bewilligungen
+Ärztinnen und Ärzte, die über eine nach bisherigem Recht erteilte Bewilligung für die
+betäubungsmittelgestützte Behandlung verfügen, haben mit der Einreichung des nächsten Verlaufsberichtes, spätestens bis zum Ablauf eines Jahres nach Inkrafttreten dieser
+Verordnung, um Erteilung einer neuen Bewilligung nach § 6 nachzusuchen.
+§ 17
 
 Inkrafttreten
-Diese Verordnung ist nach der Genehmigung durch den Bundesrat zu veröffentlichen.
-Sie tritt mit der Veröffentlichung in Kraft 25.
-1
+Die Verordnung tritt am 1. Januar 2014 in Kraft. Sie ist zu veröffentlichen.
 
-2
-
-Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Verordnung vom 28. Januar
-1954 über die Durchführung des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel 26 aufgehoben.
-
-Luzern, 27. Dezember 1976
+Luzern, 3. Dezember 2013
 Im Namen des Regierungsrates
-Der Schultheiss: Gut
-Der Staatsschreiber: Schwegler
-19
-
-Fassung gemäss Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-21
-SR 312.0 (AS 2010 1881)
-22
-SRL Nr. 260 (G 2010 129)
-23
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-24
-Aufgehoben durch Änderung vom 27. April 1981, in Kraft seit dem 1. Juni 1981 (G 1981 121).
-25
-Diese Verordnung wurde in der Gesetzessammlung des Kantons Luzern vom 5. März 1977 veröffentlicht.
-26
-V XV 27
-20
+Der Präsident: Guido Graf
+Der Staatsschreiber: Lukas Gresch-Brunner
