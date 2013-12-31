@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/3966/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4221/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.08.2012)
+Vom 27.09.1992 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -453,7 +453,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze. Der Anspruch auf die restliche Besoldung kann gekürzt werden, wenn der Staatsbedienstete die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
 
-<sup>3</sup> Nach Ablauf der Lohnfortzahlung nach Absatz 1 Buchstabe b haben die Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 70 Prozent der im letzten Monat der Anstellung ausgerichteten Besoldung. Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die ausgerichteten Taggelder und die Verwaltungskosten sind je zur Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Personen auf den Kanton und die Einwohnergemeinden aufzuteilen.\*
+<sup>3</sup> Nach Ablauf der Lohnfortzahlung nach Absatz 1 Buchstabe b haben die Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 80 Prozent der im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatsbesoldung inkl. Anteil 13. Monatsgehalt ohne Leistungsbonus. Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Personen auf den Kanton und die Einwohnergemeinden aufzuteilen.\*
 
 <sup>4</sup> Im Umfang der Fortzahlung der Besoldung nach den Absätzen 1 und 5 sowie im Umfang der Taggeldleistungen nach Absatz 3 gehen die Ansprüche der Staatsbediensteten gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.\*
 
@@ -702,6 +702,7 @@ GS 92, 594
 | 22.03.2011 | 01.09.2011 | § 27 Abs. 1 | geändert | GS 9, 2011 |
 | 22.03.2011 | 01.09.2011 | § 27 Abs. 2 | aufgehoben | GS 9, 2011 |
 | 24.01.2012 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2012, 5 |
+| 03.07.2013 | 01.01.2014 | § 47 Abs. 3 | geändert | GS 2013, 29 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -776,6 +777,7 @@ GS 92, 594
 | § 47 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 47 Abs. 2 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 47 Abs. 3 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 47 Abs. 3 | 03.07.2013 | 01.01.2014 | geändert | GS 2013, 29 |
 | § 47 Abs. 4 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 48 Abs. 1 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 50 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
