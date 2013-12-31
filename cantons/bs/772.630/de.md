@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/12172/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/12175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ Fernwärme: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 Fernwärme 1)
-Vom 6. September 2010 (Stand 1. Oktober 2012)
+Vom 6. September 2010 (Stand 1. Januar 2014)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
-gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes
-über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
-2009 2),
+gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
+die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
 beschliesst:
 
 § 1.
@@ -31,9 +30,9 @@ folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach
 § 2 (Spezialtarife).
 2
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und aus einem Grundpreis, der sich nach der Netzbelastung der angeschlossenen Apparate richtet. Es gilt:
-a) 3) Einheitspreis = 8.20 Rp./kWh, zuzüglich der jeweils geltenden
-CO₂-Abgabe gemäss Bundesgesetz über die Reduktion der
-CO₂-Emissionen vom 8. Oktober 1999.
+a) 3) Einheitspreis = 8,53 Rp./kWh, inkl. Kosten für die Teilnahme
+am Emissionshandelssystem gemäss Bundesgesetz über die
+Reduktion der CO2-Emissionen vom 23. Dezember 2011.
 b)
 Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
 3
@@ -59,6 +58,9 @@ Allgemeine Bestimmungen
 Der Fernwärmebezug wird in Kilowattstunden verrechnet. Die Verrechnung beruht auf dem gemessenen Volumenstrom des Heizmediums und der gemessenen Vor- und Rücklauftemperatur des Heizmediums.
 2
 Der Grundpreis ist auch für die Zeit zu bezahlen, in der keine Fernwärme bezogen wird.
+3
+Ab 1. Januar 1995 wird auf allen Energiepreisen die Mehrwertsteuer
+erhoben.
 1
 
 1)
@@ -67,10 +69,9 @@ Der Grundpreis ist auch für die Zeit zu bezahlen, in der keine Fernwärme bezog
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-§ 1 Abs. 2 lit. a in der Fassung des VR-Beschlusses der IWB vom 31. 8. 2012
-(wirksam seit 1. 10. 2012, publiziert am 3. 11. 2012). Ziff. II dieses Beschlus ses enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit
-der Abrechnungsperiode, die auf den Rechnungsmonat September 2012
-folgt, anzuwenden.
+§ 1 Abs. 2 lit. a in der Fassung des VR-Beschlusses der IWB vom 14. 11. 2013
+(wirksam seit 1. 1. 2014). Ziff. II dieses Beschlusses enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode,
+die auf den Rechnungsmonat Dezember 2013 folgt, anzuwenden.
 
 1
 
@@ -78,13 +79,10 @@ folgt, anzuwenden.
 
 Energie- und Wasserversorgung
 
-Ab 1. Januar 1995 wird auf allen Energiepreisen die Mehrwertsteuer
-erhoben.
-4
 Ab 1. Januar 2008 wird auf fossilen Energieträgern die CO ₂-Abgabe
-gemäss Bundesgesetz über die Reduktion der CO₂-Emissionen vom
-8. Oktober 1999 erhoben.
-3
+gemäss Bundesgesetz über die Reduktion der CO₂-Emissionen vom 8.
+Oktober 1999 erhoben.
+4
 
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den
