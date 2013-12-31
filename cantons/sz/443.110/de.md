@@ -1,31 +1,27 @@
 ---
 jurisdiction: "SZ"
 number: "443.110"
-title: "Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht"
+title: "Gesetz über die öffentlichen Wege mit privater Unterhaltspflicht"
 lang: "de"
-version: "1978-09-14"
-source: "https://www.lexfind.ch/tolv/84707/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17175"
 format: "pdf-layout"
 ---
 
-# Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht[^1]
+# Gesetz über die öffentlichen Wege mit privater Unterhaltspflicht[^1]
 
 (Vom 26. Februar 1958)
 
-Der Kantonsrat des Kantons Schwyz,
-
-gestützt auf § 40 lit. e der Kantonsverfassung,[^2]
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Diese Verordnung gilt für alle öffentlichen Wege mit privater Unterhaltspflicht.
+<sup>1</sup> Dieses Gesetz gilt für alle öffentlichen Wege mit privater Unterhaltspflicht.
 
-<sup>2</sup> Als öffentliche Wege im Sinne dieser Verordnung gelten allgemeine Fahrwege, beschränkte und unbeschränkte Viehfahrwege, Winterfahrwege, Fusswege und Reistwege, die dem Gemeingebrauch gewidmet sind und deren Unterhalt Privaten obliegt.
+<sup>2</sup> Als öffentliche Wege im Sinne dieses Gesetzes gelten allgemeine Fahrwege, beschränkte und unbeschränkte Viehfahrwege, Winterfahrwege, Fusswege und Reistwege, die dem Gemeingebrauch gewidmet sind und deren Unterhalt Privaten obliegt.
 
-###### § 2[^3]
+###### § 2[^2]
 
 In bezug auf die Benutzungsart, Benutzungszeit und Beschaffenheit dieser Wege sind mangels anderweitiger Regelung im Wegverzeichnis und abweichenden Ortsgebrauches die gleichen Regeln sinngemäss anwendbar, die für die privaten Wege in den §§ 62 bis 66 des Einführungsgesetzes zum Zivilgesetzbuch festgesetzt sind.
 
@@ -75,7 +71,7 @@ Die öffentlichen Wege mit privater Unterhaltspflicht sind im Grundbuch bei den 
 
 ###### § 10
 
-Über die Gestaltung der öffentlichen Verzeichnisse erlässt im übrigen das Kantonsgericht gemäss § 35 der Verordnung vom 26. Februar 1958 über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches die erforderlichen Weisungen.
+Über die Gestaltung der öffentlichen Verzeichnisse erlässt im übrigen das Kantonsgericht gemäss § 35 des Gesetzes vom 26. Februar 1958 über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches die erforderlichen Weisungen.
 
 ###### § 11
 
@@ -115,15 +111,20 @@ Die Gemeinden sind befugt, in ihren Bebauungsplänen und Bauvorschriften Bauabst
 
 ###### § 17
 
-Die Verordnung vom 30. November 1910 zur Ergänzung des Grundbuches bezüglich der öffentlichen Strassen, Fahr-, Fuss-, Winter- und Reistwege mit privater Unterhaltspflicht[^4] sowie die §§ 91 bis 105 der Verordnung vom 27. April 1849[^5] über das Strassenwesen mit dem Kantonsratsbeschluss vom 30. Juni 1948 über eine Abänderung der Strassenverordnung[^6] werden aufgehoben.
+Die Verordnung vom 30. November 1910 zur Ergänzung des Grundbuches bezüglich der öffentlichen Strassen, Fahr-, Fuss-, Winter- und Reistwege mit privater Unterhaltspflicht[^3] sowie die §§ 91 bis 105 der Verordnung vom 27. April 1849[^4] über das Strassenwesen mit dem Kantonsratsbeschluss vom 30. Juni 1948 über eine Abänderung der Strassenverordnung[^5] werden aufgehoben.
 
-###### § 18
+###### § 18[^6]
 
-Der Regierungsrat ist mit dem Vollzug beauftragt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-[^1]: GS 14-98 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97).
-[^2]: GS 3-161.
-[^3]: Fassung vom 14. September 1978.
-[^4]: GS 6-539.
-[^5]: GS 1848/89 I 360, aufgehoben durch Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964 (GS 14-851).
-[^6]: GS 13-30.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 14-98 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 14. September 1978.
+[^3]: GS 6-539.
+[^4]: GS 1848/89 I 360, aufgehoben durch Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964 (GS 14-851).
+[^5]: GS 13-30.
+[^6]: Fassung vom 17. Dezember 2013.
+[^7]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
