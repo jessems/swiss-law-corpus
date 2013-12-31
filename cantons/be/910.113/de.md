@@ -3,598 +3,1174 @@ jurisdiction: "BE"
 number: "910.113"
 title: "Verordnung über Strukturverbesserungen in der Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101011/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/101030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19697"
 format: "pdf"
 ---
 
+1
+
 910.113
-5. November 1997
 
 Verordnung
 über Strukturverbesserungen in der Landwirtschaft (SVV)
+vom 05.11.1997 (Stand 01.01.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 [BSG
-910.1] (KLwG),
+gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
+vom 16. Juni 19971) (KLwG),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
-1 Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich der
+1
+Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich
+der Strukturverbesserungen.
+2
 
-Strukturverbesserungen.
-2 Hinsichtlich der verfahrensmässigen Einzelheiten bei Bodenverbesserungen bleiben die Vorschriften der
+Hinsichtlich der verfahrensmässigen Einzelheiten bei Bodenverbesserungen
+bleiben die Vorschriften der Verordnung vom 5. November 1997 über das Verfahren bei Boden- und Waldverbesserungen2) vorbehalten.
 
-Verordnung vom 5. November 1997 über das Verfahren bei Boden- und Waldverbesserungen [BSG
-913.111] vorbehalten.
-2. Nicht rückzahlbare Beiträge
+2 Nicht rückzahlbare Beiträge
 Art. 2
+
 Ordentliche Beiträge
 1. Abstufungen
-1 An die Kosten von Strukturverbesserungen können Kantonsbeiträge bis zu folgenden Höchstansätzen
+1
+An die Kosten von Strukturverbesserungen können Kantonsbeiträge bis zu
+folgenden Höchstansätzen ausgerichtet werden:
+Nr.
 
-ausgerichtet werden:
 Bodenverbesserungsart und
-landwirtschaftliche
-Hochbauten
+landwirtschaftliche Hochbauten
 
 Höchstansätze
 ausserhalb des
 Berggebiets
+(normal)
+
+Höchstansätze
+ausserhalb des
+Berggebiets
+(erschwert)
 
 Berggebiet
-
-normal
-
-erschwert
-
-%
-
-%
-
-%
 
 1.
 
 Güterzusammenlegungen
 
-35
+35%
 
-40
+40%
 
-40
+40%
+
+1)
+
+BSG 910.1
+BSG 913.111
+* Änderungstabellen am Schluss des Erlasses
+97-113
+2)
+
+910.113
+
+2
+
+Nr.
+
+Bodenverbesserungsart und
+landwirtschaftliche Hochbauten
+
+Höchstansätze
+ausserhalb des
+Berggebiets
+(normal)
+
+Höchstansätze
+ausserhalb des
+Berggebiets
+(erschwert)
+
+Berggebiet
 
 2.
 
-Rebgüterzusammenlegungen —
+Rebgüterzusammenlegungen
 
-40
+–
 
-—
+40%
+
+–
 
 3.
 
 Weganlagen
 
-25
+25%
 
-35
+35%
 
-40
+40%
 
 4.
 
 Ent- und Bewässerungen
 
-25
+25%
 
-30
+30%
 
-35
+35%
 
 5.
 
 Wasserversorgungen
 
-—
+–
 
-30
+30%
 
-40
+35% *
 
 6.
 
 Elektrizitätsversorgungen
 
-—
+–
 
-—
+–
 
-25
+35% *
 
 7.
 
-Transportanlagen
+Transportanlagen –
 
-—
+40%
 
-40
-
-40
+40%
 
 8.
 
 Sicherung und
-Wiederherstellung von
-kulturtechnischen Anlagen
-und landwirtschaftliche
-Hochbauten
+30%
+Wiederherstellung
+von kulturtechnischen Anlagen
+und landwirtschaftliche Hochbauten
 
-30
+35%
 
-35
-
-40
+40%
 
 9.
 
 Pachtlandarrondierungen
 
-25
+25%
 
-30
+30%
 
-35
+35%
 
-10.
+10. *
 
-Gebäuderationalisierungen
+Ökonomiegebäude
 
-30
+30%
 
-35
+35%
 
-40
+40%
 
-11.
+11. *
 
-Stallsanierungen,
-Feldscheunen
+…
 
-28
+…
 
-32
+…
 
-36
+…
 
 12.
 
 Alpgebäude
 
-—
+–
 
-—
+–
 
-40
+40%
 
 13.
 
 Dorfkäsereien
 
-—
+–
 
-—
+–
 
-25
+25%
 
 14.
 
 Düngeranlagen
 
-30
+30%
 
-40
+40%
 
-40
+40%
 
 15.
 
-Umweltmeliorationen
+Umweltmelioratio- 40%
+nen
 
-40
+40%
 
-40
+40%
 
-40
+3
+
+910.113
+
+Nr.
+
+Bodenverbesserungsart und
+landwirtschaftliche Hochbauten
 
 16.
+17. *
 
-Periodischer Unterhalt von
-Wegen
+Höchstansätze
+ausserhalb des
+Berggebiets
+(normal)
 
-—
+Höchstansätze
+ausserhalb des
+Berggebiets
+(erschwert)
 
-—
+Berggebiet
 
-40
+Periodischer Un- –
+terhalt von Wegen
 
-17. [Eingefügt
+40% *
 
-Projekte zur regionalen
+40%
 
-40
+Projekte zur re40%
+gionalen Entwicklung
 
-40
+40%
 
-40
+40%
 
-am 24. 10. 2007] Entwicklung
-2 Für Strukturverbesserungen nach den Ziffern 8 sowie 10 bis 14 sind die Kantonsbeiträge innerhalb der
+2
 
-Höchstansätze pauschal auszurichten.
-3 An in Absatz 1 nicht erwähnte Strukturverbesserungen können in sinngemässer Anwendung der
+Für landwirtschaftliche Hochbauten sowie für Strukturverbesserungen nach
+den Ziffern 10 bis 14 sind die Kantonsbeiträge innerhalb der Höchstansätze
+pauschal auszurichten. *
+3
 
-dortigen Höchstansätze Kantonsbeiträge geleistet werden, sofern nicht ausreichende Beiträge oder
-Darlehen aufgrund anderer Erlasse erhältlich sind.
-4 Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund ausgerichtet, erhöht sich
+An in Absatz 1 nicht erwähnte Strukturverbesserungen können in sinngemässer Anwendung der dortigen Höchstansätze Kantonsbeiträge geleistet werden,
+sofern nicht ausreichende Beiträge oder Darlehen aufgrund anderer Erlasse erhältlich sind.
+4
 
-der Höchstansatz nach Absatz 1 um den jeweiligen Bundesanteil. [Eingefügt am 24. 10. 2007]
+Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund
+ausgerichtet, erhöht sich der Höchstansatz nach Absatz 1 um den jeweiligen
+Bundesanteil. *
 Art. 3
 2. Weitere Beitragsgegenstände
-1 Kantonsbeiträge können in sinngemässer Anwendung der Ansätze nach Artikel 2 Absatz 1 auch
-
-gewährt werden für
+1
+Kantonsbeiträge können in sinngemässer Anwendung der Ansätze nach Artikel 2 Absatz 1 auch gewährt werden für
 a
-
-die Erneuerung von Bodenverbesserungsanlagen,
-
 b
-
-Vorprojekte sowie
-
 c
 
+die Erneuerung von Bodenverbesserungsanlagen,
+Vorprojekte sowie
 die Grundlagenbeschaffung bei beabsichtigten gemeinschaftlichen Unternehmen.
 
 Art. 4
 Ausserordentliche Beiträge
-1 Für dringend notwendige Strukturverbesserungen können im Berggebiet Beiträge über die Ansätze nach
+1
+Für dringend notwendige Strukturverbesserungen können im Berggebiet Beiträge über die Ansätze nach Artikel 2 Absätze 1 und 4 hinaus gewährt werden,
+wenn sich die Massnahmen anderweitig nicht finanzieren lassen. *
+2
 
-Artikel 2 Absätze 1 und 4 [Fassung vom 24. 10. 2007] hinaus gewährt werden, wenn sich die Massnahmen
-anderweitig nicht finanzieren lassen.
-2 Die ausserordentlichen Beiträge dürfen zusammen mit den ordentlichen Beiträgen nicht mehr als 50
+Die ausserordentlichen Beiträge dürfen zusammen mit den ordentlichen Beiträgen nicht mehr als 50 Prozent der beitragsberechtigen Kosten ausmachen.
 
-Prozent der beitragsberechtigen Kosten ausmachen.
-3 Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund gewährt, können die
+910.113
 
-ausserordentlichen und ordentlichen Beiträge zusammen mit dem Bundesanteil bis zu 100 Prozent der
-beitragsberechtigten Kosten ausmachen. [Eingefügt am 24. 10. 2007]
+4
+
+3
+
+Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund
+gewährt, können die ausserordentlichen und ordentlichen Beiträge zusammen
+mit dem Bundesanteil bis zu 100 Prozent der beitragsberechtigten Kosten ausmachen. *
 Art. 5
 Projektstudien
-Die Abteilung Strukturverbesserungen (ASV) [Fassung vom 27. 1. 1999] kann Vorhaben wie
-Umweltverträglichkeitsuntersuchungen, ökologische Begleitplanungen oder Studien anderer Art
-durchführen oder in Auftrag geben.
+1
+Die Abteilung Strukturverbesserungen und Produktion (ASP) kann Vorhaben
+wie Umweltverträglichkeitsuntersuchungen, ökologische Begleitplanungen oder
+Studien anderer Art durchführen oder in Auftrag geben. *
 Art. 6
 Beitragsbemessung
-1 Bei der Festsetzung des Beitrages ist die wirtschaftliche Leistungsfähigkeit der Person,
+1
+Bei der Festsetzung des Beitrages ist die wirtschaftliche Leistungsfähigkeit
+der Person, Personengemeinschaft oder Körperschaft zu berücksichtigen, die
+den Beitrag erhält.
+2
 
-Personengemeinschaft oder Körperschaft zu berücksichtigen, die den Beitrag erhält.
-2 Bei Gesamt- und Umweltmeliorationen sowie bei Projekten zur regionalen Entwicklung findet Absatz 1
-
-keine Anwendung. [Fassung vom 24. 10. 2007]
+Bei Gesamt- und Umweltmeliorationen sowie bei Projekten zur regionalen
+Entwicklung findet Absatz 1 keine Anwendung. *
 Art. 7
 Nicht beitragsberechtigte Kosten
+1
 Für die Berechnung der Beiträge bleiben unberücksichtigt:
-
 a
+b
+c
+d
+e
+f
+g
+h
+i*
+
+1)
 
 Verwaltungskosten;
-
-b
-
 Zinsaufwand;
-
-c
-
-einmalige Kultur- und Inkonvenienzentschädigungen sowie Aufwendungen für den Landerwerb,
-soweit sie nicht hauptsächlich im Interesse der Umwelt getätigt werden;
-
-d
-
+einmalige Kultur- und Inkonvenienzentschädigungen sowie Aufwendungen für den Landerwerb, soweit sie nicht hauptsächlich im Interesse der
+Umwelt getätigt werden;
 Aufwendungen für die Anschaffung von beweglichem Inventar;
-
-e
-
-Kosten für nicht projektgemäss oder nicht fachgemäss ausgeführte Arbeiten und Kosten für
-Mehrarbeiten, die offensichtlich auf eine unsorgfältige Projektierung oder auf Mängel bei der
-Bauleitung zurückzuführen sind;
-
-f
-
-Kosten aus der Mitberücksichtigung von Massnahmen, die nicht durch die Zielsetzung der Artikel
-1 und 2 KLwG [BSG 910.1] geboten sind;
-
-g
-
+Kosten für nicht projektgemäss oder nicht fachgemäss ausgeführte Arbeiten und Kosten für Mehrarbeiten, die offensichtlich auf eine unsorgfältige
+Projektierung oder auf Mängel bei der Bauleitung zurückzuführen sind;
+Kosten aus der Mitberücksichtigung von Massnahmen, die nicht durch die
+Zielsetzung der Artikel 1 und 2 KLwG 1) geboten sind;
 Kosten für Arbeiten, die über einen einfachen und zweckmässigen Ausbau hinausgehen;
-
-h
-
-Kosten für Betrieb und laufenden Unterhalt der Anlagen und Bauten sowie für die sich daraus
-ergebenden Reparaturen und
-
-i
-
-Kosten von wesentlichen Projektänderungen oder Projekterweiterungen bei
-Bodenverbesserungen, welche ohne vorgängige Zustimmung der ASV [Fassung vom 27. 1. 1999]
+Kosten für Betrieb und laufenden Unterhalt der Anlagen und Bauten sowie
+für die sich daraus ergebenden Reparaturen und
+Kosten von wesentlichen Projektänderungen oder Projekterweiterungen
+bei Bodenverbesserungen, welche ohne vorgängige Zustimmung der ASP
 ausgeführt wurden.
+BSG 910.1
+
+5
+
+910.113
 
 Art. 8
+
 Besondere Voraussetzungen für Bodenverbesserungen
 1. Wasserversorgungen
-Bei Wasserversorgungen, an welche Kantonsbeiträge nach dem Wasserversorgungsgesetz vom 11.
-November 1996 [BSG 752.32] (WVG) gewährt werden, richtet sich die maximale Beitragshöhe nach den
-einschlägigen Bestimmungen des WVG und der zugehörigen Ausführungserlasse.
+1
+Bei Wasserversorgungen, an welche Kantonsbeiträge nach dem Wasserversorgungsgesetz vom 11. November 19962) (WVG) gewährt werden, richtet sich
+die maximale Beitragshöhe nach den einschlägigen Bestimmungen des WVG
+und der zugehörigen Ausführungserlasse.
 Art. 9
 2. Beiträge anderer Körperschaften
-Die Beitragsleistung des Kantons kann davon abhängig gemacht werden, dass auch die Gemeinde oder
-andere Körperschaften des öffentlichen Rechts einen Beitrag leisten, welcher den ihnen erwachsenden
-Vorteilen entspricht.
+1
+Die Beitragsleistung des Kantons kann davon abhängig gemacht werden,
+dass auch die Gemeinde oder andere Körperschaften des öffentlichen Rechts
+einen Beitrag leisten, welcher den ihnen erwachsenden Vorteilen entspricht.
 Art. 10
 3. Verfahren
-1 Beitragsgesuche sind vor Inangriffnahme der Arbeiten mit den erforderlichen Unterlagen und mit
+1
+Beitragsgesuche sind vor Inangriffnahme der Arbeiten mit den erforderlichen
+Unterlagen und mit Angaben über allfällige Beiträge Dritter der ASP schriftlich
+einzureichen. *
+2
 
-Angaben über allfällige Beiträge Dritter der ASV [Fassung vom 27. 1. 1999] schriftlich einzureichen.
-2 Die ASV [Fassung vom 27. 1. 1999] eröffnet den Gesuchstellerinnen und Gesuchstellern die von Bund
+Die ASP eröffnet den Gesuchstellerinnen und Gesuchstellern die von Bund
+und Kanton zugesicherten Beiträge schriftlich. *
+3
 
-und Kanton zugesicherten Beiträge schriftlich.
-3 Die Beitragsempfängerin oder der Beitragsempfänger hat binnen 30 Tagen nach Mitteilung der
+Die Beitragsempfängerin oder der Beitragsempfänger hat binnen 30 Tagen
+nach Mitteilung der Zusicherung schriftlich zu erklären, dass sie oder er die an
+die Beitragsleistung geknüpften Bedingungen und Auflagen anerkennt.
+4
 
-Zusicherung schriftlich zu erklären, dass sie oder er die an die Beitragsleistung geknüpften Bedingungen
-und Auflagen anerkennt.
-4 An die Kosten von Arbeiten und Werken, die ohne Bewilligung angefangen oder erstellt wurden, dürfen
-
-keine Beiträge gewährt werden.
+An die Kosten von Arbeiten und Werken, die ohne Bewilligung angefangen
+oder erstellt wurden, dürfen keine Beiträge gewährt werden.
 Art. 11
-Besondere Voraussetzungen für den landwirtschaftlichen Hochbau
+
+Besondere Voraussetzungen für den landwirtschaftlichen
+Hochbau
 1. Nebenerwerbsbetriebe
-In der voralpinen Hügelzone und im Berggebiet können Kantonsbeiträge auch zur Unterstützung von
-direktzahlungsberechtigten Nebenerwerbsbetrieben ausgerichtet werden.
+1
+In der voralpinen Hügelzone und im Berggebiet können Kantonsbeiträge auch
+zur Unterstützung von direktzahlungsberechtigten Nebenerwerbsbetrieben
+ausgerichtet werden.
 Art. 12
 2. Persönliche und betriebliche Anforderungen
-1 Die Gesuchstellerin oder der Gesuchsteller muss über eine landwirtschaftliche oder gleichwertige
+1
+Die Gesuchstellerin oder der Gesuchsteller muss über eine landwirtschaftliche oder gleichwertige Ausbildung verfügen, ein zukunftsgerichtetes Betriebskonzept vorlegen und sich in der Regel über eine erfolgreiche Betriebsführung
+ausweisen.
+2)
 
-Ausbildung verfügen, ein zukunftsgerichtetes Betriebskonzept vorlegen und sich in der Regel über eine
-erfolgreiche Betriebsführung ausweisen.
+BSG 752.32
 
-2 Die geplanten baulichen Massnahmen müssen mindestens den Grundsätzen der Integrierten Produktion
+910.113
 
-Rechnung tragen.
+6
+
+2
+
+Die geplanten baulichen Massnahmen müssen mindestens den Anforderungen des ökologischen Leistungsnachweises Rechnung tragen. *
 Art. 13
 3. Verfahren
-1 Beitragsgesuche sind bei der ASV [Fassung vom 27. 1. 1999] einzureichen.
-2 Die ASV [Fassung vom 27. 1. 1999] beurteilt die Gesuche in der Reihenfolge ihres Eintreffens.
-3 Sie gewährt die Beiträge bei Vorliegen der Voraussetzungen nach der Prioritätenordnung der
+1
+Beitragsgesuche sind bei der ASP einzureichen. *
+2
 
-Volkswirtschaftsdirektion im Rahmen der vorhandenen Budgetmittel.
+Die ASP beurteilt die Gesuche in der Reihenfolge ihres Eintreffens. *
+
+3
+
+Sie gewährt die Beiträge bei Vorliegen der Voraussetzungen nach der Prioritätenordnung der Volkswirtschaftsdirektion im Rahmen der vorhandenen Budgetmittel.
+4
+
+An die Kosten von Arbeiten und Werken, die ohne Bewilligung angefangen
+oder erstellt wurden, werden keine Beiträge gewährt. *
 Art. 14
 Widerruf und Änderung der Zusicherung; Schadenersatz
-1 Die ASV [Fassung vom 27. 1. 1999] widerruft die Beitragszusicherung, wenn ein unter Vorbehalt der
-
-Zustimmung des Grossen Rates zugesicherter Beitrag von diesem nicht genehmigt wird.
-2 Die ASV [Fassung vom 27. 1. 1999] kann die Beitragszusicherung widerrufen oder ändern, wenn
+1
+Die ASP widerruft die Beitragszusicherung, wenn ein unter Vorbehalt der Zustimmung des Grossen Rates zugesicherter Beitrag von diesem nicht genehmigt wird. *
+2
 
 a
 
-die für die Durchführung des Unternehmens festgelegten Fristen ohne hinreichenden Grund nicht
-eingehalten werden;
+Die ASP kann die Beitragszusicherung widerrufen oder ändern, wenn *
 
+die für die Durchführung des Unternehmens festgelegten Fristen ohne
+hinreichenden Grund nicht eingehalten werden;
 b
-
-das Unternehmen ganz oder teilweise eingestellt oder in seinen wesentlichen Grundlagen
-abgeändert wird;
-
+das Unternehmen ganz oder teilweise eingestellt oder in seinen wesentlichen Grundlagen abgeändert wird;
 c
-
-das Projekt sonstwie in einer Weise abgeändert wird, die eine Anpassung der
-Beitragszusicherung rechtfertigt;
-
+das Projekt sonstwie in einer Weise abgeändert wird, die eine Anpassung
+der Beitragszusicherung rechtfertigt;
 d
+die rechtlichen und tatsächlichen Verhältnisse sich vor der Schlusszahlung wesentlich verändert haben und eine Anpassung des Beitrags zumutbar ist.
+3
+Verzichtet die Beitragsempfängerin oder der Beitragsempfänger ganz oder
+teilweise auf die Ausführung des Projekts, so kann sie oder er zum Ersatz des
+Schadens verpflichtet werden, der dem Gemeinwesen aus dem Verzicht erwachsen ist.
 
-die rechtlichen und tatsächlichen Verhältnisse sich vor der Schlusszahlung wesentlich verändert
-haben und eine Anpassung des Beitrags zumutbar ist.
+7
 
-3 Verzichtet die Beitragsempfängerin oder der Beitragsempfänger ganz oder teilweise auf die Ausführung
+910.113
 
-des Projekts, so kann sie oder er zum Ersatz des Schadens verpflichtet werden, der dem Gemeinwesen
-aus dem Verzicht erwachsen ist.
 Art. 15
+
 Rückbehalt und Rückforderung von Beiträgen
 1. Voraussetzungen und Verfahren
-1 Zugesicherte Kantons- und Bundesbeiträge sind von der ASV [Fassung vom 27. 1. 1999] in der Regel
-
-ganz oder teilweise zurückzubehalten und ausgerichtete Beiträge zurückzufordern, wenn
+1
+Zugesicherte Kantons- und Bundesbeiträge sind von der ASP in der Regel
+ganz oder teilweise zurückzubehalten und ausgerichtete Beiträge zurückzufordern, wenn *
 a
 
 die zuständige Behörde die Zweckentfremdung oder Zerstückelung bewilligt;
-
 b
-
 sie aufgrund unwahrer oder täuschender Angaben ausgerichtet wurden;
-
 c
-
 schwerwiegende Mängel in der Ausführung festgestellt wurden;
-
 d
-
-die Beitragsvorschriften, die Bedingungen, Auflagen oder besonderen Weisungen nicht
-eingehalten wurden;
-
+die Beitragsvorschriften, die Bedingungen, Auflagen oder besonderen
+Weisungen nicht eingehalten wurden;
 e
-
-nachträgliche nicht bewilligte Änderungen, die den Voraussetzungen der Kantonsunterstützung
-zuwiderlaufen, vorgenommen wurden;
-
+nachträgliche nicht bewilligte Änderungen, die den Voraussetzungen der
+Kantonsunterstützung zuwiderlaufen, vorgenommen wurden;
 f
-
-die Werk- oder Grundeigentümerinnen und -eigentümer die Wirkung der unterstützten
-Verbesserung wesentlich beeinträchtigen;
-
+die Werk- oder Grundeigentümerinnen und -eigentümer die Wirkung der
+unterstützten Verbesserung wesentlich beeinträchtigen;
 g
-
 wesentliche Projektänderungen vorgenommen wurden;
-
 h
-
 die Beitragszusicherung geändert oder widerrufen wurde;
-
 i
-
 die Unterhalts- oder Bewirtschaftungspflicht nicht erfüllt wird;
-
 k
-
 Gründe vorliegen, die nach Bundesrecht zur Rückforderung der Bundesbeiträge berechtigen;
-
 l
-
 die Wiederaufbaupflicht verletzt wird.
+2
+Die oder der Rückerstattungspflichtige haftet für den durch die Widerhandlung
+entstandenen weiteren Schaden.
+3
 
-2 Die oder der Rückerstattungspflichtige haftet für den durch die Widerhandlung entstandenen weiteren
+Zur Festlegung der Rückerstattung von Beiträgen kann der Perimeter in Zonen mit abgestuften Ansätzen unterteilt werden.
+4
 
-Schaden.
-3 Zur Festlegung der Rückerstattung von Beiträgen kann der Perimeter in Zonen mit abgestuften
-
-Ansätzen unterteilt werden.
-
-4 Die ASV [Fassung vom 27. 1. 1999] teilt die einschlägigen Verfügungen den das Projekt unterstützenden
-
-Gemeinden mit.
+Die ASP teilt die einschlägigen Verfügungen den das Projekt unterstützenden
+Gemeinden mit. *
 Art. 16
 2. Anmerkung im Grundbuch
-1 Die Rückerstattungspflicht und wichtige, an die Beitragsgewährung geknüpfte Bedingungen und
+1
+Die Rückerstattungspflicht und wichtige, an die Beitragsgewährung geknüpfte
+Bedingungen und Auflagen sind im Grundbuch anzumerken.
+2
 
-Auflagen sind im Grundbuch anzumerken.
-2 Nach Auflösung der Genossenschaft, nach dem Ausscheiden von einzelnen Beteiligten und nach der
+Nach Auflösung der Genossenschaft, nach dem Ausscheiden von einzelnen
+Beteiligten und nach der Rückerstattung von Beiträgen bleiben jene Anmerkungen bestehen, die der Sicherung nicht erloschener Verpflichtungen dienen.
 
-Rückerstattung von Beiträgen bleiben jene Anmerkungen bestehen, die der Sicherung nicht erloschener
-Verpflichtungen dienen.
+910.113
+
+8
+
 Art. 17
 3. Garantieerklärung
-Ist eine Gemeinde Bauherrin, so kann diese anstelle der Grundbuchanmerkung eine
-Garantieverpflichtung für die Rückerstattungen im Sinne der eidgenössischen
-Bodenverbesserungsverordnung eingehen.
+1
+Ist eine Gemeinde Bauherrin, so kann diese anstelle der Grundbuchanmerkung eine Garantieverpflichtung für die Rückerstattungen im Sinne der eidgenössischen Verordnung vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV 1)) eingehen. *
 Art. 18
 4. Verjährung
-1 Die Rückerstattungsforderung des Kantons verjährt nach den Vorschriften des Bundesrechtes.
-2 Die Frist beginnt zu laufen, sobald die ASV [Fassung vom 27. 1. 1999] vom Entstehen des
+1
+Die Rückerstattungsforderung des Kantons verjährt nach den Vorschriften
+des Bundesrechtes.
+2
 
-Rückerstattungsanspruchs Kenntnis erhalten hat.
-3. Investitionskredite und Betriebshilfe
+Die Frist beginnt zu laufen, sobald die ASP vom Entstehen des Rückerstattungsanspruchs Kenntnis erhalten hat. *
+
+3 Investitionskredite und Betriebshilfe
 Art. 19
 Vollzugsorgane
-1 Als kantonale Vollzugsbehörde für Investitionskredite und Betriebshilfe nach dem Bundesgesetz vom
+1
+Als kantonale Vollzugsbehörde für Investitionskredite und Betriebshilfe nach
+dem Bundesgesetz vom 29. April 1998 über die Landwirtschaft 2) (Landwirtschaftsgesetz, LwG) wird die Bernische Stiftung für Agrarkredite (BAK) bezeichnet. *
+2
 
-29. April 1998 über die Landwirtschaft [SR 910.1] (Landwirtschaftsgesetz, LwG) wird die Bernische Stiftung
-für Agrarkredite (BAK) bezeichnet. [Fassung vom 27. 1. 1999]
-2 Sie richtet die vorgeschriebenen Meldungen und Gesuche direkt an die zuständigen Bundesstellen.
+Sie richtet die vorgeschriebenen Meldungen und Gesuche direkt an die zuständigen Bundesstellen.
+3
 
+Das Amt für Landwirtschaft und Natur (LANAT) schliesst mit der BAK einen
+Leistungsvertrag über die Aufgabenerfüllung nach den Absätzen 1 und 2 sowie
+deren vollständige Abgeltung im Sinne von Artikel 39 Absatz 1 KLwG ab. *
+4
+
+Der Leistungsvertrag nach Absatz 3 regelt neben der Abgeltung und der Berichterstattung insbesondere die Schnittstellen zum strukturverbesserungsrechtlichen Vollzug durch die ASP und die Haftung der BAK. *
 Art. 20
-Beiträge, Rechnung und Budgetierung [Fassung vom 27. 1. 1999]
-1 Für die Betriebshilfe nach dem LwG [SR 910.1] können Kantonsbeiträge gewährt werden, sofern und
+Beiträge, Rechnung und Budgetierung *
+1
+Für die Betriebshilfe nach dem LwG 3) können Kantonsbeiträge gewährt werden, sofern und soweit diese eine Voraussetzung der Bundesleistungen darstellen. *
+2
 
-soweit diese eine Voraussetzung der Bundesleistungen darstellen. [Fassung vom 27. 1. 1999]
-2 Die BAK führt entsprechend den bundesrechtlichen Vorschriften über die von ihr verwalteten Mittel des
+Die BAK führt entsprechend den bundesrechtlichen Vorschriften über die von
+ihr verwalteten Mittel des Bundes und des Kantons gesondert Rechnung.
+1)
+2)
+3)
 
-Bundes und des Kantons gesondert Rechnung.
-3 Sie meldet dem Amt für Landwirtschaft und Natur (LANAT) [Fassung vom 22. 10. 2003] rechtzeitig die für
+SR 913.1
+SR 910.1
+SR 910.1
 
-die Budgetierung erforderlichen Angaben über die kantonalen Anteile an den Aufwendungen für die
-Betriebshilfe und an den Verlusten. [Fassung vom 27. 1. 1999]
-Art. 21
-Expertenkommission
-Für die Begutachtung von Gesuchen um Gewährung von Investitionskrediten für milchwirtschaftliche
-Gemeinschaftseinrichtungen hat die BAK die vom LANAT [Fassung vom 22. 10. 2003] bezeichnete
-milchwirtschaftliche Expertenkommission beizuziehen.
+9
+
+910.113
+
+3
+
+Sie meldet dem LANAT rechtzeitig die für die Budgetierung erforderlichen Angaben über die kantonalen Anteile an den Aufwendungen für die Betriebshilfe
+und an den Verlusten. *
+Art. 21 *
+
+…
+
 Art. 22
 Mitwirkung anderer Stellen
-1 Die kantonalen Verwaltungsstellen sowie die Gemeinden und die Betriebsberatungsstellen erteilen der
+1
+Die kantonalen Verwaltungsstellen sowie die Gemeinden und die Betriebsberatungsstellen erteilen der ASP die zur Beurteilung der Gesuche erforderlichen
+Auskünfte kostenlos; von den Gesuchstellerinnen und Gesuchstellern einzureichende Betriebsberatungsgutachten gehen zu deren Lasten. *
+2
 
-ASV [Fassung vom 27. 1. 1999] die zur Beurteilung der Gesuche erforderlichen Auskünfte kostenlos; von
-den Gesuchstellerinnen und Gesuchstellern einzureichende Betriebsberatungsgutachten gehen zu deren
-Lasten.
-
-2 Für die Bestellung und Änderung von Grundpfandrechten zur Sicherung der Investitionshilfen dürfen
-
-keine Abgaben erhoben werden.
+Für die Bestellung und Änderung von Grundpfandrechten zur Sicherung der
+Investitionshilfen dürfen keine Abgaben erhoben werden.
 Art. 23
 Ertragswert
-Der nach der Bundesgesetzgebung massgebende Ertragswert entspricht dem für die kantonale
-Steuerveranlagung massgebenden amtlichen Wert.
-4. Datenzugriff und Rechtspflege
+1
+Der nach der Bundesgesetzgebung massgebende Ertragswert entspricht dem
+für die kantonale Steuerveranlagung massgebenden amtlichen Wert.
+
+4 Datenzugriff und Rechtspflege
 Art. 24
 Datenzugriff
-1 Die ASV [Fassung vom 27. 1. 1999] ist für die Beurteilung der Beitragsgesuche berechtigt, mit einem
-
-Abrufverfahren auf folgende Datenbanken der Kantonalen Steuerverwaltung zu greifen:
+1
+Die ASP ist für die Beurteilung der Beitragsgesuche berechtigt, mit einem Abrufverfahren auf folgende Datenbanken der Kantonalen Steuerverwaltung zu
+greifen: *
 a
-
-die Flächendaten der amtlichen Bewertung,
-
 b
-
-die amtlichen Grundstückwerte sowie
-
 c
 
-das steuerbare Einkommen und das steuerbare Vermögen der einzelnen Gesuchstellerinnen und
-Gesuchsteller.
+die Flächendaten der amtlichen Bewertung,
+die amtlichen Grundstückwerte sowie
+das steuerbare Einkommen und das steuerbare Vermögen der einzelnen
+Gesuchstellerinnen und Gesuchsteller.
+2
+Die ASP ist berechtigt, im Umfang der sich aus der Gesuchsbearbeitung ergebenden Erfordernisse mit einem Abrufverfahren auf die Datenbanken des LANAT zu greifen. *
+3
 
-2 Die ASV [Fassung vom 27. 1. 1999] ist berechtigt, im Umfang der sich aus der Gesuchsbearbeitung
-
-ergebenden Erfordernisse mit einem Abrufverfahren auf die Datenbanken des LANAT [Fassung vom 22.
-10. 2003] zu greifen.
-3 Die Steuerverwaltung und das LANAT [Fassung vom 22. 10. 2003] beschränken den Zugriff im
-
-Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten zur Verfügung
-stehen, die sie zu ihrer Aufgabenerfüllung benötigen.
+Die Steuerverwaltung und das LANAT beschränken den Zugriff im Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten
+zur Verfügung stehen, die sie zu ihrer Aufgabenerfüllung benötigen. *
 Art. 25
 Rechtspflege
-1 Verfügungen der ASV [Fassung vom 27. 1. 1999] und der BAK können innert 30 Tagen seit Eröffnung mit
+1
+Verfügungen der ASP und der BAK können innert 30 Tagen seit Eröffnung mit
+Beschwerde an die Volkswirtschaftsdirektion angefochten werden. *
 
-Beschwerde an die Volkswirtschaftsdirektion angefochten werden.
-2 Im übrigen richtet sich das Beschwerdeverfahren nach dem Gesetz vom 23. Mai 1989 über die
+910.113
 
-Verwaltungsrechtspflege [BSG 155.21]; Artikel 48 KLwG [BSG 910.1] bleibt vorbehalten.
-5. Übergangs- und Schlussbestimmungen
+10
+
+2
+
+Im übrigen richtet sich das Beschwerdeverfahren nach dem Gesetz vom 23.
+Mai 1989 über die Verwaltungsrechtspflege 1); Artikel 48 KLwG 2) bleibt vorbehalten.
+
+5 Übergangs- und Schlussbestimmungen
 Art. 26
 Persönliche Anforderungen
-Während einer Übergangsfrist bis Ende 2002 werden Gesuchstellerinnen und Gesuchsteller ohne
-landwirtschaftliche oder gleichwertige Ausbildung berücksichtigt, wenn sie sich über eine erfolgreiche
-Betriebsführung ausweisen können.
+1
+Während einer Übergangsfrist bis Ende 2002 werden Gesuchstellerinnen und
+Gesuchsteller ohne landwirtschaftliche oder gleichwertige Ausbildung berücksichtigt, wenn sie sich über eine erfolgreiche Betriebsführung ausweisen können.
 Art. 27
 Aufhebung eines Erlasses
-Die Verordnung vom 10. März 1964 über Investitionskredite und Betriebshilfe in der Landwirtschaft wird
-aufgehoben.
+1
+Die Verordnung vom 10. März 1964 über Investitionskredite und Betriebshilfe
+in der Landwirtschaft wird aufgehoben.
 Art. 28
 Inkrafttreten
+1
 Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
+
 Bern, 5. November 1997
+
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. November 1997
-Anhang
 
-5.11.1997 V
-BAG 97–113, in Kraft am 1. 1. 1998
-Änderungen
-27.1.1999 V
-BAG 99–19, in Kraft am 1. 1. 1999
-22.10.2003 V
-BAG 03–97, in Kraft am 1. 1. 2004
-24.10.2007 EV
-zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
-Bereich Strukturverbesserungen, BAG 07–128 (Art. 2), in Kraft am 1. 1. 2008
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. November 1997.
+
+1)
+2)
+
+BSG 155.21
+BSG 910.1
+
+11
+
+910.113
+
+Änderungstabelle - nach Beschluss
+Beschluss
+05.11.1997
+27.01.1999
+27.01.1999
+27.01.1999
+27.01.1999
+22.10.2003
+22.10.2003
+24.10.2007
+
+Inkrafttreten
+01.01.1998
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2004
+01.01.2004
+01.01.2008
+
+24.10.2007
+24.10.2007
+24.10.2007
+24.10.2007
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+30.04.2014
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+30.04.2014
+
+01.01.2014
+
+30.04.2014
+
+01.01.2014
+
+30.04.2014
+
+01.01.2014
+
+Element
+Erlass
+Art. 19 Abs. 1
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 3
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 2 Abs. 1, Tabelle, "17."
+Art. 2 Abs. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 3
+Art. 6 Abs. 2
+Art. 5 Abs. 1
+Art. 7 Abs. 1, i
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 1
+Art. 15 Abs. 4
+Art. 18 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 20 Abs. 3
+Art. 21
+Art. 22 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 25 Abs. 1
+Art. 2 Abs. 1, Tabelle, "5." / "Berggebiet"
+Art. 2 Abs. 1, Tabelle, "6." / "Berggebiet"
+Art. 2 Abs. 1, Tabelle, "10."
+Art. 2 Abs. 1, Tabelle, "11."
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+97-113
+99-19
+99-19
+99-19
+99-19
+03-97
+03-97
+07-128
+
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+07-128
+07-128
+07-128
+07-128
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+14-47
+
+geändert
+
+14-47
+
+umbenannt
+
+14-47
+
+aufgehoben
+
+14-47
+
+910.113
+
+12
+
+Beschluss
+30.04.2014
+
+Inkrafttreten
+01.01.2014
+
+30.04.2014
+30.04.2014
+30.04.2014
+30.04.2014
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Art. 2 Abs. 1, Tabelle, "16." /
+"Höchstansätze
+ausserhalb des
+Berggebiets
+(erschwert)"
+Art. 2 Abs. 2
+Art. 12 Abs. 2
+Art. 13 Abs. 4
+Art. 17 Abs. 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+14-47
+
+geändert
+geändert
+geändert
+geändert
+
+14-47
+14-47
+14-47
+14-47
+
+13
+
+910.113
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2 Abs. 1, Tabelle, "5." / "Berggebiet"
+Art. 2 Abs. 1, Tabelle, "6." / "Berggebiet"
+Art. 2 Abs. 1, Tabelle, "10."
+Art. 2 Abs. 1, Tabelle, "11."
+Art. 2 Abs. 1, Tabelle, "16." /
+"Höchstansätze
+ausserhalb des
+Berggebiets
+(erschwert)"
+Art. 2 Abs. 1, Tabelle, "17."
+Art. 2 Abs. 2
+Art. 2 Abs. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 1, i
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 1
+Art. 15 Abs. 4
+Art. 17 Abs. 1
+Art. 18 Abs. 2
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 20
+
+Beschluss
+05.11.1997
+30.04.2014
+
+Inkrafttreten
+01.01.1998
+01.01.2014
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+97-113
+14-47
+
+30.04.2014
+
+01.01.2014
+
+geändert
+
+14-47
+
+30.04.2014
+
+01.01.2014
+
+umbenannt
+
+14-47
+
+30.04.2014
+
+01.01.2014
+
+aufgehoben
+
+14-47
+
+30.04.2014
+
+01.01.2014
+
+geändert
+
+14-47
+
+24.10.2007
+
+01.01.2008
+
+eingefügt
+
+07-128
+
+30.04.2014
+24.10.2007
+24.10.2007
+24.10.2007
+18.09.2013
+24.10.2007
+18.09.2013
+18.09.2013
+18.09.2013
+30.04.2014
+18.09.2013
+18.09.2013
+30.04.2014
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+30.04.2014
+18.09.2013
+27.01.1999
+18.09.2013
+18.09.2013
+27.01.1999
+
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.1999
+01.01.2014
+01.01.2014
+01.01.1999
+
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+14-47
+07-128
+07-128
+07-128
+13-73
+07-128
+13-73
+13-73
+13-73
+14-47
+13-73
+13-73
+14-47
+13-73
+13-73
+13-73
+13-73
+14-47
+13-73
+99-19
+13-73
+13-73
+99-19
+
+910.113
+Element
+Art. 20 Abs. 1
+Art. 20 Abs. 3
+Art. 20 Abs. 3
+Art. 21
+Art. 22 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25 Abs. 1
+
+14
+Beschluss
+27.01.1999
+27.01.1999
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+22.10.2003
+18.09.2013
+22.10.2003
+18.09.2013
+
+Inkrafttreten
+01.01.1999
+01.01.1999
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2004
+01.01.2014
+01.01.2004
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+99-19
+99-19
+13-73
+13-73
+13-73
+13-73
+03-97
+13-73
+03-97
+13-73
