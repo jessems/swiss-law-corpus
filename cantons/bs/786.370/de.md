@@ -3,17 +3,17 @@ jurisdiction: "BS"
 number: "786.370"
 title: "Vertrag zwischen dem Kanton Basel-Stadt, vertreten durch das Baudepartement, und dem Landkreis Lörrach, vertreten durch den Landrat, betreffend die Verbrennung von Siedlungsabfällen in der Kehrichtverbrennunganlage (KVA) Basel"
 lang: "de"
-version: "2003-02-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.370/versions/3530/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.370/versions/3535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4568"
 format: "lexwork"
 ---
 
 786.370
 
-Vertrag zwischen dem Kanton Basel-Stadt, vertreten durch das Baudepartement, und dem Landkreis Lörrach, vertreten durch den Landrat, betreffend die Verbrennung von Siedlungsabfällen in der Kehrichtverbrennunganlage (KVA) Basel[^1]
+Vertrag zwischen dem Kanton Basel-Stadt, vertreten durch das Baudepartement[^1], und dem Landkreis Lörrach, vertreten durch den Landrat, betreffend die Verbrennung von Siedlungsabfällen in der Kehrichtverbrennunganlage (KVA) Basel[^2]
 
-Vom 28. Februar 2003 (Stand 28. Februar 2003)
+Vom 28. Februar 2003 (Stand 1. Januar 2014)
 
 Der Landkreis Lörrach ist daran interessiert, den zur Verbrennung geeigneten Siedlungsabfall aus seinem Entsorgungsgebiet in der KVA Basel verbrennen zu lassen. Der Kanton Basel-Stadt ist bereit, die Kapazität für die angemeldeten Mengen zu reservieren. Damit wird eine regionale grenzüberschreitende Zusammenarbeit realisiert.
 
@@ -23,7 +23,7 @@ Um Über- und Unterkapazitäten der Anlage weitgehend zu vermeiden, vereinbaren 
 
 ###### Art. 1.1
 
-<sup>1</sup> Der Kanton Basel-Stadt verpflichtet sich unter Vorbehalt der Neuverhandlung gemäss Art. 2.5, vom Landkreis Lörrach während mindestens 25 Jahren jährlich 45'000 Tonnen Siedlungsabfälle zur Verbrennung in der KVA Basel anzunehmen.
+<sup>1</sup> Der Kanton Basel-Stadt verpflichtet sich unter Vorbehalt der Neuverhandlung gemäss Art. 2.5, vom Landkreis Lörrach jährlich 40'500 Tonnen Siedlungsabfälle zur Verbrennung in der KVA Basel anzunehmen. \*
 
 ###### Art. 1.2
 
@@ -31,7 +31,7 @@ Um Über- und Unterkapazitäten der Anlage weitgehend zu vermeiden, vereinbaren 
 
 ###### Art. 1.3
 
-<sup>1</sup> Die vereinbarte Anlieferungsmenge von 45'000 Tonnen bezieht sich auf einen mittleren Heizwert von 11 MJ/kg, wobei das Mengengerüst innerhalb eines Toleranzbereiches von 10 bis 12 MJ/kg unverändert bleibt.
+<sup>1</sup> Die vereinbarte Anlieferungsmenge von 40'500 Tonnen bezieht sich auf einen mittleren Heizwert von 11 MJ/kg wobei das Mengengerüst innerhalb eines Toleranzbereichs von 10 bis 12 MJ/kg unverändert bleibt. \*
 
 ###### Art. 1.4
 
@@ -49,7 +49,7 @@ Um Über- und Unterkapazitäten der Anlage weitgehend zu vermeiden, vereinbaren 
 
 ###### Art. 2.2
 
-<sup>1</sup> Der Landkreis Lörrach muss die Garantieleistung nach Art. 2.1 nur erbringen, wenn er die jährliche Anlieferungsmenge um mehr als 10 Prozent unterschreitet. Die massgebende Bemessungsgrenze beträgt 40'500 t (Mindestkontingent). Für die Bemessung der Garantieleistung nach Ziffer 2.1 werden die Fixkosten nach Beilage 1[^2] berücksichtigt.
+<sup>1</sup> Der Landkreis Lörrach muss die Garantieleistung nach Art. 2.1 nur erbringen, wenn er die jährliche Anlieferungsmenge um mehr als 10 Prozent unterschreitet. Die massgebende Bemessungsgrenze beträgt 36'450 t (Mindestkontingent). Für die Bemessung der Garantieleistung nach Ziffer 2.1 werden die Fixkosten nach Beilage 1[^3] berücksichtigt. \*
 
 ###### Art. 2.3
 
@@ -85,7 +85,7 @@ Die Strassentransporte erfolgen in erster Linie über die Autobahn bzw. die Zoll
 
 ###### Art. 3.4
 
-<sup>1</sup> Allfällige Ausnahmen oder Einschränkungen von Art. 3.1 und 3.2, die sich aufgrund technischer Gegebenheiten als nötig erweisen sollten, wird das Baudepartement[^3] dem Landkreis Lörrach jeweils möglichst frühzeitig bekanntgeben.
+<sup>1</sup> Allfällige Ausnahmen oder Einschränkungen von Art. 3.1 und 3.2, die sich aufgrund technischer Gegebenheiten als nötig erweisen sollten, wird das Baudepartement[^4] dem Landkreis Lörrach jeweils möglichst frühzeitig bekanntgeben.
 
 ###### Art. 3.5
 
@@ -95,7 +95,7 @@ Die Strassentransporte erfolgen in erster Linie über die Autobahn bzw. die Zoll
 
 ###### Art. 4.1
 
-<sup>1</sup> Der Landkreis Lörrach verpflichtet sich, den seiner Anlieferungsmenge entsprechenden Anteil der Schlacke zur Deponierung anzunehmen. Bei der Anlieferungsmenge von 45'000 Tonnen Abfall pro Jahr und einer angenommenen Gewichtsreduktion von etwa 80 Prozent durch die Verbrennung, beträgt die Schlackenmenge 9'000 Tonnen pro Jahr bzw. 225'000 Tonnen während der gesamten Vertragsdauer von 25 Jahren.
+<sup>1</sup> Der Landkreis Lörrach verpflichtet sich, den seiner Anlieferungsmenge entsprechenden Anteil der Schlacke zur Deponierung anzunehmen. Bei der Anlieferungsmenge von 40'500 Tonnen Abfall pro Jahr und einer angenommenen Gewichtsreduktion von etwa 80 Prozent durch die Verbrennung, beträgt die Schlackenmenge 8'100 Tonnen pro Jahr bzw. 211'500 Tonnen während der gesamten Vertragsdauer von 25 Jahren. \*
 
 ###### Art. 4.2
 
@@ -137,7 +137,7 @@ Die Strassentransporte erfolgen in erster Linie über die Autobahn bzw. die Zoll
 
 ###### Art. 7.1
 
-<sup>1</sup> Dieser Vertrag wird mit der Genehmigung durch den Regierungsrat des Kantons Basel-Stadt und den Kreistag des Landkreises Lörrach verbindlich.[^4]
+<sup>1</sup> Dieser Vertrag wird mit der Genehmigung durch den Regierungsrat des Kantons Basel-Stadt und den Kreistag des Landkreises Lörrach verbindlich.[^5]
 
 ###### Art. 7.2
 
@@ -167,6 +167,22 @@ Alois Rübsamen
 
 Vom Kreistag des Landkreises Lörrach genehmigt am 18. Dezember 2002.
 
+Basel, den 5. Mai 2014
+
+Für den Kanton Basel-Stadt:
+
+Der Vorsteher des Departements für Wirtschaft, Soziales und Umwelt
+
+Christoph Brutschin
+
+Lörrach, den 5. Mai 2014
+
+Für den Landkreis Lörrach:
+
+Die Landrätin
+
+Marion Dammann
+
 KB 22.03.2003
 
 # Änderungstabelle - Nach Beschluss
@@ -174,14 +190,23 @@ KB 22.03.2003
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 28.02.2003 | 28.02.2003 | Erlass | Erstfassung | KB 22.03.2003 |
+| 05.05.2014 | 01.01.2014 | Art. 1.1 Abs. 1 | geändert | KB 24.05.2014 |
+| 05.05.2014 | 01.01.2014 | Art. 1.3 Abs. 1 | geändert | KB 24.05.2014 |
+| 05.05.2014 | 01.01.2014 | Art. 2.2 Abs. 1 | geändert | KB 24.05.2014 |
+| 05.05.2014 | 01.01.2014 | Art. 4.1 Abs. 1 | geändert | KB 24.05.2014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.02.2003 | 28.02.2003 | Erstfassung | KB 22.03.2003 |
+| Art. 1.1 Abs. 1 | 05.05.2014 | 01.01.2014 | geändert | KB 24.05.2014 |
+| Art. 1.3 Abs. 1 | 05.05.2014 | 01.01.2014 | geändert | KB 24.05.2014 |
+| Art. 2.2 Abs. 1 | 05.05.2014 | 01.01.2014 | geändert | KB 24.05.2014 |
+| Art. 4.1 Abs. 1 | 05.05.2014 | 01.01.2014 | geändert | KB 24.05.2014 |
 
-[^1]: Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 7. 1. 2003.
-[^2]: Art. 2.2: Diese Beilage wird hier nicht abgedruckt. Sie kann beim Amt für Umwelt und Energie eingesehen werden.
-[^3]: Art. 3.4: Heute Bau- und Verkehrsdepartement.
-[^4]: Wirksam seit 28. 2. 2003.
+[^1]: Heute: Departement für Wirtschaft, Soziales und Umwelt.
+[^2]: Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 7. 1. 2003.
+[^3]: Art. 2.2: Diese Beilage wird hier nicht abgedruckt. Sie kann beim Amt für Umwelt und Energie eingesehen werden.
+[^4]: Art. 3.4: Heute Bau- und Verkehrsdepartement.
+[^5]: Wirksam seit 28. 2. 2003.
