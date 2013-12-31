@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36804/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/36806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "pdf"
 ---
 
 VI C/1/1
 Steuergesetz
-Vom 7. Mai 2000 (Stand 1. Januar 2013)
+Vom 7. Mai 2000 (Stand 1. Januar 2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -993,7 +993,7 @@ Sinne von Artikel 33 dieses Gesetzes zusammenleben, ist für die Ermittlung
 des satzbestimmenden Einkommens das steuerbare Gesamteinkommen
 durch den Divisor 1,6 zu teilen. *
 3
-Bei Dividenden, Gewinnanteilen, Liquidationsüberschüssen und geldwerten Vorteilen aus Beteiligungen aller Art wird die Steuer mit 20 Prozent des
+Bei Dividenden, Gewinnanteilen, Liquidationsüberschüssen und geldwerten Vorteilen aus Beteiligungen aller Art wird die Steuer mit 35 Prozent des
 Satzes des steuerbaren Gesamteinkommens berechnet, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer
 Kapitalgesellschaft oder Genossenschaft ausmachen. *
 Art. 35 *
@@ -1711,7 +1711,7 @@ Kapitalgesellschaften und Genossenschaften
 
 1
 
-Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 9,0 Prozent des steuerbaren Gewinnes.
+Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 8 Prozent des steuerbaren Gewinnes. *
 Art. 71
 1
 
@@ -1910,13 +1910,7 @@ einschliesslich der Anlagefonds, unter 50 000 Franken wird nicht besteuert.
 37
 
 VI C/1/1
-Art. 81a *
-1
-
-*
-
-Die Gewinnsteuer wird an die Kapitalsteuer (Art. 81 Abs. 1) angerechnet.
-
+Art. 81a * …… *
 1.3.4. Zeitliche Bemessung
 Art. 82
 
@@ -6602,6 +6596,16 @@ SBE 2013 17
 
 05.05.2013
 
+01.01.2014
+
+Art. 34 Abs. 3
+
+geändert
+
+SBE 2013 17
+
+05.05.2013
+
 01.01.2013
 
 Art. 38a
@@ -6647,6 +6651,26 @@ SBE 2013 17
 Art. 61 Abs. 1
 
 geändert
+
+SBE 2013 17
+
+05.05.2013
+
+01.01.2014
+
+Art. 70 Abs. 1
+
+geändert
+
+SBE 2013 17
+
+05.05.2013
+
+01.01.2014
+
+Art. 81a
+
+aufgehoben
 
 SBE 2013 17
 
@@ -6730,6 +6754,19 @@ geändert
 
 SBE 2013 17
 
+91
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 05.05.2013
 
 01.01.2013
@@ -6759,19 +6796,6 @@ Art. 115 Abs. 2
 geändert
 
 SBE 2013 17
-
-91
-
-VI C/1/1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
 
 05.05.2013
 
@@ -7311,6 +7335,16 @@ geändert
 
 SBE XII/2 99
 
+Art. 34 Abs. 3
+
+05.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 17
+
 Art. 35
 
 06.05.2007
@@ -7551,6 +7585,16 @@ totalrevidiert
 
 SBE X/7 479
 
+Art. 70 Abs. 1
+
+05.05.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 17
+
 Art. 71 Abs. 1
 
 03.05.2009
@@ -7591,6 +7635,19 @@ geändert
 
 SBE XII/2 99
 
+94
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 78 Abs. 1
 
 03.05.2009
@@ -7611,19 +7668,6 @@ geändert
 
 SBE IX/2 84
 
-94
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 81a
 
 03.05.2009
@@ -7633,6 +7677,16 @@ Art. 81a
 eingefügt
 
 SBE XI/2 165
+
+Art. 81a
+
+05.05.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2013 17
 
 Art. 81a
 
@@ -8004,6 +8058,19 @@ geändert
 
 SBE XII/4 282
 
+95
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 186 Abs. 3
 
 01.05.2011
@@ -8033,19 +8100,6 @@ Art. 187 Abs. 3
 geändert
 
 SBE VIII/4 212
-
-95
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 192 Abs. 1
 
@@ -8427,6 +8481,19 @@ geändert
 
 SBE X/5 334
 
+96
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 241 Abs. 1
 
 21.11.2007
@@ -8456,19 +8523,6 @@ Art. 242
 aufgehoben
 
 SBE XI/5 337
-
-96
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 242 Abs. 1
 
@@ -8850,6 +8904,19 @@ totalrevidiert
 
 SBE XI/5 337
 
+97
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 251 Abs. 1
 
 05.05.2002
@@ -8879,19 +8946,6 @@ Art. 251 Abs. 2
 eingefügt
 
 SBE VIII/4 212
-
-97
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 252 Abs. 1
 
