@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131217-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 17. Dezember 2013)
+vom 16. Mai 2007 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -82,18 +82,17 @@ Ein- und Durchfuhrbedingungen
 1 Die Erlasse der Europäischen Union (EU) über die Ein- und Durchfuhrbedingun-
 
 gen sind in Anhang 1 aufgeführt.
-2 Bestehen keine Regelungen der EU, so legt das Bundesamt für Veterinärwesen die
+2 Bestehen keine Regelungen der EU, so legt das Bundesamt für Lebensmittel-
 
-Ein- und Durchfuhrbedingungen fest. Bei Lebensmitteln tierischer Herkunft legt das
-Bundesamt für Veterinärwesen die Ein- und Durchfuhrbedingungen im Einvernehmen mit dem Bundesamt für Gesundheit fest.
+sicherheit und Veterinärwesen die Ein- und Durchfuhrbedingungen fest.9
 Art. 4
 
 Zusätzliche Bescheinigungen
 
 1 Für
 
-die Einfuhr der folgenden Tierarten aus EU-Mitgliedstaaten ist nach Anhang 11 Anlage 2 des Abkommens vom 21. Juni 19999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit
-landwirtschaftlichen Erzeugnissen (Abkommen) eine Zusatzbescheinigung erforderlich:10
+die Einfuhr der folgenden Tierarten aus EU-Mitgliedstaaten ist nach Anhang 11 Anlage 2 des Abkommens vom 21. Juni 199910 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit
+landwirtschaftlichen Erzeugnissen (Abkommen) eine Zusatzbescheinigung erforderlich:11
 a.
 
 Tiere der Rindergattung: Bescheinigung, dass die Tiere frei von IBR/IPV
@@ -115,29 +114,33 @@ Ziff. 8 des Abkommens).
 Tierarzt im Traces-Zeugnis vermerkt werden.
 3 Werden die Tiere aus Drittstaaten eingeführt, so ist von der amtlichen Tierärztin
 
-oder dem amtlichen Tierarzt eine Zusatzbescheinigung auszustellen, die eine seuchenpolizeiliche Bestätigung nach Absatz 1 enthält. Der Text der Zusatzbescheinigung wird im Internet11 veröffentlicht.
-Art. 512
+oder dem amtlichen Tierarzt eine Zusatzbescheinigung auszustellen, die eine seuchenpolizeiliche Bestätigung nach Absatz 1 enthält. Der Text der Zusatzbescheinigung wird im Internet12 veröffentlicht.13
+Art. 514
 
 Kontrolle durch den grenztierärztlichen Dienst
 
 Die grenztierärztliche Kontrollpflicht für Sendungen aus Drittländern, die im Luftverkehr eingeführt werden, richtet sich nach der Entscheidung 2007/275/EG der
-Kommission vom 17. April 200713 mit Verzeichnissen von Tieren und Erzeugnis-
-
-8
+Kommission vom 17. April 200715 mit Verzeichnissen von Tieren und Erzeugnis8
 9
 10
 11
 12
 13
+14
+15
 
 2
 
 Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2012, in Kraft seit 1. März 2012
 (AS 2012 807).
+Fassung gemäss Ziff. I 2 der V des EDI vom 11. Nov. 2013 (Reorganisation im Bereich
+Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 4139).
 SR 0.916.026.81
 Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2012, in Kraft seit 1. März 2012
 (AS 2012 807).
-www.bvet.admin.ch/ein_ausfuhr/?lang=de
+www.blv.admin.ch > Themen > Internationales > Einfuhr
+Fassung gemäss Ziff. I 2 der V des EDI vom 11. Nov. 2013 (Reorganisation im Bereich
+Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 4139).
 Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2012, in Kraft seit 1. März 2012
 (AS 2012 807).
 ABl. L 116 vom 4.5.2007, S. 9; zuletzt geändert durch Durchführungsbeschluss 2012/31/EU, ABl. L 21 vom 24.1.2012, S. 1.
@@ -147,14 +150,14 @@ EDAV-Kontrollverordnung
 916.443.106
 
 sen, die gemäss den Richtlinien 91/496/EWG und 97/78/EG des Rates an Grenzkontrollstellen zu kontrollieren sind.
-Art. 5a14
+Art. 5a16
 
 Ein- und Durchfuhren mit besonderen Auflagen
 
 Tierprodukte nach Artikel 8 Absatz 1 Buchstabe a EDTpV, für die bei der Einfuhr
 besondere Auflagen nach Artikel 8 Absatz 2–4 EDTpV gelten, sind in Anhang 3
 aufgeführt.
-Art. 5b15
+Art. 5b17
 
 Einfuhr im Reiseverkehr
 
@@ -169,18 +172,18 @@ Art. 6
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…16
-Art. 717
+…18
+Art. 719
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft
 
-14
-15
 16
 17
+18
+19
 
 Eingefügt gemäss Ziff. I der V des EDI vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4443).
@@ -196,7 +199,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 31. Okt. 2008, mit Wirkung seit
 
 Landwirtschaftliche Produktion
 
-Anhang 118
+Anhang 120
 (Art. 3 Abs. 1)
 
 Erlasse der EU betreffend Ein- und Durchfuhrbedingungen
@@ -245,7 +248,7 @@ Drittländern sowie zur Aufhebung der Entscheidung
 zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
 ABl. L 220 vom 17.8.2013, S. 46.
 
-18
+20
 
 4
 
@@ -1328,9 +1331,9 @@ S. 44.
 
 Landwirtschaftliche Produktion
 
-Anhang 219
+Anhang 221
 
-19
+21
 
 20
 
@@ -1341,7 +1344,7 @@ Aufgehoben durch Ziff. II der V des EDI vom 31. Okt. 2008, mit Wirkung seit
 
 EDAV-Kontrollverordnung
 
-Anhang 320
+Anhang 322
 (Art. 5a)
 
 Tierprodukte, für deren Einfuhr besondere Auflagen gelten
@@ -1353,7 +1356,7 @@ Fundstelle
 Heimtierfutter zur Abgabe an den Endverbraucher oder die
 Endverbraucherin oder von tierischen Nebenprodukten zur
 Verfütterung an Pelztiere nach Anhang XV der Verordnung
-(EU) Nr. 142/201121.
+(EU) Nr. 142/201123.
 2. Bescheinigung 3(F) für die Einfuhr oder Durchfuhr von tierischen Nebenprodukten zur Verwendung bei der Herstellung
 von Heimtierfutter nach Anhang XV der Verordnung (EU)
 Nr. 142/2011.
@@ -1372,9 +1375,9 @@ Verordnung (EU) Nr. 142/2011.
 zum menschlichen Verzehr bestimmten Fettderivaten zur Verwendung als Futtermittel oder ausserhalb der Futtermittelkette
 nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 
-20
+22
 
-21
+23
 
 gültig ab
 
@@ -1433,7 +1436,7 @@ gültig bis
 
 EDAV-Kontrollverordnung
 
-Anhang 422
+Anhang 424
 (Art. 5b)
 
 Einfuhr von Tierprodukten aus Drittstaaten im Reiseverkehr
@@ -1526,7 +1529,7 @@ ex 1902
 
 ex 1905 90
 
-22
+24
 
 Eingefügt durch Ziff. II der V des EDI vom 8. April 2009 (AS 2009 1619). Bereinigt
 gemäss Ziff. I der V des BVET vom 26. Juni 2013, in Kraft seit 1. Juli 2013
