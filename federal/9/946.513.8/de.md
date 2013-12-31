@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130301-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ hergestellten Produkten und
 
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. März 2013)
+vom 19. Mai 2010 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -116,7 +116,7 @@ SR 680.11
 SR 641.31
 SR 641.311
 
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
@@ -237,7 +237,7 @@ SR 814.318.142.1
 SR 941.31
 SR 730.01
 
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
@@ -353,48 +353,55 @@ oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen
 Vorschriften nach Artikel 16a Absatz 1 Buchstabe a THG entspricht; die entsprechenden Rechtserlasse sind mit der amtlichen Fundstelle anzugeben.
 4 Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und
 
-Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Gesundheit (BAG) kann
-von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
+Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit
+und Veterinärwesen (BLV)31 kann von den massgebenden technischen Vorschriften
+eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
 Art. 5
 
 Prüfung auf Vollständigkeit
 
-1 Das BAG prüft, ob das Gesuch vollständig ist.
+1 Das BLV prüft, ob das Gesuch vollständig ist.
 2 Es bestätigt umgehend und schriftlich den Eingang des Gesuchs und räumt gege-
 
 benenfalls eine angemessene Nachfrist zur Ergänzung des Gesuchs ein. Bis zur
 Einreichung der Ergänzung steht die Frist nach Artikel 16d Absatz 4 THG still.
-3 Werden die erforderlichen Angaben nicht fristgemäss eingereicht, so tritt das BAG
+3 Werden die erforderlichen Angaben nicht fristgemäss eingereicht, so tritt das BLV
 
 auf das Gesuch nicht ein.
-Art. 6
 
-Produktinformation
+31
 
-1 Das BAG prüft, ob das Verpackungsmuster mit Etikette die Anforderungen an die
-
-Produktinformation nach Artikel 16e THG erfüllt.
-2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das
-
-BAG eine Änderung der Produktinformation einschliesslich der Sachbezeichnung
 6
 
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+Art. 6
 
 946.513.8
 
-nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
+Produktinformation
+
+1 Das BLV prüft, ob das Verpackungsmuster mit Etikette die Anforderungen an die
+
+Produktinformation nach Artikel 16e THG erfüllt.
+2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das BLV
+
+eine Änderung der Produktinformation einschliesslich der Sachbezeichnung nur
+verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
 Personen gefährden würde.
 3 Vorbehalten bleiben:
 
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199231;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199232;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199732.
+199733.
 
 Art. 7
 
@@ -404,7 +411,7 @@ Allgemeinverfügungen
 
 veröffentlicht.
 2 Der Eintritt der Rechtskraft solcher Verfügungen wird im Bundesblatt angezeigt.
-3 Das BAG informiert die kantonalen Vollzugsorgane und das Staatssekretariat für
+3 Das BLV informiert die kantonalen Vollzugsorgane und das Staatssekretariat für
 
 Wirtschaft (SECO) unverzüglich über die Eröffnung einer Allgemeinverfügung und
 den Eintritt von deren Rechtskraft.
@@ -413,12 +420,16 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196833 über das Verwaltungsverfahren.
+20. Dezember 196834 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
 
 1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG müssen enthalten:
+
+32
+33
+34
 
 a.
 
@@ -438,14 +449,6 @@ d.
 die Auflage, dass die schweizerischen Vorschriften über den Arbeitnehmerund den Tierschutz eingehalten werden müssen, wenn die Lebensmittel in
 der Schweiz hergestellt werden.
 
-2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie mög-
-
-lich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
-
-31
-32
-33
-
 SR 232.11
 SR 910.12
 SR 172.021
@@ -453,9 +456,13 @@ SR 172.021
 7
 
 946.513.8
-Art. 9
 
 Aussenhandel
+
+2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie mög-
+
+lich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
+Art. 9
 
 Wirkung der Allgemeinverfügung
 
@@ -488,52 +495,48 @@ Vorschriften zu entsprechen.
 2 Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden
 
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
-Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BAG die
+Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die
 Allgemeinverfügung.
-Art. 10a34
+Art. 10a35
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
 
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse
 keine Bewilligung nach Artikel 16c THG erteilt:
+a.
 
-34
 35
 36
-37
 
 8
 
-a.
-
 landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201135 gekennzeichnet
+nach der Berg- und Alp-Verordnung vom 25. Mai 201136 gekennzeichnet
 werden;
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5821).
+SR 910.19
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
 
 b.
 
-Wein, der unter die Verordnung des EDI vom 23. November 200536 über
+Wein, der unter die Verordnung des EDI vom 23. November 200537 über
 alkoholische Getränke fällt;
 
 c.
 
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199737 gekennzeichnet werden.
-Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5821).
-SR 910.19
-SR 817.022.110
-SR 910.18
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199738 gekennzeichnet werden.
 
 Art. 11
 
-946.513.8
-
 Gebühren
 
-Für die Behandlung eines Bewilligungsgesuches erhebt das BAG eine Pauschalgebühr von 500 Franken.
+Für die Behandlung eines Bewilligungsgesuches erhebt das BLV eine Pauschalgebühr von 500 Franken.
 
 4. Abschnitt: Marktüberwachung
 Art. 12
@@ -571,6 +574,19 @@ nach den für das betreffende Produkt massgebenden landesrechtlichen Bestimmunge
 3 Erfolgt das Inverkehrbringen eines Produktes nach schweizerischen technischen
 
 Vorschriften, so erfolgt die Marktüberwachung nach Massgabe dieser schweizerischen technischen Vorschriften. Für Lebensmittel, deren Inverkehrbringen nicht
+
+37
+38
+
+SR 817.022.110
+SR 910.18
+
+9
+
+946.513.8
+
+Aussenhandel
+
 mittels einer Allgemeinverfügung bewilligt worden ist, erfolgt die Marktüberwachung nach Massgabe der Lebensmittelgesetzgebung.
 Art. 14
 
@@ -579,13 +595,6 @@ Massnahmen kantonaler Vollzugsorgane
 1 Das kantonale Vollzugsorgan, das bei der zuständigen Behörde des Bundes den
 
 Erlass einer Allgemeinverfügung beantragen will, hört den Inverkehrbringer vorgängig an.
-
-9
-
-946.513.8
-
-Aussenhandel
-
 2 Die Behörde des Bundes entscheidet innerhalb von zwei Monaten über die vom
 
 kantonalen Vollzugsorgan beantragten Massnahmen.
@@ -599,7 +608,7 @@ Massnahmen eines kantonalen Vollzugsorgans bleiben bis zum
 Entscheid der zuständigen Behörde des Bundes, längstens aber für die Dauer von
 zwei Monaten in Kraft.
 
-5 Das kantonale Kontrollorgan für Lebensmittel unterbreitet dem BAG vor einer
+5 Das kantonale Kontrollorgan für Lebensmittel unterbreitet dem BLV vor einer
 
 Beanstandung:
 a.
@@ -632,6 +641,9 @@ Nachführung der Listen gemäss Artikel 31 Absatz 2 THG
 1 Die für die Vorbereitung, den Erlass oder die Änderung technischer Vorschriften
 
 zuständigen Bundesbehörden melden dem SECO sämtliche Neuerungen hinsichtlich:
+
+10
+
 a.
 
 Produkten, die einer Zulassungspflicht unterliegen;
@@ -639,6 +651,8 @@ Produkten, die einer Zulassungspflicht unterliegen;
 b.
 
 anmeldepflichtigen Stoffen nach der Chemikaliengesetzgebung;
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 c.
 
@@ -648,16 +662,12 @@ d.
 
 Produkten, die einem Einfuhrverbot unterliegen.
 
+946.513.8
+
 2 Das SECO führt die Liste gemäss Artikel 31 Absatz 2 Buchstabe a THG nach.
-3 Das BAG führt die Liste gemäss Artikel 31 Absatz 2 Buchstabe b THG nach.
-
-10
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
+3 Das BLV führt die Liste gemäss Artikel 31 Absatz 2 Buchstabe b THG nach.
 
 Art. 17
-
-946.513.8
 
 Nachführung von Artikel 2
 
@@ -675,15 +685,18 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.38
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.39
-1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.40
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.39
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.40
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.41
+1quinquies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlän-
+
+gert.42
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199841.
+199843.
 
 Art. 20
 
@@ -692,10 +705,11 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-38
 39
 40
 41
+42
+43
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
@@ -703,6 +717,8 @@ Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5821).
 Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6809).
+Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3669).
 SR 730.01
 
 11
@@ -716,9 +732,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…42
+…44
 
-42
+44
 
 12
 

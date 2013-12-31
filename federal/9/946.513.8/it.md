@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130301-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° marzo 2013)
+del 19 maggio 2010 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -140,7 +140,7 @@ secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
 sul tabacco in combinato disposto con l’ordinanza del DFI del
 10 dicembre 200710 concernente le avvertenze combinate sui prodotti
 del tabacco,
-5. ...11
+5.11 ...
 6. uova di consumo in guscio, uova al tegamino, uova cotte nonché uova
 cotte e sbucciate (uova contenute in preparazioni gastronomiche)
 provenienti da allevamento in batteria di pollame non autorizzato in
@@ -378,39 +378,42 @@ dente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche d
 4 La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la
 
 documentazione possono essere redatti in inglese ed essere presentati su supporto
-elettronico invece che su supporto cartaceo. L’Ufficio federale della sanità pubblica
-(UFSP) può esigere che le prescrizioni tecniche determinanti siano tradotte in una
-lingua ufficiale della Confederazione o in inglese.
+elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)32 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
 Art. 5
 
 Verifica della completezza
 
-1 L’UFSP verifica se la domanda è completa.
-2 L’UFSP
+1 L’USAV verifica se la domanda è completa.
+2 L’USAV
 
 conferma senza indugio e per scritto la ricezione della domanda e
 concede, se necessario, un termine supplementare adeguato per completarla. Fino
 alla presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
 
-3 Se le indicazioni necessarie non sono presentate entro il termine stabilito, l’UFSP
-
-non entra nel merito della domanda.
+32
 
 6
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-Art. 6
-
 946.513.8
+
+3 Se le indicazioni necessarie non sono presentate entro il termine stabilito, l’USAV
+
+non entra nel merito della domanda.
+Art. 6
 
 Informazione sul prodotto
 
-1 L’UFSP verifica se il campione di imballaggio etichettato soddisfa le esigenze in
+1 L’USAV verifica se il campione di imballaggio etichettato soddisfa le esigenze in
 
 materia di informazione sul prodotto di cui all’articolo 16e LOTC.
-2 Se l’informazione sul prodotto soddisfa le esigenze di cui al capoverso 1, l’UFSP
+2 Se l’informazione sul prodotto soddisfa le esigenze di cui al capoverso 1, l’USAV
 
 può chiedere la modifica di tale informazione, compresa la denominazione specifica,
 soltanto se, senza tale modifica, la derrata alimentare pregiudicherebbe la sicurezza e
@@ -420,12 +423,12 @@ la salute delle persone.
 a.
 
 le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199232 sulla protezione dei marchi;
+28 agosto 199233 sulla protezione dei marchi;
 
 b.
 
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199733.
+secondo l’ordinanza DOP/IGP del 28 maggio 199734.
 
 Art. 7
 
@@ -435,16 +438,15 @@ Decisioni di portata generale
 
 pubblicate nel Foglio federale.
 2 Il passaggio in giudicato delle decisioni è pubblicato nel Foglio federale.
-3 L’UFSP informa senza indugio gli organi cantonali di esecuzione e la Segreteria di
-
-Stato dell’economia (SECO) in merito alla pubblicazione di una decisione di portata
-generale e al suo passaggio in giudicato.
+3 L’USAV informa senza indugio gli organi cantonali di esecuzione e la Segreteria
+di Stato dell’economia (SECO) in merito alla pubblicazione di una decisione di
+portata generale e al suo passaggio in giudicato.
 4 La reiezione di una domanda avviene sotto forma di decisione individuale; la
 
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196834 sulla procedura amministrativa.
+20 dicembre 196835 sulla procedura amministrativa.
 Art. 8
 
 Contenuto delle decisioni di portata generale
@@ -453,9 +455,9 @@ Contenuto delle decisioni di portata generale
 
 dono:
 
-32
 33
 34
+35
 
 a.
 
@@ -465,11 +467,6 @@ b.
 
 la menzione degli atti normativi esteri alle cui prescrizioni la derrata alimentare è conforme, con indicazione della relativa fonte ufficiale;
 
-c.
-
-l’indicazione dello Stato membro dell’UE o dello SEE in cui la derrata
-alimentare è stata legalmente immessa in commercio;
-
 RS 232.11
 RS 910.12
 RS 172.021
@@ -477,9 +474,15 @@ RS 172.021
 7
 
 946.513.8
-d.
 
 Commercio con l’estero
+
+c.
+
+l’indicazione dello Stato membro dell’UE o dello SEE in cui la derrata
+alimentare è stata legalmente immessa in commercio;
+
+d.
 
 una menzione secondo cui le prescrizioni svizzere in materia di protezione
 dei lavoratori e di protezione degli animali devono essere osservate se le
@@ -524,44 +527,44 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 2 Se le prescrizioni tecniche su cui si basa una decisione di portata generale concer-
 
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
-pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’UFSP revoca tale
+pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale
 decisione.
-Art. 10a35
+Art. 10a36
 
 Esclusione dell’autorizzazione per determinati prodotti agricoli
 
 Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16c
 LOTC per i seguenti prodotti agricoli:
-a.
 
-35
 36
 
 8
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201136 sulle designazioni
-«montagna» e «alpe»;
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-RS 910.19
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-b.
-
 946.513.8
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200537 sulle bevande
+a.
+
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201137 sulle designazioni
+«montagna» e «alpe»;
+
+b.
+
+vini sottostanti all’ordinanza del DFI del 23 novembre 200538 sulle bevande
 alcoliche;
 
 c.
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199738 sull’agricoltura biologica.
+all’ordinanza del 22 settembre 199739 sull’agricoltura biologica.
 Art. 11
 
 Emolumenti
 
-L’UFSP percepisce un emolumento forfetario di 500 franchi per il trattamento di
+L’USAV percepisce un emolumento forfetario di 500 franchi per il trattamento di
 una domanda di autorizzazione.
 
 Sezione 4:
@@ -598,13 +601,11 @@ adottata sotto forma di decisione individuale.
 
 sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
 prodotto.
-3 Se un prodotto è immesso in commercio in virtù di prescrizioni tecniche svizzere,
-la sorveglianza del mercato avviene conformemente a tali prescrizioni. Per le derrate
-alimentari la cui immissione in commercio non è stata autorizzata con una decisione
-
 37
 38
+39
 
+RS 910.19
 RS 817.022.110
 RS 910.18
 
@@ -614,7 +615,11 @@ RS 910.18
 
 Commercio con l’estero
 
+3 Se un prodotto è immesso in commercio in virtù di prescrizioni tecniche svizzere,
+la sorveglianza del mercato avviene conformemente a tali prescrizioni. Per le derrate
+alimentari la cui immissione in commercio non è stata autorizzata con una decisione
 di portata generale, la sorveglianza del mercato avviene conformemente alla legislazione sulle derrate alimentari.
+
 Art. 14
 
 Misure degli organi cantonali di esecuzione
@@ -636,7 +641,7 @@ alla decisione dell’autorità competente della Confederazione, ma al massimo p
 mesi.
 5 Prima di una contestazione, l’organo cantonale di controllo per le derrate alimen-
 
-tari sottopone all’UFSP:
+tari sottopone all’USAV:
 a.
 
 domande riguardo all’interpretazione di decisioni di portata generale secondo l’articolo 16d capoverso 2 LOTC; e
@@ -663,6 +668,13 @@ della decisione di portata generale nel Foglio federale
 nale di esecuzione competente, la SECO e la Commissione della concorrenza in
 merito alla pubblicazione di una decisione generale e al suo passaggio in giudicato.
 
+10
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+946.513.8
+
 Sezione 5: Disposizioni finali
 Art. 16
 
@@ -673,16 +685,10 @@ LOTC
 
 prescrizioni tecniche comunicano alla SECO le novità riguardo:
 a.
-10
 
 ai prodotti soggetti a omologazione;
 
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
 b.
-
-946.513.8
 
 alle sostanze soggette all’obbligo di notifica secondo la legislazione in materia di prodotti chimici;
 
@@ -697,7 +703,7 @@ ai prodotti soggetti a un divieto d’importazione.
 2 La SECO tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera a
 
 LOTC.
-3 L’UFSP tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera b
+3 L’USAV tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera b
 
 LOTC.
 Art. 17
@@ -717,29 +723,26 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.39
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.40
-1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.41
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.40
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.41
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.42
+1quinquies La
+
+durata di validità del capoverso 1 è prorogata fino al 31 dicembre
+
+2015.43
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199842 sull’energia.
-Art. 20
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
-2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
-
-39
 40
 41
 42
+43
 
 Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
 Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
-RS 730.01
+Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 
 11
 
@@ -747,15 +750,40 @@ RS 730.01
 
 Commercio con l’estero
 
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199844 sull’energia.
+Art. 20
+
+Entrata in vigore
+
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
+2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
+
+44
+
+12
+
+RS 730.01
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+946.513.8
+
 Allegato
 (art. 18)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…43
+…45
 
-43
-
-12
+45
 
 Le mod. possono essere consultate alla RU 2010 2631.
+
+13
+
+946.513.8
+
+14
+
+Commercio con l’estero
