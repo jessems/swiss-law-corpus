@@ -3,456 +3,634 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44884/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/44893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
 
 542.120
 
-Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung (VOzKPVG)
-Gestützt auf Art. 20 des Gesetzes über die Krankenversicherung und die
-Prämienverbilligung 1)
+Verordnung zum Gesetz über die Krankenversicherung
+und die Prämienverbilligung (VOzKPVG)
+Vom 22. November 2011 (Stand 1. Januar 2014)
+
+Gestützt auf Art. 20 des Gesetzes über die Krankenversicherung und die Prämienverbilligung1)
 von der Regierung erlassen am 22. November 2011
 
-I.
-
-Versicherungspflicht
-
+1. Versicherungspflicht
 Art. 1
-1
-Zuständigkeit
-Die Gemeinden sind zuständig für:
-1. Gemeinden
-a) die Überprüfung der Einhaltung der Versicherungspflicht;
-b) Behandlung von Gesuchen um Unterstellung unter die schweizerische Versicherung;
-c) Behandlung von Gesuchen um Ausnahme von der Versicherungspflicht.
-2
-Die Überprüfung der Einhaltung der Versicherungspflicht obliegt derjenigen Gemeinde, in der die versicherungspflichtige Person Wohnsitz oder,
-bei fehlendem Wohnsitz, Aufenthalt hat. Bei Personen ohne Aufenthalt ist
-die Gemeinde des Arbeitsortes zuständig.
-3
-Die Gemeinden informieren ihre Wohnbevölkerung und die ihr aufgrund
-einer Erwerbstätigkeit in der Schweiz oder eines Bezuges von Leistungen
-der schweizerischen Arbeitslosenversicherung gemeldeten versicherungspflichtigen Personen, die sich in einem Mitgliedstaat der Europäischen
-Gemeinschaft oder der EFTA aufhalten, periodisch über die Versicherungspflicht. Sie achten insbesondere darauf, dass neu zuziehende Personen, Eltern von Neugeborenen sowie in einen EG- oder EFTA-Mitgliedstaat wegziehende Rentnerinnen und Rentner rechtzeitig über die Versicherungspflicht informiert werden.
-4
-Die Gemeinden haben die Daten der von der Versicherungspflicht befreiten Personen jeweils per 30. Juni und per 31. Dezember in elektronischer
-Form dem Gesundheitsamt (Amt) zuzustellen.
-Art. 2
-2. Kanton
-Das Amt ist zuständig für:
-a) die Auskunftserteilung bei komplexen Fragestellungen im Zusammenhang mit der Unterstellung unter die beziehungsweise mit der
-Befreiung von der Versicherungspflicht;
-1) BR 542.100
 
-01.01.2013
+Zuständigkeit
+1. Gemeinden
+1
+Die Gemeinden sind zuständig für:
+a)
+die Überprüfung der Einhaltung der Versicherungspflicht;
+b)
+Behandlung von Gesuchen um Unterstellung unter die schweizerische Versicherung;
+c)
+Behandlung von Gesuchen um Ausnahme von der Versicherungspflicht.
+2
+Die Überprüfung der Einhaltung der Versicherungspflicht obliegt derjenigen
+Gemeinde, in der die versicherungspflichtige Person Wohnsitz oder, bei fehlendem
+Wohnsitz, Aufenthalt hat. Bei Personen ohne Aufenthalt ist die Gemeinde des
+Arbeitsortes zuständig.
+3
+Die Gemeinden informieren ihre Wohnbevölkerung und die ihr aufgrund einer Erwerbstätigkeit in der Schweiz oder eines Bezuges von Leistungen der schweizeri schen Arbeitslosenversicherung gemeldeten versicherungspflichtigen Personen, die
+sich in einem Mitgliedstaat der Europäischen Gemeinschaft oder der EFTA aufhalten, periodisch über die Versicherungspflicht. Sie achten insbesondere darauf, dass
+neu zuziehende Personen, Eltern von Neugeborenen sowie in einen EG- oder EFTAMitgliedstaat wegziehende Rentnerinnen und Rentner rechtzeitig über die Versicherungspflicht informiert werden.
+
+1)
+
+BR 542.100
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 542.120
+4
 
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
+Die Gemeinden haben die Daten der von der Versicherungspflicht befreiten Personen jeweils per 30. Juni und per 31. Dezember in elektronischer Form dem Gesundheitsamt (Amt) zuzustellen.
+Art. 2
+2. Kanton
+1
+Das Amt ist zuständig für:
+a)
+die Auskunftserteilung bei komplexen Fragestellungen im Zusammenhang mit
+der Unterstellung unter die beziehungsweise mit der Befreiung von der Versicherungspflicht;
 b)
+die Koordination des Vollzuges der Versicherungspflicht mit Bund und Kantonen;
+c)
+die Abklärung von grundsätzlichen Fragen bei ausländischen Versicherern im
+Zusammenhang mit dem Vollzug der Versicherungspflicht.
+
+2. Nichtbezahlen von Prämien und Kostenbeteiligungen
+Art. 3
 
 Zahlungsverzug
 1. Definitionen
-
-2. Meldungen
-über Verlustscheine
-
-3. Meldungen
-über Betreibungen
-
-c)
-
-die Koordination des Vollzuges der Versicherungspflicht mit Bund
-und Kantonen;
-die Abklärung von grundsätzlichen Fragen bei ausländischen Versicherern im Zusammenhang mit dem Vollzug der Versicherungspflicht.
-
-II.
-
-Nichtbezahlen von Prämien und Kostenbeteiligungen
-
-Art. 3
 1
-Einem Verlustschein gleichzusetzende Rechtstitel sind Verfügungen über
-die Ausrichtung von Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträgen.
+Einem Verlustschein gleichzusetzende Rechtstitel sind Verfügungen über die Ausrichtung von Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträgen.
 2
-Schuldnerinnen und Schuldner von Prämien und Kostenbeteiligungen
-gelten im Sinne von Artikel 2a des Gesetzes 1) als betrieben, sobald das
-Fortsetzungsbegehren gestellt wurde oder wenn das Betreibungsverfahren
-wegen Unmöglichkeit der Zustellung des Zahlungsbefehls im Sinne von
-Artikel 66 Absatz 4 des Bundesgesetzes über Schuldbetreibung und Konkurs 2) nicht fortgesetzt werden kann.
-Art. 4
-Zusätzlich zu den in Artikel 105e und Artikel 105g KVV 3) vorgegebenen
-Angaben müssen in der Meldung über Verlustscheine folgende Angaben
-gemacht werden:
-a) ausstehende Prämien;
-b) ausstehende Kostenbeteiligungen;
-c) Verzugszinsen;
-d) Betreibungskosten;
-e) betroffener Zeitraum.
-Art. 5 4)
-Die Versicherer haben betriebene Schuldnerinnen und Schuldner innert
-30 Tagen nach Einreichung des Fortsetzungsbegehrens oder Feststellung
-der Unmöglichkeit der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes über Schuldbetreibung und
-Konkurs 5) durch das Betreibungsamt der Sozialversicherungsanstalt des
-Kantons Graubünden (SVA) zu melden.
+Schuldnerinnen und Schuldner von Prämien und Kostenbeteiligungen gelten im
+Sinne von Artikel 2a des Gesetzes1) als betrieben, sobald das Fortsetzungsbegehren
+gestellt wurde oder wenn das Betreibungsverfahren wegen Unmöglichkeit der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes
+über Schuldbetreibung und Konkurs2) nicht fortgesetzt werden kann.
+
+1)
+2)
+
+2
+
+BR 542.100
+SR 281.1
+
+542.120
+Art. 4 *
+2. Meldungen über Verlustscheine
+1
+Zusätzlich zu den in Artikel 105e und Artikel 105g KVV1) vorgegebenen Angaben
+müssen in der Meldung über Verlustscheine für jede Schuldnerin beziehungsweise
+für jeden Schuldner und für jede von ihr beziehungsweise von ihm versicherte Person folgende Angaben gemacht werden:
+a)
+ausstehende Prämien;
+b)
+ausstehende Kostenbeteiligungen;
+c)
+Verzugszinsen;
+d)
+Betreibungskosten;
+e)
+betroffener Zeitraum.
+Art. 5
+3. Meldungen über Betreibungen
+1
+Die Versicherer haben betriebene Schuldnerinnen und Schuldner innert 30 Tagen
+nach Einreichung des Fortsetzungsbegehrens oder Feststellung der Unmöglichkeit
+der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes über Schuldbetreibung und Konkurs 2) durch das Betreibungsamt der Sozialversicherungsanstalt des Kantons Graubünden (SVA) zu melden.
 2
 Die Meldungen haben die in Artikel 4 Litera a bis e vorgegebenen Angaben zu enthalten.
-1
-
-1) BR 542.100
-2) SR 281.1
-3) SR 832.102
-4) Art. 5 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
-5) SR 281.1
-
-2
-
-01.01.2013
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
-542.120
-
-Sie haben die Möglichkeit, bereits nach der Einreichung des Betreibungsbegehrens an das Betreibungsamt Schuldnerinnen und Schuldner
-der SVA zu melden, um die Übernahme der Forderungen durch den Kanton prüfen zu lassen. In diesen Fällen darf bis zum Bescheid der SVA das
-Fortsetzungsbegehren nicht eingereicht werden.
+3
+Sie haben die Möglichkeit, bereits nach der Einreichung des Betreibungsbegehrens
+an das Betreibungsamt Schuldnerinnen beziehungsweise Schuldner und versicherte
+Personen der SVA zu melden, um die Übernahme der Forderungen durch den
+Kanton prüfen zu lassen. In diesen Fällen darf bis zum Bescheid der SVA das Fortsetzungsbegehren nicht eingereicht werden. *
 4
-Die SVA teilt den Versicherern spätestens 30 Tage nach der Meldung
-mit, ob die Forderungen vom Kanton aufgrund eines IPV-Anspruchs oder
-Uneinbringlichkeit teilweise oder ganz übernommen werden.
+Die SVA teilt den Versicherern spätestens 30 Tage nach der Meldung mit, ob die
+Forderungen vom Kanton aufgrund eines IPV-Anspruchs oder Uneinbringlichkeit
+teilweise oder ganz übernommen werden.
+Art. 6 *
+4. Datenaustausch
+1
+Der Datenaustausch zwischen den Versicherern und der SVA richtet sich sowohl
+für Meldungen nach Artikel 64a KVG als auch für Meldungen nach Artikel 65 KVG
+nach den technischen und organisatorischen Vorgaben des Bundes über den Datenaustausch für die Prämienverbilligung. Liegen keine solchen vor, erfolgen die Meldungen nach den entsprechenden Vorgaben der SVA.
+2
+Die Versicherer haben der SVA auf Anfrage mitzuteilen, ob die betreffende Person
+bei ihnen versichert ist. Die SVA kann von den Versicherern zwecks Abgleich des
+Datenbestandes die Meldung aller im Kanton Graubünden wohnhaften bei ihnen
+versicherten Personen verlangen.
+3
+Die Versicherer haben der SVA die Jahresrechnung bis spätestens Ende Januar des
+Folgejahres einzureichen.
+1)
+2)
+
+SR 832.102
+SR 281.1
+
 3
 
-Art. 6
-Der Datenaustausch richtet sich nach den Vorgaben des Bundes über den 4. Datenaustausch
-Datenaustausch für die Prämienverbilligung. Liegen keine solchen vor,
-werden den Versicherern von der SVA Formulare zur Verfügung gestellt,
-die sie verwenden müssen.
-Art. 7 1)
-1
-Der Kanton führt eine Liste der Personen, die ihrer Prämienpflicht trotz 5. Liste säumiger
-Betreibung nicht nachkommen und für welche ein Leistungsaufschub im Personen:
+542.120
+4
+
+Meldungen der Versicherer, die nicht den Vorgaben des Bundes oder der SVA entsprechen, werden zurückgewiesen. Die Bearbeitung wird wieder aufgenommen,
+wenn die Meldung entsprechend den Weisungen der SVA ergänzt wurde.
+Art. 7
+
+5. Liste säumiger Personen
 a) Eintragung
-Sinne von Artikel 64a Absatz 7 KVG 2) gelten soll.
+1
+Der Kanton führt eine Liste der versicherten Personen, die ihren Zahlungspflichten
+im Rahmen der obligatorischen Krankenpflegeversicherung trotz Betreibung nicht
+nachkommen und für welche ein Leistungsaufschub im Sinne von Artikel 64a Absatz 7 KVG1) gelten soll. *
 2
-Auf der Liste werden Personen eingetragen, die im Sinne von Artikel 3
-Absatz 2 dieser Verordnung als betrieben gelten.
+Auf der Liste werden versicherte Personen eingetragen, die im Sinne von Artikel 3 Absatz 2 dieser Verordnung als betrieben gelten. *
 3
 Auf der Liste nicht eingetragen werden Personen:
-a) für welche ein Verlustschein ausgestellt worden ist;
-b) die Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträge erhalten;
-c) deren massgebenden Prämien vollumfänglich verbilligt werden.
+a)
+für welche ein Verlustschein ausgestellt worden ist;
+b)
+die Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträge erhalten;
+c)
+deren massgebenden Prämien vollumfänglich verbilligt werden.
 4
 Mit der Führung der Liste wird die SVA beauftragt.
-Art. 8 3)
-1
+Art. 8
 b) Löschung
+1
 Der Eintrag wird innert zehn Arbeitstagen von der Liste gelöscht:
-a) nach Meldung des Versicherers über die Begleichung sämtlicher Forderungen;
-b) nach Meldung des Versicherers über die Ausstellung eines Verlustscheins.
+a)
+nach Meldung des Versicherers über die Begleichung sämtlicher Forderungen;
+b)
+nach Meldung des Versicherers über die Ausstellung eines Verlustscheins.
 2
-Die versicherungspflichtige Person kann eine Löschung beantragen, sofern sie nachweist, dass die Forderungen vollumfänglich beglichen sind
-oder ein Verlustschein vorliegt.
+Die versicherungspflichtige Person kann eine Löschung beantragen, sofern sie
+nachweist, dass die Forderungen vollumfänglich beglichen sind oder ein Verlustschein vorliegt.
 3
-Der Kanton kann bei Vorliegen der Voraussetzungen von Absatz 1 von
-sich aus Löschungen vornehmen.
-1) Art. 7 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
-2) SR 832.10
-3) Art. 8 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
-
-01.01.2013
-
-3
-
-542.120
-
-c) Zugang und
-Kosten
-
-6. Revisionsstelle
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-Art. 9 1)
+Der Kanton kann bei Vorliegen der Voraussetzungen von Absatz 1 von sich aus Löschungen vornehmen.
+Art. 9
+c) Zugang und Kosten
 1
 Die Liste ist den zulasten der obligatorischen Krankenpflegeversicherung zugelassenen Leistungserbringern zugänglich.
 2
-Der Zugang erfolgt auf einfache und zweckmässige Art in Form von
-Einzelabfragen auf Grundlage der AHV-Nummer.
+Der Zugang erfolgt auf einfache und zweckmässige Art in Form von Einzelabfra gen auf Grundlage der AHV-Nummer.
 3
 Die Kosten für den Aufbau und die Führung der Liste trägt der Kanton.
 4
-Die SVA erhebt von den zugangsberechtigten Leistungserbringern pro
-Anfrage eine kostendeckende Nutzungsgebühr, maximal jedoch fünf
-Franken pro Anfrage.
-Art. 10
-Als Revisionsstelle im Sinne von Artikel 64a Absatz 3 KVG 2) werden die
-Revisionsstellen der Krankenversicherer bezeichnet.
+Die SVA kann für die Bearbeitung von Anfragen von den zugangsberechtigten
+Leistungserbringern die Erhebung einer Nutzungsgebühr vorsehen. *
 
-III.
-Meldestelle
-
-Erweiterung des
-Personenkreises
-
-Anspruch von
-Personen in
-Ausbildung
-
-Ausstand von Leistungserbringenden
-
-Art. 11
-Leistungserbringende, die es ablehnen, Leistungen nach dem Bundesgesetz über die Krankenversicherung 3) zu erbringen, haben den Ausstand
-schriftlich dem Gesundheitsamt zu melden.
-
-IV.
-
-Prämienverbilligung
-
-1.
-
-SYSTEM
-
-Art. 12
-Personen im Sinne von Artikel 1 Absatz 2 Litera c der Verordnung über
-die Krankenversicherung 4) haben für die Dauer ihres Aufenthaltes im
-Kanton Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton
-für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
-Art. 13
-1
-Steuerpflichtige Personen in Ausbildung haben einen selbstständigen
-Anspruch auf Prämienverbilligung, sofern Drittpersonen für diese Ausbildung im Rahmen der Steuerveranlagung kein Kinder- oder Unterstützungsabzug nach kantonalem Steuergesetz gewährt wird.
-1) Art. 9 wird erst später in Kraft gesetzt - Vgl. Art. 29 Abs. 2
-2) SR 832.10
-3) SR 832.10
-4) SR 832.102
+1)
 
 4
 
-01.01.2013
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
+SR 832.10
 
 542.120
+Art. 10
+6. Revisionsstelle
+1
+Als Revisionsstelle im Sinne von Artikel 64a Absatz 3 KVG1) werden die Revisionsstellen der Krankenversicherer bezeichnet.
 
+3. Ausstand von Leistungserbringenden
+Art. 11
+Meldestelle
+1
+Leistungserbringende, die es ablehnen, Leistungen nach dem Bundesgesetz über
+die Krankenversicherung2) zu erbringen, haben den Ausstand schriftlich dem Gesundheitsamt zu melden.
+
+4. Prämienverbilligung
+4.1. SYSTEM
+Art. 12
+Erweiterung des Personenkreises
+1
+Personen im Sinne von Artikel 1 Absatz 2 Litera c der Verordnung über die Krankenversicherung3) haben für die Dauer ihres Aufenthaltes im Kanton Anspruch auf
+Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
+Art. 13
+Anspruch von Personen in Ausbildung
+1
+Steuerpflichtige Personen in Ausbildung haben einen selbstständigen Anspruch auf
+Prämienverbilligung, sofern Drittpersonen für diese Ausbildung im Rahmen der
+Steuerveranlagung kein Kinder- oder Unterstützungsabzug nach kantonalem Steuergesetz gewährt wird.
 2
-Erhebt eine steuerpflichtige Person in Ausbildung, die dem Gesamtanspruch unterliegt, einen Anspruch auf Prämienverbilligung, wird nicht
-darauf eingetreten.
+Erhebt eine steuerpflichtige Person in Ausbildung, die dem Gesamtanspruch unterliegt, einen Anspruch auf Prämienverbilligung, wird nicht darauf eingetreten.
 3
 Junge Erwachsene in Ausbildung mit selbstständigem Anspruch auf Prämienverbilligung haben den Nachweis der Ausbildung einzureichen.
 
-Art. 14
-1
-Personen mit Wohnsitz im Kanton haben das Anmeldeformular bis spä- Anmeldung des
-testens Ende des anspruchsberechtigten Jahres bei der AHV-Zweigstelle Anspruchs
-1. Personen mit
-ihrer Wohngemeinde einzureichen. Zur Anmeldung des Anspruchs sind Wohnsitz im
-auch Dritte befugt, die die anspruchsberechtigte Person unterstützen oder Kanton
-betreuen.
-2
-Personen, die von Amtes wegen eine Mitteilung für die Bezugsberechtigung erhalten, gelten als angemeldet.
-3
-Die SVA kann die Prüfung des Anspruchs von Amts wegen durchführen.
-Art. 15
-Personen ohne Wohnsitz im Kanton haben das Anmeldeformular bei der 2. Personen mit
-oder
-AHV-Zweigstelle der Gemeinde, in der sie ihren Aufenthalt haben oder Aufenthalt
-Erwerbstätigkeit
-ihre Erwerbstätigkeit ausüben, einzureichen. Personen mit Leistungen der im Kanton
-Arbeitslosenversicherung können ihr Anmeldeformular bei der Gemeinde
-einreichen, wo sie zuletzt steuerpflichtig waren.
-Art. 16
-Die Abtretung des Prämienverbilligungsanspruchs wird von der AHV- Berücksichtigung
-Ausgleichskasse spätestens drei Monate nach Eingang der Meldung be- der Abtretung
-rücksichtigt.
-Art. 17
-1 1)
-Für die Festlegung der für die Prämienverbilligung massgebenden Prä- Massgebende
-mien werden die vom Bund pro Personenkategorie und Region festgeleg- Prämien
-ten monatlichen Durchschnittsprämien für die obligatorische
-Krankenpflegeversicherung um 10 Prozent reduziert. Diese sind auf den
-nächsten Franken aufzurunden.
-2
-Bei der Ermittlung des Gesamtanspruchs ergibt sich die massgebende
-Prämie als Summe der einzelnen massgebenden Prämien.
+1)
+2)
+3)
 
-1) Fassung gemäss RB vom 18. Dezember 2012; am 1. Januar 2013 in Kraft
-
-getreten.
-01.01.2013
+SR 832.10
+SR 832.10
+SR 832.102
 
 5
 
 542.120
+Art. 14
 
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
-Art. 18
-Quellenbesteuerte 1 Das anrechenbare Einkommen von quellenbesteuerten Personen wird gePersonen
-mäss Artikel 99 des Steuergesetzes für den Kanton Graubünden 1) berechnet.
+Anmeldung des Anspruchs
+1. Personen mit Wohnsitz im Kanton
+1
+Personen mit Wohnsitz im Kanton haben das Anmeldeformular bis spätestens Ende
+des anspruchsberechtigten Jahres bei der AHV-Zweigstelle ihrer Wohngemeinde einzureichen. Zur Anmeldung des Anspruchs sind auch Dritte befugt, die die anspruchsberechtigte Person unterstützen oder betreuen.
 2
-Bei Personen ohne Wohnsitz oder Aufenthaltsbewilligung in der
-Schweiz wird das Einkommen gemäss Absatz 1 zudem in die Kaufkraft
-des Wohnlandes umgerechnet.
+Personen, die von Amtes wegen eine Mitteilung über die Vorschusszahlung erhalten, gelten als angemeldet. *
 3
-Bei nicht erwerbstätigen Familienangehörigen sind die Steuerdaten oder
-das quellensteuerpflichtige Einkommen der in der Schweiz erwerbstätigen
-Familienangehörigen und der Familienangehörigen mit einer Leistung der
-schweizerischen Arbeitslosenversicherung massgebend.
-
-Volle Prämienverbilligung
-1. Personen mit
-öffentlicher
-Unterstützung
-
-2. Personen mit
-Mutterschaftsbeiträgen
-
-Auszahlung
-1. Zeitpunkt
-
-2. Modalitäten
-
-Art. 19
-Die Prämie von unterstützungsbedürftigen Personen wird ab dem ersten
-Tag des Folgemonats nach Feststellung der Unterstützungsbedürftigkeit
-durch die unterstützungspflichtige Gemeinde bis zum Ende des Kalenderjahres vollumfänglich vergütet.
-2
-Bei Meldung des Weiterbestehens der Unterstützungsbedürftigkeit durch
-die unterstützungspflichtige Gemeinde wird die Prämie jeweils für ein
-weiteres Jahr vollumfänglich vergütet.
+Die SVA kann die Prüfung des Anspruchs von Amts wegen durchführen.
+Art. 15
+2. Personen mit Aufenthalt oder Erwerbstätigkeit im Kanton
 1
-
-Art. 20
-Die Prämie von Personen mit Mutterschaftsbeiträgen wird ab dem ersten
-Tag des Folgemonats nach Meldung des Sozialamtes während der vom
-Sozialamt festgelegten Dauer vollumfänglich vergütet.
-Art. 21
+Personen ohne Wohnsitz im Kanton haben das Anmeldeformular bei der AHVZweigstelle der Gemeinde, in der sie ihren Aufenthalt haben oder ihre Erwerbstätigkeit ausüben, einzureichen. Personen mit Leistungen der Arbeitslosenversicherung
+können ihr Anmeldeformular bei der Gemeinde einreichen, wo sie zuletzt steuerpflichtig waren.
+Art. 16 *
+Vorschusszahlung
 1
-Für Personen mit einer Mitteilung für die Bezugsberechtigung wird die
-Prämienverbilligung jeweils spätestens Ende März und Ende Juli in zwei
-Raten ausbezahlt.
+Unterlagen, die den Anspruch auf Prämienverbilligung ausweisen und die Vorschusszahlung zu begründen vermögen, sind insbesondere:
+a)
+die Verfügung über die Prämienverbilligung des Vorjahres;
+b)
+die Mitteilung über die Vorschusszahlung des Vorjahres;
+c)
+die Steuererklärung des Vorjahres;
+d)
+die letzte definitive kantonale Steuerveranlagung.
 2
-Für alle anderen Personen wird die Prämienverbilligung spätestens zehn
-Wochen nach Eingang der vollständigen Unterlagen bei der AHV-Ausgleichskasse in einem Betrag ausbezahlt.
-Art. 22
-Die AHV-Ausgleichskasse zahlt die Prämienverbilligung bargeldlos an
-eine schweizerische Zahladresse aus.
-2
-Ansprüche von weniger als 20 Franken pro Jahr und Antrag werden nicht
-ausbezahlt.
+Die AHV-Ausgleichskasse berechnet für Personen, welche sie am 31. Dezember
+des Vorjahres als anspruchsberechtigt führte, von Amtes wegen die Vorschusszahlung und stellt ihnen bis Ende März des laufenden Jahres die Mitteilung über die
+Vorschusszahlung zu.
 3
-Versicherten Personen, die eine getrennte Auszahlung verlangen, und
-Versicherern wird ein Gesamtanspruch anteilmässig im Verhältnis zur
+Bei gegenüber dem Vorjahr unveränderten persönlichen, familiären und wirtschaftlichen Verhältnissen beträgt die Vorschusszahlung mindestens 60 Prozent der Prämienverbilligung oder der Vorschusszahlung des Vorjahres.
+4
+In denjenigen Fällen, in denen die Vorschusszahlungen nicht gemäss den Absätzen 1 bis 3 berechnet werden können, legt die SVA die Vorschusszahlung nach
+pflichtgemässem Ermessen fest.
+Art. 17
+Massgebende Prämien
 1
-
-1) BR 720.000
-
+Für die Festlegung der für die Prämienverbilligung massgebenden Prämien werden
+die vom Bund pro Personenkategorie und Region festgelegten monatlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung um 10 Prozent reduziert. Diese sind auf den nächsten Franken aufzurunden. *
+2
+Bei der Ermittlung des Gesamtanspruchs ergibt sich die massgebende Prämie als
+Summe der einzelnen massgebenden Prämien.
 6
 
-01.01.2013
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
 542.120
-
-Summe aller massgebenden Prämien ausbezahlt. Änderungen der Auszahlung werden spätestens drei Monate nach Eingang der Mutationsmeldung
-bei der AHV-Ausgleichskasse berücksichtigt.
-4
-Meldet der Versicherer der AHV-Ausgleichskasse Personen, deren Versicherungspflicht sistiert worden ist, so zahlt die AHV-Ausgleichskasse für
-die Dauer der Sistierung keine Prämienverbilligung aus.
-Art. 23
-Der Antrag auf eine Neuberechnung des Anspruchs auf Grund einer Än- Neuberechnung
-derung der persönlichen und familiären Verhältnisse ist innerhalb des anspruchsbegründenden Jahres bei der AHV-Ausgleichskasse oder der AHVZweigstelle einzureichen.
-2
-Der Antrag auf eine Neuberechnung des Anspruchs auf Grund einer Änderung des anrechenbaren Einkommens von mindestens 20 Prozent ist innert 30 Tagen nach Eintritt der Rechtskraft der Steuerveranlagung des anspruchsbegründenden Jahres bei der AHV-Ausgleichskasse oder der AHVZweigstelle einzureichen. Eine Neuberechnung ist nur vorzunehmen,
-wenn das anspruchsbegründende Jahr nicht mehr als fünf Jahre zurückliegt.
-3
-Die Änderung der wirtschaftlichen Verhältnisse wird ab dem ersten Tag
-des Folgemonats nach Einreichung des Antrages oder für den Zeitraum
-der definitiven Veranlagung, die Änderung der familiären und persönlichen Verhältnisse ab dem ersten Tag des Folgemonats nach Eintritt des Ereignisses berücksichtigt.
-4
-Sind der AHV-Ausgleichskasse Änderungen der familiären oder wirtschaftlichen Verhältnisse bekannt, kann diese eine Neuberechnung von
-Amtes wegen vornehmen.
+Art. 18
+Quellenbesteuerte Personen
 1
-
-Art. 24
-1
-Unrechtmässig bezogene Beiträge sind der AHV-Ausgleichskasse vom Rückforderung
-Leistungsempfänger zurückzuerstatten. Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) 1) und
-des Allgemeinen Teils des Sozialversicherungsrechts (ATSG) 2) über die
-Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar.
+Das anrechenbare Einkommen von quellenbesteuerten Personen wird gemäss Artikel 99 des Steuergesetzes für den Kanton Graubünden1) berechnet.
 2
-Als zu Unrecht bezogen gelten Beiträge, wenn zum Zeitpunkt der Berechnung die der Berechnung zu Grunde liegenden wirtschaftlichen und
-familiären Verhältnisse nicht oder nur teilweise vorgeherrscht haben.
+Bei Personen ohne Wohnsitz oder Aufenthaltsbewilligung in der Schweiz wird das
+Einkommen gemäss Absatz 1 zudem in die Kaufkraft des Wohnlandes umgerechnet.
 3
-Beträgt ein zu Unrecht bezogener Beitrag weniger als 500 Franken, kann
-die AHV-Ausgleichskasse auf dessen Inkasso verzichten.
+Bei nicht erwerbstätigen Familienangehörigen sind die Steuerdaten oder das quel lensteuerpflichtige Einkommen der in der Schweiz erwerbstätigen Familienangehörigen und der Familienangehörigen mit einer Leistung der schweizerischen Arbeitslosenversicherung massgebend.
+Art. 19
 
-1) SR 831.10
-2) SR 830.1
+Volle Prämienverbilligung
+1. Personen mit öffentlicher Unterstützung
+1
+Die Prämie von unterstützungsbedürftigen Personen wird ab dem ersten Tag des
+Folgemonats nach Feststellung der Unterstützungsbedürftigkeit durch die unterstützungspflichtige Gemeinde bis zum Ende des Kalenderjahres vollumfänglich verbilligt. *
+2
+Bei Meldung des Weiterbestehens der Unterstützungsbedürftigkeit durch die unterstützungspflichtige Gemeinde wird die Prämie jeweils für ein weiteres Jahr vollumfänglich verbilligt. *
+Art. 19a *
+2. Bezügerinnen und Bezüger von Ergänzungsleistungen
+1
+Die Prämie von Bezügerinnen und Bezügern von Ergänzungsleistungen wird ab
+dem ersten Tag des Folgemonats nach Feststellung des Anspruchs auf Ergänzungsleistungen durch die Durchführungsstelle bis zum Ende des Kalenderjahres vollumfänglich verbilligt.
+2
+Bei Meldung des Weiterbestehens des Anspruchs auf Ergänzungsleistungen durch
+die Durchführungsstelle wird die Prämie jeweils für ein weiteres Jahr vollumfänglich verbilligt.
+Art. 20 *
+3. Personen mit Mutterschaftsbeiträgen
+1
+Die Prämie von Personen mit Mutterschaftsbeiträgen wird ab dem ersten Tag des
+Folgemonats nach Meldung des Sozialamtes während der vom Sozialamt festgelegten Dauer vollumfänglich verbilligt.
+Art. 21 *
+Zeitpunkt der Berechnung
+1
+Nach Eingang der vollständigen Unterlagen und der definitiven Steuerdaten des
+Vorjahres hat die AHV-Ausgleichskasse die Verfügung über die Prämienverbilligung
+innert drei Monaten zu erlassen.
 
-01.01.2013
+1)
+
+BR 720.000
 
 7
 
 542.120
-
-V zum Gesetz über die Krankenversicherung und die Prämienverbilligung
-
-2.
-Zuständigkeit
-
-Revision
-
-Aufsicht
-
-Art. 25
-Die konzeptionelle Ausgestaltung des Vollzuges der Prämienverbilligung
-ist der Regierung zur Genehmigung vorzulegen.
-Art. 26
+Art. 22 *
+Modalitäten der Auszahlung
 1
-Die Revision der AHV-Ausgleichskasse bezüglich des Vollzuges der Prämienverbilligung obliegt der Revisionsstelle der Sozialversicherungsanstalt.
+Die AHV-Ausgleichskasse zahlt die für eine versicherte Person gemäss Artikel 16 Absatz 2 berechnete Vorschusszahlung bis Ende März an ihren Versicherer
+aus. Die für eine neu angemeldete versicherte Person berechnete Vorschusszahlung
+zahlt sie innert zwei Monaten nach Zuspruch an den Versicherer aus.
 2
-Der Revisionsbericht zur Prämienverbilligung ist bis Ende April des Folgejahres dem Amt und der Finanzkontrolle einzureichen.
-Art. 27
-Das Amt überwacht die zweckmässige Verwendung der Prämienverbilligungsbeiträge durch die Versicherer.
+Die AHV-Ausgleichskasse zahlt die für eine versicherte Person berechnete Prämienverbilligung innert zwei Monaten nach deren Festlegung an ihren Versicherer aus.
+3
+Ein Gesamtanspruch wird den Versicherern anteilmässig im Verhältnis zur Summe
+der für die Berechnung des Anspruchs auf Prämienverbilligung massgebenden
+Richtprämien ausbezahlt.
+Art. 23
+Neuberechnung
+1
+Der Antrag auf eine Neuberechnung des Anspruchs auf Grund einer Änderung der
+persönlichen und familiären Verhältnisse ist innerhalb des anspruchsbegründenden
+Jahres bei der AHV-Ausgleichskasse oder der AHV-Zweigstelle einzureichen.
 2
-Die Berichterstattung an die Regierung umfasst mindestens diejenigen
-Angaben, die gemäss der Verordnung über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung erforderlich sind.
+Änderungen der persönlichen und familiären Verhältnisse sind Geburten, Todesfälle und Wegzüge aus dem Kanton. Sie werden ab dem ersten Tag des Folgemonats
+nach Eintritt des Ereignisses berücksichtigt. *
+3
+Sind der AHV-Ausgleichskasse Änderungen der familiären oder wirtschaftlichen
+Verhältnisse bekannt, kann diese eine Neuberechnung von Amtes wegen vornehmen. *
+4
+…*
+Art. 24
+Rückforderung
 1
+Zu Unrecht ausbezahlte Beiträge und Vorschusszahlungen sind der AHV-Ausgleichskasse vom Versicherer zurückzuerstatten, bei dem die versicherte Person zum
+Auszahlungszeitpunkt versichert war. Die Bestimmungen des Bundesgesetzes über
+die Alters- und Hinterlassenenversicherung (AHVG) 1) und des Allgemeinen Teils
+des Sozialversicherungsrechts (ATSG) 2) über die Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar. *
+2
+Als zu Unrecht bezogen gelten Beiträge und Vorschusszahlungen, wenn zum Zeitpunkt der Berechnung die der Berechnung zu Grunde liegenden wirtschaftlichen und
+familiären Verhältnisse nicht oder nur teilweise vorgeherrscht haben. *
+3
+…*
 
-V.
-Aufhebung von
-Erlassen
-
-Inkrafttreten
-
-ORGANISATION UND VERFAHREN
-
-Schlussbestimmungen
-
-Art. 28
-Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung 1) wird aufgehoben.
-Art. 29
-1
-Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über
-die Krankenversicherung und die Prämienverbilligung vom 26. November
-1995 in Kraft 2).
-2 3)
-Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der
-Inkraftsetzung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11
-der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft.
-
-1) AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
-2) 1. Januar 2012
-3) Gemäss RB vom 22. November 2011 werden die Artikel 2a und 11a sowie die
-
-Aufhebung von Artikel 11 der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung zu einem späteren Zeitpunkt in Kraft gesetzt.
+1)
+2)
 
 8
 
+SR 831.10
+SR 830.1
+
+542.120
+4.2. ORGANISATION UND VERFAHREN
+Art. 25
+Zuständigkeit
+1
+Die konzeptionelle Ausgestaltung des Vollzuges der Prämienverbilligung ist der
+Regierung zur Genehmigung vorzulegen.
+Art. 26
+Revision
+1
+Die Revision der AHV-Ausgleichskasse bezüglich des Vollzuges der Prämienverbilligung obliegt der Revisionsstelle der Sozialversicherungsanstalt.
+2
+Der Revisionsbericht zur Prämienverbilligung ist bis Ende April des Folgejahres
+dem Amt und der Finanzkontrolle einzureichen.
+Art. 27
+Aufsicht
+1
+Das Amt überwacht die zweckmässige Verwendung der Prämienverbilligungsbeiträge durch die Versicherer.
+2
+Die Berichterstattung an die Regierung umfasst mindestens diejenigen Angaben,
+die gemäss der Verordnung über den Bundesbeitrag zur Prämienverbilligung in der
+Krankenversicherung erforderlich sind.
+
+5. Schlussbestimmungen
+Art. 28
+Aufhebung von Erlassen
+1
+Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung1) wird aufgehoben.
+Art. 29
+Inkrafttreten
+1
+Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft2).
+2
+Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der Inkraftset zung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11 der Teilrevision des
+Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft3).
+
+1)
+2)
+3)
+
+AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
+1. Januar 2012
+Mit RB vom 17. Dezember 2013 auf den 1. Januar 2014 in Kraft gesetzt.
+
+9
+
+542.120
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.11.2011
+18.12.2012
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+
+10
+
+Inkrafttreten
+01.01.2012
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlass
+Art. 17 Abs. 1
+Art. 4
+Art. 5 Abs. 3
+Art. 6
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 9 Abs. 4
+Art. 14 Abs. 2
+Art. 16
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19a
+Art. 20
+Art. 21
+Art. 22
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+
+Änderung
+Erstfassung
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+-
+
+542.120
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 4
+Art. 5 Abs. 3
+Art. 6
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 9 Abs. 4
+Art. 14 Abs. 2
+Art. 16
+Art. 17 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19a
+Art. 20
+Art. 21
+Art. 22
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+
+Beschluss
+22.11.2011
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+18.12.2012
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+
+Inkrafttreten
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+Erstfassung
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+-
+
+11
