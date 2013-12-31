@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Verordnung vom 20. Oktober 2010 über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (NAV Hauswirtschaft)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20110101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über den Normalarbeitsvertrag für Arbeitnehmerinnen
 und Arbeitnehmer in der Hauswirtschaft
 (NAV Hauswirtschaft)
-vom 20. Oktober 2010 (Stand am 1. Januar 2011)
+vom 20. Oktober 2010 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 360a des Obligationenrechts (OR)1,
@@ -75,10 +75,6 @@ d.
 Praktikantinnen und Praktikanten, die für eine berufliche Grundbildung an
 einer Ausbildungsstätte in der Schweiz ein Praktikum absolvieren;
 
-e.
-
-Personen in einem hauswirtschaftlichen Lehrverhältnis;
-
 AS 2010 5053
 1
 SR 220
@@ -88,6 +84,10 @@ SR 220
 221.215.329.4
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+e.
+
+Personen in einem hauswirtschaftlichen Lehrverhältnis;
 
 f.
 
@@ -111,8 +111,7 @@ fünf Stunden pro Woche für den gleichen Arbeitgeber tätig sind;
 
 j.
 
-Arbeitnehmerinnen und Arbeitnehmern, die einem allgemeinverbindlich
-erklärten Gesamtarbeitsvertrag unterstehen;
+Arbeitnehmerinnen und Arbeitnehmern, die einem allgemeinverbindlich erklärten Gesamtarbeitsvertrag unterstehen;
 
 k.
 
@@ -180,10 +179,9 @@ pro Woche umfasst. Die Arbeitnehmerin oder der Arbeitnehmer muss die Berufserfah
 
 SR 192.12
 
-221.215.329.4
+NAV Hauswirtschaft
 
-Normalarbeitsvertrag
-für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft
+221.215.329.4
 
 3 Als gelernt gelten Arbeitnehmerinnen und Arbeitnehmer:
 
@@ -211,26 +209,26 @@ a.
 
 ungelernt
 
-18.20
+18.55
 
 b.
 
 ungelernt mit mindestens vier Jahren Berufserfahrung
 in der Hauswirtschaft
 
-20.—
+20.35
 
 c.
 
 gelernt mit EFZ
 
-22.—
+22.40
 
 d.
 
 gelernt mit EBA
 
-20.—
+20.35.3
 
 2 Das Staatssekretariat für Wirtschaft publiziert die auf Basis dieser Stundenlöhne
 
@@ -257,17 +255,20 @@ Naturallohn
 
 Bezieht eine Arbeitnehmerin oder ein Arbeitnehmer einen Teil des Lohnes in Form
 von Unterkunft oder Verpflegung, so richtet sich der Wert dieser Leistungen nach
-den Ansätzen in Artikel 11 der Verordnung vom 31. Oktober 19473 über die Altersund Hinterlassenenversicherung.
+
 3
 
-SR 831.101
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4109).
 
 3
 
 221.215.329.4
-Art. 8
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+den Ansätzen in Artikel 11 der Verordnung vom 31. Oktober 19474 über die Altersund Hinterlassenenversicherung.
+Art. 8
 
 Anwendbarkeit auf bestehende Arbeitsverhältnisse
 
@@ -277,7 +278,18 @@ Art. 9
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft und gilt bis zum 31. Dezember
+1 Diese Verordnung tritt am 1. Januar 2011 in Kraft und gilt bis zum 31. Dezember
+
 2013.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2016 verlän-
+
+gert.5
 
 4
+5
+
+4
+
+SR 831.101
+Eingefügt durch Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4109).
