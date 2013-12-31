@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordinanza del 22 giugno 2011 concernente la vigilanza nella previdenza professionale (OPP 1)"
 short: "OPP 1"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20120101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente la vigilanza nella previdenza professionale
 (OPP 1)
-del 10 e 22 giugno 2011 (Stato 1° gennaio 2012)
+del 10 e 22 giugno 2011 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 64c capoverso 3 e 65 capoverso 4 della legge federale
@@ -284,6 +284,15 @@ abilitazione dei periti in materia di previdenza professionale
 
 500– 1 000
 
+i.2
+
+dichiarazione di abilitazione per le persone e istituzioni
+di cui all’articolo 48f capoverso 5 dell’ordinanza del
+18 aprile 19843 sulla previdenza professionale per la
+vecchiaia, i superstiti e l’invalidità
+
+500– 5 000
+
 2 La tariffa oraria in funzione del tempo impiegato è di 250 franchi.
 
 Art. 10
@@ -301,7 +310,21 @@ Art. 11
 
 Ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20042 sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20044 sugli emolumenti.
+
+2
+3
+4
+
+4
+
+Introdotta dall’all. all’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
+RS 831.441.1
+RS 172.041.1
+
+Vigilanza nella previdenza professionale
+
+831.435.1
 
 Sezione 4:
 Disposizioni per la costituzione di istituti di previdenza professionale
@@ -314,16 +337,6 @@ Documenti da fornire prima della costituzione
 gono all’autorità di vigilanza, prima dell’atto di fondazione e dell’iscrizione nel
 registro di commercio, i documenti e le prove necessari per emanare la decisione
 relativa all’assunzione della vigilanza e all’eventuale registrazione.
-2
-
-4
-
-RS 172.041.1
-
-Vigilanza nella previdenza professionale
-
-831.435.1
-
 2 Devono fornire in particolare i seguenti documenti:
 
 a.
@@ -372,12 +385,22 @@ Verifica da parte dell’autorità di vigilanza
 l’amministrazione e l’investimento del patrimonio sono conformi alle disposizioni
 legali e regolamentari, in particolare se la struttura organizzativa, i processi e la
 suddivisione dei compiti sono disciplinati in modo chiaro e sufficiente e se sono
-rispettati gli articoli 51b capoverso 2 LPP e 48h dell’ordinanza del 18 aprile 19843
+rispettati gli articoli 51b capoverso 2 LPP e 48h dell’ordinanza del 18 aprile 19845
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
-2 Nel verificare i regolamenti di previdenza l’autorità di vigilanza controlla in particolare che le prestazioni regolamentari e il loro finanziamento si basino su un rapporto del perito in materia di previdenza professionale dal quale risulti che l’equilibrio finanziario è garantito.
-3 Nel verificare l’integrità e la lealtà dei responsabili tiene conto in particolare:
+2 Nel verificare i regolamenti di previdenza l’autorità di vigilanza controlla in particolare che le prestazioni regolamentari e il loro finanziamento si basino su un rap-
 
-3
+5
+
+RS 831.441.1
+
+5
+
+831.435.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+porto del perito in materia di previdenza professionale dal quale risulti che l’equilibrio finanziario è garantito.
+3 Nel verificare l’integrità e la lealtà dei responsabili tiene conto in particolare:
 
 a.
 
@@ -392,14 +415,7 @@ c.
 
 dei procedimenti giudiziari e amministrativi pendenti.
 
-RS 831.441.1
-
-5
-
-831.435.1
 Art. 14
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Presentazione dei rapporti dopo la costituzione
 
@@ -452,6 +468,12 @@ Garanzia e riassicurazione
 
 collettivo o comune dispone di una garanzia irrevocabile e non cedibile di una banca
 soggetta all’Autorità federale di vigilanza sui mercati finanziari o è integralmente
+6
+
+Vigilanza nella previdenza professionale
+
+831.435.1
+
 riassicurato presso una compagnia di assicurazioni soggetta alla vigilanza svizzera o
 del Liechtenstein.
 2 La garanzia deve ammontare ad almeno 500 000 franchi ed essere stata stipulata
@@ -461,12 +483,6 @@ sono determinanti il capitale di previdenza prevedibile, nonché il numero dei c
 3 La riassicurazione deve avere una durata minima di cinque anni senza possibilità di
 
 disdetta.
-6
-
-Vigilanza nella previdenza professionale
-
-831.435.1
-
 4 Si ricorre alla garanzia o alla riassicurazione se prima della loro scadenza è stata
 
 avviata una procedura di liquidazione nei confronti dell’istituto e non è escluso che
@@ -528,19 +544,19 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza del 29 giugno 19834 concernente la vigilanza sugli istituti di
+l’ordinanza del 29 giugno 19836 concernente la vigilanza sugli istituti di
 previdenza e la loro registrazione;
 
 2.
 
-l’ordinanza del 17 ottobre 19845 sulle tasse per la vigilanza di istituti della
+l’ordinanza del 17 ottobre 19847 sulle tasse per la vigilanza di istituti della
 previdenza professionale, con effetto dal 31 dicembre 2014.
 
 Art. 24
 
 Modifica del diritto vigente
 
-...6
+...8
 Art. 25
 
 Disposizioni transitorie
@@ -551,7 +567,7 @@ cantonale di vigilanza informa la Commissione di alta vigilanza in
 merito alla sua costituzione in quanto istituto di diritto pubblico dotato di personalità
 giuridica propria conformemente all’articolo 61 LPP.
 
-2 L’ordinanza del 17 ottobre 19847 sulle tasse per la vigilanza di istituti della previ-
+2 L’ordinanza del 17 ottobre 19849 sulle tasse per la vigilanza di istituti della previ-
 
 denza professionale si applica alle tasse a carico degli istituti posti sotto la vigilanza
 diretta dell’UFAS fintanto che la vigilanza su questi istituti non è stata trasferita alle
@@ -575,10 +591,10 @@ Art. 26
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
-4
-5
 6
 7
+8
+9
 
 8
 
