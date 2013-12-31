@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/129022/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ beträgt; solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen sowie im
 oder eines Ortsbild- oder Denkmalschutzinventars,
 a.
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 1
 
@@ -136,7 +136,7 @@ f.
 Nachweis der Energiebedarfsdeckung (§ 10 a EnG8),
 g. Lärmgutachten,
 h. Emissionserklärung sowie Pläne und Angaben über Abluftanlagen,
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 3
 
@@ -228,7 +228,7 @@ fügung zusammen.23
 überwiesen, welche sie zusammen mit ihrem eigenen Beschluss eröffnet. Ist keine Bewilligung der örtlichen Baubehörde nötig, erfolgt die
 Eröffnung durch die kantonale Leitstelle.23
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 5
 
@@ -330,7 +330,7 @@ gang des Gesuches, sobald die Unterlagen vollständig sind.
 2 Mit der Eingangsbestätigung wird den Gesuchstellenden und den
 weiteren Stellen das Datum bekannt gegeben, an welchem die Behandlungsfrist von 30 Tagen endet.
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 7
 
@@ -393,7 +393,7 @@ halten.
 2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 9
 
@@ -475,9 +475,13 @@ Kraft seit 1. Dezember 2011.
 Kraft seit 1. November 2012.
 35 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 238; ABl 2013-06-07). In Kraft
 seit 1. August 2013.
+36 Eingefügt durch RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
+In Kraft seit 1. Januar 2014.
+37 Fassung gemäss RRB vom 18. September 2013 (OS 68, 427; ABl 2013-10-04).
+In Kraft seit 1. Januar 2014.
 20
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 11
 
@@ -535,7 +539,7 @@ Feuerpolizei oder das kantonale Amt für Militär und Zivilschutz
 unterliegen, unterbreitet das örtliche Bauamt diesen Stellen ausserhalb des in dieser Verordnung geregelten Verfahrens. Es koordiniert die feuerpolizeilichen und die zivilschutzrechtlichen Auflagen mit den übrigen erforderlichen Bewilligungen und macht sie
 zum Bestandteil der kommunalen Bewilligung.
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 13
 
@@ -740,7 +744,7 @@ Belastungen gemäss Art. 15 Abs. 3 der
 Freisetzungsverordnung14, insbesondere
 Pflanzenbestände von asiatischen Knötericharten oder Essigbaum
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 Beantragende
 Stelle
@@ -972,10 +976,8 @@ beim Betrieb Aussenlärm erzeugen, bezüglich ihrer
 Übereinstimmung mit den Vorschriften über den
 Lärmschutz (ausserhalb der Städte Zürich und
 Winterthur)
-3.231 Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
-verbleiben, mit Ausnahme von Vorhaben, die
-im Perimeter eines von der Baudirektion festgesetzten Planes über das überwiegende Interesse
-gemäss Art. 31 Abs. 2 LSV13 liegen.
+3.237 Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
+verbleiben.
 3.331 Vorhaben an geplanten (neuen oder wesentlich
 geänderten)
 – National- und Staatsstrassen
@@ -1032,7 +1034,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 10. 13 - 82
+1. 1. 14 - 83
 
 AWEL
 (Fachstelle)
@@ -1190,3 +1192,37 @@ x
 AFV
 
 AWEL
+
+700.6
+
+Bauverfahrensverordnung (BVV)
+Besonderheiten des Vorhabens (der zu erstellenden
+oder von der Änderung betroffenen Baute oder Anlage)
+
+Beantragende
+Stelle
+
+Zum Entscheid
+zuständige Stelle
+
+5.1136 Bauten oder Anlagen, die gemäss Art. 63 der
+Verordnung über die Infrastruktur der Luftfahrt
+(SR 748.131.1) als Luftfahrthindernis bewilligungspflichtig sind, einschliesslich temporärer
+Einrichtungen wie Baukrane usw.
+
+Flughafen
+Zürich AG,
+Abteilung
+Zonenschutz
+
+BAZL
+
+1. 1. 14 - 83
+
+19
+
+§
+8
+
+§
+19
