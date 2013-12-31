@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 31 ottobre 2012 (Stato 1° gennaio 2013)
+del 31 ottobre 2012 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 144 capoverso 2, 146 e 177 della legge del 29 aprile 19981
@@ -84,7 +84,7 @@ RS 910.1
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 d.
 
@@ -152,7 +152,7 @@ e i periodi di riferimento sono stabiliti nell’allegato 1.
 
 2
 
-Allevamento di animali
+Allevamento di animali. O
 
 916.310
 
@@ -236,7 +236,7 @@ riconosciute e il riconoscimento di un’ulteriore organizzazione potrebbe compr
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 tere la conservazione di tale razza o il buon funzionamento del programma di allevamento di un’organizzazione esistente.
 3 Un’organizzazione per la realizzazione di progetti per la conservazione delle razze
@@ -321,7 +321,7 @@ presentino le caratteristiche tipiche della razza.
 
 4
 
-Allevamento di animali
+Allevamento di animali. O
 
 916.310
 
@@ -414,7 +414,7 @@ il metodo per l’esame di prodotti in caso di programmi di incrocio;
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 h.
 
@@ -510,7 +510,7 @@ necessaria.
 
 6
 
-Allevamento di animali
+Allevamento di animali. O
 
 916.310
 
@@ -579,7 +579,7 @@ realizzazione di progetti per la conservazione delle razze svizzere.
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 2 Non sono assegnati contributi alle imprese di allevamento private che tengono o
 
@@ -660,11 +660,11 @@ termine del periodo di lattazione.
 
 8
 
-916.310
-
-Allevamento di animali
+Allevamento di animali. O
 
 Art. 16
+
+916.310
 
 Contributi per l’allevamento di equini
 
@@ -768,7 +768,7 @@ franchi.
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 2 I contributi sono i seguenti:
 
@@ -868,9 +868,9 @@ per ogni esame della capacità di sviluppo.
 
 10
 
-916.310
+Allevamento di animali. O
 
-Allevamento di animali
+916.310
 
 4 Il contributo per gli esami della capacità di sviluppo è assegnato se il peso alla
 
@@ -957,7 +957,7 @@ Contributi per l’allevamento di api mellifere
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 2 I contributi sono i seguenti:
 
@@ -1030,7 +1030,7 @@ pubblica le cifre comunicate.
 
 12
 
-Allevamento di animali
+Allevamento di animali. O
 
 916.310
 
@@ -1119,7 +1119,7 @@ volti alla conservazione di:
 
 916.310
 
-Produzione animale
+Produzione agricola
 
 a.
 
@@ -1145,44 +1145,51 @@ Montagnes, a complemento dell’articolo 23, ammonta a 1 160 000 franchi.
 2 Il contributo ammonta a 500 franchi per giumenta accompagnata dal puledro. Se
 
 l’importo annuo massimo di 1 160 000 franchi non è sufficiente, la Federazione
-svizzera d’allevamento della razza delle Franches Montagnes riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
-3 Danno diritto ai contributi le giumente iscritte nel libro genealogico, non legate e
+svizzera della razza delle Franches Montagnes2 riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
+3 Danno diritto ai contributi le giumente iscritte nel libro genealogico, detenute con-
 
-accompagnate da un puledro identificato e registrato nell’anno di contribuzione che
-discende da uno stallone iscritto nel libro genealogico della razza delle Franches
-Montagnes.
+formemente alla protezione degli animali, accompagnate da un puledro identificato e
+iscritto nel libro genealogico, nonché registrato nella banca dati sul traffico di animali nell’anno di contribuzione che discende da uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.3
 4 Gli allevatori devono depositare le loro domande presso la Federazione svizzera
 
-d’allevamento della razza delle Franches Montagnes.
-5 La
+della razza delle Franches Montagnes.
+5 La Federazione svizzera della razza delle Franches Montagnes decide in merito al
 
-Federazione svizzera d’allevamento della razza delle Franches Montagnes
-decide in merito al diritto ai contributi e versa il relativo importo all’allevatore,
-direttamente o per il tramite della rispettiva cooperativa di allevamento equino. La
-cooperativa di allevamento equino trasmette i contributi entro 30 giorni lavorativi. In
-base a un elenco delle giumente accompagnate dal puledro che danno diritto a contributi la Federazione fattura i contributi all’UFAG. Per i controlli, la Federazione
-può far capo ai Cantoni o alle organizzazioni cui ricorrono i Cantoni; in tal caso il
-controllo è retto dall’ordinanza del 26 ottobre 20112 sul coordinamento dei controlli.
-
+diritto ai contributi e versa il relativo importo all’allevatore, direttamente o per il
+tramite della rispettiva cooperativa di allevamento equino. La cooperativa di allevamento equino trasmette i contributi entro 30 giorni lavorativi. In base a un elenco
+delle giumente accompagnate dal puledro che danno diritto a contributi la Federazione fattura i contributi all’UFAG. Per i controlli concernenti la detenzione
+conforme alla protezione degli animali, la Federazione può far capo ai Cantoni o alle
+organizzazioni cui ricorrono i Cantoni; il controllo è retto dall’ordinanza del
+23 ottobre 20134 sul coordinamento dei controlli.5
 6 La
 
-Federazione svizzera d’allevamento della razza delle Franches Montagnes
-comunica all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il numero stimato di giumente che danno diritto ai contributi.
+Federazione svizzera della razza delle Franches Montagnes comunica
+all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il
+numero stimato di giumente che danno diritto ai contributi.
+
+2
+3
+4
+5
+
+14
+
+Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+RS 910.15
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+
+Allevamento di animali. O
+
+916.310
 
 Sezione 6: Contribuiti per progetti di ricerca
 Art. 25
 L’importo annuo massimo destinato ai progetti riguardanti risorse zoogenetiche
 ammonta a 100 000 franchi.
-
-2
-
-14
-
-RS 910.15
-
-Allevamento di animali
-
-916.310
 
 Sezione 7:
 Certificato di ascendenza per l’immissione in commercio di animali da
@@ -1257,6 +1264,12 @@ ascendenza: numeri del libro genealogico dei genitori e dei nonni;
 m. risultati degli esami funzionali con indicazione dell’organo che ha effettuato
 l’esame, nonché i valori zootecnici o le valutazioni genetiche dell’animale,
 dei genitori e dei nonni, se disponibili;
+15
+
+916.310
+
+Produzione agricola
+
 n.
 
 nel caso di animali gravidi, data dell’inseminazione o della monta, oltre ai
@@ -1270,19 +1283,14 @@ p.
 
 nome dell’organo che ha rilasciato il certificato.
 
-15
-
-916.310
 Art. 28
-
-Produzione animale
 
 Certificato di ascendenza per gli animali da allevamento della
 specie equina
 
 Il certificato di ascendenza per animali da allevamento della specie equina fa parte
 del passaporto per equide. A titolo complementare ai dati contenuti nel passaporto
-per equide di cui all’articolo 15d dell’ordinanza del 27 giugno 19953 sulle epizoozie,
+per equide di cui all’articolo 15d dell’ordinanza del 27 giugno 19956 sulle epizoozie,
 esso deve contenere i seguenti dati:
 a.
 
@@ -1331,6 +1339,11 @@ ovina, caprina ed equina
 Il certificato di ascendenza per lo sperma, gli ovuli non fecondati e gli embrioni
 degli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina
 deve contenere i seguenti dati:
+
+6
+
+16
+
 a.
 
 i dati secondo gli articoli 27 e 28, aggiornati, relativi ai donatori di sperma e
@@ -1343,7 +1356,13 @@ se del caso la designazione del recipiente, il numero di dosi o di squamette,
 la data del prelievo, il nome e l’indirizzo della stazione di inseminazione o
 del centro di trasferimento degli embrioni, nonché dell’acquirente.
 
+RS 916.401
+
+Allevamento di animali. O
+
 Art. 30
+
+916.310
 
 Certificato di ascendenza per gli embrioni degli animali da
 allevamento delle specie bovina, suina, ovina, caprina ed equina
@@ -1353,20 +1372,10 @@ specie bovina, suina, ovina, caprina ed equina deve contenere i seguenti dati:
 
 a.
 
-3
-
-16
-
 i dati secondo gli articoli 27 e 28, aggiornati, relativi ai donatori di embrioni
 e di sperma;
 
-RS 916.401
-
-Allevamento di animali
-
 b.
-
-916.310
 
 le informazioni sull’identificazione degli embrioni, la data dell’inseminazione, la data del prelievo, il nome e indirizzo della stazione di inseminazione o del centro di trasferimento degli embrioni, nonché dell’acquirente.
 
@@ -1384,60 +1393,23 @@ Art. 31
 Eccezioni al permesso generale d’importazione
 
 Per l’importazione di animali considerati masserizie in trasloco, corredi nuziali o
-oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 20064
+oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 20067
 sulle dogane non è necessario un permesso generale d’importazione.
 Art. 32
 
 Attribuzione di quote del contingente doganale
 
-1 Le quote del contingente doganale di suini, ovini, caprini e di sperma di toro sono
+1 Le quote del contingente doganale di animali delle specie suina, ovina e caprina
 
-attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.
+sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.8
 2 Il contingente doganale per animali della specie bovina è messo all’asta. Il 70 per
 
 cento del contingente doganale è messo all’asta prima del periodo di contingentamento, il rimanente 30 per cento durante il primo semestre di tale periodo.
-Art. 33
+Art. 339
 
-Condizioni particolari nell’attribuzione di quote del contingente
-doganale per lo sperma di toro
+Importazione di sperma di toro
 
-1 Le quote del contingente doganale di sperma di toro possono essere attribuite
-
-soltanto ai gestori di stazioni di inseminazione che producono in Svizzera e che
-soddisfano le condizioni seguenti:
-a.
-
-durante il lasso di tempo tra il 30° mese (luglio) e il 7° mese incluso (giugno) precedenti il periodo di contingentamento, detengono regolarmente tori
-nati e identificati in Svizzera, li esaminano e ne prelevano lo sperma; e
-
-b.
-
-almeno il 50 per cento dello sperma venduto in questo periodo proviene da
-tori allevati nella propria stazione d’inseminazione. Questa percentuale va
-comprovata registrando separatamente per ciascuna razza la produzione,
-l’acquisto e la vendita di sperma. Lo stesso sperma può essere contabilizzato
-una sola volta.
-
-2 A una stazione d’inseminazione che riceve per la prima volta un’autorizzazione di
-
-esercizio possono essere attribuite quote del contingente doganale nel corso dei
-successivi due anni civili, sempre che in questo periodo tale stazione abbia detenuto
-
-4
-
-RS 631.01
-
-17
-
-916.310
-
-Produzione animale
-
-regolarmente tori nati e identificati in Svizzera, li abbia esaminati, e ne abbia prelevato lo sperma.
-3 Le quote del contingente doganale di sperma di toro attribuite a una stazione
-
-d’inseminazione non possono eccedere il 50 per cento dell’ammontare delle vendite
-di dosi di sperma previsto per l’anno in questione.
+La ripartizione del contingente doganale n. 12 (Sperma di toro) non è disciplinata.
 Art. 34
 
 Condizioni particolari per l’attribuzione delle quote del contingente
@@ -1445,6 +1417,21 @@ doganale degli animali da allevamento delle specie bovina, suina,
 ovina e caprina
 
 1 Sono attribuite quote del contingente doganale soltanto per:
+7
+8
+9
+
+RS 631.01
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3975).
+
+17
+
+916.310
+
+Produzione agricola
 
 a.
 
@@ -1500,14 +1487,8 @@ contingente doganale degli animali della specie bovina
 1 Nel quadro delle quote del contingente doganale possono essere importati soltanto
 
 gli animali che adempiono le condizioni di cui all’articolo 34 capoverso 1.
-
-18
-
-Allevamento di animali
-
-916.310
-
 2 I vitelli delle razze di bovini da carne accompagnati dalla madre possono essere
+
 importati all’aliquota di dazio del contingente fino a sei mesi d’età senza essere
 computati nel contingente doganale, se è provato che discendono dalla madre importata.
 3 I documenti di cui all’articolo 34 capoverso 3 devono pervenire all’UFAG almeno
@@ -1520,7 +1501,14 @@ l’importazione di animali della specie bovina nel quadro del contingente dogan
 5 Gli animali da allevamento e gli animali da reddito possono essere importati nel
 
 quadro del contingente doganale soltanto se la persona soggetta all’obbligo di
-dichiarazione secondo l’articolo 26 della legge del 18 marzo 20055 sulle dogane
+
+18
+
+Allevamento di animali. O
+
+916.310
+
+dichiarazione secondo l’articolo 26 della legge del 18 marzo 200510 sulle dogane
 esibisce all’ufficio doganale un certificato dell’UFAG nell’ambito della procedura
 d’imposizione doganale.
 6 L’ufficio doganale controlla il certificato.
@@ -1546,7 +1534,7 @@ Art. 38
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 14 novembre 20076 sull’allevamento di animali è abrogata.
+1 L’ordinanza del 14 novembre 200711 sull’allevamento di animali è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 2.
 
 Art. 39
@@ -1556,21 +1544,7 @@ Disposizioni transitorie
 1 I contributi per l’allevamento di bovini, equini, suini, ovini, caprini, pecore da
 
 latte, camelidi del Nuovo Mondo e per la conservazione della razza delle Franches
-Montagnes, senza i contributi per l’apprezzamento della conformazione nell’alle-
-
-5
-6
-
-RS 631.0
-[RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7]
-
-19
-
-916.310
-
-Produzione animale
-
-vamento di bovini, sono assegnati fino al 31 dicembre 2013 secondo il diritto anteriore.
+Montagnes, senza i contributi per l’apprezzamento della conformazione nell’allevamento di bovini, sono assegnati fino al 31 dicembre 2013 secondo il diritto anteriore.
 2 I contributi per l’apprezzamento della conformazione nell’allevamento di bovini
 
 sono assegnati fino al 31 dicembre 2014 secondo il diritto anteriore.
@@ -1584,11 +1558,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-20
+10
+11
+
+RS 631.0
+[RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7]
+
+19
 
 916.310
 
-Allevamento di animali
+Produzione agricola
 
 Allegato 1
 (art. 4)
@@ -1694,17 +1674,17 @@ Esami in una stazione
 Esami in una stazione concernente
 l’odore del verro
 
-9 gennaio
-9 gennaio
-9 gennaio
+20
 
-21
+9 gennaio
+9 gennaio
+9 gennaio
 
 916.310
 
-Art. 17
+Allevamento di animali. O
 
-Produzione animale
+Art. 17
 
 Giorno di riferimento/
 periodo di riferimento
@@ -1804,13 +1784,13 @@ Determinazione della purezza
 
 7. Allevamento di api mellifere
 
-22
+21
 
 916.310
 
-Allevamento di animali
-
 Art. 21
+
+Produzione agricola
 
 Giorno di riferimento/
 periodo di riferimento
@@ -1850,22 +1830,21 @@ Anno civile
 
 15 dicembre
 
+1° dicembre–30 novembre
 Preservazione della razza delle Franches
 Montagnes (presentazione della domanda
-alla Federazione svizzera d’allevamento
-della razza delle Franches Montagnes)
+alla Federazione svizzera della razza delle
+Franches Montagnes)
 Preservazione della razza delle Franches
+1° dicembre–30 novembre
 Montagnes (presentazione della domanda
 all’UFAG)
 
-1° dicembre–30 novembre
-
 30 novembre
-
-1° dicembre–30 novembre
 
 15 dicembre
 
+9. Progetti di ricerca
 Art. 25
 
 Periodo di riferimento
@@ -1883,22 +1862,25 @@ Anno civile
 30 giugno
 15 dicembre
 
-9. Progetti di ricerca
+22
+
+Allevamento di animali. O
+
+916.310
+Allegato 2
+(art. 38)
+
+Modifica del diritto vigente
+…12
+
+12
+
+Le mod. possono essere consultate alla RU 2012 6407.
 
 23
 
 916.310
 
-Produzione animale
-
-Allegato 2
-(art. 38)
-
-Modifica del diritto vigente
-…7
-
-7
-
 24
 
-Le mod. possono essere consultate alla RU 2012 6407.
+Produzione agricola
