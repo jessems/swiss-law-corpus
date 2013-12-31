@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2012-12-19"
-source: "https://www.lexfind.ch/tolv/178655/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -58,8 +58,9 @@ financière accordée;
 i) le rappel d'un contrôle périodique, conformément à l'article 22 de la loi;
 j) la désignation des lois applicables;
 k) le rappel du respect par le bénéficiaire de la mise en place d'un système de contrôle interne adapté à ses missions et à sa structure;
-l) les autres indications prévues par la loi;
-m) toute autre mention nécessitée par les spécificités du cas concret.
+l) l'obligation d'adhérer à la gestion centralisée des liquidités lorsque cela est prévu par le règlement sur la trésorerie de l’Etat, du 6 novembre 2013; (2)
+m) les autres indications prévues par la loi; (2)
+n) toute autre mention nécessitée par les spécificités du cas concret. (2)
 2 Dans la mesure où l’indemnité ou l’aide financière n’est accordée qu’à titre conditionnel au sens de l’article 25 de la loi, son montant fait l’objet d’une clause unilatérale du contrat de
 droit public. Cette clause peut être modifiée par le Conseil d’Etat.
 3 Les tableaux financiers, le contrat de droit public ou la décision doivent figurer en annexe au projet de loi.
@@ -96,8 +97,8 @@ b) d'un contrat de droit public adopté par le Conseil d'Etat et ratifié par le
 
 Section 2 Aides financières
 Art. 9 Conditions et modalités d'octroi
-1 Les aides financières sont accordées pour une durée limitée qui ne peut excéder 4 ans, quel qu'en soit le montant.
 
+1 Les aides financières sont accordées pour une durée limitée qui ne peut excéder 4 ans, quel qu'en soit le montant.
 2 Le montant égal ou inférieur à 200 000 F, prévu à l'article 6, alinéa 2, de la loi, s'entend de la totalité des aides financières de fonctionnement obtenues de l'Etat par une entité, à titre
 unique ou au cours d'une année. N'entrent pas dans le calcul de ce seuil les financements obtenus par l'entité pour des projets ponctuels.
 Art. 10 Aides financières supérieures à 200 000 F
@@ -180,8 +181,8 @@ Art. 21 Restitution de subvention
 En cas d'abandon total ou partiel d'une prestation ou si les cibles fixées ne sont pas atteintes, la restitution de tout ou partie de la subvention peut être demandée par le département
 concerné, conformément à l'article 23 de la loi.
 Art. 22 Information sur les restitutions
-1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
 
+1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
 2 La liste ainsi établie est communiquée par le département des finances à la commission du Grand Conseil chargée des finances lors de l'examen des comptes annuels de l'Etat.
 
 Chapitre V Dispositions finales et transitoires
@@ -207,8 +208,11 @@ Entrée en vigueur
 27.06.2012
 
 12.12.2012
+06.11.2013
 
 19.12.2012
+01.01.2014
 
 Modifications :
 1. n.t. : 18/1, 18/2
+2. n. : (d. : 4/1l-m >> 4/1m-n) 4/1l
