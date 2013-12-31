@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20131201-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le derrate alimentari geneticamente modificate
 (ODerrGM)1
-del 23 novembre 2005 (Stato 1° dicembre 2013)
+del 23 novembre 2005 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 22 capoverso 4, 23 capoverso 2, 24 capoverso 5, 25 capoverso 2,
@@ -93,12 +93,13 @@ Domanda di autorizzazione
 
 1 La
 
-domanda per l’autorizzazione di un prodotto OGM deve essere presentata
-all’Ufficio federale della sanità pubblica (UFSP) in una lingua ufficiale o in inglese.
+domanda per lʼautorizzazione di un prodotto OGM deve essere presentata
+allʼUfficio federale della sicurezza alimentare e di veterinaria (USAV) in una lingua
+ufficiale o in inglese.5
 
 2 La domanda deve contenere i seguenti dati:
 
-a.5 le indicazioni di cui all’allegato 1;
+a.6 le indicazioni di cui all’allegato 1;
 b.
 
 eventuali autorizzazioni e valutazioni di autorità straniere;
@@ -106,24 +107,21 @@ eventuali autorizzazioni e valutazioni di autorità straniere;
 c.
 
 le indicazioni di cui all’articolo 14 capoversi 1 e 3 dell’ordinanza del
-25 agosto 19996 sull’emissione deliberata nell’ambiente.
+25 agosto 19997 sull’emissione deliberata nell’ambiente.
 
-3 L’UFSP può esigere documenti supplementari oppure, d’intesa con il richiedente e
+3 L’USAV8 può esigere documenti supplementari oppure, d’intesa con il richiedente
 
-a spese di quest’ultimo, procurarsene altri.
-Art. 47
+e a spese di quest’ultimo, procurarsene altri.
+Art. 49
 
 Esame della documentazione
 
-L’UFSP esamina la domanda e stila un rapporto a destinazione:
+L’USAV esamina la domanda e stila un rapporto a destinazione:
 a.
 
 dell’Ufficio federale dell’ambiente (UFAM);
 
-b.
-
-dell’Ufficio federale di veterinaria (UFV);
-
+b.10 ...
 c.
 
 dell’Ufficio federale dell’agricoltura (UFAG).
@@ -132,10 +130,46 @@ Art. 5
 
 Rilascio e revoca dell’autorizzazione
 
-1 L’UFSP rilascia l’autorizzazione se il prodotto OGM soddisfa le esigenze di cui
+1 L’USAV rilascia l’autorizzazione se il prodotto OGM soddisfa le esigenze di cui
 
-all’articolo 22 capoverso 2 ODerr.8
-2 L’UFSP pubblica l’autorizzazione nel Foglio ufficiale svizzero di commercio.
+all’articolo 22 capoverso 2 ODerr.11
+2 L’USAV pubblica l’autorizzazione nel Foglio ufficiale svizzero di commercio.
+
+5
+
+6
+7
+
+8
+
+9
+10
+11
+
+2
+
+Nuovo testo giusta il n. I 1 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione
+del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014
+(RU 2013 4139).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 1057).
+[RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2,
+2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 ch. II 14 3035 art. 69 ch. 2,
+2006 4705 n. II 81. RU 2008 4377 art. 60]. Vedi ora l’O del 10 set. 2008 (RS 814.911).
+Nuova espr. giusta il n. I 1 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore
+della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 4139).
+Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 1057).
+Abrogata dal n. I 1 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), con effetto dal 1° gen. 2014 (RU 2013 4139).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4987).
+
+Derrate alimentari geneticamente modificate. O del DFI
+
+817.022.51
+
 3 La durata dell’autorizzazione è fissata a dieci anni. Su domanda, l’autorizzazione
 
 può essere rinnovata. Se non è presentata domanda di rinnovo, essa si estingue dopo
@@ -146,29 +180,6 @@ zione in base alle nuove conoscenze scientifiche.
 5 L’autorizzazione è revocata quando non sono più soddisfatte le condizioni in base
 
 alle quali essa è stata rilasciata, segnatamente se:
-
-5
-6
-
-7
-8
-
-2
-
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
-(RU 2008 1057).
-[RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2,
-2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 ch. II 14 3035 art. 69 ch. 2,
-2006 4705 n. II 81. RU 2008 4377 art. 60]. Vedi ora l’O del 10 set. 2008 (RS 814.911).
-Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
-(RU 2008 1057).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4987).
-
-Derrate alimentari geneticamente modificate. O del DFI
-
-817.022.51
-
 a.
 
 il titolare dell’autorizzazione trasgredisce in modo grave gli oneri legati
@@ -179,18 +190,18 @@ b.
 vi è il sospetto fondato che il prodotto OGM autorizzato possa rappresentare
 un pericolo per la salute o l’ambiente.
 
-6 L’USFP pubblica la revoca dell’autorizzazione nel Foglio ufficiale svizzero di
+6 L’USAV pubblica la revoca dell’autorizzazione nel Foglio ufficiale svizzero di
 
 commercio.
 Art. 6
 
 Obbligo di notifica
 
-Il titolare dell’autorizzazione deve notificare senza indugio all’UFSP le nuove
+Il titolare dell’autorizzazione deve notificare senza indugio all’USAV le nuove
 conoscenze concernenti possibili pericoli per la salute o l’ambiente derivanti dal
 prodotto OGM.
 
-Sezione 2a:9 Tolleranza
+Sezione 2a:12 Tolleranza
 Art. 6a
 1 Sono tollerate senza autorizzazione quantità minime di derrate alimentari, additivi
 
@@ -206,7 +217,7 @@ b.
 sono adempiute le seguenti condizioni:
 1. le quantità non superano lo 0,5 per cento in massa con riferimento
 all’ingrediente,
-2. una valutazione effettuata dall’UFSP in base allo stato attuale della
+2. una valutazione effettuata dall’USAV in base allo stato attuale della
 scienza ha potuto escludere un pericolo per la salute umana,
 3. il pubblico ha accesso a procedure di documentazione e a materiali di
 riferimento appropriati.
@@ -214,23 +225,8 @@ riferimento appropriati.
 2 Se si tratta di tollerare quantità minime di derrate alimentari, additivi o coadiuvanti
 
 tecnologici che sono piante geneticamente modificate o contengono tali piante, la
-tolleranza presuppone inoltre che una valutazione effettuata dall’UFAM permetta di
-escludere, in base allo stato attuale della scienza, un pericolo per l’ambiente.
-3 Entro 30 giorni, l’UFSP sottopone per parere il suo rapporto di valutazione:
 
-9
-
-a.
-
-all’UFAM;
-
-b.
-
-all’UFV;
-
-c.
-
-all’UFAG.
+12
 
 Introdotta dal n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
 (RU 2008 1057).
@@ -240,6 +236,22 @@ Introdotta dal n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 200
 817.022.51
 
 Derrate alimentari e oggetti d’uso
+
+tolleranza presuppone inoltre che una valutazione effettuata dall’UFAM permetta di
+escludere, in base allo stato attuale della scienza, un pericolo per l’ambiente.
+3 Entro 30 giorni, l’USAV sottopone per parere il suo rapporto di valutazione:
+
+a.
+
+all’UFAM;
+
+b.13
+
+...
+
+c.
+
+all’UFAG.
 
 4 Può limitare o vincolare a condizioni l’immissione sul mercato dei prodotti di cui
 
@@ -252,13 +264,13 @@ Sezione 3: Etichettatura
 Art. 7
 1 Le derrate alimentari e gli additivi che sono prodotti OGM devono essere contras-
 
-segnati con la menzione «ottenuto da X10 geneticamente modificato» oppure «ottenuto da X modificato con tecnologia genetica».
+segnati con la menzione «ottenuto da X14 geneticamente modificato» oppure «ottenuto da X modificato con tecnologia genetica».
 2 I coadiuvanti tecnologici che sono prodotti OGM e sono consegnati come tali
 
-devono essere contrassegnati con un’indicazione secondo il capoverso 1.11
+devono essere contrassegnati con un’indicazione secondo il capoverso 1.15
 3 Le derrate alimentari che contengono microrganismi geneticamente modificati,
 
-impiegati per fini tecnologici, devono essere contrassegnate con la menzione «ottenuto da Y12 geneticamente modificato». Se i microrganismi sono consegnati come
+impiegati per fini tecnologici, devono essere contrassegnate con la menzione «ottenuto da Y16 geneticamente modificato». Se i microrganismi sono consegnati come
 tali, devono essere contrassegnati con la menzione «geneticamente modificato».
 4 La menzione deve figurare nell’elenco degli ingredienti, tra parentesi, immediata-
 
@@ -271,6 +283,24 @@ in «geneticamente modificato».
 
 camente modificato» può essere riportata in una nota in calce all’elenco degli ingredienti. Le indicazioni figuranti nella nota devono essere stampate in caratteri di
 grandezza almeno equivalente a quella dei caratteri dell’elenco degli ingredienti.
+13
+14
+15
+16
+
+4
+
+Abrogata dal n. I 1 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), con effetto dal 1° gen. 2014 (RU 2013 4139).
+X = nome dell’organismo geneticamente modificato
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4987).
+Y = nomi dei microrganismi geneticamente modificati
+
+Derrate alimentari geneticamente modificate. O del DFI
+
+817.022.51
+
 7 Si può omettere la menzione della presenza di materiale che è OGM, contiene
 
 OGM o è stato ottenuto da OGM se:
@@ -286,21 +316,6 @@ si può dimostrare che sono state adottate misure adeguate per evitare la presen
 7bis Si può omettere la menzione per derrate alimentari, additivi e coadiuvanti tecno-
 
 logici, se:
-10
-11
-12
-
-4
-
-X = nome dell’organismo geneticamente modificato
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4987).
-Y = nomi dei microrganismi geneticamente modificati
-
-Derrate alimentari geneticamente modificate. O del DFI
-
-817.022.51
-
 a.
 
 sono stati ottenuti da microorganismi geneticamente modificati;
@@ -313,15 +328,15 @@ e
 c.
 
 sono stati fabbricati in un sistema chiuso secondo l’articolo 3 lettera d
-dell’ordinanza del 25 agosto 199913 sull’impiego confinato.14
+dell’ordinanza del 25 agosto 199917 sull’impiego confinato.18
 
 8 Le derrate alimentari, gli additivi o i coadiuvanti tecnologici possono essere con-
 
-trassegnati con la menzione «ottenuto senza ricorso alla tecnologia genetica», se:15
+trassegnati con la menzione «ottenuto senza ricorso alla tecnologia genetica», se:19
 a.
 
 per mezzo di una documentazione senza lacune può essere provato che:
-1.16 la derrata alimentare e gli ingredienti, le sostanze, i coadiuvanti tecnologici o i microrganismi di cui ai capoversi 1–3 utilizzati per la sua produzione non provengono da organismi geneticamente modificati,
+1.20 la derrata alimentare e gli ingredienti, le sostanze, i coadiuvanti tecnologici o i microrganismi di cui ai capoversi 1–3 utilizzati per la sua produzione non provengono da organismi geneticamente modificati,
 2. per la produzione della derrata alimentare non sono stati utilizzati
 OGM; sono eccettuati i medicamenti a uso veterinario, e
 3. sono state adottate misure adeguate per evitare la presenza di materiale
@@ -333,7 +348,7 @@ b.
 
 c.
 
-derrate alimentari, additivi, sostanze, coadiuvanti tecnologici o microrganismi di cui ai capoversi 1–3 dello stesso tipo:17
+derrate alimentari, additivi, sostanze, coadiuvanti tecnologici o microrganismi di cui ai capoversi 1–3 dello stesso tipo:21
 1. sono stati autorizzati conformemente all’articolo 22 ODerr, oppure
 2. possono essere prodotti secondo il diritto svizzero con sostanze ausiliarie dell’agricoltura o con prodotti di base che sono OGM, contengono
 OGM o che ne sono stati ricavati.
@@ -341,18 +356,15 @@ OGM o che ne sono stati ricavati.
 9 Non sono permesse menzioni diverse da quelle del presente articolo. È eccettuata
 
 la menzione di cui all’articolo 13 capoverso 1 lettera b del regolamento (CE)
-n. 1829/2003 del Parlamento europeo e del Consiglio, del 22 settembre 200318,
-relativo agli alimenti e ai mangimi geneticamente modificati.
 
-13
-14
-15
-16
 17
 18
+19
+20
+21
 
-[RU 1999 2783, 2003 4793 n. I 3, 2006 4705 n. II 82, 2007 4477 n. IV 35, 2008 4377 all.
-5 n. 6. RU 2012 2777 art. 33 n. 1]. Vedi ora l’O del 9 mag. 2012 (RS 814.912).
+[RU 1999 2783, 2003 4793 n. I 3, 2006 4705 n. II 82, 2007 4477 n. IV 35, 2008 4377
+all. 5 n. 6. RU 2012 2777 art. 33 n. 1]. Vedi ora l’O del 9 mag. 2012 (RS 814.912).
 Nuovo testo giusta il n. I dell’O del DFI del 20 giu. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2935).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -361,14 +373,15 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 (RU 2006 4987).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4987).
-GU n. L 268 del 18/10/2003, p. 1. Il testo di questa direttiva può essere consultato presso
-l’UFSP o ordinato presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 5
 
 817.022.51
 
 Derrate alimentari e oggetti d’uso
+
+n. 1829/2003 del Parlamento europeo e del Consiglio, del 22 settembre 200322,
+relativo agli alimenti e ai mangimi geneticamente modificati.
 
 Sezione 4: Documentazione
 Art. 8
@@ -377,26 +390,26 @@ Contenuto
 
 1 Dalla documentazione deve risultare, conformemente all’articolo 24 ODerr:
 
-a.19 che la derrata alimentare, l’additivo o il coadiuvante tecnologico è un prodotto OGM;
-b.20 la designazione degli OGM contenuti nella derrata alimentare, nell’additivo
+a.23 che la derrata alimentare, l’additivo o il coadiuvante tecnologico è un prodotto OGM;
+b.24 la designazione degli OGM contenuti nella derrata alimentare, nell’additivo
 o nel coadiuvante tecnologico;
 c.
 
 l’indicazione della partita, sempreché sia richiesta in virtù dell’articolo 20
-dell’ordinanza del DFI del 23 novembre 200521 sulla caratterizzazione e la
+dell’ordinanza del DFI del 23 novembre 200525 sulla caratterizzazione e la
 pubblicità delle derrate alimentari (OCDerr); e
 
-d.22 nomi e indirizzi delle persone che consegnano e delle persone che ricevono
+d.26 nomi e indirizzi delle persone che consegnano e delle persone che ricevono
 la derrata alimentare, l’additivo o il coadiuvante tecnologico.
 2 La
 
 designazione dell’OGM deve essere fatta mediante l’identificatore di cui
 all’allegato al regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio
-200423, che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati. In mancanza di tale identificatore, la designazione va fatta mediante la specificazione dell’identità degli organismi, comprese le proprietà e le caratteristiche rilevanti.
-3 L’UFSP può designare in modo più preciso le derrate alimentari, gli additivi e i
+200427, che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati. In mancanza di tale identificatore, la designazione va fatta mediante la specificazione dell’identità degli organismi, comprese le proprietà e le caratteristiche rilevanti.
+3 L’USAV può designare in modo più preciso le derrate alimentari, gli additivi e i
 
 coadiuvanti tecnologici che sottostanno all’obbligo di documentazione e disciplinare
-le modalità della documentazione mediante ordinanza.24
+le modalità della documentazione mediante ordinanza.28
 Art. 9
 
 Durata della conservazione
@@ -404,15 +417,18 @@ Durata della conservazione
 Chiunque consegna o riceve la documentazione deve conservare i documenti per
 cinque anni a partire dalla data di consegna.
 
-19
-20
-21
 22
 23
 24
+25
+26
+27
+28
 
 6
 
+GU n. L 268 del 18/10/2003, p. 1. Il testo di questa direttiva può essere consultato presso
+l’UFSP o ordinato presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4987).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -459,17 +475,17 @@ f.
 
 la documentazione dei principi e dei provvedimenti di cui alle lettere a–e.
 
-Sezione 6: Disposizioni finali25
-Art. 10a26
+Sezione 6: Disposizioni finali29
+Art. 10a30
 
 Adeguamento dell’allegato 2
 
-L’UFSP aggiorna l’allegato 2 alla presente ordinanza in base alle valutazioni secondo l’articolo 6a.
+L’USAV aggiorna l’allegato 2 alla presente ordinanza in base alle valutazioni secondo l’articolo 6a.
 Art. 11
 
 Modifica del diritto vigente
 
-L’ordinanza del 19 novembre 199627 concernente la procedura di autorizzazione per
+L’ordinanza del 19 novembre 199631 concernente la procedura di autorizzazione per
 le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione
 OMG è abrogata.
 Art. 12
@@ -479,12 +495,12 @@ Disposizione transitoria
 In deroga all’articolo 80 capoverso 7 ODerr:
 a.
 
-25
-26
-27
-28
+29
+30
+31
+32
 
-il termine transitorio per la modifica del 26 gennaio 200528 dell’ordinanza
+il termine transitorio per la modifica del 26 gennaio 200532 dell’ordinanza
 del 1° marzo 1995 sulle derrate alimentari scade il 28 febbraio 2006;
 
 Originaria avanti art. 11.
@@ -502,7 +518,7 @@ Derrate alimentari e oggetti d’uso
 
 fino al 30 giugno 2007 si può rinunciare alla menzione la menzione di cui
 all’articolo 7 capoversi 1 e 2 per le derrate alimentari, gli additivi e le
-sostanze ausiliarie per la lavorazione ricavati da microrganismi geneticamente modificati se la produzione è avvenuta in un sistema chiuso conformemente all’articolo 3 lettera d dell’ordinanza del 25 agosto 199929
+sostanze ausiliarie per la lavorazione ricavati da microrganismi geneticamente modificati se la produzione è avvenuta in un sistema chiuso conformemente all’articolo 3 lettera d dell’ordinanza del 25 agosto 199933
 sull’impiego confinato e se le sostanze sono state separate ed epurate dagli
 organismi.
 
@@ -510,17 +526,18 @@ Sezione 6: Entrata in vigore
 Art. 13
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-29
+33
 
 8
 
-[RU 1999 2783, 2003 4793, 2006 4705 II 82, 2007 4477 IV 35, 2008 4377 all. 5 n. 6]
+[RU 1999 2783, 2003 4793 n. I 3, 2006 4705 n. II 82, 2007 4477 n. IV 35, 2008 4377
+all. 5 n. 6. RU 2012 2777 art. 33 n. 1]. Vedi ora l’O del 9 mag. 2012 (RS 814.912).
 
 817.022.51
 
 Derrate alimentari geneticamente modificate. O del DFI
 
-Allegato 130
+Allegato 134
 (art. 3 cpv. 2 lett. a)
 
 Contenuto della domanda
@@ -609,7 +626,7 @@ influire sulla stessa, in particolare:
 2.8.1 descrizione delle caratteristiche patologiche e fisiologiche,
 2.8.2 classificazione del rischio per la tutela della salute umana,
 
-30
+34
 
 Originario "allegato".
 
@@ -755,7 +772,7 @@ indesiderati.
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 231
+Allegato 235
 (art. 6a cpv. 5)
 
 Elenco dei materiali tollerati
@@ -775,7 +792,7 @@ DAS-59122-7
 
 nessuna
 
-31
+35
 
 12
 
