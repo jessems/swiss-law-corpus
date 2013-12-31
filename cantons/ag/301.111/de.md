@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.111/versions/571/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.111/versions/1917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesundheitsgesetz
 
 (GesV)
 
-Vom 11.11.2009 (Stand 01.01.2010)
+Vom 11.11.2009 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -50,7 +50,7 @@ beschliesst:
 - i) Lebensmittelkontrollorgane,
 - k) Amtstierärztinnen und Amtstierärzte,
 - l) Fleischkontrollorgane,
-- m) kantonale Ethikkommission.
+- m) \* …
 
 ###### § 3 Aufgaben; Kantonsärztin oder Kantonsarzt
 
@@ -158,11 +158,7 @@ beschliesst:
 
 <sup>1</sup> Unter Aufsicht der Kantonstierärztin oder des Kantonstierarztes vollziehen die Fleischkontrollorgane die ihnen durch das eidgenössische oder kantonale Recht übertragenen Aufgaben.
 
-###### § 14 Kantonale Ethikkommission
-
-<sup>1</sup> Die kantonale Ethikkommission vollzieht die ihr durch das eidgenössische oder kantonale Recht übertragenen Aufgaben.
-
-<sup>2</sup> Sie kann ein Organisationsregelement erlassen.
+###### § 14 \* …
 
 # 3. Gesundheitsvorsorge
 
@@ -325,12 +321,16 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 194 |
+| 06.11.2013 | 01.01.2014 | § 2 Abs. 1, lit. m) | aufgehoben | 2013/7-21 |
+| 06.11.2013 | 01.01.2014 | § 14 | aufgehoben | 2013/7-21 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
+| § 2 Abs. 1, lit. m) | 06.11.2013 | 01.01.2014 | aufgehoben | 2013/7-21 |
+| § 14 | 06.11.2013 | 01.01.2014 | aufgehoben | 2013/7-21 |
 
 [^1]: SAR 301.100
 [^2]: SAR 361.111
