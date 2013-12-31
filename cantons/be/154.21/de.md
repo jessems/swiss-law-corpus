@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/124890/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/124918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -517,8 +517,8 @@ BAG 02–62]:
 22. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und die
 Psychotherapeuten (BSG 811.67):
 23. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines Privatspitals oder einer
-anderen Krankenpflegeeinrichtung [Aufgehoben durch Spitalversorgungsverordnung vom 30. 11.
-2005, BSG 812.112]:
+anderen Krankenpflegeeinrichtung [Aufgehoben, jetzt Spitalversorgungsverordnung vom 23. 10.
+2013; BSG 812.112] :
 24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)
 [Aufgehoben durch EinführungsV vom 20. 6. 2012 zur eidgenössischen Betäubungsmittelgesetzgebung,
 BSG 813.131]:
@@ -1269,7 +1269,8 @@ Nachkontrollen [Fassung vom 9.
 
 3.4.7
 
-Betriebsberatungen im Rahmen nach Zeitaufwand
+Betriebsberatungen im Rahmen
+nach Zeitaufwand
 der Tierverkehrskontrolle und der
 amtstierärztlichen Kontrollen
 [Fassung vom 9. 11. 2011]
@@ -1295,14 +1296,24 @@ Tierseuchengesetzgebung
 [Fassung vom 9. 11. 2011]
 
 3.5
-
-... [Aufgehoben am 9. 11. 2011]
-
-3.6
-
-... [Aufgehoben am 9. 11. 2011]
+3.6 [Fassung vom 18. 9. 2013]
 
 3.7
+
+... [Aufgehoben am 9. 11. 2011]
+a
+
+Bewilligungen von
+Schlachtanlagen
+
+b
+
+Nachkontrollen bei Mängeln
+an Schlachtanlagen
+
+nach Zeitaufwand
+
+nach Zeitaufwand
 
 Gebühren für die Schlachttierund Fleischuntersuchung
 [Fassung vom 4. 7. 2012]
@@ -1323,11 +1334,8 @@ Fleischkontrolle (VSFK) [SR
 Gebühren für die Schlachttierund Fleischuntersuchung in
 Betrieben mit geringer Kapazität,
 je Schlachttier
-aTiere der Rindergattung, die
-älter sind als 6 Wochen
-
-12
-
+aTiere der Rindergattung, die älter 12
+sind als 6 Wochen
 bTiere der Rindergattung, die
 jünger sind als 6 Wochen
 
@@ -1446,21 +1454,14 @@ Tierärztinnen und Tierärzte
 
 ... [Aufgehoben am 9. 11. 2011]
 
-3.13 [Eingefügt am 21. 9. 2011]
+3.13
 
 Tierarzneimittel
 
 nach Zeitaufwand
 
-aBewilligungen von
-nach Zeitaufwand
-Schlachtanlagen [Eingefügt am 9.
-11. 2011]
-
-bNachkontrollen bei Mängeln an nach Zeitaufwand
-Schlachtanlagen [Eingefügt am 9.
-11. 2011]
-
+a...… [Aufgehoben am 18. 9. 2013]
+b...… [Aufgehoben am 18. 9. 2013]
 3.13.1 [Eingefügt am 21. 9. 2011] Bewilligungen inkl. erste
 Inspektion
 
@@ -1525,11 +1526,59 @@ Veterinärdienstes
 
 100 bis 500
 
+3.16 [Eingefügt am 18. 9. 2013]
+
+Tierärztinnen und Tierärzte
+a Berufsausübungsbewilligungen
+b Bewilligungen für
+Stellvertreterinnen und
+Stellvertreter von
+Inhaberinnen und Inhabern
+einer
+Berufsausübungsbewilligung
+c
+
+Geringfügige Änderung
+einer bestehenden
+Bewilligung
+
+d
+
+Verfügen von Massnahmen
+sowie Widerruf und Entzug
+von Bewilligungen
+
+e
+
+Befreiung vom
+Berufsgeheimnis
+
+f Anerkennung
+ausserkantonaler
+Berufsausübungsbewilligungen
+nach den Bestimmungen des
+Bundesgesetzes vom 6.
+Oktober 1995 über den
+Binnenmarkt
+(Binnenmarktgesetz, BGBM)
+[SR 943.02]
+
 4.
 
 Bodenrecht und Planung [Titel
 Fassung vom 20. 10. 2004, Ziffer 4.
 Fassung vom 21. 10. 1998]
+
+200 bis 600
+50 bis 200
+
+100 bis 200
+
+nach Zeitaufwand
+
+gebührenfrei
+
+gebührenfrei
 
 4.1
 
@@ -1549,7 +1598,8 @@ parzellenweise Verpachtung
 
 4.3
 
-Verfügungen betreffend kürzere 50
+Verfügungen betreffend kürzere
+50
 Pachtdauer (bei mehreren
 Verträgen in der gleichen
 Verfügung: +10 Taxpunkte pro
@@ -1581,8 +1631,7 @@ nach Zeitaufwand
 
 5.
 
-Abteilung Tierproduktion...
-[Aufgehoben am 21. 10. 1998]
+... [Aufgehoben am 21. 10. 1998]
 
 6.
 
@@ -1611,14 +1660,11 @@ Verfügungen betreffend
 Rückbehalt oder Rückerstattung
 von Subventionen
 
-7.
-
-Kantonaler MIBD (Analytik und
-Beratung)... [Aufgehoben am 25.
-
 50 bis 600
 
-10. 2006]
+7.
+
+... [Aufgehoben am 25. 10. 2006]
 
 7.1 – 7.5.1
 
@@ -1675,10 +1721,10 @@ Fassung vom 24. 10. 2001]
 Die nachfolgende
 Gebührenregelung gilt für die
 Beratungsleistungen aller
-Verwaltungseinheiten des
-LANAT, soweit in den
-vorstehenden Ziffern keine
-Sonderregelung getroffen wurde.
+Verwaltungseinheiten des LANAT,
+soweit in den vorstehenden
+Ziffern keine Sonderregelung
+getroffen wurde.
 9.1 [Fassung vom 9. 11. 2005]
 
 Gruppenberatung
@@ -1715,7 +1761,8 @@ gehen zulasten der
 Teilnehmenden.
 9.1.2 [Eingefügt am 9. 11. 2005]
 
-Informationsveranstaltungen für gebührenfrei
+Informationsveranstaltungen für
+gebührenfrei
 die Gesamtheit der Landwirtinnen
 und Landwirte über
 agrarpolitische Entwicklungen
@@ -1726,10 +1773,10 @@ Einzelberatung
 Die nachfolgende
 Gebührenregelung gilt für die
 Beratungsleistungen aller
-Verwaltungseinheiten des
-LANAT, soweit in den
-vorstehenden Ziffern keine
-Sonderregelung getroffen wurde.
+Verwaltungseinheiten des LANAT,
+soweit in den vorstehenden
+Ziffern keine Sonderregelung
+getroffen wurde.
 
 9.2.1 [Fassung vom 9. 11. 2011] Der Stundenansatz für
 140
@@ -1738,6 +1785,7 @@ Beratungsleistungen aller
 Verwaltungseinheiten des LANAT
 beträgt vorbehältlich Ziffer 9.2.2
 grundsätzlich
+
 9.2.2 [Fassung vom 9. 11. 2011]
 
 10.
@@ -1756,8 +1804,8 @@ Stundenansatz
 
 b
 
-Ist die Beratungsleistung
-für die Landwirtinnen und
+Ist die Beratungsleistung für
+die Landwirtinnen und
 Landwirte von überwiegend
 privatem Interesse, so kann
 der Stundenansatz erhöht
@@ -1780,9 +1828,11 @@ Wassertieren
 10.1.1
 
 Bewilligung für den Fang von
-50 bis 200
 Krebsen in kantonalen
 Fischgewässern [Fassung vom 9.
+
+50 bis 200
+
 11. 2011]
 
 10.1.2
@@ -1803,10 +1853,6 @@ Laichfischfangbewilligungen
 
 ... [Aufgehoben am 9. 11. 2011]
 
-50 bis 250
-
-50 bis 200
-
 10.2
 
 Gebühren für die Berufsfischerei
@@ -1816,6 +1862,10 @@ Gebühren für die Berufsfischerei
 Bewilligung zur Verwendung von
 Fanggeräten, die nicht im Patent
 aufgeführt sind [Fassung vom 9.
+
+50 bis 250
+
+50 bis 200
 
 50 bis 200
 
@@ -1869,12 +1919,10 @@ Ausweises [Fassung vom 9. 11.
 10.4.2
 
 Betriebsbewilligung für
-Elektrofischereianlagen pro
-Bewilligungsperiode [Fassung
-
 50 bis 200
-
-vom 9. 11. 2011]
+Elektrofischereianlagen pro
+Bewilligungsperiode [Fassung vom
+9. 11. 2011]
 
 10.5
 
@@ -1891,7 +1939,10 @@ Kleine Eingriffe [Fassung vom 9.
 
 10.5.2
 
-Mittlere Eingriffe [Fassung vom 9. 250 bis 1000
+Mittlere Eingriffe [Fassung vom 9.
+
+250 bis 1000
+
 11. 2011]
 
 10.5.3
@@ -1945,13 +1996,14 @@ Arten, Rassen und Varietäten
 10.8.1
 
 Bearbeiten von Gesuchen
+
+100 bis 1000
+
 [Fassung vom 9. 11. 2011]
 
 10.9
 
 Ausweise
-
-100 bis 1000
 
 10.9.1
 
@@ -2114,17 +2166,19 @@ Naturschutz
 
 12.1.1
 
-Naturschutzgebiete (Ausnahmen 100 bis 1000
+Naturschutzgebiete (Ausnahmen
 von Schutzbestimmungen)
+
+100 bis 1000
+
 [Fassung vom 9. 11. 2011]
 
 12.1.2
 
 Wiederherstellungsverfügungen
+[Fassung vom 9. 11. 2011]
 
 200 bis 2000
-
-[Fassung vom 9. 11. 2011]
 
 12.1.3
 
@@ -2147,16 +2201,13 @@ Artenschutz (Bewilligungen für
 Erwerbszwecke) [Fassung vom 9.
 11. 2011]
 
-12.1.6
-
 a Pilze
 
 100 bis 200
 
-bMoose, Früchte, Heilkräuter
-usw.
+bMoose, Früchte, Heilkräuter usw. 100 bis 200
 
-100 bis 200
+12.1.6
 
 cEnzianwurzeln
 
@@ -2175,6 +2226,8 @@ zielverwandte
 Privatorganisationen oder zu
 wissenschaftlichen Zwecken
 
+gebührenfrei
+
 12.2
 
 Kontrollmassnahmen im Bereich
@@ -2183,18 +2236,13 @@ Umweltschutz
 12.2.1
 
 Überprüfung/Kontrolle gemäss
+200 bis 2000
 der Bundesgesetzgebung über
 die Reduktion von Risiken beim
 Umgang mit bestimmten
 besonders gefährlichen Stoffen,
-Zubereitungen und
-Gegenständen [Fassung vom 9.
-
-gebührenfrei
-
-200 bis 2000
-
-11. 2011]
+Zubereitungen und Gegenständen
+[Fassung vom 9. 11. 2011]
 
 12.3
 
@@ -2206,9 +2254,10 @@ Naturschutzes
 
 Einfacher Mitbericht (< 1 Stunde
 Bearbeitungsaufwand) [Fassung
-vom 9. 11. 2011]
 
 100 bis 200
+
+vom 9. 11. 2011]
 
 12.3.2
 
@@ -2250,6 +2299,7 @@ Gebührentarif des Amtes für Wald (KAWA) [Titel Fassung vom 20. 10. 2004]
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
+
 Taxpunkte
 1.
 
@@ -2405,17 +2455,16 @@ Bestimmungen des Betriebsplanes
 Forstliches Vermehrungsgut: Ausstellung
 von Herkunftszeugnissen
 
-3.5
-
-Abgabe von forstlichen Spezialplänen/karten und Zusammenstellungen (inkl.
-GIS-Leistungen) [Fassung vom 20. 10. 2004]
-
-3.6
-
 gebührenfrei
 
 30 bis 50
 
+3.5
+
+3.6
+
+Abgabe von forstlichen Spezialplänen/karten und Zusammenstellungen (inkl.
+GIS-Leistungen) [Fassung vom 20. 10. 2004]
 a Bearbeitungskosten
 
 10 bis 200
@@ -2566,10 +2615,14 @@ Forstorganisation
 Bildung eines Waldreviers und Festlegung gebührenfrei
 des Revierbeitrages
 
+gebührenfrei
+
 7.2
 
 Genehmigung von technischen
 Forstverwaltungen
+
+gebührenfrei
 
 7.3
 
@@ -2602,36 +2655,18 @@ gebührenfrei
 
 8.
 
-Ausbildung
+Forstliche Bildung [Fassung vom 16. 10.
+2013]
 
-8.1
+8.1 bis 8.3
 
-Prüfungsgebühr für Lehrabschlussprüfung gebührenfrei
-
-8.2
-
-Ausstellung des Fähigkeitszeugnisses für
-Forstwarte
-
-8.3
-
-Genehmigung von Lehrverträgen [Fassung gebührenfrei
-
-gebührenfrei
-
-gebührenfrei
-
-gebührenfrei
-
-vom 24. 10. 2001]
+... [Aufgehoben am 16. 10. 2013]
 
 8.4
 
 Anerkennung der obligatorischen
 Grundausbildung [Fassung vom 27. 10.
 1999]
-
-Anhang II D
 
 –
 
@@ -2647,6 +2682,7 @@ Kurs
 
 gebührenfrei
 
+Anhang II D
 ... [Aufgehoben am 22. 11. 2003]
 Anhang II E [Fassung vom 20. 10. 2004]
 Gebührentarif des Amtes für Berner Wirtschaft (beco)
@@ -2689,6 +2725,8 @@ Arbeitszeitbewilligungen
 2.1
 
 Arbeitszeitbewilligungen
+
+140
 
 2.2
 
@@ -2757,10 +2795,6 @@ Bewilligung
 Wechsel der Stelle
 
 100
-
-140
-
-nach Zeitaufwand
 
 3.1.8
 
@@ -2832,6 +2866,10 @@ Bewilligungssperre
 
 Gastgewerbe
 
+nach Zeitaufwand
+
+nach Zeitaufwand
+
 4.1
 
 Allgemeine Anerkennung von
@@ -2864,9 +2902,6 @@ Kontingentszuteilung und
 120 bis 600
 Kontrolle der erstinstanzlichen
 Verfügungen [Fassung vom 9. 11.
-
-nach Zeitaufwand
-
 2011]
 
 6.
@@ -3051,8 +3086,6 @@ Anhänger je km
 
 1
 
-40
-
 8.4.3
 
 Transport von Geräten
@@ -3142,14 +3175,16 @@ Schwarzarbeit
 
 Wirtschaftsdaten
 
+40
+
+nach Zeitaufwand
+
 10.1
 
 Zusammenstellen und Auswerten 100 bis 500
 von Daten, sofern der
 Zeitaufwand grösser ist als eine
 Stunde; je Auswertung
-
-nach Zeitaufwand
 
 Anhang II F [Fassung vom 9. 11. 2011]
 Gebührentarif für Einsätze kantonaler Sonderstützpunkte sowie für Öl- und ABC-Wehr-Einsätze
@@ -3195,11 +3230,11 @@ Fahrzeugaufwand
 
 Grundgebühren
 a
-Einsatzleiterfahrzeug/Mannschaftstransportfahrzeuge mit
-Anschaffungswert CHF 10 000.– bis 100 000.–
 
 25
 
+Einsatzleiterfahrzeug/Mannschaftstransportfahrzeuge mit
+Anschaffungswert CHF 10 000.– bis 100 000.–
 b
 
 50
@@ -3257,11 +3292,11 @@ a
 Einsatzleiterfahrzeug/Mannschaftstransportfahrzeuge mit
 Anschaffungswert CHF 10 000.– bis 100 000.–
 b
+Strassenrettungsfahrzeuge/Pionierfahrzeuge/Löschfahrzeuge mit
+Anschaffungswert CHF 100 001.– bis 250 000.–
 
 80
 
-Strassenrettungsfahrzeuge/Pionierfahrzeuge/Löschfahrzeuge mit
-Anschaffungswert CHF 100 001.– bis 250 000.–
 c
 
 120
@@ -3319,6 +3354,9 @@ d
 3
 
 Sonderfahrzeuge mit Anschaffungswert ab CHF 600 001. –
+
+3.
+
 eÖl- und ABC-Wehr-Fahrzeug, gross, pro Kilometer
 
 3
@@ -3328,7 +3366,6 @@ fÖl- und ABC-Wehr-Fahrzeug, klein, pro Kilometer
 2
 
 gÖlwehrfahrzeug, pro Kilometer
-3.
 
 2
 
@@ -3384,6 +3421,7 @@ Anhang III [Fassung vom 24. 1. 2001]
 Gebührentarif der Gesundheits- und Fürsorgedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
+
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -3434,15 +3472,15 @@ Stellvertreter von Inhaberinnen und
 Inhabern einer
 Berufsausübungsbewilligung
 
-300 bis 600
-
-200 bis 600
-
 2.3
 
 Zulassung zur Tätigkeit zu Lasten
 der obligatorischen
 Krankenpflegeversicherung
+
+300 bis 600
+
+200 bis 600
 
 200 bis 600
 
@@ -3451,6 +3489,8 @@ Krankenpflegeversicherung
 2.4 [Fassung vom 24. 10. 2001]
 
 Betriebsbewilligungen
+
+300 bis 600
 
 2.5
 
@@ -3515,6 +3555,10 @@ Bewilligungen im Heilmittelbereich 300 bis 600
 
 ... [Aufgehoben am 19. 6. 2002]
 
+200 bis 600
+
+300 bis 600
+
 3.6 [Fassung vom 19. 6. 2002]
 
 Bewilligungen im
@@ -3528,12 +3572,6 @@ Inspektionen
 
 Ordentliche Inspektionen
 a
-
-300 bis 600
-
-200 bis 600
-
-300 bis 600
 
 300 bis 600
 
@@ -3578,8 +3616,6 @@ Sozialamt
 
 Betriebsbewilligungen für Heime
 
-200 bis 2000
-
 5.2
 
 Bewilligungen für die Betreuung
@@ -3587,6 +3623,9 @@ Bewilligungen für die Betreuung
 und Pflege von Personen in
 privaten Haushalten im
 Suchtbereich [Fassung vom 20. 10.
+
+200 bis 2000
+
 2004]
 
 5.3
@@ -3690,16 +3729,16 @@ Ordentliche Kontrolle
 
 2006]
 
+6.7.2 [Fassung vom 22. 11.
+2006]
+
+6.7.3 [Fassung vom 22. 11.
+
 50
 
 100 plus 1 Rp. pro Liter
 eingekellerten Wein, max. CHF
 800
-
-6.7.2 [Fassung vom 22. 11.
-2006]
-
-6.7.3 [Fassung vom 22. 11.
 
 Zusatzgebühr für ausserordentliche 100
 Kontrollen
@@ -3802,8 +3841,6 @@ Gebührenrahmen.
 Widerruf und Entzug von
 Bewilligungen
 
-nach Zeitaufwand
-
 9.4
 
 Die Gebühren für
@@ -3816,6 +3853,8 @@ sich grundsätzlich nach Zeit- und
 Arbeitsaufwand und können für die
 einzelnen Bereiche pauschaliert
 werden.
+
+nach Zeitaufwand
 
 Anhang IV A
 Gebührentarif der Justiz-, Gemeinde- und Kirchendirektion
@@ -4018,11 +4057,11 @@ Einzelfall bei ortsfesten Anlagen
 
 Sanierungsverfügung im Sinne
 
+nach Zeitaufwand
+
 entsprechen den bisherigen Ziffern des Umweltschutzgesetzes [SR
 2.15 bis 2.20]
 814.01]
-
-nach Zeitaufwand
 
 2.21 [Die Ziffern 2.16 bis 2.21
 
@@ -4464,13 +4503,13 @@ derselben juristischen Person,
 Kollektiv- oder
 Kommanditgesellschaft beträgt
 der Zuschlag
+
+20
+
 Ist gleichzeitig sowohl eine Firmaoder Namensänderung als auch
 eine Sitzverlegung
 einzuschreiben, ist die Gebühr nur
 einmal zu beziehen.
-
-20
-
 3.1.4
 
 Die Nachführung der
@@ -4582,14 +4621,15 @@ b
 bei jedem weiteren
 Grundstück zusätzlich
 
-20
-10
-
 Werden gestützt auf denselben
 Akt gleichzeitig mehrere
 Änderungen der Belastung eines
 Pfandrechts verlangt, ist die
 Gebühr nur einmal zu beziehen.
+
+20
+10
+
 3.3.4
 
 Die Gebühr für Änderungen im
@@ -4632,7 +4672,6 @@ Vor- und Anmerkungen
 Die Gebühr für die Einschreibung
 oder Änderung einer Vor- oder
 Anmerkung beträgt
-
 a
 
 für die Eröffnung oder
@@ -4650,10 +4689,6 @@ oder in den
 Beziehungsgruppen des
 Rechts
 
-50
-
-10
-
 Für die Bestimmung der Anzahl
 Grundstücke und Personen der
 Beziehungsgruppe oder der
@@ -4663,6 +4698,11 @@ belasteten Grundstück neu.
 Identische Personen werden pro
 Rechtsbeziehung jedoch nur
 einmal gezählt.
+
+50
+
+10
+
 3.5
 
 Widmung
@@ -4697,7 +4737,6 @@ weitere Grundstück derselben
 Eigentümerin, desselben
 Eigentümers oder derselben
 Eigentümergemeinschaft
-
 In der Gebühr für Auszüge aus
 dem Hauptbuch sind die Auszüge
 über die Bezugsgrundstücke
@@ -4717,7 +4756,7 @@ Alpen.
 4.2
 
 Die Gebühr für alle anderen
-10
+20 [Fassung vom 4. 9. 2013]
 unbeglaubigten Auszüge aus
 demelektronischen Grundbuch
 (z.B. Eigentümerregisterauszüge,
@@ -4737,12 +4776,11 @@ b
 
 für jede weitere Seite
 
-20
-1
-
 Die Maximalgebühr pro Beleg
 beträgt
 
+20
+1
 100
 
 4.4
@@ -4766,6 +4804,48 @@ mindestens
 
 50
 
+4.6 [Eingefügt am 4. 9. 2013]
+
+Gebühr für Grundpfandrechtlisten
+
+4.6.1 [Eingefügt am 4. 9. 2013]
+
+In Papierform
+a
+
+Grundgebühr, bis zu 10
+Seiten
+
+b
+
+für jede weitere Seite
+zusätzlich
+
+Die Maximalgebühr pro
+Grundpfandrechtliste beträgt
+4.6.2 [Eingefügt am 4. 9. 2013]
+
+200
+
+10
+
+500
+
+In elektronischer Form auf
+Speichermedium
+a
+
+Grundgebühr
+
+b
+
+Zeitaufwand zur Erstellung
+des Speichermediums pro
+(angefangene) halbe
+Stunde
+
+Die Maximalgebühr pro
+Grundpfandrechtliste beträgt
 5.
 
 Bescheinigungen,
@@ -4778,6 +4858,11 @@ Auf Antrag bestätigt das
 Grundbuchamt Einschreibungen
 oder Änderungen im Hauptbuch
 (Art. 25 Abs. 5 GBV).
+
+200
+50
+
+500
 
 20
 
@@ -8189,23 +8274,22 @@ Jahresgebühr im ersten Jahr pro rata
 temporis geschuldet.
 2.6
 
-Zugriff mit Informatikmitteln auf das
-Grundstückdateninformationssystem
+Zugriff mit Informatikmitteln auf
+Grundstückdateninformationssysteme
+[Fassung vom 4. 9. 2013]
+
+2.6.1 [Eingefügt am 4. 9. 2013] Grundstückdateninformationssystem
 GRUDIS je Kalenderjahr
-Die Jahresgebühr wird zu Beginn des
-Kalenderjahres fällig. Wird das
-Zugriffsrecht nicht auf Beginn des
-Kalenderjahres erteilt, ist die
-Jahresgebühr im ersten Jahr pro rata
-temporis geschuldet.
 a
 
-Banken und PostFinance
-[Fassung vom 25. 1. 2012]
+Banken, Pensionskassen und
+Versicherungen
 
-Bemessungsgrundlage der Gebühr ist
+Bemessungsgrundlage der Gebühr ist 0.01 Promille des
 das Hypothekarvolumen im Kanton
+Hypothekarvolumens,
 Bern, das heisst sämtliche
+mindestens jedoch 5 000
 Forderungen, die durch Grundstücke
 gedeckt werden, die im Kanton Bern
 liegen. Die Hypothekarforderungen
@@ -8214,30 +8298,22 @@ die festen Vorschüsse gegen
 hypothekarische Deckung.
 Massgebend ist das
 Hypothekarvolumen am 31.
-Dezember des Vorjahres.
-Hypothekarvolumen bis eine Milliarde 0.01 Promille des
-Franken
-Hypothekarvolumens,
-mindestens jedoch 5 000
-Hypothekarvolumen über eine
-Milliarde Franken
+Dezember des Vorjahres
 b
 
 Gebäudeversicherung
 
-0.008 Promille des
-Hypothekarvolumens
-5 000
-
 c
 
-Gemeinden [Fassung vom 17.
-10. 2012]
+Gemeinden
+
+5 000
+v
 
 Bemessungsgrundlage bildet die
-150 + P* 0.30
+150 + P * 0.30
 Anzahl der Gemeindemitglieder (P)
-am 31. Dezember des Vorjahres. Bei 10 000
+am 31. Dezember des Vorjahres. Bei
 Einwohnergemeinden entspricht P
 der mittleren Wohnbevölkerung
 gemäss Artikel 7 des Gesetzes vom
@@ -8245,6 +8321,9 @@ gemäss Artikel 7 des Gesetzes vom
 631.1]
 
 Die Gebühr beträgt höchstens
+
+10 000
+
 Der Zugriff für Gemeindeverbände ist
 gebührenfrei, sofern alle
 Mitgliedsgemeinden einen
@@ -8257,7 +8336,6 @@ d
 
 Nachführungsgeometerinnen
 und Nachführungsgeometer
-[Fassung vom 17. 10. 2012]
 
 Bemessungsgrundlage bildet die
 P * 0.065
@@ -8266,16 +8344,15 @@ Einwohner (P) am 31. Dezember des
 Vorjahres aller Gemeinden, deren
 amtliche Vermessung der
 Nachführungsgeometer bzw. die
-Nachführungsgeometerin nachführt. P
-entspricht der mittleren
+Nachführungsgeometerin nachführt.
+P entspricht der mittleren
 Wohnbevölkerung gemäss Artikel 7
 FILAG
 e
 
 Notarinnen oder Notare
-[Fassung vom 17. 10. 2012]
 
-Sind mehrere Notarinnen bzw. Notare
+Sind mehrere Notarinnen bzw. Notare 1 500
 in einem gemeinsamen Büro tätig, so
 berechnet sich die Gebühr nach der
 Anzahl aller im Notariatsregister
@@ -8294,29 +8371,27 @@ Notarinnen bzw. Notare, die
 zusätzlich in anderen Büros oder
 Zweigbüros praktizieren, entrichten
 nur eine Gebühr.
-
-1 500
-
 f
 
 Versorgungs- und
-Entsorgungswerke [Fassung
-vom 4. 5. 2011]
+Entsorgungswerke
 
 Bemessungsgrundlage bildet die
 Anzahl der durch das Werk
 versorgten Personen (P). Die Gebühr
 berechnet sich nach folgender
 Formel:
-36* √ P
+36 *√P
 Für die Anzahl der versorgten
 Personen sind die Verhältnisse am
 31. Dezember des Vorjahres
 massgebend.
 Die Gebühr beträgt mindestens
-Die Gebühr beträgt höchstens
 
 5 000
+
+Die Gebühr beträgt höchstens
+
 25 000
 
 Für Werke, deren Anzahl versorgter
@@ -8327,44 +8402,104 @@ beträgt die Gebühr
 
 g
 
-Bernische Pensionskasse und
-Bernische
-Lehrerversicherungskasse
-
-h
-
 Ausgleichskasse des Kantons
 Bern
 
-i
+h
 
-Organisationseinheiten der
-Bundesverwaltung [Eingefügt
-
-5 000
+Behörden des Bundes
 
 gebührenfrei
 
 3 000
 
-am 14. 10. 2009]
+2.6.2 [Eingefügt am 4. 9. 2013] Grundstückdateninformationssystem
+eGRIS (Terravis)
+a
+
+Banken, Pensionskassen und
+Versicherungen
+
+Elektronischer Auszug von
+Grundbuchdaten und Nutzung des
+elektronischen Geschäftsverkehrs
+
+0.01 Promille des
+Hypothekarvolumens,
+mindestens jedoch 5 000
+
+Bei Nutzung von eGRIS (Terravis)
+und GRUDIS ist nur eine Gebühr zu
+entrichten.
+b
+
+Urkundspersonen
+
+Elektronischer Auszug von
+Grundbuchdaten und Nutzung des
+elektronischen Geschäftsverkehrs.
+
+1 500
+
+Bei Nutzung von eGRIS (Terravis)
+und GRUDIS ist nur eine Gebühr zu
+entrichten.
+Elektronischer Auszug von
+Grundbuchdaten ohne Nutzung des
+elektronischen Geschäftsverkehrs:
+Gebühr pro heruntergeladenen
+Auszug
+
+8
+
+c
+
+Rechtsanwältinnen und
+Rechtsanwälte
+
+Elektronischer Auszug von
+Grundbuchdaten ohne Nutzung des
+elektronischen Geschäftsverkehrs:
+Gebühr pro heruntergeladenen
+Auszug
+d
+
+8
+
+Behörden des Bundes
+
+Elektronischer Auszug von
+Grundbuchdaten ohne Nutzung des
+elektronischen Geschäftsverkehrs:
+Gebühr pro heruntergeladenen
+Auszug
+
+8
+
+Bei Nutzung von eGRIS (Terravis)
+und GRUDIS ist nur eine Gebühr zu
+entrichten.
+
+3 000
 
 2.7
 
 Vorgefertigte Druckerzeugnisse
 
+40 bis 200
+
 2.8
 
 Spezialarbeiten
-Bearbeitungskosten pro Stunde
 
+Bearbeitungskosten pro Stunde
 2.9
 
 2.10
 
 2.11
 
-40 bis 200
+2.12 [Eingefügt am 18. 9.
 
 90
 
@@ -8409,8 +8544,6 @@ a
 
 Porto und Verpackung
 
-5 bis 25
-
 b
 
 Express und Fax
@@ -8424,6 +8557,26 @@ d
 
 Kleinbezüge
 
+5 bis 25
+5 bis 25
+50 bis 250 pro Tag
+
+10 bis 50
+
+ÖREB-Kataster
+
+2013]
+
+a
+
+Unbeglaubigter Auszug pro
+Grundstück
+
+b
+
+Beglaubigung anlässlich der
+Erstellung eines Auszugs
+
 3.
 
 Tarife des Amtes für Wasser und
@@ -8433,10 +8586,9 @@ Abfall [Fassung vom 29. 10. 2008]
 
 Subventionsrückforderungen
 
-5 bis 25
-50 bis 250 pro Tag
+50
 
-10 bis 50
+10
 
 120 bis 580
 
@@ -8458,10 +8610,9 @@ nach Wasserversorgungsgesetz
 nach WVG sowie Nutzung der
 Wasserkräfte und Gebrauchswasser
 nach Wassernutzungsgesetz (WNG)
+[Fassung vom 4. 5. 2011]
 
 120 bis 580
-
-[Fassung vom 4. 5. 2011]
 
 3.3.1
 
@@ -8511,6 +8662,8 @@ Baubewilligungen nach Art. 19 WNG: 120 bis 22 920
 1 Promille der Baukosten, zusätzlich:
 [Fassung vom 9. 11. 2011]
 
+3.3.6
+
 a
 
 Behandlung unerledigter,
@@ -8525,8 +8678,6 @@ Gesuch
 nach Zeitaufwand
 
 60
-
-3.3.6
 
 Weitere Verfügungen nach WNG und 120 bis 2300
 nach der
@@ -8577,13 +8728,14 @@ b
 
 mit Benützung Ladekran
 
+290
+360
+
 c
 
 mit Benützung Ladekran und
 Abstützrohren.
 
-290
-360
 390
 
 Langzeiteinsätze können pauschal
@@ -8634,13 +8786,11 @@ Umstellungen der Wehrtore aufgrund
 spezieller Begehren [Fassung vom 9.
 11. 2011]
 
+3.6
+
 a
 
 Grundpauschale
-
-170
-
-3.6
 
 b
 
@@ -8661,6 +8811,7 @@ zusätzlicher Aufwand während
 der Nacht pro Stunde (22 bis 6
 Uhr)
 
+170
 140
 
 170
@@ -8709,6 +8860,9 @@ zur Anwendung:
 
 3.9
 
+3.10 [Fassung vom 9. 11.
+2011]
+
 a
 
 Kleinkläranlagen
@@ -8729,16 +8883,6 @@ a
 
 Empfängerbewilligungen
 gemäss VeVa [SR 814.610]
-
-230 bis 580
-230 bis 920
-350 bis 920
-120 bis 920
-
-230 bis 3440
-
-3.10 [Fassung vom 9. 11.
-2011]
 
 b
 
@@ -8762,6 +8906,21 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
+Die Gebühr beträgt mindestens 500,
+maximal 20 000 Taxpunkte
+
+3.11 [Fassung vom 9. 11.
+2011]
+
+Tankanlagen
+
+230 bis 580
+230 bis 920
+
+350 bis 920
+120 bis 920
+
+230 bis 3440
 
 230 bis 1720
 
@@ -8772,14 +8931,6 @@ Materialentnahmen (pro 100 m3)
 120 bis 350
 
 2 bis 6
-
-Die Gebühr beträgt mindestens 500,
-maximal 20 000 Taxpunkte
-3.11 [Fassung vom 9. 11.
-
-Tankanlagen
-
-2011]
 
 a
 
@@ -8830,16 +8981,6 @@ Computerauszüge, je Adresse
 3.13
 
 Gewässer- und Bodenschutzlabor
-
-130 bis 3100
-
-290
-
-350
-120
-
-0,2 bis 0,6
-
 a
 
 Die Gebühr für
@@ -8869,6 +9010,15 @@ Erläuterungen zu den
 zahlenmässigen Ergebnissen
 werden dem Aufwand
 entsprechend festgesetzt.
+
+130 bis 3100
+
+290
+
+350
+120
+
+0,2 bis 0,6
 
 d
 
@@ -8940,6 +9090,7 @@ Bearbeitungsgebühr
 b
 
 Wasserbaupolizeibewilligungen
+
 120
 –
 
@@ -8986,12 +9137,13 @@ gemäss Art. 38 WBV [BSG
 
 Pauschal-/Grundgebühr
 
-300 bis 2000
 –
 
-f
-
 Bearbeitungsgebühr
+
+300 bis 2000
+
+f
 
 Unterirdische
 Inanspruchnahme von
@@ -9054,7 +9206,6 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
-
 120
 –
 
@@ -9114,7 +9265,6 @@ Anhang IX
 Gebührentarif für die Regierungsstatthalterämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
-
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -9227,6 +9377,8 @@ Bewilligung eines
 Rechnungsrufes ausserhalb
 eines öffentlichen Inventars
 
+50
+
 4.8
 
 Anordnung eines Steuerinventars
@@ -9235,9 +9387,6 @@ Anordnung eines Steuerinventars
 Inventars [BSG 214.431.1])
 [Fassung vom 19. 10. 2005] bei
 einem Rohvermögen:
-
-50
-
 von über Fr. 25 000.– bis Fr. 200 100
 000.–
 von über Fr. 200 000.– bis Fr.
@@ -9313,7 +9462,6 @@ von über Fr. 500 000.– bis Fr. 1
 
 von über Fr. 1 000 000.– bis Fr. 2 450
 000 000.–
-
 von über Fr. 2 000 000.–
 4.11
 
@@ -9763,7 +9911,6 @@ höchstens 3000 Taxpunkte.
 Bruchteile von mehr als 500 000
 Franken werden als ganze Million
 gerechnet.
-
 Für die Gebührenfestsetzung ist
 das Einzelvermögen der
 betreuten Person massgebend,
@@ -9833,20 +9980,20 @@ einer unbilligen Härte für die
 betroffene Person, ganz oder
 teilweise erlassen werden.
 
-50 bis 500
-
 Anhang
 22.2.1995 V
 BAG 95–24, in Kraft am 1. 5. 1995
 Änderungen
 9.8.1995 V
+
+50 bis 500
+
 über die Ausbildung von Lehrkräften und Sachverständigen der Erziehungs- und Bildungswissenschaften,
 BAG 95–48 (Art. 15), in Kraft am 1. 10. 1995
 20.9.1995 V
 über die Fischerei, BAG 95–63 (Art. 16), in Kraft am 1. 1. 1996
 18.10.1995 V
 BAG 95–86, in Kraft am 1. 1. 1996
-
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
@@ -9892,6 +10039,7 @@ BAG 98–2, in Kraft am 1. 2. 1998
 BAG 98–7, in Kraft am 1. 4. 1998
 1.4.1998 V
 BAG 98–20, in Kraft am 1. 7. 1998
+
 17.6.1998 V
 über Forschungsuntersuchungen am Menschen, BAG 98–44 (Art. 25), in Kraft am 1. 9. 1998
 24.6.1998 V
@@ -9899,7 +10047,6 @@ BAG 98–45, in Kraft am 1. 10. 1998
 Übergangsbestimmungen:
 Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom 22. Februar 1995 über
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
-
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
@@ -9945,12 +10092,12 @@ BAG 01–16, in Kraft am 1. 2. 2001
 24.10.2001 V
 BAG 01–75, in Kraft am 1. 1. 2001 bzw. am 1. 8. 2001 und am 1. 1. 2002
 II.
+
 Übergangsbestimmungen
 1. Betreffend die modulare Weiterbildung Landwirtschaft und Hauswirtschaft gilt für Teilnehmende
 des Wintersemesters 2001/2002 die bis zum 31. Dezember 2001 gültige Regelung.
 2. Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002
 gebührenfrei.
-
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
@@ -9997,13 +10144,13 @@ BAG 03–88, in Kraft am 1. 1. 2004
 22.11.2003 V
 BAG 03–96, in Kraft am 1. 1. 2004
 3.12.2003 V
+
 über die Steuerung von Finanzen und Leistungen, BAG 04–33 (Art. 197), in Kraft am 1. 1. 2005
 17.3.2004 V
 BAG 04–24, in Kraft am 1. 7. 2004
 23.6.2004 V
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität, BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
-
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
 20.10.2004 V
@@ -10050,12 +10197,12 @@ Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 1. 2007
 BAG 06–114, in Kraft am 1. 11. 2006
 25.10.2006 V
 über Produktion und Vermarktung in der Landwirtschaft, BAG 06–117 (II.), in Kraft am 1. 1. 2007
+
 25.10.2006 V
 über die Sportschiessanlagen, BAG 06–115 (Art. 13), in Kraft am 1. 1. 2007
 22.11.2006 V
 BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
-
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
@@ -10103,12 +10250,12 @@ BAG 09–91, in Kraft am 1. 11. 2009
 12.8.2009 V
 über das Einbürgerungsverfahren, BAG 09–92 (II.), in Kraft am 1. 1. 2010
 14.10.2009 V
+
 über das Grundstückdateninformationssystem, BAG 09–118 (II.), in Kraft am 1. 1. 2010
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
 21.10.2009 V
 Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
-
 21.10.2009 V
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
 1. 2010
@@ -10154,13 +10301,23 @@ BAG 12–15, in Kraft am 1. 4. 2012
 23.5.2012 EV
 zum eidgenössischen Ausweisgesetz, BAG 12–45 (II.), in Kraft am 1. 8. 2012
 4.7.2012 V
+
 Fleischkontrollverordnung, BAG 12–60 (II.), in Kraft am 1. 1. 2013
 19.9.2012 V
 über den Tierschutz und die Hunde, BAG 12–92 (II.), in Kraft am 1. 1. 2013
 17.10.2012 V
 über das Grundstückdateninformationssystem, BAG 12–86 (II.), in Kraft am 1. 1. 2013
-
 24.10.2012 V
 über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
 5.12.2012 V
 über das Prostitutionsgewerbe, BAG 13–7 (Art. 10), in Kraft am 1. 4. 2013
+4.9.2013 V
+BAG 13–72, in Kraft am 1. 1. 2014
+18.9.2013 V
+über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 13–73 (II.), in Kraft am 1. 1.
+2014
+18.9.2013 EV
+zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen,
+BAG 13–80 (Art. 9), in Kraft am 1. 1. 2014
+16.10.2013 V
+Kantonale Waldverordnung, BAG 13–83 (II.), in Kraft am 1. 1. 2014
