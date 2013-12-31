@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "783.211"
 title: "Verordnung über Seilbahnen und Skilifte"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/82472/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/188273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16725"
 format: "pdf-layout"
 ---
@@ -139,27 +139,29 @@ Der Betreiber muss für sämtliche Anlagen, die dem Konkordat unterstehen, eine 
 
 Die Erhebung von Gebühren für den Erlass von Verfügungen, welche sich aus der Anwendung dieser Verordnung ergeben, richtet sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^6]
 
-###### § 17 Rechtsschutz
+###### § 17[^7] Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, gelten die Rechtsmittel nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974.[^7]
+<sup>1</sup> Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, gelten die Rechtsmittel nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974.[^8]
 
 <sup>2</sup> Vorbehalten bleiben die Rechtsmittel nach dem Planungs- und Baugesetz.
 
 ###### § 18 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Bau und Betrieb von Luftseilbahnen vom 29. September 1934[^8] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über den Bau und Betrieb von Luftseilbahnen vom 29. September 1934[^9] aufgehoben.
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. November 2012 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. November 2012 in Kraft.[^10]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
 
-[^1]: GS 23-56.
+[^1]: GS 23-55 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 783.110.
 [^3]: SR 743.011.
 [^4]: GS 13-671 mit Änderungen vom 16. November 1991, vom 5. Dezember 1995, vom 11. November 1999 und vom 2. November 2006.
 [^5]: SRSZ 400.100.
 [^6]: SRSZ 173.111.
-[^7]: SRSZ 234.110.
-[^8]: GS 11-268.
+[^7]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^8]: SRSZ 234.110.
+[^9]: GS 11-268.
+[^10]: Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
