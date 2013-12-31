@@ -1,65 +1,62 @@
 ---
 jurisdiction: "FR"
 number: "631.48"
-title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2013"
+title: "Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24645/de"
+version: "2014-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.48/versions/5301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
-format: "pdf"
+format: "lexwork"
 ---
 
 631.48
-Verordnung
-vom 23. Oktober 2012
 
-über die abziehbaren Prämien der Kranken- und
-Unfallversicherung für die Steuerperiode 2013
+Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien
+
+vom 11.11.2013 (Fassung in Kraft getreten am 01.01.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 34 Abs. 1 Bst. g des Gesetzes vom 6. Juni 2000 über
-die direkten Kantonssteuern (DStG);
+
+gestützt auf Artikel 34 Abs. 1 Bst. g des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
+
 in Erwägung:
-Der Staatsrat bestimmt für jede Versicherungskategorie die abziehbaren
-Pauschalprämien der Kranken- und Unfallversicherung und stützt sich
-dabei auf das vom Bundesamt für Gesundheit (BAG) veröffentlichte
-Zahlenmaterial.
-Die Pauschalbeträge entsprechen den kantonalen Durchschnittsprämien der
-Krankenpflege-Grundversicherung (mit Unfall), aufgerundet auf die
-nächsten zehn Franken. Es ist zu bemerken, dass die kantonalen
-Durchschnittsprämien für das Jahr 2013 im Vergleich zum Vorjahr für
-Erwachsene um 1,6 % und für junge Erwachsene um 3,7 % ansteigen.
-Obschon die kantonalen Durchschnittsprämien für Kinder um 3 % sinken,
-will der Staatsrat den für die letzte Steuerperiode gewährten Abzug
-beibehalten, d.h. 1040 Franken.
+
+Der Staatsrat bestimmt für jede Versicherungskategorie die abziehbaren Pauschalprämien der Kranken- und Unfallversicherung und stützt sich dabei auf das vom Bundesamt für Gesundheit (BAG) veröffentlichte Zahlenmaterial.
+
+Im Zuge der Struktur- und Sparmassnahmen zur Verbesserung des Finanzhaushaltes des Staates Freiburg will der Staatsrat die abziehbaren Pauschalprämien auf dem Stand der Beträge für 2013 einfrieren.
+
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Für die Steuerperiode 2013 werden die abziehbaren Prämien an die
-Kranken- und Unfallversicherung für jede Versicherungsgruppe pauschal
-wie folgt festgesetzt:
-Fr. pro Jahr
 
-a) für die Erwachsenen
-b) für die jungen Erwachsenen in Ausbildung
-(ab vollendetem 18. Altersjahr bis 25. Altersjahr),
-die unterhalten werden
+###### Art. 1
 
-4 380.–
-4 040.–
-1
+<sup>1</sup> Die abziehbaren Kranken- und Unfallversicherungsprämien werden für die einzelnen Versicherungsgruppen pauschal wie folgt festgesetzt:
 
-631.48
-c) für die Kinder (bis zum vollendeten 18. Altersjahr),
-die unterhalten werden
+- a) für die Erwachsenen: 4380 Franken pro Jahr;
+- b) für die jungen Erwachsenen in Ausbildung (ab vollendetem 18. Altersjahr bis 25. Altersjahr), die unterhalten werden: 4040 Franken pro Jahr;
+- c) für die Kinder (bis zum vollendeten 18. Altersjahr), die unterhalten werden: 1040 Franken pro Jahr.
 
-1 040.–
+###### Art. 2
 
-Art. 2
-Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund
-des Alters am 31. Dezember 2013 oder am Ende der Steuerpflicht
-festgelegt.
-Art. 3
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+<sup>1</sup> Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund des Alters am 31. Dezember des Steuerjahrs oder am Ende der Steuerpflicht festgelegt.
 
-2
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung gilt ab der Steuerperiode 2014.
+
+<sup>2</sup> Sie tritt am 1. Januar 2014 in Kraft.
+
+2013_104
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.11.2013 | Erlass | Grunderlass | 01.01.2014 | 2013_104 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.11.2013 | 01.01.2014 | 2013_104 |
