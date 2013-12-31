@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50610/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/50613/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Circolo di Avers con il Comune di Avers;
 
 2008; M del 27 maggio 2008, 67; PGC 2008/2009, 69; entrata in vigore il 1°
 gennaio 2009
-1.1.2013
+1.1.2014
 
 1
 
@@ -120,7 +120,7 @@ vigore il 1° gennaio 2009
 
 2
 
-1.1.2013
+1.1.2014
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
@@ -181,7 +181,7 @@ entrata in vigore il 1° gennaio 2010
 8) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava aggregati a formare
 il Comune di Val Monastero; DGC del 28 agosto 2008; M del 3 giugno 2008,
 167; PGC 2008/2009, 78; entrata in vigore il 1° gennaio 2009
-1.1.2013
+1.1.2014
 
 3
 
@@ -240,7 +240,7 @@ PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
 
 4
 
-1.1.2013
+1.1.2014
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
@@ -281,7 +281,7 @@ entrata in vigore il 1° gennaio 2009
 5) Praden e Tschiertschen aggregati a formare il Comune di Tschiertschen-Praden;
 DGC del 9 dicembre 2008; M del 9 settembre 2008, 681; PGC 2008/2009, 430;
 entrata in vigore il 1° gennaio 2009
-1.1.2013
+1.1.2014
 
 5
 
@@ -347,7 +347,7 @@ Antönien; DGC del 1° set. 2006, M del 30 mag. 2006, 331, PGC 2006/2007,
 
 6
 
-1.1.2013
+1.1.2014
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
@@ -359,23 +359,18 @@ Circolo di Seewis con i Comuni di Fanas 2), Seewis 3) e Valzeina 4).
 
 XI.
 1.
-2.
 
 110.200
 
 Distretto della Surselva comprendente:
 Circolo di Disentis con i Comuni di Breil/Brigels, Disentis/Mustér,
 Medel (Lucmagn), Schlans 5), Sumvitg, Tujetsch e Trun 6);
-Circolo di Ilanz con i Comuni di Castrisch, Falera, Flond 7), Ilanz,
-Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schluein,
-Schnaus, Sevgein, Valendas 8) e Versam 9);
 
 1) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
 
 7 dicembre 2010; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
 vigore il 1° gennaio 2011
-2)
-Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
+2) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
 7 dicembre 2010; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
 vigore il 1° gennaio 2011
 3) Seewis im Prättigau
@@ -388,16 +383,7 @@ vigore il 1° gennaio 2011
 6) Schlans e Trun aggregati a formare il Comune di Trun; DGC del 7 dicembre
 2011; M del 9 agosto 2011, 931; PGC 2011/2012, 462; entrata in vigore il
 1° gennaio 2012
-7) Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
-dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
-vigore il 1° gennaio 2009
-8) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
-DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
-entrata in vigore il 1° gennaio 2013.
-9) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
-DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
-entrata in vigore il 1° gennaio 2013
-1.1.2013
+1.1.2014
 
 7
 
@@ -405,16 +391,71 @@ entrata in vigore il 1° gennaio 2013
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
+2.
+
+Circolo di Ilanz con i Comuni di Castrisch 1), Falera, Flond 2),
+Ilanz 3), Laax, Ladir 4), Luven 5), Pitasch 6), Riein 7), Ruschein 8),
+Sagogn, Schluein, Schnaus 9), Sevgein 10), Valendas 11) e Versam 12);
+
+1) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+2) Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
+dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
+vigore il 1° gennaio 2009
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+4) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+5) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+6) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+7) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014.
+8) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+9) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+10) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+11) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
+DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
+entrata in vigore il 1° gennaio 2013
+12) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
+DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
+entrata in vigore il 1° gennaio 2013
+
+8
+
+1.1.2014
+
+Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+
 3.
 
-4.
-5.
+110.200
 
-Circolo della Lumnezia/Lugnez con i Comuni di Camuns 1), Cumbel 2), Duvin, Degen 3), Lumbrein 4), Morissen 5), St. Martin, Surcasti 6), Surcuolm 7), Tersnaus 8), Uors-Peiden 9), Vals, Vignogn 10),
-Vella 11) e Vrin 12);
-Circolo di Ruis con i Comuni Andiast, Obersaxen, Pigniu, Rueun,
-Siat e Waltensburg/Vuorz;
-Circolo di Safien con i Comuni di Safien 13) e Tenna 14).
+Circolo della Lumnezia/Lugnez con i Comuni di Camuns 1), Cumbel 2), Duvin 3), Degen 4), Lumbrein 5), Morissen 6), St. Martin, SurSurcasti 7), Surcuolm 8), Tersnaus 9), Uors-Peiden 10), Vals,
+Vignogn 11), Vella 12) e Vrin 13);
 
 1) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
 
@@ -423,52 +464,59 @@ Suraua; DGC del 27 novembre 2001; M dell'11 settembre 2001, 407, PGC
 2) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
-3) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
-formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
-2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
 4) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
 5) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
-6) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-Suraua; vedi nota per Camuns
-7)
-Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
-dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
-vigore il 1° gennaio 2009
-8) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-Suraua; vedi nota per Camuns
-9) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-Suraua; vedi nota per Camuns
-10) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
+6) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
+7) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
+8) Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
+dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
+vigore il 1° gennaio 2009
+9) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
+10) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
 11) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
 12) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
 formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
 2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
-13) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
-DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
-entrata in vigore il 1° gennaio 2013
-14) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
-DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
-entrata in vigore il 1° gennaio 2013
+13) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella e Vrin aggregati a
+formare il Comune di Lumnezia; DGC del 5 dicembre 2012; M del 28 agosto
+2012, 667; PGC 2012/2013, 505; entrata in vigore il 1° gennaio 2013
+1.1.2014
 
-8
-
-1.1.2013
-
-Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+9
 
 110.200
 
+Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+
+4.
+5.
+
+Modifiche
+
+Capoluogo del
+distretto
+
+Circolo di Ruis con i Comuni di Andiast, Obersaxen, Pigniu 1),
+Rueun 2), Siat 3) e Waltensburg/Vuorz;
+Circolo di Safien con i Comuni di Safien 4) e Tenna 5).
+
 Art. 2
-1
-Le prescrizioni della legge cantonale sui comuni 1) relative alla fusione Modifiche
+Le prescrizioni della legge cantonale sui comuni 6) relative alla fusione
 di comuni e alla determinazione e modifica dei confini comunali sono
 applicate per analogia ai circoli appartenenti allo stesso distretto.
 2
@@ -477,9 +525,11 @@ stato per il distretto.
 3
 Modifiche nella composizione dei distretti possono avvenire soltanto
 tramite una revisione della presente legge.
+1
+
 Art. 3
-I distretti sono autorizzati a designare, tramite votazione popolare, il Capoluogo del
-proprio capoluogo. Se almeno il 10 per cento di tutti i comuni facenti distretto
+I distretti sono autorizzati a designare, tramite votazione popolare, il
+proprio capoluogo. Se almeno il 10 per cento di tutti i comuni facenti
 parte del distretto lo richiedono, deve essere indetta una votazione
 popolare.
 2
@@ -491,6 +541,35 @@ ogni comune, in cui si gestisce l'amministrazione del tribunale
 distrettuale, è capoluogo.
 1
 
+1) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+2) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein e Siat aggregati a formare il Comune di Ilanz/Glion; DGC del
+21 ottobre 2013; M del 18 giugno 2013, 135; PGC 2013/2014, 203; entrata in
+vigore il 1° gennaio 2014
+4) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
+DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
+entrata in vigore il 1° gennaio 2013
+5) Safien, Tenna, Valendas e Versam aggregati a formare il Comune di Safiental;
+DGC del 23 ottobre 2012; M del 3 luglio 2012, 613; PGC 2012/2013, 249;
+entrata in vigore il 1° gennaio 2013
+6) CSC 175.050
+
+10
+
+1.1.2014
+
+Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+
+110.200
+
 Art
 4
 Con l'entrata in vigore della presente legge viene abrogata l‘omonima Abrogazione del
@@ -498,8 +577,6 @@ diritto finora
 legge del 1o aprile 1851.
 vigente
 
-1) CSC 175.050
+1.1.2014
 
-1.1.2013
-
-9
+11
