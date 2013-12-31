@@ -4,22 +4,22 @@ sr: "455.110.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/610"
 title: "Ordinanza dell'USAV del 27 agosto 2008 sulla detenzione di animali da reddito e di animali domestici (Ordinanza sugli animali da reddito e domestici)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20081001-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/610/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-610-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza dell’UFV
-sulla detenzione di animali da reddito e
-di animali domestici
+Ordinanza dell’USAV
+sulla detenzione di animali da reddito
+e di animali domestici1
 
 455.110.1
 
-del 27 agosto 2008 (Stato 1° ottobre 2008)
+del 27 agosto 2008 (Stato 1° gennaio 2014)
 
-L’Ufficio federale di veterinaria,
-visto l’articolo 209 capoverso 1 dell’ordinanza del 23 aprile 20081
-sulla protezione degli animali (OPAn),
+L’Ufficio federale di sicurezza alimentare e di veterinaria (USAV),
+visto l’articolo 209 capoverso 1 dellʼordinanza del 23 aprile 20082 sulla protezione
+degli animali (OPAn),3
 ordina:
 
 Capitolo 1: Oggetto e campo d’applicazione
@@ -50,21 +50,29 @@ sioni massime dei fori, nonché le larghezze minime delle traverse per i pavimen
 perforati destinati a bovini delle diverse categorie di peso.
 2 Le coperture perforate del canale del colaticcio, come le grate profilate a T o le
 grate a nido d’ape, non possono essere utilizzate su vaste superfici bensì solo limitatamente alla larghezza di un elemento.
+
+RU 2008 4325
+1
+Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+2
+RS 455.1
+3
+Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+
+1
+
+455.110.1
+
+Protezione della natura e del paesaggio
+
 3 Nelle stalle di nuova realizzazione destinate alla stabulazione libera o negli annessi
 
 parchetti all’aperto l’uso di grate con barre rotonde non è consentito.
 4 Gli yak non possono essere tenuti su grate in calcestruzzo o su pavimenti alveolati.
 
-RU 2008 4325
-1
-RS 455.1
-
-1
-
-455.110.1
 Art. 4
-
-Protezione della natura e del paesaggio
 
 Pavimenti perforati per suini
 
@@ -118,19 +126,19 @@ trovare posto contemporaneamente. Se un riparo serve unicamente alla protezione
 contro umidità e freddo e al suo interno gli animali non vengono foraggiati, per i
 bovini, gli ovini e i caprini la superficie del riparo deve corrispondere almeno a
 quelle stabilite all’allegato 2, tabelle 1–3.
+
+2
+
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
+
+455.110.1
+
 2 Se nella regione d’estivazione il riparo non dispone della superficie richiesta, in
 
 caso di condizioni meteorologiche estreme occorre garantire mediante provvedimenti adeguati che il bisogno di riposo e di protezione degli animali sia soddisfatto.
 3 Il terreno dei settori in cui gli animali sostano abitualmente non deve essere fango-
 
 so o fortemente inquinato da feci o urina.
-
-2
-
-Detenzione di animali da reddito e di animali domestici
-
-455.110.1
-
 4 Il foraggio somministrato ad integrazione del pascolo deve soddisfare gli usuali
 
 requisiti in materia di qualità e igiene. Se necessario, a tale scopo occorre installare
@@ -155,8 +163,17 @@ appropriata.
 lati prima del parto e nelle prime due settimane successive al parto devono sempre
 disporre di un ricovero accessibile.
 
-Sezione 3: Registro delle uscite
+Sezione 3: Uscita4
+Art. 7a5
+
+Periodo di foraggiamento invernale
+
+Per periodo di foraggiamento invernale si intende il periodo dal 1° novembre al
+30 aprile.
 Art. 8
+
+Registro delle uscite6
+
 1 Le uscite di bovini e caprini tenuti legati nonché di cavalli devono essere annotate
 
 nel registro entro tre giorni.
@@ -165,6 +182,23 @@ nel registro entro tre giorni.
 
 mente la possibilità di uscire, l’annotazione nel registro delle uscite deve riportare
 soltanto il primo e l’ultimo giorno di tale periodo.
+4
+5
+6
+
+Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+Introdotto dal n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+Introdotta dal n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+
+3
+
+455.110.1
+
+Protezione della natura e del paesaggio
+
 4 Per i cavalli che hanno costantemente accesso ad un’area di uscita con una super-
 
 ficie minima conforme all’allegato 1, tabella 7, numero 31 OPAn, non è richiesta la
@@ -173,12 +207,6 @@ tenuta di un registro delle uscite.
 
 OPAn devono essere annotate indicandone il motivo e, per le situazioni di cui alle
 lettere c e d, il luogo e le circostanze.
-
-3
-
-455.110.1
-
-Protezione della natura e del paesaggio
 
 Capitolo 3: Bovini
 Sezione 1: Detenzione di vitelli
@@ -224,10 +252,17 @@ Dispositivi d’attacco
 
 a.
 
-consentire sufficiente movimento in senso longitudinale affinché l’alzata e il
-coricamento degli animali, nonché il loro arretramento per defecare e urinare, possano avvenire secondo il comportamento caratteristico della loro
-specie;
+4
 
+consentire sufficiente movimento in senso longitudinale affinché l’alzata e il
+coricamento degli animali, nonché il loro arretramento per defecare e uri-
+
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
+
+455.110.1
+
+nare, possano avvenire secondo il comportamento caratteristico della loro
+specie;
 b.
 
 consentire sufficiente movimento in senso verticale, affinché i bovini stando
@@ -237,14 +272,7 @@ quando si leccano.
 2 Non sono permesse nuove installazioni di collari rigidi o collari di acciaio elastico.
 
 I collari di questo tipo difettosi vanno sostituiti con dispositivi d’attacco adeguati.
-
-4
-
-Detenzione di animali da reddito e di animali domestici
-
 Art. 13
-
-455.110.1
 
 Uscita per i tori riproduttori tenuti legati
 
@@ -290,6 +318,12 @@ gomma, utilizzate per aumentare la lunghezza del giaciglio, possono essere appli
 soltanto per aumentare la lunghezza prevista all’allegato 1, tabella 1, numero 12
 OPAn.
 
+5
+
+455.110.1
+
+Protezione della natura e del paesaggio
+
 Sezione 3: Stabulazione libera
 Art. 16
 
@@ -303,12 +337,6 @@ all’allegato 1, tabella 1, numeri 322 e 323 OPAn.
 2 Per i bovini di peso superiore a 400 kg, il battifianco deve trovarsi ad una distanza
 
 di almeno 40 cm dalla superficie di riposo.
-5
-
-455.110.1
-
-Protezione della natura e del paesaggio
-
 3 Le parti del cordolo posteriore e del cordolo anteriore rivolte verso l’animale
 
 devono essere arrotondate o smussate con un taglio obliquo. Il cordolo posteriore, il
@@ -360,11 +388,18 @@ possono essere tenuti al massimo 2,5 animali per posta di foraggiamento.
 salva l’immobilizzazione di singoli animali sotto sorveglianza, l’uso di
 rastrelliere catturanti è concesso soltanto se ogni animale ha a disposizione almeno
 una posta di foraggiamento.
-Art. 19
+
+6
+
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
+
+Art. 197
+
+455.110.1
 
 Abbeveratoi a tettarella
 
-Per l’abbeverata non è consentito l’impiego di abbeveratoi a tettarella.
+Per l’abbeverata non è consentito l’impiego di abbeveratoi a tettarella o a succhiotto
 Art. 20
 
 Box parto per bovini
@@ -373,11 +408,6 @@ Il settore espressamente previsto per il parto (box parto per bovini) consiste i
 box a stabulazione libera provvisto di lettiera. La sua superficie deve essere di
 almeno 10 m2 e la sua larghezza di almeno 2,5 m. Per i parti in gruppo, la superficie
 deve essere di 10 m2 per animale.
-6
-
-Detenzione di animali da reddito e di animali domestici
-
-455.110.1
 
 Sezione 4: Requisiti specifici per la detenzione di bufali e yak
 Art. 21
@@ -407,6 +437,9 @@ agli animali venga assicurata la possibilità di ingerire tale quantità tramite
 2 In caso di alimentazione ad libitum è previsto il numero di poste di foraggiamento
 
 seguente:
+
+7
+
 a.
 
 con distributori automatici di mangime secco: una posta per cinque animali;
@@ -421,7 +454,15 @@ c.
 con distributori automatici di mangime liquido per più di tre poste di foraggiamento nonché con distributori automatici di mangime liquido tramite
 condotto: una posta per dieci animali;
 
+Nuovo testo giusta il n. I dell’O dell’USAV del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3787).
+
+7
+
+455.110.1
 d.
+
+Protezione della natura e del paesaggio
 
 con tutti gli altri sistemi di foraggiamento: secondo le condizioni per
 l’autorizzazione di impianti di stabulazione fabbricati in serie.
@@ -437,13 +478,6 @@ contatto, come i bordi in lamiera degli apparecchi di mescolatura o di dosaggio,
 devono essere curvate o smussate in altro modo. I punti di saldatura non possono
 presentare asperità taglienti. Le sbavature prodotte dalla zincatura devono essere
 levigate.
-
-7
-
-455.110.1
-
-Protezione della natura e del paesaggio
-
 5 La distanza tra gli elementi divisori nel trogolo dei sistemi di foraggiamento deve
 
 offrire spazio sufficiente per il grugno degli animali. Sono considerati elementi
@@ -488,7 +522,14 @@ nel sistema di detenzione con casse per il riposo la superficie di riposo
 all’interno di queste ultime non corrisponde ai requisiti minimi di cui all’allegato 1,
 tabella 3, numeri 32, 321–323 OPAn, è necessario che all’esterno delle casse per il
 riposo vi sia una superficie di riposo sufficiente per soddisfare detti requisiti.
+
+8
+
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
+
 Art. 26
+
+455.110.1
 
 Box parto per suini
 
@@ -501,13 +542,6 @@ i motivi per cui ciò è avvenuto.
 
 trasportato dalla scrofa con il grugno. Sono inadatti alla costruzione del giaciglio i
 materiali come trucioli, segatura, pezzi di carta di giornale o paglia trinciata.
-
-8
-
-Detenzione di animali da reddito e di animali domestici
-
-455.110.1
-
 3 A partire dal 112° giorno di gravidanza fino e compreso il primo giorno dopo il
 
 parto, deve essere fornito quotidianamente materiale adatto per la costruzione del
@@ -561,6 +595,13 @@ avere la possibilità di rinfrescarsi.
 calore geotermici, condizionatori dell’aria, impianti di raffreddamento del suolo,
 impianti di nebulizzazione o impianti per il raffrescamento degli animali per mezzo
 dell’umidità come le docce o le aree fangose.
+
+9
+
+455.110.1
+
+Protezione della natura e del paesaggio
+
 3 Con una temperatura atmosferica di 25 °C all’ombra o superiore, i suini tenuti
 all’aperto devono disporre di un’area fangosa e in caso di forte irraggiamento solare
 di una superficie ombrosa sufficientemente vasta fuori dalle capannine per il riposo.
@@ -570,12 +611,6 @@ Art. 29
 Levigatura della punta dei denti
 
 La punta dei denti dei lattonzoli può essere levigata soltanto utilizzando gli apparecchi specificamente destinati a tale scopo, muniti dell’apposita pietra abrasiva.
-
-9
-
-455.110.1
-
-Protezione della natura e del paesaggio
 
 Capitolo 5: Ovini e caprini
 Art. 30
@@ -608,6 +643,9 @@ Art. 32
 
 considerate estreme condizioni meteorologiche o del terreno ai sensi
 dell’articolo 61 capoverso 3 OPAn:
+
+10
+
 a.
 
 suolo fangoso a causa di forti precipitazioni;
@@ -620,7 +658,11 @@ c.
 
 vento tempestoso;
 
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
+
 d.
+
+455.110.1
 
 presenza di lastre di ghiaccio, con conseguente rischio di cadute nell’area di
 uscita.
@@ -628,12 +670,6 @@ uscita.
 2 In caso di presenza di numerosi insetti le uscite vanno rinviate alle ore notturne o
 
 alle prime ore del mattino.
-
-10
-
-Detenzione di animali da reddito e di animali domestici
-
-455.110.1
 
 Capitolo 8: Conigli
 Art. 33
@@ -666,7 +702,7 @@ Allegato 1
 
 Larghezza delle fessure e dimensioni dei fori
 dei pavimenti perforati
-12 Bovini
+18 Bovini
 Tipo di pavimenti perforati
 
 Categoria di peso degli animali
@@ -719,7 +755,7 @@ Più di 400 kg
 
 La lunghezza delle celle non può superare i 90 mm.
 
-2
+8
 
 RU 2009 5389
 
@@ -728,9 +764,9 @@ RU 2009 5389
 28
 22
 
-455.110.1
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
 
-Detenzione di animali da reddito e di animali domestici
+455.110.1
 
 2 Suini
 Tipo di pavimenti perforati
@@ -961,7 +997,7 @@ Per le femmine è determinante il peso in condizioni di non gravidanza.
 
 455.110.1
 
-Detenzione di animali da reddito e di animali domestici
+Detenzione di animali da reddito e di animali domestici. O dell’USAV
 
 Allegato 3
 (art. 16 cpv. 1)
