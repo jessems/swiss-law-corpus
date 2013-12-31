@@ -1,65 +1,58 @@
 ---
 jurisdiction: "ZH"
 number: "852.23"
-title: "Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten"
+title: "Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/128779/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "pdf"
 ---
 
-Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 852.23
 
 Verordnung
-über die Vermittlung von Pflegeplätzen
-und die Bewilligung von Kinder- und Jugendheimen,
-Kinderkrippen und Kinderhorten
+über die Bewilligungen im Bereich
+der ausserfamiliären Betreuung (V BAB)11
 (vom 25. Januar 2012)1, 2
 Der Regierungsrat,
-gestützt auf Art. 1 und 13 ff. der Verordnung über die Aufnahme von
-Kindern zur Pflege und Adoption vom 19. Oktober 19775 sowie §§ 10 a
-und 12 des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom 1. April 19623,
+gestützt auf Art. 1 und 13 ff. der Verordnung vom 19. Oktober 1977
+über die Aufnahme von Pflegekindern (PAVO)5 sowie §§ 10 a und 12
+des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom
+1. April 19623,11
 beschliesst:
-A. Vermittlung von Pflegeplätzen
+
+A. Vermittlung von Pflege- und Heimplätzen11
 § 1. 1 Eine Vermittlungstätigkeit gemäss § 10 a des Gesetzes nimmt Vermittlungstätigkeit
-wahr, wer für Minderjährige Hinweise anbietet
-a. zur möglichen Platzierung als Pflegekind oder
-b. zur möglichen Erziehung und Betreuung in einem Heim.
+wahr, wer:11
+a. Dienstleistungen gemäss Art. 20 a Bst. a PAVO anbietet,
+b. für Minderjährige Hinweise zur möglichen Erziehung und Betreuung
+in einem Heim anbietet.
 2 Nicht als Vermittlungstätigkeit gelten Hinweise
 a. zur Platzierung eines Kindes zur Tagesbetreuung,
 b. zur Aufnahme eines Kindes als Pflegekind in der eigenen Familie,
 c. zur Aufnahme eines Kindes im eigenen Jugendheim.
-§ 2. Das Konzept gemäss § 10 a Abs. 2 lit. a des Gesetzes gibt Aus- Bewilligungsvoraussetzungen
-kunft über
-a. Konzept
-a. das Angebot,
-b. die Vermittlungsgrundsätze und
-c. die organisatorischen Grundlagen.
+§ 2.11 1 Das Bewilligungsgesuch muss die Angaben und Belege Bewilligungsvoraussetzungen
+gemäss Art. 20 b Abs. 1 PAVO enthalten.
+2 Das Konzept gemäss Art. 20 b Abs. 1 Bst. d PAVO gibt Auskunft a. Bewilligungsgesuch
+über die Vermittlungsgrundsätze.
 § 3. Die Vermittlungsgrundsätze orientieren sich am Wohl des b. Vermittlungsgrundsätze
 Kindes. Sie geben insbesondere Auskunft über
 a. die Auswahl der Pflege- und Heimplätze und
 b. die Zusammenarbeit mit den Beteiligten.
-§ 4. Die organisatorischen Grundlagen umfassen
-a. die Organisationsform,
-b. die personellen Mittel,
-1. 1. 13 - 79
+§ 4.12
 
-c. Organisatorische
-Grundlagen
+1. 4. 14 - 84
 
 1
 
 852.23
 
-Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
-c. die Kompetenzregelung,
-d. die wirtschaftlichen Grundlagen,
-e. die Tarife für die Vermittlung.
-d. Fachliche
+c.11 Fachliche
 Anforderungen
 
 § 5. Wer eine Vermittlungstätigkeit ausübt, weist nach:
@@ -69,55 +62,63 @@ b. mehrjährige berufliche Erfahrung in der Betreuung von Kindern.
 
 Bewilligung,
 Vollzug
-a. Erteilung
 
-§ 6. 1 Das Amt erteilt die Bewilligung gemäss § 10 a des Gesetzes.
-Es kann damit Auflagen und Bedingungen verbinden.
+§ 6.11 1 Das Amt erteilt die Bewilligung gemäss § 10 a des Gesetzes. Es kann damit Auflagen und Bedingungen verbinden.
 2 Das eingereichte Konzept ist Bestandteil der Bewilligung.
+3 Die Meldepflicht bei Änderungen der Verhältnisse richtet sich
+nach Art. 20 c PAVO.
+4 Das Amt übt die Aufsicht gemäss Art. 20 e und Art. 20 f PAVO
+aus. Es entzieht die Bewilligung, wenn:
+a. die angeordneten Massnahmen erfolglos geblieben sind,
+b. die Anordnung von Massnahmen von vornherein als ungenügend
+erscheint.
 
-b. Entzug,
+Verzeichnisse,
+Akten
+
+§ 7.11 1 Wer eine Vermittlungstätigkeit gemäss § 1 ausübt, muss die
+Verzeichnisse gemäss Art. 20 d PAVO führen und dem Amt zustellen.
+2 Das Amt führt die Akten gemäss Art. 21 Abs. 1 Bst. d PAVO.
+
+B. Meldepflichtige Dienstleistungen in der Familienpflege10
 Meldepflicht
 
-§ 7. 1 Sind die Voraussetzungen für die Erteilung der Bewilligung
-nicht mehr erfüllt, entzieht das Amt die Bewilligung.
-2 Private Organisationen und Einzelpersonen, denen eine Bewilligung erteilt wurde, melden dem Amt unverzüglich Änderungen, welche
-die Voraussetzungen der Bewilligung betreffen.
-§ 8. Das Amt übt die Aufsicht aus.
+§ 8.11 1 Wer eine Dienstleistung im Sinne von Art. 20 a PAVO anbietet, meldet diese dem Amt.
+2 Die Vermittlung von Pflegeplätzen gemäss Art. 20 a Bst. a PAVO
+ist nur zu melden, soweit keine Bewilligungspflicht gemäss § 10 a des
+Gesetzes besteht.
 
-Aufsicht
-
-B. Bewilligung von Kinder- und Jugendheimen, Kinderkrippen
+C.11 Bewilligung von Kinder- und Jugendheimen, Kinderkrippen
 und Kinderhorten
 Kinderhorte
 und
 Kinderkrippen
+a. Begriff
 
-§ 9. Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr
-als fünf Kinder bis zum vollendeten 12. Lebensjahr in der Regel tagsüber aufnehmen können und während mindestens fünf halben Tagen
-pro Woche geöffnet sind.
-
-Bewilligungspflicht und
--voraussetzungen
-
-§ 10. 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den
-Betrieb von Kinderhorten und Kinderkrippen. Die Standortgemeinde
-kann eine andere Behörde als zuständig bezeichnen.9
-2 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
-nicht bewilligungspflichtig.
-3 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
-Kinderhort insbesondere die sozialpädagogischen Grundsätze, die institutionelle Rahmenbedingungen und die räumlichen Anforderungen
-erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.
+§ 9.11 Kinderhorte und Kinderkrippen sind Einrichtungen gemäss
+Art. 13 Abs. 1 Bst. b PAVO, die mehr als fünf Kinder aufnehmen können und während mindestens fünf halben Tagen pro Woche geöffnet
+sind.
 
 2
 
-Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 852.23
 
-§ 10 a.6 1 Das Amt bewilligt der Trägerschaft den Betrieb von BewilligungsKinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss pflicht und
-Art. 15 der Verordnung vom 19. Oktober 1977 über die Aufnahme von -voraussetzungen für KinderKindern zur Pflege und zur Adoption (PAVO)5 erfüllen.
-und Jugend2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das heime
-zusätzlich zu den Angaben gemäss Art. 14 PAVO5 Auskunft gibt über:
+§ 10. 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den b. BewilligungsBetrieb von Kinderhorten und Kinderkrippen. Die Standortgemeinde pflicht und
+-vorauskann eine andere Behörde als zuständig bezeichnen.9
+setzungen
+2 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
+nicht bewilligungspflichtig.
+3 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
+Kinderhort zusätzlich zu den Voraussetzungen von Art. 15 PAVO die
+sozialpädagogischen Grundsätze und die räumlichen Anforderungen
+erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.11
+§ 10 a. 1 Das Amt bewilligt der Trägerschaft den Betrieb von BewilligungsKinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss pflicht und
+-vorausArt. 15 PAVO erfüllen.11
+setzungen für
+2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das Kinder- und
+zusätzlich zu den Angaben gemäss Art. 14 PAVO5 Auskunft gibt über: Jugendheime
 a. die sozialpädagogischen Grundsätze,
 b. das Qualitätsmanagement.
 3 Die Bildungsdirektion erlässt Ausführungsvorschriften zu den
@@ -134,12 +135,24 @@ auf das Amt
 dem Amt übertragen.
 2 Die Standortgemeinde erstattet dem Amt die Kosten.
 
-C. Übergangsbestimmung
+1. 4. 14 - 84
+
+3
+
+852.23
+
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
+
+D.11 Übergangsbestimmung
 § 12. 1 Private Organisationen und Einzelpersonen dürfen ihre
 Vermittlungstätigkeit gemäss § 1 während eines Jahres nach Inkrafttreten von § 10 a des Gesetzes ohne Bewilligung fortführen, wenn sie
 im Zeitpunkt des Inkrafttretens von § 10 a des Gesetzes seit mindestens zwei Jahren eine solche Tätigkeit ausgeübt haben.
 2 Gesuche für eine Bewilligung sind spätestens sechs Monate nach
 Inkrafttreten von § 10 a des Gesetzes einzureichen.
+
+Übergangsbestimmung zur Änderung vom 7. Januar 2014 (OS 69, 33)
+Vor Inkrafttreten der Änderung vom 7. Januar 2014 erteilte Bewilligungen gemäss § 10 a des Gesetzes bleiben gültig. Die Erklärung gemäss Art. 20 b Abs. 1 Bst. c PAVO ist dem Amt spätestens drei Monate
+nach dem Inkrafttreten der Änderung einzureichen.
 
 1
 
@@ -148,19 +161,7 @@ Inkrafttreten: 1. April 2012.
 3 LS 852.2.
 4 LS 852.21.
 5 SR 211.222.338.
-2
-
-1. 1. 13 - 79
-
-3
-
-852.23
-
-6
-
-Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
-
-Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
+6 Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
 7 Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
@@ -168,5 +169,12 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2013.
 9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+10 Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+11 Fassung gemäss RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+12 Aufgehoben durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
+2
 
 4
