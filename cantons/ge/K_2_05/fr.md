@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177403/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/177404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -95,8 +95,10 @@ e) il approuve la politique des soins de l’établissement;
 f) il adopte chaque année :
 1° le budget d’exploitation et le budget d’investissement,
 
-2° les comptes de clôture, soit bilan et compte de profits et pertes,
-3° le rapport de gestion qui sera présenté au Conseil d’Etat;
+2° les états financiers qui seront approuvés par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand
+Conseil de la République et canton de Genève, du 13 septembre 1985,(38)
+3° le rapport de gestion qui sera approuvé par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand
+Conseil de la République et canton de Genève, du 13 septembre 1985;(38)
 g) il désigne l’organe de révision et se prononce sur son rapport annuel;
 h) il négocie et adopte les conventions avec la Fédération genevoise des caisses-maladie, ainsi que les autres tarifs;
 i) il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;
@@ -176,10 +178,10 @@ Ressources
 
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
+
 b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 c) des revenus du patrimoine;
 d) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du
-
 budget annuel.(37)
 
 Chapitre V Facturation et contentieux
@@ -257,9 +259,9 @@ Comités de gestion
 a) un membre du conseil d’administration;
 b) le responsable des soins;
 c) le responsable de l’administration;
+
 d) un membre du personnel élu.
 Art. 21B(36) Médecins chefs de service
-
 1 Les médecins chefs de service sont engagés par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève. Le règlement sur la
 collaboration hospitalo-universitaire et le statut du corps professoral, du 19 janvier 2011, règle leur statut.
 2 A titre exceptionnel, le conseil d'administration des Hôpitaux universitaires de Genève peut procéder seul à la nomination d'un chef de service hospitalier n'exerçant pas
@@ -404,6 +406,7 @@ a. : chap. VIII, 17A-17E
 36. n.t. : 21B (nouvelle numérotation de
 21A bis, 21B >> 21C)
 37. n. : 2A; n.t. : 12/2d
+38. n.t. : 7/2f 2°, 7/2f 3°
 
 15.09.1988
 
@@ -477,8 +480,10 @@ a. : chap. VIII, 17A-17E
 30.08.2011
 
 23.09.2011
+04.10.2013
 
 01.01.2012
+01.01.2014
 
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
