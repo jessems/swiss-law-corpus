@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.100"
 title: "Legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128315/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128318/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22879"
 format: "pdf"
 ---
@@ -79,8 +79,6 @@ rispetto dei principi di efficienza e di razionalità.
 Capitolo III
 Obbligo di allacciamento
 
-1
-
 Garanzia dell’allacciamento
 Art. 5
 Nei rispettivi comprensori, i gestori di rete devono garantire l’allacciamento alla rete
@@ -137,32 +135,60 @@ Art. 12
 I Comuni non possono prevalersi del diritto di privativa, ai sensi dell’art. 1 LMSP, per la
 fornitura dell’energia elettrica.
 Concessioni
-1I Comuni devono concedere ai gestori di rete mediante atto formale il diritto di posare,
+1
+1Il Cantone o i Comuni, se compatibile con la destinazione generale, devono
 Art. 13
-mantenere e tenere in esercizio su suolo pubblico le linee e le istallazioni necessarie alla fornitura
-di energia elettrica.
+concedere ai gestori di rete mediante convenzione il diritto di posare, mantenere e tenere in
+1
 
-2
+Art. modificato dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
 
+esercizio lungo le strade pubbliche le linee e le istallazioni necessarie alla fornitura di energia
+elettrica.
 2La prima concessione ha una durata di 5 anni e potrà essere rinnovata alla scadenza per una
-
 durata massima di 20 anni e così di seguito.
 3La costruzione, la manutenzione e l’esercizio della rete devono garantire un approvvigionamento
 di energia elettrica sicuro, affidabile e sostenibile a tutti i consumatori che ne hanno diritto in virtù
 della legge.
 4In caso di violazione della legge o della concessione, in particolare in caso di prestazioni non
-conformi, il Comune può disdire la convenzione con un preavviso di un anno.
-5Le convenzioni e la loro disdetta devono essere approvate dal Consiglio di Stato.
-Tributi
-1Per la concessione, e segnatamente per l’uso speciale del suolo pubblico, i Comuni
+conformi, il Cantone o i Comuni possono disdire la convenzione con un preavviso di un anno.
+5Le convenzioni stipulate dai Comuni e la loro disdetta devono essere approvate dal Consiglio di
+Stato.
+Obblighi del gestore di rete
+2
+Art. 13a 1I proprietari e i gestori di rete adottano tutte le disposizioni necessarie per liberare il
+Cantone e il Comune da ogni responsabilità e assumono i costi di eventuali liti giudiziarie.
+2Per il resto, sono applicabili le disposizioni degli art. 45 e 45a della legge sulla municipalizzazione
+dei servizi pubblici del 12 dicembre 1907.
+3
+
+Tasse
+4
+1Per la concessione dell’uso speciale delle strade pubbliche cantonali e comunali, il
 Art. 14
-riscuotono una tassa a carico di tutti i consumatori finali. Questa tassa ammonta:
-a) a 2 cts/kWh fino ad un consumo annuo di 100 MWh;
-b) a 0.5 cts/kWh per la parte di consumo eccedente i 100 MWh e fino ad un massimo di 5 GWh.
-2Le tasse sono calcolate e riscosse presso i consumatori per il tramite del gestore di rete, che le
-riversa ai Comuni.
-3Con la riscossione della tassa prevista dal capoverso 1, i Comuni perdono la facoltà di prelevare
-un corrispettivo per altre prestazioni effettuate a loro favore dal gestore di rete.
+Cantone e i Comuni riscuotono una tassa a carico dei gestori di rete.
+2Questa tassa viene calcolata sulla base della superficie stradale, moltiplicata per una tassa
+annuale metrica compresa fra 0.8 e 1.1 fr./mq, ed è valida per tutto il Cantone.
+3Tale superficie dei beni cantonali e comunali viene accertata e adeguata dal competente
+geometra revisore.
+4Eventuali regole specifiche per la definizione della superficie dei beni cantonali o comunali del
+demanio artificiale d’uso comune (strade pubbliche, piazze, posteggi ecc.), così come la tassa
+metrica annuale di cui al capoverso 2, saranno definite dalle disposizioni di applicazione.
+Computo della tassa ai consumatori finali
+5
+Art. 14a 1La tassa di concessione può essere computata ai consumatori finali secondo le
+disposizioni della LAEl.
+2A garanzia dell’equità di trattamento, l’addossamento al consumatore finale deve avvenire in
+maniera uniforme su tutto il territorio cantonale. Eventuali differenze fra i comprensori di rete
+dovranno essere pareggiate dai gestori stessi tramite adeguati sistemi compensativi.
+3Le modalità, il sistema di computo e i limiti dell’addossamento ai consumatori finali sono stabiliti
+dal regolamento.
+Prestazioni contrattuali
+6
+Art. 14b 1Rimangono riservate eventuali altre prestazioni del gestore di rete disciplinate
+contrattualmente con i Comuni.
+2Queste prestazioni devono essere esposte separatamente e devono essere conformi al diritto
+federale.
 Capitolo VI
 Disposizioni penali, attuazione surrogatoria e rimedi di diritto
 Disposizioni penali
@@ -173,16 +199,31 @@ applicazione delle relative disposizioni sono punite con una multa fino a 100’
 3La multa è inflitta alla persona giuridica se gli effetti delle contravvenzioni ricadono su
 quest’ultima. Resta riservata la punibilità degli organi della persona giuridica.
 4L’azione penale per le contravvenzioni e la relativa pena si prescrivono in due anni.
+
+2
+
+Art. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+Nota marginale modificata dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+4
+Art. modificato dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+5
+Art. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+6
+Art. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+3
+
 5Le decisioni in materia di contravvenzioni sono di competenza del Consiglio di Stato secondo la
+
 legge di procedura per le contravvenzioni del 19 dicembre 1994.
 Attuazione surrogatoria
 Art. 16
 Il Consiglio di Stato può disporre l’esecuzione surrogatoria a spese del responsabile e,
 per quanto necessario, ordinare il ripristino della situazione originaria.
 Contestazioni
-1Le contestazioni tra utenti e gestori di rete, tra utenti e Comuni e tra Comuni e gestori
+1Le contestazioni relative all’applicazione della presente legge sono decise in via di
 Art. 17
-di rete sono decise in via di reclamo dal Consiglio di Stato.
+7
+reclamo dal Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato emanate in virtù della presente legge è dato ricorso al
 Tribunale cantonale amministrativo.
 3È applicabile la legge di procedura per le cause amministrative del 19 aprile 1966.
@@ -197,21 +238,21 @@ Art. 19
 31 agosto 2011.
 2In caso contrario, vengono allestite dal Consiglio di Stato.
 Concessioni di aziende
+8
 Art. 20
-Con l’entrata in vigore della presente legge decadono tutte le concessioni di aziende
-che forniscono energia elettrica.
+Tutte le concessioni di aziende che forniscono energia elettrica decadono con la
+completa liberalizzazione del mercato ai sensi della LAEl.
 Modifica di altre leggi
 Art. 21
 La modifica del diritto vigente è disciplinata nell’allegato.
+9
 
-3
-
-Norma transitoria e entrata in vigore
+Norma transitoria
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge viene
 Art. 22
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore retroattivamente
 il 1° gennaio 2010.
-2Fanno eccezione gli art. 13, 14 e 20 che entreranno in vigore con effetto al 1° gennaio 2014.
+2Gli articoli 13 e 14 cpv. 1 entreranno in vigore con la completa liberalizzazione del mercato. 10
 3Fino al 31 dicembre 2013 i Comuni, per il tramite dei gestori di rete, riscuotono un tributo sull’uso
 delle reti di distribuzione:
 a) a carico dei consumatori fissi finali e dei consumatori finali pari a 2 cts/kWh fino a un consumo
@@ -221,7 +262,21 @@ e fino a un massimo di 5 GWh.
 4Fino al 31 dicembre 2013, rimangono riservate eventuali altre prestazioni del gestore di rete
 disciplinate contrattualmente con i Comuni. Queste prestazioni devono essere esposte
 separatamente e devono essere conformi al diritto federale.
+5Fino alla completa liberalizzazione del mercato, il Cantone e i Comuni riscuotono, tramite
+decisione formale, una tassa a carico dei gestori di rete per l’uso speciale delle strade cantonali e
+11
+comunali.
 
 Pubblicata nel BU 2010, 13.
 
-4
+7
+
+Cpv. modificato dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+Art. modificato dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+9
+Nota marginale modificata dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+10
+Cpv. modificato dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+11
+Cpv. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 585.
+8
