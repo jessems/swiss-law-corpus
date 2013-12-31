@@ -1,25 +1,22 @@
 ---
 jurisdiction: "SZ"
 number: "784.210"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Binnenschiffahrt"
+title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/83373/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16879"
 format: "pdf"
 ---
 
 784.210
-Kantonale Vollzugsverordnung zum Bundesgesetz über die Binnenschifffahrt
-
-1
-
+Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (EGzBSG) 1
 (Vom 25. Oktober 1979)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf Art. 58 Abs. 1 des Bundesgesetzes vom 3. Oktober 1975 über die
-Binnenschifffahrt und die Verordnung des Bundesrates über die Schifffahrt auf
-schweizerischen Gewässern vom 8. November 1978 (Ausführungsverordnung),
+gestützt auf Art. 58 Abs. 1 des Bundesgesetzes über die Binnenschifffahrt vom
+3. Oktober 19752 und die Binnenschifffahrtsverordnung vom 8. November
+1978,3
 
 beschliesst:
 
@@ -30,16 +27,13 @@ Grundsatz
 
 1
 
-Diese Verordnung regelt die Schifffahrt auf den schiffbaren Gewässern des
-Kantons Schwyz, soweit nicht Bundesrecht Anwendung findet.
+Dieses Gesetz regelt die Schifffahrt auf den schiffbaren Gewässern des Kantons Schwyz, soweit nicht Bundesrecht Anwendung findet.
 2
 Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen der
 interkantonalen Vereinbarungen.
 
 II. Zuständige Behörden
-§2
-
-2
+§24
 
 1. Regierungsrat
 
@@ -54,7 +48,7 @@ Begrenzung der auf einem Gewässer zugelassenen Schiffe (Art. 3 Abs. 2 des
 Bundesgesetzes);
 b) zum Abschluss interkantonaler Vereinbarungen (Art. 4 Abs. 1 des Bundesgesetzes);
 c) zum Erlass von Vorschriften für Anlagen, die der Schifffahrt dienen (Art. 8
-Abs. 1 des Bundesgesetzes; Art 160 Abs. 1 der Ausführungsverordnung);
+Abs. 1 des Bundesgesetzes; Art 160 Abs. 1 der Binnenschifffahrtsverordnung);
 d) zum Erlass besonderer Vorschriften zur Gewährleistung der Sicherheit der
 Schifffahrt oder des Umweltschutzes (Art. 25 Abs. 3 des Bundesgesetzes);
 e) zum Erlass zusätzlicher Vorschriften für den Sturmwarndienst (Art. 26
@@ -62,38 +56,30 @@ Abs. 1 des Bundesgesetzes);
 f) zur Festsetzung der Gebühren für die Verrichtungen des zuständigen Amtes
 (Art. 62 Abs. 1 des Bundesgesetzes);
 g) zur Aufhebung der Höchstgeschwindigkeit in der äussern Uferzone (Art. 53
-Abs. 4 der Ausführungsverordnung);
+Abs. 4 der Binnenschifffahrtsverordnung);
 h) zur Bewilligung von Startgassen und Wasserflächen für das Wasserskifahren
-(Art. 54 Abs. 2 der Ausführungsverordnung).
-SRSZ 1.2.2007
+(Art. 54 Abs. 2 der Binnenschifffahrtsverordnung).
+SRSZ 1.1.2015
 
 1
 
 784.210
-§3
-
-3
+§35
 
 2. Departement
 
 Das vom Regierungsrat bezeichnete Departement führt die Aufsicht über die
 Schifffahrt und die Tätigkeit der damit beauftragten Behörden und Amtsstellen.
-§4
-
-4
+§46
 
 3. Zuständiges Amt
 
 Das zuständige Amt besorgt alle Aufgaben, die durch das Bundesgesetz über
 die Binnenschifffahrt und die dazugehörenden Erlasse den Kantonen übertragen
-oder vorbehalten sind, soweit nicht durch diese Verordnung oder eine andere
-kantonale Vorschrift eine andere Behörde oder Amtsstelle als zuständig erklärt
-wird.
+oder vorbehalten sind, soweit nicht durch dieses Gesetz oder eine andere kantonale Vorschrift eine andere Behörde oder Amtsstelle als zuständig erklärt wird.
 
 III. Amtliche Verwahrung
-§5
-
-5
+§57
 
 Verwahrungsgründe
 
@@ -126,16 +112,15 @@ Segelschulen
 Gewerbsmässiger Segelunterricht darf nur von Personen erteilt werden, die das
 20. Altersjahr zurückgelegt haben und den Führerausweis zum Führen von
 Segelschiffen seit mindestens zwei Jahren besitzen.
-2
-
-784.210
 §8
 
 Schleppangelfischerei
 
 Auf Schiffe, aus denen die Schleppangelfischerei ausgeübt wird, findet Art. 53
-Abs. 1 Buchstabe a der Ausführungsverordnung keine Anwendung.
+Abs. 1 Buchstabe a der Binnenschifffahrtsverordnung keine Anwendung.
+2
 
+784.210
 §9
 
 Motorboote
@@ -160,49 +145,70 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die Schiff6
-fahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972
+Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 19728
 sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf
-7
-dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973 aufgehoben.
+dem Vierwaldstättersee und dem Zugersee vom 29. Juni 19739 aufgehoben.
+§ 12 10
 
-§ 12
-
-Referendum, Vollzug
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetz8
-sammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.11
 
 1
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
+SR 747.201.
 3
+
+SR 747.201.1.
+
 4
+
+Abs. 2 Bst. f in der Fassung vom 29. Juni 2006.
+
 5
+
+Abs. 2 aufgehoben am 29. Juni 2006.
+
 6
+
+Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
+
 7
 
-GS 17-181 mit Änderung vom 29. Juni 2006 (GS 21-82).
-Abs. 2 Bst. f in der Fassung vom 29. Juni 2006.
-Abs. 2 aufgehoben am 29. Juni 2006.
-Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
 Fassung vom 29. Juni 2006.
+
+8
+
 GS 16-128.
+
+9
+
 GS 16-293.
 
-SRSZ 1.2.2007
+10
+
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+
+SRSZ 1.1.2015
 
 3
 
 784.210
-8
+11
 
-Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1. Oktober 2006 (Abl 2006 1570).
+Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1.
+Oktober 2006 (Abl 2006 1570) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
 4
