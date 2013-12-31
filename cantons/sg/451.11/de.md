@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/1062/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/1270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PV)
 
-vom 02.12.1980 (Stand 13.12.2011)
+vom 02.12.1980 (Stand 01.01.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -210,10 +210,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Scheidet der Polizeibeamte aus dem Polizeikorps aus, so hat er alle Uniformstücke und die ihm zur Verfügung gestellte Ausrüstung zurückzugeben.
 
-<sup>2</sup> Tritt er in den Ruhestand, so wird ihm die persönliche Dienstwaffe überlassen:
-
-- a) zu einem Preis von 20 Prozent der Anschaffungskosten bei mehr als 15 und weniger als 25 Dienstjahren;
-- b) unentgeltlich bei 25 und mehr Dienstjahren.
+<sup>2</sup> …\*
 
 ### (1.2.3.) c) Entschädigungen und Zulagen
 
@@ -459,6 +456,7 @@ nGS 15-70
 | Art. 24 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 26 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 27<sup>bis</sup> | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 27<sup>bis</sup>, Abs. 2 | aufgehoben | 2014-017 | 03.12.2013 | 01.01.2014 |
 | Art. 28 | geändert | 35-60 | 14.11.2000 | *keine Angabe* |
 | Art. 29 | geändert | 35-60 | 14.11.2000 | *keine Angabe* |
 | Art. 30 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
@@ -574,6 +572,7 @@ nGS 15-70
 | 13.12.2011 | *keine Angabe* | Art. 50 | aufgehoben | 47-32 |
 | 13.12.2011 | *keine Angabe* | Art. 51 | aufgehoben | 47-32 |
 | 13.12.2011 | *keine Angabe* | Art. 52 | aufgehoben | 47-32 |
+| 03.12.2013 | 01.01.2014 | Art. 27<sup>bis</sup>, Abs. 2 | aufgehoben | 2014-017 |
 
 [^1]: sGS 451.1.
 [^2]: Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab 1. Januar 1981.
