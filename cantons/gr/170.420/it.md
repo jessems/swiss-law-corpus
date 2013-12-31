@@ -3,212 +3,163 @@ jurisdiction: "GR"
 number: "170.420"
 title: "Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/49817/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/263475/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9410"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.420
+Ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni
 
-Ordinanza per i collaboratori a titolo accessorio del
-Cantone dei Grigioni
+del 27 maggio 2008 (stato 1 gennaio 2014)
+
 emanata dal Governo il 27 maggio 2008
-visto l'art. 69 della legge sul personale (LCPers) 1)
-Art. 1
-La presente ordinanza disciplina i rapporti di servizio di diritto pubblico Campo di
-dei collaboratori a titolo accessorio secondo l'articolo 3 capoverso 4 applicazione,
-natura giuridica
-LCPers 2).
-Art. 2
-L'appendice alla presente ordinanza, con il sommario delle categorie dei Appendice
-collaboratori a titolo accessorio, costituisce parte integrante
-dell'ordinanza. 3)
-Art. 3
-L'autorità di nomina e di rielezione è di norma stabilita nella legge o Autorità di
-nell'appendice. Qualora questa legge non sia definita, l'autorità di nomina nomina
-è il Dipartimento.
-Art. 4
-Le commissioni permanenti vengono nominate per un periodo di carica di Durata del
-di
-quattro anni. In casi particolari anche altre categorie di collaboratori a tito- rapporto
-servizio
-lo accessorio possono essere nominate per un periodo di una carica.
-2
-Rielezioni durante il periodo di carica sono valide per il resto dello
-stesso.
-3
-Altri collaboratori a titolo accessorio che svolgono per periodo prolungato un compito amministrativo ampliato vengono nominati a tempo indeterminato. Se il compito è di natura transitoria, la nomina è a tempo determinato.
 
-1) CSC 170.400
-2) CSC 170.400
-3) L'appendice è pubblicata in internet all'indirizzo:
+visto l'art. 69 della legge sul personale (LCPers)[^1]
 
-www.poa.gr.ch/publikationen.htm
-1.7.2009
+###### Art. 1 Campo di applicazione, natura giuridica
 
-1
+<sup>1</sup> La presente ordinanza disciplina i rapporti di servizio di diritto pubblico dei collaboratori a titolo accessorio secondo l'articolo 3 capoverso 4 LCPers[^2].
 
-170.420
+###### Art. 2 Appendice
 
-Cessazione del
-rapporto di
-servizio,
-1. Scaduto il
-periodo di carica
+<sup>1</sup> L'appendice alla presente ordinanza, con il sommario delle categorie dei collaboratori a titolo accessorio, costituisce parte integrante dell'ordinanza.[^3]
 
-2. Rapporto di
-servizio a tempo
-determinato
+###### Art. 3 Autorità di nomina
 
-3. Recissione
+<sup>1</sup> L'autorità di nomina e di rielezione è di norma stabilita nella legge o nell'appendice. Qualora questa legge non sia definita, l'autorità di nomina è il Dipartimento.
 
-4. Raggiungimento del limite
-d'età
+###### Art. 4 Durata del rapporto di servizio
 
-5. Per motivi
-importanti
+<sup>1</sup> Le commissioni permanenti vengono nominate per un periodo di carica di quattro anni. In casi particolari anche altre categorie di collaboratori a titolo accessorio possono essere nominate per un periodo di una carica.
 
-6. Sospensione
-dal compito
+<sup>2</sup> Rielezioni durante il periodo di carica sono valide per il resto dello stesso.
 
-7. Autorità
-competente
+<sup>3</sup> Altri collaboratori a titolo accessorio che svolgono per periodo prolungato un compito amministrativo ampliato vengono nominati a tempo indeterminato. Se il compito è di natura transitoria, la nomina è a tempo determinato.
 
-Applicazione del
-diritto del
-personale
+###### Art. 5 Cessazione del rapporto di servizio, 1. Scaduto il periodo di carica
 
-2
+<sup>1</sup> Il periodo di carica cessa il 30 giugno. Non esiste un diritto alla riconferma.
 
-Ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni
+<sup>2</sup> Se la persona non viene riconfermata, di regola deve esserne informata con almeno due mesi di anticipo.
 
-Art. 5
-1
-Il periodo di carica cessa il 30 giugno. Non esiste un diritto alla riconferma.
-2
-Se la persona non viene riconfermata, di regola deve esserne informata
-con almeno due mesi di anticipo.
-Art. 6
-I rapporti di servizio a tempo determinato cessano alla scadenza del termine.
-Art. 7
-Entrambe le parti possono recedere dal rapporto di servizio con un preavviso di due mesi per la fine di un mese.
-Art. 8
-1
-Il limite d'età é raggiunto alla fine del mese in cui si compiono i 70 anni.
-In casi motivati l'autorità di nomina può derogare da questa norma.
-2
-I dipendenti del Cantone possono di regola esercitare una carica a titolo
-accessorio fino al ritiro dal servizio cantonale, se detengono la carica a
-titolo accessorio a seguito della loro attività presso il Cantone.
-Art. 9
-1
-Per motivi importanti il rapporto di servizio dei collaboratori a titolo
-accessorio può essere rescisso da ambedue le parti in ogni momento senza
-osservare i termini.
-2
-Un motivo è considerato importante se non può ragionevolmente essere
-pretesa la continuazione del rapporto di servizio.
-Art. 10
-Di regola la sospensione dal compito va comunicata alla persona interessata con almeno due mesi d'anticipo.
-Art. 11
-1
-Per la rescissione di rapporti di servizio è competente l'autorità di nomina.
-2
-Le decisioni concernenti la rescissione di rapporti di servizio possono
-essere impugnate con ricorso amministrativo. Se in prima istanza decide il
-Governo, la decisione è definitiva.
-Art. 12
-Per l'obbligo di segretezza, l'edizione di atti, la testimonianza dinanzi a tribunali, l'informazione dei massmedia, l'assistenza giudiziaria, la ricusa e
+###### Art. 6 2. Rapporto di servizio a tempo determinato
 
-1.7.2009
+<sup>1</sup> I rapporti di servizio a tempo determinato cessano alla scadenza del termine.
 
-Ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni
+###### Art. 7 3. Recissione
 
-170.420
+<sup>1</sup> Entrambe le parti possono recedere dal rapporto di servizio con un preavviso di due mesi per la fine di un mese.
 
-la protezione dei dati fanno stato per analogia le disposizioni della legge
-sul personale 1) e dell'ordinanza sul personale 2), nonché della legge
-cantonale sulla protezione dei dati 3).
-Art. 13
-Le aliquote delle indennità di lavoro giornaliere si conformano alla legge Indennità di
-lavoro,
-sul personale 4).
-1. Aliquote
-2
-L'autorità di nomina è competente, dopo aver sentito l'Ufficio del personale e dell'organizzazione (UPO), per attribuire le nuove funzioni alle
-classi.
-1
+###### Art. 8 \* 4. Limitazione della durata di carica
 
-Art. 14
-1
-Se il tempo richiesto, compreso il tempo di trasferta, ammonta a meno di 2. Computo
-quattro ore, viene versata soltanto la metà dell'indennità lavorativa giornaliera.
-2
-Se nello stesso giorno hanno luogo più sedute o sopralluoghi, viene
-versata soltanto un'indennità lavorativa giornaliera intera, risp. una metà.
-3
-Lo studio di atti e l'elaborazione di proposte, decisioni e rapporti vengono remunerati in base al tempo richiesto. Quale base tariffaria oraria vale
-l'ottava parte dell'indennità lavorativa giornaliera.
-Art. 15
-L'autorità di nomina può decidere un'indennità forfetaria annua in luogo 3. Eccezioni
-o a complemento dell'indennità giornaliera, oppure può cedere tasse o
-parti di tasse quale indennità.
-2
-Eventuali indennità annue si conformano all'onere.
-1
+<sup>1</sup> La durata di carica dei collaboratori a titolo accessorio nominati per un periodo di carica è limitata a un totale di dodici anni.
 
-Art. 16
-Le spese per alloggio, vitto e viaggio si conformano alle disposizioni Rimborso
-spese
-dell'ordinanza sul personale 5).
-Art. 17
-I collaboratori del Cantone hanno diritto a un'indennità di lavoro soltanto Indennità a
-del
-se le attività, come la partecipazione a sedute, lo studio di atti e l'elabora- collaboratori
-Cantone
-zione di proposte, rapporti, decisioni e simili hanno luogo al di fuori
+<sup>2</sup> In casi motivati, l'autorità di nomina può prolungare la durata di carica fino a 16 anni al massimo oppure sopprimere completamente la limitazione della durata di carica.
 
-1) CSC 170.400
-2) CSC 170.410
-3) CSC 171.100
-4) CSC 170.400
-5) CSC 170.410
+<sup>3</sup> La soppressione della limitazione della durata di carica entra in considerazione in particolare per:
 
-1.7.2009
+- a) collaboratori del Cantone che svolgono la funzione a titolo accessorio per via della loro attività alle dipendenze del Cantone;
+- b) rappresentanti di interessi;
+- c) esperti.
 
-3
+###### Art. 9 5. Per motivi importanti
 
-170.420
+<sup>1</sup> Per motivi importanti il rapporto di servizio dei collaboratori a titolo accessorio può essere rescisso da ambedue le parti in ogni momento senza osservare i termini.
 
-Ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni
-dell'orario di lavoro secondo l'ordinanza sull'orario di lavoro 1) e se la collaborazione non rientra nella sfera dei compiti vera e propria.
+<sup>2</sup> Un motivo è considerato importante se non può ragionevolmente essere pretesa la continuazione del rapporto di servizio.
 
-Versamento
+###### Art. 10 6. Sospensione dal compito
 
-Preparazione di
-decisioni
+<sup>1</sup> Di regola la sospensione dal compito va comunicata alla persona interessata con almeno due mesi d'anticipo.
 
-Entrata in vigore,
-abrogazione del
-diritto previgente
+###### Art. 11 7. Autorità competente
 
-Art. 18
-Le indennità forfetarie annue vengono versate dall'UPO nel quarto trimestre.
-2
-Per il versamento delle ulteriori indennità lavorative sono competenti i
-Dipartimenti e gli Uffici preposti.
-1
+<sup>1</sup> Per la rescissione di rapporti di servizio è competente l'autorità di nomina.
 
-Art. 19
-Decisioni di nomina e rescissione di rapporti di servizio vengono preparate dall'UPO.
-Art. 20
-La presente ordinanza entra in vigore il 1° luglio 2008 e sostituisce l'ordinanza per i dipendenti in servizio parziale del Cantone dei Grigioni del
-23 dicembre 1991 2).
+<sup>2</sup> Le decisioni concernenti la rescissione di rapporti di servizio possono essere impugnate con ricorso amministrativo. Se in prima istanza decide il Governo, la decisione è definitiva.
 
-1) CSC 170.415
-2) AGS 1991, 2616
+###### Art. 12 Applicazione del diritto del personale
 
-4
+<sup>1</sup> Per l'obbligo di segretezza, l'edizione di atti, la testimonianza dinanzi a tribunali, l'informazione dei massmedia, l'assistenza giudiziaria, la ricusa e la protezione dei dati fanno stato per analogia le disposizioni della legge sul personale[^4] e dell'ordinanza sul personale[^5], nonché della legge cantonale sulla protezione dei dati[^6].
 
-1.7.2009
+###### Art. 13 Indennità di lavoro 1. Aliquote
+
+<sup>1</sup> Le aliquote delle indennità di lavoro giornaliere si conformano alla legge sul personale[^7].
+
+<sup>2</sup> L'autorità di nomina è competente, dopo aver sentito l'Ufficio del personale (UP), per attribuire le nuove funzioni alle classi
+
+###### Art. 14 2. Computo
+
+<sup>1</sup> Se il tempo richiesto, compreso il tempo di trasferta, ammonta a meno di quattro ore, viene versata soltanto la metà dell'indennità lavorativa giornaliera.
+
+<sup>2</sup> Se nello stesso giorno hanno luogo più sedute o sopralluoghi, viene versata soltanto un'indennità lavorativa giornaliera intera, risp. una metà.
+
+<sup>3</sup> Lo studio di atti e l'elaborazione di proposte, decisioni e rapporti vengono remunerati in base al tempo richiesto. Quale base tariffaria oraria vale l'ottava parte dell'indennità lavorativa giornaliera.
+
+###### Art. 15 3. Eccezioni
+
+<sup>1</sup> L'autorità di nomina può decidere un'indennità forfetaria annua in luogo o a complemento dell'indennità giornaliera, oppure può cedere tasse o parti di tasse quale indennità.
+
+<sup>2</sup> Eventuali indennità annue si conformano all'onere.
+
+###### Art. 16 Rimborso spese
+
+<sup>1</sup> Le spese per alloggio, vitto e viaggio si conformano alle disposizioni dell'ordinanza sul personale[^8].
+
+###### Art. 17 \* Collaboratori del Cantone
+
+<sup>1</sup> I collaboratori a titolo accessorio che si trovano in un rapporto di lavoro con l'Amministrazione cantonale non hanno diritto a indennità quali forfetarie, indennità giornaliere o gettoni di presenza.
+
+<sup>2</sup> Il tempo impiegato per l'esercizio dell'attività a titolo accessorio viene considerato tempo di lavoro.
+
+###### Art. 18 Versamento
+
+<sup>1</sup> Le indennità forfetarie annue vengono versate dall'UP nel quarto trimestre.
+
+<sup>2</sup> Per il versamento delle ulteriori indennità lavorative sono competenti i Dipartimenti e gli Uffici preposti.
+
+###### Art. 19 Preparazione di decisioni
+
+<sup>1</sup> Decisioni di nomina e rescissione di rapporti di servizio vengono preparate dall'UP.
+
+###### Art. 19a \* Modifiche del diritto previgente[^9]
+
+###### Art. 19b \* Disposizione transitoria
+
+<sup>1</sup> Gli anni di carica completi compiuti in passato vengono considerati nella limitazione della durata di carica conformemente all'articolo 8.
+
+###### Art. 20 Entrata in vigore, abrogazione del diritto previgente
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° luglio 2008 e sostituisce l'ordinanza per i dipendenti in servizio parziale del Cantone dei Grigioni del 23 dicembre 1991[^10].
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 27.05.2008 | 01.07.2008 | atto normativo | prima versione | - |
+| 10.12.2013 | 01.01.2014 | Art. 8 | revisione totale | - |
+| 10.12.2013 | 01.01.2014 | Art. 17 | revisione totale | - |
+| 10.12.2013 | 01.01.2014 | Art. 19a | introduzione | - |
+| 10.12.2013 | 01.01.2014 | Art. 19b | introduzione | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 27.05.2008 | 01.07.2008 | prima versione | - |
+| Art. 8 | 10.12.2013 | 01.01.2014 | revisione totale | - |
+| Art. 17 | 10.12.2013 | 01.01.2014 | revisione totale | - |
+| Art. 19a | 10.12.2013 | 01.01.2014 | introduzione | - |
+| Art. 19b | 10.12.2013 | 01.01.2014 | introduzione | - |
+
+[^1]: CSC 170.400
+[^2]: CSC 170.400
+[^3]: L'appendice è pubblicata in internet all'indirizzo: www.pa.gr.ch
+[^4]: CSC 170.400
+[^5]: CSC 170.410
+[^6]: CSC 171.100
+[^7]: CSC 170.400
+[^8]: CSC 170.410
+[^9]: Le modifiche del diritto previgente non vengono indicate.
+[^10]: AGS 1991, 2616
