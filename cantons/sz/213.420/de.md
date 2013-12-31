@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "213.420"
-title: "Verordnung über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch"
+title: "Gesetz über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch"
 lang: "de"
-version: "1978-09-14"
-source: "https://www.lexfind.ch/tolv/85357/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17340"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch[^1]
+# Gesetz über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch[^1]
 
 (Vom 11. Mai 1965)
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>2</sup> Nicht aufzunehmen ist das kulturunfähige Land, wie Felsen, Schutthalden, Firnen und Gletscher.
 
-<sup>3</sup> In Gemeinden, in denen die Einführung des eidgenössischen Grundbuches bereits angeordnet ist, gestaltet sich die Aufnahme der öffentlichen Grundstücke ins Grundbuch nach den Vorschriften der Verordnung vom 26. Februar 1958 über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches.
+<sup>3</sup> In Gemeinden, in denen die Einführung des eidgenössischen Grundbuches bereits angeordnet ist, gestaltet sich die Aufnahme der öffentlichen Grundstücke ins Grundbuch nach den Vorschriften des Gesetzes vom 26. Februar 1958 über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches.[^3]
 
 ###### § 2 Anmeldeverfahren
 
@@ -37,7 +37,7 @@ beschliesst:
 - b) die bis anhin nicht eingetragenen beschränkten dinglichen Rechte zugunsten und zulasten der öffentlichen Grundstücke und Kirchengüter;
 - c) die bis anhin nicht eingetragenen anmerkungsfähigen Eigentumsbeschränkungen und Sondernutzungsrechte des öffentlichen Rechts.
 
-###### § 3 Auflage des Bereinigungsblattes. Aufruf zur Anmeldung von Rechtsansprüchen
+###### § 3[^4] Auflage des Bereinigungsblattes. Aufruf zur Anmeldung von Rechtsansprüchen
 
 <sup>1</sup> Der Grundbuchverwalter legt auf Grund der Anmeldungen ein Bereinigungsblatt für alle öffentlichen und Kirchengrundstücke an und erlässt im Amtsblatt und in den übrigen amtlichen Publikationsorganen einen zweimaligen öffentlichen Aufruf, durch welchen die Ansprecher von dinglichen Rechten und anmerkungsfähigen Ansprüchen aufgefordert werden, ihre Ansprüche anzumelden, soweit sie nicht im Bereinigungsblatt bereits eingetragen sind.
 
@@ -69,7 +69,7 @@ beschliesst:
 
 Bei Anständen zwischen mehreren Gemeinwesen ist für die Zuweisung der Klägerrolle die Reihenfolge Kirchgemeinde - politische Gemeinde - Bezirk - Kanton massgebend.
 
-###### § 7[^3]
+###### § 7[^5]
 
 ###### § 8 Grenzziehung bei öffentlichen Gewässern
 
@@ -93,9 +93,21 @@ Die Nachführungsgeometer haben bereits abgeschlossene oder in Ausführung begri
 
 ###### § 12 Vorbehalt der Zustimmung des Bundesrates
 
-Diese Verordnung wird dem Bundesrat zur Genehmigung vorgelegt.[^4]
+Diese Verordnung wird dem Bundesrat zur Genehmigung vorgelegt.[^6]
 
-[^1]: GS 15-121 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-96).
+###### § 13[^7] Referendum, Publikation, Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 15-121 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-96) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Ingress in der Fassung vom 14. September 1978.
-[^3]: Aufgehoben am 14. September 1978.
-[^4]: Vom Bundesrat am 21. Juli 1965 genehmigt.
+[^3]: SRSZ 213.410.
+[^4]: Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^5]: Aufgehoben am 14. September 1978.
+[^6]: Vom Bundesrat am 21. Juli 1965 genehmigt.
+[^7]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^8]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
