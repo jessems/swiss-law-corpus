@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/12067/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/12069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -32,7 +32,6 @@ Geltungsbereich und Anlobung
 Geltungsbereich
 Dieses Dekret gilt für alle Mitarbeiterinnen und Mitarbeiter gemäss den § 1 und
 § 2 des Personalgesetzes.
-
 §2
 Anlobung vom Volk oder Landrat Gewählter
 1
@@ -42,10 +41,19 @@ Mit der Anlobung erklärt die oder der Gewählte, Verfassung und Gesetze des
 Kantons zu respektieren.
 3
 Einzelheiten regelt der Landrat.
-
 §3
 Mitarbeiterinnen und Mitarbeiter der Polizei
 Für die Mitarbeiterinnen und Mitarbeiter der Polizei bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung.
+
+B.
+
+Arbeitszeit
+
+§4
+Jahresarbeitszeit
+Die Jahresarbeitszeit eines Vollpensums berechnet sich auf der Basis einer
+
+1
 
 1
 2
@@ -55,26 +63,18 @@ GS 29.276, SGS 100
 GS 32.1008, SGS 150
 Fassung vom 12. Juni 2003 (GS 34.1085), in Kraft seit 1. August 2003.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 2
-B.
 
 150.1
-Arbeitszeit
 
-§4
-Jahresarbeitszeit
-Die Jahresarbeitszeit eines Vollpensums berechnet sich auf der Basis einer
-Arbeitszeit von 42 Stunden pro W oche. Die Jahresarbeitszeit ist für Teilzeitarbeitende anteilsmässig zu kürzen.1
+Arbeitszeit von 42 Stunden pro Woche. Die Jahresarbeitszeit ist für Teilzeitarbeitende anteilsmässig zu kürzen.1
 2
 Die Verordnung bestimmt die Feiertage, die arbeitsfreien Tage und regelt die
 Entschädigung von angeordneter Überzeit durch Kompensation oder Barvergütung
 3
-Der Regierungsrat legt die Jahresarbeitszeit fest.2
-
-1
-
+...2
 § 4a 3
 Jahresarbeitszeit der Ärztinnen und Ärzte
 1
@@ -86,7 +86,6 @@ In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für Chefä
 Basis von mindestens 50 Stunden pro W oche, richtet sich jedoch nach den
 betrieblichen Gegebenheiten. Sie ist für Teilzeitarbeitende anteilsmässig zu
 kürzen.
-
 § 54
 Jahresarbeitszeit der Lehrpersonen
 Die nachstehend bezeichneten Lektionen bilden einen Teil der Gesamtarbeitszeit gemäss § 4 Absatz 1. Die wöchentliche Unterrichtsverpflichtung der Lehrpersonen beträgt unter Vorbehalt anderer gesetzlicher Bestimmungen für:
@@ -99,12 +98,12 @@ c. Sekundarstufe I
 26
 d. Gymnasium
 21/25
-e. Berufsmittelschule inkl. Technikerschule
+e.5 Berufsmittelschule Vollzeit und W irtschaftsmittelschule
 21/25
-f. Kaufmännische Berufsfachschule
-22-23/25
-g. Gewerblich-industrielle Berufsfachschule
-23/25
+f.6 Kaufmännische Vorbereitungsschule, Schulisches Brücken21/22/25
+angebot plus modular und Berufsvorbereitende Schule 2
+g.7 Berufsfachschule
+21/22/23/25
 h. Vorlehre
 23/25
 i. Musikschule
@@ -114,24 +113,31 @@ l. Psychomotorik und Logopädie
 
 1
 
+Die zeitliche Differenz zwischen wöchentlicher Unterrichtsverpflichtung und
+Jahresarbeitszeit verwenden die Lehrpersonen für die Erfüllung der weiteren
+ihnen übertragenen Aufgaben.
 1
 2
 3
 4
+5
+6
+7
 
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Fassung vom 16. Mai 2013 (GS 38.227), in Kraft seit 1. Juli 2013.
+Aufgehoben am 28. November 2013 (GS 38.315), mit Wirkung ab 1. Januar 2014.
 Fassung vom 8. März 2007 (GS 36.32),rückwirkend in Kraft seit 1. Januar 2007.
 Fassung vom 29. März 2012 (GS 37.885), in Kraft seit 1. August 2013.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
 
 3
 
 150.1
 
-Die zeitliche Differenz zwischen wöchentlicher Unterrichtsverpflichtung und
-Jahresarbeitszeit verwenden die Lehrpersonen für die Erfüllung der weiteren
-ihnen übertragenen Aufgaben.
 1bis
+
 In Abweichung zu den Bestimmungen in Absatz 1 gelten für die Schuljahre
 2013/2014, 2014/2015 und 2015/2016 für die Fachlehrpersonen der Sekundarstufe I und II folgende Unterrichtsverpflichtungen:
 Lektionen
@@ -139,12 +145,12 @@ a. Sekundarstufe I
 27
 b. Gymnasium
 22/26
-c. Berufsmittelschule inkl. Technikerschule
+c.1 Berufsmittelschule Vollzeit und W irtschaftsmittelschule
 22/26
-d. Kaufmännische Berufsfachschule
-23-24/26
-e. Gewerblich-industrielle Berufsfachschule
-24/26
+d.2 Kaufmännische Vorbereitungsschule, Schulisches Brücken22/23/26
+angebot plus modular und Berufsvorbereitende Schule 2
+e.3 Berufsfachschule
+22/23/24/26
 f. Vorlehre
 24/26
 Die Bildungs-, Kultur- und Sportdirektion evaluiert die Auswirkungen der Erhöhung der Unterrichtsverpflichtung der Fachlehrpersonen im Hinblick auf eine
@@ -158,49 +164,44 @@ Die Gemeinden bieten Kindergärtnerinnen und Kindergärtnern pro Kindergartenkla
 4
 Der Regierungsrat legt Einzelheiten über den Berufsauftrag in der Verordnung
 fest.
-§ 5a1
-Altersentlastung für Lehrpersonen
+§ 5a4
+Unterrichtsentlastung für Lehrpersonen
+1
 Lehrpersonen wird auf deren Begehren ab dem Schuljahr nach Vollendung des
 55. Altersjahres die Unterrichtsverpflichtung um 2 Unterrichtsstunden pro W oche
 reduziert, wenn die vereinbarte Unterrichtsverpflichtung nicht tiefer als 3 Stunden
-unter der wöchentlichen Unterrichtsverpflichtung gemäss § 5 dieses Dekrets ist.2
+unter der wöchentlichen Unterrichtsverpflichtung gemäss § 5 dieses Dekrets ist.
 2
-W ird die Unterrichtsverpflichtung kurz vor dem 55. Altersjahr erhöht, um nachweislich nur der künftigen Erlangung der Altersentlastung zu dienen, bleibt sie
-unberücksichtigt.
+W ird die Unterrichtsverpflichtung kurz vor dem 55. Altersjahr erhöht, um nachweislich nur der künftigen Erlangung der Unterrichtsentlastung zu dienen, bleibt
+sie unberücksichtigt.
 3
 Für Lehrpersonen, die an mehreren Schulen des Kantons oder der Einwohnergemeinden unterrichten, bemisst sich die Anspruchsberechtigung nach der
 Summe der Unterrichtsverpflichtung. Es werden nur Unterrichtsverpflichtungen
-von Schulen anerkannt, welche die Altersentlastung gemäss gesetzlicher Grundlage oder eigener Ordnung ausrichten.
+von Schulen anerkannt, welche die Unterrichtsentlastung gemäss gesetzlicher
+Grundlage oder eigener Ordnung ausrichten.
 4
-...3
+Die Unterrichtsentlastung ist mit der Übernahme von zusätzlichen Unterrichtsstunden nicht vereinbar.
 5
-Die Altersentlastung ist mit der Übernahme von zusätzlichen Unterrichtsstunden
-nicht vereinbar.4
-1
-
+Der Regierungsrat legt Einzelheiten betreffend Übernahme anderer Aufgaben
+im Umfang der Unterrichtsreduktion (inkl. Vor- und Nachbereitung) in der Verordnung fest.
 1
 2
 3
 4
 
-Ergänzung vom 12. Juni 2003 (GS 34.1085), in Kraft seit 1. August 2003.
-Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
-Aufgehoben am 11. November 2004 (GS 35.310), mit Wirkung ab 1. August 2005.
-Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 4
 
 150.1
 
-6
-
-Der Regierungsrat legt Einzelheiten betreffend Übernahme anderer Aufgaben
-im Umfang der Unterrichtsreduktion (inkl. Vor- und Nachbereitung) in der Verordnung fest.1
-§ 5b2
+§ 5b1
 Gesamtpensum
-1
 Das Gesamtpensum umfasst alle Anstellungen beim Kanton Basel-Landschaft.
 2
 Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum
@@ -210,6 +211,8 @@ Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10% übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
 4
 Der Regierungsrat kann Ausnahmen bewilligen.
+
+1
 
 C.
 
@@ -222,11 +225,10 @@ Lohn.
 2
 Der Ferienanspruch beträgt 25 Arbeitstage pro Kalenderjahr. Er erhöht sich im
 Kalenderjahr, in welchem das 50. Altersjahr vollendet wird, auf 27 Arbeitstage
-und im Kalenderjahr, in dem das 60. Altersjahr vollendet wird, auf 30 Arbeitstage.3
+und im Kalenderjahr, in dem das 60. Altersjahr vollendet wird, auf 30 Arbeitstage.2
 3
 Die Anstellungsbehörde sowie bei Schulen des Kantons die Bildungs-, Kulturund Sportdirektion können den Ferienanspruch gemäss Absatz 2 bei Vorliegen
-überdurchschnittlicher Arbeitsbelastung um maximal 10 Tage erhöhen.4
-
+überdurchschnittlicher Arbeitsbelastung um maximal 10 Tage erhöhen.3
 1
 
 §7
@@ -234,16 +236,19 @@ Ausnahmen
 1
 Abweichend von § 6 haben die nachstehend aufgeführten Mitarbeiterinnen und
 Mitarbeiter folgenden jährlichen Ferienanspruch:
-a. ...5
+a. ...4
 b. 6 W ochen
 – die Mitglieder des Regierungsrates;
 – die Abteilungspräsidentinnen und -präsidenten des Kantonsgerichts
-sowie die Landschreiberin oder der Landschreiber;6
+sowie die Landschreiberin oder der Landschreiber;5
 – die Chefärztinnen bzw. Chefärzte und Institutsleiterinnen bzw. -leiter.
 2
 
-Der jährliche Ferienanspruch der leitenden Ärztinnen bzw. Ärzte und Ober-
-
+Der jährliche Ferienanspruch der leitenden Ärztinnen bzw. Ärzte und Oberärztinnen bzw. -ärzte erhöht sich auf 6 W ochen im Kalenderjahr des vollendeten
+50. Altersjahres.
+3
+Die Schulleitungen der Gymnasien und der Berufsfachschulen können in den
+Schulferien mit Aufgaben betraut werden.6
 1
 2
 3
@@ -251,23 +256,19 @@ Der jährliche Ferienanspruch der leitenden Ärztinnen bzw. Ärzte und Ober-
 5
 6
 
-Ergänzung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 9. Dezember 2010 (GS 37.299), in Kraft seit 1. Januar 2012.
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Aufgehoben am 9. Dezember 2010 (GS 37.299), mit Wirkung ab 1. Januar 2012.
 Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 
 5
 
 150.1
 
-ärztinnen bzw. -ärzte erhöht sich auf 6 W ochen im Kalenderjahr des vollendeten
-50. Altersjahres.
-3
-Die Schulleitungen der Gymnasien und der Berufsfachschulen können in den
-Schulferien mit Aufgaben betraut werden.1
 4
+
 Fallen allgemeine Feiertage in die Zeit der Schulferien, besteht für Lehrpersonen kein Anspruch auf Nachbezug.
 §8
 Anteilsmässiger und gekürzter Ferienanspruch
@@ -282,7 +283,8 @@ Regel ein noch bestehender Ferienanspruch abgegolten.
 Die im ungekündigten Arbeitsverhältnis stehenden Lehrpersonen sind von der
 Regelung gemäss Absatz 2 ausgenommen.
 5
-Die Absenz aufgrund bezahlten Schwangerschaftsurlaubes wird für die Berechnung einer Kürzung des Ferienanspruches nicht berücksichtigt.
+Die Absenz aufgrund bezahlten Mutterschaftsurlaubes wird für die Berechnung
+der Kürzung des Ferienanspruches nicht berücksichtigt.1
 6
 Ist die Mitarbeiterin oder der Mitarbeiter während eines ganzen Kalenderjahres
 arbeitsunfähig, besteht kein Ferienanspruch. Dies gilt auch bei Pensionierung
@@ -302,37 +304,37 @@ Dekrets.
 2
 Er listet nach Funktionsbereichen, Funktionsketten und Lohnklassen geordnet
 die einzelnen Richtpositionen auf.2
-
 1
 
 § 10
 Modellumschreibungen
+1
 Der Regierungsrat erlässt in einer Verordnung die Modellumschreibungen zu
 den einzelnen Richtpositionen.
 2
-Er passt die Modellumschreibungen veränderten Verhältnissen an, insbesonde-
-
-1
+Er passt die Modellumschreibungen veränderten Verhältnissen an, insbesondere bei der Änderung von Berufsbildern und der Einführung neuer Funktionen.
+3
+Der Regierungsrat legt mittels Arbeitsbewertung die zutreffende Lohnklasse
+einer Modellumschreibung fest.3
 
 1
 2
+3
 
-Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 6
 
 150.1
 
-re bei der Änderung von Berufsbildern und der Einführung neuer Funktionen.
-3
-Der Regierungsrat legt mittels Arbeitsbewertung die zutreffende Lohnklasse
-einer Modellumschreibung fest.1
 4
+
 Die Einreihung der Stellen erfolgt durch ihre Zuordnung auf die Richtpositionen
-anhand der Modellumschreibungen.2
+anhand der Modellumschreibungen.1
 § 11
 Lohnklassen
 1
@@ -348,16 +350,18 @@ und schliessen das 13. Monatsgehalt ein.
 Für Mitarbeiterinnen und Mitarbeiter in Ausbildung, für Praktikantinnen und
 Praktikanten, für Volontärinnen und Volontäre sowie für Jugendliche bis zum
 zurückgelegten 18. Altersjahr legt der Regierungsrat die Löhne fest.
+
 § 12
 Einreihungskompetenz
-1
 Der Regierungsrat reiht jede Mitarbeiterin und jeden Mitarbeiter in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu. Er kann diese
 Kompetenz an die zuständige Anstellungsbehörde delegieren.
 2
-Für Lehrpersonen ist die Bildungs-, Kultur- und Sportdirektion zuständig.3
+Für Lehrpersonen ist die Bildungs-, Kultur- und Sportdirektion zuständig.2
 3
-Für die Mitarbeitenden der Gerichte ist das Kantonsgericht zuständig.4
-§ 135
+Für die Mitarbeitenden der Gerichte ist das Kantonsgericht zuständig.3
+1
+
+§ 134
 Einreihung in eine Lohnklasse
 1
 Die Einreihung in eine Lohnklasse basiert auf dem Einreihungsplan (Anhang I),
@@ -376,28 +380,27 @@ eine tieferwertige Lohnklasseneinreihung als es für die Funktion vorgesehen ist
 Sobald das erforderliche Fähigkeits- und W issensniveau erreicht ist, wird die
 Mitarbeiterin oder der Mitarbeiter in die für die Funktion vorgesehene Lohnklasse
 eingereiht.
-
+§ 14 5
+Zuweisung einer Anlauf- oder Erfahrungsstufe
 1
+Bei der Zuweisung einer Anlauf- und Erfahrungsstufe ist der beruflich wie auch
+der ausserberuflich, insbesondere der bei Familienarbeit und in sozialen In1
 2
 3
 4
 5
 
 Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Ergänzung vom 16. Mai 2013 (GS 38.227), in Kraft seit 1. Juli 2013.
+Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 
 7
 
 150.1
 
-§ 14 1
-Zuweisung einer Anlauf- oder Erfahrungsstufe
-1
-Bei der Zuweisung einer Anlauf- und Erfahrungsstufe ist der beruflich wie auch
-der ausserberuflich, insbesondere der bei Familienarbeit und in sozialen Institutionen, erworbenen Erfahrung angemessen Rechnung zu tragen.
+stitutionen, erworbenen Erfahrung angemessen Rechnung zu tragen.
 2
 Hat die Mitarbeiterin oder der Mitarbeiter das erforderliche Fähigkeits- und
 W issensniveau ohne formellen Ausbildungsabschluss erreicht, vermindern sich
@@ -408,7 +411,7 @@ oder ein Mitarbeiter die an ihre Funktion gestellten Anforderungen in Bezug auf
 die Erfahrung noch nicht erfüllt. Absatz 2 bleibt vorbehalten.
 4
 Das Nähere regelt die Verordnung.
-§ 152
+§ 151
 Stufenanstieg
 1
 Der Anstieg in den Anlauf- oder Erfahrungsstufen erfolgt jährlich per 1. Januar,
@@ -422,7 +425,7 @@ Unbezahlter Urlaub ist für die Berechnung der Erfahrungsstufen angemessen
 zu berücksichtigen.
 4
 Das Nähere regelt die Verordnung.
-§ 163
+§ 162
 Beschleunigter Stufenanstieg
 1
 Der Stufenanstieg kann beschleunigt erfolgen, wenn die Mitarbeiterin oder der
@@ -434,32 +437,32 @@ Funktionsänderung
 Ändert die Funktion einer Mitarbeiterin oder eines Mitarbeiters, erfolgt eine
 Überprüfung und gegebenenfalls Anpassung der Lohnklasseneinreihung und der
 Erfahrungsstufenzuweisung.
-§ 17a 4
+§ 17a 3
 Periodische Überprüfung des Lohnsystems
 Der Regierungsrat schafft die notwendigen Instrumente zur Überprüfung der
 ordnungsgemässen Anwendung des Lohnsystems und nimmt periodisch Überprüfungen vor.
 
-1
-2
-3
-4
-
-Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-
-91 - 1.9.2013
-
-8
 B.
 
-150.1
 Lohnfindung
 
 § 18
 Einreihungsfehler
 W ird ein offensichtlicher Fehler bei der Einreihung in eine Lohnklasse oder bei
+1
+2
+3
+
+Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+
+92 - 1.1.2014
+
+8
+
+150.1
+
 der Zuweisung einer Anlauf- oder Erfahrungsstufe festgestellt, ist wie folgt zu
 verfahren:
 a. Liegt ein Einreihungsfehler vor, der sich zu Gunsten der Mitarbeiterin oder
@@ -502,6 +505,11 @@ Bei Stellvertretungen umfasst der Arbeitsauftrag grundsätzlich den Unterricht
 und dessen Vor- und Nachbereitung und wird entsprechend vergütet.
 3
 Übernehmen Lehrpersonen mit einer bereits bestehenden Anstellung zusätzlich
+zu ihrem Pensum eine Stellvertretung, gelten die Bestimmungen gemäss den
+Absätzen 1 und 2.
+4
+Die geleisteten Lektionen werden in der Regel monatlich abgerechnet und
+ausbezahlt. Die Schulleitung kann eine zeitliche Kompensation vereinbaren.
 1
 
 Ergänzung vom 22. März 2012 (GS 37.884), in Kraft seit 1. August 2012.
@@ -510,11 +518,6 @@ Ergänzung vom 22. März 2012 (GS 37.884), in Kraft seit 1. August 2012.
 
 150.1
 
-zu ihrem Pensum eine Stellvertretung, gelten die Bestimmungen gemäss den
-Absätzen 1 und 2.
-4
-Die geleisteten Lektionen werden in der Regel monatlich abgerechnet und
-ausbezahlt. Die Schulleitung kann eine zeitliche Kompensation vereinbaren.
 § 221
 Umwandlung des Lohnes in Urlaub
 Der 13. Monatslohn kann auf Begehren der Mitarbeiterin oder des Mitarbeiters
@@ -551,33 +554,35 @@ Der Regierungsrat hat periodisch zu prüfen, ob die Voraussetzungen für nicht
 befristet zugesprochene Zulagen noch vorhanden sind.
 § 25
 Leistungsprämie
+1
 Zur Belohnung einmaliger besonders qualifizierter Leistungen kann die Anstellungsbehörde einer Einzelperson oder einem Team eine einmalige Prämie
 zusprechen.
 2
 Bei Lehrpersonen entscheidet die Bildungs-, Kultur- und Sportdirektion auf
 Antrag der Anstellungsbehörde.4
-1
 
+III. Sozialzulagen
+§ 265
 1
 2
 3
 4
+5
 
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
+Aufgehoben am 25. November 2010 (GS 37.391), mit Wirkung ab 1. Juli 2011.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 10
 
 150.1
 
-III. Sozialzulagen
-§ 261
-§§ 27 und 282
-§ 293
+§§ 27 und 281
+§ 292
 Erziehungszulage
 Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf eine Familienzulage
 gemäss Bundesgesetzgebung über die Familienzulagen haben, erhalten eine
@@ -609,24 +614,10 @@ eine Erziehungszulage, maximal in der Höhe von zusammen einer Zulage für ein
 
 1
 
-§ 29a 4
+§ 29a 3
 Meldepflicht
 Tatsachen, die einen Anspruch auf Familien- oder Erziehungszulagen begründen, verändern oder erlöschen lassen, sind der Anstellungsbehörde unverzüglich
 zu melden.
-
-1
-2
-3
-4
-
-Aufgehoben am 25. November 2010 (GS 37.391), mit Wirkung ab 1. Juli 2011.
-Aufgehoben am 22. März 2007 (GS 36.68), mit Wirkung ab 1. April 2007.
-Fassung vom 25. November 2010 (GS 37.391), in Kraft seit 1. Juli 2011.
-Ergänzng vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
-
-11
-
-150.1
 
 IV. Weitere Zulagen
 § 30
@@ -634,8 +625,18 @@ Zulagen für unregelmässige Arbeitszeit
 Der Regierungsrat legt für angeordnete Arbeit in der Nacht, an Samstagen,
 Sonntagen und Feiertagen sowie für Pikettdienste für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis 11 Zulagen fest.
 
+1
+2
+3
+
+Aufgehoben am 22. März 2007 (GS 36.68), mit Wirkung ab 1. April 2007.
+Fassung vom 25. November 2010 (GS 37.391), in Kraft seit 1. Juli 2011.
+Ergänzng vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+
+11
 E.
 
+150.1
 Ausnahm en
 
 § 31
@@ -655,6 +656,7 @@ ausgerichtet.
 
 § 32
 Andere Sonderregelungen
+1
 Der Präsidentin oder dem Präsidenten des Kantonsgerichts werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2,
 Ansatz A 4.1 ausgerichtet. Zur Abgeltung der ordentlichen persönlichen Spesen
 wird eine nichtindexierte Jahrespauschale von 5'000 Franken ausgerichtet.1
@@ -673,27 +675,8 @@ Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet:
 a. operierende Chefärztinnen/Chefärzte Ansätze B 1,
 b. nichtoperierende Chefärztinnen/Chefärzte Ansätze B 2,
 c. Institutsleiterinnen/Institutsleiter Ansätze B 3.
-
-1
-
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
-
-1
-2
-3
-
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-
-91 - 1.9.2013
-
-12
-
-150.1
-
-2bis 1
-
+2bis 4
 Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
 Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang II
 Ziffer 2 ausgerichtet:
@@ -702,20 +685,37 @@ b. nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2
 c. Institutsleiterinnen/Institutsleiter 80% der Ansätze B 3
 d. Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
 80% der Ansätze B 2
+1
+2
+3
+4
+
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 29. November 2007 (GS 36.532), in Kraft seit 1. Januar 2008.
+
+92 - 1.1.2014
+
+12
+
+150.1
+
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
 2ter
 Den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und
 Leitenden Ärzten der Kantonsspitäler und Kantonalen Psychiatrischen Dienste
-mit vergütungsberechtigter Nebentätigkeit kann ein nichtindexierter Leistungsanteil ausgerichtet werden.2
+mit vergütungsberechtigter Nebentätigkeit kann ein nichtindexierter Leistungsanteil ausgerichtet werden.1
 2quater
-...3
+...2
 3
 Der Regierungsrat kann die Ansätze gemäss Anhang II Ziffer 2 um bis zu 20%
 reduzieren.
 4
-...4
-§ 32a 5
+...3
+§ 32a 4
 Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
+1 5
 Den weiteren vom Landrat gewählten Funktionsträgerinnen und -trägern
 werden folgende Lohnansätze zugewiesen:
 a. Der Vorsteherin bzw. dem Vorsteher der Finanzkontrolle gemäss Anhang II
@@ -731,35 +731,10 @@ f. Der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt gemäss
 Anhang II Ziffer 2: Ansatz D4.
 g. Den Leitenden Staatsanwältinnen II und den Leitenden Staatsanwälten II
 gemäss Anhang II Ziffer 2: Ansatz D5.
-
-1 6
-
 1bis
-
 Den in Absatz 1 genannten Funktionsträgerinnen und -trägern werden 12
-Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet.7
-1
+Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet.6
 2
-3
-4
-5
-6
-7
-
-Ergänzung vom 29. November 2007 (GS 36.532), in Kraft seit 1. Januar 2008.
-Ergänzung vom 29. November 2007 (GS 36.532), in Kraft seit 1. Januar 2008.
-Aufgehoben am 17. November 2011 (GS 37.883), mit Wirkung ab 1. Januar 2013.
-Aufgehoben am 29. November 2007 (GS 36.532), mit Wirkung ab 1. Januar 2008.
-Fassung vom 15. April 2010 (GS 37.209), in Kraft seit 1. Januar 2011.
-Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
-
-13
-
-150.1
-
-2
-
 Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamtes durch die Behörde, welche den W ahlantrag stellt.
 3
 In der ersten Amtsperiode wird der Lohn mindestens gemäss dem Minimum
@@ -771,7 +746,27 @@ Differenz zwischen Minimal- und Maximallohn erreicht.
 5
 Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode
 gewährt.
+
+1
+2
+3
+4
+5
 6
+
+Ergänzung vom 29. November 2007 (GS 36.532), in Kraft seit 1. Januar 2008.
+Aufgehoben am 17. November 2011 (GS 37.883), mit Wirkung ab 1. Januar 2013.
+Aufgehoben am 29. November 2007 (GS 36.532), mit Wirkung ab 1. Januar 2008.
+Fassung vom 15. April 2010 (GS 37.209), in Kraft seit 1. Januar 2011.
+Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+Ergänzung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
+
+13
+
+150.1
+
+6
+
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehaltes in
 Urlaub entsprechend § 22 bewilligen.1
 
@@ -799,45 +794,47 @@ Fr. 20'000;
 b. 25% der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung von
 Fr. 40'000.
 2
-
 Entschädigungen für aussergewöhnliche Inanspruchnahme nach § 38 Absatz
 4 dieses Dekrets werden bei der Ermittlung der massgebenden jährlichen Aufwandentschädigung nicht angerechnet.
 3
 Die zusätzliche Pauschalentschädigung wird jeweils im Januar für das Vorjahr
 ausgerichtet.
-1
-2
-3
 
-Ergänzung vom 13. Januar 2011 (GS 37.374), rückwirkend in Kraft seit 1. Januar 2011.
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
-
-91 - 1.9.2013
-
-14
-
-150.1
-
-§ 341
+§ 344
 Sitzungsgelder
+1
 Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
 Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und
 amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 6
 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
 weitere Stunde.
-1bis 2
-Die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996 3 über die Zwangsmassnahmen im Ausländerrecht erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziffer
+1bis 5
+Die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kan1
+2
+3
+4
+5
+
+Ergänzung vom 13. Januar 2011 (GS 37.374), rückwirkend in Kraft seit 1. Januar 2011.
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 3. November 2005 (GS 35.882), in Kraft seit 1. Januar 2006.
+
+92 - 1.1.2014
+
+14
+
+150.1
+
+tonalen Gesetzes vom 20. Mai 1996 1 über die Zwangsmassnahmen im Ausländerrecht erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziffer
 2 Ansatz C 3.
 2
 Die Mitglieder und die Ersatzmitglieder des Strafgerichts, des Jugendgerichts,
 der Bezirksgerichte, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten,
 erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 5.1 pro halben Tag (entsprechend 4
 Stunden) und gemäss Ansatz C 2 für jede weitere Stunde.
-
-1
-
-§ 354
+§ 352
 Aktenstudium
 Für das Aktenstudium wird pro Sitzung folgende Vergütung gemäss Anhang II
 Ziffer 2 ausgerichtet:
@@ -851,15 +848,22 @@ Zuschlag für Sitzungspräsidium
 Bei Übernahme des Präsidiums in einer Sitzung hat das betreffende Mitglied
 oder Ersatzmitglied des Gerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Anspruch auf einen Zuschlag von 100% des Sitzungsgeldes. Präsidiert
 das betreffende Mitglied oder Ersatzmitglied mehr als einen Fall in einer Sitzung,
-besteht ein Anspruch auf einen Zuschlag von 200% des Sitzungsgeldes.5
+besteht ein Anspruch auf einen Zuschlag von 200% des Sitzungsgeldes.3
 2
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme
 aufzuteilen.
-§ 376
+§ 374
 Zuschlag für Referat
 1
 Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
+Präsidentinnen und Präsidenten, haben pro Referat Anspruch auf einen Zuschlag gemäss Ansatz C 9.5
+2
+Die Mitglieder und die Ersatzmitglieder der Bezirksgerichte, des Strafgerichts,
+des Jugendgerichts, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten,
+haben pro Referat Anspruch auf einen Zuschlag gemäss Ansatz C 10.6
+3
+Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen die
 1
 2
 3
@@ -867,24 +871,17 @@ Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
 5
 6
 
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 3. November 2005 (GS 35.882), in Kraft seit 1. Januar 2006.
 GS 32.581, SGS 112
 Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
 Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
 Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
+Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
 
 15
 
 150.1
 
-Präsidentinnen und Präsidenten, haben pro Referat Anspruch auf einen Zuschlag gemäss Ansatz C 9.1
-2
-Die Mitglieder und die Ersatzmitglieder der Bezirksgerichte, des Strafgerichts,
-des Jugendgerichts, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten,
-haben pro Referat Anspruch auf einen Zuschlag gemäss Ansatz C 10.2
-3
-Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen die
 Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
 § 38
 Sonderansätze, Zuständigkeit
@@ -898,46 +895,47 @@ Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss 
 4
 Bei aussergewöhnlicher Inanspruchnahme eines Mitgliedes des Gerichtes kann
 die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
-§ 393
+§ 391
 Vergütungen für die Friedensrichterinnen und Friedensrichter
-Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung gemäss
-Ansatz C 8 und eine Vergütung für jeden erledigten Fall gemäss Ansatz C 4.
+Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung gemäss Ansatz C 8.
+2
+Für jeden erledigten Fall erhalten sie eine Vergütung gemäss Ansatz C 4.
+3
+Jede schriftliche Entscheidbegründung wird gemäss Ansatz C 4 vergütet.
+
+1
 
 II.
 
 Kommissionen
 
-§ 40 4
+§ 40 2
 Vergütungen, Zuständigkeit
 Die Vergütungen für die Mitglieder und die Aktuarinnen oder Aktuare der von der
 Gesetzgebung vorgesehenen oder vom Regierungsrat eingesetzten Kommissionen, einschliesslich derjenigen mit richterlichen Funktionen, werden vom Regierungsrat festgesetzt.
+
 III. Übrige Inhaberinnen und Inhaber kantonaler Nebenämter
 § 41
 Vergütungen, Zuständigkeit
-1
 Die Vergütungen für die Inhaberinnen bzw. Inhaber kantonaler Nebenämter
-1
-2
-3
-4
-
-Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
-Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
-Fassung vom 15. April 2010 (GS 37.57), rückwirkend in Kraft seit 1. April 2010.
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-
-91 - 1.9.2013
-
-16
-
-150.1
-
 werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt sind.
 2
 Grundlage bildet das in § 9 ff. festgelegte Lohnsystem.
 
+1
+
+1
+2
+
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+
+92 - 1.1.2014
+
+16
 G.
 
+150.1
 Verbindung m ehrerer Ämter
 
 § 42
@@ -974,38 +972,44 @@ einer speziellen Funktion innerhalb des Schulbetriebs.
 2
 Die Vergütung kann in Form einer Barentschädigung oder Reduktion der
 Unterrichtsverpflichtung erfolgen.
-1
 
 1
-2
 
-Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
-Ergänzung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
-
-17
 I.
 
-150.1
 Treueprämie
 
 § 46
 Grundsatz
 1
 Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach zehn Jahren und
-jeweils nach fünf weiteren Dienstjahren eine Treueprämie ausgerichtet.1
+jeweils nach fünf weiteren Dienstjahren eine Treueprämie ausgerichtet.3
+1
 2
+3
+
+Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
+Ergänzung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
+Fassung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
+
+17
+
+150.1
+
+2
+
 Lehrjahre, Vorpraktika der Medizinstudentinnen und Medizinstudenten, Volontariate und dergleichen sowie Urlaube von mehr als 12 aufeinanderfolgenden
 Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
 2bis
 Bei der Ermittlung der anrechenbaren Jahre werden alle im Geltungsbereich
 des Personalgesetzes stehenden Arbeitsverhältnisse berücksichtigt. Ein früherer
 Arbeitgeber kann entsprechend dem Beschäftigungsgrad und der Anstellungsdauer zu einer anteilsmässigen Beteiligung an der Treueprämie verpflichtet
-werden.2
+werden.1
 3
 Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
 Inhaber eines Nebenamtes sowie die Ausrichtung eines Geschenkes an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamtes
 bei Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
-§ 473
+§ 472
 Umfang
 1
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach
@@ -1017,43 +1021,43 @@ e. 30, 35, 40 oder 45 Dienstjahren 5'000 Fr.
 2
 
 Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgrad während der der Fälligkeit vorausgegangenen fünf Jahre massgebend.
-§ 484
+§ 483
 
-Ausscheiden aus dem Arbeitsverhältnis in Folge
-Vorpensionierung
+Anspruch auf Treueprämie bei Beendigung des
+Arbeitsverhältnisses
 1
-W er bis zum Erreichen des ordentlichen Pensionierungsalters gemäss dem
-Dekret der Basellandschaftlichen Pensionskasse Anspruch auf eine Treueprämie
-hätte, aber in Folge Vorpensionierung ausscheidet, erhält den entsprechenden
-Anteil pro rata temporis bei Ausscheiden ausbezahlt.
+Im Grundsatz besteht nach Beendigung des Arbeitsverhältnisses kein Anspruch
+auf eine Treueprämie.
 2
-Mitarbeitende, denen aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz
-gekündet wird, erhalten eine Treueprämie pro rata temporis bei Ausscheiden
-ausbezahlt.
+Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro rata
+temporis Anteil der Treueprämie:
+a. Mitarbeitende, denen aufgrund von § 19 Absatz 3 Buchstabe b Personalgesetz gekündigt wird,
+b. Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst wird.
 
-1
-2
-3
-4
-
-Fassung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
-Ergänzung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
-Fassung vom 23. Juni 2005 (GS 35.665), in Kraft seit 1. Januar 2006.
-Fassung vom 9. Februar 2012 (GS 37.888), in Kraft seit 1. Juli 2012.
-
-91 - 1.9.2013
-
-18
 K.
 
-150.1
 Teuerungsausgleich
 
 § 49
 Zuständigkeit und Verfahrensregeln
 1
 Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung.
+1
 2
+3
+
+Ergänzung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
+Fassung vom 23. Juni 2005 (GS 35.665), in Kraft seit 1. Januar 2006.
+Fassung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
+
+92 - 1.1.2014
+
+18
+
+150.1
+
+2
+
 Der Regierungsrat stellt dem Landrat nach Verhandlung mit der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs.
 Orientierungsgrösse für die Verhandlungen des Regierungsrats mit den Personalverbänden ist der gemittelte Landesindex der Konsumentenpreise von November des Vorjahres bis Oktober des Jahres, das dem Vollzug des Teuerungsausgleichs vorangeht. Als weitere Beurteilungsgrössen sind die finanzielle
 Situation des Kantons und die wirtschaftliche Entwicklung im Umfeld miteinzubeziehen.1
@@ -1082,16 +1086,20 @@ Kündigt eine Mitarbeiterin oder ein Mitarbeiter des Kantons das Arbeitsverhält
 Vollendung des 60. Altersjahres, so leistet der Kanton an den W egkauf gemäss
 § 35 Absatz 4 des Dekrets über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret) einen Beitrag.6
 2
-Diese Wegkaufsleistung des Kantons erfolgt unabhängig von einer W egkaufsleistung der Mitarbeiterin oder des Mitarbeiters.
+Diese W egkaufsleistung des Kantons erfolgt unabhängig von einer W egkaufsleistung der Mitarbeiterin oder des Mitarbeiters.
 3
 Der Beitrag des Kantons beläuft sich auf die Hälfte der notwendigen Einmaleinlage, maximal aber auf 25'000 Franken pro Jahr Differenz zwischen der
 vorzeitigen und der ordentlichen Pensionierung gemäss § 33 Absatz 1 des BLPK
+Dekrets; bei angebrochenen Jahren reduziert sich der Beitrag anteilsmässig.7
+4
+Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
 1
 2
 3
 4
 5
 6
+7
 
 Fassung vom 5. Juni 2008 (GS 36.672), rückwirkend in Kraft seit 1. Januar 2008.
 Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
@@ -1099,16 +1107,14 @@ Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 GS 35.93, SGS 834.2
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 Fassung vom 9. Februar 2012 (GS 37.888), in Kraft seit 1. Juli 2012.
+Fassung vom 9. Februar 2012 (GS 37.888), in Kraft seit 1. Juli 2012.
 
 19
 
 150.1
 
-Dekrets; bei angebrochenen Jahren reduziert sich der Beitrag anteilsmässig.1
-4
-Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
 können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt
-werden.2
+werden.1
 § 51
 Berufliche Vorsorge für die Mitglieder des Regierungsrates
 Die Sicherung der Mitglieder des Regierungsrates gegen die wirtschaftlichen
@@ -1121,46 +1127,40 @@ Mitarbeiterinnen und Mitarbeiter
 Die Personalkommission des Landrates entscheidet endgültig über die Abgangsentschädigung im Einzelfall.
 § 53
 Lohnnachgenuss
-1
 Beim Ableben einer Mitarbeiterin oder eines Mitarbeiters haben die Erbberechtigten Anspruch auf den vollen Lohn für den laufenden Monat.
 2
 Hinterlässt eine bei der Vorsorgeeinrichtung versicherte Mitarbeiterin oder ein
-dort versicherter Mitarbeiter Angehörige, für die sie bzw. er massgeblich aufzukommen hatte, so haben diese während der nächstfolgenden 3 Monate Anspruch auf den zuletzt bezogenen Lohn ohne Sozialabzüge.3
+dort versicherter Mitarbeiter Angehörige, für die sie bzw. er massgeblich aufzukommen hatte, so haben diese während der nächstfolgenden 3 Monate Anspruch auf den zuletzt bezogenen Lohn ohne Sozialabzüge.2
 3
 Die an die Angehörigen aufgrund der Sozialgesetzgebung in diesem Zeitraum
 geleisteten Renten und übrigen Beiträge sind zurückzuerstatten.
 4
 W ird eine Abfindungssumme ausbezahlt, so ist der ihr zugrunde liegende
 Rentenbetrag für die Anrechnung massgebend.
+1
+
 § 54
 Rückgriff des Kantons
 An den Kanton gehen bis zur Höhe der von ihm bei Krankheit, öffentlicher
 Dienstleistung, Unfall oder Tod erbrachten Leistungen über:
 a. Ansprüche der Mitarbeiterinnen und Mitarbeiter oder ihrer Hinterbliebenen
 gegen haftpflichtige Dritte, mit Ausnahme von Genugtuungs- und Integritätsentschädigungsforderungen, wobei der Kanton die Ausstellung einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner Rechte dadurch erleichtert wird;
+b. Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfalloder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt
+wird;
+c. Ansprüche aus der Militärversicherung, soweit es sich dabei um solche auf
+Erwerbsersatz handelt, und aus der eidgenössischen Erwerbsersatzordnung.
 
 1
 2
-3
 
-Fassung vom 9. Februar 2012 (GS 37.888), in Kraft seit 1. Juli 2012.
 Ergänzung vom 9. Februar 2012 (GS 37.888), in Kraft seit 1. Juli 2012.
 Fassung vom 17. November 2011 (GS 37.710), in Kraft seit 1. Januar 2012.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 20
 
 150.1
-
-b.
-
-Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfalloder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt
-wird;
-Ansprüche aus der Militärversicherung, soweit es sich dabei um solche auf
-Erwerbsersatz handelt, und aus der eidgenössischen Erwerbsersatzordnung.
-
-c.
 
 § 55
 Rückerstattung zu Unrecht bezogener Leistungen
@@ -1200,17 +1200,23 @@ Die Disziplinarbehörden können spezielle Beauftragte oder spezielle Untersuchu
 2
 Das Untersuchungsorgan ermittelt den Sachverhalt und stellt der Disziplinarbehörde Antrag. Auf seinen Beizug kann in einfachen Fällen mit Zustimmung der
 bzw. des Betroffenen verzichtet werden.
-
-21
-
-150.1
-
 § 58
 Untersuchung
 Das Untersuchungsorgan hat gegenüber den betroffenen Mitarbeiterinnen und
 Mitarbeitern die gleichen Befugnisse wie die Staatsanwaltschaft im Strafverfahren, kann jedoch keine Verhaftung anordnen.1
 2
 Jede Person ist verpflichtet, einer Aufforderung des Untersuchungsorgans zur
+
+1
+
+1
+
+Fassung vom 12. März 2009 (GS 37.97), in Kraft seit 1. Januar 2011.
+
+21
+
+150.1
+
 Zeugenaussage nachzukommen. Die Vorschriften der Strafprozessordnung
 gelten analog.
 3
@@ -1218,8 +1224,6 @@ Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
 4
 Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
 nicht Gegenstand des Einleitungsbeschlusses waren.
-1
-
 § 59
 Verteidigung und Verfahren
 Die bzw. der Beschuldigte hat Anrecht auf Anhörung und Verteidigung.
@@ -1232,7 +1236,6 @@ und Beweisanträge zu stellen sowie ihre bzw. seine mündlichen Aussagen durch
 schriftliche Eingaben zu ergänzen.
 § 61
 Rechtsbeistand, Kosten
-1
 Der bzw. dem Beschuldigten können je nach Ausgang des Verfahrens die
 Kosten ihrer bzw. seiner Rechtsvertretung vergütet werden.
 2
@@ -1240,6 +1243,9 @@ Die Disziplinarbehörde kann der Mitarbeiterin bzw. dem Mitarbeiter die Verfahre
 W ird das Verfahren eingestellt, so trägt die Mitarbeiterin bzw. der Mitarbeiter die
 Kosten ganz oder teilweise, wenn sie bzw. er die Untersuchung verschuldet oder
 in unzulässiger Weise erschwert hat.
+
+1
+
 § 62
 Entscheid der Disziplinarbehörde
 Hält die Disziplinarbehörde die Beschuldigung für unbegründet, so stellt sie das
@@ -1249,28 +1255,25 @@ Mehrere Disziplinarvergehen sind gesamthaft mit einer einzigen Disziplinarmassna
 3
 Der Entscheid ist der Mitarbeiterin bzw. dem Mitarbeiter schriftlich zu eröffnen.
 Er hat eine Begründung und eine Rechtsmittelbelehrung zu enthalten.
+
 1
 
 § 63
 Protokollführung und Akteneinsicht
 1
-Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftspersonen und Sachverständigen sind zu protokollieren und von den Ein1
-
-Fassung vom 12. März 2009 (GS 37.97), in Kraft seit 1. Januar 2011.
-
-91 - 1.9.2013
-
-22
-
-150.1
-
-vernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
+Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftspersonen und Sachverständigen sind zu protokollieren und von den Einvernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
 2
 Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin
 bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen,
 kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
 3
 Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter
+92 - 1.1.2014
+
+22
+
+150.1
+
 und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
@@ -1291,7 +1294,6 @@ verbindlich.
 
 § 65
 Verfahren nach Auflösung des Arbeitsverhältnisses
-1
 Endet das Arbeitsverhältnis der Mitarbeiterin oder des Mitarbeiters, bevor ein in
 Rechtskraft erwachsener Entscheid vorliegt, so stellt die Disziplinarbehörde das
 Verfahren unter Übernahme der Kosten durch den Kanton ein.
@@ -1301,8 +1303,16 @@ Entscheid hierüber unterliegt keiner Beschwerde. Die Mitarbeiterin bzw. der
 Mitarbeiter behält ihre bzw. seine Parteistellung bei. Massnahmen können nicht
 mehr verhängt werden. Für die Kostentragung gilt die Regel von § 61 Absatz 2.
 
+1
+
 4. Teil: Verschiedene Bestimmungen
 § 661
+§ 66a 2
+
+Beratungsleistungen für die Kinder- und
+Angehörigenbetreuung
+Der Regierungsrat sorgt für die angemessene Möglichkeit der Beratung von
+Mitarbeitenden für Fragen der Kinder- und Angehörigenbetreuung.
 § 67
 Betriebskommissionen
 1
@@ -1310,9 +1320,12 @@ Die Mitglieder der Betriebskommissionen werden in geheimer W ahl für vier
 Jahre bestimmt. W ählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
+
 1
+2
 
 Aufgehoben am 9. Februar 2012 (GS 37.888), mit Wirkung ab 1. Juli 2012.
+Ergänzung vom 28. November 2013 (GS 38.315), in Kraft seit 1. Januar 2014.
 
 23
 
@@ -1366,7 +1379,7 @@ Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
 
 GS 33.17
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 24
 
@@ -1467,7 +1480,7 @@ Fassung vom 10. Juni 2004 (GS 35.168), in Kraft seit 1. August 2004.
 Aufgehoben am 17. November 2011 (GS 37.710), mit Wirkung ab 1. Januar 2012.
 Fassung vom 13. Dezember 2006 (GS 35.1081), in Kraft seit 1. Januar 2007.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 Vademekum
 Erlasstitel
@@ -1499,6 +1512,12 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+28.11.2013
+
+38.315
+
+01.01.2014
 
 16.05.2013
 
@@ -1620,15 +1639,15 @@ Traktandum 6; LRV 2009-220
 
 01.01.2008
 
+27
+
+150.1
+
 22.03.2007
 
 36.68
 
 01.04.2007
-
-27
-
-150.1
 
 08.03.2007
 
@@ -1718,4 +1737,4 @@ LRV 2002-222
 
 LRV 2001-001
 
-91 - 1.9.2013
+92 - 1.1.2014
