@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/178646/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31726"
 format: "pdf"
 ---
@@ -45,8 +45,7 @@ c) le secrétariat général du Grand Conseil; (2)
 d) les institutions cantonales de droit public;
 e) les autorités communales, les services et les institutions qui en dépendent;
 f) les institutions privées dans lesquelles l’Etat possède une participation financière majoritaire ou une représentation majoritaire au sein des organes supérieurs de l’institution;
-g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre
-1993;(1)
+g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 44 de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013; (8)
 h) le secrétariat général de l’Assemblée constituante. (4)
 
 Chapitre II Organisation
@@ -97,8 +96,8 @@ Chapitre III Moyens
 Art. 7 Moyens d’investigation
 1 La Cour des comptes organise librement son travail et dispose de tous les moyens d’investigation nécessaires pour établir les faits. Elle dispose au surplus des mêmes moyens
 d’investigation que ceux dont dispose l’inspection cantonale des finances en vertu de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques
-
 publiques, du 19 janvier 1995. Elle peut notamment :
+
 a) requérir la production de tous documents utiles;
 b) procéder à des auditions;
 c) faire procéder à des expertises;
@@ -166,6 +165,7 @@ Entrée en vigueur
 31.08.2010
 26.09.2010
 14.04.2011
+04.10.2013
 
 01.01.2006
 —
@@ -175,6 +175,7 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 16.06.2011
+01.01.2014
 
 Modifications et commentaire :
 1. n.t. : 3/g
@@ -185,3 +186,4 @@ a. ad 4/2a : refus de la garantie par l’Assemblée fédérale, selon arrêté 
 5. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5)
 6. n.t. : 10/1
 7. n. : 7A
+8. n.t. : 3/g
