@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.100"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83623/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16931"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 13 und § 40 Bst. h der Kantonsverfassung,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -239,7 +239,7 @@ Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, 
 - c) für den Kanton und im Falle von § 6 Abs. 2 Bst. b der Regierungsrat;
 - d) für eine nach der Spezialgesetzgebung enteignungsberechtigte Körperschaft ihr geschäftsführendes Organ.
 
-<sup>2</sup> Gegen die Enteignung steht den Betroffenen die Beschwerdemöglichkeit nach der Verordnung über die Verwaltungsrechtspflege[^4] zur Verfügung.
+<sup>2</sup> Gegen die Enteignung steht den Betroffenen die Beschwerdemöglichkeit nach dem Verwaltungsrechtspflegegesetz[^3] zur Verfügung.
 
 <sup>3</sup> Dem Verwaltungsgericht steht volle Kognition zu.
 
@@ -373,7 +373,7 @@ Ist die Pflicht zur Rückübertragung und die Höhe der Gegenleistung vom Enteig
 
 <sup>2</sup> Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen können die Kosten ganz oder teilweise dem Enteigneten auferlegt werden.
 
-<sup>3</sup> Im Rechtsmittelverfahren richtet sich die Kostenfolge nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>3</sup> Im Rechtsmittelverfahren richtet sich die Kostenfolge nach dem Verwaltungsrechtspflegegesetz.
 
 ###### § 49 2. Parteientschädigung
 
@@ -381,7 +381,7 @@ Ist die Pflicht zur Rückübertragung und die Höhe der Gegenleistung vom Enteig
 
 <sup>2</sup> Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen kann von der Zusprechung einer Parteientschädigung ganz oder teilweise abgesehen werden und der Enteignete kann zur Bezahlung einer Parteientschädigung an den Enteigner verhalten werden.
 
-<sup>3</sup> Im Rechtsmittelverfahren richtet sich die Parteientschädigung nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>3</sup> Im Rechtsmittelverfahren richtet sich die Parteientschädigung nach dem Verwaltungsrechtspflegegesetz.
 
 # X. Übergangs- und Schlussbestimmungen
 
@@ -391,8 +391,8 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
 ###### § 51 2. Aufhebung und Änderungen von Erlassen
 
-- a) Mit dem Inkrafttreten dieses Gesetzes wird das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^5] aufgehoben.
-- b) Das Planungs- und Baugesetz vom 14. Mai 1987[^6] wird wie folgt geändert:
+- a) Mit dem Inkrafttreten dieses Gesetzes wird das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^4] aufgehoben.
+- b) Das Planungs- und Baugesetz vom 14. Mai 1987[^5] wird wie folgt geändert:
 
 § 34
 
@@ -410,18 +410,18 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
 <sup>2</sup> Die vom Kantonsrat gewählten Mitglieder der Schätzungskommission sind bis Ende der laufenden Legislatur gewählt.
 
-###### § 53 4. Volksabstimmung und Inkrafttreten
+###### § 53[^6] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: GS 22-72.
+[^1]: GS 22-72 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 27. September 2009 mit 22 894 Ja gegen 11 525 Nein (Abl 2009 2245).
-[^3]: SRSZ 100.000.
-[^4]: SRSZ 234.110.
-[^5]: RGS II 376.
-[^6]: GS 17-685; SRSZ 400.100.
-[^7]: 1. April 2011 (Abl 2010 2648).
+[^3]: SRSZ 234.110.
+[^4]: RGS II 376.
+[^5]: GS 17-685; SRSZ 400.100.
+[^6]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^7]: 1. April 2011 (Abl 2010 2648); Änderungen vom vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
