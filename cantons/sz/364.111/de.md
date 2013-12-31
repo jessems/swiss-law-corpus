@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "364.111"
-title: "Vollzugsverordnung zur Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung"
+title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81949/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16628"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung[^1]
+# Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung[^1]
 
 (Vom 25. November 1997)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 12 Abs. 1 der Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung vom 12. September 1991,[^2]
+gestützt auf § 12 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung vom 12. September 1991,[^2]
 
 beschliesst:
 
@@ -56,7 +56,7 @@ Das Amt für Arbeit schliesst mit den privaten Stellenvermittlern einen Vertrag 
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-239 mit Änderungen vom 6. Februar 2001 (GS 20-50) und vom 17. Juni 2008 (GS 22-22r).
+[^1]: GS 19-239 mit Änderungen vom 6. Februar 2001 (GS 20-50) , vom 17. Juni 2008 (GS 22-22r) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 364.110.
 [^3]: Fassung vom 17. Juni 2008.
 [^4]: SR 837.0.
@@ -66,4 +66,4 @@ Das Amt für Arbeit schliesst mit den privaten Stellenvermittlern einen Vertrag 
 [^8]: Abs. 2 neu eingefügt am 6. Februar 2001.
 [^9]: GS 16-765.
 [^10]: GS 17-71.
-[^11]: Vom Eidgenössischen Volkswirtschaftsdepartement am 29. Dezember 1997 genehmigt; Änderung vom 6. Februar 2001 am 12. März 2001 genehmigt und auf den 1. Januar 2002 in Kraft gesetzt (Abl 2001 645). Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^11]: Vom Eidgenössischen Volkswirtschaftsdepartement am 29. Dezember 1997 genehmigt; Änderung vom 6. Februar 2001 am 12. März 2001 genehmigt und auf den 1. Januar 2002 in Kraft gesetzt (Abl 2001 645). Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
