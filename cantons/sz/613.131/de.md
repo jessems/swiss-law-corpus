@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/85417/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf §§ 28 und 29 der Verordnung über die Volksschule vom 19. Oktober 2005[^2] und die Vollzugsverordnung zur Verordnung über die Volksschule vom 14. Juni 2006,[^3]
+gestützt auf §§ 28 und 29 des Volksschulgesetzes vom 19. Oktober 2005[^2] und die Volksschulverordnung vom 14. Juni 2006,[^3]
 
 beschliesst:
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2[^5] Arten und Umfang
 
-<sup>1</sup> Die Arten und der Umfang des sonderpädagogischen Angebots werden in der Vollzugsverordnung zur Verordnung über die Volksschule festgelegt.
+<sup>1</sup> Die Arten und der Umfang des sonderpädagogischen Angebots werden in der Volksschulverordnung festgelegt.
 
 <sup>2</sup> Das sonderpädagogische Angebot umfasst auf allen Stufen der Volksschule die folgenden Arten:
 
@@ -72,11 +72,11 @@ beschliesst:
 
 <sup>2</sup> Für eine integrative Förderung, die länger als ein halbes Jahr dauert, ist eine Abklärung durch die Abteilung Schulpsychologie Voraussetzung. Spätestens nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich.
 
-<sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
+<sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
 
 ###### § 6[^8] Aufgaben der Beteiligten
 
-<sup>1</sup> Der Fachperson für integrative Förderung obliegen folgende Aufgaben:
+<sup>1</sup> Der Klassenlehrperson obliegen folgende Aufgaben:
 
 - − Zusammenarbeit mit der Fachperson;
 - − Verantwortung für die Förderplanung;
@@ -110,7 +110,7 @@ beschliesst:
 
 <sup>2</sup> Die Fachperson für Psychomotorik erfasst die psychomotorischen Störungen mittels klinischer Beobachtungsverfahren und informiert die Schulleitung über ihre Abklärungsbefunde.
 
-<sup>3</sup> Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung.
+<sup>3</sup> Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Entlassung.
 
 ###### § 9 Aufgaben der Fachperson für Psychomotorik
 
@@ -127,7 +127,7 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
 <sup>2</sup> Besondere Klassen sind ausserhalb der Regelklassen geführte Lerngruppen oder Kleinklassen. Auf der Sekundarstufe I entsprechen diese den Werkschulklassen oder den Stammklassen C.
 
-<sup>3</sup> Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung Schulpsychologie und die Schulaufsicht können beigezogen werden.
+<sup>3</sup> Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung Schulpsychologie und die Schulaufsicht können beigezogen werden.
 
 <sup>4</sup> Die individuell angepassten Lernziele werden durch die Klassenlehrperson in Form einer Förderplanung festgelegt.
 
@@ -183,29 +183,30 @@ Spezielle Lerngruppen ermöglichen ein vorübergehendes differenziertes Fördera
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 18 Konzept
+###### § 18[^13] Konzept
 
-Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen gemäss § 1 innerhalb von drei Jahren nach Inkrafttreten der Volksschulverordnung.
+Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen gemäss § 1 innerhalb von drei Jahren nach Inkrafttreten des Volksschulgesetzes.
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^13]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^14]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^14] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^15] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98) und vom 4. Juli 2012 (GS 23-51).
+[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98), vom 4. Juli 2012 (GS 23-51) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 611.211.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^5]: Abs. 3 und 4 (neu) in der Fassung vom 25. Februar 2010.
+[^5]: Abs. 3 und 4 (neu) in der Fassung vom 25. Februar 2010; Abs. 1 in der Fassung vom 12. Dezember 2013.
 [^6]: Abs. 3 in der Fassung vom 4. Juli 2012.
-[^7]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+[^7]: Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 3 in der Fassung vom 12. Dezember 2013.
 [^8]: Abs. 2 (erster Satz) in der Fassung vom 4. Juli 2012.
-[^9]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^10]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^9]: Abs. 1 in der Fassung vom 2. Juli 2008; Abs. 3 in der Fassung vom 12. Dezember 2013.
+[^10]: Abs. 3 in der Fassung vom 12. Dezember 2013.
 [^11]: Fassung vom 4. Juli 2012.
 [^12]: Abs. 2 in der Fassung vom 4. Juli 2012; Abs. 4 in der Fassung vom 2. Juli 2008.
-[^13]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl 2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1908) in Kraft getreten.
-[^14]: GS 17-17.
+[^13]: Fassung vom 12. Dezember 2013.
+[^14]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1908) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+[^15]: GS 17-17.
