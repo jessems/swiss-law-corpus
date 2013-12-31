@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordinanza del 25 maggio 2011 concernente l'impiego delle designazioni «montagna» e «alpe» per i prodotti agricoli e le derrate alimentari da essi ottenute (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)"
 short: "ODMA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’impiego delle designazioni «montagna» e
 «alpe» per i prodotti agricoli e le derrate alimentari
 da essi ottenute
 (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)
-del 25 maggio 2011 (Stato 1° gennaio 2013)
+del 25 maggio 2011 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera c e 177 capoverso 1 della legge
@@ -66,7 +66,7 @@ RS 817.02
 
 910.19
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
 Sezione 2: Esigenze riguardanti i prodotti
 Art. 4
@@ -91,7 +91,8 @@ soltanto se almeno il 70 per cento della razione alimentare per ruminanti, calco
 in materia secca, proviene dalla regione d’estivazione o dalla regione di montagna.
 2 La designazione «alpe» può essere impiegata per i prodotti d’origine animale
 
-soltanto se sono adempiute le esigenze riguardanti il foraggiamento giusta l’articolo 17 dell’ordinanza del 14 novembre 20074 concernente i contributi d’estivazione.
+soltanto se sono adempiute le esigenze riguardanti il foraggiamento di cui
+all’articolo 31 dell’ordinanza del 23 ottobre 20134 sui pagamenti diretti.5
 Art. 6
 
 Detenzione di animali da macello
@@ -124,21 +125,25 @@ tanto se tutti gli ingredienti di origine agricola adempiono le esigenze di cui 
 
 tutti gli ingredienti di origine agricola adempiono le esigenze di cui all’articolo 4
 capoverso 2.
-3 Si possono utilizzare ingredienti di origine agricola che non provengono dalla
 
-regione d’estivazione o dalla regione di montagna se l’azienda può dimostrare
 3
 4
+5
 
 2
 
 RS 912.1
-RS 910.133
+RS 910.13
+Nuovo testo giusta il n. 12 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in
+vigore dal 1° gen. 2014 (RU 2013 4145).
 
 O sulle designazioni «montagna» e «alpe»
 
 910.19
 
+3 Si possono utilizzare ingredienti di origine agricola che non provengono dalla
+
+regione d’estivazione o dalla regione di montagna se l’azienda può dimostrare
 all’ente di certificazione che nella regione d’estivazione o nella regione di montagna
 gli ingredienti di origine agricola necessari non sono disponibili.
 4 La quota degli ingredienti di cui al capoverso 3 non può superare il 10 per cento
@@ -197,16 +202,15 @@ vengono dalla regione d’estivazione o dalla regione di montagna.
 2 Deve essere indicato il nome o il codice dell’ente di certificazione responsabile
 
 dell’azienda che procede al preimballaggio o all’etichettatura.
-
 3
 
 910.19
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
 3 Il
 
-Dipartimento federale dell’economia, della formazione e della ricerca5 può
+Dipartimento federale dell’economia, della formazione e della ricerca6 può
 definire contrassegni ufficiali giusta l’articolo 14 capoverso 4 della legge del 29
 aprile 1998 sull’agricoltura per la designazione di prodotti che adempiono le disposizioni della presente ordinanza. L’utilizzo di tale contrassegno è facoltativo.
 
@@ -233,7 +237,7 @@ Art. 11
 
 Enti di certificazione
 
-Conformemente all’ordinanza del 17 giugno 19966 sull’accreditamento e sulla
+Conformemente all’ordinanza del 17 giugno 19967 sull’accreditamento e sulla
 designazione, in vista delle attività secondo la presente ordinanza gli enti di certificazione devono essere:
 a.
 
@@ -261,9 +265,9 @@ controllo del rispetto delle esigenze della presente ordinanza deve essere effet
 almeno una volta ogni quattro anni da un ente di certificazione incaricato
 dall’azienda oppure da un ente di ispezione incaricato dallo stesso ente di certificazione. Le aziende d’estivazione possono unirsi dal profilo organizzativo.
 
-5
-
 6
+
+7
 
 4
 
@@ -332,9 +336,9 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 novembre 20067 sulle designazioni «montagna» e «alpe» è abrogata.
+L’ordinanza dell’8 novembre 20068 sulle designazioni «montagna» e «alpe» è abrogata.
 
-7
+8
 
 [RU 2006 4833, 2008 5835]
 
@@ -343,13 +347,13 @@ L’ordinanza dell’8 novembre 20067 sulle designazioni «montagna» e «alpe»
 910.19
 Art. 16
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
 Disposizioni transitorie
 
 1 I prodotti contenenti la designazione «montagna» o «alpe» possono recare desi-
 
-gnazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 20068 sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
+gnazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 20069 sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
 2 Le scorte esistenti il 1° gennaio 2014, designate secondo il capoverso 1, possono
 
 essere consegnate fino al 31 dicembre 2014.
@@ -378,7 +382,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-8
+9
 
 6
 

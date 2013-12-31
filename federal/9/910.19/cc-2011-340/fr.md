@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordonnance du 25 mai 2011 sur l'utilisation des dénominations «montagne» et «alpage» pour les produits agricoles et les denrées alimentaires qui en sont issues (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)"
 short: "ODMA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des dénominations «montagne» et «alpage»
 pour les produits agricoles et les denrées alimentaires
 qui en sont issues
 (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)
-du 25 mai 2011 (Etat le 1er janvier 2013)
+du 25 mai 2011 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. c, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -54,8 +54,7 @@ Utilisation de la dénomination «Alpes»
 gences de l’ordonnance, à condition qu’elle se rapporte manifestement aux Alpes en
 tant que massif géographique.
 2 Elle ne peut cependant être utilisée pour le lait et les produits laitiers visés à
-l’art. 4, al. 1, let. a, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)2 et pour la viande et les produits à base de viande visés à l’art. 4, al. 1, let. b, ODAlOUs que si les exigences concernant l’utilisation
-des dénominations «montagne» ou «alpage» sont respectées.
+l’art. 4, al. 1, let. a, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)2 et pour la viande et les produits à base de vian-
 
 RO 2011 2375
 1
@@ -67,7 +66,10 @@ RS 817.02
 
 910.19
 
-Agriculture
+Promotion de l’agriculture en général
+
+de visés à l’art. 4, al. 1, let. b, ODAlOUs que si les exigences concernant l’utilisation
+des dénominations «montagne» ou «alpage» sont respectées.
 
 Section 2
 
@@ -94,8 +96,8 @@ Aliments pour animaux
 animale que lorsque 70 % au moins de la ration des ruminants, rapportée à la matière sèche, proviennent de la région d’estivage ou d’une région de montagne.
 2 La dénomination «alpage» ne peut être utilisée pour les produits d’origine animale
 
-que lorsque les exigences relatives aux aliments pour animaux visés à l’art. 17 de
-l’ordonnance 14 novembre 2007 sur les contributions d’estivage4 sont remplies.
+que lorsque les exigences relatives aux aliments pour animaux visés à l’art. 31 de
+l’ordonnance du 23 octobre 2013 sur les paiements directs4.5
 Art. 6
 
 Garde des animaux de boucherie
@@ -126,23 +128,25 @@ Ingrédients d’origine agricole dans les denrées alimentaires
 
 que lorsque les ingrédients d’origine agricole satisfont tous aux exigences de l’art. 4,
 al. 1.
-2 La dénomination «alpage» ne peut être utilisée pour les denrées alimentaires que
-
-lorsque les ingrédients d’origine agricole satisfont tous aux exigences de l’art. 4,
-al. 2.
-
 3
 4
+5
 
 2
 
 RS 912.1
-RS 910.133
+RS 910.13
+Nouvelle teneur selon le ch. 12 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
 
-Dénominations «montagne» et «alpage»
+O sur les dénominations «montagne» et «alpage»
 
 910.19
 
+2 La dénomination «alpage» ne peut être utilisée pour les denrées alimentaires que
+
+lorsque les ingrédients d’origine agricole satisfont tous aux exigences de l’art. 4,
+al. 2.
 3 Les ingrédients d’origine agricole ne provenant pas de la région d’estivage ou de la
 
 région de montagne peuvent être utilisés lorsque l’exploitation est en mesure de
@@ -194,6 +198,12 @@ exigences de l’art. 7, mais qui ont été produites en dehors des régions vis
 dans la dénomination spécifique de la denrée alimentaire.
 5 L’al. 4 ne s’applique pas au fromage affiné au sens de la législation alimentaire.
 
+3
+
+910.19
+
+Promotion de l’agriculture en général
+
 Section 3
 
 Etiquetage
@@ -205,13 +215,7 @@ viennent de la région d’estivage ou de la région de montagne.
 2 Le nom ou le numéro de code de l’organisme de certification qui est responsable
 
 pour l’exploitation, qui effectue le préemballage ou l’étiquetage, doit être indiqué.
-3
-
-910.19
-
-Agriculture
-
-3 Le Département fédéral de l’économie, de la formation et de la recherche5 peut
+3 Le Département fédéral de l’économie, de la formation et de la recherche6 peut
 
 définir des signes officiels au sens de l’art. 14, al. 4, de la loi du 29 avril 1998 sur
 l’agriculture pour l’étiquetage des produits qui satisfont aux dispositions de la présente ordonnance. L’utilisation de ces signes est facultative.
@@ -245,9 +249,15 @@ Art. 11
 
 Organismes de certification
 
-Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation6,
+Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation7,
 les organismes de certification doivent, en vue des activités relevant de la présente
 ordonnance:
+
+6
+7
+
+4
+
 a.
 
 être accrédités en Suisse;
@@ -260,7 +270,15 @@ c.
 
 être habilités ou reconnus d’une autre manière selon le droit suisse.
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RS 946.512
+
+O sur les dénominations «montagne» et «alpage»
+
 Art. 12
+
+910.19
 
 Contrôle
 
@@ -275,19 +293,6 @@ certification.
 ordonnance, le contrôle du respect des exigences de la présente ordonnance doit être
 effectué au minimum une fois tous les quatre ans par un organisme de certification
 désigné par l’exploitation ou un service d’inspection mandaté par cet organisme de
-5
-6
-
-4
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 946.512
-
-Dénominations «montagne» et «alpage»
-
-910.19
-
 certification. Les exploitations d’estivage peuvent se regrouper du point de vue
 organisationnel.
 3 L’organisme de certification s’assure que le respect des exigences de la présente
@@ -340,6 +345,13 @@ Exécution
 1 Les organes cantonaux de contrôle des denrées alimentaires exécutent la présente
 
 ordonnance selon la législation sur les denrées alimentaires.
+
+5
+
+910.19
+
+Promotion de l’agriculture en général
+
 2 Ils signalent à l’OFAG et aux organismes de certification les infractions constatées.
 3 L’OFAG surveille les organismes de certification, à moins que la surveillance soit
 
@@ -348,26 +360,16 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»7 est
+L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»8 est
 abrogée.
-
-7
-
-[RO 2006 4833, 2008 5835]
-
-5
-
-910.19
 Art. 16
-
-Agriculture
 
 Dispositions transitoires
 
 1 Les produits comprenant la dénomination «montagne» ou «alpage» peuvent être
 
 étiquetés selon l’ordonnance du 8 novembre 2006 sur les désignations «montagne»
-et «alpage»8 jusqu’au 31 décembre 2013.
+et «alpage»9 jusqu’au 31 décembre 2013.
 2 Les stocks de produits étiquetés selon l’al. 1, existants le 1er janvier 2014, peuvent
 
 être remis jusqu’au 31 décembre 2014.
@@ -399,7 +401,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur 1er janvier 2012.
 
 8
+9
 
 6
 
+[RO 2006 4833, 2008 5835]
 [RO 2006 4833, 2008 5835]
