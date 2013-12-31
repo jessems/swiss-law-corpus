@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.1"
 title: "Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/75644/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/75650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15069"
 format: "pdf"
 ---
@@ -15,25 +15,26 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zum eidgenössischen Eisenbahngesetz
-vom 7. Februar 1971 (Stand 1. Januar 2013)
+vom 7. Februar 1971 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 15. September 19691 Kenntnis genommen und
 erlässt
-in Anwendung von Art. 17 Abs. 4 der Kantonsverfassung vom 16. November
-18902 sowie von Art. 56 bis 58, 60, 61 und 95 des eidgenössischen Eisenbahngesetzes vom 20. Dezember 19573
+in Anwendung von Art. 17 Abs. 4 der Kantonsverfassung vom 16. November 18902
+sowie von Art. 56 bis 58, 60, 61 und 95 des eidgenössischen Eisenbahngesetzes
+vom 20. Dezember 19573
 als Gesetz:4
 Art. 1*
 
 Beiträge mit Bundesleistung
 
-1
-
 Der Kanton trägt mit dem Bund die Leistungen, die den Transportunternehmungen auf dem Gebiet des Kantons St.Gallen nach dem eidgenössischen Eisenbahngesetz5 zukommen:
-a) für technische Verbesserungen; 6
+a) für technische Verbesserungen;6
 b) an die Umstellung des Betriebs auf Strassentransportdienst; 7
 c) zur Abgeltung der ungedeckten Kosten des von Bund und Kanton gemeinsam
 bestellten Verkehrsangebots.8
+1
+
 Art. 1bis*
 
 1
@@ -67,47 +68,46 @@ Art. 2*
 
 Abgeltung ohne Bundesleistung
 
+Der Kanton trägt die Abgeltung für beitragsberechtigte Angebote des öffentlichen
+Agglomerations- und Regionalverkehrs sowie des Ortsverkehrs mit regionaler Bedeutung, wenn der Bund keine Leistungen erbringt.
 1
-
-Der Kanton trägt die Abgeltung für beitragsberechtigte Angebote des öffentlichen Agglomerations- und Regionalverkehrs sowie des Ortsverkehrs mit regionaler Bedeutung, wenn der Bund keine Leistungen erbringt.
-2
 
 Abgeltungen werden geleistet, wenn:
 a) das Angebot auf einer von der Regierung bezeichneten Linie erbracht wird;
 b) das Angebot und die Abgeltung im voraus in einer Vereinbarung festgelegt
 werden;
-c) eine Mindestzahl von Fahrgästen erreicht wird.
-3
+c)* ein Mindestmass an Wirtschaftlichkeit und Nachfrage erreicht wird.
+2
 
 Abgeltungen für grenzüberschreitende Angebote werden geleistet, wenn sich die
 Interessierten ausserhalb des Kantons angemessen beteiligen. Auf die Beteiligung
-kann für kurze Teilstrecken ausserhalb des Kantons ausnahmsweise verzichtet
-werden.
-4
+kann für kurze Teilstrecken ausserhalb des Kantons ausnahmsweise verzichtet werden.
+3
 
 Das Bestellverfahren für beitragsberechtigte Angebote, an die der Bund keine
 Leistungen erbringt, richtet sich sachgemäss nach den Bestimmungen der Bundesgesetzgebung über gemeinsame Bestellungen von Bund und Kantonen 9. Das zuständige kantonale Amt handelt an Stelle des Bundesamtes für Verkehr.*
-5
+4
 
 Die Bestimmungen des Bundes über das Rechnungswesen von konzessionierten
-Transportunternehmen 10 gelten sachgemäss für Unternehmen, die als Konzessionär Abgeltungen nach Art. 2 dieses Erlasses erhalten oder für den Konzessionär
+Transportunternehmen10 gelten sachgemäss für Unternehmen, die als Konzessionär Abgeltungen nach Art. 2 dieses Erlasses erhalten oder für den Konzessionär
 auf vertraglicher Basis Transportleistungen zur Erfüllung der Konzession erbringen. Das zuständige kantonale Amt handelt an Stelle des Bundesamtes für Verkehr.*
+5
+
 Art. 2bis*
 
 Rücksicht auf Behinderte
 
-1
-
 Staatsbeiträge für technische Verbesserungen und an die Umstellung des Betriebs
 auf Strassentransportdienst nach Art. 1 dieses Gesetzes können davon abhängig
 gemacht werden, dass auf körperlich Behinderte angemessen Rücksicht genommen wird.
+1
+
 Art. 2ter*
 
 Aufträge an Dritte
 
-1
-
 Der Kanton trägt die Kosten, wenn Dritte für den Vollzug dieses Gesetzes beigezogen werden.
+1
 
 9
 10
@@ -125,54 +125,53 @@ Art. 3*
 Beteiligung der Gemeinden
 a) Grundsatz
 
-1
-
 Die politischen Gemeinden tragen 50 Prozent:
 a)* der Beiträge für technische Verbesserungen und der Abgeltung nach Art. 1
 Bst. a und c sowie Art. 2 dieses Erlasses;
 b) der Kosten nach Art. 2ter dieses Erlasses.
+1
+
 Art. 4*
 
 b) Gemeindeanteile
 
+Die Gemeindeanteile richten sich nach der Erschliessung der politischen
+Gemeinde durch Transportunternehmungen und nach der Einwohnerzahl.
 1
 
-Die Gemeindeanteile richten sich nach der Erschliessung der politischen Gemeinde durch Transportunternehmungen und nach der Einwohnerzahl.
 Art. 5
 
 c) Vorschüsse
 
-1
-
 Die auf die politischen Gemeinden entfallenden Beiträge können vom Staat vorschussweise ausgerichtet werden.
-2
+1
 
 Die Gemeinden haben die Vorschüsse zu verzinsen, wenn sie ihre Beiträge nicht
 innert der angesetzten Frist leisten.
+2
+
 Art. 6*
 
 Zuständigkeit
 a) Kantonsrat*
 
-1
-
 Der Kantonsrat beschliesst über Beiträge für technische Verbesserungen und
 Betriebsumstellungen nach Art. 1 Bst. a und b dieses Erlasses, wenn der einzelne
 Beitrag Kanton und Gemeinden zusammen mit wenigstens sechs Millionen Franken belastet.*
+1
+
 Art. 7*
 
 b) Regierung
 
-1
-
 Die Regierung:
-a)* beschliesst im Rahmen der zur Verfügung stehenden Kredite über Beiträge
-für technische Verbesserungen und Betriebsumstellungen, wenn der einzelne
-Beitrag Kanton und Gemeinden zusammen mit weniger als sechs Millionen
+a)* beschliesst im Rahmen der zur Verfügung stehenden Kredite über Beiträge für
+technische Verbesserungen und Betriebsumstellungen, wenn der einzelne Beitrag Kanton und Gemeinden zusammen mit weniger als sechs Millionen
 Franken belastet;
 b) bezeichnet durch Verordnung die abgeltungsberechtigten Linien des Agglomerations-11, des Regional-12 und des Ortsverkehrs mit regionaler Bedeutung;13
-c) legt durch Verordnung die Mindestzahl von Fahrgästen fest;
-d) bestimmt die Gemeindeanteile.
+c)* legt durch Verordnung das Mindestmass an Wirtschaftlichkeit und Nachfrage
+fest;
+1
 
 11
 12
@@ -185,27 +184,28 @@ Art. 6 GöV, sGS 710.5.
 3
 
 713.1
+d) bestimmt die Gemeindeanteile.
 Art. 8*
 
 c) Departement
-
-1
 
 Das zuständige Departement:14
 a) beschliesst im Rahmen der zur Verfügung stehenden Kredite über die Abgeltungen an Transportunternehmungen nach Art. 1 lit. c und Art. 2 dieses Gesetzes;
 b) bestellt mit dem Bund und den beteiligten Kantonen das Leistungsangebot;
 c) erteilt Dritten Aufträge nach Art. 2ter dieses Gesetzes.
-2
+1
 
 Es berücksichtigt die Interessen der Träger der Regionalplanung 15 und der politischen Gemeinden.
+2
+
 Art. 9*
 
 Finanzierung
 
+Die Leistungen des Staates können aus der Rückstellung für den öffentlichen Verkehr gemäss Art. 16 Abs. 2 des Gesetzes zur Förderung des öffentlichen Verkehrs 16
+gedeckt werden.
 1
 
-Die Leistungen des Staates können aus der Rückstellung für den öffentlichen
-Verkehr gemäss Art. 16 Abs. 2 des Gesetzes zur Förderung des öffentlichen Verkehrs16 gedeckt werden.
 Art. 10
 1
 
@@ -213,17 +213,16 @@ Vollzugsbeginn
 
 Der Vollzug dieses Gesetzes beginnt am Tag nach der Annahme durch das Volk.
 
-2
-
 Die politischen Gemeinden haben erstmals für Betriebsdefizite des Jahres 1971
 einen Drittel der kantonalen Hilfeleistung gemäss Art. 3 dieses Gesetzes zu übernehmen.
+2
+
 Art. 11
 
 Finanzreferendum
 
-1
-
 Dieses Gesetz untersteht gemäss Art. 6 des Gesetzes über Referendum und Initiative vom 27. November 196717 dem obligatorischen Finanzreferendum.
+1
 
 14
 15
@@ -245,6 +244,7 @@ Erlass
 Art. 1
 Art. 1bis
 Art. 2
+Art. 2, Abs. 2, c)
 Art. 2, Abs. 4
 Art. 2, Abs. 5
 Art. 2bis
@@ -257,6 +257,7 @@ Art. 6
 Art. 6, Abs. 1
 Art. 7
 Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, c)
 Art. 8
 Art. 9
 
@@ -264,6 +265,7 @@ Art. 9
 Grunderlass
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -278,6 +280,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -285,6 +288,7 @@ nGS-Fundstelle
 32–20
 13–16
 32–20
+2013-006
 2013-006
 2013-006
 32–20
@@ -302,6 +306,7 @@ Erlassdatum
 09.01.1997
 06.08.2013
 06.08.2013
+06.08.2013
 09.01.1997
 09.01.1997
 31.01.2012
@@ -315,6 +320,7 @@ Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2014
 01.01.2013
 01.01.2013
 keine Angabe
@@ -327,6 +333,7 @@ keine Angabe
 
 2013-006
 32–20
+2013-006
 2013-006
 32–20
 23–80
@@ -334,12 +341,14 @@ keine Angabe
 06.08.2013
 09.01.1997
 06.08.2013
+06.08.2013
 09.01.1997
 25.09.1988
 
 01.01.2013
 keine Angabe
 01.01.2013
+01.01.2014
 keine Angabe
 keine Angabe
 
@@ -351,6 +360,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -371,6 +381,7 @@ nGS-Fundstelle
 32–20
 32–20
 47–57
+2013-006
 2013-006
 
 * Änderungstabelle - Nach Erlassdatum
@@ -388,6 +399,7 @@ Erlassdatum
 09.01.1997
 31.01.2012
 06.08.2013
+06.08.2013
 
 Vollzugsbeginn
 08.02.1971
@@ -402,6 +414,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2014
 01.01.2013
 
 Bestimmung
@@ -417,6 +430,7 @@ Art. 6
 Art. 7
 Art. 8
 Art. 3
+Art. 2, Abs. 2, c)
 Art. 2, Abs. 4
 
 5
@@ -439,12 +453,15 @@ Art. 6
 
 06.08.2013
 06.08.2013
+06.08.2013
 
 01.01.2013
 01.01.2013
+01.01.2014
 
 Art. 6, Abs. 1
 Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, c)
 
 6
 
@@ -454,8 +471,10 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
+2013-006
 2013-006
 2013-006
 2013-006
