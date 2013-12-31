@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordonnance du 26 novembre 2003 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 26 novembre 2003 (Etat le 1er janvier 2013)
+du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 60, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire (LAAM)1,2
-vu les art. 6, al. 2, 9, al. 1, et 13, al. 1, de l’ordonnance de l’Assemblée fédérale
-du 4 octobre 2002 sur l’organisation de l’armée3,
+vu les art. 60, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)1,
+vu les art. 9, al. 1, et 13, al. 1, de l’ordonnance de l’Assemblée fédérale
+du 4 octobre 2002 sur l’organisation de l’armée2,3
 arrête:
 Art. 14
 
@@ -65,10 +64,10 @@ RO 2003 4731
 1
 RS 510.10
 2
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6101).
-3
 RS 513.1
+3
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4465).
 4
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6101).
@@ -95,7 +94,7 @@ Militaires qui ne sont pas incorporés dans une formation
 conformément à l’art. 60 LAAM:
 a.
 
-...6
+…6
 
 b.7
 
@@ -158,9 +157,9 @@ Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1e
 (RO 2004 5047).
 RS 512.21
 
-513.11
+Organisation de l’armée. O
 
-Ordonnance
+513.11
 
 b.9 la désignation, le numéro de la formation et la subordination de chacun des
 éléments de la structure;
@@ -183,19 +182,19 @@ Désignation des grades après la libération des obligations militaires
 
 1 Les militaires qui ont été libérés de leurs obligations militaires peuvent continuer à
 
-porter leur dernier grade avec la mention «hors du service» ou «hors S».
+porter leur dernier grade avec la mention «libéré du service» ou «lib».12
 2 Font exception:
 
 a.
 
 les militaires qui ont été exclus de l’armée ou du service militaire en vertu de
-la LAAM ou du code pénal militaire du 13 juin 192712;
+la LAAM ou du code pénal militaire du 13 juin 192713;
 
 b.
 
 le personnel militaire dont les rapports de travail auprès du DDPS ont été
 résiliés en vertu de l’art. 12, al. 6, let. a à d, ou 7 de la loi du 24 mars 2000
-sur le personnel de la Confédération13.
+sur le personnel de la Confédération14.
 
 Art. 7
 
@@ -216,20 +215,23 @@ Sont abrogées:
 13
 14
 15
+16
 
 a.
 
-l’ordonnance du 16 novembre 1994 sur l’organisation de l’armée14;
+l’ordonnance du 16 novembre 1994 sur l’organisation de l’armée15;
 
 b.
 
-l’ordonnance du 22 juin 1994 concernant l’état-major de l’armée15.
+l’ordonnance du 22 juin 1994 concernant l’état-major de l’armée16.
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6195).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6499).
 Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6101).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4465).
 RS 321.0
 RS 172.220.1
 [RO 1995 706, 1996 163, 2000 85 2860, 2001 3333, 2002 723 appendice 2 ch. 5]
@@ -248,16 +250,17 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 4
 
-Ordonnance
+Organisation de l’armée. O
 
 513.11
-Appendice16
+Appendice17
 (art. 4, al. 1)
 
-16
+17
 
 Cet appendice et ses mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5047,
-2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195 et 2012 6985).
+2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 6985,
+2013 4465).
 
 5
 
