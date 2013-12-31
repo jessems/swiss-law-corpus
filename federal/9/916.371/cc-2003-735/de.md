@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV)"
 short: "EiV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.371
 
 (Eierverordnung, EiV)
-vom 26. November 2003 (Stand am 1. Januar 2012)
+vom 26. November 2003 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -62,7 +62,7 @@ Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 916.371
 Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Einfuhr von Eiprodukten
 
@@ -100,10 +100,6 @@ Art. 6
 Einfuhr einzeln gestempelt sein. Davon ausgenommen sind Bruteier und Eier, die
 direkt von Produzentinnen oder von Produzenten an die Endkonsumentin oder an
 den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.11
-2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebe-
-
-nen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
-Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länder-
 
 6
 7
@@ -122,13 +118,17 @@ Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 1. Mai 2007 (AS 2007 1469).
 SR 631.0
 SR 631.01
-Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3061).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3061).
 
 916.371
 
 Eierverordnung
 
-verzeichnis für die Aussenhandelsstatistik im Gebrauchstarif12 in der Fassung vom
+2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebe-
+
+nen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
+Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif12 in der Fassung vom
 1. Januar 2004 zugelassen.
 3 Der Vollzug dieser Bestimmungen richtet sich nach der Lebensmittelgesetzgebung.
 
@@ -152,56 +152,7 @@ interessierten Kreise über die Beitragshöhe, die Dauer der Aktion, die Mindest
 4 Die Beiträge dürfen einen Drittel des Marktwertes, den das landwirtschaftliche
 
 Erzeugnis zu Beginn der Aktion darstellt, nicht übersteigen.
-Art. 8
-
-Investitionsbeitrag
-
-1 Auf Gesuch hin erhalten Produzentinnen und Produzenten, welche nach Artikel 2
-
-der Direktzahlungsverordnung vom 7. Dezember 199814 (DZV) zum Bezug von
-Direktzahlungen berechtigt sind und die Anforderungen des Titels 3a der DZV
-erfüllen, einen Investitionsbeitrag für den Um- und Neubau eines Stalls. Er wird
-ausschliesslich für Ställe mit Legehennen, Junghennen, Junghähnen, Küken (ohne
-Mastpoulets), Zuchthennen und Zuchthähne (Lege- und Mastlinien) ausgerichtet.15
-2 Kein
-
-Investitionsbeitrag wird ausgerichtet für Ställe unter 1 Grossvieheinheit
-(GVE) und wenn für den Um- oder Neubau Investitionskredite nach der Strukturverbesserungsverordnung vom 7. Dezember 199816 gewährt wurden.
-
-3 Der Investitionsbeitrag beträgt 600 Franken pro GVE, jedoch insgesamt höchstens
-
-die Hälfte der Baukosten.
-
-12
-13
-14
-15
-16
-
-Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
-eingesehen oder bezogen werden.
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3061).
-SR 913.1
-
-3
-
-916.371
-
-Landwirtschaft
-
-4 Das
-
-Gesuch muss vor Baubeginn mit dem dafür vorgesehenen Formular und
-sachdienlichen Hinweisen beim Bundesamt eingereicht werden. Ab dem 1. Oktober
-2006 können keine Gesuche mehr eingereicht werden.
-
-5 Das Bundesamt bezahlt 50 Prozent des Investitionsbeitrages nach Baubeginn und
-
-50 Prozent nach Abschluss des Bauprojektes. Die Gesuchstellerin oder der Gesuchsteller muss den Baubeginn und den Abschluss des Bauprojektes dem Bundesamt
-mittels schriftlicher Bestätigung der zuständigen Gemeindebehörde nachweisen.
+Art. 814
 
 5. Abschnitt: Schlussbestimmungen
 Art. 9
@@ -210,20 +161,38 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 1017
+
+12
+13
+14
+
+Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
+eingesehen oder bezogen werden.
+Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Aufgehoben durch Anhang 9 Ziff. 13 der Direktzahlungsverordnung vom 23. Okt. 2013,
+mit Wirkung seit 1. Jan. 2014 (AS 2013 4145).
+
+3
+
+916.371
+
+Landwirtschaftliche Produktion
+
+Art. 1015
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199818 über den Eiermarkt wird aufgehoben.
+Die Verordnung vom 7. Dezember 199816 über den Eiermarkt wird aufgehoben.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-17
-18
+15
+16
 
 4
 
@@ -234,9 +203,9 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eierverordnung
 
 916.371
-Anhang19
+Anhang17
 
-19
+17
 
 Aufgehoben durch Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, mit
 Wirkung seit 1. Jan. 2012 (AS 2011 5325).
@@ -247,4 +216,4 @@ Wirkung seit 1. Jan. 2012 (AS 2011 5325).
 
 6
 
-Landwirtschaft
+Landwirtschaftliche Produktion
