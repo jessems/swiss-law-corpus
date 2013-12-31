@@ -4,19 +4,21 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges)"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20120401-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.711.2
 Ordonnance de l’Assemblée fédérale
-concernant les rapports de travail et
-le traitement des juges du Tribunal pénal fédéral,
-des juges du Tribunal administratif fédéral et
-des juges ordinaires du Tribunal fédéral des brevets
+
+173.711.2
+
+concernant les rapports de travail et le traitement
+des juges du Tribunal administratif fédéral, des juges
+ordinaires du Tribunal pénal fédéral et des juges ordinaires du
+Tribunal fédéral des brevets
 (Ordonnance sur les juges)1
-du 13 décembre 2002 (Etat le 1er avril 2012)
+du 13 décembre 2002 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 46, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales2,3
@@ -32,17 +34,15 @@ Section 1
 Objet
 
 Art. 19
-
-Objet
-
 La présente ordonnance régit les rapports de travail et le traitement des juges du
-Tribunal pénal fédéral, des juges du Tribunal administratif fédéral et des juges
-ordinaires du Tribunal fédéral des brevets.
+Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des
+juges ordinaires du Tribunal fédéral des brevets.
 
 RO 2003 2159
 1
-Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
-des brevets, en vigueur depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
+Nouvelle teneur selon l’art. 2 ch. 2 de l’O de l’Ass. féd. du 13 déc. 2013 relative aux
+indemnités journalières et aux indemnités de déplacement des juges suppléants du TPF,
+en vigueur depuis le 1er janv. 2014 (RO 2013 5379; FF 2013 2619 2633).
 2
 RS 173.71
 3
@@ -60,8 +60,9 @@ FF 2002 5487
 Mise à jour selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
 1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
 9
-Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
-des brevets, en vigueur depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
+Nouvelle teneur selon l’art. 2 ch. 2 de l’O de l’Ass. féd. du 13 déc. 2013 relative aux
+indemnités journalières et aux indemnités de déplacement des juges suppléants du TPF,
+en vigueur depuis le 1er janv. 2014 (RO 2013 5379; FF 2013 2619 2633).
 
 1
 
@@ -116,38 +117,32 @@ du 3 juillet 2001 sur le personnel de la Confédération11.
 tient compte au premier chef de son âge. En outre, elle tient compte de manière
 appropriée de sa formation et de son expérience professionnelle et extraprofessionnelle ainsi que du marché de l’emploi. Le traitement initial correspond à 70 % au
 moins du montant maximal de la classe de traitement 33 au sens de l’art. 36 de
-l’ordonnance
-du
-3 juillet 2001
-sur
-le
-personnel
-de
-la
-Confédération.12 13
+l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération.12 13
+3 Au 1er janvier de chaque année, le traitement des juges augmente de 3 % du mon-
 
+tant maximal de la classe de traitement 33, jusqu’à atteindre ce montant.14
 10
 11
 12
 13
+14
 
 2
 
-Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
-des brevets, en vigueur depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
+Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du TFB, en vigueur
+depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
 RS 172.220.111.3
 Nouvelle teneur de la 3ème phrase selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en
 vigueur depuis le 1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 octobre 2006, en vigueur depuis
 le 1er janvier 2007 (RO 2006 4217; FF 2006 2115).
-
-Ordonnance sur les juges
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
 
 173.711.2
 
-3 Au 1er janvier de chaque année, le traitement des juges augmente de 3 % du mon-
+O sur les juges
 
-tant maximal de la classe de traitement 33, jusqu’à atteindre ce montant.14
 Art. 615
 
 Allocations présidentielles
@@ -170,8 +165,8 @@ Tribunal administratif fédéral reçoivent une allocation présidentielle non a
 
 cation présidentielle non assurée de 5000 francs par année.18
 5 Le juge qui exerce plusieurs fonctions présidentielles ne reçoit que l’allocation la
-
 plus élevée.19
+
 Art. 6a20
 
 Indemnité de fonction21
@@ -182,8 +177,10 @@ rée de 10 000 francs par année.
 2 Tout membre de la Commission administrative qui exerce également une fonction
 
 présidentielle ne reçoit que l’allocation la plus élevée.
+3 Les al. 1 et 2 s’appliquent par analogie aux juges ordinaires membres de la Com-
 
-14
+mission administrative22 du Tribunal fédéral des brevets.23
+
 15
 16
 17
@@ -191,9 +188,10 @@ présidentielle ne reçoit que l’allocation la plus élevée.
 19
 20
 21
+22
 
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+23
+
 Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2627, FF 2004 4481).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
@@ -208,17 +206,18 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur dep
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
 1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+La désignation de l’unité administrative a été adaptée en application de l’art. 12 al. 2 de la
+Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
+Introduit par le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
+1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
 
 3
 
 173.711.2
+Art. 7
 
 Autorités judiciaires fédérales
-
-3 Les al. 1 et 2 s’appliquent par analogie aux juges ordinaires membres de la Com-
-
-mission administrative22 du Tribunal fédéral des brevets.23
-Art. 7
 
 Indemnité de résidence, compensation du renchérissement,
 allocations pour charge d’assistance
@@ -250,26 +249,6 @@ voyance de la Confédération) jusqu’à l’âge de 65 ans contre les conséqu
 
 65 ans et jusqu’à l’âge légal de cessation d’activité. Dans ce cas, le tribunal compétent finance les cotisations d’épargne de l’employeur.25
 
-22
-
-23
-24
-25
-
-4
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 12 al. 2 de la
-Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Introduit par le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
-Introduit par le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le 1er avril
-2012 (RO 2012 1461; FF 2011 8255 8273).
-Introduit par le ch. I de l’O de lֹ’Ass. féd. du 16 mars 2012, en vigueur depuis le 1er avril
-2012 (RO 2012 1461; FF 2011 8255 8273).
-
-Ordonnance sur les juges
-
 Section 5
 
 Temps de travail, vacances et congés
@@ -277,8 +256,6 @@ Temps de travail, vacances et congés
 Art. 1026
 
 Temps de travail
-
-173.711.2
 
 1 L’horaire de travail fondé sur la confiance et les compensations correspondantes
 
@@ -288,6 +265,23 @@ tribunal.
 2 Le taux d’occupation des postes à temps partiel est déterminé en fonction d’un
 
 temps complet de 42 heures par semaine.
+24
+25
+26
+
+4
+
+Introduit par le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+Introduit par le ch. I de l’O de lֹ’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+
+173.711.2
+
+O sur les juges
+
 Art. 11
 
 Vacances
@@ -333,20 +327,8 @@ professionnelle.
 
 Confédération sont appliqués par analogie pour:
 a.
-26
-27
 
 les repas, le logement et les frais de transport;
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
-
-5
-
-173.711.2
-
-Autorités judiciaires fédérales
 
 b.
 
@@ -373,7 +355,18 @@ Art. 14
 Domicile
 
 Les juges doivent être domiciliés en Suisse.
+
+27
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+
+5
+
+173.711.2
 Art. 15
+
+Autorités judiciaires fédérales
 
 Secret de fonction
 
