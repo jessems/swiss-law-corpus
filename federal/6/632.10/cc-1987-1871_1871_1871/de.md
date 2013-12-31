@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 1. Januar 2013)
+vom 9. Oktober 1986 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -214,22 +214,22 @@ festsetzen; er nimmt dabei Rücksicht auf die anderen Wirtschaftszweige.
 2 Die Vollzugsbehörden erheben in den erforderlichen Zeitabständen die als Ent-
 
 scheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und -preise landwirtschaftlicher Erzeugnisse.
-3 Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat diese
+3 Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat die
 
-Kompetenz dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)17 übertragen.18
+Kompetenz nach Absatz 1 dem Departement für Wirtschaft, Bildung und Forschung
+(WBF) oder dem Bundesamt für Landwirtschaft übertragen. Er kann die Kompetenz
+dem Bundesamt für Landwirtschaft nur übertragen, wenn er diesem für die Festlegung der Zolltarifansätze nur geringen Handlungsspielraum gewährt.17
 4 Unter Vorbehalt von Artikel 13 Absatz 1 Buchstaben c und d dieses Gesetzes wer-
 
-den in den Artikeln 20–22 des Landwirtschaftsgesetzes vom 29. April 199819 folgende Grundsätze und Zuständigkeiten geregelt:
+den in den Artikeln 20–22 des Landwirtschaftsgesetzes vom 29. April 199818 folgende Grundsätze und Zuständigkeiten geregelt:
 
 14
 15
 
 16
 17
-
 18
 19
-20
 
 4
 
@@ -244,17 +244,15 @@ Zollkontingente;
 
 c.
 
-die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.20
+die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.19
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236; BBl 1997 II 1).
 Die Liste LIX-Schweiz-Liechtenstein wird weder in der AS, noch in der SR veröffentlicht.
 Sie kann bei der Oberzolldirektion, Abteilung Zolltarif, 3003 Bern eingesehen oder bezogen werden (Tel. 031/322 67 11).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995
-1826; BBl 1994 IV 950).
-Ausdruck gemäss Ziff. I 16 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Anhang Ziff. 3 des Landwirtschaftsgesetzes vom 29. April 1998,
-in Kraft seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 1826; BBl 1994 IV 950).
+Fassung gemäss Anhang Ziff. 4 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
 SR 910.1
 Fassung gemäss Anhang Ziff. 3 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
 seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
@@ -271,7 +269,7 @@ Schutzklauseln
 
 kann der Bundesrat die Ansätze des Generaltarifs für landwirtschaftliche Erzeugnisse
 vorübergehend erhöhen.
-2 In dringenden Fällen entscheidet das WBF.
+2 In dringenden Fällen entscheidet das WBF20.
 3 Das WBF kann für die Anwendung der preislichen und mengenmässigen Schutz-
 
 klauseln eine beratende Kommission einsetzen.
@@ -311,6 +309,7 @@ Zollkontingentsmengen oder die zeitlichen Aufteilungen neu festgesetzt werden.
 
 nahmen, soweit diese nicht bereits aufgehoben worden sind, in Kraft bleiben, ergänzt
 oder geändert werden sollen.
+20
 
 21
 22
@@ -319,15 +318,17 @@ oder geändert werden sollen.
 
 25
 
+Ausdruck gemäss Ziff. I 16 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Ursprünglich 4. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826; BBl 1994 IV 950).
 Ursprünglich Art. 9.
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995 (AS 1995
-1826; BBl 1994 IV 950).
-Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007 (AS 2006
-4097; BBl 2006 1831).
-Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997
-2236; BBl 1997 II 1).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 1826; BBl 1994 IV 950).
+Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007
+(AS 2006 4097; BBl 2006 1831).
+Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
+(AS 1997 2236; BBl 1997 II 1).
 
 5
 
