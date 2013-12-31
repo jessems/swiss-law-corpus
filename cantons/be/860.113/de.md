@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/102578/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/102583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -596,14 +596,14 @@ Normkosten
 besetzten Betreuungsplätze oder Betreuungsstunden.
 2 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal neun Stunden pro Tag und
 
-240 Tagen pro Jahr [Absatz 2 Fassung vom 27. 3. 2012]
+240 Tagen pro Jahr [Absatz 2 Fassung vom 3. 3. 2014]
 a
 
-in Kindertagesstätten 11.53 Franken und
+in Kindertagesstätten 11.65 Franken und
 
 b
 
-in Tagesfamilien 8.87 Franken.
+in Tagesfamilien 8.96 Franken.
 
 3 Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten
 
@@ -837,8 +837,9 @@ Höchstbetrag der anrechenbaren Beiträge
 
 a
 
-einem Grundbetrag von 75 Franken multipliziert mit der Anzahl Kinder und Jugendliche bis zum
-vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
+einem Grundbetrag von 75.75 Franken [Fassung vom 3. 3. 2014] multipliziert mit der Anzahl
+Kinder und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden
+Einzugsgebiets,
 
 b
 
@@ -903,8 +904,8 @@ von Absatz 2 aufgehoben (BSG 860.113).
 2 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
 Art. 65
-Inkrafttreten
 
+Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2012 in Kraft.
 2 Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 3 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
@@ -927,3 +928,5 @@ BAG 11–133, in Kraft am 1. 1. 2012
 BAG 12–32, in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 25 und Art. 29)
 16.9.2012 V
 BAG 12–76, in Kraft am 1. 8. 2012
+3.3.2014 V
+BAG 14–33, in Kraft am 1. 1. 2014

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/102578/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/102583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -595,11 +595,11 @@ ou effectuées.
 240 jours par année,
 a
 
-à 11,53 francs [Teneur du 27. 3. 2012] dans les garderies,
+à 11,65 francs [Teneur du 3. 3. 2014] dans les garderies,
 
 b
 
-à 8,87 francs [Teneur du 27. 3. 2012] dans les familles d'accueil.
+à 8,96 francs [Teneur du 3. 3. 2014] dans les familles d'accueil.
 
 3 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les garderies soient
 
@@ -841,8 +841,8 @@ Montant maximal des subventions imputables
 compose
 a
 
-d'un montant de base de 75 francs multiplié par le nombre d'enfants et d'adolescents jusqu'à
-l'âge de 20 ans révolus du bassin de population considéré,
+d'un montant de base de 75,75 francs [Teneur du 3. 3. 2014] multiplié par le nombre d'enfants et
+d'adolescents jusqu'à l'âge de 20 ans révolus du bassin de population considéré,
 
 b
 
@@ -926,6 +926,8 @@ Le tarif horaire pour la prise en charge d'un enfant est calculé selon la formu
 Appendice
 2.11.2011 O
 ROB 11–133; en vigueur dès le 1. 1. 2012
-Modification
+Modifications
 27.3.2012 O
 ROB 12–32; en vigueur dès le 1. 1. 2012 (art. 37) et le 1. 8. 2012 (art. 25 et art. 29)
+3.3.2014 O
+ROB 14–33; en vigueur dès le 1. 1. 2014
