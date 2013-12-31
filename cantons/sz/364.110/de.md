@@ -1,23 +1,28 @@
 ---
 jurisdiction: "SZ"
 number: "364.110"
-title: "Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung"
+title: "Einführungsgesetz zum Arbeitsvermittlungsgesetz und zum Arbeitslosenversicherungsgesetz"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/83774/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16965"
 format: "pdf"
 ---
 
 364.110
-Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundes1
-gesetz über die Arbeitslosenversicherung
+Einführungsgesetz
+zum
+Arbeitsvermittlungsgesetz
+Arbeitslosenversicherungsgesetz 1
+
+und
+
+zum
+
 (Vom 12. September 1991)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf das Bundesgesetz über die Arbeitsvermittlung und den Personal2
-verleih (AVG) vom 6. Oktober 1989 und zum Bundesgesetz über die Arbeitslo3
-senversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982,
+gestützt auf das Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (AVG) vom 6. Oktober 1989 2 und zum Bundesgesetz über die Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982,3
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
@@ -28,16 +33,14 @@ Geltungsbereich
 
 1
 
-Diese Verordnung regelt die Durchführung der Bundesgesetzgebung über die
+Dieses Gesetz regelt die Durchführung der Bundesgesetzgebung über die
 Arbeitsvermittlung und die Arbeitslosenversicherung.
 2
 Der Regierungsrat bezeichnet das für den Vollzug zuständige Departement.
 II. Arbeitsvermittlung
 
 1. Öffentliche Arbeitsvermittlung
-§2
-
-4
+§24
 
 Kantonale Amtstelle
 
@@ -52,10 +55,7 @@ Das KIGA sorgt für eine wirksame Zusammenarbeit
 a) zwischen den für die Arbeitsvermittlung und die Arbeitslosenversicherung
 zuständigen Stellen;
 b) mit den Arbeitgeber- und Arbeitnehmerverbänden sowie mit anderen Organisationen, die auf dem Gebiet der Arbeitsvermittlung tätig sind.
-§3
-
-5
-
+§35
 §4
 
 Informationssystem
@@ -69,14 +69,12 @@ Das Informationssystem dient der Arbeitsvermittlung, der Arbeitsmarktbeobachtung
 3
 Die Kosten für die Errichtung und den Betrieb des Informationssystems trägt
 der Kanton.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
 364.110
-§5
-
-6
+§56
 
 Meldepflicht der Arbeitgeber
 
@@ -93,10 +91,9 @@ Bewilligungspflicht
 Die private Arbeitsvermittlung und der Personalverleih sind gemäss Bundesgesetzgebung bewilligungspflichtig.
 2
 Das KIGA ist Bewilligungsbehörde und übt die Aufsicht aus.
-III. Arbeitslosenversicherung
-§7
 
-7
+III. Arbeitslosenversicherung
+§77
 
 KIGA
 
@@ -108,9 +105,7 @@ Es sorgt für die Bereitstellung des Mindestangebotes an arbeitsmarktlichen
 Massnahmen (Art. 72b AVIG).
 3
 Es übt die Aufsicht über die Gemeindearbeitsämter aus.
-§ 7a
-
-8
+§ 7a 8
 
 Regionale Arbeitsvermittlungszentren
 
@@ -120,9 +115,7 @@ Das KIGA führt die erforderlichen regionalen Arbeitsvermittlungszentren (Art.
 85b AVIG).
 2
 Der Regierungsrat bestimmt deren Aufgaben, insbesondere die Zusammenarbeit mit privaten Stellenvermittlern.
-§ 7b
-
-9
+§ 7b 9
 
 Tripartite Kommission
 
@@ -130,16 +123,16 @@ Tripartite Kommission
 
 Der Regierungsrat wählt auf eine vierjährige Amtsdauer eine aus sieben Mitgliedern bestehende tripartite Kommission (Art. 85c AVIG).
 2
-Der Kommission gehören je zwei Vertreterinnen oder Vertreter von Arbeitgeberorganisationen, von Arbeitnehmerorganisationen sowie des KIGA an. Eine Vertreterin oder ein Vertreter der kantonalen Arbeitslosenkasse ist Mitglied mit beratender Stimme.
+Der Kommission gehören je zwei Vertreterinnen oder Vertreter von Arbeitgeberorganisationen, von Arbeitnehmerorganisationen sowie des KIGA an. Eine
+Vertreterin oder ein Vertreter der kantonalen Arbeitslosenkasse ist Mitglied mit
+beratender Stimme.
 3
 Der Regierungsrat regelt Aufgaben, Kompetenzen und Organisation der Kommission.
-§8
+§ 8 10
 1
 2
 
 2
-
-10
 
 Gemeindearbeitsamt
 
@@ -163,6 +156,7 @@ Art. 19 AVIG.
 Finanzierung
 
 Die Kosten der Arbeitslosenversicherung gehen im Rahmen der bundesrechtlichen Vorschriften zu Lasten des Ausgleichsfonds der Arbeitslosenversicherung.
+
 IV. Vollzug und Rechtspflege
 § 12
 
@@ -170,8 +164,7 @@ Vollzug
 
 1
 
-Der Regierungsrat erlässt die zum Vollzug dieser Verordnung notwendigen
-Ausführungsbestimmungen.
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
 2
 Das KIGA ist für den Vollzug zuständig, soweit nichts anderes vorgesehen ist.
 § 13
@@ -179,67 +172,88 @@ Das KIGA ist für den Vollzug zuständig, soweit nichts anderes vorgesehen ist.
 Rekursbehörde
 
 Kantonale Rekursbehörde im Sinne von Art. 101 AVIG ist das Verwaltungsgericht.
+
 V. Schlussbestimmungen
 § 14
 
 Aufhebung früherer Erlasse
 
-Mit Inkrafttreten dieser Verordnung werden aufgehoben:
-1. Verordnung zum Bundesgesetz über die Arbeitsvermittlung vom 5. Dezember
-11
-1975.
+Mit Inkrafttreten dieses Erlasses werden aufgehoben:
+1. Verordnung zum Bundesgesetz über die Arbeitsvermittlung vom 5. Dezember 1975. 11
 2. Verordnung zum Bundesgesetz über die Arbeitslosenversicherung vom 5.
-12
-Dezember 1975.
-§ 15
+Dezember 1975. 12
+§ 15 13
 
-Referendum
-
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
-§ 16
-
-Veröffentlichung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-Gesetzsammlung aufgenommen.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-13
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-SRSZ 31.1.2000
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 14
+SRSZ 1.1.2015
 
 3
 
 364.110
+§ 16 15
+
 1
 
-GS 18-149 mit Änderung vom 26. Februar 1997 (Abl 1997 341).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+18-149 mit Änderungen vom 26. Februar 1997 (Abl 1997 341) und vom 17. Dezember 2013
+(RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SR 823.11.
 3
+
 SR 837.0.
+
 4
+
 Abs. 2 in der Fassung vom 26. Februar 1997; in Kraft getreten am 1. Januar 1998 (Abl 1998
 68).
 5
 Aufgehoben am 26. Februar 1997.
 6
+
 Abs. 2 aufgehoben am 26. Februar 1997.
+
 7
+
 Fassung vom 26. Februar 1997.
+
 8
+
 Neu eingefügt am 26. Februar 1997.
+
 9
+
 Neu eingefügt am 26. Februar 1997.
+
 10
+
 Fassung vom 26. Februar 1997.
+
 11
+
 GS 16-733.
+
 12
+
 GS 16-737.
+
 13
-Am 1. Januar 1992 in Kraft getreten (Abl 1991 1455).
-2
+
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+
+14
+
+Am 1. Januar 1992 in Kraft getreten (Abl 1991 1455); Änderungen vom 17. Dezember 2013
+am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+15
+Aufgehoben am 17. Dezember 2013.
 
 4
