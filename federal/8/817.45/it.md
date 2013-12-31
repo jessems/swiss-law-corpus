@@ -4,177 +4,99 @@ sr: "817.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-it-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20140101/it/xml/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20140101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-sul controllo delle derrate alimentari nell’esercito
-
 817.45
+
+Ordinanza<br>sul controllo delle derrate alimentari nell’esercito
 
 (OCDAE)
-dell’8 dicembre 1997 (Stato 1° gennaio 2012)
+
+dell’8 dicembre 1997 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
-visti gli articoli 35 e 37 della legge sulle derrate alimentari del 9 ottobre 19921
-(LDerr),
+
+visti gli articoli 35 e 37 della legge sulle derrate alimentari del 9 ottobre 1992[^1] (LDerr),
+
 ordina:
-Art. 1
 
-Controllo ufficiale delle derrate alimentari
+###### Art. 1 Controllo ufficiale delle derrate alimentari
 
-Per il controllo ufficiale delle derrate alimentari negli impianti fissi, segnatamente in
-caserme, accantonamenti della truppa e altri stazionamenti utilizzati dall’esercito
-muniti di cucine installate in permanenza nonché in magazzini dell’amministrazione
-militare, sono competenti le autorità cantonali d’esecuzione.
-Art. 2
+Per il controllo ufficiale delle derrate alimentari negli impianti fissi, segnatamente in caserme, accantonamenti della truppa e altri stazionamenti utilizzati dall’esercito muniti di cucine installate in permanenza nonché in magazzini dell’amministrazione militare, sono competenti le autorità cantonali d’esecuzione.
 
-Controllo in occasione di macellazioni
+###### Art. 2 Controllo in occasione di macellazioni
 
-1 Se una sezione di macellai è impiegata in macelli autorizzati nel senso dell’artico-
+<sup>1</sup> Se una sezione di macellai è impiegata in macelli autorizzati nel senso dell’articolo 16 capoverso 1 LDerr, all’autorità cantonale competente è consentito di conferire la responsabilità dell’ispezione degli animali da macello e delle carni, per la durata dell’impiego di truppa o di parti di quest’ultimo, all’ufficiale veterinario.
 
-lo 16 capoverso 1 LDerr, all’autorità cantonale competente è consentito di conferire
-la responsabilità dell’ispezione degli animali da macello e delle carni, per la durata
-dell’impiego di truppa o di parti di quest’ultimo, all’ufficiale veterinario.
-2 ...2
-3 L’ufficiale veterinario deve in ogni caso soddisfare le esigenze dell’ordinanza del
+<sup>2</sup> …[^2]
 
-16 novembre 20113 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico oppure poter dimostrare di possedere le conoscenze tecniche richieste.4
-4 ...5
+<sup>3</sup> L’ufficiale veterinario deve in ogni caso soddisfare le esigenze dell’ordinanza del 16 novembre 2011[^3] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico oppure poter dimostrare di possedere le conoscenze tecniche richieste.[^4]
 
-RU 1998 236
-1
-RS 817.0
-2
-Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
-controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
-3
-RS 916.402
-4
-Nuovo testo giusta il n. II 5 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
-pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803)
-5
-Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
-controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
+<sup>4</sup> …[^5]
 
-1
+###### Art. 3 Controllo autonomo
 
-817.45
-Art. 3
+<sup>1</sup> L’esercito provvede al controllo autonomo.
 
-Alimenti e oggetti d’uso e consumo
+<sup>2</sup> Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) regola il controllo autonomo in un’ordinanza.
 
-Controllo autonomo
+<sup>3</sup> Il Servizio veterinario dellʼesercito (S vet Es) allestisce un rapporto annuale sullʼesecuzione del controllo autonomo a destinazione dellʼUfficio federale della sicurezza alimentare e di veterinaria (USAV).[^6]
 
-1 L’esercito provvede al controllo autonomo.
-2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+###### Art. 4 Analisi di laboratorio
 
-sport (DDPS) regola il controllo autonomo in un’ordinanza.
-3 Il
+<sup>1</sup> Il S vet Es designa i laboratori che analizzano i campioni per il controllo autonomo.
 
-Servizio veterinario dell’esercito (S vet Es) allestisce un rapporto annuale
-sull’esecuzione del controllo autonomo a destinazione dell’Ufficio federale della
-sanità pubblica (UFSP) e dell’Ufficio federale di veterinaria (UFV).
-Art. 4
+<sup>2</sup> Il S vet Es può gestire un proprio laboratorio.
 
-Analisi di laboratorio
+###### Art. 5 Comunicazione delle località e delle date d’occupazione
 
-1 Il S vet Es designa i laboratori che analizzano i campioni per il controllo autono-
+<sup>1</sup> Il S vet Es allestisce un elenco delle località e delle date dʼoccupazione conosciute, nonché dei proprietari delle cucine e dei magazzini negli impianti non classificati, occupati dalla truppa o dallʼamministrazione militare lʼanno successivo, e dei proprietari dei macelli negli impianti non classificati utilizzati lʼanno successivo e lo invia allʼUSAV e agli organi cantonali dʼesecuzione alla fine di novembre di ogni anno.[^7]
 
-mo.
-2 Il S vet Es può gestire un proprio laboratorio.
+<sup>2</sup> …[^8]
 
-Art. 5
+<sup>3</sup> Il S vet Es fornisce informazioni sulle località e sulle date d’occupazione agli organi cantonali d’esecuzione.
 
-Comunicazione delle località e delle date d’occupazione
+###### Art. 6 Controllo delle derrate alimentari negli impianti militari con accesso limitato
 
-1 Il S vet Es allestisce un elenco delle località e delle date d’occupazione conosciute,
+<sup>1</sup> I Cantoni designano una o più persone per i controlli delle derrate alimentari negli impianti militari con accesso limitato. Il DDPS sottopone tali persone ai controlli di sicurezza secondo l’ordinanza del 15 aprile 1992[^9] relativa ai controlli di sicurezza nell’amministrazione federale.
 
-nonché dei proprietari delle cucine e dei magazzini negli impianti non classificati,
-occupati dalla truppa o dall’amministrazione militare l’anno successivo. Invia l’elenco all’UFSP e agli organi cantonali d’esecuzione alla fine di novembre di ogni anno.
-2 Il S vet Es allestisce un elenco delle località e delle date d’occupazione conosciute,
+<sup>2</sup> Le persone controllate dal punto di vista della sicurezza ricevono l’autorizzazione di accedere agli impianti militari secondo l’ordinanza del 2 maggio 1990[^10] concernente la protezione delle opere militari.
 
-nonché dei proprietari dei macelli negli impianti non classificati, utilizzati dalla
-truppa e dall’amministrazione militare l’anno successivo. Invia l’elenco all’UFSP e
-agli organi cantonali d’esecuzione alla fine di novembre di ogni anno.
-3 Il S vet Es fornisce informazioni sulle località e sulle date d’occupazione agli
+###### Art. 7 Provvedimenti
 
-organi cantonali d’esecuzione.
-Art. 6
+<sup>1</sup> I provvedimenti nel senso degli articoli 28–31 LDerr sono ordinati dalle autorità cantonali d’esecuzione.
 
-Controllo delle derrate alimentari negli impianti militari
-con accesso limitato
+<sup>2</sup>
 
-1 I Cantoni designano una o più persone per i controlli delle derrate alimentari negli
+Se la causa di un provvedimento è nell’ambito di competenza della Confederazione Svizzera o dell’esercito, la decisione è inviata:
 
-impianti militari con accesso limitato. Il DDPS sottopone tali persone ai controlli di
-sicurezza secondo l’ordinanza del 15 aprile 19926 relativa ai controlli di sicurezza
-nell’amministrazione federale.
-2 Le persone controllate dal punto di vista della sicurezza ricevono l’autorizzazione
-di accedere agli impianti militari secondo l’ordinanza del 2 maggio 19907 concernente la protezione delle opere militari.
+- a. alla Confederazione Svizzera, rappresentata dal S vet Es, nel caso di provvedimenti secondo gli articoli 28–30 LDerr. Una copia della decisione deve essere consegnata al comandante di truppa o al comandante di piazza d’armi competente;
+- b. al comandante di truppa o al comandante di piazza d’armi competente, nel caso di ammonimenti secondo l’articolo 31 capoverso 2 LDerr.
 
-Art. 7
+<sup>3</sup> Le autorità cantonali dʼesecuzione informano lʼUSAV e il S vet Es sul risultato del controllo delle derrate alimentari e sui provvedimenti ordinati secondo gli articoli 28‒31 LDerr.[^11]
 
-Provvedimenti
+###### Art. 8[^12]
 
-1 I provvedimenti nel senso degli articoli 28–31 LDerr sono ordinati dalle autorità
+###### Art. 9 Esecuzione
 
-cantonali d’esecuzione.
-6
-7
+Il DDPS è incaricato dell’esecuzione della presente ordinanza, sempreché essa non preveda l’esecuzione da parte dei Cantoni.
 
-2
-
-[RU 1992 1022, 1996 150. RU 1999 655 art. 23 lett. a]
-RS 510.518.1
-
-Controllo delle derrate alimentari nell’esercito
-
-817.45
-
-2 Se la causa di un provvedimento è nell’ambito di competenza della Confederazione
-Svizzera o dell’esercito, la decisione è inviata:
-
-a.
-
-alla Confederazione Svizzera, rappresentata dal S vet Es, nel caso di provvedimenti secondo gli articoli 28–30 LDerr. Una copia della decisione deve
-essere consegnata al comandante di truppa o al comandante di piazza d’armi
-competente;
-
-b.
-
-al comandante di truppa o al comandante di piazza d’armi competente, nel
-caso di ammonimenti secondo l’articolo 31 capoverso 2 LDerr.
-
-3 Secondo l’articolo 5 capoversi 1 e 2, le autorità cantonali d’esecuzione informano
-
-l’ufficio federale competente, nonché il S vet Es, sul risultato del controllo delle
-derrate alimentari e sui provvedimenti ordinati secondo gli articoli 28–31 LDerr.
-Art. 88
-Art. 9
-
-Esecuzione
-
-Il DDPS è incaricato dell’esecuzione della presente ordinanza, sempreché essa non
-preveda l’esecuzione da parte dei Cantoni.
-Art. 10
-
-Entrata in vigore
+###### Art. 10 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-8
-
-Abrogato dal n. IV 36 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-3
-
-817.45
-
-4
-
-Alimenti e oggetti d’uso e consumo
+[^1]: RS 817.0
+[^2]: Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
+[^3]: RS 916.402
+[^4]: Nuovo testo giusta il n. II 5 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^5]: Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
+[^6]: Nuovo testo giusta il n. I 9 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^7]: Nuovo testo giusta il n. I 9 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^8]: Abrogato dal n. I 9 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), con effetto dal 1° gen. 2014 (RU 2013 3041).
+[^9]: [RU 1992 1022, 1996 150. RU 1999 655 art. 23 lett. a]
+[^10]: RS 510.518.1
+[^11]: Nuovo testo giusta il n. I 9 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^12]: Abrogato dal n. IV 36 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
