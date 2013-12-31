@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4159/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.08.2013)
+Vom 11.11.2008 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -252,6 +252,28 @@ beschliesst:
 
 <sup>4</sup> Die Lehrer- und Lehrerinnenkonferenzen können zu Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen und Anträge stellen.
 
+###### § 24<sup>bis</sup>\* Lehrer- und Lehrerinnenkonferenzen Berufsmaturität
+
+<sup>1</sup> Die Lehrer- und Lehrerinnenkonferenzen Berufsmaturität setzen sich aus allen in einem Leistungsbereich im Berufsmaturitätsunterricht tätigen Lehrpersonen zusammen.
+
+<sup>2</sup> Sie werden von der zuständigen Leitung des Leistungsbereichs geleitet.
+
+<sup>3</sup> Sie beschliessen über Promotionen.
+
+<sup>4</sup> Zusammen mit den Experten und Expertinnen beurteilen sie die Leistungen an den Berufsmaturitätsprüfungen und beantragen der Berufsmaturitätskonferenz, die Berufsmaturität zu erteilen.
+
+###### § 24<sup>ter</sup>\* Berufsmaturitätskonferenz
+
+<sup>1</sup> Die Berufsmaturitätskonferenz wird von den für die Berufsmaturität in den einzelnen Leistungsbereichen zuständigen Leitungspersonen und einer Vertretung des Amtes gebildet.
+
+<sup>2</sup> Das Amt bestimmt deren Vorsitz.
+
+<sup>3</sup> Die Berufsmaturitätskonferenz
+
+- a) koordiniert die Führung und Entwicklung des Berufsmaturitätsunterrichts sowie die Durchführung des Aufnahmeverfahrens und der Berufsmaturitätsprüfungen;
+- b) setzt die Ergebnisse der Berufsmaturitätsprüfungen fest und entscheidet über die Erteilung der Berufsmaturität;
+- c) übernimmt weitere ihr vom Amt übertragene Aufgaben.
+
 ###### § 25 BBZ-Konferenz
 
 <sup>1</sup> Zur übergeordneten Führung und Koordination der Berufsbildungszentren wird eine BBZ-Konferenz eingesetzt.
@@ -313,6 +335,10 @@ beschliesst:
 <sup>1</sup> Die Berufsfachschule richtet nach den Vorgaben des Amtes eine individuelle Begleitung ein.
 
 <sup>2</sup> Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es mit der Ausbildung zusammenhängt.
+
+###### § 31<sup>bis</sup>\* Lehrplan für den Berufsmaturitätsunterricht
+
+<sup>1</sup> Das Departement erlässt den Lehrplan. Der Inhalt richtet sich nach dem Rahmenlehrplan des Bundes.
 
 # 5. Überbetriebliche Kurse
 
@@ -578,6 +604,9 @@ GS 103, 136
 | 29.01.2013 | 01.08.2013 | § 16 Abs. 5 | aufgehoben | GS 2013, 3 |
 | 29.01.2013 | 01.08.2013 | § 22 Abs. 1, b) | geändert | GS 2013, 3 |
 | 29.01.2013 | 01.08.2013 | § 22 Abs. 1, c) | eingefügt | GS 2013, 3 |
+| 05.03.2013 | 01.01.2014 | § 24<sup>bis</sup> | eingefügt | GS 2013, 8 |
+| 05.03.2013 | 01.01.2014 | § 24<sup>ter</sup> | eingefügt | GS 2013, 8 |
+| 05.03.2013 | 01.01.2014 | § 31<sup>bis</sup> | eingefügt | GS 2013, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -589,6 +618,9 @@ GS 103, 136
 | § 16 Abs. 5 | 29.01.2013 | 01.08.2013 | aufgehoben | GS 2013, 3 |
 | § 22 Abs. 1, b) | 29.01.2013 | 01.08.2013 | geändert | GS 2013, 3 |
 | § 22 Abs. 1, c) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
+| § 24<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
+| § 24<sup>ter</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
+| § 31<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
