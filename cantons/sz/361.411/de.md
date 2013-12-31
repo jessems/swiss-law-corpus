@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.411"
 title: "Verordnung über die Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/85257/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/230683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17294"
 format: "pdf-layout"
 ---
@@ -97,14 +97,16 @@ Der Kanton Schwyz übernimmt die Kosten im Sinne von Art. 41 Abs. 3, wenn und in
 
 # IV. Schlussbestimmungen
 
-###### § 9 Rechtsmittel
+###### § 9[^2] Rechtsmittel
 
-Gegen Verfügungen des Amtes für Gesundheit und Soziales kann Beschwerde nach Massgabe der Verordnung über die Verwaltungsrechtspflege erhoben werden.
+Gegen Verfügungen des Amtes für Gesundheit und Soziales kann Beschwerde nach Massgabe des Verwaltungsrechtspflegegesetzes erhoben werden.
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Mai 1996 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 1996 in Kraft.[^3]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 1996 661.
+[^1]: Abl 1996 661mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 17. Dezember 2013.
+[^3]: Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
