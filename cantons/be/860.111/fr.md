@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102162/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/102237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ Ordonnance
 sur l'aide sociale (OASoc)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 13, lettre d, l'article 18, alinéa 2, l'article 20, alinéa 3, l'article 31, alinéa 1, l'article 47, alinéa 3,
-l'article 48, alinéa 3, l'article 74, alinéa 3, l'article 75, alinéa 3, l'article 76, alinéa 3, l'article 79, alinéa 2,
-l'article 80, alinéas 2 et 3, les articles 83 et 84, l'article 87, alinéas 3 et 4 de la loi du 11 juin 2001 sur l'aide
-sociale (LASoc) [RSB 860.1], ainsi que l'article 35, alinéa 2 de la loi fédérale du 24 juin 1977 sur la
-compétence en matière d'assistance des personnes dans le besoin (LAS) [RS 851.1],
+l'article 48, alinéa 3, l'article 74, alinéa 3, l'article 75, alinéa 3, l'article 76, alinéa 3, l'article 77b, alinéa 3,
+l'article 77e alinéa 4, l'article 77f, alinéa 4, l'article 79, alinéa 2, l'article 80, alinéas 2 et 3, les articles 83 et
+84, l'article 87, alinéas 3 et 4 de la loi du 11 juin 2001 sur l'aide sociale (LASoc) [RSB 860.1], ainsi que
+l'article 35, alinéa 2 de la loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des
+personnes dans le besoin (loi fédérale en matière d'assistance, LAS) [RS 851.1], [Teneur du 23. 10. 2013]
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 1. Organisation et compétences (art. 11 à 21 LASoc)
@@ -101,15 +102,23 @@ professionnelle, ainsi que les personnes qui suivent une telle formation en cour
 
 travailleuses sociales les personnes titulaires d'un autre diplôme de niveau tertiaire, à condition que le
 contenu de la formation soit en lien manifeste avec le travail social et qu'elle soit reconnue comme
-équivalente par l'OAS. Celui-ci peut lier la reconnaissance à des exigences en matière de formation
-continue.
-3 La connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des assurances
+équivalente par l'OAS. [Teneur du 23. 10. 2013]
+3 L'OAS lie en règle générale la reconnaissance à des obligations. Il peut en particulier exiger que les
 
-sociales et du droit de la protection de l'enfant et de l'adulte ainsi que les stages effectués sont notamment
-des critères d'appréciation.
-4 Sont également considérées comme travailleurs sociaux et travailleuses sociales les personnes ne
+personnes concernées suivent une formation continue ou qu'elles travaillent pendant au moins un an sous
+surveillance et accompagnement. [Teneur du 23. 10. 2013]
+4 Parmi les critères d'appréciation pris en compte pour la reconnaissance d'une formation figurent en
 
-bénéficiant pas de la formation requise qui
+particulier la connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des
+assurances sociales et du droit de la protection de l'enfant et de l'adulte, ainsi que les stages effectués.
+[Teneur du 23. 10. 2013]
+5 Pour pallier un manque de personnel, les personnes travaillant sur mandat pour le service social et
+
+remplissant les conditions énumérées à l'alinéa 1 peuvent, à titre exceptionnel, être considérées comme
+travailleurs sociaux ou travailleuses sociales. [Introduit le 23. 10. 2013]
+6 Sont également considérées comme travailleurs sociaux et travailleuses sociales les personnes ne
+
+bénéficiant pas de la formation requise qui [Ancien alinéa 4]
 a
 
 étaient employées par une commune au 1er janvier 2002 et
@@ -163,6 +172,7 @@ ne requièrent pas de conseil spécialisé ni d'encadrement régulier.
 Art. 4 [Teneur du 2. 11. 2011]
 Commission pour la politique sociale et la politique de couverture du minimum vital
 1. Objectifs [Teneur du 2. 11. 2011]
+
 1 La commission conseille le Conseil-exécutif, l'administration et les communes dans le cadre de la mise
 
 en œuvre de la loi sur l'aide sociale et axe son activité sur une politique sociale et une politique de
@@ -171,7 +181,6 @@ couverture du minimum vital applicables à l'échelle du canton.
 
 transversalité de la législation sur l'aide sociale avec d'autres domaines juridiques et politiques ayant une
 influence directe ou indirecte sur les conditions d'existence de la population, notamment les législations
-
 sur la formation, les impôts et le marché du travail.
 Art. 5 [Teneur du 2. 11. 2011]
 2. Tâches [Teneur du 2. 11. 2011]
@@ -242,42 +251,36 @@ d'action sociale (normes CSIAS, 4e édition d'avril 2005 avec les compléments 1
 12/10) [Les normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institutions d'action
 sociale, Monbijoustrasse 22, case postale, 3000 Berne 14.] ont force obligatoire pour l'exécution de l'aide
 sociale individuelle, pour autant que la LASoc et la présente ordonnance n'en disposent pas autrement.
+
 Art. 8a [Teneur du 27. 10. 2010]
 Suppléments d'intégration
 1 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
 
 révolus ont droit à un supplément minimal d'intégration de 100 francs par mois dès lors qu'elles prouvent
 ne pas être en mesure de fournir une prestation d'intégration.
-
 2 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
 
 révolus ont droit à un supplément d'intégration pour personnes sans activité lucrative de
 a
 
 100 francs par mois si elles font des efforts manifestes en vue de leur insertion sociale et
-professionnelle ou assument des tâches de soins ou d'éducation dans le cadre d'un mariage ou
-d'un partenariat;
+professionnelle, assument des tâches de soins ou d'éducation dans le cadre d'un mariage ou
+d'un partenariat ou suivent une formation reconnue de degré secondaire ou tertiaire; [Teneur du
+4. 12. 2013]
 
 b
 
-200 à 300 francs par mois si elles élèvent seules un enfant de moins de quatre ans, un enfant
+200 francs par mois si elles élèvent seules un enfant de moins de quatre ans, un enfant
 handicapé ou plusieurs enfants et ne peuvent exercer d'activité lucrative en raison de leurs
-tâches de soins ou d'éducation,
+tâches de soins ou d'éducation; [Teneur du 4. 12. 2013]
 
 c
 
-300 francs par mois si elles suivent une formation reconnue de degré secondaire ou tertiaire.
+... [Abrogée le 4. 12. 2013]
 
-3 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
+3 ... [Abrogé le 4. 12. 2013]
+4 ... [Abrogé le 4. 12. 2013]
 
-révolus, mais moins de 25 ans, ont droit à un supplément d'intégration pour personnes sans activité
-lucrative de 150 francs par mois si elles exercent une activité d'intégration au sens du chapitre C.2 des
-normes CSIAS à un taux d'occupation d'au moins 50 pour cent.
-4 Les personnes dans le besoin sans activité lucrative âgées de 25 ans au moins ont droit à un
-
-supplément d'intégration pour personnes sans activité lucrative de 150 à 300 francs par mois selon le taux
-d'occupation ou l'importance de la prestation si elles exercent une activité d'intégration au sens du chapitre
-C.2 des normes CSIAS.
 Art. 8b [Teneur du 27. 10. 2010]
 Prise en compte des suppléments d'intégration [Teneur du 27. 10. 2010]
 1 Si les conditions requises pour l'octroi d'un supplément d'intégration énumérées à l'article 8a sont
@@ -306,7 +309,7 @@ prend un emploi ou qui élargit son activité professionnelle a droit à une fra
 provenant de son activité lucrative. [Teneur du 17. 1. 2007]
 2 Les personnes en formation ont droit, en lieu et place de la franchise sur les revenus, à un supplément
 
-d'intégration au sens de l'article 8a, alinéa 2, lettre c. [Teneur du 27. 10. 2010]
+d'intégration au sens de l'article 8a, alinéa 2, lettre a. [Teneur du 4. 12. 2013]
 3 Dans le calcul opéré pour déterminer le besoin d'aide sociale, la franchise sur les revenus est déduite du
 
 revenu à prendre en compte. [Introduit le 17. 1. 2007]
@@ -353,7 +356,7 @@ autre que la leur.
 par des communes peut être exigée dès lors qu’aucune raison de santé ni aucune tâche de soins ou
 d’éducation ne s’y opposent.
 Art. 8h [Teneur du 2. 11. 2011]
-Primes d'assurance-maladie
+Assurance obligatoire des soins [Teneur du 4. 12. 2013]
 1 Les bénéficiaires de l'aide sociale se voient octroyer, en plus de la réduction ordinaire de leurs primes
 
 au sens de l'article 11 de l'ordonnance cantonale du 25 octobre 2000 sur l'assurance-maladie (OCAMal)
@@ -362,14 +365,15 @@ a
 
 jusqu'à la fin de l'année civile à laquelle ils peuvent au plus tôt changer de caisse-maladie pour
 l'assurance obligatoire des soins, une somme qui, ajoutée à la réduction ordinaire de leurs
-primes, correspond à la couverture intégrale de celles-ci;
+primes, correspond à la couverture intégrale de leurs primes d'assurance obligatoire des soins;
+[Teneur du 4. 12. 2013]
 
 b
 
 à l'échéance de ce délai une somme qui, ajoutée à la réduction ordinaire de leurs primes,
-correspond à la couverture intégrale des primes des 20 caisses-maladie les moins onéreuses de
+correspond à la couverture intégrale des primes des dix caisses-maladie les moins onéreuses de
 l'assurance obligatoire des soins pour la franchise la plus basse en fonction de leur âge et de la
-région de primes.
+région de primes. [Teneur du 4. 12. 2013]
 
 2 La part de la prime d'assurance-maladie dépassant le montant de la réduction ordinaire des primes et la
 
@@ -378,6 +382,72 @@ compte dans le calcul de l'aide matérielle.
 3 La part de la prime dépassant le montant de la réduction ordinaire est versée directement à l'assureur-
 
 maladie par le service social.
+Art. 8i [Introduit le 23. 10. 2013]
+Prestations circonstancielles
+1. Principe
+1 Les personnes tributaires de l'aide sociale ayant des problèmes particuliers relevant de leur état de
+
+santé ou de leur situation économique ou familiale peuvent se voir octroyer des prestations
+circonstancielles.
+2 Le montant des prestations circonstancielles doit toujours être proportionné aux moyens dont disposent
+
+les personnes à revenu modeste vivant dans l'entourage du ou de la bénéficiaire.
+3 Si plusieurs offres équivalentes et appropriées sont proposées pour une même prestation
+
+circonstancielle, il convient d'opter pour la meilleur marché.
+4 La SAP édicte une ordonnance sur le calcul des prestations circonstancielles.
+
+Art. 8k [Introduit le 23. 10. 2013]
+2. Véhicules à moteur privés
+1 Les personnes tributaires de l'aide sociale ont droit à une contribution aux frais d'usage et d'entretien de
+
+leur véhicule à moteur privé uniquement si elles en ont besoin pour des raisons de santé ou des motifs
+professionnels, ou si les circonstances liées à leur domicile isolé le justifient.
+2 Si tel n'est pas le cas et que l'usage et l'entretien d'un véhicule à moteur privé entraînent des
+
+désavantages financiers pour les membres de la famille vivant dans le même ménage ou conduisent son
+détenteur ou sa détentrice à s'endetter, le service social l'enjoint de déposer les plaques.
+Art. 8l [Introduit le 23. 10. 2013]
+Restrictions
+1 Le droit à l'aide sociale est restreint pour les personnes
+
+a
+
+domiciliées ou séjournant à l'étranger;
+
+b
+
+titulaires d'une autorisation de séjour de courte durée;
+
+c
+
+séjournant en Suisse pour y chercher un travail selon l'article 2, alinéa 1 de l'annexe I de l'Accord
+du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses
+Etats membres d'autre part, sur la libre circulation des personnes1) ainsi que l'article 2, alinéa 1
+de l'annexe K, appendice 1 de la Convention du 4 janvier 1960 instituant l'Association
+européenne de libreéchange (AELE) [RS 0.632.31].
+
+2 L'aide sociale allouée à ces personnes comprend un forfait pour l'entretien réduit dans une proportion
+
+équitable, les primes d'assurance- maladie, les frais médicaux de base et les coûts de logement.
+3 Les restrictions ne sont pas applicables aux personnes titulaires d'une autorisation de court séjour
+
+délivrée pour un contrat de travail de durée inférieure à une année et tombant, pendant la période de
+validité de l'autorisation, sous le coup de l'Accord du 21 juin 1999 entre la Confédération suisse d'une part,
+et la Communauté européenne et ses Etats membres d'autre part, sur la libre circulation des personnes ou
+de la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange (AELE).
+4 Pour les personnes visées à l'alinéa 1 dont le retour dans le pays de domicile, de séjour ou d'origine est
+
+possible et peut raisonnablement être exigé, l'aide sociale est limitée à un forfait pour l'entretien réduit
+dans une proportion équitable, aux soins médicaux d'urgence et aux frais de retour.
+Art. 8m [Introduit le 23. 10. 2013]
+Offres pour adolescents et jeunes adultes
+1 Les services sociaux veillent à ce que les adolescents et les jeunes adultes âgés de moins de 25 ans
+
+tributaires de l'aide sociale recourent en premier lieu aux offres des services d'orientation professionnelle
+et personnelle, ainsi qu'au Case management Formation professionnelle.
+2 Ils octroient leurs prestations conformément aux recommandations des institutions citées à l'alinéa 1.
+
 Art. 9
 Saisie de revenu
 Lorsqu'une personne tributaire de l'aide sociale fait l'objet d'une saisie de revenu, le montant de l'aide
@@ -389,11 +459,11 @@ Règlement de dettes
 2 Si le règlement de dettes permet de pallier ou d'éviter une situation de dénuement existante ou
 
 imminente, il peut, exceptionnellement, être pris en compte dans le calcul de l'aide matérielle.
-
 Art. 10a [Introduit le 2. 11. 2011]
 Hypothèque légale
 Il n'existe pas d'obligation d''inscrire une hypothèque légale au registre foncier au sens de l'article 34,
 alinéa 4 LASoc dès lors que
+
 a
 
 la durée d'octroi de prestations sociales est connue au moment où survient le besoin d'aide
@@ -463,7 +533,6 @@ La commune dans laquelle la personne dans le besoin a déposé ses papiers est, 
 réputée commune de domicile.
 Art. 12
 Commune de séjour
-
 1 Est considérée comme commune de séjour compétente au sens de l'article 46, alinéa 2 LASoc [RSB
 
 860.1] la commune dans laquelle la personne s'est trouvée en situation de dénuement.
@@ -471,6 +540,7 @@ Commune de séjour
 
 de séjour ou jusqu'à ce que la commune de domicile soit en mesure de prendre le relais. Le placement
 dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu de séjour.
+
 3 La commune où est sis un établissement d'exécution des peines et des mesures n'est pas considérée
 
 comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les personnes qui y sont placées.
@@ -523,12 +593,12 @@ Art. 19
 1 L'OAS peut retirer le droit d'exercer l'aide sociale bourgeoise à une commune ou corporation bourgeoise
 
 si, en dépit d'avertissements, celle-ci manque à ses devoirs ou ne satisfait pas aux exigences légales.
-
 2 Le retrait entraîne les mêmes conséquences que la renonciation.
 
 Art. 20 [Teneur du 21. 9. 2005]
 Contributions des biens de bourgeoisie
 1. Période de contribution et période de calcul [Teneur du 21. 9. 2005]
+
 1 L’OAS fixe le montant des contributions des biens de bourgeoisie pour une période de quatre ans.
 2 Le calcul se fonde sur les données de la période comprise entre la troisième et la sixième année
 
@@ -658,10 +728,9 @@ Coûts des soins en mode résidentiel
 
 les soins résidentiels qui ne sont pas couverts par les assurances sociales ni par les bénéficiaires de
 prestations et qui sont prodigués à des personnes domiciliées dans le canton de Berne comme suit:
-[Teneur du 29. 5. 2013]
+[Teneur du 4. 12. 2013]
 
 CHF par jour
-
 a
 
 degré de soins 1
@@ -678,61 +747,61 @@ c
 
 degré de soins 3
 
-3.45
+3.10
 
 d
 
 degré de soins 4
 
-15.30
+14.75
 
 e
 
 degré de soins 5
 
-27.15
+26.45
 
 f
 
 degré de soins 6
 
-39.00
+38.10
 
 g
 
 degré de soins 7
 
-50.90
+49.80
 
 h
 
 degré de soins 8
 
-62.75
+61.45
 
 i
 
 degré de soins 9
 
-74.60
+73.15
 
 k
 
 degré de soins 10
 
-86.45
+84.80
 
 l
 
 degré de soins 11
 
-98.35
+96.50
 
 m
 
 degré de soins 12
 
-110.20
+108.15
 
 2 Les factures établies par les fournisseurs de prestations doivent comporter les indications suivantes:
 
@@ -804,6 +873,7 @@ imposable.
 
 déterminant de 50 001 francs et le tarif maximal en fonction du revenu et de la fortune effectifs
 déterminants selon la formule indiquée en annexe 1.
+
 Art. 26 [Teneur du 21. 9. 2005]
 Autorisations de dépenses
 1 Les subventions cantonales de construction et d’investissement sont autorisées par le Conseil-exécutif.
@@ -864,6 +934,147 @@ Art. 31
 Essais-pilotes
 La SAP ou, avec son autorisation, les communes peuvent expérimenter des formes particulières de
 rétribution des prestations dans le cadre d'essais ou de projets-pilotes.
+3a. Formation et perfectionnement [Introduit le 23. 10. 2013]
+Art. 31a [Introduit le 23. 10. 2013]
+Professions de la santé non universitaires
+
+Les établissements médicosociaux (EMS) et les services d'aide et de soins à domicile participent à la
+formation et au perfectionnement pratiques des professions de la santé non universitaires selon l'annexe
+2.
+Art. 31b [Introduit le 23. 10. 2013]
+Potentiel de formation
+1 Le potentiel de formation est fixé individuellement pour chaque formation et chaque perfectionnement
+
+sous forme de norme selon les alinéas 2 et 3.
+2 La norme des EMS définit le nombre de semaines de formation et de perfectionnement qu'un
+
+établissement doit dispenser annuellement par poste à plein temps selon la dotation type en personnel.
+3 La norme des services d'aide et de soins à domicile définit le nombre de semaines de formation et de
+
+perfectionnement qu'un service doit dispenser par année pour 1000 heures de prestations selon l'article 7
+de l'ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins
+en cas de maladie (ordonnance sur les prestations de l'assurance des soins, OPAS) [RS 832.112.31].
+4 L'annexe 3 définit les normes applicables aux professions en soins et assistance.
+
+Art. 31c [Introduit le 23. 10. 2013]
+Pondération
+1 La pondération de la formation et du perfectionnement tient compte des besoins en la matière recensés
+
+par la planification des soins.
+2 Elle est définie à l'annexe 4.
+
+Art. 31d [Introduit le 23. 10. 2013]
+Indemnisation
+1 Les fournisseurs de prestations sont indemnisés sous forme de forfaits pour chaque place de formation
+
+et de perfectionnement.
+2 L'indemnisation correspond aux charges occasionnées par la personne en formation ou en
+
+perfectionnement.
+3 L'annexe 5 définit les indemnités applicables à chaque formation et perfectionnement.
+
+Art. 31e [Introduit le 23. 10. 2013]
+Prestation de formation et de perfectionnement
+1. Principe
+L'Office des personnes âgées et handicapées fixe la prestation de formation ou de perfectionnement
+exigée du fournisseur de prestations sous forme de points de formation et de montants en francs.
+Art. 31f [Introduit le 23. 10. 2013]
+2. Points de formation et de perfectionnement
+1 La prestation de formation ou de perfectionnement sous forme de points correspond au total des points
+
+de formation ou de perfectionnement prévus aux alinéas 2 et 3.
+2 La prestation en points pour chaque formation et chaque perfectionnement dispensés par un EMS
+
+s'obtient en multipliant
+a
+
+le nombre de postes à plein temps selon la dotation type de l'établissement par
+
+b
+
+la pondération prévue à l'article 31c, alinéa 2, et par
+
+c
+
+la norme prévue à l'article 31b, alinéa 2.
+
+3 La prestation en points pour chaque formation et chaque perfectionnement dispensés par un service
+
+d'aide et de soins à domicile s'obtient en multipliant
+a
+
+le nombre d'heures de prestations selon l'article 7 OPAS divisé par 1000 par
+
+b
+
+l'indemnisation prévue à l'article 31c, alinéa 2, et par
+
+c
+
+la norme prévue à l'article 31b, alinéa 3.
+
+Art. 31g [Introduit le 23. 10. 2013]
+
+3. Montant en francs
+1 La prestation de formation ou de perfectionnement sous forme de montant en francs correspond au total
+
+des montants prévus aux alinéas 2 et 3.
+2 La prestation en francs pour chaque formation et chaque perfectionnement dispensés par un EMS
+
+s'obtient en multipliant
+a
+
+le nombre d'heures de prestations selon l'article 7 OPAS par
+
+b
+
+l'indemnisation prévue à l'article 31d, alinéa 3 et par
+
+c
+
+la norme prévue à l'article 31b, alinéa 2.
+
+3 La prestation en francs pour chaque formation et chaque perfectionnement dispensés par un service
+
+d'aide et de soins à domicile s'obtient en multipliant
+a
+
+le nombre d'heures de prestations selon l'article 7 OPAS divisé par 1000 par
+
+b
+
+l'indemnisation prévue à l'article 31d, alinéa 3, et par
+
+c
+
+la norme prévue à l'article 31b, alinéa 3.
+
+Art. 31h [Introduit le 23. 10. 2013]
+Indemnisation
+1 L'Office des hôpitaux verse les indemnités prévues à l'annexe 3 pour la prestation de formation et de
+
+perfectionnement fournie par le fournisseur de prestations.
+2 Si les indemnités dues pour la prestation de formation et de perfectionnement effectivement fournie est
+
+inférieure à la somme reçue sur la base de l'article 31g, alinéa 1 pendant l'exercice, le fournisseur de
+prestations verse la différence à l'Office des hôpitaux.
+3 Si les indemnités dues pour la prestation de formation et de perfectionnement effectivement fournie est
+
+supérieure à la somme reçue sur la base de l'article 31g, alinéa 1 pendant l'exercice, l'Office des hôpitaux
+verse la différence au fournisseur de prestations.
+Art. 31i [Introduit le 23. 10. 2013]
+Versement compensatoire
+1 Le fournisseur de prestations verse une compensation à la Direction de la santé publique et de la
+
+prévoyance sociale si la prestation de formation et de perfectionnement fournie en points est inférieure de
+plus de dix pour cent à celle qui est prévue à l'article 31f, alinéa 1.
+2 Le montant de la compensation correspond à trois fois la différence mentionnée à l'article 31h, alinéa 2.
+3 Si l'indemnisation due pour la prestation de formation et de perfectionnement effectivement fournie est
+
+supérieure à la somme reçue sur la base de l'article 31g, alinéa 1 pendant l'exercice, la compensation
+représente le triple du montant obtenu en multipliant la différence en pour cent entre la prestation fixée par
+décision et la prestation effective par la somme reçue.
+4 L'Office des personnes âgées et handicapées fixe la compensation par voie de décision.
 
 4. Compensation des charges (art. 78 à 83 LASoc)
 4.1 Charges du canton
@@ -879,7 +1090,8 @@ mesures particulières au sens de l'article 73 LASoc.
 3 Sont considérées comme dépenses admises à la compensation des charges découlant de la législation
 
 spéciale les dépenses engagées dans le cadre de la compétence cantonale en matière d'aide sociale au
-sens de l'article 46, alinéa 4 LASoc, à l'exception des éventuels remboursements de tiers.
+sens de l'article 46b, alinéa 3 LASoc [Teneur du 23. 10. 2013] , à l'exception des éventuels remboursements
+de tiers.
 4 Le canton porte à la compensation des charges la différence entre les paiements en bonus et les
 
 paiements en malus définis à l'article 80d, alinéa 3 et 4 LASoc. [Introduit le 2. 11. 2011]
@@ -931,7 +1143,6 @@ que les rémunérations versées aux tiers mandatés pour effectuer des inspecti
 4.2 Charges des communes
 Art. 33
 Aide matérielle
-
 1 Les prestations de l'aide sociale matérielle allouées aux personnes dans le besoin sont admises à la
 
 compensation des charges pour autant qu'elles aient été versées conformément aux dispositions légales
@@ -996,50 +1207,51 @@ personne dans le besoin effectués par des médecins ou dentistes conseils, pour
 pas supportés par les assurances sociales.
 Art. 34
 Frais de traitement et de perfectionnement
-1 Les dépenses consenties par les communes pour les frais de traitement et de perfectionnement du
+1 Les communes portent les frais de traitement et de perfectionnement du personnel spécialisé et du
 
-personnel spécialisé et du personnel administratif employés par les services sociaux dans le domaine de
-l'aide sociale individuelle [Teneur du 19. 9. 2012] sont portées à la compensation des charges sur une base
-forfaitaire. [Teneur du 2. 11. 2011]
-2 Les forfaits par poste approuvé sont les suivants: [Teneur du 2. 4. 2013]
+personnel administratif employés par les services sociaux dans le domaine de l'aide sociale individuelle à
+la compensation des charges sur une base forfaitaire. Elles tiennent également compte en particulier de la
+délégation de tâches prévue à l'article 3c, alinéa 2. [Teneur du 4. 12. 2013]
+2 Les forfaits par poste approuvé sont les suivants: [Teneur du 6. 3. 2014]
 
 a
 
-travailleurs sociaux et travailleuses sociales 129 900 francs
+travailleurs sociaux et travailleuses sociales 131 200 francs [Teneur du 6. 3. 2014]
 
 b
 
-personnel administratif 108 000 francs
+personnel administratif 109 100 francs [Teneur du 6. 3. 2014]
 
-3 Le forfait est réduit de 22 900 francs [Teneur du 2. 4. 2013] pour les travailleurs sociaux et travailleuses
+3 Ils sont réduits de 23 100 francs [Teneur du 6. 3. 2014] pour les personnes suivant une formation de
 
-sociales suivant une formation en cours d'emploi. [Teneur du 2. 11. 2011]
+travailleur social ou de travailleuse sociale en cours d'emploi ainsi que pour les personnes citées à l'article
+3b, alinéa 2, dès lors que la reconnaissance de leur formation est liée à des obligations. [Teneur du 4. 12.
+2013]
 4 Un montant par poste approuvé de travailleur social ou de travailleuse sociale équivalant à dix pour cent
 
 du forfait prévu à l'alinéa 2, lettre a peut être porté à la compensation des charges pour le personnel de
 direction. [Teneur du 2. 11. 2011]
+5 Les montants effectivement versés aux travailleurs sociaux et travailleuses sociales ainsi qu'au
 
-5 Les montants effectivement versés au personnel spécialisé au titre d'allocations pour enfants et
-
-d'allocations d'entretien sont admis à la compensation des charges en sus des forfaits.
+personnel administratif au titre d'allocations d'entretien sont admis à la compensation des charges en sus
+des forfaits. [Teneur du 4. 12. 2013]
 Art. 35
 Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
 dans un service social dans le cadre d'une formation sociale spécialisée sont admis à la compensation des
 charges.
-Art. 36 [Teneur du 2. 11. 2011]
+Art. 36 [Teneur du 4. 12. 2013]
 Détermination des forfaits [Teneur du 2. 11. 2011]
-La SAP adapte les forfaits selon l'article 34, alinéa 2 le 1er janvier en fonction de l'évolution des salaires
-du personnel cantonal arrêtée annuellement par le Conseil-exécutif.
-Art. 36a [Introduit le 2. 11. 2011]
+
+La SAP adapte les forfaits selon l'article 34, alinéas 2 et 3 ainsi que l'article 34a, alinéa 3 le 1er janvier en
+fonction de l'évolution des salaires du personnel cantonal arrêtée annuellement par le Conseil-exécutif.
+Art. 36a [Teneur du 23. 10. 2013]
 Personnel administratif
 1 Sont considérées comme personnel administratif les personnes qui accomplissent des tâches
 
-administratives pour le service social et y sont rattachées au niveau organisationnel.
-2 Dans des cas dûment motivés, l'OAS peut admettre à la compensation des charges les frais de
+administratives pour le service social.
+2 Au niveau organisationnel, le personnel administratif doit en principe être rattaché au service social.
 
-traitement et de perfectionnement de membres du personnel administratif non rattachés au service social
-au niveau organisationnel.
 Art. 37 [Teneur du 2. 11. 2011]
 Compensation des charges selon la nouvelle répartition des tâches [Teneur du 2. 11. 2011]
 Conformément à l'article 29b de la loi du 27 novembre 2000 sur la péréquation financière et la
@@ -1048,14 +1260,13 @@ l'article 34, alinéa 4 en raison d'une nouvelle répartition des tâches sont p
 charges par la SAP.
 Art. 38 [Teneur du 20. 10. 2004]
 Fixation du nombre de postes
-1 L'OAS fixe au début de chaque année civile le nombre de postes de personnel spécialisé et de
+1 L'OAS fixe durant le premier trimestre de chaque année civile le nombre de postes de personnel
 
-personnel administratif nécessaires dans le domaine de l'aide sociale individuelle et [Teneur du 19. 9. 2012]
-pour lesquels un forfait peut être porté à la compensation des charges. [Teneur du 2. 11. 2011]
-2 Les organes responsables des services sociaux soumettent le plan des postes à l'OAS pour approbation
+spécialisé et de personnel administratif nécessaires dans le domaine de l'aide sociale individuelle ainsi
+que pour l'exécution du recouvrement et des avances de contributions d'entretien. [Teneur du 4. 12. 2013]
+2 Les organismes responsables des services sociaux soumettent le plan des postes à l'OAS pour
 
-à fin septembre au plus tard pour l'année suivante et fournissent les indications nécessaires à l'évaluation
-du besoin.
+approbation à fin janvier pour l'année civile en cours. [Teneur du 4. 12. 2013]
 3 L'OAS examine le plan des postes documenté par les organes responsables des services sociaux et
 
 évalue le besoin dans le domaine de l'aide sociale individuelle [Teneur du 19. 9. 2012] en tenant compte du
@@ -1081,7 +1292,6 @@ b
 
 l'insertion admis à la preuve du besoin est limitée à 20 pour cent dans les agglomérations et à 33,3 pour
 cent dans les régions rurales.
-
 4 Le calcul des postes dans le domaine de la collaboration interinstitutionnelle est fixé par l'OAS sur la
 
 base d'une planification cantonale.
@@ -1162,12 +1372,12 @@ l'institution dans le cadre d'une formation spécialisée. [Teneur du 20. 10. 20
 Art. 41a [Introduit le 20. 10. 2004]
 2. sans autorisation
 Sont considérés comme dépenses admises à la compensation des charges découlant de la législation
-
 spéciale les remboursements au sens de la législation sur l'exécution des peines et des mesures ainsi que
-[Teneur du 19. 9. 2012] les dépenses résultant de la législation sur l'aide au recouvrement et l'avance de
-contributions d'entretien.
+[Teneur du 19. 9. 2012] les dépenses résultant de la législation sur l'aide au recouvrement et les avances
+de contributions d'entretien [Teneur du 23. 10. 2013] .
 Art. 41b [Introduit le 2. 11. 2011]
-Evaluation de l'efficience des services sociaux
+Efficience des services sociaux
+1. Calcul [Teneur du 23. 10. 2013]
 1 Les facteurs structurels suivants sont déterminants pour calculer le bonus ou le malus respectivement
 
 octroyé ou infligé aux services sociaux:
@@ -1182,7 +1392,13 @@ résidante,
 
 c
 
-la densité de population.
+la proportion des réfugiés et des personnes admises à titre provisoire au sein de la population
+résidante, [Teneur du 23. 10. 2013]
+
+d
+
+la proportion de logements vacants par rapport au nombre total de logements (taux de logements
+vacants). [Introduite le 23. 10. 2013]
 
 2 Le calcul des facteurs structurels repose sur les bases suivantes:
 
@@ -1198,17 +1414,28 @@ de prestations complémentaires,
 
 c
 
-la statistique suisse de la superficie de l'Office fédéral de la statistique pour la densité de
-population.
+les données de l'Office fédéral des migrations pour le nombre de réfugiés et de personnes
+admises à titre provisoire, [Teneur du 23. 10. 2013]
+
+d
+
+les données de l'Office fédéral de la statistique pour le taux de logements vacants. [Introduite le
+23. 10. 2013]
 
 3 La population résidante déterminante pour le calcul est définie conformément à l'article 7 LPFC.
-4 Le bonus et le malus sont calculés selon la formule indiquée en annexe 2.
+4 Le bonus et le malus sont calculés selon la formule indiquée en annexe 6.
 5 Les répercussions du système de bonus-malus sont évaluées à intervalles réguliers et ce dernier est
 
 adapté si nécessaire. La formule de calcul est actualisée périodiquement.
 6 Le bonus et le malus sont respectivement crédités ou débités aux communes affiliées à un service
 
 social régional au prorata de leur population.
+Art. 41c [Introduit le 23. 10. 2013]
+2. Renonciation
+L'OAS renonce à infliger un malus si l'organisme responsable du service social peut prouver que la
+sanction est objectivement infondée, car le résultat obtenu est imputable à des facteurs sur lesquels la
+commune ne peut pas influer et qui ne sont pas pris en considération dans la formule indiquée à l'annexe
+2.
 4.3 Procédure
 Art. 42 [Teneur du 20. 10. 2004]
 Décompte avec l'Office des affaires sociales [Teneur du 20. 10. 2004]
@@ -1357,28 +1584,332 @@ doit participer aux coûts des soins (CHF 50 001)
 RDmax =
 Limite supérieure du revenu déterminant à partir duquel le ou la bénéficiaire de prestations
 doit verser la participation maximale aux coûts des soins (CHF 100 000)
-Annexe 2 [Introduite le 2. 11. 2011]
+Annexe 2 [Teneur du 23. 10. 2013]
+à l'article 31a
+Les professions de la santé non universitaires sont les suivantes:
+
+a
+
+Formation professionnelle initiale (degré
+secondaire II)
+1. aide en soins et accompagnement AFP
+(attestation fédérale de formation professionnelle)
+2. assistant en soins et santé communautaire
+CFC et assistante en soins et santé
+communautaire CFC
+
+b
+
+Formation professionnelle supérieure (école
+supérieure, ES)
+1. infirmier ES et infirmière ES
+2. spécialiste en activation ES
+
+c
+
+Formation en haute école spécialisée (HES)
+1. bachelor of science en soins infirmiers
+2. bachelor of science en physiothérapie
+3. bachelor of science en ergothérapie
+
+d
+
+Perfectionnement
+1. infirmier de santé publique et infirmière de
+santé publique EPD ES
+2. conseil en soins infirmiers EPD ES
+3. NDK Psychiatrische Pflege und Betreuung
+4. CAS Psychiatrische Pflege
+5. CAS Verbesserung der psychischen
+Gesundheit
+6. CAS Suizidprävention
+7. CAS en psychogériatrie (HES SO)
+8. DAS Psychische Gesundheit
+9. MAS Mental Health
+
+Annexe 3 [Introduite le 23. 10. 2013]
+à l'article 31b, alinéa 4
+S'applique aux professions de la santé mentionnées à l'annexe 2 la norme suivante:
+Profession
+
+Norme en semaines
+
+Groupe de professions soins et assistance
+comprenant les professions suivantes:
+
+8.5 (établissements médico-sociaux)
+5.9 (services d'aide et de soins à domicile)
+
+–
+
+aide en soins et accompagnement AFP
+
+–
+
+assistant en soins et santé communautaire
+et assistante en soins et santé
+communautaire CFC
+
+–
+
+infirmier ES et infirmière ES
+
+–
+
+bachelor of science en soins infirmiers
+
+Annexe 4 [Introduite le 23. 10. 2013]
+à l'article 31c, alinéa 2
+La formation et le perfectionnement des professions de la santé selon l'annexe 2 sont pondérés comme
+suit:
+Pondération
+
+Orientation professionnelle
+journée portes ouvertes
+stages
+
+1.0
+
+Formation professionnelle initiale
+aide en soins et accompagnement AFP
+
+1.0
+
+assistant en soins et santé communautaire CFC
+et assistante en soins et santé communautaire
+CFC
+
+1.0
+
+assistant en soins et santé communautaire CFC
+avec cours préparatoire de maturité
+professionnelle et assistante en soins et santé
+communautaire CFC avec cours préparatoire de
+maturité professionnelle
+
+1.0
+
+assistant en soins et santé communautaire CFC 1.0
+avec maturité professionnelle intégrée et
+assistante en soins et santé communautaire CFC
+avec maturité professionnelle intégrée
+assistant en soins et santé communautaire CFC
+Adultes et assistante en soins et santé
+communautaire CFC Adultes
+
+1.0
+
+stage professionnel d'école de culture générale
+
+1.0
+
+stage de maturité professionnelle santé
+
+1.0
+
+Formation professionnelle supérieure (ES)
+stage d'aptitude école supérieure en soins
+infirmiers
+
+1.0
+
+infirmier ES et infirmière ES
+
+1.0
+
+infirmier ES (formation raccourcie) et infirmière
+ES (formation raccourcie)
+
+1.0
+
+spécialiste en activation ES
+
+1.0
+
+Formation en haute école spécialisée (HES)
+bachelor of science en soins infirmiers
+
+1.0
+
+Annexe 5 [Introduite le 23. 10. 2013]
+à l'article 31d, alinéa 3
+La formation et le perfectionnement des professions de la santé selon l'annexe 2 sont rétribués comme
+suit:
+Rémunération par
+apprentissage ou par
+formation
+
+Rémunération par
+semaine de formation
+en CHF
+
+Rémunération par jour
+de formation en CHF
+
+Orientation
+professionnelle
+journée portes ouvertes
+
+190.00
+
+stages
+
+95.00
+
+Formation
+professionnelle initiale
+aide en soins et
+accompagnement AFP
+
+75.34
+
+assistant en soins et
+santé communautaire
+CFC et assistante en
+soins et santé
+communautaire CFC
+
+58.02
+
+assistant en soins et
+santé communautaire
+CFC avec cours
+préparatoire de maturité
+professionnelle et
+assistante en soins et
+santé communautaire
+CFC avec cours
+préparatoire de maturité
+professionnelle
+
+109.20
+
+assistant en soins et
+santé communautaire
+CFC avec maturité
+professionnelle intégrée
+et assistante en soins et
+santé communautaire
+CFC avec maturité
+professionnelle intégrée
+
+273.22
+
+assistant en soins et
+santé communautaire
+CFC Adultes et assistante
+en soins et santé
+communautaire CFC
+Adultes
+
+0.00
+
+stage professionnel
+d'école de culture
+générale
+
+235.00
+
+stage de maturité
+professionnelle santé
+
+0.00
+
+Formation
+professionnelle
+supérieure (ES)
+stage d'aptitude école
+supérieure en soins
+infirmiers
+
+150.00
+
+infirmier ES et infirmière
+ES
+
+300.00
+
+infirmier ES (formation
+raccourcie) et infirmière
+ES (formation raccourcie)
+
+300.00
+
+spécialiste en activation
+ES
+
+300.00
+
+Formation en haute
+école spécialisée (HES)
+modules
+complémentaires A
+
+0.00
+
+bachelor of science en
+soins infirmiers
+
+450.00
+
+Annexe 6 [Ancienne annexe 2, teneur du 23. 10. 2013]
 à l'article 41b, alinéa 4
-Calcul du bonus et du malus (art. 41b)
-Esta = 843 * (Péta) + 7892 * (PPCa) + 7 * (Dpopa) – 38
 
-(Effa en moyenne sur trois ans) < (Esta en moyenne sur trois ans) * 0.7 = bonus
-(Effa en moyenne sur trois ans) > (Esta en moyenne sur trois ans) * 1.3 = malus
-Dpopa Densité de population dans la région du service social a
-Effa
+Calcul du bonus et du malus
+Est = 1048 * (Pét) + 6485 * (PPC) + 11243 * (Prp) + 3851 * (Tlv) – 146,
+mais au minimum 180 francs si le calcul effectué pour un service social sur la base de cette formule
+aboutit à un malus.
+Est Estimation en francs des coûts par habitant dans la région du service social considéré (à
+l'exception des frais de placement et des coûts engendrés par des mesures ambulatoires
+préventives)
+Pét Proportion des personnes étrangères dans la région du service social considéré
+PPC Proportion des bénéficiaires de prestations complémentaires (PC) dans la région du service
+social considéré
+Prp Proportion des réfugiés et des personnes admises à titre provisoire dans la région du service
+social considéré
+Tlv
 
-Coûts effectifs par habitant dans la région du service social a
+Taux de logements vacants dans la région du service social considéré
 
-Esta
+Si (Eff en moyenne sur trois ans) < (Est en moyenne sur trois ans) * 0,7, le service social se voit octroyer
+un bonus.
+Si (Eff en moyenne sur trois ans) > (Est en moyenne sur trois ans) * 1,3, le service social se voit infliger un
+malus.
+Calcul et échelonnement des coûts effectifs par habitant (Eff):
+Eff (coûts effectifs par habitant échelonnés dans (Total canton de Berne de tous les Effnéch pour
+la région du service social, à l'exception des frais l'année de base 2012) / (total canton de Berne de
+de placement et des coûts engendrés par des
+tous les Effnéch pour l'année considérée) *
+mesures ambulatoires préventives pour le service Effnéch
+social)
+Effnéch (coûts effectifs par habitant non
+échelonnés dans la région du service social
+considéré, à l'exception des frais de placement et
+des coûts engendrés par des mesures
+ambulatoires préventives pour le service social)
 
-Estimation des coûts par habitant dans la région du service social a
+((Coûts nets pour les services sociaux considérés
+selon le décompte de l'aide sociale) – (frais de
+placement supérieurs à la moyenne pour le
+service social considéré selon le décompte de
+l'aide matérielle par catégorie)) / (nombre
+d'habitants dans la région du service social
+considéré)
 
-Péta
+Frais de placement supérieurs à la moyenne pour (Coûts par dossier des services sociaux
+le service social considéré, selon le décompte de considérés, y compris frais de placement et coûts
+l'aide matérielle par catégorie
+engendrés par des mesures ambulatoires
+préventives dont le montant dépasse le plafond
+fixé pour les services sociaux) – (plafond fixé pour
+les services sociaux)
+Plafond du service social
 
-Proportion des personnes étrangères dans la région du service social a
+Coûts nets moyens de tous les dossiers des
+services sociaux considérés sans les frais de
+placement et les coûts engendrés par des
+mesures ambulatoires préventives
 
-PPCa Proportion des bénéficiaires de prestations complémentaires (PC) dans la région du service
-social a
 Appendice
 24.10.2001 O
 ROB 01–77; en vigueur dès le 1. 1. 2002
@@ -1391,6 +1922,7 @@ vigueur dès le 1. 1. 2004
 ROB 04–82; en vigueur dès le 1. 1. 2005
 21.9.2005 O
 ROB 05–110; en vigueur dès le 1. 1. 2006
+
 Dispositions transitoires
 1. Les services sociaux examinent le droit aux prestations des personnes qui touchaient une aide
 matérielle avant le 1er janvier 2006 et redéfinissent les prestations dues sur la base des
@@ -1451,6 +1983,7 @@ En 2012, l'OAS verse aux communes disposant de leur propre service d'inspection 
 128 200 francs pour les frais de traitement par poste imputable.
 Entrée en vigueur
 1. La présente modification entre en vigueur le 1er janvier 2012, sous réserve du chiffre 2.
+
 2. Les articles 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a et 40 entrent en vigueur le 1er janvier 2013.
 3. La présente modification est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles [RSB 103.1] (publication extraordinaire).
@@ -1473,3 +2006,15 @@ l'enfant et de l'adulte et l'indemnisation des communes (OCInd); en vigueur dès
 ROB 13–35; en vigueur dès le 1. 1. 2013
 29.5.2013 O
 ROB 13–44; en vigueur dès le 1. 1. 2013
+23.10.2013 O
+ROB 13–91 (art. 54); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2014
+Disposition transitoire
+En dérogation à l'article 31i, le fournisseur de prestations verse une compensation au canton si la
+prestation de formation et de perfectionnement qu'il a assurée est inférieure de plus de 25 pour cent à la
+prestation de formation et de perfectionnement selon l'article 31f, alinéa 1 en 2014.
+23.10.2013 O
+ROB 13–92; en vigueur dès le 1. 1. 2014
+4.12.2013 O
+ROB 14–10; en vigueur dès le 1. 1. 2014
+6.3.2014 O
+ROB 14–34; en vigueur dès le 1. 1. 2014
