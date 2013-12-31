@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.211"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen der Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83996/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17008"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung betreffend die Aufsicht über die Stiftungen der Gemeinden
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 22 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch
-vom 14. September 1978,2
+vom 14. September 1978, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -62,12 +62,11 @@ II. Aufgaben der Aufsichtsbehörde
 
 Aufgaben im Einzelnen
 
+1
 Der Aufsichtsbehörde obliegen alle Aufgaben, die ihr durch Bundesrecht zugewiesen werden. Sie ist für alle Massnahmen und Entscheide zuständig, die nicht
 ausdrücklich einer anderen Instanz vorbehalten werden.
 
-1
-
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -88,25 +87,25 @@ e) die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle
 
 Ausübung der Aufsicht
 
+1
 Die Aufsichtsbehörde respektiert die Autonomie der Stiftungen und die Eigenverantwortung deren Organe. Sie trifft die erforderlichen Anordnungen, wenn die
 Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
 2
 Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen
 Weisungen und Richtlinien erlassen.
-1
 
 §6
 
 Änderung und Umwandlung der Stiftung
 
-Die Aufsichtsbehörde beantragt auf Gesuch hin oder von Amtes wegen die Abänderung der Organisation oder des Zwecks einer Stiftung im Sinne von Art. 85
-ff. ZGB sowie die Feststellung der Unerreichbarkeit des Zwecks bzw. die Aufhebung der Stiftung (Art. 88 Abs. 1 ZGB) bei der ZBSA.
+Die Aufsichtsbehörde beantragt auf Gesuch hin oder von Amtes wegen die Abänderung der Organisation oder des Zwecks einer Stiftung im Sinne von Art. 85 ff.
+ZGB sowie die Feststellung der Unerreichbarkeit des Zwecks bzw. die Aufhebung
+der Stiftung (Art. 88 Abs. 1 ZGB) bei der ZBSA.
 III. Pflichten der Stiftung
 §7
 
 Berichterstattung und Rechnungsablage
 
-1
 Jede Stiftung hat der Aufsichtsbehörde unaufgefordert alljährlich spätestens
 sechs Monate nach Abschluss des Rechnungsjahres folgende rechtskonform und
 original unterzeichneten Dokumente zur Prüfung und Kenntnisnahme einzureichen:
@@ -117,6 +116,7 @@ d) das Genehmigungsprotokoll des Stiftungsrates.
 2
 Die Aufsichtsbehörde kann bei Bedarf weitere Unterlagen und Auskünfte verlangen, insbesondere in alle Dokumente, wie Bücher, Belege, Protokolle und
 Korrespondenzen Einsicht nehmen.
+1
 
 §8
 
@@ -128,51 +128,55 @@ Statuten und Reglemente sowie die Wahl von Mitgliedern der Organe.
 
 211.211
 IV. Rechtspflege und Gebühren
-§9
+§93
 
 Rechtspflege
 
-Verfügungen der Aufsichtsbehörde sind nach den Bestimmungen der Verordnung
-über die Verwaltungsrechtspflege3 mit Beschwerde anfechtbar.
-§ 10 4
+Verfügungen der Aufsichtsbehörde sind nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 4 mit Beschwerde anfechtbar.
+§ 10 5
 
 Gebühren
 
-1
 Die Aufsichtsbehörde bezieht für die Prüfung der jährlichen Stiftungsrechnungen und für ihre sonstigen durch die Stiftung veranlassten Verrichtungen Gebühren und Entschädigungen für Barauslagen nach Massgabe der Gebührenordnung
 für die Verwaltung und die Rechtspflege im Kanton Schwyz vom
-20. Januar 1975.5
+20. Januar 1975. 6
 2
 Dabei sind der Aufwand der geleisteten Arbeit und die Höhe des Stiftungsvermögens zu berücksichtigen.
 3
 Gemeinnützige und im öffentlichen Interesse stehende Stiftungen können von
 den Kosten befreit werden.
+1
 
 VI. Schlussbestimmung
 § 11
 
 Inkrafttreten und Publikation
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.6
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft. 7
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
 
-GS 21-57 mit Änderung vom 7. Dezember 2010 (Umsetzung JV, GS 22-129b).
+GS 21-57 mit Änderung vom 7. Dezember 2010 (Umsetzung JV, GS 22-129b) und vom 17.
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 210.100.
 3
-SRSZ 234.110.
-4
-Abs. 3 neu eingefügt am 7. Dezember 2010.
-5
-SRSZ 173.111.
-6
-Abl 2006 228. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2719) in
-Kraft getreten.
-2
 
-SRSZ 1.2.2011
+Fassung vom 17. Dezember 2013.
+SRSZ 234.110.
+5
+Abs. 3 neu eingefügt am 7. Dezember 2010.
+6
+SRSZ 173.111.
+7
+Abl 2006 228; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) und
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+4
+
+SRSZ 1.1.2015
 
 3
