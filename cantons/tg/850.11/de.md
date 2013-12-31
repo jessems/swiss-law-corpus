@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/91562/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/91566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 öffentliche Sozialhilfe (Sozialhilfeverordnung)
-vom 15. Oktober 1985 (Stand 1. Januar 2013)
+vom 15. Oktober 1985 (Stand 1. Januar 2014)
 
 1. Massnahmen
 1.1. Allgemeine Hilfeleistungen
@@ -71,8 +71,8 @@ aus Integrationszulagen und/oder aus Einkommens-Freibeträgen zusammen.
 § 2b *
 Materielle Grundsicherung
 1 Die Höhe der materiellen Grundsicherung (Grundbedarf für den Lebensunterhalt,
-Wohnungskosten und Kosten für die medizinische Grundversorgung) bemisst sich
-in der Regel nach den SKOS-Richtlinien.
+Wohnungskosten und Kosten für die medizinische Grundversorgung) bemisst sich in
+der Regel nach den SKOS-Richtlinien.
 2 Abweichungen sind zu begründen.
 3 Der Anspruch auf Unterstützung entfällt, wenn die eigenen Mittel zur Deckung der
 materiellen Grundsicherung ausreichen. Eigenes Vermögen wird voll angerechnet.
@@ -146,7 +146,7 @@ Als qualifizierte Kürzungsgründe gelten namentlich ein unrechtmässiger Leistu
 
 Asylsuchende, Schutzbedürftige und Personen mit einem Entscheid gemäss Asylgesetzgebung
 1 Für die Unterstützung oder die Notfallhilfe von Asylsuchenden, Schutzbedürftigen
-mit und ohne Aufenthaltsbewilligung sowie von Personen mit einem Entscheid gestützt auf die Asylgesetzgebung erlässt das Departement Richtlinien.
+mit und ohne Aufenthaltsbewilligung sowie von Personen mit einem Entscheid gestützt auf die Asylgesetzgebung erlässt das Departement Weisungen. *
 § 2k *
 Junge Erwachsene
 1 Jungen Erwachsenen zwischen 18 und 30 Jahren ohne wirtschaftliche Selbständigkeit ist zuzumuten, in einer günstigen Unterkunft (Wohngemeinschaft, Zimmer) zu
@@ -155,6 +155,38 @@ wohnen.
 Lebensunterhaltes den auf sie anteilmässig anfallenden Grundbedarf. Ansonsten erhalten sie anteilmässig den Grundbedarf auf der Basis eines Zweipersonenhaushalts.
 3 Diese Regelung gilt nicht für junge Erwachsene, welche infolge unverschuldeten
 Verlusts ihrer Arbeitsstelle ihre wirtschaftliche Selbständigkeit verloren haben.
+§ 2l *
+
+Touristen, Personen mit Kurzaufenthaltsbewilligung, ausländische
+Arbeitssuchende
+1 Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind folgende Personen von der ordentlichen Sozialhilfe ausgeschlossen:
+1.
+Touristen mit Wohnsitz oder Aufenthalt im Ausland;
+2.
+Personen mit Kurzaufenthaltsbewilligung;
+3.
+Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I zum Abkommen
+vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einer-seits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA) 1) und Artikel 2 Absatz 1 Anhang K
+Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) 2).
+2 Die Fürsorgebehörde leistet Nothilfe im Sinne von Artikel 12 BV 3). Sofern die
+Rückreise aus medizinischer Sicht möglich ist, beschränkt sich die Nothilfe auf die
+Unterstützung bei der Rückkehr in den Wohnsitz- beziehungsweise Aufenthaltsstaat
+oder den Heimatstaat.
+3 Sie meldet Unterstützungsfälle nach Absatz 1 Ziffern 2 und 3 der zuständigen Ausländerbehörde.
+1)
+2)
+3)
+
+4
+
+SR 0.142.112.681
+SR 0.632.31
+SR 101
+
+RRV Sozialhilfe (SHV)
+
+850.11
+
 § 3
 Arten der Unterstützung
 1 Der Hilfsbedürftige kann mit Bargeld, Gutscheinen, Naturalien oder durch Bezahlung von Rechnungen unterstützt werden.
@@ -162,51 +194,26 @@ Arten der Unterstützung
 3 Bei Dritten beantragte Leistungen können bevorschusst werden. Rückwirkend ausgerichtete Leistungen Dritter sind im Umfang der Bevorschussung umgehend zurückzuerstatten. Die Gemeinde kann die direkte Auszahlung dieser Leistungen verlangen. *
 § 4
 Kostengutsprache
-1 Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt oder Zahnarzt, benötigt er Medikamente oder ist ein Eintritt in ein Spital, eine Klinik oder ein Heim
-erforderlich, so kann die Unterstützung durch eine Kostengutsprache geleistet werden.
+1 Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt oder Zahnarzt, benötigt er Medikamente oder ist ein Eintritt in ein Spital, eine Klinik oder ein Heim erforderlich, so kann die Unterstützung durch eine Kostengutsprache geleistet werden.
 § 5
 Subsidiäre Kostengutsprache
 1 Für Personen in unsicheren oder schlechten finanziellen Verhältnissen kann die
 Fürsorgebehörde eine subsidiäre Kostengutsprache erteilen.
 2 Bezahlt der Schuldner die Rechnung nicht innert 30 Tagen, so hat dies der Gläubiger der Fürsorgebehörde umgehend zu melden.
-
-4
-
-RRV Sozialhilfe (SHV)
-
-850.11
-
-Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat.
+3 Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat.
 Ist die Meldung über die Säumigkeit des Schuldners verspätet eingegangen, so be zahlt die Fürsorgebehörde lediglich die seither entstandenen Kosten.
-3
-
 § 6
 Auflagen, Weisungen
 1 Die Unterstützung kann mit Auflagen und Weisungen verbunden werden.
 § 6a *
 Kürzung von Leistungen
-1 Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der
-Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz 1)
-eingestellt worden ist. Der Entscheid der kantonalen Arbeitslosenkasse über die Einstellung gilt als Verwarnung gemäss § 25 Absatz 3 des Sozialhilfegesetzes2).
-§ 6b *
-Beschäftigungsprogramme
-1 Erhalten Teilnehmer von Beschäftigungsprogrammen als Gegenleistung wirtschaftliche Sozialhilfe gemäss ihrem Unterstützungsbedarf, sind sowohl die Programmkosten wie auch die Unterstützungsleistungen im Sinne des Bundesgesetzes
-über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG) weiterverrechenbar.
-Auf Beiträgen, die als Gegenleistung ausgerichtet werden, dürfen keine Sozialversicherungsbeiträge abgerechnet werden.
-2 Erhalten Teilnehmer von Beschäftigungsprogrammen einen Lohn, wofür Sozialversicherungsbeiträge entrichtet werden, muss dieser der effektiven Arbeitsleistung
-entsprechen. Der Lohn ist als Erwerbseinkommen dem Klientenkonto gut zu schreiben. *
-§ 6c *
-Personen, die der Asylgesetzgebung unterstehen
-1 Personen, die der Asylgesetzgebung 3) unterstehen, haben Anspruch auf die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen, die für ein men schenwürdiges Leben unabdingbar sind.
-2 Das Departement bezeichnet Art und Höhe dieser Leistungen.
+1 Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz 1) eingestellt worden ist. Der Entscheid der kantonalen Arbeitslosenkasse über die Einstellung gilt als Verwarnung gemäss § 25 Absatz 3 des Sozialhilfegesetzes2).
 
 1)
 2)
-3)
 
 SR 837.0
 850.1
-SR 142.31 ff.
 
 5
 
@@ -214,9 +221,18 @@ SR 142.31 ff.
 
 RRV Sozialhilfe (SHV)
 
+§ 6b *
+Beschäftigungsprogramme
+1 Erhalten Teilnehmer von Beschäftigungsprogrammen als Gegenleistung wirtschaftliche Sozialhilfe gemäss ihrem Unterstützungsbedarf, sind sowohl die Programmkosten wie auch die Unterstützungsleistungen im Sinne des Bundesgesetzes über die
+Zuständigkeit für die Unterstützung Bedürftiger (ZUG) weiterverrechenbar. Auf Beiträgen, die als Gegenleistung ausgerichtet werden, dürfen keine Sozialversicherungsbeiträge abgerechnet werden.
+2 Erhalten Teilnehmer von Beschäftigungsprogrammen einen Lohn, wofür Sozialversicherungsbeiträge entrichtet werden, muss dieser der effektiven Arbeitsleistung entsprechen. Der Lohn ist als Erwerbseinkommen dem Klientenkonto gut zu schreiben. *
+§ 6c *
+Personen, die der Asylgesetzgebung unterstehen
+1 Personen, die der Asylgesetzgebung 3) unterstehen, haben Anspruch auf die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen, die für ein men schenwürdiges Leben unabdingbar sind.
+2 Das Departement bezeichnet Art und Höhe dieser Leistungen.
 § 6d *
 Zuständigkeiten
-1 Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung 1) unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er kann die Führung dieser
+1 Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung 4) unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er kann die Führung dieser
 Unterkünfte Dritten übertragen.
 2 Die Betreuten können in der Folge den Gemeinden zugewiesen werden. Damit geht
 die Pflicht zur Betreuung an die Gemeinden über.
@@ -236,6 +252,16 @@ die Pflicht zur Betreuung an die Gemeinden über.
 
 …
 
+3)
+4)
+
+6
+
+SR 142.31 ff.
+SR 142.31 ff.
+
+RRV Sozialhilfe (SHV)
+
 § 10 *
 
 …
@@ -252,6 +278,8 @@ die Pflicht zur Betreuung an die Gemeinden über.
 
 …
 
+850.11
+
 1.2.2. Inkassohilfe und Bevorschussung
 § 14 *
 
@@ -265,14 +293,6 @@ die Pflicht zur Betreuung an die Gemeinden über.
 
 …
 
-1)
-
-6
-
-SR 142.31 ff.
-
-RRV Sozialhilfe (SHV)
-
 § 17 *
 
 …
@@ -285,8 +305,6 @@ RRV Sozialhilfe (SHV)
 
 …
 
-850.11
-
 2. Finanzierung
 2.1. Rückerstattungen von Kantonen, Bund oder ausländischen
 Staaten
@@ -294,6 +312,13 @@ Staaten
 Unterstützungsanzeige nach Bundesrecht
 1 Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist
 die Anzeige innert 30 Tagen dem kantonalen Fürsorgeamt einzureichen.
+
+7
+
+850.11
+
+RRV Sozialhilfe (SHV)
+
 § 21 *
 Rechtspflege nach Bundesrecht
 1 Gesuche betreffend Einsprache, Abweisung, Beschwerde oder Richtigstellung gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger 1)
@@ -315,18 +340,8 @@ Fristansetzung zur Verbesserung zurückweisen.
 
 …
 
-1)
-
-SR 851.1
-
-7
-
-850.11
-
-RRV Sozialhilfe (SHV)
-
 § 24a * Lastenausgleich, Verfahren
-1 Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes 1) bestimmt das
+1 Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes 2) bestimmt das
 kantonale Fürsorgeamt den Zeitpunkt für die Meldung der jährlichen, anrechenbaren
 Ausgaben für anerkannte Flüchtlinge während fünf Jahren nach Erlangung der Niederlassungsbewilligung.
 2 Die Auszahlung erfolgt nach Meldung der notwendigen Angaben durch die jeweilige Gemeinde und nachdem diese auf ihre Richtigkeit überprüft worden sind. Für
@@ -336,9 +351,32 @@ Ausgleich.
 
 …
 
+§ 25a * Richtigstellung
+1 Die Fürsorgebehörde einer beteiligten Gemeinde kann gegenüber einer anderen
+Gemeinde eine Richtigstellung verlangen, wenn eine Unterstützung offensichtlich
+unrichtig geregelt oder beurteilt worden ist.
+2 Der Anspruch auf Richtigstellung besteht nur für Unterstützungen, die in den letzten fünf Jahren vor dem Begehren ausgerichtet worden sind.
+
+1)
+2)
+
+8
+
+SR 851.1
+850.1
+
+RRV Sozialhilfe (SHV)
+
 § 26 *
 
+850.11
+
 …
+
+§ 26a * Rechtspflege
+1 Anerkennt eine Fürsorgebehörde den Anspruch auf Rückerstattung oder die Abrechnung nicht, muss sie innert 20 Tagen bei der fordernden Behörde Einsprache erheben.
+2 Anerkennt die fordernde Fürsorgebehörde die Einsprache nicht, so muss sie diese
+unter Angaben von Gründen abweisen.
 
 2.3. Verwandtenunterstützung, Rückerstattungen Einzelner
 § 27
@@ -359,15 +397,11 @@ Anerkennung der Forderung des zur Rückerstattung Verpflichteten;
 Schuldbetreibung, Klage oder Einrede vor Gericht sowie Eingabe im Konkurs
 und Ladung zu einem amtlichen Sühneversuch.
 
-1)
-
-8
-
-850.1
-
-RRV Sozialhilfe (SHV)
+9
 
 850.11
+
+RRV Sozialhilfe (SHV)
 
 2.4. Beiträge des Kantons
 § 28a * Stationäre Aufenthalte
@@ -419,14 +453,14 @@ Zuwendungen.
 1)
 2)
 
+10
+
 850.1
 850.6
 
-9
+RRV Sozialhilfe (SHV)
 
 850.11
-
-RRV Sozialhilfe (SHV)
 
 § 28d * Höhe der Beiträge
 1 Unterhalts- und Unterstützungsbeiträge sind durch gerichtliche oder Kindes- und
@@ -453,11 +487,11 @@ quartalsweise Rechnung zu stellen. Die Rechnung muss innert 60 Tagen nach Quarta
 der Beitragsvoraussetzungen unaufgefordert laufend mitzuteilen.
 3 Das Kantonale Fürsorgeamt hat die Beitragszusicherungen jährlich mindestens einmal zu überprüfen.
 
-10
-
-RRV Sozialhilfe (SHV)
+11
 
 850.11
+
+RRV Sozialhilfe (SHV)
 
 § 28h * Nicht versicherte Ausländer
 1 Bei nicht versicherten Ausländern ohne festen Wohnsitz in der Schweiz werden
@@ -486,8 +520,9 @@ gewährleistet ist;
 5.
 die Organisation des Betriebes sowie Betreuung und Unterbringung der Hilfsbedürftigen dem vorgesehenen Zweck der Einrichtung entsprechen und insbesondere die notwendigen Anlagen und Einrichtungen vorhanden sind;
 6.
-die Trägerschaft angemessene Eigenleistungen erbracht sowie alle zumutbaren Finanzquellen ausgeschöpft hat, die Finanzierungsmittel aber dennoch
-nicht ausreichen;
+die Trägerschaft angemessene Eigenleistungen erbracht sowie alle zumutbaren
+Finanzquellen ausgeschöpft hat, die Finanzierungsmittel aber dennoch nicht
+ausreichen;
 7.
 mit der Beitragsgewährung die finanzielle Grundlage der Einrichtung langfristig gesichert erscheint.
 § 29a * Einrichtungen mit Leistungsvertrag
@@ -499,17 +534,18 @@ Die Einrichtung verfügt über eine Betriebsbewilligung des Kantons;
 1)
 2)
 
+12
+
 850.1
 SR 851.1
 
-11
+RRV Sozialhilfe (SHV)
 
-850.11
 2.
 3.
 4.
 
-RRV Sozialhilfe (SHV)
+850.11
 
 Angebot und Konzept der Einrichtung entsprechen einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und stimmen mit seiner Angebotsplanung überein;
 die Einrichtung erfüllt die Voraussetzungen der Gemeinnützigkeit und bietet
@@ -525,35 +561,34 @@ Leistungsvertrag und Leistungsabgeltung
 1 Das Departement regelt die Form der Leistungsabgeltung für die Dauer der Planperiode in Leistungsverträgen.
 2 Das Departement legt jährlich die Höhe der Leistungsabgeltung gegenüber den einzelnen Einrichtungen fest.
 3 Das Fürsorgeamt überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits vor Ort.
-§ 29d * Leistungsangebote: Tagesstruktur und Wohnen
-1 Der Kanton gilt den Einrichtungen ausschliesslich die beiden Angebote «Wohnen»
-und «Tagesstruktur» nach leistungsorientierten Kriterien ab.
-2 «Wohnen» beinhaltet den vertraglichen Aufenthalt einer Person in einer Einrich tung von maximal 365/366 Kalendertagen, beginnend mit dem Abendessen und endend nach dem Frühstück.
-3 «Tagesstruktur» beinhaltet die physische Präsenz einer Person am Ort während maximal 365/366 Aufenthaltstagen beginnend nach dem Frühstück und endend vor
-dem Abendessen.
+§ 29d * Leistungsangebote: Wohnen, Beschäftigung und Werkstätte *
+1 Der Kanton gilt den Einrichtungen ausschliesslich die Angebote «Wohnen», «Beschäftigung» und «Werkstätte» nach leistungsorientierten Kriterien ab. *
+2 Das Departement erlässt Weisungen betreffend Inhalt und Definition der erwähnten
+Leistungsangebote. *
+3 … *
 § 29e *
 Bemessung der Leistungsabgeltung
 1 Die finanzielle Abgeltung des Kantons basiert auf einem objekt- und einem subjektorientierten Teil.
+2 Der objektorientierte Teil umfasst im Wesentlichen die anrechenbaren Sach- und
+Anlagekosten unter Einbezug der anrechenbaren Erlöse. *
 
-12
-
-RRV Sozialhilfe (SHV)
+13
 
 850.11
 
-Der objektorientierte Teil umfasst im Wesentlichen die anrechenbaren Sach- und
-Anlagekosten abzüglich der anrechenbaren Erlöse.
-3 Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der Betreuungsleistungen an Hand der Einstufung des in Punkten berechneten individuellen
+RRV Sozialhilfe (SHV)
+
+Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der Betreuungsleistungen an Hand der Einstufung des in Punkten berechneten individuellen
 Betreuungsbedarfs (IBB).
-2
+3
 
 § 29f *
 Berechnung der Leistungsabgeltung
 1 Von den budgetierten Mitteln des Kantons werden vorab die gesamten vom Kanton
 ermittelten anrechenbaren Sach- und Anlagekosten aller Einrichtungen mit Leistungsvertrag in Abzug gebracht.
 2 Die verbleibenden Mittel stehen für die Abgeltung der Betreuungsleistungen zur
-Verfügung. Diese werden durch die IBB-Gesamtpunktezahl aller Einrichtungen geteilt, daraus resultiert ein Frankenbetrag pro IBB-Punkt.
-3 Das Departement erlässt Ausführungsbestimmungen zum Verfahren der IBB-Einstufung und die finanzielle Abgeltung der Einrichtungen mit Leistungsvertrag.
+Verfügung. Diese werden durch die IBB-Gesamtpunktezahl aller Einrichtungen geteilt, daraus resultiert ein Frankenbetrag pro IBB-Punkt beziehungsweise Stufe. *
+3 Das Departement erlässt Weisungen zum Verfahren der IBB-Einstufung und die finanzielle Abgeltung der Einrichtungen mit Leistungsvertrag. *
 § 29g * Leistungsbeteiligung Betreute
 1 Betreute, die das Angebot einer Einrichtung in Anspruch nehmen, haben sich an
 den Kosten im Rahmen ihrer finanziellen Möglichkeiten bis hin zur Abgeltung der
@@ -562,32 +597,35 @@ Vollkosten zu beteiligen.
 Rente, Ergänzungsleistungen und Hilflosenentschädigung.
 3 Personen ohne Anspruch auf maximale Ergänzungsleistungen beteiligen sich im
 gleichen Umfang an den Kosten wie Personen mit maximalen Ergänzungsleistungen.
-4 An den Kosten für «Tagesstruktur» haben sich die Betreuten nicht zu beteiligen.
-§ 29h * Schwankungsfonds
-1 Ergibt sich für eine Einrichtung auf Grund der Abgeltung ein Gewinn, ist dieser zu
-100 % einem zweckgebundenen Schwankungsfonds zuzuweisen, der als zweckgebundenes Eigenkapital in der Bilanz der Einrichtung einzustellen ist. Er dient zum
-Ausgleich allfälliger Verluste.
-2 Im Wohnbereich ist der Schwankungsfonds gegen oben auf 10 % und im Tagesstrukturbereich auf minimal 20 % beziehungsweise maximal 30 % des anfallenden
-Nettoaufwandes gemäss IVSE1) beschränkt.
-3 Ist der Plafond erreicht, behält der Kanton 50 % der anrechenbaren Gewinne zurück. Ist der Schwankungsfonds ausgeschöpft, sind Verluste mit Spenden und frei
-erarbeiteten Mitteln zu decken.
-1)
+4 An den Kosten für «Beschäftigung» haben sich die externen Betreuten im Rahmen
+ihres EL-Anspruchs für die Tagesbetreuung zu beteiligen, wenn sie Hilfe benötigen
+(z. B. Einnahme des Mittagessens und weitere intensive Betreuung). *
+§ 29h * Über- und Unterdeckung *
+1 Ergibt sich für eine Einrichtung im objektorientierten Anteil eine Überdeckung,
+wird diese mit dem Anspruch auf die subjektorientierte Abgeltung verrechnet. Ergibt
+sich eine Unterdeckung, gleicht der Kanton diese aus. *
+2 Ergibt sich auf Grund der subjektorientierten Abgeltung eine Überdeckung, ist diese zu 100 % zweckgebunden zu verbuchen. Sie dient zum Ausgleich allfälliger Unterschiede im subjektorientierten Bereich. Ergibt sich eine Unterdeckung, ist diese
+mit Spenden oder anderen Mitteln zu decken. *
+3 Im Wohn-, Beschäftigungs- und Werkstättenbereich sind die zweckgebundenen
+Verbuchungen gegen oben auf 20 % des anfallenden subjektorientierten Nettoaufwandes beschränkt. *
 
-850.6
+14
 
-13
+RRV Sozialhilfe (SHV)
 
 850.11
 
-RRV Sozialhilfe (SHV)
+Ist der Plafond erreicht, behält der Kanton 100 % der anrechenbaren Überschüsse
+zurück. *
+4
 
 § 29i *
 Investitionsbeiträge an Einrichtungen mit Leistungsvertrag
 1 Der Kanton beteiligt sich an den anrechenbaren Baukosten einer Einrichtung im
 Umfang von 55 %.
 2 Der Kanton beteiligt sich an den anrechenbaren Betriebseinrichtungen einer Einrichtung im Umfang von 33⅓ %.
-3 Der Regierungsrat erlässt Richtlinien bezüglich Vorgaben für Bauten (Richtraumprogramm) sowie für die Ausrichtung von Investitionsbeiträgen an Einrichtungen
-für Menschen mit Behinderung.
+3 Der Regierungsrat erlässt Weisungen bezüglich Vorgaben für Bauten (Richtraumprogramm) sowie für die Ausrichtung von Investitionsbeiträgen an Einrichtungen
+für Menschen mit Behinderung. *
 § 29k * Betreuung und Finanzierung im Einzelfall
 1 Eine Betreuung ausserhalb einer Einrichtung mit Leistungsvertrag, die einer Person
 mit Behinderung auf Grund ihrer besonderen Situation besser gerecht wird und nicht
@@ -603,24 +641,26 @@ Leistungsüberprüfung in qualitativer und quantitativer Hinsicht dienen.
 2 Den Controlling- und Aufsichtsorganen des Kantons ist vor Ort zwecks Revision
 der finanziellen Beiträge beziehungsweise zwecks Aufsicht Zugang zu den Unterlagen und Einsicht in die Akten zu gewähren. Die gewünschten Auskünfte sind zu erteilen.
 3 Werden Anordnungen nicht befolgt oder die Mitwirkung verweigert, kann die Auszahlung von finanziellen Beiträgen ganz oder teilweise verweigert werden.
-§ 29m * Rechnungswesen
-1 Das Departement bestimmt die Vorgaben für die Rechnungslegung und erlässt
-Richtlinien.
+§ 29m * Erfolgsbeitrag *
+1 Erzielt eine Werkstatt eine Ertragssteigerung, so dass der objektorientierte Teil des
+Betriebsbeitrags des Kantons im Vergleich zum Vorjahr geringer ausfällt, kann sie
+50 % vom eingesparten Betriebsbeitrag als freie Reserven zurücklegen. Die Verwendung der freien Reserven ist mit dem Sozialamt abzusprechen. *
+
+15
+
+850.11
+
+RRV Sozialhilfe (SHV)
+
+§ 29n * Rechnungswesen
+1 Das Departement erlässt Weisungen mit Vorgaben für die Rechnungslegung und
+Kostenrechnung.
 § 30
 Bedingungen, Auflagen
 1 Der Bezug eines Kantonsbeitrages verpflichtet zur Aufnahme von hilfsbedürftigen
 Kantonseinwohnern nach Massgabe der Kostenbeteiligung des Kantons und der verfügbaren Plätze der Einrichtung.
-
-14
-
-RRV Sozialhilfe (SHV)
-
-850.11
-
-Die Zusicherung von Kantonsbeiträgen kann an weitere Bedingungen geknüpft und
+2 Die Zusicherung von Kantonsbeiträgen kann an weitere Bedingungen geknüpft und
 mit Auflagen versehen werden.
-2
-
 § 31 *
 
 …
@@ -642,28 +682,30 @@ im Kanton kein bedarfsgerechter Platz zur Verfügung steht und
 individuelle Leistungsansprüche, namentlich von Versicherungen, vollumfänglich ausgeschöpft sind.
 § 34 *
 
-Betreuungs- und Pflegeangebote zur Bewilligung der Politischen Gemeinde
+Betreuungs- und Pflegeangebote zur Bewilligung der Politischen
+Gemeinde
 1 Die für die Betreuung und Pflege hauptverantwortliche Person muss einen anerkannten Abschluss im Erziehungs-, Gesundheits- oder Sozialbereich auf Sekundarstufe II und in diesen Bereichen eine mindestens zweijährige Berufserfahrung nachweisen.
-2 Das Departement umschreibt in den Richtlinien die konkret in Frage kommenden
-Ausbildungen.
+1)
+
+16
+
+850.6
+
+RRV Sozialhilfe (SHV)
+
+850.11
+
+Das Departement umschreibt in den Weisungen die konkret in Frage kommenden
+Ausbildungen. *
+2
+
 § 35
 Zuständigkeit, Verfahren
 1 Gesuche um Ausrichtung von Kantonsbeiträgen sind beim Departement für Finanzen und Soziales einzureichen.
 2 Dieses regelt das Verfahren.
-
-1)
-
-850.6
-
-15
-
-850.11
-
-RRV Sozialhilfe (SHV)
-
 § 35a * Schlichtungsstelle
-1 Das Departement bezeichnet eine Schlichtungsstelle, welche bei Auseinandersetzungen zwischen Einrichtungen und betreuten erwachsenen Menschen mit Behinderung oder den für sie zuständigen Behörden sowie Angehörigen zum Einsatz
-kommt, und regelt das Verfahren.
+1 Das Departement bezeichnet eine Schlichtungsstelle, welche bei Auseinandersetzungen zwischen Einrichtungen und betreuten erwachsenen Menschen mit Behinderung oder den für sie zuständigen Behörden sowie Angehörigen zum Einsatz kommt,
+und regelt das Verfahren.
 § 35b * Datenschutz
 1 Das Fürsorgeamt kann zur Erfüllung seiner gesetzlichen Aufgaben die notwendigen Personendaten einfordern, bearbeiten und dafür geeignete Informatiksysteme
 betreiben.
@@ -671,26 +713,28 @@ betreiben.
 3. Verfahrensbestimmungen
 § 36
 Aktenführung, Rechnungsführung
-1 Das kantonale Fürsorgeamt erlässt für die Akten- und Rechnungsführung der Gemeinden die erforderlichen Weisungen.
+1 Das kantonale Fürsorgeamt erlässt für die Akten- und Rechnungsführung der
+Gemeinden die erforderlichen Weisungen.
 § 37
 Meldepflicht
 1 Bezieht der Hilfsbedürftige Unterstützungen, so hat er der Fürsorgebehörde Veränderungen seiner finanziellen Verhältnisse unverzüglich zu melden.
 § 37a * Verwarnung
 1 Die Verwarnung gemäss § 25 Absatz 3 des Gesetzes 1) muss in der Regel schriftlich
 erfolgen.
-§ 37b * Amtshilfe
-1 Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des Kantons
-zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist.
 
 1)
 
-16
-
 850.1
+
+17
+
+850.11
 
 RRV Sozialhilfe (SHV)
 
-850.11
+§ 37b * Amtshilfe
+1 Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des Kantons
+zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist.
 
 4. Übergangs- und Schlussbestimmungen
 § 38
@@ -718,37 +762,35 @@ Inkrafttreten
 1 Für Personen, denen bei Inkrafttreten der neuen Verordnung bereits Unterstützung
 gewährt wird, richtet sich der Anspruch bis zum 31. März 2006 nach bisherigem
 Recht.
-
 1)
 2)
+
+18
 
 Jetzt Departement für Finanzen und Soziales.
 Aufhebung bisherigen Rechtes, ABl. 1986, Seite 10.
 
-17
+RRV Sozialhilfe (SHV)
 
 850.11
 
-RRV Sozialhilfe (SHV)
-
 § 43b * Intertemporale Regelung
-1 Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten für die Zeit ab In krafttreten der IVSE bis zum Beitritt des Kantons Thurgau dieselben Rechte und
-Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung
-über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 3).
+1 Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten für die Zeit ab Inkrafttreten der IVSE bis zum Beitritt des Kantons Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung über
+Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinderund Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 3).
 § 43c *
-Regelung während der Übergangszeit 2012 und 2013
-1 Ergibt sich im Rechnungsjahr 2012 eine Differenz zwischen dem zuletzt abgerechneten Betriebsbeitrag und dem nach dem neuen Finanzierungssystem errechneten
-Beitrag, so wird diese im Jahr 2012 zu einem Viertel und im Jahr 2013 zur Hälfte
-angerechnet.
-§ 43d * Rückerstattung Heimatgemeinden
-1 Für Sozialhilfekosten, die bis zum 31. Dezember 2011 entstanden sind, kann die
-Wohngemeinde bis zum 30. Juni 2012 von der Heimatgemeinde Rückerstattung verlangen. Für später angezeigte Leistungen ist die Rückerstattungspflicht verwirkt.
+Regelung während der Jahre 2014 und 2015 *
+1 Ergibt sich in den Rechnungsjahren 2014 und 2015 eine Differenz zwischen dem
+zuletzt abgerechneten Betriebsbeitrag und dem nach dem neuen Finanzierungssystem errechneten Beitrag, so wird diese im Jahr 2014 zu einem Viertel und im Jahr
+2015 zur Hälfte angerechnet. *
+§ 43d * Geäufnete Rücklagen aus Betriebsbeitragszahlungen ab 2008 *
+1 Konnte eine Einrichtung aus Betriebsbeiträgen des Kantons ab 2008 Rücklagen
+verbuchen, so dürfen diese nur zweckgebunden für den Betrieb oder für Investitionen in Absprache mit dem Sozialamt verwendet werden. *
 
 3)
 
-18
-
 850.6
+
+19
 
 850.11
 
@@ -756,6 +798,7 @@ RRV Sozialhilfe (SHV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 3
 §2
 § 2 Abs. 3
@@ -768,7 +811,9 @@ Element
 § 2g
 § 2h
 § 2i
+§ 2i Abs. 1
 § 2k
+§ 2l
 § 3 Abs. 3
 § 6a
 § 6b
@@ -795,12 +840,12 @@ Titel 1.2.1.
 § 24
 § 24a
 § 25
-§ 26
-§ 27 Abs. 3
-§ 28a
-§ 28b
+§ 25a
+
+20
 
 Beschluss
+15.10.1985
 02.11.1999
 26.02.1991
 02.11.1999
@@ -813,7 +858,9 @@ Beschluss
 06.09.2005
 06.09.2005
 06.09.2005
+10.12.2013
 02.10.2012
+10.12.2013
 02.11.1999
 17.12.1996
 21.12.2010
@@ -840,12 +887,10 @@ Beschluss
 06.09.2011
 13.11.2007
 06.09.2011
-06.09.2011
-12.03.2002
-29.08.1995
-29.08.1995
+10.12.2013
 
 Inkrafttreten
+01.01.1986
 01.01.2000
 01.01.1991
 01.01.2000
@@ -858,7 +903,9 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2014
 01.11.2012
+01.01.2014
 01.01.2000
 01.01.1997
 01.01.2011
@@ -885,12 +932,10 @@ Inkrafttreten
 01.01.2012
 01.01.2008
 01.01.2012
-01.01.2012
-01.04.2002
-01.10.1995
-01.10.1995
+01.01.2014
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 eingefügt
@@ -903,6 +948,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -930,12 +977,10 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-geändert
-eingefügt
 eingefügt
 
 Amtsblatt
+keine Angabe
 ABl. 44/1999
 ABl. 9/1991
 ABl. 44/1999
@@ -948,7 +993,9 @@ ABl. 36/2005
 ABl. 36/2005
 ABl. 36/2005
 ABl. 36/2005
+ABl. 50/2013
 ABl. 40/2012
+ABl. 50/2013
 ABl. 44/1999
 ABl. 1/1997
 ABl. 52/2010
@@ -975,15 +1022,18 @@ ABl. 36/2011
 ABl. 36/2011
 ABl. 46/2007
 ABl. 36/2011
-ABl. 36/2011
-ABl. 11/2002
-ABl. 35/1995
-ABl. 35/1995
-
-19
+ABl. 50/2013
 
 850.11
+
+RRV Sozialhilfe (SHV)
+
 Element
+§ 26
+§ 26a
+§ 27 Abs. 3
+§ 28a
+§ 28b
 § 28b
 § 28c
 § 28d
@@ -1000,32 +1050,37 @@ Element
 § 29c
 § 29c
 § 29d
+§ 29d
+§ 29d Abs. 1
+§ 29d Abs. 2
+§ 29d Abs. 3
 § 29e
+§ 29e Abs. 2
 § 29f
+§ 29f Abs. 2
+§ 29f Abs. 3
 § 29g
+§ 29g Abs. 4
 § 29h
+§ 29h
+§ 29h Abs. 1
+§ 29h Abs. 2
+§ 29h Abs. 3
+§ 29h Abs. 4
 § 29i
+§ 29i Abs. 3
 § 29k
 § 29l
 § 29m
-§ 31
-§ 33
-§ 34
-§ 35a
-§ 35b
-§ 37a
-§ 37b
-§ 41
-§ 43a
-§ 43b
-§ 43c
-§ 43d
-
-20
-
-RRV Sozialhilfe (SHV)
+§ 29m
+§ 29m Abs. 1
 
 Beschluss
+06.09.2011
+10.12.2013
+12.03.2002
+29.08.1995
+29.08.1995
 06.09.2011
 29.08.1995
 29.08.1995
@@ -1042,28 +1097,37 @@ Beschluss
 13.11.2007
 06.09.2011
 06.09.2011
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+06.09.2011
+10.12.2013
+06.09.2011
+10.12.2013
+10.12.2013
+06.09.2011
+10.12.2013
+06.09.2011
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+10.12.2013
+06.09.2011
+10.12.2013
 06.09.2011
 06.09.2011
 06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-29.08.1995
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-02.11.1999
-02.11.1999
-02.11.1999
-06.09.2005
-06.08.2007
-06.09.2011
-06.09.2011
+10.12.2013
+10.12.2013
 
 Inkrafttreten
+01.01.2012
+01.01.2014
+01.04.2002
+01.10.1995
+01.10.1995
 01.01.2012
 01.10.1995
 01.10.1995
@@ -1080,66 +1144,84 @@ Inkrafttreten
 01.01.2008
 01.01.2012
 01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.10.1995
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2006
-11.08.2007
-01.01.2012
-01.01.2012
+01.01.2014
+01.01.2014
 
 Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
-eingefügt
+Titel geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
 
 Amtsblatt
+ABl. 36/2011
+ABl. 50/2013
+ABl. 11/2002
+ABl. 35/1995
+ABl. 35/1995
 ABl. 36/2011
 ABl. 35/1995
 ABl. 35/1995
@@ -1156,17 +1238,124 @@ ABl. 36/2011
 ABl. 46/2007
 ABl. 36/2011
 ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2013
 ABl. 36/2011
 ABl. 36/2011
 ABl. 36/2011
-ABl. 36/2011
-ABl. 36/2011
-ABl. 36/2011
-ABl. 36/2011
-ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
+
+21
+
+850.11
+Element
+§ 29n
+§ 31
+§ 33
+§ 34
+§ 34 Abs. 2
+§ 35a
+§ 35b
+§ 37a
+§ 37b
+§ 41
+§ 43a
+§ 43b
+§ 43c
+§ 43c
+§ 43c Abs. 1
+§ 43d
+§ 43d
+§ 43d Abs. 1
+
+22
+
+RRV Sozialhilfe (SHV)
+
+Beschluss
+10.12.2013
+29.08.1995
+06.09.2011
+06.09.2011
+10.12.2013
+06.09.2011
+06.09.2011
+02.11.1999
+02.11.1999
+02.11.1999
+06.09.2005
+06.08.2007
+06.09.2011
+10.12.2013
+10.12.2013
+06.09.2011
+10.12.2013
+10.12.2013
+
+Inkrafttreten
+01.01.2014
+01.10.1995
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2006
+11.08.2007
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2014
+
+Änderung
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+
+Amtsblatt
+ABl. 50/2013
 ABl. 35/1995
 ABl. 36/2011
 ABl. 36/2011
+ABl. 50/2013
 ABl. 36/2011
 ABl. 36/2011
 ABl. 44/1999
@@ -1175,4 +1364,8 @@ ABl. 44/1999
 ABl. 36/2005
 ABl. 32/2007
 ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
 ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
