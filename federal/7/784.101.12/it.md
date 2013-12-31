@@ -4,8 +4,8 @@ sr: "784.101.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/483_483_483"
 title: "Ordinanza del DATEC del 15 dicembre 1997 sui collegamenti di telecomunicazione al di fuori dei centri abitati"
 lang: "it"
-version: "2009-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20090215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20090215-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ dei centri abitati
 
 784.101.12
 
-del 15 dicembre 1997 (Stato 15 febbraio 2009)
+del 15 dicembre 1997 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
-visto l’articolo 22 dell’ordinanza del 31 ottobre 20011 sui servizi
+visto l’articolo 18 capoverso 2 dell’ordinanza del 9 marzo 20071 sui servizi
 di telecomunicazione (OST),2
 ordina:
 Art. 13
@@ -54,8 +54,8 @@ RU 1998 483
 1
 RS 784.101.1
 2
-Nuovo testo giusta il n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 209).
+Nuovo testo giusta il n. I dell’O del DATEC del 28 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4077).
 3
 Nuovo testo giusta il n. I dell’O del DATEC del 23 gen. 2009, in vigore dal 15 feb. 2009
 (RU 2009 477).
