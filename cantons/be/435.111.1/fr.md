@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/114952/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/114978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -1419,7 +1419,7 @@ professionnelles ainsi que la Section francophone doivent être consultées.
 niveau intercantonal sont applicables.
 3. Formation continue
 Art. 74
-Critères formels
+Dispositions générales [Teneur du 18. 6. 2013]
 1 Les formations encouragées
 
 a
@@ -1429,7 +1429,7 @@ sont proposées par des institutions qui en garantissent la neutralité confessi
 
 b
 
-s’adressent principalement aux habitants et habitantes du canton de Berne;
+s'adressent principalement aux habitants et habitantes du canton de Berne;
 
 c
 
@@ -1444,15 +1444,18 @@ e
 durent au plus huit heures par jour.
 
 2 Le nombre mininum de participants et de participantes est fixé par la Section de la formation continue.
+3 Un éventuel excédent de revenus nets de l'institution ne doit pas dépasser cinq pour cent des frais
 
+totaux de la formation encouragée. Il doit être exclusivement affecté aux intérêts de la formation en
+question. L'organisation formatrice rend des comptes sur son utilisation. [Introduit le 18. 6. 2013]
 Art. 75
 ... [Abrogé le 15. 1. 2008]
 Art. 76
-Formations destinées à un public spécifique conformément à l’article 104, alinéa 1, lettres a , b et c OFOP
-1 Sont soutenus par une subvention correspondant au plus à 80 pour cent des frais totaux jusqu’à
+Formations destinées à un public spécifique conformément à l'article 104, alinéa 1, lettres a , b et c OFOP
+1 Sont soutenus par une subvention correspondant au plus à 80 pour cent des frais totaux jusqu'à
 
-concurrence d’un montant maximal de 250 francs par heure de cours de 60 minutes les publics
-spécifiques suivants:
+concurrence d'un montant maximal de 200 francs [Teneur du 18. 6. 2013] par heure de cours de 60
+minutes les publics spécifiques suivants:
 a
 
 personnes défavorisées en matière de formation telles que personnes accédant difficilement à la
@@ -1464,16 +1467,16 @@ personnes sans première qualification au cycle secondaire II et souhaitant en a
 
 c
 
-personnes en cours d’intégration;
+personnes en cours d'intégration;
 
 d
 
 personnes désavantagées économiquement.
 
-2 Sont soutenus par une subvention correspondant au plus à 60 pour cent des frais totaux jusqu’à
+2 Sont soutenus par une subvention correspondant au plus à 60 pour cent des frais totaux jusqu'à
 
-concurrence d’un montant maximal de 200 francs par heure de cours de 60 minutes les publics
-spécifiques suivants:
+concurrence d'un montant maximal de 190 francs [Teneur du 18. 6. 2013] par heure de cours de 60
+minutes les publics spécifiques suivants:
 a
 
 personnes diminuées par un handicap, une maladie ou une dépendance;
@@ -1494,17 +1497,15 @@ e
 
 personnes actives dans la formation continue.
 
-3 La Section de la formation continue de l’Office de l’enseignement secondaire du 2e degré et de la
+3 La Section de la formation continue de l'Office de l'enseignement secondaire du 2e degré et de la
 
-formation professionnelle peut autoriser l’offre d’un service de garde d’enfants pendant les cours. Le
+formation professionnelle peut autoriser l'offre d'un service de garde d'enfants pendant les cours. Le
 montant de la subvention par heure de cours peut être relevé de 40 francs par personne assurant ce
-service. La taxe de cours doit comprendre une contribution à ce service de garde d’enfants.
-5 L’excédent de revenus nets ne doit pas dépasser 5 pour cent des frais totaux de la formation
+service. La taxe de cours doit comprendre une contribution à ce service de garde d'enfants.
+4 ... [Abrogé le 18. 6. 2013]
 
-encouragée. Il doit être exclusivement affecté aux intérêts de la formation en question. L’organisation
-formatrice rend des comptes sur son utilisation.
 Art. 77
-Formations portant sur des thèmes spécifiques conformément à l’article 104, alinéa 1, lettre d OFOP
+Formations portant sur des thèmes spécifiques conformément à l'article 104, alinéa 1, lettre d OFOP
 1 Les activités concernant les domaines et les contenus suivants donnent droit à une subvention:
 
 a
@@ -1525,7 +1526,7 @@ d
 
 e
 
-échange interculturel et identité culturelle en vue de l’intégration de l’individu dans la société et
+échange interculturel et identité culturelle en vue de l'intégration de l'individu dans la société et
 dans le monde du travail,
 
 f
@@ -1546,32 +1547,36 @@ formation continue pour les activités bénévoles, et
 
 k
 
-compétences fondamentales (basic skills) prévues par les plans d’études en vigueur pour l’école
-obligatoire dans les domaines des mathématiques, de l’informatique et des langues, y compris
+compétences fondamentales (basic skills) prévues par les plans d'études en vigueur pour l'école
+obligatoire dans les domaines des mathématiques, de l'informatique et des langues, y compris
 les cours de dialecte pour les francophones.
 
 2 Sont versées une subvention correspondant au plus à 40 pour cent des frais ou des subventions
 
-forfaitaires par heure de cours de 60 minutes s’élevant aux montants suivants:
+forfaitaires par heure de cours de 60 minutes s'élevant aux montants suivants: [Alinéa 2 selon teneur du 18.
+6. 2013]
+
 a
 
-avec 1 animateur ou animatrice de cours et au moins CHF 70.—
-8 participant-e-s
-avec 2 animateurs ou animatrices de cours et au
-CHF 122.50
-moins 16 participant-e-s
-avec 3 animateurs ou animatrices de cours et au
-CHF 175.—
-moins 24 participant-e-s
+avec un animateur ou une animatrice de cours et au
+moins huit participants et participantes:
+avec deux animateurs ou animatrices de cours et au
+moins 16 participants et participantes:
+avec trois animateurs ou animatrices de cours et au
+moins 24 participants et participantes:
 
 b
 c
 
-3 La Section de la formation continue de l’Office de l’enseignement secondaire du 2e degré et de la
+60 francs,
+105 francs,
+150 francs.
 
-formation professionnelle peut autoriser l’offre d’un service de garde d’enfants pendant les cours. Le
+3 La Section de la formation continue de l'Office de l'enseignement secondaire du 2e degré et de la
+
+formation professionnelle peut autoriser l'offre d'un service de garde d'enfants pendant les cours. Le
 montant de la subvention par heure de cours peut être relevé de 40 francs par personne assurant ce
-service. La taxe de cours doit comprendre une contribution à ce service de garde d’enfants.
+service. La taxe de cours doit comprendre une contribution à ce service de garde d'enfants.
 Art. 78
 Subventions allouées pour des mesures d'atténuation de disparités régionales dans le domaine de la
 formation continue conformément à l'article 104, alinéa 1, lettre e OFOP
@@ -1706,22 +1711,45 @@ format A 6/5 [Teneur du 27. 5. 2011] ).
 
 Internet.
 Art. 81
-3. Subventions allouées pour d’autres aides à la mise en oeuvre et pour les mesures d’accompagnement
-1 Les autres aides à la mise en oeuvre et les mesures d’accompagnement comprennent en particulier des
+3. Subventions allouées pour d'autres mesures d'accompagnement [Teneur du 18. 6. 2013]
+1 Les autres mesures d'accompagnement comprennent en particulier des prestations telles que
 
-prestations telles que des travaux de conception et de développement, des évaluations, des enquêtes,
-l’orientation (conseil dans le choix d’un cours spécifique), la coordination, la documentation ainsi que
-l’expérimentation de nouvelles formes d’apprentissage.
-2 Les subventions sont accordées au cas par cas conformément à l’article 131, alinéa 1, lettre d OFOP.
+l'orientation professionnelle, des travaux de développement ou des campagnes de sensibilisation. [Teneur
+du 18. 6. 2013]
+2 Les subventions sont accordées au cas par cas conformément à l'article 131, alinéa 1, lettre d OFOP.
+
+Art. 81a [Introduit le 18. 6. 2013]
+Ordre de priorité
+Si les crédits disponibles ne suffisent pas à satisfaire toutes les demandes de subvention, un ordre de
+priorité est établi qui tient compte des critères ci-après:
+a
+
+le caractère d'urgence du fait du contenu,
+
+b
+
+le caractère d'urgence de nature régionale,
+
+c
+
+l'excellence reconnue des prestations délivrées par l'organisation responsable,
+
+d
+
+le caractère novateur et
+
+e
+
+les coûts de l'offre pour le canton.
 
 4. Orientation professionnelle et personnelle [Teneur du 27. 5. 2011]
+
 Art. 82
 ... [Abrogé le 18. 6. 2013]
 Art. 83 [Teneur du 18. 6. 2013]
 Offre élargie
 L'offre élargie de l'orientation professionnelle et personnelle au sens de l'article 112 OFOP comprend en
 particulier
-
 a
 
 les conseils personnalisés destinés aux adultes, excepté:
@@ -1800,7 +1828,6 @@ f
 nombre de mètres carrés et indication des hauteurs sous plafond pour chaque pièce.
 
 Art. 87
-
 Frais du corps enseignant
 1 Les frais ne sont pris en compte que dans le cadre des tarifs cantonaux.
 2 Lors d’un congé de formation rémunéré, les frais ne sont pas pris en compte.
@@ -1906,7 +1933,6 @@ g
 4 Pour les formations modulaires, l'émolument semestriel est constitué d'un forfait (part de frais fixes) de 1
 
 franc 20 par leçon et d'une contribution par leçon correspondant aux montants indiqués aux lettres a à f de
-
 l'alinéa 3. [Introduit le 15. 1. 2008]
 5 Le montant des émoluments semestriels au Berner Bildungszentrum Pflege et au Zentrum für
 
@@ -1943,7 +1969,7 @@ les examens oraux de toutes les branches. Le montant versé équivaut au moins �
 discussions est de 15 francs, pour autant qu'ils aient participé aux examens le même jour et qu'ils
 perçoivent une indemnité pour leur participation. Dans les autres cas, les experts et les expertes sont
 indemnisés conformément à l'ordonnance concernant les indemnités journalières et de déplacement des
-membres des commissions cantonales.
+membres des commissions cantonales. [Teneur du 18. 6. 2013]
 4 Le remboursement des frais est soumis aux dispositions applicables au personnel du canton. [Anciens
 
 alinéas 3 à 5]
@@ -1957,6 +1983,7 @@ bernoise. [Anciens alinéas 3 à 5]
 principales de MP sont indemnisés selon les dispositions cantonales relatives aux indemnités journalières
 et de déplacement des membres des commissions cantonales. [Anciens alinéas 3 à 5]
 Art. 94
+
 4. Corps enseignant
 1 La collaboration des enseignants et des enseignantes en tant qu’examinateurs et examinatrices ou en
 
@@ -1968,7 +1995,6 @@ ordinaire, ses heures de travail supplémentaires sont prises en compte dans le 
 heures d’enseignement conformément aux dispositions de la législation sur le statut du corps enseignant,
 pour autant qu’un tel relevé soit tenu.
 Art. 95
-
 5. Autres indemnités
 Les indemnités suivantes sont également versées:
 a
@@ -1994,11 +2020,11 @@ Les examens de maturité professionnelle de l’année scolaire 2005/2006 sont r
 vigueur jusqu’ici.
 Art. 98
 Entrée en vigueur
-1 Le tarif d’indemnisation prévu aux articles 91 et 92 s’applique avec effet rétroactif au 1er janvier 2006.
-2 Les dispositions régissant l’admission dans les écoles de maturité professionnelle contenues dans les
+1 Le tarif d'indemnisation prévu aux articles 91 et 92 s'applique avec effet rétroactif au 1er janvier 2006.
+2 Les dispositions régissant l'admission dans les écoles de maturité professionnelle contenues dans les
 
-articles 35 à 49 s’appliquent à partir du 1er août 2006.
-3 Les autres dispositions de l’ordonnance de Direction entrent en vigueur le 1er juin 2
+articles 35 à 49 s'appliquent à partir du 1er août 2006.
+3 Les autres dispositions de l'ordonnance de Direction entrent en vigueur le 1er juin 2006.
 
 Berne, le 6 avril 206
 Le Directeur de l'instruction publique: Annoni
@@ -2032,7 +2058,7 @@ continuent leur formation selon le nouveau droit. Les modules de formation manqu
 3. Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit qui échouent à
 l'examen de diplôme répètent cet examen selon l'ancien droit.
 18.6.2013 OD
-ROB 13–57; en vigueur dès le 1. 8. 2013
+ROB 13–57; en vigueur dès le 1. 8. 2013 et le 1. 1. 2014
 Dispositions transitoires
 
 1. Est admis sans examen dans une EMP 2 commerciale au 1er août 2013
