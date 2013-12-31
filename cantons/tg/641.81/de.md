@@ -1,19 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "641.81"
-title: "Verordnung des Regierungsrates zum Gesetz über die Erbschafts- und Schenkungssteuer"
+title: "Erbschafts- und Schenkungssteuerverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.81/versions/590/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.81/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18550"
 format: "lexwork"
 ---
 
 641.81
 
-Verordnung des Regierungsrates zum Gesetz über die Erbschafts- und Schenkungssteuer
+Erbschafts- und Schenkungssteuerverordnung
 
-vom 04.12.2012 (Stand 01.01.2013)
+(ESchV)
+
+vom 04.12.2012 (Stand 01.01.2014)
 
 ###### § 1 Weisungsbefugnis
 
@@ -23,15 +25,17 @@ vom 04.12.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Stiefkinder stehen zum Ehepartner beziehungsweise zum eingetragenen Partner eines Elternteils nicht in einem zivilrechtlichen Kindsverhältnis.
 
+<sup>2</sup> Bei Tod des leiblichen Elternteils bleibt die Stiefkindschaft zu dessen Ehepartner bestehen. \*
+
 ###### § 3 Pflegekinder
 
-<sup>1</sup> Ein Pflegekindverhältnis gemäss § 7 Absatz 1<sup>bis</sup> des Gesetzes liegt vor, wenn es sich dabei um ein Familienpflegeverhältnis handelt, das nach den Bestimmungen der bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^1] begründet worden ist.
+<sup>1</sup> Ein Pflegekindverhältnis gemäss § 7 Abs. 1<sup>bis</sup> des Gesetzes liegt vor, wenn es sich dabei um ein Familienpflegeverhältnis handelt, das nach den Bestimmungen der bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^1] begründet worden ist.
 
 <sup>2</sup> Die siebenjährige Mindestdauer des Pflegeverhältnisses muss ununterbrochen angedauert haben.
 
 ###### § 4 Beteiligungen an Finanzgesellschaften
 
-<sup>1</sup> Bei Finanzgesellschaften im Sinn von § 16 Absatz 3 des Gesetzes handelt es sich um Kapitalgesellschaften, deren tatsächlicher Zweck darin besteht, Beteiligungen an anderen Kapitalgesellschaften als Kapitalanlagen zu halten oder Finanzierungsmittel zu beschaffen.
+<sup>1</sup> Bei Finanzgesellschaften im Sinn von § 16 Abs. 3 des Gesetzes handelt es sich um Kapitalgesellschaften, deren tatsächlicher Zweck darin besteht, Beteiligungen an anderen Kapitalgesellschaften als Kapitalanlagen zu halten oder Finanzierungsmittel zu beschaffen.
 
 <sup>2</sup> Der Übergang von Anteilen an Finanzgesellschaften ist von der privilegierten Besteuerung ausgenommen.
 
@@ -56,18 +60,18 @@ vom 04.12.2012 (Stand 01.01.2013)
 <sup>1</sup> Die Inventaraufnahme kann im vereinfachten Inventarverfahren stattfinden, wenn
 
 - 1. keine Erbschaftssteuern zu veranlagen sind,
-- 2. sich im Nachlass keine Grundstücke im Sinn von Artikel 655 ZGB[^4] befinden und
-- 3. das Wertschriftenvermögen nicht über Fr. 100 000.– liegt.
+- 2. sich im Nachlass keine Grundstücke im Sinn von Art. 655 ZGB[^4] befinden und
+- 3. das Wertschriftenvermögen nicht über Fr. 100'000 liegt.
 
 <sup>2</sup> Beim vereinfachten Inventarverfahren erfolgt die Inventaraufnahme auf schriftlichem Weg durch ein den Erben oder deren Vertreter zugestelltes Formular.
 
 <sup>3</sup> Das Formular «Inventaranzeige vereinfachtes Verfahren» ist den Erben oder deren Vertretung zuzustellen. Darauf haben diese die Personalien der Erben, die Wertschriften per Todestag sowie allfällige übrige Vermögenswerte aufzuführen. Das Formular ist wahrheitsgemäss und vollständig auszufüllen und eigenhändig unterzeichnet an das Notariat zu retournieren.
 
-<sup>4</sup> Das Notariat kann auch bei Erfüllen der in Absatz 1 genannten Voraussetzungen oder auf Antrag eines Erben die Inventaraufnahme im ordentlichen Inventarverfahren durchführen.
+<sup>4</sup> Das Notariat kann auch bei Erfüllen der in Abs. 1 genannten Voraussetzungen oder auf Antrag eines Erben die Inventaraufnahme im ordentlichen Inventarverfahren durchführen.
 
 ###### § 8 Datenaustausch
 
-<sup>1</sup> Das Notariat übermittelt den Veranlagungsentwurf nach § 25 Absatz 1 des Gesetzes der Steuerverwaltung sowie die übrigen Akten in elektronischer Form.
+<sup>1</sup> Das Notariat übermittelt den Veranlagungsentwurf nach § 25 Abs. 1 des Gesetzes der Steuerverwaltung sowie die übrigen Akten in elektronischer Form.
 
 <sup>2</sup> Im Übrigen erfolgt der gegenseitige Informationsaustausch ebenfalls in elektronischer Form.
 
@@ -82,8 +86,9 @@ vom 04.12.2012 (Stand 01.01.2013)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | 49/2012 |
+| § 2 Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | 48/2013 |
 
 [^1]: SR 211.222.338
 [^2]: SR 642.113
-[^3]: 640.1
+[^3]: RB 640.1
 [^4]: SR 210
