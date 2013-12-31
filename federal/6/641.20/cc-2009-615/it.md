@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2013-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20130312/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20130312-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.20
 
 (Legge sull’IVA, LIVA)
-del 12 giugno 2009 (Stato 12 marzo 2013)
+del 12 giugno 2009 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 130 della Costituzione federale1;
@@ -1101,9 +1101,10 @@ Imposte
 
 consegnati, e a tale scopo sono stati adottati provvedimenti organizzativi adeguati, si
 applica l’aliquota ridotta.29
-4 Sino al 31 dicembre 2013, l’imposta sulle prestazioni nel settore alberghiero am-
+4 Sino
 
-monta al 3,8 per cento (aliquota speciale).30 Si considera prestazione del settore
+al 31 dicembre 2017, l’imposta sulle prestazioni nel settore alberghiero
+ammonta al 3,8 per cento (aliquota speciale).30 Si considera prestazione del settore
 alberghiero l’alloggio con prima colazione, anche se questa è fatturata separatamente.
 5 Il Consiglio federale definisce in dettaglio i beni e le prestazioni di servizi menzio-
 
@@ -1151,15 +1152,13 @@ esposta sul giustificativo non superi un importo stabilito dal Consiglio federal
 
 29
 30
-
 31
 
 18
 
 RU 2009 7129
-Nuovo testo giusta il n. I dell’O del 21 apr. 2010 sull’aumento delle aliquote dell’imposta
-sul valore aggiunto ai fini del finanziamento aggiuntivo temporaneo dell’assicurazione
-invalidità, in vigore dal 1° gen. 2010 e con effetto sino al 31 dic. 2017 (RU 2010 2055).
+Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3505; FF 2013 829 841).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 18 giu. 2010 sul numero d’identificazione
 delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
 
