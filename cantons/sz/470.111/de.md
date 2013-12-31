@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.111"
 title: "Verordnung zum Enteignungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83879/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16986"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung zum Enteignungsgesetz
 (Vom 30. November 2010)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 50 des Enteignungsgesetzes (EntG) vom 22. April 2009,2
+gestützt auf § 50 des Enteignungsgesetzes (EntG) vom 22. April 2009, 2
 
 beschliesst:
 
@@ -32,26 +32,27 @@ Sämtliche Personenbezeichnungen beziehen sich auf Frauen und Männer.
 Verfahrensgrundsätze
 
 1
-Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege.3
+Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. 3
 2
-Insbesondere kommen die §§ 17 bis 33 der Verordnung über die Verwaltungsrechtspflege zur Anwendung.
+Insbesondere kommen die §§ 17 bis 33 des Verwaltungsrechtspflegegesetzes
+zur Anwendung.
 
 §3
 
 Vorbereitende Handlungen
 
-1
 Eigentümer haben die vorbereitenden Handlungen wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen nach vorgängiger
 Benachrichtigung zu dulden.
 2
 Für Schäden hat der Enteigner Ersatz zu leisten.
+1
 
 II. Enteignungsverfahren
 §4
 
 Zuständigkeiten
 
-Über die Zulässigkeit der Enteignung nach § 6 Abs. 1 EntG4 entscheidet für die
+Über die Zulässigkeit der Enteignung nach § 6 Abs. 1 EntG 4 entscheidet für die
 Gemeinde der Gemeinderat, für den Bezirk der Bezirksrat und für den Kanton
 der Regierungsrat.
 §5
@@ -61,7 +62,7 @@ Verhältnis zu Bau- und Projektbewilligungsverfahren
 Im Rahmen des Bau- und Projektbewilligungsverfahrens ist in den Auflageakten
 darauf hinzuweisen, dass enteignungsrechtlich relevante Rügen, soweit diese die
 Pläne betreffen, bereits in diesem Verfahren anzubringen sind.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -185,12 +186,12 @@ V. Schätzungskommission
 
 Wahlvoraussetzungen
 
-Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizverordnung.5
+Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizgesetz. 5
 2
 Die Mitglieder der Kommission sollen über Kenntnisse und Erfahrungen verfügen, welche für die Aufgabenerfüllung der Schätzungskommission von Bedeutung sind.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -215,13 +216,13 @@ Amtsdauer
 Die Amtsdauer beträgt vier Jahre.
 Frei gewordene Sitze werden für den Rest der Amtsdauer wieder besetzt.
 
-§ 19
+§ 19 6
 
 Entschädigung der Kommission und juristischen Sekretärs
 
 1
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und
-ausserparlamentarischen Kommissionsmitglieder.6
+Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Gesetz
+über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder. 7
 2
 Die Anstellung und Entschädigung des juristischen Sekretärs richtet sich nach
 dem kantonalen Personal- und Besoldungsrecht.
@@ -234,7 +235,7 @@ Schätzungskommission werden durch die Staatskasse gedeckt. Das Baudepartement f
 Verfahrenskosten
 
 Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und
-die Rechtspflege7 festgelegt.
+die Rechtspflege 8 festgelegt.
 § 21
 
 Kassen- und Rechnungsführung
@@ -260,7 +261,7 @@ VII. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 19748 wird
+Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974 9 wird
 aufgehoben.
 § 24
 
@@ -269,12 +270,13 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. April 2011 in Kraft.
+Sie tritt am 1. April 2011 in Kraft. 10
 1
 
 1
 
-GS 22-127.
+GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 470.100.
 3
 SRSZ 234.110.
@@ -283,13 +285,16 @@ SRSZ 470.100.
 5
 SRSZ 231.110.
 6
-SRSZ 140.520.
+Abs. 1 in der Fassung vom 17. Dezember 2013.
 7
-SRSZ 173.111.
+SRSZ 140.520.
 8
+SRSZ 173.111.
+9
 GS 16-628.
-2
+10
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
