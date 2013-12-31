@@ -1,27 +1,27 @@
 ---
 jurisdiction: "SZ"
 number: "233.210"
-title: "Kantonale Ordnungsbussenverordnung"
+title: "Kantonales Ordnungsbussengesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/85946/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17485"
 format: "pdf-layout"
 ---
 
-# Kantonale Ordnungsbussenverordnung (KOBV)[^1]
+# Kantonales Ordnungsbussengesetz (KOBG)[^1]
 
 (Vom 18. Februar 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe h der Kantonsverfassung[^2] sowie § 31 des Gesetzes über das kantonale Strafrecht vom 13. Januar 1972,[^3]
+gestützt auf § 31 des Gesetzes über das kantonale Strafrecht vom 13. Januar 1972,[^2]
 
 beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Für bestimmte Übertretungen des kantonalen Rechts können nach den Vorschriften dieser Verordnung Ordnungsbussen direkt ausgefällt und einkassiert werden.
+<sup>1</sup> Für bestimmte Übertretungen des kantonalen Rechts können nach den Vorschriften dieses Gesetzes Ordnungsbussen direkt ausgefällt und einkassiert werden.
 
 <sup>2</sup> Ordnungsbussen dürfen nur ausgefällt werden, wenn der Sachverhalt tatsächlich und rechtlich klar ist und die fehlbare Person mit der direkten Bussenerhebung einverstanden ist.
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Ordnungsbussen werden von den Angehörigen des Polizeikorps erhoben.
 
-<sup>2</sup> Der Regierungsrat kann weitere Funktionäre des Kantons im Sinne von § 1 Abs. 2 Bst. a – c des Gesetzes über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^4] in ihrem Zuständigkeitsbereich zur Bussenerhebung ermächtigen.
+<sup>2</sup> Der Regierungsrat kann weitere Funktionäre des Kantons im Sinne von § 1 Abs. 2 Bst. a – c des Gesetzes über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^3] in ihrem Zuständigkeitsbereich zur Bussenerhebung ermächtigen.
 
 <sup>3</sup> Das Kontrollorgan hat sich gegenüber der fehlbaren Person mit einem amtlichen Ausweis zu legitimieren.
 
@@ -56,7 +56,7 @@ Die Ausfällung einer Ordnungsbusse ist ausgeschlossen:
 
 ###### § 6 Zusammentreffen mehrerer Übertretungen
 
-<sup>1</sup> Erfüllt die fehlbare Person durch ihr Verhalten mehrere gemäss dieser Verordnung zu ahndende Tatbestände, so werden die Bussen zusammengerechnet und es wird eine Gesamtbusse erhoben.
+<sup>1</sup> Erfüllt die fehlbare Person durch ihr Verhalten mehrere gemäss diesem Gesetz zu ahndende Tatbestände, so werden die Bussen zusammengerechnet und es wird eine Gesamtbusse erhoben.
 
 <sup>2</sup> Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine oder mehrere der ihr vorgeworfenen Übertretungen ab, oder übersteigt die Gesamtbusse den Betrag von Fr. 500.--, wird für alle Übertretungen das ordentliche Verfahren durchgeführt.
 
@@ -64,7 +64,7 @@ Die Ausfällung einer Ordnungsbusse ist ausgeschlossen:
 
 <sup>1</sup> Die Busse kann unmittelbar vor Ort oder mittels Einzahlungsschein innert 30 Tagen bezahlt werden. Verfügt die fehlbare Person über keinen schweizerischen Wohnsitz, ist die Busse sofort zu erheben oder sicherzustellen.
 
-<sup>2</sup> Bei direkter Bezahlung der Busse vor Ort wird eine Quittung mit dem Vermerk von Ort, Zeit und Datum und der geahndeten Ordnungswidrigkeit, der Unterschrift des Kontrollorgans sowie mit Hinweis auf die Rechtskraft gemäss § 9 dieser Verordnung ausgestellt. Der Name der fehlbaren Person wird darin nicht genannt.
+<sup>2</sup> Bei direkter Bezahlung der Busse vor Ort wird eine Quittung mit dem Vermerk von Ort, Zeit und Datum und der geahndeten Ordnungswidrigkeit, der Unterschrift des Kontrollorgans sowie mit Hinweis auf die Rechtskraft gemäss § 9 dieses Gesetzes ausgestellt. Der Name der fehlbaren Person wird darin nicht genannt.
 
 <sup>3</sup> Wird die Busse innert Zahlungsfrist nicht bezahlt, wird das ordentliche Verfahren eingeleitet.
 
@@ -76,7 +76,7 @@ Im Ordnungsbussenverfahren werden keine Kosten erhoben.
 
 <sup>1</sup> Die Ordnungsbusse wird mit der Bezahlung rechtskräftig.
 
-<sup>2</sup> Wird nachträglich in einem ordentlichen Verfahren festgestellt, dass das Ordnungsbussenverfahren trotz Ausschlussgrund gemäss § 5 dieser Verordnung durchgeführt wurde, wird die bezahlte Ordnungsbusse angerechnet oder zurückerstattet.
+<sup>2</sup> Wird nachträglich in einem ordentlichen Verfahren festgestellt, dass das Ordnungsbussenverfahren trotz Ausschlussgrund gemäss § 5 dieses Gesetzes durchgeführt wurde, wird die bezahlte Ordnungsbusse angerechnet oder zurückerstattet.
 
 ###### § 10 Kompetenzdelegation
 
@@ -84,13 +84,13 @@ Der Regierungsrat ist befugt, im Bussenkatalog die Verweise auf die gesetzlichen
 
 ###### § 11 Übergangsbestimmung
 
-Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach Inkrafttreten dieser Verordnung begangen werden.
+Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach Inkrafttreten dieses Erlasses begangen werden.
 
 ###### § 12 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über das kantonale Strafrecht vom 13. Januar 1972[^5]
+- a) Gesetz über das kantonale Strafrecht vom 13. Januar 1972[^4]
 
 § 17 4. Gegen den öffentlichen Frieden
 
@@ -116,22 +116,22 @@ Wer unbefugt Kleinabfälle wie Verpackungsmaterialien, Getränkebehältnisse ode
 
 <sup>3</sup> Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt, wird mit Busse bestraft.
 
-- b) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^6]
+- b) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^5]
 
 | § 1 | Geltungsbereich |
 |---|---|
 
 <sup>3</sup> Vorbehalten bleiben Bundesrecht und Staatsverträge sowie die Vorschriften der kantonalen Ordnungsbussenverordnung vom 18. Februar 2009
 
-- c) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^7]
+- c) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^6]
 
 § 24 Strafverfahren[^2] Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
-- d) Verordnung über den Schutz wildwachsender Pflanzen vom 29. Juni 1965[^8]
+- d) Verordnung über den Schutz wildwachsender Pflanzen vom 29. Juni 1965[^7]
 
 § 6 Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
-- e) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^9]
+- e) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^8]
 
 § 50 Pflichten und Rechte
 
@@ -139,17 +139,17 @@ Wer unbefugt Kleinabfälle wie Verpackungsmaterialien, Getränkebehältnisse ode
 
 § 52 Irrtumsabschuss[^2] Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit schliessen, ist der Erleger zu verzeigen, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Wird der Tatbestand bestritten, so ist das erlegte Wild zu beschlagnahmen.
 
-###### § 13 Referendum, Inkraftsetzung
+###### § 13[^9] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
 # Anhang
 
-Bussenkatalog zur kantonalen Ordnungsbussenverordnung vom 18. Februar 2009
+Bussenkatalog zur kantonalen Ordnungsbussengesetz vom 18. Februar 2009
 
 Busse in Fr.
 
@@ -167,7 +167,7 @@ Busse in Fr.
 |---|---|---|
 | 1.6 | Unbefugtes Plakatieren (§ 21 Abs. 3 StrG) | 100.-- |
 
-| 1.7 | Missachten einer polizeilichen Wegweisung oder Fernhaltung (§ 19 der Verordnung über die Kantonspolizei vom 22. März 2000 [PolV][^12] i.V.m. § 27 StrG) | 200.-- |
+| 1.7 | Missachten einer polizeilichen Wegweisung oder Fernhaltung (§ 19 Polizeigesetz vom 22. März 2000 [PolG][^12] i.V.m. § 27 StrG) | 200.-- |
 |---|---|---|
 | 1.8 | Verstoss gegen die Hundeleinenpflicht (§ 2 Abs. 1 des Gesetzes über das Halten von Hunden vom |  |
 |  | 23. Juni 1983 [HuG][^13] i.V.m. § 12 Abs. 1 HuG) | 100.– |
@@ -175,25 +175,36 @@ Busse in Fr.
 | 1.9 | Verstoss gegen die Entfernungs- und Beseitigungspflicht für Hundekot (§ 2 Abs. 2 HuG i.V.m. § 12 Abs. 1 HuG) | 50.-- |
 |---|---|---|
 
-- 1.10 Verstoss gegen das Verwendungsverbot (§ 3 i.V.m. § 7 der Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und
+- 1.10 Verstoss gegen das Verwendungsverbot (§ 3 i.V.m. § 7 des Gesetzes über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und
 
 | Wege[^14]) | 50.-- |
 |---|---|
 
-- 1.11 Verstoss gegen die Reklamenbewilligungspflicht (§ 46 Abs. 1 i.V.m. § 63 Bst. f der Strassenverordnung vom 15. September 1999[^15]) 100.-- 2. Natur- und Umweltschutz
-- 2.1 Geringfügiger Verstoss gegen die Benützungspflicht der öffentlichen Abfall- und Sammeleinrichtungen der Wohn- bzw. Standortgemeinde (§ 11 Abs. 1 i.V.m. § 36 Abs. 1 Bst. a der Kantonalen Verordnung zum Bundesgesetz über den Umweltschutz vom 24. Mai 2000 [USG-V][^16]) 150.--
-- 2.2 Verstoss gegen ein Feuer- oder Feuerwerksverbot im Freien (§ 14a i.V.m. § 23a der Kantonalen Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998 [KVzWaG][^17]) 250.--
-
-2.3[^18] Verstoss gegen das Artenschutzgebot (§ 9a Abs. 1 und 2 i.V.m. § 26 der Verordnung über den Biotop- und Artenschutz sowie den ökologischenAusgleich vom
-
-| 24. September 1992 [BSV]) | 50.-- |
+| 1.11 Verstoss gegen die Reklamenbewilligungspflicht (§ 46 Abs. 1 i.V.m. § 63 Bst. f des Strassengesetzes vom 15. September 1999[^15]) | 100.-- |
 |---|---|
 
-| 2.4[^19] Organisiertes Pilzsammeln und Überschreiten der zulässigen Menge gesammelter Pilze bis um das Dreifache (§ 9b i.V.m.§ 26 BSV) | 100.-- |
+- 2. Natur- und Umweltschutz
+- 2.1 Geringfügiger Verstoss gegen die Benützungspflicht der öffentlichen Abfall- und Sammeleinrichtungen der Wohn- bzw. Standortgemeinde (§ 11 Abs. 1 i.V.m. § 36 Abs. 1 Bst. a des Einführungsgesetzes
+
+| zum Umweltschutzgesetz vom 24. Mai 2000 [EGzUSG][^16]) | 150.-- |
+|---|---|
+
+| 2.2 | Verstoss gegen ein Feuer- oder Feuerwerksverbot im Freien (§ 14a i.V.m. § 23a des Kantonalen Waldgesetzes vom 21. Oktober 1998 [KWaG][^17]) | 250.-- |
+|---|---|---|
+
+- 2.3 [^18] Verstoss gegen das Artenschutzgebot (§ 9a Abs. 1 und 2 i.V.m. § 26 des Gesetzes über den Biotop- und Artenschutz sowie den ökologischen Ausgleich vom
+
+| 24. September 1992 [BSG]) | 50.-- |
+|---|---|
+
+| 2.4[^19] Organisiertes Pilzsammeln und Überschreiten der zulässigen Menge gesammelter Pilze bis um das Dreifache (§ 9b i.V.m.§ 26 BSG) | 100.-- |
 |---|---|
 
 - 3. Kantonale Naturschutzgebiete
-- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^20]; § 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Aahorns vom 5. Mai 1980 [VSA][^21]; § 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^22]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^23]; § 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^24]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^25]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^26]) 150.--
+- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^20]; § 3 Abs. 2 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Aahorns vom 5. Mai 1980 [VSA][^21]; § 3 Abs. 3 Bst. b § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^22]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^23]; § 3 Abs. 2 Bst. b i.V.m § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^24]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^25]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und
+
+| Allmig vom 29. August 1994 [VSR][^26]) | 150.-- |
+|---|---|
 
 | 3.2 | Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR) | 250.-- |
 |---|---|---|
@@ -234,45 +245,59 @@ Busse in Fr.
 |---|---|
 
 - 4. Jagd
-- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§ 17 i.V.m. § 55 Abs. 1 Bst. a der Kantonalen Jagd- und Wildschutzverordnung vom
+- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§ 17 i.V.m. § 55 Abs. 1 Bst. a des Jagd- und Wildschutzgesetzes vom 20. Dezember 1989
 
-|  | 20. Dezember 1989 [KJWV][^27]) | 50.-- |
+|  | [JWG][^27]) | 50.-- |
 |---|---|---|
-| 4.2 | Unerlaubtes Mitführen eines Hundes auf der Hochwildjagd (§ 26 i.V.m. § 55 Abs. 1 Bst. a KJWV) | 150.-- |
-| 4.3 | Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (inklusive Anlernen) (§ 1 KJWV sowie Jährliche Jagdvorschriften [JVJagd] i.V.m. § 55 Abs. 1 Bst. a KJWV) | 150.-- |
+| 4.2 | Unerlaubtes Mitführen eines Hundes auf der Hochwildjagd (§ 26 i.V.m. § 55 Abs. 1 Bst. a JWG) | 150.-- |
 
-| 4.4 | Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§ 28 i.V.m. § 55 Abs. 1 Bst. a KJWV) | 150.-- |
+- 4.3 Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (inklusive Anlernen) (§ 1 JWG sowie Jährliche Jagdvorschriften [JVJagd] i.V.m. § 55 Abs. 1 Bst. a
+
+| JWG) | 150.-- |
+|---|---|
+
+| 4.4 | Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§ 28 i.V.m. § 55 Abs. 1 Bst. a JWG) | 150.-- |
 |---|---|---|
 
 - 4.5 Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 1 und § 31 Abs. 4 sowie JVJagd i.V.m.
 
-|  | § 55 Abs. 1 Bst. a KJWV) | 50.-- |
+| § 55 Abs. 1 Bst. a JWG) | 50.-- |
+|---|---|
+
+| 4.6 | Nicht sofortiges Einholen des erlegten Wasserwildes (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a JWG) | 100.-- |
 |---|---|---|
-| 4.6 | Nicht sofortiges Einholen des erlegten Wasserwildes (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a KJWV) | 100.-- |
-| 4.7 | Unterlassung der rechtzeitigen Abschussmeldung (§ 1 und § 32 Abs. 2 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a KJWV) | 50.-- |
+
+| 4.7 | Unterlassung der rechtzeitigen Abschussmeldung (§ 1 und § 32 Abs. 2 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a JWG) | 50.-- |
+|---|---|---|
 
 - 4.8 Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 1 und § 32 Abs. 2 KJWV sowie JVJagd i.V.m.
 
-| § 55 Abs. 1 Bst. a KJWV) | 50.-- |
+| § 55 Abs. 1 Bst. a JWG) | 50.-- |
 |---|---|
 
 - 4.9 Nichtabgabe der nicht gebrauchten Abschussmeldungen und Wildabschussmarken (§ 1 KJWV sowie JVJagd i.V.m.
 
-| § 55 Abs. 1 Bst. a KJWV) | 50.-- |
+| § 55 Abs. 1 Bst. a JWG) | 50.-- |
 |---|---|
-| 4.10 Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a KJWV) | 100.-- |
+
+| 4.10 Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 1 KJWV sowie JVJagd i.V.m. § 55 Abs. 1 Bst. a JWG) | 100.-- |
+|---|---|
 
 - 5. Fischerei
-- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 19 der Kantonalen Fischereiverordnung vom 9. September 1976 [KFV][^28] i.V.m. § 39
+- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 19 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^28] i.V.m. § 39
 
 | Abs. 1 KFV) | 50.-- |
 |---|---|
 
 - 5.2 Nicht fachgerechte oder vorschriftsgemässe Handhabung und Verwendung von Köderfischen sowie untermassiger und gefangener Fische (§ 3, § 20 Abs. 2 und § 31 Abs. 4 KFV sowie der Jährlichen Fischereivorschriften [JVFischerei] und Ausführungsbestimmungen der Konkordate i.V.m.
 
-|  | § 39 Abs. 1 KFV) | 100.-- |
-|---|---|---|
-| 5.3 | Fischen mit unerlaubten oder zu vielen Gerätschaften in der See- und Bachfischerei (§ 3 und § 28 Abs. 1 Bst. a und b KFV sowie JVFischerei und Ausführungsbestimmungen der Konkordate i.V.m. § 39 Abs. 1 KFV) | 100.-- |
+| § 39 Abs. 1 KFV) | 100.-- |
+|---|---|
+
+- 5.3 Fischen mit unerlaubten oder zu vielen Gerätschaften in der See- und Bachfischerei (§ 3 und § 28 Abs. 1 Bst. a und b KFV sowie JVFischerei und Ausführungsbestimmung-
+
+| en der Konkordate i.V.m. § 39 Abs. 1 KFV) | 100.-- |
+|---|---|
 
 | 5.4 | Fischen in Schonstrecken (§ 3 KFV sowie JVFischerei und Ausführungsbestimmungen der Konkordate i.V.m. 39 Abs. 1 KFV) | 200.-- |
 |---|---|---|
@@ -288,16 +313,16 @@ Busse in Fr.
 | 5.7 | Nicht oder nicht vorschriftsgemässes Führen der Fischereistatistik bei der Ausübung der Fischerei (§ 16 und § 20 Abs. 1 i.V.m. § 39 Abs. 1 KFV) | 50.-- |
 |---|---|---|
 
-[^1]: GS 22-60 mit Änderung vom 18. November 2009 (BiotopschutzV, GS 22-81a).
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 220.100.
-[^4]: SRSZ 140.100.
-[^5]: SRSZ 220.100; GS 16-120.
-[^6]: SRSZ 233.110; GS 16-509.
-[^7]: SRSZ 313.110; GS 19-329.
-[^8]: SRSZ 722.411; GS 15-107.
-[^9]: SRSZ 761.110; GS 18-1.
-[^10]: 1. September 2009 (Abl 2009 1986). Änderung vom 18. November 2009 ist am 1. Januar 2010 (Abl 2010 66) in Kraft getreten.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-60 mit Änderungen vom 18. November 2009 (BiotopschutzV, GS 22-81a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 220.100.
+[^3]: SRSZ 140.100.
+[^4]: SRSZ 220.100; GS 16-120.
+[^5]: SRSZ 233.110; GS 16-509.
+[^6]: SRSZ 313.110; GS 19-329.
+[^7]: SRSZ 722.411; GS 15-107.
+[^8]: SRSZ 761.110; GS 18-1.
+[^9]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^10]: 1. September 2009 (Abl 2009 1986). Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 [^11]: SRSZ 220.100.
 [^12]: SRSZ 520.110.
 [^13]: SRSZ 546.100.
