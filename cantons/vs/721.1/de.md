@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94076/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -75,10 +75,11 @@ Art. 5
 Grundsätze
 1
 Der Hochwasserschutz muss vorrangig durch den Unterhalt der Gewässer
-und durch passive Massnahmen wie Raumplanung oder Vorhersage- und
-Alarmsysteme gewährleistet werden. Wenn derartige Massnahmen
+und durch passive Massnahmen wie die Bestimmung des Gewässerraums und
+dessen Aufnahme in die Richtpläne, die Zonennutzungspläne, die Bau- und
+Zonenreglemente und andere raumwirksame Tätigkeiten oder die Vorhersageund Alarmsysteme gewährleistet werden. Wenn derartige Massnahmen
 unzureichend, unzweckmässig oder nicht möglich sind, müssen aktive
-Massnahmen ergriffen werden.
+Massnahmen ergriffen werden.4
 2
 Bei Eingriffen in Gewässer oder in ihre Einflussperimeter hat ihr Urheber die
 folgenden Grundsätze zu respektieren:
@@ -103,8 +104,8 @@ des
 Möglichen
 durch
 Renaturierungs-Massnahmen;
-h) Bereitschaft zur Aufnahme einer vielfältigen Tier- und Pflanzenwelt der
-Gewässer;
+h) Ergreifen von Massnahmen zur Aufnahme einer Vielfalt von
+Wasserpflanzen und -tieren;4
 i) Unterhalt der Ufervegetation und bei Bedarf Ersatz durch Pflanzen, die
 dem natürlichen Lebensraum angepasst sind, oder Neuanpflanzung, damit
 sich eine standortgerechte Vegetation entwickeln kann;
@@ -119,19 +120,19 @@ n) Beachtung des wirtschaftlichen Einsatzes der Mittel.
 Art. 6
 Zuständigkeit
 Die zuständigen Behörden gemäss dem vorliegenden Gesetz sind:
-a) der Kanton für die Rhone und den Genfersee;
+a) der Kanton für die Rhone und den Genfersee; er handelt durch die für den
+Wasserbau zuständige Dienststelle (nachstehend: Dienststelle);4
 b) die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von
 öffentlichem Interesse auf ihrem Gebiet.
-Art. 7
+
+721.1
+-3Art. 7
 Eigentum an Gewässern
 1
 Die öffentlichen Gewässer sind Eigentum des Kantons oder der Gemeinden.
-
-721.1
--3Streitigkeiten über die Frage, ob Gewässer öffentlicher oder privater Natur
-sind, fallen in die Zuständigkeit des Zivilrichters.
 2
-
+Streitigkeiten über die Frage, ob Gewässer öffentlicher oder privater Natur
+sind, fallen in die Zuständigkeit des Zivilrichters.
 Art. 8
 Vorbehalt von Spezialbewilligungen
 1
@@ -192,12 +193,12 @@ Verbands die Bestimmungen des Gemeindegesetzes.
 Falls zwischen den Betroffenen keine Einigung erzielt wird, kann der
 Staatsrat auf Antrag einer Gemeinde oder von Amtes wegen die Gründung
 eines Gemeindeverbands anordnen, wenn dies für die zweckmässige
-Ausführung der Aufgaben im Zusammenhang mit dem Wasserbau und dem
-Unterhalt der Gewässer unerlässlich ist. In diesem Fall bestimmt der Staatsrat
-die Aufgaben des Verbands und regelt dessen Organisation, Finanzierung und
 
 721.1
--4Auflösung.
+-4Ausführung der Aufgaben im Zusammenhang mit dem Wasserbau und dem
+Unterhalt der Gewässer unerlässlich ist. In diesem Fall bestimmt der Staatsrat
+die Aufgaben des Verbands und regelt dessen Organisation, Finanzierung und
+Auflösung.
 
 3. Abschnitt:
 
@@ -219,21 +220,17 @@ Der Sachplan der Gewässer zeigt in den Grundzügen auf, wie die
 angestrebten Ziele zu erreichen sind und gibt an, wie sie untereinander und
 mit den Zielen der Raumplanung zu koordinieren sind.
 2
-Er bezeichnet namentlich:
-a) die Gewässer und die Ufer, die in einem natürlichen Zustand erhalten
-werden müssen, die in einem naturnahen Zustand gestaltet oder
-wiederhergestellt werden müssen sowie ihren Bereich und ihren
-Raumbedarf;
+Je nach Bedeutung eines Gewässers für das Einzugsgebiet bezeichnet er alle
+oder einen Teil der folgenden Elemente:4
+a) die Gewässer und die Ufer, die soweit möglich in einem natürlichen
+Zustand erhalten werden müssen, die in einem naturnahen Zustand
+gestaltet oder wiederhergestellt werden müssen, sowie der ihnen
+vorbehaltene Raum;4
 b) die Gefahrenperimeter, in denen keine neuen Anlagen oder Bauten
 errichtet werden dürfen oder nur mit einem angemessenen
 Hochwasserschutz;
-c) die
-Gewässerund
-Uferabschnitte,
-für
-die
-aktive
-Hochwasserschutzmassnahmen ergriffen werden müssen;
+c) die Gewässer- und Uferabschnitte, für die aktive Hochwasserschutz- oder
+Revitalisierungsmassnahmen ergriffen werden müssen;4
 d) die potenziellen Überschwemmungsbereiche oder die Bereiche für die
 Reduktion der Hochwasserspitze;
 e) den zu erreichenden Sicherheitsgrad;
@@ -244,9 +241,9 @@ Ufer;
 h) die Massnahmen, die für die Geschiebebilanz von Bedeutung sind;
 i) die Gewässerabschnitte, in denen für die Errichtung von Wasserbauten
 kein Wasserbauplan erforderlich ist.
-Art. 13
-Ausarbeitung des Sachplans der Gewässer; bindende Wirkung
+Art. 12a 4 Ausarbeitung des Sachplans der Gewässer; bindende Wirkung
 1
+
 Vor Genehmigung des Sachplans der Gewässer vergewissert sich der
 Staatsrat, dass die Vernehmlassung in den Gemeinden und betroffenen
 Dienststellen stattgefunden hat und überprüft, ob die Koordination mit den
@@ -255,35 +252,132 @@ Richtplänen, erfolgt ist.
 2
 Der Staatsrat genehmigt endgültig den Sachplan der Gewässer wie auch
 dessen Änderungen.
-3
-Wenn der kantonale Richtplan angepasst werden muss, damit er mit dem
+
+721.1
+-5Wenn der kantonale Richtplan angepasst werden muss, damit er mit dem
 Sachplan der Gewässer vereinbar ist, muss die entsprechende Anpassung
 spätestens gleichzeitig mit der Genehmigung des Sachplans der Gewässer
 genehmigt werden.
-
-721.1
--5Der Sachplan der Gewässer hat für die Behörden bindende Wirkung.
+4
+Der Sachplan der Gewässer hat für die Behörden bindende Wirkung.
 5
 Die für die Genehmigung des Sachplans der Gewässer geltenden Regeln sind
 auch für seine Änderungen anwendbar. Für geringe Änderungen ist in der
 Verordnung ein vereinfachtes Verfahren vorgesehen.
-4
+3
 
-Art. 14
-Wasserbaupläne
+Art. 12b 4 Revitalisierungsplanung
 1
-Vor Ausarbeitung eines Ausführungsprojekts müssen das Departement, die
-Gemeinden oder die Gemeindeverbände einen Wasserbauplan für die in ihrer
-Zuständigkeit liegenden betroffenen Gewässer ausarbeiten.
+
+Das Departement, durch die Dienststelle, plant die Revitalisierung der
+Gewässer innerhalb der gesetzlich vorgegebenen Fristen und gegebenenfalls
+auf Ersuchen der Gewässereigentümer hin.
 2
-Die Wasserbaupläne legen für einen begrenzten Abschnitt die besonderen
-Wasserbaumassnahmen fest und regeln die Nutzungsweise des Bodens im
-Projektperimeter. Sie dienen als Grundlage für die Ausführungsprojekte und
-beinhalten im Wesentlichen:
-a) das Ausmass des Projekts;
-b) die zweckdienlichen Informationen über das Einzugsgebiet und die
-Gewässer;
-c) das Register der Ereignisse und der Schutzbauten;
+Der Staatsrat genehmigt die kantonale Revitalisierungsplanung.
+3
+Die kantonale Revitalisierungsplanung trägt sowohl dem Nutzen für Natur
+und Landschaft, als auch den absehbaren Auswirkungen auf die Verringerung
+der Hochwassergefahren sowie den wirtschaftlichen Auswirkungen
+Rechnung.
+a) Sie enthält Angaben über:
+1. den ökomorphologischen Zustand der Gewässer;
+2. sich innerhalb des Gewässerraums befindliche Anlagen;
+3. das ökologische Potenzial der Gewässer;
+4. die landschaftliche Bedeutung der Gewässer.
+b) Sie bestimmt:
+1. die Zielsetzung für das jeweilige Einzugsgebiet;
+2. die zu revitalisierenden Abschnitte;
+3. die Art der zu treffenden Massnahmen;
+4. eine zeitliche Prioritätenfolge für die Umsetzung der Massnahmen,
+je nach deren Nutzen für Natur und Landschaft, deren Wirksamkeit
+und deren Synergieeffekt mit anderen Massnahmen zum Schutz vor
+Hochwasser oder der Biotope.
+4
+Die Revitalisierungsplanung ist bei der Bestimmung des Gewässerraums, im
+Sachplan und Wasserbauplan, in den Richtplänen, in den
+Zonennutzungsplänen sowie in den Bau- und Zonenreglementen zu
+berücksichtigen.
+Art. 13 4
+1
+
+Gewässerraum eines oberirdischen Gewässers
+
+Der Gewässerraum eines oberirdischen Gewässers (Fliessgewässer und
+stehende Gewässer) im Sinne des Bundesrechts dient der Gewährleistung:
+a) des Hochwasserschutzes,
+b) der natürlichen und sozioökonomischen Funktionen des Gewässers sowie
+dessen Renaturierung gemäss Artikel 23 des vorliegenden Gesetzes,
+c) seines Unterhalts und seiner Nutzung.
+2
+Die Definitionskriterien für den Gewässerraum eines grossen
+Fliessgewässers sind in einer spezifischen Verordnung festgelegt, die der
+Genehmigung durch den Grossen Rat unterliegt.
+3
+Die Bestimmung des Gewässerraums für ein oberirdisches Gewässer obliegt:
+a) dem Kanton für die Gewässer, die ihm gehören (Rhone und Genfersee);
+
+721.1
+-6b) den Gemeinden für die Gewässer, die ihnen gehören, und je nach
+Weisungen des Departements. Bei Gewässern, welche die Grenze
+zwischen zwei oder mehreren Gemeinden bilden, ist die Bestimmung des
+Gewässerraums unter den Parteien abzusprechen. Kann zwischen den
+interessierten Gemeinden keine Einigung erzielt werden, so unternimmt
+auf Ersuchen einer Gemeinde oder von Amtes wegen der Staatsrat, unter
+Federführung des Departements, einen Schlichtungsversuch. Wenn dieser
+scheitert oder auf Ablehnung stösst, kann er eine Koordination anordnen
+und nötigenfalls die erforderlichen Massnahmen zulasten der Säumigen
+ergreifen.
+4
+Der Gewässerraum für ein oberirdisches Gewässer wird in Form von Plänen
+und Vorschriften bestimmt, welche die Möglichkeiten der Bodennutzung
+sowie die Eigentumsbeschränkungen festlegen. Diese Unterlagen werden in
+der/den Standortgemeinde/n öffentlich aufgelegt. Anmerkungen und
+begründete Einsprachen können während 30 Tagen nach der Veröffentlichung
+im Amtsblatt eingereicht werden. Die Gemeinde überweist den Planentwurf
+mitsamt Bemerkungen und Einsprachen und zusammen mit ihrer Vormeinung
+an das Departement.
+5
+Nach Anhörung insbesondere der Dienststelle sowie der für den
+Umweltschutz, die Fischerei, die Wildtiere, die Raumplanung, die Natur und
+die Landwirtschaft zuständigen Dienststellen entscheidet der Staatsrat über die
+Einsprachen und genehmigt die Pläne mit den zugehörigen Vorschriften.
+6
+Der Gewässerraum kann im Rahmen von Genehmigungsverfahren für
+Ausführungsprojekte des Wasserbaus oder der Gewässerrevitalisierung
+ortsweise ausgeschieden werden.
+7
+Der Gewässerraum wird als Hinweis auf die Zonennutzungspläne und in die
+Bau- und Zonenreglemente der Gemeinden übertragen.
+8
+Eine Ausnahmebewilligung innerhalb des Gewässerraums im Sinne von
+Artikel 41c GSchG wird durch das Departement erteilt. Diese ist sodann in
+den Entscheid der Behörde des massgeblichen Verfahrens aufzunehmen,
+nachdem sie koordiniert öffentlich aufgelegt wurde und nachdem
+insbesondere die Dienststelle sowie die mit der Umwelt, der Fischerei, den
+Wildtieren, der Raumplanung und dem Natur- und Landschaftsschutz
+beauftragten Dienststellen dazu angehört worden sind.
+Art. 14 4
+1
+
+Wasserbau- und Revitalisierungspläne
+
+Vor der Ausarbeitung eines Ausführungsprojekts müssen das Departement,
+die Gemeinden oder die Gemeindeverbände einen Wasserbau- oder
+Revitalisierungsplan für die in ihrer Zuständigkeit liegenden betroffenen
+Gewässer ausarbeiten.4
+2
+Wasserbau- und Revitalisierungspläne legen für einen begrenzten Abschnitt
+die besonderen Wasserbaumassnahmen fest und regeln die Nutzungsweise des
+Bodens im Projektperimeter. Sie dienen als Grundlage für die
+Ausführungsprojekte und beinhalten im Wesentlichen:4
+a) einen bereichsübergreifenden technischen Bericht über die Gewässer und
+deren Bewirtschaftung im Einzugsgebiet;4
+
+721.1
+-7b) ein Plandossier, das namentlich Aufschluss über den Gewässerraum gibt
+und Studienvarianten enthält;4
+c) einen Umweltbericht oder eine Umweltnotiz zu der/den berücksichtigten
+Variante/n;4
 d) die kurze Darstellung natürlicher Gefahren vor und nach dem Ausbau;
 e) die genauen Angaben über die Abschnitte, in denen Schäden entstanden
 sind;
@@ -293,19 +387,19 @@ h) die Notwendigkeit der geplanten Massnahmen;
 i) erforderlichenfalls die Änderungsvorschläge für den Zonennutzungsplan
 und die entsprechende Reglementierung.
 3
-Die Wasserbaupläne bilden Gegenstand einer öffentlichen Information und
-unterliegen der Annahme durch den Staatsrat. Innerhalb von 30 Tagen nach
-der Veröffentlichung müssen allfällige Bemerkungen und Vorbehalte
-schriftlich an die betroffene Standortgemeinde oder, falls es sich um die
-Rhone und den Genfersee handelt, an das Departement gerichtet werden.
+Wasserbau- und Revitalisierungspläne bilden Gegenstand einer öffentlichen
+Information und unterliegen der Annahme durch den Staatsrat. Innerhalb von
+30 Tagen nach der Veröffentlichung müssen allfällige Bemerkungen und
+Vorbehalte schriftlich an die betroffene Standortgemeinde oder, falls es sich
+um die Rhone und den Genfersee handelt, an das Departement gerichtet
+werden.4
 4
-Vor der Annahme der Wasserbaupläne muss sich der Staatsrat vergewissern,
-dass die gewählte Lösung mit den Bundes-, Kantons- und
-Gemeindevorschriften über die Bodennutzung vereinbar ist, insbesondere mit
-den kantonalen Richtplänen und den Zonennutzungsplänen.
+Vor der Annahme der Wasserbau- und Revitalisierungspläne muss sich der
+Staatsrat vergewissern, dass die gewählte Lösung mit den Bundes-, Kantonsund Gemeindevorschriften über die Bodennutzung vereinbar ist, insbesondere
+mit den kantonalen Richtplänen und den Zonennutzungsplänen.4
 5
-Die Gültigkeit der Wasserbaupläne ist auf zehn Jahre begrenzt. Diese Frist
-kann in Ausnahmefällen verlängert werden.
+Die Gültigkeit der Wasserbau- und Revitalisierungspläne ist auf zehn Jahre
+begrenzt. Diese Frist kann in Ausnahmefällen verlängert werden.4
 Art. 15
 Planungszonen
 1
@@ -320,9 +414,7 @@ Sachwerte gefährden könnte.
 Die Einführung einer Planungszone und die Verlängerung ihrer
 Gültigkeitsdauer müssen Gegenstand einer öffentlichen Auflage bilden. In der
 Veröffentlichung werden der betroffene Bereich und der Zweck der
-
-721.1
--6Einführung oder der Beibehaltung der Planungszone angegeben. Innerhalb
+Einführung oder der Beibehaltung der Planungszone angegeben. Innerhalb
 von 30 Tagen nach der Veröffentlichung können allfällige Einsprecher durch
 schriftliche Einsprache an die zuständige Behörde geltend machen, dass die
 vorgesehene Planungszone nicht notwendig, ihre Dauer zu lang oder das
@@ -333,6 +425,9 @@ Kantonsgericht.
 Die Planungszonen treten mit der Veröffentlichung des Entscheids zu ihrer
 Einführung in Kraft. Sie haben grundsätzlich eine Gültigkeitsdauer von fünf
 Jahren. Die Behörde kann diese Dauer aus wichtigen Gründen verlängern.
+
+721.1
+-8-
 
 4. Abschnitt:
 
@@ -381,9 +476,7 @@ und Private verbindlich.
 3
 In Ermangelung rechtsgültiger Pläne und Vorschriften sind bauliche
 Massnahmen und Eigentumsbeschränkungen nach Bedarf Gegenstand von
-
-721.1
--7punktuellen Verfügungen durch die zuständige Baubewilligungsbehörde. Das
+punktuellen Verfügungen durch die zuständige Baubewilligungsbehörde. Das
 Verfahren wird durch das Gesetz über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege geregelt.
 Art. 19
@@ -395,7 +488,9 @@ Vorsorgliche Massnahmen
 1
 In Gebieten, in denen die Gefahrenzonenpläne und die entsprechenden
 Vorschriften in Erarbeitung stehen, beurteilt das Departement,
-beziehungsweise die Gemeinde nach Anhörung der kantonalen Fachstellen die
+
+721.1
+-9beziehungsweise die Gemeinde nach Anhörung der kantonalen Fachstellen die
 Konformität des jeweiligen Bau- und Umbauprojektes von Bauten und
 Anlagen.
 2
@@ -421,28 +516,48 @@ kann, müssen aktive Schutzmassnahmen ergriffen werden.
 2
 Für alle Massnahmen, die über den normalen Unterhalt hinausgehen, muss
 ein Wasserbauprojekt erstellt werden.
-Art. 23
-Renaturierung der Gewässer
+Art. 23 4
+
+Revitalisierung der Fliessgewässer
+
 1
-Die Wasserläufe sind zu renaturieren, wenn:
-a) sie ein ökologisches Defizit aufweisen oder wenn der für das Gewässer
-erforderliche Raum nicht gewährleistet ist;
-b) die durch diese Renaturierung bewirkte landschaftliche Aufwertung einen
-sozio-ökonomischen Mehrwert darstellt;
-c) die Massnahmen wirtschaftlich tragbar sind.
+
+Oberflächengewässer sind zu revitalisieren, wenn kumulativ Folgendes
+erfüllt ist:4
+a) sie weisen ein ökologisches Defizit auf;4
+b) sie verfügen über ein bedeutendes ökologisches Potential;4
+c) in Bezug auf ihren landschaftlichen Wert kann ein sozioökonomischer
+Mehrwert geschaffen werden;4
+d) das Vorgehen ist wirtschaftlich tragbar.4
 2
-Die Renaturierungs-Massnahmen müssen die Einhaltung der Ziele des
-Hochwasserschutzes gewährleisten.
+Revitalisierungsmassnahmen sind mit Rücksichtnahme auf die Erreichung
+der Hochwasserschutzziele zu gestalten. Sie umfassen namentlich:4
+a) die
+zur
+Gewährleistung
+der
+Biodiversität
+erforderliche
+Mindestvergrösserung des Gewässerraums;4
+b) die vorgezogene Freilegung abgedeckter Wasserlaufabschnitte;4
+c) den naturgerechten Ausbau des Flussbetts und der Böschungen
+zusätzlicher Abschnitte;4
+d) die Vernetzung aquatischer Lebensräume durch die Beseitigung von
+Hindernissen.4
+3
+Die Durchführung der Revitalisierungsmassnahmen obliegt dem
+Gewässereigentümer oder, nach Anhörung des Eigentümers, Dritten und hat
+im Einklang mit der kantonalen Planung zu erfolgen.4
 Art. 24
 Wasserbaumassnahmen
 1
 Zu den passiven Schutzmassnahmen gehören namentlich:
-- die Anpassung der Baureglemente in den Gefahrenzonen im Rahmen der
-Anpassung der Zonennutzungspläne,
+- die Anpassung der Baureglemente in den Gefahrenzonen und in den
+Gewässerräumen im Rahmen der Anpassung der Zonennutzungspläne,4
 - die Schaffung von Vorhersage- und Warnsystemen,
 
 721.1
--8- die in Anwendung des Gesetzes über die Organisation im Falle von
+- 10 - die in Anwendung des Gesetzes über die Organisation im Falle von
 Katastrophen und ausserordentlichen Lagen getroffenen Massnahmen.
 2
 Zu den aktiven Hochwasserschutzmassnahmen gehören namentlich:
@@ -452,8 +567,8 @@ Zu den aktiven Hochwasserschutzmassnahmen gehören namentlich:
 - die Ableitung der Hochwasser und/oder die Reduktion der
 Hochwasserspitze,
 - die Umleitung der Wassermengen,
-- die Instandsetzung oder der Ersatz von vorhandenen Schutzbauten, wenn
-möglich gleichzeitig mit der Renaturierung des Gewässers,
+- die Instandsetzung oder der Ersatz von vorhandenen Schutzbauten und
+gleichzeitig die Revitalisierung des Gewässers,4
 - die gegen Bodenbewegungen ergriffenen Massnahmen (Stabilisierung der
 Hänge durch natürliche und technische Massnahmen, usw.).
 3
@@ -462,8 +577,8 @@ werden.
 Art. 25
 Ausführungsprojekte
 1
-Der kantonale und kommunale Wasserbau ist rechtsverbindlich in den
-Ausführungsprojekten festzulegen.
+Der Ausbau oder die Revitalisierung kantonaler oder kommunaler Gewässer
+ist rechtsverbindlich in den Ausführungsprojekten festzulegen. 4
 2
 Die Ausführungsprojekte werden erstellt:
 a) durch das Departement für die kantonalen Gewässer und ersatzweise für
@@ -474,17 +589,14 @@ c) durch die betroffenen Dritten für die anderen Gewässer.
 Art. 26
 Inhalt des Ausführungsprojektes
 1
-Das Ausführungsprojekt beinhaltet namentlich:
-a) einen technischen Bericht;
-b) die Beschreibung der vorgesehenen Massnahmen;
-c) die Festlegung potenzieller Überschwemmungszonen und der
-unerlässlichen Baubeschränkungen;
-d) ein Dossier, das namentlich die folgenden Pläne enthält: einen
-Übersichtplan, Situationspläne für die vorgesehenen Massnahmen, Längsund Querprofile mit den charakteristischen Wasserständen und
-gegebenenfalls die Baulinien;
-e) einen Bericht oder Kurzbericht über die Auswirkungen auf die Umwelt;
-f) die zu enteignenden Rechte (Enteignungsplan);
-g) den Kostenvoranschlag.
+Das Ausführungsprojekt beinhaltet namentlich:4
+a) einen technischen Bericht, inklusive Kostenvoranschlag;4 4
+b) ein Plandossier, inklusive Gewässerraum und4 Enteignungen;
+c) einen Umweltbericht oder eine Umweltnotiz;
+d) Gesuche für 4Spezialbewilligungen;4
+e) aufgehoben;4
+f) aufgehoben;4
+g) aufgehoben.
 2
 Die Einzelheiten werden in der Verordnung geregelt.
 Art. 27
@@ -495,16 +607,15 @@ Das Ausführungsprojekt und die dazugehörigen Unterlagen werden während
 aufgelegt, wo sie jeder Interessierte einsehen kann. Die Veröffentlichung hat
 im Amtsblatt und in der betroffenen Gemeinde nach örtlicher Gepflogenheit
 zu erfolgen und muss den Hinweis auf das Einspracherecht enthalten.
-
-721.1
--9Die zuständige Behörde kann auf diese öffentliche Auflage verzichten, wenn
+2
+Die zuständige Behörde kann auf diese öffentliche Auflage verzichten, wenn
 es sich um ein Projekt von geringer Bedeutung oder um geringfügige
 Änderungen handelt und wenn die betroffenen Eigentümer schriftlich ihr
 Einverständnis gegeben haben oder wenn ihnen Gelegenheit zur
 Einsichtnahme und zur Einsprache gegeben wurde.
-2
 
-Art. 28
+721.1
+- 11 Art. 28
 
 Auswirkung der öffentlichen Auflage oder der persönlichen
 Anzeige
@@ -560,19 +671,20 @@ Geltendmachung einer Rechtsverwahrung tun.
 2
 Das Ergebnis der Verhandlungen sowie die nicht erledigten Einsprachen
 werden in einem Protokoll festgehalten.
-
-721.1
-- 10 Art. 33
+Art. 33
 Vorzeitige Ausführung
 1
 Nach Ablauf der öffentlichen Auflage kann der Staatsrat die vorzeitige
 Ausführung der projektierten Massnahmen genehmigen, wenn
 a) keine Einsprachen vorliegen und
 b) das Ausführungsprojekt voraussichtlich genehmigt wird.
-2
-Die Genehmigung zur vorzeitigen Ausführung wird dem Gesuchsteller auf
+
+721.1
+- 12 Die Genehmigung zur vorzeitigen Ausführung wird dem Gesuchsteller auf
 dessen Wag und Gefahr erteilt und ist nicht gleichbedeutend mit einer
 Subventionierungszusage.
+2
+
 Art. 34
 Koordination
 1
@@ -584,15 +696,15 @@ formell zu koordinieren.
 Zu diesem Zwecke und wenn die verschiedenen Bewilligungen der
 kantonalen Zuständigkeit unterliegen, leitet der Staatsrat das
 Instruktionsverfahren, holt die Stellungnahmen der betroffenen Behörden oder
-Organe ein und wiegt sämtliche vorhandenen Interessen gegenseitig ab, bevor
-er seinen Entscheid fällt, dessen Elemente sich nicht widersprechen dürfen.
+Organe ein und wiegt sämtliche vorhandenen Interessen gegenseitig ab. Wird
+bei Widersprüchen keine Einigung erzielt, so fällt er einen Entscheid.4
 3
-Er integriert in seinem Gesamtentscheid alle in Bezug auf das Projekt zu
-erlassenden kantonalen Bewilligungen derart, dass gegen seinen Entscheid nur
-ein einziger Rechtsmittelweg offen steht. Sollte diese Konzentration nicht
-möglich sein, achtet er darauf, dass kein Widerspruch zu den getrennt
+Er integriert alle in Bezug auf das Projekt zu erlassenden kantonalen
+Bewilligungen in seinem Gesamtentscheid so, dass gegen den Entscheid nur
+ein einziger Rechtsmittelweg offen steht. Sollte diese Kompetenzenattraktion
+nicht machbar sein, so achtet er darauf, dass kein Widerspruch zu den getrennt
 erlassenen Entscheiden besteht und dass sie gleichzeitig mit seinem Entscheid
-eröffnet werden.
+eröffnet werden.4
 Art. 35
 Entscheid über das Ausführungsprojekt
 1
@@ -605,28 +717,11 @@ Die Genehmigung des Ausführungsprojekts umfasst die Erklärung des
 öffentlichen Nutzens und begründet überdies das Recht auf Enteignung aller
 zur Ausführung des Werkes benötigten dinglichen Rechte an Grundstücken
 sowie der aus dem Grundeigentum hervorgehenden Nachbarrechte, ferner der
-persönlichen Rechte von Mietern und Pächtern. Darüber hinaus ist das
-kantonale Enteignungsgesetz anwendbar.
-Art. 35bis 2,3
-1
-
-Verfahrenskoordination
-
-Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
-erfordert, werden die einzelnen Entscheide zu einem Gesamtentscheid
-zusammengefasst, welcher von der für das massgebliche Verfahren
-zuständigen Behörde gefällt wird und gegen welchen es nur einen
-Rechtsmittelweg gibt.
-2
-Falls bei Widersprüchen keine Einigung erzielt werden kann, fällt die für das
-massgebliche Verfahren zuständige Behörde einen Entscheid.
-
-721.1
-- 11 Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn eine
-Konzentration der Kompetenzen nicht realisierbar ist, namentlich wenn das
-massgebliche Verfahren auf Gemeindeebene entschieden wird.
-3
-
+persönlichen Rechte von Mietern und Pächtern. Darüber hinaus sind das
+kantonale Enteignungsgesetz sowie die Vorschriften über die Vermarchung
+gemäss Artikel 65 ff. des kantonalen Strassengesetzes anwendbar.4
+Art. 35bis 2,3, 4
+Aufgehoben
 Art. 36
 Rechtskraft des Ausführungsprojektes
 1
@@ -637,7 +732,9 @@ Zeitpunkt des Eintritts der Rechtskraft des Ausführungsprojektes anzugeben.
 2
 Das rechtskräftige Ausführungsprojekt wird zudem in der oder den
 Standortgemeinde(n) aufgelegt, wo jeder Interessierte Einsicht nehmen kann.
-Art. 37
+
+721.1
+- 13 Art. 37
 Verzicht, Abänderung des rechtskräftigen Projekts
 Die vorgenannten Verfahrensbestimmungen gelten sinngemäss für die
 wichtige Abänderung des Ausführungsprojektes und für den Verzicht des
@@ -683,9 +780,7 @@ Die Auflage, die notwendigen Arbeiten durchzuführen, um die Schiffbarkeit
 der für die Schifffahrt zugelassenen Gewässer sicherzustellen, wie das
 Entfernen von Treibgut, wird gemäss Spezialgesetzgebung oder in der
 Konzession festgelegt.
-
-721.1
-- 12 Art. 40
+Art. 40
 Unterhaltsarbeiten; Ausführung
 1
 Die Unterhaltsarbeiten können ohne Ausführungsprojekt ausgeführt werden,
@@ -699,7 +794,9 @@ Innerhalb von 30 Tagen ab Ankündigung der Unterhaltsarbeiten wird deren
 Ausführung vom Departement bewilligt, wenn sie:
 a) den ordentlichen Unterhaltsarbeiten für Gewässer und den geltenden
 Richtlinien entsprechen;
-b) mit dem Wasserbauplan übereinstimmen;
+
+721.1
+- 14 b) mit dem Wasserbauplan übereinstimmen;
 c) sich an die vom Kanton im Einvernehmen mit den Gemeinden
 festgelegten Prioritäten halten.
 
@@ -753,9 +850,7 @@ Bundesbeiträge und Umsetzung
 1
 Der Kanton unternimmt die nötigen Schritte zur Erlangung von
 Bundesbeiträgen für Wasserbauprojekte, die entweder in Form von
-
-721.1
-- 13 Verfügungen oder im Rahmen von Programmvereinbarungen gewährt
+Verfügungen oder im Rahmen von Programmvereinbarungen gewährt
 werden.
 2
 Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet
@@ -763,27 +858,42 @@ Gegenstand eines Ausführungsprogramms.
 3
 Die Modalitäten werden in der Verordnung festgelegt.
 
+721.1
+- 15 -
+
 8. Abschnitt:
+Art. 44
+
+4
 
 Finanzierung
 
-Art. 44
-Wasserbau
+Wasserbau und Revitalisierung
+
 1
+
 Beim kommunalen Wasserbau, nach Abzug eventueller Beteiligungen
-Dritter:
-a) beteiligt sich der Kanton mit einer Subvention von 65 Prozent bis 85
+Dritter:4
+a)
+beteiligt sich der Kanton mit einer Subvention von 65 Prozent bis 85
 Prozent der anerkannten Kosten. Die kantonale Subvention umfasst die
 vom Bund erhaltenen Beiträge;
-b) ist die kantonale Subvention von der Ausbaunatur und deren Interesse für
-die betroffenen öffentlichen Gemeinwesen abhängig. Die Bedingungen zur
-Erlangung der Subventionen, die Kriterien zur Festlegung der Prioritäten
-der Projekte und derer Subventionssätze werden in der Verordnung
-präzisiert;
-c) kann der Kanton den Gemeinden eine zusätzliche, ausserordentliche
-Subvention von maximal 10 Prozent für diejenigen Arbeiten gewähren, die
-sie nicht ausführen könnten, ohne dadurch ihre Finanzlage zu gefährden;
-d) kann die kantonale Subvention in Form einer Pauschale erteilt werden.
+abis) beteiligt sich der Kanton bis zu 90 Prozent an den anerkannten Kosten
+für eine Gewässerrevitalisierung. Die vom Bund erhaltenen Beiträge
+sind in der kantonalen Subvention inbegriffen;4
+b)
+wird die kantonale Subvention nach der Art der Ausbau- und/oder
+Revitalisierungsmassnahmen und nach deren Bedeutung für Natur und
+Gesellschaft bemessen. Die Bedingungen zur Erlangung der
+Subventionen, die Kriterien zur Festlegung der Prioritäten der Projekte
+und derer Subventionssätze werden in der Verordnung präzisiert;4
+c)
+kann der Kanton den Gemeinden eine zusätzliche, ausserordentliche
+Subvention von maximal 10 Prozent für diejenigen Arbeiten gewähren,
+die sie nicht ausführen könnten, ohne dadurch ihre Finanzlage zu
+gefährden;
+d)
+kann die kantonale Subvention in Form einer Pauschale erteilt werden.
 2
 Beim kantonalen Wasserbau, nach Abzug der Beiträge des Bundes und
 eventueller Beteiligungen Dritter:
@@ -813,15 +923,16 @@ Prozent am Unterhalt der kommunalen Gewässer unter Berücksichtigung
 des Interesses der betroffenen öffentlichen Gemeinwesen. Die Modalitäten
 für die Berechnung der Subventionierung werden in der Verordnung
 festgelegt;
+b) beteiligen sich die Gemeinden mit einem Beitrag von 30 Prozent am
+Unterhalt der auf ihrem Gebiet befindlichen kantonalen Gewässer.
 
 721.1
-- 14 b) beteiligen sich die Gemeinden mit einem Beitrag von 30 Prozent am
-Unterhalt der auf ihrem Gebiet befindlichen kantonalen Gewässer.
-2
-Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
+- 16 Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
 3
 Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt
 anderer Bestimmungen zulasten der Eigentümer.
+2
+
 Art. 47
 Studien und Arbeiten von allgemeinem Interesse
 1
@@ -880,7 +991,7 @@ beratende Funktion, dient als Vermittler zwischen den Gemeinden und stellt
 die Koordination bei dringenden Arbeiten sicher.
 
 721.1
-- 15 Art. 51
+- 17 Art. 51
 Kontrolle der Gewässer
 1
 Die im Sinne von Artikel 6 zuständige Behörde kontrolliert den Zustand der
@@ -937,7 +1048,7 @@ der Ersatzvornahme. Die Einstellung der Arbeiten ist unverzüglich
 vollstreckbar.
 
 721.1
-- 16 Die Wiederherstellungsverfügung muss die folgenden Elemente enthalten:
+- 18 Die Wiederherstellungsverfügung muss die folgenden Elemente enthalten:
 a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur
 Herbeiführung des rechtmässigen Zustandes zu treffen hat;
 b) die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen
@@ -978,23 +1089,25 @@ Bauten im Bereich der Gewässer
 Jedes Gesuch zur Baubewilligung einer Baute oder einer Anlage im Bereich
 eines Gewässers bedarf einer begründeten Vormeinung der für die Gewässer
 zuständigen Dienststelle.
-Art. 56
-Kiesentnahme aus Gewässern
+Art. 56 4
 1
+
+Materialentnahme aus Gewässern
+
 Der Staatsrat oder der Gemeinderat kann aus Gründen der Sicherheit und des
 Unterhalts im Rahmen des Gemeindegesetzes eine Konzession oder eine
-Bewilligung für die Kiesentnahme erteilen, sofern die natürliche
+Bewilligung für die Materialentnahme erteilen, sofern die natürliche
 Geschiebebilanz dadurch nicht dauerhaft gestört wird und die Bestimmungen
-über den Gewässer- oder Naturschutz eingehalten werden. Es besteht kein
-Rechtsanspruch auf Kiesentnahme. Die kommunalen Konzessionen müssen
-vom Staatsrat genehmigt werden.
+über den Gewässer- oder Naturschutz eingehalten werden. Die kommunalen
+Konzessionen müssen vom Staatsrat genehmigt werden. Vorbehalten bleibt
+die Erteilung einer Spezialbewilligung nach Gewässerschutzgesetzgebung.4
 2
 Die Gebühren für die Kiesentnahme im Genfersee und in der Rhone werden
 vom Staatsrat festgesetzt; die Gemeinden bestimmen die Höhe der Gebühren
 für die anderen Gewässer.
 
 721.1
-- 17 Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme
+- 19 Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme
 gestört wird oder falls gegen Bestimmungen des Gewässer- oder
 Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von
 der zuständigen Behörde widerrufen oder eingeschränkt werden.
@@ -1052,7 +1165,7 @@ c) wer in irgendeiner anderen Weise gegen das Gesetz oder dessen
 Ausführungsbestimmungen verstösst.
 
 721.1
-- 18 In schweren Fällen, namentlich bei der Realisierung eines
+- 20 In schweren Fällen, namentlich bei der Realisierung eines
 Ausführungsprojektes trotz verweigerter Genehmigung, bei Verletzung der
 Vorschriften aus Habgier oder im Wiederholungsfall kann die Busse bis auf
 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne
@@ -1101,9 +1214,10 @@ des vorliegenden Gesetzes.
 Der Staatsrat erlässt:
 a) eine Verordnung über den Wasserbau, die namentlich die folgenden
 Gegenstände umfasst: die unterstellten Gewässer, die Übertragung von
-Aufgaben, den Inhalt des Ausführungsprojekts, die finanzielle Aufteilung
-der Projekte, die Kriterien der Beteiligung der Gemeinden, die
-Subventionierung;
+Aufgaben, den wesentlichen materiellen Inhalt der die Gefahrenzonen
+begleitenden Vorschriften, den Inhalt des Ausführungsprojekts, die
+finanzielle Aufteilung der Projekte, die Kriterien der Beteiligung der
+Gemeinden, die Subventionierung;4
 b) alle anderen für die Umsetzung des vorliegenden Gesetzes erforderlichen
 Bestimmungen.
 Art. 63
@@ -1113,7 +1227,7 @@ Bestimmungen und namentlich das Gesetz über die Wasserläufe vom 6. Juli
 1932 aufgehoben.
 
 721.1
-- 19 Art. 64
+- 21 Art. 64
 Übergangsbestimmungen
 1
 Die Ausführungsprojekte, die vor Inkrafttreten des vorliegenden Gesetzes
@@ -1156,6 +1270,10 @@ Fassung gemäss Art. 57 Bst. d des Gesetzes
 Fassung gemäss Ziff. II Abs. 2 Bst. c der
 Änderung des Gesetzes über den Natur- und
 Heimatschutz vom 14.09.2011
+4
+Änderung vom 16. Mai 2013 (Kantonales
+Gewässerschutzgesetz vom 16. Mai 2013 , Art.
+51)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1177,3 +1295,8 @@ Abl. Nr. 38/2011
 52/2011
 
 1.01.2012
+
+Abl. Nr. 36/2013,
+Abl. Nr. 52/2013
+
+01.01.14
