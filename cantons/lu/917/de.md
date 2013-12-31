@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/57364/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/57366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10854"
 format: "pdf"
 ---
@@ -13,18 +13,19 @@ Nr. 917
 Verordnung
 über die kontrollierte Ursprungsbezeichnung
 für Weine
-vom 7. Juli 2009* (Stand 1. Februar 2011)
+vom 7. Juli 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom
-29. April 19981, die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr
-von Wein vom 14. November 20072 und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 3,
+29. April 1998 1, die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr
+von Wein vom 14. November 2007 2 und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 3,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
 §1
 
 Kontrollierte Ursprungsbezeichnung
+
 Die Bezeichnungen «Kontrollierte Ursprungsbezeichnung» (KUB) oder «Appellation
 d’Origine Contrôlée» (AOC) dürfen nur verwendet werden, wenn die Voraussetzungen
 gemäss den §§ 2–9 erfüllt sind.
@@ -32,19 +33,22 @@ gemäss den §§ 2–9 erfüllt sind.
 §2
 
 Abgrenzung des Produktionsgebietes
-Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
+
 1
 
+Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
 2
+
 Rebflächen, aus denen Weine mit kontrollierter Ursprungsbezeichnung (KUB-/AOCWeine) gewonnen werden sollen, müssen sich in einer Weinregion befinden.
 
 §3
 
 Weinbezeichnungen
-Auf der Hauptetikette der Weinflaschen muss die Bezeichnung «KUB Luzern» oder
-«AOC Luzern» aufgeführt werden.
+
 1
 
+Auf der Hauptetikette der Weinflaschen muss die Bezeichnung «KUB Luzern» oder
+«AOC Luzern» aufgeführt werden.
 * G 2009 241
 1
 SR 910.1
@@ -61,20 +65,21 @@ Nr. 917
 
 Als zusätzliche Weinbezeichnungen dürfen der Kanton, die Weinregion, die Gemeinde
 oder der Gemeindeteil und die Reblage verwendet werden.
+
 3
 
 Für Mischungen von Weinen aus verschiedenen Weinregionen darf nur der Kanton, für
 Mischungen von Weinen aus verschiedenen Gemeinden oder Gemeindeteilen dürfen nur
-der Kanton und die Weinregion und für Mischungen von Weinen aus verschiedenen
-Reblagen nur der Kanton, die Weinregion und die Gemeinde oder der Gemeindeteil als
-zusätzliche Weinbezeichnungen verwendet werden.
+der Kanton und die Weinregion und für Mischungen von Weinen aus verschiedenen Reblagen nur der Kanton, die Weinregion und die Gemeinde oder der Gemeindeteil als zusätzliche Weinbezeichnungen verwendet werden.
 
 §4
 
 Rebsorten
+
+1
+
 KUB-/AOC-Weine dürfen nur aus den Rebsorten, die im Anhang 1 aufgeführt sind,
 sowie deren Mischungen hergestellt werden.
-1
 
 2
 
@@ -83,15 +88,17 @@ Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
 §5
 
 Anbaumethoden
+
 Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müssen aus Rebflächen stammen, die nach einer der im Anhang 2 aufgeführten Anbaumethoden bewirtschaftet werden.
 
 § 64
 
 Mindestzuckergehalt
-Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
-für die einzelnen zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
 
 1
+
+Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
+für die einzelnen zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
 
 2
 
@@ -100,10 +107,11 @@ Die Dienststelle veröffentlicht ihre Verfügung über die Mindestzuckergehalte 
 § 75
 
 Maximale Flächenerträge
-Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
-für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
 
 1
+
+Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
+für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
 
 2
 
@@ -111,9 +119,11 @@ Die Dienststelle veröffentlicht ihre Verfügung über die Höchsterträge im Lu
 Kantonsblatt.
 
 §8
+
 Methoden der Weinbereitung
 KUB-/AOC-Weine müssen nach den im Anhang 3 aufgeführten anerkannten Methoden
 der guten önologischen Herstellungspraxis bereitet sein.
+
 4
 Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
 (G 2010 230).
@@ -123,14 +133,15 @@ Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2
 
 Nr. 917
 
-3
-
 §9
 
+3
 Analyse und sensorische Prüfung
+
+1
+
 Die Produzentinnen und Produzenten sind verpflichtet, ihre KUB-/AOC-Weine der
 Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine sensorische Prüfung zur Verfügung zu stellen.
-1
 
 2
 
@@ -142,17 +153,18 @@ Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und G
 4
 
 Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle
-und Veterinärwesen6 bei und erlässt die nötigen Weisungen. 7
+und Verbraucherschutz 6 bei und erlässt die nötigen Weisungen. 7
 
 5
 
 Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der
 analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und
-Veterinärwesen mit. 8
+Verbraucherschutz mit. 8
 
 § 10
 
 Kosten
+
 Die Kosten für die analytische und die sensorische Prüfung sowie die administrativen
 Aufwendungen gehen zulasten der Produzentinnen und Produzenten.
 
@@ -165,14 +177,12 @@ b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das trad
 c. ... 9
 
 § 12
-
 Rechtsschutz
-
 Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften
 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 10 angefochten werden.
 6
-Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die
-Bezeichnung «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt.
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
+§ 9 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 7
 Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
 (G 2010 230).
@@ -191,11 +201,13 @@ Nr. 917
 § 13
 
 Aufhebung eines Erlasses
-Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 200411 wird aufgehoben.
+
+Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 2004 11 wird aufgehoben.
 
 § 14
 
 Inkrafttreten
+
 Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 7. Juli 2009
@@ -275,7 +287,6 @@ Verzeichnis der zugelassenen Anbaumethoden
 (§ 5)
 Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC)
 sind folgende Anbaumethoden zugelassen:
-
 1. Stickelbau
 2. Drahtbau im Direktzug
 3. Drahtbau in Querterrassenlagen
