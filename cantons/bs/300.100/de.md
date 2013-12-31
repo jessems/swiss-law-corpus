@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/2642/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/2855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Januar 2012)
+Vom 21. September 2011 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -73,15 +73,15 @@ beschliesst:
 
 ###### § 6
 
-<sup>1</sup> Der Regierungsrat setzt eine unabhängige Ethikkommission ein. Die Mitglieder der Kommission legen ihre Interessenbindungen gegenüber der Wahlbehörde offen.
+<sup>1</sup> Der Regierungsrat setzt eine unabhängige Ethikkommission gemäss Art. 54 Abs. 1 des Bundesgesetzes über die Forschung am Menschen (Humanforschungsgesetz, HFG) vom 30. September 2011 ein. \*
 
 <sup>2</sup> Der Regierungsrat strebt kantonsübergreifende Trägerschaften an.
 
-<sup>3</sup> Die Ethikkommission unterzieht Forschungsvorhaben mit Menschen, menschlichen Organen, Geweben und Zellen sowie damit zusammenhängenden Daten einer ethischen Beurteilung und überprüft ihre wissenschaftliche Qualität.
+<sup>3</sup> … \*
 
-<sup>4</sup> Sie befolgt kantonales, eidgenössisches und internationales Recht sowie die nationalen und internationalen Richtlinien und anerkannten Grundsätze von Wissenschaft und Ethik.
+<sup>4</sup> … \*
 
-<sup>5</sup> Sie ist die unabhängige Instanz nach Art. 13 Abs. 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004.
+<sup>5</sup> Die Ethikkommission ist die unabhängige Instanz nach Art. 13 Abs. 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004. \*
 
 # III. Institutionen
 
@@ -206,15 +206,15 @@ beschliesst:
 - a) dies vorbehältlich § 17 Abs. 3 dem mutmasslichen Willen der Patientin oder des Patienten entspricht; oder
 - b) angesichts des Leidens der Patientin oder des Patienten eine weitere Lebenserhaltung nicht zumutbar ist.
 
-## IV.5. Einwilligung bei Einbezug in die Ausbildung und Forschung
+## IV.5. Einwilligung bei Einbezug in die Ausbildung \*
 
 ###### § 19
 
-<sup>1</sup> Patientinnen und Patienten dürfen nur nach vorangegangener Aufklärung und mit ihrer jederzeit frei widerrufbaren Einwilligung in die Aus-, Weiter- und Fortbildung sowie Forschung einbezogen werden.
+<sup>1</sup> Patientinnen und Patienten dürfen nur nach vorangegangener Aufklärung und mit ihrer jederzeit frei widerrufbaren Einwilligung in die Aus-, Weiter- und Fortbildung einbezogen werden. \*
 
-<sup>2</sup> Urteilsunfähige Personen dürfen in die Forschung oder in die Aus-, Weiter- und Fortbildung nur einbezogen werden, wenn gleichwertige Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden können. Lässt das Aus-, Weiter-, Fortbildungs- oder Forschungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein.
+<sup>2</sup> Urteilsunfähige Personen dürfen in die Aus-, Weiter- und Fortbildung nur einbezogen werden, wenn gleichwertige Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden können. Lässt das Aus-, Weiter- oder Fortbildungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein. \*
 
-<sup>3</sup> Im Übrigen gilt für die Forschung § 6.
+<sup>3</sup> … \*
 
 ## IV.6. Obduktion
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>4</sup> Vorbehalten bleibt die behördlich angeordnete Obduktion zur Feststellung einer strafbaren Handlung oder zur Feststellung der Identität der verstorbenen Person.
 
-<sup>5</sup> Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter-, und Fortbildungs- sowie Forschungszwecken ist zulässig, wenn die verstorbene Person ihren Körper ausdrücklich hierzu vermacht hat.
+<sup>5</sup> Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter- und Fortbildungszwecken ist zulässig, wenn die verstorbene Person ihren Körper ausdrücklich hierzu vermacht hat. \*
 
 # V. Fachpersonen im Gesundheitswesen
 
@@ -273,7 +273,14 @@ beschliesst:
 
 <sup>2</sup> Die Notfalldienste sind durch die Berufsverbände zu organisieren. Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
 
-<sup>3</sup> Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden und sowohl Mitglieder als auch Nichtmitglieder bei einer Entbindung zu zweckgebundenen Ersatzabgaben verpflichten.
+<sup>3</sup> Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden. Bei einer Entbindung verpflichten sie sowohl Mitglieder als auch Nichtmitglieder zu zweckgebundenen Ersatzabgaben. \*
+
+<sup>4</sup> Die jährliche Abgabe beträgt zwischen CHF 1'000 und CHF 6'000. Sie ist abhängig von der Anzahl nicht geleisteter Einsätze. Sie kann in folgenden Fällen um die Hälfte reduziert werden: \*
+
+- a) Krankheits- oder unfallbedingte Verhinderung, welche die Notfalldienstleistung übermässig erschwert oder verunmöglicht;
+- b) während der Dauer einer Schwangerschaft und vier Monaten nach der Niederkunft;
+- c) Erreichen einer durch die Berufsverbände zu bestimmenden Altersgrenze;
+- d) bei Alleinerziehung von Kindern, bis zur Vollendung des 7. Altersjahres des jüngsten Kindes.
 
 ## V.6. Schweigepflicht
 
@@ -699,12 +706,34 @@ KB 24.09.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.09.2011 | 01.01.2012 | Erlass | Erstfassung | KB 24.09.2011 |
+| 19.12.2013 | 01.01.2014 | § 6 Abs. 1 | geändert | - |
+| 19.12.2013 | 01.01.2014 | § 6 Abs. 3 | aufgehoben | - |
+| 19.12.2013 | 01.01.2014 | § 6 Abs. 4 | aufgehoben | - |
+| 19.12.2013 | 01.01.2014 | § 6 Abs. 5 | geändert | - |
+| 19.12.2013 | 01.01.2014 | Titel IV.5. | geändert | - |
+| 19.12.2013 | 01.01.2014 | § 19 Abs. 1 | geändert | - |
+| 19.12.2013 | 01.01.2014 | § 19 Abs. 2 | geändert | - |
+| 19.12.2013 | 01.01.2014 | § 19 Abs. 3 | aufgehoben | - |
+| 19.12.2013 | 01.01.2014 | § 20 Abs. 5 | geändert | - |
+| 19.12.2013 | 01.01.2013 | § 25 Abs. 3 | geändert | - |
+| 19.12.2013 | 01.01.2013 | § 25 Abs. 4 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.09.2011 | 01.01.2012 | Erstfassung | KB 24.09.2011 |
+| § 6 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 3 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
+| § 6 Abs. 4 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
+| § 6 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
+| Titel IV.5. | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 19 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 19 Abs. 2 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 19 Abs. 3 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
+| § 20 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 25 Abs. 3 | 19.12.2013 | 01.01.2013 | geändert | - |
+| § 25 Abs. 4 | 19.12.2013 | 01.01.2013 | eingefügt | - |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
