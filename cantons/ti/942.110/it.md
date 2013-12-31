@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.110"
 title: "Regolamento della legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2013-02-22"
-source: "https://www.lexfind.ch/tolv/107434/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/107438/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20336"
 format: "pdf"
 ---
@@ -63,8 +63,6 @@ dell’esercizio stesso e formare un complesso distinto e separato dalle eventua
 medesimo stabile, adibite ad altro uso.
 Controllo dell’accesso
 (art. 4)
-
-1
 
 Art. 5
 
@@ -128,8 +126,6 @@ dall’esercizio principale, devono rimanere aperti unicamente in concomitanza c
 essere situati su un’area appropriatamente delimitata.
 Dipendenze
 
-2
-
 1L’albergo può comprendere delle dipendenze che fanno parte integrante della
 Art. 12
 gestione alberghiera.
@@ -192,8 +188,6 @@ caldi almeno negli orari usuali dei pasti.
 2La loro dotazione strutturale dev’essere adeguata alla capienza dei locali.
 3Se il ristorante offre pure alloggio è applicabile l’art. 15 cpv. 2.
 Snack-bar
-
-3
 
 Art. 22
 
@@ -260,8 +254,6 @@ Art. 33
 Per il rilascio delle autorizzazioni alla conduzione di un esercizio da parte dell’Ufficio, il
 Municipio parifica all’uno o all’altro degli esercizi elencati e definiti negli articoli precedenti, i nuovi
 
-4
-
 generi di esercizio che dovessero sorgere con terminologie diverse da quelle attualmente in uso, e
 ciò a seconda delle loro caratteristiche e della loro destinazione.
 Capitolo sesto
@@ -323,8 +315,6 @@ Art. 43
 (WC) separati per sesso; da 51 a 100 persone sono necessari un WC uomini, un pissoir, due WC
 donne; per ogni 50 persone in più si devono aggiungere un WC uomini (rispettivamente un pissoir)
 e un WC donne.
-
-5
 
 2I posti del servizio all’aperto (terrazze, ecc.) sono tenuti in considerazione, ai fini del numero di
 
@@ -400,8 +390,6 @@ Art. 51
 verso l’esterno di almeno la metà del perimetro della struttura; l’apertura del soffitto non è presa in
 considerazione.
 
-6
-
 2Tende, gazebo, vetrate, terrazze, porticati e altre strutture analoghe sono considerati spazi chiusi
 
 se non rispondono ai requisiti del cpv. 1.
@@ -464,8 +452,6 @@ dell’autorizzazione.
 b) Strutturali
 (art. 7 e 10)
 
-7
-
 Art. 58
 In caso di cambiamenti strutturali suscettibili di modificare la capacità ricettiva e la
 funzionalità della struttura, il Municipio è tenuto a rilasciare una nuova attestazione di idoneità ed a
@@ -512,47 +498,45 @@ Art. 64
 La vigilanza sulla formazione professionale e sull’organizzazione degli esami per
 l’ottenimento del diploma è di competenza del Dipartimento dell’educazione, della cultura e dello
 sport che la esercita per il tramite della DFP.
-Commissione di vigilanza
-(art. 12)
-Art. 65
-Il Dipartimento dell’educazione, della cultura e dello sport nomina una Commissione di
-vigilanza di otto membri composta rispettivamente da:
-–
-un rappresentante della Divisione della formazione professionale;
-–
-un rappresentante della Divisione degli interni;
-–
-un rappresentante della Federazione Esercenti ed Albergatori Ticino (in seguito:
-Gastroticino);
-–
-un rappresentante di Hôtellerie Suisse, Sezione Ticino;
-–
-un rappresentante dell’Associazione delle consumatrici della Svizzera Italiana;
-–
-il Direttore della Scuola specializzata superiore alberghiera e del turismo;
-–
-il Presidente della Commissione d’esame;
-–
-il Capo dell’Ufficio del commercio e dei passaporti.
+2
+
+Art. 65-66 …
+
+Regolamento d’esame
+(art. 13)
+3
+1Il Dipartimento dell’educazione, della cultura e dello sport emana il relativo
+Art. 67
+regolamento d’esame e nomina la Commissione d’esame, in cui devono figurare almeno un
+rappresentante per:
+la Divisione della formazione professionale;
+il Dipartimento delle istituzioni;
+la Federazione Esercenti ed Albergatori Ticino (in seguito: Gastroticino);
+Hôtellerie suisse, Sezione Ticino;
 1
 
 Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+Art. abrogati dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 556.
+3
+Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 556.
+2
 
-8
+-
 
-Compiti della Commissione di vigilanza
-(art. 12)
-Art. 66
-La Commissione di vigilanza segnatamente:
-a) esercita mansioni di vigilanza sull’insegnamento offerto e i relativi esami;
-b) propone modifiche dei curricoli formativi offerti;
-c) collabora nella politica d’informazione nei confronti del settore;
-d) esamina e discute le relazioni del Presidente della Commissione d’esame.
-Regolamento d’esame
-(art. 13)
-Art. 67
-Il Dipartimento dell’educazione, della cultura e dello sport emana il relativo regolamento
-d’esame.
+la Scuola specializzata superiore alberghiera e del turismo.
+
+2In aggiunta ai compiti previsti dal regolamento d’esame, la Commissione d’esame:
+
+a)
+b)
+c)
+d)
+
+esercita mansioni di vigilanza sull’insegnamento offerto e i relativi esami;
+propone modifiche dei curricoli formativi offerti;
+collabora nella politica d’informazione nei confronti del settore;
+esamina e discute le relazioni del Presidente della Commissione d’esame.
+
 Periodo di pratica
 (art. 13)
 1Per ottenere il diploma il candidato, oltre a dover superare l’esame secondo lo
@@ -571,7 +555,7 @@ Comprova
 (art. 13)
 1Il periodo di pratica in Svizzera è comprovato da una dichiarazione salariale AVS,
 Art. 69
-2
+4
 presso un esercizio pubblico di cui all’art. 6 Lear.
 2Il periodo di pratica all’estero è comprovato da una dichiarazione rilasciata dall’autorità preposta
 del luogo dove è stato effettuato.
@@ -598,21 +582,17 @@ Orari di apertura e di chiusura
 (art. 16 cpv. 1 e 27 cpv. 1 lett. a)
 1Entro i limiti di orario comunicati al Municipio, l’esercizio deve sempre rimanere aperto.
 Art. 71
-
-2
-
-Cpv. modificato dal R 19.2.2013; in vigore dal 22.2.2013 - BU 2013, 111.
-
-9
-
 2Entro i limiti previsti dall’art. 16 cpv. 1 Lear, gli esercizi possono rimanere aperti, oltre gli orari
-
 notificati al Municipio, 1 ora oltre l’orario di chiusura pomeridiana e 2 ore oltre l’orario di chiusura
 serale.
 3L’obbligo di rimanere aperti almeno per otto ore giornaliere anche non consecutive per un minimo
 di 5 giorni alla settimana non è applicabile agli esercizi elencati all’art. 6 cifra 3, 4 e 5
 rispettivamente all’art. 7 cifra 3, 4, 6 e 7.
 Annuncio
+4
+
+Cpv. modificato dal R 19.2.2013; in vigore dal 22.2.2013 - BU 2013, 111.
+
 (art. 16 cpv. 1 e 27 cpv. 2)
 1Il gerente comunica tempestivamente al Municipio o alla Polizia comunale la decisione
 Art. 72
@@ -666,9 +646,6 @@ settimana.
 Art. 78
 2L’Ufficio può tuttavia rilasciare eccezionalmente alla medesima persona un’unica autorizzazione
 di gerenza per più locali nei casi in cui gli esercizi siano situati nello stesso stabile oppure
-
-10
-
 costituiscano una sola unità turistica o commerciale; l’autorizzazione può comprendere al
 massimo tre esercizi.
 3Per una sola unità turistica o commerciale si intende un insieme di esercizi che per la loro
@@ -676,6 +653,7 @@ ubicazione e interdipendenza rappresentano un’unica entità come esercizi all�
 turistici, campeggi o centri balneari, sportivi e commerciali.
 4In caso di gerenza di più esercizi di cui al cpv. 2 il gerente deve garantire la propria reperibilità
 fisica in tempi brevi.
+
 III. Presenza nell’esercizio
 (art. 21)
 Art. 79
@@ -730,15 +708,14 @@ Responsabilità civile
 Art. 85
 dall’attività di esercizio.
 2Per il resto valgono gli art. 60 e 61.
-
-11
-
 Capitolo tredicesimo
 Disposizioni diverse
 Deleghe di compiti di controllo
 a) Compiti delegati ai Municipi
 (art. 32)
-3
+
+5
+
 Art. 86
 Ai Municipi possono essere delegate le competenze relative al controllo:
 a) dell’esposizione degli orari (art. 28 Lear);
@@ -760,7 +737,7 @@ Il Municipio e le associazioni di categoria richiedono le competenze di cui all�
 presentando istanza scritta al Dipartimento delle istituzioni.
 Procedura contravvenzionale
 (art. 32 cpv. 2, 44 e 48 cpv. 2)
-4
+6
 1Le infrazioni di competenza dell’autorità cantonale constatate da parte della Polizia
 Art. 89
 comunale, sono oggetto di un rapporto che è trasmesso all’Ufficio per l’eventuale apertura di una
@@ -792,14 +769,6 @@ c) Eccezioni
 Art. 92
 Non sono subordinati all’obbligo dell’esposizione dell’insegna gli esercizi elencati all’art.
 6 cifra 3, 4 e 5 rispettivamente all’art. 7 cifra 4, 5, 6 e 7.
-3
-4
-
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-
-12
-
 Esposizione prezzi
 a) Principio
 (art. 34)
@@ -808,7 +777,14 @@ Art. 93
 momento a loro disposizione, la lista dei prezzi tutto compreso riguardanti l’alloggio, i cibi e le
 bevande con l’indicazione precisa e separata degli eventuali supplementi per musica, spettacolo,
 ballo, autorimessa o altro.
+5
+6
+
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+
 2È inoltre fatto obbligo al gerente di esporre all’esterno dell’esercizio la lista dei prezzi.
+
 b) Per il datore di alloggio
 (art. 34 cpv. 3)
 Art. 94
@@ -839,38 +815,44 @@ un esercizio.
 Tassa annua sull’alcool
 per esercizi alberghieri e della ristorazione
 (art. 39)
-1La tassa annua per l’esercizio del commercio di bevande alcoliche, contemplate dalla
+1La tassa annua per l’esercizio del commercio di bevande alcoliche, contemplata dalla
 Art. 98
-Legge federale sull’alcool, relativamente all’attività di esercizi alberghieri e della ristorazione,
-ammonta ad un importo base di fr. 150.– a cui si aggiungono fr. 5.– per posto interno e fr. 2.– per
+legge federale sull’alcool, relativamente all’attività di esercizi alberghieri e della ristorazione,
+ammonta ad un importo base di fr. 175.--, a cui si aggiungono fr. 6.-- per posto interno e fr. 3.-- per
+7
 posto esterno a disposizione dell’esercizio.
 2Nel computo della tassa si terrà conto della durata dell’attività.
 3Per i commerci situati in località discoste, su domanda può essere concessa una riduzione della
-5
+8
 tassa riscotibile.
 Tassa annua sull’alcool per altri commerci
 (art. 39)
-1La tassa annua per l’esercizio del commercio di bevande alcoliche contemplate dalla
+1La tassa annua per l’esercizio del commercio di bevande alcoliche, contemplata dalla
 Art. 99
-Legge federale sull’alcool, relativamente ad altri commerci è di fr. 150.– per metro cubo di
+legge federale sull’alcool, relativamente ad altri commerci è di fr. 175.-- per metro cubo di
+9
 esposizione di vendita.
 2Le frazioni di metro cubo valgono quali unità intere.
 Altre tasse
 Tassa per deroghe d’orario
 (art. 40)
-6
+10
 Art. 100 1La tassa per deroga d’orario ammonta al massimo a fr. 60.– per ora.
-5
-
-Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-
-13
-
 2In casi particolari il Municipio può astenersi dal prelevare la tassa.
-
 Tassa per permessi speciali
 (art. 40)
 7
+
+Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
+Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+9
+Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
+10
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+8
+
+11
+
 Art. 101 1La tassa per il rilascio del permesso speciale varia da fr. 60.– a fr. 500.– a dipendenza
 dei giorni di attività autorizzati.
 2In casi particolari il Municipio può astenersi dal prelevare la tassa.
@@ -915,22 +897,16 @@ vendita di bevande alcoliche ai minori.
 Capitolo sedicesimo
 Norme abrogative e finali
 Norma abrogativa
-
-6
-7
-
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-
-14
-
 Art. 108 Sono abrogati il Regolamento della legge sugli esercizi pubblici del
 3 dicembre 1996 ed il Regolamento sulla formazione professionale degli esercenti del 3 dicembre
 1996.
 Entrata in vigore
+
+11
+
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+
 Art. 109 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° aprile 2011.
 
 Pubblicato nel BU 2011, 143.
-
-15
