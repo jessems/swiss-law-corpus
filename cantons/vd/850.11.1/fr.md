@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/91413/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/91416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "pdf"
 ---
 
-Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2013 (en vigueur)
+Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 850.11.1
@@ -20,14 +20,13 @@ du 28 juin 2006
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale A
+vu la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-socialeA
 vu le préavis du Département de la santé et de l'action sociale
 arrête
 
 TITRE I
 
 GÉNÉRALITÉS
-
 Art. 1
 Autorités compétentes (Art. 4 loi)
 1
@@ -76,6 +75,11 @@ par le SASH, les homes non médicalisés fournissent, sur des formules adéquate
 l'élaboration de leur budget et à la justification des prix par journée. Ils fournissent notamment les comptes d'exploitation
 selon un plan comptable unique fixé par le SASH, de pertes et profits et de bilan ainsi que les données de gestion ou
 statistiques relatives à l'exploitation.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 4
 
 Il peut contrôler la gestion des biens propres et des montants pour dépenses personnelles des résidents, lorsqu'elle est
@@ -86,11 +90,6 @@ Objet et exercice de la surveillance (Art. 7 loi) 2
 1
 La surveillance des établissements médico-sociaux, des homes non médicalisés et des UAT est exercée par la
 Coordination interservices des visites en EMS (ci-après : CIVEMS), en collaboration avec le SSP.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 2
 
 La CIVEMS a en particulier pour tâche d'apprécier la sécurité et la qualité de la prise en charge sociale des résidents,
@@ -111,11 +110,9 @@ TITRE II
 MAINTIEN À DOMICILE
 
 Chapitre I
-
-Définitions et prestations
-
 SECTION I
 
+Définitions et prestations
 PRESTATIONS D'AIDE AU MAINTIEN À DOMICILE
 
 Art. 5
@@ -127,7 +124,7 @@ conditions d'exploitation des organisations de soins à domicile A(ci-après : O
 b. les prestations au sens de l'article 10, alinéa 2, lettres b) à d) et 20, alinéa 1 de la loi B, définies ci-dessous. Elles
 peuvent être précisées par des directives édictées par le SASH.
 Art. 5a
-Modalités de calcul
+Modalités de calcul 3
 1
 Le calcul du revenu déterminant pour l’octroi de la prestation s’effectue selon les principes établis par la loi sur
 l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales
@@ -164,6 +161,11 @@ Mesures de soutien à l'entourage
 Font notamment partie des mesures de soutien à l'entourage, les prestations fournies par les services de relève à domicile
 qui visent à soulager momentanément le ou les membres de l'entourage actifs dans le maintien à domicile d'un proche
 dépendant.
+
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 Art. 9
 L'accessibilité aux transports adaptés des personnes à mobilité réduite
 1
@@ -177,11 +179,6 @@ L'information et le conseil social
 Les prestations d'information et de conseil social en faveur des personnes âgées ou handicapées sont offertes par les
 services sociaux privés reconnus. Sont réservées les prestations offertes par les centres médico-sociaux à leurs propres
 clients.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 Art. 11
 Les mesures favorisant l'intégration sociale et l'entraide
 1
@@ -247,7 +244,10 @@ L'aide s'élève à un montant mensuel maximum de Fr. 550.- en cas d'allocation 
 
 La demande d'aide, munie des pièces nécessaires, est remise au SASH par les organismes reconnus.
 
+850.11.1
 SECTION II
+
+R. d'applic. LAPRAMS
 
 UNITÉ D'ACCUEIL TEMPORAIRE
 
@@ -278,11 +278,6 @@ L'Etat peut participer à la prise en charge du loyer d'une UAT située en dehor
 muros). Il peut également participer, de manière ponctuelle, à la couverture des frais de pré-exploitation d'une UAT extra
 muros lors de son ouverture. Les conditions d'octroi et les modalités de la participation de l'Etat sont définies dans la
 directive citée à l'alinéa 2.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 2ter
 
 Le montant de la participation financière de l'Etat pour les prestations socio-hôtelières est défini dans la Convention
@@ -338,7 +333,11 @@ Aide individuelle (Art. 17 loi)
 L'octroi de l'aide individuelle par les PC AVS/AI ou au titre de la loi A, s'effectue sur la base d'une convention dans
 laquelle sont précisées les tarifs des prestations reconnues au sens des articles 19 et suivants.
 
+Aide à l'hébergement médico-sociale
+
 SECTION IV
+
+850.11.1
 
 COURT SÉJOUR
 
@@ -373,11 +372,6 @@ Modalités d'application (Art. 18 loi)
 1
 La durée du court séjour, qu'il soit effectué en une ou plusieurs fois, est en principe limitée à 30 jours par an. Le SASH est
 compétent pour statuer sur les demandes de prolongation.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 2
 
 Le court séjour doit aboutir au retour à domicile de la personne. Lorsqu'un retour à domicile n'est pas réalisé et qu'un
@@ -391,10 +385,14 @@ court séjour, l'Etat contribue à son financement.
 2
 
 Les tarifs journaliers du court séjour incluent :
+a.
+b.
 
-a. la participation aux charges mobilières et immobilières ;
-b. les coûts des prestations socio-hôtelières.
+la participation aux charges mobilières et immobilières ;
+les coûts des prestations socio-hôtelières.
+
 2bis
+
 L'établissement facture à la personne une participation forfaitaire de CHF 60.- par jour et l'Etat assume le solde des
 coûts. En cas de dépassement de la limite de 30 jours fixée à l'article 25 et lorsque la personne dispose d'une fortune notamment titres, placements, avoirs bancaires, numéraires ou tout autre élément de fortune - supérieure à CHF 100'000.au sens de sa dernière décision de taxation fiscale, le SASH ne participe pas à la prise en charge du solde des coûts et
 informe l'établissement qu'il doit alors facturer l'entier du prix de journée.
@@ -427,17 +425,22 @@ b.
 c.
 d.
 e.
-f.
-g.
-h.
-i.
-j.
 
 les objectifs de la convention ;
 les bénéficiaires visés ;
 les prestations offertes, reconnues par les articles 10, alinéa 2, lettres b) et d), 13 ou 18 de la loi ;
 les tarifs des prestations adoptés par l'Etat ;
 les sources de financement ;
+
+850.11.1
+f.
+g.
+h.
+i.
+j.
+
+R. d'applic. LAPRAMS
+
 les principes et les modalités de calcul et les montants des subventions ;
 les attentes en matière d'information, de statistique et d'évaluation des résultats ;
 les exigences en matière de suivi et de contrôle des subventions ;
@@ -445,7 +448,9 @@ la validité et les modalités de dénonciation ou de renouvellement de la conve
 les charges induites par l'activité dans le cadre de l'octroi des prestations d'aide et de maintien à domicile,
 notamment celles liées au personnel, aux frais de formation, au loyer ou aux autres frais de fonctionnement
 requis par le SASH.
+
 2
+
 Les sanctions en cas de non-respect des obligations incombant aux bénéficiaires de la subvention, figurent aux articles 36,
 39 et 40 de la loi.
 
@@ -480,11 +485,6 @@ Le contrat type contient, notamment, les dispositions relatives aux prestations 
 l'article 29 ainsi que le tarif journalier à charge du résident, les modalités de paiement, les règles minimales relatives au
 logement et à son usage ainsi que des dispositions relatives au devoir d'information, en particulier sur l'accès aux
 prestations des régimes sociaux.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 5
 
 L'octroi de l'autorisation d'exploiter est soumise à des émoluments fixés conformément au règlement fixant les
@@ -507,15 +507,34 @@ Le standard socio-hôtelier des EMS est distinct de celui des homes non médical
 A cet effet, le SASH édicte une directive qui distingue les prestations comprises dans le standard socio-hôtelier et celles qui
 en sont exclues.
 Art. 30
-
 Appui social (Art. 27 loi) 2
+1
+Au sens de l'article 27 de la loi le SASH est en particulier compétent pour :
+a.
+b.
+c.
+d.
+e.
+
+fournir toute information utile en matière d'hébergement et d'accueil médico-social à l'intention du grand public
+et des professionnels concernés, au moyen des médias appropriés ;
+fournir aux résidents tout renseignement utile à l'obtention des prestations sociales relatives à leur hébergement
+dans un établissement ou dans un home non médicalisé ;
+coordonner ou effectuer les démarches nécessaires lorsque les résidents ou leurs répondants ne sont
+manifestement pas à même de le faire ;
+apporter conseil et aide, le cas échéant intervenir, dans les situations de conflit opposant les résidents à leurs
+répondants ou à leur établissement, et qui nuisent à la qualité de l'hébergement ;
+procurer, dans les situations complexes, un appui individualisé au résident ou à son entourage, par un suivi
+spécifique tenant compte de la globalité des besoins.
+
+Aide à l'hébergement médico-sociale
 
 Chapitre III
-
-Tarifs journaliers et aide financière
-
 SECTION I
 
+850.11.1
+
+Tarifs journaliers et aide financière
 TARIFS JOURNALIERS
 
 Art. 31
@@ -582,10 +601,6 @@ assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi A.
 
 Le montant de l'aide individuelle est égal au revenu déterminant lorsque les charges sont supérieures aux ressources.
 
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 3
 
 N'ont pas droit à l'aide individuelle les requérants dont la fortune nette mobilière et immobilière, pour cette dernière selon
@@ -603,6 +618,11 @@ Affectation conforme
 1
 Les résidents ou leur représentant doivent affecter les prestations des assurances sociales et, en particulier des PC
 AVS/AI, au paiement de leurs frais d'hébergement.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 Art. 39
 Aide individuelle sous forme de garantie particulière
 1
@@ -622,20 +642,20 @@ En cas de requête par un couple au sens de l'article 30 de la loi A, dont l'un 
 revenu déterminant tient compte dans une mesure raisonnable et par des références comparatives, du niveau de vie
 antérieur ainsi que du lieu de domicile de ce dernier. L'article 37 est applicable.
 Art. 41
-Contribution d'un tiers en cas de libéralités (Art. 31 loi)
+Dessaisissement (Art. 31 loi)4
 1
-Le SASH examine sous l'angle des cas dignes d'intérêts prévus par l'article 36, alinéa 4, les situations de personnes qui
-réaliseraient les conditions d'octroi de l'aide individuelle si elles ne s'étaient pas dessaisies de leurs ressources ou parts de
-fortune au sens de la législation sur les PC AVS/AI A.
+Le calcul du revenu déterminant prend en compte le montant de la fortune dessaisie conformément aux modalités de la
+législation sur les PC AVS/AI.
 2
 
-La subsidiarité de l'aide individuelle implique pour les requérants l'obligation d'entreprendre toute démarche utile auprès
-des personnes ou organismes qui ont bénéficié du dessaisissement, afin d'éviter ou limiter la prise en charge financière par
-l'Etat.
+L'aide individuelle peut être accordée à titre d'avance, pour autant que le remboursement soit garanti par reconnaissance
+de dette ou titre hypothécaire. Les documents doivent notamment indiquer le montant dû et le débiteur ; leur réalisation ne
+doit, en principe, pas excéder une année.
 3
 
-En cas d'impossibilité avérée de restitution de tout ou partie du montant dessaisi, l'aide individuelle est avancée et le
-département exerce l'action alimentaire conformément à l'article 329, alinéa 3 CCS B.
+Dans les cas de rigueur, en tenant compte des principes de proportionnalité et d'égalité de traitement, une aide individuelle
+peut être accordée nonobstant l'absence de garantie au sens de l'alinéa 2. Cette aide est considérée comme avance et est
+remboursable par les héritiers du bénéficiaire pour autant qu'ils tirent profit de la succession.
 Art. 42
 Avance en attente de prestations (Art. 32 loi)
 1
@@ -673,10 +693,6 @@ Caisse cantonale de compensation et l'Agence communale AVS de Lausanne).
 
 La demande de garantie particulière au sens de l'article 39 est remise au SASH.
 
-850.11.1
-
-R. d'applic. LAPRAMS
-
 Art. 45
 Dépôt de la demande
 1
@@ -687,6 +703,11 @@ ainsi que par l'établissement qui l'héberge et les autorités pouvant demander
 
 L'établissement informe ses résidents sur le droit à l'aide individuelle et veille au dépôt des demandes conformément à
 l'article 24 de la loi.
+
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 Art. 46
 Traitement de la demande
 1
@@ -739,12 +760,12 @@ Entrée en vigueur
 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
 mai 2006.
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( RLAPRAMS )
 
 850.11.1
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement d'application de la loi du 24 janvier 2006 d'aide aux
 personnes recourant à l'action médico-sociale (RLAPRAMS)
@@ -796,72 +817,121 @@ bloc le 12.10.2011
 Actes liés
 Art.
 T2, C2
-3
-4
-17
-17
-18
-26
-26
-27
-30
-31
-37
-48
-50
 
 Alinéa(s)
 
-En vigueur le
-
-2
-1,3
-1
-2bis,ter
-1
-t,2-5
-2bis
-1
-1a
-1
 3
-
-850.11.1-03
-
-modif. en
 
 Etat
 Modification
+
+historique
+
+2
+
 Modification
+
+historique
+
+4
+
+1,3
+
 Modification
+
+historique
+
+17
+
+1
+
 Modification
+
+historique
+
+17
+
+2bis,ter
+
 Introduction
+
+historique
+
+18
+
+1
+
 Modification
+
+historique
+
+26
+
+t,2-5
+
 Modification
+
+historique
+
+26
+
+2bis
+
 Introduction
+
+historique
+
+27
+
+1
+
 Modification
+
+historique
+
+30
+
+1a
+
 Modification
+
+historique
+
+31
+
+1
+
 Modification
+
+historique
+
+37
+
+3
+
 Modification
+
+historique
+
+48
+
 Modification
+
+historique
+
+50
+
 Abrogation
 
-(RA/FAO 19.06.2012)
+historique
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+850.11.1-03
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 19.06.2012)
 
 ev le 01.01.2013
 
@@ -874,10 +944,34 @@ Art.
 
 Alinéa(s)
 
+850.11.1-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
+
+(RA/FAO 13.05.2014)
+
+historique
+
+ev le 01.01.2014
+
+(RA/FAO 13.05.2014)
+
+bloc le 07.05.2014
+Actes liés
+Art.
+41
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -892,6 +986,7 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 24 janvier 2006 d'aide aux personnes
 recourant à l'action médico-sociale (RLAPRAMS)
 du 28.06.2006
+
 Préambule
 Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
@@ -1011,13 +1106,6 @@ Art. 40
 lien vers article
 
 Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
-
-Art. 41
-
-lien vers article
-
-Comm. A : Voir RSV section 831.200, Préstations cpmplémentaires à l'AVS/AI
-Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 42
 
