@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.220"
 title: "Verordnung über die von der Sanität Basel zu erhebenden Gebühren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/10567/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/10569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2843"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Sanität: Gebührenverordnung
 
 Verordnung über die von der Sanität Basel zu erhebenden
 Gebühren (Gebührenverordnung Sanität)
-Vom 18. Dezember 2007 (Stand 1. Januar 2011)
+Vom 18. Dezember 2007 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9.
 März 1972 1),
@@ -32,7 +32,7 @@ festgelegt ist.
 2
 Insbesondere gehen dieser Gebührenverordnung vor: 2)
 a) 3) Für die Versicherten nach dem Bundesgesetz über die Krankenversicherung (KVG): Der jeweils gültige Tarifvertrag mit
-santésuisse.
+Tarifsuisse und HSK.
 b) 4) Für die Versicherten gemäss dem Bundesgesetz über die Unfallversicherung (UVG), der Militärversicherung (MV) und
 der Invalidenversicherung (IV): Der jeweils gültige Tarifvertrag mit der Medizinaltarifkommission (MTK).
 Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werden.
@@ -49,8 +49,8 @@ SG 153.800.
 § 1 Abs. 2 geändert durch § 3 Ziff. 37 der ZuständigkeitsV vom 9. 12. 2008
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 3)
-§ 1 Abs. 2 lit. a in der Fassung des RRB vom 16. 8. 2011 (wirksam seit 1. 1.
-2011, publiziert am 20. 8. 2011).
+§ 1 Abs. 2 lit. a in der Fassung des RRB vom 20. 5. 2014 (wirksam seit 1. 1.
+2014, publiziert am 24. 5. 2014).
 4)
 § 1 Abs. 2 lit. b: Lemma ersetzt durch lit. b gemäss RRB vom 16. 8. 2011
 (wirksam seit 1. 1. 2011, publiziert am 20. 8. 2011).
@@ -103,17 +103,29 @@ Pos.
 
 Bezeichnung
 
+Gebühr CHF
+
 1
 
 Rettungs- und Notfalltransporte, Dringlichkeitsstufe 1 + 2
 
-1.1
+1.1.a)
 
-Grundtaxe
+Grundtaxe 2014
 
-Gebühr CHF
+700
 
-690
+1.1.b)
+
+Grundtaxe 2015
+
+710
+
+1.1.c)
+
+Grundtaxe ab 2016
+
+720
 
 § 2 Abs. 1 lit. a: Lemma ersetzt durch lit. a gemäss RRB vom 16. 8. 2011
 (wirksam seit 1. 1. 2011, publiziert am 20. 8. 2011).
@@ -132,8 +144,8 @@ Gebühr CHF
 § 2 Abs. 3 lit. c: Lemma ersetzt durch lit. c gemäss RRB vom 16. 8. 2011
 (wirksam seit 1. 1. 2011, publiziert am 20. 8. 2011).
 12)
-§ 3 samt Titel in der Fassung des RRB vom 16. 8. 2011 (wirksam seit 1. 1.
-2011, publiziert am 20. 8. 2011).
+§ 3 in der Fassung des RRB vom 20. 5. 2014 (wirksam seit 1. 1. 2014, publiziert
+am 24. 5. 2014).
 6)
 
 7)
@@ -217,10 +229,11 @@ Gebühren für Leichentransporte
 
 Übrige Gebühren
 
-85
-
 1
 
+85
+
+. 14)
 Pos.
 
 Bezeichnung
@@ -229,18 +242,16 @@ Bezeichnung
 
 Fehlfahrten
 
-6.1
-
-Bei missbräuchlicher
-Alarmierung der Sanität werden die effektiven Kosten verrechnet
-
 13)
+
+14)
 
 Gebühr CHF
 
-nach Aufwand
-
-§ 4 aufgehoben durch RRB vom 16. 8. 2011 (wirksam seit 1. 1. 2011, publi ziert am 20. 8. 2011).
+§ 4 aufgehoben durch RRB vom 16. 8. 2011 (wirksam seit 1. 1. 2011, publiziert
+am 20. 8. 2011).
+§ 5 Abs. 1 in der Fassung des RRB vom 20. 5. 2014 (wirksam seit 1. 1. 2014,
+publiziert am 24. 5. 2014).
 
 3
 
@@ -253,6 +264,13 @@ Pos.
 Bezeichnung
 
 Gebühr CHF
+
+6.1
+
+Bei missbräuchlicher
+Alarmierung der Sanität werden die effektiven Kosten verrechnet
+
+nach Aufwand
 
 6.2
 
@@ -276,12 +294,10 @@ Besondere Dienstleistungen
 8.1
 
 Kurzeinsatz ohne
-270
 Transport mit Hilfe
-für gestürzte Person
-zu Hause, ohne medizinische Betreuung
-(Pauschale ohne
-Zuschläge)
+für gestürzte Person,
+ohne medizinische
+Betreuung (Pauschale ohne Zuschläge)
 
 8.2
 
@@ -292,7 +308,7 @@ Basel- Stadt bei Alarmierung über das
 Notrufsystem des
 Schweizerischen Roten Kreuzes Basel
 
-8.3 14)
+8.3
 
 Pikettstellung bei
 Einsätzen der Feuerwehr im Kanton Basel-Landschaft (ohne
@@ -303,7 +319,7 @@ Tarifposition 1.1 und
 8.4
 
 Pikettstellung eines
-30
+100
 Ambulanzfahrzeuges
 (ohne Transport) je
 angebrochene Stunde
@@ -311,23 +327,16 @@ angebrochene Stunde
 8.5
 
 Pikettstellung eines
-20
+80
 Personenfahrzeuges
 (ohne Transport) je
 angebrochene Stunde
-
-9
-
-Tarife für alle übrigen Dienstleistungen
-
-14)
 
 4
 
 1500
 
-§ 5 Abs. 1 Pos. 8.3 in der Fassung des RRB vom 16. 8. 2011 (wirksam seit 1.
-1. 2011, publiziert am 20. 8. 2011).
+270
 
 339.220
 
@@ -339,6 +348,10 @@ Bezeichnung
 
 Gebühr CHF
 
+9
+
+Tarife für alle übrigen Dienstleistungen
+
 9.1
 
 Stundenpauschale
@@ -346,7 +359,7 @@ Stundenpauschale
 pro Rettungssanitäterin oder Rettungssanitäter, je angebrochene Stunde (ohne
 Fahrzeug)
 
-9.2 15)
+9.2
 
 Kilometerpauschale
 für Ambulanzfahrzeug
@@ -366,17 +379,22 @@ Uhr), pro Stunde
 
 9.5
 
-Zuschlag an Sonnund Feiertagen, pro
-Stunde
+Zuschlag an Sonntagen, pro Stunde
 
-7
+11
+
+9.6
+
+Zuschlag an Feiertagen,pro Stunde
+
+18
 
 5
 
 Für regelmässig wiederkehrende Einsätze für Private von insgesamt
 mehr als 50 Stunden Dauer kann auf die Stundentarife gemäss Tarifposition 9 hievor eine Ermässigung von maximal bis zu 10% gewährt
 werden. Zuständig für die Übernahme entsprechender Aufträge bzw.
-den Abschluss entsprechender Verträge und die Gewährung der Ermässigung ist der Leiter bzw. die Leiterin der Sanität Basel. Die Verträge unterliegen der Genehmigung des Vorstehers bzw. der Vorsteherin des Justiz- und Sicherheitsdepartements. 16)
+den Abschluss entsprechender Verträge und die Gewährung der Ermässigung ist der Leiter bzw. die Leiterin der Sanität Basel. Die Verträge unterliegen der Genehmigung des Vorstehers bzw. der Vorsteherin des Justiz- und Sicherheitsdepartements. 15)
 2
 
 § 6.
@@ -400,10 +418,6 @@ in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
 15)
 
-16)
-
-§ 5 Abs. 1 Pos. 9.2 in der Fassung des RRB vom 16. 8. 2011 (wirksam seit 1.
-1. 2011, publiziert am 20. 8. 2011).
 § 5 Abs. 2 geändert durch § 3 Ziff. 37 der ZuständigkeitsV vom 9. 12. 2008
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
