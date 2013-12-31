@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2216"
 title: "REGLEMENT über die vorläufige Anpassung des kantonalen Steuergesetzes an das Steuerharmonisierungsgesetz des Bundes"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/90769/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18281"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 REGLEMENT
 über die vorläufige Anpassung des kantonalen Steuergesetzes
 an das Steuerharmonisierungsgesetz des Bundes
-(vom 4. Dezember 2012 1 ; Stand am 1. Januar 2013)
+(vom 4. Dezember 2012 1 ; Stand am 1. Januar 2014)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 72 Absatz 3 und Artikel 72m des Bundesgesetzes über
-die Harmonisierung der direkten Steuern der Kantone und Gemeinden
-(StHG) 2 , Artikel 94 Absatz 1 der Kantonsverfassung 3 sowie Artikel 270 des
-Gesetzes über die direkten Steuern im Kanton Uri 4 ,
+gestützt auf Artikel 72 Absatz 3, Artikel 72m, Artikel 72n und Artikel 72p des
+Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone
+und Gemeinden (StHG) 2 , Artikel 94 Absatz 1 der Kantonsverfassung 3 sowie
+Artikel 270 des Gesetzes über die direkten Steuern im Kanton Uri 4 , 5
 beschliesst:
 1. Abschnitt:
 
@@ -47,17 +47,19 @@ Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit
 Als steuerpflichtbegründende Bezüge von Mitgliedern der Verwaltung oder
 Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im
 Kanton im Sinne von Artikel 6 Absatz 1 Buchstabe b Gesetz über die direkten Steuern im Kanton Uri gelten auch Mitarbeiterbeteiligungen.
-
 ___________
 1
 
 AB vom 14. Dezember 2012
 SR 642.14
-3
 RB 1.1101
 4
 RB 3.2211
+5
+Fassung gemäss RRB vom 29. Oktober 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 8. November 2013).
 2
+3
 
 1
 
@@ -160,12 +162,49 @@ im Kanton Uri für jede Steuerperiode eine Bescheinigung über die geldwer3
 ten Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung
 und die Ausübung von Mitarbeiteroptionen einreichen.
 2 Die Bescheinigung muss alle für die Veranlagung notwendigen Angaben
-enthalten. Die Einzelheiten regelt, gestützt auf Artikel 129 Absatz 1 Buchstabe d des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG) 5 , die vom Bundesrat erlassene Verordnung über die
+enthalten. Die Einzelheiten regelt, gestützt auf Artikel 129 Absatz 1 Buchstabe d des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG) 6 , die vom Bundesrat erlassene Verordnung über die
 Bescheinigungspflichten bei Mitarbeiterbeteiligungen vom 27. Juni 2012
-(Mitarbeiterbeteiligungsverordnung [MBV]) 6 .
-3. Abschnitt:
+(Mitarbeiterbeteiligungsverordnung [MBV]) 7 .
+3. Abschnitt 8 : VEREINFACHUNGEN BEI DER BESTEUERUNG VON
+LOTTERIEGEWINNEN UND STEUERBEFREIUNG DES
+FEUERWEHRSOLDS
+Artikel 14a
 
-SCHLUSSBESTIMMUNGEN
+Übrige Einkünfte
+
+Steuerbar sind die einzelnen Gewinne über 1 000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+Artikel 14b
+
+Steuerfreie Einkünfte
+
+Steuerfrei sind:
+a) die einzelnen Gewinne bis zu einem Betrag von 1 000 Franken aus einer
+Lotterie oder einer lotterieähnlichen Veranstaltung;
+b) der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 5 000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen
+und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen
+Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+Artikel 14c
+
+Allgemeine Abzüge
+
+Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen werden 5 Prozent, jedoch höchstens 5 000 Franken, als Einsatzkosten abgezogen.
+
+___________
+6
+
+SR 642.11
+SR 642.115.325.1
+Eingefügt durch RRB vom 29. Oktober 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 8. November 2013).
+7
+8
+
+4
+
+3.2216
+4. Abschnitt:
+
+SCHLUSSBESTIMMUNGEN 9
 
 Artikel 15
 
@@ -173,7 +212,7 @@ Artikel 15
 
 Für Mitarbeiterbeteiligungen, die vor Inkrafttreten dieses Reglements abgegeben wurden und die erst nach deren Inkrafttreten realisiert werden, gelten
 die Bestimmungen der Verordnung über die Bescheinigungspflichten bei
-Mitarbeiterbeteiligungen 7 sinngemäss.
+Mitarbeiterbeteiligungen 10 sinngemäss.
 Artikel 16
 
 Inkrafttreten
@@ -185,12 +224,11 @@ Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
 
 ___________
+9
+
+Eingefügt durch RRB vom 29. Oktober 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 8. November 2013).
+10
+SR 642.115.325.1
+
 5
-6
-7
-
-SR 642.11
-SR 642.115.325.1
-SR 642.115.325.1
-
-4
