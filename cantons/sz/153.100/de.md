@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "153.100"
-title: "Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
+title: "Finanzhaushaltsgesetz für die Bezirke und Gemeinden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/85756/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17437"
 format: "pdf-layout"
 ---
 
-# Gesetz über den Finanzhaushalt der Bezirke und Gemeinden[^1]
+# Finanzhaushaltsgesetz für die Bezirke und Gemeinden (FHG-BG)[^1]
 
 (Vom 27. Januar 1994)[^2]
 
@@ -155,7 +155,7 @@ Vermögenswerte, die von Dritten als Legate und Stiftungen zugewendet werden, si
 
 ###### § 24 1. Finanzplan
 
-<sup>1</sup> Jährlich ist ein Finanzplan zu erstellen, der den Voranschlag um drei anschliessende Kalenderjahre ergänzt.
+<sup>1</sup> Jährlich ist ein Finanzplan zu erstellen, der den Voranschlag um drei anschlies-sende Kalenderjahre ergänzt.
 
 <sup>2</sup> Er enthält einen Überblick über Aufwand und Ertrag der Laufenden Rechnung, über die Investitionen, über den geschätzten Finanzbedarf und die Finanzierungsmöglichkeiten sowie über die Entwicklung des Vermögens und der Schulden.
 
@@ -319,18 +319,20 @@ Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens we
 
 <sup>2</sup> Er erlässt die erforderlichen Vollzugsvorschriften, namentlich über die Spezialfinanzierungen, die Bewertung des Vermögens, den Aufbau und den Kontenrahmen der Bilanz, der Laufenden Rechnung und der Investitionsrechnung, über die Abschreibungen sowie über die Kassa-, Buch- und Inventarführung.
 
-###### § 45[^8] 3. Inkrafttreten
+###### § 45[^8] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es tritt nach Annahme durch das Volk am 1. Januar 1996 in Kraft.[^9] Der Voranschlag 1996 ist nach neuem Recht zu erstellen, die Rechnung 1995 nach bisherigem Recht abzuschliessen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-501 mit Änderungen vom 26. Juni 1997 (AbI 1997 980) und vom 9. Februar 2000 (Abl 2000 1120, Steuergesetz) .
+<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 1996 in Kraft.[^9] Der Voranschlag 1996 ist nach neuem Recht zu erstellen, die Rechnung 1995 nach bisherigem Recht abzuschliessen. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+[^1]: GS 18-501 mit Änderungen vom 26. Juni 1997 (AbI 1997 980), vom 9. Februar 2000 (Abl 2000 1120, Steuergesetz) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 12. Juni 1994 mit 16196 Ja gegen 15190 Nein (AbI 1994 920).
 [^3]: Abs. 3 aufgehoben am 26. Juni 1997, in Kraft getreten am 1. Januar 1999 (AbI 1998 1774).
 [^4]: Bst. c und d in der Fassung vom 9. Februar 2000, in Kraft getreten am 1. Januar 2001 (Abl 2000 1529).
 [^5]: Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 42-45; Randtitel in der Fassung vom 26. Juni 1997.
 [^6]: Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 42-45; Randtitel in der Fassung vom 26. Juni 1997.
 [^7]: Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 42-45; Randtitel in der Fassung vom 26. Juni 1997.
-[^8]: Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 42-45; Randtitel in der Fassung vom 26. Juni 1997.
-[^9]: GS 18-509.
+[^8]: Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 42-45; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^9]: GS 18-509; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
