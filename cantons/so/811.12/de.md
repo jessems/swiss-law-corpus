@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4150/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4252/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesundheitsgesetz
 
-Vom 28.06.1999 (Stand 01.04.2013)
+Vom 28.06.1999 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -221,19 +221,19 @@ beschliesst:
 
 ## 2.4. Andere Berufe der Gesundheitspflege (§ 28 Gesundheitsgesetz)
 
-### 2.4.1. Augenoptiker und Augenoptikerinnen
+### 2.4.1. Optometristen und Optometristinnen[^2]\*
 
 ###### § 27 Berufsausübung
 
-<sup>1</sup> Die A-Bewilligung berechtigt zur umfassenden Tätigkeit des Augenoptikerberufes inklusive die Vornahme der objektiven Refraktometrie, die subjektive Brillenglasbestimmung, die Kontaktlinsenanpassung und die kontaktlose Augendruckmessung.
+<sup>1</sup> Die Bewilligung berechtigt zum Verkauf und zur Anfertigung von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen, zur Anpassung und Abgabe von Kontaktlinsen und zur kontaktlosen Augendruckmessung.\*
 
-<sup>2</sup> Die B-Bewilligung berechtigt zur Anfertigung und zum Verkauf von Brillen nach ärztlicher Verordnung und zum Verkauf von Fertig-Lesebrillen.
+<sup>2</sup> …\*
 
 ###### § 28 Fachliche Voraussetzungen für die Bewilligung
 
-<sup>1</sup> Die A-Bewilligung setzt das Diplom über die höhere Fachprüfung als eidg. diplomierter Augenoptiker oder eidg. diplomierte Augenoptikerin voraus.
+<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das Diplom einer anerkannten Ausbildungsstätte für Optometrie[^3] nachweist.\*
 
-<sup>2</sup> Die B-Bewilligung setzt den eidg. Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin sowie den Nachweis einer mindestens einjährigen unselbständigen Berufspraxis nach abgeschlossener Lehre voraus.
+<sup>2</sup> …\*
 
 ###### § 29 Besondere Berufspflichten
 
@@ -252,7 +252,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Dentalhygiene;
-- b) eine einjährige praktische unselbständige Tätigkeit nach Diplomabschluss.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
 ###### § 32 Besondere Berufspflichten
 
@@ -279,7 +279,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Ergotherapie;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach Diplomabschluss.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
 ### 2.4.5. Ernährungsberater und Ernährungsberaterinnen
 
@@ -294,9 +294,9 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Ernährungsberatung;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach Diplomabschluss.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
-### 2.4.6. Hebammen und Kreispfleger
+### 2.4.6. Hebammen und Entbindungspfleger[^4]\*
 
 ###### § 39 Berufsausübung
 
@@ -328,7 +328,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) den eidgenössischen Fähigkeitsausweis als gelernter Hörgeräteakustiker oder als gelernte Hörgeräteakustikerin;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach abgeschlossener Lehre.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Erwerb des Fähigkeitsausweises.
 
 ###### § 44 Besondere Berufspflichten
 
@@ -349,9 +349,9 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Gesundheits- und Krankenpflege;
-- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
-### 2.4.9. Leiter und Leiterinnen eines medizinischen Labors
+### 2.4.9. Spezialisten und Spezialistinnen für labormedizinische Analytik[^5]\*
 
 ###### § 47 Berufsausübung
 
@@ -361,9 +361,9 @@ beschliesst:
 
 ###### § 48 Fachliche Voraussetzungen für die Bewilligung
 
-<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt[^2].
+<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt[^6].
 
-### 2.4.10. Klinische Logopäden und klinische Logopädinnen
+### 2.4.10. Logopäden und Logopädinnen[^7]\*
 
 ###### § 49 Berufsausübung
 
@@ -374,7 +374,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Logopädie;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach Diplomabschluss.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
 ### 2.4.11. Medizinische Masseure und medizinische Masseurinnen FA\*
 
@@ -389,7 +389,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn die Bewerberin oder der Bewerber nachweist:
 
 - a)\* den Fähigkeitsausweis;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach Diplomabschluss.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
 ### 2.4.12. Orthopädisten und Orthopädistinnen
 
@@ -402,7 +402,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das eidgenössische Fähigkeitszeugnis als Orthopädist oder Orthopädistin;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit nach der Lehrabschlussprüfung.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Erwerb des Fähigkeitszeugnisses.
 
 ### 2.4.13. Osteopathen und Osteopathinnen
 
@@ -412,7 +412,7 @@ beschliesst:
 
 ###### § 56 Fachliche Voraussetzungen für die Bewilligung
 
-<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das Diplom einer anerkannten Ausbildungsstätte für Osteopathie nachweist.
+<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das von der GDK[^8] ausgestellte interkantonale Diplom in Osteopathie nachweist.\*
 
 ### 2.4.14. Physiotherapeuten und Physiotherapeutinnen
 
@@ -442,40 +442,38 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
 
 - a) das Diplom einer anerkannten Ausbildungsstätte für Podologie;
-- b) eine mindestens einjährige unselbständige praktische Tätigkeit.
+- b)\* eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
-### 2.4.16. Stillberaterinnen und Stillberater
+### 2.4.16. …\*
 
-###### § 61 Berufsausübung
+###### § 61\* …
 
-<sup>1</sup> Die Bewilligung berechtigt zur selbständigen Stillberatung sowie zur Aus-, Weiter- und Fortbildung anderer medizinischer Berufe im Bereich der Laktation.
+###### § 62\* …
 
-###### § 62 Fachliche Voraussetzungen für die Bewilligung
-
-<sup>1</sup> Die Bewilligung wird erteilt, wenn die Bewerberin oder der Bewerber nachweist:
-
-- a) eine abgeschlossene medizinische oder pflegerische Ausbildung;
-- b) den Ausweis über eine anerkannte abgeschlossene Spezialausbildung.
-
-### 2.4.17. Therapeuten und Therapeutinnen der Erfahrungsmedizin
+### 2.4.17. …\*
 
 ###### § 63\* …
 
 ###### § 64\* …
 
-### 2.4.18. Zahntechniker und Zahntechnikerinnen
+### 2.4.18. …\*
 
-###### § 65 Berufsausübung
+###### § 65\* …
 
-<sup>1</sup> Die Bewilligung berechtigt zum Betrieb eines zahntechnischen Labors und zum Ausführen zahntechnischer Arbeiten auf Zuweisung eines Zahnarztes oder einer Zahnärztin.
+###### § 66\* …
 
-<sup>2</sup> Verboten sind zahnärztliche Handlungen oder andere Heilbehandlungen am Patienten oder an der Patientin. Darunter fallen insbesondere das Beschleifen von Zähnen in der Mundhöhle sowie konservierende, orthodontische, chirurgische und paradontale Behandlungen sowie die Prophylaxetätigkeit.
+### 2.4.19. Rettungssanitäter und Rettungssanitäterinnen\*
 
-<sup>3</sup> Zahntechnische Arbeiten direkt am Patienten oder an der Patientin sind nur auf ausdrückliche Zuweisung des behandelnden Zahnarztes oder der behandelnden Zahnärztin erlaubt.
+###### § 66<sup>bis</sup>\* Berufsausübung
 
-###### § 66 Fachliche Voraussetzungen für die Bewilligung
+<sup>1</sup> Die Bewilligung berechtigt zur Organisation und Leitung von Notfalleinsätzen und Krankentransporten sowie zur Gewährleistung der medizinischen Erstversorgung von Patienten und Patientinnen in Notfall-, Krisen- oder Risikosituationen.
 
-<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das eidgenössische Fähigkeitszeugnis als Zahntechniker oder Zahntechnikerin nachweist.
+###### § 66<sup>ter</sup>\* Fachliche Voraussetzungen für die Bewilligung
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin nachweist:
+
+- a) das Diplom einer anerkannten Ausbildungsstätte für Rettungssanität;
+- b) eine mindestens zweijährige unselbständige praktische Tätigkeit nach Diplomabschluss.
 
 # 3. Spitäler und andere Einrichtungen der Gesundheitspflege
 
@@ -487,13 +485,7 @@ beschliesst:
 
 <sup>2</sup> Gesuche um Zustimmung gemäss Artikel 13 Absatz 2 Buchstabe i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen vom 8. Oktober 2004 (Transplantationsgesetz) sind mit dem Nachweis der Ausnahmevoraussetzungen beim kantonalen Gesundheitsamt einzureichen. Die Zustimmung des Departementes stellt keine anfechtbare Verfügung dar.
 
-###### § 68\* Ethikkommission
-
-<sup>1</sup> Die Ethikkommission nimmt zu grundsätzlichen Fragen der Diagnostik, Behandlung und Pflege Stellung. Sie genehmigt Forschungsuntersuchungen am Menschen und nimmt zu Fragen der Abgeltung von Forschungsaufwendungen Stellung.
-
-<sup>2</sup> Bei Forschungsuntersuchungen am Menschen, insbesondere Medikamentenstudien, muss die Ethikkommission die Anforderungen der Heilmittelgesetzgebung des Bundes erfüllen.
-
-<sup>3</sup> Die Ethikkommission erstellt jährlich einen Bericht zuhanden des Departementes.
+###### § 68\* …
 
 ###### § 69\* …
 
@@ -592,21 +584,29 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) Verordnung über die Organisation des Sanitätswesens vom 19. Dezember 1938[^3];
-- b) Verordnung über die Autopsie von Leichen vom 28. Juli 1945[^4];
-- c) Verordnung über die Chiropraktik vom 2. September 1958[^5];
-- d) Verordnung über die Gesundheitskommissionen der Gemeinden vom 16. Februar 1883[^6];
-- e) Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn[^7];
-- f) Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen[^8];
-- g) Verordnung über die Bekämpfung von ansteckenden Krankheiten vom 31. Dezember 1936[^9];
-- h) Vollzugsverordnung zum Gesetz über die Tuberkulosebekämpfung vom 31. Juli 1951[^10];
-- i) Vollzugsverordnung zum Bundesgesetz über Massnahmen gegen die Tuberkulose vom 15. April 1939[^11];
-- j) Verordnung über die Organisation der Spitäler vom 14. November 1995[^12];
-- k) Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 1981[^13].
+- a) Verordnung über die Organisation des Sanitätswesens vom 19. Dezember 1938[^9];
+- b) Verordnung über die Autopsie von Leichen vom 28. Juli 1945[^10];
+- c) Verordnung über die Chiropraktik vom 2. September 1958[^11];
+- d) Verordnung über die Gesundheitskommissionen der Gemeinden vom 16. Februar 1883[^12];
+- e) Regierungsratsbeschluss vom 7. September 1934 betreffend Schularztmusterreglement für die Gemeinden des Kantons Solothurn[^13];
+- f) Regierungsratsbeschluss vom 8. Mai 1973 betreffend Verbot von Seriendurchleuchtungen bei Kindern und Jugendlichen[^14];
+- g) Verordnung über die Bekämpfung von ansteckenden Krankheiten vom 31. Dezember 1936[^15];
+- h) Vollzugsverordnung zum Gesetz über die Tuberkulosebekämpfung vom 31. Juli 1951[^16];
+- i) Vollzugsverordnung zum Bundesgesetz über Massnahmen gegen die Tuberkulose vom 15. April 1939[^17];
+- j) Verordnung über die Organisation der Spitäler vom 14. November 1995[^18];
+- k) Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) des Kantons Solothurn vom 3. November 1981[^19].
 
 ###### § 85 2. Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2000 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+###### § 86\* 3. Übergangsbestimmungen zur Änderung vom 17. September 2013
+
+<sup>1</sup> Gesuche, die am 1. Januar 2014 hängig sind, werden nach bisherigem Recht beurteilt.
+
+<sup>2</sup> Bewilligungen für Berufe, die am 1. Januar 2014 nicht mehr bewilligungspflichtig sind, erlöschen am 1. Januar 2014.
+
+<sup>3</sup> Rettungssanitäter und Rettungssanitäterinnen, die vor dem 1. Januar 2014 selbständig tätig waren und neu der Bewilligungspflicht unterliegen, haben bis 31. März 2014 um eine Bewilligung zu ersuchen.
 
 Die Einspruchsfrist ist am 16. September 1999 unbenutzt abgelaufen.
 
@@ -669,6 +669,36 @@ GS 94, 823
 | 18.09.2012 | 01.01.2013 | § 78 Abs. 2, o) | eingefügt | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 78 Abs. 2, p) | eingefügt | GS 2012, 66 |
 | 18.09.2012 | 01.01.2013 | § 79<sup>bis</sup> | eingefügt | GS 2012, 66 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.1. | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 27 Abs. 1 | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 27 Abs. 2 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 28 Abs. 1 | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 28 Abs. 2 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 31 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 36 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 38 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.6. | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 43 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 46 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.9. | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.10. | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 50 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 52 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 54 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 56 Abs. 1 | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 60 Abs. 1, b) | geändert | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.16. | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 61 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 62 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.17. | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.18. | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 65 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 66 | aufgehoben | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | Titel 2.4.19. | eingefügt | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 66<sup>bis</sup> | eingefügt | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 66<sup>ter</sup> | eingefügt | GS 2013, 40 |
+| 17.09.2013 | 01.01.2014 | § 86 | eingefügt | GS 2013, 40 |
+| 17.12.2013 | 01.01.2014 | § 68 | aufgehoben | GS 2013, 61 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -700,17 +730,46 @@ GS 94, 823
 | § 23 | 18.09.2012 | 01.04.2013 | aufgehoben | GS 2012, 66 |
 | § 24 Abs. 2 | 27.03.2007 | 01.07.2007 | geändert | - |
 | § 26<sup>bis</sup> | 12.12.2005 | 01.04.2006 | eingefügt | - |
+| Titel 2.4.1. | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 27 Abs. 1 | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 27 Abs. 2 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 28 Abs. 1 | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 28 Abs. 2 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 31 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
 | § 33 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 36 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 38 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| Titel 2.4.6. | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 43 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
 | Titel 2.4.8. | 12.12.2005 | 01.04.2006 | geändert | - |
 | § 46 Abs. 1, b) | 12.12.2005 | 01.04.2006 | geändert | - |
+| § 46 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| Titel 2.4.9. | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| Titel 2.4.10. | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 50 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
 | Titel 2.4.11. | 12.12.2005 | 01.04.2006 | geändert | - |
 | § 52 Abs. 1, a) | 12.12.2005 | 01.04.2006 | geändert | - |
+| § 52 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 54 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| § 56 Abs. 1 | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
 | § 58 Abs. 1, b) | 12.12.2005 | 01.04.2006 | geändert | - |
+| § 60 Abs. 1, b) | 17.09.2013 | 01.01.2014 | geändert | GS 2013, 40 |
+| Titel 2.4.16. | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 61 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 62 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| Titel 2.4.17. | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
 | § 63 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
 | § 64 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
+| Titel 2.4.18. | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 65 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| § 66 | 17.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 40 |
+| Titel 2.4.19. | 17.09.2013 | 01.01.2014 | eingefügt | GS 2013, 40 |
+| § 66<sup>bis</sup> | 17.09.2013 | 01.01.2014 | eingefügt | GS 2013, 40 |
+| § 66<sup>ter</sup> | 17.09.2013 | 01.01.2014 | eingefügt | GS 2013, 40 |
 | Titel 3.1. | 27.03.2007 | 01.07.2007 | geändert | - |
 | § 67 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
 | § 68 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 68 | 17.12.2013 | 01.01.2014 | aufgehoben | GS 2013, 61 |
 | § 69 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
 | § 70 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
 | Titel 3.2. | 27.03.2007 | 01.07.2007 | aufgehoben | - |
@@ -725,17 +784,24 @@ GS 94, 823
 | § 78 Abs. 2, o) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 | § 78 Abs. 2, p) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 | § 79<sup>bis</sup> | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 86 | 17.09.2013 | 01.01.2014 | eingefügt | GS 2013, 40 |
 
 [^1]: Binnenmarktgesetz (BGBM); SR 943.02.
-[^2]: SR 832.102.
-[^3]: GS 74, 417 (BGS 811.12).
-[^4]: GS 76, 361 (BGS 811.153).
-[^5]: GS 81, 73 (BGS 811.262).
-[^6]: GS 59, 223 (BGS 815.112).
-[^7]: GS 73, 155 (BGS 815.122)
-[^8]: GS 86, 142 (BGS 815.123).
-[^9]: GS 73, 661 (BGS 816.112).
-[^10]: GS 78, 206 (BGS 816.122).
-[^11]: GS 74, 505 (BGS 816.123).
-[^12]: GS 93, 676 (BGS 817.30).
-[^13]: GS 88, 785 (BGS 815.152).
+[^2]: Bisherige Bezeichnung: Augenoptiker und Augenoptiker mit A-Bewilligung bzw. eidg. diplomierte Augenoptiker oder Augenoptikerinnen.
+[^3]: Bisherige Bezeichnung: Diplom über die höhere Fachprüfung als eidg. diplomierter Augenoptiker oder eidg. diplomierte Augenoptikerin.
+[^4]: Bisherige Bezeichnung: Kreisspfleger.
+[^5]: Bisherige Bezeichnung: Leiter und Leiterin eines medizinischen Labors.
+[^6]: SR 832.102.
+[^7]: Bisherige Bezeichnung: Klinische Logopäden und klinische Logopädinnen.
+[^8]: Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren.
+[^9]: GS 74, 417 (BGS 811.12).
+[^10]: GS 76, 361 (BGS 811.153).
+[^11]: GS 81, 73 (BGS 811.262).
+[^12]: GS 59, 223 (BGS 815.112).
+[^13]: GS 73, 155 (BGS 815.122)
+[^14]: GS 86, 142 (BGS 815.123).
+[^15]: GS 73, 661 (BGS 816.112).
+[^16]: GS 78, 206 (BGS 816.122).
+[^17]: GS 74, 505 (BGS 816.123).
+[^18]: GS 93, 676 (BGS 817.30).
+[^19]: GS 88, 785 (BGS 815.152).
