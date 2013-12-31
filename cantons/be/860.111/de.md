@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102162/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/102237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -16,12 +16,13 @@ Verordnung über die öffentliche Sozialhilfe
 (Sozialhilfeverordnung, SHV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47
-Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3, Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 79
-Absatz 2, Artikel 80 Absätze 2 und 3, Artikel 83 und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes
-vom 11. Juni 2001 über die öffentliche Sozialhilfe [BSG 860.1] (Sozialhilfegesetz, SHG) und Artikel 35
-Absatz 2 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger
-[SR 851.1] (ZUG),
-auf Antrag der Gesundheits- und Fürsorgedirektion,
+Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3, Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 77b
+Absatz 3, Artikel 77e Absatz 4, Artikel 77f Absatz 4, Artikel 79 Absatz 2, Artikel 80 Absätze 2 und 3, Artikel
+83 und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes vom 11. Juni 2001 über die öffentliche
+Sozialhilfe (Sozialhilfegesetz, SHG) [BSG 860.1] und Artikel 35 Absatz 2 des Bundesgesetzes vom 24.
+Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) [SR
+851.1],
+auf Antrag der Gesundheits- und Fürsorgedirektion, [Ingress Fassung vom 23. 10. 2013]
 beschliesst:
 1. Organisation und Zuständigkeiten (Art. 11 bis 21 SHG)
 Art. 1
@@ -88,7 +89,7 @@ Fachpersonal des Sozialdienstes
 1. Allgemeines
 Als Fachpersonal gelten die Sozialarbeiterinnen und Sozialarbeiter sowie das leitende Personal des
 Sozialdienstes.
-Art. 3b [Eingefügt am 2. 11. 2011]
+Art. 3b [Fassung vom 23.10. 2013]
 2. Sozialarbeiterinnen und Sozialarbeiter
 1 Als Sozialarbeiterinnen und Sozialarbeiter gelten Personen, die Aufgaben gemäss Artikel 3c erfüllen und
 
@@ -98,12 +99,20 @@ solche Ausbildung berufsbegleitend absolvieren.
 2 In begründeten Einzelfällen gelten auch Personen als Sozialarbeiterinnen und Sozialarbeiter, die eine
 
 andere Ausbildung auf Tertiärstufe mit einem klaren inhaltlichen Bezug zu sozialer Arbeit abgeschlossen
-haben, wenn die Ausbildung vom SOA als gleichwertig anerkannt wird. Das SOA kann die Anerkennung
-mit Auflagen zur Weiterbildung verbinden.
-3 Als Beurteilungskriterien gelten insbesondere Kenntnisse in der Methodik sozialer Arbeit, im Sozialhilfe-,
+haben, wenn die Ausbildung vom SOA als gleichwertig anerkannt wird.
+3 Das SOA verbindet die Anerkennung in der Regel mit Auflagen. Insbesondere kann es verlangen, dass
 
-Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
-4 Ebenfalls als Sozialarbeiterinnen und Sozialarbeiter gelten Personen ohne die erforderliche
+die Person eine Weiterbildung absolviert oder während mindestens eines Jahres unter fachlicher Aufsicht
+und mit Begleitung tätig ist.
+4 Als Beurteilungskriterien für die Anerkennung gelten insbesondere Kenntnisse in der Methodik sozialer
+
+Arbeit, im Sozialhilfe-, Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte
+Ausbildungspraktika.
+5 Zur Überbrückung von personellen Engpässen gelten ausnahmsweise auch Personen als
+
+Sozialarbeiterinnen und Sozialarbeiter, die für den Sozialdienst im Auftragsverhältnis tätig sind und die
+Voraussetzungen gemäss Absatz 1 erfüllen.
+6 Ebenfalls als Sozialarbeiterinnen und Sozialarbeiter gelten Personen ohne die erforderliche
 
 Fachausbildung, die
 a
@@ -161,6 +170,7 @@ Kommission für Sozial- und Existenzsicherungspolitik
 1 Die Kommission berät den Regierungsrat, die Verwaltung und die Gemeinden bei der Umsetzung des
 
 Sozialhilfegesetzes und richtet ihre Arbeit auf eine ganzheitliche Sozial- und Existenzsicherungspolitik des
+
 Kantons aus.
 2 Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination und Vernetzung der
 
@@ -168,7 +178,6 @@ Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte od
 Auswirkungen auf die Existenzsicherung der Bevölkerung haben, namentlich die Bildungs-, Steuer- oder
 Arbeitsmarktgesetzgebung.
 Art. 5 [Fassung vom 2. 11. 2011]
-
 2. Aufgaben
 Die Kommission
 a
@@ -239,6 +248,7 @@ Sozialhilfe (SKOS-Richtlinien) [Die SKOS-Richtlinien können bei der Schweizeris
 Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10 sind für den Vollzug der
 individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine andere
 Regelung vorsehen.
+
 Art. 8a [Fassung vom 27. 10. 2010]
 Integrationszulagen
 1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
@@ -247,33 +257,24 @@ nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ)
 Monat, wenn sie nachweislich nicht in der Lage ist, eine Eigenleistung zu erbringen.
 2 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
 
-nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nicht-Erwerbstätige (IZU) von
+nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nichterwerbstätige (IZU) von [Absatz 2
+Fassung vom 4. 12. 2013]
+
 a
 
 100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre soziale und berufliche
-Integration bemüht oder im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben
-übernimmt,
+Integration bemüht, im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben
+übernimmt oder eine anerkannte Ausbildung auf Sekundar- oder Tertiärstufe absolviert,
 
 b
 
-200 bis 300 Franken pro Monat, wenn sie als Alleinerziehende ein Kind unter vier Jahren,
-mehrere Kinder oder ein Kind mit einer Behinderung über vier Jahre betreut und wenn sie wegen
-ihrer Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann,
+200 Franken pro Monat, wenn sie als Alleinerziehende ein Kind unter vier Jahren, mehrere
+Kinder oder ein Kind mit einer Behinderung über vier Jahre betreut und wenn sie wegen ihrer
+Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann.
 
-c
+3 ... [Aufgehoben am 4. 12. 2013]
+4 ... [Aufgehoben am 4. 12. 2013]
 
-300 Franken pro Monat, wenn sie eine anerkannte Ausbildung auf Sekundar- oder Tertiärstufe
-absolviert.
-
-3 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat, aber
-
-unter 25 Jahre alt und nicht erwerbstätig ist, hat Anspruch auf eine IZU von 150 Franken pro Monat, wenn
-sie mit einem Pensum von mindestens 50 Prozent eine Integrationsleistung gemäss Kapitel C.2 der
-SKOS-Richtlinien erbringt.
-4 Jede bedürftige Person, welche mindestens 25 Jahre alt und nicht erwerbstätig ist, hat Anspruch auf
-
-eine IZU von 150 bis 300 Franken pro Monat je nach Pensum und Bedeutung der Leistung, wenn sie eine
-Integrationsleistung gemäss Kapitel C.2 der SKOS-Richtlinien erbringt.
 Art. 8b [Fassung vom 27. 10. 2010]
 Berücksichtigung von MIZ und IZU
 1 Sind die Voraussetzungen für eine Integrationszulage nach Artikel 8a erfüllt, werden die
@@ -300,7 +301,8 @@ eine Erwerbstätigkeit ausübt, aufnimmt oder ausweitet, hat Anspruch auf Anrech
 auf ihrem Erwerbseinkommen. [Fassung vom 17. 1. 2007]
 2 Personen, die in einem Ausbildungsverhältnis stehen, haben an Stelle eines Einkommensfreibetrags
 
-Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe c. [Fassung vom 27. 10. 2010]
+Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe a [Fassung vom 4. 12. 2013] .
+[Fassung vom 27. 10. 2010]
 3 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom
 
 anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
@@ -348,7 +350,7 @@ anzunehmen.
 und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus
 gesundheitlichen Gründen oder wegen Betreuungsaufgaben daran verhindert ist.
 Art. 8h [Fassung vom 2. 11. 2011]
-Krankenkassenprämien
+Obligatorische Krankenpflegeversicherung [Fassung vom 4. 12. 2013]
 1 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen
 
 Prämienverbilligung gemäss Artikel 11 der Kantonalen Krankenversicherungsverordnung vom 25. Oktober
@@ -357,15 +359,15 @@ a
 
 bis zum Ende des Kalenderjahres, auf das hin die obligatorische Krankenpflegeversicherung
 frühestmöglich gewechselt werden kann, ein Betrag, der zusammen mit der ordentlichen
-Prämienverbilligung der ganzen Prämie der jeweiligen obligatorischen Krankenkassenprämie
-entspricht,
+Prämienverbilligung der ganzen Prämie der jeweiligen obligatorischen
+Krankenpflegeversicherung [Fassung vom 4. 12. 2013] entspricht,
 
 b
 
 nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung
-der ganzen Prämie für die obligatorische Krankenpflegeversicherung innerhalb der 20
+der ganzen Prämie für die obligatorische Krankenpflegeversicherung innerhalb der zehn
 günstigsten Krankenkassen bei tiefster Franchise nach Alterskategorie und Prämienregion
-entspricht.
+entspricht. [Fassung vom 4. 12. 2013]
 
 2 Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen
 
@@ -374,6 +376,76 @@ Krankenpflegeversicherung, welche die ordentliche Prämienverbilligung und den B
 3 Der Sozialdienst richtet die Prämienanteile, welche die ordentliche Prämienverbilligung übersteigen,
 
 direkt dem Krankenversicherer aus.
+Art. 8i [Eingefügt am 23. 10. 2013]
+Situationsbedingte Leistungen
+1. Grundsatz
+1 Aufgrund von besonderen gesundheitlichen, wirtschaftlichen oder familiären Umständen können
+
+bedürftigen Personen situationsbedingte Leistungen gewährt werden.
+2 Die situationsbedingten Leistungen müssen stets in einem angemessenen Verhältnis zur
+
+Lebenssituation von Personen mit niedrigem Einkommen in der Umgebung der unterstützten Person
+stehen.
+3 Besteht bezüglich einer situationsbedingten Leistung eine Auswahl gleichermassen zweckmässiger
+
+Angebote, ist die kostengünstigste Leistung zu gewähren.
+
+4 Die GEF erlässt eine Verordnung zur Bemessung von situationsbedingten Leistungen.
+
+Art. 8k [Eingefügt am 23. 10. 2013]
+2. Private Motorfahrzeuge
+1 Bedürftige Personen haben nur dann Anspruch auf Beiträge an die Kosten für Betrieb und Unterhalt
+
+eines privaten Motorfahrzeugs, wenn sie das Fahrzeug aus gesundheitlichen Gründen, zu
+Erwerbszwecken oder nach Würdigung der Umstände aufgrund einer abgelegenen Wohnlage benötigen.
+2 Führen Betrieb und Unterhalt eines nicht benötigten privaten Motorfahrzeuges zu finanziellen Nachteilen
+
+für im selben Haushalt lebende Familienangehörige oder dazu, dass sich die bedürftige Person
+verschuldet, so ist diese anzuweisen, die Nummernschilder zu hinterlegen.
+Art. 8l [Eingefügt am 23. 10. 2013]
+Einschränkungen
+1 Für folgende Personen ist der Anspruch auf Sozialhilfe eingeschränkt:
+
+a
+
+Personen mit Wohnsitz oder Aufenthalt im Ausland,
+
+b
+
+Personen mit Kurzaufenthaltsbewilligung,
+
+c
+
+Personen, die sich gemäss Artikel 2 Absatz 1 Anhang I zum Abkommen vom 21. Juni 1999
+zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
+Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit [SR 0.142.112.681 ]
+und Artikel 2 Absatz 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur
+Errichtung der Europäischen Freihandelsassoziation (EFTA) [SR 0.632.31 ] zur Arbeitssuche in
+der Schweiz aufhalten.
+
+2 Die Sozialhilfe umfasst in diesen Fällen einen angemessen reduzierten Grundbedarf, die
+
+Krankenkassenprämie, die medizinische Grundversorgung sowie die Wohnkosten.
+3 Nicht von der Einschränkung betroffen sind Personen mit einer Kurzaufenthaltsbewilligung für ein
+
+befristetes, unterjähriges Arbeitsverhältnis, die unter das Abkommen vom 21. Juni 1999 zwischen der
+Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit oder unter das Übereinkommen vom 4. Januar 1960
+zur Errichtung der Europäischen Freihandelsassoziation (EFTA) fallen, für die Dauer ihrer
+Aufenthaltsbewilligung.
+4 Für Personen gemäss Absatz 1, für die eine Rückreise in den Wohnsitz- bzw. Aufenthaltsstaat oder in
+
+den Heimatstaat möglich und zumutbar ist, beschränkt sich die Sozialhilfe auf einen angemessen
+reduzierten Grundbedarf, medizinische Notfallbehandlung sowie die Rückreisekosten.
+Art. 8m [Eingefügt am 23. 10. 2013]
+Angebote für Jugendliche und junge Erwachsene
+1 Die Sozialdienste gewährleisten, dass Jugendliche und junge Erwachsene unter 25 Jahren, die
+
+Sozialhilfe beziehen, für ihre berufliche Integration primär die Angebote der Berufs-, Studien- und
+Laufbahnberatung sowie das Case Management Berufsbildung nutzen.
+2 Die Sozialdienste berücksichtigen bei ihren Leistungen die Empfehlungen der in Absatz 1 genannten
+
+Institutionen.
 Art. 9
 Einkommenspfändung
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
@@ -657,7 +729,7 @@ Pflegekosten im stationären Bereich
 
 die nicht von den Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern
 gedeckten Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton
-Bern: [Fassung vom 29. 5. 2013]
+Bern: [Fassung vom 4. 12. 2013]
 CHF
 a
 
@@ -675,61 +747,61 @@ c
 
 bei Pflegestufe 3
 
-3.45
+3.10
 
 d
 
 bei Pflegestufe 4
 
-15.30
+14.75
 
 e
 
 bei Pflegestufe 5
 
-27.15
+26.45
 
 f
 
 bei Pflegestufe 6
 
-39.00
+38.10
 
 g
 
 bei Pflegestufe 7
 
-50.90
+49.80
 
 h
 
 bei Pflegestufe 8
 
-62.75
+61.45
 
 i
 
 bei Pflegestufe 9
 
-74.60
+73.15
 
 k
 
 bei Pflegestufe 10
 
-86.45
+84.80
 
 l
 
 bei Pflegestufe 11
 
-98.35
+96.50
 
 m
 
 bei Pflegestufe 12
 
-110.20
+108.15
 
 2 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat ausweisen:
 
@@ -864,6 +936,147 @@ Art. 31
 Pilotversuche
 Die GEF, oder mit ihrer Ermächtigung die Gemeinden, können im Rahmen von Versuchen und
 Pilotprojekten besondere Formen der Leistungsabgeltung erproben.
+3a Aus- und Weiterbildung [Eingefügt am 23. 10. 2013]
+Art. 31a [Eingefügt am 23. 10. 2013]
+Nicht universitäre Gesundheitsberufe
+Die Wohn- und Pflegeheime sowie die Spitex-Organisationen beteiligen sich an der Aus- und
+Weiterbildung in den nicht universitären Gesundheitsberufen gemäss Anhang 2.
+Art. 31b [Eingefügt am 23. 10. 2013]
+Ausbildungspotenzial
+1 Das Ausbildungspotenzial wird für jede Aus- oder Weiterbildung einzeln als Standard gemäss Absatz 2
+
+und 3 festgelegt.
+2 Der Standard bei Wohn- und Pflegeheimen legt fest, wie viele Aus- oder Weiterbildungswochen das
+
+Wohn- und Pflegeheim pro Vollzeitstelle gemäss Richtstellenplan pro Jahr erbringen muss.
+3 Der Standard bei Spitex-Organisationen legt fest, wie viele Aus- oder Weiterbildungswochen eine
+
+Spitex-Organisation pro 1000 Leistungsstunden nach Artikel 7 der Verordnung des EDI vom 29.
+September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) [SR 832.112.31] pro Jahr erbringen muss.
+4 Anhang 3 enthält die Standards für die Berufsgruppe Pflege und Betreuung.
+
+Art. 31c [Eingefügt am 23. 10. 2013]
+Gewichtung der Aus- und Weiterbildungen
+1 Die Gewichtung der Aus- und Weiterbildungen beachtet insbesondere den in der Versorgungsplanung
+
+erhobenen Bedarf an Aus- und Weiterbildungen.
+2 Anhang 4 enthält die Gewichtung der Aus- und Weiterbildungen.
+
+Art. 31d [Eingefügt am 23. 10. 2013]
+Abgeltung der einzelnen Aus- und Weiterbildungen
+1 Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form
+
+von Pauschalen.
+2 Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder Weiterbildung stehende
+
+Person verursacht.
+3 Anhang 5 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
+
+Art. 31e [Eingefügt am 23. 10. 2013]
+Aus- und Weiterbildungsleistung
+1. Grundsatz
+Das Alters- und Behindertenamt legt die vom Leistungserbringer geforderte Aus- und
+Weiterbildungsleistung in Form von Ausbildungspunkten und in Form des Frankenbetrags fest.
+Art. 31f [Eingefügt am 23. 10. 2013]
+2. In Form von Aus- und Weiterbildungspunkten
+1 Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der
+
+Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2 und 3.
+2 Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten Aus- oder
+
+Weiterbildungen aus der Multiplikation von
+a
+
+Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
+
+b
+
+Gewichtung gemäss Artikel 31c Absatz 2,
+
+c
+
+Standard gemäss Artikel 31b Absatz 2.
+
+3 Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten Aus- oder Weiterbildungen
+
+aus der Multiplikation von
+a
+
+Anzahl Stunden, die die Spitex-Organisation für die Erbringung von Leistungen nach Artikel 7
+KLV aufwendet, dividiert durch tausend,
+
+b
+
+Gewichtung gemäss Artikel 31c Absatz 2,
+
+c
+
+Standard gemäss Artikel 31b Absatz 3.
+
+Art. 31g [Eingefügt am 23. 10. 2013]
+3. In Form des Frankenbetrags
+1 Die Aus- und Weiterbildungsleistung in Form des Frankenbetrags ergibt sich aus der Summe der
+
+Frankenbeträge gemäss Absatz 2 und 3.
+2 Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten Aus- oder
+
+Weiterbildungen aus der Multiplikation von
+a
+
+Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
+
+b
+
+Abgeltung gemäss Artikel 31d Absatz 3,
+
+c
+
+Standard gemäss Artikel 31b Absatz 2.
+
+3 Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten Aus- oder Weiterbildungen
+
+aus der Multiplikation von
+a
+
+Anzahl Stunden, die die Spitex-Organisation für die Erbringung von Leistungen nach Artikel 7
+KLV aufwendet, dividiert durch tausend,
+
+b
+
+Abgeltung gemäss Artikel 31d Absatz 3,
+
+c
+
+Standard gemäss Artikel 31b Absatz 3.
+
+Art. 31h [Eingefügt am 23. 10. 2013]
+Abgeltung der Aus- und Weiterbildungsleistung
+1 Das Spitalamt entrichtet für die durch den Leistungserbringer erbrachte Aus- und Weiterbildungsleistung
+
+die Abgeltung gemäss Anhang 3.
+2 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und Weiterbildungsleistung unter
+
+der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten
+hat, zahlt der Leistungserbringer die Differenz an das Spitalamt.
+3 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und Weiterbildungsleistung über
+
+der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten
+hat, zahlt das Spitalamt die Differenz an den Leistungserbringer.
+Art. 31i [Eingefügt am 23. 10. 2013]
+Ausgleichszahlung
+1 Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits- und Fürsorgedirektion zu
+
+leisten, wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der Aus- und
+Weiterbildungsleistung gemäss Artikel 31f Absatz 1 liegt.
+2 Die Höhe der Ausgleichszahlung entspricht der dreifachen Differenz nach Artikel 31h Absatz 2.
+3 Liegt die Abgeltung für die tatsächlich erbrachte Aus- und Weiterbildungsleistung über der Summe, die
+
+der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, entspricht
+die Ausgleichszahlung dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen
+Abweichung zwischen verfügter und effektiv erbrachter Aus- und Weiterbildungsleistung mit der verfügten
+Abgeltung ergibt.
+4 Das Alters- und Behindertenamt legt die Ausgleichszahlung durch Verfügung fest.
+
 4. Lastenausgleich (Art. 78 bis 83 SHG )
 4.1 Aufwand des Kantons
 Art. 32
@@ -877,8 +1090,8 @@ Ombudsstellen gemäss Artikel 21 SHG [BSG 860.1] und für besondere Massnahmen g
 SHG.
 3 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 
-Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46 Absatz 4 SHG,
-abzüglich allfälliger Kostenvergütungen Dritter.
+Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46b Absatz 3 SHG
+[Fassung vom 23. 10. 2013] , abzüglich allfälliger Kostenvergütungen Dritter.
 4 Der Kanton führt die Differenz zwischen den Bonus- und Maluszahlungen gemäss Artikel 80d Absatz 3
 
 und 4 SHG dem Lastenausgleich zu. [Eingefügt am 2. 11. 2011]
@@ -927,7 +1140,6 @@ Art. 32c [Eingefügt am 2. 11. 2011]
 Die Aufwendungen des SOA gemäss Artikel 32a und 32b sowie die Abgeltungen des SOA für Leistungen
 Dritter, die in ihrem Auftrag Sozialinspektionen durchführen, sind lastenausgleichsberechtigt.
 4.2 Aufwand der Gemeinden
-
 Art. 33
 Wirtschaftliche Hilfe
 1 Die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen sind lastenausgleichsberechtigt, soweit
@@ -992,65 +1204,65 @@ sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie 
 Sozialversicherungen getragen werden.
 Art. 34
 Besoldungs- und Weiterbildungsaufwendungen
-1 Die Aufwendungen der Gemeinden für die Besoldung und Weiterbildung des im Bereich der
+1 Die Gemeinden beziehen ihre Aufwendungen für die Besoldung und Weiterbildung des im Bereich der
 
-individuellen Sozialhilfe tätigen Fach- und Administrativpersonals [Fassung vom 19. 9. 2012] der
-Sozialdienste werden mit Pauschalbeträgen in den Lastenausgleich einbezogen. [Fassung vom 2. 11. 2011]
-2 Die Pauschale beträgt für jede bewilligte Stelle [Fassung vom 2. 4. 2013]
+individuellen Sozialhilfe tätigen Fach- und Administrativpersonals der Sozialdienste mit Pauschalen in den
+Lastenausgleich ein. Sie berücksichtigen dabei insbesondere auch die Aufgabenteilung gemäss Artikel 3c
+Absatz 2. [Fassung vom 4. 12. 2013]
+2 Die Pauschale beträgt für jede bewilligte Stelle [Absatz 2 Fassung vom 6. 3. 2014] :
 
 a
 
 für Sozialarbeiterinnen und Sozialarbeiter
-129 900 Franken
+131 200 Franken
 
 b
 
 für Administrativpersonal
-108 000 Franken
+109 100 Franken
 
-3 Für Sozialarbeiterinnen und Sozialarbeiter in berufsbegleitender Ausbildung wird die Pauschale um 22
+3 Für Personen in berufsbegleitender Ausbildung zur Sozialarbeiterin oder zum Sozialarbeiter und für
 
-900 Franken gekürzt. [Fassung vom 2. 4. 2013]
+Personen gemäss Artikel 3b Absatz 2, solange deren Anerkennung mit einer Auflage verbunden ist, wird
+die Pauschale um 23 100 Franken [Fassung vom 6. 3. 2014] gekürzt. [Fassung vom 4. 12. 2013]
 4 Für das leitende Personal wird für jede bewilligte Stelle einer Sozialarbeiterin oder eines Sozialarbeiters
 
 pauschal ein Betrag von zehn Prozent einer Pauschale gemäss Absatz 2 Buchstabe a zum
-
 Lastenausgleich zugelassen. [Fassung vom 2. 11. 2011]
-5 Zusätzlich zu den Pauschalen sind die effektiv ausgerichteten Kinder- und Betreuungszulagen des
+5 Zusätzlich zu den Pauschalen sind die effektiv ausgerichteten Betreuungszulagen der
 
-Fachpersonals lastenausgleichsberechtigt.
+Sozialarbeiterinnen und Sozialarbeiter und des Administrativpersonals lastenausgleichsberechtigt.
+[Fassung vom 4. 12. 2013]
+
 Art. 35
+
 Praktikantinnen und Praktikanten
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
-Art. 36 [Fassung vom 2. 11. 2011]
+Art. 36 [Fassung vom 4. 12. 2013]
 Festlegung der Pauschalen
-Die GEF setzt die Pauschalen gemäss Artikel 34 Absatz 2 jeweils auf Jahresbeginn im Umfang der vom
-Regierungsrat für das Kantonspersonal beschlossenen Anpassung der Gehälter neu fest.
-Art. 36a [Eingefügt am 2. 11. 2011]
+Die GEF setzt die Pauschalen gemäss Artikel 34 Absätze 2 und 3 und Artikel 34a Absatz 3 jeweils auf
+Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anpassung der
+Gehälter neu fest.
+Art. 36a [Fassung vom 23. 10. 2013]
 Administrativpersonal
-1 Als Administrativpersonal gelten Personen, die für einen Sozialdienst administrative Arbeiten verrichten
+1 Als Administrativpersonal gelten Personen, die für einen Sozialdienst administrative Arbeiten verrichten.
+2 Das Administrativpersonal ist organisatorisch grundsätzlich im Sozialdienst einzugliedern.
 
-und organisatorisch im Sozialdienst eingegliedert sind.
-2 Das SOA kann die Besoldungs- und Weiterbildungsaufwendungen von Administrativpersonal, das
-
-organisatorisch nicht im Sozialdienst eingegliedert ist, in begründeten Fällen zum Lastenausgleich
-zulassen.
 Art. 37 [Fassung vom 2. 11. 2011]
 Lastenausgleich neue Aufgabenteilung
 Die GEF führt die Mehrkosten des Kantons, die sich aus Artikel 34 Absatz 4 ergeben, dem
 Lastenausgleich neue Aufgabenteilung gemäss Artikel 29b des Gesetzes vom 27. November 2000 über
 den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) zu.
-Art. 38 [Fassung vom 20. 10. 2004]
+Art. 38
 Festlegung der Stellen
-1 Das SOA legt jährlich, jeweils auf Beginn des Kalenderjahres, die Zahl der im Bereich der individuellen
+1 Das SOA legt jährlich, im ersten Quartal des Kalenderjahres, die Zahl der im Bereich der individuellen
 
-Sozialhilfe benötigten Fach- und Administrativpersonalstellen [Fassung vom 19. 9. 2012] , für die eine
-Pauschale dem Lastenausgleich zugeführt werden kann. [Fassung vom 2. 11. 2011]
-2 Die Trägerschaften der Sozialdienste reichen dem SOA für das Folgejahr bis spätestens Ende
+Sozialhilfe benötigten Fach- und Administrativpersonalstellen und der beim Vollzug des Inkassos und der
+Bevorschussung von Unterhaltsbeiträgen benötigten Stellen fest. [Fassung vom 4. 12. 2013]
+2 Die Trägerschaften der Sozialdienste reichen dem SOA für das laufende Kalenderjahr bis Ende Januar
 
-September einen Stellenplan zur Genehmigung ein. [Fassung vom 2. 11. 2011] Der Stellenplan hat die für
-die Bedarfsbeurteilung notwendigen Angaben zu enthalten.
+einen Stellenplan zur Genehmigung ein. [Fassung vom 4. 12. 2013]
 3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf im
 
 Bereich der individuellen Sozialhilfe. [Fassung vom 19. 9. 2012] Es berücksichtigt die Zahl der bearbeiteten
@@ -1078,7 +1290,6 @@ ländlichen Gebieten auf 33,3 Prozent der Fälle begrenzt.
 4 Die Stellenbemessung im Bereich der interinstitutionellen Zusammenarbeit legt das SOA aufgrund einer
 
 gesamtkantonalen Planung fest.
-
 Art. 39
 ... [Aufgehoben am 20. 10. 2004]
 Art. 40 [Fassung vom 19. 9. 2012]
@@ -1151,15 +1362,15 @@ lastenausgleichsberechtigt, sofern die Planung im Auftrag oder mit Zustimmung de
 
 Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für die Erlangung einer
 Fachausbildung Praktika absolvieren, zu berücksichtigen. [Fassung vom 20. 10. 2004]
-Art. 41a [Eingefügt am 20. 10. 2004]
+Art. 41a [Fassung vom 23. 10. 2013]
 2. Ohne Ermächtigung
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 Kostenvergütungen gemäss der Gesetzgebung über den Straf- und Massnahmenvollzug sowie die
-Aufwendungen im Rahmen der Gesetzgebung über die Alimentenbevorschussung und die Inkassohilfe
-[Fassung vom 19. 9. 2012] .
+Aufwendungen im Rahmen der Gesetzgebung über das Inkasso und die Bevorschussung von
+Unterhaltsbeiträgen.
 Art. 41b [Eingefügt am 2. 11. 2011]
-
-Berechnung Kosteneffizienz Sozialdienste
+Kosteneffizienz Sozialdienste
+1. Bemessung [Fassung vom 30. 10. 2013]
 1 Massgebend für die Ermittlung der Bonus-Malus-Ergebnisse pro Sozialdienst sind folgende strukturelle
 
 Faktoren:
@@ -1173,7 +1384,13 @@ der Anteil an Ergänzungsleistungsbezügerinnen und -bezügern an der Wohnbevöl
 
 c
 
-die Bevölkerungsdichte.
+der Anteil an Flüchtlingen und vorläufig Aufgenommenen an der Wohnbevölkerung, [Fassung
+vom 23. 10. 2013]
+
+d
+
+der Anteil der leer stehenden Wohnungen am Gesamtwohnungsbestand (Leerwohnungsziffer).
+[Eingefügt am 23. 10. 2013]
 
 2 Für die Berechnung der strukturellen Faktoren sind die folgenden Grundlagen massgebend:
 
@@ -1189,16 +1406,27 @@ Ausgleichskasse des Kantons Bern,
 
 c
 
-für die Bevölkerungsdichte die Daten der Arealstatistik des Bundesamtes für Statistik.
+für die Anzahl der Flüchtlinge und vorläufig Aufgenommenen die Daten des Bundesamtes für
+Migration, [Fassung vom 23. 10. 2013]
+
+d
+
+für die Leerwohnungsziffer die Daten des Bundesamtes für Statistik. [Eingefügt am 23. 10. 2013]
 
 3 Die für die Berechnung massgebende Wohnbevölkerung bestimmt sich nach Artikel 7 FILAG.
-4 Der Bonus oder Malus wird nach der im Anhang 2 wiedergegebenen Formel berechnet.
+4 Der Bonus oder Malus wird nach der im Anhang 6 wiedergegebenen Formel berechnet.
 5 Die Auswirkungen des Bonus-Malus-Systems werden regelmässig evaluiert und das System wird bei
 
 Bedarf angepasst. Die Berechnungsformel wird periodisch aktualisiert.
 6 Bei regionalen Sozialdiensten wird der Bonus oder Malus den angeschlossenen Gemeinden nach
 
 Massgaben des Bevölkerungsanteils gutgeschrieben oder belastet.
+Art. 41c [Eingefügt am 23. 10. 2013]
+2. Verzicht
+Das SOA verzichtet auf die Auferlegung eines Malus, wenn die Trägerschaft des Sozialdienstes
+nachweisen kann, dass der Malus sachlich unhaltbar ist und aufgrund von Faktoren zustande kam, die
+durch die Gemeinde nicht beeinflusst werden können und die in der Formel gemäss Anhang 6 nicht
+berücksichtigt werden.
 4.3 Verfahren
 Art. 42 [Fassung vom 20. 10. 2004]
 Abrechnung mit dem Sozialamt
@@ -1231,13 +1459,13 @@ für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einh
 2 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der Sozialhilfe erfolgt im
 
 Einvernehmen mit dem SOA.
+
 Art. 44
 Datenlieferung
 1 Die Gemeinden sind verpflichtet, dem SOA bis Ende März jedes Jahres die statistischen Angaben über
 
 die Sozialhilfefälle und die Sozialhilfeaufwendungen des abgelaufenen Jahres zu liefern, die für die
 Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgenössische Amtsstellen
-
 über die Verwendung von Bundesbeiträgen erforderlich sind.
 2 Das SOA kann von den Gemeinden Budgets der Sozialhilfeaufwendungen und Halbjahresabschlüsse
 
@@ -1291,11 +1519,11 @@ Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wi
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
+
 1. Verordnung vom 28. Juni 1995 über den Tarif für ärztliche Leistungen auf Kosten der
 Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 2. Verordnung vom 28. Juni 1978 zum Bundesgesetz über die Zuständigkeit für die Unterstützung
 Bedürftiger (ZUG-Verordnung, ZUGV),
-
 3. Verordnung vom 20. September 2000 über die Bemessung der fürsorgerechtlichen
 Unterstützung (Bemessungsverordnung, BemV),
 4. Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur
@@ -1339,27 +1567,291 @@ untere Grenze massgebendes Einkommen, ab welcher eine Kostenbeteiligung erhoben 
 EKmax =
 obere Grenze massgebendes Einkommen, ab welcher die maximale Kostenbeteiligung
 erhoben wird (CHF 100 000)
-Anhang 2 [Eingefügt am 2. 11. 2011]
+Anhang 2 [Fassung vom 23. 10. 2013]
+Zu Artikel 31a
+Nicht universitäre Gesundheitsberufe sind:
+
+a
+
+Berufliche Grundbildung (Sekundarstufe II):
+1. Assistentin Gesundheit und Soziales EBA und Assistent Gesundheit und Soziales EBA
+2. Fachfrau Gesundheit EFZ und Fachmann Gesundheit EFZ
+
+b
+
+Höhere Berufsbildung (Höhere Fachschule):
+1. Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF
+2. Diplomierte Aktivierungsfachfrau HF und diplomierter Aktivierungsfachmann HF
+
+c
+
+Fachhochschulbildung (Fachhochschule):
+1. Bachelor of Science in Pflege
+2. Bachelor of Science in Physiotherapie
+3. Bachelor of Science in Ergotherapie
+
+d
+
+Weiterbildungen:
+1. Diplomierte Gesundheitsschwester und diplomierter Gesundheitspfleger (NDS HF
+Pflege, Gesundheitsförderung und Prävention)
+2. Diplomierte Pflegefachfrau Pflegeberatung und diplomierter Pflegefachmann
+Pflegeberatung (NDS HF Pflegeberatung)
+3. NDK Psychiatrische Pflege und Betreuung
+4. CAS Psychiatrische Pflege
+5. CAS Verbesserung der psychischen Gesundheit
+6. CAS Suizidprävention
+7. CAS HES-SO in Psychogeriatrie
+8. DAS Psychische Gesundheit
+9. MAS Mental Health
+
+Anhang 3 [Eingefügt am 23. 10. 2013]
+Zu Artikel 31b Absatz 4
+Für die Gesundheitsberufe gemäss Anhang 2 geltenden folgende Standards:
+Berufsgruppe
+
+Standard in Anzahl Wochen
+
+Berufsgruppe Pflege und
+Betreuung, umfassend die
+Berufe:
+– Assistentin und Assistent
+Gesundheit und Soziales EBA
+
+8.5 (Wohn- und Pflegeheime)
+5.9 (Spitex-Organisationen)
+
+– Fachfrau und Fachmann
+Gesundheit EFZ
+– Diplomierte Pflegefachfrau HF
+und diplomierter Pflegefachmann
+HF
+– Bachelor of Science in Pflege
+Anhang 4 [Eingefügt am 23. 10. 2013]
+Zu Artikel 31c Absatz 2
+Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 2 werden folgendermassen
+gewichtet:
+Ausbildungsgewicht
+Berufswahlvorbereitung
+
+Einblickstag Gesundheitsberufe
+Berufswahlpraktika Gesundheitsberufe
+
+1.0
+
+Berufliche Grundbildung
+Assistentin und Assistent Gesundheit und
+Soziales EBA
+
+1.0
+
+Fachfrau und Fachmann Gesundheit EFZ
+
+1.0
+
+Fachfrau und Fachmann Gesundheit EFZ mit
+Vorkurs Berufsmaturität
+
+1.0
+
+Fachfrau und Fachmann Gesundheit EFZ mit
+integrierter Berufsmaturität
+
+1.0
+
+Fachfrau und Fachmann Gesundheit Erwachsene 1.0
+EFZ
+Berufspraktikum Fachmittelschule FMS
+
+1.0
+
+Praktikum Fachmaturität Gesundheit
+
+1.0
+
+Höhere Berufsbildung
+Eignungspraktikum Höhere Fachschule Pflege
+
+1.0
+
+Diplomierte Pflegefachfrau HF und diplomierter
+Pflegefachmann HF
+
+1.0
+
+Diplomierte Pflegefachfrau HF und diplomierter
+Pflegefachmann HF (verkürzte Ausbildung)
+
+1.0
+
+Diplomierte Aktivierungsfachfrau HF und
+diplomierter Aktivierungsfachmann HF
+
+1.0
+
+Fachhochschulbildung
+Diplomierte Pflegefachfrau FH und diplomierter
+1.0
+Pflegefachmann FH Bachelor of Science in Pflege
+Anhang 5 [Eingefügt am 23. 10. 2013]
+Zu Artikel 31d Absatz 3
+Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 2 werden folgendermassen
+abgegolten:
+Abgeltung pro
+Lehrstelle oder
+Ausbildungsgang
+
+Abgeltung pro
+Ausbildungswoche in
+CHF
+
+Abgeltung pro
+Ausbildungstag in
+CHF
+
+Berufswahlvorbereitung
+Einblickstag
+Gesundheitsberufe
+
+190.00
+
+Berufswahlpraktika
+Gesundheitsberufe
+
+95.00
+
+Berufliche Grundbildung
+
+75.34
+
+Assistentin und Assistent
+Gesundheit und Soziales
+EBA
+
+58.02
+
+Fachfrau und Fachmann
+Gesundheit EFZ
+Fachfrau und Fachmann
+Gesundheit EFZ mit Vorkurs
+Berufsmaturität
+
+109.20
+
+Fachfrau und Fachmann
+Gesundheit EFZ mit
+integrierter Berufsmaturität
+
+273.22
+
+Fachfrau und Fachmann
+Gesundheit Erwachsene
+EFZ
+
+0.00
+
+Berufspraktikum
+Fachmittelschule FMS
+
+235.00
+
+Praktikum Fachmaturität
+Gesundheit
+
+0.00
+
+Höhere Berufsbildung
+Eignungspraktikum Höhere
+Fachschule Pflege
+
+150.00
+
+Diplomierte Pflegefachfrau
+HF und diplomierter
+Pflegefachmann HF
+
+300.00
+
+Diplomierte Pflegefachfrau
+HF und diplomierter
+Pflegefachmann HF
+(verkürzte Ausbildung)
+
+300.00
+
+Diplomierte
+Aktivierungsfachfrau HF und
+diplomierter
+Aktivierungsfachmann HF
+
+300.00
+
+Fachhochschulbildung
+Zusatzmodule A
+
+0.00
+
+Bachelor of Science in
+Pflege
+
+450.00
+
+Anhang 6 [Eingefügt am 23. 10. 2013; entspricht dem bisherigen Anhang 2]
 Zu Artikel 41b Absatz 4
 Berechnung Bonus-Malus
-Ga = 843 * (AAusa) + 7892 * (AELa) + 7 * (BevDa) – 38
-Wenn (Ea im Dreijahresdurchschnitt) < (Ga im Dreijahresdurchschnitt) *
-0.7 = Bonus
-Wenn (Ea im Dreijahresdurchschnitt) > (Ga im Dreijahresdurchschnitt) *
-1.3 = Malus
-AAusa Anteil Ausländerinnen und Ausländer der Sozialdienstregion a
-AELa Anteil Ergänzungsleistungsbezügerinnen und -bezüger der Sozialdienstregion a
+G = 1048 * (AAus) + 6485 * (AEL) + 11243 * (AFV) + 3851 * (Lwz) – 146,
+im Minimum aber 180 Franken, wenn sich für einen Sozialdienst bei einer Berechnung gemäss dieser
+Formel ein Malus ergibt.
+G
 
-BevDa Bevölkerungsdichte der Sozialdienstregion a
-Ga
+Geschätzte Pro-Kopf-Kosten der betreffenden Sozialdienstregion (abzüglich
+Platzierungskosten und Kosten für vorsorgliche ambulante Massnahmen) in Franken
 
-Geschätzte Pro-Kopf-Kosten der Sozialdienstregion a
+AAus Anteil Ausländerinnen und Ausländer der betreffenden Sozialdienstregion
+AEL Anteil Ergänzungsleistungsbezügerinnen und -bezüger der betreffenden Sozialdienstregion
+AFV Anteil Flüchtlinge und vorläufig Aufgenommene der betreffenden Sozialdienstregion
+Lwz Leerwohnungsziffer der betreffenden Sozialdienstregion
+Wenn (E im Dreijahresdurchschnitt) < (G im Dreijahresdurchschnitt) * 0.7:
+Ein Bonus wird ausgerichtet
+Wenn (E im Dreijahresdurchschnitt) > (G im Dreijahresdurchschnitt) * 1.3:
+Ein Malus ist zu entrichten
+Berechnung und Skalierung von E:
+E (Skalierte effektive Pro-Kopf-Kosten der
+betreffenden Sozialdienstregion (SD) abzüglich
+Platzierungskosten und Kosten für vorsorgliche
+ambulante Massnahmen der SD)
 
-Ea
+(Summe Kanton Bern aller Ensk im Basisjahr
+2012) / (Summe Kanton Bern aller Ensk im
+betreffenden Jahr) * Ensk
 
-Effektive Pro-Kopf-Kosten der Sozialdienstregion a
+Ensk (Nicht skalierte effektive Pro-Kopf-Kosten
+der betreffenden Sozialdienstregion abzüglich
+Platzierungskosten und Kosten für vorsorgliche
+ambulante Massnahmen der SD)
 
-Anhang 3
+((Nettokosten für die betreffende SD gemäss
+Sozialhilferechnung) – (Überdurchschnittliche
+Platzierungskosten für den betreffenden SD
+gemäss Differenzierung der wirtschaftlichen
+Hilfe)) / (Einwohner betreffender SD)
+
+Überdurchschnittliche Platzierungskosten für die
+betreffende SD gemäss Differenzierung der
+wirtschaftlichen Hilfe
+
+(Kosten jedes Dossiers der betreffenden SD mit
+Platzierungskosten oder Kosten für ambulante
+Massnahmen, die eine Obergrenze für die SD
+überschreiten) – (Kosten Obergrenze SD)
+
+Kostenobergrenze SD
+
+Durchschnittliche Nettokosten aller Dossiers der
+betreffenden SD ohne Platzierungskosten und
+Kosten für vorsorgliche ambulante Massnahmen.
+
+Anhang 7
 24.10.2001 V
 BAG 01–77, in Kraft am 1. 1. 2002
 Änderungen
@@ -1413,7 +1905,6 @@ BAG 09–31, in Kraft am 1. 1. 2009
 1.7.2009 V
 BAG 09–73, in Kraft am 1. 8. 2009
 14.10.2009 EV
-
 zum Ausländer- und zum Asylgesetz, BAG 09–123 (Art. 16), in Kraft am 1. 1. 2010
 18.1.2010 V
 BAG 10–18, in Kraft am 1. 1. 2010
@@ -1448,3 +1939,16 @@ und die Abgeltung der den Gemeinden anfallenden Aufwendungen, BAG 12–78 (Art. 
 BAG 13–35, in Kraft am 1. 1. 2013
 29.5.2013 V
 BAG 13–44, in Kraft am 1. 1. 2013
+23.10.2013 V
+Spitalversorgungsverordnung, BAG 13–91 (Art. 54), in Kraft am 1. 1. 2014
+Übergangsbestimmung
+Abweichend von Artikel 31i hat der Leistungserbringer eine Ausgleichszahlung an den Kanton zu leisten,
+wenn die erbrachte Aus- und Weiterbildungsleistung im Jahr 2014 mehr als 25 Prozent unter der Aus- und
+Weiterbildungsleistung nach Artikel 31f Absatz 1 liegt.
+23.10.2013 V
+BAG 13–92, in Kraft am 1. 1. 2014
+4.12.2013 V
+BAG 14–10, in Kraft am 1. 1. 2014
+
+6.3.2014 V
+BAG 14–34, in Kraft am 1. 1. 2014
