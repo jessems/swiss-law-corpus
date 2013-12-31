@@ -1,24 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "144.111"
-title: "Vollzugsverordnung zur Verordnung über den Finanzhaushalt"
+title: "Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/81810/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf"
 ---
 
 144.111
-Vollzugsverordnung zur Verordnung über den Finanzhaushalt
-
-1
-
+Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt (FHV) 1
 (Vom 23. Dezember 1986)
 
 Der Regierungsrat das Kantons Schwyz,
-gestützt auf § 40 Abs. 3 der Verordnung über den Finanzhaushalt vom 22.
-Oktober 1986,2
+gestützt auf § 40 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
+22. Oktober 1986, 2
 
 beschliesst:
 I. Verwaltungsrechnung
@@ -43,6 +40,7 @@ Sie wird von der Finanzverwaltung statistisch erstellt.
 
 Laufende Rechnung
 
+1
 Die Laufende Rechnung enthält den Aufwand und den Ertrag des Rechnungsjahres.
 2
 Der Aufwand setzt sich zusammen aus:
@@ -65,9 +63,8 @@ d) Entgelten;
 e) Anteilen und Beiträgen ohne Zweckbindung;
 f) Rückerstattungen von Gemeinwesen;
 g) Beiträgen für eigene Rechnung;
-1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -79,12 +76,12 @@ k) internen Verrechnungen.
 
 Abschreibungen
 
-1
 Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens betragen:
 a) bei den Mobilien und Investitionsbeiträgen 25 Prozent;
 b) bei den übrigen Sachgütern 10 Prozent.
 2
 Die Abschreibungen der Darlehen und Beteiligungen des Verwaltungsvermögens richten sich nach § 12, diejenigen der Vorräte nach § 11 Abs. 1 Bst. e.
+1
 
 §4
 
@@ -118,12 +115,12 @@ e) die eingehenden Investitionsbeiträge.
 
 Investitionen
 
-1
 Investitionen bis Fr. 100 000.- im Einzelfall werden der Laufenden Rechnung,
 darüberliegende der Investitionsrechnung belastet.
 2
 Vorbehalten bleiben besondere Regelungen für Anstalten, die interkantonal
 geführt werden.
+1
 
 §7
 1
@@ -188,7 +185,7 @@ b) Spezialfinanzierungen / Spezialfonds:
 c) dem Eigenkapital.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 3
 
@@ -270,7 +267,6 @@ sowie die Folgekosten Aufschluss erteilen.
 
 Teuerungsbedingte Mehrkosten
 
-1
 Die teuerungsbedingten Mehrkosten während der Ausführung eines Objektes
 werden genau ermittelt.
 2
@@ -278,18 +274,18 @@ Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt
 der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit
 zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen
 getroffen und in die Berechnung übernommen.
+1
 
 § 18
 
 Zusatzkredit
 
-1
-Sobald sich zeigt, dass ein Verpflichtungskredit zuzüglich der teuerungsbedingten Mehrkosten nicht ausreicht, hat das für die Abwicklung des Vorhabens
-zuständige Departement dem Regierungsrat Antrag zu stellen, beim Kantonsrat
+Sobald sich zeigt, dass ein Verpflichtungskredit zuzüglich der teuerungsbedingten Mehrkosten nicht ausreicht, hat das für die Abwicklung des Vorhabens zuständige Departement dem Regierungsrat Antrag zu stellen, beim Kantonsrat
 einen Zusatzkredit einzuholen.
 2
 Ein Zusatzkredit ist grundsätzlich vor dem Eingehen neuer Verpflichtungen
 einzuholen. Ist das Einholen eines Zusatzkredites vor dem Eingehen neuer Verpflichtungen mit bedeutenden nachteiligen Folgen verbunden, kann der Regierungsrat ausnahmsweise unter Kenntnisgabe an die Staatswirtschaftskommission die Fortführung der Arbeiten bewilligen, bevor der Kantonsrat einen Zusatzkredit gesprochen hat.
+1
 
 § 19
 
@@ -301,13 +297,14 @@ Verpflichtungskredits Kontrolle. Es erstellt dazu regelmässig Endkostenschätzu
 
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 5
 
 144.111
 Die Finanzverwaltung führt das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite, das zusammen mit dem Voranschlag und der
 Rechnung veröffentlicht wird.
+
 2
 
 § 20
@@ -326,22 +323,23 @@ IV. Finanzplan und Voranschlag
 
 Richtlinien
 
+1
 Das Finanzdepartement stellt dem Regierungsrat Antrag für die Finanzplanund Budgetrichtlinien.
 2
 Die Richtlinien enthalten die Weisungen hinsichtlich der zeitlich und sachlich
 koordinierten Eingaben der Departemente für den Finanzplan und den Voranschlag an das Finanzdepartement und der dafür erforderlichen Begründungen.
-1
 
 § 22
 
 Prüfung
 
-Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan und den Voranschlag und bereinigt die Entwürfe zusammen mit den zuständigen Departementen zu Handen des Regierungsrates.
+Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan
+und den Voranschlag und bereinigt die Entwürfe zusammen mit den zuständigen
+Departementen zu Handen des Regierungsrates.
 § 23
 
 Nachkreditbegehren
 
-1
 Die Departemente reichen dem Finanzdepartement die mit einer Begründung
 versehenen Nachkreditbegehren ein, sobald sie feststellen, dass für eine notwendige Ausgabe kein Voranschlagskredit verfügbar ist oder ein Voranschlagskredit nicht ausreicht.
 2
@@ -350,6 +348,7 @@ Regierungsrat im April und im August Sammelvorlagen, mit denen beim Kantonsrat N
 3
 Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur
 Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
+1
 
 § 24 3
 
@@ -388,7 +387,6 @@ V. Anweisungsverfahren
 
 Anweisung
 
-1
 Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg
 zu vermerken.
 2
@@ -402,15 +400,18 @@ befunden worden sind.
 Der Anweisungsberechtigte darf keine Buchungen oder Zahlungen vornehmen.
 Zahlungsanweisungen für sich selbst sind unzulässig. Wo personelle Verhältnisse
 diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen bewilligen.
+1
 
 § 26
 
 Prüfung
 
 Vor der Bestätigung der materiellen Richtigkeit eines Belegs wird geprüft, ob
-die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig er1
+die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig er-
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.2.2014
 
 7
 
@@ -425,7 +426,6 @@ Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenv
 
 Kontrolle
 
-1
 Die materielle, formelle und rechnerische Richtigkeit eines Belegs wird vom
 Anweisungsberechtigten auf dem Beleg mit einem Visum bestätigt.
 2
@@ -443,6 +443,7 @@ d) Einhaltung der Zahlungsmodalitäten (Skonto, Währung usw.).
 5
 Nicht ordnungsgemäss erstellte Belege sind an die zahlungsanweisende Stelle
 zur Korrektur zurückzuweisen.
+1
 
 VI. Zahlungsverkehr
 § 28
@@ -451,6 +452,7 @@ Zuständigkeit
 
 Die Finanzverwaltung besorgt den Zahlungsverkehr.
 Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvorsteher bezeichnen die verantwortlichen Kassenführer.
+
 1
 2
 
@@ -467,7 +469,9 @@ des Vorstehers des Finanzdepartements.
 Über Postcheck- und Bankguthaben darf nur mit Doppelunterschrift verfügt
 werden. Die Zeichnungsberechtigten werden durch Beschluss des Regierungsrates bestimmt.
 4
-Bargeldbestände und Guthaben auf Postcheck- und Bankkonten sind möglichst klein zu halten. Entbehrliche Mittel sind ohne Verzug der Finanzverwaltung zu überweisen.
+Bargeldbestände und Guthaben auf Postcheck- und Bankkonten sind möglichst
+klein zu halten. Entbehrliche Mittel sind ohne Verzug der Finanzverwaltung zu
+überweisen.
 
 8
 
@@ -491,15 +495,16 @@ Aufhebung bisherigen Rechts
 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den
 Finanzhaushalt des Kantons Schwyz vom 19. November 1973 5 wird aufgehoben.
 § 32
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1987 in Kraft.6
+Sie tritt am 1. Januar 1987 in Kraft. 6
+1
 
 1
-GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130) und vom 9. Februar 2010 (GS
-22-93).
+
+GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93)
+und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 144.110.
 3
@@ -509,9 +514,10 @@ Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
 5
 GS 16-364, 16-857.
 6
-Änderungen vom 12. Juni 2007 sind am 1. Juli 2007 (Abl 2007 1090) und vom 9. Februar
-2010 am 1. März 2010 (Abl 2010 386) in Kraft getreten.
+Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1.
+März 2010 (Abl 2010 386) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 9
