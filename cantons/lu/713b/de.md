@@ -3,306 +3,198 @@ jurisdiction: "LU"
 number: "713b"
 title: "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60709/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/713b/versions/2376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11489"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 713b
-Verordnung
-zum Schutz der Weiherlandschaft Hagimoos
-in den Gemeinden Ettiswil und Mauensee
-vom 10. Juni 2003* (Stand 1. Januar 2010)
+713b
+
+Verordnung<br>zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee
+
+vom 10.06.2003 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
-18. September 19901,
+
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^1],
+
 auf Antrag des Wirtschaftsdepartementes,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Schutzziel
-Die Verordnung hat zum Zweck
-a. die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Ettiswil
-und Mauensee zu erhalten und
-b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
-1
+###### § 1 Schutzziel
 
-2
-Dadurch sollen insbesondere die standortheimische Pflanzen- und Tierwelt und ihre
-ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten des Gebietes bewahrt werden.
-3
+<sup>1</sup> Die Verordnung hat zum Zweck
 
-Daneben sollen speziell die Lebensräume der Amphibien geschützt und aufgewertet
-werden.
+- a. \* die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Ettiswil und Mauensee zu erhalten und
+- b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
 
-* G 2003 225. Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006
-(G 2005 501), wurde im Titel und in den §§ 1 und 2 die Bezeichnung «Kottwil» durch «Ettiswil» ersetzt.
-1
-SRL Nr. 709a
+<sup>2</sup> Dadurch sollen insbesondere die standortheimische Pflanzen- und Tierwelt und ihre ökologischen Grundlagen erhalten und gefördert sowie die geomorphologischen Eigenarten des Gebietes bewahrt werden.
 
-2
+<sup>3</sup> Daneben sollen speziell die Lebensräume der Amphibien geschützt und aufgewertet werden.
 
-Nr. 713b
+###### § 2 Geschütztes Gebiet
 
-§2
+<sup>1</sup> Das geschützte Gebiet wird in eine Naturschutzzone, eine Pufferzone sowie eine Landschaftsschutzzone eingeteilt.
 
-Geschütztes Gebiet
-Das geschützte Gebiet wird in eine Naturschutzzone, eine Pufferzone sowie eine Landschaftsschutzzone eingeteilt.
-1
+<sup>2</sup> Die Zonen sind in einem Plan 1:2000 vom 10. Juni 2003 eingezeichnet. Der Plan ist Bestandteil dieser Verordnung.
 
-2
+<sup>3</sup> Der Plan liegt in den Gemeinden Ettiswil und Mauensee und in der Dienststelle Landwirtschaft und Wald[^2] zur Einsicht auf. \*
 
-Die Zonen sind in einem Plan 1:2000 vom 10. Juni 2003 eingezeichnet. Der Plan ist
-Bestandteil dieser Verordnung.
-3
+###### § 3 Bauten und Anlagen
 
-Der Plan liegt in den Gemeinden Ettiswil und Mauensee und in der Dienststelle Landwirtschaft und Wald2 zur Einsicht auf. 3
+<sup>1</sup> Bauten und Anlagen im Sinn dieser Verordnung sind namentlich
 
-§3
-Bauten und Anlagen
-Bauten und Anlagen im Sinn dieser Verordnung sind namentlich
-a. alle Hoch- und Tiefbauten,
-b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen
-für den Gartenbau, Materialkisten, Bodenplatten, Ufersicherungen, Freileitungen,
-Masten, Reklamen, Sport- und Freizeiteinrichtungen, Feuer- und Cheminéeanlagen,
-Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), Flösse,
-Fischereianlagen, Zelte, Wohnwagen,
-c. Terrainveränderungen jeder Art, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen, das Eindecken von Gewässern und Ähnliches.
+- a. alle Hoch- und Tiefbauten,
+- b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen für den Gartenbau, Materialkisten, Bodenplatten, Ufersicherungen, Freileitungen, Masten, Reklamen, Sport- und Freizeiteinrichtungen, Feuer- und Cheminéeanlagen, Mauern, feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), Flösse, Fischereianlagen, Zelte, Wohnwagen,
+- c. Terrainveränderungen jeder Art, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen, das Eindecken von Gewässern und Ähnliches.
 
-II. Schutz- und Nutzungsbestimmungen
-§4
+# 2 Schutz- und Nutzungsbestimmungen
 
-Naturschutzzone
-In der Naturschutzzone, die aus den Torfstichweihern, ihren Uferpartien, den Schilfund Riedflächen sowie aus anderen ökologisch besonders wertvollen, naturnahen Lebensräumen für Tiere und Pflanzen besteht, sind alle Vorkehrungen und Nutzungen verboten, die dem Schutzziel dieser Verordnung zuwiderlaufen.
+###### § 4 Naturschutzzone
 
-1
+<sup>1</sup> In der Naturschutzzone, die aus den Torfstichweihern, ihren Uferpartien, den Schilf- und Riedflächen sowie aus anderen ökologisch besonders wertvollen, naturnahen Lebensräumen für Tiere und Pflanzen besteht, sind alle Vorkehrungen und Nutzungen verboten, die dem Schutzziel dieser Verordnung zuwiderlaufen.
 
-2
+<sup>2</sup> Insbesondere ist es verboten,
 
-Insbesondere ist es verboten,
-a. Bauten und Anlagen zu errichten,
-b. Dünger oder Pflanzenschutzmittel auszubringen,
-c. Ackerbau zu betreiben,
-d. Vieh weiden zu lassen,
-e. Gartenbau zu betreiben,
-f. Laub, Asche, Garten- und sonstige Abfälle abzulagern,
-2
-Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
-den §§ 2, 5, 6, 10 und 12 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
-3
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+- a. Bauten und Anlagen zu errichten,
+- b. Dünger oder Pflanzenschutzmittel auszubringen,
+- c. Ackerbau zu betreiben,
+- d. Vieh weiden zu lassen,
+- e. Gartenbau zu betreiben,
+- f. Laub, Asche, Garten- und sonstige Abfälle abzulagern,
+- g. Feuer zu entfachen.
 
-Nr. 713b
+<sup>3</sup> Die Naturschutzzone darf nicht betreten werden, ausgenommen für die Mahd und andere Pflegemassnahmen sowie für die Aufsicht.
 
-3
+###### § 5 Pufferzone
 
-g. Feuer zu entfachen.
-3
+<sup>1</sup> In der Pufferzone sind Veränderungen des Wasser- oder des Stoffhaushalts verboten, die sich auf die Naturschutzzone nachteilig auswirken.
 
-Die Naturschutzzone darf nicht betreten werden, ausgenommen für die Mahd und andere Pflegemassnahmen sowie für die Aufsicht.
+<sup>2</sup> Insbesondere ist es verboten,
 
-§5
+- a. Bauten und Anlagen zu errichten,
+- b. Dünger oder Pflanzenschutzmittel auszubringen,
+- c. Ackerbau zu betreiben,
+- d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Landwirtschaft und Wald,
+- e. Gartenbau zu betreiben,
+- f. Laub, Asche, Garten- und sonstige Abfälle abzulagern,
+- g. Feuer zu entfachen.
 
-Pufferzone
-In der Pufferzone sind Veränderungen des Wasser- oder des Stoffhaushalts verboten,
-die sich auf die Naturschutzzone nachteilig auswirken.
+###### § 6 Pflege und Bewirtschaftung
 
-1
+<sup>1</sup> Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Naturschutz- und der Pufferzone. Die Dienststelle Landwirtschaft und Wald kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
-2
+<sup>2</sup> Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis am 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
 
-Insbesondere ist es verboten,
-a. Bauten und Anlagen zu errichten,
-b. Dünger oder Pflanzenschutzmittel auszubringen,
-c. Ackerbau zu betreiben,
-d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Landwirtschaft und Wald,
-e. Gartenbau zu betreiben,
-f. Laub, Asche, Garten- und sonstige Abfälle abzulagern,
-g. Feuer zu entfachen.
+<sup>3</sup> Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Landwirtschaft und Wald zulässig.
 
-§6
+<sup>4</sup> Wird die Pflege der Naturschutz- oder der Pufferzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
-Pflege und Bewirtschaftung
-Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen
-der Naturschutz- und der Pufferzone. Die Dienststelle Landwirtschaft und Wald kann
-mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
-1
+###### § 7 Pflanzen- und Tierschutz
 
-2
+<sup>1</sup> In der Naturschutz- und in der Pufferzone dürfen unter Vorbehalt der Mahd von Streueflächen und extensiv genutzten Wiesen sowie von sporadischen Pflegemassnahmen Pflanzen weder geschnitten, gepflückt, ausgegraben, ausgerissen noch auf andere Weise zum Absterben gebracht werden.
 
-Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am
-15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das
-Schnittgut ist bis am 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Landwirtschaft und Wald, gelten die darin festgelegten
-Schnittintervalle und -zeitpunkte.
-3
+<sup>2</sup> In diesen Zonen ist es verboten, Tiere zu töten, zu verletzen, zu fangen oder zu stören sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen. Vorbehalten bleibt § 8.
 
-Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Landwirtschaft
-und Wald zulässig.
-4
+###### § 8 Jagd und Fischerei
 
-Wird die Pflege der Naturschutz- oder der Pufferzone vernachlässigt, kann der Kanton
-Ersatzmassnahmen treffen.
+<sup>1</sup> In der Naturschutz- und in der Pufferzone gelten für die Jagd folgende Regelungen, die auch in die Jagdpachtverträge aufzunehmen sind:
 
-§7
+- a. Die Einzeljagd ist vom 1. September bis Ende Februar erlaubt.
+- b. Die Entenjagd ist an insgesamt zwei Tagen in den Monaten September bis Dezember erlaubt.
+- c. Die offene Jagd ist an einem Tag im Monat Oktober erlaubt.
 
-Pflanzen- und Tierschutz
-In der Naturschutz- und in der Pufferzone dürfen unter Vorbehalt der Mahd von Streueflächen und extensiv genutzten Wiesen sowie von sporadischen Pflegemassnahmen
-Pflanzen weder geschnitten, gepflückt, ausgegraben, ausgerissen noch auf andere Weise
-zum Absterben gebracht werden.
-1
+<sup>2</sup> Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich.
 
-4
+<sup>3</sup> Der Zugang zu den fischbaren Gewässern wird in den Pachtverträgen örtlich und zeitlich festgelegt. Fischeinsätze sind mit Rücksicht auf die Amphibien nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. \*
 
-Nr. 713b
+###### § 9 Landschaftsschutzzone
 
-2
+<sup>1</sup> In der Landschaftsschutzzone ist der Gesamtcharakter der Weiherlandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume, Obstgärten, Bach- und Feldgehölze sind in ihrer natürlichen Eigenart zu erhalten und soweit wie möglich zu fördern.
 
-In diesen Zonen ist es verboten, Tiere zu töten, zu verletzen, zu fangen oder zu stören
-sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören
-oder wegzunehmen. Vorbehalten bleibt § 8.
+<sup>2</sup> Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979[^3] bleiben gewährleistet.
 
-§8
+<sup>3</sup> Zulässig sind Bauten und Anlagen, die nach Artikel 16a Absatz 1 oder 2 RPG zonenkonform sind. Bauten und Anlagen haben sich gut in die bauliche und landschaftliche Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion, Gestaltung, Form oder Farbe die Weiherlandschaft wesentlich beeinträchtigen oder wenn sie erhebliche ökologische Störungen verursachen.
 
-Jagd und Fischerei
-In der Naturschutz- und in der Pufferzone gelten für die Jagd folgende Regelungen, die
-auch in die Jagdpachtverträge aufzunehmen sind:
-a. Die Einzeljagd ist vom 1. September bis Ende Februar erlaubt.
-b. Die Entenjagd ist an insgesamt zwei Tagen in den Monaten September bis Dezember erlaubt.
-c. Die offene Jagd ist an einem Tag im Monat Oktober erlaubt.
-1
+# 3 Vorschriften für alle Zonen
 
-2
+###### § 10 Kleingehölze
 
-Der Abschuss kranker oder verletzter Tiere ist jederzeit möglich.
+<sup>1</sup> In der Naturschutz- und in der Pufferzone sind Pflegemassnahmen für Kleingehölze in Absprache mit der Dienststelle Landwirtschaft und Wald durchzuführen.
 
-3
+<sup>2</sup> Im Übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989[^4].
 
-Der Zugang zu den fischbaren Gewässern wird in den Pachtverträgen örtlich und zeitlich festgelegt. Fischeinsätze sind mit Rücksicht auf die Amphibien nur mit einer Bewilligung der Dienststelle Landwirtschaft und Wald erlaubt. 4
+###### § 11 Ausnahmen
 
-§9
+<sup>1</sup> Ausnahmen von den Zonenvorschriften können bewilligt werden
 
-Landschaftsschutzzone
-In der Landschaftsschutzzone ist der Gesamtcharakter der Weiherlandschaft zu wahren. Die ortstypischen Landschaftselemente wie Wiesen, Gräben, Hecken, Einzelbäume,
-Obstgärten, Bach- und Feldgehölze sind in ihrer natürlichen Eigenart zu erhalten und
-soweit wie möglich zu fördern.
-1
+- a. im Interesse der Schutzziele oder
+- b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
-2
+<sup>2</sup> Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999[^5], strengere Vorschriften des Bundes über Amphibienlaichgebiete von nationaler Bedeutung[^6], die Artikel 24 ff. RPG sowie die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989[^7].
 
-Die übrigen Funktionen der Landwirtschaftszone nach Artikel 16 des Bundesgesetzes
-über die Raumplanung (RPG) vom 22. Juni 19795 bleiben gewährleistet.
-3
+###### § 12 Zuständigkeit
 
-Zulässig sind Bauten und Anlagen, die nach Artikel 16a Absatz 1 oder 2 RPG zonenkonform sind. Bauten und Anlagen haben sich gut in die bauliche und landschaftliche
-Umgebung einzugliedern. Sie sind verboten, wenn sie durch ihre Grösse, Proportion,
-Gestaltung, Form oder Farbe die Weiherlandschaft wesentlich beeinträchtigen oder
-wenn sie erhebliche ökologische Störungen verursachen.
+<sup>1</sup> Zuständig ist
 
-III. Vorschriften für alle Zonen
-§ 10
+- a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raum und Wirtschaft[^8] gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001[^9],
+- b. \* für Baubewilligungen die Gemeinde,
+- c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 
-Kleingehölze
-In der Naturschutz- und in der Pufferzone sind Pflegemassnahmen für Kleingehölze in
-Absprache mit der Dienststelle Landwirtschaft und Wald durchzuführen.
-1
+# 4 Widerhandlungen
 
-4
-5
+###### § 13 Strafbestimmungen
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^10] mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. \*
 
-Nr. 713b
+<sup>2</sup> Wer gegen die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 und 10 Absatz 1 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
 
-5
+# 5 Schlussbestimmungen
 
-2
+###### § 14 Aufhebung eines Erlasses
 
-Im Übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 19896.
+<sup>1</sup> Die Verordnung zum Schutze der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee vom 20. Dezember 1976[^11] wird aufgehoben.
 
-§ 11
+###### § 15 Inkrafttreten
 
-Ausnahmen
-Ausnahmen von den Zonenvorschriften können bewilligt werden
-a. im Interesse der Schutzziele oder
-b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
-werden.
-1
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2003 in Kraft. Sie ist zu veröffentlichen.
 
-2
+G 2003 225
 
-Vorbehalten bleiben Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 7,
-strengere Vorschriften des Bundes über Amphibienlaichgebiete von nationaler Bedeutung8, die Artikel 24 ff. RPG sowie die Bestimmungen des Planungs- und Baugesetzes
-vom 7. März 19899.
+# Änderungstabelle - nach Paragraf
 
-§ 12
-Zuständigkeit
-Zuständig ist
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 10 gemäss § 58 der Planungs- und Bauverordnung vom 27. November 200111,
-b. für Baubewilligungen die Gemeinde, 12
-c. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.06.2003 | 01.07.2003 | Erstfassung | G 2003 225 |
+| § 1 Abs. 1, a. | 13.12.2005 | 01.01.2006 | geändert | G 2005 501 |
+| § 2 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 8 Abs. 3 | 23.03.2004 | 01.04.2004 | geändert | G 2004 176 |
+| § 12 Abs. 1, b. | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 13 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
 
-IV. Widerhandlungen
-§ 13
+# Änderungstabelle - nach Beschlussdatum
 
-Strafbestimmungen
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.06.2003 | 01.07.2003 | Erlass | Erstfassung | G 2003 225 |
+| 23.03.2004 | 01.04.2004 | § 8 Abs. 3 | geändert | G 2004 176 |
+| 13.12.2005 | 01.01.2006 | § 1 Abs. 1, a. | geändert | G 2005 501 |
+| 12.12.2006 | 01.01.2007 | § 13 Abs. 1 | geändert | G 2006 451 |
+| 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 12 Abs. 1, b. | geändert | G 2007 445 |
 
-1
-
-Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 199013 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
-
-6
-
-SRL Nr. 717
-SR 101
-8
-vgl. die eidgenössische Amphibienlaichgebieteverordnung vom 15. Juni 2001 (SR 451.34)
-9
-SRL Nr. 735
-10
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
-11
-SRL Nr. 736
-12
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-13
-SRL Nr. 709a
-7
-
-6
-
-Nr. 713b
-
-bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist
-die Strafe Busse bis 40 000 Franken. 14
-2
-
-Wer gegen die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 und 10 Absatz 1 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz 15 mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
-
-V. Schlussbestimmungen
-§ 14
-
-Aufhebung eines Erlasses
-Die Verordnung zum Schutze der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee vom 20. Dezember 197616 wird aufgehoben.
-
-§ 15
-
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 2003 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 10. Juni 2003
-Im Namen des Regierungsrates
-Schultheiss: Margrit Fischer-Willimann
-Staatsschreiber: Viktor Baumeler
-
-14
-15
-16
-
-Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
-SRL Nr. 709a
-G 1976 259 (SRL Nr. 713b)
+[^1]: SRL Nr. 709a
+[^2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 2, 5, 6, 10 und 12 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+[^3]: SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 717
+[^5]: SR 101
+[^6]: Vgl. die eidgenössische Amphibienlaichgebieteverordnung vom 15. Juni 2001 (SR 451.34)
+[^7]: SRL Nr. 735
+[^8]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^9]: SRL Nr. 736
+[^10]: SRL Nr. 709a
+[^11]: G 1976 259 (SRL Nr. 713b)
