@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "141.2"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/8505/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2338"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Geschäftsordnung
 des Kantonsrates
-vom 24. März 2003 (Stand 1. Juni 2011)
+vom 24. März 2003 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 78 Abs. 1 der Verfassung vom 30. April 1995 des Kantons
@@ -50,13 +50,14 @@ a) Ratschreiberin oder Ratschreiber
 
 Die Ratschreiberin oder der Ratschreiber leitet den Parlamentsdienst. Sie
 oder er unterstützt das Büro, sorgt für die Koordination zwischen dem Regierungsrat und dem Kantonsrat einerseits sowie zwischen dem Regierungsrat
-und dem Büro des Kantonsrates andererseits und bereitet die Sitzungen administrativ vor.
+und dem Büro des Kantonsrates andererseits und bereitet die Sitzungen
+administrativ vor.
 
 1)
 
 KV (bGS 111.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-987
+Lf. Nr. / Abl. 987
 
 1
 
@@ -243,24 +244,24 @@ Kommissionen oder Dienststellen zu besprechen.
 
 Sie erstattet dem Kantonsrat einmal jährlich schriftlich Bericht und stellt Antrag.
 Art. 9 *
-1
 
 c) Finanzkommission
 
+1
+
 Die Finanzkommission besteht unter Vorbehalt von Abs. 4 aus mindestens
 fünf Mitgliedern des Kantonsrates, die nicht zugleich der Staatswirtschaftlichen Kommission angehören dürfen.
+2
 
+Sie prüft durch eigene Kontrollen und unter Beizug der Finanzkontrolle und
+von Sachverständigen den gesamten Finanzhaushalt des Staates und der
+staatlichen Anstalten. Sie berät den Aufgaben- und Finanzplan, den Voranschlag sowie die Jahresrechnungen und stellt dem Kantonsrat Antrag. *
 4
 
 Ausserrhodische Gesetzessammlung
 
 141.2
 
-2
-
-Sie prüft durch eigene Kontrollen und unter Beizug der Stabsstelle Controlling und der Finanzkontrolle sowie allenfalls privater Treuhand- und Revisionsgesellschaften und Sachverständiger den gesamten Finanzhaushalt des
-Staates und der staatlichen Anstalten. Sie berät den Voranschlag, den Finanz- und Investitionsplan sowie die Rechnungen und stellt dem Kantonsrat
-Antrag.
 3
 
 Sie prüft alle weiteren Geschäfte des Kantonsrates von finanzieller Tragweite und befasst sich ferner mit grundsätzlichen Fragen der kantonalen Finanzpolitik. Sie erstattet dem Kantonsrat schriftlich oder mündlich Bericht
@@ -274,15 +275,20 @@ und Antragstellung zugewiesen. Sie kann hierfür durch Beschluss des
 Kantonsrates erweitert werden.
 5
 
-Voranschlagsentwurf, Jahresrechnung, Finanz- und Investitionsplan sowie
-andere Finanz- und Besoldungsvorlagen sind der Finanzkommission so
-frühzeitig vorzulegen, dass allfällige Änderungsanträge dem Regierungsrat
-noch vor der Weiterleitung der Vorlage an den Kantonsrat bekannt gegeben
-werden können.
+Aufgaben- und Finanzplan, Voranschlag, Jahresrechnung sowie weitere Finanz- und Besoldungsvorlagen sind der Finanzkommission so frühzeitig vorzulegen, dass allfällige Änderungsanträge dem Regierungsrat noch vor der
+Weiterleitung an den Kantonsrat bekannt gegeben werden können. *
 6
 
 Die Finanzkommission bereitet die Wahl der Finanzkontrolle vor.
 
+7
+
+Die Präsidentin oder der Präsident der Finanzkommission ist zuständig für
+die Aufgaben nach Art. 8 Abs. 2 des Personalgesetzes. *
+8
+
+Die Finanzkommission ist zuständig für die Antragstellung in den übrigen
+Belangen der Finanzkontrolle nach Art. 38 Abs. 3 des Finanzhaushaltsgesetzes. *
 Art. 10
 
 d) Verhältnis zwischen der Staatswirtschaftlichen Kommission
@@ -589,8 +595,7 @@ Präsidentin / Präsident
 Mitglieder
 c)
 Finanzkommission:
-1.
-Präsidentin / Präsident
+1. * Präsidentin / Präsident
 2.
 Ständige Mitglieder
 d) * Justizkommission: Präsidentin / Präsident
@@ -599,7 +604,7 @@ Fr. 8 000.–
 Fr. 1 000.–
 Fr. 4 000.–
 Fr. 3 000.–
-Fr. 2 000.–
+Fr. 4 000.–
 Fr. 1 000.–
 Fr. 1 000.–
 
@@ -687,7 +692,7 @@ Ausserrhodische Gesetzessammlung
 2. Abschnitt: Konstituierung
 Art. 26
 
-(2. )
+(2.)
 
 Konstituierende Sitzung
 
@@ -1598,218 +1603,224 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.05.2005
+23.05.2005
+23.05.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+18.02.2008
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+14.09.2009
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
 
 Inkrafttreten
 01.06.2005
+01.06.2005
+01.06.2006
+01.06.2007
+25.09.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+25.09.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.06.2008
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 Art. 4 Abs. 2
+Art. 13
+Art. 6
+Art. 4 Abs. 2
+Art. 9
+Art. 25a
+Art. 25b
+Art. 25c
+Art. 25d
+Art. 25e
+Art. 25f
+Art. 25g
+Art. 28
+Art. 77 Abs. 3
+Art. 79
+Art. 80
+Art. 80a
+Art. 11 Abs. 2bis
+Art. 27 Abs. 1
+Art. 28 Abs. 1, d)
+Art. 28 Abs. 1, e)
+Art. 28 Abs. 1, ebis)
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 3, a)
+Art. 11 Abs. 3, b)
+Art. 11 Abs. 3, c)
+Art. 11 Abs. 3, d)
+Art. 11 Abs. 3, e)
+Art. 11 Abs. 3, f)
+Art. 11 Abs. 4
+Art. 25a Abs. 1, d)
+Art. 28 Abs. 1, g)
+Art. 9 Abs. 2
+Art. 9 Abs. 5
+Art. 9 Abs. 7
+Art. 9 Abs. 8
+Art. 25a Abs. 1, c),
+1.
 
 Änderung
 geändert
-
-23.05.2005
-
-01.06.2005
-
-Art. 13
-
 totalrevidiert
-
-23.05.2006
-
-01.06.2006
-
-Art. 6
-
 totalrevidiert
-
-25.09.2006
-
-01.06.2007
-
-Art. 4 Abs. 2
-
 geändert
-
-25.09.2006
-
-25.09.2006
-
-Art. 9
-
 totalrevidiert
-
-25.09.2006
-
-01.01.2007
-
-Art. 25a
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25b
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25c
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25d
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25e
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25f
-
 eingefügt
-
-25.09.2006
-
-01.01.2007
-
-Art. 25g
-
 eingefügt
-
-25.09.2006
-
-25.09.2006
-
-Art. 28
-
 totalrevidiert
-
-30.10.2006
-
-01.01.2007
-
-Art. 77 Abs. 3
-
 geändert
-
-30.10.2006
-
-01.01.2007
-
-Art. 79
-
 totalrevidiert
-
-30.10.2006
-
-01.01.2007
-
-Art. 80
-
 Titel geändert
-
-30.10.2006
-
-01.01.2007
-
-Art. 80a
-
 eingefügt
-
-18.02.2008
-
-01.06.2008
-
-Art. 11 Abs. 2bis eingefügt
-
-14.09.2009
-
-01.10.2009
-
-Art. 27 Abs. 1
-
+eingefügt
 geändert
-
-14.09.2009
-
-01.10.2009
-
 aufgehoben
-
-14.09.2009
-
-01.10.2009
-
-Art. 28 Abs. 1,
-d)
-Art. 28 Abs. 1,
-e)
-
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 Lf. Nr. / Abl.
-908 / Abl.
-2005, S. 461
-908 / Abl.
-2005, S. 461
-908 / Abl.
-2005, S. 461
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
-1089 / Abl.
-2008, S. 602
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
+908 / 2005, S. 461
+908 / 2005, S. 461
+908 / 2005, S. 461
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+963 / 2006, S. 942
+963 / 2006, S. 942
+963 / 2006, S. 942
+963 / 2006, S. 942
+1089 / 2008, S. 602
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1225 / 2012, S. 722
 
 27
 
@@ -1817,554 +1828,230 @@ Lf. Nr. / Abl.
 
 Ausserrhodische Gesetzessammlung
 
-Beschluss
-14.09.2009
-
-Inkrafttreten
-01.10.2009
-
-Änderung
-eingefügt
-
-01.10.2009
-
-Element
-Art. 28 Abs. 1,
-ebis)
-Art. 54 Abs. 1
-
-14.09.2009
-14.09.2009
-
-01.10.2009
-
-Art. 54 Abs. 2
-
-geändert
-
-14.09.2009
-
-01.10.2009
-
-Art. 54 Abs. 3
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-Art. 11 Abs. 1
-
-geändert
-
-21.03.2011
-
-01.06.2011
-
-Art. 11 Abs. 2
-
-geändert
-
-21.03.2011
-
-01.06.2011
-
-Art. 11 Abs. 3
-
-geändert
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-Art. 11 Abs. 3,
-a)
-Art. 11 Abs. 3,
-b)
-Art. 11 Abs. 3,
-c)
-Art. 11 Abs. 3,
-d)
-Art. 11 Abs. 3,
-e)
-Art. 11 Abs. 3,
-f)
-Art. 11 Abs. 4
-
-21.03.2011
-
-01.06.2011
-
-21.03.2011
-
-01.06.2011
-
-28
-
-geändert
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-Art. 25a Abs. 1, geändert
-d)
-Art. 28 Abs. 1, geändert
-g)
-
-Lf. Nr. / Abl.
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-
-Ausserrhodische Gesetzessammlung
-
-141.2
-
 Änderungstabelle - Nach Artikel
 Element
 Art. 4 Abs. 2
-
-Beschluss
-23.05.2005
-
-Inkrafttreten
-01.06.2005
-
-Änderung
-geändert
-
 Art. 4 Abs. 2
-
-25.09.2006
-
-01.06.2007
-
-geändert
-
 Art. 6
-
-23.05.2006
-
-01.06.2006
-
-totalrevidiert
-
 Art. 9
-
-25.09.2006
-
-25.09.2006
-
-totalrevidiert
-
+Art. 9 Abs. 2
+Art. 9 Abs. 5
+Art. 9 Abs. 7
+Art. 9 Abs. 8
 Art. 11 Abs. 1
-
-21.03.2011
-
-01.06.2011
-
-geändert
-
-21.03.2011
-
-01.06.2011
-
-geändert
-
-18.02.2008
-
-01.06.2008
-
-eingefügt
-
+Art. 11 Abs. 2
+Art. 11 Abs. 2bis
 Art. 11 Abs. 3
-
-21.03.2011
-
-01.06.2011
-
-geändert
-
-Art. 11 Abs. 3,
-a)
-Art. 11 Abs. 3,
-b)
-Art. 11 Abs. 3,
-c)
-Art. 11 Abs. 3,
-d)
-Art. 11 Abs. 3,
-e)
-Art. 11 Abs. 3,
-f)
+Art. 11 Abs. 3, a)
+Art. 11 Abs. 3, b)
+Art. 11 Abs. 3, c)
+Art. 11 Abs. 3, d)
+Art. 11 Abs. 3, e)
+Art. 11 Abs. 3, f)
 Art. 11 Abs. 4
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-aufgehoben
-
 Art. 13
-
-23.05.2005
-
-01.06.2005
-
-totalrevidiert
-
 Art. 25a
-
-25.09.2006
-
-01.01.2007
-
-eingefügt
-
-Art. 25a Abs. 1, 21.03.2011
-d)
+Art. 25a Abs. 1, c),
+1.
+Art. 25a Abs. 1, d)
 Art. 25b
-25.09.2006
-
-01.06.2011
-
-geändert
-
-01.01.2007
-
-eingefügt
-
 Art. 25c
-
-25.09.2006
-
-01.01.2007
-
-eingefügt
-
 Art. 25d
-
-25.09.2006
-
-01.01.2007
-
-eingefügt
-
-Art. 11 Abs. 2
-Art. 11 Abs. 2
-
-bis
-
-Lf. Nr. / Abl.
-908 / Abl.
-2005, S. 461
-955 / Abl.
-2006, 829
-908 / Abl.
-2005, S. 461
-955 / Abl.
-2006, 829
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1089 / Abl.
-2008, S. 602
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-1188/Abl.
-2011, S. 373
-908 / Abl.
-2005, S. 461
-955 / Abl.
-2006, 829
-1188/Abl.
-2011, S. 373
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-
-29
-
-141.2
-
-Ausserrhodische Gesetzessammlung
-
-Element
 Art. 25e
-
-Beschluss
-25.09.2006
-
-Inkrafttreten
-01.01.2007
-
-Änderung
-eingefügt
-
 Art. 25f
-
-25.09.2006
-
-01.01.2007
-
-eingefügt
-
 Art. 25g
-
-25.09.2006
-
-01.01.2007
-
-eingefügt
-
 Art. 27 Abs. 1
-
-14.09.2009
-
-01.10.2009
-
-geändert
-
 Art. 28
-
-25.09.2006
-
-25.09.2006
-
-totalrevidiert
-
-Art. 28 Abs. 1,
-d)
-Art. 28 Abs. 1,
-e)
-Art. 28 Abs. 1,
-ebis)
-Art. 28 Abs. 1,
-g)
+Art. 28 Abs. 1, d)
+Art. 28 Abs. 1, e)
+Art. 28 Abs. 1, ebis)
+Art. 28 Abs. 1, g)
 Art. 54 Abs. 1
-
-14.09.2009
-
-01.10.2009
-
-aufgehoben
-
-14.09.2009
-
-01.10.2009
-
-geändert
-
-14.09.2009
-
-01.10.2009
-
-eingefügt
-
-21.03.2011
-
-01.06.2011
-
-geändert
-
-14.09.2009
-
-01.10.2009
-
-geändert
-
 Art. 54 Abs. 2
-
-14.09.2009
-
-01.10.2009
-
-geändert
-
 Art. 54 Abs. 3
-
-14.09.2009
-
-01.10.2009
-
-eingefügt
-
 Art. 77 Abs. 3
-
-30.10.2006
-
-01.01.2007
-
-geändert
-
 Art. 79
-
-30.10.2006
-
-01.01.2007
-
-totalrevidiert
-
 Art. 80
-
-30.10.2006
-
-01.01.2007
-
-Titel geändert
-
 Art. 80a
 
-30.10.2006
+28
 
+Beschluss
+23.05.2005
+25.09.2006
+23.05.2006
+25.09.2006
+04.06.2012
+04.06.2012
+04.06.2012
+04.06.2012
+21.03.2011
+21.03.2011
+18.02.2008
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+21.03.2011
+23.05.2005
+25.09.2006
+04.06.2012
+
+Inkrafttreten
+01.06.2005
+01.06.2007
+01.06.2006
+25.09.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.06.2011
+01.06.2011
+01.06.2008
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2005
 01.01.2007
+01.01.2014
 
+Änderung
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
 eingefügt
-
-30
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+totalrevidiert
+eingefügt
+geändert
 
 Lf. Nr. / Abl.
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-955 / Abl.
-2006, 829
-1120 / Abl.
-2009, S. 1200
-955 / Abl.
-2006, 829
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1188/Abl.
-2011, S. 373
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-1120 / Abl.
-2009, S. 1200
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
-963 / Abl.
-2006, S. 942
+908 / 2005, S. 461
+955 / 2006, 829
+908 / 2005, S. 461
+955 / 2006, 829
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1225 / 2012, S. 722
+1188/2011, S. 373
+1188/2011, S. 373
+1089 / 2008, S. 602
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+1188/2011, S. 373
+908 / 2005, S. 461
+955 / 2006, 829
+1225 / 2012, S. 722
+
+21.03.2011
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+25.09.2006
+14.09.2009
+25.09.2006
+14.09.2009
+14.09.2009
+14.09.2009
+21.03.2011
+14.09.2009
+14.09.2009
+14.09.2009
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+
+01.06.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.10.2009
+25.09.2006
+01.10.2009
+01.10.2009
+01.10.2009
+01.06.2011
+01.10.2009
+01.10.2009
+01.10.2009
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+Titel geändert
+eingefügt
+
+1188/2011, S. 373
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+955 / 2006, 829
+1120 / 2009, S. 1200
+955 / 2006, 829
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1188/2011, S. 373
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+1120 / 2009, S. 1200
+963 / 2006, S. 942
+963 / 2006, S. 942
+963 / 2006, S. 942
+963 / 2006, S. 942
