@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.300"
 title: "Gesetz über die Motorfahrzeugabgaben"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/86116/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17517"
 format: "pdf"
 ---
@@ -32,10 +32,10 @@ und Männer.
 
 Geltungsbereich
 
-1
 Dieses Gesetz bezieht sich auf alle Motorfahrzeuge, die der Bundesgesetzgebung über den Strassenverkehr unterstehen.
 2
 Der Kanton erhebt für alle diese Motorfahrzeuge, die ihren Standort auf Kantonsgebiet haben und zum Verkehr zugelassen sind, Steuern und Gebühren.
+1
 
 §3
 
@@ -62,10 +62,9 @@ Grundsätze der Besteuerung
 
 Die Ausgestaltung der Steuer erfolgt nach den Grundsätzen der Allgemeinheit
 und der Gleichmässigkeit der Besteuerung.
-
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -113,6 +112,7 @@ III. Steuerbemessung
 
 Grundsatz
 
+1
 Die Steuern für leichte und schwere Personenwagen, leichte Motorwagen und
 Kleinbusse werden nach der Leistung in Kilowatt (kW) und dem Gesamtgewicht
 gemäss Fahrzeugausweis bemessen.
@@ -121,7 +121,6 @@ Für Leicht-, Klein- und dreirädrige Motorfahrzeuge, Motorräder und Kleinmotor
 3
 Für die übrigen Fahrzeugarten ist das Gesamtgewicht gemäss Fahrzeugausweis
 für die Besteuerung massgebend.
-1
 
 2
 
@@ -130,13 +129,14 @@ für die Besteuerung massgebend.
 
 Besteuerung nach Leistung über Gesamtgewicht
 
-1
 Die jährlichen Steuern für Motorfahrzeuge, die nach Leistung (kW) über Gesamtgewicht (kg) besteuert werden, werden nach folgender Formel berechnet:
 
-a) Steuerbetrag 
+1
+
+a) Steuerbetrag =
 
 Leistung 0.9
- Steuerindex
+⋅ Steuerindex
 Gesamtgewi cht 0.05
 
 b) Der Steuerindex beträgt 9.50 Punkte und ist durch den Kantonsrat nach
@@ -192,7 +192,7 @@ Die Mindeststeuer für Motorfahrzeuge mit reduziertem Ansatz beträgt Fr. 30.--.
 Sattelanhänger sind den Normalanhängern gleichgestellt.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -238,23 +238,23 @@ Fr.
 
 Steueranpassung
 
+1
 Der Kantonsrat ist ermächtigt, die Steuern dieses Gesetzes dem Landesindex
 der Konsumentenpreise anzupassen, sofern sich dieser Index um mindestens
 fünf Prozent verändert.
 2
 Die Steueransätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von 104.2 Punkten vom 31. Dezember 2010 (Basisindex Dezember
 2005 = 100 Punkte).
-1
 
 IV. Gebühren
 § 16
 
 Gebührenerhebung
 
-1
 Für die gemäss Strassenverkehrsgesetzgebung erforderlichen Prüfungen, Ausweise, Bewilligungen und Kontrollarbeiten erhebt der Kanton Gebühren.
 2
 Der Regierungsrat legt die Höhe dieser Gebühren fest.
+1
 
 V. Verwendung des Ertrages
 § 17
@@ -288,21 +288,22 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben
-vom 28. Oktober 19583;
-b) Verordnung über die Motorfahrzeugabgaben vom 30. November 19724.
-§ 21
+vom 28. Oktober 1958 3;
+b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972 4.
+§ 21 5
 
-Inkrafttreten, Veröffentlichung
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens5 und wird mit
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 6 und wird mit
 dem Vollzug beauftragt.
 1
-2
 
-GS 23-13.
+GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Angenommen in der Volksabstimmung vom 27. November 2011 mit 25 700 Ja gegen 17 009
 Nein (Abl 2011 2503).
 3
@@ -310,10 +311,12 @@ GS 14-165; SRSZ 172.100.
 4
 GS 18-227; SRSZ 782.310.
 5
-1. Januar 2012 (Abl 2011 2738)
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+6
+1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 1
-2
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
