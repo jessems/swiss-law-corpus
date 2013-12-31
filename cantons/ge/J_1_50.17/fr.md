@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail du commerce de détail"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/180129/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/180131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 22 janvier 2013 (a)
 (Entrée en vigueur : 1 er février 2013)
 
-Etat au 1 er février 2013
+Etat au 1 er janvier 2014
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999;
@@ -39,7 +39,7 @@ c) les apprentis;
 d) le personnel de vente temporaire (toute personne engagée par un contrat de durée déterminée qui n'excède pas quatre mois dans l'année, soit 120 jours, quel que soit le taux
 d'activité, la date d'entrée en vigueur du premier contrat faisant foi).
 2 Le présent contrat-type ne s’applique pas aux pharmaciens diplômés ni aux préparateurs en pharmacie.
-3 Le présent contrat-type ne s’applique pas non plus aux travailleurs soumis à une convention collective de travail étendue.
+3 Le présent contrat-type ne s’applique pas non plus aux travailleurs soumis à une convention collective de travail étendue au secteur d'activité. (1)
 4 Sont également exclus du champ d’application :
 a) la vente par correspondance;
 b) la réparation d’articles personnels et domestiques;
@@ -53,81 +53,65 @@ i) les services « minute » y compris d’impression sur des articles en textil
 j) l’entretien et la réparation d’appareils ménagers non électriques.
 
 Chapitre II Obligations de l’employeur
-Art. 2 Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux annuels bruts pour une durée de travail hebdomadaire de 42 heures sont les suivants :
-a) Personnel fixe
+Art. 2 (1) Salaires (art. 322 et 360a CO)
+1 Le personnel de vente et les apprentis perçoivent un salaire minimum brut qui peut être versé en 12 ou 13 mensualités; pour une durée de travail hebdomadaire de 42 heures, les
+salaires minimaux sont les suivants :
+a) Personnel de vente
 
-F/an
-
-–
+F/12 mois F/13 mois
 
 Employé-e sans CFC
 
-44 880 F
+3 820 F
 
-–
+3 526 F
 
 Employé-e sans CFC et 5 ans de pratique professionnelle
 
-46 080 F
+3 920 F
 
-–
+3 618 F
 
 Employé-e avec diplôme d’assistant-e du commerce de détail
 
-45 360 F
+3 860 F
 
-–
+3 563 F
 
 Employé-e avec diplôme d’assistant-e du commerce de détail et 5 ans de pratique professionnelle
 
-46 560 F
+3 960 F
 
-–
+3 655 F
 
 Employé-e avec CFC
 
-46 800 F
+3 980 F
 
-–
+3 674 F
 
 Employé-e avec CFC et 5 ans de pratique professionnelle
 
-48 000 F
+4 080 F
+
+3 766 F
 
 b) Apprentis
-–
-
 Employé-e en 1 re année d’apprentissage
 
-9 000 F
-
-–
+766 F
 
 Employé-e en 2 e année d’apprentissage
 
-11 400 F
-
-–
+970 F
 
 Employé-e en 3 e année d’apprentissage
 
-13 800 F
+1 175 F
 
 2 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
-3 Les salaires minimaux horaires bruts du personnel temporaire sont les suivants :
-c) Personnel temporaire
-– Employé-e sans CFC
-
-20,55 F/h
-
-En dessous de 18 ans le salaire peut être de 10% inférieur
-– Employé-e avec CFC
-
-21,40 F/h
-
-4 Les salaires minimaux prévus aux alinéas 1 et 3 ont un caractère impératif au sens de l'article 360a CO.
-5 Le caractère impératif des salaires est valable pour une durée d’une année, soit jusqu’au 31 janvier 2014.
+3 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
+4 Le caractère impératif des salaires est prorogé jusqu’au 31 décembre 2014.
 
 Chapitre III Autorités
 Art. 3 Surveillance
@@ -138,16 +122,16 @@ Le Tribunal des prud'hommes est compétent pour statuer sur les différends indi
 
 Chapitre IV Disposition finale
 Art. 5 Entrée en vigueur
-
 Le présent contrat-type de travail entre en vigueur le 1 er février 2013.
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
-Annexe
+Annexe(1)
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante :
+
 http://www.ge.ch/legislation/rsg/f/rsg_j1_50p17.html
-Pour le personnel fixe, le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum par les 182 heures
-travaillées par mois correspondant à un horaire hebdomadaire de 42 heures (ex. employé fixe sans CFC : 44 880 F/an divisé par 12 mois = 3 740 F/mois = 20,55 F/heure).
+Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum brut par les 182 heures travaillées par mois
+correspondant à un horaire hebdomadaire de 42 heures (ex. employé sans CFC : 3 820 F/mois divisé par 182 heures = 21 F/heure).
 Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
 (suivre le lien « Contrats-types de travail »).
 
@@ -159,11 +143,18 @@ J 1 50.17
 
 CTT du commerce de détail
 
-a. contrat-type édicté par la Chambre des relations collectives de travail a.
-Modification : néant
-
 Date d'adoption
-22.01.2013
 
 Entrée en vigueur
+
+22.01.2013
+
 01.02.2013
+
+26.11.2013
+
+01.01.2014
+
+a. contrat-type édicté par la Chambre des relations collectives de travail
+Modifications :
+1. n.t. : 1/3, 2, annexe
