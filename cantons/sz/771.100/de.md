@@ -3,19 +3,18 @@ jurisdiction: "SZ"
 number: "771.100"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "1994-06-30"
-source: "https://www.lexfind.ch/tolv/82582/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16747"
 format: "pdf"
 ---
 
 771.100
 Gesetz über die Fischerei
-(Vom 10. Mai 1965)
 
 1
 
-2 3
+(Vom 10. Mai 1965) 2 3
 
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in eine Vorlage des Regierungsrates, auf den Antrag einer Spezialkommission,
@@ -29,10 +28,7 @@ Wassertieren, ist ein Hoheitsrecht des Kantons.
 2
 Vorbehalten bleiben die nachgewiesenen besondern Fischereirechte von Gemeinden, Korporationen oder Privaten. Der Regierungsrat kann solche Rechte
 loskaufen.
-§2
-
-4
-
+§24
 1
 
 In Bächen, die durch Privateigentum fliessen, ist den Eigentümern innerhalb
@@ -50,7 +46,8 @@ natürlichem Köder, jedoch ohne Köderfisch, ist frei.
 1
 
 Im übrigen wird die Bewilligung zur Ausübung der Fischerei erteilt:
-a) durch Abgabe von Patenten zur Benützung von bestimmten Geräten in natürlichen Seen, fliessenden Gewässern und in bestimmten Staubecken;
+a) durch Abgabe von Patenten zur Benützung von bestimmten Geräten in
+natürlichen Seen, fliessenden Gewässern und in bestimmten Staubecken;
 b) durch Verpachtung des Wägitalersees, des Sihlsees und des Staubeckens
 Rempen in Vorderthal;
 c) durch Versteigerung der schwyzerischen Landgarne und Schwebnetze.
@@ -62,7 +59,7 @@ Das Nähere ordnet der Kantonsrat.
 Zur Ausübung der Patentfischerei ist das Betreten privater Grundstücke entlang der Wasserlinie erlaubt.
 2
 Für allfällige Schädigungen haftet der Urheber.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
@@ -75,7 +72,8 @@ fest.
 2
 Mindestens ein Drittel dieser Einnahmen muss für die Erhaltung und Vermehrung des Fischbestandes verwendet werden.
 3
-Sämtliche Einnahmen aus Entschädigungen für die Beeinträchtigung der Fischerei durch die Erstellung, den Ausbau und den Betrieb von Wasserwerken,
+Sämtliche Einnahmen aus Entschädigungen für die Beeinträchtigung der
+Fischerei durch die Erstellung, den Ausbau und den Betrieb von Wasserwerken,
 durch die Trockenlegung von Wasserläufen, Kiesausbeutungen, Verunreinigungen und dergleichen sowie Schadenersatzleistungen und Einnahmen aus dem
 Erlös von widerrechtlich gefangenen Tieren, soweit sie nicht dem geschädigten
 Fischereiberechtigten zufallen, sind zur Hebung des Fischbestandes und der
@@ -90,10 +88,7 @@ Er unterstützt die gemeinnützigen Bestrebungen von Fischereivereinen und
 Privaten zur Förderung der Fischerei in den öffentlichen Gewässern.
 3
 Der hiefür notwendige Kredit ist jährlich in den Voranschlag der Staatsrechnung aufzunehmen.
-§8
-
-5
-
+§85
 1
 
 Bei Wasserbauten, Meliorationen, Verleihung von Wasserrechtskonzessionen
@@ -101,35 +96,52 @@ und dergleichen müssen die fischereiwirtschaftlichen Interessen gewahrt werden.
 2
 Die Besitzer von Kraftwerken haben für den aus dem Bau und Betrieb ihrer
 Werkanlagen der Fischerei entstehenden Ausfall und Schaden Ersatz zu leisten.
-§9
+§96
+Der Kantonsrat erlässt die weiteren Vorschriften über die Fischerei.
+§ 10 7
 1
 
-Vorbehalten bleiben die vom Kantonsrat aufgrund von § 40 Iit. e der Kantonsverfassung zu erlassenden fischereipolizeilichen Vorschriften.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Der Kantonsrat wird ermächtigt, die zum Vollzug des Bundesgesetzes über die
-Fischerei und dieses Gesetzes erforderlichen Vorschriften zu erlassen.
-§ 10
-Dieses Gesetz wird der Volksabstimmung unterbreitet. Der Regierungsrat wird
-mit dem Vollzug beauftragt.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.8
 
 1
 
-GS 15-204 mit Änderungen vom 14. September 1978 (GS 17-98) und vom 30. Juni 1994
-(GS 18-474).
+GS 15-204 mit Änderungen vom 14. September 1978 (GS 17-98), vom 30. Juni 1994 (GS 18474), vom 25. September 2013 (Anpassung an neue Kantonsverfassung, GS 23-80ar) und vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
+
+771.100
+2
+
 Angenommen in der Volksabstimmung vom 31. Oktober 1965 mit 3477 Ja gegen 2968 Nein
 (Abl 1965 1015).
 3
 Vom Bundesrat am 7 Januar 1966 genehmigt.
-2
-
-771.100
 4
-5
 
 Abs. 1 in der Fassung vom 14. September 1978.
+
+5
+
 Abs. 2 am 30. Juni 1994 aufgehoben; Abs. 3 wird neu Abs. 2.
 
-SRSZ 31.1.2000
+6
+
+Fassung vom 25. September 2013.
+
+7
+
+Fassung vom 17. Dezember 2013.
+
+8
+
+Änderungen vom 25. September 2013 am 1. Januar 2013 (Abl 2013 2851) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 3
