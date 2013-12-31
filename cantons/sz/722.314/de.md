@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.314"
 title: "Verordnung betreffend Nutzung und Schutz der Ibergeregg"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/85908/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17473"
 format: "pdf-layout"
 ---
@@ -213,15 +213,15 @@ Mit Busse wird bestraft, wer widerrechtlich
 - c) das Schutzgebiet befährt oder betritt (§10);
 - d) die in §§ 4 und 7 erlassenen Schutzvorschriften verletzt.
 
-###### § 22 Rechtsmittel
+###### § 22[^13] Rechtsmittel
 
-Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 angefochten werden.[^13]
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974 angefochten werden.[^14]
 
-###### § 23[^14] Inkrafttreten
+###### § 23[^15] Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.[^15]
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.[^16]
 
-[^1]: GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77).
+[^1]: GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 400.100.
 [^3]: SRSZ 721.110.
 [^4]: SR 451.
@@ -233,6 +233,7 @@ Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach M
 [^10]: Abs. 1 aufgehoben am 26. August 2013, Abs 2 und 3 werden zu Abs. 1 und 2.
 [^11]: Fassung vom 26. August 2013.
 [^12]: Fassung vom 26. August 2013.
-[^13]: SRSZ 234.110.
-[^14]: Abs. 2 und 3 aufgehoben am 26. August 2013.
-[^15]: Abl 2008 2638. Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923) in Kraft getreten.
+[^13]: Fassung vom 17. Dezember 2013.
+[^14]: SRSZ 234.110.
+[^15]: Abs. 2 und 3 aufgehoben am 26. August 2013.
+[^16]: Abl 2008 2638; Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
