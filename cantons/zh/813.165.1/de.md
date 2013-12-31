@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/132359/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/132361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 1
 
@@ -191,17 +191,18 @@ b. Übernachtung eines Begleitkindes
 (Säugling) mit Betreuung durch Mutter
 c. Übernachtung eines Begleitkindes
 mit Betreuung/Pflege
-d.5 Familienzimmer garni:
+d.8 Übernachtung einer dementen Begleitperson mit Betreuung
+e.5 Familienzimmer garni:
 – Erwachsene
-e.5 Familienzimmer Halbpension:
+f.5 Familienzimmer Halbpension:
 – Erwachsene
-f.5 Familienzimmer Vollpension:
+g.5 Familienzimmer Vollpension:
 – Erwachsene
-g. Frühstück für Begleitperson
-h. Mittagessen für Begleitperson
-i. Abendessen für Begleitperson
+h. Frühstück für Begleitperson
+i. Mittagessen für Begleitperson
+j. Abendessen für Begleitperson
 
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 813.165.1
 Fr. 60 bis Fr. 120
@@ -222,6 +223,7 @@ Fr. 25 pro Nacht
 Fr. 20 pro Nacht
 Fr. 85 pro Nacht oder
 Fr. 270 pro Tag
+Fr. 288 pro Tag
 Fr. 150 pro Person und Tag
 Fr. 170 pro Person und Tag
 Fr. 185 pro Person und Tag
@@ -338,7 +340,7 @@ Basispreis (Baserate)
 * DRG ist die Abkürzung für «Diagnosis Related Groups» bzw. «diagnosebezogene (Fall)-Gruppen». Bei einer DRG-Vergütung wird jeder Patient des
 Spitals einer diagnosebezogenen Fallgruppe zugeteilt. In einer bestimmten Fallgruppe finden sich dann Patienten mit ähnlichen klinischen Eigenschaften und
 ähnlichem Behandlungsaufwand (Kosten). Jede DRG-Fallgruppe hat ein Kostengewicht, welche mit dem oben erwähnten Basispreis multipliziert den Rechnungsbetrag ergibt. Basis ist die jeweils gültige SwissDRG-Version.
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 5
 
@@ -514,7 +516,7 @@ Rückverlegung vom Drittspital.
 * Unter indizierter Nachsorge wird eine stationäre Behandlung ausserhalb des
 Kantonsspital Winterthur verstanden, welche jedoch aufgrund organisatorischer Gründe (z. B. Rehabilitation, Pflegeheim) nicht unmittelbar angetreten werden kann.
 ** Unter nicht indizierter Nachsorge wird ein Aufenthalt im Kantonsspital Winterthur aus persönlichen Gründen oder fehlendes Pflichtangebot der zuständigen Gemeinde verstanden.
-1. 4. 13 - 80
+1. 4. 14 - 84
 
 7
 
@@ -540,6 +542,8 @@ seit 1. Januar 2012.
 Kraft seit 1. Januar 2012.
 7 Fassung gemäss B vom 1. Dezember 2012 (OS 68, 94; ABl 2013-01-11). In Kraft
 seit 1. Januar 2013.
+8 Eingefügt durch B vom 1. Dezember 2013 (OS 69, 92; ABl 2014-01-17). In
+Kraft seit 1. Januar 2014.
 2
 
 8
