@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Reglement über die Jägerprüfung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/84544/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Reglement über die Jägerprüfung
 (Vom 10. Dezember 1991)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 46 der Kantonalen Jagd- und Wildschutzverordnung (JV) vom
-20. Dezember 1989, 2
+gestützt auf § 46 des Jagd- und Wildschutzgesetzes (JWG) vom 20. Dezember
+1989, 2
 
 beschliesst:
 
@@ -35,14 +35,13 @@ Amtes wegen Einsitz hat, organisiert. Der Ausbildungsstoff richtet sich nach den
 Anforderungen gemäss den Anhängen zu diesem Reglement.
 3
 Die Durchführung der Jägerprüfung obliegt der Jägerprüfungskommission (§ 5
-JV).
+JWG).
 1
 
 §24
 
 Jägerprüfungsausweis
 
-1
 Der Nachweis über die bestandene Jägerprüfung wird durch den Jägerprüfungsausweis erbracht.
 2
 Die Jägerprüfungsausweise aller Kantone, des Fürstentums Liechtenstein sowie
@@ -56,6 +55,7 @@ der Ausstellung nicht mindestens drei Jahre in einem anderen Kanton oder
 im betreffenden Land Wohnsitz hatte,
 b) Jägerprüfungsausweise, solange im Wohnsitzkanton oder Wohnsitzland ein
 Patent verweigert wird oder die Jagdberechtigung entzogen ist.
+1
 
 §35
 
@@ -63,10 +63,11 @@ Anmeldung
 
 Der Jagdlehrgang ist im Amtsblatt des Kantons Schwyz zu veröffentlichen.
 Die Teilnahme am Jagdlehrgang erfordert den Nachweis über eine ausreichende Jägerhaftpflichtversicherung.
+
 1
 2
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 1
 
@@ -76,11 +77,11 @@ II. Jagdlehrgang
 
 Führen von Jagdwaffen
 
-1
 Während der Dauer des Jagdlehrganges sind die Auszubildenden nicht berechtigt, auf Wild zu schiessen.
 2
 Das Führen von Jagdwaffen ist den Auszubildenden nur zu Trainings- und
 Prüfungszwecken auf offiziellen Jagdschiessständen gestattet.
+1
 
 §57
 
@@ -106,14 +107,14 @@ III. Jägerprüfung
 
 Umfang
 
+1
 Die Jägerprüfung setzt sich zusammen aus:
 a) der Eintrittsprüfung;
 b) der Schiessprüfung;
 c) der Theorieprüfung.
 2
 Wer eine dieser Prüfungen nicht besteht, gilt als durchgefallen und wird vom
-Jagdlehrgang und weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JV).
-1
+Jagdlehrgang und weiteren Prüfungen ausgeschlossen (§ 47 Abs. 3 JWG).
 
 §79
 
@@ -124,7 +125,8 @@ Grundvoraussetzungen für den Jagdlehrgang auszuweisen.
 2
 Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet.
 3
-Das Erfüllen der Eintrittsprüfung ist Voraussetzung für die Teilnahme am Jagdlehrgang.
+Das Erfüllen der Eintrittsprüfung ist Voraussetzung für die Teilnahme am
+Jagdlehrgang.
 1
 
 2
@@ -138,7 +140,8 @@ Die Schiessprüfung setzt sich zusammen aus zwei Modulen:
 a) Waffenhandhabung und Sicherheit,
 b) praktische Schiessprüfung mit Büchse und Flinte.
 2
-Die praktische Schiessprüfung mit Büchse und Flinte kann gleichentags einmal wiederholt werden.
+Die praktische Schiessprüfung mit Büchse und Flinte kann gleichentags einmal
+wiederholt werden.
 3
 Das Prüfungsprogramm sowie die Anforderungen sind in den Anhängen II und
 III festgehalten.
@@ -165,7 +168,6 @@ Jedes Fach wird jeweils schriftlich und mündlich geprüft.
 
 b) Bewertung
 
-1
 Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit
 den Noten 1 bis 6. 1 ist die schlechteste, 6 die beste Note. Halbe Noten sind
 erlaubt.
@@ -175,6 +177,7 @@ mündlichen Teilnote.
 3
 Die Gesamtnote der Theorieprüfung entspricht dem Notendurchschnitt aller
 Fächer.
+1
 
 § 11 13
 
@@ -195,7 +198,7 @@ Fach eine Note unter 4.0, so kann er in diesem Fach die Prüfung anlässlich
 
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
@@ -236,7 +239,6 @@ IV. Gebühren
 
 Jagdlehrgangs- und Prüfungsgebühren
 
-1
 Die Gebühren betragen für:
 a) die Eintritts- und Schiessprüfung zusammen
 Fr. 300.-b) den Jagdlehrgang
@@ -248,14 +250,14 @@ Die Gebühren müssen jeweils vor Kurs- oder Prüfungsantritt beglichen sein.
 Besteht eine Kandidatin oder ein Kandidat eine Prüfung nicht oder tritt sie
 oder er vom Jagdlehrgang zurück, so besteht kein Anrecht auf Rückerstattung
 der einbezahlten Gebühren.
+1
 
 V. Rechtsmittel
 § 16 18
 
 Beschwerde
 
-Gegen die Verfügungen der Jägerprüfungskommission kann gemäss den Bestimmungen über die Verwaltungsrechtspflege Beschwerde beim Regierungsrat
-eingereicht werden.
+Gegen die Verfügungen der Jägerprüfungskommission kann gemäss den Bestimmungen über die Verwaltungsrechtspflege Beschwerde beim Regierungsrat eingereicht werden.
 4
 
 761.111
@@ -264,7 +266,7 @@ VI. Schlussbestimmung
 
 Inkraftsetzung; Veröffentlichung
 
-Dieses Reglement tritt auf den 1. Januar 1992 in Kraft.19 Auf diesen Zeitpunkt
+Dieses Reglement tritt auf den 1. Januar 1992 in Kraft. 19 Auf diesen Zeitpunkt
 hin wird das Reglement über den Jagdlehrgang und die Eignungsprüfung für
 Jäger vom 18. Februar 1974 20 aufgehoben.
 2
@@ -275,8 +277,8 @@ Gesetzsammlung aufgenommen.
 Anhang I: Anforderungen an die Theorieprüfung 21
 
 a) Jagdrecht
-Geprüft wird die ganze Jagdgesetzgebung des Bundes und des Kantons
-(JSG; JSV; JG; JWV; jährliche Jagdvorschriften), insbesondere:
+Geprüft wird die ganze Jagdgesetzgebung des Bundes und des Kantons (JSG;
+JSV; JG; JWV; jährliche Jagdvorschriften), insbesondere:
 Zweck der Jagdgesetzgebung; Jagdsystem; Jagdberechtigung; Rechte und
 Pflichten des Jägers; jagdbare und geschützte Tiere; verbotene Jagdmethoden und -waffen; Jagdausübung; Schutz des Grundeigentums; Jagdpolizei;
 Haftpflicht; Jagdzeiten.
@@ -296,7 +298,7 @@ Munitionskenntnis
 Kugelpatronen; Geschossarten und Wirkung; Kaliber; Patronenkennzeichnung. Schrotpatronen: Aufbau; Wirkung; Kaliber; Reichweite.
 Waffenumgang
 Sicherheitsbestimmungen im Stand und auf der Jagd.
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 5
 
@@ -304,8 +306,7 @@ SRSZ 1.2.2010
 
 d) Ökologie und Hege 23
 Erkennen der ökologischen Zusammenhänge zwischen dem Wild und seinem
-Lebensraum; Hege des Lebensraumes des Wildes; Wildäsungspflanzen;
-Wildfütterung und Wildschadenverhütung.
+Lebensraum; Hege des Lebensraumes des Wildes; Wildäsungspflanzen; Wildfütterung und Wildschadenverhütung.
 
 e) Jagdhunde; Jagdausübung 24
 Jagdhunde
@@ -382,15 +383,16 @@ Als Treffer gilt das Kippen von 2 Segmenten.
 
 Ein infolge gesicherter Büchse oder Flinte oder anderer Umstände nicht abgegebener Schuss gilt als Null. Das anwesende Mitglied der Jägerprüfungskommission entscheidet bei Unklarheiten. Es entscheidet ebenfalls über die Zulässigkeit
 der Waffenhaltung.
-
 1
+
 GS 18-156 mit Änderungen vom 23. Dezember 1997 (GS 19-273), vom 8. August 2000 (GS
-19-633) und vom 15. Dezember 2009 (GS 22-86).
+19-633), vom 15. Dezember 2009 (GS 22-86) und vom 17. Dezember 2013 (RRB Anpassung an
+neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 761.110.
 3
+
 Abs. 2 und 3 in der Fassung vom 15. Dezember 2009.
-4
 Fassung vom 15. Dezember 2009 (Abs. 3 neu).
 5
 Abs. 1 und 2 in der Fassung vom 15. Dezember 2009; Abs. 3 aufgehoben.
@@ -404,41 +406,57 @@ Abs. 1 Bst. c und Abs. 2 in der Fassung vom 15. Dezember 2009.
 Fassung vom 15. Dezember 2009 (Abs. 3 neu).
 10
 Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+4
+
 11
-Fassung vom 15. Dezember 2009.
 12
-Fassung vom 15. Dezember 2009 (Abs. 3 neu).
 13
-Fassung vom 15. Dezember 2009.
 14
+
+Fassung vom 15. Dezember 2009.
+Fassung vom 15. Dezember 2009 (Abs. 3 neu).
+Fassung vom 15. Dezember 2009.
 Aufgehoben am 15. Dezember 2009.
+
 15
+
 Fassung vom 15. Dezember 2009.
+
 16
+
 Neu eingefügt am 15. Dezember 2009.
+Fassung vom 15. Dezember 2009.
+
 17
-Fassung vom 15. Dezember 2009.
 18
+
 Fassung vom 15. Dezember 2009.
-19
-In Kraft getreten am 1. Januar 1992; Änderungen vom 23. Dezember 1997 am 1. Januar
-1998 (Abl 1998 8), vom 8. August 2000 am 18. August 2000 (Abl 2000 1309) und vom 15.
-Dezember 2009 am 1. Januar 2010 (Abl 2009 2949)..
+In Kraft getreten am 1. Januar 1992; Änderungen vom 23. Dezember 1997 am 1. Januar 1998
+(Abl 1998 8), vom 8. August 2000 am 18. August 2000 (Abl 2000 1309), vom 15. Dezember
+2009 am 1. Januar 2010 (Abl 2009 2949) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974).
 20
 GS 16-379.
+19
+
 21
-Titel in der Fassung vom 15. Dezember 2009.
 22
-Fassung vom 15. Dezember 2009.
 23
-Fassung vom 15. Dezember 2009.
 24
+
+Titel in der Fassung vom 15. Dezember 2009.
 Fassung vom 15. Dezember 2009.
+Fassung vom 15. Dezember 2009.
+Fassung vom 15. Dezember 2009.
+
 25
+
 Fassung vom 15. Dezember 2009.
+
 26
+
 Neu eingefügt am 15. Dezember 2009.
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 7
