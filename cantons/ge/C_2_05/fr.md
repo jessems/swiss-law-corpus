@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/176391/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/176392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -439,7 +439,7 @@ contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée p
 Art. 61 Ressources de la fondation (5)
 1 Les ressources de la fondation (5) sont constituées par :
 a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
-b) une subvention inscrite chaque année au budget de l’Etat.
+b) des subventions annuelles de fonctionnement allouées par l'Etat. (13)
 2 Les ressources de la fondation (5) sont fixées chaque année en fonction des besoins réels définis par la direction de la fondation (5). Le montant des ressources ainsi arrêté ne doit
 pas dépasser 5‰ de la masse salariale générale.
 3 La subvention est fixée par le Conseil d’Etat selon le taux suivant :
@@ -664,10 +664,12 @@ L sur la formation professionnelle
 26.09.2010
 01.01.2011
 27.05.2011
+04.10.2013
 
 01.01.2011
 01.01.2011
 27.09.2011
+01.01.2014
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -685,3 +687,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 10. n.t. : 66/1
 11. n.t. : rectification selon 7C/1, B 2 05 (71)
 12. n.t. : 86
+13. n.t. : 61/1b
