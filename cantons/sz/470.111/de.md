@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.111"
 title: "Verordnung zum Enteignungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83879/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16986"
 format: "pdf-layout"
 ---
@@ -27,9 +27,9 @@ Sämtliche Personenbezeichnungen beziehen sich auf Frauen und Männer.
 
 ###### § 2 Verfahrensgrundsätze
 
-<sup>1</sup> Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege.[^3]
+<sup>1</sup> Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.[^3]
 
-<sup>2</sup> Insbesondere kommen die §§ 17 bis 33 der Verordnung über die Verwaltungsrechtspflege zur Anwendung.
+<sup>2</sup> Insbesondere kommen die §§ 17 bis 33 des Verwaltungsrechtspflegegesetzes zur Anwendung.
 
 ###### § 3 Vorbereitende Handlungen
 
@@ -120,7 +120,7 @@ Der Beschluss zur Zusammenlegung des Bau- und Projektbewilligungsverfahrens mit 
 
 ###### § 16 Wahlvoraussetzungen
 
-<sup>1</sup> Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizverordnung.[^5]
+<sup>1</sup> Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizgesetz.[^5]
 
 <sup>2</sup> Die Mitglieder der Kommission sollen über Kenntnisse und Erfahrungen verfügen, welche für die Aufgabenerfüllung der Schätzungskommission von Bedeutung sind.
 
@@ -136,9 +136,9 @@ Die neu zu besetzenden Schätzungskommissionssitze sind öffentlich auszuschreib
 
 <sup>2</sup> Frei gewordene Sitze werden für den Rest der Amtsdauer wieder besetzt.
 
-###### § 19 Entschädigung der Kommission und juristischen Sekretärs
+###### § 19[^6] Entschädigung der Kommission und juristischen Sekretärs
 
-<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder.[^6]
+<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder.[^7]
 
 <sup>2</sup> Die Anstellung und Entschädigung des juristischen Sekretärs richtet sich nach dem kantonalen Personal- und Besoldungsrecht.
 
@@ -146,7 +146,7 @@ Die neu zu besetzenden Schätzungskommissionssitze sind öffentlich auszuschreib
 
 ###### § 20 Verfahrenskosten
 
-Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege[^7] festgelegt.
+Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege[^8] festgelegt.
 
 ###### § 21 Kassen- und Rechnungsführung
 
@@ -164,19 +164,21 @@ Das Baudepartement ordnet zusammen mit der Finanzverwaltung des Finanzdepartemen
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974[^8] wird aufgehoben.
+Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974[^9] wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2011 in Kraft.
+<sup>2</sup> Sie tritt am 1. April 2011 in Kraft.[^10]
 
-[^1]: GS 22-127.
+[^1]: GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 470.100.
 [^3]: SRSZ 234.110.
 [^4]: SRSZ 470.100.
 [^5]: SRSZ 231.110.
-[^6]: SRSZ 140.520.
-[^7]: SRSZ 173.111.
-[^8]: GS 16-628.
+[^6]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^7]: SRSZ 140.520.
+[^8]: SRSZ 173.111.
+[^9]: GS 16-628.
+[^10]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
