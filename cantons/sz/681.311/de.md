@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.311"
 title: "Weisungen über Turnen und Sport in der Volks- und Mittelschule"
 lang: "de"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/85140/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17267"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf das Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und Sport und die Verordnung dazu vom 26. Juni 1972, auf jene des Eidgenössischen Militärdepartementes über Turnen und Sport in der Schule, vom 21. Dezember 1972, die Verordnung über die Volksschulen, vom 25. Januar 1973[^2] sowie die Verordnung über die Mittelschulen, vom 9. Mai 1973,[^3]
+in Ausführung des Bundesgesetzes über die Förderung von Sport und Bewegung (SpoFöG) vom 17. Juni 2011 sowie gestützt auf das Volksschulgesetz vom 19 Oktober 2005[^2] und das Mittelschulgesetz vom 20. Mai 2009,[^3]
 
 beschliesst:
 
@@ -121,15 +121,15 @@ Die Lehrpersonen haben nach den vom Erziehungsrat erlassenen Lehrplänen und Leh
 
 ###### § 20[^16] 1. Bau
 
-<sup>1</sup> Für Bau und Ausstattung von Turn- und Sportanlagen gilt die Verordnung über die Schulbauten.
+<sup>1</sup> Für Bau und Ausstattung von Turn- und Sportanlagen gilt das Gesetz über Beiträge an Schulanlagen sowie das Richtraumprogramm für Schulanlagen der Volksschule.
 
 <sup>2</sup> Bei der Projektierung ist die Abteilung Sport beizuziehen.
 
-###### § 21 2. Turnmaterial
+###### § 21[^17] 2. Turnmaterial
 
-Für den Turn- und Sportunterricht haben die Schulträger das erforderliche Turnmaterial nach den eidgenössischen Normalien und den Weisungen des Erziehungsrates bereitzustellen.
+Für den Turn- und Sportunterricht haben die Schulträger das erforderliche Turnmaterial nach dem Richtraumprogramm für Schulanlagen bzw. den Planungsgrundlagen des Bundesamtes für Sport bereitzustellen.
 
-###### § 22[^17] 3. Ausserschulische Benützung
+###### § 22[^18] 3. Ausserschulische Benützung
 
 <sup>1</sup> Turn- und Sportanlagen, an deren Erstellung der Kanton Beiträge geleistet hat, sind ausserhalb des Schulunterrichts unter Beachtung des vom Schulträger erlassenen Benützungsreglements dem Jugend- und Erwachsenensport und für Kurse der Lehrerweiterbildung zur Verfügung zu stellen.
 
@@ -139,9 +139,9 @@ Für den Turn- und Sportunterricht haben die Schulträger das erforderliche Turn
 
 Die Schulträger sorgen für einen sachgerechten Unterhalt von Turnanlagen und -geräten.
 
-# VI. Organisation[^18]
+# VI. Organisation[^19]
 
-###### § 24[^19] 1. Abteilung Sport
+###### § 24[^20] 1. Abteilung Sport
 
 Der Abteilung Sport werden folgende Aufgaben übertragen:
 
@@ -150,26 +150,26 @@ Der Abteilung Sport werden folgende Aufgaben übertragen:
 - c) die Begutachtung von Turn- und Sportanlagen;
 - d) die Führung der Geschäftsstelle der Sport-Toto-Kommission.
 
-###### § 25[^20]
+###### § 25[^21]
 
-###### § 26[^21]
+###### § 26[^22]
 
 # VII. Schlussbestimmungen
 
 ###### § 27 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Weisungen treten mit der Veröffentlichung in Kraft.[^22] Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Diese Weisungen treten mit der Veröffentlichung in Kraft.[^23] Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 <sup>2</sup> Mit dem Inkrafttreten dieser Weisungen werden alle ihnen widersprechenden frühern Erlasse aufgehoben, insbesondere:
 
-- a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947;[^23]
-- b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949;[^24]
-- c) die Verordnung über Strafbestimmungen für unentschuldigtes Fernbleiben von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944;[^25]
-- d) die Verordnung über den obligatorischen Turnunterricht für die Mädchen, vom 28. September 1949;[^26]
-- e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung der Lehrkräfte im Schulturnen;[^27]
-- f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.[^28]
+- a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947;[^24]
+- b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949;[^25]
+- c) die Verordnung über Strafbestimmungen für unentschuldigtes Fernbleiben von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944;[^26]
+- d) die Verordnung über den obligatorischen Turnunterricht für die Mädchen, vom 28. September 1949;[^27]
+- e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung der Lehrkräfte im Schulturnen;[^28]
+- f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.[^29]
 
-[^1]: GS 16-685 mit Änderungen vom 2. Juli 2008 (GS 22-25) und vom 4. Juli 2012 (GS 23-49).
+[^1]: GS 16-685 mit Änderungen vom 2. Juli 2008 (GS 22-25), vom 4. Juli 2012 (GS 23-49) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 623.110.
 [^4]: Aufgehoben am 2. Juli 2008.
@@ -184,16 +184,17 @@ Der Abteilung Sport werden folgende Aufgaben übertragen:
 [^13]: Fassung vom 2. Juli 2008.
 [^14]: Fassung vom 2. Juli 2008; Abs. 2 aufgehoben.
 [^15]: Aufgehoben am 2. Juli 2008.
-[^16]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^17]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^18]: Fassung vom 2. Juli 2008.
+[^16]: Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 1 in der Fassung vom 12. Dezember 2013.
+[^17]: Fassung vom 12. Dezember 2013.
+[^18]: Abs. 1 in der Fassung vom 2. Juli 2008.
 [^19]: Fassung vom 2. Juli 2008.
-[^20]: Aufgehoben am 4. Juli 2012.
-[^21]: Aufgehoben am 2. Juli 2008.
-[^22]: 28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) und vom 4. Juli 2012 am 10. August 2012 (Abl 2012 1908) in Kraft getreten.
-[^23]: GS 12-679, 14-500.
-[^24]: GS 13-278.
-[^25]: GS 12-370.
-[^26]: GS 13-125.
-[^27]: GS 13-129.
-[^28]: GS 14-501.
+[^20]: Fassung vom 2. Juli 2008.
+[^21]: Aufgehoben am 4. Juli 2012.
+[^22]: Aufgehoben am 2. Juli 2008.
+[^23]: 28. November 1975; Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1508), vom 4. Juli 2012 am 10. August 2012 (Abl 2012 1908) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+[^24]: GS 12-679, 14-500.
+[^25]: GS 13-278.
+[^26]: GS 12-370.
+[^27]: GS 13-125.
+[^28]: GS 13-129.
+[^29]: GS 14-501.
