@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/119189/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/119191/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -31,20 +31,19 @@ a) un importo corrispondente al quintuplo della pigione o del valore locativo pi
 in casa propria, per i contribuenti che hanno un’economia domestica propria;
 b) un importo corrispondente al doppio del prezzo di pensione per il vitto e l’alloggio, per gli altri
 contribuenti.
-2In ogni caso il dispendio non può risultare inferiore all’importo minimo stabilito per ogni periodo fiscale
-dal Consiglio di Stato con decreto separato.
+2…3
 Spese deducibili degli immobili appartenenti
 alla sostanza privata (art. 31 LT)
 1Invece della somma effettiva delle spese e dei premi concernenti i beni immobili
 Art. 2
 appartenenti alla sostanza privata, il contribuente può far valere le seguenti deduzioni complessive:
-a) il 15% del reddito lordo dell’immobile (pigioni o valore locativo) se, alla fine del periodo fiscale,
+a) il 10% del reddito lordo dell’immobile (pigioni o valore locativo) se, alla fine del periodo fiscale,
 l’immobile risale al massimo a 10 anni prima;
-b) il 25% del reddito lordo dell’immobile (pigioni o valore locativo) se, alla fine del periodo fiscale,
-3
+b) il 20% del reddito lordo dell’immobile (pigioni o valore locativo) se, alla fine del periodo fiscale,
+4
 l’immobile ha più di 10 anni.
 2Per ogni periodo fiscale e per ognuno dei propri immobili, il contribuente può scegliere tra la
-4
+5
 deduzione dei costi effettivi e la deduzione complessiva.
 3Non è possibile avvalersi della deduzione complessiva per beni immobili utilizzati da terzi
 principalmente a fini commerciali.
@@ -53,35 +52,33 @@ di amministrazione e gli investimenti destinati al risparmio di energia e alla p
 che sono deducibili, tenendo conto delle ordinanze emesse in materia di imposta federale diretta.
 Art. 3-4
 
-5
+6
 
 …
 
 Capitolo II
 Imposizione delle persone giuridiche
 Esenzioni (art. 65 LT)
-
 1
 
 Frase modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 Lett. modificata dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
 3
-Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 4
-Cpv. modificato dal R 16.6.2009; in vigore dal 1.1.2010 - BU 2009, 259.
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedente modifica: BU 2002,
+467.
 5
+Cpv. modificato dal R 16.6.2009; in vigore dal 1.1.2010 - BU 2009, 259.
+6
 Art. abrogati dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
 2
-
-1
 
 1Per ottenere il riconoscimento di esenzione dall’imposta, le persone giuridiche di cui alle
 Art. 5
 lettere f) e g) dell’art. 65 LT devono presentare richiesta scritta all’Ufficio giuridico della Divisione delle
 contribuzioni.
-2Contro le decisioni dell’Ufficio giuridico è data facoltà di reclamo al medesimo Ufficio e di ricorso alla
-6
-Camera di diritto tributario entro i termini stabiliti dagli articoli 206 e 227 LT.
+2…7
 
 Capitolo III
 Imposizione alla fonte delle persone fisiche e giuridiche
@@ -104,7 +101,7 @@ conto della direttiva federale in materia di imposta federale diretta.
 Capitolo IV
 Imposizione degli utili immobiliari
 Rinuncia alla riscossione dell’imposta sugli
-7
+8
 utili immobiliari (art. 243a LT)
 Art. 8
 Si rinuncia alla riscossione dell’imposta sugli utili immobiliari quando la stessa risulta
@@ -130,13 +127,12 @@ Art. 11
 comunale può chiedere l’intervento della polizia per l’esecuzione del suo mandato.
 2Egli informa immediatamente dell’accaduto l’Ufficio delle imposte di successione e donazione per
 l’eventuale azione penale di cui agli art. 257 e seguenti LT.
-6
 7
 
-Cpv. introdotto dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedente modifica: BU 2002,
+467.
+8
 Nota marginale modificata dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
-
-2
 
 Contenuto dell’inventario (art. 176 LT)
 Art. 12
@@ -150,7 +146,7 @@ singole quote imponibili;
 d) la documentazione richiesta dall’ufficio delle imposte di successione e donazione.
 Rinuncia alla riscossione dell’imposta di
 successione e donazione (art. 243a LT)
-8
+9
 Art. 12a Si rinuncia alla riscossione dell’imposta di successione e donazione per ogni quota
 ereditaria, legato o donazione quando la stessa risulta inferiore a fr. 30.--.
 Capitolo VI
@@ -176,39 +172,34 @@ procedure penali amministrative (art. 266 cpv. 2 LT) sono di competenza dell’U
 speciali.
 Criteri di attribuzione dei contribuenti
 ai singoli uffici (art. 180 LT)
-9
+10
 a) Imposizione delle persone fisiche
 Art. 15
 I comprensori degli uffici circondariali di tassazione sono fissati come segue:
 a) l’Ufficio circondariale di Mendrisio comprende i Comuni del Distretto di Mendrisio e quelli del
 Circolo del Ceresio;
-b) l’Ufficio circondariale di Lugano Città comprende i comuni di Canobbio, Grancia, Lugano,
-10
-Massagno, Paradiso e Savosa;
-c) l’Ufficio circondariale di Lugano Campagna comprende i restanti comuni del Distretto di Lugano
 11
+b) l’Ufficio circondariale di Lugano Città comprende i comuni di Lugano, Massagno e Paradiso;
+c) l’Ufficio circondariale di Lugano Campagna comprende i restanti comuni del Distretto di Lugano
+12
 (ad eccezione di quelli del circolo del Ceresio) e il comune di Medeglia;
 d) l’Ufficio circondariale di Locarno comprende i comuni dei Distretti di Locarno e Vallemaggia ad
 eccezione di quelli del Circolo del Gambarogno;
-
-8
+e) l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
+Circolo del Gambarogno;
+9
 
 Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
 Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
-10
-Lett. modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 615; precedenti modifiche: BU 2004,
-454; BU 2009, 537.
 11
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedenti modifiche: BU 2004,
+454; BU 2009, 537; BU 2012, 615.
+12
 Lett. modificata dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
-9
+10
 
-3
-
-e)
 f)
 
-l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
-Circolo del Gambarogno;
 l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e Riviera.
 
 Criteri di attribuzione dei contribuenti ai singoli uffici
@@ -219,33 +210,34 @@ Per l’imposta sul reddito e sulla sostanza delle persone fisiche l’attribuzi
 ai singoli uffici circondariali di tassazione avviene secondo i seguenti criteri:
 a) 1. per le persone fisiche assoggettate a motivo della loro appartenenza personale (art. 2 LT) fa
 stato il comune di domicilio o di dimora fiscali alla fine del periodo fiscale o
-12
+13
 dell’assoggettamento.
 2. Per i coniugi tassati congiuntamente è determinante il Comune in cui è situata l’abitazione
 coniugale. In assenza di una abitazione coniugale è determinante il Comune nel quale i coniugi
 hanno le relazioni più strette;
 3. Per i partner registrati tassati congiuntamente è determinante il Comune in cui è situata
 l’abitazione comune. In assenza di un’abitazione comune è determinante il Comune nel quale i
-13
+14
 partner registrati hanno le relazioni più strette;
 b) per le persone sotto tutela fa stato il Comune di residenza o, se esse soggiornano in casa di cura
 al di fuori del Comune, il Comune sede dell’autorità tutoria;
 c) per le persone fisiche assoggettate in virtù della loro appartenenza economica (art. 3 e 4 LT) fa
 stato il luogo in cui si verificano le condizioni dell’assoggettamento alla fine del periodo fiscale o al
 momento in cui cessa l’imponibilità. Se queste condizioni si verificano contemporaneamente in più
-14
+15
 luoghi, fa stato il luogo in cui si trova la preponderanza dei beni imponibili;
 d) per le comunioni ereditarie e le società di persone fa stato il luogo a cui appartengono
 economicamente oppure dove vi è la sede o l’amministrazione.
 b) imposizione degli utili immobiliari
 1Per l’imposta sugli utili immobiliari l’attribuzione dei contribuenti avviene ai singoli uffici di
 Art. 17
-tassazione competenti per l’imposizione ordinaria dell’alienante.
+16
+tassazione competenti in base al domicilio del contribuente al momento del trasferimento imponibile.
 2Quando l’alienante non è assoggettato per appartenenza personale nel Cantone, l’imposizione sugli
 utili immobiliari è assegnata all’ufficio competente per la tassazione ordinaria dell’immobile oggetto di
-15
+17
 trasferimento o al quale il trasferimento imponibile si riferisce.
-3Per le comproprietà e le indivise, fa stato il luogo di situazione dell’immobile.16
+3Per le comproprietà e le indivise, fa stato il luogo di situazione dell’immobile.18
 Informazioni di altre autorità (art. 185 LT)
 Art. 18
 La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
@@ -253,36 +245,40 @@ informazioni che le autorità amministrative e giudiziarie devono comunicare in 
 senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
 Diffida per mancato inoltro della
 dichiarazione d’imposta (art. 198 LT)
+19
 Art. 19
 Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
 dichiarazione d’imposta o dei conteggi delle imposte trattenute alla fonte viene percepita una tassa di
-fr. 30.--.
+fr. 50.--.
 Autorità di riscossione (art. 239 LT)
 1L’autorità competente in materia di riscossione dell’imposta è l’Ufficio esazione e condoni.
 Art. 20
 2L’Ufficio esazione e condoni procede annualmente al conteggio e al versamento delle partecipazioni
 comunali all’imposta immobiliare delle aziende idroelettriche (art. 99 LT), all’imposta sugli utili
-17
+20
 immobiliari (art. 140 LT) e all’imposta di successione (art. 168 LT).
-12
+13
 
 Cifra modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 Cifra introdotta dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
-14
-Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 15
-Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 16
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+17
+Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+18
 Cpv. introdotto dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
-13
-
-4
+19
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+14
 
 Diffida per inosservanza dei termini di pagamento
 (art. 242 LT)
+21
 Art. 21
 Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte, di
-interessi, di multe o di spese viene percepita una tassa di fr. 30.--.
+interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
 Autorità competente in materia di condoni (art. 246 LT)
 1L’ufficio esazione e condoni è l’autorità competente per le decisioni di condono.
 Art. 22
@@ -290,11 +286,11 @@ Art. 22
 concernente l’esame delle domande di condono dell’imposta federale diretta.
 Autorità competente per le certificazioni sulla
 crescita in giudicato delle decisioni
-18
+22
 Art. 22a 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
 decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
 esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
-19
+23
 procedura esecutiva è un’imposta comunale.
 2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
 sono sempre di competenza di quest’ultimo ufficio.
@@ -311,7 +307,7 @@ dell’imposta alla fonte comunale. Esso può versare ai Comuni una o più rate 
 2Ai fini della determinazione dell’appartenenza fiscale comunale delle persone assoggettate alle
 trattenute dell’imposta alla fonte valgono per analogia i criteri degli articoli 122 capoverso 4 e 277
 capoverso 3 LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta è
-20
+24
 attribuita al Comune ove ha sede o domicilio il debitore della prestazione imponibile.
 Capitolo VIII
 Disposizioni finali
@@ -326,27 +322,29 @@ determinazione dell’ufficio giurisdizionale competente per la tassazione ed il
 dicembre 1988;
 d) il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
 assuntori d’aziende agricole del 21 dicembre 1976;
-e) il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
-assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
-17
+
+20
 
 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537;
 precedente modifica: BU 2002, 467.
-18
+21
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+22
 Art. introdotto dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
-19
+23
 Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
-20
+24
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 
-5
-
+e)
 f)
 g)
 h)
 i)
 l)
 
+il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
+assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
 il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
 dicembre 1986;
 il regolamento di applicazione della legge tributaria in materia di imposte di successione e
@@ -364,5 +362,3 @@ Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli at
 Cantone Ticino ed entra in vigore il 1° gennaio 1995.
 
 Pubblicato nel BU 1994, 559.
-
-6
