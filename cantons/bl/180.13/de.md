@@ -1,203 +1,176 @@
 ---
 jurisdiction: "BL"
 number: "180.13"
-title: "Verordnung über den Finanzhaushalt und das Rechnungswesen der Bürgergemeinden und der Burgergemeinden"
+title: "Verordnung über die Rechnungslegung der Bürgergemeinden und der Burgergemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/11286/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/248506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2948"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über den Finanzhaushalt und das Rechnungswesen der
-Bürgergemeinden und der Burgergemeinden (Bürgergemeindefinanzverordnung)
-
-SGS-Nr.
-
-180.13
-
-GS-Nr.
-
-33.0801
-
-Erlass-Datum
-
-12. Oktober 1999
-
-In Kraft seit
-
-1. Januar 2000
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
 1
 
 180.13
 
 Verordnung
-über den Finanzhaushalt und das Rechnungswesen der
-Bürgergemeinden und der Burgergemeinden
-(Bürgergemeindefinanzverordnung)
-Vom 12. Oktober 1999
+über die Rechnungslegung der Bürgergemeinden und der
+Burgergemeinden *
+(Bürgergemeinderechnungsverordnung)
+Vom 12. Oktober 1999 (Stand 1. Januar 2014)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie auf
+die §§ 100 Abs. 4 und 165 Abs. 2 Satz 1 des Gesetzes über die Organisation
+und Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 19702), *
+beschliesst:
+
+1 Allgemeine Bestimmungen
+§ 1
+Geltungsbereich
+1
+Diese Verordnung gilt für die Bürgergemeinden und die Burgergemeinden sowie für die waldrechtlichen Revierverbände als Zweckverbände. *
+2
+Die Burgerkorporationen unterstehen dieser Verordnung nicht.
+§ 2*
+Grundsätze der Rechnungslegung
+1
+Für die Rechnungslegung gelten folgende Grundsätze:
+a.
+Jährlichkeit: Budget und Jahresrechnung werden für 1 Kalenderjahr erstellt; waldrechtliche Zweckverbände können in den Statuten vorsehen,
+dass sich die Jährlichkeit nach dem Forstjahr richtet.
+b.
+Klarheit: Die Konten sind eindeutig und vollständig zu bezeichnen.
+c.
+Vollständigkeit: Alle Finanzvorfälle und Buchungstatbestände werden in
+der Buchhaltung aufgezeichnet.
+d.
+Wahrheit: Alle wirtschaftlichen Sachverhalte sind korrekt zu erfassen und
+zu verarbeiten.
+e.
+Bruttoverbuchung: Die Verrechnung von Einnahmen und Ausgaben ist
+unzulässig.
+
+1) SGS 100
+2) SGS 180
+
+* Änderungstabellen am Schluss des Erlasses
 
 GS 33.0801
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 1984 1 sowie auf die §§ 100 Absatz 4 und 165
-Absatz 1 des Gesetzes vom 28. Mai 1970 2 über die Organisation und Verwaltung
-der Gemeinden (Gemeindegesetz), beschliesst:
-
-A.
-
-Allgem eine Bestimmungen
-
-§1
-Geltungsbereich
-1
-Diese Verordnung regelt den Finanzhaushalt und das Rechnungswesen der
-Bürgergemeinden und der Burgergemeinden sowie der waldrechtlichen Revierverbände mit eigener Rechtspersönlichkeit.
-2
-Die Burgerkorporationen unterstehen dieser Verordnung nicht.
-§2
-Grundsätze des Rechnungswesens (§ 163 Absatz 2 GemG)
-Für die Rechnungsführung gelten folgende Grundsätze:
-a. Jährlichkeit: Voranschlag und Jahresrechnung werden für ein Kalenderjahr
-erstellt;
-b. Klarheit: die Konten sind eindeutig und vollständig zu bezeichnen;
-c. Vollständigkeit: alle Finanzvorfälle und Buchungstatbestände werden in der
-Buchhaltung aufgezeichnet;
-d. W ahrheit: alle wirtschaftlichen Sachverhalte sind korrekt zu erfassen und zu
-verarbeiten;
-e. Bruttoverbuchung: die Verrechnung von Einnahmen und Ausgaben ist
-unzulässig;
-f. Buchungszeitpunkt: Einnahmen und Ausgaben sind zum Zeitpunkt zu verbuchen, zu dem sie geschuldet sind;
-
-1
-2
-
-GS 29.276, SGS 100
-GS 24.293 / 32.266, SGS 180
-
-88 - 1.1.2012
-
 2
 
 180.13
 
-3
+f.
+
+Buchungszeitpunkt: Einnahmen und Ausgaben sind zum Zeitpunkt zu
+verbuchen, zu dem sie geschuldet sind.
+Rechnungsabgrenzung: Zahlungsvorgänge, denen eine Leistung über
+mehrere Rechnungsperioden zugrunde liegt oder die ein anderes Rechnungsjahr betreffen, sind zeitlich abzugrenzen.
 
 g.
 
-Rechnungsabgrenzung: Zahlungsvorgänge, denen eine Leistung über mehrere Rechnungsperioden zugrunde liegt oder die ein anderes Rechnungsjahr
-betreffen, sind zeitlich abzugrenzen.
-
+§ 3*
+Gliederung der Rechnungslegung
 1
-
-§3
-
-Gliederung des Rechnungswesens (§§ 163 Absatz 1 und 165
-Absatz 1 GemG)
-1
-Es werden die Verwaltungsrechnung und die Bestandesrechnung geführt. Die
-Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und
-gegebenenfalls der Investitionsrechnung.1
+Es werden die Erfolgsrechnung und die Bilanz geführt.
 2
-Der Kontenplan gemäss Anhang gilt für die Bestandesrechnung sowie für die
-Verwaltungsrechnung. Die Finanz- und Kirchendirektion (kurz: Direktion) erstellt
-eine W egleitung zum Rechnungsmodell.
+Es gilt der Kontenrahmen gemäss Anhang. Die Finanz- und Kirchendirektion
+(kurz: Direktion) erstellt eine Wegleitung zum Rechnungsmodell.
 3
-Die Körperschaften dürfen bei besonderen Verhältnissen den Kontenplan
+Die Körperschaften dürfen bei besonderen Verhältnissen den Kontenrahmen
 erweitern. Die Erweiterung bedarf der Bewilligung der Direktion.
+4
+Die Bürgergemeinden können anstelle des Kontenrahmens gemäss Anhang
+den Kontenrahmen, der für die Einwohnergemeinden gilt, anwenden. Eine einmal erfolgte Anwendung ist definitiv.
 
-B.
+2 Bilanz *
+§ 4*
+Bilanz
+1
+Die Bilanz weist die Aktiven und die Passiven aus.
+2
+Die Aktiven umfassen:
+a.
+das Finanzvermögen;
+b.
+das Verwaltungsvermögen;
+c.
+die Zweckfinanzierungen;
+d.
+den Bilanzfehlbetrag.
+3
+Die Passiven umfassen:
+a.
+das Fremdkapital;
+b.
+die Zweckfinanzierungen;
+c.
+das Eigenkapital.
+§ 5
+Aktiven
+1
+Das Finanzvermögen besteht aus den Vermögenswerten, die nicht der Erfüllung öffentlich-rechtlicher Aufgaben dienen. Die Anlage von Vermögenswerten
+ist nur in risikoarme Anlagen zulässig. *
+2
+Das Verwaltungsvermögen besteht aus den Vermögenswerten, die der Erfüllung öffentlich-rechtlicher Aufgaben dienen.
+3
+Die Zweckfinanzierungen bestehen aus den Vorschüssen für Spezialfinanzierungen. Diese weisen den Bilanzfehlbetrag der spezialfinanzierten Aufgaben
+aus. *
+* Änderungstabellen am Schluss des Erlasses
 
-§6
+GS 33.0801
+
+3
+
+180.13
+
+§ 6
 Passiven
+1
 Das Fremdkapital besteht aus den Schulden und Verpflichtungen.
 2
-Die Sonderfinanzierungen bestehen aus den Verpflichtungen für Spezialfinanzierungen, den Fonds und den Vorfinanzierungen.
+Die Zweckfinanzierungen bestehen aus den Verpflichtungen für Spezialfinanzierungen, den Fonds und den Vorfinanzierungen. *
 3
 Das Eigenkapital zeigt die Reserven an.
-
-§7
+§ 7
 Bewertungsgrundsätze
 1
 Die Aktiven werden zu ihrem Beschaffungs-, Herstellungs- oder Übertragungswert bilanziert. Dabei sind die Abschreibungen sowie allfällige Wertberichtigungen zu berücksichtigen.
 2
-Vermögenswerte, die für die Erfüllung öffentlich-rechtlicher Aufgaben nicht mehr
-benötigt werden, sind zum Buchwert vom Verwaltungsvermögen ins Finanzvermögen zu übertragen.
+Vermögenswerte, die für die Erfüllung öffentlich-rechtlicher Aufgaben nicht
+mehr benötigt werden, sind zum Buchwert vom Verwaltungsvermögen ins Finanzvermögen zu übertragen.
 3
 Vermögenswerte des Finanzvermögens, die für die Erfüllung öffentlich-rechtlicher Aufgaben benötigt werden, sind zum Buchwert vom Finanzvermögen ins
 Verwaltungsvermögen zu übertragen.
 
-Bestandesrechnung
-
-§4
-Bestandesrechnung
+3 Erfolgsrechnung *
+§ 8*
+Erfolgsrechung
 1
-Die Bestandesrechnung weist die Aktiven und die Passiven aus.
-2
-Die Aktiven umfassen:
-a. das Finanzvermögen,
-b. das Verwaltungsvermögen,
-c. die Sonderfinanzierungen,
-d. den Bilanzfehlbetrag.
-3
-
-Die Passiven umfassen:
-a. das Fremdkapital,
-b. die Sonderfinanzierungen,
-c. das Eigenkapital.
-§5
-Aktiven
-1
-Das Finanzvermögen besteht aus den Vermögenswerten, die nicht der Erfüllung
-öffentlich-rechtlicher Aufgaben dienen. Die Anlage von Vermögenswerten ist in
-demselben Rahmen zulässig, wie sie im Rahmen des Bundesrechts über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge zulässig ist.
-2
-Das Verwaltungsvermögen besteht aus den Vermögenswerten, die der Erfüllung öffentlich-rechtlicher Aufgaben dienen.
-3
-Die Sonderfinanzierungen bestehen aus den Vorschüssen für Spezialfinanzierungen. Diese weisen den Bilanzfehlbetrag der spezialfinanzierten Aufgaben aus.
-1
-
-180.13
-
-C.
-
-Laufende Rechnung
-
-§8
-Laufende Rechnung
-Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode und ist als Erfolgsrechnung aufgebaut. Ihr Saldo verändert das Eigenkapital oder den Bilanzfehlbetrag.
-§9
+Die Erfolgsrechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode. Ihr Saldo verändert das Eigenkapital oder den Bilanzfehlbetrag.
+§ 9
 Abschreibungen auf dem Finanzvermögen
-Die Vermögenswerte des Finanzvermögens sind nach kaufmännischen Grundsätzen abzuschreiben.
+1
+Die Vermögenswerte des Finanzvermögens sind nach kaufmännischen
+Grundsätzen abzuschreiben.
 § 10
 Abschreibungen auf dem Verwaltungsvermögen
 1
 Das Verwaltungsvermögen unterliegt der Abschreibungspflicht. Die Abschreibung erfolgt pauschal auf dem Restbuchwert zu Beginn des Rechnungsjahres.
 2
 Die Abschreibungssätze betragen bei Mobilien, Maschinen und Fahrzeugen
-20% und bei den übrigen Vermögenswerten 10%.
+20 % und bei den übrigen Vermögenswerten 10 %.
 3
-W ald, der nach der W irksamkeit dieser Verordnung erworben worden ist, ist mit
-10% abzuschreiben.
+Wald, der nach der Wirksamkeit dieser Verordnung erworben worden ist, ist
+mit 10 % abzuschreiben.
 § 11
 Spezialfall der Abschreibungen auf dem Verwaltungsvermögen
+1
 Die Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen zu bewerten.
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
-
-88 - 1.1.2012
+GS 33.0801
 
 4
 
@@ -211,388 +184,1308 @@ Es können zusätzliche Abschreibungen auf dem Verwaltungsvermögen vorgenommen 
 Bei kurzlebigen Vermögenswerten soll über zusätzliche Abschreibungen eine
 Abschreibungsdauer angestrebt werden, die der Nutzungsdauer entspricht.
 § 13
-Abschreibung des Bilanzfehlbetrages
-Ein Bilanzfehlbetrag unterliegt der Abschreibungspflicht. Er ist längstens innert
-fünf Jahren abzuschreiben.
+Abschreibung des Bilanzfehlbetrags
+1
+Ein Bilanzfehlbetrag unterliegt der Abschreibungspflicht. Er ist längstens innert 5 Jahren abzuschreiben.
 § 14
 Interne Verrechnungen
 1
-Verwaltungsinterne Leistungen, die für Spezialfinanzierungen erfolgen, sind als
-interne Verrechnungen auszuweisen.
+Verwaltungsinterne Leistungen, die für Spezialfinanzierungen erfolgen, sind
+als interne Verrechnungen auszuweisen.
 2
 Übrige verwaltungsinterne Leistungen können als interne Verrechnungen
 ausgewiesen werden.
 3
-Als verrechenbare Leistungen gelten Personal- und Sachaufwendungen sowie
-Kapitaldienste.
-D.
+Als verrechenbare Leistungen gelten Personal- und Sachaufwendungen sowie Kapitaldienste.
 
+4 Investitionsrechnung
+§ 15 *
 Investitionsrechnung
+1
+Die Körperschaften können eine Investitionsrechnung führen. Für diese gelten die Bestimmungen der Verordnung über die Rechnungslegung der
+Einwohnergemeinden vom 14. Februar 20123) sowie, vorbehalten § 3 Abs. 4,
+der Kontenrahmen gemäss Anhang.
 
-§ 15
-Investitionsrechnung
-Die Körperschaften können eine Investitionsrechnung führen. Für diese gelten
-die Bestimmungen der Verordnung vom 24. November 1998 1 über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung).
+5 Zweckfinanzierungen *
+§ 16
+Spezialfinanzierung
+1
+Durch Gemeindeversammlungsbeschluss kann vorgesehen werden, besonders bezeichnete Aufgaben gesondert zu finanzieren und als Spezialfinanzierungen zu führen. *
+2
+Die Spezialfinanzierungen müssen mittelfristig ausgeglichen sein. Die übrigen
+Bestimmungen dieser Verordnung gelten sinngemäss.
+
+3) SGS 180.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
 
 5
 
 180.13
 
-§ 18
+§ 17 *
+Fonds
+1
+Durch Gemeindeversammlungsbeschluss können Fonds vorgesehen werden.
+Fonds bestehen aus zweckgebundenen Mitteln.
+§ 18 *
 Privatrechtliche Zweckbindungen
-Mittel, die aufgrund des Privatrechts zweckgebunden sind, sind als Privatrechtliche Zweckbindungen auszuweisen.
+1
+Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds
+zugewiesen werden können, sind als Privatrechtliche Zweckbindungen auszuweisen.
 § 19
 Vorfinanzierung
 1
 Für künftige, besonders bezeichnete Investitionsvorhaben können Mittel als
-Vorfinanzierungen bestimmt werden, sofern dadurch kein Bilanzfehlbetrag
-entsteht.
+Vorfinanzierungen bestimmt werden, sofern dadurch kein Bilanzfehlbetrag entsteht.
 2
-Die Vorfinanzierung ist spätestens aufzulösen, wenn das Vorhaben realisiert ist.
-Die Auflösung erfolgt mittels zusätzlicher Abschreibungen.
+Die Vorfinanzierung ist spätestens aufzulösen, wenn das Vorhaben realisiert
+ist. Die Auflösung erfolgt mittels zusätzlicher Abschreibungen.
 3
 Sie verfällt, wenn die Durchführung des Vorhabens nicht innert der nächsten
-fünf Rechnungsjahre seit der letztmaligen Einlage in die Vorfinanzierung beschlossen wird.
+5 Rechnungsjahre seit der letztmaligen Einlage in die Vorfinanzierung beschlossen wird.
 
-F.
-
-Ausgaben
-
-§ 201
-Voranschlag (§ 157b Absatz 2 GemG)
-Der Voranschlag ist für folgende Beträge orientierenden Charakters:
-a. Beträge, die aufgrund eines kommunalen Erlasses auszugeben sind;
-b. Beträge, die aufgrund eines Vertrages auszugeben sind;
-c. Beträge, die aufgrund übergeordneten Rechts auszugeben sind;
-d. Jahresbeträge, die aufgrund eines Sondervorlagenbeschlusses auszugeben
-sind;
-e. Jahresbeträge, die aufgrund eines Voranschlagsbeschlusses über eine neue
-einmali- ge oder neue jährlich wiederkehrende Ausgabe auszugeben sind.
-
+6 Ausgaben
+§ 20 *
+Budget
 1
-
-2
-
-E.
-
-Sonderfinanzierungen
-
-§ 16
-Spezialfinanzierung
-Durch Gemeindeversammlungsbeschluss kann vorgesehen werden, besonders
-bezeichnete öffentlich-rechtliche Aufgaben gesondert zu finanzieren und als
-Spezialfinanzierungen zu führen.
-2
-Die Spezialfinanzierungen müssen mittelfristig ausgeglichen sein. Die übrigen
-Bestimmungen dieser Verordnung gelten sinngemäss.
-
-1
-
-Für die übrigen Beträge ist der Voranschlag die Rechtsgrundlage, den festgelegten Betrag
-a. für das bezeichnete Investionsvorhaben; oder
-b. für den bezeichneten Zweck während des Rechnungsjahres auszugeben;
-vorbehalten bleibt § 21.
-
-§ 17
-Fonds
-Durch Gemeindeversammlungsbeschluss können Fonds vorgesehen werden.
-Fonds bestehen aus öffentlichen, zweckgebundenen Mitteln.
-
-§ 212
+Für die ungebundenen Ausgaben ist das Budget die Rechtsgrundlage, sie für
+die bezeichnete Funktion während des Rechnungsjahres zu tätigen. Vorbehalten bleibt § 21.
+§ 21 *
 Übertragung und Verschiebung
 1
-In begründeten Fällen dürfen nicht oder nur teilweise ausgegebene Beträge
-gemäss § 20 Absatz 2 Buchstabe b noch während eines halben Jahres nach
-Ablauf des Rechnungsjahres für den bezeichneten Zweck ausgegeben werden
-(Übertragung).
+In begründeten Fällen dürfen nicht oder nur teilweise ausgegebene, ungebundene Budgetbeträge noch während eines halben Jahres nach Ablauf des
+Rechnungsjahres für den bezeichneten Zweck ausgegeben werden (Übertragung).
 2
-Durch Gemeindeversammlungsbeschluss kann vorgesehen werden, dass
-Beträge gemäss § 20 Absatz 2 Buchstabe b für einen anderen als den bezeich-
+Durch Gemeindeversammlungsbeschluss kann vorgesehen werden, dass ungebundene Budgetbeträge für einen anderen als den bezeichneten Zweck ausgegeben werden dürfen (Verschiebung). Der Gemeindeversammlungsbeschluss legt die erlaubten Verschiebungsmöglichkeiten fest. Eine Verschiebungsmöglichkeit über die zweistellige Kontenrahmenfunktion hinaus ist unzulässig.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-1
-2
+GS 33.0801
 
-GS 33.414, SGS 180.10
-
-Fassung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
-Fassung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
-
-88 - 1.1.2012
+180.13
 
 6
 
-180.13
-
-neten Zweck ausgegeben werden dürfen (Verschiebung). Der Gemeindeversammlungsbeschluss legt die erlaubten Verschiebungsmöglichkeiten fest. Eine
-Verschiebungsmöglichkeit über die zweistellige Kontenplanfunktion hinaus ist
-unzulässig.
 § 22
-Sondervorlage (§ 157b Absatz 2 GemG)
+Sondervorlage *
+1
 Die Sondervorlage ist die Rechtsgrundlage, den festgelegten Betrag für den
 bezeichneten Zweck auszugeben.
 2
-Der im Rechnungsjahr auszugebende Teilbetrag ist in den Voranschlag aufzunehmen.
+Der im Rechnungsjahr auszugebende Teilbetrag ist ins Budget aufzunehmen. *
+7 ... *
+§ 23 *
 
-7
+…
 
-180.13
+8 Budget *
+§ 24 *
+Budget
+1
+Das Budget umfasst die Erfolgsrechnung. Es ist nach dem Kontenrahmen zu
+gliedern.
+2
+Es enthält:
+a.
+die Ergebnisübersicht;
+b.
+den Zusammenzug von Aufwand und Ertrag der Erfolgsrechnung nach
+Arten;
+c.
+den Zusammenzug von Aufwand und Ertrag der Erfolgsrechnung nach
+Funktionen;
+d.
+das funktional gegliederte Detailbudget der Erfolgsrechnung, welches die
+Zahlen des aktuellen und des vorangehenden Budgets sowie der letzten
+Jahresrechnung enthält;
+e.
+die Anträge der verwaltenden und vollziehenden Behörde.
+§ 25 *
 
-§ 26
+…
 
-Verspäteter Beschluss des Voranschlags (§ 158 Absatz 1
-GemG)
-Unterlässt es die Gemeindeversammlung, den Voranschlag bis zum 31. Dezember zu beschliessen, so ist die verwaltende und vollziehende Behörde ermächtigt,
+§ 26 *
+Verspäteter Beschluss des Budgets
+1
+Unterlässt es die Gemeindeversammlung, das Budget bis zum 31. Dezember
+zu beschliessen, so ist die verwaltende und vollziehende Behörde ermächtigt,
 die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben vorzunehmen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-G.
+GS 33.0801
 
-Finanzplan
+180.13
 
-§ 23
-Finanzplan (§ 157c GemG)
-Der Finanzplan beschreibt in geeigneter Form die voraussichtliche Entwicklung
-der Finanzen.
+7
+9 Jahresrechnung
 
-H.
-
-Voranschlag
-
-§ 24
-Voranschlag (§ 158 GemG)
-1
-Der Voranschlag umfasst die Verwaltungsrechnung. Er ist nach dem Kontenplan zu gliedern.
-2
-Er enthält:
-a. die Ergebnisübersicht;
-b. den Zusammenzug von Aufwand und Ertrag der Verwaltungsrechnung nach
-Arten;
-c. den Zusammenzug von Aufwand und Ertrag der Verwaltungsrechnung nach
-Funktionen;
-d. den funktional gegliederten Detailvoranschlag der Verwaltungsrechnung,
-welcher die Zahlen des aktuellen und des vorangehenden Voranschlags
-sowie der letzten Jahresrechnung enthält;
-e. die Anträge der verwaltenden und vollziehenden Behörde.
-§ 25
-Passation des Voranschlags (§ 168a Absatz 1 GemG)
-Der Voranschlag ist spätestens zwei W ochen nach dem Gemeindeversammlungsbeschluss dem Statistischen Amt (kurz: Amt) einzureichen.
-2
-Fristgerecht eingereichte Voranschläge, zu denen die Direktion bis zum 31.
-März keinen Bericht erstattet hat, haben passiert.
-
-1
-
-I.
-
+§ 27 *
 Jahresrechnung
-
-§ 27
-Jahresrechnung (§ 164 GemG)
 1
-Die Jahresrechnung umfasst die Bestandesrechnung und die Verwaltungsrechnung. Sie ist nach dem Kontenplan zu gliedern.
+Die Jahresrechnung umfasst die Bilanz und die Erfolgsrechnung. Sie ist nach
+dem Kontenrahmen zu gliedern.
 2
 Sie enthält:
-a. die Ergebnisübersicht mit dem Finanzierungsausweis;
-b. die Angabe über die Verwendung eines Ertragsüberschusses;
-c. die gemäss des Voranschlags gegliederte Verwaltungsrechnung;
-d. den Zusammenzug der Bestandesrechnung;
-e. die Detailrechnung der Bestandesrechnung;
-f. die Abschreibungstabelle;
-g.1 das Verzeichnis über die Sondervorlagen und Voranschlagsbeschlüsse über
-neue einmalige Ausgaben mit Angabe der ausgegebenen Teilbeträge;
-h. das Verzeichnis des Verwaltungsvermögens ohne Strassen, Anlagen und
-W aldparzellen;
-i. das Verzeichnis der Anlagen des Finanzvermögens;
-k. das Verzeichnis der mittel- und langfristigen Schulden;
-l. das Verzeichnis der Eventualverpflichtungen und -guthaben;
+a.
+die Ergebnisübersicht mit dem Finanzierungsausweis;
+b.
+die Angabe über die Verwendung eines Ertragsüberschusses;
+c.
+die gemäss des Budgets gegliederte Erfolgsrechnung;
+d.
+den Zusammenzug der Bilanz;
+e.
+die Detailrechnung der Bilanz;
+f.
+die Abschreibungstabelle;
+g.
+das Verzeichnis über die Sondervorlagen mit Angabe der ausgegebenen
+Teilbeträge;
+h.
+das Verzeichnis des Verwaltungsvermögens ohne Strassen, Anlagen und
+Waldparzellen;
+i.
+das Verzeichnis der Anlagen des Finanzvermögens;
+k.
+das Verzeichnis der mittel- und langfristigen Schulden;
+l.
+das Verzeichnis der Eventualverpflichtungen und -guthaben;
 m. die Anträge der verwaltenden und vollziehenden Behörde.
-§ 27a 2
-Nachtragskredite (§ 162 Absatz 4 GemG)
-Mit der Genehmigung der Jahresrechnung gelten die notwendigen Nachtragskredite gemäss § 162 Absatz 1 Buchstabe b des Gemeindegesetzes als bewilligt.
+§ 27a *
+
+…
+
 § 28
 Verwendung eines Ertragsüberschusses
-Ein Ertragsüberschuss der Jahresrechnung kann als Einlage in das Eigenkapital,
-für zusätzliche Abschreibungen oder für Einlagen in Vorfinanzierungen verwendet
-werden.
-
 1
+Ein Ertragsüberschuss der Jahresrechnung kann als Einlage in das Eigenkapital, für zusätzliche Abschreibungen oder für Einlagen in Vorfinanzierungen
+verwendet werden.
+§ 29
+Passation der Jahresrechnung *
+1
+Die Bürgergemeinden reichen die Jahresrechnung mit sämtlichen Verzeichnissen spätestens 2 Wochen nach dem Gemeindeversammlungsbeschluss
+dem Amt ein. *
 2
+Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion bis zum
+30. September keinen Bericht erstattet hat, haben passiert.
+§ 30 *
+Aufbewahrungsfristen
+1
+Die Dokumente der Rechnungslegung sind wie folgt aufzubewahren:
+a.
+das Budget und die Jahresrechnung
+dauernd;
+b.
+die Kontenblätter
+während 20 Jahren;
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
-Ergünzung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
+GS 33.0801
 
-88 - 1.1.2012
+180.13
 
 8
+c.
 
-180.13
+die Belege
 
-9
+während 10 Jahren.
 
-§ 29
-Passation der Jahresrechnung (§ 168a Absatz 1 GemG)
-Die Jahresrechnung ist mit sämtlichen Verzeichnissen spätestens zwei W ochen
-nach dem Gemeindeversammlungsbeschluss dem Amt einzureichen.
-2
-Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion bis zum 30.
-September keinen Bericht erstattet hat, haben passiert.
-
-3
-
-1
-
-§ 30
-Aufbewahrungsfristen
-Die Dokumente des Rechnungswesens sind wie folgt aufzubewahren:
-a. der Voranschlag und die Jahresrechnung dauernd,
-b. die Kontenblätter während 20 Jahren,
-c. die Belege während 10 Jahren.
-
-Durch Gemeindeversammlungsbeschluss können alle oder einzelne Aufgaben
-gemäss Absatz 1 auf die Gemeindeversammlung übertragen werden.
-§ 33
-Voranschlag und Jahresrechnung
-Die Gemeindeversammlung beschliesst den Voranschlag und die Jahresrechnung in der Form der Globalbudgets. Umfassen diese nicht die ganze Laufende Rechnung, ist der restliche Teil in der Form des Kontenplans zu beschliessen.
-2
-Der Voranschlag und die Jahresrechnung sind in der Form gemäss Absatz 1
-einzureichen. Zudem sind sie vollständig in der Form des Kontenplans einzureichen.
-
-1
-
-L.
-K.
-
-180.13
-
-Rechnungsprüfungskommission
-
-Globalbudgetierung
-
+10 Globalbudgetierung
 § 31
 Globalbudgetierung
 1
 Durch Gemeindeversammlungsbeschluss kann die Globalbudgetierung eingeführt werden.
 2
 Die Globalbudgetierung beinhaltet:
-a. die Beschreibung aller oder einiger Aufgaben als Produkte;
-b. die Zusammenfassung verwandter Produkte zu Produktegruppen, welche
-einem oder mehreren Konten der funktionalen Gliederung der Laufenden
-Rechnung entsprechen müssen;
-c. die Verbindung der Produktegruppen mit einem Leistungsauftrag sowie mit
-einem Globalbudget;
-d. die Befugnis der verwaltenden und vollziehenden Behörde, die Beträge der
-einzelnen Konten innerhalb des Globalbudgets zu verschieben oder auf das
-neue Rechnungsjahr zu übertragen;
-e. die Vornahme von Wirksamkeitsprüfungen.
+a.
+die Beschreibung aller oder einiger Aufgaben als Produkte;
+b. * die Zusammenfassung verwandter Produkte zu Produktegruppen, welche
+einem oder mehreren Konten der funktionalen Gliederung der Erfolgsrechnung entsprechen müssen;
+c.
+die Verbindung der Produktegruppen mit einem Leistungsauftrag sowie
+mit einem Globalbudget;
+d.
+die Befugnis der verwaltenden und vollziehenden Behörde, die Beträge
+der einzelnen Konten innerhalb des Globalbudgets zu verschieben oder
+auf das neue Rechnungsjahr zu übertragen;
+e.
+die Vornahme von Wirksamkeitsprüfungen.
 § 32
 Zuständigkeiten
 1
 Die verwaltende und vollziehende Behörde ist zuständig für:
-a. die Beschreibung der Produkte und deren Zusammenfassung zu Produktegruppen,
-b. den Entwurf der zugehörigen Leistungsaufträge und Globalbudgets,
-c. die Vornahme der W irksamkeitsprüfungen.
-
-§ 34
-Kontrolltätigkeit (§ 99 Absätze 1 und 1 bis GemG)
-1
-Die Rechnungsprüfungskommission hat namentlich folgende Aufgaben:
-a. Prüfung des Voranschlags;
-b. Prüfung der Buchführung einschliesslich des Rechnungsabschlusses;
-c. Kontrolle der Übereinstimmung der Schlussbilanz der Vorjahresrechnung mit
-der Eröffnungsbilanz der Jahresrechnung;
-d. Prüfung der Vermögenswerte;
-e. Prüfung der Bücher, Register und Karteien, die mit der Rechnungsführung
-zusammenhängen;
-f. Prüfung allfälliger Eventualverpflichtungen und -guthaben;
-g. Prüfung der Einhaltung der Vorschriften dieser Verordnung.
+a.
+die Beschreibung der Produkte und deren Zusammenfassung zu Produktegruppen;
+b.
+den Entwurf der zugehörigen Leistungsaufträge und Globalbudgets;
+c.
+die Vornahme der Wirksamkeitsprüfungen.
 2
-
-Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.1
-§ 35
-Beanstandungen (§ 99 Absatz 2 GemG)
-1
-Sind Beanstandungen anzubringen, so informiert die Rechnungsprüfungskommission die verwaltende und vollziehende Behörde. Dieser ist vor der Ausarbeitung der Berichterstattung an die Gemeindeversammlung Gelegenheit zur
-Stellungnahme einzuräumen.
-2
-W ird eine möglicherweise strafbare Handlung entdeckt, so reicht die Rechnungsprüfungskommission Strafanzeige bei der Staatsanwaltschaft ein.2
-
-2
-
 Die Gemeindeversammlung ist zuständig für:
-a. die Genehmigung der Produkte, der Produktegruppen und der Leistungsaufträge;
-b. die Beschlussfassung über die Globalbudgets.
-
+a.
+die Genehmigung der Produkte, der Produktegruppen und der Leistungsaufträge;
+b.
+die Beschlussfassung über die Globalbudgets.
+3
+Durch Gemeindeversammlungsbeschluss können alle oder einzelne Aufgaben gemäss Abs. 1 auf die Gemeindeversammlung übertragen werden.
+§ 33 *
+Budget und Jahresrechnung
 1
+Die Gemeindeversammlung beschliesst das Budget und die Jahresrechnung
+in der Form der Globalbudgets. Umfassen diese nicht die ganze Erfolgsrechnung, ist der restliche Teil in der Form des Kontenrahmens zu beschliessen.
 2
+Das Budget und die Jahresrechnung sind in der Form gemäss Abs. 1 einzureichen. Zudem sind sie vollständig in der Form des Kontenrahmens einzureichen.
+* Änderungstabellen am Schluss des Erlasses
 
-Ergünzung vom 11. November 2003 (GS 34.1282), in Kraft seit 1. Januar 2004.
-Fassung vom 8. November 2011 (GS 37.686), in Kraft seit 1. Januar 2012.
+GS 33.0801
 
-88 - 1.1.2012
-
-10
-M.
+9
 
 180.13
-Schlussbestimmungen
 
+11 Rechnungsprüfungskommission
+§ 34 *
+Aufgaben
+1
+Die Rechnungsprüfungskommission prüft die Rechnungslegung, berät gegebenenfalls finanzielle Einzelgeschäfte vor, begutachtet das Budget und prüft
+die Jahresrechnung.
+2
+Sie prüft insbesondere die Buchführung, den Rechnungsabschluss sowie die
+Einhaltung der Gesetzes- und Verordnungsvorschriften.
+3
+Die Budgetbegutachtung umfasst namentlich folgende Aufgaben:
+a.
+Überprüfung des Budgets und seiner Beilagen hinsichtlich Richtigkeit und
+Rechtmässigkeit;
+b.
+finanzpolitische Würdigung des Budgets hinsichtlich der Tragbarkeit und
+der Erreichung eines auf die Dauer ausgeglichenen Finanzhaushalts.
+4
+Die Prüfung der Jahresrechnung umfasst namentlich folgende Aufgaben:
+a.
+Kontrolle der Jahresrechnung und seiner Beilagen hinsichtlich der Einhaltung der Rechnungslegungsgrundsätze sowie der Rechtmässigkeit;
+b.
+Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
+5
+Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
+§ 35 *
+Berichterstattung, Anzeige
+1
+Vor dem Versand an die Gemeindeversammlung unterbreitet die Rechnungsprüfungskommission ihren Bericht der verwaltenden und vollziehenden Behörde zur Kenntnis und räumt dieser die Möglichkeit ein, ihr gegenüber dazu Stellung zu nehmen.
+2
+Stellt die Rechnungsprüfungskommission bei ihrer Tätigkeit eine möglicherweise strafbare Handlung fest, reicht sie Strafanzeige ein.
+
+12 Schlussbestimmungen
 § 36
 Bewertungskorrekturen
 1
-Auf die W irksamkeit dieser Verordnung hin
-a. ist in der Bestandesrechnung der W ald mit 1 Fr. pro memoria zu bewerten,
-b. können Vermögenswerte des Verwaltungsvermögens, für die eine Bewertungskorrektur angezeigt ist, mit 1 Fr. pro memoria bewertet werden.
+Auf die Wirksamkeit dieser Verordnung hin:
+a.
+ist in der Bestandesrechnung der Wald mit CHF 1.– pro memoria zu bewerten;
+b.
+können Vermögenswerte des Verwaltungsvermögens, für die eine Bewertungskorrektur angezeigt ist, mit CHF 1.– pro memoria bewertet werden.
 2
+Die Bewertungskorrektur hat in einem Schritt per 31. Dezember 1999 bzw.
+per 31. Dezember 2000 zu erfolgen und ist nur bilanzwirksam.
+* Änderungstabellen am Schluss des Erlasses
 
-Die Bewertungskorrektur hat in einem Schritt per 31. Dezember 1999 bzw. per
-31. Dezember 2000 zu erfolgen und ist nur bilanzwirksam.
+GS 33.0801
+
+10
+
+180.13
+
+Die Bewertungskorrektur des Waldes ist über den Forstreservefonds und,
+wenn dieser erschöpft ist, über das Eigenkapital vorzunehmen. Forstreserevefonds, die nach der Bewertungskorrektur nicht erschöpft sind, sind aufzulösen,
+und deren Mittel ins Eigenkapital oder in einen Fonds gemäss § 17 zu überführen.
 3
-Die Bewertungskorrektur des W aldes ist über den Forstreservefonds, und wenn
-dieser erschöpft ist, über das Eigenkapital vorzunehmen. Forstreserevefonds, die
-nach der Bewertungskorrektur nicht erschöpft sind, sind aufzulösen und deren
-Mittel ins Eigenkapital oder in einen Fonds gemäss § 17 zu überführen.
+
 § 37
 Einführung des neuen Rechts
 1
-Die Direktion kann für einzelne Bürger- oder Burgergemeinden auf deren Antrag
-hin diese Verordnung für das Rechnungsjahr 2000 als erstmals wirksam erklären.
+Die Direktion kann für einzelne Bürger- oder Burgergemeinden auf deren Antrag hin diese Verordnung für das Rechnungsjahr 2000 als erstmals wirksam
+erklären.
 2
 Für die übrigen Körperschaften wird diese Verordnung für das Rechnungsjahr
 2001 erstmals wirksam.
 § 38
 Änderung bisherigen Rechts
-Die Verordnung vom 24. November 1998 1 über den Finanzhaushalt und das
+1
+Die Verordnung vom 24. November 1998 4) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt
-geändert: ...2
+geändert: ...5)
 § 39
 Aufhebung bisherigen Rechts
+1
 Auf den 1. Januar 2001 hin werden aufgehoben:
-a. die Regierungsratsverordnung vom 5. Juli 1977 3 über das Rechnungswesen
-der Gemeinden,
-b. das Reglement vom 18. Juli 1978 4 über den Kontenrahmen der Bürgergemeinden.
+a.
+die Regierungsratsverordnung vom 5. Juli 19776) über das Rechnungswesen der Gemeinden,
+b.
+das Reglement vom 18. Juli 19787) über den Kontenrahmen der Bürgergemeinden.
 § 40
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-1
-2
-3
-4
+4)
+5)
+6)
+7)
 
 GS 33.414, SGS 180.10
 GS 33.810
 GS 26.468, SGS 180.11
 GS 26.772, SGS 180.111
 
-11
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
 
 180.13
 
-Anhang: Kontenplan
-Funktionale Gliederung der Verwaltungsrechnung
+11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.10.1999
+
+01.01.2000
+
+Erlass
+
+Erstfassung
+
+GS 33.0801
+
+26.06.2012
+
+01.01.2014
+
+Titel 7
+
+aufgehoben
+
+37.993
+
+26.06.2012
+
+01.01.2014
+
+Erlasstitel
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+Ingress
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 1 Abs. 1
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§2
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§3
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+Titel 2
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§4
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 5 Abs. 1
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 5 Abs. 3
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 6 Abs. 2
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+Titel 3
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§8
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 15
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+Titel 5
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 16 Abs. 1
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 17
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 18
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 20
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 21
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 22
+
+Titel geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 22 Abs. 2
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 22 Abs. 2
+
+aufgehoben
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 22 Abs. 2
+
+aufgehoben
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 23
+
+aufgehoben
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+Titel 8
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 24
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 25
+
+aufgehoben
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 26
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 27
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 27a
+
+aufgehoben
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 29
+
+Titel geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 29 Abs. 1
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 30
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 31 Abs. 2, Bst. b.
+
+geändert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 33
+
+totalrevidiert
+
+GS 37.993
+
+26.06.2012
+
+01.01.2014
+
+§ 34
+
+totalrevidiert
+
+GS 37.993
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
+
+180.13
+
+12
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.06.2012
+
+01.01.2014
+
+§ 35
+
+totalrevidiert
+
+GS 37.993
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
+
+180.13
+
+13
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+12.10.1999
+
+01.01.2000
+
+Erstfassung
+
+GS 33.0801
+
+Erlasstitel
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+Ingress
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 1 Abs. 1
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§2
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§3
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+Titel 2
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§4
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 5 Abs. 1
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 5 Abs. 3
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 6 Abs. 2
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+Titel 3
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§8
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 15
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+Titel 5
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 16 Abs. 1
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 17
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 18
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 20
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 21
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 22
+
+26.06.2012
+
+01.01.2014
+
+Titel geändert
+
+GS 37.993
+
+§ 22 Abs. 2
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.993
+
+§ 22 Abs. 2
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 22 Abs. 2
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.993
+
+Titel 7
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+37.993
+
+§ 23
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.993
+
+Titel 8
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 24
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 25
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.993
+
+§ 26
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 27
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 27a
+
+26.06.2012
+
+01.01.2014
+
+aufgehoben
+
+GS 37.993
+
+§ 29
+
+26.06.2012
+
+01.01.2014
+
+Titel geändert
+
+GS 37.993
+
+§ 29 Abs. 1
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 30
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 31 Abs. 2, Bst. b.
+
+26.06.2012
+
+01.01.2014
+
+geändert
+
+GS 37.993
+
+§ 33
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+§ 34
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
+
+180.13
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 35
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0801
+
+1
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+2
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+Anhang: Kontenrahm en 1
+
+309
+
+Übriger Personalaufwand
+
+Funktionale Gliederung der Erfolgs- und Investitionsrechnung2
+
+31
+310
+311
+312
+313
+314
+315
+316
+317
+318
+319
+32
+320
+322
+329
+33
+330
+331
+332
+333
+35
+351
+352
+353
+36
+360
+361
+362
+363
+364
+365
+366
+369
+38
+380
+
+Sachaufwand
+Büro-, Schulmaterial, Drucksachen
+Mobilien, Maschinen, Fahrzeuge
+W asser, Energie, Heizmaterialien
+Verbrauchsmaterialien
+Baulicher Unterhalt durch Dritte
+Übriger Unterhalt durch Dritte
+Mieten, Pachten, Benützungskosten
+Spesenentschädigungen
+Dienstleistungen, Honorare
+Übriger Sachaufwand
+Passivzinsen
+Laufende und kurzfristige Schulden
+Mittel- und langfristige Schulden
+Übrige Zinsen
+Abschreibungen
+Finanzvermögen
+Verwaltungsvermögen, ordentliche Ab-schreibungen
+Verwaltungsvermögen, zusätzliche Ab-schreibungen
+Bilanzfehlbetrag
+Entschädigungen an Gemeinwesen
+Kantone
+Gemeinden
+Zweckverbände, Revierverbände
+Eigene Beiträge
+Bund
+Kantone
+Gemeinden
+Zweckverbände, Revierverbände
+Gemischtwirtschaftliche Unternehmungen
+Private Institutionen
+Private Haushalte
+Übrige Beiträge
+Einlagen in Zweckfinanzierungen1
+Einlagen in Spezialfinanzierungen
+
 Bürgergemeinde
 0
 2
@@ -632,7 +1525,7 @@ Privatrechtliche Zweckbindungen
 Nicht aufteilbares
 Abschluss
 
-Artengliederung der Laufenden Rechnung
+Artengliederung der Erfolgsrechnung3
 3
 30
 300
@@ -641,7 +1534,9 @@ Artengliederung der Laufenden Rechnung
 306
 307
 308
-309
+1
+2
+3
 
 Aufwand Bürgergemeinde
 Personalaufwand
@@ -651,101 +1546,36 @@ Sozialversicherungsbeiträge
 Dienstkleider, W ohnungs- und Verpflegungszulagen
 Rentenleistungen
 Temporäre Arbeitskräfte
-Übriger Personalaufwand
 
-88 - 1.1.2012
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
 
-12
-31
-310
-311
-312
-313
-314
-315
-316
-317
-318
-319
-32
-320
-322
-329
-33
-330
-331
-332
-333
-35
-351
-352
-353
-36
-360
-361
-362
-363
-364
-365
-366
-369
-38
-380
+1
+
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+
+3
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
 381
 382
 
-180.13
-Sachaufwand
-Büro-, Schulmaterial, Drucksachen
-Mobilien, Maschinen, Fahrzeuge
-W asser, Energie, Heizmaterialien
-Verbrauchsmaterialien
-Baulicher Unterhalt durch Dritte
-Übriger Unterhalt durch Dritte
-Mieten, Pachten, Benützungskosten
-Spesenentschädigungen
-Dienstleistungen, Honorare
-Übriger Sachaufwand
-Passivzinsen
-Laufende und kurzfristige Schulden
-Mittel- und langfristige Schulden
-Übrige Zinsen
-Abschreibungen
-Finanzvermögen
-Verwaltungsvermögen, ordentliche Ab-schreibungen
-Verwaltungsvermögen, zusätzliche Ab-schreibungen
-Bilanzfehlbetrag
-Entschädigungen an Gemeinwesen
-Kantone
-Gemeinden
-Zweckverbände, Revierverbände
-Eigene Beiträge
-Bund
-Kantone
-Gemeinden
-Zweckverbände, Revierverbände
-Gemischtwirtschaftliche Unternehmungen
-Private Institutionen
-Private Haushalte
-Übrige Beiträge
-Einlagen in Sonderfinanzierungen
-Einlagen in Spezialfinanzierungen
 Einlagen in Fonds
 Einlagen in Vorfinanzierungen
 
-13
 39
 390
 391
 392
 
-180.13
 Interne Verrechnungen
 Verrechneter Personalaufwand
 Verrechneter Sachaufwand
 Verrechnete Kapitaldienste
 
-Artengliederung der Laufenden Rechnung
+...1
 4
 40
 408
@@ -773,9 +1603,7 @@ Artengliederung der Laufenden Rechnung
 444
 449
 45
-451
-452
-453
+1
 
 Ertrag Bürgergemeinde
 Steuereinnahmen
@@ -804,13 +1632,16 @@ Beiträge ohne Zweckbindung
 Finanzausgleichsfonds
 Übrige Beiträge
 Rückerstattungen von Gemeinwesen
-Kantone
-Gemeinden
-Zweckverbände, Revierverbände
 
-88 - 1.1.2012
+Aufgehoben am 26. Juni 2012 (GS 37.993), mit Wirkung ab 1. Januar 2014.
 
-14
+4
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+451
+452
+453
 46
 460
 461
@@ -829,7 +1660,9 @@ Zweckverbände, Revierverbände
 491
 492
 
-180.13
+Kantone
+Gemeinden
+Zweckverbände, Revierverbände
 Beiträge für eigene Rechnung
 Bund
 Kantone
@@ -839,7 +1672,7 @@ Gemischtwirtschaftliche Unternehmungen
 Private Institutionen
 Private Haushalte
 Übrige Beiträge
-Entnahmen aus Sonderfinanzierungen
+Entnahmen aus Zweckfinanzierungen1
 Entnahmen aus Spezialfinanzierungen
 Entnahmen aus Fonds
 Entnahmen aus Vorfinanzierungen
@@ -862,10 +1695,7 @@ Investitionsrechnung Bürgergemeinde
 523
 524
 525
-526
-529
-56
-560
+1
 
 Ausgaben
 Sachgüter
@@ -880,15 +1710,17 @@ Gemeinden
 Zweckverbände, Revierverbände
 Gemischtwirtschaftliche Unternehmungen
 Private Institutionen
-Private Haushalte
-Übrige Darlehen und Beteiligungen
-Investitionsbeiträge
-Bund
 
-15
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
 
-180.13
+5
 
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+526
+529
+56
+560
 561
 562
 563
@@ -906,6 +1738,10 @@ Bund
 593
 595
 
+Private Haushalte
+Übrige Darlehen und Beteiligungen
+Investitionsbeiträge
+Bund
 Kanton
 Gemeinden
 Zweckverbände, Revierverbände
@@ -919,8 +1755,8 @@ Planwerke
 Übrige Investitionsausgaben
 Passivierungen
 Passivierte Einnahmen
-Übertrag Einnahmenüberschuss in die Laufende Rechnung
-Übertrag in Sonderfinanzierungen
+Übertrag Einnahmenüberschuss in die Erfolgsrechnung 1
+Übertrag in Zweckfinanzierungen2
 Übertrag Abgänge von Liegenschaften des Finanzvermögens
 
 6
@@ -939,11 +1775,6 @@ Passivierte Einnahmen
 623
 624
 625
-626
-629
-66
-660
-661
 
 Einnahmen
 Abgang von Sachgütern
@@ -961,15 +1792,22 @@ Gemeinden
 Zweckverbände, Revierverbände
 Gemischtwirtschaftliche Unternehmungen
 Private Institutionen
-Private Haushalte
-Übrige Darlehen und Beteiligungen
-Beiträge für eigene Rechnung
-Bund
-Kanton
 
-88 - 1.1.2012
+1
+2
 
-16
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+
+6
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+626
+629
+66
+660
+661
 662
 663
 664
@@ -980,7 +1818,11 @@ Kanton
 690
 695
 
-180.13
+Private Haushalte
+Übrige Darlehen und Beteiligungen
+Beiträge für eigene Rechnung
+Bund
+Kanton
 Gemeinden
 Zweckverbände, Revierverbände
 Gemischtwirtschaftliche Unternehmungen
@@ -991,7 +1833,7 @@ Aktivierungen
 Aktivierte Ausgaben
 Übertrag Zugänge von Liegenschaften des Finanzvermögens
 
-Bestandesrechnung
+Bilanz1
 1
 10
 100
@@ -1010,11 +1852,7 @@ Bestandesrechnung
 1020
 1021
 1022
-1023
-1025
-1029
-104
-1040
+1
 
 Aktiven Bürgergemeinde
 Finanzvermögen
@@ -1034,15 +1872,24 @@ Anlagen
 Festverzinsliche W ertpapiere
 Aktien und Anteilscheine
 Darlehen
+
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+
+7
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
+1023
+1025
+1029
+104
+1040
+
 Liegenschaften (Boden und Gebäude)
 Vorräte
 Übrige Anlagen
 Transitorische Aktiven
 Transitorische Aktiven
-
-17
-
-180.13
 
 11
 114
@@ -1108,19 +1955,17 @@ Verwaltungsvermögen Spezialfinanzierungen gemäss Gemeindeversammlungsbeschluss
 Kontonummern des allgemeinen Verwaltungsvermögens gelten
 sinngemäss (16xx)
 
+8
+
+Anhang zu SGS 180.13, Stand 01.01.2014
+
 18
 180
 1805
 
-Sonderfinanzierungen
+Zweckfinanzierungen1
 Vorschüsse für Spezialfinanzierungen
 Spezialfinanzierungen gemäss Beschluss
-
-88 - 1.1.2012
-
-18
-
-180.13
 
 19
 190
@@ -1180,11 +2025,21 @@ Verwaltete Stiftungen
 Zweckgebundene Schenkungen, Legate
 Übrige privatrechtliche Zweckbindungen
 Rückstellungen
-Laufende Rechnung
+Erfolgsrechnung 2
 Investitionsrechnung
 W ertberichtigung auf Guthaben
 Transitorische Passiven
 Transitorische Passiven
+
+1
+2
+
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
+
+9
+
+Anhang zu SGS 180.13, Stand 01.01.2014
 
 28
 280
@@ -1192,21 +2047,15 @@ Transitorische Passiven
 281
 2812
 282
+2820
+2825
 
 Sonderfinanzierungen
-Verpflichtungen für Spezialfinanzierungen
+Verpflichtungen für Zweckfinanzierungen1
 Spezialfinanzierungen gemäss Beschluss
 Fonds
 Fonds gemäss Beschluss
 Vorfinanzierungen
-
-19
-
-180.13
-
-2820
-2825
-
 Vorfinanzierungen Bürgergemeinde
 Vorfinanzierung Spezialfinanz. gemäss Beschluss
 
@@ -1218,4 +2067,6 @@ Eigenkapital
 Eigenkapital
 Eigenkapital
 
-88 - 1.1.2012
+1
+
+Fassung vom 26. Juni 2012 (GS 37.993), in Kraft seit 1. Januar 2014.
