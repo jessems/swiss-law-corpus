@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "110.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83348/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16874"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Ausführung von §§ 35 und 55 der Kantonsverfassung,[^3]
+in Ausführung von § 25 der Kantonsverfassung,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -174,21 +174,21 @@ Die bei Inkrafttreten dieses Gesetzes hängigen Gesuche werden nach neuem Recht 
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts vom 19. Februar 1970[^5] aufgehoben.
 
-###### § 21 Abänderung dieses Gesetzes
+###### § 21[^6]
 
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+###### § 22[^7] Referendum, Publikation, Inkrafttreten
 
-###### § 22 Volksabstimmung, Vollzug, Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
-[^1]: GS 23-12.
+[^1]: GS 23-12 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80x) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen an der Volksabstimmung vom 27. November 2011 mit 29 384 Ja gegen 12 818 Nein (Abl 2011 2502).
-[^3]: SRSZ 100.000.
+[^3]: SRSZ 100.100.
 [^4]: SRSZ 152.100.
 [^5]: GS 15-716.
-[^6]: § 11 Abs. 1 am 1. Juli 2012 und Rest am 1. Januar 2013 (Abl 2012 1379).
+[^6]: Aufgehoben am 25. September 2013.
+[^7]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^8]: § 11 Abs. 1 am 1. Juli 2012 und Rest am 1. Januar 2013 (Abl 2012 1379); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
