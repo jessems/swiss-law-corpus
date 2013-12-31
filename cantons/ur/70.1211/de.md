@@ -1,166 +1,110 @@
 ---
 jurisdiction: "UR"
 number: "70.1211"
-title: "REGLEMENT über das Messwesen"
+title: "Reglement über das Messwesen"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/86438/de"
+version: "2014-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1211/versions/1091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17580"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1211
-REGLEMENT
-über das Messwesen
-(vom 8. Mai 2012 1 ; Stand am 1. Juni 2012)
+
+Reglement<br>über das Messwesen
+
+Vom 08.05.2012 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über
-das Messwesen 2 , die Messmittelverordnung vom 15. Februar 2006 3 , die
-Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen
-vom 15. Februar 2006 4 , der Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005 (Eichgebührenverordnung) 5
-sowie Artikel 94 Absatz 1 der Kantonsverfassung 6 ,
+
+gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über das Messwesen (SR 941.20), die Messmittelverordnung vom 15. Februar 2006 (SR 941.210), die Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006 (SR 941.292), der Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005 (Eichgebührenverordnung, SR 941.298.1) sowie Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Reglement vollzieht die Bundesgesetzgebung über das Messwesen.
 
-Dieses Reglement vollzieht die Bundesgesetzgebung über das Messwesen.
-Artikel 2
+###### Artikel 2 Eichkreis
 
-Eichkreis
+<sup>1</sup> Das Gebiet des Kantons Uri bildet einen Eichkreis.
 
-Das Gebiet des Kantons Uri bildet einen Eichkreis.
-Artikel 3
+###### Artikel 3 Kantonale Eichstätte
 
-Kantonale Eichstätte
+<sup>1</sup> Die Erfüllung der Aufgaben, für welche gemäss der Bundesgesetzgebung über das Messwesen und der eidgenössischen Verordnung über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung (SR 941.281) die Kantone zuständig sind, wird mit Verwaltungsvereinbarung[^1] dem Kanton Schwyz übertragen.
 
-Die Erfüllung der Aufgaben, für welche gemäss der Bundesgesetzgebung
-über das Messwesen und der eidgenössischen Verordnung über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung 7 die Kantone zuständig sind, wird mit Verwaltungsvereinbarung 8 dem Kanton Schwyz übertragen.
+###### Artikel 4 \* Aufsicht
 
-___________
-1
+<sup>1</sup> Das Amt für Strassen- und Schiffsverkehr vollzieht die in Artikel 1 erwähnte Bundesgesetzgebung, soweit der Kanton zuständig ist und die übergeordnete Gesetzgebung und dieses Reglement nichts anderes bestimmen.
 
-AB vom 25. Mai 2012
-SR 941.20
-3
-SR 941.210
-4
-SR 941.292
-5
-SR 941.298.1
-6
-RB 1.1101
-7
-SR 941.281
-8
-RRB vom 12. Dezember 2006
-2
+<sup>2</sup> Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Bundesgesetzgebung über das Messwesen aus. Das Eichamt hat der Aufsichtsbehörde zuhanden des Bundesamts jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
 
-1
+<sup>3</sup> Sie kann Weisungen erlassen.
 
-70.1211
-Artikel 4
+# 2 Öffentliche Wiegegeräte
 
-Aufsicht
+###### Artikel 5 \* Bewilligung
 
-1 Die zuständige Direktion 9 übt die Aufsicht über den Vollzug der Bundes-
+<sup>1</sup> Die Sicherheitsdirektion erteilt die Bewilligungen für den Betrieb öffentlicher Wiegegeräte.
 
-gesetzgebung über das Messwesen aus. Das Eichamt hat der Aufsichtsbehörde zuhanden des Bundesamts jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
-2 Sie kann Weisungen erlassen.
-2. Abschnitt:
+<sup>2</sup> Sie ernennt die für die amtliche Wägung zuständigen Personen.
 
-Öffentliche Wiegegeräte
+###### Artikel 6 Betriebsvorschriften
 
-Artikel 5
+<sup>1</sup> Öffentliche Wiegegeräte müssen an Werktagen während mindestens acht Stunden zur Verfügung stehen. Die Waagzeiten und der Gebührentarif sind gut sichtbar anzuschlagen.
 
-Bewilligung
+<sup>2</sup> Für jede Wägung ist ein Waagschein unentgeltlich auszustellen.
 
-Die Sicherheitsdirektion erteilt die Bewilligungen für den Betrieb öffentlicher
-Wiegegeräte.
-Artikel 6
+###### Artikel 7 Wägedokumente
 
-Betriebsvorschriften
+<sup>1</sup> Die zu amtlichen Wägungen befugten Personen dürfen nur Gewichte mit ihrer Unterschrift bescheinigen, die sie persönlich mit dem bewilligten öffentlichen Wiegegerät festgestellt haben.
 
-1 Öffentliche Wiegegeräte müssen an Werktagen während mindestens acht
+<sup>2</sup> Ein Exemplar des Waagscheins ist vom Waagmeister während fünf Jahren aufzubewahren.
 
-Stunden zur Verfügung stehen. Die Waagzeiten und der Gebührentarif sind
-gut sichtbar anzuschlagen.
-2 Für jede Wägung ist ein Waagschein unentgeltlich auszustellen.
-Artikel 7
+# 3 Gebühren und Auslagen
 
-Wägedokumente
+###### Artikel 8 Gebühren und Auslagen
 
-1 Die zu amtlichen Wägungen befugten Personen dürfen nur Gewichte mit
+<sup>1</sup> Die Eichmeister erheben die Gebühren gemäss der Eichgebührenverordnung.
 
-ihrer Unterschrift bescheinigen, die sie persönlich mit dem bewilligten öffentlichen Wiegegerät festgestellt haben.
-2 Ein Exemplar des Waagscheins ist vom Waagmeister während fünf Jahren aufzubewahren.
-3. Abschnitt:
+<sup>2</sup> Die zuständige Direktion[^2] legt in ihrer Tarifordnung die Gebühren nach den Bestimmungen der Gebührenverordnung (RB 3.2512) und des Gebührenreglements (RB 3.2521) sowie der Eichgebührenverordnung fest.
 
-Gebühren und Auslagen
+# 4 Rechtsschutz
 
-Artikel 8
+###### Artikel 9 Rechtsschutz
 
-Gebühren und Auslagen
+<sup>1</sup> Gegen Verfügungen des Eichamts kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) Beschwerde bei der zuständigen Direktion[^3] geführt werden.
 
-1 Die Eichmeister erheben die Gebühren gemäss der Eichgebührenverord-
+# 5 Schlussbestimmungen
 
-nung.
-2 Die zuständige Direktion 10
+###### Artikel 10 Aufhebung bisherigen Rechts
 
-legt in ihrer Tarifordnung die Gebühren nach
-den Bestimmungen der Gebührenverordnung 11 und des Gebührenreglements 12 sowie der Eichgebührenverordnung fest.
-___________
-9
+<sup>1</sup> Das Reglement über das Messwesen vom 4. Mai 1992 wird aufgehoben.
 
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-11
-RB 3.2512
-12
-RB 3.2521
-10
+###### Artikel 11
 
-2
+<sup>1</sup> Dieses Reglement tritt am 1. Juni 2012 in Kraft.
 
-70.1211
-4. Abschnitt:
+AB 25.05.2012
 
-Rechtsschutz
+# Änderungstabelle - Nach Beschluss
 
-Artikel 9
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 08.05.2012 | 01.06.2012 | Erlass | Erstfassung | AB 25.05.2012 |
+| 03.12.2013 | 01.01.2014 | Artikel 4 | totalrevidiert | AB 13.12.2013 |
+| 03.12.2013 | 01.01.2014 | Artikel 5 | totalrevidiert | AB 13.12.2013 |
 
-Rechtsschutz
+# Änderungstabelle - Nach Artikel
 
-Gegen Verfügungen des Eichamts kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege 13 Beschwerde bei der zuständigen
-Direktion 14 geführt werden.
-5. Abschnitt:
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.05.2012 | 01.06.2012 | Erstfassung | AB 25.05.2012 |
+| Artikel 4 | 03.12.2013 | 01.01.2014 | totalrevidiert | AB 13.12.2013 |
+| Artikel 5 | 03.12.2013 | 01.01.2014 | totalrevidiert | AB 13.12.2013 |
 
-Schlussbestimmungen
-
-Artikel 10
-
-Aufhebung bisherigen Rechts
-
-Das Reglement über das Messwesen vom 4. Mai 1992 15 wird aufgehoben.
-Artikel 11
-Dieses Reglement tritt am 1. Juni 2012 in Kraft.
-
-Im Namen des Regierungsrats
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Roman Balli
-
-___________
-13
-14
-15
-
-RB 2.2345
-Sicherheitsdirektion, siehe Organisationsreglement (RB 2.3322).
-RB 70.1211
-
-3
+[^1]: RRB vom 12. Dezember 2006.
+[^2]: Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
