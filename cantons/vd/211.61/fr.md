@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.61"
 title: "LOI sur le registre foncier"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1115a13c-f1b8-4ac2-9b52-30b19b47d31a/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/728bbecd-4b40-4cd6-94a0-0807f90492a8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21073"
 format: "portal-html"
 ---
@@ -254,6 +254,16 @@ décrète
 
 <sup>1</sup> Les autres opérations du registre foncier sont facturées aux requérants sur la base d'un règlement sur le tarif des émoluments du registre foncier[^3] arrêté par le Conseil d'Etat.
 
+###### Art. 29a Réduction d'émolument[^17]
+
+<sup>1</sup> L'Inspectorat est compétent pour accorder une réduction de 75% de l'émolument :
+
+- a. aux Eglises reconnues de droit public (art. 170, al. 1 Cst-VD ) ;
+- b. aux paroisses et aux personnes morales à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement de leurs tâches ;
+- c. aux communautés religieuses reconnues d'intérêt public (art. 171 Cst-VD) ;
+- d. à des institutions ayant leur siège dans le canton qui se vouent, d'une manière désintéressée, à la bienfaisance, à l'éducation, à l'instruction ou à d'autres buts de pure utilité publique ;
+- e. à des entreprises d'intérêt public à caractère improductif.
+
 ###### Art. 30 Garantie des frais
 
 <sup>1</sup> Dans les hypothèses visées par les articles 27 à 30 de la présente loi, le recouvrement des frais est garanti par une charge foncière de droit public d'une durée de deux ans en faveur du canton. Cette charge prime toutes les autres charges dont les immeubles peuvent être grevés. La durée de deux ans est comptée dès le jour de l'exigibilité de la créance.
@@ -292,8 +302,9 @@ décrète
 [^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^15]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^16]: Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (RS 221.301)
-[^17]: Voir l'organigramme de l'Etat de Vaud
-[^18]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^19]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^20]: Code civil suisse du 10 décembre 1907, RS 210
-[^21]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^17]: Historique: Modif. 1 du 10.12.2013 (Introduction Art. 29a; entrée en vigueur au 01.01.2014)
+[^18]: Voir l'organigramme de l'Etat de Vaud
+[^19]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^20]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^21]: Code civil suisse du 10 décembre 1907, RS 210
+[^22]: Loi du 10.12.1991 sur les routes (BLV 725.01)
