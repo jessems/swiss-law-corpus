@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/4/1"
 title: "Gebührentarif für die Einwohnerkontrollen"
 lang: "de"
-version: "2008-11-25"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/1/versions/922/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/1/versions/1281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7303"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI C/4/1
 
 Gebührentarif für die Einwohnerkontrollen \*
 
-Vom 02.03.2004 (Stand 25.11.2008)
+Vom 02.03.2004 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -55,7 +55,7 @@ verordnet:
 
 - 1. \* …
 - 2. für die Ausstellung von (Jugend-) Fischereipatenten, pro Patent
-- 3. für den Einzug der Hundetaxen, pro Hundezeichen
+- 3. \* …
 
 ###### Art. 3
 
@@ -76,6 +76,7 @@ SBE IX/2 72
 | 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 6. | geändert | SBE XI/1 50 |
 | 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 7. | eingefügt | SBE XI/1 50 |
 | 25.11.2008 | 25.11.2008 | Art. 2 Abs. 1 | geändert | SBE XI/1 50 |
+| 17.09.2013 | 01.01.2014 | Art. 2 Abs. 1, 3. | aufgehoben | SBE 2013 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -90,6 +91,7 @@ SBE IX/2 72
 | Art. 1 Abs. 1, 7. | 25.11.2008 | 25.11.2008 | eingefügt | SBE XI/1 50 |
 | Art. 2 Abs. 1 | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
 | Art. 2 Abs. 1, 1. | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 366 |
+| Art. 2 Abs. 1, 3. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
 
 [^1]: GS I A/1/1
 [^2]: GS I C/21/2 (Neu: Art. 20 EG zum Registerharmonisierungsgesetz)
