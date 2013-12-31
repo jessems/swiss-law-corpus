@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "614.211"
-title: "Reglement über die kantonalen Spezialdienste der Volksschule"
+title: "Verordnung über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83227/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf-layout"
 ---
 
-# Reglement über die kantonalen Spezialdienste der Volksschule[^1]
+# Verordnung über die kantonalen Spezialdienste der Volksschule[^1]
 
 (Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 33 der Verordnung über die Volksschule vom 19. Oktober 2005[^2] und § 1 der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002,[^3]
+gestützt auf § 33 des Volksschulgesetzes vom 19. Oktober 2005[^2] und § 1 des Personal- und Besoldungsgesetzes für die Lehrpersonen an der Volksschule (PGL) vom 27. Juni 2002,[^3]
 
 beschliesst:
 
@@ -88,7 +88,7 @@ Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig 
 
 <sup>1</sup> Für die Angestellten der Abteilung Schulpsychologie und des Schulgesundheitsdienstes sowie für die Leitung der Abteilung Logopädie gilt das Personalrecht für das Kantonspersonal.
 
-<sup>2</sup> Für die Angestellten der Abteilung Logopädie und das Therapiepersonal an den kantonalen Sonderschulen gilt das Personalrecht für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Für die Angestellten der Abteilung Logopädie und das Therapiepersonal an den kantonalen Sonderschulen gilt das Personalrecht für die Lehrpersonen an der Volksschule, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
 
 ###### § 10[^11] Arbeitsverhältnis – a) Anstellungsbehörde
 
@@ -124,7 +124,7 @@ Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig 
 
 ###### § 16[^16] Einreihung
 
-Logopädinnen und Logopäden sowie das Therapiepersonal werden in die Lohnklasse Therapie (§ 35 Abs. 1 PBVL) eingereiht.
+Logopädinnen und Logopäden sowie das Therapiepersonal werden in die Lohnklasse Therapie (§ 35 Abs. 1 PGL) eingereiht.
 
 ###### § 17[^17]
 
@@ -152,17 +152,17 @@ Für die Angestellten der Abteilung Logopädie gilt die gleiche Spesenregelung w
 
 ###### § 22[^21]
 
-###### § 23 Aufhebung von Erlassen
+###### § 23[^22] Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^22] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^23] aufgehoben.
 
-###### § 24 Inkrafttreten
+###### § 24[^24] Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^23]
+<sup>1</sup> Dieser Erlass tritt am 1. August 2006 in Kraft.[^25]
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-# Anhang: Umschreibung der Richtposition Therapie (§ 35 Abs. 1 PBVL[^24])[^25]
+# Anhang: Umschreibung der Richtposition Therapie (§ 35 Abs. 1 PGL[^26])[^27]
 
 Funktion:
 
@@ -176,8 +176,8 @@ Ausbildung:
 - − Diplom für Psychomotorik-Therapie
 - − Diplom für Ergotherapie
 
-[^1]: GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c), vom 17. Juni 2008 (GS 22-14), vom 19. Juni 2012 (GS 23-40) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63h).
-[^2]: SRSZ 611.210.
+[^1]: GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c), vom 17. Juni 2008 (GS 22-14), vom 19. Juni 2012 (GS 23-40), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63h) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZSRSZ 611.210.
 [^3]: SRSZ 612.110.
 [^4]: Abs. 1 in der Fassung vom 17. Juni 2008.
 [^5]: Abs. 1 in der Fassung vom 18. Dezember 2012.
@@ -185,19 +185,21 @@ Ausbildung:
 [^7]: Überschrift, Einleitung, Bst. c, e und f (neu) in der Fassung vom 17. Juni 2008; Bst. a in der Fassung vom 18. Dezember 2012.
 [^8]: Aufgehoben am 17. Juni 2008.
 [^9]: Überschrift und Einleitung von Abs. 1 in der Fassung vom 17. Juni 2008.
-[^10]: Fassung vom 19. Juni 2012.
+[^10]: Abs. 1 in der Fassung vom 19. Juni 2012; Abs. 2 in der Fassung vom 17. Dezember 2013.
 [^11]: Fassung vom 19. Juni 2012.
 [^12]: Abs. 1 in der Fassung vom 19. Juni 2012.
 [^13]: Aufgehoben am 19. Juni 2012.
 [^14]: Aufgehoben am 19. Juni 2012.
 [^15]: Abs. 1 Bst. a in der Fassung vom und Abs. 2 neu eingefügt am 19. Juni 2012.
-[^16]: Fassung vom 19. Juni 2012.
+[^16]: Fassung vom 17. Dezember 2013.
 [^17]: Aufgehoben am 19. Juni 2012.
 [^18]: Fassung vom 19. Juni 2012.
 [^19]: Fassung vom 19. Juni 2012.
 [^20]: Fassung vom 19. Juni 2012.
 [^21]: Aufgehoben am 19. Juni 2012.
-[^22]: GS 20-348.
-[^23]: Abl 2006 1068; Änderungen vom 4. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2387), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327), vom 19. Juni 2012 am 1. August 2012 ( ABl 2012 1561) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
-[^24]: SRSZ 612.110.
-[^25]: Fassung vom 19. Juni 2012.
+[^22]: Fassung vom 17. Dezember 2013.
+[^23]: GS 20-348.
+[^24]: Fassung vom 17. Dezember 2013.
+[^25]: Abl 2006 1068; Änderungen vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327), vom 19. Juni 2012 am 1. August 2012 (Abl 2012 1561), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^26]: SRSZ 612.110.
+[^27]: Fassung vom 17. Dezember 2013.
