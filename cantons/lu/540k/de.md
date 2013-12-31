@@ -1,0 +1,236 @@
+---
+jurisdiction: "LU"
+number: "540k"
+title: "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I"
+lang: "de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540k/versions/2333/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11851"
+format: "lexwork"
+---
+
+540k
+
+Reglement<br>über den Zertifikatslehrgang «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics der Universität Luzern); CAS Forensics
+
+vom 26.06.2013 (Stand 01.01.2014)
+
+Der Universitätsrat der Universität Luzern,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
+beschliesst:
+
+# 1 Allgemeines
+
+###### § 1 Zweck
+
+<sup>1</sup> Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft.
+
+<sup>2</sup> Der Lehrgang vermittelt Kenntnisse und Fähigkeiten im Bereich der Strafverfolgung und der Strafuntersuchung.
+
+###### § 2 Gegenstand
+
+<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern».
+
+<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
+
+###### § 3 Leitung
+
+<sup>1</sup> Die Leitung des Lehrgangs (Studienleitung) liegt bei je einer Person aus der Wissenschaft und aus der Praxis.
+
+<sup>2</sup> Die Fakultätsversammlung betraut auf Vorschlag des Direktoriums der Staatsanwaltsakademie eine Professorin oder einen Professor für Strafrecht mit zeitlich unbefristeter Anstellung mit der wissenschaftlichen Leitung des Lehrgangs.
+
+<sup>3</sup> Das Direktorium der Staatsanwaltsakademie bestimmt auf Vorschlag der wissenschaftlichen Leitung den Leiter oder die Leiterin aus der Praxis. Dabei handelt es sich um eine Person mit Erfahrung in der Strafverfolgung oder am Gericht.
+
+<sup>4</sup> Die Studienleitung kümmert sich um Fragen des Studienbetriebs wie:
+
+- 1. Vorschlag von Kursleiterinnen und Kursleitern sowie Dozierenden,
+- 2. Vorschlag der Kursthemen und des Fächerkatalogs,
+- 3. Aus- und Überarbeitung von Wegleitungen und Reglementen,
+- 4. Qualitätssicherung und Qualitätsentwicklung,
+- 5. Kontakt mit den Kursleiterinnen und Kursleitern sowie Dozierenden,
+- 6. Ansprechpartner für Studierende,
+- 7. Organisation des Studienbetriebs (zusammen mit dem Geschäftsführer oder der Geschäftsführerin und dem Sekretariat).
+
+<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder Genehmigung durch die Geschäftsleitung der Staatsanwaltsakademie.
+
+# 2 Zulassung
+
+###### § 4 Adressaten
+
+<sup>1</sup> Der Lehrgang richtet sich an Personen mit aktueller oder künftiger Tätigkeit im Bereich der Strafverfolgung und der Strafuntersuchung.
+
+<sup>2</sup> Vorausgesetzt wird ein abgeschlossenes juristisches Lizentiats-, Bachelor- oder Masterstudium an einer Universität oder Fachhochschule oder ein Anwaltspatent.
+
+<sup>3</sup> Über Ausnahmen bei gleichwertiger Qualifikation (Aufnahme «sur dossier») entscheidet das Direktorium der Staatsanwaltsakademie auf Vorschlag der Studienleitung.
+
+###### § 5 Anmeldung
+
+<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat der Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken.
+
+<sup>2</sup> Der Anmeldung sind folgende Unterlagen beizulegen:
+
+- a. Anmeldeformular,
+- b. Lebenslauf,
+- c. Abschlusszeugnisse,
+- d. allenfalls Nachweis der gleichwertigen Qualifikation gemäss § 4 Absatz 3.
+
+###### § 6 Entscheid über die Zulassung
+
+<sup>1</sup> Je Lehrgang werden in der Regel 40 Teilnehmerinnen und Teilnehmer zugelassen.
+
+<sup>2</sup> Über die Aufnahme in den Lehrgang entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
+
+<sup>3</sup> Ein Anspruch auf Zulassung besteht nicht; ein abweisender Entscheid bedarf keiner Begründung.
+
+###### § 7 Rückzug der Anmeldung und vorzeitige Beendigung
+
+<sup>1</sup> Der Rückzug der Anmeldung zum Lehrgang und dessen vorzeitige Beendigung sind der Studienleitung schriftlich mitzuteilen.
+
+<sup>2</sup> Wer den Lehrgang vorzeitig abbricht oder die Anmeldung innerhalb von zwei Monaten vor Kursbeginn zurückzieht, hat die gesamten Kosten des Lehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe, wie zum Beispiel Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. Die Studienleitung entscheidet darüber abschliessend.
+
+# 3 Lehrgang
+
+###### § 8 Durchführungsort und Durchführungssprache
+
+<sup>1</sup> Die Kurse des Lehrgangs werden an der Universität Luzern oder studienbedingt an anderen Orten durchgeführt. Die Unterrichtssprache ist Deutsch.
+
+###### § 9 Kurse
+
+<sup>1</sup> Der Lehrgang besteht aus Kursen zu Themen des Straf- und Strafverfahrensrechts sowie zur Strafverfahrensführung. Im Vordergrund steht der erste Zugriff.
+
+<sup>2</sup> Dabei werden in der Regel folgende Themen behandelt: Erster Zugriff – Grundlagen; Pikettsituation – mit offener und verdeckter Ermittlung; Einvernahme – Protokoll – Beweis; CSI – Kriminalistik und Kriminaltechnik; Vorverfahren – vertieft; Rechtsmedizin und Rechtspsychiatrie; Erster Zugriff – Einsatzübung.
+
+<sup>3</sup> Ein Kurs dauert in der Regel zweieinhalb Tage und hat einen Umfang von 20 bis 22 Lektionen. Die Kurse werden in Form von Referaten, Diskussionen, Gruppenarbeiten und Übungen durchgeführt. Sie beginnen jeweils am Donnerstagmorgen und enden am Samstagmittag oder -nachmittag. Für jeden Kurs wird eine Vor- und Nachbereitung im Umfang von drei Vierteln der Kursdauer erwartet.
+
+<sup>4</sup> Der Lehrgang erstreckt sich in der Regel über maximal sieben Monate.
+
+<sup>5</sup> Ein erfolgreiches Absolvieren des Lehrgangs setzt den Besuch aller sieben Kurse voraus. Dispensationen für einzelne Kurse können nicht erteilt werden.
+
+<sup>6</sup> Dispensationen für einzelne Lektionen können im maximalen Umfang von 20 Prozent der Lektionen durch die Studienleitung erteilt werden. Sie führen nicht zu einer Ermässigung der Kursgelder.
+
+<sup>7</sup> Näheres wird in der Wegleitung geregelt.
+
+###### § 10 Kreditpunktesystem
+
+<sup>1</sup> Der Lehrgang ist mit 10 Kreditpunkten (ECTS) versehen.
+
+# 4 Leistungsnachweise
+
+###### § 11 Zweck und Prüfungsstoff
+
+<sup>1</sup> Am Ende des Lehrgangs findet eine Schlussprüfung statt. Sie zielt darauf ab, den Nachweis zu erbringen, dass die Teilnehmerinnen und Teilnehmer das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete Fragestellungen in der Lage sind.
+
+<sup>2</sup> Der Prüfungsstoff setzt sich aus der bis zum Prüfungstag unterrichteten Materie zusammen.
+
+###### § 12 Art der Prüfung
+
+<sup>1</sup> Die Prüfung wird schriftlich abgelegt. Einzelheiten regelt die Wegleitung.
+
+<sup>2</sup> Als Hilfsmittel sind amtliche Ausgaben von Gesetzen, Verordnungen oder Reglementen zugelassen. Die Studienleitung kann weitere Unterlagen für zulässig erklären.
+
+###### § 13 Zulassung zur Prüfung
+
+<sup>1</sup> Zur Prüfung werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben.
+
+###### § 14 Bestehen, Nichtbestehen und Wiederholen der Schlussprüfung
+
+<sup>1</sup> Der Lehrgang ist mit Bestehen der Schlussprüfung erfolgreich absolviert (passed/failed). Die Prüfungsergebnisse werden den Absolventinnen und Absolventen schriftlich mitgeteilt.
+
+<sup>2</sup> Bei Nichtbestehen der Schlussprüfung kann sie einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2.
+
+<sup>3</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die besuchten Kurse.
+
+<sup>4</sup> Teilnehmerinnen und Teilnehmer, deren Schlussprüfung als ungenügend bewertet wird, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+
+<sup>5</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
+
+###### § 15 Verhinderung
+
+<sup>1</sup> Wer ohne wichtigen Grund der Schlussprüfung fernbleibt, hat sie nicht bestanden.
+
+<sup>2</sup> Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen.
+
+<sup>3</sup> Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für die Prüfung fest. Sie findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt. Der Stoffumfang richtet sich nach § 11 Absatz 2.
+
+###### § 16 Ausstellung und Verleihung der Abschlussausweise
+
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
+
+<sup>2</sup> Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des Rektors oder der Rektorin.
+
+###### § 17 Qualitätssichernde Massnahmen
+
+<sup>1</sup> Neben der Kontrolle des gesamten Lehrgangs durch die Studienleitung wird die Qualität der Kurse folgendermassen gesichert:
+
+- a. Die Auswahl der Kursleiterinnen und Kursleiter erfolgt durch die Studienleitung.
+- b. Jeder Kurs wird als Ganzes evaluiert.
+- c. Die Dozierenden werden evaluiert.
+- d. Die Schlussprüfung wird evaluiert.
+
+# 5 Kosten des Lehrgangs
+
+###### § 18 Höhe
+
+<sup>1</sup> Die Kursgelder für den Lehrgang werden vom Direktorium in Absprache mit dem Vorstand des Vereins CCFW auf Vorschlag der Geschäftsleitung festgelegt; die Genehmigung durch den Rektor oder die Rektorin bleibt vorbehalten. Sie werden mit der jeweiligen Ausschreibung veröffentlicht.
+
+<sup>2</sup> Die Kursgelder decken die Kosten für den Besuch der einzelnen Kurse, die Kursunterlagen und die von der Kursleitung abgegebene Literatur.
+
+<sup>3</sup> Die Diplom- und Prüfungsgebühren betragen 600 Franken.
+
+<sup>4</sup> Die Gebühr für die Wiederholungsprüfung beträgt 400 Franken.
+
+<sup>5</sup> Bei Abbruch der Ausbildung besteht kein Anspruch auf Rückerstattung von Kursgeldern. Beim Vorliegen triftiger Gründe kann die Studienleitung eine verhältnismässige Reduktion bewilligen.
+
+###### § 19 Fälligkeit
+
+<sup>1</sup> Die Kursgelder und Gebühren sind im Voraus zahlbar.
+
+<sup>2</sup> Die Studienleitung setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen.
+
+# 6 Sonstiges
+
+###### § 20 Entschädigung der Dozierenden
+
+<sup>1</sup> Die Entschädigung der Dozierenden wird in der Wegleitung geregelt.
+
+###### § 21 Verteilung eines Überschusses
+
+<sup>1</sup> Ein Überschuss ist vorhanden, wenn die Kosten (inkl. Strukturkosten der Zentralen Dienste) mehr als gedeckt sind.
+
+<sup>2</sup> Vom Überschuss werden 25 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziffer 9 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke. Der Rest wird folgendermassen aufgeteilt:
+
+- a. 20 Prozent für die Fakultät,
+- b. 80 Prozent zur Verfügung der Staatsanwaltsakademie; dieser Betrag ist für die in Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke zu verwenden.
+
+<sup>3</sup> Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt wird.
+
+# 7 Schlussbestimmungen
+
+###### § 22 Verwaltungsbeschwerde
+
+<sup>1</sup> Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^2] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2014 in Kraft. Es ist zu veröffentlichen.
+
+G 2013 365
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 26.06.2013 | 01.01.2014 | Erstfassung | G 2013 365 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 26.06.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 365 |
+
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 40
