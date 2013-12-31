@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.200"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83279/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16862"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ c) das Kind sich dauernd im Ausland aufhält;
 d) die Unterhaltsvereinbarung ohne behördliche Mitwirkung zustande gekommen ist;
 e) die Eltern zusammenwohnen;
 f) die erforderlichen Auskünfte vorenthalten werden.
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -110,31 +110,29 @@ III. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird § 6 Buchstabe d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5 aufgehoben.
-§ 10
+§ 10 6
 
-Volksabstimmung
+Referendum
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 
 380.200
-§ 11
-1
+§ 11 7
 
-Inkrafttreten, Vollzug
+Publikation, Inkrafttreten
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-
-6
-
-Er wird mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen Vorschriften.
-
+Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
+Gesetzsammlung aufgenommen.
 2
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 8
+1
 
 1
 
-GS 17-552 mit Änderung vom 14. September 2011 (Einführungsgesetz zum schweizerischen
-Zivilgesetzbuch, GS 23-14h).
+GS 17-552 mit Änderungen vom 14. September 2011 (Einführungsgesetz zum schweizerischen
+Zivilgesetzbuch, GS 23-14h) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 22. September 1985 mit 12 997 Ja gegen 12 879
 Nein (Abl 1985 838).
@@ -145,10 +143,15 @@ Fassung vom 14. September 2011.
 5
 SRSZ 210.100.
 6
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+7
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+8
 
-Am 1. Januar 1987 in Kraft getreten (GS 17-554); Änderung vom 14. September 2011 am 1.
-Januar 2013 (Abl 2012 2962) in Kraft getreten.
+Am 1. Januar 1987 in Kraft getreten (GS 17-554); Änderungen vom 14. September 2011 am 1.
+Januar 2013 (Abl 2012 2962) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
