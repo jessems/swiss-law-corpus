@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "811.15"
-title: "Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2013"
+title: "Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78289/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/78294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15707"
 format: "pdf"
 ---
@@ -14,27 +14,22 @@ Gesetzessammlung des Kantons St.Gallen
 811.15
 
 Regierungsbeschluss
-über Tarife der Quellensteuer für die Steuerperiode 2013
-vom 4. Dezember 2012 (Stand 1. Januar 2013)
+über Tarife der Quellensteuer für die Steuerperiode 2014
+vom 3. Dezember 2013 (Stand 1. Januar 2014)
 
-Die Regierung des Kantons St.Gallen
+Die Regierung des Kantons St. Gallen
 erlässt
-in Anwendung von Art. 107, Art. 108 Abs. 1 und Abs. 2 und Art. 109 des Steuergesetzes vom 9. April 19981 sowie von Art. 55 und Art. 56 der Steuerverordnung
-vom 20. Oktober 19982
-als Beschluss:3
+in Anwendung von Art. 107, Art. 108 Abs. 1 und Abs. 2 und Art. 109 des Steuergesetzes vom 9. April 19981 sowie von Art. 55 und 56 der Steuerverordnung vom
+20. Oktober 19982
+als Beschluss: 3
 Art. 1
+Die Quellensteuer auf Einkünften von natürlichen Personen wird erhoben:
+a) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, nach dem Tarif A4 2014;
+b) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, nach dem Tarif B5 2014;
+c) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, nach dem Tarif C6 2014;
+d) für Personen mit Nebenerwerbseinkünften oder Ersatzeinkünften nach Art.
+109 des Steuergesetzes 7 nach dem Tarif D8 2014;
 1
-
-Die Quellensteuer auf Einkünften von natürlichen Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton wird erhoben:
-a) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. a der Steuerverordnung4 nach
-dem Tarif A5 2013 (mit und ohne Kirchensteuer);
-b) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. b der Steuerverordnung6 nach
-dem Tarif B7 2013 (mit und ohne Kirchensteuer);
-c) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. c der Steuerverordnung8 nach
-dem Tarif C9 2013 (mit und ohne Kirchensteuer);
-d) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. d und e der Steuerverordnung 10
-zu einem Satz von 9 Prozent der steuerbaren Einkünfte nach dem Tarif D
-2013.
 
 1
 2
@@ -44,43 +39,89 @@ zu einem Satz von 9 Prozent der steuerbaren Einkünfte nach dem Tarif D
 6
 7
 8
-9
-10
 
 sGS 811.1.
 sGS 811.11.
-Im Amtsblatt veröffentlicht am 17. Dezember 2012, ABl 2012, 3804; in Vollzug ab 1. Januar
-2013.
-sGS 811.11.
-In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Materialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
-sGS 811.11.
-In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Materialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
-sGS 811.11.
-In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Materialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
-sGS 811.11.
+Im Amtsblatt veröffentlicht am 16. Dezember 2013, ABl 2013, 3435; in Vollzug ab 1. Januar 2014.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+sGS 811.1.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
 
-nGS 48–42
+nGS 2014-023
 
 811.15
-Art. 2
-1
+e)
 
-Steuerpflichtig nach Art. 55 Abs. 1 Bst. d der Steuerverordnung ist, wessen wöchentliche Arbeitszeit weniger als 15 Stunden und wessen monatliches Bruttoeinkommen weniger als Fr. 2000.– beträgt.
-Art. 3
-1
+für Personen, die im vereinfachten Abrechnungsverfahren nach den Artikeln
+122bis bis 122quater des Steuergesetzes9 besteuert werden, nach dem Tarif E10
+2014;
+f) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen
+im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache
+bestreiten, nach dem Tarif H11 2014;
+g) für Grenzgängerinnen und Grenzgänger aus Deutschland 12, welche die Voraussetzungen für den Tarifcode A erfüllen, nach dem Tarif L13 2014;
+h) für Grenzgängerinnen und Grenzgänger aus Deutschland 14, welche die Voraussetzungen für den Tarifcode B erfüllen, nach dem Tarif M15 2014;
+i) für Grenzgängerinnen und Grenzgänger aus Deutschland 16, welche die Voraussetzungenfür den Tarifcode C erfüllen, nach dem Tarif N17 2014;
+k) für Grenzgängerinnen und Grenzgänger aus Deutschland 18, welche die Voraussetzungen für den Tarifcode D erfüllen, nach dem Tarif O19 2014;
+l) für Grenzgängerinnen und Grenzgänger aus Deutschland 20, welche die Voraussetzungen für den Tarifcode H erfüllen, nach dem Tarif P21 2014.
 
-Der Regierungsbeschluss über Tarife der Quellensteuer vom 13. Dezember 201111
-wird aufgehoben.
-Art. 4
-1
-
-Dieser Erlass wird ab 1. Januar 2012 angewendet.
-
+9
+10
 11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
 
 2
 
-nGS 47–26
+sGS 811.1.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen und vom Vermögen (DBA-D); 0.672.913.62.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen und vom Vermögen (DBA-D); 0.672.913.62.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen und vom Vermögen (DBA-D); 0.672.913.62.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen und vom Vermögen (DBA-D); 0.672.913.62.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
+Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der
+Steuern vom Einkommen und vom Vermögen (DBA-D); 0.672.913.62.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim kantonalen Steueramt, Ma terialzentrale, Davidstrasse 41, 9001 St.Gallen, oder über www.steuern.sg.ch.
+
+811.15
+Art. 2
+Der Regierungsbeschluss über Tarife der Quellensteuer vom 4. Dezember 2012 22
+wird aufgehoben.
+1
+
+Art. 3
+1
+
+Dieser Erlass wird ab 1. Januar 2014 angewendet.
+
+22
+
+nGS 48–42 (sGS 811.15).
+
+3
 
 811.15
 
@@ -92,22 +133,24 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-48–42
+2014-023
 
 Erlassdatum Vollzugsbeginn
-04.12.2012
-01.01.2013
+03.12.2013
+01.01.2014
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-04.12.2012
-01.01.2013
+Erlassdatum Vollzugsbeginn
+03.12.2013
+01.01.2014
+
+4
+
+Bestimmung
 Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-48–42
-
-3
+2014-023
