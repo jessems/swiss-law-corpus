@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.112"
 title: "Geschäftsordnung für den Regierungsrat"
 lang: "de"
-version: "1987-01-16"
-source: "https://www.lexfind.ch/tolv/83604/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16926"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 29 der Verordnung vom 27. November 1986 über die Organisation des Regierungsrates und der kantonalen Verwaltung,[^2]
+gestützt auf § 29 des Regierungs- und Verwaltungsorganisationsgesetzes vom 27. November 1986,[^2]
 
 beschliesst:
 
@@ -57,7 +57,7 @@ Der Regierungsrat kann Beamte und ausserhalb der Verwaltung stehende Sachkundige
 
 ###### § 7 Ausstand
 
-<sup>1</sup> Haben Mitglieder des Regierungsrates oder der Staatsschreiber nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege in den Ausstand zu treten, nehmen sie an der Vorbereitung, Beratung und Beschlussfassung des betreffenden Geschäftes nicht teil.
+<sup>1</sup> Haben Mitglieder des Regierungsrates oder der Staatsschreiber nach den Bestimmungen des Verwaltungsrechtspflegegesetzes in den Ausstand zu treten, nehmen sie an der Vorbereitung, Beratung und Beschlussfassung des betreffenden Geschäftes nicht teil.
 
 <sup>2</sup> Über ein streitiges Ausstandsbegehren entscheidet der Regierungsrat in Abwesenheit des Betroffenen.
 
@@ -117,9 +117,9 @@ Der Regierungsrat kann Beamte und ausserhalb der Verwaltung stehende Sachkundige
 
 Die Beratung der Geschäfte erfolgt in freier Diskussion.
 
-###### § 16 Abstimmungsverfahren
+###### § 16[^3] Abstimmungsverfahren
 
-Auf das Verfahren bei Wahlen und Abstimmungen finden sinngemäss die Bestimmungen der Geschäftsordnung des Kantonsrates Anwendung. § 13 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung bleibt vorbehalten.
+Auf das Verfahren bei Wahlen und Abstimmungen finden sinngemäss die Bestimmungen der Geschäftsordnung des Kantonsrates Anwendung. § 13 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung[^4] bleibt vorbehalten.
 
 # IV. Protokoll
 
@@ -145,7 +145,10 @@ Das Protokoll wird an einer folgenden Sitzung aufgelegt. Es gilt als genehmigt, 
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 16. Januar 1987 in Kraft.
+<sup>2</sup> Sie tritt am 16. Januar 1987 in Kraft.[^5]
 
-[^1]: GS 17-647.
+[^1]: GS 17-647 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 143.110.
+[^3]: Fassung vom 17. Dezember 2013.
+[^4]: SRSZ 143.110.
+[^5]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
