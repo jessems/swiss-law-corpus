@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "144.111"
-title: "Vollzugsverordnung zur Verordnung über den Finanzhaushalt"
+title: "Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/81810/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über den Finanzhaushalt[^1]
+# Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt (FHV)[^1]
 
 (Vom 23. Dezember 1986)
 
 Der Regierungsrat das Kantons Schwyz,
 
-gestützt auf § 40 Abs. 3 der Verordnung über den Finanzhaushalt vom 22. Oktober 1986,[^2]
+gestützt auf § 40 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986,[^2]
 
 beschliesst:
 
@@ -159,19 +159,11 @@ Die Anlagen des Finanzvermögens umfassen die festverzinslichen Wertpapiere, Dar
 
 <sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
 
-- a) flüssige Mittel und Guthaben:
-
-Nominalwert;
-
+- a) flüssige Mittel und Guthaben: Nominalwert;
 - b) festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert; bei Gefährdung der Kapitalrückzahlung ist die Bewertung dem Risiko anzupassen;
 - c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel werden zum Ertragswert bei einem Zinsfuss von 5 Prozent kapitalisiert; zur Vermeidung ständiger oder übermässiger Bewertungsschwankungen kann die Finanzverwaltung die Bewertung abweichend vom Jahresschlusskurs festsetzen;
-- d) Liegenschaften:
-
-Anschaffungswert;
-
-- e) Vorräte:
-
-Anschaffungswert.
+- d) Liegenschaften: Anschaffungswert;
+- e) Vorräte: Anschaffungswert.
 
 <sup>2</sup> Allfällige Wertberichtigungen sind über die Laufende Rechnung zu verbuchen.
 
@@ -255,9 +247,7 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
   - - Ehrenkosten über Fr. 5 000.–;
   - - Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
 - b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von Projektaufträgen, Gutachten und Studien über Fr. 10 000.– müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergebungen mit niedrigerem Auftragswert vorbehalten.
-- c) die Gerichte:
-
-Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
+- c) die Gerichte: Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
 
 <sup>2</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
 
@@ -334,9 +324,9 @@ Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Fina
 
 <sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^6]
 
-[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130) und vom 9. Februar 2010 (GS 22-93).
+[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 144.110.
 [^3]: Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
 [^4]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
 [^5]: GS 16-364, 16-857.
-[^6]: Änderungen vom 12. Juni 2007 sind am 1. Juli 2007 (Abl 2007 1090) und vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386) in Kraft getreten.
+[^6]: Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
