@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.2"
 title: "Verordnung über die Rückerstattung der Verrechnungssteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129145/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22999"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Verordnung
 (vom 17. Dezember 1997)1
 I. Behörden
 § 1. 1 Der Vollzug des Bundesgesetzes über die Verrechnungs- Organisation
-steuer wird dem kantonalen Steueramt, den Gemeindesteuerämtern
-und den Rekurskommissionen übertragen.
+steuer3 wird dem kantonalen Steueramt, den Gemeindesteuerämtern
+und dem Steuerrekursgericht übertragen.7
 2 Die Aufsicht richtet sich nach dem Steuergesetz vom 8. Juni 19972.
 § 2. 1 Das kantonale Steueramt leitet das Verfahren über die Kantonales
 Rückerstattung der Verrechnungssteuer. Es ist insbesondere zuständig Steueramt
@@ -33,8 +33,8 @@ c. die Abrechnung mit den Gemeindesteuerämtern und mit der Eidgenössischen Ste
 von § 107 Abs. 2 Steuergesetz vom 8. Juni 19972, auch den Gemeindesteuerämtern alle Aufgaben und Befugnisse zu, welche durch das Bundesrecht dem kantonalen Verrechnungssteueramt zugewiesen sind.
 § 3. Die Gemeindesteuerämter vollziehen die Verrechnung und Gemeindesteuerämter
 Barrückerstattung. Sie rechnen mit dem kantonalen Steueramt ab.
-§ 4. Die Rekurskommissionen amten nach Massgabe ihrer Zu- Rekursständigkeit für die Einschätzung zu den Staats- und Gemeindesteuern kommissionen
-als kantonale Rekurskommission für die Verrechnungssteuer.
+§ 4.7 Das Steuerrekursgericht ist die kantonale Rekurskommis- Steuerrekursgericht
+sion für die Verrechnungssteuer.
 
 II. Rückerstattung durch Verrechnung
 § 5. Unterliegt der Antragsteller am 1. Januar des auf das Fällig- Grundsatz
@@ -42,7 +42,7 @@ keitsjahr folgenden Kalenderjahres aufgrund persönlicher Zugehörigkeit der Ste
 mit den Staats- und Gemeindesteuern der an diesem Tag beginnenden
 Steuerperiode verrechnet.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 1
 
@@ -120,8 +120,9 @@ a. mit dem Einschätzungsentscheid für die mit dem Fälligkeitsjahr
 übereinstimmende Steuerperiode,
 b. mit der Schlussrechnung in den Fällen, in denen kein Einschätzungsentscheid zugestellt wird.
 3 Die Eröffnung kann ausnahmsweise auch mit dem Einschätzungsentscheid für die auf das Fälligkeitsjahr folgende Steuerperiode erfolgen.
-§ 13. Für das Verfahren, einschliesslich eines an den Entscheid Verfahrensanschliessenden Einspracheverfahrens und des Verfahrens vor der vorschriften
-kantonalen Rekurskommission, sind die Bestimmungen des Steuergesetzes vom 8. Juni 19972 sinngemäss anwendbar.
+§ 13.7 Für das Verfahren, einschliesslich eines an den Entscheid Verfahrensanschliessenden Einspracheverfahrens und des Verfahrens vor dem vorschriften
+Steuerrekursgericht, sind die Bestimmungen des Steuergesetzes vom
+8. Juni 19972 sinngemäss anwendbar.
 § 14. Über den Rückerstattungsanspruch kann ausnahmsweise Besonderer
 Entscheid
 auch ein besonderer Entscheid getroffen werden.
@@ -131,9 +132,9 @@ eines besonderen Entscheids
 § 15. 1 Eine Einsprache gegen einen besonderen Entscheid ist b. Einsprache
 innert 30 Tagen nach der Eröffnung des Entscheids beim kantonalen und Beschwerde
 Steueramt einzureichen. Über die Einsprache entscheidet das kantonale Steueramt.
-2 Eine Beschwerde gegen den Einspracheentscheid ist innert 30 Tagen nach der Eröffnung des Entscheids bei der kantonalen Rekurskommission einzureichen.
+2 Eine Beschwerde gegen den Einspracheentscheid ist innert 30 Tagen nach der Eröffnung des Entscheids beim Steuerrekursgericht einzureichen.7
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 3
 
@@ -204,8 +205,10 @@ LS 631.1.
 seit 1. August 2010.
 6 Fassung gemäss RRB vom 7. November 2012 (OS 67, 614; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+7 Fassung gemäss RRB vom 28. August 2013 (OS 68, 384; ABl 2013-09-13). In
+Kraft seit 1. Januar 2014.
 2
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 5
