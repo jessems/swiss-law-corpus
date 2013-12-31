@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Ordinanza del DFGP del 10 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ-DFGP)"
 short: "OIQ-DFGP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFGP
 sulle indicazioni di quantità nella vendita di merce sfusa
 e sugli imballaggi preconfezionati
 (OIQ-DFGP)
-del 10 settembre 2012 (Stato 1° gennaio 2013)
+del 10 settembre 2012 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 3 capoverso 4, 5 capoverso 2, 8 capoverso 3, 10 capoversi 3 e 4,
@@ -79,7 +79,7 @@ RS 941.204
 941.204.1
 Art. 2
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Vendita al pezzo
 (art. 5 cpv. 2 OIQ)
@@ -250,7 +250,7 @@ RS 817.0
 941.204.1
 Art. 9
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Controllo degli imballaggi preconfezionati contenenti la stessa
 quantità nominale
@@ -322,9 +322,9 @@ federale di metrologia (METAS), 3003 Berna-Wabern.
 
 941.204.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 2
+Allegato 26
 (art. 2 lett. f)
 
 Vendita al pezzo di frutta e verdura
@@ -332,6 +332,8 @@ Vendita al pezzo di frutta e verdura
 
 Frutta e verdura ammessa in ogni caso alla vendita al pezzo
 La seguente frutta e verdura è ammessa in ogni caso alla vendita al pezzo:
+
+6
 
 6
 
@@ -361,13 +363,14 @@ tamarindo
 Agrumi
 
 pompelmo
-pomelo
 lime
+pomelo
 sweetie
 limone
 
 Erbe aromatiche
 
+mazzo di erbe aromatiche
 erbe aromatiche nel vaso
 
 Verdura
@@ -375,30 +378,44 @@ Verdura
 carciofo
 mazzo di carote
 cetriolo
-aglio
-rapa
-peperoni
+
+Nuovo testo giusta il n. I cpv. 1 dell’O del DFGP del 18 nov. 2013, in vigore dal
+1° gen. 2014 (RU 2013 4539).
 
 Indicazioni di quantità nella vendita di merce sfusa
 e sugli imballaggi preconfezionati. O del DFGP
 
 941.204.1
 
+aglio
+rapa
+peperone
 caldo verde portoghese
 grelos portoghese
+mazzo di ravanelli
+insalata verde come batavia, foglia di quercia,
+iceberg, endivia, lattuga cappuccina, lattuga
+romana, lollo
+cavolfiore
 twin (1 cavolfiore e un broccolo)
 twin (1 cavolfiore e un romanesco)
 granoturco dolce
 mazzo di cipolle fresche (3 pezzi)
 cipolla
 treccia di cipolle
-Zucca
+
 2
+
+Zucca
 
 zucca di diverse forme
 
-Frutta e verdura destinata al consumo immediato e ammessa
-alla vendita al pezzo
+Meloni
+
+melone, eccetto l’anguria
+
+Frutta e verdura destinata al consumo immediato e ammessa alla
+vendita al pezzo
 Oltre alla frutta e verdura elencata al numero 1, è ammessa alla vendita al
 pezzo anche la frutta e verdura destinata al consumo immediato.
 
@@ -406,9 +423,9 @@ pezzo anche la frutta e verdura destinata al consumo immediato.
 
 941.204.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 3
+Allegato 37
 (art. 6)
 
 Imballaggi preconfezionati di merce con peso sgocciolato
@@ -418,8 +435,9 @@ Apparecchiatura
 
 1.1
 
-Per determinare il peso sgocciolato occorre utilizzare setacci d’analisi conformi alla raccomandazione dell’Organizzazione internazionale di metrologia legale (raccomandazione OIML) R 87 (edizione 2004)6, con maglie
-larghe 2,5 mm e un filo spesso 1,12 mm.
+Per determinare il peso sgocciolato occorre utilizzare setacci d’analisi
+conformi alla raccomandazione dell’Organizzazione internazionale di metrologia legale (raccomandazione OIML) R 87 (edizione 2004)8 con maglie
+larghe 2,5 mm e un filo spesso 1,0 mm.
 
 1.2
 
@@ -475,13 +493,16 @@ I periodi durante i quali devono essere adempiti i requisiti previsti
 all’articolo 22 capoverso 1 OIQ sono retti dalla raccomandazione OIML 87
 allegato C (edizione 2004).
 
-6
-
-Le raccomandazioni sono consultabili all’indirizzo Internet www.oiml.org/publications.
-Informazioni sulle raccomandazioni OIML possono essere richieste all’Istituto federale di
-metrologia (METAS), 3003 Berna-Wabern.
+7
+8
 
 8
+
+Aggiornato dal n. I cpv. 2 dell’O del DFGP del 18 nov. 2013, in vigore dal
+1° gen. 2014 (RU 2013 4539).
+Le raccomandazioni sono disponibili in francese sul sito
+www.oiml.org/fr/publications/recommendations. L’Istituto nazionale di metrologia
+(METAS), 3003 Berna-Wabern fornisce informazioni sulle raccomandazioni dell’OIML.
 
 Indicazioni di quantità nella vendita di merce sfusa
 e sugli imballaggi preconfezionati. O del DFGP
@@ -494,16 +515,16 @@ Valgono in particolare i seguenti periodi:
 – per frutta e verdura e altre derrate alimentari vegetali: 30 giorni dopo la
 sterilizzazione fino alla scadenza della data di conservazione minima;
 – per prodotti contenenti pesce salato, marinate contenenti prodotti ittici,
-gamberetti, molluschi e simili: 14 giorni dalla produzione;
+gamberetti, molluschi e simili, 2–14 giorni dalla produzione;
 – per insaccati piccoli e altri prodotti di carne: cinque giorni dopo la sterilizzazione fino alla scadenza della data di conservazione minima.
 
 9
 
 941.204.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 4
+Allegato 49
 (art. 7)
 
 Imballaggi preconfezionati di merce surgelata
@@ -511,9 +532,9 @@ Imballaggi preconfezionati di merce surgelata
 
 Apparecchiatura
 Per determinare il peso netto occorre utilizzare setacci d’analisi conforme
-alla raccomandazione dell’Organizzazione internazionale di metrologia
-legale (raccomandazione OIML) R 87 (edizione 2004)7 con maglie larghe
-2,5 mm e un filo spesso 1,12 mm.
+alla raccomandazione dell’ dell’Organizzazione internazionale di metrologia
+legale (raccomandazione OIML) R 87 (edizione 2004)10 con maglie larghe
+2,5 mm e un filo spesso 1,0 mm.
 
 2
 
@@ -566,24 +587,27 @@ su almeno due setacci delle stesse dimensioni.
 
 2.2.3
 
-Durante l’uso il setaccio deve essere inclinato di 17–20 gradi.
-
-2.2.4
-
-Il tempo di sgocciolamento è di due minuti.
-
-7
+9
+10
 
 10
 
-Le raccomandazioni sono consultabili all’indirizzo Internet www.oiml.org/publications.
-Informazioni sulle raccomandazioni OIML possono essere richieste all’Istituto federale di
-metrologia (METAS), 3003 Berna-Wabern.
+Durante l’uso il setaccio deve essere inclinato di 17–20 gradi.
+
+Aggiornato dal n. I cpv. 2 dell’O del DFGP del 18 nov. 2013, in vigore dal
+1° gen. 2014 (RU 2013 4539).
+Le raccomandazioni sono disponibili in francese sul sito
+www.oiml.org/fr/publications/recommendations. L’Istituto nazionale di metrologia
+(METAS), 3003 Berna-Wabern fornisce informazioni sulle raccomandazioni dell’OIML.
 
 Indicazioni di quantità nella vendita di merce sfusa
 e sugli imballaggi preconfezionati. O del DFGP
 
 941.204.1
+
+2.2.4
+
+Il tempo di sgocciolamento è di due minuti.
 
 2.3
 
@@ -615,7 +639,7 @@ Il tempo di sgocciolamento è di due minuti.
 
 941.204.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 5
 (art. 8)
@@ -900,7 +924,7 @@ naturale del peso del 2 per cento dal momento determinante.
 
 941.204.1
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 6
 (art. 9)
