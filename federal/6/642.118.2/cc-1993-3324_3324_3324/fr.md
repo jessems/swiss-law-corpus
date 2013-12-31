@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20120101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)1
-du 19 octobre 1993 (Etat le 1er janvier 2012)
+du 19 octobre 1993 (Etat le 1er janvier 2014)
 
 Le Département fédéral des finances (DFF),
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -28,41 +28,43 @@ d’impôt fédéral direct,
 arrête:
 
 Section 1
-Personnes physiques domiciliées ou en séjour en Suisse au regard
-du droit fiscal
+
+Travailleurs4
+
 Art. 1
 
 Barèmes pour les travailleurs
 
-1 La retenue de l’impôt à la source a lieu sur la base des barèmes pour
+1 Pour la retenue de l’impôt à la source, les barèmes suivants sont appliqués aux
 
+travailleurs énumérés ci-après:
 a.
 
-les personnes seules;
+barème A: personnes célibataires, divorcées, séparées judiciairement ou de
+fait ou veuves, qui ne vivent pas en ménage commun avec des enfants ou des
+personnes nécessiteuses;
 
 b.
 
-les personnes mariées et les contribuables traités de la même manière selon
-l’art. 214, al. 2, LIFD;
+barème B: couples mariés vivant en ménage commun, dont seul un conjoint
+exerce une activité lucrative;
 
 c.
 
-les époux exerçant tous deux une activité lucrative principale en Suisse
-(art. 86, al. 2, LIFD);
+barème C: couples mariés vivant en ménage commun, dont les deux
+conjoints exercent une activité lucrative;
 
 d.
 
-les contribuables exerçant une activité accessoire.
+barème D:
+1. personnes qui exercent une activité lucrative accessoire, pour les revenus provenant de cette activité,
+2. personnes qui perçoivent des revenus acquis en compensation au sens
+de l’art. 3 versés par l’assureur, pour ces revenus;
 
-2 Est déterminante pour la retenue d’impôt la situation au moment du paiement, du
+e.
 
-virement, de l’inscription au crédit ou de l’imputation de la prestation imposable.
-3 L’Administration fédérale des contributions établit les barèmes prévus à l’al. cor-
-
-respondant aux barèmes et aux déductions applicables pour la taxation annuelle
-(art. 212 à 214 LIFD). Pour déterminer le taux, les revenus périodiques réguliers
-sont convertis sur une année.
-4 …4
+barème E: personnes imposées selon la procédure simplifiée prévue aux
+art. 17a à 17d;
 
 RO 1993 3324
 1
@@ -73,20 +75,82 @@ RS 642.11
 3
 RS 642.118
 4
-Abrogé par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1055).
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 783).
 
 1
 
 642.118.2
-Art. 2
 
 Impôts
 
+f.
+
+barème F: frontaliers qui, conformément à l’accord du 3 octobre 1974 entre
+la Suisse et l’Italie relatif à l’imposition des travailleurs frontaliers et à la
+compensation financière en faveur des communes italiennes limitrophes5,
+vivent dans une commune italienne limitrophe et dont le conjoint travaille
+ailleurs qu’en Suisse;
+
+g.
+
+barème H: personnes célibataires, divorcées, séparées judiciairement ou de
+fait ou veuves, vivant en ménage commun avec des enfants ou des personnes
+nécessiteuses et qui assument l’essentiel de l’entretien de ces derniers;
+
+h.
+
+barème L: frontaliers au sens de la Convention du 11 août 1971 entre la
+Confédération suisse et la République fédérale d’Allemagne en vue d’éviter
+les doubles impositions en matière d’impôts sur le revenu et sur la fortune
+(CDI-D)6 qui remplissent les conditions pour l’octroi du barème A;
+
+i.
+
+barème M: frontaliers au sens de la CDI-D qui remplissent les conditions
+pour l’octroi du barème B;
+
+j.
+
+barème N: frontaliers au sens de la CDI-D qui remplissent les conditions
+pour l’octroi du barème C;
+
+k.
+
+barème O: frontaliers au sens de la CDI-D qui remplissent les conditions
+pour l’octroi du barème D;
+
+l.
+
+barème P: frontaliers au sens de la CDI-D qui remplissent les conditions
+pour l’octroi du barème H.7
+
+2 Est déterminante pour la retenue d’impôt la situation au moment du paiement, du
+
+virement, de l’inscription au crédit ou de l’imputation de la prestation imposable.
+3 L’Administration fédérale des contributions calcule les taux de chaque barème en
+
+fonction des barèmes et des déductions applicables pour l’impôt sur le revenu. Pour
+déterminer le taux, les revenus périodiques réguliers sont convertis sur une année.8
+4 …9
+
+Art. 2
+
 Réglementation des questions spéciales
 
-D’entente avec les cantons, l’Administration fédérale des contributions règle le
+1 D’entente avec les cantons, l’Administration fédérale des contributions règle le
+
 détail du calcul et de l’application des barèmes ainsi que du prélèvement de l’impôt
 à la source dans les cas spéciaux. Elle règle en particulier:
+
+5
+6
+7
+8
+9
+
+2
+
 a.
 
 la structure et l’étendue des barèmes ainsi que leur intégration dans les barèmes cantonaux;
@@ -95,6 +159,19 @@ b.
 
 le montant des déductions forfaitaires dont il doit être tenu compte dans les
 barèmes (art. 86, al. 1, LIFD);
+
+RS 0.642.045.43
+RS 0.672.913.62
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 783).
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 783).
+Abrogé par le ch. I de l’O du DFF du 23 mars 2001, avec effet au 1er janv. 2001
+(RO 2001 1055).
+
+Imposition à la source
+
+642.118.2
 
 c.
 
@@ -112,6 +189,15 @@ e.
 l’octroi individuel de déductions qui ne sont pas contenues dans le barème,
 mais prévues à l’art. 33 LIFD pour les cas sans procédure de taxation ordinaire ultérieure (art. 4, al. 1).
 
+2 A la demande des contribuables visés à l’art. 1, al. 1, soumis aux barèmes A, B, C
+
+ou H qui versent des contributions d’entretien, l’autorité fiscale peut, pour atténuer
+les cas de rigueur, prendre en compte, dans l’application des barèmes, les déductions
+pour enfants jusqu’à hauteur des contributions d’entretien.10
+3 Si, lors de l’application des barèmes, les contributions d’entretien ont été prises en
+
+compte conformément à l’al. 2, l’année suivante la dette fiscale effective est calculée
+d’office pour les contribuables soumis aux barèmes A, B, C ou H.11
 Art. 3
 
 Revenus acquis en compensation
@@ -143,13 +229,35 @@ les allocations journalières et les autres revenus acquis en compensation vers�
 versés par l’assureur et ne sont pas calculés sur la base du salaire assuré ou qui peuvent être attribués en supplément d’un éventuel revenu de l’activité lucrative sont
 imposés à la source au taux établi selon le ch. 1 de l’appendice.
 
-2
+10
+11
 
-Imposition à la source
+Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 783).
+Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 783).
 
-Art. 4
+3
 
 642.118.2
+Art. 3a12
+
+Impôts
+
+Obligation d’annoncer des employeurs
+
+1 Les employeurs doivent annoncer à l’autorité fiscale compétente l’engagement de
+
+personnes soumises à l’imposition à la source en vertu des art. 83, 91 ou 97 LIFD
+dans les huit jours suivant le début de leur occupation au moyen de la formule prévue à cet effet.
+2 Si le canton prévoit la possibilité de transmettre le décompte de l’impôt à la source
+
+par voie électronique, l’employeur peut procéder à l’annonce via le décompte mensuel.
+
+Section 1a
+Personnes physiques domiciliées ou en séjour en Suisse au regard
+du droit fiscal13
+Art. 4
 
 Taxation ordinaire ultérieure
 
@@ -159,10 +267,9 @@ figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al
 faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
 l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée n’est
 plus atteinte temporairement ou durablement.
-2 La taxation ordinaire ultérieure est réglée selon le système d’imposition en vigueur
+2 …14
 
-dans le canton de domicile. L’art. 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
-Art. 55
+Art. 515
 
 Passage de l’imposition à la source à la taxation ordinaire
 
@@ -182,6 +289,27 @@ d’un permis d’établissement.
 3 Si, au cours de la même période fiscale, un revenu est d’abord imposé à la source
 
 puis imposé selon la procédure ordinaire, ou vice-versa, le passage d’une imposition
+
+12
+13
+14
+15
+
+4
+
+Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 783).
+Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 783).
+Abrogé par le ch. I de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014
+(RO 2013 783).
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
+le 1er janv. 2001 (RO 2001 1055).
+
+Imposition à la source
+
+642.118.2
+
 à l’autre a, en ce qui concerne ce revenu, les mêmes effets qu’un transfert à l’étranger du domicile du contribuable ou qu’une élection de domicile en Suisse.
 Art. 6
 
@@ -202,17 +330,6 @@ Artistes, sportifs et conférenciers
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
 (al. 3), divisés par le nombre de jours de représentations et de répétitions.
-5
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
-le 1er janv. 2001 (RO 2001 1055).
-
-3
-
-642.118.2
-
-Impôts
-
 2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
 le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
 3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de
@@ -247,7 +364,12 @@ réserve des dispositions contraires des conventions de double imposition.
 
 à l’autre Etat, le débiteur de la prestation imposable se fera confirmer par écrit que le
 domicile du bénéficiaire est à l’étranger et le vérifiera périodiquement.
+5
+
+642.118.2
 Art. 11
+
+Impôts
 
 Bénéficiaires de prestations en capital domiciliés à l’étranger
 
@@ -259,9 +381,6 @@ source, conformément au ch. 3 de l’appendice.
 2 L’impôt à la source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la
 
 prestation en capital:
-
-4
-
 a.
 
 en fait la demande dans les trois ans depuis l’échéance de la prestation, et
@@ -271,8 +390,6 @@ b.
 joint à sa demande une attestation de l’autorité fiscale compétente de l’autre
 Etat contractant, certifiant qu’elle a connaissance du versement de ce capital.
 
-Imposition à la source
-
 Section 3
 
 Dispositions générales
@@ -281,30 +398,22 @@ Art. 12
 
 Perception minimale
 
-642.118.2
-
 L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
 n’atteignent pas les montants fixés au ch. 4 de l’appendice.
 Art. 13
 
 Commission de perception
 
-Pour sa collaboration, le débiteur de la prestation imposable reçoit une commission
+1 Pour sa collaboration, le débiteur de la prestation imposable reçoit une commission
+
 de perception (art. 88, al. 4, et 100, al. 3, LIFD) dont le taux et les modalités sont
 fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 % ni excéder 4 %
 du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de
 la nature et du montant des recettes imposables.
-Art. 13a6
+2 L’autorité fiscale compétente peut réduire ou supprimer la commission de percep-
 
-Obligation d’annoncer des employeurs
-
-1 Les employeurs qui engagent des personnes soumises à l’imposition à la source en
-
-vertu de l’art. 83 ou 91 LIFD ont l’obligation de les annoncer à l’autorité fiscale
-compétente, dans les huit jours suivant le début de leur occupation, au moyen de la
-formule prévue à cet effet.
-2 Ils peuvent les annoncer par voie électronique, si le canton compétent le prévoit.
-
+tion si le débiteur de la prestation imposable viole les obligations de procédure.16
+Art. 13a17
 Art. 14
 
 Compétence territoriale
@@ -318,6 +427,20 @@ encaissé le rétrocède au canton concerné.
 2 En accord avec les cantons concernés, le débiteur de la prestation imposable peut
 
 dans les cas se rapportant à l’alinéa premier, deuxième phrase, retenir l’impôt à la
+16
+17
+
+6
+
+Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 783).
+Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621). Abrogé par le ch. I
+de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014 (RO 2013 783).
+
+Imposition à la source
+
+642.118.2
+
 source en appliquant directement les tarifs du canton compétent et verser ensuite la
 retenue directement à ce canton.
 Art. 15
@@ -328,19 +451,7 @@ L’impôt perçu à la source est échu au moment du paiement, du virement, de
 l’inscription au crédit ou de l’imputation de la prestation imposable. Le prélèvement
 de l’impôt doit être opéré sans tenir compte d’éventuelles objections (art. 137 LIFD)
 ou de saisies de salaire.
-
-6
-
-Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621). Nouvelle teneur
-selon le ch. I de l’O du DFF du 4 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3163).
-
-5
-
-642.118.2
 Art. 16
-
-Impôts
 
 Restitution
 
@@ -360,7 +471,7 @@ avec le canton et sur la base de critères de calcul uniformes.
 
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
 
-Section 3a7 Procédure simplifiée selon l’art. 37a LIFD
+Section 3a18 Procédure simplifiée selon l’art. 37a LIFD
 Art. 17a
 
 Droit applicable
@@ -380,27 +491,28 @@ Paiement de l’impôt à la source par l’employeur
 
 1 Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
 
-survivants8 relatives à la procédure simplifiée s’appliquent par analogie au décompte
-et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
-2 Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas
-l’impôt, la caisse informe l’autorité fiscale du canton dans lequel l’employeur a son
-siège ou son domicile. L’autorité fiscale procède alors au recouvrement de l’impôt
-conformément à la législation sur les impôts.
-
-7
-8
-
-6
+survivants19 relatives à la procédure simplifiée s’appliquent par analogie au
+18
+19
 
 Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 373).
 RS 831.101
 
-Imposition à la source
-
-Art. 17d
+7
 
 642.118.2
+
+Impôts
+
+décompte et au versement de l’impôt à la source à la caisse de compensation AVS
+compétente.
+2 Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas
+l’impôt, la caisse informe l’autorité fiscale du canton dans lequel l’employeur a son
+siège ou son domicile. L’autorité fiscale procède alors au recouvrement de l’impôt
+conformément à la législation sur les impôts.
+
+Art. 17d
 
 Versement de l’impôt à la source aux autorités fiscales
 
@@ -411,34 +523,34 @@ Section 4
 
 Dispositions finales
 
-Art. 18
-
-Dispositions d’exécution
-
-Se fondant sur l’art. 102, al. 2, LIFD, l’Administration fédérale des contributions
-arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de
-l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle
-définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet
-et les délais à respecter.
+Art. 1820
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-7
+20
+
+8
+
+Abrogé par le ch. I de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014
+(RO 2013 783).
 
 642.118.2
 
-Impôts
+Imposition à la source
 
-Appendice9
-(art. 3, al. 3, 4, al. 1, 11, al. 1, et art. 12)
+Appendice21
+(art. 3, al. 3, 4, al. 1, 11, al. 1, 12 et 17)
 1.
 
-L’impôt à la source sur les revenus acquis en compensation selon l’art. 3,
-al. 3, OIS, est égal à 1 pour cent des prestations brutes.
+L’impôt à la source des personnes soumises au barème D est égal à 1 % des
+revenus bruts.
 
+1bis. Si le taux d’impôt des personnes soumises aux barèmes L, M, N, O ou P est
+de 4,5 %, la part de l’impôt fédéral direct correspond à 0,5 % des revenus
+bruts.
 2.
 
 La taxation ordinaire ultérieure a lieu conformément à l’art. 4, al. 1, OIS,
@@ -448,7 +560,7 @@ lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
 
 L’impôt à la source sur le montant brut de la prestation en capital selon
 l’art. 11, al. 1, OIS est calculé selon le barème suivant compte tenu des
-art. 38, 204 et 214 LIFD:
+art. 36, 38 et 204 LIFD:
 – sur les premiers
 – sur les
 – sur les
@@ -477,9 +589,7 @@ L’impôt à la source sur les prestations en capital supérieures à 900 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
-9
-
-8
+21
 
 L’impôt à la source n’est pas prélevé conformément à l’art. 12 OIS, lorsque
 les revenus bruts imposables sont inférieurs à:
@@ -508,5 +618,13 @@ par année civile;
 par année civile.
 
 Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
-le ch. I des O du DFF du 28 sept. 2010 (RO 2010 4481) et du 18 août 2011, en vigueur
-depuis le 1er janv. 2012 (RO 2011 4329).
+le ch. I des O du DFF du 28 sept. 2010 (RO 2010 4481), du 18 août 2011 (RO 2011 4329)
+et le ch. II de l’O du 25 fév. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 783).
+
+9
+
+642.118.2
+
+10
+
+Impôts

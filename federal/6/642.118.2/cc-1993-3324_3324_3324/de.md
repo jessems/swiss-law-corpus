@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20120101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EFD
 über die Quellensteuer bei der direkten Bundessteuer1
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 1. Januar 2012)
+vom 19. Oktober 1993 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
@@ -25,40 +25,32 @@ sowie auf Artikel 1 Buchstabe b der Verordnung vom 18. Dezember 19913
 Finanzdepartement,
 verordnet:
 
-1. Abschnitt:
-Natürliche Personen mit steuerrechtlichem Wohnsitz
-oder Aufenthalt in der Schweiz
+1. Abschnitt: Arbeitnehmerinnen und Arbeitnehmer4
 Art. 1
 
 Steuertarife für Arbeitnehmerinnen und Arbeitnehmer
 
-1 Der Steuerabzug an der Quelle richtet sich nach den Tarifen für:
+1 Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachste-
 
+hend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen:
 a.
 
-allein stehende Steuerpflichtige;
+Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
 
 b.
 
-verheiratete und ihnen nach Artikel 214 Absatz 2 DBG gleichgestellte Steuerpflichtige;
+Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
 
 c.
 
-Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind (Art. 86
-Abs. 2 DBG);
+Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
 
 d.
 
-im Nebenerwerb tätige Steuerpflichtige.
-
-2 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszah-
-
-lung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-3 Die Eidgenössische Steuerverwaltung berechnet die Tarife gemäss Absatz 1 ent-
-
-sprechend den bei einjähriger ordentlicher Veranlagung geltenden Abzügen und
-Tarifen (Art. 212–214 DBG). Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet.
-4 …4
+Tarifcode D:
+1. Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte,
+2. Personen, die vom Versicherer Ersatzeinkünfte nach Artikel 3 beziehen,
+für diese Einkünfte;
 
 AS 1993 3324
 1
@@ -69,20 +61,99 @@ SR 642.11
 3
 SR 642.118
 4
-Aufgehoben durch Ziff. I der V des EFD vom 23. März 2001 (AS 2001 1055).
+Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
 
 1
 
 642.118.2
-Art. 2
 
 Steuern
 
+e.
+
+Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach den
+Artikeln 17a−17d besteuert werden;
+
+f.
+
+Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung
+vom 3. Oktober 19745 zwischen der Schweiz und Italien über die Besteuerung
+der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen
+Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren
+Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
+
+g.
+
+Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+
+h.
+
+Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen
+vom 11. August 19716 zwischen der Schweizerischen Eidgenossenschaft und
+der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf
+dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D),
+welche die Voraussetzungen für den Tarifcode A erfüllen;
+
+i.
+
+Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+
+j.
+
+Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche
+die Voraussetzungen für den Tarifcode C erfüllen;
+
+k.
+
+Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
+
+l.
+
+Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche
+die Voraussetzungen für den Tarifcode H erfüllen.7
+
+2 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszah-
+
+lung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
+3 Die
+
+Eidgenössische Steuerverwaltung berechnet innerhalb der Tarifcodes die
+einzelnen Tarife entsprechend den für die Einkommenssteuer anwendbaren Abzügen
+und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte
+auf ein Jahr umgerechnet.8
+
+4 …9
+
+5
+6
+7
+8
+9
+
+2
+
+SR 0.642.045.43
+SR 0.672.913.62
+Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Aufgehoben durch Ziff. I der V des EFD vom 23. März 2001, mit Wirkung seit 1. Jan. 2001
+(AS 2001 1055).
+
+Quellensteuerverordnung
+
+Art. 2
+
+642.118.2
+
 Regelung von Sonderfragen
 
-Die Eidgenössische Steuerverwaltung regelt im Einvernehmen mit den Kantonen die
-Einzelheiten der Berechnung und der Anwendung der Tarife sowie die Erhebung der
-Quellensteuer in Sonderfällen. Sie regelt insbesondere:
+1 Die Eidgenössische Steuerverwaltung regelt im Einvernehmen mit den Kantonen
+
+die Einzelheiten der Berechnung und der Anwendung der Tarife sowie die Erhebung
+der Quellensteuer in Sonderfällen. Sie regelt insbesondere:
 a.
 
 den Aufbau und den Umfang der Tarife sowie deren Einbau in die kantonalen
@@ -109,6 +180,15 @@ e.
 die individuelle Gewährung der nicht im Tarif berücksichtigten Abzüge gemäss Artikel 33 DBG in Fällen ohne nachträgliche ordentliche Veranlagung
 (Art. 4 Abs. 1).
 
+2 Auf Gesuch von Steuerpflichtigen nach Artikel 1 Absatz 1 mit dem Tarifcode A, B,
+
+C oder H, die Unterhaltsbeiträge leisten, kann die Steuerbehörde zur Milderung von
+Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der
+Unterhaltsbeiträge berücksichtigen.10
+3 Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 2 berück-
+
+sichtigt, so wird im Folgejahr die effektive Steuerschuld von Steuerpflichtigen mit
+dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet.11
 Art. 3
 
 Ersatzeinkünfte
@@ -121,6 +201,10 @@ dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapita
 2 Nach dem entsprechenden Tarif gemäss Artikel 1 Absatz 1 werden an der Quelle
 
 besteuert:
+
+10
+11
+
 a.
 
 Kapitalabfindungen für wiederkehrende Leistungen unter Berücksichtigung
@@ -132,7 +216,17 @@ b.
 Taggelder und übrige Ersatzeinkünfte, welche der Arbeitgeber ausbezahlt,
 zusammen mit den Arbeitseinkünften;
 
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+
+3
+
+642.118.2
 c.
+
+Steuern
 
 Taggelder und übrige Ersatzeinkünfte, welche der Versicherer direkt dem
 Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
@@ -141,14 +235,22 @@ Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
 
 künfte an der Quelle besteuert, welche der Versicherer nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen
 treten können.
+Art. 3a12
 
-2
+Meldepflicht der Arbeitgeber
 
-Quellensteuerverordnung
+1 Arbeitgeber müssen die Beschäftigung von Personen, die nach Artikel 83, 91 oder
 
+97 DBG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen
+ab Stellenantritt auf dem dafür vorgesehenen Formular melden.
+2 Sieht der Kanton die elektronische Übermittlung der Quellensteuerabrechnung vor,
+
+so kann der Arbeitgeber diese Meldung mittels monatlicher Abrechnung vornehmen.
+
+1a. Abschnitt:
+Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in
+der Schweiz13
 Art. 4
-
-642.118.2
 
 Nachträgliche ordentliche Veranlagung
 
@@ -160,11 +262,9 @@ Artikel 90 Absatz 2 DBG durchgeführt. Die an der Quelle abgezogenen Steuern
 werden zinslos angerechnet. Die ordentliche Veranlagung wird auch beibehalten,
 wenn die vorerwähnte Limite vorübergehend oder dauernd wieder unterschritten
 wird.
-2 Die nachträgliche ordentliche Veranlagung richtet sich nach dem im Wohnsitz-
+2 …14
 
-kanton herrschenden Bemessungssystem. Artikel 218 DBG ist bei der nachträglichen
-ordentlichen Veranlagung nicht anwendbar.
-Art. 55
+Art. 515
 
 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 
@@ -173,9 +273,29 @@ Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 lagt:
 a.
 
+12
+13
+14
+15
+
+4
+
 ab Beginn des der Erteilung der Niederlassungsbewilligung folgenden Monats;
 
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Aufgehoben durch Ziff. I der V des EFD vom 25. Febr. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 783).
+Fassung gemäss Ziff. I der V des EFD vom 23. März 2001, in Kraft seit 1. Jan. 2001
+(AS 2001 1055).
+
+Quellensteuerverordnung
+
 b.
+
+642.118.2
 
 ab Beginn des Monats, der ihrer Heirat mit einer Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung folgt.
 
@@ -196,17 +316,6 @@ Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 
 Erhält die oder der Steuerpflichtige die Vergütungen von einem Leistungsschuldner
 im Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird sie oder er im ordentlichen Verfahren veranlagt.
-
-5
-
-Fassung gemäss Ziff. I der V des EFD vom 23. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1055).
-
-3
-
-642.118.2
-
-Steuern
 
 2. Abschnitt:
 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz
@@ -236,7 +345,13 @@ Verwaltungsrätinnen und Verwaltungsräte
 Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und
 Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht der oder dem
 Steuerpflichtigen selber, sondern einer Drittperson zufliessen (Art. 5 Abs. 2 DBG).
+
+5
+
+642.118.2
 Art. 9
+
+Steuern
 
 Hypothekargläubigerinnen und Hypothekargläubiger
 
@@ -267,13 +382,6 @@ von Kapitalleistungen
 rechtlichem Arbeitsverhältnis im Sinne von Artikel 95 DBG unterliegen ungeachtet
 der staatsvertraglichen Regelung immer der Quellensteuer gemäss Ziffer 3 des
 Anhangs.
-
-4
-
-Quellensteuerverordnung
-
-642.118.2
-
 2 Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin
 
 oder der Empfänger der Kapitalleistung:
@@ -298,20 +406,22 @@ Art. 13
 
 Bezugsprovision
 
-Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision (Art. 88 Abs. 4 und 100 Abs. 3 DBG), deren Ansatz und Modalitäten der
+1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugs-
+
+provision (Art. 88 Abs. 4 und 100 Abs. 3 DBG), deren Ansatz und Modalitäten der
 Kanton festlegt, jedoch mindestens 2 und höchstens 4 Prozent des gesamten Quellensteuerbetrages; sie kann nach Art und Höhe der steuerbaren Einkünfte abgestuft
 werden.
-Art. 13a6
 
-Meldepflicht der Arbeitgeber
+6
 
-1 Arbeitgeber haben die Beschäftigung von Personen, die nach Artikel 83 oder 91
+Quellensteuerverordnung
 
-DBG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab
-Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
-2 Diese Meldung kann auch in elektronischer Form erfolgen, sofern dies der zustän-
+642.118.2
 
-dige Kanton vorsieht.
+2 Die zuständige Steuerbehörde kann die Bezugsprovision kürzen oder streichen,
+
+wenn der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt.16
+Art. 13a17
 Art. 14
 
 Örtliche Zuständigkeit
@@ -323,18 +433,7 @@ Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder Betrie
 
 Leistung in den Fällen nach Absatz 1, zweiter Satz, die Steuer nach dem Tarif des
 zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
-
-6
-
-Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621).Fassung gemäss
-Ziff. I der V des EFD vom 4. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3163).
-
-5
-
-642.118.2
 Art. 15
-
-Steuern
 
 Fälligkeit der Steuer
 
@@ -361,7 +460,22 @@ mit dem Kanton aufgrund einheitlicher Berechnungskriterien fest.
 
 Monats bei ihnen eingegangenen Beträgen bis zum Ende des folgenden Monats ab.
 
-3a. Abschnitt:7
+16
+17
+
+Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621). Aufgehoben
+durch Ziff. I der V des EFD vom 25. Febr. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 783).
+
+7
+
+642.118.2
+
+Steuern
+
+3a. Abschnitt:18
 Vereinfachtes Abrechnungsverfahren nach Artikel 37a DBG
 Art. 17a
 
@@ -385,19 +499,7 @@ Ablieferung der Quellensteuer durch den Arbeitgeber
 
 die Abrechnung und die Ablieferung der Quellensteuer an die zuständige
 AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom 31. Oktober
-
-7
-
-6
-
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft
-seit 1. Jan. 2008 (AS 2007 373).
-
-Quellensteuerverordnung
-
-642.118.2
-
-1947 8 über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
+194719 über die Alters- und Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren sinngemäss.
 2 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, so
 
 erstattet diese der Steuerbehörde des Kantons Meldung, in dem der Arbeitgeber
@@ -413,37 +515,39 @@ steuerpflichtige Arbeitnehmerin oder der steuerpflichtige Arbeitnehmer seinen
 Wohnsitz hat.
 
 4. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Ausführungsvorschriften
-
-Die Eidgenössische Steuerverwaltung erlässt, gestützt auf Artikel 102 Absatz 2 DBG,
-die Vorschriften über eine richtige und einheitliche Erhebung der an der Quelle
-abzuziehenden direkten Bundessteuer sowie über das Vorgehen bei der nachträglichen ordentlichen Veranlagung. Sie bestimmt in Zusammenarbeit mit den Kantonen
-die Formulare und legt die Fristen fest.
+Art. 1820
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
+18
+19
+20
+
 8
 
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft
+seit 1. Jan. 2008 (AS 2007 373).
 SR 831.101
-
-7
+Aufgehoben durch Ziff. I der V des EFD vom 25. Febr. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 783).
 
 642.118.2
 
-Steuern
+Quellensteuerverordnung
 
-Anhang9
-(Art. 3 Abs. 3, 4 Abs. 1, 11 Abs. 1 und Art. 12)
+Anhang21
+(Art. 3 Abs. 3, 4 Abs. 1, 11 Abs. 1, 12 und 17)
 1.
 
-Die Quellensteuer auf Ersatzeinkünften nach Artikel 3 Absatz 3 QStV beträgt
-1 Prozent der Bruttoleistungen.
+Die Quellensteuer von Personen mit dem Tarifcode D beträgt 1 Prozent der
+Bruttoeinkünfte.
 
+1bis. Liegt der Steuersatz bei Personen mit dem Tarifcode L, M, N, O oder P bei 4,5
+Prozent, so beträgt der Anteil der direkten Bundessteuer 0,5 Prozent der
+Bruttoeinkünfte.
 2.
 
 Die nachträgliche ordentliche Veranlagung nach Artikel 4 Absatz 1 QStV
@@ -452,7 +556,7 @@ erfolgt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken
 
 3.
 
-Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 38, 204 und 214
+Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 36, 38 und 204
 DBG:
 – auf den ersten
 – auf den weiteren
@@ -481,9 +585,7 @@ DBG:
 Auf Kapitalleistungen über 900 000 Franken beträgt die Quellensteuer einheitlich 2,30 Prozent des Bruttobetrages.
 4.
 
-9
-
-8
+21
 
 Die Quellensteuer wird nach Artikel 12 QStV nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
 – bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und
@@ -511,6 +613,15 @@ im Kalenderjahr;
 Fr. 1000.–
 im Kalenderjahr.
 
-Eingefügt durch Ziff. I der V des EFD vom 2. Aug. 1994 (AS 1994 1788).
-Bereinigt gemäss Ziff. I der V des EFD vom 28. Sept. 2010 (AS 2010 4481) und vom
-18. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4329).
+Eingefügt durch Ziff. I der V des EFD vom 2. Aug. 1994 (AS 1994 1788). Bereinigt
+gemäss Ziff. I der V des EFD vom 28. Sept. 2010 (AS 2010 4481), vom 18. Aug. 2011
+(AS 2011 4329) und Ziff. II der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 783).
+
+9
+
+642.118.2
+
+10
+
+Steuern
