@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.311"
 title: "Verordnung betreffend die Moorlandschaft Rothenthurm"
 lang: "de"
-version: "2011-02-15"
-source: "https://www.lexfind.ch/tolv/81939/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16625"
 format: "pdf-layout"
 ---
@@ -249,11 +249,11 @@ Wird die zur Pflege notwendige Nutzung unterlassen, kann das zuständige Departe
 
 Das zuständige Departement kann Ausnahmen von dieser Verordnung und der gestützt darauf erlassenen Bestimmungen bewilligen, wenn dadurch der Schutzzweck der Verordnung nicht beeinträchtigt wird oder es der Schutz vor Naturgefahren erfordert.
 
-###### § 25 Rechtsschutz
+###### § 25[^22] Rechtsschutz
 
-Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^18] angefochten werden.
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabedes Verwaltungsrechtspflegegesetzes vom 6. Juni 1974 angefochten werden.
 
-###### § 26[^22] Strafbestimmungen
+###### § 26[^23] Strafbestimmungen
 
 Mit Haft oder Busse wird bestraft, wer widerrechtlich
 
@@ -289,9 +289,9 @@ Die Teilparzellen KTN 1103.48 bis 1103.57 im Tubenmoos (Einsiedeln) werden vom B
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie wird rückwirkend auf den 1. September 2007[^23] in Kraft gesetzt.
+<sup>2</sup> Sie wird rückwirkend auf den 1. September 2007[^24] in Kraft gesetzt.
 
-[^1]: GS 21-142 mit Änderung vom 9. Februar 2011 (GS 23-1).
+[^1]: GS 21-142 mit Änderungen vom 9. Februar 2011 (GS 23-1) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Ingress in der Fassung vom 9. Februar 2011.
 [^3]: SRSZ 400.100.
 [^4]: SRSZ 442.110.
@@ -312,5 +312,6 @@ Die Teilparzellen KTN 1103.48 bis 1103.57 im Tubenmoos (Einsiedeln) werden vom B
 [^19]: GS 17-767.
 [^20]: GS 19-37.
 [^21]: Neu eingefügt am 9. Februar 2011.
-[^22]: Bst. c in der Fassung vom 9. Februar 2011.
-[^23]: Abl 2007 1623. Änderung vom 9. Februar 2011 ist am 15. Februar 2011 (Abl 2011 278) in Kraft getreten.
+[^22]: Fassung vom 17. Dezember 2013.
+[^23]: Bst. c in der Fassung vom 9. Februar 2011.
+[^24]: Abl 2007 1623; Änderungen vom 9. Februar 2011 am 15. Februar 2011 (Abl 2011 278) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
