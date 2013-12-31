@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.142"
 title: "Verordnung über die Gebühren und die Entschädigung für Liegenschaftsschätzungen"
 lang: "de"
-version: "2012-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.142/versions/1059/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.142/versions/1290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren und die Entschädigung für Liegenschaftsschätzungen \*
 
-Vom 1. Januar 1975 (Stand 1. Juli 2012)
+Vom 1. Januar 1975 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -21,11 +21,17 @@ gestützt auf § 3 Abs. 2 Bst. e Einführungsgesetz zum Zivilgesetzbuch (EG ZGB)
 
 beschliesst:
 
-###### § 1 \* Gebühren für landwirtschaftliche und nicht-landwirtschaftliche Schätzungen \*
+###### § 1 \* Gebühren für Schätzungen der landwirtschaftlichen Schätzungs- und der Grundstückschätzungskammer \*
 
-<sup>1</sup> Die ordentliche Gebühr für die Schätzung von landwirtschaftlichen und nicht-landwirtschaftlichen Schätzungen entspricht dem Zeitaufwand der Mitglieder der Schätzungskommission bei einem Stundenansatz von Fr. 118.–. \*
+<sup>1</sup> Die ordentliche Gebühr für die Schätzung von landwirtschaftlichen und nicht-landwirtschaftlichen Grundstücken entspricht dem Zeitaufwand der Mitglieder der Schätzungskommission bei einem Stundenansatz von Fr. 160.–. \*
 
-<sup>2</sup> Die Auslagen an die Infrastrukturkosten, wie Büroentschädigung, Pauschalbeiträge, Grundbuch- und Vermessungsauszüge, Reisespesen usw. sind besonders zu vergüten.
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Stundenansatz für die vorsitzende Person beträgt Fr. 180.–. \*
+
+<sup>4</sup> Für Schätzungspersonen, die nicht im Besitz eines Ausweises gemäss § 5 Abs. 2 der Verordnung über die amtliche Schätzung[^3] sind, gilt als Stundenansatz der Betrag von Fr. 137.–. \*
+
+<sup>5</sup> Die Auslagen an die Infrastrukturkosten, wie Büroentschädigung, Pauschalbeiträge, Grundbuch- und Vermessungsauszüge, Reisespesen usw. sind besonders zu vergüten. \*
 
 ###### § 1a \* Gebühren für Enteignungsschätzungen
 
@@ -33,11 +39,11 @@ beschliesst:
 
 <sup>2</sup> Der Stundenansatz für die vorsitzende Person beträgt Fr. 180.–.
 
-<sup>3</sup> Zusätzlich zu vergüten sind die Auslagen gemäss § 1 Abs. 2.
+<sup>3</sup> Zusätzlich zu vergüten sind die Auslagen gemäss § 1 Abs. 5.
 
 ###### § 1b \* Teuerungsausgleich
 
-<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100,28 Indexpunkten (Ende Mai 1993 = 100 Punkte). Die Teuerung wird entsprechend jener des Staatspersonals ausgeglichen.
+<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100 Punkten (Stand Dezember 2010). Die Teuerung wird entsprechend jener des Staatspersonals ausgeglichen. \*
 
 ###### § 2 \*
 
@@ -57,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Dieser Beschluss tritt am 1. Januar 1975 in Kraft. Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-<sup>2</sup> Gleichzeitig wird der Regierungsratsbeschluss über die Gebühren für Liegenschaftsschätzungen vom 15. März 1971[^3] aufgehoben.
+<sup>2</sup> Gleichzeitig wird der Regierungsratsbeschluss über die Gebühren für Liegenschaftsschätzungen vom 15. März 1971[^4] aufgehoben.
 
 GS 20, 481
 
@@ -79,6 +85,13 @@ GS 20, 481
 | 26.06.2012 | 01.07.2012 | § 1a | eingefügt | GS 31, 563 |
 | 26.06.2012 | 01.07.2012 | § 1b | eingefügt | GS 31, 563 |
 | 26.06.2012 | 01.07.2012 | § 2 Abs. 1 | geändert | GS 31, 563 |
+| 10.12.2013 | 01.01.2014 | § 1 | Titel geändert | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1 Abs. 1 | geändert | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1 Abs. 2 | aufgehoben | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1 Abs. 3 | eingefügt | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1 Abs. 4 | eingefügt | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1 Abs. 5 | eingefügt | GS 2013/080 |
+| 10.12.2013 | 01.01.2014 | § 1b Abs. 1 | geändert | GS 2013/080 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -90,9 +103,16 @@ GS 20, 481
 | Ingress | 26.06.2012 | 01.07.2012 | geändert | GS 31, 563 |
 | § 1 | 19.12.1995 | 01.01.1996 | totalrevidiert | GS 25, 189 |
 | § 1 | 26.06.2012 | 01.07.2012 | Titel geändert | GS 31, 563 |
+| § 1 | 10.12.2013 | 01.01.2014 | Titel geändert | GS 2013/080 |
 | § 1 Abs. 1 | 26.06.2012 | 01.07.2012 | geändert | GS 31, 563 |
+| § 1 Abs. 1 | 10.12.2013 | 01.01.2014 | geändert | GS 2013/080 |
+| § 1 Abs. 2 | 10.12.2013 | 01.01.2014 | aufgehoben | GS 2013/080 |
+| § 1 Abs. 3 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013/080 |
+| § 1 Abs. 4 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013/080 |
+| § 1 Abs. 5 | 10.12.2013 | 01.01.2014 | eingefügt | GS 2013/080 |
 | § 1a | 26.06.2012 | 01.07.2012 | eingefügt | GS 31, 563 |
 | § 1b | 26.06.2012 | 01.07.2012 | eingefügt | GS 31, 563 |
+| § 1b Abs. 1 | 10.12.2013 | 01.01.2014 | geändert | GS 2013/080 |
 | § 2 | 03.12.2002 | 01.01.2003 | totalrevidiert | GS 27, 575 |
 | § 2 Abs. 1 | 26.06.2012 | 01.07.2012 | geändert | GS 31, 563 |
 | § 3 Abs. 1 | 03.12.2002 | 01.01.2003 | geändert | GS 27, 575 |
@@ -101,4 +121,5 @@ GS 20, 481
 
 [^1]: BGS 211.1
 [^2]: BGS 721.11
-[^3]: GS 20, 5
+[^3]: BGS 215.14
+[^4]: GS 20, 5
