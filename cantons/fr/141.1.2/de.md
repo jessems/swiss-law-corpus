@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31346/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -606,6 +606,13 @@ der Gemeinden Büchslen und Murten
 
 082
 
+81. G vom 9. Oktober 2013 über den Zusammenschluss der
+Gemeinden Cerniat und Charmey
+
+2013
+
+090
+
 1922
 
 257
@@ -640,17 +647,18 @@ Gemeinde Vully-le-Haut
 
 110
 
-B vom 26. Dezember 1973 betreffend die Namensänderung der Gemeinde Wünnewil
-
-NV
-
 2.
-3.
 
 6
 
 Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
 
+3.
+
+B vom 26. Dezember 1973 betreffend die Namensänderung der Gemeinde Wünnewil
+
 141.1.2
+
+NV
 
 7
