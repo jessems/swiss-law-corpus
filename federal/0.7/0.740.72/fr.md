@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route (avec annexes et acte final)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20110101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19992
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er janvier 2011)
+(Etat le 1er janvier 2014)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
@@ -110,7 +110,7 @@ entreprise: toute personne physique, toute personne morale avec ou sans but
 lucratif, toute association ou tout groupement de personnes sans personnalité
 juridique et avec ou sans but lucratif, ainsi que tout organisme relevant de
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -248,7 +248,7 @@ les dispositions du présent Accord.
 
 4
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -354,7 +354,7 @@ S’applique dans sa dernière version (modifié par le règlement CE no 484/200
 l’art. 3 de la D no 2/2004 du Comité des transports terrestres Communauté/Suisse
 du 22 juin 2004 – voir RO 2004 3679.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -459,7 +459,7 @@ applicables à partir de l’entrée en vigueur du présent Accord.
 
 8
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -568,7 +568,7 @@ Accord restent valables jusqu’à leur expiration, dans la mesure où les servi
 question continuent à être soumis à autorisation.
 10
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -671,7 +671,7 @@ d’une demande de capacité d’infrastructure sont réglées par les dispositi
 dans la section 4 de l’annexe 1.
 12
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -776,7 +776,7 @@ mises en oeuvre progressivement et, si possible, de manière coordonnée.
 
 14
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 Art. 32
 
@@ -895,7 +895,7 @@ l’offre ferroviaire et de transport combiné et ne créent pas de distorsion d
 
 16
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -1000,7 +1000,7 @@ de perception des redevances routières les Parties contractantes se consultent 
 du Comité mixte.
 18
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 Art. 40
 
@@ -1114,7 +1114,7 @@ du 20 mai 19877 ainsi que, pour le transport ferroviaire, l’accord entre compa
 RS 0.631.242.05
 RS 0.631.242.04
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -1210,7 +1210,7 @@ trafics. Le Comité mixte décide des éventuelles mesures à prendre dans un d�
 
 22
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -1306,7 +1306,7 @@ tard dans un délai de deux mois après la date de la demande.
 
 24
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -1441,7 +1441,7 @@ RS 0.946.526.81
 RS 0.172.052.68
 RS 0.420.513.1
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
@@ -1522,14 +1522,15 @@ modalités d’application des redevances prévues à l’art. 40
 
 28
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 Annexe 114
 
 Dispositions applicables
-Conformément à l’art. 52, par. 6 du présent accord la Suisse applique des dispositions légales équivalentes aux dispositions mentionnées ci-dessous:
-Dispositions pertinentes de l’acquis communautaire
+Conformément à l’art. 52, par. 6 du présent Accord la Suisse applique des dispositions légales équivalentes aux dispositions mentionnées ci-dessous:
+Dispositions pertinentes du droit de l’Union européenne
+
 Section 1
 
 Accès à la profession
@@ -1541,41 +1542,42 @@ l’exercice effectif de la liberté d’établissement de ces transporteurs dan
 des transports nationaux et internationaux (JO L 124 du 23.5.1996, p. 1) modifiée en
 dernier lieu par la directive 98/76/CE du Conseil, du 1 octobre 1998 (JO L 277 du
 14.10.1998, p. 17).
+
 Section 2
 
 Normes sociales
 
 Règlement (CEE) no 3821/85 du Conseil du 20 décembre 1985 concernant l’appareil
-de contrôle dans le domaine des transports par route (JO L 370 du 31.12.1985, p. 8)
-modifié en dernier lieu par le règlement (CE) no 68/2009 de la Commission du
-23 janvier 2009 (JO L 21, 24.1.2009, p.3).
+de contrôle dans le domaine des transports par route (JO L 370 du 31.12.1985, p. 8),
+modifié en dernier lieu par le règlement (UE) no 1266/2009 de la Commission du
+16 décembre 2009 (JO L 339, 22.12.2009, p. 3).
 Règlement (CE) no 484/2002 du Parlement européen et du Conseil du 1er mars 2002
 modifiant les règlements (CEE) no 881/92 et (CEE) no 3118/93 du Conseil afin
 d’instaurer une attestation de conducteur (JO L 76 du 19.3.2002, p. 1).
-Aux fins du présent accord,
-
-14
-
+Aux fins du présent Accord:
 a.
 
-seul l’article premier du règlement (CE) no 484/2002 s’applique;
+seul l’art. 1er du règlement (CE) no 484/2002 s’applique;
 
 b.
 
-la Communauté européenne et la Confédération suisse exemptent de
-l’obligation de détenir l’attestation de conducteur tout ressortissant de la
-Confédération suisse, d’un Etat membre de la Communauté européenne et
-d’un Etat membre de l’Espace économique européen;
+la Communauté européenne et la Confédération suisse exemptent de l’obligation de détenir l’attestation de conducteur tout ressortissant de la Confédération suisse, d’un Etat membre de la Communauté européenne et d’un Etat
+membre de l’Espace économique européen;
 
 c.
 
 la Confédération suisse ne pourra exempter des ressortissants d’autres Etats
-que ceux mentionnés au point b) ci-dessus de l’obligation de détenir
-l’attestation de conducteur qu’après consultation et accord de la Communauté européenne.
+que ceux mentionnés au point b) ci-dessus de l’obligation de détenir l’attestation de conducteur qu’après consultation et accord de la Communauté
+européenne.
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2010 du Comité des transports terrestres
-Communauté/Suisse du 22 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2011 611).
+Directive 2002/15/CE du Parlement européen et du Conseil du 11 mars 2002 relative
+à l’aménagement du temps de travail des personnes exécutant des activités mobiles
+de transport routier (JO L 80 du 23.3.2002, p. 35).
+14
+
+Nouvelle teneur selon l’art. 1 de la D no 1/2013 du Comité des transports terrestres
+Communauté/Suisse du 6 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2014 225).
 
 29
 
@@ -1586,75 +1588,84 @@ Réglementation générale et trafic combiné
 Directive 2003/59/CE du Parlement européen et du Conseil du 15 juillet 2003 relative à la qualification initiale et à la formation continue des conducteurs de certains
 véhicules routiers affectés aux transports de marchandises ou de voyageurs, modifiant le règlement (CEE) no 3820/85 du Conseil ainsi que la directive 91/439/CEE
 du Conseil et abrogeant la directive 76/914/CEE du Conseil (JO L 226 du 10.9.2003,
-p. 4)
-Directive 2006/22/CE du Parlement européen et du Conseil du 15 mars 2006 établissant les conditions minimales à respecter pour la mise en œuvre des règlements du
-Conseil (CEE) no 3820/85 et (CEE) no 3821/85 concernant la législation sociale
-relative aux activités de transport routier et abrogeant la directive 88/599/CEE du
-Conseil (JO L 102 du 11.4.2006, p.35)
+p. 4).
 Règlement (CE) no 561/2006 du Parlement européen et du Conseil du 15 mars 2006
 relatif à l’harmonisation de certaines dispositions de la législation sociale dans le
 domaine des transports par route, modifiant les règlements (CEE) no 3821/85 et
 (CE) no 2135/98 du Conseil et abrogeant le règlement (CEE) no 3820/85 du Conseil
-(JO L 102 du 11.4.2006, p.1)
-Règlement (CE) no 68/2009 de la Commission du 23 janvier 2009 portant neuvième
-adaptation au progrès technique du règlement (CEE) no 3821/85 du Conseil concernant l’appareil de contrôle dans le domaine des transports par route (JO L 21,
-24.1.09, p. 3)
+(JO L 102 du 11.4.2006, p.1).
+Directive 2006/22/CE du Parlement européen et du Conseil du 15 mars 2006 établissant les conditions minimales à respecter pour la mise en œuvre des règlements du
+Conseil (CEE) no 3820/85 et (CEE) no 3821/85 concernant la législation sociale
+relative aux activités de transport routier et abrogeant la directive 88/599/CEE du
+Conseil (JO L 102 du 11.4.2006, p.35), modifiée en dernier lieu par la directive
+2009/5/CE de la Commission du 30 janvier 2009 (JO L 29 du 31.1.2009, p. 45).
+Règlement (UE) no 581/2010 de la Commission du 1er juillet 2010 relatif aux fréquences maximales auxquelles télécharger les données pertinentes à partir des unités
+embarquées et des cartes de conducteur (JO L 168 du 2.7.2010, p. 16).
+
 Section 3
 
 Normes techniques
 
 Véhicules à moteur
-Règlement (CE) nº 2411/98 du Conseil du 3 novembre 1998 relatif à la reconnaissance en circulation intracommunautaire du signe distinctif de l’État membre
-d’immatriculation des véhicules à moteur et de leurs remorques (JO L 299 de
-10.11.1998, p. 1).
-Directive 91/542/CE du Conseil du 1er octobre 1991 modifiant la directive
-88/77/CEE concernant le rapprochement des législations des Etats membres relatives aux mesures contre les émissions de gaz polluants provenant des moteurs Diesel
-destinés à la propulsion des véhicules (JO L 295 du 25.10.1991 p. 1).
-Directive 92/6/CEE du Conseil, du 10 février 1992 relative à l’installation et à
+Directive 70/157/CEE du 6 février 1970 concernant le rapprochement des législations des Etats membres relatives au niveau sonore admissible et au dispositif
+d’échappement des véhicules à moteur (JO L 42 du 23.2.1970, p. 16), modifiée en
+dernier lieu par la directive 2007/34/CE de la Commission du 14 juin 2007 (JO
+L 155 du 15.6.2007, p. 49).
+Directive 88/77/CEE du Conseil du 3 décembre 1987 concernant le rapprochement
+des législations des États membres relatives aux mesures à prendre contre les émissions de gaz polluants et de particules polluantes provenant des moteurs à allumage
+par compression destinés à la propulsion des véhicules et les émissions de gaz polluants provenant des moteurs à allumage commandé fonctionnant au gaz naturel ou
+au gaz de pétrole liquéfié et destinés à la propulsion des véhicules (JO L 36 du
+9.2.1988, p. 33), modifiée en dernier lieu par la directive 2001/27/CE de la Commission du 10 avril 2001 (JO L 107 du 18.4.2001, p. 10).
+Directive 91/671/CEE du Conseil du 16 décembre 1991 concernant le rapprochement des législations des États membres relative au port obligatoire de la ceinture de
+sécurité dans les véhicules de moins de 3,5 tonnes (JO L 373 du 31.12.1991, p. 26),
+modifiée par la directive 2003/20/CE du Parlement européen et du Conseil du
+8 avril 2003 (JO L 115 du 9.5.2003, p. 63).
+Directive 92/6/CEE du Conseil du 10 février 1992 relative à l’installation et à
 l’utilisation, dans la Communauté, de limiteurs de vitesse sur certaines catégories de
-véhicules à moteur (JO L 57 du 23.2.1992, p. 27) modifiée en dernier lieu par la
-directive 2002/85/CE du Parlement européen et du Conseil du 5 novembre 2002
-(JO L 327 du 4.12.2002, p. 8).
-Directive 92/24/CEE du Conseil du 31 mars 1992 relative aux dispositifs limiteurs
-de vitesse ou à des systèmes de limitation de vitesse similaires montés sur certaines
-catégories de véhicules à moteur (JO L 129 du 14.5.1992, p. 154).
-
 30
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
 
-Directive 92/97/CEE du Conseil, du 10 novembre 1992 modifiant la directive
-70/157/CEE concernant le rapprochement des législations des Etats membres relatives au niveau sonore admissible et au dispositif d’échappement des véhicules à
-moteur (JO L 371 du 19.12.1992, p. 1).
-Directive 96/53/CE du Conseil du 25 juillet 1996, fixant, pour certains véhicules
+véhicules à moteur (JO L 57 du 23.2.1992, p. 27), modifiée par la directive
+2002/85/CE du Parlement européen et du Conseil du 5 novembre 2002 (JO L 327 du
+4.12.2002, p. 8).
+Directive 92/24/CEE du Conseil du 31 mars 1992 relative aux dispositifs limiteurs
+de vitesse ou à des systèmes de limitation de vitesse similaires montés sur certaines
+catégories de véhicules à moteur (JO L 129 du 14.5.1992, p. 154), modifiée par la
+directive 2004/11/CE du Parlement européen et du Conseil du 11 février 2004 (JO
+L 44 du 14.2.2004, p. 19).
+Directive 96/53/CEE du Conseil du 25 juillet 1996, fixant, pour certains véhicules
 routiers circulant dans la Communauté, les dimensions maximales autorisées en
 trafic national et international et les poids maximaux autorisés en trafic international
-(JO L 235 de 17.9.1996, p. 59), modifiée en dernier lieu par la directive 2002/7/CE
-du Parlement européen et du Conseil du 18 février 2002 (JO L 67 du 9.3.2002,
-p. 47).
+(JO L 235 de 17.9.1996, p. 59), modifiée par la directive 2002/7/CE du Parlement
+européen et du Conseil du 18 février 2002 (JO L 67 du 9.3.2002, p. 47).
+Règlement (CE) no 2411/98 du Conseil du 3 novembre 1998 relatif à la reconnaissance en circulation intracommunautaire du signe distinctif de l’État membre
+d’immatriculation des véhicules à moteur et de leurs remorques (JO L 299 de
+10.11.1998, p. 1).
 Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative
 au contrôle technique routier des véhicules utilitaires circulant dans la Communauté
-(JO L 203 du 10.8.2000, p. 1).
-Directive 2003/20/CE du Parlement européen et du Conseil du 8 avril 2003 modifiant la directive 91/671/CEE du Conseil concernant le rapprochement des législations des États membres relatives au port obligatoire de la ceinture de sécurité dans
-les véhicules de moins de 3,5 tonnes (JO L 115 du 9.5.2003, p. 63).
-Directive 2003/26/CE de la Commission du 3 avril 2003 portant adaptation au
-progrès technique de la directive 2000/30/CE du Parlement européen et du Conseil
-en ce qui concerne les limiteurs de vitesse et les émissions d’échappement des
-véhicules utilitaires (JO L 90, 8.4.2003, p. 37)
+(JO L 203 du 10.8.2000, p. 1), modifiée en dernier lieu par la directive 2010/47/UE
+de la Commission du 5 juillet 2010 (JO L 173 du 8.7.2010, p.33).
+Directive 2005/55/CEE du Parlement européen et du Conseil du 28 septembre 2005
+concernant le rapprochement des législations des États membres relatives aux mesures à prendre contre les émissions de gaz polluants et de particules polluantes provenant des moteurs à allumage par compression destinés à la propulsion des véhicules
+et les émissions de gaz polluants provenant des moteurs à allumage commandé
+fonctionnant au gaz naturel ou au gaz de pétrole liquéfié et destinés à la propulsion
+des véhicules (JO L 275 du 20.10.2005, p. 1), modifiée en dernier lieu par la directive 2008/74/CE de la Commission du 18 juillet 2008 (JO L 192 du 19.7.2008, p. 51).
 Directive 2009/40/CE du Parlement européen et du Conseil du 6 mai 2009 relative
 au contrôle technique des véhicules à moteur et de leurs remorques (refonte) (JO
-L 141, 6.6.2009, p. 12)
-Transport de marchandises dangereuses
-Directive 95/50/CE du Conseil du 6 octobre 1995 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route
-(JO L 249 du 17.10.1995, p. 35) modifiée en dernier lieu par la directive
-2008/54/CE du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11).
-Directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre 2008
-relative au transport intérieur des marchandises dangereuses (JO L 260, 30.9.2008,
-p. 13).
-Aux fins du présent accord, les dérogations suivantes à la directive 2008/68/CE
-s’appliquent en Suisse:
+L 141, 6.6.2009, p. 12).
+Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009
+relatif à la réception des véhicules à moteur et des moteurs au regard des émissions
+des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement (CE) no 715/2007 et la
+directive 2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et
+2005/78/CE (JO L 188 du 18.7.2009, p. 1) modifié par le règlement (UE)
+no 582/2011 de la Commission du 25 mai 2011 (JO L 167 du 25.6.2011, p. 1).
+Règlement (UE) no 582/2011 de la Commission du 25 mai 2011 portant modalités
+d’application et modification du règlement (CE) no 595/2009 du Parlement européen
+et du Conseil au regard des émissions des véhicules utilitaires lourds (Euro VI) et
+modifiant les annexes I et III de la directive 2007/46/CE du Parlement européen et
 
 31
 
@@ -1662,20 +1673,34 @@ s’appliquent en Suisse:
 
 Réglementation générale et trafic combiné
 
+du Conseil (JO L 167 du 25.6.2011, p. 1), modifié par le règlement (UE) no 64/2012
+de la Commission du 23 janvier 2012 (JO L 28 du 31.1.2012, p. 1).
+Transport de marchandises dangereuses
+Directive 95/50/CE du Conseil du 6 octobre 1995 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route
+(JO L 249 du 17.10.1995, p. 35), modifiée en dernier lieu par la directive
+2008/54/CE du Parlement européen et du Conseil du 17 juin 2008 (JO L 162 du
+21.6.2008, p. 11).
+Directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre 2008
+relative au transport intérieur des marchandises dangereuses (JO L 260, 30.9.2008,
+p. 13), modifiée en dernier lieu par la directive 2012/45/UE de la Commission du 3
+décembre 2012 (JO L 332 du 4.12.2012, p. 18).
+Aux fins du présent Accord, les dérogations suivantes à la directive 2008/68/CE
+s’appliquent en Suisse:
+
 1. Transport routier
-Dérogations pour la Suisse fondées sur l’art.icle 6, par. 2, point a), de la directive
+Dérogations pour la Suisse fondées sur l’art. 6, par. 2, point a), de la directive
 2008/68/CE du 24 septembre 2008 relative au transport intérieur des marchandises
 dangereuses
 RO-a-CH-1
-Objet: Transports de carburant diesel et d’huile de chauffe du no ONU 1202 avec des
-conteneurs-citernes de chantier.
-Référence à l’annexe I, I.1, de la présente directive: points 1.1.3.6 et 6.8.
+Objet: transports de carburant diesel et d’huile de chauffe du numéro ONU 1202
+avec des conteneurs-citernes de chantier.
+Référence à l’annexe I, section I.1, de la présente directive: points 1.1.3.6 et 6.8.
 Contenu de l’annexe de la directive: Exemptions liées aux quantités transportées par
 unité de transport, prescriptions relatives à la construction de citernes.
 Contenu de la législation nationale: les conteneurs-citernes de chantier construits
 non pas selon les dispositions du point 6.8 mais selon la législation nationale, de
-contenance inférieure ou égale à 1210 l et utilisés pour le transport d’huile de chauffe ou de carburant diesel du no ONU 1202 peuvent bénéficier des exemptions du
-point 1.1.3.6 ADR.
+contenance inférieure ou égale à 1210 l et utilisés pour le transport d’huile de chauffe ou de carburant diesel du numéro ONU 1202 peuvent bénéficier des exemptions
+du point 1.1.3.6 ADR.
 Référence initiale à la législation nationale: points 1.1.3.6.3, let. b) et 6.14 de
 l’appendice 1 de l’ordonnance relative au transport de marchandises dangereuses par
 route (SDR; RS 741.621).
@@ -1683,13 +1708,20 @@ Date d’expiration: 1er janvier 2017.
 RO-a-CH-2
 Objet: Exemption de l’exigence d’emporter un document de transport pour certaines
 quantités de marchandises dangereuses définies sous 1.1.3.6.
-Référence à l’annexe I, I.1, de la présente directive: points 1.1.3.6 et 5.4.1.
+
+32
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+0.740.72
+
+Référence à l’annexe I, section I.1, de la présente directive: points 1.1.3.6 et 5.4.1.
 Contenu de l’annexe de la directive: obligation d’avoir un document de transport.
 Contenu de la législation nationale: le transport d’emballages vides non nettoyés
-appartenant à la catégorie de transport 4 ainsi que les bouteilles à gaz remplies ou
-vides pour les appareils respiratoires des services d’urgences et les appareils de
-plongée en quantités n’excédant pas les limites fixées au 1.1.3.6 ne sont pas soumis
-à l’obligation du document de transport prévu sous 5.4.1.
+appartenant à la catégorie de transport 4 et de bouteilles à gaz remplies ou vides pour
+les appareils respiratoires des services d’urgences et les appareils de plongée en
+quantités n’excédant pas les limites fixées au point 1.1.3.6 n’est pas soumis à
+l’obligation du document de transport prévu sous 5.4.1.
 Référence initiale à la législation nationale: point 1.1.3.6.3, let. c) de l’appendice 1
 de l’ordonnance relative au transport de marchandises dangereuses par route (SDR;
 RS 741.621).
@@ -1697,21 +1729,14 @@ Date d’expiration: 1er janvier 2017.
 RO-a-CH-3
 Objet: Transports de réservoirs vides non nettoyés réalisés par les entreprises de
 révision d’installations d’entreposage de liquides pouvant polluer les eaux.
-Référence à l’annexe I, I.1, de la présente directive: points 6.5, 6.8 et 8.2 et 9.
-
-32
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-0.740.72
-
+Référence à l’annexe I, section I.1, de la présente directive: points 6.5, 6.8, 8.2 et 9.
 Contenu de l’annexe de la directive: construction, équipement et contrôle des réservoirs et des véhicules, formation du conducteur.
 Contenu de la législation nationale: les véhicules et les réservoirs/récipients transportés vides non nettoyés qui sont utilisés par des entreprises de révision
 d’installations d’entreposage de liquides pouvant polluer les eaux pour le dépotage
 lors des opérations de révision des citernes stationnaires ne sont pas soumis aux
 dispositions de construction, d’équipement et de contrôle, d’étiquetage et de signalisation orange prescrites par l’ADR. Ils sont soumis à des prescriptions spécifiques
 d’étiquetage et de signalisation, et le conducteur du véhicule n’est pas soumis à la
-formation prescrite au 8.2.
+formation prescrite au point 8.2.
 Référence initiale à la législation nationale: point 1.1.3.6.3.10 de l’appendice 1 de
 l’ordonnance relative au transport de marchandises dangereuses par route (SDR;
 RS 741.621).
@@ -1722,16 +1747,24 @@ dangereuses
 RO-bi-CH-1
 Objet: Transport de déchets ménagers contenant des marchandises dangereuses vers
 des installations d’élimination.
-Référence à l’annexe I, I.1, de la présente directive: points 2, 4.1.10, 5.2 et 5.4.
+Référence à l’annexe I, section I.1, de la présente directive: points 2, 4.1.10, 5.2 et
+5.4.
 Contenu de l’annexe de la directive: classification, emballage en commun, marquage
 et étiquetage, documentation.
+
+33
+
+0.740.72
+
+Réglementation générale et trafic combiné
+
 Contenu de la législation nationale: la réglementation contient des dispositions
 relatives à la classification simplifiée à réaliser par un expert agréé par l’autorité
 compétente des déchets ménagers contenant des marchandises dangereuses (déchets
 ménagers), à l’utilisation de récipients collecteurs appropriés et à l’instruction du
 conducteur. Les déchets ménagers ne pouvant pas être classés par l’expert peuvent
-être acheminés jusqu’au centre de traitement dans des petites quantités définies par
-colis et par unité de transport.
+être acheminés jusqu’au centre de traitement en petites quantités définies par colis et
+par unité de transport.
 Référence initiale à la législation nationale: point 1.1.3.7 de l’appendice 1 de
 l’ordonnance relative au transport de marchandises dangereuses par route (SDR;
 RS 741.621).
@@ -1740,35 +1773,34 @@ ménagers contenant des marchandises dangereuses entre des sites publics de trai
 Date d’expiration: 1er janvier 2017.
 RO-bi-CH-2
 Objet: Retour d’artifices de divertissement
-Référence à l’annexe I, I.1, de la présente directive: 2.1.2, 5.4.
-
-33
-
-0.740.72
-
-Réglementation générale et trafic combiné
-
-Contenu de l’annexe de la directive: classification et Documentation.
-Contenu de la législation nationale: Dans le but de faciliter les transports de retour
+Référence à l’annexe I, section I.1, de la présente directive: 2.1.2, 5.4.
+Contenu de l’annexe de la directive: classification et documentation.
+Contenu de la législation nationale: dans le but de faciliter les transports de retour
 des artifices de divertissement des numéros ONU 0335, 0336 et 0337 depuis les
-commerces de détail vers leurs fournisseurs des dérogations concernant l’indication
-dans le document de transport de la masse nette et la classification des produits sont
-prévues.
+commerces de détail vers leurs fournisseurs des dérogations sont prévues concernant
+l’indication dans le document de transport de la masse nette et la classification des
+produits.
 Référence initiale à la législation nationale: point 1.1.3.8 de l’appendice 1 de
 l’ordonnance relative au transport de marchandises dangereuses par route (SDR;
 RS 741.621).
-Observations: La vérification détaillée pour chaque colis du contenu exact d’invendu
+Observations: la vérification détaillée pour chaque colis du contenu exact d’invendu
 de chaque type de rubrique est pratiquement impossible à réaliser par les commerces
 destinés à la vente à des privés.
 Date d’expiration: 1er janvier 2017.
 RO-bi-CH-3
 Objet: Certificat de formation ADR pour des courses de transfert de véhicules en
 panne, courses liées à des réparations, courses en vue de l’expertise de véhiculesciternes/citernes et celles réalisées avec des véhicules-citernes par des experts chargés de l’examen du véhicule.
-Référence à l’annexe I, I.1, de la présente directive: 8.2.1.
-Contenu de l’annexe de la directive: Les conducteurs doivent suivre des cours de
+Référence à l’annexe I, section I.1, de la présente directive: point 8.2.1.
+Contenu de l’annexe de la directive: les conducteurs doivent suivre des cours de
 formation.
-Contenu de la législation nationale: Les courses de transfert de véhicules en panne
-ou des courses d’essai liées à une réparation, celles effectuées avec des véhiculesciternes en vue de l’expertise du véhicule ou de sa citerne ainsi que celles réalisées
+Contenu de la législation nationale: les courses de transfert de véhicules en panne ou
+des courses d’essai liées à une réparation, celles effectuées avec des véhicules34
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+0.740.72
+
+citernes en vue de l’expertise du véhicule ou de sa citerne ainsi que celles réalisées
 par des experts chargés de l’examen de véhicules-citernes sont autorisées sans cours
 ni certificat de formation ADR.
 Référence initiale à la législation nationale: Instructions du 30 septembre 2008 du
@@ -1780,37 +1812,37 @@ véhicules-citernes en préparation en vue de l’inspection technique ou ceux c
 Les prescriptions figurant sous 1.3 et 8.2.3 restent applicables.
 Date d’expiration: 1er janvier 2017
 
-34
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-0.740.72
-
 2. Transport ferroviaire
 Dérogations pour la Suisse fondées sur l’art. 6, par. 2, point a), de la directive
 2008/68/CE du 24 septembre 2008 relative au transport intérieur des marchandises
 dangereuses
 RA-a-CH-1
-Objet: Transport de carburant diesel et d’huile de chauffe du no ONU 1202 avec des
-conteneurs-citernes de chantier.
-Référence à l’annexe II, section II.1, de la présente directive: 6.8
+Objet: Transport de carburant diesel et d’huile de chauffe du numéro ONU 1202
+avec des conteneurs-citernes de chantier.
+Référence à l’annexe II, section II.1, de la présente directive: point 6.8.
 Contenu de l’annexe de la directive: prescriptions relatives à la construction de
 citernes.
 Contenu de la législation nationale: les conteneurs-citernes de chantier construits
 non pas selon les dispositions du point 6.8 mais selon la législation nationale, de
 contenance inférieure ou égale à 1210 l et transportant de l’huile de chauffe ou du
-carburant diesel du no ONU 1202, sont autorisés.
+carburant diesel du numéro ONU 1202, sont autorisés.
 Référence initiale à la législation nationale: annexe à l’ordonnance du DETEC du
 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de
-fer et par installation à câbles (RSD, RS 742.401.6) et chapitre 6.14 de l’appendice 1
-de l’ordonnance relative au transport de marchandises dangereuses par route (SDR,
+fer et par installation à câbles (RSD, RS 742.401.6) et chap. 6.14 de l’appendice 1 de
+l’ordonnance relative au transport de marchandises dangereuses par route (SDR,
 RS 741.621).
 Date d’expiration: 1er janvier 2017.
 RA-a-CH-2
 Objet: document de transport
-Référence à l’annexe II, section II.1, de la présente directive: 5.4.1.1.1
+Référence à l’annexe II, section II.1, de la présente directive: point 5.4.1.1.1
 Contenu de l’annexe de la directive: renseignements généraux devant figurer dans le
 document de transport.
+35
+
+0.740.72
+
+Réglementation générale et trafic combiné
+
 Contenu de la législation nationale: utilisation d’un terme collectif dans le document
 de transport et d’une liste annexée sur laquelle figurent les indications prescrites
 selon la référence ci-dessus.
@@ -1818,23 +1850,139 @@ Référence initiale à la législation nationale: annexe à l’ordonnance du D
 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de
 fer et par installation à câbles (RSD, RS 742.401.6).
 Date d’expiration: 1er janvier 2017
+Directive 2010/35/UE du Parlement européen et du Conseil du 16 juin 2010 relative
+aux équipements sous pression transportables et abrogeant les directives du Conseil
+76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE et 1999/36/CE (JO L 165 du
+30.6.2010, p. 1).
 
 Section 4
 
 Droit d’accès et de transit ferroviaire
 
+Directive 91/440/CEE du Conseil du 29 juillet 1991, relative au développement de
+chemins de fer communautaires (JO L 237 du 24.8.1991, p. 25).
 Directive 95/18/CE du Conseil, du 19 juin 1995 concernant les licences des entreprises ferroviaires (JO L 143 du 27.6.1995, p. 70).
+Directive 95/19/CE du Conseil du 19 juin 1995 concernant la répartition des capacités d’infrastructure ferroviaire et la perception de redevances d’utilisation de
+l’infrastructure (JO L 143 du 27.6.1995, p. 75).
+Directive 2004/49/CE du Parlement européen et du Conseil du 29 avril 2004
+concernant la sécurité des chemins de fer communautaires et modifiant la directive
+95/18/CE du Conseil concernant les licences des entreprises ferroviaires, ainsi que la
+directive 2001/14/CE concernant la répartition des capacités d’infrastructure ferroviaire, la tarification de l’infrastructure ferroviaire et la certification en matière de
+sécurité (directive sur la sécurité ferroviaire) (JO L 164 du 30.4.2004, p. 44), modifiée en dernier lieu par la directive 2009/149/CE de la Commission du 27 novembre
+2009 (JO L 313 du 28.11.2009, p. 65).
+Règlement (CE) no 62/2006 de la Commission du 23 décembre 2005 relatif à la
+spécification technique d’interopérabilité concernant le sous-système «Applications
+télématiques au service du fret» du système ferroviaire transeuropéen conventionnel
+(JO L 13 du 18.1.2006, p. 1), modifié par le règlement (UE) no 328/2012 de la
+Commission du 17 avril 2012 (JO L 106 du 18.4.2012, p. 14).
+Règlement (CE) no 653/2007 de la Commission du 13 juin 2007 sur l’utilisation
+d’un format européen commun pour les certificats de sécurité et pour les documents
+de demande, conformément à l’art. 10 de la directive 2004/49/CE du Parlement
+européen et du Conseil, et sur la validité des certificats de sécurité délivrés en vertu
+de la directive 2001/14/CE du Parlement européen et du Conseil (JO L 153 du
+14.6.2007, p. 9), modifié par le règlement (UE) no 445/2011 de la Commission du
+10 mai 2011 (JO L 122 du 11.5.2011, p. 22).
+Décision 2007/756/CE de la Commission du 9 novembre 2007 adoptant une spécification commune du registre national des véhicules prévu aux art. 14, par. 4 et 5, des
+36
 
-35
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+0.740.72
+
+directives 96/48/CE et 2001/16/CE (JO L 305 du 23.11.2007, p. 30), modifiée par la
+décision 2011/107/UE de la Commission du 10 février 2011 (JO L 43 du 17.2.2011,
+p. 33).
+Directive 2008/57/CE du Parlement européen et du Conseil du 17 juin 2008 relative
+à l’interopérabilité du système ferroviaire au sein de la Communauté (refonte) (JO
+L 191 du 18.7.2008, p. 1), modifiée en dernier lieu par la directive 2013/9/UE de la
+Commission du 11 mars 2013 (JO L 68 du 12.3.2013, p. 55).
+Décision 2008/163/CE de la Commission du 20 décembre 2007 concernant la spécification technique d’interopérabilité relative à «la sécurité dans les tunnels ferroviaires» du système ferroviaire transeuropéen conventionnel et à grande vitesse (JO L
+64 du 7.3.2008, p. 1), modifiée en dernier lieu par la décision 2012/464/UE de la
+Commission du 23 juillet 2012 (JO L 217 du 14.8.2012, p. 20).
+Décision 2008/164/CE de la Commission du 21 décembre 2007 concernant la spécification technique d’interopérabilité relative aux «personnes à mobilité réduite» dans
+le système ferroviaire transeuropéen conventionnel et à grande vitesse (JO L 64 du
+7.3.2008, p. 72), modifiée par la décision 2012/464/UE de la Commission du
+23 juillet 2012 (JO L 217 du 14.8.2012, p. 20).
+Décision 2008/232/CE de la Commission du 21 février 2008 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» du
+système ferroviaire transeuropéen à grande vitesse (JO L 84 du 26.3.2008, p. 132),
+modifiée par la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO
+L 217 du 14.8.2012, p. 20).
+Règlement (CE) no 352/2009 de la Commission du 24 avril 2009 concernant
+l’adoption d’une méthode de sécurité commune relative à l’évaluation et à l’appréciation des risques visée à l’art. 6, par. 3, point a), de la directive 2004/49/CE du
+Parlement européen et du Conseil (JO L 108 du 29.4.2009, p. 4).
+Décision 2010/713/UE de la Commission du 9 novembre 2010 relative à des modules pour les procédures concernant l’évaluation de la conformité, l’aptitude à
+l’emploi et la vérification CE à utiliser dans le cadre des spécifications techniques
+d’interopérabilité adoptées en vertu de la directive 2008/57/CE du Parlement européen et du Conseil (JO L 319 du 4.12.2010, p. 1).
+Règlement (UE) no 1158/2010 de la Commission du 9 décembre 2010 relatif à une
+méthode de sécurité commune pour l’évaluation de la conformité aux exigences
+pour l’obtention de certificats de sécurité ferroviaire (JO L 326 du 10.12.2010,
+p. 11).
+Règlement (UE) no 1169/2010 de la Commission du 10 décembre 2010 relatif à une
+méthode de sécurité commune pour l’évaluation de la conformité aux exigences
+pour l’obtention d’un agrément de sécurité ferroviaire (JO L 327 du 11.12.2010,
+p. 13).
+Règlement (UE) no 201/2011 de la Commission du 1er mars 2011 relatif au modèle
+de déclaration de conformité avec un type autorisé de véhicule ferroviaire (JO L 57
+du 2.3.2011, p. 8).
+
+37
 
 0.740.72
 
 Réglementation générale et trafic combiné
 
-Directive 95/19/CE du Conseil du 19 juin 1995 concernant la répartition des capacités d’infrastructure ferroviaire et la perception de redevances d’utilisation de
-l’infrastructure (JO L 143 du 27.6.1995, p. 75).
-Directive 91/440/CEE du Conseil du 29 juillet 1991, relative au développement de
-chemins de fer communautaires (JO L 237 du 24.8.1991, p. 25).
+Décision 2011/229/UE de la Commission du 4 avril 2011 relative à la spécification
+technique d’interopérabilité concernant le sous-système «matériel roulant – bruit» du
+système ferroviaire transeuropéen conventionnel (JO L 99 du 13.4.2011, p. 1),
+modifiée par la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO
+L 217 du 14.8.2012, p. 20).
+Décision 2011/274/UE de la Commission du 26 avril 2011 concernant une spécification technique d’interopérabilité relative au sous-système «énergie» du système
+ferroviaire transeuropéen conventionnel (JO L 126 du 14.5.2011, p. 1), modifiée par
+la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO L 217 du
+14.8.2012, p. 20).
+Décision 2011/275/UE de la Commission du 26 avril 2011 concernant une spécification technique d’interopérabilité relative au sous-système «infrastructure» du système ferroviaire transeuropéen conventionnel (JO L 126 du 14.5.2011, p. 53), modifiée par la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO L 217 du
+14.8.2012, p. 20).
+Décision 2011/291/UE de la Commission du 26 avril 2011 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» –
+«Locomotives et matériel roulant destiné au transport de passagers» du système
+ferroviaire transeuropéen conventionnel (JO L 139 du 26.5.2011, p. 1), modifiée en
+dernier lieu par la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO
+L 217 du 14.8.2012, p. 20).
+Règlement (UE) no 445/2011 de la Commission du 10 mai 2011 concernant un
+système de certification des entités chargées de l’entretien des wagons de fret et
+modifiant le Règlement (CE) no 653/2007 (JO L 122 du 11.5.2011, p. 22).
+Règlement (UE) no 454/2011 de la Commission du 5 mai 2011 relatif à la spécification technique d’interopérabilité concernant le sous-système «applications télématiques au service des voyageurs» du système ferroviaire transeuropéen (JO L 123 du
+12.5.2011, p. 11), modifié par le règlement (UE) no 665/2012 de la Commission du
+20 juillet 2012 (JO L 194 du 21.7.2012, p. 1).
+Décision d’exécution 2011/633/UE de la Commission du 15 septembre 2011 relative
+aux spécifications communes du registre de l’infrastructure ferroviaire (JO L 256 du
+1.10.2011, p. 1).
+Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au
+registre européen des types de véhicules ferroviaires autorisés (JO L 264 du
+8.10.2011, p. 32).
+Décision 2012/88/UE de la Commission du 25 janvier 2012 relative à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande
+et signalisation» du système ferroviaire transeuropéen (JO L 51 du 23.2.2012, p. 1).
+Décision 2012/757/UE de la Commission du 14 novembre 2012 concernant la
+spécification technique d’interopérabilité relative au sous-système «Exploitation et
+gestion du trafic» du système ferroviaire de l’Union européenne et modifiant la
+décision 2007/756/CE (JO L 345 du 15.12.2012, p. 1).
+
+38
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+0.740.72
+
+Règlement (UE) no 1077/2012 de la Commission du 16 novembre 2012 concernant
+une méthode de sécurité commune aux fins de la surveillance exercée par les autorités nationales de sécurité après la délivrance d’un certificat de sécurité ou d’un
+agrément de sécurité (JO L 320 du 17.11.2012, p. 3).
+Règlement (UE) no 1078/2012 de la Commission du 16 novembre 2012 concernant
+une méthode de sécurité commune aux fins du contrôle que doivent exercer les
+entreprises ferroviaires et les gestionnaires d’infrastructure après l’obtention d’un
+certificat de sécurité ou d’un agrément de sécurité, ainsi que les entités chargées de
+l’entretien (JO L 320 du 17.11.2012, p. 8).
+Règlement (UE) no 321/2013 de la Commission du 13 mars 2013 relatif à la spécification technique d’interopérabilité concernant le sous-système «matériel roulant –
+wagons pour le fret» du système ferroviaire dans l’Union européenne et abrogeant la
+décision 2006/861/CE (JO L 104 du 12.4.2013, p. 1).
 
 Section 5
 
@@ -1845,12 +1993,16 @@ des taux d’accises sur les huiles minérales (JO L 316 du 31.10.1992, p. 19).
 Directive 2004/54/CE du Parlement européen et du Conseil du 29 avril 2004
 concernant les exigences de sécurité minimales applicables aux tunnels du réseau
 routier transeuropéen (JO L 167 du 30.4.2004, p. 39).
+Directive 2008/96/CE du Parlement européen et du Conseil du 19 novembre 2008
+concernant la gestion de la sécurité des infrastructures routières (JO L 319,
+29.11.2008, p. 59).
 
-36
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+39
 
 0.740.72
+
+Réglementation générale et trafic combiné
+
 Annexe 2
 
 Modalités d’application des redevances prévues à l’art. 8
@@ -1881,12 +2033,11 @@ véhicule respectant la norme EURO I et 210 CHF pour un véhicule respectant au
 moins la norme EURO II. La redevance est appliquée selon les modalités définies à
 l’art. 40.
 
-37
+40
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
-
 Annexe 3
 
 Communauté européenne
@@ -1916,16 +2067,13 @@ compte d’autrui tels que définis dans le règlement (CEE) no 881/92 du Consei
 Observations particulières: ...........................................................................................
 .......................................................................................................................................
 .......................................................................................................................................
-La présente licence est valable du .................. au .......................................................
+La présente licence est valable du ................. au .......................................................
 Délivrée à ........................................................ le .........................................................
 ............................................................
 17
-
 15
 
 16
-
-38
 
 Signe distinctif du pays: (A) Autriche (à partir du 1er janvier 1997), (B) Belgique,
 (DK) Danemark, (D) Allemagne, (GR) Grèce, (E) Espagne, (F) France, (FIN) Finlande,
@@ -1933,9 +2081,11 @@ Signe distinctif du pays: (A) Autriche (à partir du 1er janvier 1997), (B) Belg
 (UK) Royaume-Uni.
 Nom ou raison sociale et adresse complète du transporteur.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+41
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 (Deuxième page de la licence)
 (Texte libellé dans la, les ou une des langues officielles de l’Etat membre qui délivre
@@ -1991,26 +2141,27 @@ de la licence ou qu’elle est immatriculée ou admise à la circulation d’un 
 18
 19
 
+42
+
 Signature et cachet de l’autorité ou de l’organisme compétent qui délivre la licence.
 JO CE L 95 du 9.4.1992, p. 1.
 Par «véhicule» il faut entendre un véhicule à moteur immatriculé dans un Etat membre ou
 un ensemble de véhicules couplés dont au moins le véhicule à moteur est immatriculé
 dans un Etat membre, destinés exclusivement au transport de marchandises.
 
-39
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+0.740.72
+
+La licence doit être présentée à toute réquisition des agents chargés du contrôle.
+Le titulaire est tenu de respecter sur le territoire de chaque Etat membre les dispositions législatives, réglementaires et administratives en vigueur dans cet Etat, notamment en matière de transport et de circulation.
+
+43
 
 0.740.72
 
 Réglementation générale et trafic combiné
 
-La licence doit être présentée à toute réquisition des agents chargés du contrôle.
-Le titulaire est tenu de respecter sur le territoire de chaque Etat membre les dispositions législatives, réglementaires et administratives en vigueur dans cet Etat, notamment en matière de transport et de circulation.
-
-40
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-0.740.72
 Annexe 4
 
 Transports libérés de tout régime de licence et de toute
@@ -2058,12 +2209,11 @@ l’ensemble des activités de l’entreprise.
 d’autres articles nécessaires en cas de secours d’urgence, notamment en cas de
 catastrophes naturelles.
 
-41
+44
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
-
 Annexe 5
 
 Inventaire des dispositions contenues dans les accords bilatéraux
@@ -2152,8 +2302,6 @@ trafics triangulaires proprement dit et improprement dit admis moyennant autoris
 24
 25
 
-42
-
 RS 0.741.619.136
 RS 0.741.619.163
 RS 0.741.619.172
@@ -2161,9 +2309,11 @@ RS 0.741.619.314
 RS 0.741.619.332
 RS 0.741.619.345
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+45
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Pays
 
@@ -2259,16 +2409,16 @@ Pays-Bas
 28
 29
 
+46
+
 RS 0.741.619.349.1
 RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-43
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Pays
 
@@ -2318,15 +2468,16 @@ transit par l’Autriche.
 31
 32
 
-44
-
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+47
 
 0.740.72
+
+Réglementation générale et trafic combiné
+
 Annexe 6
 
 Exemptions à la limite de poids et à l’interdiction de circuler
@@ -2338,16 +2489,12 @@ de la frontière33 (et inversement), des exceptions sont autorisées, sans émol
 pour des marchandises quelconques jusqu’à un poids total de 40 t et pour le transport de conteneurs ISO de 40 pieds en trafic combiné, jusqu’à concurrence de 44 t.
 Pour des raisons de construction de routes, certains bureaux de douane appliquent
 des poids inférieurs.
+
 II. Autres exemptions à la limite de poids
 Pour des courses en provenance de l’étranger à destination d’un lieu situé au-delà de
 la zone suisse proche de la frontière34 (et inversement) et pour le transit à travers la
 Suisse, un poids total effectif en charge supérieur au poids maximal autorisé en
 Suisse peut aussi être autorisé, pour les transports non visés à l’art. 8:
-
-33
-
-34
-
 a)
 
 pour le transport de marchandises indivisibles lorsque, malgré l’emploi d’un
@@ -2372,32 +2519,40 @@ e)
 pour les parcours routiers initiaux et terminaux d’un transport combiné, en
 règle générale dans un rayon de 30 km à partir du terminal.
 
-La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la
-5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles
-le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré
-à partir du bureau de douane.
-La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la
-5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles
-le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré
-à partir du bureau de douane.
-
-45
-
-0.740.72
-
-Réglementation générale et trafic combiné
-
 III. Exemption à l’interdiction de circuler la nuit et le dimanche
 Les exceptions suivantes à l’interdiction de circuler le dimanche et la nuit sont prévues:
 a)
 
+33
+
+34
+
+48
+
 sans autorisation spéciale:
-– les courses effectuées pour assurer les premiers secours en cas de catastrophe,
-– les courses effectuées pour assurer les premiers secours en cas
-d’accident d’exploitation, notamment dans les entreprises de transports
-publics et dans le trafic aérien;
+
+La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la
+5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles
+le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré
+à partir du bureau de douane.
+La zone proche de la frontière est définie dans l’annexe 4 au compte rendu de la
+5e réunion du Comité mixte institué dans le cadre de l’accord de 1992, tenue à Bruxelles
+le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré
+à partir du bureau de douane.
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
+
+–
+–
 
 b)
+
+0.740.72
+
+les courses effectuées pour assurer les premiers secours en cas de catastrophe,
+les courses effectuées pour assurer les premiers secours en cas
+d’accident d’exploitation, notamment dans les entreprises de transports
+publics et dans le trafic aérien;
 
 avec autorisation spéciale:
 Pour les transports de marchandises qui, par leur nature, justifient des courses de nuit et, pour des motifs fondés, le dimanche:
@@ -2413,11 +2568,12 @@ En vue de faciliter les procédures d’autorisation, des autorisations valables
 12 mois pour n’importe quel nombre de courses peuvent être délivrées pour autant
 que toutes les courses soient de même nature.
 
-46
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+49
 
 0.740.72
+
+Réglementation générale et trafic combiné
+
 Annexe 7
 
 Transport international de passagers en autocar et autobus
@@ -2426,6 +2582,9 @@ Art. 1
 Définitions
 
 Aux fins du présent Accord, les définitions figurant ci-après s’appliquent:
+
+50
+
 1.
 
 Services réguliers
@@ -2462,11 +2621,10 @@ L’organisation de services parallèles ou temporaires comparables aux
 services réguliers existants et captant la même clientèle que ces derniers
 est soumise à autorisation selon la procédure établie à la section I.
 2.2 Les services visés au présent point 2 ne perdent pas le caractère de services occasionnels par le fait qu’ils sont effectués avec une certaine fréquence.
-47
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 2.3 Les services occasionnels peuvent être exploités par un groupe de
 transporteurs agissant pour compte du même donneur d’ordre.
@@ -2504,9 +2662,6 @@ l’entreprise gérante, avec copie aux autres entreprises. L’autorisation men
 noms de tous les exploitants.
 2. La durée maximale de validité de l’autorisation est de cinq ans.
 3. L’autorisation détermine:
-
-48
-
 a)
 
 le type de service;
@@ -2523,9 +2678,11 @@ d)
 
 les arrêts et les horaires.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+51
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 4. L’autorisation doit être conforme au modèle établi par le règlement (CE)
 no 2121/9835.
@@ -2570,6 +2727,8 @@ suisse pour les transporteurs suisses délivrée à l’exploitant du service r�
 
 36
 
+52
+
 Règlement (CEE) no 2121/98 de la Commission, du 2 oct. 1998, portant modalités
 d’application des règlements (CEE) no 684/92 et (CE) no 12/98 du Conseil en ce qui
 concerne les documents pour les transports de voyageurs effectués par autocar et autobus
@@ -2578,12 +2737,11 @@ publié au Journal officiel des Communautés européennes L 268 du 3.10.1998, p.
 RO 2009 6027 art. 82 ch. 1]. Voir actuellement l'O du 4 noc. 2009 sur le transport de
 voyageurs (RS 745.11).
 
-49
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
-0.740.72
 Art. 4
 
-Réglementation générale et trafic combiné
+0.740.72
 
 Procédure d’autorisation
 
@@ -2600,9 +2758,6 @@ accord et l’autorité délivrante accorde l’autorisation.
 3. Sous réserve des par. 7 et 8, l’autorité délivrante prend une décision dans un délai
 de quatre mois à compter de la date d’introduction de la demande par le transporteur.
 4. L’autorisation est accordée à moins que:
-
-50
-
 a)
 
 le demandeur ne soit pas en mesure d’exécuter le service faisant l’objet de la
@@ -2636,9 +2791,11 @@ l’autorité compétente d’une Partie contractante ne décide, sur la base d�
 analyse détaillée, que ledit service affecterait sérieusement la viabilité d’un
 service ferroviaire comparable sur les tronçons directs concernés. Toute décision prise en application de la présente disposition, ainsi que sa justification, sont notifiées aux transporteurs concernés.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+53
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 A partir du 1er janvier 2000, dans le cas où un service international par autocars et autobus existant affecte sérieusement la viabilité d’un service ferroviaire comparable sur les tronçons directs concernés, l’autorité compétente
 d’une Partie contractante peut, avec l’accord du Comité mixte, suspendre ou
@@ -2676,16 +2833,17 @@ La procédure à suivre en matière de caducité de l’autorisation est conform
 
 37
 
+54
+
 [RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547.
 RO 2009 6027 art. 82 ch. 1]. Voir actuellement l'O du 4 noc. 2009 sur le transport de
 voyageurs (RS 745.11).
 
-51
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
-0.740.72
 Art. 7
 
-Réglementation générale et trafic combiné
+0.740.72
 
 Obligations des transporteurs
 
@@ -2724,11 +2882,11 @@ Attestation
 L’attestation prévue à l’art. 18, par. 6, de l’accord est délivrée par l’autorité compétente de la Suisse ou de l’Etat membre de la Communauté où le véhicule est immatriculé.
 Elle est conforme au modèle fixé par le règlement (CE) no 2121/98.
 
-52
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+55
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Section III
 Contrôles et sanctions
@@ -2774,6 +2932,9 @@ Art. 12
 Assistance mutuelle
 
 1. Sur demande, les autorités compétentes des Parties contractantes se communiquent mutuellement tous renseignements utiles en leur possession sur:
+
+56
+
 –
 
 les infractions au présent Accord, ainsi qu’aux autres règles applicables aux
@@ -2786,11 +2947,9 @@ Partie contractante, ainsi que les sanctions appliquées,
 les sanctions appliquées à leurs propres transporteurs pour les infractions
 commises sur le territoire de l’autre Partie contractante.
 
-53
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 2. Les autorités compétentes de la Partie contractante d’établissement du transporteur retirent la licence communautaire ou la licence similaire suisse pour les transporteurs suisses lorsque le titulaire:
 –
@@ -2817,11 +2976,12 @@ Ces sanctions sont déterminées en fonction de la gravité de l’infraction co
 le titulaire de la licence communautaire ou la licence similaire suisse pour les transporteurs suisses et en fonction du nombre total des copies conformes dont il dispose
 au regard de son trafic international.
 
-54
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+57
 
 0.740.72
+
+Réglementation générale et trafic combiné
+
 Annexe 8
 
 Inventaire des dispositions contenues dans les accords bilatéraux
@@ -2923,8 +3083,18 @@ Selon le droit national
 (pas d’accord bilatéral)
 art. 3
 – selon le droit national
+Par. 2, ch. 2
+– selon le droit national
 
 Luxembourg 17.5.197246
+
+1.6.1972
+
+20.5.195247
+
+15.6.1952
+
+Pays-Bas
 
 38
 39
@@ -2935,8 +3105,9 @@ Luxembourg 17.5.197246
 44
 45
 46
+47
 
-1.6.1972
+58
 
 RS 0.741.619.136
 RS 0.741.619.163
@@ -2947,12 +3118,11 @@ RS 0.741.619.345
 RS 0.741.619.349.1
 RS 0.741.619.372
 RS 0.741.619.518
+RS 0.741.619.636
 
-55
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Pays
 
@@ -2962,20 +3132,12 @@ Entrée en vigueur le
 
 Conditions
 
-Pays-Bas
-
-20.5.195247
-
-15.6.1952
-
 Portugal
 
 28.6.197348
 
 1.1.1974
 
-Par. 2, ch. 2
-– selon le droit national
 Protocole à l’accord, ch. 5 et 6
 – entente réciproque
 – réciprocité
@@ -2994,21 +3156,20 @@ Royaume-Uni 20.12.197449
 
 Suède
 
-47
 48
 49
 50
 
-56
-
-RS 0.741.619.636
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+59
 
 0.740.72
+
+Réglementation générale et trafic combiné
+
 Annexe 9
 
 Annexe relative à la qualité des services de transport ferroviaire
@@ -3026,6 +3187,8 @@ et du transport ferroviaire de marchandises à travers la Suisse.
 marchandises et du transport combiné comprennent au minimum:
 –
 
+60
+
 l’adéquation des horaires et de la vitesse avec les besoins des utilisateurs;
 
 –
@@ -3041,11 +3204,9 @@ pour les utilisateurs en cas de non-respect de ces engagements par les opérateu
 
 les conditions de réservation.
 
-57
-
 0.740.72
 
-Réglementation générale et trafic combiné
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 Annexe 10
 
@@ -3056,11 +3217,11 @@ l’art. 40 sont appliquées selon les modalités suivantes:
 en Suisse.
 (b) elles sont proportionnelles à la catégorie par poids du véhicule.
 
-58
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+61
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Acte final
 
@@ -3094,11 +3255,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-59
+62
+
+Transport de marchandises et de voyageurs par rail et par route. Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Déclaration commune relative à l’art. 38, par. 6
 Les Parties contractantes déclarent que les dispositions de l’art. 38, par. 6, ne portent
@@ -3141,22 +3302,22 @@ accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
 la formule de l’art. 100 de l’accord EEE52.
 
-51
-52
-
-60
-
-RS 0.632.401.2
-FF 1992 IV 655
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-0.740.72
-
 Déclaration de la Suisse relative à l’utilisation des contingents (40 t)
 La Suisse déclare qu’au maximum 50 % des contingents prévus à l’art. 8 de l’accord
 pour des véhicules suisses d’un poids total effectif en charge ne dépassant pas 40 t
 sera utilisé pour effectuer des transports d’importation, d’exportation et de transit.
+
+51
+52
+
+RS 0.632.401.2
+FF 1992 IV 655
+
+63
+
+0.740.72
+
+Réglementation générale et trafic combiné
 
 Déclaration de la CE relative à l’utilisation des contingents (40 t)
 La Communauté déclare que, d’après les chiffres actuels, elle estime qu’environ
@@ -3175,6 +3336,9 @@ douanières (art. 43, par. 1)
 Afin de faciliter le dédouanement aux points de passage routiers aux frontières entre
 l’Union européenne et la Suisse, la Suisse s’engage à adopter les mesures suivantes,
 qui seront fixées à titre prioritaire au cours de l’année 1999 par le comité mixte établi en vertu de l’accord de 1992:
+
+64
+
 –
 
 assurer, en coopération avec les bureaux de douane des pays frontaliers, que
@@ -3191,11 +3355,3 @@ assurer, d’ici au 1er janvier 2000, et maintenir par la suite, en coopération
 avec les autorités douanières des pays frontaliers, un temps de dédouanement pour les poids lourds de 30 minutes lors de chaque passage entre la
 Suisse et l’Union (mesuré à partir de l’entrée au premier poste de douane
 jusqu’à la sortie du second).
-
-61
-
-0.740.72
-
-62
-
-Réglementation générale et trafic combiné
