@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/85803/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf"
 ---
@@ -17,18 +17,17 @@ Weisungen zur Führung von privaten Volksschulen
 (Vom 1. Februar 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf §§ 69 - 72 der Verordnung über die Volksschule vom 19. Oktober
-2005,2
+gestützt auf §§ 69 - 72 des Volksschulgesetzes vom 19. Oktober 2005, 2
 
 beschliesst:
-§1
+§13
 
 Grundauftrag
 
-Der Zweckparagraph der Verordnung über die Volksschule gilt auch für private
-Volksschulen (Privatschulen) und den Privatunterricht (Home Schooling) zur
-Erfüllung der Schulpflicht.
-§23
+Der Zweckparagraph des Volksschulgesetzes gilt auch für private Volksschulen
+(Privatschulen) und den Privatunterricht (Home Schooling) zur Erfüllung der
+Schulpflicht.
+§24
 
 Schularten
 
@@ -38,13 +37,12 @@ b) Bilinguale Privatschulen nach kantonalem Lehrplan. Der Unterricht findet
 hälftig in Deutsch und in einer Fremdsprache statt.
 c) Internationale Schulen nach national oder international anerkanntem Lehrplan mit einer Weltsprache als Unterrichtssprache. Deutsch kann als Fremdsprache angeboten werden.
 d) Privatunterricht (Home Schooling). Der Unterricht zur Erfüllung der Schulpflicht wird über längere Zeit privat organisiert und erteilt.
-§34
+§35
 
 Bewilligungsverfahren
 a) Privatschulen mit Deutsch als Unterrichtssprache und
 bilinguale Schulen
 
-1
 Dem Erziehungsrat ist mindestens ein halbes Jahr vor Eröffnung der Schule ein
 schriftliches Gesuch in der Amtssprache des Kantons mit folgenden Unterlagen
 einzureichen:
@@ -58,7 +56,9 @@ Weiterbildung und Weiterentwicklung;
 − ein Businessplan mit Finanzierungsnachweis;
 − Angaben zum Standort der Schule und den Schulräumlichkeiten, zu Spielund Pausenplätzen und weiteren Einrichtungen;
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 1
 
@@ -69,14 +69,14 @@ Zustimmung der Gemeinde zum Standort sowie Bestätigung der Erfüllung
 von Sicherheitsvorschriften im Bereich Hygiene, Feuer-, Blitz- und Wasserschutz.
 2
 Bewilligungen werden jeweils auf maximal vier Jahre ausgestellt. Verlängerungen erteilt in der Regel das Amt für Volksschulen und Sport.
-§ 3a 5
+§ 3a 6
 
 b) Internationale Schulen
 
 Das Bewilligungsverfahren gemäss § 3 Bst. a ist anwendbar. Die Schule hat sich
 über die entsprechende Anerkennung als internationale Schule auszuweisen. Bis
 diese vorliegt, wird eine provisorische Bewilligung erteilt.
-§ 3b 6
+§ 3b 7
 
 c) Privatunterricht
 
@@ -84,7 +84,7 @@ Für die Erteilung der Bewilligung zum Besuch von Privatunterricht ist dem Amt
 für Volksschulen und Sport mindestens ein halbes Jahr vor Beginn des Privatunterrichts ein begründetes schriftliches Gesuch mit einem Unterrichtsprogramm
 sowie Angaben zur unterrichtenden Person, zu den Schulungsräumen und zum
 Stundenplan einzureichen.
-§47
+§48
 
 Titel: Bedingungen
 a) Schulische Bedingungen
@@ -101,7 +101,7 @@ Die Leistungsmessungen nach den kantonalen Weisungen sowie die Absolvierung des 
 Der kantonale Rahmenferienplan ist einzuhalten. Für die jährliche Unterrichtszeit sind 326 – 334 Schulhalbtage auszuweisen.
 1
 
-§ 4a 8
+§ 4a 9
 
 b) Personelle Bedingungen
 
@@ -119,11 +119,10 @@ Die Trägerschaft regelt den Versicherungsschutz für die Schule und das Lehrper
 2
 
 618.111
-§ 4b 9
+§ 4b 10
 
 c) Räumliche Bedingungen
 
-1
 Die Räumlichkeiten müssen eine angemessene Grösse aufweisen und über eine
 adäquate Infrastruktur verfügen. Die Bestimmungen über den Bau und die Ausstattung von Schulanlagen sind wegweisend.
 2
@@ -131,18 +130,18 @@ Fachräume müssen zur Verfügung stehen. Fehlende Fachräume hat die Trägersch
 3
 Das Pausenareal hat eine Mindestgrösse von 400 – 500 m2 bzw. 3 – 4 m2 pro
 Kind aufzuweisen.
+1
 
-§ 4c 10
+§ 4c 11
 
 Meldepflicht
 
 Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde
 der Wohnortsgemeinde der betreffenden Kinder.
-§ 4d 11
+§ 4d 12
 
 Ausnahmen
 
-1
 Internationale Schulen sind von der Erfüllung des kantonalen Lehrplans und
 den Leistungsmessungen dispensiert. Bei diesen Schulen ist der Übertritt in
 eine öffentliche Schule im Kanton in der Regel nicht gewährleistet. Die Unterrichtszeit orientiert sich an den nationalen oder internationalen Vorgaben.
@@ -150,8 +149,9 @@ eine öffentliche Schule im Kanton in der Regel nicht gewährleistet. Die Unterr
 Privatunterricht ist von der Erfüllung der Bedingungen teilweise ausgenommen.
 Verbindlich sind die Einhaltung der Lehrpläne und die Gewährleistung des Übertritts in die öffentliche Schule sowie das Ausstellen von Zeugnissen und die
 Vorgaben betreffend Ausbildung der unterrichtenden Lehrperson.
+1
 
-§ 5 12
+§ 5 13
 
 Aufsicht
 
@@ -170,7 +170,7 @@ Die Bewilligungsbehörde kann bei Nichteinhaltung der Rahmenbedingungen
 die Bewilligung für das Führen einer Privatschule bzw. für den Besuch von Privatunterricht entziehen.
 1
 
-§ 6 13
+§ 6 14
 
 Weitere Leistungen
 
@@ -178,7 +178,7 @@ Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterric
 
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -195,7 +195,7 @@ und Sport bedient.
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.14
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft. 15
 Mit ihrem Inkrafttreten werden die Rahmenbedingungen für Privatschulen vom
 15. Februar 1995 aufgehoben.
 3
@@ -204,7 +204,8 @@ aufgenommen.
 1
 2
 
-II. Übergangsbestimmung zur Änderung vom 16. September 2010 15
+II. Übergangsbestimmung zur Änderung vom 16. September 2010 16
+1
 Gesuche für die Führung von Privatschulen und zur Erteilung von Privatunterricht ab dem Schuljahr 2010/2011 werden nach den geänderten Weisungen
 beurteilt.
 2
@@ -212,25 +213,23 @@ Bereits bewilligte Privatschulen haben bis 1. August 2012 die geänderten
 Weisungen zu erfüllen und innerhalb von vier Jahren seit der letzten Bewilligung
 ein Gesuch zur Weiterführung des Schulangebots beim Amt für Volksschulen
 und Sport einzureichen.
-1
 
 1
-GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d) und vom 16. September 2010 (GS
-22-119).
+GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22119) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 2
 SRSZ 611.210.
 3
-Fassung vom 16. September 2010.
+Fassung vom 12. Dezember 2013.
 4
 Fassung vom 16. September 2010.
 5
-Neu eingefügt am 16. September 2010.
+Fassung vom 16. September 2010.
 6
 Neu eingefügt am 16. September 2010.
 7
-Fassung vom 16. September 2010.
-8
 Neu eingefügt am 16. September 2010.
+8
+Fassung vom 16. September 2010.
 9
 Neu eingefügt am 16. September 2010.
 10
@@ -238,14 +237,17 @@ Neu eingefügt am 16. September 2010.
 11
 Neu eingefügt am 16. September 2010.
 12
+Neu eingefügt am 16. September 2010.
+13
 Abs. 1 und 2 in der Fassung vom 2. Juli 2008. Abs. 3 und 4 neu eingefügt am 16. September
 2010; bisheriger Abs. 3 wird zu Abs. 5.
-13
-Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
 14
-1. August 2006 (Abl 2006 1117); Inkrafttreten der Änderungen: vom 2. Juli 2008 am 1. Juli
-2008 (Abl 2008 1512) und vom 16. September 2010 am 1. August 2010 (Abl 2010 2213).
+Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
 15
+1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
+1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213) und vom 12. Dezember
+2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+16
 Neu eingefügt am 16. September 2010.
 
 4
