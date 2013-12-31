@@ -1,16 +1,17 @@
 ---
 jurisdiction: "SZ"
 number: "143.110"
-title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
+title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/82916/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16795"
 format: "pdf"
 ---
 
 143.110
-Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung 1
+Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung
+(Regierungs- und Verwaltungsorganisationsgesetz, RVOG) 1
 (Vom 27. November 1986)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -52,8 +53,9 @@ d) den Kanton nach innen und aussen vertritt.
 2
 Die Regierungstätigkeit hat Vorrang vor den anderen Aufgaben des Regierungsrates.
 3
-Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal
-pro Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen Ziele und Mittel des staatlichen Handelns.
+Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal pro
+Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen
+Ziele und Mittel des staatlichen Handelns.
 1
 
 §4
@@ -62,9 +64,10 @@ Leitung der kantonalen Verwaltung
 
 Der Regierungsrat stellt die rechtmässige, zweckmässige und leistungsfähige
 Tätigkeit der kantonalen Verwaltung sicher.
+
 1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 1
 
@@ -126,8 +129,7 @@ Nach einer Ersatzwahl bestimmt der Regierungsrat den Amtsantritt des neugewählt
 
 Verteilung der Departemente
 
-Zu Beginn jeder Amtsperiode überträgt der Regierungsrat jedem seiner Mitglieder die Leitung eines Departementes und bezeichnet er für jeden
-Departementsvorsteher einen Stellvertreter.
+Zu Beginn jeder Amtsperiode überträgt der Regierungsrat jedem seiner Mitglieder die Leitung eines Departementes und bezeichnet er für jeden Departementsvorsteher einen Stellvertreter.
 1
 
 2
@@ -135,6 +137,7 @@ Departementsvorsteher einen Stellvertreter.
 143.110
 Hat während der Amtsperiode eine Ersatzwahl stattgefunden, entscheidet der
 Regierungsrat erneut über die Verteilung der Departemente und der Stellvertretungen.
+
 2
 
 § 11
@@ -154,7 +157,6 @@ Die Sitzungen des Regierungsrates sind nicht öffentlich.
 
 Leitung
 
-1
 Der Landammann leitet die Verhandlungen des Regierungsrates und vertritt ihn
 nach aussen.
 2
@@ -164,43 +166,44 @@ genommen sowie zweckmässig und beförderlich erledigt werden.
 Ist der Landammann verhindert, tritt der Landesstatthalter, und wenn auch
 dieser verhindert ist, das amtsälteste Mitglied des Regierungsrates an seine
 Stelle.
+1
 
 § 13
 
 Beschlussfassung
 
+1
 Die Mitglieder des Regierungsrates sind unter Vorbehalt von Abs. 2 zur Stimmabgabe verpflichtet. Es wird offen abgestimmt.
 2
 Der Landammann stimmt nur bei Stimmengleichheit.
 3
 Bei allen Beschlüssen und Wahlen ist das absolute Mehr der anwesenden
 Mitglieder erforderlich.
-1
 
 § 14
 
 Präsidialverfügung
 
-1
 Ausnahmsweise kann ein dringendes Geschäft, das aus zeitlichen Gründen
 nicht dem Regierungsrat unterbreitet werden kann, durch Präsidialverfügung des
 Landammanns erledigt werden.
 2
 Der Entscheid ist nachträglich dem Regierungsrat zur Genehmigung zu unterbreiten.
+1
 
 § 15
 
 Protokoll
 
-1
 Der Staatsschreiber oder sein Stellvertreter nimmt mit beratender Stimme an
 den Sitzungen des Regierungsrates teil. Er führt das Protokoll und sorgt für die
 Ausfertigung der Beschlüsse.
 2
 Die Beschlüsse werden den Beteiligten durch Protokollauszug mitgeteilt. Die
 Öffentlichkeit wird über Beschlüsse von allgemeinem Interesse informiert.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 3
 
@@ -210,8 +213,8 @@ SRSZ 1.2.2010
 Unterzeichnung
 
 Die Beschlüsse des Regierungsrates von allgemeinverbindlicher Natur und im
-Rahmen der Rechtspflege, die Vorlagen für den Kantonsrat und die Schreiben
-an eidgenössische und ausserkantonale Behörden werden zusammen vom Landammann und vom Staatsschreiber unterzeichnet.
+Rahmen der Rechtspflege, die Vorlagen für den Kantonsrat und die Schreiben an
+eidgenössische und ausserkantonale Behörden werden zusammen vom Landammann und vom Staatsschreiber unterzeichnet.
 2
 Die übrigen Protokollauszüge und Schreiben werden vom Staatsschreiber unterzeichnet.
 1
@@ -224,6 +227,7 @@ Stellung
 Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
 Der Staatsschreiber ist Vorsteher der Staatskanzlei und erster Mitarbeiter des
 Regierungsrates und des Landammanns.
+
 1
 2
 
@@ -296,19 +300,18 @@ es zur Behandlung der Geschäfte erforderlich ist.
 
 Sekretariat
 
-1
 Das Departementssekretariat ist die allgemeine Stabsstelle des Departementes
 und wird vom Departementssekretär geleitet, der den Departementsvorsteher in
 der Leitung des Departementes unterstützt.
 2
 Es besorgt die allgemeinen Geschäfte des Departementes und weitere, ihm
 übertragene Sachaufgaben.
+1
 
 § 24 7
 
 Gliederung
 
-1
 Der Regierungsrat gliedert die Departemente in Ämter, die dem Departementsvorsteher unmittelbar unterstellt sind. Er kann Dienststellen bilden, die einem
 Amt, dem Departementssekretariat oder dem Departementsvorsteher direkt
 unterstellt werden.
@@ -317,8 +320,9 @@ Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten
 oder an private Organisationen übertragen werden. Unselbständige Anstalten
 werden einem Departement oder einem Amt unterstellt, selbständige Anstalten
 zugeordnet.
+1
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 5
 
@@ -341,19 +345,18 @@ gestützt auf die Gesetzgebung nicht in eigenem Namen handeln. Die Staatskanzlei
 
 Kommissionen
 
-1
 Soweit es die Gesetzgebung verlangt oder ein Bedürfnis besteht, können dem
 Departement zur Beratung in Sachfragen oder für besondere Aufgaben Kommissionen beigegeben werden.
 2
 Die Kommissionen werden vom Regierungsrat für eine Amtsperiode oder die
 Dauer eines Auftrages gewählt.
+1
 
 IV. Zusammenarbeit in der Verwaltung
 § 27
 
 Grundsätze
 
-1
 Berührt ein Geschäft mehrere Departemente, haben die Beteiligten von sich
 aus für die gegenseitige Information und die Koordination zu sorgen.
 2
@@ -362,25 +365,27 @@ mehrerer Departemente fällt und er entscheidet über Kompetenzkonflikte zwische
 3
 Sind mehrere Departemente an einem Geschäft interessiert, das vom Regierungsrat zu behandeln ist, wird ein Mitberichtsverfahren durchgeführt. Die leitende Stelle sorgt für die zeitgerechte Durchführung des Mitberichtsverfahrens
 und die Vollständigkeit der Akten.
+1
 
 § 28 8
 
 Interdepartementale Ausschüsse
 
-1
 Der Regierungsrat kann für die Abstimmung sachlich abgegrenzter Tätigkeiten
 interdepartementale Konferenzen oder Ausschüsse einsetzen.
 2
 Der Regierungsrat kann auch andere koordinierende Einrichtungen schaffen
 und projektorientierte Arbeitsabläufe vorsehen.
+1
 
 V. Schlussbestimmungen
 § 29
 
 Vollzug
 
-1
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er erlässt Vollzugsverordnungen, in denen namentlich die Zuteilung der Aufgaben an die Staatskanzlei
+
+1
 
 6
 
@@ -394,22 +399,24 @@ Die Departementsvorsteher erlassen für die ihnen unterstellten Verwaltungseinhe
 Aufhebung bisherigen Rechts
 
 Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März
-19689 wird mit Inkrafttreten dieser Verordnung aufgehoben.
-§ 31
+1968 9 wird mit Inkrafttreten dieses Erlasses aufgehoben.
+§ 31 10
 
-Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird gemäss § 31 Abs. 1 der Kantonsverfassung dem fakultativen Referendum unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.10
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 11
+1
 
 1
-GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998
-(Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a), vom
-28. März 2007 (Departementsreform, GS 21-116) und vom 20. Mai 2009 (MSV, GS 22-66e).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a), vom 28.
+März 2007 (Departementsreform, GS 21-116), vom 20. Mai 2009 (MSV, GS 22-66e) und vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Abs. 1 Bst. d neu eingefügt am 28. März 2007; bisherige Bst. d-f werden zu Bst. e-g.
 3
@@ -419,20 +426,23 @@ Neu eingefügt am 28. März 2007.
 5
 Abs. 1 in der Fassung vom 29. Januar 1992.
 6
+
 Fassung vom 28. März 2007.
-7
 Abs. 2 in der Fassung vom 20. Mai 2009.
 8
 Abs. 2 in der Fassung vom 29. Januar 1992.
 9
 GS 15-477, 16-242.
 10
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+11
 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom
 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung
-NFA) am 1. Januar 2008 (Abl 2007 2398), vom 28. März 2007 (Departementsreform) am 1.
-Juli 2008 (Abl. 2007 614) und vom 20. Mai 2009 am 1. August 2009 (Abl 2009 1842) in
-Kraft getreten.
+NFA) am 1. Januar 2008 (Abl 2007 2398), vom 28. März 2007 (Departementsreform) am 1. Juli
+2008 (Abl. 2007 614), vom 20. Mai 2009 am 1. August 2009 (Abl 2009 1842) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+7
 
-SRSZ 1.2.2010
+SRSZ 1.1.2015
 
 7
