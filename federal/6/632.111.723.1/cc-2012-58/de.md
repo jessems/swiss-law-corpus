@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20131201-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Dezember 2013)
+vom 9. Januar 2012 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -64,7 +64,7 @@ angepasst.
 
 632.111.723.1
 
-Schweizerischer Zolltarif
+Zolltarife
 
 Anhang4
 (Art. 1)
@@ -164,21 +164,21 @@ MMP
 VMP
 BUT
 
-33.95
-175.55
-551.45
+52.45
+181.25
+564.90
 
-37.60
-175.90
-652.00
+44.60
+179.55
+654.85
 
-33.95
-175.55
-551.45
+52.45
+181.25
+564.90
 
-37.60
-175.90
-652.00
+44.60
+179.55
+654.85
 
 EU
 
@@ -191,8 +191,8 @@ EU
 0.00
 0.00
 
-Bereinigt gemäss Ziff. I der V des EFD vom 9. Dez. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 4649).
+Bereinigt gemäss Ziff. I der V des EFD vom 9. Dez. 2013 (AS 2013 4649) und vom
+7. Jan. 2014, in Kraft seit 1. Jan. 2014 (AS 2014 177).
 SR 632.10 Anhang
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -230,11 +230,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-585.50
+555.10
 
 =
 
-93.30
+147.70
 
 Andere Ausfuhren6
 
@@ -264,11 +264,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-576.50
+570.80
 
 =
 
-104.00
+124.60
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -301,11 +301,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-672.50
+688.80
 
 =
 
-2.80
+8.70
 
 Andere Ausfuhren7
 
@@ -336,11 +336,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-796.60
+800.00
 
 =
 
-–124.90
+–113.80
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
@@ -349,7 +349,7 @@ Unter Vorbehalt von Art. 2 Abs. 2.
 
 632.111.723.1
 
-Schweizerischer Zolltarif
+Zolltarife
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
@@ -417,14 +417,14 @@ nach anderen Ländern
 38.35a
 28.80c
 
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
 28.80c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
