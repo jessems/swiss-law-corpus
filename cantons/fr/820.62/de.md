@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "820.62"
 title: "Verordnung über den Kantonsanteil an den Kosten der Leistungen der Akut- und Übergangspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31504/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6491"
 format: "pdf"
 ---
 
 820.62
 Verordnung
-vom 28. Februar 2012
+vom 4. Februar 2013
 
 über den Kantonsanteil an den Kosten der Leistungen der
 Akut- und Übergangspflege
@@ -25,7 +25,7 @@ Art. 1
 Der Anteil der öffentlichen Hand an den Kosten der Leistungen der Akutund Übergangspflege für im Kanton wohnhafte Patientinnen und Patienten
 beträgt 55 %.
 Art. 2
-Diese Verordnung tritt am 1. Januar 2013 in Kraft und gilt bis 31.
-Dezember 2013.
+Diese Verordnung tritt am 1. Januar 2014 in Kraft und gilt bis 31.
+Dezember 2014.
 
 1
