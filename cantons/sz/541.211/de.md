@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "541.211"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2008-12-12"
-source: "https://www.lexfind.ch/tolv/84531/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17119"
 format: "pdf-layout"
 ---
@@ -71,9 +71,9 @@ Die Bewilligungsgesuche und Meldungen über den Besitz und das Übertragen von W
 
 <sup>3</sup> Sieht die zuständige Strafbehörde in einem Strafverfahren von der Beschlagnahme oder Einziehung von sichergestellten Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen oder anderen gefährlichen Gegenständen ab, erstattet sie der Kantonspolizei darüber Meldung.
 
-###### § 7 Beschwerde
+###### § 7[^11] Beschwerde
 
-Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege mit Beschwerde beim Regierungsrat angefochten werden.
+Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können nach Massgabe des Verwaltungsrechtspflegegesetzes mit Beschwerde beim Regierungsrat angefochten werden.
 
 # IV. Schlussbestimmung
 
@@ -81,11 +81,11 @@ Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können na
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1999 in Kraft.[^11]
+<sup>2</sup> Sie tritt auf den 1. Januar 1999 in Kraft.[^12]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss betreffend den Vollzug des Konkordates über den Handel mit Waffen und Munition vom 9. November 1970[^12] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss betreffend den Vollzug des Konkordates über den Handel mit Waffen und Munition vom 9. November 1970[^13] aufgehoben.
 
-[^1]: GS 19-357 mit Änderung vom 25. November 2008 (GS 22-45).
+[^1]: GS 19-357 mit Änderungen vom 25. November 2008 (GS 22-45) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Fassung vom 25. November 2008.
 [^3]: SR 514.54.
 [^4]: SR 514.541.
@@ -95,5 +95,6 @@ Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können na
 [^8]: SR 514.546.1.
 [^9]: SR 514.544.1.
 [^10]: Fassung vom 25. November 2008 (Abs. 2 und 3 neu).
-[^11]: Änderung vom 25. November 2008 ist am 12. Dezember 2008 (Abl 2008 2520) in Kraft getreten.
-[^12]: GS 15-820.
+[^11]: Fassung vom 17. Dezember 2013.
+[^12]: Änderungen vom 25. November 2008 am 12. Dezember 2008 (Abl 2008 2520) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^13]: GS 15-820.
