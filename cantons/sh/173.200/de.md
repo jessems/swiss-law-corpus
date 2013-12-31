@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.200"
 title: "Justizgesetz"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/74709/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/74710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14810"
 format: "pdf"
 ---
@@ -1531,7 +1531,7 @@ Aufsichtsbehörde über das Anwaltswesen zu melden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 29
 
@@ -1557,39 +1557,53 @@ Strafverfahren
 Art. 88
 Bemessungsgrundlage
 
+Die Gebühren werden unter Berücksichtigung des Aufwands und
+der wirtschaftlichen Verhältnisse der kostenpflichtigen Person im
+Rahmen nachstehender Beträge festgesetzt.
+33)
+
 Gebühren für
 das Vor-,
 Haupt- und Berufungsverfahren
 
 30
 
-Die Gebühren werden unter Berücksichtigung des Aufwands und
-der wirtschaftlichen Verhältnisse der kostenpflichtigen Person im
-Rahmen nachstehender Beträge festgesetzt.
 Art. 89
 1 Die Gebühren für das Vorverfahren betragen:
+Fr.
 a) bei Erledigung ohne Untersuchungsverfahren:
-− mit Nichtanhandnahmeverfügung: Fr. 200.– bis Fr. 3'000.–;
-− mit Strafbefehl: Fr. 200.– bis Fr. 1'500.–;
+- mit Nichtanhandnahmeverfügung
+250 - 3'000
+- mit Strafbefehl
+250 - 1'500
 b) bei Abschluss des Untersuchungsverfahrens:
-− mit Einstellungsverfügung: Fr. 200.– bis Fr. 50'000.–;
-− mit Strafbefehl: Fr. 200.– bis Fr. 10'000.–;
-− mit Anklageerhebung: Fr. 200.– bis Fr. 100'000.–;
+- mit Einstellungsverfügung
+250 - 50'000
+- mit Strafbefehl
+250 - 10'000
+- mit Anklageerhebung
+250 - 100'000
 2 Die Gebühren für das Hauptverfahren betragen:
 a) bei Erledigung ohne Urteil:
-− mit Einstellungs- oder Abschreibungsverfügung: Fr. 200.–
-bis Fr. 3'000.–;
-− mit Beschluss der Strafkammer: Fr. 200.– bis Fr. 6'000.–;
+- mit Einstellungs- oder Abschreibungsverfügung
+300 - 3'000
+- mit Beschluss der Strafkammer
+300 - 6'000
 b) bei Erledigung mit Urteil:
-− einer Einzelrichterin oder eines Einzelrichters: Fr. 200.– bis
-Fr. 30'000.–;
-− einer Strafkammer: Fr. 300.– bis Fr. 100'000.–;
+- einer Einzelrichterin oder eines Einzelrichters
+300 - 30'000
+- einer Strafkammer
+300 - 100'000
 3 Die Gebühren für das Berufungsverfahren betragen:
 a) bei Erledigung ohne Urteil:
-− mit Verfügung der Verfahrensleitung: Fr. 200.– bis Fr.
-5'000.–;
-− mit Beschluss der Strafkammer: Fr. 200.– bis Fr. 50'000.–;
+- mit Verfügung der Verfahrensleitung
+300 – 5'000
+- mit Beschluss der Strafkammer
+300 – 50'000
 b) bei Erledigung mit Urteil:
+- einer Einzelrichterin oder eines
+Einzelrichters
+300 – 10'000
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1597,20 +1611,26 @@ Justizgesetz
 
 173.200
 
-− einer Einzelrichterin oder eines Einzelrichters: Fr. 200.– bis
-Fr. 10'000.–;
-− einer Strafkammer oder des Gesamtgerichts: Fr. 300.– bis
-Fr. 100'000.–,
-4 In Fällen besonderen Umfangs, namentlich bei Straftaten mit einem Deliktsbetrag von mehr als Fr. 2 Mio., können die vorstehenden Ansätze angemessen erhöht werden. Die Obergrenze soll in
-der Regel 5 % der Deliktssumme nicht übersteigen.
+- einer Strafkammer oder des
+Fr.
+Gesamtgerichts
+300 – 100'000
+4 In Fällen besonderen Umfangs, namentlich bei Straftaten mit einem Deliktsbetrag von mehr als 2 Mio. Franken, können die vorstehenden Ansätze angemessen erhöht werden. Die Obergrenze
+soll in der Regel 5 % der Deliktsumme nicht übersteigen.
 Art. 90
+
+33)
+
 Für andere Entscheide von Strafbehörden, insbesondere für nach- Gebühren für
 trägliche richterliche Anordnungen, selbständige Entscheide über andere EntNebenpunkte, sitzungspolizeiliche Massnahmen sowie für Ent- scheide
 scheide im Beschwerde- oder Revisionsverfahren, beträgt die Gebühr:
-a) bei Verfügungen: Fr. 200.– bis Fr. 2'000.–;
-b) bei Gerichtsbeschlüssen: Fr. 200.– bis Fr. 10'000.–.
+Fr.
+a) bei Verfügungen
+250 – 2'000
+b) bei Gerichtsbeschlüssen
+300 – 10'000
 Art. 91
-Für das Verfahren in Jugendstrafsachen beträgt die Gebühr Fr. Gebühr im Jugendstraf50.– bis Fr. 3'000.–.
+Für das Verfahren in Jugendstrafsachen beträgt die Gebühr Gebühr im JugendstrafFr. 50.– bis Fr. 3'000.–.
 verfahren
 
 3.
@@ -1623,23 +1643,24 @@ Dem Kanton Schaffhausen werden keine Gerichtskosten auferlegt.
 Wegfall von Gerichtskosten
 
 Art. 93
-1
 Für den berechtigten Aufwand der unentgeltlichen Vertretung und Honorar für under amtlichen Verteidigung wird der Rechtsanwältin oder dem entgeltliche Vertretung und
 Rechtsanwalt aus der Staatskasse ein Honorar ausgerichtet.
 amtliche Vertei2
 Das Obergericht regelt das Nähere.
 digung
+1
 
 Art. 94
-1 Der Regierungsrat regelt das Inkasso der Verfahrenskosten.
+Der Regierungsrat regelt das Inkasso der Verfahrenskosten.
 Kostenvollzug
-2
 Die zuständige Vollzugsbehörde bestimmt über Stundung und
 Teilzahlung der Kostenforderungen.
-3
-Das zuständige Departement kann der kostenpflichtigen Person
+3 Das zuständige Departement kann der kostenpflichtigen Person
 die Bezahlung der auferlegten Kosten bei dauernder Mittellosigkeit
-ganz oder teilweise erlassen. Die Kosten können nachträglich einSchaffhauser Rechtsbuch 1997
+ganz oder teilweise erlassen. Die Kosten können nachträglich ein1
+2
+
+Schaffhauser Rechtsbuch 1997
 
 1/2014
 
@@ -2442,17 +2463,11 @@ Justizgesetz
 1. Januar 2013 (Amtsblatt 2011, S. 1591, 2012, S. 320).
 32) Eingefügt durch G vom 10. Dezember 2012, in Kraft getreten am
 1. Mai 2013 (Amtsblatt 2012, S. 1875, 2013, S. 536).
+33) Fassung gemäss G vom 1. Juli 2013, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2013, S. 957, S. 1869).
 
 Schaffhauser Rechtsbuch 1997
 
 1/2014
 
 49
-
-173.200
-
-50
-
-Justizgesetz
-
-Schaffhauser Rechtsbuch 1997
