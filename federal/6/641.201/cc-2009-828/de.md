@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20120101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mehrwertsteuerverordnung
 641.201
 
 (MWSTV)
-vom 27. November 2009 (Stand am 1. Januar 2012)
+vom 27. November 2009 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Mehrwertsteuergesetz vom 12. Juni 20091 (MWSTG),
@@ -75,18 +75,16 @@ Ausland und die nachfolgenden als im Inland ausgeführt.
 
 erbringerin, der oder die über eine Unterstellungserklärung verfügt, auf die Vornahme der Einfuhr im eigenen Namen verzichtet. Auf diesen Verzicht muss er oder
 sie in der Rechnung an den Abnehmer oder die Abnehmerin hinweisen.
-Art. 4
+Art. 42
 
 Lieferung eines aus dem Ausland ins Inland verbrachten
 Gegenstands ab Lager im Inland
 (Art. 7 Abs. 1 MWSTG)
 
-Bei Lieferungen von Gegenständen, die aus dem Ausland in ein Lager im Inland
-verbracht und ab diesem Lager geliefert werden, liegt der Ort der Lieferung im
-Ausland, wenn der Lieferungsempfänger oder die Lieferungsempfängerin und das
-zu entrichtende Entgelt beim Verbringen der Gegenstände ins Inland feststehen und
-sich die Gegenstände im Zeitpunkt der Lieferung im zollrechtlich freien Verkehr
-befinden.
+Bei Gegenständen, die aus dem Ausland in ein Lager im Inland verbracht und ab
+diesem Lager geliefert werden, liegt der Ort der Lieferung im Ausland, wenn der
+Lieferungsempfänger oder die Lieferungsempfängerin und das zu entrichtende
+Entgelt beim Verbringen der Gegenstände ins Inland feststehen und sich die Gegenstände im Zeitpunkt der Lieferung im zollrechtlich freien Verkehr befinden.
 Art. 5
 
 Betriebsstätte
@@ -133,6 +131,8 @@ land-, weide- oder waldwirtschaftlich genutzte Grundstücke.
 
 2
 
+2
+
 a.
 
 reine Auslieferungslager;
@@ -146,9 +146,12 @@ c.
 Informations-, Repräsentations- und Werbebüros von Unternehmen, die nur
 zur Ausübung von entsprechenden Hilfstätigkeiten befugt sind.
 
+Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3839).
+
 Mehrwertsteuerverordnung
 
-Art. 5a2
+Art. 5a3
 
 641.201
 
@@ -165,7 +168,7 @@ Beförderungsleistungen
 (Art. 9 MWSTG)
 
 Eine Beförderungsleistung liegt auch vor, wenn ein Beförderungsmittel mit Bedienungspersonal zu Beförderungszwecken zur Verfügung gestellt wird.
-Art. 6a3
+Art. 6a4
 
 Ort der Leistung für gastgewerbliche, kulturelle und ähnliche
 Leistungen im Rahmen einer Personenbeförderung im Grenzgebiet
@@ -200,8 +203,8 @@ Steuerpflicht
 (Art. 10 Abs. 1 und 11 MWSTG)
 
 1 Steuerpflichtig kann nur eine Person sein, die ein Unternehmen betreibt und:
-2
 3
+4
 
 Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4739).
@@ -373,7 +376,7 @@ Bildungs- und Forschungskooperation als Mehrwertsteuersubjekt auftritt.
 a.
 
 Institutionen des Hochschulwesens, die von Bund und Kantonen im Rahmen
-von Artikel 63a der Bundesverfassung4 gestützt auf eine gesetzliche Grundlage gefördert werden;
+von Artikel 63a der Bundesverfassung5 gestützt auf eine gesetzliche Grundlage gefördert werden;
 
 b.
 
@@ -393,7 +396,7 @@ Unternehmerische Leistungen eines Gemeinwesens
 (Art. 12 Abs. 4 MWSTG)
 
 Als unternehmerisch und damit steuerbar gelten Leistungen eines Gemeinwesens,
-die nicht hoheitliche Tätigkeiten nach Artikel 3 Buchstabe g MWSTG sind. Namentlich die folgenden Leistungen von Gemeinwesen sind unternehmerischer Natur:5
+die nicht hoheitliche Tätigkeiten nach Artikel 3 Buchstabe g MWSTG sind. Namentlich die folgenden Leistungen von Gemeinwesen sind unternehmerischer Natur:6
 1.
 
 Dienstleistungen im Bereich von Radio und Fernsehen, Telekommunikationsdienstleistungen sowie elektronische Dienstleistungen;
@@ -433,8 +436,8 @@ Lagerhaltung;
 
 10. Tätigkeiten gewerblicher Werbebüros;
 11. Tätigkeiten von Reisebüros;
-4
 5
+6
 
 6
 
@@ -451,7 +454,7 @@ und ähnlichen Einrichtungen;
 13. Tätigkeiten von Amtsnotaren und Amtsnotarinnen;
 14. Tätigkeiten von Vermessungsbüros;
 15. Tätigkeiten im Entsorgungsbereich;
-16. Tätigkeiten, die durch vorgezogene Entsorgungsgebühren gestützt auf Artikel 32abis des Umweltschutzgesetzes vom 7. Oktober 19836 (USG) finanziert werden;
+16. Tätigkeiten, die durch vorgezogene Entsorgungsgebühren gestützt auf Artikel 32abis des Umweltschutzgesetzes vom 7. Oktober 19837 (USG) finanziert werden;
 17. Tätigkeiten im Rahmen der Erstellung von Verkehrsanlagen;
 18. Rauchgaskontrollen;
 19. Werbeleistungen.
@@ -495,7 +498,7 @@ Bewilligung der Gruppenbesteuerung
 1 Die ESTV erteilt auf entsprechendes Gesuch hin die Bewilligung zur Gruppen-
 
 besteuerung, sofern die massgebenden Voraussetzungen erfüllt sind.
-6
+7
 
 SR 814.01
 
@@ -641,7 +644,7 @@ Art. 27
 Vorgezogene Entsorgungsgebühren
 (Art. 18 Abs. 1 MWSTG)
 
-Private Organisationen im Sinn von Artikel 32abis USG7 erbringen durch ihre Tätigkeiten Leistungen gegenüber den Herstellern und Importeuren. Die vorgezogenen
+Private Organisationen im Sinn von Artikel 32abis USG8 erbringen durch ihre Tätigkeiten Leistungen gegenüber den Herstellern und Importeuren. Die vorgezogenen
 Entsorgungsgebühren sind Entgelt für diese Leistungen.
 Art. 28
 
@@ -673,7 +676,7 @@ Subventionen und andere öffentlich-rechtliche Beiträge
 Als Subventionen oder andere öffentlich-rechtliche Beiträge gelten namentlich die
 von Gemeinwesen ausgerichteten:
 
-7
+8
 
 10
 
@@ -686,7 +689,7 @@ Mehrwertsteuerverordnung
 a.
 
 Finanzhilfen im Sinn von Artikel 3 Absatz 1 des Subventionsgesetzes vom
-5. Oktober 19908 (SuG);
+5. Oktober 19909 (SuG);
 
 b.
 
@@ -745,7 +748,7 @@ Sachgesamtheiten und Leistungskombinationen
 Artikel 19 Absatz 2 MWSTG ist nicht anwendbar für die Bestimmung, ob der Ort
 der Leistung bei Leistungskombinationen im Inland oder im Ausland liegt.
 
-8
+9
 
 SR 616.1
 
@@ -853,6 +856,7 @@ c.
 
 Zahnprothetiker und Zahnprothetikerinnen;
 
+cbis.10 Dentalhygieniker und Dentalhygienikerinnen;
 d.
 
 Psychotherapeuten und Psychotherapeutinnen;
@@ -891,20 +895,18 @@ Logopäden und Logopädinnen;
 
 m. Ernährungsberater und Ernährungsberaterinnen;
 n.
-
-Podologen und Podologinnen.
-
 Art. 36
 
+Podologen und Podologinnen.
 Kulturelle Leistungen
 (Art. 21 Abs. 2 Ziff. 14 und 16 MWSTG)
 
 1 Als ausübende Künstler und Künstlerinnen im Sinn von Artikel 21 Absatz 2 Zif-
 
-fer 14 Buchstabe b MWSTG gelten die natürlichen Personen nach Artikel 33 Absatz 1 des Urheberrechtsgesetzes vom 9. Oktober 19929 (URG), soweit deren kulturelle Dienstleistungen dem Publikum unmittelbar erbracht oder von diesem
-9
+fer 14 Buchstabe b MWSTG gelten die natürlichen Personen nach Artikel 33 Ab10
 
-SR 231.1
+Eingefügt durch Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3839).
 
 13
 
@@ -912,8 +914,9 @@ SR 231.1
 
 Steuern
 
-unmittelbar wahrgenommen werden. Die Rechtsform der solche Leistungen in
-Rechnung stellenden Person ist für die Qualifikation der von der Steuer ausgenommenen Leistung unerheblich.
+satz 1 des Urheberrechtsgesetzes vom 9. Oktober 199211 (URG), soweit deren kulturelle Dienstleistungen dem Publikum unmittelbar erbracht oder von diesem unmittelbar wahrgenommen werden. Die Rechtsform der solche Leistungen in Rechnung
+stellenden Person ist für die Qualifikation der von der Steuer ausgenommenen
+Leistung unerheblich.
 2 Als
 
 Urheber und Urheberinnen im Sinn von Artikel 21 Absatz 2 Ziffer 16
@@ -970,8 +973,11 @@ Kann die steuerpflichtige Person nicht durch offenen Ausweis der Steuer optieren
 so kann sie die Ausübung der Option der ESTV auf andere Weise bekannt geben.
 Eine entsprechende Option ist bereits möglich, wenn noch keine Leistungen erbracht
 werden. Artikel 22 Absatz 2 MWSTG bleibt vorbehalten.
+11
 
 14
+
+SR 231.1
 
 Mehrwertsteuerverordnung
 
@@ -1070,13 +1076,17 @@ Steuerbefreite Umsätze von Münz- und Feingold
 a.
 
 staatlich geprägten Goldmünzen der Zolltarifnummern 7118.9010 und
-9705.000010;
+9705.000012;
 
-b.11 Bankengold nach Artikel 178 Absätze 2 Buchstabe a und 3 der Edelmetallkontrollverordnung vom 8. Mai 193412;
-c.
-
-Bankengold in Form von Granalien im Mindestfeingehalt von 995 Tausendsteln, die von einem anerkannten Prüfer-Schmelzer verpackt und versiegelt wurden, oder in einer anderen vom Eidgenössischen Finanzdepartement (EFD) akzeptierten Form im Mindestfeingehalt von 995 Tausendsteln;
-
+b.13 Gold zu Anlagezwecken im Mindestfeingehalt von 995 Tausendsteln, in
+Form von:
+1. gegossenen Barren, versehen mit der Angabe des Feingehalts und dem
+Stempelzeichen eines anerkannten Prüfer-Schmelzers, oder
+2. gestanzten Plättchen, versehen mit der Angabe des Feingehalts und dem
+Stempelzeichen eines anerkannten Prüfer-Schmelzers oder einer in der
+Schweiz registrierten Verantwortlichkeitsmarke;
+c.14 Gold in Form von Granalien im Mindestfeingehalt von 995 Tausendsteln,
+die von einem anerkannten Prüfer-Schmelzer verpackt und versiegelt wurden;
 d.
 
 Gold in Rohform oder in Form von Halbzeug, das zur Raffination oder Wiedergewinnung bestimmt ist;
@@ -1089,6 +1099,22 @@ Gold in Form von Abfällen und Schrott.
 
 zwei oder mehr Gewichtsprozent Gold oder, wenn Platin enthalten ist, mehr Gold
 als Platin aufweisen.
+
+12
+13
+14
+
+16
+
+SR 632.10 Anhang
+Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3839).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3839).
+
+Mehrwertsteuerverordnung
+
+641.201
 
 3. Kapitel: Bemessungsgrundlage und Steuersätze
 1. Abschnitt: Bemessungsgrundlage
@@ -1103,22 +1129,7 @@ Währung im Zeitpunkt der Entstehung der Steuerforderung in Landeswährung
 umzurechnen.
 2 Ein Entgelt in ausländischer Währung liegt vor, wenn die Rechnung oder Quittung
 
-in ausländischer Währung ausgestellt ist. Wird keine Rechnung oder Quittung ausgestellt, so ist die Verbuchung beim Leistungserbringer oder bei der Leistungs10
-11
-12
-
-16
-
-SR 632.10 Anhang
-Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2833).
-SR 941.311
-
-Mehrwertsteuerverordnung
-
-641.201
-
-erbringerin massgebend. Unerheblich ist, ob in Landes- oder in ausländischer Währung bezahlt wird und in welcher Währung das Retourgeld ausbezahlt wird.
+in ausländischer Währung ausgestellt ist. Wird keine Rechnung oder Quittung ausgestellt, so ist die Verbuchung beim Leistungserbringer oder bei der Leistungserbringerin massgebend. Unerheblich ist, ob in Landes- oder in ausländischer Währung bezahlt wird und in welcher Währung das Retourgeld ausbezahlt wird.
 3 Für die Umrechnung kann die steuerpflichtige Person wahlweise auf den von der
 ESTV veröffentlichten Monatsmittelkurs oder den Devisen-Tageskurs (Verkauf)
 abstellen. Für ausländische Währungen, für welche die ESTV keinen Monatsmittelkurs veröffentlicht, gilt immer der Devisen-Tageskurs (Verkauf).
@@ -1158,7 +1169,12 @@ diese für die Mehrwertsteuer ebenfalls angewendet werden.
 5 Für die Anwendung der Absätze 2–4 ist nicht erheblich, ob es sich dabei um eng
 
 verbundene Personen nach Artikel 3 Buchstabe h MWSTG handelt.
+17
+
+641.201
 Art. 48
+
+Steuern
 
 Kantonale Abgaben an Wasser-, Abwasser- oder Abfallfonds
 (Art. 24 Abs. 6 Bst. d MWSTG)
@@ -1177,14 +1193,8 @@ b.
 die steuerpflichtigen Bezüger und Bezügerinnen von Entsorgungsdienstleistungen und Wasserlieferungen die ihnen darauf in Rechnung gestellte Steuer
 vollumfänglich als Vorsteuer abgezogen haben.
 
-17
-
-641.201
-
-Steuern
-
 2. Abschnitt: Steuersätze
-Art. 4913
+Art. 4915
 
 Medikamente
 (Art. 25 Abs. 2 Bst. a Ziff. 8 MWSTG)
@@ -1192,7 +1202,7 @@ Medikamente
 Als Medikamente gelten:
 a.
 
-nach Artikel 9 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 200014
+nach Artikel 9 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 200016
 (HMG) zugelassene verwendungsfertige Arzneimittel und TierarzneimittelVormischungen sowie die entsprechenden galenisch fertigen Produkte;
 
 b.
@@ -1207,8 +1217,8 @@ verwendungsfertige Arzneimittel, die nach Artikel 9 Absatz 4 HMG eine befristete
 d.
 
 nicht zugelassene verwendungsfertige Arzneimittel nach Artikel 36 Absätze 1–3 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober
-200115 sowie nach Artikel 7 der Tierarzneimittelverordnung vom 18. August
-200416.
+200117 sowie nach Artikel 7 der Tierarzneimittelverordnung vom 18. August
+200418.
 
 Art. 50
 
@@ -1217,6 +1227,14 @@ Zeitungen und Zeitschriften ohne Reklamecharakter
 
 Als Zeitungen und Zeitschriften ohne Reklamecharakter gelten Druckerzeugnisse,
 welche die folgenden Voraussetzungen erfüllen:
+
+15
+16
+17
+18
+
+18
+
 a.
 
 Sie erscheinen periodisch, mindestens zweimal pro Jahr.
@@ -1224,6 +1242,16 @@ Sie erscheinen periodisch, mindestens zweimal pro Jahr.
 b.
 
 Sie dienen der laufenden Orientierung über Wissenswertes oder der Unterhaltung.
+
+Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2833).
+SR 812.21
+SR 812.212.1
+SR 812.212.27
+
+Mehrwertsteuerverordnung
+
+641.201
 
 c.
 
@@ -1247,24 +1275,6 @@ Bücher und andere Druckerzeugnisse ohne Reklamecharakter
 (Art. 25 Abs. 2 Bst. a Ziff. 9 MWSTG)
 
 Als Bücher und andere Druckerzeugnisse ohne Reklamecharakter gelten Druckerzeugnisse, welche die folgenden Voraussetzungen erfüllen:
-
-13
-14
-15
-16
-
-18
-
-Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2010
-(AS 2010 2833).
-SR 812.21
-SR 812.212.1
-SR 812.212.27
-
-Mehrwertsteuerverordnung
-
-641.201
-
 a.
 
 Sie weisen Buch-, Broschüren- oder Loseblattform auf; Loseblattwerke gelten als Bücher, wenn sie sich aus einer Einbanddecke, versehen mit einer
@@ -1314,6 +1324,11 @@ oder einer hinter dieser stehenden Drittperson mehr als die Hälfte der Gesamtfl
 hinter der Herausgeberschaft stehende Drittpersonen gelten Personen und
 Unternehmen, für die die Herausgeberschaft handelt, die sie beherrscht oder sonstige
 mit dieser eng verbundene Personen im Sinn von Artikel 3 Buchstabe h MWSTG.
+19
+
+641.201
+
+Steuern
 
 4 Als Werbeinhalt gilt sowohl die direkte Werbung, wie Reklame oder Inserate, als
 
@@ -1331,12 +1346,6 @@ Zubereitung vor Ort und Servierleistung
 
 Mischen von Nahrungsmitteln. Nicht als Zubereitung gilt das blosse Bewahren der
 Temperatur konsumbereiter Nahrungsmittel.
-19
-
-641.201
-
-Steuern
-
 2 Als Servierleistung gelten namentlich das Anrichten von Speisen auf Tellern, das
 
 Bereitstellen von kalten oder warmen Buffets, der Ausschank von Getränken, das
@@ -1390,6 +1399,12 @@ Person an ihre Kundschaft an deren Domizil oder an einen andern von ihr bezeichn
 Kunde oder die Kundin nach dem Kauf an einen anderen Ort verbringt und nicht im
 Betrieb des Leistungserbringers oder der Leistungserbringerin konsumiert. Für das
 Mitnehmen spricht namentlich:
+20
+
+Mehrwertsteuerverordnung
+
+641.201
+
 a.
 
 der durch den Kunden oder die Kundin bekannt gegebene Wille zum Mitnehmen der Nahrungsmittel;
@@ -1406,14 +1421,7 @@ geeignet sind.
 3 Für bestimmte Betriebe und Anlässe sieht die ESTV Vereinfachungen im Sinn von
 
 Artikel 80 MWSTG vor.
-
-20
-
-Mehrwertsteuerverordnung
-
 Art. 56
-
-641.201
 
 Geeignete organisatorische Massnahme
 (Art. 25 Abs. 3 MWSTG)
@@ -1450,7 +1458,12 @@ erkennbar von diesem oder dieser die Mehrwertsteuer eingefordert hat.
 2 Der Leistungsempfänger oder die Leistungsempfängerin muss nicht prüfen, ob die
 
 Mehrwertsteuer zu Recht eingefordert wurde. Weiss er oder sie aber, dass die Person, die die Mehrwertsteuer überwälzt hat, nicht als steuerpflichtige Person eingetragen ist, so ist der Vorsteuerabzug ausgeschlossen.
+21
+
+641.201
 Art. 60
+
+Steuern
 
 Vorsteuerabzug für Leistungen im Ausland
 (Art. 29 Abs. 1 MWSTG)
@@ -1458,13 +1471,7 @@ Vorsteuerabzug für Leistungen im Ausland
 Der Vorsteuerabzug für im Ausland erbrachte Leistungen ist im selben Umfang
 möglich, wie wenn diese im Inland erbracht und nach Artikel 22 MWSTG für deren
 Versteuerung optiert worden wäre.
-
-21
-
-641.201
 Art. 61
-
-Steuern
 
 Vorsteuerabzug bei Münz- und Feingold
 (Art. 107 Abs. 2 MWSTG)
@@ -1486,7 +1493,7 @@ derzeitigen Zustand oder nach seiner Instandsetzung erneut verwendbar ist und
 dessen Teile nicht unabhängig voneinander veräussert werden.
 2 Nicht als Gebrauchtgegenstände gelten Edelmetalle der Zolltarifnummern 7106–
 
-711217 und Edelsteine der Zolltarifnummern 7102–7105.
+711219 und Edelsteine der Zolltarifnummern 7102–7105.
 Art. 63
 
 Berechtigung zum Abzug fiktiver Vorsteuern
@@ -1504,7 +1511,7 @@ MWSTG bleibt vorbehalten.
 
 3 Der fiktive Vorsteuerabzug ist ausgeschlossen:
 
-17
+19
 
 22
 
@@ -1521,6 +1528,12 @@ c.
 wenn Gegenstände nach Artikel 21 Absatz 2 MWSTG erworben werden, mit
 Ausnahme von Gegenständen nach Artikel 21 Absatz 2 Ziffer 24 MWSTG;
 
+SR 632.10 Anhang
+
+Mehrwertsteuerverordnung
+
+641.201
+
 d.
 
 wenn die steuerpflichtige Person den Gegenstand im Inland von einer Person
@@ -1529,12 +1542,6 @@ bezogen hat, die den Gegenstand steuerbefreit eingeführt hat;
 e.
 
 in der Höhe der ausgerichteten Zahlungen im Rahmen der Schadenregulierung, die den tatsächlichen Wert des Gegenstands im Zeitpunkt der Übernahme übersteigt.
-
-SR 632.10 Anhang
-
-Mehrwertsteuerverordnung
-
-641.201
 
 4 Liefert die steuerpflichtige Person den Gegenstand an einen Abnehmer oder eine
 
@@ -1599,7 +1606,12 @@ f.
 
 Transportunternehmen des öffentlichen Verkehrs.
 
+23
+
+641.201
 Art. 67
+
+Steuern
 
 Eigene Berechnungen
 (Art. 30 MWSTG)
@@ -1607,13 +1619,7 @@ Eigene Berechnungen
 Stützt die steuerpflichtige Person die Korrektur des Vorsteuerabzugs auf eigene
 Berechnungen, so muss sie die Sachverhalte, die ihren Berechnungen zugrunde
 liegen, umfassend belegen sowie eine Plausibilitätsprüfung durchführen.
-
-23
-
-641.201
 Art. 68
-
-Steuern
 
 Wahl der Methode
 (Art. 30 MWSTG)
@@ -1660,18 +1666,17 @@ Ermittlung des Zeitwerts
 
 Immobilien ohne Wert des Bodens, sowie der wertvermehrenden Aufwendungen.
 Nicht zu berücksichtigen sind die werterhaltenden Aufwendungen. Werterhaltende
-Aufwendungen sind solche, die lediglich dazu dienen, den Wert eines Gegenstands
-sowie seine Funktionsfähigkeit zu erhalten, namentlich Service-, Unterhalts-, Betriebs-, Reparatur- und Instandstellungskosten.
-2 Bei der Ermittlung des Zeitwerts von in Gebrauch genommenen Gegenständen
-
-und Dienstleistungen ist in der ersten Steuerperiode der Ingebrauchnahme der Wertverlust für die ganze Steuerperiode zu berücksichtigen. In der letzten noch nicht
-
 24
 
 Mehrwertsteuerverordnung
 
 641.201
 
+Aufwendungen sind solche, die lediglich dazu dienen, den Wert eines Gegenstands
+sowie seine Funktionsfähigkeit zu erhalten, namentlich Service-, Unterhalts-, Betriebs-, Reparatur- und Instandstellungskosten.
+2 Bei der Ermittlung des Zeitwerts von in Gebrauch genommenen Gegenständen
+
+und Dienstleistungen ist in der ersten Steuerperiode der Ingebrauchnahme der Wertverlust für die ganze Steuerperiode zu berücksichtigen. In der letzten noch nicht
 abgelaufenen Steuerperiode ist hingegen keine Abschreibung vorzunehmen, ausser
 die Nutzungsänderung tritt am letzten Tag der Steuerperiode ein.
 Art. 71
@@ -1719,17 +1724,16 @@ Ermittlung des Zeitwerts
 Immobilien ohne Wert des Bodens, sowie der wertvermehrenden Aufwendungen.
 Nicht zu berücksichtigen sind die werterhaltenden Aufwendungen. Werterhaltende
 Aufwendungen sind solche, die lediglich dazu dienen, den Wert eines Gegenstands
-sowie seine Funktionsfähigkeit zu erhalten, namentlich Service-, Unterhalts-, Betriebs-, Reparatur- und Instandstellungskosten.
-2 Bei der Ermittlung des Zeitwerts von in Gebrauch genommenen Gegenständen
-
-und Dienstleistungen ist in der ersten Steuerperiode der Ingebrauchnahme der Wertverlust für die ganze Steuerperiode zu berücksichtigen. In der letzten noch nicht
-
 25
 
 641.201
 
 Steuern
 
+sowie seine Funktionsfähigkeit zu erhalten, namentlich Service-, Unterhalts-, Betriebs-, Reparatur- und Instandstellungskosten.
+2 Bei der Ermittlung des Zeitwerts von in Gebrauch genommenen Gegenständen
+
+und Dienstleistungen ist in der ersten Steuerperiode der Ingebrauchnahme der Wertverlust für die ganze Steuerperiode zu berücksichtigen. In der letzten noch nicht
 abgelaufenen Steuerperiode ist hingegen keine Abschreibung vorzunehmen, ausser
 die Nutzungsänderung tritt am letzten Tag der Steuerperiode ein.
 Art. 74
@@ -1763,13 +1767,13 @@ Ermittlung und Entstehung der Steuerforderung
 1. Abschnitt: Geschäftsabschluss
 (Art. 34 Abs. 3 MWSTG)
 
-Art. 7618
+Art. 7620
 1 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäfts-
 
 abschluss erstellt werden.
 2 Eine Änderung des Abschlussdatums ist der ESTV vorgängig mitzuteilen.
 
-18
+20
 
 26
 
@@ -1837,14 +1841,17 @@ der Saldosteuersatzmethode unterstellen kann. Ein vorzeitiger Wechsel zur Saldos
 4 Die Absätze 1–3 gelten auch bei rückwirkenden Eintragungen sinngemäss.
 5 Die bei Beginn der Steuerpflicht auf dem Warenlager, den Betriebsmitteln und den
 
-Anlagegütern lastende Mehrwertsteuer wird mit der Anwendung der Saldosteuersatzmethode berücksichtigt. Eine Einlageentsteuerung kann nicht vorgenommen
-werden.
+Anlagegütern lastende Mehrwertsteuer wird mit der Anwendung der Saldosteuer-
+
 27
 
 641.201
-Art. 79
 
 Steuern
+
+satzmethode berücksichtigt. Eine Einlageentsteuerung kann nicht vorgenommen
+werden.
+Art. 79
 
 Wechsel von der effektiven Abrechungsmethode zur
 Saldosteuersatzmethode
@@ -1898,9 +1905,6 @@ Abrechnungsmethode
 
 Personen, die von der Saldosteuersatzmethode zur effektiven
 Methode wechseln wollen, müssen dies der ESTV bis spätestens 60 Tage nach
-Beginn der Steuerperiode schriftlich melden, ab welcher der Wechsel erfolgen soll.
-Bei verspäteter Meldung erfolgt der Wechsel auf den Beginn der nachfolgenden
-Steuerperiode.
 
 28
 
@@ -1908,6 +1912,9 @@ Mehrwertsteuerverordnung
 
 641.201
 
+Beginn der Steuerperiode schriftlich melden, ab welcher der Wechsel erfolgen soll.
+Bei verspäteter Meldung erfolgt der Wechsel auf den Beginn der nachfolgenden
+Steuerperiode.
 2 Wer eine oder beide der in Artikel 37 Absatz 1 MWSTG festgelegten Grenzen in
 
 zwei aufeinander folgenden Steuerperioden um höchstens 50 Prozent überschreitet,
@@ -1955,17 +1962,19 @@ Debitorenposten mit den bewilligten Saldosteuersätzen abzurechnen.
 2 Auf dem Zeitwert der unbeweglichen Gegenstände im Zeitpunkt der Löschung aus
 
 dem Mehrwertsteuerregister ist die Steuer zum Normalsatz abzurechnen, wenn:
+
+29
+
+641.201
+
+Steuern
+
 a.
 
 der Gegenstand von der steuerpflichtigen Person erworben, erbaut oder umgebaut wurde, als sie nach der effektiven Methode abrechnete, und sie den
 Vorsteuerabzug vorgenommen hat;
 
-29
-
-641.201
 b.
-
-Steuern
 
 der Gegenstand von der steuerpflichtigen Person während der Zeit, in der sie
 mit Saldosteuersätzen abrechnete, im Rahmen des Meldeverfahrens von einer effektiv abrechnenden steuerpflichtigen Person erworben wurde.
@@ -2016,7 +2025,14 @@ Verbindung setzen.
 
 Personen, denen zwei verschiedene Saldosteuersätze bewilligt
 wurden, müssen die Erträge für jeden der beiden Saldosteuersätze separat verbuchen.
+
+30
+
+Mehrwertsteuerverordnung
+
 Art. 85
+
+641.201
 
 Bewilligung der Anwendung eines einzigen Saldosteuersatzes
 (Art. 37 Abs. 1–4 MWSTG)
@@ -2024,20 +2040,14 @@ Bewilligung der Anwendung eines einzigen Saldosteuersatzes
 Der steuerpflichtigen Person wird die Anwendung eines einzigen Saldosteuersatzes
 bewilligt, ausser es liegt ein Fall nach Artikel 86 Absatz 1 oder 89 Absatz 3 oder 5
 vor.
-30
-
-Mehrwertsteuerverordnung
-
 Art. 86
-
-641.201
 
 Bewilligung der Anwendung von zwei Saldosteuersätzen
 (Art. 37 Abs. 1–4 MWSTG)
 
 1 Der steuerpflichtigen Person wird die Anwendung von zwei Saldosteuersätzen
-
 bewilligt, wenn:
+
 a.
 
 sie zwei oder mehr Tätigkeiten ausübt, deren von der ESTV festgelegte
@@ -2086,20 +2096,18 @@ b.
 ein zweiter Saldosteuersatz, den die steuerpflichtige Person unter jenen Sätzen wählt, die für ihre übrigen Tätigkeiten, deren Anteil am Gesamtumsatz
 mehr als 10 Prozent beträgt, vorgesehen sind.
 
+31
+
+641.201
 Art. 88
+
+Steuern
 
 Versteuerung der einzelnen Tätigkeiten
 (Art. 37 Abs. 1–4 MWSTG)
 
 Die Umsätze aus Tätigkeiten der steuerpflichtigen Person, der die Anwendung von
 zwei Saldosteuersätzen bewilligt worden sind, sind zu versteuern:
-
-31
-
-641.201
-
-Steuern
-
 a.
 
 zum höheren bewilligten Saldosteuersatz, wenn der für die betreffende Tätigkeit vorgesehene Saldosteuersatz über dem tieferen bewilligten Satz liegt;
@@ -2160,28 +2168,23 @@ Besondere Verfahren
 
 tigen Personen ein Verfahren zur annäherungsweisen Abgeltung der angefallenen
 Vorsteuern zur Verfügung bei:
-
-19
+a.
 
 32
-
-a.
 
 Lieferungen von Gegenständen ins Ausland, sofern der Gegenstand selbst
 hergestellt oder steuerbelastet eingekauft worden ist;
 
-b.
-
-Leistungen an Begünstigte nach Artikel 2 des Gaststaatgesetzes vom
-22. Juni 200719 (GSG), sofern der Ort der Leistung im Inland liegt und bei
-Lieferungen der Gegenstand selbst hergestellt oder steuerbelastet eingekauft
-worden ist.
-
-SR 192.12
-
 Mehrwertsteuerverordnung
 
+b.
+
 641.201
+
+Leistungen an Begünstigte nach Artikel 2 des Gaststaatgesetzes vom
+22. Juni 200721 (GSG), sofern der Ort der Leistung im Inland liegt und bei
+Lieferungen der Gegenstand selbst hergestellt oder steuerbelastet eingekauft
+worden ist.
 
 2 Nach
 
@@ -2232,7 +2235,17 @@ mit Saldosteuersätzen abrechnete, im Rahmen des Meldeverfahrens von einer effek
 
 Ermittlung des Zeitwerts der unbeweglichen Gegenstände wird für jedes
 abgelaufene Jahr linear ein Zwanzigstel abgeschrieben.
+
+21
+
+SR 192.12
+
+33
+
+641.201
 Art. 94
+
+Steuern
 
 Leistungen an eng verbundene Personen und an das Personal
 (Art. 37 Abs. 1–4 MWSTG)
@@ -2240,13 +2253,6 @@ Leistungen an eng verbundene Personen und an das Personal
 1 Leistungen an eng verbundene Personen sind, unter Vorbehalt von Artikel 93, bei
 
 der Abrechnung mit Saldosteuersätzen wie folgt zu behandeln:
-
-33
-
-641.201
-
-Steuern
-
 a.
 
 Eingekaufte Gegenstände und Dienstleistungen, die unentgeltlich abgegeben
@@ -2301,16 +2307,16 @@ Rechnungsstellung zu einem zu hohen Steuersatz
 
 Stellt eine mit Saldosteuersätzen abrechnende steuerpflichtige Person eine Leistung
 zu einem zu hohen Steuersatz in Rechnung, so muss sie zusätzlich zu der mit dem
-Saldosteuersatz berechneten Mehrwertsteuer auch die Differenz zwischen der nach
-dem ausgewiesenen Steuersatz berechneten Steuer und der nach dem Steuersatz
-nach Artikel 25 MWSTG berechneten Steuer entrichten. Dabei wird das Entgelt als
-inklusive Mehrwertsteuer betrachtet.
-
 34
 
 Mehrwertsteuerverordnung
 
 641.201
+
+Saldosteuersatz berechneten Mehrwertsteuer auch die Differenz zwischen der nach
+dem ausgewiesenen Steuersatz berechneten Steuer und der nach dem Steuersatz
+nach Artikel 25 MWSTG berechneten Steuer entrichten. Dabei wird das Entgelt als
+inklusive Mehrwertsteuer betrachtet.
 
 3. Abschnitt: Pauschalsteuersatzmethode
 Art. 97
@@ -2325,7 +2331,7 @@ Altersheime, Pflegeheime, Seniorenresidenzen, sozial tätige Unternehmen wie
 Behindertenwerkstätten, Wohnheime und Sonderschulen, von Gemeinwesen subventionierte Betreiber von Sportanlagen und Kulturzentren, kantonale Gebäudeversicherungen, Wassergenossenschaften, Transportunternehmen des öffentlichen
 Verkehrs, von Gemeinwesen subventionierte privatrechtliche Waldkorporationen,
 Veranstalter und Veranstalterinnen von nicht wiederkehrenden Anlässen in den
-Bereichen Kultur und Sport, Vereine nach den Artikeln 60–79 des Zivilgesetzbuchs20 (ZGB) und Stiftungen nach den Artikeln 80–89bis ZGB.
+Bereichen Kultur und Sport, Vereine nach den Artikeln 60–79 des Zivilgesetzbuchs22 (ZGB) und Stiftungen nach den Artikeln 80–89bis ZGB.
 2 Es bestehen keine betragsmässigen Grenzen für die Anwendung der Pauschalsteu-
 
 ersatzmethode.
@@ -2352,19 +2358,20 @@ Pauschalsteuersatz der betreffenden Tätigkeit ändert.
 3 Wechsel der Abrechnungsmethode sind auf den Beginn einer Steuerperiode mög-
 
 lich. Sie müssen der ESTV bis spätestens 60 Tage nach Beginn der Steuerperiode
-schriftlich gemeldet werden, ab welcher der Wechsel erfolgen soll. Bei verspäteter
-Meldung erfolgt der Wechsel auf den Beginn der nachfolgenden Steuerperiode.
 
-20
+22
 
 SR 210
 
 35
 
 641.201
-Art. 99
 
 Steuern
+
+schriftlich gemeldet werden, ab welcher der Wechsel erfolgen soll. Bei verspäteter
+Meldung erfolgt der Wechsel auf den Beginn der nachfolgenden Steuerperiode.
+Art. 99
 
 Pauschalsteuersätze
 (Art. 37 Abs. 5 MWSTG)
@@ -2416,8 +2423,11 @@ Freiwillige Anwendung des Meldeverfahrens
 
 Unter der Voraussetzung, dass beide Parteien steuerpflichtig sind oder werden, kann
 das Meldeverfahren angewendet werden:
-
 36
+
+Mehrwertsteuerverordnung
+
+641.201
 
 a.
 
@@ -2427,11 +2437,7 @@ b.
 
 auf Gesuch der übertragenden Person, sofern gewichtige Interessen vorliegen.
 
-Mehrwertsteuerverordnung
-
 Art. 105
-
-641.201
 
 Verwendungsgrad
 (Art. 38 Abs. 4 MWSTG)
@@ -2485,17 +2491,18 @@ Saldosteuersatzmethode
 1 Beim Wechsel von der Abrechnung nach vereinnahmten Entgelten zur Abrech-
 
 nung nach vereinbarten Entgelten muss die steuerpflichtige Person in der auf den
-Wechsel folgenden Abrechnungsperiode die im Zeitpunkt des Wechsels bestehenden Debitorenposten mit den bewilligten Saldosteuersätzen abrechnen.
-2 Beim Wechsel von der Abrechnung nach vereinbarten Entgelten zur Abrechnung
 
-nach vereinnahmten Entgelten muss die steuerpflichtige Person in der auf den
-Wechsel folgenden Abrechnungsperiode die im Zeitpunkt des Wechsels bestehen37
+37
 
 641.201
 
 Steuern
 
-den Debitorenposten von den in dieser Abrechnungsperiode vereinnahmten Entgelten abziehen.
+Wechsel folgenden Abrechnungsperiode die im Zeitpunkt des Wechsels bestehenden Debitorenposten mit den bewilligten Saldosteuersätzen abrechnen.
+2 Beim Wechsel von der Abrechnung nach vereinbarten Entgelten zur Abrechnung
+
+nach vereinnahmten Entgelten muss die steuerpflichtige Person in der auf den
+Wechsel folgenden Abrechnungsperiode die im Zeitpunkt des Wechsels bestehenden Debitorenposten von den in dieser Abrechnungsperiode vereinnahmten Entgelten abziehen.
 3 Wird gleichzeitig mit dem Wechsel der Abrechnungsart auch die Abrechnungsmethode geändert, so gilt Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 6.
 Art. 108
 
@@ -2527,7 +2534,7 @@ Lieferung des Gegenstands im Inland
 Wird ein zum Gebrauch oder zur Nutzung überlassener Gegenstand, der in den
 zollrechtlich freien Verkehr überführt wurde, nach Beendigung dieses Gebrauchs
 oder dieser Nutzung nicht unmittelbar nach dem Ausfuhrverfahren (Art. 61 des
-Zollgesetzes vom 18. März 200521, ZG) veranlagt, sondern an eine Drittperson im
+Zollgesetzes vom 18. März 200523, ZG) veranlagt, sondern an eine Drittperson im
 Inland geliefert, so muss diese die Bezugsteuer entrichten.
 Art. 111
 
@@ -2538,6 +2545,17 @@ Datenträger ohne Marktwert
 
 der Datenspeicherung, jeder Träger von Daten, der in der Art und Beschaffenheit,
 wie er eingeführt wird:
+
+23
+
+38
+
+SR 631.0
+
+Mehrwertsteuerverordnung
+
+641.201
+
 a.
 
 nicht gegen Entrichtung eines im Zeitpunkt der Einfuhr feststehenden Entgelts erworben werden kann; und
@@ -2549,16 +2567,6 @@ nicht gegen Entrichtung einer einmaligen, im Zeitpunkt der Einfuhr feststehenden
 2 Der Datenträger kann namentlich Computerprogramme und -dateien, deren Up-
 
 dates und Upgrades sowie Ton- und Bilddaten enthalten.
-21
-
-38
-
-SR 631.0
-
-Mehrwertsteuerverordnung
-
-641.201
-
 3 Massgebend für die Beurteilung, ob ein Datenträger ohne Marktwert vorliegt, ist
 
 der Träger selbst mit den darin enthaltenen Dienstleistungen und den damit verbundenen Rechten ohne Berücksichtigung des zur Einfuhr führenden Rechtsgeschäfts.
@@ -2608,7 +2616,13 @@ werden können, wie Gemeinkosten, Gewinn oder Beförderungskosten, sind wertante
 4 Die Eidgenössische Zollverwaltung (EZV) kann im Einzelfall zur Überprüfung der
 
 Kalkulation weitere Unterlagen einfordern.
+
+39
+
+641.201
 Art. 113
+
+Steuern
 
 Befreiung von der Einfuhrsteuer
 (Art. 53 Abs. 2 und 107 Abs. 2 MWSTG)
@@ -2616,17 +2630,8 @@ Befreiung von der Einfuhrsteuer
 Von der Einfuhrsteuer sind befreit:
 a.
 
-22
-
 Gegenstände für Staatsoberhäupter sowie für diplomatische, konsularische
-und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 200622 (ZV) zollfrei sind;
-SR 631.01
-
-39
-
-641.201
-
-Steuern
+und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 200624 (ZV) zollfrei sind;
 
 b.
 
@@ -2681,8 +2686,16 @@ bei Zahlungserleichterungen
 
 1 Die Höhe der Sicherheit beträgt bei bedingt entstandenen Steuerforderungen oder
 
-in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG23 gewährt
+in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG25 gewährt
 werden:
+24
+
+40
+
+SR 631.01
+
+Mehrwertsteuerverordnung
+
 a.
 
 100 Prozent bei der Lagerung von Massengütern;
@@ -2691,21 +2704,12 @@ b.
 
 mindestens 25 Prozent in den übrigen Fällen.
 
+641.201
+
 2 Bei internationalen Transiten richtet sich die Höhe der Sicherheit nach den völker-
 
 rechtlichen Verträgen.
-
-23
-
-40
-
-SR 631.0
-
-Mehrwertsteuerverordnung
-
 Art. 116
-
-641.201
 
 Nachträgliche Anpassung der Entgelte
 (Art. 56 Abs. 5 MWSTG)
@@ -2764,7 +2768,17 @@ Bewilligungsvoraussetzungen
 
 a.
 
+25
+
 die Mehrwertsteuer nach der effektiven Methode abrechnet;
+
+SR 631.0
+
+41
+
+641.201
+
+Steuern
 
 b.
 
@@ -2778,12 +2792,7 @@ d.
 
 in ihren periodischen Steuerabrechnungen mit der ESTV regelmässig Vorsteuerüberschüsse aus Ein- und Ausfuhren von Gegenständen nach Buchstabe b von mehr als 50 000 Franken pro Jahr ausweist, die aus der Entrichtung der Einfuhrsteuer an die EZV herrühren; und
 
-41
-
-641.201
 e.
-
-Steuern
 
 Gewähr bietet für einen ordnungsgemässen Ablauf des Verfahrens.
 
@@ -2823,6 +2832,8 @@ Grundsatz
 Informationen, die für den Vorsteuerabzug, die Steuererhebung oder den Steuerbezug relevant sind, haben die gleiche Beweiskraft wie Daten und Informationen,
 die ohne Hilfsmittel lesbar sind, sofern folgende Voraussetzungen erfüllt sind:
 
+42
+
 a.
 
 Nachweis des Ursprungs;
@@ -2831,28 +2842,25 @@ b.
 
 Nachweis der Integrität;
 
+Mehrwertsteuerverordnung
+
 c.
+
+641.201
 
 Nichtabstreitbarkeit des Versands.
 
 2 Besondere gesetzliche Bestimmungen, welche die Übermittlung oder Aufbewah-
 
 rung der genannten Daten und Informationen in einer besonderen Form vorschreiben, bleiben vorbehalten.
-
-42
-
-Mehrwertsteuerverordnung
-
 Art. 123
-
-641.201
 
 Verfügbarkeit und Wiedergabe
 (Art. 70 Abs. 1 und 4 MWSTG)
 
 Die Verfügbarkeit von für die Steuererhebung oder den Steuerbezug relevanten
 elektronisch oder in vergleichbarer Weise aufbewahrten Daten und Informationen
-richtet sich nach den Bestimmungen des 3. Abschnittes der Geschäftsbücherverordnung vom 24. April 200224. Die steuerpflichtige Person muss sicherstellen, dass
+richtet sich nach den Bestimmungen des 3. Abschnittes der Geschäftsbücherverordnung vom 24. April 200226. Die steuerpflichtige Person muss sicherstellen, dass
 diese Daten und Informationen während der gesetzlichen Aufbewahrungsfrist jederzeit verständlich lesbar gemacht werden können. Sie muss die dazu erforderlichen
 Mittel zur Verfügung stellen.
 Art. 124
@@ -2866,7 +2874,7 @@ elektronische Übermittlung ausdrücklich für zulässig erklärt hat.
 2 Elektronische Daten und Informationen, die Artikel 74 MWSTG unterliegen, sind
 
 im Fall der Nutzung allgemein zugänglicher Netze verschlüsselt zu übermitteln.
-3 Im Übrigen gilt die Verordnung vom 17. Oktober 200725 über die elektronische
+3 Im Übrigen gilt die Verordnung vom 17. Oktober 200727 über die elektronische
 Übermittlung im Rahmen eines Verwaltungsverfahrens.
 
 Art. 125
@@ -2886,33 +2894,31 @@ Effektive Abrechnungsmethode
 1 Bei der effektiven Abrechnungsmethode muss die steuerpflichtige Person für die
 
 Abrechnung mit der ESTV die folgenden Werte in geeigneter Weise festhalten:
-a.
 
-24
-25
+26
+27
+
+SR 221.431
+[AS 2007 5093. AS 2010 3031 Art. 13]. Siehe heute: die V vom 18. Juni 2010 über die
+elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens (SR 172.021.2).
+
+43
+
+641.201
+
+Steuern
+
+a.
 
 das Total aller der Inlandsteuer unterliegenden Entgelte; dieses umfasst namentlich die Entgelte für:
 1. besteuerte Leistungen, aufgeteilt nach Steuersätzen,
 2. Leistungen, die nach Artikel 22 MWSTG freiwillig versteuert werden
 (Option),
 3. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-
-SR 221.431
-SR 172.021.2
-
-43
-
-641.201
-4.
-5.
-6.
-
-Steuern
-
-Leistungen an Begünstigte nach Artikel 2 GSG26, die nach Artikel 143
+4. Leistungen an Begünstigte nach Artikel 2 GSG28, die nach Artikel 143
 dieser Verordnung von der Mehrwertsteuer befreit sind,
-Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
-Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen
+5. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
+6. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen
 sind;
 
 b.
@@ -2957,7 +2963,18 @@ das Total der im Verlagerungsverfahren abgerechneten Einfuhrsteuer.
 
 formulars zusammenfassen oder darauf verzichten, sie im Rahmen der periodischen
 Abrechnung zu verlangen.
+
+28
+
+44
+
+SR 192.12
+
+Mehrwertsteuerverordnung
+
 Art. 127
+
+641.201
 
 Abrechnung nach der Saldosteuersatz- oder der
 Pauschalsteuersatzmethode
@@ -2966,23 +2983,12 @@ Pauschalsteuersatzmethode
 1 Bei
 
 der Saldosteuersatz- und der Pauschalsteuersatzmethode muss die steuerpflichtige Person für die Abrechnung mit der ESTV die folgenden Werte in geeigneter Weise festhalten:
-
-26
-
-44
-
-SR 192.12
-
-Mehrwertsteuerverordnung
-
-641.201
-
 a.
 
 das Total aller der Inlandsteuer unterliegenden Entgelte; dieses umfasst namentlich die Entgelte für:
 1. besteuerte Leistungen, aufgeteilt nach Saldosteuersätzen beziehungsweise Pauschalsteuersätzen,
 2. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-3. Leistungen an Begünstigte nach Artikel 2 GSG27, die nach Artikel 143
+3. Leistungen an Begünstigte nach Artikel 2 GSG29, die nach Artikel 143
 dieser Verordnung von der Mehrwertsteuer befreit sind,
 4. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
 5. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen
@@ -3020,15 +3026,23 @@ Absatz 2 MWSTG von der Steuer ausgenommene Tätigkeit verwendet werden.
 
 formulars zusammenfassen oder darauf verzichten, sie im Rahmen der periodischen
 Abrechnung zu verlangen.
+
+29
+
+SR 192.12
+
+45
+
+641.201
 Art. 128
+
+Steuern
 
 Zusätzliche Unterlagen
 (Art. 71 und 72 MWSTG)
 
 1 Die ESTV kann von der steuerpflichtigen Person die Einreichung namentlich
 folgender Unterlagen verlangen:
-
-27
 
 a.
 
@@ -3037,18 +3051,9 @@ Angaben für die gesamte Steuerperiode (Deklaration für die Steuerperiode);
 
 b.
 
-die rechtsgültig unterzeichnete Jahresrechnung oder, wenn die steuerpflichtige Person nicht buchführungspflichtig ist, eine Aufstellung über die Ein-
-
-SR 192.12
-
-45
-
-641.201
-
-Steuern
-
-nahmen und Ausgaben sowie über das Geschäftsvermögen zu Beginn und
+die rechtsgültig unterzeichnete Jahresrechnung oder, wenn die steuerpflichtige Person nicht buchführungspflichtig ist, eine Aufstellung über die Einnahmen und Ausgaben sowie über das Geschäftsvermögen zu Beginn und
 am Ende der Steuerperiode;
+
 c.
 
 den Revisionsbericht, soweit für die steuerpflichtige Person ein solcher zu
@@ -3074,6 +3079,9 @@ sind.
 2 Aus der Umsatzabstimmung muss ersichtlich sein, wie die Deklaration für die
 
 Steuerperiode unter Berücksichtigung der verschiedenen Steuersätze beziehungsweise der Saldo- oder Pauschalsteuersätze mit dem Jahresabschluss in Übereinstimmung gebracht wird. Namentlich zu berücksichtigen sind:
+
+46
+
 a.
 
 der in der Jahresrechnung ausgewiesene Betriebsumsatz;
@@ -3116,6 +3124,10 @@ j.
 
 die Abschlussbuchungen wie die zeitlichen Abgrenzungen, die Rückstellungen und internen Umbuchungen, die nicht umsatzrelevant sind.
 
+Mehrwertsteuerverordnung
+
+641.201
+
 3 Aus der Vorsteuerabstimmung muss ersichtlich sein, dass die Vorsteuern gemäss
 
 Vorsteuerkonti oder sonstigen Aufzeichnungen mit den deklarierten Vorsteuern
@@ -3123,14 +3135,7 @@ abgestimmt wurden.
 4 Die Einforderung zusätzlicher Unterlagen nach den Absätzen 1–3 stellt kein Ein-
 
 fordern von umfassenden Unterlagen im Sinn von Artikel 78 Absatz 2 MWSTG dar.
-
-46
-
-Mehrwertsteuerverordnung
-
 Art. 129
-
-641.201
 
 Korrektur
 (Art. 72 MWSTG)
@@ -3164,18 +3169,12 @@ Zweck der Datenbearbeitung und Art der Daten
 
 Die ESTV darf für die nachstehend aufgeführten Aufgaben die folgenden Daten und
 Informationen bearbeiten:
-a.28 Feststellung der Steuerpflicht von natürlichen und juristischen Personen und
+a.30 Feststellung der Steuerpflicht von natürlichen und juristischen Personen und
 Personengesamtheiten: Namen, Rechtsform, Handelsregistereintrag,
 Geburtsdatum oder Gründungszeitpunkt, Adresse, Wohn- und Geschäftssitz,
 Telekommunikationsnummern, E-Mail-Adresse, Heimatort, Art der Geschäftstätigkeit, erzielte oder voraussichtliche Umsätze, Eintragungs- und
 Löschungszeitpunkt, Bankverbindung, erforderliche Angaben für den rechtlichen Vertreter oder die rechtliche Vertreterin, bei Inhabern und Inhaberinnen von Einzelunternehmen zusätzlich AHV-Versichertennummer;
-b.
-
-28
-
-Feststellung der steuerbaren Leistungen sowie Erhebung und Überprüfung
-der darauf geschuldeten Steuer und der abziehbaren Vorsteuern: Daten und
-Informationen aus Geschäftsbüchern, Belegen, Geschäftspapieren und sonstigen Aufzeichnungen, Steuerabrechnungen und Korrespondenzen sowie betriebswirtschaftliche Zahlen;
+30
 
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4739).
@@ -3185,6 +3184,12 @@ Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 641.201
 
 Steuern
+
+b.
+
+Feststellung der steuerbaren Leistungen sowie Erhebung und Überprüfung
+der darauf geschuldeten Steuer und der abziehbaren Vorsteuern: Daten und
+Informationen aus Geschäftsbüchern, Belegen, Geschäftspapieren und sonstigen Aufzeichnungen, Steuerabrechnungen und Korrespondenzen sowie betriebswirtschaftliche Zahlen;
 
 c.
 
@@ -3235,20 +3240,22 @@ lesbar gemacht und nicht abgeändert werden können.
 3 Besondere gesetzliche Regelungen, welche die Einreichung oder Aufbewahrung
 
 von Daten und Informationen in einer besonderen Form verlangen, bleiben vorbehalten.
-Art. 133
-
-Organisation und Betrieb
-(Art. 76 Abs. 2 MWSTG)
-
-1 Die elektronischen Informationssysteme der ESTV werden als eigenständige
-Applikationen oder auf der Plattform der Büroautomation vom Bundesamt für
 
 48
 
 Mehrwertsteuerverordnung
 
+Art. 133
+
 641.201
 
+Organisation und Betrieb
+(Art. 76 Abs. 2 MWSTG)
+
+1 Die
+
+elektronischen Informationssysteme der ESTV werden als eigenständige
+Applikationen oder auf der Plattform der Büroautomation vom Bundesamt für
 Informatik und Telekommunikation oder von anderen Anbietern im Auftrag der
 ESTV betrieben.
 2 Das EFD kann die Organisation und den Betrieb der Informationssysteme der
@@ -3262,9 +3269,9 @@ Datensicherheit
 1 Die Daten und die zu ihrer Bearbeitung verwendeten Datenträger sind vor unbe-
 
 fugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.
-2 Die Datensicherheit richtet sich nach der Verordnung vom 14. Juni 199329 zum
+2 Die Datensicherheit richtet sich nach der Verordnung vom 14. Juni 199331 zum
 
-Bundesgesetz über den Datenschutz und dem 1. Kapitel, 3. Abschnitt der Bundesinformatikverordnung vom 26. September 200330 sowie nach den Empfehlungen des
+Bundesgesetz über den Datenschutz und dem 1. Kapitel, 3. Abschnitt der Bundesinformatikverordnung vom 26. September 200332 sowie nach den Empfehlungen des
 Informatikstrategieorgans Bund.
 3 Die ESTV trifft in ihrem Bereich die angemessenen organisatorischen und techni-
 
@@ -3297,26 +3304,29 @@ Aufgaben erforderlich ist.
 
 Personen Daten zu statistischen Zwecken abgeben, sofern diese anonymisiert sind
 und keine Rückschlüsse auf die betroffenen Personen erlauben. Artikel 10 Absätze 4
-und 5 des Bundesstatistikgesetzes vom 9. Oktober 199231 bleibt vorbehalten.
-3 Nicht
-
-anonymisierte Daten dürfen für interne Geschäftskontrollen und für die
-interne Geschäftsplanung verwendet werden.
-
-29
-30
+und 5 des Bundesstatistikgesetzes vom 9. Oktober 199233 bleibt vorbehalten.
 31
+32
+
+33
 
 SR 235.11
-SR 172.010.58
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011
+6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011
+(SR 172.010.58).
 SR 431.01
 
 49
 
 641.201
-Art. 137
 
 Steuern
+
+3 Nicht
+
+anonymisierte Daten dürfen für interne Geschäftskontrollen und für die
+interne Geschäftsplanung verwendet werden.
+Art. 137
 
 Auswertung des Intranet- und Internetangebots der ESTV
 (Art. 76 Abs. 2 MWSTG)
@@ -3337,7 +3347,7 @@ Artikel 70 Absätze 2 und 3 MWSTG beziehungsweise der in Artikel 105 MWSTG
 festgesetzten Fristen. Ausgenommen sind Daten, die für die Erhebung der Mehrwertsteuer immer wieder benötigt werden.
 2 Vor der Löschung werden die Daten dem Bundesarchiv nach dem Archivierungs-
 
-gesetz vom 26. Juni 199832 zur Archivierung angeboten. Das Steuergeheimnis bleibt
+gesetz vom 26. Juni 199834 zur Archivierung angeboten. Das Steuergeheimnis bleibt
 vorbehalten.
 Art. 139
 
@@ -3356,26 +3366,24 @@ Ein Einfordern von umfassenden Unterlagen liegt vor, wenn die Geschäftsbücher
 eines Geschäftsjahres verlangt werden, sei es mit oder ohne die dazugehörigen
 Buchungsbelege.
 
+34
+
+50
+
+SR 152.1
+
+Mehrwertsteuerverordnung
+
+641.201
+
 4. Kapitel: Verfügungs- und Rechtsmittelverfahren
 Art. 141
 
 Beschwerdeverfahren
 (Art. 81 MWSTG)
 
-Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 200533 zur Beschwerde an das Bundesgericht berechtigt.
-32
-33
-
-50
-
-SR 152.1
-SR 173.110
-
-Mehrwertsteuerverordnung
-
+Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 200535 zur Beschwerde an das Bundesgericht berechtigt.
 Art. 142
-
-641.201
 
 Betreibungskosten
 (Art. 86 MWSTG)
@@ -3398,7 +3406,7 @@ und begünstigte Personen.
 
 a.
 
-Begünstigte nach Artikel 2 Absatz 1 GSG34, die aufgrund des Völkerrechts,
+Begünstigte nach Artikel 2 Absatz 1 GSG36, die aufgrund des Völkerrechts,
 einer mit dem Bundesrat abgeschlossenen Vereinbarung über die Befreiung
 von den indirekten Steuern oder eines Entscheids des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) nach Artikel 26 Absatz 3
 GSG von den indirekten Steuern befreit sind;
@@ -3412,7 +3420,8 @@ befreit sind.
 
 3 Als begünstigte Personen gelten:
 
-34
+35
+36
 
 a.
 
@@ -3426,15 +3435,7 @@ b.
 diplomatische Vertreter und Vertreterinnen, Konsularbeamte und Konsularbeamtinnen sowie die zu ihrer Begleitung berechtigten Personen, sofern sie
 in der Schweiz denselben diplomatischen Status wie diese geniessen;
 
-c.
-
-hohe Beamte und Beamtinnen von institutionellen Begünstigten nach Absatz 2 Buchstabe a, die in der Schweiz diplomatischen Status geniessen, sowie die zu ihrer Begleitung berechtigten Personen, sofern sie denselben diplomatischen Status geniessen, wenn sie aufgrund einer Vereinbarung
-zwischen dem Bundesrat oder dem EDA und dem betreffenden institutionellen Begünstigten oder aufgrund eines einseitigen Entscheids des Bundesrates oder des EDA von den indirekten Steuern befreit sind;
-
-d.
-
-die Delegierten internationaler Konferenzen, die diplomatischen Status geniessen, wenn die internationale Konferenz, an der sie teilnehmen, in Über-
-
+SR 173.110
 SR 192.12
 
 51
@@ -3443,7 +3444,15 @@ SR 192.12
 
 Steuern
 
-einstimmung mit Absatz 2 Buchstabe a selbst von den indirekten Steuern befreit ist;
+c.
+
+hohe Beamte und Beamtinnen von institutionellen Begünstigten nach Absatz 2 Buchstabe a, die in der Schweiz diplomatischen Status geniessen, sowie die zu ihrer Begleitung berechtigten Personen, sofern sie denselben diplomatischen Status geniessen, wenn sie aufgrund einer Vereinbarung
+zwischen dem Bundesrat oder dem EDA und dem betreffenden institutionellen Begünstigten oder aufgrund eines einseitigen Entscheids des Bundesrates oder des EDA von den indirekten Steuern befreit sind;
+
+d.
+
+die Delegierten internationaler Konferenzen, die diplomatischen Status geniessen, wenn die internationale Konferenz, an der sie teilnehmen, in Übereinstimmung mit Absatz 2 Buchstabe a selbst von den indirekten Steuern befreit ist;
+
 e.
 
 die ein internationales Mandat ausübenden Persönlichkeiten nach Artikel 2
@@ -3497,6 +3506,12 @@ die bezogenen Leistungen zum amtlichen Gebrauch bestimmt sind.
 2 Eine begünstigte Person, welche die Steuerbefreiung beanspruchen will, muss sich
 
 vor jedem Bezug von Leistungen von dem institutionellen Begünstigten, dem sie
+52
+
+Mehrwertsteuerverordnung
+
+641.201
+
 angehört, auf dem amtlichen Formular bescheinigen lassen, dass sie den Status nach
 Artikel 143 Absatz 3 geniesst, der sie zum steuerfreien Bezug berechtigt. Die begünstigte Person muss das eigenhändig unterzeichnete amtliche Formular dem
 Leistungserbringer oder der Leistungserbringerin übergeben und sich bei jedem
@@ -3505,21 +3520,15 @@ Bezug von Leistungen mit der von der zuständigen eidgenössischen Behörde ausg
 
 genommen werden, wenn der effektive Bezugspreis der in der Rechnung oder einem
 gleichwertigen Dokument ausgewiesenen Leistungen insgesamt mindestens
-52
-
-Mehrwertsteuerverordnung
-
-641.201
-
 100 Franken einschliesslich Steuer beträgt. Dieser Mindestbetrag gilt nicht für
 Telekommunikations- und elektronische Dienstleistungen nach Artikel 10 sowie für
 Lieferungen von Wasser in Leitungen, Gas und Elektrizität durch Versorgungsbetriebe.
 4 Die Voraussetzungen nach den Absätzen 1–3 für die Beanspruchung einer Steuer-
 
-befreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 199635, der Artikel 30 und 31 der Verordnung vom
-23. August 198936 über Zollvorrechte der diplomatischen Missionen in Bern und der
+befreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 199637, der Artikel 30 und 31 der Verordnung vom
+23. August 198938 über Zollvorrechte der diplomatischen Missionen in Bern und der
 konsularischen Posten in der Schweiz sowie der Artikel 28 und 29 der Verordnung
-vom 13. November 198537 über Zollvorrechte der internationalen Organisationen,
+vom 13. November 198539 über Zollvorrechte der internationalen Organisationen,
 der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten die Befreiung von der Mineralölsteuer beanspruchen kann. In
 diesem Fall muss der Leistungserbringer oder die Leistungserbringerin nachweisen
 können, dass die EZV die Mineralölsteuer nicht erhoben oder rückvergütet hat.
@@ -3542,19 +3551,10 @@ rückerstattung stellen. Die Anträge der begünstigten Personen sind durch die 
 5 Die ESTV kann, im Einvernehmen mit dem EDA, einen Mindestrückerstattungs-
 
 betrag pro Antrag festsetzen. Auf Rückerstattungsbeträgen wird kein Vergütungszins ausgerichtet.
-Art. 147
 
-Aufbewahrungspflicht
-(Art. 107 Abs. 1 Bst. a MWSTG)
-
-Die steuerpflichtige Person muss die verwendeten amtlichen Formulare im Original
-zusammen mit den übrigen Belegen vollständig nach Artikel 70 Absatz 2 MWSTG
-aufbewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher
-Formulare gelten die Artikel 122–125 sinngemäss.
-
-35
-36
 37
+38
+39
 
 SR 641.611
 SR 631.144.0
@@ -3563,9 +3563,18 @@ SR 631.145.0
 53
 
 641.201
-Art. 148
+Art. 147
 
 Steuern
+
+Aufbewahrungspflicht
+(Art. 107 Abs. 1 Bst. a MWSTG)
+
+Die steuerpflichtige Person muss die verwendeten amtlichen Formulare im Original
+zusammen mit den übrigen Belegen vollständig nach Artikel 70 Absatz 2 MWSTG
+aufbewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher
+Formulare gelten die Artikel 122–125 sinngemäss.
+Art. 148
 
 Vorsteuerabzug
 (Art. 107 Abs. 1 Bst. a MWSTG)
@@ -3586,9 +3595,9 @@ begünstigte Person verpflichtet, der steuerpflichtigen Person den auf die Steue
 entfallenden Betrag zu bezahlen. Wird dieser Betrag nicht bezahlt, so wird er von
 der steuerpflichtigen Person geschuldet, sofern diese ein Verschulden trifft. Beim
 Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland sind die institutionellen Begünstigten und begünstigten Personen verpflichtet, die Steuer nachzuentrichten.
-2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196138 über diplo-
+2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196140 über diplo-
 
-matische Beziehungen und vom 24. April 196339 über konsularische Beziehungen
+matische Beziehungen und vom 24. April 196341 über konsularische Beziehungen
 sowie der Sitzabkommen bleiben vorbehalten.
 Art. 150
 
@@ -3605,8 +3614,8 @@ Konferenzsäle, Lager, Parkplätze, oder die ausschliesslich für die Residenz d
 Chefs oder der Chefin einer diplomatischen Mission, einer ständigen Mission oder
 anderen Vertretung bei zwischenstaatlichen Organisationen oder eines konsularischen Postens bestimmt sind.
 
-38
-39
+40
+41
 
 54
 
@@ -3744,14 +3753,14 @@ Mehrwertsteuerverordnung
 
 641.201
 
-8. Titel: Mehrwertsteuer-Konsultativgremium40
-Art. 15741
+8. Titel: Mehrwertsteuer-Konsultativgremium42
+Art. 15743
 
 Stellung
 (Art. 109 MWSTG)
 
-Das Mehrwertsteuer-Konsultativgremium (Konsultativgremium) ist eine ausserparlamentarische Kommission nach Artikel 57a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199742.
-Art. 15843
+Das Mehrwertsteuer-Konsultativgremium (Konsultativgremium) ist eine ausserparlamentarische Kommission nach Artikel 57a des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199744.
+Art. 15845
 
 Zusammensetzung des Konsultativgremiums
 
@@ -3776,7 +3785,7 @@ Arbeitsweise und Sekretariat
 sitzenden oder die Vorsitzende.
 2 Die
 
-Hauptabteilung Mehrwertsteuer der ESTV übernimmt die Sekretariatsaufgaben, die ihr von dem oder der Vorsitzenden zugewiesen werden, und die Protokollführung.44
+Hauptabteilung Mehrwertsteuer der ESTV übernimmt die Sekretariatsaufgaben, die ihr von dem oder der Vorsitzenden zugewiesen werden, und die Protokollführung.46
 
 Art. 160
 
@@ -3790,11 +3799,11 @@ und Empfehlungen entgegen.
 
 Konsultativgremiums sowie allfällige Mehrheits- und Minderheitsmeinungen.
 
-40
-41
 42
 43
 44
+45
+46
 
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4739).
@@ -3841,7 +3850,7 @@ tivgremiums öffentlich informiert werden.
 9. Titel: Schlussbestimmungen
 1. Kapitel: Aufhebung und Änderung bisherigen Rechts
 Art. 163
-Die Verordnung vom 29. März 200045 zum Bundesgesetz über die Mehrwertsteuer
+Die Verordnung vom 29. März 200047 zum Bundesgesetz über die Mehrwertsteuer
 wird aufgehoben.
 
 2. Kapitel: Übergangsbestimmungen
@@ -3858,7 +3867,7 @@ Einlageentsteuerung
 (Art. 32 MWSTG)
 
 Die Bestimmungen über die Einlageentsteuerung sind nicht anwendbar bei:
-45
+47
 
 58
 
@@ -3869,12 +3878,12 @@ Mehrwertsteuerverordnung
 
 641.201
 
-a.46 nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit
+a.48 nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit
 Inkrafttreten des neuen Rechts nach Artikel 33 Absatz 1 MWSTG nicht
 mehr zu einer Kürzung des Vorsteuerabzugs führen;
 b.
 
-im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 199947 besteuerten Eigenleistungen.
+im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 199949 besteuerten Eigenleistungen.
 
 Art. 166
 
@@ -3888,22 +3897,25 @@ MWSTG für die Wechsel von der effektiven Abrechnungsmethode zur Saldosteuersatz
 
 dieser Verordnung für die Wechsel von der effektiven Abrechnungsmethode zur
 Pauschalsteuersatzmethode und umgekehrt neu zu laufen.
-3 Für Fälle, in denen Artikel 113 Absatz 2 MWSTG eine Frist von 90 Tagen vor-
+3 Für Fälle, in denen Artikel 114 Absatz 2 MWSTG eine Frist von 90 Tagen vor-
 
 sieht, geht diese Frist der 60-Tage-Frist nach den Artikeln 79, 81 und 98 dieser
-Verordnung vor.
+Verordnung vor.50
 
 3. Kapitel: Inkrafttreten
 Art. 167
 1 Diese Verordnung tritt mit Ausnahme von Artikel 76 am 1. Januar 2010 in Kraft.
 2 Artikel 76 wird zu einem späteren Zeitpunkt in Kraft gesetzt.
 
-46
-47
+48
+49
+50
 
 Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2010
 (AS 2010 2833).
 [AS 2000 1300]
+Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3839).
 
 59
 
