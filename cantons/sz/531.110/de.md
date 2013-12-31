@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "531.110"
-title: "Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
+title: "Gesetz über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82853/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16786"
 format: "pdf-layout"
 ---
 
-# Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden[^1]
+# Gesetz über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden[^1]
 
 (Vom 25. März 1981)
 
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Eigentümer sind verpflichtet, Gebäude und andere Anlagen des Hochbaus gegen Feuer- und Elementarschäden zu versichern, sofern der Versicherungswert des einzelnen Objektes Fr. 5000.- übersteigt.
+<sup>1</sup> Die Eigentümer sind verpflichtet, Gebäude und andere Anlagen des Hochbaus gegen Feuer- und Elementarschäden zu versichern, sofern der Versicherungswert des einzelnen Objektes Fr. 5000.-- übersteigt.
 
 <sup>2</sup> Die Versicherer sind zur Gewährung von Versicherungsschutz verpflichtet. Findet sich keine Gesellschaft zur Übernahme eines Risikos bereit, so wird der Schutz durch die Versicherer gemeinsam gewährt.
 
@@ -77,9 +77,9 @@ Die Versicherungsleistung ist dem anspruchsberechtigten auszurichten, sofern all
 
 <sup>2</sup> Soweit der Pfandgläubiger aus der Versicherungsleistung befriedigt wird, tritt der Versicherer als Pfandgläubiger an dessen Stelle.
 
-###### § 11 Strafbestimmung
+###### § 11[^5] Strafbestimmung
 
-Wer den Bestimmungen dieser Verordnung zuwiderhandelt, wird mit Haft oder Busse bestraft.
+Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit Busse bestraft.
 
 ###### § 12 Feuerlöschbeiträge
 
@@ -89,21 +89,23 @@ Die Versicherungsgesellschaften entrichten dem Kanton jährlich einen Feuerlösc
 
 Mit Inkrafttreten dieser Verordnung wird aufgehoben:
 
-- a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen Feuerschaden vom 1. Februar 1917;[^5]
-- b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917.[^6]
+- a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen Feuerschaden vom 1. Februar 1917;[^6]
+- b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917.[^7]
 
-###### § 14 Inkrafttreten
+###### § 14[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11) und vom 18. November 2009 (JV, GS 22-82ah).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11), vom 18. November 2009 (JV, GS 22-82ah), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80p ) nd vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 210.100.
 [^3]: Abs. 3 in der Fassung vom 18. November 2009.
 [^4]: Abs. 2 am 26. Oktober 1994 aufgehoben.
-[^5]: GS 9-139.
-[^6]: GS 9-145, GS 14-425.
-[^7]: Am 1. Januar 1982 in Kraft getreten (GS 17-306). Änderungen vom 26. Oktober 1994 sind am 1. November 1995 (Abl 1995 1525) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^5]: Fassung vom 25. September 2013.
+[^6]: GS 9-139.
+[^7]: GS 9-145, GS 14-425.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Am 1. Januar 1982 in Kraft getreten (GS 17-306); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
