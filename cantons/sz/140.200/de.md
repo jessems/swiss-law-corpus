@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.200"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/84181/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17045"
 format: "pdf-layout"
 ---
@@ -81,7 +81,9 @@ Die amtlichen Veröffentlichungen werden, soweit sie nicht durch die Rechtsordnu
 
 Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam und massgebend.
 
-###### § 8[^7]
+###### § 8[^7] Sprachliche Gleichstellung
+
+Sämtliche Personen- und Funktionsbezeichnungen in rechtsetzenden Erlassen beziehen sich gleichermassen auf Frauen und Männer, sofern sich im Einzelnen nicht etwas anderes ergibt.
 
 # III. Gebühren
 
@@ -108,22 +110,23 @@ Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam 
 - a) die Verordnung vom 23. Dezember 1933 über das Amtsblatt des Kantons Schwyz;[^9]
 - b) der Kantonsratsbeschluss vom 27. Januar 1971 über die Rechtskrafterklärung der neuen Gesetzsammlung.[^10]
 
-###### § 11 Veröffentlichung, Inkrafttreten
+###### § 11[^11] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 17-681 mit Änderung vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153c).
+[^1]: GS 17-681 mit Änderung vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153c), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 18. Oktober 1987 mit 16 631 Ja gegen 9272 Nein (AbI 1987 1016).
 [^3]: Abs. 1 in der Fassung vom 23. Mai 2007.
 [^4]: Abschnittstitel A und B aufgehoben am 23. Mai 2007.
 [^5]: Fassung vom 23. Mai 2007.
 [^6]: Fassung vom 23. Mai 2007.
-[^7]: Aufgehoben am 23. Mai 2007.
+[^7]: Neu eingefügt am 25. September 2013.
 [^8]: SRSZ 152.100.
 [^9]: GS 11-203.
 [^10]: GS 16-2.
-[^11]: In Kraft getreten am 1. Januar 1988 (GS 17-683); Änderung vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245).
+[^11]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: In Kraft getreten am 1. Januar 1988 (GS 17-683); Änderungen vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
