@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/586/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2013)
+vom 10.11.1992 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -70,7 +70,33 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>3</sup> Grundlage bildet der durch den Liegenschaftenschätzer ermittelte Mietwert, welcher jährlich zu indexieren ist. \*
 
+###### § 2a \* Lotterie und lotterieähnliche Veranstaltung
+
+<sup>1</sup> Als Lotterie oder lotterieähnliche Veranstaltung im Sinne von § 25 Absatz 1 Ziffer 4 beziehungsweise § 26 Absatz 1 Ziffer 13 des Gesetzes gilt jede Veranstaltung, bei der gegen Leistung eines finanziellen Einsatzes oder bei Abschluss eines Rechtsgeschäftes ein vermögensrechtlicher Vorteil als Gewinn in Aussicht gestellt wird, über dessen Erwerb, Grösse oder Beschaffenheit planmässig durch Ziehung von Losen oder Nummern oder durch ein ähnliches auf Zufall gestelltes Mittel entschieden wird.
+
+###### § 2b \* Gewinne aus Gratiswettbewerben
+
+<sup>1</sup> Gewinne aus Gratiswettbewerben gelten nicht als lotterieähnliche Veranstaltungen im Sinne von § 25 Absatz 1 Ziffer 4 beziehungsweise § 26 Absatz 1 Ziffer 13 des Gesetzes und sind uneingeschränkt steuerbar.
+
+<sup>2</sup> Als Gratiswettbewerbe gelten solche, an denen ohne finanzielle Leistung eines Einsatzes an der Verlosung der ausgesetzten Gewinne teilgenommen werden kann.
+
+<sup>3</sup> Der pauschale Abzug von Einsatzkosten nach § 34 Absatz 1 Ziffer 15 des Gesetzes ist für Gewinne aus Gratiswettbewerben ausgeschlossen.
+
+###### § 2c \* Gewinne aus Glücksspielen
+
+<sup>1</sup> Gewinne aus Glücksspielen sind steuerbar, soweit sie in § 26 Absatz 1 Ziffer 11 des Gesetzes nicht ausdrücklich von der Besteuerung ausgenommen sind. Glücksspiele sind solche, bei welchen insgesamt oder in wesentlichen Spielelementen gegen Leistung eines Einsatzes ein Geldgewinn oder ein anderer vermögensrechtlicher Vorteil in Aussicht gestellt wird, der ganz oder überwiegend vom Zufall abhängt.
+
+<sup>2</sup> Gewinne aus Glücksspielen in ausländischen Spielbanken sind vollumfänglich steuerbar.
+
+<sup>3</sup> Der pauschale Abzug von Einsatzkosten nach § 34 Absatz 1 Ziffer 15 des Gesetzes ist für Gewinne aus Glücksspielen ausgeschlossen.
+
 ###### § 3 \* …
+
+###### § 3a \* Überführung Geschäftsgrundstück ins Privatvermögen
+
+<sup>1</sup> Bei Überführungen von Grundstücken des Geschäftsvermögens natürlicher Personen in das Privatvermögen nach § 20 Absatz 2 Ziffer 2 des Gesetzes gilt als massgebender Überführungswert der ortsüblich erzielbare Marktwert.
+
+<sup>2</sup> Der Überführungswert gemäss Absatz 1 gilt neu als Anlagekosten des überführten Grundstücks gemäss § 133 des Gesetzes.
 
 ###### § 4 \* Feuerwehrsold
 
@@ -182,11 +208,7 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>2</sup> Mitarbeiterbeteiligungen nach den §§ 19b Absatz 3 und 19c des Gesetzes sind bei Zuteilung ohne Steuerwert zu deklarieren.
 
-###### § 13b \* Ergänzende Vermögenssteuer
-
-<sup>1</sup> Für Liegenschaften, die vor dem Inkrafttreten des Planungs- und Baugesetzes zum Ertragswert bewertet und der bisherigen land- oder forstwirtschaftlichen Bewirtschaftung nach Massgabe des Bundesgesetzes über das bäuerliche Bodenrecht entfremdet worden sind, wird bei deren Veräusserung eine ergänzende Vermögenssteuer erhoben.
-
-<sup>2</sup> Die nachträgliche Besteuerung erfolgt nach § 52 des Gesetzes. Ist innert der Nachbesteuerungsfrist eine nichtlandwirtschaftliche Verkehrswertschätzung gemäss § 43 Absatz 1 des Gesetzes vorgenommen worden, so ist lediglich die davor liegende Eigentumsdauer in die ergänzende Vermögensbesteuerung, maximal 15 Jahre, einzubeziehen.
+###### § 13b \* …
 
 ## 2.4. Zeitliche Bemessung \*
 
@@ -226,6 +248,8 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Die Besteuerung der Kapitalgewinne gemäss § 89 Absätze 1 und 2 des Gesetzes entfällt, soweit es Kapitalgewinne auf Beteiligungen betrifft, für die im Zeitpunkt des Aufschubes der Besteuerung eine Ermässigung der Gewinnsteuer möglich gewesen wäre.
 
+<sup>2</sup> Über die restlichen stillen Reserven, die in der zur steuerprivilegierten Holding gewordenen Gesellschaft verbleiben, ist aus steuersystematischen Gründen abzurechnen. \*
+
 ###### § 20 \* …
 
 ###### § 21 Kapitalsteuer für Kapitalgesellschaften und Genossenschaften
@@ -248,14 +272,23 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 ###### § 22a \* Tarifarten
 
-<sup>1</sup> Der Steuerabzug an der Quelle wird vorgenommen nach monatlichen Tarifen für:
+<sup>1</sup> Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten Arbeitnehmern zugewiesen: \*
 
-- 1. ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
-- 2. Steuerpflichtige in ungetrennter Ehe;
-- 3. \* Steuerpflichtige in ungetrennter Ehe, die beide hauptberuflich erwerbstätig sind;
-- 4. Steuerpflichtige mit Nebenerwerbseinkünften oder Ersatzeinkünften, die von der Versicherungseinrichtung nicht nach Massgabe des versicherten Verdienstes ausgerichtet werden oder die neben ein allfälliges Erwerbseinkommen treten können.
+- 1. \* Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+- 2. \* Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepartner, bei welchen nur ein Ehepartner erwerbstätig ist;
+- 3. \* Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepartner, bei welchen beide Ehepartner erwerbstätig sind;
+- 4. \* Tarifcode D:
+  -  Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte;
+  -  Personen, die Ersatzeinkünfte von der Versicherungseinrichtung nicht nach Massgabe des versicherten Verdienstes ausgerichtet erhalten, für diese Einkünfte;
+- 5. \* Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach § 38a des Gesetzes besteuert werden;
+- 6. \* Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- 7. \* Tarifcode L: Grenzgängern nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+- 8. \* Tarifcode M: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+- 9. \* Tarifcode N: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+- 10. \* Tarifcode O: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
+- 11. \* Tarifcode P: Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.
 
-<sup>2</sup> Der Nebenerwerbstarif gemäss Absatz 1 Ziffer 4 wird angewendet, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als Fr. 2 000.– betragen.
+<sup>2</sup> Der Tarifcode D gemäss Absatz 1 Ziffer 4 wird angewendet, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als Fr. 2 000.– betragen. \*
 
 <sup>3</sup> Das Gemeindesteueramt teilt dem Schuldner der steuerbaren Leistung den anwendbaren Tarif ohne Berücksichtigung der Kinderabzüge mit. Diese sind vom Schuldner der steuerbaren Leistung nach Massgabe der ausgerichteten Kinder- und Ausbildungszulagen festzusetzen.
 
@@ -264,6 +297,10 @@ vom 10.11.1992 (Stand 01.01.2013)
 ###### § 22b \* Weitere Abzüge
 
 <sup>1</sup> An der Quelle besteuerte Arbeitskräfte können bis Ende März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres beim Gemeindesteueramt schriftlich ein Begehren um nachträgliche Gewährung von Abzügen einreichen, die nicht in den Tarifen berücksichtigt sind.
+
+<sup>2</sup> Auf Gesuch von steuerpflichtigen Personen nach § 22a Absatz 1 mit dem Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten, kann die Bezugsbehörde zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. \*
+
+<sup>3</sup> Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 2 berücksichtigt, wird im Folgejahr die effektive Steuerschuld von steuerpflichtigen Personen mit dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet. \*
 
 ###### § 23 \* Nachträgliche ordentliche Veranlagung
 
@@ -339,9 +376,13 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>3</sup> Die AHV-Ausgleichskassen erhalten für den Bezug der nach § 38a des Gesetzes einkassierten Quellensteuern eine Provision von 10 Prozent. \*
 
+<sup>4</sup> Die Abrechnung kann vom Schuldner der steuerbaren Leistung mittels elektronischem Lohnmeldeverfahren übermittelt werden. \*
+
 ###### § 26c \* Meldepflicht der Arbeitgeber
 
 <sup>1</sup> Arbeitgeber haben die Beschäftigung von Personen, die nach den §§ 109 oder 114 des Gesetzes quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+
+<sup>2</sup> Arbeitgeber, welche die elektronische Übermittlung im Sinn von § 26 Absatz 4 wählen, können die Meldung gemäss Absatz 1 zusammen mit der monatlichen Abrechnung vornehmen. \*
 
 # 5. Steuern vom Grundeigentum
 
@@ -362,6 +403,12 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Nicht als wertvermehrende Aufwendungen gelten namentlich Unterhaltskosten sowie Investitionen, die den Unterhaltskosten gleichgestellt sind, Betriebsverluste, Zinsausfall auf dem Eigenkapital, Mietzinsausfälle, Kosten nicht ausgeführter Projekte und nicht als Einkommen versteuerte eigene Arbeit.
 
+###### § 29a \* Dauerhaftigkeit bei selbstgenutzter Wohnliegenschaft
+
+<sup>1</sup> Eine dauernd und ausschliesslich selbstgenutzte Wohnliegenschaft im Sinne von § 129 Absatz 1 Ziffer 9 des Gesetzes liegt vor, wenn die Selbstbewohnung während mindestens drei Jahren ununterbrochen angedauert hat.
+
+<sup>2</sup> Von der Mindestdauer von drei Jahren kann abgewichen werden, wenn für die Veräusserung unverschuldete Gründe vorliegen und keine spekulativen Motive erkennbar sind.
+
 ###### § 30 Berechnung der Eigentumsdauer
 
 <sup>1</sup> Werden zu verschiedenen Zeiten erworbene Grundstücke oder Anteile an solchen zusammen veräussert, ist der Gewinn zur Berechnung des Haltezeitabzuges oder -zuschlages auf die einzelnen Parzellen aufzuteilen.
@@ -370,9 +417,17 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Ein Härtefall liegt insbesondere dann vor, wenn mit der Veräusserung des Grundstücks eine finanzielle Notlage des Steuerpflichtigen behoben werden soll, die nicht anders als durch den Verkauf abgewendet werden kann.
 
-###### § 31a \* Handänderungssteuer, Umstrukturierung von juristischen Personen
+###### § 31a \* Überführung Grundstück ins Geschäftsvermögen \*
 
-<sup>1</sup> Handänderungen anlässlich von Umstrukturierungen nach § 79 Absätze 1 und 3 des Gesetzes sind von der Handänderungssteuer befreit; ausgenommen ist die Nachbesteuerung nach § 79 Absätze 2 und 4 des Gesetzes.
+<sup>1</sup> Bei Überführungen von Grundstücken des Privatvermögens in das Geschäftsvermögen nach § 127 Absatz 2 Ziffer 3 des Gesetzes gilt als massgebender Überführungswert der ortsüblich erzielbare Marktwert. \*
+
+<sup>2</sup> Der Überführungswert gemäss Absatz 1 gilt neu als Einkommenssteuerwert des überführten Grundstücks. \*
+
+###### § 31b \* Umstrukturierung land- oder forstwirtschaftliche Betriebe
+
+<sup>1</sup> Wird ein land- oder forstwirtschaftlicher Betrieb, nach Massgabe des Bundesrechts, im Zusammenhang mit einer Umstrukturierung (insbesondere Fusion, Spaltung oder Umwandlung) auf eine andere Personenunternehmung (Einzelfirma, Personengesellschaft) oder auf eine juristische Person übertragen und sind die Voraussetzungen von § 21 Absatz 1 des Gesetzes erfüllt, werden bei der Übertragung von Grundstücken keine Grundstückgewinn- und Handänderungssteuern erhoben.
+
+<sup>2</sup> Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend angepasst.
 
 # 6. Steuerbehörden
 
@@ -454,7 +509,7 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 <sup>3</sup> Für jedes weitere Fristerstreckungsgesuch wird eine Kanzleigebühr von Fr. 30.– erhoben.
 
-<sup>4</sup> Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgereicht ein oder läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50.– erhoben.
+<sup>4</sup> Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgerecht ein oder läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50.– erhoben. \*
 
 <sup>5</sup> Die Kanzleigebühren werden mit der Steuerrechnung eröffnet und bezogen. Betreffend juristischer Personen erfolgen Eröffnung und Bezug zusammen mit der direkten Bundessteuerrechnung. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
 
@@ -463,6 +518,10 @@ vom 10.11.1992 (Stand 01.01.2013)
 ###### § 39c \* Gebühren für schriftliche Auskünfte und Vorbescheide
 
 <sup>1</sup> Für schriftliche Auskünfte und Vorbescheide, welche das übliche Ausmass übersteigen, kann die Steuerverwaltung Gebühren erheben. Die Gebühren werden mit der Auskunftserteilung in Rechnung gestellt, wobei § 39b Absätze 5 und 6 sinngemäss gelten.
+
+###### § 39d \* Meldepflicht bei Mitarbeiterbeteiligungen
+
+<sup>1</sup> Die Arbeitgeber haben der Veranlagungsbehörde sämtliche für die Veranlagung erforderlichen Angaben betreffend geldwerte Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und Ausübung von Mitarbeiteroptionen zu melden.
 
 # 8. Bezug und Sicherung der Steuern
 
@@ -657,7 +716,7 @@ vom 10.11.1992 (Stand 01.01.2013)
 
 ###### § 58 \* Kirchensteuern juristischer Personen
 
-<sup>1</sup> Für die Berechnung des Verhältnisses der Niedergelassenen und Aufenthalter beider Konfessionen einer Politischen Gemeinde ist die letzte eidgenössische Volkszählung massgebend.
+<sup>1</sup> Für die Berechnung des Verhältnisses der Niedergelassenen und Aufenthalter beider Konfessionen einer Politischen Gemeinde ist die registerbasierte Volkszählung des Bundesamtes für Statistik massgebend. Das Verhältnis wird alle fünf Jahre neu berechnet. \*
 
 # 10. Elektronische Erfassung und Aufbewahrung \*
 
@@ -732,7 +791,12 @@ ABl. 51/1992
 | § 1g | 29.11.2011 | 01.01.2012 | aufgehoben | ABl. 48/2011 |
 | Titel 2.2. | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 2 Abs. 3 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
+| § 2a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 2b | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 2c | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 3 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
+| § 3a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 3a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 4 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | § 4 | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 5 | 23.10.2001 | 01.01.2002 | geändert | ABl. 44/2001 |
@@ -761,6 +825,7 @@ ABl. 51/1992
 | § 13 Abs. 1 | 08.12.2009 | 01.01.2010 | geändert | ABl. 50/2009 |
 | § 13a | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 13b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 13b | 26.11.2013 | 01.01.2014 | aufgehoben | ABl. 48/2013 |
 | Titel 2.4. | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 14 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 15 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
@@ -770,13 +835,31 @@ ABl. 51/1992
 | § 18 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 18 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 19 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
+| § 19 Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 20 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | § 21a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | Titel 4.1. | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 22 | 18.10.1994 | 01.01.1995 | geändert | ABl. 42/1994 |
 | § 22a | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
+| § 22a Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 22a Abs. 1, 1. | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 22a Abs. 1, 2. | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
 | § 22a Abs. 1, 3. | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
+| § 22a Abs. 1, 3. | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 22a Abs. 1, 4. | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 22a Abs. 1, 4., a. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 4., b. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 5. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 6. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 7. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 8. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 9. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 10. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 1, 11. | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22a Abs. 2 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
 | § 22b | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
+| § 22b Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 22b Abs. 3 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 23 | 18.10.1994 | 01.01.1995 | geändert | ABl. 42/1994 |
 | § 23 Abs. 1 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 23a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
@@ -794,9 +877,16 @@ ABl. 51/1992
 | § 26a | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 26b | 11.11.2003 | 01.01.2004 | Titel geändert | ABl. 45/2003 |
 | § 26b Abs. 3 | 04.12.2007 | 01.01.2008 | geändert | ABl. 49/2007 |
+| § 26b Abs. 4 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 26c | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 26c | 02.12.2008 | 01.01.2009 | geändert | ABl. 49/2008 |
+| § 26c Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 29a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 31a | 07.12.2004 | 01.01.2005 | eingefügt | ABl. 49/2004 |
+| § 31a | 26.11.2013 | 01.01.2014 | Titel geändert | ABl. 48/2013 |
+| § 31a Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
+| § 31a Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 31b | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 32 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 32 Abs. 2 | 04.12.2007 | 01.01.2008 | geändert | ABl. 49/2007 |
 | § 34 Abs. 1 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
@@ -806,7 +896,9 @@ ABl. 51/1992
 | § 35c | 29.11.2011 | 01.01.2012 | eingefügt | ABl. 48/2011 |
 | § 39a | 11.11.2003 | 01.01.2004 | Titel geändert | ABl. 45/2003 |
 | § 39b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 39b Abs. 4 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
 | § 39c | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 39d | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 40 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 40 Abs. 4 | 14.06.2005 | 01.07.2005 | geändert | ABl. 24/2005 |
 | § 40 Abs. 5 | 28.11.2000 | 01.01.2001 | aufgehoben | ABl. 48/2000 |
@@ -845,6 +937,7 @@ ABl. 51/1992
 | § 54b | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 55 | 18.08.1998 | 01.01.1999 | Titel geändert | ABl. 33/1998 |
 | § 58 | 11.11.2003 | 01.01.2004 | geändert | ABl. 45/2003 |
+| § 58 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
 | Titel 10. | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 59 | 18.10.1994 | 01.01.1995 | aufgehoben | ABl. 42/1994 |
 | § 59 | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
